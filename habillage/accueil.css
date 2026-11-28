@@ -79,11 +79,10 @@ html body .lit-leg{display:flex;align-items:center;gap:8px;padding:4px 0;border:
 html body .lit-leg:is(:hover,:focus-visible){color:var(--h-t1);outline:none}
 html body .lit-ici-leg{display:inline-block;width:2px;height:15px;flex:none;margin:0 3.5px;background:#fff}
 
-html body .lit-av{display:grid;grid-template-columns:9px 92px 1fr auto;align-items:baseline;gap:14px;width:100%;padding:5px 0;border:0;background:none;font:inherit;text-align:left;color:inherit}
+html body .lit-av{display:grid;grid-template-columns:9px 92px 1fr;align-items:baseline;gap:14px;width:100%;padding:5px 0;border:0;background:none;font:inherit;text-align:left;color:inherit}
 html body .lit-av .lit-coul{align-self:center}
 html body .lit-av-d{color:var(--h-t3);font-size:15.5px}
 html body .lit-av-n{color:var(--h-t1)}
-html body .lit-av-q{color:var(--h-t3);font-size:15px;white-space:nowrap}
 
 /* ── la méditation du jour ──
    Le titre en Cormorant, la voix dans un bandeau crème (écouter,
@@ -165,10 +164,9 @@ html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille 
   html body .lit-fete{font-size:30px}
   html body .lit-bloc{grid-template-columns:1fr;gap:12px;padding:22px 0}
   html body .lit-mot{flex-basis:118px}
-  html body .lit-av{grid-template-columns:9px 1fr auto;gap:4px 12px}
+  html body .lit-av{grid-template-columns:9px 1fr;gap:4px 12px}
   html body .lit-av-d{grid-column:2;grid-row:1}
-  html body .lit-av-q{grid-column:3;grid-row:1}
-  html body .lit-av-n{grid-column:2/4;grid-row:2;line-height:1.35}
+  html body .lit-av-n{grid-column:2;grid-row:2;line-height:1.35}
   html body .lit-legende{gap:6px 18px;font-size:13.5px}
   html body .lit-d{font-size:12px;padding-left:5px}
   html body .med-titre{font-size:27px}
@@ -187,7 +185,6 @@ html body .lit-meta{font-size:calc(16px*var(--lvz,1))}
 html body .lit-aussi{font-size:calc(15.5px*var(--lvz,1))}
 html body .lit-corps{font-size:calc(17px*var(--lvz,1))}
 html body .lit-mot,html body .lit-av-d{font-size:calc(15.5px*var(--lvz,1))}
-html body .lit-av-q{font-size:calc(15px*var(--lvz,1))}
 html body .med-titre{font-size:calc(30px*var(--lvz,1))}
 html body .med-texte{font-size:calc(17px*var(--lvz,1))}
 html body .med-proprio p{font-size:calc(15.5px*var(--lvz,1))}

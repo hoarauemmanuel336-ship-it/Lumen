@@ -1041,13 +1041,6 @@
      sans s'interrompre si elle se fait entendre. */
   var VU = null, MEDSEC = null;
   var fmtAv = new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' });
-  function ecart(d) { var t = new Date(); t = new Date(t.getFullYear(), t.getMonth(), t.getDate()); return Math.round((d - t) / 864e5); }
-  function quandRel(n) {
-    if (n === 0) return 'aujourd’hui';
-    if (n === 1) return 'demain';
-    if (n === -1) return 'hier';
-    return n > 0 ? 'dans ' + n + NB + 'jours' : 'il y a ' + (-n) + NB + 'jours';
-  }
   function affiche(d) {
     var t = new Date(); t = new Date(t.getFullYear(), t.getMonth(), t.getDate());
     d = d && jour(d) ? d : t;
@@ -1093,7 +1086,7 @@
       frise(d, auj) + '</div></section>';
     h += bloc('À venir', aVenir(d).map(function (v) {
       return '<div class="lit-av">' + pastille(v.j.c) + '<span class="lit-av-d">' + esc(fmtAv.format(v.d)) + '</span><span class="lit-av-n">' + esc(typo(v.j.n)) +
-        '</span><span class="lit-av-q">' + quandRel(ecart(v.d)) + '</span></div>';
+        '</span></div>';
     }).join(''));
     Z.innerHTML = h;
     Z.setAttribute('data-jour', cle(t));
