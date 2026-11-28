@@ -6,7 +6,7 @@ l'année civile où elle s'achève : celle qui va de l'Avent 2026 à l'Avent
 2027 est 2027), le script prend dans le calendrier du dépôt
 (contenu/liturgie/) chaque dimanche et chaque solennité, et demande à
 l'AELF l'Évangile de la messe du jour (la « messe du jour » quand une fête
-en a plusieurs, comme pour l'accueil). L'AELF ne publie que quelques mois
+en a plusieurs, la messe de la Passion aux Rameaux). L'AELF ne publie que quelques mois
 à l'avance : le script garde ce qui manque pour la semaine suivante
 (.github/workflows/dimanches.yml) et range l'année dans le coffre,
 dimanches/AAAA.json :
@@ -37,9 +37,13 @@ def evangile(jour):
     messes = d.get('messes') or []
     if not messes:
         return None
-    messe = next((m for m in messes if re.search(r'du jour', m.get('nom') or '', re.I)), messes[0])
+    # la messe du jour (Noël, Pâques, Pentecôte), sinon la première qui n'est
+    # ni une veille ni une procession (la messe de la Passion aux Rameaux)
+    messe = next((m for m in messes if re.search(r'du jour', m.get('nom') or '', re.I)), None) or \
+        next((m for m in messes if not re.search(r'veille|vigile|veillée|procession', m.get('nom') or '', re.I)), messes[0])
+    # le premier Évangile ; les suivants sont sa forme brève ou un autre choix
     evs = [l for l in messe.get('lectures') or [] if str(l.get('type', '')).startswith('evangile') and l.get('ref')]
-    return evs[-1]['ref'].strip() if evs else None
+    return re.sub(r'\s+', ' ', evs[0]['ref']).strip() if evs else None
 
 
 aujourdhui = datetime.date.today()
