@@ -443,3 +443,11 @@ html body .pr-or{font-size:calc(18px*var(--lvz,1))}
 @media(max-width:600px){
   html body .ps-o,html body .ps-off.dim-l .ps-o{font-size:calc(14.5px*var(--lvz,1))}
 }
+
+/* ── le trait sous ce qui se touche ──
+   Partout sur l'accueil, le même trait que sous « Nouveautés et projets » :
+   fin, crème à 40 %, crème plein au survol. Il suit le texte, ligne par
+   ligne, sans dépasser quand un mot passe à la ligne (Emmanuel : « des
+   traits dépassent de leur texte »). */
+html body :is(.lit-ref,.med-lien,.ps-ref,.lit-mot-b,.an-plus u,.saint-plus u){border-bottom:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em;text-decoration-color:color-mix(in srgb,var(--h-or) 40%,transparent);-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:text-decoration-color .25s,color .25s}
+html body :is(.lit-ref,.med-lien,.ps-ref,.lit-mot-b):is(:hover,:focus-visible),html body :is(.an-plus,.saint-plus):is(:hover,:focus-visible) u{text-decoration-color:var(--h-or)}
