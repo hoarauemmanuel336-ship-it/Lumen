@@ -3,8 +3,9 @@
    /api/dimanches/AAAA : l'année liturgique qui s'achève en AAAA, avec
    pour chaque dimanche et chaque solennité son nom et la référence de
    son Évangile, que le robot du coffre complète chaque semaine d'après
-   l'AELF (.github/coffre/dimanches.py). Sert à l'explication
-   « Dimanches » de l'accueil.
+   l'AELF (.github/coffre/dimanches.py), et le parcours de la première
+   lecture en semaine au Temps ordinaire, livre par livre. Sert aux
+   explications « Dimanches » et « Semaine » de l'accueil.
    ============================================================ */
 import { demande } from '../serveur/r2.js';
 
@@ -24,7 +25,7 @@ export default async (req) => {
     if (r.status === 404) return json({ erreur: 'introuvable' }, 404, 'public, max-age=3600');
     if (!r.ok) throw new Error('coffre ' + r.status);
     const d = await r.json();
-    return json({ annee: d.annee, cycle: d.cycle, debut: d.debut, fin: d.fin, jours: d.jours || [] });
+    return json({ annee: d.annee, cycle: d.cycle, debut: d.debut, fin: d.fin, jours: d.jours || [], parcours: d.parcours || [], complet: !!d.complet });
   } catch (e) {
     return json({ erreur: 'coffre', message: 'Le coffre n’a pas répondu.' }, 502, 'no-store');
   }

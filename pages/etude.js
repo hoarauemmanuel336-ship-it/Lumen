@@ -97,22 +97,54 @@
   }
   const litJson=(q,id)=>{try{return JSON.parse(lLit(q,id)||'null');}catch(_){return null;}};
 
-  /* ── LA TAILLE DU TEXTE EST LA MÊME PARTOUT ──
-     (Emmanuel : « que ça s'applique à tous les cours du parcours, et même
-     sur le parcours lui-même ») Le réglage se garde une fois, sous
-     « _reglages », compté en crans depuis le plus grand : chaque moteur
-     s'ouvre à son plus grand cran, et A− descend d'un cran. Les crans sont
-     ceux des moteurs de cours-html et de parcours-etude. Le parcours, fait
-     de grands titres plutôt que de longs textes, se tient trois crans plus
-     bas que les cours : au plus grand cran des cours, il est à sa taille
-     normale (Emmanuel : « la page est trop zoomée »). */
+  /* ── LA TAILLE DU TEXTE EST CELLE DU SITE ──
+     (Emmanuel : « un seul réglage ») Étude suit la taille du texte choisie
+     pour tout le site (« Mon compte » ou « Connexion »), gardée sur
+     l'appareil, de 85 % à 150 %. Les moteurs de cours-html et de parcours-etude ne
+     vont que jusqu'à 125 % : au-delà, le site agrandit lui-même le cadre
+     (zoom). Le parcours, fait de grands titres plutôt que de longs textes,
+     se tient plus petit que les cours (Emmanuel : « la page est trop
+     zoomée ») : trois crans plus bas, et la page entière un peu dézoomée.
+     Le réglage que gardait Étude avant (« _reglages », en crans depuis le
+     plus grand) devient, une seule fois, celui du site s'il n'en a pas. */
   const CRANS_COURS=[.85,.925,1,1.08,1.16,1.25], CRANS_PARCOURS=[.9,1,1.1,1.2,1.3];
+  const cleTaille=()=>{try{return (matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches)?'lv_taille_mobile':'lv_taille_pc';}catch(_){return 'lv_taille_pc';}};
+  function tailleSite(){
+    let v=NaN;
+    try{v=parseFloat(localStorage.getItem(cleTaille())||localStorage.getItem('lv_taille'));}catch(_){}
+    if(!(v>0)){
+      const r=parseInt(lLit('taille','_reglages')||'',10);
+      v=r>=0&&r<CRANS_COURS.length?CRANS_COURS[CRANS_COURS.length-1-r]:1;
+      if(r>=0)poseTailleSite(v);
+    }
+    return v;
+  }
+  function poseTailleSite(v){
+    try{localStorage.setItem(cleTaille(),String(v));}catch(_){}
+    document.documentElement.style.setProperty('--lvz',v);
+  }
+  /* le cran des moteurs (compté depuis le plus grand cran des cours) et
+     l'agrandissement que le site ajoute au-delà de 125 % */
+  function rangSite(){
+    const v=Math.min(tailleSite(),1.25);
+    let i=0; CRANS_COURS.forEach((c,j)=>{if(c<=v+1e-6)i=j;});
+    return CRANS_COURS.length-1-i;
+  }
+  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:1)*Math.max(1,tailleSite()/1.25);
   const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
      L'état de chaque sujet reste affiché sur le sujet lui-même. */
   const SANS_BARRE='<style>#w .prg{display:none!important}</style>';
+  /* ── PAS DE RÉGLAGE DE TAILLE DANS ÉTUDE ──
+     La taille du texte ne se règle qu'à un endroit, pour tout le site
+     (Emmanuel : « si c'est un seul réglage, supprime l'option dans
+     Étude ») : le site masque, dans le cadre, le A− / A / A+ que dessinent
+     les moteurs, au pied du parcours et dans les réglages de chaque cours
+     (le bouton « Enregistrer » des cours reste). */
+  const SANS_TAILLE_PARCOURS='<style>#w .pied{display:none!important}</style>';
+  const SANS_TAILLE_COURS='<style>.rgl .tz{display:none!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
      blocs, et on déplie celui qu'on veut (Emmanuel : « c'est mieux pour la
@@ -288,12 +320,6 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
   const SANS_PROGRESSION='<style>#som .ong-c,#som .se-c,.pgen,.pc-p,.ae-h{display:none!important}'
     /* la ligne « Progression » vidée garde sa marge, qui écarte les réglages des onglets des cours */
     +'#som .som-c{height:0;margin:16px 0 0!important;overflow:hidden;visibility:hidden}</style>';
-  function rangDe(e,genre){
-    if(!e||typeof e!=='object')return -1;
-    const l=genre==='parcours'?CRANS_PARCOURS:CRANS_COURS, v=genre==='parcours'?e.z:e.taille;
-    const i=l.indexOf(+v); if(i<0)return -1;
-    return genre==='parcours'?Math.max(0,l.length-1-i-DECALAGE_PARCOURS):l.length-1-i;
-  }
   function poseRang(e,genre,r){
     const l=genre==='parcours'?CRANS_PARCOURS:CRANS_COURS;
     const v=l[Math.max(0,l.length-1-r-(genre==='parcours'?DECALAGE_PARCOURS:0))];
@@ -317,10 +343,7 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
   function etatPour(o){
     let e=litJson('etat',o.id);
     if(!e){try{e=JSON.parse(localStorage.getItem(cleAncienne(o))||'null');}catch(_){e=null;}}
-    /* sans réglage gardé, le plus grand cran des cours : le parcours, lui,
-       s'ouvre alors à sa taille normale */
-    const lu=parseInt(lLit('taille','_reglages')||'',10), r=lu>=0?lu:0;
-    e=e&&typeof e==='object'?Object.assign({},e):{};poseRang(e,o.genre,r);
+    e=e&&typeof e==='object'?Object.assign({},e):{};poseRang(e,o.genre,rangSite());
     /* un morceau ne porte que son cours : la page gardée d'un autre cours
        du thème cède la place à l'ouverture du sien */
     if(o.lettre&&lettreDe(e.page,o.lettres)!==o.lettre){e.page='ouverture-'+o.lettre;delete e.pos;}
@@ -515,6 +538,10 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   function reprendParcours(){
     const o=PARC; PARC=null;
     if(!o||!o.f||!o.f.isConnected)return false;
+    /* la taille du texte a changé au-delà de ce que règle le moteur : le
+       parcours se refait */
+    if(o.zoom!==zoomPour('parcours')){try{o.f.remove();}catch(_){} return false;}
+    envoieEtat(o);
     OUVERT=o;
     o.f.style.visibility=''; o.f.removeAttribute('aria-hidden');
     finAttente(o);
@@ -646,14 +673,15 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
        cadres et marges : sa mise en page est pensée pour un écran plus
        grand (Emmanuel : « la page est trop zoomée ») */
     let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+poseProgression(code,litJson('prog',o.id)));
+    o.zoom=zoomPour(o.genre);
     if(o.genre==='parcours'){
-      doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+ZOOM_PARCOURS+'}</style>'+REPLI_BLOCS);
+      doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS);
       const k=doc.lastIndexOf('</body>');
-      doc=k<0?doc+SANS_BARRE:doc.slice(0,k)+SANS_BARRE+doc.slice(k);
+      doc=k<0?doc+SANS_BARRE+SANS_TAILLE_PARCOURS:doc.slice(0,k)+SANS_BARRE+SANS_TAILLE_PARCOURS+doc.slice(k);
     }else if(o.genre==='cours'){
-      doc=doc.replace('<head>',()=>'<head>'+REPLI_LECONS);
+      doc=doc.replace('<head>',()=>'<head>'+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}</style>':'')+REPLI_LECONS);
       const k=doc.lastIndexOf('</body>');
-      doc=k<0?doc+SANS_PROGRESSION:doc.slice(0,k)+SANS_PROGRESSION+doc.slice(k);
+      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+doc.slice(k);
     }
     f.srcdoc=doc;
     /* le cadre se glisse sous le cercle de chargement, qui le couvre jusqu'au bout */
@@ -697,6 +725,19 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     try{o.f.contentWindow.postMessage({lvEtat:e},'*');}catch(_){}
   }
 
+  /* la taille du texte changée depuis « Mon compte » pendant qu'un contenu
+     est ouvert : il la reçoit, et se refait si l'agrandissement du site
+     change (au-delà de 125 %) */
+  document.addEventListener('click',e=>{
+    if(!(e.target.closest&&e.target.closest('.ttx-b')))return;
+    setTimeout(()=>{
+      const o=OUVERT;
+      if(!o||!o.f||o.genre==='choix')return;
+      if(o.zoom!==zoomPour(o.genre)){try{o.f.remove();}catch(_){} if(PARC===o)PARC=null; OUVERT=null; montre(o.ancre||'',o.ancre?o.lettre:''); return;}
+      envoieEtat(o);
+    },0);
+  });
+
   /* ── LES MESSAGES DU CADRE ── */
   function copie(t){
     try{ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(()=>vieille(t));return;} }catch(_){}
@@ -725,8 +766,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       if(!o.rendu)return;
       garde('etat',o.id,JSON.stringify(d.lvEtat));
       notePlace(o,d.lvEtat.page,null);
-      const r=rangDe(d.lvEtat,o.genre);
-      if(r>=0&&String(r)!==lLit('taille','_reglages'))garde('taille','_reglages',String(r));
+
       return;
     }
     if(d.lvEtatVoulu){ envoieEtat(o); if(!o.voulu){o.voulu=true;o.rends&&o.rends();} return; }

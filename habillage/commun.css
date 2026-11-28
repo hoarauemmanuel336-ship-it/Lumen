@@ -350,6 +350,10 @@ html body .auth-m-msg{border-radius:0;font-family:var(--h-ui);font-size:13.5px}
 /* rangées de réglages dans le compte */
 html body :is(.ttx-row,.tog-row){margin:12px 0 4px;padding:14px 2px 0;border-top:1px solid var(--h-l1)}
 html body :is(.ttx-lab,.tog-lab){font-family:var(--h-ui);font-size:13.5px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--h-t2)}
+html body .ttx-val{margin-left:6px;color:var(--h-or);font-variant-numeric:tabular-nums}
+/* l'aperçu ne paraît qu'une fois la taille touchée */
+html body .ttx-apercu:not(.vu){display:none}
+html body .ttx-apercu{margin:10px 2px 2px;font-family:var(--h-texte);font-size:calc(17px*var(--lvz,1));line-height:1.5;color:var(--h-t1);text-align:left}
 html:root body .ttx-b{
   min-width:40px;height:32px;padding:0 10px;border:0;border-radius:0;
   font-family:var(--h-ui);font-size:13px;font-weight:600;

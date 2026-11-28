@@ -34,14 +34,6 @@ html body .lit-tete{text-align:center;padding:0 0 36px;border-bottom:1px solid v
 html body .lit-date{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--h-t3);margin:0 0 14px}
 /* la date du jour affiché, entre deux flèches qui mènent à la veille et au
    lendemain ; « Revenir à aujourd'hui » quand on s'en est éloigné */
-html body .lit-nav{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 14px}
-html body .lit-nav .lit-date{margin:0}
-html body .lit-fl{flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:0;background:none;color:var(--h-t3);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s}
-html body .lit-fl:focus-visible{color:var(--h-or);outline:none}
-@media(hover:hover){html body .lit-fl:not(:disabled):hover{color:var(--h-or)}}
-html body .lit-fl:disabled{opacity:.25;cursor:default;color:var(--h-t3)}
-html body .lit-retour{margin:-4px 0 16px}
-html body .lit-retour .med-lien{font-size:15px}
 html body .lit-fete{font-family:var(--h-titre);font-weight:400;font-size:38px;line-height:1.12;color:var(--h-t1);margin:0 auto 16px;max-width:620px;text-wrap:balance}
 html body .lit-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;font-size:16px;color:var(--h-t2);margin:0}
 html body .lit-meta .lit-m-c{display:inline-flex;align-items:center;gap:8px}
@@ -87,9 +79,7 @@ html body .lit-leg{display:flex;align-items:center;gap:8px;padding:4px 0;border:
 html body .lit-leg:is(:hover,:focus-visible){color:var(--h-t1);outline:none}
 html body .lit-ici-leg{display:inline-block;width:2px;height:15px;flex:none;margin:0 3.5px;background:#fff}
 
-html body .lit-av{display:grid;grid-template-columns:9px 92px 1fr auto;align-items:baseline;gap:14px;width:100%;padding:5px 0;border:0;background:none;font:inherit;text-align:left;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
-html body .lit-av:is(:hover,:focus-visible) .lit-av-n{color:var(--h-or)}
-html body .lit-av:focus-visible{outline:none}
+html body .lit-av{display:grid;grid-template-columns:9px 92px 1fr auto;align-items:baseline;gap:14px;width:100%;padding:5px 0;border:0;background:none;font:inherit;text-align:left;color:inherit}
 html body .lit-av .lit-coul{align-self:center}
 html body .lit-av-d{color:var(--h-t3);font-size:15.5px}
 html body .lit-av-n{color:var(--h-t1)}
@@ -246,12 +236,15 @@ html body .ps-zone{margin-top:36px}
 html body .int-sujet{margin:0 0 10px;font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or)}
 html body .int-texte{margin:0 0 34px;font-family:var(--h-texte);font-size:20px;line-height:1.6;color:#fff}
 html body .ps-zone .lv-roue{display:block;margin:0 auto}
-html body .ps-note{margin:0 0 22px;font-family:var(--h-texte);font-size:15.5px;line-height:1.55;color:var(--h-t3)}
+/* le mode d'emploi d'un tableau se lit comme la suite de l'explication :
+   même taille, même blanc ; seules les notes d'une ligne restent petites */
+html body .ps-note{margin:0 0 22px;font-family:var(--h-texte);font-size:18px;line-height:1.65;color:var(--h-t1)}
 html body .ps-ongs{margin-bottom:8px}
 html body .ps-jour{padding:22px 0 18px;border-bottom:1px solid var(--h-l1)}
 html body .ps-jour:last-child{border-bottom:0}
 html body .ps-j{margin:0 0 12px;font-family:var(--h-ui);font-weight:500;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--h-or)}
-html body .ps-jour .ps-note{margin:-4px 0 12px}
+html body .ps-jour .ps-note{margin:0 0 16px}
+html body .ps-zone>.ps-note:first-child{margin-top:-14px}
 html body .ps-off{display:flex;align-items:baseline;gap:16px;padding:4px 0}
 html body .ps-o{flex:0 0 190px;font-family:var(--h-ui);font-size:15.5px;line-height:1.4;color:var(--h-t3)}
 html body .ps-l{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
@@ -270,11 +263,18 @@ html body .dim-m.on .dim-mois svg{transform:rotate(180deg)}
 html body .dim-m:not(.on) .dim-c{display:none}
 html body .dim-c{padding-bottom:8px}
 html body .ps-off.dim-l{padding:12px 0;border-top:1px solid var(--h-l1)}
-html body .ps-off.dim-l .ps-o{flex:0 0 76px}
-@media(max-width:600px){html body .ps-off.dim-l{flex-direction:row;gap:12px;padding:12px 0}html body .ps-off.dim-l .ps-o{flex:0 0 62px;font-size:14.5px}}
+html body .ps-off.dim-l .ps-o{flex:0 0 5em}
+@media(max-width:600px){html body .ps-off.dim-l{flex-direction:row;gap:12px;padding:12px 0}html body .ps-off.dim-l .ps-o{flex:0 0 4.3em;font-size:14.5px}}
 html body .dim-n{font-family:var(--h-ui);font-size:16.5px;line-height:1.4;color:var(--h-t1)}
 html body .dim-av{font-family:var(--h-ui);font-size:15px;font-style:italic;color:var(--h-t3)}
 html body .dim-l .ps-ref{font-size:15.5px;color:var(--h-t2)}
+html body .dim-l .ps-ref.dim-n{font-size:16.5px;color:var(--h-t1)}
+html body .cy-ici .ps-ref.dim-n{color:var(--h-or)}
+html body .ps-off.dim-l .ps-o.sem-d{flex:0 0 9.7em}
+html body .sem-coupe{margin:0;padding:22px 0 10px;border-top:1px solid var(--h-l1);font-family:var(--h-ui);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-t3)}
+html body .sem-suite{margin:14px 0 0;font-size:15.5px;line-height:1.55;color:var(--h-t3)}
+html body .sem-coupe+.ps-off.dim-l{border-top:0}
+@media(max-width:600px){html body .ps-off.dim-l .ps-o.sem-d{flex:0 0 8.8em}}
 /* le tiroir de la Bible s'ouvre par-dessus les pages pleines de l'accueil */
 html body #bp-voile{z-index:1290}
 html body #bp-pan{z-index:1300}
@@ -347,13 +347,16 @@ html body .an-j:focus-visible{outline:none;color:var(--h-or)}
 html body .an-j.an-f span{color:var(--h-or);font-weight:600}
 /* le jour affiché sur l'accueil : un point blanc au-dessus de son numéro, sans cadre */
 html body .an-j.an-vu::before{content:'';position:absolute;top:12%;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#fff}
-html body .an-fetes-t{margin:22px 10px 6px;font-family:var(--h-ui);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--h-t3)}
-html body .an-fete{display:flex;align-items:center;gap:12px;width:100%;padding:9px 10px;border:0;background:none;font-family:var(--h-ui);text-align:left;color:var(--h-t1);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .2s}
-html body .an-fete:focus-visible .an-fete-n{color:var(--h-or)}html body .an-fete:focus-visible{outline:none}
-@media(hover:hover){html body .an-fete:hover .an-fete-n{color:var(--h-or)}}
-html body .an-fete-d{flex:0 0 3.8em;font-size:15px;color:var(--h-t3)}
-html body .an-fete-n{flex:1;min-width:0;font-size:17px;line-height:1.3}
-html body .an-fete-n small{display:block;margin-top:2px;font-size:13.5px;color:var(--h-t3)}
+/* le jour choisi dans le calendrier : sa case légèrement éclairée de crème,
+   sans cadre, et ce qu'il est, sous la grille */
+html body .an-j.an-choisi{background:rgba(239,230,207,.12);border-radius:6px}
+html body .an-j.an-choisi span{color:var(--h-or)}
+html body .an-jour{margin:18px 10px 0;padding:16px 0 4px;border-top:1px solid var(--h-l1)}
+html body .an-jour:empty{display:none}
+html body .an-jour-d{margin:0 0 4px;font-family:var(--h-ui);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--h-t3)}
+html body .an-jour-n{margin:0 0 6px;font-family:var(--h-titre);font-size:26px;line-height:1.2;color:#fff}
+html body .an-jour-m{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 6px;font-family:var(--h-ui);font-size:16px;color:var(--h-t2)}
+html body .an-jour-m .lit-coul{margin-right:7px}
 @media(max-width:720px){
   html body .an-col{padding:64px 18px 64px}
   html body .an-titre{font-size:36px}
@@ -411,3 +414,32 @@ html body .pr-m{display:inline-block;width:1.6em;text-indent:0;color:var(--h-or)
 html body .pr-ave{margin:14px 0 22px;font-family:var(--h-texte);font-style:italic;font-size:17px;line-height:1.6;color:var(--h-t2)}
 html body .pr-or{margin:22px 0 0;font-family:var(--h-texte);font-size:18px;line-height:1.6;color:var(--h-t1)}
 html body .lit-bloc[hidden]{display:none!important}
+
+/* la taille du texte choisie dans « Mon compte » vaut aussi pour les pages
+   pleines de l'accueil (lectures, prières, explications, psautier, année
+   liturgique) et pour le saint du jour ; les très grands titres gardent
+   leur taille */
+html body .lect-intro{font-size:calc(19px*var(--lvz,1))}
+html body .lect-sous{font-size:calc(22px*var(--lvz,1))}
+html body .lect-corps .mot-texte,html body .ps-note{font-size:calc(18px*var(--lvz,1))}
+html body .int-sujet{font-size:calc(14px*var(--lvz,1))}
+html body .int-texte{font-size:calc(20px*var(--lvz,1))}
+html body .ps-o{font-size:calc(15.5px*var(--lvz,1))}
+html body .ps-ref,html body .cy-d,html body .dim-n,html body .dim-l .ps-ref.dim-n{font-size:calc(16.5px*var(--lvz,1))}
+html body .dim-l .ps-ref{font-size:calc(15.5px*var(--lvz,1))}
+html body .dim-av,html body .an-t-d{font-size:calc(15px*var(--lvz,1))}
+html body .an-t-n{font-size:calc(20px*var(--lvz,1))}
+html body .an-t-x,html body .an-jour-m{font-size:calc(16px*var(--lvz,1))}
+html body .an-j{font-size:calc(17px*var(--lvz,1))}
+html body .an-jour-n,html body .saint-nom{font-size:calc(26px*var(--lvz,1))}
+html body .lit-saint-c.replie .saint-nom{font-size:calc(23px*var(--lvz,1))}
+html body .saint-t,html body .pr-intro{font-size:calc(16.5px*var(--lvz,1))}
+html body .pr-l{font-size:calc(19px*var(--lvz,1))}
+html body .pr-ave{font-size:calc(17px*var(--lvz,1))}
+html body .pr-or{font-size:calc(18px*var(--lvz,1))}
+@media(max-width:720px){
+  html body .lit-saint-c.replie .saint-nom{font-size:calc(21px*var(--lvz,1))}
+}
+@media(max-width:600px){
+  html body .ps-o,html body .ps-off.dim-l .ps-o{font-size:calc(14.5px*var(--lvz,1))}
+}

@@ -2943,7 +2943,8 @@ auth.onAuthStateChanged(async u=>{
       <a class="macct-btn" id="macct-notes" href="/bible.html#notes">Mes notes</a>
       <a class="macct-btn" id="macct-signets" href="/bible.html#signets">Mes signets</a>
       </div>
-      <div class="ttx-row"><span class="ttx-lab" id="macct-ttx">Taille du texte</span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
+      <div class="ttx-row"><span class="ttx-lab" id="macct-ttx">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
+      <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
       <div class="tog-row"><span class="tog-lab" id="macct-tog">Onglet Bible à gauche</span><span class="tog-sw" id="tog-bible" role="button" tabindex="0" aria-label="Afficher ou masquer l’onglet Bible"></span></div>
       <button type="button" class="auth-out" id="auth-logout">Déconnexion</button>
     </div>
@@ -2951,10 +2952,10 @@ auth.onAuthStateChanged(async u=>{
 </div>
 <script>
 (function(){
-  var TZ=[0.85,0.925,1,1.08,1.16,1.25];
+  var TZ=[0.85,0.925,1,1.08,1.16,1.25,1.35,1.5];
   function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
   function tzLit(){var v=1;try{v=parseFloat(localStorage.getItem(tzCle())||localStorage.getItem('lv_taille'))||1;}catch(e){}return v;}
-  function tzApplique(v){document.documentElement.style.setProperty('--lvz',v);}
+  function tzApplique(v){document.documentElement.style.setProperty('--lvz',v);var t=Math.round(v*100)+'\u00a0%';[].forEach.call(document.querySelectorAll('.ttx-val'),function(x){x.textContent=t;});}
   /* application au chargement : sans elle, la taille choisie resterait sans
      effet sur cette page tant qu'on ne retouche pas A+ ou A−. */
   tzApplique(tzLit());
@@ -2966,6 +2967,7 @@ auth.onAuthStateChanged(async u=>{
     else{var i=TZ.indexOf(v);if(i<0){i=2;}i+=(d==='1'?1:-1);i=Math.max(0,Math.min(TZ.length-1,i));v=TZ[i];}
     try{localStorage.setItem(tzCle(),String(v));}catch(e2){}
     tzApplique(v);
+    [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});
   });
 })();
 (function(){

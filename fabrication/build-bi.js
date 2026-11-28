@@ -393,6 +393,8 @@ function header(lang) {
       <button class="auth-m-google" id="auth-google"><svg width="17" height="17" viewBox="0 0 18 18"><path fill="#EA4335" d="M9 3.48c1.69 0 2.83.73 3.48 1.34l2.54-2.54C13.46.89 11.43 0 9 0 5.48 0 2.44 2.02.96 4.96l2.91 2.26C4.6 5.05 6.62 3.48 9 3.48z"/><path fill="#FBBC05" d="M17.64 9.2c0-.74-.06-1.28-.19-1.84H9v3.34h4.96c-.1.83-.64 2.08-1.84 2.92l2.84 2.2c1.7-1.57 2.68-3.88 2.68-6.62z"/><path fill="#34A853" d="M3.88 10.78A5.54 5.54 0 0 1 3.58 9c0-.62.11-1.22.29-1.78L.96 4.96A9 9 0 0 0 0 9c0 1.45.35 2.82.96 4.04l2.92-2.26z"/><path fill="#4A90D9" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.84-2.2c-.76.53-1.78.9-3.12.9-2.38 0-4.4-1.57-5.12-3.74L.96 13.04C2.44 15.98 5.48 18 9 18z"/></svg>Continuer avec Google</button>
       <button class="auth-m-link" id="auth-forgot">Mot de passe oublié ?</button>
       <button class="auth-m-link" id="auth-creer">Créer un compte</button>
+      <div class="ttx-row"><span class="ttx-lab">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
+      <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
     </div>
     <div id="auth-in" style="display:none">
       <div class="auth-m-title">Mon compte</div>
@@ -401,7 +403,8 @@ function header(lang) {
       <a class="auth-m-btn" href="/bible.html#notes">Mes notes</a>
       <a class="auth-m-btn" href="/bible.html#signets">Mes signets</a>
       </div>
-      <div class="ttx-row"><span class="ttx-lab">Taille du texte</span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
+      <div class="ttx-row"><span class="ttx-lab">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
+      <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
       <div class="tog-row"><span class="tog-lab">Onglet Bible à gauche</span><span class="tog-sw" id="tog-bible" role="button" tabindex="0" aria-label="Afficher ou masquer l’onglet Bible"></span></div>
       <!-- réservé au compte d'Emmanuel : la page ne l'affiche que si le serveur le reconnaît -->
       <div class="tog-row" id="tog-med-row" style="display:none"><span class="tog-lab">Méditation du jour</span><span class="tog-sw" id="tog-med" role="button" tabindex="0" aria-label="Mettre en pause ou reprendre la méditation du jour"></span></div>
@@ -416,12 +419,18 @@ function footer() {
 }
 
 const AUTH_JS = `(function(){
-  /* taille de lecture : appliquée au chargement, réglée depuis « Mon compte », sans dépendance */
-  var TZ=[0.85,0.925,1,1.08,1.16,1.25];
+  /* taille de lecture : appliquée au chargement, réglée depuis « Mon compte »
+     (connecté ou non), sans dépendance ; de 85 % à 150 %, pour les petits
+     écrans comme pour les yeux fatigués */
+  var TZ=[0.85,0.925,1,1.08,1.16,1.25,1.35,1.5];
   function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
   function tzLit(){var v=1;try{v=parseFloat(localStorage.getItem(tzCle())||localStorage.getItem('lv_taille'))||1;}catch(e){}return v;}
-  function tzApplique(v){document.documentElement.style.setProperty('--lvz',v);}
+  /* la taille choisie se voit aussitôt dans la fenêtre : son pourcentage,
+     et une phrase d'aperçu à la taille des textes à lire */
+  function tzApplique(v){document.documentElement.style.setProperty('--lvz',v);
+    var t=Math.round(v*100)+'\u00a0%';[].forEach.call(document.querySelectorAll('.ttx-val'),function(x){x.textContent=t;});}
   tzApplique(tzLit());
+  document.addEventListener('DOMContentLoaded',function(){tzApplique(tzLit());});
   document.addEventListener('click',function(e){
     var b=e.target.closest?e.target.closest('.ttx-b'):null;
     if(!b)return;
@@ -430,6 +439,7 @@ const AUTH_JS = `(function(){
     else{var i=TZ.indexOf(v);if(i<0){i=2;}i+=(d==='1'?1:-1);i=Math.max(0,Math.min(TZ.length-1,i));v=TZ[i];}
     try{localStorage.setItem(tzCle(),String(v));}catch(e2){}
     tzApplique(v);
+    [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});
   });
 })();
 (function(){

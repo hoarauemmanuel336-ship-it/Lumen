@@ -7,6 +7,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="darkreader-lock"><style>html{color-scheme:dark}@media (prefers-color-scheme:dark){html{color-scheme:dark}}@media (prefers-color-scheme:light){html{color-scheme:dark}}</style>
 <title>Confidentialité et mentions légales · Lumen Veritatis</title>
+<script>/* la taille du texte choisie dans « Mon compte », la même que sur les autres pages */try{var k=(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches)?'lv_taille_mobile':'lv_taille_pc';var v=parseFloat(localStorage.getItem(k)||localStorage.getItem('lv_taille'))||1;document.documentElement.style.setProperty('--lvz',v);}catch(e){}</script>
 <meta name="description" content="Ce que Lumen Veritatis garde de vos données, pourquoi, et comment les supprimer.">
 <link rel="canonical" href="https://lumenveritatis.net/confidentialite.html">
 <link rel="icon" href="/icones/lumen-192.png">
@@ -29,7 +30,7 @@
 :root{--or:#efe6cf;--t1:rgba(255,255,255,.92);--t2:rgba(255,255,255,.78);--t3:rgba(255,255,255,.58);--filet:color-mix(in srgb,#efe6cf 14%,transparent)}
 *{box-sizing:border-box}
 html{background:#000;color-scheme:dark;color:var(--t2);-webkit-text-size-adjust:100%}
-body{margin:0;background:#000;font-family:'Literata',Georgia,serif;font-size:16.5px;line-height:1.6}
+body{margin:0;background:#000;font-family:'Literata',Georgia,serif;font-size:calc(16.5px*var(--lvz,1));line-height:1.6}
 main{max-width:720px;margin:0 auto;padding:28px 22px 80px}
 .retour{display:inline-block;font-family:'EB Garamond',Georgia,serif;font-size:16px;color:var(--or);text-decoration:none;opacity:.85}
 .retour:hover{opacity:1}
@@ -46,7 +47,7 @@ strong{color:var(--t1);font-weight:600}
 a{color:var(--or)}
 .bloc{border-left:1px solid var(--filet);padding:2px 0 2px 16px;margin:0 0 12px}
 .bloc p{margin:0}
-@media (max-width:600px){h1{font-size:33px}h2{font-size:23px}body{font-size:16px}}
+@media (max-width:600px){h1{font-size:33px}h2{font-size:23px}body{font-size:calc(16px*var(--lvz,1))}}
 </style>
 </head>
 <body>

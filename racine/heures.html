@@ -7,6 +7,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="darkreader-lock"><style>html{color-scheme:dark}@media (prefers-color-scheme:dark){html{color-scheme:dark}}@media (prefers-color-scheme:light){html{color-scheme:dark}}</style>
 <title>Liturgie des Heures · Lumen Veritatis</title>
+<script>/* la taille du texte choisie dans « Mon compte », la même que sur les autres pages */try{var k=(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches)?'lv_taille_mobile':'lv_taille_pc';var v=parseFloat(localStorage.getItem(k)||localStorage.getItem('lv_taille'))||1;document.documentElement.style.setProperty('--lvz',v);}catch(e){}</script>
 <meta name="description" content="Prier chaque jour la Liturgie des Heures : office des lectures, laudes, tierce, sexte, none, vêpres et complies.">
 <link rel="canonical" href="https://lumenveritatis.net/heures.html">
 <link rel="icon" href="/icones/lumen-192.png">
@@ -29,7 +30,7 @@
 :root{--or:#efe6cf;--t1:rgba(255,255,255,.92);--t2:rgba(255,255,255,.78);--t3:rgba(255,255,255,.58);--filet:color-mix(in srgb,#efe6cf 14%,transparent)}
 *{box-sizing:border-box}
 html{background:#000;color-scheme:dark;color:var(--t2);-webkit-text-size-adjust:100%}
-body{margin:0;background:#000;font-family:'Literata',Georgia,serif;font-size:17px;line-height:1.55}
+body{margin:0;background:#000;font-family:'Literata',Georgia,serif;font-size:calc(17px*var(--lvz,1));line-height:1.55}
 ::selection{background:color-mix(in srgb,#efe6cf 50%,transparent);color:#000}
 main{max-width:720px;margin:0 auto;padding:28px 22px 80px}
 .retour{display:inline-block;font-family:'EB Garamond',Georgia,serif;font-size:16px;color:var(--or);text-decoration:none;opacity:.85}
@@ -52,7 +53,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
 .partie{margin:26px 0 0}
 .nom{font-family:'EB Garamond',Georgia,serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin:0 0 8px;line-height:1.5}
 .nom .ref{letter-spacing:.04em;text-transform:none;font-size:15px;color:var(--t3);margin-left:10px}
-.sous{font-family:'EB Garamond',Georgia,serif;font-size:17px;font-style:italic;color:var(--t1);margin:-2px 0 8px}
+.sous{font-family:'EB Garamond',Georgia,serif;font-size:calc(17px*var(--lvz,1));font-style:italic;color:var(--t1);margin:-2px 0 8px}
 /* le texte de l'office, justifié aux deux bords comme la Bible du site */
 .texte p{margin:0 0 10px;text-align:justify;hyphens:auto;-webkit-hyphens:auto;color:var(--t1)}
 .texte p:last-child{margin-bottom:0}
@@ -64,7 +65,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
 .source{margin:46px 0 0;padding-top:16px;border-top:1px solid var(--filet);font-family:'EB Garamond',Georgia,serif;font-size:14px;color:var(--t3)}
 .source a{color:var(--or);text-decoration:none;border-bottom:1px solid color-mix(in srgb,#efe6cf 40%,transparent)}
 .source a:hover{border-bottom-color:var(--or)}
-.doux{margin:30px 0 0;font-family:'EB Garamond',Georgia,serif;font-size:17px;font-style:italic;color:var(--t3)}
+.doux{margin:30px 0 0;font-family:'EB Garamond',Georgia,serif;font-size:calc(17px*var(--lvz,1));font-style:italic;color:var(--t3)}
 .attente{display:flex;justify-content:center;padding:70px 0}
 .roue{display:inline-block;width:22px;height:22px;border:1.5px solid color-mix(in srgb,#efe6cf 28%,transparent);border-top-color:var(--or);border-radius:50%;animation:tourne .8s linear infinite}
 @keyframes tourne{to{transform:rotate(360deg)}}
@@ -75,7 +76,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
   .modes{gap:4px 20px}
   .mode{font-size:13px;letter-spacing:.14em;padding-bottom:11px}
   /* la Bible du site passe à 18 px sur téléphone : l'office aussi */
-  body{font-size:18px}
+  body{font-size:calc(18px*var(--lvz,1))}
 }
 </style>
 </head>
