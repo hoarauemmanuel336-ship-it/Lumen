@@ -448,3 +448,7 @@ html body .pr-or{font-size:calc(18px*var(--lvz,1))}
    traits dépassent de leur texte »). */
 html body :is(.lit-ref,.med-lien,.ps-ref,.lit-mot-b,.an-plus u,.saint-plus u){border-bottom:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em;text-decoration-color:color-mix(in srgb,var(--h-or) 40%,transparent);-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:text-decoration-color .25s,color .25s}
 html body :is(.lit-ref,.med-lien,.ps-ref,.lit-mot-b):is(:hover,:focus-visible),html body :is(.an-plus,.saint-plus):is(:hover,:focus-visible) u{text-decoration-color:var(--h-or)}
+/* un mot qui s'explique porte un pointillé léger, le signe habituel d'un mot
+   qui a sa définition ; ce qui ouvre quelque chose (une lecture, un office,
+   l'Angélus, un lien) garde le trait plein */
+html body .lit-mot-b:not(.lit-priere){text-decoration-style:dotted;text-decoration-thickness:1.5px;text-underline-offset:.28em;text-decoration-color:color-mix(in srgb,var(--h-or) 32%,transparent)}
