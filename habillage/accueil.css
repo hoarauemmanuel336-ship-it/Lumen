@@ -316,15 +316,12 @@ html body .an-t-n{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin
 html body .an-t.vise .an-t-n{color:var(--h-or)}
 html body .an-t-ici{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-t3)}
 html body .an-t-d{margin:0 0 10px;font-size:15px;line-height:1.4;color:var(--h-t3)}
-/* l'explication tient en trois lignes ; plus longue, elle s'arrête sur
-   « … Voir plus », posé au bout de la troisième ligne sur un fondu noir.
-   Dépliée, elle finit par « Voir moins », à la suite du texte. */
-html body .an-t-x{position:relative;margin:0;font-family:var(--h-texte);font-size:16px;line-height:1.55;color:var(--h-t2);max-height:calc(1.55em * 3);overflow:hidden;cursor:pointer}
-html body .an-t.ouvert .an-t-x{max-height:none}
+/* l'explication d'un temps est courte : elle s'affiche en entier */
+html body .an-t-x{position:relative;margin:0;font-family:var(--h-texte);font-size:16px;line-height:1.55;color:var(--h-t2)}
+/* « … Voir plus » de la notice du saint du jour */
 html body .an-plus{position:absolute;right:0;bottom:0;padding:0 0 0 2.4em;border:0;background:linear-gradient(90deg,transparent,#000 2.2em);font:inherit;line-height:inherit;color:var(--h-t1);cursor:pointer;-webkit-tap-highlight-color:transparent}
 html body .an-plus u{text-decoration:none;border-bottom:1px solid var(--h-l2);transition:color .25s,border-color .25s}
 html body .an-pts{color:var(--h-t2)}
-html body .an-t.ouvert .an-plus{position:static;padding:0 0 0 .35em;background:none}
 html body .an-plus:focus-visible{outline:none}html body .an-plus:focus-visible u{color:#fff;border-color:var(--h-or)}
 @media(hover:hover){html body .an-plus:hover u{color:#fff;border-color:var(--h-or)}}
 /* le calendrier : le mois entre deux flèches, la grille, puis ses fêtes */

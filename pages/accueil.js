@@ -1257,8 +1257,6 @@
       var t = e.target;
       if (!t.closest) return;
       if (t.closest('.an-x')) { fermeAn(); return; }
-      var x = t.closest('.an-t-x, .an-plus');
-      if (x) { var tp = x.closest('.an-t'); if (tp.querySelector('.an-plus')) basculePlus(tp); return; }
       var o = t.closest('.an-ong');
       if (o) { AN.onglet = o.getAttribute('data-o'); rendAn(); return; }
       var m = t.closest('.an-mois-fl');
@@ -1277,7 +1275,6 @@
     AN.choisi = '';
     rendAn();
     f.classList.add('on');
-    voirPlus();
     document.documentElement.style.overflow = 'hidden';
     var e = f.querySelector('.an-t.vise');
     if (e && e.scrollIntoView) e.scrollIntoView({ block: 'center' });
@@ -1295,27 +1292,9 @@
     });
     c.innerHTML = AN.onglet === 'cal' ? calendrier(AN.mois) : lesTemps();
     f.scrollTop = 0;
-    if (f.classList.contains('on')) voirPlus();
   }
-  /* une explication de plus de trois lignes s'arrête sur « … Voir plus »,
-     posé au bout de la troisième ligne ; dépliée, elle finit par « Voir
-     moins », à la suite du texte */
-  function voirPlus() {
-    [].forEach.call(document.querySelectorAll('.an-vue.on .an-t'), function (tp) {
-      var x = tp.querySelector('.an-t-x');
-      if (!x || tp.querySelector('.an-plus') || x.scrollHeight <= x.clientHeight + 1) return;
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'an-plus';
-      b.innerHTML = '<span class="an-pts">…</span> <u>Voir plus</u>';
-      b.setAttribute('aria-expanded', 'false');
-      x.appendChild(b);
-    });
-  }
-  function basculePlus(tp) {
-    var o = tp.classList.toggle('ouvert'), b = tp.querySelector('.an-plus');
-    b.innerHTML = o ? '<u>Voir moins</u>' : '<span class="an-pts">…</span> <u>Voir plus</u>';
-    b.setAttribute('aria-expanded', o ? 'true' : 'false');
-  }
+  /* les explications des temps sont courtes : elles s'affichent en entier,
+     sans « Voir plus » */
   function lesTemps() {
     var l = tempsDeLAnnee(VU), vise = AN.vise, h = '', kv = cle(VU);
     l.forEach(function (t) {
