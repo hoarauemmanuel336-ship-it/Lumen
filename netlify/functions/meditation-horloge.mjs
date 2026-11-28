@@ -32,6 +32,11 @@ async function nettoie() {
     const d = (f.cle.match(/(\d{4}-\d{2}-\d{2})\.(json|mp3)$/) || [])[1];
     if (d && d < premier) await efface(f.cle);
   }
+  /* les notices du saint ou de la fête du jour suivent le même an */
+  for (const f of await liste('saints/')) {
+    const d = (f.cle.match(/(\d{4}-\d{2}-\d{2})(?:-\d+)?\.(json|jpg|png)$/) || [])[1];
+    if (d && d < premier) await efface(f.cle);
+  }
   const limite = premier;
   const journal = await litJson('journal.json');
   if (journal && (journal.meditations || []).some(m => m.date < limite)) {

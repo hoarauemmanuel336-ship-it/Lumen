@@ -8,7 +8,7 @@
    dans le dépôt, et l'accueil les lit tels quels. On le relance pour
    ajouter des années ou après une mise à jour du calendrier :
      npm i --no-save romcal@3.0.0-dev.144 @romcal/calendar.france@3.0.0-dev.144
-     node fabrication/calendrier-liturgique.mjs 2025 2045
+     node fabrication/calendrier-liturgique.mjs 2025 2100
 
    Chaque jour garde ce que l'accueil affiche, en forme courte :
      n  nom de la célébration principale

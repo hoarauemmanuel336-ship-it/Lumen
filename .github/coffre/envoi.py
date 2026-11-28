@@ -23,6 +23,15 @@ netlify/edge-functions/fichiers.js).
   Avec « texte », seul le texte affiché d'une méditation déjà lue change.
   La fabrique du site la trouve et n'a plus qu'à la faire lire
   (documentation/meditation.md).
+· La notice du saint ou de la fête d'un jour (espèce « saint »), écrite
+  par la tâche du soir (documentation/saints.md), va dans saints/ : un
+  fichier AAAA-MM-JJ.json, d'aujourd'hui à sept jours plus tard (La
+  Réunion), avec une notice par saint ou fête du jour ; quand une notice
+  nomme une image de Commons (« image » : « File:… »), le robot la
+  télécharge et la range à côté (AAAA-MM-JJ-1.jpg pour la première notice,
+  -2 pour la deuxième…), et inscrit dans la notice l'auteur, la licence
+  et la page de l'image lus chez Commons. Une notice déjà rangée se
+  remplace.
 · Une entrée « meditation-efface », sans fichier, efface du coffre les
   méditations des jours qu'elle nomme (« jours »), leur voix et leurs
   essais compris, et les retire du journal : elle sert quand Emmanuel
@@ -115,6 +124,39 @@ def texte_corrige(f, nom):
         sys.exit(f'« {nom} » : le moment de chaque mot ne suit pas le texte affiché.')
 
 
+def saint_verifie(f, nom):
+    """la notice d'un jour : sa date, ses notices, et l'image choisie,
+    téléchargée et créditée par le robot"""
+    m = re.fullmatch(r'(\d{4}-\d{2}-\d{2})\.json', nom)
+    if not m:
+        sys.exit(f'« {nom} » : une notice se nomme AAAA-MM-JJ.json.')
+    reunion = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=4))).date()
+    jour = datetime.date.fromisoformat(m.group(1))
+    if not (reunion <= jour <= reunion + datetime.timedelta(days=7)):
+        sys.exit(f'« {nom} » : la notice doit être d’aujourd’hui à sept jours plus tard (La Réunion).')
+    d = json.load(open(f, encoding='utf-8'))
+    if d.get('date') != m.group(1):
+        sys.exit(f'« {nom} » : la date du fichier et celle de son contenu diffèrent.')
+    if d.get('genre') not in ('saint', 'fete'):
+        sys.exit(f'« {nom} » : « genre » vaut « saint » ou « fete ».')
+    notices = d.get('notices') or []
+    if not notices or any(not str(n.get('nom', '')).strip() or not str(n.get('texte', '')).strip() for n in notices):
+        sys.exit(f'« {nom} » : chaque notice a son « nom » et son « texte ».')
+    places = []
+    for i, n in enumerate(notices, 1):
+        titre = n.pop('image', None)
+        if not titre:
+            continue
+        from commons import image
+        base = os.path.join(tempfile.mkdtemp(), f'{m.group(1)}-{i}')
+        ext, credit = image(titre, base)
+        n['image'] = dict(credit, fichier=f'{m.group(1)}-{i}{ext}')
+        places.append((base + ext, f'saints/{m.group(1)}-{i}{ext}'))
+    json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
+    places.insert(0, (f, f'saints/{nom}'))
+    return places
+
+
 def meditation_verifiee(f, nom, remplacer=False, relire=False):
     """une méditation préparée n'entre que complète, pour aujourd'hui ou
     demain, et si le jour n'a pas déjà la sienne. « remplacer » corrige une
@@ -186,6 +228,8 @@ def main():
             catalogue = catalogue or json.load(open('articles/articles.json', encoding='utf-8'))
             article_verifie(nom, catalogue)
             places.append((f, f'articles/{nom}'))
+        elif espece == 'saint':
+            places += saint_verifie(f, nom)
         elif espece == 'meditation' and e.get('texte'):
             texte_corrige(f, nom)
             places.append((f, f'meditations/{nom}'))
@@ -196,7 +240,7 @@ def main():
             if e.get('prolonger'):
                 prolonge = (datetime.date.fromisoformat(nom[:10]) + datetime.timedelta(days=1)).isoformat()
         else:
-            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « article » ou « meditation »)')
+            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « article », « meditation » ou « saint »)')
     for j in effaces:
         for cle in (f'meditations/{j}.json', f'meditations/{j}.mp3', f'meditations/essais/{j}.json'):
             if existe(cle):
@@ -231,6 +275,10 @@ def main():
             json.dump(reglages, open(r, 'w', encoding='utf-8'), ensure_ascii=False)
             places.append((r, 'meditations/reglages.json'))
     for f, cle in places:
+        if cle.startswith('saints/'):
+            envoie(f, cle, 'application/json' if cle.endswith('.json') else 'image/png' if cle.endswith('.png') else 'image/jpeg')
+            print(f'{os.path.basename(f)} → {cle}')
+            continue
         if cle.startswith('meditations/'):
             envoie(f, cle, 'application/json')
             print(f'{os.path.basename(f)} → {cle}')

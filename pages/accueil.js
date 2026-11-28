@@ -43,10 +43,17 @@
 
   function charge(an) {
     if (ANNEES[an]) return Promise.resolve();
-    return fetch('/liturgie/' + an + '.json').then(function (r) {
+    return Promise.all([fetch('/liturgie/' + an + '.json').then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
-    }).then(function (d) { ANNEES[an] = d; }).catch(function () { ANNEES[an] = null; });
+    }).then(function (d) { ANNEES[an] = d; }).catch(function () { ANNEES[an] = null; }),
+    /* une année sans liste d'intentions laisse seulement la ligne de côté */
+    fetch('/api/intentions/' + an).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (d) {
+      Object.keys(d.mois || {}).forEach(function (m) { INTENTIONS[an + '-' + m] = d.mois[m]; });
+    }).catch(function () {})]);
   }
 
   /* ───────── Ce que dit le temps ───────── */
@@ -76,7 +83,7 @@
     if (d.getDay() === 0) return true;
     return /^Ascension|^Assomption|^Tous les Saints|^Nativité du Seigneur/.test(j.n);
   }
-  function viePratique(d, j) {
+  function viePratique(d, j, auj) {
     var l = [];
     if (obligation(d, j)) l.push(d.getDay() === 0 && !/^Nativité|^Assomption|^Tous les Saints/.test(j.n)
       ? 'Messe dominicale, jour d’obligation'
@@ -84,7 +91,7 @@
     if (/^Mercredi des Cendres/.test(j.n) || /^Vendredi Saint/.test(j.n)) l.push('Jeûne et abstinence');
     else if (d.getDay() === 5 && j.r !== 'S') l.push(j.s === 'CA' ? 'Vendredi de Carême : abstinence' : 'Vendredi : jour de pénitence');
     var dem = plus(d, 1), jd = jour(dem);
-    if (jd && obligation(dem, jd) && dem.getDay() !== 0) l.push('Demain, fête d’obligation : ' + jd.n + ' (messe possible dès ce soir)');
+    if (jd && obligation(dem, jd) && dem.getDay() !== 0) l.push(auj ? 'Demain, fête d’obligation : ' + jd.n + ' (messe possible dès ce soir)' : 'Le lendemain, fête d’obligation : ' + jd.n + ' (messe possible dès le soir)');
     if (!l.length) l.push('Ni obligation, ni jeûne, ni abstinence');
     return l;
   }
@@ -122,7 +129,7 @@
     if (!jour(deb) || !jour(fin)) return null;
     return { deb: deb, fin: fin };
   }
-  function frise(d) {
+  function frise(d, auj) {
     var b = bornesAnnee(d);
     if (!b) return '';
     var total = Math.round((b.fin - b.deb) / 864e5), segs = [], cur = null, x = b.deb, i;
@@ -132,7 +139,10 @@
       cur.n++;
     }
     var pos = Math.round((d - b.deb) / 864e5);
+    /* toute la frise s'ouvre d'un toucher sur la fenêtre de l'année (voir
+       « La fenêtre de l'année ») : la viser au jour près est inutile */
     var h = '<div class="lit-frise">';
+    h += '<button type="button" class="lit-zone" aria-label="L’année liturgique : les temps et le calendrier"></button>';
     h += '<div class="lit-bande" role="img" aria-label="L’année liturgique, du premier dimanche de l’Avent au suivant">';
     segs.forEach(function (s) {
       h += '<span class="lit-seg lit-c-' + COUL_TEMPS[s.s] + '" style="left:' + (s.i / total * 100) + '%;width:' + (s.n / total * 100) + '%"></span>';
@@ -160,9 +170,9 @@
     h += '</div>';
     var LEGENDE = [['P', 'Avent, Carême'], ['B', 'Noël, Temps pascal'], ['V', 'Temps ordinaire'], ['R', 'Triduum pascal']];
     h += '<ul class="lit-legende">';
-    LEGENDE.forEach(function (l) { h += '<li><span class="lit-coul lit-c-' + l[0] + '" aria-hidden="true"></span>' + l[1] + '</li>'; });
-    /* le trait blanc posé sur la frise marque le jour présent : la légende le nomme */
-    h += '<li><span class="lit-ici-leg" aria-hidden="true"></span>Aujourd’hui</li>';
+    LEGENDE.forEach(function (l) { h += '<li><button type="button" class="lit-leg" data-c="' + l[0] + '"><span class="lit-coul lit-c-' + l[0] + '" aria-hidden="true"></span>' + l[1] + '</button></li>'; });
+    /* le trait blanc posé sur la frise marque le jour affiché : la légende le nomme */
+    h += '<li><button type="button" class="lit-leg" data-c="ici"><span class="lit-ici-leg" aria-hidden="true"></span>' + (auj ? 'Aujourd’hui' : 'Jour affiché') + '</button></li>';
     h += '</ul></div>';
     return h;
   }
@@ -238,7 +248,7 @@
       return r.json();
     }).then(function (dd) {
       if (!dd || !dd.lectures || !dd.lectures.length) throw new Error('vide');
-      try { localStorage.setItem('lv_liturgie', JSON.stringify(dd)); } catch (_) {}
+      if (k === cle(new Date())) { try { localStorage.setItem('lv_liturgie', JSON.stringify(dd)); } catch (_) {} }
       montreLectures(z, dd);
     }).catch(function () {
       z.innerHTML = '<p class="lit-doux">Les lectures n’ont pas pu être chargées.</p>';
@@ -368,6 +378,53 @@
       c.appendChild(d);
     });
     c.appendChild(enBible(l.texte));
+    f.querySelector('.lect-source').textContent = 'Traduction liturgique officielle (AELF).';
+    typoTexte(f);
+    f.classList.add('on');
+    f.scrollTop = 0;
+    document.documentElement.style.overflow = 'hidden';
+    f.querySelector('.lect-x').focus();
+  }
+  /* ── l'Angélus, ou la Reine du ciel au Temps pascal ──
+     Un appui sur son nom, dans « Prière des heures », ouvre la prière en
+     pleine page, comme une lecture : ce qu'elle est et quand on la dit,
+     puis son texte entier, celui en usage dans l'Église de France, pour
+     la dire sur place. */
+  var AVE = 'Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort. Amen.';
+  var PRIERES = {
+    angelus: {
+      titre: 'L’Angélus',
+      intro: 'L’Angélus fait mémoire de l’Incarnation : l’annonce de l’ange à Marie et le Fils de Dieu fait homme. On le dit trois fois par jour, le matin, à midi et le soir, traditionnellement au son des cloches. Son nom vient de son premier mot en latin, *Angelus*, « l’ange ». Les lignes marquées ℣, les versets, sont dites par celui qui mène la prière, et celles marquées ℟, les répons, par tous ; seul, on les dit à la suite.',
+      texte: [['v', 'L’ange du Seigneur apporta l’annonce à Marie,'], ['r', 'Et elle conçut du Saint-Esprit.'], ['ave'],
+        ['v', 'Voici la servante du Seigneur,'], ['r', 'Qu’il me soit fait selon ta parole.'], ['ave'],
+        ['v', 'Et le Verbe s’est fait chair,'], ['r', 'Et il a habité parmi nous.'], ['ave'],
+        ['v', 'Priez pour nous, sainte Mère de Dieu,'], ['r', 'Afin que nous soyons rendus dignes des promesses du Christ.'],
+        ['or', 'Prions. Que ta grâce, Seigneur notre Père, se répande en nos cœurs : par le message de l’ange, tu nous as fait connaître l’incarnation de ton Fils bien-aimé ; conduis-nous, par sa passion et par sa croix, jusqu’à la gloire de la résurrection. Par Jésus, le Christ, notre Seigneur. Amen.']]
+    },
+    regina: {
+      titre: 'Reine du ciel',
+      intro: 'Au Temps pascal, de Pâques à la Pentecôte, cette prière de joie pour la Résurrection remplace l’Angélus, le matin, à midi et le soir. En latin, elle commence par *Regina caeli*, « Reine du ciel ». Les lignes marquées ℣, les versets, sont dites par celui qui mène la prière, et celles marquées ℟, les répons, par tous ; seul, on les dit à la suite.',
+      texte: [['l', 'Reine du ciel, réjouis-toi, alléluia !'], ['l', 'Car celui que tu as mérité de porter, alléluia !'], ['l', 'Est ressuscité comme il l’avait dit, alléluia !'], ['l', 'Prie Dieu pour nous, alléluia !'],
+        ['v', 'Sois heureuse et réjouis-toi, Vierge Marie, alléluia !'], ['r', 'Car le Seigneur est vraiment ressuscité, alléluia !'],
+        ['or', 'Prions. Dieu qui as donné la joie au monde par la résurrection de ton Fils, notre Seigneur Jésus Christ, accorde-nous, par sa Mère, la Vierge Marie, de parvenir aux joies de la vie éternelle. Par le Christ, notre Seigneur. Amen.']]
+    }
+  };
+  function ouvrePriere(pascal) {
+    var p = PRIERES[pascal ? 'regina' : 'angelus'], f = fenLecture(), c = f.querySelector('.lect-corps');
+    f.querySelector('.lect-sur').textContent = 'Prière';
+    f.querySelector('.lect-titre').textContent = p.titre;
+    f.querySelector('.lect-vv').textContent = 'matin, midi et soir';
+    var em = function (s) { return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>'); };
+    /* les signes ℣ et ℟, usuels dans les livres de prière, s'expliquent dans
+       la présentation de la prière */
+    var h = '<p class="pr-intro">' + em(p.intro) + '</p>';
+    p.texte.forEach(function (x) {
+      if (x[0] === 'ave') h += '<p class="pr-ave">' + esc(AVE) + '</p>';
+      else if (x[0] === 'or') h += '<p class="pr-or">' + esc(x[1]) + '</p>';
+      else h += '<p class="pr-l">' + (x[0] === 'l' ? '' : '<span class="pr-m">' + (x[0] === 'v' ? '℣' : '℟') + '</span>') + esc(x[1]) + '</p>';
+    });
+    c.innerHTML = h;
+    f.querySelector('.lect-source').textContent = 'Texte en usage dans l’Église de France.';
     typoTexte(f);
     f.classList.add('on');
     f.scrollTop = 0;
@@ -740,48 +797,492 @@
     return '<section class="lit-bloc"><h2 class="lit-titre">' + titre + '</h2><div class="lit-corps' + (id ? ' ' + id : '') + '">' + corps + '</div></section>';
   }
 
-  function affiche() {
-    var d = new Date(); d = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  /* ───────── Les mots à expliquer ─────────
+     Ce que le lecteur qui découvre la liturgie ne connaît pas (le rang et
+     la couleur du jour, les années A, B, C, paire et impaire, le
+     psautier, le jeûne et l'abstinence, l'intention du pape) se souligne
+     et s'explique d'un appui, en pleine page. */
+  var MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  /* L'intention que le pape confie chaque mois à l'Église : son intitulé,
+     sur la ligne de l'accueil, et sa phrase entière, en tête de la page
+     qu'ouvre « Intention du pape », l'un et l'autre entre guillemets, car ce
+     sont les mots du pape. Les textes officiels en français de son
+     Réseau mondial de prière arrivent par /api/intentions/AAAA, que le
+     robot du coffre tient à jour seul, chaque année
+     (.github/coffre/intentions.py) ; charge() les range ici, par mois. */
+  var INTENTIONS = {};
+  var MOTS = {
+    'rang:Solennité': 'Le plus haut rang des célébrations : les plus grandes fêtes de l’année, comme Noël, Pâques ou l’Assomption.',
+    'rang:Fête': 'Le deuxième rang des célébrations, après les solennités : par exemple les apôtres, ou certaines fêtes du Christ et de la Vierge.',
+    'rang:Mémoire': 'Un saint que toute l’Église fête ce jour-là, plus simplement qu’une fête.',
+    'rang:Mémoire facultative': 'Un saint que chaque prêtre ou chaque communauté est libre de fêter ce jour-là.',
+    'rang:Férie': 'Un jour de semaine sans fête particulière : la messe et les offices sont ceux du temps liturgique.',
+    'rang:Dimanche': 'Le jour de la Résurrection du Christ, la plus ancienne des fêtes chrétiennes, où les catholiques participent à la messe.',
+    couleur: 'La couleur des vêtements du prêtre à la messe, qui dit le sens du jour : le vert pour le Temps ordinaire, le violet pour l’attente et la pénitence, le blanc pour les fêtes du Christ, de la Vierge et des saints, le rouge pour la Passion, l’Esprit Saint et les martyrs, et le rose pour deux dimanches de joie, en Avent et en Carême.',
+    psautier: function (j, auj) { return 'Les 150 psaumes sont répartis sur un cycle de quatre semaines, qui recommence sans cesse : ' + (auj ? 'cette semaine' : 'cette semaine-là') + ', les offices prennent les psaumes de la ' + ord(j.p) + ' semaine.'; },
+    dimanches: function (j) { return 'Les lectures du dimanche suivent un cycle de trois ans. L’année A lit surtout l’Évangile selon saint Matthieu, l’année B celui de saint Marc, l’année C celui de saint Luc ; celui de saint Jean revient chaque année, surtout en Carême et au Temps pascal. L’année liturgique en cours est l’année ' + j.a + '.'; },
+    semaine: function (j) { return 'En semaine, la première lecture de la messe suit un cycle de deux ans, les années paires et les années impaires ; l’Évangile, lui, revient chaque année. L’année liturgique en cours est une année ' + (j.b === 2 ? 'paire' : 'impaire') + '.'; },
+    obligation: 'Les catholiques sont tenus de participer à la messe ce jour-là ; la messe anticipée, la veille au soir, compte aussi. En France, en plus des dimanches, ce sont Noël, l’Ascension, l’Assomption et la Toussaint.',
+    jeune: 'Le jeûne : un seul vrai repas dans la journée, avec au besoin un peu de nourriture le matin et le soir, de 18 à 59 ans. L’abstinence : pas de viande, dès 14 ans. Les malades en sont dispensés.',
+    careme: 'Les vendredis de Carême, en mémoire de la mort du Christ, on s’abstient de viande, dès 14 ans.',
+    penitence: 'Chaque vendredi, en mémoire de la mort du Christ, l’Église demande un acte de pénitence : s’abstenir de viande, ou un autre effort, comme une prière ou un partage.',
+    intention: 'Chaque mois, le pape confie à toute l’Église une intention de prière, que reprend son Réseau mondial de prière. Beaucoup de catholiques la portent dans leur prière du mois.'
+  };
+  function exBtn(label, k) { return '<button type="button" class="lit-mot-b" data-ex="' + esc(k) + '" aria-haspopup="dialog">' + label + '</button>'; }
+  function cleVie(x) {
+    if (/obligation/.test(x) && !/^Ni /.test(x)) return 'obligation';
+    if (/^Jeûne/.test(x)) return 'jeune';
+    if (/Carême : abstinence/.test(x)) return 'careme';
+    if (/pénitence/.test(x)) return 'penitence';
+    return '';
+  }
+  /* une explication s'ouvre en pleine page, comme une lecture ou l'Angélus,
+     sans cadre : l'accueil ne la montre pas directement (Emmanuel : « pas
+     directement sur l'accueil », « arrête avec les cadres ») */
+  var TITRES_MOTS = {
+    couleur: 'La couleur liturgique', psautier: 'Le psautier', dimanches: 'Les années A, B et C',
+    semaine: 'Les années paires et impaires', obligation: 'Le jour d’obligation',
+    jeune: 'Le jeûne et l’abstinence', careme: 'L’abstinence de Carême',
+    penitence: 'Le vendredi, jour de pénitence', intention: 'L’intention du pape'
+  };
+  function montreExpl(b) {
+    var k = b.getAttribute('data-ex'), e = MOTS[k], j = jour(VU);
+    if (!e) return;
+    var f = fenLecture(), c = f.querySelector('.lect-corps');
+    f.querySelector('.lect-sur').textContent = 'En quelques mots';
+    f.querySelector('.lect-titre').textContent = typo(k.indexOf('rang:') === 0 ? k.slice(5) : (TITRES_MOTS[k] || b.textContent));
+    f.querySelector('.lect-vv').textContent = '';
+    var t = esc(typo(typeof e === 'function' ? e(j, cle(VU) === cle(new Date())) : e)).replace(/&lt;(\/?)sup&gt;/g, '<$1sup>');
+    /* l'intention du mois affiché vient en tête, avant ce qu'est une intention */
+    var it = k === 'intention' ? INTENTIONS[cle(VU).slice(0, 7)] : null;
+    if (it) f.querySelector('.lect-vv').textContent = cap(MOIS[VU.getMonth()]) + ' ' + VU.getFullYear();
+    c.innerHTML = (it ? '<p class="int-sujet">' + esc(typo(cap(it[0]))) + '</p><p class="int-texte">«' + NB + esc(typo(it[1])) + NB + '»</p>' : '') + '<p class="mot-texte">' + t + '</p>' + (k === 'psautier' ? '<div class="ps-zone"><span class="lv-roue petite" role="status" aria-label="Chargement"></span></div>' : '');
+    if (k === 'psautier') psautier(f, c.querySelector('.ps-zone'), j && j.p ? j.p - 1 : 0);
+    f.querySelector('.lect-source').textContent = it ? 'Texte officiel du Réseau mondial de prière du pape.' : '';
+    f.classList.add('on');
+    f.scrollTop = 0;
+    document.documentElement.style.overflow = 'hidden';
+    f.querySelector('.lect-x').focus();
+  }
+
+  /* ── le psautier entier, sous son explication ──
+     Les quatre semaines, une par onglet, la semaine du jour affiché ouverte
+     d'emblée ; pour chaque jour, les psaumes et cantiques de chaque office,
+     et les complies à part, qui reviennent chaque semaine. La liste vient de
+     l'AELF (contenu/liturgie/psautier.json). Les psaumes portent le numéro
+     de la liturgie et, entre parenthèses, celui de la Bible du site quand il
+     diffère ; un appui ouvre le psaume dans le tiroir de la Bible. */
+  var PSAUTIER = null;
+  var JOURS_PS = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
+  var OFFICES_PS = [['v1', 'Premières vêpres, le samedi soir'], ['l', 'Office des lectures'], ['la', 'Laudes'], ['m', 'Milieu du jour'], ['v', 'Vêpres']];
+  var ROM_PS = ['I', 'II', 'III', 'IV'];
+  function psItems(l) {
+    return l.map(function (x) { return '<button type="button" class="ps-ref" data-ref="' + esc(x[1]) + '">' + esc(typo(x[0])) + '</button>'; }).join('');
+  }
+  function psSemaine(sem) {
+    var h = '';
+    PSAUTIER.s[sem].forEach(function (j, w) {
+      h += '<section class="ps-jour"><h3 class="ps-j">' + JOURS_PS[w] + '</h3>';
+      OFFICES_PS.forEach(function (o) {
+        if (j[o[0]]) h += '<div class="ps-off"><span class="ps-o">' + esc(o[1]) + '</span><span class="ps-l">' + psItems(j[o[0]]) + '</span></div>';
+      });
+      h += '</section>';
+    });
+    h += '<section class="ps-jour"><h3 class="ps-j">Complies</h3><p class="ps-note">' + esc(typo('Les complies, prière du soir avant le coucher, suivent un cycle d’une semaine : les mêmes reviennent chaque semaine.')) + '</p>';
+    PSAUTIER.c.forEach(function (l, w) {
+      h += '<div class="ps-off"><span class="ps-o">' + JOURS_PS[w] + '</span><span class="ps-l">' + psItems(l) + '</span></div>';
+    });
+    return h + '</section>';
+  }
+  function psRend(z, sem) {
+    var h = '<p class="ps-note">' + esc(typo('Les psaumes portent le numéro de la liturgie, et entre parenthèses celui de la Bible du site quand il diffère. Les fêtes et les solennités ont leurs propres psaumes.')) + '</p><div class="an-ongs ps-ongs" role="tablist">';
+    ROM_PS.forEach(function (r, i) { h += '<button type="button" class="an-ong ps-ong' + (i === sem ? ' on' : '') + '" role="tab" aria-selected="' + (i === sem) + '" data-sem="' + i + '" aria-label="Semaine ' + r + '"><span class="ps-sm">Semaine </span>' + r + '</button>'; });
+    z.innerHTML = h + '</div><div class="ps-sem">' + psSemaine(sem) + '</div>';
+  }
+  function psautier(f, z, sem) {
+    if (!f.getAttribute('data-ps')) {
+      f.setAttribute('data-ps', '1');
+      f.addEventListener('click', function (e) {
+        var t = e.target.closest ? e.target : null;
+        if (!t) return;
+        var o = t.closest('.ps-ong');
+        if (o) {
+          var zz = o.closest('.ps-zone'), i = +o.getAttribute('data-sem');
+          [].forEach.call(zz.querySelectorAll('.ps-ong'), function (b) { var on = b === o; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+          zz.querySelector('.ps-sem').innerHTML = psSemaine(i);
+          return;
+        }
+        var r = t.closest('.ps-ref');
+        if (r && window.LVBible && window.LVBible.ouvre) window.LVBible.ouvre(r.getAttribute('data-ref'));
+      });
+    }
+    (PSAUTIER ? Promise.resolve() : fetch('/liturgie/psautier.json').then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (d) { PSAUTIER = d; })).then(function () { psRend(z, sem); }).catch(function () {
+      z.innerHTML = '<p class="lit-doux">Le psautier n’a pas pu être chargé.</p>';
+    });
+  }
+
+  /* ───────── Le jour affiché ─────────
+     L'accueil s'ouvre sur aujourd'hui. Les flèches autour de la date, le
+     calendrier de la fenêtre de l'année et « À venir » mènent à un autre
+     jour : célébration, couleur, lectures, offices et frise sont alors
+     ceux de ce jour, et « Revenir à aujourd'hui » ramène au jour présent.
+     La méditation reste celle du jour, sans s'interrompre si elle se fait
+     entendre : les jours passés se retrouvent dans les méditations
+     précédentes. On va aussi loin que le calendrier chargé (l'année
+     civile d'avant, celle-ci et la suivante). */
+  var VU = null, MEDSEC = null;
+  var fmtAv = new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' });
+  function ecart(d) { var t = new Date(); t = new Date(t.getFullYear(), t.getMonth(), t.getDate()); return Math.round((d - t) / 864e5); }
+  function quandRel(n) {
+    if (n === 0) return 'aujourd’hui';
+    if (n === 1) return 'demain';
+    if (n === -1) return 'hier';
+    return n > 0 ? 'dans ' + n + NB + 'jours' : 'il y a ' + (-n) + NB + 'jours';
+  }
+  function affiche(d) {
+    var t = new Date(); t = new Date(t.getFullYear(), t.getMonth(), t.getDate());
+    d = d && jour(d) ? d : t;
+    VU = d;
+    var auj = cle(d) === cle(t);
     var j = jour(d);
     if (!j) { Z.innerHTML = ''; return; }
+    var av = jour(plus(d, -1)), ap = jour(plus(d, 1));
     var h = '<div class="lit-tete">';
-    h += '<p class="lit-date">' + esc(cap(fmtLong.format(d))) + '</p>';
+    h += '<div class="lit-nav">'
+      + '<button type="button" class="lit-fl" data-va="-1" aria-label="Jour précédent"' + (av ? '' : ' disabled') + '>' + IC_PREC + '</button>'
+      + '<p class="lit-date">' + esc(cap(fmtLong.format(d))) + '</p>'
+      + '<button type="button" class="lit-fl" data-va="1" aria-label="Jour suivant"' + (ap ? '' : ' disabled') + '>' + IC_SUIV + '</button></div>';
+    if (!auj) h += '<p class="lit-retour"><button type="button" class="med-lien lit-auj">Revenir à aujourd’hui</button></p>';
     h += '<h2 class="lit-fete">' + esc(typo(j.n)) + '</h2>';
     var rg = rangDe(j.n, j.r, 0);
-    h += '<p class="lit-meta">' + (rg ? '<span>' + rg + '</span>' : '') + '<span class="lit-m-c">' + pastille(j.c) + COUL[j.c] + '</span><span>' + dansLeTemps(j) + '</span></p>';
+    h += '<p class="lit-meta">' + (rg ? '<span>' + exBtn(rg, 'rang:' + rg) + '</span>' : '') + '<span class="lit-m-c">' + pastille(j.c) + exBtn(COUL[j.c], 'couleur') + '</span><span>' + dansLeTemps(j) + '</span></p>';
     (j.x || []).forEach(function (x) {
       h += '<p class="lit-aussi">' + pastille(x[2]) + '<span class="lit-aussi-r">' + (rangDe(x[0], x[1], x[3]) || 'Aussi') + NB + ':</span> ' + esc(typo(x[0])) + '</p>';
     });
     h += '</div>';
+    h += '<section class="lit-bloc lit-saint" hidden></section>';
 
-    h += '<section class="lit-bloc"><div class="med-tete"><h2 class="lit-titre">Méditation du jour</h2>'
+    h += MEDSEC ? '<div class="lit-med-place"></div>'
+      : '<section class="lit-bloc lit-bloc-med"><div class="med-tete"><h2 class="lit-titre">Méditation du jour</h2>'
       + '<button type="button" class="med-lien med-avant" hidden>Les méditations précédentes</button></div>'
       + '<div class="lit-corps lit-medit"></div></section>';
     h += bloc('Lectures de la messe', '', 'lit-lect');
-    h += bloc('Aujourd’hui dans l’Église', viePratique(d, j).map(function (t) { return '<p class="lit-pt">' + esc(typo(t)) + '</p>'; }).join(''));
+    var intent = INTENTIONS[cle(d).slice(0, 7)];
+    h += bloc(auj ? 'Aujourd’hui dans l’Église' : 'Ce jour-là dans l’Église', viePratique(d, j, auj).map(function (x) {
+      var k = cleVie(x);
+      return k ? '<p class="lit-pt">' + exBtn(esc(typo(x)), k) + '</p>' : '<p class="lit-pt">' + esc(typo(x)) + '</p>';
+    }).join('') + (intent ? '<p class="lit-pt">' + exBtn('Intention du pape', 'intention') + ' pour ' + esc(MOIS[d.getMonth()]) + NB + ': «' + NB + esc(typo(intent[0])) + NB + '»</p>' : ''));
+    /* un autre jour : l'heure présente n'a pas de sens, la page des
+       offices s'ouvre sur ce jour-là */
     var hh = heure(j);
     h += '<section class="lit-bloc"><div class="med-tete"><h2 class="lit-titre">Prière des heures</h2>'
-      + '<a class="med-lien med-offices" href="/heures.html">Tous les offices du jour</a></div>'
+      + '<a class="med-lien med-offices" href="/heures.html' + (auj ? '' : '?jour=' + cle(d)) + '">' + (auj ? 'Tous les offices du jour' : 'Tous les offices de ce jour') + '</a></div>'
       + '<div class="lit-corps lit-heure">'
-      + ligne(hh[0][0], lienOffice(hh[0][1])) + ligne(hh[1][0], hh[1][1])
-      + (j.p ? ligne('Psautier', ord(j.p) + ' semaine') : '') + '</div></section>';
-    h += bloc('Année liturgique',
-      ligne('Dimanches', 'année ' + esc(j.a)) +
-      ligne('Semaine', 'année ' + (j.b === 2 ? 'paire' : 'impaire')) +
-      frise(d));
+      + (auj ? ligne(hh[0][0], lienOffice(hh[0][1])) + ligne('<button type="button" class="lit-mot-b lit-priere">' + hh[1][0] + '</button>', hh[1][1]) : '')
+      + (j.p ? ligne(exBtn('Psautier', 'psautier'), ord(j.p) + ' semaine') : '') + '</div></section>';
+    /* le calendrier s'ouvre aussi par un lien en tête du bloc, pour qui ne
+       pense pas à toucher la frise */
+    h += '<section class="lit-bloc"><div class="med-tete"><h2 class="lit-titre">Année liturgique</h2>'
+      + '<button type="button" class="med-lien lit-cal">Le calendrier</button></div><div class="lit-corps">' +
+      ligne(exBtn('Dimanches', 'dimanches'), 'année ' + esc(j.a)) +
+      ligne(exBtn('Semaine', 'semaine'), 'année ' + (j.b === 2 ? 'paire' : 'impaire')) +
+      frise(d, auj) + '</div></section>';
     h += bloc('À venir', aVenir(d).map(function (v) {
-      return '<div class="lit-av">' + pastille(v.j.c) + '<span class="lit-av-d">' + esc(fmtCourt.format(v.d)) + '</span><span class="lit-av-n">' + esc(typo(v.j.n)) +
-        '</span><span class="lit-av-q">' + (v.n === 1 ? 'demain' : 'dans ' + v.n + NB + 'jours') + '</span></div>';
+      return '<button type="button" class="lit-av" data-jour="' + cle(v.d) + '">' + pastille(v.j.c) + '<span class="lit-av-d">' + esc(fmtAv.format(v.d)) + '</span><span class="lit-av-n">' + esc(typo(v.j.n)) +
+        '</span><span class="lit-av-q">' + quandRel(ecart(v.d)) + '</span></button>';
     }).join(''));
     Z.innerHTML = h;
-    Z.setAttribute('data-jour', cle(d));
+    Z.setAttribute('data-jour', cle(t));
+    Z.setAttribute('data-vu', cle(d));
     lectures(d);
-    meditation();
+    saint(d, auj);
+    if (MEDSEC) { var pl = Z.querySelector('.lit-med-place'); if (pl) pl.parentNode.replaceChild(MEDSEC, pl); }
+    else { MEDSEC = Z.querySelector('.lit-bloc-med'); meditation(); }
+  }
+  /* ── le saint ou la fête du jour ──
+     Une notice courte, écrite chaque soir pour le lendemain par la tâche
+     de Claude, avec une image choisie sur Wikimedia Commons et créditée
+     dessous (documentation/saints.md). Un jour sans saint ni fête n'a pas
+     de notice : le bloc reste caché. Il s'ouvre replié, pour ne pas
+     prendre trop de place : une vignette de l'image, le nom, les trois
+     premières lignes et « … Voir plus » ; déplié, l'image en grand avec
+     son crédit et la notice entière, finie par « Voir moins ». Quand
+     plusieurs saints sont fêtés, leurs noms se touchent en tête du bloc
+     pour passer de l'un à l'autre, chacun avec sa notice et son image. */
+  function enLigne(t) {
+    return esc(typo(t)).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  }
+  /* le nom d'un saint, raccourci pour son onglet (« Saint François-Xavier,
+     prêtre… » devient « Saint François-Xavier ») */
+  function nomCourt(n) { return String(n).replace(/\s*\(†[^)]*\)\s*$/, '').split(',')[0].trim(); }
+  function panneauSaint(x, i) {
+    var im = x.image && x.image.fichier;
+    var h = '<div class="lit-saint-c replie' + (im ? ' avec-img' : '') + '" data-i="' + i + '"' + (i ? ' hidden' : '') + '>';
+    if (im) {
+      var cr = [x.image.auteur, x.image.licence].filter(Boolean).map(esc).join(' · ');
+      h += '<figure class="saint-img"><img src="/api/saint/' + esc(x.image.fichier) + '" alt="' + esc(x.nom) + '" loading="lazy">'
+        + '<figcaption>' + cr + (x.image.source ? ' · <a href="' + esc(x.image.source) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' : '') + '</figcaption></figure>';
+    }
+    h += '<div class="saint-txt"><h3 class="saint-nom">' + esc(typo(x.nom)) + '</h3>'
+      + String(x.texte).split(/\n\s*\n/).map(function (p, k) {
+        return '<p class="saint-t">' + enLigne(p.trim()) + (k ? '' : '<button type="button" class="an-plus saint-plus" aria-expanded="false"><span class="an-pts">…</span> <u>Voir plus</u></button>') + '</p>';
+      }).join('') + '</div></div>';
+    return h;
+  }
+  function saint(d, auj) {
+    var z = Z.querySelector('.lit-saint'), k = cle(d);
+    if (!z) return;
+    fetch('/api/saint/' + k).then(function (r) { return r.ok ? r.json() : null; }).then(function (n) {
+      if (!n || !n.notices || !n.notices.length || Z.getAttribute('data-vu') !== k) return;
+      var fete = n.genre === 'fete', plusieurs = n.notices.length > 1;
+      var h = '<h2 class="lit-titre">' + (fete ? (auj ? 'La fête du jour' : 'La fête de ce jour') : plusieurs ? (auj ? 'Les saints du jour' : 'Les saints de ce jour') : (auj ? 'Le saint du jour' : 'Le saint de ce jour')) + '</h2><div class="lit-corps">';
+      /* plusieurs saints : leurs noms en tête, à toucher pour passer de l'un
+         à l'autre ; chacun a sa notice et son image */
+      if (plusieurs) {
+        h += '<div class="saint-ongs" role="tablist">' + n.notices.map(function (x, i) {
+          return '<button type="button" class="saint-ong' + (i ? '' : ' on') + '" data-i="' + i + '" role="tab" aria-selected="' + (i ? 'false' : 'true') + '">' + esc(typo(nomCourt(x.nom))) + '</button>';
+        }).join('') + '</div>';
+      }
+      h += n.notices.map(panneauSaint).join('') + '</div>';
+      z.innerHTML = h;
+      z.hidden = false;
+    }).catch(function () {});
+  }
+  function ongletSaint(z, i) {
+    [].forEach.call(z.querySelectorAll('.saint-ong'), function (o) { var on = o.getAttribute('data-i') === i; o.classList.toggle('on', on); o.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    [].forEach.call(z.querySelectorAll('.lit-saint-c'), function (c) { c.hidden = c.getAttribute('data-i') !== i; });
+  }
+  function basculeSaint(c) {
+    var b = c.querySelector('.saint-plus');
+    if (!b) return;
+    var o = c.classList.toggle('replie') === false, ps = c.querySelectorAll('.saint-t');
+    b.innerHTML = o ? '<u>Voir moins</u>' : '<span class="an-pts">…</span> <u>Voir plus</u>';
+    b.setAttribute('aria-expanded', o ? 'true' : 'false');
+    (o ? ps[ps.length - 1] : ps[0]).appendChild(b);
+    if (!o) { var r = c.getBoundingClientRect(); if (r.top < 0) window.scrollTo({ top: window.pageYOffset + r.top - 140 }); }
+  }
+  function vaAuJour(d) {
+    if (!d || !jour(d)) return;
+    affiche(d);
+    var r = Z.getBoundingClientRect();
+    if (r.top < 0) window.scrollTo({ top: window.pageYOffset + r.top - 90, behavior: 'smooth' });
+  }
+  Z.addEventListener('click', function (e) {
+    var t = e.target.closest ? e.target : null;
+    if (!t) return;
+    var f = t.closest('.lit-fl');
+    if (f) { if (!f.disabled) affiche(plus(VU, +f.getAttribute('data-va'))); return; }
+    if (t.closest('.lit-auj')) { affiche(); return; }
+    if (t.closest('.lit-cal')) { ouvreAn('cal'); return; }
+    if (t.closest('.lit-priere')) { ouvrePriere(jour(VU) && jour(VU).s === 'PA'); return; }
+    var eb = t.closest('[data-ex]');
+    if (eb) { montreExpl(eb); return; }
+    var so = t.closest('.saint-ong');
+    if (so) { ongletSaint(so.closest('.lit-saint'), so.getAttribute('data-i')); return; }
+    var sc = t.closest('.lit-saint-c');
+    if (sc && !t.closest('a') && (t.closest('.saint-plus') || sc.classList.contains('replie'))) { basculeSaint(sc); return; }
+    var a = t.closest('.lit-av');
+    if (a) { vaAuJour(deCle(a.getAttribute('data-jour'))); return; }
+    if (t.closest('.lit-zone')) { ouvreAn('temps', segDuToucher(e)); return; }
+    var l = t.closest('.lit-leg');
+    if (l) { ouvreAn('temps', l.getAttribute('data-c')); return; }
+  });
+  function deCle(k) { var p = String(k || '').split('-'); return p.length === 3 ? new Date(+p[0], +p[1] - 1, +p[2]) : null; }
+
+  /* ───────── La fenêtre de l'année ─────────
+     Toucher la frise ou sa légende ouvre « L'année liturgique » en pleine
+     page, comme une lecture, en deux onglets comme Mémoriser. « Les temps » : chaque temps de l'année du
+     jour affiché, dans l'ordre, avec sa couleur, ses dates et ce qu'il
+     est ; la fenêtre s'ouvre sur le temps touché, mis en évidence, si bien
+     que le Triduum, trop court pour être visé sur la frise, se trouve à
+     portée de doigt dans la liste. « Calendrier » : la grille d'un mois,
+     chaque jour de sa couleur liturgique, solennités et fêtes marquées et
+     nommées sous la grille ; toucher un jour l'affiche sur l'accueil.
+     Rien n'y est encadré (« arrête avec ces cadres ») : le temps touché a
+     son nom en crème, le jour affiché un point au-dessus de son numéro. */
+  var EXPL = {
+    AV: 'L’Avent ouvre l’année liturgique. Pendant quatre semaines, l’Église se prépare à fêter la naissance du Christ et tourne aussi son regard vers son retour à la fin des temps. Le violet dit l’attente et la conversion ; le troisième dimanche peut se célébrer en rose, pour la joie de la fête toute proche.',
+    NO: 'Le temps de Noël célèbre la venue du Fils de Dieu parmi les hommes : sa naissance, puis sa manifestation aux mages, à l’Épiphanie. Il s’achève avec le Baptême du Seigneur, qui ouvre sa vie publique. Le blanc est la couleur des fêtes du Christ.',
+    TO1: 'Le Temps ordinaire tient son nom de ses semaines, comptées dans l’ordre : il n’a rien de banal. Dimanche après dimanche, l’Église y suit la vie publique du Christ, ce qu’il a dit et ce qu’il a fait. Le vert est la couleur de l’espérance et de la vie qui grandit.',
+    CA: 'Le Carême prépare à Pâques pendant quarante jours, à l’image des quarante jours du Christ au désert, par la prière, le jeûne et le partage. Il commence le mercredi des Cendres. Le violet dit la pénitence ; le quatrième dimanche peut se célébrer en rose. La dernière semaine, la semaine sainte, s’ouvre avec les Rameaux.',
+    TR: 'Le Triduum pascal est le sommet de toute l’année. Il va du Jeudi saint au soir, avec la messe en mémoire de la Cène, au soir du dimanche de Pâques, en passant par le Vendredi saint, jour de la Passion, et la Vigile pascale. L’Église y célèbre un seul mystère, la mort et la résurrection du Christ. À la messe, le Vendredi saint se célèbre en rouge, le Jeudi saint et la Vigile en blanc.',
+    PA: 'Le Temps pascal dure cinquante jours, de Pâques à la Pentecôte, fêtés comme un seul jour de fête. L’Église y vit de la joie de la Résurrection. Quarante jours après Pâques, elle célèbre l’Ascension ; la Pentecôte, le don de l’Esprit Saint, achève ce temps. Le blanc en est la couleur.',
+    TO2: 'Le Temps ordinaire reprend après la Pentecôte, jusqu’à la fin de l’année. L’Église continue d’y méditer la vie et l’enseignement du Christ, et le dernier dimanche, celui du Christ Roi de l’univers, couronne toute l’année. Le vert revient jusqu’à l’Avent suivant.'
+  };
+  function tempsDeLAnnee(d) {
+    var b = bornesAnnee(d);
+    if (!b) return [];
+    var l = [], cur = null, x = b.deb, nTO = 0;
+    while (x < b.fin) {
+      var j = jour(x), s = j ? j.s : 'TO';
+      if (!cur || cur.s !== s) {
+        cur = { s: s, deb: x, fin: x };
+        cur.k = s === 'TO' ? 'TO' + (++nTO) : s;
+        l.push(cur);
+      }
+      cur.fin = x;
+      x = plus(x, 1);
+    }
+    /* le Triduum s'ouvre le Jeudi saint au soir et se referme le soir de
+       Pâques : ses dates le disent */
+    l.forEach(function (t, i) {
+      if (t.s !== 'TR') return;
+      var jv = jour(plus(t.deb, -1));
+      if (jv && /^Jeudi Saint/.test(jv.n)) t.debSoir = plus(t.deb, -1);
+      if (l[i + 1]) t.finPaques = l[i + 1].deb;
+    });
+    return l;
+  }
+  var fmtJM = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  var fmtJMA = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  function datesDe(t) {
+    var deb = t.debSoir || t.deb, fin = t.finPaques || t.fin, f = deb.getFullYear() === fin.getFullYear() ? fmtJM : fmtJMA;
+    /* les deux dates, séparées d'un tiret (le Triduum va du Jeudi saint au
+       dimanche de Pâques, comme le dit son explication) */
+    return cap(f.format(deb)) + ' – ' + fmtJMA.format(fin);
+  }
+  function segDuToucher(e) {
+    var bd = Z.querySelector('.lit-bande');
+    if (!bd || !VU) return '';
+    var r = bd.getBoundingClientRect(), p = Math.min(1, Math.max(0, ((e.clientX || 0) - r.left) / (r.width || 1)));
+    var b = bornesAnnee(VU);
+    if (!b) return '';
+    var total = Math.round((b.fin - b.deb) / 864e5), dj = plus(b.deb, Math.min(total - 1, Math.floor(p * total)));
+    return 'jour:' + cle(dj);
+  }
+  var IC_X2 = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  var IC_PREC = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
+  var IC_SUIV = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+  var AN = { onglet: 'temps', mois: null };
+  function fenAn() {
+    var f = document.querySelector('.an-vue');
+    if (f) return f;
+    f = document.createElement('div');
+    f.className = 'an-vue';
+    f.setAttribute('role', 'dialog');
+    f.setAttribute('aria-modal', 'true');
+    f.setAttribute('aria-labelledby', 'an-vue-t');
+    f.innerHTML = '<button type="button" class="lect-x an-x" aria-label="Fermer">' + IC_X2 + '</button>'
+      + '<div class="an-col"><h2 class="an-titre" id="an-vue-t">L’année liturgique</h2>'
+      + '<div class="an-ongs" role="tablist"><button type="button" class="an-ong" data-o="temps" role="tab">Les temps</button><button type="button" class="an-ong" data-o="cal" role="tab">Calendrier</button></div>'
+      + '<div class="an-corps"></div></div>';
+    document.body.appendChild(f);
+    f.addEventListener('click', function (e) {
+      var t = e.target;
+      if (!t.closest) return;
+      if (t.closest('.an-x')) { fermeAn(); return; }
+      var x = t.closest('.an-t-x, .an-plus');
+      if (x) { var tp = x.closest('.an-t'); if (tp.querySelector('.an-plus')) basculePlus(tp); return; }
+      var o = t.closest('.an-ong');
+      if (o) { AN.onglet = o.getAttribute('data-o'); rendAn(); return; }
+      var m = t.closest('.an-mois-fl');
+      if (m && !m.disabled) { AN.mois = new Date(AN.mois.getFullYear(), AN.mois.getMonth() + (+m.getAttribute('data-va')), 1); rendAn(); return; }
+      var c = t.closest('[data-jour]');
+      if (c) { fermeAn(); vaAuJour(deCle(c.getAttribute('data-jour'))); return; }
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && f.classList.contains('on')) fermeAn(); });
+    return f;
+  }
+  function ouvreAn(onglet, vise) {
+    var f = fenAn();
+    AN.onglet = onglet || 'temps';
+    AN.vise = vise || '';
+    AN.mois = new Date(VU.getFullYear(), VU.getMonth(), 1);
+    rendAn();
+    f.classList.add('on');
+    voirPlus();
+    document.documentElement.style.overflow = 'hidden';
+    var e = f.querySelector('.an-t.vise');
+    if (e && e.scrollIntoView) e.scrollIntoView({ block: 'center' });
+  }
+  function fermeAn() {
+    var f = document.querySelector('.an-vue');
+    if (f) f.classList.remove('on');
+    document.documentElement.style.overflow = '';
+  }
+  function rendAn() {
+    var f = fenAn(), c = f.querySelector('.an-corps');
+    [].forEach.call(f.querySelectorAll('.an-ong'), function (o) {
+      var on = o.getAttribute('data-o') === AN.onglet;
+      o.classList.toggle('on', on); o.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    c.innerHTML = AN.onglet === 'cal' ? calendrier(AN.mois) : lesTemps();
+    f.scrollTop = 0;
+    if (f.classList.contains('on')) voirPlus();
+  }
+  /* une explication de plus de trois lignes s'arrête sur « … Voir plus »,
+     posé au bout de la troisième ligne ; dépliée, elle finit par « Voir
+     moins », à la suite du texte */
+  function voirPlus() {
+    [].forEach.call(document.querySelectorAll('.an-vue.on .an-t'), function (tp) {
+      var x = tp.querySelector('.an-t-x');
+      if (!x || tp.querySelector('.an-plus') || x.scrollHeight <= x.clientHeight + 1) return;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'an-plus';
+      b.innerHTML = '<span class="an-pts">…</span> <u>Voir plus</u>';
+      b.setAttribute('aria-expanded', 'false');
+      x.appendChild(b);
+    });
+  }
+  function basculePlus(tp) {
+    var o = tp.classList.toggle('ouvert'), b = tp.querySelector('.an-plus');
+    b.innerHTML = o ? '<u>Voir moins</u>' : '<span class="an-pts">…</span> <u>Voir plus</u>';
+    b.setAttribute('aria-expanded', o ? 'true' : 'false');
+  }
+  function lesTemps() {
+    var l = tempsDeLAnnee(VU), vise = AN.vise, h = '', kv = cle(VU);
+    l.forEach(function (t) {
+      var dedans = cle(t.deb) <= kv && kv <= cle(t.fin);
+      var v = vise === 'ici' ? dedans
+        : /^jour:/.test(vise) ? cle(t.deb) <= vise.slice(5) && vise.slice(5) <= cle(t.fin)
+        : vise ? COUL_TEMPS[t.s] === vise && l.filter(function (u) { return COUL_TEMPS[u.s] === vise; })[0] === t
+        : dedans;
+      h += '<section class="an-t' + (v ? ' vise' : '') + '">'
+        + '<h3 class="an-t-n"><span class="lit-coul lit-c-' + COUL_TEMPS[t.s] + '" aria-hidden="true"></span>' + esc(TEMPS[t.s]) + (dedans ? '<span class="an-t-ici">' + (cle(VU) === cle(new Date()) ? 'en ce moment' : 'jour affiché') + '</span>' : '') + '</h3>'
+        + '<p class="an-t-d">' + esc(datesDe(t)) + '</p>'
+        + '<p class="an-t-x">' + esc(typo(EXPL[t.k] || EXPL[t.s] || '')) + '</p></section>';
+    });
+    return h || '<p class="lit-doux">Le calendrier de cette année n’a pas pu être chargé.</p>';
+  }
+  var fmtMoisAn = new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric' });
+  var fmtJourMois = new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric' });
+  function calendrier(m) {
+    var an = m.getFullYear(), mo = m.getMonth();
+    var prec = jour(new Date(an, mo, 0)), suiv = jour(new Date(an, mo + 1, 1));
+    var h = '<div class="an-cal"><div class="an-mois">'
+      + '<button type="button" class="an-mois-fl" data-va="-1" aria-label="Mois précédent"' + (prec ? '' : ' disabled') + '>' + IC_PREC + '</button>'
+      + '<span class="an-mois-n">' + esc(cap(fmtMoisAn.format(m))) + '</span>'
+      + '<button type="button" class="an-mois-fl" data-va="1" aria-label="Mois suivant"' + (suiv ? '' : ' disabled') + '>' + IC_SUIV + '</button></div>';
+    h += '<div class="an-grille" role="grid">';
+    ['lun', 'mar', 'mer', 'jeu', 'ven', 'sam', 'dim'].forEach(function (n) { h += '<span class="an-sem">' + n + '</span>'; });
+    var premier = (new Date(an, mo, 1).getDay() + 6) % 7, nb = new Date(an, mo + 1, 0).getDate(), i;
+    for (i = 0; i < premier; i++) h += '<span class="an-vide"></span>';
+    var kVu = cle(VU), fetes = [];
+    for (i = 1; i <= nb; i++) {
+      var d = new Date(an, mo, i), j = jour(d), k = cle(d);
+      if (!j) { h += '<span class="an-vide">' + i + '</span>'; continue; }
+      var cl = 'an-j' + (j.r === 'S' || j.r === 'F' ? ' an-f' : '') + (k === kVu ? ' an-vu' : '');
+      h += '<button type="button" class="' + cl + '" data-jour="' + k + '" aria-label="' + esc(cap(fmtJM.format(d)) + ' : ' + j.n) + '"><span>' + i + '</span><i class="lit-c-' + j.c + '"></i></button>';
+      if (j.r === 'S' || j.r === 'F') fetes.push({ d: d, j: j });
+    }
+    h += '</div>';
+    if (fetes.length) {
+      h += '<h3 class="an-fetes-t">Solennités et fêtes du mois</h3><div class="an-fetes">';
+      fetes.forEach(function (x) {
+        h += '<button type="button" class="an-fete" data-jour="' + cle(x.d) + '">' + pastille(x.j.c)
+          + '<span class="an-fete-d">' + esc(fmtJourMois.format(x.d)) + '</span><span class="an-fete-n">' + esc(typo(x.j.n)) + (rangDe(x.j.n, x.j.r, 0) ? '<small>' + rangDe(x.j.n, x.j.r, 0) + '</small>' : '') + '</span></button>';
+      });
+      h += '</div>';
+    }
+    return h + '</div>';
   }
 
   function demarre() {
     var an = new Date().getFullYear();
-    Promise.all([charge(an - 1), charge(an), charge(an + 1)]).then(affiche);
+    Promise.all([charge(an - 1), charge(an), charge(an + 1)]).then(function () { affiche(); });
   }
   demarre();
   /* L'heure se tient à jour ; à minuit, tout l'accueil passe au jour
@@ -789,7 +1290,10 @@
      qu'elle s'arrête. */
   setInterval(function () {
     var son = Z.querySelector('.med-audio');
-    if (Z.getAttribute('data-jour') !== cle(new Date()) && !(son && !son.paused)) { demarre(); return; }
+    /* au changement de jour, tout repart sur le nouveau jour, méditation
+       comprise */
+    if (Z.getAttribute('data-jour') !== cle(new Date()) && !(son && !son.paused)) { MEDSEC = null; demarre(); return; }
+    if (Z.getAttribute('data-vu') !== cle(new Date())) return;
     var z = Z.querySelector('.lit-heure'), j = jour(new Date());
     if (z && j) {
       var lignes = z.querySelectorAll('.lit-ligne'), hh = heure(j);

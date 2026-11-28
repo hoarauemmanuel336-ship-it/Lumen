@@ -123,8 +123,15 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
     if (h >= 17 && h < 20) return 'vepres';
     return 'complies';
   }
-  /* Les complies dites après minuit sont encore celles de la veille. */
+  /* Les complies dites après minuit sont encore celles de la veille.
+     Ouverte depuis un autre jour de l'accueil (« ?jour=AAAA-MM-JJ »), la
+     page donne les offices de ce jour-là. */
+  var JOUR = (function () {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(new URLSearchParams(location.search).get('jour') || '');
+    return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+  })();
   function dateDe(o) {
+    if (JOUR) return JOUR;
     var d = new Date();
     if (o === 'complies' && d.getHours() < 5) d = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1);
     return d;
