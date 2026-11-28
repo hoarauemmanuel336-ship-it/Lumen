@@ -1116,3 +1116,10 @@ html body .ch-texte sup.vsub{font-size:calc(9.5px*var(--lvz,1))}
 html body .nzm-txt{font-size:calc(16px*var(--lvz,1))}
 html body .nb2-verset{font-size:calc(17px*var(--lvz,1))}
 html body .nb2 .nb-zone,html body .nb2 .nb-zone:focus{font-size:calc(19px*var(--lvz,1))}
+/* les notes suivent la taille du texte jusque dans leurs titres : la
+   référence et le titre de chaque note dans la liste, et le titre dans la
+   fenêtre où l'on écrit */
+html body .nzm-ref{font-size:calc(20px*var(--lvz,1))}
+html body .nzm-row .nzm-ti{font-size:calc(22px*var(--lvz,1))}
+html body .nb2 .nb2-ti,html body .nb2 .nb2-ti:focus{font-size:calc(26px*var(--lvz,1))}
+@media(max-width:720px){html body .nb2 .nb2-ti,html body .nb2 .nb2-ti:focus{font-size:calc(22px*var(--lvz,1))}}

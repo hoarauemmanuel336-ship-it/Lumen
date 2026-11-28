@@ -229,18 +229,22 @@ html.barre-rangee body .barre-poignee svg{transform:rotate(180deg)}
   html body header nav.menu .rech-loupe{width:44px;height:44px}
   html body .barre-poignee{width:44px;height:44px}
 
-  /* la barre d'onglets : du verre noir sur toute la largeur, collée au
-     bas de l'écran, sans cadre ; l'onglet ouvert s'allume en crème et
-     porte un trait crème au-dessus */
+  /* la barre d'onglets : noire sur toute la largeur, collée au bas de
+     l'écran, sans cadre ; l'onglet ouvert s'allume en crème et porte un
+     trait crème au-dessus. Son fond est plein, sans flou, et elle a sa
+     propre couche d'affichage : sur iPhone, un fond flouté fait parfois
+     traîner la barre au milieu de l'écran pendant qu'on fait défiler
+     (Emmanuel : « la barre flotte ») */
   :root{--lv-bas:calc(62px + env(safe-area-inset-bottom,0px))}
   html.barre-rangee,html.panneau{--lv-bas:0px}
   html body .nav-bas{
     left:0;right:0;bottom:0;
     height:var(--lv-bas);padding:0 0 env(safe-area-inset-bottom,0px);border-radius:0;
-    background:color-mix(in srgb,#000 88%,transparent);
-    -webkit-backdrop-filter:saturate(150%) blur(22px);backdrop-filter:saturate(150%) blur(22px);
+    background:#000;
+    -webkit-backdrop-filter:none;backdrop-filter:none;
     border:0;border-top:1px solid var(--h-l1);
     box-shadow:none;
+    -webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0);will-change:transform;
   }
   html body .nav-bas a{
     gap:4px;border-radius:0;color:var(--h-t3);
