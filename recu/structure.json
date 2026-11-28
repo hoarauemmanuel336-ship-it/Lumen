@@ -1,0 +1,456 @@
+{
+ "2027-03-21": [
+  {
+   "nom": "Procession des Rameaux",
+   "lectures": [
+    [
+     "evangile",
+     "Mc  11, 1-10",
+     "« Béni soit celui qui vient au nom du Seigneur ! »"
+    ],
+    [
+     "evangile",
+     "Jn  12, 12-16",
+     "« Béni soit celui qui vient au nom du Seigneur ! »"
+    ]
+   ]
+  },
+  {
+   "nom": "Messe de la Passion",
+   "lectures": [
+    [
+     "lecture_1",
+     "Is 50, 4-7",
+     "« Je n’ai pas caché ma face devant les outrages, je sais que"
+    ],
+    [
+     "psaume",
+     "21 (22), 8-9, 17-18a, 19-20, 22c-24a",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Ph 2, 6-11",
+     "« Il s’est abaissé : c’est pourquoi Dieu l’a exalté »"
+    ],
+    [
+     "evangile",
+     "Mc 14, 1 – 15, 47",
+     "Passion de notre Seigneur Jésus Christ"
+    ],
+    [
+     "evangile",
+     "Mc 15, 1-39",
+     "Passion de notre Seigneur Jésus Christ"
+    ]
+   ]
+  }
+ ],
+ "2027-03-28": [
+  {
+   "nom": "Veillée Pascale",
+   "lectures": [
+    [
+     "lecture_1",
+     "Gn 1, 1 – 2, 2",
+     "« Dieu vit tout ce qu’il avait fait : cela était très bon »"
+    ],
+    [
+     "psaume",
+     "103 (104), 1–2a, 5–6, 10.12, 13–14ab, 24.35c",
+     ""
+    ],
+    [
+     "psaume",
+     "32 (33), 4-5, 6-7, 12-13, 20.22",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Gn 22, 1–18",
+     "Sacrifice et délivrance d’Isaac, le fils bien-aimé"
+    ],
+    [
+     "psaume",
+     "15 (16), 5.8, 9–10, 11",
+     ""
+    ],
+    [
+     "lecture_3",
+     "Ex 14, 15 – 15, 1a",
+     "« Les fils d’Israël avaient marché à pied sec au milieu de l"
+    ],
+    [
+     "cantique",
+     "Ex 15, 1b, 2, 3-4, 5-6, 17-18",
+     ""
+    ],
+    [
+     "lecture_4",
+     "Is 54, 5-14",
+     "Dans sa miséricorde éternelle, le Seigneur, ton rédempteur a"
+    ],
+    [
+     "psaume",
+     "29 (30), 3-4, 5-6ab, 6cd.12, 13",
+     ""
+    ],
+    [
+     "lecture_5",
+     "Is 55, 1-11",
+     "Venez à moi, et vous vivrez ; je m’engagerai envers vous par"
+    ],
+    [
+     "cantique",
+     "Is 12, 2, 4bcd, 5-6",
+     ""
+    ],
+    [
+     "lecture_6",
+     "Ba 3, 9-15.32 – 4, 4",
+     "Marche vers la splendeur du Seigneur"
+    ],
+    [
+     "psaume",
+     "18b (19), 8, 9, 10, 11",
+     ""
+    ],
+    [
+     "lecture_7",
+     "Ez 36, 16-17a.18-28",
+     "« Je répandrai sur vous une eau pure et je vous donnerai un "
+    ],
+    [
+     "psaume",
+     "41 (42), 3, 5efgh ; 42 (43), 3, 4",
+     ""
+    ],
+    [
+     "psaume",
+     "50 (51), 12-13, 14-15, 18-19",
+     ""
+    ],
+    [
+     "epitre",
+     "Rm 6, 3b-11",
+     "« Ressuscité d’entre les morts, le Christ ne meurt plus »"
+    ],
+    [
+     "psaume",
+     "117 (118), 1.2, 16-17, 22-23",
+     ""
+    ],
+    [
+     "evangile",
+     "Mc 16, 1-7",
+     "« Jésus de Nazareth, le Crucifié, est ressuscité »"
+    ]
+   ]
+  },
+  {
+   "nom": "Messe du jour de Pâques",
+   "lectures": [
+    [
+     "lecture_1",
+     "Ac 10, 34a.37-43",
+     "« Nous avons mangé et bu avec lui après sa résurrection d’en"
+    ],
+    [
+     "psaume",
+     "117 (118), 1.2, 16-17, 22-23",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Col 3, 1-4",
+     "« Recherchez les réalités d’en haut, là où est le Christ »"
+    ],
+    [
+     "lecture_2",
+     "1 Co 5, 6b-8",
+     "« Purifiez-vous des vieux ferments, et vous serez une Pâque "
+    ],
+    [
+     "sequence",
+     "",
+     ""
+    ],
+    [
+     "evangile",
+     "Jn  20, 1-9",
+     "« Il fallait que Jésus ressuscite d’entre les morts »"
+    ],
+    [
+     "evangile",
+     "Lc 24, 13-35",
+     "« Reste avec nous car le soir approche »"
+    ]
+   ]
+  }
+ ],
+ "2026-12-25": [
+  {
+   "nom": "Messe de la veille au soir",
+   "lectures": [
+    [
+     "lecture_1",
+     "Is 62, 1-5",
+     "« Tu seras la joie de ton Dieu »"
+    ],
+    [
+     "psaume",
+     "88 (89), 4-5, 16-17, 27.29",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Ac 13, 16-17.22-25",
+     "Le témoignage de Paul au sujet du Christ, fils de David"
+    ],
+    [
+     "evangile",
+     "Mt 1, 1-25",
+     "« Généalogie de Jésus, Christ, fils de David »"
+    ],
+    [
+     "evangile",
+     "Mt 1, 18-25",
+     "« Généalogie de Jésus, Christ, fils de David »"
+    ]
+   ]
+  },
+  {
+   "nom": "Messe de la nuit",
+   "lectures": [
+    [
+     "lecture_1",
+     "Is 9, 1-6",
+     "« Un enfant nous est né »"
+    ],
+    [
+     "psaume",
+     "95 (96), 1-2a, 2b-3, 11-12a, 12b-13a, 13bc",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Tt 2, 11-14",
+     "« La grâce de Dieu s’est manifestée pour tous les hommes »"
+    ],
+    [
+     "evangile",
+     "Lc 2, 1-14",
+     "« Aujourd’hui vous est né un Sauveur »"
+    ]
+   ]
+  },
+  {
+   "nom": "Messe de l'aurore",
+   "lectures": [
+    [
+     "lecture_1",
+     "Is 62, 11-12",
+     "« Voici ton Sauveur qui vient »"
+    ],
+    [
+     "psaume",
+     "96 (97), 1.6, 11-12",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Tt 3, 4-7",
+     "« Dieu nous a sauvés par sa miséricorde »"
+    ],
+    [
+     "evangile",
+     "Lc 2, 15-20",
+     "« Les bergers découvrirent Marie et Joseph, avec le nouveau-"
+    ]
+   ]
+  },
+  {
+   "nom": "Messe du jour",
+   "lectures": [
+    [
+     "lecture_1",
+     "Is 52, 7-10",
+     "« Tous les lointains de la terre ont vu le salut de notre Di"
+    ],
+    [
+     "psaume",
+     "97 (98), 1, 2-3ab, 3cd-4, 5-6",
+     ""
+    ],
+    [
+     "lecture_2",
+     "He 1, 1-6",
+     "« Dieu nous a parlé par son Fils »"
+    ],
+    [
+     "evangile",
+     "Jn 1, 1-18",
+     "« Le Verbe s’est fait chair, il a habité parmi nous »"
+    ]
+   ]
+  }
+ ],
+ "2027-05-16": [
+  {
+   "nom": "Messe de la veille au soir",
+   "lectures": [
+    [
+     "lecture_1",
+     "Gn 11, 1-9",
+     "« On l’appela Babel, car c’est là que le Seigneur embrouilla"
+    ],
+    [
+     "lecture_1",
+     "Ex 19, 3-8a.16-20b",
+     "« Le Seigneur descendit sur le sommet du Sinaï devant tout l"
+    ],
+    [
+     "lecture_1",
+     "Ez 37, 1-14",
+     "« Ossements desséchés, je vais faire entrer en vous l’esprit"
+    ],
+    [
+     "lecture_1",
+     "Jl 3, 1-5a",
+     "Sur mes serviteurs et mes servantes je répandrai mon esprit "
+    ],
+    [
+     "psaume",
+     "103 (104), 1-2a, 24.35c, 27-28, 29bc-30",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Rm 8, 22-27",
+     "« L’Esprit intercède par des gémissements inexprimables »"
+    ],
+    [
+     "evangile",
+     "Jn 7, 37-39",
+     "« Des fleuves d’eau vive couleront »"
+    ]
+   ]
+  },
+  {
+   "nom": "Messe du jour",
+   "lectures": [
+    [
+     "lecture_1",
+     "Ac 2, 1-11",
+     "« Tous furent remplis d’Esprit Saint et se mirent à parler »"
+    ],
+    [
+     "psaume",
+     "103 (104), 1ab.24ac, 29bc-30, 31.34",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Ga 5,16-25",
+     "« Le fruit de l’Esprit »"
+    ],
+    [
+     "sequence",
+     "",
+     ""
+    ],
+    [
+     "evangile",
+     "Jn 15, 26-27 ; 16, 12-15",
+     "« L’Esprit de vérité vous conduira dans la vérité tout entiè"
+    ]
+   ]
+  }
+ ],
+ "2026-12-08": [
+  {
+   "nom": "Messe du jour",
+   "lectures": [
+    [
+     "lecture_1",
+     "Gn 3, 9-15.20",
+     "« Je mettrai une hostilité entre ta descendance et la descen"
+    ],
+    [
+     "psaume",
+     "Ps 97 (98), 1, 2-3ab, 3cd-4",
+     ""
+    ],
+    [
+     "lecture_2",
+     "Ep 1, 3-6.11-12",
+     "« Dieu nous a choisis, dans le Christ, avant la formation du"
+    ],
+    [
+     "evangile",
+     "Lc 1, 26-38",
+     "« Je te salue, Comblée-de-grâce, le Seigneur est avec toi »"
+    ]
+   ]
+  }
+ ],
+ "2027-02-02": [
+  {
+   "nom": "Messe du jour",
+   "lectures": [
+    [
+     "lecture_1",
+     "Ml 3, 1-4",
+     "« Soudain viendra dans son Temple le Seigneur que vous cherc"
+    ],
+    [
+     "lecture_1",
+     "He 2, 14-18",
+     "« Il lui fallait se rendre en tout semblable à ses frères »"
+    ],
+    [
+     "psaume",
+     "Ps 23 (24), 7, 8, 9, 10",
+     ""
+    ],
+    [
+     "evangile",
+     "Lc 2, 22-40",
+     "« Mes yeux ont vu ton salut »"
+    ],
+    [
+     "evangile",
+     "Lc 2, 22-32",
+     ""
+    ]
+   ]
+  }
+ ],
+ "2027-01-10": [
+  {
+   "nom": "Messe du jour",
+   "lectures": [
+    [
+     "lecture_1",
+     "Is 55, 1-11",
+     "« Venez, voici de l’eau ! Écoutez, et vous vivrez »"
+    ],
+    [
+     "cantique",
+     "Is 12, 2, 4bcd, 5-6",
+     ""
+    ],
+    [
+     "lecture_2",
+     "1 Jn 5, 1-9",
+     "« L’Esprit, l’eau et le sang »"
+    ],
+    [
+     "evangile",
+     "Mc 1, 7-11",
+     "« Tu es mon Fils bien-aimé ; en toi, je trouve ma joie »"
+    ]
+   ]
+  }
+ ]
+}
