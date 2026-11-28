@@ -426,7 +426,8 @@ const AUTH_JS = `(function(){
   function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
   function tzLit(){var v=1;try{v=parseFloat(localStorage.getItem(tzCle())||localStorage.getItem('lv_taille'))||1;}catch(e){}return v;}
   /* la taille choisie se voit aussitôt dans la fenêtre : son pourcentage,
-     et une phrase d'aperçu à la taille des textes à lire */
+     et une phrase d'aperçu à la taille des textes à lire, qui paraît au
+     premier appui et s'efface quand la fenêtre se ferme */
   function tzApplique(v){document.documentElement.style.setProperty('--lvz',v);
     var t=Math.round(v*100)+'\u00a0%';[].forEach.call(document.querySelectorAll('.ttx-val'),function(x){x.textContent=t;});}
   tzApplique(tzLit());
@@ -439,7 +440,7 @@ const AUTH_JS = `(function(){
     else{var i=TZ.indexOf(v);if(i<0){i=2;}i+=(d==='1'?1:-1);i=Math.max(0,Math.min(TZ.length-1,i));v=TZ[i];}
     try{localStorage.setItem(tzCle(),String(v));}catch(e2){}
     tzApplique(v);
-    [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});
+    [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});if(!window.lvApercuVeille){window.lvApercuVeille=new MutationObserver(function(){var ps=document.querySelectorAll('.ttx-apercu.vu'),ouvert=false;[].forEach.call(ps,function(x){if(x.getClientRects().length)ouvert=true;});if(!ouvert){[].forEach.call(ps,function(x){x.classList.remove('vu');});window.lvApercuVeille.disconnect();window.lvApercuVeille=null;}});window.lvApercuVeille.observe(document.body,{subtree:true,attributes:true,attributeFilter:['class','style']});}
   });
 })();
 (function(){

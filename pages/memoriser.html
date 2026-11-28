@@ -2967,7 +2967,7 @@ auth.onAuthStateChanged(async u=>{
     else{var i=TZ.indexOf(v);if(i<0){i=2;}i+=(d==='1'?1:-1);i=Math.max(0,Math.min(TZ.length-1,i));v=TZ[i];}
     try{localStorage.setItem(tzCle(),String(v));}catch(e2){}
     tzApplique(v);
-    [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});
+    [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});if(!window.lvApercuVeille){window.lvApercuVeille=new MutationObserver(function(){var ps=document.querySelectorAll('.ttx-apercu.vu'),ouvert=false;[].forEach.call(ps,function(x){if(x.getClientRects().length)ouvert=true;});if(!ouvert){[].forEach.call(ps,function(x){x.classList.remove('vu');});window.lvApercuVeille.disconnect();window.lvApercuVeille=null;}});window.lvApercuVeille.observe(document.body,{subtree:true,attributes:true,attributeFilter:['class','style']});}
   });
 })();
 (function(){
