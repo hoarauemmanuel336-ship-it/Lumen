@@ -257,6 +257,24 @@ html body .ps-o{flex:0 0 190px;font-family:var(--h-ui);font-size:15.5px;line-hei
 html body .ps-l{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
 html body .ps-ref{background:none;border:0;padding:0;margin:0;font-family:var(--h-ui);font-size:16.5px;line-height:1.4;color:var(--h-t1);text-align:left;cursor:pointer;border-bottom:1px solid var(--h-l2);transition:border-color .25s,color .25s}
 html body .ps-ref:is(:hover,:focus-visible){border-color:var(--h-or);color:#fff;outline:none}
+/* le cycle des années et les dimanches de l'année : la ligne du jour affiché en crème */
+html body .cy-ici .ps-o,html body .cy-ici .cy-d,html body .cy-ici .dim-n{color:var(--h-or)}
+html body .ps-o small{display:block;margin-top:2px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
+html body .cy-d{font-family:var(--h-ui);font-size:16.5px;line-height:1.4;color:var(--h-t1)}
+html body .dim-m{border-bottom:1px solid var(--h-l1)}
+html body .dim-mois{display:flex;align-items:center;justify-content:space-between;width:100%;margin:0;padding:16px 0;border:0;background:none;font-family:var(--h-ui);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-t2);text-align:left;cursor:pointer;transition:color .25s}
+html body .dim-mois:is(:hover,:focus-visible){color:#fff;outline:none}
+html body .dim-mois svg{flex:none;transition:transform .25s}
+html body .dim-m.on .dim-mois{color:var(--h-or)}
+html body .dim-m.on .dim-mois svg{transform:rotate(180deg)}
+html body .dim-m:not(.on) .dim-c{display:none}
+html body .dim-c{padding-bottom:8px}
+html body .ps-off.dim-l{padding:12px 0;border-top:1px solid var(--h-l1)}
+html body .ps-off.dim-l .ps-o{flex:0 0 76px}
+@media(max-width:600px){html body .ps-off.dim-l{flex-direction:row;gap:12px;padding:12px 0}html body .ps-off.dim-l .ps-o{flex:0 0 62px;font-size:14.5px}}
+html body .dim-n{font-family:var(--h-ui);font-size:16.5px;line-height:1.4;color:var(--h-t1)}
+html body .dim-av{font-family:var(--h-ui);font-size:15px;font-style:italic;color:var(--h-t3)}
+html body .dim-l .ps-ref{font-size:15.5px;color:var(--h-t2)}
 /* le tiroir de la Bible s'ouvre par-dessus les pages pleines de l'accueil */
 html body #bp-voile{z-index:1290}
 html body #bp-pan{z-index:1300}

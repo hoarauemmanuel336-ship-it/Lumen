@@ -811,6 +811,67 @@
      robot du coffre tient à jour seul, chaque année
      (.github/coffre/intentions.py) ; charge() les range ici, par mois. */
   var INTENTIONS = {};
+  /* ── l'année liturgique, d'Avent en Avent ──
+     Elle commence au premier dimanche de l'Avent et porte le nom de
+     l'année civile où elle s'achève : 2027 pour celle qui va de l'Avent
+     2026 à l'Avent 2027. Son numéro donne le cycle des dimanches (le reste
+     de la division par trois : 1 pour A, 2 pour B, 0 pour C) et celui des
+     féries (impaire ou paire). */
+  var CYCLE = ['C', 'A', 'B'];
+  var EV_CYCLE = { A: 'saint Matthieu', B: 'saint Marc', C: 'saint Luc' };
+  function avent(an) {
+    var noel = new Date(an, 11, 25), d = noel.getDay() || 7;
+    return plus(noel, -d - 21);
+  }
+  function anLit(d) { return d >= avent(d.getFullYear()) ? d.getFullYear() + 1 : d.getFullYear(); }
+  var fmtDateLongue = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+  function dateLongue(d) { return fmtDateLongue.format(d).replace(/^1 /, '1er '); }
+  /* les années qui viennent, celle du jour affiché en tête */
+  function cycleAnnees(k) {
+    var n = anLit(VU), h = '<section class="ps-jour cy"><h3 class="ps-j">Les années qui viennent</h3>';
+    for (var i = 0; i < 6; i++) {
+      var a = n + i, nom = k === 'dimanches' ? 'Année ' + CYCLE[a % 3] + ', ' + EV_CYCLE[CYCLE[a % 3]] : 'Année ' + (a % 2 ? 'impaire' : 'paire');
+      h += '<div class="ps-off cy-l' + (i ? '' : ' cy-ici') + '"><span class="ps-o">' + esc(typo(nom)) + (i ? '' : '<small>en cours</small>') + '</span><span class="ps-l cy-d">'
+        + esc(dateLongue(avent(a - 1)) + ' – ' + dateLongue(plus(avent(a), -1))) + '</span></div>';
+    }
+    return h + '</section>';
+  }
+  /* les dimanches et solennités de l'année, avec leur Évangile, que le
+     robot du coffre complète chaque semaine d'après l'AELF
+     (.github/coffre/dimanches.py) ; un Évangile s'ouvre dans la Bible */
+  var DIMANCHES = {};
+  /* le mois est déjà dans l'en-tête : la date se réduit au jour (« Dim. 6 »),
+     dans une colonne à gauche, pour que chaque jour tienne en deux lignes */
+  var fmtJourCourt = new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric' });
+  var fmtMoisAn = new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric' });
+  /* rangés par mois, repliés : seul le mois du jour affiché est ouvert,
+     un appui sur un autre mois l'ouvre ; un filet sépare chaque jour */
+  var IC_CHEV = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  function dimRend(z, d) {
+    var ici = '', vu = cle(VU).slice(0, 7), h = '<section class="ps-jour"><h3 class="ps-j">' + esc('Les dimanches et solennités de l’année ' + d.cycle) + '</h3>', mois = '';
+    d.jours.forEach(function (x) { if (deCle(x.d) <= VU) ici = x.d; });
+    d.jours.forEach(function (x) {
+      var dd = deCle(x.d), m = x.d.slice(0, 7);
+      if (m !== mois) {
+        h += (mois ? '</div></div>' : '') + '<div class="dim-m' + (m === vu ? ' on' : '') + '"><button type="button" class="dim-mois" aria-expanded="' + (m === vu) + '">' + esc(cap(fmtMoisAn.format(dd))) + IC_CHEV + '</button><div class="dim-c">';
+        mois = m;
+      }
+      var r = x.ev ? convRef('evangile', x.ev) : null, ouvre = r ? r.aff.replace(/\s*[;,–].*$/, '') : '';
+      h += '<div class="ps-off dim-l' + (x.d === ici ? ' cy-ici' : '') + '"><span class="ps-o">' + esc(cap(fmtJourCourt.format(dd)).replace(/ 1$/, ' 1er')) + '</span><span class="ps-l"><span class="dim-n">' + esc(typo(x.n)) + '</span>'
+        + (r ? '<button type="button" class="ps-ref" data-ref="' + esc(ouvre) + '">' + esc('Évangile : ' + r.aff) + '</button>' : '<span class="dim-av">Évangile pas encore publié</span>') + '</span></div>';
+    });
+    z.innerHTML = h + (mois ? '</div></div>' : '') + '</section>';
+  }
+  function dimanches(z) {
+    var n = anLit(VU);
+    (DIMANCHES[n] ? Promise.resolve() : fetch('/api/dimanches/' + n).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (d) { DIMANCHES[n] = d; })).then(function () {
+      if (DIMANCHES[n].jours && DIMANCHES[n].jours.length) dimRend(z, DIMANCHES[n]); else z.innerHTML = '';
+    }).catch(function () { z.innerHTML = ''; });
+  }
+
   var MOTS = {
     'rang:Solennité': 'Le plus haut rang des célébrations : les plus grandes fêtes de l’année, comme Noël, Pâques ou l’Assomption.',
     'rang:Fête': 'Le deuxième rang des célébrations, après les solennités : par exemple les apôtres, ou certaines fêtes du Christ et de la Vierge.',
@@ -820,8 +881,14 @@
     'rang:Dimanche': 'Le jour de la Résurrection du Christ, la plus ancienne des fêtes chrétiennes, où les catholiques participent à la messe.',
     couleur: 'La couleur des vêtements du prêtre à la messe, qui dit le sens du jour : le vert pour le Temps ordinaire, le violet pour l’attente et la pénitence, le blanc pour les fêtes du Christ, de la Vierge et des saints, le rouge pour la Passion, l’Esprit Saint et les martyrs, et le rose pour deux dimanches de joie, en Avent et en Carême.',
     psautier: function (j, auj) { return 'Les 150 psaumes sont répartis sur un cycle de quatre semaines, qui recommence sans cesse : ' + (auj ? 'cette semaine' : 'cette semaine-là') + ', les offices prennent les psaumes de la ' + ord(j.p) + ' semaine.'; },
-    dimanches: function (j) { return 'Les lectures du dimanche suivent un cycle de trois ans. L’année A lit surtout l’Évangile selon saint Matthieu, l’année B celui de saint Marc, l’année C celui de saint Luc ; celui de saint Jean revient chaque année, surtout en Carême et au Temps pascal. L’année liturgique en cours est l’année ' + j.a + '.'; },
-    semaine: function (j) { return 'En semaine, la première lecture de la messe suit un cycle de deux ans, les années paires et les années impaires ; l’Évangile, lui, revient chaque année. L’année liturgique en cours est une année ' + (j.b === 2 ? 'paire' : 'impaire') + '.'; },
+    dimanches: function () {
+      var n = anLit(VU);
+      return 'Les lectures du dimanche suivent un cycle de trois ans : A, B et C. L’année A lit surtout l’Évangile selon saint Matthieu, l’année B celui de saint Marc, l’année C celui de saint Luc ; celui de saint Jean revient chaque année, surtout en Carême et au Temps pascal. Chaque année du cycle commence, comme toute l’année liturgique, au premier dimanche de l’Avent, et non au 1er janvier : l’année ' + CYCLE[n % 3] + ' va du ' + dateLongue(avent(n - 1)) + ' au ' + dateLongue(plus(avent(n), -1)) + '.';
+    },
+    semaine: function () {
+      var n = anLit(VU);
+      return 'En semaine, la première lecture de la messe suit un cycle de deux ans, les années paires et les années impaires ; l’Évangile, lui, revient chaque année. Comme toute l’année liturgique, chaque année commence au premier dimanche de l’Avent, et son nom vient de l’année civile où elle s’achève : celle qui va du ' + dateLongue(avent(n - 1)) + ' au ' + dateLongue(plus(avent(n), -1)) + ' s’achève en ' + n + ', elle est donc ' + (n % 2 ? 'impaire' : 'paire') + '.';
+    },
     obligation: 'Les catholiques sont tenus de participer à la messe ce jour-là ; la messe anticipée, la veille au soir, compte aussi. En France, en plus des dimanches, ce sont Noël, l’Ascension, l’Assomption et la Toussaint.',
     jeune: 'Le jeûne : un seul vrai repas dans la journée, avec au besoin un peu de nourriture le matin et le soir, de 18 à 59 ans. L’abstinence : pas de viande, dès 14 ans. Les malades en sont dispensés.',
     careme: 'Les vendredis de Carême, en mémoire de la mort du Christ, on s’abstient de viande, dès 14 ans.',
@@ -856,9 +923,12 @@
     /* l'intention du mois affiché vient en tête, avant ce qu'est une intention */
     var it = k === 'intention' ? INTENTIONS[cle(VU).slice(0, 7)] : null;
     if (it) f.querySelector('.lect-vv').textContent = cap(MOIS[VU.getMonth()]) + ' ' + VU.getFullYear();
-    c.innerHTML = (it ? '<p class="int-sujet">' + esc(typo(cap(it[0]))) + '</p><p class="int-texte">«' + NB + esc(typo(it[1])) + NB + '»</p>' : '') + '<p class="mot-texte">' + t + '</p>' + (k === 'psautier' ? '<div class="ps-zone"><span class="lv-roue petite" role="status" aria-label="Chargement"></span></div>' : '');
+    c.innerHTML = (it ? '<p class="int-sujet">' + esc(typo(cap(it[0]))) + '</p><p class="int-texte">«' + NB + esc(typo(it[1])) + NB + '»</p>' : '') + '<p class="mot-texte">' + t + '</p>' + (k === 'psautier' ? '<div class="ps-zone"><span class="lv-roue petite" role="status" aria-label="Chargement"></span></div>' : '')
+      + (k === 'dimanches' || k === 'semaine' ? '<div class="ps-zone">' + cycleAnnees(k) + (k === 'dimanches' ? '<div class="dim-zone"><span class="lv-roue petite" role="status" aria-label="Chargement"></span></div>' : '') + '</div>' : '');
+    ecouteZones(f);
+    if (k === 'dimanches') dimanches(c.querySelector('.dim-zone'));
     if (k === 'psautier') psautier(f, c.querySelector('.ps-zone'), j && j.p ? j.p - 1 : 0);
-    f.querySelector('.lect-source').textContent = it ? 'Texte officiel du Réseau mondial de prière du pape.' : '';
+    f.querySelector('.lect-source').textContent = it ? 'Texte officiel du Réseau mondial de prière du pape.' : k === 'dimanches' ? 'Les Évangiles sont ceux de la messe en France, d’après l’AELF.' : '';
     f.classList.add('on');
     f.scrollTop = 0;
     document.documentElement.style.overflow = 'hidden';
@@ -899,7 +969,9 @@
     ROM_PS.forEach(function (r, i) { h += '<button type="button" class="an-ong ps-ong' + (i === sem ? ' on' : '') + '" role="tab" aria-selected="' + (i === sem) + '" data-sem="' + i + '" aria-label="Semaine ' + r + '"><span class="ps-sm">Semaine </span>' + r + '</button>'; });
     z.innerHTML = h + '</div><div class="ps-sem">' + psSemaine(sem) + '</div>';
   }
-  function psautier(f, z, sem) {
+  /* les onglets du psautier, les mois des dimanches et les références à
+     ouvrir dans la Bible */
+  function ecouteZones(f) {
     if (!f.getAttribute('data-ps')) {
       f.setAttribute('data-ps', '1');
       f.addEventListener('click', function (e) {
@@ -912,10 +984,18 @@
           zz.querySelector('.ps-sem').innerHTML = psSemaine(i);
           return;
         }
+        var dm = t.closest('.dim-mois');
+        if (dm) {
+          var ouvert = dm.parentNode.classList.toggle('on');
+          dm.setAttribute('aria-expanded', ouvert);
+          return;
+        }
         var r = t.closest('.ps-ref');
         if (r && window.LVBible && window.LVBible.ouvre) window.LVBible.ouvre(r.getAttribute('data-ref'));
       });
     }
+  }
+  function psautier(f, z, sem) {
     (PSAUTIER ? Promise.resolve() : fetch('/liturgie/psautier.json').then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
