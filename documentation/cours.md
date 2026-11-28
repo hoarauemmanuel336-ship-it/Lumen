@@ -13,13 +13,13 @@ Cette fiche réunit ce qu'une IA doit savoir pour écrire, pour le site, les cou
 
 ## Les renvois et les liens
 
-Un renvoi ne sert qu'à mener vers ce qui aide à comprendre : une définition, une démonstration, un sujet traité à fond ailleurs. Les liens restent rares (Emmanuel : « il faut pas surcharger »). Tout renvoi vers un autre bloc devient un lien, posé au moment où le cours s'écrit :
+Chaque passage d'un cours se lit par lui-même : une notion qu'il emploie s'y définit en une phrase, une démonstration sur laquelle il s'appuie s'y rappelle en ses propres termes (Emmanuel : retirer « tout les liens/renvoie à d'autres cours/leçon (sauf pour les pré requis) »). Les liens vers une autre leçon ou un autre cours se tiennent dans les `<prerequis>`, qui nomment les leçons et les cours sur lesquels la leçon s'appuie :
 
 - vers un endroit du même fichier : `#ancre` ;
 - vers un autre fichier de cours déjà écrit : `fichier.html#ancre` (l'ancre `ouverture-{lettre}` ouvre un cours à son début) ;
 - vers un sujet dont le cours n'est pas encore écrit : `#sujet:{clé du sujet}`, la clé étant celle du parcours (par exemple `revelation.dei-verbum`). Le site ouvre le cours dès qu'il existe et, en attendant, dit qu'il n'est pas encore écrit.
 
-Quand un nouveau cours s'écrit, l'IA relit les cours déjà faits qui en parlent et y pose, en arrière, les liens qui manquaient ou qui attendaient ce cours.
+Le texte des leçons, les introductions, les tableaux et les cartes ne portent ni lien ni renvoi vers un autre cours ou une autre leçon, et l'introduction d'un cours le présente par lui-même, sans le situer parmi les autres. Les exercices et leurs corrigés restent tels qu'ils ont été écrits. Quand un nouveau cours s'écrit, seuls ses propres prérequis pointent vers les cours déjà faits : les cours existants ne sont pas rouverts pour y poser des liens.
 
 ## Les versets de base de Mémoriser
 
