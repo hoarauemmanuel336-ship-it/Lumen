@@ -136,10 +136,11 @@ textarea.field{resize:vertical;min-height:92px;line-height:1.45;display:block}
 .vtext{flex:1;font-size:15px;color:var(--pa);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .25s}
 .lvl{display:flex;gap:8px;flex-shrink:0}
 /* ── MARQUES SUR LA LIGNE D'UN VERSET ──
-   Deux petits signes entre le texte et les pastilles. Les deux carrés :
-   ce verset est aussi dans d'autres catégories, et sa progression y est
-   partagée. Le ≠ : le texte s'écarte de la Bible du site ; il se tait dès
-   que l'écart est déclaré voulu (dans la fenêtre du verset). */
+   Un petit signe entre le texte et les pastilles, le ≠ : le texte
+   s'écarte de la Bible du site ; il se tait dès que l'écart est déclaré
+   voulu (dans la fenêtre du verset). Un verset présent dans plusieurs
+   catégories n'a pas de signe (Emmanuel : « supprime l'icône ») ; sa
+   progression y reste partagée. */
 .vmq{display:inline-flex;align-items:center;gap:9px;flex-shrink:0}
 .mq{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;color:var(--pa2);font-family:var(--display);font-size:15px;line-height:1;transition:color .3s;position:relative}
 .mq::before{content:'';position:absolute;inset:-8px}
@@ -690,7 +691,6 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
       </div>
       <div class="qbox" id="qbox">
         <button type="button" class="q-ecart" id="q-ecart" title="Ce verset s’écarte de la Bible du site. Toucher si c’est voulu, pour ne plus le signaler." aria-label="Ce verset s’écarte de la Bible du site">≠</button>
-        <button type="button" class="q-jum" id="q-jum" title="Ce verset est aussi dans d’autres catégories" aria-label="Ce verset est aussi dans d’autres catégories"><svg viewBox="0 0 24 24"><path d="M3 3h13v13H3zM8 8h13v13H8z"/></svg></button>
         <button type="button" class="q-pq-b" id="q-pq-b" aria-expanded="false" title="Pourquoi l’apprendre" aria-label="Pourquoi l’apprendre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg></button>
         <div class="q-label" id="q-label"></div>
         <div class="rule"></div>
@@ -1439,22 +1439,16 @@ function elementCat(cat){
     div.className='cat'+(sel?' sel':part?' part':'')+(allumee?'':' coff')+(open?' open':'');
     div.dataset.id=cat.id;
     let body='<div class="cat-body">';
-    const idxJ=IDX_JUM||(IDX_JUM=indexJumeaux());
     /* en tête du contenu, « Tout cocher / Tout décocher » pour les versets
        de la catégorie */
     if(cat.verses.length)body+='<div class="cat-tete"><span class="bandeau-mini"><span class="mini-act" data-cattout="1" role="button" tabindex="0">'+(cat.verses.every(x=>!S.offV[x.id])?'Tout décocher':'Tout cocher')+'</span></span></div>';
     cat.verses.forEach(vv=>{
       const l=levelOf(vv.id);
       const voff=!!S.offV[vv.id];
-      /* les deux marques : « aussi ailleurs » et « s'écarte de la Bible » */
-      const grp=idxJ[cleVerset(vv)]||[], autres=[];
-      grp.forEach(x=>{ if(x.cat.id!==cat.id&&!autres.some(y=>y.id===x.cat.id))autres.push(x.cat); });
+      /* la marque « s'écarte de la Bible ». Un verset présent dans plusieurs
+         catégories n'a pas de signe (Emmanuel : « supprime l'icône ») : sa
+         progression reste partagée. */
       let mq='';
-      if(autres.length){
-        const noms=autres.map(x=>x.name.fr||'').filter(Boolean).join(', ');
-        mq+='<span class="mq mq-jum" data-jum="'+vv.id+'" role="button" tabindex="0" title="'+besc(('Aussi dans : ')+noms+'. Toucher pour y aller.')+'">'
-          +'<svg viewBox="0 0 24 24"><path d="M3 3h13v13H3zM8 8h13v13H8z"/></svg></span>';
-      }
       if(!vv.libre&&!cat.base){
         mq+='<span class="mq mq-ecart'+(ecartConnu(vv)?' on':'')+'" data-ecart="'+vv.id+'" role="button" title="'+('Le texte s\u2019\u00e9carte de la Bible du site. Toucher si c\u2019est voulu, pour ne plus le signaler.')+'">\u2260</span>';
       }
@@ -1471,7 +1465,7 @@ function elementCat(cat){
     });
     if(!cat.base)body+='<div class="cat-custom-acts"><span class="bandeau-mini"><span class="mini-act" data-addv="1">+ '+t('addverse')+'</span><span class="mini-act" data-editc="1">'+t('rename')+'</span><span class="mini-act" data-secc="1">'+t('sec_range')+'</span>'+(cat.base?'<span class="mini-act" data-restorec="1">'+t('cat_restore')+'</span>':'')+'<span class="mini-act del" data-delc="1">'+t('del')+'</span></span></div>';
     body+='</div>';
-    div.innerHTML='<div class="cat-row"><span class="cat-check" data-act="sel"></span><span class="cat-name" data-act="exp"><span class="cat-nom-t">'+besc(cat.name.fr||'')+'</span><span class="cat-ecart'+(catEcart(cat)?' on':'')+'" data-catecart="'+cat.id+'" role="button" title="Des versets de cette catégorie s’écartent de la Bible du site. Toucher pour les voir.">≠</span><span class="cat-jum'+(catJum(cat)?' on':'')+'" data-catjum="'+cat.id+'" role="button" title="Des versets de cette catégorie sont aussi dans d’autres catégories. Toucher pour les voir."><svg viewBox="0 0 24 24"><path d="M3 3h13v13H3zM8 8h13v13H8z"/></svg></span></span><span class="cat-dist" data-act="exp">'+dist+'</span><span class="cat-pct" data-act="exp">'+pctTxt+'</span><span class="cat-go" data-act="solo" title="'+('Lancer cette catégorie')+'" aria-label="'+('Lancer cette catégorie')+'">\u25b7</span><span class="cat-chev" data-act="exp">\u203A</span></div>'+body;
+    div.innerHTML='<div class="cat-row"><span class="cat-check" data-act="sel"></span><span class="cat-name" data-act="exp"><span class="cat-nom-t">'+besc(cat.name.fr||'')+'</span><span class="cat-ecart'+(catEcart(cat)?' on':'')+'" data-catecart="'+cat.id+'" role="button" title="Des versets de cette catégorie s’écartent de la Bible du site. Toucher pour les voir.">≠</span></span><span class="cat-dist" data-act="exp">'+dist+'</span><span class="cat-pct" data-act="exp">'+pctTxt+'</span><span class="cat-go" data-act="solo" title="'+('Lancer cette catégorie')+'" aria-label="'+('Lancer cette catégorie')+'">\u25b7</span><span class="cat-chev" data-act="exp">\u203A</span></div>'+body;
     return div;
 }
 /* Sans aucune section, la liste montre les six premières catégories, puis
@@ -1485,10 +1479,10 @@ function elementSection(sec,cats){
   const tete=document.createElement('div');
   tete.className='sec-head'; tete.dataset.sectog=id;
   tete.setAttribute('role','button'); tete.setAttribute('tabindex','0');
-  const sEc=cats.some(catEcart), sJu=cats.some(catJum);
+  const sEc=cats.some(catEcart);
   let h='<span class="sec-nom">'+besc(sec?sec.name:t('sec_libres'))+'</span>'
     +'<span class="sec-mq"><span class="sec-mq-ecart'+(sEc?' on':'')+'" data-sececart="'+id+'" role="button" title="Des versets de cette section s’écartent de la Bible du site. Toucher pour les voir.">≠</span>'
-    +'<span class="sec-mq-jum'+(sJu?' on':'')+'" data-secjum="'+id+'" role="button" title="Des versets de cette section sont aussi dans d’autres catégories. Toucher pour les voir."><svg viewBox="0 0 24 24"><path d="M3 3h13v13H3zM8 8h13v13H8z"/></svg></span></span>'
+    +'</span>'
     +'<span class="sec-n">'+cats.length+'</span>';
   if(sec){
     if(cats.length)h+='<span class="sec-go" data-secgo="'+id+'" role="button" tabindex="0" title="'+t('sec_start')+'" aria-label="'+t('sec_start')+'">▷</span>';
@@ -2359,21 +2353,13 @@ function basculePourquoi(){
 }
 function majMarquesSerie(){
   const q=S.cur, it=q&&q.item; if(!it)return;
-  const qj=$('q-jum');
-  if(qj){
-    const cats=catsDuVerset(it);
-    qj.classList.toggle('on',cats.length>1);
-    qj.onclick=()=>lvInfo('Ce verset est dans : '+cats.map(c=>c.name.fr||'').filter(Boolean).join(', ')+'.\nSa progression est partagée entre elles.');
-  }
   $('opts').querySelectorAll('.opt').forEach(b=>{
     const o=q.options.find(x=>x.id===b.dataset.oid); if(!o)return;
     const pose=on=>{
       let m=b.querySelector('.omq');
-      const j=catsDuVerset(o).length>1;
-      if(!on&&!j){if(m)m.remove();return;}
+      if(!on){if(m)m.remove();return;}
       if(!m){m=document.createElement('span');m.className='omq';b.appendChild(m);}
-      m.innerHTML=(on?'<span class="omq-e" title="Ce verset s’écarte de la Bible du site">≠</span>':'')
-        +(j?'<span class="omq-j" title="Aussi dans d’autres catégories"><svg viewBox="0 0 24 24"><path d="M3 3h13v13H3zM8 8h13v13H8z"/></svg></span>':'');
+      m.innerHTML='<span class="omq-e" title="Ce verset s’écarte de la Bible du site">≠</span>';
     };
     const ecartPossible=!o.libre;
     const e=ECART[o.id];
