@@ -9,9 +9,6 @@ netlify/edge-functions/fichiers.js).
   rangés à côté de lui : Étude n'ouvre que le morceau du cours visé.
 · Une entrée « decoupe », sans fichier, redécoupe tous les cours du
   sommaire déjà rangés dans le coffre (après un changement du découpage).
-· Les articles (espèce « article ») vont dans articles/, une fois vérifiés
-  contre le catalogue que porte la branche (articles/articles.json) : le
-  fichier y est inscrit.
 · Les diagrammes des vues d'ensemble d'Étude (espèce « diagramme ») vont
   dans diagrammes/, une fois vérifiés contre le catalogue que porte la
   branche (parcours/diagrammes.json) : le fichier y est nommé.
@@ -101,14 +98,6 @@ def redecoupe(sommaire):
             sys.exit(f'« {nom} » : le fichier du coffre ne correspond pas au sommaire de la branche.')
         places += morceaux(f, nom)
     return places
-
-
-def article_verifie(nom, catalogue):
-    """un article n'entre dans le coffre que s'il est inscrit au catalogue"""
-    if not re.fullmatch(NOM, nom):
-        sys.exit(f'« {nom} » : nom de fichier d’article refusé (lettres, chiffres, points, tirets).')
-    if not any(a.get('fichier') == nom for a in catalogue.get('articles', [])):
-        sys.exit(f'« {nom} » n’est pas inscrit au catalogue des articles (articles/articles.json).')
 
 
 def diagramme_verifie(nom, catalogue):
@@ -208,7 +197,7 @@ def main():
     entrees = json.load(open(chemin, encoding='utf-8')).get('entrees') or []
     if not entrees:
         sys.exit('envoi.json ne contient aucune entrée.')
-    sommaire = catalogue = vues = prolonge = pause = None
+    sommaire = vues = prolonge = pause = None
     jours = []
     places = []
     effaces = []
@@ -236,10 +225,6 @@ def main():
             cours_verifie(f, nom, sommaire)
             places.append((f, f'cours/{nom}'))
             places += morceaux(f, nom)
-        elif espece == 'article':
-            catalogue = catalogue or json.load(open('articles/articles.json', encoding='utf-8'))
-            article_verifie(nom, catalogue)
-            places.append((f, f'articles/{nom}'))
         elif espece == 'diagramme':
             vues = vues or json.load(open('parcours/diagrammes.json', encoding='utf-8'))
             diagramme_verifie(nom, vues)
@@ -256,7 +241,7 @@ def main():
             if e.get('prolonger'):
                 prolonge = (datetime.date.fromisoformat(nom[:10]) + datetime.timedelta(days=1)).isoformat()
         else:
-            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « article », « diagramme », « meditation » ou « saint »)')
+            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « diagramme », « meditation » ou « saint »)')
     for j in effaces:
         for cle in (f'meditations/{j}.json', f'meditations/{j}.mp3', f'meditations/essais/{j}.json'):
             if existe(cle):

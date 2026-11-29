@@ -9,7 +9,7 @@
 
    Les polices : une police par rôle, les mêmes que dans les skills
    d'Emmanuel :
-   · Literata pour le texte qu'on lit longtemps (la Bible, les articles,
+   · Literata pour le texte qu'on lit longtemps (la Bible, les cours,
      les notes, les versets cités) ;
    · EB Garamond pour ce qui se touche et ce qui informe (boutons,
      navigation, états, dates, libellés, sous-titres de section) ;
@@ -1383,7 +1383,7 @@ html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.rech-fermer,.msrch-f
    la conversation est affichée se pose par-dessus elle, voile compris. */
 html:root body:not(#_):not(#_) :is(.overlay,.rech-overlay){z-index:270}
 
-/* ── LE BANDEAU REPLIÉ (Étude et Articles, plein écran) ──
+/* ── LE BANDEAU REPLIÉ (Étude, plein écran) ──
    Trois petits points crème ; à leur toucher ils s'effacent et la bande
    s'allonge en découvrant les boutons, puis elle se referme sur eux dans
    le mouvement inverse et les points reviennent (commun/cadre.js, lvRepliBandeau). */

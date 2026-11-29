@@ -77,7 +77,6 @@ const CONVERSATION = ['stockage', 'versets', 'ia-outils', 'question'];
    sous « Déconnexion » de « Mon compte ». */
 const COMPTE = ['compte'];
 const COMMUN_JS_PAGES = {
-  'articles.html': [...CONVERSATION, ...COMPTE, 'cadre'],
   'etude.html': [...CONVERSATION, ...COMPTE, 'cadre'],
   'bible.html': [...CONVERSATION, ...COMPTE],
   'memoriser.html': ['choix-verset', ...CONVERSATION, ...COMPTE],
@@ -130,7 +129,7 @@ const UI = {
   fr: {
     html: 'fr',
     notfound_text: "Cette page n'existe pas.",
-    site_desc_home: "La Bible en deux traductions françaises, un parcours de cours pour découvrir la foi catholique, des articles, une méditation chaque jour et un outil pour apprendre les versets par cœur.",
+    site_desc_home: "La Bible en deux traductions françaises, un parcours de cours pour découvrir la foi catholique, une méditation chaque jour et un outil pour apprendre les versets par cœur.",
     t_home: 'Lumen Veritatis · La foi catholique, la Bible et la méditation du jour', t_404: 'Page introuvable · Lumen Veritatis',
     search_placeholder: 'Rechercher…', search_empty: 'Aucune référence reconnue dans',
   }
@@ -199,15 +198,14 @@ const SVG_LOUPE = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" s
 const SVG_IA = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>';
 const SVG_COMPTE = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0" stroke-linecap="round"/></svg>';
 const NAV_LIENS = [['/', 'Accueil'], ['/bible.html', 'Bible'], ['/memoriser.html', 'Mémoriser'],
-                   ['/etude.html', 'Étude'], ['/articles.html', 'Articles']];
+                   ['/etude.html', 'Étude']];
 /* Les icônes de la barre du bas : un trait fin, comme la loupe et le compte. */
 const SVGB = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
 const NAV_BAS = [
   ['/', 'Accueil', SVGB('<path d="M12 3v18M7.5 8.5h9"/>')],
   ['/bible.html', 'Bible', SVGB('<path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5 2-1.5 5-1.9 8-1.5V5c-3-.4-6 0-8 1.5z"/><path d="M12 6.5V19"/>')],
   ['/memoriser.html', 'Mémoriser', SVGB('<rect x="4.5" y="7.5" width="11.5" height="13" rx=".5"/><path d="M8 4.5h11.5v13"/>')],
-  ['/etude.html', 'Étude', SVGB('<circle cx="5" cy="18.8" r="2.1"/><path d="M7.1 18.8h7.4a3.2 3.2 0 0 0 0-6.4h-5a3.2 3.2 0 0 1 0-6.4h6"/><path d="M16.5 3.2v5.6M16.5 3.2h4.3l-1.2 1.4 1.2 1.4h-4.3"/>')],
-  ['/articles.html', 'Articles', SVGB('<path d="M6.5 3.5h8l3 3v14h-11z"/><path d="M9.5 11h5M9.5 14.5h5M9.5 7.5h2.5"/>')]
+  ['/etude.html', 'Étude', SVGB('<circle cx="5" cy="18.8" r="2.1"/><path d="M7.1 18.8h7.4a3.2 3.2 0 0 0 0-6.4h-5a3.2 3.2 0 0 1 0-6.4h6"/><path d="M16.5 3.2v5.6M16.5 3.2h4.3l-1.2 1.4 1.2 1.4h-4.3"/>')]
 ];
 const VERSET_PIED = '« Le peuple qui marchait dans les ténèbres a vu une grande lumière ; sur ceux qui habitaient le pays de l\u2019ombre de la mort, une lumière a resplendi » <span class="ref-pied">Isaïe 9:1</span>';
 
@@ -837,9 +835,8 @@ ecrire('404.html', page({
   base: '/', main: main404()
 }));
 
-/* Étude : la page s'ouvre directement sur le parcours, en plein écran comme
-   un article ouvert, avec le même cadre isolé et le même bandeau
-   (retour, Bible, IA) ; pages/etude.js pose le cadre du parcours ou du
+/* Étude : la page s'ouvre directement sur le parcours, en plein écran,
+   dans un cadre isolé, avec un bandeau (retour, Bible, IA) ; pages/etude.js pose le cadre du parcours ou du
    cours ouvert, voir aussi habillage/etude.css. */
 /* Les cours de chaque thème, pour la page où l'on choisit un cours (voir
    pages/etude.js, « le choix des cours ») : pour chaque fichier de cours,
@@ -928,8 +925,8 @@ ecrire('robots.txt', REF.ouvert
   : `User-agent: *\nDisallow: /\n`);
 if (!REF.ouvert) ecrire('_headers', '/*\n  X-Robots-Tag: noindex, nofollow\n');
 
-// les anciennes adresses (bibliothèque, article, à propos, /en/, Ressources) retombent sur l'accueil, en 301
-ecrire('_redirects', ['/bibliotheque/*  /  301', '/article/*  /  301', '/a-propos/*  /  301', '/en/*  /  301', '/ressources.html  /  301'].join('\n') + '\n');
+// les anciennes adresses (bibliothèque, article, à propos, /en/, Ressources, Articles) retombent sur l'accueil, en 301
+ecrire('_redirects', ['/bibliotheque/*  /  301', '/article/*  /  301', '/a-propos/*  /  301', '/en/*  /  301', '/ressources.html  /  301', '/articles.html  /  301', '/articles/*  /  301'].join('\n') + '\n');
 
 // table des livres bibliques pour la recherche de références (Jean 3:16)
 const tableBible = (src, base) => {
@@ -1015,53 +1012,6 @@ if (fs.existsSync(PAGES + 'memoriser.html')) {
   mh = polices(injecteAvant(mh, '</head>', habillage('memoriser')));
   fs.writeFileSync(`${OUT}/memoriser.html`, mh);
   console.log('Copié : memoriser.html');
-}
-
-/* ── ARTICLES ──
-   Une page en lecture seule, la même pour tous : le catalogue du dépôt
-   (articles/articles.json) dit les catégories, leurs sections et les
-   articles, dans l'ordre où ils paraissent ; chaque article est un fichier
-   du coffre R2 (articles/), servi à /articles/<fichier>. La fabrication
-   vérifie le catalogue et le pose dans la page ; pages/articles.js fait la
-   liste et ouvre un article en plein écran, comme un cours d'Étude.
-   Forme du catalogue : {categories: [{id, nom, sections: [{id, nom}]}],
-   articles: [{fichier, question, extrait, categorie, section}]}, la
-   section étant facultative. */
-{
-  const CATALOGUE = JSON.parse(fs.readFileSync('articles/articles.json', 'utf8'));
-  const cats = CATALOGUE.categories || [], arts = CATALOGUE.articles || [];
-  const vus = new Set();
-  for (const a of arts) {
-    const ou = 'articles.json, « ' + (a.question || a.fichier || '?') + ' » : ';
-    if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(a.fichier || '')) throw new Error(ou + 'nom de fichier refusé');
-    if (vus.has(a.fichier)) throw new Error(ou + 'fichier inscrit deux fois');
-    vus.add(a.fichier);
-    if (!a.question) throw new Error(ou + 'question manquante');
-    const c = cats.find(x => x.id === a.categorie);
-    if (!c) throw new Error(ou + 'catégorie inconnue');
-    if (a.section && !(c.sections || []).some(s => s.id === a.section)) throw new Error(ou + 'section inconnue');
-  }
-  const svg = (d, w = 1.6) => `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-  ecrire('articles.html', page({
-    lang: 'fr', title: 'Articles · Questions sur la foi catholique · Lumen Veritatis',
-    description: 'Des questions sur la foi catholique et leurs réponses, claires pour qui découvre le sujet, utiles pour qui veut l’approfondir.',
-    chemin: '/articles.html',
-    base: '/', hab: 'etude articles', familles: 'articles.html',
-    main: `<div class="art-page">
-    <div class="fil" id="fil"></div>
-    <div class="tete"><h1 id="titre-liste">Articles</h1></div>
-    <div id="liste"></div>
-  </div>
-  <div class="et-charge fini" id="et-charge"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>
-  <div class="res-plein-acts" id="et-acts" hidden>
-    <button type="button" id="et-retour" class="res-plein-x" aria-label="Revenir">${svg('<path d="M19.5 12h-15M10.5 6l-6 6 6 6"/>')}</button>
-    <button type="button" id="et-bible" class="res-plein-x res-plein-bible" aria-label="Ouvrir la Bible">${svg('<path d="M12 6.5C10.3 5.2 7.8 4.6 4 4.6v13.2c3.8 0 6.3.6 8 1.9 1.7-1.3 4.2-1.9 8-1.9V4.6c-3.8 0-6.3.6-8 1.9z"/><path d="M12 6.5v13.2"/>')}</button>
-    <button type="button" id="et-ia" class="res-plein-x res-plein-bible res-plein-ia" aria-label="Poser une question à l’IA sur cet article" title="Question à l’IA">${svg('<path d="M10 3.5l1.6 4.4 4.4 1.6-4.4 1.6L10 15.5l-1.6-4.4L4 9.5l4.4-1.6zM18 13.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/>', 1.5)}</button>
-  </div>
-  <script>const ARTICLES=${JSON.stringify(CATALOGUE).replace(/</g, '\\u003c')};</script>
-  <script>${fs.readFileSync(PAGES + 'articles.js', 'utf8')}</script>`
-  }));
-  console.log('Articles : ' + arts.length + ' article(s), ' + cats.length + ' catégorie(s)');
 }
 
 // ── Fichiers communs à toutes les pages : panneau Bible, service worker, manifestes, icônes ──
@@ -1556,15 +1506,14 @@ function poseVersSeraphin(livre) {
 }
 
 
-/* ── RÉFÉRENCEMENT : titres des cours et des articles, plan du site ──
-   Les cours et les articles vivent dans le coffre et s'ouvrent dans un
-   cadre ; pour les moteurs de recherche, chacun est aussi une page à son
-   adresse (/parcours/cours/<fichier>, /articles/<fichier>). Le passage du
+/* ── RÉFÉRENCEMENT : titres des cours, plan du site ──
+   Les cours vivent dans le coffre et s'ouvrent dans un cadre ; pour les
+   moteurs de recherche, chacun est aussi une page à son adresse
+   (/parcours/cours/<fichier>). Le passage du
    coffre (netlify/edge-functions/fichiers.js) leur donne alors un titre,
    une description et un lien vers le site, tirés d'ici :
-   · un cours : le titre de son thème, et la première phrase de
-     l'explication du thème dans le parcours ;
-   · un article : sa question et son extrait, dans le catalogue.
+   le titre de son thème, et la première phrase de l'explication du thème
+   dans le parcours.
    La fabrication écrit ces textes dans un module que lit le passage
    (Netlify l'assemble après la fabrication), puis le plan du site. */
 {
@@ -1575,7 +1524,7 @@ function poseVersSeraphin(livre) {
     t = t.slice(0, n - 1);
     return t.slice(0, t.lastIndexOf(' ')).replace(/[\s,;:·–-]+$/, '') + '…';
   };
-  const ref = { ouvert: !!REF.ouvert, adresse: ADRESSE, cours: {}, articles: {} };
+  const ref = { ouvert: !!REF.ouvert, adresse: ADRESSE, cours: {} };
   if (fs.existsSync('parcours/la-foi-catholique.html')) {
     const parcours = fs.readFileSync('parcours/la-foi-catholique.html', 'utf8');
     const liens = JSON.parse(fs.readFileSync('parcours/cours.json', 'utf8'));
@@ -1599,25 +1548,20 @@ function poseVersSeraphin(livre) {
       };
     }
   }
-  const CAT = JSON.parse(fs.readFileSync('articles/articles.json', 'utf8'));
-  for (const a of CAT.articles || []) {
-    ref.articles[a.fichier] = { titre: propre(a.question) + ' · Lumen Veritatis', description: coupe(a.extrait || a.question) };
-  }
   fs.writeFileSync('netlify/savoir/referencement.js',
     '/* Fichier écrit par la fabrication (fabrication/build-bi.js) : ne pas le modifier à la main. */\n'
     + 'export const REFERENCEMENT = ' + JSON.stringify(ref) + ';\n');
-  const adresses = ['/', '/bible.html', '/memoriser.html', '/etude.html', '/articles.html', '/confidentialite.html', '/nouveautes.html', '/heures.html',
-    ...Object.keys(ref.cours).map(f => '/parcours/cours/' + encodeURIComponent(f)),
-    ...Object.keys(ref.articles).map(f => '/articles/' + encodeURIComponent(f))];
+  const adresses = ['/', '/bible.html', '/memoriser.html', '/etude.html', '/confidentialite.html', '/nouveautes.html', '/heures.html',
+    ...Object.keys(ref.cours).map(f => '/parcours/cours/' + encodeURIComponent(f))];
   ecrire('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + adresses.map(a => `  <url><loc>${ADRESSE}${a}</loc></url>`).join('\n') + '\n</urlset>\n');
-  console.log(`Référencement : ${Object.keys(ref.cours).length} fichiers de cours, ${Object.keys(ref.articles).length} articles, plan du site (${adresses.length} adresses), moteurs ${REF.ouvert ? 'ouverts' : 'fermés'}`);
+  console.log(`Référencement : ${Object.keys(ref.cours).length} fichiers de cours, plan du site (${adresses.length} adresses), moteurs ${REF.ouvert ? 'ouverts' : 'fermés'}`);
 }
 
 /* Garde-fou : la barre et le pied sont identiques sur toutes les pages. La
    fabrication échoue si l'un d'eux dérive. */
 {
-  const surfaces = ['index.html', 'bible.html', 'memoriser.html', 'articles.html', 'etude.html', '404.html'];
+  const surfaces = ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html'];
   const ref = { h: null, f: null };
   let vues = 0;
   for (const f of surfaces) {

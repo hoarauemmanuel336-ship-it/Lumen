@@ -8,7 +8,7 @@
 
    Trois façons d'ouvrir une conversation : un texte sélectionné fait
    paraître un petit bandeau (copier, demander à l'IA) ; le bouton de
-   l'IA, dans le bandeau d'un article ouvert ou d'Étude, interroge
+   l'IA, dans le bandeau d'Étude, interroge
    toute la page ; l'icône de l'IA, dans la barre du haut de chaque page,
    ouvre une conversation libre (ou reprend celle qui est en cours).
 
@@ -30,7 +30,7 @@
    les supprime pour de bon. « Mémoire » montre et corrige ce que l'IA
    retient de la personne connectée (commun/ia-outils.js).
 
-   Dans Articles et Étude, la page tourne dans un cadre isolé qui
+   Dans Étude, la page tourne dans un cadre isolé qui
    n'a aucun accès au site : le cadre dit seulement ce qui y est
    sélectionné (QA_CADRE, ajouté à chaque page encadrée), et c'est la
    page du site qui montre le bandeau. Dans la Bible, les deux icônes
@@ -129,7 +129,7 @@ function qaPoseBouton(){
 window.addEventListener('scroll',()=>{if(QA_SEL&&QA_SEL.cadre)qaPoseBouton();},true);
 window.addEventListener('resize',()=>{if(QA_SEL)qaPoseBouton();});
 
-/* Articles et Étude : la page reçoit la sélection d'un cadre.
+/* Étude : la page reçoit la sélection d'un cadre.
    source : le titre de l'élément ouvert ; code : la page entière, dont
    l'IA reçoit tout le texte (voir qaTexteDe) ; ref : où la page est
    rangée dans le compte, pour la relire quand la conversation est
@@ -550,7 +550,7 @@ function qaRemiseAZero(){
   QA_MSGS=[]; QA_VU=[]; QA_ID=''; QA_ATTENTE=false; QA_TOUR++; QA_PIECES=[]; QA_MODIF=-1;
   qaMajEnvoi(); qaRendPieces(); qaModifFin(true);
 }
-/* le bouton de l'IA d'une page ouverte (article, cours) : rangé puis
+/* le bouton de l'IA d'une page ouverte (cours, diagramme) : rangé puis
    rappelé, le panneau retombe sur ce qu'on a quitté, tant qu'on n'a pas
    entamé une conversation sur une autre page (Emmanuel) */
 function qaReprend(passage,code){

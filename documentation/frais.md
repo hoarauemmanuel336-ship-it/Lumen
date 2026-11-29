@@ -5,7 +5,7 @@ Le site s'appuie sur cinq services. Chacun a une offre gratuite ; certains peuve
 ## Ce que le site fait déjà
 
 - **L'IA et la voix ne coûtent qu'à Emmanuel, et seulement pour lui.** La conversation avec l'IA n'utilise la clé du site que pour le compte d'Emmanuel ; tout autre compte doit donner sa propre clé de l'API Anthropic, et c'est lui qui paie ses questions. La méditation du jour coûte la même chose qu'il y ait un lecteur ou dix mille : elle s'écrit et se lit une fois par jour, puis se sert depuis le coffre.
-- **Le coffre R2 ne se fait jamais lire en boucle par un même lecteur** : les cours, les articles et la méditation restent dans la mémoire du navigateur une fois lus.
+- **Le coffre R2 ne se fait jamais lire en boucle par un même lecteur** : les cours, les diagrammes et la méditation restent dans la mémoire du navigateur une fois lus.
 - **Les anciens fichiers du coffre sont réservés au compte d'Emmanuel** : personne d'autre ne peut les télécharger.
 
 ## Les réglages à faire, service par service
@@ -44,4 +44,4 @@ L'abonnement donne un nombre de crédits par mois ; la méditation se raccourcit
 
 ## Quand le site deviendra public
 
-Le site est ouvert : les cours, les articles et la méditation pourront être gardés par Netlify au plus près des lecteurs, pour qu'un même fichier ne soit lu qu'une fois dans le coffre : c'est à faire en même temps que l'ouverture.
+Le site est ouvert : les cours, les diagrammes et la méditation pourront être gardés par Netlify au plus près des lecteurs, pour qu'un même fichier ne soit lu qu'une fois dans le coffre : c'est à faire en même temps que l'ouverture.

@@ -20,7 +20,7 @@ Le niveau de réflexion de l'IA est réglé sur « moyen » pour tous les usages
 
 | Usage | Où | Modèle | Pourquoi ce modèle |
 |---|---|---|---|
-| Conversation | L'icône de l'IA dans la barre du haut (toutes les pages), « Demander à l'IA » sur un texte sélectionné, le bouton de l'IA dans un article ouvert ou dans Étude | Claude Opus 5.5, avec réflexion, recherche sur internet et les outils du site | Une réponse de doctrine ou d'exégèse doit être juste avant tout, et la conversation peut composer un livre ou un cours entier : c'est le travail du plus grand modèle. |
+| Conversation | L'icône de l'IA dans la barre du haut (toutes les pages), « Demander à l'IA » sur un texte sélectionné, le bouton de l'IA dans Étude | Claude Opus 5.5, avec réflexion, recherche sur internet et les outils du site | Une réponse de doctrine ou d'exégèse doit être juste avant tout, et la conversation peut composer un livre ou un cours entier : c'est le travail du plus grand modèle. |
 | Méditation du jour | L'accueil, une nouvelle chaque nuit, la même pour tous | Claude Opus 5.5, puis la voix « Victoria » d'ElevenLabs (modèle `eleven_v4`) | Un texte de foi lu chaque jour par tous doit être juste et bien écrit : c'est le travail du plus grand modèle. Emmanuel veut pour la voix « toujours le meilleur modèle ». |
 
 **Conversation.** Emmanuel : « quelque chose d'aussi abouti que Claude sur tous les aspects ». Le panneau de l'IA s'ouvre de trois façons : l'icône de l'IA dans la barre du haut de chaque page (conversation libre, ou celle en cours) ; un texte sélectionné, qui fait paraître deux icônes collées, copier et demander à l'IA (dans la Bible, elles prennent place dans le petit menu de la sélection, collées à « Retirer ») ; le bouton de l'IA au bout du bandeau d'un article ouvert ou d'Étude, qui interroge toute la page. Le panneau est un salon de discussion : le passage en tête quand il y en a un, puis les messages. On peut joindre des images ou des PDF (trombone, collage, glisser-déposer ; 4,5 Mo par pièce, cinq par message), arrêter une réponse en cours (le bouton d'envoi devient un carré), relancer la dernière réponse, modifier une question (la conversation repart d'elle). Chaque réponse montre, repliés, le résumé de la réflexion de l'IA et ce qu'elle a fait, puis son texte (titres, listes, tableaux, citations), et ses sources prises sur internet.
@@ -36,7 +36,7 @@ Les outils du site s'exécutent dans la page (`commun/question.js`, `commun/ia-o
 
 **La mémoire.** Emmanuel : « l'IA doit avoir la mémoire, juste pas synchronisée avec Claude ». Une liste de lignes (`meta/ia_memoire`) que l'IA reçoit à chaque message et tient à jour par l'outil memoire : qui il est, ce qu'il étudie, ses projets, ses préférences sur les réponses. « Mémoire », dans « Mes questions » et dans « Mon compte », la montre et la corrige. Elle n'a aucun lien avec la mémoire de Claude.
 
-Dans Articles et Étude, la page tourne dans un cadre isolé : le cadre dit seulement ce qui y est sélectionné, et c'est la page du site qui montre le bouton.
+Dans Étude, la page tourne dans un cadre isolé : le cadre dit seulement ce qui y est sélectionné, et c'est la page du site qui montre le bouton.
 
 ## Les règles d'écriture du site
 

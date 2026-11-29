@@ -3,8 +3,6 @@ sur la même branche, les fichiers demandés, décompressés, avec
 recu/fiches.json qui dit lesquels ont été trouvés.
 · Cours d'Étude (espèce « cours ») : « titres » nomme un fichier ou un
   cours qu'il contient ; le sommaire du dépôt dit lequel.
-· Articles (espèce « article ») : « titres » nomme un fichier ou une
-  question ; le catalogue du dépôt (articles/articles.json) dit lequel.
 · Méditations (espèce « meditation ») : « titres » nomme « journal »,
   « reglages » ou un jour (AAAA-MM-JJ), pour la tâche programmée qui écrit
   la méditation (documentation/meditation.md). Un fichier absent du
@@ -31,13 +29,6 @@ if espece == 'cours':
     def cherche(tl):
         return [n for n in sommaire if n.casefold() == tl or n.casefold() == tl + '.html'] or \
                [n for n, s in sommaire.items() if any(tl in titre.casefold() for titre in s['cours'].values())]
-elif espece == 'article':
-    articles = json.load(open('articles/articles.json', encoding='utf-8')).get('articles', [])
-    dossier = 'articles'
-
-    def cherche(tl):
-        return [a['fichier'] for a in articles if a['fichier'].casefold() in (tl, tl + '.html')] or \
-               [a['fichier'] for a in articles if tl in a.get('question', '').casefold()]
 elif espece == 'meditation':
     dossier = 'meditations'
     import re
@@ -49,7 +40,7 @@ elif espece == 'meditation':
             return [n]
         return []
 else:
-    sys.exit(f'Espèce inconnue : {espece} (« cours », « article » ou « meditation »)')
+    sys.exit(f'Espèce inconnue : {espece} (« cours » ou « meditation »)')
 
 os.makedirs('recu', exist_ok=True)
 voulus, introuvables = [], []

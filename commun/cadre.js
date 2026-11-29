@@ -1,6 +1,6 @@
 /* ════════════════════════════════════════════════════════════════════
-   LE CADRE ISOLÉ D'ÉTUDE ET D'ARTICLES
-   Une page (parcours, cours, article) tourne dans un cadre isolé :
+   LE CADRE ISOLÉ D'ÉTUDE
+   Une page (parcours, cours, diagramme) tourne dans un cadre isolé :
    sandbox sans allow-same-origin, donc elle ne peut lire ni les comptes,
    ni les données, ni le reste de la page. Elle parle à la page par
    messages, et la page les écoute. pageCadre(code) écrit le document du

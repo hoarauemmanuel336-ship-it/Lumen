@@ -1,7 +1,7 @@
 {
   "name": "Lumen Veritatis",
   "short_name": "Lumen",
-  "description": "Théologie catholique : articles, Bible, mémorisation.",
+  "description": "Théologie catholique : Bible, cours, mémorisation.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

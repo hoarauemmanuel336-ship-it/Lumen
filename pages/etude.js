@@ -1,7 +1,6 @@
 /* ═══════════ ÉTUDE ═══════════
    La page s'ouvre directement sur le parcours, en plein écran, sans la
-   barre du site, et se lit « tout pareil » qu'un article ouvert : cadre
-   isolé (commun/cadre.js), bandeau crème en bas à gauche (retour, Bible,
+   barre du site : cadre isolé (commun/cadre.js), bandeau crème en bas à gauche (retour, Bible,
    question à l'IA), replié derrière trois points, mémoire de lecture.
    Le parcours vient du site (/parcours/), chaque cours du coffre R2
    (/parcours/cours/, voir netlify/edge-functions/fichiers.js). « Ouvrir le

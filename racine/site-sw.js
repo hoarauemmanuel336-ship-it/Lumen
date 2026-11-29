@@ -4,7 +4,7 @@
    Mémoriser a le sien (memoriser-sw.js), limité à sa page. Celui-ci garde
    sur l'appareil le reste du site : les pages, leurs scripts, la Bible dans
    ses deux traductions, l'outil de connexion et les polices. Les données
-   (articles, ressources, notes) sont gardées de leur côté par Firebase,
+   (notes, Mémoriser) sont gardées de leur côté par Firebase,
    qui conserve sur l'appareil tout ce qui a déjà été lu.
 
    Trois façons de servir :
@@ -28,7 +28,7 @@
 'use strict';
 var SITE = 'lv-site-__SITE_V__';
 var BIBLE = 'lv-bible-__BIBLE_V__';
-var PAGES = ['/', '/index.html', '/bible.html', '/articles.html', '/etude.html'];
+var PAGES = ['/', '/index.html', '/bible.html', '/etude.html'];
 
 self.addEventListener('install', function (e) { e.waitUntil(self.skipWaiting()); });
 

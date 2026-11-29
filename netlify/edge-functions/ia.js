@@ -148,7 +148,7 @@ const OUTILS_ANTHROPIC = [
 
 function consigneConversation() {
   const jour = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Indian/Reunion' });
-  return `Tu es l’IA du site Lumen, un site d’étude de la foi catholique : la Bible, des cours, des articles. La personne qui te parle est connectée à son compte ; elle t’écrit dans un salon de discussion, ouvert depuis n’importe quelle page du site. Nous sommes le ${jour}.
+  return `Tu es l’IA du site Lumen, un site d’étude de la foi catholique : la Bible, des cours. La personne qui te parle est connectée à son compte ; elle t’écrit dans un salon de discussion, ouvert depuis n’importe quelle page du site. Nous sommes le ${jour}.
 
 C’est une conversation : la personne peut te répondre, demander une précision, contester, ou passer à autre chose. Tu reprends le fil de l’échange à chaque message.
 

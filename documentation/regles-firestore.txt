@@ -36,7 +36,7 @@ LE PAS À PAS
    immédiat, il n'y a rien à redéployer sur Netlify.
 
 7. Reviens sur le site, connecté : tout doit fonctionner comme avant
-   (Bible, Mémoriser, Étude, Articles).
+   (Bible, Mémoriser, Étude).
 
 
 LE TEXTE À COLLER

@@ -10,10 +10,9 @@
    · /parcours/cours/<nom> sert les cours d'Étude, rangés dans cours/
      du coffre. Ils gardent l'adresse qu'ils avaient sur le site : leur
      progression, gardée par le navigateur sous cette adresse, reste.
-   · /articles/<nom> sert les articles, rangés dans articles/ du coffre.
    · /parcours/diagrammes/<nom> sert les diagrammes des vues d'ensemble
      d'Étude, rangés dans diagrammes/ du coffre.
-   · Un cours ou un article ouvert directement à son adresse (un lecteur
+   · Un cours ouvert directement à son adresse (un lecteur
      venu d'un moteur de recherche, ou le moteur lui-même) reçoit en plus
      son titre, sa description et un lien vers le site (voir habille).
    Le coffre et sa signature : netlify/serveur/r2.js.
@@ -77,8 +76,8 @@ async function sert(req, cle) {
   return new Response(req.method === 'HEAD' ? null : r.body, { status: r.status, headers: h });
 }
 
-/* ── UN COURS OU UN ARTICLE OUVERT À SON ADRESSE ──
-   Étude et Articles demandent leurs fichiers par la page et les posent
+/* ── UN COURS OUVERT À SON ADRESSE ──
+   Étude demande ses fichiers par la page et les posent
    dans leur cadre : ils les reçoivent tels quels. Ouvert directement à son
    adresse, le fichier est une page à lui seul, celle que retiennent les
    moteurs de recherche : sa tête reçoit le titre et la description du
@@ -100,9 +99,9 @@ function tete(nom, dossier) {
   if (dossier === 'cours/') nom = themeDuMorceau(nom) || nom;
   const esc = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const cours = dossier === 'cours/', diagramme = dossier === 'diagrammes/';
-  const fiche = diagramme ? null : (cours ? REFERENCEMENT.cours : REFERENCEMENT.articles)[nom];
-  const adresse = (cours ? '/parcours/cours/' : diagramme ? '/parcours/diagrammes/' : '/articles/') + encodeURIComponent(nom);
-  const vers = (cours ? '/etude.html#c/' : diagramme ? '/etude.html#d/' : '/articles.html#a/') + encodeURIComponent(nom);
+  const fiche = diagramme ? null : REFERENCEMENT.cours[nom];
+  const adresse = (cours ? '/parcours/cours/' : '/parcours/diagrammes/') + encodeURIComponent(nom);
+  const vers = (cours ? '/etude.html#c/' : '/etude.html#d/') + encodeURIComponent(nom);
   const lien = `<style>#lv-lumen{position:fixed;left:18px;bottom:18px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#efe6cf;color:#000;font:500 16px/1 "EB Garamond",Georgia,serif;letter-spacing:.01em;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.55)}#lv-lumen:hover{background:#f6efdc}#lv-lumen svg{flex:none}@media print{#lv-lumen{display:none}}</style>`
     + `<script>addEventListener('DOMContentLoaded',function(){if(window.top!==window)return;var a=document.createElement('a');a.id='lv-lumen';a.href=${JSON.stringify(vers)};a.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>Lire sur Lumen Veritatis';document.body.appendChild(a);});</script>`;
   return {
@@ -147,9 +146,6 @@ function habille(octets, nom, dossier) {
    décompresse lui-même. Le rare navigateur qui ne lit pas le gzip reçoit
    le cours décompressé ici. Un cours rangé sans compression part tel
    quel. */
-/* Les articles (articles/ du coffre, servis à /articles/<nom>) suivent le
-   même chemin : rangés compressés par le robot, revalidés à chaque
-   ouverture, lus dans le cadre isolé de la page Articles. */
 async function sertCours(req, nom, suite, dossier = 'cours/') {
   if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(nom)) return new Response('Introuvable.', { status: 404 });
   const entetes = {};
@@ -254,18 +250,14 @@ export default async (req, context) => {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/diagrammes/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'diagrammes/');
   }
-  if (url.pathname.startsWith('/articles/')) {
-    try { cle = decodeURIComponent(url.pathname.slice('/articles/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
-    return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'articles/');
-  }
   try { cle = decodeURIComponent(url.pathname.slice('/fichiers/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
   /* les anciens fichiers du coffre (pages, copies et médias des anciennes
      ressources et des anciens articles) sont à Emmanuel seul : la page les
      demande avec son jeton de connexion, que Google vérifie ; les cours et
-     les articles, eux, sont ouverts à tous. */
+     les diagrammes, eux, sont ouverts à tous. */
   const u = await quiEst((req.headers.get('authorization') || '').replace(/^Bearer\s+/i, ''));
   if (!u || u.email !== PROPRIETAIRE || !u.verifie) return new Response('Accès réservé.', { status: 403, headers: { 'cache-control': 'no-store' } });
   return sert(req, cle);
 };
 
-export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*', '/articles/*'] };
+export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*'] };
