@@ -480,7 +480,7 @@
      "paires": [
       {
        "titre": "La patristique",
-       "diagramme": null,
+       "diagramme": "22-la-patristique.html",
        "video": null,
        "desc": "Qui sont les Pères et pourquoi les lire."
       }
@@ -493,20 +493,20 @@
      "paires": [
       {
        "titre": "Les Pères apostoliques, de la Didachè à la Lettre à Diognète",
-       "diagramme": null,
+       "diagramme": "23-les-peres-apostoliques.html",
        "video": null,
        "desc": "Les écrits des disciples des apôtres, de la Didachè à la Lettre à Diognète."
       },
       {
        "titre": "Les apologistes et la gnose",
        "desc": "Les défenseurs de la foi face aux païens et à la gnose, un courant qui promettait le salut par un savoir secret.",
-       "diagramme": null,
+       "diagramme": "23-les-apologistes-et-la-gnose.html",
        "video": null
       },
       {
        "titre": "L’Afrique et Alexandrie",
        "desc": "L’Afrique latine (Carthage) et Alexandrie : Tertullien, Cyprien, Clément et Origène.",
-       "diagramme": null,
+       "diagramme": "23-l-afrique-et-alexandrie.html",
        "video": null
       }
      ],
@@ -518,25 +518,25 @@
      "paires": [
       {
        "titre": "Athanase, Eusèbe, Cyrille de Jérusalem et Éphrem",
-       "diagramme": null,
+       "diagramme": "24-athanase-eusebe-cyrille-de-jerusalem-et-ephrem.html",
        "video": null,
        "desc": "Le défenseur de Nicée, le premier historien de l’Église, un catéchiste et un poète."
       },
       {
        "titre": "Les Cappadociens",
        "desc": "Basile, Grégoire de Nazianze et Grégoire de Nysse.",
-       "diagramme": null,
+       "diagramme": "24-les-cappadociens.html",
        "video": null
       },
       {
        "titre": "Jean Chrysostome et Cyrille d’Alexandrie",
-       "diagramme": null,
+       "diagramme": "24-jean-chrysostome-et-cyrille-d-alexandrie.html",
        "video": null,
        "desc": "Le grand prédicateur de Constantinople et le défenseur de Marie Mère de Dieu."
       },
       {
        "titre": "Le Pseudo-Denys, Maxime le Confesseur et Jean Damascène",
-       "diagramme": null,
+       "diagramme": "24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene.html",
        "video": null,
        "desc": "La mystique, la défense des deux volontés du Christ et une synthèse de la foi."
       }
@@ -549,13 +549,13 @@
      "paires": [
       {
        "titre": "Hilaire, Ambroise, Jérôme, Léon le Grand et Pierre Chrysologue",
-       "diagramme": null,
+       "diagramme": "25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue.html",
        "video": null,
        "desc": "Les grands évêques et docteurs latins du IVe et du Ve siècle."
       },
       {
        "titre": "Boèce, Cassiodore, Grégoire le Grand, Isidore et Bède",
-       "diagramme": null,
+       "diagramme": "25-boece-cassiodore-gregoire-le-grand-isidore-et-bede.html",
        "video": null,
        "desc": "Ceux qui transmettent la culture chrétienne au Moyen Âge naissant."
       }
@@ -568,13 +568,13 @@
      "paires": [
       {
        "titre": "La vie, les Confessions et le philosophe",
-       "diagramme": null,
+       "diagramme": "26-la-vie-les-confessions-et-le-philosophe.html",
        "video": null,
        "desc": "Sa vie, sa conversion racontée dans les Confessions, et sa pensée philosophique."
       },
       {
        "titre": "Les combats et les grandes œuvres",
-       "diagramme": null,
+       "diagramme": "26-les-combats-et-les-grandes-oeuvres.html",
        "video": null,
        "desc": "Ses combats contre les manichéens, les donatistes et Pélage, et la Cité de Dieu."
       }
