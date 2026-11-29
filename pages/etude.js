@@ -1071,11 +1071,13 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     try{o.f.contentWindow.postMessage({lvMode:vuesDuLien()?'vues':'cours'},'*');}catch(_){}
   }
   /* la page des vues d'un thème : ses vues, et pour chacune le choix du
-     diagramme ou de la vidéo ; ce qui n'est pas encore fait reste éteint */
+     diagramme ou de la vidéo ; ce qui n'est pas encore fait reste éteint.
+     Elle garde la couleur d'accent du site, la crème, et non la couleur du
+     bloc (Emmanuel : « ne met pas de couleur mais la couleur d'accent du
+     site ») ; les couleurs des blocs restent dans le parcours. */
   const ICONE_CAMERA='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
   const ICONE_DIAGRAMME='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="7" height="5"/><rect x="14" y="3.5" width="7" height="5"/><rect x="8.5" y="15.5" width="7" height="5"/><path d="M6.5 8.5v3.5h11V8.5M12 12v3.5"/></svg>';
   const VUES_BLOCS=()=>(typeof DIAGRAMMES==='object'&&DIAGRAMMES&&DIAGRAMMES.blocs)||[];
-  const teinte=c=>{const h=String(c||'#efe6cf').replace('#','');const n=parseInt(h,16);return '--a:'+c+';--r:'+((n>>16)&255)+' '+((n>>8)&255)+' '+(n&255);};
   function trouveTheme(n){for(const b of VUES_BLOCS())for(const t of b.themes)if(t.n===n)return {b,t};return null;}
   function vueThemeDuLien(){
     const m=/^#vt\/(\d{2,3})$/.exec(location.hash||'');
@@ -1091,7 +1093,6 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     const o={id:'vt_'+n,genre:'vues',titre:t.titre};
     const d=document.createElement('div');
     d.className='et-choix et-vtp';
-    d.setAttribute('style',teinte(b.couleur));
     const bouton=(f,lib,ic,att)=>f?'<a href="#" class="et-vp-b" '+att+'="'+esc(f)+'">'+ic+'<span>'+lib+'</span></a>'
       :'<span class="et-vp-b off" aria-disabled="true">'+ic+'<span>'+lib+'</span><em>à venir</em></span>';
     d.innerHTML='<div class="et-choix-in"><div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
