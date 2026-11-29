@@ -240,19 +240,19 @@
       {
        "titre": "La conquête et les Juges",
        "desc": "Josué, les Juges et Ruth.",
-       "diagramme": null,
+       "diagramme": "15-la-conquete-et-les-juges.html",
        "video": null
       },
       {
        "titre": "La royauté",
        "desc": "Samuel, les Rois et les Chroniques.",
-       "diagramme": null,
+       "diagramme": "15-la-royaute.html",
        "video": null
       },
       {
        "titre": "Après l’exil",
        "desc": "Esdras et Néhémie, Tobie, Judith, Esther, les Maccabées.",
-       "diagramme": null,
+       "diagramme": "15-apres-l-exil.html",
        "video": null
       }
      ],
@@ -264,14 +264,14 @@
      "paires": [
       {
        "titre": "Les Psaumes",
-       "diagramme": null,
+       "diagramme": "16-les-psaumes.html",
        "video": null,
        "desc": "Les cent cinquante psaumes, prière d’Israël et de l’Église."
       },
       {
        "titre": "Les livres de sagesse",
        "desc": "Job, Proverbes, Qohélet, le Cantique, la Sagesse et le Siracide.",
-       "diagramme": null,
+       "diagramme": "16-les-livres-de-sagesse.html",
        "video": null
       }
      ],
@@ -283,50 +283,50 @@
      "paires": [
       {
        "titre": "Le prophétisme",
-       "diagramme": null,
+       "diagramme": "17-le-prophetisme.html",
        "video": null,
        "desc": "Ce qu’est un prophète et sa mission."
       },
       {
        "titre": "Isaïe",
-       "diagramme": null,
+       "diagramme": "17-isaie.html",
        "video": null,
        "desc": "Le prophète du Messie et de la consolation."
       },
       {
        "titre": "Jérémie, les Lamentations et Baruch",
-       "diagramme": null,
+       "diagramme": "17-jeremie-les-lamentations-et-baruch.html",
        "video": null,
        "desc": "Le prophète de la nouvelle Alliance, avec les Lamentations et Baruch."
       },
       {
        "titre": "Ézéchiel",
-       "diagramme": null,
+       "diagramme": "17-ezechiel.html",
        "video": null,
        "desc": "Le prophète de l’exil et de la gloire de Dieu."
       },
       {
        "titre": "Daniel",
-       "diagramme": null,
+       "diagramme": "17-daniel.html",
        "video": null,
        "desc": "Les visions et l’espérance du Royaume."
       },
       {
        "titre": "Les petits prophètes du temps assyrien",
        "desc": "Amos, Osée, Michée et Jonas.",
-       "diagramme": null,
+       "diagramme": "17-les-petits-prophetes-du-temps-assyrien.html",
        "video": null
       },
       {
        "titre": "Ceux du temps babylonien",
        "desc": "Les petits prophètes du temps babylonien : Sophonie, Nahum, Habacuc et Abdias.",
-       "diagramme": null,
+       "diagramme": "17-ceux-du-temps-babylonien.html",
        "video": null
       },
       {
        "titre": "Ceux d’après l’exil",
        "desc": "Les petits prophètes d’après l’exil : Joël, Aggée, Zacharie et Malachie.",
-       "diagramme": null,
+       "diagramme": "17-ceux-d-apres-l-exil.html",
        "video": null
       }
      ],
@@ -338,31 +338,31 @@
      "paires": [
       {
        "titre": "La formation et l’historicité des Évangiles",
-       "diagramme": null,
+       "diagramme": "18-la-formation-et-l-historicite-des-evangiles.html",
        "video": null,
        "desc": "Comment les Évangiles se sont formés, et pourquoi ils sont fiables."
       },
       {
        "titre": "Matthieu",
-       "diagramme": null,
+       "diagramme": "18-matthieu.html",
        "video": null,
        "desc": "L’Évangile du Messie et du Royaume."
       },
       {
        "titre": "Marc",
-       "diagramme": null,
+       "diagramme": "18-marc.html",
        "video": null,
        "desc": "L’Évangile du Fils de Dieu qui se révèle peu à peu."
       },
       {
        "titre": "Luc",
-       "diagramme": null,
+       "diagramme": "18-luc.html",
        "video": null,
        "desc": "L’Évangile de la miséricorde."
       },
       {
        "titre": "Jean",
-       "diagramme": null,
+       "diagramme": "18-jean.html",
        "video": null,
        "desc": "L’Évangile du Verbe fait chair."
       }
@@ -375,43 +375,43 @@
      "paires": [
       {
        "titre": "Les Actes",
-       "diagramme": null,
+       "diagramme": "19-les-actes.html",
        "video": null,
        "desc": "La naissance de l’Église, de Jérusalem à Rome."
       },
       {
        "titre": "La vie et les voyages de Paul",
-       "diagramme": null,
+       "diagramme": "19-la-vie-et-les-voyages-de-paul.html",
        "video": null,
        "desc": "La conversion de Paul et ses voyages."
       },
       {
        "titre": "Romains et Galates",
-       "diagramme": null,
+       "diagramme": "19-romains-et-galates.html",
        "video": null,
        "desc": "La justification par la foi au Christ, sans les œuvres de la Loi, et la liberté chrétienne."
       },
       {
        "titre": "Les épîtres aux Corinthiens",
-       "diagramme": null,
+       "diagramme": "19-les-epitres-aux-corinthiens.html",
        "video": null,
        "desc": "Une communauté et ses problèmes, la charité et la résurrection."
       },
       {
        "titre": "Les lettres de captivité",
        "desc": "Éphésiens, Philippiens, Colossiens et Philémon.",
-       "diagramme": null,
+       "diagramme": "19-les-lettres-de-captivite.html",
        "video": null
       },
       {
        "titre": "Les Thessaloniciens et les pastorales",
-       "diagramme": null,
+       "diagramme": "19-les-thessaloniciens-et-les-pastorales.html",
        "video": null,
        "desc": "Les lettres aux Thessaloniciens, à Timothée et à Tite."
       },
       {
        "titre": "La théologie de Paul",
-       "diagramme": null,
+       "diagramme": "19-la-theologie-de-paul.html",
        "video": null,
        "desc": "Les grands thèmes de la pensée de Paul."
       }
@@ -424,19 +424,19 @@
      "paires": [
       {
        "titre": "Hébreux",
-       "diagramme": null,
+       "diagramme": "20-hebreux.html",
        "video": null,
        "desc": "Le Christ grand prêtre de la nouvelle Alliance."
       },
       {
        "titre": "Les épîtres catholiques",
-       "diagramme": null,
+       "diagramme": "20-les-epitres-catholiques.html",
        "video": null,
        "desc": "Les lettres de Jacques, Pierre, Jean et Jude, dites catholiques, c’est-à-dire universelles, parce qu’elles s’adressent à toute l’Église."
       },
       {
        "titre": "L’Apocalypse",
-       "diagramme": null,
+       "diagramme": "20-l-apocalypse.html",
        "video": null,
        "desc": "Le combat et la victoire de l’Agneau."
       }
@@ -450,18 +450,18 @@
       {
        "titre": "Le dessein de Dieu",
        "desc": "Les alliances, l’élection, le Messie et le Royaume.",
-       "diagramme": null,
+       "diagramme": "21-le-dessein-de-dieu.html",
        "video": null
       },
       {
        "titre": "Le culte",
        "desc": "Le Temple, la Pâque et le sacrifice.",
-       "diagramme": null,
+       "diagramme": "21-le-culte.html",
        "video": null
       },
       {
        "titre": "La Parole et l’unité des deux Testaments",
-       "diagramme": null,
+       "diagramme": "21-la-parole-et-l-unite-des-deux-testaments.html",
        "video": null,
        "desc": "Comment l’Ancien Testament prépare le Nouveau, et le Nouveau accomplit l’Ancien."
       }
