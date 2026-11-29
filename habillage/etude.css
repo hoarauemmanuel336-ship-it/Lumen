@@ -49,25 +49,49 @@ html:root body:not(#_):not(#_) .res-plein-acts>.res-plein-bible:hover+.res-plein
 .et-avis.vu{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .25s,transform .25s}
 @media (prefers-reduced-motion:reduce){.et-avis,.et-avis.vu{transition:none;transform:translate(-50%,0)}}
 
-/* Le choix des cours d'un thème (pages/etude.js) : une page noire du site,
-   sous le bandeau. Le titre du thème en Cormorant,
-   souligné du séparateur qui s'éteint vers la droite ; ses cours en
-   rangées sans cadre séparées par des filets, comme les articles :
-   numéro, titre, ligne de présentation, flèche. */
-html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;overflow-y:auto;-webkit-overflow-scrolling:touch;color:#fff}
-.et-choix-in{max-width:760px;margin:0 auto;padding:clamp(40px,9vh,96px) 24px 120px}
-.et-choix-t{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(34px,6vw,48px);line-height:1.1;color:#fff}
-.et-choix-sep{height:1px;margin:20px 0 8px;background:linear-gradient(90deg,var(--h-or,#efe6cf),rgba(239,230,207,0))}
-.et-choix-l{list-style:none;margin:0;padding:0}
-.et-choix-l li{border-top:1px solid rgba(255,255,255,.12)}
-.et-choix-l li:first-child{border-top:0}
-.et-choix-l li:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
-.et-choix-l a{display:flex;align-items:baseline;gap:18px;padding:18px 4px;text-decoration:none;color:#fff;-webkit-tap-highlight-color:transparent}
-.et-choix-c{flex:none;min-width:3.2em;font-family:'EB Garamond',Georgia,serif;font-size:15px;letter-spacing:.06em;color:var(--h-or,#efe6cf)}
-.et-choix-x{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
-.et-choix-n{font-family:'EB Garamond',Georgia,serif;font-size:21px;line-height:1.3;transition:color .25s}
-.et-choix-d{font-family:'EB Garamond',Georgia,serif;font-size:16px;line-height:1.4;color:rgba(255,255,255,.55)}
-.et-choix-v{flex:none;font-family:'EB Garamond',Georgia,serif;font-size:20px;color:var(--h-or,#efe6cf);transition:transform .25s}
-@media (hover:hover) and (pointer:fine){.et-choix-l a:hover .et-choix-n{color:var(--h-or,#efe6cf)}.et-choix-l a:hover .et-choix-v{transform:translateX(4px)}}
-.et-choix-l a:focus-visible{outline:1px solid var(--h-or,#efe6cf);outline-offset:2px}
-@media (max-width:640px){.et-choix-in{padding:36px 18px 110px}.et-choix-l a{gap:12px;padding:16px 2px}.et-choix-c{min-width:2.8em;font-size:14px}.et-choix-n{font-size:19px}.et-choix-d{font-size:15px}}
+/* ── LE CHOIX DES COURS D'UN THÈME, À L'ALLURE DU PARCOURS ──
+   Polices et formes du parcours : Inter pour les titres, JetBrains Mono
+   pour les numéros, une bannière à coins d'équerre, des cartes à coin
+   coupé au filet très fin. Les couleurs restent celles du site : le noir,
+   et la crème (--a) pour les numéros et les accents (Emmanuel : « ne
+   change pas les couleurs »). Au survol, la carte s'éclaire d'un trait
+   crème à gauche et sa flèche avance. */
+@font-face{font-family:'LV Inter';font-weight:400;font-display:swap;src:url(/polices-cours/f011d7daa4fc8148dd4cb766.woff2) format('woff2')}
+@font-face{font-family:'LV Inter';font-weight:700;font-display:swap;src:url(/polices-cours/6d64d0d5c48af00f7a8eb1fc.woff2) format('woff2')}
+@font-face{font-family:'LV Mono';font-weight:700;font-display:swap;src:url(/polices-cours/6b93881df161823846e2be90.woff2) format('woff2')}
+html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(--h-or,#efe6cf);overflow-y:auto;-webkit-overflow-scrolling:touch;color:#fff;
+  --fs:'LV Inter','Inter','Helvetica Neue',Arial,sans-serif;--fm:'LV Mono','JetBrains Mono',ui-monospace,Menlo,monospace}
+.et-choix-in{max-width:860px;margin:0 auto;padding:clamp(32px,7vh,72px) 24px 120px;font-family:var(--fs)}
+.et-ban{position:relative;padding:40px 28px 34px;text-align:center}
+.et-bc{position:absolute;width:16px;height:16px;border:0 solid rgba(255,255,255,.3);pointer-events:none}
+.et-bc.tl{top:0;left:0;border-top-width:1px;border-left-width:1px}
+.et-bc.tr{top:0;right:0;border-top-width:1px;border-right-width:1px}
+.et-bc.bl{bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}
+.et-bc.br{bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
+.et-ban-b{margin:0 0 14px;font-family:var(--fm);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--a)}
+.et-choix-t{margin:0;font-family:var(--fs);font-weight:700;font-size:clamp(22px,4.2vw,30px);line-height:1.25;text-transform:uppercase;letter-spacing:.16em;color:#fff}
+.et-ban-s{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px 0 0;font-family:var(--fm);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.7)}
+.et-tag{font-family:var(--fm);font-size:12px;font-weight:700;letter-spacing:0;line-height:1.4;padding:3px 8px;color:var(--a);box-shadow:inset 0 0 0 1px var(--a);clip-path:polygon(0 0,calc(100% - 4px) 0,100% 4px,100% 100%,4px 100%,0 calc(100% - 4px))}
+.et-choix-l{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.et-choix-l a{display:flex;align-items:center;gap:18px;padding:18px 20px;text-decoration:none;color:#fff;background:#000;
+  clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%);
+  box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04);transition:box-shadow .25s,background .25s;-webkit-tap-highlight-color:transparent}
+.et-choix-c{flex:none;min-width:3.4em;font-family:var(--fm);font-size:13px;font-weight:700;color:var(--a)}
+.et-choix-x{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.et-choix-n{font-family:var(--fs);font-size:19px;font-weight:700;line-height:1.35;letter-spacing:.03em;transition:text-shadow .25s}
+.et-choix-d{font-family:var(--fs);font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.55)}
+.et-choix-v{flex:none;font-family:var(--fm);font-size:22px;line-height:1;color:rgba(255,255,255,.45);transition:transform .3s,color .25s}
+@media (hover:hover) and (pointer:fine){
+  .et-choix-l a:hover{box-shadow:inset 2px 0 0 var(--a),inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
+  .et-choix-l a:hover .et-choix-v{transform:translateX(4px);color:var(--a)}
+}
+.et-choix-l a:active{box-shadow:inset 2px 0 0 var(--a),inset 0 0 0 .5px rgba(255,255,255,.25)}
+.et-choix-l a:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+@media (max-width:640px){
+  .et-choix-in{padding:28px 16px 110px}
+  .et-ban{padding:34px 18px 28px}
+  .et-choix-l a{gap:12px;padding:16px 14px}
+  .et-choix-c{min-width:3em;font-size:12px}
+  .et-choix-n{font-size:17px}
+  .et-choix-d{font-size:14.5px}
+}

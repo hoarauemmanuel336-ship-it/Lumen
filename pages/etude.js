@@ -824,10 +824,12 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
      Le bouton du cours, sur un thème du parcours, ouvre la page où l'on
      choisit l'un de ses cours (Emmanuel : « que ce soit à partir de là
      qu'on peut choisir les cours »), en plus du sommaire de chaque cours.
-     Le titre du thème en tête, souligné du séparateur qui
-     s'éteint vers la droite, puis ses cours en rangées sans cadre
-     séparées par des filets, comme les articles : numéro, titre, ligne de
-     présentation. Choisir un cours le rouvre là où on l'avait quitté ; un
+     La page prend l'allure du parcours (Emmanuel : « on voit la
+     différence de beauté entre le parcours et lui ») : en tête, une
+     bannière à coins d'équerre avec le bloc, le titre du thème et son
+     numéro ; puis chaque cours en carte noire à coin coupé, son numéro,
+     son titre et sa ligne de présentation. Les couleurs restent celles du
+     site, le noir et la crème (Emmanuel : « ne change pas les couleurs »). Choisir un cours le rouvre là où on l'avait quitté ; un
      cours encore jamais ouvert s'ouvre sur sa première leçon, et non sur
      son ouverture (Emmanuel : « que ça ouvre sur la leçon 1 »).
      La page se dessine dans Étude même, aux polices et aux couleurs du
@@ -878,8 +880,13 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     const o={id:'choix_'+f.replace(/\.html$/,''),genre:'choix',theme:f,titre:t.t};
     const d=document.createElement('div');
     d.className='et-choix';
-    d.innerHTML='<div class="et-choix-in"><h2 class="et-choix-t">'+esc(t.t)+'</h2><div class="et-choix-sep"></div><ol class="et-choix-l">'
-      +t.c.map((c,i)=>'<li><a href="#" data-l="'+esc(c[0])+'"><span class="et-choix-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-choix-x"><span class="et-choix-n">'+esc(c[1])+'</span>'+(c[2]?'<span class="et-choix-d">'+esc(c[2])+'</span>':'')+'</span><span class="et-choix-v" aria-hidden="true">→</span></a></li>').join('')
+    d.innerHTML='<div class="et-choix-in">'
+      +'<div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
+      +(t.b?'<p class="et-ban-b">'+esc(t.b)+'</p>':'')
+      +'<h2 class="et-choix-t">'+esc(t.t)+'</h2>'
+      +'<p class="et-ban-s"><span class="et-tag">'+esc(t.n)+'</span>'+t.c.length+' cours</p></div>'
+      +'<ol class="et-choix-l">'
+      +t.c.map((c,i)=>'<li><a href="#" data-l="'+esc(c[0])+'"><span class="et-choix-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-choix-x"><span class="et-choix-n">'+esc(c[1])+'</span>'+(c[2]?'<span class="et-choix-d">'+esc(c[2])+'</span>':'')+'</span><span class="et-choix-v" aria-hidden="true">›</span></a></li>').join('')
       +'</ol></div>';
     d.addEventListener('click',ev=>{
       const a=ev.target.closest&&ev.target.closest('a[data-l]');
