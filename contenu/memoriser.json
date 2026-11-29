@@ -3613,6 +3613,330 @@
      "note": "Dieu essuiera toute larme, et la mort ne sera plus. L’espérance chrétienne voit au-delà du mal la fin de toute souffrance."
     }
    ]
+  },
+  {
+   "id": "base-fin-homme",
+   "name": {
+    "fr": "La fin de l’homme"
+   },
+   "bloc": "La morale fondamentale",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-matthieu-5-3",
+     "fr": {
+      "ref": "Matthieu 5:3",
+      "text": "« Heureux les pauvres de cœur, car le royaume des cieux est à eux !"
+     },
+     "note": "Première des Béatitudes, elle ouvre le Sermon sur la montagne. Le mot grec *makarios*, traduit par « heureux », annonce un bonheur que Dieu donne déjà à ceux qui se savent pauvres devant lui. Le Catéchisme voit dans les Béatitudes le portrait du Christ et la réponse au désir de bonheur que Dieu a mis en tout homme (Catéchisme 1716-1718)."
+    },
+    {
+     "id": "base-matthieu-5-8",
+     "fr": {
+      "ref": "Matthieu 5:8",
+      "text": "Heureux les cœurs purs, car ils verront Dieu !"
+     },
+     "note": "La promesse de voir Dieu dit le terme de toute la vie morale : la béatitude parfaite est la vision de Dieu face à face. Le cœur pur est celui qui ne partage pas son amour entre Dieu et ce qui l’en détourne (Catéchisme 2518-2519)."
+    },
+    {
+     "id": "base-matthieu-16-26",
+     "fr": {
+      "ref": "Matthieu 16:26",
+      "text": "Quel avantage aura un homme à gagner le monde entier, s'il le paie de sa vie ? Et que pourra-t-il donner en échange de sa vie ?"
+     },
+     "note": "Jésus met en balance le monde entier et la vie de l’homme, et le monde ne pèse pas assez. Aucun bien créé ne peut tenir lieu de la fin pour laquelle l’homme est fait, Dieu lui-même."
+    },
+    {
+     "id": "base-jean-13-34",
+     "fr": {
+      "ref": "Jean 13:34",
+      "text": "Je vous donne un commandement nouveau : aimez-vous les uns les autres. Comme je vous ai aimés, aimez-vous, vous aussi, les uns les autres."
+     },
+     "note": "Le commandement est nouveau par sa mesure : « comme je vous ai aimés ». Suivre le Christ, c’est aimer comme il a aimé, jusqu’au don de sa vie."
+    },
+    {
+     "id": "base-romains-8-29",
+     "fr": {
+      "ref": "Romains 8:29",
+      "text": "Ceux qu'il a connus d'avance, il les a aussi prédestinés à devenir conformes à l'image de son Fils, pour que celui-ci soit le premier-né d'une multitude de frères."
+     },
+     "note": "Paul dit où mène le dessein de Dieu : rendre l’homme conforme à l’image de son Fils. Le mot grec *summorphos*, traduit par « conformes », parle d’une forme reçue du dedans : la vie morale chrétienne est l’œuvre de l’Esprit qui forme le Christ dans le croyant."
+    }
+   ]
+  },
+  {
+   "id": "base-acte-moral",
+   "name": {
+    "fr": "L’acte moral"
+   },
+   "bloc": "La morale fondamentale",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-siracide-15-14-15",
+     "fr": {
+      "ref": "Siracide 15:14-15",
+      "text": "Au commencement, il a créé l'homme et l'a laissé à son propre conseil. Si tu le veux, tu garderas les commandements, et rester fidèle dépend de ton bon vouloir ;"
+     },
+     "note": "Le Siracide affirme la liberté sur laquelle repose toute la morale : Dieu a laissé l’homme « à son propre conseil ». Le Catéchisme cite ce passage pour dire que Dieu a voulu l’homme maître de ses actes, capable de le chercher librement (Catéchisme 1730)."
+    },
+    {
+     "id": "base-romains-3-8",
+     "fr": {
+      "ref": "Romains 3:8",
+      "text": "Et pourquoi ne ferions-nous pas le mal pour qu'en sorte le bien, comme certains, qui nous calomnient, prétendent que nous l'enseignons ? Leur condamnation est juste."
+     },
+     "note": "Paul rejette l’idée de faire le mal pour en tirer un bien. L’Église en a fait une règle sans exception : une bonne intention ne rend jamais bon un acte mauvais par son objet, la fin ne justifie pas les moyens (Catéchisme 1753, 1789)."
+    },
+    {
+     "id": "base-isaie-5-20",
+     "fr": {
+      "ref": "Isaïe 5:20",
+      "text": "Malheur à ceux qui appellent bien le mal, et mal le bien, qui font des ténèbres la lumière, et de la lumière les ténèbres, qui font de l'amer le doux, et du doux l'amer !"
+     },
+     "note": "Le prophète dénonce le renversement des mots, qui accompagne celui des actes. Il met en garde contre une conscience qui s’habitue au mal jusqu’à le nommer bien."
+    },
+    {
+     "id": "base-luc-12-48",
+     "fr": {
+      "ref": "Luc 12:48",
+      "text": "Mais celui qui, sans la connaître, a mérité des coups par sa conduite, en recevra peu. À qui l'on a beaucoup donné, on demandera beaucoup ; à qui l'on a beaucoup confié, on réclamera davantage."
+     },
+     "note": "Jésus mesure la responsabilité à ce que chacun sait et a reçu. C’est le principe de l’imputabilité : l’ignorance sans faute diminue la culpabilité, et plus on a reçu de lumière, plus on répond de ses actes (Catéchisme 1735)."
+    },
+    {
+     "id": "base-romains-12-21",
+     "fr": {
+      "ref": "Romains 12:21",
+      "text": "Ne te laisse pas vaincre par le mal, mais triomphe du mal par le bien."
+     },
+     "note": "Paul donne la règle positive qui répond au refus de faire le mal : on ne combat pas le mal par un autre mal, on le vainc par le bien."
+    }
+   ]
+  },
+  {
+   "id": "base-loi",
+   "name": {
+    "fr": "La loi"
+   },
+   "bloc": "La morale fondamentale",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-romains-2-14-15",
+     "fr": {
+      "ref": "Romains 2:14-15",
+      "text": "Quand des païens, qui n'ont pas la Loi, accomplissent naturellement ce que prescrit la Loi, eux qui n'ont pas la Loi, ils sont à eux-mêmes leur propre loi ; ils montrent que l'œuvre voulue par la Loi est inscrite dans leur cœur, leur conscience en rendant témoignage, et leurs pensées tour à tour les accusant ou les défendant."
+     },
+     "note": "Paul affirme que les païens portent dans leur cœur l’œuvre que la Loi demande. La tradition fonde sur ce texte la loi naturelle, écrite dans le cœur de tout homme, dont la conscience rend témoignage (Catéchisme 1954-1956)."
+    },
+    {
+     "id": "base-jeremie-31-33",
+     "fr": {
+      "ref": "Jérémie 31:33",
+      "text": "Voici l'alliance que je conclurai avec la maison d'Israël après ces jours-là, oracle du Seigneur : je mettrai ma loi au fond d'eux-mêmes, je l'écrirai sur leur cœur ; je serai leur Dieu, et ils seront mon peuple."
+     },
+     "note": "Le prophète annonce une loi que Dieu écrira dans le cœur, et non plus sur des tables de pierre. L’Église y reconnaît la loi nouvelle, qui est d’abord la grâce de l’Esprit Saint donnée par la foi au Christ (Catéchisme 1965-1966)."
+    },
+    {
+     "id": "base-matthieu-5-17",
+     "fr": {
+      "ref": "Matthieu 5:17",
+      "text": "Ne pensez pas que je sois venu abolir la Loi ou les Prophètes : je ne suis pas venu les abolir, mais les accomplir."
+     },
+     "note": "Jésus dit ce qu’il vient faire de la Loi de Moïse : l’accomplir. La loi nouvelle garde les préceptes moraux de l’ancienne et les porte à leur perfection, jusqu’au cœur d’où naissent les actes (Catéchisme 1967-1968)."
+    },
+    {
+     "id": "base-galates-3-24",
+     "fr": {
+      "ref": "Galates 3:24",
+      "text": "Ainsi la Loi a été notre surveillant jusqu'au Christ, pour que nous soyons justifiés par la foi."
+     },
+     "note": "Paul compare la Loi au surveillant qui conduisait l’enfant jusqu’à l’école. Le mot grec *paidagôgos*, traduit par « surveillant », désigne un guide provisoire : la loi ancienne préparait à la venue du Christ (Catéchisme 1963-1964)."
+    },
+    {
+     "id": "base-jacques-1-25",
+     "fr": {
+      "ref": "Jacques 1:25",
+      "text": "Mais celui qui se penche sur la loi parfaite, la loi de liberté, et qui s'y tient, non pour l'écouter et l'oublier, mais pour la mettre en œuvre, celui-là sera heureux dans sa pratique."
+     },
+     "note": "Jacques appelle la loi évangélique « loi de liberté », parce qu’elle fait agir par amour plus que par crainte. Le Catéchisme reprend ce nom pour dire que la loi nouvelle libère l’homme (Catéchisme 1972)."
+    },
+    {
+     "id": "base-actes-5-29",
+     "fr": {
+      "ref": "Actes 5:29",
+      "text": "Pierre et les apôtres répondirent : « Il faut obéir à Dieu plutôt qu'aux hommes."
+     },
+     "note": "La réponse des apôtres au Sanhédrin fonde le devoir de refuser une loi qui commande le mal. Le Catéchisme la cite à propos de l’objection de conscience (Catéchisme 2242)."
+    }
+   ]
+  },
+  {
+   "id": "base-conscience",
+   "name": {
+    "fr": "La conscience"
+   },
+   "bloc": "La morale fondamentale",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-1-timothee-1-5",
+     "fr": {
+      "ref": "1 Timothée 1:5",
+      "text": "Le but de cette recommandation, c'est la charité qui vient d'un cœur pur, d'une bonne conscience et d'une foi sincère."
+     },
+     "note": "Paul unit la bonne conscience au cœur pur et à la foi sincère. La conscience grandit avec eux : le Catéchisme cite ce verset pour dire qu’elle est éclairée par la foi (Catéchisme 1794)."
+    },
+    {
+     "id": "base-1-corinthiens-4-4",
+     "fr": {
+      "ref": "1 Corinthiens 4:4",
+      "text": "Ma conscience, il est vrai, ne me reproche rien, mais ce n'est pas pour autant que je suis justifié : celui qui me juge, c'est le Seigneur."
+     },
+     "note": "Paul distingue le témoignage de sa conscience et le jugement de Dieu. Une conscience tranquille ne suffit pas à justifier : elle peut se tromper, et c’est le Seigneur qui juge."
+    },
+    {
+     "id": "base-romains-12-2",
+     "fr": {
+      "ref": "Romains 12:2",
+      "text": "Ne vous conformez pas au monde présent, mais laissez-vous transformer par le renouvellement de votre intelligence, pour discerner quelle est la volonté de Dieu : ce qui est bon, ce qui lui est agréable, ce qui est parfait."
+     },
+     "note": "Paul décrit la tâche de la conscience chrétienne : discerner la volonté de Dieu par une intelligence renouvelée, au lieu de suivre ce que pense le monde présent."
+    },
+    {
+     "id": "base-1-jean-3-19-20",
+     "fr": {
+      "ref": "1 Jean 3:19-20",
+      "text": "Voilà comment nous saurons que nous sommes de la vérité, et devant lui nous apaiserons notre cœur ; car si notre cœur nous condamne, Dieu est plus grand que notre cœur, et il connaît tout."
+     },
+     "note": "Jean parle du cœur qui accuse, ce qu’on appelle le remords. Il apaise la conscience inquiète sans la faire taire : Dieu est plus grand que notre cœur, et sa miséricorde dépasse les reproches que nous nous faisons."
+    },
+    {
+     "id": "base-jean-8-31-32",
+     "fr": {
+      "ref": "Jean 8:31-32",
+      "text": "Jésus dit alors aux Juifs qui avaient cru en lui : « Si vous demeurez dans ma parole, vous êtes vraiment mes disciples ; vous connaîtrez la vérité, et la vérité vous rendra libres. »"
+     },
+     "note": "La liberté vient de la vérité, reçue en demeurant dans la parole du Christ. Jean-Paul II en fait un fil de *Veritatis splendor* : la conscience sert la vérité, elle ne la crée pas."
+    }
+   ]
+  },
+  {
+   "id": "base-vertus",
+   "name": {
+    "fr": "Les vertus"
+   },
+   "bloc": "La morale fondamentale",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-sagesse-8-7",
+     "fr": {
+      "ref": "Sagesse 8:7",
+      "text": "Aime-t-on la justice ? Ses travaux, ce sont les vertus : elle enseigne la maîtrise de soi et la prudence, la justice et le courage, ce qu'il y a de plus utile aux hommes dans la vie."
+     },
+     "note": "Ce verset nomme ensemble les quatre vertus cardinales : la prudence, la justice, le courage, qui est la force, et la maîtrise de soi, qui est la tempérance. Le Catéchisme le cite en tête de son exposé sur ces vertus (Catéchisme 1805)."
+    },
+    {
+     "id": "base-philippiens-4-8",
+     "fr": {
+      "ref": "Philippiens 4:8",
+      "text": "Enfin, frères, tout ce qui est vrai, tout ce qui est noble, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui fait bonne réputation, s'il est une vertu et s'il est un motif de louange, voilà ce qui doit occuper vos pensées."
+     },
+     "note": "Paul donne une règle pour la vie intérieure : tourner ses pensées vers ce qui est vrai, juste et pur. C’est l’un des rares versets du Nouveau Testament où paraît le mot grec *aretê*, traduit par « vertu »."
+    },
+    {
+     "id": "base-1-corinthiens-13-13",
+     "fr": {
+      "ref": "1 Corinthiens 13:13",
+      "text": "Maintenant donc, ces trois-là demeurent : la foi, l'espérance et la charité ; mais la plus grande des trois, c'est la charité."
+     },
+     "note": "Paul nomme les trois vertus théologales et donne la première place à la charité, qui demeure quand la foi et l’espérance laissent place à la vision de Dieu (Catéchisme 1813, 1826)."
+    },
+    {
+     "id": "base-matthieu-22-37-39",
+     "fr": {
+      "ref": "Matthieu 22:37-39",
+      "text": "Jésus lui répondit : « Tu aimeras le Seigneur ton Dieu de tout ton cœur, de toute ton âme et de tout ton esprit. Voilà le grand, le premier commandement. Et le second lui est semblable : Tu aimeras ton prochain comme toi-même."
+     },
+     "note": "Les deux commandements de l’amour disent l’objet de la charité : Dieu aimé par-dessus tout, et le prochain aimé comme soi-même pour l’amour de Dieu (Catéchisme 1822)."
+    },
+    {
+     "id": "base-1-corinthiens-13-4-7",
+     "fr": {
+      "ref": "1 Corinthiens 13:4-7",
+      "text": "La charité est patiente, la charité est bienveillante ; elle n'est pas envieuse, elle ne se vante pas, elle ne se gonfle pas d'orgueil, elle ne fait rien d'inconvenant, elle ne cherche pas son intérêt, elle ne s'irrite pas, elle ne retient pas le mal ; elle ne se réjouit pas de l'injustice, mais elle trouve sa joie dans la vérité. Elle excuse tout, elle croit tout, elle espère tout, elle endure tout."
+     },
+     "note": "L’hymne de Paul décrit la charité par ce qu’elle fait et ce qu’elle refuse de faire. Le Catéchisme le reprend pour dire ce qu’est la charité vécue (Catéchisme 1825)."
+    },
+    {
+     "id": "base-colossiens-3-14",
+     "fr": {
+      "ref": "Colossiens 3:14",
+      "text": "Et par-dessus tout cela, revêtez-vous de la charité, qui est le lien de la perfection."
+     },
+     "note": "Paul fait de la charité le lien qui tient ensemble toutes les vertus. Saint Thomas en tire que la charité est la forme des vertus : elle les ordonne toutes à Dieu (Catéchisme 1827)."
+    }
+   ]
+  },
+  {
+   "id": "base-peche",
+   "name": {
+    "fr": "Le péché"
+   },
+   "bloc": "La morale fondamentale",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-psaumes-51-6",
+     "fr": {
+      "ref": "Psaumes 51:6",
+      "text": "Contre toi, toi seul, j'ai péché, j'ai fait ce qui est mal à tes yeux : ainsi, tu es juste quand tu prononces, sans reproche quand tu juges."
+     },
+     "note": "David reconnaît que son péché atteint d’abord Dieu, alors même qu’il a fait tort à Bethsabée et à Urie. Le Catéchisme cite ce verset pour définir le péché comme une offense à Dieu (Catéchisme 1850)."
+    },
+    {
+     "id": "base-1-jean-5-17",
+     "fr": {
+      "ref": "1 Jean 5:17",
+      "text": "Toute injustice est un péché, mais il y a tel péché qui ne mène pas à la mort."
+     },
+     "note": "Jean distingue le péché qui mène à la mort et celui qui n’y mène pas. L’Église y lit la distinction du péché mortel, qui détruit la charité, et du péché véniel, qui la blesse sans la détruire (Catéchisme 1854-1855)."
+    },
+    {
+     "id": "base-1-jean-1-8-9",
+     "fr": {
+      "ref": "1 Jean 1:8-9",
+      "text": "Si nous disons que nous n'avons pas de péché, nous nous égarons nous-mêmes, et la vérité n'est pas en nous. Si nous confessons nos péchés, lui, fidèle et juste, nous pardonne nos péchés et nous purifie de toute injustice."
+     },
+     "note": "Jean écarte deux illusions : se croire sans péché, et douter du pardon. L’aveu des péchés s’en remet à la fidélité de Dieu, qui pardonne ; le Catéchisme cite ce passage au seuil de son enseignement sur la miséricorde et le péché (Catéchisme 1847)."
+    },
+    {
+     "id": "base-matthieu-12-31",
+     "fr": {
+      "ref": "Matthieu 12:31",
+      "text": "Voilà pourquoi je vous le dis : tout péché, tout blasphème sera pardonné aux hommes, mais le blasphème contre l'Esprit ne sera pas pardonné."
+     },
+     "note": "Jésus parle d’un blasphème qui ne sera pas pardonné. La miséricorde de Dieu n’a pas de limite, explique le Catéchisme : reste sans pardon celui qui refuse délibérément de la recevoir par le repentir (Catéchisme 1864)."
+    },
+    {
+     "id": "base-ezechiel-33-11",
+     "fr": {
+      "ref": "Ézéchiel 33:11",
+      "text": "Dis-leur : Aussi vrai que je suis vivant, oracle du Seigneur Dieu, je ne prends aucun plaisir à la mort du méchant, mais à ce qu'il se détourne de sa voie et qu'il vive. Revenez, revenez de vos mauvaises voies ! Pourquoi mourriez-vous, maison d'Israël ?"
+     },
+     "note": "Dieu dit qu’il ne prend aucun plaisir à la mort du méchant et l’appelle à revenir. Toute la doctrine du péché aboutit à cet appel : on nomme le mal pour revenir à Dieu, qui attend le retour."
+    },
+    {
+     "id": "base-luc-15-7",
+     "fr": {
+      "ref": "Luc 15:7",
+      "text": "Je vous le dis : c'est ainsi qu'il y aura plus de joie dans le ciel pour un seul pécheur qui se convertit que pour quatre-vingt-dix-neuf justes qui n'ont pas besoin de conversion."
+     },
+     "note": "Jésus répond à ceux qui lui reprochent d’accueillir les pécheurs. Le ciel se réjouit d’une seule conversion, et la miséricorde de Dieu part à la recherche de celui qui s’est perdu."
+    }
+   ]
   }
  ]
 }

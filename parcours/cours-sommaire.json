@@ -1869,6 +1869,154 @@
    "e": 44
   }
  },
+ "78-la-fin-de-l-homme.html": {
+  "taille": 3082521,
+  "empreinte": "29823f6d157b32b84ccd48c3e9fa049c4eaf8361b02afd8ae2d4d73eb35aaa09",
+  "cours": {
+   "l": "La morale chrétienne, réponse à un appel",
+   "b": "La fin ultime et la béatitude",
+   "f": "Les faux biens",
+   "e": "Les Béatitudes",
+   "s": "Suivre le Christ"
+  },
+  "sais": {
+   "l": 48,
+   "b": 44,
+   "f": 52,
+   "e": 44,
+   "s": 40
+  }
+ },
+ "79-l-acte-moral.html": {
+  "taille": 3823632,
+  "empreinte": "40b09fc656498df4717057a37d06b151296fb99ee62147cafe36a6b33c30c739",
+  "cours": {
+   "l": "L’acte humain",
+   "e": "Les étapes de l’acte volontaire",
+   "o": "Les obstacles à l’acte volontaire",
+   "s": "Les sources de la moralité",
+   "i": "La fin et les moyens, les actes intrinsèquement mauvais",
+   "d": "Le principe du double effet",
+   "c": "La coopération au mal",
+   "r": "Les erreurs de morale"
+  },
+  "sais": {
+   "l": 40,
+   "e": 43,
+   "o": 40,
+   "s": 40,
+   "i": 44,
+   "d": 48,
+   "c": 49,
+   "r": 60
+  }
+ },
+ "80-la-loi.html": {
+  "taille": 4378337,
+  "empreinte": "61afa4307a298ea48e9256dfc58a5e18f6201ce41f9d5465eac7dd119efef097",
+  "cours": {
+   "l": "La loi selon saint Thomas",
+   "e": "La loi éternelle",
+   "n": "La loi naturelle",
+   "p": "Les préceptes de la loi naturelle",
+   "a": "La loi ancienne",
+   "o": "La loi nouvelle",
+   "g": "Les préceptes de l’Église",
+   "c": "La loi civile",
+   "j": "L’objection de conscience"
+  },
+  "sais": {
+   "l": 48,
+   "e": 44,
+   "n": 48,
+   "p": 49,
+   "a": 58,
+   "o": 44,
+   "g": 53,
+   "c": 49,
+   "j": 47
+  }
+ },
+ "81-la-conscience.html": {
+  "taille": 3488314,
+  "empreinte": "395282ab371ebe90cdf2e67714528d9d7be83c586279ba52df2057f5c19ff210",
+  "cours": {
+   "l": "La nature de la conscience",
+   "e": "Les états de la conscience",
+   "r": "La conscience erronée",
+   "d": "Le doute et les systèmes de morale",
+   "f": "La formation de la conscience",
+   "v": "Conscience, liberté et vérité"
+  },
+  "sais": {
+   "l": 44,
+   "e": 48,
+   "r": 44,
+   "d": 48,
+   "f": 59,
+   "v": 40
+  }
+ },
+ "82-les-vertus.html": {
+  "taille": 6223945,
+  "empreinte": "55515d5661ba905bd6ffb5cf686b95e80bd4fea71a2e55067145a27b7346e70e",
+  "cours": {
+   "l": "La vertu",
+   "i": "Vertus acquises et vertus infuses",
+   "c": "Les vertus cardinales",
+   "p": "La prudence",
+   "j": "La justice",
+   "a": "Les vertus annexes de la justice",
+   "f": "La force",
+   "n": "Les vertus annexes de la force",
+   "t": "La tempérance",
+   "m": "Les vertus annexes de la tempérance",
+   "h": "Les vertus théologales",
+   "o": "La foi, vertu théologale",
+   "e": "L’espérance, vertu théologale",
+   "r": "La charité",
+   "v": "La charité, forme des vertus"
+  },
+  "sais": {
+   "l": 48,
+   "i": 44,
+   "c": 48,
+   "p": 48,
+   "j": 48,
+   "a": 63,
+   "f": 55,
+   "n": 52,
+   "t": 48,
+   "m": 49,
+   "h": 46,
+   "o": 48,
+   "e": 48,
+   "r": 60,
+   "v": 44
+  }
+ },
+ "83-le-peche.html": {
+  "taille": 3951135,
+  "empreinte": "52e0d19ed436febafdec52fa71e9998fe97d6e8d237824f1ad7477839f9ea639",
+  "cours": {
+   "l": "Qu’est-ce que le péché",
+   "d": "Les distinctions entre les péchés",
+   "m": "Péché mortel et péché véniel",
+   "c": "Les péchés capitaux",
+   "e": "Le péché contre l’Esprit Saint",
+   "s": "Les structures de péché",
+   "v": "La miséricorde et la conversion"
+  },
+  "sais": {
+   "l": 48,
+   "d": 52,
+   "m": 48,
+   "c": 65,
+   "e": 44,
+   "s": 58,
+   "v": 48
+  }
+ },
  "91-les-principes-de-la-doctrine-sociale.html": {
   "taille": 3829373,
   "empreinte": "09a69dd2d8bab3860ebcb2987f911e0df13352733b8de511b299fa8d115cf18a",
