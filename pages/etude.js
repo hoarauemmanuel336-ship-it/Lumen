@@ -757,13 +757,12 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
          plus grande que la description des cartes, car l'agrandissement y
          paraissait trop fort. Titres, cartes et figures gardent partout la
          taille que leur donne le moteur, sans quoi les titres débordent sur
-         téléphone. Le zoom est ZOOM_DIAGRAMME_PC ou _TEL. Le texte des cadres qu'on touche (cartes,
-         éléments des figures) est justifié, aligné à gauche et à droite avec
-         coupure des mots, comme le reste du site ; un élément centré par sa
-         figure le reste. Les titres de section, eux, restent alignés à
-         gauche (Emmanuel : « pour les titres de sections ça marche pas, mais
-         mets ça dans les cadres cliquables »). */
-      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'.xpl{font-size:calc(20.5px * var(--z))!important}':'')+'.crd-b,.lib .fel{text-align:justify;-webkit-hyphens:auto;hyphens:auto}</style>');
+         téléphone. Le zoom est ZOOM_DIAGRAMME_PC ou _TEL. Aucun texte du diagramme
+         n'est justifié : cartes, explications des cartes et des figures
+         s'alignent à gauche, sans coupure des mots (Emmanuel : « pour les
+         cadres ne mets pas aligné à droite et à gauche ») ; un élément
+         centré par sa figure le reste. */
+      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'.xpl{font-size:calc(20.5px * var(--z))!important}':'')+'.xpl p,.xpl li,.crd-d{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
