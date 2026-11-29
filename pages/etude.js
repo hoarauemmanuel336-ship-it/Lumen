@@ -137,14 +137,17 @@
      navigateur à 110 % pour être à l'aise »). Le téléphone n'est pas
      concerné. */
   const surPC=()=>cleTaille()==='lv_taille_pc';
-  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:genre==='diagramme'?(surPC()?ZOOM_DIAGRAMME_PC:ZOOM_DIAGRAMME_TEL):(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
+  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:genre==='diagramme'?(surPC()?ZOOM_DIAGRAMME_PC:1/Math.max(1,tailleSite()/1.25)):(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
   const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.1;
-  /* un diagramme se montre tout entier plus petit qu'un cours : à zoom
-     égal, ses titres en capitales espacées et sa police paraissent plus
-     gros. Les valeurs sont celles qu'Emmanuel a trouvées à l'aise, le
-     téléphone plus réduit que l'ordinateur (« un peu trop zoomé, mais
-     plus sur mobile ») */
-  const ZOOM_DIAGRAMME_PC=.85, ZOOM_DIAGRAMME_TEL=.54;
+  /* un diagramme se montre plus petit qu'un cours : à taille égale, ses
+     titres en capitales espacées et sa police paraissent plus gros.
+     Sur ordinateur, tout le diagramme est réduit (zoom de 85 %). Sur
+     téléphone, il n'a aucun zoom : seul son texte est réduit
+     (TEXTE_DIAGRAMME_TEL), par la taille que le moteur donne à tout son
+     texte. Le zoom, sur l'iPhone, élargit la mise en page sans réduire le
+     texte, et le diagramme ne changeait pas pour Emmanuel (« ça change
+     rien ») ; réduire le texte seul se voit pareil partout. */
+  const ZOOM_DIAGRAMME_PC=.85, TEXTE_DIAGRAMME_TEL=.7;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
@@ -757,12 +760,13 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
          plus grande que la description des cartes, car l'agrandissement y
          paraissait trop fort. Titres, cartes et figures gardent partout la
          taille que leur donne le moteur, sans quoi les titres débordent sur
-         téléphone. Le zoom est ZOOM_DIAGRAMME_PC ou _TEL. Aucun texte du diagramme
+         téléphone. Le zoom et la taille du texte sont expliqués près de
+         ZOOM_DIAGRAMME_PC. Aucun texte du diagramme
          n'est justifié : cartes, explications des cartes et des figures
          s'alignent à gauche, sans coupure des mots (Emmanuel : « pour les
          cadres ne mets pas aligné à droite et à gauche ») ; un élément
          centré par sa figure le reste. */
-      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'.xpl{font-size:calc(20.5px * var(--z))!important}':'')+'.xpl p,.xpl li,.crd-d{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}</style>');
+      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'':':root{--dz:'+(poseRang({},'cours',rangSite()).taille*TEXTE_DIAGRAMME_TEL*Math.max(1,tailleSite()/1.25)).toFixed(3)+'!important}')+(surPC()?'.xpl{font-size:calc(20.5px * var(--z))!important}':'')+'.xpl p,.xpl li,.crd-d{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
