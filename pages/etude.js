@@ -137,8 +137,14 @@
      navigateur à 110 % pour être à l'aise »). Le téléphone n'est pas
      concerné. */
   const surPC=()=>cleTaille()==='lv_taille_pc';
-  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:((genre==='cours'||genre==='diagramme')&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
+  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:genre==='diagramme'?(surPC()?ZOOM_DIAGRAMME_PC:ZOOM_DIAGRAMME_TEL):(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
   const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.1;
+  /* un diagramme se montre tout entier plus petit qu'un cours : à zoom
+     égal, ses titres en capitales espacées et sa police paraissent bien
+     plus gros (Emmanuel : « j'ai dû descendre à 67 % de zoom pour être à
+     l'aise », sur ordinateur, où le cours est à 110 % : 110 % × 67 %, soit
+     74 %) ; le téléphone essaie les mêmes deux tiers */
+  const ZOOM_DIAGRAMME_PC=.74, ZOOM_DIAGRAMME_TEL=.67;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
@@ -749,10 +755,13 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
          « la même taille de police des cours ») ; titres, cartes et figures
          gardent la taille que leur donne le moteur, sans quoi les titres
          débordent sur téléphone. Le zoom est celui des cours : 110 % sur
-         ordinateur, aucun sur téléphone.Les titres de section sont justifiés,
-         alignés à gauche et à droite avec coupure des mots, comme le texte
-         du reste du site (Emmanuel : « texte aligné à droite et à gauche »). */
-      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom>1?'html{zoom:'+o.zoom+'}':'')+'.xpl{font-size:calc(20.5px * var(--z))!important}.sct{text-align:justify}</style>');
+         ordinateur, aucun sur téléphone.Le texte des cadres qu'on touche (cartes,
+         éléments des figures) est justifié, aligné à gauche et à droite avec
+         coupure des mots, comme le reste du site ; un élément centré par sa
+         figure le reste. Les titres de section, eux, restent alignés à
+         gauche (Emmanuel : « pour les titres de sections ça marche pas, mais
+         mets ça dans les cadres cliquables »). */
+      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+'.xpl{font-size:calc(20.5px * var(--z))!important}.crd-b,.lib .fel{text-align:justify;-webkit-hyphens:auto;hyphens:auto}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
