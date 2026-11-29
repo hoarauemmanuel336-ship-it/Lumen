@@ -139,12 +139,12 @@
   const surPC=()=>cleTaille()==='lv_taille_pc';
   const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:genre==='diagramme'?(surPC()?ZOOM_DIAGRAMME_PC:ZOOM_DIAGRAMME_TEL):(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
   const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.1;
-  /* un diagramme se montre tout entier un peu plus petit qu'un cours : à
-     zoom égal, ses titres en capitales espacées et sa police paraissent
-     plus gros. Emmanuel a choisi sur ordinateur, par captures, une vue
-     d'un quart plus grande que 74 %, soit 92 % ; le téléphone suit dans
-     la même proportion (67 % × 1,25, soit 84 %) */
-  const ZOOM_DIAGRAMME_PC=.92, ZOOM_DIAGRAMME_TEL=.84;
+  /* un diagramme se montre tout entier plus petit qu'un cours : à zoom
+     égal, ses titres en capitales espacées et sa police paraissent plus
+     gros. Les valeurs sont celles qu'Emmanuel a trouvées à l'aise, le
+     téléphone plus réduit que l'ordinateur (« un peu trop zoomé, mais
+     plus sur mobile ») */
+  const ZOOM_DIAGRAMME_PC=.85, ZOOM_DIAGRAMME_TEL=.72;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
@@ -750,18 +750,20 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+doc.slice(k);
     }else if(o.genre==='diagramme'){
-      /* le texte de lecture d'un diagramme (ses explications) a la taille
-         de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
-         « la même taille de police des cours ») ; titres, cartes et figures
-         gardent la taille que leur donne le moteur, sans quoi les titres
-         débordent sur téléphone. Le zoom est celui des cours : 110 % sur
-         ordinateur, aucun sur téléphone.Le texte des cadres qu'on touche (cartes,
+      /* sur ordinateur, le texte de lecture d'un diagramme (ses
+         explications) a la taille de celui des cours, 20,5 px au même cran
+         au lieu de 17,5 (Emmanuel : « la même taille de police des
+         cours ») ; sur téléphone, il garde la taille du moteur, à peine
+         plus grande que la description des cartes, car l'agrandissement y
+         paraissait trop fort. Titres, cartes et figures gardent partout la
+         taille que leur donne le moteur, sans quoi les titres débordent sur
+         téléphone. Le zoom est ZOOM_DIAGRAMME_PC ou _TEL. Le texte des cadres qu'on touche (cartes,
          éléments des figures) est justifié, aligné à gauche et à droite avec
          coupure des mots, comme le reste du site ; un élément centré par sa
          figure le reste. Les titres de section, eux, restent alignés à
          gauche (Emmanuel : « pour les titres de sections ça marche pas, mais
          mets ça dans les cadres cliquables »). */
-      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+'.xpl{font-size:calc(20.5px * var(--z))!important}.crd-b,.lib .fel{text-align:justify;-webkit-hyphens:auto;hyphens:auto}</style>');
+      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'.xpl{font-size:calc(20.5px * var(--z))!important}':'')+'.crd-b,.lib .fel{text-align:justify;-webkit-hyphens:auto;hyphens:auto}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
