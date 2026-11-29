@@ -749,8 +749,10 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
          « la même taille de police des cours ») ; titres, cartes et figures
          gardent la taille que leur donne le moteur, sans quoi les titres
          débordent sur téléphone. Le zoom est celui des cours : 110 % sur
-         ordinateur, aucun sur téléphone. */
-      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom>1?'html{zoom:'+o.zoom+'}':'')+'.xpl{font-size:calc(20.5px * var(--z))!important}</style>');
+         ordinateur, aucun sur téléphone.Les titres de section sont justifiés,
+         alignés à gauche et à droite avec coupure des mots, comme le texte
+         du reste du site (Emmanuel : « texte aligné à droite et à gauche »). */
+      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom>1?'html{zoom:'+o.zoom+'}':'')+'.xpl{font-size:calc(20.5px * var(--z))!important}.sct{text-align:justify}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
