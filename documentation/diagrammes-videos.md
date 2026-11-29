@@ -20,6 +20,18 @@ Sur le site, les paires se rangent dans l'onglet « Vues d'ensemble » du parcou
 
 Un diagramme fait se nomme d'après son thème (`94-la-priere.html` pour la paire unique du thème 94 ; pour un thème à plusieurs paires, le numéro du thème suivi du sujet de la paire). Il s'inscrit à sa paire dans le catalogue, puis s'envoie au coffre avec l'espèce « diagramme » (`documentation/donnees.md`), dans le même mouvement que le dépôt du catalogue.
 
+## Faire un diagramme
+
+Un diagramme se fait avec la skill diagrammes-interactifs d'Emmanuel, à partir du cours de son thème : le cours se reprend dans le coffre par une branche `demande/…` (`documentation/donnees.md`), et le diagramme en donne la vue d'ensemble. Il suit les règles du contenu du site (`CLAUDE.md`) : doctrine catholique, versets cités depuis la Chérubin (`contenu/bible.json`), en italique entre guillemets, la référence en gras après, typographie française. Ses textes passent par la skill humaniser, puis un seul agent relit le fond, et l'IA corrige elle-même. Avant tout envoi, Emmanuel voit des captures, sur ordinateur et sur téléphone, et donne son « dépose-le ».
+
+### Écrire une vue d'ensemble
+
+Une vue d'ensemble sert à découvrir le thème, pas à l'enseigner en entier : le cours s'en charge. Chaque explication présente son élément comme à quelqu'un qui le rencontre pour la première fois : elle part de ce qu'il connaît déjà, dit ce qu'est la chose et pourquoi elle compte, et la relie aux autres éléments de la carte, en quelques phrases simples, un court paragraphe. Les numéros du Catéchisme, les dates secondaires et les mots de la langue d'origine ne reviennent que lorsqu'ils font eux-mêmes partie de la découverte ; un verset ne vient que s'il éclaire vraiment l'élément. Un élément de figure porte un paragraphe, et au plus un volet quand un aspect mérite d'être découvert à part. La carte, elle, reste complète : tout le thème y trouve sa place. Exemple, pour Moïse dans le diagramme de la prière : « Dieu parle à Moïse face à face, comme à un ami. Sa prière naît d'un appel, se nourrit de cette intimité et devient intercession pour un peuple qui s'est détourné. En lui, on voit déjà ce que fera le Christ : se tenir entre Dieu et les hommes. »
+
+### Regarder la figure à la place de celui qui la découvre
+
+Après chaque assemblage, l'IA regarde chaque figure sur capture, comme quelqu'un qui ne connaît pas le sujet et n'a encore rien touché. Ce qu'il comprend sans cliquer doit être juste : qui fait quoi, d'où part une flèche et où elle arrive, ce que désigne chaque libellé, dans quel ordre la figure se lit. Une flèche part de l'élément qui agit et arrive à celui qui reçoit ; un libellé se tient contre ce qu'il nomme. C'est la même exigence que la consigne des méditations, se mettre à la place de l'auditeur, appliquée à ce qu'on voit (Emmanuel, à propos de « il appelle le premier » et « l'homme répond » dans le diagramme de la prière : « c'est visuellement confus »).
+
 ## Le découpage
 
 Environ 164 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre de paires, puis l'ensemble couvert par chacune (séparées par « · »).
