@@ -826,8 +826,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
      qu'on peut choisir les cours »), en plus du sommaire de chaque cours.
      La page prend l'allure du parcours (Emmanuel : « on voit la
      différence de beauté entre le parcours et lui ») : en tête, une
-     bannière à coins d'équerre avec le bloc, le titre du thème et son
-     numéro ; puis chaque cours en carte noire à coin coupé, son numéro,
+     bannière à coins d'équerre avec le seul titre du thème ; puis chaque cours en carte noire à coin coupé, son numéro,
      son titre et sa ligne de présentation. Les couleurs restent celles du
      site, le noir et la crème (Emmanuel : « ne change pas les couleurs »). Choisir un cours le rouvre là où on l'avait quitté ; un
      cours encore jamais ouvert s'ouvre sur sa première leçon, et non sur
@@ -882,9 +881,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     d.className='et-choix';
     d.innerHTML='<div class="et-choix-in">'
       +'<div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
-      +(t.b?'<p class="et-ban-b">'+esc(t.b)+'</p>':'')
-      +'<h2 class="et-choix-t">'+esc(t.t)+'</h2>'
-      +'<p class="et-ban-s"><span class="et-tag">'+esc(t.n)+'</span>'+t.c.length+' cours</p></div>'
+      +'<h2 class="et-choix-t">'+esc(t.t)+'</h2></div>'
       +'<ol class="et-choix-l">'
       +t.c.map((c,i)=>'<li><a href="#" data-l="'+esc(c[0])+'"><span class="et-choix-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-choix-x"><span class="et-choix-n">'+esc(c[1])+'</span>'+(c[2]?'<span class="et-choix-d">'+esc(c[2])+'</span>':'')+'</span><span class="et-choix-v" aria-hidden="true">›</span></a></li>').join('')
       +'</ol></div>';

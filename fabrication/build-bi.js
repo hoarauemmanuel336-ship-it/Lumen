@@ -844,8 +844,7 @@ ecrire('404.html', page({
 /* Les cours de chaque thème, pour la page où l'on choisit un cours (voir
    pages/etude.js, « le choix des cours ») : pour chaque fichier de cours,
    le numéro et le titre du thème, puis ses cours dans l'ordre du parcours,
-   chacun avec sa lettre, son titre et sa ligne de présentation, et le nom
-   de son bloc. */
+   chacun avec sa lettre, son titre et sa ligne de présentation. */
 function themesDesCours() {
   const ph = fs.readFileSync('parcours/la-foi-catholique.html', 'utf8');
   const liens = JSON.parse(fs.readFileSync('parcours/cours.json', 'utf8'));
@@ -854,7 +853,6 @@ function themesDesCours() {
   let num = 0;
   const blocs = ph.match(/<bloc\b[\s\S]*?<\/bloc>/g) || [];
   blocs.forEach(bl => {
-  const ouv = bl.slice(0, bl.indexOf('>') + 1);
   for (const th of bl.match(/<theme\b[\s\S]*?<\/theme>/g) || []) {
     num++;
     const c = [];
@@ -866,7 +864,7 @@ function themesDesCours() {
       fichier = f;
       c.push([(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc')]);
     }
-    if (fichier) r[fichier] = { n: String(num).padStart(2, '0'), t: attr(th.slice(0, th.indexOf('>') + 1), 'titre'), c, b: attr(ouv, 'nom') };
+    if (fichier) r[fichier] = { n: String(num).padStart(2, '0'), t: attr(th.slice(0, th.indexOf('>') + 1), 'titre'), c };
   }
   });
   return r;

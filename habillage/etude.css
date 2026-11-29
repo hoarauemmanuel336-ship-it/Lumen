@@ -68,10 +68,7 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-bc.tr{top:0;right:0;border-top-width:1px;border-right-width:1px}
 .et-bc.bl{bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}
 .et-bc.br{bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
-.et-ban-b{margin:0 0 14px;font-family:var(--fm);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--a)}
 .et-choix-t{margin:0;font-family:var(--fs);font-weight:700;font-size:clamp(22px,4.2vw,30px);line-height:1.25;text-transform:uppercase;letter-spacing:.16em;color:#fff}
-.et-ban-s{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px 0 0;font-family:var(--fm);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.7)}
-.et-tag{font-family:var(--fm);font-size:12px;font-weight:700;letter-spacing:0;line-height:1.4;padding:3px 8px;color:var(--a);box-shadow:inset 0 0 0 1px var(--a);clip-path:polygon(0 0,calc(100% - 4px) 0,100% 4px,100% 100%,4px 100%,0 calc(100% - 4px))}
 .et-choix-l{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .et-choix-l a{display:flex;align-items:center;gap:18px;padding:18px 20px;text-decoration:none;color:#fff;background:#000;
   clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%);
