@@ -779,3 +779,15 @@ html body .cat.coff .vrow{opacity:.55}
 html body .cat.coff .vrow.note-on{opacity:1}
 html body .cat-tete{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 0 12px 10px}
 @media(max-width:720px){html body .cat-tete{padding:4px 0 10px 0}}
+
+/* ── POURQUOI L'APPRENDRE, PENDANT UNE SÉRIE ──
+   Le bouton se tient dans le coin gauche de la question, de la forme des
+   signes du coin droit ; la note se déplie sous les pastilles, avec le
+   même petit titre crème que dans la liste. */
+html body .q-pq-b{display:none;position:absolute;top:14px;left:14px;width:36px;height:36px;padding:0;border:0;border-radius:0;align-items:center;justify-content:center;color:var(--h-t3);background:var(--h-voile);cursor:pointer;transition:color .2s,background .2s}
+html body .q-pq-b.on{display:inline-flex}
+html body .q-pq-b svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+html body .q-pq-b:hover,html body .q-pq-b[aria-expanded="true"]{color:var(--h-or)}
+html body .q-pq{margin:22px auto 0;max-width:34em;text-align:left;animation:fade .3s ease both}
+html body .q-pq[hidden]{display:none}
+html body .q-pq .vnote-pq{text-align:justify;hyphens:auto}

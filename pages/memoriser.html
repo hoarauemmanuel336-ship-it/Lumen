@@ -246,12 +246,12 @@ textarea.field{resize:vertical;min-height:92px;line-height:1.45;display:block}
    d'abord est la discipline du lecteur. Rien n'est écrit sous les points,
    le mot paraît au survol. */
 .rappel{display:flex;justify-content:center;align-items:center;gap:38px;margin-top:28px}
-/* ── LA PREMIÈRE FOIS, LA COULEUR EST OBLIGATOIRE ──
-   Emmanuel : « pas à chaque réponse, mais la première fois que le verset
-   apparaît ». Un verset jamais vu n'a aucune couleur : la déclaration fixe
-   son niveau de départ (voir answer). Les propositions restent lisibles
-   mais s'estompent ; en toucher une sans avoir choisi fait trembler les
-   pastilles, sans phrase d'explication (« je ne veux pas de cette phrase »). */
+/* ── UN VERSET JAMAIS FAIT EST ROUGE ──
+   Emmanuel : « mets directement du rouge pour ceux qu'on a jamais fait ».
+   Sa pastille rouge est allumée d'office et rien n'est exigé avant de
+   répondre ; toucher une autre couleur fixe son point de départ (voir
+   answer). Les propositions restent pleinement lisibles. La classe
+   « attend » et le tremblement ne servent plus qu'en réserve. */
 .rappel.secoue{animation:secoue .45s}
 @keyframes secoue{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
 .opts.attend .opt{opacity:.3}
@@ -691,6 +691,7 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
       <div class="qbox" id="qbox">
         <button type="button" class="q-ecart" id="q-ecart" title="Ce verset s’écarte de la Bible du site. Toucher si c’est voulu, pour ne plus le signaler." aria-label="Ce verset s’écarte de la Bible du site">≠</button>
         <button type="button" class="q-jum" id="q-jum" title="Ce verset est aussi dans d’autres catégories" aria-label="Ce verset est aussi dans d’autres catégories"><svg viewBox="0 0 24 24"><path d="M3 3h13v13H3zM8 8h13v13H8z"/></svg></button>
+        <button type="button" class="q-pq-b" id="q-pq-b" aria-expanded="false" title="Pourquoi l’apprendre" aria-label="Pourquoi l’apprendre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg></button>
         <div class="q-label" id="q-label"></div>
         <div class="rule"></div>
         <div class="q-prompt" id="q-prompt"></div>
@@ -701,6 +702,9 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
           <button class="rap" data-r="a"><span class="pastille"></span></button>
           <button class="rap" data-r="v"><span class="pastille"></span></button>
         </div>
+        <!-- pourquoi apprendre ce verset (versets de base) : caché, il se
+             déplie par le bouton du coin -->
+        <div class="q-pq" id="q-pq" hidden><p class="vnote-titre">Pourquoi l’apprendre</p><p class="vnote-pq" id="q-pq-t"></p></div>
         <div class="rule"></div>
       </div>
       <div class="opts" id="opts"></div>
@@ -1022,9 +1026,9 @@ function couleurBrute(p){
   if(p.box!=null){ const b=Math.floor(+p.box)||0; return b<=1?'r':b<=3?'a':'v'; }
   return null;
 }
-/* la pastille à allumer pour un verset : sa couleur, ou rien s'il n'a
-   jamais été répondu */
-const rapDe=id=>enJeu(id)?levelOf(id):null;
+/* la pastille à allumer pour un verset : sa couleur, rouge pour un verset
+   encore jamais fait (Emmanuel : « mets directement du rouge ») */
+const rapDe=id=>levelOf(id);
 const vuLe=id=>{const p=S.progress[id];if(!p||!p.t)return 0;const t=Date.parse(p.t);return isNaN(t)?0:Math.min(t,maintenant());};
 function retenu(id){const p=S.progress[id];return !!(p&&p.s&&S.step<p.s);}
 /* la couleur d'un verset : celle qu'Emmanuel lui a donnée, rouge à défaut */
@@ -1687,9 +1691,10 @@ function renderQuestion(){
   majMarquesSerie();
   q.rappel=rapDe(q.item.id);   // allumée : la couleur du verset aujourd'hui
   q.touche=false;              // ne sera envoyée que si on la touche
-  /* première apparition : la couleur est exigée avant la réponse */
-  q.exige=!enJeu(q.item.id);
+  /* première apparition : le verset est rouge d'office, rien n'est exigé */
+  q.exige=false;
   majExigence();
+  majPourquoi();
   /* Le mot n'est pas écrit sous le point : il reste au survol et pour les
      lecteurs d'écran, sans encombrer la page. */
   {const m={r:t('rap_r'),a:t('rap_a'),v:t('rap_v')};
@@ -2338,6 +2343,20 @@ function catsDuVerset(it){
   g.forEach(x=>{if(!vus[x.cat.id]){vus[x.cat.id]=1;out.push(x.cat);}});
   return out;
 }
+/* ── POURQUOI L'APPRENDRE, PENDANT UNE SÉRIE ──
+   Un verset de base porte sa note : un bouton, dans le coin de la question,
+   la déplie sous les pastilles, et la replie. Elle repart cachée à chaque
+   question, pour ne rien souffler avant qu'on la demande. */
+function majPourquoi(){
+  const q=S.cur, b=$('q-pq-b'), z=$('q-pq'); if(!b||!z)return;
+  const n=q&&q.item&&q.item.note;
+  b.classList.toggle('on',!!n); b.setAttribute('aria-expanded','false'); z.hidden=true;
+  $('q-pq-t').innerHTML=n?besc(n).replace(/\*([^*]+)\*/g,'<i>$1</i>'):'';
+}
+function basculePourquoi(){
+  const b=$('q-pq-b'), z=$('q-pq'); if(!b||!z||!b.classList.contains('on'))return;
+  z.hidden=!z.hidden; b.setAttribute('aria-expanded',z.hidden?'false':'true');
+}
 function majMarquesSerie(){
   const q=S.cur, it=q&&q.item; if(!it)return;
   const qj=$('q-jum');
@@ -2703,6 +2722,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   // les pastilles
   $('q-ecart').addEventListener('click',()=>{ const it=S.cur&&S.cur.item; if(it)accepteEcart(it.catId,it.id); });
   $('odots-tog').addEventListener('click',basculePastillesOptions);
+  $('q-pq-b').addEventListener('click',basculePourquoi);
   $('rappel').addEventListener('click',e=>{
     const b=e.target.closest?e.target.closest('.rap'):null;
     if(b&&!b.disabled)noteRappel(b.dataset.r);
