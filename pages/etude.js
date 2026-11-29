@@ -144,7 +144,7 @@
      gros. Les valeurs sont celles qu'Emmanuel a trouvées à l'aise, le
      téléphone plus réduit que l'ordinateur (« un peu trop zoomé, mais
      plus sur mobile ») */
-  const ZOOM_DIAGRAMME_PC=.85, ZOOM_DIAGRAMME_TEL=.62;
+  const ZOOM_DIAGRAMME_PC=.85, ZOOM_DIAGRAMME_TEL=.54;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
