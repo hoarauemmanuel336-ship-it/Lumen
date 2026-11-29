@@ -3937,6 +3937,364 @@
      "note": "Jésus répond à ceux qui lui reprochent d’accueillir les pécheurs. Le ciel se réjouit d’une seule conversion, et la miséricorde de Dieu part à la recherche de celui qui s’est perdu."
     }
    ]
+  },
+  {
+   "id": "base-decalogue",
+   "name": {
+    "fr": "Le Décalogue et les commandements envers Dieu"
+   },
+   "bloc": "La morale appliquée",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-exode-20-2-3",
+     "fr": {
+      "ref": "Exode 20:2-3",
+      "text": "« Je suis le Seigneur, ton Dieu, qui t'ai fait sortir du pays d'Égypte, de la maison de servitude. Tu n'auras pas d'autres dieux devant ma face."
+     },
+     "note": "Le Décalogue s’ouvre sur ce que Dieu a fait avant de dire ce qu’il demande : il a libéré son peuple de l’esclavage. Les commandements sont la réponse d’un peuple libéré, et le premier d’entre eux réserve à Dieu seul l’adoration (Catéchisme 2084)."
+    },
+    {
+     "id": "base-deuteronome-6-4-5",
+     "fr": {
+      "ref": "Deutéronome 6:4-5",
+      "text": "Écoute, Israël : le Seigneur, notre Dieu, est le seul Seigneur. Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force."
+     },
+     "note": "C’est le début du *Shema Israël*, du mot hébreu *shema*, traduit par « écoute », que les Juifs prient matin et soir. Jésus le cite quand on lui demande le plus grand commandement : tous les devoirs envers Dieu tiennent dans cet amour (Catéchisme 2083)."
+    },
+    {
+     "id": "base-romains-13-9-10",
+     "fr": {
+      "ref": "Romains 13:9-10",
+      "text": "En effet, les commandements : Tu ne commettras pas d'adultère, tu ne commettras pas de meurtre, tu ne voleras pas, tu ne convoiteras pas, et tous les autres, se résument dans cette parole : Tu aimeras ton prochain comme toi-même. L'amour ne fait aucun tort au prochain : l'amour est donc le plein accomplissement de la Loi."
+     },
+     "note": "Paul montre que les commandements de la seconde table se ramènent à l’amour du prochain. Les dix paroles disent ce que fait l’amour et ce qu’il refuse de faire."
+    },
+    {
+     "id": "base-matthieu-4-10",
+     "fr": {
+      "ref": "Matthieu 4:10",
+      "text": "Alors Jésus lui dit : « Va-t'en, Satan ! Car il est écrit : C'est le Seigneur ton Dieu que tu adoreras, lui seul que tu serviras. »"
+     },
+     "note": "Jésus répond au tentateur par la parole du Deutéronome. Adorer, c’est reconnaître Dieu comme Créateur et Sauveur, le seul devant qui l’on se prosterne (Catéchisme 2096)."
+    },
+    {
+     "id": "base-exode-20-7",
+     "fr": {
+      "ref": "Exode 20:7",
+      "text": "Tu n'invoqueras pas en vain le nom du Seigneur, ton Dieu, car le Seigneur ne laisse pas impuni celui qui invoque son nom en vain."
+     },
+     "note": "Le deuxième commandement fait respecter le nom de Dieu, c’est-à-dire Dieu lui-même tel qu’il s’est fait connaître. Il défend le blasphème, le parjure et tout usage du nom de Dieu qui manque de respect (Catéchisme 2142)."
+    },
+    {
+     "id": "base-marc-2-27",
+     "fr": {
+      "ref": "Marc 2:27",
+      "text": "Il leur disait encore : « Le sabbat a été fait pour l'homme, et non l'homme pour le sabbat."
+     },
+     "note": "Jésus rappelle le sens du sabbat, contre une observance qui oubliait l’homme. Le jour du Seigneur, devenu pour les chrétiens le dimanche, est donné pour le repos et pour le culte rendu à Dieu (Catéchisme 2173)."
+    }
+   ]
+  },
+  {
+   "id": "base-quatrieme-commandement",
+   "name": {
+    "fr": "Le quatrième commandement"
+   },
+   "bloc": "La morale appliquée",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-exode-20-12",
+     "fr": {
+      "ref": "Exode 20:12",
+      "text": "Honore ton père et ta mère, afin que tu sois heureux et que tes jours se prolongent sur la bonne terre que le Seigneur, ton Dieu, te donne."
+     },
+     "note": "Le quatrième commandement ouvre la seconde table, celle des devoirs envers le prochain (Catéchisme 2197). Le verbe hébreu *kabbed*, traduit par « honore », vient d’une racine qui signifie « être lourd » : honorer ses parents, c’est leur donner le poids qui leur revient."
+    },
+    {
+     "id": "base-ephesiens-6-1-3",
+     "fr": {
+      "ref": "Éphésiens 6:1-3",
+      "text": "Enfants, obéissez à vos parents dans le Seigneur, car cela est juste. « Honore ton père et ta mère » : c'est le premier commandement auquel s'attache une promesse, « pour que tu sois heureux et que tu vives longtemps sur la terre. »"
+     },
+     "note": "Paul reprend le commandement pour les enfants chrétiens et donne trois raisons d’obéir : cela se vit « dans le Seigneur », cela est juste, et une promesse y est attachée."
+    },
+    {
+     "id": "base-ephesiens-6-4",
+     "fr": {
+      "ref": "Éphésiens 6:4",
+      "text": "Et vous, pères, n'exaspérez pas vos enfants ; élevez-les plutôt en les corrigeant et en les avertissant selon le Seigneur."
+     },
+     "note": "Le devoir va dans les deux sens : les parents ont une autorité, mais elle sert l’enfant. Paul leur demande d’éduquer sans exaspérer, en corrigeant et en avertissant selon le Seigneur."
+    },
+    {
+     "id": "base-romains-13-1",
+     "fr": {
+      "ref": "Romains 13:1",
+      "text": "Que chacun se soumette aux autorités établies. Car il n'y a pas d'autorité qui ne vienne de Dieu, et celles qui existent ont été disposées par Dieu."
+     },
+     "note": "Paul fonde l’autorité politique sur Dieu, de qui vient toute autorité (Catéchisme 1899). Le régime et les gouvernants relèvent du choix des citoyens ; l’autorité qu’ils exercent oblige en conscience, dans les limites de l’ordre moral."
+    },
+    {
+     "id": "base-matthieu-22-21",
+     "fr": {
+      "ref": "Matthieu 22:21",
+      "text": "Ils répondirent : « De César. » Alors il leur dit : « Rendez donc à César ce qui est à César, et à Dieu ce qui est à Dieu. »"
+     },
+     "note": "Jésus reconnaît à César ce qui lui revient, et met au-dessus ce qui revient à Dieu. Le chrétien obéit à l’autorité civile, sauf quand elle commande ce que Dieu défend (Catéchisme 2242)."
+    }
+   ]
+  },
+  {
+   "id": "base-vie-humaine",
+   "name": {
+    "fr": "Le cinquième commandement : la vie humaine"
+   },
+   "bloc": "La morale appliquée",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-exode-20-13",
+     "fr": {
+      "ref": "Exode 20:13",
+      "text": "Tu ne commettras pas de meurtre."
+     },
+     "note": "Le cinquième commandement défend de tuer l’innocent. La vie humaine est sacrée, parce que dès son origine elle vient de l’action créatrice de Dieu et reste pour toujours en relation avec lui (Catéchisme 2258)."
+    },
+    {
+     "id": "base-genese-9-6",
+     "fr": {
+      "ref": "Genèse 9:6",
+      "text": "Qui verse le sang de l'homme, par l'homme aura son sang versé ; car Dieu a fait l'homme à son image."
+     },
+     "note": "Après le déluge, Dieu donne la raison de l’interdit du meurtre : l’homme est fait à son image. Attenter à la vie d’un homme, c’est s’en prendre à Dieu, qui en demande compte (Catéchisme 2260)."
+    },
+    {
+     "id": "base-jeremie-1-5",
+     "fr": {
+      "ref": "Jérémie 1:5",
+      "text": "« Avant de te former dans le ventre de ta mère, je te connaissais ; avant que tu sortes de son sein, je t'ai consacré : je fais de toi un prophète pour les nations. »"
+     },
+     "note": "Dieu connaît le prophète avant de le former dans le ventre de sa mère. Le Catéchisme cite ce verset pour dire que la vie humaine est à respecter dès la conception (Catéchisme 2270)."
+    },
+    {
+     "id": "base-deuteronome-30-19",
+     "fr": {
+      "ref": "Deutéronome 30:19",
+      "text": "Je prends aujourd'hui à témoin contre vous le ciel et la terre : j'ai mis devant toi la vie et la mort, la bénédiction et la malédiction. Choisis donc la vie, afin que tu vives, toi et ta descendance,"
+     },
+     "note": "Moïse place le peuple devant un choix entre la vie et la mort, et l’exhorte à choisir la vie. Jean-Paul II reprend cet appel dans *Evangelium vitae*."
+    },
+    {
+     "id": "base-matthieu-5-9",
+     "fr": {
+      "ref": "Matthieu 5:9",
+      "text": "Heureux les artisans de paix, car ils seront appelés fils de Dieu !"
+     },
+     "note": "Les artisans de paix sont appelés fils de Dieu. La paix que demande le cinquième commandement est d’abord celle du cœur, puis la tranquillité de l’ordre entre les hommes et les peuples (Catéchisme 2305)."
+    },
+    {
+     "id": "base-matthieu-5-44",
+     "fr": {
+      "ref": "Matthieu 5:44",
+      "text": "Eh bien, moi, je vous dis : aimez vos ennemis, bénissez ceux qui vous maudissent, faites du bien à ceux qui vous détestent, et priez pour ceux qui vous maltraitent et vous persécutent."
+     },
+     "note": "Jésus porte le commandement jusqu’à sa racine et demande d’aimer son ennemi et de prier pour lui. La colère, la haine et la vengeance sont déjà des fautes contre la vie du prochain."
+    }
+   ]
+  },
+  {
+   "id": "base-bioethique",
+   "name": {
+    "fr": "La bioéthique"
+   },
+   "bloc": "La morale appliquée",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-psaumes-139-13-14",
+     "fr": {
+      "ref": "Psaumes 139:13-14",
+      "text": "C'est toi, Seigneur, qui as formé le fond de mon être, qui m'as tissé dans le ventre de ma mère. Je te rends grâce d'être une créature si étonnante : merveille que tes œuvres ! Mon âme le sait bien."
+     },
+     "note": "Le psalmiste voit Dieu à l’œuvre dans la formation de l’enfant, dans le ventre de sa mère. La bioéthique chrétienne part de ce regard : la vie qui commence est une œuvre de Dieu, dont l’homme ne dispose pas."
+    },
+    {
+     "id": "base-psaumes-139-16",
+     "fr": {
+      "ref": "Psaumes 139:16",
+      "text": "J'étais informe, et tes yeux me voyaient ; sur ton livre, tous mes jours étaient déjà inscrits, dessinés avant qu'aucun n'existe."
+     },
+     "note": "Dieu voit l’être humain alors même qu’il n’a pas encore de forme. L’Église en tire le respect dû à l’embryon : il est à traiter comme une personne dès la conception."
+    },
+    {
+     "id": "base-genese-1-27",
+     "fr": {
+      "ref": "Genèse 1:27",
+      "text": "Dieu créa l'homme à son image, à l'image de Dieu il le créa ; homme et femme il les créa."
+     },
+     "note": "L’homme et la femme sont créés à l’image de Dieu, dans leur différence. La dignité de la personne vient de cette création : elle ne dépend ni de ses capacités, ni de son âge, ni de la manière dont elle a été conçue."
+    }
+   ]
+  },
+  {
+   "id": "base-chastete",
+   "name": {
+    "fr": "Les sixième et neuvième commandements"
+   },
+   "bloc": "La morale appliquée",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-matthieu-5-27-28",
+     "fr": {
+      "ref": "Matthieu 5:27-28",
+      "text": "Vous avez appris qu'il a été dit : Tu ne commettras pas d'adultère. Eh bien, moi, je vous dis : tout homme qui regarde une femme avec convoitise a déjà commis l'adultère avec elle dans son cœur."
+     },
+     "note": "Jésus porte le sixième commandement jusqu’au regard et au désir. Le neuvième commandement, qui défend de convoiter la femme du prochain, rejoint ici la parole du Christ sur l’adultère du cœur (Catéchisme 2336)."
+    },
+    {
+     "id": "base-genese-2-24",
+     "fr": {
+      "ref": "Genèse 2:24",
+      "text": "C'est pourquoi l'homme quittera son père et sa mère, il s'attachera à sa femme, et tous deux ne feront plus qu'une seule chair."
+     },
+     "note": "Ce verset, que Jésus cite pour parler du mariage, dit le dessein de Dieu sur la sexualité : l’union de l’homme et de la femme qui deviennent une seule chair, dans une alliance qui engage toute la personne."
+    },
+    {
+     "id": "base-matthieu-19-6",
+     "fr": {
+      "ref": "Matthieu 19:6",
+      "text": "Ainsi, ils ne sont plus deux, mais une seule chair. Donc, ce que Dieu a uni, que l'homme ne le sépare pas ! »"
+     },
+     "note": "Jésus tire de la Genèse l’indissolubilité du mariage : ce que Dieu a uni, l’homme ne peut le séparer. Le Catéchisme cite ce verset pour fonder le refus du divorce (Catéchisme 2382)."
+    },
+    {
+     "id": "base-1-corinthiens-6-19-20",
+     "fr": {
+      "ref": "1 Corinthiens 6:19-20",
+      "text": "Ne le savez-vous pas ? Votre corps est le temple de l'Esprit Saint qui est en vous et que vous tenez de Dieu, et vous ne vous appartenez pas. Vous avez été rachetés à grand prix. Rendez donc gloire à Dieu dans votre corps."
+     },
+     "note": "Le corps du baptisé est le temple de l’Esprit Saint et appartient au Seigneur qui l’a racheté. La chasteté est cette manière de rendre gloire à Dieu dans son corps."
+    },
+    {
+     "id": "base-1-thessaloniciens-4-3-5",
+     "fr": {
+      "ref": "1 Thessaloniciens 4:3-5",
+      "text": "Ce que Dieu veut, c'est votre sanctification : que vous vous absteniez de la débauche, que chacun de vous sache maîtriser son propre corps dans la sainteté et le respect, sans se laisser emporter par la passion, comme les païens qui ne connaissent pas Dieu."
+     },
+     "note": "Paul dit que la sanctification passe par la maîtrise de son propre corps, vécue dans la sainteté et le respect. La chasteté intègre la sexualité à la personne et l’ordonne au don de soi."
+    }
+   ]
+  },
+  {
+   "id": "base-biens",
+   "name": {
+    "fr": "Les septième et dixième commandements"
+   },
+   "bloc": "La morale appliquée",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-exode-20-15",
+     "fr": {
+      "ref": "Exode 20:15",
+      "text": "Tu ne voleras pas."
+     },
+     "note": "Le septième commandement défend de prendre ou de retenir injustement le bien d’autrui. Il demande aussi la justice et la charité dans la gestion des biens et du fruit du travail (Catéchisme 2401)."
+    },
+    {
+     "id": "base-ephesiens-4-28",
+     "fr": {
+      "ref": "Éphésiens 4:28",
+      "text": "Que le voleur cesse de voler ; qu'il travaille plutôt de ses mains à une œuvre honnête, pour avoir de quoi partager avec celui qui est dans le besoin."
+     },
+     "note": "Paul demande au voleur de cesser, puis de travailler pour avoir de quoi partager. Le commandement va ainsi de la défense du vol jusqu’au partage avec celui qui est dans le besoin."
+    },
+    {
+     "id": "base-1-jean-3-17",
+     "fr": {
+      "ref": "1 Jean 3:17",
+      "text": "Si quelqu'un possède les biens du monde et que, voyant son frère dans le besoin, il lui ferme son cœur, comment l'amour de Dieu demeurerait-il en lui ?"
+     },
+     "note": "Jean lie l’amour de Dieu au partage des biens : fermer son cœur au frère dans le besoin, c’est montrer que l’amour de Dieu ne demeure pas en soi."
+    },
+    {
+     "id": "base-matthieu-25-40",
+     "fr": {
+      "ref": "Matthieu 25:40",
+      "text": "Et le Roi leur répondra : Amen, je vous le dis : chaque fois que vous l'avez fait à l'un de ces plus petits de mes frères, c'est à moi que vous l'avez fait."
+     },
+     "note": "Le Christ s’identifie aux plus petits de ses frères. Les œuvres de miséricorde (donner à manger, vêtir, visiter) sont faites au Christ lui-même, et c’est sur elles que porte le jugement."
+    },
+    {
+     "id": "base-matthieu-6-19-21",
+     "fr": {
+      "ref": "Matthieu 6:19-21",
+      "text": "Ne vous amassez pas de trésors sur la terre, où les mites et la rouille dévorent, où les voleurs percent le mur et dérobent. Amassez-vous plutôt des trésors dans le ciel, où ni les mites ni la rouille ne dévorent, où les voleurs ne percent pas le mur et ne dérobent pas. Car là où est ton trésor, là aussi sera ton cœur."
+     },
+     "note": "Le dixième commandement défend de convoiter les biens d’autrui. Jésus rappelle que le cœur suit le trésor, et invite à placer le sien en Dieu."
+    },
+    {
+     "id": "base-luc-12-15",
+     "fr": {
+      "ref": "Luc 12:15",
+      "text": "Puis il dit à tous : « Gardez-vous de toute avidité : même dans l'abondance, la vie d'un homme ne dépend pas de ses biens. »"
+     },
+     "note": "Jésus met en garde contre l’avidité, la soif d’avoir toujours plus. Le dixième commandement demande l’inverse : la pauvreté de cœur."
+    }
+   ]
+  },
+  {
+   "id": "base-verite",
+   "name": {
+    "fr": "Le huitième commandement"
+   },
+   "bloc": "La morale appliquée",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-exode-20-16",
+     "fr": {
+      "ref": "Exode 20:16",
+      "text": "Tu ne porteras pas de faux témoignage contre ton prochain."
+     },
+     "note": "Le huitième commandement défend le faux témoignage contre le prochain, d’abord devant un tribunal, puis en toute parole. Il demande de vivre dans la vérité, en paroles et en actes (Catéchisme 2464)."
+    },
+    {
+     "id": "base-jean-14-6",
+     "fr": {
+      "ref": "Jean 14:6",
+      "text": "Jésus lui répondit : « Je suis le chemin, la vérité et la vie. Personne ne va au Père sans passer par moi."
+     },
+     "note": "Jésus se dit lui-même la vérité : en lui, la vérité de Dieu s’est manifestée tout entière (Catéchisme 2466). Vivre dans la vérité, pour le chrétien, c’est le suivre."
+    },
+    {
+     "id": "base-matthieu-5-37",
+     "fr": {
+      "ref": "Matthieu 5:37",
+      "text": "Quand vous dites oui, que ce soit oui ; quand vous dites non, que ce soit non. Tout ce qu'on ajoute vient du Mauvais."
+     },
+     "note": "Jésus demande une parole simple, qui n’a pas besoin du serment pour être crue. Le Catéchisme cite ce verset à propos des serments, qui ne se prêtent que pour une cause grave et juste (Catéchisme 2153)."
+    },
+    {
+     "id": "base-ephesiens-4-25",
+     "fr": {
+      "ref": "Éphésiens 4:25",
+      "text": "Renoncez donc au mensonge : que chacun dise la vérité à son prochain, car nous sommes membres les uns des autres."
+     },
+     "note": "Paul donne la raison de dire la vérité : nous sommes membres les uns des autres. Le mensonge blesse la confiance sur laquelle repose la vie commune."
+    },
+    {
+     "id": "base-ephesiens-4-15",
+     "fr": {
+      "ref": "Éphésiens 4:15",
+      "text": "En professant la vérité dans l'amour, nous grandirons de toutes manières vers celui qui est la tête, le Christ."
+     },
+     "note": "La vérité se dit dans l’amour. La véracité tient ensemble ce qui doit être dit et la manière de le dire, avec discrétion et respect du prochain."
+    }
+   ]
   }
  ]
 }

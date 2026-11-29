@@ -1912,8 +1912,8 @@
   }
  },
  "80-la-loi.html": {
-  "taille": 4378337,
-  "empreinte": "61afa4307a298ea48e9256dfc58a5e18f6201ce41f9d5465eac7dd119efef097",
+  "taille": 4378478,
+  "empreinte": "6bc67d57d2b855b00743ea60ae00d0349f39f10dcc01f5cdab6c7be0e262da0e",
   "cours": {
    "l": "La loi selon saint Thomas",
    "e": "La loi éternelle",
@@ -2015,6 +2015,158 @@
    "e": 44,
    "s": 58,
    "v": 48
+  }
+ },
+ "84-le-decalogue-et-les-commandements-envers-dieu.html": {
+  "taille": 3603357,
+  "empreinte": "cdaa8c997e3b8a3a842dce4d1df00facf6391b5f4566c884840d59eac7e3a882",
+  "cours": {
+   "l": "Le Décalogue",
+   "x": "Le double commandement de l’amour",
+   "p": "Le premier commandement",
+   "c": "Les péchés contre le premier commandement",
+   "d": "Le deuxième commandement",
+   "t": "Le troisième commandement"
+  },
+  "sais": {
+   "l": 48,
+   "x": 44,
+   "p": 62,
+   "c": 66,
+   "d": 48,
+   "t": 59
+  }
+ },
+ "85-le-quatrieme-commandement.html": {
+  "taille": 3208490,
+  "empreinte": "427f1926f3d649709009344cd4750cf56eaa3b1dfd6cc795a5e6387e4ae1ac44",
+  "cours": {
+   "l": "Le quatrième commandement et la famille",
+   "e": "Les devoirs des enfants",
+   "p": "Les devoirs des parents",
+   "s": "La famille et la société",
+   "a": "Les autorités et les citoyens"
+  },
+  "sais": {
+   "l": 52,
+   "e": 44,
+   "p": 48,
+   "s": 50,
+   "a": 59
+  }
+ },
+ "86-le-cinquieme-commandement-la-vie-humaine.html": {
+  "taille": 4447194,
+  "empreinte": "516589859c59cbce5da032fba30eb7fffbefbf35ae63d2b82ea570ab24458c94",
+  "cours": {
+   "l": "Le caractère sacré de la vie humaine",
+   "h": "L’homicide et la légitime défense",
+   "a": "L’avortement",
+   "e": "L’euthanasie et la fin de vie",
+   "s": "Le suicide",
+   "i": "La santé et l’intégrité de la personne",
+   "t": "Le scandale",
+   "p": "La peine de mort",
+   "g": "La paix et la guerre juste"
+  },
+  "sais": {
+   "l": 44,
+   "h": 40,
+   "a": 48,
+   "e": 48,
+   "s": 50,
+   "i": 52,
+   "t": 40,
+   "p": 52,
+   "g": 75
+  }
+ },
+ "87-la-bioethique.html": {
+  "taille": 3714499,
+  "empreinte": "05ad8d2c4873c8394e4771b172b2581a7d6ae3fee3a453c46044f7dfbff40351",
+  "cours": {
+   "l": "Le statut de l’embryon",
+   "p": "La procréation artificielle",
+   "r": "La recherche sur l’embryon",
+   "d": "Le diagnostic prénatal",
+   "g": "Le clonage et la génétique",
+   "o": "Les dons d’organes",
+   "x": "Les documents de bioéthique"
+  },
+  "sais": {
+   "l": 45,
+   "p": 55,
+   "r": 44,
+   "d": 40,
+   "g": 40,
+   "o": 52,
+   "x": 39
+  }
+ },
+ "88-les-sixieme-et-neuvieme-commandements.html": {
+  "taille": 4435501,
+  "empreinte": "1afbbd4a32c332a72e5d0d63f29c1c7f39597d1365d460a3b5e79c53b108d3b7",
+  "cours": {
+   "l": "La sexualité dans le dessein de Dieu",
+   "c": "La chasteté",
+   "p": "Les péchés contre la chasteté",
+   "h": "L’homosexualité dans l’enseignement de l’Église",
+   "t": "La théologie du corps",
+   "a": "L’amour conjugal",
+   "m": "Humanae vitae et la régulation des naissances",
+   "u": "Les atteintes à la dignité du mariage",
+   "q": "La pureté du cœur"
+  },
+  "sais": {
+   "l": 44,
+   "c": 48,
+   "p": 60,
+   "h": 60,
+   "t": 52,
+   "a": 48,
+   "m": 56,
+   "u": 58,
+   "q": 52
+  }
+ },
+ "89-les-septieme-et-dixieme-commandements.html": {
+  "taille": 3460847,
+  "empreinte": "f752a275b78f193d7c7975ad77da6b87ae35572eb9904a342e0590ebd2dd8e97",
+  "cours": {
+   "l": "La propriété et la destination universelle des biens",
+   "v": "Le vol, la fraude et la réparation",
+   "j": "La justice dans l’usage des biens",
+   "c": "Le respect de la création",
+   "m": "L’amour des pauvres et les œuvres de miséricorde",
+   "p": "La convoitise et la pauvreté de cœur"
+  },
+  "sais": {
+   "l": 48,
+   "v": 56,
+   "j": 50,
+   "c": 40,
+   "m": 48,
+   "p": 40
+  }
+ },
+ "90-le-huitieme-commandement.html": {
+  "taille": 3366883,
+  "empreinte": "963be6f6a4d42a47b31207746cc66f6d294dc50c9313a848cb940b7b1362a0f3",
+  "cours": {
+   "l": "Vivre dans la vérité",
+   "m": "Le mensonge",
+   "r": "Les atteintes à la réputation",
+   "s": "Le secret et la vie privée",
+   "c": "Les médias et la communication",
+   "a": "L’art et la beauté"
+  },
+  "sais": {
+   "l": 44,
+   "m": 65,
+   "r": 44,
+   "s": 44,
+   "c": 50,
+   "a": 54
   }
  },
  "91-les-principes-de-la-doctrine-sociale.html": {
