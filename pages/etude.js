@@ -139,12 +139,12 @@
   const surPC=()=>cleTaille()==='lv_taille_pc';
   const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:genre==='diagramme'?(surPC()?ZOOM_DIAGRAMME_PC:ZOOM_DIAGRAMME_TEL):(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
   const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.1;
-  /* un diagramme se montre tout entier plus petit qu'un cours : à zoom
-     égal, ses titres en capitales espacées et sa police paraissent bien
-     plus gros (Emmanuel : « j'ai dû descendre à 67 % de zoom pour être à
-     l'aise », sur ordinateur, où le cours est à 110 % : 110 % × 67 %, soit
-     74 %) ; le téléphone essaie les mêmes deux tiers */
-  const ZOOM_DIAGRAMME_PC=.74, ZOOM_DIAGRAMME_TEL=.67;
+  /* un diagramme se montre tout entier un peu plus petit qu'un cours : à
+     zoom égal, ses titres en capitales espacées et sa police paraissent
+     plus gros. Emmanuel a choisi sur ordinateur, par captures, une vue
+     d'un quart plus grande que 74 %, soit 92 % ; le téléphone suit dans
+     la même proportion (67 % × 1,25, soit 84 %) */
+  const ZOOM_DIAGRAMME_PC=.92, ZOOM_DIAGRAMME_TEL=.84;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
