@@ -1,0 +1,1566 @@
+{
+ "blocs": [
+  {
+   "nom": "La Révélation et sa transmission",
+   "themes": [
+    {
+     "n": "01",
+     "titre": "La Révélation",
+     "paires": [
+      {
+       "titre": "La Révélation",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "02",
+     "titre": "La transmission de la Révélation",
+     "paires": [
+      {
+       "titre": "La transmission de la Révélation",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "03",
+     "titre": "L’autorité de l’enseignement",
+     "paires": [
+      {
+       "titre": "L’autorité de l’enseignement",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "04",
+     "titre": "La foi",
+     "paires": [
+      {
+       "titre": "La foi",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "05",
+     "titre": "Les Symboles de foi",
+     "paires": [
+      {
+       "titre": "Les Symboles de foi",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "La philosophie au service de la foi",
+   "themes": [
+    {
+     "n": "06",
+     "titre": "La connaissance et la logique",
+     "paires": [
+      {
+       "titre": "La connaissance",
+       "desc": "vérité, connaissance sensible, intelligence, réalisme",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La logique",
+       "desc": "concept, jugement, raisonnement, démonstration, sophismes",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "07",
+     "titre": "L’être et ses principes",
+     "paires": [
+      {
+       "titre": "L’être et ses principes",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "08",
+     "titre": "La personne humaine",
+     "paires": [
+      {
+       "titre": "La personne humaine",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "09",
+     "titre": "Dieu connu par la raison",
+     "paires": [
+      {
+       "titre": "Dieu connu par la raison",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "10",
+     "titre": "Les philosophes et la foi",
+     "paires": [
+      {
+       "titre": "L’Antiquité, de Socrate à Plotin",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Le Moyen Âge, des Pères à Ockham",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les Temps modernes, de la seconde scolastique au personnalisme",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "L’Écriture sainte",
+   "themes": [
+    {
+     "n": "11",
+     "titre": "Inspiration, vérité et canon",
+     "paires": [
+      {
+       "titre": "L’inspiration, la vérité et le canon",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Le texte, les langues et les versions",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "12",
+     "titre": "Interpréter l’Écriture",
+     "paires": [
+      {
+       "titre": "Interpréter l’Écriture",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "13",
+     "titre": "L’histoire d’Israël",
+     "paires": [
+      {
+       "titre": "Des patriarches à la monarchie unie",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Des deux royaumes au temps de Jésus",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "14",
+     "titre": "Le Pentateuque",
+     "paires": [
+      {
+       "titre": "La Genèse",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "De l’Exode au Deutéronome, avec la formation du Pentateuque",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "15",
+     "titre": "Les livres historiques",
+     "paires": [
+      {
+       "titre": "La conquête et les Juges",
+       "desc": "Josué, Juges, Ruth",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La royauté",
+       "desc": "Samuel, Rois, Chroniques",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Après l’exil",
+       "desc": "Esdras et Néhémie, Tobie, Judith, Esther, Maccabées",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "16",
+     "titre": "Les livres sapientiaux et poétiques",
+     "paires": [
+      {
+       "titre": "Les Psaumes",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les livres de sagesse",
+       "desc": "Job, Proverbes, Qohélet, Cantique, Sagesse, Siracide",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "17",
+     "titre": "Les prophètes",
+     "paires": [
+      {
+       "titre": "Le prophétisme",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Isaïe",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Jérémie, les Lamentations et Baruch",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Ézéchiel",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Daniel",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les petits prophètes du temps assyrien",
+       "desc": "Amos, Osée, Michée, Jonas",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Ceux du temps babylonien",
+       "desc": "Sophonie, Nahum, Habacuc, Abdias",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Ceux d’après l’exil",
+       "desc": "Joël, Aggée, Zacharie, Malachie",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "18",
+     "titre": "Les Évangiles",
+     "paires": [
+      {
+       "titre": "La formation et l’historicité des Évangiles",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Matthieu",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Marc",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Luc",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Jean",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "19",
+     "titre": "Les Actes et saint Paul",
+     "paires": [
+      {
+       "titre": "Les Actes",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La vie et les voyages de Paul",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Romains et Galates",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les épîtres aux Corinthiens",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les lettres de captivité",
+       "desc": "Éphésiens, Philippiens, Colossiens, Philémon",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les Thessaloniciens et les pastorales",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La théologie de Paul",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "20",
+     "titre": "Hébreux, les épîtres catholiques et l’Apocalypse",
+     "paires": [
+      {
+       "titre": "Hébreux",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les épîtres catholiques",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "L’Apocalypse",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "21",
+     "titre": "Les grands thèmes de l’Écriture",
+     "paires": [
+      {
+       "titre": "Le dessein de Dieu",
+       "desc": "alliances, élection, Messie, Royaume",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Le culte",
+       "desc": "Temple, Pâque, sacrifice",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La Parole et l’unité des deux Testaments",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Les Pères de l’Église",
+   "themes": [
+    {
+     "n": "22",
+     "titre": "La patristique",
+     "paires": [
+      {
+       "titre": "La patristique",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "23",
+     "titre": "Les premiers témoins",
+     "paires": [
+      {
+       "titre": "Les Pères apostoliques, de la Didachè à la Lettre à Diognète",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les apologistes et la gnose",
+       "desc": "apologistes grecs, Justin, gnosticisme, Irénée, Hippolyte",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "L’Afrique et Alexandrie",
+       "desc": "Tertullien, Cyprien, apologistes latins, Clément, Origène",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "24",
+     "titre": "Les Pères d’Orient",
+     "paires": [
+      {
+       "titre": "Athanase, Eusèbe, Cyrille de Jérusalem et Éphrem",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les Cappadociens",
+       "desc": "Basile, Grégoire de Nazianze, Grégoire de Nysse",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Jean Chrysostome et Cyrille d’Alexandrie",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Le Pseudo-Denys, Maxime le Confesseur et Jean Damascène",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "25",
+     "titre": "Les Pères d’Occident",
+     "paires": [
+      {
+       "titre": "Hilaire, Ambroise, Jérôme, Léon le Grand et Pierre Chrysologue",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Boèce, Cassiodore, Grégoire le Grand, Isidore et Bède",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "26",
+     "titre": "Saint Augustin",
+     "paires": [
+      {
+       "titre": "La vie, les Confessions et le philosophe",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les combats et les grandes œuvres",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "L’histoire de l’Église",
+   "themes": [
+    {
+     "n": "27",
+     "titre": "L’Église des premiers siècles",
+     "paires": [
+      {
+       "titre": "De la communauté de Jérusalem aux martyrs",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "L’Empire chrétien et la naissance du monachisme",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "28",
+     "titre": "Les conciles de l’Église indivise",
+     "paires": [
+      {
+       "titre": "De Nicée I à Chalcédoine",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "De Constantinople II à Nicée II",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "29",
+     "titre": "Le haut Moyen Âge",
+     "paires": [
+      {
+       "titre": "La conversion des peuples et l’islam",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La papauté, les Carolingiens, Cluny et le schisme de 1054",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "30",
+     "titre": "Le Moyen Âge central et tardif",
+     "paires": [
+      {
+       "titre": "La papauté, les croisades et les conciles du Latran, de Lyon et de Vienne",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Le renouveau religieux",
+       "desc": "Cîteaux, ordres mendiants, universités, hérésies, Inquisition, mystique",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La crise",
+       "desc": "Avignon, Grand Schisme, Constance, Bâle-Ferrare-Florence",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "31",
+     "titre": "La Réforme et le concile de Trente",
+     "paires": [
+      {
+       "titre": "Les Réformes protestantes",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Trente et la Réforme catholique",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "32",
+     "titre": "L’Église à l’époque moderne",
+     "paires": [
+      {
+       "titre": "Les missions, la querelle des rites, le jansénisme et le gallicanisme",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Des Lumières à Vatican I",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "33",
+     "titre": "L’Église contemporaine",
+     "paires": [
+      {
+       "titre": "De Léon XIII à Pie XII",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Vatican II et après",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Dieu un et trine",
+   "themes": [
+    {
+     "n": "34",
+     "titre": "Le Dieu unique",
+     "paires": [
+      {
+       "titre": "Le Dieu unique",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "35",
+     "titre": "La Trinité révélée",
+     "paires": [
+      {
+       "titre": "La Trinité révélée",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "36",
+     "titre": "Le dogme trinitaire",
+     "paires": [
+      {
+       "titre": "L’histoire du dogme, son vocabulaire, le Filioque et les erreurs",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les processions, les relations et les Personnes",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "37",
+     "titre": "La Trinité à l’œuvre",
+     "paires": [
+      {
+       "titre": "La Trinité à l’œuvre",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "La création et l’homme",
+   "themes": [
+    {
+     "n": "38",
+     "titre": "La création",
+     "paires": [
+      {
+       "titre": "La création",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "39",
+     "titre": "Les anges et les démons",
+     "paires": [
+      {
+       "titre": "Les anges et les démons",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "40",
+     "titre": "L’homme, image de Dieu",
+     "paires": [
+      {
+       "titre": "L’homme, image de Dieu",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "41",
+     "titre": "Le péché originel",
+     "paires": [
+      {
+       "titre": "Le péché originel",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "42",
+     "titre": "Le mystère du mal",
+     "paires": [
+      {
+       "titre": "Le mystère du mal",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Jésus-Christ",
+   "themes": [
+    {
+     "n": "43",
+     "titre": "Jésus dans l’histoire et ses titres",
+     "paires": [
+      {
+       "titre": "Jésus dans l’histoire et ses titres",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "44",
+     "titre": "L’Incarnation",
+     "paires": [
+      {
+       "titre": "L’Incarnation",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "45",
+     "titre": "Le dogme christologique",
+     "paires": [
+      {
+       "titre": "Le dogme christologique",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "46",
+     "titre": "Les mystères de l’enfance et de la vie cachée",
+     "paires": [
+      {
+       "titre": "Les mystères de l’enfance et de la vie cachée",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "47",
+     "titre": "Le ministère public",
+     "paires": [
+      {
+       "titre": "Les débuts et le Royaume",
+       "desc": "baptême, tentations, annonce du Royaume, Sermon sur la montagne",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les paraboles et les miracles",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les disciples et la montée vers Jérusalem",
+       "desc": "controverses, les Douze, Pierre, Transfiguration, entrée à Jérusalem",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "48",
+     "titre": "La Passion",
+     "paires": [
+      {
+       "titre": "La Passion",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "49",
+     "titre": "La Rédemption",
+     "paires": [
+      {
+       "titre": "Le sacrifice de la Croix et le salut",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Le triple office du Christ et notre participation à la Croix",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "50",
+     "titre": "La Résurrection et la gloire",
+     "paires": [
+      {
+       "titre": "La Résurrection et la gloire",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "L’Esprit Saint et la grâce",
+   "themes": [
+    {
+     "n": "51",
+     "titre": "L’Esprit Saint",
+     "paires": [
+      {
+       "titre": "L’Esprit dans l’histoire du salut",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les dons, les fruits et les charismes",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "52",
+     "titre": "La grâce",
+     "paires": [
+      {
+       "titre": "Ce qu’est la grâce et ses formes",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les grandes controverses",
+       "desc": "De auxiliis, pélagianisme, jansénisme, prédestination",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "53",
+     "titre": "La justification et le mérite",
+     "paires": [
+      {
+       "titre": "La justification et le mérite",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "L’Église et la Vierge Marie",
+   "themes": [
+    {
+     "n": "54",
+     "titre": "Le mystère de l’Église",
+     "paires": [
+      {
+       "titre": "Le mystère de l’Église",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "55",
+     "titre": "Les notes de l’Église",
+     "paires": [
+      {
+       "titre": "Les notes de l’Église",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "56",
+     "titre": "La constitution hiérarchique de l’Église",
+     "paires": [
+      {
+       "titre": "La constitution hiérarchique de l’Église",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "57",
+     "titre": "Laïcs et vie consacrée",
+     "paires": [
+      {
+       "titre": "Laïcs et vie consacrée",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "58",
+     "titre": "L’Église et le salut",
+     "paires": [
+      {
+       "titre": "L’Église et le salut",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "59",
+     "titre": "La communion des saints et le culte des saints",
+     "paires": [
+      {
+       "titre": "La communion des saints et le culte des saints",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "60",
+     "titre": "Marie, Mère de Dieu",
+     "paires": [
+      {
+       "titre": "Marie, Mère de Dieu",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "61",
+     "titre": "Immaculée Conception et Assomption",
+     "paires": [
+      {
+       "titre": "Immaculée Conception et Assomption",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "62",
+     "titre": "Marie dans l’Église",
+     "paires": [
+      {
+       "titre": "Marie dans l’Église",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "La liturgie et les sacrements",
+   "themes": [
+    {
+     "n": "63",
+     "titre": "Qu’est-ce que la liturgie",
+     "paires": [
+      {
+       "titre": "Le mystère célébré",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les signes de la célébration",
+       "desc": "symboles, gestes, chant, lieux, art, objets, vêtements",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "64",
+     "titre": "La messe",
+     "paires": [
+      {
+       "titre": "La messe",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "65",
+     "titre": "Le temps liturgique",
+     "paires": [
+      {
+       "titre": "L’année liturgique",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La Semaine sainte et le Triduum pascal",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La Liturgie des Heures",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "66",
+     "titre": "Les rites, les sacramentaux et la piété",
+     "paires": [
+      {
+       "titre": "Les rites, les sacramentaux et la piété",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "67",
+     "titre": "Les sacrements en général",
+     "paires": [
+      {
+       "titre": "Les sacrements en général",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "68",
+     "titre": "Le baptême",
+     "paires": [
+      {
+       "titre": "Le baptême",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "69",
+     "titre": "La confirmation",
+     "paires": [
+      {
+       "titre": "La confirmation",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "70",
+     "titre": "L’eucharistie",
+     "paires": [
+      {
+       "titre": "L’eucharistie",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "71",
+     "titre": "La pénitence",
+     "paires": [
+      {
+       "titre": "La pénitence",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "72",
+     "titre": "L’onction des malades",
+     "paires": [
+      {
+       "titre": "L’onction des malades",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "73",
+     "titre": "L’ordre",
+     "paires": [
+      {
+       "titre": "L’ordre",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "74",
+     "titre": "Le mariage",
+     "paires": [
+      {
+       "titre": "Le mariage",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Les fins dernières",
+   "themes": [
+    {
+     "n": "75",
+     "titre": "La mort et le jugement particulier",
+     "paires": [
+      {
+       "titre": "La mort et le jugement particulier",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "76",
+     "titre": "Le ciel, le purgatoire et l’enfer",
+     "paires": [
+      {
+       "titre": "Le ciel, le purgatoire et l’enfer",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "77",
+     "titre": "La fin des temps",
+     "paires": [
+      {
+       "titre": "La fin des temps",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "La morale fondamentale",
+   "themes": [
+    {
+     "n": "78",
+     "titre": "La fin de l’homme",
+     "paires": [
+      {
+       "titre": "La fin de l’homme",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "79",
+     "titre": "L’acte moral",
+     "paires": [
+      {
+       "titre": "L’acte moral",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "80",
+     "titre": "La loi",
+     "paires": [
+      {
+       "titre": "La loi",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "81",
+     "titre": "La conscience",
+     "paires": [
+      {
+       "titre": "La conscience",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "82",
+     "titre": "Les vertus",
+     "paires": [
+      {
+       "titre": "Les vertus cardinales et leurs annexes",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les vertus théologales",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "83",
+     "titre": "Le péché",
+     "paires": [
+      {
+       "titre": "Le péché",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "La morale appliquée",
+   "themes": [
+    {
+     "n": "84",
+     "titre": "Le Décalogue et les commandements envers Dieu",
+     "paires": [
+      {
+       "titre": "Le Décalogue et les commandements envers Dieu",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "85",
+     "titre": "Le quatrième commandement",
+     "paires": [
+      {
+       "titre": "Le quatrième commandement",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "86",
+     "titre": "Le cinquième commandement : la vie humaine",
+     "paires": [
+      {
+       "titre": "Le cinquième commandement : la vie humaine",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "87",
+     "titre": "La bioéthique",
+     "paires": [
+      {
+       "titre": "La bioéthique",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "88",
+     "titre": "Les sixième et neuvième commandements",
+     "paires": [
+      {
+       "titre": "Les sixième et neuvième commandements",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "89",
+     "titre": "Les septième et dixième commandements",
+     "paires": [
+      {
+       "titre": "Les septième et dixième commandements",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "90",
+     "titre": "Le huitième commandement",
+     "paires": [
+      {
+       "titre": "Le huitième commandement",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "La doctrine sociale de l’Église",
+   "themes": [
+    {
+     "n": "91",
+     "titre": "Les principes de la doctrine sociale",
+     "paires": [
+      {
+       "titre": "Les principes de la doctrine sociale",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "92",
+     "titre": "Les grands textes de la doctrine sociale",
+     "paires": [
+      {
+       "titre": "Les grands textes de la doctrine sociale",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "93",
+     "titre": "Les domaines de la vie sociale",
+     "paires": [
+      {
+       "titre": "La famille, le travail, l’économie et les idéologies",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "La communauté politique, la liberté religieuse, la culture, la communauté internationale, les migrations, l’écologie et la paix",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "La vie spirituelle",
+   "themes": [
+    {
+     "n": "94",
+     "titre": "La prière",
+     "paires": [
+      {
+       "titre": "La prière",
+       "diagramme": "94-la-priere.html",
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "95",
+     "titre": "L’ascèse et le combat spirituel",
+     "paires": [
+      {
+       "titre": "L’ascèse et le combat spirituel",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "96",
+     "titre": "Les étapes de la vie spirituelle",
+     "paires": [
+      {
+       "titre": "Les étapes de la vie spirituelle",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "97",
+     "titre": "Les grands maîtres spirituels",
+     "paires": [
+      {
+       "titre": "Le désert, l’Orient et saint Benoît",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Le Moyen Âge",
+       "desc": "Bernard, François d’Assise, les mystiques, l’Imitation",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "De saint Ignace au XXe siècle",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "La vie de l’Église",
+   "themes": [
+    {
+     "n": "98",
+     "titre": "Le droit canonique",
+     "paires": [
+      {
+       "titre": "Le droit, ses codes, les fidèles et la structure de l’Église",
+       "diagramme": null,
+       "video": null
+      },
+      {
+       "titre": "Les sacrements, le mariage, les sanctions et les procès",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "99",
+     "titre": "La catéchèse",
+     "paires": [
+      {
+       "titre": "La catéchèse",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "100",
+     "titre": "La théologie pastorale",
+     "paires": [
+      {
+       "titre": "La théologie pastorale",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "101",
+     "titre": "La mission",
+     "paires": [
+      {
+       "titre": "La mission",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Dialogue et synthèse",
+   "themes": [
+    {
+     "n": "102",
+     "titre": "L’apologétique",
+     "paires": [
+      {
+       "titre": "L’apologétique",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "103",
+     "titre": "L’œcuménisme",
+     "paires": [
+      {
+       "titre": "L’œcuménisme",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "104",
+     "titre": "Le dialogue interreligieux",
+     "paires": [
+      {
+       "titre": "Le dialogue interreligieux",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    },
+    {
+     "n": "105",
+     "titre": "La synthèse",
+     "paires": [
+      {
+       "titre": "La synthèse",
+       "diagramme": null,
+       "video": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

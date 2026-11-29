@@ -137,7 +137,7 @@
      navigateur à 110 % pour être à l'aise »). Le téléphone n'est pas
      concerné. */
   const surPC=()=>cleTaille()==='lv_taille_pc';
-  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
+  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:((genre==='cours'||genre==='diagramme')&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
   const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.1;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
@@ -198,6 +198,11 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
 +'#w .lv-rep-t{flex:1;min-width:0;font:600 20px/1.3 Inter,"Helvetica Neue",Arial,sans-serif}'
 +'#w .lv-rep-v{flex:none;font:400 22px/1 "JetBrains Mono",monospace;color:rgba(255,255,255,.6)}'
 +'#w .lv-be{flex:none;font:700 11px/1 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border:1px solid currentColor}'
++'#w .lv-ong{display:flex;gap:28px;margin:28px 0 0;border-bottom:1px solid rgba(255,255,255,.14)}'
++'#w .lv-ong a{padding:10px 2px;font:600 15px/1.2 Inter,"Helvetica Neue",Arial,sans-serif;letter-spacing:.02em;color:rgba(255,255,255,.5);text-decoration:none;cursor:pointer;box-shadow:inset 0 -1px 0 transparent;transition:color .25s}'
++'#w .lv-ong a.on{color:#fff;box-shadow:inset 0 -1px 0 #efe6cf;cursor:default}'
++'#w .lv-ong a:not(.on):hover{color:#fff}'
++'#w .lv-ong+.lv-rep{margin-top:24px}'
 +'#w .lv-be.ok{color:var(--a)}#w .lv-be.part{color:rgba(255,255,255,.7)}#w .lv-be.avenir{color:rgba(255,255,255,.35)}#w .lv-be:empty{display:none}'
 +'@media (max-width:640px){#w .lv-be{font-size:10px;padding:4px 6px}#w .lv-rep{flex-wrap:wrap;gap:8px 12px;padding:14px 16px}#w .lv-rep-l{flex-basis:100%}#w .lv-rep-t{font-size:18px}#w .lv-dans{margin-left:14px;padding-left:10px}#w .bh.lv-b{gap:12px;padding:18px 6px}#w .bh.lv-b .bh-n{font-size:23px}#w .lv-bc{display:none}}';
 var st=document.createElement('style');st.textContent=css;(document.head||document.documentElement).appendChild(st);
@@ -229,6 +234,7 @@ var c=document.createElement('span');c.className='lv-bc';c.textContent=nb+(nb>1?
 var v=document.createElement('span');v.className='lv-bv';v.textContent='›';h.appendChild(v);});
 var dern=L[L.length-1],z=dern.c[dern.c.length-1];
 if(z&&!document.querySelector('#w .lv-fin')){var f=document.createElement('div');f.className='lv-fin';z.parentNode.insertBefore(f,z.nextSibling);}
+if(!document.querySelector('#w .lv-ong')){var O=document.createElement('div');O.className='lv-ong';O.setAttribute('role','tablist');O.innerHTML='<a class="on" role="tab" aria-selected="true">Cours</a><a href="#" role="tab" aria-selected="false" class="lv-ong-v">Vues d’ensemble</a>';L[0].h.parentNode.insertBefore(O,L[0].h);O.querySelector('.lv-ong-v').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();try{parent.postMessage({lvVues:1},'*');}catch(_){}},true);}
 if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v">→</span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(REP)try{parent.postMessage({lvCours:REP.f},'*');}catch(_){}},true);}
 PRET=true;applique();montreReprise();etiquettes();var ET=0,W0=document.querySelector('#w');new MutationObserver(function(ms){if(ET)return;if(!ms.some(function(m){return [].some.call(m.addedNodes,function(x){return x.classList&&x.classList.contains('lv-cours');});}))return;ET=requestAnimationFrame(function(){ET=0;etiquettes();});}).observe(W0,{childList:true,subtree:true});return true;}
 /* l'étiquette de chaque bloc : ses cours sont-ils écrits ? un thème qui a son cours porte le bouton « Ouvrir le cours » */
@@ -351,6 +357,11 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
     return 'cours-html:'+(slug(decode(m?m[1]:''))||'cours');
   }
   function etatPour(o){
+    /* un diagramme, comme le parcours, ne garde ni sa place ni ses sections
+       ouvertes : il s'ouvre en haut, tout replié (Emmanuel : « que ça
+       retourne en haut tout replié ») ; il reçoit seulement la taille du
+       texte des cours */
+    if(o.genre==='diagramme')return poseRang({ouvertes:[]},'cours',rangSite());
     let e=litJson('etat',o.id);
     if(!e){try{e=JSON.parse(localStorage.getItem(cleAncienne(o))||'null');}catch(_){e=null;}}
     e=e&&typeof e==='object'?Object.assign({},e):{};poseRang(e,o.genre,rangSite());
@@ -446,6 +457,13 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(!m)return '';
     try{const n=decodeURIComponent(m[1]);return (typeof THEMES_COURS==='object'&&THEMES_COURS[n])?n:'';}catch(_){return '';}
   }
+  /* « #v » : les vues d'ensemble ; « #d/fichier » : un diagramme */
+  const vuesDuLien=()=>location.hash==='#v';
+  function diagrammeDuLien(){
+    const m=/^#d\/(.+)$/.exec(location.hash||'');
+    if(!m)return '';
+    try{const n=decodeURIComponent(m[1]);return /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(n)?n:'';}catch(_){return '';}
+  }
   /* « #c/fichier », ou « #c/fichier/ancre » : un cours, à un endroit précis
      (l'adresse que prend un lien du cours ouvert dans un nouvel onglet) */
   function fichierDuLien(){
@@ -462,7 +480,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
      nouvel onglet (commun/cadre.js) */
   function liensDe(o){
     const base=location.origin+location.pathname;
-    return {cours:base+'#c/',sujet:base+'#s/',ici:o.genre==='cours'?base+'#c/'+encodeURIComponent(o.fichier):base,ancres:o.genre==='cours'};
+    return {cours:base+'#c/',sujet:base+'#s/',ici:o.genre==='cours'?base+'#c/'+encodeURIComponent(o.fichier):o.genre==='diagramme'?base+'#d/'+encodeURIComponent(o.fichier):base,ancres:o.genre==='cours'};
   }
   /* Un coffre qui ne répond pas ne laisse pas tourner le cercle sans fin :
      au bout de vingt-cinq secondes, le contenu dit qu'il n'a pas pu être
@@ -576,13 +594,23 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     return true;
   }
   async function montre(ancre,lettre,som){
+    if(vuesDuLien()){
+      if(OUVERT&&OUVERT.id==='vues')return;
+      ferme(); montreVues(); return;
+    }
+    const vt=vueThemeDuLien();
+    if(vt){
+      if(OUVERT&&OUVERT.id==='vt_'+vt)return;
+      ferme(); montreVueTheme(vt); return;
+    }
     const th=themeDuLien();
     if(th){
       if(OUVERT&&OUVERT.genre==='choix'&&OUVERT.theme===th)return;
       ferme(); montreChoix(th); return;
     }
-    const fichier=fichierDuLien();
+    const fichier=fichierDuLien(), diag=fichier?'':diagrammeDuLien();
     const o=fichier?{id:'c_'+fichier.replace(/\.html$/,''),genre:'cours',fichier,adresse:'/parcours/cours/'+encodeURIComponent(fichier)}
+           :diag?{id:'d_'+diag.replace(/\.html$/,''),genre:'diagramme',fichier:diag,adresse:'/parcours/diagrammes/'+encodeURIComponent(diag)}
                    :{id:'parcours',genre:'parcours',adresse:PARCOURS};
     if(fichier){
       o.lettres=lettresDe(fichier);
@@ -629,7 +657,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(OUVERT!==o)return;
     o.code=code;
     const t=/<title>([^<]*)<\/title>/i.exec(code);
-    o.titre=t?decode(t[1]).trim():(o.genre==='parcours'?'La foi catholique':'Cours');
+    o.titre=t?decode(t[1]).trim():(o.genre==='parcours'?'La foi catholique':o.genre==='diagramme'?'Diagramme':'Cours');
     /* le dernier cours ouvert, pour « Reprendre » en tête du parcours */
     if(o.genre==='cours'&&/<cours\b/.test(o.code))garde('dernier','_reglages',JSON.stringify({f:o.fichier,t:o.titre}));
     const f=document.createElement('iframe');
@@ -660,7 +688,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       if(o.genre==='parcours'){try{f.contentWindow.postMessage({lvBlocsOuverts:[],lvReprise:reprise(),lvAuto:etatsDesCours()},'*');}catch(_){}}
       if(o.ancre)va(o,o.ancre);
       else{
-        const pi=o.genre==='parcours'?{y:0}:Object.assign({y:0},litJson('pos',o.id)||{});
+        const pi=o.genre==='parcours'||o.genre==='diagramme'?{y:0}:Object.assign({y:0},litJson('pos',o.id)||{});
         try{f.contentWindow.postMessage({lvRevoir:Math.max(0,Math.round(pi.y||0)),lvRevoirInfo:pi},'*');}catch(_){}
       }
       if(o.som){const y=o.som;o.som=0;try{f.contentWindow.postMessage({lvSomOuvre:y},'*');}catch(_){}}
@@ -715,6 +743,15 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       doc=doc.replace('<head>',()=>'<head>'+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}</style>':'')+REPLI_LECONS);
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+doc.slice(k);
+    }else if(o.genre==='diagramme'){
+      /* le texte d'un diagramme a la taille de celui des cours : le texte
+         de lecture d'un cours fait 20,5 px quand celui d'un diagramme en
+         fait 17,5 au même cran (Emmanuel : « la même taille de police des
+         cours ») */
+      const dz=(poseRang({},'cours',rangSite()).taille*20.5/17.5).toFixed(3);
+      doc=doc.replace('<head>',()=>'<head><style>html{'+(o.zoom>1?'zoom:'+o.zoom+';':'')+'--dz:'+dz+'!important}</style>');
+      const k=doc.lastIndexOf('</body>');
+      doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
     f.srcdoc=doc;
     /* le cadre se glisse sous le cercle de chargement, qui le couvre jusqu'au bout */
@@ -765,8 +802,8 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(!(e.target.closest&&e.target.closest('.ttx-b')))return;
     setTimeout(()=>{
       const o=OUVERT;
-      if(!o||!o.f||o.genre==='choix')return;
-      if(o.zoom!==zoomPour(o.genre)){try{o.f.remove();}catch(_){} if(PARC===o)PARC=null; OUVERT=null; montre(o.ancre||'',o.ancre?o.lettre:''); return;}
+      if(!o||!o.f||o.genre==='choix'||o.genre==='vues')return;
+      if(o.zoom!==zoomPour(o.genre)||o.genre==='diagramme'){try{o.f.remove();}catch(_){} if(PARC===o)PARC=null; OUVERT=null; montre(o.ancre||'',o.ancre?o.lettre:''); return;}
       envoieEtat(o);
     },0);
   });
@@ -787,8 +824,19 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(d.lvRecharge){ ferme(); if(PARC===o){try{o.f.remove();}catch(_){} PARC=null;} montre(); return; }
     if(typeof d.lvSujet==='string'){ ouvreSujet(d.lvSujet); return; }
     if(typeof d.lvTheme==='string'){ ouvreTheme(d.lvTheme); return; }
+    if(d.lvVues){ ouvreVues(); return; }
     if(typeof d.lvCours==='string'){ ouvreCours(d.lvCours,typeof d.lvCoursAncre==='string'?d.lvCoursAncre:'',typeof d.lvCoursLettre==='string'?d.lvCoursLettre:'',Math.max(0,Math.round(+d.lvSom||0))); return; }
-    if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':'un parcours',o.code,null); return; }
+    if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':o.genre==='diagramme'?'un diagramme':'un parcours',o.code,null); return; }
+    /* ── UN CONTENU DESSINÉ POUR UN AUTRE COMPTE NE GARDE RIEN ──
+       Au rechargement de la page (F5), le compte peut se faire connaître
+       après l'affichage : le contenu s'est alors dessiné avec la copie de
+       l'appareil sans compte, à sa page de départ, et va se refaire pour le
+       compte. Ce qu'il envoie entre-temps (sa page, sa place, sa
+       progression) n'est pas celle du lecteur : le garder écraserait
+       l'endroit où il s'était arrêté (Emmanuel : « ça enregistre bien où on
+       est, sauf quand on appuie sur F5 »). */
+    if(o.genre==='diagramme'&&(typeof d.lvPos==='number'||(typeof d.lvEtat!=='undefined'&&d.lvEtat!==null)))return;
+    if(o.uid!==LECT.uid&&(typeof d.lvPos==='number'||(typeof d.lvEtat!=='undefined'&&d.lvEtat!==null)||d.lvProgression))return;
     if(typeof d.lvPos==='number'){
       if(o.rendu&&o.genre!=='parcours'){const info=d.lvPosInfo&&typeof d.lvPosInfo==='object'?d.lvPosInfo:{y:d.lvPos};info.y=Math.max(0,Math.round(info.y||0));garde('pos',o.id,JSON.stringify(info));notePlace(o,null,info);}
       return;
@@ -905,6 +953,121 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     acts.parentNode.insertBefore(d,attente||acts);
     if(attente)attente.classList.add('fini');
   }
+  /* ── LES VUES D'ENSEMBLE ──
+     À côté du parcours, un onglet « Vues d'ensemble » (Emmanuel : « un
+     onglet à part dans Étude ») range les diagrammes et les vidéos qui
+     donnent la vue d'ensemble de chaque thème, par paires (un diagramme et
+     sa vidéo), bloc par bloc et thème par thème, selon le découpage de
+     documentation/diagrammes-videos.md. La liste vient de la fabrication
+     (DIAGRAMMES, d'après parcours/diagrammes.json) ; une paire qui n'est pas
+     encore faite s'annonce « à venir ». La page se dessine dans Étude même,
+     comme le choix des cours, et s'ouvre blocs repliés. Un diagramme
+     s'ouvre en plein écran comme un cours (« #d/fichier »), servi par le
+     coffre (/parcours/diagrammes/) ; comme le parcours, il ne garde pas
+     l'endroit où on l'a quitté et se rouvre en haut, tout replié ; il a le
+     zoom et la taille du texte des cours.
+     Les deux onglets se nomment « Cours » et « Vues d'ensemble » : le
+     parcours est le nom du plan (Emmanuel : « au lieu de dire parcours dit
+     cours »). */
+  const SANS_TAILLE_DIAGRAMME='<style>.rgl-bas{display:none!important}</style>';
+  const VUES_OUV={};
+  function ouvreVues(){
+    history.pushState({etude:'vues'},'','#v');
+    montre();
+  }
+  function ouvreDiagramme(f){
+    if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(f))return;
+    history.pushState({etude:'diagramme'},'','#d/'+encodeURIComponent(f));
+    montre();
+  }
+  function versParcours(){
+    if(history.state&&history.state.etude==='vues'&&location.hash==='#v'){history.back();return;}
+    history.replaceState(null,'',location.pathname+location.search);
+    montre();
+  }
+  const ICONE_CAMERA='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
+  const ICONE_DIAGRAMME='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="7" height="5"/><rect x="14" y="3.5" width="7" height="5"/><rect x="8.5" y="15.5" width="7" height="5"/><path d="M6.5 8.5v3.5h11V8.5M12 12v3.5"/></svg>';
+  const VUES_BLOCS=()=>(typeof DIAGRAMMES==='object'&&DIAGRAMMES&&DIAGRAMMES.blocs)||[];
+  const faites=t=>t.paires.filter(p=>p.diagramme||p.video).length;
+  const teinte=c=>{const h=String(c||'#efe6cf').replace('#','');const n=parseInt(h,16);return '--a:'+c+';--r:'+((n>>16)&255)+' '+((n>>8)&255)+' '+(n&255);};
+  const banniere=(t,sous)=>'<div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
+    +'<h2 class="et-choix-t">'+esc(t)+'</h2>'+(sous?'<p class="et-ban-s">'+esc(sous)+'</p>':'')+'</div>';
+  function montreVues(){
+    const B=VUES_BLOCS();
+    const o={id:'vues',genre:'vues',titre:'Vues d’ensemble'};
+    const d=document.createElement('div');
+    d.className='et-choix et-vues';
+    d.innerHTML='<div class="et-choix-in">'+banniere('La foi catholique','Vues d’ensemble · un diagramme et une vidéo pour saisir chaque thème d’un regard')
+      +'<div class="et-ong" role="tablist"><a href="#" role="tab" aria-selected="false" data-ong="parcours">Cours</a><a class="on" role="tab" aria-selected="true">Vues d’ensemble</a></div>'
+      +B.map((b,i)=>{
+        const ths=b.themes, n=ths.filter(t=>faites(t)).length;
+        const et=n===ths.length?'<span class="et-vb-e ok">Disponible</span>':n?'<span class="et-vb-e part">En partie · '+n+'/'+ths.length+'</span>':'<span class="et-vb-e">À venir</span>';
+        return '<section class="et-vb'+(VUES_OUV[i]?' o':'')+(i===0?' prem':'')+'" data-i="'+i+'" style="'+teinte(b.couleur)+'">'
+          +'<button type="button" class="et-vb-h" aria-expanded="'+(VUES_OUV[i]?'true':'false')+'"><span class="et-vb-n">'+String(i+1).padStart(2,'0')+'</span><span class="et-vb-t">'+esc(b.nom)+'</span>'+et
+          +'<span class="et-vb-c">'+ths.length+(ths.length>1?' thèmes':' thème')+'</span><span class="et-vb-v" aria-hidden="true">›</span></button>'
+          +'<div class="et-vb-in">'+ths.map(t=>{
+            const k=faites(t), nb=t.paires.length;
+            return '<div class="et-vt'+(k?'':' avenir')+'"'+(k?' data-t="'+esc(t.n)+'" role="button" tabindex="0"':'')+'><span class="et-vt-n">'+esc(t.n)+'</span><span class="et-vt-t">'+esc(t.titre)+'</span>'
+              +(k?'<span class="et-vt-cam" title="Les vues d’ensemble du thème" aria-label="Les vues d’ensemble du thème">'+ICONE_CAMERA+'</span>':'')
+              +'<span class="et-vt-c">'+(k?(nb>1?k+'/'+nb+' vues':'1 vue'):'à venir')+'</span></div>';
+          }).join('')+'</div></section>';
+      }).join('')
+      +'</div>';
+    d.addEventListener('click',ev=>{
+      const t=ev.target;
+      const g=t.closest&&t.closest('[data-ong="parcours"]');
+      if(g){ev.preventDefault();versParcours();return;}
+      const h=t.closest&&t.closest('.et-vb-h');
+      if(h){const s=h.parentNode,i=+s.getAttribute('data-i'),ouv=!s.classList.contains('o');VUES_OUV[i]=ouv;s.classList.toggle('o',ouv);h.setAttribute('aria-expanded',ouv?'true':'false');return;}
+      const th=t.closest&&t.closest('.et-vt[data-t]');
+      if(th)ouvreVueTheme(th.getAttribute('data-t'));
+    });
+    d.addEventListener('keydown',ev=>{if(ev.key!=='Enter'&&ev.key!==' ')return;const th=ev.target.closest&&ev.target.closest('.et-vt[data-t]');if(!th)return;ev.preventDefault();ouvreVueTheme(th.getAttribute('data-t'));});
+    /* pour l'IA : la liste des vues d'ensemble, en texte */
+    o.code='<h1>Vues d’ensemble</h1>'+B.map(b=>'<h2>'+esc(b.nom)+'</h2>'+b.themes.map(t=>'<h3>'+esc(t.titre)+'</h3><ul>'+t.paires.map(p=>'<li>'+esc(p.titre)+(p.desc?' : '+esc(p.desc):'')+(p.diagramme?'':' (à venir)')+'</li>').join('')+'</ul>').join('')).join('');
+    o.f=d;
+    OUVERT=o;
+    acts.parentNode.insertBefore(d,attente||acts);
+    if(attente)attente.classList.add('fini');
+  }
+  /* la page d'un thème : ses paires, et pour chacune le choix du diagramme
+     ou de la vidéo (Emmanuel : « une fois sur le thème on peut choisir
+     diagramme ou vidéo ») ; ce qui n'est pas encore fait reste éteint */
+  function vueThemeDuLien(){
+    const m=/^#vt\/(\d{2,3})$/.exec(location.hash||'');
+    return m&&trouveTheme(m[1])?m[1]:'';
+  }
+  function trouveTheme(n){for(const b of VUES_BLOCS())for(const t of b.themes)if(t.n===n)return {b,t};return null;}
+  function ouvreVueTheme(n){
+    if(!trouveTheme(n))return;
+    history.pushState({etude:'vues'},'','#vt/'+n);
+    montre();
+  }
+  function montreVueTheme(n){
+    const {b,t}=trouveTheme(n);
+    const o={id:'vt_'+n,genre:'vues',titre:t.titre};
+    const d=document.createElement('div');
+    d.className='et-choix et-vues et-vtp';
+    d.setAttribute('style',teinte(b.couleur));
+    const bouton=(f,lib,ic,att)=>f?'<a href="#" class="et-vp-b" '+att+'="'+esc(f)+'">'+ic+'<span>'+lib+'</span></a>'
+      :'<span class="et-vp-b off" aria-disabled="true">'+ic+'<span>'+lib+'</span><em>à venir</em></span>';
+    d.innerHTML='<div class="et-choix-in">'+banniere(t.titre,'Vue d’ensemble · '+b.nom)
+      +'<ol class="et-vpl">'+t.paires.map((p,i)=>'<li class="et-vp'+(p.diagramme||p.video?'':' avenir')+'"><div class="et-vp-x"><span class="et-vp-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-vp-tx"><span class="et-vp-n">'+esc(p.titre)+'</span>'+(p.desc?'<span class="et-vp-d">'+esc(p.desc)+'</span>':'')+'</span></div>'
+        +'<div class="et-vp-bs">'+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+'</div></li>').join('')
+      +'</ol></div>';
+    d.addEventListener('click',ev=>{
+      const a=ev.target.closest&&ev.target.closest('a.et-vp-b');
+      if(!a)return;
+      ev.preventDefault();
+      const f=a.getAttribute('data-d');
+      if(f)ouvreDiagramme(f); else avis('Les vidéos arrivent bientôt.');
+    });
+    o.code='<h1>'+esc(t.titre)+'</h1><ol>'+t.paires.map(p=>'<li>'+esc(p.titre)+(p.desc?' : '+esc(p.desc):'')+'</li>').join('')+'</ol>';
+    o.f=d;
+    OUVERT=o;
+    acts.parentNode.insertBefore(d,attente||acts);
+    if(attente)attente.classList.add('fini');
+  }
   /* ── LES LIENS EN ATTENTE ──
      Un cours peut renvoyer à un sujet du parcours avant que son cours soit
      écrit. Le lien se résout ici, d'après les liens du parcours vers les
@@ -925,7 +1088,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   window.addEventListener('popstate',()=>montre());
   function retour(){
     if(horsParcours()){
-      if(history.state&&(history.state.etude==='cours'||history.state.etude==='choix')){history.back();return;}
+      if(history.state&&['cours','choix','vues','diagramme'].indexOf(history.state.etude)>=0){history.back();return;}
       history.replaceState(null,'',location.pathname+location.search);
       montre();return;
     }
@@ -939,7 +1102,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   };
   document.getElementById('et-ia').onclick=function(){
     if(typeof qaReprend!=='function'||!OUVERT)return;
-    qaReprend({texte:'',contexte:'',source:OUVERT.titre||'',espece:({cours:'un cours',choix:'une liste de cours'})[OUVERT.genre]||'un parcours',ref:null},OUVERT.code||'');
+    qaReprend({texte:'',contexte:'',source:OUVERT.titre||'',espece:({cours:'un cours',choix:'une liste de cours',vues:'la liste des vues d’ensemble',diagramme:'un diagramme'})[OUVERT.genre]||'un parcours',ref:null},OUVERT.code||'');
   };
   /* le bandeau se tient replié derrière trois points (commun/cadre.js) */
   lvRepliBandeau(acts);

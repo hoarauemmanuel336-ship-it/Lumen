@@ -869,6 +869,27 @@ function themesDesCours() {
   });
   return r;
 }
+/* Les vues d'ensemble (onglet d'Étude, voir pages/etude.js) : les paires
+   diagramme-vidéo de chaque thème, d'après parcours/diagrammes.json, qui
+   suit le découpage de documentation/diagrammes-videos.md. Chaque fichier
+   de diagramme nommé se vérifie (nom sûr, un seul usage). */
+function diagrammesDuParcours() {
+  if (!fs.existsSync('parcours/diagrammes.json')) return { blocs: [] };
+  const d = JSON.parse(fs.readFileSync('parcours/diagrammes.json', 'utf8'));
+  const vus = new Set();
+  /* chaque bloc prend la couleur qu'il a dans le parcours (même palette,
+     même répartition que le moteur de parcours-etude) */
+  const PAL = ['#8f6bff', '#3d8bff', '#1fc8e8', '#22e0a0', '#b8e62e', '#ffc21f', '#ff8a2a', '#ff4567'];
+  const nb = (d.blocs || []).length;
+  (d.blocs || []).forEach((b, i) => { b.couleur = PAL[nb < 2 ? 1 : Math.round(i * (PAL.length - 1) / (nb - 1))]; });
+  for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
+    if (!p.diagramme) continue;
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(p.diagramme)) throw new Error('diagrammes : nom de fichier refusé, ' + p.diagramme);
+    if (vus.has(p.diagramme)) throw new Error('diagrammes : fichier nommé deux fois, ' + p.diagramme);
+    vus.add(p.diagramme);
+  }
+  return d;
+}
 if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const svg = (d, w = 1.6) => `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   ecrire('etude.html', page({
@@ -889,6 +910,7 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const EMPREINTES_COURS=${JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'))).map(([f, d]) => [f, String(d.empreinte || '').slice(0, 16)])))};
   const LETTRES_COURS=${JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'))).map(([f, d]) => [f, Object.keys(d.cours || {})])))};
   const THEMES_COURS=${JSON.stringify(themesDesCours()).replace(/</g, '\\u003c')};
+  const DIAGRAMMES=${JSON.stringify(diagrammesDuParcours()).replace(/</g, '\\u003c')};
   const POLICES_COURS=${JSON.stringify(fs.existsSync(RACINE + 'polices-cours') ? fs.readdirSync(RACINE + 'polices-cours').map(f => f.replace(/\.woff2$/, '')) : [])};</script>
   <script>${fs.readFileSync(PAGES + 'etude.js', 'utf8')}</script>`
   }));

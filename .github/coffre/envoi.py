@@ -12,6 +12,9 @@ netlify/edge-functions/fichiers.js).
 · Les articles (espèce « article ») vont dans articles/, une fois vérifiés
   contre le catalogue que porte la branche (articles/articles.json) : le
   fichier y est inscrit.
+· Les diagrammes des vues d'ensemble d'Étude (espèce « diagramme ») vont
+  dans diagrammes/, une fois vérifiés contre le catalogue que porte la
+  branche (parcours/diagrammes.json) : le fichier y est nommé.
 · La méditation du jour écrite par la tâche programmée de Claude (espèce
   « meditation ») va dans meditations/, telle quelle : un fichier
   AAAA-MM-JJ.json, pour aujourd'hui ou demain à La Réunion, avec son titre,
@@ -108,6 +111,15 @@ def article_verifie(nom, catalogue):
         sys.exit(f'« {nom} » n’est pas inscrit au catalogue des articles (articles/articles.json).')
 
 
+def diagramme_verifie(nom, catalogue):
+    """un diagramme n'entre dans le coffre que s'il est nommé au catalogue des vues d'ensemble"""
+    if not re.fullmatch(NOM, nom):
+        sys.exit(f'« {nom} » : nom de fichier de diagramme refusé (lettres, chiffres, points, tirets).')
+    noms = [p.get('diagramme') for b in catalogue.get('blocs', []) for t in b.get('themes', []) for p in t.get('paires', [])]
+    if nom not in noms:
+        sys.exit(f'« {nom} » n’est pas nommé au catalogue des vues d’ensemble (parcours/diagrammes.json).')
+
+
 def texte_corrige(f, nom):
     """« texte » corrige seulement le texte affiché d'une méditation déjà lue :
     la voix, sa durée et le moment de chaque mot restent ceux du coffre, et le
@@ -196,7 +208,7 @@ def main():
     entrees = json.load(open(chemin, encoding='utf-8')).get('entrees') or []
     if not entrees:
         sys.exit('envoi.json ne contient aucune entrée.')
-    sommaire = catalogue = prolonge = pause = None
+    sommaire = catalogue = vues = prolonge = pause = None
     jours = []
     places = []
     effaces = []
@@ -228,6 +240,10 @@ def main():
             catalogue = catalogue or json.load(open('articles/articles.json', encoding='utf-8'))
             article_verifie(nom, catalogue)
             places.append((f, f'articles/{nom}'))
+        elif espece == 'diagramme':
+            vues = vues or json.load(open('parcours/diagrammes.json', encoding='utf-8'))
+            diagramme_verifie(nom, vues)
+            places.append((f, f'diagrammes/{nom}'))
         elif espece == 'saint':
             places += saint_verifie(f, nom)
         elif espece == 'meditation' and e.get('texte'):
@@ -240,7 +256,7 @@ def main():
             if e.get('prolonger'):
                 prolonge = (datetime.date.fromisoformat(nom[:10]) + datetime.timedelta(days=1)).isoformat()
         else:
-            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « article », « meditation » ou « saint »)')
+            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « article », « diagramme », « meditation » ou « saint »)')
     for j in effaces:
         for cle in (f'meditations/{j}.json', f'meditations/{j}.mp3', f'meditations/essais/{j}.json'):
             if existe(cle):

@@ -14,6 +14,12 @@ Le contenu d'une paire vient des cours qu'elle couvre : ils en sont la source. U
 
 Les diagrammes se font avec la skill diagrammes-interactifs, les vidéos avec la skill video-animee.
 
+## Où ils vivent
+
+Sur le site, les paires se rangent dans l'onglet « Vues d'ensemble » d'Étude, à côté du parcours, bloc par bloc et thème par thème. Le catalogue `parcours/diagrammes.json` reprend le découpage ci-dessous : pour chaque thème, ses paires, chacune avec son titre, ce qu'elle couvre, le fichier de son diagramme (`"diagramme"`) et celui de sa vidéo (`"video"`), vides tant qu'ils ne sont pas faits ; une paire à faire s'affiche « à venir ».
+
+Un diagramme fait se nomme d'après son thème (`94-la-priere.html` pour la paire unique du thème 94 ; pour un thème à plusieurs paires, le numéro du thème suivi du sujet de la paire). Il s'inscrit à sa paire dans le catalogue, puis s'envoie au coffre avec l'espèce « diagramme » (`documentation/donnees.md`), dans le même mouvement que le dépôt du catalogue.
+
 ## Le découpage
 
 Environ 164 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre de paires, puis l'ensemble couvert par chacune (séparées par « · »).
@@ -145,7 +151,7 @@ Environ 164 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre
 - La prière (1)
 - L'ascèse et le combat spirituel (1)
 - Les étapes de la vie spirituelle (1)
-- Les grands maîtres spirituels (3) : le désert, l'Orient et saint Benoît · le Moyen Âge (Bernard, François d'Assise, les mystiques, l'Imitation) · de saint Ignace au XXe siècle
+- Les grands maîtres spirituels (3) : le désert, l’Orient et saint Benoît · le Moyen Âge (Bernard, François d'Assise, les mystiques, l’Imitation) · de saint Ignace au XXe siècle
 
 ### La vie de l'Église (5)
 - Le droit canonique (2) : le droit, ses codes, les fidèles et la structure de l'Église · les sacrements, le mariage, les sanctions et les procès

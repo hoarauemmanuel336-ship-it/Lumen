@@ -11,6 +11,8 @@
      du coffre. Ils gardent l'adresse qu'ils avaient sur le site : leur
      progression, gardée par le navigateur sous cette adresse, reste.
    · /articles/<nom> sert les articles, rangés dans articles/ du coffre.
+   · /parcours/diagrammes/<nom> sert les diagrammes des vues d'ensemble
+     d'Étude, rangés dans diagrammes/ du coffre.
    · Un cours ou un article ouvert directement à son adresse (un lecteur
      venu d'un moteur de recherche, ou le moteur lui-même) reçoit en plus
      son titre, sa description et un lien vers le site (voir habille).
@@ -97,10 +99,10 @@ function ouvertSeul(req) {
 function tete(nom, dossier) {
   if (dossier === 'cours/') nom = themeDuMorceau(nom) || nom;
   const esc = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const cours = dossier === 'cours/';
-  const fiche = (cours ? REFERENCEMENT.cours : REFERENCEMENT.articles)[nom];
-  const adresse = (cours ? '/parcours/cours/' : '/articles/') + encodeURIComponent(nom);
-  const vers = (cours ? '/etude.html#c/' : '/articles.html#a/') + encodeURIComponent(nom);
+  const cours = dossier === 'cours/', diagramme = dossier === 'diagrammes/';
+  const fiche = diagramme ? null : (cours ? REFERENCEMENT.cours : REFERENCEMENT.articles)[nom];
+  const adresse = (cours ? '/parcours/cours/' : diagramme ? '/parcours/diagrammes/' : '/articles/') + encodeURIComponent(nom);
+  const vers = (cours ? '/etude.html#c/' : diagramme ? '/etude.html#d/' : '/articles.html#a/') + encodeURIComponent(nom);
   const lien = `<style>#lv-lumen{position:fixed;left:18px;bottom:18px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#efe6cf;color:#000;font:500 16px/1 "EB Garamond",Georgia,serif;letter-spacing:.01em;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.55)}#lv-lumen:hover{background:#f6efdc}#lv-lumen svg{flex:none}@media print{#lv-lumen{display:none}}</style>`
     + `<script>addEventListener('DOMContentLoaded',function(){if(window.top!==window)return;var a=document.createElement('a');a.id='lv-lumen';a.href=${JSON.stringify(vers)};a.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>Lire sur Lumen Veritatis';document.body.appendChild(a);});</script>`;
   return {
@@ -247,6 +249,11 @@ export default async (req, context) => {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/cours/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => (context && context.next ? context.next() : new Response('Introuvable.', { status: 404 })));
   }
+  /* les diagrammes des vues d'ensemble d'Étude (diagrammes/ du coffre) */
+  if (url.pathname.startsWith('/parcours/diagrammes/')) {
+    try { cle = decodeURIComponent(url.pathname.slice('/parcours/diagrammes/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
+    return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'diagrammes/');
+  }
   if (url.pathname.startsWith('/articles/')) {
     try { cle = decodeURIComponent(url.pathname.slice('/articles/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'articles/');
@@ -261,4 +268,4 @@ export default async (req, context) => {
   return sert(req, cle);
 };
 
-export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/articles/*'] };
+export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*', '/articles/*'] };

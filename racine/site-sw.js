@@ -51,7 +51,10 @@ function genre(url, req) {
     if (req.mode === 'navigate' || PAGES.indexOf(p) >= 0) return 'page';
     /* le parcours d'Étude se garde comme une page : hors ligne, il se
        rouvre, et avec lui les cours déjà gardés sur l'appareil (les cours
-       eux-mêmes, venus du coffre, se gardent dans pages/etude.js) */
+       eux-mêmes, venus du coffre, se gardent dans pages/etude.js). Les
+       diagrammes des vues d'ensemble (/parcours/diagrammes/) se gardent
+       aussi comme une page : le réseau d'abord, donc toujours la dernière
+       version envoyée au coffre, et hors ligne celle déjà ouverte. */
     if (p.indexOf('/parcours/') === 0 && p.indexOf('/parcours/cours/') !== 0) return 'page';
     if (p.indexOf('/bible-data/') === 0 || p.indexOf('/bible-data-seraphin/') === 0) return 'bible';
     if (p === '/recherche-fr.js' || p.indexOf('/liturgie/') === 0 || p === '/manifest.webmanifest' ||
