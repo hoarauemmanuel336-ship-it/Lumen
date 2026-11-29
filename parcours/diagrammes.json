@@ -220,13 +220,13 @@
      "paires": [
       {
        "titre": "La Genèse",
-       "diagramme": null,
+       "diagramme": "14-la-genese.html",
        "video": null,
        "desc": "La création, la chute, le déluge et les patriarches."
       },
       {
        "titre": "De l’Exode au Deutéronome, avec la formation du Pentateuque",
-       "diagramme": null,
+       "diagramme": "14-de-l-exode-au-deuteronome.html",
        "video": null,
        "desc": "La sortie d’Égypte, l’Alliance, la Loi, et la formation du Pentateuque."
       }
