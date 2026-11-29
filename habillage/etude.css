@@ -93,63 +93,13 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
   .et-choix-d{font-size:14.5px}
 }
 
-/* ── LES VUES D'ENSEMBLE ──
-   L'onglet « Vues d'ensemble » d'Étude (pages/etude.js) se tient à la
-   place du parcours et en reprend l'allure : même largeur, même fond,
-   bannière à coins d'équerre, onglets soulignés comme ceux de Mémoriser,
-   blocs en grands titres repliés, chacun à la couleur qu'il a dans le
-   parcours (Emmanuel : les couleurs du parcours pour les catégories).
-   Dans un bloc, ses thèmes, comme dans le parcours ; un thème qui a au
-   moins une vue faite porte une caméra, dans un cadre fin à sa couleur,
-   comme le mortier des cours, et s'ouvre sur sa page, où chaque paire
-   propose le diagramme ou la vidéo. Ce qui reste à faire est éteint.
-   Les tailles sont celles que le parcours montre : sur ordinateur, le
-   parcours est dézoomé à 85 %, d'où des valeurs à 85 % des siennes ; sur
-   téléphone, il n'a pas de zoom, d'où ses valeurs mêmes. Passer d'un
-   onglet à l'autre ne change ainsi ni la taille ni la place de rien
-   (Emmanuel : « quand on passe de cours à vue d'ensemble, le zoom
-   change »). */
-html body .et-choix.et-vues{background:#0a0a0a}
-.et-vues .et-choix-in{max-width:790px;padding-top:27px}
-.et-vues .et-ban{padding:34px 28px 30px}
-.et-vues .et-choix-t{font-size:clamp(22px,4.2vw,26px)}
+/* ── LA PAGE DES VUES D'UN THÈME ──
+   Dans l'onglet « Vues d'ensemble » du parcours, la caméra d'un thème
+   ouvre cette page, comme le mortier des cours ouvre le choix des cours :
+   chaque vue du thème, avec son diagramme et sa vidéo (Emmanuel : « une
+   fois sur le thème on peut choisir diagramme ou vidéo ») ; ce qui n'est
+   pas encore fait reste éteint. */
 .et-ban-s{margin:12px 0 0;font-family:var(--fm);font-weight:400;font-size:10px;line-height:1.6;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
-.et-ong{display:flex;gap:28px;margin:27px 0 0;border-bottom:1px solid rgba(255,255,255,.14)}
-.et-ong a{padding:10px 2px;font-family:var(--fs);font-weight:700;font-size:13px;line-height:1.2;letter-spacing:.02em;color:rgba(255,255,255,.5);text-decoration:none;box-shadow:inset 0 -1px 0 transparent;transition:color .25s;-webkit-tap-highlight-color:transparent}
-.et-ong a.on{color:#fff;box-shadow:inset 0 -1px 0 #efe6cf;cursor:default}
-@media (hover:hover) and (pointer:fine){.et-ong a:not(.on):hover{color:#fff}}
-.et-vb{border-top:1px solid rgba(255,255,255,.09)}
-.et-vb.prem{margin-top:27px}
-.et-vb:last-child{border-bottom:1px solid rgba(255,255,255,.09)}
-.et-vb-h{appearance:none;-webkit-appearance:none;border:0;border-radius:0;margin:0;width:100%;background:none;color:#fff;cursor:pointer;display:flex;align-items:center;gap:14px;padding:19px 10px;text-align:left;font:inherit;-webkit-tap-highlight-color:transparent;border-top:1px solid transparent;transition:background .25s}
-.et-vb-n{flex:none;font-family:var(--fm);font-weight:700;font-size:10px;line-height:1;letter-spacing:.08em;color:var(--a);border:1px solid var(--a);padding:4px 6px}
-.et-vb-t{flex:1;min-width:0;font-family:var(--fs);font-weight:700;font-size:25.5px;line-height:1.2;transition:color .25s}
-.et-vb-e{flex:none;font-family:var(--fm);font-weight:700;font-size:9.5px;line-height:1;letter-spacing:.12em;text-transform:uppercase;padding:4px 7px;border:1px solid currentColor;color:rgba(255,255,255,.35)}
-.et-vb-e.ok{color:var(--a)}.et-vb-e.part{color:rgba(255,255,255,.7)}
-.et-vb-c{flex:none;font-family:var(--fm);font-weight:700;font-size:9.5px;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45)}
-.et-vb-v{flex:none;font-family:var(--fm);font-size:20px;line-height:1;color:rgba(255,255,255,.6);transition:transform .35s cubic-bezier(.2,.7,.3,1),color .25s;padding:0 6px}
-.et-vb.o>.et-vb-h{background:rgb(var(--r) / .13);border-top-color:rgb(var(--r) / .6)}
-.et-vb.o .et-vb-v{transform:rotate(90deg);color:var(--a)}
-.et-vb.o .et-vb-t{color:var(--a)}
-.et-vb-in{display:none;margin:0 0 0 26px;padding:6px 0 18px 14px;border-left:1px solid rgb(var(--r) / .35)}
-.et-vb.o .et-vb-in{display:block}
-.et-vt{display:flex;align-items:center;gap:12px;padding:12px 10px;color:var(--a);-webkit-tap-highlight-color:transparent;transition:background .25s}
-.et-vt[data-t]{cursor:pointer}
-.et-vt-n{flex:none;font-family:var(--fm);font-weight:700;font-size:10px;line-height:1;color:var(--a);border:1px solid var(--a);padding:4px 5px}
-.et-vt-t{min-width:0;font-family:var(--fs);font-weight:700;font-size:12.5px;line-height:1.35;letter-spacing:.12em;text-transform:uppercase}
-.et-vt-cam{flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;color:var(--a);box-shadow:inset 0 0 0 .5px var(--a);transition:background .25s,color .25s}
-.et-vt-c{flex:none;margin-left:auto;font-family:var(--fm);font-weight:700;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4)}
-.et-vt.avenir{opacity:.45}
-@media (hover:hover) and (pointer:fine){
-  .et-vb-h:hover{background:rgb(var(--r) / .07)}
-  .et-vb.o>.et-vb-h:hover{background:rgb(var(--r) / .18)}
-  .et-vb-h:hover .et-vb-v{color:var(--a)}
-  .et-vt[data-t]:hover{background:rgb(var(--r) / .07)}
-  .et-vt[data-t]:hover .et-vt-cam{background:var(--a);color:#000}
-}
-.et-vt[data-t]:focus-visible{outline:1px solid var(--a);outline-offset:2px}
-/* la page d'un thème : ses paires en cartes noires à coin coupé, chacune
-   avec ses deux choix, à la couleur du bloc */
 .et-vtp .et-choix-t{color:var(--a)}
 .et-vpl{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .et-vp{display:flex;align-items:center;gap:18px;padding:18px 20px;background:#000;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04)}
@@ -166,41 +116,7 @@ html body .et-choix.et-vues{background:#0a0a0a}
 .et-vp-b em{font-style:normal;font-size:9px;letter-spacing:.12em;color:rgba(255,255,255,.3)}
 @media (hover:hover) and (pointer:fine){a.et-vp-b:hover{background:var(--a);color:#000}}
 a.et-vp-b:focus-visible{outline:1px solid var(--a);outline-offset:2px}
-/* les valeurs du parcours sur ordinateur, à 85 % */
-.et-vues .et-choix-in{max-width:782px;padding:27.2px 20.4px 120px}
-.et-vues .et-ban{padding:37.4px 20.4px 32.3px}
-.et-vues .et-choix-t{font-size:25.5px;line-height:1.2;letter-spacing:.18em;padding:0 40.8px}
-.et-vues .et-ban-s{font-size:10.2px;line-height:1.5;letter-spacing:.08em;color:rgba(255,255,255,.75)}
-.et-ong{margin-top:23.8px}
-.et-ong a{font-size:12.75px;font-weight:600;padding:8.5px 1.7px}
-.et-vb.prem{margin-top:27.2px}
-.et-vb-h{gap:13.6px;padding:18.7px 10.2px}
-.et-vb-n{font-size:10.2px;padding:4.25px 6.8px}
-.et-vb-e{font-size:9.35px;padding:4.25px 6.8px}
-.et-vb-c{font-size:9.35px}
-.et-vb-v{font-size:20.4px;padding:8.5px 10.2px;margin:-8.5px -5.1px -8.5px 0}
-.et-vb-in{margin-left:25.5px;padding-left:13.6px}
-.et-vt{padding:13.6px 10.2px;gap:11.9px}
-.et-vt-t{font-size:13px;line-height:1.3;letter-spacing:.12em}
 @media (max-width:640px){
-  .et-vues .et-choix-in{padding:20px 16px 110px}
-  .et-vues .et-ban{padding:44px 24px 38px}
-  .et-vues .et-choix-t{font-size:22px;line-height:1.2;letter-spacing:.12em;padding:0 64px}
-  .et-vues .et-ban-s{font-size:12px;line-height:1.5;letter-spacing:.08em;color:rgba(255,255,255,.75)}
-  .et-ong{margin-top:28px}
-  .et-ong a{font-size:15px;padding:10px 2px}
-  .et-vb.prem{margin-top:32px}
-  .et-vb-h{gap:12px;padding:18px 6px}
-  .et-vb-n{font-size:12px;padding:5px 8px}
-  .et-vb-t{font-size:23px}
-  .et-vb-c{display:none}
-  .et-vb-e{font-size:10px;padding:4px 6px}
-  .et-vb-v{font-size:24px;padding:10px 12px;margin:-10px -6px -10px 0}
-  .et-vb-in{margin-left:14px;padding-left:10px}
-  .et-vt{padding:14px 8px;gap:10px}
-  .et-vt-t{font-size:12.6px;line-height:1.3;letter-spacing:.08em}
-  .et-vt-cam{width:40px;height:40px}
-  .et-vt-c{display:none}
   .et-vp{flex-direction:column;align-items:stretch;gap:14px;padding:16px 14px}
   .et-vp-x{gap:12px}
   .et-vp-c{min-width:3em;font-size:12px}
