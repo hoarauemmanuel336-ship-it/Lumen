@@ -161,9 +161,7 @@
      (« Disponible »), en partie (« En partie · 3/5 ») ou « À venir » ;
      un clic, sur le nom comme sur la flèche, l'ouvre ou le ferme, sans
      toucher aux thèmes ; le « + » garde son rôle et déplie l'explication du
-     bloc. Les blocs ouverts sont gardés comme la place de
-     lecture (message lvBlocs, valeur « blocs ») et rendus avant elle
-     (lvBlocsOuverts), pour que la place retombe au même endroit. Un lien ou
+     bloc. Le parcours s'ouvre tous blocs repliés (lvBlocsOuverts, vide). Un lien ou
      un saut vers un thème ouvre d'abord son bloc ; la flèche « tout ouvrir ou
      tout replier » du parcours ouvre ou replie aussi tous les blocs. Au-dessus des blocs, « Reprendre »
      rouvre le dernier cours ouvert (message lvReprise, voir reprise). Le script passe en tête du
@@ -356,6 +354,10 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
     let e=litJson('etat',o.id);
     if(!e){try{e=JSON.parse(localStorage.getItem(cleAncienne(o))||'null');}catch(_){e=null;}}
     e=e&&typeof e==='object'?Object.assign({},e):{};poseRang(e,o.genre,rangSite());
+    /* le parcours s'ouvre toujours replié : ses thèmes et leurs explications
+       ne reprennent pas l'ouverture qu'ils avaient (voir « LE PARCOURS
+       S'OUVRE EN HAUT ») */
+    if(o.genre==='parcours'){delete e.ouverts;delete e.deplies;}
     /* un morceau ne porte que son cours : la page gardée d'un autre cours
        du thème cède la place à l'ouverture du sien */
     if(o.lettre&&lettreDe(e.page,o.lettres)!==o.lettre){e.page='ouverture-'+o.lettre;delete e.pos;}
@@ -649,10 +651,16 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       envoieEtat(o);
       /* ouvert par un lien d'un autre cours : on va à l'endroit visé plutôt
          qu'à la place gardée */
-      if(o.genre==='parcours'){try{f.contentWindow.postMessage({lvBlocsOuverts:litJson('blocs',o.id)||[],lvReprise:reprise(),lvAuto:etatsDesCours()},'*');}catch(_){}}
+      /* ── LE PARCOURS S'OUVRE EN HAUT ──
+         Le parcours ne garde pas l'endroit où on l'a quitté : il s'ouvre en
+         haut, tous ses blocs et thèmes repliés, « Reprendre » en vue
+         (Emmanuel : « que ça remonte en haut et replie tout »). Seule sa
+         progression le suit. Revenir d'un cours le retrouve tel qu'on
+         l'avait laissé, puisqu'il reste ouvert derrière le cours. */
+      if(o.genre==='parcours'){try{f.contentWindow.postMessage({lvBlocsOuverts:[],lvReprise:reprise(),lvAuto:etatsDesCours()},'*');}catch(_){}}
       if(o.ancre)va(o,o.ancre);
       else{
-        const pi=Object.assign({y:0},litJson('pos',o.id)||{});
+        const pi=o.genre==='parcours'?{y:0}:Object.assign({y:0},litJson('pos',o.id)||{});
         try{f.contentWindow.postMessage({lvRevoir:Math.max(0,Math.round(pi.y||0)),lvRevoirInfo:pi},'*');}catch(_){}
       }
       if(o.som){const y=o.som;o.som=0;try{f.contentWindow.postMessage({lvSomOuvre:y},'*');}catch(_){}}
@@ -677,7 +685,6 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
         if(c.indexOf(o.id+':etat')>=0||c.indexOf('_reglages:taille')>=0)envoieEtat(o);
         if(o.genre!=='parcours')return;
         const m={lvReprise:reprise(),lvAuto:etatsDesCours()};
-        if(c.indexOf('parcours:blocs')>=0)m.lvBlocsOuverts=litJson('blocs',o.id)||[];
         try{o.f.contentWindow.postMessage(m,'*');}catch(_){}
       }));
     }
@@ -783,7 +790,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(typeof d.lvCours==='string'){ ouvreCours(d.lvCours,typeof d.lvCoursAncre==='string'?d.lvCoursAncre:'',typeof d.lvCoursLettre==='string'?d.lvCoursLettre:'',Math.max(0,Math.round(+d.lvSom||0))); return; }
     if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':'un parcours',o.code,null); return; }
     if(typeof d.lvPos==='number'){
-      if(o.rendu){const info=d.lvPosInfo&&typeof d.lvPosInfo==='object'?d.lvPosInfo:{y:d.lvPos};info.y=Math.max(0,Math.round(info.y||0));garde('pos',o.id,JSON.stringify(info));notePlace(o,null,info);}
+      if(o.rendu&&o.genre!=='parcours'){const info=d.lvPosInfo&&typeof d.lvPosInfo==='object'?d.lvPosInfo:{y:d.lvPos};info.y=Math.max(0,Math.round(info.y||0));garde('pos',o.id,JSON.stringify(info));notePlace(o,null,info);}
       return;
     }
     if(typeof d.lvEtat!=='undefined'&&d.lvEtat!==null){
@@ -796,7 +803,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       return;
     }
     if(d.lvEtatVoulu){ envoieEtat(o); if(!o.voulu){o.voulu=true;o.rends&&o.rends();} return; }
-    if(Array.isArray(d.lvBlocs)){ garde('blocs',o.id,JSON.stringify(d.lvBlocs.filter(i=>Number.isInteger(i)&&i>=0&&i<100))); return; }
+    if(Array.isArray(d.lvBlocs))return;
     if(d.lvProgression&&typeof d.lvProgression==='object'){ garde('prog',o.id,JSON.stringify(progressionPropre(d.lvProgression))); return; }
     if(typeof d.lvCopie==='string')copie(d.lvCopie);
   });

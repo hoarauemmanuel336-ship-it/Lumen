@@ -254,8 +254,6 @@
      ouverture à l'autre. Même origine, donc on lui parle simplement en
      changeant son adresse interne, comme on cliquerait un lien. */
   var cadre = null;
-  function sauveCoin(h){ try { localStorage.setItem('lv_bp_coin', h || ''); } catch(_){} }
-  function litCoin(){ try { return localStorage.getItem('lv_bp_coin') || ''; } catch(_){ return ''; } }
 
   function faitCadre(depart){
     if (cadre) return cadre;
@@ -278,14 +276,6 @@
       /* Safari sur iPhone peut laisser blanc un cadre posé dans un tiroir
          qui glisse : un calque à lui l'oblige à se peindre */
       cadre.style.transform = 'translateZ(0)';
-      /* la dernière position lue est retenue, pour rouvrir là où l'on
-         s'était arrêté */
-      try {
-        cadre.contentWindow.addEventListener('hashchange', function(){
-          sauveCoin(cadre.contentWindow.location.hash || '');
-        });
-        sauveCoin(cadre.contentWindow.location.hash || '');
-      } catch(_){}
     });
     return cadre;
   }
@@ -303,7 +293,6 @@
       if (cadre.contentWindow.location.hash === hash) cadre.contentWindow.dispatchEvent(new Event('hashchange'));
       else cadre.contentWindow.location.hash = hash;
     } catch(_){ cadre.src = BP_PAGE + '?p=1' + hash; }
-    sauveCoin(hash);
   }
   function hashDe(r){
     if (!r) return '';
@@ -374,7 +363,7 @@
      reconstruit : c'est le bouton d'origine qui reçoit le clic, donc la
      recherche et le compte sont exactement ceux de la page Bible. */
   function dansCadre(id){
-    if (!cadre) { faitCadre(litCoin()); }
+    if (!cadre) { faitCadre(''); }
     var essais = 0;
     (function tente(){
       try {
@@ -414,9 +403,13 @@
     return pend;
   }
   function montre(){ voile.classList.add('on'); pan.classList.add('on'); }
+  /* l'onglet ouvre toujours la liste des livres, comme la page Bible
+     elle-même (Emmanuel : « ça doit arriver sur la page où il y a tous les
+     livres ») ; « Reprendre », en tête de la liste, ramène au dernier
+     chapitre lu */
   function ouvre(){
     montre();
-    faitCadre(litCoin());
+    if (cadre) va(''); else faitCadre('');
     assureIdx().catch(function(){});     // pour le champ de référence
   }
   function ferme(){
@@ -428,7 +421,7 @@
     montre();
     assureIdx().then(function(){
       var refs = decoupeRefs(propre).map(parseRef).filter(Boolean);
-      if (!refs.length) { faitCadre(litCoin()); return; }
+      if (!refs.length) { faitCadre(''); return; }
       if (refs.length > 1) {
         refs.forEach(function(r){
           var deja = MULTI.some(function(m){ return m.slug === r.slug && m.ch === r.ch && m.v1 === r.v1 && m.v2 === r.v2; });
