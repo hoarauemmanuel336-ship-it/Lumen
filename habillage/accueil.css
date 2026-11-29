@@ -88,7 +88,7 @@ html body .lit-av-n{color:var(--h-t1)}
    Le titre en Cormorant, la voix dans un bandeau crème (écouter,
    télécharger) au-dessus d'une piste fine, le texte en Literata dans une
    fenêtre de lecture qui suit la voix (pages/accueil.js) : elle défile
-   seule pendant l'écoute, ses bords s'effacent en fondu, les mots dits
+   seule pendant l'écoute et jamais à la main, ses bords s'effacent en fondu, les mots dits
    s'allument doucement. */
 html body .med-titre{font-family:var(--h-titre);font-weight:400;font-size:30px;line-height:1.15;color:var(--h-t1);margin:-4px 0 18px;text-wrap:balance}
 html body .med-lecteur{margin:0 0 20px}
@@ -113,11 +113,10 @@ html body .med-barre::-webkit-slider-thumb{-webkit-appearance:none;width:13px;he
 html body .med-barre::-moz-range-thumb{width:13px;height:13px;border:0;border-radius:50%;background:var(--h-or)}
 html body .med-barre:focus-visible{outline:none}
 html body .med-barre:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px var(--h-voile-fort)}
-html body .med-texte{position:relative;height:15.5em;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;box-sizing:border-box;
+html body .med-texte{position:relative;height:15.5em;overflow:hidden;scrollbar-width:none;box-sizing:border-box;
   font-family:var(--h-texte);font-size:17px;line-height:1.62;color:var(--h-t2);
   -webkit-mask-image:linear-gradient(180deg,transparent,#000 9%,#000 74%,transparent);mask-image:linear-gradient(180deg,transparent,#000 9%,#000 74%,transparent)}
 html body .med-texte::-webkit-scrollbar{display:none}
-html body .med-texte.joue{overflow:hidden}
 html body .med-defil{will-change:transform}
 html body .med-defil{padding:.6em 0 9em}
 html body .med-texte p{margin:0 0 .85em}
@@ -449,3 +448,11 @@ html body :is(.lit-ref,.med-lien,.ps-ref,.lit-mot-b):is(:hover,:focus-visible),h
    qui a sa définition ; ce qui ouvre quelque chose (une lecture, un office,
    l'Angélus, un lien) garde le trait plein */
 html body .lit-mot-b:not(.lit-priere){text-decoration-style:dotted;text-decoration-thickness:1.5px;text-underline-offset:.28em;text-decoration-color:color-mix(in srgb,var(--h-or) 32%,transparent)}
+
+/* ── le trait de la couleur du jour ──
+   Sous la fête du jour, au milieu du filet, un trait fin à la couleur
+   liturgique du jour affiché, qui s'éteint vers les bords (choix
+   d'Emmanuel) ; la couleur vient de pages/accueil.js. */
+html body .lit-tete{position:relative}
+html body .lit-tete::after{content:'';position:absolute;left:50%;bottom:-1px;width:260px;height:1px;margin-left:-130px;
+  background:linear-gradient(90deg,transparent,var(--jour,var(--h-or)) 50%,transparent)}

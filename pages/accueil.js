@@ -534,8 +534,10 @@
       while (dits > 0 && T[dits - 1] > t) mots[--dits].classList.remove('dit');
     }
     /* pendant l'écoute, le texte glisse d'un mouvement continu (au
-       sous-pixel près) ; à l'arrêt, il redevient une fenêtre qu'on fait
-       défiler soi-même, à l'endroit où la voix s'est arrêtée */
+       sous-pixel près) ; à l'arrêt, il reste à l'endroit où la voix s'est
+       arrêtée. Il ne se fait jamais défiler à la main (Emmanuel : « ça
+       doit se faire tout seul quand on appuie sur play »), si bien que le
+       doigt ou la molette posés dessus font défiler l'accueil. */
     function cible() {
       if (!mesuree) mesure();
       var max = Math.max(0, boite.scrollHeight - boite.clientHeight);
@@ -613,7 +615,11 @@
     });
   }
 
-  function montreMed(m) {
+  function voixDe(m) { return '/api/meditation/' + m.date + '.mp3?v=' + (m.duree || 0) + '-' + String(m.titre || '').length; }
+  /* « garde » est la voix déjà lancée depuis « Les méditations
+     précédentes » : elle prend la place du lecteur vide, et la page se
+     met à l'état de l'écoute en cours */
+  function montreMed(m, garde) {
     var z = zoneMed();
     if (!z) return;
     MED.jour = m.date;
@@ -622,7 +628,7 @@
     /* le navigateur garde la voix trente jours : sa durée et son titre
        font partie de l'adresse, si bien qu'une méditation refaite le même
        jour se fait entendre avec sa propre voix */
-    var src = '/api/meditation/' + m.date + '.mp3?v=' + (m.duree || 0) + '-' + String(m.titre || '').length;
+    var src = voixDe(m);
       h += '<div class="med-lecteur">'
         + '<div class="med-btns">'
         + '<button type="button" class="med-b med-jouer" aria-label="Écouter">' + IC_JOUER + '<span>Écouter</span></button>'
@@ -635,8 +641,10 @@
         + '</div>';
     h += '<div class="med-texte"><div class="med-defil">' + texteSuivi(m) + '</div></div>';
     z.innerHTML = h;
+    if (garde) { var vide = z.querySelector('.med-audio'); vide.parentNode.replaceChild(garde, vide); }
     branche(z, m);
     suivi(z, z.querySelector('.med-audio'));
+    if (garde && !garde.paused) garde.dispatchEvent(new Event('play'));
     lienAvant(MED.liste.length > 1 || !duJour);
     proprio();
   }
@@ -771,17 +779,33 @@
     if (f) f.classList.remove('on');
     document.documentElement.style.overflow = '';
   }
+  /* toucher une méditation de la liste la fait entendre aussitôt : la
+     voix part dans le geste même (le téléphone n'autorise le son qu'à ce
+     moment-là), pendant que son texte se charge */
   function choisit(jour) {
-    if (!jour || jour === MED.jour) return;
     var z = zoneMed();
-    if (!z) return;
+    if (!jour || !z) return;
     var a = z.querySelector('.med-audio');
+    if (jour === MED.jour) { var bj = z.querySelector('.med-jouer'); if (a && a.paused && bj) bj.click(); return; }
     if (a) a.pause();
+    var x = MED.liste.filter(function (y) { return y.date === jour; })[0];
+    var voix = null;
+    if (x) {
+      voix = new Audio();
+      voix.className = 'med-audio';
+      voix.preload = 'auto';
+      voix.src = voixDe(x);
+      if ('mediaSession' in navigator && window.MediaMetadata) {
+        try { navigator.mediaSession.metadata = new MediaMetadata({ title: x.titre, artist: 'Méditation du jour', album: 'Lumen' }); } catch (_) {}
+      }
+      voix.play().catch(function () {});
+    }
     z.innerHTML = '<span class="lv-roue petite" role="status" aria-label="Chargement"></span>';
     fetch('/api/meditation/' + jour, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
-    }).then(montreMed).catch(function () {
+    }).then(function (m) { montreMed(m, voix); }).catch(function () {
+      if (voix) voix.pause();
       z.innerHTML = '<p class="lit-doux">Cette méditation n’a pas pu être chargée.</p>';
     });
   }
@@ -1088,6 +1112,8 @@
       return '<div class="lit-av">' + pastille(v.j.c) + '<span class="lit-av-d">' + esc(fmtAv.format(v.d)) + '</span><span class="lit-av-n">' + esc(typo(v.j.n)) +
         '</span></div>';
     }).join(''));
+    /* la couleur liturgique du jour affiché teinte le trait sous la fête */
+    Z.style.setProperty('--jour', 'var(--lit-' + j.c + ')');
     Z.innerHTML = h;
     Z.setAttribute('data-jour', cle(t));
     Z.setAttribute('data-vu', cle(d));
