@@ -744,12 +744,13 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+doc.slice(k);
     }else if(o.genre==='diagramme'){
-      /* le texte d'un diagramme a la taille de celui des cours : le texte
-         de lecture d'un cours fait 20,5 px quand celui d'un diagramme en
-         fait 17,5 au même cran (Emmanuel : « la même taille de police des
-         cours ») */
-      const dz=(poseRang({},'cours',rangSite()).taille*20.5/17.5).toFixed(3);
-      doc=doc.replace('<head>',()=>'<head><style>html{'+(o.zoom>1?'zoom:'+o.zoom+';':'')+'--dz:'+dz+'!important}</style>');
+      /* le texte de lecture d'un diagramme (ses explications) a la taille
+         de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
+         « la même taille de police des cours ») ; titres, cartes et figures
+         gardent la taille que leur donne le moteur, sans quoi les titres
+         débordent sur téléphone. Le zoom est celui des cours : 110 % sur
+         ordinateur, aucun sur téléphone. */
+      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom>1?'html{zoom:'+o.zoom+'}':'')+'.xpl{font-size:calc(20.5px * var(--z))!important}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
