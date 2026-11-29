@@ -104,7 +104,12 @@
      vont que jusqu'à 125 % : au-delà, le site agrandit lui-même le cadre
      (zoom). Le parcours, fait de grands titres plutôt que de longs textes,
      se tient plus petit que les cours (Emmanuel : « la page est trop
-     zoomée ») : trois crans plus bas, et la page entière un peu dézoomée.
+     zoomée ») : trois crans plus bas, et, sur ordinateur, la page entière
+     un peu dézoomée. Sur téléphone, le parcours n'a pas de zoom : sur
+     l'iPhone, le zoom élargit la page sans réduire le texte, et le
+     parcours n'y avait pas la même taille que l'onglet « Vues
+     d'ensemble » (Emmanuel : « quand on passe de cours à vue d'ensemble,
+     le zoom change »).
      Le réglage que gardait Étude avant (« _reglages », en crans depuis le
      plus grand) devient, une seule fois, celui du site s'il n'en a pas. */
   const CRANS_COURS=[.85,.925,1,1.08,1.16,1.25], CRANS_PARCOURS=[.9,1,1.1,1.2,1.3];
@@ -137,17 +142,18 @@
      navigateur à 110 % pour être à l'aise »). Le téléphone n'est pas
      concerné. */
   const surPC=()=>cleTaille()==='lv_taille_pc';
-  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:genre==='diagramme'?(surPC()?ZOOM_DIAGRAMME_PC:1/Math.max(1,tailleSite()/1.25)):(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
+  const zoomPour=genre=>(genre==='parcours'?(surPC()?ZOOM_PARCOURS:1):genre==='diagramme'?(surPC()?ZOOM_DIAGRAMME_PC:1/Math.max(1,tailleSite()/1.25)):(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
   const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.1;
   /* un diagramme se montre plus petit qu'un cours : à taille égale, ses
      titres en capitales espacées et sa police paraissent plus gros.
-     Sur ordinateur, tout le diagramme est réduit (zoom de 85 %). Sur
-     téléphone, il n'a aucun zoom : seul son texte est réduit
-     (TEXTE_DIAGRAMME_TEL), par la taille que le moteur donne à tout son
-     texte. Le zoom, sur l'iPhone, élargit la mise en page sans réduire le
-     texte, et le diagramme ne changeait pas pour Emmanuel (« ça change
-     rien ») ; réduire le texte seul se voit pareil partout. */
-  const ZOOM_DIAGRAMME_PC=.85, TEXTE_DIAGRAMME_TEL=.7;
+     Sur ordinateur, tout le diagramme est réduit (zoom de 85 %, quand le
+     cours est à 110 %). Sur téléphone, il n'a aucun zoom : seul son texte
+     est réduit, dans la même proportion qu'il l'est sur ordinateur par
+     rapport au cours (Emmanuel : « trouve l'équivalent de PC pour
+     mobile »), par la taille que le moteur donne à tout son texte. Le
+     zoom, sur l'iPhone, élargit la mise en page sans réduire le texte ;
+     réduire le texte seul se voit pareil partout. */
+  const ZOOM_DIAGRAMME_PC=.85, TEXTE_DIAGRAMME_TEL=ZOOM_DIAGRAMME_PC/ZOOM_COURS_PC;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
@@ -753,12 +759,10 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+doc.slice(k);
     }else if(o.genre==='diagramme'){
-      /* sur ordinateur, le texte de lecture d'un diagramme (ses
-         explications) a la taille de celui des cours, 20,5 px au même cran
-         au lieu de 17,5 (Emmanuel : « la même taille de police des
-         cours ») ; sur téléphone, il garde la taille du moteur, à peine
-         plus grande que la description des cartes, car l'agrandissement y
-         paraissait trop fort. Titres, cartes et figures gardent partout la
+      /* le texte de lecture d'un diagramme (ses explications) a la taille
+         de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
+         « la même taille de police des cours »), réduite ensuite avec tout
+         le diagramme. Titres, cartes et figures gardent partout la
          taille que leur donne le moteur, sans quoi les titres débordent sur
          téléphone. Le zoom et la taille du texte sont expliqués près de
          ZOOM_DIAGRAMME_PC. Aucun texte du diagramme
@@ -766,7 +770,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
          s'alignent à gauche, sans coupure des mots (Emmanuel : « pour les
          cadres ne mets pas aligné à droite et à gauche ») ; un élément
          centré par sa figure le reste. */
-      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'':':root{--dz:'+(poseRang({},'cours',rangSite()).taille*TEXTE_DIAGRAMME_TEL*Math.max(1,tailleSite()/1.25)).toFixed(3)+'!important}')+(surPC()?'.xpl{font-size:calc(20.5px * var(--z))!important}':'')+'.xpl p,.xpl li,.crd-d{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}</style>');
+      doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'':':root{--dz:'+(poseRang({},'cours',rangSite()).taille*TEXTE_DIAGRAMME_TEL*Math.max(1,tailleSite()/1.25)).toFixed(3)+'!important}')+'.xpl{font-size:calc(20.5px * var(--z))!important}'+'.xpl p,.xpl li,.crd-d{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
@@ -1014,7 +1018,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     const o={id:'vues',genre:'vues',titre:'Vues d’ensemble'};
     const d=document.createElement('div');
     d.className='et-choix et-vues';
-    d.innerHTML='<div class="et-choix-in">'+banniere('La foi catholique','Vues d’ensemble · un diagramme et une vidéo pour saisir chaque thème d’un regard')
+    d.innerHTML='<div class="et-choix-in">'+banniere('La foi catholique','Un diagramme et une vidéo pour saisir chaque thème d’un regard')
       +'<div class="et-ong" role="tablist"><a href="#" role="tab" aria-selected="false" data-ong="parcours">Cours</a><a class="on" role="tab" aria-selected="true">Vues d’ensemble</a></div>'
       +B.map((b,i)=>{
         const ths=b.themes, n=ths.filter(t=>faites(t)).length;

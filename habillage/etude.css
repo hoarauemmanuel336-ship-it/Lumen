@@ -102,12 +102,18 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
    Dans un bloc, ses thèmes, comme dans le parcours ; un thème qui a au
    moins une vue faite porte une caméra, dans un cadre fin à sa couleur,
    comme le mortier des cours, et s'ouvre sur sa page, où chaque paire
-   propose le diagramme ou la vidéo. Ce qui reste à faire est éteint. */
+   propose le diagramme ou la vidéo. Ce qui reste à faire est éteint.
+   Les tailles sont celles que le parcours montre : sur ordinateur, le
+   parcours est dézoomé à 85 %, d'où des valeurs à 85 % des siennes ; sur
+   téléphone, il n'a pas de zoom, d'où ses valeurs mêmes. Passer d'un
+   onglet à l'autre ne change ainsi ni la taille ni la place de rien
+   (Emmanuel : « quand on passe de cours à vue d'ensemble, le zoom
+   change »). */
 html body .et-choix.et-vues{background:#0a0a0a}
 .et-vues .et-choix-in{max-width:790px;padding-top:27px}
 .et-vues .et-ban{padding:34px 28px 30px}
 .et-vues .et-choix-t{font-size:clamp(22px,4.2vw,26px)}
-.et-ban-s{margin:12px 0 0;font-family:var(--fm);font-size:10px;line-height:1.6;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.et-ban-s{margin:12px 0 0;font-family:var(--fm);font-weight:400;font-size:10px;line-height:1.6;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
 .et-ong{display:flex;gap:28px;margin:27px 0 0;border-bottom:1px solid rgba(255,255,255,.14)}
 .et-ong a{padding:10px 2px;font-family:var(--fs);font-weight:700;font-size:13px;line-height:1.2;letter-spacing:.02em;color:rgba(255,255,255,.5);text-decoration:none;box-shadow:inset 0 -1px 0 transparent;transition:color .25s;-webkit-tap-highlight-color:transparent}
 .et-ong a.on{color:#fff;box-shadow:inset 0 -1px 0 #efe6cf;cursor:default}
@@ -160,14 +166,39 @@ html body .et-choix.et-vues{background:#0a0a0a}
 .et-vp-b em{font-style:normal;font-size:9px;letter-spacing:.12em;color:rgba(255,255,255,.3)}
 @media (hover:hover) and (pointer:fine){a.et-vp-b:hover{background:var(--a);color:#000}}
 a.et-vp-b:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+/* les valeurs du parcours sur ordinateur, à 85 % */
+.et-vues .et-choix-in{max-width:782px;padding:27.2px 20.4px 120px}
+.et-vues .et-ban{padding:37.4px 20.4px 32.3px}
+.et-vues .et-choix-t{font-size:25.5px;line-height:1.2;letter-spacing:.18em;padding:0 40.8px}
+.et-vues .et-ban-s{font-size:10.2px;line-height:1.5;letter-spacing:.08em;color:rgba(255,255,255,.75)}
+.et-ong{margin-top:23.8px}
+.et-ong a{font-size:12.75px;font-weight:600;padding:8.5px 1.7px}
+.et-vb.prem{margin-top:27.2px}
+.et-vb-h{gap:13.6px;padding:18.7px 10.2px}
+.et-vb-n{font-size:10.2px;padding:4.25px 6.8px}
+.et-vb-e{font-size:9.35px;padding:4.25px 6.8px}
+.et-vb-c{font-size:9.35px}
+.et-vb-v{font-size:20.4px;padding:8.5px 10.2px;margin:-8.5px -5.1px -8.5px 0}
+.et-vb-in{margin-left:25.5px;padding-left:13.6px}
+.et-vt{padding:13.6px 10.2px;gap:11.9px}
+.et-vt-t{font-size:13px;line-height:1.3;letter-spacing:.12em}
 @media (max-width:640px){
-  .et-vues .et-choix-in{padding-top:20px}
-  .et-vb-h{gap:10px;padding:16px 6px}
-  .et-vb-t{font-size:19.5px}
+  .et-vues .et-choix-in{padding:20px 16px 110px}
+  .et-vues .et-ban{padding:44px 24px 38px}
+  .et-vues .et-choix-t{font-size:22px;line-height:1.2;letter-spacing:.12em;padding:0 64px}
+  .et-vues .et-ban-s{font-size:12px;line-height:1.5;letter-spacing:.08em;color:rgba(255,255,255,.75)}
+  .et-ong{margin-top:28px}
+  .et-ong a{font-size:15px;padding:10px 2px}
+  .et-vb.prem{margin-top:32px}
+  .et-vb-h{gap:12px;padding:18px 6px}
+  .et-vb-n{font-size:12px;padding:5px 8px}
+  .et-vb-t{font-size:23px}
   .et-vb-c{display:none}
-  .et-vb-e{font-size:9px;padding:3px 5px}
-  .et-vb-in{margin-left:12px;padding-left:8px}
-  .et-vt{padding:12px 6px;gap:10px}
+  .et-vb-e{font-size:10px;padding:4px 6px}
+  .et-vb-v{font-size:24px;padding:10px 12px;margin:-10px -6px -10px 0}
+  .et-vb-in{margin-left:14px;padding-left:10px}
+  .et-vt{padding:14px 8px;gap:10px}
+  .et-vt-t{font-size:12.6px;line-height:1.3;letter-spacing:.08em}
   .et-vt-cam{width:40px;height:40px}
   .et-vt-c{display:none}
   .et-vp{flex-direction:column;align-items:stretch;gap:14px;padding:16px 14px}
