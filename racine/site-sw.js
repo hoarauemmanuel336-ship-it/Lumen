@@ -8,13 +8,18 @@
    qui conserve sur l'appareil tout ce qui a déjà été lu.
 
    Trois façons de servir :
-   · LES PAGES (et le parcours d'Étude) : le réseau d'abord, pour être
-     toujours à jour ; hors ligne, la dernière version gardée.
+   · LES PAGES (et le parcours d'Étude), et les fichiers dont l'adresse ne
+     change pas quand leur contenu change (calendrier liturgique, recherche
+     dans la Bible, manifeste, script commun appelé sans sa version) : le
+     réseau d'abord, pour être toujours à jour ; hors ligne, la dernière
+     version gardée.
    · LA BIBLE : l'appareil d'abord, sans rien redemander au serveur. Le
      cache de la Bible porte l'empreinte de son texte : quand une mise en
      ligne change la traduction, l'empreinte change et l'ancien cache part.
-   · LE RESTE (scripts versionnés, outil de connexion, polices, icônes) :
-     l'appareil d'abord, avec une mise à jour discrète en arrière-plan.
+   · LE RESTE (scripts dont l'adresse porte la version, outil de connexion,
+     polices, icônes) : l'appareil d'abord, avec une mise à jour discrète
+     en arrière-plan ; une nouvelle version change l'adresse, donc rien de
+     périmé n'est servi.
 
    La fabrication remplace __SITE_V__ et __BIBLE_V__ par les empreintes du site et
    de la Bible. Une réponse qui n'est pas la bonne (une erreur, un portail
@@ -49,8 +54,10 @@ function genre(url, req) {
        eux-mêmes, venus du coffre, se gardent dans pages/etude.js) */
     if (p.indexOf('/parcours/') === 0 && p.indexOf('/parcours/cours/') !== 0) return 'page';
     if (p.indexOf('/bible-data/') === 0 || p.indexOf('/bible-data-seraphin/') === 0) return 'bible';
+    if (p === '/recherche-fr.js' || p.indexOf('/liturgie/') === 0 || p === '/manifest.webmanifest' ||
+        ((p === '/lumen-app.js' || p === '/bible-panneau.js') && !url.search)) return 'frais';
     if (p.indexOf('/js/') === 0 || p === '/lumen-app.js' || p === '/bible-panneau.js' ||
-        p === '/recherche-fr.js' || p.indexOf('/icones/') === 0 || p.indexOf('/polices/') === 0 || p.indexOf('/liturgie/') === 0 || p === '/manifest.webmanifest') return 'fixe';
+        p.indexOf('/icones/') === 0 || p.indexOf('/polices/') === 0) return 'fixe';
     return '';
   }
   if (url.host === 'www.gstatic.com' && url.pathname.indexOf('/firebasejs/') === 0) return 'fixe';
@@ -64,6 +71,7 @@ function bonne(r, g) {
   if (!r.ok || r.redirected) return false;
   var t = r.headers.get('content-type') || '';
   if (g === 'page') return /text\/html/.test(t);
+  if (g === 'frais') return !/text\/html/.test(t);
   if (g === 'bible') return /json/.test(t);
   return !/text\/html/.test(t);
 }
@@ -88,7 +96,7 @@ self.addEventListener('fetch', function (e) {
         }).catch(function () { return enCache; });
       };
       var fin, fond;
-      if (g === 'page') {
+      if (g === 'page' || g === 'frais') {
         /* hors ligne ou serveur en panne : la dernière version gardée ; une
            page refusée, elle, passe toujours (jamais remplacée par une page
            gardée) */

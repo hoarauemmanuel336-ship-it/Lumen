@@ -170,6 +170,9 @@ module.exports = async function publication(OUT, attendu) {
     const final = await allegeJS(sw.replace(/__SITE_V__/g, siteV).replace(/__BIBLE_V__/g, bibleV));
     try { new vm.Script(final, { filename: 'site-sw.js' }); } catch (e) { defauts.push('site-sw.js : illisible (' + e.message + ')'); }
     fs.writeFileSync(path.join(OUT, 'site-sw.js'), final);
+    /* l'empreinte de la version en ligne, que chaque page redemande pour
+       savoir si une mise en ligne a eu lieu depuis son ouverture */
+    fs.writeFileSync(path.join(OUT, 'version.json'), JSON.stringify({ v: siteV + '.' + bibleV }));
     console.log('Service worker du site : site ' + siteV + ', Bible ' + bibleV);
   }
   for (const a of alertes) console.warn('⚠ ' + a);

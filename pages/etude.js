@@ -130,8 +130,15 @@
     let i=0; CRANS_COURS.forEach((c,j)=>{if(c<=v+1e-6)i=j;});
     return CRANS_COURS.length-1-i;
   }
-  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:1)*Math.max(1,tailleSite()/1.25);
-  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85;
+  /* ── SUR ORDINATEUR, LES COURS SONT UN PEU PLUS GRANDS ──
+     Un cours, sur ordinateur, se montre tout entier un peu agrandi (textes,
+     cadres, marges, comme le zoom du navigateur à 110 %), indépendamment de
+     la taille du texte (Emmanuel : « je suis obligé de mettre mon
+     navigateur à 110 % pour être à l'aise »). Le téléphone n'est pas
+     concerné. */
+  const surPC=()=>cleTaille()==='lv_taille_pc';
+  const zoomPour=genre=>(genre==='parcours'?ZOOM_PARCOURS:(genre==='cours'&&surPC()?ZOOM_COURS_PC:1))*Math.max(1,tailleSite()/1.25);
+  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.1;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
@@ -263,7 +270,9 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      des diagrammes (de zéro à leur hauteur en 0,4 s, repli en 0,3 s). Ce
      qui est déplié dure le temps que le cours reste ouvert. Le script passe
      en tête du document et attend que le moteur du cours ait bâti son
-     sommaire : les fichiers de cours restent tels quels. */
+     sommaire : les fichiers de cours restent tels quels. Toucher un cours,
+     dans les onglets du sommaire, fait comme toucher une leçon : le
+     sommaire se ferme et le cours s'ouvre sur sa leçon 1. */
   const REPLI_LECONS='<scr'+'ipt>'+String.raw`(function(){
 var css='#som .lv-pl{display:flex;flex-direction:column;gap:1px}'
 +'#som .lv-pl[hidden]{display:none}'
@@ -304,6 +313,9 @@ return true;}
 /* le geste passe avant le moteur du cours : le chevron et le bouton ne mènent nulle part, la leçon mène à la leçon */
 window.addEventListener('click',function(ev){if(!SO)return;var t=ev.target;if(!t.closest)return;
 var b=t.closest('#som .lv-tb');if(b){ev.preventDefault();ev.stopPropagation();var sl=b.closest('.sl');if(!sl)return;var o=!lecons(sl).every(ouverte);lecons(sl).forEach(function(a){if(ouverte(a)!==o)pose(a,o,true);});majBouton(sl);return;}
+var og=t.closest('#som .ong');
+if(og){setTimeout(function(){if(ev.defaultPrevented)return;var sl=[].filter.call(SO.querySelectorAll('.sl'),function(x){return !x.hidden;})[0];
+var g=sl&&sl.querySelector('.se:not(.sx) .tag');g=g&&g.closest('.se');if(g)g.click();},0);return;}
 var v=t.closest('#som .se.lv-l .lv-lv');
 if(!v){if(t.closest('#som .sl .se'))setTimeout(function(){var x=SO.querySelector('.som-x');if(SO.classList.contains('on')&&x)x.click();},0);return;}
 var a=v.closest('.se.lv-l');
@@ -402,9 +414,8 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      lettre du cours), au lieu d'afficher la page vide de son squelette.
      Le clic est pris avant le moteur ; une page d'un autre cours qui
      s'affiche malgré tout juste après un geste (flèches du clavier) fait de
-     même. L'onglet d'un autre cours, dans le sommaire, ouvre son cours
-     sommaire ouvert, à la même hauteur, comme dans le fichier entier
-     (lvSom puis lvSomOuvre : la hauteur du sommaire, plus un). */
+     même. L'onglet d'un autre cours, dans le sommaire, ouvre ce cours sur
+     sa leçon 1, sommaire fermé, comme une leçon touchée. */
   const MORCEAU=(f,l)=>'<scr'+'ipt>'+String.raw`(function(){
 var ICI=${JSON.stringify(l)},F=${JSON.stringify(f)},PARTI=false,GESTE=0;
 function part(id,l,som){if(PARTI)return;PARTI=true;var S=document.querySelector('#som');try{parent.postMessage({lvCours:F,lvCoursAncre:id,lvCoursLettre:l,lvSom:som?1+(S?S.scrollTop:0):0},'*');}catch(_){}}
@@ -413,7 +424,7 @@ function lettres(){var v=[];[].forEach.call(document.querySelectorAll('section.p
 ['pointerdown','keydown','touchstart'].forEach(function(t){document.addEventListener(t,function(){GESTE=Date.now();},{capture:true,passive:true});});
 document.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;
 var o=t.closest('#som .ong');
-if(o){var i=[].indexOf.call(o.parentNode.querySelectorAll('.ong'),o),l=lettres()[i];if(l&&l!==ICI){ev.preventDefault();ev.stopImmediatePropagation();part('ouverture-'+l,l,true);}return;}
+if(o){var i=[].indexOf.call(o.parentNode.querySelectorAll('.ong'),o),l=lettres()[i];if(l&&l!==ICI){ev.preventDefault();ev.stopImmediatePropagation();part(l+'1',l,false);}return;}
 var a=t.closest('a[href^="#"]');if(!a||ev.button||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
 var id;try{id=decodeURIComponent(a.getAttribute('href').slice(1));}catch(_){return;}
 var l2=coursDe(document.getElementById(id));if(!l2||l2===ICI)return;
@@ -433,10 +444,23 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(!m)return '';
     try{const n=decodeURIComponent(m[1]);return (typeof THEMES_COURS==='object'&&THEMES_COURS[n])?n:'';}catch(_){return '';}
   }
+  /* « #c/fichier », ou « #c/fichier/ancre » : un cours, à un endroit précis
+     (l'adresse que prend un lien du cours ouvert dans un nouvel onglet) */
   function fichierDuLien(){
     const m=/^#c\/(.+)$/.exec(location.hash||'');
     if(!m)return '';
-    try{const n=decodeURIComponent(m[1]);return /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(n)?n:'';}catch(_){return '';}
+    try{const n=decodeURIComponent(m[1]).split('/')[0];return /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(n)?n:'';}catch(_){return '';}
+  }
+  function ancreDuLien(){
+    const m=/^#c\/(.+)$/.exec(location.hash||'');
+    if(!m)return '';
+    try{const a=decodeURIComponent(m[1]).split('/')[1]||'';return /^[A-Za-z0-9_-]{1,80}$/.test(a)?a:'';}catch(_){return '';}
+  }
+  /* les vraies adresses données au cadre, pour ses liens ouverts dans un
+     nouvel onglet (commun/cadre.js) */
+  function liensDe(o){
+    const base=location.origin+location.pathname;
+    return {cours:base+'#c/',sujet:base+'#s/',ici:o.genre==='cours'?base+'#c/'+encodeURIComponent(o.fichier):base,ancres:o.genre==='cours'};
   }
   /* Un coffre qui ne répond pas ne laisse pas tourner le cercle sans fin :
      au bout de vingt-cinq secondes, le contenu dit qu'il n'a pas pu être
@@ -608,7 +632,9 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(o.genre==='cours'&&/<cours\b/.test(o.code))garde('dernier','_reglages',JSON.stringify({f:o.fichier,t:o.titre}));
     const f=document.createElement('iframe');
     f.className='res-plein';
-    f.setAttribute('sandbox','allow-scripts');
+    /* les nouveaux onglets demandés depuis le cadre s'ouvrent en pages
+       ordinaires du site, hors du bac à sable */
+    f.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
     f.setAttribute('allow','clipboard-write *');
     f.setAttribute('referrerpolicy','no-referrer');
     f.setAttribute('title',o.titre);
@@ -672,7 +698,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     /* le parcours se montre un peu dézoomé, toute la page ensemble, textes,
        cadres et marges : sa mise en page est pensée pour un écran plus
        grand (Emmanuel : « la page est trop zoomée ») */
-    let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+poseProgression(code,litJson('prog',o.id)));
+    let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+poseProgression(code,litJson('prog',o.id)),liensDe(o));
     o.zoom=zoomPour(o.genre);
     if(o.genre==='parcours'){
       doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS);
@@ -909,5 +935,23 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   document.addEventListener('keydown',function(e){
     if(e.key==='Escape'&&!document.querySelector('#bp-pan.on')&&!document.documentElement.classList.contains('qa-ouvert'))retour();
   });
-  montre();
+  /* ── L'ADRESSE D'ARRIVÉE ──
+     Venue d'un nouvel onglet, l'adresse peut viser un endroit d'un cours
+     (« #c/fichier/ancre ») ou un sujet du parcours (« #s/sujet ») : on y va,
+     puis l'adresse redevient celle du cours seul, pour que le retour et le
+     rechargement se comportent comme d'habitude. */
+  (function(){
+    const s=/^#s\/([A-Za-z0-9._-]{1,120})$/.exec(location.hash||'');
+    let manque=false;
+    if(s){
+      const u=String((typeof LIENS_COURS==='object'&&LIENS_COURS&&LIENS_COURS[s[1]])||'');
+      const [n,a]=u.split('#');
+      manque=!n;
+      history.replaceState(null,'',location.pathname+location.search+(n?'#c/'+encodeURIComponent(n)+(a?'/'+a:''):''));
+    }
+    const a=ancreDuLien(), n=fichierDuLien();
+    if(a&&n)history.replaceState(null,'',location.pathname+location.search+'#c/'+encodeURIComponent(n));
+    montre(a&&n?a:'');
+    if(manque)avis('Ce cours n’est pas encore écrit.');
+  })();
 })();

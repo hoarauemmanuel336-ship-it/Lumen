@@ -93,9 +93,14 @@ self.addEventListener('fetch', function (e) {
         if (ok) return c.put(cle, r.clone()).then(function () { return r; }, function () { return r; });
         return r;
       }).catch(function () { return enCache; });
-      /* la page elle-même : réseau d'abord (fraîcheur), cache en secours ;
-         le reste : cache d'abord, mise à jour en arrière-plan */
-      var fin = page ? reseau.then(function (r) { return r || enCache; }) : Promise.resolve(enCache || reseau);
+      /* la page, et tout fichier dont l'adresse ne change pas quand son
+         contenu change (la Bible, le manifeste) : réseau d'abord
+         (fraîcheur), cache en secours ; ce dont l'adresse porte la version,
+         les icônes, les polices et les scripts Firebase : cache d'abord,
+         mise à jour en arrière-plan */
+      var stable = url.origin !== self.location.origin || !!url.search
+        || url.pathname.indexOf('/icones/') === 0 || url.pathname.indexOf('/polices/') === 0;
+      var fin = !stable ? reseau.then(function (r) { return (r && r.status < 500) ? r : (enCache || r); }) : Promise.resolve(enCache || reseau);
       /* jamais « undefined » : le navigateur exige une vraie réponse */
       return { fin: fin.then(function (r) { return r || Response.error(); }), reseau: reseau };
     });

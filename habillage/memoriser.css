@@ -692,6 +692,14 @@ html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app:has(#start-btn[style
   html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app:has(#start-btn[style*="none"]) .cat-acts{padding-bottom:0}
 }
 
+/* ── QUAND « COMMENCER » EST SEUL ──
+   Dans les versets de base, rien ne se crée : le bandeau des créations est
+   vide et « Commencer » se tient seul, bouton entier arrondi de tous côtés
+   (et non la moitié basse d'un bandeau). */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app:not(:has(.cat-acts>:not([style*="none"]))) .cat-acts{display:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app:not(:has(.cat-acts>:not([style*="none"]))) #start-btn{border:0;border-radius:14px;margin-top:20px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) #app:not(:has(.cat-acts>:not([style*="none"]))) #start-btn:is(:hover,:focus-visible){border-radius:14px}
+
 /* ── LA RECHERCHE, À L'IDENTIQUE DE CELLE DU SITE ──
    La loupe à gauche, le champ au milieu, la croix à droite ; ni titre ni
    bouton « Fermer » en bas. */

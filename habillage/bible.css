@@ -287,6 +287,8 @@ html body #lv-frag-pop .lvp-oter{margin-left:0}
    séparé par de petits traits ; chaque case réagit au survol seule */
 html body #lv-frag-pop .lvp-bandeau{display:inline-flex;align-items:stretch;border-radius:14px;background:var(--h-or);overflow:hidden}
 html body #lv-frag-pop .lvp-bandeau>*{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:34px;margin:0;border-radius:0;background:transparent;color:#000;cursor:pointer;transition:background .2s}
+/* « Retirer » masqué (rien à retirer) : le premier bouton visible n'a pas de trait devant lui */
+html body #lv-frag-pop .lvp-oter[style*="none"]+*::before{content:none}
 html body #lv-frag-pop .lvp-bandeau>*+*::before{content:'';position:absolute;left:0;top:8px;bottom:8px;width:1px;background:color-mix(in srgb,var(--h-or) 70%,#000)}
 html body #lv-frag-pop .lvp-bandeau>:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000}
 html body #lv-frag-pop .lvp-bandeau .lvp-oter{padding:0 14px}
@@ -1123,3 +1125,33 @@ html body .nzm-ref{font-size:calc(20px*var(--lvz,1))}
 html body .nzm-row .nzm-ti{font-size:calc(22px*var(--lvz,1))}
 html body .nb2 .nb2-ti,html body .nb2 .nb2-ti:focus{font-size:calc(26px*var(--lvz,1))}
 @media(max-width:720px){html body .nb2 .nb2-ti,html body .nb2 .nb2-ti:focus{font-size:calc(22px*var(--lvz,1))}}
+
+/* ── LA NOTE EN PLEINE PAGE ──
+   Une note ouverte prend tout l'écran, sur fond noir, sans fenêtre ni cadre
+   (Emmanuel : « plus de cadre ou de fenêtre désormais ») ; son contenu tient
+   dans la colonne de lecture du site, centrée. En bas à gauche, une
+   corbeille, en blanc comme les autres actions qui jettent, supprime la
+   note. */
+html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile{padding:0;background:#000;-webkit-backdrop-filter:none;backdrop-filter:none;align-items:stretch;justify-content:stretch}
+html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .note-boite.nb2{
+  display:flex;flex-direction:column;box-sizing:border-box;width:100%;max-width:none;height:100%;max-height:none;margin:0;
+  padding:48px max(28px,calc((100% - 720px) / 2)) calc(28px + env(safe-area-inset-bottom));
+  overflow-y:auto;border:0;border-radius:0;background:#000;box-shadow:none;clip-path:none;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .nb2 .nb-zone{flex:1 0 200px;resize:none}
+html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .nb2 .nb-suppr,
+html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .nb2 .nb-suppr:is(:hover,:focus-visible){display:inline-flex;align-items:center;color:var(--h-t2);text-shadow:none}
+html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .nb2 .nb-suppr:is(:hover,:focus-visible){color:#fff}
+@media(max-width:720px){
+  html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .note-boite.nb2{padding:24px 18px calc(16px + env(safe-area-inset-bottom))}
+}
+
+/* une note sans verset ni titre : son texte tient la première ligne */
+html body .nzm-row.nzm-sans-tete .nzm-txt{grid-column:1;grid-row:1;padding-right:0}
+
+/* la barre du bas se range quand on descend dans la page (voir le script
+   de la page : « La barre du bas se range avec celle du navigateur ») */
+@media(max-width:900px){
+  html:root body .nav-bas{transition:transform .22s cubic-bezier(.4,0,.2,1)}
+  html.lv-bas-range:root body .nav-bas{transform:translate3d(0,100%,0)}
+}

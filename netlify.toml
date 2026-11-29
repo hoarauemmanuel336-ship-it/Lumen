@@ -46,6 +46,12 @@
   [headers.values]
     Cache-Control = "no-cache, max-age=0, must-revalidate"
 
+# L'empreinte de la version en ligne : toujours redemandée au serveur.
+[[headers]]
+  for = "/version.json"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, max-age=0, must-revalidate"
+
 [[headers]]
   for = "/memoriser-sw.js"
   [headers.values]

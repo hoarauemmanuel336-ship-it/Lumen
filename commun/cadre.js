@@ -5,9 +5,11 @@
    ni les données, ni le reste de la page. Elle parle à la page par
    messages, et la page les écoute. pageCadre(code) écrit le document du
    cadre : le contenu, plus ce qui fait la lecture du site (ascenseur,
-   éléments collants, place de lecture, liens internes, copies).
+   éléments collants, place de lecture, liens internes, copies). liens
+   (facultatif) donne les vraies adresses du site, pour qu'un lien du
+   contenu ouvert dans un nouvel onglet mène au bon endroit.
    ════════════════════════════════════════════════════════════════════ */
-function pageCadre(code){
+function pageCadre(code,liens){
   return '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
     +'<meta name="viewport" content="width=device-width,initial-scale=1">'
     +'<style>html,body{margin:0;padding:0;background:#000;color:#fff;'
@@ -38,6 +40,7 @@ function pageCadre(code){
     /* le cadre dit ce qui y est sélectionné : « Demander à l'IA »
        (commun/question.js) */
     +(typeof QA_CADRE==='string'?QA_CADRE:'')
+    +(liens?'<scr'+'ipt>window.LV_LIENS='+JSON.stringify(liens).replace(/</g,'\\u003c')+';</scr'+'ipt>':'')
     +'<scr'+'ipt>(function(){'
     /* ── LA HAUTEUR EST CELLE DU DERNIER PIXEL VISIBLE ──
        Ni la hauteur de la page du cadre (elle ne descend jamais sous celle
@@ -162,6 +165,32 @@ function pageCadre(code){
        cherche la cible dans le contenu et on l'amène en haut. Si le cadre
        défile, c'est lui qui bouge ; sinon il demande à la page de porter la
        lecture à la bonne hauteur. */
+    /* ── UN LIEN OUVERT DANS UN NOUVEL ONGLET MÈNE AU BON ENDROIT ──
+       Écrit pour le cadre, un lien (« #d2 », « 01-la-revelation.html#d2 »,
+       « #sujet:… ») ne veut rien dire hors de lui : un nouvel onglet
+       tomberait sur une page vide ou sur le haut d'Étude. Au moment où un
+       nouvel onglet peut être demandé (clic droit, appui long, clic du
+       milieu, Ctrl ou Cmd), le lien prend le temps du geste sa vraie
+       adresse sur le site (LV_LIENS), puis retrouve la sienne dès le geste
+       suivant : le clic ordinaire et le moteur du contenu ne voient jamais
+       que l'adresse d'origine. */
+    +'var LVL=window.LV_LIENS||null,lvMis=[],lvTouche=0;'
+    +'function absolu(h){if(!LVL)return "";'
+    +'var m=/^([A-Za-z0-9][A-Za-z0-9._-]{0,120}\\.html)(?:#([A-Za-z0-9_-]{1,80}))?$/.exec(h);'
+    +'if(m)return LVL.cours?LVL.cours+encodeURIComponent(m[1])+(m[2]?"/"+m[2]:""):"";'
+    +'m=/^#sujet:([A-Za-z0-9._-]{1,120})$/.exec(h);if(m)return LVL.sujet?LVL.sujet+m[1]:"";'
+    +'if(h.charAt(0)==="#"&&h.length>1&&LVL.ici)return LVL.ici+(LVL.ancres&&/^#[A-Za-z0-9_-]{1,80}$/.test(h)?"/"+h.slice(1):"");'
+    +'return "";}'
+    +'function lvRend(){var a;while((a=lvMis.pop())){if(a.hasAttribute("data-lv-h")){a.setAttribute("href",a.getAttribute("data-lv-h"));a.removeAttribute("data-lv-h");}}}'
+    +'function lvPrete(t){var a=t&&t.closest?t.closest("a[href]"):null;if(!a||a.hasAttribute("data-lv-h"))return;'
+    +'var h=a.getAttribute("href")||"",u=absolu(h);if(!u)return;a.setAttribute("data-lv-h",h);a.setAttribute("href",u);lvMis.push(a);}'
+    +'document.addEventListener("pointerdown",function(e){lvRend();if(e.button===1||e.ctrlKey||e.metaKey||e.shiftKey)lvPrete(e.target);},true);'
+    +'document.addEventListener("contextmenu",function(e){lvPrete(e.target);},true);'
+    +'document.addEventListener("touchstart",function(e){clearTimeout(lvTouche);var t=e.target;lvTouche=setTimeout(function(){lvPrete(t);},300);},{capture:true,passive:true});'
+    +'["touchend","touchmove"].forEach(function(n){document.addEventListener(n,function(){clearTimeout(lvTouche);},{capture:true,passive:true});});'
+    +'document.addEventListener("keydown",lvRend,true);'
+    +'document.addEventListener("click",function(e){if(e.button||e.metaKey||e.ctrlKey||e.shiftKey)setTimeout(lvRend,60);else lvRend();},true);'
+    +'document.addEventListener("auxclick",function(){setTimeout(lvRend,60);},true);'
     +'document.addEventListener("click",function(e){'
     +'if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;'
     +'var a=e.target&&e.target.closest?e.target.closest("a"):null;if(!a)return;'

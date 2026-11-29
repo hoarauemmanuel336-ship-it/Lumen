@@ -264,6 +264,41 @@ const BARRE_JS = `(function(){
   try{if('serviceWorker' in navigator&&location.pathname.indexOf('/memoriser')!==0){
     window.addEventListener('load',function(){navigator.serviceWorker.register('/site-sw.js',{scope:'/',updateViaCache:'none'}).catch(function(){});});
   }}catch(e){}
+  /* ── LA BONNE VERSION DU SITE ──
+     Un onglet ou une application installée peut rester ouvert des jours :
+     sans vérification, une mise en ligne passerait inaperçue. La
+     fabrication écrit l'empreinte de chaque version dans /version.json. La
+     page note celle qui était en ligne à son ouverture ; chaque fois qu'on
+     revient sur elle (et toutes les demi-heures), elle la redemande au
+     serveur, sans cache, et fait vérifier les service workers. Une nouvelle
+     version : la page se recharge, mais jamais au milieu d'un geste (champ
+     en cours d'écriture, note ouverte, série de Mémoriser, conversation
+     avec l'IA, fenêtre ouverte) ; elle attend alors le retour suivant. */
+  (function(){
+    var vue=null,vu=0;
+    function occupee(){
+      var a=document.activeElement;
+      if(a&&(a.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))return true;
+      var r=document.documentElement;
+      if(r.classList.contains('qa-ouvert'))return true;
+      if(document.querySelector('#note-voile.ouvert,.overlay.on,.overlay.ouvert'))return true;
+      var st=document.querySelector('section#study');
+      return !!(st&&st.style.display==='block');
+    }
+    function verifie(){
+      var t=Date.now();if(t-vu<15000)return;vu=t;
+      try{if('serviceWorker' in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.update().catch(function(){});});}).catch(function(){});}catch(e){}
+      fetch('/version.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+        var v=d&&d.v;if(!v)return;
+        if(vue===null){vue=v;return;}
+        if(v!==vue&&!occupee())location.reload();
+      }).catch(function(){});
+    }
+    verifie();
+    document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')verifie();});
+    window.addEventListener('pageshow',function(e){if(e.persisted){vu=0;verifie();}});
+    setInterval(function(){if(document.visibilityState==='visible'){vu=0;verifie();}},1800000);
+  })();
   /* ── LA POIGNÉE ──
      Elle est fabriquée ici, une fois pour toutes : chaque page garde sa barre
      telle quelle et reçoit la poignée sans rien changer chez elle. */

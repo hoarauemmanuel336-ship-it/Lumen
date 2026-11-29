@@ -653,7 +653,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       <input class="nb2-ti" id="nb-ti" type="text" placeholder="Titre (facultatif)" autocomplete="off" spellcheck="true" aria-label="Titre de la note">
       <textarea class="nb-zone" id="nb-zone" placeholder="Écrire la note…"></textarea>
       <div class="nb-actes">
-        <span class="nb-btn nb-suppr" id="nb-supprimer" role="button" tabindex="0" aria-label="Supprimer la note" title="Supprimer la note">✕</span>
+        <span class="nb-btn nb-suppr" id="nb-supprimer" role="button" tabindex="0" aria-label="Supprimer la note" title="Supprimer la note"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V5.2c0-.4.3-.7.7-.7h3.6c.4 0 .7.3.7.7V7M6.5 7l.9 11.6c.1.8.7 1.4 1.5 1.4h6.2c.8 0 1.4-.6 1.5-1.4L17.5 7M10.2 10.5v6M13.8 10.5v6"/></svg></span>
         <span class="nb-btn" id="nb-annuler" role="button" tabindex="0">Annuler</span>
         <span class="nb-btn principal" id="nb-enregistrer" role="button" tabindex="0">Enregistrer</span>
       </div>
@@ -1578,9 +1578,39 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
   }
   window.addEventListener('resize', planifieHauteur);
   window.addEventListener('orientationchange', planifieHauteur);
+  /* ── LA BARRE DU BAS SE RANGE AVEC CELLE DU NAVIGATEUR (téléphone) ──
+     Certains navigateurs (Brave) rangent leurs barres pendant qu'on fait
+     défiler et ne préviennent la page qu'une fois le mouvement fini : une
+     barre collée au bas de l'écran flotte alors en descendant et s'enfonce
+     sous le navigateur en remontant. Ici, elle se range dès qu'on descend
+     et ne revient, quand on remonte, qu'une fois l'écran du navigateur
+     posé (aucun changement de taille depuis un instant). Elle reste à sa
+     place en haut de page et tant que des versets sont choisis (la barre
+     de sélection s'appuie sur elle). */
+  (function(){
+    var racine = document.documentElement, dernier = window.scrollY || 0, attente = 0;
+    function range(r){ racine.classList.toggle('lv-bas-range', r); }
+    function revient(){
+      clearTimeout(attente);
+      attente = setTimeout(function(){ range(false); }, 320);
+    }
+    window.addEventListener('scroll', function(){
+      var y = window.scrollY || 0, d = y - dernier;
+      if (Math.abs(d) < 6) return;
+      dernier = y;
+      if (y < 60 || document.body.classList.contains('sel-active')) { clearTimeout(attente); range(false); return; }
+      if (d > 0) { clearTimeout(attente); range(true); }
+      else revient();
+    }, { passive: true });
+    /* tant que le navigateur bouge ses barres, le retour attend */
+    window.addEventListener('resize', function(){ if (attente) revient(); });
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', function(){ if (attente) revient(); });
+  })();
   function majPlateau(){
     var z = document.getElementById('sb-refs');
     document.body.classList.toggle('sel-active', SEL.length > 0);
+    /* des versets choisis : la barre du bas revient, la barre de sélection s'appuie sur elle */
+    if (SEL.length) document.documentElement.classList.remove('lv-bas-range');
     planifieHauteur();
     if (!SEL.length) { z.innerHTML = ''; marqueSelection(); document.getElementById('sb-surl').classList.remove('ouvert'); return; }
     var h = '';
@@ -1704,7 +1734,8 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
        En tête, « Nouvelle note » ou « Note » en petites capitales, la catégorie
        à droite ; puis le passage annoté, sa référence en grand et son texte
        cité dessous ; enfin la page où l'on écrit, sans cadre, et les actions en
-       bas. */
+       bas, la corbeille à gauche. La note prend tout l'écran, sans fenêtre
+       (Emmanuel : « plus de cadre ou de fenêtre »). */
     document.getElementById('nb-titre').textContent = note.id ? 'Note' : 'Nouvelle note';
     document.getElementById('nb-refs').innerHTML = (note.refs || []).map(function(g){
       return '<span class="nb2-ref">' + esc(libelle(g)) + '</span>';
@@ -1789,7 +1820,11 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
   document.getElementById('sb-note').addEventListener('click', function(){
     ouvreNote({ refs: groupes(), t: '' });
   });
+  /* « Retirer » (la croix de la palette) ne paraît que si un des versets
+     choisis est déjà surligné : sinon il n'y a rien à retirer */
   document.getElementById('sb-surligner').addEventListener('click', function(){
+    var deja = SEL.some(function(x){ return !!SURL[x.s + '|' + x.c + '|' + x.v]; });
+    document.getElementById('sb-oter').style.display = deja ? '' : 'none';
     document.getElementById('sb-surl').classList.toggle('ouvert');
     planifieHauteur();
   });
@@ -2009,8 +2044,18 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
   }
   function clearNativeSel(){ var s = window.getSelection(); if (s && s.removeAllRanges) s.removeAllRanges(); }
   function fermeFragPop(){ var p = document.getElementById('lv-frag-pop'); if (!p) return; p.classList.remove('ouvert'); p.setAttribute('aria-hidden', 'true'); pendingFrag = null; }
+  /* la portion choisie touche-t-elle une portion déjà surlignée ? « Retirer »
+     ne paraît qu'à cette condition */
+  function fragDejaSurligne(){
+    var vm = verseTextMap();
+    return (pendingFrag || []).some(function(pf){
+      var txt = (vm && vm[pf.v] != null) ? vm[pf.v] : '';
+      return recaleFrags(SURLF[pf.key], txt).ok.some(function(f){ return f.a < pf.b && f.b > pf.a; });
+    });
+  }
   function ouvreFragPop(rect){
     var pop = document.getElementById('lv-frag-pop');
+    document.getElementById('lvp-oter').style.display = fragDejaSurligne() ? '' : 'none';
     pop.classList.add('ouvert'); pop.setAttribute('aria-hidden', 'false');
     var rc = rect.getBoundingClientRect ? rect.getBoundingClientRect() : rect;
     var pw = pop.offsetWidth, ph = pop.offsetHeight;
@@ -2651,8 +2696,10 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       /* une note sans verset n'affiche pas « Sans référence » (Emmanuel :
          « pas besoin ») : son titre prend la place de la référence */
       var tete = refs || n.ti || '';
-      return '<div class="note-item nzm-row" data-id="' + n.id + '" data-ouvre="' + n.id + '" role="button" tabindex="0">'
-        + '<span class="nzm-ref">' + esc(tete) + '</span>'
+      /* sans verset ni titre, le texte de la note monte à la place de la
+         tête : pas de ligne vide en haut de la rangée */
+      return '<div class="note-item nzm-row' + (tete ? '' : ' nzm-sans-tete') + '" data-id="' + n.id + '" data-ouvre="' + n.id + '" role="button" tabindex="0">'
+        + (tete ? '<span class="nzm-ref">' + esc(tete) + '</span>' : '')
         + '<span class="nzm-date">' + date + '</span>'
         + '<span class="nt-menu" data-menu="note:' + n.id + '" role="button" tabindex="0" aria-label="Actions de la note">\u22ef</span>'
         + (n.ti && refs ? '<span class="nzm-ti">' + esc(n.ti) + '</span>' : '') + '<span class="nzm-txt">' + esc(n.t || '') + '</span></div>';
