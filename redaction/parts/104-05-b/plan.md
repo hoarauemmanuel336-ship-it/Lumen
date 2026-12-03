@@ -16,3 +16,5 @@ Douze leçons :
 11. Ce qui sépare : la personne face au non-soi, et le salut reçu comme grâce.
 12. La méditation bouddhiste et la prière chrétienne (Orationis formas, Catéchisme 2726, ce que l'on peut recevoir, ce que l'on garde).
 Bilan : 6 exercices.
+
+État : leçons 00 (ouverture) et 01 à 09 écrites et contrôlées (verifier.py). Reste : 10, 11, 12, 99-bilan, assemblage, humaniser, doutes, rapport.

@@ -1,0 +1,22 @@
+# Plan du cours 102-02-d « Les trois démonstrations » (lettre d)
+
+Sous-titre : Comment l'apologétique classique mène de Dieu au Christ et du Christ à l'Église, et comment elle s'est renouvelée
+
+Question centrale : comment la raison peut-elle montrer qu'il est raisonnable de croire, de Dieu jusqu'à l'Église, sans faire de la foi une simple conclusion ?
+Obstacles du novice : croire que l'apologétique « prouve » les mystères ; confondre motifs de crédibilité et motif de la foi ; tenir le plan en trois étages pour un dogme ; croire que les critiques du XXe siècle ont abandonné miracles et prophéties ; ignorer le degré d'autorité de chaque thèse.
+
+Fichiers : 00-ouverture.html (cours + introduction), 01.html … 12.html, 99-bilan.html (bilan + </cours>).
+
+1. Trois questions, trois démonstrations : le plan classique, son ordre, son enchaînement. Charron, Les trois véritez (Bordeaux, 1593) ; Thomas, Contre les Gentils I, 2 (adversaires et armes) ; manuels : demonstratio religiosa, christiana, catholica ; l'entonnoir ; ce que prouve la démonstration (crédibilité, non les mystères) ; degré d'autorité (Dei Filius can. 3.3 de foi, le plan = méthode d'école).
+2. La démonstration religieuse : existence de Dieu (CEC 31, 34, 36 ; Rm 1:20 ; Sg 13:5 ; DF can. 2.1), âme spirituelle (CEC 33, GS 14 ; Latran V 1513), possibilité d'une révélation (DF can. 2.2), convenance et nécessité (CEC 38, DF ch. 2), critères d'une révélation, devoir de chercher.
+3. La démonstration chrétienne : le fait de la révélation en Jésus (sa revendication : Mc 2:5-12, Mt 5:22, Jn 8:58 ; Jn 10:37-38), le miracle (définition, discernement, DF can. 3.4, Lourdes : 72e en 2025), les prophéties (Mi 5:1, Is 53:5, Za 9:9 ; Mc 8:31, Mc 13:2 ; Lc 24:27), autres signes (doctrine, sainteté, expansion : Augustin, Cité de Dieu XXII, 5 ; Thomas, Contre les Gentils I, 6) ; convergence.
+4. La Résurrection, signe des signes : 1 Co 15:14.17 ; signe de Jonas ; 1 Co 15:3-8 ; tombeau vide, femmes, apparitions, transformation des disciples, dimanche, Paul et Jacques ; meilleure explication ; ce que l'histoire atteint, ce que la foi seule atteint (CEC 647, Ac 10:40-41).
+5. La démonstration catholique : Augustin (« Evangelio non crederem ») ; fondation (Mt 16:18-19, Mt 28:19-20) ; serment antimoderniste ; notes (définition, conditions, Bellarmin), les quatre ; trois voies (historique / primauté, notes, voie empirique) ; LG 8 et les éléments hors de l'Église ; degrés d'autorité.
+6. La forme scolastique : Garrigou-Lagrange, De revelatione per Ecclesiam catholicam proposita (Rome, Ferrari, 1918 ; lettre de Benoît XV ; dernière éd. 1950) ; définition (défense rationnelle de la révélation) ; lumière : raison naturelle sous la direction de la foi ; plan (notion, possibilité, nécessité, discernabilité, motifs internes/externes, fait de la révélation) ; jugement de crédibilité et de crédentité ; forces et limites.
+7. La critique d'extrinsécisme : Blondel, Lettre (1896), Histoire et dogme (1904) : signe « étiquette », relation extrinsèque, Bible garantie « en bloc » ; la part de vrai ; l'excès inverse (immanentisme, Pascendi 1907, DF can. 3.3) ; réponse : signes liés au message (Mt 11:4-5, Lc 11:20), DV 4.
+8. La critique de rationalisme : la foi comme conclusion ; DF ch. 3 (motif = autorité de Dieu ; foi libre, don de Dieu ; can. 3.5) ; fidéisme écarté ; Gardeil (La crédibilité et l'apologétique, 1908) ; Rousselot (Les yeux de la foi, 1910) ; Thomas II-II q. 2 a. 9 ad 3 ; Jn 6:44, Ac 16:14.
+9. L'apologétique du signe : signe (Augustin) et preuve ; signes de Jean (Jn 2:11, 20:30-31, 12:37) ; Latourelle (1971) ; DV 4, CEC 156 ; convergence (Newman, câble) ; ce qui reste de Vatican I.
+10. Le Christ, signe suprême : DV 4 ; Jn 14:9 ; Pascal Laf. 417 ; parole et vie ; amour jusqu'au bout (Jn 13:1 ; Mc 15:39) ; Balthasar, L'amour seul est digne de foi (1963) ; GS 22 ; tous les signes rassemblés en lui.
+11. L'apologétique du témoignage : témoin (grec martys) ; Ac 1:8 ; 1 Jn 1:1-3 ; Jn 13:35, Jn 17:21, Mt 5:16, 1 P 2:12 ; EN 21, 41 ; RM 42 ; GS 19, 21 ; martyrs (Tertullien, Apologétique 50) ; contre-témoignage ; témoignage et parole (EN 22).
+12. L'Église, grand et perpétuel motif de crédibilité : DF ch. 3 (latin, CEC 812) ; cinq traits ; Is 11:12 ; Dechamps, « méthode de la Providence » ; l'objection des péchés de l'Église (LG 8) ; LG 1 ; convergence des trois démonstrations dans l'Église.
+Bilan : 6 exercices croisés.

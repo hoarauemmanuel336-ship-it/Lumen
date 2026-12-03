@@ -16,3 +16,4 @@ Question centrale : comment donner à un autre la foi que l'on a reçue, toute e
 11. La foi qui devient culture — Jean-Paul II 1982 ; EN 20 ; inculturation ; GS 58 ; Ac 17 ; culture chrétienne.
 12. L'Esprit Saint, maître de la transmission, et la prière — Jn 14:26 ; 16:13 ; 1 Co 3:6-7 ; EN 75 ; Monique ; Thérèse ; Col 4:3 ; 1 Tm 2:1-4.
 Bilan : 6 exercices croisés.
+* 105-06-t : leçons 1-5 écrites (00, 01-05)
