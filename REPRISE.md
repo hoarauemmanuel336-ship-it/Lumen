@@ -6,3 +6,11 @@ Suivi : lances.txt, relances.txt, relus.txt, agents.txt ; python3 outils/suivant
 Message d'écriture : « Lisez d'abord en entier la consigne commune /home/claude/eglise/consigne.md et suivez-la à la lettre. Vous écrivez le cours de code {code} (fichier {nn}, lettre {x}) : sa commande est /home/claude/eglise/commandes/{code}.txt. Livrez /home/claude/eglise/redaction/{code}.html. »
 Message de relecture : « Lisez en entier /home/claude/eglise/consigne-relecture.md et suivez-la à la lettre. Votre cours : code {code}. »
 Mémoriser : AVANT = bloc suivant dans l'ordre du parcours qui a déjà des versets (« La liturgie et les sacrements »).
+
+## 3 décembre : nouvelle règle des liens (documentation/cours.md)
+- Plus aucun lien ni renvoi vers une autre leçon/un autre cours dans le texte, l'introduction, les tableaux, les cartes : seulement dans <prerequis>. Exercices, corrigés et liens des « Je sais… » restent.
+- Introductions : le cours se présente par lui-même (le cours l ne présente plus les autres).
+- Plus de liens en arrière : NE PAS lancer liens-arriere.py au dépôt.
+- consigne.md § 7 et consigne-relecture.md étape 6 mis à jour ; outil outils/renvois.py ; ancienne consigne gardée dans consigne-avant-renvois.md.
+- Morale fondamentale et Morale appliquée ont été écrites par une autre session (en ligne le 29 nov.) : il ne reste à faire que ce bloc.
+- Les 10 rédacteurs et 10 relecteurs lancés le 27 nov. ont été coupés par la limite : relancés à neuf.

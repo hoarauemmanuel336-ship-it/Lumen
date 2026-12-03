@@ -8,7 +8,7 @@ Vous écrivez **un cours** du parcours d'étude « La foi catholique » du site 
 2. La skill humaniser : `/root/.claude/skills/synced/0ecbfa39-bf16-4489-b54b-5c2efbbd424c_4e9301a7-4fe1-44a2-b731-c02e9c9e697f/humaniser/SKILL.md`.
 3. La skill bible : `/root/.claude/skills/synced/0ecbfa39-bf16-4489-b54b-5c2efbbd424c_4e9301a7-4fe1-44a2-b731-c02e9c9e697f/bible/SKILL.md`. Le texte de la Chérubin est dans le dossier `cherubin/` à côté.
 4. Le guide du site, section « Le contenu » : `/home/claude/lumen/CLAUDE.md`, et la fiche `/home/claude/lumen/documentation/cours.md`.
-5. Le modèle `/home/claude/eglise/modele.html` : une introduction, une leçon et le début d'un bilan tirés d'un cours déjà en ligne. C'est la profondeur, la densité et le ton attendus. Deux différences : le modèle tutoie, vous vouvoyez ; le modèle cite parfois un verset par sa seule référence, vous donnez toujours son texte.
+5. Le modèle `/home/claude/eglise/modele.html` : une introduction, une leçon et le début d'un bilan tirés d'un cours déjà en ligne. C'est la profondeur, la densité et le ton attendus. Trois différences : le modèle tutoie, vous vouvoyez ; le modèle cite parfois un verset par sa seule référence, vous donnez toujours son texte ; le modèle porte encore des liens et des renvois vers d'autres leçons (« (leçon 2) »), écrits avant la règle du § 7 : vous n'en faites pas.
 6. Votre commande (le fichier que le message de lancement vous donne, dans `/home/claude/eglise/commandes/`), puis le plan du bloc (§ 3) et la liste des sujets (`/home/claude/eglise/sujets-et-liens.md`) pour savoir ce que les autres cours traitent.
 
 ## 2. Le bloc
@@ -22,11 +22,11 @@ Le bloc « L’Église et la Vierge Marie » expose ce que la foi catholique cro
 **Les autres confessions chrétiennes** (orthodoxes, protestants, anglicans) se présentent d'abord comme elles se comprennent elles-mêmes, honnêtement et sans caricature, puis se jugent selon la doctrine catholique, avec le respect que demande *Unitatis redintegratio*. Les objections protestantes (sur l'Église, les saints, Marie) reçoivent leur forme la plus forte avant la réponse catholique.
 
 **Partage de la matière avec les autres blocs**, pour éviter les redites :
-- l'histoire de l'Église (conciles, papes, schismes, Réforme, Vatican I et II) est racontée dans « L’histoire de l’Église » (écrit) : ici, elle se rappelle d'une phrase avec un lien, et le cours expose la doctrine ;
-- la Révélation, la Tradition et le Magistère comme tels (infaillibilité, degrés d'assentiment) sont dans « La Révélation et sa transmission » (écrit) ; les sacrements (dont l'ordre, le baptême, le mariage) dans « La liturgie et les sacrements » (écrit) ; la grâce dans « L’Esprit Saint et la grâce » (écrit) ; les fins dernières et le purgatoire dans « Les fins dernières » (écrit) ; l'Incarnation et le Christ dans « Jésus-Christ » (écrit) ; les Pères comme auteurs dans « Les Pères de l’Église » (écrit) ; la vie spirituelle et la prière dans « La vie spirituelle » (écrit) ; le droit canonique et la mission dans « La vie de l’Église » (écrit) : renvoyez d'un lien au cours de doctrine quand il aide ;
-- dans ce bloc, chaque notion a son cours : un autre cours qui la croise la rappelle d'une phrase avec un lien, sans la refaire.
+- l'histoire de l'Église (conciles, papes, schismes, Réforme, Vatican I et II) est racontée dans « L’histoire de l’Église » (écrit) : ici, elle se rappelle d'une phrase, dite en ses propres termes, et le cours expose la doctrine ;
+- la Révélation, la Tradition et le Magistère comme tels (infaillibilité, degrés d'assentiment) sont dans « La Révélation et sa transmission » (écrit) ; les sacrements (dont l'ordre, le baptême, le mariage) dans « La liturgie et les sacrements » (écrit) ; la grâce dans « L’Esprit Saint et la grâce » (écrit) ; les fins dernières et le purgatoire dans « Les fins dernières » (écrit) ; l'Incarnation et le Christ dans « Jésus-Christ » (écrit) ; les Pères comme auteurs dans « Les Pères de l’Église » (écrit) ; la vie spirituelle et la prière dans « La vie spirituelle » (écrit) ; le droit canonique et la mission dans « La vie de l’Église » (écrit) : ce qui vient de ces cours se rappelle en une phrase, sans lien ni renvoi dans le texte ; un cours dont votre leçon dépend vraiment se nomme dans ses `<prerequis>` ;
+- dans ce bloc, chaque notion a son cours : un autre cours qui la croise la rappelle d'une phrase, sans la refaire et sans y renvoyer.
 
-Un élément qui figure dans la commande d'un autre sujet se rappelle d'une phrase, avec un lien vers ce cours, sans être développé. Ce que votre commande contient, vous le traitez à fond, même s'il touche à un autre sujet. Voyez la liste des sujets pour lier les cours déjà écrits quand cela aide vraiment.
+Un élément qui figure dans la commande d'un autre sujet se rappelle d'une phrase, sans être développé et sans renvoi. Ce que votre commande contient, vous le traitez à fond, même s'il touche à un autre sujet. La liste des sujets sert à savoir ce que les autres cours traitent, et à écrire les liens de vos `<prerequis>`.
 
 ## 3. Plan du bloc : fichiers, cours et lettres
 
@@ -72,8 +72,8 @@ Taille attendue, comme les cours déjà en ligne : **8 à 12 leçons** selon la 
 - **Doctrine catholique.** Lecture selon la doctrine et la théologie de l'Église catholique. Sur une question d'interprétation, donnez la lecture la plus juste, fondée sur les Pères, la tradition et le Magistère. Distinguez ce que l'Église enseigne comme principe permanent de ce qui relève d'un jugement lié aux circonstances ou d'une opinion de théologiens.
 - **Exactitude.** Dates, numéros de paragraphes, noms, chiffres et citations doivent être justes. Une citation d'un document du Magistère se donne mot pour mot ; si vous n'êtes pas sûr de son libellé exact, vérifiez-le (WebSearch puis WebFetch, de préférence sur vatican.va) ou paraphrasez sans guillemets. Les faits récents (par exemple tout ce qui touche à Léon XIV, élu en 2025, à François ou aux événements des dernières années) se vérifient toujours en ligne avant d'en dire quoi que ce soit. Chaque date, chaque nom, chaque numéro de document du Magistère et chaque extrait se vérifie ; quand les sources ou les interprétations varient, dites-le. N'inventez jamais une citation, un numéro ou une date.
 - **Versets bibliques** : toujours depuis la Chérubin, jamais de mémoire. Cherchez la ligne exacte (`grep "^Matthieu 25:40 " …/cherubin/47-matthieu.txt`) et recopiez le texte mot pour mot. Format : `« <i>texte du verset</i> » <b>Matthieu 25:40</b>` ; le nom du livre sous sa forme standard (1 Corinthiens, Siracide…) tel qu'il figure dans la Chérubin ; des versets qui se suivent forment une seule citation avec une seule référence (`<b>Genèse 3:17-19</b>`) ; une citation partielle est permise si elle reste mot pour mot, avec « … » pour une coupure. À l'intérieur d'une citation, les paroles rapportées prennent les guillemets anglais “ ” (la Chérubin met « » : remplacez-les par “ ” dans la citation). **Aucun verset invoqué sans son texte** : pas de référence nue entre parenthèses, même dans un corrigé ou une liste.
-- **Pas d'annonce ni de rappel de place** : un cours n'annonce pas « comme le montrera la leçon 3 », « nous y reviendrons », « on le verra plus loin », et ne signale pas qu'un texte « a déjà été cité » ou « est présenté ailleurs ». Un passage dit ce qu'il a à dire ; s'il a besoin d'une notion exposée ailleurs, il fait un lien simple vers elle.
-- **Aucun renvoi implicite** : pas de « au verset précédent », « comme dit plus haut », « dans le passage évoqué » ; écrivez le texte auquel vous renvoyez, ou faites un lien explicite.
+- **Pas d'annonce ni de rappel de place** : un cours n'annonce pas « comme le montrera la leçon 3 », « nous y reviendrons », « on le verra plus loin », et ne signale pas qu'un texte « a déjà été cité » ou « est présenté ailleurs ». Un passage dit ce qu'il a à dire ; s'il a besoin d'une notion exposée ailleurs, il la définit lui-même en une phrase (§ 7).
+- **Aucun renvoi implicite** : pas de « au verset précédent », « comme dit plus haut », « dans le passage évoqué » ; écrivez le texte auquel vous pensez.
 - **Mots de la langue d'origine** (grec, hébreu, araméen, latin) : nommez la langue, donnez le mot translittéré en italique et le mot français qui le traduit. Exemple : le latin *subsidium*, « aide, renfort ».
 
 ## 6. Règles de forme
@@ -84,18 +84,24 @@ Taille attendue, comme les cours déjà en ligne : **8 à 12 leçons** selon la 
 - Le gras reste rare ; l'italique pour les titres d'œuvres et les mots étrangers.
 - Style : clair, simple à comprendre, naturel, concret, chaleureux et sobre ; jamais académique ni grandiloquent. Une idée par paragraphe, des paragraphes courts.
 
-## 7. Introduction et liens
+## 7. Introduction, renvois et liens
 
-**Introduction.** Elle dit ce que couvre le cours, comment les leçons s'enchaînent en nommant ce que chacune apporte.
-- Le **premier cours de chaque fichier** (lettre l) présente en plus la construction commune des leçons (objectifs, « Pour commencer », parties, L'essentiel, mots clés, exercices de trois niveaux, autoévaluation), avec un lien vers le `<a href="#code-l">code du cours</a>`, puis un paragraphe qui présente les autres cours du fichier, chacun avec un lien `#ouverture-x` (voyez la première introduction du fichier modèle).
-- Les **autres cours** disent en une phrase comment ils répondent aux autres cours du fichier, et, dans la même phrase ou la suivante, que leurs leçons partagent la construction et le code des encadrés présentés dans l'<a href="#ouverture-l">ouverture du premier cours</a>.
+Règle du site (documentation/cours.md, « Les renvois et les liens » ; Emmanuel : retirer « tout les liens/renvoie à d'autres cours/leçon (sauf pour les pré requis) »).
 
-**Liens** (rares : « il faut pas surcharger ») : un renvoi ne sert qu'à mener vers ce qui aide à comprendre (une définition, une démonstration, un sujet traité à fond ailleurs). Tout renvoi vers un autre cours devient un lien :
-- dans votre propre cours : `#x3` (leçon 3 de votre cours de lettre x), `#x3-2` (sa partie 2), `#x3-ex2` (son exercice 2) ;
-- vers un autre cours **du même fichier** : seulement `#ouverture-y` (les autres cours s'écrivent en même temps : ne visez pas leurs leçons) ;
+**Chaque passage se lit par lui-même.** Une notion qu'il emploie s'y définit en une phrase ; une démonstration sur laquelle il s'appuie s'y rappelle en ses propres termes. Le texte des leçons (« Pour commencer », parties, encadrés, Vérifie, L'essentiel), l'introduction, les tableaux et les cartes ne portent **aucun lien ni renvoi** vers une autre leçon ou un autre cours : ni `<a href>`, ni « voyez la leçon 3 », ni « le cours sur la Théotokos l'expose », ni colonne « Leçon » dans un tableau. Les exercices et leurs corrigés suivent la skill (ils peuvent faire revenir des notions des leçons précédentes). Les affirmations « Je sais… » gardent leurs liens vers les exercices de leur leçon.
+
+**Introduction.** Elle présente le cours par lui-même, sans le situer parmi les autres : ce qu'il couvre, et comment ses leçons s'enchaînent en nommant ce que chacune apporte.
+- Le **premier cours de chaque fichier** (lettre l) présente en plus la construction commune des leçons (objectifs, « Pour commencer », parties, L'essentiel, mots clés, exercices de trois niveaux, autoévaluation), avec un lien vers son propre `<a href="#code-l">code du cours</a>`. Il ne présente pas les autres cours du fichier.
+- Les **autres cours** ne disent pas comment ils répondent aux autres cours, et ne renvoient pas à l'ouverture du premier cours.
+
+**Les seuls liens vers une autre leçon ou un autre cours sont dans les `<prerequis>`**, qui nomment les leçons et les cours sur lesquels la leçon s'appuie :
+- dans votre propre cours : `#x3` (leçon 3 de votre cours de lettre x) ;
+- vers un autre cours **du même fichier** : seulement `#ouverture-y` ;
 - vers un cours d'un autre fichier du bloc : `60-marie-mere-de-dieu.html#ouverture-t`, etc. ;
 - vers un sujet d'un autre bloc : la forme donnée dans `/home/claude/eglise/sujets-et-liens.md` (`fichier.html#ouverture-x` s'il est écrit, `#sujet:clé` sinon).
-Quand vous nommez un autre cours, nommez-le par son sujet (« le cours sur la Théotokos »).
+Les cours existants ne sont pas rouverts pour y poser des liens.
+
+Avant de livrer, lancez `python3 /home/claude/eglise/outils/renvois.py /home/claude/eglise/redaction/{code}.html` : il liste les liens et les renvois probables hors des prérequis, des « Je sais… » et des exercices. Retirez chaque vrai renvoi en récrivant la phrase pour qu'elle dise elle-même ce dont elle a besoin (passage par la skill humaniser).
 
 ## 8. Mots clés
 
@@ -109,7 +115,7 @@ Chaque mot clé de vos leçons reçoit sa définition complète (`<mot terme="�
 4. Réunissez-les dans l'ordre en un seul fichier : `/home/claude/eglise/redaction/{votre code}.html`. Il contient **seulement** `<cours lettre="x" titre="…" sous-titre="…"> … </cours>`, sans `<fichier>` ni `<progression>` : l'assemblage se fait plus tard pour tout le fichier.
 5. Lancez le contrôle : `python3 /home/claude/eglise/outils/verifier.py /home/claude/eglise/redaction/{votre code}.html`. Il compare chaque verset à la Chérubin et repère le tutoiement, les tirets, les références nues, les mots à éviter et les balises mal fermées. Corrigez tout ce qu'il signale (un faux signalement de tutoiement, par exemple le mot « te » dans une citation non biblique, peut rester).
 6. Faites passer **tout le texte** par la skill humaniser, en mode fichier, leçon par leçon : seule la prose change, balises et attributs de structure restent intacts, aucun fait n'est ajouté ni perdu. Visez particulièrement : les contrastes « pas X, mais Y », les chutes d'une ligne, les triades forcées, les mots fétiches, le gras décoratif.
-7. Relancez le contrôle jusqu'à ce qu'il ne signale plus rien de réel.
+7. Relancez le contrôle, et `outils/renvois.py` (§ 7), jusqu'à ce qu'ils ne signalent plus rien de réel.
 8. Pour finir, **testez l'assemblage** de votre cours seul : écrivez un petit fichier `/tmp/{votre code}-essai.html` contenant `<fichier sujet="Essai">` + votre cours + `</fichier>`, puis `python3 /root/.claude/skills/synced/0ecbfa39-bf16-4489-b54b-5c2efbbd424c_4e9301a7-4fe1-44a2-b731-c02e9c9e697f/cours-html/moteur/assembler.py /tmp/{votre code}-essai.html /tmp/{votre code}-essai-sortie.html` ; il doit réussir. Ne gardez pas ce fichier d'essai dans `redaction/`.
 
 Ne touchez à rien dans `/home/claude/lumen/` : vous ne faites qu'y lire. N'écrivez que dans `/home/claude/eglise/redaction/`.
