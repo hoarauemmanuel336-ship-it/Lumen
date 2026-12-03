@@ -31,6 +31,9 @@ Fichier relu et corrigé : /home/claude/eglise/redaction/62-06-y.html (10 leçon
 ## Degrés d'autorité
 Ils sont justes : l'Assomption est un dogme défini et la question de la mort de Marie est laissée ouverte ; la royauté de Marie relève de l'enseignement constant, sans définition solennelle ; les mystères lumineux sont une proposition laissée libre ; le chemin de croix, l'apparition du Ressuscité à sa mère et les « fruits » relèvent de la piété ; les versets de Luc 22:43-44 sont reçus comme Écriture, la question des manuscrits étant signalée. L'objection protestante (exercice 2 de la leçon 9) est traitée sans caricature.
 
+## Formules de frontière entre cours (ajout à la consigne)
+Je n'en ai écrit aucune en retirant les renvois, et le rédacteur n'en avait pas laissé : aucune phrase du type « ce point relève d'un autre cours », « sans entrer dans le détail » ou « cela dépasse notre propos ». renvois.py, relancé avec ses nouvelles formules, n'en trouve pas.
+
 ## Contrôles
 verifier.py : il ne reste que des faux signalements de tutoiement (traductions de « fiat », « Nunc dimittis », « ton père et moi »). liens.py : 0. renvois.py : il reste 5 faux positifs (« au cours de laquelle », « au plus haut des cieux »). Aucun tiret cadratin. L'assemblage d'essai réussit (fichier temporaire hors de `redaction/`).
 

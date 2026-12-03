@@ -1,0 +1,17 @@
+# 56-08-t Les trois charges (lettre t) — plan
+
+Question centrale : que reçoivent les pasteurs à l'ordination, et pourquoi l'Église décrit-elle leur mission par trois charges (enseigner, sanctifier, gouverner) qui n'en font qu'une ?
+Obstacles du novice : croire que les trois charges sont trois métiers séparés ; confondre pouvoir sacré et pouvoir humain ; croire que la juridiction est une simple délégation administrative ou, à l'inverse, que l'ordination suffit pour gouverner ; croire que les laïcs n'ont part à aucun office ; croire que « service » veut dire absence d'autorité.
+
+Leçons (fichiers 01.html … 10.html, 00-ouverture.html, 99-bilan.html) :
+1. Trois charges, un seul Christ : tria munera ; munus ; Christ = oint ; onctions des rois, prêtres, prophètes (CEC 436) ; Christ prophète, prêtre, roi ; les pasteurs reçoivent part à ce triple office (canon 375 §1 : maîtres de doctrine, prêtres du culte, ministres du gouvernement).
+2. Un schéma reçu et approfondi : Eusèbe (HE I,3,8), Calvin (catéchisme de Genève 1545, Institution 1559 II,15), Newman (préface 1877 Via Media), manuels catholiques XIXe, Vatican II (LG 10-13, 21, 25-27, 28, 31-36 ; PO 4-6 ; CD 12-16), Code de 1983 (livres III et IV, canon 204, 375, 1008).
+3. Enseigner (munus docendi) : Mt 28:18-20 ; Lc 10:16 ; 2 Tm 4:2 ; LG 25 ; canons 756-757, 759, 762, 767 ; serviteur de la Parole ; formes (prédication, homélie, catéchèse) ; degrés.
+4. Sanctifier (munus sanctificandi) : He 5:1 ; 1 Co 4:1 ; Lc 22:19 ; LG 26 « dispenser la grâce du suprême sacerdoce » ; eucharistie ; canons 834-835 ; prière, exemple ; degrés.
+5. Gouverner (munus regendi) : LG 27 (conseils, encouragements, exemples, autorité, pouvoir sacré) ; législatif, exécutif, judiciaire (c. 135, 391) ; 1 P 5:2-3 ; Ac 20:28 ; He 13:17 ; propre, ordinaire, immédiat ; Ac 15:28.
+6. Le pouvoir sacré (sacra potestas) : Mt 28:18 ; Jn 20:21-23 ; 2 Co 10:8 et 13:10 ; LG 10, 18, 27 ; reçu par l'ordination, caractère (c. 1008) ; ni délégation de la communauté ni domination ; 1 Tm 4:14, 2 Tm 1:6.
+7. Pouvoir d'ordre et pouvoir de juridiction : saint Thomas II-II q.39 a.3 ; validité et licéité ; c. 966, 976 ; Mystici Corporis 42 (1943) ; LG 21 ; Nota praevia 2 (munera / potestas ad actum expedita ; détermination canonique) ; c. 129, 274 ; débat ouvert (origine de la juridiction, laïcs, Praedicate Evangelium 2022, sans noms).
+8. L'unité des trois charges dans le seul ministère pastoral : un seul munus pastorale ; chaque charge contient les autres ; le Bon Pasteur réunit les trois (Jn 10) ; degrés : évêque (plénitude), prêtre (coopérateur), diacre (service de la liturgie, de la parole, de la charité ; c. 1009 §3) ; dangers de la séparation (fonctionnaire, conférencier, gestionnaire).
+9. La participation des laïcs aux trois offices du Christ : c. 204 ; LG 31, 34-36 ; CEC 783-786, 901-913 ; mode propre (caractère séculier) ; prophétique (témoignage, sens de la foi, c. 759) ; sacerdotal (Rm 12:1, 1 P 2:5.9) ; royal (liberté royale, ordre temporel ; saint Léon) ; coopération aux charges des pasteurs (c. 129 §2, 230, 835 §4) ; différence avec les charges des pasteurs (LG 10).
+10. L'autorité comme service, à l'image du Bon Pasteur : Jn 10:11-16 ; Ez 34 ; Jr 3:15 ; Lc 22:25-27 ; Jn 13:13-15 ; 1 P 5:2-4 ; LG 24 « diakonia », 27 ; CEC 876, 896 ; saint Augustin (« pour vous je suis évêque… », amoris officium) ; saint Grégoire (art des arts) ; réponse au « Pour commencer » du cours.
+Bilan : 6 exercices croisés.

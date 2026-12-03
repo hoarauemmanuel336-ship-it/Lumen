@@ -19,4 +19,4 @@ Fichiers : 00-ouverture.html, 01.html … 10.html, 99-bilan.html.
 10. Une royauté de service et de miséricorde ; la mémoire du 22 août ; le couronnement. Luc 1:38, Marc 10:42-45, Luc 22:27 ; LG 36 et RM 41 (« servir, ce qui veut dire régner », « La gloire de servir… ») ; Reine de miséricorde (Salve) ; Marialis cultus 6 (« resplendit comme Reine et intercède comme Mère ») ; 22 août : 31 mai en 1954, transfert en 1969 au jour octave de l'Assomption, Cœur immaculé déplacé ; collecte (latin, paraphrase) ; couronnement, cinquième mystère glorieux (ACR 31 ; lien #ouverture-y) : pas de récit, 2 Timothée 4:8, Apocalypse 2:10, Jacques 1:12, Apocalypse 3:21 ; art (couronnement de la Vierge, portails gothiques, à partir du XIIe-XIIIe s.).
 Bilan : 6 exercices croisés.
 
-État : plan fait ; écriture en cours.
+État : plan fait ; reprise par un second rédacteur (aucune leçon écrite avant lui). Faits vérifiés : ACR (résumé de 1-52 en anglais), LG 58-69 (fr), RM 21, 40, 41 (fr), MPF 37, 38, 41, 42, 49 (fr), CEC 2677, 2679 (fr), MC 6, 13 (fr), DM 9 (fr), MV 24 (fr), Signum magnum (en), Thomas IIa-IIae q. 83 a. 11. Écriture : 00 à 05 écrits (complets) ; suite : 06…

@@ -16,3 +16,8 @@ Leçons (10) :
 9. Une médiation participée : LG 62 (analogie du sacerdoce et de la bonté), RM 5, 1 Co 3:9, 2 Co 5:18-20, Col 1:24, prière d'intercession ; sens de « participée ».
 10. Une médiation subordonnée : objection protestante sous sa forme la plus forte (solus Christus), réponse : l'Église servante, qui reçoit tout, ne s'ajoute pas, elle-même sauvée et à purifier (LG 8), elle manifeste la puissance du Christ ; Marie comme modèle (lien 62-02-c) ; synthèse.
 Bilan : 6 exercices croisés.
+
+## Suivi (reprise par un second rédacteur)
+Le plan ci-dessus est gardé tel quel. Fichiers : 00-ouverture.html, 01.html … 10.html, 99-bilan.html.
+Prérequis externes prévus : 49-la-redemption.html#ouverture-u (universalité du salut), #ouverture-p (Christ prêtre) ; 54-le-mystere-de-l-eglise.html#ouverture-s ; 21-les-grands-themes-de-l-ecriture.html#ouverture-r ; 68-le-bapteme.html#ouverture-n ; 62-marie-dans-l-eglise.html#ouverture-c ; #ouverture-l, #ouverture-a du même fichier.
+Textes vérifiés (vatican.va, extraits ≤ 120 caractères) : LG 1, 2, 8, 9, 14, 16, 48, 60, 62 ; AG 1, 7 ; GS 22, 45 ; RM 5, 9, 10, 16, 17, 18, 19, 20 ; DI 14, 20, 21, 22 ; CEC 774-776, 780, 846, 848, 851, 1257 ; Mystici Corporis 44 (anglais) ; Thomas III q. 26 a. 1-2.

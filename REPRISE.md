@@ -16,3 +16,4 @@ Mémoriser : AVANT = bloc suivant dans l'ordre du parcours qui a déjà des vers
 - Les 10 rédacteurs et 10 relecteurs lancés le 27 nov. ont été coupés par la limite : relancés à neuf.
 - Renvois déguisés interdits (Emmanuel/ami, 3 déc.) : pas de « X appartient à un autre domaine, ici il suffit de savoir que… ». Ajouté à consigne.md § 7, consigne-relecture.md étape 6, et à renvois.py.
 - À FAIRE APRÈS LE BLOC (demandé par l'ami) : corriger TOUS les cours du parcours en ligne où l'autre IA a laissé ce genre de phrase en retirant les renvois (reprise des fichiers par branches demande/…, correction, envoi au coffre, avec « dépose-le »).
+- À FAIRE APRÈS LE BLOC aussi : corriger le cours en ligne 33-l-eglise-contemporaine (cours v, leçon 10) : il dit que le pouvoir du collège « peut être exercée » sans le pape ; la Note explicative préliminaire de Lumen gentium dit « ne peut être exercée » (exerceri non potest), vérifié sur vatican.va par le relecteur de 54-07-c.
