@@ -1,0 +1,13 @@
+# 59-03-i · L'intercession des saints : rapport d'écriture (second rédacteur)
+
+Reprise : 00-ouverture.html et 01.html (leçon 1 complète) trouvés dans parts/59-03-i/, avec plan.md. Gardés ; nettoyés selon la nouvelle règle des liens : retrait du paragraphe de l'introduction qui situait le cours parmi les autres, des « (leçon N) » de l'introduction, du lien vers #i3 dans le texte, du renvoi au cours Latrie, dulie, hyperdulie dans l'encadré Attention (remplacé par une phrase qui dit la chose), du lien vers #i2 dans un corrigé ; « Deux chapitres plus loin » récrit.
+
+Écrit : leçons 2 à 11 et bilan, selon plan.md (mis à jour). Fichier livré : redaction/59-03-i.html (252 Ko, 11 leçons, 66 exercices de leçon + 6 au bilan, 116 citations bibliques, toutes conformes à la Chérubin selon verifier.py).
+
+Leçons : 1 Intercéder (reprise) ; 2 Prier les uns pour les autres sur la terre ; 3 Un seul médiateur, et ceux qu'il associe à sa médiation ; 4 Les prières des saints devant le trône ; 5 Jérémie, l'ami de ses frères ; 6 Le témoignage des catacombes et de la liturgie ancienne ; 7 Comment les saints connaissent nos prières ; 8 Le décret du concile de Trente ; 9 Demander une prière n'est pas adorer ; 10 Les saints patrons ; 11 La charité des saints qui s'achève au ciel. Chaque élément de la commande est traité.
+
+Choix : l'objection de l'unique médiateur et celle de l'ignorance des morts sont traitées comme doctrine (médiation participée, connaissance dans le Verbe), sans le développement polémique qui revient au cours 59-07-o. Sub tuum praesidium et latrie/dulie rappelés d'une phrase, sans lien. Degrés d'autorité distingués (leçons 3, 7, 8 et bilan). Prérequis externes : 94-la-priere#ouverture-f, 11-inspiration…#ouverture-d, 22-la-patristique#ouverture-l, 03-l-autorite…#ouverture-m, 76-le-ciel…#ouverture-l ; internes : #ouverture-l, #ouverture-d et leçons #i1 à #i9.
+
+Vérifications en ligne : LG 49, 50, 51, 60, 62 (vatican.va) ; CEC 956, 2156, 2683 ; Trente sess. XXV et XXII (papalencyclicals) ; Thomas IIa-IIae q. 83 a. 2, 4, 11, Suppl. q. 72, IIIa q. 26 (newadvent) ; Cyrille, Augustin (Tr. Jn 84, Cité de Dieu VIII, 27, De cura), Jérôme (newadvent) ; inscription de Gentianus (Musées du Vatican). Le reste est paraphrasé ; points de doute dans doutes.md.
+
+Contrôles : verifier.py ne signale plus que de faux tutoiements (citations de prières, inscription de Gentianus, verset) et un faux « rappel de place » (1 Jean 3:2, « nous le verrons ») ; renvois.py ne signale que « plus haut degré / plus haut service » (faux positifs). Passage humaniser fait leçon par leçon (contrastes, chutes, « exactement », « voilà le fond », paragraphe-chute fusionné). Assemblage d'essai réussi (/tmp, hors de redaction/).

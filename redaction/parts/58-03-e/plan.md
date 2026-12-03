@@ -21,3 +21,5 @@ Bilan : 6 exercices croisés.
 Le plan ci-dessus est gardé tel quel. Fichiers : 00-ouverture.html, 01.html … 10.html, 99-bilan.html.
 Prérequis externes prévus : 49-la-redemption.html#ouverture-u (universalité du salut), #ouverture-p (Christ prêtre) ; 54-le-mystere-de-l-eglise.html#ouverture-s ; 21-les-grands-themes-de-l-ecriture.html#ouverture-r ; 68-le-bapteme.html#ouverture-n ; 62-marie-dans-l-eglise.html#ouverture-c ; #ouverture-l, #ouverture-a du même fichier.
 Textes vérifiés (vatican.va, extraits ≤ 120 caractères) : LG 1, 2, 8, 9, 14, 16, 48, 60, 62 ; AG 1, 7 ; GS 22, 45 ; RM 5, 9, 10, 16, 17, 18, 19, 20 ; DI 14, 20, 21, 22 ; CEC 774-776, 780, 846, 848, 851, 1257 ; Mystici Corporis 44 (anglais) ; Thomas III q. 26 a. 1-2.
+
+État : toutes les leçons (01 à 10) et le bilan (99) sont écrits, passés au contrôle et à la relecture humaniser ; réunis dans redaction/58-03-e.html.

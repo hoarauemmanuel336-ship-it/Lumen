@@ -21,4 +21,4 @@ Bilan : 6 exercices croisés.
 
 Règle des liens (3 décembre) : aucun lien ni renvoi hors des <prerequis>, des « Je sais » et des exercices ; pas de renvoi déguisé. Introduction et leçon 1 nettoyées par le second rédacteur.
 Vérifiés en ligne par le second rédacteur : LG 49, 50, 51, 60, 62 (vatican.va) ; CEC 956, 2156, 2683 ; Trente sess. XXV (papalencyclicals) ; Thomas II-II q.83 a.2, a.4, a.11, Suppl. q.72 a.1-3, III q.26 a.1-2 (newadvent) ; Cyrille Cat. myst. V,9 ; Augustin Tr. Jn 84,1, Cité de Dieu VIII,27, De cura 16-20 ; Jérôme c. Vigilance 6 ; inscription de Gentianus (Musées du Vatican) ; Thérèse 17 juillet 1897 (archives du Carmel, en anglais).
-État : 00 et 01 faits ; suite écrite leçon par leçon (02.html…11.html, 99-bilan.html).
+État : terminé ; livré dans redaction/59-03-i.html (11 leçons + bilan).
