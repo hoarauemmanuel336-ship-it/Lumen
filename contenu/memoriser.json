@@ -1889,6 +1889,504 @@
    ]
   },
   {
+   "id": "base-mystere-eglise",
+   "name": {
+    "fr": "Le mystère de l’Église"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-colossiens-1-18",
+     "fr": {
+      "ref": "Colossiens 1:18",
+      "text": "Il est la tête du corps, qui est l'Église ; il est le commencement, le premier-né d'entre les morts, afin d'avoir en tout la primauté."
+     },
+     "note": "Paul compare l’Église à un corps dont le Christ est la tête. Elle reçoit de lui sa vie et son unité, comme le corps les reçoit de la tête (Catéchisme 792)."
+    },
+    {
+     "id": "base-1-corinthiens-12-27",
+     "fr": {
+      "ref": "1 Corinthiens 12:27",
+      "text": "Or vous êtes le corps du Christ et, chacun pour sa part, vous êtes ses membres."
+     },
+     "note": "Paul l’écrit à tous les baptisés de Corinthe, et il vous le dit aussi : chacun est membre du corps du Christ, à sa place et avec ses dons. Le concile Vatican II reprend ce verset pour décrire l’Église entière (*Lumen gentium* 7)."
+    },
+    {
+     "id": "base-actes-9-4",
+     "fr": {
+      "ref": "Actes 9:4",
+      "text": "Tombant à terre, il entendit une voix lui dire : « Saul, Saul, pourquoi me persécutes-tu ? »"
+     },
+     "note": "Saul pourchasse les chrétiens, et Jésus lui demande pourquoi il le persécute, lui. Le Christ fait un avec son Église, la tête avec ses membres, ce que saint Augustin appelait le « Christ total » (Catéchisme 795)."
+    },
+    {
+     "id": "base-1-corinthiens-10-16-17",
+     "fr": {
+      "ref": "1 Corinthiens 10:16-17",
+      "text": "La coupe de bénédiction que nous bénissons n'est-elle pas communion au sang du Christ ? Le pain que nous rompons n'est-il pas communion au corps du Christ ? Puisqu'il y a un seul pain, à plusieurs nous ne sommes qu'un seul corps, car tous nous avons part à ce pain unique."
+     },
+     "note": "Ceux qui communient au pain unique deviennent un seul corps, et le Catéchisme le résume ainsi : « l’Eucharistie fait l’Église » (n. 1396)."
+    },
+    {
+     "id": "base-1-timothee-3-15",
+     "fr": {
+      "ref": "1 Timothée 3:15",
+      "text": "mais si je tarde, tu sauras comment il faut se conduire dans la maison de Dieu, qui est l'Église du Dieu vivant, colonne et soutien de la vérité."
+     },
+     "note": "Paul appelle l’Église la maison de Dieu, où vit sa famille, une des images bibliques que le Catéchisme rassemble (n. 756). Il ajoute qu’elle porte la vérité comme une colonne porte un édifice."
+    }
+   ]
+  },
+  {
+   "id": "base-notes-eglise",
+   "name": {
+    "fr": "Les notes de l’Église"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-jean-17-21",
+     "fr": {
+      "ref": "Jean 17:21",
+      "text": "que tous soient un, comme toi, Père, tu es en moi et moi en toi ; qu'eux aussi soient un en nous, pour que le monde croie que tu m'as envoyé."
+     },
+     "note": "La veille de sa mort, Jésus prie pour l’unité de ses disciples et la lie à la foi du monde. Le concile Vatican II en tire que la division des chrétiens est un scandale pour le monde et fait obstacle à l’annonce de l’Évangile (*Unitatis redintegratio* 1)."
+    },
+    {
+     "id": "base-ephesiens-4-5",
+     "fr": {
+      "ref": "Éphésiens 4:5",
+      "text": "Il y a un seul Seigneur, une seule foi, un seul baptême,"
+     },
+     "note": "Paul nomme ce qui unit les chrétiens au même Seigneur. Le Catéchisme range la profession d’une seule foi et la célébration des mêmes sacrements parmi les liens visibles de l’unité de l’Église (n. 815)."
+    },
+    {
+     "id": "base-ephesiens-5-25-27",
+     "fr": {
+      "ref": "Éphésiens 5:25-27",
+      "text": "Maris, aimez votre femme comme le Christ a aimé l'Église : il s'est livré lui-même pour elle, afin de la sanctifier en la purifiant par le bain d'eau que la parole accompagne, pour se la présenter à lui-même resplendissante, sans tache, ni ride, ni rien de tel, mais sainte et irréprochable."
+     },
+     "note": "Le concile Vatican II cite ce passage pour dire l’Église « indéfectiblement sainte » (*Lumen gentium* 39). Sa sainteté lui vient du Christ, qui s’est livré pour elle, et elle la garde alors même qu’elle compte des pécheurs dans son sein."
+    },
+    {
+     "id": "base-matthieu-28-19-20",
+     "fr": {
+      "ref": "Matthieu 28:19-20",
+      "text": "Allez donc ! De toutes les nations faites des disciples : baptisez-les au nom du Père, et du Fils, et de l'Esprit Saint ; apprenez-leur à garder tout ce que je vous ai commandé. Et moi, je suis avec vous tous les jours, jusqu'à la fin du monde. »"
+     },
+     "note": "Le mot « catholique » vient du grec *katholikos*, « universel ». Ce verset en donne les deux sens que retient le Catéchisme : l’Église est envoyée à toutes les nations, et le Christ, présent en elle jusqu’à la fin du monde, lui donne tous les moyens du salut (n. 830-831)."
+    },
+    {
+     "id": "base-ephesiens-2-20",
+     "fr": {
+      "ref": "Éphésiens 2:20",
+      "text": "Vous avez été bâtis sur le fondement que sont les apôtres et les prophètes, et le Christ Jésus lui-même est la pierre d'angle."
+     },
+     "note": "Quand vous dites au Credo l’Église « apostolique », vous dites d’abord cela : elle est bâtie sur les apôtres choisis par le Christ et sur leur témoignage (Catéchisme 857). Le Christ en reste la pierre d’angle, qui tient tout l’édifice."
+    }
+   ]
+  },
+  {
+   "id": "base-hierarchie",
+   "name": {
+    "fr": "La constitution hiérarchique de l’Église"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-matthieu-16-18",
+     "fr": {
+      "ref": "Matthieu 16:18",
+      "text": "Et moi, je te le dis : tu es Pierre, et sur cette pierre je bâtirai mon Église ; et les portes du séjour des morts ne l'emporteront pas sur elle."
+     },
+     "note": "Le Christ bâtit son Église sur Pierre, et cette charge passe à ses successeurs, les évêques de Rome (Catéchisme 881-882). Sa promesse assure que l’Église durera jusqu’à la fin des temps."
+    },
+    {
+     "id": "base-luc-22-32",
+     "fr": {
+      "ref": "Luc 22:32",
+      "text": "Mais j'ai prié pour toi, afin que ta foi ne défaille pas ; et toi, quand tu seras revenu, affermis tes frères. »"
+     },
+     "note": "Jésus prie pour la foi de Pierre et le charge d’affermir ses frères. C’est la mission du pape envers les autres évêques et tous les fidèles : les garder dans la même foi."
+    },
+    {
+     "id": "base-jean-21-17",
+     "fr": {
+      "ref": "Jean 21:17",
+      "text": "Il lui dit une troisième fois : « Simon, fils de Jean, as-tu de l'amitié pour moi ? » Pierre fut peiné d'être ainsi interrogé une troisième fois, et il lui répondit : « Seigneur, toi qui sais tout, tu connais mon amitié pour toi. » Jésus lui dit : « Fais paître mes brebis."
+     },
+     "note": "Pierre avait renié Jésus trois fois ; trois fois, il lui redit son attachement, et Jésus lui confie ses brebis. Le pape tient de là sa charge de pasteur de toute l’Église."
+    },
+    {
+     "id": "base-luc-10-16",
+     "fr": {
+      "ref": "Luc 10:16",
+      "text": "Celui qui vous écoute m'écoute, celui qui vous rejette me rejette ; et celui qui me rejette rejette celui qui m'a envoyé. »"
+     },
+     "note": "Le Christ parle par ceux qu’il envoie. Le concile Vatican II applique ce verset aux évêques, successeurs des apôtres : qui les écoute écoute le Christ (*Lumen gentium* 20)."
+    },
+    {
+     "id": "base-actes-20-28",
+     "fr": {
+      "ref": "Actes 20:28",
+      "text": "Veillez sur vous-mêmes et sur tout le troupeau au milieu duquel l'Esprit Saint vous a établis gardiens, pour être les pasteurs de l'Église de Dieu, qu'il s'est acquise par son propre sang."
+     },
+     "note": "Paul rappelle aux anciens d’Éphèse que l’Esprit Saint les a établis « gardiens » du troupeau, en grec *episkopoi*, le mot qui a donné « évêque ». L’Église qu’ils gardent appartient au Christ, qui l’a acquise par son sang."
+    },
+    {
+     "id": "base-2-corinthiens-5-20",
+     "fr": {
+      "ref": "2 Corinthiens 5:20",
+      "text": "Nous sommes donc les ambassadeurs du Christ, et par nous c'est Dieu lui-même qui lance un appel : au nom du Christ, nous vous en supplions, laissez-vous réconcilier avec Dieu."
+     },
+     "note": "Paul se dit ambassadeur du Christ : par sa voix, c’est Dieu qui appelle à la réconciliation. Le Catéchisme cite ce passage pour le ministère du pardon, que le Christ a confié aux apôtres et à leurs successeurs (n. 1442)."
+    },
+    {
+     "id": "base-luc-22-26",
+     "fr": {
+      "ref": "Luc 22:26",
+      "text": "Pour vous, il n'en va pas ainsi : le plus grand parmi vous, qu'il soit comme le plus jeune, et celui qui commande, comme celui qui sert."
+     },
+     "note": "Au soir de la Cène, les Douze se disputent la première place, et Jésus leur répond par ce verset. Dans l’Église, l’autorité se reçoit pour servir, et le pape porte le titre de « serviteur des serviteurs de Dieu »."
+    }
+   ]
+  },
+  {
+   "id": "base-laics-consacres",
+   "name": {
+    "fr": "Laïcs et vie consacrée"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-1-pierre-2-9",
+     "fr": {
+      "ref": "1 Pierre 2:9",
+      "text": "Mais vous, vous êtes une race choisie, un sacerdoce royal, une nation sainte, un peuple que Dieu s'est acquis, pour que vous proclamiez les hauts faits de celui qui vous a appelés des ténèbres à son admirable lumière ;"
+     },
+     "note": "Vous avez reçu ces titres à votre baptême. Le sacerdoce commun des baptisés et le sacerdoce ministériel des prêtres diffèrent par nature, et pas seulement par degré, mais chacun participe à l’unique sacerdoce du Christ (*Lumen gentium* 10)."
+    },
+    {
+     "id": "base-matthieu-5-16",
+     "fr": {
+      "ref": "Matthieu 5:16",
+      "text": "Que votre lumière brille de même aux yeux des hommes : alors, voyant ce que vous faites de bien, ils rendront gloire à votre Père qui est dans les cieux."
+     },
+     "note": "Le concile Vatican II attend des laïcs qu’ils fassent connaître le Christ d’abord par le témoignage de leur vie (*Lumen gentium* 31). Cette lumière brille là où vous vivez, dans votre famille comme dans votre travail."
+    },
+    {
+     "id": "base-matthieu-13-33",
+     "fr": {
+      "ref": "Matthieu 13:33",
+      "text": "Il leur dit encore cette parabole : « Le royaume des cieux est comparable au levain qu'une femme prend et enfouit dans environ quarante litres de farine, jusqu'à ce que toute la pâte lève. »"
+     },
+     "note": "Le levain se perd dans la pâte et la fait lever tout entière. Le concile Vatican II reprend l’image pour les laïcs, appelés à sanctifier le monde de l’intérieur, « à la façon d’un ferment » (*Lumen gentium* 31)."
+    },
+    {
+     "id": "base-matthieu-19-21",
+     "fr": {
+      "ref": "Matthieu 19:21",
+      "text": "Jésus lui répondit : « Si tu veux être parfait, va, vends ce que tu possèdes, donne-le aux pauvres, et tu auras un trésor dans les cieux. Puis viens, suis-moi. »"
+     },
+     "note": "Jésus invite ce jeune homme à quitter ses biens pour le suivre. L’Église y voit le conseil de pauvreté, que les religieux s’engagent à vivre avec la chasteté et l’obéissance (Catéchisme 915)."
+    },
+    {
+     "id": "base-matthieu-19-12",
+     "fr": {
+      "ref": "Matthieu 19:12",
+      "text": "En effet, il y a des eunuques qui le sont de naissance ; il y en a que les hommes ont rendus tels ; et il y en a qui se sont rendus tels eux-mêmes à cause du royaume des cieux. Qui peut comprendre, qu'il comprenne ! »"
+     },
+     "note": "Jésus parle de ceux qui renoncent au mariage « à cause du royaume des cieux », et il prévient que tous ne le comprennent pas. L’Église y fonde le célibat consacré, un don que Dieu fait à certains pour qu’ils se donnent à lui d’un cœur sans partage (Catéchisme 1579 et 1618)."
+    }
+   ]
+  },
+  {
+   "id": "base-eglise-salut",
+   "name": {
+    "fr": "L’Église et le salut"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-actes-4-12",
+     "fr": {
+      "ref": "Actes 4:12",
+      "text": "En nul autre il n'y a de salut ; car, sous le ciel, aucun autre nom n'a été donné aux hommes par lequel nous devions être sauvés. »"
+     },
+     "note": "Pierre le dit devant le Sanhédrin, le grand conseil de Jérusalem. Le Christ est l’unique Sauveur, et tout homme sauvé l’est par lui, même s’il ne le connaît pas."
+    },
+    {
+     "id": "base-1-timothee-2-4",
+     "fr": {
+      "ref": "1 Timothée 2:4",
+      "text": "qui veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité."
+     },
+     "note": "La formule « Hors de l’Église, point de salut » se lit à la lumière de ce verset. Tout salut vient du Christ par l’Église, et Dieu l’offre aussi à ceux qui l’ignorent sans faute de leur part (Catéchisme 846-848)."
+    },
+    {
+     "id": "base-marc-16-15-16",
+     "fr": {
+      "ref": "Marc 16:15-16",
+      "text": "Puis il leur dit : « Allez dans le monde entier, proclamez la Bonne Nouvelle à toute la création. Celui qui croira et sera baptisé sera sauvé ; celui qui refusera de croire sera condamné."
+     },
+     "note": "Le Christ envoie annoncer l’Évangile à toute la création et lie le salut à la foi et au baptême. Le concile Vatican II en tire que l’Église, où l’on entre par le baptême, est nécessaire au salut (*Lumen gentium* 14)."
+    },
+    {
+     "id": "base-actes-10-34-35",
+     "fr": {
+      "ref": "Actes 10:34-35",
+      "text": "Pierre prit alors la parole : « Vraiment, je le comprends : Dieu ne fait pas de différence entre les hommes ; mais, en toute nation, celui qui le craint et pratique la justice lui est agréable."
+     },
+     "note": "Pierre le comprend chez Corneille, un centurion romain : en toute nation, Dieu accueille celui qui le craint et pratique la justice. Le concile Vatican II ouvre sur ce verset son chapitre sur le peuple de Dieu (*Lumen gentium* 9)."
+    },
+    {
+     "id": "base-hebreux-11-6",
+     "fr": {
+      "ref": "Hébreux 11:6",
+      "text": "Or, sans la foi, il est impossible de plaire à Dieu ; car celui qui s'approche de Dieu doit croire qu'il existe et qu'il récompense ceux qui le cherchent."
+     },
+     "note": "Personne ne plaît à Dieu sans la foi. Le concile Vatican II ajoute que Dieu peut y conduire, par des voies connues de lui, ceux qui ignorent l’Évangile sans faute de leur part, et que l’Église garde le devoir de l’annoncer à tous (*Ad gentes* 7)."
+    }
+   ]
+  },
+  {
+   "id": "base-communion-saints",
+   "name": {
+    "fr": "La communion des saints et le culte des saints"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-hebreux-12-1",
+     "fr": {
+      "ref": "Hébreux 12:1",
+      "text": "Nous donc aussi, entourés d'une si grande nuée de témoins, rejetons tout fardeau et le péché qui nous enveloppe si bien, et courons avec persévérance l'épreuve qui nous est proposée,"
+     },
+     "note": "Ces témoins sont les croyants de l’Ancien Testament, d’Abel aux prophètes, dont la lettre aux Hébreux vient de faire l’éloge. Les saints qui vous ont précédés vous entourent ainsi et prennent soin de ceux qui sont encore sur la terre (Catéchisme 2683)."
+    },
+    {
+     "id": "base-1-corinthiens-12-26",
+     "fr": {
+      "ref": "1 Corinthiens 12:26",
+      "text": "Si un membre souffre, tous les membres partagent sa souffrance ; si un membre est à l'honneur, tous partagent sa joie."
+     },
+     "note": "Dans la communion des saints, le moindre de vos actes fait par amour profite à tous, et tout péché nuit à tous (Catéchisme 953)."
+    },
+    {
+     "id": "base-jacques-5-16",
+     "fr": {
+      "ref": "Jacques 5:16",
+      "text": "Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin d'être guéris. La prière du juste, dans sa ferveur, a beaucoup de force."
+     },
+     "note": "La prière d’un juste a de la force auprès de Dieu, et les saints sont des justes arrivés auprès de lui. Ils intercèdent pour nous par le Christ, l’unique médiateur (Catéchisme 956)."
+    },
+    {
+     "id": "base-apocalypse-5-8",
+     "fr": {
+      "ref": "Apocalypse 5:8",
+      "text": "Quand il eut pris le livre, les quatre êtres vivants et les vingt-quatre Anciens se prosternèrent devant l'Agneau, chacun tenant une harpe et des coupes d'or pleines de parfums, qui sont les prières des saints."
+     },
+     "note": "Dans le ciel, les Anciens présentent à l’Agneau les prières des saints, c’est-à-dire des fidèles. Ceux qui sont auprès de Dieu portent jusqu’à lui la prière de ceux qui sont encore en chemin."
+    },
+    {
+     "id": "base-matthieu-4-10",
+     "fr": {
+      "ref": "Matthieu 4:10",
+      "text": "Alors Jésus lui dit : « Va-t'en, Satan ! Car il est écrit : C'est le Seigneur ton Dieu que tu adoreras, lui seul que tu serviras. »"
+     },
+     "note": "L’adoration, que la tradition appelle latrie, revient à Dieu seul. Les saints reçoivent un culte de vénération, la dulie, et la Vierge Marie une vénération plus haute, l’hyperdulie."
+    },
+    {
+     "id": "base-luc-20-38",
+     "fr": {
+      "ref": "Luc 20:38",
+      "text": "Or Dieu n'est pas le Dieu des morts, mais des vivants ; car tous vivent pour lui. »"
+     },
+     "note": "Jésus parle d’Abraham, d’Isaac et de Jacob, morts depuis des siècles : ils vivent pour Dieu. C’est pourquoi la mort ne rompt pas le lien entre les fidèles de la terre et ceux qui se sont endormis dans le Christ (Catéchisme 955)."
+    }
+   ]
+  },
+  {
+   "id": "base-marie-mere-dieu",
+   "name": {
+    "fr": "Marie, Mère de Dieu"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-luc-1-35",
+     "fr": {
+      "ref": "Luc 1:35",
+      "text": "L'ange lui répondit : « L'Esprit Saint viendra sur toi, et la puissance du Très-Haut te couvrira de son ombre. C'est pourquoi celui qui va naître sera saint, et on l'appellera Fils de Dieu."
+     },
+     "note": "Jésus est conçu par l’œuvre de l’Esprit Saint, sans père humain. Le Catéchisme en tire qu’il n’a que Dieu pour Père et que l’Incarnation vient de la seule initiative de Dieu (n. 503)."
+    },
+    {
+     "id": "base-luc-1-38",
+     "fr": {
+      "ref": "Luc 1:38",
+      "text": "Marie dit alors : « Voici la servante du Seigneur ; qu'il m'advienne selon ta parole. » Et l'ange la quitta."
+     },
+     "note": "Marie donne à Dieu le consentement de sa foi, et vous redites sa réponse à chaque Angélus. Le concile Vatican II dit qu’elle a ainsi coopéré au salut par sa libre foi et son obéissance (*Lumen gentium* 56)."
+    },
+    {
+     "id": "base-luc-1-43",
+     "fr": {
+      "ref": "Luc 1:43",
+      "text": "Comment m'est-il donné que la mère de mon Seigneur vienne jusqu'à moi ?"
+     },
+     "note": "Remplie de l’Esprit Saint, Élisabeth salue Marie comme la mère de son Seigneur, avant même la naissance de Jésus. Marie est mère d’une seule personne, le Fils de Dieu fait homme : c’est pourquoi l’Église l’appelle Mère de Dieu (Catéchisme 495)."
+    },
+    {
+     "id": "base-luc-1-45",
+     "fr": {
+      "ref": "Luc 1:45",
+      "text": "Heureuse celle qui a cru à l'accomplissement des paroles qui lui furent dites de la part du Seigneur ! »"
+     },
+     "note": "Élisabeth loue Marie pour sa foi. Selon le Catéchisme, Marie a vécu l’obéissance de la foi de la façon la plus parfaite, et sa foi n’a pas vacillé, même au pied de la croix (n. 148-149)."
+    },
+    {
+     "id": "base-galates-4-4-5",
+     "fr": {
+      "ref": "Galates 4:4-5",
+      "text": "Mais quand vint la plénitude du temps, Dieu envoya son Fils, né d'une femme, né sujet de la Loi, pour racheter ceux qui étaient sujets de la Loi, afin que nous recevions l'adoption filiale."
+     },
+     "note": "C’est le seul passage des lettres de Paul où paraît la mère de Jésus, sans que son nom soit dit. Le Fils éternel naît d’une femme, si bien que cette femme est vraiment Mère de Dieu."
+    },
+    {
+     "id": "base-matthieu-1-23",
+     "fr": {
+      "ref": "Matthieu 1:23",
+      "text": "« Voici que la Vierge concevra et enfantera un fils ; on lui donnera le nom d'Emmanuel », ce qui se traduit : « Dieu avec nous. »"
+     },
+     "note": "Matthieu lit dans la prophétie d’Isaïe la conception virginale de Jésus. L’Église confesse Marie toujours vierge, avant, pendant et après la naissance de son Fils (Catéchisme 499)."
+    }
+   ]
+  },
+  {
+   "id": "base-immaculee-assomption",
+   "name": {
+    "fr": "Immaculée Conception et Assomption"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-genese-3-15",
+     "fr": {
+      "ref": "Genèse 3:15",
+      "text": "Je mettrai une hostilité entre toi et la femme, entre ta descendance et la sienne : il t'écrasera la tête, et toi, tu le blesseras au talon. »"
+     },
+     "note": "Pie IX s’appuie sur ce verset dans la bulle *Ineffabilis Deus* (1854), qui définit l’Immaculée Conception. L’hostilité entre la femme et le serpent est totale : Marie n’a jamais été sous son pouvoir, pas même un instant."
+    },
+    {
+     "id": "base-luc-1-28",
+     "fr": {
+      "ref": "Luc 1:28",
+      "text": "L'ange entra chez elle et lui dit : « Réjouis-toi, comblée de grâce : le Seigneur est avec toi. »"
+     },
+     "note": "L’ange salue Marie d’un nom nouveau, « comblée de grâce », en grec *kecharitômenè*. L’Église y lit qu’elle a été remplie de grâce dès le premier instant de sa conception (Catéchisme 490-491)."
+    },
+    {
+     "id": "base-luc-1-47",
+     "fr": {
+      "ref": "Luc 1:47",
+      "text": "et mon esprit exulte en Dieu, mon Sauveur,"
+     },
+     "note": "Marie appelle Dieu son Sauveur, car elle aussi a été rachetée. Préservée de tout péché, elle l’a été « en vue des mérites de Jésus-Christ, Sauveur du genre humain », dit Pie IX dans la définition de 1854."
+    },
+    {
+     "id": "base-luc-1-49",
+     "fr": {
+      "ref": "Luc 1:49",
+      "text": "car le Puissant a fait pour moi de grandes choses. Saint est son nom,"
+     },
+     "note": "L’Église lit le Magnificat à la messe du 15 août. Parmi les grandes choses que Dieu a faites pour Marie, l’Assomption est la dernière : au terme de sa vie terrestre, elle est élevée en corps et en âme à la gloire du ciel."
+    },
+    {
+     "id": "base-apocalypse-12-1",
+     "fr": {
+      "ref": "Apocalypse 12:1",
+      "text": "Un grand signe apparut dans le ciel : une femme, enveloppée du soleil, la lune sous ses pieds, et sur la tête une couronne de douze étoiles."
+     },
+     "note": "Ce verset est lu à la messe du jour de l’Assomption. L’Église voit dans cette femme Marie élevée dans la gloire, et en elle l’image de l’Église elle-même."
+    }
+   ]
+  },
+  {
+   "id": "base-marie-eglise",
+   "name": {
+    "fr": "Marie dans l’Église"
+   },
+   "bloc": "L’Église et la Vierge Marie",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-jean-19-26-27",
+     "fr": {
+      "ref": "Jean 19:26-27",
+      "text": "Voyant sa mère, et près d'elle le disciple qu'il aimait, Jésus dit à sa mère : « Femme, voici ton fils. » Puis il dit au disciple : « Voici ta mère. » Et à partir de cette heure-là, le disciple la prit chez lui."
+     },
+     "note": "Du haut de la croix, Jésus donne sa mère au disciple qu’il aimait, et en lui à tous ses disciples. L’Église y lit la maternité spirituelle de Marie envers chacun de vous (Catéchisme 964)."
+    },
+    {
+     "id": "base-actes-1-14",
+     "fr": {
+      "ref": "Actes 1:14",
+      "text": "Tous, d'un même cœur, étaient assidus à la prière, avec quelques femmes, avec Marie mère de Jésus, et avec ses frères."
+     },
+     "note": "Marie prie avec les apôtres en attendant l’Esprit Saint. Le concile Vatican II la montre ainsi au cœur de l’Église naissante, implorant le don de l’Esprit (*Lumen gentium* 59)."
+    },
+    {
+     "id": "base-luc-2-35",
+     "fr": {
+      "ref": "Luc 2:35",
+      "text": "et toi-même, une épée te transpercera l'âme. Ainsi se révéleront les pensées cachées de bien des cœurs. »"
+     },
+     "note": "Siméon annonce à Marie l’épée de douleur. Au pied de la croix, elle s’unit au sacrifice de son Fils et coopère d’une manière unique à l’œuvre du salut (*Lumen gentium* 58 et 61)."
+    },
+    {
+     "id": "base-1-timothee-2-5-6",
+     "fr": {
+      "ref": "1 Timothée 2:5-6",
+      "text": "Car il y a un seul Dieu, et un seul médiateur entre Dieu et les hommes : un homme, le Christ Jésus, qui s'est donné lui-même en rançon pour tous. Tel est le témoignage rendu au temps voulu,"
+     },
+     "note": "Le Christ est l’unique médiateur. Le concile Vatican II précise que le rôle maternel de Marie ne diminue en rien cette médiation unique et qu’il « en manifeste au contraire la vertu » (*Lumen gentium* 60)."
+    },
+    {
+     "id": "base-jean-2-5",
+     "fr": {
+      "ref": "Jean 2:5",
+      "text": "Sa mère dit aux serviteurs : « Faites tout ce qu'il vous dira. »"
+     },
+     "note": "Ce sont les dernières paroles de Marie que rapportent les Évangiles, et elles vous sont adressées aussi : Marie conduit toujours à son Fils."
+    },
+    {
+     "id": "base-luc-1-48",
+     "fr": {
+      "ref": "Luc 1:48",
+      "text": "car il a posé son regard sur son humble servante. Désormais, tous les âges me diront bienheureuse,"
+     },
+     "note": "Marie annonce elle-même la louange que lui rendront toutes les générations. Le concile Vatican II cite ce verset pour fonder le culte que l’Église lui rend (*Lumen gentium* 66)."
+    },
+    {
+     "id": "base-luc-1-42",
+     "fr": {
+      "ref": "Luc 1:42",
+      "text": "Elle poussa un grand cri : « Tu es bénie entre toutes les femmes, et le fruit de ton sein est béni."
+     },
+     "note": "Élisabeth bénit Marie et l’enfant qu’elle porte. Vous dites ses paroles après celles de l’ange dans chaque *Je vous salue Marie*."
+    }
+   ]
+  },
+  {
    "id": "base-liturgie",
    "name": {
     "fr": "Qu’est-ce que la liturgie"
