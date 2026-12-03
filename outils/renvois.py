@@ -12,7 +12,10 @@ MOTS = re.compile(
     r"\b(le|du|au|un|ce) cours (sur|consacré|qui|de la|du|des|«)|\bleçons? \d|\bleçon (précédente|suivante)"
     r"|\((voir|voyez)\b|\bvoir aussi\b|\bvoyez (le|la|les|aussi)\b|\bci-dessus\b|\bci-dessous\b|\bplus (haut|loin)\b"
     r"|\bdéjà (vu|cité|présenté|expliqué|étudié)|\bnous (y )?reviendrons|\bon (l'|le )?verra\b"
-    r"|\bailleurs dans\b|\bautres? cours\b|\bprochaine leçon\b|\bpremier cours\b", re.I)
+    r"|\bailleurs dans\b|\bautres? cours\b|\bprochaine leçon\b|\bpremier cours\b"
+    r"|\bautre domaine\b|\brelève (d'|de la |du |des )(un |une |l')?(autre|théologie|étude|cours|traité)|\bil (nous )?suffit (ici )?de (savoir|retenir)\b"
+    r"|\bici,? (il suffit|retenons|on retiendra|bornons|contentons)|\bsans entrer dans (le|les) détails?\b|\bdépasse (le cadre|notre propos|ce cours|cette leçon)"
+    r"|\bn'est pas (le|notre) (sujet|propos)\b|\b(traité|étudié|exposé|développé)e?s? ailleurs\b|\bpour (ce|notre) (cours|propos)\b", re.I)
 
 def texte(fragment):
     return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', fragment)).strip()

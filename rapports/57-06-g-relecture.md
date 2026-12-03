@@ -65,3 +65,19 @@ Cours relu en entier : introduction, 12 leçons, bilan. 80 exercices. Contrôles
 - La date de 1631 (approbation par Urbain VIII des basiliens ruthènes), donnée comme vérifiée par le rédacteur, n'apparaît pas dans la Catholic Encyclopedia consultée.
 - La date de fondation de Grottaferrata (1004, saint Nil) est la date traditionnelle, non revérifiée en ligne.
 - Les paroles de Basile, de Bruno, d'Angèle Merici et de Vincent de Paul restent données en substance, sans guillemets.
+
+## Renvois retirés (étape 6, § 7 de la consigne d'écriture)
+
+`renvois.py` signalait 37 endroits ; 16 renvois réels retirés, dont 13 liens. Aucun prérequis n'a été ajouté : les cours retirés étaient des « pour aller plus loin », sur lesquels les leçons ne s'appuient pas, et les prérequis déjà en place (conseils évangéliques, formes de vie consacrée, leçons du cours) restent tels quels.
+
+- Introduction : les numéros « (leçon 3) », « (leçon 4) », « La leçon 5 », « Les leçons 6 à 8 », « La leçon 9 », « La leçon 10 » remplacés par des ordinaux (« la cinquième leçon », « les trois suivantes »…), dans la suite qu'annonçait déjà « la première », « la deuxième ». Le paragraphe qui situait le cours dans le parcours des états de vie (liens vers les conseils évangéliques et les formes de vie consacrée) et renvoyait à l'ouverture du premier cours est supprimé.
+- Leçon 2 : renvoi au cours sur Basile de Césarée retiré ; phrase finale renvoyant au cours sur Augustin supprimée ; « la raison de droit vue à la leçon 1 » récrite en rappelant elle-même la décision du IVe concile du Latran (1215).
+- Leçon 3 : paragraphe renvoyant au cours sur saint Benoît supprimé ; phrase renvoyant au cours sur Cluny supprimée ; « objet de la leçon 4 » retiré.
+- Leçon 4 : phrase renvoyant au cours sur Cîteaux et saint Bernard supprimée.
+- Leçon 6 : paragraphe renvoyant au cours sur saint François supprimé.
+- Leçon 7 : renvoi au cours sur le Rosaire remplacé par une définition en une phrase du Rosaire.
+- Leçon 8 : liens vers les cours sur Thérèse d'Avila et Jean de la Croix retirés.
+- Leçon 10 : paragraphe renvoyant au cours sur saint Ignace supprimé.
+- Leçon 11 : « que l'on verra dans les rues de France » (cornette) récrit ; renvoi au cours sur les formes de vie consacrée remplacé par une définition des sociétés de vie apostolique (canon 731 en substance).
+
+Contrôles après correction : `renvois.py` ne signale plus que deux faux positifs (« au cours des siècles », « alla plus loin ») ; `verifier.py`, les trois faux tutoiements de la devise trinitaire ; `liens.py` : 0 lien à revoir.

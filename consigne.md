@@ -101,6 +101,8 @@ Règle du site (documentation/cours.md, « Les renvois et les liens » ; Emmanue
 - vers un sujet d'un autre bloc : la forme donnée dans `/home/claude/eglise/sujets-et-liens.md` (`fichier.html#ouverture-x` s'il est écrit, `#sujet:clé` sinon).
 Les cours existants ne sont pas rouverts pour y poser des liens.
 
+**Pas de renvoi déguisé.** Retirer un renvoi ne veut pas dire le remplacer par une phrase qui signale qu'un sujet est traité ailleurs. Sont interdits : « X appartient à un autre domaine ; ici, il suffit de savoir que… », « ce point relève d'un autre cours », « sans entrer dans le détail, retenons que… », « cela dépasse notre propos », « ce n'est pas le sujet de cette leçon ». Le lecteur ne doit sentir aucune frontière entre les cours : la phrase dit simplement ce qui est vrai et utile ici, comme si le cours était seul au monde. Mauvais : « La grâce sanctifiante relève de la théologie de la grâce ; ici, il suffit de savoir qu'elle rend l'âme sainte. » Bon : « La grâce sanctifiante est le don stable par lequel Dieu rend l'âme sainte et la fait vivre de sa vie. »
+
 Avant de livrer, lancez `python3 /home/claude/eglise/outils/renvois.py /home/claude/eglise/redaction/{code}.html` : il liste les liens et les renvois probables hors des prérequis, des « Je sais… » et des exercices. Retirez chaque vrai renvoi en récrivant la phrase pour qu'elle dise elle-même ce dont elle a besoin (passage par la skill humaniser).
 
 ## 8. Mots clés

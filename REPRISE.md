@@ -14,3 +14,5 @@ Mémoriser : AVANT = bloc suivant dans l'ordre du parcours qui a déjà des vers
 - consigne.md § 7 et consigne-relecture.md étape 6 mis à jour ; outil outils/renvois.py ; ancienne consigne gardée dans consigne-avant-renvois.md.
 - Morale fondamentale et Morale appliquée ont été écrites par une autre session (en ligne le 29 nov.) : il ne reste à faire que ce bloc.
 - Les 10 rédacteurs et 10 relecteurs lancés le 27 nov. ont été coupés par la limite : relancés à neuf.
+- Renvois déguisés interdits (Emmanuel/ami, 3 déc.) : pas de « X appartient à un autre domaine, ici il suffit de savoir que… ». Ajouté à consigne.md § 7, consigne-relecture.md étape 6, et à renvois.py.
+- À FAIRE APRÈS LE BLOC (demandé par l'ami) : corriger TOUS les cours du parcours en ligne où l'autre IA a laissé ce genre de phrase en retirant les renvois (reprise des fichiers par branches demande/…, correction, envoi au coffre, avec « dépose-le »).
