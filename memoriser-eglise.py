@@ -66,7 +66,7 @@ CATEGORIES = [
   ('Hébreux 11:6', "Personne ne plaît à Dieu sans la foi. Le concile Vatican II ajoute que Dieu peut y conduire, par des voies connues de lui, ceux qui ignorent l’Évangile sans faute de leur part, et que l’Église garde le devoir de l’annoncer à tous (*Ad gentes* 7)."),
  ]),
  ('base-communion-saints', 'La communion des saints et le culte des saints', [
-  ('Hébreux 12:1', "Ces témoins sont les croyants du chapitre précédent, d’Abel aux prophètes. Les saints qui vous ont précédés vous entourent ainsi et prennent soin de ceux qui sont encore sur la terre (Catéchisme 2683)."),
+  ('Hébreux 12:1', "Ces témoins sont les croyants de l’Ancien Testament, d’Abel aux prophètes, dont la lettre aux Hébreux vient de faire l’éloge. Les saints qui vous ont précédés vous entourent ainsi et prennent soin de ceux qui sont encore sur la terre (Catéchisme 2683)."),
   ('1 Corinthiens 12:26', "Dans la communion des saints, le moindre de vos actes fait par amour profite à tous, et tout péché nuit à tous (Catéchisme 953)."),
   ('Jacques 5:16', "La prière d’un juste a de la force auprès de Dieu, et les saints sont des justes arrivés auprès de lui. Ils intercèdent pour nous par le Christ, l’unique médiateur (Catéchisme 956)."),
   ('Apocalypse 5:8', "Dans le ciel, les Anciens présentent à l’Agneau les prières des saints, c’est-à-dire des fidèles. Ceux qui sont auprès de Dieu portent jusqu’à lui la prière de ceux qui sont encore en chemin."),
@@ -86,7 +86,7 @@ CATEGORIES = [
   ('Luc 1:28', "L’ange salue Marie d’un nom nouveau, « comblée de grâce », en grec *kecharitômenè*. L’Église y lit qu’elle a été remplie de grâce dès le premier instant de sa conception (Catéchisme 490-491)."),
   ('Luc 1:47', "Marie appelle Dieu son Sauveur, car elle aussi a été rachetée. Préservée de tout péché, elle l’a été « en vue des mérites de Jésus-Christ, Sauveur du genre humain », dit Pie IX dans la définition de 1854."),
   ('Luc 1:49', "L’Église lit le Magnificat à la messe du 15 août. Parmi les grandes choses que Dieu a faites pour Marie, l’Assomption est la dernière : au terme de sa vie terrestre, elle est élevée en corps et en âme à la gloire du ciel."),
-  ('Apocalypse 12:1', "Ce verset ouvre la première lecture de la messe de l’Assomption. L’Église voit dans cette femme Marie élevée dans la gloire, et en elle l’image de l’Église elle-même."),
+  ('Apocalypse 12:1', "Ce verset est lu à la messe du jour de l’Assomption. L’Église voit dans cette femme Marie élevée dans la gloire, et en elle l’image de l’Église elle-même."),
  ]),
  ('base-marie-eglise', 'Marie dans l’Église', [
   ('Jean 19:26-27', "Du haut de la croix, Jésus donne sa mère au disciple qu’il aimait, et en lui à tous ses disciples. L’Église y lit la maternité spirituelle de Marie envers chacun de vous (Catéchisme 964)."),

@@ -17,3 +17,9 @@ Mémoriser : AVANT = bloc suivant dans l'ordre du parcours qui a déjà des vers
 - Renvois déguisés interdits (Emmanuel/ami, 3 déc.) : pas de « X appartient à un autre domaine, ici il suffit de savoir que… ». Ajouté à consigne.md § 7, consigne-relecture.md étape 6, et à renvois.py.
 - À FAIRE APRÈS LE BLOC (demandé par l'ami) : corriger TOUS les cours du parcours en ligne où l'autre IA a laissé ce genre de phrase en retirant les renvois (reprise des fichiers par branches demande/…, correction, envoi au coffre, avec « dépose-le »).
 - À FAIRE APRÈS LE BLOC aussi : corriger le cours en ligne 33-l-eglise-contemporaine (cours v, leçon 10, paragraphe sur le N.B. de la Note explicative préliminaire) : il dit que, sans la communion hiérarchique, la fonction sacramentelle ontologique « peut être exercée » ; le N.B. dit « ne peut être exercée » (exerceri non potest), vérifié sur vatican.va par le relecteur de 54-07-c. (Le consentement du pape au pouvoir du collège est un autre point, LG 22 et Note n. 4, juste dans 56-04-c.)
+
+## 3 décembre, ~18 h
+Bloc entier écrit (61/61) et relu (61/61), avec la règle des liens. Assemblé (54 à 62). 51 versets Mémoriser (memoriser-eglise.py), cours.json (61 sujets), sommaire, nouveautes.html (3 décembre), fabrication propre, 303 liens vers d'autres cours tous valides (prérequis).
+Prêts en local, NON poussés : depot/eglise (f8fa9b9) et envoi/eglise (67248ca, 9 fichiers, empreintes vérifiées). On attend le « dépose-le ».
+Ordre : pousser envoi/eglise, attendre le robot (15 à 25 min), rebaser depot/eglise sur origin/main, pousser sur main.
+Ensuite (demandé par l'ami) : corriger dans tous les cours en ligne les renvois déguisés laissés par l'autre IA, et le N.B. de 33-v.
