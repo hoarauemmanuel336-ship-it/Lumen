@@ -22,3 +22,4 @@ Bilan : 6 exercices croisés.
 * leçons 9-10 écrites
 * leçon 11 écrite
 * leçon 12 écrite
+* TERMINÉ : assemblé, contrôlé, doutes et rapport écrits

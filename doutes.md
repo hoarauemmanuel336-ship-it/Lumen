@@ -70,3 +70,118 @@
 - L10 : dates de l'union roumaine (1700) et de l'Église melkite (1724) arrondies ; numéros 3, 12, 13, 14, 28 et 35 du document de Balamand d'après la version anglaise.
 - L11 : départ de la délégation de Moscou à Ravenne (affaire d'Estonie) ; formule ignatienne « préside dans l'amour » citée au n. 41 ; position du saint-synode de Moscou sur la primauté (décembre 2013) ; désaccord géorgien à Chieti (rapporté par AsiaNews).
 - L12 : réaction de Mgr Chevtchouk à La Havane (résumée) ; paroles de François à Kirill le 16 mars 2022 et entretien au Corriere della Sera (mai 2022) ; mission du cardinal Zuppi (juin 2023) ; quatre diocèses érigés en Russie en 2002 (de mémoire).
+
+## 105-04-u
+- Évagre, Traité de l'oraison : la formule « Si tu es théologien… » est au chapitre 60 (PG, sous le nom de Nil) ou 61 (numérotation de Dysinger/Tugwell) ; le cours dit « 60 ou 61 selon les éditions ». Libellé français de la formule : traduction courante, non tirée d'une édition précise.
+- Balthasar, « Théologie et sainteté » : 1948 (Wort und Wahrheit) et reprise dans Verbum Caro (1960) donnés de mémoire. Les mots « théologie en prière » / « théologie de cabinet » viennent de la traduction anglaise vérifiée (Explorations in Theology I, p. 208 : « theology at prayer », « theology at the desk ») ; « théologie à genoux / assise » présentées comme l'usage français courant, non comme citation de Balthasar.
+- Le « commentateur » qui parle de divorce entre dogmatique objective et spiritualité subjective stérilisées : A. Sicari, Communio (fr.) XIV, 2, 1989, paraphrasé sans guillemets.
+- Ratzinger, homélie des funérailles de Balthasar (1988) : « théologie agenouillée », d'après le même numéro de Communio (non vérifié sur le texte de l'homélie).
+- Léon le Grand, sermon 21 : la suite du passage (temple de l'Esprit par le baptême, prix = sang du Christ) est paraphrasée de mémoire ; « un peu moins d'une centaine de sermons » ; docteur de l'Église en 1754 (Benoît XIV) ; Attila 452, Vandales 455.
+- Augustin, Enchiridion : date vers 421 et plan (foi/Credo, espérance/Notre Père, charité fin des commandements) de mémoire ; idée « pas d'amour sans espérance… ni l'une ni l'autre sans la foi » paraphrasée (Ench. II, 8).
+- Augustin : « Tu nous as faits pour toi… » donné « selon une traduction courante » ; La Trinité s'achevant par une prière (XV, 28, 51) de mémoire.
+- Grégoire de Nazianze, Discours 27, 3 : conditions pour « philosopher sur Dieu » paraphrasées de mémoire ; surnom « le Théologien » partagé avec saint Jean.
+- Denys, Noms divins II, 9 : formule grecque « ou monon mathôn alla kai pathôn ta theia » de mémoire.
+- Thomas d'Aquin : l'anecdote de la « paille » (décembre 1273) rapportée sans date, comme tradition (« on rapporte »).
+- Imitation de Jésus-Christ I, 1 : paraphrasée (raisonner sur la Trinité sans humilité).
+- Martyrs d'Abitène (304) : parole « sans le dimanche nous ne pouvons pas vivre » donnée « selon les Actes de leur martyre ».
+- Catéchisme n. 1085 (mystère pascal qui ne reste pas dans le passé), 236 (theologia / oikonomia), 1966 (loi nouvelle = grâce de l'Esprit), 2761 (Tertullien, « résumé de tout l'Évangile ») : paraphrasés ou cités de mémoire, non revérifiés en ligne ; 2559 vérifié pour le texte, l'attribution à Jean Damascène est de mémoire.
+- Lumen gentium 34 : l'énumération des « offrandes spirituelles » est en partie paraphrasée de mémoire ; la fin (« tout cela devient offrandes spirituelles, agréables à Dieu par Jésus Christ ») vérifiée.
+- Gaudium et spes 22 (« le Fils de Dieu s'est en quelque sorte uni lui-même à tout homme ») : paraphrasé sans guillemets.
+- Veritatis splendor : titre du chap. II recopié tel que sur vatican.va, « Ne vous modelez sur le monde présent » (sans « pas ») ; à confirmer sur l'AAS ou une édition imprimée.
+- Sacramentum caritatis n. 83 : seul l'intitulé « Cohérence eucharistique » est vérifié ; le contenu est résumé.
+- Petit Catéchisme de Luther (1529) : ordre Décalogue, Credo, Notre Père, sacrements, de mémoire.
+- Basile, Traité du Saint-Esprit : la doxologie « avec le Fils, avec l'Esprit Saint » résumée de mémoire.
+- Trente : session VI, chap. 8 (1547) et session XIII (1551), paraphrasés sans guillemets.
+- Antienne O sacrum convivium : traduction française du rédacteur.
+
+## 105-06-t
+- Jean XXIII, discours d'ouverture du 11 oct. 1962 : citations prises dans la traduction française donnée par Benoît XVI (discours à la Curie du 22 déc. 2005, vérifiée sur vatican.va) ; la page française du discours lui-même n'a pas pu être lue.
+- Jean-Paul II, « une foi qui ne devient pas culture… » : texte vérifié dans le discours du 18 mars 1994 au Conseil pontifical de la culture, qui renvoie à un discours du 16 janvier 1982 et à la lettre de fondation du 20 mai 1982 ; l'occasion exacte du discours de janvier 1982 (mouvement d'intellectuels catholiques italiens) n'est pas nommée dans le cours.
+- Lumen fidei 7 : François dit que Benoît XVI avait presque achevé une première rédaction (de mémoire, non revérifié).
+- Lumen fidei 40, « Par eux, une mémoire incarnée est communiquée » : libellé rapporté par l'outil de lecture, qui a corrigé ma première formulation ; à revérifier mot pour mot.
+- Vincent de Lérins, Commonitorium (434) : « eodem sensu eademque sententia » (ch. 23) et le conseil « dire de manière nouvelle sans dire de choses nouvelles » (ch. 22, « cum dicas nove, non dicas nova ») : de mémoire, paraphrasés.
+- Mysterium Ecclesiae 5 (CDF, 1973) et Dei Filius ch. 4 sur le sens des dogmes : paraphrasés de mémoire.
+- Dei Verbum 13 et la « condescendance » (synkatabasis, saint Jean Chrysostome) : de mémoire.
+- Grégoire le Grand, Règle pastorale (vers 591), IIIe partie : « une même exhortation ne convient pas à tous », paraphrase de mémoire.
+- Saint François d'Assise : la phrase « Prêchez l'Évangile… si nécessaire, utilisez des paroles » est dite absente de ses écrits, et la Règle non bullée (1221, ch. 17) demande que tous les frères prêchent par leurs œuvres : de mémoire.
+- Charles de Foucauld, « crier l'Évangile par toute sa vie » ; mort en 1916, canonisé en 2022 : de mémoire.
+- Julien l'Apostat (362), lettre sur la charité des chrétiens envers les pauvres païens ; À Diognète (« ce que l'âme est dans le corps… ») ; Tertullien, Apologétique 39 (« Voyez comme ils s'aiment ») et 18 (« on ne naît pas chrétien, on le devient ») : de mémoire.
+- C. H. Dodd, The Apostolic Preaching and its Developments (1936) : de mémoire.
+- Evangelii gaudium 164 : la phrase disant que le kérygme est « trinitaire » est paraphrasée sans guillemets, non vérifiée mot pour mot.
+- Directoire pour la catéchèse (2020) : dit qu'il demande une catéchèse marquée par le kérygme ; paraphrase prudente, non vérifiée.
+- Gaudium et spes 19 (formes d'athéisme ; part des croyants dans sa genèse) : paraphrasé de mémoire. GS 10, 21, 22, 53, 58, 62 vérifiés.
+- Catéchisme 27 (désir de Dieu inscrit dans le cœur de l'homme) et 171 (l'Église mère qui apprend le langage de la foi) : 171 vérifié ; 27 paraphrasé.
+- Augustin, Confessions I,1 (cœur sans repos) et III,12 (le fils de tant de larmes) ; baptême à Pâques 387 par Ambroise ; mort de Monique à Ostie en 387 : de mémoire.
+- Thérèse de Lisieux et Pranzini (1887, crucifix embrassé trois fois, « mon premier enfant ») ; patronne des missions en 1927 avec François Xavier : de mémoire.
+- Rituel de l'initiation chrétienne des adultes (1972) et ses quatre temps ; remises du Symbole et du Notre Père ; sermons d'Augustin pour la traditio symboli : de mémoire.
+- Pirqé Avot 1:1 (verbes qibbel / masar) et datation de la Mishna vers 200 : de mémoire.
+- Nouvelle traduction française du Missel (Avent 2021, « consubstantiel ») ; « de même nature » auparavant : de mémoire.
+- Benoît XVI, « parvis des gentils » proposé en 2009, premières rencontres à Paris en 2011 : de mémoire.
+- Cyrille et Méthode (863, Moravie, patrons de l'Europe en 1980) ; Matteo Ricci entré en Chine en 1583 : de mémoire.
+- Ut unum sint (1995) : le dialogue comme « échange de dons » (n. 28), paraphrasé de mémoire.
+- Unitatis redintegratio 11, membre de phrase sur un langage « que les frères séparés puissent comprendre » : paraphrasé (le libellé exact n'a pas été obtenu).
+- Dominus Iesus 17 (Églises / communautés ecclésiales) : paraphrasé.
+
+## 103-04-u
+- Leçon 1 : FLM « communion d'Églises » depuis l'assemblée de Curitiba (1990) : de mémoire, non vérifié en ligne (page lutheranworld.org bloquée).
+- Leçon 1 : chiffres FLM (150 Églises, 99 pays, environ 78 millions) d'après le dossier de presse FLM de 2024 ; les Églises d'Éthiopie et de Tanzanie « parmi les plus nombreuses » : de mémoire.
+- Leçon 1 : lecture de la Confession d'Augsbourg en allemand le 25 juin 1530 ; Confutatio lue début août 1530 (3 août) : de mémoire.
+- Leçon 1 : beaucoup d'Églises scandinaves ne reçoivent officiellement que les Symboles, la Confession d'Augsbourg et le Petit Catéchisme : de mémoire.
+- Leçon 2 : déclaration de reconnaissance mutuelle du baptême signée à Magdebourg en 2007 (29 avril, onze Églises) : de mémoire.
+- Leçon 3 : canons 9, 11, 12, 24, 32 de la session VI de Trente paraphrasés de mémoire (pas de texte français officiel consulté).
+- Leçon 3 : dates de la « découverte » de Luther (1513-1518) et préface de 1545 ; « épître de paille » (préface de 1522) : de mémoire.
+- Leçon 4 : formulation de la Formule de Concorde (Épitomé, « unique règle et norme ») paraphrasée ; rapport de Malte § 17 d'après christianunity.va (anglais).
+- Leçon 5 : Apologie XIII (baptême, cène, absolution ; ordination « pourrait être appelée sacrement ») et 2e concile de Lyon (1274) : de mémoire ; « les Églises orthodoxes reconnaissent sept mystères » : énoncé général, le compte de sept s'y est fixé sous influence latine.
+- Leçon 6 : Articles de Smalkalde (« la plus grande et la plus horrible abomination »), Apologie XXIV (deux sortes de sacrifices), canons 1 et 3 de la session XXII : paraphrasés de mémoire.
+- Leçon 6 : contenu du document Le repas du Seigneur (1978) résumé de mémoire.
+- Leçon 7 : ordinations de Wittenberg à partir de 1535 ; rupture au Danemark et en Norvège en 1537 ; Porvoo signée en 1996 ; contenu de Le ministère dans l'Église (1981) et de L'apostolicité de l'Église (2006) résumés de mémoire.
+- Leçon 8 : réserve de Melanchthon aux Articles de Smalkalde (de mémoire, confirmée dans son principe par L'évêque de Rome, 2024) ; texte du dialogue américain sur la primauté daté « début des années 1970 » (1973 selon L'évêque de Rome, souvent cité 1974) ; propositions de L'évêque de Rome (relecture de Vatican I, distinction des responsabilités du pape, synodalité) résumées en partie de mémoire.
+- Leçon 9 : observateurs luthériens à Vatican II (énoncé général) ; dialogue luthéro-catholique des États-Unis depuis 1965 ; Tous sous un seul Christ (1980) résumé de mémoire ; Le baptême et la croissance dans la communion « achevé en 2019 » (christianunity.va indique 2019/2021) ; nouvelle phase désignée « sixième » par la FLM et le Dicastère.
+- Leçon 10 : texte américain sur la justification par la foi (1983) ; étude allemande de 1986 « à la suite de la visite de Jean-Paul II en 1980 » ; § 30 et § 42 de la DCDJ et Annexe 2A, 2C paraphrasés (seuls § 15 et § 41 cités mot pour mot) ; pétition de professeurs protestants allemands en 1998 (nombre non donné).
+- Leçon 11 : anniversaires de 1617, 1817, 1917 caractérisés de mémoire ; déclaration commune du 31 octobre 2017 (existence vérifiée par un titre de press.vatican.va, contenu résumé de mémoire).
+- Leçon 12 : coprésident catholique Mgr Denis Madden (USCCB) ; statut catholique de la Déclaration en chemin (« rendue publique par la Conférence des évêques ») : formulation prudente, réception officielle par le comité des évêques non vérifiée.
+
+## 102-01-l
+- Claudel, conversion à Notre-Dame le 25 décembre 1886 pendant le Magnificat des vêpres, « en un instant mon cœur fut touché et je crus » (Ma conversion, 1913) : de mémoire, rapporté en style indirect dans le cours.
+- Edith Stein : lecture de la Vie de Thérèse d'Avila durant l'été 1921, « C'est la vérité », baptême le 1er janvier 1922, mort à Auschwitz en 1942, canonisation en 1998 : de mémoire (la phrase est rapportée par la tradition, non vérifiée à la source).
+- Malcolm Muggeridge : documentaire sur Mère Teresa en 1969, livre Something Beautiful for God, entrée dans l'Église catholique (1982, non datée dans le cours) : de mémoire.
+- Maximilien Kolbe, mort à Auschwitz en 1941 à la place d'un père de famille : de mémoire.
+- Blondel : naissance à Dijon (1861), ENS, soutenance de L'Action en 1893 (titre complet vérifié), incipit « Oui ou non, la vie humaine a-t-elle un sens, et l'homme a-t-il une destinée ? » cité de mémoire ; Lettre de 1896 ; Histoire et dogme (1904) et le mot « extrinsécisme » : de mémoire.
+- Pascendi : la phrase « répudiant l'immanence comme doctrine, l'emploient néanmoins comme méthode d'apologétique » est vérifiée sur vatican.va ; l'allusion à l'école de Blondel est une lecture d'historiens, présentée comme telle.
+- Saint Augustin, « aimer les hommes, tuer les erreurs » (Contre les lettres de Pétilien), donné en style indirect sans référence précise : de mémoire.
+- Tertullien, Apologétique 50, « le sang des chrétiens est une semence » : de mémoire (formule traditionnelle).
+- Thomas, Somme théologique I, q. 5, a. 4, « pulchra enim dicuntur quae visa placent » : de mémoire (réponse à la 1re objection).
+- Aratos (Phénomènes, début) pour « Nous sommes de sa race », Épiménide pour « en lui nous avons la vie… » (attribution signalée comme discutée), Pausanias sur les autels « aux dieux inconnus » : de mémoire.
+- Grec spermologos, Anastasis prise pour une déesse (hypothèse d'exégètes, présentée comme telle), deisidaimonesterous non cité mais glosé : de mémoire.
+- Naissance de la « théologie fondamentale » dans les facultés allemandes au XIXe siècle, manuels portant les deux noms : formulé sans nom ni date, de mémoire.
+- Robert Bellarmin, Controverses (fin du XVIe siècle) : de mémoire.
+- Concile d'Orange (529) sur le commencement de la foi : de mémoire, présenté sans numéro de canon.
+- Dei Filius ch. 3 (Église « grand et perpétuel motif de crédibilité », liste propagation, sainteté, fécondité, unité, stabilité) et canons 3.3 et 3.5 : paraphrasés d'après la traduction anglaise de papalencyclicals.net ; Dei Filius ch. 2 canon 1 et ch. 4 paraphrasés de mémoire.
+- Romains 12:1, Vulgate « rationabile obsequium » : de mémoire.
+- Jean-Paul II, « nouvelle évangélisation » en 1983 (Haïti), « nouvelle dans son ardeur, ses méthodes, son expression » : de mémoire, paraphrasé.
+- Ratzinger, homélie du 18 avril 2005, « dictature du relativisme » qui ne reconnaît rien comme définitif : de mémoire (seule l'expression est citée).
+- Charles Taylor, A Secular Age (2007), traduit L'Âge séculier : de mémoire.
+- Prince Vladimir et la liturgie de Sainte-Sophie (Chronique des temps passés) : de mémoire, présenté comme récit sans doute embelli.
+- Bach et la signature S.D.G. (Soli Deo gloria) : de mémoire.
+- Exemple de la Genèse et de l'âge de l'univers (13,8 milliards d'années) : chiffre courant, de mémoire.
+
+## 103-03-r
+- Leçon 2 : dates des synodes de l'Église de Perse (410 sous Isaac, 424, 486) et persécution de Shapour II avec le martyre du catholicos Siméon bar Sabbae : de mémoire.
+- Leçon 2 : Alopen à Chang'an en 635, stèle de Xi'an dressée en 781 et retrouvée en 1625 ; Rabban Sauma reçu par le pape et le roi de France en 1287-1288 : de mémoire.
+- Leçon 2 : élection de Yohannan Soulaqa en 1552 et reconnaissance par Jules III en 1553 (Wikipédia donne 1553) ; nombre des victimes de Simele (1933) laissé vague à dessein.
+- Leçon 2 : description du « saint levain » (malka) de l'Église de l'Orient : de mémoire.
+- Leçon 3 : déclarations communes orthodoxes / orthodoxes orientales de 1989 et 1990 (Saint-Bichoï et Chambésy) : de mémoire.
+- Leçon 3 : rejet du prosélytisme dans la déclaration de 1973 (d'après le résumé de CNEWA, page non lue en entier).
+- Leçon 4 : relique de saint Marc remise par Paul VI à Cyrille VI en 1968 ; Chenouda III assigné à résidence de 1981 à 1985 ; liturgie copte accompagnée de cymbales et de triangle ; Église copte catholique « quelques centaines de milliers » : de mémoire.
+- Leçon 5 : patriarches syriaques prenant tous le nom d'Ignace « depuis le Moyen Âge » ; ordination de Jacques Baradée vers 542 avec l'appui de Théodora ; Mor Gabriel fondé à la fin du IVe siècle : de mémoire.
+- Leçon 5 : synode de Diamper (1599), serment de la croix de Coonan à Mattancherry le 3 janvier 1653, Mar Grégorios en 1665, catholicat de 1912, Mar Ivanios en 1930, arrêts de la Cour suprême de 1958, 1995, 2017 (Wikipédia pour 1653, 1665, 1912 et les arrêts) ; liturgie de l'Église Mar Thoma dite « syriaque occidentale réformée ».
+- Leçon 6 : date de 301 (ou 314), alphabet vers 405, premiers mots traduits tirés des Proverbes, rejet de Chalcédoine aux synodes de Dvin au VIe siècle, royaume de Cilicie (1080-1375), retour du catholicossat à Etchmiadzin en 1441, Antélias en 1930, Église arménienne catholique en 1742 : de mémoire.
+- Leçon 6 : ce que dit saint Nersès Chnorhali (une ou deux natures selon le sens des mots) est une paraphrase de mémoire.
+- Leçon 6 : déclarations de 1970 (Vazken Ier) et 1996 (Karékine Ier) citées sans vérification de leur contenu ; églises arméniennes de Paris (rue Jean-Goujon, Sainte-Croix du Marais).
+- Leçon 7 : Frumence consacré par Athanase, monnaies à la croix d'Ézana, Neuf Saints, Timkat le 19 janvier, onze églises de Lalibela, abdication de Susneyos en 1632, arrestation du patriarche Théophilos en 1976 et son exécution : de mémoire. Jeûnes (250 jours, 180 pour les laïcs) et canon de 81 livres : Wikipédia.
+- Leçon 7 : autocéphalie érythréenne (1993 ou 1994 selon les sources), mort d'Abouna Antonios en 2022 (de mémoire), élection d'Abouna Basilios en décembre 2024 (Wikipédia).
+- Leçon 8 : origine apollinariste de la formule de Cyrille, usage de qnoma chez Babaï et chez les syriaques orthodoxes : de mémoire (consensus des manuels). Jean XXIII (11 octobre 1962) et Mysterium Ecclesiae (1973) sont paraphrasés.
+- Leçon 9 : venue de Chenouda III à Rome en 1973 pour le 1 600e anniversaire de la mort d'Athanase (la déclaration ne le dit pas) ; déclaration de 1971 avec Ignace Jacques III paraphrasée d'après sa citation dans celle de 1984 ; règle générale du droit canonique (canon 844 § 3) paraphrasée.
+- Leçon 10 : la déclaration de 1994 est paraphrasée d'après le texte anglais du Vatican ; « ce que son Église a déjà permis » (insertion des paroles de l'institution) : les orientations de 2001 le disent, sans que la date du synode assyrien ait été vérifiée.
+- Leçon 11 : Pro Oriente fondée en 1964 par le cardinal König, formule de Vienne (1971), cinq consultations jusqu'en 1988, consultations syriaques à partir de 1994 : de mémoire. Résumé des documents de 2009 et 2015 : de mémoire. Retrait des délégués coptes en janvier 2024 : d'après Aleteia. Document d'étude L'Évêque de Rome (2024) : de mémoire.
+- Leçon 12 : attentat de la cathédrale syriaque catholique de Bagdad (31 octobre 2010), lettre noun à Mossoul, plus de cent mille fuyards de la plaine de Ninive, otages du Khabour (2015), attentats d'Égypte (1er janvier 2011, décembre 2016, 9 avril 2017), pardon de la veuve du gardien d'Alexandrie, vingt Égyptiens et un Ghanéen en Libye, Haut-Karabakh (plus de cent mille réfugiés, Gandzasar et Dadivank), Œuvre d'Orient fondée en 1856, synode pour le Moyen-Orient (2010), Tertio millennio adveniente 37 paraphrasé : de mémoire. Les chiffres de chrétiens en Irak et en Syrie sont donnés avec prudence.
