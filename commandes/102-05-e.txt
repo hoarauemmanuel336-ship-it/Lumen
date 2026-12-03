@@ -1,0 +1,17 @@
+<sujet cle="apologetique.eglise" titre="Les objections sur l’Église" desc="Répondre avec vérité aux reproches faits à l’Église et à son histoire.">
+<p>Le principe de réponse : la vérité historique, la reconnaissance des fautes, la distinction entre l’Église sainte et ses membres pécheurs</p>
+<p>La demande de pardon de Jean-Paul II (12 mars 2000)</p>
+<p>Le document <i>Mémoire et réconciliation : l’Église et les fautes du passé</i> de la Commission théologique internationale</p>
+<p>Les croisades : le pèlerinage armé, le contexte de l’expansion musulmane, et les fautes reconnues, dont le sac de Constantinople (1204)</p>
+<p>L’Inquisition : sa procédure, les chiffres établis par les historiens, et la distinction entre Inquisition médiévale, espagnole et romaine</p>
+<p>L’affaire Galilée : ce qui fut condamné en 1633, ce qui ne l’était pas, et le discours de Jean-Paul II du 31 octobre 1992</p>
+<p>Les guerres de religion</p>
+<p>La conquête des Amériques et l’évangélisation</p>
+<p>L’esclavage</p>
+<p>Pie XII et la Shoah</p>
+<p>Les abus sexuels dans l’Église</p>
+<p>La richesse de l’Église</p>
+<p>La place des femmes dans l’Église</p>
+<p>L’objection « Jésus oui, l’Église non »</p>
+<p>L’objection de l’Église qui aurait trahi l’Évangile (la thèse de la « grande apostasie »)</p>
+</sujet>

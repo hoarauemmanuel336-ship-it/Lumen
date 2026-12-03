@@ -1,0 +1,13 @@
+<sujet cle="oecumenisme.principes" titre="Les principes de l’œcuménisme" desc="Comment l’Église catholique conçoit le chemin vers l’unité.">
+<p>L’unité voulue : l’unité dans la foi, les sacrements et le gouvernement</p>
+<p>L’unité dans la vérité : le refus de l’irénisme</p>
+<p>La conversion du cœur et la sainteté de vie, âme de l’œcuménisme</p>
+<p>L’<b>œcuménisme spirituel</b> : la prière pour l’unité</p>
+<p>La hiérarchie des vérités (<i>Unitatis redintegratio</i> 11) dans le dialogue</p>
+<p>Le dialogue théologique et ses méthodes</p>
+<p>La purification de la mémoire</p>
+<p>L’échange des dons</p>
+<p>La coopération pratique au service des hommes</p>
+<p>La participation aux sacrements avec d’autres chrétiens : principes et limites</p>
+<p>L’œcuménisme des martyrs, ou « œcuménisme du sang »</p>
+</sujet>

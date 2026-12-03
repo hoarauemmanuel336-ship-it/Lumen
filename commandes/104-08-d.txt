@@ -1,0 +1,14 @@
+<sujet cle="religions.dialogue-annonce" titre="Dialogue et annonce" desc="Comment dialoguer avec les autres religions sans renoncer à annoncer le Christ.">
+<p>Le dialogue interreligieux : définition, but, fondement</p>
+<p>Le document <i>Dialogue et annonce</i> (1991)</p>
+<p>Le dialogue de la vie</p>
+<p>Le dialogue des œuvres</p>
+<p>Le dialogue des échanges théologiques</p>
+<p>Le dialogue de l’expérience religieuse</p>
+<p>La rencontre d’Assise (27 octobre 1986) et sa signification</p>
+<p>Le document <i>Le témoignage chrétien dans un monde multireligieux</i> (2011), règles de conduite pour la mission communes à l’Église catholique et à d’autres chrétiens</p>
+<p>Le refus du relativisme religieux</p>
+<p>Le refus du syncrétisme</p>
+<p>L’annonce comme droit et comme devoir, dans le respect de la liberté religieuse</p>
+<p>Le dialogue et la recherche commune de la paix</p>
+</sujet>

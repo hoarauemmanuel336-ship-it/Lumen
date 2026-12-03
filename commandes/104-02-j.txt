@@ -1,0 +1,14 @@
+<sujet cle="religions.judaisme" titre="Le judaïsme" desc="Le lien unique de l’Église avec le peuple juif.">
+<p>Le judaïsme après la destruction du Temple (70) : la naissance du judaïsme rabbinique</p>
+<p>La Torah écrite et la Torah orale : Mishna et Talmud</p>
+<p>Les courants du judaïsme actuel : orthodoxe, conservateur, libéral</p>
+<p>Le lien spirituel de l’Église avec Israël : l’olivier franc et les branches greffées (Romains 11:16-24)</p>
+<p>La condamnation de l’antisémitisme</p>
+<p>La Commission pour les relations religieuses avec le judaïsme et ses <i>Orientations et suggestions pour l’application de Nostra aetate 4</i> (1974)</p>
+<p>Les <i>Notes pour une correcte présentation des juifs et du judaïsme dans la prédication et la catéchèse</i> (1985)</p>
+<p>La visite de Jean-Paul II à la synagogue de Rome (1986) : les juifs, « nos frères aînés »</p>
+<p>Le document <i>Nous nous souvenons : une réflexion sur la Shoah</i> (1998)</p>
+<p>L’Alliance « jamais révoquée » et le document <i>Les dons et l’appel de Dieu sont irrévocables</i> (2015)</p>
+<p>La question de l’annonce du Christ aux juifs</p>
+<p>Ce qui sépare : la messianité et la divinité de Jésus</p>
+</sujet>

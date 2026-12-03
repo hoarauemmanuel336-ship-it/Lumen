@@ -1,0 +1,14 @@
+<sujet cle="synthese.unite-vie" titre="L’unité du dogme, de la liturgie, de la morale et de la prière" desc="La foi crue, célébrée, vécue et priée : quatre aspects d’une seule vie.">
+<p>Les quatre parties du Catéchisme comme quatre aspects d’un seul mystère</p>
+<p>La foi crue, fondement des trois autres</p>
+<p>La foi célébrée : la liturgie qui actualise le mystère confessé</p>
+<p>La foi vécue : la morale comme réponse à ce que Dieu a fait</p>
+<p>La foi priée : la prière qui rend vivante la relation avec le Dieu confessé</p>
+<p>Le culte spirituel (Romains 12:1) : la vie morale offerte comme une liturgie</p>
+<p>Le dogme qui fonde la morale : « Chrétien, reconnais ta dignité » (saint Léon le Grand)</p>
+<p>La morale enracinée dans la foi selon l’encyclique <i>Veritatis splendor</i> (1993)</p>
+<p>Chez les Pères, la connaissance de Dieu inséparable de la prière</p>
+<p>La séparation moderne entre théologie et sainteté, et sa critique (Hans Urs von Balthasar)</p>
+<p>L’eucharistie, « source et sommet de toute la vie chrétienne » (<i>Lumen gentium</i> 11), lieu de l’unité des quatre</p>
+<p>Les vertus théologales qui unifient la vie chrétienne</p>
+</sujet>

@@ -1,0 +1,10 @@
+<sujet cle="oecumenisme.textes" titre="Les textes de l’œcuménisme catholique" desc="Les documents qui fondent et orientent l’engagement œcuménique de l’Église.">
+<p>Le décret <i>Unitatis redintegratio</i> (21 novembre 1964) : ses trois chapitres</p>
+<p>La reconnaissance des éléments de sanctification et de vérité hors de l’Église catholique (<i>Lumen gentium</i> 8 et 15)</p>
+<p>Le Directoire pour l’application des principes et des normes sur l’œcuménisme (1993)</p>
+<p>L’encyclique <i>Ut unum sint</i> de Jean-Paul II (1995)</p>
+<p>L’invitation d’<i>Ut unum sint</i> à chercher une forme d’exercice de la primauté acceptable par tous</p>
+<p>La déclaration <i>Dominus Iesus</i> (2000) et le vocabulaire « Églises » et « communautés ecclésiales »</p>
+<p>Les <i>Réponses à des questions concernant certains aspects de la doctrine de l’Église</i> (2007)</p>
+<p>Le document d’étude <i>L’Évêque de Rome</i> (2024)</p>
+</sujet>

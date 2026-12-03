@@ -1,0 +1,15 @@
+<sujet cle="oecumenisme.lutheriens" titre="Les luthériens" desc="Le dialogue avec les Églises issues de la Réforme de Luther.">
+<p>Les Églises luthériennes : leurs confessions de foi, la Confession d’Augsbourg (1530), la Fédération luthérienne mondiale</p>
+<p>Ce qui unit : le baptême, l’Écriture, les Symboles anciens</p>
+<p>La divergence sur l’autorité de l’Église et le principe de l’Écriture seule</p>
+<p>La divergence sur le sacrifice de la messe</p>
+<p>La divergence sur le ministère ordonné et la succession apostolique</p>
+<p>La divergence sur la papauté</p>
+<p>La commission internationale de dialogue luthéro-catholique (depuis 1967)</p>
+<p>La Déclaration commune sur la doctrine de la justification (1999) : le consensus sur les vérités fondamentales</p>
+<p>Le document <i>Du conflit à la communion</i> (2013)</p>
+<p>La commémoration commune de la Réforme à Lund (2016)</p>
+<p>La <i>Déclaration en chemin : Église, ministère et eucharistie</i> (2015), bilan des accords et des questions ouvertes</p>
+<p>La divergence historique sur la justification par la foi seule et les canons de Trente</p>
+<p>La divergence sur le nombre des sacrements</p>
+</sujet>

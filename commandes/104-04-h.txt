@@ -1,0 +1,15 @@
+<sujet cle="religions.hindouisme" titre="L’hindouisme" desc="Les grandes notions de l’hindouisme et le regard de l’Église.">
+<p>L’hindouisme : une religion sans fondateur, sa diversité</p>
+<p>Les textes sacrés : les Védas, les Upanishad, la <i>Bhagavad-Gîtâ</i></p>
+<p>Le <i>brahman</i> et l’<i>âtman</i></p>
+<p>Le cycle des renaissances (<i>samsâra</i>) et la loi du <i>karma</i></p>
+<p>La délivrance (<i>moksha</i>) et les voies pour l’atteindre</p>
+<p>La dévotion (<i>bhakti</i>) et les divinités</p>
+<p>Ce que l’Église reconnaît : la recherche du mystère divin, l’ascèse, la méditation (<i>Nostra aetate</i> 2)</p>
+<p>Ce qui sépare : le Dieu personnel et créateur, distinct du monde</p>
+<p>Ce qui sépare : l’unique vie terrestre et la résurrection, contre la réincarnation</p>
+<p>Ce qui sépare : le salut reçu comme grâce du Christ</p>
+<p>Les chrétiens de saint Thomas, présents en Inde depuis l’Antiquité</p>
+<p>Roberto de Nobili et la rencontre de la culture brahmanique</p>
+<p>Les ashrams chrétiens : Jules Monchanin et Henri Le Saux</p>
+</sujet>

@@ -1,0 +1,19 @@
+<sujet cle="oecumenisme.orthodoxes" titre="Les Églises orthodoxes" desc="Les Églises d’Orient séparées de Rome, les plus proches de l’Église catholique.">
+<p>Les Églises orthodoxes : leur organisation en Églises autocéphales, le patriarcat œcuménique de Constantinople</p>
+<p>La séparation : de 1054 à la prise de Constantinople par les croisés (1204)</p>
+<p>Le concile d’union de Lyon II (1274) et son échec</p>
+<p>Le concile d’union de Florence (1439) et son rejet en Orient</p>
+<p>Ce qui unit : la foi des sept conciles, les sacrements, la succession apostolique, la Vierge Marie</p>
+<p>La divergence sur la primauté de l’évêque de Rome</p>
+<p>La divergence sur le <i>Filioque</i></p>
+<p>La divergence sur le dogme de l’Immaculée Conception</p>
+<p>La divergence sur le purgatoire</p>
+<p>La divergence sur le remariage après divorce et la pratique orthodoxe de l’« économie »</p>
+<p>La rencontre de Paul VI et du patriarche Athénagoras à Jérusalem (1964)</p>
+<p>La levée des anathèmes de 1054 (7 décembre 1965)</p>
+<p>La commission mixte internationale de dialogue théologique (depuis 1980)</p>
+<p>Le document de Balamand (1993) sur l’uniatisme</p>
+<p>Le document de Ravenne (2007) sur la communion, la conciliarité et l’autorité</p>
+<p>Le document de Chieti (2016) sur la synodalité et la primauté au premier millénaire</p>
+<p>Les relations avec le patriarcat de Moscou et la rencontre de La Havane (2016)</p>
+</sujet>

@@ -1,0 +1,18 @@
+<sujet cle="apologetique.apologistes" titre="Les grands apologistes" desc="Ceux qui ont défendu la foi au long de l’histoire.">
+<p>Saint Justin et ses <i>Apologies</i> (vers 150-155)</p>
+<p>Athénagore d’Athènes et sa <i>Supplique au sujet des chrétiens</i></p>
+<p>Tertullien et l’<i>Apologétique</i> (197)</p>
+<p>Origène et le <i>Contre Celse</i></p>
+<p>Saint Augustin et la <i>Cité de Dieu</i></p>
+<p>Saint Thomas d’Aquin et la <i>Somme contre les Gentils</i></p>
+<p>Blaise Pascal et le projet d’apologie inachevé publié sous le titre de <i>Pensées</i> (1670)</p>
+<p>Le pari de Pascal</p>
+<p>La misère et la grandeur de l’homme selon Pascal</p>
+<p>Les trois ordres de Pascal : les corps, les esprits, la charité</p>
+<p>Bossuet et le <i>Discours sur l’histoire universelle</i> (1681)</p>
+<p>Chateaubriand et le <i>Génie du christianisme</i> (1802)</p>
+<p>Saint John Henry Newman et la <i>Grammaire de l’assentiment</i> (1870)</p>
+<p>G. K. Chesterton : <i>Orthodoxie</i> (1908) et <i>L’Homme éternel</i> (1925)</p>
+<p>C. S. Lewis, apologiste anglican lu par les catholiques : <i>Les Fondements du christianisme</i></p>
+<p>Joseph Ratzinger et <i>Foi chrétienne hier et aujourd’hui</i> (1968)</p>
+</sujet>

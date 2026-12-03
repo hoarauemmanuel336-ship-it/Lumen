@@ -1,0 +1,12 @@
+<sujet cle="syn.unite" titre="La hiérarchie des vérités et le centre de la foi" desc="Comment toutes les vérités de foi se tiennent autour d’un centre.">
+<p>La <b>hiérarchie des vérités</b> (<i>Unitatis redintegratio</i> 11) : un ordre selon le lien avec le fondement de la foi</p>
+<p>Ce que la hiérarchie des vérités n’est pas : un tri entre vérités importantes et vérités facultatives</p>
+<p>Le mystère de la Trinité, « mystère central de la foi et de la vie chrétienne » (Catéchisme, n. 234)</p>
+<p>Le Christ, centre de la Révélation et de l’histoire</p>
+<p>Le mystère pascal, cœur de l’œuvre du salut</p>
+<p>Le lien des mystères entre eux et avec la fin dernière de l’homme (<i>Dei Filius</i>, chapitre 4)</p>
+<p>L’<b>analogie de la foi</b> (Romains 12:6, Catéchisme, n. 114) : chaque vérité éclairée par les autres</p>
+<p>Les articles de foi selon saint Thomas : leur répartition entre la divinité et l’humanité du Christ (<i>Somme théologique</i> II-II, q. 1, a. 8)</p>
+<p>Les vérités qui découlent du centre : la création, l’Église, les sacrements, Marie, les fins dernières</p>
+<p>La hiérarchie des vérités au service de l’exposé de la foi et de la catéchèse</p>
+</sujet>

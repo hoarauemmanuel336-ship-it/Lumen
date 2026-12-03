@@ -1,0 +1,22 @@
+<sujet cle="religions.islam" titre="L’islam" desc="Ce que l’Église reconnaît dans l’islam, et ce qui l’en sépare.">
+<p>Les origines de l’islam : Mahomet, La Mecque, l’Hégire (622)</p>
+<p>Le Coran et la Sunna : leur statut pour les musulmans</p>
+<p>La profession de foi (<i>shahada</i>)</p>
+<p>La prière rituelle (<i>salat</i>)</p>
+<p>L’aumône légale (<i>zakat</i>)</p>
+<p>Le jeûne du ramadan (<i>sawm</i>)</p>
+<p>Le pèlerinage à La Mecque (<i>hajj</i>)</p>
+<p>Le sunnisme</p>
+<p>Le chiisme et la question de la succession de Mahomet</p>
+<p>Le soufisme, courant mystique de l’islam</p>
+<p>Ce que l’Église reconnaît : le Dieu unique, créateur, juge, la prière, le jeûne, l’aumône (<i>Nostra aetate</i> 3, <i>Lumen gentium</i> 16)</p>
+<p>Jésus et Marie dans le Coran</p>
+<p>Ce qui sépare : l’unicité divine (arabe <i>tawhîd</i>) comprise contre la Trinité</p>
+<p>Ce qui sépare : le refus de l’Incarnation et de la filiation divine de Jésus</p>
+<p>Ce qui sépare : la négation de la crucifixion (Coran 4:157)</p>
+<p>Ce qui sépare : la révélation comprise comme un livre dicté, et non comme la Parole faite chair</p>
+<p>Le discours de Jean-Paul II aux jeunes musulmans à Casablanca (1985)</p>
+<p>Le discours de Ratisbonne de Benoît XVI (2006) : foi, raison et violence</p>
+<p>La lettre de responsables musulmans <i>Une parole commune entre nous et vous</i> (2007)</p>
+<p>Le <i>Document sur la fraternité humaine</i> d’Abou Dhabi (2019)</p>
+</sujet>

@@ -1,0 +1,14 @@
+<sujet cle="synthese.nature-causes" titre="La foi dans sa nature et dans ses causes" desc="La foi vue d’un seul regard : ce qu’elle est et d’où elle vient.">
+<p>Les quatre causes appliquées à la foi : pourquoi cette lecture donne une vue d’ensemble</p>
+<p>La foi par laquelle on croit et la foi que l’on croit (latin <i>fides qua</i>, <i>fides quae</i>)</p>
+<p>La définition de la foi en Hébreux 11:1 : la substance des biens espérés et la preuve des réalités invisibles</p>
+<p>L’unité de la foi : une seule vertu pour toutes les vérités révélées</p>
+<p>La cause efficiente de la foi : Dieu qui la donne par sa grâce (concile d’Orange, 529 ; Trente)</p>
+<p>La cause instrumentale de la foi : la prédication de l’Église, car la foi naît de l’écoute (Romains 10:17)</p>
+<p>La cause matérielle de la foi : les vérités révélées, résumées dans les articles du Credo</p>
+<p>La cause formelle de la foi : l’autorité de Dieu qui révèle, qui ne peut ni se tromper ni nous tromper (<i>Dei Filius</i>, chapitre 3)</p>
+<p>La cause finale de la foi : la vision de Dieu, la foi « commencement de la vie éternelle » (saint Thomas d’Aquin)</p>
+<p>Le Christ, origine et accomplissement de la foi (Hébreux 12:2), modèle de la confiance filiale</p>
+<p>Pourquoi on ne peut pas choisir parmi les vérités de foi : refuser un seul article, c’est refuser l’autorité de Dieu qui révèle (<i>Somme théologique</i> II-II, q. 5, a. 3)</p>
+<p>La foi de l’Église, mère de notre foi : « je crois », « nous croyons »</p>
+</sujet>

@@ -1,0 +1,12 @@
+<sujet cle="dia.oecumenisme" titre="Ce qu’est l’œcuménisme" desc="Le mouvement pour l’unité des chrétiens, son fondement et son histoire.">
+<p>Le mot <b>œcuménisme</b> (grec <i>oikoumenè</i>, « la terre habitée ») et son sens actuel</p>
+<p>Le fondement : la prière du Christ pour l’unité de ses disciples (Jean 17:21)</p>
+<p>Le scandale de la division au regard de la mission</p>
+<p>La conférence missionnaire d’Édimbourg (1910) et la naissance du mouvement œcuménique</p>
+<p>Le Conseil œcuménique des Églises (1948) et la position catholique</p>
+<p>L’encyclique <i>Mortalium animos</i> de Pie XI (1928)</p>
+<p>L’octave de prière pour l’unité lancée par Paul Wattson (1908)</p>
+<p>L’abbé Paul Couturier et la Semaine de prière pour l’unité des chrétiens, prière pour l’unité « telle que le Christ la veut »</p>
+<p>Le Secrétariat pour l’unité des chrétiens (1960) et le cardinal Bea, devenu Dicastère pour la promotion de l’unité des chrétiens</p>
+<p>L’engagement œcuménique de l’Église catholique depuis Vatican II, « irréversible » (Jean-Paul II)</p>
+</sujet>

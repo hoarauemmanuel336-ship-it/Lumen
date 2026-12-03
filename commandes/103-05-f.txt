@@ -1,0 +1,12 @@
+<sujet cle="oecumenisme.reformes" titre="Les réformés" desc="Le dialogue avec les Églises issues de Calvin et de Zwingli.">
+<p>Les Églises réformées : Calvin, Zwingli, la tradition presbytérienne</p>
+<p>Ce qui unit : le baptême, l’Écriture, la confession du Christ</p>
+<p>La divergence sur la présence eucharistique : la présence spirituelle chez Calvin</p>
+<p>La divergence sur le nombre des sacrements</p>
+<p>La divergence sur le ministère et la constitution de l’Église</p>
+<p>La divergence sur la prédestination</p>
+<p>Le dialogue international avec l’Alliance réformée mondiale, devenue Communion mondiale d’Églises réformées</p>
+<p>L’adhésion des réformés à la Déclaration commune sur la justification (2017)</p>
+<p>La reconnaissance mutuelle du baptême</p>
+<p>Le Groupe des Dombes (fondé en 1937) : dialogue entre catholiques et protestants francophones</p>
+</sujet>

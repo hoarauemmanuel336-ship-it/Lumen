@@ -1,0 +1,12 @@
+<sujet cle="apologetique.dieu" titre="Les objections sur Dieu" desc="Répondre aux principales objections contre l’existence de Dieu et la religion.">
+<p>L’objection de l’absence de preuve : la nature des preuves de l’existence de Dieu</p>
+<p>L’objection scientiste : « la science a rendu Dieu inutile »</p>
+<p>L’objection de l’évolution : création et évolution ne s’opposent pas</p>
+<p>L’objection du <b>mal</b> : si Dieu est bon et tout-puissant, pourquoi le mal ?</p>
+<p>L’objection de la projection : la religion comme invention humaine (Feuerbach, Freud)</p>
+<p>L’objection de la diversité des religions : « toutes se valent ou aucune n’est vraie »</p>
+<p>L’objection morale : la religion source de violence et d’intolérance</p>
+<p>L’objection de la liberté : Dieu rival de l’homme</p>
+<p>L’objection du silence de Dieu</p>
+<p>Le « nouvel athéisme » (Dawkins, Hitchens) et ses arguments</p>
+</sujet>

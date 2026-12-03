@@ -1,0 +1,11 @@
+<sujet cle="dia.religions" titre="La déclaration Nostra aetate" desc="Le texte de Vatican II sur les relations de l’Église avec les religions non chrétiennes.">
+<p>L’origine de la déclaration : Jean XXIII, Jules Isaac, le cardinal Bea</p>
+<p>Les difficultés de la rédaction et le vote du 28 octobre 1965</p>
+<p>Le numéro 1 : l’unité du genre humain et les questions religieuses de l’homme</p>
+<p>Le numéro 2 : les religions diverses, l’hindouisme et le bouddhisme, « rien de ce qui est vrai et saint »</p>
+<p>Le numéro 3 : la religion musulmane</p>
+<p>Le numéro 4 : la religion juive</p>
+<p>Le numéro 5 : la fraternité universelle et le refus de toute discrimination</p>
+<p>La portée de la déclaration : une nouvelle attitude, sans relativisme doctrinal</p>
+<p>Le Secrétariat pour les non-chrétiens (1964), devenu Dicastère pour le dialogue interreligieux</p>
+</sujet>

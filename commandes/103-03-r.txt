@@ -1,0 +1,15 @@
+<sujet cle="oecumenisme.orientales" titre="Les Églises orientales anciennes" desc="Les Églises séparées après les conciles d’Éphèse et de Chalcédoine.">
+<p>L’Église assyrienne de l’Orient, séparée après le concile d’Éphèse (431)</p>
+<p>Les Églises orthodoxes orientales, séparées après le concile de Chalcédoine (451) : leur famille</p>
+<p>L’Église copte orthodoxe d’Égypte</p>
+<p>L’Église syriaque orthodoxe</p>
+<p>L’Église apostolique arménienne</p>
+<p>L’Église orthodoxe éthiopienne et l’Église orthodoxe érythréenne</p>
+<p>L’Église syro-malankare orthodoxe de l’Inde</p>
+<p>La question des formules christologiques : la différence de vocabulaire et la foi commune</p>
+<p>La déclaration commune de Paul VI et du pape copte Shenouda III (1973)</p>
+<p>La déclaration christologique commune de Jean-Paul II et du patriarche Mar Dinkha IV (1994)</p>
+<p>La reconnaissance de l’anaphore d’Addaï et Mari (2001)</p>
+<p>Le dialogue théologique avec les Églises orthodoxes orientales</p>
+<p>Les chrétiens d’Orient aujourd’hui : persécutions et exil</p>
+</sujet>

@@ -1,0 +1,15 @@
+<sujet cle="synthese.credo" titre="Relire le Credo" desc="Le Symbole de foi relu comme le résumé de tout le parcours.">
+<p>Le Credo comme résumé de toute la foi : ce qu’il y a de plus important dans toute l’Écriture rassemblé en peu de mots (saint Cyrille de Jérusalem, cité par le Catéchisme, n. 186)</p>
+<p>La structure trinitaire du Credo et l’ordre de la Révélation</p>
+<p>« Je crois en Dieu » : l’acte de foi et le Dieu unique</p>
+<p>« Le Père tout-puissant, créateur » : la création, la providence, le mystère du mal</p>
+<p>« Et en Jésus-Christ, son Fils unique » : l’Incarnation et la personne du Christ</p>
+<p>« Conçu du Saint-Esprit, né de la Vierge Marie » : Marie dans le mystère du Christ</p>
+<p>« A souffert, est mort, est ressuscité » : la Rédemption et le mystère pascal</p>
+<p>« Il reviendra juger » : les fins dernières</p>
+<p>« Je crois en l’Esprit Saint » : la grâce et la sanctification</p>
+<p>« La sainte Église catholique, la communion des saints » : l’Église et sa vie sacramentelle</p>
+<p>« La rémission des péchés » : le baptême et la pénitence</p>
+<p>« La résurrection de la chair, la vie éternelle » : l’espérance chrétienne</p>
+<p>« Amen » : l’adhésion de toute la personne et le passage du Credo à la vie</p>
+</sujet>

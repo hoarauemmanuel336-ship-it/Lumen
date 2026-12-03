@@ -1,0 +1,15 @@
+<sujet cle="synthese.histoire-salut" titre="L’histoire du salut, fil conducteur de la foi" desc="La foi racontée comme une seule histoire, de la création à la gloire.">
+<p>L’<b>économie</b> du salut (grec <i>oikonomia</i>, « disposition d’une maison ») et sa distinction avec la théologie au sens patristique</p>
+<p>La Révélation par des actions et des paroles intimement liées (<i>Dei Verbum</i> 2)</p>
+<p>La création, premier acte de l’histoire du salut</p>
+<p>La chute et la promesse du salut</p>
+<p>Les alliances, étapes de la pédagogie divine</p>
+<p>Israël, peuple de l’attente</p>
+<p>L’Incarnation, la plénitude des temps (Galates 4:4)</p>
+<p>Le mystère pascal, centre de l’histoire</p>
+<p>La Pentecôte, ouverture du temps de l’Église</p>
+<p>Le temps de l’Église, temps des sacrements et de la mission</p>
+<p>La Parousie et l’accomplissement de toutes choses</p>
+<p>La récapitulation de toutes choses dans le Christ (Éphésiens 1:10) selon saint Irénée</p>
+<p>La <i>narratio</i> de saint Augustin dans le <i>De catechizandis rudibus</i> : exposer la foi comme une histoire</p>
+</sujet>

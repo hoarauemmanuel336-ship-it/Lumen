@@ -1,0 +1,13 @@
+<sujet cle="apologetique.demonstrations" titre="Les trois démonstrations" desc="Le plan classique de l’apologétique : la religion, le christianisme, l’Église catholique.">
+<p>Le plan classique de l’apologétique en trois démonstrations : leur ordre et leur enchaînement</p>
+<p>La <b>démonstration religieuse</b> : l’existence de Dieu, l’âme spirituelle, la possibilité et la convenance d’une révélation</p>
+<p>La <b>démonstration chrétienne</b> : le fait de la révélation en Jésus-Christ, ses miracles, sa Résurrection, l’accomplissement des prophéties</p>
+<p>La <b>démonstration catholique</b> : l’Église fondée par le Christ et reconnaissable à ses notes</p>
+<p>La forme scolastique de ces démonstrations (Garrigou-Lagrange, <i>De revelatione</i>, 1918)</p>
+<p>La critique d’extrinsécisme : des preuves restées extérieures à la vie du croyant</p>
+<p>La critique de rationalisme : la foi présentée comme la conclusion d’un raisonnement</p>
+<p>L’apologétique du signe : la Révélation reconnue à ses signes</p>
+<p>L’apologétique centrée sur la personne du Christ, signe suprême</p>
+<p>L’apologétique du témoignage : la vie des croyants comme signe</p>
+<p>L’argument de l’Église comme « grand et perpétuel motif de crédibilité » (<i>Dei Filius</i>, chapitre 3)</p>
+</sujet>

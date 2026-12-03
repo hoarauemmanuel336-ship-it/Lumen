@@ -1,0 +1,10 @@
+<sujet cle="oecumenisme.vieux-catholiques" titre="Les vieux-catholiques et les autres communautés" desc="Les communautés chrétiennes qui n’entrent pas dans les grandes familles déjà étudiées.">
+<p>L’Église d’Utrecht au XVIIIe siècle et sa séparation de Rome</p>
+<p>L’Union d’Utrecht (1889) : l’Église d’Utrecht et les opposants à Vatican I</p>
+<p>Ce qui unit l’Église catholique aux vieux-catholiques : la succession apostolique et des sacrements valides</p>
+<p>Ce qui les sépare : la primauté et l’infaillibilité du pape, puis l’ordination des femmes</p>
+<p>Le dialogue international catholique et vieux-catholique, depuis 2004</p>
+<p>Les méthodistes, nés du réveil de John Wesley, et leur dialogue avec l’Église catholique</p>
+<p>Les baptistes : le baptême des croyants, l’autonomie des communautés, et leur dialogue avec l’Église catholique</p>
+<p>Les mennonites et les Églises de paix, et le dialogue sur la mémoire des persécutions</p>
+</sujet>

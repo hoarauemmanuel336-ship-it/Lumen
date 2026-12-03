@@ -1,0 +1,15 @@
+<sujet cle="oecumenisme.anglicans" titre="Les anglicans" desc="Le dialogue avec la Communion anglicane.">
+<p>La Communion anglicane : son origine sous Henri VIII, sa diversité interne</p>
+<p>Ce qui unit : la tradition liturgique, l’épiscopat, l’héritage patristique</p>
+<p>La lettre <i>Apostolicae curae</i> de Léon XIII (1896) sur les ordinations anglicanes</p>
+<p>Les conversations de Malines (1921-1926)</p>
+<p>La rencontre de Paul VI et de l’archevêque Michael Ramsey (1966)</p>
+<p>La première Commission internationale anglicane-catholique (ARCIC I, 1970-1981) : ses accords sur l’eucharistie, le ministère et l’autorité</p>
+<p>ARCIC II et le document <i>Marie, grâce et espérance dans le Christ</i> (2005)</p>
+<p>ARCIC III (depuis 2011) : l’Église locale et universelle</p>
+<p>La nouvelle difficulté de l’ordination des femmes à la prêtrise et à l’épiscopat</p>
+<p>Les divergences nouvelles sur les questions morales</p>
+<p>La constitution <i>Anglicanorum coetibus</i> (2009) et les ordinariats personnels</p>
+<p>Saint John Henry Newman, de l’anglicanisme à l’Église catholique</p>
+<p>Les méthodistes, nés de l’anglicanisme avec John Wesley, et leur adhésion à la Déclaration commune sur la justification (2006)</p>
+</sujet>

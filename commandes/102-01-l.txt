@@ -1,0 +1,13 @@
+<sujet cle="dia.apologetique" titre="Ce qu’est l’apologétique" desc="Rendre raison de sa foi, avec douceur et respect.">
+<p>Le mot <b>apologétique</b> (grec <i>apologia</i>, « défense ») : 1 Pierre 3:15</p>
+<p>L’apologétique dans le Nouveau Testament : les discours des Actes, Paul à l’Aréopage</p>
+<p>L’apologétique et la théologie fondamentale : la distinction et le rapport</p>
+<p>Les préambules de la foi (latin <i>praeambula fidei</i>) : les vérités que la raison peut établir avant la foi</p>
+<p>Ce que l’apologétique peut faire : montrer que croire est raisonnable</p>
+<p>Ce que l’apologétique ne peut pas faire : produire la foi, qui est un don de Dieu</p>
+<p>L’esprit de l’apologétique : la vérité dans la charité, avec douceur et respect (1 Pierre 3:16)</p>
+<p>L’apologétique de la beauté : la « voie de la beauté » (latin <i>via pulchritudinis</i>)</p>
+<p>L’apologétique de la sainteté : les saints, argument vivant de la vérité de la foi</p>
+<p>La méthode d’immanence de Maurice Blondel (<i>L’Action</i>, 1893) : partir du désir de l’homme</p>
+<p>L’apologétique dans le contexte actuel : sécularisation, indifférence, pluralisme</p>
+</sujet>

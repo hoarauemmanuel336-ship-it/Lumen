@@ -1,0 +1,11 @@
+<sujet cle="oecumenisme.evangeliques" titre="Les évangéliques et les pentecôtistes" desc="Les communautés chrétiennes les plus nombreuses et les plus récentes.">
+<p>Le mouvement évangélique : ses origines dans les réveils, ses traits (conversion, Bible, croix, engagement)</p>
+<p>Le pentecôtisme : sa naissance au début du XXe siècle, le baptême dans l’Esprit, les charismes</p>
+<p>La croissance des évangéliques et des pentecôtistes dans le monde</p>
+<p>Ce qui unit : la foi au Christ Sauveur, l’amour de l’Écriture, la prière</p>
+<p>Ce qui sépare : l’Église, les sacrements, la Tradition, Marie et les saints</p>
+<p>Le dialogue international catholique-pentecôtiste (depuis 1972)</p>
+<p>Le Renouveau charismatique catholique, né en 1967</p>
+<p>La question du prosélytisme et de la liberté religieuse</p>
+<p>La déclaration <i>Evangelicals and Catholics Together</i> (1994) et les rapprochements aux États-Unis</p>
+</sujet>

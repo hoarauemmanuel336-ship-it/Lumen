@@ -1,0 +1,12 @@
+<sujet cle="religions.semences" titre="Les semences du Verbe" desc="Ce qu’il y a de vrai dans les religions, et le salut de leurs fidèles.">
+<p>Le <i>logos spermatikos</i> (grec, « Verbe semé ») chez saint Justin</p>
+<p>La philosophie comme préparation de l’Évangile chez Clément d’Alexandrie</p>
+<p>La <i>Préparation évangélique</i> d’Eusèbe de Césarée</p>
+<p>Les <b>semences du Verbe</b> dans <i>Ad gentes</i> 11</p>
+<p>Les religions comme préparation à l’Évangile (<i>Lumen gentium</i> 16-17)</p>
+<p>L’action de l’Esprit Saint au-delà des frontières visibles de l’Église</p>
+<p>La valeur des religions selon le document <i>Le christianisme et les religions</i> de la Commission théologique internationale (1997) : des éléments de vérité et de grâce, et non des voies de salut parallèles</p>
+<p>La théologie pluraliste des religions et la « révolution copernicienne » de John Hick</p>
+<p>L’erreur exclusiviste, qui nie tout bien hors de l’Église</p>
+<p>L’erreur pluraliste, qui fait du Christ une voie parmi d’autres</p>
+</sujet>

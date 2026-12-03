@@ -1,0 +1,15 @@
+<sujet cle="syn.transmettre" titre="Transmettre la foi" desc="Savoir exposer et transmettre la foi catholique dans son ensemble.">
+<p>La <b>tradition</b> (grec <i>paradosis</i>) : transmettre ce que l’on a soi-même reçu (1 Corinthiens 15:3)</p>
+<p>Le témoignage de vie, première forme de transmission</p>
+<p>Le <b>kérygme</b> : l’annonce première de la foi en quelques phrases (<i>Evangelii gaudium</i> 164)</p>
+<p>L’ordre de l’exposé : partir de Dieu qui aime et appelle, puis le Christ, puis l’Église et la vie chrétienne</p>
+<p>La distinction entre la substance de la foi et sa formulation (Jean XXIII, discours d’ouverture de Vatican II, 1962)</p>
+<p>L’intégrité de la foi transmise et l’adaptation à celui qui écoute</p>
+<p>Présenter la foi à un novice : par où commencer</p>
+<p>Présenter la foi à un enfant : la famille et la mémoire</p>
+<p>Présenter la foi à un non-croyant : partir des questions humaines</p>
+<p>Présenter la foi à un chrétien d’une autre confession : partir de ce qui unit</p>
+<p>La transmission de la foi par la mémoire de l’Église et les sacrements (encyclique <i>Lumen fidei</i>, 2013)</p>
+<p>La foi qui devient culture : « une foi qui ne devient pas culture est une foi qui n’est pas pleinement accueillie » (Jean-Paul II, 1982)</p>
+<p>L’Esprit Saint, maître de la transmission, et la prière pour ceux à qui l’on transmet</p>
+</sujet>

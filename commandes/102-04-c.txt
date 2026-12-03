@@ -1,0 +1,13 @@
+<sujet cle="apologetique.christ" titre="Les objections sur le Christ" desc="Répondre aux objections sur l’existence, les Évangiles et la divinité de Jésus.">
+<p>L’objection mythiste : Jésus n’aurait pas existé</p>
+<p>L’objection sur la fiabilité des Évangiles : date, auteurs, transmission du texte</p>
+<p>L’objection des contradictions entre les Évangiles</p>
+<p>L’objection des Évangiles apocryphes : un autre Jésus caché par l’Église</p>
+<p>L’objection contre les miracles : leur possibilité et leur constatation</p>
+<p>L’objection du vol du corps contre la Résurrection</p>
+<p>L’objection de l’hallucination des disciples</p>
+<p>L’objection de la mort apparente</p>
+<p>L’objection de la légende tardive</p>
+<p>L’objection « Jésus, simple sage » et l’argument du trilemme (menteur, fou ou Seigneur)</p>
+<p>L’objection de l’invention de la divinité de Jésus au concile de Nicée</p>
+</sujet>

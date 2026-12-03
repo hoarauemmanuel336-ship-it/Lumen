@@ -1,0 +1,17 @@
+<sujet cle="religions.bouddhisme" titre="Le bouddhisme" desc="L’enseignement du Bouddha et le regard de l’Église.">
+<p>Siddhartha Gautama, le Bouddha : sa vie et son éveil</p>
+<p>Les quatre nobles vérités : pourquoi quatre, et leur enchaînement</p>
+<p>La première vérité : la souffrance (<i>dukkha</i>)</p>
+<p>La deuxième vérité : l’origine de la souffrance, le désir</p>
+<p>La troisième vérité : la cessation de la souffrance</p>
+<p>La quatrième vérité : le noble sentier octuple</p>
+<p>Le <i>nirvâna</i> et la doctrine du non-soi (<i>anattâ</i>)</p>
+<p>Le Theravâda, « doctrine des anciens »</p>
+<p>Le Mahâyâna, « grand véhicule », l’idéal du bodhisattva et le zen</p>
+<p>Le Vajrayâna, bouddhisme tibétain</p>
+<p>Ce que l’Église reconnaît : la conscience de l’insuffisance du monde, la recherche de la libération (<i>Nostra aetate</i> 2)</p>
+<p>Ce qui sépare : l’absence d’un Dieu personnel et créateur</p>
+<p>Ce qui sépare : la personne humaine, unique et appelée à la communion, face au non-soi</p>
+<p>Ce qui sépare : le salut reçu comme grâce, et non obtenu par l’éveil</p>
+<p>La méditation bouddhiste et la prière chrétienne : ce qu’un chrétien peut recevoir et ce qu’il garde</p>
+</sujet>

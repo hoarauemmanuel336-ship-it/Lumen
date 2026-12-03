@@ -1,0 +1,11 @@
+<sujet cle="religions.autres" titre="Les autres religions et les nouveaux mouvements religieux" desc="Les traditions religieuses qui ne relèvent pas des grandes religions déjà étudiées.">
+<p>Les religions traditionnelles d’Afrique et le regard de l’Église (<i>Africae munus</i>, 2011)</p>
+<p>Le confucianisme</p>
+<p>Le taoïsme</p>
+<p>Le shintoïsme</p>
+<p>Le sikhisme</p>
+<p>Le jaïnisme</p>
+<p>Les nouveaux mouvements religieux et les sectes : le rapport du Saint-Siège (1986)</p>
+<p>Le Nouvel Âge et le document <i>Jésus-Christ, le porteur d’eau vive</i> (2003)</p>
+<p>Le discernement chrétien devant ces courants : respect des personnes et clarté de la foi</p>
+</sujet>
