@@ -18,3 +18,5 @@ Leçons :
 9. Des notes liées entre elles : CEC 811 (DS 2888) ; chaque note qualifie les autres ; tableau des déformations ; une seule réalité sous quatre aspects.
 10. Des notes données et à réaliser : CEC 811 fin, CEC 865, CEC 855 ; Apocalypse 19:7-8 ; Éphésiens 4:13 ; 1 Corinthiens 5:7 ; Jean 17:21 ; tâche de chaque note.
 Bilan : 6 exercices croisés.
+
+État : cours terminé le 3 décembre (10 leçons + bilan de 6 exercices), réuni dans redaction/55-01-l.html, contrôles passés, humaniser appliqué.

@@ -1,0 +1,13 @@
+# 58-06-f · La lettre de 1949 et l'affaire Feeney : rapport d'écriture
+
+Reprise : le rédacteur précédent n'avait laissé que plan.md. J'ai gardé son plan en dix leçons (complété dans plan.md) et tout rédigé : 00-ouverture, 01 à 10, 99-bilan, réunis dans redaction/58-06-f.html (223 Ko).
+
+Contenu : 10 leçons, 60 exercices de leçon (6 par leçon) et 6 exercices de bilan ; 44 citations bibliques contrôlées par verifier.py (aucun problème), renvois.py : 0 endroit. Assemblage d'essai réussi (/tmp, non gardé).
+
+Leçons : 1 le père Feeney et le St. Benedict Center · 2 la lecture rigoriste (thèse, arguments les plus forts : Jean 3:5, Marc 16:16, Actes 4:12, Latran IV, Unam sanctam, Florence, Trente, Dei Filius ; part de vérité ; failles : Trente VI ch. 4 et XIV ch. 4, Pie IX 1863, méthode) · 3 crise de 1949 et lettre (décret Cushing du 18 avril, Saint-Office, plénière du 27 juillet, approbation du 28, lettre du 8 août, publication 1949/1952, plan) · 4 autorité (Magistère ordinaire, ni ex cathedra ni privé, LG 25 cité, degrés internes, objections, réception DS/LG 16 note 33/CEC 847) · 5 dogme selon l'Église (infallibile effatum, DV 10, Luc 10:16, 2 Pierre 1:20-21 et 3:16, Dei Filius retourné, CEC 846-847) · 6 précepte et moyen (intrinsèque / institution divine, tableau, deux erreurs) · 7 désir implicite (votum, catéchumènes LG 14, « contenu dans la bonne disposition de l'âme », Corneille, Mystici corporis) · 8 foi surnaturelle et charité parfaite (Hébreux 11:6, Trente VI ch. 8, CTI 1997 n. 66, contrition parfaite, débat sur la foi explicite signalé comme ouvert) · 9 renvoi des jésuites (28 oct. 1949), décret AAS 45 (1953) p. 100 vérifié en latin (4, 12, 13 févr.), peine médicinale, Still River, 1972, groupes actuels, sens de la réconciliation · 10 Humani generis, LG 14 et 16 (citations vérifiées sur vatican.va), changement de vocabulaire (CTI n. 68), CEC 846-848, CTI n. 70, ce qui demeure.
+
+Choix : la lettre n'existant pas en français officiel, elle est partout paraphrasée sans guillemets ; seuls des termes latins courts sont donnés. Degrés d'autorité distingués (dogme, Trente, Magistère ordinaire, discipline). Excommunication présentée pour désobéissance (texte du décret), sans la qualifier d'hérésie. Aucun lien hors des prérequis ; prérequis vers #ouverture-l, -a, -s du même fichier, 68 (baptême de désir), 71 (contrition), 82 (vertus théologales), 04 (acte de foi), 02 (Magistère), 03 (dogme, assentiment, magistère non définitif), 98 (sanctions pénales).
+
+Humaniser : passe faite sur tout le texte (contrastes « pas X mais Y » non nécessaires, formule de clôture répétée « On peut maintenant répondre… » variée ou supprimée, mots fétiches, phrases d'annonce).
+
+Incertitudes : voir doutes.md, section 58-06-f.

@@ -1,0 +1,38 @@
+# Relecture de fond : 54-05-p « L’Église particulière et l’Église universelle »
+
+Cours relu en entier (introduction, 11 leçons, 74 exercices, bilan). Contrôles finaux : `verifier.py` aucun problème ; `liens.py` 0 ; `renvois.py` 1 signalement restant, faux positif (« au cours des temps » dans la citation de *Lumen gentium* 23). Assemblage d’essai réussi (fichier d’essai hors de `redaction/`).
+
+## Corrections de fond (11)
+
+1. **Leçon 3, *Anglicanorum coetibus*** : la citation « juridiquement comparable à un diocèse » ne figure pas dans le texte français du Vatican ; remplacée par « assimilé au plan juridique à un diocèse » (art. I § 3).
+2. **Leçon 3, ordinariat militaire** : le cours taisait que la juridiction de l’ordinaire militaire est propre mais cumulative avec celle de l’évêque diocésain, les fidèles restant membres de leur diocèse (*Spirituali militum curae* IV, vérifié). Ajouté dans la leçon ; le corrigé de l’exercice 6 (ordinariat / prélature personnelle) opposait à tort des fidèles « confiés pour toute leur vie chrétienne » à l’ordinariat à des laïcs gardant leur évêque : récrit avec la juridiction cumulative.
+3. **Leçon 7, Pentecôte chez Ratzinger** : la lecture (les Douze nouvel Israël, « commencement intérieur ») vient de son article de la *FAZ* du 22 décembre 2000 (d’après McDonnell, *Theological Studies* 63, 2002) ; dans *America* (19 novembre 2001) il renvoie les objections exégétiques de Kasper à une conversation personnelle. Le texte le dit désormais.
+4. **Leçon 7, accords** : « Ratzinger admettait la simultanéité » était inexact ; il acceptait, pour l’Église dans l’histoire, la formule de Kasper sur des Églises intérieures l’une à l’autre (« perichoretic »), en disant qu’elle manquait le vrai point. Corrigé.
+5. **Leçon 7, source de l’accord de Kasper** : son adhésion à la « priorité de l’unité intérieure » et son jugement « plutôt spéculatif » viennent de sa lettre à *America* du 26 novembre 2001 ; lettre ajoutée aux repères et nommée dans le texte.
+6. **Leçon 7** : « Tous deux tenaient la Pentecôte pour un événement réel » (texte et corrigé de l’exercice 4) : non vérifiable, et Kasper parle d’une « construction » de Luc ; retiré. « D’autres ont appelé ce rapport une périchorèse » : c’est Kasper lui-même (cité par Ratzinger et McDonnell) ; corrigé. « Il s’étonne qu’on la conteste » : ajusté à ce que dit Ratzinger (vue « évidente » dans la Bible, qu’il ne voit pas réfutée par la théologie biblique).
+7. **Leçon 6, *Communionis notio* 9** : le cours attribuait à la communauté des cent vingt les titres de « représentants de l’unique Église et futurs fondateurs des Églises locales » ; le texte, ambigu, est désormais cité mot pour mot.
+8. **Leçon 2, *portio*** : « beaucoup de commentateurs ont relevé ce choix » (autorité anonyme) et « le concile n’a pas parlé d’une partie » (non vérifié) retirés ; le latin exact *Populi Dei portio* donné ; le Vérifie qui supposait un choix contre « partie » reformulé.
+9. **Leçon 2** : *oikonomos* n’est pas « de la même famille » que *dioikèsis* au sens strict ; « formé lui aussi sur *oikos* ». Date de la réforme des diocèses impériaux nuancée (fin IIIe ou tout début IVe siècle selon les historiens).
+10. **Leçon 4** : Ignace aux Smyrniotes 8 présenté comme « la première » phrase employant « Église catholique » : devenu « le plus ancien texte connu ».
+11. **Leçon 11** : prérequis implicites remplacés par les textes du Magistère eux-mêmes ; la position orthodoxe présentée avec ses auteurs (Afanassieff, Zizioulas) et sans le renvoi vers un autre cours.
+
+## Renvois retirés (28)
+
+Introduction : trois « (leçon n) » et le paragraphe qui situait le cours parmi les autres et renvoyait à l’ouverture du premier cours (3 liens), remplacé par une présentation du cours par lui-même. Leçon 2 : cours sur l’évêque. Leçon 4 : cours sur l’eucharistie, cours sur la catholicité. Leçon 5 : cours sur la collégialité. Leçon 6 : cours « sacrement et communion », lien vers la leçon 7, cours sur le dessein de Dieu. Leçon 8 : cours sur l’assemblée de Jérusalem, cours sur la collégialité suivi d’un renvoi déguisé (« Ici, il suffit de voir… »), cours sur la primauté, « ce qu’on a vu ». Leçon 9 : deux cours (Églises orientales, Code oriental). Leçon 10 : cours sur la paroisse en droit, cours sur le mariage. Leçon 11 : cours sur l’ecclésiologie dans l’histoire, cinq « (leçon n) », cours sur le pape. Chaque phrase dit maintenant elle-même ce dont elle a besoin (définition d’une ligne ou référence au texte du Magistère). Prérequis, exercices et corrigés laissés tels quels.
+
+## Forme (humaniser, 7 retouches)
+
+Fragment « Elle y est. » et contraste en deux temps (L4, présence) ; « La taille ne fait rien à l’affaire. Ce qui fait l’Église, c’est… » (L4) ; chutes « La composition est organique, non arithmétique » (L5), « un état d’attente, non un état normal » (L2), « un seul corps, et non un fragment » (L4) ; « ne se contente pas d’un compromis… autre manière de penser » (L11) ; un faux renvoi « plus loin » (L1). Les nombreux « et non… » restants corrigent des idées fausses que le cours combat réellement (fédération / circonscription) et sont gardés. Vouvoiement, tirets, versets, mentions interdites : rien à signaler.
+
+## Vérifications faites (en ligne)
+
+Mot pour mot (vatican.va, par comparaison) : *Christus Dominus* 11 (français et latin *vere inest et operatur*), 6 ; *Lumen gentium* 23 (cinq passages), 26, 27, 11 ; *Sacrosanctum concilium* 41, 42 ; *Orientalium Ecclesiarum* 2, 3, 4 ; *Evangelii nuntiandi* 62 (quatre passages) ; *Christifideles laici* 26 (quatre passages, date) ; Catéchisme 833, 834 (Ignace, Irénée), 835 (« simple somme ou fédération » est bien le texte français) ; canons 368, 370, 371, 372 § 1-2, 373, 374, 515, 516, 518, 519 ; *Spirituali militum curae* (date, « juridiquement assimilés aux diocèses », juridiction cumulative). *Communionis notio* (page française du Vatican inaccessible) vérifiée sur le PDF de documentacatholicaomnia : n. 9 (antériorité, Pères, cent vingt, « parle toutes les langues », ecclésialité, somme/fédération), 10, 11, 13, 17, notes (Hermas Vis. II, 4 ; II Clem. 14, 2 ; Irénée III, 17 ; Fulgence, Sermon 8 ; discours de Jean-Paul II à la Curie du 20 décembre 1990). Débat Ratzinger-Kasper : *America* (Kasper 23 avril 2001, Ratzinger 19 novembre 2001, lettre de Kasper 26 novembre 2001) et McDonnell 2002 (chronologie, *Stimmen der Zeit* 218, *FAZ* du 22 décembre 2000). Catholic Encyclopedia « Diocese » (Nicée can. 16 *paroikia*, Constantinople I can. 2, sens occidental fin IVe siècle). Saint-Maurice d’Agaune (515, abbaye territoriale, cinq paroisses) ; prélature territoriale de la Mission de France à Pontigny.
+
+## Ce qui reste incertain
+
+- Bismarck (dépêche de 1872 publiée fin 1874), déclaration des évêques allemands début 1875, approbation de Pie IX en mars 1875 : conformes à mes connaissances (DH 3112-3117), non relus en ligne.
+- Conférence de Ratzinger de février 2000 au congrès sur Vatican II : date non revérifiée.
+- Kasper sur l’Église de Jérusalem « à la fois universelle et locale » : attesté par le résumé de McDonnell, non lu dans *Stimmen der Zeit*.
+- Éparchies ukrainienne, arménienne et maronite de Paris et ordinariat des orientaux confié à l’archevêque de Paris ; canon 27 du Code oriental (paraphrase) ; vicariats d’Arabie et préfecture du Sahara occidental : non revérifiés en ligne, conformes à mes connaissances.
+- Nicée can. 16 et *paroikia* : d’après la seule Catholic Encyclopedia.
+- Les comparaisons sur vatican.va passent par l’outil de lecture (pas de téléchargement direct possible : accès refusé par le proxy) ; une page (gcatholic, Mission de France) n’a pas pu être ouverte.
