@@ -33,3 +33,6 @@ Bilan : 6 exercices croisés.
 - 08.html : fait (6 exercices).
 - 09.html : fait (6 exercices).
 - 10.html : fait (6 exercices).
+- 11.html : fait (6 exercices).
+- 99-bilan.html : fait (6 exercices).
+- Réuni dans redaction/102-03-o.html, contrôles passés, humaniser fait, doutes et rapport écrits : TERMINÉ.

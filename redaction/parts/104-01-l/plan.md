@@ -19,4 +19,4 @@ Leçons (00-ouverture.html, 01.html … 11.html, 99-bilan.html) :
 11. Le Secrétariat pour les non-chrétiens (19 mai 1964, Progrediente Concilio), Conseil pontifical (Pastor bonus 1988), Dicastère (Praedicate Evangelium 2022) ; Commission avec les musulmans (1974) ; relations avec le judaïsme confiées au Dicastère pour l'unité ; documents 1984 et 1991 ; messages aux croyants ; préfet actuel.
 Bilan : 6 exercices croisés.
 
-État : toutes les leçons et le bilan écrits ; reste relecture humaniser, contrôles, essai d assemblage.
+État : terminé, livré (11 leçons, 76 exercices) ; contrôles passés.

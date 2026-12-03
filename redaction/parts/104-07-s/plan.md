@@ -1,5 +1,7 @@
 # 104-07-s · Les semences du Verbe (lettre s, fichier 104)
 
+État : TERMINÉ (10 leçons + bilan, assemblé dans redaction/104-07-s.html).
+
 Question centrale : ce qu'il y a de vrai et de bon dans les religions non chrétiennes, d'où cela vient-il, que vaut-il, et cela sauve-t-il leurs fidèles ?
 Obstacles du novice : croire que reconnaître du vrai ailleurs = dire que toutes les religions se valent ; croire à l'inverse que « hors de l'Église » tout est faux ou diabolique ; confondre le salut possible des personnes et la valeur salvifique des religions comme telles ; croire que l'idée des semences du Verbe date de Vatican II ; confondre l'Esprit qui agit partout et des « économies » parallèles ; ignorer le degré d'autorité (foi définie / magistère ordinaire / opinion / débat).
 
