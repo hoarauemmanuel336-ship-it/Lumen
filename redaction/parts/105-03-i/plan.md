@@ -18,3 +18,7 @@ Fichiers : 00-ouverture.html, 01.html … 12.html, 99-bilan.html.
 11. La récapitulation selon saint Irénée — Éph 1:10 (anakephalaiōsis) ; Adversus haereses contre les gnostiques ; Adam/Christ, Ève/Marie ; arbre/croix ; pédagogie ; « la gloire de Dieu, c’est l’homme vivant » ; unité des deux Testaments.
 12. La narratio de saint Augustin — De catechizandis rudibus (vers 400, Deogratias, Carthage) ; narratio depuis « Au commencement » jusqu’au temps présent ; choisir les sommets ; but : la charité (« qu’en écoutant il croie… ») ; joie (hilaritas) ; six âges ; héritage : Catéchisme, catéchèse narrative.
 Bilan : 6 exercices croisés.
+
+## État
+- Écrits et contrôlés : 00-ouverture, 01 à 06. (Mot clé « Pédagogie divine » défini en 05, pas en 02.)
+- Mots clés déjà définis : Économie du salut, Théologie (au sens des Pères), Histoire du salut, Dispensation, Salut (01) ; Actions et paroles de la Révélation, Dabar, Typologie, Temps cyclique (02) ; Création en vue du Christ, Verbe, Sabbat, Image de Dieu, Création nouvelle (03) ; Chute, Protévangile, Péché originel, Nouvelle Ève, Heureuse faute (04) ; Alliance, Pédagogie divine, Messie, Nouvelle alliance, Testament (05) ; Élection d'Israël, Prophète, Exil, Reste d'Israël, Pauvres du Seigneur (06).

@@ -13,7 +13,9 @@ Ouverture : présente le cours, enchaînement des 11 leçons, construction commu
 6. Ce que l'on croit (cause matérielle) — objet matériel : Dieu et ce qui s'y rapporte ; CEC 182 ; foi divine et catholique ; CEC 170 et Thomas q1 a2 ad 2 ; articles : symbolon (CEC 188), CEC 190-191, Thomas q1 a6 et a8 (7+7) ; Rufin ; croissance par explicitation (q1 a7).
 7. Pourquoi l'on croit (cause formelle) — Dei Filius ch. 3 (CEC 156) ; objet formel veritas prima (q1 a1) ; motif vs motifs de crédibilité ; 1 Jn 5:9-10, Jn 3:33, Tt 1:2, Nb 23:19 ; certitude (CEC 157), obscurité ; Jn 4:42.
 8. Une seule foi pour toutes les vérités — Ep 4:4-6 ; q4 a6 ; Augustin (une par ressemblance) ; q1 a7 (même foi des anciens) ; q5 a3 (hérétique : opinion selon sa volonté) ; Jn 6:60-69 ; hairesis ; CIC 751 / CEC 2089 ; Mortalium animos ; UR 11, CEC 90 ; LF 48.
-9. La vision de Dieu, fin de la foi (cause finale) — q4 a1 (inchoatur vita aeterna) ; CEC 163, 184 ; 1 Co 13:12-13 ; 2 Co 5:7 ; 1 Jn 3:2 ; 1 P 1:8-9 ; Jn 17:3 ; Benedictus Deus 1336 ; dialogue du baptême « Que te donne la foi ? La vie éternelle » (CEC 168).
+9. [à faire] La vision de Dieu, fin de la foi (cause finale) — q4 a1 (inchoatur vita aeterna) ; CEC 163, 184 ; 1 Co 13:12-13 ; 2 Co 5:7 ; 1 Jn 3:2 ; 1 P 1:8-9 ; Jn 17:3 ; Benedictus Deus 1336 ; dialogue du baptême « Que te donne la foi ? La vie éternelle » (CEC 168).
 10. Le Christ, origine et accomplissement de la foi — Hé 12:1-3 (archêgos, teleiôtês ; Vulgate auctor, consummator) ; CEC 165 ; Jn 1:18, Mt 11:27 ; Thomas III q7 a3 ; Mystici corporis ; CDF Sobrino 2006 n. 8 ; LF 18 ; confiance filiale : Hé 5:7-8, Lc 23:46, Mt 26:39, Jn 8:29 ; Ga 2:20.
 11. La foi de l'Église, mère de notre foi — CEC 166-169, 181 ; LF 39 ; « Je crois » / « Nous croyons » ; Lc 22:32 ; Ac 2:42 ; 1 Tm 3:15 ; Cyprien ; Fauste de Riez ; « Regarde, Seigneur, la foi de ton Église ».
 Bilan : 6 exercices croisés.
+État : 00 à 08 écrits.
+État : 00 à 10 écrits.

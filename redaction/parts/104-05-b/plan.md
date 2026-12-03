@@ -18,3 +18,4 @@ Douze leçons :
 Bilan : 6 exercices.
 
 État : leçons 00 (ouverture) et 01 à 09 écrites et contrôlées (verifier.py). Reste : 10, 11, 12, 99-bilan, assemblage, humaniser, doutes, rapport.
+État final : toutes les parties écrites, assemblées dans redaction/104-05-b.html, contrôlées, humanisées, assemblage d'essai réussi.
