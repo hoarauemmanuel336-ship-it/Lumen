@@ -29,3 +29,7 @@ Bilan : 6 exercices croisés.
 - 04.html : fait (6 exercices).
 - 05.html : fait (6 exercices).
 - 06.html : fait (6 exercices).
+- 07.html : fait (6 exercices).
+- 08.html : fait (6 exercices).
+- 09.html : fait (6 exercices).
+- 10.html : fait (6 exercices).
