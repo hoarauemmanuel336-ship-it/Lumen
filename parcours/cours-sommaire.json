@@ -327,6 +327,98 @@
    "m": 64
   }
  },
+ "102-l-apologetique.html": {
+  "taille": 3508992,
+  "empreinte": "ada341147d0fef9a70051103c645e4109502cb3f145a2dbb5ecf33fe592e0be2",
+  "cours": {
+   "l": "Ce qu’est l’apologétique",
+   "d": "Les trois démonstrations",
+   "o": "Les objections sur Dieu",
+   "c": "Les objections sur le Christ",
+   "e": "Les objections sur l’Église",
+   "a": "Les grands apologistes"
+  },
+  "sais": {
+   "l": 48,
+   "d": 55,
+   "o": 55,
+   "c": 55,
+   "e": 48,
+   "a": 60
+  }
+ },
+ "103-l-oecumenisme.html": {
+  "taille": 4291189,
+  "empreinte": "d2221e4eb0beb200bd08a2c8c3017b8a14b05fde27363a9dff776720b4270a3a",
+  "cours": {
+   "l": "Ce qu’est l’œcuménisme",
+   "o": "Les Églises orthodoxes",
+   "r": "Les Églises orientales anciennes",
+   "u": "Les luthériens",
+   "f": "Les réformés",
+   "a": "Les anglicans",
+   "e": "Les évangéliques et les pentecôtistes",
+   "v": "Les vieux-catholiques et les autres communautés",
+   "t": "Les textes de l’œcuménisme catholique",
+   "p": "Les principes de l’œcuménisme"
+  },
+  "sais": {
+   "l": 41,
+   "o": 48,
+   "r": 48,
+   "u": 50,
+   "f": 40,
+   "a": 49,
+   "e": 44,
+   "v": 36,
+   "t": 54,
+   "p": 44
+  }
+ },
+ "104-le-dialogue-interreligieux.html": {
+  "taille": 3910984,
+  "empreinte": "71c74b8cb0107b899bf34a47ad0374d3b69d9dfd38d7ce93925c484025dc83bf",
+  "cours": {
+   "l": "La déclaration Nostra aetate",
+   "j": "Le judaïsme",
+   "i": "L’islam",
+   "h": "L’hindouisme",
+   "b": "Le bouddhisme",
+   "n": "Les autres religions et les nouveaux mouvements religieux",
+   "s": "Les semences du Verbe",
+   "d": "Dialogue et annonce"
+  },
+  "sais": {
+   "l": 44,
+   "j": 60,
+   "i": 61,
+   "h": 54,
+   "b": 48,
+   "n": 44,
+   "s": 40,
+   "d": 40
+  }
+ },
+ "105-la-synthese.html": {
+  "taille": 3309814,
+  "empreinte": "4d89da5aa276586730c8fc8e7b7ebcacbfd013ad79813971e5a85c050aae72cf",
+  "cours": {
+   "l": "La foi dans sa nature et dans ses causes",
+   "h": "La hiérarchie des vérités et le centre de la foi",
+   "i": "L’histoire du salut, fil conducteur de la foi",
+   "u": "L’unité du dogme, de la liturgie, de la morale et de la prière",
+   "c": "Relire le Credo",
+   "t": "Transmettre la foi"
+  },
+  "sais": {
+   "l": 44,
+   "h": 39,
+   "i": 48,
+   "u": 48,
+   "c": 60,
+   "t": 48
+  }
+ },
  "11-inspiration-verite-et-canon.html": {
   "taille": 4014760,
   "empreinte": "402e66bb956207173e7f20d381de6eecf5a7769610c8cd8e8d08b86a4a8ecd11",

@@ -4793,6 +4793,294 @@
      "note": "La vérité se dit dans l’amour. La véracité tient ensemble ce qui doit être dit et la manière de le dire, avec discrétion et respect du prochain."
     }
    ]
+  },
+  {
+   "id": "base-apologetique",
+   "name": {
+    "fr": "L’apologétique"
+   },
+   "bloc": "Dialogue et synthèse",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-1-pierre-3-15",
+     "fr": {
+      "ref": "1 Pierre 3:15",
+      "text": "mais sanctifiez dans vos cœurs le Christ, le Seigneur. Soyez toujours prêts à défendre l'espérance qui est en vous, devant quiconque vous en demande raison,"
+     },
+     "note": "Le mot traduit par « défendre » est en grec *apologia*, la plaidoirie de celui qu’on accuse, qui a donné son nom à l’apologétique. Pierre le demande à tous les baptisés, après leur avoir dit de sanctifier le Christ dans leur cœur : la défense de la foi naît de l’adoration."
+    },
+    {
+     "id": "base-1-pierre-3-16",
+     "fr": {
+      "ref": "1 Pierre 3:16",
+      "text": "mais avec douceur et respect, en gardant une bonne conscience, afin que là même où l'on vous calomnie, ceux qui insultent votre belle conduite dans le Christ soient couverts de honte."
+     },
+     "note": "Pierre fixe ici la manière de rendre raison de sa foi : avec douceur et respect. Le grec *prautès*, « douceur », désigne une force maîtrisée, et la manière dont vous répondez fait partie de votre réponse."
+    },
+    {
+     "id": "base-actes-2-32",
+     "fr": {
+      "ref": "Actes 2:32",
+      "text": "Ce Jésus, Dieu l'a ressuscité : nous tous, nous en sommes témoins."
+     },
+     "note": "Le jour de la Pentecôte, Pierre appuie son annonce sur le témoignage des apôtres, qui ont vu le Ressuscité et ont mangé et bu avec lui. La foi au Christ repose sur un fait attesté par des témoins."
+    },
+    {
+     "id": "base-jean-13-35",
+     "fr": {
+      "ref": "Jean 13:35",
+      "text": "À ceci, tous reconnaîtront que vous êtes mes disciples : à l'amour que vous aurez les uns pour les autres. »"
+     },
+     "note": "Jésus fait de l’amour entre ses disciples le signe qui les fera reconnaître. La vie des saints compte ainsi parmi les arguments les plus forts de l’apologétique, et les plus difficiles à réfuter."
+    },
+    {
+     "id": "base-jean-6-44",
+     "fr": {
+      "ref": "Jean 6:44",
+      "text": "Personne ne peut venir à moi si le Père qui m'a envoyé ne l'attire ; et moi, je le ressusciterai au dernier jour."
+     },
+     "note": "Les arguments montrent que croire est raisonnable, mais la foi elle-même est un don du Père, reçu librement. Le premier concile du Vatican condamne l’idée que les raisonnements humains produiraient nécessairement la foi (*Dei Filius*, chapitre 3, canon 5)."
+    },
+    {
+     "id": "base-psaumes-19-2",
+     "fr": {
+      "ref": "Psaumes 19:2",
+      "text": "Les cieux racontent la gloire de Dieu, le firmament révèle l'œuvre de ses mains."
+     },
+     "note": "La beauté du monde parle de Dieu, et des conversions ont commencé par elle, comme celle de Paul Claudel à Notre-Dame de Paris, le jour de Noël 1886. Ce que la science découvre du ciel n’enlève rien à cette gloire, car Dieu est la cause de tout ce qui existe."
+    },
+    {
+     "id": "base-ecclesiaste-3-11",
+     "fr": {
+      "ref": "Ecclésiaste 3:11",
+      "text": "Dieu a fait toute chose belle en son temps ; il a mis aussi dans leur cœur le sens de l'éternité, sans que l'homme puisse pourtant saisir, du début à la fin, l'œuvre que Dieu accomplit."
+     },
+     "note": "Dieu a mis dans le cœur de l’homme un désir que rien de fini ne comble. Saint Augustin le dit au début des *Confessions* : notre cœur est sans repos tant qu’il ne repose pas en Dieu."
+    },
+    {
+     "id": "base-matthieu-7-16",
+     "fr": {
+      "ref": "Matthieu 7:16",
+      "text": "C'est à leurs fruits que vous les reconnaîtrez. Récolte-t-on du raisin sur des épines, ou des figues sur des ronces ?"
+     },
+     "note": "Jésus donne lui-même le critère pour juger une doctrine : ses fruits. Les scandales viennent de chrétiens qui n’ont pas vécu l’Évangile, et les saints de ceux qui l’ont vécu jusqu’au bout."
+    }
+   ]
+  },
+  {
+   "id": "base-oecumenisme",
+   "name": {
+    "fr": "L’œcuménisme"
+   },
+   "bloc": "Dialogue et synthèse",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-jean-17-21",
+     "fr": {
+      "ref": "Jean 17:21",
+      "text": "que tous soient un, comme toi, Père, tu es en moi et moi en toi ; qu'eux aussi soient un en nous, pour que le monde croie que tu m'as envoyé."
+     },
+     "note": "L’unité des chrétiens est un don que Jésus demande au Père, et l’Église le demande avec lui. Le concile Vatican II fait de la conversion du cœur, de la sainteté de vie et de la prière pour l’unité « l’âme de tout l’œcuménisme » (*Unitatis redintegratio* 8)."
+    },
+    {
+     "id": "base-ephesiens-4-3",
+     "fr": {
+      "ref": "Éphésiens 4:3",
+      "text": "en vous efforçant de garder l'unité que donne l'Esprit, par le lien de la paix."
+     },
+     "note": "L’unité vient de l’Esprit Saint, et il revient aux chrétiens de la garder. L’Église catholique croit que cette unité n’a jamais été perdue, mais les hommes à qui ce don est confié peuvent le blesser."
+    },
+    {
+     "id": "base-1-corinthiens-1-13",
+     "fr": {
+      "ref": "1 Corinthiens 1:13",
+      "text": "Le Christ est-il donc divisé ? Est-ce Paul qui a été crucifié pour vous ? Est-ce au nom de Paul que vous avez été baptisés ?"
+     },
+     "note": "À Corinthe, chacun se réclamait déjà d’un apôtre différent. Le concile Vatican II reprend la question de Paul pour dire que la division des chrétiens « s’oppose ouvertement à la volonté du Christ » (*Unitatis redintegratio* 1)."
+    },
+    {
+     "id": "base-1-corinthiens-12-13",
+     "fr": {
+      "ref": "1 Corinthiens 12:13",
+      "text": "Car nous avons tous été baptisés dans un seul Esprit pour former un seul corps, Juifs ou Grecs, esclaves ou hommes libres ; et tous, nous avons été abreuvés d'un seul Esprit."
+     },
+     "note": "Tous ceux qui ont reçu validement le baptême sont membres du même corps du Christ. Le concile Vatican II dit qu’ils se trouvent dans « une certaine communion, bien qu’imparfaite, avec l’Église catholique », qui les reconnaît comme des frères (*Unitatis redintegratio* 3)."
+    },
+    {
+     "id": "base-1-jean-1-10",
+     "fr": {
+      "ref": "1 Jean 1:10",
+      "text": "Si nous disons que nous n'avons pas péché, nous faisons de lui un menteur, et sa parole n'est pas en nous."
+     },
+     "note": "Le concile Vatican II applique cette parole aux fautes contre l’unité. Les catholiques ont eu leur part dans les ruptures, et ils demandent pardon à Dieu et aux frères séparés (*Unitatis redintegratio* 7)."
+    },
+    {
+     "id": "base-matthieu-5-23-24",
+     "fr": {
+      "ref": "Matthieu 5:23-24",
+      "text": "Donc, lorsque tu vas présenter ton offrande à l'autel, si, là, tu te souviens que ton frère a quelque chose contre toi, laisse ton offrande, là, devant l'autel, et va d'abord te réconcilier avec ton frère ; ensuite, reviens présenter ton offrande."
+     },
+     "note": "Le 7 décembre 1965, Paul VI et le patriarche Athénagoras s’appuient sur cette parole pour lever les excommunications échangées en 1054 entre Rome et Constantinople. Pour vous aussi, la réconciliation avec un frère passe avant l’offrande à l’autel."
+    },
+    {
+     "id": "base-jean-10-16",
+     "fr": {
+      "ref": "Jean 10:16",
+      "text": "J'ai encore d'autres brebis, qui ne sont pas de cet enclos ; celles-là aussi, il faut que je les conduise. Elles écouteront ma voix, et il y aura un seul troupeau, un seul berger."
+     },
+     "note": "Jésus veut un seul troupeau sous un seul berger. L’œcuménisme catholique cherche la pleine communion de tous les baptisés dans l’unique Église du Christ, avec la même foi, les mêmes sacrements et le même gouvernement."
+    }
+   ]
+  },
+  {
+   "id": "base-dialogue-interreligieux",
+   "name": {
+    "fr": "Le dialogue interreligieux"
+   },
+   "bloc": "Dialogue et synthèse",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-jean-1-9",
+     "fr": {
+      "ref": "Jean 1:9",
+      "text": "Le Verbe était la vraie lumière, celle qui éclaire tout homme en venant dans le monde."
+     },
+     "note": "Le concile Vatican II dit que les autres religions « reflètent souvent un rayon de la vérité qui illumine tous les hommes » (*Nostra aetate* 2). Ce qu’elles ont de vrai vient de la lumière du Verbe, le Fils de Dieu, même chez ceux qui ne le connaissent pas."
+    },
+    {
+     "id": "base-actes-14-17",
+     "fr": {
+      "ref": "Actes 14:17",
+      "text": "pourtant, il n'a pas cessé de se rendre témoignage par ses bienfaits : du ciel, il vous donne les pluies et les saisons fécondes, il vous comble de nourriture et remplit vos cœurs de joie. »"
+     },
+     "note": "À Lystre, Paul dit à des païens que Dieu ne les a jamais laissés sans témoignage : ses bienfaits leur parlaient déjà de lui. L’Église voit dans le sens religieux des peuples une trace de ce témoignage et une préparation à l’Évangile."
+    },
+    {
+     "id": "base-jean-14-6",
+     "fr": {
+      "ref": "Jean 14:6",
+      "text": "Jésus lui répondit : « Je suis le chemin, la vérité et la vie. Personne ne va au Père sans passer par moi."
+     },
+     "note": "*Nostra aetate* cite cette parole juste après avoir reconnu ce qui est vrai dans les autres religions. L’Église regarde avec respect ce qu’elles enseignent, et elle est tenue d’annoncer sans cesse le Christ, seul chemin vers le Père (*Nostra aetate* 2)."
+    },
+    {
+     "id": "base-jean-4-22",
+     "fr": {
+      "ref": "Jean 4:22",
+      "text": "Vous adorez ce que vous ne connaissez pas ; nous, nous adorons ce que nous connaissons, car le salut vient des Juifs."
+     },
+     "note": "Jésus, juif lui-même, dit à la Samaritaine que le salut vient des Juifs : d’Israël viennent les Écritures, les promesses et le Messie. Le peuple juif n’est donc pas pour l’Église une religion parmi d’autres."
+    },
+    {
+     "id": "base-romains-11-18",
+     "fr": {
+      "ref": "Romains 11:18",
+      "text": "ne va pas te glorifier aux dépens des branches. Si tu te glorifies, sache que ce n'est pas toi qui portes la racine, mais la racine qui te porte."
+     },
+     "note": "Paul compare Israël à un olivier sur lequel les chrétiens venus des nations ont été greffés. Le concile Vatican II reprend l’image : l’Église « se nourrit de la racine de l’olivier franc », si bien qu’aucun chrétien n’a de raison de mépriser le peuple juif (*Nostra aetate* 4)."
+    },
+    {
+     "id": "base-romains-11-29",
+     "fr": {
+      "ref": "Romains 11:29",
+      "text": "Car les dons de Dieu et son appel sont irrévocables."
+     },
+     "note": "La plupart des Juifs n’ont pas reçu l’Évangile, et Dieu n’a pas pour autant repris son élection. Le concile Vatican II le dit avec Paul : les Juifs restent très chers à Dieu, « dont les dons et l’appel sont sans repentance » (*Nostra aetate* 4)."
+    },
+    {
+     "id": "base-ephesiens-2-14",
+     "fr": {
+      "ref": "Éphésiens 2:14",
+      "text": "Car c'est lui qui est notre paix, lui qui des deux peuples n'en a fait qu'un, abattant le mur qui les séparait, la haine."
+     },
+     "note": "Le concile Vatican II cite ce verset en parlant des Juifs et des chrétiens : « le Christ, notre paix, a réconcilié les Juifs et les Gentils par sa croix et en lui-même, des deux, a fait un seul » (*Nostra aetate* 4)."
+    },
+    {
+     "id": "base-actes-17-23",
+     "fr": {
+      "ref": "Actes 17:23",
+      "text": "Car, en parcourant vos sanctuaires, j'ai même trouvé un autel portant cette inscription : Au dieu inconnu. Ce que vous adorez sans le connaître, je viens vous l'annoncer."
+     },
+     "note": "À Athènes, Paul part de ce que ses auditeurs cherchent pour leur annoncer ce qu’ils ignorent. Le dialogue avec les autres religions et l’annonce du Christ vont ainsi ensemble : l’Église écoute, apprend des autres et témoigne de sa foi sans contrainte."
+    }
+   ]
+  },
+  {
+   "id": "base-synthese",
+   "name": {
+    "fr": "La synthèse"
+   },
+   "bloc": "Dialogue et synthèse",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-jean-17-3",
+     "fr": {
+      "ref": "Jean 17:3",
+      "text": "Or, la vie éternelle, c'est qu'ils te connaissent, toi le seul vrai Dieu, et celui que tu as envoyé, Jésus Christ."
+     },
+     "note": "La foi est faite pour la vie éternelle, et Jésus dit en quoi elle consiste : connaître le Père et celui qu’il a envoyé. Ce que vous croyez maintenant sans le voir, vous le verrez alors face à face."
+    },
+    {
+     "id": "base-1-corinthiens-12-3",
+     "fr": {
+      "ref": "1 Corinthiens 12:3",
+      "text": "Aussi je vous le déclare : personne, s'il parle sous l'action de l'Esprit de Dieu, ne dit : « Maudit soit Jésus » ; et nul ne peut dire : « Jésus est Seigneur », sinon sous l'action de l'Esprit Saint."
+     },
+     "note": "Même la plus simple confession de foi suppose l’action de Dieu en celui qui la prononce. La foi est votre réponse libre, et elle est d’abord un don de l’Esprit Saint."
+    },
+    {
+     "id": "base-1-corinthiens-3-11",
+     "fr": {
+      "ref": "1 Corinthiens 3:11",
+      "text": "Car personne ne peut poser un autre fondement que celui qui est déjà là : Jésus Christ."
+     },
+     "note": "Toutes les vérités révélées se croient de la même foi, mais elles n’ont pas toutes le même lien avec le fondement de la foi chrétienne : le concile Vatican II parle d’une « hiérarchie des vérités » (*Unitatis redintegratio* 11). Ce fondement est le Christ, en qui Dieu Père, Fils et Esprit Saint se révèle et se donne."
+    },
+    {
+     "id": "base-ephesiens-1-10",
+     "fr": {
+      "ref": "Éphésiens 1:10",
+      "text": "pour le mener à bien quand les temps seraient accomplis : ramener toutes choses sous un seul chef, le Christ, celles du ciel et celles de la terre."
+     },
+     "note": "Le dessein de Dieu rassemble toute l’histoire dans le Christ. Selon le concile Vatican II, l’Église croit que « la clé, le centre et la fin de toute histoire humaine » se trouve en son Seigneur et Maître (*Gaudium et spes* 10)."
+    },
+    {
+     "id": "base-romains-12-1",
+     "fr": {
+      "ref": "Romains 12:1",
+      "text": "Je vous exhorte donc, frères, par la miséricorde de Dieu, à vous offrir vous-mêmes en sacrifice vivant, saint, agréable à Dieu : c'est là le culte spirituel qui vous convient."
+     },
+     "note": "Paul appelle à faire de toute sa vie une offrande à Dieu, en réponse à sa miséricorde. Le culte rendu à Dieu s’étend ainsi à votre travail et à votre famille."
+    },
+    {
+     "id": "base-1-jean-4-19",
+     "fr": {
+      "ref": "1 Jean 4:19",
+      "text": "Nous, nous aimons, parce que lui nous a aimés le premier."
+     },
+     "note": "Dans la morale chrétienne, l’homme agit parce que Dieu l’a aimé le premier. Changer de vie est la réponse de celui qui est déjà aimé."
+    },
+    {
+     "id": "base-psaumes-78-3-4",
+     "fr": {
+      "ref": "Psaumes 78:3-4",
+      "text": "Ce que nous avons entendu et appris, ce que nos pères nous ont raconté, nous ne le cacherons pas à leurs enfants ; à la génération qui vient, nous dirons les titres de gloire du Seigneur, sa puissance et les merveilles qu'il a faites."
+     },
+     "note": "Israël transmettait sa foi en racontant aux enfants les merveilles de Dieu. Le concile Vatican II demande aux parents d’être, au foyer, « par la parole et par l’exemple », les premiers hérauts de la foi pour leurs enfants (*Lumen gentium* 11)."
+    },
+    {
+     "id": "base-1-corinthiens-15-28",
+     "fr": {
+      "ref": "1 Corinthiens 15:28",
+      "text": "Et lorsque tout lui aura été soumis, alors le Fils lui-même se soumettra à Celui qui lui a tout soumis, afin que Dieu soit tout en tous."
+     },
+     "note": "Paul décrit le terme de l’histoire du salut, la communion parfaite où Dieu sera tout en tous. Le Catéchisme le dit à sa manière : la fin ultime de toute l’œuvre de Dieu est l’entrée des créatures dans l’unité parfaite de la Trinité (n. 260)."
+    }
+   ]
   }
  ]
 }
