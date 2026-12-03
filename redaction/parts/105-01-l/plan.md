@@ -19,3 +19,4 @@ Ouverture : présente le cours, enchaînement des 11 leçons, construction commu
 Bilan : 6 exercices croisés.
 État : 00 à 08 écrits.
 État : 00 à 10 écrits.
+État : 00 à 11 + bilan écrits, assemblés, contrôlés.

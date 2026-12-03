@@ -5,3 +5,4 @@
 - Prompt relecteur : « Lisez en entier /home/claude/dialogue/consigne-relecture.md et suivez-la à la lettre. Votre cours : code {code}. »
 - Mémoriser : BLOC = 'Dialogue et synthèse', AVANT = '' (dernier bloc : à la fin), modèle /home/claude/eglise/memoriser-eglise.py.
 - Dépôt comme pour eglise (sans liens arrière), entrée nouveautes.html, puis « dépose-le ».
+- 3 déc. 22 h : 12 rédacteurs repris après la limite, 8 nouveaux lancés ; restent 103-08-v et 103-09-t.

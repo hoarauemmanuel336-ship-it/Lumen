@@ -20,3 +20,6 @@ Fichiers : 00-ouverture.html, 01.html … 12.html, 99-bilan.html.
 12. « Jésus oui, l'Église non » et la « grande apostasie » : Église voulue par le Christ ; Evangelii nuntiandi 16 ; la thèse restaurationniste (mormons, Témoins de Jéhovah, certains protestants, Constantin) ; réponses : promesses du Christ, continuité historique, Ignace, Irénée ; développement et corruption.
 
 Bilan : 6 exercices croisés.
+
+## État
+Terminé : leçons 1-12 et bilan écrits, réunis dans redaction/102-05-e.html, contrôlés, passés par humaniser, assemblage testé.

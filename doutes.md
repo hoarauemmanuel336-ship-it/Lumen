@@ -185,3 +185,163 @@
 - Leçon 10 : la déclaration de 1994 est paraphrasée d'après le texte anglais du Vatican ; « ce que son Église a déjà permis » (insertion des paroles de l'institution) : les orientations de 2001 le disent, sans que la date du synode assyrien ait été vérifiée.
 - Leçon 11 : Pro Oriente fondée en 1964 par le cardinal König, formule de Vienne (1971), cinq consultations jusqu'en 1988, consultations syriaques à partir de 1994 : de mémoire. Résumé des documents de 2009 et 2015 : de mémoire. Retrait des délégués coptes en janvier 2024 : d'après Aleteia. Document d'étude L'Évêque de Rome (2024) : de mémoire.
 - Leçon 12 : attentat de la cathédrale syriaque catholique de Bagdad (31 octobre 2010), lettre noun à Mossoul, plus de cent mille fuyards de la plaine de Ninive, otages du Khabour (2015), attentats d'Égypte (1er janvier 2011, décembre 2016, 9 avril 2017), pardon de la veuve du gardien d'Alexandrie, vingt Égyptiens et un Ghanéen en Libye, Haut-Karabakh (plus de cent mille réfugiés, Gandzasar et Dadivank), Œuvre d'Orient fondée en 1856, synode pour le Moyen-Orient (2010), Tertio millennio adveniente 37 paraphrasé : de mémoire. Les chiffres de chrétiens en Irak et en Syrie sont donnés avec prudence.
+
+## 102-05-e
+- L1 : Adrien VI, instructions à Chieregati « fin 1522 », lues à la diète de Nuremberg début 1523 (de mémoire).
+- L1 : « neuf millions de sorcières » lancé au XVIIIe siècle ; exécutions pour sorcellerie estimées à « quelques dizaines de milliers » (ordre de grandeur courant, non vérifié en ligne).
+- L2 : Van Thuân « treize ans » de prison ; geste au mur occidental le 26 mars 2000 avec le texte de la 4e oraison (de mémoire).
+- L2 : Tertio millennio adveniente 33-36 et Incarnationis mysterium 11 paraphrasés, non relus en ligne.
+- L3 : discours d'Athènes du 4 mai 2001 paraphrasé de mémoire ; lettre d'Innocent III de 1205 paraphrasée ; Béziers 22 juillet 1209 et phrase rapportée par Césaire de Heisterbach « une trentaine d'années plus tard ».
+- L4 : Bernard Gui « plus de six cents condamnés, une quarantaine livrés au bras séculier » (chiffres variables selon les sources) ; torture « moins d'un procès sur dix » (Borromeo cité par la presse, 2004) ; Aquilée 0,5 % (1551-1647) idem ; Salazar Frías et règles de 1614.
+- L4 : Exsurge Domine, proposition 33 (« brûler les hérétiques est contraire à la volonté de l'Esprit ») de mémoire ; Somme IIa-IIae q. 11 a. 3.
+- L5 : lettre de Bellarmin à Foscarini du 12 avril 1615, avertissement du 26 février 1616, décret du 5 mars 1616, sentence signée par 7 cardinaux sur 10, levée de 1757, Settele 1820-1822, Index de 1835 : de mémoire.
+- L6 : chiffres de la Saint-Barthélemy (2 000-4 000 à Paris, ~10 000 en tout), ~300 protestants brûlés sous Marie Tudor, ~200 catholiques exécutés sous Élisabeth et successeurs : ordres de grandeur courants ; déclaration commune de Lund (31 octobre 2016) paraphrasée.
+- L7 : propos de Jean-Paul II à Saint-Domingue en 1992 formulés de façon générale (non vérifiés) ; paroles de Montesinos traduites du récit de Las Casas ; Diego de Landa, Maní 1562 ; demande de pardon de François au Canada en juillet 2022 (de mémoire).
+- L8 : dates des bulles (Sicut dudum 1435, Dum diversas 1452, Romanus Pontifex 1455), Urbain VIII 1639, Saint-Office 1686, Benoît XIV 1741, instruction du Saint-Office de 1866 : de mémoire ; 12,5 millions d'Africains embarqués (base Slave Voyages, de mémoire) ; jésuites du Maryland, 272 esclaves vendus en 1838 ; Catéchisme 2414 et Veritatis splendor 80 paraphrasés.
+- L9 : hommage de Golda Meir en 1958 paraphrasé ; Cornwell ayant « nuancé » ses conclusions ; rôle d'intermédiaire de Pie XII avec les conjurés allemands en 1939-1940 ; lettres aux évêques allemands (Preysing, 30 avril 1943) paraphrasées sans vérification ; chiffres de la rafle du 16 octobre 1943 (plus de 1 200 arrêtés, plus de 1 000 déportés, 16 survivants) ; Pie XI aux pèlerins belges, septembre 1938.
+- L10 : la commission Sauvé situant l'Église comme milieu le plus touché hors cercle familial et amical (de mémoire) ; rapport John Jay 2011 sur le célibat ; Sacramentorum sanctitatis tutela du 30 avril 2001 ; réforme du livre VI du Code en 2021.
+- L11 : canon 1254 (fins des biens) ; Tetzel 1517 et suppression des quêteurs d'indulgences par Trente en 1562 ; réponse de la CDF de 1995 sur Ordinatio sacerdotalis ; Praedicate evangelium (2022) ouvrant la tête des dicastères aux laïcs.
+- L12 : citation de Loisy (« Jésus annonçait le royaume, et c'est l'Église qui est venue ») et d'Augustin (Contra epistulam Manichaei 5, 6) de mémoire ; Ignace aux Smyrniotes 8 paraphrasé ; mot de Newman paraphrasé.
+
+## 105-01-l
+- Augustin, Sermon 169 (11, 13) : « Dieu, qui nous a créés sans nous, ne nous justifie pas sans nous » donné en paraphrase de mémoire (leçon 4) ; numéro de sermon à confirmer.
+- Concile d'Orange (529), canons 5 et 7 : paraphrasés d'après le contenu connu (non revérifiés mot à mot) ; approbation de Boniface II datée de 531.
+- Congrégation de auxiliis : Paul V, 1607, autorise thomistes (Báñez) et molinistes sans condamnation mutuelle (leçon 4), de mémoire.
+- Nom « semi-pélagianisme » apparu au XVIe siècle (fin du siècle) : de mémoire.
+- Papyrus où hypostasis désigne un titre de propriété (leçon 3) : présenté comme piste d'exégètes, de mémoire (Moulton-Milligan).
+- Vulgate d'Hébreux 11:1 « Est autem fides sperandarum substantia rerum, argumentum non apparentium » : de mémoire.
+- Trente, session VI, ch. 8 : formule latine « humanae salutis initium, fundamentum et radix omnis iustificationis » de mémoire (sens vérifié sur la traduction anglaise).
+- Dei Filius ch. 3, latin « propter auctoritatem ipsius Dei revelantis, qui nec falli nec fallere potest » : de mémoire (sens vérifié en anglais et dans CEC 156).
+- Saint Thomas II-II q. 2 a. 2 (credere Deum / Deo / in Deum) et q. 4 a. 8 (certitude par la cause / par le sujet) : paraphrasés de mémoire, non revérifiés en ligne.
+- Liste des 14 articles de saint Thomas (II-II q. 1 a. 8, 7 + 7) : les deux totaux vérifiés, le détail de chaque article donné de mémoire.
+- Rufin d'Aquilée (vers 400-404) comme témoin de la légende des douze articles : de mémoire.
+- Certains Pères (Irénée, Contre les hérésies II, 28, 3 notamment) lisant le « demeurent » de 1 Corinthiens 13:13 pour l'éternité (leçon 9) : formulé sans nom, de mémoire.
+- Benedictus Deus (1336) : la clause « en tant que la foi et l'espérance sont proprement des vertus théologales » donnée en paraphrase, non vérifiée mot à mot.
+- Hans Urs von Balthasar et la « foi du Christ » au sens élargi (essai « Fides Christi », 1961) : nommé sans titre, de mémoire.
+- Prière de la messe avant la paix (« ne regarde pas nos péchés, mais la foi de ton Église ») : paraphrasée ; seul le titre de section du CEC « Regarde, Seigneur, la foi de ton Église » est vérifié.
+- CEC 750 (Credo… Ecclesiam, et non « en l'Église ») : sens vérifié, paraphrasé.
+
+## 102-04-c
+- Leçon 1 : Charles-François Dupuis cité comme précurseur du mythisme (XVIIIe s., mythe solaire) ; dates Drews 1909, Couchoud 1924, Carrier 2014, Ehrman 2012 de mémoire.
+- Leçon 1 : Josèphe, mention de Jacques (Ant. 20) et noyau du Testimonium (Ant. 18) ; Pline « Christo quasi deo » ; Suétone « Chrestus » : citations latines de mémoire, non revérifiées en ligne.
+- Leçon 2 : « environ cinq mille huit cents manuscrits grecs » (chiffre de l'INTF, qui évolue) ; P52 « le plus souvent première moitié du IIe siècle » ; Annales de Tacite 1-6 = un manuscrit du IXe s., 11-16 = un manuscrit du XIe s.
+- Leçon 3 : Augustin sur Bartimée (De consensu II) ; Théodoret retirant plus de deux cents Diatessaron ; position de Benoît XVI (chronologie johannique de la Cène, Jésus de Nazareth t. 2) de mémoire.
+- Leçon 4 : Logion 114 de Thomas et lacune de l'Évangile de Philippe paraphrasés ; Origène citant l'Évangile de Thomas (Hom. sur Luc 1) ; Athanase, lettre festale 39 (367) ; affaire de l'Évangile de la femme de Jésus (2012, enquête Sabar 2016) de mémoire.
+- Leçon 5 : critères de Lambertini paraphrasés (liste non vérifiée mot à mot) ; « plusieurs milliers de guérisons déclarées » à Lourdes ; anathème du canon 3,4 de Dei Filius paraphrasé (texte latin non revérifié) ; Meier, A Marginal Jew t. 2 (1994), conclusion paraphrasée ; exemple du prince indien et du gel chez Hume (Enquête, section X).
+- Leçon 5 : 72e miracle de Lourdes (Antonietta Raco, sclérose latérale primitive, guérie en 2009, proclamé le 16 avril 2025 par l'évêque de Tursi-Lagonegro) vérifié sur lourdes-france.com ; vérifier qu'aucun 73e n'a été proclamé depuis.
+- Leçon 6 : Bahrdt et Venturini « esséniens » ; Josèphe, Vita 420-421 (trois crucifiés, un survivant) ; article JAMA 1986 (Edwards, Gabel, Hosmer) ; argument de Strauss (Leben Jesu für das deutsche Volk, 1864) paraphrasé ; lecture majoritaire de Coran 4,157 (substitution) paraphrasée.
+- Leçon 7 : Justin, Dialogue 108 ; Tertullien, De spectaculis 30 (jardinier et laitues) ; Kirsopp Lake 1907 ; ossuaire de Yehohanan (1968) ; Josèphe sur le témoignage des femmes (Ant. 4, 219) ; citation de Pascal « Je ne crois que les histoires dont les témoins se feraient égorger » vérifiée (Br. 593) ; fragment Br. 802 paraphrasé.
+- Leçon 8 : citation de Renan « la passion d'une hallucinée donne au monde un Dieu ressuscité » (Vie de Jésus, ch. XXVI) et « Sa grande affirmation de femme… » (Les Apôtres, ch. I) vérifiées sur lexilogos ; thèse de Lüdemann (1994) paraphrasée.
+- Leçon 9 : Sherwin-White (1963) et sa conclusion sur Hérodote paraphrasée ; chronologie de la conversion de Paul (vers 33-36) et de sa visite (vers 35-38) approximative.
+- Leçon 10 : formule de Lewis paraphrasée (Mere Christianity, II, 3 ; titre français « Les Fondements du christianisme ») ; formes du XIXe s. du trilemme non attribuées nommément ; Jesus Seminar 1985 ; Vermes 1973 ; Harnack 1900 paraphrasé.
+- Leçon 11 : nombre d'évêques à Nicée (250-300, tradition 318) ; deux évêques non signataires ; rappel d'Arius par Constantin (vers 327-328) ; Rimini 359 et phrase de Jérôme (Dialogue contre les lucifériens 19) paraphrasée ; Ignace, Éph. 18 ; Méliton, Sur la Pâque 96 ; Hurtado 2003 et Ehrman 2014 résumés.
+- Citations du Catéchisme vérifiées sur vatican.va : n. 156, 423, 464, 465, 624, 627, 639, 640, 643, 644, 645, 647 ; Dei Verbum 11, 18, 19 vérifiés par extraits.
+
+## 105-05-c
+- Leçon 1 : Cyrille demandant de garder le Symbole en mémoire plutôt que sur une feuille (Catéchèses 5, 12) : donné de mémoire, en paraphrase.
+- Leçon 1 : forme complète du Symbole des Apôtres attestée « au début du VIIIe siècle » (Pirmin) et récit de Rufin « vers 404 » : dates de mémoire.
+- Leçon 1 : CEC 194 paraphrasé (« résumé fidèle de la foi des apôtres », Symbole baptismal de Rome) ; CEC 186, 187, 188, 189, 190, 191, 195, 197, 236, 258, 684 vérifiés sur vatican.va.
+- Leçon 2 : étymologie de credo (« placer son cœur ») donnée avec prudence ; CEC 150 cité jusqu'à « toute la vérité » seulement ; formule de Dei Filius « qui ne peut ni se tromper ni nous tromper » non revérifiée mot pour mot ; contenu de CEC 223-227 et « Dieu seul suffit » (CEC 227) de mémoire.
+- Leçon 3 : CEC 268 (trois traits : universelle, aimante, mystérieuse) et CEC 277 (prière de la messe sur la puissance de Dieu dans le pardon) paraphrasés de mémoire.
+- Leçon 4 : formule de Chalcédoine « sans confusion, sans changement, sans division, sans séparation » non revérifiée sur vatican.va ; Athanase (« Dieu s'est fait homme pour que l'homme devienne Dieu ») paraphrasé.
+- Leçon 5 : note Mater populi fidelis (DDF, publiée le 4 novembre 2025, approuvée par Léon XIV) vérifiée sur Vatican News ; le titre « corédemptrice » y est jugé « toujours inopportun », rendu ici par « inopportun ». Lateran 649 nommé « concile du Latran de 649 » (synode).
+- Leçon 6 : Tacite (Annales XV, 44) paraphrasé ; saint Thomas (III, q. 48, a. 2) et Trente (session VI, ch. 7) paraphrasés.
+- Leçon 7 : définition de l'enfer (CEC 1033, « auto-exclusion définitive ») paraphrasée sans guillemets ; position de Balthasar présentée comme opinion discutée.
+- Leçon 9 : CEC 797 (comparaison d'Augustin, l'Esprit âme du Corps) paraphrasé ; formule de Lubac « l'Église fait l'eucharistie, l'eucharistie fait l'Église » attribuée sans citation ; LG 1, 8 et 11 vérifiés.
+- Leçon 10 : CEC 979 et 983 (Augustin) paraphrasés ; « seconde planche de salut après le naufrage » rapportée à CEC 1446 de mémoire.
+- Leçon 11 : CEC 990 cité jusqu'à « l'âme immortelle », la suite paraphrasée ; CEC 1017 cité (source DS non précisée dans le texte) ; Spe salvi paraphrasé.
+- Leçon 12 : saint Ambroise conseillant de réciter le Symbole chaque jour : de mémoire.
+
+## 104-08-d
+- L2 : le document de 1984 du Secrétariat pour les non-chrétiens est daté ici seulement « 1984, après son assemblée plénière » (date exacte : 10 mai ou 10 juin 1984 selon les sources) ; titre français donné par traduction de l'anglais.
+- L2 : Dialogue et annonce n'existe sur vatican.va qu'en anglais ; toutes ses idées sont paraphrasées sans guillemets ; la mention des cardinaux Arinze et Tomko comme présidents en 1991 est de mémoire.
+- L3 : Mère Teresa veillant à ce que chacun meure selon les rites de sa religion à Kalighat (1952) : de mémoire, largement rapporté. Messages annuels du Dicastère (fin du ramadan, Diwali, Vesak) : de mémoire.
+- L3 : homélie de François du 14 mars 2013 (« ONG humanitaire ») paraphrasée de mémoire.
+- L4 : lettre de Grégoire VII à an-Nasir (1076) citée en note de Nostra aetate 3 ; Lulle « vers 1275 » ; De pace fidei (1453) et son contenu ; comité de liaison catholique-juif (1971) ; Forum catholique-musulman (nov. 2008) ; DIM 1978 « à la demande du Secrétariat » ; échanges Est-Ouest dès 1979 ; Merton (Bangkok, 10 déc. 1968) ; Ribât es-Salâm : tous de mémoire.
+- L5 : annonce d'Assise le 25 janvier 1986 à Saint-Paul-hors-les-Murs ; « journée de jeûne, de pèlerinage et de prière » ; prêts de lieux de culte catholiques aux autres religions (critique) ; Sant'Egidio chaque année depuis 1987 : de mémoire. Discours d'ouverture (n. 2) et discours à la Curie du 22 déc. 1986 paraphrasés d'après l'anglais et l'italien.
+- L5 : Ratzinger, Foi, vérité, tolérance (2003), distinction prière multireligieuse / interreligieuse : d'après un article de NCR, pas lu dans le livre.
+- L5 : 2011 « chaque participant eut un temps de silence » : de mémoire.
+- L6 : WEA « héritière de l'Alliance évangélique fondée à Londres en 1846 » ; COE « fondé à Amsterdam en 1948 » et groupe mixte de travail depuis 1965 : de mémoire. Le document de 2011 est paraphrasé depuis l'anglais.
+- L8 : étymologie par Plutarque (Crétois) ; Mani ; candomblé ; lettre de Grégoire le Grand à Mellitus (601) ; Ricci arrivé à Macao en 1582 ; Ex quo singulari (1742) et Plane compertum est (1939) ; Redemptoris missio 54 (deux critères de l'inculturation) paraphrasé : de mémoire.
+- L9 : Capitulatio de partibus Saxoniae (peine de mort pour refus du baptême) et protestation d'Alcuin ; Grégoire le Grand contre le baptême forcé des Juifs ; saint Thomas IIa-IIae q.10 a.8 ; Règle non bullée ch. 16 de saint François (paraphrase) : de mémoire.
+- L10 : Augustin, Cité de Dieu XIX, 13 ; Pacem in terris (quatre piliers) ; Sant'Egidio fondée en 1968, accord du Mozambique signé à Rome le 4 oct. 1992 après seize ans de guerre, négociations « plus de deux ans » : de mémoire.
+
+## 103-06-a
+- Leçon 1 : Six Articles (1539), Seabury consacré en 1784 par des évêques écossais, Longley et la 1re conférence de Lambeth (1867), dates des instruments de communion (CCA 1968, primats 1979) : de mémoire.
+- Leçon 1 : « environ 85 millions » et « une quarantaine de provinces » (sources variables : 42 provinces, 46 Églises membres).
+- Leçon 2 : formule « un canon, deux Testaments, trois symboles, quatre conciles, cinq siècles » attribuée à Lancelot Andrewes (présentée comme « prêtée à »).
+- Leçon 2 : préface de l'Ordinal (trois ordres depuis les apôtres) et Jewel, Apologie (1562), défi des six premiers siècles : de mémoire.
+- Leçon 3 : citations de Newman données en traduction ou paraphrase (« être profondément versé dans l'histoire… », « dix mille difficultés… », « vicaire originel du Christ », toast) ; Newman nommé patron de l'ordinariat de Walsingham par le décret de 2011 ; mémoire anglicane le 11 août ; Barberi béatifié en 1963.
+- Leçon 4 : date d'Apostolicae curae donnée comme 13 septembre 1896 (« aux ides de septembre » ; certaines sources disent 18 septembre) ; formule latine « irritas prorsus… omninoque nullas » de mémoire ; Saepius officio (1897) ; Graham Leonard ordonné sous condition en 1994 ; lettre de Willebrands (1985) sur le « contexte nouveau » ; vieux-catholiques dans les consécrations anglicanes depuis 1932.
+- Leçon 5 : liste des participants de Malines (Kidd, Van Roey vicaire général), mort de Portal en 1926 ; Ramsey a porté l'anneau jusqu'à sa mort ; visite du 22 au 24 mars 1966.
+- Leçon 6 : Lambeth 1988 « conforme pour l'essentiel à la foi des anglicans » (résolution 8), paraphrasé ; observations de la CDF de 1982.
+- Leçon 7 : date de publication de Marie, grâce et espérance (16 mai 2005) ; contenu de Salut et Église (1987) paraphrasé.
+- Leçon 8 : Walking Together on the Way achevé à Erfurt (2017), publié en 2018 ; ce que les anglicans « peuvent recevoir » des catholiques paraphrasé d'après le commentaire catholique (Ormond Rush) ; annonce d'octobre 2026 de la fin de la seconde phase connue seulement par un titre d'IARCCUM (texte non publié à ma connaissance) ; Freier coprésident anglican (vérifié pour 2025).
+- Leçon 9 : lettre de Jean-Paul II à Runcie (1988) et discours de Kasper aux évêques anglais (2006) de mémoire ; date exacte de l'installation de Sarah Mullally (25 ou 26 mars 2026) non donnée.
+- Leçon 10 : Lambeth 1908 et 1920 contre la contraception ; remariage des divorcés à l'Église d'Angleterre en 2002 ; diocèse canadien (New Westminster) en 2002 ; déclaration commune contre l'esclavage moderne (2014) ; déclaration des primats du Sud (février 2023).
+- Leçon 11 : « plusieurs centaines » de clercs anglicans devenus catholiques après 1992 ; détail du missel Divine Worship (collecte pour la pureté, prière d'humble accès, canon romain).
+- Leçon 12 : Lettre à un catholique romain (Dublin, 1749) paraphrasée ; opposition de Wesley à des mesures favorables aux catholiques (1780) évoquée sans détail ; adhésion méthodiste votée le 18 juillet 2006 et signée le 23 juillet (seul « juillet 2006 » est écrit) ; Communion anglicane « a accueilli et affirmé la substance » en 2016 (ACC-16) ; alliance anglicane-méthodiste anglaise de 2003 ; scission méthodiste 2022-2024.
+
+## 102-02-d
+- L1 : titres de manuels donnés en exemple (<i>De vera religione</i>, <i>De Christo legato divino</i>, <i>De Ecclesia</i>) : forme générale, de mémoire ; vérifier qu'un manuel courant (Tanquerey ou autre) porte bien « De Christo legato divino ».
+- L1 : Charron, <i>Les trois véritez</i> : 1593, Bordeaux, Millanges (catalogue CRL) ; la Catholic Encyclopedia et Wikipédia disent 1594 ; la répartition des adversaires par vérité est déduite du titre, non vérifiée dans le livre.
+- L1 : Thomas, <i>Contre les Gentils</i> daté « vers 1260 » (rédaction 1259-1265 environ).
+- L3 : Thomas, définition du miracle référencée I, q. 110, a. 4 (de mémoire ; paraphrase).
+- L3 : grand rouleau d'Isaïe de Qumrân « copié au IIe siècle avant notre ère » (datation usuelle vers 150-100 av. J.-C.).
+- L3 : Lourdes, 72e miracle reconnu au printemps 2025 (vérifié) ; procédure résumée (bureau médical, comité médical international, évêque).
+- L4 : dates des martyrs (Jacques de Zébédée vers 44, Jacques frère du Seigneur en 62, Pierre et Paul dans les années 60) et date de 1 Corinthiens (54-55), de mémoire.
+- L5 : Clément de Rome (vers 96), Ignace (vers 110, premier emploi de « Église catholique »), Irénée (vers 180, liste des évêques de Rome), Bellarmin (quinze notes) : de mémoire, paraphrasés.
+- L5 : serment antimoderniste paraphrasé d'après la traduction anglaise de papalencyclicals (« personally instituted by the real and historical Christ when he lived among us »).
+- L6 : Garrigou-Lagrange, dates (1877-1964), naissance dans le Gers (Auch), enseignement à l'Angelicum « pendant un demi-siècle » (1909-1960) : de mémoire. Le plan du <i>De revelatione</i> est résumé d'après deux recensions de la traduction anglaise (2022). La classification des motifs en trois rangs est présentée comme celle « des manuels scolastiques, et Garrigou-Lagrange avec eux » : à vérifier dans le texte.
+- L6 : citation de l'article de 1920 (<i>Revue des sciences philosophiques et théologiques</i>, t. 9, p. 352-359) : « positivement dirigée d'en haut, vers sa fin supérieure, par la lumière de la foi » ; le sujet grammatical exact de la phrase n'a pas été vu.
+- L6 et L8 : Ambroise Gardeil (1859-1931), <i>La crédibilité et l'apologétique</i> (1908) ; attribution à Gardeil du terme « crédentité » de mémoire.
+- L7 : Blondel, <i>Lettre</i> de 1896 résumée sans citation ; citations d'<i>Histoire et dogme</i> vérifiées sur le texte en ligne (ENS).
+- L8 : Bautain, propositions souscrites « dans les années 1830 et 1840 » (de mémoire : 1835, 1840, 1844 ?). Rousselot (1878-1915) vérifié ; thèse résumée de mémoire.
+- L9 : définition augustinienne du signe (<i>De doctrina christiana</i> II, 1) paraphrasée ; image du câble de Newman (lettre de 1864 ?) paraphrasée de mémoire ; Latourelle (1918-2017), <i>Le Christ et l'Église, signes du salut</i> daté 1971 (édition française ; trad. anglaise 1972).
+- L10 : Balthasar, <i>Glaubhaft ist nur Liebe</i> (1963), trad. <i>L'amour seul est digne de foi</i> ; résumé des trois voies (cosmologique, anthropologique, amour) de mémoire.
+- L11 : Tertullien, <i>Apologétique</i> 39 (« Voyez comme ils s'aiment ») et 50 (<i>semen est sanguis christianorum</i>) ; Justin, <i>Seconde Apologie</i> 12 : de mémoire. Le mot de Pascal sur les témoins « qui se feraient égorger » est paraphrasé sans guillemets ni numéro, non vérifié.
+- L12 : traduction française de <i>Dei Filius</i> ch. 3 faite à partir du latin vérifié (vatican.va) ; Dechamps (1810-1883), archevêque de Malines en 1867, cardinal en 1875, vérifiés ; « méthode de la Providence » vérifié ; date de ses ouvrages « à partir des années 1850 » (Entretiens, 1856 ou 1857).
+
+## 105-03-i
+- Leçon 1 : distinction theologia / oikonomia attribuée nommément à saint Grégoire de Nazianze (de mémoire) ; CEC 260 : seul « La fin ultime de toute l'économie divine » vérifié, la suite paraphrasée ; Mircea Eliade nommé en leçon 2 (Le Mythe de l'éternel retour) de mémoire.
+- Leçon 2 : texte latin de DV 2 (« gestis verbisque intrinsece inter se connexis ») cité de mémoire ; CEC 108 (religion de la Parole, non du Livre) paraphrasé de mémoire.
+- Leçon 3 : CEC 345-347 (création en vue du sabbat, du culte) et CEC 374-376 paraphrasés de mémoire ; Trente, session V, « sainteté et justice » dans lesquelles Adam avait été établi : de mémoire.
+- Leçon 4 : CEC 390 (langage imagé, événement primordial) et 397 paraphrasés de mémoire ; Trente 1546 ; texte de l'Exsultet en latin de mémoire, traduction libre ; saint Thomas (ST III, q. 1, a. 3, ad 3) sur la nature élevée plus haut après le péché : de mémoire ; lecture de Gn 3:15 par Irénée (Adv. haer. V, 21, 1) ; « hou' » hébreu, « ipsa » Vulgate ; LG 55 paraphrasé.
+- Leçon 5 : DV 15 « de l'imparfait et du provisoire » paraphrasé (seul « les témoins d'une véritable pédagogie divine » vérifié).
+- Leçon 6 : dates 587 et 538 av. J.-C. (587/586 selon les auteurs) ; schéma de « réduction progressive » attribué à Cullmann, Christ et le temps (1946), de mémoire ; Nostra aetate 4 paraphrasé.
+- Leçon 7 : raisons de convenance de saint Thomas (ST III, q. 1, a. 5 et 6) résumées de mémoire ; Origène (Contre Celse II, 30) sur la paix d'Auguste, non numéroté dans le texte, de mémoire ; Denys le Petit vers 525 et Bède ; formule du cierge pascal paraphrasée ; DV 4 (« aucune nouvelle révélation publique… ») paraphrasé après le passage vérifié.
+- Leçon 8 : CEC 1085, la raison (« tout ce que le Christ est… participe de l'éternité divine ») paraphrasée ; image de Cullmann (bataille décisive / jour de la victoire) de mémoire.
+- Leçon 9 : rattachement de Shavouot au don de la Loi dans la tradition juive (époque non précisée) ; saint Thomas, loi nouvelle = grâce de l'Esprit (ST I-II, q. 106, a. 1) de mémoire ; SC 6 : la phrase centrale « ils annoncent la victoire du Christ » paraphrasée entre deux extraits vérifiés.
+- Leçon 10 : CEC 673 et 675 paraphrasés de mémoire ; GS 39 entièrement paraphrasé de mémoire ; Didachè (ch. 10) et Maranatha de mémoire.
+- Leçon 11 : CEC 518 citant Adv. haer. III, 18, 1 (de mémoire) ; Adv. haer. II, 22, 4 (tous les âges de la vie) et IV, 38, 1 (l'homme créé comme un enfant) de mémoire, sans numéro dans le texte pour IV, 38 ; Démonstration retrouvée en arménien « au début du XXe siècle » (1904) ; Pie X et « Instaurare omnia in Christo » ; Vulgate « instaurare » en Ép 1:10.
+- Leçon 12 : date du De catechizandis rudibus « vers 400 » (399-405 selon les auteurs) ; latin de la formule de 4, 8 et de 4, 8 sur l'Ancien et le Nouveau Testament de mémoire (sens vérifié sur la traduction anglaise de newadvent) ; image des visiteurs de la ville (ch. 12, 17) de mémoire ; conseils d'adaptation aux auditeurs instruits (ch. 8-9) de mémoire ; annonce de la résurrection, exhortation et mise en garde contre les mauvais chrétiens (ch. 7) de mémoire ; Augustin expliquant le Symbole aux candidats au baptême (sermons sur le Symbole) de mémoire.
+
+## 104-02-j
+- Leçon 1 : récits de Yohanan ben Zakkaï (cercueil, Osée 6:6 devant les ruines) donnés comme rabbiniques (Avot de-Rabbi Natan 4), de mémoire ; Massada « 73 ou 74 ».
+- Leçon 1 : prières instituées en correspondance avec les sacrifices perpétuels (Talmud, Berakhot 26b), de mémoire.
+- Leçon 2 : « paroles du Dieu vivant » (Erouvin 13b), four d'Akhnaï (Baba Metsia 59b), 613 commandements (Makkot 23b), 39 travaux (Mishna Shabbat 7:2), autodafé du Talmud à Paris en 1242 : de mémoire.
+- Leçon 3 : chiffres 2024 vérifiés (Office central de statistique d'Israël : 15,7 M ; 7,1 M en Israël ; 6,3 M aux États-Unis). Regina Jonas 1935, Pittsburgh 1885, Frankel à Breslau 1854, femmes rabbins conservatrices depuis 1985 : de mémoire.
+- Leçon 4 : Catéchisme 674 (venue glorieuse liée à la reconnaissance par « tout Israël ») cité de mémoire, sans guillemets.
+- Leçon 5 : critères messianiques de Maïmonide (Lois des rois 11) paraphrasés ; Buber « grand frère », Neusner et Benoît XVI (Jésus de Nazareth, t. 1) de mémoire ; Dabru Emet (2000) paraphrasé, nombre de signataires non vérifié (retiré).
+- Leçon 6 : Méliton de Sardes « vers 170 » ; décret du Saint-Office de 1928 paraphrasé ; parole de Pie XI de septembre 1938 donnée comme rapportée ; Jean XXIII retire « perfides » en 1959 (non vérifié en ligne) ; Innocent IV et le meurtre rituel (1247) sans date dans le texte.
+- Leçon 6 : phrase de François du 24 juin 2013 vérifiée sur vatican.va.
+- Leçon 7 : les Orientations de 1974 (titre, date, signataires, citations « par quels traits essentiels… », « La condition du dialogue est le respect de l'autre tel qu'il est », « L'histoire du judaïsme ne finit pas… ») vérifiées sur christianunity.va (version française). Le passage sur le témoignage « ressenti comme une agression » est paraphrasé de mémoire. Commission bilatérale Saint-Siège / grand rabbinat d'Israël « depuis 2002 » : de mémoire.
+- Leçon 8 : citations des Notes vérifiées (christianunity.va, version française, datée « mai 1985 »). Liste des doctrines pharisiennes partagées (aumône, prière, jeûne, Dieu appelé Père) partiellement de mémoire. Réserves juives sur les Notes : de mémoire, formulées prudemment.
+- Leçon 9 : discours du 13 avril 1986 vérifié en italien ; les phrases entre guillemets (« frères préférés… frères aînés », « par qui que ce soit ») sont des traductions françaises courantes, à comparer à la traduction officielle. Auschwitz 7 juin 1979 paraphrasé ; Jean XXIII « Je suis Joseph, votre frère » (1960) de mémoire ; Benoît XVI préférant « nos pères dans la foi » (Lumière du monde, 2010 ?) de mémoire ; concert de 1994, Yad Vashem 23 mars 2000, mur occidental 26 mars 2000, Cologne 2005, Rome 17 janvier 2010 et 17 janvier 2016 : de mémoire.
+- Leçon 10 : citations de Nous nous souvenons vérifiées (christianunity.va, version française) ; lettre de Jean-Paul II du 12 mars 1998 vérifiée. Radiomessage de Noël 1942, déportation après la lettre des évêques néerlandais (1942), ouverture des archives le 2 mars 2020 : de mémoire.
+- Leçon 11 : Mayence (via les Notes), Catéchisme 121, Evangelii gaudium 247 et les citations du document de 2015 (préface, n. 17, 27, 35, 36, 40, plan et signataires) vérifiés. « Partie inamissible » (CEC 121) de mémoire. Texte de Benoît XVI de 2018 (Communio), échange avec le grand rabbin Arie Folger, déclaration de rabbins orthodoxes de décembre 2015 et « Entre Jérusalem et Rome » (2017) : de mémoire, paraphrasés.
+- Leçon 12 : prière de 1970 vérifiée pour son début seulement ; oraison (« plénitude de la rédemption ») de mémoire ; prière de 2008 (début latin vérifié ; suite sur Romains 11 de mémoire). Sermons forcés à Rome, affaire Mortara, Ratisbonne 1842, Zolli 1945, Lustiger : de mémoire. Bernard de Clairvaux cité par Benoît XVI (Jésus de Nazareth, t. 2) : de mémoire.
+
+## 102-06-a
+- Bossuet, *Discours sur l'histoire universelle*, III, 8 : la phrase « ce long enchaînement des causes particulières qui font et défont les empires dépend des ordres secrets de la divine Providence » est donnée sans guillemets (paraphrase très proche) ; texte exact non vérifié en ligne.
+- Chateaubriand : « de toutes les religions qui ont jamais existé, la religion chrétienne est la plus poétique, la plus humaine, la plus favorable à la liberté, aux arts et aux lettres » est donnée en paraphrase sans guillemets ; « j'ai pleuré et j'ai cru » vérifié (Aleteia). Mort de la sœur (Julie de Farcy, 1799) de mémoire.
+- Pascal, Laf. 418 : « vous êtes embarqué » (singulier) ; une édition en ligne porte « embarqués ». « Dieu est, ou il n'est pas » : ponctuation variable selon les éditions.
+- Pascal, Laf. 308 : la phrase « humble, patient, saint, saint, saint à Dieu, terrible aux démons, sans aucun péché » est donnée en paraphrase sans guillemets, de mémoire ; les autres extraits cités sont vérifiés. « Plaisante justice qu'une rivière borne… » (Laf. 60), « Le cœur a ses raisons… » (Laf. 423), « C'est le cœur qui sent Dieu… » (Laf. 424) cités de mémoire.
+- Diderot (*Pensées philosophiques*, 1746, n. 59) : l'objection de l'imam est paraphrasée sans guillemets.
+- Newman : l'exemple « la Grande-Bretagne est une île » (GA ch. 8) et l'image du polygone inscrit dans le cercle, de mémoire ; l'image du câble vient d'une lettre (1864 ?), non vérifiée. Catéchisme n. 157 (« Dix mille difficultés ne font pas un seul doute ») et n. 1778 (conscience « premier de tous les vicaires du Christ ») cités de mémoire. Intervention de saint Pie X (lettre *Tuum illustre*, 1908) mentionnée sans détail.
+- Ratzinger : la présence de « Jean la Chance » (Hans im Glück) dans la préface de 1967/1968 est de mémoire ; la mention que des formulations sur la résurrection de la chair et la conception virginale ont été discutées puis précisées est volontairement générale.
+- Origène : la date de mort (vers 253) et les condamnations du VIe siècle (543 et 553) sont données sans date précise ; chapitres I,2 ; III,44-58 vérifiés sur newadvent ; Panthera (I,32) non vérifié.
+- Augustin : citations de *Cité de Dieu* (I,8 l'or et la paille ; IV,4 brigands ; XIV,28 ; XIX,13 ; XXII,30 ; I,35) données en paraphrase, de mémoire.
+- Athénagore : date de la *Supplique* (176-177) de mémoire ; contenu des ch. 3, 10, 11, 32-33, 35, 37 vérifié (newadvent).
+- Justin : la description des écoles philosophiques (Dialogue 2) et des *Actes de Justin* de mémoire ; 2 Apol 13,4 et Dial. 8,1 vérifiés (catéchèse de Benoît XVI du 21 mars 2007).
+- Thomas : la date 1259-1265 et la chronique de Pierre Marsilio (vers 1313) de mémoire.

@@ -1,5 +1,7 @@
 # Plan du cours 104-02-j « Le judaïsme » (lettre j)
 
+État : TERMINÉ (12 leçons + bilan), assemblé dans redaction/104-02-j.html.
+
 Question centrale : qui sont les juifs d'aujourd'hui, et quel lien unique l'Église reconnaît-elle avec eux, sans taire ce qui sépare ?
 
 Ordre des leçons (12) :

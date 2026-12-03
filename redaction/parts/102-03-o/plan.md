@@ -20,3 +20,7 @@ Fichiers : 00-ouverture.html (cours + introduction), 01.html … 11.html, 99-bil
 11. Le nouvel athéisme : Harris 2004, Dawkins 2006, Dennett 2006, Hitchens 2007 ; « quatre cavaliers » ; arguments : hypothèse de Dieu, « qui a créé le créateur ? », foi sans preuves, religion nuisible, morale sans Dieu, mèmes ; réponses (Dieu n'est pas un être parmi d'autres, simplicité ; foi raisonnable ; Eagleton, McGrath) ; reflux ; dialogue.
 
 Bilan : 6 exercices croisés.
+
+## État de la rédaction (reprise du 3 déc. au soir)
+- 00-ouverture.html : fait (rédacteur précédent).
+- 01.html : fait (6 exercices).
