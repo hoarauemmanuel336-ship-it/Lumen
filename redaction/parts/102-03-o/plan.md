@@ -24,3 +24,8 @@ Bilan : 6 exercices croisés.
 ## État de la rédaction (reprise du 3 déc. au soir)
 - 00-ouverture.html : fait (rédacteur précédent).
 - 01.html : fait (6 exercices).
+- 02.html : fait (6 exercices).
+- 03.html : fait (6 exercices).
+- 04.html : fait (6 exercices).
+- 05.html : fait (6 exercices).
+- 06.html : fait (6 exercices).

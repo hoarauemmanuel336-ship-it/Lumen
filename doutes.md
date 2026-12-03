@@ -345,3 +345,18 @@
 - Athénagore : date de la *Supplique* (176-177) de mémoire ; contenu des ch. 3, 10, 11, 32-33, 35, 37 vérifié (newadvent).
 - Justin : la description des écoles philosophiques (Dialogue 2) et des *Actes de Justin* de mémoire ; 2 Apol 13,4 et Dial. 8,1 vérifiés (catéchèse de Benoît XVI du 21 mars 2007).
 - Thomas : la date 1259-1265 et la chronique de Pierre Marsilio (vers 1313) de mémoire.
+
+## 104-03-i
+- Leçon 1 : « prophète négatif », qualification de Mahomet attribuée à Louis Massignon, donnée de mémoire.
+- Leçon 1 : fixation du calendrier de l'Hégire sous Omar « une quinzaine d'années plus tard » (vers 638) ; écart 2026 / 1447-1448.
+- Leçon 2 : position des chiites duodécimains sur le Coran créé (dite « plus proche des mu'tazilites »), de mémoire.
+- Leçon 3 : « plus d'un million et demi de pèlerins ces dernières années » (ordre de grandeur, non vérifié pour 2025-2026).
+- Leçon 5 : Massignon revenu à la foi en 1908 en Irak, thèse sur al-Hallâj en 1922 ; Foucauld au Maroc en 1883-1884 ; groupe Ribât es-Salâm avec des soufis (à Tibhirine) : de mémoire.
+- Leçon 6 : lettre de Grégoire VII à an-Nâsir (1076), citée en note de Nostra aetate 3 ; paraphrasée, non relue sur le texte latin.
+- Leçon 7 : Annonciation fête nationale islamo-chrétienne au Liban depuis 2010 ; nombres de mentions de Jésus (environ 25) et de Marie (plus de 30) dans le Coran.
+- Leçon 8 : saint Épiphane et les groupes qui rendaient un culte divin à Marie (collyridiennes, non nommées) ; Timothée Ier vers 781, « a marché sur la voie des prophètes » (cité de mémoire, entre guillemets : à vérifier ou à paraphraser) ; Latran IV « une seule réalité suprême » paraphrasé ; image augustinienne paraphrasée.
+- Leçon 9 : al-Tabarî rapportant plusieurs versions de la substitution ; manuscrits de l'« Évangile de Barnabé » ; dates de Tacite (vers 115-117) et de Josèphe (vers 93-94).
+- Leçon 10 : le mot « inlibration » attribué à Harry Austryn Wolfson (The Philosophy of the Kalam, 1976) ; CEC 108 citant saint Bernard (Verbum Domini 7 vérifié sur vatican.va) ; CEC 65 citant Jean de la Croix (paraphrasé).
+- Leçon 11 : rencontre du 25 septembre 2006 avec les ambassadeurs à Castel Gandolfo ; « première fois qu'un pape est invité par un chef d'État musulman à parler devant un tel public » ; mention d'une tendance volontariste dans la théologie chrétienne médiévale (Duns Scot, non nommé).
+- Leçon 12 : réponse au nom de Benoît XVI par le cardinal secrétaire d'État (Bertone) à la lettre de 2007 ; « le terrorisme n'est pas dû à la religion mais à des interprétations erronées » paraphrase du document d'Abou Dhabi.
+- Traductions du Coran : citations Hamidullah vérifiées sur quranenc.com et qurano.com (4:157, 4:171, 5:116, 3:42, 3:45, 3:64, 2:256 non utilisé, 112) ; 4:157 commence sur le site par « et à cause leur parole » (coquille du site), la leçon cite la suite.

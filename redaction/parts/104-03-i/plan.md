@@ -25,6 +25,6 @@ Vouvoiement. Coran cité d'après la traduction de Muhammad Hamidullah (vérifi�
 Bilan : 6 exercices croisés.
 
 ## Avancement
-- [ ] 00-ouverture
-- [ ] 01 … 12
-- [ ] 99-bilan
+- [x] 00-ouverture
+- [x] 01 … 12
+- [x] 99-bilan (cours livré)
