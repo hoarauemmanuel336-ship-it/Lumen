@@ -23,3 +23,5 @@ Bloc entier écrit (61/61) et relu (61/61), avec la règle des liens. Assemblé 
 Prêts en local, NON poussés : depot/eglise (f8fa9b9) et envoi/eglise (67248ca, 9 fichiers, empreintes vérifiées). On attend le « dépose-le ».
 Ordre : pousser envoi/eglise, attendre le robot (15 à 25 min), rebaser depot/eglise sur origin/main, pousser sur main.
 Ensuite (demandé par l'ami) : corriger dans tous les cours en ligne les renvois déguisés laissés par l'autre IA, et le N.B. de 33-v.
+
+## 3 décembre, ~19 h : DÉPOSÉ. Robot réussi (47129583178), main = f8fa9b9.
