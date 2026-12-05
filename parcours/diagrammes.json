@@ -1181,14 +1181,14 @@
      "paires": [
       {
        "titre": "Le mystère célébré",
-       "diagramme": null,
+       "diagramme": "63-le-mystere-celebre.html",
        "video": null,
        "desc": "Le mystère pascal du Christ, célébré sur terre avec la liturgie du ciel."
       },
       {
        "titre": "Les signes de la célébration",
        "desc": "Les symboles, les gestes, le chant, les lieux, l’art, les objets et les vêtements.",
-       "diagramme": null,
+       "diagramme": "63-les-signes-de-la-celebration.html",
        "video": null
       }
      ],
@@ -1200,7 +1200,7 @@
      "paires": [
       {
        "titre": "La messe",
-       "diagramme": null,
+       "diagramme": "64-la-messe.html",
        "video": null,
        "desc": "Le déroulement de la messe et ce qui s’y accomplit."
       }
@@ -1213,19 +1213,19 @@
      "paires": [
       {
        "titre": "L’année liturgique",
-       "diagramme": null,
+       "diagramme": "65-l-annee-liturgique.html",
        "video": null,
        "desc": "Les temps et les fêtes de l’année."
       },
       {
        "titre": "La Semaine sainte et le Triduum pascal",
-       "diagramme": null,
+       "diagramme": "65-la-semaine-sainte-et-le-triduum-pascal.html",
        "video": null,
        "desc": "Des Rameaux au dimanche de Pâques : le Triduum pascal et la Vigile."
       },
       {
        "titre": "La Liturgie des Heures",
-       "diagramme": null,
+       "diagramme": "65-la-liturgie-des-heures.html",
        "video": null,
        "desc": "La prière de l’Église au fil des heures."
       }
@@ -1238,7 +1238,7 @@
      "paires": [
       {
        "titre": "Les rites, les sacramentaux et la piété",
-       "diagramme": null,
+       "diagramme": "66-les-rites-les-sacramentaux-et-la-piete.html",
        "video": null,
        "desc": "Les rites de l’Église, les sacramentaux et la piété populaire."
       }
@@ -1251,7 +1251,7 @@
      "paires": [
       {
        "titre": "Les sacrements en général",
-       "diagramme": null,
+       "diagramme": "67-les-sacrements-en-general.html",
        "video": null,
        "desc": "Ce qu’est un sacrement et ce qu’ont en commun les sept."
       }
@@ -1264,7 +1264,7 @@
      "paires": [
       {
        "titre": "Le baptême",
-       "diagramme": null,
+       "diagramme": "68-le-bapteme.html",
        "video": null,
        "desc": "Le rite du baptême et ce qu’il donne."
       }
@@ -1277,7 +1277,7 @@
      "paires": [
       {
        "titre": "La confirmation",
-       "diagramme": null,
+       "diagramme": "69-la-confirmation.html",
        "video": null,
        "desc": "Le rite de la confirmation et l’effusion de l’Esprit."
       }
@@ -1290,7 +1290,7 @@
      "paires": [
       {
        "titre": "L’eucharistie",
-       "diagramme": null,
+       "diagramme": "70-l-eucharistie.html",
        "video": null,
        "desc": "Le sacrifice et la présence réelle."
       }
@@ -1303,7 +1303,7 @@
      "paires": [
       {
        "titre": "La pénitence",
-       "diagramme": null,
+       "diagramme": "71-la-penitence.html",
        "video": null,
        "desc": "Les étapes du sacrement et le pardon reçu."
       }
@@ -1316,7 +1316,7 @@
      "paires": [
       {
        "titre": "L’onction des malades",
-       "diagramme": null,
+       "diagramme": "72-l-onction-des-malades.html",
        "video": null,
        "desc": "Le sacrement des fidèles gravement malades ou affaiblis par l’âge."
       }
@@ -1329,7 +1329,7 @@
      "paires": [
       {
        "titre": "L’ordre",
-       "diagramme": null,
+       "diagramme": "73-l-ordre.html",
        "video": null,
        "desc": "Les évêques, les prêtres et les diacres."
       }
@@ -1342,7 +1342,7 @@
      "paires": [
       {
        "titre": "Le mariage",
-       "diagramme": null,
+       "diagramme": "74-le-mariage.html",
        "video": null,
        "desc": "Le sacrement du mariage, son unité et son indissolubilité."
       }
