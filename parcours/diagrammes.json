@@ -1714,13 +1714,13 @@
      "paires": [
       {
        "titre": "Le droit, ses codes, les fidèles et la structure de l’Église",
-       "diagramme": null,
+       "diagramme": "98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise.html",
        "video": null,
        "desc": "Ce qu’est le droit de l’Église, ses codes, les droits des fidèles et l’organisation de l’Église."
       },
       {
        "titre": "Les sacrements, le mariage, les sanctions et les procès",
-       "diagramme": null,
+       "diagramme": "98-les-sacrements-le-mariage-les-sanctions-et-les-proces.html",
        "video": null,
        "desc": "Ce que le droit dit des sacrements et du mariage, les peines et les tribunaux."
       }
@@ -1733,7 +1733,7 @@
      "paires": [
       {
        "titre": "La catéchèse",
-       "diagramme": null,
+       "diagramme": "99-la-catechese.html",
        "video": null,
        "desc": "Le but, les étapes et les moyens de la catéchèse."
       }
@@ -1746,7 +1746,7 @@
      "paires": [
       {
        "titre": "La théologie pastorale",
-       "diagramme": null,
+       "diagramme": "100-la-theologie-pastorale.html",
        "video": null,
        "desc": "Les domaines et les principes de l’action pastorale."
       }
@@ -1759,7 +1759,7 @@
      "paires": [
       {
        "titre": "La mission",
-       "diagramme": null,
+       "diagramme": "101-la-mission.html",
        "video": null,
        "desc": "Le fondement et la pratique de la mission."
       }
