@@ -1406,7 +1406,7 @@
      "paires": [
       {
        "titre": "La fin de l’homme",
-       "diagramme": null,
+       "diagramme": "78-la-fin-de-l-homme.html",
        "video": null,
        "desc": "Le bonheur en Dieu, fin de toute la vie humaine."
       }
@@ -1419,7 +1419,7 @@
      "paires": [
       {
        "titre": "L’acte moral",
-       "diagramme": null,
+       "diagramme": "79-l-acte-moral.html",
        "video": null,
        "desc": "L’objet, l’intention, les circonstances, et la liberté."
       }
@@ -1432,7 +1432,7 @@
      "paires": [
       {
        "titre": "La loi",
-       "diagramme": null,
+       "diagramme": "80-la-loi.html",
        "video": null,
        "desc": "La loi éternelle, la loi naturelle, la loi ancienne et la loi nouvelle."
       }
@@ -1445,7 +1445,7 @@
      "paires": [
       {
        "titre": "La conscience",
-       "diagramme": null,
+       "diagramme": "81-la-conscience.html",
        "video": null,
        "desc": "La conscience, sa formation et ses erreurs."
       }
@@ -1458,13 +1458,13 @@
      "paires": [
       {
        "titre": "Les vertus cardinales et leurs annexes",
-       "diagramme": null,
+       "diagramme": "82-les-vertus-cardinales-et-leurs-annexes.html",
        "video": null,
        "desc": "La prudence, la justice, la force et la tempérance, et leurs annexes."
       },
       {
        "titre": "Les vertus théologales",
-       "diagramme": null,
+       "diagramme": "82-les-vertus-theologales.html",
        "video": null,
        "desc": "La foi, l’espérance et la charité."
       }
@@ -1477,7 +1477,7 @@
      "paires": [
       {
        "titre": "Le péché",
-       "diagramme": null,
+       "diagramme": "83-le-peche.html",
        "video": null,
        "desc": "Le péché, sa gravité et les péchés capitaux."
       }
