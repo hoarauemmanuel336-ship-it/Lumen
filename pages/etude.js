@@ -808,7 +808,16 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_BARRE+SANS_TAILLE_PARCOURS:doc.slice(0,k)+SANS_BARRE+SANS_TAILLE_PARCOURS+doc.slice(k);
     }else if(o.genre==='cours'){
-      doc=doc.replace('<head>',()=>'<head>'+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}</style>':'')+REPLI_LECONS);
+      /* ── LE SOMMAIRE RESTE À L'ÉCRAN MALGRÉ LE ZOOM ──
+         Sur ordinateur, le cours est agrandi par un zoom. Le moteur du
+         cours pose alors son sommaire et son voile à la hauteur où l'on
+         lit, en pixels non zoomés, que le zoom multiplie : plus on est bas
+         dans la leçon, plus le sommaire tombe sous l'écran, et la page
+         saute pour aller le chercher. Le cadre faisant tout l'écran, un
+         panneau fixe s'y dessine bien sur ordinateur : sommaire et voile y
+         restent fixés au bord de l'écran. Le téléphone, sans zoom, garde
+         la pose du moteur. */
+      doc=doc.replace('<head>',()=>'<head>'+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}#som,#voile{position:fixed!important;top:0!important;bottom:0!important;height:auto!important}</style>':'')+REPLI_LECONS);
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+doc.slice(k);
