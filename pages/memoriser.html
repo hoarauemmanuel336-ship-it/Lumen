@@ -1525,7 +1525,7 @@ function renderCats(){
   }
   $('add-cat').style.display=S.mode==='b'?'none':'';
   $('add-sec').style.display=S.mode==='b'?'none':'';
-  const _cs=catsMode(),_all=_cs.length&&_cs.every(c=>!S.offC[c.id]);$('sel-all').textContent=_cs.length?(_all?t('deselect_all'):t('select_all')):'';
+  const _cs=catsMode(),_all=toutCoche(_cs);$('sel-all').textContent=_cs.length?(_all?t('deselect_all'):t('select_all')):'';
   try{verifieEcarts();}catch(_){}
   /* une catégorie de base supprimée peut revenir : c'est le geste que promet
      le message « restaurez les catégories de base » */
@@ -1559,10 +1559,18 @@ function vaMode(m){
   S.soloCat=null; S.soloSec=null; S.showAllCats=false; S.open={};
   renderCats();
 }
-function toggleSelectAll(){const cs=catsMode();const allSel=cs.length&&cs.every(c=>!S.offC[c.id]);
-  /* On ne touche qu'aux catégories du mode où l'on est, et seulement à leur
-     interrupteur : les coches des versets restent ce qu'elles sont. */
-  cs.forEach(c=>{if(allSel)S.offC[c.id]=1;else delete S.offC[c.id];});
+/* ── TOUT SÉLECTIONNER / TOUT DÉSÉLECTIONNER ──
+   Le bouton agit sur les deux niveaux de coche à la fois (Emmanuel : « ça
+   doit tout cocher/décocher, pas juste les catégories et thèmes mais les
+   versets eux-mêmes ») : l'interrupteur de chaque catégorie de l'onglet
+   courant et la coche de chacun de ses versets. Tout est sélectionné quand
+   chaque catégorie est allumée et chaque verset coché. */
+function toutCoche(cs){return cs.length>0&&cs.every(c=>!S.offC[c.id]&&c.verses.every(v=>!S.offV[v.id]));}
+function toggleSelectAll(){const cs=catsMode();const allSel=toutCoche(cs);
+  cs.forEach(c=>{
+    if(allSel){S.offC[c.id]=1;c.verses.forEach(v=>S.offV[v.id]=1);}
+    else{delete S.offC[c.id];c.verses.forEach(v=>delete S.offV[v.id]);}
+  });
   savePrefs();renderCats();}
 
 // ════════ UI : STUDY ════════
