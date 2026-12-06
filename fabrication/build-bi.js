@@ -1,8 +1,8 @@
 /* ============================================================
    LUMEN : fabrication du site
    Fabrique l'accueil et la page 404 (leur CSS de base vient de
-   pages/accueil.html), complète les autres pages (Bible, Mémoriser,
-   Étude, Articles) avec la barre, le pied et
+   pages/accueil.html) et la page Étude, complète les autres pages
+   (Bible, Mémoriser) avec la barre, le pied et
    l'habillage communs, découpe les deux Bibles par livre, puis passe la
    main à publication.js.
    ============================================================ */
@@ -47,8 +47,8 @@ const COMMUN_TAG = COMMUN_CSS ? '<style id="lumen-commun">' + COMMUN_CSS + '</st
    page. Il est posé en dernier dans chaque page : il a le dernier mot sur
    l'apparence. La couleur d'accent (--or) vient de contenu/settings.json ;
    l'habillage en tire ses nuances. */
-/* une page peut prendre plusieurs feuilles, dans l'ordre donné
-   (« etude articles » : Articles lit ses articles comme Étude ses cours) */
+/* une page peut prendre plusieurs feuilles, dans l'ordre donné, séparées
+   par une espace */
 function habillage(nomPage) {
   let css = '';
   for (const f of ['habillage/commun.css', ...String(nomPage).split(' ').map(n => `habillage/${n}.css`)]) {
@@ -1004,7 +1004,7 @@ if (fs.existsSync(PAGES + 'memoriser.html')) {
     mh = mh.replace(hOld[0], barreCanon());
     mh = mh.replace(fOld[0], piedCanon());
     mh = injecteAvant(mh, '</head>', '<style>' + BARRE_CSS + '</style>' + BARRE_TETE);
-    mh = metaCopie(mh, 'Mémorisation de versets et de passages bibliques, par répétition espacée.');
+    mh = metaCopie(mh, 'Apprenez des versets de la Bible par cœur, par séries de questions à choix multiple.');
     mh = injecteAvant(mh, '</body>', '<script>' + BARRE_JS + '</scr' + 'ipt>');
     console.log('Mémoriser : barre et pied canoniques injectés');
   }

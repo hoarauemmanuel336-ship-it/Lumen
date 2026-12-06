@@ -277,7 +277,7 @@ function pageCadre(code,liens){
 
 /* ════════════════════════════════════════════════════════════════════
    LE BANDEAU REPLIÉ DERRIÈRE TROIS POINTS
-   En plein écran, dans Ressources et dans Étude, le bandeau crème (retour,
+   En plein écran, dans Étude, le bandeau crème (retour,
    Bible, question à l'IA) se tient replié : seuls trois petits points
    restent à l'écran (choix d'Emmanuel). Les toucher déroule les boutons et
    les points s'effacent ; sans geste dans le bandeau, il se replie de

@@ -1,7 +1,8 @@
 /* ════════════════════════════════════════════════════════════════════
    LE COFFRE R2, CÔTÉ PAGE
-   Les gros contenus (pages HTML des ressources et des articles, images,
-   PDF, copies « avant correction ») vivent dans le coffre R2 de
+   Les gros contenus des anciennes ressources et des anciens articles
+   (pages HTML, images, PDF, copies « avant correction »), gardés sans page
+   pour les afficher, vivent dans le coffre R2 de
    Cloudflare ; Firestore n'en garde qu'une petite fiche qui dit où ils
    sont. La fiche d'un contenu vaut {r2, taille, v} : r2 est la clé du
    fichier dans le coffre, v sa version. Chaque nouvelle version
@@ -9,8 +10,7 @@
    l'ancienne version s'efface : la fiche ne désigne jamais un fichier à
    moitié envoyé, et le navigateur peut garder une version en cache.
    Une fiche plus ancienne porte encore son contenu dans Firestore
-   ({code}, ou des tranches {n, gen}) : elle se lit toujours, et le
-   déménagement (commun/demenagement.js) la fait passer dans le coffre.
+   ({code}, ou des tranches {n, gen}) : elle se lit toujours.
    Lecture : /fichiers/<clé>, réservée au compte d'Emmanuel (jeton de
    connexion joint à la demande).
    Écriture : /api/fichiers donne une adresse signée, valable quelques
@@ -87,7 +87,7 @@ async function lvContenuTranchesEfface(col,id,m){
   for(let k=0;k<n;k++)await col.doc(id).collection('tranches').doc(g+'_'+k).delete().catch(()=>{});
 }
 /* écrit une nouvelle version ; avecFiche(lot) ajoute au même envoi ce
-   qui doit basculer en même temps (la fiche de la ressource) */
+   qui doit basculer en même temps (la fiche du contenu) */
 async function lvContenuEcrit(col,id,code,avecFiche){
   if(lvR2Octets(code)>LV_R2_CODE_MAX)throw new Error('Cette page dépasse 300 Mo.');
   let ancien=null;

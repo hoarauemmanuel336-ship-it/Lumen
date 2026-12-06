@@ -16,7 +16,7 @@ html body #app .wrap{max-width:720px;padding:48px 24px 88px}
 html body #setup,html body #study,html body #summary{animation:hMonte .45s var(--h-doux) both}
 html body #app .block{margin-bottom:32px}
 
-/* ── 2. LES ONGLETS VERSETS / PASSAGES / FICHES ──
+/* ── 2. LES ONGLETS VERSETS DE BASE / MES VERSETS ──
    La base ; leur forme finale est plus bas (« Les onglets ») : l'onglet
    ouvert en blanc, souligné d'un trait crème. */
 html body .modes{
@@ -150,10 +150,9 @@ html body .vtext{font-family:var(--h-texte);font-size:15px;color:var(--h-t3)}
 html body .vline:hover .vtext{color:var(--h-t2)}
 html body .vrow.voff .vline,html body .vrow.voff .lvl,html body .vrow.voff .mov-v{opacity:.32}
 
-/* les marques : « aussi ailleurs » (deux carrés) et l'écart (≠) */
+/* la marque de l'écart (≠) */
 html body .mq{width:22px;height:22px;border-radius:0;color:var(--h-t4);transition:color .2s,background .2s}
 html body .mq svg{width:13px;height:13px}
-html body .mq-jum:hover{color:var(--h-or);background:var(--h-voile)}
 html body .mq-ecart{font-family:var(--h-ui);font-size:14px;font-weight:600;color:var(--ambre)}
 html body .mq-ecart:hover{color:var(--ambre);background:color-mix(in srgb,var(--ambre) 14%,transparent)}
 
@@ -251,11 +250,6 @@ html body .q-prompt.ref{font-family:var(--h-titre);font-weight:500;letter-spacin
 html body .q-ecart{top:14px;right:14px;width:36px;height:36px;padding:0;border-radius:0;font-family:var(--h-ui);font-size:16px;font-weight:600;color:var(--ambre);background:color-mix(in srgb,var(--ambre) 10%,transparent);transition:background .2s}
 html body .q-ecart.on{display:inline-flex;align-items:center;justify-content:center}
 html body .q-ecart:hover{color:var(--ambre);background:color-mix(in srgb,var(--ambre) 20%,transparent)}
-/* les deux carrés, à côté du ≠ (ou à sa place quand il ne paraît pas) */
-html body .q-jum{top:14px;right:14px;width:36px;height:36px;align-items:center;justify-content:center;color:var(--h-t3);background:var(--h-voile);transition:color .2s,background .2s}
-html body .q-ecart.on~.q-jum{right:54px}
-html body .q-jum:hover{color:var(--h-or)}
-html body .cat-jum:hover,html body .sec-mq-jum:hover{color:var(--h-or)}
 html body .sec-mq-ecart{font-family:var(--h-ui);font-size:13px;font-weight:600;letter-spacing:0}
 
 /* les trois pastilles de la question : plus grandes, un anneau sur la
@@ -575,7 +569,7 @@ html body .auth-out:hover{color:var(--h-or)}
 html body .opts:not(.two) .opt{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
 
 /* ── LES ONGLETS (voulus par Emmanuel) ──
-   Versets / Passages / Fiches : sans fond teinté ni cadre ; l'onglet
+   Versets de base / Mes versets : sans fond teinté ni cadre ; l'onglet
    ouvert en blanc, souligné d'un trait crème, sur un filet commun. */
 html body .modes{background:none;border:0;border-bottom:1px solid var(--h-l1);padding:0;gap:28px;width:100%}
 html body .modes .mode{flex:0 0 auto;padding:10px 2px;background:none;box-shadow:inset 0 -1px 0 transparent}
@@ -818,3 +812,23 @@ html body .opt-pq{display:block;margin-top:12px;padding-top:10px;border-top:1px 
 html body .opt-pq .vnote-titre{display:block;margin:0 0 4px;letter-spacing:.14em}
 html body .opt-pq .vnote-pq{display:block;letter-spacing:normal;text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 @media (prefers-reduced-motion:reduce){html body .opt-pqw,html body .opt-pqw.on{transition-duration:.01ms}}
+
+/* ── LE THÈME DE LA NOTE ──
+   Après « Pourquoi l'apprendre », le nom du thème entre parenthèses, en
+   casse ordinaire ; quand le verset a d'autres notes, il se touche (petit
+   chevron) et déroule sous lui, sans cadre, la liste des thèmes du verset,
+   celui de la note montrée en crème plein. */
+html body .pq-tete{display:block}
+html body .pq-th{text-transform:none;letter-spacing:.02em;font-weight:500;font-size:calc(14px*var(--lvz,1));color:var(--h-t2)}
+html body .pq-choix{position:relative;display:inline-flex;align-items:center;cursor:pointer;color:var(--h-or);transition:opacity .2s}
+html body .pq-choix::before{content:'';position:absolute;inset:-8px -6px}
+@media (hover:hover) and (pointer:fine){html body .pq-choix:hover{opacity:.75}}
+html body .pq-chev{width:12px;height:12px;margin:0 -1px 0 3px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+html body .pq-choix[aria-expanded="true"] .pq-chev{transform:rotate(180deg)}
+html body .pq-liste{display:flex;flex-wrap:wrap;gap:4px 18px;margin:2px 0 10px;animation:fade .25s ease both}
+html body .pq-liste[hidden]{display:none}
+html body .pq-l{position:relative;font-family:var(--h-ui);font-size:calc(14px*var(--lvz,1));line-height:1.5;color:var(--h-t3);cursor:pointer;transition:color .2s}
+html body .pq-l::before{content:'';position:absolute;inset:-5px -8px}
+html body .pq-l.on{color:var(--h-or)}
+@media (hover:hover) and (pointer:fine){html body .pq-l:hover{color:var(--h-or)}}
+html body .q-pq .vnote-pq{display:block}

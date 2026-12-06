@@ -1,10 +1,10 @@
 /* ════════════════════════════════════════════════════════════════════
    LUMEN · FONCTIONNEMENT COMMUN : LA CONVERSATION AVEC L'IA
    Pages : toutes.
-   Emmanuel : « quand on sélectionne un texte avec la souris dans un
-   article, une ressource ou dans la Bible, ajoute un bouton pour poser
-   une question à l'IA », puis « quelque chose d'aussi abouti que Claude
-   sur tous les aspects ».
+   Emmanuel : « quand on sélectionne un texte avec la souris […], ajoute
+   un bouton pour poser une question à l'IA », puis « quelque chose
+   d'aussi abouti que Claude sur tous les aspects ». La sélection vaut
+   dans les cours et les diagrammes d'Étude comme dans la Bible.
 
    Trois façons d'ouvrir une conversation : un texte sélectionné fait
    paraître un petit bandeau (copier, demander à l'IA) ; le bouton de
@@ -143,7 +143,7 @@ function qaSelectionCadre(sel,cadre,source,espece,code,ref){
 /* ── TOUT LE TEXTE DE LA PAGE ──
    Un cours ou un livre est découpé en pages, et la sélection ne montre
    que celle qui est ouverte : l'IA reçoit donc, avec le passage, tout le
-   texte lisible de l'article ou du cours (Emmanuel, après une
+   texte lisible du cours ou du diagramme (Emmanuel, après une
    réponse qui ne voyait que le plan d'un cours). Ni code, ni polices, ni
    images : les mots seuls, titres à la ligne. Le contenu rangé dans un
    modèle de page ou dans des données compte aussi. La conversation
@@ -882,8 +882,7 @@ function qaCleVue(){
 }
 
 /* ── LA CORBEILLE ──
-   Comme pour les articles : une conversation supprimée
-   part d'abord à la corbeille, d'où on la remet ; la poubelle de la
+   Une conversation supprimée part d'abord à la corbeille, d'où on la remet ; la poubelle de la
    corbeille la supprime pour de bon. Au bout de trente jours, elle part
    d'elle-même. La confirmation se fait dans le panneau lui-même, en bas. */
 function qaConfirme(txt){

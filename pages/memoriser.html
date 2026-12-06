@@ -145,8 +145,6 @@ textarea.field{resize:vertical;min-height:92px;line-height:1.45;display:block}
 .mq{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;color:var(--pa2);font-family:var(--display);font-size:15px;line-height:1;transition:color .3s;position:relative}
 .mq::before{content:'';position:absolute;inset:-8px}
 .mq svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round}
-.mq-jum{cursor:pointer}
-.mq-jum:hover{color:var(--or)}
 .mq-ecart{display:none;color:var(--ambre);cursor:pointer}
 .mq-ecart.on{display:inline-flex}
 .mq-ecart:hover{color:var(--or-pale)}
@@ -161,15 +159,8 @@ textarea.field{resize:vertical;min-height:92px;line-height:1.45;display:block}
 .q-ecart::before{content:'';position:absolute;inset:-8px}
 .q-ecart.on{display:block}
 .q-ecart:hover{color:var(--or-pale)}
-/* les deux carrés : le verset posé est aussi dans d'autres catégories */
-.q-jum{display:none;position:absolute;padding:0;cursor:pointer;background:none;border:0}
-.q-jum.on{display:inline-flex}
-.q-jum svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round}
-/* sur la catégorie et la section, les mêmes signes ; un toucher mène au
-   verset concerné, le suivant au verset concerné d'après */
-.cat-jum,.sec-mq-jum{display:none;flex-shrink:0;align-items:center;color:var(--pa2);cursor:pointer}
-.cat-jum.on,.sec-mq-jum.on{display:inline-flex}
-.cat-jum svg,.sec-mq-jum svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round}
+/* sur la catégorie et la section, le même signe ; un toucher mène au
+   verset concerné, ou à leur liste s'il y en a plusieurs */
 .cat-ecart{cursor:pointer}
 .sec-mq{display:inline-flex;align-items:center;gap:10px;margin-right:6px}
 .sec-mq-ecart{display:none;color:var(--ambre);cursor:pointer}
@@ -704,7 +695,7 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
         </div>
         <!-- pourquoi apprendre ce verset (versets de base) : caché, il se
              déplie par le bouton du coin -->
-        <div class="q-pq" id="q-pq" hidden><p class="vnote-titre">Pourquoi l’apprendre</p><p class="vnote-pq" id="q-pq-t"></p></div>
+        <div class="q-pq" id="q-pq" hidden></div>
         <div class="rule"></div>
       </div>
       <div class="opts" id="opts"></div>
@@ -1660,6 +1651,7 @@ function renderQuestion(){
     b.style.animationDelay=(60+i*55)+'ms';
     b.dataset.oid=opt.id;
     const noms={r:t('rap_r'),a:t('rap_a'),v:t('rap_v')};
+    const oNotes=notesDe(opt), oI=rangPq(opt,oNotes,false);
     /* pas de pastilles sur la bonne réponse : on la note déjà en haut
        (Emmanuel : « on survole quand on veut, et on appuie sur le bouton
        quand on veut »). */
@@ -1671,11 +1663,15 @@ function renderQuestion(){
         ?'<span class="num a-pq" title="Pourquoi l’apprendre" aria-label="Pourquoi l’apprendre" aria-expanded="false"><span class="num-n">'+(i+1)+'</span>'+ICONE_PQ+'</span>'
         :'<span class="num">'+(i+1)+'</span>')
       +besc(q.qMode==='vr'?opt[l].ref:opt[l].text)
-      +(opt.note?'<span class="opt-pqw"><span class="opt-pqr"><span class="opt-pq"><span class="vnote-titre">Pourquoi l’apprendre</span><span class="vnote-pq">'+besc(opt.note).replace(/\*([^*]+)\*/g,'<i>$1</i>')+'</span></span></span></span>':'');
+      +(opt.note?'<span class="opt-pqw"><span class="opt-pqr"><span class="opt-pq">'+htmlPq(oNotes,oI)+'</span></span></span>':'');
     b.addEventListener('click',e=>{
       const d=e.target.closest&&e.target.closest('.odot');
       if(d){ e.preventDefault(); poseDepuisOption(opt.id,d.dataset.r); return; }
       if(e.target.closest&&e.target.closest('.a-pq')){ e.preventDefault(); basculePqOption(b); return; }
+      /* le nom du thème déroule les autres thèmes du verset ; en choisir un
+         montre sa note */
+      {const z=b.querySelector('.opt-pq');
+       if(z&&gestePq(e,z,opt,oNotes,j=>{z.innerHTML=htmlPq(oNotes,j);})){e.preventDefault();return;}}
       /* la note dépliée se referme d'un toucher sur son texte, sans répondre
          (une sélection de texte en cours ne la ferme pas) */
       if(e.target.closest&&e.target.closest('.opt-pqw.on')){ e.preventDefault(); if(!(window.getSelection&&String(window.getSelection())))basculePqOption(b); return; }
@@ -2118,14 +2114,6 @@ function indexJumeaux(){
   effectiveCats().forEach(c=>{c.verses.forEach(v=>{const k=cleVerset(v);(m[k]=m[k]||[]).push({cat:c,v:v});});});
   return m;
 }
-function jumeauxDe(catId,vId){
-  const c=effectiveCats().find(x=>x.id===catId); if(!c)return [];
-  const v=c.verses.find(x=>x.id===vId); if(!v)return [];
-  const g=indexJumeaux()[cleVerset(v)]||[];
-  const vus={}; const out=[];
-  g.forEach(x=>{ if(x.cat.id===catId||vus[x.cat.id])return; vus[x.cat.id]=1; out.push(x); });
-  return out;
-}
 /* La progression la plus avancée d'un groupe : la couleur la plus haute,
    puis la réponse la plus récente. */
 function meilleureProg(ids){
@@ -2180,11 +2168,6 @@ function poseNiveau(id,k){
   saveProgress();
   renderCats();
 }
-function montreJumeaux(catId,vId){
-  const j=jumeauxDe(catId,vId); if(!j.length)return;
-  const noms=j.map(x=>x.cat.name.fr||'').filter(Boolean);
-  lvInfo('Ce verset est aussi dans : '+noms.join(', ')+'.\nSa progression est partagée : ce que tu apprends dans l\u2019une compte dans les autres, et il n\u2019est posé qu\u2019une fois par séance.');
-}
 /* ── L'ÉCART AVEC LA BIBLE DU SITE ──
    « Un autre [signe], qui indique si le verset dérive de la Bible du site,
    et une option pour désactiver cet indicateur sur le verset en question,
@@ -2228,33 +2211,26 @@ async function ecartTexte(ref,texte){
 function poseMarqueEcart(id,on){ document.querySelectorAll('[data-ecart="'+id+'"]').forEach(el=>el.classList.toggle('on',!!on)); majEcartsCats(); }
 /* une catégorie porte le signe dès qu'un de ses versets s'écarte sans que ce soit voulu */
 function catEcart(c){ return c.verses.some(v=>!v.libre&&ecartConnu(v)); }
-/* ── LES DEUX CARRÉS ET LE ≠, À SUIVRE À LA TRACE ──
+/* ── LE ≠, À SUIVRE À LA TRACE ──
    Emmanuel : « est-ce que c'est visible depuis la section, la catégorie,
    et qu'on peut ensuite le suivre à la trace ? ». Une catégorie et une
-   section portent les deux signes de leurs versets. Toucher un signe mène
-   au verset concerné ; s'il y en a plusieurs, il ouvre leur liste, d'où
-   l'on choisit. */
-function aJumeaux(c,v){
-  const g=(IDX_JUM||(IDX_JUM=indexJumeaux()))[cleVerset(v)]||[];
-  return g.some(x=>x.cat.id!==c.id);
-}
-function catJum(c){ return c.verses.some(v=>aJumeaux(c,v)); }
+   section portent le signe de leurs versets qui s'écartent de la Bible du
+   site. Toucher le signe mène au verset concerné ; s'il y en a plusieurs,
+   il ouvre leur liste, d'où l'on choisit. */
 /* les versets concernés, dans l'ordre de la liste */
-function versetsSignes(cats,genre){
+function versetsSignes(cats){
   const out=[];
-  cats.forEach(c=>c.verses.forEach(v=>{
-    if(genre==='ecart'?(!v.libre&&ecartConnu(v)):aJumeaux(c,v))out.push({c,v});
-  }));
+  cats.forEach(c=>c.verses.forEach(v=>{ if(!v.libre&&ecartConnu(v))out.push({c,v}); }));
   return out;
 }
 /* un seul verset concerné : on y va ; plusieurs : la liste, d'où l'on
    choisit (Emmanuel : toucher plusieurs fois à l'aveugle « n'est pas le
    plus top ») */
-function suitTrace(cle,cats,genre){
-  const l=versetsSignes(cats,genre); if(!l.length)return;
+function suitTrace(cats){
+  const l=versetsSignes(cats); if(!l.length)return;
   if(l.length===1){vaVerset(l[0].c.id,l[0].v.id);return;}
   const host=$('move-list'); host.innerHTML='';
-  $('mmove-title').textContent=l.length+(genre==='ecart'?' versets s’écartent de la Bible':' versets sont aussi ailleurs');
+  $('mmove-title').textContent=l.length+' versets s’écartent de la Bible';
   $('mmove-cancel').textContent='Fermer';
   l.forEach(x=>{
     const d=x.v.fr||{};
@@ -2280,23 +2256,6 @@ function vaVerset(catId,vId){
   const cible=row||cel;
   cible.scrollIntoView({behavior:'smooth',block:'center'});
   if(row){row.classList.remove('vu-trace');void row.offsetWidth;row.classList.add('vu-trace');}
-}
-/* les deux carrés d'un verset : une seule autre catégorie, on y va ;
-   plusieurs, on choisit laquelle */
-function allerJumeau(catId,vId){
-  const j=jumeauxDe(catId,vId); if(!j.length)return;
-  if(j.length===1){vaVerset(j[0].cat.id,j[0].v.id);return;}
-  const host=$('move-list'); host.innerHTML='';
-  $('mmove-title').textContent='Aussi dans…';
-  $('mmove-cancel').textContent='Fermer';
-  j.forEach(x=>{
-    const g=secDe(x.cat.id), sec=g&&S.sections.find(s=>s.id===g);
-    const r=document.createElement('div'); r.className='move-row';
-    r.innerHTML='<span>'+besc(x.cat.name.fr||'')+'</span>'+(sec?'<span class="move-sec">'+besc(sec.name)+'</span>':'');
-    r.onclick=()=>{closeModal('m-move');vaVerset(x.cat.id,x.v.id);};
-    host.appendChild(r);
-  });
-  openModal('m-move');
 }
 function majEcartsCats(){
   document.querySelectorAll('[data-catecart]').forEach(el=>{
@@ -2332,15 +2291,6 @@ async function accepteEcart(catId,vId){
   for(const cid in aSauver){ try{await saveCat(aSauver[cid]);}catch(e){console.warn('ecart',e);} }
   if(S.cur&&S.cur.item&&cibles.some(x=>x.v.id===S.cur.item.id)){ S.cur.item.libre=true; majEcartQuestion(); }
   if(!enSession())renderCats(); else majEcartsCats();
-}
-/* ── PENDANT LA SÉRIE : LES SIGNES SUR LA QUESTION ET LES PROPOSITIONS ──
-   Les deux carrés paraissent en haut du cadre quand le verset posé est
-   aussi ailleurs (un toucher dit où). Chaque proposition porte, dans son
-   coin, le ≠ et les deux carrés de son verset. */
-function catsDuVerset(it){
-  const k=cleVerset(it), g=(IDX_JUM||(IDX_JUM=indexJumeaux()))[k]||[], vus={}, out=[];
-  g.forEach(x=>{if(!vus[x.cat.id]){vus[x.cat.id]=1;out.push(x.cat);}});
-  return out;
 }
 /* ── POURQUOI L'APPRENDRE, PENDANT UNE SÉRIE ──
    Un verset de base porte sa note : un bouton, dans le coin de la question,
@@ -2402,11 +2352,64 @@ function rangePropositions(g,avant,focus){
       g._fl.push(c.animate([k0,k1],{duration:340,easing:E_ENTREE}));}
   });
 }
+/* ── UNE NOTE PAR THÈME, À TOUR DE RÔLE ──
+   Un même verset de base revient dans plusieurs thèmes, chacun avec sa
+   note. Pendant une série, chaque passage du verset montre la note du
+   thème suivant (Emmanuel : « faire tourner les notes »), en partant de
+   celle du thème où il a été tiré. Le nom du thème se lit entre
+   parenthèses après « Pourquoi l'apprendre » ; quand le verset a d'autres
+   notes, le toucher déroule la liste de ses thèmes, sans cadre, et en
+   choisir un montre sa note, qui devient le point de départ du tour
+   suivant. Le tour se garde sur l'appareil, verset par verset. */
+const ICONE_CHEV='<svg class="pq-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>';
+const fmtNote=n=>besc(n).replace(/\*([^*]+)\*/g,'<i>$1</i>');
+function notesDe(it){
+  if(!it||!it.note)return [];
+  const g=(IDX_JUM||(IDX_JUM=indexJumeaux()))[cleVerset(it)]||[], vus={}, out=[];
+  g.forEach(x=>{const n=x.v.note;if(!n||vus[n])return;vus[n]=1;out.push({theme:(x.cat.name&&x.cat.name.fr)||'',note:n});});
+  if(!out.length)out.push({theme:'',note:it.note});
+  return out;
+}
+const clePq=()=>'lv_memo_pq_'+(S.uid||'v');
+function tourLit(){try{return JSON.parse(localStorage.getItem(clePq())||'{}')||{};}catch(_){return {};}}
+function tourPose(k,i){const t=tourLit();t[k]=i;try{localStorage.setItem(clePq(),JSON.stringify(t));}catch(_){}}
+/* la note à montrer : avancer d'un cran pour la question, rester où le
+   tour en est pour une proposition */
+function rangPq(it,notes,avance){
+  if(notes.length<2)return 0;
+  const k=cleVerset(it), t=tourLit()[k];
+  const propre=Math.max(0,notes.findIndex(x=>x.note===it.note));
+  if(typeof t!=='number'||t<0||t>=notes.length){if(avance)tourPose(k,propre);return propre;}
+  if(!avance)return t;
+  const i=(t+1)%notes.length; tourPose(k,i); return i;
+}
+function htmlPq(notes,i){
+  const n=notes[i], plus=notes.length>1;
+  return '<span class="vnote-titre pq-tete">Pourquoi l’apprendre'
+    +(n.theme?' <span class="pq-th'+(plus?' pq-choix" role="button" tabindex="0" aria-expanded="false" title="Choisir la note d’un autre thème':'')+'">('+besc(n.theme)+(plus?ICONE_CHEV:'')+')</span>':'')+'</span>'
+    +(plus?'<span class="pq-liste" hidden>'+notes.map((x,j)=>'<span class="pq-l'+(j===i?' on':'')+'" data-pqi="'+j+'" role="button" tabindex="0">'+besc(x.theme)+'</span>').join('')+'</span>':'')
+    +'<span class="vnote-pq">'+fmtNote(n.note)+'</span>';
+}
+/* un geste dans une note : dérouler la liste des thèmes, ou en choisir un ;
+   rend vrai quand le geste lui revenait */
+function gestePq(e,z,it,notes,pose){
+  const ch=e.target.closest&&e.target.closest('.pq-choix');
+  if(ch&&z.contains(ch)){const l=z.querySelector('.pq-liste');if(l){l.hidden=!l.hidden;ch.setAttribute('aria-expanded',l.hidden?'false':'true');}return true;}
+  const li=e.target.closest&&e.target.closest('.pq-l');
+  if(li&&z.contains(li)){const j=+li.dataset.pqi;if(notes[j]){tourPose(cleVerset(it),j);pose(j);}return true;}
+  return false;
+}
 function majPourquoi(){
   const q=S.cur, b=$('q-pq-b'), z=$('q-pq'); if(!b||!z)return;
-  const n=q&&q.item&&q.item.note;
-  b.classList.toggle('on',!!n); b.setAttribute('aria-expanded','false'); z.hidden=true;
-  $('q-pq-t').innerHTML=n?besc(n).replace(/\*([^*]+)\*/g,'<i>$1</i>'):'';
+  const it=q&&q.item, notes=notesDe(it);
+  b.classList.toggle('on',!!notes.length); b.setAttribute('aria-expanded','false'); z.hidden=true;
+  if(!q)return;
+  q.pqNotes=notes; q.pqI=rangPq(it,notes,true);
+  z.innerHTML=notes.length?htmlPq(notes,q.pqI):'';
+}
+function clicPourquoi(e){
+  const q=S.cur, z=$('q-pq'); if(!q||!z||!q.pqNotes)return;
+  gestePq(e,z,q.item,q.pqNotes,j=>{q.pqI=j;z.innerHTML=htmlPq(q.pqNotes,j);});
 }
 function basculePourquoi(){
   const b=$('q-pq-b'), z=$('q-pq'); if(!b||!z||!b.classList.contains('on'))return;
@@ -2533,8 +2536,7 @@ async function deleteTrashPerm(vId){
    Emmanuel : « pour les corbeilles du site, mets un délai avant une
    suppression automatique ». Un verset à la corbeille depuis plus de
    trente jours part pour de bon, comme par « Supprimer », sans question.
-   Le même délai vaut pour les corbeilles d'Articles, de Ressources et des
-   questions à l'IA. */
+   Le même délai vaut pour la corbeille des questions à l'IA. */
 const CORBEILLE_JOURS=30;
 function purgeTrash(){
   const limite=Date.now()-CORBEILLE_JOURS*864e5;
@@ -2770,6 +2772,8 @@ document.addEventListener('DOMContentLoaded',()=>{
   $('q-ecart').addEventListener('click',()=>{ const it=S.cur&&S.cur.item; if(it)accepteEcart(it.catId,it.id); });
   $('odots-tog').addEventListener('click',basculePastillesOptions);
   $('q-pq-b').addEventListener('click',basculePourquoi);
+  $('q-pq').addEventListener('click',clicPourquoi);
+  $('q-pq').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.getAttribute&&e.target.getAttribute('role')==='button'){e.preventDefault();e.target.click();}});
   $('rappel').addEventListener('click',e=>{
     const b=e.target.closest?e.target.closest('.rap'):null;
     if(b&&!b.disabled)noteRappel(b.dataset.r);
@@ -2800,18 +2804,17 @@ document.addEventListener('DOMContentLoaded',()=>{
   $('cat-list').addEventListener('click',async e=>{
     // en-têtes de section : traités avant les catégories, car ils vivent hors
     // de tout élément .cat
-    const sme=e.target.closest('[data-sececart],[data-secjum]');
+    const sme=e.target.closest('[data-sececart]');
     if(sme){
-      const sid=sme.dataset.sececart||sme.dataset.secjum, genre=sme.dataset.sececart?'ecart':'jum';
+      const sid=sme.dataset.sececart;
       const g=groupesCats().find(x=>(x.sec?x.sec.id:'__libres')===sid);
-      if(g)suitTrace('s:'+sid+':'+genre,g.cats,genre);
+      if(g)suitTrace(g.cats);
       return;
     }
-    const cme=e.target.closest('[data-catecart],[data-catjum]');
+    const cme=e.target.closest('[data-catecart]');
     if(cme){
-      const cid=cme.dataset.catecart||cme.dataset.catjum, genre=cme.dataset.catecart?'ecart':'jum';
-      const c=effectiveCats().find(x=>x.id===cid);
-      if(c)suitTrace('c:'+cid+':'+genre,[c],genre);
+      const c=effectiveCats().find(x=>x.id===cme.dataset.catecart);
+      if(c)suitTrace([c]);
       return;
     }
     const sgo=e.target.closest('[data-secgo]');
@@ -2832,8 +2835,6 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(ecv){accepteEcart(id,ecv.dataset.ecart);return;}
     const niv=e.target.closest('[data-niv]');
     if(niv){poseNiveau(niv.dataset.nivid,niv.dataset.niv);return;}
-    const jum=e.target.closest('[data-jum]');
-    if(jum){allerJumeau(id,jum.dataset.jum);return;}
     const notev=e.target.closest('[data-notev]');
     if(notev){const vid=notev.dataset.notev;S.noteV[vid]=!S.noteV[vid];const r=notev.closest('.vrow');if(r)r.classList.toggle('note-on',!!S.noteV[vid]);return;}
     const editv=e.target.closest('[data-editv]');
@@ -2961,7 +2962,7 @@ function normaliseBase(cats){
 async function chargerBaseLV(){if(PRE.length)return;try{const s=await db.doc('config/memoriser').get();if(s.exists){const c=s.data().categories;if(Array.isArray(c)&&c.length){const n=normaliseBase(c);PRE.length=0;n.forEach(x=>PRE.push(x));}}}catch(e){}}
 /* Le service worker ne couvre que Mémoriser (portée « /memoriser ») : posé sur
    « / », il s'installerait sur tout le site, et l'application installée
-   revendiquerait la Bible et les articles comme siens. Une ancienne
+   revendiquerait la Bible et Étude comme siennes. Une ancienne
    installation à la racine est retirée au passage. */
 if('serviceWorker' in navigator){
   try{

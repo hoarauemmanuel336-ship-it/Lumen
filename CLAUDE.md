@@ -98,5 +98,6 @@ Les commentaires sont la mémoire du projet : ils disent pourquoi une chose est 
 - L'histoire (dates, « avant c'était… », récits de bugs) vit dans les messages de dépôt sur GitHub, pas dans le code.
 - Quand l'IA change le code, elle met à jour le commentaire qui l'accompagne dans le même mouvement ; quand une chose disparaît, son commentaire disparaît avec elle. Un commentaire ne contredit jamais le code.
 - Un commentaire qui répète ce que le code dit clairement n'a pas lieu d'être.
+- Les commentaires sont l'affaire de l'IA, à chaque travail, sans qu'Emmanuel ait à le demander (Emmanuel : « tu dois toujours gérer les commentaires »). Quand une page, une fonction ou un réglage disparaît ou change, elle cherche dans tout le dépôt ce qui en parle encore (commentaires, habillage, documentation, consignes de l'IA du site) et le corrige ou le retire dans le même dépôt, avec le code et les styles qui ne servaient qu'à lui.
 
 La fabrication retire les commentaires du site envoyé au navigateur.

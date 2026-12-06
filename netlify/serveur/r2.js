@@ -1,9 +1,10 @@
 /* ============================================================
    LUMEN — le coffre R2
-   Les gros contenus du site (pages HTML des ressources et des
-   articles, images, PDF, copies « avant correction ») vivent dans le
-   coffre « lumen-ressources » de Cloudflare R2, qui parle le langage
-   S3. Firestore ne garde que les petites fiches.
+   Les gros contenus du site (cours et diagrammes d'Étude, méditations,
+   saints du jour, intentions du pape, dimanches de l'année, et les pages,
+   images, PDF et copies des anciennes ressources et des anciens articles)
+   vivent dans le coffre « lumen-ressources » de Cloudflare R2, qui parle
+   le langage S3. Firestore ne garde que les petites fiches.
    Les trois secrets (R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
    R2_ENDPOINT) vivent dans les variables d'environnement de Netlify ;
    les mêmes sont rangés dans GitHub pour le robot d'envoi.

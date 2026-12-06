@@ -6,8 +6,9 @@
    avec Claude ».
    Ce que la page fait pour l'IA pendant une conversation, avec les
    données du compte connecté :
-   - la bibliothèque : chercher et lire dans les articles, les
-     ressources et les notes de la Bible ;
+   - la bibliothèque : chercher et lire dans les anciens articles et les
+     anciennes ressources du compte (gardés sans page pour les afficher)
+     et dans les notes de la Bible ;
    - les conversations passées (« Mes questions ») ;
    - la mémoire propre au site (users/…/meta/ia_memoire), une par compte ;
    - les pièces jointes (images, PDF), gardées dans le compte ;

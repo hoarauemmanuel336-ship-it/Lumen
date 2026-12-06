@@ -375,7 +375,7 @@ html body .tog-sw.on::after{left:21px;background:#000}
    d'interface, sans majuscules espacées ; le survol les éclaircit et les
    soulève d'une lueur. Leurs coins arrondis sont réglés plus bas.
    ════════════════════════════════════════════════════════════════════ */
-html:root body :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-2,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-rouvrir,.res-lien,.res-plein-x,.qc-sortie){
+html:root body :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-plein-x){
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   min-height:44px;padding:11px 22px;border:0;border-radius:0;
   background:var(--h-or);color:#000;
@@ -383,7 +383,7 @@ html:root body :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct
   box-shadow:0 0 0 0 transparent;
   transition:background .25s,box-shadow .3s,transform .2s,color .25s;
 }
-html:root body :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-2,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-rouvrir,.res-lien,.res-plein-x,.qc-sortie):is(:hover,:focus-visible){
+html:root body :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-plein-x):is(:hover,:focus-visible){
   background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;border-color:transparent;
   box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);
 }
@@ -396,23 +396,17 @@ html:root body :is(.auth-google,.auth-m-google,.ab-google) svg{flex:none}
 
 /* rangées d'actions */
 html body .acts{gap:10px}
-html body #acts-liste{gap:10px}
-/* les rangées d'actions des listes (Articles) :
-   les pages leur donnent des capitales espacées, ramenées ici à la voix
-   des boutons */
-html:root body #acts-liste .act{letter-spacing:.01em;text-transform:none;background-image:none;white-space:nowrap}
-html:root body #acts-liste .act::before,html:root body #acts-liste .act::after{content:none}
 
 /* ════════════════════════════════════════════════════════════════════
    8. LES « ⋯ » : blancs, bien allumés, partout. Un fond sombre paraît
    derrière eux au survol.
    ════════════════════════════════════════════════════════════════════ */
-html body :is(.art-menu,.ct-menu,.rub-menu,.ry-menu,.nt-menu,.sec-menu){
+html body :is(.nt-menu,.sec-menu){
   color:#fff;opacity:1;border-radius:0;
   text-shadow:0 0 10px rgba(255,255,255,.7),0 0 20px rgba(255,255,255,.3);
   transition:background .2s,text-shadow .2s;
 }
-html body :is(.art-menu,.ct-menu,.rub-menu,.ry-menu,.nt-menu,.sec-menu):is(:hover,:focus-visible){
+html body :is(.nt-menu,.sec-menu):is(:hover,:focus-visible){
   background:var(--h-s3);color:#fff;text-shadow:0 0 12px rgba(255,255,255,.95),0 0 26px rgba(255,255,255,.45);
 }
 
@@ -496,41 +490,31 @@ html.barre-rangee body .barre-poignee svg{display:block;width:30px;height:9px;ma
    Partout où plusieurs boutons crème se suivent, ils se collent en un seul
    bandeau, comme la barre qui paraît sous un verset choisi dans la Bible :
    un fond crème, chaque action une case, un mince trait sombre entre deux
-   cases ; le survol éclaircit la case seule. Les listes à deux rangées
-   (Articles, Ressources) empilent leurs deux rangées dans le même bandeau.
+   cases ; le survol éclaircit la case seule.
    Sur téléphone, le bandeau prend toute la largeur et ses cases se
    partagent les lignes, séparées par le même trait.
    Un bouton seul reste un bouton seul.
    ════════════════════════════════════════════════════════════════════ */
-html:root body:not(#_) :is(#acts-liste:has(>.acts-haut),#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts){
+html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts){
   display:flex;flex-wrap:nowrap;align-items:stretch;justify-content:center;gap:0;width:fit-content;max-width:100%;
   margin-left:auto;margin-right:auto;padding:3px;background:var(--h-or);border:0;border-radius:0;
   box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent);
   -webkit-backdrop-filter:none;backdrop-filter:none;position:static;transform:none;left:auto;
 }
 html:root body:not(#_):not(#_) .nzm-acts{margin-right:0}
-html:root body:not(#_) #acts-liste:has(>.acts-haut){flex-direction:column}
-html:root body:not(#_) #acts-liste>:is(.acts-haut,.acts-outils){display:flex;flex-wrap:nowrap;gap:0;margin:0;padding:0;background:none;justify-content:stretch}
-html:root body:not(#_) #acts-liste>.acts-outils{border-top:1px solid color-mix(in srgb,var(--h-or) 84%,#000)}
-html:root body:not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){
+html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){
   position:relative;flex:1 1 auto;min-width:0;min-height:40px;height:auto;margin:0;padding:9px 18px;border:0;border-radius:0;
   background:transparent;box-shadow:none;transform:none;white-space:nowrap;
   font-family:var(--h-ui);font-size:13.5px;font-weight:600;letter-spacing:.01em;text-transform:none;line-height:1.2;color:#000;
 }
-html:root body:not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)+:is(.act,.ghost-btn,.notes-btn)::before{
+html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)+:is(.act,.ghost-btn,.notes-btn)::before{
   content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:rgba(0,0,0,.16);inset-inline-end:auto;
 }
 @media(max-width:600px){
-  html:root body:not(#_) :is(#acts-liste:has(>.acts-haut),#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts){width:100%;flex-wrap:wrap}
-  html:root body:not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){flex:1 1 30%;background:var(--h-or)}
-  html:root body:not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){min-height:44px;padding:8px 8px;font-size:13px;white-space:normal}
+  html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts){width:100%;flex-wrap:wrap}
+  html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){flex:1 1 30%;background:var(--h-or)}
+  html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){min-height:44px;padding:8px 8px;font-size:13px;white-space:normal}
 }
-
-/* un bouton réduit à son icône (la poubelle) : la case reste à la taille
-   des autres, l'icône centrée */
-html:root body .act.act-ic .ic-poubelle{display:block;width:18px;height:18px}
-html:root body .act.act-ic .corb-n{margin-left:7px;font-variant-numeric:tabular-nums;line-height:1}
-html:root body .act.act-ic{gap:0}
 
 /* ════════════════════════════════════════════════════════════════════
    LES BOUTONS ARRONDIS
@@ -540,15 +524,15 @@ html:root body .act.act-ic{gap:0}
    soulève d'une lueur. Les coins des cases sont repris plus bas (« LES
    CASES DES BANDEAUX »).
    ════════════════════════════════════════════════════════════════════ */
-html:root body:not(#_) :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-2,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-rouvrir,.res-lien,.mini-act,.trash-act,.mv-bible,.mbib-tout,.jt-act,.notes-btn){border-radius:12px}
+html:root body:not(#_) :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.mini-act,.trash-act,.mv-bible,.mbib-tout,.notes-btn){border-radius:12px}
 
 /* les bandeaux : le contour arrondi, chaque case arrondie à l'intérieur */
-html:root body:not(#_):not(#_) :is(#acts-liste:has(>.acts-haut),#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts){border-radius:14px;overflow:visible}
-html:root body:not(#_):not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){
+html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts){border-radius:14px;overflow:visible}
+html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){
   border-radius:11px;transition:background .25s,box-shadow .3s,transform .2s}
 /* le trait de séparation s'efface autour de la case survolée */
-html:root body:not(#_):not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::before,
-html:root body:not(#_):not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:0}
+html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::before,
+html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:0}
 /* Mémoriser : le bandeau des créations et « Commencer » forment un seul bloc
    arrondi ; « Commencer » est la case du bas */
 html:root body:not(#_):not(#_) #app .cat-acts{border-radius:14px 14px 0 0}
@@ -559,16 +543,16 @@ html:root body:not(#_) #app .start,html:root body:not(#_) #app .start:is(:hover,
      cases, le même petit trait que sur ordinateur, vertical dans une ligne,
      et un trait sur toute la largeur d'une ligne à l'autre ; la case survolée s'arrondit et se
      soulève comme un bouton seul. */
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:3px;background:var(--h-or);border:0;border-radius:14px;overflow:visible}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:3px;background:var(--h-or);border:0;border-radius:14px;overflow:visible}
   html:root body:not(#_):not(#_) #app .cat-acts{padding-bottom:0;border-radius:14px 14px 0 0}
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){grid-column:span 2;order:0;background:transparent;box-shadow:none;border-radius:11px}
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])),
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"]))~:is(.act,.ghost-btn,.notes-btn):not([style*="none"]){grid-column:span 3}
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])){grid-column:span 6}
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)::before,html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)::after{content:none}
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):not(:nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])))::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(n+4 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"]))::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
-  html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::before,html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::after,html:root body:not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:0}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){grid-column:span 2;order:0;background:transparent;box-shadow:none;border-radius:11px}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])),
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"]))~:is(.act,.ghost-btn,.notes-btn):not([style*="none"]){grid-column:span 3}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])){grid-column:span 6}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)::before,html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)::after{content:none}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):not(:nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])))::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(n+4 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"]))::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::before,html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::after,html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:0}
 }
 
 /* ── LES BOUTONS EMPILÉS DU COMPTE ──
@@ -586,10 +570,6 @@ html:root body:not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)+:is(.bac
 /* la barre de la Bible, modèle des bandeaux, s'arrondit de même */
 html:root body:not(#_) .sb-act{border-radius:14px}
 html:root body:not(#_) .sb-btn{border-radius:11px;transition:background .25s,box-shadow .3s,transform .2s}
-/* les deux boutons de chaque ligne de la corbeille des Ressources */
-html:root body .jt-act+.jt-act::before{transition:opacity .2s}
-html:root body .jt-act:is(:hover,:focus-visible)::before,html:root body .jt-act:is(:hover,:focus-visible)+.jt-act::before{opacity:0}
-
 /* ════════════════════════════════════════════════════════════════════
    LES AUTRES BOUTONS CRÈME
    Les autres boutons crème du site sont arrondis eux aussi et se
@@ -598,32 +578,32 @@ html:root body .jt-act:is(:hover,:focus-visible)::before,html:root body .jt-act:
    arrondis aussi. Les boutons d'une fenêtre (Annuler, Valider…) se
    collent en bandeau, comme ailleurs.
    ════════════════════════════════════════════════════════════════════ */
-html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,.surl-item .surl-oter,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.depose .act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.ttx-b){
+html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,.surl-item .surl-oter,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.m-annul,.m-ok,.m-cancel,.m-reset,.ttx-b){
   border-radius:12px;transition:background .25s,box-shadow .3s,transform .2s,color .25s}
-html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.depose .act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2):is(:hover,:focus-visible){
+html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.m-annul,.m-ok,.m-cancel,.m-reset):is(:hover,:focus-visible){
   background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
-html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.depose .act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2):active{transform:scale(.97)}
-html:root body:not(#_) .poignee,html:root body:not(#_) .fil span.cible{border-radius:8px}
+html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.m-annul,.m-ok,.m-cancel,.m-reset):active{transform:scale(.97)}
+html:root body:not(#_) .fil span.cible{border-radius:8px}
 html:root body:not(#_) #sel-barre{border-radius:16px}
 html:root body:not(#_) .sb-chip{border-radius:10px}
 
 /* les boutons d'une fenêtre, collés en bandeau */
-html:root body:not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)~:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)){
+html:root body:not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset)~:is(.m-annul,.m-ok,.m-cancel,.m-reset)){
   display:flex;flex-wrap:nowrap;gap:0;width:fit-content;max-width:100%;margin-left:auto;padding:3px;border-radius:14px;background:var(--h-or);
   box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent)}
-html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2){position:relative;margin:0;border-radius:11px;background:transparent;box-shadow:none}
-html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)+:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)::before{
+html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset){position:relative;margin:0;border-radius:11px;background:transparent;box-shadow:none}
+html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset)+:is(.m-annul,.m-ok,.m-cancel,.m-reset)::before{
   content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
 /* une fenêtre à un seul bouton garde son bouton seul, arrondi */
-html:root body:not(#_):not(#_) .modal-btns:not(:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)~:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)))>:is(.m-annul,.m-ok,.m-cancel,.m-reset){background:var(--h-or)}
+html:root body:not(#_):not(#_) .modal-btns:not(:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset)~:is(.m-annul,.m-ok,.m-cancel,.m-reset)))>:is(.m-annul,.m-ok,.m-cancel,.m-reset){background:var(--h-or)}
 @media(max-width:600px){
-  html:root body:not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)~:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)){width:100%;display:flex}
-  html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2){flex:1 1 0;min-width:0;width:auto;padding-left:8px;padding-right:8px}
+  html:root body:not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset)~:is(.m-annul,.m-ok,.m-cancel,.m-reset)){width:100%;display:flex}
+  html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset){flex:1 1 0;min-width:0;width:auto;padding-left:8px;padding-right:8px}
   /* la fenêtre du choix d'un passage empile ses trois boutons */
   html:root body:not(#_):not(#_) #m-bib .modal-btns{flex-direction:column!important}
   /* ordre affiché : Valider, le verset entier, Annuler ; un trait au-dessus
      de chaque bouton sauf le premier affiché */
-  html:root body:not(#_):not(#_) #m-bib .modal-btns>:is(.m-annul,.m-ok,.mbib-2)::before{content:'';position:absolute;left:16px;right:16px;top:0;bottom:auto;width:auto;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
+  html:root body:not(#_):not(#_) #m-bib .modal-btns>:is(.m-annul,.m-ok)::before{content:'';position:absolute;left:16px;right:16px;top:0;bottom:auto;width:auto;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
   html:root body:not(#_):not(#_) #m-bib .modal-btns>.m-ok::before{content:none}
 }
 /* l'interrupteur « Onglet Bible » : une pilule et une pastille rondes */
@@ -633,8 +613,8 @@ html:root body:not(#_) .tog-sw::after{border-radius:50%}
 /* ── LA CASE SURVOLÉE VA JUSQU'AU BORD ──
    Le bandeau n'a pas de rembourrage : la case survolée s'éclaire jusqu'à
    son bord. */
-html:root body:not(#_):not(#_):not(#_) :is(#acts-liste:has(>.acts-haut),#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.pile-btn,.sb-act){padding:0}
-html:root body:not(#_):not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)~:is(.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2)){padding:0}
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.pile-btn,.sb-act){padding:0}
+html:root body:not(#_):not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset)~:is(.m-annul,.m-ok,.m-cancel,.m-reset)){padding:0}
 
 
 /* ════════════════════════════════════════════════════════════════════
@@ -650,72 +630,50 @@ html:root body:not(#_):not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-ca
 /* les bandeaux de Mémoriser */
 html:root body:not(#_):not(#_):not(#_):not(#_) :is(.bandeau-mini,.trash-acts){display:inline-flex;flex-wrap:nowrap;align-items:stretch;gap:0;padding:0;border-radius:14px;background:var(--h-or);
   box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent)}
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(.bandeau-mini,.trash-acts)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn){position:relative;margin:0;background:transparent;box-shadow:none;transition:background .25s,box-shadow .3s,transform .2s}
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(.bandeau-mini,.trash-acts)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn)::before{content:'';position:absolute;left:0;top:11px;bottom:11px;right:auto;width:1px;height:auto;inset-inline-start:0;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(.bandeau-mini,.trash-acts)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn){position:relative;margin:0;background:transparent;box-shadow:none;transition:background .25s,box-shadow .3s,transform .2s}
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(.bandeau-mini,.trash-acts)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)::before{content:'';position:absolute;left:0;top:11px;bottom:11px;right:auto;width:1px;height:auto;inset-inline-start:0;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
 html:root body:not(#_):not(#_):not(#_):not(#_) .cat-custom-acts{display:block}
 
 /* toutes les cases : coins droits, puis arrondies seulement dans les coins du bandeau */
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn){border-radius:0}
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-top-left-radius:14px;border-bottom-left-radius:14px}
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-top-right-radius:14px;border-bottom-right-radius:14px}
-html:root body:not(#_):not(#_):not(#_):not(#_) #app .cat-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]){border-bottom-left-radius:0;border-bottom-right-radius:0}
-html:root body:not(#_):not(#_):not(#_):not(#_) #acts-liste>.acts-haut>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-top-left-radius:14px}
-html:root body:not(#_):not(#_):not(#_):not(#_) #acts-liste>.acts-haut>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-top-right-radius:14px}
-html:root body:not(#_):not(#_):not(#_):not(#_) #acts-liste>.acts-outils>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-bottom-left-radius:14px}
-html:root body:not(#_):not(#_):not(#_):not(#_) #acts-liste>.acts-outils>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-bottom-right-radius:14px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn){border-radius:0}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-top-left-radius:14px;border-bottom-left-radius:14px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-top-right-radius:14px;border-bottom-right-radius:14px}
+html:root body:not(#_):not(#_):not(#_):not(#_) #app .cat-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){border-bottom-left-radius:0;border-bottom-right-radius:0}
 html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn):not([style*="none"]):nth-child(1 of :is(.bacct-btn,.macct-btn,.auth-m-btn):not([style*="none"])){border-top-left-radius:14px;border-top-right-radius:14px}
 html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn):not([style*="none"]):nth-last-child(1 of :is(.bacct-btn,.macct-btn,.auth-m-btn):not([style*="none"])){border-bottom-left-radius:14px;border-bottom-right-radius:14px}
 
-/* Sur ordinateur, les deux groupes du bandeau d'Articles et de Ressources
-   (créer, puis organiser) tiennent sur une seule ligne, séparés par le même
-   petit trait ; sur téléphone, ils restent l'un sous l'autre. */
-@media(min-width:601px){
-  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #acts-liste:has(>.acts-haut){flex-direction:row}
-  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #acts-liste>.acts-outils{position:relative;border-top:0}
-  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #acts-liste>.acts-outils::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:rgba(0,0,0,.16)}
-  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #acts-liste>:is(.acts-haut,.acts-outils)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]){border-radius:0}
-  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #acts-liste>.acts-haut>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-top-left-radius:14px;border-bottom-left-radius:14px}
-  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #acts-liste>.acts-outils>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-top-right-radius:14px;border-bottom-right-radius:14px}
-}
-
 /* le survol : l'éclat sur toute la case, une lueur autour, sans liseré */
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(:is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),:is(#acts-liste>.acts-haut,#acts-liste>.acts-outils)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn),.jt-act):is(:hover,:focus-visible){z-index:1;background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);transform:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible){z-index:1;background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);transform:none}
 /* au survol, la case éclairée s'arrondit de tous côtés, même au milieu
    d'un bandeau (Emmanuel : l'arrondi ne doit pas être d'un seul côté) */
-html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),:is(#acts-liste>.acts-haut,#acts-liste>.acts-outils)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn),.jt-act):is(:hover,:focus-visible){border-radius:11px}
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(:is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),:is(#acts-liste>.acts-haut,#acts-liste>.acts-outils)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible)::before,
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(:is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),:is(#acts-liste>.acts-haut,#acts-liste>.acts-outils)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn)::before,
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible){border-radius:11px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible)::before,
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)::before,
 html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn):is(:hover,:focus-visible)+:is(.bacct-btn,.macct-btn,.auth-m-btn)::before{opacity:0}
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(:is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),:is(#acts-liste>.acts-haut,#acts-liste>.acts-outils)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):active{transform:none}
-/* la corbeille des Ressources : deux cases collées, coins extérieurs arrondis */
-html:root body:not(#_):not(#_):not(#_):not(#_) .jt-act{border-radius:0}
-html:root body:not(#_):not(#_):not(#_):not(#_) .jt-act:not(:has(~.jt-act)):not(.jt-act~.jt-act){border-radius:12px}
-html:root body:not(#_):not(#_):not(#_):not(#_) .jete>.jt-act:not(.jt-act~.jt-act){border-radius:12px 0 0 12px}
-html:root body:not(#_):not(#_):not(#_):not(#_) .jete>.jt-act~.jt-act{border-radius:0 12px 12px 0}
-
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):active{transform:none}
 @media(max-width:600px){
   /* trois cases par ligne : seules les cases des coins s'arrondissent */
-  html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]){border-radius:0}
-  html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-top-left-radius:14px}
-  html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(3 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])),
-  html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(-n+2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-top-right-radius:14px}
-  html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])):nth-last-child(-n+3 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-bottom-left-radius:14px}
-  html:root body:not(#_):not(#_):not(#_):not(#_) :is(#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-bottom-right-radius:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){border-radius:0}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-top-left-radius:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])),
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(-n+2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-top-right-radius:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(-n+3 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-bottom-left-radius:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-bottom-right-radius:14px}
   html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:100%}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn){grid-column:span 2;min-height:40px;padding:8px 6px;white-space:normal;text-align:center}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])),html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]))~:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]){grid-column:span 3}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){grid-column:span 6}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn)::before{content:none}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):not(:nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])))::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(n+4 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]))::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn){grid-column:span 2;min-height:40px;padding:8px 6px;white-space:normal;text-align:center}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])),html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]))~:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){grid-column:span 3}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){grid-column:span 6}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)::before{content:none}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):not(:nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])))::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(n+4 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]))::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
   /* la corbeille de Mémoriser empile ses deux actions */
   html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts{display:flex;flex-direction:column}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]){border-radius:0}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-radius:14px 14px 0 0}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"])){border-radius:0 0 14px 14px}
-  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn)::before{left:14px;right:14px;top:0;bottom:auto;width:auto;height:1px}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){border-radius:0}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-radius:14px 14px 0 0}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-radius:0 0 14px 14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)::before{left:14px;right:14px;top:0;bottom:auto;width:auto;height:1px}
   /* la fenêtre du choix d'un passage empile ses trois boutons */
-  html:root body:not(#_):not(#_):not(#_):not(#_) #m-bib .modal-btns>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.mbib-2,.sb-btn):not([style*="none"]){border-radius:0}
+  html:root body:not(#_):not(#_):not(#_):not(#_) #m-bib .modal-btns>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){border-radius:0}
   html:root body:not(#_):not(#_):not(#_):not(#_) #m-bib .modal-btns>.m-ok{border-radius:14px 14px 0 0}
   html:root body:not(#_):not(#_):not(#_):not(#_) #m-bib .modal-btns>.m-annul{border-radius:0 0 14px 14px}
 }
@@ -747,11 +705,9 @@ html:root body:not(#_):not(#_) #bp-pan .bp-chip:hover{background:var(--h-s1);bor
 html:root body:not(#_):not(#_) .mbib-chap:hover{background:var(--h-s2);border-color:var(--h-or);color:var(--h-t2)}
 
 /* ── D'AUTRES ÉLÉMENTS DU MÊME GENRE ──
-   Les numéros de chapitre de la Bible et les outils de l'éditeur
-   n'allument que leur contour ; la liste des livres de « Choisir un verset »
+   Les numéros de chapitre de la Bible n'allument que leur contour ; la liste des livres de « Choisir un verset »
    et les résultats de recherche prennent le crème d'accent, comme les menus. */
 html:root body:not(#_):not(#_) a.chap:hover{background:var(--h-s1);border-color:var(--h-or);color:var(--h-t2);box-shadow:none}
-html:root body:not(#_):not(#_) .ou:hover{background:transparent;color:var(--h-t2);box-shadow:inset 0 0 0 1px var(--h-or)}
 html:root body:not(#_):not(#_) :is(.mbib-livre,.rech-item,.srch-v):is(:hover,.kact){background:var(--h-or);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);position:relative;z-index:1}
 html:root body:not(#_):not(#_) :is(.mbib-livre,.rech-item,.srch-v):is(:hover,.kact) *{color:#000!important}
 
@@ -764,7 +720,7 @@ html:root body:not(#_):not(#_):not(#_):not(#_) :is(#sel-barre .sb-oter,.surl-ite
 /* ── UN BOUTON SEUL S'ÉCLAIRE COMME UN BOUTON DE BANDEAU ──
    Les boutons crème posés seuls prennent au survol exactement l'effet des
    cases d'un bandeau : un crème plus clair et la même lueur tout autour. */
-html:root body:not(#_):not(#_):not(#_):not(#_) :is(#bp-pan .bp-page,#bp-pan .bp-aller,#auth-submit,#cat-enr,#ab-valider,#ab-google,#b-google,#auth-google,#b-voir-retour,#mbib-go,#b-nouveau,#lvp-oter,#b-submit,#conf-ok,#start-btn,#finish-btn,#sum-back):is(:hover,:focus-visible){
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(#bp-pan .bp-page,#bp-pan .bp-aller,#auth-submit,#cat-enr,#ab-valider,#ab-google,#b-google,#auth-google,#mbib-go,#lvp-oter,#b-submit,#conf-ok,#start-btn,#finish-btn,#sum-back):is(:hover,:focus-visible){
   background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;
   box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);transform:none}
 /* le résultat de la recherche propre à la Bible s'éclaire comme les autres */
@@ -773,24 +729,21 @@ html:root body:not(#_):not(#_) .b-r:is(:hover,.kact) *{color:#000!important}
 
 /* ── LE SURVOL DES LIGNES, BIEN VISIBLE ──
    Une ligne de liste survolée s'éclaircit nettement. */
-html:root body:not(#_):not(#_) :is(.sec-head,.cat-row,.vrow,.mbib-v,.rub-tete,.note-item,.surl-item,.sgm-row,.nzm-row,.rayon):hover{background:rgba(255,255,255,.12);box-shadow:none}
+html:root body:not(#_):not(#_) :is(.sec-head,.cat-row,.vrow,.mbib-v,.note-item,.surl-item,.sgm-row,.nzm-row,.rayon):hover{background:rgba(255,255,255,.12);box-shadow:none}
 
-/* ── AU SURVOL D'UNE LIGNE, LES NOMS RESTENT BLANCS ──
-   Et les articles de la liste principale prennent le même fond éclairci
-   que toutes les autres lignes, sans contour ni lueur. */
-html:root body:not(#_):not(#_) :is(.sec-head:hover .sec-nom,.rub-tete:hover .rub-nom,.art-ligne:hover .art-titre,.rayon:hover .ry-nom,.rayon:hover .ry-chev,.sgm-row:hover .sgm-go){color:#fff}
-html:root body:not(#_):not(#_) #liste>.art-ligne:hover{background:rgba(255,255,255,.12);border-color:var(--h-l1);box-shadow:none}
+/* ── AU SURVOL D'UNE LIGNE, LES NOMS RESTENT BLANCS ── */
+html:root body:not(#_):not(#_) :is(.sec-head:hover .sec-nom,.sgm-row:hover .sgm-go){color:#fff}
 
 /* ── LES MÊMES MESURES PARTOUT ──
    Toutes les fenêtres ont les mêmes marges ; toutes les croix qui ferment
    ont la même taille ; les champs ont les mêmes marges intérieures ; les
-   titres de lecture (chapitre, article, ressource) ont la même taille. */
+   titres de chapitre de la Bible gardent leur taille. */
 html:root body:not(#_):not(#_) :is(.overlay .modal,.auth-modal,.auth-box,.ab-boite,.note-boite):not(#m-search .modal){padding:32px 30px}
 @media(max-width:600px){html:root body:not(#_):not(#_) :is(.overlay .modal,.auth-modal,.auth-box,.ab-boite,.note-boite):not(#m-search .modal){padding:26px 22px}}
 html:root body:not(#_):not(#_) :is(.rech-fermer,.msrch-fermer,.b-fermer,.auth-fermer,.auth-x,.bacct-x,#bp-pan .bp-fermer){width:36px;height:36px;font-size:15px}
 html:root body:not(#_):not(#_) :is(#i-email,#i-pw,#i-mbib){padding:12px 14px}
-html:root body:not(#_):not(#_) :is(h2.ch-titre,#voir-titre){font-size:52px}
-@media(max-width:600px){html:root body:not(#_):not(#_) :is(h2.ch-titre,#voir-titre){font-size:38px}}
+html:root body:not(#_):not(#_):not(#_) h2.ch-titre{font-size:52px}
+@media(max-width:600px){html:root body:not(#_):not(#_):not(#_) h2.ch-titre{font-size:38px}}
 html:root body:not(#_):not(#_) .note-boite{background:var(--h-s1);border-color:transparent}
 
 /* ── « ALLER », PARTOUT COMME SUR LA PAGE BIBLE ──
@@ -844,7 +797,7 @@ html:root body:not(#_):not(#_):not(#_):not(#_) .ttx-btns>.ttx-b:is(:hover,:focus
    paraître la dernière case allumée seule. Au repos, aucune case ne
    brille ; seule la case survolée s'éclaire.
    ════════════════════════════════════════════════════════════════════ */
-html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.pile-btn,#acts-liste:has(>.acts-haut),#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts,.modal-btns,.bandeau-mini,.trash-acts,.sb-act){box-shadow:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) :is(.pile-btn,.cat-acts,.nzm-acts,.modal-btns,.bandeau-mini,.trash-acts,.sb-act){box-shadow:none}
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app .start{box-shadow:none}
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app .start:is(:hover,:focus-visible){box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
 
@@ -854,7 +807,7 @@ html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app .start:is(:hover,:fo
    Une seule famille pour toutes les fenêtres (menus d'actions,
    confirmations, informations, saisies, formulaires de Mémoriser) :
    - un panneau noir à peine teinté de crème, filet fin, coin supérieur
-     droit tranché en biais comme les cartes des ressources, un trait de
+     droit tranché en biais, un trait de
      lumière qui court sous le bord haut ;
    - le titre en Cormorant, souligné d'un séparateur qui s'éteint vers la
      droite ; le texte en Literata ;
@@ -893,7 +846,6 @@ html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search)>.
   max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);overflow-y:auto;overscroll-behavior:contain;
   animation:fxMonte .32s var(--h-doux) both;
 }
-html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search)>.modal.modal-large{max-width:720px}
 /* le biais du coin, tracé d'un filet */
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search)>.modal::after{
   content:'';position:absolute;top:0;right:0;width:var(--fx-coin);height:var(--fx-coin);pointer-events:none;
@@ -976,7 +928,6 @@ html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-s
 }
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix .cx-ic:empty{box-shadow:none;background:none}
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix:is(:hover,:focus-visible) .cx-ic:not(:empty){box-shadow:inset 0 0 0 1px var(--h-or);background:color-mix(in srgb,var(--h-or) 9%,transparent)}
-html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix .cx-arbre{flex:none;margin:0 -6px 0 0;font-family:var(--h-titre);font-weight:400;font-style:normal;color:var(--h-t4)}
 /* la précision, à droite */
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix i{
   flex:0 1 auto;max-width:48%;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
@@ -1295,45 +1246,32 @@ html body .qa-mem-b:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff)}
    ════════════════════════════════════════════════════════════════════ */
 html body .lv-roue{display:inline-block;width:22px;height:22px;border:1.5px solid var(--h-l2);border-top-color:var(--h-or);border-radius:50%;animation:qcTourne .8s linear infinite}
 html body .lv-attente{display:flex;align-items:center;justify-content:center;min-height:180px;padding:40px 0;border:0;background:none;animation:hVoile .4s ease .15s both}
-html body .lv-porte{display:flex;flex-direction:column;align-items:center;gap:20px;padding:70px 20px 40px;text-align:center}
-html body .lv-porte p{margin:0;font-family:var(--h-ui);font-size:17px;line-height:1.5;color:var(--h-t2)}
-html body .lv-porte a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 28px;border-radius:14px;background:var(--h-or);color:#000;font-family:var(--h-ui);font-size:15px;font-weight:600;text-decoration:none;transition:background .25s,box-shadow .3s}
-html body .lv-porte a:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
-html body #mot-liste:has(.lv-porte){padding:0;border:0;background:none;box-shadow:none}
-html body .lv-ouverture{display:flex;flex-direction:column;align-items:center;gap:18px;padding:40px 0}
-html body .lv-ouverture p{margin:0;font-family:var(--h-ui);font-size:16px;color:var(--h-t2);text-align:center}
 @keyframes qcTourne{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){html body .lv-roue{animation-duration:2.4s}}
 
-/* les boutons « Terminer » d'un mode (Organiser, Choisir) : la croix */
-html:root body .act.act-x{display:inline-flex;align-items:center;justify-content:center;min-width:48px;padding-left:14px;padding-right:14px}
+/* la croix qui termine le choix des questions à l'IA (« Choisir ») */
 html:root body #qa-ch-fin{display:inline-flex;align-items:center;justify-content:center;min-width:48px}
 
 /* ── LE MESSAGE D'UNE PAGE VIDE ──
-   Le même cadre pointillé partout (Articles, Mémoriser) : le texte respire à l'intérieur, sans toucher le filet, et
+   Un cadre pointillé (Mémoriser) : le texte respire à l'intérieur, sans toucher le filet, et
    prend l'interligne de la Bible (« met pareil que la bible »). La
    première phrase forme sa propre ligne ; le reste suit la largeur. */
-html:root body:not(#_) :is(.lv-vide,#cat-list>.sec-vide){
+html:root body:not(#_) :is(#cat-list>.sec-vide){
   display:block;align-self:stretch;width:100%;box-sizing:border-box;margin:0 0 26px;
   padding:22px 24px;border:1px dashed var(--h-l2);border-radius:0;background:none;
   font-family:var(--h-texte);font-style:normal;font-size:17.5px;line-height:1.08;
   color:rgba(255,255,255,.78);text-align:left;text-wrap:pretty;
 }
-html:root body:not(#_) .lv-vide .lv-vide-t{display:block;margin-bottom:10px;color:#fff}
-@media(max-width:600px){html:root body:not(#_) :is(.lv-vide,#cat-list>.sec-vide){padding:18px 18px;font-size:16.5px}}
-
-/* ── LE NOM D'UNE CATÉGORIE, EN ENTIER ──
-   Un nom long passe à la ligne au lieu d'être coupé par « … ». */
-html:root body:not(#_) :is(.rayon .ry-nom,.rub-nom){white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
+@media(max-width:600px){html:root body:not(#_) :is(#cat-list>.sec-vide){padding:18px 18px;font-size:16.5px}}
 
 /* ── SUR ÉCRAN TACTILE, PAS DE SURVOL QUI RESTE ──
    Un doigt laisse le « survol » sur la case qu'il vient de toucher : quand
-   le bandeau change sous lui (Choisir, Organiser), une autre case resterait
+   le bandeau change sous lui, une autre case resterait
    allumée. Sans souris, les cases gardent leur teinte et leurs traits. */
 @media(hover:none){
-  html:root body:not(#_):not(#_):not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible){background:var(--h-or);box-shadow:none}
-  html:root body:not(#_):not(#_):not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible)::before,
-  html:root body:not(#_):not(#_):not(#_) :is(#acts-liste>.acts-haut,#acts-liste>.acts-outils,#acts-choix,#ecran-edit .acts,#ecran-corbeille .acts,.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:1}
+  html:root body:not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible){background:var(--h-or);box-shadow:none}
+  html:root body:not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible)::before,
+  html:root body:not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:1}
 }
 
 /* ── LE CERCLE QUI TOURNE, PARTOUT OÙ QUELQUE CHOSE SE FAIT ──
@@ -1341,29 +1279,10 @@ html:root body:not(#_) :is(.rayon .ry-nom,.rub-nom){white-space:normal;overflow:
    ligne, noir sur le crème d'un bouton ; plus court en hauteur quand il
    attend au-dessus d'une liste ou dans une fenêtre. */
 html body .lv-roue.petite{width:15px;height:15px;vertical-align:-3px;margin:0 2px}
-html:root body :is(.act,.qc-corrige,#qc-corrige,button.act) .lv-roue{border-color:rgba(0,0,0,.18);border-top-color:#000}
+html:root body:not(#_) :is(.act,button.act) .lv-roue{border-color:rgba(0,0,0,.18);border-top-color:#000}
 html body .lv-attente.lv-attente-courte{min-height:0;padding:22px 0}
 html:root body:not(#_) .resume:has(>.lv-attente){border:0;background:none;padding:0;box-shadow:none;clip-path:none}
 
-/* ── RENOMMER AVEC L'IA ──
-   Au bout du champ du titre, dans l'éditeur d'un article ou d'une
-   ressource, un bouton crème
-   réduit à son icône (Emmanuel : « à l'endroit où on peut taper pour
-   renommer, et une icône, pas ce texte », puis « un bouton »). Elle ne paraît que s'il y
-   a une page à lire ; pendant que l'IA lit, le cercle de chargement prend
-   sa place. Le titre garde son centrage : la même marge des deux côtés. */
-html body .ed-titre-l{position:relative}
-html body .ed-titre-l:has(.ed-ia:not([hidden])) .ed-titre{padding-left:46px;padding-right:46px}
-html:root body .ed-ia{
-  position:absolute;right:0;top:calc(50% - 9px);transform:translateY(-50%);
-  display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;margin:0;
-  border:0;border-radius:12px;background:var(--h-or);color:#000;cursor:pointer;
-  box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent);transition:background .25s,box-shadow .3s;
-}
-html:root body .ed-ia:is(:hover,:focus-visible){background:color-mix(in srgb,var(--h-or) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
-html:root body .ed-ia[hidden]{display:none}
-html:root body .ed-ia:disabled{cursor:default}
-html:root body .ed-ia svg{display:block}
 
 /* ════════════════════════════════════════════════════════════════════
    LA CROIX QUI FERME : UN SEUL DESSIN
@@ -1471,5 +1390,5 @@ html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr .modal-titre{padding-ri
   .lbl,.modal-flbl,.mv-ecart-lab,.mv-bible,.sec-nom,.sec-n,.sec-go,.cat-go,.cat-pct,.mini-act,#sel-all,.trash-vcat,.q-label,.move-sec,.srch-cat,.sum-t,.vnote-titre,
   .mbib-fil,.mbib-test,.mbib-grp,.mbib-vn,.mbib-tout,.mbib-go,.rech-meta,.bp-page,.qa-l-d,.qa-l-n,.qa-sources-t,.qa-sources a span,.qa-page-cree i,
   .bib-reprendre .br-l,.ch-vulg,.notes-btn,.nz-tri,.notes-cat-nom,.notes-cat-n,.notes-scat-nom,.surl-scat-nom,.surl-scat-n,.surl-plus,.surl-oter,.b-r span,
-  .sgm-lbl,.sgm-sec-nom,.sgm-date,.sgm-go,.nzm-lbl,.nzm-date,.med-proprio-l,.rub-n,.ttx-lab,.tog-lab,.reessayer,.ab-principal,.q-lien){font-size:13px}
+  .sgm-lbl,.sgm-sec-nom,.sgm-date,.sgm-go,.nzm-lbl,.nzm-date,.med-proprio-l,.ttx-lab,.tog-lab,.reessayer,.ab-principal,.q-lien){font-size:13px}
 }

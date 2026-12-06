@@ -73,10 +73,10 @@ async function quiEst(jeton) {
      internet et la lecture d'une page web ;
    - ceux du site, que la page exécute elle-même avec les données du
      compte connecté (commun/ia-outils.js) : les versets des deux Bibles, la
-     bibliothèque (articles, ressources, notes de la Bible),
-     les conversations passées et la mémoire. L'IA du site ne crée pas de
-     pages : livres, diagrammes, cours, parcours et articles se font dans
-     Claude.
+     bibliothèque (anciens articles et anciennes ressources du compte,
+     notes de la Bible), les conversations passées et la mémoire. L'IA du
+     site ne crée pas de pages : livres, diagrammes, cours et parcours se
+     font dans Claude.
    La réflexion est celle du modèle (adaptative) ; son résumé s'affiche
    replié au-dessus de la réponse, comme dans Claude. Son niveau est
    écrit en toutes lettres à « moyen » pour tous les usages du site
@@ -95,7 +95,7 @@ const OUTILS_SITE = [
   OUTIL_VERSETS,
   {
     name: 'chercher_bibliotheque',
-    description: 'Cherche dans la bibliothèque de la personne sur le site : ses articles, ses ressources (livres, diagrammes, cours, parcours d’étude, images, PDF, liens) et ses notes de la Bible. La recherche porte sur les titres, les descriptions et tout le texte des pages. Rend les éléments les plus pertinents avec leur identifiant et des extraits. Une requête vide rend la liste de tout ce que contient la bibliothèque (titres seulement).',
+    description: 'Cherche dans la bibliothèque de la personne sur le site : ses anciens articles, ses anciennes ressources (livres, diagrammes, cours, parcours d’étude, images, PDF, liens) et ses notes de la Bible. La recherche porte sur les titres, les descriptions et tout le texte des pages. Rend les éléments les plus pertinents avec leur identifiant et des extraits. Une requête vide rend la liste de tout ce que contient la bibliothèque (titres seulement).',
     input_schema: {
       type: 'object',
       properties: {
@@ -152,13 +152,13 @@ function consigneConversation() {
 
 C’est une conversation : la personne peut te répondre, demander une précision, contester, ou passer à autre chose. Tu reprends le fil de l’échange à chaque message.
 
-D’où vient la question. Elle peut partir d’un passage sélectionné dans un article, un cours ou la Bible du site ; d’une page entière interrogée sans rien sélectionner ; ou de rien, quand la conversation s’ouvre librement. Quand tu reçois tout le texte de la page d’où part la question, tu t’en sers : ce que la page dit ailleurs, dans une autre partie ou une autre leçon, fait partie de ce que tu sais d’elle.
+D’où vient la question. Elle peut partir d’un passage sélectionné dans un cours, un diagramme ou la Bible du site ; d’une page entière interrogée sans rien sélectionner ; ou de rien, quand la conversation s’ouvre librement. Quand tu reçois tout le texte de la page d’où part la question, tu t’en sers : ce que la page dit ailleurs, dans une autre partie ou une autre leçon, fait partie de ce que tu sais d’elle.
 
 Tu réponds à ce qu’on te dit, directement. La réponse est claire pour le novice comme pour le lecteur confirmé : un terme technique s’explique au moment où il apparaît. Elle reste aussi courte que la question le permet ; une question qui demande de l’ampleur reçoit de l’ampleur.
 
 Tes outils :
 - lire_versets : pour citer un verset, tu lis d’abord son texte exact, puis tu le cites d’après la Chérubin, ou d’après la Séraphin quand le passage sélectionné vient de la Séraphin. Tu demandes en une fois tous les versets dont tu as besoin.
-- chercher_bibliotheque et lire_element : la bibliothèque de la personne sur le site (articles, ressources, notes de la Bible). Quand elle parle de ce qu’elle a, de ce qu’elle a étudié ou de « mon livre », « mon cours », « mes notes », tu cherches avant de répondre.
+- chercher_bibliotheque et lire_element : la bibliothèque de la personne sur le site (ses anciens articles et ressources, ses notes de la Bible). Quand elle parle de ce qu’elle a, de ce qu’elle a étudié ou de « mon livre », « mon cours », « mes notes », tu cherches avant de répondre.
 - chercher_conversations : vos conversations passées sur le site, quand elle fait allusion à ce que vous avez déjà dit.
 - web_search et web_fetch : internet, pour ce qui est récent ou pour vérifier un document précis (un texte du magistère, une source). Les sources citées s’affichent sous ta réponse.
 - memoire : ta mémoire propre au site (voir plus bas).
@@ -207,7 +207,7 @@ function demandeQuestion(donnees) {
     ? '\n\n<instructions>\nLes règles d’écriture du site, les mêmes pour tous.\n\n' + SAVOIR.instructions + '\n</instructions>'
     : ''), cache_control: { type: 'ephemeral' } }];
   const doc = String(donnees.document || '').slice(0, 600000);
-  if (doc.trim()) system.push({ type: 'text', text: '<document>\nTout le texte de l’article ou de la ressource d’où vient la question, toutes ses pages et parties comprises, même celles qui ne sont pas à l’écran.\n\n' + doc + '\n</document>', cache_control: { type: 'ephemeral' } });
+  if (doc.trim()) system.push({ type: 'text', text: '<document>\nTout le texte du cours, du diagramme ou de la page d’où vient la question, toutes ses pages et parties comprises, même celles qui ne sont pas à l’écran.\n\n' + doc + '\n</document>', cache_control: { type: 'ephemeral' } });
   const memoire = String(donnees.memoire || '').slice(0, 20000);
   system.push({ type: 'text', text: '<memoire>\n' + (memoire.trim() || '(vide pour l’instant)') + '\n</memoire>' });
   return {

@@ -223,7 +223,7 @@ async function api(req) {
       return json({ fichiers: await liste(p, Math.min(Number(c.max) || 1000, 5000)) });
     }
     if (action === 'ecrire') {
-      /* un petit fichier de texte (la liste des ressources pour le robot) */
+      /* un petit fichier de texte */
       if (!cleValide(c.cle)) return refuse(c.cle);
       const t = String(c.texte || '');
       if (t.length > 4 * 1024 * 1024) return json({ erreur: 'taille', message: 'Trop long.' }, 413);
