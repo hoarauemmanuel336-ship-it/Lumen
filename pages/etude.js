@@ -648,6 +648,25 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     const c=l&&th?th.c.find(x=>x[0]===l):null;
     return {f:d.f,t:c?c[1]:d.t};
   }
+  /* « Reprendre » se remet à jour chaque fois que la page revient à
+     l'écran (Emmanuel : « parfois il n'est pas à jour ») : le téléphone
+     garde Étude ouverte des heures, pendant qu'on lit sur un autre
+     appareil. Le dernier cours et sa page se relisent alors dans le
+     compte, et le parcours, affiché ou gardé derrière un cours, reçoit le
+     bouton à jour. */
+  function rafraichitReprise(){
+    const p=(OUVERT&&OUVERT.genre==='parcours')?OUVERT:PARC;
+    if(!p||!p.f)return;
+    rapatrie(['_reglages']).then(()=>{
+      const d=litJson('dernier','_reglages');
+      return d&&typeof d.f==='string'?rapatrie(['c_'+d.f.replace(/\.html$/,'')]):null;
+    }).then(()=>{
+      const q=(OUVERT&&OUVERT.genre==='parcours')?OUVERT:PARC;
+      if(q&&q.f)try{q.f.contentWindow.postMessage({lvReprise:reprise()},'*');}catch(_){}
+    });
+  }
+  document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible')rafraichitReprise(); });
+  window.addEventListener('pageshow',e=>{ if(e.persisted)rafraichitReprise(); });
   function reprendParcours(){
     const o=PARC; PARC=null;
     if(!o||!o.f||!o.f.isConnected)return false;
@@ -960,7 +979,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       if(!OUVERT.lettre||!l||l===OUVERT.lettre){ if(ancre)va(OUVERT,ancre); return; }
       montre(ancre,l,som); return;
     }
-    history.pushState({etude:'cours'},'','#c/'+encodeURIComponent(n));
+    history.pushState(pas('cours'),'','#c/'+encodeURIComponent(n));
     montre(ancre,lettre,som);
   }
   /* ── LE CHOIX DES COURS ──
@@ -1013,7 +1032,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   }
   function ouvreTheme(f){
     if(typeof THEMES_COURS!=='object'||!THEMES_COURS[f])return;
-    history.pushState({etude:'choix'},'','#t/'+encodeURIComponent(f));
+    history.pushState(pas('choix'),'','#t/'+encodeURIComponent(f));
     montre();
   }
   const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
@@ -1061,17 +1080,17 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   const SANS_TAILLE_DIAGRAMME='<style>.rgl-bas{display:none!important}</style>';
   function ouvreVues(){
     if(vuesDuLien())return;
-    history.pushState({etude:'vues'},'','#v');
+    history.pushState(pas('vues'),'','#v');
     montre();
   }
   function ouvreDiagramme(f){
     if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(f))return;
-    history.pushState({etude:'diagramme'},'','#d/'+encodeURIComponent(f));
+    history.pushState(pas('diagramme'),'','#d/'+encodeURIComponent(f));
     montre();
   }
   function versParcours(){
-    if(history.state&&history.state.etude==='vues'&&vuesDuLien()){history.back();return;}
-    history.replaceState(null,'',location.pathname+location.search);
+    if(dIci()&&history.state.etude==='vues'&&vuesDuLien()){history.back();return;}
+    history.replaceState(surPlace(null),'',location.pathname+location.search);
     montre();
   }
   /* le parcours reçoit l'onglet à montrer */
@@ -1094,7 +1113,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   }
   function ouvreVueTheme(n){
     if(!trouveTheme(n))return;
-    history.pushState({etude:'vues'},'','#vt/'+n);
+    history.pushState(pas('vues'),'','#vt/'+n);
     montre();
   }
   function montreVueTheme(n){
@@ -1145,15 +1164,45 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     clearTimeout(avisMin);avisMin=setTimeout(()=>e.classList.remove('vu'),2600);
   }
   window.addEventListener('popstate',()=>montre());
+  /* ── LE RETOUR ──
+     Chaque pas d'Étude dans l'historique porte son rang depuis l'arrivée
+     sur la page (« i ») et la marque de la page qui l'a posé (« doc »).
+     · Hors du parcours, le retour remonte d'un pas. Si ce pas a été posé
+       par cette page même, l'historique s'en charge (le retour du
+       téléphone fait pareil). Sinon (page rechargée, ou rouverte par le
+       téléphone après un temps), remonter dans l'historique rechargerait
+       toute la page et refermerait le bandeau : le retour se fait alors
+       sur place, vers le parent de ce qu'on regarde (un cours → le choix
+       des cours de son thème, un diagramme → la page des vues de son
+       thème, puis le parcours).
+     · Depuis le parcours, le retour quitte Étude d'un seul geste, en
+       sautant tous ses pas, vers la page du site d'où l'on venait ; si
+       l'on venait d'Étude elle-même, ou d'ailleurs, vers l'accueil
+       (Emmanuel : le retour faisait « un va-et-vient entre les pages
+       d'Étude » au lieu de ramener à l'accueil). */
+  const DOC=Math.random().toString(36).slice(2);
+  const rang=()=>(history.state&&+history.state.i)||0;
+  const dIci=()=>!!(history.state&&history.state.doc===DOC);
+  const pas=g=>({etude:g,i:rang()+1,doc:DOC});
+  const surPlace=g=>({etude:g,i:rang(),doc:(history.state&&history.state.doc)||''});
+  function parentDuLien(){
+    const h=location.hash||'';
+    if(/^#c\//.test(h)){const f=fichierDuLien();return f&&typeof THEMES_COURS==='object'&&THEMES_COURS[f]?{h:'#t/'+encodeURIComponent(f),g:'choix'}:{h:'',g:null};}
+    if(/^#d\//.test(h)){const f=diagrammeDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.diagramme===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
+    if(/^#vt\//.test(h))return {h:'#v',g:'vues'};
+    return {h:'',g:null};
+  }
   function retour(){
     if(horsParcours()){
-      if(history.state&&['cours','choix','vues','diagramme'].indexOf(history.state.etude)>=0){history.back();return;}
-      history.replaceState(null,'',location.pathname+location.search);
+      if(dIci()&&['cours','choix','vues','diagramme'].indexOf(history.state.etude)>=0){history.back();return;}
+      const p=parentDuLien();
+      history.replaceState(surPlace(p.g),'',location.pathname+location.search+p.h);
       montre();return;
     }
     pousse();
-    let r='';try{r=new URL(document.referrer).origin;}catch(e){}
-    if(r===location.origin&&history.length>1)history.back();else location.href='/';
+    let r=null;try{r=new URL(document.referrer);}catch(e){}
+    const n=rang()+1;
+    if(r&&r.origin===location.origin&&!/^\/etude(\.html)?$/.test(r.pathname)&&history.length>n)history.go(-n);else location.href='/';
   }
   document.getElementById('et-retour').onclick=retour;
   document.getElementById('et-bible').onclick=function(){
@@ -1180,10 +1229,10 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       const u=String((typeof LIENS_COURS==='object'&&LIENS_COURS&&LIENS_COURS[s[1]])||'');
       const [n,a]=u.split('#');
       manque=!n;
-      history.replaceState(null,'',location.pathname+location.search+(n?'#c/'+encodeURIComponent(n)+(a?'/'+a:''):''));
+      history.replaceState(surPlace(null),'',location.pathname+location.search+(n?'#c/'+encodeURIComponent(n)+(a?'/'+a:''):''));
     }
     const a=ancreDuLien(), n=fichierDuLien();
-    if(a&&n)history.replaceState(null,'',location.pathname+location.search+'#c/'+encodeURIComponent(n));
+    if(a&&n)history.replaceState(surPlace(null),'',location.pathname+location.search+'#c/'+encodeURIComponent(n));
     montre(a&&n?a:'');
     if(manque)avis('Ce cours n’est pas encore écrit.');
   })();

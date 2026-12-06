@@ -201,6 +201,7 @@ def main():
     jours = []
     places = []
     effaces = []
+    deja = set()
     for e in entrees:
         if e.get('espece') == 'meditation-efface':
             for j in e.get('jours') or []:
@@ -219,6 +220,12 @@ def main():
         f = os.path.join(DOSSIER, e.get('fichier', ''))
         if not nom or not os.path.isfile(f):
             sys.exit(f'Fichier introuvable dans envoi/ : « {nom} »')
+        # un fichier ne va qu'à une place : un diagramme porte souvent le nom
+        # du fichier de cours de son thème, et un seul fichier nommé deux fois
+        # (diagramme et cours) mettrait le cours à la place du diagramme
+        if os.path.normpath(f) in deja:
+            sys.exit(f'« {e.get("fichier")} » est nommé deux fois dans envoi.json : rangez le diagramme et le cours de même nom dans deux sous-dossiers (envoi/diagrammes/, envoi/cours/).')
+        deja.add(os.path.normpath(f))
         espece = e.get('espece')
         if espece == 'cours':
             sommaire = sommaire or json.load(open('parcours/cours-sommaire.json', encoding='utf-8'))

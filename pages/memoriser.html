@@ -981,20 +981,18 @@ function isBase(catId){return PRE.some(c=>c.id===catId);}
    rouge, 2-3 jaune, 4 et plus vert ; ces champs s'effacent à la première
    écriture.
 
-   MONTER SUR SA PAROLE, DESCENDRE SUR UNE PREUVE. « Ça c'est à moi de
+   LA COULEUR N'APPARTIENT QU'À EMMANUEL. « Ça c'est à moi de
    sélectionner, pas à l'algo » (Emmanuel). Un choix multiple mesure la
    reconnaissance, pas le souvenir (« je peux très bien choisir la bonne
-   réponse tout en étant sur rouge ou jaune ») : une bonne réponse ne fait
-   donc RIEN. Une erreur, avec les quatre propositions sous les yeux, est une
-   preuve : le verset redescend d'une couleur. Les montées n'appartiennent
-   qu'à Emmanuel, par la pastille ; aucun frein ni pâlissement automatique
-   ne juge à sa place.
+   réponse tout en étant sur rouge ou jaune ») : une bonne réponse ne change
+   donc rien, et une erreur ne fait pas non plus baisser la couleur. Seule la
+   pastille la change ; aucun frein ni pâlissement automatique ne juge à sa
+   place.
 
    LA PASTILLE ALLUMÉE EST LA COULEUR DU VERSET, la même dans les deux sens
    de question. La toucher pose cette couleur, et le verset change de groupe
-   sur-le-champ ; sa parole l'emporte, même sur une erreur faite à la même
-   question. Ne pas la toucher laisse la couleur, sauf erreur. Une erreur ou
-   un rouge posé font revenir le verset trois questions plus loin.
+   sur-le-champ. Ne pas la toucher laisse la couleur, erreur comprise. Une
+   erreur ou un rouge posé font revenir le verset trois questions plus loin.
 
    LE TIRAGE est automatique : la cadence jaune, jaune, rouge, jaune, rouge,
    vert ; les groupes arrêtés au départ de la séance ; chacun son tour dans
@@ -1017,7 +1015,6 @@ async function caleHorloge(){
     DECALAGE=Math.abs(ecart)>60000?ecart:0;
   }catch(_){}
 }
-const COULEURS=['r','a','v'];
 const couleurValide=k=>k==='r'||k==='a'||k==='v';
 /* la couleur écrite d'un verset, ancien profil compris */
 function couleurBrute(p){
@@ -1061,9 +1058,8 @@ function answer(id,ok,rap){
     k=declare;
     if(declare==='r')p.s=S.step+3; else delete p.s;
   } else if(!ok){
-    /* une erreur, sans un mot : une couleur de moins, et le verset revient
-       trois questions plus loin. Un rouge reste rouge. */
-    k=COULEURS[Math.max(0,COULEURS.indexOf(k)-1)];
+    /* une erreur garde la couleur ; le verset revient seulement trois
+       questions plus loin */
     p.s=S.step+3;
   } else {
     /* une bonne réponse ne prouve rien : la couleur reste */
@@ -1071,10 +1067,9 @@ function answer(id,ok,rap){
   }
   p.k=k;
   delete p.box; delete p.n; delete p.c; delete p.due; delete p.r; delete p.j; delete p.d;   // les champs d'un profil ancien
-  /* ce qui change la couleur déplace le verset dans son groupe sur-le-champ :
-     ta parole, ou une erreur. Un vert manqué rejoint donc les jaunes, à
-     apprendre, sans attendre la séance suivante. */
-  if(S.grp&&(declare||!ok)){
+  /* ta parole déplace le verset dans son groupe sur-le-champ, sans attendre
+     la séance suivante */
+  if(S.grp&&declare){
     S.grp[id]=(k==='a')?'j':k;
     /* retombé au rouge : il entre dans la fenêtre des rouges tout de suite */
     if(k==='r'){ S.fenR=S.fenR||[]; if(!S.fenR.includes(id))S.fenR.push(id); }
@@ -1114,9 +1109,8 @@ const GROUPE_DE=id=>{const l=levelOf(id);return l==='a'?'j':l;};
    suivant entre aussitôt. Pour entrer, les rouges déjà travaillés passent
    avant les neufs, le plus récemment vu d'abord, pour reprendre d'une séance
    à l'autre ceux qu'on était en train d'apprendre ; les neufs entrent dans
-   l'ordre de la liste. Un verset qui retombe au rouge pendant la séance
-   (erreur, ou pastille rouge) rejoint la fenêtre sur-le-champ, même pleine :
-   on vient de le manquer, il doit revenir. */
+   l'ordre de la liste. Un verset posé rouge pendant la séance rejoint la
+   fenêtre sur-le-champ, même pleine : il doit revenir. */
 const FENETRE_ROUGE=5;
 function fenetreRouge(items,grpDe){
   const rouges={}; items.forEach(i=>{if(grpDe(i)==='r')rouges[i.id]=1;});
@@ -1635,7 +1629,7 @@ function startSession(){
      Le groupe de chaque verset est fixé au moment où la séance commence, pour
      que les places de la cadence ne se vident pas toutes vers le vert en
      cours de route (Emmanuel : « j'avais au moins cinq ou six verts
-     d'affilée »). Seuls une pastille touchée ou une erreur déplacent un
+     d'affilée »). Seule une pastille touchée déplace un
      verset pendant la séance (voir answer et poseDepuisOption) ; le reste du
      travail se lit dans la liste et dans la prochaine séance. */
   S.grp={}; allItems().forEach(i=>{S.grp[i.id]=enJeu(i.id)?GROUPE_DE(i.id):'r';});
@@ -1670,10 +1664,21 @@ function renderQuestion(){
        (Emmanuel : « on survole quand on veut, et on appuie sur le bouton
        quand on veut »). */
     b.innerHTML=(opt.id===q.item.id?'':'<span class="odots">'+['r','a','v'].map(k=>'<span class="odot" data-r="'+k+'" title="'+besc(noms[k]||'')+'"></span>').join('')+'</span>')
-      +'<span class="num">'+(i+1)+'</span>'+besc(q.qMode==='vr'?opt[l].ref:opt[l].text);
+      /* le numéro d'un verset de base ouvre sa note « pourquoi l'apprendre »
+         (voir basculePqOption) ; la bonne réponse l'a aussi, sinon un numéro
+         inerte la trahirait */
+      +(opt.note
+        ?'<span class="num a-pq" title="Pourquoi l’apprendre" aria-label="Pourquoi l’apprendre" aria-expanded="false"><span class="num-n">'+(i+1)+'</span>'+ICONE_PQ+'</span>'
+        :'<span class="num">'+(i+1)+'</span>')
+      +besc(q.qMode==='vr'?opt[l].ref:opt[l].text)
+      +(opt.note?'<span class="opt-pqw"><span class="opt-pqr"><span class="opt-pq"><span class="vnote-titre">Pourquoi l’apprendre</span><span class="vnote-pq">'+besc(opt.note).replace(/\*([^*]+)\*/g,'<i>$1</i>')+'</span></span></span></span>':'');
     b.addEventListener('click',e=>{
       const d=e.target.closest&&e.target.closest('.odot');
       if(d){ e.preventDefault(); poseDepuisOption(opt.id,d.dataset.r); return; }
+      if(e.target.closest&&e.target.closest('.a-pq')){ e.preventDefault(); basculePqOption(b); return; }
+      /* la note dépliée se referme d'un toucher sur son texte, sans répondre
+         (une sélection de texte en cours ne la ferme pas) */
+      if(e.target.closest&&e.target.closest('.opt-pqw.on')){ e.preventDefault(); if(!(window.getSelection&&String(window.getSelection())))basculePqOption(b); return; }
       pick(opt,b);
     });
     opts.appendChild(b);
@@ -1773,8 +1778,8 @@ function endSession(){
      La couleur d'un verset est ton jugement à toi ; une bonne réponse ne
      prouve rien. Le bilan ne donne donc pas de pourcentage de bonnes
      réponses : il dit combien de versets ont été vus, où ils en sont dans
-     tes trois couleurs, et lesquels ont été manqués (une erreur est ce qui
-     fait descendre une couleur), avec leur couleur d'à présent. */
+     tes trois couleurs, et lesquels ont été manqués, avec leur couleur
+     d'à présent. */
   const vus=Object.keys(S.vus||{}), n=vus.length;
   $('sum-num').textContent=n;
   $('sum-sub').textContent=t(n===1?'seen1':'seen');
@@ -2340,7 +2345,63 @@ function catsDuVerset(it){
 /* ── POURQUOI L'APPRENDRE, PENDANT UNE SÉRIE ──
    Un verset de base porte sa note : un bouton, dans le coin de la question,
    la déplie sous les pastilles, et la replie. Elle repart cachée à chaque
-   question, pour ne rien souffler avant qu'on la demande. */
+   question, pour ne rien souffler avant qu'on la demande.
+   Les propositions aussi, puisqu'Emmanuel les révise comme la question :
+   toucher le numéro d'une proposition le remplace par l'icône du coin et
+   déplie la note dans le cadre de la proposition elle-même, sans répondre.
+   Le cadre se comporte comme une carte de ses diagrammes (Emmanuel : « prends
+   exemple sur la skill de diagramme ») : la note glisse en s'ouvrant et son
+   texte monte en fondu ; dans la grille à deux colonnes, le cadre déplié
+   prend toute la largeur, un cadre resté seul sur sa ligne s'élargit, et les
+   autres glissent à leur nouvelle place ; refermé, le cadre garde sa largeur
+   le temps que la note se replie, puis la grille se range de nouveau. */
+const ICONE_PQ='<svg class="num-pq" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg>';
+const MOUV_REDUIT=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const E_ENTREE='cubic-bezier(.2,.7,.3,1)', E_SORTIE='cubic-bezier(.4,0,1,1)';
+function basculePqOption(b){
+  const w=b.querySelector('.opt-pqw'), n=b.querySelector('.a-pq'); if(!w||!n)return;
+  const on=!w.classList.contains('on'), grille=$('opts'), avant=relevePropositions(grille);
+  clearTimeout(b._rangeT);
+  if(!on)b.classList.add('pq-replie');
+  w.classList.toggle('on',on); b.classList.toggle('pq-on',on); n.setAttribute('aria-expanded',on?'true':'false');
+  const t=w.querySelector('.opt-pq');
+  if(b._pqA){b._pqA.cancel();b._pqA=null;}
+  if(!MOUV_REDUIT&&t.animate)b._pqA=on?t.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:350,easing:E_ENTREE})
+                                     :t.animate([{opacity:1},{opacity:0}],{duration:200,easing:E_SORTIE,fill:'forwards'});
+  if(on){rangePropositions(grille,avant,b);}
+  else b._rangeT=setTimeout(()=>{const av=relevePropositions(grille);b.classList.remove('pq-replie');rangePropositions(grille,av,b);},MOUV_REDUIT?0:260);
+}
+function relevePropositions(g){
+  const m=new Map();
+  g.querySelectorAll('.opt').forEach(c=>{const r=c.getBoundingClientRect();m.set(c,{x:r.left,y:r.top,w:r.width,h:r.height});});
+  (g._fl||[]).forEach(a=>a.cancel()); g._fl=[];
+  return m;
+}
+/* Le cadre déplié occupe sa ligne entière ; les autres vont par deux, et
+   celui qui reste seul sur sa ligne la remplit. Puis chaque cadre glisse de
+   son ancienne place à la nouvelle. */
+function rangePropositions(g,avant,focus){
+  const C=[...g.querySelectorAll('.opt')]; if(!C.length)return;
+  C.forEach(c=>{c.style.gridColumn='';});
+  const cs=getComputedStyle(g).gridTemplateColumns, n=(cs&&cs!=='none')?cs.split(' ').filter(Boolean).length:1;
+  if(n>1){
+    const plein=c=>c.classList.contains('pq-on')||c.classList.contains('pq-replie');
+    let ligne=[];
+    const vide=()=>{if(ligne.length===1)ligne[0].style.gridColumn='1/-1';ligne=[];};
+    C.forEach(c=>{if(plein(c)){vide();c.style.gridColumn='1/-1';}else{ligne.push(c);if(ligne.length===n)ligne=[];}});
+    vide();
+  }
+  if(!avant||MOUV_REDUIT)return;
+  g._fl=g._fl||[];
+  C.forEach(c=>{
+    const o=avant.get(c); if(!o||!c.animate)return;
+    const r=c.getBoundingClientRect(), dx=o.x-r.left, dy=o.y-r.top;
+    if(Math.abs(dx)>.5||Math.abs(dy)>.5)g._fl.push(c.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'none'}],{duration:340,easing:E_ENTREE,composite:'add'}));
+    const dw=Math.abs(o.w-r.width)>.5, dh=c!==focus&&Math.abs(o.h-r.height)>.5;
+    if(dw||dh){const k0={},k1={};if(dw){k0.width=o.w+'px';k1.width=r.width+'px';}if(dh){k0.height=o.h+'px';k1.height=r.height+'px';}
+      g._fl.push(c.animate([k0,k1],{duration:340,easing:E_ENTREE}));}
+  });
+}
 function majPourquoi(){
   const q=S.cur, b=$('q-pq-b'), z=$('q-pq'); if(!b||!z)return;
   const n=q&&q.item&&q.item.note;

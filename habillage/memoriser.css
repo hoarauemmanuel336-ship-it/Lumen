@@ -748,7 +748,7 @@ html body .q-prompt:not(.ref){
 
 /* ── LA NOTE D'UN VERSET DE BASE ──
    Toucher le verset le déplie sous sa rangée : son texte entier, puis
-   pourquoi l'apprendre. On la lit dans la liste, jamais pendant une série. */
+   pourquoi l'apprendre. */
 html body .vrow.vbase{flex-wrap:wrap}
 html body .vnote{display:none;flex-basis:100%;padding:4px 4px 8px 34px}
 html body .vrow.note-on .vnote{display:block;animation:fade .3s ease both}
@@ -791,3 +791,30 @@ html body .q-pq-b:hover,html body .q-pq-b[aria-expanded="true"]{color:var(--h-or
 html body .q-pq{margin:22px auto 0;max-width:34em;text-align:left;animation:fade .3s ease both}
 html body .q-pq[hidden]{display:none}
 html body .q-pq .vnote-pq{text-align:justify;hyphens:auto}
+
+/* ── POURQUOI L'APPRENDRE, SUR LES PROPOSITIONS ──
+   La case du numéro d'une proposition qui a sa note se touche comme un
+   bouton : le numéro cède la place à l'icône du coin de la question, en
+   crème, et la note se déplie sous le texte, dans le cadre de la
+   proposition, sous un filet, avec le même petit titre crème. La case garde
+   sa taille : le texte ne bouge pas.
+   Le dépli suit celui des cartes de ses diagrammes : la note glisse en
+   s'ouvrant (0,35 s), se replie plus vite (0,25 s), et le cadre ouvert porte
+   un trait crème sur son bord gauche. */
+html body .opt .num.a-pq{position:relative;cursor:pointer}
+html body .opt .num.a-pq::before{content:'';position:absolute;inset:-10px}
+html body .opt .num-pq{display:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+html body .opt.pq-on .num.a-pq{color:var(--h-or)}
+html body .opt.pq-on:not(:disabled) .num.a-pq{background:var(--h-s3);color:var(--h-or)}
+html body .opt.pq-on:is(.ok,.reveal,.bad) .num.a-pq{color:#000}
+html body .opt.pq-on .num-n{display:none}
+html body .opt.pq-on .num-pq{display:block}
+html body .opt.pq-on:not(.ok):not(.bad):not(.reveal){box-shadow:inset 2px 0 0 var(--h-or)}
+html body .opt-pqw{grid-column:2;display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s cubic-bezier(.4,0,1,1)}
+html body .opt-pqw.on{grid-template-rows:1fr;transition:grid-template-rows .35s cubic-bezier(.2,.7,.3,1)}
+html body .opt-pqr{display:block;min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .25s}
+html body .opt-pqw.on>.opt-pqr{visibility:visible;transition:none}
+html body .opt-pq{display:block;margin-top:12px;padding-top:10px;border-top:1px solid var(--filet);text-align:left;cursor:auto}
+html body .opt-pq .vnote-titre{display:block;margin:0 0 4px;letter-spacing:.14em}
+html body .opt-pq .vnote-pq{display:block;letter-spacing:normal;text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+@media (prefers-reduced-motion:reduce){html body .opt-pqw,html body .opt-pqw.on{transition-duration:.01ms}}
