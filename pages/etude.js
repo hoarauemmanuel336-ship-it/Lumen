@@ -75,8 +75,37 @@
   }
   document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden')pousse(); });
   window.addEventListener('pagehide',pousse);
-  const compte=(typeof qaCompte==='function'?qaCompte():Promise.resolve(null))
-    .then(u=>{ if(u){reprendAnciennes(u.uid); LECT.uid=u.uid; pousse();} return u; }).catch(()=>null);
+  let compte=(typeof qaCompte==='function'?qaCompte():Promise.resolve(null))
+    .then(u=>{ if(u){reprendAnciennes(u.uid); LECT.uid=u.uid; pousse();} else compteTardif(); return u; }).catch(()=>{compteTardif();return null;});
+  /* ── LE COMPTE QUI ARRIVE EN RETARD ──
+     Sur une connexion très lente, le compte peut se faire connaître après
+     les cinq secondes que la page lui laisse : Étude s'est alors ouverte
+     sans compte, sur le premier cours du thème. La page continue de guetter
+     le compte (une minute au plus) ; dès qu'il arrive, sa copie devient
+     celle de la page, et ce qui est ouvert se rouvre avec elle, au cours et
+     à la place du lecteur (Emmanuel : au F5, « ça me renvoie au cours 1 »).
+     Le parcours gardé derrière un cours se refera à son tour. */
+  function compteTardif(){
+    const fin=Date.now()+60000;
+    (function guette(){
+      if(LECT.uid)return;
+      if(window.firebase&&firebase.auth&&firebase.apps&&firebase.apps.length){
+        const off=firebase.auth().onAuthStateChanged(u=>{
+          if(!u||LECT.uid)return;
+          try{off&&off();}catch(_){}
+          reprendAnciennes(u.uid); LECT.uid=u.uid; compte=Promise.resolve(u); pousse();
+          if(typeof PARC!=='undefined'&&PARC&&PARC!==OUVERT){try{PARC.f.remove();}catch(_){} PARC=null;}
+          const o=OUVERT;
+          if(!o||['cours','parcours','diagramme'].indexOf(o.genre)<0)return;
+          if(o.genre==='parcours'&&PARC===o)PARC=null;
+          try{o.f&&o.f.remove();}catch(_){} OUVERT=null;
+          montre(o.ancre||'',o.ancre?o.lettre:'');
+        });
+        return;
+      }
+      if(Date.now()<fin)setTimeout(guette,500);
+    })();
+  }
   function rapatrie(ids){
     /* rend la liste de ce qui a changé (« identifiant:valeur ») */
     const ch=[];
@@ -696,6 +725,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       if(OUVERT&&OUVERT.genre==='choix'&&OUVERT.theme===th)return;
       ferme(); montreChoix(th); return;
     }
+    const uid0=LECT.uid;
     const fichier=fichierDuLien(), diag=fichier?'':diagrammeDuLien();
     const o=fichier?{id:'c_'+fichier.replace(/\.html$/,''),genre:'cours',fichier,adresse:'/parcours/cours/'+encodeURIComponent(fichier)}
            :diag?{id:'d_'+diag.replace(/\.html$/,''),genre:'diagramme',fichier:diag,adresse:'/parcours/diagrammes/'+encodeURIComponent(diag)}
@@ -741,8 +771,14 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
        n'attendent le compte qu'un peu plus d'une seconde), puis se mettent
        à jour quand la progression du compte arrive (voir plus bas). */
     await Promise.race([compte,new Promise(r=>setTimeout(r,1200))]);
-    o.uid=LECT.uid;
     if(OUVERT!==o)return;
+    /* Le compte s'est fait connaître pendant le chargement : le cours du
+       thème a été choisi dans la copie sans compte (le premier du thème),
+       pas dans celle du lecteur. Le contenu se rouvre avec la copie du
+       compte, avant de rien afficher ni garder (Emmanuel : au F5, « ça me
+       renvoie au cours 1 »). */
+    if(o.genre==='cours'&&o.lettres&&o.lettres.length&&uid0!==LECT.uid){OUVERT=null;montre(ancre,lettre,som);return;}
+    o.uid=LECT.uid;
     o.code=code;
     const t=/<title>([^<]*)<\/title>/i.exec(code);
     o.titre=t?decode(t[1]).trim():(o.genre==='parcours'?'La foi catholique':o.genre==='diagramme'?'Diagramme':'Cours');
