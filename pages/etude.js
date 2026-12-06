@@ -497,17 +497,19 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      lettre du cours), au lieu d'afficher la page vide de son squelette.
      Le clic est pris avant le moteur ; une page d'un autre cours qui
      s'affiche malgré tout juste après un geste (flèches du clavier) fait de
-     même. L'onglet d'un autre cours, dans le sommaire, ouvre ce cours sur
-     sa leçon 1, sommaire fermé, comme une leçon touchée. */
+     même. L'onglet d'un autre cours, dans le sommaire, ouvre ce cours là
+     où on l'avait quitté, ou sur sa leçon 1 s'il n'a jamais été ouvert
+     (voir LA PLACE DE CHAQUE COURS), sommaire fermé ; une leçon touchée
+     dans le sommaire ouvre cette leçon. */
   const MORCEAU=(f,l)=>'<scr'+'ipt>'+String.raw`(function(){
 var ICI=${JSON.stringify(l)},F=${JSON.stringify(f)},PARTI=false,GESTE=0;
-function part(id,l,som){if(PARTI)return;PARTI=true;var S=document.querySelector('#som');try{parent.postMessage({lvCours:F,lvCoursAncre:id,lvCoursLettre:l,lvSom:som?1+(S?S.scrollTop:0):0},'*');}catch(_){}}
+function part(id,l,som,place){if(PARTI)return;PARTI=true;var S=document.querySelector('#som');try{parent.postMessage({lvCours:F,lvCoursAncre:id,lvCoursLettre:l,lvCoursPlace:place?1:0,lvSom:som?1+(S?S.scrollTop:0):0},'*');}catch(_){}}
 function coursDe(e){var s=e&&e.closest?e.closest('section.pg'):null;return s?s.getAttribute('data-cours'):null;}
 function lettres(){var v=[];[].forEach.call(document.querySelectorAll('section.pg'),function(s){var c=s.getAttribute('data-cours');if(v.indexOf(c)<0)v.push(c);});return v;}
 ['pointerdown','keydown','touchstart'].forEach(function(t){document.addEventListener(t,function(){GESTE=Date.now();},{capture:true,passive:true});});
 document.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;
 var o=t.closest('#som .ong');
-if(o){var i=[].indexOf.call(o.parentNode.querySelectorAll('.ong'),o),l=lettres()[i];if(l&&l!==ICI){ev.preventDefault();ev.stopImmediatePropagation();part(l+'1',l,false);}return;}
+if(o){var i=[].indexOf.call(o.parentNode.querySelectorAll('.ong'),o),l=lettres()[i];if(l&&l!==ICI){ev.preventDefault();ev.stopImmediatePropagation();part('',l,false,true);}return;}
 var a=t.closest('a[href^="#"]');if(!a||ev.button||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
 var id;try{id=decodeURIComponent(a.getAttribute('href').slice(1));}catch(_){return;}
 var l2=coursDe(document.getElementById(id));if(!l2||l2===ICI)return;
@@ -934,6 +936,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(typeof d.lvDiagramme==='string'){ ouvreDiagramme(d.lvDiagramme); return; }
     if(typeof d.lvVueTheme==='string'){ ouvreVueTheme(d.lvVueTheme); return; }
     if('lvVideo' in d){ avis('Les vidéos arrivent bientôt.'); return; }
+    if(typeof d.lvCours==='string'&&d.lvCoursPlace&&typeof d.lvCoursLettre==='string'){ ouvreALaPlace(d.lvCours,d.lvCoursLettre); return; }
     if(typeof d.lvCours==='string'){ ouvreCours(d.lvCours,typeof d.lvCoursAncre==='string'?d.lvCoursAncre:'',typeof d.lvCoursLettre==='string'?d.lvCoursLettre:'',Math.max(0,Math.round(+d.lvSom||0))); return; }
     if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':o.genre==='diagramme'?'un diagramme':'un parcours',o.code,null); return; }
     /* ── UN CONTENU DESSINÉ POUR UN AUTRE COMPTE NE GARDE RIEN ──
@@ -1003,8 +1006,10 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
      dernier cours lu. Pour que choisir un cours dans la liste ramène là où
      on l'avait quitté (Emmanuel : « que ça enregistre où j'ai quitté »),
      chaque cours garde aussi la sienne (« places » : lettre du cours →
-     page et place), synchronisée comme le reste. Un cours jamais ouvert
-     s'ouvre sur sa leçon 1. */
+     page et place), synchronisée comme le reste. Choisir un cours dans la
+     liste ou par son onglet du sommaire le rouvre à cette place ; un cours
+     jamais ouvert s'ouvre sur sa leçon 1, et non sur son ouverture
+     (Emmanuel : « que ça ouvre sur la leçon 1 »). */
   function notePlace(o,page,pos){
     if(o.genre!=='cours')return;
     if(typeof page==='string'&&page){
@@ -1020,7 +1025,8 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     t[o.placeL]=v;
     garde('places',o.id,JSON.stringify(t));
   }
-  function ouvreDepuisChoix(f,l){
+  function ouvreALaPlace(f,l){
+    if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(f)||lettresDe(f).indexOf(l)<0)return;
     const id='c_'+f.replace(/\.html$/,'');
     const pl=(litJson('places',id)||{})[l];
     if(!pl||typeof pl.page!=='string'||lettreDe(pl.page,lettresDe(f))!==l){ouvreCours(f,l+'1',l);return;}
@@ -1053,7 +1059,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       const a=ev.target.closest&&ev.target.closest('a[data-l]');
       if(!a)return;
       ev.preventDefault();
-      ouvreDepuisChoix(f,a.getAttribute('data-l'));
+      ouvreALaPlace(f,a.getAttribute('data-l'));
     });
     /* pour l'IA : le thème et ses cours, en texte */
     o.code='<h1>'+esc(t.t)+'</h1><ol>'+t.c.map(c=>'<li>'+esc(c[1])+(c[2]?' : '+esc(c[2]):'')+'</li>').join('')+'</ol>';
