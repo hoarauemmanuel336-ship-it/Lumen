@@ -14,7 +14,7 @@
   const acts=document.getElementById('et-acts');
   if(!acts)return;
   /* ── LE CERCLE DE CHARGEMENT ──
-     Le cercle crème du site tourne au milieu de l'écran noir tant que le
+     Le cercle blanc du site tourne au milieu de l'écran noir tant que le
      parcours ou le cours n'est pas dessiné : à l'arrivée sur la page, et à
      chaque cours ouvert. Il s'efface en fondu quand le cadre a fini de
      construire sa page. */
@@ -231,6 +231,19 @@ var OUV={},PRET=false,REP=null;
    divisions leur titre »). Le titre ne se touche pas : il sépare, il n'ouvre
    rien. */
 var DIVS=__LV_DIVS__,ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+/* un titre trop long pour une ligne passe sur deux, et sa boîte prend alors
+   toute la place : le trait ne garde qu'un bout, poussé au bord. La boîte
+   reprend donc la largeur de sa ligne la plus longue, pour que le trait parte
+   juste après le texte, comme sous un titre d'une ligne ; la mesure se refait
+   quand la largeur du parcours change (taille du texte, orientation) et quand
+   les polices arrivent. */
+function ajusteDivs(){[].forEach.call(document.querySelectorAll('#w .lv-dv-t'),function(t){t.style.width='';if(!t.firstChild||!t.offsetParent)return;
+var r=document.createRange();r.selectNodeContents(t);var L=[].slice.call(r.getClientRects()).filter(function(x){return x.width>0;});if(!L.length)return;
+var haut=L[0].top,deux=L.some(function(x){return Math.abs(x.top-haut)>2;});if(!deux)return;
+var g=Math.min.apply(null,L.map(function(x){return x.left;})),d=Math.max.apply(null,L.map(function(x){return x.right;}));t.style.width=Math.ceil(d-g+1)+'px';});}
+var ajD=0;function ajusteDivsBientot(){cancelAnimationFrame(ajD);ajD=requestAnimationFrame(ajusteDivs);}
+try{new ResizeObserver(ajusteDivsBientot).observe(document.documentElement);}catch(_){window.addEventListener('resize',ajusteDivsBientot);}
+try{document.fonts.ready.then(ajusteDivsBientot);}catch(_){}
 function enteteDiv(d,k){return '<div class="lv-dv'+(k===0?' lv-d1':'')+'" role="heading" aria-level="2" style="'+teinteV(d.c)+'"><span class="lv-dv-n">'+(ROM[k]||k+1)+'</span><span class="lv-dv-t">'+escV(d.t)+'</span><span class="lv-dv-l"></span></div>';}
 var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:22px 12px 22px 12px;border-top:1px solid rgba(255,255,255,.09);cursor:pointer;-webkit-user-select:none;user-select:none}'
 +'#w .bh.lv-b.lv-premier{margin-top:32px}'
@@ -307,6 +320,7 @@ if(!document.querySelector('#w .lv-ong')){var O=document.createElement('div');O.
 if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v">→</span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(REP)try{parent.postMessage({lvCours:REP.f},'*');}catch(_){}},true);}
 /* les titres des grandes parties se posent en dernier, collés à leur premier bloc, sous les onglets et « Reprendre » */
 if(!document.querySelector('#w>.lv-dv'))DIVS.forEach(function(d,k){var b=L[d.n];if(!b)return;var e=document.createElement('div');e.innerHTML=enteteDiv(d,k);e=e.firstChild;b.h.parentNode.insertBefore(e,b.h);});
+ajusteDivsBientot();
 PRET=true;applique();montreReprise();poseMode();return true;}
 function montreReprise(){var R=document.querySelector('#w .lv-rep');if(!R)return;R.hidden=!REP;if(REP)R.querySelector('.lv-rep-t').textContent=REP.t;}
 function ouvreVers(el){if(!el)return;var L=blocs(),ch=false;L.forEach(function(b,i){if(b.h===el||b.c.some(function(c){return c===el||c.contains(el);})){if(!OUV[i]){OUV[i]=true;ch=true;}}});if(ch){applique();envoie();}}
@@ -376,7 +390,7 @@ function toutV(b,ev){ev.stopPropagation();ev.preventDefault();construitV();finit
 function poseMode(){var W=document.querySelector('#w');if(!W)return;var v=MODE==='vues';if(v&&!construitV())return;
 document.documentElement.classList.toggle('lv-vues',v);
 var O=W.querySelector('.lv-ong');if(O){var A=O.querySelectorAll('a');A[0].classList.toggle('on',!v);A[0].setAttribute('aria-selected',v?'false':'true');A[0].setAttribute('href','#');A[1].classList.toggle('on',v);A[1].setAttribute('aria-selected',v?'true':'false');}
-var S=document.querySelector('.bnr-s');if(S){if(SOUS0===null)SOUS0=S.textContent;S.textContent=v?'Un diagramme et une vidéo pour saisir chaque thème d’un regard':SOUS0;}}
+var S=document.querySelector('.bnr-s');if(S){if(SOUS0===null)SOUS0=S.textContent;S.textContent=v?'Un diagramme et une vidéo pour saisir chaque thème d’un regard':SOUS0;}ajusteDivsBientot();}
 if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect();});o.observe(document.documentElement,{childList:true,subtree:true});}
 })();`+'</scr'+'ipt>';
   /* ── LES LEÇONS DU SOMMAIRE D'UN COURS SE REPLIENT ──

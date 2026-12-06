@@ -1112,7 +1112,7 @@ html body .qa-r strong{color:#fff;font-weight:600}
    à gauche, un léger fond, et « Pas de réponse » en tête, sans couleur vive */
 html body .qa-r.erreur{color:var(--h-t2);padding:12px 16px 12px 18px;border-left:2px solid var(--h-or);background:var(--h-voile)}
 html body .qa-r.erreur::before{content:'Pas de réponse';display:block;margin-bottom:4px;font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
-html body .qa-roue{display:inline-block;width:15px;height:15px;vertical-align:-2px;border:1.5px solid var(--h-l2);border-top-color:var(--h-or);border-radius:50%;animation:qcTourne .8s linear infinite}
+html body .qa-roue{display:inline-block;width:15px;height:15px;vertical-align:-2px;border:1.5px solid rgba(255,255,255,.18);border-top-color:#fff;border-radius:50%;animation:qcTourne .8s linear infinite}
 html body .qa-saisie{display:flex;flex-direction:column;gap:10px;padding:14px 18px calc(16px + env(safe-area-inset-bottom)) 24px;border-top:1px solid var(--h-l1);background:#000}
 html body .qa-saisie-l{display:flex;align-items:flex-end;gap:10px}
 html body .qa-saisie textarea{
@@ -1239,12 +1239,13 @@ html body .qa-mem-b:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff)}
    L'ATTENTE ET LA PORTE (toutes les pages)
    Emmanuel : « quand une page n'est pas encore chargée, corrige l'UI/UX,
    et regarde ce qui s'affiche quand je ne suis pas connecté ».
-   L'attente : le cercle de chargement crème, seul, au milieu de la place
+   L'attente : le cercle de chargement blanc (Emmanuel : « en blanc au lieu de la
+   couleur d'accent, partout sur le site »), seul, au milieu de la place
    que le contenu va prendre, sans phrase. La porte : quand le compte
    n'est pas connecté, un mot et le bouton « Se connecter », centrés, à la
    place du contenu, et rien d'autre (ni actions, ni cadre vide).
    ════════════════════════════════════════════════════════════════════ */
-html body .lv-roue{display:inline-block;width:22px;height:22px;border:1.5px solid var(--h-l2);border-top-color:var(--h-or);border-radius:50%;animation:qcTourne .8s linear infinite}
+html body .lv-roue{display:inline-block;width:22px;height:22px;border:1.5px solid rgba(255,255,255,.18);border-top-color:#fff;border-radius:50%;animation:qcTourne .8s linear infinite}
 html body .lv-attente{display:flex;align-items:center;justify-content:center;min-height:180px;padding:40px 0;border:0;background:none;animation:hVoile .4s ease .15s both}
 @keyframes qcTourne{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){html body .lv-roue{animation-duration:2.4s}}
