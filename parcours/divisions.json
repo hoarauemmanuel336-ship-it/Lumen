@@ -11,13 +11,18 @@
       "blocs": ["L’Écriture sainte", "Les Pères de l’Église", "L’histoire de l’Église"]
     },
     {
-      "titre": "Ce que l’Église croit et célèbre",
+      "titre": "Ce que l’Église croit",
       "couleur": "#22e0a0",
-      "blocs": ["Dieu un et trine", "La création et l’homme", "Jésus-Christ", "L’Esprit Saint et la grâce", "L’Église et la Vierge Marie", "La liturgie et les sacrements", "Les fins dernières"]
+      "blocs": ["Dieu un et trine", "La création et l’homme", "Jésus-Christ", "L’Esprit Saint et la grâce", "L’Église et la Vierge Marie", "Les fins dernières"]
+    },
+    {
+      "titre": "Ce que l’Église célèbre",
+      "couleur": "#ffc21f",
+      "blocs": ["La liturgie et les sacrements"]
     },
     {
       "titre": "La vie chrétienne",
-      "couleur": "#ffc21f",
+      "couleur": "#ff8a2a",
       "blocs": ["La morale fondamentale", "La morale appliquée", "La doctrine sociale de l’Église", "La vie spirituelle"]
     },
     {

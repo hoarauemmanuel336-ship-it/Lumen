@@ -1173,10 +1173,55 @@
    "texte": "Qu’est-ce que l’Église, et quelle place y tient Marie ? Les vues de ce bloc font voir le mystère de l’Église, ses marques, son organisation et ses membres, puis la Vierge Marie, ce que l’Église croit d’elle et la place qu’elle tient dans la vie des chrétiens."
   },
   {
-   "nom": "La liturgie et les sacrements",
+   "nom": "Les fins dernières",
    "themes": [
     {
      "n": "63",
+     "titre": "La mort et le jugement particulier",
+     "paires": [
+      {
+       "titre": "La mort et le jugement particulier",
+       "diagramme": "75-la-mort-et-le-jugement-particulier.html",
+       "video": null,
+       "desc": "La mort et le jugement de chaque âme."
+      }
+     ],
+     "texte": "Que se passe-t-il à la mort ? On y voit ce que la foi enseigne de la mort et du jugement particulier de chaque âme."
+    },
+    {
+     "n": "64",
+     "titre": "Le ciel, le purgatoire et l’enfer",
+     "paires": [
+      {
+       "titre": "Le ciel, le purgatoire et l’enfer",
+       "diagramme": "76-le-ciel-le-purgatoire-et-l-enfer.html",
+       "video": null,
+       "desc": "Le ciel, l’enfer, le purgatoire et la question des limbes."
+      }
+     ],
+     "texte": "Après la mort, il y a deux destins éternels, le ciel ou l’enfer ; le purgatoire purifie ceux qui vont au ciel. La vue montre ce que l’Église enseigne de chacun, et ce qu’il faut penser de l’hypothèse des limbes."
+    },
+    {
+     "n": "65",
+     "titre": "La fin des temps",
+     "paires": [
+      {
+       "titre": "La fin des temps",
+       "diagramme": "77-la-fin-des-temps.html",
+       "video": null,
+       "desc": "Le retour du Christ, la résurrection et le jugement dernier."
+      }
+     ],
+     "texte": "L’histoire aura une fin. La vue fait voir le retour du Christ, la résurrection des morts, le jugement dernier et la création nouvelle."
+    }
+   ],
+   "texte": "Que se passe-t-il après la mort ? Les vues de ce bloc rassemblent ce que la foi enseigne : la mort et le jugement, le ciel, le purgatoire et l’enfer, puis le retour du Christ à la fin des temps."
+  },
+  {
+   "nom": "La liturgie et les sacrements",
+   "themes": [
+    {
+     "n": "66",
      "titre": "Qu’est-ce que la liturgie",
      "paires": [
       {
@@ -1195,7 +1240,7 @@
      "texte": "La liturgie est l’Église qui prie avec le Christ. Une vue montre ce qui s’y célèbre, l’autre les signes par lesquels elle le célèbre : gestes, chants, lieux, objets."
     },
     {
-     "n": "64",
+     "n": "67",
      "titre": "La messe",
      "paires": [
       {
@@ -1208,7 +1253,7 @@
      "texte": "La messe est la source et le sommet de la vie chrétienne. La vue en suit le déroulement et montre ce qui s’accomplit à chaque partie."
     },
     {
-     "n": "65",
+     "n": "68",
      "titre": "Le temps liturgique",
      "paires": [
       {
@@ -1233,7 +1278,7 @@
      "texte": "L’Église sanctifie le temps : l’année, la semaine et chaque journée. Les trois vues montrent l’année liturgique, la Semaine sainte, et la prière des heures."
     },
     {
-     "n": "66",
+     "n": "69",
      "titre": "Les rites, les sacramentaux et la piété",
      "paires": [
       {
@@ -1246,7 +1291,7 @@
      "texte": "Une même foi se célèbre selon des rites différents, latins et orientaux, et s’entoure d’autres gestes de prière. On y voit cette diversité des rites, les sacramentaux comme les bénédictions, et la piété populaire."
     },
     {
-     "n": "67",
+     "n": "70",
      "titre": "Les sacrements en général",
      "paires": [
       {
@@ -1259,7 +1304,7 @@
      "texte": "Les sept sacrements ont des traits communs. La vue montre ce qu’est un sacrement, d’où il tire son efficacité, et comment les sept se répartissent."
     },
     {
-     "n": "68",
+     "n": "71",
      "titre": "Le baptême",
      "paires": [
       {
@@ -1272,7 +1317,7 @@
      "texte": "Le baptême fait entrer dans la vie chrétienne. La vue fait voir son rite, ce qu’il donne et pourquoi il est nécessaire."
     },
     {
-     "n": "69",
+     "n": "72",
      "titre": "La confirmation",
      "paires": [
       {
@@ -1285,7 +1330,7 @@
      "texte": "La confirmation achève le baptême par une effusion particulière de l’Esprit Saint. La vue montre son rite et ce qu’elle donne."
     },
     {
-     "n": "70",
+     "n": "73",
      "titre": "L’eucharistie",
      "paires": [
       {
@@ -1298,7 +1343,7 @@
      "texte": "L’eucharistie est le Christ lui-même, réellement présent. La vue montre ce que la foi dit de ce sacrement, du sacrifice et de la présence réelle."
     },
     {
-     "n": "71",
+     "n": "74",
      "titre": "La pénitence",
      "paires": [
       {
@@ -1311,7 +1356,7 @@
      "texte": "La pénitence pardonne les péchés commis après le baptême et réconcilie avec Dieu et avec l’Église. La vue montre les étapes de ce sacrement et ce qu’il opère."
     },
     {
-     "n": "72",
+     "n": "75",
      "titre": "L’onction des malades",
      "paires": [
       {
@@ -1324,7 +1369,7 @@
      "texte": "L’onction des malades fortifie les fidèles gravement malades ou affaiblis par l’âge. La vue montre ce sacrement, qui peut le recevoir et ce qu’il donne."
     },
     {
-     "n": "73",
+     "n": "76",
      "titre": "L’ordre",
      "paires": [
       {
@@ -1337,7 +1382,7 @@
      "texte": "Le sacrement de l’ordre fait les évêques, les prêtres et les diacres. La vue montre ses trois degrés et la mission de chacun."
     },
     {
-     "n": "74",
+     "n": "77",
      "titre": "Le mariage",
      "paires": [
       {
@@ -1351,51 +1396,6 @@
     }
    ],
    "texte": "La liturgie est la prière de l’Église, et les sacrements en sont le cœur. Ces vues montrent comment l’Église célèbre, la messe, le cours de l’année, puis chacun des sept sacrements, ce qu’il est et ce qu’il donne."
-  },
-  {
-   "nom": "Les fins dernières",
-   "themes": [
-    {
-     "n": "75",
-     "titre": "La mort et le jugement particulier",
-     "paires": [
-      {
-       "titre": "La mort et le jugement particulier",
-       "diagramme": "75-la-mort-et-le-jugement-particulier.html",
-       "video": null,
-       "desc": "La mort et le jugement de chaque âme."
-      }
-     ],
-     "texte": "Que se passe-t-il à la mort ? On y voit ce que la foi enseigne de la mort et du jugement particulier de chaque âme."
-    },
-    {
-     "n": "76",
-     "titre": "Le ciel, le purgatoire et l’enfer",
-     "paires": [
-      {
-       "titre": "Le ciel, le purgatoire et l’enfer",
-       "diagramme": "76-le-ciel-le-purgatoire-et-l-enfer.html",
-       "video": null,
-       "desc": "Le ciel, l’enfer, le purgatoire et la question des limbes."
-      }
-     ],
-     "texte": "Après la mort, il y a deux destins éternels, le ciel ou l’enfer ; le purgatoire purifie ceux qui vont au ciel. La vue montre ce que l’Église enseigne de chacun, et ce qu’il faut penser de l’hypothèse des limbes."
-    },
-    {
-     "n": "77",
-     "titre": "La fin des temps",
-     "paires": [
-      {
-       "titre": "La fin des temps",
-       "diagramme": "77-la-fin-des-temps.html",
-       "video": null,
-       "desc": "Le retour du Christ, la résurrection et le jugement dernier."
-      }
-     ],
-     "texte": "L’histoire aura une fin. La vue fait voir le retour du Christ, la résurrection des morts, le jugement dernier et la création nouvelle."
-    }
-   ],
-   "texte": "Que se passe-t-il après la mort ? Les vues de ce bloc rassemblent ce que la foi enseigne : la mort et le jugement, le ciel, le purgatoire et l’enfer, puis le retour du Christ à la fin des temps."
   },
   {
    "nom": "La morale fondamentale",

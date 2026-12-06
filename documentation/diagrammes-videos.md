@@ -118,6 +118,11 @@ Environ 166 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre
 - Immaculée Conception et Assomption (1)
 - Marie dans l'Église (1)
 
+### Les fins dernières (3)
+- La mort et le jugement particulier (1)
+- Le ciel, le purgatoire et l'enfer (1)
+- La fin des temps (1)
+
 ### La liturgie et les sacrements (15)
 - Qu'est-ce que la liturgie (2) : le mystère célébré · les signes de la célébration (symboles, gestes, chant, lieux, art, objets, vêtements)
 - La messe (1)
@@ -131,11 +136,6 @@ Environ 166 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre
 - L'onction des malades (1)
 - L'ordre (1)
 - Le mariage (1)
-
-### Les fins dernières (3)
-- La mort et le jugement particulier (1)
-- Le ciel, le purgatoire et l'enfer (1)
-- La fin des temps (1)
 
 ### La morale fondamentale (7)
 - La fin de l'homme (1)
