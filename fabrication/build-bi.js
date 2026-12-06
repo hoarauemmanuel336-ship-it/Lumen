@@ -1541,8 +1541,9 @@ function poseVersSeraphin(livre) {
      Comme dans une Bible d'étude imprimée, chaque livre a son introduction,
      et chaque grand ensemble de plusieurs livres (le Pentateuque, les
      prophètes, les lettres de Paul…) la sienne, qui s'ouvre en touchant son
-     nom dans la liste des livres. Elles sont écrites en texte simple dans
-     contenu/introductions/ (livres/<livre>.md, groupes/<ensemble>.md :
+     nom dans la liste des livres, comme chaque Testament. Elles sont écrites en texte simple dans
+     contenu/introductions/ (livres/<livre>.md, groupes/<ensemble>.md,
+     testaments/<testament>.md :
      « ## » ouvre une partie, « - » une ligne de plan, *italique*, **gras**),
      les versets déjà cités en toutes lettres depuis la Chérubin. Elles valent
      pour les deux traductions : un seul fichier par livre, rangé avec la
@@ -1583,6 +1584,18 @@ function poseVersSeraphin(livre) {
       fs.writeFileSync(`${OUT}/bible-data/introductions/ensemble-${nomFichier(g.nom)}.json`,
         JSON.stringify({ nom: g.nom, premier: premier ? premier.slug : '', html: enHTML(fs.readFileSync(f, 'utf8')) }));
       ng++;
+    }
+    /* l'introduction de chaque Testament (testaments/ancien-testament.md,
+       nouveau-testament.md), ouverte en touchant « Ancien Testament » ou
+       « Nouveau Testament » dans la liste des livres ; elle mène à
+       l'introduction de son premier ensemble */
+    const TESTAMENTS = { ancien: ['ancien-testament', 'AT', 'Ancien Testament'], nouveau: ['nouveau-testament', 'NT', 'Nouveau Testament'] };
+    for (const [cle, [fichier, test, nom]] of Object.entries(TESTAMENTS)) {
+      const f = DOS + 'testaments/' + fichier + '.md';
+      if (!fs.existsSync(f)) continue;
+      const g = idx.groupes.find(x => x.test === test);
+      fs.writeFileSync(`${OUT}/bible-data/introductions/testament-${cle}.json`,
+        JSON.stringify({ nom, suite: g ? { nom: g.nom, adresse: nomFichier(g.nom) } : null, html: enHTML(fs.readFileSync(f, 'utf8')) }));
     }
     console.log('Introductions de la Bible : ' + nb + ' livres, ' + ng + ' ensembles');
   }

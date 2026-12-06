@@ -1163,7 +1163,8 @@ html body .nzm-row.nzm-sans-tete .nzm-txt{grid-column:1;grid-row:1;padding-right
    Comme dans une Bible d'étude, chaque livre s'ouvre sur son introduction,
    lue avant le chapitre 1 (#livre/intro) ; chaque ensemble de plusieurs
    livres a la sienne (#ensemble/<nom>), ouverte en touchant son nom dans la
-   liste des livres. Elle se lit comme le texte de la
+   liste des livres, comme chaque Testament (#testament/<ancien|nouveau>).
+   Elle se lit comme le texte de la
    Bible : même police de lecture, même taille réglable, texte justifié,
    interligne serré voulu. Les parties ont leur propre titre, distinct des
    sections de la Bible (Emmanuel : « ce n'est pas censé être comme la
@@ -1211,10 +1212,13 @@ html body .intro-texte strong{font-weight:600;color:#fff;white-space:nowrap}
   html body a.intro-lien{height:50px;font-size:14.5px}
 }
 
-/* le nom d'un ensemble de livres, dans la liste, ouvre son introduction :
-   même dessin que le titre, qui prend l'accent au survol */
+/* le nom d'un Testament ou d'un ensemble de livres, dans la liste, ouvre
+   son introduction : même dessin que le titre ; le Testament, déjà à
+   l'accent, s'éclaire en blanc au survol, l'ensemble prend l'accent */
 html body a.groupe-nom.groupe-lien{display:block;transition:color .25s}
 html body a.groupe-nom.groupe-lien:hover{color:var(--h-or)}
+html body a.testament.testament-lien{transition:color .25s}
+html body a.testament.testament-lien:hover{color:#fff}
 
 /* le « ? » du menu de la traduction : un petit rond, à côté du nom, qui
    ouvre la présentation des deux traductions ; il suit la couleur de la
