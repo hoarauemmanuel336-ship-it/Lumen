@@ -2405,7 +2405,12 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     /* données anciennes : un slug qui n'existe plus (ou une clé corrompue)
        ne doit pas faire disparaître les surlignages valides */
     items = items.filter(function(it){ return ORDRE[it.slug] !== undefined && it.ch > 0 && it.v > 0; });
-    if (!items.length) { zone.innerHTML = ''; return; }
+    /* l'onglet s'ouvre même sans surlignage : il dit alors comment en poser */
+    if (!items.length) {
+      zone.innerHTML = '<div class="notes-vide"><div class="notes-vide-t">Aucun surlignage</div>'
+        + '<div class="notes-vide-p">Ouvrez un chapitre, s\u00e9lectionnez un verset, puis choisissez une couleur. Vos surlignages se rassemblent ici.</div></div>';
+      return;
+    }
     items.sort(function(a, b){ return (ORDRE[a.slug] - ORDRE[b.slug]) || (a.ch - b.ch) || (a.v - b.v) || ((a.a || 0) - (b.a || 0)); });
     /* le texte du verset sert aux deux : il est le corps d'un surlignage
        entier, et l'écrin d'une portion surlignée à la souris */
@@ -2793,7 +2798,6 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     CATS.forEach(function(c){ valides[c.id] = 1; });
     var racines = CATS.filter(function(c){ return !c.parent; });
     var libres = liste.filter(function(n){ return !n.c || !valides[n.c]; });
-    if (filtreCat === '__surl__' && !nSurl) filtreCat = '';
     /* ── À LA MANIÈRE DE MÉMORISER (Emmanuel) ──
        Deux onglets, Notes et Surlignages ; chaque catégorie (ou chaque livre)
        est une section encadrée, son nom en petites capitales et son nombre de
