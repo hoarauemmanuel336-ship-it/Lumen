@@ -162,7 +162,12 @@ module.exports = async function publication(OUT, attendu) {
       for (const f of fichiers) if (fs.existsSync(f)) h.update(f).update(fs.readFileSync(f));
       return h.digest('hex').slice(0, 12);
     };
-    const tous = (d) => fs.existsSync(d) ? fs.readdirSync(d).sort().map(f => path.join(d, f)) : [];
+    /* tous les fichiers d'un dossier, sous-dossiers compris (les
+       introductions des livres sont rangées dans bible-data/introductions/) */
+    const tous = (d) => fs.existsSync(d) ? fs.readdirSync(d).sort().flatMap(f => {
+      const p = path.join(d, f);
+      return fs.statSync(p).isDirectory() ? tous(p) : [p];
+    }) : [];
     const bibleV = empreinte(tous(path.join(OUT, 'bible-data')).concat(tous(path.join(OUT, 'bible-data-seraphin'))));
     const siteV = empreinte(pages.map(f => path.join(OUT, f)).concat(scriptsJS.map(f => path.join(OUT, f))));
     const sw = fs.readFileSync('racine/site-sw.js', 'utf8');

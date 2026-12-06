@@ -1260,7 +1260,8 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
   }
   /* ───────── Le choix de la traduction, depuis l'icône du titre ─────────
      Une petite icône à droite de « La Sainte Bible » ouvre un menu où chaque
-     traduction a sa ligne ; la traduction en cours porte une coche. */
+     traduction a sa ligne ; la traduction en cours porte une coche, et le
+     « ? » de chaque ligne ouvre la présentation des deux traductions. */
   (function(){
     var ic = null;
     var m = document.createElement('div');
@@ -1269,8 +1270,13 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     function rend(){
       var h = '';
       ['cherubin', 'seraphin'].forEach(function(k){
+        /* à côté du nom, un rond marqué d'un point d'interrogation ouvre la
+           page de présentation des deux traductions (Emmanuel : « un rond
+           avec un point d'interrogation dedans ») */
         h += '<span class="tm-o' + (TRAD === k ? ' on' : '') + '" data-tm="' + k + '" role="menuitemradio" aria-checked="' + (TRAD === k) + '" tabindex="0">'
-           + '<span>' + esc(TRADS[k].nom) + '</span><i class="coche-trait" aria-hidden="true"></i></span>';
+           + '<span class="tm-nom"><span>' + esc(TRADS[k].nom) + '</span>'
+           + '<span class="tm-aide" role="button" tabindex="0" aria-label="Pr\u00e9sentation des traductions">?</span></span>'
+           + '<i class="coche-trait" aria-hidden="true"></i></span>';
       });
       m.innerHTML = h;
     }
@@ -1296,6 +1302,8 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     document.addEventListener('click', function(e){
       var el = e.target.closest ? e.target.closest('.trad-ic') : null;
       if (el) { e.stopPropagation(); (m.classList.contains('ouvert') && ic === el) ? ferme() : ouvre(el); return; }
+      var aide = e.target.closest ? e.target.closest('.tm-aide') : null;
+      if (aide && m.contains(aide)) { ferme(); location.hash = 'presentation'; return; }
       var o = e.target.closest ? e.target.closest('.tm-o') : null;
       if (o && m.contains(o)) { ferme(); choisitTraduction(o.getAttribute('data-tm')); return; }
       if (m.classList.contains('ouvert') && !m.contains(e.target)) ferme();
@@ -1303,7 +1311,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     document.addEventListener('keydown', function(e){
       if (e.key === 'Escape' && m.classList.contains('ouvert')) { ferme(); if (ic) ic.focus(); return; }
       if (e.key !== 'Enter' && e.key !== ' ') return;
-      var t = e.target.closest ? e.target.closest('.trad-ic, .tm-o') : null;
+      var t = e.target.closest ? e.target.closest('.tm-aide, .trad-ic, .tm-o') : null;
       if (t) { e.preventDefault(); t.click(); }
     });
     window.addEventListener('scroll', function(){ if (m.classList.contains('ouvert')) ferme(); }, { passive: true });
@@ -3045,7 +3053,12 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
         testCourant = g.test;
         h += '<div class="testament">' + (g.test === 'AT' ? 'Ancien Testament' : 'Nouveau Testament') + '</div>';
       }
-      h += '<div class="groupe-nom">' + esc(g.nom) + '</div><div class="livres-grille">';
+      /* le nom d'un ensemble de plusieurs livres ouvre son introduction ;
+         un livre seul dans son ensemble (les Actes, Hébreux, l'Apocalypse)
+         n'a que la sienne */
+      var nbG = IDX.livres.filter(function(l){ return l.groupe === g.nom; }).length;
+      h += (nbG > 1 ? '<a class="groupe-nom groupe-lien" href="#ensemble/' + nomEnsemble(g.nom) + '">' + esc(g.nom) + '</a>'
+                    : '<div class="groupe-nom">' + esc(g.nom) + '</div>') + '<div class="livres-grille">';
       IDX.livres.forEach(function(l){
         if (l.groupe !== g.nom) return;
         /* le nom à gauche, le nombre de chapitres tout à droite, en
@@ -3079,7 +3092,11 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     if (inf.nch === 1) { location.replace('#' + slug + '/1'); return; }
     /* le nom du livre seul, sans le groupe auquel il appartient
        (Emmanuel : « garde le nom du livre, mais retire le groupe ») */
-    var h = '<h2 class="livre-titre">' + esc(inf.nom) + '</h2><div class="chap-grille">';
+    /* l'introduction du livre se lit avant le chapitre 1, comme dans une
+       Bible d'étude imprimée : elle ouvre la grille des chapitres, sur une
+       ligne entière de la grille */
+    var h = '<h2 class="livre-titre">' + esc(inf.nom) + '</h2>'
+          + '<div class="chap-grille"><a class="intro-lien" href="#' + slug + '/intro">Introduction</a>';
     for (var i = 1; i <= inf.nch; i++) h += '<a class="chap" href="#' + slug + '/' + i + '">' + i + '</a>';
     h += '</div>';
     vue.innerHTML = h;
@@ -3133,9 +3150,10 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       });
       ferme();
       h += '</div><div class="ch-nav">';
+      /* avant le chapitre 1 vient l'introduction du livre */
       h += (n > 1)
         ? '<a href="#' + slug + '/' + (n - 1) + '">\u2190 ' + (ps ? 'Psaume ' + (n - 1) : 'Chapitre ' + (n - 1)) + '</a>'
-        : '<a class="vide">·</a>';
+        : '<a href="#' + slug + '/intro">\u2190 Introduction</a>';
       h += '<a href="#' + slug + '">' + (inf.nch > 1 ? 'Chapitres' : esc(inf.nom)) + '</a>';
       h += (n < inf.nch)
         ? '<a href="#' + slug + '/' + (n + 1) + '">' + (ps ? 'Psaume ' + (n + 1) : 'Chapitre ' + (n + 1)) + ' \u2192</a>'
@@ -3229,6 +3247,100 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     });
   }
 
+  /* ───────── L'INTRODUCTION D'UN LIVRE (#livre/intro) ─────────
+     Le texte vient de /bible-data/introductions/<livre>.json, fabriqué depuis
+     contenu/introductions/ : le même pour les deux traductions, d'où
+     l'absence de l'icône de la traduction et du signet. L'introduction d'un
+     grand ensemble (le Pentateuque, les Évangiles…) a sa propre page
+     (#ensemble/<nom>), ouverte depuis la liste des livres. */
+  var INTROS = {};
+  function vueIntro(slug){
+    var inf = infoLivre(slug);
+    if (!inf) return vueLivres();
+    hero.style.display = 'none';
+    vue._ctx = null;
+    document.title = 'Introduction \u00e0 ' + inf.nom + ' \u00b7 La Sainte Bible \u00b7 Lumen Veritatis';
+    vue.innerHTML = '<div class="lv-attente"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
+    var jeton = ++JETON;
+    var p = INTROS[slug] ? Promise.resolve(INTROS[slug]) : charge('/bible-data/introductions/' + slug + '.json');
+    p.then(function(d){
+      if (jeton !== JETON) return;
+      INTROS[slug] = d;
+      var ps = (slug === 'psaumes');
+      var h = '<div class="lecture-col intro-col">' +
+              '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">' + esc(inf.nom) + '</h2></span></div>' +
+              '<div class="intro-sur">Introduction</div><div class="ch-sep"></div>';
+      /* le HTML est fabriqué par le site lui-même depuis ses propres fichiers */
+      h += '<div class="intro-texte">' + d.html + '</div>';
+      h += '<div class="ch-nav"><a class="vide">\u00b7</a>';
+      /* un livre d'un seul chapitre n'a pas de grille où revenir : le milieu
+         ramène alors à la liste des livres */
+      h += inf.nch > 1 ? '<a href="#' + slug + '">Chapitres</a>' : '<a href="#">La Bible</a>';
+      h += '<a href="#' + slug + '/1">' + (ps ? 'Psaume 1' : (inf.nch > 1 ? 'Chapitre 1' : esc(inf.nom))) + ' \u2192</a>';
+      h += '</div></div>';
+      vue.innerHTML = h;
+    }).catch(function(){
+      if (jeton !== JETON) return;
+      vue.innerHTML = '<div class="chargement">L\u2019introduction n\u2019a pas pu \u00eatre charg\u00e9e.<br>'
+        + '<span class="reessayer" id="reessai-intro" role="button" tabindex="0">R\u00e9essayer</span></div>';
+      var b = document.getElementById('reessai-intro');
+      if (b) b.addEventListener('click', function(){ vueIntro(slug); });
+    });
+  }
+
+  /* « Les épîtres de saint Paul » → epitres-de-saint-paul, le nom du fichier
+     de son introduction, fabriqué par la même règle (fabrication/build-bi.js) */
+  function nomEnsemble(nom){
+    return String(nom).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+      .replace(/^(le|la|les)\s+|^l['\u2019]/, '').replace(/['\u2019]/g, '-').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  }
+  /* ───────── L'INTRODUCTION D'UN ENSEMBLE DE LIVRES (#ensemble/<nom>) ─────────
+     Même mise en page que celle d'un livre ; au bas, le retour à la liste
+     des livres et le chemin vers l'introduction du premier livre de
+     l'ensemble. */
+  function vueEnsemble(nom){
+    hero.style.display = 'none';
+    vue._ctx = null;
+    vue.innerHTML = '<div class="lv-attente"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
+    var jeton = ++JETON, cle = 'ensemble-' + nom;
+    var p = INTROS[cle] ? Promise.resolve(INTROS[cle]) : charge('/bible-data/introductions/' + cle + '.json');
+    p.then(function(d){
+      if (jeton !== JETON) return;
+      INTROS[cle] = d;
+      var prem = infoLivre(d.premier);
+      document.title = d.nom + ' \u00b7 La Sainte Bible \u00b7 Lumen Veritatis';
+      vue.innerHTML = '<div class="lecture-col intro-col">' +
+        '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">' + esc(d.nom) + '</h2></span></div>' +
+        '<div class="intro-sur">Introduction</div><div class="ch-sep"></div>' +
+        '<div class="intro-texte">' + d.html + '</div>' +
+        '<div class="ch-nav"><a href="#">\u2190 La Bible</a><a class="vide">\u00b7</a>' +
+        (prem ? '<a href="#' + d.premier + '/intro">' + esc(prem.nom) + ' \u2192</a>' : '<a class="vide">\u00b7</a>') +
+        '</div></div>';
+    }).catch(function(){
+      if (jeton !== JETON) return;
+      vue.innerHTML = '<div class="chargement">L\u2019introduction n\u2019a pas pu \u00eatre charg\u00e9e.<br>'
+        + '<span class="reessayer" id="reessai-ens" role="button" tabindex="0">R\u00e9essayer</span></div>';
+      var b = document.getElementById('reessai-ens');
+      if (b) b.addEventListener('click', function(){ vueEnsemble(nom); });
+    });
+  }
+
+  /* ───────── LA PRÉSENTATION DES DEUX TRADUCTIONS (#presentation) ─────────
+     Ouverte par le « ? » du menu de la traduction. Son texte attend que les
+     décisions de la charte des Bibles (documentation/bibles.md) soient
+     prises : la page dit pour l'instant qu'elle est à venir (Emmanuel :
+     « met juste un truc comme à venir »). */
+  function vuePresentation(){
+    hero.style.display = 'none';
+    vue._ctx = null;
+    JETON++;
+    document.title = 'Présentation · La Sainte Bible · Lumen Veritatis';
+    vue.innerHTML = '<div class="lecture-col intro-col">' +
+      '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">La Ch\u00e9rubin et la S\u00e9raphin</h2></span></div>' +
+      '<div class="intro-sur">Pr\u00e9sentation</div><div class="ch-sep"></div>' +
+      '<p class="intro-a-venir">\u00c0 venir</p></div>';
+  }
+
   /* ───────── Routage : #livre, #livre/ch, #livre/ch/v, #notes ───────── */
   /* le fil du tiroir : « La Bible », puis le livre quand on lit un de ses
      chapitres (un livre d'un seul chapitre n'a pas de liste de chapitres
@@ -3246,7 +3358,8 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     var brut = location.hash.replace(/^#/, '');
     var pf = brut.split('/');
     majFil(brut.indexOf('ref=') === 0 || pf[0] === 'notes' || pf[0] === 'signets' ? 'x' : pf[0], 0);
-    if (pf[0] && infoLivre(pf[0])) majFil(pf[0], parseInt(pf[1], 10) || 0);
+    /* l'introduction se range sous son livre, comme un chapitre */
+    if (pf[0] && infoLivre(pf[0])) majFil(pf[0], pf[1] === 'intro' ? 1 : (parseInt(pf[1], 10) || 0));
     /* « #ref=Matthieu 7:6 » : une référence écrite en toutes lettres. C'est ce
        qui permet au panneau latéral de demander un passage sans avoir à
        reconstruire de son côté le dictionnaire des noms de livres. */
@@ -3272,10 +3385,13 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       vueNotes(fN); window.scrollTo(0, 0); return;
     }
     if (slug === 'signets') { vueSignets(); window.scrollTo(0, 0); return; }
+    if (slug === 'presentation') { vuePresentation(); window.scrollTo(0, 0); return; }
+    if (slug === 'ensemble' && p[1]) { vueEnsemble(p[1]); window.scrollTo(0, 0); return; }
     if (!slug) { vueLivres(); window.scrollTo(0, 0); return; }
     /* « #matthieu/7/1 » vise un verset, « #matthieu/7/1-2 » un passage : un
        renvoi mène au passage entier sans rien SÉLECTIONNER, sinon la barre du
        bas s'ouvrirait et la sélection resterait sur les bras du lecteur. */
+    if (p[1] === 'intro') { vueIntro(slug); window.scrollTo(0, 0); return; }
     var n = parseInt(p[1], 10);
     var mv = String(p[2] || '').match(/^(\d+)(?:-(\d+))?$/);
     var v = mv ? parseInt(mv[1], 10) : 0, vf = (mv && mv[2]) ? parseInt(mv[2], 10) : v;

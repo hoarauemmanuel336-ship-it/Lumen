@@ -1158,3 +1158,73 @@ html body .nzm-row.nzm-sans-tete .nzm-txt{grid-column:1;grid-row:1;padding-right
   html:root body .nav-bas{transition:transform .22s cubic-bezier(.4,0,.2,1)}
   html.lv-bas-range:root body .nav-bas{transform:translate3d(0,100%,0)}
 }
+
+/* ── LES INTRODUCTIONS DES LIVRES ──
+   Comme dans une Bible d'étude, chaque livre s'ouvre sur son introduction,
+   lue avant le chapitre 1 (#livre/intro) ; chaque ensemble de plusieurs
+   livres a la sienne (#ensemble/<nom>), ouverte en touchant son nom dans la
+   liste des livres. Elle se lit comme le texte de la
+   Bible : même police de lecture, même taille réglable, texte justifié,
+   interligne serré voulu. Les parties ont leur propre titre, distinct des
+   sections de la Bible (Emmanuel : « ce n'est pas censé être comme la
+   Bible ») : numérotées en chiffres romains à l'accent, en police
+   d'interface, soulignées d'un filet qui s'éteint vers la droite. Les
+   versets cités sont en italique, leur référence en gras.
+   Sur la page des chapitres, l'introduction tient la première ligne de la
+   grille, au même dessin que les cases. */
+html body a.intro-lien{
+  grid-column:1/-1;display:flex;align-items:center;justify-content:center;height:58px;box-sizing:border-box;
+  background:var(--h-s1);border:1px solid var(--h-l1);
+  font-family:var(--h-ui);font-size:15px;font-weight:500;letter-spacing:.02em;color:var(--h-t2);
+  transition:border-color .25s,box-shadow .3s,color .25s,background .25s;
+}
+html body a.intro-lien:hover{border-color:var(--h-l3);color:#fff;background:var(--h-s2);box-shadow:var(--h-lueur)}
+html body .intro-sur{
+  margin-top:14px;text-align:center;font-family:var(--h-ui);font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or);
+}
+html body .intro-texte{
+  font-family:var(--h-texte);font-size:calc(20.5px*var(--lvz,1));line-height:1.08;
+  text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2;
+}
+html body .intro-texte{counter-reset:partie}
+html body .intro-texte .intro-part{
+  position:relative;display:flex;align-items:baseline;gap:6px;margin:56px 0 20px;padding-bottom:12px;
+  font-family:var(--h-ui);font-size:calc(23px*var(--lvz,1));font-weight:500;letter-spacing:.005em;text-transform:none;line-height:1.25;color:#fff;text-align:left;
+}
+html body .intro-texte .intro-part::before{
+  counter-increment:partie;content:counter(partie, upper-roman);flex:none;min-width:1.6em;
+  font-family:var(--h-titre);font-size:.95em;font-weight:500;color:var(--h-or);
+}
+html body .intro-texte .intro-part::after{
+  content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,var(--h-l3),transparent);
+}
+html body .intro-texte .intro-part:first-child{margin-top:4px}
+html body .intro-texte .intro-par{margin:1.25em 0}
+html body .intro-texte .intro-part+.intro-par{margin-top:0}
+html body .intro-texte .intro-plan{margin:1em 0;padding:0;list-style:none}
+html body .intro-texte .intro-plan li{position:relative;margin:.55em 0;padding-left:1.1em}
+html body .intro-texte .intro-plan li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:1px;background:var(--h-or)}
+html body .intro-texte strong{font-weight:600;color:#fff;white-space:nowrap}
+@media(max-width:720px){
+  html body .intro-texte{font-size:calc(18px*var(--lvz,1))}
+  html body .intro-texte .intro-part{font-size:calc(20px*var(--lvz,1));margin-top:44px;gap:4px}
+  html body a.intro-lien{height:50px;font-size:14.5px}
+}
+
+/* le nom d'un ensemble de livres, dans la liste, ouvre son introduction :
+   même dessin que le titre, qui prend l'accent au survol */
+html body a.groupe-nom.groupe-lien{display:block;transition:color .25s}
+html body a.groupe-nom.groupe-lien:hover{color:var(--h-or)}
+
+/* le « ? » du menu de la traduction : un petit rond, à côté du nom, qui
+   ouvre la présentation des deux traductions ; il suit la couleur de la
+   ligne (noir sur la crème au survol) */
+html body .trad-menu .tm-o .tm-nom{display:inline-flex;align-items:center;gap:10px}
+html body .trad-menu .tm-o .tm-aide{
+  display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;box-sizing:border-box;flex:none;
+  border:1.3px solid currentColor;border-radius:50%;opacity:.75;
+  font-family:var(--h-ui);font-size:11.5px;font-weight:600;line-height:1;transition:opacity .2s,transform .2s;
+}
+html body .trad-menu .tm-o .tm-aide:is(:hover,:focus-visible){outline:none;opacity:1;transform:scale(1.12)}
+/* la présentation, tant que son texte est à venir */
+html body .intro-a-venir{margin:24px 0 0;text-align:center;font-family:var(--h-titre);font-style:italic;font-size:26px;color:var(--h-t2)}

@@ -1536,6 +1536,56 @@ function poseVersSeraphin(livre) {
     if (src) decoupeBible(src, 'bible-data-seraphin', poseVersSeraphin);
     else console.warn('⚠ bible-seraphin.json absent : la page Bible n’ouvrira que la Chérubin');
   }
+
+  /* ── LES INTRODUCTIONS DES LIVRES ──
+     Comme dans une Bible d'étude imprimée, chaque livre a son introduction,
+     et chaque grand ensemble de plusieurs livres (le Pentateuque, les
+     prophètes, les lettres de Paul…) la sienne, qui s'ouvre en touchant son
+     nom dans la liste des livres. Elles sont écrites en texte simple dans
+     contenu/introductions/ (livres/<livre>.md, groupes/<ensemble>.md :
+     « ## » ouvre une partie, « - » une ligne de plan, *italique*, **gras**),
+     les versets déjà cités en toutes lettres depuis la Chérubin. Elles valent
+     pour les deux traductions : un seul fichier par livre, rangé avec la
+     Chérubin (/bible-data/introductions/), si bien que l'empreinte de la
+     Bible, qui renouvelle le cache de l'appareil, change avec elles. */
+  {
+    const DOS = CONTENU + 'introductions/';
+    const enHTML = md => {
+      const ligne = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+      return String(md).trim().split(/\n\s*\n/).map(bloc => {
+        bloc = bloc.trim();
+        if (bloc.startsWith('## ')) return '<h3 class="intro-part">' + ligne(bloc.slice(3).trim()) + '</h3>';
+        if (/^- /.test(bloc)) return '<ul class="intro-plan">' + bloc.split(/\n(?=- )/).map(l => '<li>' + ligne(l.replace(/^- /, '').replace(/\s*\n\s*/g, ' ')) + '</li>').join('') + '</ul>';
+        return '<p class="intro-par">' + ligne(bloc.replace(/\s*\n\s*/g, ' ')) + '</p>';
+      }).join('');
+    };
+    /* « Les épîtres de saint Paul » → epitres-de-saint-paul.md */
+    const nomFichier = nom => String(nom).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+      .replace(/^(le|la|les)\s+|^l['’]/, '').replace(/['’]/g, '-').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const idx = JSON.parse(fs.readFileSync(CONTENU + 'bible.json', 'utf8'));
+    fs.mkdirSync(`${OUT}/bible-data/introductions`, { recursive: true });
+    let nb = 0;
+    for (const l of idx.livres) {
+      const f = DOS + 'livres/' + l.slug + '.md';
+      if (!fs.existsSync(f)) continue;
+      fs.writeFileSync(`${OUT}/bible-data/introductions/${l.slug}.json`, JSON.stringify({ html: enHTML(fs.readFileSync(f, 'utf8')) }));
+      nb++;
+    }
+    /* l'introduction de chaque ensemble, dans son propre fichier
+       (ensemble-<nom>.json), avec le premier livre de l'ensemble, vers
+       lequel elle mène */
+    let ng = 0;
+    for (const g of idx.groupes) {
+      const f = DOS + 'groupes/' + nomFichier(g.nom) + '.md';
+      if (!fs.existsSync(f)) continue;
+      const premier = idx.livres.find(l => l.groupe === g.nom);
+      fs.writeFileSync(`${OUT}/bible-data/introductions/ensemble-${nomFichier(g.nom)}.json`,
+        JSON.stringify({ nom: g.nom, premier: premier ? premier.slug : '', html: enHTML(fs.readFileSync(f, 'utf8')) }));
+      ng++;
+    }
+    console.log('Introductions de la Bible : ' + nb + ' livres, ' + ng + ' ensembles');
+  }
 }
 
 
