@@ -81,7 +81,7 @@ Pour chaque célébration, dans cet ordre, une notice de cinq ou six phrases, li
 
 La notice suit la doctrine de l’Église catholique. Ce qui relève de la tradition se dit comme tel (« selon la tradition »), distinct de ce que l’histoire établit. Un mot d’une langue ancienne se présente avec sa langue, sa translittération en italique et le mot français qui le traduit. Tout verset cité est d’abord lu avec l’outil lire_versets, puis cité mot pour mot d’après la Chérubin, en italique entre guillemets français, la référence en gras après, au format **Jean 3:16**. Typographie française : guillemets « », apostrophe courbe.
 
-Pour chaque notice, deux à quatre recherches pour Wikimedia Commons : le nom du saint en anglais et en latin ou en français, avec « icon », « painting » ou le nom d’un peintre connu pour l’avoir représenté.
+Pour chaque notice, deux à quatre recherches pour Wikimedia Commons : le nom du saint en anglais et en latin ou en français, avec « icon », « painting » ou le nom d’un peintre connu pour l’avoir représenté ; pour une fête attachée à un lieu, l’une des recherches porte sur ce lieu.
 
 Tu rends les notices avec l’outil rendre_notices, une par célébration, dans l’ordre donné.` + REGLES();
 }
@@ -167,10 +167,11 @@ async function candidates(recherches) {
 }
 
 /* Claude regarde les images et lit leur fiche, puis choisit celle qui
-   représente bien ce saint ou cette fête : œuvre d'art sacré (icône,
-   peinture, fresque, vitrail, sculpture), dont la fiche confirme le sujet,
-   nette et lisible en petit ; quand aucune ne convient, la notice paraît
-   sans image. */
+   représente bien ce saint ou cette fête, dont la fiche confirme le sujet,
+   nette et lisible en petit : l'œuvre d'art sacré passe en premier ; pour
+   une fête attachée à un lieu, une photographie de ce lieu se choisit quand
+   aucune œuvre ne convient ou quand elle montre nettement mieux ce que l'on
+   célèbre ; quand aucune ne convient, la notice paraît sans image. */
 async function choisis(nom, texte, liste) {
   if (!liste.length) return null;
   const contenu = [{ type: 'text', text: 'La notice : ' + nom + '\n\n' + texte + '\n\nLes images trouvées sur Wikimedia Commons, numérotées :' }];
@@ -179,7 +180,7 @@ async function choisis(nom, texte, liste) {
     contenu.push({ type: 'image', source: { type: 'base64', media_type: f.mime, data: f.donnees } });
   });
   contenu.push({ type: 'text', text: 'Choisis avec l’outil choisir_image.' });
-  const system = [{ type: 'text', text: 'Tu choisis l’image de la notice du saint ou de la fête du jour, sur l’accueil d’un site d’étude de la foi catholique. Tu regardes chaque image et lis sa fiche, puis tu choisis celle qui représente bien ce saint ou cette fête : une œuvre d’art sacré (icône, peinture, fresque, vitrail, sculpture), dont la fiche confirme le sujet, nette et lisible en petit. Quand aucune ne convient, tu rends 0. Tu rends ton choix avec l’outil choisir_image.' }];
+  const system = [{ type: 'text', text: 'Tu choisis l’image de la notice du saint ou de la fête du jour, sur l’accueil d’un site d’étude de la foi catholique. Tu regardes chaque image et lis sa fiche, puis tu choisis celle qui représente bien ce saint ou cette fête, dont la fiche confirme le sujet, nette et lisible en petit. L’œuvre d’art sacré (icône, peinture, fresque, vitrail, sculpture) passe en premier. Pour une fête attachée à un lieu, une photographie de ce lieu se choisit quand aucune œuvre trouvée ne convient, ou quand elle montre nettement mieux ce que l’on célèbre. Quand aucune ne convient, tu rends 0. Tu rends ton choix avec l’outil choisir_image.' }];
   const messages = [{ role: 'user', content: contenu }];
   for (let tour = 0; tour < 2; tour++) {
     const rep = await claude({ system, tools: [OUTIL_IMAGE], messages });
