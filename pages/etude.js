@@ -181,9 +181,9 @@
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
      blocs, et on déplie celui qu'on veut (Emmanuel : « c'est mieux pour la
      navigation »). Le site redessine donc, dans le cadre, l'en-tête de chaque
-     bloc en grand titre (numéro du bloc, nom, étiquette, nombre de thèmes,
-     chevron) ; l'étiquette dit si les cours du bloc sont écrits
-     (« Disponible »), en partie (« En partie · 3/5 ») ou « À venir » ;
+     bloc en grand titre (numéro du bloc, nom, nombre de thèmes, chevron),
+     sans étiquette d'avancement : tous les cours sont écrits (Emmanuel :
+     « vu que tout est fait, retire les étiquettes ») ;
      un clic, sur le nom comme sur la flèche, l'ouvre ou le ferme, sans
      toucher aux thèmes ; le « + » garde son rôle et déplie l'explication du
      bloc. Le parcours s'ouvre tous blocs repliés (lvBlocsOuverts, vide). Un lien ou
@@ -254,18 +254,13 @@ var n=h.querySelector('.bh-n'),nb=b.c.filter(function(e){return e.classList.cont
 var tag=document.createElement('span');tag.className='lv-bn';tag.textContent=(i<9?'0':'')+(i+1);h.insertBefore(tag,h.firstChild);
 var t=document.createElement('span');t.className='lv-bt';h.insertBefore(t,n);t.appendChild(n);
 if(b.c.some(function(e){return e.classList.contains('bp');})){var p=document.createElement('span');p.className='lv-bp';p.textContent='+';p.setAttribute('role','button');p.setAttribute('aria-label','Explication du bloc');t.appendChild(p);}
-var e=document.createElement('span');e.className='lv-be';h.appendChild(e);
 var c=document.createElement('span');c.className='lv-bc';c.textContent=nb+(nb>1?' thèmes':' thème');h.appendChild(c);
 var v=document.createElement('span');v.className='lv-bv';v.textContent='›';h.appendChild(v);});
 var dern=L[L.length-1],z=dern.c[dern.c.length-1];
 if(z&&!document.querySelector('#w .lv-fin')){var f=document.createElement('div');f.className='lv-fin';z.parentNode.insertBefore(f,z.nextSibling);}
 if(!document.querySelector('#w .lv-ong')){var O=document.createElement('div');O.className='lv-ong';O.setAttribute('role','tablist');O.innerHTML='<a class="on" role="tab" aria-selected="true">Cours</a><a href="#" role="tab" aria-selected="false" class="lv-ong-v">Vues d’ensemble</a>';L[0].h.parentNode.insertBefore(O,L[0].h);O.querySelector('.lv-ong-v').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE!=='vues')try{parent.postMessage({lvVues:1},'*');}catch(_){}},true);O.querySelector('a').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE==='vues')try{parent.postMessage({lvOngletCours:1},'*');}catch(_){}},true);}
 if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v">→</span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(REP)try{parent.postMessage({lvCours:REP.f},'*');}catch(_){}},true);}
-PRET=true;applique();montreReprise();etiquettes();poseMode();var ET=0,W0=document.querySelector('#w');new MutationObserver(function(ms){if(ET)return;if(!ms.some(function(m){return [].some.call(m.addedNodes,function(x){return x.classList&&x.classList.contains('lv-cours');});}))return;ET=requestAnimationFrame(function(){ET=0;etiquettes();});}).observe(W0,{childList:true,subtree:true});return true;}
-/* l'étiquette de chaque bloc : ses cours sont-ils écrits ? un thème qui a son cours porte le bouton « Ouvrir le cours » */
-function etiquettes(){blocs().forEach(function(b){var e=b.h.querySelector('.lv-be');if(!e)return;var ths=b.c.filter(function(x){return x.classList.contains('th');}),n=ths.filter(function(t){return !!t.querySelector('.lv-cours');}).length;
-if(!ths.length){e.textContent='';return;}
-if(n===ths.length){e.className='lv-be ok';e.textContent='Disponible';}else if(n){e.className='lv-be part';e.textContent='En partie · '+n+'/'+ths.length;}else{e.className='lv-be avenir';e.textContent='À venir';}});}
+PRET=true;applique();montreReprise();poseMode();return true;}
 function montreReprise(){var R=document.querySelector('#w .lv-rep');if(!R)return;R.hidden=!REP;if(REP)R.querySelector('.lv-rep-t').textContent=REP.t;}
 function ouvreVers(el){if(!el)return;var L=blocs(),ch=false;L.forEach(function(b,i){if(b.h===el||b.c.some(function(c){return c===el||c.contains(el);})){if(!OUV[i]){OUV[i]=true;ch=true;}}});if(ch){applique();envoie();}}
 /* un clic sur l'en-tête d'un bloc l'ouvre ou le ferme ; le + garde son rôle : déplier l'explication du bloc */
@@ -298,9 +293,16 @@ function escV(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){retur
 function teinteV(c){var h=String(c||'#efe6cf').replace('#',''),n=parseInt(h,16);return '--a:'+c+';--r:'+((n>>16)&255)+' '+((n>>8)&255)+' '+(n&255);}
 function parasV(t){return String(t||'').split(/\n\s*\n/).filter(function(x){return x.trim();}).map(function(x){return '<p>'+x.trim()+'</p>';}).join('');}
 function faitesV(t){return t.p.filter(function(p){return p.dg||p.v;}).length;}
+/* l'étiquette d'un bloc des vues : « Disponible » quand chaque paire a son
+   diagramme et sa vidéo ; « Vidéos à venir » quand tous les diagrammes sont
+   faits et pas toutes les vidéos (Emmanuel : « prévoir quand tous les
+   diagrammes seront faits et pas les vidéos ») ; sinon « En partie », avec
+   les thèmes dont tous les diagrammes sont faits, ou « À venir » */
+function etiquetteV(b){var L=b.th.length,n=b.th.filter(function(t){return t.p.every(function(p){return p.dg;});}).length,
+vid=b.th.every(function(t){return t.p.every(function(p){return p.v;});}),un=b.th.some(function(t){return faitesV(t);});
+return n===L?(vid?'<span class="lv-be ok">Disponible</span>':'<span class="lv-be part">Vidéos à venir</span>'):un?'<span class="lv-be part">En partie · '+n+'/'+L+'</span>':'<span class="lv-be avenir">À venir</span>';}
 function construitV(){if(VV)return VV;var W=document.querySelector('#w'),O=W&&W.querySelector('.lv-ong');if(!O)return null;
-var h='';VUES.forEach(function(b,i){var n=b.th.filter(function(t){return faitesV(t);}).length,L=b.th.length;
-var et=n===L?'<span class="lv-be ok">Disponible</span>':n?'<span class="lv-be part">En partie · '+n+'/'+L+'</span>':'<span class="lv-be avenir">À venir</span>';
+var h='';VUES.forEach(function(b,i){var L=b.th.length,et=etiquetteV(b);
 h+='<div class="bh mul lv-b'+(i===0?' lv-premier':'')+'" role="button" tabindex="0" aria-expanded="false" data-vb="'+i+'" style="'+teinteV(b.c)+'"><span class="lv-bn">'+(i<9?'0':'')+(i+1)+'</span><span class="lv-bt"><span class="bh-n">'+escV(b.nom)+'</span>'+(b.t?'<span class="lv-bp" role="button" aria-label="Explication du bloc">+</span>':'')+'</span>'+et+'<span class="lv-bc">'+L+(L>1?' thèmes':' thème')+'</span><span class="lv-bv">›</span></div>';
 if(b.t)h+='<div class="xw bp lv-dans lv-cache" data-vi="'+i+'" style="'+teinteV(b.c)+'"><div class="xr"><div class="xin"><div class="xpl">'+parasV(b.t)+'</div></div></div></div>';
 b.th.forEach(function(t,k){var f=faitesV(t);
