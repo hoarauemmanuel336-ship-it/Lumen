@@ -31,4 +31,4 @@ Le livre montre que Dieu est le Dieu des humbles, et il le fait dire à Judith d
 
 ## La place dans la Bible
 
-Judith fait partie des livres deutérocanoniques, reçus par l’Église catholique et absents de la Bible hébraïque. La tradition chrétienne a vu en elle une figure de la Vierge Marie, l’humble servante par qui Dieu a vaincu l’ennemi. La liturgie applique à Marie la louange que le peuple adresse à Judith après sa victoire : « *Quand elle sortit à sa rencontre, tous la bénirent d’une seule voix : Tu es la gloire de Jérusalem, tu es la joie d’Israël, tu es l’honneur de notre peuple !* » **Judith 15:10**
+Judith fait partie des livres deutérocanoniques, reçus par l’Église catholique et absents de la Bible hébraïque. La tradition chrétienne a vu en elle une figure de la Vierge Marie, l’humble servante par qui Dieu a vaincu l’ennemi. La liturgie applique à Marie la louange que le peuple adresse à Judith après sa victoire : « *Quand ils arrivèrent auprès d’elle, tous la bénirent d’une seule voix et lui dirent : Tu es la gloire de Jérusalem, tu es la grande fierté d’Israël, tu es le grand honneur de notre race !* » **Judith 15:9**

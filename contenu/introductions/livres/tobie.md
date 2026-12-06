@@ -26,10 +26,10 @@ C’est un récit édifiant, une histoire construite avec art pour enseigner, co
 
 ## Les grands thèmes
 
-Dieu prend soin des siens dans leur vie de tous les jours. Il entend la prière des petits et envoie son ange pour les guider, souvent sans qu’ils le sachent. Raphaël, dont le nom hébreu veut dire « Dieu guérit », se révèle à la fin : « *Je suis l’ange Raphaël, l’un des sept qui se tiennent en présence du Seigneur.* » **Tobie 12:15**
+Dieu prend soin des siens dans leur vie de tous les jours. Il entend la prière des petits et envoie son ange pour les guider, souvent sans qu’ils le sachent. Raphaël, dont le nom hébreu veut dire « Dieu guérit », se révèle à la fin : « *Je suis Raphaël, l’un des sept anges qui se tiennent devant la gloire du Seigneur et qui ont accès auprès de lui.* » **Tobie 12:15**
 
 Le livre fait l’éloge des œuvres de miséricorde, surtout l’aumône et la sépulture des morts, que Tobit pratique au péril de sa vie. Il présente aussi le mariage comme une vocation sainte, vécue dans la prière : la nuit de leurs noces, Tobie et Sara commencent par prier ensemble.
 
 ## La place dans la Bible
 
-Tobie fait partie des livres deutérocanoniques, reçus par l’Église catholique et absents de la Bible hébraïque. La liturgie y puise des lectures pour le mariage. C’est aussi le principal témoin biblique des anges gardiens, et l’Église fête saint Raphaël avec les archanges Michel et Gabriel. Le conseil de Tobit à son fils annonce la règle d’or que Jésus donnera dans l’Évangile : ne fais à personne ce que tu n’aimerais pas qu’on te fasse.
+Tobie fait partie des livres deutérocanoniques, reçus par l’Église catholique et absents de la Bible hébraïque. La liturgie y puise des lectures pour le mariage. C’est aussi le principal témoin biblique des anges gardiens, et l’Église fête saint Raphaël avec les archanges Michel et Gabriel. Le conseil de Tobit à son fils annonce, sous sa forme négative, la règle d’or que Jésus donnera dans l’Évangile : « *Ce que tu détestes, ne le fais à personne. Ne bois pas de vin jusqu’à l’ivresse, et que l’ivrognerie ne t’accompagne pas sur ton chemin.* » **Tobie 4:15**

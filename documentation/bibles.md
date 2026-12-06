@@ -26,6 +26,8 @@ Les 73 livres de la Bible catholique : 46 pour l'Ancien Testament, 27 pour le No
 - **Ce que la Septante a en plus de l'hébreu** entre dans les deux Bibles : mots et membres de phrase comme versets entiers. Un verset entier garde la numérotation lettrée des éditions de la Septante (35a, 35b…), à la suite du verset hébreu qu'il suit (décision du 23 septembre).
 - **La Vulgate n'est pas une référence**, ni pour la Chérubin ni pour la Séraphin (décision du 20 septembre). La règle qui faisait prévaloir la leçon latine sur une variante est révoquée ; exemple donné par Emmanuel : Joël 2:23, où « le docteur de justice » vient de la Vulgate et non de l'hébreu. Seule la Vulgate est écartée : l'hébreu et le grec restent les références, et une leçon écartée à tort pour ce motif doit être rétablie (précision du 23 septembre ; exemple : Marc 1:1 garde « Fils de Dieu »).
 - **Nouveau Testament** : le grec.
+- **Le texte original sous les yeux.** Toute traduction, retraduction ou correction se fait avec le texte original ouvert à côté, verset par verset : l'hébreu ou l'araméen, le grec de la Septante, le grec du Nouveau Testament, selon le cas. L'IA rapatrie ce texte d'une source libre avant de commencer et ne traduit jamais de mémoire (Emmanuel : « ne travaille pas de mémoire »). Pour Tobie et Judith : la Septante éditée par Rahlfs (1935).
+- **Tobie et Judith** se traduisent sur le grec, et non sur la Vulgate ; Tobie dans sa forme longue, celle du Codex Sinaiticus, confirmée par les fragments de Qumrân ; là où le Sinaiticus a une lacune (Tobie 4:7-19, 13:8-11, la fin de 11:19), la forme courte la comble, comme dans les grandes Bibles (décision du 6 décembre). Les notes, surlignages et signets posés dans ces deux livres sont convertis vers la nouvelle numérotation.
 
 ### Les choix de traduction
 
@@ -43,6 +45,7 @@ Les 73 livres de la Bible catholique : 46 pour l'Ancien Testament, 27 pour le No
 
 - Une correction se fait dans le fichier de la traduction concernée ; l'autre traduction s'aligne quand Emmanuel le demande.
 - Après toute modification du texte, la skill « bible » d'Emmanuel, qui contient les deux Bibles en texte intégral, lui est relivrée à jour.
+- Toute modification du texte s'inscrit aussi dans le rapport des répercussions (`documentation/bibles-repercussions.md`) : chaque endroit du site à corriger en conséquence (citations des cours, des diagrammes et des introductions, Mémoriser, notes des lecteurs, skill « bible ») y a sa ligne, cochée quand c'est corrigé et déposé ; le fichier disparaît quand tout est corrigé.
 - Pour une relecture de la Bible, on en parle d'abord : la tâche ne se lance que quand Emmanuel le dit.
 - « Passer la Bible au crible », c'est lire 100 % du texte, tous les livres, sans survoler, corriger directement, puis livrer un rapport à la fin.
 - Critères de relecture : texte abîmé ou tronqué, contresens (théologique compris), passages souvent mal traduits, français fautif ou devenu obscur, incohérences internes (titres de sections compris), noms propres, typographie.
@@ -53,7 +56,6 @@ Relevé fait en préparant les introductions des livres. Ce sont des constats, p
 
 - **Versets lettrés tirés de la Septante**, les mêmes dans les deux Bibles : Exode 39:32a ; Josué 15:59a, 19:47a, 19:48a, 21:42d, 24:30a, 24:33a-b ; 1 Samuel 30:28a ; 2 Samuel 5:16a ; 1 Rois 2:35a-o, 2:46a-l, 5:14a-b, 6:1a-d, 6:36a, 8:53a, 9:9a, 10:22a-c, 10:26a, 12:24a-z, 16:28a-h ; 2 Rois 1:18a-d ; 2 Chroniques 35:19a-d, 36:2a-c, 36:4a, 36:5a-d ; Job 2:9a-d, 19:4a, 36:28a-b, 42:17a-e ; Proverbes, à 31 endroits, de 3:16a à 28:17a. Ils sont écrits à l'intérieur du verset hébreu qu'ils suivent.
 - **Ajouts de la Septante à l'intérieur d'un verset** : par exemple Genèse 4:8 (« Allons aux champs ») et 1 Samuel 10:1.
-- **Tobie et Judith suivent la Vulgate**, pour le découpage comme pour le texte : Tobie 1, 3 et 6 ont 25, 25 et 22 versets comme en latin, et Tobie 1:1 et 3:25 traduisent le latin ; Judith 1 a 12 versets et Judith 16 en a 31 comme en latin, et Judith 1:1 (« Arphaxad, roi des Mèdes ») traduit le latin. C'est contraire à la décision de ne pas suivre la Vulgate (question ouverte A).
 - **Esther** : le texte hébreu de 1:1 à 10:3, puis les passages grecs regroupés de 10:4 à 16:24, à la manière de la Vulgate (question ouverte B).
 - **Daniel** : les passages grecs sont à leur place, en 3:24-90 (le chapitre 3 a 100 versets, numérotation catholique), au chapitre 13 (Suzanne) et au chapitre 14 (Bel et le dragon).
 - **Baruch** : le chapitre 6 est la Lettre de Jérémie.
@@ -79,6 +81,8 @@ Rangées par ordre d'importance. Pour chacune : ce qui est en jeu, ce que font l
 **Les choix.** Retraduire les deux livres sur le grec (Tobie dans sa forme longue ou courte) ; ou garder la Vulgate pour ces deux livres, en exception à la règle.
 
 **Recommandation.** Retraduire les deux livres sur le grec, Tobie dans sa forme longue, dans les deux Bibles. C'est la seule solution cohérente avec la décision de ne pas suivre la Vulgate. La numérotation des versets changera : notes, surlignages et signets posés dans ces deux livres devront être convertis.
+
+**Décision.** Tranchée le 6 décembre : les deux livres sont retraduits sur le grec, Tobie dans sa forme longue, dans les deux Bibles (section 2). La retraduction est faite.
 
 ### B. Esther : où placer les passages grecs
 

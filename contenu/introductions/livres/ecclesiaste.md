@@ -26,7 +26,7 @@ C’est une réflexion personnelle, faite d’observations, de maximes et de mé
 
 ## Les grands thèmes
 
-Le livre s’ouvre sur une phrase restée célèbre : « *Vapeur des vapeurs, dit Qohélet ; vapeur des vapeurs, tout est vapeur !* » **Ecclésiaste 1:2** Le mot hébreu *hevel*, traduit par « vanité », veut dire « buée », « souffle » : ce qui passe et ne se laisse pas saisir. Rien de ce que l’homme possède ou accomplit sous le soleil ne peut combler son désir ni échapper à la mort.
+Le livre s’ouvre sur une phrase restée célèbre : « *Vapeur des vapeurs, dit Qohélet ; vapeur des vapeurs, tout est vapeur !* » **Ecclésiaste 1:2** Le mot hébreu *hevel*, traduit ici par « vapeur » (les anciennes traductions disaient « vanité »), veut dire « buée », « souffle » : ce qui passe et ne se laisse pas saisir. Rien de ce que l’homme possède ou accomplit sous le soleil ne peut combler son désir ni échapper à la mort.
 
 Qohélet ne conclut pas au désespoir. Il invite à recevoir comme des dons de Dieu les joies simples de la vie, le pain, le vin, le travail, l’amour, et à reconnaître que chaque chose a son temps : « *Il y a un moment pour tout, et un temps pour chaque chose sous le ciel :* » **Ecclésiaste 3:1** Le dernier mot du livre ramène à Dieu : craindre Dieu et garder ses commandements.
 
