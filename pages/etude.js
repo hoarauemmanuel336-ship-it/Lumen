@@ -223,6 +223,15 @@
      premier. Le fichier du parcours reste tel quel. */
   const REPLI_BLOCS='<scr'+'ipt>'+String.raw`(function(){
 var OUV={},PRET=false,REP=null;
+/* ── LES GRANDES PARTIES ──
+   Les blocs se rangent en grandes parties (parcours/divisions.json, posé par
+   la fabrication) : chaque partie porte son numéro et son titre au-dessus de
+   son premier bloc (le trait à sa couleur, le numéro et le titre en blanc), dans l'onglet « Cours » comme dans
+   « Vues d'ensemble » (Emmanuel : « mieux séparer encore en donnant à ces
+   divisions leur titre »). Le titre ne se touche pas : il sépare, il n'ouvre
+   rien. */
+var DIVS=__LV_DIVS__,ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+function enteteDiv(d,k){return '<div class="lv-dv'+(k===0?' lv-d1':'')+'" role="heading" aria-level="2" style="'+teinteV(d.c)+'"><span class="lv-dv-n">'+(ROM[k]||k+1)+'</span><span class="lv-dv-t">'+escV(d.t)+'</span><span class="lv-dv-l"></span></div>';}
 var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:22px 12px 22px 12px;border-top:1px solid rgba(255,255,255,.09);cursor:pointer;-webkit-user-select:none;user-select:none}'
 +'#w .bh.lv-b.lv-premier{margin-top:32px}'
 +'#w .lv-rep:not([hidden])+.bh.lv-b.lv-premier{margin-top:24px}'
@@ -258,6 +267,13 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
 +'#w .lv-ong a:not(.on):hover{color:#fff}'
 +'#w .lv-ong+.lv-rep{margin-top:24px}'
 +'#w .lv-be.ok{color:var(--a)}#w .lv-be.part{color:rgba(255,255,255,.7)}#w .lv-be.avenir{color:rgba(255,255,255,.35)}#w .lv-be:empty{display:none}'
++'#w .lv-dv{display:flex;align-items:center;gap:14px;margin:64px 0 12px;padding:0 12px}'
++'#w .lv-dv.lv-d1{margin-top:36px}'
++'#w .lv-dv+.bh.lv-b.lv-premier{margin-top:0}'
++'#w .lv-dv-n{flex:none;font:700 12px/1 "JetBrains Mono",monospace;letter-spacing:.1em;color:#000;background:#fff;padding:6px 9px}'
++'#w .lv-dv-t{flex:0 1 auto;min-width:0;font:700 15px/1.3 Inter,"Helvetica Neue",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#fff}'
++'#w .lv-dv-l{flex:1 1 24px;min-width:24px;height:1px;background:linear-gradient(90deg,rgb(var(--r) / .7),rgb(var(--r) / 0))}'
++'@media (max-width:640px){#w .lv-dv{gap:10px;margin-top:48px;padding:0 6px}#w .lv-dv.lv-d1{margin-top:30px}#w .lv-dv-t{font-size:13px;letter-spacing:.12em}#w .lv-dv-n{font-size:11px;padding:5px 7px}}'
 +'@media (max-width:640px){#w .lv-be{font-size:10px;padding:4px 6px}#w .lv-rep{flex-wrap:wrap;gap:8px 12px;padding:14px 16px}#w .lv-rep-l{flex-basis:100%}#w .lv-rep-t{font-size:18px}#w .lv-dans{margin-left:14px;padding-left:10px}#w .bh.lv-b{gap:10px;padding:18px 6px}#w .bh.lv-b .bh-n{font-size:23px}#w .lv-bc{display:none}#w .lv-be{letter-spacing:.04em;padding:4px 5px}#w .lv-bv{padding:10px 4px;margin:-10px -4px -10px 0}}';
 var st=document.createElement('style');st.textContent=css;(document.head||document.documentElement).appendChild(st);
 function blocs(){var W=document.querySelector('#w');if(!W)return [];var L=[],b=null;
@@ -289,6 +305,8 @@ var dern=L[L.length-1],z=dern.c[dern.c.length-1];
 if(z&&!document.querySelector('#w .lv-fin')){var f=document.createElement('div');f.className='lv-fin';z.parentNode.insertBefore(f,z.nextSibling);}
 if(!document.querySelector('#w .lv-ong')){var O=document.createElement('div');O.className='lv-ong';O.setAttribute('role','tablist');O.innerHTML='<a class="on" role="tab" aria-selected="true">Cours</a><a href="#" role="tab" aria-selected="false" class="lv-ong-v">Vues d’ensemble</a>';L[0].h.parentNode.insertBefore(O,L[0].h);O.querySelector('.lv-ong-v').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE!=='vues')try{parent.postMessage({lvVues:1},'*');}catch(_){}},true);O.querySelector('a').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE==='vues')try{parent.postMessage({lvOngletCours:1},'*');}catch(_){}},true);}
 if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v">→</span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(REP)try{parent.postMessage({lvCours:REP.f},'*');}catch(_){}},true);}
+/* les titres des grandes parties se posent en dernier, collés à leur premier bloc, sous les onglets et « Reprendre » */
+if(!document.querySelector('#w>.lv-dv'))DIVS.forEach(function(d,k){var b=L[d.n];if(!b)return;var e=document.createElement('div');e.innerHTML=enteteDiv(d,k);e=e.firstChild;b.h.parentNode.insertBefore(e,b.h);});
 PRET=true;applique();montreReprise();poseMode();return true;}
 function montreReprise(){var R=document.querySelector('#w .lv-rep');if(!R)return;R.hidden=!REP;if(REP)R.querySelector('.lv-rep-t').textContent=REP.t;}
 function ouvreVers(el){if(!el)return;var L=blocs(),ch=false;L.forEach(function(b,i){if(b.h===el||b.c.some(function(c){return c===el||c.contains(el);})){if(!OUV[i]){OUV[i]=true;ch=true;}}});if(ch){applique();envoie();}}
@@ -313,7 +331,7 @@ if('lvReprise' in d){var x=d.lvReprise;REP=x&&typeof x.f==='string'&&typeof x.t=
    L'onglet « Vues d'ensemble » est le même parcours avec d'autres contenus (Emmanuel : « c'est censé être le même genre de parcours sauf que le contenu et la nature change ») : mêmes blocs, mêmes « + », mêmes thèmes qui s'ouvrent, dessinés avec les classes du moteur, donc à la même taille et à la même place. Le « + » d'un bloc ou d'un thème dit ce que ses vues font voir (textes de parcours/diagrammes.json). Les thèmes ne se déplient pas (Emmanuel : « supprime le fait de déplier les thèmes ») : un thème dont une vue est faite porte une caméra, et le toucher ouvre la page de ses vues (lvVueTheme), comme le mortier ouvre le choix des cours. Le catalogue (parcours/diagrammes.json) arrive avec le script. Les clics des vues s'arrêtent à elles : le moteur du parcours ne les voit pas. */
 var VUES=__LV_VUES__,MODE='cours',VV=null,OUVV={},SOUS0=null;
 var IC_CAM='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
-var cssV='html.lv-vues #w>.bh,html.lv-vues #w>.th,html.lv-vues #w>.xw,html.lv-vues #w>.lv-env,html.lv-vues #w>.lv-fin,html.lv-vues #w>.lv-rep{display:none!important}'
+var cssV='html.lv-vues #w>.bh,html.lv-vues #w>.th,html.lv-vues #w>.xw,html.lv-vues #w>.lv-env,html.lv-vues #w>.lv-fin,html.lv-vues #w>.lv-rep,html.lv-vues #w>.lv-dv{display:none!important}'
 +'#w>.lv-vv{display:none}html.lv-vues #w>.lv-vv{display:block}'
 +'#w .lv-vv .lv-cam{cursor:pointer}'
 +'#w .lv-vv .th-h{cursor:default}#w .lv-vv .th-h.lv-ok{cursor:pointer}';
@@ -332,6 +350,7 @@ vid=b.th.every(function(t){return t.p.every(function(p){return p.v;});}),un=b.th
 return n===L?(vid?'<span class="lv-be ok">Disponible</span>':'<span class="lv-be part">Vidéos à venir</span>'):un?'<span class="lv-be part">En partie · '+n+'/'+L+'</span>':'<span class="lv-be avenir">À venir</span>';}
 function construitV(){if(VV)return VV;var W=document.querySelector('#w'),O=W&&W.querySelector('.lv-ong');if(!O)return null;
 var h='';VUES.forEach(function(b,i){var L=b.th.length,et=etiquetteV(b);
+DIVS.forEach(function(d,k){if(d.n===i)h+=enteteDiv(d,k);});
 h+='<div class="bh mul lv-b'+(i===0?' lv-premier':'')+'" role="button" tabindex="0" aria-expanded="false" data-vb="'+i+'" style="'+teinteV(b.c)+'"><span class="lv-bn">'+(i<9?'0':'')+(i+1)+'</span><span class="lv-bt"><span class="bh-n">'+escV(b.nom)+'</span>'+(b.t?'<span class="lv-bp" role="button" aria-label="Explication du bloc">+</span>':'')+'</span>'+et+'<span class="lv-bc">'+L+(L>1?' thèmes':' thème')+'</span><span class="lv-bv">›</span></div>';
 if(b.t)h+='<div class="xw bp lv-dans lv-cache" data-vi="'+i+'" style="'+teinteV(b.c)+'"><div class="xr"><div class="xin"><div class="xpl">'+parasV(b.t)+'</div></div></div></div>';
 b.th.forEach(function(t,k){var f=faitesV(t);
@@ -862,7 +881,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     o.zoom=zoomPour(o.genre);
     o.tt=texteTel(o.genre);
     if(o.genre==='parcours'){
-      doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS.replace('__LV_VUES__',()=>donneesVues()));
+      doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS.replace('__LV_VUES__',()=>donneesVues()).replace('__LV_DIVS__',()=>donneesDivisions()));
       { const k=doc.lastIndexOf('</body>'),t=texteTel('parcours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_BARRE+SANS_TAILLE_PARCOURS:doc.slice(0,k)+SANS_BARRE+SANS_TAILLE_PARCOURS+doc.slice(k);
@@ -1189,6 +1208,11 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   function donneesVues(){
     const B=(typeof DIAGRAMMES==='object'&&DIAGRAMMES&&DIAGRAMMES.blocs)||[];
     return JSON.stringify(B.map(b=>({nom:b.nom,c:b.couleur,t:b.texte||'',th:b.themes.map(t=>({n:t.n,ti:t.titre,t:t.texte||'',p:t.paires.map(p=>({ti:p.titre,d:p.desc||'',dg:p.diagramme||'',v:p.video||''}))}))}))).replace(/</g,'\\u003c');
+  }
+  /* les grandes parties du parcours, telles que le parcours les dessine */
+  function donneesDivisions(){
+    const D=(typeof DIVISIONS==='object'&&Array.isArray(DIVISIONS))?DIVISIONS:[];
+    return JSON.stringify(D).replace(/</g,'\\u003c');
   }
   /* ── LES LIENS EN ATTENTE ──
      Un cours peut renvoyer à un sujet du parcours avant que son cours soit

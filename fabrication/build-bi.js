@@ -866,6 +866,29 @@ function themesDesCours() {
   });
   return r;
 }
+/* Les grandes parties du parcours (parcours/divisions.json) : chacune
+   rassemble des blocs qui se suivent, porte un titre au-dessus d'eux et
+   donne sa couleur à tous ses blocs, dans les deux onglets d'Étude
+   (Emmanuel : « mieux séparer encore en donnant à ces divisions leur
+   titre »). Les blocs s'y nomment comme dans le parcours, dans le même
+   ordre, chacun une fois : la fabrication s'arrête sinon. */
+function divisionsDuParcours() {
+  const vide = { liste: [], couleurDe: {} };
+  if (!fs.existsSync('parcours/divisions.json') || !fs.existsSync('parcours/la-foi-catholique.html')) return vide;
+  const D = JSON.parse(fs.readFileSync('parcours/divisions.json', 'utf8')).divisions || [];
+  const noms = [...fs.readFileSync('parcours/la-foi-catholique.html', 'utf8').matchAll(/<bloc\b[^>]*\bnom="([^"]*)"/g)].map(m => m[1]);
+  const suite = D.flatMap(d => d.blocs || []);
+  if (suite.join('\n') !== noms.join('\n')) throw new Error('divisions : les blocs de parcours/divisions.json ne suivent pas ceux du parcours');
+  const liste = [], couleurDe = {};
+  let debut = 0;
+  for (const d of D) {
+    if (!/^#[0-9a-fA-F]{6}$/.test(d.couleur || '')) throw new Error('divisions : couleur refusée, ' + d.couleur);
+    liste.push({ t: d.titre, c: d.couleur, n: debut });
+    for (const b of d.blocs) couleurDe[b] = d.couleur;
+    debut += d.blocs.length;
+  }
+  return { liste, couleurDe };
+}
 /* Les vues d'ensemble (onglet d'Étude, voir pages/etude.js) : les paires
    diagramme-vidéo de chaque thème, d'après parcours/diagrammes.json, qui
    suit le découpage de documentation/diagrammes-videos.md. Chaque fichier
@@ -874,11 +897,13 @@ function diagrammesDuParcours() {
   if (!fs.existsSync('parcours/diagrammes.json')) return { blocs: [] };
   const d = JSON.parse(fs.readFileSync('parcours/diagrammes.json', 'utf8'));
   const vus = new Set();
-  /* chaque bloc prend la couleur qu'il a dans le parcours (même palette,
-     même répartition que le moteur de parcours-etude) */
-  const PAL = ['#8f6bff', '#3d8bff', '#1fc8e8', '#22e0a0', '#b8e62e', '#ffc21f', '#ff8a2a', '#ff4567'];
-  const nb = (d.blocs || []).length;
-  (d.blocs || []).forEach((b, i) => { b.couleur = PAL[nb < 2 ? 1 : Math.round(i * (PAL.length - 1) / (nb - 1))]; });
+  /* chaque bloc prend la couleur qu'il a dans le parcours : celle de sa
+     grande partie (divisionsDuParcours) */
+  const { couleurDe } = divisionsDuParcours();
+  for (const b of d.blocs || []) {
+    if (!couleurDe[b.nom]) throw new Error('diagrammes : bloc absent des grandes parties, ' + b.nom);
+    b.couleur = couleurDe[b.nom];
+  }
   for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
     if (!p.diagramme) continue;
     if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(p.diagramme)) throw new Error('diagrammes : nom de fichier refusé, ' + p.diagramme);
@@ -908,6 +933,7 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const LETTRES_COURS=${JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'))).map(([f, d]) => [f, Object.keys(d.cours || {})])))};
   const THEMES_COURS=${JSON.stringify(themesDesCours()).replace(/</g, '\\u003c')};
   const DIAGRAMMES=${JSON.stringify(diagrammesDuParcours()).replace(/</g, '\\u003c')};
+  const DIVISIONS=${JSON.stringify(divisionsDuParcours().liste).replace(/</g, '\\u003c')};
   const POLICES_COURS=${JSON.stringify(fs.existsSync(RACINE + 'polices-cours') ? fs.readdirSync(RACINE + 'polices-cours').map(f => f.replace(/\.woff2$/, '')) : [])};</script>
   <script>${fs.readFileSync(PAGES + 'etude.js', 'utf8')}</script>`
   }));
@@ -1086,6 +1112,13 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const liens = JSON.parse(fs.readFileSync('parcours/cours.json', 'utf8'));
   const sommaire = JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'));
   let ph = fs.readFileSync('parcours/la-foi-catholique.html', 'utf8');
+  /* chaque bloc reçoit la couleur de sa grande partie, que le moteur du
+     parcours lit sur le bloc ; le fichier du parcours reste tel quel */
+  {
+    const { couleurDe } = divisionsDuParcours();
+    ph = ph.replace(/<bloc\b([^>]*)\bnom="([^"]*)"([^>]*)>/g, (t, a, nom, b) =>
+      couleurDe[nom] && !/\bcouleur=/.test(a + b) ? `<bloc${a}nom="${nom}" couleur="${couleurDe[nom]}"${b}>` : t);
+  }
   const parTheme = {};
   let num = 0, trouves = 0;
   for (const th of ph.match(/<theme\b[\s\S]*?<\/theme>/g) || []) {
