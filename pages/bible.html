@@ -2224,9 +2224,58 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     var corps = corpsCarteSurl(it);
     return '<div class="surl-item">'
       + '<div class="surl-tete"><span class="surl-pastille" style="background:' + hexSur(it.hex) + '"></span>'
-      + '<span class="surl-ref" data-snav="' + it.slug + '/' + it.ch + '/' + it.v + '">' + esc(ref) + '</span>'
+      + '<span class="surl-ref" data-snav="' + it.slug + '/' + it.ch + '/' + it.v + '"' + (it.frag ? ' data-sfrag="' + off + '"' : '') + '>' + esc(ref) + '</span>'
       + '<span class="surl-oter" data-soff="' + off + '" role="button" tabindex="0" aria-label="' + LVF_TXT.oter + '" title="' + LVF_TXT.oter + '">\u2715</span></div>'
       + '<div class="surl-txt">' + corps + '</div></div>';
+  }
+  /* ── ALLER AU VERSET D'UN SURLIGNAGE ──
+     Le verset s'ouvre sans la marque du verset visé (Emmanuel : « vu que
+     c'est déjà surligné, ça doit juste aller sur le verset ») : cibleMuette
+     porte l'adresse à ouvrir ainsi, vueLecture la consomme.
+     Un verset surligné d'un clic vaut dans les deux traductions : il s'ouvre
+     dans celle qui est choisie. Une portion surlignée à la souris appartient
+     à la traduction dont elle porte les mots : si ces mots manquent au texte
+     choisi et se trouvent dans l'autre, le verset s'ouvre dans l'autre, comme
+     un signet rouvre sa traduction. */
+  var cibleMuette = null;
+  function texteVersetDe(d, ch, v){
+    var t = '';
+    if (!d) return t;
+    for (var i = 0; i < d.chapitres.length; i++) if (d.chapitres[i].n === ch) {
+      d.chapitres[i].versets.forEach(function(x){ if (x.v === v) t = x.t; });
+      break;
+    }
+    return t;
+  }
+  function livreDataTrad(slug, k){
+    var c = CACHES[k];
+    if (c[slug]) return Promise.resolve(c[slug]);
+    return charge(TRADS[k].dossier + '/' + slug + '.json').then(function(d){ c[slug] = d; return d; }).catch(function(){ return null; });
+  }
+  function allerSurlignage(el){
+    var cible = '#' + el.getAttribute('data-snav');
+    var ouvre = function(k){
+      if (k && k !== TRAD) {
+        TRAD = k; CACHE = CACHES[k];
+        try { localStorage.setItem(TRAD_CLE, k); } catch(e) {}
+      }
+      cibleMuette = cible;
+      if (location.hash === cible) route(); else location.hash = cible;
+    };
+    var p = String(el.getAttribute('data-sfrag') || '').split('|');
+    if (p.length < 5) { ouvre(null); return; }
+    var slug = p[0], ch = parseInt(p[1], 10), v = parseInt(p[2], 10);
+    var fa = parseInt(p[3], 10), fb = parseInt(p[4], 10);
+    var fr = (SURLF[slug + '|' + ch + '|' + v] || []).filter(function(f){ return f.a === fa && f.b === fb; })[0];
+    var mots = fr && fr.t;
+    if (!mots) { ouvre(null); return; }
+    var ordre = [TRAD].concat(Object.keys(TRADS).filter(function(k){ return k !== TRAD; }));
+    (function essaie(i){
+      if (i >= ordre.length) { ouvre(null); return; }
+      livreDataTrad(slug, ordre[i]).then(function(d){
+        if (texteVersetDe(d, ch, v).indexOf(mots) >= 0) ouvre(ordre[i]); else essaie(i + 1);
+      });
+    })(0);
   }
   function basculeSurlGroupe(el){
     var g = el.closest('.surl-groupe'); if (!g) return;
@@ -2602,7 +2651,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     }
     if ((el = cible.closest('[data-cop]'))) { copieNote(el); return true; }
     if ((el = cible.closest('.surl-plus'))) { basculeSurlGroupe(el); return true; }
-    if ((el = cible.closest('[data-snav]'))) { location.hash = '#' + el.getAttribute('data-snav'); return true; }
+    if ((el = cible.closest('[data-snav]'))) { allerSurlignage(el); return true; }
     if ((el = cible.closest('[data-soff]'))) { oteSurlignage(el.getAttribute('data-soff')); return true; }
     return false;
   }
@@ -3112,6 +3161,8 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
   function vueLecture(slug, n, vCible, vFin){
     var inf = infoLivre(slug);
     if (!inf) return vueLivres();
+    var muette = (cibleMuette && cibleMuette === location.hash);
+    cibleMuette = null;
     hero.style.display = 'none';
     vue.innerHTML = '<div class="lv-attente"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
     var jeton = ++JETON;
@@ -3226,7 +3277,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       });
       if (vCible) {
         var fin = Math.max(vFin || vCible, vCible);
-        for (var vv = vCible; vv <= fin; vv++) {
+        if (!muette) for (var vv = vCible; vv <= fin; vv++) {
           var ev = document.getElementById('va-' + vv);
           if (ev) ev.classList.add('cible');
         }

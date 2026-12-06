@@ -363,8 +363,8 @@ html body .nz-tri-o{
 }
 html body .nz-tri-o+.nz-tri-o{margin-left:0}
 
-/* la ligne qui invite à se connecter */
-html body .sync-ligne{margin-top:20px;font-family:var(--h-ui);font-style:normal;font-size:13.5px;color:var(--h-t3)}
+/* la ligne qui invite à se connecter : centrée dans la colonne des notes */
+html body .sync-ligne{margin-top:20px;text-align:center;font-family:var(--h-ui);font-style:normal;font-size:13.5px;color:var(--h-t3)}
 html body .sync-act{
   display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border:0;border-radius:0;
   font-family:var(--h-ui);font-style:normal;font-size:13.5px;font-weight:600;background:var(--h-or);color:#000;
@@ -804,7 +804,7 @@ html body #surl-zone .surl-txt{margin-top:2px;font-family:var(--h-texte);font-si
   html body .nzm-txt{padding-right:0}
 }
 /* une seule colonne pour toute la page des notes, comme Mémoriser */
-html body :is(.nzm-modes,.nzm-tete,.nzm-outils,.nz-liste,#surl-zone){box-sizing:border-box;width:100%;max-width:720px;margin-left:auto;margin-right:auto}
+html body :is(.nzm-modes,.nzm-tete,.nzm-outils,.sync-ligne,.nz-liste,#surl-zone){box-sizing:border-box;width:100%;max-width:720px;margin-left:auto;margin-right:auto}
 html body .nzm-modes{margin-top:56px}
 @media(max-width:600px){html body .nzm-modes{margin-top:32px}}
 
