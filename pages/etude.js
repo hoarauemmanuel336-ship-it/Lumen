@@ -937,8 +937,8 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(typeof d.lvCours==='string'){ ouvreCours(d.lvCours,typeof d.lvCoursAncre==='string'?d.lvCoursAncre:'',typeof d.lvCoursLettre==='string'?d.lvCoursLettre:'',Math.max(0,Math.round(+d.lvSom||0))); return; }
     if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':o.genre==='diagramme'?'un diagramme':'un parcours',o.code,null); return; }
     /* ── UN CONTENU DESSINÉ POUR UN AUTRE COMPTE NE GARDE RIEN ──
-       Au rechargement de la page (F5), le compte peut se faire connaître
-       après l'affichage : le contenu s'est alors dessiné avec la copie de
+       Au rechargement de la page (F5), sur une connexion lente, le compte
+       peut se faire connaître après l'affichage : le contenu s'est alors dessiné avec la copie de
        l'appareil sans compte, à sa page de départ, et va se refaire pour le
        compte. Ce qu'il envoie entre-temps (sa page, sa place, sa
        progression) n'est pas celle du lecteur : le garder écraserait
@@ -1235,7 +1235,19 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     }
     const a=ancreDuLien(), n=fichierDuLien();
     if(a&&n)history.replaceState(surPlace(null),'',location.pathname+location.search+'#c/'+encodeURIComponent(n));
-    montre(a&&n?a:'');
+    /* ── UN COURS ROUVERT PAR LE RECHARGEMENT ATTEND LE COMPTE ──
+       La page et la place d'un cours, et le cours du thème où l'on était,
+       se lisent dans la copie de l'appareil rangée sous le compte. Rouvert
+       par le rechargement (F5), un cours ou le choix des cours d'un thème
+       attend donc que le compte se fasse connaître (un peu plus d'une
+       seconde au plus, sous le cercle de chargement) : lu trop tôt, dans la
+       copie sans compte, le cours tombait sur le premier cours du thème et
+       y écrivait sa place, à la place de celle du lecteur (Emmanuel : « ça
+       s'enregistre bien […] sauf quand on appuie sur F5 »). Le parcours
+       n'attend pas : il s'ouvre en haut, sans place gardée. */
+    const ouvre=()=>montre(a&&n?a:'');
+    if(n||themeDuLien())Promise.race([compte,new Promise(r=>setTimeout(r,1200))]).then(ouvre);
+    else ouvre();
     if(manque)avis('Ce cours n’est pas encore écrit.');
   })();
 })();
