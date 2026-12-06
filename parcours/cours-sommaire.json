@@ -328,14 +328,16 @@
   }
  },
  "102-l-apologetique.html": {
-  "taille": 3509151,
-  "empreinte": "7aa29cf262512a56ac728eda85c2a84730b69d9929a116c2cd00f39038ea41e6",
+  "taille": 4287869,
+  "empreinte": "6c52975fa00a532bd95cc205d11f6b368f9b34418e82557b65c1e3d0eb54049c",
   "cours": {
    "l": "Ce qu’est l’apologétique",
    "d": "Les trois démonstrations",
    "o": "Les objections sur Dieu",
    "c": "Les objections sur le Christ",
    "e": "Les objections sur l’Église",
+   "t": "Les Témoins de Jéhovah",
+   "h": "L’hindouisme réunionnais",
    "a": "Les grands apologistes"
   },
   "sais": {
@@ -344,6 +346,8 @@
    "o": 55,
    "c": 55,
    "e": 48,
+   "t": 60,
+   "h": 60,
    "a": 60
   }
  },
