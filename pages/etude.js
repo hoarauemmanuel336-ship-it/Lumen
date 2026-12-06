@@ -938,7 +938,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if('lvVideo' in d){ avis('Les vidéos arrivent bientôt.'); return; }
     if(typeof d.lvCours==='string'&&d.lvCoursPlace&&typeof d.lvCoursLettre==='string'){ ouvreALaPlace(d.lvCours,d.lvCoursLettre); return; }
     if(typeof d.lvCours==='string'){ ouvreCours(d.lvCours,typeof d.lvCoursAncre==='string'?d.lvCoursAncre:'',typeof d.lvCoursLettre==='string'?d.lvCoursLettre:'',Math.max(0,Math.round(+d.lvSom||0))); return; }
-    if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':o.genre==='diagramme'?'un diagramme':'un parcours',o.code,null); return; }
+    if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':o.genre==='diagramme'?'un diagramme':'un parcours',o.code,refIA(o)); return; }
     /* ── UN CONTENU DESSINÉ POUR UN AUTRE COMPTE NE GARDE RIEN ──
        Au rechargement de la page (F5), sur une connexion lente, le compte
        peut se faire connaître après l'affichage : le contenu s'est alors dessiné avec la copie de
@@ -1216,9 +1216,21 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   document.getElementById('et-bible').onclick=function(){
     if(window.LVBible&&typeof window.LVBible.bascule==='function')window.LVBible.bascule();
   };
+  /* ── LA PLACE DU CONTENU POUR L'IA ──
+     Un cours, un diagramme ou le parcours se retrouvent à leur adresse :
+     la conversation gardée retient cette place, et, reprise depuis « Mes
+     questions », relit le contenu pour que l'IA en ait de nouveau tout le
+     texte ; rangé puis rappelé, le panneau retombe aussi sur la
+     conversation du même contenu. Les listes (choix d'un cours, vues
+     d'ensemble) n'ont pas de place à retenir. */
+  function refIA(o){
+    if(!o||['cours','diagramme','parcours'].indexOf(o.genre)<0)return null;
+    const adresse=o.genre==='parcours'?PARCOURS:o.morceau?'/parcours/cours/'+encodeURIComponent(o.morceau):o.adresse;
+    return {col:'etude',id:o.id+(o.lettre?'.'+o.lettre:''),adresse};
+  }
   document.getElementById('et-ia').onclick=function(){
     if(typeof qaReprend!=='function'||!OUVERT)return;
-    qaReprend({texte:'',contexte:'',source:OUVERT.titre||'',espece:({cours:'un cours',choix:'une liste de cours',vues:'la liste des vues d’ensemble',diagramme:'un diagramme'})[OUVERT.genre]||'un parcours',ref:null},OUVERT.code||'');
+    qaReprend({texte:'',contexte:'',source:OUVERT.titre||'',espece:({cours:'un cours',choix:'une liste de cours',vues:'la liste des vues d’ensemble',diagramme:'un diagramme'})[OUVERT.genre]||'un parcours',ref:refIA(OUVERT)},OUVERT.code||'');
   };
   /* le bandeau se tient replié derrière trois points (commun/cadre.js) */
   lvRepliBandeau(acts);

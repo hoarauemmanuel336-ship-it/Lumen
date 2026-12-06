@@ -54,7 +54,7 @@ const QA_CADRE='<scr'+'ipt>(function(){var t=0;'
   +'while(c&&c.parentNode&&c!==document.body&&(c.textContent||"").length<1500)c=c.parentNode;'
   +'var k=(c&&c.textContent||"").replace(/\\s+/g," ").trim();'
   +'if(k.length>6000){var i=k.indexOf(x.slice(0,40)),d=Math.max(0,i-2500);k=k.slice(d,d+6000);}'
-  +'parent.postMessage({lvSel:{texte:x.slice(0,4000),contexte:k,haut:b.top,bas:b.bottom,gauche:b.left,droite:b.right}},"*");}'
+  +'parent.postMessage({lvSel:{texte:x.slice(0,20000),contexte:k,haut:b.top,bas:b.bottom,gauche:b.left,droite:b.right}},"*");}'
   +'function plan(){clearTimeout(t);t=setTimeout(envoie,160);}'
   +'document.addEventListener("selectionchange",plan);addEventListener("scroll",plan,true);'
   +'})();</scr'+'ipt>';
@@ -131,9 +131,9 @@ window.addEventListener('resize',()=>{if(QA_SEL)qaPoseBouton();});
 
 /* Étude : la page reçoit la sélection d'un cadre.
    source : le titre de l'élément ouvert ; code : la page entière, dont
-   l'IA reçoit tout le texte (voir qaTexteDe) ; ref : où la page est
-   rangée dans le compte, pour la relire quand la conversation est
-   reprise depuis « Mes questions ». */
+   l'IA reçoit tout le texte (voir qaTexteDe) ; ref : où se trouve la
+   page (son adresse sur le site), pour la relire quand la conversation
+   est reprise depuis « Mes questions ». */
 function qaSelectionCadre(sel,cadre,source,espece,code,ref){
   if(!sel||!sel.texte){qaCacheBouton();return;}
   QA_SEL={cadre,rect:sel,passage:{texte:sel.texte,contexte:sel.contexte||'',source:source||'',espece:espece||'',ref:ref||null},code:code||''};
@@ -146,12 +146,16 @@ function qaSelectionCadre(sel,cadre,source,espece,code,ref){
    texte lisible du cours ou du diagramme (Emmanuel, après une
    réponse qui ne voyait que le plan d'un cours). Ni code, ni polices, ni
    images : les mots seuls, titres à la ligne. Le contenu rangé dans un
-   modèle de page ou dans des données compte aussi. La conversation
-   gardée dans le compte ne retient que l'endroit où la page est rangée :
-   reprise depuis « Mes questions », elle relit la page telle qu'elle est
-   alors, et l'IA en reçoit de nouveau tout le texte (Emmanuel : « je ne
-   veux pas de cette limite »). */
-const QA_DOC_MAX=600000;
+   modèle de page ou dans des données compte aussi. Le parcours, lui, part
+   en plan, et l'IA en lit le détail par ses outils (commun/ia-outils.js).
+   La conversation gardée dans le compte ne retient que l'endroit où la
+   page est rangée : reprise depuis « Mes questions », elle relit la page
+   telle qu'elle est alors, et l'IA en reçoit de nouveau tout le texte
+   (Emmanuel : « je ne veux pas de cette limite »). Le plafond laisse
+   passer entier le plus long des cours (un peu plus d'un demi-million de
+   caractères) et reste dans ce que l'IA lit d'un coup ; le serveur
+   applique le même. */
+const QA_DOC_MAX=1200000;
 function qaTexteDe(html){
   try{
     const d=new DOMParser().parseFromString(String(html||''),'text/html');
@@ -169,21 +173,32 @@ function qaTexteDe(html){
     }
     let t=morceaux.join('').replace(/ *\n */g,'\n').replace(/\n{2,}/g,'\n').trim();
     if(extra.length)t+='\n\n'+extra.join('\n');
-    return t.slice(0,QA_DOC_MAX);
+    return t;
   }catch(_){return '';}
 }
 let QA_DOC='', QA_DOC_PRET=Promise.resolve('');
-/* relit une page dans le compte, contenu découpé en tranches compris */
+/* relit une page d'après sa place : dans le compte, contenu découpé en
+   tranches compris, ou, pour Étude, à son adresse sur le site */
 async function qaCodeDe(ref){
+  if(ref&&ref.col==='etude'){
+    if(!/^\/parcours\//.test(String(ref.adresse||'')))return '';
+    const r=await fetch(ref.adresse,{credentials:'same-origin'});
+    return r.ok?await r.text():'';
+  }
   if(!ref||!ref.id||(ref.col!=='res_code'&&ref.col!=='art_code'))return '';
   const u=await qaCompte(); if(!u||!firebase.firestore)return '';
   const col=firebase.firestore().collection('users/'+u.uid+'/'+ref.col);
   return (await lvContenuLit(col,ref.id))||'';
 }
-/* le texte de la page : déjà en main, ou relu d'après sa place */
+/* le texte de la page : déjà en main, ou relu d'après sa place ; le
+   parcours part en plan */
 function qaPrepareDoc(code,ref){
   QA_DOC='';
-  QA_DOC_PRET=(code?Promise.resolve(code):qaCodeDe(ref)).then(c=>qaTexteDe(c)).catch(e=>{console.warn('texte de la page',e);return '';});
+  QA_DOC_PRET=(code?Promise.resolve(code):qaCodeDe(ref)).then(c=>{
+    const P=typeof lvIaParcoursDe==='function'&&/<parcours\b/.test(c)?lvIaParcoursDe(c):null;
+    if(P){LV_IA_PARCOURS=P;return lvIaParcoursPlan(P);}
+    return qaTexteDe(c).slice(0,QA_DOC_MAX);
+  }).catch(e=>{console.warn('texte de la page',e);return '';});
 }
 
 /* ── LE COMPTE ──
@@ -337,18 +352,21 @@ async function qaPourEnvoi(msgs){
 }
 
 /* l'outil demandé par l'IA : les versets ici, le reste dans
-   commun/ia-outils.js */
+   commun/ia-outils.js. Une plage peut couvrir un chapitre entier (le plus
+   long, le Psaume 119, a 176 versets) ; au-delà de cent références en une
+   fois, l'IA reçoit la liste de celles à redemander, plutôt qu'un silence. */
 async function qaOutil(b,avance){
   if(b.name==='lire_versets'){
-    const demandes=(b.input&&Array.isArray(b.input.references)?b.input.references:[]).slice(0,40).map(String);
+    const toutes=(b.input&&Array.isArray(b.input.references)?b.input.references:[]).map(String);
+    const demandes=toutes.slice(0,100), reste=toutes.slice(100);
     try{
       const versets=[], introuvables=[];
       for(const d of demandes){
-        const refs=await lvReferences(d,5);
+        const refs=await lvReferences(d,5,180);
         if(!refs.length){introuvables.push(d);continue;}
         versets.push(...await lvLitRefs(refs));
       }
-      return JSON.stringify({versets,introuvables});
+      return JSON.stringify(Object.assign({versets,introuvables},reste.length?{a_redemander:reste}:{}));
     }catch(_){return 'Les versets n’ont pas pu être lus.';}
   }
   const r=typeof lvIaOutil==='function'?await lvIaOutil(b,avance):null;
@@ -361,6 +379,8 @@ function qaEtape(b){
     case 'lire_versets':return 'Lecture des versets : '+(e.references||[]).slice(0,6).join(', ')+((e.references||[]).length>6?'…':'');
     case 'chercher_bibliotheque':return e.requete?'Recherche dans votre bibliothèque : « '+e.requete+' »':'Liste de votre bibliothèque';
     case 'lire_element':return 'Lecture d’un élément de votre bibliothèque';
+    case 'chercher_parcours':return 'Recherche dans le parcours : « '+(e.requete||'')+' »';
+    case 'lire_theme':return 'Lecture du parcours : '+(Array.isArray(e.cles)?e.cles:[e.cles]).filter(Boolean).slice(0,4).join(', ');
     case 'chercher_conversations':return 'Recherche dans vos conversations : « '+(e.requete||'')+' »';
     case 'memoire':return e.action==='ajouter'?'Mémoire : « '+(e.texte||'')+' »':e.action==='supprimer'?'Mémoire : ligne retirée':'Mémoire mise à jour';
     case 'web_search':return 'Recherche sur internet : « '+(e.query||'')+' »';

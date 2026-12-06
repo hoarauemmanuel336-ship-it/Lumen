@@ -42,14 +42,16 @@ function lvTexteDe(html){
   }catch(_){return html;}
 }
 
-/* les références trouvées dans un texte, sans doublon */
-async function lvReferences(texte,max){
+/* les références trouvées dans un texte, sans doublon ; une plage plus
+   longue que « etendue » versets (40 par défaut, pour les versets cités
+   dans une page) est laissée de côté */
+async function lvReferences(texte,max,etendue){
   const L=await lvLivres(), re=L.re(), vus=new Map();
   let m;
   while((m=re.exec(texte))&&vus.size<(max||300)){
     const slug=L.slug(m[1]); if(!slug)continue;
     const ch=+m[2], v1=+m[3], v2=m[4]?Math.max(+m[4],v1):v1;
-    if(v2-v1>40)continue;
+    if(v2-v1>(etendue||40))continue;
     const nom=m[1].replace(/[\s\u00a0\u202f]+/g,' ');
     const ref=nom+' '+ch+':'+v1+(v2>v1?'-'+v2:'');
     if(!vus.has(ref))vus.set(ref,{ref,slug,ch,v1,v2});

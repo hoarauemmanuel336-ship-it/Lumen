@@ -72,9 +72,10 @@ async function quiEst(jeton) {
    - ceux d'Anthropic, qui tournent chez Anthropic : la recherche sur
      internet et la lecture d'une page web ;
    - ceux du site, que la page exécute elle-même avec les données du
-     compte connecté (commun/ia-outils.js) : les versets des deux Bibles, la
-     bibliothèque (anciens articles et anciennes ressources du compte,
-     notes de la Bible), les conversations passées et la mémoire. L'IA du
+     compte connecté (commun/ia-outils.js) : les versets des deux Bibles, le
+     parcours d'étude, la bibliothèque (anciens articles et anciennes
+     ressources du compte, notes de la Bible), les conversations passées et
+     la mémoire. L'IA du
      site ne crée pas de pages : livres, diagrammes, cours et parcours se
      font dans Claude.
    La réflexion est celle du modèle (adaptative) ; son résumé s'affiche
@@ -119,6 +120,24 @@ const OUTILS_SITE = [
     },
   },
   {
+    name: 'chercher_parcours',
+    description: 'Cherche dans tout le parcours d’étude « La foi catholique » du site (18 blocs, 105 thèmes, 930 sujets) : le titre, la description et la liste complète de ce que traite chaque sujet, et la présentation de chaque thème. Rend les sujets les plus pertinents, avec leur bloc, leur thème (et sa clé) et les points de leur liste où les mots apparaissent. Un début de mot suffit (« désesp » trouve désespoir et désespérer) ; plusieurs mots voisins dans une même requête élargissent la recherche.',
+    input_schema: {
+      type: 'object',
+      properties: { requete: { type: 'string', description: 'Les mots cherchés, en français.' } },
+      required: ['requete'],
+    },
+  },
+  {
+    name: 'lire_theme',
+    description: 'Lit en entier un ou plusieurs thèmes du parcours « La foi catholique » : la présentation du thème, puis chacun de ses sujets avec sa description et la liste complète de ce qu’il traite. Un thème se désigne par sa clé (rendue par le plan du parcours ou par chercher_parcours) ou par son titre exact.',
+    input_schema: {
+      type: 'object',
+      properties: { cles: { type: 'array', items: { type: 'string' }, description: 'Les clés (ou les titres) des thèmes à lire.' } },
+      required: ['cles'],
+    },
+  },
+  {
     name: 'chercher_conversations',
     description: 'Cherche dans les conversations passées de la personne avec l’IA du site (« Mes questions ») : rend les conversations qui parlent de ce qui est cherché, avec leur date, leur première question et des extraits.',
     input_schema: {
@@ -143,7 +162,9 @@ const OUTILS_SITE = [
 ];
 const OUTILS_ANTHROPIC = [
   { type: 'web_search_20250305', name: 'web_search', max_uses: 8 },
-  { type: 'web_fetch_20250910', name: 'web_fetch', max_uses: 8, max_content_tokens: 40000, citations: { enabled: true } },
+  /* une page lue en entier, jusqu'aux longs documents du magistère (une
+     encyclique dépasse souvent 40 000 tokens) */
+  { type: 'web_fetch_20250910', name: 'web_fetch', max_uses: 8, max_content_tokens: 120000, citations: { enabled: true } },
 ];
 
 function consigneConversation() {
@@ -159,6 +180,7 @@ Tu réponds à ce qu’on te dit, directement. La réponse est claire pour le no
 Tes outils :
 - lire_versets : pour citer un verset, tu lis d’abord son texte exact, puis tu le cites d’après la Chérubin, ou d’après la Séraphin quand le passage sélectionné vient de la Séraphin. Tu demandes en une fois tous les versets dont tu as besoin.
 - chercher_bibliotheque et lire_element : la bibliothèque de la personne sur le site (ses anciens articles et ressources, ses notes de la Bible). Quand elle parle de ce qu’elle a, de ce qu’elle a étudié ou de « mon livre », « mon cours », « mes notes », tu cherches avant de répondre.
+- chercher_parcours et lire_theme : le parcours d’étude « La foi catholique » du site, avec la liste complète de ce que traite chacun de ses sujets. Dans Étude, chaque sujet du parcours se lit en cours, sous le même titre, depuis son thème. Quand on te demande où trouver une question dans le parcours ou dans les cours, ou ce qu’ils disent d’un sujet, tu cherches avant de répondre, avec plusieurs mots et débuts de mots voisins, puis tu lis les thèmes qui en valent la peine. Quand la question part du parcours, tu en reçois le plan ; le détail se lit par ces outils.
 - chercher_conversations : vos conversations passées sur le site, quand elle fait allusion à ce que vous avez déjà dit.
 - web_search et web_fetch : internet, pour ce qui est récent ou pour vérifier un document précis (un texte du magistère, une source). Les sources citées s’affichent sous ta réponse.
 - memoire : ta mémoire propre au site (voir plus bas).
@@ -206,9 +228,12 @@ function demandeQuestion(donnees) {
   const system = [{ type: 'text', text: consigneConversation() + (SAVOIR.instructions
     ? '\n\n<instructions>\nLes règles d’écriture du site, les mêmes pour tous.\n\n' + SAVOIR.instructions + '\n</instructions>'
     : ''), cache_control: { type: 'ephemeral' } }];
-  const doc = String(donnees.document || '').slice(0, 600000);
-  if (doc.trim()) system.push({ type: 'text', text: '<document>\nTout le texte du cours, du diagramme ou de la page d’où vient la question, toutes ses pages et parties comprises, même celles qui ne sont pas à l’écran.\n\n' + doc + '\n</document>', cache_control: { type: 'ephemeral' } });
-  const memoire = String(donnees.memoire || '').slice(0, 20000);
+  /* même plafond que la page (commun/question.js) : le plus long des
+     cours passe entier, sous le seuil de compaction */
+  const doc = String(donnees.document || '').slice(0, 1200000);
+  if (doc.trim()) system.push({ type: 'text', text: '<document>\nLe texte de la page d’où vient la question : tout le texte du cours ou du diagramme, toutes ses pages et parties comprises, même celles qui ne sont pas à l’écran ; pour le parcours, son plan complet.\n\n' + doc + '\n</document>', cache_control: { type: 'ephemeral' } });
+  /* la mémoire entière : la page en garde jusqu'à quatre cents lignes */
+  const memoire = String(donnees.memoire || '').slice(0, 100000);
   system.push({ type: 'text', text: '<memoire>\n' + (memoire.trim() || '(vide pour l’instant)') + '\n</memoire>' });
   return {
     model: MODELES.question,

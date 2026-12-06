@@ -2155,7 +2155,9 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       texte: f.map(function(x){ return x.t; }).join(' ').replace(/\s+/g, ' ').trim(),
       bible: { slug: f[0].slug, ch: f[0].ch, v1: Math.min.apply(null, vs), v2: Math.max.apply(null, vs) },
       traduction: TRADS[TRAD].nom,
-      contexte: ctx.length > 12000 ? '' : ctx,
+      /* tout le chapitre, même long (le Psaume 119 compris) : l'IA lit le
+         passage dans son contexte */
+      contexte: ctx,
       espece: 'la Bible'
     });
     clearNativeSel(); fermeFragPop();

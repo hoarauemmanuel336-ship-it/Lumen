@@ -9,6 +9,8 @@
    - la bibliothèque : chercher et lire dans les anciens articles et les
      anciennes ressources du compte (gardés sans page pour les afficher)
      et dans les notes de la Bible ;
+   - le parcours « La foi catholique » : y chercher un mot, en lire un
+     thème ;
    - les conversations passées (« Mes questions ») ;
    - la mémoire propre au site (users/…/meta/ia_memoire), une par compte ;
    - les pièces jointes (images, PDF), gardées dans le compte ;
@@ -104,13 +106,14 @@ async function lvIaTexteElement(e){
   const ref=db.doc('users/'+uid+'/ia_textes/'+cle);
   try{
     const d=await ref.get();
-    if(d.exists&&d.data().maj===e.maj){const t=String(d.data().t||'');LV_IA_TEXTES.set(cle,{maj:e.maj,t});return t;}
+    if(d.exists&&d.data().maj===e.maj){const t=String(await lvIaLitGros(ref,'t')||'');LV_IA_TEXTES.set(cle,{maj:e.maj,t});return t;}
   }catch(_){}
   let code=typeof e.fiche.code==='string'?e.fiche.code:'';
   if(!code){try{code=await qaCodeDe({col:LV_IA_ESPECES[e.espece].code,id:e.id});}catch(err){console.warn('texte',err);}}
-  const t=qaTexteDe(code).slice(0,250000);
+  /* le texte se garde entier : au-delà du poids d'une fiche, en tranches */
+  const t=qaTexteDe(code);
   LV_IA_TEXTES.set(cle,{maj:e.maj,t});
-  try{await ref.set({t,maj:e.maj,titre:e.titre});}catch(err){console.warn('texte gardé',err);}
+  try{await lvIaEcritGros(ref,'t',t,{maj:e.maj,titre:e.titre});}catch(err){console.warn('texte gardé',err);}
   return t;
 }
 const lvIaPlie=s=>String(s||'').normalize('NFD').replace(/\p{Mn}/gu,'').toLowerCase();
@@ -224,7 +227,13 @@ async function lvIaOutilMemoire(e){
   const l=(await lvIaMemoire()).slice();
   const t=String(e.texte||'').trim(), anc=String(e.ancien||'').trim();
   const trouve=()=>{let i=l.indexOf(anc);if(i<0)i=l.findIndex(x=>lvIaPlie(x)===lvIaPlie(anc));return i;};
-  if(e.action==='ajouter'){if(!t)return {erreur:'Rien à ajouter.'};l.push(t);}
+  /* la mémoire garde quatre cents lignes : pleine, l'IA l'apprend et
+     regroupe ou retire des lignes, plutôt qu'une ligne perdue sans bruit */
+  if(e.action==='ajouter'){
+    if(!t)return {erreur:'Rien à ajouter.'};
+    if(l.length>=400)return {erreur:'La mémoire est pleine (400 lignes) : regroupe ou retire des lignes, puis ajoute celle-ci.',memoire:lvIaMemoireTexte(l)};
+    l.push(t);
+  }
   else if(e.action==='remplacer'){const i=trouve();if(i<0)return {erreur:'Ligne introuvable.',memoire:lvIaMemoireTexte(l)};l[i]=t;}
   else if(e.action==='supprimer'){const i=trouve();if(i<0)return {erreur:'Ligne introuvable.',memoire:lvIaMemoireTexte(l)};l.splice(i,1);}
   else return {erreur:'Action inconnue.'};
@@ -326,6 +335,109 @@ function lvIaRendu(t){
   return out.join('');
 }
 
+/* ════════════════════════════════════════════════════════════════════
+   LE PARCOURS « LA FOI CATHOLIQUE »
+   Le parcours entier fait plus d'un million de caractères : l'envoyer à
+   chaque question coûte cher, ralentit la réponse et noie le détail.
+   Interrogé depuis Étude, il part donc en plan (blocs, thèmes, sujets avec
+   leur description), et l'IA lit le détail par deux outils, sur toutes
+   les pages du site : chercher un mot dans tout le parcours, liste
+   complète de chaque sujet comprise, et lire un thème en entier. Le
+   parcours se lit une fois par page, d'après la page ouverte quand c'est
+   lui, sinon depuis son adresse.
+   ════════════════════════════════════════════════════════════════════ */
+const LV_IA_PARCOURS_ADRESSE='/parcours/la-foi-catholique.html';
+let LV_IA_PARCOURS=null;
+/* la structure du parcours tirée de son fichier, ou null si le fichier
+   n'est pas un parcours */
+function lvIaParcoursDe(html){
+  try{
+    const d=new DOMParser().parseFromString(String(html||''),'text/html');
+    const tpl=d.querySelector('template#contenu')||d.querySelector('template');
+    const p=(tpl?tpl.content:d).querySelector('parcours');
+    if(!p)return null;
+    const net=e=>e?e.textContent.replace(/\s+/g,' ').trim():'';
+    const expl=e=>net(e.querySelector(':scope > explication'));
+    const at=(e,n)=>(e.getAttribute(n)||'').trim();
+    const blocs=[...p.querySelectorAll('bloc')].map((b,i)=>({n:i+1,nom:at(b,'nom'),themes:[...b.querySelectorAll('theme')].map(t=>({
+      cle:at(t,'cle'),titre:at(t,'titre'),expl:expl(t),
+      sujets:[...t.querySelectorAll('sujet')].map(s=>({titre:at(s,'titre'),desc:at(s,'desc'),points:[...s.querySelectorAll(':scope > p')].map(net).filter(Boolean)}))
+    }))}));
+    return {titre:at(p,'sujet')||'Le parcours',sousTitre:at(p,'sous-titre'),blocs};
+  }catch(_){return null;}
+}
+async function lvIaParcours(){
+  if(LV_IA_PARCOURS)return LV_IA_PARCOURS;
+  const r=await fetch(LV_IA_PARCOURS_ADRESSE,{credentials:'same-origin'});
+  if(!r.ok)throw new Error('Le parcours n’a pas pu être lu.');
+  const P=lvIaParcoursDe(await r.text());
+  if(!P)throw new Error('Le parcours n’a pas pu être lu.');
+  LV_IA_PARCOURS=P;
+  return P;
+}
+/* le plan envoyé à l'IA quand la question part du parcours */
+function lvIaParcoursPlan(P){
+  let nt=0,ns=0;
+  P.blocs.forEach(b=>{nt+=b.themes.length;b.themes.forEach(t=>ns+=t.sujets.length);});
+  const l=['Plan complet du parcours « '+P.titre+' »'+(P.sousTitre?' ('+P.sousTitre+')':'')+' : '+P.blocs.length+' blocs, '+nt+' thèmes, '+ns+' sujets. '
+    +'Pour chaque sujet, le plan donne son titre et sa description. La liste complète de ce que traite chaque sujet n’est pas ici : elle se lit avec les outils chercher_parcours et lire_theme.'];
+  for(const b of P.blocs){
+    l.push('','Bloc '+b.n+' · '+b.nom);
+    for(const t of b.themes){
+      l.push('Thème « '+t.titre+' » (clé : '+t.cle+')');
+      for(const s of t.sujets)l.push('- '+s.titre+(s.desc?' : '+s.desc:''));
+    }
+  }
+  return l.join('\n');
+}
+/* chercher un mot : chaque sujet est noté d'après son titre, sa
+   description et sa liste ; la présentation d'un thème compte aussi */
+async function lvIaChercherParcours(requete){
+  const P=await lvIaParcours();
+  const mots=lvIaMots(requete);
+  if(!mots.length)return {erreur:'Donnez au moins un mot de trois lettres.'};
+  const trouves=[];
+  for(const b of P.blocs)for(const t of b.themes){
+    const ou={bloc:b.nom,theme:t.titre,cle_theme:t.cle};
+    const pe=lvIaPlie(t.expl);
+    let se=0,te=0;
+    for(const m of mots){const a=lvIaCompte(pe,m);if(a)te++;se+=a;}
+    if(se)trouves.push({score:se*(te/mots.length+.2),r:Object.assign({},ou,{presentation_du_theme:t.expl})});
+    for(const s of t.sujets){
+      const ti=lvIaPlie(s.titre), de=lvIaPlie(s.desc), pts=s.points.map(lvIaPlie);
+      let score=0,tr=0;
+      for(const m of mots){
+        const a=lvIaCompte(ti,m)*12+lvIaCompte(de,m)*4+Math.min(pts.reduce((n,x)=>n+lvIaCompte(x,m),0),25);
+        if(a)tr++;
+        score+=a;
+      }
+      if(!score)continue;
+      const points=s.points.filter((x,i)=>mots.some(m=>pts[i].indexOf(m)>=0)).slice(0,8);
+      trouves.push({score:score*(tr/mots.length+.2),r:Object.assign({},ou,{sujet:s.titre,description:s.desc||undefined,points_trouves:points.length?points:undefined})});
+    }
+  }
+  trouves.sort((a,b)=>b.score-a.score);
+  return {mots,nombre:trouves.length,resultats:trouves.slice(0,30).map(x=>x.r)};
+}
+/* lire un ou plusieurs thèmes en entier, d'après leur clé ou leur titre */
+async function lvIaLireTheme(cles){
+  const P=await lvIaParcours();
+  const themes=[],introuvables=[];
+  for(const c of (Array.isArray(cles)?cles:[cles]).map(x=>String(x||'').trim()).filter(Boolean)){
+    let tr=null;
+    for(const b of P.blocs){const t=b.themes.find(t=>t.cle===c||lvIaPlie(t.titre)===lvIaPlie(c));if(t){tr={b,t};break;}}
+    if(!tr){introuvables.push(c);continue;}
+    const {b,t}=tr, l=[];
+    if(t.expl)l.push(t.expl);
+    for(const s of t.sujets){
+      l.push('','Sujet « '+s.titre+' »'+(s.desc?' : '+s.desc:''));
+      for(const x of s.points)l.push('- '+x);
+    }
+    themes.push({bloc:'Bloc '+b.n+' · '+b.nom,theme:t.titre,cle:t.cle,texte:l.join('\n')});
+  }
+  return {themes,introuvables:introuvables.length?introuvables:undefined};
+}
+
 /* ── L'OUTIL DEMANDÉ, EXÉCUTÉ ──
    avance(mot) dit sur la réponse ce qui se fait pendant ce temps. */
 async function lvIaOutil(b,avance){
@@ -336,6 +448,8 @@ async function lvIaOutil(b,avance){
       case 'chercher_bibliotheque':
         r=await lvIaChercher(String(e.requete||''),e.ou,(n,t)=>avance&&t>3&&avance('Lecture de la bibliothèque ('+n+' sur '+t+')'));break;
       case 'lire_element': r=await lvIaLireElement(String(e.espece||''),String(e.id||''),e.debut);break;
+      case 'chercher_parcours': r=await lvIaChercherParcours(String(e.requete||''));break;
+      case 'lire_theme': r=await lvIaLireTheme(e.cles);break;
       case 'chercher_conversations': r=await lvIaChercherConversations(String(e.requete||''));break;
       case 'memoire': r=await lvIaOutilMemoire(e);break;
       default: return null;
