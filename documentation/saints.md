@@ -35,6 +35,10 @@ Le genre est « fete » quand la célébration principale est une fête du Seign
 
 7. **Le ménage.** La tâche supprime sa branche `demande/…`.
 
+## Quand la tâche ne l'a pas écrite
+
+L'API prend le relais tout seul. Chaque heure, l'horloge des méditations (`netlify/functions/meditation-horloge.mjs`) regarde si la notice d'aujourd'hui manque, et, à partir de 22 h, celle du lendemain, alors que le jour en a une d'après le calendrier ; si oui, elle lance `netlify/functions/saint-fabrique.mjs`, qui écrit la notice par l'API Claude en suivant les mêmes étapes que la tâche : l'écriture (la même consigne), la vérification des faits par un second agent, la correction, la relecture avec humaniser (`ia/humaniser.md`), puis, pour chaque notice, la recherche de ses images sur Wikimedia Commons (licence libre, JPEG ou PNG, au moins 400 points de côté), que Claude regarde pour choisir celle qui représente bien le saint ou la fête, ou aucune. L'image choisie, avec son auteur, sa licence et sa page lus chez Commons, se range dans `saints/` comme celle du robot. Des crédits Claude épuisés ne comptent pas comme un essai ; une panne imprévue se retente trois fois par jour (`saints/essais/AAAA-MM-JJ.json`). La pause des méditations ne touche pas aux notices.
+
 ## Ce que fait le site
 
 `netlify/edge-functions/saint.js` sert la notice et son image à l'accueil (`/api/saint/AAAA-MM-JJ`, `/api/saint/AAAA-MM-JJ-1.jpg`…), un an en arrière et sept jours en avant. L'horloge des méditations efface les notices de plus d'un an, avec leurs images.

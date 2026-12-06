@@ -6,7 +6,9 @@
      notice, une par saint ou fête du jour.
    La tâche du soir écrit chaque notice et choisit son image sur Wikimedia
    Commons (documentation/saints.md) ; le robot du coffre la range dans
-   saints/ avec l'auteur et la licence de l'image. Les notices se lisent
+   saints/ avec l'auteur et la licence de l'image. Quand la tâche ne l'a
+   pas écrite, la fabrique du site l'écrit par l'API et la range de même
+   (netlify/functions/saint-fabrique.mjs). Les notices se lisent
    sur un an en arrière, comme les méditations, et jusqu'à sept jours en
    avant, pour les jours où mènent les flèches de l'accueil.
    ============================================================ */

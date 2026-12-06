@@ -22,9 +22,16 @@
    leur résumé pour que l'IA ne redise pas ce qu'elle a déjà dit, les
    oublie au même moment : une méditation se réécoute aussi longtemps que
    l'IA s'en souvient (choix d'Emmanuel).
+   La même horloge veille sur la notice du saint ou de la fête du jour :
+   quand celle d'aujourd'hui manque, ou, à partir de 22 h, celle du
+   lendemain, alors que le jour en a une, elle lance la fonction de fond
+   qui l'écrit par l'API (saint-fabrique.mjs). La tâche du soir sur
+   l'abonnement d'Emmanuel l'a d'ordinaire écrite avant ; l'API ne prend
+   que le relais. La pause des méditations ne touche pas aux notices.
    ============================================================ */
 import { liste, efface } from '../serveur/r2.js';
 import { DOSSIER, jourDe, heureDe, lendemain, premierJourGarde, litJson, ecritJson, jetonFabrique } from '../serveur/meditation.js';
+import { celebrations, noticeExiste, essaisSaint } from '../serveur/saints.js';
 
 async function nettoie() {
   const premier = premierJourGarde(jourDe());
@@ -47,11 +54,31 @@ async function nettoie() {
 
 const HEURE_PREPARATION = 22;
 
+/* la notice d'un jour qui en a une, et qui manque encore */
+async function lanceSaint(jour, base, cleApi) {
+  if (await noticeExiste(jour)) return;
+  if (!(await celebrations(jour, base)).length) return;
+  if ((await essaisSaint(jour)).n >= 3) return;
+  const r = await fetch(base + '/api/saint-fabrique', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-lumen-jeton': await jetonFabrique(cleApi, jour, 'saint') },
+    body: JSON.stringify({ jour }),
+  }).catch(e => ({ status: 'réseau ' + (e && e.message) }));
+  console.log('Saint du ' + jour + ' : fabrique lancée (' + r.status + ')');
+}
+
 export default async (req, context) => {
   const cleApi = process.env.ANTHROPIC_API_KEY || '';
   if (!cleApi) return;
   let jour = jourDe();
   try { await nettoie(); } catch (e) { console.log('Méditation : ménage impossible', String(e && e.message || e)); }
+  const site = ((context && context.site && context.site.url) || process.env.URL || '').replace(/\/+$/, '');
+  if (site) {
+    for (const j of heureDe() >= HEURE_PREPARATION ? [jour, lendemain(jour)] : [jour]) {
+      try { await lanceSaint(j, site, cleApi); }
+      catch (e) { console.log('Saint du ' + j + ' : ' + String(e && e.message || e)); }
+    }
+  }
   try {
     const reglages = (await litJson('reglages.json')) || {};
     if (reglages.pause) return;

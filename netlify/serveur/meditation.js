@@ -57,11 +57,12 @@ export async function ecritJson(cle, objet) {
 }
 
 /* La fabrication tourne en deux temps : une horloge, chaque heure, lance
-   la fonction de fond qui fait le travail. La fonction de fond a une
-   adresse ; ce jeton, tiré de la clé de l'API Claude que seules les
-   fonctions du site connaissent, prouve que l'appel vient de l'horloge. */
-export async function jetonFabrique(cleApi, jour) {
+   la fonction de fond qui fait le travail (la méditation, ou la notice du
+   saint du jour : « objet »). La fonction de fond a une adresse ; ce
+   jeton, tiré de la clé de l'API Claude que seules les fonctions du site
+   connaissent, prouve que l'appel vient de l'horloge. */
+export async function jetonFabrique(cleApi, jour, objet = 'meditation') {
   const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(cleApi), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
-  const s = await crypto.subtle.sign('HMAC', k, new TextEncoder().encode('lumen-meditation|' + jour));
+  const s = await crypto.subtle.sign('HMAC', k, new TextEncoder().encode('lumen-' + objet + '|' + jour));
   return [...new Uint8Array(s)].map(b => b.toString(16).padStart(2, '0')).join('');
 }

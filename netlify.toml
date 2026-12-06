@@ -2,9 +2,10 @@
   command   = "node fabrication/build-bi.js"
   publish   = "site"
 
-# Les fonctions Node (la méditation du jour, dans netlify/functions/) sont
-# assemblées par esbuild : la fabrique emporte avec elle la Chérubin
-# (contenu/bible.json) pour lire les versets qu'elle cite.
+# Les fonctions Node (la méditation du jour et la notice du saint du jour,
+# dans netlify/functions/) sont assemblées par esbuild : les fabriques
+# emportent avec elles la Chérubin (contenu/bible.json) pour lire les
+# versets qu'elles citent.
 [functions]
   node_bundler = "esbuild"
 
