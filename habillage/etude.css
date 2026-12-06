@@ -7,7 +7,10 @@
    (commun.css) ; le panneau de la Bible passe
    au-dessus du plein écran.
    ════════════════════════════════════════════════════════════════════ */
-html body.plein{overflow:hidden}
+html body.plein{overflow:hidden;overscroll-behavior:none}
+/* La page autour du plein écran ne défile pas et ne rebondit pas : le geste
+   qui arrive au bout du parcours ou d'un cours reste au cadre. */
+html:has(body.plein){overflow:hidden;overscroll-behavior:none}
 html body.plein::after{content:none;display:none}
 html body.plein .nav-bas,html body.plein #bp-tab{visibility:hidden}
 html body .res-plein{position:fixed;top:0;left:0;width:100%;height:100%;height:100dvh;border:0;z-index:200;background:#000;display:block}

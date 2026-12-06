@@ -254,6 +254,13 @@
      ouverture à l'autre. Même origine, donc on lui parle simplement en
      changeant son adresse interne, comme on cliquerait un lien. */
   var cadre = null;
+  /* ── TANT QUE LA PAGE SE CHARGE, LES DEMANDES ATTENDENT ──
+     Une référence tapée, une recherche ou le compte demandés pendant le
+     premier chargement ne touchent pas au cadre : changer son adresse à ce
+     moment arrêterait le chargement de la Bible (Safari) ou perdrait la
+     demande. La dernière adresse voulue et les boutons à actionner sont
+     gardés, puis servis dès que la page est là. */
+  var cadrePret = false, adresseAttendue = null, aActionner = [];
 
   function faitCadre(depart){
     if (cadre) return cadre;
@@ -271,8 +278,12 @@
     cadre.style.visibility = 'hidden';
     corps.appendChild(cadre);
     cadre.addEventListener('load', function(){
+      cadrePret = true;
       cadre.style.visibility = '';
       if (roue.parentNode) roue.parentNode.removeChild(roue);
+      if (adresseAttendue !== null) { var h = adresseAttendue; adresseAttendue = null; va(h); }
+      var l = aActionner; aActionner = [];
+      l.forEach(function(id){ dansCadre(id); });
       /* Safari sur iPhone peut laisser blanc un cadre posé dans un tiroir
          qui glisse : un calque à lui l'oblige à se peindre */
       cadre.style.transform = 'translateZ(0)';
@@ -283,6 +294,7 @@
      directement au bon endroit : une seule charge, pas deux. */
   function va(hash){
     if (!cadre) { faitCadre(hash || ''); return; }
+    if (!cadrePret) { adresseAttendue = hash || ''; return; }
     /* ce qui recouvre la lecture dans le cadre (recherche, compte, menus)
        se referme d'abord, pour que le passage demandé se voie */
     try { if (cadre.contentWindow.lvFermeFenetres) cadre.contentWindow.lvFermeFenetres(); } catch(_){}
@@ -292,7 +304,7 @@
          notes ouvertes */
       if (cadre.contentWindow.location.hash === hash) cadre.contentWindow.dispatchEvent(new Event('hashchange'));
       else cadre.contentWindow.location.hash = hash;
-    } catch(_){ cadre.src = BP_PAGE + '?p=1' + hash; }
+    } catch(_){ cadrePret = false; cadre.src = BP_PAGE + '?p=1' + hash; }
   }
   function hashDe(r){
     if (!r) return '';
@@ -364,6 +376,7 @@
      recherche et le compte sont exactement ceux de la page Bible. */
   function dansCadre(id){
     if (!cadre) { faitCadre(''); }
+    if (!cadrePret) { if (aActionner.indexOf(id) < 0) aActionner.push(id); return; }
     var essais = 0;
     (function tente(){
       try {

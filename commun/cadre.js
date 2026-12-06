@@ -32,6 +32,11 @@ function pageCadre(code,liens){
        dépasse l'écran (voir plus bas). Ouvert pour un écart de quelques
        pixels, il volerait sous Windows quinze pixels de largeur. */
     +'html{overflow:hidden}'
+    /* ── LE DÉFILEMENT RESTE DANS LE CADRE ──
+       Arrivé au bout du contenu, le geste ne passe pas à la page autour : la
+       page hôte ne bouge jamais sous le doigt, et le geste suivant revient
+       toujours au cadre, qui peut remonter. */
+    +'html{overscroll-behavior:none}'
     /* Le contenu est enfermé dans une boîte mesurable. display:flow-root
        retient les marges de ses enfants : sans cela la boîte serait mesurée
        trop courte et le bas du contenu coupé. */
@@ -59,9 +64,13 @@ function pageCadre(code,liens){
     +'if(cs.overflowY!=="visible"&&r.bottom<coupe)coupe=r.bottom;'
     +'k=e.children;for(i=0;i<k.length;i++){v=scrute(k[i],coupe);if(v>m)m=v;}'
     +'return m;}'
+    /* Le bord bas se compte depuis le haut de la boîte elle-même, et non par
+       le défilement de la fenêtre : la mesure reste juste même prise pendant
+       un rebond en fin de défilement, où la place du défilement et celle des
+       éléments ne s'accordent pas toujours. */
     +'function bas(){var m=0,k=w.children,i,v,c=1/0;'
     +'for(i=0;i<k.length;i++){v=scrute(k[i],c);if(v>m)m=v;}'
-    +'return m+(window.pageYOffset||0);}'
+    +'return m?m-w.getBoundingClientRect().top:0;}'
     +'function h(){if(!w)return;var n=Math.ceil(bas());'
     +'if(n<=0)n=Math.ceil(Math.max(w.getBoundingClientRect().height,w.scrollHeight));'
     /* Le recensement des éléments collants est demandé à chaque mesure, même
@@ -77,7 +86,13 @@ function pageCadre(code,liens){
        Le cadre fait l'écran : quand le contenu le dépasse, c'est lui qui
        défile. Il le voit seul en comparant la hauteur mesurée à celle de sa
        fenêtre. */
-    +'document.documentElement.style.overflow=(n>window.innerHeight+1)?"auto":"hidden";}'
+    +'document.documentElement.style.overflow=(n>window.innerHeight+1)?"auto":"hidden";'
+    /* ── LE CONTENU QUI RACCOURCIT RAMÈNE LA LECTURE ──
+       Un thème replié tout en bas raccourcit la page pendant qu'on s'y trouve :
+       si le navigateur laisse la lecture plus bas que la nouvelle fin (Safari
+       sur iPhone), elle y est ramenée, pour que le défilement reste libre. */
+    +'var fin=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);'
+    +'if((window.pageYOffset||0)>fin+1)window.scrollTo(0,fin);}'
     /* ── CE QUI COLLE EN HAUT SUIT LA LECTURE ──
        Le cadre recense ses éléments « collants » ; celui qui est passé
        au-dessus du haut de l'écran glisse jusque-là par une translation
