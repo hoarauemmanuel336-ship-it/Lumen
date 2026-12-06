@@ -154,6 +154,11 @@
   }
   function esc(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   /* ───────── Références ───────── */
+  /* LA RECHERCHE EST UNE SEULE ET MÊME CHOSE PARTOUT : cette analyse des
+     références est la copie conforme de celle de la page Bible
+     (pages/bible.html) et de la barre du haut du site
+     (fabrication/build-bi.js). Les trois changent toujours ensemble (Emmanuel :
+     « c'est censé être la même chose, le même fonctionnement »). */
   var ALIAS = {
     'genese':['gn','gen'],'exode':['ex','exo'],'levitique':['lv','lev'],'nombres':['nb','nbr','num'],'deuteronome':['dt','deut'],
     'josue':['jos'],'juges':['jg','jug'],'ruth':['rt'],
@@ -202,6 +207,82 @@
     };
     Object.keys(X).forEach(function(k){ ALIAS[k] = (ALIAS[k] || []).concat(X[k]); });
   })();
+  /* ── Fautes de frappe et façons de dire ──
+     Avant d'analyser une référence, on ramène les façons courantes de la
+     dire à la forme attendue : « saint », « évangile de », « lettre aux »,
+     « livre des » s'effacent ; « première », « deuxième », « I », « II »
+     deviennent 1, 2, 3 ; un chiffre collé au nom (« jean3:16 ») en est
+     détaché. Puis, quand un nom n'est reconnu ni tel quel ni par son début,
+     on cherche le livre le plus proche à une ou quelques lettres près
+     (« mathieu », « apocalipse », « marcs »), seulement s'il est seul à
+     être aussi proche : dans le doute, on ne devine pas. */
+  function refPrepare(s){
+    s = ' ' + String(s).replace(/[\u2019\u0060]/g, "'") + ' ';
+    s = s.replace(/\s(?:evangiles?|livres?|lettres?|epitres?)\s+(?:selon\s|de\s|des\s|du\s|aux\s|a\s|d')?/g, ' ');
+    s = s.replace(/\s(?:selon\s+)?(?:saint|sainte|st|ste)\s/g, ' ');
+    s = s.replace(/^\s*(?:premiere|premier|1ere|1re|1er|i)\s+/, ' 1 ')
+         .replace(/^\s*(?:deuxieme|seconde|second|2eme|2e|ii)\s+/, ' 2 ')
+         .replace(/^\s*(?:troisieme|3eme|3e|iii)\s+/, ' 3 ');
+    s = s.replace(/([a-z])(\d)/g, '$1 $2');
+    return s.replace(/\s+/g, ' ').trim();
+  }
+  function refDistance(a, b){
+    var d = [], i, j;
+    for (i = 0; i <= a.length; i++) { d[i] = [i]; }
+    for (j = 0; j <= b.length; j++) d[0][j] = j;
+    for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) {
+      var c = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+      if (i > 1 && j > 1 && a.charAt(i - 1) === b.charAt(j - 2) && a.charAt(i - 2) === b.charAt(j - 1)) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+    return d[a.length][b.length];
+  }
+  function refChiffre(x){ return /^\d/.test(x) ? x.charAt(0) : ''; }
+  /* cles : [nom ou abréviation, livre] ; noms : [nom complet, livre] */
+  function refApproche(t, cles, noms){
+    var seuil = t.length < 4 ? 0 : t.length < 7 ? 1 : t.length < 9 ? 2 : 3;
+    if (!seuil) return null;
+    var c0 = refChiffre(t), meil = [], min = 99;
+    function essaie(k, val){
+      if (k.length < 3 || refChiffre(k) !== c0) return;
+      var d = refDistance(t, k);
+      if (d < min) { min = d; meil = [val]; }
+      else if (d === min && meil.indexOf(val) < 0) meil.push(val);
+    }
+    cles.forEach(function(p){ essaie(p[0], p[1]); });
+    if (t.length >= 5) noms.forEach(function(p){ if (p[0].length > t.length) essaie(p[0].slice(0, t.length), p[1]); });
+    return (meil.length === 1 && min <= seuil) ? meil[0] : null;
+  }
+  /* ── Plusieurs références dans une seule saisie ──
+     Le point-virgule sépare les chapitres, la virgule les versets, comme
+     dans l'usage : « Jean 3:16 ; Romains 8:28 », « Jean 3:16 ; 4:2 » (le
+     livre reste le même), « Jean 3:16, 18, 20-22 » (le chapitre aussi).
+     Une virgule suivie d'un nom de livre ouvre une autre référence ; une
+     virgule entre un chapitre et un verset (« Proverbes 3,5 ») reste la
+     référence d'un verset. Chaque morceau est rendu complet, livre compris. */
+  function refDecoupe(txt){
+    var gros = String(txt || '').split(/\s*;\s*|,(?=\s*[1-4]?\s*[a-zA-ZÀ-ɏ])/);
+    var out = [], livre = '', chap = '';
+    var nu = /^\d{1,3}(?:\s*[:.]\s*\d{1,3})?(?:\s*[-–]\s*\d{1,3})?$/;
+    function retient(p){
+      if (/[a-zA-ZÀ-ɏ]/.test(p)) livre = p.replace(/\s*\d{1,3}(?:(?:\s*[:.,]\s*|\s+)\d{1,3})?(?:\s*[-–]\s*\d{1,3})?\s*$/, '');
+      var m = p.match(/(\d{1,3})(?:(?:\s*[:.,]\s*|\s+)\d{1,3}(?:\s*[-–]\s*\d{1,3})?)?\s*$/);
+      chap = m ? m[1] : '';
+      out.push(p);
+    }
+    gros.forEach(function(g, gi){
+      g = g.trim(); if (!g) return;
+      var reste = [];
+      var m = g.match(/^(.*?\d(?:\s*[:.]\s*|\s+)\d{1,3}(?:\s*[-–]\s*\d{1,3})?)\s*,\s*(\d.*)$/);
+      if (m) { g = m[1]; reste = m[2].split(/\s*,\s*/); }
+      retient((gi > 0 && livre && nu.test(g)) ? livre + ' ' + g : g);
+      reste.forEach(function(r){
+        r = r.trim(); if (!r || !livre) return;
+        retient(/[:.]/.test(r) ? livre + ' ' + r : livre + ' ' + chap + ':' + r);
+      });
+    });
+    return out;
+  }
   var DICO = null;
   function norm(s){
     return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '');
@@ -228,13 +309,17 @@
     }
     var cands = [];
     IDX.livres.forEach(function(l){ if (norm(l.nom).indexOf(t) === 0) cands.push(l.slug); });
-    return (cands.length === 1 && t.length >= 2) ? cands[0] : null;
+    if (cands.length) return (cands.length === 1 && t.length >= 2) ? cands[0] : null;
+    return refApproche(t,
+      Object.keys(DICO).map(function(k){ return [k, DICO[k]]; }),
+      IDX.livres.map(function(l){ return [norm(l.nom), l.slug]; }));
   }
   function parseRef(txt){
     var s = String(txt || '').trim().toLowerCase()
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+    s = refPrepare(s);
     if (!s) return null;
-    var m = s.match(/^([1-4]?\s*[a-z']+(?:[ -][a-z']+)*)(?:\s+(\d{1,3})(?:\s*[:,.]\s*(\d{1,3})(?:\s*[-\u2013a]\s*(\d{1,3}))?)?)?$/);
+    var m = s.match(/^([1-4]?\s*[a-z']+(?:[ -][a-z']+)*)(?:\s+(\d{1,3})(?:(?:\s*[:,.]\s*|\s+)(\d{1,3})(?:\s*[-\u2013a]\s*(\d{1,3}))?)?)?$/);
     if (!m) return null;
     var slug = trouveLivre(m[1]);
     if (!slug) return null;
@@ -316,8 +401,7 @@
 
   /* ───────── Puces, quand un texte cite plusieurs références ───────── */
   function decoupeRefs(txt){
-    return String(txt || '').split(/\s*;\s*|,(?=\s*[1-4]?\s*[a-zA-Z\u00c0-\u024f])/)
-      .map(function(x){ return x.trim(); }).filter(Boolean);
+    return refDecoupe(txt);
   }
   function etiquetteRef(r){
     var inf = infoLivre(r.slug);
