@@ -8,7 +8,7 @@ Paul, de son nom juif Saul, naît à Tarse en Asie Mineure au début de notre è
 
 Les lettres de Paul sont de vraies lettres, écrites pour répondre à une situation : une Église divisée, une question sur la résurrection, des prédicateurs qui troublent les fidèles, un esclave à recommander. Paul les dictait souvent à un secrétaire et ajoutait de sa main une salutation finale. Elles suivent le modèle des lettres de l’Antiquité : l’expéditeur, les destinataires, une salutation, une action de grâce, le corps de la lettre, puis les nouvelles et les saluts. Ce sont les plus anciens écrits du Nouveau Testament : la première lettre aux Thessaloniciens date d’environ 50, avant tout Évangile écrit.
 
-Parce qu’elles répondent à des questions précises, ces lettres ne forment pas un exposé complet de la foi. Elles en disent pourtant le centre, que Paul a reçu et transmis : « *Je vous ai transmis avant tout ce que j’ai moi-même reçu : le Christ est mort pour nos péchés, selon les Écritures ; il a été mis au tombeau, il est ressuscité le troisième jour, selon les Écritures ;* » **1 Corinthiens 15:3-4**
+Parce qu’elles répondent à des questions précises, ces lettres ne forment pas un exposé complet de la foi. Elles en disent pourtant le centre, que Paul a reçu et transmis : « *Je vous ai transmis avant tout ce que j’ai moi-même reçu : le Christ est mort pour nos péchés, conformément aux Écritures ; il a été enseveli, il est ressuscité le troisième jour, conformément aux Écritures ;* » **1 Corinthiens 15:3-4**
 
 ## La question des auteurs
 

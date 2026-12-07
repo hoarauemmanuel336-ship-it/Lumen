@@ -32,7 +32,7 @@ C’est une vraie lettre, mais c’est aussi la plus construite des lettres de P
 
 L’homme est justifié, c’est-à-dire rendu juste devant Dieu, par la grâce reçue dans la foi au Christ, et non par ses propres œuvres ou par la pratique de la Loi de Moïse : « *tous ont péché et sont privés de la gloire de Dieu, et ils sont justifiés gratuitement par sa grâce, en vertu de la rédemption accomplie dans le Christ Jésus.* » **Romains 3:23-24** Cette foi unit au Christ et agit par la charité.
 
-Par le baptême, le chrétien est plongé dans la mort du Christ pour vivre d’une vie nouvelle. L’Esprit fait de lui un enfant de Dieu, et rien ne peut le séparer de l’amour de Dieu : « *Oui, j’en ai l’assurance : ni la mort ni la vie, ni les anges ni les puissances, ni le présent ni l’avenir, ni les forces, ni la hauteur ni la profondeur, ni aucune autre créature ne pourra nous séparer de l’amour de Dieu manifesté dans le Christ Jésus notre Seigneur.* » **Romains 8:38-39** Paul affirme aussi que les dons et l’appel de Dieu à Israël sont sans repentance.
+Par le baptême, le chrétien est plongé dans la mort du Christ pour vivre d’une vie nouvelle. L’Esprit fait de lui un enfant de Dieu, et rien ne peut le séparer de l’amour de Dieu : « *Oui, j’en ai l’assurance : ni la mort ni la vie, ni les anges ni les principautés, ni le présent ni l’avenir, ni les puissances, ni la hauteur ni la profondeur, ni aucune autre créature ne pourra nous séparer de l’amour de Dieu qui est dans le Christ Jésus notre Seigneur.* » **Romains 8:38-39** Paul affirme aussi que les dons et l’appel de Dieu à Israël sont sans repentance.
 
 ## La place dans la Bible
 

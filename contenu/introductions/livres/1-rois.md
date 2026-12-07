@@ -26,10 +26,10 @@ C’est une histoire religieuse des rois. Chaque règne est présenté selon un 
 
 ## Les grands thèmes
 
-Le Temple est au centre de la première partie : la gloire de Dieu le remplit le jour de sa dédicace, et Salomon prie pour que Dieu y écoute son peuple, tout en sachant que Dieu est plus grand que toute maison : « *Mais quoi ! Dieu habiterait-il vraiment avec les hommes sur la terre ? Voici que les cieux et les cieux des cieux ne peuvent te contenir : combien moins cette maison que j’ai bâtie !* » **1 Rois 8:27**
+Le Temple est au centre de la première partie : la gloire de Dieu le remplit le jour de sa dédicace, et Salomon prie pour que Dieu y écoute son peuple, tout en sachant que Dieu est plus grand que toute maison : « *Mais quoi ! Dieu habiterait-il vraiment avec les hommes sur la terre ? Voici que les cieux et les cieux des cieux ne peuvent te contenir : combien moins cette maison que j’ai bâtie pour ton nom !* » **1 Rois 8:27**
 
 La fidélité à Dieu décide du sort des rois. Salomon, comblé de sagesse, se laisse détourner par ses femmes étrangères vers leurs dieux, et le royaume se divise. Élie, le prophète de feu, défend le Dieu d’Israël contre Baal sur le mont Carmel, puis rencontre Dieu à l’Horeb : « *Après le tremblement de terre, un feu ; mais le Seigneur n’était pas dans le feu. Et après le feu, le murmure d’une brise légère ; et le Seigneur était là.* » **1 Rois 19:12**
 
 ## La place dans la Bible
 
-Le Nouveau Testament se souvient de Salomon et de sa sagesse, et Jésus se dit plus grand que lui : « *Au jour du jugement, la reine du Sud se lèvera avec cette génération, et elle la condamnera ; car elle est venue du bout du monde pour écouter la sagesse de Salomon, et il y a ici bien plus que Salomon.* » **Matthieu 12:42** Élie, enlevé au ciel au début du livre suivant, est attendu comme celui qui doit revenir avant le Messie : les Évangiles reconnaissent en Jean-Baptiste l’Élie annoncé, et Élie apparaît aux côtés de Moïse à la Transfiguration.
+Le Nouveau Testament se souvient de Salomon et de sa sagesse, et Jésus se dit plus grand que lui : « *Au jour du jugement, la reine du Sud se lèvera avec cette génération, et elle la condamnera ; car elle est venue des extrémités de la terre pour écouter la sagesse de Salomon, et il y a ici bien plus que Salomon.”* » **Matthieu 12:42** Élie, enlevé au ciel au début du livre suivant, est attendu comme celui qui doit revenir avant le Messie : les Évangiles reconnaissent en Jean-Baptiste l’Élie annoncé, et Élie apparaît aux côtés de Moïse à la Transfiguration.

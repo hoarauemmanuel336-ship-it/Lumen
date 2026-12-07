@@ -26,7 +26,7 @@ C’est une histoire écrite pour toucher et pour édifier. L’auteur ne cherch
 
 ## Les grands thèmes
 
-Le livre est l’un des premiers témoins clairs de la foi en la résurrection des morts. Le deuxième des sept frères déclare à son bourreau : « *Au dernier soupir, il dit : “Scélérat, tu nous arraches la vie présente ; mais le Roi de l’univers nous ressuscitera pour une vie éternelle, nous qui mourons pour ses lois.”* » **2 Maccabées 7:9** Leur mère encourage ses fils en leur rappelant que Dieu a tout créé de rien, et qu’il peut leur rendre la vie.
+Le livre est l’un des premiers témoins clairs de la foi en la résurrection des morts. Le deuxième des sept frères déclare à son bourreau : « *Au dernier soupir, il dit : “Scélérat, tu nous arraches à la vie présente ; mais le Roi de l’univers nous ressuscitera, nous qui mourons pour ses lois, et nous fera revivre pour la vie éternelle.”* » **2 Maccabées 7:9** Leur mère encourage ses fils en leur rappelant que Dieu a tout créé de rien, et qu’il peut leur rendre la vie.
 
 Le livre fonde aussi la prière pour les morts. Après une bataille, Judas fait offrir un sacrifice pour ses soldats tombés, et l’auteur approuve son geste : « *Mais il songeait à la magnifique récompense réservée à ceux qui s’endorment dans la piété : c’est là une pensée sainte et pieuse.* » **2 Maccabées 12:45**
 

@@ -26,7 +26,7 @@ C’est une lettre d’exhortation, chaleureuse, qui contient peut-être des él
 
 ## Les grands thèmes
 
-Par le baptême, les chrétiens sont nés de nouveau pour une espérance vivante, grâce à la résurrection du Christ. Ils forment un peuple de prêtres : « *Mais vous, vous êtes une race choisie, un sacerdoce royal, une nation sainte, un peuple que Dieu s’est acquis, pour que vous proclamiez les hauts faits de celui qui vous a appelés des ténèbres à son admirable lumière ;* » **1 Pierre 2:9**
+Par le baptême, les chrétiens sont nés de nouveau pour une espérance vivante, grâce à la résurrection du Christ. Ils forment un peuple de prêtres : « *Mais vous, vous êtes une descendance choisie, un sacerdoce royal, une nation sainte, un peuple que Dieu s’est acquis, pour que vous proclamiez les hauts faits de celui qui vous a appelés des ténèbres à son admirable lumière ;* » **1 Pierre 2:9**
 
 Dans l’épreuve, ils suivent l’exemple du Christ, qui a souffert sans rendre le mal pour le mal. Ils doivent être prêts à rendre compte de leur espérance avec douceur et respect.
 

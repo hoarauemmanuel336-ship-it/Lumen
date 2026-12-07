@@ -28,7 +28,7 @@ Le livre rassemble cinq poèmes, dans le style des chants de deuil. Les quatre p
 
 ## Les grands thèmes
 
-Les Lamentations disent la douleur sans l’adoucir et reconnaissent le péché du peuple comme la cause du malheur. Au centre du livre, au plus profond de la nuit, l’espérance se relève : « *Grâce à l’amour fidèle du Seigneur, nous ne sommes pas anéantis, ses tendresses ne sont pas à leur terme. Elles se renouvellent chaque matin. Grande est ta fidélité !* » **Lamentations 3:22-23** Le livre se termine sur une prière humble, qui demande à Dieu de faire revenir son peuple vers lui.
+Les Lamentations disent la douleur sans l’adoucir et reconnaissent le péché du peuple comme la cause du malheur. Au centre du livre, au plus profond de la nuit, l’espérance se relève : « *Grâce à l’amour fidèle du Seigneur, nous ne sommes pas anéantis : ses tendresses ne sont pas épuisées. Elles se renouvellent chaque matin. Grande est ta fidélité !* » **Lamentations 3:22-23** Le livre se termine sur une prière humble, qui demande à Dieu de faire revenir son peuple vers lui.
 
 ## La place dans la Bible
 

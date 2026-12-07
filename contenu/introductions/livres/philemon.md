@@ -26,7 +26,7 @@ C’est une lettre privée, un billet de recommandation d’une grande délicate
 
 ## Les grands thèmes
 
-La foi change les relations entre les personnes. Paul demande à Philémon d’accueillir Onésime comme un frère : « *non plus comme un esclave, mais bien mieux qu’un esclave : comme un frère bien-aimé. S’il l’est tellement pour moi, combien plus le sera-t-il pour toi, et selon la chair et dans le Seigneur.* » **Philémon 1:16** Il ne commande pas, il fait appel à l’amour, et laisse Philémon libre de faire plus encore qu’il ne lui demande.
+La foi change les relations entre les personnes. Paul demande à Philémon d’accueillir Onésime comme un frère : « *non plus comme un esclave, mais bien mieux qu’un esclave : comme un frère bien-aimé. Il l’est tout particulièrement pour moi ; combien plus le sera-t-il pour toi, dans la chair comme dans le Seigneur.* » **Philémon 1:16** Il ne commande pas, il fait appel à l’amour, et laisse Philémon libre de faire plus encore qu’il ne lui demande.
 
 ## La place dans la Bible
 

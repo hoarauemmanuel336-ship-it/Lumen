@@ -33,7 +33,7 @@ C’est un Évangile, le récit de la vie, de l’enseignement, de la mort et de
 
 Jésus est le Messie, fils de David et fils d’Abraham, l’Emmanuel, « Dieu avec nous ». Il est le nouveau Moïse, qui donne la Loi nouvelle sur la montagne, et il ne vient pas abolir la Loi, mais l’accomplir : « *Ne pensez pas que je sois venu abolir la Loi ou les Prophètes : je ne suis pas venu les abolir, mais les accomplir.* » **Matthieu 5:17**
 
-Le Royaume des cieux est au cœur de sa prédication. Matthieu est aussi l’Évangile de l’Église : c’est le seul qui emploie ce mot, quand Jésus le confie à Pierre : « *Et moi, je te le dis : tu es Pierre, et sur cette pierre je bâtirai mon Église ; et les portes du séjour des morts ne l’emporteront pas sur elle.* » **Matthieu 16:18** L’Évangile se termine par l’envoi des Apôtres vers toutes les nations, avec la promesse de sa présence : « *apprenez-leur à garder tout ce que je vous ai commandé. Et moi, je suis avec vous tous les jours, jusqu’à la fin du monde.* » **Matthieu 28:20**
+Le Royaume des cieux est au cœur de sa prédication. Matthieu est aussi l’Évangile de l’Église : c’est le seul qui emploie ce mot, quand Jésus le confie à Pierre : « *Et moi, je te le dis : tu es Pierre, et sur cette pierre je bâtirai mon Église ; et les portes du séjour des morts ne l’emporteront pas sur elle.* » **Matthieu 16:18** L’Évangile se termine par l’envoi des Apôtres vers toutes les nations, avec la promesse de sa présence : « *apprenez-leur à garder tout ce que je vous ai commandé. Et voici que je suis avec vous tous les jours, jusqu’à la fin du monde.”* » **Matthieu 28:20**
 
 ## La place dans la Bible
 

@@ -29,7 +29,7 @@ Le livre est construit comme un drame. Un prologue et un épilogue en prose raco
 
 La souffrance du juste est un mystère. Les amis de Job défendent l’idée reçue : s’il souffre, c’est qu’il a péché. Job refuse cette explication, crie son innocence et en appelle à Dieu. Au début de ses épreuves, il garde pourtant la confiance : « *Il dit : “Nu je suis sorti du ventre de ma mère, et nu j’y retournerai. Le Seigneur a donné, le Seigneur a repris ; il en a été comme il a plu au Seigneur : que le nom du Seigneur soit béni !”* » **Job 1:21**
 
-Dieu ne donne pas d’explication. Il montre à Job la grandeur et le mystère de la création, et Job comprend que la sagesse de Dieu dépasse la sienne. À la fin, Dieu donne raison à Job contre ses amis, car il a parlé de lui avec droiture. Au milieu de sa détresse, Job exprime une espérance que l’Église a lue comme une annonce de la résurrection : « *Mais je sais, moi, que mon Rédempteur est vivant, et qu’en dernier il se dressera sur la poussière.* » **Job 19:25**
+Dieu ne donne pas d’explication. Il montre à Job la grandeur et le mystère de la création, et Job comprend que la sagesse de Dieu dépasse la sienne. À la fin, Dieu donne raison à Job contre ses amis, car il a parlé de lui avec droiture. Au milieu de sa détresse, Job exprime une espérance que l’Église a lue comme une annonce de la résurrection : « *Mais je sais, moi, que mon Rédempteur est vivant, et que, le dernier, il se lèvera sur la poussière.* » **Job 19:25**
 
 ## La place dans la Bible
 

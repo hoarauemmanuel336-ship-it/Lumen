@@ -26,7 +26,7 @@ La première partie rapporte huit visions nocturnes, pleines de symboles (cavali
 
 ## Les grands thèmes
 
-Dieu revient à Jérusalem et y habite au milieu de son peuple. Le Messie annoncé est un roi pauvre et pacifique : « *Tressaille de joie, fille de Sion ! Pousse des cris d’allégresse, fille de Jérusalem ! Voici que ton roi vient à toi : il est juste et victorieux, humble, monté sur un âne, sur un ânon, le petit d’une ânesse.* » **Zacharie 9:9** Le livre parle aussi d’un berger rejeté, vendu pour trente pièces d’argent, et d’un homme transpercé sur qui le peuple se lamentera.
+Dieu revient à Jérusalem et y habite au milieu de son peuple. Le Messie annoncé est un roi pauvre et pacifique : « *Tressaille d’une grande joie, fille de Sion ! Pousse des cris d’allégresse, fille de Jérusalem ! Voici que ton roi vient à toi : il est juste et victorieux, humble et monté sur un âne, et sur un ânon, le petit d’une ânesse.* » **Zacharie 9:9** Le livre parle aussi d’un berger rejeté, vendu pour trente pièces d’argent, et d’un homme transpercé sur qui le peuple se lamentera.
 
 ## La place dans la Bible
 

@@ -27,7 +27,7 @@ C’est un récit historique très réaliste. Le narrateur raconte les victoires
 
 ## Les grands thèmes
 
-Au centre du livre se trouve la promesse que Dieu fait à David par le prophète Natan : il lui bâtira une « maison », une dynastie, qui durera toujours. « *Quand tes jours seront accomplis et que tu reposeras avec tes pères, j’élèverai ta descendance après toi, celui qui sortira de tes entrailles, et j’affermirai sa royauté. C’est lui qui bâtira une maison à mon nom, et j’affermirai pour toujours le trône de son royaume.* » **2 Samuel 7:12-13**
+Au centre du livre se trouve la promesse que Dieu fait à David par le prophète Natan : il lui bâtira une « maison », une dynastie, qui durera toujours. « *Quand tes jours seront accomplis et que tu reposeras avec tes pères, je susciterai ta descendance après toi, celui qui sortira de tes entrailles, et j’affermirai sa royauté. C’est lui qui bâtira une maison pour mon nom, et j’affermirai pour toujours le trône de son royaume.* » **2 Samuel 7:12-13**
 
 Le second thème est le péché et le pardon. David, l’élu de Dieu, commet l’adultère et fait tuer un innocent. Quand Natan le met devant sa faute, il ne se défend pas : « *David dit à Natan : “J’ai péché contre le Seigneur.” Natan répondit à David : Le Seigneur, de son côté, a pardonné ton péché : tu ne mourras pas.* » **2 Samuel 12:13** La tradition rattache à ce moment le Psaume 51, le *Miserere*.
 

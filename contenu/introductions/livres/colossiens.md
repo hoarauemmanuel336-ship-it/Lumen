@@ -26,7 +26,7 @@ C’est une lettre doctrinale et pastorale. Elle s’ouvre sur une hymne au Chri
 
 ## Les grands thèmes
 
-Le Christ est au-dessus de toutes les puissances. Il est l’image de Dieu, en qui tout a été créé : « *Il est l’image du Dieu invisible, le premier-né de toute la création, car en lui tout a été créé, dans les cieux et sur la terre, le visible et l’invisible : Trônes, Souverainetés, Principautés, Puissances. Tout a été créé par lui et pour lui.* » **Colossiens 1:15-16** En lui habite toute la plénitude de la divinité, et le chrétien n’a besoin de rien d’autre.
+Le Christ est au-dessus de toutes les puissances. Il est l’image de Dieu, en qui tout a été créé : « *Il est l’image du Dieu invisible, le Premier-né de toute créature, car en lui tout a été créé, dans les cieux et sur la terre, le visible et l’invisible, trônes et souverainetés, principautés et autorités. Tout a été créé par lui et pour lui.* » **Colossiens 1:15-16** En lui habite toute la plénitude de la divinité, et le chrétien n’a besoin de rien d’autre.
 
 Par le baptême, le chrétien est ressuscité avec le Christ, et sa vie est désormais cachée avec lui en Dieu. Il est appelé à revêtir l’homme nouveau, fait de bonté, d’humilité et de pardon.
 

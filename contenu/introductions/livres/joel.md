@@ -25,7 +25,7 @@ C’est un livre court, en poésie, qui passe de la description de la catastroph
 
 ## Les grands thèmes
 
-Joël appelle à une conversion intérieure : « *Déchirez vos cœurs et non vos vêtements, et revenez au Seigneur votre Dieu ; car il est bienveillant et compatissant, lent à la colère et riche en amour, et il renonce au malheur qu’il annonce.* » **Joël 2:13** Le jour du Seigneur, que le peuple redoute, deviendra un jour de salut pour ceux qui reviennent à lui. Dieu promet alors de répandre son Esprit sur tous : « *Après cela, je répandrai mon Esprit sur toute chair : vos fils et vos filles prophétiseront, vos anciens auront des songes, vos jeunes gens auront des visions.* » **Joël 3:1**
+Joël appelle à une conversion intérieure : « *Déchirez vos cœurs et non vos vêtements, et revenez au Seigneur votre Dieu ; car il est plein de tendresse et de bienveillance, lent à la colère, riche en amour fidèle, et il renonce au malheur.* » **Joël 2:13** Le jour du Seigneur, que le peuple redoute, deviendra un jour de salut pour ceux qui reviennent à lui. Dieu promet alors de répandre son Esprit sur tous : « *Après cela, je répandrai mon Esprit sur tout être de chair : vos fils et vos filles prophétiseront, vos anciens auront des songes, vos jeunes gens auront des visions.* » **Joël 3:1**
 
 ## La place dans la Bible
 

@@ -16,7 +16,7 @@ Près d’un siècle après le premier retour d’exil, Jérusalem est encore en
 
 ## Le genre littéraire
 
-C’est un récit historique, en grande partie autobiographique. Néhémie y raconte ses actes, ses difficultés, et prie souvent en quelques mots au milieu de l’action, jusqu’à la dernière ligne : « *et je réglai l’offrande du bois aux dates fixées, ainsi que les premiers produits. Souviens-toi de moi, mon Dieu : fais-moi grâce !* » **Néhémie 13:31** Le livre contient aussi de longues listes de noms, une grande prière de pénitence et un engagement solennel du peuple.
+C’est un récit historique, en grande partie autobiographique. Néhémie y raconte ses actes, ses difficultés, et prie souvent en quelques mots au milieu de l’action, jusqu’à la dernière ligne : « *et je réglai l’offrande du bois aux dates fixées, ainsi que les premiers produits. Souviens-toi en ma faveur, mon Dieu !* » **Néhémie 13:31** Le livre contient aussi de longues listes de noms, une grande prière de pénitence et un engagement solennel du peuple.
 
 ## Le plan
 
@@ -26,7 +26,7 @@ C’est un récit historique, en grande partie autobiographique. Néhémie y rac
 
 ## Les grands thèmes
 
-La reconstruction est à la fois matérielle et spirituelle. Les murailles sont relevées en cinquante-deux jours, les ouvriers travaillant d’une main et tenant leur arme de l’autre. Puis le peuple se rassemble pour écouter la Loi, lue et expliquée par Esdras. En entendant la Parole, il pleure, et Néhémie l’invite à la joie : « *Néhémie ajouta : “Allez, mangez des viandes savoureuses, buvez des boissons douces, et envoyez des parts à qui n’a rien préparé, car ce jour est saint pour notre Seigneur. Ne vous affligez pas : la joie du Seigneur est votre force !”* » **Néhémie 8:10**
+La reconstruction est à la fois matérielle et spirituelle. Les murailles sont relevées en cinquante-deux jours, les ouvriers travaillant d’une main et tenant leur arme de l’autre. Puis le peuple se rassemble pour écouter la Loi, lue et expliquée par Esdras. En entendant la Parole, il pleure, et Néhémie l’invite à la joie : « *Il leur dit encore : “Allez, mangez des viandes savoureuses, buvez des boissons douces, et envoyez des parts à qui n’a rien préparé, car ce jour est saint pour notre Seigneur. Ne vous affligez pas : la joie du Seigneur est votre force !”* » **Néhémie 8:10**
 
 Le livre montre aussi un homme d’action qui prie : chaque décision de Néhémie est portée par la prière et par la confiance que Dieu est avec lui.
 

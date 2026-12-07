@@ -32,4 +32,4 @@ C’est aussi dans ce livre que se trouve la bénédiction que les prêtres pron
 
 ## La place dans la Bible
 
-Le Nouveau Testament relit ces récits comme un avertissement pour les chrétiens, qui marchent eux aussi vers la Terre promise du ciel. Jésus annonce sa croix à partir du serpent de bronze que Moïse éleva au désert pour guérir ceux qui le regardaient : « *Comme Moïse a élevé le serpent dans le désert, ainsi faut-il que le Fils de l’homme soit élevé, afin que tout homme qui croit en lui ait la vie éternelle.* » **Jean 3:14-15** L’oracle de Balaam sur l’étoile qui se lève de Jacob a été lu par la tradition comme une annonce du Messie.
+Le Nouveau Testament relit ces récits comme un avertissement pour les chrétiens, qui marchent eux aussi vers la Terre promise du ciel. Jésus annonce sa croix à partir du serpent de bronze que Moïse éleva au désert pour guérir ceux qui le regardaient : « *Comme Moïse a élevé le serpent dans le désert, ainsi faut-il que le Fils de l’homme soit élevé, afin que quiconque croit ait en lui la vie éternelle.* » **Jean 3:14-15** L’oracle de Balaam sur l’étoile qui se lève de Jacob a été lu par la tradition comme une annonce du Messie.

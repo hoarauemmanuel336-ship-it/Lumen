@@ -20,10 +20,12 @@ C’est un récit édifiant, plein de rebondissements et de renversements : le 
 
 ## Le plan
 
-- Chapitres 1 et 2 : la reine Vasthi répudiée, Esther choisie comme reine, Mardochée déjoue un complot.
-- Chapitres 3 à 5 : le décret d’extermination obtenu par Aman, le deuil des Juifs, Esther devant le roi.
-- Chapitres 6 à 10 : Mardochée honoré, la chute d’Aman, le décret en faveur des Juifs et l’institution des Pourim.
-- Chapitres 10 à 16 : les additions grecques (le songe de Mardochée et son explication, les deux édits du roi, les prières de Mardochée et d’Esther), rassemblées à la fin du livre.
+- Chapitre 1 : le songe de Mardochée, le festin du roi, la reine Vasthi répudiée.
+- Chapitre 2 : Esther choisie comme reine, Mardochée déjoue un complot.
+- Chapitres 3 à 5 : le décret d’extermination obtenu par Aman, le deuil des Juifs, les prières de Mardochée et d’Esther, Esther devant le roi.
+- Chapitres 6 à 10 : Mardochée honoré, la chute d’Aman, le décret en faveur des Juifs, l’institution des Pourim et l’explication du songe.
+
+Les additions grecques se lisent à leur place dans le récit. Elles portent une lettre à la suite du numéro du verset hébreu qui les précède : la prière d’Esther commence ainsi en Esther 4:17k. C’est la numérotation de la Bible liturgique.
 
 ## Les grands thèmes
 

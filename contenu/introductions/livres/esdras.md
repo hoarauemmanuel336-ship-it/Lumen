@@ -28,7 +28,7 @@ C’est un récit historique fait de pièces variées : récits, listes de noms
 
 Dieu conduit l’histoire, même par des rois païens : c’est lui qui inspire à Cyrus de libérer son peuple. Le retour d’exil est vécu comme un nouvel Exode.
 
-La communauté se reconstruit autour du Temple et de la Loi. Esdras est l’homme de la Parole : « *Car Esdras avait mis tout son cœur à étudier la loi du Seigneur, à la pratiquer, et à enseigner en Israël les préceptes et les règles.* » **Esdras 7:10** La rupture des mariages avec des étrangères, demandée à la fin du livre, choque le lecteur moderne ; elle se comprend comme une mesure de survie pour une petite communauté menacée de perdre sa foi au milieu des cultes païens.
+La communauté se reconstruit autour du Temple et de la Loi. Esdras est l’homme de la Parole : « *Car Esdras avait mis tout son cœur à étudier la Loi du Seigneur, à la pratiquer, et à enseigner en Israël les lois et les règles.* » **Esdras 7:10** La rupture des mariages avec des étrangères, demandée à la fin du livre, choque le lecteur moderne ; elle se comprend comme une mesure de survie pour une petite communauté menacée de perdre sa foi au milieu des cultes païens.
 
 ## La place dans la Bible
 

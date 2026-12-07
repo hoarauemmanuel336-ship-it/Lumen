@@ -27,9 +27,9 @@ L’auteur dit lui-même ce qu’il a écrit : « *Je vous en prie, frères, a
 
 ## Les grands thèmes
 
-Le Christ est le Fils, par qui Dieu a parlé de façon définitive : « *Après avoir, bien des fois et de bien des manières, parlé autrefois à nos pères par les prophètes, Dieu, en ces jours qui sont les derniers, nous a parlé par le Fils, qu’il a établi héritier de toutes choses et par qui il a aussi créé les mondes.* » **Hébreux 1:1-2**
+Le Christ est le Fils, par qui Dieu a parlé de façon définitive : « *Bien des fois et de bien des manières, Dieu a parlé autrefois à nos pères par les prophètes ; en ces jours qui sont les derniers, il nous a parlé par le Fils, qu’il a établi héritier de toutes choses et par qui il a aussi créé les mondes.* » **Hébreux 1:1-2**
 
-Il est aussi le grand prêtre de la nouvelle Alliance, qui s’est offert une fois pour toutes, et qui comprend nos faiblesses parce qu’il a été éprouvé en tout comme nous, sauf le péché. Le chapitre 11 fait défiler les témoins de la foi, d’Abel aux martyrs, et définit la foi : « *Or la foi est la garantie des biens qu’on espère, la preuve des réalités qu’on ne voit pas.* » **Hébreux 11:1**
+Il est aussi le grand prêtre de la nouvelle Alliance, qui s’est offert une fois pour toutes, et qui comprend nos faiblesses parce qu’il a été éprouvé en tout comme nous, sauf le péché. Le chapitre 11 fait défiler les témoins de la foi, d’Abel aux martyrs, et définit la foi : « *Or la foi est la garantie des biens que l’on espère, la preuve des réalités que l’on ne voit pas.* » **Hébreux 11:1**
 
 ## La place dans la Bible
 

@@ -26,10 +26,10 @@ Le livre alterne des oracles de menace et des oracles d’espérance, en poésie
 
 ## Les grands thèmes
 
-Michée résume ce que Dieu attend de l’homme en une phrase célèbre : « *On te l’a fait connaître, ô homme, ce qui est bien, ce que le Seigneur attend de toi : rien d’autre que pratiquer la justice, aimer la bonté, et marcher humblement avec ton Dieu.* » **Michée 6:8**
+Michée résume ce que Dieu attend de l’homme en une phrase célèbre : « *On te l’a fait connaître, ô homme, ce qui est bien, ce que le Seigneur attend de toi : rien d’autre que pratiquer le droit, aimer la bonté, et marcher humblement avec ton Dieu.* » **Michée 6:8**
 
 Il annonce qu’un chef sortira d’un petit village, Bethléem, et qu’il fera paître son peuple par la force du Seigneur. Le livre se termine sur le pardon de Dieu, qui jette au fond de la mer tous les péchés de son peuple.
 
 ## La place dans la Bible
 
-Quand les mages demandent où doit naître le roi des Juifs, les prêtres et les scribes répondent en citant Michée : « *Et toi, Bethléem Éphrata, trop petite pour compter parmi les clans de Juda, c’est de toi que sortira pour moi celui qui doit gouverner Israël ; ses origines remontent aux temps anciens, aux jours d’éternité.* » **Michée 5:1** L’Église lit ce passage pendant l’Avent. Le procès du chapitre 6 a inspiré les impropères que l’Église chante le Vendredi saint : « *Mon peuple, que t’ai-je fait ? En quoi t’ai-je lassé ? Réponds-moi.* » **Michée 6:3**
+Quand les mages demandent où doit naître le roi des Juifs, les prêtres et les scribes répondent en citant Michée : « *Et toi, Bethléem Éphrata, si petite parmi les clans de Juda, c’est de toi que sortira pour moi celui qui doit gouverner Israël ; ses origines remontent aux temps anciens, aux jours d’éternité.* » **Michée 5:1** L’Église lit ce passage pendant l’Avent. Le procès du chapitre 6 a inspiré les impropères que l’Église chante le Vendredi saint : « *Mon peuple, que t’ai-je fait ? En quoi t’ai-je lassé ? Réponds-moi.* » **Michée 6:3**

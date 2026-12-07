@@ -26,7 +26,7 @@ Le livre a deux visages. Les chapitres 1 à 6 sont des récits édifiants : les
 
 ## Les grands thèmes
 
-Dieu est le maître de l’histoire : il élève et renverse les rois, et il donnera le règne à ses saints. Dans la vision du chapitre 7, Daniel voit venir sur les nuées du ciel une figure mystérieuse : « *Je regardais, dans mes visions nocturnes : voici, sur les nuées du ciel, venait quelqu’un comme un fils d’homme ; il s’avança jusqu’à l’Ancien des jours, et on le fit approcher devant lui. À lui furent donnés la domination, la gloire et la royauté ; tous les peuples, nations et langues le servirent. Sa domination est une domination éternelle, qui ne passera pas, et son règne ne sera jamais détruit.* » **Daniel 7:13-14**
+Dieu est le maître de l’histoire : il élève et renverse les rois, et il donnera le règne à ses saints. Dans la vision du chapitre 7, Daniel voit venir sur les nuées du ciel une figure mystérieuse : « *Je regardais, dans mes visions nocturnes : voici que venait, avec les nuées du ciel, comme un Fils d’homme ; il s’avança jusqu’à l’Ancien des jours, et on le fit approcher devant lui. À lui furent donnés la domination, la gloire et la royauté ; tous les peuples, nations et langues le serviront. Sa domination est une domination éternelle, qui ne passera pas, et son royaume ne sera jamais détruit.* » **Daniel 7:13-14**
 
 Le livre contient aussi l’une des affirmations les plus claires de l’Ancien Testament sur la résurrection des morts, au chapitre 12. Il invite à la fidélité jusqu’au martyre, avec la certitude que Dieu sauve les siens.
 

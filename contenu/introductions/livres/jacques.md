@@ -31,7 +31,7 @@ La lettre passe d’un thème à l’autre sans plan rigoureux.
 
 La foi se vérifie dans les actes : « *De même la foi : si elle n’a pas d’œuvres, elle est morte en elle-même.* » **Jacques 2:17** Jacques n’oppose pas les œuvres à la foi : il montre qu’une foi vivante se traduit par l’amour du prochain, surtout des pauvres.
 
-La lettre insiste sur la maîtrise de la parole, sur l’humilité et sur la prière. Elle donne le fondement de l’onction des malades : « *L’un de vous est-il malade ? Qu’il appelle les prêtres de l’Église, et qu’ils prient sur lui, après l’avoir oint d’huile au nom du Seigneur.* » **Jacques 5:14**
+La lettre insiste sur la maîtrise de la parole, sur l’humilité et sur la prière. Elle donne le fondement de l’onction des malades : « *L’un de vous est-il malade ? Qu’il appelle les Anciens de l’Église, et qu’ils prient sur lui après lui avoir fait une onction d’huile au nom du Seigneur.* » **Jacques 5:14**
 
 ## La place dans la Bible
 

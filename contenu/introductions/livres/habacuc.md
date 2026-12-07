@@ -26,7 +26,7 @@ Le livre est original : au lieu de parler au nom de Dieu au peuple, le prophèt
 
 ## Les grands thèmes
 
-Habacuc ose demander à Dieu pourquoi il laisse faire le mal. La réponse de Dieu est un appel à la confiance et à la patience : « *Celui dont le cœur se gonfle n’est pas dans le droit chemin ; mais le juste vivra par sa foi.* » **Habacuc 2:4** Le livre se termine sur une confiance totale, même quand tout manque : « *Même si le figuier ne fleurit plus, si la vigne ne donne plus rien, si le fruit de l’olivier déçoit, si les champs ne produisent plus de nourriture, si les brebis disparaissent de l’enclos et s’il n’y a plus de bœufs dans les étables, moi, je veux exulter dans le Seigneur, tressaillir de joie dans le Dieu de mon salut.* » **Habacuc 3:17-18**
+Habacuc ose demander à Dieu pourquoi il laisse faire le mal. La réponse de Dieu est un appel à la confiance et à la patience : « *Voici l’homme enflé d’orgueil : il n’a pas l’âme droite. Mais le juste vivra par sa foi.* » **Habacuc 2:4** Le livre se termine sur une confiance totale, même quand tout manque : « *Même si le figuier ne fleurit plus, si la vigne ne donne plus rien, si le fruit de l’olivier déçoit, si les champs ne produisent plus de nourriture, si les brebis disparaissent de l’enclos et s’il n’y a plus de bœufs dans les étables, moi, je veux exulter dans le Seigneur, tressaillir de joie dans le Dieu de mon salut.* » **Habacuc 3:17-18**
 
 ## La place dans la Bible
 

@@ -25,9 +25,9 @@ C’est une lettre d’affection et d’encouragement, simple et chaleureuse. Pa
 
 ## Les grands thèmes
 
-La foi, l’espérance et la charité apparaissent déjà ensemble dans ce premier écrit chrétien. Paul répond à l’inquiétude au sujet des défunts : ceux qui sont morts dans le Christ ressusciteront, et tous seront avec le Seigneur à sa venue. Il ne faut donc pas être tristes comme ceux qui n’ont pas d’espérance : « *Car si nous croyons que Jésus est mort et ressuscité, croyons aussi que Dieu, par Jésus, ramènera avec lui ceux qui se sont endormis en lui.* » **1 Thessaloniciens 4:14**
+La foi, l’espérance et la charité apparaissent déjà ensemble dans ce premier écrit chrétien. Paul répond à l’inquiétude au sujet des défunts : ceux qui sont morts dans le Christ ressusciteront, et tous seront avec le Seigneur à sa venue. Il ne faut donc pas être tristes comme ceux qui n’ont pas d’espérance : « *Car si nous croyons que Jésus est mort et qu’il est ressuscité, de même ceux qui se sont endormis, Dieu, par Jésus, les emmènera avec lui.* » **1 Thessaloniciens 4:14**
 
-En attendant ce jour, dont personne ne connaît la date, les chrétiens sont appelés à vivre dans la sainteté, la vigilance et la prière : « *Soyez toujours dans la joie. Priez sans cesse. Rendez grâce en toute circonstance, car c’est là ce que Dieu veut pour vous dans le Christ Jésus.* » **1 Thessaloniciens 5:16-18**
+En attendant ce jour, dont personne ne connaît la date, les chrétiens sont appelés à vivre dans la sainteté, la vigilance et la prière : « *Soyez toujours dans la joie. Priez sans relâche. Rendez grâce en toute circonstance, car c’est là ce que Dieu veut pour vous dans le Christ Jésus.* » **1 Thessaloniciens 5:16-18**
 
 ## La place dans la Bible
 

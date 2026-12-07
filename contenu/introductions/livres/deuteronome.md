@@ -28,7 +28,7 @@ C’est un livre de discours, écrit dans un style chaleureux et pressant, qui r
 
 ## Les grands thèmes
 
-Le Deutéronome fait de l’amour le cœur de la Loi. Les Juifs récitent chaque jour cette prière, le *Shema*, du premier mot hébreu, « Écoute » : « *Écoute, Israël : le Seigneur, notre Dieu, est le seul Seigneur. Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force.* » **Deutéronome 6:4-5**
+Le Deutéronome fait de l’amour le cœur de la Loi. Les Juifs récitent chaque jour cette prière, le *Shema*, du premier mot hébreu, « Écoute » : « *Écoute, Israël : le Seigneur notre Dieu est l’unique Seigneur. Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force.* » **Deutéronome 6:4-5**
 
 Un seul Dieu, un seul peuple, un seul sanctuaire : le livre demande que le culte soit réservé au lieu que Dieu choisira, qui sera Jérusalem. L’Alliance place le peuple devant un choix, et Dieu l’appelle à choisir la vie : « *Je prends aujourd’hui à témoin contre vous le ciel et la terre : j’ai mis devant toi la vie et la mort, la bénédiction et la malédiction. Choisis donc la vie, afin que tu vives, toi et ta descendance,* » **Deutéronome 30:19**
 

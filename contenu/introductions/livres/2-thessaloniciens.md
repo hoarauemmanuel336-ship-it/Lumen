@@ -26,9 +26,9 @@ C’est une lettre courte, qui corrige et encourage. Elle contient un passage de
 
 ## Les grands thèmes
 
-Le retour du Christ est certain, mais il ne faut pas se laisser troubler par ceux qui en annoncent la date. Il sera précédé d’une grande apostasie et de la venue d’un adversaire, que le Seigneur détruira : « *Que personne ne vous égare d’aucune façon. Car il faut d’abord que vienne l’apostasie et que se révèle l’homme de l’iniquité, le fils de la perdition,* » **2 Thessaloniciens 2:3**
+Le retour du Christ est certain, mais il ne faut pas se laisser troubler par ceux qui en annoncent la date. Il sera précédé d’une grande apostasie et de la venue d’un adversaire, que le Seigneur détruira : « *Que personne ne vous trompe d’aucune façon. Car il faut d’abord que vienne l’apostasie et que se révèle l’homme de l’iniquité, celui qui va à sa perte,* » **2 Thessaloniciens 2:3**
 
-En attendant, il faut persévérer, rester fermes dans l’enseignement reçu et travailler. Paul rappelle la règle qu’il donnait déjà de vive voix : « *Et quand nous étions chez vous, nous vous donnions cette règle : si quelqu’un ne veut pas travailler, qu’il ne mange pas non plus.* » **2 Thessaloniciens 3:10**
+En attendant, il faut persévérer, rester fermes dans l’enseignement reçu et travailler. Paul rappelle la règle qu’il donnait déjà de vive voix : « *En effet, quand nous étions chez vous, nous vous donnions cet ordre : si quelqu’un ne veut pas travailler, qu’il ne mange pas non plus.* » **2 Thessaloniciens 3:10**
 
 ## La place dans la Bible
 

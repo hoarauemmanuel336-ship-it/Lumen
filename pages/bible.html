@@ -2042,7 +2042,12 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   function corpsVerset(v, text, frags, coupes, vers){
     /* le chiffre a sa propre boîte (.vnn) : c'est elle qui porte le filet
        d'une note */
-    var sup = '<sup class="vn"><span class="vnn">' + v + '</span></sup>';
+    /* Un verset qui s'ouvre sur un passage de la Septante placé avant le
+       texte hébreu (Esther 1:1, précédé du songe de Mardochée, 1:1a à 1:1r)
+       commence par le petit numéro de ce passage : le grand numéro se tait,
+       et le texte hébreu porte son propre petit « 1 » plus loin. La boîte du
+       numéro reste, pour la marque des notes. */
+    var sup = '<sup class="vn' + (text.charAt(0) === '\u2060' ? ' vn-sous' : '') + '"><span class="vnn">' + v + '</span></sup>';
     /* La prose reste un flux : aucun bloc, le verset se coule dans le
        paragraphe. Les vers, eux, passent toujours par une ligne, même quand
        ils n'ont pas été coupés : c'est ce qui aligne leur premier mot sur
@@ -3278,10 +3283,14 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       for (var i = 0; i < d.chapitres.length; i++) if (d.chapitres[i].n === n) { ch = d.chapitres[i]; break; }
       if (!ch) return vueChapitres(slug);
       var ps = (slug === 'psaumes');
-      var nomCh = ps ? 'Psaume\u00a0' + n : esc(inf.nom) + (inf.nch > 1 ? '\u00a0' + n : '');
+      /* Les psaumes portent le numéro hébreu, celui de la Bible ; le numéro de
+         la Bible grecque, que la liturgie annonce souvent, suit entre
+         parenthèses quand il diffère (ch.grec, posé dans les données), plus petit,
+         d'un seul tenant. */
+      var nomCh = ps ? 'Psaume\u00a0' + n + (ch.grec ? '<span class="ps-grec">(' + esc(ch.grec).replace('-', '\u2011') + ')</span>' : '') : esc(inf.nom) + (inf.nch > 1 ? '\u00a0' + n : '');
       /* le dernier chapitre ouvert, pour « Reprendre » en tête de la liste */
       try { localStorage.setItem('lv_bible_lu', JSON.stringify({ s: slug, n: n, t: ps ? 'Psaume ' + n : inf.nom + (inf.nch > 1 ? ' ' + n : '') })); } catch(e){}
-      document.title = nomCh + ' · La Sainte Bible · Lumen Veritatis';
+      document.title = nomCh.replace(/<[^>]+>/g, function(t){ return t.charAt(1) === '/' ? '' : ' '; }) + ' · La Sainte Bible · Lumen Veritatis';
       var h = '<div class="lecture-col">' +
               '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">' + nomCh + '</h2>' + icTrad() + '</span>' +
               '<span class="signet-btn" id="signet-btn" role="button" tabindex="0">' + RUBAN + '</span></div>';
@@ -3295,6 +3304,14 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
          paragraphe pour la première et on le referme avant les seconds. */
       var ouvert = false;
       var ferme = function(){ if (ouvert) { h += '</p>'; ouvert = false; } };
+      /* Un prologue qui n'est pas un verset (celui du traducteur du Siracide)
+         se lit en tête du chapitre 1, sous son titre, avec ses lignes
+         numérotées en petit comme dans les éditions. Il n'est pas un verset :
+         ni note, ni surlignage, ni signet ne s'y posent. */
+      if (ch.prologue && ch.prologue.t) {
+        h += '<div class="ch-sect">' + esc(ch.prologue.titre || 'Prologue') + '</div>'
+           + '<p class="par prologue">' + esc(ch.prologue.t).replace(/\u2060(\d+[a-z]*)\u2060/g, '<sup class="vsub">\u2060$1\u2060</sup>') + '</p>';
+      }
       ch.versets.forEach(function(v){
         if (secT[v.v]) { ferme(); h += '<div class="ch-sect">' + esc(secT[v.v]) + '</div>'; }
         if (v.p) {

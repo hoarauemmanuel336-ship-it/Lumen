@@ -28,7 +28,7 @@ Le livre mêle des oracles en poésie, des sermons en prose, des récits biograp
 
 ## Les grands thèmes
 
-Jérémie est le prophète de la fidélité dans l’épreuve. Dieu l’a choisi avant même sa naissance : « *“Avant de te former dans le ventre de ta mère, je te connaissais ; avant que tu sortes de son sein, je t’ai consacré : je fais de toi un prophète pour les nations.”* » **Jérémie 1:5** Sa mission lui coûte la solitude, le rejet et la persécution, et il le dit à Dieu sans détour.
+Jérémie est le prophète de la fidélité dans l’épreuve. Dieu l’a choisi avant même sa naissance : « *“Avant de te former dans le ventre de ta mère, je te connaissais ; avant que tu sortes de son sein, je t’ai consacré : je t’ai établi prophète pour les nations.”* » **Jérémie 1:5** Sa mission lui coûte la solitude, le rejet et la persécution, et il le dit à Dieu sans détour.
 
 Il appelle à une religion du cœur, plus profonde que les rites et que la confiance aveugle dans le Temple. Au milieu de la catastrophe, il annonce une nouvelle Alliance, où Dieu écrira sa loi dans les cœurs et pardonnera les péchés.
 

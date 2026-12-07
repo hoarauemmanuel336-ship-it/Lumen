@@ -157,6 +157,8 @@ html body .ch-texte sup.vn{
   color:var(--h-or);
 }
 html body .ch-texte sup.vsub{font-family:var(--h-ui);font-size:9.5px;font-weight:600;color:var(--h-or)}
+html body .ch-texte sup.vn-sous .vnn{display:none}
+html body .ch-titre .ps-grec{white-space:nowrap;font-size:.6em;opacity:.6;margin-left:.3em}
 /* en vers, le numéro pend dans la marge, même quand le verset porte une
    note (la marque le remettrait sinon dans le flux et décalerait la
    première ligne). Il se cale à droite de la marge, à un souffle du

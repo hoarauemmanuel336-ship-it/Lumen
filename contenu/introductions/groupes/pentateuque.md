@@ -16,6 +16,6 @@ Les premiers chapitres de la Genèse disent la vérité sur Dieu, le monde et l�
 
 ## La lecture chrétienne
 
-Pour l’Église, le Pentateuque prépare le Christ. La promesse faite à Abraham trouve en lui son accomplissement, la Pâque d’Égypte annonce sa Pâque, la manne annonce l’Eucharistie, et l’Alliance du Sinaï prépare la nouvelle Alliance scellée dans son sang. Jésus le dit lui-même à ses disciples après sa résurrection : « *Puis il leur dit : “Voilà ce que je vous disais quand j’étais encore avec vous : il fallait que s’accomplisse tout ce qui est écrit de moi dans la loi de Moïse, les prophètes et les psaumes.”* » **Luc 24:44**
+Pour l’Église, le Pentateuque prépare le Christ. La promesse faite à Abraham trouve en lui son accomplissement, la Pâque d’Égypte annonce sa Pâque, la manne annonce l’Eucharistie, et l’Alliance du Sinaï prépare la nouvelle Alliance scellée dans son sang. Jésus le dit lui-même à ses disciples après sa résurrection : « *Puis il leur dit : “Voici les paroles que je vous ai dites quand j’étais encore avec vous : il faut que s’accomplisse tout ce qui a été écrit de moi dans la Loi de Moïse, les Prophètes et les Psaumes.”* » **Luc 24:44**
 
 Le Christ ne supprime pas la Loi. Il la porte à son achèvement, et le commandement d’aimer Dieu et le prochain, qui vient du Deutéronome et du Lévitique, en devient la clé.

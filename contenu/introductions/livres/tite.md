@@ -26,7 +26,7 @@ C’est une courte lettre d’instructions pastorales, proche de la première le
 
 ## Les grands thèmes
 
-La grâce de Dieu, apparue en Jésus Christ, apprend à vivre dans la droiture et la piété, dans l’attente de sa venue. Le salut est un don reçu dans le baptême : « *il nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde, par le bain de la nouvelle naissance et le renouvellement de l’Esprit Saint,* » **Tite 3:5**
+La grâce de Dieu, apparue en Jésus Christ, apprend à vivre dans la droiture et la piété, dans l’attente de sa venue. Le salut est un don reçu dans le baptême : « *il nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde, par le bain de la nouvelle naissance et du renouvellement dans l’Esprit Saint,* » **Tite 3:5**
 
 ## La place dans la Bible
 

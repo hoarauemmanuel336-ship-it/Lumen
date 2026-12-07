@@ -27,7 +27,7 @@ C’est une nouvelle, un récit court et soigneusement construit, en quatre scè
 
 ## Les grands thèmes
 
-Le livre est celui de la fidélité, en hébreu *hesed*, ce mot qui dit à la fois la bonté, la loyauté et l’amour fidèle. Ruth l’étrangère s’attache à Noémi et à son Dieu par une parole célèbre : « *Ruth répondit : Ne me presse pas de te quitter, de m’écarter de toi. Où tu iras, j’irai ; où tu passeras la nuit, je la passerai ; ton peuple sera mon peuple, et ton Dieu sera mon Dieu.* » **Ruth 1:16**
+Le livre est celui de la fidélité, en hébreu *hesed*, ce mot qui dit à la fois la bonté, la loyauté et l’amour fidèle. Ruth l’étrangère s’attache à Noémi et à son Dieu par une parole célèbre : « *Ruth répondit : “Ne me presse pas de te quitter, de m’en retourner loin de toi. Où tu iras, j’irai ; où tu passeras la nuit, je la passerai ; ton peuple sera mon peuple, et ton Dieu sera mon Dieu.* » **Ruth 1:16**
 
 Booz répond à cette fidélité par la sienne, et Dieu, qu’on ne voit jamais agir de façon éclatante, conduit tout par ces gestes humbles. Le livre montre aussi que l’étrangère qui se confie au Dieu d’Israël est pleinement accueillie dans son peuple.
 

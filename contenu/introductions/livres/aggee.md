@@ -25,7 +25,7 @@ Le livre rassemble quatre courts oracles en prose rythmée, chacun daté, adress
 
 ## Les grands thèmes
 
-Aggée appelle le peuple à remettre Dieu au premier rang. Il le dit sans détour : « *Est-il temps pour vous d’habiter vos maisons lambrissées, quand cette maison-là est en ruines ?* » **Aggée 1:4** Il annonce que le nouveau Temple, plus modeste que celui de Salomon, aura une gloire plus grande encore, et que Dieu y donnera la paix.
+Aggée appelle le peuple à remettre Dieu au premier rang. Il le dit sans détour : « *Est-il temps pour vous d’habiter vos maisons lambrissées, quand cette maison est en ruines ?* » **Aggée 1:4** Il annonce que le nouveau Temple, plus modeste que celui de Salomon, aura une gloire plus grande encore, et que Dieu y donnera la paix.
 
 ## La place dans la Bible
 

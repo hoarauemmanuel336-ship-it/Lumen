@@ -16,4 +16,4 @@ Dès le IIᵉ siècle, saint Irénée de Lyon défend les quatre Évangiles cont
 
 ## Le cœur de l’Écriture
 
-L’Église tient les Évangiles pour le cœur de toute l’Écriture, puisqu’ils sont le témoignage principal sur la vie et l’enseignement du Verbe incarné. À la messe, on se lève pour les écouter. Jean donne lui-même le but de ces livres : « *Mais ceux-là ont été écrits pour que vous croyiez que Jésus est le Christ, le Fils de Dieu, et pour qu’en croyant vous ayez la vie en son nom.* » **Jean 20:31**
+L’Église tient les Évangiles pour le cœur de toute l’Écriture, puisqu’ils sont le témoignage principal sur la vie et l’enseignement du Verbe incarné. À la messe, on se lève pour les écouter. Jean donne lui-même le but de ces livres : « *Mais ceux-ci ont été écrits pour que vous croyiez que Jésus est le Christ, le Fils de Dieu, et pour qu’en croyant vous ayez la vie en son nom.* » **Jean 20:31**

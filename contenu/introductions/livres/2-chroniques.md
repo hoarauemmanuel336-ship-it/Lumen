@@ -25,10 +25,10 @@ C’est la même histoire relue pour enseigner que dans le premier livre. Le Chr
 
 ## Les grands thèmes
 
-Le Temple reste au centre. Le jour de sa dédicace, Dieu répond à la prière de Salomon par une promesse qui vaut pour tous les temps : « *si mon peuple, sur qui mon nom est invoqué, s’humilie, prie, cherche mon visage et se détourne de ses mauvaises voies, alors, du ciel, je l’écouterai, je pardonnerai son péché et je guérirai son pays.* » **2 Chroniques 7:14**
+Le Temple reste au centre. Le jour de sa dédicace, Dieu répond à la prière de Salomon par une promesse qui vaut pour tous les temps : « *si mon peuple, sur qui mon nom est invoqué, s’humilie, prie, cherche mon visage et se détourne de ses mauvais chemins, alors moi, du haut du ciel, je l’écouterai, je pardonnerai son péché et je guérirai son pays.* » **2 Chroniques 7:14**
 
 Le livre insiste sur la conversion. Même le roi Manassé, le plus impie de tous, est pardonné quand il s’humilie devant Dieu. Le dernier mot est un mot d’espérance : l’édit de Cyrus, par lequel le roi de Perse invite les exilés à remonter à Jérusalem pour rebâtir le Temple.
 
 ## La place dans la Bible
 
-Dans la Bible hébraïque, l’Écriture tout entière se termine sur cet appel de Cyrus : « *“Ainsi parle Cyrus, roi de Perse : Le Seigneur, le Dieu du ciel, m’a donné tous les royaumes de la terre, et c’est lui qui m’a chargé de lui bâtir une maison à Jérusalem, en Juda. Qui d’entre vous appartient à son peuple ? Que le Seigneur, son Dieu, soit avec lui, et qu’il monte !”* » **2 Chroniques 36:23** Dans la Bible chrétienne, les Chroniques sont suivies par Esdras et Néhémie, qui racontent ce retour. La prière que la tradition attribue au roi Manassé repentant, conservée dans certains manuscrits grecs, a longtemps été lue dans l’Église comme un modèle de prière pénitente.
+Dans la Bible hébraïque, l’Écriture tout entière se termine sur cet appel de Cyrus : « *“Ainsi parle Cyrus, roi de Perse : « Le Seigneur, le Dieu du ciel, m’a donné tous les royaumes de la terre, et c’est lui qui m’a chargé de lui bâtir une maison à Jérusalem, en Juda. Quiconque, parmi vous, fait partie de son peuple, que le Seigneur, son Dieu, soit avec lui, et qu’il monte ! »”* » **2 Chroniques 36:23** Dans la Bible chrétienne, les Chroniques sont suivies par Esdras et Néhémie, qui racontent ce retour. La prière que la tradition attribue au roi Manassé repentant, conservée dans certains manuscrits grecs, a longtemps été lue dans l’Église comme un modèle de prière pénitente.

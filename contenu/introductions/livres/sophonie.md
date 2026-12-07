@@ -26,7 +26,7 @@ C’est un recueil d’oracles en poésie : menaces contre Juda et les nations,
 
 ## Les grands thèmes
 
-Le jour du Seigneur sera terrible pour les orgueilleux. Dieu gardera un reste, un peuple humble et pauvre, qui cherchera refuge en lui. Le livre se termine sur une invitation à la joie, car Dieu lui-même se réjouit de son peuple : « *Le Seigneur, ton Dieu, est au milieu de toi, un vaillant sauveur ! Il exultera de joie à cause de toi, il se tiendra en silence dans son amour, il dansera pour toi avec des cris de joie.* » **Sophonie 3:17**
+Le jour du Seigneur sera terrible pour les orgueilleux. Dieu gardera un reste, un peuple humble et pauvre, qui cherchera refuge en lui. Le livre se termine sur une invitation à la joie, car Dieu lui-même se réjouit de son peuple : « *Le Seigneur, ton Dieu, est au milieu de toi, un vaillant sauveur ! Il se réjouira de toi avec allégresse, il se tiendra en silence dans son amour, il exultera pour toi avec des cris de joie.* » **Sophonie 3:17**
 
 ## La place dans la Bible
 

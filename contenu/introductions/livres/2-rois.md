@@ -26,7 +26,7 @@ C’est la suite de la même histoire religieuse, avec le même cadre pour chaqu
 
 ## Les grands thèmes
 
-L’histoire est jugée par la fidélité. Les malheurs d’Israël et de Juda viennent de leur infidélité à l’Alliance, malgré les avertissements répétés des prophètes : « *Le Seigneur avait pourtant averti Israël et Juda par tous ses prophètes et tous ses voyants : Revenez de vos voies mauvaises, gardez mes commandements et mes règles, selon toute la loi que j’ai prescrite à vos pères et que je vous ai envoyée par mes serviteurs les prophètes.* » **2 Rois 17:13**
+L’histoire est jugée par la fidélité. Les malheurs d’Israël et de Juda viennent de leur infidélité à l’Alliance, malgré les avertissements répétés des prophètes : « *Le Seigneur avait pourtant averti Israël et Juda par tous ses prophètes et tous ses voyants : “Revenez de vos voies mauvaises, gardez mes commandements et mes lois, selon toute la Loi que j’ai prescrite à vos pères et que je vous ai envoyée par mes serviteurs les prophètes.”* » **2 Rois 17:13**
 
 La parole de Dieu agit dans l’histoire. Les prophètes annoncent, et leurs paroles s’accomplissent. Le livre raconte aussi la découverte du livre de la Loi dans le Temple sous Josias et la grande réforme qui suit. Malgré la catastrophe, la dernière page laisse une lueur : le roi de Babylone libère Joachin, descendant de David, et la promesse faite à David n’est pas éteinte.
 

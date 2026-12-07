@@ -4,7 +4,7 @@ Le livre porte le nom de son auteur, Jésus, fils de Sira, d’où le nom de «�
 
 ## L’auteur
 
-C’est l’un des rares livres de l’Ancien Testament dont on connaisse l’auteur. Ben Sira était un sage et un scribe de Jérusalem, qui tenait une école pour former les jeunes gens. Il a écrit en hébreu. Son petit-fils a traduit le livre en grec en Égypte, et il explique dans un prologue les difficultés de sa traduction.
+C’est l’un des rares livres de l’Ancien Testament dont on connaisse l’auteur. Ben Sira était un sage et un scribe de Jérusalem, qui tenait une école pour former les jeunes gens. Il a écrit en hébreu. Son petit-fils a traduit le livre en grec en Égypte, et il explique dans un prologue, qui se lit en tête du chapitre 1, les difficultés de sa traduction.
 
 ## La date et le lieu
 

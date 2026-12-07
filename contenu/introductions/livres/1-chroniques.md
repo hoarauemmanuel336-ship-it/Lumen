@@ -26,7 +26,7 @@ C’est une histoire relue pour enseigner. Le Chroniste choisit, omet et ajoute 
 
 ## Les grands thèmes
 
-David est présenté comme le roi selon le cœur de Dieu, et surtout comme le fondateur du culte de Jérusalem. Le livre culmine dans la grande prière de David, qui reconnaît que tout vient de Dieu : « *À toi, Seigneur, la grandeur, la puissance, la splendeur, l’éclat et la majesté, car tout, au ciel et sur la terre, est à toi ; à toi, Seigneur, la royauté et la souveraineté sur tout être.* » **1 Chroniques 29:11**
+David est présenté comme le roi selon le cœur de Dieu, et surtout comme le fondateur du culte de Jérusalem. Le livre culmine dans la grande prière de David, qui reconnaît que tout vient de Dieu : « *À toi, Seigneur, la grandeur, la puissance, la splendeur, la victoire et la majesté, car tout, au ciel et sur la terre, est à toi ; à toi, Seigneur, la royauté, à toi qui t’élèves en souverain au-dessus de tout.* » **1 Chroniques 29:11**
 
 La liturgie tient une place centrale : la louange, la musique, les chantres et les portiers, l’ordre des prêtres et des lévites. Pour le Chroniste, le peuple de Dieu est d’abord une communauté qui prie et loue.
 

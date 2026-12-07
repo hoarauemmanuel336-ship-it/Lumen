@@ -29,7 +29,7 @@ C’est une lettre d’amitié, chaleureuse et confiante. Elle contient une hymn
 
 La lettre est celle de la joie, que Paul vit en prison et à laquelle il appelle : « *Réjouissez-vous toujours dans le Seigneur ; je le répète, réjouissez-vous.* » **Philippiens 4:4**
 
-Au centre se trouve l’hymne au Christ, qui s’est abaissé en se faisant homme et en mourant sur la croix, et que Dieu a exalté : « *lui qui, étant de condition divine, n’a pas retenu comme une proie à saisir le fait d’être l’égal de Dieu, mais il s’est anéanti lui-même, prenant la condition d’esclave, devenant semblable aux hommes ; et, reconnu à son aspect comme un homme,* » **Philippiens 2:6-7** Paul invite les chrétiens à avoir entre eux les mêmes sentiments que le Christ.
+Au centre se trouve l’hymne au Christ, qui s’est abaissé en se faisant homme et en mourant sur la croix, et que Dieu a exalté : « *lui qui, étant de condition divine, n’a pas considéré l’égalité avec Dieu comme un bien à garder jalousement, mais il s’est anéanti lui-même, prenant la condition de serviteur, devenant semblable aux hommes ; et, reconnu à son aspect comme un homme,* » **Philippiens 2:6-7** Paul invite les chrétiens à avoir entre eux les mêmes sentiments que le Christ.
 
 ## La place dans la Bible
 

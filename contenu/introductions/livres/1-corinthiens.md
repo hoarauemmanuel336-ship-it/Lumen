@@ -30,7 +30,7 @@ C’est une lettre de pasteur, très concrète, qui répond point par point aux 
 
 ## Les grands thèmes
 
-Le centre de la foi est le Christ crucifié, folie pour le monde et sagesse de Dieu. L’Église est le Corps du Christ, où chacun a sa place et ses dons pour le bien de tous. Le plus grand de tous les dons est la charité, que Paul chante au chapitre 13 : « *La charité est patiente, la charité est bienveillante ; elle n’est pas envieuse, elle ne se vante pas, elle ne se gonfle pas d’orgueil,* » **1 Corinthiens 13:4**
+Le centre de la foi est le Christ crucifié, folie pour le monde et sagesse de Dieu. L’Église est le Corps du Christ, où chacun a sa place et ses dons pour le bien de tous. Le plus grand de tous les dons est la charité, que Paul chante au chapitre 13 : « *La charité est patiente, la charité est bienveillante, la charité n’est pas envieuse ; elle ne se vante pas, elle ne se gonfle pas d’orgueil,* » **1 Corinthiens 13:4**
 
 Paul transmet le plus ancien récit écrit de l’institution de l’Eucharistie : « *Car voici ce que j’ai reçu du Seigneur, et ce que je vous ai transmis : le Seigneur Jésus, la nuit où il était livré, prit du pain, et, après avoir rendu grâce, il le rompit et dit : “Ceci est mon corps, qui est pour vous. Faites cela en mémoire de moi.”* » **1 Corinthiens 11:23-24** Et il affirme que tout repose sur la résurrection du Christ, prémices de la nôtre.
 

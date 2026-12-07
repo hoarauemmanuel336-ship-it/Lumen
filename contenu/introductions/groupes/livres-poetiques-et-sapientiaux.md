@@ -8,7 +8,7 @@ Les Psaumes sont des chants, faits pour être dits ou chantés au Temple et dans
 
 ## La sagesse
 
-Les autres livres appartiennent à ce qu’on appelle la littérature de sagesse. Partout dans l’Orient ancien, en Égypte comme en Mésopotamie, des sages transmettaient à leurs élèves des maximes sur la conduite de la vie : parler avec mesure, travailler, éviter la colère, choisir ses amis. Israël a recueilli cette tradition et l’a placée sous la lumière de la foi, en lui donnant son point de départ : « *La crainte du Seigneur est le commencement de la connaissance ; l’intelligence est un bien pour tous ceux qui la mettent en pratique, et la piété envers Dieu est le principe du discernement ; mais les insensés méprisent la sagesse et l’éducation.* » **Proverbes 1:7**
+Les autres livres appartiennent à ce qu’on appelle la littérature de sagesse. Partout dans l’Orient ancien, en Égypte comme en Mésopotamie, des sages transmettaient à leurs élèves des maximes sur la conduite de la vie : parler avec mesure, travailler, éviter la colère, choisir ses amis. Israël a recueilli cette tradition et l’a placée sous la lumière de la foi, en lui donnant son point de départ : « *La crainte du Seigneur est le commencement de la connaissance ; mais les sots méprisent la sagesse et la discipline.* » **Proverbes 1:7**
 
 La sagesse biblique s’intéresse à la vie de tous les jours, mais elle affronte aussi les grandes questions. Pourquoi le juste souffre-t-il ? C’est la question de Job. Que vaut une vie qui passe si vite ? C’est celle de l’Ecclésiaste. Les deux livres les plus récents, le Siracide et la Sagesse, relient la sagesse à la Loi de Moïse et à l’histoire d’Israël, et la Sagesse ouvre la voie à l’espérance de l’immortalité.
 

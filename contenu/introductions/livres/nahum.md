@@ -25,7 +25,7 @@ Le livre est un long oracle contre Ninive, en poésie, d’une grande force d’
 
 ## Les grands thèmes
 
-Dieu juge les puissances qui écrasent les peuples, et ce jugement est une consolation pour les opprimés. Le livre le dit en mêlant la colère et la bonté : « *Le Seigneur est bon : il est un refuge au jour de la détresse, il connaît ceux qui se confient en lui.* » **Nahum 1:7** Il annonce à Juda la fin de l’oppression : « *Voici, sur les montagnes, les pas d’un messager de bonne nouvelle, qui annonce la paix ! Célèbre tes fêtes, Juda, accomplis tes vœux ! Car jamais plus le méchant ne passera chez toi : il est anéanti tout entier.* » **Nahum 2:1**
+Dieu juge les puissances qui écrasent les peuples, et ce jugement est une consolation pour les opprimés. Le livre le dit en mêlant la colère et la bonté : « *Le Seigneur est bon : il est un refuge au jour de la détresse, il connaît ceux qui se confient en lui.* » **Nahum 1:7** Il annonce à Juda la fin de l’oppression : « *Voici, sur les montagnes, les pas d’un messager de bonne nouvelle, qui annonce la paix ! Célèbre tes fêtes, Juda, accomplis tes vœux ! Car jamais plus le pervers ne passera chez toi : il est anéanti tout entier.* » **Nahum 2:1**
 
 ## La place dans la Bible
 

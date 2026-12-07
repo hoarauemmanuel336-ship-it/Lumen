@@ -26,7 +26,7 @@ C’est un récit historique d’une grande qualité littéraire, plein de scèn
 
 ## Les grands thèmes
 
-Dieu renverse les situations. Anne, la femme stérile devenue mère de Samuel, le chante dans son cantique : « *Le Seigneur appauvrit et enrichit, il abaisse et il élève. De la poussière il relève le faible, du tas de cendres il retire le pauvre pour les faire asseoir parmi les princes et leur donner en partage un trône de gloire. Car les colonnes de la terre sont au Seigneur, et sur elles il a posé le monde.* » **1 Samuel 2:7-8**
+Dieu renverse les situations. Anne, la femme stérile devenue mère de Samuel, le chante dans son cantique : « *Le Seigneur appauvrit et enrichit, il abaisse et il élève. De la poussière il relève le faible, du tas d’ordures il retire le pauvre pour les faire asseoir parmi les princes et leur donner en partage un trône de gloire. Car les colonnes de la terre sont au Seigneur, et sur elles il a posé le monde.* » **1 Samuel 2:7-8**
 
 Le livre pose la question de la royauté. Le roi d’Israël doit être un serviteur de Dieu, soumis à sa parole. Saül perd la royauté parce qu’il désobéit, et Samuel le lui dit : « *Samuel dit : Le Seigneur prend-il autant de plaisir aux holocaustes et aux sacrifices qu’à l’obéissance à sa voix ? Obéir vaut mieux que sacrifier, être docile vaut mieux que la graisse des béliers.* » **1 Samuel 15:22** Dieu choisit alors David, le plus jeune des fils de Jessé, car il regarde le cœur : « *Mais le Seigneur dit à Samuel : “Ne regarde pas son apparence ni sa haute taille, car je l’ai écarté. Dieu ne voit pas comme voit l’homme : l’homme regarde l’apparence, mais le Seigneur regarde le cœur.”* » **1 Samuel 16:7**
 
