@@ -159,5 +159,5 @@ Ces rendus viennent de la relecture théologique de toute la Chérubin (décembr
 - Dans les lettres du Nouveau Testament, les citations de l'Écriture prennent « » (« comme il est écrit : « … » »), puisque la lettre elle-même n'est pas entre guillemets.
 - Espace insécable avant « : ; ! ? » et à l'intérieur des guillemets.
 - Pas de tiret cadratin ni demi-cadratin dans le texte : virgule, deux-points ou parenthèses.
-- L'apostrophe reste celle du fichier actuel.
+- Apostrophe courbe (’), dans les deux Bibles comme dans tout le site. La recherche, Mémoriser et les outils de relecture lisent l'apostrophe droite comme la courbe : un verset copié avec l'une ou l'autre se retrouve de la même façon.
 - Les versets lettrés de la Septante restent écrits à l'intérieur du verset qu'ils suivent, entre deux caractères invisibles U+2060 (« ⁠35a⁠ »).

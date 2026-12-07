@@ -60,6 +60,5 @@ Le lexique (`documentation/bibles-lexique.md`) fixe les rendus communs de la Ch�
 ## 5. Chantiers décidés, pas encore faits
 
 - **Les notes au bas du texte.** Des notes courtes : variantes des manuscrits, choix de traduction, mesures et dates d'origine, passages retirés. Elles accueilleront ce qui attend dans le texte ou hors du texte (dates entre parenthèses, versets lettrés écartés, additions du Nouveau Testament, Psaume 151 non). C'est une question d'interface autant que de texte.
-- **L'apostrophe courbe.** Les deux Bibles écrivent encore l'apostrophe droite, alors que le reste du site suit la typographie française. Elles passeront à l'apostrophe courbe, en vérifiant que la recherche et Mémoriser retrouvent les versets de la même façon.
 - **La partie « Le texte » des introductions** (langue d'origine, manuscrits, choix des deux Bibles) s'écrira d'après cette charte, maintenant que le texte de la Chérubin est fixé.
 - **La Séraphin** : reprendre ses choix de texte sur ceux de la Chérubin, puis la relire avec le même soin.

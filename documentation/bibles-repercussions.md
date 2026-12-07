@@ -100,3 +100,13 @@ Genèse 2:12 (glose retirée : « le bdellium et la pierre d'onyx »), Amos 9:7 
 - [x] Introductions et versets de base de Mémoriser : aucune citation touchée.
 - [x] Cours d'Étude et diagrammes : citations et commentaires accordés (Kaftor, Galates 1:12, Actes 16:12, Psaume 19:11).
 - [x] Skill « bible » d'Emmanuel : livrer la Chérubin entière à jour.
+
+## L'apostrophe courbe (décision du 7 décembre)
+
+Les deux Bibles passent de l'apostrophe droite (') à l'apostrophe courbe (’), comme tout le site. Aucun mot ne change, chaque verset garde sa longueur.
+
+- [x] Versets de base de Mémoriser : textes repris avec l'apostrophe courbe ; leur progression et la comparaison avec la Bible du site lisent les deux apostrophes de la même façon.
+- [x] Introductions, cours et diagrammes : ils écrivaient déjà l'apostrophe courbe.
+- [x] Recherche de références et outils de l'IA : ils lisent les deux formes.
+- [x] « Mes versets » des lecteurs : copiés avec l'apostrophe droite, ils restent reconnus comme le même texte que la Bible.
+- [x] Skill « bible » d'Emmanuel : livrée à jour.
