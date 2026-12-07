@@ -1168,20 +1168,40 @@
       }
       h += n.notices.map(panneauSaint).join('') + '</div>';
       z.innerHTML = h;
+      z.classList.remove('ouvert');
       z.hidden = false;
     }).catch(function () {});
   }
   function ongletSaint(z, i) {
     [].forEach.call(z.querySelectorAll('.saint-ong'), function (o) { var on = o.getAttribute('data-i') === i; o.classList.toggle('on', on); o.setAttribute('aria-selected', on ? 'true' : 'false'); });
-    [].forEach.call(z.querySelectorAll('.lit-saint-c'), function (c) { c.hidden = c.getAttribute('data-i') !== i; });
+    [].forEach.call(z.querySelectorAll('.lit-saint-c'), function (c) { c.hidden = c.getAttribute('data-i') !== i; if (!c.hidden) z.classList.toggle('ouvert', !c.classList.contains('replie')); });
   }
   function basculeSaint(c) {
     var b = c.querySelector('.saint-plus');
     if (!b) return;
+    /* sur ordinateur, déplier referme la colonne du titre : la notice
+       s'élargit vers la gauche et descend sous le titre pendant que le bloc
+       grandit ; replier fait le chemin inverse. Rien ne s'efface ni ne
+       glisse : seules les largeurs et la hauteur changent. */
+    var z = c.closest('.lit-saint'), corps = z && z.querySelector('.lit-corps');
+    var anime = z && corps && z.animate && window.matchMedia('(min-width:721px)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var avant;
+    var im = c.querySelector('.saint-img img');
+    function etat() { var cz = getComputedStyle(z), ri = im && im.getBoundingClientRect(); return { h: z.offsetHeight + 'px', col: cz.gridTemplateColumns, gap: cz.columnGap, mt: getComputedStyle(corps).marginTop, iw: ri && ri.width + 'px', ih: ri && ri.height + 'px' }; }
+    if (anime) avant = etat();
     var o = c.classList.toggle('replie') === false, ps = c.querySelectorAll('.saint-t');
+    if (z) z.classList.toggle('ouvert', o);
     b.innerHTML = o ? '<u>Voir moins</u>' : '<span class="an-pts">…</span> <u>Voir plus</u>';
     b.setAttribute('aria-expanded', o ? 'true' : 'false');
     (o ? ps[ps.length - 1] : ps[0]).appendChild(b);
+    if (anime) {
+      var apres = etat(), mvt = { duration: 480, easing: 'cubic-bezier(.4,0,.2,1)' };
+      z.style.overflow = 'hidden';
+      z.animate([{ height: avant.h, gridTemplateColumns: avant.col, columnGap: avant.gap }, { height: apres.h, gridTemplateColumns: apres.col, columnGap: apres.gap }], mvt).onfinish = function () { z.style.overflow = ''; };
+      corps.animate([{ marginTop: avant.mt }, { marginTop: apres.mt }], mvt);
+      /* l'image grandit de la vignette à sa taille, recadrée pendant le trajet */
+      if (im) im.animate([{ width: avant.iw, height: avant.ih, objectFit: 'cover' }, { width: apres.iw, height: apres.ih, objectFit: 'cover' }], mvt);
+    }
     if (!o) { var r = c.getBoundingClientRect(); if (r.top < 0) window.scrollTo({ top: window.pageYOffset + r.top - 140 }); }
   }
   Z.addEventListener('click', function (e) {

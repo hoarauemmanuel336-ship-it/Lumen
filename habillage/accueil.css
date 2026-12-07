@@ -386,7 +386,17 @@ html body .lit-saint-c:not(.replie) .saint-plus{position:static;padding:0 0 0 .3
 /* déplié sur ordinateur : l'image flotte à gauche et la notice l'entoure
    puis passe dessous, sur toute la largeur ; une colonne étroite à côté de
    l'image laissait un grand vide sous elle */
+/* sur ordinateur, la notice repliée reste à droite du titre du bloc ;
+   dépliée, elle passe sous le titre et prend toute la largeur de la page
+   (dans la colonne de droite, elle paraissait décalée à droite). Le titre
+   ne bouge pas : la colonne de gauche se referme et la notice s'élargit
+   vers la gauche, animée par le script de l'accueil. */
 @media(min-width:721px){
+  html body .lit-bloc.lit-saint{position:relative}
+  html body .lit-saint>.lit-titre{position:absolute;top:26px;left:0;width:190px}
+  html body .lit-saint>.lit-corps{grid-column:2}
+  html body .lit-bloc.lit-saint.ouvert{grid-template-columns:0 1fr;column-gap:0}
+  html body .lit-saint.ouvert>.lit-corps{margin-top:36px}
   html body .lit-saint-c.avec-img:not(.replie){display:flow-root}
   html body .lit-saint-c.avec-img:not(.replie) .saint-img{float:left;width:200px;margin:6px 28px 14px 0}
   html body .lit-saint-c.avec-img:not(.replie) .saint-img img{width:auto;max-width:100%}
