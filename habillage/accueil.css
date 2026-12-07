@@ -383,6 +383,13 @@ html body .lit-saint-c.replie .saint-img figcaption,html body .lit-saint-c.repli
 html body .lit-saint-c.replie .saint-nom{font-size:23px;margin-bottom:4px}
 html body .lit-saint-c.replie .saint-t:first-of-type{position:relative;max-height:calc(1.6em * 3);overflow:hidden;margin:0}
 html body .lit-saint-c:not(.replie) .saint-plus{position:static;padding:0 0 0 .35em;background:none}
+/* pendant l'animation du repli, tout le texte reste affiché, l'image
+   flotte à gauche comme dans la notice dépliée et le texte l'entoure */
+html body .lit-saint-c.avec-img.replie.se-replie{display:flow-root}
+html body .lit-saint-c.replie.se-replie .saint-img{float:left;margin:4px 18px 0 0}
+html body .lit-saint-c.replie.se-replie .saint-t~.saint-t{display:block}
+html body .lit-saint-c.replie.se-replie .saint-t:first-of-type{max-height:none;margin:0 0 10px}
+html body .lit-saint-c.replie.se-replie .saint-plus{display:none}
 /* déplié sur ordinateur : l'image flotte à gauche et la notice l'entoure
    puis passe dessous, sur toute la largeur ; une colonne étroite à côté de
    l'image laissait un grand vide sous elle */

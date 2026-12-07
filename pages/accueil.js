@@ -1186,8 +1186,11 @@
     var z = c.closest('.lit-saint'), corps = z && z.querySelector('.lit-corps');
     var anime = z && corps && z.animate && window.matchMedia('(min-width:721px)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var avant;
-    var im = c.querySelector('.saint-img img');
-    function etat() { var cz = getComputedStyle(z), ri = im && im.getBoundingClientRect(); return { h: z.offsetHeight + 'px', col: cz.gridTemplateColumns, gap: cz.columnGap, mt: getComputedStyle(corps).marginTop, iw: ri && ri.width + 'px', ih: ri && ri.height + 'px' }; }
+    var im = c.querySelector('.saint-img img'), fig = c.querySelector('.saint-img'), nom = c.querySelector('.saint-nom');
+    function etat() {
+      var cz = getComputedStyle(z), ri = im && im.getBoundingClientRect(), cf = fig && getComputedStyle(fig);
+      return { h: z.offsetHeight + 'px', col: cz.gridTemplateColumns, gap: cz.columnGap, mt: getComputedStyle(corps).marginTop, iw: ri && ri.width + 'px', ih: ri && ri.height + 'px', fm: cf && cf.marginTop + ' ' + (cf.float === 'left' ? cf.marginRight : getComputedStyle(c).columnGap) + ' ' + cf.marginBottom + ' 0px', fs: getComputedStyle(nom).fontSize };
+    }
     if (anime) avant = etat();
     var o = c.classList.toggle('replie') === false, ps = c.querySelectorAll('.saint-t');
     if (z) z.classList.toggle('ouvert', o);
@@ -1197,12 +1200,20 @@
     if (anime) {
       var apres = etat(), mvt = { duration: 480, easing: 'cubic-bezier(.4,0,.2,1)' };
       z.style.overflow = 'hidden';
-      z.animate([{ height: avant.h, gridTemplateColumns: avant.col, columnGap: avant.gap }, { height: apres.h, gridTemplateColumns: apres.col, columnGap: apres.gap }], mvt).onfinish = function () { z.style.overflow = ''; };
+      /* au repli, la notice garde tout son texte et l'image reste habillée
+         par le texte pendant que le bloc se referme : c'est le dépliage à
+         l'envers, les lignes se recomposent sous les yeux ; elle ne se
+         réduit à ses trois lignes qu'à la fin */
+      if (!o) c.classList.add('se-replie');
+      z.animate([{ height: avant.h, gridTemplateColumns: avant.col, columnGap: avant.gap }, { height: apres.h, gridTemplateColumns: apres.col, columnGap: apres.gap }], mvt).onfinish = function () { z.style.overflow = ''; c.classList.remove('se-replie'); };
       corps.animate([{ marginTop: avant.mt }, { marginTop: apres.mt }], mvt);
-      /* l'image grandit de la vignette à sa taille, recadrée pendant le trajet */
+      /* l'image passe de la vignette à sa taille, ou l'inverse, recadrée
+         pendant le trajet ; le nom change de taille avec elle */
       if (im) im.animate([{ width: avant.iw, height: avant.ih, objectFit: 'cover' }, { width: apres.iw, height: apres.ih, objectFit: 'cover' }], mvt);
+      if (fig && !o) fig.animate([{ margin: avant.fm }, { margin: apres.fm }], mvt);
+      nom.animate([{ fontSize: avant.fs }, { fontSize: apres.fs }], mvt);
     }
-    if (!o) { var r = c.getBoundingClientRect(); if (r.top < 0) window.scrollTo({ top: window.pageYOffset + r.top - 140 }); }
+    if (!o) { var r = c.getBoundingClientRect(); if (r.top < 0) window.scrollTo({ top: window.pageYOffset + r.top - 140, behavior: anime ? 'smooth' : 'auto' }); }
   }
   Z.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null;
