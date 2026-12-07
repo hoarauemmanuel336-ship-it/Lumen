@@ -364,7 +364,8 @@ html body .saint-img img{display:block;width:100%;height:auto;max-height:340px;o
 html body .saint-img figcaption{margin-top:7px;font-size:12.5px;line-height:1.35;color:var(--h-t4)}
 html body .saint-img figcaption a{color:inherit;text-decoration:underline;text-decoration-color:var(--h-l2);text-underline-offset:2px}
 html body .saint-nom{margin:0 0 8px;font-family:var(--h-titre);font-weight:500;font-size:26px;line-height:1.15;color:#fff}
-html body .saint-t{margin:0 0 10px;font-family:var(--h-texte);font-size:16.5px;line-height:1.6;color:var(--h-t2)}
+/* la notice est justifiée aux deux bords, comme la Bible et les cours */
+html body .saint-t{margin:0 0 10px;font-family:var(--h-texte);font-size:16.5px;line-height:1.6;color:var(--h-t2);text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
 /* plusieurs saints : leurs noms en onglets, comme ceux de Mémoriser */
 html body .saint-ongs{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0 0 18px;border-bottom:1px solid var(--h-l1)}
 html body .saint-ong{position:relative;padding:4px 0 10px;border:0;background:none;font-family:var(--h-ui);font-size:16px;color:var(--h-t3);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s}
@@ -382,6 +383,14 @@ html body .lit-saint-c.replie .saint-img figcaption,html body .lit-saint-c.repli
 html body .lit-saint-c.replie .saint-nom{font-size:23px;margin-bottom:4px}
 html body .lit-saint-c.replie .saint-t:first-of-type{position:relative;max-height:calc(1.6em * 3);overflow:hidden;margin:0}
 html body .lit-saint-c:not(.replie) .saint-plus{position:static;padding:0 0 0 .35em;background:none}
+/* déplié sur ordinateur : l'image flotte à gauche et la notice l'entoure
+   puis passe dessous, sur toute la largeur ; une colonne étroite à côté de
+   l'image laissait un grand vide sous elle */
+@media(min-width:721px){
+  html body .lit-saint-c.avec-img:not(.replie){display:flow-root}
+  html body .lit-saint-c.avec-img:not(.replie) .saint-img{float:left;width:200px;margin:6px 28px 14px 0}
+  html body .lit-saint-c.avec-img:not(.replie) .saint-img img{width:auto;max-width:100%}
+}
 @media(max-width:720px){
   html body .lit-saint-c.avec-img{display:block}
   html body .lit-saint-c.avec-img.replie{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px}
