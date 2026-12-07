@@ -29,4 +29,4 @@ Dieu abaisse les orgueilleux : Édom, fier de ses rochers imprenables, sera ren
 
 ## La place dans la Bible
 
-Le livre rappelle que Dieu ne reste pas indifférent à la violence faite aux faibles et à la trahison entre frères. Son dernier mot, la royauté de Dieu, prépare l’annonce de Jésus : « *Il disait : “Le temps est accompli, et le règne de Dieu s’est approché. Convertissez-vous et croyez à la Bonne Nouvelle.”* » **Marc 1:15**
+Le livre rappelle que Dieu ne reste pas indifférent à la violence faite aux faibles et à la trahison entre frères. Son dernier mot, la royauté de Dieu, prépare l’annonce de Jésus : « *Il disait : “Le temps est accompli, et le règne de Dieu s’est approché. Convertissez-vous et croyez à l’Évangile.”* » **Marc 1:15**

@@ -28,7 +28,7 @@ Les Nombres mêlent des genres très différents : des recensements et des list
 
 Le désert est le lieu de l’épreuve. Le peuple libéré se plaint, regrette l’Égypte, doute de Dieu et refuse d’entrer dans le pays quand les explorateurs en reviennent effrayés. Dieu punit cette infidélité, mais il ne renonce pas à son peuple : il le nourrit, le guide et le conduit au but.
 
-C’est aussi dans ce livre que se trouve la bénédiction que les prêtres prononçaient sur Israël, encore dite aujourd’hui dans la liturgie : « *Que le Seigneur te bénisse et te garde ! Que le Seigneur fasse briller sur toi son visage et te fasse grâce ! Que le Seigneur tourne vers toi son visage et t’apporte la paix !* » **Nombres 6:24-26**
+C’est aussi dans ce livre que se trouve la bénédiction que les prêtres prononçaient sur Israël, encore dite aujourd’hui dans la liturgie : « *“Que le Seigneur te bénisse et te garde ! Que le Seigneur fasse briller sur toi son visage et t’accorde sa grâce ! Que le Seigneur tourne vers toi son visage et t’apporte la paix !”* » **Nombres 6:24-26**
 
 ## La place dans la Bible
 

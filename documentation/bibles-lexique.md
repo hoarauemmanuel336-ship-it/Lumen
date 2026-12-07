@@ -16,8 +16,9 @@ La règle de fond : un même mot de l'original se rend de la même façon partou
 - *poimḗn* : « berger » ; titre du Christ : « le bon pasteur » (Jean 10:11, 10:14), « un seul pasteur » (10:16), « le grand pasteur » (Hébreux 13:20), « le chef des pasteurs » (1 Pierre 5:4). *miseîn* : « haïr », aussi dans les paroles exigeantes de Jésus (Luc 14:26, Jean 12:25).
 - Jean : *ménein* « demeurer » partout ; *ekporeúesthai* (15:26) « procéder » ; *ho huiòs tē̂s apōleías* « celui qui va à sa perte » ; *tetélestai* « Tout est accompli » ; *soudárion* « suaire » ; *bóskein* « faire paître », *poimaínein* « être le berger de ».
 - Les chrétiens : *hágioi* « les saints » ; *pistoí* « les croyants » ; *adelphoí* « les frères ». *didáskaloi* « enseignants ». *porneía* dans le décret de Jérusalem (Actes 15:20, 29) : « les unions illégitimes ».
-- Ministères : *epískopos* comme titre (Philippiens 1:1, 1 Timothée 3:2, Tite 1:7) « évêque » ; comme fonction (Actes 20:28, 1 Pierre 2:25) « gardien ». *presbýteroi* de l'Église « les Anciens », avec majuscule ; *diákonos* comme titre « diacre ». *Kaîsar* « César » ; *Sebastós* « l'empereur » ; Luc 2:1 « l'empereur Auguste », 3:1 « l'empereur Tibère ». *sebómenoi* « qui adorent Dieu ».
-- Paul : *euangélion* seul ou avec « mon » : « l'Évangile » ; avec un complément (« de Dieu », « de son Fils ») : « la Bonne Nouvelle de… ». *hilastḗrion* : « instrument d'expiation » (Romains 3:25) ; « le propitiatoire », l'objet du sanctuaire (Hébreux 9:5). *eis toùs aiō̂nas* : « pour les siècles ».
+- Ministères : *epískopos* comme titre (Philippiens 1:1, 1 Timothée 3:2, Tite 1:7) « évêque » ; comme fonction (Actes 20:28, 1 Pierre 2:25) « gardien ». *presbýteroi* de l'Église « les presbytres », le mot du Catéchisme (Jacques 5:14 ; 1 Timothée 4:14 « le collège des presbytres ») ; *hiereús* « prêtre » ; les anciens du peuple juif restent « les anciens », les vingt-quatre de l'Apocalypse « les Anciens », et l'auteur de 2 et 3 Jean « l'Ancien » ; *diákonos* comme titre « diacre ». *Kaîsar* « César » ; *Sebastós* « l'empereur » ; Luc 2:1 « l'empereur Auguste », 3:1 « l'empereur Tibère ». *sebómenoi* « qui adorent Dieu ».
+- *trṓgō* chez Jean : « mâcher » (Jean 6:54, 56, 57, 58 et 13:18, où Jean remplace le verbe du Psaume 41 pour faire écho au pain de vie) ; ailleurs, au sens courant, « manger » (Matthieu 24:38).
+- Paul : *euangélion* seul ou avec « mon » : « l'Évangile » ; avec un complément (« de Dieu », « de son Fils ») : « la Bonne Nouvelle de… ». *hilastḗrion* : « le propitiatoire », l'objet du sanctuaire (Hébreux 9:5) et le Christ qui l'accomplit (Romains 3:25 « le propitiatoire, le lieu du pardon »). *eis toùs aiō̂nas* : « pour les siècles ».
 - *ho ponērós* : « le Mal » dans le Notre Père (Matthieu 6:13), comme la prière de l'Église ; ailleurs « le Mauvais » (Matthieu 5:37, 13:19, 13:38, Jean 17:15, Éphésiens 6:16, 2 Thessaloniciens 3:3, 1 Jean). « le grand Roi » quand il s'agit de Dieu (Psaume 48:3, Matthieu 5:35).
 - Listes de vices : *porneía* « la débauche » (sauf le décret de Jérusalem et Matthieu 5:32, 19:9 : « union illégitime ») ; *akatharsía* « l'impureté » ; *asélgeia* « le dérèglement » ; *asōtía* « les excès ». *diathḗkē* : « Alliance » quand c'est celle de Dieu ; « testament » au sens humain (Galates 3:15, Hébreux 9:16-17).
 - *anatolḗ* (Luc 1:78) : « l'Astre levant », avec majuscule, comme « le Germe ». *euangelízesthai* dans le Nouveau Testament : « annoncer la Bonne Nouvelle », majuscule. *basileía* du Christ ou de Dieu : « royaume », « règne », en minuscule. *agōnía* (Luc 22:44) : « saisi d'angoisse ». « Marie Madeleine ». Matthieu 1:3 et Luc 3:33 : « Esrom ».
@@ -56,6 +57,7 @@ La règle de fond : un même mot de l'original se rend de la même façon partou
 - Vêtements du prêtre : *miṣnepet* « tiare » (Lévitique 16:4 « une tiare de lin ») ; *migbāʿôt* « turbans » ; *ḥēšeb hāʾēpōd* « écharpe de l'éphod » ; *ʾûrîm wĕtummîm* « l'Ourim et le Toummim ».
 - *ʿōlâ* : « holocauste ». *minḥâ* : « offrande de céréales ». *zebaḥ šĕlāmîm* : « sacrifice de paix ». *ḥaṭṭāʾt* : « sacrifice pour le péché ». *ʾāšām* : « sacrifice de réparation ». *millûʾîm* : « consécration ». *tôdâ* : « action de grâce ». *ʾiššeh* : « sacrifice consumé par le feu ». *rêaḥ nîḥōaḥ* : « odeur apaisante ». *ʾazkārâ* : « part de mémorial ». *tĕnûpâ* : « offrande balancée » ; *tĕrûmâ* : « part prélevée ». *qōdeš qodāšîm* : « chose très sainte ». *sōlet* : « fleur de farine ». *hiqṭîr* : « faire fumer ». *kippēr ʿal* : « faire l'expiation pour » ; *wĕnislaḥ lô* : « et il lui sera pardonné ».
 - Le sang : *zāraq* « répandre » (tout autour de l'autel) ; *šāpak*, *yāṣaq* « verser » (au pied de l'autel) ; *hizzâ* « asperger ».
+- *skēnḗ* (grec) : « tente » ; *skēnóō*, *kataskēnóō*, dits de Dieu, de sa Sagesse ou du Verbe : « dresser sa tente », pour garder le lien avec la tente de la rencontre (Siracide 24:4, 24:8 ; Jean 1:14 ; Apocalypse 21:3). Dits des habitants du ciel : « demeurer » (Apocalypse 12:12, 13:6).
 - *kĕsālîm* : « les flancs » ; *kĕlāyôt* (des bêtes) : « les rognons ».
 - *nikrat mēʿammāyw* : « être retranché du milieu de son peuple ». *ḥuqqat ʿôlām lĕdōrōtêkem* : « loi perpétuelle, d'âge en âge ». *dāmāyw bô* : « son sang retombe sur lui ». *nāśāʾ ʿăwōnô* : « porter le poids de sa faute ». *nātan pānîm bĕ* (Dieu contre quelqu'un) : « se retourner contre ».
 - Dans les formules de la Loi : *ḥuqqîm*, *ḥuqqôt* « lois » ; *mišpāṭîm* « règles » ; *miṣwôt* « commandements ».
@@ -105,7 +107,7 @@ La règle de fond : un même mot de l'original se rend de la même façon partou
 - *metanoéō* : « se convertir » ; *metánoia* : « conversion ».
 - *euangélion* : « la Bonne Nouvelle » ; « l'Évangile » quand Paul nomme le message qu'il annonce (« mon Évangile »).
 - *pístis* : « foi » ; « fidélité » quand il s'agit de la fidélité de Dieu (Romains 3:3).
-- *cháris* : « grâce ». *dikaiosýnē* : « justice » ; *dikaióō* : « justifier » ; *hilastḗrion* : « instrument d'expiation ».
+- *cháris* : « grâce ». *dikaiosýnē* : « justice » ; *dikaióō* : « justifier » ; *hilastḗrion* : « propitiatoire ». *hypóstasis* dit de Dieu : « substance » (Hébreux 1:3) ; ailleurs : « assurance », « garantie » (Hébreux 3:14, 11:1).
 - *agápē* : « amour » ; « charité » quand le texte nomme la vertu avec la foi et l'espérance (1 Corinthiens 13:13).
 - *splanchnízomai* : « être saisi de compassion » ; *splánchna* au sens figuré : « tendresse », « cœur » (décision du 13 novembre).
 - *sárx* : « chair » dans la pensée de Paul ; « tout être vivant », « tout homme » pour l'hébraïsme « toute chair ». *psychḗ* : « âme » ou « vie » selon le contexte. *pneûma* : comme *rûaḥ*.
@@ -118,6 +120,19 @@ La règle de fond : un même mot de l'original se rend de la même façon partou
 - Livres traduits du grec (Sagesse, Siracide, Baruch, Maccabées) : *sophía* « sagesse » ; *sýnesis* « intelligence » ; *phrónēsis* « prudence » ; *epistḗmē* « science » ; *gnôsis* « connaissance » ; *paideía* « instruction ». Mots de la Loi : *entolaí* « commandements », *dikaiṓmata* « préceptes », *prostágmata* « ordonnances », *krímata* « jugements ».
 
 - Titres de Dieu dans les livres grecs : *kýrios* « le Seigneur », *despótēs* « le Maître », « le souverain Maître », *dynástēs* « le Souverain », *pantokrátōr* « le Tout-Puissant ». *polyándrion* « charnier ». « les premiers amis du roi » (titre de cour).
+
+## Précision théologique
+
+Ces rendus viennent de la relecture théologique de toute la Chérubin (décembre) : chacun garde un mot que l'Église a reçu du texte, ou l'écho voulu entre deux passages.
+
+- *týpos*, *typikō̂s* : « figure », « en figure » (Romains 5:14 ; 1 Corinthiens 10:6, 10:11). *paidagōgós* : « pédagogue » (Galates 3:24-25). *analogía tē̂s písteōs* : « l'analogie de la foi » (Romains 12:6).
+- *hilasmós* : « victime de propitiation » (1 Jean 2:2, 4:10). *kipper* dit d'une faute ou du rite : « expier », « faire l'expiation » (Deutéronome 21:8, 1 Samuel 3:14). *mnēmósynon*, *ʾazkārâ* : « mémorial » (Actes 10:4, Tobie 12:12).
+- *hiṣdîq*, *dikaióō* dits de Dieu : « justifier » (Exode 23:7, Isaïe 53:11, Siracide 18:22) ; *rabbîm* du Serviteur : « les multitudes ».
+- *šākan bĕtôk* dans les promesses de présence : « demeurer au milieu de » (Exode 25:8, 29:45 ; 1 Rois 6:13 ; Zacharie 2:14-15, 8:3) ; *miškān* : « la Demeure » ; *skēnḗ* dans Siracide 24 et Sagesse 9:8 : « la tente ». *tabnît* : « le modèle » (Exode 25:9 ; 1 Chroniques 28).
+- *rōṣēaḥ* pour l'homicide involontaire des villes de refuge : « celui qui a tué », « l'auteur de l'homicide » (Nombres 35, Deutéronome 19, Josué 20-21) ; « meurtrier » seulement pour le meurtre voulu.
+- *šûb* dans l'appel du prophète : « se convertir » (Ézéchiel 18:32, 33:11). *rōʿeh ʾeḥād* du nouveau David : « un seul pasteur » (Ézéchiel 34:23, 37:24 ; Jean 10:16).
+- *proskynéō* devant le Christ ressuscité ou dans la bouche des anges : « adorer » (Luc 24:52, Hébreux 1:6). *parthénoi* de la parabole : « les vierges » (Matthieu 25). *deîpnon* de l'Apocalypse : « le repas » (19:9, 19:17). *sárx kaì haîma* : « la chair et le sang » (Matthieu 16:17).
+- Titres messianiques avec majuscule : « le Germe » (Isaïe 4:2), « mon Oint » (Psaume 132:17), « le Soleil de justice » (Malachie 3:20) ; « corne de salut » gardée (2 Samuel 22:3, Psaume 18:3, Luc 1:69).
 
 ## Images et tournures
 

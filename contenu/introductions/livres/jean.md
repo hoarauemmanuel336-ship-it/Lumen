@@ -28,7 +28,7 @@ Jean suit une autre voie que les trois autres Évangiles. Il raconte peu de mira
 
 ## Les grands thèmes
 
-Jean affirme dès son premier verset la divinité du Christ : « *Au commencement était le Verbe, et le Verbe était auprès de Dieu, et le Verbe était Dieu.* » **Jean 1:1** Puis il annonce l’Incarnation : « *Et le Verbe s’est fait chair, il a habité parmi nous, et nous avons contemplé sa gloire, la gloire qu’il tient du Père comme Fils unique, plein de grâce et de vérité.* » **Jean 1:14** Le mot grec *logos*, traduit par « Verbe », veut dire « parole » et « pensée » : le Fils est la Parole éternelle du Père.
+Jean affirme dès son premier verset la divinité du Christ : « *Au commencement était le Verbe, et le Verbe était auprès de Dieu, et le Verbe était Dieu.* » **Jean 1:1** Puis il annonce l’Incarnation : « *Et le Verbe s’est fait chair, il a dressé sa tente parmi nous, et nous avons contemplé sa gloire, la gloire qu’il tient du Père comme Fils unique, plein de grâce et de vérité.* » **Jean 1:14** Le mot grec *logos*, traduit par « Verbe », veut dire « parole » et « pensée » : le Fils est la Parole éternelle du Père.
 
 Jésus se révèle par de grandes paroles qui commencent par « Je suis » : le pain de vie, la lumière du monde, le bon pasteur, la résurrection et la vie, le chemin, la vérité et la vie. Croire en lui, c’est avoir la vie éternelle, dès maintenant. Et toute sa vie révèle l’amour du Père : « *Car Dieu a tant aimé le monde qu’il a donné son Fils unique, afin que quiconque croit en lui ne se perde pas, mais ait la vie éternelle.* » **Jean 3:16**
 

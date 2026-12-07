@@ -36,4 +36,4 @@ Le livre unit la prière, le culte et la vie morale. Ben Sira insiste sur la mis
 
 ## La place dans la Bible
 
-Le Siracide fait partie des livres deutérocanoniques, reçus par l’Église catholique et absents de la Bible hébraïque ; on en a retrouvé une grande partie du texte hébreu au XIXᵉ et au XXᵉ siècle. Son appel au pardon annonce celui de Jésus dans le Notre Père. L’éloge de la Sagesse qui vient habiter en Israël prépare le prologue de l’Évangile selon saint Jean, où le Verbe fait chair a planté sa tente parmi nous. Les Pères l’ont beaucoup cité.
+Le Siracide fait partie des livres deutérocanoniques, reçus par l’Église catholique et absents de la Bible hébraïque ; on en a retrouvé une grande partie du texte hébreu au XIXᵉ et au XXᵉ siècle. Son appel au pardon annonce celui de Jésus dans le Notre Père. L’éloge de la Sagesse qui vient habiter en Israël prépare le prologue de l’Évangile selon saint Jean, où le Verbe fait chair a dressé sa tente parmi nous. Les Pères l’ont beaucoup cité.

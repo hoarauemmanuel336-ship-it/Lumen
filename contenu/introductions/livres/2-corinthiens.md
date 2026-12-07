@@ -28,7 +28,7 @@ C’est une lettre très personnelle, où Paul défend son ministère en parlant
 
 L’Apôtre est un serviteur de la nouvelle Alliance, un ambassadeur du Christ qui appelle à la réconciliation avec Dieu. Dieu réconcilie le monde avec lui par le Christ : « *Car c’est Dieu qui, dans le Christ, réconciliait le monde avec lui-même, sans mettre au compte des hommes leurs fautes, et qui a déposé en nous la parole de la réconciliation.* » **2 Corinthiens 5:19**
 
-La force de Dieu se manifeste dans la faiblesse de ses serviteurs. Paul, qui demandait à être délivré d’une épreuve, a reçu cette réponse du Seigneur : « *Mais il m’a déclaré : “Ma grâce te suffit, car la puissance se déploie tout entière dans la faiblesse.” C’est donc de grand cœur que je me glorifierai plutôt de mes faiblesses, afin que la puissance du Christ habite en moi.* » **2 Corinthiens 12:9** La générosité est enfin présentée comme une grâce : Dieu aime celui qui donne avec joie.
+La force de Dieu se manifeste dans la faiblesse de ses serviteurs. Paul, qui demandait à être délivré d’une épreuve, a reçu cette réponse du Seigneur : « *Mais il m’a déclaré : “Ma grâce te suffit, car la puissance se déploie tout entière dans la faiblesse.” C’est donc de grand cœur que je me glorifierai plutôt de mes faiblesses, afin que la puissance du Christ dresse sa tente sur moi.* » **2 Corinthiens 12:9** La générosité est enfin présentée comme une grâce : Dieu aime celui qui donne avec joie.
 
 ## La place dans la Bible
 

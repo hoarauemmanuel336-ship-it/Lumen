@@ -81,4 +81,14 @@ Toute la Chérubin est reprise verset par verset sur l'hébreu, l'araméen et le
 - [ ] Diagrammes des vues d'ensemble (coffre R2) : même relevé.
 - [ ] Skill « bible » d'Emmanuel : livrer la Chérubin entière à jour.
 - [x] Charte des Bibles : règles du texte inscrites (hébreu reçu, fautes de copie, livres parallèles, Jérémie, Siracide, Nouveau Testament, versets lettrés, titres des Psaumes, question G tranchée) ; lexique commun ajouté.
+- [x] Jean 1:14 « il a dressé sa tente parmi nous », et le même verbe en Siracide 24:4, 24:8 et Apocalypse 21:3 : introductions de Jean et du Siracide, et versets de base de Mémoriser repris.
+- [x] Précision théologique (même décision) : Romains 3:25 « le propitiatoire, le lieu du pardon » (au lieu de « instrument d'expiation »), Hébreux 1:3 « l'empreinte de sa substance » (au lieu de « de son être »), Isaïe 11:2 « esprit de sagesse et d'intelligence » (au lieu de « discernement », pour retrouver le nom du don de l'Esprit) ; introduction de la Sagesse et versets de base de Mémoriser repris.
+- [x] « Les presbytres » pour les ministres de l'Église (Actes 11:30, 14:23, 15:2-23, 16:4, 20:17, 21:18 ; 1 Timothée 4:14, 5:17, 5:19 ; Tite 1:5 ; Jacques 5:14 ; 1 Pierre 5:1) et Luc 1:34 « puisque je ne connais pas d'homme » ; introduction de Jacques et versets de base de Mémoriser repris.
+- [x] Jean 6:54, 56, 57, 58 et 13:18 « mâcher » (grec *trṓgō*), dans la Chérubin ; Jean 13:18 aussi dans la Séraphin, qui disait déjà « mâche » au chapitre 6.
+- [x] Relecture théologique de toute la Chérubin (42 lots, chacun avec l'original) : 131 passages corrigés, la liste est dans le lexique (« Précision théologique ») ; introductions et versets de base de Mémoriser repris (17 citations, 5 notes).
+- [ ] Cours d'Étude et diagrammes : reprendre aussi les citations des passages de la relecture théologique (par exemple Marc 1:15, Luc 1:42, Galates 3:24, 1 Corinthiens 10:11, 13:12, Apocalypse 19:9, Matthieu 25, Isaïe 53).
+- [ ] Cours d'Étude et diagrammes : chercher aussi Jean 6:54-58 et 13:18.
+- [ ] Cours d'Étude et diagrammes : chercher aussi Jacques 5:14 (« les Anciens de l'Église ») et Luc 1:34.
+- [ ] Cours d'Étude et diagrammes : chercher aussi Romains 3:25, Hébreux 1:3 et Isaïe 11:2 cités avec l'ancien texte.
+- [ ] Cours d'Étude et diagrammes : chercher Jean 1:14 cité ou commenté avec « il a habité parmi nous » ou « il a planté sa tente ».
 - [ ] La Séraphin : reprendre ses choix de texte (leçons suivies, versets lettrés, noms) sur ceux de la Chérubin, quand Emmanuel le demandera.
