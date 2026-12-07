@@ -95,7 +95,7 @@ Toute la Chérubin est reprise verset par verset sur l'hébreu, l'araméen et le
 
 ## Retouches de décembre après la relecture
 
-Genèse 2:12 (glose retirée : « le bdellium et la pierre d'onyx »), Amos 9:7 (Kaftor), Isaïe 22:15, Galates 1:12 (« je l'ai reçu ni appris », l'Évangile), Actes 16:12 (« la première ville de ce district de Macédoine »), Psaume 19:11 (« plus doux que le miel », accordé à tout ce qui précède), Ézéchiel 8:11 (Shafân) et 2 Samuel 18:21-32 (le Kouchite), noms alignés sur le reste de la Bible, et des élisions corrigées (Genèse 16:16, Exode 30:8, Ézéchiel 44:10, Jérémie 40:16, 41:13, 41:14, 41:16, Daniel 4:15, 1 Samuel 26:21).
+Genèse 2:12 (glose retirée : « le bdellium et la pierre d'onyx »), Amos 9:7 (Kaftor), Isaïe 22:15, Galates 1:12 (« je l'ai reçu ni appris », l'Évangile), Actes 16:12 (« la première ville de ce district de Macédoine »), Psaume 19:11 (« plus doux que le miel », accordé à tout ce qui précède), Ézéchiel 8:11 (Shafân) et 2 Samuel 18:21-32 (le Kouchite), noms alignés sur le reste de la Bible, « la route du champ du Foulon » en 2 Rois 18:17 et Isaïe 36:2 comme en Isaïe 7:3 (même mot hébreu), 2 Chroniques 34:9 sans « des chefs », absent de l'hébreu, et des élisions corrigées (Genèse 16:16, Exode 30:8, Ézéchiel 44:10, Jérémie 40:16, 41:13, 41:14, 41:16, Daniel 4:15, 1 Samuel 26:21).
 
 - [x] Introductions et versets de base de Mémoriser : aucune citation touchée.
 - [x] Cours d'Étude et diagrammes : citations et commentaires accordés (Kaftor, Galates 1:12, Actes 16:12, Psaume 19:11).

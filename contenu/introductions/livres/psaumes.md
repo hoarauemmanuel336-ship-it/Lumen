@@ -32,7 +32,7 @@ Le Psaume 1, sur les deux chemins, sert d’introduction, et le Psaume 150 de co
 
 ## Les grands thèmes
 
-Les psaumes apprennent à parler à Dieu de tout : de la détresse comme de la joie. Ils disent la confiance du croyant : « *Psaume de David. Le Seigneur est mon berger : je ne manque de rien.* » **Psaume 23:1** Ils crient aussi vers Dieu quand il semble absent, et c’est le cri que Jésus reprendra sur la croix : « *Mon Dieu, mon Dieu, tourne-toi vers moi : pourquoi m’as-tu abandonné ? Tu restes loin de mon cri, loin de mon salut.* » **Psaume 22:2**
+Les psaumes apprennent à parler à Dieu de tout : de la détresse comme de la joie. Ils disent la confiance du croyant : « *Psaume de David. Le Seigneur est mon berger : je ne manque de rien.* » **Psaume 23:1** Ils crient aussi vers Dieu quand il semble absent, et c’est le cri que Jésus reprendra sur la croix : « *Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ? Tu restes loin de mon cri, loin de mon salut.* » **Psaume 22:2**
 
 Le Psautier va de la plainte à la louange. Les supplications du début laissent peu à peu place à l’action de grâce, et le recueil se termine par un appel à toute la création : « *Que tout ce qui respire loue le Seigneur ! Alléluia !* » **Psaume 150:6**
 
