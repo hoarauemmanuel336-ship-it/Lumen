@@ -18,4 +18,4 @@ Tobie, Judith, les deux livres des Maccabées et une partie d’Esther nous sont
 
 ## La lecture chrétienne
 
-Toute cette histoire attend un roi. La promesse faite à David par le prophète Natan traverse les siècles, même quand la dynastie a disparu : « *Ta maison et ta royauté seront stables à jamais devant toi ; ton trône sera affermi pour toujours. »”* » **2 Samuel 7:16** Les chrétiens y reconnaissent l’annonce du Christ, « fils de David », dont le règne n’aura pas de fin.
+Toute cette histoire attend un roi. La promesse faite à David par le prophète Natan traverse les siècles, même quand la dynastie a disparu : « *Ta maison et ta royauté seront stables à jamais devant toi ; ton trône sera affermi pour toujours.* » **2 Samuel 7:16** Les chrétiens y reconnaissent l’annonce du Christ, « fils de David », dont le règne n’aura pas de fin.

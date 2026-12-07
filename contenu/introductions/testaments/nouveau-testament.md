@@ -2,7 +2,7 @@ Le Nouveau Testament est la seconde partie de la Bible chrétienne. Il rassemble
 
 ## Le nom
 
-Le mot « testament » traduit ici encore le mot « alliance ». Le Nouveau Testament est le livre de la nouvelle Alliance, que le prophète Jérémie avait annoncée et que Jésus a scellée dans son sang, au soir de la dernière Cène : « *Après le repas, il fit de même avec la coupe, en disant : Cette coupe est la nouvelle alliance en mon sang, versé pour vous.* » **Luc 22:20**
+Le mot « testament » traduit ici encore le mot « alliance ». Le Nouveau Testament est le livre de la nouvelle Alliance, que le prophète Jérémie avait annoncée et que Jésus a scellée dans son sang, au soir de la dernière Cène : « *Après le repas, il fit de même avec la coupe, en disant : “Cette coupe est la nouvelle Alliance en mon sang, versé pour vous.”* » **Luc 22:20**
 
 ## Ce qu’il contient
 

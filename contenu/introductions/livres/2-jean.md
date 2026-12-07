@@ -21,7 +21,7 @@ C’est une courte lettre, de la taille d’une feuille de papyrus, avec une adr
 ## Le plan
 
 - Versets 1 à 3 : l’adresse et la salutation.
-- Versets 4 à 11 : le commandement de l’amour, et la mise en garde contre les séducteurs.
+- Versets 4 à 11 : le commandement de l’amour, et la mise en garde contre les trompeurs.
 - Versets 12 et 13 : l’espoir d’une visite, et les salutations.
 
 ## Les grands thèmes

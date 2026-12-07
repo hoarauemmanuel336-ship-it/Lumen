@@ -1,6 +1,6 @@
 ## Le nom du livre
 
-Le nom vient du grec *Leuitikon*, « le livre des Lévites ». Les Lévites étaient la tribu chargée du service du sanctuaire, et c’est parmi eux que se trouvaient les prêtres, descendants d’Aaron. En hébreu, le livre s’appelle *Wayyiqra*, « Et il appela », d’après son premier mot.
+Le nom vient du grec *Leuitikon*, « le livre des lévites ». Les lévites étaient la tribu chargée du service du sanctuaire, et c’est parmi eux que se trouvaient les prêtres, descendants d’Aaron. En hébreu, le livre s’appelle *Wayyiqra*, « Et il appela », d’après son premier mot.
 
 ## L’auteur
 
@@ -20,10 +20,10 @@ C’est un livre de lois. Il ne raconte presque rien, en dehors de l’installat
 
 ## Le plan
 
-- Chapitres 1 à 7 : les sacrifices (holocauste, offrande, sacrifice de paix, sacrifice pour le péché).
+- Chapitres 1 à 7 : les sacrifices (holocauste, offrande de céréales, sacrifice de paix, sacrifice pour le péché).
 - Chapitres 8 à 10 : la consécration d’Aaron et de ses fils comme prêtres.
 - Chapitres 11 à 15 : le pur et l’impur (animaux, naissance, maladies de la peau).
-- Chapitre 16 : le grand jour du Pardon, *Yom Kippour*.
+- Chapitre 16 : le jour des Expiations, en hébreu *Yom Kippour*.
 - Chapitres 17 à 26 : la « loi de sainteté », qui règle le culte, la vie morale et les fêtes de l’année.
 - Chapitre 27 : les vœux et les offrandes.
 
@@ -31,8 +31,8 @@ C’est un livre de lois. Il ne raconte presque rien, en dehors de l’installat
 
 Tout le livre tient dans un appel de Dieu : « *Parle à toute la communauté d’Israël et dis-leur : Soyez saints, car je suis saint, moi le Seigneur, votre Dieu.* » **Lévitique 19:2** La sainteté de Dieu touche toute la vie : le culte, mais aussi la nourriture, le corps, la famille, le travail et la justice envers le pauvre et l’étranger. C’est dans ce livre que se trouve le commandement que Jésus cite comme le second après l’amour de Dieu : « *Tu ne te vengeras pas et tu ne garderas pas de rancune contre les tiens. Tu aimeras ton prochain comme toi-même. Je suis le Seigneur.* » **Lévitique 19:18**
 
-Le second thème est le pardon. Les sacrifices, et surtout le grand jour du Pardon, montrent que Dieu offre lui-même le moyen d’effacer le péché et de réconcilier son peuple avec lui.
+Le second thème est le pardon. Les sacrifices, et surtout le jour des Expiations, montrent que Dieu offre lui-même le moyen d’effacer le péché et de réconcilier son peuple avec lui.
 
 ## La place dans la Bible
 
-Le lecteur d’aujourd’hui trouve souvent ce livre difficile. Il éclaire pourtant une grande partie du Nouveau Testament. La lettre aux Hébreux présente le Christ comme le grand prêtre qui entre une fois pour toutes dans le sanctuaire, avec son propre sang, et accomplit ce que le jour du Pardon annonçait. Les sacrifices anciens trouvent ainsi leur sens dans le sacrifice unique de la croix, rendu présent à chaque messe. Les règles de pureté, elles, préparaient le peuple à comprendre que Dieu veut un cœur pur, comme Jésus l’enseignera.
+Le lecteur d’aujourd’hui trouve souvent ce livre difficile. Il éclaire pourtant une grande partie du Nouveau Testament. La lettre aux Hébreux présente le Christ comme le grand prêtre qui entre une fois pour toutes dans le sanctuaire, avec son propre sang, et accomplit ce que le jour des Expiations annonçait. Les sacrifices anciens trouvent ainsi leur sens dans le sacrifice unique de la croix, rendu présent à chaque messe. Les règles de pureté, elles, préparaient le peuple à comprendre que Dieu veut un cœur pur, comme Jésus l’enseignera.

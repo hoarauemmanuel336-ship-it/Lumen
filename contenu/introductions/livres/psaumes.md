@@ -4,7 +4,7 @@ Le mot « psaume » vient du grec *psalmos*, qui désigne un chant accompagné
 
 ## L’auteur
 
-Les titres de nombreux psaumes les attribuent à David, le roi musicien, et la tradition a fait de lui l’auteur du livre. D’autres titres nomment Asaph, les fils de Coré, Salomon ou Moïse. Le Psautier est en réalité un recueil formé sur des siècles : il rassemble des chants d’époques et d’auteurs différents, dont certains peuvent remonter à David, et il a été mis en forme par les chantres du Temple de Jérusalem.
+Les titres de nombreux psaumes les attribuent à David, le roi musicien, et la tradition a fait de lui l’auteur du livre. D’autres titres nomment Asaf, les fils de Coré, Salomon ou Moïse. Le Psautier est en réalité un recueil formé sur des siècles : il rassemble des chants d’époques et d’auteurs différents, dont certains peuvent remonter à David, et il a été mis en forme par les chantres du Temple de Jérusalem.
 
 ## La date et le lieu
 

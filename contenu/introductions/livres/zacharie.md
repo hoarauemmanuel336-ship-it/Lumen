@@ -4,7 +4,7 @@ Le livre porte le nom du prophète Zacharie, en hébreu *Zekharyah*, « le Seig
 
 ## L’auteur
 
-Zacharie, fils de Barachie, appartenait sans doute à une famille de prêtres revenue d’exil. Il prêcha en même temps qu’Aggée. Les chapitres 1 à 8 viennent de lui. Les chapitres 9 à 14, très différents de style et de contenu, sont d’un ou de plusieurs prophètes plus tardifs, et ont été joints à son livre.
+Zacharie, fils de Bérékya, appartenait sans doute à une famille de prêtres revenue d’exil. Il prêcha en même temps qu’Aggée. Les chapitres 1 à 8 viennent de lui. Les chapitres 9 à 14, très différents de style et de contenu, sont d’un ou de plusieurs prophètes plus tardifs, et ont été joints à son livre.
 
 ## La date et le lieu
 
@@ -12,7 +12,7 @@ Zacharie a prêché à Jérusalem de 520 à 518 avant Jésus-Christ. La seconde 
 
 ## Le contexte historique
 
-Comme Aggée, Zacharie encourage les exilés revenus à rebâtir le Temple et à reconstruire la communauté. Il annonce que Dieu revient habiter au milieu de son peuple. La seconde partie parle à une communauté qui attend encore la venue du Messie et la victoire finale de Dieu.
+Comme Aggée, Zacharie encourage les exilés revenus à rebâtir le Temple et à reconstruire la communauté. Il annonce que Dieu revient demeurer au milieu de son peuple. La seconde partie parle à une communauté qui attend encore la venue du Messie et la victoire finale de Dieu.
 
 ## Le genre littéraire
 
@@ -26,7 +26,7 @@ La première partie rapporte huit visions nocturnes, pleines de symboles (cavali
 
 ## Les grands thèmes
 
-Dieu revient à Jérusalem et y habite au milieu de son peuple. Le Messie annoncé est un roi pauvre et pacifique : « *Tressaille d’une grande joie, fille de Sion ! Pousse des cris d’allégresse, fille de Jérusalem ! Voici que ton roi vient à toi : il est juste et victorieux, humble et monté sur un âne, et sur un ânon, le petit d’une ânesse.* » **Zacharie 9:9** Le livre parle aussi d’un berger rejeté, vendu pour trente pièces d’argent, et d’un homme transpercé sur qui le peuple se lamentera.
+Dieu revient à Jérusalem et y demeure au milieu de son peuple. Le Messie annoncé est un roi pauvre et pacifique : « *Tressaille d’une grande joie, fille de Sion ! Pousse des cris d’allégresse, fille de Jérusalem ! Voici que ton roi vient à toi : il est juste et victorieux, humble et monté sur un âne, et sur un ânon, le petit d’une ânesse.* » **Zacharie 9:9** Le livre parle aussi d’un berger rejeté, vendu pour trente pièces d’argent, et d’un homme transpercé sur qui le peuple se lamentera.
 
 ## La place dans la Bible
 

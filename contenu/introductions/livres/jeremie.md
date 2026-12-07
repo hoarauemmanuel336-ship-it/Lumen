@@ -30,8 +30,8 @@ Le livre mêle des oracles en poésie, des sermons en prose, des récits biograp
 
 Jérémie est le prophète de la fidélité dans l’épreuve. Dieu l’a choisi avant même sa naissance : « *“Avant de te former dans le ventre de ta mère, je te connaissais ; avant que tu sortes de son sein, je t’ai consacré : je t’ai établi prophète pour les nations.”* » **Jérémie 1:5** Sa mission lui coûte la solitude, le rejet et la persécution, et il le dit à Dieu sans détour.
 
-Il appelle à une religion du cœur, plus profonde que les rites et que la confiance aveugle dans le Temple. Au milieu de la catastrophe, il annonce une nouvelle Alliance, où Dieu écrira sa loi dans les cœurs et pardonnera les péchés.
+Il appelle à une religion du cœur, plus profonde que les rites et que la confiance aveugle dans le Temple. Au milieu de la catastrophe, il annonce une nouvelle Alliance, où Dieu écrira sa Loi dans les cœurs et pardonnera les péchés.
 
 ## La place dans la Bible
 
-Jésus reprend la parole de Jérémie sur le Temple : « *À vos yeux, est-elle une caverne de brigands, cette maison qui porte mon nom ? Moi aussi, je l’ai bien vu, oracle du Seigneur.* » **Jérémie 7:11** À la dernière Cène, il accomplit la promesse de Jérémie, que la lettre aux Hébreux cite longuement : « *Après le repas, il fit de même avec la coupe, en disant : Cette coupe est la nouvelle alliance en mon sang, versé pour vous.* » **Luc 22:20** Les Pères ont vu en Jérémie, le prophète persécuté par son peuple qu’il aimait, une figure du Christ souffrant.
+Jésus reprend la parole de Jérémie sur le Temple : « *À vos yeux, est-elle une caverne de brigands, cette maison qui porte mon nom ? Moi aussi, je l’ai bien vu, oracle du Seigneur.* » **Jérémie 7:11** À la dernière Cène, il accomplit la promesse de Jérémie, que la lettre aux Hébreux cite longuement : « *Après le repas, il fit de même avec la coupe, en disant : “Cette coupe est la nouvelle Alliance en mon sang, versé pour vous.”* » **Luc 22:20** Les Pères ont vu en Jérémie, le prophète persécuté par son peuple qu’il aimait, une figure du Christ souffrant.

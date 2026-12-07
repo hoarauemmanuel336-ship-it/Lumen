@@ -22,7 +22,7 @@ C’est une lettre d’exhortation, chaleureuse, qui contient peut-être des él
 
 - Chapitres 1 et 2 : la nouvelle naissance par le baptême, l’espérance vivante, le peuple saint de Dieu.
 - Chapitres 2 à 4 : la conduite des chrétiens dans la société et la famille, la souffrance à l’exemple du Christ.
-- Chapitres 4 et 5 : l’épreuve, les conseils aux anciens, et les salutations.
+- Chapitres 4 et 5 : l’épreuve, les conseils aux presbytres, et les salutations.
 
 ## Les grands thèmes
 
@@ -32,4 +32,4 @@ Dans l’épreuve, ils suivent l’exemple du Christ, qui a souffert sans rendre
 
 ## La place dans la Bible
 
-L’Église s’appuie sur cette lettre pour parler du sacerdoce commun des baptisés. On y trouve aussi la mention de la descente du Christ aux enfers, où il est allé prêcher aux esprits, reprise dans le Credo. Les conseils aux anciens, invités à paître le troupeau de Dieu, sont lus aux fêtes des saints pasteurs.
+L’Église s’appuie sur cette lettre pour parler du sacerdoce commun des baptisés. On y trouve aussi la mention de la descente du Christ aux enfers, où il est allé prêcher aux esprits, reprise dans le Credo. Les conseils aux presbytres, invités à être les pasteurs du troupeau de Dieu, sont lus aux fêtes des saints pasteurs.

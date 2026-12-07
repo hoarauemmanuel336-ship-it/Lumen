@@ -20,7 +20,7 @@ C’est une courte lettre d’instructions pastorales, proche de la première le
 
 ## Le plan
 
-- Chapitre 1 : l’établissement des anciens dans chaque ville, et la mise en garde contre les faux docteurs.
+- Chapitre 1 : l’établissement des presbytres dans chaque ville, et la mise en garde contre les faux enseignants.
 - Chapitre 2 : la conduite des différents membres de la communauté.
 - Chapitre 3 : la vie chrétienne dans la société, et le salut reçu par le baptême.
 

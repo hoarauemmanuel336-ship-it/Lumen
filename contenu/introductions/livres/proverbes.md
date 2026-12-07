@@ -12,11 +12,11 @@ Les recueils les plus anciens remontent sans doute au temps de la royauté, entr
 
 ## Le contexte historique
 
-Les sages formaient la jeunesse à bien conduire sa vie : parler avec mesure, travailler, éviter la paresse et la colère, choisir ses amis, respecter ses parents, se méfier de la femme étrangère. Israël partageait cette tradition avec ses voisins ; un passage des Proverbes (22:17 à 23:11) est d’ailleurs très proche d’une sagesse égyptienne, celle d’Aménémopé. Mais les sages d’Israël rapportent toute sagesse à Dieu.
+Les sages formaient la jeunesse à bien conduire sa vie : parler avec mesure, travailler, éviter la paresse et la colère, choisir ses amis, respecter ses parents, se méfier de la femme d’autrui. Israël partageait cette tradition avec ses voisins ; un passage des Proverbes (22:17 à 23:11) est d’ailleurs très proche d’une sagesse égyptienne, celle d’Aménémopé. Mais les sages d’Israël rapportent toute sagesse à Dieu.
 
 ## Le genre littéraire
 
-Le livre est fait surtout de maximes de deux vers, souvent en parallèle : le second vers reprend le premier ou lui oppose son contraire. Les chapitres 1 à 9 sont plutôt de longs discours d’un père à son fils, où la Sagesse elle-même prend la parole comme une personne. Le livre se termine par un poème alphabétique sur la femme vaillante.
+Le livre est fait surtout de maximes de deux vers, souvent en parallèle : le second vers reprend le premier ou lui oppose son contraire. Les chapitres 1 à 9 sont plutôt de longs discours d’un père à son fils, où la Sagesse elle-même prend la parole comme une personne. Le livre se termine par un poème alphabétique sur la femme de valeur.
 
 ## Le plan
 
@@ -24,7 +24,7 @@ Le livre est fait surtout de maximes de deux vers, souvent en parallèle : le s
 - Chapitres 10 à 22 : le premier recueil de proverbes de Salomon.
 - Chapitres 22 à 24 : les paroles des sages.
 - Chapitres 25 à 29 : les proverbes de Salomon recopiés par les gens d’Ézékias.
-- Chapitres 30 et 31 : les paroles d’Agur, celles de Lemuel, et l’éloge de la femme vaillante.
+- Chapitres 30 et 31 : les paroles d’Agur, celles de Lemuel, et l’éloge de la femme de valeur.
 
 ## Les grands thèmes
 
@@ -34,4 +34,4 @@ Au chapitre 8, la Sagesse parle comme une personne présente auprès de Dieu dè
 
 ## La place dans la Bible
 
-Le Nouveau Testament reprend plusieurs proverbes, surtout dans la lettre de Jacques et la première lettre de Pierre. La figure de la Sagesse du chapitre 8 a aidé les premiers chrétiens à parler du Christ, Sagesse de Dieu, par qui tout a été fait, comme le dit saint Paul. L’Église lit l’éloge de la femme vaillante comme le portrait de la femme selon Dieu, et la liturgie l’applique aux saintes femmes.
+Le Nouveau Testament reprend plusieurs proverbes, surtout dans la lettre de Jacques et la première lettre de Pierre. La figure de la Sagesse du chapitre 8 a aidé les premiers chrétiens à parler du Christ, Sagesse de Dieu, par qui tout a été fait, comme le dit saint Paul. L’Église lit l’éloge de la femme de valeur comme le portrait de la femme selon Dieu, et la liturgie l’applique aux saintes femmes.

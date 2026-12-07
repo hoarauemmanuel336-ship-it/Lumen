@@ -21,7 +21,7 @@ Le cœur du livre est fait de récits populaires, vivants et souvent rudes, sur 
 ## Le plan
 
 - Chapitres 1 à 3 : l’installation inachevée et la présentation du cycle infidélité, oppression, cri, délivrance.
-- Chapitres 3 à 16 : l’histoire des juges, d’Othoniel à Samson, en passant par Débora, Gédéon et Jephté.
+- Chapitres 3 à 16 : l’histoire des juges, d’Otniel à Samson, en passant par Débora, Gédéon et Jephté.
 - Chapitres 17 à 21 : deux récits qui montrent la dégradation religieuse et morale des tribus.
 
 ## Les grands thèmes

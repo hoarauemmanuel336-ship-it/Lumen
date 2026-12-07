@@ -2,7 +2,7 @@ Sept lettres du Nouveau Testament portent le nom d’autres Apôtres que Paul :
 
 ## Des voix différentes
 
-Ces lettres n’ont pas été écrites ensemble, et chacune a son ton. Jacques, rattaché par la tradition à « Jacques, le frère du Seigneur », chef de l’Église de Jérusalem, écrit un enseignement moral très concret, proche des Proverbes et du Sermon sur la montagne. La première lettre de Pierre encourage des chrétiens dispersés et éprouvés par l’hostilité de leur entourage. La lettre de Jude et la deuxième lettre de Pierre mettent en garde contre de faux docteurs. Les trois lettres de Jean, enfin, sont proches de son Évangile par le vocabulaire : lumière, vérité, amour, demeurer.
+Ces lettres n’ont pas été écrites ensemble, et chacune a son ton. Jacques, rattaché par la tradition à « Jacques, le frère du Seigneur », chef de l’Église de Jérusalem, écrit un enseignement moral très concret, proche des Proverbes et du Sermon sur la montagne. La première lettre de Pierre encourage des chrétiens dispersés et éprouvés par l’hostilité de leur entourage. La lettre de Jude et la deuxième lettre de Pierre mettent en garde contre de faux enseignants. Les trois lettres de Jean, enfin, sont proches de son Évangile par le vocabulaire : lumière, vérité, amour, demeurer.
 
 ## Les auteurs
 

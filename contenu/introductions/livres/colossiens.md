@@ -20,7 +20,7 @@ C’est une lettre doctrinale et pastorale. Elle s’ouvre sur une hymne au Chri
 
 ## Le plan
 
-- Chapitre 1 : l’action de grâce et l’hymne au Christ, premier-né de toute créature.
+- Chapitre 1 : l’action de grâce et l’hymne au Christ, Premier-né de toute créature.
 - Chapitre 2 : la mise en garde contre les fausses doctrines.
 - Chapitres 3 et 4 : la vie nouvelle des ressuscités avec le Christ, la vie de famille, les nouvelles et les salutations.
 

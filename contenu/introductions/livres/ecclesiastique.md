@@ -30,10 +30,10 @@ Le livre suit un ordre assez libre.
 
 ## Les grands thèmes
 
-Toute sagesse vient de Dieu : « *Toute sagesse vient du Seigneur ; elle est avec lui pour toujours.* » **Siracide 1:1** Elle commence par la crainte du Seigneur, et elle se donne à ceux qui l’aiment. Au chapitre 24, la Sagesse raconte qu’elle est sortie de la bouche du Très-Haut et qu’elle a fixé sa demeure en Israël : elle s’identifie à la Loi donnée par Moïse.
+Toute sagesse vient de Dieu : « *Toute sagesse vient du Seigneur ; elle est avec lui pour toujours.* » **Siracide 1:1** Elle commence par la crainte du Seigneur, et elle se donne à ceux qui l’aiment. Au chapitre 24, la Sagesse raconte qu’elle est sortie de la bouche du Très-Haut et qu’elle a dressé sa tente en Jacob : elle s’identifie à la Loi donnée par Moïse.
 
 Le livre unit la prière, le culte et la vie morale. Ben Sira insiste sur la miséricorde envers les pauvres, le respect des parents, le pardon : « *Pardonne à ton prochain le tort qu’il t’a fait, et alors, quand tu prieras, tes péchés te seront remis.* » **Siracide 28:2**
 
 ## La place dans la Bible
 
-Le Siracide fait partie des livres deutérocanoniques, reçus par l’Église catholique et absents de la Bible hébraïque ; on en a retrouvé une grande partie du texte hébreu au XIXᵉ et au XXᵉ siècle. Son appel au pardon annonce celui de Jésus dans le Notre Père. L’éloge de la Sagesse qui vient habiter en Israël prépare le prologue de l’Évangile selon saint Jean, où le Verbe fait chair a dressé sa tente parmi nous. Les Pères l’ont beaucoup cité.
+Le Siracide fait partie des livres deutérocanoniques, reçus par l’Église catholique et absents de la Bible hébraïque ; on en a retrouvé une grande partie du texte hébreu au XIXᵉ et au XXᵉ siècle. Son appel au pardon annonce celui de Jésus dans le Notre Père. L’éloge de la Sagesse qui dresse sa tente en Jacob prépare le prologue de l’Évangile selon saint Jean, où le Verbe fait chair a dressé sa tente parmi nous. Les Pères l’ont beaucoup cité.

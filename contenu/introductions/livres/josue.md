@@ -16,12 +16,12 @@ Après la mort de Moïse, Israël franchit le Jourdain et entre en Canaan, un pa
 
 ## Le genre littéraire
 
-C’est un récit religieux de la prise du pays. Les batailles y sont racontées comme des actions de Dieu plus que comme des exploits militaires : les murailles de Jéricho tombent au son des trompes. La seconde partie est faite de listes géographiques, qui décrivent la part de chaque tribu. Le livre se termine par des discours et un renouvellement de l’Alliance.
+C’est un récit religieux de la prise du pays. Les batailles y sont racontées comme des actions de Dieu plus que comme des exploits militaires : les murailles de Jéricho tombent au son des cors. La seconde partie est faite de listes géographiques, qui décrivent la part de chaque tribu. Le livre se termine par des discours et un renouvellement de l’Alliance.
 
 ## Le plan
 
 - Chapitres 1 à 12 : l’entrée dans le pays, le passage du Jourdain, la prise de Jéricho et d’Aï, les campagnes du sud et du nord.
-- Chapitres 13 à 21 : le partage du pays entre les tribus, les villes de refuge et les villes des Lévites.
+- Chapitres 13 à 21 : le partage du pays entre les tribus, les villes de refuge et les villes des lévites.
 - Chapitres 22 à 24 : les derniers discours de Josué et l’Alliance renouvelée à Sichem.
 
 ## Les grands thèmes
@@ -30,7 +30,7 @@ Dieu tient sa promesse : la terre annoncée à Abraham est donnée à ses desce
 
 Le don de la terre demande la fidélité. Josué place le peuple devant un choix, à Sichem : « *Et s’il ne vous plaît pas de servir le Seigneur, choisissez aujourd’hui qui vous voulez servir, soit les dieux que servaient vos pères au-delà du Fleuve, soit les dieux des Amorites dont vous habitez le pays. Quant à moi et à ma maison, nous servirons le Seigneur, car il est saint.* » **Josué 24:15**
 
-Les récits de destruction totale des villes conquises, l’« anathème », heurtent le lecteur d’aujourd’hui. Ils appartiennent au langage guerrier de l’époque et à une étape de la révélation : l’Église les lit comme l’image d’une rupture radicale avec l’idolâtrie, et non comme un modèle de conduite.
+Les récits où les villes conquises sont « vouées à l’interdit », c’est-à-dire détruites tout entières, heurtent le lecteur d’aujourd’hui. Ils appartiennent au langage guerrier de l’époque et à une étape de la révélation : l’Église les lit comme l’image d’une rupture radicale avec l’idolâtrie, et non comme un modèle de conduite.
 
 ## La place dans la Bible
 

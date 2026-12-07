@@ -28,7 +28,7 @@ C’est un discours d’exhortation, écrit dans le style des orateurs grecs, av
 
 Le livre affirme clairement que l’homme est fait pour l’immortalité et que la mort n’a pas le dernier mot pour le juste : « *Les âmes des justes sont dans la main de Dieu, et nul tourment ne les atteindra.* » **Sagesse 3:1** Il le dit en réponse aux impies qui, persuadés que tout finit avec la mort, persécutent le juste parce que sa vie leur fait reproche.
 
-La Sagesse y est décrite comme un reflet de Dieu lui-même : « *Elle est le rayonnement de la lumière éternelle, le miroir sans tache de l’activité de Dieu, l’image de sa bonté.* » **Sagesse 7:26** Le livre montre aussi que l’on peut connaître Dieu à travers la beauté de ses œuvres (chapitre 13).
+La Sagesse y est décrite comme l’éclat de Dieu lui-même : « *Elle est le rayonnement de la lumière éternelle, le miroir sans tache de l’activité de Dieu, l’image de sa bonté.* » **Sagesse 7:26** Le livre montre aussi que l’on peut connaître Dieu à travers la beauté de ses œuvres (chapitre 13).
 
 ## La place dans la Bible
 

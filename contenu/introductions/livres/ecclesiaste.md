@@ -20,7 +20,7 @@ C’est une réflexion personnelle, faite d’observations, de maximes et de mé
 
 ## Le plan
 
-- Chapitres 1 et 2 : tout est vanité ; l’expérience du roi qui a tout eu.
+- Chapitres 1 et 2 : tout est vapeur ; l’expérience du roi qui a tout eu.
 - Chapitres 3 à 6 : le temps, l’injustice, le travail et la richesse.
 - Chapitres 7 à 12 : des conseils de sagesse, puis le poème de la vieillesse et la conclusion.
 

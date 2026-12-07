@@ -1,6 +1,6 @@
 ## Le nom du livre
 
-Le livre porte le nom de Baruch, fils de Nérias, le secrétaire et le fidèle compagnon du prophète Jérémie.
+Le livre porte le nom de Baruch, fils de Nériya, le secrétaire et le fidèle compagnon du prophète Jérémie.
 
 ## L’auteur
 

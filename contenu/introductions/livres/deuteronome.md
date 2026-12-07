@@ -1,6 +1,6 @@
 ## Le nom du livre
 
-« Deutéronome » vient du grec *deuteronomion*, « seconde loi ». La Bible grecque l’a tiré d’un verset sur le roi d’Israël : « *Lorsqu’il montera sur le trône de sa royauté, il écrira pour lui, dans un livre, une copie de cette loi, d’après l’exemplaire que gardent les prêtres-lévites.* » **Deutéronome 17:18** Le titre convient au livre, qui redit et approfondit la Loi donnée au Sinaï. En hébreu, il s’appelle *Devarim*, « Les paroles ».
+« Deutéronome » vient du grec *deuteronomion*, « seconde loi ». La Bible grecque l’a tiré d’un verset sur le roi d’Israël : « *Lorsqu’il montera sur le trône de sa royauté, il écrira pour lui, dans un livre, une copie de cette Loi, d’après l’exemplaire que gardent les prêtres-lévites.* » **Deutéronome 17:18** Le titre convient au livre, qui redit et approfondit la Loi donnée au Sinaï. En hébreu, il s’appelle *Devarim*, « Les paroles ».
 
 ## L’auteur
 
@@ -24,7 +24,7 @@ C’est un livre de discours, écrit dans un style chaleureux et pressant, qui r
 - Chapitres 5 à 11 : deuxième discours, les dix commandements et l’appel à aimer le Seigneur.
 - Chapitres 12 à 26 : le code deutéronomique, lois sur le culte, la justice, la famille et les pauvres.
 - Chapitres 27 à 30 : les bénédictions et les malédictions, et le choix entre la vie et la mort.
-- Chapitres 31 à 34 : Josué succède à Moïse, le cantique et la bénédiction de Moïse, sa mort sur le mont Nebo.
+- Chapitres 31 à 34 : Josué succède à Moïse, le cantique et la bénédiction de Moïse, sa mort sur le mont Nébo.
 
 ## Les grands thèmes
 

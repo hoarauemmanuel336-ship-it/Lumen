@@ -25,7 +25,7 @@ Après le retour d’exil, une partie du peuple était tentée de se replier sur
 
 ## Les grands thèmes
 
-La miséricorde de Dieu s’étend à tous les peuples, même aux ennemis d’Israël. Jonas le savait, et c’est pour cela qu’il a fui : « *Il pria le Seigneur en disant : “Ah ! Seigneur, n’est-ce pas là ce que je disais quand j’étais encore dans mon pays ? Voilà pourquoi je me suis hâté de fuir à Tarsis : je savais que tu es un Dieu plein de tendresse et de bienveillance, lent à la colère, riche en amour fidèle, et qui renonce au malheur.* » **Jonas 4:2** Le livre se termine par une question de Dieu, laissée ouverte, qui s’adresse au lecteur : Dieu n’aurait-il pas pitié de Ninive, la grande ville, et de ses habitants ?
+La miséricorde de Dieu s’étend à tous les peuples, même aux ennemis d’Israël. Jonas le savait, et c’est pour cela qu’il a fui : « *Il pria le Seigneur en disant : “Ah ! Seigneur, n’est-ce pas là ce que je disais quand j’étais encore dans mon pays ? Voilà pourquoi je me suis hâté de fuir à Tarsis : je savais que tu es un Dieu plein de tendresse et de bienveillance, lent à la colère, riche en amour fidèle, et qui renonce au malheur.”* » **Jonas 4:2** Le livre se termine par une question de Dieu, laissée ouverte, qui s’adresse au lecteur : Dieu n’aurait-il pas pitié de Ninive, la grande ville, et de ses habitants ?
 
 ## La place dans la Bible
 

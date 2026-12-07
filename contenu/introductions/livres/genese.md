@@ -29,7 +29,7 @@ Les chapitres 1 à 11 sont des récits d’origine. Ils disent la vérité sur D
 
 Le premier thème est la création. Dieu crée par sa parole, et ce qu’il fait est bon : « *Au commencement, Dieu créa le ciel et la terre.* » **Genèse 1:1** L’homme et la femme sont faits à l’image de Dieu : « *Dieu créa l’homme à son image, à l’image de Dieu il le créa ; homme et femme il les créa.* » **Genèse 1:27**
 
-Vient ensuite le péché, qui brise l’amitié avec Dieu et se répand de Caïn jusqu’à Babel. Mais Dieu ne laisse pas l’homme à son malheur. Il annonce dès le chapitre 3 que la lignée de la femme écrasera la tête du serpent, puis il appelle Abraham et lui fait une promesse qui concerne le monde entier : « *Je ferai de toi une grande nation, je te bénirai, je rendrai ton nom grand, et tu deviendras une bénédiction. Je bénirai ceux qui te béniront, et je maudirai celui qui te maudira. En toi seront bénies toutes les familles de la terre.* » **Genèse 12:2-3**
+Vient ensuite le péché, qui brise l’amitié avec Dieu et se répand de Caïn jusqu’à Babel. Mais Dieu ne laisse pas l’homme à son malheur. Il annonce dès le chapitre 3 que la descendance de la femme écrasera la tête du serpent, puis il appelle Abraham et lui fait une promesse qui concerne le monde entier : « *Je ferai de toi une grande nation, je te bénirai, je rendrai ton nom grand, et tu deviendras une bénédiction. Je bénirai ceux qui te béniront, et je maudirai celui qui te maudira. En toi seront bénies toutes les familles de la terre.* » **Genèse 12:2-3**
 
 La suite du livre montre la fidélité de Dieu à cette promesse, à travers des hommes faibles et des familles déchirées. L’histoire de Joseph en donne la clé : Dieu sait tirer le bien du mal que font les hommes.
 

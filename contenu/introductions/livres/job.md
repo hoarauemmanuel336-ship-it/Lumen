@@ -16,7 +16,7 @@ Une idée très répandue voulait que Dieu récompense les justes et punisse les
 
 ## Le genre littéraire
 
-Le livre est construit comme un drame. Un prologue et un épilogue en prose racontent l’histoire de Job : Dieu permet à Satan de l’éprouver, Job perd ses biens, ses enfants et sa santé, puis Dieu lui rend le double de ce qu’il avait. Entre les deux, un long poème fait dialoguer Job et ses trois amis venus le consoler, puis un quatrième, et enfin Dieu lui-même, qui parle du milieu de la tempête.
+Le livre est construit comme un drame. Un prologue et un épilogue en prose racontent l’histoire de Job : Dieu permet à l’Accusateur (en hébreu *hassatan*, d’où vient le nom de Satan) de l’éprouver, Job perd ses biens, ses enfants et sa santé, puis Dieu lui rend le double de ce qu’il avait. Entre les deux, un long poème fait dialoguer Job et ses trois amis venus le consoler, puis un quatrième, et enfin Dieu lui-même, qui parle du milieu de la tempête.
 
 ## Le plan
 

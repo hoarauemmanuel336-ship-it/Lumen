@@ -16,7 +16,7 @@ Les lecteurs vivent dans la province perse de Juda, autour du Temple reconstruit
 
 ## Le genre littéraire
 
-C’est la même histoire relue pour enseigner que dans le premier livre. Le Chroniste ne parle presque pas du royaume du Nord, qu’il considère comme séparé du vrai peuple de Dieu, et il s’attarde sur les rois de Juda qui ont réformé le culte : Josaphat, Ézékias, Josias. Il ajoute des discours de prophètes et des détails absents des livres des Rois, et il montre qu’à chaque faute répond une sanction, et à chaque retour vers Dieu une bénédiction.
+C’est la même histoire relue pour enseigner que dans le premier livre. Le Chroniste ne parle presque pas du royaume du Nord, qu’il considère comme séparé du vrai peuple de Dieu, et il s’attarde sur les rois de Juda qui ont réformé le culte : Yehoshafat, Ézékias, Josias. Il ajoute des discours de prophètes et des détails absents des livres des Rois, et il montre qu’à chaque faute répond une sanction, et à chaque retour vers Dieu une bénédiction.
 
 ## Le plan
 

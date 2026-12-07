@@ -16,4 +16,4 @@ Sept lettres sont reconnues par tous comme écrites par Paul lui-même : Romain
 
 ## Les grands thèmes
 
-Paul annonce que l’homme est sauvé par la grâce de Dieu reçue dans la foi au Christ mort et ressuscité, et que cette foi agit par la charité. Par le baptême, le chrétien meurt et ressuscite avec le Christ, et il reçoit l’Esprit Saint qui fait de lui un fils de Dieu. L’Église est le Corps du Christ, où Juifs et païens ne font plus qu’un. Le chrétien attend la venue du Seigneur et la résurrection des morts.
+Paul annonce que l’homme est sauvé par la grâce de Dieu reçue dans la foi au Christ mort et ressuscité, et que cette foi agit par la charité. Par le baptême, le chrétien meurt et ressuscite avec le Christ, et il reçoit l’Esprit Saint qui fait de lui un fils de Dieu. L’Église est le Corps du Christ, où Juifs et païens ne font plus qu’un. Le chrétien attend la Venue du Seigneur et la résurrection des morts.

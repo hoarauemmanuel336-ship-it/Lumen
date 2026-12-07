@@ -4,7 +4,7 @@ Le livre porte le nom du prophète Isaïe, en hébreu *Yeshayahou*, qui veut dir
 
 ## L’auteur
 
-Isaïe, fils d’Amots, a prêché à Jérusalem pendant une quarantaine d’années, à partir de 740 avant Jésus-Christ. Il appartenait sans doute à un milieu proche de la cour et parlait aux rois. Le livre qui porte son nom rassemble ses oracles, mais aussi ceux de prophètes venus plus tard, qui ont prolongé son message au moment de l’exil et après le retour. On distingue ainsi trois grandes parties, que les spécialistes appellent Premier, Deuxième et Troisième Isaïe. La tradition a reçu le tout sous le nom d’Isaïe, et le Nouveau Testament le cite ainsi.
+Isaïe, fils d’Amoç, a prêché à Jérusalem pendant une quarantaine d’années, à partir de 740 avant Jésus-Christ. Il appartenait sans doute à un milieu proche de la cour et parlait aux rois. Le livre qui porte son nom rassemble ses oracles, mais aussi ceux de prophètes venus plus tard, qui ont prolongé son message au moment de l’exil et après le retour. On distingue ainsi trois grandes parties, que les spécialistes appellent Premier, Deuxième et Troisième Isaïe. La tradition a reçu le tout sous le nom d’Isaïe, et le Nouveau Testament le cite ainsi.
 
 ## La date et le lieu
 

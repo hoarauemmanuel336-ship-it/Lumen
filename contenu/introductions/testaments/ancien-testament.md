@@ -2,7 +2,7 @@ L’Ancien Testament est la première partie de la Bible chrétienne. Il rassemb
 
 ## Le nom
 
-Le mot « testament » vient du latin *testamentum*, qui traduit le grec *diathêkê*, lui-même traduction de l’hébreu *berit*, « alliance ». L’Ancien Testament est donc le livre de l’Ancienne Alliance, celle que Dieu a conclue avec Abraham, puis avec son peuple au Sinaï par l’intermédiaire de Moïse. Le mot « ancien » ne veut pas dire « périmé » : il désigne l’Alliance première, que le prophète Jérémie annonçait déjà appelée à être renouvelée : « *Voici venir des jours, oracle du Seigneur, où je conclurai avec la maison d’Israël et la maison de Juda une alliance nouvelle.* » **Jérémie 31:31**
+Le mot « testament » vient du latin *testamentum*, qui traduit le grec *diathêkê*, lui-même traduction de l’hébreu *berit*, « alliance ». L’Ancien Testament est donc le livre de l’Ancienne Alliance, celle que Dieu a conclue avec Abraham, puis avec son peuple au Sinaï par l’intermédiaire de Moïse. Le mot « ancien » ne veut pas dire « périmé » : il désigne l’Alliance première, que le prophète Jérémie annonçait déjà appelée à être renouvelée : « *Voici venir des jours, oracle du Seigneur, où je conclurai avec la maison d’Israël et la maison de Juda une Alliance nouvelle.* » **Jérémie 31:31**
 
 ## Ce qu’il contient
 

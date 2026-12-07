@@ -20,9 +20,9 @@ C’est une lettre de direction pastorale, faite de conseils et d’instructions
 
 ## Le plan
 
-- Chapitre 1 : la mise en garde contre les faux docteurs, et le témoignage de Paul sur la miséricorde reçue.
+- Chapitre 1 : la mise en garde contre les faux enseignants, et le témoignage de Paul sur la miséricorde reçue.
 - Chapitres 2 et 3 : la prière dans l’assemblée, les qualités des évêques et des diacres.
-- Chapitres 4 à 6 : les conseils à Timothée, les veuves, les anciens, les esclaves, les riches.
+- Chapitres 4 à 6 : les conseils à Timothée, les veuves, les presbytres, les esclaves, les riches.
 
 ## Les grands thèmes
 
@@ -32,4 +32,4 @@ La lettre insiste sur la fidélité à la saine doctrine, et elle dit ce qu’es
 
 ## La place dans la Bible
 
-Les lettres pastorales renseignent sur l’organisation de l’Église des origines, avec ses évêques, ses prêtres et ses diacres, et sur l’imposition des mains qui transmet le ministère. L’Église y puise pour sa doctrine sur le sacrement de l’ordre. La prière qu’elle demande a inspiré la prière universelle de la messe : « *J’exhorte donc, avant tout, à faire des demandes, des prières, des intercessions et des actions de grâce pour tous les hommes, pour les rois et pour tous ceux qui détiennent l’autorité, afin que nous menions une vie paisible et tranquille, en toute piété et dignité.* » **1 Timothée 2:1-2**
+Les lettres pastorales renseignent sur l’organisation de l’Église des origines, avec ses évêques, ses presbytres (du grec *presbýteros*, « ancien », d’où vient notre mot « prêtre ») et ses diacres, et sur l’imposition des mains qui transmet le ministère. L’Église y puise pour sa doctrine sur le sacrement de l’ordre. La prière qu’elle demande a inspiré la prière universelle de la messe : « *J’exhorte donc, avant tout, à faire des demandes, des prières, des intercessions et des actions de grâce pour tous les hommes, pour les rois et pour tous ceux qui détiennent l’autorité, afin que nous menions une vie paisible et tranquille, en toute piété et dignité.* » **1 Timothée 2:1-2**

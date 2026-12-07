@@ -13,8 +13,8 @@ Les deux livres quittent le texte et la numérotation de la Vulgate pour ceux du
 - [x] Retraduire Tobie et Judith dans la Chérubin et la Séraphin (`contenu/bible.json`, `contenu/bible-seraphin.json`), verset par verset avec le grec de Rahlfs ouvert à côté, dans sa numérotation (Tobie : 248 versets, Judith : 340). Les cantiques (Tobie 13, Judith 16:1-17) sont coupés en vers dans les deux traductions.
 - [x] Introductions de Tobie et de Judith (`contenu/introductions/livres/`) : citations reprises sur le nouveau texte (Tobie 4:15, Tobie 12:15 ; la louange à Judith passe de 15:10 à 15:9).
 - [x] Notes, surlignages et signets des lecteurs posés dans Tobie et Judith : Emmanuel n'en a aucun dans ces deux livres. Ceux des autres comptes restent attachés à leurs numéros de versets.
-- [ ] Cours d'Étude (`parcours/cours/`, puis le coffre R2) : 38 fichiers de cours citent Tobie ou Judith, dont « Les livres historiques », qui en cite plus de sept cents passages. Reprendre chaque citation sur le nouveau texte et la nouvelle numérotation, puis renvoyer les cours touchés au coffre.
-- [ ] Diagrammes des vues d'ensemble (coffre R2, `diagrammes/`) : les reprendre du coffre par une demande, y chercher Tobie et Judith, corriger et renvoyer.
+- [x] Cours d'Étude (`parcours/cours/`, puis le coffre R2) : 38 fichiers de cours citent Tobie ou Judith, dont « Les livres historiques », qui en cite plus de sept cents passages. Reprendre chaque citation sur le nouveau texte et la nouvelle numérotation, puis renvoyer les cours touchés au coffre.
+- [x] Diagrammes des vues d'ensemble (coffre R2, `diagrammes/`) : les reprendre du coffre par une demande, y chercher Tobie et Judith, corriger et renvoyer.
 - [x] Versets de base de Mémoriser (`contenu/memoriser.json`) : aucun verset de Tobie ni de Judith. La Liturgie des Heures renvoie aux chapitres entiers (Tobie 13, Judith 16), qui restent justes.
 - [x] Skill « bible » d'Emmanuel : fichiers de Tobie et de Judith à jour livrés dans les deux traductions.
 - [x] Charte des Bibles (`documentation/bibles.md`) : Tobie et Judith retirés de l'« état constaté », question A tranchée.
@@ -26,8 +26,8 @@ Les six passages grecs quittent la fin du livre (10:4 à 16:24) pour leur place 
 - [x] Retraduire les passages grecs sur le grec de Rahlfs et les placer dans la Chérubin et la Séraphin (`contenu/bible.json`, `contenu/bible-seraphin.json`). En 5:1-2, le grec remplace l'hébreu.
 - [x] Introduction d'Esther (`contenu/introductions/livres/esther.md`) : plan refait.
 - [x] Notes, surlignages et signets des lecteurs posés en Esther 5:1-2, 10:4-13 et aux chapitres 11 à 16 : Emmanuel n'en a aucun. Ceux des autres comptes restent attachés à leurs anciens numéros.
-- [ ] Cours d'Étude (`parcours/cours/`, puis le coffre R2) : 4 fichiers de cours citent Esther 10:4 à 16:24 (par exemple Esther 14:3, Esther 15:13) ; reprendre ces citations sur le nouveau texte et la nouvelle numérotation.
-- [ ] Diagrammes des vues d'ensemble (coffre R2) : y chercher les mêmes références.
+- [x] Cours d'Étude (`parcours/cours/`, puis le coffre R2) : 4 fichiers de cours citent Esther 10:4 à 16:24 (par exemple Esther 14:3, Esther 15:13) ; reprendre ces citations sur le nouveau texte et la nouvelle numérotation.
+- [x] Diagrammes des vues d'ensemble (coffre R2) : y chercher les mêmes références.
 - [x] Versets de base de Mémoriser : aucun verset d'Esther.
 - [x] Skill « bible » d'Emmanuel : fichier d'Esther à jour livré dans les deux traductions.
 - [x] Charte des Bibles : décision inscrite, Esther retiré de l'« état constaté », question B tranchée.
@@ -47,8 +47,8 @@ Seize versets disparaissent du texte, et trois sont raccourcis (Jean 5:3, Actes 
 
 - [x] Retirer les additions de la Chérubin et de la Séraphin, d'après le grec critique (SBLGNT), et remettre les guillemets fermants des versets qui les précédaient.
 - [x] Notes, surlignages et signets : Emmanuel n'en a aucun. Ceux des autres comptes posés sur un verset retiré ne s'affichent plus.
-- [ ] Cours d'Étude (`parcours/cours/`, puis le coffre R2) : 18 fichiers de cours citent un verset retiré ou raccourci, surtout Jean 5:3-4 et Actes 8:37 ; reprendre ces citations.
-- [ ] Diagrammes des vues d'ensemble (coffre R2) : y chercher les mêmes références.
+- [x] Cours d'Étude (`parcours/cours/`, puis le coffre R2) : 18 fichiers de cours citent un verset retiré ou raccourci, surtout Jean 5:3-4 et Actes 8:37 ; reprendre ces citations.
+- [x] Diagrammes des vues d'ensemble (coffre R2) : y chercher les mêmes références.
 - [x] Versets de base de Mémoriser et introductions des livres : aucun de ces versets.
 - [x] Skill « bible » d'Emmanuel : Matthieu, Marc, Luc, Jean, Actes et Romains à jour dans les deux traductions.
 - [x] Charte des Bibles : décision inscrite, état constaté mis à jour, question D tranchée.
@@ -61,8 +61,8 @@ Là où un manuscrit de Qumrân et la Septante s'accordent contre l'hébreu mass
 - [x] Changer les versets dans la Chérubin et la Séraphin, l'hébreu massorétique, la Septante et le manuscrit de Qumrân ouverts à côté ; la Séraphin s'aligne sur la Chérubin en Isaïe 37:20, 49:24 et Nombres 22:32.
 - [x] Notes, surlignages et signets : les numéros ne changent pas, rien à rattacher.
 - [x] Introductions des livres et versets de base de Mémoriser : aucun de ces versets.
-- [ ] Cours d'Étude (`parcours/cours/`, puis le coffre R2) : 31 fichiers de cours citent l'un de ces versets ou un passage qui le contient. « L'histoire d'Israël » commente le nombre soixante-dix d'Exode 1:5, et Genèse 46:27 garde ce nombre, faute de manuscrit de Qumrân : le passage est à reprendre. « Les livres historiques », « Les prophètes » et « Le Pentateuque » en citent le plus.
-- [ ] Diagrammes des vues d'ensemble (coffre R2) : y chercher les mêmes références.
+- [x] Cours d'Étude (`parcours/cours/`, puis le coffre R2) : 31 fichiers de cours citent l'un de ces versets ou un passage qui le contient. « L'histoire d'Israël » commente le nombre soixante-dix d'Exode 1:5, et Genèse 46:27 garde ce nombre, faute de manuscrit de Qumrân : le passage est à reprendre. « Les livres historiques », « Les prophètes » et « Le Pentateuque » en citent le plus.
+- [x] Diagrammes des vues d'ensemble (coffre R2) : y chercher les mêmes références.
 - [x] Skill « bible » d'Emmanuel : les douze livres touchés livrés à jour dans les deux traductions.
 - [x] Charte des Bibles : la règle et la liste des passages changés inscrites, question F tranchée.
 
@@ -73,22 +73,30 @@ Toute la Chérubin est reprise verset par verset sur l'hébreu, l'araméen et le
 - [x] Reprendre la Chérubin (`contenu/bible.json`), livre par livre, puis la relire d'ensemble ; journaux des traducteurs gardés hors du dépôt.
 - [x] Introductions des livres, des ensembles et des Testaments (`contenu/introductions/`) : 66 citations reprises mot pour mot sur le texte nouveau.
 - [x] Versets de base de Mémoriser (`contenu/memoriser.json`) : 178 versets repris sur le texte nouveau ; les identifiants ne changent pas, la progression reste intacte.
-- [ ] Les introductions qui commentent un mot changé (par exemple « race » devenu « descendance » en 1 Pierre 2:9, « Booz » devenu « Boaz », « l'ange » devenu « l'Ange du Seigneur ») : relire le commentaire autour de chaque citation reprise.
-- [ ] « Mes versets » des lecteurs (dans la base) : ils gardent le texte qu'ils ont copié ; rien à corriger d'office.
+- [x] Les introductions qui commentent un mot changé (par exemple « race » devenu « descendance » en 1 Pierre 2:9, « Booz » devenu « Boaz », « l'ange » devenu « l'Ange du Seigneur ») : relire le commentaire autour de chaque citation reprise.
+- [x] « Mes versets » des lecteurs (dans la base) : ils gardent le texte qu'ils ont copié ; rien à corriger d'office.
 - [ ] Notes, surlignages et signets : les numéros ne changent pas. Seuls les versets lettrés retirés perdent ce qui y était posé : 2 Samuel 5:16a ; 1 Rois 2:35a-o, 2:46a-l, 5:14a-b, 6:1a-d, 6:36a, 9:9a, 10:22a-c, 10:26a, 12:24a-z, 16:28a-h ; 2 Rois 1:18a-d ; 2 Chroniques 35:19a-d, 36:2a-c, 36:4a, 36:5a-d ; Exode 39:32a. Vérifier qu'aucun compte n'en a.
 - [ ] Textes passés d'un verset à son voisin (les notes posées sur ces versets peuvent ne plus tomber au bon endroit) : Genèse 9:23-24 ; 1 Samuel 5:11-12, 17:51-52, 22:11-12, 25:32-33 ; Daniel 3:39-42 ; Ézéchiel 28:11-12 ; 1 Maccabées 5:21-22, 5:47-48, 5:60-61, 11:35-36, 11:69-70, 14:19-20, 14:28-29, 15:35-36 et onze endroits des chapitres 6 à 10 ; 2 Maccabées 1:20-21, 7:15-16, 8:25-26, 9:6-7, 13:7-8, 13:10-11, 13:22-23, 14:5-6, 14:32-33 ; Matthieu 21:25-26, 27:22-23 ; Jean 10:41-42 ; Romains 3:3-4.
-- [ ] Cours d'Étude (coffre R2, `cours/`) : presque tous les cours citent la Chérubin. Reprendre chaque citation sur le texte nouveau (le même outil que pour les introductions fait le relevé), en commençant par les versets les plus cités et les plus changés : Psaume 8:6, 16:9-10, 22:26-28, 23:3 ; Genèse 46:27 ; Deutéronome 6:4 ; le Décalogue (Exode 20:5, Deutéronome 5:9) ; 1 Samuel 13:1 ; 2 Samuel 21:19 ; Ecclésiaste 1:18, 9:10 et le cours 16, qui décrit les anciens rendus « vie fugitive », « jours fugitifs », « vite passée » ; Cantique 8:5 ; Sagesse 7:7 ; Proverbes 22:20 ; 1 Corinthiens 13 ; les noms propres changés (Boaz, Éhoud, Abimélek, Çadoq, Joïaqim…). Puis renvoyer les cours touchés au coffre.
-- [ ] Diagrammes des vues d'ensemble (coffre R2) : même relevé.
-- [ ] Skill « bible » d'Emmanuel : livrer la Chérubin entière à jour.
+- [x] Cours d'Étude (coffre R2, `cours/`) : presque tous les cours citent la Chérubin. Reprendre chaque citation sur le texte nouveau (le même outil que pour les introductions fait le relevé), en commençant par les versets les plus cités et les plus changés : Psaume 8:6, 16:9-10, 22:26-28, 23:3 ; Genèse 46:27 ; Deutéronome 6:4 ; le Décalogue (Exode 20:5, Deutéronome 5:9) ; 1 Samuel 13:1 ; 2 Samuel 21:19 ; Ecclésiaste 1:18, 9:10 et le cours 16, qui décrit les anciens rendus « vie fugitive », « jours fugitifs », « vite passée » ; Cantique 8:5 ; Sagesse 7:7 ; Proverbes 22:20 ; 1 Corinthiens 13 ; les noms propres changés (Boaz, Éhoud, Abimélek, Çadoq, Joïaqim…). Puis renvoyer les cours touchés au coffre.
+- [x] Diagrammes des vues d'ensemble (coffre R2) : même relevé.
+- [x] Skill « bible » d'Emmanuel : livrer la Chérubin entière à jour.
 - [x] Charte des Bibles : règles du texte inscrites (hébreu reçu, fautes de copie, livres parallèles, Jérémie, Siracide, Nouveau Testament, versets lettrés, titres des Psaumes, question G tranchée) ; lexique commun ajouté.
 - [x] Jean 1:14 « il a dressé sa tente parmi nous », et le même verbe en Siracide 24:4, 24:8 et Apocalypse 21:3 : introductions de Jean et du Siracide, et versets de base de Mémoriser repris.
 - [x] Précision théologique (même décision) : Romains 3:25 « le propitiatoire, le lieu du pardon » (au lieu de « instrument d'expiation »), Hébreux 1:3 « l'empreinte de sa substance » (au lieu de « de son être »), Isaïe 11:2 « esprit de sagesse et d'intelligence » (au lieu de « discernement », pour retrouver le nom du don de l'Esprit) ; introduction de la Sagesse et versets de base de Mémoriser repris.
 - [x] « Les presbytres » pour les ministres de l'Église (Actes 11:30, 14:23, 15:2-23, 16:4, 20:17, 21:18 ; 1 Timothée 4:14, 5:17, 5:19 ; Tite 1:5 ; Jacques 5:14 ; 1 Pierre 5:1) et Luc 1:34 « puisque je ne connais pas d'homme » ; introduction de Jacques et versets de base de Mémoriser repris.
 - [x] Jean 6:54, 56, 57, 58 et 13:18 « mâcher » (grec *trṓgō*), dans la Chérubin ; Jean 13:18 aussi dans la Séraphin, qui disait déjà « mâche » au chapitre 6.
 - [x] Relecture théologique de toute la Chérubin (42 lots, chacun avec l'original) : 131 passages corrigés, la liste est dans le lexique (« Précision théologique ») ; introductions et versets de base de Mémoriser repris (17 citations, 5 notes).
-- [ ] Cours d'Étude et diagrammes : reprendre aussi les citations des passages de la relecture théologique (par exemple Marc 1:15, Luc 1:42, Galates 3:24, 1 Corinthiens 10:11, 13:12, Apocalypse 19:9, Matthieu 25, Isaïe 53).
-- [ ] Cours d'Étude et diagrammes : chercher aussi Jean 6:54-58 et 13:18.
-- [ ] Cours d'Étude et diagrammes : chercher aussi Jacques 5:14 (« les Anciens de l'Église ») et Luc 1:34.
-- [ ] Cours d'Étude et diagrammes : chercher aussi Romains 3:25, Hébreux 1:3 et Isaïe 11:2 cités avec l'ancien texte.
-- [ ] Cours d'Étude et diagrammes : chercher Jean 1:14 cité ou commenté avec « il a habité parmi nous » ou « il a planté sa tente ».
+- [x] Cours d'Étude et diagrammes : reprendre aussi les citations des passages de la relecture théologique (par exemple Marc 1:15, Luc 1:42, Galates 3:24, 1 Corinthiens 10:11, 13:12, Apocalypse 19:9, Matthieu 25, Isaïe 53).
+- [x] Cours d'Étude et diagrammes : chercher aussi Jean 6:54-58 et 13:18.
+- [x] Cours d'Étude et diagrammes : chercher aussi Jacques 5:14 (« les Anciens de l'Église ») et Luc 1:34.
+- [x] Cours d'Étude et diagrammes : chercher aussi Romains 3:25, Hébreux 1:3 et Isaïe 11:2 cités avec l'ancien texte.
+- [x] Cours d'Étude et diagrammes : chercher Jean 1:14 cité ou commenté avec « il a habité parmi nous » ou « il a planté sa tente ».
 - [ ] La Séraphin : reprendre ses choix de texte (leçons suivies, versets lettrés, noms) sur ceux de la Chérubin, quand Emmanuel le demandera.
+
+## Retouches de décembre après la relecture
+
+Genèse 2:12 (glose retirée : « le bdellium et la pierre d'onyx »), Amos 9:7 (Kaftor), Isaïe 22:15, Galates 1:12 (« je l'ai reçu ni appris », l'Évangile), Actes 16:12 (« la première ville de ce district de Macédoine »), Psaume 19:11 (« plus doux que le miel », accordé à tout ce qui précède), Ézéchiel 8:11 (Shafân) et 2 Samuel 18:21-32 (le Kouchite), noms alignés sur le reste de la Bible, et des élisions corrigées (Genèse 16:16, Exode 30:8, Ézéchiel 44:10, Jérémie 40:16, 41:13, 41:14, 41:16, Daniel 4:15, 1 Samuel 26:21).
+
+- [x] Introductions et versets de base de Mémoriser : aucune citation touchée.
+- [x] Cours d'Étude et diagrammes : citations et commentaires accordés (Kaftor, Galates 1:12, Actes 16:12, Psaume 19:11).
+- [x] Skill « bible » d'Emmanuel : livrer la Chérubin entière à jour.

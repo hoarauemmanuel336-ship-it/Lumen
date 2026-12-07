@@ -20,7 +20,7 @@ C’est une lettre privée, un billet de recommandation d’une grande délicate
 
 ## Le plan
 
-- Versets 1 à 7 : l’adresse et l’action de grâce pour la charité de Philémon.
+- Versets 1 à 7 : l’adresse et l’action de grâce pour l’amour de Philémon.
 - Versets 8 à 22 : la demande en faveur d’Onésime.
 - Versets 23 à 25 : les salutations.
 

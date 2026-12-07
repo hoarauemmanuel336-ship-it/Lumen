@@ -16,7 +16,7 @@ Des hommes se sont glissés dans les communautés, qui transforment la grâce de
 
 ## Le genre littéraire
 
-C’est une courte lettre d’avertissement, d’un ton vigoureux. Elle cite des exemples tirés de l’Ancien Testament et aussi de livres juifs de l’époque qui ne font pas partie de la Bible, comme le livre d’Hénok.
+C’est une courte lettre d’avertissement, d’un ton vigoureux. Elle cite des exemples tirés de l’Ancien Testament et aussi de livres juifs de l’époque qui ne font pas partie de la Bible, comme le livre d’Hénoch.
 
 ## Le plan
 
@@ -26,7 +26,7 @@ C’est une courte lettre d’avertissement, d’un ton vigoureux. Elle cite des
 
 ## Les grands thèmes
 
-La foi a été transmise une fois pour toutes, et il faut la défendre. Les chrétiens doivent se garder dans l’amour de Dieu, prier dans l’Esprit Saint et avoir pitié de ceux qui hésitent. La lettre se termine par une louange : « *À celui qui peut vous garder de toute chute et vous présenter, sans reproche et dans l’allégresse, devant sa gloire, au seul Dieu, notre Sauveur, par Jésus Christ notre Seigneur, gloire, majesté, force et autorité, avant tous les siècles, maintenant et pour tous les siècles. Amen.* » **Jude 1:24-25**
+La foi a été transmise une fois pour toutes, et il faut la défendre. Les chrétiens doivent se garder dans l’amour de Dieu, prier dans l’Esprit Saint et avoir pitié de ceux qui doutent. La lettre se termine par une louange : « *À celui qui peut vous garder de toute chute et vous présenter, sans reproche et dans l’allégresse, devant sa gloire, au seul Dieu, notre Sauveur, par Jésus Christ notre Seigneur, gloire, majesté, force et autorité, avant tous les siècles, maintenant et pour tous les siècles. Amen.* » **Jude 1:24-25**
 
 ## La place dans la Bible
 

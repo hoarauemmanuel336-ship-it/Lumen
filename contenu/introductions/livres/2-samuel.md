@@ -12,7 +12,7 @@ Le règne de David va d’environ 1010 à 970 avant Jésus-Christ. Les sources d
 
 ## Le contexte historique
 
-Après la mort de Saül, David devient roi de Juda à Hébron, puis de tout Israël. Il prend Jérusalem et en fait sa capitale, y fait monter l’arche d’alliance, et étend son royaume. La fin de son règne est assombrie par des drames familiaux et des révoltes.
+Après la mort de Saül, David devient roi de Juda à Hébron, puis de tout Israël. Il prend Jérusalem et en fait sa capitale, y fait monter l’arche de l’Alliance, et étend son royaume. La fin de son règne est assombrie par des drames familiaux et des révoltes.
 
 ## Le genre littéraire
 

@@ -23,7 +23,7 @@ Les premiers déportés pensaient que l’exil serait court et que Jérusalem ne
 - Chapitres 1 à 3 : la vision de la gloire de Dieu sur un char, et la vocation du prophète.
 - Chapitres 4 à 24 : les oracles contre Jérusalem avant sa chute ; la gloire du Seigneur quitte le Temple.
 - Chapitres 25 à 32 : les oracles contre les nations.
-- Chapitres 33 à 39 : les promesses de restauration, le bon berger, les ossements desséchés.
+- Chapitres 33 à 39 : les promesses de restauration, le pasteur que Dieu suscite, les ossements desséchés.
 - Chapitres 40 à 48 : la vision du Temple nouveau et du pays restauré.
 
 ## Les grands thèmes
@@ -34,4 +34,4 @@ Dieu promet de renouveler son peuple de l’intérieur : « *Je vous donnerai 
 
 ## La place dans la Bible
 
-Jésus se présente comme le bon berger annoncé par Ézéchiel au chapitre 34, celui que Dieu donne à son peuple pour le rassembler. L’eau qui jaillit du Temple et rend la vie partout où elle passe (chapitre 47) est reprise dans l’Évangile selon saint Jean et dans l’Apocalypse. L’Église lit la promesse du cœur nouveau et de l’Esprit comme l’annonce du baptême et de la Pentecôte.
+Jésus se présente comme le bon pasteur annoncé par Ézéchiel au chapitre 34, celui que Dieu donne à son peuple pour le rassembler. L’eau qui jaillit du Temple et rend la vie partout où elle passe (chapitre 47) est reprise dans l’Évangile selon saint Jean et dans l’Apocalypse. L’Église lit la promesse du cœur nouveau et de l’Esprit comme l’annonce du baptême et de la Pentecôte.

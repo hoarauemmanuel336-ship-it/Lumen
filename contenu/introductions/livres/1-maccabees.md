@@ -27,7 +27,7 @@ C’est un récit historique, sobre et précis, écrit à la manière des ancien
 
 ## Les grands thèmes
 
-La fidélité à la Loi vaut plus que la vie. Mattathias refuse de sacrifier aux idoles et appelle ses compatriotes à le suivre : « *Mattathias répondit d’une voix forte : Quand toutes les nations du royaume d’Antiochus lui obéiraient, chacune reniant le culte de ses pères pour se soumettre à ses ordres, moi, mes fils et mes frères, nous suivrons l’alliance de nos pères.* » **1 Maccabées 2:19-20**
+La fidélité à la Loi vaut plus que la vie. Mattathias refuse de sacrifier aux idoles et appelle ses compatriotes à le suivre : « *Mattathias répondit d’une voix forte : “Quand toutes les nations du royaume d’Antiochus lui obéiraient, chacune reniant le culte de ses pères pour se soumettre à ses ordres, moi, mes fils et mes frères, nous suivrons l’Alliance de nos pères.”* » **1 Maccabées 2:19-20**
 
 Dieu donne la victoire à ceux qui combattent pour son Alliance, même en petit nombre face à des armées puissantes. La purification du Temple et la reprise du culte, en 164, sont le sommet du livre : les Juifs célèbrent encore cet événement par la fête de Hanoukka, la fête de la Dédicace.
 

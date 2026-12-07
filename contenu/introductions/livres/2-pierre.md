@@ -12,7 +12,7 @@ Elle est sans doute l’écrit le plus tardif du Nouveau Testament, du début du
 
 ## Le contexte historique
 
-Des faux docteurs se moquent de l’attente du retour du Christ : « *et disant : “Où est la promesse de sa venue ? Depuis que nos pères sont morts, tout demeure comme au commencement de la création.”* » **2 Pierre 3:4** Ils en tirent prétexte pour une vie de désordre. Les lettres de Paul sont déjà réunies et lues, et certains en déforment le sens.
+De faux enseignants se moquent de l’attente du retour du Christ : « *et disant : “Où est la promesse de sa Venue ? Depuis que nos pères sont morts, tout demeure comme au commencement de la création.”* » **2 Pierre 3:4** Ils en tirent prétexte pour une vie de désordre. Les lettres de Paul sont déjà réunies et lues, et certains en déforment le sens.
 
 ## Le genre littéraire
 
@@ -21,7 +21,7 @@ C’est une lettre en forme de testament : l’auteur, sur le point de mourir, 
 ## Le plan
 
 - Chapitre 1 : l’appel à grandir dans la foi, et le témoignage de la Transfiguration.
-- Chapitre 2 : la mise en garde contre les faux docteurs.
+- Chapitre 2 : la mise en garde contre les faux enseignants.
 - Chapitre 3 : le retour du Seigneur, et la patience de Dieu.
 
 ## Les grands thèmes
@@ -30,4 +30,4 @@ La lettre annonce aux chrétiens une promesse inouïe : « *Par elles, il nous
 
 ## La place dans la Bible
 
-La lettre affirme l’inspiration de l’Écriture : « *car aucune prophétie n’est jamais venue de la volonté d’un homme ; c’est poussés par l’Esprit Saint que des hommes ont parlé de la part de Dieu.* » **2 Pierre 1:21** Elle en tire qu’aucune prophétie de l’Écriture ne relève d’une interprétation privée. C’est aussi le premier texte qui range les lettres de Paul parmi les Écritures. L’expression « participants de la nature divine » a nourri toute la théologie de la grâce, surtout en Orient.
+La lettre affirme l’inspiration de l’Écriture : « *car aucune prophétie n’est jamais venue de la volonté d’un homme ; c’est poussés par l’Esprit Saint que des hommes ont parlé de la part de Dieu.* » **2 Pierre 1:21** Elle en tire qu’aucune prophétie de l’Écriture ne relève d’une interprétation personnelle. C’est aussi le premier texte qui range les lettres de Paul parmi les Écritures. L’expression « participants de la nature divine » a nourri toute la théologie de la grâce, surtout en Orient.

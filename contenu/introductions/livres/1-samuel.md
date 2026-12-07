@@ -4,7 +4,7 @@ Les deux livres de Samuel ne formaient à l’origine qu’un seul livre, coupé
 
 ## L’auteur
 
-La tradition juive attribuait le livre à Samuel, puis aux prophètes Natan et Gad pour la suite. Le livre rassemble en réalité des sources variées : récits sur l’arche d’alliance, traditions sur Samuel, récits sur Saül et sur l’ascension de David. Un rédacteur les a réunies dans l’esprit du Deutéronome, comme les livres de Josué, des Juges et des Rois.
+La tradition juive attribuait le livre à Samuel, puis aux prophètes Natan et Gad pour la suite. Le livre rassemble en réalité des sources variées : récits sur l’arche de l’Alliance, traditions sur Samuel, récits sur Saül et sur l’ascension de David. Un rédacteur les a réunies dans l’esprit du Deutéronome, comme les livres de Josué, des Juges et des Rois.
 
 ## La date et le lieu
 
@@ -12,7 +12,7 @@ Les événements se situent au XIᵉ siècle avant Jésus-Christ. Plusieurs sour
 
 ## Le contexte historique
 
-À la fin du temps des Juges, les Philistins, installés sur la côte, menacent les tribus d’Israël et vont jusqu’à capturer l’arche d’alliance. Le peuple réclame un roi, pour être comme les autres nations. Le livre raconte ce passage de la confédération des tribus à la royauté.
+À la fin du temps des Juges, les Philistins, installés sur la côte, menacent les tribus d’Israël et vont jusqu’à capturer l’arche de l’Alliance. Le peuple réclame un roi, pour être comme les autres nations. Le livre raconte ce passage de la confédération des tribus à la royauté.
 
 ## Le genre littéraire
 

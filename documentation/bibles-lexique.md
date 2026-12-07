@@ -1,6 +1,6 @@
 # Lexique de traduction de la Chérubin
 
-Ce lexique fixe la façon dont la Chérubin rend les mots et les formules qui reviennent dans toute la Bible, pour qu'elle reste la même d'un livre à l'autre, quel que soit celui qui traduit. Il complète la charte (`documentation/bibles.md`), qui dit les principes et les décisions d'Emmanuel ; en cas de doute, la charte l'emporte. Chaque choix nouveau fait pendant une traduction y entre aussitôt. La Séraphin aura son propre lexique, qui reprendra les choix de texte et d'interprétation de celui-ci.
+Ce lexique fixe la façon dont la Chérubin rend les mots et les formules qui reviennent dans toute la Bible, pour qu'elle reste la même d'un livre à l'autre, quel que soit celui qui traduit. Il complète la charte (`documentation/bibles.md`), qui dit les principes et les raisons des choix ; en cas de doute, la charte l'emporte. Chaque choix nouveau fait pendant une traduction y entre aussitôt. La Séraphin aura son propre lexique, qui reprendra les choix de texte et d'interprétation de celui-ci.
 
 La règle de fond : un même mot de l'original se rend de la même façon partout où il a le même sens ; un rendu différent répond à un sens différent, jamais au hasard. Les grandes Bibles modernes servent à vérifier qu'on n'a rien manqué, jamais d'autorité : quand elles s'écartent de l'original, c'est l'original qui l'emporte (Emmanuel : Psaume 23:6 « me poursuivront », et non « m'accompagneront »).
 
@@ -132,11 +132,12 @@ Ces rendus viennent de la relecture théologique de toute la Chérubin (décembr
 - *rōṣēaḥ* pour l'homicide involontaire des villes de refuge : « celui qui a tué », « l'auteur de l'homicide » (Nombres 35, Deutéronome 19, Josué 20-21) ; « meurtrier » seulement pour le meurtre voulu.
 - *šûb* dans l'appel du prophète : « se convertir » (Ézéchiel 18:32, 33:11). *rōʿeh ʾeḥād* du nouveau David : « un seul pasteur » (Ézéchiel 34:23, 37:24 ; Jean 10:16).
 - *proskynéō* devant le Christ ressuscité ou dans la bouche des anges : « adorer » (Luc 24:52, Hébreux 1:6). *parthénoi* de la parabole : « les vierges » (Matthieu 25). *deîpnon* de l'Apocalypse : « le repas » (19:9, 19:17). *sárx kaì haîma* : « la chair et le sang » (Matthieu 16:17).
+- *agapáō* et *philéō* : partout « aimer » (Jean 5:20, 11:3, 20:2), sauf en Jean 21:15-17, où les deux verbes alternent exprès : Jésus demande avec *agapáō* « m'aimes-tu ? », Pierre répond avec *philéō* « j'ai de l'amitié pour toi », et la troisième fois Jésus reprend le mot de Pierre. *philéō* est le verbe de *phílos* « ami » (Jean 15:14-15). Lecture de Benoît XVI, audience du 24 mai 2006 ; saint Augustin tenait les deux verbes pour synonymes ici, ce que dira la note de ce passage.
 - Titres messianiques avec majuscule : « le Germe » (Isaïe 4:2), « mon Oint » (Psaume 132:17), « le Soleil de justice » (Malachie 3:20) ; « corne de salut » gardée (2 Samuel 22:3, Psaume 18:3, Luc 1:69).
 
 ## Images et tournures
 
-- Une image que le lecteur français comprend se garde (« le fruit de tes entrailles », « les reins et les cœurs ») ; une tournure qui devient obscure ou fausse en français se rend par son sens (décision du 13 novembre) : « ému aux entrailles » devient « saisi de compassion », « incirconcis des lèvres » devient « qui a du mal à parler », « une corne de salut » devient « une force qui sauve », sauf là où la corne annonce le Messie (Psaume 132:17, Ézéchiel 29:21, Luc 1:69 : « une corne de salut »).
+- Une image que le lecteur français comprend se garde (« le fruit de tes entrailles », « les reins et les cœurs ») ; une tournure qui devient obscure ou fausse en français se rend par son sens (décision du 13 novembre) : « ému aux entrailles » devient « saisi de compassion », « incirconcis des lèvres » devient « qui a du mal à parler », « une corne de salut » devient « une force qui sauve », sauf là où la corne annonce le Messie ou que le Nouveau Testament reprend l'image (Psaume 132:17, Ézéchiel 29:21, 1 Samuel 2:10, 2 Samuel 22:3 et Psaume 18:3, que reprend Luc 1:69 : « une corne de salut »).
 - Les entrailles au sens propre (sacrifices, blessures, maladie) restent « entrailles ».
 
 ## Mesures, monnaies, mois, nombres

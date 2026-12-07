@@ -16,7 +16,7 @@ Salomon, fils de David, hérite d’un royaume étendu et prospère. Il bâtit l
 
 ## Le genre littéraire
 
-C’est une histoire religieuse des rois. Chaque règne est présenté selon un même cadre : l’âge du roi, la durée de son règne, puis un jugement : il fit « ce qui est bien » ou « ce qui est mal aux yeux du Seigneur ». Ce jugement porte surtout sur la fidélité au culte du seul vrai Dieu dans le seul Temple de Jérusalem. Au milieu de ces chroniques, de longs récits racontent l’action des prophètes, surtout Élie.
+C’est une histoire religieuse des rois. Chaque règne est présenté selon un même cadre : l’âge du roi, la durée de son règne, puis un jugement : il fit « ce qui est droit » ou « ce qui est mal aux yeux du Seigneur ». Ce jugement porte surtout sur la fidélité au culte du seul vrai Dieu dans le seul Temple de Jérusalem. Au milieu de ces chroniques, de longs récits racontent l’action des prophètes, surtout Élie.
 
 ## Le plan
 
@@ -32,4 +32,4 @@ La fidélité à Dieu décide du sort des rois. Salomon, comblé de sagesse, se 
 
 ## La place dans la Bible
 
-Le Nouveau Testament se souvient de Salomon et de sa sagesse, et Jésus se dit plus grand que lui : « *Au jour du jugement, la reine du Sud se lèvera avec cette génération, et elle la condamnera ; car elle est venue des extrémités de la terre pour écouter la sagesse de Salomon, et il y a ici bien plus que Salomon.”* » **Matthieu 12:42** Élie, enlevé au ciel au début du livre suivant, est attendu comme celui qui doit revenir avant le Messie : les Évangiles reconnaissent en Jean-Baptiste l’Élie annoncé, et Élie apparaît aux côtés de Moïse à la Transfiguration.
+Le Nouveau Testament se souvient de Salomon et de sa sagesse, et Jésus se dit plus grand que lui : « *Au jour du jugement, la reine du Sud se lèvera avec cette génération, et elle la condamnera ; car elle est venue des extrémités de la terre pour écouter la sagesse de Salomon, et il y a ici bien plus que Salomon.* » **Matthieu 12:42** Élie, enlevé au ciel au début du livre suivant, est attendu comme celui qui doit revenir avant le Messie : les Évangiles reconnaissent en Jean-Baptiste l’Élie annoncé, et Élie apparaît aux côtés de Moïse à la Transfiguration.
