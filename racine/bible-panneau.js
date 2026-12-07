@@ -388,7 +388,9 @@
          au verset), sans la recharger, ce qui garde la sélection et les
          notes ouvertes */
       if (cadre.contentWindow.location.hash === hash) cadre.contentWindow.dispatchEvent(new Event('hashchange'));
-      else cadre.contentWindow.location.hash = hash;
+      /* sans ajouter de pas à l'historique de la page hôte (voir le tiroir
+         dans pages/bible.html) */
+      else { var L = cadre.contentWindow.location; L.replace(L.href.split('#')[0] + (hash || '#')); }
     } catch(_){ cadrePret = false; cadre.src = BP_PAGE + '?p=1' + hash; }
   }
   function hashDe(r){

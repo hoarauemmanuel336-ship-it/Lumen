@@ -531,7 +531,21 @@ input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit
 <script>try{if(/[?&]p=1(&|$)/.test(location.search)){document.documentElement.classList.add('panneau');
 /* la même page sous deux adresses : on demande aux moteurs de n'en retenir
    qu'une, sinon le tiroir ferait doublon avec la page dans les résultats */
-var m=document.createElement('meta');m.name='robots';m.content='noindex';document.head.appendChild(m);}}catch(e){}</script>
+var m=document.createElement('meta');m.name='robots';m.content='noindex';document.head.appendChild(m);
+/* ── LE TIROIR NE TOUCHE PAS À L'HISTORIQUE DE LA PAGE QUI L'OUVRE ──
+   Le cadre du tiroir partage l'historique de la page hôte : chaque passage
+   de la Bible y ajoutait un pas, et le bouton de retour de la page hôte
+   (Étude, par exemple) remontait d'abord, sans rien montrer, dans la Bible
+   cachée du tiroir. Dans le tiroir, chaque changement d'adresse remplace
+   donc le pas présent au lieu d'en ajouter un : les liens internes
+   ordinaires ici, et les adresses posées par le script par poseHash. */
+window.addEventListener('click',function(e){
+if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+var a=e.target&&e.target.closest?e.target.closest('a[href^="#"]'):null;if(!a||a.target)return;
+e.preventDefault();location.replace(a.getAttribute('href'));});}}catch(e){}
+/* pose une adresse interne : dans le tiroir, sans ajouter de pas à l'historique */
+function poseHash(h){h=String(h);if(h.charAt(0)!=='#')h='#'+h;
+if(document.documentElement.classList.contains('panneau'))location.replace(h);else location.hash=h;}</script>
 </head>
 <body>
   <header>
@@ -1181,8 +1195,8 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
   });
   document.getElementById('bacct-x').addEventListener('click', function(){ document.getElementById('bacct-voile').classList.remove('ouvert'); });
   document.getElementById('bacct-voile').addEventListener('click', function(e){ if (e.target === this) this.classList.remove('ouvert'); });
-  document.getElementById('bacct-notes').addEventListener('click', function(){ document.getElementById('bacct-voile').classList.remove('ouvert'); location.hash = '#notes'; });
-  document.getElementById('bacct-signets').addEventListener('click', function(){ document.getElementById('bacct-voile').classList.remove('ouvert'); location.hash = '#signets'; });
+  document.getElementById('bacct-notes').addEventListener('click', function(){ document.getElementById('bacct-voile').classList.remove('ouvert'); poseHash('#notes'); });
+  document.getElementById('bacct-signets').addEventListener('click', function(){ document.getElementById('bacct-voile').classList.remove('ouvert'); poseHash('#signets'); });
   document.getElementById('auth-logout').addEventListener('click', function(){
     try { firebase.auth().signOut(); } catch(e) {}
     document.getElementById('bacct-voile').classList.remove('ouvert');
@@ -1304,7 +1318,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       var el = e.target.closest ? e.target.closest('.trad-ic') : null;
       if (el) { e.stopPropagation(); (m.classList.contains('ouvert') && ic === el) ? ferme() : ouvre(el); return; }
       var aide = e.target.closest ? e.target.closest('.tm-aide') : null;
-      if (aide && m.contains(aide)) { ferme(); location.hash = 'presentation/' + aide.getAttribute('data-aide'); return; }
+      if (aide && m.contains(aide)) { ferme(); poseHash('presentation/' + aide.getAttribute('data-aide')); return; }
       var o = e.target.closest ? e.target.closest('.tm-o') : null;
       if (o && m.contains(o)) { ferme(); choisitTraduction(o.getAttribute('data-tm')); return; }
       if (m.classList.contains('ouvert') && !m.contains(e.target)) ferme();
@@ -1751,7 +1765,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
     var chip = e.target.closest('.sb-chip');
     if (chip) {
       var g2 = gs[parseInt(chip.dataset.g, 10)];
-      location.hash = '#' + g2.slug + '/' + g2.ch + '/' + g2.v1;
+      poseHash('#' + g2.slug + '/' + g2.ch + '/' + g2.v1);
     }
   });
   document.getElementById('sb-vider').addEventListener('click', function(){
@@ -2088,7 +2102,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       if (n) { ouvreNote({ id: n.id, refs: n.refs, t: n.t, ti: n.ti, c: n.c }); return; }
     }
     var f = pt.getAttribute('data-ref') || '';
-    location.hash = '#notes' + (f ? '/' + encodeURIComponent(f) : '');
+    poseHash('#notes' + (f ? '/' + encodeURIComponent(f) : ''));
   }
   function marqueSurlF(){
     var ctx = ctxCourant(); if (!ctx) return;
@@ -2349,7 +2363,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
         try { localStorage.setItem(TRAD_CLE, k); } catch(e) {}
       }
       cibleMuette = cible;
-      if (location.hash === cible) route(); else location.hash = cible;
+      if (location.hash === cible) route(); else poseHash(cible);
     };
     var p = String(el.getAttribute('data-sfrag') || '').split('|');
     if (p.length < 5) { ouvre(null); return; }
@@ -2708,7 +2722,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
 
   function agitNotes(cible){
     if (!cible || !cible.closest) return false;
-    if (cible.closest('[data-sgaller]')) { fermeMenu(); location.hash = '#signets'; return true; }
+    if (cible.closest('[data-sgaller]')) { fermeMenu(); poseHash('#signets'); return true; }
     if (!cible.closest('[data-menu]') && cible.closest('[data-ouvre]')) {
       var no = null, idn = cible.closest('[data-ouvre]').getAttribute('data-ouvre');
       NOTES.forEach(function(x){ if (x.id === idn) no = x; });
@@ -2999,7 +3013,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       if (avecV.length) { sauveSel(); majPlateau(); }
       var p0 = refs[0];
       var cible = !p0.ch ? ('#' + p0.slug) : ('#' + p0.slug + '/' + p0.ch + (p0.v1 ? '/' + p0.v1 : ''));
-      if (location.hash === cible) route(); else location.hash = cible;
+      if (location.hash === cible) route(); else poseHash(cible);
     });
   }
 
@@ -3037,7 +3051,7 @@ var m=document.createElement('meta');m.name='robots';m.content='noindex';documen
       try { localStorage.setItem(TRAD_CLE, k); } catch(e) {}
     }
     var cible = hashSignet(g);
-    if (location.hash === cible) route(); else location.hash = cible;
+    if (location.hash === cible) route(); else poseHash(cible);
   }
   function sauveSignets(){
     var ms = Date.now();
