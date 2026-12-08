@@ -1,0 +1,40 @@
+{
+ "entrees": [
+  {
+   "fichier": "01-la-revelation.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "11-inspiration-verite-et-canon.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "14-le-pentateuque.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "17-les-prophetes.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "21-les-grands-themes-de-l-ecriture.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "34-le-dieu-unique.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "75-la-mort-et-le-jugement-particulier.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "83-le-peche.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "94-la-priere.html",
+   "espece": "cours"
+  }
+ ]
+}
