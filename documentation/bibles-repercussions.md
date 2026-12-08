@@ -110,3 +110,11 @@ Les deux Bibles passent de l'apostrophe droite (') à l'apostrophe courbe (’),
 - [x] Recherche de références et outils de l'IA : ils lisent les deux formes.
 - [x] « Mes versets » des lecteurs : copiés avec l'apostrophe droite, ils restent reconnus comme le même texte que la Bible.
 - [x] Skill « bible » d'Emmanuel : livrée à jour.
+
+## Colossiens 2:12 (8 décembre)
+
+« par la foi en l'action de Dieu » au lieu de « en la puissance de Dieu » : *energeia* se rend par « action » comme en Éphésiens 1:19 et 3:7.
+
+- [x] Cours et diagrammes du coffre (19 fichiers) : citation et explications accordées.
+- [x] Mémoriser, introductions, parcours : aucune citation de ce verset.
+- [x] Skill « bible » d'Emmanuel : livrée à jour.
