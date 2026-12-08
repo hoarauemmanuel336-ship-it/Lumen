@@ -132,3 +132,10 @@ Les deux Bibles passent de l'apostrophe droite (') à l'apostrophe courbe (’),
 
 - [x] Cours et diagrammes du coffre, versets de base de Mémoriser : citations et explications accordées.
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Ce que les contenus disent de la Chérubin (8 décembre)
+
+Les phrases où un cours ou un diagramme décrit la Bible du site (« la Chérubin garde… », « la Bible de ce cours traduit… ») avaient été écrites pour l’ancienne Chérubin. Toutes ont été relues contre le texte actuel, et contre l’original quand elles en parlent. Exemples : Psaume 22:2 sans « tourne-toi vers moi », titres grecs des Psaumes 24 et 93 non repris, Deutéronome 32:8 « fils de Dieu », Galates 5:22 « l’amour », Isaïe 11:2 « intelligence » et « science ».
+
+- [x] Cours du coffre (30 fichiers) et diagrammes (70, 81, 88) : phrases accordées.
+- [x] Introductions et parcours : relus, rien à changer.
