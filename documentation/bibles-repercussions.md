@@ -125,3 +125,10 @@ Les deux Bibles passent de l'apostrophe droite (') à l'apostrophe courbe (’),
 
 - [x] Cours du coffre (19 et 75) : citation accordée.
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Évangile et Bonne Nouvelle (8 décembre)
+
+*euangélion* employé seul devient « l’Évangile » dans tout le Nouveau Testament, comme chez Paul et en Marc 1:15 : Marc 8:35, 10:29, 13:10, 14:9, 16:15, Matthieu 26:13, Actes 15:7. Avec un complément, « la Bonne Nouvelle de… » ; le verbe, « annoncer la Bonne Nouvelle ».
+
+- [x] Cours et diagrammes du coffre, versets de base de Mémoriser : citations et explications accordées.
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
