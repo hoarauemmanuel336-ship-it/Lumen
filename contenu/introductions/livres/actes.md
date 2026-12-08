@@ -30,7 +30,7 @@ C’est un récit historique, écrit selon les règles des historiens de l’ép
 
 L’Esprit Saint conduit l’Église. Jésus le promet avant de monter au ciel, et cette promesse donne le plan du livre : « *Mais vous allez recevoir une force, celle de l’Esprit Saint qui descendra sur vous ; vous serez alors mes témoins à Jérusalem, dans toute la Judée et la Samarie, et jusqu’aux extrémités de la terre.* » **Actes 1:8**
 
-La première communauté de Jérusalem est décrite comme un modèle pour l’Église de tous les temps : « *Ils étaient assidus à l’enseignement des apôtres et à la communion fraternelle, à la fraction du pain et aux prières.* » **Actes 2:42** Le livre montre aussi que l’Évangile est pour tous les peuples, et que rien, ni la prison ni les naufrages, ne peut arrêter la Parole de Dieu.
+La première communauté de Jérusalem est décrite comme un modèle pour l’Église de tous les temps : « *Ils étaient assidus à l’enseignement des Apôtres et à la communion fraternelle, à la fraction du pain et aux prières.* » **Actes 2:42** Le livre montre aussi que l’Évangile est pour tous les peuples, et que rien, ni la prison ni les naufrages, ne peut arrêter la Parole de Dieu.
 
 ## La place dans la Bible
 
