@@ -30,7 +30,7 @@ Les premiers déportés pensaient que l’exil serait court et que Jérusalem ne
 
 Ézéchiel voit la gloire de Dieu venir jusqu’aux exilés, loin du Temple de Jérusalem. Chacun est responsable de ses actes, et Dieu ne veut pas la mort du pécheur, mais qu’il se convertisse et qu’il vive.
 
-Dieu promet de renouveler son peuple de l’intérieur : « *Je vous donnerai un cœur nouveau et je mettrai en vous un esprit nouveau ; j’ôterai de votre chair le cœur de pierre et je vous donnerai un cœur de chair.* » **Ézéchiel 36:26** La vision des ossements desséchés qui reprennent vie sous le souffle de l’Esprit annonce la renaissance d’Israël, et le livre se termine sur le nom de la ville nouvelle : « *Le tour de la ville mesurera environ neuf kilomètres et demi. Et désormais, le nom de la ville sera : “Le Seigneur est là.”* » **Ézéchiel 48:35**
+Dieu promet de renouveler son peuple de l’intérieur : « *Je vous donnerai un cœur nouveau et je mettrai en vous un esprit nouveau ; j’ôterai de votre chair le cœur de pierre et je vous donnerai un cœur de chair.* » **Ézéchiel 36:26** La vision des ossements desséchés qui reprennent vie sous le souffle de l’Esprit annonce la renaissance d’Israël, et le livre se termine sur le nom de la ville nouvelle : « *Le tour de la ville mesurera dix-huit mille coudées. Et désormais, le nom de la ville sera : “Le Seigneur est là.”* » **Ézéchiel 48:35**
 
 ## La place dans la Bible
 

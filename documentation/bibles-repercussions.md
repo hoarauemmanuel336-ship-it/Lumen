@@ -161,3 +161,11 @@ Toute la Chérubin a été relue comme un texte français, à la recherche de ce
 - [x] Citations des cours, des diagrammes, des introductions et de Mémoriser : accordées.
 - [x] Texte des cours et des diagrammes autour des citations : accordé (94 cours, 29 diagrammes).
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Les mesures selon la règle mixte (8 décembre)
+
+La Chérubin garde désormais l’unité de l’original (coudée, épha, sicle, talent, denier, séa, mille…) avec son nombre, et ne convertit plus que les dimensions concrètes des récits : environ 380 versets changés, dont toute la Tente, le Temple, la vision d’Ézéchiel, les offrandes de la Loi, les monnaies et les paraboles (Matthieu 5:41 « fais-en deux avec lui », Matthieu 13:33 « trois séas de farine », Matthieu 20 « un denier »).
+
+- [x] Citations des cours, des diagrammes, des introductions et de Mémoriser : accordées.
+- [x] Texte des cours et des diagrammes autour des citations : accordé (65 cours, 19 diagrammes, introduction d’Ézéchiel).
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
