@@ -153,3 +153,11 @@ Les phrases où un cours ou un diagramme décrit la Bible du site (« la Chérub
 
 - [x] Cours du coffre (24 et 34) : citation accordée.
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Relecture du français de la Chérubin (8 décembre)
+
+Toute la Chérubin a été relue comme un texte français, à la recherche de ce qui fait buter le lecteur alors que le sens est juste : constructions en suspens, mots à double lecture, pronoms mal rattachés, calques, accords, tournures familières ou maladroites, titres en désaccord avec le texte. Environ 285 versets et 6 titres de section retouchés, chacun vérifié sur l’original ; avec eux, Joël 1:4 et 2:25 (noms des insectes selon l’hébreu et le lexique), Exode 22:19 (« voué à l’interdit »), Jérémie 52:21 (mesure convertie), Jude 1:4 et 1:15 (« tous les hommes », qui rend le *pasan psychên* de Nestle-Aland sans rompre l’accord).
+
+- [x] Citations des cours, des diagrammes, des introductions et de Mémoriser : accordées.
+- [x] Texte des cours et des diagrammes autour des citations : accordé (94 cours, 29 diagrammes).
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
