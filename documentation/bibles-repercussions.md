@@ -118,3 +118,10 @@ Les deux Bibles passent de l'apostrophe droite (') à l'apostrophe courbe (’),
 - [x] Cours et diagrammes du coffre (19 fichiers) : citation et explications accordées.
 - [x] Mémoriser, introductions, parcours : aucune citation de ce verset.
 - [x] Skill « bible » d'Emmanuel : livrée à jour.
+
+## 2 Corinthiens 5:3 (8 décembre)
+
+« pourvu que, une fois dévêtus, nous ne soyons pas trouvés nus » au lieu de « si toutefois… nous ne sommes pas trouvés nus » : le grec *ei ge kai* pose une condition, que « si toutefois » en fin de phrase laissait en suspens.
+
+- [x] Cours du coffre (19 et 75) : citation accordée.
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
