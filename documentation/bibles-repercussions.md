@@ -139,3 +139,10 @@ Les phrases où un cours ou un diagramme décrit la Bible du site (« la Chérub
 
 - [x] Cours du coffre (30 fichiers) et diagrammes (70, 81, 88) : phrases accordées.
 - [x] Introductions et parcours : relus, rien à changer.
+
+## Exode 34:7 (8 décembre)
+
+« qui garde son amour fidèle jusqu’à mille générations » au lieu de « qui garde la justice et garde son amour fidèle… » : l’hébreu n’a pas « garde la justice », ajout de la traduction grecque ancienne.
+
+- [x] Cours du coffre (9 fichiers) : citation accordée.
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
