@@ -677,11 +677,14 @@ const RECH_JS = `(function(){
      livre reste le même), « Jean 3:16, 18, 20-22 » (le chapitre aussi).
      Une virgule suivie d'un nom de livre ouvre une autre référence ; une
      virgule entre un chapitre et un verset (« Proverbes 3,5 ») reste la
-     référence d'un verset. Chaque morceau est rendu complet, livre compris. */
+     référence d'un verset. L'écriture française des références est lue aussi :
+     la virgule entre chapitre et versets, puis le point entre les versets
+     (« Jn 3, 16-18.21 », « Jn 3,16, 18 ; 4,1 »). Chaque morceau est rendu
+     complet, livre compris. */
   function refDecoupe(txt){
     var gros = String(txt || '').split(/\\s*;\\s*|,(?=\\s*[1-4]?\\s*[a-zA-ZÀ-ɏ])/);
     var out = [], livre = '', chap = '';
-    var nu = /^\\d{1,3}(?:\\s*[:.]\\s*\\d{1,3})?(?:\\s*[-–]\\s*\\d{1,3})?$/;
+    var nu = /^\\d{1,3}(?:\\s*[:.,]\\s*\\d{1,3})?(?:\\s*[-–]\\s*\\d{1,3})?$/;
     function retient(p){
       if (/[a-zA-ZÀ-ɏ]/.test(p)) livre = p.replace(/\\s*\\d{1,3}(?:(?:\\s*[:.,]\\s*|\\s+)\\d{1,3})?(?:\\s*[-–]\\s*\\d{1,3})?\\s*$/, '');
       var m = p.match(/(\\d{1,3})(?:(?:\\s*[:.,]\\s*|\\s+)\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)?\\s*$/);
@@ -690,8 +693,9 @@ const RECH_JS = `(function(){
     }
     gros.forEach(function(g, gi){
       g = g.trim(); if (!g) return;
+      g = g.replace(/(\\d\\s*,\\s*\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)((?:\\s*\\.\\s*\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)+)\\s*$/, function(_, a, b){ return a + b.replace(/\\s*\\.\\s*/g, ', '); });
       var reste = [];
-      var m = g.match(/^(.*?\\d(?:\\s*[:.]\\s*|\\s+)\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)\\s*,\\s*(\\d.*)$/);
+      var m = g.match(/^(.*?\\d(?:\\s*[:.,]\\s*|\\s+)\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)\\s*,\\s*(\\d.*)$/);
       if (m) { g = m[1]; reste = m[2].split(/\\s*,\\s*/); }
       retient((gi > 0 && livre && nu.test(g)) ? livre + ' ' + g : g);
       reste.forEach(function(r){
@@ -730,6 +734,8 @@ const RECH_JS = `(function(){
     if(!m)return null;
     var l=btrouve(m[1]); if(!l)return null;
     var nch=l[2],ch=m[2]?parseInt(m[2],10):0,v1=m[3]?parseInt(m[3],10):0,v2=m[4]?parseInt(m[4],10):v1;
+    /* un chapitre ou un verset 0 n'existe pas */
+    if((m[2]&&!ch)||(m[3]&&!v1)||(m[4]&&!v2))return null;
     if(ch&&nch===1&&!v1){v1=ch;v2=ch;ch=1;}
     if(ch&&ch>nch)return null;
     if(v2<v1){var tv=v1;v1=v2;v2=tv;}

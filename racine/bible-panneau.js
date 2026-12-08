@@ -26,7 +26,7 @@
   var BP_T = {
     bible: 'La Sainte Bible', ouvrir: 'Ouvrir la Bible', page: 'Pleine page',
     ph: 'Aller \u00e0\u2026', aller: 'Aller', fermer: 'Fermer', rech: 'Rechercher', compte: 'Mon compte',
-    inconnue: 'Non reconnue.', errBible: 'La Bible n\u2019a pas pu \u00eatre charg\u00e9e.'
+    inconnue: 'Non reconnue.', nonReconnue: 'Non reconnue : ', errBible: 'La Bible n\u2019a pas pu \u00eatre charg\u00e9e.'
   };
 
   /* ───────── Styles ───────── */
@@ -259,11 +259,14 @@
      livre reste le même), « Jean 3:16, 18, 20-22 » (le chapitre aussi).
      Une virgule suivie d'un nom de livre ouvre une autre référence ; une
      virgule entre un chapitre et un verset (« Proverbes 3,5 ») reste la
-     référence d'un verset. Chaque morceau est rendu complet, livre compris. */
+     référence d'un verset. L'écriture française des références est lue aussi :
+     la virgule entre chapitre et versets, puis le point entre les versets
+     (« Jn 3, 16-18.21 », « Jn 3,16, 18 ; 4,1 »). Chaque morceau est rendu
+     complet, livre compris. */
   function refDecoupe(txt){
     var gros = String(txt || '').split(/\s*;\s*|,(?=\s*[1-4]?\s*[a-zA-ZÀ-ɏ])/);
     var out = [], livre = '', chap = '';
-    var nu = /^\d{1,3}(?:\s*[:.]\s*\d{1,3})?(?:\s*[-–]\s*\d{1,3})?$/;
+    var nu = /^\d{1,3}(?:\s*[:.,]\s*\d{1,3})?(?:\s*[-–]\s*\d{1,3})?$/;
     function retient(p){
       if (/[a-zA-ZÀ-ɏ]/.test(p)) livre = p.replace(/\s*\d{1,3}(?:(?:\s*[:.,]\s*|\s+)\d{1,3})?(?:\s*[-–]\s*\d{1,3})?\s*$/, '');
       var m = p.match(/(\d{1,3})(?:(?:\s*[:.,]\s*|\s+)\d{1,3}(?:\s*[-–]\s*\d{1,3})?)?\s*$/);
@@ -272,8 +275,9 @@
     }
     gros.forEach(function(g, gi){
       g = g.trim(); if (!g) return;
+      g = g.replace(/(\d\s*,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)((?:\s*\.\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)+)\s*$/, function(_, a, b){ return a + b.replace(/\s*\.\s*/g, ', '); });
       var reste = [];
-      var m = g.match(/^(.*?\d(?:\s*[:.]\s*|\s+)\d{1,3}(?:\s*[-–]\s*\d{1,3})?)\s*,\s*(\d.*)$/);
+      var m = g.match(/^(.*?\d(?:\s*[:.,]\s*|\s+)\d{1,3}(?:\s*[-–]\s*\d{1,3})?)\s*,\s*(\d.*)$/);
       if (m) { g = m[1]; reste = m[2].split(/\s*,\s*/); }
       retient((gi > 0 && livre && nu.test(g)) ? livre + ' ' + g : g);
       reste.forEach(function(r){
@@ -327,6 +331,8 @@
     var ch = m[2] ? parseInt(m[2], 10) : 0;
     var v1 = m[3] ? parseInt(m[3], 10) : 0;
     var v2 = m[4] ? parseInt(m[4], 10) : v1;
+    /* un chapitre ou un verset 0 n'existe pas */
+    if ((m[2] && !ch) || (m[3] && !v1) || (m[4] && !v2)) return null;
     if (ch && inf.nch === 1 && !v1) { v1 = ch; v2 = ch; ch = 1; }
     if (ch && ch > inf.nch) return null;
     if (v2 < v1) { var t2 = v1; v1 = v2; v2 = t2; }
@@ -439,23 +445,24 @@
   function vaRef(){ assureIdx().then(vaRefVrai).catch(function(){
     document.getElementById('bp-err').textContent = BP_T.errBible;
   }); }
+  /* Même résultat que la loupe et le champ « Aller à » de la page Bible :
+     chaque référence doit être reconnue, sinon on dit laquelle ne l'est pas ;
+     puis la page du cadre lit la saisie entière (« #ref= ») et ouvre la
+     Bible avec tous les versets sélectionnés, que sa barre de sélection
+     permet ensuite de parcourir. */
   function vaRefVrai(){
     var champ = document.getElementById('bp-ref');
     var err = document.getElementById('bp-err');
-    var morceaux = decoupeRefs(champ.value);
-    var refs = [];
-    for (var i = 0; i < morceaux.length; i++) { var p = parseRef(morceaux[i]); if (p) refs.push(p); }
-    if (!refs.length) { err.textContent = champ.value.trim() ? BP_T.inconnue : ''; return; }
+    var val = String(champ.value || '').replace(/ /g, ' ').trim();
+    if (!val) { err.textContent = ''; return; }
+    var morceaux = decoupeRefs(val);
+    var mauvais = morceaux.filter(function(m){ return !parseRef(m); });
+    if (!morceaux.length || mauvais.length === morceaux.length) { err.textContent = BP_T.inconnue; return; }
+    if (mauvais.length) { err.textContent = BP_T.nonReconnue + mauvais.join(', ') + '.'; return; }
     err.textContent = '';
     champ.value = '';
-    if (refs.length > 1) {
-      refs.forEach(function(r){
-        var deja = MULTI.some(function(m){ return m.slug === r.slug && m.ch === r.ch && m.v1 === r.v1 && m.v2 === r.v2; });
-        if (!deja) MULTI.push(r);
-      });
-      majChips();
-    }
-    va(hashDe(refs[0]));
+    champ.blur();
+    va('#ref=' + encodeURIComponent(val));
   }
   /* Actionner un bouton de la page, à l'intérieur du cadre. Rien n'est
      reconstruit : c'est le bouton d'origine qui reçoit le clic, donc la
