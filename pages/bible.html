@@ -3007,8 +3007,12 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     if (r.v1) { t += ':' + r.v1; if (r.v2 > r.v1) t += '-' + r.v2; }
     return t;
   }
+  /* Chaque référence est sélectionnée, puis on se rend à la première ; la
+     barre de sélection mène aux suivantes. Un chapitre entier (« Psaume 23 »)
+     est sélectionné tout entier, pour que « Psaume 23 ; Psaume 63 » garde
+     les deux ; un livre entier, sans chapitre, ne fait qu'ouvrir le livre. */
   function allerRefs(refs){
-    var avecV = refs.filter(function(r){ return r.ch && r.v1; });
+    var avecV = refs.filter(function(r){ return r.ch; });
     var besoins = {};
     avecV.forEach(function(r){ besoins[r.slug] = 1; });
     return Promise.all(Object.keys(besoins).map(livreDataSur)).then(function(){
@@ -3019,7 +3023,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         if (!ch) return;
         var ok = {};
         ch.versets.forEach(function(v){ ok[v.v] = 1; });
-        for (var v = r.v1; v <= r.v2; v++) if (ok[v] && selIdx(r.slug, r.ch, v) < 0) SEL.push({ s: r.slug, c: r.ch, v: v });
+        var de = r.v1 || 1, a = r.v1 ? r.v2 : ch.versets.reduce(function(m, x){ return Math.max(m, x.v); }, 0);
+        for (var v = de; v <= a; v++) if (ok[v] && selIdx(r.slug, r.ch, v) < 0) SEL.push({ s: r.slug, c: r.ch, v: v });
       });
       if (avecV.length) { sauveSel(); majPlateau(); }
       var p0 = refs[0];
