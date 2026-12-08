@@ -146,3 +146,10 @@ Les phrases où un cours ou un diagramme décrit la Bible du site (« la Chérub
 
 - [x] Cours du coffre (9 fichiers) : citation accordée.
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Psaume 139:6 (8 décembre)
+
+« Une connaissance si merveilleuse me dépasse : trop haute pour que je l’atteigne » au lieu de « Savoir si merveilleux… » : l’hébreu dit *da'at*, « connaissance », et le nom sans article se lisait d’abord comme le verbe « savoir ».
+
+- [x] Cours du coffre (24 et 34) : citation accordée.
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
