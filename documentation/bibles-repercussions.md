@@ -214,3 +214,9 @@ Les deux Bibles portent les lettres hébraïques des poèmes alphabétiques (251
 
 - [x] Page Bible : les lettres s’affichent devant leur verset.
 - [x] Skill « bible » d’Emmanuel : livrée à jour (une ligne « ### » devant le verset).
+
+## Les 28 diagrammes renvoyés (9 décembre)
+
+Les 28 vues d’ensemble qu’un cours de même nom avait écrasées (thèmes 64 à 104) sont revenues au coffre dans leur version validée du 5 décembre, puis ont été accordées à la Chérubin actuelle : 160 citations remplacées, 15 diagrammes relus autour des citations (« presbytres » en Jacques 5:14 et 1 Pierre 5, « le bon pasteur », Boaz, Ézékias).
+
+- [x] Les 28 diagrammes : accordés et renvoyés au coffre.
