@@ -199,3 +199,11 @@ Les cours et les diagrammes écrivent désormais les noms bibliques comme la Ch�
 
 - [x] Cours et diagrammes du coffre (43 cours, 2 diagrammes) : accordés.
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Noms écrits de deux façons dans la Chérubin (9 décembre)
+
+Vingt noms qui avaient deux graphies pour un même nom hébreu n’en ont plus qu’une (le détail est dans le lexique, Noms propres) : 41 versets, dont Saba en Genèse 10 et 25 et 1 Chroniques 1, Nébo en Isaïe et Jérémie, Naaman, Béria et Yeïel dans les généalogies.
+
+- [x] Citations des cours, des diagrammes et des introductions : accordées.
+- [x] Texte des cours, des diagrammes et de l’introduction d’Osée (« Bééri », « Nébo ») : accordé (8 cours, 2 diagrammes).
+- [x] Skill « bible » d’Emmanuel : livrée à jour.

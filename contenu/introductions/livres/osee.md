@@ -4,7 +4,7 @@ Le livre porte le nom du prophète Osée, en hébreu *Hoshéa*, « il a sauvé�
 
 ## L’auteur
 
-Osée, fils de Beéri, est le seul prophète écrivain originaire du royaume du Nord. Ses oracles ont été recueillis par des disciples, qui les ont emportés à Jérusalem après la chute de Samarie et les ont complétés pour le royaume de Juda.
+Osée, fils de Bééri, est le seul prophète écrivain originaire du royaume du Nord. Ses oracles ont été recueillis par des disciples, qui les ont emportés à Jérusalem après la chute de Samarie et les ont complétés pour le royaume de Juda.
 
 ## La date et le lieu
 
