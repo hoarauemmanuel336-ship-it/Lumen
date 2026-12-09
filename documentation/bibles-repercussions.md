@@ -192,3 +192,10 @@ Toute la Chérubin a été relue une seconde fois, en lots plus petits, pour tou
 - [x] Citations des cours, des diagrammes, des introductions et de Mémoriser : accordées.
 - [x] Texte des cours et des diagrammes autour des citations : accordé (101 cours, 11 diagrammes).
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Noms propres des cours accordés à la Chérubin (9 décembre)
+
+Les cours et les diagrammes écrivent désormais les noms bibliques comme la Chérubin : Melchisédek, Ézékias, Miriam, Sara, Yotam, Mésha, Ashéra, Asarhaddon, Harân, Bashân, Meguiddo, Saphire, Qeriyoth, Élie. Restent tels quels les citations du Catéchisme et du Missel (« Melchisédech »), les translittérations de l’hébreu (*Miryam*), les personnes d’aujourd’hui (Sarah Mullally, le cardinal Sarah, Elie Wiesel) et la bataille de Qadesh sur l’Oronte ; le cours 13 garde aussi « Qadesh » pour l’oasis, qu’il présente comme le Cadès de la Chérubin. Dans la Chérubin, 2 Rois 19:37 et Isaïe 37:38 écrivent « Asarhaddon », comme Esdras et Tobie.
+
+- [x] Cours et diagrammes du coffre (43 cours, 2 diagrammes) : accordés.
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
