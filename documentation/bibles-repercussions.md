@@ -169,3 +169,11 @@ La Chérubin garde désormais l’unité de l’original (coudée, épha, sicle,
 - [x] Citations des cours, des diagrammes, des introductions et de Mémoriser : accordées.
 - [x] Texte des cours et des diagrammes autour des citations : accordé (65 cours, 19 diagrammes, introduction d’Ézéchiel).
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Plus aucune conversion (9 décembre)
+
+La Chérubin garde les mesures, les monnaies, les heures et les dates de l’original : plus de parenthèses de calendrier (141 versets), plus de mètres, litres, kilos ni d’heures modernes (65 versets ; « la sixième heure », « soixante stades », « trois séas »).
+
+- [x] Citations des cours, des diagrammes, des introductions et de Mémoriser : accordées.
+- [x] Phrases des cours qui décrivaient les conversions : accordées.
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
