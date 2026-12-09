@@ -918,6 +918,26 @@ html body .nb2 .nb2-ti::placeholder{color:var(--h-t4);font-style:italic}
 html body .nb2 .nb2-ti+.nb-zone,html body .nb2 .nb2-ti+.nb-zone:focus{margin-top:10px;padding-top:8px;border-top:0}
 @media(max-width:720px){html body .nb2 .nb2-ti{font-size:22px}}
 
+/* ── LA RANGÉE DES RÉFÉRENCES CHOISIES ──
+   Sur ordinateur comme sur téléphone, les références tiennent sur une seule
+   rangée, qui défile de côté : beaucoup de références ne mangent pas l'écran
+   (Emmanuel : « regarde la place que ça prend sur l'écran »). Sur
+   ordinateur, des flèches la font glisser ; sur téléphone, le doigt. */
+html body #sel-barre .sb-refs-cadre{position:relative;display:flex;flex:1 1 0;min-width:0}
+html body #sel-barre .sb-refs{flex:1 1 0;flex-wrap:nowrap;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+html body #sel-barre .sb-refs::-webkit-scrollbar{display:none}
+html body #sel-barre .sb-chip{flex:none;white-space:nowrap}
+/* les flèches se posent sur les bouts de la rangée, sur un fondu qui fait
+   comprendre que la rangée continue de ce côté */
+html body #sel-barre .sb-fl{
+  position:absolute;top:0;bottom:0;z-index:1;width:56px;display:flex;align-items:center;cursor:pointer;
+  color:var(--h-t1);-webkit-tap-highlight-color:transparent;transition:color .25s}
+html body #sel-barre .sb-fl[hidden]{display:none}
+html body #sel-barre .sb-fl-g{left:0;justify-content:flex-start;padding-left:4px;background:linear-gradient(90deg,var(--h-s1) 45%,transparent)}
+html body #sel-barre .sb-fl-d{right:0;justify-content:flex-end;padding-right:4px;background:linear-gradient(270deg,var(--h-s1) 45%,transparent)}
+html body #sel-barre .sb-fl svg{width:26px;height:26px;padding:4px;background:var(--h-s3);box-sizing:border-box}
+html body #sel-barre .sb-fl:hover{color:var(--h-or)}
+
 /* ── LE CHEVRON DE LA BARRE DE SÉLECTION ──
    Sur téléphone seulement : un chevron à droite des références replie ou
    rouvre les actions. Repliée, la barre ne garde que les références. */
@@ -934,11 +954,16 @@ html body .sb-pli{display:none}
   html body .sb-pli svg{transition:transform .25s}
   html body #sel-barre.replie .sb-pli svg{transform:rotate(180deg)}
   html body #sel-barre.replie :is(.sb-act,.sb-surl){display:none!important}
+  /* la rangée des références laisse la place du chevron ; le doigt la fait
+     glisser, sans flèches */
+  html body #sel-barre .sb-refs-cadre{flex:none;align-self:stretch;width:auto;max-width:calc(100% - 40px);margin-right:40px}
+  html body #sel-barre .sb-refs{padding-right:0;max-height:none}
+  html body #sel-barre .sb-fl{display:none!important}
 }
 /* dépliée, la barre ne montre que le bandeau des actions et son chevron :
    les références n'y servent à rien (voulu par Emmanuel) */
 @media(max-width:720px){
-  html body #sel-barre:not(.replie) .sb-refs{display:none}
+  html body #sel-barre:not(.replie) .sb-refs-cadre{display:none}
   html body #sel-barre:not(.replie) .sb-int{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px}
   html body #sel-barre:not(.replie) .sb-act{flex:1 1 0;min-width:0;width:auto;order:1}
   html body #sel-barre:not(.replie) .sb-pli{position:static;order:2;flex:none}

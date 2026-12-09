@@ -580,7 +580,12 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
 
   <div id="sel-barre">
     <div class="sb-int">
-      <div class="sb-refs" id="sb-refs"></div>
+      <!-- sur ordinateur, deux flèches font défiler la rangée des références -->
+      <div class="sb-refs-cadre">
+        <span class="sb-fl sb-fl-g" id="sb-fl-g" role="button" tabindex="0" aria-label="Références précédentes" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="sb-refs" id="sb-refs"></div>
+        <span class="sb-fl sb-fl-d" id="sb-fl-d" role="button" tabindex="0" aria-label="Références suivantes" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
       <!-- sur téléphone : afficher ou masquer les actions -->
       <span class="sb-pli" id="sb-pli" role="button" tabindex="0" aria-label="Masquer les actions" aria-expanded="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       <div class="sb-act">
@@ -1770,6 +1775,32 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       if (!on) sp.classList.remove('cible');
     });
   }
+  /* la rangée des références défile de côté. Sur ordinateur, une flèche
+     paraît au bout où il reste des références cachées et fait glisser la
+     rangée d'une largeur presque entière (Emmanuel : la molette seule « ce
+     n'est pas intuitif ») ; la molette marche aussi */
+  (function(){
+    var z = document.getElementById('sb-refs'), g = document.getElementById('sb-fl-g'), d = document.getElementById('sb-fl-d');
+    function maj(){
+      var reste = z.scrollWidth - z.clientWidth - z.scrollLeft;
+      g.hidden = z.scrollLeft <= 2;
+      d.hidden = reste <= 2;
+    }
+    function glisse(sens){ z.scrollBy({ left: sens * Math.max(120, z.clientWidth * 0.8), behavior: 'smooth' }); }
+    [[g, -1], [d, 1]].forEach(function(x){
+      x[0].addEventListener('click', function(){ glisse(x[1]); });
+      x[0].addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); glisse(x[1]); } });
+    });
+    z.addEventListener('scroll', maj, { passive: true });
+    z.addEventListener('wheel', function(e){
+      if (Math.abs(e.deltaX) > Math.abs(e.deltaY) || z.scrollWidth <= z.clientWidth) return;
+      e.preventDefault();
+      z.scrollLeft += e.deltaY;
+    }, { passive: false });
+    window.addEventListener('resize', maj);
+    if (window.ResizeObserver) new ResizeObserver(maj).observe(z);
+    new MutationObserver(function(){ z.scrollLeft = 0; maj(); }).observe(z, { childList: true });
+  })();
   document.getElementById('sb-refs').addEventListener('click', function(e){
     var x = e.target.closest('.sb-x');
     var gs = groupes();
