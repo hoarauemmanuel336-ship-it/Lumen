@@ -1,0 +1,60 @@
+{
+  "adresse": "anima-christi",
+  "description": "L’Anima Christi de Marco Frisina : le texte latin et sa traduction française côte à côte, la présentation de la prière et trois interprétations en vidéo.",
+  "presentation": [
+    "L’Anima Christi, en latin « Âme du Christ », est une prière de l’Église latine qu’on dit surtout après la communion, quand on vient de recevoir le Christ. Le Missel romain la range parmi les prières d’action de grâce après la messe. Son auteur reste inconnu. On l’a longtemps attribuée à saint Ignace de Loyola, qui la recommande à plusieurs reprises dans ses *Exercices spirituels*, et des éditions plus tardives du livre l’impriment même en tête. Elle circulait pourtant déjà au XIVe siècle, plus de cent ans avant sa naissance.",
+    "Dans l’hostie, le fidèle vient de recevoir le Christ tout entier : son corps, son sang, son âme et sa divinité. La prière nomme tour à tour son âme, son corps, son sang, l’eau de son côté et sa Passion, et attend de chacun un fruit de la communion. L’eau du côté rappelle le coup de lance du Calvaire : *« Cependant, un des soldats lui transperça le côté avec sa lance, et aussitôt il en sortit du sang et de l’eau. »* **Jean 19:34** Saint Augustin voyait dans ce côté ouvert la porte de la vie, d’où coulent les sacrements de l’Église. Le latin *inebria*, traduit par « enivre-moi », parle d’une joie qui déborde : saint Ambroise chantait déjà dans une hymne latine la *sobria ebrietas*, la « sobre ivresse » de l’Esprit.",
+    "Puis la prière demande à être caché dans les plaies du Christ, que le prophète Isaïe annonçait déjà : *« Mais lui, il a été transpercé à cause de nos révoltes, broyé à cause de nos fautes ; le châtiment qui nous rend la paix est tombé sur lui, et c’est par ses blessures que nous sommes guéris. »* **Isaïe 53:5** Elle s’achève sur l’heure de la mort : le fidèle demande que le Christ l’appelle à lui, pour le louer avec les saints pour toujours.",
+    "Marco Frisina, prêtre romain né en 1954, dirige depuis 1985 la chapelle musicale de Saint-Jean-de-Latran. Il a mis la prière en musique et l’a enregistrée avec le chœur du diocèse de Rome, qu’il a fondé en 1984 ; le chant paraît en 2000 sur l’album *Pane di vita nuova*. Frisina en a fait un chant à refrain : les quatre premières invocations l’ouvrent, reviennent après chaque strophe et le concluent, si bien que toute l’assemblée peut les reprendre. On le chante aujourd’hui bien au-delà de l’Italie, souvent pendant la communion."
+  ],
+  "langue": "Latin",
+  "source": "Texte latin : prière du XIVe siècle. Traduction : Lumen Veritatis. Vidéos : YouTube.",
+  "original": [
+    "Anima Christi, sanctifica me.",
+    "Corpus Christi, salva me.",
+    "Sanguis Christi, inebria me.",
+    "Aqua lateris Christi, lava me.",
+    "Passio Christi, conforta me.",
+    "O bone Iesu, exaudi me.",
+    "Intra tua vulnera absconde me.",
+    "Ne permittas me separari a te.",
+    "Ab hoste maligno defende me.",
+    "In hora mortis meae voca me,",
+    "et iube me venire ad te,",
+    "ut cum Sanctis tuis laudem te",
+    "in saecula saeculorum. Amen."
+  ],
+  "traduction": [
+    "Âme du Christ, sanctifie-moi.",
+    "Corps du Christ, sauve-moi.",
+    "Sang du Christ, enivre-moi.",
+    "Eau du côté du Christ, lave-moi.",
+    "Passion du Christ, fortifie-moi.",
+    "Ô bon Jésus, exauce-moi.",
+    "Dans tes plaies, cache-moi.",
+    "Ne permets pas que je sois séparé de toi.",
+    "De l’ennemi mauvais, défends-moi.",
+    "À l’heure de ma mort, appelle-moi,",
+    "et ordonne-moi de venir à toi,",
+    "pour qu’avec tes saints je te loue",
+    "dans les siècles des siècles. Amen."
+  ],
+  "noteTexte": "Chez Frisina, les quatre premières lignes forment un refrain qui ouvre le chant, revient après chaque strophe et le conclut. La prière est donnée ici une seule fois, telle que l’Église la prie.",
+  "versions": [
+    {
+      "youtube": "Jq1KwHUd8gk",
+      "interprete": "Coro della Diocesi di Roma, Marco Frisina",
+      "detail": "L’enregistrement d’origine, album *Pane di vita nuova* (2000)"
+    },
+    {
+      "youtube": "MYXXtmEpW0s",
+      "interprete": "Coro della Diocesi di Roma, Marco Frisina",
+      "detail": "En concert à la cathédrale de Tortone, Perosi Festival 2022"
+    },
+    {
+      "youtube": "8bcGH2RpgOc",
+      "interprete": "Coro della Diocesi di Roma, Marco Frisina",
+      "detail": "Album *Cristo luce di Dio* (2019)"
+    }
+  ]
+}

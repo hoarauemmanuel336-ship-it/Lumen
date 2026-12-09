@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock"><style>html{color-scheme:dark}@media (prefers-color-scheme:dark){html{color-scheme:dark}}@media (prefers-color-scheme:light){html{color-scheme:dark}}</style>
+<title>{{TITRE_PAGE}} · Bibliothèque des chants · Lumen Veritatis</title>
+<script>/* la taille du texte choisie dans « Mon compte », la même que sur les autres pages */try{var k=(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches)?'lv_taille_mobile':'lv_taille_pc';var v=parseFloat(localStorage.getItem(k)||localStorage.getItem('lv_taille'))||1;document.documentElement.style.setProperty('--lvz',v);}catch(e){}</script>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{ADRESSE}}">
+<link rel="icon" href="/icones/lumen-192.png">
+<!--
+  BIBLIOTHÈQUE DES CHANTS : LE MODÈLE D'UNE PAGE DE CHANT
+  La fabrication (fabrication/chants.js) remplit ce modèle pour chaque
+  chant qui a sa fiche dans contenu/chants/, et écrit la page dans
+  site/chants/. Une page fixe, sans la barre du site, comme la Liturgie
+  des Heures : le titre et son étiquette, la présentation, le texte
+  original et sa traduction côte à côte, puis les versions. Une vidéo ne
+  se charge chez YouTube que quand on la lance : avant, seule son image
+  s'affiche. Le mode d'emploi est dans documentation/chants.md.
+-->
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url(/polices/cormorant-garamond-latin-normal.woff2) format('woff2')}
+@font-face{font-family:'Literata';font-style:normal;font-weight:300 700;font-display:swap;src:url(/polices/literata-latin-normal.woff2) format('woff2')}
+@font-face{font-family:'Literata';font-style:italic;font-weight:300 700;font-display:swap;src:url(/polices/literata-latin-italic.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url(/polices/eb-garamond-latin-normal.woff2) format('woff2')}
+:root{--or:#efe6cf;--t1:rgba(255,255,255,.92);--t2:rgba(255,255,255,.78);--t3:rgba(255,255,255,.58);--filet:color-mix(in srgb,#efe6cf 14%,transparent)}
+*{box-sizing:border-box}
+html{background:#000;color-scheme:dark;color:var(--t2);-webkit-text-size-adjust:100%}
+body{margin:0;background:#000;font-family:'Literata',Georgia,serif;font-size:calc(17px*var(--lvz,1));line-height:1.6}
+::selection{background:color-mix(in srgb,#efe6cf 50%,transparent);color:#000}
+main{max-width:860px;margin:0 auto;padding:28px 22px 80px}
+a{color:var(--or)}
+.retour{display:inline-block;font-family:'EB Garamond',Georgia,serif;font-size:16px;color:var(--or);text-decoration:none;opacity:.85}
+.retour:hover{opacity:1}
+/* l'en-tête : la bibliothèque et la section, le titre, l'auteur, l'étiquette */
+.surtitre{font-family:'EB Garamond',Georgia,serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin:34px 0 0;opacity:.9}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:48px;line-height:1.08;color:#fff;margin:10px 0 8px}
+.auteur{font-family:'EB Garamond',Georgia,serif;font-size:calc(18px*var(--lvz,1));color:var(--t2);margin:0}
+.etiquette{display:inline-block;margin:16px 0 0;padding:4px 11px 3px;border:1px solid color-mix(in srgb,#efe6cf 45%,transparent);font-family:'EB Garamond',Georgia,serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+/* la présentation */
+.presentation{margin:34px 0 0}
+/* justifiée aux deux bords, comme la Bible et les cours */
+.presentation p{margin:0 0 16px;color:var(--t1);text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
+.presentation p:last-child{margin-bottom:0}
+.presentation b{font-weight:600;color:#fff}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;line-height:1.15;color:#fff;margin:52px 0 0;padding-bottom:10px;
+  border-bottom:1px solid transparent;border-image:linear-gradient(90deg,color-mix(in srgb,#efe6cf 38%,transparent),transparent) 1}
+/* le texte : l'original et la traduction côte à côte, ligne à ligne,
+   justifiés aux deux bords comme la Bible, prose comme vers */
+.texte{display:grid;grid-template-columns:1fr 1fr;column-gap:0;margin:24px 0 0}
+.texte .col{font-family:'EB Garamond',Georgia,serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin:0 0 10px}
+.texte p{margin:0;padding:3px 0;text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
+.texte .lie{white-space:nowrap}
+.texte .o{color:var(--t1);padding-right:26px}
+.texte .t{color:var(--t2);padding-left:26px;border-left:1px solid var(--filet)}
+.texte .col.t{padding-bottom:3px}
+.note{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2;margin:18px 0 0;font-size:calc(15px*var(--lvz,1));font-style:italic;color:var(--t3)}
+.protege{text-align:justify;-webkit-hyphens:auto;hyphens:auto;margin:24px 0 0;color:var(--t2);font-style:italic}
+/* les versions : l'image d'abord, la vidéo quand on la lance */
+.versions{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:30px 24px;margin:26px 0 0}
+.version{margin:0}
+.ecran{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:1px solid var(--filet);background:#0c0c0c center/cover no-repeat;cursor:pointer;overflow:hidden}
+/* la règle des diagrammes : coin coupé de 12 px en haut à droite pour les
+   vidéos posées côte à côte, angles droits pour une vidéo seule sur sa
+   ligne ; le script pose « cote » d'après leur place réelle à l'écran */
+.ecran.cote{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+/* le biais du coin, tracé d'un filet */
+.ecran.cote::before{content:'';position:absolute;z-index:1;top:0;right:0;width:12px;height:12px;pointer-events:none;
+  background:linear-gradient(225deg,transparent calc(50% - .7px),color-mix(in srgb,#efe6cf 22%,transparent) calc(50% - .7px) calc(50% + .5px),transparent calc(50% + .5px))}
+.ecran::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45));transition:opacity .3s}
+.ecran:hover::after{opacity:.6}
+.lire{position:absolute;z-index:1;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;border:1px solid color-mix(in srgb,#efe6cf 70%,transparent);background:rgba(0,0,0,.55);transition:background .3s,transform .3s}
+.lire::before{content:'';position:absolute;left:26px;top:21px;border-style:solid;border-width:11px 0 11px 17px;border-color:transparent transparent transparent var(--or)}
+.ecran:hover .lire{background:rgba(0,0,0,.75);transform:scale(1.04)}
+.ecran:focus{outline:none}
+.ecran:focus-visible{outline:1px solid var(--or);outline-offset:3px}
+.ecran.lancee{cursor:default}
+.ecran.lancee::after,.ecran.lancee::before{display:none}
+.ecran iframe{position:absolute;z-index:2;inset:0;width:100%;height:100%;border:0}
+.version figcaption{margin:12px 0 0;font-family:'EB Garamond',Georgia,serif;line-height:1.4}
+.qui{display:block;font-size:calc(18px*var(--lvz,1));color:var(--t1)}
+.quoi{display:block;font-size:calc(15.5px*var(--lvz,1));color:var(--t3);margin-top:3px}
+.quoi a{text-decoration:none;border-bottom:1px solid color-mix(in srgb,#efe6cf 40%,transparent);margin-left:8px;white-space:nowrap}
+.quoi a:hover{border-bottom-color:var(--or)}
+/* les autres chants de la même section */
+.voisins{list-style:none;margin:20px 0 0;padding:0}
+.voisins li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--filet);font-family:'EB Garamond',Georgia,serif;font-size:calc(18px*var(--lvz,1))}
+.voisins li a{color:var(--t1);text-decoration:none}
+.voisins li a:hover{color:var(--or)}
+.voisins .ici{color:var(--or)}
+.voisins .venir{color:var(--t3)}
+.voisins small{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--t3);white-space:nowrap;padding-top:4px}
+.source{margin:56px 0 0;padding-top:16px;border-top:1px solid var(--filet);font-family:'EB Garamond',Georgia,serif;font-size:14px;color:var(--t3)}
+@media (max-width:600px){
+  main{padding:22px 18px 70px}
+  h1{font-size:38px}
+  h2{font-size:26px;margin-top:44px}
+  body{font-size:calc(18px*var(--lvz,1))}
+  /* sur téléphone, les deux colonnes restent côte à côte, plus serrées */
+  .texte{font-size:calc(15.5px*var(--lvz,1));line-height:1.45}
+  .texte p{padding:4px 0}
+  .texte .o{padding-right:12px}
+  .texte .t{padding-left:12px}
+  .versions{grid-template-columns:1fr;gap:28px}
+}
+</style>
+</head>
+<body>
+<main>
+<a class="retour" href="/">← Accueil</a>
+<p class="surtitre">{{SURTITRE}}</p>
+<h1>{{TITRE}}</h1>
+<p class="auteur">{{AUTEUR}}</p>
+{{ETIQUETTE}}
+<section class="presentation">
+{{PRESENTATION}}
+</section>
+<h2>Le texte</h2>
+{{TEXTE}}
+<h2>{{TITRE_VERSIONS}}</h2>
+<div class="versions">
+{{VERSIONS}}
+</div>
+<h2>Du même répertoire</h2>
+<ul class="voisins">
+{{VOISINS}}
+</ul>
+<p class="source">{{SOURCE}}</p>
+</main>
+<script>
+(function () {
+  'use strict';
+  /* une vidéo ne se charge chez YouTube que quand on la lance */
+  function lance(b) {
+    if (b.querySelector('iframe')) return;
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-v') + '?autoplay=1&rel=0';
+    f.title = b.getAttribute('aria-label') || 'Vidéo';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    b.innerHTML = '';
+    b.removeAttribute('role');
+    b.removeAttribute('tabindex');
+    b.classList.add('lancee');
+    b.appendChild(f);
+  }
+  /* coin coupé seulement pour les vidéos qui partagent leur ligne */
+  var ecrans = [].slice.call(document.querySelectorAll('.ecran'));
+  function coins() {
+    ecrans.forEach(function (b) {
+      var h = b.getBoundingClientRect().top;
+      b.classList.toggle('cote', ecrans.some(function (a) {
+        return a !== b && Math.abs(a.getBoundingClientRect().top - h) < 2;
+      }));
+    });
+  }
+  coins();
+  addEventListener('resize', coins);
+  ecrans.forEach(function (b) {
+    b.addEventListener('click', function () { lance(b); });
+    b.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lance(b); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

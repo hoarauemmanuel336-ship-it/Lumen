@@ -1143,6 +1143,10 @@ if (fs.existsSync(RACINE + 'bible-panneau.js')) {
 for (const f of ['memoriser-manifest.webmanifest', 'manifest.webmanifest', 'confidentialite.html', 'nouveautes.html', 'heures.html']) {
   if (fs.existsSync(RACINE + f)) fs.copyFileSync(RACINE + f, `${OUT}/${f}`);
 }
+/* la Bibliothèque des chants : une page par chant qui a sa fiche dans
+   contenu/chants/, faite d'après pages/chant.html (fabrication/chants.js,
+   mode d'emploi dans documentation/chants.md) */
+const CHANTS = require('./chants.js')(OUT, ADRESSE);
 /* le service worker reçoit sa version du build : empreinte de la page, du
    panneau et de lui-même, pour qu'un changement de l'un renouvelle le cache */
 if (fs.existsSync(RACINE + 'memoriser-sw.js')) {
@@ -1739,6 +1743,7 @@ function poseVersSeraphin(livre) {
     '/* Fichier écrit par la fabrication (fabrication/build-bi.js) : ne pas le modifier à la main. */\n'
     + 'export const REFERENCEMENT = ' + JSON.stringify(ref) + ';\n');
   const adresses = ['/', '/bible.html', '/memoriser.html', '/etude.html', '/confidentialite.html', '/nouveautes.html', '/heures.html',
+    ...CHANTS.map(a => '/chants/' + a + '.html'),
     ...Object.keys(ref.cours).map(f => '/parcours/cours/' + encodeURIComponent(f))];
   ecrire('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + adresses.map(a => `  <url><loc>${ADRESSE}${a}</loc></url>`).join('\n') + '\n</urlset>\n');
