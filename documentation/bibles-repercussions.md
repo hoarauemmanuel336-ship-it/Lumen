@@ -184,3 +184,11 @@ La Chérubin garde les mesures, les monnaies, les heures et les dates de l’ori
 
 - [x] Cours du coffre (21, 34, 38) : citation accordée.
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Seconde relecture du français (9 décembre)
+
+Toute la Chérubin a été relue une seconde fois, en lots plus petits, pour tout ce qui fait buter ou relire le lecteur français alors que le sens est juste : pronoms rattachés au mauvais nom ou sans antécédent, phrases en suspens, ellipses, constructions fautives, mots qui font sourire. 432 versets et un titre de section (Baruch 6, « Ces dieux ne valent pas les créatures ») retouchés, chacun vérifié sur l’original ; les passages parallèles restent identiques (Jérémie 10:15 et 51:18, Psaume 18:30 et 2 Samuel 22:30, Isaïe 37:36 et 2 Rois 19:35).
+
+- [x] Citations des cours, des diagrammes, des introductions et de Mémoriser : accordées.
+- [x] Texte des cours et des diagrammes autour des citations : accordé (101 cours, 11 diagrammes).
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
