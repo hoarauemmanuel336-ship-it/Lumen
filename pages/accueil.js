@@ -568,7 +568,9 @@
     a.addEventListener('play', joue);
     a.addEventListener('pause', arrete);
     a.addEventListener('ended', arrete);
-    a.addEventListener('seeked', function () { allume(a.currentTime || 0); if (a.paused && boite.classList.contains('suit')) { y = cible(); boite.scrollTop = Math.round(y); } });
+    /* revenue au début et à l'arrêt, la méditation n'a aucun mot allumé,
+       comme avant sa première écoute */
+    a.addEventListener('seeked', function () { allume(a.paused && !a.currentTime ? -1 : a.currentTime || 0); if (a.paused && boite.classList.contains('suit')) { y = cible(); boite.scrollTop = Math.round(y); } });
     boite.addEventListener('click', function (e) {
       var w = e.target.closest ? e.target.closest('.mw') : null;
       if (!w) return;
@@ -705,6 +707,14 @@
     a.addEventListener('play', etat);
     a.addEventListener('pause', etat);
     a.addEventListener('ended', etat);
+    /* l'écoute finie, la méditation revient au début, à l'arrêt : barre,
+       texte et mots allumés repartent de zéro, prêts pour une réécoute */
+    a.addEventListener('ended', function () {
+      try { a.currentTime = 0; } catch (_) {}
+      barre.value = 0;
+      ici.textContent = minutes(0);
+      remplit();
+    });
     a.addEventListener('loadedmetadata', function () {
       if (isFinite(a.duration) && a.duration > 0) { barre.max = Math.round(a.duration); tout.textContent = minutes(a.duration); remplit(); }
     });

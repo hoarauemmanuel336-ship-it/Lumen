@@ -29,6 +29,10 @@ window.lvFB=function(){if(window.__lvFBP)return window.__lvFBP;window.__lvFBP=ne
      la même chose ; il reste pour ne pas éparpiller les appels. */
   --voile-vif:color-mix(in srgb, var(--or) 38%, transparent);
   --voile-doux:var(--voile-vif);
+  /* la même teinte, pleine : posée sur le noir, elle donne exactement le ton
+     du voile transparent, mais ne s'éclaircit pas là où deux couches se
+     recouvrent */
+  --voile-vif-plein:color-mix(in srgb, var(--or) 38%, var(--encre));
   /* texte sélectionné : la même couleur, franche cette fois, avec le
      texte en noir pour rester lisible. */
   --sel:rgba(239,230,207,.5);
@@ -298,10 +302,13 @@ h2.ch-titre{font-family:var(--display);font-weight:400;font-size:38px;text-align
    (--vc-sel). */
 /* « important » : la sélection l'emporte sur .cible, déclarée plus bas */
 .vst.sel{--voile:var(--vc-sel,var(--voile-vif))!important;box-shadow:none!important}
-.vst.po.sel{box-shadow:0 0 0 5px var(--vc-sel,var(--voile-vif))!important}
+.vst.po.sel{box-shadow:0 0 0 5px var(--vc-sel-plein,var(--voile-vif-plein))!important}
 /* Deux vers voisins sélectionnés : leurs cadres sont séparés par la marge qui
-   sépare les vers ; on comble cet espace pour ne former qu'un seul bloc. */
-.vst.po.sel+.vst.po.sel::before{content:'';position:absolute;left:-5px;right:-5px;bottom:100%;height:.7em;background:var(--vc-sel,var(--voile-vif));pointer-events:none}
+   sépare les vers ; on comble cet espace pour ne former qu'un seul bloc. Le
+   halo et ce comblement se recouvrent : ils prennent la teinte pleine, sans
+   quoi chaque recouvrement dessinerait une bande plus claire entre les vers
+   (Emmanuel : « je n'aime pas ces bandes »). */
+.vst.po.sel+.vst.po.sel::before{content:'';position:absolute;left:-5px;right:-5px;bottom:100%;height:.7em;background:var(--vc-sel-plein,var(--voile-vif-plein));pointer-events:none}
 .vst.po.sent+.vst.po.sel::before,.vst.po.sel+.vst.po.sent.sel::before{height:1.25em}
 @media(max-width:600px){.vst.po.sel+.vst.po.sel::before{height:.62em}.vst.po.sent+.vst.po.sel::before,.vst.po.sel+.vst.po.sent.sel::before{height:1.1em}}
 .vst.cible{--voile:var(--vc,var(--voile-doux))}
@@ -1631,12 +1638,15 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
            faudrait passer le texte en noir. */
         sp.style.setProperty('--vc', surlOpaque(c, .65));
         sp.style.setProperty('--vc-sel', surlOpaque(c, .65));
+        /* la même, pleine, pour le halo d'un vers sélectionné */
+        sp.style.setProperty('--vc-sel-plein', 'color-mix(in srgb, ' + hexSur(c) + ' 65%, #000)');
         /* en prose, pas de halo : l'espace entre deux versets appartient déjà
            au verset ; le halo ne sert qu'aux vers posés en bloc */
         sp.style.boxShadow = sp.classList.contains('po') ? '0 0 0 5px var(--vc)' : '';
       } else {
         sp.style.removeProperty('--vc');
         sp.style.removeProperty('--vc-sel');
+        sp.style.removeProperty('--vc-sel-plein');
         sp.style.background = '';
         sp.style.boxShadow = '';
       }
