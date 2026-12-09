@@ -177,3 +177,10 @@ La Chérubin garde les mesures, les monnaies, les heures et les dates de l’ori
 - [x] Citations des cours, des diagrammes, des introductions et de Mémoriser : accordées.
 - [x] Phrases des cours qui décrivaient les conversions : accordées.
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Psaume 139:3 (9 décembre)
+
+« Ma marche et mon repos, tu les passes au crible » au lieu de « Que je marche ou me couche, tu le passes au crible » : le pronom n’avait pas d’antécédent ; l’hébreu dit *ʾorḥî wərivʿî*, deux noms.
+
+- [x] Cours du coffre (21, 34, 38) : citation accordée.
+- [x] Skill « bible » d’Emmanuel : livrée à jour.
