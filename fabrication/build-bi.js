@@ -1513,6 +1513,7 @@ function poseParagraphes(ch) {
   if (!PARAGRAPHES) return 0;
   let nb = 0, depuis = 0, signes = 0;
   const t = ch.titres ? ch.titres.reduce((m, x) => (x && x.titre && (m[x.v] = 1), m), {}) : {};
+  if (ch.lettres) ch.lettres.forEach(x => { if (x && x.l) t[x.v] = 1; });   // une lettre d'acrostiche ouvre aussi un paragraphe
   for (const v of ch.versets) {
     if (v.p) { depuis = 0; signes = 0; continue; }   // les vers ne se groupent pas
     if (t[v.v]) { depuis = 0; signes = 0; }          // un titre ouvre déjà un paragraphe

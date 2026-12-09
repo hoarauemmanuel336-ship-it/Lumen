@@ -151,6 +151,13 @@ html body .ch-texte .ch-sect{
 }
 html body .ch-texte .ch-sect:first-child{margin-top:2px}
 
+/* LETTRES DES POÈMES ALPHABÉTIQUES : plus discrètes qu'un titre de section,
+   elles marquent la strophe sans couper la lecture */
+html body .ch-texte .ch-lettre{
+  margin:22px 0 8px;font-family:var(--h-ui);font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1.4;color:var(--h-t3);
+}
+html body .ch-texte .ch-lettre:first-child,html body .ch-texte .ch-sect+.ch-lettre{margin-top:2px}
+
 /* NUMÉROS DE VERSETS : police d'interface, petite, à l'accent plein */
 html body .ch-texte sup.vn{
   font-family:var(--h-ui);font-size:10.5px;font-weight:600;letter-spacing:.01em;font-variant-numeric:tabular-nums;
@@ -1123,6 +1130,7 @@ html:root body:not(#_):not(#_) #conf-voile{z-index:284}
    de grands blancs entre les mots */
 @media(max-width:720px){html body .ch-texte{font-size:calc(18px*var(--lvz,1))}}
 html body .ch-texte .ch-sect{font-size:calc(11.5px*var(--lvz,1))}
+html body .ch-texte .ch-lettre{font-size:calc(12px*var(--lvz,1))}
 html body .ch-texte sup.vn{font-size:calc(10.5px*var(--lvz,1))}
 html body .ch-texte sup.vsub{font-size:calc(9.5px*var(--lvz,1))}
 html body .nzm-txt{font-size:calc(16px*var(--lvz,1))}

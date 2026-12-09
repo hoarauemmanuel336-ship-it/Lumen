@@ -207,3 +207,10 @@ Vingt noms qui avaient deux graphies pour un même nom hébreu n’en ont plus q
 - [x] Citations des cours, des diagrammes et des introductions : accordées.
 - [x] Texte des cours, des diagrammes et de l’introduction d’Osée (« Bééri », « Nébo ») : accordé (8 cours, 2 diagrammes).
 - [x] Skill « bible » d’Emmanuel : livrée à jour.
+
+## Lettres des poèmes alphabétiques (9 décembre)
+
+Les deux Bibles portent les lettres hébraïques des poèmes alphabétiques (251 lettres, règle dans le lexique, Typographie). Aucun verset ne change : citations et notes des lecteurs restent intactes.
+
+- [x] Page Bible : les lettres s’affichent devant leur verset.
+- [x] Skill « bible » d’Emmanuel : livrée à jour (une ligne « ### » devant le verset).

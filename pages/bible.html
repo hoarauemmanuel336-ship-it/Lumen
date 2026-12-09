@@ -3319,8 +3319,14 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       if (ch.titre) h += ps ? '<div class="ch-psaume-titre">' + esc(ch.titre) + '</div>'
                             : '<div class="ch-section">' + esc(ch.titre) + '</div>';
       h += '<div class="ch-sep"></div><div class="ch-texte">';
-      var secT = {};
+      var secT = {}, letT = {};
       if (ch.titres) ch.titres.forEach(function(t){ if (t && t.titre) secT[t.v] = t.titre; });
+      /* Les poèmes alphabétiques de l'hébreu (Psaumes 9-10, 25, 34, 37, 111,
+         112, 119, 145, Proverbes 31:10-31, Lamentations 1-4) portent leurs
+         lettres devant le verset où chacune commence, plusieurs à la fois
+         quand un verset en contient plusieurs. La traduction perd l'acrostiche ;
+         la lettre le rend visible, comme la Septante le fait au Psaume 119. */
+      if (ch.lettres) ch.lettres.forEach(function(t){ if (t && t.l) letT[t.v] = t.l; });
       /* La prose se lit en paragraphes, les vers en lignes : on ouvre un
          paragraphe pour la première et on le referme avant les seconds. */
       var ouvert = false;
@@ -3335,6 +3341,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       }
       ch.versets.forEach(function(v){
         if (secT[v.v]) { ferme(); h += '<div class="ch-sect">' + esc(secT[v.v]) + '</div>'; }
+        if (letT[v.v]) { ferme(); h += '<div class="ch-lettre">' + esc(letT[v.v]) + '</div>'; }
         if (v.p) {
           ferme();
           h += '<span class="vst po' + (v.s ? ' sent' : '') + '" id="va-' + v.v + '">' + corpsVerset(v.v, v.t, null, v.c, true) + '</span>';
