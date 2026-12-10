@@ -220,3 +220,10 @@ Les deux Bibles portent les lettres hébraïques des poèmes alphabétiques (251
 Les 28 vues d’ensemble qu’un cours de même nom avait écrasées (thèmes 64 à 104) sont revenues au coffre dans leur version validée du 5 décembre, puis ont été accordées à la Chérubin actuelle : 160 citations remplacées, 15 diagrammes relus autour des citations (« presbytres » en Jacques 5:14 et 1 Pierre 5, « le bon pasteur », Boaz, Ézékias).
 
 - [x] Les 28 diagrammes : accordés et renvoyés au coffre.
+
+## Vérification complète des cours sur la Chérubin actuelle (9 et 10 décembre)
+
+Tous les cours du coffre ont été relus passage par passage contre la Chérubin actuelle, à la recherche de cinq genres d’erreurs : mot de l’ancienne traduction resté dans le cours (« bon berger », « race choisie », « anciens » pour les presbytres, « toute chair », « gage »…), verset cité ou résumé avec ses anciens mots, explication appuyée sur ce que le verset ne dit plus, mot grec ou hébreu expliqué autrement que la Chérubin le traduit, règles du lexique (majuscules, heures et mesures non converties, guillemets intérieurs). Restent tels quels les citations du Catéchisme, des Pères, du Missel et du Magistère, et les mots d’origine présentés comme tels.
+
+- [x] Cours 51 à 62 : corrigés avec leurs vues d’ensemble, puis quatre citations de plus (1 Rois 8:27, Matthieu 28:9) dans les cours 54 et 60.
+- [x] Les 93 autres cours : 7 866 changements ; chaque citation entre guillemets correspond mot pour mot au texte actuel ; renvoyés au coffre avec leur sommaire.
