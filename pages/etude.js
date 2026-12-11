@@ -250,6 +250,8 @@ var ajD=0;function ajusteDivsBientot(){cancelAnimationFrame(ajD);ajD=requestAnim
 try{new ResizeObserver(ajusteDivsBientot).observe(document.documentElement);}catch(_){window.addEventListener('resize',ajusteDivsBientot);}
 try{document.fonts.ready.then(ajusteDivsBientot);}catch(_){}
 function enteteDiv(d,k){return '<div class="lv-dv'+(k===0?' lv-d1':'')+'" role="heading" aria-level="2" style="'+teinteV(d.c)+'"><span class="lv-dv-n">'+(ROM[k]||k+1)+'</span><span class="lv-dv-t">'+escV(d.t)+'</span><span class="lv-dv-l"></span></div>';}
+/* Les titres des blocs et des thèmes restent blancs, bloc ouvert ou fermé :
+   seuls leur numéro et les traits portent la couleur de la partie. */
 var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:22px 12px 22px 12px;border-top:1px solid rgba(255,255,255,.09);cursor:pointer;-webkit-user-select:none;user-select:none}'
 +'#w .bh.lv-b.lv-premier{margin-top:32px}'
 +'#w .lv-rep:not([hidden])+.bh.lv-b.lv-premier{margin-top:24px}'
@@ -261,6 +263,7 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
 +'#w>.bnr{cursor:default}#w>.bnr:hover .bcn{border-color:rgba(255,255,255,.3)}'
 +'#w .bnr>.xw,#w .xw.bp,#w .th-x,#w .th-p,#w .th-v,#w .th-sep,#w .th-c{display:none!important}'
 +'#w .th-h{cursor:default}#w .th-h:hover,#w .th-h:active,#w .th.op>.th-h{background:none!important}#w .th.op>.th-h{position:static}#w .th-h:hover .th-t{text-shadow:none}'
++'#w .th-t{color:#fff}'
 +'#w .th-h .lv-cours{margin-left:auto}'
 +'#w .lv-bc{flex:none;font:700 11px/1 "JetBrains Mono",monospace;letter-spacing:.12em;color:rgba(255,255,255,.45);text-transform:uppercase}'
 +'#w .lv-bv{flex:none;font:400 24px/1 "JetBrains Mono",monospace;color:rgba(255,255,255,.6);transition:transform .35s cubic-bezier(.2,.7,.3,1);padding:10px 12px;margin:-10px -6px -10px 0}'
@@ -268,7 +271,6 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
 +'#w .bh.lv-b.lv-o .lv-bv{transform:rotate(90deg);color:var(--a)}'
 +'#w .bh.lv-b.lv-o{border-top-color:rgb(var(--r) / .6);background:rgb(var(--r) / .13)}'
 +'#w .bh.lv-b.lv-o:hover{background:rgb(var(--r) / .18)}'
-+'#w .bh.lv-b.lv-o .bh-n{color:var(--a)}'
 +'#w .lv-dans{margin-left:30px;padding-left:16px;border-left:1px solid rgb(var(--r) / .35)}'
 +'#w .lv-dans.lv-dt{margin-bottom:0;padding-bottom:22px}'
 +'#w .lv-dt{margin-bottom:22px}'
