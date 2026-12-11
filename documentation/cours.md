@@ -11,6 +11,17 @@ Cette fiche réunit ce qu'une IA doit savoir pour écrire, pour le site, les cou
 - Le texte de chaque cours passe par la skill humaniser.
 - Les cours ne parlent ni de copier ni d'enregistrer (le site n'a pas ces boutons), et leurs introductions ne disent pas qu'ils sont faits « pour les débutants et les avancés ».
 
+## Les sujets du parcours : la règle du parcours complet
+
+Quand un sujet entre dans le parcours ou change, sa liste « ce que vous y apprendrez » suit la règle du parcours complet, celle de la skill parcours-etude (Emmanuel : « garde bien sur github cette règle du parcours complet ») :
+
+- **Une matière par point.** Chaque point nomme une seule matière : une notion, une distinction, un texte, une œuvre ou une figure, qui forme à elle seule une partie du cours.
+- **Les séries se déploient.** Une matière qui rassemble une série d'éléments se déploie en ses éléments, chacun avec son point ; une série étendue reçoit son propre sujet, ou son propre thème.
+- **Une liste complète.** La liste porte tout ce que la maîtrise du sujet demande, du premier mot à définir jusqu'à la dernière notion, dans l'ordre où le cours le traitera : les notions et leurs termes exacts, le sens des mots d'origine quand il éclaire la notion, les distinctions, les textes et les auteurs qui font référence, les erreurs que la notion écarte, et la raison d'être de chacune. Un lecteur qui a étudié tous les points d'un sujet le connaît en entier.
+- **Une profondeur égale.** Chaque sujet garde la profondeur qu'il aurait dans un parcours qui lui serait consacré.
+
+Emmanuel valide chaque liste avant que son cours s'écrive.
+
 ## Les renvois et les liens
 
 Chaque passage d'un cours se lit par lui-même : une notion qu'il emploie s'y définit en une phrase, une démonstration sur laquelle il s'appuie s'y rappelle en ses propres termes (Emmanuel : retirer « tout les liens/renvoie à d'autres cours/leçon (sauf pour les pré requis) »). Les liens vers une autre leçon ou un autre cours se tiennent dans les `<prerequis>`, qui nomment les leçons et les cours sur lesquels la leçon s'appuie :
