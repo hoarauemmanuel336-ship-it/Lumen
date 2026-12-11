@@ -404,14 +404,15 @@
   }
  },
  "105-la-controverse.html": {
-  "taille": 4286724,
-  "empreinte": "25783011c10e3b156752ebfcd4d3f95eff1bf8ac615fd74bcb71e34afd988f2d",
+  "taille": 4863183,
+  "empreinte": "dbe89ad54efbed55bc5e44df7655e31f77bc054906da4861d2bb4779cba63b8d",
   "cours": {
    "l": "Ce qu’est la controverse",
    "m": "La méthode de la controverse",
    "g": "Les grands controversistes",
    "o": "Les objections hindoues",
    "d": "Les doctrines de l’hindouisme examinées",
+   "s": "Le Shaiva Siddhânta examiné",
    "r": "L’hindouisme à La Réunion"
   },
   "sais": {
@@ -420,6 +421,7 @@
    "g": 65,
    "o": 40,
    "d": 97,
+   "s": 84,
    "r": 32
   }
  },
