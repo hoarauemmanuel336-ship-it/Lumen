@@ -328,8 +328,8 @@
   }
  },
  "102-l-apologetique.html": {
-  "taille": 4288692,
-  "empreinte": "3bd787e68545b47230c231e9163fbe0714547d53f7d478d3610b580ed78ff02b",
+  "taille": 3906698,
+  "empreinte": "9f24abdb69b8fb425c06ebd5b1f221cc057b3b8334514c1752b57502ec85aa8e",
   "cours": {
    "l": "Ce qu’est l’apologétique",
    "d": "Les trois démonstrations",
@@ -337,7 +337,6 @@
    "c": "Les objections sur le Christ",
    "e": "Les objections sur l’Église",
    "t": "Les Témoins de Jéhovah",
-   "h": "L’hindouisme réunionnais",
    "a": "Les grands apologistes"
   },
   "sais": {
@@ -347,7 +346,6 @@
    "c": 55,
    "e": 48,
    "t": 60,
-   "h": 60,
    "a": 60
   }
  },
@@ -380,13 +378,14 @@
   }
  },
  "104-le-dialogue-interreligieux.html": {
-  "taille": 3911919,
-  "empreinte": "464d296d2d0c9ac7b845c3de4ef5e9a303b5c6ebd353a2812e0c6ee96a125de8",
+  "taille": 4293615,
+  "empreinte": "1353fab521a263b1f971e42dcb3fe12db4b1eae5d689cc9775d27060f5e009db",
   "cours": {
    "l": "La déclaration Nostra aetate",
    "j": "Le judaïsme",
    "i": "L’islam",
    "h": "L’hindouisme",
+   "r": "L’hindouisme réunionnais",
    "b": "Le bouddhisme",
    "n": "Les autres religions et les nouveaux mouvements religieux",
    "s": "Les semences du Verbe",
@@ -397,10 +396,31 @@
    "j": 60,
    "i": 61,
    "h": 54,
+   "r": 60,
    "b": 48,
    "n": 44,
    "s": 40,
    "d": 40
+  }
+ },
+ "105-la-controverse.html": {
+  "taille": 4286724,
+  "empreinte": "25783011c10e3b156752ebfcd4d3f95eff1bf8ac615fd74bcb71e34afd988f2d",
+  "cours": {
+   "l": "Ce qu’est la controverse",
+   "m": "La méthode de la controverse",
+   "g": "Les grands controversistes",
+   "o": "Les objections hindoues",
+   "d": "Les doctrines de l’hindouisme examinées",
+   "r": "L’hindouisme à La Réunion"
+  },
+  "sais": {
+   "l": 74,
+   "m": 104,
+   "g": 65,
+   "o": 40,
+   "d": 97,
+   "r": 32
   }
  },
  "105-la-synthese.html": {

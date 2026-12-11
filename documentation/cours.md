@@ -4,7 +4,7 @@ Cette fiche réunit ce qu'une IA doit savoir pour écrire, pour le site, les cou
 
 ## La commande
 
-- Le parcours compte dix-huit blocs, cent cinq thèmes et neuf cent trente-deux sujets. **Un fichier de cours par thème**, qui réunit **un cours par sujet**, dans l'ordre du parcours.
+- Le parcours compte dix-huit blocs, cent six thèmes et neuf cent trente-huit sujets. **Un fichier de cours par thème**, qui réunit **un cours par sujet**, dans l'ordre du parcours.
 - C'est Emmanuel qui choisit le bloc suivant ; les blocs s'écrivent donc dans le désordre.
 - Pour chaque sujet, la liste « ce que tu y apprends » du parcours est la commande : elle est définitive et complète, et le cours la traite tout entière.
 - Les cours vouvoient le lecteur, du début à la fin (consignes, exercices, autoévaluation, bilan compris). Les versets cités gardent le texte de la Bible tel qu'il est.

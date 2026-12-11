@@ -4881,22 +4881,6 @@
       "text": "Et lorsqu’il introduit de nouveau le Premier-né dans le monde, il dit : « Que tous les anges de Dieu l’adorent. »"
      },
      "note": "Dieu demande à tous ses anges d’adorer le Fils. Les Témoins de Jéhovah enseignent que le Fils était l’archange Michel avant de naître parmi nous ; or l’Écriture réserve l’adoration à Dieu seul, et les anges ne s’adorent pas entre eux."
-    },
-    {
-     "id": "base-hebreux-9-27",
-     "fr": {
-      "ref": "Hébreux 9:27",
-      "text": "Et comme le sort des hommes est de mourir une seule fois, après quoi vient le jugement,"
-     },
-     "note": "On meurt une seule fois, puis vient le jugement. Devant la croyance aux renaissances, que l’hindouisme enseigne et que beaucoup de Réunionnais connaissent, ce verset dit la foi chrétienne : une seule vie terrestre, et la résurrection du corps à la fin des temps."
-    },
-    {
-     "id": "base-1-timothee-2-5",
-     "fr": {
-      "ref": "1 Timothée 2:5",
-      "text": "Car il y a un seul Dieu, et un seul médiateur entre Dieu et les hommes : un homme, le Christ Jésus,"
-     },
-     "note": "Il n’y a qu’un Dieu, et un seul médiateur entre Dieu et les hommes, le Christ. Le chrétien n’a pas à gagner la faveur de puissances nombreuses par des vœux ou des sacrifices : il va au Père par le Christ, qui s’est donné une fois pour tous."
     }
    ]
   },
@@ -5037,6 +5021,80 @@
       "text": "Car, en parcourant la ville et en observant de près les objets de votre culte, j’ai même trouvé un autel portant cette inscription : “Au dieu inconnu.” Ce que vous vénérez sans le connaître, voilà ce que je viens vous annoncer."
      },
      "note": "À Athènes, Paul part de ce que ses auditeurs cherchent pour leur annoncer ce qu’ils ignorent. Le dialogue avec les autres religions et l’annonce du Christ vont ainsi ensemble : l’Église écoute, apprend des autres et témoigne de sa foi sans contrainte."
+    },
+    {
+     "id": "base-hebreux-9-27",
+     "fr": {
+      "ref": "Hébreux 9:27",
+      "text": "Et comme le sort des hommes est de mourir une seule fois, après quoi vient le jugement,"
+     },
+     "note": "On meurt une seule fois, puis vient le jugement. Devant la croyance aux renaissances, que l’hindouisme enseigne et que beaucoup de Réunionnais connaissent, ce verset dit la foi chrétienne : une seule vie terrestre, et la résurrection du corps à la fin des temps."
+    },
+    {
+     "id": "base-1-timothee-2-5",
+     "fr": {
+      "ref": "1 Timothée 2:5",
+      "text": "Car il y a un seul Dieu, et un seul médiateur entre Dieu et les hommes : un homme, le Christ Jésus,"
+     },
+     "note": "Il n’y a qu’un Dieu, et un seul médiateur entre Dieu et les hommes, le Christ. Le chrétien n’a pas à gagner la faveur de puissances nombreuses par des vœux ou des sacrifices : il va au Père par le Christ, qui s’est donné une fois pour tous."
+    }
+   ]
+  },
+  {
+   "id": "base-controverse",
+   "name": {
+    "fr": "La controverse"
+   },
+   "bloc": "Dialogue et synthèse",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-jude-1-3",
+     "fr": {
+      "ref": "Jude 1:3",
+      "text": "Bien-aimés, je mettais tout mon zèle à vous écrire au sujet de notre salut commun, quand je me suis vu obligé de vous écrire pour vous exhorter à combattre pour la foi transmise aux saints une fois pour toutes."
+     },
+     "note": "Le verbe grec *epagônizesthai*, « combattre pour », vient de la lutte des athlètes. Le combat de Jude porte sur la foi « transmise une fois pour toutes » : le chrétien défend un dépôt qu’il a reçu des apôtres, non une opinion à lui."
+    },
+    {
+     "id": "base-tite-1-9",
+     "fr": {
+      "ref": "Tite 1:9",
+      "text": "attaché à la parole digne de foi, conforme à l’enseignement reçu, pour être capable d’exhorter selon la saine doctrine et de réfuter ceux qui la contredisent."
+     },
+     "note": "Paul compte parmi les qualités de l’évêque le pouvoir de réfuter ceux qui contredisent la saine doctrine. La controverse est donc d’abord une charge des pasteurs, que les fidèles partagent selon leur place dans l’Église."
+    },
+    {
+     "id": "base-ephesiens-4-15",
+     "fr": {
+      "ref": "Éphésiens 4:15",
+      "text": "En professant la vérité dans l’amour, nous grandirons de toutes manières vers celui qui est la tête, le Christ."
+     },
+     "note": "Paul tient ensemble la vérité et l’amour, et ce verset donne sa règle à toute controverse. Une vérité dite sans amour blesse, et un amour qui tait la vérité laisse l’autre dans l’erreur."
+    },
+    {
+     "id": "base-2-timothee-2-24",
+     "fr": {
+      "ref": "2 Timothée 2:24",
+      "text": "Or un serviteur du Seigneur ne doit pas se quereller, mais être bienveillant envers tous, capable d’enseigner, patient devant le mal,"
+     },
+     "note": "Paul demande à Timothée d’enseigner et de reprendre ceux qui le contredisent, sans jamais se quereller. Le controversiste vise l’erreur avec fermeté et reste bienveillant envers la personne qui la tient."
+    },
+    {
+     "id": "base-jean-18-23",
+     "fr": {
+      "ref": "Jean 18:23",
+      "text": "Jésus lui répondit : « Si j’ai mal parlé, montre en quoi ; mais si j’ai bien parlé, pourquoi me frappes-tu ? »"
+     },
+     "note": "Frappé par un garde pendant son interrogatoire, Jésus demande un argument à la place du coup. La controverse répond à une thèse par des raisons, et l’injure ou la moquerie n’y ont pas leur place."
+    },
+    {
+     "id": "base-hebreux-10-10",
+     "fr": {
+      "ref": "Hébreux 10:10",
+      "text": "Et c’est par cette volonté que nous sommes sanctifiés, grâce à l’offrande, une fois pour toutes, du corps de Jésus Christ."
+     },
+     "note": "Le Christ s’est offert une seule fois, et cette offrande suffit pour toujours. Le chrétien n’a plus de sacrifice d’animaux à offrir à aucune divinité, comme on le voit encore à La Réunion : la messe rend présent ce sacrifice unique sans le répéter."
     }
    ]
   },
