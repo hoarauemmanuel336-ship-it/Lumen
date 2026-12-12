@@ -574,6 +574,8 @@
     livre: livreData,
     info: infoLivre,
     ref: parseRef,
+    /* une saisie de plusieurs références, rendue référence par référence */
+    decoupe: refDecoupe,
     /* ouvre le tiroir sur une référence (« Psaumes 63 », « Psaumes 119:57-64 ») */
     ouvre: ouvreSurRef,
     /* la barre du bas du téléphone ouvre et referme le tiroir */

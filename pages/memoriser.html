@@ -1842,6 +1842,46 @@ function openMoveVerse(srcId,vId){
 let SKIDX=-1;
 function skItems(){return Array.from(document.querySelectorAll('#srch-results .srch-v'));}
 function skMaj(){const its=skItems();its.forEach((x,j)=>x.classList.toggle('kact',j===SKIDX));if(SKIDX>=0&&its[SKIDX]&&its[SKIDX].scrollIntoView)its[SKIDX].scrollIntoView({block:'nearest'});}
+/* ── LA RECHERCHE DE MÉMORISER RECONNAÎT CE QUE RECONNAÎT CELLE DU SITE ──
+   Une référence se lit avec l'analyse du panneau biblique (abréviations,
+   fautes d'une ou deux lettres, « saint Jean », écriture française ;
+   plusieurs références séparées par un point-virgule) et retrouve les
+   versets qu'elle recouvre. Le texte se cherche sans tenir compte des
+   accents ni de la ponctuation, et un mot assez long admet une petite faute
+   (Emmanuel : les fautes et les variantes sont prises en compte, pour les
+   références aussi). */
+const srchNorm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+function srchDist(a,b,max){
+  if(Math.abs(a.length-b.length)>max)return max+1;
+  let prev=[];for(let j=0;j<=b.length;j++)prev[j]=j;
+  for(let i=1;i<=a.length;i++){const cur=[i];let mn=i;
+    for(let j=1;j<=b.length;j++){cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));if(cur[j]<mn)mn=cur[j];}
+    if(mn>max)return max+1;prev=cur;}
+  return prev[b.length];
+}
+const SRCH_REF={};
+function srchRefVerset(api,v){const r=(v.fr||{}).ref||'';if(!(r in SRCH_REF))SRCH_REF[r]=api.ref(r);return SRCH_REF[r];}
+function srchFiltre(qBrut){
+  const api=bibApi(), pret=!!(api&&api.index&&api.index()&&api.index().livres);
+  if(api&&!pret&&api.pret){const avant=qBrut;api.pret().then(()=>{if(($('i-srch').value||'').toLowerCase().trim()===avant)renderSearch();}).catch(()=>{});}
+  const refs=pret?(api.decoupe?api.decoupe(qBrut):qBrut.split(/\s*;\s*/)).map(x=>x&&api.ref(x)).filter(Boolean):[];
+  const nq=srchNorm(qBrut), mots=nq.split(' ').filter(Boolean);
+  const motOk=(m,ws)=>ws.some(w=>w.indexOf(m)===0||(m.length>=4&&w.length>=4&&srchDist(m,w.slice(0,Math.max(m.length,Math.min(w.length,m.length+1))),m.length>=8?2:1)<=(m.length>=8?2:1)));
+  return v=>{
+    const d=v.fr||{};
+    /* une saisie lue comme une référence avec chapitre ne cherche que des
+       références ; un nom de livre seul (« Sagesse », « Juges ») cherche
+       aussi le mot dans le texte */
+    if(refs.length){const r=srchRefVerset(api,v);
+      const ok=!!(r&&refs.some(q=>q.slug===r.slug&&(!q.ch||q.ch===r.ch)&&(!q.v1||!r.v1||(q.v1<=r.v2&&r.v1<=q.v2))));
+      if(ok||refs.some(q=>q.ch))return ok;}
+    const tout=srchNorm((d.ref||'')+' '+(d.text||''));
+    if(nq&&tout.indexOf(nq)>=0)return true;
+    if(!mots.length)return false;
+    const ws=tout.split(' ');
+    return mots.every(m=>motOk(m,ws));
+  };
+}
 function renderSearch(){
   SKIDX=-1;
   const q=($('i-srch').value||'').toLowerCase().trim();
@@ -1852,9 +1892,10 @@ function renderSearch(){
      thèmes, dans les mots d'Emmanuel), sans leurs noms, pour rester court.
      Le toucher mène à sa catégorie de l'onglet ouvert, sinon à la première. */
   let total=0;const vus={},liste=[];
+  const trouve=srchFiltre(q);
   effectiveCats().forEach(c=>{
     c.verses.forEach(v=>{
-      if(!(((v.fr||{}).ref||'')+' '+((v.fr||{}).text||'')).toLowerCase().includes(q))return;
+      if(!trouve(v))return;
       const k=cleVerset(v);
       if(!vus[k]){vus[k]={v:v,cats:[]};liste.push(vus[k]);}
       vus[k].cats.push(c);
