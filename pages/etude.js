@@ -166,9 +166,10 @@
   }
   /* ── SUR ORDINATEUR, LES COURS SONT UN PEU PLUS GRANDS ──
      Un cours, sur ordinateur, se montre tout entier un peu agrandi (textes,
-     cadres, marges, comme le zoom du navigateur à 110 %), indépendamment de
+     cadres, marges, comme le zoom du navigateur à 121 %), indépendamment de
      la taille du texte (Emmanuel : « je suis obligé de mettre mon
-     navigateur à 110 % pour être à l'aise »). Le téléphone n'est pas
+     navigateur à 110 % pour être à l'aise », puis « augmente encore un peu
+     le zoom des cours de 10 pour cent »). Le téléphone n'est pas
      concerné. */
   const surPC=()=>cleTaille()==='lv_taille_pc';
   const zoomPour=genre=>surPC()?(genre==='parcours'?ZOOM_PARCOURS:genre==='diagramme'?ZOOM_DIAGRAMME_PC:genre==='cours'?ZOOM_COURS_PC:1)*Math.max(1,tailleSite()/1.25):1;
@@ -182,17 +183,17 @@
      partout (Emmanuel : « ça fait bien sur 1 avec tout le site ? »). */
   const surplusTel=()=>surPC()?1:Math.max(1,tailleSite()/1.25);
   const texteTel=genre=>{const f=surplusTel();if(f===1||(genre!=='cours'&&genre!=='parcours'))return '';const e=poseRang({},genre,rangSite());return '<style>:root{--z:'+((genre==='parcours'?e.z:e.taille)*f).toFixed(3)+'!important}</style>';};
-  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.1;
+  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.21;
   /* un diagramme se montre plus petit qu'un cours : à taille égale, ses
      titres en capitales espacées et sa police paraissent plus gros.
-     Sur ordinateur, tout le diagramme est réduit (zoom de 85 %, quand le
-     cours est à 110 %). Sur téléphone, il n'a aucun zoom : seul son texte
-     est réduit, dans la même proportion qu'il l'est sur ordinateur par
-     rapport au cours (Emmanuel : « trouve l'équivalent de PC pour
+     Sur ordinateur, tout le diagramme est réduit (zoom de 85 %). Sur
+     téléphone, il n'a aucun zoom : seul son texte est réduit, dans la
+     proportion qu'avait le diagramme sur ordinateur par rapport au cours
+     agrandi à 110 % (le cours, agrandi depuis, n'y change rien) (Emmanuel : « trouve l'équivalent de PC pour
      mobile »), par la taille que le moteur donne à tout son texte. Le
      zoom, sur l'iPhone, élargit la mise en page sans réduire le texte ;
      réduire le texte seul se voit pareil partout. */
-  const ZOOM_DIAGRAMME_PC=.85, TEXTE_DIAGRAMME_TEL=ZOOM_DIAGRAMME_PC/ZOOM_COURS_PC;
+  const ZOOM_DIAGRAMME_PC=.85, TEXTE_DIAGRAMME_TEL=ZOOM_DIAGRAMME_PC/1.1;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.

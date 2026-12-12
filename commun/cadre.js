@@ -80,8 +80,13 @@ function pageCadre(code,liens){
     +'if(n===dernier)return;dernier=n;'
     /* La boîte est taillée à cette hauteur : sans cela une marge basse rendrait
        la page du cadre défilable de quelques pixels, et le contenu glisserait
-       sous le doigt sans raison visible. */
-    +'w.style.height=n+"px";'
+       sous le doigt sans raison visible. La mesure est prise à l'écran, déjà
+       agrandie par le zoom que le site pose sur ordinateur (cours, parcours,
+       diagrammes), alors que la hauteur écrite l'est encore une fois par ce
+       zoom : elle est donc ramenée à l'échelle de la page, sans quoi un vide
+       grandissait sous la fin de chaque leçon. */
+    +'var z=w.offsetHeight?w.getBoundingClientRect().height/w.offsetHeight:1;if(!(z>0.2&&z<5))z=1;'
+    +'w.style.height=Math.ceil(n/z)+"px";'
     /* ── QUI DÉFILE, ET QUAND ──
        Le cadre fait l'écran : quand le contenu le dépasse, c'est lui qui
        défile. Il le voit seul en comparant la hauteur mesurée à celle de sa
