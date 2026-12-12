@@ -948,8 +948,8 @@ function syncSelCats(){S.selCats=effectiveCats().filter(c=>c.verses.length&&c.ve
    part.) Un verset entre dans les séries s'il est coché (offV) et si sa
    catégorie est active (offC). Éteindre une catégorie garde donc les
    coches de ses versets, qui reviennent telles quelles quand on la
-   rallume. Lancer une catégorie seule (▷) passe outre son interrupteur,
-   pas les coches. */
+   rallume. Cocher un verset d'une catégorie éteinte la rallume. Lancer
+   une catégorie seule (▷) passe outre son interrupteur, pas les coches. */
 function vActif(c,v,sansCat){
   if(S.offV[v.id])return false;
   return !!sansCat||!S.offC[c.id];
@@ -2837,7 +2837,11 @@ document.addEventListener('DOMContentLoaded',()=>{
     }
     const catEl=e.target.closest('.cat'); if(!catEl)return; const id=catEl.dataset.id;
     const togv=e.target.closest('[data-togv]');
-    if(togv){const vid=togv.dataset.togv;S.offV[vid]?delete S.offV[vid]:S.offV[vid]=1;savePrefs();renderCats();return;}
+    /* cocher un verset dans une catégorie éteinte allume aussi la catégorie,
+       pour que le verset coché entre dans les séries (Emmanuel : cocher un
+       verset doit suffire à lancer la série) ; décocher ne touche pas à la
+       catégorie */
+    if(togv){const vid=togv.dataset.togv;if(S.offV[vid]){delete S.offV[vid];delete S.offC[id];}else S.offV[vid]=1;savePrefs();renderCats();return;}
     const ecv=e.target.closest('[data-ecart]');
     if(ecv){accepteEcart(id,ecv.dataset.ecart);return;}
     const niv=e.target.closest('[data-niv]');
