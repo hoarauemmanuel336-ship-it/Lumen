@@ -54,7 +54,6 @@ textarea.field{resize:vertical;min-height:92px;line-height:1.45;display:block}
 /* ═══ RECHERCHE, DÉPLACEMENT, CONNEXION ═══ */
 .mov-v{flex-shrink:0;color:var(--pa2);font-size:14px;line-height:1;cursor:pointer;opacity:.6;transition:color .3s,opacity .3s;padding:0 4px}
 .mov-v:hover{opacity:1;color:var(--or)}
-.srch-cat{font-family:var(--display);font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--pa);margin:16px 0 8px}
 .srch-v{padding:9px 11px;border:1px solid var(--filet);margin-bottom:7px;cursor:pointer;transition:border-color .2s}
 .srch-v:hover,.srch-v.kact{border-color:var(--or);background:var(--surv)}
 .srch-v .vref{color:var(--or);margin-right:8px}
@@ -1839,23 +1838,45 @@ function renderSearch(){
   const q=($('i-srch').value||'').toLowerCase().trim();
   const host=$('srch-results'); host.innerHTML='';
   if(!q)return;
-  let total=0;
+  /* Un verset présent dans plusieurs catégories ne paraît qu'une fois
+     (Emmanuel), avec, sous son texte, le nombre de ses catégories (de ses
+     thèmes, dans les mots d'Emmanuel), sans leurs noms, pour rester court.
+     Le toucher mène à sa catégorie de l'onglet ouvert, sinon à la première. */
+  let total=0;const vus={},liste=[];
   effectiveCats().forEach(c=>{
-    const hits=c.verses.filter(v=>(((v.fr||{}).ref||'')+' '+((v.fr||{}).text||'')).toLowerCase().includes(q));
-    if(!hits.length)return;
-    const h=document.createElement('div'); h.className='srch-cat'; h.textContent=c.name.fr||''; host.appendChild(h);
-    hits.forEach(v=>{
-      total++;
-      const r=document.createElement('div'); r.className='srch-v';
-      const dv=v.fr||{};
-      r.innerHTML='<span class="vref"></span><span class="vtext"></span>';
-      r.querySelector('.vref').textContent=dv.ref||'';
-      r.querySelector('.vtext').textContent=trunc(dv.text||'',90);
-      /* La recherche fouille les deux onglets : si le résultat vit dans
-         l'autre, on y va, sinon le clic n'ouvrirait rien de visible. */
-      r.onclick=()=>{closeModal('m-search');vaVerset(c.id,v.id,true);};
-      host.appendChild(r);
+    c.verses.forEach(v=>{
+      if(!(((v.fr||{}).ref||'')+' '+((v.fr||{}).text||'')).toLowerCase().includes(q))return;
+      const k=cleVerset(v);
+      if(!vus[k]){vus[k]={v:v,cats:[]};liste.push(vus[k]);}
+      vus[k].cats.push(c);
     });
+  });
+  liste.forEach(x=>{
+    total++;
+    const v=x.v, dv=v.fr||{};
+    const ici=x.cats.find(c=>ongletDe(c)===S.mode)||x.cats[0];
+    const cible=ici.verses.find(w=>cleVerset(w)===cleVerset(v))||v;
+    const r=document.createElement('div'); r.className='srch-v';
+    r.innerHTML='<span class="vref"></span><span class="srch-corps"><span class="vtext"></span><span class="srch-th"></span></span>';
+    r.querySelector('.vref').textContent=dv.ref||'';
+    r.querySelector('.vtext').textContent=trunc(dv.text||'',90);
+    const th=r.querySelector('.srch-th');
+    th.textContent=x.cats.length+(x.cats.length>1?' thèmes':' thème');
+    /* plusieurs thèmes : toucher leur nombre déplie leurs noms, et toucher
+       un nom mène au verset dans ce thème (Emmanuel) */
+    if(x.cats.length>1){
+      th.classList.add('srch-th-n');th.setAttribute('role','button');th.tabIndex=0;
+      const ls=document.createElement('span');ls.className='srch-ths';ls.hidden=true;
+      x.cats.forEach(c=>{const a=document.createElement('span');a.className='srch-th-c';a.setAttribute('role','button');a.tabIndex=0;a.textContent=c.name.fr||'';
+        const w=c.verses.find(w=>cleVerset(w)===cleVerset(v))||v;
+        a.onclick=e=>{e.stopPropagation();closeModal('m-search');vaVerset(c.id,w.id,true);};ls.appendChild(a);});
+      th.onclick=e=>{e.stopPropagation();ls.hidden=!ls.hidden;th.classList.toggle('ouvert',!ls.hidden);};
+      r.querySelector('.srch-corps').appendChild(ls);
+    }
+    /* La recherche fouille les deux onglets : si le résultat vit dans
+       l'autre, on y va, sinon le clic n'ouvrirait rien de visible. */
+    r.onclick=()=>{closeModal('m-search');vaVerset(ici.id,cible.id,true);};
+    host.appendChild(r);
   });
   if(!total){const e=document.createElement('div');e.className='srch-vide';e.textContent='Aucun verset trouvé pour « '+$('i-srch').value.trim()+' ».';host.appendChild(e);}
 }
