@@ -148,7 +148,6 @@ html body .v-check.on::after{opacity:1;text-shadow:0 0 10px color-mix(in srgb,va
 html body .vref{width:118px;font-family:var(--h-titre);font-size:17px;font-weight:500;color:#fff}
 html body .vtext{font-family:var(--h-texte);font-size:15px;color:var(--h-t3)}
 html body .vline:hover .vtext{color:var(--h-t2)}
-html body .vrow.voff .vline,html body .vrow.voff .lvl,html body .vrow.voff .mov-v{opacity:.32}
 
 /* la marque de l'écart (≠) */
 html body .mq{width:22px;height:22px;border-radius:0;color:var(--h-t4);transition:color .2s,background .2s}
@@ -764,13 +763,11 @@ html body .vrow.note-on .vtext{visibility:hidden}
 
 /* ── DEUX NIVEAUX DE COCHE ──
    Une catégorie éteinte pâlit, ses versets gardent leurs coches. En tête
-   de son contenu, « Tout cocher / Tout décocher ». */
+   de son contenu, « Tout cocher / Tout décocher ». Les versets restent
+   pleinement allumés, cochés ou non, dans une catégorie éteinte ou non :
+   seule la coche dit s'ils entrent dans les séries, pour qu'on puisse
+   toujours les parcourir et les lire. */
 html body .cat.coff :is(.cat-name,.cat-dist,.cat-pct){opacity:.4}
-html body .cat.coff .vrow{opacity:.55}
-/* un verset de base ouvert pour être lu reste pleinement lisible, même
-   quand sa catégorie est éteinte (Emmanuel : « c'est pâle, le texte est
-   pas bien lisible ») */
-html body .cat.coff .vrow.note-on{opacity:1}
 html body .cat-tete{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 0 12px 10px}
 @media(max-width:720px){html body .cat-tete{padding:4px 0 10px 0}}
 
