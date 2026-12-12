@@ -1122,6 +1122,41 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     montre();
   }
   const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+  /* ── LES SECTIONS DU CHOIX ──
+     Un thème aux cours nombreux les range en sections (Emmanuel, devant
+     les douze cours de la controverse : « quand on clique sur le cours de
+     la controverse, que les choses soient dépliables ») : chaque cours
+     porte sa section dans le parcours (section="…", relevée par la
+     fabrication). Chaque section a son numéro, son nom, le nombre de ses
+     cours et un chevron ; elle s'ouvre repliée, comme les leçons d'un
+     cours, et se déroule comme une section des diagrammes (0,4 s, repli en
+     0,3 s). Au-dessus, la ligne « Cours » porte « Tout déplier / Tout
+     replier ». Les cours gardent leur numéro dans le thème. Un thème sans
+     section garde sa simple liste de cartes. */
+  function sectionsDe(t){
+    const G=[];
+    t.c.forEach((c,i)=>{const nom=c[3]||'';const g=G[G.length-1];if(g&&g.nom===nom)g.c.push({c,i});else G.push({nom,c:[{c,i}]});});
+    return G;
+  }
+  function carteChoix(t,c,i){
+    return '<li><a href="#" data-l="'+esc(c[0])+'"><span class="et-choix-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-choix-x"><span class="et-choix-n">'+esc(c[1])+'</span>'+(c[2]?'<span class="et-choix-d">'+esc(c[2])+'</span>':'')+'</span></a></li>';
+  }
+  function corpsChoix(t){
+    const G=sectionsDe(t);
+    if(!G.some(g=>g.nom))return '<ol class="et-choix-l">'+t.c.map((c,i)=>carteChoix(t,c,i)).join('')+'</ol>';
+    return '<div class="et-tt"><span class="et-tl">Cours</span><button type="button" class="et-tb" aria-label="Tout déplier">Tout déplier<i>›</i></button></div>'
+      +G.map((g,k)=>'<section class="et-sec"><button type="button" class="et-sec-h" aria-expanded="false"><span class="et-sec-n">'+(k<9?'0':'')+(k+1)+'</span><span class="et-sec-t">'+esc(g.nom||t.t)+'</span><span class="et-sec-c">'+g.c.length+(g.c.length>1?' cours':' cours')+'</span><span class="et-sec-v">›</span></button>'
+        +'<div class="et-sec-b"><div class="et-sec-bi"><ol class="et-choix-l">'+g.c.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol></div></div></section>').join('');
+  }
+  function poseSection(x,on){
+    x.classList.toggle('on',on);
+    const h=x.querySelector('.et-sec-h');if(h)h.setAttribute('aria-expanded',on?'true':'false');
+  }
+  function majTout(d){
+    const b=d.querySelector('.et-tb');if(!b)return;
+    const tout=[...d.querySelectorAll('.et-sec')].every(x=>x.classList.contains('on')),t=tout?'Tout replier':'Tout déplier';
+    b.classList.toggle('up',tout);b.firstChild.textContent=t;b.setAttribute('aria-label',t);
+  }
   function montreChoix(f){
     const t=THEMES_COURS[f];
     const o={id:'choix_'+f.replace(/\.html$/,''),genre:'choix',theme:f,titre:t.t};
@@ -1130,17 +1165,20 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     d.innerHTML='<div class="et-choix-in">'
       +'<div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
       +'<h2 class="et-choix-t">'+esc(t.t)+'</h2></div>'
-      +'<ol class="et-choix-l">'
-      +t.c.map((c,i)=>'<li><a href="#" data-l="'+esc(c[0])+'"><span class="et-choix-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-choix-x"><span class="et-choix-n">'+esc(c[1])+'</span>'+(c[2]?'<span class="et-choix-d">'+esc(c[2])+'</span>':'')+'</span></a></li>').join('')
-      +'</ol></div>';
+      +corpsChoix(t)
+      +'</div>';
     d.addEventListener('click',ev=>{
+      const tb=ev.target.closest&&ev.target.closest('.et-tb');
+      if(tb){ev.preventDefault();const S=[...d.querySelectorAll('.et-sec')],on=!S.every(x=>x.classList.contains('on'));S.forEach(x=>poseSection(x,on));majTout(d);return;}
+      const sh=ev.target.closest&&ev.target.closest('.et-sec-h');
+      if(sh){ev.preventDefault();const x=sh.closest('.et-sec');poseSection(x,!x.classList.contains('on'));majTout(d);return;}
       const a=ev.target.closest&&ev.target.closest('a[data-l]');
       if(!a)return;
       ev.preventDefault();
       ouvreALaPlace(f,a.getAttribute('data-l'));
     });
-    /* pour l'IA : le thème et ses cours, en texte */
-    o.code='<h1>'+esc(t.t)+'</h1><ol>'+t.c.map(c=>'<li>'+esc(c[1])+(c[2]?' : '+esc(c[2]):'')+'</li>').join('')+'</ol>';
+    /* pour l'IA : le thème et ses cours, en texte, section par section */
+    o.code='<h1>'+esc(t.t)+'</h1>'+sectionsDe(t).map(g=>(g.nom?'<h2>'+esc(g.nom)+'</h2>':'')+'<ol>'+g.c.map(x=>'<li>'+esc(x.c[1])+(x.c[2]?' : '+esc(x.c[2]):'')+'</li>').join('')+'</ol>').join('');
     o.f=d;
     OUVERT=o;
     acts.parentNode.insertBefore(d,attente||acts);

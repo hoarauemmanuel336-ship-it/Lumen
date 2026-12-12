@@ -95,6 +95,42 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
   .et-choix-d{font-size:14.5px}
 }
 
+/* ── LES SECTIONS DU CHOIX ──
+   Les cours d'un thème qui en a beaucoup se rangent en sections repliables
+   (voir LES SECTIONS DU CHOIX dans pages/etude.js). Chaque section, seule
+   sur sa ligne, a des angles droits ; son numéro et son chevron ouvert
+   prennent la crème. Elle se déroule en 0,4 s et se replie en 0,3 s. */
+.et-tt{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 0;padding:0 0 0 4px}
+.et-tl{font:400 11px/1 var(--fm);text-transform:uppercase;letter-spacing:.16em;color:rgba(255,255,255,.5)}
+.et-tb{display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 10px;margin-right:-6px;background:none;border:0;font:400 11px/1 var(--fm);text-transform:uppercase;letter-spacing:.16em;color:rgba(255,255,255,.6);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .25s}
+.et-tb i{font-style:normal;font-size:14px;letter-spacing:0;display:inline-block;transform:rotate(90deg);transition:transform .35s cubic-bezier(.2,.7,.3,1)}
+.et-tb.up i{transform:rotate(-90deg)}
+.et-sec{margin:12px 0 0}
+.et-sec-h{display:flex;align-items:center;gap:16px;width:100%;padding:20px 18px 20px 20px;background:#000;border:0;color:#fff;text-align:left;cursor:pointer;
+  box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04);transition:box-shadow .25s,background .25s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.et-sec-n{flex:none;font-family:var(--fm);font-size:12px;font-weight:700;line-height:1.4;padding:3px 8px;color:var(--a);box-shadow:inset 0 0 0 1px var(--a)}
+.et-sec-t{flex:1;min-width:0;font-family:var(--fs);font-size:18px;font-weight:700;line-height:1.3;text-transform:uppercase;letter-spacing:.1em}
+.et-sec-c{flex:none;font:700 11px/1 var(--fm);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.et-sec-v{flex:none;font:400 22px/1 var(--fm);color:rgba(255,255,255,.6);transition:transform .35s cubic-bezier(.2,.7,.3,1),color .25s}
+.et-sec.on .et-sec-v{transform:rotate(90deg);color:var(--a)}
+.et-sec.on .et-sec-h{box-shadow:inset 2px 0 0 var(--a),inset 0 0 0 .5px rgba(255,255,255,.25)}
+.et-sec-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s cubic-bezier(.4,0,1,1)}
+.et-sec.on .et-sec-b{grid-template-rows:1fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.3,1)}
+.et-sec-bi{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .3s}
+.et-sec.on .et-sec-bi{visibility:visible;transition:visibility 0s}
+.et-sec-bi .et-choix-l{margin:12px 0 4px 22px}
+@media (hover:hover) and (pointer:fine){
+  .et-sec-h:hover{box-shadow:inset 2px 0 0 var(--a),inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
+  .et-tb:hover{color:#fff}
+}
+.et-sec-h:focus-visible,.et-tb:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+@media (max-width:640px){
+  .et-sec-h{gap:12px;padding:18px 12px 18px 14px}
+  .et-sec-t{font-size:15.5px;letter-spacing:.06em}
+  .et-sec-c{display:none}
+  .et-sec-bi .et-choix-l{margin-left:12px}
+}
+
 /* ── LA PAGE DES VUES D'UN THÈME ──
    Dans l'onglet « Vues d'ensemble » du parcours, la caméra d'un thème
    ouvre cette page, comme le mortier des cours ouvre le choix des cours :

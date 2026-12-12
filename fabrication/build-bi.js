@@ -949,7 +949,10 @@ function themesDesCours() {
       if (!u) continue;
       const [f, an] = u.split('#');
       fichier = f;
-      c.push([(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc')]);
+      /* section : le nom de la section repliable où le cours se range sur
+         la page du choix des cours (pages/etude.js, LES SECTIONS DU CHOIX) */
+      const sec = attr(su, 'section');
+      c.push(sec ? [(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc'), sec] : [(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc')]);
     }
     if (fichier) r[fichier] = { n: String(num).padStart(2, '0'), t: attr(th.slice(0, th.indexOf('>') + 1), 'titre'), c };
   }
