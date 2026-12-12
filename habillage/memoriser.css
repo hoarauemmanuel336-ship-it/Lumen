@@ -771,12 +771,9 @@ html body .vrow.note-on .vtext{visibility:hidden}
 @media(max-width:420px){html body .vrow.vbase{grid-template-columns:16px minmax(0,1fr) auto}}
 
 /* ── DEUX NIVEAUX DE COCHE ──
-   Une catégorie éteinte garde les coches de ses versets. En tête de son
-   contenu, « Tout cocher / Tout décocher ». Catégories et versets restent
+   La coche d'une catégorie coche ou décoche tous ses versets. Catégories et versets restent
    pleinement allumés, cochés ou non : seule la coche dit ce qui entre dans
    les séries, pour qu'on puisse toujours tout parcourir et lire. */
-html body .cat-tete{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 0 12px 10px}
-@media(max-width:720px){html body .cat-tete{padding:4px 0 10px 0}}
 
 /* ── POURQUOI L'APPRENDRE, PENDANT UNE SÉRIE ──
    Le bouton se tient dans le coin gauche de la question, de la forme des

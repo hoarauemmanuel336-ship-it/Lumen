@@ -947,10 +947,9 @@ function syncSelCats(){S.selCats=effectiveCats().filter(c=>c.verses.length&&c.ve
    (Emmanuel : cocher une catégorie « désactive ceux qu'on a cochés sans
    décocher les versets », avec de quoi tout cocher ou tout décocher à
    part.) Un verset entre dans les séries s'il est coché (offV) et si sa
-   catégorie est active (offC). Éteindre une catégorie garde donc les
-   coches de ses versets, qui reviennent telles quelles quand on la
-   rallume ; tant qu'elle est éteinte, ses versets ne paraissent pas cochés,
-   et en cocher un l'allume avec ce seul verset. Lancer
+   catégorie est active (offC). La coche de la catégorie fait tout cocher
+   ou tout décocher ; tant qu'elle est éteinte, ses versets ne paraissent
+   pas cochés, et en cocher un l'allume avec ce seul verset. Lancer
    une catégorie seule (▷) passe outre son interrupteur, pas les coches. */
 /* la coche d'un verset se garde thème par thème : un même verset présent
    dans plusieurs thèmes (même identifiant, progression partagée) se coche
@@ -1438,9 +1437,6 @@ function elementCat(cat){
     div.className='cat'+(sel?' sel':part?' part':'')+(allumee?'':' coff')+(open?' open':'');
     div.dataset.id=cat.id;
     let body='<div class="cat-body">';
-    /* en tête du contenu, « Tout cocher / Tout décocher » pour les versets
-       de la catégorie */
-    if(cat.verses.length)body+='<div class="cat-tete"><span class="bandeau-mini"><span class="mini-act" data-cattout="1" role="button" tabindex="0">'+(allumee&&cat.verses.every(x=>!S.offV[kv(cat,x)])?'Tout décocher':'Tout cocher')+'</span></span></div>';
     cat.verses.forEach(vv=>{
       const l=levelOf(vv.id);
       /* la coche montre si le verset entre dans les séries : dans une
@@ -2919,22 +2915,14 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(delc){await delCatById(id);return;}
     if(restorec){await restoreCatBase(id);return;}
     if(act&&act.dataset.act==='solo'){S.soloCat=id;S.soloSec=null;startSession();return;}
-    /* la coche d'une catégorie l'allume ou l'éteint ; ses versets gardent
-       leurs coches */
+    /* la coche d'une catégorie fait « tout cocher, tout décocher »
+       (Emmanuel) : décochée ou à moitié cochée, elle coche tous ses versets ;
+       entièrement cochée, elle se décoche */
     if(act&&act.dataset.act==='sel'){
-      if(S.offC[id]){delete S.offC[id];const c=effectiveCats().find(x=>x.id===id);
-        /* allumée sans aucun verset coché, elle les coche tous */
-        if(c&&c.verses.every(v=>S.offV[kv(c,v)]))c.verses.forEach(v=>delete S.offV[kv(c,v)]);}
-      else S.offC[id]=1;
-      savePrefs();renderCats();return;}
-    if(e.target.closest('[data-cattout]')){
       const c=effectiveCats().find(x=>x.id===id); if(!c)return;
-      /* dans une catégorie éteinte, « Tout cocher » l'allume avec tous ses
-         versets */
-      const tous=!S.offC[id]&&c.verses.every(v=>!S.offV[kv(c,v)]);
-      if(S.offC[id])delete S.offC[id];
-      c.verses.forEach(v=>{if(tous)S.offV[kv(c,v)]=1;else delete S.offV[kv(c,v)];});
-      eteintSiVide();
+      const pleine=!S.offC[id]&&c.verses.every(v=>!S.offV[kv(c,v)]);
+      if(pleine)S.offC[id]=1;
+      else{delete S.offC[id];c.verses.forEach(v=>delete S.offV[kv(c,v)]);}
       savePrefs();renderCats();return;}
     if(act){S.open[id]=!S.open[id];catEl.classList.toggle('open');return;}
   });
