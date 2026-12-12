@@ -1881,9 +1881,7 @@ function renderSearch(){
       x.cats.forEach(c=>{const a=document.createElement('span');a.className='srch-th-c';a.setAttribute('role','button');a.tabIndex=0;a.textContent=c.name.fr||'';
         const w=c.verses.find(w=>cleVerset(w)===cleVerset(v))||v;
         a.onclick=e=>{e.stopPropagation();closeModal('m-search');vaVerset(c.id,w.id,true);};ls.appendChild(a);});
-      /* liste ouverte, la ligne ne s'allume plus en entier au survol : seul
-         le nom survolé se souligne (Emmanuel) */
-      th.onclick=e=>{e.stopPropagation();ls.hidden=!ls.hidden;th.classList.toggle('ouvert',!ls.hidden);r.classList.toggle('th-ouvert',!ls.hidden);};
+      th.onclick=e=>{e.stopPropagation();ls.hidden=!ls.hidden;th.classList.toggle('ouvert',!ls.hidden);};
       r.appendChild(ls);
     }
     /* La recherche fouille les deux onglets : si le résultat vit dans
