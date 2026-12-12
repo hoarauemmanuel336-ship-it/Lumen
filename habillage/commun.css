@@ -279,8 +279,11 @@ html body footer .verset-pied .ref-pied{
   color:#fff;white-space:nowrap;margin-left:4px;
 }
 @media(max-width:720px){
-  html body footer{margin-top:48px;padding:44px 24px 40px}
-  html body footer .verset-pied{font-size:16px}
+  html body footer{margin-top:48px;padding:44px 18px 40px}
+  /* sur téléphone, le verset tient en trois lignes (Emmanuel : « 4 lignes
+     c'est trop ») */
+  html body footer .verset-pied{font-size:14px;line-height:1.55}
+  html body footer .verset-pied .ref-pied{font-size:13px}
 }
 
 /* ════════════════════════════════════════════════════════════════════

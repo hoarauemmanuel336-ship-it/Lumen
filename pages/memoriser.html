@@ -711,7 +711,7 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
     </section>
   </main>
   <footer>
-    <div class="verset-pied">« Le peuple qui marchait dans les ténèbres a vu une grande lumière ; sur ceux qui habitaient le pays de l’ombre de la mort, une lumière a resplendi » <span class="ref-pied">Isaïe 9:1</span></div>
+    <div class="verset-pied">« Le peuple qui marchait dans les ténèbres a vu une grande lumière ; sur ceux qui habitaient au pays de l’ombre de la mort, une lumière a resplendi » <span class="ref-pied">Isaïe 9:1</span></div>
   </footer>
 </div>
 
@@ -1406,20 +1406,21 @@ function ecouteLive(){
 // ════════ UI : CATÉGORIES & MÉMOIRE ════════
 function elementCat(cat){
     /* la coche de la catégorie dit si elle est active ; la barre et le
-       pourcentage comptent ses versets cochés, active ou non, pour que
-       l'éteindre ne fasse pas oublier où l'on en est */
+       pourcentage comptent tous ses versets, cochés ou non : ils restent
+       toujours allumés et disent où l'on en est (Emmanuel) */
     const allumee=!S.offC[cat.id];
     const actifs=cat.verses.filter(vv=>vActif(cat,vv,true));
     const sel=allumee&&cat.verses.length&&actifs.length===cat.verses.length;
     const part=allumee&&!sel;
     const open=!!S.open[cat.id];
     let r=0,a=0,v=0;
-    actifs.forEach(vv=>{const l=levelOf(vv.id);if(l==='r')r++;else if(l==='a')a++;else v++;});
-    const tot=actifs.length||1;
-    const dist='<i class="r" style="width:'+(r/tot*100)+'%"></i><i class="a" style="width:'+(a/tot*100)+'%"></i><i class="v" style="width:'+(v/tot*100)+'%"></i>'+(actifs.length?'':'<i class="e" style="width:100%"></i>');
+    const tousV=cat.verses;
+    tousV.forEach(vv=>{const l=levelOf(vv.id);if(l==='r')r++;else if(l==='a')a++;else v++;});
+    const tot=tousV.length||1;
+    const dist='<i class="r" style="width:'+(r/tot*100)+'%"></i><i class="a" style="width:'+(a/tot*100)+'%"></i><i class="v" style="width:'+(v/tot*100)+'%"></i>'+(tousV.length?'':'<i class="e" style="width:100%"></i>');
     /* le pourcentage : un rouge compte zéro, un jaune la moitié, un vert tout */
-    let acquis=0; actifs.forEach(vv=>acquis+=Math.min(NIVEAU_ACQUIS,niveauEffectif(vv.id)));
-    const pct=actifs.length?Math.round(acquis/(NIVEAU_ACQUIS*actifs.length)*100):0;
+    let acquis=0; tousV.forEach(vv=>acquis+=Math.min(NIVEAU_ACQUIS,niveauEffectif(vv.id)));
+    const pct=tousV.length?Math.round(acquis/(NIVEAU_ACQUIS*tousV.length)*100):0;
     const pctTxt=pct+'\u00a0%';
     const div=document.createElement('div');
     div.className='cat'+(sel?' sel':part?' part':'')+(allumee?'':' coff')+(open?' open':'');
@@ -2869,9 +2870,14 @@ document.addEventListener('DOMContentLoaded',()=>{
     /* cocher un verset suffit à le faire entrer dans les séries (Emmanuel) :
        dans une catégorie éteinte, où aucun verset ne paraît coché, cocher un
        verset allume la catégorie avec ce seul verset coché */
+    /* une catégorie allumée dont on décoche le dernier verset s'éteint
+       d'elle-même ; ses versets reprennent leur coche, qui ne se voit pas
+       tant qu'elle est éteinte (Emmanuel) */
+    const eteintSiVide=()=>{const c=effectiveCats().find(x=>x.id===id);
+      if(c&&!S.offC[id]&&c.verses.length&&c.verses.every(v=>S.offV[v.id])){S.offC[id]=1;c.verses.forEach(v=>delete S.offV[v.id]);}};
     if(togv){const vid=togv.dataset.togv;
       if(S.offC[id]){const c=effectiveCats().find(x=>x.id===id);if(c)c.verses.forEach(v=>{if(v.id!==vid)S.offV[v.id]=1;});delete S.offV[vid];delete S.offC[id];}
-      else if(S.offV[vid])delete S.offV[vid];else S.offV[vid]=1;
+      else if(S.offV[vid])delete S.offV[vid];else{S.offV[vid]=1;eteintSiVide();}
       savePrefs();renderCats();return;}
     const ecv=e.target.closest('[data-ecart]');
     if(ecv){accepteEcart(id,ecv.dataset.ecart);return;}
@@ -2900,7 +2906,10 @@ document.addEventListener('DOMContentLoaded',()=>{
     /* la coche d'une catégorie l'allume ou l'éteint ; ses versets gardent
        leurs coches */
     if(act&&act.dataset.act==='sel'){
-      S.offC[id]?delete S.offC[id]:S.offC[id]=1;
+      if(S.offC[id]){delete S.offC[id];const c=effectiveCats().find(x=>x.id===id);
+        /* allumée sans aucun verset coché, elle les coche tous */
+        if(c&&c.verses.every(v=>S.offV[v.id]))c.verses.forEach(v=>delete S.offV[v.id]);}
+      else S.offC[id]=1;
       savePrefs();renderCats();return;}
     if(e.target.closest('[data-cattout]')){
       const c=effectiveCats().find(x=>x.id===id); if(!c)return;
@@ -2909,6 +2918,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       const tous=!S.offC[id]&&c.verses.every(v=>!S.offV[v.id]);
       if(S.offC[id])delete S.offC[id];
       c.verses.forEach(v=>{if(tous)S.offV[v.id]=1;else delete S.offV[v.id];});
+      eteintSiVide();
       savePrefs();renderCats();return;}
     if(act){S.open[id]=!S.open[id];catEl.classList.toggle('open');return;}
   });
