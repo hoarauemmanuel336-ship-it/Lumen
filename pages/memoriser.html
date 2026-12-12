@@ -167,6 +167,8 @@ textarea.field{resize:vertical;min-height:92px;line-height:1.45;display:block}
 /* le verset que l'on vient de rejoindre s'éclaire un instant */
 .vrow.vu-trace{animation:vuTrace 1.8s ease both}
 @keyframes vuTrace{0%,35%{background:rgba(239,230,207,.14)}100%{background:transparent}}
+.vrow.vu-clin{animation:vuClin .9s ease 2}
+@keyframes vuClin{0%,100%{filter:none}35%{filter:drop-shadow(0 0 12px #fff) drop-shadow(0 0 4px #fff)}}
 /* sur les propositions : les signes, discrets, dans le coin haut droit ;
    ils ne se touchent pas (toucher la proposition, c'est répondre) */
 .omq{position:absolute;top:9px;right:14px;display:inline-flex;align-items:center;gap:7px;pointer-events:none}
@@ -948,7 +950,8 @@ function syncSelCats(){S.selCats=effectiveCats().filter(c=>c.verses.length&&c.ve
    part.) Un verset entre dans les séries s'il est coché (offV) et si sa
    catégorie est active (offC). Éteindre une catégorie garde donc les
    coches de ses versets, qui reviennent telles quelles quand on la
-   rallume. Cocher un verset d'une catégorie éteinte la rallume. Lancer
+   rallume ; tant qu'elle est éteinte, ses versets ne paraissent pas cochés,
+   et en cocher un l'allume avec ce seul verset. Lancer
    une catégorie seule (▷) passe outre son interrupteur, pas les coches. */
 function vActif(c,v,sansCat){
   if(S.offV[v.id])return false;
@@ -1425,10 +1428,12 @@ function elementCat(cat){
     let body='<div class="cat-body">';
     /* en tête du contenu, « Tout cocher / Tout décocher » pour les versets
        de la catégorie */
-    if(cat.verses.length)body+='<div class="cat-tete"><span class="bandeau-mini"><span class="mini-act" data-cattout="1" role="button" tabindex="0">'+(cat.verses.every(x=>!S.offV[x.id])?'Tout décocher':'Tout cocher')+'</span></span></div>';
+    if(cat.verses.length)body+='<div class="cat-tete"><span class="bandeau-mini"><span class="mini-act" data-cattout="1" role="button" tabindex="0">'+(allumee&&cat.verses.every(x=>!S.offV[x.id])?'Tout décocher':'Tout cocher')+'</span></span></div>';
     cat.verses.forEach(vv=>{
       const l=levelOf(vv.id);
-      const voff=!!S.offV[vv.id];
+      /* la coche montre si le verset entre dans les séries : dans une
+         catégorie éteinte, aucun verset ne paraît coché */
+      const voff=!!S.offV[vv.id]||!allumee;
       /* la marque « s'écarte de la Bible ». Un verset présent dans plusieurs
          catégories n'a pas de signe (Emmanuel : « supprime l'icône ») : sa
          progression reste partagée. */
@@ -1848,7 +1853,7 @@ function renderSearch(){
       r.querySelector('.vtext').textContent=trunc(dv.text||'',90);
       /* La recherche fouille les deux onglets : si le résultat vit dans
          l'autre, on y va, sinon le clic n'ouvrirait rien de visible. */
-      r.onclick=()=>{closeModal('m-search');if(S.mode!==ongletDe(c)){S.mode=ongletDe(c);modeEcrit();majMode();}S.showAllCats=true;S.open[c.id]=true;const _s=secDe(c.id);if(_s){S.secOpen[_s]=true;}renderCats();const el=document.querySelector('.cat[data-id="'+c.id+'"]');if(el)el.scrollIntoView({behavior:'smooth',block:'center'});};
+      r.onclick=()=>{closeModal('m-search');vaVerset(c.id,v.id,true);};
       host.appendChild(r);
     });
   });
@@ -2251,18 +2256,21 @@ function suitTrace(cats){
   openModal('m-move');
 }
 /* ouvre la section et la catégorie, amène le verset au milieu de l'écran
-   et l'éclaire un instant */
-function vaVerset(catId,vId){
+   et l'éclaire un instant. Venu de la recherche, le verset clignote deux
+   fois d'une lueur blanche, comme l'élément qu'on referme dans les
+   diagrammes, une fois arrivé à l'écran (Emmanuel) */
+function vaVerset(catId,vId,clin){
   const c=effectiveCats().find(x=>x.id===catId); if(!c)return;
   if(S.mode!==ongletDe(c)){S.mode=ongletDe(c);modeEcrit();majMode();}
   S.showAllCats=true; S.open[c.id]=true;
   const s=secDe(c.id); if(s){S.secOpen[s]=true;}
   renderCats();
   const cel=document.querySelector('.cat[data-id="'+c.id+'"]'); if(!cel)return;
-  const lv=cel.querySelector('[data-editv="'+vId+'"]'), row=lv&&lv.closest('.vrow');
+  const lv=cel.querySelector('[data-togv="'+vId+'"]'), row=lv&&lv.closest('.vrow');
   const cible=row||cel;
   cible.scrollIntoView({behavior:'smooth',block:'center'});
-  if(row){row.classList.remove('vu-trace');void row.offsetWidth;row.classList.add('vu-trace');}
+  if(row&&clin){setTimeout(()=>{row.classList.remove('vu-clin');void row.offsetWidth;row.classList.add('vu-clin');setTimeout(()=>row.classList.remove('vu-clin'),1900);},450);}
+  else if(row){row.classList.remove('vu-trace');void row.offsetWidth;row.classList.add('vu-trace');}
 }
 function majEcartsCats(){
   document.querySelectorAll('[data-catecart]').forEach(el=>{
@@ -2837,11 +2845,13 @@ document.addEventListener('DOMContentLoaded',()=>{
     }
     const catEl=e.target.closest('.cat'); if(!catEl)return; const id=catEl.dataset.id;
     const togv=e.target.closest('[data-togv]');
-    /* cocher un verset dans une catégorie éteinte allume aussi la catégorie,
-       pour que le verset coché entre dans les séries (Emmanuel : cocher un
-       verset doit suffire à lancer la série) ; décocher ne touche pas à la
-       catégorie */
-    if(togv){const vid=togv.dataset.togv;if(S.offV[vid]){delete S.offV[vid];delete S.offC[id];}else S.offV[vid]=1;savePrefs();renderCats();return;}
+    /* cocher un verset suffit à le faire entrer dans les séries (Emmanuel) :
+       dans une catégorie éteinte, où aucun verset ne paraît coché, cocher un
+       verset allume la catégorie avec ce seul verset coché */
+    if(togv){const vid=togv.dataset.togv;
+      if(S.offC[id]){const c=effectiveCats().find(x=>x.id===id);if(c)c.verses.forEach(v=>{if(v.id!==vid)S.offV[v.id]=1;});delete S.offV[vid];delete S.offC[id];}
+      else if(S.offV[vid])delete S.offV[vid];else S.offV[vid]=1;
+      savePrefs();renderCats();return;}
     const ecv=e.target.closest('[data-ecart]');
     if(ecv){accepteEcart(id,ecv.dataset.ecart);return;}
     const niv=e.target.closest('[data-niv]');
@@ -2873,7 +2883,10 @@ document.addEventListener('DOMContentLoaded',()=>{
       savePrefs();renderCats();return;}
     if(e.target.closest('[data-cattout]')){
       const c=effectiveCats().find(x=>x.id===id); if(!c)return;
-      const tous=c.verses.every(v=>!S.offV[v.id]);
+      /* dans une catégorie éteinte, « Tout cocher » l'allume avec tous ses
+         versets */
+      const tous=!S.offC[id]&&c.verses.every(v=>!S.offV[v.id]);
+      if(S.offC[id])delete S.offC[id];
       c.verses.forEach(v=>{if(tous)S.offV[v.id]=1;else delete S.offV[v.id];});
       savePrefs();renderCats();return;}
     if(act){S.open[id]=!S.open[id];catEl.classList.toggle('open');return;}
