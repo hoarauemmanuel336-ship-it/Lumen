@@ -952,8 +952,19 @@ function syncSelCats(){S.selCats=effectiveCats().filter(c=>c.verses.length&&c.ve
    rallume ; tant qu'elle est éteinte, ses versets ne paraissent pas cochés,
    et en cocher un l'allume avec ce seul verset. Lancer
    une catégorie seule (▷) passe outre son interrupteur, pas les coches. */
+/* la coche d'un verset se garde thème par thème : un même verset présent
+   dans plusieurs thèmes (même identifiant, progression partagée) se coche
+   dans l'un sans se cocher dans les autres (Emmanuel) */
+function kv(c,v){return c.id+'|'+v.id;}
+/* les coches enregistrées avant, verset par verset, valent pour chacun de
+   ses thèmes */
+function offVParTheme(){
+  const anc=Object.keys(S.offV).filter(k=>k.indexOf('|')<0); if(!anc.length)return;
+  anc.forEach(k=>delete S.offV[k]);
+  effectiveCats().forEach(c=>c.verses.forEach(v=>{if(anc.indexOf(v.id)>=0)S.offV[kv(c,v)]=1;}));
+}
 function vActif(c,v,sansCat){
-  if(S.offV[v.id])return false;
+  if(S.offV[kv(c,v)])return false;
   return !!sansCat||!S.offC[c.id];
 }
 // clone profond de la version effective d'une catégorie de base, pour la rendre éditable
@@ -1273,6 +1284,7 @@ async function loadUser(){
         effectiveCats().forEach(c=>{if(c.verses.length&&c.verses.every(v=>S.offV[v.id])){S.offC[c.id]=1;c.verses.forEach(v=>delete S.offV[v.id]);}});
         nouvelles=true;
       }
+      offVParTheme();
       syncSelCats();}
     else{S.selCats=PRE.map(c=>c.id);S.offV={};}
     S.charge=true;
@@ -1309,7 +1321,7 @@ async function retireAnciens(anciens,corbeille){
   ids.forEach(id=>{delete S.catSec[id];delete S.offC[id];delete S.open[id];});
   S.selCats=S.selCats.filter(id=>!ids.includes(id));
   S.sections=S.sections.filter(x=>!secs.includes(x.id));
-  vids.forEach(id=>{if(S.progress[id]){delete S.progress[id];marqueSale(id);}delete S.offV[id];});
+  vids.forEach(id=>{if(S.progress[id]){delete S.progress[id];marqueSale(id);}Object.keys(S.offV).forEach(k=>{if(k.endsWith('|'+id))delete S.offV[k];});});
   if(ids.length){savePrefs();saveSections();saveProgress();}
   if(corbeille)saveTrash();
   for(const id of ids){try{await ucol('categories').doc(id).delete();}catch(e){console.warn('retrait',e);}}
@@ -1393,7 +1405,7 @@ function ecouteLive(){
   veille('prefs',udoc('meta/prefs'),d=>{
     if(!d)return false;
     S.selCats=d.selCats||[];
-    S.offV={}; (d.offV||[]).forEach(id=>S.offV[id]=1);
+    S.offV={}; (d.offV||[]).forEach(id=>S.offV[id]=1); offVParTheme();
     if(d.v>=2){S.offC={};(d.offC||[]).forEach(id=>S.offC[id]=1);}
     S.hidCats=d.hidCats||[];
   });
@@ -1428,12 +1440,12 @@ function elementCat(cat){
     let body='<div class="cat-body">';
     /* en tête du contenu, « Tout cocher / Tout décocher » pour les versets
        de la catégorie */
-    if(cat.verses.length)body+='<div class="cat-tete"><span class="bandeau-mini"><span class="mini-act" data-cattout="1" role="button" tabindex="0">'+(allumee&&cat.verses.every(x=>!S.offV[x.id])?'Tout décocher':'Tout cocher')+'</span></span></div>';
+    if(cat.verses.length)body+='<div class="cat-tete"><span class="bandeau-mini"><span class="mini-act" data-cattout="1" role="button" tabindex="0">'+(allumee&&cat.verses.every(x=>!S.offV[kv(cat,x)])?'Tout décocher':'Tout cocher')+'</span></span></div>';
     cat.verses.forEach(vv=>{
       const l=levelOf(vv.id);
       /* la coche montre si le verset entre dans les séries : dans une
          catégorie éteinte, aucun verset ne paraît coché */
-      const voff=!!S.offV[vv.id]||!allumee;
+      const voff=!!S.offV[kv(cat,vv)]||!allumee;
       /* la marque « s'écarte de la Bible ». Un verset présent dans plusieurs
          catégories n'a pas de signe (Emmanuel : « supprime l'icône ») : sa
          progression reste partagée. */
@@ -1569,11 +1581,11 @@ function vaMode(m){
    versets eux-mêmes ») : l'interrupteur de chaque catégorie de l'onglet
    courant et la coche de chacun de ses versets. Tout est sélectionné quand
    chaque catégorie est allumée et chaque verset coché. */
-function toutCoche(cs){return cs.length>0&&cs.every(c=>!S.offC[c.id]&&c.verses.every(v=>!S.offV[v.id]));}
+function toutCoche(cs){return cs.length>0&&cs.every(c=>!S.offC[c.id]&&c.verses.every(v=>!S.offV[kv(c,v)]));}
 function toggleSelectAll(){const cs=catsMode();const allSel=toutCoche(cs);
   cs.forEach(c=>{
-    if(allSel){S.offC[c.id]=1;c.verses.forEach(v=>S.offV[v.id]=1);}
-    else{delete S.offC[c.id];c.verses.forEach(v=>delete S.offV[v.id]);}
+    if(allSel){S.offC[c.id]=1;c.verses.forEach(v=>S.offV[kv(c,v)]=1);}
+    else{delete S.offC[c.id];c.verses.forEach(v=>delete S.offV[kv(c,v)]);}
   });
   savePrefs();renderCats();}
 
@@ -2402,7 +2414,11 @@ const ICONE_CHEV='<svg class="pq-chev" viewBox="0 0 24 24" aria-hidden="true"><p
 const fmtNote=n=>besc(n).replace(/\*([^*]+)\*/g,'<i>$1</i>');
 function notesDe(it){
   if(!it||!it.note)return [];
-  const g=(IDX_JUM||(IDX_JUM=indexJumeaux()))[cleVerset(it)]||[], vus={}, out=[];
+  /* seules tournent les notes des thèmes où le verset est coché ; coché
+     dans un seul thème, il garde la note de ce thème (Emmanuel) */
+  const tousJ=(IDX_JUM||(IDX_JUM=indexJumeaux()))[cleVerset(it)]||[], vus={}, out=[];
+  let g=tousJ.filter(x=>x.cat&&vActif(x.cat,x.v,S.soloCat===x.cat.id)&&(!S.soloCat||S.soloCat===x.cat.id));
+  if(!g.length)g=tousJ.filter(x=>x.cat&&x.cat.id===it.catId);
   g.forEach(x=>{const n=x.v.note;if(!n||vus[n])return;vus[n]=1;out.push({theme:(x.cat.name&&x.cat.name.fr)||'',note:n});});
   if(!out.length)out.push({theme:'',note:it.note});
   return out;
@@ -2874,10 +2890,10 @@ document.addEventListener('DOMContentLoaded',()=>{
        d'elle-même ; ses versets reprennent leur coche, qui ne se voit pas
        tant qu'elle est éteinte (Emmanuel) */
     const eteintSiVide=()=>{const c=effectiveCats().find(x=>x.id===id);
-      if(c&&!S.offC[id]&&c.verses.length&&c.verses.every(v=>S.offV[v.id])){S.offC[id]=1;c.verses.forEach(v=>delete S.offV[v.id]);}};
-    if(togv){const vid=togv.dataset.togv;
-      if(S.offC[id]){const c=effectiveCats().find(x=>x.id===id);if(c)c.verses.forEach(v=>{if(v.id!==vid)S.offV[v.id]=1;});delete S.offV[vid];delete S.offC[id];}
-      else if(S.offV[vid])delete S.offV[vid];else{S.offV[vid]=1;eteintSiVide();}
+      if(c&&!S.offC[id]&&c.verses.length&&c.verses.every(v=>S.offV[kv(c,v)])){S.offC[id]=1;c.verses.forEach(v=>delete S.offV[kv(c,v)]);}};
+    if(togv){const vid=togv.dataset.togv, k=id+'|'+vid;
+      if(S.offC[id]){const c=effectiveCats().find(x=>x.id===id);if(c)c.verses.forEach(v=>{if(v.id!==vid)S.offV[kv(c,v)]=1;});delete S.offV[k];delete S.offC[id];}
+      else if(S.offV[k])delete S.offV[k];else{S.offV[k]=1;eteintSiVide();}
       savePrefs();renderCats();return;}
     const ecv=e.target.closest('[data-ecart]');
     if(ecv){accepteEcart(id,ecv.dataset.ecart);return;}
@@ -2908,16 +2924,16 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(act&&act.dataset.act==='sel'){
       if(S.offC[id]){delete S.offC[id];const c=effectiveCats().find(x=>x.id===id);
         /* allumée sans aucun verset coché, elle les coche tous */
-        if(c&&c.verses.every(v=>S.offV[v.id]))c.verses.forEach(v=>delete S.offV[v.id]);}
+        if(c&&c.verses.every(v=>S.offV[kv(c,v)]))c.verses.forEach(v=>delete S.offV[kv(c,v)]);}
       else S.offC[id]=1;
       savePrefs();renderCats();return;}
     if(e.target.closest('[data-cattout]')){
       const c=effectiveCats().find(x=>x.id===id); if(!c)return;
       /* dans une catégorie éteinte, « Tout cocher » l'allume avec tous ses
          versets */
-      const tous=!S.offC[id]&&c.verses.every(v=>!S.offV[v.id]);
+      const tous=!S.offC[id]&&c.verses.every(v=>!S.offV[kv(c,v)]);
       if(S.offC[id])delete S.offC[id];
-      c.verses.forEach(v=>{if(tous)S.offV[v.id]=1;else delete S.offV[v.id];});
+      c.verses.forEach(v=>{if(tous)S.offV[kv(c,v)]=1;else delete S.offV[kv(c,v)];});
       eteintSiVide();
       savePrefs();renderCats();return;}
     if(act){S.open[id]=!S.open[id];catEl.classList.toggle('open');return;}
