@@ -5041,64 +5041,6 @@
    ]
   },
   {
-   "id": "base-controverse",
-   "name": {
-    "fr": "La controverse"
-   },
-   "bloc": "Dialogue et synthèse",
-   "kind": "v",
-   "verses": [
-    {
-     "id": "base-jude-1-3",
-     "fr": {
-      "ref": "Jude 1:3",
-      "text": "Bien-aimés, je mettais tout mon zèle à vous écrire au sujet de notre salut commun, quand je me suis vu obligé de vous écrire pour vous exhorter à combattre pour la foi transmise aux saints une fois pour toutes."
-     },
-     "note": "Le verbe grec *epagônizesthai*, « combattre pour », vient de la lutte des athlètes. Le combat de Jude porte sur la foi « transmise une fois pour toutes » : le chrétien défend un dépôt qu’il a reçu des apôtres, non une opinion à lui."
-    },
-    {
-     "id": "base-tite-1-9",
-     "fr": {
-      "ref": "Tite 1:9",
-      "text": "attaché à la parole digne de foi, conforme à l’enseignement reçu, pour être capable d’exhorter selon la saine doctrine et de réfuter ceux qui la contredisent."
-     },
-     "note": "Paul compte parmi les qualités de l’évêque le pouvoir de réfuter ceux qui contredisent la saine doctrine. La controverse est donc d’abord une charge des pasteurs, que les fidèles partagent selon leur place dans l’Église."
-    },
-    {
-     "id": "base-ephesiens-4-15",
-     "fr": {
-      "ref": "Éphésiens 4:15",
-      "text": "En professant la vérité dans l’amour, nous grandirons de toutes manières vers celui qui est la tête, le Christ."
-     },
-     "note": "Paul tient ensemble la vérité et l’amour, et ce verset donne sa règle à toute controverse. Une vérité dite sans amour blesse, et un amour qui tait la vérité laisse l’autre dans l’erreur."
-    },
-    {
-     "id": "base-2-timothee-2-24",
-     "fr": {
-      "ref": "2 Timothée 2:24",
-      "text": "Or un serviteur du Seigneur ne doit pas se quereller, mais être bienveillant envers tous, capable d’enseigner, patient devant le mal,"
-     },
-     "note": "Paul demande à Timothée d’enseigner et de reprendre ceux qui le contredisent, sans jamais se quereller. Le controversiste vise l’erreur avec fermeté et reste bienveillant envers la personne qui la tient."
-    },
-    {
-     "id": "base-jean-18-23",
-     "fr": {
-      "ref": "Jean 18:23",
-      "text": "Jésus lui répondit : « Si j’ai mal parlé, montre en quoi ; mais si j’ai bien parlé, pourquoi me frappes-tu ? »"
-     },
-     "note": "Frappé par un garde pendant son interrogatoire, Jésus demande un argument à la place du coup. La controverse répond à une thèse par des raisons, et l’injure ou la moquerie n’y ont pas leur place."
-    },
-    {
-     "id": "base-hebreux-10-10",
-     "fr": {
-      "ref": "Hébreux 10:10",
-      "text": "Et c’est par cette volonté que nous sommes sanctifiés, grâce à l’offrande, une fois pour toutes, du corps de Jésus Christ."
-     },
-     "note": "Le Christ s’est offert une seule fois, et cette offrande suffit pour toujours. Le chrétien n’a plus de sacrifice d’animaux à offrir à aucune divinité, comme on le voit encore à La Réunion : la messe rend présent ce sacrifice unique sans le répéter."
-    }
-   ]
-  },
-  {
    "id": "base-synthese",
    "name": {
     "fr": "La synthèse"
@@ -5169,6 +5111,74 @@
       "text": "Et lorsque tout lui aura été soumis, alors le Fils lui-même se soumettra à celui qui lui a tout soumis, afin que Dieu soit tout en tous."
      },
      "note": "Paul décrit le terme de l’histoire du salut, la communion parfaite où Dieu sera tout en tous. Le Catéchisme le dit à sa manière : la fin ultime de toute l’œuvre de Dieu est l’entrée des créatures dans l’unité parfaite de la Trinité (n. 260)."
+    }
+   ]
+  },
+  {
+   "id": "base-controverse",
+   "name": {
+    "fr": "Ce qu’est la controverse"
+   },
+   "bloc": "La controverse",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-jude-1-3",
+     "fr": {
+      "ref": "Jude 1:3",
+      "text": "Bien-aimés, je mettais tout mon zèle à vous écrire au sujet de notre salut commun, quand je me suis vu obligé de vous écrire pour vous exhorter à combattre pour la foi transmise aux saints une fois pour toutes."
+     },
+     "note": "Le verbe grec *epagônizesthai*, « combattre pour », vient de la lutte des athlètes. Le combat de Jude porte sur la foi « transmise une fois pour toutes » : le chrétien défend un dépôt qu’il a reçu des apôtres, non une opinion à lui."
+    },
+    {
+     "id": "base-tite-1-9",
+     "fr": {
+      "ref": "Tite 1:9",
+      "text": "attaché à la parole digne de foi, conforme à l’enseignement reçu, pour être capable d’exhorter selon la saine doctrine et de réfuter ceux qui la contredisent."
+     },
+     "note": "Paul compte parmi les qualités de l’évêque le pouvoir de réfuter ceux qui contredisent la saine doctrine. La controverse est donc d’abord une charge des pasteurs, que les fidèles partagent selon leur place dans l’Église."
+    },
+    {
+     "id": "base-ephesiens-4-15",
+     "fr": {
+      "ref": "Éphésiens 4:15",
+      "text": "En professant la vérité dans l’amour, nous grandirons de toutes manières vers celui qui est la tête, le Christ."
+     },
+     "note": "Paul tient ensemble la vérité et l’amour, et ce verset donne sa règle à toute controverse. Une vérité dite sans amour blesse, et un amour qui tait la vérité laisse l’autre dans l’erreur."
+    },
+    {
+     "id": "base-2-timothee-2-24",
+     "fr": {
+      "ref": "2 Timothée 2:24",
+      "text": "Or un serviteur du Seigneur ne doit pas se quereller, mais être bienveillant envers tous, capable d’enseigner, patient devant le mal,"
+     },
+     "note": "Paul demande à Timothée d’enseigner et de reprendre ceux qui le contredisent, sans jamais se quereller. Le controversiste vise l’erreur avec fermeté et reste bienveillant envers la personne qui la tient."
+    },
+    {
+     "id": "base-jean-18-23",
+     "fr": {
+      "ref": "Jean 18:23",
+      "text": "Jésus lui répondit : « Si j’ai mal parlé, montre en quoi ; mais si j’ai bien parlé, pourquoi me frappes-tu ? »"
+     },
+     "note": "Frappé par un garde pendant son interrogatoire, Jésus demande un argument à la place du coup. La controverse répond à une thèse par des raisons, et l’injure ou la moquerie n’y ont pas leur place."
+    }
+   ]
+  },
+  {
+   "id": "base-controverse-hindouisme",
+   "name": {
+    "fr": "Face à l’hindouisme"
+   },
+   "bloc": "La controverse",
+   "kind": "v",
+   "verses": [
+    {
+     "id": "base-hebreux-10-10",
+     "fr": {
+      "ref": "Hébreux 10:10",
+      "text": "Et c’est par cette volonté que nous sommes sanctifiés, grâce à l’offrande, une fois pour toutes, du corps de Jésus Christ."
+     },
+     "note": "Le Christ s’est offert une seule fois, et cette offrande suffit pour toujours. Le chrétien n’a plus de sacrifice d’animaux à offrir à aucune divinité, comme on le voit encore à La Réunion : la messe rend présent ce sacrifice unique sans le répéter."
     }
    ]
   }

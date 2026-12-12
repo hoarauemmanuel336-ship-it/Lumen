@@ -403,38 +403,6 @@
    "d": 40
   }
  },
- "105-la-controverse.html": {
-  "taille": 6684935,
-  "empreinte": "ed9189e1fef9632e01b84e8feab441fc5565b011fa604191733d59617c085041",
-  "cours": {
-   "l": "Ce qu’est la controverse",
-   "m": "La méthode de la controverse",
-   "g": "Les grands controversistes",
-   "i": "Les objections musulmanes",
-   "c": "Le Coran examiné",
-   "p": "Mahomet et la tradition examinés",
-   "o": "Les objections hindoues",
-   "d": "Les doctrines de l’hindouisme examinées",
-   "s": "Le Shaiva Siddhânta examiné",
-   "r": "L’hindouisme à La Réunion",
-   "t": "La Société Watch Tower examinée",
-   "n": "La Traduction du monde nouveau examinée"
-  },
-  "sais": {
-   "l": 74,
-   "m": 104,
-   "g": 65,
-   "i": 65,
-   "c": 52,
-   "p": 60,
-   "o": 40,
-   "d": 97,
-   "s": 84,
-   "r": 32,
-   "t": 66,
-   "n": 44
-  }
- },
  "105-la-synthese.html": {
   "taille": 3311127,
   "empreinte": "05a0b361605650b111ac8b122e23b1e51a83ca175993609bbcf70fcb31cc1525",
@@ -453,6 +421,62 @@
    "u": 48,
    "c": 60,
    "t": 48
+  }
+ },
+ "106-la-controverse.html": {
+  "taille": 3162397,
+  "empreinte": "42e7b2ea6badb3206234a5fa5648388d30998b1a0e4ec802302dc3703a90ae2e",
+  "cours": {
+   "l": "Ce qu’est la controverse",
+   "m": "La méthode de la controverse",
+   "g": "Les grands controversistes"
+  },
+  "sais": {
+   "l": 74,
+   "m": 104,
+   "g": 65
+  }
+ },
+ "107-face-a-l-islam.html": {
+  "taille": 2767169,
+  "empreinte": "6dece52c54f6b6dee191065e9693abd809c6308494b5edec64b05d9f990c909a",
+  "cours": {
+   "i": "Les objections musulmanes",
+   "c": "Le Coran examiné",
+   "p": "Mahomet et la tradition examinés"
+  },
+  "sais": {
+   "i": 65,
+   "c": 52,
+   "p": 60
+  }
+ },
+ "108-face-a-l-hindouisme.html": {
+  "taille": 3367959,
+  "empreinte": "2b35d73bf4b135a047e6d94a878671ae252ebed09d246e0adabdf57c2a926f72",
+  "cours": {
+   "o": "Les objections hindoues",
+   "d": "Les doctrines de l’hindouisme examinées",
+   "s": "Le Shaiva Siddhânta examiné",
+   "r": "L’hindouisme à La Réunion"
+  },
+  "sais": {
+   "o": 40,
+   "d": 97,
+   "s": 84,
+   "r": 32
+  }
+ },
+ "109-face-aux-temoins-de-jehovah.html": {
+  "taille": 2394092,
+  "empreinte": "28dbce3dec4d7085c3f2bde106c0bb4b328965958397f42c442e776c6dbd94b8",
+  "cours": {
+   "t": "La Société Watch Tower examinée",
+   "n": "La Traduction du monde nouveau examinée"
+  },
+  "sais": {
+   "t": 66,
+   "n": 44
   }
  },
  "11-inspiration-verite-et-canon.html": {
