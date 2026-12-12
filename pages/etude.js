@@ -1130,8 +1130,11 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
      fabrication). Chaque section a son numéro, son nom, le nombre de ses
      cours et un chevron ; elle s'ouvre repliée, comme les leçons d'un
      cours, et se déroule comme une section des diagrammes (0,4 s, repli en
-     0,3 s). Au-dessus, la ligne « Cours » porte « Tout déplier / Tout
-     replier ». Les cours gardent leur numéro dans le thème. Un thème sans
+     0,3 s). La flèche « tout ouvrir ou tout replier » se tient dans la
+     bannière du titre, comme celle de l'accueil du parcours (Emmanuel :
+     « que ça soit constant avec l'accueil du parcours ») : elle pointe vers
+     le bas, ouvre toutes les sections, et pointe vers le haut dès qu'une
+     section est ouverte, pour toutes les replier. Les cours gardent leur numéro dans le thème. Un thème sans
      section garde sa simple liste de cartes. */
   function sectionsDe(t){
     const G=[];
@@ -1144,8 +1147,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   function corpsChoix(t){
     const G=sectionsDe(t);
     if(!G.some(g=>g.nom))return '<ol class="et-choix-l">'+t.c.map((c,i)=>carteChoix(t,c,i)).join('')+'</ol>';
-    return '<div class="et-tt"><span class="et-tl">Cours</span><button type="button" class="et-tb" aria-label="Tout déplier">Tout déplier<i>›</i></button></div>'
-      +G.map((g,k)=>'<section class="et-sec"><button type="button" class="et-sec-h" aria-expanded="false"><span class="et-sec-n">'+(k<9?'0':'')+(k+1)+'</span><span class="et-sec-t">'+esc(g.nom||t.t)+'</span><span class="et-sec-c">'+g.c.length+(g.c.length>1?' cours':' cours')+'</span><span class="et-sec-v">›</span></button>'
+    return G.map((g,k)=>'<section class="et-sec"><button type="button" class="et-sec-h" aria-expanded="false"><span class="et-sec-n">'+(k<9?'0':'')+(k+1)+'</span><span class="et-sec-t">'+esc(g.nom||t.t)+'</span><span class="et-sec-c">'+g.c.length+(g.c.length>1?' cours':' cours')+'</span><span class="et-sec-v">›</span></button>'
         +'<div class="et-sec-b"><div class="et-sec-bi"><ol class="et-choix-l">'+g.c.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol></div></div></section>').join('');
   }
   function poseSection(x,on){
@@ -1153,9 +1155,9 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     const h=x.querySelector('.et-sec-h');if(h)h.setAttribute('aria-expanded',on?'true':'false');
   }
   function majTout(d){
-    const b=d.querySelector('.et-tb');if(!b)return;
-    const tout=[...d.querySelectorAll('.et-sec')].every(x=>x.classList.contains('on')),t=tout?'Tout replier':'Tout déplier';
-    b.classList.toggle('up',tout);b.firstChild.textContent=t;b.setAttribute('aria-label',t);
+    const b=d.querySelector('.et-glb');if(!b)return;
+    const un=[...d.querySelectorAll('.et-sec')].some(x=>x.classList.contains('on'));
+    b.classList.toggle('up',un);b.setAttribute('aria-label',un?'Tout replier':'Tout déplier');
   }
   function montreChoix(f){
     const t=THEMES_COURS[f];
@@ -1164,12 +1166,16 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     d.className='et-choix';
     d.innerHTML='<div class="et-choix-in">'
       +'<div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
+      +(sectionsDe(t).some(g=>g.nom)?'<span class="et-glb" role="button" tabindex="0" aria-label="Tout déplier">→</span>':'')
       +'<h2 class="et-choix-t">'+esc(t.t)+'</h2></div>'
       +corpsChoix(t)
       +'</div>';
+    d.addEventListener('keydown',ev=>{
+      if((ev.key==='Enter'||ev.key===' ')&&ev.target.classList&&ev.target.classList.contains('et-glb')){ev.preventDefault();ev.target.click();}
+    });
     d.addEventListener('click',ev=>{
-      const tb=ev.target.closest&&ev.target.closest('.et-tb');
-      if(tb){ev.preventDefault();const S=[...d.querySelectorAll('.et-sec')],on=!S.every(x=>x.classList.contains('on'));S.forEach(x=>poseSection(x,on));majTout(d);return;}
+      const tb=ev.target.closest&&ev.target.closest('.et-glb');
+      if(tb){ev.preventDefault();const S=[...d.querySelectorAll('.et-sec')],on=!S.some(x=>x.classList.contains('on'));S.forEach(x=>poseSection(x,on));majTout(d);return;}
       const sh=ev.target.closest&&ev.target.closest('.et-sec-h');
       if(sh){ev.preventDefault();const x=sh.closest('.et-sec');poseSection(x,!x.classList.contains('on'));majTout(d);return;}
       const a=ev.target.closest&&ev.target.closest('a[data-l]');
