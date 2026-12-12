@@ -416,12 +416,14 @@ html body .srch-v{display:flex;align-items:baseline;gap:4px;margin:0;padding:12p
 html body .srch-v:hover,html body .srch-v.kact{border:0;background:var(--h-s3)}
 html body .srch-v .vref{flex-shrink:0;width:auto;margin-right:10px;font-family:var(--h-titre);font-size:18px;font-weight:500;color:#fff}
 html body .srch-v .vtext{font-family:var(--h-texte);font-size:15px;color:var(--h-t3)}
-html body .srch-corps{flex:1;min-width:0;display:block}
-html body .srch-corps .vtext{display:block}
+html body .srch-v{flex-wrap:wrap}
+html body .srch-g{display:flex;flex-direction:column;align-items:flex-start;flex-shrink:0;margin-right:12px}
+html body .srch-g .vref{margin-right:0}
+html body .srch-v>.vtext{display:block;flex:1;min-width:0}
 html body .srch-th-n{display:inline-block;cursor:pointer;padding:4px 0}
 html body .srch-th-n::after{content:'\203A';display:inline-block;margin-left:8px;font-size:14px;transition:transform .25s}
 html body .srch-th-n.ouvert::after{transform:rotate(90deg)}
-html body .srch-ths{display:flex;flex-direction:column;margin-top:4px;border-left:1px solid var(--h-l2,rgba(255,255,255,.2))}
+html body .srch-ths{flex-basis:100%;display:flex;flex-direction:column;margin-top:6px;border-left:1px solid var(--h-l2,rgba(255,255,255,.2))}
 html body .srch-ths[hidden]{display:none}
 html body .srch-th-c{padding:9px 12px;font-family:var(--h-ui);font-size:15px;color:#fff;cursor:pointer;transition:background .2s}
 @media (hover:hover){html body .srch-th-c:hover{text-decoration:underline;text-underline-offset:3px}}
@@ -833,3 +835,7 @@ html body .pq-l::before{content:'';position:absolute;inset:-5px -8px}
 html body .pq-l.on{color:var(--h-or)}
 @media (hover:hover) and (pointer:fine){html body .pq-l:hover{color:var(--h-or)}}
 html body .q-pq .vnote-pq{display:block}
+html:root body:not(#_):not(#_):not(#_) .srch-v.th-ouvert:is(:hover,.kact){background:transparent;box-shadow:none}
+html:root body:not(#_):not(#_):not(#_) .srch-v.th-ouvert:is(:hover,.kact) .vref,html:root body:not(#_):not(#_):not(#_) .srch-v.th-ouvert:is(:hover,.kact) .srch-th-c{color:#fff!important}
+html:root body:not(#_):not(#_):not(#_) .srch-v.th-ouvert:is(:hover,.kact) .vtext{color:var(--h-t3)!important}
+html:root body:not(#_):not(#_):not(#_) .srch-v.th-ouvert:is(:hover,.kact) .srch-th{color:var(--h-or)!important}

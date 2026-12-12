@@ -1866,7 +1866,9 @@ function renderSearch(){
     const ici=x.cats.find(c=>ongletDe(c)===S.mode)||x.cats[0];
     const cible=ici.verses.find(w=>cleVerset(w)===cleVerset(v))||v;
     const r=document.createElement('div'); r.className='srch-v';
-    r.innerHTML='<span class="vref"></span><span class="srch-corps"><span class="vtext"></span><span class="srch-th"></span></span>';
+    /* le nombre de thèmes se lit sous la référence ; la liste de leurs noms
+       se déplie sous la ligne entière (Emmanuel) */
+    r.innerHTML='<span class="srch-g"><span class="vref"></span><span class="srch-th"></span></span><span class="vtext"></span>';
     r.querySelector('.vref').textContent=dv.ref||'';
     r.querySelector('.vtext').textContent=trunc(dv.text||'',90);
     const th=r.querySelector('.srch-th');
@@ -1879,8 +1881,10 @@ function renderSearch(){
       x.cats.forEach(c=>{const a=document.createElement('span');a.className='srch-th-c';a.setAttribute('role','button');a.tabIndex=0;a.textContent=c.name.fr||'';
         const w=c.verses.find(w=>cleVerset(w)===cleVerset(v))||v;
         a.onclick=e=>{e.stopPropagation();closeModal('m-search');vaVerset(c.id,w.id,true);};ls.appendChild(a);});
-      th.onclick=e=>{e.stopPropagation();ls.hidden=!ls.hidden;th.classList.toggle('ouvert',!ls.hidden);};
-      r.querySelector('.srch-corps').appendChild(ls);
+      /* liste ouverte, la ligne ne s'allume plus en entier au survol : seul
+         le nom survolé se souligne (Emmanuel) */
+      th.onclick=e=>{e.stopPropagation();ls.hidden=!ls.hidden;th.classList.toggle('ouvert',!ls.hidden);r.classList.toggle('th-ouvert',!ls.hidden);};
+      r.appendChild(ls);
     }
     /* La recherche fouille les deux onglets : si le résultat vit dans
        l'autre, on y va, sinon le clic n'ouvrirait rien de visible. */
