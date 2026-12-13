@@ -1261,7 +1261,7 @@ html body a.testament.testament-lien{transition:color .25s}
 html body a.testament.testament-lien:hover{color:#fff}
 
 /* le « ? » du menu de la traduction : un petit rond, à côté du nom, qui
-   ouvre la présentation des deux traductions ; il suit la couleur de la
+   ouvre la présentation de la traduction ; il suit la couleur de la
    ligne (noir sur la crème au survol) */
 html body .trad-menu .tm-o .tm-nom{display:inline-flex;align-items:center;gap:10px}
 html body .trad-menu .tm-o .tm-aide{
@@ -1270,8 +1270,7 @@ html body .trad-menu .tm-o .tm-aide{
   font-family:var(--h-ui);font-size:11.5px;font-weight:600;line-height:1;transition:opacity .2s,transform .2s;
 }
 html body .trad-menu .tm-o .tm-aide:is(:hover,:focus-visible){outline:none;opacity:1;transform:scale(1.12)}
-/* la présentation, tant que son texte est à venir */
-html body .intro-a-venir{margin:24px 0 0;text-align:center;font-family:var(--h-titre);font-style:italic;font-size:26px;color:var(--h-t2)}
+
 
 /* ── LES NOTES DE LA BIBLE ──
    Notes doctrinales et spirituelles posées sur un verset, les mêmes dans les

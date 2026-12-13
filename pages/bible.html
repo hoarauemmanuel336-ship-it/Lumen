@@ -763,6 +763,35 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     if (e.target !== b && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
     e.preventDefault(); b.click();
   });
+  /* ── LES FLÈCHES GAUCHE ET DROITE ──
+     Dans un chapitre (et sur l'introduction d'un livre), la flèche gauche
+     ouvre ce qui précède et la flèche droite ce qui suit : ce sont les deux
+     liens du bas de la page, que la touche suit donc exactement (le chapitre
+     d'avant, ou l'introduction avant le chapitre 1 ; le chapitre d'après, et
+     rien après le dernier). La touche laisse sa place au clavier partout où
+     la flèche a son sens propre : un champ de texte, une fenêtre ouverte, un
+     menu, la sélection du texte avec Maj, un raccourci du navigateur avec
+     Ctrl, Alt ou Cmd (retour arrière du navigateur compris). */
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+    var t = e.target;
+    if (t && (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable)) return;
+    if (t && t.closest && t.closest('[role="menu"],[role="listbox"],[role="tablist"],[role="slider"]')) return;
+    if (document.querySelector('[id$="-voile"].ouvert,.b-ov.ouvert,.trad-menu.ouvert,#lv-frag-pop.ouvert,#menu-flot.ouvert,#qa-panneau.on')) return;
+    var v = document.getElementById('vue');
+    if (!v) return;
+    var enChapitre = !!(v._ctx && v.querySelector('.ch-texte'));
+    var enIntro = /^#[^\/]+\/intro$/.test(location.hash) && !!infoLivre(location.hash.slice(1).split('/')[0]);
+    if (!enChapitre && !enIntro) return;
+    var liens = v.querySelectorAll('.ch-nav a');
+    if (!liens.length) return;
+    var l = liens[e.key === 'ArrowLeft' ? 0 : liens.length - 1];
+    if (!l || l.classList.contains('vide') || !l.getAttribute('href')) return;
+    e.preventDefault();
+    window.scrollTo(0, 0);
+    l.click();
+  });
   var hero = document.getElementById('hero');
   var IDX = null, ORDRE = {};
   /* ═══ LES DEUX TRADUCTIONS ═══
@@ -3691,20 +3720,37 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
 
   /* ───────── LA PRÉSENTATION D'UNE TRADUCTION (#presentation/<traduction>) ─────────
      Ouverte par le « ? » placé à côté du nom de la traduction dans le menu :
-     chacune a la sienne. Son texte attend que les décisions de la charte des
-     Bibles (documentation/bibles.md) soient prises : la page dit pour
-     l'instant qu'elle est à venir (Emmanuel : « met juste un truc comme à
-     venir »). */
+     chacune a la sienne. Le texte vient de /bible-data/presentations/<traduction>.json,
+     fabriqué depuis contenu/presentations/, avec la même mise en page que
+     l'introduction d'un ensemble de livres. Au bas, le retour à la liste des
+     livres et le chemin vers la présentation de l'autre traduction. */
+  var PRES = {};
   function vuePresentation(k){
     if (!TRADS[k]) k = TRAD;
     hero.style.display = 'none';
     vue._ctx = null;
-    JETON++;
-    document.title = 'La ' + TRADS[k].nom + ' · Présentation · Lumen Veritatis';
-    vue.innerHTML = '<div class="lecture-col intro-col">' +
-      '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">La ' + esc(TRADS[k].nom) + '</h2></span></div>' +
-      '<div class="intro-sur">Pr\u00e9sentation</div><div class="ch-sep"></div>' +
-      '<p class="intro-a-venir">\u00c0 venir</p></div>';
+    document.title = 'La ' + TRADS[k].nom + ' \u00b7 Pr\u00e9sentation \u00b7 Lumen Veritatis';
+    vue.innerHTML = '<div class="lv-attente"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
+    var jeton = ++JETON;
+    var autre = (k === 'cherubin') ? 'seraphin' : 'cherubin';
+    var p = PRES[k] ? Promise.resolve(PRES[k]) : charge('/bible-data/presentations/' + k + '.json');
+    p.then(function(d){
+      if (jeton !== JETON) return;
+      PRES[k] = d;
+      vue.innerHTML = '<div class="lecture-col intro-col">' +
+        '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">La ' + esc(TRADS[k].nom) + '</h2></span></div>' +
+        '<div class="intro-sur">Pr\u00e9sentation</div><div class="ch-sep"></div>' +
+        '<div class="intro-texte">' + d.html + '</div>' +
+        '<div class="ch-nav"><a href="#">\u2190 La Bible</a><a class="vide">\u00b7</a>' +
+        (TRADS[autre] ? '<a href="#presentation/' + autre + '">La ' + esc(TRADS[autre].nom) + ' \u2192</a>' : '<a class="vide">\u00b7</a>') +
+        '</div></div>';
+    }).catch(function(){
+      if (jeton !== JETON) return;
+      vue.innerHTML = '<div class="chargement">La pr\u00e9sentation n\u2019a pas pu \u00eatre charg\u00e9e.<br>'
+        + '<span class="reessayer" id="reessai-pres" role="button" tabindex="0">R\u00e9essayer</span></div>';
+      var b = document.getElementById('reessai-pres');
+      if (b) b.addEventListener('click', function(){ vuePresentation(k); });
+    });
   }
 
   /* ───────── Routage : #livre, #livre/ch, #livre/ch/v, #notes ───────── */

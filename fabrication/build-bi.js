@@ -1755,6 +1755,16 @@ function poseVersSeraphin(livre) {
       fs.writeFileSync(`${OUT}/bible-data/introductions/testament-${cle}.json`,
         JSON.stringify({ nom, suite: g ? { nom: g.nom, adresse: nomFichier(g.nom) } : null, html: enHTML(fs.readFileSync(f, 'utf8')) }));
     }
+    /* la présentation de chaque traduction (presentations/cherubin.md,
+       seraphin.md), ouverte par le « ? » du menu de la traduction : même
+       écriture que les introductions, dans son propre dossier publié
+       (/bible-data/presentations/), que l'empreinte de la Bible couvre */
+    fs.mkdirSync(`${OUT}/bible-data/presentations`, { recursive: true });
+    for (const k of ['cherubin', 'seraphin']) {
+      const f = CONTENU + 'presentations/' + k + '.md';
+      if (!fs.existsSync(f)) throw new Error('la présentation de la traduction « ' + k + ' » manque (' + f + ')');
+      fs.writeFileSync(`${OUT}/bible-data/presentations/${k}.json`, JSON.stringify({ html: enHTML(fs.readFileSync(f, 'utf8')) }));
+    }
     console.log('Introductions de la Bible : ' + nb + ' livres, ' + ng + ' ensembles');
   }
 }
