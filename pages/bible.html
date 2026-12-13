@@ -1401,6 +1401,9 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         h += '<span class="tm-o' + (on ? ' on' : '') + '" data-v="' + esc(o.value) + '" role="menuitemradio" aria-checked="' + on + '" tabindex="0">'
            + '<span>' + esc(o.textContent) + '</span><i class="coche-trait" aria-hidden="true"></i></span>';
       }
+      /* « + » devant ce qui crée : la catégorie se crée ici, sans quitter la
+         note (Emmanuel : on la classait dans une catégorie existante, sans pouvoir en créer) */
+      h += '<span class="tm-o tm-nouv" data-nouv="1" role="menuitem" tabindex="0"><span>+ Nouvelle cat\u00e9gorie</span></span>';
       m.innerHTML = h;
     }
     function ouvre(){
@@ -1415,6 +1418,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     boite.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.preventDefault(); ouvre(); var f = m.querySelector('.tm-o'); if (f) f.focus(); } });
     m.addEventListener('click', function(e){
       var o = e.target.closest('.tm-o'); if (!o) return;
+      if (o.getAttribute('data-nouv')) { e.stopPropagation(); ferme(); ouvreCat({ mode: 'new', depuisNote: true }); return; }
       e.stopPropagation(); sel.value = o.getAttribute('data-v');
       sel.dispatchEvent(new Event('change', { bubbles: true })); ferme(); boite.focus();
     });
@@ -2026,7 +2030,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       var c = catParId(catEnCours.id);
       if (c) c.nom = nom;
     } else {
-      CATS.push({ id: 'c' + Date.now(), nom: nom, parent: catEnCours.mode === 'sub' ? catEnCours.parent : '' });
+      var nouv = { id: 'c' + Date.now(), nom: nom, parent: catEnCours.mode === 'sub' ? catEnCours.parent : '' };
+      CATS.push(nouv);
+      /* créée depuis la fiche d'une note : la note la prend aussitôt */
+      if (catEnCours.depuisNote && noteEnCours) document.getElementById('nb-cat').innerHTML = optionsCats(nouv.id);
     }
     sauveCats(); fermeCat();
     if (location.hash === '#notes') vueNotes();
@@ -2191,7 +2198,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     marqueNotesDoc();
   }
   /* Une seule note : elle s'ouvre sur place, sans quitter le chapitre.
-     Plusieurs : la page « Mes notes » s'ouvre DÉJÀ FILTRÉE sur ce verset, pour
+     Plusieurs : la page « Mes notes » s'ouvre DÉJÀ FILTRÉE sur ce verset, avec
+     seulement les notes de ce verset (pas celles des versets voisins), pour
      n'avoir à choisir qu'entre celles qui le concernent. */
   function ouvreNotesDe(pt){
     var ids = String(pt.getAttribute('data-nt') || '').split(',').filter(Boolean);
@@ -2738,6 +2746,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      rendus et répond de façon fiable au doigt ; des écouteurs posés élément par
      élément mourraient à chaque rendu. */
   var filtreNotes = '';
+  /* le texte d'un filtre qui vise UN verset (« Jean 3:1 », venu du filet du
+     verset) : tant que le champ le porte tel quel, la liste ne garde que les
+     notes de ce verset ; dès qu'on tape autre chose, c'est une recherche de texte */
+  var filtreVerset = '';
   var filtreCat = '';
   /* classement des notes : « cat » (les catégories) ou « livre » (l'ordre de
      la Bible). Le choix est retenu sur l'appareil. */
@@ -2985,8 +2997,13 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var rechActive = !!(actif && actif.id === 'notes-rech');
     var caret = rechActive ? actif.selectionStart : 0;
     var f = norm(filtre || '');
+    var exact = !!filtre && filtre === filtreVerset;
     var liste = NOTES.filter(function(n){
       if (!f) return true;
+      if (exact) return (n.refs || []).some(function(g){
+        for (var v = g.v1; v <= g.v2; v++) if (libelle({ slug: g.slug, ch: g.ch, v1: v, v2: v }) === filtre) return true;
+        return false;
+      });
       if (norm(n.t).indexOf(f) >= 0 || norm(n.ti || '').indexOf(f) >= 0) return true;
       return (n.refs || []).some(function(g){ return norm(libelle(g)).indexOf(f) >= 0; });
     });
@@ -3805,6 +3822,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
          verset porte plusieurs notes. */
       var fN = p.slice(1).join('/');
       try { fN = decodeURIComponent(fN); } catch(_) {}
+      filtreVerset = fN;
       vueNotes(fN); window.scrollTo(0, 0); return;
     }
     if (slug === 'signets') { vueSignets(); window.scrollTo(0, 0); return; }
