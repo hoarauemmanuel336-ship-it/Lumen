@@ -936,6 +936,10 @@ function themesDesCours() {
   const ph = fs.readFileSync('parcours/la-foi-catholique.html', 'utf8');
   const liens = JSON.parse(fs.readFileSync('parcours/cours.json', 'utf8'));
   const attr = (t, n) => { const m = new RegExp('\\b' + n + '="([^"]*)"').exec(t); return m ? m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"') : ''; };
+  /* la description de chaque thème (parcours/themes-descriptions.json, par
+     clé de thème) : elle se lit sous le titre, sur la page du choix des
+     cours, pour dire en mots simples de quoi parle le thème */
+  const descs = JSON.parse(fs.readFileSync('parcours/themes-descriptions.json', 'utf8'));
   const r = {};
   let num = 0;
   const blocs = ph.match(/<bloc\b[\s\S]*?<\/bloc>/g) || [];
@@ -954,7 +958,12 @@ function themesDesCours() {
       const sec = attr(su, 'section');
       c.push(sec ? [(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc'), sec] : [(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc')]);
     }
-    if (fichier) r[fichier] = { n: String(num).padStart(2, '0'), t: attr(th.slice(0, th.indexOf('>') + 1), 'titre'), c };
+    if (fichier) {
+      const tete = th.slice(0, th.indexOf('>') + 1);
+      const desc = descs[attr(tete, 'cle')];
+      if (!desc) throw new Error('themes-descriptions : pas de description pour le thème ' + attr(tete, 'cle'));
+      r[fichier] = { n: String(num).padStart(2, '0'), t: attr(tete, 'titre'), d: desc, c };
+    }
   }
   });
   return r;

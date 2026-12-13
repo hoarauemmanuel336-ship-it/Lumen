@@ -1135,7 +1135,10 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
      « que ça soit constant avec l'accueil du parcours ») : elle pointe vers
      le bas, ouvre toutes les sections, et pointe vers le haut dès qu'une
      section est ouverte, pour toutes les replier. Les cours gardent leur numéro dans le thème. Un thème sans
-     section garde sa simple liste de cartes. */
+     section garde sa simple liste de cartes. Sous le titre, la bannière
+     porte la description du thème (parcours/themes-descriptions.json) :
+     Emmanuel voulait savoir ce qu'est « la rédemption » et la page ne le
+     disait pas. */
   function sectionsDe(t){
     const G=[];
     t.c.forEach((c,i)=>{const nom=c[3]||'';const g=G[G.length-1];if(g&&g.nom===nom)g.c.push({c,i});else G.push({nom,c:[{c,i}]});});
@@ -1167,7 +1170,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     d.innerHTML='<div class="et-choix-in">'
       +'<div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
       +(sectionsDe(t).some(g=>g.nom)?'<span class="et-glb" role="button" tabindex="0" aria-label="Tout déplier">→</span>':'')
-      +'<h2 class="et-choix-t">'+esc(t.t)+'</h2></div>'
+      +'<h2 class="et-choix-t">'+esc(t.t)+'</h2>'+(t.d?'<p class="et-ban-d">'+esc(t.d)+'</p>':'')+'</div>'
       +corpsChoix(t)
       +'</div>';
     d.addEventListener('keydown',ev=>{
@@ -1184,7 +1187,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       ouvreALaPlace(f,a.getAttribute('data-l'));
     });
     /* pour l'IA : le thème et ses cours, en texte, section par section */
-    o.code='<h1>'+esc(t.t)+'</h1>'+sectionsDe(t).map(g=>(g.nom?'<h2>'+esc(g.nom)+'</h2>':'')+'<ol>'+g.c.map(x=>'<li>'+esc(x.c[1])+(x.c[2]?' : '+esc(x.c[2]):'')+'</li>').join('')+'</ol>').join('');
+    o.code='<h1>'+esc(t.t)+'</h1>'+(t.d?'<p>'+esc(t.d)+'</p>':'')+sectionsDe(t).map(g=>(g.nom?'<h2>'+esc(g.nom)+'</h2>':'')+'<ol>'+g.c.map(x=>'<li>'+esc(x.c[1])+(x.c[2]?' : '+esc(x.c[2]):'')+'</li>').join('')+'</ol>').join('');
     o.f=d;
     OUVERT=o;
     acts.parentNode.insertBefore(d,attente||acts);
