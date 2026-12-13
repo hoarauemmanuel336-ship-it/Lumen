@@ -1431,7 +1431,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      l'onglet Bible) et dans la barre du haut du site (fabrication/build-bi.js).
      Mêmes noms et abréviations, même tolérance aux fautes, mêmes façons
      d'écrire plusieurs références, même ligne d'aide, même résultat unique
-     qui sélectionne tous les versets (Emmanuel : « c'est censé être la même
+     qui sélectionne tous les versets, sauf un chapitre entier tapé seul, qui
+     s'ouvre sans être mis en évidence (Emmanuel : « c'est censé être la même
      chose, le même fonctionnement »). */
   var ALIAS = {
     'genese':['gn','gen'],'exode':['ex','exo'],'levitique':['lv','lev'],'nombres':['nb','nbr','num'],'deuteronome':['dt','deut'],
@@ -3175,11 +3176,14 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     return t;
   }
   /* Chaque référence est sélectionnée, puis on se rend à la première ; la
-     barre de sélection mène aux suivantes. Un chapitre entier (« Psaume 23 »)
-     est sélectionné tout entier, pour que « Psaume 23 ; Psaume 63 » garde
-     les deux ; un livre entier, sans chapitre, ne fait qu'ouvrir le livre. */
+     barre de sélection mène aux suivantes. Un chapitre entier tapé seul
+     (« Psaume 23 ») ne se sélectionne pas : il s'ouvre sans être mis en
+     évidence (Emmanuel : « ce chapitre entier ne soit pas mis en évidence »).
+     Parmi plusieurs références, il reste sélectionné tout entier, pour que
+     « Psaume 23 ; Psaume 63 » garde les deux dans la barre de sélection ; un
+     livre entier, sans chapitre, ne fait qu'ouvrir le livre. */
   function allerRefs(refs){
-    var avecV = refs.filter(function(r){ return r.ch; });
+    var avecV = refs.filter(function(r){ return r.ch && (r.v1 || refs.length > 1); });
     var besoins = {};
     avecV.forEach(function(r){ besoins[r.slug] = 1; });
     return Promise.all(Object.keys(besoins).map(livreDataSur)).then(function(){

@@ -746,7 +746,8 @@ const RECH_JS = `(function(){
   }
   /* Comme la loupe de la page Bible : un seul résultat pour toute la saisie,
      et seulement si chaque référence est reconnue ; il ouvre la Bible avec
-     tous les versets sélectionnés (adresse « #ref= », lue par la page). */
+     tous les versets sélectionnés, sauf un chapitre entier tapé seul, qui
+     s'ouvre sans être mis en évidence (adresse « #ref= », lue par la page). */
   function brefItem(q){
     var parts=refDecoupe(q),labs=[],ok=parts.length>0;
     parts.forEach(function(p){var br=brefParse(p);if(br)labs.push(br.lab);else ok=false;});
