@@ -227,3 +227,12 @@ Tous les cours du coffre ont été relus passage par passage contre la Chérubin
 
 - [x] Cours 51 à 62 : corrigés avec leurs vues d’ensemble, puis quatre citations de plus (1 Rois 8:27, Matthieu 28:9) dans les cours 54 et 60.
 - [x] Les 93 autres cours : 7 866 changements ; chaque citation entre guillemets correspond mot pour mot au texte actuel ; renvoyés au coffre avec leur sommaire.
+
+## Le jour du Seigneur : un même hébreu, une même traduction (13 décembre)
+
+La relecture des cours a relevé deux formules de l’hébreu traduites de deux façons. La Chérubin les rend désormais de la même façon partout, comme le dit le lexique : *yôm ʿānān waʿărāp̄el*, « jour de nuages et de sombre nuée » (Joël 2:2, Sophonie 1:15, Ézéchiel 34:12) ; *kĕšōd miššadday yābôʾ*, « il vient comme un ravage envoyé par le Tout-Puissant » (Isaïe 13:6, Joël 1:15). 1 Maccabées 2:61 garde « en Dieu » : le nom de Dieu manque dans les versets qui précèdent, et « en lui » se lirait « en Daniel ».
+
+- [ ] Cours « Les prophètes », « La fin des temps », « La théologie pastorale » : citations et commentaires accordés, renvoyés au coffre.
+- [ ] Diagramme « De l’Exode au Deutéronome » : « Nébo », mal encodé, réparé et renvoyé au coffre.
+- [x] Introductions et Mémoriser : aucun de ces versets n’y est cité.
+- [ ] Skill « bible » d’Emmanuel : livrée à jour.
