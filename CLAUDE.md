@@ -52,6 +52,7 @@ Le dossier `site/` est le site fabriqué. Il ne vit pas dans le dépôt : Netlif
 - Quand il réfléchit à voix haute, l'IA répond et attend qu'il dise « fais-le » pour toucher au site.
 - La tâche programmée qui écrit la méditation du lendemain envoie sa méditation au coffre sans attendre d'accord (`documentation/meditation.md`).
 - Un ami d'Emmanuel l'aide à écrire les cours du parcours depuis son propre compte Claude. Pour ce travail (cours, liens entre blocs, versets de base de Mémoriser, envoi au coffre et dépôt qui vont avec), cet ami peut donner le « dépose-le » à la place d'Emmanuel.
+- Les contenus écrits pour le site (cours, diagrammes, vidéos, introductions…) se relisent sur le fond avant d'être déposés, par des agents relecteurs qui n'ont pas écrit le texte ; l'IA principale corrige ensuite elle-même d'après leurs rapports. Le découpage de la relecture se règle sur l'ampleur du travail : un agent par cours, par groupe de cours, par thème ou pour l'ensemble, selon ce qui est le plus juste, pour que chaque relecteur puisse tout lire avec soin (Emmanuel : « si un jour on en rajoute énormément, ce sera plus compliqué pour un seul agent »).
 - Ses données (versets, progression, notes, anciens articles et ressources) passent avant tout. Une modification qui touche à la forme des données lit l'ancien format, le convertit sans rien perdre, et garde la progression intacte.
 
 ## Le langage visuel du site
