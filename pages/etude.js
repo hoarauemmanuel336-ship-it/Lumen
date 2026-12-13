@@ -705,6 +705,31 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     else{try{OUVERT.f.remove();}catch(_){}}
     OUVERT=null;
   }
+  /* ── UN COURS LAISSÉ LONGTEMPS REPART DE LA LEÇON 1 ──
+     La place gardée d'un cours sert tant que la lecture est récente. Après
+     quatorze jours sans y toucher, on ne se souvient plus où l'on en était
+     (Emmanuel : comme un jeu qu'on reprend après trop longtemps) : le cours
+     s'ouvre alors sur la leçon 1 de son cours, en haut, et les places des
+     autres cours du thème sont oubliées de même. La progression (« Je
+     sais… ») et le reste de l'état (sections ouvertes) ne bougent pas. Le
+     délai se compte depuis la dernière fois que la page, la place ou le
+     cours choisi ont été gardés, sur tous les appareils : la copie de
+     l'appareil est donc mise à jour avec celle du compte avant de décider. */
+  const OUBLI_MS=14*86400000;
+  function laisseLongtemps(id){
+    const d=Math.max(lMaj('etat',id),lMaj('pos',id),lMaj('places',id));
+    return d>0&&Date.now()-d>OUBLI_MS;
+  }
+  function remetALaLecon1(id,f){
+    if(!laisseLongtemps(id))return;
+    const lettres=lettresDe(f);
+    const e=litJson('etat',id)||{};
+    const l=lettreDe(e.page,lettres)||lettres[0];
+    if(l)e.page=l+'1'; else delete e.page;
+    garde('etat',id,JSON.stringify(e));
+    garde('pos',id,JSON.stringify({y:0}));
+    if(litJson('places',id))garde('places',id,'{}');
+  }
   /* ── REPRENDRE ──
      En tête du parcours, « Reprendre » rouvre le dernier cours ouvert, à la
      place où on l'avait laissé (la place de lecture de chaque cours est
@@ -822,6 +847,14 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(o.genre==='cours'&&o.lettres&&o.lettres.length&&uid0!==LECT.uid){OUVERT=null;montre(ancre,lettre,som);return;}
     o.uid=LECT.uid;
     o.code=code;
+    /* un cours laissé longtemps repart de la leçon 1 (voir plus haut) : la
+       copie du compte est attendue avant de décider, pour ne pas écraser une
+       lecture récente faite sur un autre appareil */
+    if(o.genre==='cours'&&laisseLongtemps(o.id)){
+      await pret;
+      if(OUVERT!==o)return;
+      remetALaLecon1(o.id,o.fichier);
+    }
     const t=/<title>([^<]*)<\/title>/i.exec(code);
     o.titre=t?decode(t[1]).trim():(o.genre==='parcours'?'La foi catholique':o.genre==='diagramme'?'Diagramme':'Cours');
     /* le dernier cours ouvert, pour « Reprendre » en tête du parcours */
@@ -1106,6 +1139,15 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   function ouvreALaPlace(f,l){
     if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(f)||lettresDe(f).indexOf(l)<0)return;
     const id='c_'+f.replace(/\.html$/,'');
+    /* laissé longtemps, le cours s'ouvre sur sa leçon 1 (voir « UN COURS
+       LAISSÉ LONGTEMPS REPART DE LA LEÇON 1 ») */
+    if(laisseLongtemps(id)){
+      rapatrie([id]).then(()=>{
+        if(laisseLongtemps(id)){remetALaLecon1(id,f);ouvreCours(f,l+'1',l);}
+        else ouvreALaPlace(f,l);
+      });
+      return;
+    }
     const pl=(litJson('places',id)||{})[l];
     if(!pl||typeof pl.page!=='string'||lettreDe(pl.page,lettresDe(f))!==l){ouvreCours(f,l+'1',l);return;}
     /* la page et la place de ce cours redeviennent celles du fichier, puis
