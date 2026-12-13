@@ -1649,6 +1649,52 @@ function poseVersSeraphin(livre) {
     else console.warn('⚠ bible-seraphin.json absent : la page Bible n’ouvrira que la Chérubin');
   }
 
+  /* ── LES NOTES DE BAS DE PAGE ──
+     Comme dans une Bible d'étude imprimée : des notes doctrinales et
+     spirituelles, rattachées à un verset. Elles sont écrites en texte simple
+     dans contenu/notes/<livre>.json (un objet « chapitre:verset » → note,
+     *italique* réservé aux mots grecs, hébreux, araméens ou latins
+     expliqués) et valent pour les DEUX traductions : une note tient au
+     verset, jamais aux mots d'une traduction, si bien qu'un seul fichier par
+     livre sert la Chérubin et la Séraphin. Il est rangé avec la Chérubin
+     (/bible-data/notes/<livre>.json), donc l'empreinte de la Bible, qui
+     renouvelle le cache de l'appareil, change avec elles. La fabrication
+     s'arrête si une note vise un verset qui n'existe pas dans l'une des deux
+     Bibles : une note orpheline ne se montrerait jamais. */
+  {
+    const DOSN = CONTENU + 'notes/';
+    if (fs.existsSync(DOSN)) {
+      const ligneN = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+      const sert = JSON.parse(fs.readFileSync(CONTENU + 'bible.json', 'utf8'));
+      const srcS = [CONTENU + 'bible-seraphin.json', 'bible-seraphin.json'].find(p => fs.existsSync(p));
+      const sertS = srcS ? JSON.parse(fs.readFileSync(srcS, 'utf8')) : null;
+      const versets = (bible, slug) => {
+        const l = bible && bible.data.find(x => x.slug === slug);
+        const o = new Set();
+        if (l) for (const c of l.chapitres) for (const v of c.versets) o.add(c.n + ':' + v.v);
+        return o;
+      };
+      fs.mkdirSync(`${OUT}/bible-data/notes`, { recursive: true });
+      let nbN = 0, nbL = 0;
+      for (const f of fs.readdirSync(DOSN).sort()) {
+        if (!/\.json$/.test(f)) continue;
+        const slug = f.replace(/\.json$/, '');
+        const notes = JSON.parse(fs.readFileSync(DOSN + f, 'utf8'));
+        const vC = versets(sert, slug), vS = sertS ? versets(sertS, slug) : null;
+        const out = {};
+        for (const [ref, txt] of Object.entries(notes)) {
+          if (!vC.has(ref) || (vS && !vS.has(ref))) throw new Error('notes/' + f + ' : « ' + ref + ' » n’existe pas dans les deux Bibles');
+          out[ref] = ligneN(String(txt).trim());
+          nbN++;
+        }
+        fs.writeFileSync(`${OUT}/bible-data/notes/${slug}.json`, JSON.stringify(out));
+        nbL++;
+      }
+      console.log('Notes de bas de page : ' + nbN + ' notes dans ' + nbL + ' livres');
+    }
+  }
+
   /* ── LES INTRODUCTIONS DES LIVRES ──
      Comme dans une Bible d'étude imprimée, chaque livre a son introduction,
      et chaque grand ensemble de plusieurs livres (le Pentateuque, les

@@ -1272,3 +1272,52 @@ html body .trad-menu .tm-o .tm-aide{
 html body .trad-menu .tm-o .tm-aide:is(:hover,:focus-visible){outline:none;opacity:1;transform:scale(1.12)}
 /* la présentation, tant que son texte est à venir */
 html body .intro-a-venir{margin:24px 0 0;text-align:center;font-family:var(--h-titre);font-style:italic;font-size:26px;color:var(--h-t2)}
+
+/* ── LES NOTES DE LA BIBLE ──
+   Notes doctrinales et spirituelles posées sur un verset, les mêmes dans les
+   deux traductions. Leur marque est une petite étoile crème collée à la fin du
+   verset : le filet sous le chiffre appartient aux notes personnelles (« Mes
+   notes »), les deux marques ne se confondent donc jamais. L'étoile est
+   dessinée par le pseudo-élément ::before ; l'élément lui-même est vide (ni
+   copie ni surlignage ne l'emportent) et sa zone de toucher déborde pour le
+   doigt. La note s'ouvre en pleine page, sur fond noir, sans fenêtre ni cadre
+   (Emmanuel : « plus de cadre ou de fenêtre »), dans la colonne de lecture du
+   site, sans étiquette : la croix en haut à droite suffit. */
+html body .ch-texte .nd{
+  position:relative;display:inline-block;width:.56em;height:.56em;min-width:9px;min-height:9px;
+  margin:0 .28em 0 .14em;vertical-align:.14em;cursor:pointer;
+  opacity:.85;transition:opacity .25s,transform .25s;
+}
+html body .ch-texte .nd::before{
+  content:'';position:absolute;inset:0;background:var(--h-or);
+  clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
+}
+html body .ch-texte .nd::after{content:'';position:absolute;inset:-8px -9px}
+html body .ch-texte .nd:is(:hover,:focus-visible){opacity:1;transform:scale(1.25);outline:none}
+html body #nd-voile{position:fixed;inset:0;z-index:280;display:none;overflow-y:auto;background:#000;-webkit-overflow-scrolling:touch}
+html body #nd-voile.ouvert{display:block}
+html body .nd-boite{
+  box-sizing:border-box;min-height:100%;
+  padding:48px max(28px,calc((100% - 720px) / 2)) calc(40px + env(safe-area-inset-bottom));
+}
+html body .nd-tete{display:flex;align-items:center;justify-content:flex-end;margin-bottom:10px}
+html body .nd-x{
+  display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-right:-8px;
+  font-family:var(--h-ui);font-size:26px;line-height:1;color:var(--h-t2);cursor:pointer;transition:color .25s;
+}
+html body .nd-x:is(:hover,:focus-visible){color:#fff;outline:none}
+html body .nd-ref{font-family:var(--h-titre);font-size:30px;font-weight:500;line-height:1.15;color:#fff}
+html body .nd-verset{
+  margin:14px 0 0;padding:2px 0 2px 16px;border-left:1px solid var(--h-or);
+  font-family:var(--h-texte);font-style:italic;font-size:17px;line-height:1.55;color:var(--h-t2);
+}
+html body .nd-texte{
+  margin-top:22px;padding-top:18px;border-top:1px solid var(--h-l1);
+  font-family:var(--h-texte);font-size:calc(19px*var(--lvz,1));line-height:1.6;color:#fff;
+  text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2;
+}
+html body .nd-texte em{font-style:italic}
+@media(max-width:720px){
+  html body .nd-boite{padding:24px 18px calc(24px + env(safe-area-inset-bottom))}
+  html body .nd-ref{font-size:26px}
+}

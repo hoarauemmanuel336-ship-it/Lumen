@@ -88,7 +88,7 @@ a.b-r:hover b,.b-r:hover b,.b-r.kact b{color:var(--or-pale)}
 @media print{
   body{background:#fff;color:#000}
   .barre,nav.menu,.ctx,.hero,#sel-barre,.b-ov,#note-voile,#auth-voile,
-  #bacct-voile,#cat-voile,#conf-voile,#menu-flot,.nt-menu,.nz-tri,.notes-btn,.notes-rech,.surl-oter,footer,.ch-nav{display:none!important}
+  #nd-voile,.ch-texte .nd,#bacct-voile,#cat-voile,#conf-voile,#menu-flot,.nt-menu,.nz-tri,.notes-btn,.notes-rech,.surl-oter,footer,.ch-nav{display:none!important}
   .notes-cat{position:static!important;background:none!important}
   .wrap{padding-bottom:0!important}
   .vst,.vn,.ch-titre,.livre-titre,h1,h2{color:#000}
@@ -694,6 +694,17 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         <span class="nb-btn" id="nb-annuler" role="button" tabindex="0">Annuler</span>
         <span class="nb-btn principal" id="nb-enregistrer" role="button" tabindex="0">Enregistrer</span>
       </div>
+    </div>
+  </div>
+
+  <div id="nd-voile">
+    <div class="nd-boite" role="dialog" aria-modal="true" aria-label="Note de la Bible">
+      <div class="nd-tete">
+        <span class="nd-x" id="nd-x" role="button" tabindex="0" aria-label="Fermer">&#215;</span>
+      </div>
+      <div class="nd-ref" id="nd-ref"></div>
+      <div class="nd-verset" id="nd-verset"></div>
+      <div class="nd-texte" id="nd-texte"></div>
     </div>
   </div>
 
@@ -2143,6 +2154,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       sup.insertBefore(i, sup.firstChild);
       sup.classList.add('a-note');
     });
+    marqueNotesDoc();
   }
   /* Une seule note : elle s'ouvre sur place, sans quitter le chapitre.
      Plusieurs : la page « Mes notes » s'ouvre DÉJÀ FILTRÉE sur ce verset, pour
@@ -2156,6 +2168,90 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var f = pt.getAttribute('data-ref') || '';
     poseHash('#notes' + (f ? '/' + encodeURIComponent(f) : ''));
   }
+  /* ── LES NOTES DE LA BIBLE ──
+     Notes doctrinales et spirituelles, rattachées à un verset, qui valent pour
+     les deux traductions : un seul fichier par livre (/bible-data/notes/),
+     chargé avec le livre. Leur marque est une petite étoile crème collée à la fin du verset
+     (le filet sous le chiffre est celui des notes personnelles, « Mes
+     notes ») ; le toucher ouvre la note en pleine page, sans cadre. Un livre
+     sans fichier de notes, ou qui n'arrive pas, se lit simplement sans
+     marque. */
+  var NDOC = {}, NDOCD = {};
+  function notesDoc(slug){
+    if (!NDOC[slug]) {
+      NDOC[slug] = charge('/bible-data/notes/' + slug + '.json').then(function(d){ NDOCD[slug] = d || {}; return NDOCD[slug]; })
+        .catch(function(){ delete NDOC[slug]; return {}; });
+    }
+    return NDOC[slug];
+  }
+  /* rejoué après chaque rendu de chapitre et chaque réécriture de verset
+     (surlignage), avec les marques des notes personnelles */
+  function marqueNotesDoc(){
+    var ctx = ctxCourant(); if (!ctx) return;
+    var d = NDOCD[ctx.slug]; if (!d) return;
+    document.querySelectorAll('.ch-texte .vst').forEach(function(sp){
+      var old = sp.querySelector('.nd');
+      var v = parseInt(sp.id.replace('va-', ''), 10);
+      var a = !!d[ctx.ch + ':' + v];
+      /* déjà posée : on n'y touche pas (chaque rejeu découpait le texte final) */
+      if (old && a) return;
+      if (old) old.parentNode.removeChild(old);
+      if (!a) return;
+      var i = document.createElement('i');
+      i.className = 'nd';
+      i.setAttribute('role', 'button'); i.setAttribute('tabindex', '0');
+      i.setAttribute('data-v', v);
+      i.title = 'Voir la note de la Bible sur ce verset'; i.setAttribute('aria-label', i.title);
+      i.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); ouvreNoteDoc(i); } });
+      /* l'étoile se pose avant l'espace qui termine le verset (cet espace
+         lui appartient), à la fin de la dernière ligne pour les vers */
+      var fin = sp.classList.contains('po') ? (sp.querySelector('.li:last-child') || sp) : sp;
+      var dernier = fin.lastChild;
+      if (dernier && dernier.nodeType === 3 && /\s$/.test(dernier.nodeValue)) {
+        var t = dernier.nodeValue, coeur = t.replace(/\s+$/, '');
+        dernier.nodeValue = coeur;
+        fin.appendChild(i);
+        fin.appendChild(document.createTextNode(t.slice(coeur.length)));
+      } else fin.appendChild(i);
+    });
+  }
+  function ouvreNoteDoc(pt){
+    var ctx = ctxCourant(); if (!ctx) return;
+    var d = NDOCD[ctx.slug]; if (!d) return;
+    var v = parseInt(pt.getAttribute('data-v'), 10);
+    var html = d[ctx.ch + ':' + v]; if (!html) return;
+    document.getElementById('nd-ref').textContent = libelle({ slug: ctx.slug, ch: ctx.ch, v1: v, v2: v });
+    /* le verset, dans la traduction en cours */
+    var ve = document.getElementById('nd-verset'), cite = '';
+    var liv = CACHE[ctx.slug];
+    if (liv) for (var i = 0; i < liv.chapitres.length; i++) if (liv.chapitres[i].n === ctx.ch) {
+      liv.chapitres[i].versets.forEach(function(x){ if (x.v === v) cite = String(x.t).replace(/\u2060\d+[a-z]*\u2060/g, '').replace(/\u2060/g, '').replace(/\n/g, ' '); });
+    }
+    ve.textContent = cite ? '\u00ab\u00a0' + cite + '\u00a0\u00bb' : '';
+    ve.style.display = cite ? '' : 'none';
+    document.getElementById('nd-texte').innerHTML = html;
+    var vo = document.getElementById('nd-voile');
+    vo._rendu = pt;
+    vo.classList.add('ouvert'); vo.scrollTop = 0;
+    document.body.style.overflow = 'hidden';
+    document.getElementById('nd-x').focus();
+  }
+  /* se ferme par la croix, Échap, le fond de page ou un changement d'adresse (retour du navigateur) */
+  function fermeNoteDoc(){
+    var vo = document.getElementById('nd-voile');
+    if (!vo.classList.contains('ouvert')) return false;
+    vo.classList.remove('ouvert');
+    document.body.style.overflow = '';
+    /* le lecteur au clavier retrouve sa place dans le chapitre */
+    if (vo._rendu && document.contains(vo._rendu)) vo._rendu.focus();
+    vo._rendu = null;
+    return true;
+  }
+  actifId('nd-x', fermeNoteDoc);
+  /* la croix est le seul élément qui prend le focus dans la fiche : Tab reste dedans */
+  document.getElementById('nd-voile').addEventListener('keydown', function(e){
+    if (e.key === 'Tab') { e.preventDefault(); document.getElementById('nd-x').focus(); }
+  });
   function marqueSurlF(){
     var ctx = ctxCourant(); if (!ctx) return;
     var vm = verseTextMap(); if (!vm) return;
@@ -2550,6 +2646,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
        refermerait aussi la question que l'on vient de poser */
     if (document.getElementById('conf-voile').classList.contains('ouvert')) { fermeConf(); return; }
     if (fermePalette()) return;
+    if (fermeNoteDoc()) return;
     fermeNote(); fermeCat(); fermeAuth(); fermeOv('brech-voile'); fermeFragPop(); fermeMenu();
     document.getElementById('bacct-voile').classList.remove('ouvert');
   });
@@ -2564,7 +2661,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      attente reste ouverte. */
   window.lvFermeFenetres = function(){
     if (document.getElementById('conf-voile').classList.contains('ouvert')) return;
-    fermePalette(); fermeNote(); fermeCat(); fermeAuth(); fermeOv('brech-voile'); fermeFragPop(); fermeMenu();
+    fermePalette(); fermeNoteDoc(); fermeNote(); fermeCat(); fermeAuth(); fermeOv('brech-voile'); fermeFragPop(); fermeMenu();
     document.getElementById('bacct-voile').classList.remove('ouvert');
     if (typeof qaFerme === 'function' && document.documentElement.classList.contains('qa-ouvert')) qaFerme();
   };
@@ -2761,7 +2858,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   document.addEventListener('mousedown', function(e){ if (horsMenu(e.target)) fermeBulle(); }, true);
   window.addEventListener('scroll', function(){ if (menuFlot.classList.contains('ouvert')) fermeBulle(); }, true);
   window.addEventListener('resize', fermeBulle);
-  window.addEventListener('hashchange', fermeMenu);
+  window.addEventListener('hashchange', function(){ fermeMenu(); fermeNoteDoc(); });
 
   function supprimeNote(id){
     var n = NOTES.filter(function(x){ return x.id === id; })[0]; if (!n) return;
@@ -3329,6 +3426,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     hero.style.display = 'none';
     vue.innerHTML = '<div class="lv-attente"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
     var jeton = ++JETON;
+    notesDoc(slug).then(function(){ if (jeton === JETON) marqueNotesDoc(); });
     livreData(slug).then(function(d){
       if (jeton !== JETON) return;
       var ch = null;
@@ -3416,6 +3514,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       var dernierDoigt = 0, amorce = null;
       function agitSur(cible){
         if (!cible || !cible.closest) return false;
+        var pd = cible.closest('.nd');
+        if (pd) { ouvreNoteDoc(pd); return true; }
         var pt = cible.closest('.nt');
         if (pt) { ouvreNotesDe(pt); return true; }
         var sp = cible && cible.closest ? cible.closest('.vst') : null;
