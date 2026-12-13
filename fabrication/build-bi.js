@@ -1407,8 +1407,8 @@ const POESIE = {
   'baruch': [[3, 9, 5, 9]],
   'ezechiel': [[19, 1, 19, 14], [26, 17, 26, 18], [27, 3, 27, 36], [28, 12, 28, 19],
                [30, 2, 30, 19], [31, 2, 31, 18], [32, 2, 32, 32]],
-  'daniel': [[2, 20, 2, 23], [3, 52, 3, 90], [4, 31, 4, 32], [6, 27, 6, 28],
-             [7, 9, 7, 10], [7, 13, 7, 14]],                     // cantique des trois jeunes gens, visions
+  'daniel': [[2, 20, 2, 23], [3, 26, 3, 45], [3, 52, 3, 90], [4, 31, 4, 32], [6, 27, 6, 28],
+             [7, 9, 7, 10], [7, 13, 7, 14]],                     // prière d'Azarias, cantique des trois jeunes gens, visions
   'osee': [[2, 1, 2, 25], [4, 1, 14, 10]],
   'joel': true,
   'amos': true,
@@ -1569,11 +1569,43 @@ function coupesParLignes(t) {
   });
   return { t: txt, c: out.sort((x, y) => x - y) };
 }
+/* ── LES DEUX BIBLES SE PRÉSENTENT DE LA MÊME FAÇON ──
+   (Emmanuel : « il faut que Chérubin et Séraphin soient constantes ») Un même
+   verset est en vers dans les deux traductions, et un même paragraphe finit
+   au même verset. Les vers : la Séraphin marque ses fins de vers par des
+   « \n » posés par le traducteur ; un verset qui en porte et que les étendues
+   de la Chérubin ne rangent pas parmi les vers (un oracle cité, la prière
+   d'Azarias) est donc en vers aussi chez la Chérubin, qui lui trouve ses
+   propres coupes. Les paragraphes : la Chérubin les pose d'après la longueur
+   de ses versets, et la Séraphin reprend les mêmes fins de paragraphe. */
+const VERS_COMMUNS = new Set();
+const PARAGRAPHES_CHERUBIN = new Map();
+function reperePoesieSeraphin() {
+  const src = [CONTENU + 'bible-seraphin.json', 'bible-seraphin.json'].find(p => fs.existsSync(p));
+  if (!src) return;
+  for (const livre of JSON.parse(fs.readFileSync(src, 'utf8')).data) {
+    for (const ch of livre.chapitres) {
+      for (const v of ch.versets) {
+        if (v.t.indexOf('\n') < 0) continue;
+        if (POESIE[livre.slug] && estPoetique(livre.slug, ch.n, v.v)) continue;
+        VERS_COMMUNS.add(livre.slug + '|' + ch.n + '|' + v.v);
+      }
+    }
+  }
+}
+function noteParagraphes(livre, ch) {
+  PARAGRAPHES_CHERUBIN.set(livre.slug + '|' + ch.n, ch.versets.filter(v => v.fin).map(v => v.v));
+}
+function reprendParagraphes(livre, ch) {
+  const fins = PARAGRAPHES_CHERUBIN.get(livre.slug + '|' + ch.n);
+  if (!fins) { poseParagraphes(ch); return; }
+  for (const v of ch.versets) if (fins.indexOf(v.v) >= 0) v.fin = 1;
+}
 function posePoesie(livre) {
   let nb = 0;
   for (const ch of livre.chapitres) {
     for (const v of ch.versets) {
-      const poe = POESIE[livre.slug] && estPoetique(livre.slug, ch.n, v.v);
+      const poe = (POESIE[livre.slug] && estPoetique(livre.slug, ch.n, v.v)) || VERS_COMMUNS.has(livre.slug + '|' + ch.n + '|' + v.v);
       if (!poe) { if (v.t.indexOf('\n') >= 0) v.t = v.t.replace(/\n/g, ' '); continue; }
       v.p = 1; nb++;
       if (estSentence(livre.slug, ch.n, v.v)) v.s = 1;
@@ -1582,6 +1614,7 @@ function posePoesie(livre) {
       if (c) v.c = c;
     }
     poseParagraphes(ch);
+    noteParagraphes(livre, ch);
   }
   return nb;
 }
@@ -1615,7 +1648,7 @@ function poseVersSeraphin(livre) {
       if (estSentence(livre.slug, ch.n, v.v)) v.s = 1;
       if (coupes.length) v.c = coupes;
     }
-    poseParagraphes(ch);
+    reprendParagraphes(livre, ch);
   }
   return nb;
 }
@@ -1637,6 +1670,7 @@ function poseVersSeraphin(livre) {
     console.log('Bible (' + dossier + ') : ' + nb + ' livres + index, ' + poe + ' versets en vers');
     return true;
   };
+  reperePoesieSeraphin();
   decoupeBible(CONTENU + 'bible.json', 'bible-data');
   /* ── LA SÉRAPHIN ──
      Même découpage par livre, même index, un dossier à elle. La page ne va
