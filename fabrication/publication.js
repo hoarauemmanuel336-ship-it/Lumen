@@ -83,6 +83,11 @@ function controlePage(nom, html, attendu, defauts) {
   /* les pages fixes (la confidentialité, les nouveautés, la Liturgie des Heures) portent leur propre petite
      apparence, sans la feuille commune ni la barre du site */
   if (html.indexOf('id="lumen-commun"') < 0 && !PAGES_FIXES.includes(nom)) defauts.push(nom + ' : feuille commune absente');
+  /* le réglage de taille du texte (« Mon compte ») doit toucher chaque page :
+     soit par le script commun (lumen-app.js), soit par le petit script des
+     pages fixes ; une page nouvelle qui n'a ni l'un ni l'autre arrête la
+     fabrication (voir « Taille du texte et zoom » dans CLAUDE.md) */
+  if (html.indexOf('lv_taille') < 0 && html.indexOf('lumen-app.js') < 0) defauts.push(nom + ' : le réglage de taille du texte n\u2019est pas appliqué');
   for (const fam of (attendu[nom] || [])) {
     if (html.indexOf('data-commun="' + fam + '"') < 0) defauts.push(nom + ' : fonctions communes « ' + fam + ' » absentes');
   }

@@ -68,6 +68,38 @@ Le dossier `site/` est le site fabriqué. Il ne vit pas dans le dépôt : Netlif
 - **Agrandissement sur ordinateur** : un zoom de page, réservé à l'ordinateur (page assez large et pointeur précis, jamais le téléphone), donne à chaque page le confort qu'Emmanuel obtenait en zoomant son navigateur : la Bible, ses notes, « Mes notes » et les signets à 133 % (`habillage/bible.css`), l'accueil à 110 % (`habillage/accueil.css`), avec ce qui s'ouvre depuis « Aujourd'hui dans l'Église » et « Prière des heures » (le psautier) à 133 %, l'office du moment, l'Angélus et les lectures de la messe restant à 110 %, la page « Liturgie des Heures » à 133 % et la page « Nouveautés et projets » à 110 %, le parcours d'Étude et ses diagrammes à 110 % de plus que leur ancien zoom, les cours inchangés (`pages/etude.js`). Sous un zoom de page, les rectangles lus par le navigateur sont en pixels d'écran et les positions écrites par le script en pixels de la page : tout menu ou bulle placé par script se règle avec le facteur mesuré par `zp()` dans `pages/bible.html`.
 - **Texte** : l'interligne serré de la Bible est voulu. Le texte de la Bible est justifié aux deux bords, sur téléphone aussi, prose comme vers.
 
+## Taille du texte et zoom (préférences d'Emmanuel)
+
+**Deux réglages distincts, à ne pas confondre.**
+
+- **La taille du texte** est le réglage de « Mon compte » (de 85 % à 150 %, une valeur pour l'ordinateur, une pour le téléphone, posée dans `--lvz`). Elle agrandit les **textes de lecture** : paragraphes, versets, notes, messages, descriptions, explications, lectures. Elle ne touche ni les grands titres, ni les étiquettes, ni les boutons, ni les menus. Un texte de lecture s'écrit `calc(Npx*var(--lvz,1))`.
+- **Le zoom** est l'agrandissement de toute une page ou fenêtre sur ordinateur, que le site pose lui-même parce qu'Emmanuel zoomait son navigateur pour être à l'aise. Il ne vaut jamais pour le téléphone ni pour un écran tactile : la règle est `@media(min-width:721px) and (not (pointer:coarse))`.
+
+**Comment lire ses demandes de zoom.** Ses chiffres sont des niveaux de navigateur, tels qu'il les verrait à l'écran (« 100 à 133 pour cent », « 110 »), pas des multiplicateurs. Quand il donne un niveau pour un élément de l'accueil (« lectures de la messe », « aujourd'hui dans l'Église »…), il parle de **ce qui s'ouvre quand il clique** (fenêtre ou page), non du bloc lui-même (« tu as compris que je parlais de quand on clique ? »). Quand une page ou une fenêtre vit dans une page déjà zoomée, son zoom se divise par celui de l'hôte pour que le niveau voulu soit celui de l'écran (l'accueil est à 110 %, une fenêtre voulue à 133 % reçoit 133 ÷ 110).
+
+**Les niveaux en place** (ordinateur) :
+
+| Ce que voit Emmanuel | Niveau |
+|---|---|
+| Bible en plein écran (lecture, notes de la Bible, « Mes notes », signets) | 133 % |
+| Tiroir Bible des autres pages (volet étroit : un niveau plus bas que le plein écran) | 115 % |
+| Accueil | 110 % |
+| Lectures de la messe, année liturgique, office du moment, Angélus (ce qui s'ouvre) | 110 % |
+| Ce qui s'ouvre depuis « Aujourd'hui dans l'Église » ; le psautier ; la page « Liturgie des Heures » | 133 % |
+| Page « Nouveautés et projets » | 110 % |
+| Parcours d'Étude et diagrammes | 110 % (un dixième de plus que l'ancien zoom) |
+| Cours d'Étude | inchangés |
+
+Il aime lire grand : une page de lecture longue (texte biblique, cours) tend vers 133 %, une page de vie du site vers 110 %. Pour une page ou une fenêtre nouvelle, l'IA choisit d'après sa famille, dit le niveau choisi dans sa réponse, et Emmanuel corrige. Le niveau s'adapte à la place : un volet ou une fenêtre étroite reçoit un niveau plus bas que le même contenu en plein écran (Emmanuel : « tu peux pas mettre le même niveau de zoom dans une fenêtre et en plein écran »).
+
+**À vérifier à chaque page, fenêtre ou texte nouveau** (Emmanuel : « c'est à vérifier à chaque fois qu'une page nouvelle se crée ») :
+
+1. **La page applique le réglage de taille** : script commun (`lumen-app.js`) ou petit script des pages fixes (modèle : `racine/nouveautes.html`). La fabrication s'arrête si une page n'a ni l'un ni l'autre.
+2. **Chaque texte de lecture suit `--lvz`** : l'IA le contrôle en mesurant les tailles de police à 85 % puis à 150 % (navigateur sans tête) et en listant ce qui ne bouge pas ; ce qui ne bouge pas doit être un titre, une étiquette, un bouton ou un menu.
+3. **Le niveau de zoom** de la page est posé, au bon endroit (feuille de la page, ou fenêtre qui s'ouvre, divisé par celui de l'hôte) et retiré pour le téléphone.
+4. **Sous un zoom de page**, tout menu, bulle ou position écrite par un script se règle avec le facteur mesuré (`zp()` dans `pages/bible.html`) : les rectangles lus sont en pixels d'écran, les positions écrites en pixels de la page.
+5. **Les cadres** (le tiroir Bible) lisent la largeur et le zoom de la page hôte, non les leurs : le cadre n'a que 640 px et se prendrait pour un téléphone.
+
 ## Le contenu
 
 Tout contenu écrit pour le site (cours, diagrammes, méditations) suit ces règles :

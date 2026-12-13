@@ -456,7 +456,10 @@ const AUTH_JS = `(function(){
      (connecté ou non), sans dépendance ; de 85 % à 150 %, pour les petits
      écrans comme pour les yeux fatigués */
   var TZ=[0.85,0.925,1,1.08,1.16,1.25,1.35,1.5];
-  function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
+  /* dans le tiroir Bible, la largeur qui compte est celle de la page qui l'ouvre :
+     le cadre n'a que 640 px et se prendrait pour un téléphone */
+  function hoteEtroit(){try{var w=window.parent!==window?window.parent:window;return w.matchMedia('(max-width:720px)').matches;}catch(e){return matchMedia('(max-width:720px)').matches;}}
+  function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||hoteEtroit()))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
   function tzLit(){var v=1;try{v=parseFloat(localStorage.getItem(tzCle())||localStorage.getItem('lv_taille'))||1;}catch(e){}return v;}
   /* la taille choisie se voit aussitôt dans la fenêtre : son pourcentage,
      et une phrase d'aperçu à la taille des textes à lire, qui paraît au
@@ -866,7 +869,7 @@ function main404() {
     .quatre{text-align:center;padding:88px 24px 120px;max-width:640px;margin:0 auto}
     .quatre .croix{width:58px;height:106px;margin-bottom:46px}
     .quatre h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:46px;letter-spacing:.02em;color:var(--parchemin);margin:0 0 26px}
-    .quatre .q-desc{font-size:16px;line-height:1.75;color:rgba(255,255,255,.6);margin:0 auto 44px;max-width:520px}
+    .quatre .q-desc{font-size:calc(16px*var(--lvz,1));line-height:1.75;color:rgba(255,255,255,.6);margin:0 auto 44px;max-width:520px}
     .q-lien{font-family:'Cormorant Garamond',serif;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--or);text-decoration:none;padding-bottom:3px;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
     .q-lien:hover{color:#fff;border-color:var(--or)}
     @media(max-width:720px){.quatre{padding-top:56px}.quatre h1{font-size:36px}}

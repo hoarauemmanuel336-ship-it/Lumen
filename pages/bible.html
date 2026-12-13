@@ -536,6 +536,17 @@ input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit
      une fonction. Le drapeau est posé ici, avant le premier affichage, pour
      qu'aucune barre n'apparaisse une fraction de seconde. -->
 <script>try{if(/[?&]p=1(&|$)/.test(location.search)){document.documentElement.classList.add('panneau');
+/* ── LE TIROIR MONTRE LA BIBLE À 115 %, QUELLE QUE SOIT LA PAGE HÔTE ──
+   Le cadre n'a que 640 px : la règle « page assez large » de bible.css ne s'y
+   applique pas. Le zoom se pose donc ici, d'après la page qui l'ouvre, et il
+   se divise par le zoom de cette page (l'accueil est à 110 %, les autres à
+   100 %), pour que le texte arrive à 115 % à l'écran. Un niveau plus bas que
+   la page Bible en plein écran (133 %) : dans un volet étroit, un zoom égal
+   ferait des lignes de huit mots (Emmanuel : « tu peux pas mettre le même
+   niveau de zoom dans une fenêtre et en plein écran »). Pas de zoom sur
+   téléphone ni sur un écran tactile. */
+try{var P=window.parent,hz=parseFloat(getComputedStyle(P.document.documentElement).zoom)||1;
+if(P!==window&&!matchMedia('(pointer:coarse)').matches&&P.innerWidth>720)document.documentElement.style.zoom=String(1.15/hz);}catch(e){}
 /* la même page sous deux adresses : on demande aux moteurs de n'en retenir
    qu'une, sinon le tiroir ferait doublon avec la page dans les résultats */
 var m=document.createElement('meta');m.name='robots';m.content='noindex';document.head.appendChild(m);
@@ -1214,7 +1225,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   document.getElementById('brech-res').addEventListener('click', function(e){ if (e.target.closest && e.target.closest('#brech-go')) brechVa(); });
   (function(){
     var TZ=[0.85,0.925,1,1.08,1.16,1.25,1.35,1.5];
-    function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
+    /* dans le tiroir Bible, la largeur qui compte est celle de la page qui l'ouvre :
+       le cadre n'a que 640 px et se prendrait pour un téléphone */
+    function hoteEtroit(){try{var w=window.parent!==window?window.parent:window;return w.matchMedia('(max-width:720px)').matches;}catch(e){return matchMedia('(max-width:720px)').matches;}}
+    function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||hoteEtroit()))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
     function tzLit(){var v=1;try{v=parseFloat(localStorage.getItem(tzCle())||localStorage.getItem('lv_taille'))||1;}catch(e){}return v;}
     function tzApplique(v){document.documentElement.style.setProperty('--lvz',v);var t=Math.round(v*100)+'\u00a0%';[].forEach.call(document.querySelectorAll('.ttx-val'),function(x){x.textContent=t;});}
     tzApplique(tzLit());
@@ -3245,7 +3259,13 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         var ok = {};
         ch.versets.forEach(function(v){ ok[v.v] = 1; });
         var de = r.v1 || 1, a = r.v1 ? r.v2 : ch.versets.reduce(function(m, x){ return Math.max(m, x.v); }, 0);
-        for (var v = de; v <= a; v++) if (ok[v] && selIdx(r.slug, r.ch, v) < 0) SEL.push(r.v1 ? { s: r.slug, c: r.ch, v: v } : { s: r.slug, c: r.ch, v: v, t: 1 });
+        for (var v = de; v <= a; v++) {
+          if (!ok[v]) continue;
+          var ix = selIdx(r.slug, r.ch, v);
+          if (ix < 0) SEL.push(r.v1 ? { s: r.slug, c: r.ch, v: v } : { s: r.slug, c: r.ch, v: v, t: 1 });
+          /* un verset demandé par son numéro, après le chapitre entier, devient un vrai verset choisi */
+          else if (r.v1 && SEL[ix].t) delete SEL[ix].t;
+        }
       });
       if (avecV.length) { sauveSel(); majPlateau(); }
       var p0 = refs[0];
