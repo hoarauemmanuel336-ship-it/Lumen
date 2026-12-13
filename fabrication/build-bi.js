@@ -1760,9 +1760,15 @@ function poseVersSeraphin(livre) {
      (/bible-data/notes/<livre>.json), donc l'empreinte de la Bible, qui
      renouvelle le cache de l'appareil, change avec elles. La fabrication
      s'arrête si une note vise un verset qui n'existe pas dans l'une des deux
-     Bibles : une note orpheline ne se montrerait jamais. */
+     Bibles : une note orpheline ne se montrerait jamais.
+     L'interrupteur contenu/notes-bible.json (« affichees ») décide si le site
+     les montre : fermé, chaque livre reçoit un fichier de notes vide, la page
+     n'a aucune étoile, et l'empreinte de la Bible change pour que les
+     appareils oublient les notes déjà gardées. Les notes restent vérifiées
+     dans tous les cas. */
   {
     const DOSN = CONTENU + 'notes/';
+    const notesAffichees = (() => { try { return JSON.parse(fs.readFileSync(CONTENU + 'notes-bible.json', 'utf8')).affichees !== false; } catch (e) { return true; } })();
     if (fs.existsSync(DOSN)) {
       const ligneN = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
         .replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -1788,10 +1794,10 @@ function poseVersSeraphin(livre) {
           out[ref] = ligneN(String(txt).trim());
           nbN++;
         }
-        fs.writeFileSync(`${OUT}/bible-data/notes/${slug}.json`, JSON.stringify(out));
+        fs.writeFileSync(`${OUT}/bible-data/notes/${slug}.json`, JSON.stringify(notesAffichees ? out : {}));
         nbL++;
       }
-      console.log('Notes de bas de page : ' + nbN + ' notes dans ' + nbL + ' livres');
+      console.log('Notes de bas de page : ' + nbN + ' notes dans ' + nbL + ' livres' + (notesAffichees ? '' : ' (masquées sur le site)'));
     }
   }
 
