@@ -34,4 +34,4 @@ Les Psaumes gardent la numérotation de l’hébreu, avec entre parenthèses cel
 
 ## Pour la lire
 
-La Séraphin repose sur le même texte et le dit plus près des mots de l’original. Le menu de la traduction, sur la page Bible, permet de passer de l’une à l’autre. Les petites étoiles qui suivent certains versets ouvrent une note doctrinale ou spirituelle, la même dans les deux traductions.
+La Chérubin convient à la lecture suivie : on suit le fil d’un récit ou d’une lettre sans buter sur une tournure. Le menu de la traduction, sur la page Bible, permet de passer à la Séraphin, plus proche des mots de l’original. Les petites étoiles qui suivent certains versets ouvrent une note doctrinale ou spirituelle, la même dans les deux traductions.
