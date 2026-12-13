@@ -10,7 +10,7 @@ Les diagrammes et les vidéos vont par paire : chaque diagramme a sa vidéo, et 
 
 Une paire couvre un ensemble qu'on embrasse d'un regard. Un thème construit autour d'une seule idée tient en une paire. Un thème fait d'éléments distincts (des livres, des personnes, des époques) se partage en plusieurs paires, chacune réunissant les éléments qui vont naturellement ensemble. Chaque thème a au moins une paire. Comme pour les cours, chaque diagramme et chaque vidéo prend la longueur que demande l'ensemble qu'il couvre.
 
-Le contenu d'une paire vient des cours qu'elle couvre : ils en sont la source. Une erreur trouvée en chemin se corrige à la fois dans le cours et dans le diagramme ou la vidéo.
+Le contenu d'une paire vient des cours qu'elle couvre : ils en sont la source. Une erreur trouvée en chemin se corrige à la fois dans le cours et dans le diagramme ou la vidéo. Les erreurs qu'une modification des Bibles fait naître dans une paire, et la façon de les chercher, sont décrites dans `etude-accord-bibles.md`.
 
 Les diagrammes se font avec la skill diagrammes-interactifs, les vidéos avec la skill video-animee.
 

@@ -2,6 +2,8 @@
 
 Cette fiche réunit ce qu'une IA doit savoir pour écrire, pour le site, les cours du parcours « La foi catholique ». Elle vient s'ajouter à la skill cours-html d'Emmanuel, qui dit comment un cours se compose, et aux règles de contenu du guide (`CLAUDE.md`, « Le contenu ») : doctrine catholique, versets de la Chérubin, mots de la langue d'origine, typographie française.
 
+Pour reprendre un cours déjà écrit (relecture d'un thème, ou accord après une modification des Bibles), la fiche `etude-accord-bibles.md` dit les erreurs à chercher.
+
 ## La commande
 
 - Le parcours compte dix-huit blocs, cent six thèmes et neuf cent cinquante-deux sujets. **Un fichier de cours par thème**, qui réunit **un cours par sujet**, dans l'ordre du parcours.
