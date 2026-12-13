@@ -241,6 +241,6 @@ La relecture des cours a relevé deux formules de l’hébreu traduites de deux 
 
 La Séraphin reprend les choix de texte de la Chérubin : les mêmes versets, les mêmes leçons, les mêmes noms propres, les mêmes titres de section, accordés à ses propres mots. Elle a ensuite été relue en entier, verset par verset, avec l'hébreu, l'araméen et le grec ouverts à côté, d'après son nouveau lexique (`documentation/bibles-lexique-seraphin.md`). Le Nouveau Testament a été relu une seconde fois avec l'apparat des éditions du grec sous les yeux, pour qu'il suive partout le texte de Nestle-Aland que suit la Chérubin. Environ 7 700 versets changent. Les numéros ne bougent pas. Dans quelques passages, la limite entre deux versets se place désormais comme dans la Chérubin : Juges 11:30-31, Daniel 14:8-14 et 14:25-26, Baruch 3:10-11 et 6:15-16, Sagesse 14:4-5, Siracide 38:33-34, 39:16-17, 40:4-5, 43:17-18 et 47:23-24.
 
-- [ ] Skill « bible » d'Emmanuel : la Séraphin à jour, livrée en paquet complet.
+- [x] Skill « bible » d'Emmanuel : la Séraphin à jour, livrée en paquet complet.
 - [x] Cours, diagrammes, vidéos, introductions et Mémoriser : ils citent la Chérubin seule ; aucun ne cite la Séraphin.
 - [x] Notes, surlignages et signets des lecteurs : les numéros de versets ne changent pas ; dans les passages dont la limite a bougé, une marque posée sur la Séraphin couvre désormais la même portion de texte que dans la Chérubin.
