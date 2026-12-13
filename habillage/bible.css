@@ -701,16 +701,13 @@ html body .sgm-ruban{display:inline-flex;color:var(--h-or)}
 html body .sgm-ruban svg{width:13px;height:17px;fill:currentColor;stroke:none}
 html body .sgm-ref{flex:1;min-width:0;font-family:var(--h-titre);font-size:21px;font-weight:500;line-height:1.25;color:#fff}
 html body .sgm-date{font-family:var(--h-ui);font-size:12.5px;color:var(--h-t3);white-space:nowrap}
-html body :is(.sgm-go,.sgm-x){display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;color:var(--h-t3);transition:color .2s,background .2s}
-html body .sgm-go{font-size:12px}
+html body .sgm-x{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;color:var(--h-t3);transition:color .2s,background .2s}
 html body .sgm-x{font-size:13px;cursor:pointer}
-html body .sgm-row:hover .sgm-go{color:var(--h-or)}
 html body .sgm-x:hover{color:#fff;background:var(--h-s3)}
 html body .sgm-vide{margin:0;padding:22px 24px;border:1px dashed var(--h-l2);text-align:center;font-size:17px}
 @media(max-width:600px){
   html body .sgm-modes{margin-bottom:28px}
   html body .sgm-row{gap:10px;padding:10px 6px 10px 14px}
-  html body .sgm-go{display:none}
   html body .sgm-date{font-size:11.5px}
   html body .sgm-sec-tete{padding-left:14px}
 }
@@ -1300,6 +1297,14 @@ html body .nd-boite{
   padding:48px max(28px,calc((100% - 720px) / 2)) calc(40px + env(safe-area-inset-bottom));
 }
 html body .nd-tete{display:flex;align-items:center;justify-content:flex-end;margin-bottom:10px}
+html body .nd-ia{
+  display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-right:6px;
+  color:var(--h-t2);cursor:pointer;transition:color .25s;
+}
+html body .nd-ia svg{width:20px;height:20px}
+html body .nd-ia:is(:hover,:focus-visible){color:#fff;outline:none}
+/* le panneau de question se pose par-dessus la fiche d'une note de la Bible */
+html body:has(#nd-voile.ouvert) .qa-panneau{z-index:300}
 html body .nd-x{
   display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;margin-right:-8px;
   font-family:var(--h-ui);font-size:26px;line-height:1;color:var(--h-t2);cursor:pointer;transition:color .25s;
@@ -1320,3 +1325,12 @@ html body .nd-texte em{font-style:italic}
   html body .nd-boite{padding:24px 18px calc(24px + env(safe-area-inset-bottom))}
   html body .nd-ref{font-size:26px}
 }
+
+/* ── SUR ORDINATEUR, LA BIBLE SE MONTRE AGRANDIE ──
+   Toute la page (lecture, « Mes notes », notes de la Bible, signets, barre du
+   haut) est agrandie d'un tiers, comme le zoom du navigateur à 133 %
+   (Emmanuel : « je suis obligé de passer de 100 à 133 pour cent de zoom sur
+   mon navigateur pour être à l'aise »). Le téléphone n'est pas concerné : la
+   règle ne vaut que pour une page assez large et un pointeur précis, comme le
+   réglage de la taille du texte. */
+@media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.33}}

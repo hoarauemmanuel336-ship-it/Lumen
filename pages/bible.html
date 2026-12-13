@@ -699,6 +699,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   <div id="nd-voile">
     <div class="nd-boite" role="dialog" aria-modal="true" aria-label="Note de la Bible">
       <div class="nd-tete">
+        <span class="nd-ia" id="nd-ia" role="button" tabindex="0" aria-label="Demander à l’IA" title="Demander à l’IA"></span>
         <span class="nd-x" id="nd-x" role="button" tabindex="0" aria-label="Fermer">&#215;</span>
       </div>
       <div class="nd-ref" id="nd-ref"></div>
@@ -1307,7 +1308,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      mais il a les mêmes versets, et c'est le verset qui fait la place. */
   function ancreLecture(){
     var ctx = ctxCourant(); if (!ctx) return null;
-    var hb = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hbar'), 10) || 0;
+    var hb = (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hbar'), 10) || 0) * zp();
     var els = document.querySelectorAll('.ch-texte .vst');
     for (var i = 0; i < els.length; i++) {
       var r = els[i].getBoundingClientRect();
@@ -1354,14 +1355,15 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     function place(){
       if (!ic) return;
       var svg = ic.querySelector('svg') || ic;
-      var r = svg.getBoundingClientRect(), w = m.offsetWidth, h = m.offsetHeight, ecart = 12;
+      var Z = zp();
+      var r = svg.getBoundingClientRect(), w = m.offsetWidth * Z, h = m.offsetHeight * Z, ecart = 12 * Z;
       var centre = r.left + r.width / 2;
-      var g = Math.max(10, Math.min(centre - 26, window.innerWidth - w - 10));
+      var g = Math.max(10 * Z, Math.min(centre - 26 * Z, window.innerWidth - w - 10 * Z));
       var haut = r.bottom + ecart, dessus = false;
-      if (haut + h > window.innerHeight - 10 && r.top - h - ecart > 10) { haut = r.top - h - ecart; dessus = true; }
+      if (haut + h > window.innerHeight - 10 * Z && r.top - h - ecart > 10 * Z) { haut = r.top - h - ecart; dessus = true; }
       m.classList.toggle('tm-dessus', dessus);
-      m.style.left = Math.round(g) + 'px'; m.style.top = Math.round(haut) + 'px';
-      m.style.setProperty('--pointe', Math.round(centre - g) + 'px');
+      m.style.left = Math.round(g / Z) + 'px'; m.style.top = Math.round(haut / Z) + 'px';
+      m.style.setProperty('--pointe', Math.round((centre - g) / Z) + 'px');
     }
     function ouvre(el){ ic = el; rend(); m.classList.add('ouvert'); ic.setAttribute('aria-expanded', 'true'); place(); }
     function ferme(){ m.classList.remove('ouvert'); if (ic) ic.setAttribute('aria-expanded', 'false'); }
@@ -1408,10 +1410,11 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     }
     function ouvre(){
       rend(); m.classList.add('ouvert');
-      var r = boite.getBoundingClientRect();
-      m.style.minWidth = Math.round(r.width) + 'px';
-      m.style.left = Math.round(Math.max(10, Math.min(r.right - m.offsetWidth, window.innerWidth - m.offsetWidth - 10))) + 'px';
-      m.style.top = Math.round(r.bottom + 8) + 'px';
+      var Z = zp(), r = boite.getBoundingClientRect();
+      m.style.minWidth = Math.round(r.width / Z) + 'px';
+      var w = m.offsetWidth * Z;
+      m.style.left = Math.round(Math.max(10 * Z, Math.min(r.right - w, window.innerWidth - w - 10 * Z)) / Z) + 'px';
+      m.style.top = Math.round((r.bottom + 8 * Z) / Z) + 'px';
     }
     function ferme(){ m.classList.remove('ouvert'); }
     boite.addEventListener('click', function(e){ e.stopPropagation(); m.classList.contains('ouvert') ? ferme() : ouvre(); });
@@ -2274,6 +2277,12 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     document.getElementById('nd-texte').innerHTML = html;
     var vo = document.getElementById('nd-voile');
     vo._rendu = pt;
+    /* ce que l'IA recevra : la note, sa référence et le verset annoté */
+    vo._ia = { ref: libelle({ slug: ctx.slug, ch: ctx.ch, v1: v, v2: v }), verset: cite,
+      note: document.getElementById('nd-texte').innerText.replace(/\s+/g, ' ').trim() };
+    var bia = document.getElementById('nd-ia');
+    if (window.LVQuestion) bia.innerHTML = window.LVQuestion.icones.ia;
+    bia.style.display = window.LVQuestion ? '' : 'none';
     vo.classList.add('ouvert'); vo.scrollTop = 0;
     document.body.style.overflow = 'hidden';
     document.getElementById('nd-x').focus();
@@ -2290,9 +2299,28 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     return true;
   }
   actifId('nd-x', fermeNoteDoc);
-  /* la croix est le seul élément qui prend le focus dans la fiche : Tab reste dedans */
+  /* « Demander à l'IA » sur une note de la Bible (celle du site, pas une note
+     personnelle) : la note part au panneau de question comme un passage
+     sélectionné, avec le verset annoté pour contexte. La fiche reste ouverte,
+     le panneau se pose par-dessus, à droite. */
+  actifId('nd-ia', function(){
+    var vo = document.getElementById('nd-voile'), d = vo._ia;
+    if (!d || !d.note || !window.LVQuestion) return;
+    window.LVQuestion.ouvre({
+      texte: d.note,
+      source: 'Note de la Bible, ' + d.ref,
+      espece: 'une note de la Bible du site, sur ' + d.ref,
+      contexte: d.verset ? 'Verset annoté (' + d.ref + ', ' + TRADS[TRAD].nom + ') : ' + d.verset : ''
+    });
+  });
+  /* la croix et « Demander à l'IA » sont les seuls éléments qui prennent le
+     focus dans la fiche : Tab passe de l'un à l'autre sans sortir */
   document.getElementById('nd-voile').addEventListener('keydown', function(e){
-    if (e.key === 'Tab') { e.preventDefault(); document.getElementById('nd-x').focus(); }
+    if (e.key !== 'Tab') return;
+    e.preventDefault();
+    var ia = document.getElementById('nd-ia'), x = document.getElementById('nd-x');
+    var cible = (ia.style.display === 'none') ? x : (document.activeElement === x ? ia : x);
+    cible.focus();
   });
   function marqueSurlF(){
     var ctx = ctxCourant(); if (!ctx) return;
@@ -2370,12 +2398,12 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     document.getElementById('lvp-oter').style.display = fragDejaSurligne() ? '' : 'none';
     pop.classList.add('ouvert'); pop.setAttribute('aria-hidden', 'false');
     var rc = rect.getBoundingClientRect ? rect.getBoundingClientRect() : rect;
-    var pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var Z = zp(), pw = pop.offsetWidth * Z, ph = pop.offsetHeight * Z;
     var cw = document.documentElement.clientWidth;
     var left = window.scrollX + rc.left + rc.width / 2 - pw / 2;
-    left = Math.max(8, Math.min(left, window.scrollX + cw - pw - 8));
-    var top = (rc.top - ph - 10 < 0) ? (window.scrollY + rc.bottom + 10) : (window.scrollY + rc.top - ph - 10);
-    pop.style.left = left + 'px'; pop.style.top = top + 'px';
+    left = Math.max(8 * Z, Math.min(left, window.scrollX + cw - pw - 8 * Z));
+    var top = (rc.top - ph - 10 * Z < 0) ? (window.scrollY + rc.bottom + 10 * Z) : (window.scrollY + rc.top - ph - 10 * Z);
+    pop.style.left = (left / Z) + 'px'; pop.style.top = (top / Z) + 'px';
   }
   function capterSelection(){
     var ctx = ctxCourant(); if (!ctx) { fermeFragPop(); return; }
@@ -2888,14 +2916,15 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     menuFlot.classList.add('ouvert');
     /* accroché au ruban : centré sous lui, sa petite pointe le touche */
     var ico = el.querySelector('svg') || el;
-    var r = ico.getBoundingClientRect(), m = menuFlot.getBoundingClientRect(), g = 10;
+    var Z = zp();
+    var r = ico.getBoundingClientRect(), m = menuFlot.getBoundingClientRect(), g = 10 * Z;
     var centre = r.left + r.width / 2;
-    var gauche = Math.max(10, Math.min(centre - m.width / 2, window.innerWidth - m.width - 10));
+    var gauche = Math.max(10 * Z, Math.min(centre - m.width / 2, window.innerWidth - m.width - 10 * Z));
     var haut = r.bottom + g;
-    if (haut + m.height > window.innerHeight - 10) { haut = Math.max(10, r.top - m.height - g); menuFlot.classList.add('mf-dessus'); }
-    menuFlot.style.left = Math.round(gauche) + 'px';
-    menuFlot.style.top = Math.round(haut) + 'px';
-    menuFlot.style.setProperty('--pointe', Math.round(centre - gauche) + 'px');
+    if (haut + m.height > window.innerHeight - 10 * Z) { haut = Math.max(10 * Z, r.top - m.height - g); menuFlot.classList.add('mf-dessus'); }
+    menuFlot.style.left = Math.round(gauche / Z) + 'px';
+    menuFlot.style.top = Math.round(haut / Z) + 'px';
+    menuFlot.style.setProperty('--pointe', Math.round((centre - gauche) / Z) + 'px');
   }
   /* un geste hors de la bulle la ferme ; la feuille, elle, se ferme par
      sa croix, Échap ou un toucher sur le voile */
@@ -3367,7 +3396,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
              + '<span class="sgm-ruban">' + RUBAN + '</span>'
              + '<span class="sgm-ref">' + esc(libelleSignet(g)) + '</span>'
              + '<span class="sgm-date">' + esc(dateSignet(g)) + '</span>'
-             + '<span class="sgm-go" aria-hidden="true">▷</span>'
              + '<span class="sgm-x" data-sgx="' + esc(cle) + '" role="button" tabindex="0" '
              + 'aria-label="Retirer ce signet" title="Retirer ce signet">✕</span></div>';
         });
@@ -3862,11 +3890,33 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       if (b) b.addEventListener('click', demarre);
     });
   }
+  /* ── LA PAGE AGRANDIE ──
+     Sur ordinateur, toute la page porte un zoom (habillage/bible.css). Les
+     rectangles que lit le navigateur (getBoundingClientRect, innerWidth,
+     scrollY) sont alors en pixels d'écran, alors que les « left », « top » et
+     hauteurs que le script écrit sont multipliés par le zoom : une place
+     calculée à l'écran s'écrit divisée par zp(), les tailles lues sur un
+     élément (offsetWidth) se multiplient par zp() pour se comparer à l'écran.
+     Le facteur se mesure sur une sonde de 100 px, sans rien supposer du
+     moteur : il vaut 1 quand la page n'a pas de zoom (téléphone). */
+  var ZP = 0;
+  function zp(){
+    if (ZP) return ZP;
+    var s = document.createElement('div');
+    s.style.cssText = 'position:fixed;left:0;top:0;width:100px;height:100px;visibility:hidden;pointer-events:none';
+    document.body.appendChild(s);
+    var r = s.getBoundingClientRect().width / 100;
+    document.body.removeChild(s);
+    ZP = (r > 0.2 && r < 5) ? r : 1;
+    return ZP;
+  }
+  window.addEventListener('resize', function(){ ZP = 0; });
   /* La barre du site est collante : les en-têtes de catégorie doivent se caler
-     dessous, sinon ils passent derrière elle au défilement. */
+     dessous, sinon ils passent derrière elle au défilement. Sa hauteur
+     s'écrit en pixels de la page (divisée par le zoom). */
   function mesureBarre(){
     var b = document.querySelector('header');
-    var hh = b ? Math.round(b.getBoundingClientRect().height) : 0;
+    var hh = b ? Math.round(b.getBoundingClientRect().height / zp()) : 0;
     document.documentElement.style.setProperty('--hbar', hh + 'px');
   }
   mesureBarre();

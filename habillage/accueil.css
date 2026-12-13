@@ -482,3 +482,8 @@ html body .lit-mot-b:not(.lit-priere){text-decoration-style:dotted;text-decorati
 html body .lit-tete{position:relative}
 html body .lit-tete::after{content:'';position:absolute;left:50%;bottom:-1px;width:260px;height:1px;margin-left:-130px;
   background:linear-gradient(90deg,transparent,var(--jour,var(--h-or)) 50%,transparent)}
+
+/* ── SUR ORDINATEUR, L'ACCUEIL SE MONTRE UN PEU AGRANDI ──
+   Toute la page est agrandie de 10 %, comme le zoom du navigateur à 110 %
+   (Emmanuel : « l'accueil du site à 110 »). Le téléphone n'est pas concerné. */
+@media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.1}}

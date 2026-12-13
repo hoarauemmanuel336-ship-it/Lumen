@@ -183,17 +183,19 @@
      partout (Emmanuel : « ça fait bien sur 1 avec tout le site ? »). */
   const surplusTel=()=>surPC()?1:Math.max(1,tailleSite()/1.25);
   const texteTel=genre=>{const f=surplusTel();if(f===1||(genre!=='cours'&&genre!=='parcours'))return '';const e=poseRang({},genre,rangSite());return '<style>:root{--z:'+((genre==='parcours'?e.z:e.taille)*f).toFixed(3)+'!important}</style>';};
-  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.85, ZOOM_COURS_PC=1.21;
+  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.935, ZOOM_COURS_PC=1.21;
   /* un diagramme se montre plus petit qu'un cours : à taille égale, ses
      titres en capitales espacées et sa police paraissent plus gros.
-     Sur ordinateur, tout le diagramme est réduit (zoom de 85 %). Sur
-     téléphone, il n'a aucun zoom : seul son texte est réduit, dans la
-     proportion qu'avait le diagramme sur ordinateur par rapport au cours
-     agrandi à 110 % (le cours, agrandi depuis, n'y change rien) (Emmanuel : « trouve l'équivalent de PC pour
-     mobile »), par la taille que le moteur donne à tout son texte. Le
+     Sur ordinateur, tout le diagramme est réduit (zoom de 93,5 %, soit 85 %
+     agrandis de 10 % : Emmanuel : « diagramme 110 »). Sur téléphone, il n'a
+     aucun zoom : seul son texte est réduit, dans la proportion qu'avait le
+     diagramme sur ordinateur à 85 % par rapport au cours agrandi à 110 % (le
+     cours, agrandi depuis, n'y change rien) (Emmanuel : « trouve l'équivalent
+     de PC pour mobile »), par la taille que le moteur donne à tout son texte :
+     le téléphone ne suit donc pas l'agrandissement de l'ordinateur. Le
      zoom, sur l'iPhone, élargit la mise en page sans réduire le texte ;
      réduire le texte seul se voit pareil partout. */
-  const ZOOM_DIAGRAMME_PC=.85, TEXTE_DIAGRAMME_TEL=ZOOM_DIAGRAMME_PC/1.1;
+  const ZOOM_DIAGRAMME_PC=.935, TEXTE_DIAGRAMME_TEL=.85/1.1;
   /* ── PAS DE BARRE DE PROGRESSION DANS LE PARCOURS ──
      Le parcours se lit sans barre de progression (Emmanuel l'a retirée) :
      le site masque, dans le cadre, celle que dessine le moteur du parcours.
@@ -930,9 +932,10 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
        chargement passerait pour le sien. L'état gardé serait alors tenu pour
        rendu trop tôt, et l'état de naissance du contenu (première page,
        sections fermées) l'écraserait. */
-    /* le parcours se montre un peu dézoomé, toute la page ensemble, textes,
-       cadres et marges : sa mise en page est pensée pour un écran plus
-       grand (Emmanuel : « la page est trop zoomée ») */
+    /* le parcours se montre un peu dézoomé (93,5 %), toute la page ensemble,
+       textes, cadres et marges : sa mise en page est pensée pour un écran plus
+       grand (Emmanuel : « la page est trop zoomée », puis « le parcours, juste
+       le parcours, pas les cours : 110 », soit 85 % agrandis de 10 %) */
     let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+poseProgression(code,litJson('prog',o.id)),liensDe(o));
     o.zoom=zoomPour(o.genre);
     o.tt=texteTel(o.genre);
