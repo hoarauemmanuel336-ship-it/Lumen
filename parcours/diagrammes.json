@@ -1781,21 +1781,9 @@
        "diagramme": "102-l-apologetique.html",
        "video": null,
        "desc": "Les grandes questions et les réponses de l’apologétique."
-      },
-      {
-       "titre": "Les Témoins de Jéhovah",
-       "diagramme": "102-les-temoins-de-jehovah.html",
-       "video": null,
-       "desc": "Leur histoire, leur doctrine et la réponse de la foi catholique, la Bible en main."
-      },
-      {
-       "titre": "L’hindouisme réunionnais",
-       "diagramme": "102-l-hindouisme-reunionnais.html",
-       "video": null,
-       "desc": "La religion des Malbars : son histoire dans l’île, sa pratique, et ce que la foi y reconnaît et lui répond."
       }
      ],
-     "texte": "L’apologétique rend raison de la foi. Les vues montrent les questions qu’on lui pose et les grandes réponses qu’elle donne, puis deux rencontres fréquentes : les Témoins de Jéhovah, et l’hindouisme réunionnais."
+     "texte": "L’apologétique rend raison de la foi. La vue montre les questions qu’on lui pose et les grandes réponses qu’elle donne."
     },
     {
      "n": "103",
@@ -1819,9 +1807,70 @@
        "diagramme": "104-le-dialogue-interreligieux.html",
        "video": null,
        "desc": "Le regard de l’Église sur les autres religions."
+      },
+      {
+       "titre": "Les Témoins de Jéhovah",
+       "diagramme": "104-les-temoins-de-jehovah.html",
+       "video": null,
+       "desc": "Leur histoire, leur doctrine et la réponse de la foi catholique, la Bible en main."
+      },
+      {
+       "titre": "L’hindouisme réunionnais",
+       "diagramme": "104-l-hindouisme-reunionnais.html",
+       "video": null,
+       "desc": "La religion des Malbars : son histoire dans l’île, sa pratique, et ce que la foi y reconnaît et lui répond."
       }
      ],
-     "texte": "Comment l’Église regarde-t-elle les autres religions ? On y voit ce qu’elle y reconnaît de vrai et ce qu’elle annonce."
+     "texte": "Comment l’Église regarde-t-elle les autres religions ? On y voit ce qu’elle y reconnaît de vrai et ce qu’elle annonce, puis deux rencontres fréquentes dans l’île : les Témoins de Jéhovah et l’hindouisme réunionnais."
+    },
+    {
+     "n": "105",
+     "titre": "La controverse",
+     "paires": [
+      {
+       "titre": "La controverse",
+       "diagramme": "105-ce-qu-est-la-controverse.html",
+       "video": null,
+       "desc": "Ce qu’est la controverse, sa méthode et ses grands maîtres."
+      },
+      {
+       "titre": "Face aux orthodoxes",
+       "diagramme": "105-face-aux-orthodoxes.html",
+       "video": null,
+       "desc": "Les reproches orthodoxes, ce que l’Église répond et ce qu’elle concède."
+      },
+      {
+       "titre": "Face aux protestants",
+       "diagramme": "105-face-aux-protestants.html",
+       "video": null,
+       "desc": "L’Écriture seule, la foi seule et les objections protestantes, jusqu’au monde évangélique."
+      },
+      {
+       "titre": "Face à l’islam",
+       "diagramme": "105-face-a-l-islam.html",
+       "video": null,
+       "desc": "Les griefs musulmans, le Coran et Mahomet examinés, et la manière d’en parler."
+      },
+      {
+       "titre": "Face à l’hindouisme",
+       "diagramme": "105-face-a-l-hindouisme.html",
+       "video": null,
+       "desc": "Les doctrines hindoues examinées par leurs propres textes, et la conduite à tenir dans l’île."
+      },
+      {
+       "titre": "Face aux Témoins de Jéhovah",
+       "diagramme": "105-face-aux-temoins-de-jehovah.html",
+       "video": null,
+       "desc": "L’autorité de leur organisation et leur Bible examinées, et comment leur parler."
+      },
+      {
+       "titre": "Face à l’athéisme",
+       "diagramme": "105-face-a-l-atheisme.html",
+       "video": null,
+       "desc": "Les arguments athées examinés, ce qu’il faut leur concéder, et comment converser."
+      }
+     ],
+     "texte": "La controverse réfute une doctrine contraire à la foi : elle examine la position adverse, en montre les failles et établit où est la vérité. Les vues donnent d’abord la méthode et les grands maîtres, puis l’examen de six interlocuteurs : orthodoxes, protestants, islam, hindouisme, Témoins de Jéhovah et athéisme."
     },
     {
      "n": "106",

@@ -38,7 +38,7 @@ Après chaque assemblage, l'IA regarde chaque figure sur capture, comme quelqu'u
 
 ## Le découpage
 
-Environ 166 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre de paires, puis l'ensemble couvert par chacune (séparées par « · »).
+Environ 173 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre de paires, puis l'ensemble couvert par chacune (séparées par « · »).
 
 ### La Révélation et sa transmission (5)
 - La Révélation (1)
@@ -175,8 +175,9 @@ Environ 166 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre
 - La théologie pastorale (1)
 - La mission (1)
 
-### Dialogue et synthèse (6)
-- L'apologétique (3) : l'apologétique · les Témoins de Jéhovah · l'hindouisme réunionnais
+### Dialogue et synthèse (13)
+- L'apologétique (1)
 - L'œcuménisme (1)
-- Le dialogue interreligieux (1)
+- Le dialogue interreligieux (3) : le regard de l'Église sur les autres religions · les Témoins de Jéhovah · l'hindouisme réunionnais (ces deux vues viennent des cours « Les Témoins de Jéhovah » et « L'hindouisme réunionnais » du thème)
+- La controverse (7) : ce qu'est la controverse, sa méthode et ses grands maîtres · face aux orthodoxes · face aux protestants · face à l'islam · face à l'hindouisme · face aux Témoins de Jéhovah · face à l'athéisme (chaque vue vient des cours de controverse du thème : l'examen de l'interlocuteur, distinct des vues descriptives du dialogue interreligieux)
 - La synthèse (1)
