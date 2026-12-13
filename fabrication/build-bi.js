@@ -1627,6 +1627,27 @@ function posePar(livre, ch, cherubin) {
   if (!fins) { poseParagraphes(ch); return; }
   for (const v of ch.versets) if (fins.indexOf(v.v) >= 0) v.fin = 1;
 }
+/* ── LES LIGNES DÉCIDÉES D'APRÈS LE SENS ──
+   Les coupes de ligne de la Chérubin sont d'abord calculées (coupesVerset),
+   sans regarder le sens ; contenu/vers.json garde, verset par verset
+   (« livre|chapitre|verset »), les lignes décidées d'après le sens du texte
+   et d'après le parallélisme des vers : elles remplacent le calcul. Les
+   lignes mises bout à bout (une espace entre elles) redonnent exactement le
+   texte du verset, sinon la fabrication s'arrête. La Séraphin garde les
+   fins de vers de son traducteur. */
+const LIGNES_DECIDEES = (() => {
+  const f = CONTENU + 'vers.json';
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
+})();
+function poseLignesDecidees(slug, n, v) {
+  const lignes = LIGNES_DECIDEES[slug + '|' + n + '|' + v.v];
+  if (!lignes) return;
+  if (lignes.join(' ') !== v.t) throw new Error('vers.json : les lignes de ' + slug + ' ' + n + ':' + v.v + ' ne redonnent pas le texte du verset');
+  const c = [];
+  let k = 0;
+  for (let i = 0; i < lignes.length - 1; i++) { k += lignes[i].length; c.push(k); k++; }
+  if (c.length) v.c = c; else delete v.c;
+}
 function posePoesie(livre) {
   let nb = 0;
   for (const ch of livre.chapitres) {
@@ -1638,6 +1659,7 @@ function posePoesie(livre) {
       if (v.t.indexOf('\n') >= 0) { const r = coupesParLignes(v.t); v.t = r.t; if (r.c.length) v.c = r.c; continue; }
       const c = coupesVerset(v.t);
       if (c) v.c = c;
+      poseLignesDecidees(livre.slug, ch.n, v);
     }
     posePar(livre, ch, true);
   }
