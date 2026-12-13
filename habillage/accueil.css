@@ -491,7 +491,7 @@ html body .lit-tete::after{content:'';position:absolute;left:50%;bottom:-1px;wid
 /* ── SUR ORDINATEUR, CE QUI S'OUVRE SE LIT À LA TAILLE VOULUE POUR CHAQUE CHOIX ──
    La base est 110 % (la page). Les lectures de la messe, l'office du moment et
    l'année liturgique restent à 110 %. Ce qui s'ouvre depuis « Aujourd'hui dans
-   l'Église » et depuis « Prière des heures » (l'Angélus, le psautier) passe à
+   l'Église » et depuis « Prière des heures » (le psautier) passe à
    133 % (110 × 1,209), et la page « Liturgie des Heures » est à 133 %
    (Emmanuel : « 133 aujourd'hui dans l'Église, 133 prière des heures sauf
    office du moment qui est à 110 », dit de ce qui s'ouvre quand on clique). */

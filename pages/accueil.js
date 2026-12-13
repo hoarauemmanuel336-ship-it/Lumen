@@ -412,7 +412,7 @@
   };
   function ouvrePriere(pascal) {
     var p = PRIERES[pascal ? 'regina' : 'angelus'], f = fenLecture(), c = f.querySelector('.lect-corps');
-    f.classList.add('grand');
+    f.classList.remove('grand');
     f.querySelector('.lect-sur').textContent = 'Prière';
     f.querySelector('.lect-titre').textContent = p.titre;
     f.querySelector('.lect-vv').textContent = 'matin, midi et soir';
@@ -982,7 +982,7 @@
     var f = fenLecture(), c = f.querySelector('.lect-corps');
     /* la taille de la fenêtre suit le bloc d'où l'on vient (habillage/accueil.css) :
        grande depuis « Aujourd'hui dans l'Église » et depuis « Prière des heures »,
-       sauf l'office du moment ; normale ailleurs */
+       sauf l'office du moment ; normale ailleurs (l'Angélus, lui, reste à 110 %) */
     f.classList.toggle('grand', !!b.closest('.lit-vie') || (!!b.closest('.lit-heure') && k !== 'office'));
     f.querySelector('.lect-sur').textContent = 'En quelques mots';
     f.querySelector('.lect-titre').textContent = typo(k.indexOf('rang:') === 0 ? k.slice(5) : (TITRES_MOTS[k] || b.textContent));
