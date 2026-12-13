@@ -1102,14 +1102,14 @@
     h += bloc(auj ? 'Aujourd’hui dans l’Église' : 'Ce jour-là dans l’Église', viePratique(d, j, auj).map(function (x) {
       var k = cleVie(x);
       return k ? '<p class="lit-pt">' + exBtn(esc(typo(x)), k) + '</p>' : '<p class="lit-pt">' + esc(typo(x)) + '</p>';
-    }).join('') + (intent ? '<p class="lit-pt">' + exBtn('Intention du pape', 'intention') + ' pour ' + esc(MOIS[d.getMonth()]) + NB + ': «' + NB + esc(typo(intent[0])) + NB + '»</p>' : ''), 'lit-vie');
+    }).join('') + (intent ? '<p class="lit-pt">' + exBtn('Intention du pape', 'intention') + ' pour ' + esc(MOIS[d.getMonth()]) + NB + ': «' + NB + esc(typo(intent[0])) + NB + '»</p>' : ''));
     /* un autre jour : l'heure présente n'a pas de sens, la page des
        offices s'ouvre sur ce jour-là */
     var hh = heure(j);
     h += '<section class="lit-bloc"><div class="med-tete"><h2 class="lit-titre">Prière des heures</h2>'
       + '<a class="med-lien med-offices" href="/heures.html' + (auj ? '' : '?jour=' + cle(d)) + '">' + (auj ? 'Tous les offices du jour' : 'Tous les offices de ce jour') + '</a></div>'
       + '<div class="lit-corps lit-heure">'
-      + (auj ? ligne(exBtn(hh[0][0], 'office'), lienOffice(hh[0][1])).replace('class="lit-ligne"', 'class="lit-ligne lit-moment"') + ligne('<button type="button" class="lit-mot-b lit-priere">' + hh[1][0] + '</button>', hh[1][1]) : '')
+      + (auj ? ligne(exBtn(hh[0][0], 'office'), lienOffice(hh[0][1])) + ligne('<button type="button" class="lit-mot-b lit-priere">' + hh[1][0] + '</button>', hh[1][1]) : '')
       + (j.p ? ligne(exBtn('Psautier', 'psautier'), ord(j.p) + ' semaine') : '') + '</div></section>';
     /* le calendrier s'ouvre aussi par un lien en tête du bloc, pour qui ne
        pense pas à toucher la frise */

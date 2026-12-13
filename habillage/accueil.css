@@ -487,15 +487,3 @@ html body .lit-tete::after{content:'';position:absolute;left:50%;bottom:-1px;wid
    Toute la page est agrandie de 10 %, comme le zoom du navigateur à 110 %
    (Emmanuel : « l'accueil du site à 110 »). Le téléphone n'est pas concerné. */
 @media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.1}}
-
-/* ── SUR ORDINATEUR, DEUX BLOCS DE L'ACCUEIL SE LISENT PLUS GRANDS ──
-   Sur la base de 110 % de la page, « Aujourd'hui dans l'Église » et « Prière
-   des heures » passent à 133 % (110 × 1,209), sauf la ligne de l'office du
-   moment, qui reprend 110 % (1 ÷ 1,209) ; « Lectures de la messe », la
-   méditation et « Année liturgique » restent à 110 % (Emmanuel : « 133
-   aujourd'hui dans l'Église, 133 prière des heures sauf office du moment qui
-   est à 110 »). Le téléphone n'est pas concerné. */
-@media(min-width:721px) and (not (pointer:coarse)){
-  html body .lit-bloc:has(> .lit-corps.lit-vie),html body .lit-bloc:has(> .lit-corps.lit-heure){zoom:1.209}
-  html body .lit-heure .lit-moment{zoom:.827}
-}
