@@ -56,6 +56,8 @@ a{color:var(--or)}
 .volet[hidden]{display:none}
 .volet>ul:first-child{margin-top:24px}
 .date{font-family:'EB Garamond',Georgia,serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin:26px 0 8px}
+/* La page « Nouveautés et projets » s'affiche à 110 % (Emmanuel : « 110 pour nouveautés et projets »), sur ordinateur seulement. */
+@media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.1}}
 </style>
 </head>
 <body>
