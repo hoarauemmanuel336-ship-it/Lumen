@@ -33,7 +33,7 @@ main{max-width:720px;margin:0 auto;padding:28px 22px 80px}
 .retour{display:inline-block;font-family:'EB Garamond',Georgia,serif;font-size:16px;color:var(--or);text-decoration:none;opacity:.85}
 .retour:hover{opacity:1}
 h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px;line-height:1.1;color:#fff;margin:34px 0 8px}
-.maj{font-family:'EB Garamond',Georgia,serif;font-size:15px;color:var(--t3);margin:0 0 30px}
+.maj{font-family:'EB Garamond',Georgia,serif;font-size:calc(15px*var(--lvz,1));color:var(--t3);margin:0 0 30px}
 h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:26px;line-height:1.2;color:#fff;margin:40px 0 12px;padding-bottom:8px;
   border-bottom:1px solid transparent;border-image:linear-gradient(90deg,color-mix(in srgb,#efe6cf 38%,transparent),transparent) 1}
 p,li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
@@ -56,6 +56,8 @@ a{color:var(--or)}
 .volet[hidden]{display:none}
 .volet>ul:first-child{margin-top:24px}
 .date{font-family:'EB Garamond',Georgia,serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin:26px 0 8px}
+/* La page « Nouveautés et projets » s'affiche à 110 % (Emmanuel : « 110 pour nouveautés et projets »), sur ordinateur seulement. */
+@media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.1}}
 </style>
 </head>
 <body>
@@ -73,6 +75,12 @@ a{color:var(--or)}
 <p class="date">13 décembre 2026</p>
 <ul>
 <li>Bible : les paragraphes de la prose suivent maintenant le <strong>sens du texte</strong> (une scène, un discours, une parole avec son introduction), et la Chérubin et la Séraphin sont coupées aux mêmes endroits, avec les mêmes vers.</li>
+<li>Sur ordinateur, la <strong>Bible</strong> (lecture, notes, « Mes notes », signets) s’affiche un tiers plus grande, et l’accueil, le parcours d’Étude et ses diagrammes un dixième plus grands. Le téléphone ne change pas.</li>
+<li>Bible : chaque <strong>note de la Bible</strong> a un bouton « Demander à l’IA », qui envoie la note et son verset au panneau de question.</li>
+<li>Bible : « Mes signets » n’a plus de bouton de lecture.</li>
+<li>Bible : la <strong>Chérubin</strong> et la <strong>Séraphin</strong> ont chacune leur présentation, qui s’ouvre avec le « ? » du menu de la traduction : comment elle traduit, sur quels textes elle repose, et ce qui la distingue de l’autre.</li>
+<li>Bible : au clavier, la flèche gauche ouvre le chapitre d’avant et la flèche droite le chapitre d’après.</li>
+<li>Bible : près de 3 900 <strong>notes</strong> doctrinales et spirituelles, dans les 73 livres. Une petite étoile après un verset annonce sa note, qui s’ouvre en pleine page ; ce sont les mêmes dans la Chérubin et dans la Séraphin.</li>
 <li>Étude : un cours laissé plus de quatorze jours se rouvre sur sa <strong>leçon 1</strong>, au lieu de la place où l’on s’était arrêté ; en dessous de quatorze jours, la lecture reprend toujours là où on l’a quittée.</li>
 <li>Bible : la <strong>Séraphin</strong> est reprise en entier, verset par verset, sur l’hébreu, l’araméen et le grec. Elle suit désormais le même texte que la Chérubin (les mêmes versets, les mêmes manuscrits, les mêmes noms propres, les mêmes titres de section), et garde sa manière littérale de le dire.</li>
 <li>Étude : « La controverse » s’agrandit de huit cours en trois nouvelles sections, <strong>Face aux orthodoxes</strong> (les objections orthodoxes, l’ecclésiologie orthodoxe), <strong>Face aux protestants</strong> (les objections protestantes, l’Écriture seule, la foi seule, les évangéliques et les pentecôtistes) et <strong>Face aux athées</strong> (l’athéisme, les nouveaux athées). Les sections vont désormais des plus proches aux plus lointains.</li>

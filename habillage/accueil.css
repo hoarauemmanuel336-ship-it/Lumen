@@ -482,3 +482,19 @@ html body .lit-mot-b:not(.lit-priere){text-decoration-style:dotted;text-decorati
 html body .lit-tete{position:relative}
 html body .lit-tete::after{content:'';position:absolute;left:50%;bottom:-1px;width:260px;height:1px;margin-left:-130px;
   background:linear-gradient(90deg,transparent,var(--jour,var(--h-or)) 50%,transparent)}
+
+/* ── SUR ORDINATEUR, L'ACCUEIL SE MONTRE UN PEU AGRANDI ──
+   Toute la page est agrandie de 10 %, comme le zoom du navigateur à 110 %
+   (Emmanuel : « l'accueil du site à 110 »). Le téléphone n'est pas concerné. */
+@media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.1}}
+
+/* ── SUR ORDINATEUR, CE QUI S'OUVRE SE LIT À LA TAILLE VOULUE POUR CHAQUE CHOIX ──
+   La base est 110 % (la page). Les lectures de la messe, l'office du moment et
+   l'année liturgique restent à 110 %. Ce qui s'ouvre depuis « Aujourd'hui dans
+   l'Église » et depuis « Prière des heures » (le psautier) passe à
+   133 % (110 × 1,209), et la page « Liturgie des Heures » est à 133 %
+   (Emmanuel : « 133 aujourd'hui dans l'Église, 133 prière des heures sauf
+   office du moment qui est à 110 », dit de ce qui s'ouvre quand on clique). */
+@media(min-width:721px) and (not (pointer:coarse)){
+  html body .lect-vue.grand{zoom:1.209}
+}

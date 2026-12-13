@@ -78,6 +78,8 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
   /* la Bible du site passe à 18 px sur téléphone : l'office aussi */
   body{font-size:calc(18px*var(--lvz,1))}
 }
+/* La page « Liturgie des Heures » s'affiche à 133 % (Emmanuel : « 133 prière des heures »), sur ordinateur seulement. */
+@media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.33}}
 </style>
 </head>
 <body>

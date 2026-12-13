@@ -456,7 +456,10 @@ const AUTH_JS = `(function(){
      (connecté ou non), sans dépendance ; de 85 % à 150 %, pour les petits
      écrans comme pour les yeux fatigués */
   var TZ=[0.85,0.925,1,1.08,1.16,1.25,1.35,1.5];
-  function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
+  /* dans le tiroir Bible, la largeur qui compte est celle de la page qui l'ouvre :
+     le cadre n'a que 640 px et se prendrait pour un téléphone */
+  function hoteEtroit(){try{var w=window.parent!==window?window.parent:window;return w.matchMedia('(max-width:720px)').matches;}catch(e){return matchMedia('(max-width:720px)').matches;}}
+  function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||hoteEtroit()))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
   function tzLit(){var v=1;try{v=parseFloat(localStorage.getItem(tzCle())||localStorage.getItem('lv_taille'))||1;}catch(e){}return v;}
   /* la taille choisie se voit aussitôt dans la fenêtre : son pourcentage,
      et une phrase d'aperçu à la taille des textes à lire, qui paraît au
@@ -746,7 +749,8 @@ const RECH_JS = `(function(){
   }
   /* Comme la loupe de la page Bible : un seul résultat pour toute la saisie,
      et seulement si chaque référence est reconnue ; il ouvre la Bible avec
-     tous les versets sélectionnés (adresse « #ref= », lue par la page). */
+     tous les versets sélectionnés, un chapitre entier entrant dans la barre
+     de sélection sans mise en évidence (adresse « #ref= », lue par la page). */
   function brefItem(q){
     var parts=refDecoupe(q),labs=[],ok=parts.length>0;
     parts.forEach(function(p){var br=brefParse(p);if(br)labs.push(br.lab);else ok=false;});
@@ -865,7 +869,7 @@ function main404() {
     .quatre{text-align:center;padding:88px 24px 120px;max-width:640px;margin:0 auto}
     .quatre .croix{width:58px;height:106px;margin-bottom:46px}
     .quatre h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:46px;letter-spacing:.02em;color:var(--parchemin);margin:0 0 26px}
-    .quatre .q-desc{font-size:16px;line-height:1.75;color:rgba(255,255,255,.6);margin:0 auto 44px;max-width:520px}
+    .quatre .q-desc{font-size:calc(16px*var(--lvz,1));line-height:1.75;color:rgba(255,255,255,.6);margin:0 auto 44px;max-width:520px}
     .q-lien{font-family:'Cormorant Garamond',serif;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--or);text-decoration:none;padding-bottom:3px;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
     .q-lien:hover{color:#fff;border-color:var(--or)}
     @media(max-width:720px){.quatre{padding-top:56px}.quatre h1{font-size:36px}}
@@ -1704,6 +1708,52 @@ function poseVersSeraphin(livre) {
     else console.warn('⚠ bible-seraphin.json absent : la page Bible n’ouvrira que la Chérubin');
   }
 
+  /* ── LES NOTES DE BAS DE PAGE ──
+     Comme dans une Bible d'étude imprimée : des notes doctrinales et
+     spirituelles, rattachées à un verset. Elles sont écrites en texte simple
+     dans contenu/notes/<livre>.json (un objet « chapitre:verset » → note,
+     *italique* réservé aux mots grecs, hébreux, araméens ou latins
+     expliqués) et valent pour les DEUX traductions : une note tient au
+     verset, jamais aux mots d'une traduction, si bien qu'un seul fichier par
+     livre sert la Chérubin et la Séraphin. Il est rangé avec la Chérubin
+     (/bible-data/notes/<livre>.json), donc l'empreinte de la Bible, qui
+     renouvelle le cache de l'appareil, change avec elles. La fabrication
+     s'arrête si une note vise un verset qui n'existe pas dans l'une des deux
+     Bibles : une note orpheline ne se montrerait jamais. */
+  {
+    const DOSN = CONTENU + 'notes/';
+    if (fs.existsSync(DOSN)) {
+      const ligneN = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+      const sert = JSON.parse(fs.readFileSync(CONTENU + 'bible.json', 'utf8'));
+      const srcS = [CONTENU + 'bible-seraphin.json', 'bible-seraphin.json'].find(p => fs.existsSync(p));
+      const sertS = srcS ? JSON.parse(fs.readFileSync(srcS, 'utf8')) : null;
+      const versets = (bible, slug) => {
+        const l = bible && bible.data.find(x => x.slug === slug);
+        const o = new Set();
+        if (l) for (const c of l.chapitres) for (const v of c.versets) o.add(c.n + ':' + v.v);
+        return o;
+      };
+      fs.mkdirSync(`${OUT}/bible-data/notes`, { recursive: true });
+      let nbN = 0, nbL = 0;
+      for (const f of fs.readdirSync(DOSN).sort()) {
+        if (!/\.json$/.test(f)) continue;
+        const slug = f.replace(/\.json$/, '');
+        const notes = JSON.parse(fs.readFileSync(DOSN + f, 'utf8'));
+        const vC = versets(sert, slug), vS = sertS ? versets(sertS, slug) : null;
+        const out = {};
+        for (const [ref, txt] of Object.entries(notes)) {
+          if (!vC.has(ref) || (vS && !vS.has(ref))) throw new Error('notes/' + f + ' : « ' + ref + ' » n’existe pas dans les deux Bibles');
+          out[ref] = ligneN(String(txt).trim());
+          nbN++;
+        }
+        fs.writeFileSync(`${OUT}/bible-data/notes/${slug}.json`, JSON.stringify(out));
+        nbL++;
+      }
+      console.log('Notes de bas de page : ' + nbN + ' notes dans ' + nbL + ' livres');
+    }
+  }
+
   /* ── LES INTRODUCTIONS DES LIVRES ──
      Comme dans une Bible d'étude imprimée, chaque livre a son introduction,
      et chaque grand ensemble de plusieurs livres (le Pentateuque, les
@@ -1763,6 +1813,16 @@ function poseVersSeraphin(livre) {
       const g = idx.groupes.find(x => x.test === test);
       fs.writeFileSync(`${OUT}/bible-data/introductions/testament-${cle}.json`,
         JSON.stringify({ nom, suite: g ? { nom: g.nom, adresse: nomFichier(g.nom) } : null, html: enHTML(fs.readFileSync(f, 'utf8')) }));
+    }
+    /* la présentation de chaque traduction (presentations/cherubin.md,
+       seraphin.md), ouverte par le « ? » du menu de la traduction : même
+       écriture que les introductions, dans son propre dossier publié
+       (/bible-data/presentations/), que l'empreinte de la Bible couvre */
+    fs.mkdirSync(`${OUT}/bible-data/presentations`, { recursive: true });
+    for (const k of ['cherubin', 'seraphin']) {
+      const f = CONTENU + 'presentations/' + k + '.md';
+      if (!fs.existsSync(f)) throw new Error('la présentation de la traduction « ' + k + ' » manque (' + f + ')');
+      fs.writeFileSync(`${OUT}/bible-data/presentations/${k}.json`, JSON.stringify({ html: enHTML(fs.readFileSync(f, 'utf8')) }));
     }
     console.log('Introductions de la Bible : ' + nb + ' livres, ' + ng + ' ensembles');
   }

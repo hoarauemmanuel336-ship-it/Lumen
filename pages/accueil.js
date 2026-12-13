@@ -361,6 +361,7 @@
   }
   function ouvreLecture(l) {
     var f = fenLecture(), r = convRef(l.type, l.ref), c = f.querySelector('.lect-corps');
+    f.classList.remove('grand');
     f.querySelector('.lect-sur').textContent = nomLecture(l.type);
     /* en titre, le livre et le chapitre, comme dans la Bible du site ; les
        versets lus dessous, en petit */
@@ -411,6 +412,7 @@
   };
   function ouvrePriere(pascal) {
     var p = PRIERES[pascal ? 'regina' : 'angelus'], f = fenLecture(), c = f.querySelector('.lect-corps');
+    f.classList.remove('grand');
     f.querySelector('.lect-sur').textContent = 'Prière';
     f.querySelector('.lect-titre').textContent = p.titre;
     f.querySelector('.lect-vv').textContent = 'matin, midi et soir';
@@ -978,6 +980,10 @@
     var k = b.getAttribute('data-ex'), e = MOTS[k], j = jour(VU);
     if (!e) return;
     var f = fenLecture(), c = f.querySelector('.lect-corps');
+    /* la taille de la fenêtre suit le bloc d'où l'on vient (habillage/accueil.css) :
+       grande depuis « Aujourd'hui dans l'Église » et depuis « Prière des heures »,
+       sauf l'office du moment ; normale ailleurs (l'Angélus, lui, reste à 110 %) */
+    f.classList.toggle('grand', !!b.closest('.lit-vie') || (!!b.closest('.lit-heure') && k !== 'office'));
     f.querySelector('.lect-sur').textContent = 'En quelques mots';
     f.querySelector('.lect-titre').textContent = typo(k.indexOf('rang:') === 0 ? k.slice(5) : (TITRES_MOTS[k] || b.textContent));
     f.querySelector('.lect-vv').textContent = '';
@@ -1102,7 +1108,7 @@
     h += bloc(auj ? 'Aujourd’hui dans l’Église' : 'Ce jour-là dans l’Église', viePratique(d, j, auj).map(function (x) {
       var k = cleVie(x);
       return k ? '<p class="lit-pt">' + exBtn(esc(typo(x)), k) + '</p>' : '<p class="lit-pt">' + esc(typo(x)) + '</p>';
-    }).join('') + (intent ? '<p class="lit-pt">' + exBtn('Intention du pape', 'intention') + ' pour ' + esc(MOIS[d.getMonth()]) + NB + ': «' + NB + esc(typo(intent[0])) + NB + '»</p>' : ''));
+    }).join('') + (intent ? '<p class="lit-pt">' + exBtn('Intention du pape', 'intention') + ' pour ' + esc(MOIS[d.getMonth()]) + NB + ': «' + NB + esc(typo(intent[0])) + NB + '»</p>' : ''), 'lit-vie');
     /* un autre jour : l'heure présente n'a pas de sens, la page des
        offices s'ouvre sur ce jour-là */
     var hh = heure(j);

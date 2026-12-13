@@ -88,7 +88,7 @@ a.b-r:hover b,.b-r:hover b,.b-r.kact b{color:var(--or-pale)}
 @media print{
   body{background:#fff;color:#000}
   .barre,nav.menu,.ctx,.hero,#sel-barre,.b-ov,#note-voile,#auth-voile,
-  #bacct-voile,#cat-voile,#conf-voile,#menu-flot,.nt-menu,.nz-tri,.notes-btn,.notes-rech,.surl-oter,footer,.ch-nav{display:none!important}
+  #nd-voile,.ch-texte .nd,#bacct-voile,#cat-voile,#conf-voile,#menu-flot,.nt-menu,.nz-tri,.notes-btn,.notes-rech,.surl-oter,footer,.ch-nav{display:none!important}
   .notes-cat{position:static!important;background:none!important}
   .wrap{padding-bottom:0!important}
   .vst,.vn,.ch-titre,.livre-titre,h1,h2{color:#000}
@@ -536,6 +536,17 @@ input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit
      une fonction. Le drapeau est posé ici, avant le premier affichage, pour
      qu'aucune barre n'apparaisse une fraction de seconde. -->
 <script>try{if(/[?&]p=1(&|$)/.test(location.search)){document.documentElement.classList.add('panneau');
+/* ── LE TIROIR MONTRE LA BIBLE À 115 %, QUELLE QUE SOIT LA PAGE HÔTE ──
+   Le cadre n'a que 640 px : la règle « page assez large » de bible.css ne s'y
+   applique pas. Le zoom se pose donc ici, d'après la page qui l'ouvre, et il
+   se divise par le zoom de cette page (l'accueil est à 110 %, les autres à
+   100 %), pour que le texte arrive à 115 % à l'écran. Un niveau plus bas que
+   la page Bible en plein écran (133 %) : dans un volet étroit, un zoom égal
+   ferait des lignes de huit mots (Emmanuel : « tu peux pas mettre le même
+   niveau de zoom dans une fenêtre et en plein écran »). Pas de zoom sur
+   téléphone ni sur un écran tactile. */
+try{var P=window.parent,hz=parseFloat(getComputedStyle(P.document.documentElement).zoom)||1;
+if(P!==window&&!matchMedia('(pointer:coarse)').matches&&P.innerWidth>720)document.documentElement.style.zoom=String(1.15/hz);}catch(e){}
 /* la même page sous deux adresses : on demande aux moteurs de n'en retenir
    qu'une, sinon le tiroir ferait doublon avec la page dans les résultats */
 var m=document.createElement('meta');m.name='robots';m.content='noindex';document.head.appendChild(m);
@@ -592,7 +603,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         <span class="sb-btn sb-ic" id="sb-copier" role="button" tabindex="0" aria-label="Copier" title="Copier"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="1"/><path d="M15.5 8.5V5.5a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h3"/></svg></span>
         <span class="sb-btn" id="sb-surligner" role="button" tabindex="0">Surligner</span>
         <span class="sb-btn" id="sb-note" role="button" tabindex="0">Prendre une note</span>
-        <span class="sb-btn" id="sb-vider" role="button" tabindex="0">Tout effacer</span>
       </div>
       <div class="sb-surl" id="sb-surl">
         <input type="color" id="sb-cercle" value="#ffe600" title="Couleur libre">
@@ -697,6 +707,18 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     </div>
   </div>
 
+  <div id="nd-voile">
+    <div class="nd-boite" role="dialog" aria-modal="true" aria-label="Note de la Bible">
+      <div class="nd-tete">
+        <span class="nd-ia" id="nd-ia" role="button" tabindex="0" aria-label="Demander à l’IA" title="Demander à l’IA"></span>
+        <span class="nd-x" id="nd-x" role="button" tabindex="0" aria-label="Fermer">&#215;</span>
+      </div>
+      <div class="nd-ref" id="nd-ref"></div>
+      <div class="nd-verset" id="nd-verset"></div>
+      <div class="nd-texte" id="nd-texte"></div>
+    </div>
+  </div>
+
   <div id="auth-voile">
     <div class="ab-boite" role="dialog" aria-modal="true" aria-label="Compte">
       <div class="ab-titre">Compte</div>
@@ -752,6 +774,35 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     if (e.target !== b && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
     e.preventDefault(); b.click();
   });
+  /* ── LES FLÈCHES GAUCHE ET DROITE ──
+     Dans un chapitre (et sur l'introduction d'un livre), la flèche gauche
+     ouvre ce qui précède et la flèche droite ce qui suit : ce sont les deux
+     liens du bas de la page, que la touche suit donc exactement (le chapitre
+     d'avant, ou l'introduction avant le chapitre 1 ; le chapitre d'après, et
+     rien après le dernier). La touche laisse sa place au clavier partout où
+     la flèche a son sens propre : un champ de texte, une fenêtre ouverte, un
+     menu, la sélection du texte avec Maj, un raccourci du navigateur avec
+     Ctrl, Alt ou Cmd (retour arrière du navigateur compris). */
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+    var t = e.target;
+    if (t && (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable)) return;
+    if (t && t.closest && t.closest('[role="menu"],[role="listbox"],[role="tablist"],[role="slider"]')) return;
+    if (document.querySelector('[id$="-voile"].ouvert,.b-ov.ouvert,.trad-menu.ouvert,#lv-frag-pop.ouvert,#menu-flot.ouvert,#qa-panneau.on')) return;
+    var v = document.getElementById('vue');
+    if (!v) return;
+    var enChapitre = !!(v._ctx && v.querySelector('.ch-texte'));
+    var enIntro = /^#[^\/]+\/intro$/.test(location.hash) && !!infoLivre(location.hash.slice(1).split('/')[0]);
+    if (!enChapitre && !enIntro) return;
+    var liens = v.querySelectorAll('.ch-nav a');
+    if (!liens.length) return;
+    var l = liens[e.key === 'ArrowLeft' ? 0 : liens.length - 1];
+    if (!l || l.classList.contains('vide') || !l.getAttribute('href')) return;
+    e.preventDefault();
+    window.scrollTo(0, 0);
+    l.click();
+  });
   var hero = document.getElementById('hero');
   var IDX = null, ORDRE = {};
   /* ═══ LES DEUX TRADUCTIONS ═══
@@ -763,8 +814,9 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      Les deux Bibles ont une seule et même grille de versets : mêmes livres,
      mêmes slugs, mêmes chapitres, mêmes numéros, mêmes titres de section. Un
      seul index suffit donc aux deux, et les signets, les notes, les
-     surlignages et les sélections, qui désignent un verset par son livre, son
-     chapitre et son numéro, valent de part et d'autre sans rien changer.
+     surlignages et les sélections désignent un verset par son livre, son
+     chapitre et son numéro. Les signets, les notes et les surlignages restent
+     pourtant propres à la traduction où ils ont été posés (voir cleV).
      Le choix est gardé PAR APPAREIL, comme la taille du texte et la barre
      repliée, et le panneau latéral des autres pages le retrouve tout seul :
      il affiche cette page-ci dans son tiroir. */
@@ -832,7 +884,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   function estTech(id, nom){ return id === 'lv-' + nom || id === '__' + nom + '__'; }
   function cloudSet(n){
     if (!UID || !db) return;
-    cloudDoc(n.id).set({ d: n.d, m: n.m || n.d, t: n.t, ti: n.ti || '', refs: n.refs || [], c: n.c || '' })
+    cloudDoc(n.id).set({ d: n.d, m: n.m || n.d, t: n.t, ti: n.ti || '', refs: n.refs || [], c: n.c || '', tr: tradNote(n) })
       .catch(function(e){ console.warn('sync note', e); });
   }
   function cloudDel(id){
@@ -1174,7 +1226,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   document.getElementById('brech-res').addEventListener('click', function(e){ if (e.target.closest && e.target.closest('#brech-go')) brechVa(); });
   (function(){
     var TZ=[0.85,0.925,1,1.08,1.16,1.25,1.35,1.5];
-    function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
+    /* dans le tiroir Bible, la largeur qui compte est celle de la page qui l'ouvre :
+       le cadre n'a que 640 px et se prendrait pour un téléphone */
+    function hoteEtroit(){try{var w=window.parent!==window?window.parent:window;return w.matchMedia('(max-width:720px)').matches;}catch(e){return matchMedia('(max-width:720px)').matches;}}
+    function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||hoteEtroit()))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
     function tzLit(){var v=1;try{v=parseFloat(localStorage.getItem(tzCle())||localStorage.getItem('lv_taille'))||1;}catch(e){}return v;}
     function tzApplique(v){document.documentElement.style.setProperty('--lvz',v);var t=Math.round(v*100)+'\u00a0%';[].forEach.call(document.querySelectorAll('.ttx-val'),function(x){x.textContent=t;});}
     tzApplique(tzLit());
@@ -1268,7 +1323,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      mais il a les mêmes versets, et c'est le verset qui fait la place. */
   function ancreLecture(){
     var ctx = ctxCourant(); if (!ctx) return null;
-    var hb = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hbar'), 10) || 0;
+    var hb = (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hbar'), 10) || 0) * zp();
     var els = document.querySelectorAll('.ch-texte .vst');
     for (var i = 0; i < els.length; i++) {
       var r = els[i].getBoundingClientRect();
@@ -1315,14 +1370,15 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     function place(){
       if (!ic) return;
       var svg = ic.querySelector('svg') || ic;
-      var r = svg.getBoundingClientRect(), w = m.offsetWidth, h = m.offsetHeight, ecart = 12;
+      var Z = zp();
+      var r = svg.getBoundingClientRect(), w = m.offsetWidth * Z, h = m.offsetHeight * Z, ecart = 12 * Z;
       var centre = r.left + r.width / 2;
-      var g = Math.max(10, Math.min(centre - 26, window.innerWidth - w - 10));
+      var g = Math.max(10 * Z, Math.min(centre - 26 * Z, window.innerWidth - w - 10 * Z));
       var haut = r.bottom + ecart, dessus = false;
-      if (haut + h > window.innerHeight - 10 && r.top - h - ecart > 10) { haut = r.top - h - ecart; dessus = true; }
+      if (haut + h > window.innerHeight - 10 * Z && r.top - h - ecart > 10 * Z) { haut = r.top - h - ecart; dessus = true; }
       m.classList.toggle('tm-dessus', dessus);
-      m.style.left = Math.round(g) + 'px'; m.style.top = Math.round(haut) + 'px';
-      m.style.setProperty('--pointe', Math.round(centre - g) + 'px');
+      m.style.left = Math.round(g / Z) + 'px'; m.style.top = Math.round(haut / Z) + 'px';
+      m.style.setProperty('--pointe', Math.round((centre - g) / Z) + 'px');
     }
     function ouvre(el){ ic = el; rend(); m.classList.add('ouvert'); ic.setAttribute('aria-expanded', 'true'); place(); }
     function ferme(){ m.classList.remove('ouvert'); if (ic) ic.setAttribute('aria-expanded', 'false'); }
@@ -1362,20 +1418,25 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         h += '<span class="tm-o' + (on ? ' on' : '') + '" data-v="' + esc(o.value) + '" role="menuitemradio" aria-checked="' + on + '" tabindex="0">'
            + '<span>' + esc(o.textContent) + '</span><i class="coche-trait" aria-hidden="true"></i></span>';
       }
+      /* « + » devant ce qui crée : la catégorie se crée ici, sans quitter la
+         note (Emmanuel : on la classait dans une catégorie existante, sans pouvoir en créer) */
+      h += '<span class="tm-o tm-nouv" data-nouv="1" role="menuitem" tabindex="0"><span>+ Nouvelle cat\u00e9gorie</span></span>';
       m.innerHTML = h;
     }
     function ouvre(){
       rend(); m.classList.add('ouvert');
-      var r = boite.getBoundingClientRect();
-      m.style.minWidth = Math.round(r.width) + 'px';
-      m.style.left = Math.round(Math.max(10, Math.min(r.right - m.offsetWidth, window.innerWidth - m.offsetWidth - 10))) + 'px';
-      m.style.top = Math.round(r.bottom + 8) + 'px';
+      var Z = zp(), r = boite.getBoundingClientRect();
+      m.style.minWidth = Math.round(r.width / Z) + 'px';
+      var w = m.offsetWidth * Z;
+      m.style.left = Math.round(Math.max(10 * Z, Math.min(r.right - w, window.innerWidth - w - 10 * Z)) / Z) + 'px';
+      m.style.top = Math.round((r.bottom + 8 * Z) / Z) + 'px';
     }
     function ferme(){ m.classList.remove('ouvert'); }
     boite.addEventListener('click', function(e){ e.stopPropagation(); m.classList.contains('ouvert') ? ferme() : ouvre(); });
     boite.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.preventDefault(); ouvre(); var f = m.querySelector('.tm-o'); if (f) f.focus(); } });
     m.addEventListener('click', function(e){
       var o = e.target.closest('.tm-o'); if (!o) return;
+      if (o.getAttribute('data-nouv')) { e.stopPropagation(); ferme(); ouvreCat({ mode: 'new', depuisNote: true }); return; }
       e.stopPropagation(); sel.value = o.getAttribute('data-v');
       sel.dispatchEvent(new Event('change', { bubbles: true })); ferme(); boite.focus();
     });
@@ -1391,7 +1452,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      l'onglet Bible) et dans la barre du haut du site (fabrication/build-bi.js).
      Mêmes noms et abréviations, même tolérance aux fautes, mêmes façons
      d'écrire plusieurs références, même ligne d'aide, même résultat unique
-     qui sélectionne tous les versets (Emmanuel : « c'est censé être la même
+     qui sélectionne tous les versets, un chapitre entier restant sans mise en
+     évidence (Emmanuel : « c'est censé être la même
      chose, le même fonctionnement »). */
   var ALIAS = {
     'genese':['gn','gen'],'exode':['ex','exo'],'levitique':['lv','lev'],'nombres':['nb','nbr','num'],'deuteronome':['dt','deut'],
@@ -1580,6 +1642,25 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   var SEL = [];
   try { SEL = JSON.parse(localStorage.getItem('lv_bible_sel') || '[]'); } catch(e) { SEL = []; }
   function sauveSel(){ try { localStorage.setItem('lv_bible_sel', JSON.stringify(SEL)); } catch(e){} }
+  /* ── SURLIGNAGES ET NOTES PROPRES À CHAQUE TRADUCTION (Emmanuel : « que ça
+     reste propre à la Bible sur laquelle on choisit ») ──
+     Un surlignage ou une note posé dans la Chérubin n'existe pas dans la
+     Séraphin, et inversement. Même règle que les signets : les clés de la
+     Chérubin n'ont pas de préfixe, celles de la Séraphin portent le leur ; ce
+     qui ne dit rien de sa traduction (posé avant cette règle) est rangé avec
+     la Chérubin, la traduction ouverte par défaut. */
+  function cleV(slug, ch, v, t){
+    t = t || TRAD;
+    return (t === 'cherubin' ? '' : t + ':') + slug + '|' + ch + '|' + v;
+  }
+  function lisCleV(k){
+    var t = 'cherubin', i = String(k).indexOf(':');
+    if (i > 0 && TRADS[k.slice(0, i)]) { t = k.slice(0, i); k = k.slice(i + 1); }
+    var p = String(k).split('|');
+    return { t: t, slug: p[0], ch: parseInt(p[1], 10), v: parseInt(p[2], 10) };
+  }
+  function tradNote(n){ return (n && n.tr && TRADS[n.tr]) ? n.tr : 'cherubin'; }
+  function notesTrad(){ return NOTES.filter(function(n){ return tradNote(n) === TRAD; }); }
   /* Surlignage par verset : onze couleurs et une couleur libre, synchronisé au
      compte. */
   var SURL = {}, SURL_M = 0, SURL_T = {}, SURL_P = {};
@@ -1628,7 +1709,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     if (!ctx) return;
     spans.forEach(function(sp){
       var v = parseInt(sp.id.replace('va-', ''), 10);
-      var k = ctx.slug + '|' + ctx.ch + '|' + v;
+      var k = cleV(ctx.slug, ctx.ch, v);
       var c = (SURL[k] != null) ? surlCouleur(SURL[k]) : null;
       if (c) {
         /* La couleur passe par deux variables CSS : le fond (--vc) et celui du
@@ -1661,9 +1742,15 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     for (var i = 0; i < SEL.length; i++) if (SEL[i].s === slug && SEL[i].c === ch && SEL[i].v === v) return i;
     return -1;
   }
+  /* Un chapitre choisi entier (« t », sans mise en évidence) ne montre aucun
+     verset choisi : toucher l'un de ses versets le remplace par ce seul verset,
+     au lieu de retirer en silence un verset invisible. */
   function basculeSel(slug, ch, v){
     var i = selIdx(slug, ch, v);
-    if (i >= 0) SEL.splice(i, 1); else SEL.push({ s: slug, c: ch, v: v });
+    if (i >= 0 && SEL[i].t) {
+      SEL = SEL.filter(function(x){ return !(x.t && x.s === slug && x.c === ch); });
+      SEL.push({ s: slug, c: ch, v: v });
+    } else if (i >= 0) SEL.splice(i, 1); else SEL.push({ s: slug, c: ch, v: v });
     sauveSel(); majPlateau();
   }
   function groupes(liste){
@@ -1673,8 +1760,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var gs = [];
     l.forEach(function(x){
       var d = gs[gs.length - 1];
-      if (d && d.slug === x.s && d.ch === x.c && x.v === d.v2 + 1) d.v2 = x.v;
-      else gs.push({ slug: x.s, ch: x.c, v1: x.v, v2: x.v });
+      if (d && d.slug === x.s && d.ch === x.c && x.v === d.v2 + 1 && !d.t === !x.t) d.v2 = x.v;
+      else { var g = { slug: x.s, ch: x.c, v1: x.v, v2: x.v }; if (x.t) g.t = 1; gs.push(g); }
     });
     return gs;
   }
@@ -1682,6 +1769,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var inf = infoLivre(g.slug);
     var ps = (g.slug === 'psaumes');
     var nom = ps ? 'Psaume' : (inf ? inf.nom : g.slug);
+    if (g.t) return nom + ' ' + g.ch;   // chapitre entier : « Jean 3 », sans la suite des versets
     var base = (inf && inf.nch === 1) ? nom + ' ' : nom + ' ' + g.ch + ':';
     return base + g.v1 + (g.v2 > g.v1 ? '-' + g.v2 : '');
   }
@@ -1770,7 +1858,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     if (!ctx) return;
     spans.forEach(function(sp){
       var v = parseInt(sp.id.replace('va-', ''), 10);
-      var on = selIdx(ctx.slug, ctx.ch, v) >= 0;
+      var i = selIdx(ctx.slug, ctx.ch, v);
+      var on = i >= 0 && !SEL[i].t;   // un chapitre entier (« t ») n'est pas mis en évidence
       sp.classList.toggle('sel', on);
       if (!on) sp.classList.remove('cible');
     });
@@ -1812,11 +1901,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var chip = e.target.closest('.sb-chip');
     if (chip) {
       var g2 = gs[parseInt(chip.dataset.g, 10)];
-      poseHash('#' + g2.slug + '/' + g2.ch + '/' + g2.v1);
+      poseHash('#' + g2.slug + '/' + g2.ch + (g2.t ? '' : '/' + g2.v1));
     }
-  });
-  document.getElementById('sb-vider').addEventListener('click', function(){
-    SEL = []; sauveSel(); majPlateau();
   });
   var SB_IC_COPIE = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="1"/><path d="M15.5 8.5V5.5a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h3"/></svg>';
   var SB_IC_FAIT = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
@@ -1981,7 +2067,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       var c = catParId(catEnCours.id);
       if (c) c.nom = nom;
     } else {
-      CATS.push({ id: 'c' + Date.now(), nom: nom, parent: catEnCours.mode === 'sub' ? catEnCours.parent : '' });
+      var nouv = { id: 'c' + Date.now(), nom: nom, parent: catEnCours.mode === 'sub' ? catEnCours.parent : '' };
+      CATS.push(nouv);
+      /* créée depuis la fiche d'une note : la note la prend aussitôt */
+      if (catEnCours.depuisNote && noteEnCours) document.getElementById('nb-cat').innerHTML = optionsCats(nouv.id);
     }
     sauveCats(); fermeCat();
     if (location.hash === '#notes') vueNotes();
@@ -1992,13 +2081,13 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   /* « Retirer » (la croix de la palette) ne paraît que si un des versets
      choisis est déjà surligné : sinon il n'y a rien à retirer */
   document.getElementById('sb-surligner').addEventListener('click', function(){
-    var deja = SEL.some(function(x){ return !!SURL[x.s + '|' + x.c + '|' + x.v]; });
+    var deja = SEL.some(function(x){ return !!SURL[cleV(x.s, x.c, x.v)]; });
     document.getElementById('sb-oter').style.display = deja ? '' : 'none';
     document.getElementById('sb-surl').classList.toggle('ouvert');
     planifieHauteur();
   });
   function appliqueSurl(hex){
-    SEL.forEach(function(x){ SURL[x.s + '|' + x.c + '|' + x.v] = hex; });
+    SEL.forEach(function(x){ SURL[cleV(x.s, x.c, x.v)] = hex; });
     sauveSurl(); marqueSurl(); fermePalette();
   }
   /* Pendant le choix d'une couleur, la barre ne montre que la palette ; une
@@ -2012,7 +2101,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var pa = e.target.closest ? e.target.closest('.sb-past') : null;
     if (pa) { appliqueSurl(pa.getAttribute('data-suc')); return; }
     if (e.target.closest && e.target.closest('#sb-oter')) {
-      SEL.forEach(function(x){ delete SURL[x.s + '|' + x.c + '|' + x.v]; });
+      SEL.forEach(function(x){ delete SURL[cleV(x.s, x.c, x.v)]; });
       sauveSurl(); marqueSurl(); fermePalette();
     }
   });
@@ -2118,7 +2207,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      style, .nt). Rejoué après chaque rendu de chapitre et après toute écriture
      ou suppression de note, comme les surlignages. */
   function notesDuVerset(ctx, v){
-    return NOTES.filter(function(n){
+    return notesTrad().filter(function(n){
       return (n.refs || []).some(function(g){ return g.slug === ctx.slug && g.ch === ctx.ch && g.v1 <= v && v <= g.v2; });
     });
   }
@@ -2143,9 +2232,11 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       sup.insertBefore(i, sup.firstChild);
       sup.classList.add('a-note');
     });
+    marqueNotesDoc();
   }
   /* Une seule note : elle s'ouvre sur place, sans quitter le chapitre.
-     Plusieurs : la page « Mes notes » s'ouvre DÉJÀ FILTRÉE sur ce verset, pour
+     Plusieurs : la page « Mes notes » s'ouvre DÉJÀ FILTRÉE sur ce verset, avec
+     seulement les notes de ce verset (pas celles des versets voisins), pour
      n'avoir à choisir qu'entre celles qui le concernent. */
   function ouvreNotesDe(pt){
     var ids = String(pt.getAttribute('data-nt') || '').split(',').filter(Boolean);
@@ -2156,6 +2247,115 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var f = pt.getAttribute('data-ref') || '';
     poseHash('#notes' + (f ? '/' + encodeURIComponent(f) : ''));
   }
+  /* ── LES NOTES DE LA BIBLE ──
+     Notes doctrinales et spirituelles, rattachées à un verset, qui valent pour
+     les deux traductions : un seul fichier par livre (/bible-data/notes/),
+     chargé avec le livre. Leur marque est une petite étoile crème collée à la fin du verset
+     (le filet sous le chiffre est celui des notes personnelles, « Mes
+     notes ») ; le toucher ouvre la note en pleine page, sans cadre. Un livre
+     sans fichier de notes, ou qui n'arrive pas, se lit simplement sans
+     marque. */
+  var NDOC = {}, NDOCD = {};
+  function notesDoc(slug){
+    if (!NDOC[slug]) {
+      NDOC[slug] = charge('/bible-data/notes/' + slug + '.json').then(function(d){ NDOCD[slug] = d || {}; return NDOCD[slug]; })
+        .catch(function(){ delete NDOC[slug]; return {}; });
+    }
+    return NDOC[slug];
+  }
+  /* rejoué après chaque rendu de chapitre et chaque réécriture de verset
+     (surlignage), avec les marques des notes personnelles */
+  function marqueNotesDoc(){
+    var ctx = ctxCourant(); if (!ctx) return;
+    var d = NDOCD[ctx.slug]; if (!d) return;
+    document.querySelectorAll('.ch-texte .vst').forEach(function(sp){
+      var old = sp.querySelector('.nd');
+      var v = parseInt(sp.id.replace('va-', ''), 10);
+      var a = !!d[ctx.ch + ':' + v];
+      /* déjà posée : on n'y touche pas (chaque rejeu découpait le texte final) */
+      if (old && a) return;
+      if (old) old.parentNode.removeChild(old);
+      if (!a) return;
+      var i = document.createElement('i');
+      i.className = 'nd';
+      i.setAttribute('role', 'button'); i.setAttribute('tabindex', '0');
+      i.setAttribute('data-v', v);
+      i.title = 'Voir la note de la Bible sur ce verset'; i.setAttribute('aria-label', i.title);
+      i.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); ouvreNoteDoc(i); } });
+      /* l'étoile se pose avant l'espace qui termine le verset (cet espace
+         lui appartient), à la fin de la dernière ligne pour les vers */
+      var fin = sp.classList.contains('po') ? (sp.querySelector('.li:last-child') || sp) : sp;
+      var dernier = fin.lastChild;
+      if (dernier && dernier.nodeType === 3 && /\s$/.test(dernier.nodeValue)) {
+        var t = dernier.nodeValue, coeur = t.replace(/\s+$/, '');
+        dernier.nodeValue = coeur;
+        fin.appendChild(i);
+        fin.appendChild(document.createTextNode(t.slice(coeur.length)));
+      } else fin.appendChild(i);
+    });
+  }
+  function ouvreNoteDoc(pt){
+    var ctx = ctxCourant(); if (!ctx) return;
+    var d = NDOCD[ctx.slug]; if (!d) return;
+    var v = parseInt(pt.getAttribute('data-v'), 10);
+    var html = d[ctx.ch + ':' + v]; if (!html) return;
+    document.getElementById('nd-ref').textContent = libelle({ slug: ctx.slug, ch: ctx.ch, v1: v, v2: v });
+    /* le verset, dans la traduction en cours */
+    var ve = document.getElementById('nd-verset'), cite = '';
+    var liv = CACHE[ctx.slug];
+    if (liv) for (var i = 0; i < liv.chapitres.length; i++) if (liv.chapitres[i].n === ctx.ch) {
+      liv.chapitres[i].versets.forEach(function(x){ if (x.v === v) cite = String(x.t).replace(/\u2060\d+[a-z]*\u2060/g, '').replace(/\u2060/g, '').replace(/\n/g, ' '); });
+    }
+    ve.textContent = cite ? '\u00ab\u00a0' + cite + '\u00a0\u00bb' : '';
+    ve.style.display = cite ? '' : 'none';
+    document.getElementById('nd-texte').innerHTML = html;
+    var vo = document.getElementById('nd-voile');
+    vo._rendu = pt;
+    /* ce que l'IA recevra : la note, sa référence et le verset annoté */
+    vo._ia = { ref: libelle({ slug: ctx.slug, ch: ctx.ch, v1: v, v2: v }), verset: cite,
+      note: document.getElementById('nd-texte').innerText.replace(/\s+/g, ' ').trim() };
+    var bia = document.getElementById('nd-ia');
+    if (window.LVQuestion) bia.innerHTML = window.LVQuestion.icones.ia;
+    bia.style.display = window.LVQuestion ? '' : 'none';
+    vo.classList.add('ouvert'); vo.scrollTop = 0;
+    document.body.style.overflow = 'hidden';
+    document.getElementById('nd-x').focus();
+  }
+  /* se ferme par la croix, Échap, le fond de page ou un changement d'adresse (retour du navigateur) */
+  function fermeNoteDoc(){
+    var vo = document.getElementById('nd-voile');
+    if (!vo.classList.contains('ouvert')) return false;
+    vo.classList.remove('ouvert');
+    document.body.style.overflow = '';
+    /* le lecteur au clavier retrouve sa place dans le chapitre */
+    if (vo._rendu && document.contains(vo._rendu)) vo._rendu.focus();
+    vo._rendu = null;
+    return true;
+  }
+  actifId('nd-x', fermeNoteDoc);
+  /* « Demander à l'IA » sur une note de la Bible (celle du site, pas une note
+     personnelle) : la note part au panneau de question comme un passage
+     sélectionné, avec le verset annoté pour contexte. La fiche reste ouverte,
+     le panneau se pose par-dessus, à droite. */
+  actifId('nd-ia', function(){
+    var vo = document.getElementById('nd-voile'), d = vo._ia;
+    if (!d || !d.note || !window.LVQuestion) return;
+    window.LVQuestion.ouvre({
+      texte: d.note,
+      source: 'Note de la Bible, ' + d.ref,
+      espece: 'une note de la Bible du site, sur ' + d.ref,
+      contexte: d.verset ? 'Verset annoté (' + d.ref + ', ' + TRADS[TRAD].nom + ') : ' + d.verset : ''
+    });
+  });
+  /* la croix et « Demander à l'IA » sont les seuls éléments qui prennent le
+     focus dans la fiche : Tab passe de l'un à l'autre sans sortir */
+  document.getElementById('nd-voile').addEventListener('keydown', function(e){
+    if (e.key !== 'Tab') return;
+    e.preventDefault();
+    var ia = document.getElementById('nd-ia'), x = document.getElementById('nd-x');
+    var cible = (ia.style.display === 'none') ? x : (document.activeElement === x ? ia : x);
+    cible.focus();
+  });
   function marqueSurlF(){
     var ctx = ctxCourant(); if (!ctx) return;
     var vm = verseTextMap(); if (!vm) return;
@@ -2163,7 +2363,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     document.querySelectorAll('.ch-texte .vst').forEach(function(sp){
       var v = parseInt(sp.id.replace('va-', ''), 10);
       var txt = vm[v]; if (txt == null) return;
-      var key = ctx.slug + '|' + ctx.ch + '|' + v;
+      var key = cleV(ctx.slug, ctx.ch, v);
       var inner = corpsVerset(v, txt, recaleFrags(SURLF[key], txt).ok, cm[v], sp.classList.contains('po'));
       /* on compare avec ce que l'on a soi-même écrit la dernière fois : le
          navigateur réécrit les espaces insécables en « &nbsp; », et comparer
@@ -2232,12 +2432,12 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     document.getElementById('lvp-oter').style.display = fragDejaSurligne() ? '' : 'none';
     pop.classList.add('ouvert'); pop.setAttribute('aria-hidden', 'false');
     var rc = rect.getBoundingClientRect ? rect.getBoundingClientRect() : rect;
-    var pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var Z = zp(), pw = pop.offsetWidth * Z, ph = pop.offsetHeight * Z;
     var cw = document.documentElement.clientWidth;
     var left = window.scrollX + rc.left + rc.width / 2 - pw / 2;
-    left = Math.max(8, Math.min(left, window.scrollX + cw - pw - 8));
-    var top = (rc.top - ph - 10 < 0) ? (window.scrollY + rc.bottom + 10) : (window.scrollY + rc.top - ph - 10);
-    pop.style.left = left + 'px'; pop.style.top = top + 'px';
+    left = Math.max(8 * Z, Math.min(left, window.scrollX + cw - pw - 8 * Z));
+    var top = (rc.top - ph - 10 * Z < 0) ? (window.scrollY + rc.bottom + 10 * Z) : (window.scrollY + rc.top - ph - 10 * Z);
+    pop.style.left = (left / Z) + 'px'; pop.style.top = (top / Z) + 'px';
   }
   function capterSelection(){
     var ctx = ctxCourant(); if (!ctx) { fermeFragPop(); return; }
@@ -2256,7 +2456,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       if (sp.contains(r.startContainer)) a = vOffset(sp, r.startContainer, r.startOffset);
       if (sp.contains(r.endContainer)) b = vOffset(sp, r.endContainer, r.endOffset);
       a = Math.max(0, Math.min(a, len)); b = Math.max(0, Math.min(b, len));
-      if (b > a) frags.push({ key: ctx.slug + '|' + ctx.ch + '|' + v, slug: ctx.slug, ch: ctx.ch, v: v, a: a, b: b, t: txt.slice(a, b) });
+      if (b > a) frags.push({ key: cleV(ctx.slug, ctx.ch, v), slug: ctx.slug, ch: ctx.ch, v: v, a: a, b: b, t: txt.slice(a, b) });
     });
     if (!frags.length) { fermeFragPop(); return; }
     pendingFrag = frags;
@@ -2387,11 +2587,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      Le verset s'ouvre sans la marque du verset visé (Emmanuel : « vu que
      c'est déjà surligné, ça doit juste aller sur le verset ») : cibleMuette
      porte l'adresse à ouvrir ainsi, vueLecture la consomme.
-     Un verset surligné d'un clic vaut dans les deux traductions : il s'ouvre
-     dans celle qui est choisie. Une portion surlignée à la souris appartient
-     à la traduction dont elle porte les mots : si ces mots manquent au texte
-     choisi et se trouvent dans l'autre, le verset s'ouvre dans l'autre, comme
-     un signet rouvre sa traduction. */
+     Les surlignages listés sont ceux de la traduction choisie : le verset
+     s'ouvre dans cette même traduction. */
   var cibleMuette = null;
   function texteVersetDe(d, ch, v){
     var t = '';
@@ -2409,28 +2606,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   }
   function allerSurlignage(el){
     var cible = '#' + el.getAttribute('data-snav');
-    var ouvre = function(k){
-      if (k && k !== TRAD) {
-        TRAD = k; CACHE = CACHES[k];
-        try { localStorage.setItem(TRAD_CLE, k); } catch(e) {}
-      }
-      cibleMuette = cible;
-      if (location.hash === cible) route(); else poseHash(cible);
-    };
-    var p = String(el.getAttribute('data-sfrag') || '').split('|');
-    if (p.length < 5) { ouvre(null); return; }
-    var slug = p[0], ch = parseInt(p[1], 10), v = parseInt(p[2], 10);
-    var fa = parseInt(p[3], 10), fb = parseInt(p[4], 10);
-    var fr = (SURLF[slug + '|' + ch + '|' + v] || []).filter(function(f){ return f.a === fa && f.b === fb; })[0];
-    var mots = fr && fr.t;
-    if (!mots) { ouvre(null); return; }
-    var ordre = [TRAD].concat(Object.keys(TRADS).filter(function(k){ return k !== TRAD; }));
-    (function essaie(i){
-      if (i >= ordre.length) { ouvre(null); return; }
-      livreDataTrad(slug, ordre[i]).then(function(d){
-        if (texteVersetDe(d, ch, v).indexOf(mots) >= 0) ouvre(ordre[i]); else essaie(i + 1);
-      });
-    })(0);
+    cibleMuette = cible;
+    if (location.hash === cible) route(); else poseHash(cible);
   }
   function basculeSurlGroupe(el){
     var g = el.closest('.surl-groupe'); if (!g) return;
@@ -2442,13 +2619,13 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   function compteSurl(){
     var n = 0;
     Object.keys(SURLF).forEach(function(k){
-      var p = k.split('|');
-      if (ORDRE[p[0]] === undefined) return;
+      var p = lisCleV(k);
+      if (p.t !== TRAD || ORDRE[p.slug] === undefined) return;
       n += (SURLF[k] || []).length;
     });
     Object.keys(SURL).forEach(function(k){
-      var p = k.split('|');
-      if (ORDRE[p[0]] === undefined) return;
+      var p = lisCleV(k);
+      if (p.t !== TRAD || ORDRE[p.slug] === undefined) return;
       if (surlCouleur(SURL[k])) n++;
     });
     return n;
@@ -2459,14 +2636,16 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var f = norm(filtre || '');
     var items = [];
     Object.keys(SURLF).forEach(function(k){
-      var p = k.split('|'); var slug = p[0], ch = parseInt(p[1], 10), v = parseInt(p[2], 10);
+      var p = lisCleV(k); if (p.t !== TRAD) return;
+      var slug = p.slug, ch = p.ch, v = p.v;
       (SURLF[k] || []).forEach(function(fr){
         items.push({ slug: slug, ch: ch, v: v, hex: fr.hex, text: fr.t, frag: true, a: fr.a, b: fr.b });
       });
     });
     Object.keys(SURL).forEach(function(k){
       var c = surlCouleur(SURL[k]); if (!c) return;
-      var p = k.split('|'); items.push({ slug: p[0], ch: parseInt(p[1], 10), v: parseInt(p[2], 10), hex: c, text: null, frag: false });
+      var p = lisCleV(k); if (p.t !== TRAD) return;
+      items.push({ slug: p.slug, ch: p.ch, v: p.v, hex: c, text: null, frag: false });
     });
     /* données anciennes : un slug qui n'existe plus (ou une clé corrompue)
        ne doit pas faire disparaître les surlignages valides */
@@ -2550,6 +2729,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
        refermerait aussi la question que l'on vient de poser */
     if (document.getElementById('conf-voile').classList.contains('ouvert')) { fermeConf(); return; }
     if (fermePalette()) return;
+    if (fermeNoteDoc()) return;
     fermeNote(); fermeCat(); fermeAuth(); fermeOv('brech-voile'); fermeFragPop(); fermeMenu();
     document.getElementById('bacct-voile').classList.remove('ouvert');
   });
@@ -2564,7 +2744,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      attente reste ouverte. */
   window.lvFermeFenetres = function(){
     if (document.getElementById('conf-voile').classList.contains('ouvert')) return;
-    fermePalette(); fermeNote(); fermeCat(); fermeAuth(); fermeOv('brech-voile'); fermeFragPop(); fermeMenu();
+    fermePalette(); fermeNoteDoc(); fermeNote(); fermeCat(); fermeAuth(); fermeOv('brech-voile'); fermeFragPop(); fermeMenu();
     document.getElementById('bacct-voile').classList.remove('ouvert');
     if (typeof qaFerme === 'function' && document.documentElement.classList.contains('qa-ouvert')) qaFerme();
   };
@@ -2585,7 +2765,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
        pendant qu'on l'écrivait : le texte tapé n'est pas perdu, il devient une
        note nouvelle, sous un nouvel identifiant */
     if (!trouvee) {
-      var n = { id: String(Date.now()), d: noteEnCours.d || maintenant, m: maintenant, t: t, ti: ti, refs: noteEnCours.refs || [], c: document.getElementById('nb-cat').value };
+      var n = { id: String(Date.now()), d: noteEnCours.d || maintenant, m: maintenant, t: t, ti: ti, refs: noteEnCours.refs || [], c: document.getElementById('nb-cat').value, tr: noteEnCours.tr || TRAD };
       NOTES.unshift(n); cloudSet(n);
     }
     sauveNotes(); marqueNotes(); fermeNote(true);
@@ -2607,6 +2787,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      rendus et répond de façon fiable au doigt ; des écouteurs posés élément par
      élément mourraient à chaque rendu. */
   var filtreNotes = '';
+  /* le texte d'un filtre qui vise UN verset (« Jean 3:1 », venu du filet du
+     verset) : tant que le champ le porte tel quel, la liste ne garde que les
+     notes de ce verset ; dès qu'on tape autre chose, c'est une recherche de texte */
+  var filtreVerset = '';
   var filtreCat = '';
   /* classement des notes : « cat » (les catégories) ou « livre » (l'ordre de
      la Bible). Le choix est retenu sur l'appareil. */
@@ -2631,7 +2815,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   function oteSurlignage(code){
     var parts = String(code || '').split('|');
     var slug = parts[0], ch = parseInt(parts[1], 10), v = parseInt(parts[2], 10);
-    var key = slug + '|' + ch + '|' + v;
+    var key = cleV(slug, ch, v);
     if (parts.length >= 5) {
       var d = CACHE[slug], cho = null;
       if (d) for (var i = 0; i < d.chapitres.length; i++) if (d.chapitres[i].n === ch) { cho = d.chapitres[i]; break; }
@@ -2745,14 +2929,15 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     menuFlot.classList.add('ouvert');
     /* accroché au ruban : centré sous lui, sa petite pointe le touche */
     var ico = el.querySelector('svg') || el;
-    var r = ico.getBoundingClientRect(), m = menuFlot.getBoundingClientRect(), g = 10;
+    var Z = zp();
+    var r = ico.getBoundingClientRect(), m = menuFlot.getBoundingClientRect(), g = 10 * Z;
     var centre = r.left + r.width / 2;
-    var gauche = Math.max(10, Math.min(centre - m.width / 2, window.innerWidth - m.width - 10));
+    var gauche = Math.max(10 * Z, Math.min(centre - m.width / 2, window.innerWidth - m.width - 10 * Z));
     var haut = r.bottom + g;
-    if (haut + m.height > window.innerHeight - 10) { haut = Math.max(10, r.top - m.height - g); menuFlot.classList.add('mf-dessus'); }
-    menuFlot.style.left = Math.round(gauche) + 'px';
-    menuFlot.style.top = Math.round(haut) + 'px';
-    menuFlot.style.setProperty('--pointe', Math.round(centre - gauche) + 'px');
+    if (haut + m.height > window.innerHeight - 10 * Z) { haut = Math.max(10 * Z, r.top - m.height - g); menuFlot.classList.add('mf-dessus'); }
+    menuFlot.style.left = Math.round(gauche / Z) + 'px';
+    menuFlot.style.top = Math.round(haut / Z) + 'px';
+    menuFlot.style.setProperty('--pointe', Math.round((centre - gauche) / Z) + 'px');
   }
   /* un geste hors de la bulle la ferme ; la feuille, elle, se ferme par
      sa croix, Échap ou un toucher sur le voile */
@@ -2761,7 +2946,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   document.addEventListener('mousedown', function(e){ if (horsMenu(e.target)) fermeBulle(); }, true);
   window.addEventListener('scroll', function(){ if (menuFlot.classList.contains('ouvert')) fermeBulle(); }, true);
   window.addEventListener('resize', fermeBulle);
-  window.addEventListener('hashchange', fermeMenu);
+  window.addEventListener('hashchange', function(){ fermeMenu(); fermeNoteDoc(); });
 
   function supprimeNote(id){
     var n = NOTES.filter(function(x){ return x.id === id; })[0]; if (!n) return;
@@ -2854,8 +3039,13 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var rechActive = !!(actif && actif.id === 'notes-rech');
     var caret = rechActive ? actif.selectionStart : 0;
     var f = norm(filtre || '');
-    var liste = NOTES.filter(function(n){
+    var exact = !!filtre && filtre === filtreVerset;
+    var liste = notesTrad().filter(function(n){
       if (!f) return true;
+      if (exact) return (n.refs || []).some(function(g){
+        for (var v = g.v1; v <= g.v2; v++) if (libelle({ slug: g.slug, ch: g.ch, v1: v, v2: v }) === filtre) return true;
+        return false;
+      });
       if (norm(n.t).indexOf(f) >= 0 || norm(n.ti || '').indexOf(f) >= 0) return true;
       return (n.refs || []).some(function(g){ return norm(libelle(g)).indexOf(f) >= 0; });
     });
@@ -2884,7 +3074,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     }
 
     var resume = [];
-    if (NOTES.length) resume.push(pl(NOTES.length, 'note', 'notes'));
+    var nNotes = notesTrad().length;
+    if (nNotes) resume.push(pl(nNotes, 'note', 'notes'));
     if (CATS.length) resume.push(pl(CATS.length, 'cat\u00e9gorie', 'cat\u00e9gories'));
     if (nSurl) resume.push(pl(nSurl, 'surlignage', 'surlignages'));
 
@@ -2903,7 +3094,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
        + '</div>';
     if (!surlOn) {
       h += '<div class="nzm-outils"><textarea class="notes-rech champ-ligne" id="notes-rech" rows="1" placeholder="Rechercher dans les notes…">' + esc(filtre || '') + '</textarea>'
-         + (NOTES.length ? '<span class="nz-tri">'
+         + (nNotes ? '<span class="nz-tri">'
            + '<span class="nz-tri-o' + (triNotes !== 'livre' ? ' on' : '') + '" data-tri="cat" role="button" tabindex="0">Par catégorie</span>'
            + '<span class="nz-tri-o' + (triNotes === 'livre' ? ' on' : '') + '" data-tri="livre" role="button" tabindex="0">Par livre</span></span>' : '')
          + '</div>';
@@ -3008,7 +3199,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         }
       }
       if (!corps) {
-        corps = NOTES.length
+        corps = nNotes
           ? '<div class="notes-vide"><div class="notes-vide-p">Aucune note ne correspond.</div></div>'
           : '<div class="notes-vide"><div class="notes-vide-t">Rien encore</div>'
             + '<div class="notes-vide-p">Ouvrez un chapitre, s\u00e9lectionnez un verset, puis \u00e9crivez. Vos notes et vos surlignages se rassemblent ici.</div></div>';
@@ -3050,8 +3241,11 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   }
   /* Chaque référence est sélectionnée, puis on se rend à la première ; la
      barre de sélection mène aux suivantes. Un chapitre entier (« Psaume 23 »)
-     est sélectionné tout entier, pour que « Psaume 23 ; Psaume 63 » garde
-     les deux ; un livre entier, sans chapitre, ne fait qu'ouvrir le livre. */
+     entre dans la barre, seul ou parmi d'autres, pour que « Psaume 23 ;
+     Psaume 63 » garde les deux, mais sans que ses versets soient mis en
+     évidence (« t » : chapitre entier, voir marqueSelection) ; Emmanuel :
+     « ce chapitre entier ne soit pas mis en évidence ». Un livre entier, sans
+     chapitre, ne fait qu'ouvrir le livre. */
   function allerRefs(refs){
     var avecV = refs.filter(function(r){ return r.ch; });
     var besoins = {};
@@ -3065,7 +3259,13 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         var ok = {};
         ch.versets.forEach(function(v){ ok[v.v] = 1; });
         var de = r.v1 || 1, a = r.v1 ? r.v2 : ch.versets.reduce(function(m, x){ return Math.max(m, x.v); }, 0);
-        for (var v = de; v <= a; v++) if (ok[v] && selIdx(r.slug, r.ch, v) < 0) SEL.push({ s: r.slug, c: r.ch, v: v });
+        for (var v = de; v <= a; v++) {
+          if (!ok[v]) continue;
+          var ix = selIdx(r.slug, r.ch, v);
+          if (ix < 0) SEL.push(r.v1 ? { s: r.slug, c: r.ch, v: v } : { s: r.slug, c: r.ch, v: v, t: 1 });
+          /* un verset demandé par son numéro, après le chapitre entier, devient un vrai verset choisi */
+          else if (r.v1 && SEL[ix].t) delete SEL[ix].t;
+        }
       });
       if (avecV.length) { sauveSel(); majPlateau(); }
       var p0 = refs[0];
@@ -3216,7 +3416,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
              + '<span class="sgm-ruban">' + RUBAN + '</span>'
              + '<span class="sgm-ref">' + esc(libelleSignet(g)) + '</span>'
              + '<span class="sgm-date">' + esc(dateSignet(g)) + '</span>'
-             + '<span class="sgm-go" aria-hidden="true">▷</span>'
              + '<span class="sgm-x" data-sgx="' + esc(cle) + '" role="button" tabindex="0" '
              + 'aria-label="Retirer ce signet" title="Retirer ce signet">✕</span></div>';
         });
@@ -3329,6 +3528,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     hero.style.display = 'none';
     vue.innerHTML = '<div class="lv-attente"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
     var jeton = ++JETON;
+    notesDoc(slug).then(function(){ if (jeton === JETON) marqueNotesDoc(); });
     livreData(slug).then(function(d){
       if (jeton !== JETON) return;
       var ch = null;
@@ -3416,6 +3616,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       var dernierDoigt = 0, amorce = null;
       function agitSur(cible){
         if (!cible || !cible.closest) return false;
+        var pd = cible.closest('.nd');
+        if (pd) { ouvreNoteDoc(pd); return true; }
         var pt = cible.closest('.nt');
         if (pt) { ouvreNotesDe(pt); return true; }
         var sp = cible && cible.closest ? cible.closest('.vst') : null;
@@ -3426,7 +3628,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
           var vm = verseTextMap();
           var t0 = (vm && vm[v0] != null) ? vm[v0] : '';
           var a0 = parseInt(fr.getAttribute('data-fa'), 10), b0 = parseInt(fr.getAttribute('data-fb'), 10);
-          pendingFrag = [{ key: slug + '|' + n + '|' + v0, slug: slug, ch: n, v: v0, a: a0, b: b0, t: t0.slice(a0, b0) }];
+          pendingFrag = [{ key: cleV(slug, n, v0), slug: slug, ch: n, v: v0, a: a0, b: b0, t: t0.slice(a0, b0) }];
           var rng = document.createRange(); rng.selectNode(fr); ouvreFragPop(rng);
           return true;
         }
@@ -3591,20 +3793,37 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
 
   /* ───────── LA PRÉSENTATION D'UNE TRADUCTION (#presentation/<traduction>) ─────────
      Ouverte par le « ? » placé à côté du nom de la traduction dans le menu :
-     chacune a la sienne. Son texte attend que les décisions de la charte des
-     Bibles (documentation/bibles.md) soient prises : la page dit pour
-     l'instant qu'elle est à venir (Emmanuel : « met juste un truc comme à
-     venir »). */
+     chacune a la sienne. Le texte vient de /bible-data/presentations/<traduction>.json,
+     fabriqué depuis contenu/presentations/, avec la même mise en page que
+     l'introduction d'un ensemble de livres. Au bas, le retour à la liste des
+     livres et le chemin vers la présentation de l'autre traduction. */
+  var PRES = {};
   function vuePresentation(k){
     if (!TRADS[k]) k = TRAD;
     hero.style.display = 'none';
     vue._ctx = null;
-    JETON++;
-    document.title = 'La ' + TRADS[k].nom + ' · Présentation · Lumen Veritatis';
-    vue.innerHTML = '<div class="lecture-col intro-col">' +
-      '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">La ' + esc(TRADS[k].nom) + '</h2></span></div>' +
-      '<div class="intro-sur">Pr\u00e9sentation</div><div class="ch-sep"></div>' +
-      '<p class="intro-a-venir">\u00c0 venir</p></div>';
+    document.title = 'La ' + TRADS[k].nom + ' \u00b7 Pr\u00e9sentation \u00b7 Lumen Veritatis';
+    vue.innerHTML = '<div class="lv-attente"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
+    var jeton = ++JETON;
+    var autre = (k === 'cherubin') ? 'seraphin' : 'cherubin';
+    var p = PRES[k] ? Promise.resolve(PRES[k]) : charge('/bible-data/presentations/' + k + '.json');
+    p.then(function(d){
+      if (jeton !== JETON) return;
+      PRES[k] = d;
+      vue.innerHTML = '<div class="lecture-col intro-col">' +
+        '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">La ' + esc(TRADS[k].nom) + '</h2></span></div>' +
+        '<div class="intro-sur">Pr\u00e9sentation</div><div class="ch-sep"></div>' +
+        '<div class="intro-texte">' + d.html + '</div>' +
+        '<div class="ch-nav"><a href="#">\u2190 La Bible</a><a class="vide">\u00b7</a>' +
+        (TRADS[autre] ? '<a href="#presentation/' + autre + '">La ' + esc(TRADS[autre].nom) + ' \u2192</a>' : '<a class="vide">\u00b7</a>') +
+        '</div></div>';
+    }).catch(function(){
+      if (jeton !== JETON) return;
+      vue.innerHTML = '<div class="chargement">La pr\u00e9sentation n\u2019a pas pu \u00eatre charg\u00e9e.<br>'
+        + '<span class="reessayer" id="reessai-pres" role="button" tabindex="0">R\u00e9essayer</span></div>';
+      var b = document.getElementById('reessai-pres');
+      if (b) b.addEventListener('click', function(){ vuePresentation(k); });
+    });
   }
 
   /* ───────── Routage : #livre, #livre/ch, #livre/ch/v, #notes ───────── */
@@ -3651,6 +3870,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
          verset porte plusieurs notes. */
       var fN = p.slice(1).join('/');
       try { fN = decodeURIComponent(fN); } catch(_) {}
+      filtreVerset = fN;
       vueNotes(fN); window.scrollTo(0, 0); return;
     }
     if (slug === 'signets') { vueSignets(); window.scrollTo(0, 0); return; }
@@ -3690,11 +3910,33 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       if (b) b.addEventListener('click', demarre);
     });
   }
+  /* ── LA PAGE AGRANDIE ──
+     Sur ordinateur, toute la page porte un zoom (habillage/bible.css). Les
+     rectangles que lit le navigateur (getBoundingClientRect, innerWidth,
+     scrollY) sont alors en pixels d'écran, alors que les « left », « top » et
+     hauteurs que le script écrit sont multipliés par le zoom : une place
+     calculée à l'écran s'écrit divisée par zp(), les tailles lues sur un
+     élément (offsetWidth) se multiplient par zp() pour se comparer à l'écran.
+     Le facteur se mesure sur une sonde de 100 px, sans rien supposer du
+     moteur : il vaut 1 quand la page n'a pas de zoom (téléphone). */
+  var ZP = 0;
+  function zp(){
+    if (ZP) return ZP;
+    var s = document.createElement('div');
+    s.style.cssText = 'position:fixed;left:0;top:0;width:100px;height:100px;visibility:hidden;pointer-events:none';
+    document.body.appendChild(s);
+    var r = s.getBoundingClientRect().width / 100;
+    document.body.removeChild(s);
+    ZP = (r > 0.2 && r < 5) ? r : 1;
+    return ZP;
+  }
+  window.addEventListener('resize', function(){ ZP = 0; });
   /* La barre du site est collante : les en-têtes de catégorie doivent se caler
-     dessous, sinon ils passent derrière elle au défilement. */
+     dessous, sinon ils passent derrière elle au défilement. Sa hauteur
+     s'écrit en pixels de la page (divisée par le zoom). */
   function mesureBarre(){
     var b = document.querySelector('header');
-    var hh = b ? Math.round(b.getBoundingClientRect().height) : 0;
+    var hh = b ? Math.round(b.getBoundingClientRect().height / zp()) : 0;
     document.documentElement.style.setProperty('--hbar', hh + 'px');
   }
   mesureBarre();
