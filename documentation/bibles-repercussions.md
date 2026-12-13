@@ -253,4 +253,4 @@ Vingt-deux endroits où la Chérubin s'écartait de sa charte ou de son lexique,
 - [x] Diagrammes des vues d'ensemble : quatre accordés (« presbytres d'Éphèse », « deux leptes ») et renvoyés.
 - [x] Introductions des livres, Mémoriser et autres pages : aucun de ces versets n'y est cité.
 - [x] La Séraphin : déjà conforme (elle suivait l'original à ces endroits).
-- [ ] Skill « bible » d'Emmanuel : la Chérubin à jour, livrée en paquet complet.
+- [x] Skill « bible » d'Emmanuel : la Chérubin à jour, livrée en paquet complet.
