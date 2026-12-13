@@ -814,8 +814,9 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      Les deux Bibles ont une seule et même grille de versets : mêmes livres,
      mêmes slugs, mêmes chapitres, mêmes numéros, mêmes titres de section. Un
      seul index suffit donc aux deux, et les signets, les notes, les
-     surlignages et les sélections, qui désignent un verset par son livre, son
-     chapitre et son numéro, valent de part et d'autre sans rien changer.
+     surlignages et les sélections désignent un verset par son livre, son
+     chapitre et son numéro. Les signets, les notes et les surlignages restent
+     pourtant propres à la traduction où ils ont été posés (voir cleV).
      Le choix est gardé PAR APPAREIL, comme la taille du texte et la barre
      repliée, et le panneau latéral des autres pages le retrouve tout seul :
      il affiche cette page-ci dans son tiroir. */
@@ -883,7 +884,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   function estTech(id, nom){ return id === 'lv-' + nom || id === '__' + nom + '__'; }
   function cloudSet(n){
     if (!UID || !db) return;
-    cloudDoc(n.id).set({ d: n.d, m: n.m || n.d, t: n.t, ti: n.ti || '', refs: n.refs || [], c: n.c || '' })
+    cloudDoc(n.id).set({ d: n.d, m: n.m || n.d, t: n.t, ti: n.ti || '', refs: n.refs || [], c: n.c || '', tr: tradNote(n) })
       .catch(function(e){ console.warn('sync note', e); });
   }
   function cloudDel(id){
@@ -1641,6 +1642,25 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   var SEL = [];
   try { SEL = JSON.parse(localStorage.getItem('lv_bible_sel') || '[]'); } catch(e) { SEL = []; }
   function sauveSel(){ try { localStorage.setItem('lv_bible_sel', JSON.stringify(SEL)); } catch(e){} }
+  /* ── SURLIGNAGES ET NOTES PROPRES À CHAQUE TRADUCTION (Emmanuel : « que ça
+     reste propre à la Bible sur laquelle on choisit ») ──
+     Un surlignage ou une note posé dans la Chérubin n'existe pas dans la
+     Séraphin, et inversement. Même règle que les signets : les clés de la
+     Chérubin n'ont pas de préfixe, celles de la Séraphin portent le leur ; ce
+     qui ne dit rien de sa traduction (posé avant cette règle) est rangé avec
+     la Chérubin, la traduction ouverte par défaut. */
+  function cleV(slug, ch, v, t){
+    t = t || TRAD;
+    return (t === 'cherubin' ? '' : t + ':') + slug + '|' + ch + '|' + v;
+  }
+  function lisCleV(k){
+    var t = 'cherubin', i = String(k).indexOf(':');
+    if (i > 0 && TRADS[k.slice(0, i)]) { t = k.slice(0, i); k = k.slice(i + 1); }
+    var p = String(k).split('|');
+    return { t: t, slug: p[0], ch: parseInt(p[1], 10), v: parseInt(p[2], 10) };
+  }
+  function tradNote(n){ return (n && n.tr && TRADS[n.tr]) ? n.tr : 'cherubin'; }
+  function notesTrad(){ return NOTES.filter(function(n){ return tradNote(n) === TRAD; }); }
   /* Surlignage par verset : onze couleurs et une couleur libre, synchronisé au
      compte. */
   var SURL = {}, SURL_M = 0, SURL_T = {}, SURL_P = {};
@@ -1689,7 +1709,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     if (!ctx) return;
     spans.forEach(function(sp){
       var v = parseInt(sp.id.replace('va-', ''), 10);
-      var k = ctx.slug + '|' + ctx.ch + '|' + v;
+      var k = cleV(ctx.slug, ctx.ch, v);
       var c = (SURL[k] != null) ? surlCouleur(SURL[k]) : null;
       if (c) {
         /* La couleur passe par deux variables CSS : le fond (--vc) et celui du
@@ -2061,13 +2081,13 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   /* « Retirer » (la croix de la palette) ne paraît que si un des versets
      choisis est déjà surligné : sinon il n'y a rien à retirer */
   document.getElementById('sb-surligner').addEventListener('click', function(){
-    var deja = SEL.some(function(x){ return !!SURL[x.s + '|' + x.c + '|' + x.v]; });
+    var deja = SEL.some(function(x){ return !!SURL[cleV(x.s, x.c, x.v)]; });
     document.getElementById('sb-oter').style.display = deja ? '' : 'none';
     document.getElementById('sb-surl').classList.toggle('ouvert');
     planifieHauteur();
   });
   function appliqueSurl(hex){
-    SEL.forEach(function(x){ SURL[x.s + '|' + x.c + '|' + x.v] = hex; });
+    SEL.forEach(function(x){ SURL[cleV(x.s, x.c, x.v)] = hex; });
     sauveSurl(); marqueSurl(); fermePalette();
   }
   /* Pendant le choix d'une couleur, la barre ne montre que la palette ; une
@@ -2081,7 +2101,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var pa = e.target.closest ? e.target.closest('.sb-past') : null;
     if (pa) { appliqueSurl(pa.getAttribute('data-suc')); return; }
     if (e.target.closest && e.target.closest('#sb-oter')) {
-      SEL.forEach(function(x){ delete SURL[x.s + '|' + x.c + '|' + x.v]; });
+      SEL.forEach(function(x){ delete SURL[cleV(x.s, x.c, x.v)]; });
       sauveSurl(); marqueSurl(); fermePalette();
     }
   });
@@ -2187,7 +2207,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      style, .nt). Rejoué après chaque rendu de chapitre et après toute écriture
      ou suppression de note, comme les surlignages. */
   function notesDuVerset(ctx, v){
-    return NOTES.filter(function(n){
+    return notesTrad().filter(function(n){
       return (n.refs || []).some(function(g){ return g.slug === ctx.slug && g.ch === ctx.ch && g.v1 <= v && v <= g.v2; });
     });
   }
@@ -2343,7 +2363,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     document.querySelectorAll('.ch-texte .vst').forEach(function(sp){
       var v = parseInt(sp.id.replace('va-', ''), 10);
       var txt = vm[v]; if (txt == null) return;
-      var key = ctx.slug + '|' + ctx.ch + '|' + v;
+      var key = cleV(ctx.slug, ctx.ch, v);
       var inner = corpsVerset(v, txt, recaleFrags(SURLF[key], txt).ok, cm[v], sp.classList.contains('po'));
       /* on compare avec ce que l'on a soi-même écrit la dernière fois : le
          navigateur réécrit les espaces insécables en « &nbsp; », et comparer
@@ -2436,7 +2456,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       if (sp.contains(r.startContainer)) a = vOffset(sp, r.startContainer, r.startOffset);
       if (sp.contains(r.endContainer)) b = vOffset(sp, r.endContainer, r.endOffset);
       a = Math.max(0, Math.min(a, len)); b = Math.max(0, Math.min(b, len));
-      if (b > a) frags.push({ key: ctx.slug + '|' + ctx.ch + '|' + v, slug: ctx.slug, ch: ctx.ch, v: v, a: a, b: b, t: txt.slice(a, b) });
+      if (b > a) frags.push({ key: cleV(ctx.slug, ctx.ch, v), slug: ctx.slug, ch: ctx.ch, v: v, a: a, b: b, t: txt.slice(a, b) });
     });
     if (!frags.length) { fermeFragPop(); return; }
     pendingFrag = frags;
@@ -2567,11 +2587,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      Le verset s'ouvre sans la marque du verset visé (Emmanuel : « vu que
      c'est déjà surligné, ça doit juste aller sur le verset ») : cibleMuette
      porte l'adresse à ouvrir ainsi, vueLecture la consomme.
-     Un verset surligné d'un clic vaut dans les deux traductions : il s'ouvre
-     dans celle qui est choisie. Une portion surlignée à la souris appartient
-     à la traduction dont elle porte les mots : si ces mots manquent au texte
-     choisi et se trouvent dans l'autre, le verset s'ouvre dans l'autre, comme
-     un signet rouvre sa traduction. */
+     Les surlignages listés sont ceux de la traduction choisie : le verset
+     s'ouvre dans cette même traduction. */
   var cibleMuette = null;
   function texteVersetDe(d, ch, v){
     var t = '';
@@ -2589,28 +2606,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   }
   function allerSurlignage(el){
     var cible = '#' + el.getAttribute('data-snav');
-    var ouvre = function(k){
-      if (k && k !== TRAD) {
-        TRAD = k; CACHE = CACHES[k];
-        try { localStorage.setItem(TRAD_CLE, k); } catch(e) {}
-      }
-      cibleMuette = cible;
-      if (location.hash === cible) route(); else poseHash(cible);
-    };
-    var p = String(el.getAttribute('data-sfrag') || '').split('|');
-    if (p.length < 5) { ouvre(null); return; }
-    var slug = p[0], ch = parseInt(p[1], 10), v = parseInt(p[2], 10);
-    var fa = parseInt(p[3], 10), fb = parseInt(p[4], 10);
-    var fr = (SURLF[slug + '|' + ch + '|' + v] || []).filter(function(f){ return f.a === fa && f.b === fb; })[0];
-    var mots = fr && fr.t;
-    if (!mots) { ouvre(null); return; }
-    var ordre = [TRAD].concat(Object.keys(TRADS).filter(function(k){ return k !== TRAD; }));
-    (function essaie(i){
-      if (i >= ordre.length) { ouvre(null); return; }
-      livreDataTrad(slug, ordre[i]).then(function(d){
-        if (texteVersetDe(d, ch, v).indexOf(mots) >= 0) ouvre(ordre[i]); else essaie(i + 1);
-      });
-    })(0);
+    cibleMuette = cible;
+    if (location.hash === cible) route(); else poseHash(cible);
   }
   function basculeSurlGroupe(el){
     var g = el.closest('.surl-groupe'); if (!g) return;
@@ -2622,13 +2619,13 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   function compteSurl(){
     var n = 0;
     Object.keys(SURLF).forEach(function(k){
-      var p = k.split('|');
-      if (ORDRE[p[0]] === undefined) return;
+      var p = lisCleV(k);
+      if (p.t !== TRAD || ORDRE[p.slug] === undefined) return;
       n += (SURLF[k] || []).length;
     });
     Object.keys(SURL).forEach(function(k){
-      var p = k.split('|');
-      if (ORDRE[p[0]] === undefined) return;
+      var p = lisCleV(k);
+      if (p.t !== TRAD || ORDRE[p.slug] === undefined) return;
       if (surlCouleur(SURL[k])) n++;
     });
     return n;
@@ -2639,14 +2636,16 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var f = norm(filtre || '');
     var items = [];
     Object.keys(SURLF).forEach(function(k){
-      var p = k.split('|'); var slug = p[0], ch = parseInt(p[1], 10), v = parseInt(p[2], 10);
+      var p = lisCleV(k); if (p.t !== TRAD) return;
+      var slug = p.slug, ch = p.ch, v = p.v;
       (SURLF[k] || []).forEach(function(fr){
         items.push({ slug: slug, ch: ch, v: v, hex: fr.hex, text: fr.t, frag: true, a: fr.a, b: fr.b });
       });
     });
     Object.keys(SURL).forEach(function(k){
       var c = surlCouleur(SURL[k]); if (!c) return;
-      var p = k.split('|'); items.push({ slug: p[0], ch: parseInt(p[1], 10), v: parseInt(p[2], 10), hex: c, text: null, frag: false });
+      var p = lisCleV(k); if (p.t !== TRAD) return;
+      items.push({ slug: p.slug, ch: p.ch, v: p.v, hex: c, text: null, frag: false });
     });
     /* données anciennes : un slug qui n'existe plus (ou une clé corrompue)
        ne doit pas faire disparaître les surlignages valides */
@@ -2766,7 +2765,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
        pendant qu'on l'écrivait : le texte tapé n'est pas perdu, il devient une
        note nouvelle, sous un nouvel identifiant */
     if (!trouvee) {
-      var n = { id: String(Date.now()), d: noteEnCours.d || maintenant, m: maintenant, t: t, ti: ti, refs: noteEnCours.refs || [], c: document.getElementById('nb-cat').value };
+      var n = { id: String(Date.now()), d: noteEnCours.d || maintenant, m: maintenant, t: t, ti: ti, refs: noteEnCours.refs || [], c: document.getElementById('nb-cat').value, tr: noteEnCours.tr || TRAD };
       NOTES.unshift(n); cloudSet(n);
     }
     sauveNotes(); marqueNotes(); fermeNote(true);
@@ -2816,7 +2815,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   function oteSurlignage(code){
     var parts = String(code || '').split('|');
     var slug = parts[0], ch = parseInt(parts[1], 10), v = parseInt(parts[2], 10);
-    var key = slug + '|' + ch + '|' + v;
+    var key = cleV(slug, ch, v);
     if (parts.length >= 5) {
       var d = CACHE[slug], cho = null;
       if (d) for (var i = 0; i < d.chapitres.length; i++) if (d.chapitres[i].n === ch) { cho = d.chapitres[i]; break; }
@@ -3041,7 +3040,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var caret = rechActive ? actif.selectionStart : 0;
     var f = norm(filtre || '');
     var exact = !!filtre && filtre === filtreVerset;
-    var liste = NOTES.filter(function(n){
+    var liste = notesTrad().filter(function(n){
       if (!f) return true;
       if (exact) return (n.refs || []).some(function(g){
         for (var v = g.v1; v <= g.v2; v++) if (libelle({ slug: g.slug, ch: g.ch, v1: v, v2: v }) === filtre) return true;
@@ -3075,7 +3074,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     }
 
     var resume = [];
-    if (NOTES.length) resume.push(pl(NOTES.length, 'note', 'notes'));
+    var nNotes = notesTrad().length;
+    if (nNotes) resume.push(pl(nNotes, 'note', 'notes'));
     if (CATS.length) resume.push(pl(CATS.length, 'cat\u00e9gorie', 'cat\u00e9gories'));
     if (nSurl) resume.push(pl(nSurl, 'surlignage', 'surlignages'));
 
@@ -3094,7 +3094,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
        + '</div>';
     if (!surlOn) {
       h += '<div class="nzm-outils"><textarea class="notes-rech champ-ligne" id="notes-rech" rows="1" placeholder="Rechercher dans les notes…">' + esc(filtre || '') + '</textarea>'
-         + (NOTES.length ? '<span class="nz-tri">'
+         + (nNotes ? '<span class="nz-tri">'
            + '<span class="nz-tri-o' + (triNotes !== 'livre' ? ' on' : '') + '" data-tri="cat" role="button" tabindex="0">Par catégorie</span>'
            + '<span class="nz-tri-o' + (triNotes === 'livre' ? ' on' : '') + '" data-tri="livre" role="button" tabindex="0">Par livre</span></span>' : '')
          + '</div>';
@@ -3199,7 +3199,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         }
       }
       if (!corps) {
-        corps = NOTES.length
+        corps = nNotes
           ? '<div class="notes-vide"><div class="notes-vide-p">Aucune note ne correspond.</div></div>'
           : '<div class="notes-vide"><div class="notes-vide-t">Rien encore</div>'
             + '<div class="notes-vide-p">Ouvrez un chapitre, s\u00e9lectionnez un verset, puis \u00e9crivez. Vos notes et vos surlignages se rassemblent ici.</div></div>';
@@ -3628,7 +3628,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
           var vm = verseTextMap();
           var t0 = (vm && vm[v0] != null) ? vm[v0] : '';
           var a0 = parseInt(fr.getAttribute('data-fa'), 10), b0 = parseInt(fr.getAttribute('data-fb'), 10);
-          pendingFrag = [{ key: slug + '|' + n + '|' + v0, slug: slug, ch: n, v: v0, a: a0, b: b0, t: t0.slice(a0, b0) }];
+          pendingFrag = [{ key: cleV(slug, n, v0), slug: slug, ch: n, v: v0, a: a0, b: b0, t: t0.slice(a0, b0) }];
           var rng = document.createRange(); rng.selectNode(fr); ouvreFragPop(rng);
           return true;
         }
