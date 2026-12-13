@@ -420,9 +420,18 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      sommaire : les fichiers de cours restent tels quels. Le sommaire ne
      montre que les leçons du cours ouvert : les onglets des autres cours du
      thème y sont cachés (Emmanuel : « supprime la possibilité de pouvoir
-     passer d'un cours à un autre à partir du sommaire »). */
+     passer d'un cours à un autre à partir du sommaire »). Il n'a pas de
+     titre « Sommaire » : l'ouverture est en haut, et la croix, à sa droite,
+     ferme le sommaire (Emmanuel : « supprime le sommaire, fais remonter tout
+     en haut et place la croix tout à droite de ouverture »). La croix du
+     moteur reste cachée et sert de relais : la croix de l'ouverture la
+     touche. Le bas du sommaire ne garde que la place du bandeau crème, qui
+     le recouvre en bas à gauche : sous le glossaire, pas de grand vide. */
   const REPLI_LECONS='<scr'+'ipt>'+String.raw`(function(){
-var css='#som .ongs{display:none}'
+var css='#som .ongs,#som .som-h,#som .rgl,#som .som-c{display:none}'
++'.cadre #som.on{padding-bottom:calc(58px + env(safe-area-inset-bottom))}'
++'#som .lv-xx{flex:none;width:36px;height:36px;margin:-10px -6px -10px auto;display:flex;align-items:center;justify-content:center;font:400 20px/1 var(--fi,sans-serif);color:rgba(255,255,255,.6);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s}'
++'@media (hover:hover) and (pointer:fine){#som .lv-xx:hover{color:#fff}}'
 +'#som .lv-pl{display:flex;flex-direction:column;gap:1px}'
 +'#som .lv-pl[hidden]{display:none}'
 +'#som .se.lv-l{padding-right:4px}'
@@ -455,12 +464,14 @@ if(e.classList.contains('sp')){if(cur){if(!cur._lvP){var p=document.createElemen
 cur=e.querySelector('.tag')&&!e.classList.contains('sx')?e:null;});
 [].forEach.call(sl.querySelectorAll('.se'),function(a){if(!a._lvP||a.classList.contains('lv-l'))return;a.classList.add('lv-l');a.setAttribute('aria-expanded','false');
 var v=document.createElement('span');v.className='lv-lv';v.textContent='›';v.setAttribute('role','button');v.setAttribute('aria-label','Déplier les parties de la leçon');a.appendChild(v);});
+var ou=sl.querySelector('.se.sx');if(ou&&!ou.querySelector('.lv-xx')){var xx=document.createElement('span');xx.className='lv-xx';xx.textContent='×';xx.setAttribute('role','button');xx.setAttribute('aria-label','Fermer le sommaire');ou.appendChild(xx);}
 var L=lecons(sl);if(!L.length||sl.querySelector('.lv-tt'))return;
 var t=document.createElement('div');t.className='lv-tt';t.innerHTML='<span class="lv-tl">Leçons</span><button type="button" class="lv-tb">Tout déplier<i>›</i></button>';
 sl.insertBefore(t,L[0]);majBouton(sl);});
 return true;}
 /* le geste passe avant le moteur du cours : le chevron et le bouton ne mènent nulle part, la leçon mène à la leçon */
 window.addEventListener('click',function(ev){if(!SO)return;var t=ev.target;if(!t.closest)return;
+var xx=t.closest('#som .lv-xx');if(xx){ev.preventDefault();ev.stopPropagation();var cx=SO.querySelector('.som-x');if(cx)cx.click();return;}
 var b=t.closest('#som .lv-tb');if(b){ev.preventDefault();ev.stopPropagation();var sl=b.closest('.sl');if(!sl)return;var o=!lecons(sl).every(ouverte);lecons(sl).forEach(function(a){if(ouverte(a)!==o)pose(a,o,true);});majBouton(sl);return;}
 var v=t.closest('#som .se.lv-l .lv-lv');
 if(!v){if(t.closest('#som .sl .se'))setTimeout(function(){var x=SO.querySelector('.som-x');if(SO.classList.contains('on')&&x)x.click();},0);return;}
@@ -476,8 +487,7 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      « Je sais… » restent à cocher : elles donnent leur état aux sujets du
      parcours. */
   const SANS_PROGRESSION='<style>#som .ong-c,#som .se-c,.pgen,.pc-p,.ae-h{display:none!important}'
-    /* la ligne « Progression » vidée garde sa marge, qui écarte les réglages des onglets des cours */
-    +'#som .som-c{height:0;margin:16px 0 0!important;overflow:hidden;visibility:hidden}</style>';
+    +'</style>';
   function poseRang(e,genre,r){
     const l=genre==='parcours'?CRANS_PARCOURS:CRANS_COURS;
     const v=l[Math.max(0,l.length-1-r-(genre==='parcours'?DECALAGE_PARCOURS:0))];
