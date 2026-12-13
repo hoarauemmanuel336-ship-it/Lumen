@@ -592,7 +592,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         <span class="sb-btn sb-ic" id="sb-copier" role="button" tabindex="0" aria-label="Copier" title="Copier"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="1"/><path d="M15.5 8.5V5.5a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h3"/></svg></span>
         <span class="sb-btn" id="sb-surligner" role="button" tabindex="0">Surligner</span>
         <span class="sb-btn" id="sb-note" role="button" tabindex="0">Prendre une note</span>
-        <span class="sb-btn" id="sb-vider" role="button" tabindex="0">Tout effacer</span>
       </div>
       <div class="sb-surl" id="sb-surl">
         <input type="color" id="sb-cercle" value="#ffe600" title="Couleur libre">
@@ -1863,9 +1862,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       var g2 = gs[parseInt(chip.dataset.g, 10)];
       poseHash('#' + g2.slug + '/' + g2.ch + (g2.t ? '' : '/' + g2.v1));
     }
-  });
-  document.getElementById('sb-vider').addEventListener('click', function(){
-    SEL = []; sauveSel(); majPlateau();
   });
   var SB_IC_COPIE = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="1"/><path d="M15.5 8.5V5.5a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h3"/></svg>';
   var SB_IC_FAIT = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
