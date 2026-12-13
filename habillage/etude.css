@@ -143,7 +143,6 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
    fois sur le thème on peut choisir diagramme ou vidéo ») ; ce qui n'est
    pas encore fait reste éteint. Chaque vue, seule sur sa ligne, a des
    angles droits, comme les cartes du choix des cours. */
-.et-ban-s{margin:12px 0 0;font-family:var(--fm);font-weight:400;font-size:10px;line-height:1.6;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
 .et-vtp .et-choix-t{color:var(--a)}
 .et-vpl{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .et-vp{display:flex;align-items:center;gap:18px;padding:18px 20px;background:#000;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04)}

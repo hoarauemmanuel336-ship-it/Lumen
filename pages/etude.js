@@ -1250,14 +1250,14 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     montre();
   }
   function montreVueTheme(n){
-    const {b,t}=trouveTheme(n);
+    const {t}=trouveTheme(n);
     const o={id:'vt_'+n,genre:'vues',titre:t.titre};
     const d=document.createElement('div');
     d.className='et-choix et-vtp';
     const bouton=(f,lib,ic,att)=>f?'<a href="#" class="et-vp-b" '+att+'="'+esc(f)+'">'+ic+'<span>'+lib+'</span></a>'
       :'<span class="et-vp-b off" aria-disabled="true">'+ic+'<span>'+lib+'</span><em>à venir</em></span>';
     d.innerHTML='<div class="et-choix-in"><div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
-      +'<h2 class="et-choix-t">'+esc(t.titre)+'</h2><p class="et-ban-s">Vues d’ensemble · '+esc(b.nom)+'</p></div>'
+      +'<h2 class="et-choix-t">'+esc(t.titre)+'</h2>'+(t.d?'<p class="et-ban-d">'+esc(t.d)+'</p>':'')+'</div>'
       +'<ol class="et-vpl">'+t.paires.map((p,i)=>'<li class="et-vp'+(p.diagramme||p.video?'':' avenir')+'"><div class="et-vp-x"><span class="et-vp-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-vp-tx"><span class="et-vp-n">'+esc(p.titre)+'</span>'+(p.desc?'<span class="et-vp-d">'+esc(p.desc)+'</span>':'')+'</span></div>'
         +'<div class="et-vp-bs">'+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+'</div></li>').join('')
       +'</ol></div>';
@@ -1268,7 +1268,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       const f=a.getAttribute('data-d');
       if(f)ouvreDiagramme(f); else avis('Les vidéos arrivent bientôt.');
     });
-    o.code='<h1>'+esc(t.titre)+'</h1><ol>'+t.paires.map(p=>'<li>'+esc(p.titre)+(p.desc?' : '+esc(p.desc):'')+'</li>').join('')+'</ol>';
+    o.code='<h1>'+esc(t.titre)+'</h1>'+(t.d?'<p>'+esc(t.d)+'</p>':'')+'<ol>'+t.paires.map(p=>'<li>'+esc(p.titre)+(p.desc?' : '+esc(p.desc):'')+'</li>').join('')+'</ol>';
     o.f=d;
     OUVERT=o;
     acts.parentNode.insertBefore(d,attente||acts);

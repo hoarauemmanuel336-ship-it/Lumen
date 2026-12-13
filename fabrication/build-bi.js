@@ -1006,6 +1006,11 @@ function diagrammesDuParcours() {
     if (!couleurDe[b.nom]) throw new Error('diagrammes : bloc absent des grandes parties, ' + b.nom);
     b.couleur = couleurDe[b.nom];
   }
+  /* chaque thème porte la description de sa page (la même que sur le choix
+     des cours, parcours/themes-descriptions.json), retrouvée par son numéro */
+  const descParNumero = {};
+  for (const v of Object.values(themesDesCours())) descParNumero[v.n] = v.d;
+  for (const b of d.blocs || []) for (const t of b.themes || []) if (descParNumero[t.n]) t.d = descParNumero[t.n];
   for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
     if (!p.diagramme) continue;
     if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(p.diagramme)) throw new Error('diagrammes : nom de fichier refusé, ' + p.diagramme);
