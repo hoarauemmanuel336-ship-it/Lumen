@@ -1576,10 +1576,19 @@ function coupesParLignes(t) {
    « \n » posés par le traducteur ; un verset qui en porte et que les étendues
    de la Chérubin ne rangent pas parmi les vers (un oracle cité, la prière
    d'Azarias) est donc en vers aussi chez la Chérubin, qui lui trouve ses
-   propres coupes. Les paragraphes : la Chérubin les pose d'après la longueur
-   de ses versets, et la Séraphin reprend les mêmes fins de paragraphe. */
+   propres coupes. Les paragraphes : leurs fins vivent dans
+   contenu/paragraphes.json, décidées d'après le sens du texte (clé
+   « livre|chapitre », valeur : les versets de prose qui terminent un
+   paragraphe), et valent pour les deux traductions, qui ont la même
+   numérotation. Un chapitre absent de ce fichier retombe sur le calcul de
+   longueur de poseParagraphes ; la Séraphin reprend alors les fins de la
+   Chérubin. */
 const VERS_COMMUNS = new Set();
 const PARAGRAPHES_CHERUBIN = new Map();
+const PARAGRAPHES_SENS = (() => {
+  const f = CONTENU + 'paragraphes.json';
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
+})();
 function reperePoesieSeraphin() {
   const src = [CONTENU + 'bible-seraphin.json', 'bible-seraphin.json'].find(p => fs.existsSync(p));
   if (!src) return;
@@ -1593,11 +1602,24 @@ function reperePoesieSeraphin() {
     }
   }
 }
-function noteParagraphes(livre, ch) {
-  PARAGRAPHES_CHERUBIN.set(livre.slug + '|' + ch.n, ch.versets.filter(v => v.fin).map(v => v.v));
-}
-function reprendParagraphes(livre, ch) {
-  const fins = PARAGRAPHES_CHERUBIN.get(livre.slug + '|' + ch.n);
+/* Les fins de paragraphe d'un chapitre : celles décidées d'après le sens
+   quand le chapitre est dans paragraphes.json, sinon le calcul de longueur.
+   Seul un verset de prose compte, et seulement s'il est suivi d'un autre
+   verset de prose du chapitre : les autres fins viennent d'elles-mêmes. */
+function posePar(livre, ch, cherubin) {
+  const cle = livre.slug + '|' + ch.n;
+  const sens = PARAGRAPHES_SENS[cle];
+  if (Array.isArray(sens)) {
+    const fins = new Set(sens);
+    ch.versets.forEach((v, i) => {
+      const suivant = ch.versets[i + 1];
+      if (fins.has(v.v) && !v.p && suivant && !suivant.p) v.fin = 1;
+    });
+    PARAGRAPHES_CHERUBIN.set(cle, null);
+    return;
+  }
+  if (cherubin) { poseParagraphes(ch); PARAGRAPHES_CHERUBIN.set(cle, ch.versets.filter(v => v.fin).map(v => v.v)); return; }
+  const fins = PARAGRAPHES_CHERUBIN.get(cle);
   if (!fins) { poseParagraphes(ch); return; }
   for (const v of ch.versets) if (fins.indexOf(v.v) >= 0) v.fin = 1;
 }
@@ -1613,8 +1635,7 @@ function posePoesie(livre) {
       const c = coupesVerset(v.t);
       if (c) v.c = c;
     }
-    poseParagraphes(ch);
-    noteParagraphes(livre, ch);
+    posePar(livre, ch, true);
   }
   return nb;
 }
@@ -1648,7 +1669,7 @@ function poseVersSeraphin(livre) {
       if (estSentence(livre.slug, ch.n, v.v)) v.s = 1;
       if (coupes.length) v.c = coupes;
     }
-    reprendParagraphes(livre, ch);
+    posePar(livre, ch, false);
   }
   return nb;
 }
