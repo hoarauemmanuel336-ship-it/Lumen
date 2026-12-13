@@ -254,3 +254,13 @@ Vingt-deux endroits où la Chérubin s'écartait de sa charte ou de son lexique,
 - [x] Introductions des livres, Mémoriser et autres pages : aucun de ces versets n'y est cité.
 - [x] La Séraphin : déjà conforme (elle suivait l'original à ces endroits).
 - [x] Skill « bible » d'Emmanuel : la Chérubin à jour, livrée en paquet complet.
+
+## Les vers, le Siracide et le Cantique 7:9 (13 décembre)
+
+Les retours à la ligne de 2 128 versets en vers de la Chérubin sont décidés d’après le sens (`contenu/vers.json`), et 306 versets de la Séraphin reçoivent des coupes (`contenu/vers-seraphin.json`) : le texte ne change pas. Dans le Siracide, la Chérubin reprend la division du grec de Rahlfs (20:16-17 ; 51:10-12) et retire de 30:12 « et ne te brise le cœur », qui ne vient que de l’hébreu et du latin ; la Séraphin reprend la forme longue du grec en 30:11-12 et met « montré » en 14:12. Dans la Chérubin, Cantique 7:9 passe entre guillemets (« J’ai dit : “Je monterai au palmier…” »).
+
+- [x] Introductions des livres, présentations, notes de la Bible, Mémoriser : aucun de ces versets n’y est cité (notes voisines seulement : Siracide 30:15, 51:13, Cantique 7:7 et 7:11).
+- [x] Cours d’Étude (coffre R2) : 106 fichiers relus par 14 relecteurs, aucune citation à corriger (le cours 35 cite le début de Siracide 51:10, resté juste).
+- [x] Diagrammes des vues d’ensemble (coffre R2) : 130 fichiers relus par 15 relecteurs, aucune citation à corriger. Aucune vidéo n’existe encore.
+- [ ] Skill « bible » d’Emmanuel : livrer la Chérubin et la Séraphin à jour (Siracide, Cantique).
+- [ ] Notes, surlignages et signets des lecteurs : les numéros de versets ne changent pas, sauf la limite 20:16-17 et 51:10-12 du Siracide dans la Chérubin ; une marque posée là couvre désormais la même portion de texte que dans la Séraphin.
