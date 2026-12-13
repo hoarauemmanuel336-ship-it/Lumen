@@ -244,3 +244,13 @@ La Séraphin reprend les choix de texte de la Chérubin : les mêmes versets, le
 - [x] Skill « bible » d'Emmanuel : la Séraphin à jour, livrée en paquet complet.
 - [x] Cours, diagrammes, vidéos, introductions et Mémoriser : ils citent la Chérubin seule ; aucun ne cite la Séraphin.
 - [x] Notes, surlignages et signets des lecteurs : les numéros de versets ne changent pas ; dans les passages dont la limite a bougé, une marque posée sur la Séraphin couvre désormais la même portion de texte que dans la Chérubin.
+
+## La Chérubin accordée à sa propre charte (13 décembre)
+
+Vingt-deux endroits où la Chérubin s'écartait de sa charte ou de son lexique, chacun revu avec l'hébreu ou le grec : Matthieu 28:9 et 28:17 « ils l'adorèrent » ; les mesures et monnaies d'origine en Lévitique 19:36 (« un épha juste et un hin juste »), Matthieu 5:26 (« quadrant »), Matthieu 6:27 et Luc 12:25 (« une seule coudée »), Marc 12:42, Luc 12:59 et 21:2 (« leptes ») ; les explications retirées du texte en Juges 2:5, Genèse 31:47 et Actes 9:36 ; l'hébreu sans conjecture en 2 Rois 10:25, Jérémie 49:23 et 50:11 ; « chenilles » en Psaumes 78:46 ; « dérèglement » en 2 Pierre 2:2, 2:7 et 2:18 ; le texte de Nestle-Aland en 2 Pierre 2:18 et 1 Jean 5:18 ; « vers minuit » en Actes 16:25 ; le titre d'Actes 20:17 (« presbytres »). Aucun numéro de verset ne bouge.
+
+- [x] Cours d'Étude (coffre R2) : repris du coffre dans leur version du jour, 60 citations accordées dans 37 cours, puis les explications, exercices et bilans qui reprenaient l'ancien texte (94 retouches, surtout « adorer » en Matthieu 28) ; 45 cours renvoyés avec leur sommaire.
+- [x] Diagrammes des vues d'ensemble : quatre accordés (« presbytres d'Éphèse », « deux leptes ») et renvoyés.
+- [x] Introductions des livres, Mémoriser et autres pages : aucun de ces versets n'y est cité.
+- [x] La Séraphin : déjà conforme (elle suivait l'original à ces endroits).
+- [ ] Skill « bible » d'Emmanuel : la Chérubin à jour, livrée en paquet complet.
