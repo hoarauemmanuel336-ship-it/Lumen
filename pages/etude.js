@@ -417,11 +417,13 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      des diagrammes (de zéro à leur hauteur en 0,4 s, repli en 0,3 s). Ce
      qui est déplié dure le temps que le cours reste ouvert. Le script passe
      en tête du document et attend que le moteur du cours ait bâti son
-     sommaire : les fichiers de cours restent tels quels. Toucher un cours,
-     dans les onglets du sommaire, fait comme toucher une leçon : le
-     sommaire se ferme et le cours s'ouvre sur sa leçon 1. */
+     sommaire : les fichiers de cours restent tels quels. Le sommaire ne
+     montre que les leçons du cours ouvert : les onglets des autres cours du
+     thème y sont cachés (Emmanuel : « supprime la possibilité de pouvoir
+     passer d'un cours à un autre à partir du sommaire »). */
   const REPLI_LECONS='<scr'+'ipt>'+String.raw`(function(){
-var css='#som .lv-pl{display:flex;flex-direction:column;gap:1px}'
+var css='#som .ongs{display:none}'
++'#som .lv-pl{display:flex;flex-direction:column;gap:1px}'
 +'#som .lv-pl[hidden]{display:none}'
 +'#som .se.lv-l{padding-right:4px}'
 +'#som .lv-lv{flex:none;width:32px;height:32px;margin:-8px 0 -8px 2px;display:flex;align-items:center;justify-content:center;font:400 17px/1 var(--fm,monospace);color:rgba(255,255,255,.5);cursor:pointer;transition:transform .35s cubic-bezier(.2,.7,.3,1),color .25s}'
@@ -460,9 +462,6 @@ return true;}
 /* le geste passe avant le moteur du cours : le chevron et le bouton ne mènent nulle part, la leçon mène à la leçon */
 window.addEventListener('click',function(ev){if(!SO)return;var t=ev.target;if(!t.closest)return;
 var b=t.closest('#som .lv-tb');if(b){ev.preventDefault();ev.stopPropagation();var sl=b.closest('.sl');if(!sl)return;var o=!lecons(sl).every(ouverte);lecons(sl).forEach(function(a){if(ouverte(a)!==o)pose(a,o,true);});majBouton(sl);return;}
-var og=t.closest('#som .ong');
-if(og){setTimeout(function(){if(ev.defaultPrevented)return;var sl=[].filter.call(SO.querySelectorAll('.sl'),function(x){return !x.hidden;})[0];
-var g=sl&&sl.querySelector('.se:not(.sx) .tag');g=g&&g.closest('.se');if(g)g.click();},0);return;}
 var v=t.closest('#som .se.lv-l .lv-lv');
 if(!v){if(t.closest('#som .sl .se'))setTimeout(function(){var x=SO.querySelector('.som-x');if(SO.classList.contains('on')&&x)x.click();},0);return;}
 var a=v.closest('.se.lv-l');
@@ -551,8 +550,8 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      visé (Emmanuel : « que ça télécharge juste le cours sur lequel on
      tombe »). Chaque morceau garde le squelette des autres cours du thème :
      sommaire, comptes d'acquis et glossaire restent ceux du fichier entier.
-     Aller vers une page d'un autre cours (sommaire, onglet d'un cours, page
-     suivante, lien, flèches du clavier) ouvre son morceau, avec le cercle de
+     Aller vers une page d'un autre cours (lien du texte, page
+     suivante, flèches du clavier) ouvre son morceau, avec le cercle de
      chargement. La mémoire de lecture et la progression restent celles du
      fichier du thème : rien ne change dans ce qui est gardé. Un thème que le
      coffre n'a pas encore découpé s'ouvre en entier, comme avant.
@@ -570,19 +569,13 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      lettre du cours), au lieu d'afficher la page vide de son squelette.
      Le clic est pris avant le moteur ; une page d'un autre cours qui
      s'affiche malgré tout juste après un geste (flèches du clavier) fait de
-     même. L'onglet d'un autre cours, dans le sommaire, ouvre ce cours là
-     où on l'avait quitté, ou sur sa leçon 1 s'il n'a jamais été ouvert
-     (voir LA PLACE DE CHAQUE COURS), sommaire fermé ; une leçon touchée
-     dans le sommaire ouvre cette leçon. */
+     même. Une leçon touchée dans le sommaire ouvre cette leçon. */
   const MORCEAU=(f,l)=>'<scr'+'ipt>'+String.raw`(function(){
 var ICI=${JSON.stringify(l)},F=${JSON.stringify(f)},PARTI=false,GESTE=0;
 function part(id,l,som,place){if(PARTI)return;PARTI=true;var S=document.querySelector('#som');try{parent.postMessage({lvCours:F,lvCoursAncre:id,lvCoursLettre:l,lvCoursPlace:place?1:0,lvSom:som?1+(S?S.scrollTop:0):0},'*');}catch(_){}}
 function coursDe(e){var s=e&&e.closest?e.closest('section.pg'):null;return s?s.getAttribute('data-cours'):null;}
-function lettres(){var v=[];[].forEach.call(document.querySelectorAll('section.pg'),function(s){var c=s.getAttribute('data-cours');if(v.indexOf(c)<0)v.push(c);});return v;}
 ['pointerdown','keydown','touchstart'].forEach(function(t){document.addEventListener(t,function(){GESTE=Date.now();},{capture:true,passive:true});});
 document.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;
-var o=t.closest('#som .ong');
-if(o){var i=[].indexOf.call(o.parentNode.querySelectorAll('.ong'),o),l=lettres()[i];if(l&&l!==ICI){ev.preventDefault();ev.stopImmediatePropagation();part('',l,false,true);}return;}
 var a=t.closest('a[href^="#"]');if(!a||ev.button||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
 var id;try{id=decodeURIComponent(a.getAttribute('href').slice(1));}catch(_){return;}
 var l2=coursDe(document.getElementById(id));if(!l2||l2===ICI)return;
@@ -1121,7 +1114,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
      on l'avait quitté (Emmanuel : « que ça enregistre où j'ai quitté »),
      chaque cours garde aussi la sienne (« places » : lettre du cours →
      page et place), synchronisée comme le reste. Choisir un cours dans la
-     liste ou par son onglet du sommaire le rouvre à cette place ; un cours
+     liste le rouvre à cette place ; un cours
      jamais ouvert s'ouvre sur sa leçon 1, et non sur son ouverture
      (Emmanuel : « que ça ouvre sur la leçon 1 »). */
   function notePlace(o,page,pos){
