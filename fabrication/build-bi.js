@@ -1676,6 +1676,24 @@ function posePoesie(livre) {
    Sont en vers : les mêmes étendues que la Chérubin, plus tout verset qui
    porte un « \n » (oracles et psaumes cités au milieu d'un récit, comme
    Matthieu 2:6). */
+/* Un verset en vers que le traducteur de la Séraphin a laissé sans aucun
+   retour à la ligne, et dont le sens en demande (une phrase de plusieurs
+   membres, une suscription longue), reçoit ses lignes de
+   contenu/vers-seraphin.json (clé « livre|chapitre|verset », valeur : les
+   lignes, qui mises bout à bout redonnent exactement le texte). Le texte du
+   verset ne change pas : seules les coupes s'ajoutent, comme pour la
+   Chérubin, pour que les deux Bibles se présentent de la même façon. */
+const LIGNES_SERAPHIN = (() => {
+  const f = CONTENU + 'vers-seraphin.json';
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {};
+})();
+function poseLignesSeraphin(slug, n, v, coupes) {
+  const lignes = LIGNES_SERAPHIN[slug + '|' + n + '|' + v.v];
+  if (!lignes) return;
+  if (lignes.join(' ') !== v.t) throw new Error('vers-seraphin.json : les lignes de ' + slug + ' ' + n + ':' + v.v + ' ne redonnent pas le texte du verset');
+  let k = 0;
+  for (let i = 0; i < lignes.length - 1; i++) { k += lignes[i].length; coupes.push(k); k++; }
+}
 function poseVersSeraphin(livre) {
   let nb = 0;
   for (const ch of livre.chapitres) {
@@ -1691,6 +1709,7 @@ function poseVersSeraphin(livre) {
         v.t = t;
       }
       if (!coupes.length && !estPoetique(livre.slug, ch.n, v.v)) continue;
+      if (!coupes.length) poseLignesSeraphin(livre.slug, ch.n, v, coupes);
       v.p = 1; nb++;
       if (estSentence(livre.slug, ch.n, v.v)) v.s = 1;
       if (coupes.length) v.c = coupes;
