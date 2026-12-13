@@ -1431,8 +1431,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      l'onglet Bible) et dans la barre du haut du site (fabrication/build-bi.js).
      Mêmes noms et abréviations, même tolérance aux fautes, mêmes façons
      d'écrire plusieurs références, même ligne d'aide, même résultat unique
-     qui sélectionne tous les versets, sauf un chapitre entier tapé seul, qui
-     s'ouvre sans être mis en évidence (Emmanuel : « c'est censé être la même
+     qui sélectionne tous les versets, un chapitre entier restant sans mise en
+     évidence (Emmanuel : « c'est censé être la même
      chose, le même fonctionnement »). */
   var ALIAS = {
     'genese':['gn','gen'],'exode':['ex','exo'],'levitique':['lv','lev'],'nombres':['nb','nbr','num'],'deuteronome':['dt','deut'],
@@ -1702,9 +1702,15 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     for (var i = 0; i < SEL.length; i++) if (SEL[i].s === slug && SEL[i].c === ch && SEL[i].v === v) return i;
     return -1;
   }
+  /* Un chapitre choisi entier (« t », sans mise en évidence) ne montre aucun
+     verset choisi : toucher l'un de ses versets le remplace par ce seul verset,
+     au lieu de retirer en silence un verset invisible. */
   function basculeSel(slug, ch, v){
     var i = selIdx(slug, ch, v);
-    if (i >= 0) SEL.splice(i, 1); else SEL.push({ s: slug, c: ch, v: v });
+    if (i >= 0 && SEL[i].t) {
+      SEL = SEL.filter(function(x){ return !(x.t && x.s === slug && x.c === ch); });
+      SEL.push({ s: slug, c: ch, v: v });
+    } else if (i >= 0) SEL.splice(i, 1); else SEL.push({ s: slug, c: ch, v: v });
     sauveSel(); majPlateau();
   }
   function groupes(liste){
@@ -1714,8 +1720,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var gs = [];
     l.forEach(function(x){
       var d = gs[gs.length - 1];
-      if (d && d.slug === x.s && d.ch === x.c && x.v === d.v2 + 1) d.v2 = x.v;
-      else gs.push({ slug: x.s, ch: x.c, v1: x.v, v2: x.v });
+      if (d && d.slug === x.s && d.ch === x.c && x.v === d.v2 + 1 && !d.t === !x.t) d.v2 = x.v;
+      else { var g = { slug: x.s, ch: x.c, v1: x.v, v2: x.v }; if (x.t) g.t = 1; gs.push(g); }
     });
     return gs;
   }
@@ -1723,6 +1729,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var inf = infoLivre(g.slug);
     var ps = (g.slug === 'psaumes');
     var nom = ps ? 'Psaume' : (inf ? inf.nom : g.slug);
+    if (g.t) return nom + ' ' + g.ch;   // chapitre entier : « Jean 3 », sans la suite des versets
     var base = (inf && inf.nch === 1) ? nom + ' ' : nom + ' ' + g.ch + ':';
     return base + g.v1 + (g.v2 > g.v1 ? '-' + g.v2 : '');
   }
@@ -1811,7 +1818,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     if (!ctx) return;
     spans.forEach(function(sp){
       var v = parseInt(sp.id.replace('va-', ''), 10);
-      var on = selIdx(ctx.slug, ctx.ch, v) >= 0;
+      var i = selIdx(ctx.slug, ctx.ch, v);
+      var on = i >= 0 && !SEL[i].t;   // un chapitre entier (« t ») n'est pas mis en évidence
       sp.classList.toggle('sel', on);
       if (!on) sp.classList.remove('cible');
     });
@@ -1853,7 +1861,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var chip = e.target.closest('.sb-chip');
     if (chip) {
       var g2 = gs[parseInt(chip.dataset.g, 10)];
-      poseHash('#' + g2.slug + '/' + g2.ch + '/' + g2.v1);
+      poseHash('#' + g2.slug + '/' + g2.ch + (g2.t ? '' : '/' + g2.v1));
     }
   });
   document.getElementById('sb-vider').addEventListener('click', function(){
@@ -3176,14 +3184,14 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     return t;
   }
   /* Chaque référence est sélectionnée, puis on se rend à la première ; la
-     barre de sélection mène aux suivantes. Un chapitre entier tapé seul
-     (« Psaume 23 ») ne se sélectionne pas : il s'ouvre sans être mis en
-     évidence (Emmanuel : « ce chapitre entier ne soit pas mis en évidence »).
-     Parmi plusieurs références, il reste sélectionné tout entier, pour que
-     « Psaume 23 ; Psaume 63 » garde les deux dans la barre de sélection ; un
-     livre entier, sans chapitre, ne fait qu'ouvrir le livre. */
+     barre de sélection mène aux suivantes. Un chapitre entier (« Psaume 23 »)
+     entre dans la barre, seul ou parmi d'autres, pour que « Psaume 23 ;
+     Psaume 63 » garde les deux, mais sans que ses versets soient mis en
+     évidence (« t » : chapitre entier, voir marqueSelection) ; Emmanuel :
+     « ce chapitre entier ne soit pas mis en évidence ». Un livre entier, sans
+     chapitre, ne fait qu'ouvrir le livre. */
   function allerRefs(refs){
-    var avecV = refs.filter(function(r){ return r.ch && (r.v1 || refs.length > 1); });
+    var avecV = refs.filter(function(r){ return r.ch; });
     var besoins = {};
     avecV.forEach(function(r){ besoins[r.slug] = 1; });
     return Promise.all(Object.keys(besoins).map(livreDataSur)).then(function(){
@@ -3195,7 +3203,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         var ok = {};
         ch.versets.forEach(function(v){ ok[v.v] = 1; });
         var de = r.v1 || 1, a = r.v1 ? r.v2 : ch.versets.reduce(function(m, x){ return Math.max(m, x.v); }, 0);
-        for (var v = de; v <= a; v++) if (ok[v] && selIdx(r.slug, r.ch, v) < 0) SEL.push({ s: r.slug, c: r.ch, v: v });
+        for (var v = de; v <= a; v++) if (ok[v] && selIdx(r.slug, r.ch, v) < 0) SEL.push(r.v1 ? { s: r.slug, c: r.ch, v: v } : { s: r.slug, c: r.ch, v: v, t: 1 });
       });
       if (avecV.length) { sauveSel(); majPlateau(); }
       var p0 = refs[0];

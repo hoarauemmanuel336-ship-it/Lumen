@@ -448,8 +448,8 @@
   /* Même résultat que la loupe et le champ « Aller à » de la page Bible :
      chaque référence doit être reconnue, sinon on dit laquelle ne l'est pas ;
      puis la page du cadre lit la saisie entière (« #ref= ») et ouvre la
-     Bible avec tous les versets sélectionnés (sauf un chapitre entier tapé
-     seul, qui s'ouvre sans être mis en évidence), que sa barre de sélection
+     Bible avec tous les versets sélectionnés (un chapitre entier entre dans la
+     barre de sélection sans que ses versets soient mis en évidence), que sa barre de sélection
      permet ensuite de parcourir. */
   function vaRefVrai(){
     var champ = document.getElementById('bp-ref');
