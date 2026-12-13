@@ -40,7 +40,7 @@ Le dossier `site/` est le site fabriqué. Il ne vit pas dans le dépôt : Netlif
 
 - La fabrication se lance depuis la racine du dépôt avec `node fabrication/build-bi.js`. Elle écrit le site dans `site/` et se termine par un contrôle qui relit chaque page ; un défaut grave arrête la fabrication.
 - Chaque modification s'essaie dans un navigateur sans tête (Playwright), page par page, en simulant le compte d'Emmanuel et la base de données : la base n'est accessible qu'à son compte.
-- **Avant tout dépôt d'une modification visible, l'IA envoie des captures d'écran à Emmanuel et attend son accord** (« dépose-le »). Les captures montrent l'ordinateur et le téléphone quand la page change sur les deux.
+- **Avant tout dépôt d'un changement d'interface (UI/UX), l'IA envoie des captures d'écran à Emmanuel et attend son accord** (« dépose-le »). Les captures montrent l'ordinateur et le téléphone quand la page change sur les deux. Un changement de contenu (texte des Bibles, cours, documentation…) se dépose sur son seul accord, sans captures (Emmanuel : « les captures sont seulement pour les changements de UI/UX »).
 - Le dépôt se fait sur la branche `main` ; Netlify reconstruit et met en ligne le site en une à deux minutes. Les messages de dépôt sont en français et disent ce qui change pour Emmanuel.
 - Une fabrication du site identique avant et après prouve qu'un rangement de fichiers n'a rien changé au site.
 - Une nouveauté visible pour les lecteurs (un bloc de cours, une page, une fonction) s'ajoute en tête de `racine/nouveautes.html`, datée, en quelques mots, dans le même dépôt ; un projet qui aboutit quitte « À venir ».
