@@ -1,0 +1,157 @@
+{
+ "notes": [
+  {
+   "unite": 28,
+   "livre": "amos",
+   "ref": "9:13",
+   "action": "garder",
+   "texte": "La récolte sera si abondante qu’on n’aura pas fini de moissonner quand viendra le temps de labourer : les saisons se rejoignent, et l’attente disparaît. Jésus parle de la même façon. On disait : “Encore quatre mois, et vient la moisson” (Jean 4:35) ; il répond : “Déjà le moissonneur reçoit son salaire et récolte du fruit pour la vie éternelle” (Jean 4:36). Avec lui, le temps promis est arrivé : le Royaume commence, et l’Église en est sur terre « le germe et le commencement » (Catéchisme, n° 541).",
+   "verdict": "corrigee",
+   "remarque": "Le rapprochement avec Jean 4:35-36 reste une lecture de l'Écriture par l'Écriture : la note dit seulement que Jésus « parle de la même façon », sans prêter ce lien à la tradition ni affirmer une citation d'Amos ; la source Matthew Poole est retirée. Image d'Amos précisée (le laboureur rejoint le moissonneur : la moisson dure jusqu'aux labours). CEC 541 vérifié sur vatican.va : l'Église est sur terre « le germe et le commencement du Royaume de Dieu » (LG 5). Jean 4:35 et 4:36 conformes à la Chérubin. Pas de doublon (Amos 9:11 porte l'entrée des nations).",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 541)",
+    "Bible Chérubin du site (Amos 9:13, Jean 4:35-36), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 35,
+   "livre": "luc",
+   "ref": "17:33",
+   "action": "garder",
+   "texte": "Jésus parle du jour où le Fils de l’homme se révélera : ce jour-là, il ne faudra pas revenir en arrière, même pour ses affaires (Luc 17:30-31). La femme de Lot l’a fait : elle “regarda en arrière et devint une colonne de sel” (Genèse 19:26). “La gardera vivante” traduit le grec *zōogoneō*, « garder en vie ». Au retour du Christ, la vie qu’on aura accepté de perdre sera gardée pour la vie éternelle.",
+   "verdict": "corrigee",
+   "remarque": "Gaudium et spes n° 24 retiré : Marc 8:35 (final-33) cite déjà ce passage pour la même idée (nouvelles-A.json n'existe pas encore, Marc 8:35 garde donc GS 24). Angle propre à Luc 17:33 : seul de ses parallèles (Marc 8:35, Luc 9:24, Jean 12:25) à se trouver dans le discours sur le jour du Fils de l'homme ; la note porte sur le retour du Christ et la vie éternelle. *zōogoneō* vérifié (biblehub 2225, Thayer : « to preserve alive », Luc 17:33) ; le sens « mettre au monde vivant » et le renvoi à 1 Timothée 6:13 sont écartés (leçon de ce verset discutée selon les manuscrits). Genèse 19:26 conforme.",
+   "sources": [
+    "https://biblehub.com/greek/2225.htm (zōogoneō : Thayer « to preserve alive », Luc 17:33)",
+    "Bible Chérubin du site (Luc 17:30-33, Genèse 19:26), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 35,
+   "livre": "luc",
+   "ref": "22:29",
+   "action": "garder",
+   "texte": "“Je dispose” traduit le grec *diatithemai*, d’où vient *diathēkē*, l’“Alliance” que Jésus vient de sceller dans son sang (Luc 22:20). Ce verbe dit qu’on attribue un bien par contrat ou par testament : la veille de sa mort, Jésus remet le royaume aux Douze comme le Père le lui a remis, et ils siégeront “pour juger les douze tribus d’Israël” (Luc 22:30). Le Catéchisme cite ces versets : les Apôtres « restent pour toujours associés au Royaume du Christ car celui-ci dirige par eux l’Église » (n° 551).",
+   "verdict": "bonne",
+   "remarque": "CEC 551 vérifié sur vatican.va (« Ils restent pour toujours associés au Royaume du Christ car celui-ci dirige par eux l'Église », puis citation de Lc 22, 29-30). *diatithemai* (biblehub 1303 : « dispose by assignment, compact, or bequest ») et *diathēkē* « from diatithemai » (biblehub 1242) vérifiés. Luc 22:20 et 22:30 conformes (l'alerte du script « citation sans référence » sur “Alliance” est fausse : le mot est dans Luc 22:20, cité juste après). Hébreux 9:16 traite le double sens alliance-testament, mais pour la mort du Christ ; ici le point de foi est la part des Apôtres au Royaume : pas de doublon.",
+   "sources": [
+    "https://biblehub.com/greek/1303.htm (diatithemai : « dispose (by assignment, compact, or bequest) », « to make a covenant », « to make a testament »)",
+    "https://biblehub.com/greek/1242.htm (diathēkē, « From diatithemai » ; Luc 22:20)",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (Catéchisme, n° 551)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 37,
+   "livre": "jean",
+   "ref": "14:1",
+   "action": "garder",
+   "texte": "À la veille de sa Passion, Jésus demande pour lui-même la foi que l’on doit à Dieu : le grec emploie deux fois la même tournure, *pisteuete eis*, « croire en », pour Dieu et pour lui. Le Catéchisme cite ce verset pour enseigner : « Pour le chrétien, croire en Dieu, c’est inséparablement croire en Celui qu’Il a envoyé » (n° 151). On peut croire ainsi en Jésus, ajoute-t-il, « parce qu’Il est Lui-même Dieu, le Verbe fait chair ».",
+   "verdict": "bonne",
+   "remarque": "CEC 151 vérifié sur vatican.va : cite Jn 14, 1 ; « Pour le chrétien, croire en Dieu, c'est inséparablement croire en Celui qu'Il a envoyé » et « parce qu'Il est Lui-même Dieu, le Verbe fait chair » mot pour mot. Grec vérifié (pisteuete eis ton Theon / eis eme pisteuete). Jean 1:18 cite aussi le n° 151, mais pour le Fils qui révèle le Père : idées différentes.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PX.HTM (n° 151)",
+    "https://biblehub.com/interlinear/john/14-1.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (verset)"
+   ]
+  },
+  {
+   "unite": 38,
+   "livre": "actes",
+   "ref": "9:20",
+   "action": "garder",
+   "texte": "Tout juste baptisé, Saul proclame que Jésus est “le Fils de Dieu”, titre que le livre des Actes ne lui donne qu’ici. Il annonce ce qu’il vient de recevoir : Dieu a voulu, écrira-t-il, “révéler en moi son Fils pour que je l’annonce parmi les nations” (Galates 1:16). Le Catéchisme cite ce verset et voit dans la filiation divine de Jésus ce qui sera « dès le début le centre de la foi apostolique professée d’abord par Pierre comme fondement de l’Église » (n° 442).",
+   "verdict": "bonne",
+   "remarque": "CEC 442 vérifié sur vatican.va : cite Ac 9, 20 et Ga 1, 15-16 ; « dès le début […] le centre de la foi apostolique […] professée d'abord par Pierre comme fondement de l'Église » (les renvois entre parenthèses du Catéchisme sont omis dans la citation). « Fils de Dieu » : seul emploi dans les Actes, vérifié dans la Chérubin et la Séraphin (Actes 8:37 absent des deux). Galates 1:16 conforme.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "https://biblehub.com/interlinear/acts/9-20.htm",
+    "https://biblehub.com/greek/strongs_5207.htm"
+   ]
+  },
+  {
+   "unite": 42,
+   "livre": "1-corinthiens",
+   "ref": "11:23",
+   "action": "garder",
+   "texte": "Les mots “il était livré” traduisent le grec *paredideto*, un imparfait : Jésus est en train d’être livré pendant qu’il prend le pain. C’est alors qu’il se donne lui-même : “Ceci est mon corps, qui est pour vous” (1 Corinthiens 11:24). Le Catéchisme cite ce verset : « La veille de sa passion, alors qu’Il était encore libre, Jésus a fait de cette dernière Cène avec ses apôtres le mémorial de son offrande volontaire au Père » (n° 610).",
+   "verdict": "bonne",
+   "remarque": "*paredideto* : imparfait, vérifié (biblehub interlinéaire). CEC 610 vérifié sur vatican.va : cite « la nuit où Il fut livré » (1 Co 11, 23) ; citation « La veille de sa passion […] offrande volontaire au Père » mot pour mot. 1 Corinthiens 11:24 conforme. Distincte de 11:24 (le mémorial, CEC 1363-1364) : ici l'offrande libre.",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/11-23.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "unite": 42,
+   "livre": "1-corinthiens",
+   "ref": "13:12",
+   "action": "garder",
+   "texte": "En cette vie, on connaît Dieu “dans un miroir”, par des reflets : ce qu’il a fait et ce qu’il dit de lui. Saint Thomas d’Aquin, après saint Augustin, voit dans le miroir et l’énigme des ressemblances qui mènent à Dieu sans le montrer tel qu’il est. Aucune image créée ne le peut. Au ciel, les élus verront donc Dieu “face à face”, en lui-même, et Dieu fortifiera leur intelligence par une lumière qu’il donne, la lumière de gloire (Somme théologique, I, q. 12, a. 2).",
+   "verdict": "corrigee",
+   "remarque": "Thomas, I, q. 12, a. 2 vérifié sur newadvent : le sed contra cite saint Augustin (De Trin. XV) pour qui le miroir et l'énigme de l'Apôtre sont des ressemblances ; le corps de l'article dit qu'aucune ressemblance créée ne représente l'essence divine et nomme la lumière de gloire qui fortifie l'intelligence. Note recentrée sur une seule idée (la vision sans intermédiaire, opposée au miroir) : le passage sur *ginōskō* / *epignōsomai* (exact, vérifié) est retiré. Angle propre : une dizaine de notes citent déjà 1 Corinthiens 13:12 ou le n° 1023 pour la vision face à face, et 1 Timothée 6:16 porte le n° 1028 (Dieu donne la capacité de le voir) ; celle-ci explique le miroir et l'énigme.",
+   "sources": [
+    "https://www.newadvent.org/summa/1012.htm (I, q. 12, a. 2 : sed contra et corps de l'article)",
+    "Bible Chérubin du site (1 Corinthiens 13:12)"
+   ]
+  },
+  {
+   "unite": 42,
+   "livre": "1-corinthiens",
+   "ref": "15:6",
+   "action": "garder",
+   "texte": "Paul donne un détail que les Corinthiens pouvaient vérifier : la plupart de ces cinq cents frères “sont encore vivants”. Le Catéchisme renvoie à ce passage : la foi de la première communauté est fondée « sur le témoignage d’hommes concrets, connus des chrétiens et, pour la plupart, vivant encore parmi eux » (n° 642). La Résurrection du Christ « est un événement réel qui a eu des manifestations historiquement constatées » (n° 639).",
+   "verdict": "corrigee",
+   "remarque": "Vérifié sur vatican.va : le n° 642 mentionne les « plus de cinq cents personnes » et renvoie à 1 Co 15, 4-8, citation mot pour mot ; le n° 639 ne cite que 1 Co 15, 3-4 : la note ne dit donc plus que le n° 639 renvoie à ce passage, et finit sur la Résurrection, événement réel (citation exacte). Actes 1:22 cite aussi le n° 642, mais pour les apôtres pierres de fondation : pas de doublon.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 639, 642)",
+    "Bible Chérubin du site (1 Corinthiens 15:6)"
+   ]
+  },
+  {
+   "unite": 43,
+   "livre": "2-corinthiens",
+   "ref": "2:15",
+   "action": "garder",
+   "texte": "“Bonne odeur” traduit le grec *euōdia*, « parfum ». À la confirmation, le baptisé reçoit une onction d’huile parfumée, le saint chrême (Catéchisme, n° 1289). Le Catéchisme cite ce verset pour dire le sens de cette onction : par la confirmation, les chrétiens « participent davantage à la mission de Jésus-Christ et à la plénitude de l’Esprit Saint dont Il est comblé, afin que toute leur vie dégage “la bonne odeur du Christ” » (n° 1294).",
+   "verdict": "corrigee",
+   "remarque": "Erreur corrigée : le n° 1289 ne cite pas 2 Co 2, 15 (seul renvoi : Ac 10, 38) ; c'est le n° 1294 qui le cite (« cf. 2 Co 2, 15 »), vérifié sur vatican.va, citation mot pour mot. Le n° 1289 sert seulement pour « une onction d'huile parfumée (chrême) ». *euōdia* vérifié (biblehub 2175). Pas de doublon : Actes 11:26 et 2 Corinthiens 1:21 portent le nom de « chrétien » (n° 1289), Éphésiens 5:2 et Philippiens 4:18 le parfum du sacrifice.",
+   "sources": [
+    "https://biblehub.com/greek/2175.htm (euōdia, 3 emplois : 2 Co 2:15, Ép 5:2, Ph 4:18)",
+    "https://www.vatican.va/archive/FRA0013/__P3L.HTM (CEC 1289 : « une onction d’huile parfumée (chrême) »)",
+    "https://www.vatican.va/archive/FRA0013/__P3M.HTM (CEC 1294, citation relue mot pour mot)",
+    "Bible Chérubin du site (contenu/bible.json), citation vérifiée par script"
+   ]
+  },
+  {
+   "unite": 44,
+   "livre": "ephesiens",
+   "ref": "2:12",
+   "action": "garder",
+   "texte": "“Sans Dieu” traduit le grec *atheoi*, d’où vient notre mot « athée » ; le Nouveau Testament ne l’emploie qu’ici. Les Éphésiens avaient des dieux et une religion, remarque Benoît XVI, mais ces dieux ne leur donnaient pas d’espérance (Spe salvi, n° 2). Celui qui ne connaît pas Dieu peut avoir bien des espérances, mais il « est dans le fond sans espérance, sans la grande espérance qui soutient toute l’existence ». Cette grande espérance, « ce ne peut être que Dieu » (n° 27).",
+   "verdict": "bonne",
+   "remarque": "Spe salvi vérifié sur vatican.va : n° 2 (« qu'ils avaient eu des dieux, qu'ils avaient eu une religion », paraphrase fidèle), n° 27 (« est dans le fond sans espérance, sans la grande espérance qui soutient toute l'existence » et « ce ne peut être que Dieu », mot pour mot). *atheos* : seul emploi du Nouveau Testament (biblehub 112). Aucune autre note ne porte cette idée.",
+   "sources": [
+    "https://www.vatican.va/content/benedict-xvi/fr/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html (n° 2, 3 et 27, citations du n° 27 mot pour mot)",
+    "https://biblehub.com/greek/112.htm (ἄθεος, seul emploi du NT : Éphésiens 2:12)",
+    "https://www.cnrtl.fr/etymologie/athée (« athée », du grec ἄθεος)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 45,
+   "livre": "ephesiens",
+   "ref": "4:6",
+   "action": "garder",
+   "texte": "Paul dit du Père, en trois prépositions grecques, comment il est présent : *epi*, “au-dessus de tous”, *dia*, “à travers tous”, et *en*, “en tous”. Saint Irénée de Lyon, au IIe siècle, y reconnaît la Trinité : le Père est au-dessus de tout, le Verbe passe à travers toutes choses, et l’Esprit est en nous tous, l’eau vive que le Seigneur donne aux croyants (Contre les hérésies, V, 18, 2). Le Dieu unique reste au-dessus de sa création et la rejoint par son Verbe et son Esprit.",
+   "verdict": "bonne",
+   "remarque": "Irénée, Contre les hérésies, V, 18, 2 vérifié sur newadvent : le Père au-dessus de tout, le Verbe à travers toutes choses, l'Esprit en nous tous, l'eau vive donnée à ceux qui croient. Prépositions *epi*, *dia*, *en* vérifiées (biblehub interlinéaire). Romains 9:5 cite Irénée (III, 16, 3) pour une autre idée : pas de doublon.",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103518.htm (Irénée, Contre les hérésies, V, 18, 2)",
+    "https://biblehub.com/interlinear/ephesians/4-6.htm (epi, dia, en pantōn/pasin)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ]
+}

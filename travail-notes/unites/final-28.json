@@ -486,14 +486,13 @@
   {
    "livre": "amos",
    "ref": "9:13",
-   "texte": "Dans les jours que Dieu promet, la récolte sera si abondante que le laboureur rejoindra le moissonneur : entre les semailles et la moisson, il n’y aura plus d’attente. Jésus annonce que ces jours sont venus : “Déjà le moissonneur reçoit son salaire et récolte du fruit pour la vie éternelle, si bien que le semeur se réjouit avec le moissonneur” (Jean 4:36). Avec lui, le Royaume promis commence, et l’Église qu’il rassemble en est sur terre « le germe et le commencement » (Catéchisme, n° 541).",
+   "texte": "La récolte sera si abondante qu’on n’aura pas fini de moissonner quand viendra le temps de labourer : les saisons se rejoignent, et l’attente disparaît. Jésus parle de la même façon. On disait : “Encore quatre mois, et vient la moisson” (Jean 4:35) ; il répond : “Déjà le moissonneur reçoit son salaire et récolte du fruit pour la vie éternelle” (Jean 4:36). Avec lui, le temps promis est arrivé : le Royaume commence, et l’Église en est sur terre « le germe et le commencement » (Catéchisme, n° 541).",
    "origine": "nouvelle",
    "sources": [
-    "https://biblehub.com/interlinear/amos/9-13.htm (ḥō·w·rêš, « celui qui laboure » ; wə·nig·gaš, Strong 5066, « s’approchera » ; baq·qō·ṣêr, « du moissonneur »)",
-    "https://biblehub.com/commentaries/john/4-36.htm (Matthew Poole rapproche Jean 4:36 d’Amos 9:13)",
-    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 541 : l’Église, « le germe et le commencement du Royaume de Dieu », LG 5)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 541)",
+    "Bible Chérubin du site (Amos 9:13, Jean 4:35-36), citations vérifiées par script"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "abdias",

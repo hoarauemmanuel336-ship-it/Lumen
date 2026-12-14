@@ -531,7 +531,8 @@
     "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
     "https://biblehub.com/interlinear/acts/9-20.htm",
     "https://biblehub.com/greek/strongs_5207.htm"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "actes",

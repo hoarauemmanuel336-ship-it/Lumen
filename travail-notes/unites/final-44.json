@@ -473,7 +473,8 @@
     "https://biblehub.com/greek/112.htm (ἄθεος, seul emploi du NT : Éphésiens 2:12)",
     "https://www.cnrtl.fr/etymologie/athée (« athée », du grec ἄθεος)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "ephesiens",

@@ -144,14 +144,15 @@
   {
    "livre": "2-corinthiens",
    "ref": "2:15",
-   "texte": "“Bonne odeur” traduit le grec *euōdia*, « parfum ». Le Catéchisme cite ce verset à propos du saint chrême, l’huile parfumée dont on oint les confirmés (n° 1289). Par la confirmation, dit-il, les chrétiens « participent davantage à la mission de Jésus-Christ et à la plénitude de l’Esprit Saint dont Il est comblé, afin que toute leur vie dégage “la bonne odeur du Christ” » (n° 1294).",
+   "texte": "“Bonne odeur” traduit le grec *euōdia*, « parfum ». À la confirmation, le baptisé reçoit une onction d’huile parfumée, le saint chrême (Catéchisme, n° 1289). Le Catéchisme cite ce verset pour dire le sens de cette onction : par la confirmation, les chrétiens « participent davantage à la mission de Jésus-Christ et à la plénitude de l’Esprit Saint dont Il est comblé, afin que toute leur vie dégage “la bonne odeur du Christ” » (n° 1294).",
    "origine": "nouvelle",
    "sources": [
     "https://biblehub.com/greek/2175.htm (euōdia, 3 emplois : 2 Co 2:15, Ép 5:2, Ph 4:18)",
     "https://www.vatican.va/archive/FRA0013/__P3L.HTM (CEC 1289 : « une onction d’huile parfumée (chrême) »)",
     "https://www.vatican.va/archive/FRA0013/__P3M.HTM (CEC 1294, citation relue mot pour mot)",
     "Bible Chérubin du site (contenu/bible.json), citation vérifiée par script"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "2-corinthiens",

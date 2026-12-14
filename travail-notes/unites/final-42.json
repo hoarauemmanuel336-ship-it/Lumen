@@ -586,7 +586,8 @@
     "https://biblehub.com/interlinear/1_corinthians/11-23.htm",
     "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
     "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-corinthiens",
@@ -739,13 +740,13 @@
   {
    "livre": "1-corinthiens",
    "ref": "13:12",
-   "texte": "Paul change de verbe. À présent, “ma connaissance est partielle” : le grec dit *ginōskō*, « je connais ». Alors il connaîtra pleinement, *epignōsomai*, du verbe même qui dit comment Dieu le connaît déjà : “comme je suis connu”. Voir Dieu “face à face”, c’est le connaître sans intermédiaire. Saint Thomas d’Aquin l’explique : aucune image créée ne peut montrer Dieu tel qu’il est, et Dieu fortifie l’intelligence des élus par une lumière qu’il donne, la lumière de gloire (Somme théologique, I, q. 12, a. 2).",
+   "texte": "En cette vie, on connaît Dieu “dans un miroir”, par des reflets : ce qu’il a fait et ce qu’il dit de lui. Saint Thomas d’Aquin, après saint Augustin, voit dans le miroir et l’énigme des ressemblances qui mènent à Dieu sans le montrer tel qu’il est. Aucune image créée ne le peut. Au ciel, les élus verront donc Dieu “face à face”, en lui-même, et Dieu fortifiera leur intelligence par une lumière qu’il donne, la lumière de gloire (Somme théologique, I, q. 12, a. 2).",
    "origine": "relue",
    "sources": [
-    "https://biblehub.com/interlinear/1_corinthians/13-12.htm",
-    "https://www.newadvent.org/summa/1012.htm",
-    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+    "https://www.newadvent.org/summa/1012.htm (I, q. 12, a. 2 : sed contra et corps de l'article)",
+    "Bible Chérubin du site (1 Corinthiens 13:12)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-corinthiens",
@@ -836,12 +837,13 @@
   {
    "livre": "1-corinthiens",
    "ref": "15:6",
-   "texte": "Paul donne un détail que les Corinthiens pouvaient vérifier : la plupart de ces cinq cents frères “sont encore vivants”. Le Catéchisme renvoie à ce passage pour dire que la Résurrection « est un événement réel qui a eu des manifestations historiquement constatées » (n° 639). La foi de la première communauté est fondée « sur le témoignage d’hommes concrets, connus des chrétiens et, pour la plupart, vivant encore parmi eux » (n° 642).",
+   "texte": "Paul donne un détail que les Corinthiens pouvaient vérifier : la plupart de ces cinq cents frères “sont encore vivants”. Le Catéchisme renvoie à ce passage : la foi de la première communauté est fondée « sur le témoignage d’hommes concrets, connus des chrétiens et, pour la plupart, vivant encore parmi eux » (n° 642). La Résurrection du Christ « est un événement réel qui a eu des manifestations historiquement constatées » (n° 639).",
    "origine": "nouvelle",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
-    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 639, 642)",
+    "Bible Chérubin du site (1 Corinthiens 15:6)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-corinthiens",

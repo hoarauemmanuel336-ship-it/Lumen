@@ -35,7 +35,8 @@
     "https://www.newadvent.org/fathers/0103518.htm (Irénée, Contre les hérésies, V, 18, 2)",
     "https://biblehub.com/interlinear/ephesians/4-6.htm (epi, dia, en pantōn/pasin)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "ephesiens",

@@ -213,7 +213,8 @@
     "https://www.vatican.va/archive/FRA0013/__PX.HTM (n° 151)",
     "https://biblehub.com/interlinear/john/14-1.htm",
     "contenu/bible.json et contenu/bible-seraphin.json (verset)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jean",
