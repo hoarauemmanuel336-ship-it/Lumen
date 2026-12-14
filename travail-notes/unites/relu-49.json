@@ -1,0 +1,1180 @@
+{
+ "unite": 49,
+ "decisions": [
+  {
+   "livre": "hebreux",
+   "ref": "3:6",
+   "action": "reecrire",
+   "idee": "L’Église est la maison de Dieu, faite des croyants, et l’on en demeure en gardant l’espérance jusqu’au bout.",
+   "apres": "“Sa maison, c’est nous” : la maison que le Christ gouverne en Fils est faite des croyants eux-mêmes. Le Catéchisme range ce nom parmi ceux de l’Église : « la maison de Dieu », celle « dans laquelle habite sa famille » (n° 756). L’auteur pose une condition, “pourvu que nous gardions l’assurance et la fierté de l’espérance” : on reste de cette maison en tenant ferme jusqu’au bout.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 756, citations vérifiées)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La première moitié (Moïse serviteur, le Christ Fils, Nombres 12:7) redisait la note ajoutée sous Nombres 12:7 (unité 4), qui fait le même chemin avec les mêmes versets. La note part maintenant de ce qui est propre au verset : « sa maison, c’est nous » et la condition qui suit. Catéchisme n° 756 cité mot pour mot (vatican.va)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "3:7",
+   "action": "reecrire",
+   "idee": "Par l’Écriture qu’il a inspirée, Dieu parle encore aujourd’hui à son Église.",
+   "apres": "L’auteur cite le Psaume 95, écrit des siècles plus tôt, et dit que l’Esprit Saint le “dit”, au présent : par l’Écriture, Dieu parle encore. Le Catéchisme reprend le concile Vatican II : « Dieu qui parla jadis ne cesse de converser avec l’Épouse de son Fils bien-aimé » (n° 79). Ce psaume sert d’ordinaire d’invitatoire, la prière qui ouvre la Liturgie des Heures, et l’Église réentend ainsi chaque matin cet “aujourd’hui”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PL.HTM (CEC 79, citation vérifiée)",
+    "https://en.wikipedia.org/wiki/Invitatory (psaume 94/95, invitatoire, remplaçable par 99, 66 ou 23)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 105 (« Dieu est l’Auteur de l’Écriture ») est déjà sous Actes 28:25, pour la même idée. La note s’appuie maintenant sur le présent “dit” et sur le n° 79 (vérifié sur vatican.va). « Il sert d’invitatoire » devient « d’ordinaire » : d’autres psaumes peuvent le remplacer."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "L’incrédulité est un éloignement du Dieu vivant ; l’apostasie en est la forme achevée.",
+   "apres": "“Qui se détourne” traduit le grec *apostēnai*, le verbe d’où vient le mot « apostasie ». L’auteur relie ce départ à un “cœur mauvais et incrédule” : on s’éloigne de Dieu quand on cesse de lui faire confiance. Le Catéchisme appelle apostasie le rejet total de la foi chrétienne (n° 2089). Celui que l’on quitte ainsi est le “Dieu vivant”, qui continue de parler, comme dans le psaume que l’auteur vient de citer.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Fond juste : n° 2089 (apostasie, rejet total de la foi chrétienne) vérifié dans le texte anglais officiel du Vatican ; *apostēnai* exact."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "La parole de Dieu ne porte son fruit que si elle est reçue dans la foi.",
+   "apres": "“Unis” traduit le grec *synkerannymi*, « mélanger », comme on mêle deux liquides. Tout Israël avait entendu la promesse, mais seuls Josué et Caleb l’ont accueillie avec foi, et seuls ils sont entrés dans le pays (Nombres 14:30). Les autres l’avaient entendue sans s’y mêler. La parole de Dieu ne sauve pas par le seul fait d’être entendue : elle porte son fruit quand celui qui l’écoute lui donne sa foi.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *synkerannymi* exact (participe *synkekerasmenous*) ; Nombres 14:30 conforme à la Chérubin."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "4:9",
+   "action": "reecrire",
+   "idee": "Le vrai sabbat est le repos éternel du peuple de Dieu en Dieu.",
+   "apres": "Pour dire ce “repos de sabbat”, l’auteur emploie un mot que le Nouveau Testament n’a nulle part ailleurs, *sabbatismos*. Ni la terre où Josué fit entrer Israël (Hébreux 4:8) ni le septième jour ne sont ce repos : il reste à venir, et c’est le repos du peuple de Dieu en Dieu lui-même. Le Catéchisme le décrit avec saint Augustin : « Là nous reposerons et nous verrons ; nous verrons et nous aimerons ; nous aimerons et nous louerons » (n° 1720).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5E.HTM (CEC 1720, citation d’Augustin, Cité de Dieu XXII, 30, vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 2175 (le dimanche accomplit le sabbat) revient déjà dans six notes (Exode 20:8, Lévitique 23:3, Isaïe 58:13…). Le repos éternel est dit maintenant avec saint Augustin, cité au n° 1720 (texte vérifié sur vatican.va : « Là nous reposerons », sans « nous » redoublé)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "La parole de Dieu est vivante : Dieu y parle aujourd’hui et y juge le cœur.",
+   "apres": "La parole “juge les intentions et les pensées du cœur” : le grec dit *kritikos*, « capable de juger », d’où vient notre mot « critique ». Elle est “vivante” parce que Dieu y parle aujourd’hui. Le concile Vatican II enseigne que, dans les Livres saints, le Père qui est aux cieux vient avec tendresse au-devant de ses fils et entre en conversation avec eux (Dei Verbum, n° 21). Lire l’Écriture, c’est se tenir devant celui à qui “tout est nu et découvert” (Hébreux 4:13).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *kritikos* exact ; Dei Verbum n° 21 rendu en paraphrase fidèle."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "4:14",
+   "action": "reecrire",
+   "idee": "La foi que l’Église professe d’une seule voix tient ferme parce que Jésus, le Fils, est entré pour nous auprès de Dieu.",
+   "apres": "Le grand prêtre d’Israël passait le voile du Temple ; Jésus “a traversé les cieux” pour entrer auprès de Dieu. “La foi que nous professons” traduit le grec *homologia*, littéralement « dire la même chose » : la confession que tous les croyants prononcent ensemble. Les croyants la tiennent ferme parce que celui qui en est le garant, “Jésus, le Fils de Dieu”, est déjà entré auprès du Père.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *homologia* exact ; une idée, propre au verset."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "4:15",
+   "action": "reecrire",
+   "idee": "Le Christ a été vraiment éprouvé comme nous, sans jamais pécher : il est vrai homme.",
+   "apres": "“Éprouvé” traduit le grec *peirazō*, qui veut dire aussi « tenter ». Jésus a connu la tentation au désert et l’angoisse au jardin des Oliviers, sans jamais consentir au péché. Le concile de Chalcédoine, en 451, a repris ce verset dans sa définition de la foi : le Christ est vrai Dieu et vrai homme, « semblable à nous en tout, à l’exception du péché » (Catéchisme, n° 467). C’est pourquoi il peut “compatir à nos faiblesses”.",
+   "raison": "",
+   "sources": [
+    "CEC 467 : https://www.vatican.va/archive/FRA0013/__P1G.HTM (citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : citation du n° 467 (Chalcédoine) vérifiée par l’auteur sur vatican.va ; Romains 8:3 cite ce verset pour une autre idée."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "4:16",
+   "action": "reecrire",
+   "idee": "La prière chrétienne s’approche de Dieu avec la parrêsia, l’assurance confiante d’un enfant.",
+   "apres": "“Avec assurance” traduit le grec *parrēsia*, la franchise de celui qui ose tout dire. Le Catéchisme y voit une « belle expression typiquement chrétienne » de l’esprit dans lequel on prie le Père : la confiance filiale et la certitude d’être aimé (n° 2778). Le croyant peut parler ainsi à Dieu parce que le grand prêtre qui l’introduit auprès de lui a partagé nos faiblesses (Hébreux 4:15).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9V.HTM (CEC 2778, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Citation fausse corrigée : le n° 2778 ne dit pas « beau mot, typiquement chrétien » mais « par la belle expression typiquement chrétienne : *parrhésia* » (vatican.va). La dernière phrase, qui redisait l’idée, est retirée."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "5:2",
+   "action": "reecrire",
+   "idee": "Le prêtre pris d’entre les hommes partage leur faiblesse, et la grâce du Christ passe pourtant par lui.",
+   "apres": "“Capable d’indulgence” traduit le grec *metriopathein*, « modérer ses sentiments » : le grand prêtre traite avec douceur ceux qui s’égarent, parce qu’il connaît sa propre faiblesse. L’Église le dit de ses prêtres : la présence du Christ dans le ministre ne le met pas à l’abri de toutes les faiblesses humaines, mais ses fautes n’empêchent pas la grâce de porter son fruit, au moins dans les sacrements (Catéchisme, n° 1550).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : n° 1550 vérifié sur vatican.va (« même le péché du ministre ne peut empêcher le fruit de grâce ») ; *metriopathein* exact."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "5:4",
+   "action": "reecrire",
+   "idee": "Le sacerdoce est un appel de Dieu, que nul ne peut revendiquer comme un droit.",
+   "apres": "Aaron n’a pas choisi d’être prêtre : Dieu l’a désigné (Exode 28:1). Le Christ lui-même “ne s’est pas attribué à lui-même la gloire de devenir grand prêtre” (Hébreux 5:5). L’Église en tire une règle pour le sacrement de l’ordre : personne n’a un droit à le recevoir, car « nul ne s’arroge à soi-même cette charge. On y est appelé par Dieu » (Catéchisme, n° 1578).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : citation du n° 1578 vérifiée mot pour mot sur vatican.va. Exode 28:1, 2 Chroniques 13:9 et 1 Maccabées 10:20 citent ce verset avec le même numéro ; ce verset en est la source et garde la note (à arbitrer : ces trois notes pourraient s’alléger)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "5:7",
+   "action": "reecrire",
+   "idee": "Le Père a exaucé la prière du Fils dans son agonie en le ressuscitant.",
+   "apres": "Le verset évoque l’agonie au jardin des Oliviers. “Piété” traduit le grec *eulabeia*, la crainte respectueuse du fils qui s’en remet à son père. Jésus prie “celui qui pouvait le sauver de la mort”, et il meurt pourtant : il est exaucé au-delà de sa mort. Le Catéchisme le dit de ce cri : le Père l’accueille et, au-delà de toute espérance, l’exauce en ressuscitant son Fils (n° 2606).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM (CEC 2606, cite He 5, 7-9, vérifié)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Fond juste (n° 2606 vérifié, il cite ce verset). Ordre repris pour finir sur le point de foi et non sur le mot grec. Habacuc 3:13 cite aussi ce verset pour la même idée : ce verset reste le meilleur appui, la note est gardée."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "5:8",
+   "action": "supprimer",
+   "idee": "Le Fils a appris l’obéissance dans sa volonté humaine, soumise au Père jusque dans la souffrance.",
+   "apres": "",
+   "raison": "L’idée (la volonté humaine du Fils qui obéit au Père, n° 475) est portée par Matthieu 26:39, Marc 14:36, Luc 22:42 et Jean 12:27, avec la même citation ; l’apprentissage humain du Christ par Luc 2:52 (n° 472), et le n° 2825 qui cite ce verset par Matthieu 6:10.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon : quatre notes des évangiles citent le même n° 475 pour la même idée. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "5:9",
+   "action": "ajouter",
+   "idee": "La croix du Christ est la cause unique du salut éternel.",
+   "apres": "Mené à son accomplissement par la Passion, le Christ est devenu “la source d’un salut éternel” : en grec *aitios*, celui de qui le salut provient. Le concile de Trente enseigne que, par sa très sainte passion sur le bois de la croix, il nous a mérité la justification ; le Catéchisme y lit le caractère unique de son sacrifice, « principe de salut éternel » (n° 617). Aussi l’Église vénère-t-elle la croix en chantant : « Salut, O Croix, notre unique espérance ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 617, citations vérifiées ; Trente, DS 1529)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Ajout : le Catéchisme cite ce verset (n° 617, vérifié sur vatican.va) pour dire le caractère unique du sacrifice de la croix, et le n° 617 ne sert dans aucune autre note. Point de foi fort et propre au verset."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "5:14",
+   "action": "reecrire",
+   "idee": "La foi adulte suppose une conscience exercée à discerner le bien et le mal, ce qui s’apprend toute la vie.",
+   "apres": "Le jugement “exercé” traduit le grec *gegymnasmena*, de la famille de « gymnase » : le discernement s’entraîne comme le corps d’un athlète. Savoir distinguer le bien du mal ne vient pas d’un coup ; on l’acquiert par la pratique, en mettant en œuvre la parole reçue. Le Catéchisme dit de même que l’éducation de la conscience est la tâche de toute une vie (n° 1784).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *gegymnasmena* exact ; n° 1784 (l’éducation de la conscience, tâche de toute la vie) rendu en paraphrase fidèle, employé nulle part ailleurs."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "6:2",
+   "action": "supprimer",
+   "idee": "L’imposition des mains, qui donnait l’Esprit aux baptisés, est l’origine du sacrement de confirmation.",
+   "apres": "",
+   "raison": "Actes 8:17 porte la même idée avec le même n° 1288 (l’imposition des mains, origine de la confirmation), sur le récit même que la note citait.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon d’Actes 8:17 (unité 38), même numéro, même verset cité. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "6:4",
+   "action": "supprimer",
+   "idee": "Le baptême est une illumination : le baptisé reçoit la lumière du Christ.",
+   "apres": "",
+   "raison": "L’illumination baptismale (n° 1216) est sous Actes 9:18, qui cite ce verset, et dans quatre autres notes ; le baptême reçu une seule fois sous Isaïe 44:5 (n° 1272). La lecture de saint Jean Chrysostome sur ce passage passe sous 6:6.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon d’Actes 9:18 (unité 38), qui cite ce verset avec le même n° 1216. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "Le passage exclut un second baptême, non le pardon : l’Église peut remettre toute faute à celui qui se repent.",
+   "apres": "Le verset semble dire qu’un baptisé qui renie sa foi ne peut plus revenir. Saint Jean Chrysostome l’expliquait : ce qui est exclu, ce n’est pas la pénitence, c’est d’être renouvelé une seconde fois par le bain du baptême (Homélies sur l’épître aux Hébreux, 9). Quand les disciples de Novatien refusèrent le pardon à ceux qui avaient renié le Christ dans la persécution, l’Église rejeta cette dureté : il n’est aucune faute, si grave soit-elle, qu’elle ne puisse remettre (Catéchisme, n° 982).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/240209.htm (Chrysostome, homélie 9 : « Not repentance […] But the renewing again by the laver »)",
+    "CEC 982 (vérifié par d’autres unités : 2 Chroniques 33:13, Isaïe 55:7)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note de 6:4 est supprimée (doublon) ; la lecture de saint Jean Chrysostome, vérifiée sur newadvent, vient ici : elle dit ce que le verset exclut (un second baptême) et éclaire le refus du rigorisme de Novatien. La dernière phrase, qui ne s’appuyait sur rien, est retirée."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "6:10",
+   "action": "reecrire",
+   "idee": "Dieu récompense les œuvres faites par amour, et ce mérite est lui-même son don.",
+   "apres": "Dieu serait “injuste” d’oublier : il s’est engagé lui-même à récompenser l’amour. Le concile de Trente cite ce verset : la vie éternelle est à la fois une grâce promise aux enfants de Dieu par Jésus Christ et une récompense rendue aux bonnes œuvres (décret sur la justification, chapitre 16). Ce mérite reste un don, comme le chante la préface des saints, que le Catéchisme cite : « lorsque tu couronnes leurs mérites, tu couronnes tes propres dons » (avant le n° 2006).",
+   "raison": "",
+   "sources": [
+    "https://history.hanover.edu/texts/trent/ct06.html (Trente, session 6, ch. 16, cite He 6, 10, vérifié)",
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (préface des saints en tête de l’article sur le mérite, vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 2008 est déjà cité sous Néhémie 5:19, qui cite aussi ce verset, et dans neuf autres notes. Il est remplacé par la préface des saints que le Catéchisme place en tête de l’article sur le mérite (vérifiée sur vatican.va). Trente, chapitre 16, vérifié : il cite bien ce verset."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "6:18",
+   "action": "supprimer",
+   "idee": "Dieu ne peut mentir : sa promesse, confirmée par serment, rend l’espérance sûre.",
+   "apres": "",
+   "raison": "Nombres 23:19 cite ce verset avec le n° 215 (« Dieu est la Vérité même ») pour la même idée, et Nombres 35:11 le cite pour le refuge ; l’espérance est portée par 6:19.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Nombres 23:19 (unité 4), même verset cité, même numéro du Catéchisme. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "6:19",
+   "action": "reecrire",
+   "idee": "L’espérance chrétienne est fixée au ciel, où Jésus nous a précédés.",
+   "apres": "Une ancre tient le navire en mordant un fond qu’on ne voit pas. Celle de l’espérance est jetée plus loin encore, “au-delà du voile”, dans le sanctuaire du ciel où Jésus est entré “en précurseur” (Hébreux 6:20). Les premiers chrétiens gravaient l’ancre sur les tombes des catacombes, comme signe de l’espérance. Le croyant reste exposé aux tempêtes, mais il est déjà retenu là où se trouve le Christ.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : l’ancre est bien un symbole d’espérance des catacombes ; idée propre au verset."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "7:1",
+   "action": "supprimer",
+   "idee": "Le pain et le vin offerts par Melchisédek préfigurent l’Eucharistie.",
+   "apres": "",
+   "raison": "Le verset ne parle pas du pain et du vin ; la note les prenait à Genèse 14:18, dont la note porte la même idée avec le même n° 1333. La figure de Melchisédek est sous 7:3.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Genèse 14:18 (unité 1) ; l’idée n’est pas dans ce verset. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "7:3",
+   "action": "reecrire",
+   "idee": "Le silence de l’Écriture fait de Melchisédek une figure du Fils éternel, prêtre pour toujours.",
+   "apres": "La Genèse ne dit rien des parents de Melchisédek, ni de sa naissance, ni de sa mort. L’auteur lit ce silence comme un signe : Melchisédek paraît dans l’histoire sans commencement ni fin, et ressemble ainsi au Fils de Dieu. Il ne prétend pas que cet homme n’avait pas de parents ; il montre comment l’Écriture en fait une figure. Le Christ, lui, est le Fils éternel, “prêtre pour toujours selon l’ordre de Melchisédek” (Psaumes 110:4).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : lecture prudente et juste ; Psaumes 110:4 conforme."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "7:25",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité intercède sans cesse pour nous : son salut va jusqu’au bout.",
+   "apres": "Les prêtres de l’ancienne Loi mouraient et d’autres les remplaçaient ; Jésus est “toujours vivant”, et son intercession ne s’interrompt jamais. “Parfaitement” traduit le grec *eis to panteles*, « complètement », « jusqu’au bout » : il sauve entièrement. Le Catéchisme l’enseigne : nos demandes ont été recueillies dans son cri sur la croix et exaucées dans sa résurrection, « c’est pourquoi il ne cesse d’intercéder pour nous auprès du Père » (n° 2741).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9M.HTM (CEC 2741, cite He 7, 25, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 2634 (« l’unique Intercesseur ») revient déjà dans cinq notes, dont Romains 8:34 qui cite ce verset. Remplacé par le n° 2741, qui cite aussi ce verset et n’est employé nulle part ailleurs (vérifié sur vatican.va)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "7:27",
+   "action": "reecrire",
+   "idee": "Le Christ est l’unique prêtre, comme son sacrifice est unique ; les prêtres de l’Église sont ses ministres.",
+   "apres": "Les grands prêtres offraient chaque jour des victimes, et d’abord pour leurs propres péchés. Le Christ, sans péché, offre une seule victime, lui-même, “une fois pour toutes” : il est à la fois le prêtre et l’offrande. Son sacerdoce est unique comme son sacrifice, et les prêtres de l’Église le rendent présent sans s’y ajouter. Le Catéchisme cite saint Thomas d’Aquin commentant ce chapitre : « Aussi le Christ est-Il le seul vrai prêtre, les autres n’étant que ses ministres » (n° 1545).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM (CEC 1545, citation de saint Thomas, In Hebr. 7, 4, vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note réécrite (*ephapax*, la messe rend présent l’unique sacrifice, n° 1367) redisait presque mot pour mot Romains 6:10 (unité 40, relue), qui cite ce verset. Elle porte maintenant l’autre moitié du verset, le prêtre : sacerdoce unique, rendu présent par les ministres (n° 1545, vérifié ; la citation de saint Thomas vient de son commentaire sur ce chapitre)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "8:2",
+   "action": "reecrire",
+   "idee": "Toute liturgie de l’Église est l’exercice du sacerdoce du Christ, ministre du vrai sanctuaire.",
+   "apres": "“Au service” traduit le grec *leitourgos*, celui qui accomplit une *leitourgia*, une œuvre publique faite pour le peuple : c’est de ce mot que vient « liturgie ». Le Christ exerce ce service au ciel, dans le sanctuaire que Dieu a dressé, et toute la liturgie de l’Église vient de lui. Le Catéchisme la définit avec le concile Vatican II comme « l’exercice de la fonction sacerdotale de Jésus-Christ » (n° 1070) : quand l’Église célèbre, c’est son grand prêtre qui agit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2O.HTM (CEC 1069-1070, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Sacrosanctum Concilium n° 8 (avant-goût de la liturgie céleste) est déjà sous Exode 25:40 (unité 2), et la même idée reste sous 12:22 (n° 1139). La note part maintenant du mot *leitourgos* et s’appuie sur le n° 1070 (Sacrosanctum Concilium n° 7), vérifié sur vatican.va et employé nulle part ailleurs."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "8:5",
+   "action": "supprimer",
+   "idee": "Le culte de l’Ancienne Alliance est l’ombre de ce que le Christ accomplit.",
+   "apres": "",
+   "raison": "Exode 25:40 cite ce verset (copie et ombre), et la lecture typologique du n° 129 revient dans sept notes.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon d’Exode 25:40 (unité 2). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "8:6",
+   "action": "supprimer",
+   "idee": "Le Christ est l’unique médiateur ; la mission de Marie et des saints dépend de la sienne.",
+   "apres": "",
+   "raison": "1 Timothée 2:5 porte la même idée avec la même citation de Lumen gentium n° 60 ; l’Alliance meilleure est sous Jérémie 31:31, qui cite ce verset.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de 1 Timothée 2:5 (unité 47, même citation conciliaire) et de Jérémie 31:31. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "8:10",
+   "action": "supprimer",
+   "idee": "La Loi nouvelle est la grâce de l’Esprit Saint, écrite dans le cœur.",
+   "apres": "",
+   "raison": "Jérémie 31:33, l’oracle que ce verset cite, porte la même idée avec les mêmes n° 1965-1966.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon presque mot pour mot de Jérémie 31:33 (unité 24). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "8:13",
+   "action": "reecrire",
+   "idee": "Le culte ancien s’efface devant le Christ, mais l’Ancien Testament reste parole de Dieu.",
+   "apres": "Ce qui vieillit et s’efface, c’est le culte de la première Alliance : la tente, les sacrifices, le sacerdoce d’Aaron, que le Christ accomplit. L’Ancien Testament, lui, reste parole de Dieu. Le Catéchisme le dit nettement : « Les chrétiens vénèrent l’Ancien Testament comme vraie Parole de Dieu », et l’Église a toujours repoussé l’idée de le rejeter sous prétexte que le Nouveau l’aurait rendu caduc, l’erreur de Marcion au IIe siècle (n° 123).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (CEC 121 et 123, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Nostra aetate n° 4, Romains 11:29 et le n° 121 forment déjà la note de Romains 11:29 (unité 41), presque mot pour mot. La note dit maintenant ce que le verset ne veut pas dire avec le n° 123 (vérifié sur vatican.va), employé nulle part ailleurs."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:4",
+   "action": "supprimer",
+   "idee": "L’arche, qui gardait la manne, est une figure de Marie, qui a porté le Christ.",
+   "apres": "",
+   "raison": "Marie, Arche de l’Alliance (n° 2676), est déjà sous 2 Samuel 6:9, Psaumes 132:8, 2 Maccabées 2:7 et Juges 6:12.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Quatre notes portent déjà la même idée avec le même numéro. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:7",
+   "action": "supprimer",
+   "idee": "Le rite annuel du Yom Kippour annonce l’entrée unique du Christ dans le sanctuaire.",
+   "apres": "",
+   "raison": "L’idée (le jour de l’Expiation, entrée annuelle du grand prêtre, accomplie par l’entrée unique du Christ) est portée par la note de 9:12, qui présente le Yom Kippour et l’accomplissement par le Christ.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’idée reste sous 9:12."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:12",
+   "action": "reecrire",
+   "idee": "Le Christ entre au ciel avec son propre sang et obtient une rédemption définitive.",
+   "apres": "Au jour de l’Expiation, en hébreu *Yom Kippour*, le grand prêtre portait derrière le voile le sang d’un taureau et d’un bouc, et il recommençait chaque année (Lévitique 16:14-15). Le Christ entre “avec son propre sang”, une seule fois. “Rédemption” traduit le grec *lytrōsis*, le rachat qui libère un captif. Le Catéchisme voit dans la mort du Christ le sacrifice pascal qui accomplit « la rédemption définitive des hommes » (n° 613).",
+   "raison": "",
+   "sources": [
+    "CEC 613 : https://www.vatican.va/archive/FRA0013/__P1L.HTM (citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : citation du n° 613 vérifiée ; Lévitique 16:14-15 conforme."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:14",
+   "action": "reecrire",
+   "idee": "Toute la Trinité agit dans le sacrifice du Christ : le Fils s’offre au Père par l’Esprit.",
+   "apres": "Le Fils “s’est offert lui-même à Dieu”, son Père, “par l’Esprit éternel” : les trois personnes divines agissent dans le sacrifice de la croix. Saint Jean-Paul II commente ce verset : l’Esprit Saint a agi d’une manière spéciale dans ce don absolu que le Fils fait de lui-même, pour transformer la souffrance en amour rédempteur (Dominum et vivificantem, n° 40). Ce sang purifie la conscience et la rend libre de rendre un culte au Dieu vivant.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html (n° 40, vérifié)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Paraphrase de Dominum et vivificantem n° 40 corrigée d’après le texte : l’encyclique ne dit pas que « l’amour du Fils pour le Père est devenu sacrifice », mais que l’Esprit a agi « pour transformer la souffrance en amour rédempteur »."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:15",
+   "action": "supprimer",
+   "idee": "Le salut du Christ atteint aussi les justes qui l’ont précédé.",
+   "apres": "",
+   "raison": "La libération des justes d’avant le Christ (n° 633) revient dans douze notes ; leur accomplissement avec nous est sous 11:40.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon : n° 633 dans douze notes, et même idée que 11:40 dans cette unité. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:16",
+   "action": "reecrire",
+   "idee": "Le Christ donne sa vie pour que l’Alliance, comme un testament, prenne effet.",
+   "apres": "Le grec *diathēkē* veut dire à la fois « alliance » et « testament », et l’auteur joue sur ce double sens : un testament ne prend effet qu’à la mort de son auteur, et l’Alliance nouvelle reçoit sa force de la mort du Christ. Le latin *testamentum*, qui traduit ce mot, a donné leur nom à l’Ancien et au Nouveau Testament. Ce que le Christ lègue aux siens en mourant, c’est “l’héritage éternel promis” (Hébreux 9:15).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : double sens de *diathēkē* exact."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:22",
+   "action": "reecrire",
+   "idee": "Le sang du Christ, sa vie donnée par amour, obtient le pardon des péchés.",
+   "apres": "Dans la Loi, le sang signifie la vie : “c’est le sang qui fait l’expiation, parce qu’il est la vie” (Lévitique 17:11). Verser le sang, c’est donner une vie. Le Christ donne la sienne, et ce qui confère à son sacrifice sa valeur de rédemption, c’est l’amour « jusqu’à la fin » avec lequel il l’offre (Catéchisme, n° 616). À la Cène, il présente la coupe comme son sang “versé pour la multitude, pour le pardon des péchés” (Matthieu 26:28).",
+   "raison": "",
+   "sources": [
+    "CEC 616 : https://www.vatican.va/archive/FRA0013/__P1L.HTM (citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : citation du n° 616 vérifiée ; Lévitique 17:11 et Matthieu 26:28 conformes."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:24",
+   "action": "reecrire",
+   "idee": "Le Christ est entré au ciel avec notre humanité, pour y paraître en notre faveur.",
+   "apres": "Le grand prêtre se présentait devant Dieu dans le Saint des saints, une pièce bâtie de main d’homme. Le Christ est entré “dans le ciel même”, avec le corps qu’il a reçu de nous, et il s’y tient “devant la face de Dieu”. Le Catéchisme cite ce verset à propos de l’Ascension : au ciel, le Christ exerce sans cesse son sacerdoce (n° 662). Notre humanité se trouve désormais auprès du Père, et il l’y présente “en notre faveur”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (CEC 662, cite He 9, 24)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La phrase sur le n° 666 (la tête précède les membres) redisait Actes 1:9 et Psaumes 47:6 ; elle est remplacée par ce que dit le verset lui-même, “en notre faveur”."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:27",
+   "action": "reecrire",
+   "idee": "L’homme ne meurt qu’une fois, et le jugement suit : il n’y a pas de réincarnation.",
+   "apres": "Le verset pose deux faits : on meurt une seule fois, puis vient le jugement. Le Catéchisme en tire qu’il n’y a pas de « réincarnation » après la mort (n° 1013) : la vie présente est le seul temps où l’homme accueille ou refuse la grâce de Dieu. Dès sa mort, chacun reçoit sa rétribution éternelle dans un jugement que l’Église appelle particulier (n° 1022).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : n° 1013 et 1022 (vérifiés par d’autres unités : Psaumes 90:12, Luc 23:43) ; le n° 1013 cite ce verset."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "9:28",
+   "action": "reecrire",
+   "idee": "Le Christ reviendra, non plus pour porter le péché, mais pour achever le salut de ceux qui l’attendent.",
+   "apres": "Le Christ est venu une première fois “pour porter les péchés de la multitude”, comme le Serviteur d’Isaïe, qui “portait le péché des multitudes” (Isaïe 53:12). Sa seconde venue ne regardera plus le péché : elle achèvera le salut. L’Église vit dans cette attente et la proclame après la consécration, dans l’une des acclamations de la messe : « nous attendons ta venue dans la gloire ».",
+   "raison": "",
+   "sources": [
+    "https://charente.catholique.fr/nord-charente/actualites/nous-annoncons-ta-mort-seigneur-jesus-nous-proclamons-ta-resurrection-nous-attendons-ta-venue-dans-la-gloire/ (texte de l’anamnèse)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "« À chaque messe » était inexact : l’anamnèse a trois formes au choix, et celle-ci n’est que l’une d’elles. Texte de l’acclamation vérifié."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:5",
+   "action": "reecrire",
+   "idee": "Le Fils reçoit un corps pour s’offrir : l’Incarnation est déjà le commencement de son offrande.",
+   "apres": "L’auteur cite le Psaume 40 d’après sa traduction grecque, qui dit “tu m’as formé un corps”, là où l’hébreu porte “tu m’as ouvert les oreilles” (Psaumes 40:7). Le Fils reçoit un corps pour pouvoir s’offrir : son offrande commence à l’Incarnation. L’Église lit ce passage le 25 mars, en la fête de l’Annonciation, où l’on célèbre le Verbe qui prend chair en Marie pour faire la volonté du Père.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : écart entre la Septante et l’hébreu exact (Psaumes 40:7 conforme à la Chérubin) ; Hébreux 10:4-10 est bien la deuxième lecture de l’Annonciation."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:10",
+   "action": "supprimer",
+   "idee": "Nous sommes sanctifiés par l’obéissance du Fils, qui accomplit la volonté du Père en offrant son corps.",
+   "apres": "",
+   "raison": "L’offrande du corps est sous 10:5 et Psaumes 40:8 (n° 606), le salut par l’obéissance sous Romains 5:19 (n° 615), la sanctification par l’offrande unique sous 10:14.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Psaumes 40:8 (même n° 606) et de la note voisine 10:5. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:12",
+   "action": "supprimer",
+   "idee": "Le Christ est assis à la droite du Père : son sacrifice est achevé et son humanité partage la gloire de Dieu.",
+   "apres": "",
+   "raison": "Le Christ assis à la droite du Père, avec la même citation du n° 663, est déjà sous Hébreux 1:13, Psaumes 110:1 (qui cite ce verset) et Marc 16:19 ; le sacrifice unique sous 10:14 et Ézéchiel 46:13.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Ajout annulé : triple doublon (Hébreux 1:13, Psaumes 110:1, Marc 16:19). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:14",
+   "action": "reecrire",
+   "idee": "La sainteté donnée une fois pour toutes par l’offrande du Christ grandit encore en chacun.",
+   "apres": "Le grec joue sur deux temps : le Christ “a rendu parfaits”, au parfait, un état acquis une fois pour toutes, ceux qu’il “sanctifie”, au présent, une action qui continue. Tout est donné dans l’offrande unique, et ce don grandit encore en chacun. Le concile de Trente l’enseigne : les justifiés croissent dans la justice reçue par la grâce du Christ et sont justifiés davantage (décret sur la justification, chapitre 10).",
+   "raison": "",
+   "sources": [
+    "https://history.hanover.edu/texts/trent/ct06.html (Trente, session 6, ch. 10, vérifié)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "L’appui final (Lumen gentium n° 40, appel universel à la sainteté) redisait la note validée de Genèse 17:1 et celle de Matthieu 5:48. Il est remplacé par le chapitre 10 du décret de Trente sur la croissance dans la justice, qui dit exactement le « déjà donné, encore à grandir » du verset (vérifié)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:20",
+   "action": "supprimer",
+   "idee": "Par sa chair livrée, le Christ ouvre aux hommes l’accès à Dieu.",
+   "apres": "",
+   "raison": "Le voile, la chair du Christ et Matthieu 27:51 forment déjà les notes d’Exode 26:33, 2 Chroniques 3:14, Matthieu 27:51, Marc 15:38 et Luc 23:45, qui citent ce verset ; le Christ chemin est sous Jean 14:6.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon : cinq notes citent ce verset pour la même idée. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:22",
+   "action": "reecrire",
+   "idee": "Dans le baptême, le geste visible de l’eau opère la purification du cœur : le sacrement donne ce qu’il signifie.",
+   "apres": "L’auteur met côte à côte le dedans et le dehors : le cœur “aspergé et purifié de toute mauvaise conscience”, le corps “lavé d’une eau pure”. L’Église y reconnaît le baptême, où le geste visible de l’eau opère la purification invisible du cœur. C’est la loi de tous les sacrements : « Célébrés dignement dans la foi, les sacrements confèrent la grâce qu’ils signifient » (Catéchisme, n° 1127). Le baptisé peut donc s’approcher de Dieu “dans la pleine assurance de la foi”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2Y.HTM (CEC 1127, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Ézéchiel 36:25 et le n° 1263 formaient déjà la note d’Ézéchiel 36:25 (unité 26), et Exode 24:8 a la sienne. La note part maintenant de ce que le verset a en propre, le dedans et le dehors, avec le n° 1127 (vérifié, employé nulle part ailleurs)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:23",
+   "action": "supprimer",
+   "idee": "La fidélité de Dieu fonde l’espérance que nous professons.",
+   "apres": "",
+   "raison": "L’idée (l’espérance tient parce que Dieu est fidèle à sa promesse) est portée par Nombres 23:19, qui cite Hébreux 6:18, et par 2 Rois 8:19 (note validée) ; « la foi que nous professons » est traitée en 4:14.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression juste ; la raison renvoyait à 6:18, supprimée à la relecture : elle renvoie maintenant aux notes qui gardent l’idée."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:25",
+   "action": "reecrire",
+   "idee": "L’assemblée du dimanche est un devoir et un soutien de la vie chrétienne.",
+   "apres": "“Nos assemblées” traduit le grec *episynagōgē*, le rassemblement des croyants. Déjà, certains s’en dispensaient. L’Église tient à cette réunion parce que l’Eucharistie du dimanche fonde et confirme toute la vie chrétienne : les fidèles sont tenus d’y participer les dimanches et les jours de fête, sauf raison sérieuse (Catéchisme, n° 2181). L’auteur y ajoute l’encouragement mutuel, à mesure qu’approche “le Jour” du Seigneur.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *episynagōgē* exact ; n° 2181 rendu en paraphrase fidèle."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:26",
+   "action": "reecrire",
+   "idee": "Celui qui rejette en pleine connaissance l’unique sacrifice du Christ n’en trouve pas d’autre.",
+   "apres": "Le verset vise le péché commis “volontairement” : le grec *hekousiōs* désigne un choix délibéré. Le Catéchisme appelle péché mortel celui qui a pour objet une matière grave et qui est commis en pleine conscience et de propos délibéré (n° 1857). Ce péché peut encore être pardonné, par la conversion du cœur et le sacrement de la réconciliation (n° 1856). Mais à celui qui rejette le sacrifice du Christ, “il ne reste plus de sacrifice pour les péchés”.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *hekousiōs* exact ; n° 1857 et 1856 rendus en paraphrase fidèle. Nombres 15:30 cite le n° 1857 pour le péché délibéré ; ce verset garde en propre « il ne reste plus de sacrifice »."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:29",
+   "action": "reecrire",
+   "idee": "Profaner le sang de l’Alliance, c’est commettre un sacrilège.",
+   "apres": "“Tenu pour profane” traduit le grec *koinos*, « commun » : traiter comme une chose ordinaire le sang qui a sanctifié. Paul le dit de la communion reçue sans respect : celui qui mange ce pain ou boit la coupe du Seigneur indignement “sera coupable envers le corps et le sang du Seigneur” (1 Corinthiens 11:27). L’Église appelle sacrilège le fait de profaner ou de traiter indignement les sacrements et les choses consacrées à Dieu (Catéchisme, n° 2120).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *koinos* exact ; n° 2120 rendu en paraphrase fidèle."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:31",
+   "action": "supprimer",
+   "idee": "Les mains de Dieu sont jugement pour qui méprise sa grâce, et miséricorde pour qui s’y confie.",
+   "apres": "",
+   "raison": "La miséricorde des mains de Dieu est sous 2 Samuel 24:14 et Ecclésiastique 2:18 (qui citent les mêmes versets) ; le jugement de celui qui méprise la grâce est sous 10:26 et 10:29.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon d’Ecclésiastique 2:18 et des notes voisines. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:36",
+   "action": "supprimer",
+   "idee": "La persévérance jusqu’à la fin est une grâce que le croyant espère de Dieu.",
+   "apres": "",
+   "raison": "La persévérance finale (n° 2016) est sous Matthieu 24:13, Marc 13:13, Romains 11:22 et 1 Corinthiens 10:12.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon : même idée, même numéro, dans quatre notes. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "10:38",
+   "action": "supprimer",
+   "idee": "La foi qui fait vivre le juste est une fidélité qui tient bon jusqu’à la venue du Seigneur.",
+   "apres": "",
+   "raison": "Habacuc 2:4 porte la même idée avec le même mot hébreu *’emunah*, Romains 1:17 et la persévérance dans la foi (n° 161).",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon d’Habacuc 2:4 (unité 29). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:1",
+   "action": "reecrire",
+   "idee": "La foi possède déjà quelque chose de ce qu’elle espère.",
+   "apres": "“Garantie” traduit le grec *hypostasis*, que la Bible latine rend par *substantia*, « substance ». Le Catéchisme cite ce verset pour dire ce qu’est la foi (n° 146), et Benoît XVI commente ce mot : la foi nous donne dès maintenant quelque chose de la réalité attendue, et cette réalité présente est pour nous une preuve des biens que nous ne voyons pas encore (Spe salvi, n° 7). Croire, c’est déjà posséder en germe ce que l’on espère.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM (CEC 146, vérifié)",
+    "https://www.vatican.va/content/benedict-xvi/fr/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html (n° 7, vérifié)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Fond juste et vérifié. La note finissait sur un renvoi au Catéchisme ; elle finit maintenant sur le point de foi."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:3",
+   "action": "reecrire",
+   "idee": "La foi confirme et éclaire ce que la raison devine de la création : le monde vient de la seule parole de Dieu.",
+   "apres": "“Par la foi, nous comprenons” : la raison peut déjà connaître le Créateur à travers ses œuvres, mais cette connaissance est souvent obscurcie par l’erreur. Le Catéchisme cite ce verset et précise que « la foi vient confirmer et éclairer la raison dans la juste intelligence de cette vérité » (n° 286). Elle apprend que le monde visible ne sort d’aucune matière qui existait avant lui : il vient de la seule parole de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 286, cite He 11, 3, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note reprenait 2 Maccabées 7:28 et la création à partir de rien, déjà portées par la note de 2 Maccabées 7:28 (unité 14, n° 297). Elle part maintenant de « par la foi, nous comprenons », avec le n° 286 qui cite ce verset (vérifié)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:4",
+   "action": "supprimer",
+   "idee": "C’est la foi d’Abel qui rend son offrande agréable à Dieu.",
+   "apres": "",
+   "raison": "Genèse 4:4 cite ce verset pour la même idée : Dieu regarde Abel avant son offrande, et la foi la rend agréable.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Genèse 4:4 (unité 1). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:5",
+   "action": "supprimer",
+   "idee": "Plaire à Dieu, c’est marcher avec lui dans la foi.",
+   "apres": "",
+   "raison": "Genèse 5:24 et Ecclésiastique 44:16 citent ce verset pour la même idée : marcher avec Dieu, lui plaire par la foi.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Genèse 5:24 et d’Ecclésiastique 44:16. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:6",
+   "action": "reecrire",
+   "idee": "La foi est nécessaire au salut, et Dieu peut y conduire ceux qui ignorent l’Évangile sans faute de leur part.",
+   "apres": "Pour s’approcher de Dieu, il faut croire qu’il existe et qu’il répond à ceux qui le cherchent. Le Catéchisme cite ce verset pour dire que croire en Jésus Christ est nécessaire au salut (n° 161). Il le cite aussi avec le concile Vatican II : Dieu peut, « par des voies connues de lui seul », amener à la foi ceux qui ignorent l’Évangile sans faute de leur part, et l’Église garde le devoir d’annoncer le Christ à tous (n° 848).",
+   "raison": "",
+   "sources": [
+    "CEC 161 : https://www.vatican.va/archive/FRA0013/__PY.HTM (vérifié)",
+    "CEC 848 : https://www.vatican.va/archive/FRA0013/__P23.HTM (citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : n° 161 et 848 vérifiés par l’auteur sur vatican.va ; ils citent ce verset."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:7",
+   "action": "supprimer",
+   "idee": "L’arche de Noé est une figure de l’Église qui sauve, et l’eau du déluge une figure du baptême.",
+   "apres": "",
+   "raison": "L’arche figure de l’Église (n° 845, même citation) est sous Genèse 6:14, l’eau figure du baptême (1 Pierre 3:20-21) sous Genèse 7:23.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Genèse 6:14 et 7:23 (unité 1). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:8",
+   "action": "supprimer",
+   "idee": "Abraham, père des croyants, obéit à l’appel de Dieu sans voir où il mène.",
+   "apres": "",
+   "raison": "Genèse 12:1 cite ce verset pour la même idée, l’obéissance de la foi (n° 144) ; Abraham père des croyants (n° 146) est sous Genèse 17:5 et Romains 4:3.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Genèse 12:1 (unité 1). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:13",
+   "action": "supprimer",
+   "idee": "Le croyant vit sur terre en étranger, en marche vers la patrie que Dieu prépare.",
+   "apres": "",
+   "raison": "Genèse 47:9, Lévitique 25:23 et Psaumes 119:19 citent ce verset pour la même idée, et Philippiens 3:20 cite le même chapitre de la Lettre à Diognète ; 13:14 garde la cité à venir.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon : trois notes citent ce verset, et l’appui (Diognète, 5) est déjà sous Philippiens 3:20. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:19",
+   "action": "reecrire",
+   "idee": "La foi d’Abraham est déjà foi en la résurrection, et Isaac rendu préfigure le Christ ressuscité.",
+   "apres": "Abraham offre Isaac parce qu’il croit Dieu capable de rendre la vie : sa foi est déjà foi en la résurrection. Il retrouve son fils “en figure”, en grec *parabolē*, « comparaison », « image » : Isaac n’est pas mort, mais il lui est rendu comme revenu d’entre les morts. Le Catéchisme voit Abraham « conformé à la ressemblance du Père » qui n’épargnera pas son propre Fils (n° 2572 ; Romains 8:32). Ce qui reste une image pour Isaac s’accomplit en Jésus, livré, mort et ressuscité.",
+   "raison": "",
+   "sources": [
+    "Note validée (fixes.json), reprise telle quelle"
+   ],
+   "verdict": "bonne",
+   "remarque": "Note validée (fixes.json), laissée telle quelle."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:21",
+   "action": "supprimer",
+   "idee": "Jacob mourant bénit les fils de Joseph et adore Dieu.",
+   "apres": "",
+   "raison": "La note actuelle explique une différence de lecture entre l’hébreu et le grec (lit ou bâton) sans porter de point de foi ; le seul point de foi du passage, la bénédiction des fils de Joseph donnée en croisant les mains, figure de la croix selon Tertullien, est porté par la note de Genèse 48:14.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’idée reste sous Genèse 48:14."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:26",
+   "action": "reecrire",
+   "idee": "Le Christ était déjà présent dans l’histoire d’Israël : souffrir avec le peuple de Dieu, c’était partager son opprobre.",
+   "apres": "Moïse vivait des siècles avant Jésus, et l’auteur dit pourtant qu’il portait “l’humiliation du Christ”. Le mot « christ » veut dire « oint », et un psaume parlait déjà des insultes jetées “sur les pas de ton oint” (Psaumes 89:52). Paul voit de même le Christ accompagner Israël au désert : “ce rocher, c’était le Christ” (1 Corinthiens 10:4). En choisissant d’être maltraité avec le peuple de Dieu, Moïse entrait d’avance dans la Passion.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Psaumes 89:52 et 1 Corinthiens 10:4 conformes à la Chérubin."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:28",
+   "action": "supprimer",
+   "idee": "La Pâque d’Israël annonce le Christ, l’Agneau dont le sang sauve.",
+   "apres": "",
+   "raison": "Exode 12:13 et 1 Corinthiens 5:7 ont leurs notes ; la Pâque accomplie dans l’Eucharistie (n° 1340) est sous 2 Chroniques 35:1, Lévitique 23:5 et Marc 14:12.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon d’Exode 12:13 et de trois notes au n° 1340. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:29",
+   "action": "supprimer",
+   "idee": "La traversée de la mer Rouge annonce le baptême, qui libère de l’esclavage du péché.",
+   "apres": "",
+   "raison": "Exode 14:22 porte la même idée avec le même n° 1221 et 1 Corinthiens 10:2.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon presque mot pour mot d’Exode 14:22 (unité 2). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:31",
+   "action": "supprimer",
+   "idee": "La foi sauve même l’étrangère pécheresse, par un signe qui annonce le sang du Christ.",
+   "apres": "",
+   "raison": "Le cordon écarlate et saint Clément sont sous Josué 2:18, Rahab ancêtre de Jésus (Matthieu 1:5) sous Josué 6:25, la foi de Rahab sous Jacques 2:25 (note validée), qui cite ce verset.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Josué 2:18 et 6:25 (unité 6) et de Jacques 2:25. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:35",
+   "action": "supprimer",
+   "idee": "Les martyrs donnent leur vie dans l’espérance de la résurrection.",
+   "apres": "",
+   "raison": "1 Rois 17:22 cite ce verset et distingue ces retours à la vie de la Résurrection (n° 646) ; l’espérance des martyrs est sous 2 Maccabées 7:9, et le martyre (n° 2473) dans onze notes.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de 1 Rois 17:22 (unité 9) et de 2 Maccabées 7:9. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:37",
+   "action": "supprimer",
+   "idee": "Les croyants persécutés témoignent de leur foi jusque dans la mort.",
+   "apres": "",
+   "raison": "L’espérance des martyrs est portée par 2 Maccabées 7:9 et le martyre (n° 2473) par onze notes ; la tradition sur le supplice d’Isaïe relève de l’histoire et non d’un point de foi propre au verset.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression juste ; la raison renvoyait à 11:35, supprimée à la relecture."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "11:40",
+   "action": "reecrire",
+   "idee": "Il n’y a qu’un seul peuple de Dieu de tous les temps, qui parviendra ensemble à la perfection.",
+   "apres": "Les croyants de l’Ancienne Alliance attendent encore leur accomplissement : il viendra avec le nôtre, dans le Christ. Le concile Vatican II dit que tous les justes, depuis Adam, « depuis Abel le juste jusqu’au dernier élu », seront rassemblés auprès du Père dans l’Église universelle (Lumen gentium, n° 2). Les saints d’Israël et les chrétiens forment un seul peuple, qui parvient ensemble au but.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Lumen gentium n° 2 vérifié (« depuis Abel le juste jusqu’au dernier élu »)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:1",
+   "action": "reecrire",
+   "idee": "Les saints du ciel entourent et soutiennent l’Église qui court encore.",
+   "apres": "“Témoins” traduit le grec *martys*, qui a donné « martyr » : les croyants nommés au chapitre 11 ont rendu témoignage à Dieu par leur vie. Ils entourent maintenant ceux qui courent encore, comme une foule autour d’un stade. Le Catéchisme cite le concile Vatican II : plus intimement unis au Christ, les habitants du ciel affermissent toute l’Église dans la sainteté et intercèdent pour nous auprès du Père (n° 956).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *martys* exact ; n° 956 rendu en paraphrase fidèle."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:2",
+   "action": "reecrire",
+   "idee": "Jésus ouvre et achève la foi : il l’a lui-même vécue jusqu’à la croix, et il la conduit à son terme en ceux qui le regardent.",
+   "apres": "Le grec appelle Jésus *archēgos*, celui qui ouvre la marche, et *teleiōtēs*, celui qui mène à terme. Il a lui-même couru la course de la foi jusqu’à la croix, et il la conduit à son achèvement en ceux qui le suivent. Le Catéchisme cite ce verset quand il parle de la persévérance : pour tenir, le croyant fixe les yeux sur Jésus, le chef de sa foi, qui la mène à la perfection (n° 165).",
+   "raison": "",
+   "sources": [
+    "CEC 165 : https://www.vatican.va/archive/FRA0013/__PY.HTM (vérifié)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : n° 165 vérifié par l’auteur ; il cite ce verset."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:6",
+   "action": "supprimer",
+   "idee": "Les épreuves peuvent être l’éducation que Dieu donne à ses fils.",
+   "apres": "",
+   "raison": "Proverbes 3:12, le verset que celui-ci cite, porte la même idée avec Hébreux 12:10 ; six autres notes (Judith 8:27, 2 Maccabées 6:16, Isaïe 27:8…) citent ce verset.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Proverbes 3:12 (unité 18), même citation d’Hébreux 12:10. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:14",
+   "action": "supprimer",
+   "idee": "La sainteté conduit à la vision de Dieu face à face.",
+   "apres": "",
+   "raison": "La vision de Dieu face à face (n° 1023) revient dans huit notes ; l’appel de tous à la sainteté est sous Genèse 17:1 (note validée) ; Isaïe 33:15 cite ce verset.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon : huit notes au n° 1023. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:17",
+   "action": "supprimer",
+   "idee": "Ésaü pleure la bénédiction perdue sans pouvoir revenir en arrière.",
+   "apres": "",
+   "raison": "Le verset demande surtout une explication de récit (qui refuse quoi à Ésaü) et ne porte pas de point de foi qui lui soit propre ; le sérieux de la chute et la possibilité du repentir sont traités sous 6:6.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:22",
+   "action": "reecrire",
+   "idee": "Dans la liturgie, l’Église rejoint déjà la fête des anges dans la Jérusalem céleste.",
+   "apres": "“Vous vous êtes approchés” : le verbe grec est au parfait, la chose est déjà faite. Le croyant a déjà accès à la Jérusalem céleste et aux anges “en fête” : le grec *panēgyris* désigne l’assemblée joyeuse d’une grande fête. Le Catéchisme dit que l’Esprit et l’Église nous font participer à cette liturgie éternelle quand nous célébrons le mystère du salut dans les sacrements (n° 1139).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : parfait grec et *panēgyris* exacts ; n° 1139 vérifié sur vatican.va. Cette note garde la participation à la liturgie céleste (8:2 a été recentrée pour ne pas la redire)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:24",
+   "action": "reecrire",
+   "idee": "Le sang de l’Alliance nouvelle obtient le pardon, et l’Église le reçoit dans l’Eucharistie.",
+   "apres": "Le “sang de l’aspersion” rappelle le Sinaï, où Moïse aspergea le peuple en disant : “Voici le sang de l’Alliance” (Exode 24:8). Jésus est le médiateur d’une Alliance nouvelle, scellée dans son propre sang. Celui d’Abel réclamait justice contre son meurtrier ; celui du Christ “parle mieux”, car il obtient le pardon. L’Église le reçoit dans la coupe à chaque messe : « Ceci est la coupe de mon sang, le sang de l’Alliance nouvelle et éternelle ».",
+   "raison": "",
+   "sources": [
+    "Paroles de la consécration (Missel romain), déjà vérifiées pour Ézéchiel 16:60 (relu-26)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le contraste Abel–Christ avec Luc 23:34 formait déjà la note validée de Genèse 4:10. La note garde le contraste en une phrase et s’appuie sur ce que le verset a en propre, “le sang de l’aspersion”, l’Alliance scellée dans le sang."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:28",
+   "action": "supprimer",
+   "idee": "L’adoration, faite de respect et de crainte, est la réponse due au Dieu qui donne son royaume.",
+   "apres": "",
+   "raison": "L’adoration (n° 2628) revient dans six notes ; le royaume inébranlable est sous Aggée 2:6, qui cite ce verset.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon : six notes au n° 2628. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "12:29",
+   "action": "reecrire",
+   "idee": "Dieu est un feu qui purifie : le purgatoire est la rencontre de ce feu.",
+   "apres": "L’auteur reprend Moïse : “le Seigneur, ton Dieu, est un feu dévorant” (Deutéronome 4:24). Ce feu consume ce qui est impur. Le Catéchisme parle d’un feu purificateur pour la purification des élus après la mort, que l’Église appelle purgatoire (n° 1031). Benoît XVI rapporte l’avis de théologiens selon qui ce feu, qui brûle et sauve en même temps, est le Christ lui-même (Spe salvi, n° 47).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Spe salvi n° 47 vérifié sur vatican.va (« le feu qui brûle et en même temps sauve est le Christ lui-même ») ; Deutéronome 4:24 conforme."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:2",
+   "action": "supprimer",
+   "idee": "Accueillir l’étranger, c’est accueillir le Christ.",
+   "apres": "",
+   "raison": "Genèse 18:2 cite ce verset et Matthieu 25:35 pour la même idée : c’est le Seigneur qu’on reçoit dans l’hôte.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Genèse 18:2 (unité 1). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:3",
+   "action": "reecrire",
+   "idee": "Visiter les prisonniers est une œuvre de miséricorde où l’on sert le Christ.",
+   "apres": "L’auteur demande de se souvenir des prisonniers “comme si vous étiez enchaînés avec eux”, de partager leur sort par le cœur. Jésus s’identifie à eux : “j’étais en prison, et vous êtes venus jusqu’à moi” (Matthieu 25:36). L’Église compte la visite des prisonniers parmi les œuvres de miséricorde corporelles (Catéchisme, n° 2447). “Vous avez, vous aussi, un corps” : ce qui frappe le leur pourrait frapper le nôtre.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : n° 2447 (visite des prisonniers) ; Matthieu 25:36 conforme."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:4",
+   "action": "reecrire",
+   "idee": "L’union des époux est sainte, et la fidélité la garde.",
+   "apres": "“Le lit conjugal sans souillure” : l’auteur parle de l’union des époux, que Dieu veut honorée de tous. L’Église enseigne avec le concile Vatican II que les actes par lesquels les époux s’unissent intimement et chastement sont honnêtes et dignes (Catéchisme, n° 2362). Ce qui souille ce lit, c’est l’infidélité : l’adultère blesse l’alliance du mariage et fait injustice au conjoint (n° 2380-2381).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : n° 2362 et 2380-2381 rendus en paraphrase fidèle."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:5",
+   "action": "reecrire",
+   "idee": "La confiance en la providence libère de l’amour de l’argent.",
+   "apres": "“Libre de tout amour de l’argent” traduit un seul mot grec, *aphilargyros*. Le remède est une promesse de Dieu, faite à Josué : “je ne te délaisserai pas et ne t’abandonnerai pas” (Josué 1:5). Celui qui sait Dieu fidèle n’a pas besoin de chercher sa sécurité dans l’argent. Jésus demande cet abandon filial à la providence du Père, qui prend soin des plus petits besoins de ses enfants (Catéchisme, n° 305).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *aphilargyros* exact ; Josué 1:5 conforme ; n° 305 rendu en paraphrase."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:7",
+   "action": "supprimer",
+   "idee": "Les guides qui ont transmis la foi sont des modèles à imiter.",
+   "apres": "",
+   "raison": "L’idée (les saints et les témoins de la foi qui nous précèdent) est portée par la note de 12:1 ; le verset ne porte pas d’autre point de foi qui lui soit propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’idée reste sous 12:1."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:8",
+   "action": "reecrire",
+   "idee": "Le Christ ne change pas : le temps et l’éternité lui appartiennent.",
+   "apres": "L’auteur vient de parler des guides qui ont annoncé la parole (Hébreux 13:7), et il va mettre en garde contre les doctrines étrangères (Hébreux 13:9). Entre les deux, ce point fixe : Jésus Christ ne change pas. La nuit de Pâques, l’Église le proclame en traçant sur le cierge pascal la croix, l’alpha, l’oméga et les chiffres de l’année : le Christ, hier et aujourd’hui, est le commencement et la fin de toutes choses, et le temps comme l’éternité lui appartiennent.",
+   "raison": "",
+   "sources": [
+    "https://fr.aleteia.org/2018/04/23/tout-ce-que-vous-devez-savoir-sur-le-cierge-pascal/ (formule du cierge pascal)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La formule du cierge pascal était citée entre « » ; les sources trouvées la donnent avec des variantes (« toute chose » ou « toutes choses », ponctuation), et le texte officiel du Missel n’a pas pu être lu en entier. Elle passe en paraphrase, selon la règle."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:10",
+   "action": "supprimer",
+   "idee": "L’autel chrétien est la table de l’Eucharistie, où l’on se nourrit du sacrifice du Christ.",
+   "apres": "",
+   "raison": "Esdras 3:2 cite ce verset (n° 1182), Ézéchiel 41:22 porte le même n° 1383 (autel et table), Lévitique 3:1 le n° 1382 (sacrifice et repas).",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon d’Esdras 3:2 et d’Ézéchiel 41:22. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:13",
+   "action": "supprimer",
+   "idee": "Suivre le Christ, c’est partager son rejet et porter sa croix.",
+   "apres": "",
+   "raison": "Lévitique 4:12 porte la même idée et finit sur ce verset ; le chemin de la croix (n° 2015) est sous Matthieu 16:24 et quatre autres notes.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Lévitique 4:12 (unité 3). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:14",
+   "action": "reecrire",
+   "idee": "L’attente de la cité à venir pousse à bâtir celle d’ici-bas.",
+   "apres": "Les croyants n’ont pas ici-bas de “cité permanente”. Le concile Vatican II en tire une conséquence qui peut surprendre : l’attente de la terre nouvelle, loin d’affaiblir le souci de cultiver cette terre, doit plutôt le réveiller (Gaudium et spes, n° 39). Le chrétien travaille ici à plus de justice, en sachant que la cité qu’il cherche sera un don de Dieu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Gaudium et spes n° 39 vérifié sur vatican.va (« loin d’affaiblir […] doit plutôt le réveiller »)."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:15",
+   "action": "reecrire",
+   "idee": "La louange chrétienne est un sacrifice offert par le Christ, et l’Eucharistie est le sacrifice de louange.",
+   "apres": "“Par lui” : la louange des chrétiens monte vers Dieu par le Christ, le grand prêtre. À la place des bêtes, elle offre “le fruit de lèvres qui confessent son nom”. Sa forme la plus haute est la messe, qui rend présent le sacrifice du Christ et y joint l’offrande de l’Église. Le Catéchisme cite ce verset parmi les noms de l’Eucharistie, qu’il appelle « sacrifice de louange » (n° 1330).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM (CEC 1330, cite He 13, 15, vérifié)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le lien avec Osée 14:3 (« le fruit de nos lèvres ») est déjà la note d’Osée 14:3 (unité 27). La note part maintenant de “par lui” ; n° 1330 vérifié."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:16",
+   "action": "supprimer",
+   "idee": "Le partage des biens est un sacrifice agréable à Dieu.",
+   "apres": "",
+   "raison": "Philippiens 4:18, Ecclésiastique 35:4 et Actes 10:4 citent ce verset pour la même idée : le partage est un sacrifice qui plaît à Dieu.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon : trois notes citent ce verset. Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:17",
+   "action": "reecrire",
+   "idee": "Les pasteurs répondent des âmes devant Dieu, et les fidèles leur doivent une obéissance confiante.",
+   "apres": "“Ils veillent” traduit le grec *agrypneō*, « rester éveillé », comme le berger qui garde son troupeau la nuit : le pasteur répondra de ces âmes devant Dieu. Le concile Vatican II cite ce verset : il demande aux fidèles d’accueillir avec une obéissance chrétienne ce que décident leurs pasteurs, qui représentent le Christ, et de prier pour eux ; aux pasteurs, il demande de reconnaître la dignité et la responsabilité des laïcs (Lumen gentium, n° 37).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 37, cite He 13, 17, vérifié)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Fond juste (Lumen gentium n° 37 vérifié). Ajout de ce que le concile dit avec ce verset, qu’il cite : prier pour les pasteurs."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:18",
+   "action": "supprimer",
+   "idee": "Les fidèles soutiennent par la prière ceux qui les guident.",
+   "apres": "",
+   "raison": "La demande de prière de l’apôtre revient dans plusieurs lettres (Romains 15:30, par exemple) : la note conviendrait sous beaucoup d’autres versets, et le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:20",
+   "action": "reecrire",
+   "idee": "Le Ressuscité est le grand pasteur, que le Père fait remonter de la mort comme Moïse de la mer.",
+   "apres": "L’expression vient d’Isaïe, qui rappelait celui “qui les fit remonter de la mer avec le berger de son troupeau” (Isaïe 63:11) : Moïse, sorti de la mer Rouge. Le Père fait remonter Jésus, “le grand pasteur des brebis”, d’entre les morts. Le bon pasteur qui “donne sa vie pour ses brebis” (Jean 10:11) la reprend pour les conduire, et son sang scelle une Alliance éternelle.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : l’écho d’Isaïe 63:11 est exact ; Jean 10:11 conforme."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "13:21",
+   "action": "supprimer",
+   "idee": "Dieu opère en nous le bien qu’il demande, et nous y coopérons librement.",
+   "apres": "",
+   "raison": "Philippiens 2:13 porte la même idée avec le même n° 2001, qui revient dans douze notes.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression : Doublon de Philippiens 2:13 (unité 45). Le verset ne garde pas d’idée de foi qui ne soit déjà sous une autre note."
+  }
+ ]
+}
