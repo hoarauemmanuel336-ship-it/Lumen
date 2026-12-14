@@ -403,7 +403,13 @@ function poseMode(){var W=document.querySelector('#w');if(!W)return;var v=MODE==
 document.documentElement.classList.toggle('lv-vues',v);
 var O=W.querySelector('.lv-ong');if(O){var A=O.querySelectorAll('a');A[0].classList.toggle('on',!v);A[0].setAttribute('aria-selected',v?'false':'true');A[0].setAttribute('href','#');A[1].classList.toggle('on',v);A[1].setAttribute('aria-selected',v?'true':'false');}
 var S=document.querySelector('.bnr-s');if(S){if(SOUS0===null)SOUS0=S.textContent;S.textContent=v?'Un diagramme et une vidéo pour saisir chaque thème d’un regard':SOUS0;}fleche();ajusteDivsBientot();}
-if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect();});o.observe(document.documentElement,{childList:true,subtree:true});}
+/* le sommaire refermé rend le clavier à la leçon : les flèches font défiler la page, sans nouveau clic */
+var VU=false;
+function rend(){if(!SO||SO.classList.contains('on'))return;var a=document.activeElement,b=document.body;if(!b||(a&&a!==b&&!SO.contains(a)))return;
+if(!b.hasAttribute('tabindex'))b.setAttribute('tabindex','-1');try{b.focus({preventScroll:true});}catch(_){b.focus();}}
+function veille(){if(VU||!SO)return;VU=true;new MutationObserver(rend).observe(SO,{attributes:true,attributeFilter:['class']});}
+var st2=document.createElement('style');st2.textContent='body:focus{outline:none}';(document.head||document.documentElement).appendChild(st2);
+if(prepare())veille();else{var o=new MutationObserver(function(){if(prepare()){o.disconnect();veille();}});o.observe(document.documentElement,{childList:true,subtree:true});}
 })();`+'</scr'+'ipt>';
   /* ── LES LEÇONS DU SOMMAIRE D'UN COURS SE REPLIENT ──
      Dans le sommaire d'un cours, chaque leçon s'ouvre repliée : on ne voit
@@ -427,7 +433,11 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      en haut et place la croix tout à droite de ouverture »). La croix du
      moteur reste cachée et sert de relais : la croix de l'ouverture la
      touche. Le bas du sommaire ne garde que la place du bandeau crème, qui
-     le recouvre en bas à gauche : sous le glossaire, pas de grand vide. */
+     le recouvre en bas à gauche : sous le glossaire, pas de grand vide.
+     Quand le sommaire se referme (leçon choisie, croix, voile, Échap), le
+     clavier revient à la leçon : les flèches font défiler la page sans
+     qu'il faille cliquer dedans (Emmanuel : « j'ai besoin de cliquer à
+     nouveau sur la page du cours pour scroller avec les flèches »). */
   const REPLI_LECONS='<scr'+'ipt>'+String.raw`(function(){
 var css='#som .ongs,#som .som-h,#som .rgl,#som .som-c{display:none}'
 +'.cadre #som.on{padding-bottom:calc(58px + env(safe-area-inset-bottom))}'
@@ -478,7 +488,13 @@ var v=t.closest('#som .se.lv-l .lv-lv');
 if(!v){if(t.closest('#som .sl .se'))setTimeout(function(){var x=SO.querySelector('.som-x');if(SO.classList.contains('on')&&x)x.click();},0);return;}
 var a=v.closest('.se.lv-l');
 ev.preventDefault();ev.stopPropagation();pose(a,!ouverte(a),true);majBouton(a.closest('.sl'));},true);
-if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect();});o.observe(document.documentElement,{childList:true,subtree:true});}
+/* le sommaire refermé rend le clavier à la leçon : les flèches font défiler la page, sans nouveau clic */
+var VU=false;
+function rend(){if(!SO||SO.classList.contains('on'))return;var a=document.activeElement,b=document.body;if(!b||(a&&a!==b&&!SO.contains(a)))return;
+if(!b.hasAttribute('tabindex'))b.setAttribute('tabindex','-1');try{b.focus({preventScroll:true});}catch(_){b.focus();}}
+function veille(){if(VU||!SO)return;VU=true;new MutationObserver(rend).observe(SO,{attributes:true,attributeFilter:['class']});}
+var st2=document.createElement('style');st2.textContent='body:focus{outline:none}';(document.head||document.documentElement).appendChild(st2);
+if(prepare())veille();else{var o=new MutationObserver(function(){if(prepare()){o.disconnect();veille();}});o.observe(document.documentElement,{childList:true,subtree:true});}
 })();`+'</scr'+'ipt>';
   /* ── PAS DE PROGRESSION AFFICHÉE DANS LES COURS ──
      Les cours ne montrent aucun compte de progression (Emmanuel les a
