@@ -119,13 +119,14 @@
   {
    "livre": "hebreux",
    "ref": "5:8",
-   "texte": "“Tout Fils qu’il était” : celui par qui Dieu a créé les mondes (Hébreux 1:2) a appris l’obéissance. Le grec lie les deux verbes par le son, car ils ne diffèrent que d’une lettre : *emathen*, « il apprit », et *epathen*, « il souffrit ». Saint Jean Chrysostome y voit tout le profit de la souffrance, et il en tire une leçon pour les croyants : si le Fils a tiré l’obéissance de ses souffrances, nous le pouvons à plus forte raison (Homélies sur l’épître aux Hébreux, 8).",
+   "texte": "“Tout Fils qu’il était” : celui par qui Dieu a créé les mondes (Hébreux 1:2) a appris. Le grec rapproche deux verbes qui ne diffèrent que d’une lettre, *emathen*, « il apprit », et *epathen*, « il souffrit ». Saint Jean Chrysostome pose la question : comment celui qui obéissait déjà au Père aurait-il eu à apprendre l’obéissance ? Il répond que ces mots regardent l’Incarnation (Homélies sur l’épître aux Hébreux, 8). Le Fils éternel a pris une humanité véritable, où il a appris par la souffrance ce qu’obéir veut dire.",
    "origine": "nouvelle",
    "sources": [
-    "https://www.newadvent.org/fathers/240208.htm (saint Jean Chrysostome, Homélies sur l’épître aux Hébreux, 8 : « Here again he shows how great is the gain of sufferings » ; « But if He, being the Son, gained obedience from His sufferings, much more shall we », vérifié)",
-    "https://biblehub.com/interlinear/hebrews/5-8.htm (ἔμαθεν *emathen* « il apprit », ἔπαθεν *epathen* « il souffrit », vérifié)",
-    "Bible Chérubin du site (contenu/bible.json), Hébreux 1:2 et 5:8"
-   ]
+    "https://www.newadvent.org/fathers/240208.htm (Jean Chrysostome, Homélies sur Hébreux, 8 : « how did He afterwards learn? » ; « Do you see that this is spoken concerning the Incarnation? »)",
+    "https://biblehub.com/interlinear/hebrews/5-8.htm (ἔμαθεν emathen « il apprit », ἔπαθεν epathen « il souffrit »)",
+    "Bible Chérubin du site (Hébreux 1:2, 5:8)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "hebreux",

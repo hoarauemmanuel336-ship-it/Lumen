@@ -641,12 +641,13 @@
   {
    "livre": "apocalypse",
    "ref": "21:26",
-   "texte": "La gloire et l’honneur des nations entrent dans la ville, comme Isaïe l’annonçait à Jérusalem : “les trésors des nations viendront à toi” (Isaïe 60:5). Ce que les hommes ont fait de bon sur la terre n’est pas perdu. Le Catéchisme le dit avec le concile Vatican II : les fruits excellents de notre nature et de notre travail, que nous aurons fait grandir selon le commandement du Seigneur, « nous les retrouverons plus tard, mais purifiés de toute souillure, illuminés, transfigurés » (n° 1050).",
+   "texte": "Isaïe voyait les portes de Jérusalem ouvertes jour et nuit “pour laisser entrer chez toi les trésors des nations et leurs rois en cortège” (Isaïe 60:11). Ici, le bien que les hommes ont fait sur la terre entre dans la ville de Dieu. Le Catéchisme l’enseigne avec le concile Vatican II : les fruits excellents de notre nature et de notre travail, répandus sur la terre selon le commandement du Seigneur, « nous les retrouverons plus tard, mais purifiés de toute souillure, illuminés, transfigurés » (n° 1050).",
    "origine": "nouvelle",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P2L.HTM (n° 1050, qui cite Gaudium et spes, n° 39, § 3)",
-    "Chérubin, contenu/bible.json (Isaïe 60:5)"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P2L.HTM (n° 1050, citant Gaudium et spes, n° 39, § 3)",
+    "Bible Chérubin du site (Isaïe 60:11, Apocalypse 21:25-26)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "apocalypse",

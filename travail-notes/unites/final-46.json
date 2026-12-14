@@ -48,13 +48,14 @@
   {
    "livre": "colossiens",
    "ref": "1:15",
-   "texte": "“Premier-né” traduit le grec *prōtotokos*. Au IVe siècle, les ariens, qui faisaient du Fils une créature, y voyaient la première des créatures. Saint Athanase répond que le Fils est dit Fils unique à cause de sa naissance du Père, et Premier-né à cause de la création, comme Paul l’explique aussitôt : “car en lui tout a été créé” (Colossiens 1:16). Celui en qui tout a été créé est autre que les créatures : il en est le Créateur (Discours contre les ariens, II, 62).",
+   "texte": "“Premier-né” traduit le grec *prōtotokos*. Au IVe siècle, les ariens, qui faisaient du Fils une créature, y voyaient la première des créatures. Saint Athanase répond : le Fils est dit Fils unique par sa naissance du Père, et Premier-né parce qu’il s’est abaissé vers la création. Paul en donne la raison : “car en lui tout a été créé” (Colossiens 1:16). Celui en qui tout a été créé n’est pas une créature, il en est le Créateur (Discours contre les ariens, II, 62).",
    "origine": "retablie",
    "sources": [
+    "https://www.newadvent.org/fathers/28162.htm (Athanase, Discours contre les ariens, II, 62 : « Only-begotten, because of His generation from the Father » ; « First-born, because of His condescension to the creation and His making the many His brethren » ; « He is other than the creatures, and is not a creature, but the Creator of the creatures »)",
     "https://biblehub.com/greek/4416.htm (prōtotokos, Colossiens 1:15)",
-    "https://www.newadvent.org/fathers/28162.htm (Athanase, Discours contre les ariens, II, 62 : « Only-begotten, because of His generation from the Father », « First-born » lié à la création, « for in Him all things were created » ; le Verbe autre que les créatures et leur Créateur)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "Bible Chérubin du site (Colossiens 1:15-16)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "colossiens",
@@ -177,15 +178,14 @@
   {
    "livre": "colossiens",
    "ref": "2:11",
-   "texte": "“Dépouillement” traduit le grec *apekdysis*, qui ne paraît qu’ici dans le Nouveau Testament et dit qu’on retire tout, comme un vêtement. L’ancienne circoncision retranchait un peu de chair ; celle du Christ, le baptême, ôte toute la vie ancienne. Saint Jean Chrysostome dit qu’elle ne se fait plus au couteau, mais par l’Esprit, et qu’elle circoncit l’homme entier, non une partie de lui. Le “corps de chair” que le baptisé dépouille, ce sont ses péchés, et non sa chair (Homélies sur la lettre aux Colossiens, 6).",
+   "texte": "“Dépouillement” traduit le grec *apekdysis*, mot qui ne paraît qu’ici dans le Nouveau Testament : le geste d’ôter, comme on ôte un vêtement. Saint Jean Chrysostome remarque que Paul parle d’un dépouillement complet. La circoncision du Christ, reçue au baptême, ne se fait plus au couteau mais par l’Esprit, et elle circoncit l’homme entier, quand l’ancienne n’en touchait qu’une partie. Ce que le baptisé dépouille, ce sont ses péchés et sa vie ancienne, non sa chair (Homélies sur la lettre aux Colossiens, 6).",
    "origine": "retablie",
    "sources": [
     "https://biblehub.com/greek/555.htm (apekdysis, une seule occurrence : Colossiens 2:11)",
-    "https://biblehub.com/interlinear/colossians/2.htm",
-    "https://www.newadvent.org/fathers/230306.htm (Jean Chrysostome, Homélie 6 sur Colossiens : « no longer … with the knife », « but the Spirit », « It circumcises not a part, but the whole man », « you have not put off flesh, but sins »)",
-    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 527 : la circoncision du Christ qu’est le Baptême)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.newadvent.org/fathers/230306.htm (Jean Chrysostome, Homélie 6 sur Colossiens)",
+    "Bible Chérubin du site (Colossiens 2:11-12)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "colossiens",
