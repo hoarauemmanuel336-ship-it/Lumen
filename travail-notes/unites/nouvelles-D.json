@@ -1,0 +1,117 @@
+{
+ "notes": [
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "1:13",
+   "action": "garder",
+   "texte": "Pour dire que Dieu “ne peut être tenté par le mal”, Jacques emploie un mot que le Nouveau Testament n’a qu’ici : *apeirastos*, « qu’on ne peut tenter ». Le mal n’a aucune prise sur Dieu, qui n’y pousse donc personne. L’Église lit à cette lumière la demande du Notre Père sur la tentation : Dieu ne tente personne, dit le Catéchisme, « il veut au contraire nous en libérer » (n° 2846). Celui qui prie pour ne pas succomber s’adresse à un Père déjà de son côté.",
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés : apeirastos, seule occurrence du NT (biblehub 551) ; CEC 2846, « il veut au contraire nous en libérer » mot pour mot (vatican.va). Changé : l’entrée par le mot grec, « une fois » rendu par « n’a qu’ici », la chute reformulée pour finir sur le point de foi (Dieu n’est jamais l’auteur de la tentation, le Père est du côté de celui qui prie) ; humaniser.",
+   "sources": [
+    "https://biblehub.com/greek/551.htm (apeirastos, seule occurrence : Jacques 1:13)",
+    "https://www.vatican.va/archive/FRA0013/__PA6.HTM (CEC 2846, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "1:17",
+   "action": "garder",
+   "texte": "Le “Père des lumières” est le Créateur des astres. Leur éclat varie, leur course fait tourner les ombres sur la terre ; Jacques prend à ce vocabulaire deux mots que le Nouveau Testament n’a qu’ici : *parallagē*, « variation », et *aposkiasma*, l’ombre que projette un astre en tournant. Rien de tel en Dieu. Ses dons sont donc sûrs, parce que lui-même, dit le Catéchisme en citant ce verset, « demeure toujours fidèle à Lui-même et à ses promesses » (n° 212).",
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés : parallagē et aposkiasma, seules occurrences du NT, sens astronomique (biblehub 3883 et 644). Le point de foi n’était pas nommé (la note finissait sur « toujours le même ») : ajout de l’immutabilité et de la fidélité de Dieu par le CEC 212, qui cite ce verset, citation « demeure toujours fidèle à Lui-même et à ses promesses » vérifiée mot pour mot sur vatican.va (majuscule de « Lui-même » gardée). La note finit sur ce point de foi. 1 Samuel 15:11 cite la même phrase du n° 212 : doublon à traiter du côté de l’autre note, ce verset étant celui que cite le Catéchisme.",
+   "sources": [
+    "https://biblehub.com/greek/3883.htm (parallagē, seule occurrence, sens astronomique)",
+    "https://biblehub.com/greek/644.htm (aposkiasma, ombre due à la révolution des astres, seule occurrence)",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 212, cite Jc 1,17 ; citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "1:27",
+   "action": "garder",
+   "texte": "“Religion” traduit le grec *thrēskeia*, le culte rendu à Dieu. Jacques dit ce qui le rend pur aux yeux du Père : “visiter les orphelins et les veuves”. Le verbe, *episkeptomai*, est celui de Zacharie pour Dieu qui secourt les siens : “il a visité son peuple et l’a racheté” (Luc 1:68), et celui de Jésus : “j’étais malade, et vous m’avez visité” (Matthieu 25:36). Le culte pur prolonge ainsi la visite de Dieu : le croyant fait pour les délaissés ce que Dieu a fait pour lui.",
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés : thrēskeia, culte extérieur (biblehub 2356) ; episkeptomai en Luc 1:68, Matthieu 25:36 et Jacques 1:27 (biblehub 1980) ; Luc 1:68 et Matthieu 25:36 cités mot pour mot de la Chérubin. Changé : les deux emplois réunis en une phrase, « avec ses rites et ses observances » allégé, la chute nomme le point de foi (le culte pur prolonge la visite de Dieu) ; humaniser.",
+   "sources": [
+    "https://biblehub.com/greek/2356.htm (thrēskeia, culte extérieur)",
+    "https://biblehub.com/greek/1980.htm (episkeptomai : Luc 1:68, Matthieu 25:36, Jacques 1:27)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "2:13",
+   "action": "garder",
+   "texte": "“L’emporte” traduit le grec *katakauchaomai*, « se glorifier contre », « triompher de ». Saint Thomas d’Aquin cite ce verset pour montrer que Dieu, quand il fait miséricorde, va au-delà de sa justice sans la contredire, comme celui qui rendrait deux cents pièces à qui il n’en doit que cent. La miséricorde est ainsi, en quelque sorte, la plénitude de la justice (Somme théologique, I, q. 21, a. 3, ad 2). Celui qui a fait miséricorde verra celle de Dieu l’emporter pour lui au jugement.",
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés : katakauchaomai, « se glorifier contre » (biblehub 2620) ; saint Thomas, I q. 21 a. 3 ad 2, qui cite Jacques 2:13, l’exemple des deux cents pièces pour cent dues et la miséricorde « en quelque sorte » plénitude de la justice (newadvent), rendu en paraphrase. Changé : le double contraste « pas contre… mais au-delà / ne détruit pas… mais » fondu en une phrase (humaniser), « en quelque sorte » rétabli comme chez saint Thomas, dernière phrase resserrée pour relier la miséricorde de Dieu à celle qu’on a faite.",
+   "sources": [
+    "https://biblehub.com/greek/2620.htm (katakauchaomai)",
+    "https://www.newadvent.org/summa/1021.htm (I q. 21 a. 3 ad 2, qui cite Jacques 2:13 ; rendu en paraphrase)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "2:26",
+   "action": "garder",
+   "texte": "Le “souffle”, en grec *pneuma*, fait vivre le corps ; sans lui, le corps est encore là, mais mort. Jacques le dit de la foi privée des œuvres : elle demeure, sans vie. Le concile de Trente le précise : celui qui perd la grâce par le péché ne perd pas forcément la foi, et la foi qui lui reste, même sans être vivante, est une vraie foi (session 6, canon 28). Il lui manque la charité, qui la fait vivre.",
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés : pneumatos dans le verset (biblehub, texte grec) ; Trente, session 6, canon 28 (la foi qui demeure après la perte de la grâce, même non vivante, est une vraie foi), lu sur papalencyclicals.net, rendu en paraphrase. Idée propre au verset (le corps sans souffle reste un corps : la foi morte reste une foi), distincte de Jacques 2:25 (n° 1815). Rien à changer ; humaniser sans retouche.",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (canon 28, rendu en paraphrase)",
+    "https://biblehub.com/text/james/2-26.htm (v. 26 : pneumatos)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "5:16",
+   "action": "garder",
+   "texte": "“Confessez” traduit le grec *exomologeō*, « reconnaître ouvertement », le verbe des foules qui confessaient leurs péchés au baptême de Jean (Matthieu 3:6). La messe garde les deux gestes que Jacques joint, l’aveu fait aux frères et la prière des uns pour les autres : dans le « Je confesse à Dieu », chacun reconnaît « devant vous, frères et sœurs, que j’ai péché », puis leur demande « de prier pour moi le Seigneur notre Dieu ». Le pécheur ne se relève pas seul : ses frères le portent dans leur prière.",
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés : exomologeō en Matthieu 3:6 et Jacques 5:16 (biblehub 1843) ; « Je confesse à Dieu » de la traduction du Missel de 2021, « devant vous, frères et sœurs, que j’ai péché » et « de prier pour moi le Seigneur notre Dieu » vérifiés sur le site du diocèse de Paris. Changé : la note finissait en redisant le verset (“la prière du juste…”) ; elle finit maintenant sur le point de foi (dans l’Église, le pécheur est porté par la prière de ses frères) ; phrases fondues pour la longueur ; humaniser.",
+   "sources": [
+    "https://biblehub.com/greek/1843.htm (exomologeō : Jacques 5:16, Matthieu 3:6)",
+    "https://dioceseparis.fr/nouvelle-traduction-francaise-du.html (texte du « Je confesse à Dieu », nouvelle traduction du Missel)",
+    "https://metz.catholique.fr/wp-content/uploads/sites/19/2021/11/changementsmisselromain28nov.pdf (même texte)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "1:3",
+   "action": "garder",
+   "texte": "“Il nous a fait renaître” traduit le grec *anagennaō*, que le Nouveau Testament n’emploie que dans cette lettre (ici et en 1 Pierre 1:23). Cette naissance nouvelle vient “par la résurrection de Jésus Christ d’entre les morts”. Le Catéchisme renvoie à ce verset : la vie nouvelle que la Résurrection nous ouvre « consiste en la victoire sur la mort du péché et dans la nouvelle participation à la grâce » (n° 654). L’espérance du baptisé est vivante parce qu’elle tient au Christ vivant.",
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés : anagennaō, seulement 1 Pierre 1:3 et 1:23 (biblehub 313) ; CEC 654 renvoie à 1 P 1,3, phrase « Elle consiste en la victoire sur la mort du péché et dans la nouvelle participation à la grâce » vérifiée mot pour mot (vatican.va). La note finissait sur un fait de liturgie (lecture du 2e dimanche de Pâques, année A, vérifié sur aelf.org mais retiré) au lieu du point de foi : elle porte maintenant la Résurrection du Christ comme source de la vie nouvelle du baptisé, par le n° 654, et finit sur l’espérance vivante. Romains 4:25 cite une autre phrase du n° 654 (la justification), idée différente.",
+   "sources": [
+    "https://biblehub.com/greek/313.htm (anagennaō : 1 Pierre 1:3 et 1:23 seulement)",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 654, renvoi à 1 P 1,3 ; citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "1:7",
+   "action": "garder",
+   "texte": "“Valeur éprouvée” traduit le grec *dokimion* : ce qui a passé l’épreuve et s’est montré authentique. L’or aussi passe au feu, et pourtant il périt ; la foi éprouvée mène à ce qui ne périt pas, “le salut de vos âmes” (1 Pierre 1:9). Son prix paraîtra au retour du Christ, “lorsque se révélera Jésus Christ” : elle sera alors reconnue “digne de louange, de gloire et d’honneur”, comme le serviteur à qui son maître dit : “Très bien, serviteur bon et fidèle” (Matthieu 25:21).",
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés : dokimion, Jacques 1:3 et 1 Pierre 1:7 seulement (biblehub 1383). Corrigé : « la foi éprouvée demeure » était inexact (la foi passe dans la vision) ; la note dit maintenant que la foi mène à ce qui ne périt pas, “le salut de vos âmes” (1 Pierre 1:9, cité de la Chérubin). Retiré le renvoi à Jacques 1:3, qui n’apportait rien à l’idée ; ajouté que la « révélation » est le retour du Christ. Point de foi : la foi éprouvée reçoit sa gloire au retour du Christ ; humaniser.",
+   "sources": [
+    "https://biblehub.com/greek/1383.htm (dokimion : Jacques 1:3 et 1 Pierre 1:7)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ]
+  }
+ ]
+}

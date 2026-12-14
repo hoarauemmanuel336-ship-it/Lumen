@@ -26,24 +26,27 @@
   {
    "livre": "jacques",
    "ref": "1:13",
-   "texte": "“Dieu ne peut être tenté par le mal” : Jacques emploie ici un mot que le Nouveau Testament n’a qu’une fois, *apeirastos*, « qu’on ne peut tenter ». Le mal n’a aucune prise sur Dieu, et il n’y pousse donc personne. L’Église lit à cette lumière la demande du Notre Père sur la tentation : Dieu ne tente personne, dit le Catéchisme, « il veut au contraire nous en libérer » (n° 2846). Prier ainsi, c’est demander au Père le secours qu’il veut déjà donner.",
+   "texte": "Pour dire que Dieu “ne peut être tenté par le mal”, Jacques emploie un mot que le Nouveau Testament n’a qu’ici : *apeirastos*, « qu’on ne peut tenter ». Le mal n’a aucune prise sur Dieu, qui n’y pousse donc personne. L’Église lit à cette lumière la demande du Notre Père sur la tentation : Dieu ne tente personne, dit le Catéchisme, « il veut au contraire nous en libérer » (n° 2846). Celui qui prie pour ne pas succomber s’adresse à un Père déjà de son côté.",
    "origine": "retablie",
    "sources": [
     "https://biblehub.com/greek/551.htm (apeirastos, seule occurrence : Jacques 1:13)",
     "https://www.vatican.va/archive/FRA0013/__PA6.HTM (CEC 2846, citation vérifiée)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jacques",
    "ref": "1:17",
-   "texte": "Le “Père des lumières” est le Créateur des astres. Leur éclat varie, et leur course fait tourner les ombres sur la terre. Jacques prend à ce vocabulaire deux mots que le Nouveau Testament n’a qu’ici : *parallagē*, « variation », et *aposkiasma*, l’ombre que projette un astre en tournant. En Dieu, rien de tel : sa lumière ne décline jamais. C’est pourquoi ses dons sont sûrs, et “tout don excellent” vient de lui, toujours le même.",
+   "texte": "Le “Père des lumières” est le Créateur des astres. Leur éclat varie, leur course fait tourner les ombres sur la terre ; Jacques prend à ce vocabulaire deux mots que le Nouveau Testament n’a qu’ici : *parallagē*, « variation », et *aposkiasma*, l’ombre que projette un astre en tournant. Rien de tel en Dieu. Ses dons sont donc sûrs, parce que lui-même, dit le Catéchisme en citant ce verset, « demeure toujours fidèle à Lui-même et à ses promesses » (n° 212).",
    "origine": "retablie",
    "sources": [
     "https://biblehub.com/greek/3883.htm (parallagē, seule occurrence, sens astronomique)",
     "https://biblehub.com/greek/644.htm (aposkiasma, ombre due à la révolution des astres, seule occurrence)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 212, cite Jc 1,17 ; citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jacques",
@@ -67,13 +70,14 @@
   {
    "livre": "jacques",
    "ref": "1:27",
-   "texte": "“Religion” traduit le grec *thrēskeia*, le culte rendu à Dieu, avec ses rites et ses observances. Jacques dit ce qui le rend pur aux yeux du Père : “visiter les orphelins et les veuves”. Le verbe, *episkeptomai*, est celui de Zacharie pour Dieu qui vient au secours des siens : “il a visité son peuple et l’a racheté” (Luc 1:68). Jésus l’emploie pour le malade : “j’étais malade, et vous m’avez visité” (Matthieu 25:36). Le croyant fait pour les délaissés ce que Dieu a fait pour lui.",
+   "texte": "“Religion” traduit le grec *thrēskeia*, le culte rendu à Dieu. Jacques dit ce qui le rend pur aux yeux du Père : “visiter les orphelins et les veuves”. Le verbe, *episkeptomai*, est celui de Zacharie pour Dieu qui secourt les siens : “il a visité son peuple et l’a racheté” (Luc 1:68), et celui de Jésus : “j’étais malade, et vous m’avez visité” (Matthieu 25:36). Le culte pur prolonge ainsi la visite de Dieu : le croyant fait pour les délaissés ce que Dieu a fait pour lui.",
    "origine": "retablie",
    "sources": [
     "https://biblehub.com/greek/2356.htm (thrēskeia, culte extérieur)",
     "https://biblehub.com/greek/1980.htm (episkeptomai : Luc 1:68, Matthieu 25:36, Jacques 1:27)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jacques",
@@ -108,13 +112,14 @@
   {
    "livre": "jacques",
    "ref": "2:13",
-   "texte": "“L’emporte” traduit le grec *katakauchaomai*, « se glorifier contre », « triompher de ». Saint Thomas d’Aquin cite ce verset pour montrer que Dieu, quand il fait miséricorde, n’agit pas contre sa justice : il va au-delà, comme celui qui rendrait deux cents pièces à un créancier à qui il n’en doit que cent. La miséricorde est ainsi la plénitude de la justice (Somme théologique, I, q. 21, a. 3, ad 2). Celui qui a fait miséricorde peut s’avancer vers le jugement avec confiance.",
+   "texte": "“L’emporte” traduit le grec *katakauchaomai*, « se glorifier contre », « triompher de ». Saint Thomas d’Aquin cite ce verset pour montrer que Dieu, quand il fait miséricorde, va au-delà de sa justice sans la contredire, comme celui qui rendrait deux cents pièces à qui il n’en doit que cent. La miséricorde est ainsi, en quelque sorte, la plénitude de la justice (Somme théologique, I, q. 21, a. 3, ad 2). Celui qui a fait miséricorde verra celle de Dieu l’emporter pour lui au jugement.",
    "origine": "retablie",
    "sources": [
     "https://biblehub.com/greek/2620.htm (katakauchaomai)",
     "https://www.newadvent.org/summa/1021.htm (I q. 21 a. 3 ad 2, qui cite Jacques 2:13 ; rendu en paraphrase)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jacques",
@@ -152,9 +157,10 @@
    "origine": "nouvelle",
    "sources": [
     "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (canon 28, rendu en paraphrase)",
-    "https://biblehub.com/interlinear/james/2.htm (v. 26 : pneumatos)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://biblehub.com/text/james/2-26.htm (v. 26 : pneumatos)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jacques",
@@ -252,13 +258,15 @@
   {
    "livre": "jacques",
    "ref": "5:16",
-   "texte": "“Confessez” traduit le grec *exomologeō*, « reconnaître ouvertement » : c’est le verbe des foules qui confessaient leurs péchés au baptême de Jean (Matthieu 3:6). Jacques joint l’aveu fait aux frères et la prière des uns pour les autres. La messe garde ces deux gestes dans le « Je confesse à Dieu » : chacun reconnaît « devant vous, frères et sœurs, que j’ai péché », puis leur demande « de prier pour moi le Seigneur notre Dieu ». Car “la prière du juste agit avec une grande puissance”.",
+   "texte": "“Confessez” traduit le grec *exomologeō*, « reconnaître ouvertement », le verbe des foules qui confessaient leurs péchés au baptême de Jean (Matthieu 3:6). La messe garde les deux gestes que Jacques joint, l’aveu fait aux frères et la prière des uns pour les autres : dans le « Je confesse à Dieu », chacun reconnaît « devant vous, frères et sœurs, que j’ai péché », puis leur demande « de prier pour moi le Seigneur notre Dieu ». Le pécheur ne se relève pas seul : ses frères le portent dans leur prière.",
    "origine": "retablie",
    "sources": [
     "https://biblehub.com/greek/1843.htm (exomologeō : Jacques 5:16, Matthieu 3:6)",
-    "https://metz.catholique.fr/wp-content/uploads/sites/19/2021/11/changementsmisselromain28nov.pdf (texte du « Je confesse à Dieu », nouvelle traduction du Missel)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://dioceseparis.fr/nouvelle-traduction-francaise-du.html (texte du « Je confesse à Dieu », nouvelle traduction du Missel)",
+    "https://metz.catholique.fr/wp-content/uploads/sites/19/2021/11/changementsmisselromain28nov.pdf (même texte)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jacques",
@@ -273,23 +281,25 @@
   {
    "livre": "1-pierre",
    "ref": "1:3",
-   "texte": "“Il nous a fait renaître” traduit le grec *anagennaō*, que le Nouveau Testament n’emploie que dans cette lettre (ici et en 1 Pierre 1:23). Cette naissance nouvelle vient “par la résurrection de Jésus Christ d’entre les morts” : l’espérance qu’elle donne est vivante parce qu’elle tient au Christ vivant. Pierre en voit la source dans la “grande miséricorde” de Dieu, et l’Église lit ce passage, l’année A, au deuxième dimanche de Pâques, appelé aussi dimanche de la Divine Miséricorde.",
+   "texte": "“Il nous a fait renaître” traduit le grec *anagennaō*, que le Nouveau Testament n’emploie que dans cette lettre (ici et en 1 Pierre 1:23). Cette naissance nouvelle vient “par la résurrection de Jésus Christ d’entre les morts”. Le Catéchisme renvoie à ce verset : la vie nouvelle que la Résurrection nous ouvre « consiste en la victoire sur la mort du péché et dans la nouvelle participation à la grâce » (n° 654). L’espérance du baptisé est vivante parce qu’elle tient au Christ vivant.",
    "origine": "retablie",
    "sources": [
     "https://biblehub.com/greek/313.htm (anagennaō : 1 Pierre 1:3 et 1:23 seulement)",
-    "https://www.aelf.org/2023-04-16/romain/messe (2e dimanche de Pâques ou de la Divine Miséricorde, année A : 1 P 1, 3-9)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 654, renvoi à 1 P 1,3 ; citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",
    "ref": "1:7",
-   "texte": "“Valeur éprouvée” traduit le grec *dokimion*, ce qui a passé l’épreuve et s’est montré authentique ; Jacques emploie le même mot (Jacques 1:3). L’or aussi passe au feu, et il périt pourtant ; la foi éprouvée demeure, et c’est pourquoi elle vaut davantage. Son prix paraîtra “lorsque se révélera Jésus Christ” : elle sera alors reconnue “digne de louange, de gloire et d’honneur”, comme le serviteur à qui son maître dit : “Très bien, serviteur bon et fidèle” (Matthieu 25:21).",
+   "texte": "“Valeur éprouvée” traduit le grec *dokimion* : ce qui a passé l’épreuve et s’est montré authentique. L’or aussi passe au feu, et pourtant il périt ; la foi éprouvée mène à ce qui ne périt pas, “le salut de vos âmes” (1 Pierre 1:9). Son prix paraîtra au retour du Christ, “lorsque se révélera Jésus Christ” : elle sera alors reconnue “digne de louange, de gloire et d’honneur”, comme le serviteur à qui son maître dit : “Très bien, serviteur bon et fidèle” (Matthieu 25:21).",
    "origine": "retablie",
    "sources": [
     "https://biblehub.com/greek/1383.htm (dokimion : Jacques 1:3 et 1 Pierre 1:7)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (controle.py, 0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",
