@@ -1,0 +1,858 @@
+{
+ "unite": 36,
+ "notes": [
+  {
+   "livre": "jean",
+   "ref": "1:1",
+   "texte": "Le mot “Verbe” traduit le grec *logos*, « parole ». Jean dit deux choses de cette Parole. Elle était “auprès de Dieu” : elle est quelqu’un, distinct du Père. Et “le Verbe était Dieu”, sans être un second dieu à côté du Père : en 325, le concile de Nicée a confessé le Fils « consubstantiel » au Père, « c’est-à-dire un seul Dieu avec lui » (Catéchisme, n° 242). Le Père et le Fils sont un seul Dieu, et ils restent distincts l’un de l’autre.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/john/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:3",
+   "texte": "Tout ce qui a commencé d’exister a été fait par le Verbe, sans exception. Saint Augustin en tire une conséquence : si le Verbe avait été fait, il faudrait un autre verbe par qui il ait été fait ; il n’est donc pas au nombre des choses faites (Traités sur l’Évangile de Jean, 1, 11). L’Église confesse cette foi dans le Credo : le Fils est « engendré, non pas créé », et « par lui tout a été fait ».",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/1701001.htm",
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:5",
+   "texte": "Les mots “ne l’ont pas saisie” traduisent le grec *katelaben*, qui veut dire à la fois « comprendre » et « s’emparer de ». Les ténèbres n’ont pas compris la lumière, et elles n’ont pas pu l’éteindre. Jean reprend ce verbe quand Jésus avertit ses auditeurs : “Marchez tant que vous avez la lumière, avant que les ténèbres ne vous saisissent” (Jean 12:35). La croix semblera donner la victoire à la nuit ; la Résurrection montre que la lumière n’a pas été vaincue.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2638.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:9",
+   "texte": "Le Verbe éclaire “tout homme”, au-delà d’Israël. L’Église en tire une conséquence pour ceux qui n’ont pas connu l’Évangile : le concile Vatican II enseigne que l’Esprit Saint offre à tous, « d’une façon que Dieu connaît », la possibilité d’être associés au mystère pascal, la mort et la résurrection du Christ (Gaudium et spes, n° 22).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:12",
+   "texte": "Jésus est le Fils ; ceux qui l’accueillent ont le pouvoir de “devenir enfants de Dieu”. Ce qu’il est par nature, ils le reçoivent comme un don, et le verset suivant précise qu’ils sont nés “de Dieu” (Jean 1:13). L’Église parle de filiation adoptive. Le Catéchisme enseigne que le baptême fait du nouveau baptisé un fils adoptif de Dieu, devenu « participant de la nature divine » (n° 1265).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:14",
+   "texte": "Les mots “il a dressé sa tente” traduisent le grec *eskēnōsen*, de *skēnē*, « tente ». Au désert, la gloire du Seigneur remplissait la tente de la rencontre : “la gloire du Seigneur remplit la Demeure” (Exode 40:34). Désormais elle habite une chair humaine, et les disciples disent : “nous avons contemplé sa gloire”. L’Église appelle « Incarnation », en reprenant ce verset, le fait que le Fils de Dieu a pris une nature humaine pour accomplir en elle notre salut (Catéchisme, n° 461).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4637.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:16",
+   "texte": "“Plénitude” traduit le grec *plērōma*, « ce qui remplit ». Le Verbe est “plein de grâce et de vérité” (Jean 1:14), et cette grâce passe de lui à tous, “grâce après grâce”. Le Catéchisme lit ce verset avec Paul, pour qui le Christ est la tête du corps (Colossiens 1:18) : c’est « de sa plénitude » à lui, « tête de l’humanité rachetée », « que nous avons reçu grâce sur grâce » (n° 504). Toute grâce que reçoivent les croyants vient de lui.",
+   "origine": "nouvelle",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM (Catéchisme, n° 504)",
+    "https://biblehub.com/interlinear/john/1-16.htm",
+    "https://biblehub.com/greek/4138.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:18",
+   "texte": "Les mots “le sein du Père” traduisent le grec *kolpos*, la poitrine contre laquelle on s’appuie à table. Jean emploie le même mot pour le disciple “appuyé contre le sein de Jésus” (Jean 13:23) : l’image dit la plus grande intimité. Le Fils unique, qui est Dieu, vit ainsi tourné vers le Père, et lui seul peut le faire connaître. Le Catéchisme le dit : parce que le Fils « a vu le Père », il est seul à le connaître et à pouvoir le révéler (n° 151).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2859.htm",
+    "https://www.vatican.va/archive/FRA0013/__PX.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:23",
+   "texte": "Jean se nomme “la voix”, et rien de plus. Saint Augustin médite ce contraste : Jean est la voix, le Christ est la Parole, le Verbe du début de l’Évangile. La voix porte la parole jusqu’à celui qui écoute, puis elle passe ; la parole demeure en celui qui l’a reçue (Sermon 293, 3). Jean se fait entendre pour que le Christ soit reçu.",
+   "origine": "relue",
+   "sources": [
+    "https://www.crossroadsinitiative.com/media/articles/johnisthevoicejesusistheword/ (Augustin, Sermon 293, 3)",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:29",
+   "texte": "L’image de l’agneau réunit deux figures de l’Ancien Testament : le Serviteur souffrant, qui va à la mort “comme l’agneau qu’on mène à l’abattoir” (Isaïe 53:7), et l’agneau de la Pâque. Le Catéchisme voit Jésus dans les deux : il est le Serviteur qui « se laisse mener à l’abattoir », et l’agneau pascal, « symbole de la rédemption d’Israël » (n° 608). Chaque messe reprend le cri de Jean avant la communion : « Voici l’Agneau de Dieu, voici celui qui enlève les péchés du monde ».",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "https://metz.catholique.fr/wp-content/uploads/sites/19/2021/11/changementsmisselromain28nov.pdf",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:32",
+   "texte": "Jean insiste : l’Esprit est descendu, et “il est demeuré sur lui”. Isaïe annonçait le Messie ainsi : “Sur lui reposera l’Esprit du Seigneur” (Isaïe 11:2). Le Catéchisme rapproche les deux textes : l’Esprit, que Jésus possède en plénitude dès sa conception, vient « reposer » sur lui, et « il en sera la source pour toute l’humanité » (n° 536). Dieu l’avait annoncé à Jean : celui sur qui l’Esprit demeure, “c’est lui qui baptise dans l’Esprit Saint” (Jean 1:33).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:41",
+   "texte": "André annonce à son frère “le Messie”, et l’évangéliste traduit : “Christ”. Les deux mots disent la même chose, l’un en hébreu, l’autre en grec : « oint ». « Christ » est donc un titre avant d’être un nom. En Israël, on oignait ceux que Dieu consacrait à une mission : les rois, les prêtres et, en de rares cas, les prophètes. Le Catéchisme enseigne que Jésus a accompli l’attente d’Israël « dans sa triple fonction de prêtre, de prophète et de roi » (n° 436).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:42",
+   "texte": "Jésus change le nom de Simon dès leur première rencontre. Dans la Bible, un nom nouveau donné par Dieu dit une mission : Abram devient Abraham, “le père d’une multitude de nations” (Genèse 17:5). *Kēpha*, en araméen, veut dire « rocher », et le grec le rend par *Petros*, Pierre. Le concile Vatican I cite cette parole en tête de son enseignement sur la primauté de Pierre, avant la promesse du roc sur lequel l’Église sera bâtie (Pastor aeternus, chapitre 1 ; Matthieu 16:18).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2786.htm",
+    "https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700718_pastor-aeternus_la.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "1:51",
+   "texte": "Jésus reprend le songe de Jacob, qui vit une échelle dressée sur la terre et des anges de Dieu qui “y montaient et descendaient” (Genèse 28:12). Au réveil, Jacob s’écria : “C’est ici la maison de Dieu, c’est ici la porte du ciel” (Genèse 28:17). Jésus annonce que les anges monteront et descendront “sur le Fils de l’homme” : la maison de Dieu et la porte du ciel, c’est lui désormais, le “seul médiateur entre Dieu et les hommes” (1 Timothée 2:5).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "2:1",
+   "texte": "Jésus commence ses signes à une noce, à la demande de sa mère. Le Catéchisme le relève : « L’Église accorde une grande importance à la présence de Jésus aux noces de Cana. » Elle y voit « la confirmation de la bonté du mariage », et l’annonce qu’il sera désormais un « signe efficace de la présence du Christ » (n° 1613). L’amour des époux chrétiens devient un sacrement, un lieu où le Christ agit.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "2:3",
+   "texte": "Marie remarque le manque et le confie à son Fils, sans rien exiger : elle dit seulement “Ils n’ont plus de vin”. Le Catéchisme y voit la prière de Marie : à Cana, elle prie son fils « pour les besoins d’un repas de noces, signe d’un autre Repas », celui des noces de l’Agneau, où le Christ donne son Corps et son Sang (n° 2618). L’Église lui confie ses besoins avec la même assurance.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "2:4",
+   "texte": "Dans cet Évangile, l’heure de Jésus est celle de sa Passion, où il passe de ce monde au Père : “L’heure est venue où le Fils de l’homme doit être glorifié” (Jean 12:23). À Cana, elle n’est pas encore venue, et Jésus donne pourtant un premier signe. Tout ce qu’il fait se tourne vers elle : le Catéchisme dit que sa Passion est « la raison d’être de son Incarnation » (n° 607). À cette heure-là, il appellera encore sa mère “Femme” (Jean 19:26).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "2:5",
+   "texte": "Ces mots rappellent ceux de Pharaon, qui envoyait les affamés à Joseph : “Allez trouver Joseph, faites ce qu’il vous dira” (Genèse 41:55). Marie renvoie les serviteurs à son Fils et ne garde rien pour elle. Le concile Vatican II enseigne que son rôle maternel envers les hommes « ne diminue en rien cette unique médiation du Christ » : « il en manifeste au contraire la vertu », c’est-à-dire la force (Lumen gentium, n° 60).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "2:11",
+   "texte": "Jean appelle les miracles de Jésus des “signes” : des actes qui montrent qui il est. Celui de Cana manifeste sa gloire, et les disciples croient. Le Catéchisme le dit de tous ses signes : ils témoignent que le Père l’a envoyé, et « ils invitent à croire en lui » (n° 548). L’Évangile entier a été écrit dans ce but, “pour que vous croyiez que Jésus est le Christ, le Fils de Dieu” (Jean 20:31).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "2:16",
+   "texte": "Jésus appelle le Temple “la maison de mon Père”. Il en parle en fils, comme il le faisait déjà à douze ans : “il me faut être chez mon Père” (Luc 2:49). Le Catéchisme le note : le Temple est pour lui « la demeure de son Père, une maison de prière » (n° 584). Son zèle est celui du Fils pour la maison du Père, et les disciples y reconnaissent l’Écriture : “Le zèle de ta maison me dévorera” (Jean 2:17).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "2:19",
+   "texte": "Pour “sanctuaire”, Jean emploie ici le grec *naos*, la maison sainte où Dieu habite, et non *hieron*, le mot de l’ensemble du Temple où se tenaient les marchands (Jean 2:14). Il précise : “lui parlait du sanctuaire de son corps” (Jean 2:21). Le verbe de “je le relèverai”, *egeirō*, revient pour dire que Jésus “fut ressuscité” (Jean 2:22). Le Catéchisme dit que Jésus s’est identifié au Temple « en se présentant comme la demeure définitive de Dieu parmi les hommes » (n° 586).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/john/2-19.htm",
+    "https://biblehub.com/interlinear/john/2-14.htm",
+    "https://biblehub.com/interlinear/john/2-22.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "2:22",
+   "texte": "Les disciples ont entendu la parole sur le sanctuaire sans la comprendre. Ils s’en souviennent après la Résurrection, et alors ils croient. Jésus l’avait promis : l’Esprit Saint “vous rappellera tout ce que je vous ai dit” (Jean 14:26). Le Catéchisme le dit des apôtres qui ont transmis l’Évangile : ils l’ont fait avec une intelligence plus profonde, « instruits par les événements glorieux du Christ » et éclairés par l’Esprit de vérité (n° 126).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "3:3",
+   "texte": "Le grec *anōthen* veut dire à la fois « de nouveau » et « d’en haut », et la traduction garde les deux sens. Nicodème n’entend que le premier et pense à une seconde naissance selon la chair : “Peut-il entrer une seconde fois dans le ventre de sa mère et naître ?” (Jean 3:4). Jésus parle d’une vie reçue de Dieu. Le Catéchisme le dit de tout disciple : il faut « naître d’en haut », « naître de Dieu », pour « devenir enfants de Dieu » (n° 526).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/john/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "3:5",
+   "texte": "Naître “de l’eau et de l’Esprit” : l’Église reconnaît ici le baptême. Le Catéchisme en tire que le baptême est nécessaire au salut, pour ceux à qui l’Évangile a été annoncé et qui ont pu le demander. Il ajoute : « Dieu a lié le salut au sacrement du Baptême, mais il n’est pas lui-même lié à ses sacrements » (n° 1257). Le catéchumène qui meurt avant d’être baptisé est donc sauvé par son désir du baptême, uni à la repentance et à la charité (n° 1259).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3H.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "3:8",
+   "texte": "Dans ce verset, le même mot grec, *pneuma*, « souffle », dit le vent et l’Esprit. Jésus parle donc de l’Esprit en parlant du vent : on entend sa voix, on ne le tient pas. Le Catéchisme le relève : Jésus utilise l’image du vent pour suggérer à Nicodème la nouveauté de celui qui est personnellement le Souffle de Dieu (n° 691). Celui qui naît de l’Esprit entre dans cette liberté : sa vie suit un souffle qu’il ne commande pas.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/john/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "3:14",
+   "texte": "Le verbe “élevé”, en grec *hypsoō*, veut dire à la fois « hisser » et « exalter ». Jésus parle de sa croix : plus loin, il annonce qu’il sera “élevé de terre”, et l’évangéliste précise qu’il parlait ainsi “pour indiquer de quelle mort il allait mourir” (Jean 12:32-33). Hissé sur le bois, le Christ est déjà exalté, et sa gloire commence là. L’Église lit ce passage le 14 septembre, à la fête de la Croix glorieuse.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/5312.htm",
+    "https://www.aelf.org/2025-09-14/romain/messe",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "3:16",
+   "texte": "Chez Jean, le “monde” est aussi celui qui “ne l’a pas reconnu” (Jean 1:10). Dieu aime ce monde-là, et il lui donne ce qu’il a de plus cher, son Fils unique. Le Catéchisme cite ce verset pour dire que le Verbe s’est fait chair « pour que nous connaissions ainsi l’amour de Dieu » (n° 458). Le Fils est donné jusqu’à la croix, et la foi qui l’accueille reçoit la vie éternelle.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "3:17",
+   "texte": "Le Fils n’est pas envoyé pour juger, et pourtant Jésus dit du Père : “il a remis au Fils le jugement tout entier” (Jean 5:22). Le Catéchisme accorde les deux : « le Fils n’est pas venu pour juger, mais pour sauver », et « c’est par le refus de la grâce en cette vie que chacun se juge déjà lui-même » (n° 679). Le verset suivant le dit : “celui qui ne croit pas est déjà jugé” (Jean 3:18).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "3:30",
+   "texte": "Jean vient de se dire “l’ami de l’époux”, “rempli de joie à la voix de l’époux” (Jean 3:29). L’Époux est le Christ, et l’épouse le peuple qu’il vient prendre pour lui ; le Catéchisme rappelle que ce thème du Christ Époux de l’Église a été « annoncé par Jean-Baptiste » (n° 796). Jean a conduit l’épouse jusqu’à l’Époux. Sa mission s’achève quand on lui annonce que “tous vont à lui” (Jean 3:26), et il s’en réjouit.",
+   "origine": "relue",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (note validée)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "4:7",
+   "texte": "C’est Jésus qui demande, et à une Samaritaine, alors que les Juifs, dit l’évangéliste, “évitent tout contact avec les Samaritains” (Jean 4:9). Le Catéchisme voit là la merveille de la prière : au bord du puits, « le Christ vient à la rencontre de tout être humain, il est le premier à nous chercher et c’est lui qui demande à boire ». Il ajoute : « La prière, que nous le sachions ou non, est la rencontre de la soif de Dieu et de la nôtre » (n° 2560).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "4:10",
+   "texte": "Les mots “le don de Dieu” traduisent le grec *dōrea*, le mot que Pierre emploie à la Pentecôte pour “le don de l’Esprit Saint” (Actes 2:38). L’eau vive que Jésus promet est l’Esprit. Le Catéchisme le dit : l’Esprit est « personnellement l’Eau vive qui jaillit du Christ crucifié » comme de sa source, et qui jaillit en nous en vie éternelle (n° 694). Jésus offre ce don avant que la femme n’ait rien demandé.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1431.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "4:22",
+   "texte": "Jésus parle en Juif, “nous”, et il reconnaît la place unique de son peuple : c’est à Israël que Dieu s’est révélé, et c’est de lui que vient le Messie. Paul le dit des Israélites : “d’eux vient le Christ selon la chair” (Romains 9:5). Le Catéchisme cite ces mots pour dire le lien de l’Église avec le peuple juif, et il ajoute avec Paul que « les dons et l’appel de Dieu sont sans repentance » (n° 839 ; Romains 11:29).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "4:24",
+   "texte": "Parce que “Dieu est esprit”, aucun lieu ne l’enferme, ni la montagne des Samaritains ni Jérusalem (Jean 4:21). Saint Basile de Césarée lit dans les mots “en esprit” l’Esprit Saint, et dans “en vérité” le Fils, qui a dit : “Je suis le chemin, la vérité et la vie” (Jean 14:6). Pour lui, l’adoration véritable est trinitaire : on adore le Père dans l’Esprit et dans le Fils, qui est son image (Traité du Saint-Esprit, 26, 64).",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/3203.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "4:34",
+   "texte": "Les disciples pressent Jésus de manger (Jean 4:31), et il répond que sa nourriture est la volonté du Père : ce qui le fait vivre, c’est d’accomplir ce que le Père veut. Le Catéchisme cite cette parole pour dire que, « dès le premier instant de son Incarnation », le Fils épouse le dessein de salut du Père (n° 606). Cette œuvre trouve son achèvement à la croix, quand Jésus dit : “Tout est accompli” (Jean 19:30).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "4:42",
+   "texte": "Le titre de “Sauveur du monde” est confessé ici par des Samaritains, que les Juifs évitaient (Jean 4:9). Jésus avait dit que “le salut vient des Juifs” (Jean 4:22) : il sort d’Israël, et il est pour tous. Des étrangers sont les premiers à le dire. Jean reprend ce titre dans sa première lettre : “le Père a envoyé le Fils comme Sauveur du monde” (1 Jean 4:14).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "5:6",
+   "texte": "Jésus demande à cet homme malade depuis trente-huit ans ce qu’il veut : il s’adresse à sa liberté. Plus tard, il le retrouve au Temple et lui dit : “Te voilà guéri. Ne pèche plus” (Jean 5:14). La guérison du corps conduit à une autre, celle du péché. Le Catéchisme le note : Jésus « n’a pas seulement pouvoir de guérir, mais aussi de pardonner les péchés » ; il est venu « guérir l’homme tout entier, âme et corps » (n° 1503).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "5:17",
+   "texte": "Le sabbat rappelle que Dieu “se reposa” le septième jour (Genèse 2:2). Jésus répond que le Père agit pourtant “jusqu’à maintenant” : il a achevé la création, et il ne cesse pas de la porter. Le Catéchisme le dit : « Avec la création, Dieu n’abandonne pas sa créature à elle-même » ; il la maintient à chaque instant dans l’être (n° 301). En se disant à l’œuvre avec le Père, Jésus revendique une œuvre divine, et ses adversaires comprennent qu’il se fait “l’égal de Dieu” (Jean 5:18).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "5:19",
+   "texte": "Le Fils ne fait rien “de lui-même”, et pourtant il fait “pareillement” tout ce que fait le Père : le Père et le Fils n’agissent jamais séparément. Le Catéchisme l’enseigne de toute l’œuvre de Dieu : elle est l’œuvre commune des trois personnes divines, car la Trinité, qui n’a qu’une seule nature, n’a « qu’une seule et même opération » (n° 258). Chaque personne y agit selon ce qui lui est propre, et le Fils reçoit tout du Père.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "5:29",
+   "texte": "Jésus reprend la prophétie de Daniel : “beaucoup de ceux qui dorment dans la poussière de la terre se réveilleront, les uns pour la vie éternelle, les autres pour la honte et l’horreur éternelles” (Daniel 12:2). À la question « Qui ressuscitera ? », le Catéchisme répond par ce verset : tous les hommes qui sont morts (n° 998). Le concile de Latran IV précise que tous ressusciteront « avec leur propre corps, qu’ils ont maintenant » (n° 999).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "5:39",
+   "texte": "Les Écritures dont parle Jésus sont celles de l’Ancien Testament, et il dit qu’elles “témoignent” de lui. Ressuscité, il les ouvrira ainsi aux disciples d’Emmaüs : “commençant par Moïse et par tous les prophètes, il leur expliqua, dans toutes les Écritures, ce qui le concernait” (Luc 24:27). Le Catéchisme reprend un mot d’Hugues de Saint-Victor, théologien du Moyen Âge : « Toute l’Écriture divine n’est qu’un seul livre, et ce seul livre c’est le Christ » (n° 134).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PU.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:11",
+   "texte": "Les mots “rendit grâce” traduisent le grec *eucharistēsas*, d’où vient le mot « eucharistie ». Jésus prend le pain, rend grâce et le distribue : les gestes de la Cène, que l’Église refait à chaque messe. Le Catéchisme voit dans la multiplication des pains l’annonce de l’Eucharistie : ces miracles « préfigurent la surabondance de cet unique pain de son Eucharistie » (n° 1335).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2168.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:12",
+   "texte": "Jésus fait ramasser les morceaux “pour que rien ne se perde”. Jean emploie le même verbe grec, *apollymi*, « perdre », quand Jésus dit la volonté de son Père : “que je ne perde aucun de ceux qu’il m’a donnés, mais que je les ressuscite au dernier jour” (Jean 6:39). Les morceaux recueillis disent le soin du Christ pour tout ce que le Père lui confie.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/john/6.htm",
+    "https://biblehub.com/interlinear/john/6-39.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:15",
+   "texte": "La foule veut “l’enlever”, le prendre de force pour le faire roi, et Jésus se retire. Il est bien le Messie, mais il refuse ce que la foule attend de lui. Le Catéchisme note qu’il a accepté le titre de Messie « non sans réserve », parce que beaucoup de ses contemporains l’entendaient selon une conception trop humaine, « essentiellement politique » (n° 439). Devant Pilate, il dira : “Mon royaume n’est pas de ce monde” (Jean 18:36).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:29",
+   "texte": "La foule demande quelles “œuvres” faire, au pluriel (Jean 6:28). Jésus répond par une seule : croire en celui que le Père a envoyé. Toute la vie chrétienne part de là, et cette foi est elle-même un don. Le Catéchisme l’enseigne : « La foi est un don de Dieu, une vertu surnaturelle infuse par Lui », et pour croire l’homme a besoin de la grâce et « des secours intérieurs du Saint-Esprit » (n° 153).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:32",
+   "texte": "La foule vient de citer la manne : “Il leur a donné à manger un pain venu du ciel” (Jean 6:31). Jésus corrige deux choses : ce n’est pas Moïse qui donne, c’est le Père, et le pain du ciel véritable est donné maintenant. Le Catéchisme le reprend : « la manne au désert préfigurait l’Eucharistie » (n° 1094). Les pères ont mangé la manne et sont morts ; Jésus promet : “Celui qui mâche ce pain vivra pour toujours” (Jean 6:58).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2S.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:35",
+   "texte": "Jésus parle d’abord de venir à lui et de croire en lui : le pain de vie se reçoit par la foi, avant d’être annoncé comme sa chair (Jean 6:51). L’Église garde les deux. Le concile Vatican II enseigne qu’elle a toujours vénéré les Écritures comme le Corps même du Seigneur, et qu’elle prend le pain de vie sur la table de la Parole de Dieu et sur celle du Corps du Christ pour l’offrir aux fidèles (Dei Verbum, n° 21).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:44",
+   "texte": "Le verbe traduit par “attire”, en grec *helkō*, peut dire tirer avec force : c’est celui du filet que Pierre “tira jusqu’à terre” (Jean 21:11). Personne ne vient au Christ sans cette action du Père. Saint Augustin demande si l’on est donc attiré malgré soi, et il répond : on est attiré par l’amour, comme chacun est attiré par ce qui lui plaît (Traités sur l’Évangile de Jean, 26, 4). La grâce du Père rend l’homme capable de venir librement.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1670.htm",
+    "https://www.newadvent.org/fathers/1701026.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:51",
+   "texte": "Le pain que Jésus “donnera” est sa chair, “pour la vie du monde” : il annonce sa mort, offerte pour les autres. La Cène reprendra ces mots : “Ceci est mon corps, donné pour vous” (Luc 22:19). Le don de la croix et celui de l’Eucharistie sont un seul don. Le Catéchisme l’enseigne : l’Eucharistie est un sacrifice « parce qu’elle représente (rend présent) le sacrifice de la croix » (n° 1366).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:53",
+   "texte": "Jésus parle de “la vie en vous”, et il précise plus loin de quelle vie il s’agit, la sienne, reçue du Père : “celui qui me mâche, lui aussi vivra par moi” (Jean 6:57). Sans cette nourriture, l’homme n’a pas cette vie-là. Le Catéchisme lit ce verset comme un appel : « Le Seigneur nous adresse une invitation pressante à le recevoir dans le sacrement de l’Eucharistie » (n° 1384).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:54",
+   "texte": "Jean change ici de verbe : au lieu de « manger », il écrit *trōgō*, « mâcher », un mot très concret que la traduction garde. La chair du Christ se reçoit vraiment, dans le corps, et ce corps qui s’en nourrit ressuscitera. Saint Irénée l’enseignait : les corps qui participent à l’Eucharistie ne sont plus corruptibles, « puisqu’ils ont l’espérance de la résurrection » (Catéchisme, n° 1000).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/5176.htm",
+    "https://biblehub.com/interlinear/john/6-53.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:55",
+   "texte": "Jésus dit deux fois “vraiment” : sa chair est une vraie nourriture, son sang une vraie boisson. L’Église prend cette parole à la lettre. Le concile de Trente enseigne que dans l’Eucharistie le Corps et le Sang du Christ sont « contenus vraiment, réellement et substantiellement », avec son âme et sa divinité (Catéchisme, n° 1374). Toute la substance du pain devient celle de son Corps, et toute celle du vin celle de son Sang : l’Église nomme ce changement « transsubstantiation » (n° 1376).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:56",
+   "texte": "Le verbe “demeure”, en grec *menō*, est chez Jean celui de la communion : “Demeurez en moi, comme moi en vous” (Jean 15:4). Celui qui reçoit le Corps du Christ entre dans cette vie partagée, où chacun habite l’autre. Le Catéchisme cite ce verset pour enseigner que recevoir l’Eucharistie « porte comme fruit principal l’union intime au Christ Jésus » (n° 1391).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/3306.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:60",
+   "texte": "Le mot “dure” traduit le grec *sklēros*, « rude », « difficile à accepter ». Ce sont des disciples qui parlent, et beaucoup s’en vont (Jean 6:66). Jésus ne retire rien de ce qu’il a dit. Le Catéchisme le relève : « La première annonce de l’Eucharistie a divisé les disciples, tout comme l’annonce de la Passion les a scandalisés. » Et il ajoute : « L’Eucharistie et la croix sont des pierres d’achoppement » (n° 1336).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4642.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:63",
+   "texte": "Jésus montre comment recevoir ce qu’il vient de dire. Saint Augustin l’explique : ses auditeurs imaginaient une chair coupée en morceaux, comme celle d’un cadavre ou de la viande vendue au marché ; ainsi comprise, la chair ne sert de rien. Mais la chair du Christ, unie à l’Esprit, donne la vie (Traités sur l’Évangile de Jean, 27, 5). Le don de son Corps se reçoit dans la foi, que l’Esprit donne.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/1701027.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "6:68",
+   "texte": "Pierre répond pour les Douze, “nous”, au moment où beaucoup s’en vont. Il dit à qui il s’attache, sans prétendre avoir tout compris. Le Catéchisme décrit ainsi la foi : elle est « une adhésion personnelle de l’homme à Dieu », et en même temps « l’assentiment libre à toute la vérité que Dieu a révélée » (n° 150). Pierre reçoit la parole difficile parce qu’il croit celui qui la dit.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PX.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "7:17",
+   "texte": "Jésus place la volonté avant le savoir : celui qui veut faire la volonté de Dieu reconnaîtra que son enseignement vient de Dieu. Saint Augustin commente ce verset : l’intelligence est la récompense de la foi ; ne cherche donc pas à comprendre pour croire, mais crois pour comprendre (Traités sur l’Évangile de Jean, 29, 6). Le cœur qui se tourne vers Dieu devient capable de reconnaître sa parole.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/1701029.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "7:39",
+   "texte": "L’évangéliste explique la promesse de Jésus : les “fleuves d’eau vive” qui couleront de son sein (Jean 7:38) désignent l’Esprit. Il ne pouvait être donné avant que Jésus soit “glorifié”, c’est-à-dire avant sa mort et sa résurrection. Le Catéchisme le dit : « Jésus ne révèle pas pleinement l’Esprit Saint tant que lui-même n’a pas été glorifié par sa Mort et sa Résurrection » (n° 728). Le soir de Pâques, le Ressuscité souffle sur ses disciples : “Recevez l’Esprit Saint” (Jean 20:22).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1X.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "8:9",
+   "texte": "Personne n’a pu jeter la première pierre (Jean 8:7) : les accusateurs se sont reconnus pécheurs, à commencer par les plus âgés. Reste seul avec la femme celui qui est sans péché, le seul qui pourrait la condamner. Saint Augustin résume la scène : il ne resta que deux, la misère et la miséricorde (Traités sur l’Évangile de Jean, 33, 5).",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/1701033.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "8:11",
+   "texte": "Jésus dit deux choses ensemble : “je ne te condamne pas” et “désormais ne pèche plus”. Le pardon ne tient pas la faute pour rien : il libère de la condamnation pour qu’une vie nouvelle commence. Le sacrement de pénitence garde ce lien. La contrition qu’il demande au pénitent comprend, avec la douleur du péché commis, « la résolution de ne plus pécher à l’avenir » (Catéchisme, n° 1451).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "8:12",
+   "texte": "La lumière du Christ se reçoit en le suivant : “Celui qui me suit ne marchera pas dans les ténèbres”. L’Église la donne au baptême, que saint Justin appelait déjà « illumination » (Catéchisme, n° 1216). Le cierge allumé au cierge pascal et remis au nouveau baptisé « signifie que le Christ a illuminé le néophyte », et le baptisé devient à son tour « la lumière du monde » (n° 1243).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "8:28",
+   "texte": "“Je suis” est le nom que Dieu se donne. Par Isaïe, il disait déjà à son peuple : “pour que vous reconnaissiez, que vous me croyiez et compreniez que Je suis” (Isaïe 43:10). Jésus annonce qu’on le reconnaîtra quand on l’aura “élevé”, sur la croix. Le Catéchisme cite cette parole : « La Résurrection du Crucifié démontra qu’il était vraiment “Je Suis”, le Fils de Dieu et Dieu Lui-même » (n° 653).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "8:32",
+   "texte": "La vérité dont parle Jésus est sa parole, où il faut demeurer pour être “vraiment” disciple (Jean 8:31), et c’est lui-même : “Je suis le chemin, la vérité et la vie” (Jean 14:6). Jean-Paul II voit dans ce verset la formule la plus claire du lien entre liberté et vérité, et il défend « la dépendance de la liberté par rapport à la vérité » (Veritatis splendor, n° 34).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "8:34",
+   "texte": "Le péché se présente comme une liberté, et il enchaîne : celui qui le commet en devient esclave. Jésus ajoute : “Si donc le Fils vous rend libres, vous serez vraiment libres” (Jean 8:36). Le Catéchisme le dit : « Le choix de la désobéissance et du mal est un abus de la liberté et conduit à “l’esclavage du péché” » (n° 1733). Par sa croix, le Christ a racheté les hommes « du péché qui les détenait en esclavage » (n° 1741).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5H.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P5I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "8:44",
+   "texte": "“Dès le commencement” renvoie à l’Éden. Le serpent a menti à la femme, “Vous ne mourrez pas” (Genèse 3:4), et son mensonge a fait entrer la mort : “c’est par l’envie du diable que la mort est entrée dans le monde” (Sagesse 2:24). Il est meurtrier parce qu’il est menteur. Le Catéchisme cite le concile de Latran IV : les démons « ont certes été créés par Dieu naturellement bons, mais c’est eux qui se sont rendus mauvais » (n° 391).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "8:58",
+   "texte": "Jésus oppose deux verbes. Pour Abraham, le grec dit *genesthai*, « venir à l’existence » ; pour lui-même, *egō eimi*, « je suis », au présent. Abraham a commencé d’être, le Fils n’a pas commencé. Ses auditeurs entendent le nom que Dieu s’est donné devant Moïse, “Je Suis” (Exode 3:14), et ils ramassent des pierres pour punir un blasphème (Jean 8:59). Le Credo confesse ce Fils « né du Père avant tous les siècles ».",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/john/8-58.htm",
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "9:3",
+   "texte": "Les disciples demandent “qui a péché” pour que cet homme soit né aveugle (Jean 9:2) : ils pensent qu’un malheur punit forcément une faute. Jésus écarte ce lien pour cet homme : sa cécité servira à manifester les œuvres de Dieu. L’Église garde cette réserve devant la souffrance d’autrui. Elle enseigne aussi que, depuis la Passion du Christ, la souffrance « peut désormais nous configurer à lui et nous unir à sa passion rédemptrice » (Catéchisme, n° 1505).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "9:6",
+   "texte": "Jésus fait de la boue avec de la terre, comme Dieu “façonna l’homme avec la poussière de l’humus” (Genèse 2:7). Saint Irénée y voit le geste du Créateur : Jésus montre à ceux qui savent comprendre la main de Dieu, celle qui a façonné l’homme au commencement (Contre les hérésies, V, 15, 2). Le Verbe par qui tout a été fait se penche sur sa créature pour la refaire.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103515.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "9:7",
+   "texte": "L’évangéliste traduit le nom de la piscine : Siloé veut dire “Envoyé”. Or Jésus est celui que le Père a envoyé, et il le redit juste avant : “les œuvres de celui qui m’a envoyé” (Jean 9:4). Saint Augustin en tire la clé du récit : l’aveugle se lave dans la piscine de l’Envoyé, il est baptisé dans le Christ (Traités sur l’Évangile de Jean, 44, 2). C’est en passant par l’eau qu’il revient “en voyant clair”.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/1701044.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "9:38",
+   "texte": "Les mots “il se prosterna” traduisent le grec *prosekynēsen*, le verbe de l’adoration. Pierre refuse ce geste quand Corneille tombe à ses pieds : “Moi aussi, je ne suis qu’un homme” (Actes 10:26). L’ange de l’Apocalypse le refuse aussi : “Adore Dieu !” (Apocalypse 22:9). Jésus l’accepte. L’homme qui a reçu la vue reconnaît en lui celui que l’on adore.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4352.htm",
+    "https://biblehub.com/interlinear/john/9-38.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "9:41",
+   "texte": "Jésus distingue celui qui ne voit pas et celui qui dit “Nous voyons” et refuse la lumière. Le Catéchisme fait la même distinction pour la conscience. Quand l’ignorance est invincible, « le mal commis par la personne ne peut lui être imputé » (n° 1793). Mais on répond de son aveuglement « lorsque l’homme se soucie peu de rechercher le vrai et le bien », ou quand « l’habitude du péché rend peu à peu la conscience presque aveugle » (n° 1791).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5W.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "10:3",
+   "texte": "Le berger appelle ses brebis “chacune par son nom” : il les connaît une à une. Dieu parlait ainsi à Israël : “je t’ai appelé par ton nom, tu es à moi” (Isaïe 43:1). Le Catéchisme cite ensemble les deux passages pour enseigner : « Dieu appelle chacun par son nom. Le nom de tout homme est sacré » (n° 2158).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "10:9",
+   "texte": "Jésus se dit la porte de l’enclos : on n’entre que par lui dans la vie avec Dieu, et celui qui passe par lui “sera sauvé”. Le Catéchisme en tire une image de l’Église : elle est « le bercail dont le Christ est l’entrée unique et nécessaire » (n° 754). Pierre le dira devant le Sanhédrin : “En nul autre il n’y a de salut” (Actes 4:12).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "10:11",
+   "texte": "Ézéchiel avait accusé les bergers d’Israël “qui ne font que se nourrir eux-mêmes” (Ézéchiel 34:2), et Dieu avait promis : “Je vais moi-même prendre soin de mes brebis” (Ézéchiel 34:11). Jésus se présente comme ce berger. Le mot grec *kalos*, “bon”, dit aussi ce qui est beau et noble : il est le vrai berger, à la différence du mercenaire qui s’enfuit (Jean 10:12). Sa bonté va jusqu’à donner sa vie.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2570.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "10:16",
+   "texte": "Ces brebis ne sont pas de “cet enclos”, celui d’Israël, et Jésus veut les conduire lui aussi. Elles ne formeront pas un second troupeau. L’évangéliste dit ailleurs que Jésus allait mourir “pour rassembler dans l’unité les enfants de Dieu dispersés” (Jean 11:52). Le Catéchisme enseigne que le Christ donne toujours à son Église le don de l’unité, et que l’Église doit toujours prier et travailler pour la garder, la renforcer et la parfaire (n° 820).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "10:18",
+   "texte": "Jésus mourra crucifié, et pourtant il dit que personne ne lui enlève sa vie : c’est lui qui la donne. Le Catéchisme voit dans ce verset « la souveraine liberté du Fils de Dieu quand il va lui-même vers la mort » (n° 609). Ce don libre est aussi obéissance : “tel est le commandement que j’ai reçu de mon Père”. Le pouvoir de reprendre sa vie annonce la Résurrection.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "10:28",
+   "texte": "La vie éternelle est donnée dès maintenant, et la main qui garde les brebis est celle du Fils, que rejoint celle du Père (Jean 10:29). Rien du dehors ne peut les lui arracher. L’Église en tire l’espérance, sans présomption : le concile de Trente refuse que l’on se dise absolument sûr, sans révélation spéciale, de persévérer jusqu’à la fin. Le Catéchisme invite chacun à espérer, avec la grâce de Dieu, « persévérer jusqu’à la fin » (n° 1821).",
+   "origine": "relue",
+   "sources": [
+    "https://history.hanover.edu/texts/trent/ct06.html (session VI, canon 16)",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "jean",
+   "ref": "10:30",
+   "texte": "Le grec dit *hen*, « une seule chose », au neutre, et non « un seul », au masculin ; et le verbe est au pluriel : “nous sommes”. Le Père et le Fils sont un seul Dieu, et pourtant deux personnes. Saint Augustin y lit la réponse à deux erreurs : “un” délivre d’Arius, qui mettait une différence de nature entre le Père et le Fils ; “sommes” délivre de Sabellius, qui confondait le Fils avec le Père (Traités sur l’Évangile de Jean, 36, 9).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/john/10-30.htm",
+    "https://www.newadvent.org/fathers/1701036.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  }
+ ],
+ "supprimees": [
+  {
+   "livre": "jean",
+   "ref": "1:21",
+   "raison": "Note d’explication plus que de foi ; l’idée (Jean, Élie qui devait venir, par sa mission) est portée par la note de Matthieu 17:12, qui la tient du Catéchisme (n° 718)."
+  },
+  {
+   "livre": "jean",
+   "ref": "1:38",
+   "raison": "Le verset ne porte pas de point de foi qui lui soit propre ; la note, sur la rencontre et la prière, conviendrait à bien d’autres versets. Le verbe « demeurer » est mieux porté par la note de Jean 6:56."
+  },
+  {
+   "livre": "jean",
+   "ref": "3:29",
+   "raison": "L’idée (le Christ Époux, Jean ami de l’Époux qui s’efface dans la joie) est portée par la note validée de Jean 3:30, qui cite ce verset."
+  },
+  {
+   "livre": "jean",
+   "ref": "4:18",
+   "raison": "Le verset ne porte pas de point de foi qui lui soit propre ; le pardon qui appelle à la conversion est porté par la note de Jean 8:11, et la note conviendrait à beaucoup d’autres rencontres."
+  },
+  {
+   "livre": "jean",
+   "ref": "4:35",
+   "raison": "La note, sur la mission de l’Église en général, conviendrait sous des dizaines d’autres versets ; l’envoi en mission est porté par les notes de Matthieu 9:38 et des finales d’Évangiles."
+  },
+  {
+   "livre": "jean",
+   "ref": "5:18",
+   "raison": "L’idée est portée par la note de Jean 5:17, qui cite ce verset, et par celles de Jean 1:1 et 10:30 sur la divinité du Fils."
+  },
+  {
+   "livre": "jean",
+   "ref": "6:20",
+   "raison": "L’idée (« C’est moi », *egō eimi*, et la marche sur la mer, propre à Dieu) est portée par les notes de Marc 6:50 et de Matthieu 14:27 ; le « Je suis » de Jean est porté par les notes de Jean 8:28 et 8:58."
+  },
+  {
+   "livre": "jean",
+   "ref": "7:5",
+   "raison": "Le point de foi de la note (les « frères » de Jésus, ses proches parents, et la virginité perpétuelle de Marie, Catéchisme n° 500) est porté par la note de Matthieu 12:46 (unité 31) et par celle de Marc 3:31."
+  },
+  {
+   "livre": "jean",
+   "ref": "7:24",
+   "raison": "L’idée (le jugement téméraire, Catéchisme n° 2477-2478) est portée par la note de Matthieu 7:1 ; dans ce verset, Jésus défend une guérison faite le jour du sabbat."
+  },
+  {
+   "livre": "jean",
+   "ref": "10:22",
+   "raison": "L’idée (pendant la Dédicace, Jésus se dit consacré par le Père : le vrai sanctuaire, c’est lui) est portée par les notes validées de 1 Maccabées 4:56 et Daniel 8:14, qui citent toutes deux Jean 10:22 et 10:36, et celle du corps de Jésus comme vrai sanctuaire par Jean 2:19 ; le verset lui-même ne fait que dater la scène."
+  },
+  {
+   "livre": "jean",
+   "ref": "10:34",
+   "raison": "Jésus y cite Psaumes 82:6 pour répondre à l’accusation de blasphème : la note validée de Psaumes 82:6 (unité 17) porte précisément cet argument, en citant Jean 10:35-36. La divinisation par grâce, que développait l’ancienne note, n’est pas l’enseignement propre de ce verset."
+  }
+ ],
+ "journal": "Dernier passage de l’unité 36 (Jean 1 à 10), fait depuis relu-36.json (décisions « action » et « apres » reprises). 77 notes finales (76 relues, dont 3:30, et 1 nouvelle : 1:16) et 11 suppressions, dont les raisons sont gardées telles quelles. Jean 3:30, note validée de fixes.json, est reprise mot pour mot. 1) Humaniser : la skill humaniser a été appliquée en mode intégré, une par une, aux 75 autres notes gardées. Déjà sobres après relecture, elles restent pour la plupart telles quelles. Trois retouches de forme, sans changer aucun fait, citation ni référence : 1:1 (la phrase négative « il n’est pas un second dieu » est fondue avec la citation de Nicée, qui l’explique) ; 1:9 (le contraste « et non pour un seul peuple » devient « au-delà d’Israël », et la phrase sur la conséquence se lie à celle du concile) ; 2:16 (« comme un fils de la maison de son père, comme à douze ans » : double comparaison allégée en « en fils, comme il le faisait déjà à douze ans »). 2) Notes ajoutées ou rétablies par le relecteur : aucune. Jean 9:7 (ajout) a été écrite par le rédacteur et relue par le relecteur (même action dans ecrit-36 et relu-36) : origine « relue ». La seule différence entre ecrit-36 et relu-36 est la suppression de 10:22 décidée par le relecteur, gardée avec sa raison. 3) Versets sans note : Jean 1 à 10 parcourus verset par verset dans la Chérubin, en cherchant chaque idée possible dans les notes de l’unité, les relu/ecrit des autres unités et fixes.json. Une note ajoutée : Jean 1:16 (« de sa plénitude nous avons tous reçu : grâce après grâce » : toute grâce vient du Christ, tête de l’humanité rachetée), qu’aucune note ne portait ; faits vérifiés : Catéchisme n° 504 lu sur vatican.va (« de sa plénitude », « tête de l’humanité rachetée », « que nous avons reçu grâce sur grâce »), *plērōma*, « that which fills », sur biblehub ; passée par humaniser. Versets écartés parce que leur idée est déjà portée ailleurs : 3:13 (Proverbes 30:4 cite ce verset avec Éphésiens 4:10), 5:24-25 (deux résurrections : Apocalypse 20:6 ; vie éternelle dès maintenant : Jean 10:28, 11:25), 8:46 (Christ sans péché : Hébreux 4:15, 2 Corinthiens 5:21), 10:10 (cité sous Apocalypse 9:11 ; la vie éternelle donnée par le berger est sous Jean 10:28), 10:14 (Nahum 1:7), 10:35 (inerrance : 2 Timothée 3:16, 2 Samuel 21:19 ; argument de Jésus : Psaumes 82:6), 10:38 (Jean 14:10), 1:13 et 1:33 (cités par 1:12 et 1:32), 2:25 (connaissance du Christ : Jean 18:4), 4:14 et 4:23 (4:10, 4:7), 6:27 (Aggée 2:23), 6:57 (6:53), 7:38 (7:39), 8:24 (8:28), 9:39 (9:41). 4) Contrôle : python3 /home/claude/outils/controle.py lancé sur le fichier final. Trois alertes « citation sans référence », vérifiées à la main et justes : 3:14 “élevé de terre” (Jean 12:32, référence « Jean 12:32-33 » donnée après la seconde citation), 5:17 “se reposa” (Genèse 2:2, référence donnée), 8:34 “l’esclavage du péché” (mots du Catéchisme n° 1733, guillemets anglais à l’intérieur de la citation « »)."
+}
