@@ -1,0 +1,1322 @@
+{
+ "unite": 51,
+ "decisions": [
+  {
+   "livre": "1-pierre",
+   "ref": "5:2",
+   "action": "reecrire",
+   "idee": "Les presbytres reçoivent la charge pastorale que le Christ a confiée à Pierre, sur un troupeau qui reste celui de Dieu.",
+   "apres": "“Soyez les pasteurs” traduit le grec *poimanate*, « faites paître ». C’est le verbe de Jésus ressuscité quand il confie ses brebis à Pierre : “Sois le berger de mes brebis” (Jean 21:16). Pierre transmet maintenant cette charge aux presbytres, mot grec qui veut dire « anciens » et qui a donné « prêtre ». Le troupeau reste le “troupeau de Dieu” : le pasteur en a la garde au nom du Christ, sans en être le propriétaire. D’où l’esprit que Pierre demande, servir de bon gré et sans chercher de gain.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_peter/5.htm",
+    "https://biblehub.com/text/john/21-16.htm",
+    "https://www.cnrtl.fr/etymologie/prêtre",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée propre (poimanate, le verbe de Jean 21:16) ; Jean 21:16 conforme à la Chérubin ; distincte de Jean 21:15 (primauté de Pierre)."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "L’autorité dans l’Église est un service qui conduit par l’exemple, à l’opposé de la domination.",
+   "apres": "“Régnant en maîtres” traduit le grec *katakyrieuontes*, le verbe que Jésus emploie pour les chefs des nations, qui “les tiennent sous leur pouvoir” (Marc 10:42). Il ajoutait : “Parmi vous, il ne doit pas en être ainsi” (Marc 10:43). Pierre, qui avait entendu cette parole, la transmet aux presbytres. Leur autorité passe par l’exemple : ils doivent devenir les “modèles du troupeau”, en grec *typoi*, « empreintes », « modèles ». Le troupeau apprend en les regardant ce que le Christ attend de lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2634.htm",
+    "https://biblehub.com/greek/5179.htm",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Retrait du n° 876 (« caractère de service ») : la même citation sert déjà sous Matthieu 23:11, Marc 9:35, Luc 22:26, 2 Corinthiens 4:5 et 3 Jean 1:9. La note garde ce qui est propre au verset (katakyrieuō de Marc 10:42, typoi). Passée par humaniser."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "5:4",
+   "action": "reecrire",
+   "idee": "Le Christ est le Pasteur suprême : les pasteurs de l’Église servent sous lui et reçoivent de lui leur récompense.",
+   "apres": "“Chef des pasteurs” traduit le grec *archipoimēn*, un mot que le Nouveau Testament n’emploie qu’ici. Pierre vient d’appeler les presbytres à paître le troupeau, et il les place sous un autre Pasteur, celui qui a dit : “Je suis le bon pasteur” (Jean 10:11). Le Catéchisme cite ce verset : les brebis de l’Église ont des pasteurs humains, mais elles sont sans cesse conduites et nourries par le Christ lui-même, « Bon Pasteur et Prince des pasteurs » (n° 754). C’est lui, à sa venue, qui couronnera ses serviteurs.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/750.htm",
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Le n° 754 cite bien 1 P 5,4, « Bon Pasteur et Prince des pasteurs », et dit que les brebis sont sans cesse conduites et nourries par le Christ (vatican.va __P21) ; archipoimēn hapax. Isaïe 40:11 reprend ce numéro, mais ce verset est sa source."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "5:5",
+   "action": "reecrire",
+   "idee": "L’humilité est la tenue de service du disciple, à l’image du Christ qui s’est ceint pour laver les pieds.",
+   "apres": "“Revêtez-vous” traduit un verbe grec rare, *enkombōsasthe*, « nouez sur vous » : on y entend le tablier que les esclaves attachaient pour servir. On pense au soir de la Cène, où Jésus prit un linge “dont il se ceignit” (Jean 13:4) pour laver les pieds de ses disciples, Pierre compris. Pierre demande à tous de nouer ainsi l’humilité, “les uns envers les autres”. Saint Augustin l’écrivait : sur le chemin de la vérité, la première chose est l’humilité, la deuxième l’humilité, la troisième l’humilité (Lettre 118, 22).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1463.htm",
+    "https://www.newadvent.org/fathers/1102118.htm",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Idée recentrée : « Dieu donne sa grâce aux humbles » est déjà portée par Proverbes 3:34 (final) et Jacques 4:6 (unité 50). La note garde le verbe propre au verset et la lettre d’Augustin (vérifiée, newadvent, Lettre 118, 22). Jean 13:4 conforme. Passée par humaniser."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "5:7",
+   "action": "reecrire",
+   "idee": "La providence de Dieu prend soin de chacun : le croyant peut tout remettre entre ses mains.",
+   "apres": "Le verbe grec, *epiriptō*, veut dire « jeter sur » : les disciples “jetèrent leurs manteaux sur l’ânon” (Luc 19:35). Pierre demande de se décharger ainsi de tous ses soucis, d’un geste franc, et il en donne la raison : “il prend soin de vous”. Le Catéchisme cite ce verset, avec le psaume que Pierre reprend (Psaumes 55:23), quand il parle de l’abandon filial à la Providence du Père céleste, auquel le Christ invite (n° 322). Chacun de ses enfants compte pour lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1977.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (n° 322)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 305 (même citation) est déjà sous Psaumes 55:23, qui cite ce verset, et sous Matthieu 6:26 ; remplacé par le n° 322, qui cite 1 P 5,7 (vérifié). Passée par humaniser."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "5:8",
+   "action": "reecrire",
+   "idee": "Le diable est un adversaire réel ; l’Église lui oppose la vigilance de la prière et la fermeté de la foi.",
+   "apres": "“Adversaire” traduit le grec *antidikos*, la partie adverse dans un procès : le diable cherche à perdre le croyant. Pierre le montre à l’affût, “comme un lion rugissant”, et demande la vigilance et la foi : “Résistez-lui, fermes dans la foi” (1 Pierre 5:9). L’Église fait lire ces versets aux Complies, la prière du soir avant la nuit : chaque mardi dans la Liturgie des Heures, chaque soir dans l’ancien bréviaire romain. Elle confie ainsi ses enfants à Dieu au moment du sommeil.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/476.htm",
+    "https://ebreviary.com/ebreviary/usa2/ebusanpprayer4b.nsf/64377f76868cc6e8852573f2000cfb5a/2bd542c3d47ee51b8525893800622b3a/$FILE/1210_Night_Tue.pdf (Complies du mardi : 1 P 5,8-9a)",
+    "https://eglisesaintgeorges.com/wp-content/uploads/2020/03/Office-des-Complies.pdf (Complies traditionnelles : 1 P 5,8-9 chaque soir)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 395 (« puissance pas infinie ») est déjà cité sous Tobie 8:3, Job 1:6, Marc 5:13, Éphésiens 2:2 et Apocalypse 2:10 ; Matthieu 26:41 a sa note. Remplacé par un fait propre au verset : sa lecture aux Complies (vérifiée sur deux offices). Passée par humaniser."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "5:13",
+   "action": "reecrire",
+   "idee": "Pierre écrit depuis Rome, l’Église avec laquelle toutes les Églises sont en communion.",
+   "apres": "Babylone est ici un nom chiffré. Eusèbe de Césarée rapporte, d’après Clément d’Alexandrie et Papias, que Pierre a écrit cette lettre à Rome et qu’il y nomme la ville Babylone (Histoire ecclésiastique, II, 15). “Celle qui est à Babylone, élue comme vous”, c’est donc l’Église de Rome. Le Catéchisme enseigne que les Églises particulières sont « pleinement catholiques par la communion avec l’une d’entre elles : l’Église de Rome », celle qui, selon saint Ignace d’Antioche, « préside à la charité » (n° 834).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/250102.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 834)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 882 (« principe perpétuel et visible… ») est déjà sous Galates 1:18 ; remplacé par le n° 834, vérifié, qui dit le rôle propre de l’Église de Rome dans la communion. Eusèbe II, 15 vérifié. Passée par humaniser."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "5:14",
+   "action": "supprimer",
+   "idee": "Le baiser de paix dit la charité qui unit ceux qui sont dans le Christ, et l’Église l’a gardé dans l’Eucharistie.",
+   "apres": "",
+   "raison": "Le baiser de paix et le témoignage de saint Justin (Première Apologie, 65) sont déjà portés par Romains 16:16 et 2 Corinthiens 13:12, qui citent le même passage ; le verset ne porte pas d’autre point de foi propre.",
+   "sources": [
+    "https://www.newadvent.org/fathers/0126.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée et même source que Romains 16:16 et 2 Corinthiens 13:12 (finales)."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Jésus Christ est Dieu : dès la première ligne, Pierre lui donne le titre de Dieu.",
+   "apres": "Pierre écrit : “notre Dieu et Sauveur Jésus Christ”. En grec, un seul article commande les deux titres, *tou theou hēmōn kai sōtēros* : “Dieu” et “Sauveur” désignent la même personne, Jésus. La lettre emploie la même construction pour “notre Seigneur et Sauveur Jésus Christ” (2 Pierre 1:11), où personne ne doute qu’il s’agisse d’un seul. Jésus est donc confessé Dieu dès la première phrase, et la lettre s’achève en lui rendant la gloire due à Dieu (2 Pierre 3:18).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Construction grecque à un seul article exacte (tou theou hēmōn kai sōtēros), comparée à 2 Pierre 1:11 ; citations conformes. Une idée claire : Jésus confessé Dieu."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "Par la grâce, Dieu fait entrer l’homme en communion avec sa propre nature divine.",
+   "apres": "“Participants” traduit le grec *koinōnoi*, de la famille de *koinōnia*, « communion » : Dieu ne fait pas seulement des dons à l’homme, il le fait entrer dans sa propre vie. Le Catéchisme cite ce verset pour dire pourquoi le Verbe s’est fait chair, et il rapporte le mot de saint Athanase : « le Fils de Dieu s’est fait homme pour nous faire Dieu » (n° 460). L’homme ne cesse pas d’être une créature : il reçoit comme un don la vie de Dieu, que le Fils possède par nature.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Le n° 460 cite 2 P 1,4 et la phrase d’Athanase (vérifié, __P1G). La formule revient sous d’autres versets, mais celui-ci est sa source dans le Catéchisme."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "La charité couronne toutes les vertus et les anime.",
+   "apres": "L’échelle des vertus part de la foi (2 Pierre 1:5) et s’achève sur l’amour. L’avant-dernier degré, “l’affection fraternelle”, traduit le grec *philadelphia*, l’amour entre frères. Le dernier est *agapē*, le mot dont Jean se sert pour dire que “Dieu est amour” (1 Jean 4:8). Paul appelle cet amour “le lien de la perfection” (Colossiens 3:14), et le Catéchisme enseigne : « L’exercice de toutes les vertus est animé et inspiré par la charité » (n° 1827). Toutes les qualités que Pierre énumère trouvent leur forme dans cet amour.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1827 exacte (__P60) ; 1 Jean 4:8 et Colossiens 3:14 conformes. Une idée."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Le baptême a remis tous les péchés ; l’oublier rend la vie chrétienne stérile.",
+   "apres": "Celui à qui manquent les vertus “a la vue courte” : le grec dit *myōpazōn*, d’où vient « myope », un mot que le Nouveau Testament n’emploie qu’ici. Il ne voit plus que ce qui est proche, et il a oublié “la purification de ses péchés d’autrefois”, celle de son baptême. Le Catéchisme enseigne : « Par le Baptême, tous les péchés sont remis, le péché originel et tous les péchés personnels » (n° 1263). Le baptisé qui oublie ce pardon perd de vue la vie nouvelle qu’il a reçue.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3467.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (n° 1263)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note empilait deux numéros (1263 et 1216, illumination de Justin) ; le n° 1216 est déjà sous Exode 10:23, Jean 8:12, Actes 9:18, 2 Corinthiens 4:6 et Éphésiens 5:14. Recentrée sur une idée, avec le mot propre au verset (myōpazō, hapax). Citation du n° 1263 vérifiée. Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:10",
+   "action": "reecrire",
+   "idee": "L’appel de Dieu s’affermit dans l’homme par une vie qui garde les commandements et fait le bien avec la grâce.",
+   "apres": "C’est Dieu qui appelle et qui choisit, et pourtant Pierre demande d’“affermir” cet appel, en grec *bebaian poieisthai*, « rendre ferme ». Du côté de Dieu, l’appel est sûr ; il s’enracine en l’homme par une vie qui porte les vertus dont Pierre vient de parler. Le concile de Trente cite ce verset, dans la Bible latine qui ajoute « par les bonnes œuvres », pour enseigner que le chrétien justifié doit garder les commandements et ne peut se contenter de la foi seule (session VI, chapitre 11).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (chap. XI)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 2016 (persévérance finale) est déjà sous Matthieu 24:13, Marc 13:13, Romains 11:22, 1 Corinthiens 10:12, Apocalypse 13:10 et Jude 1:24. Remplacé par le concile de Trente, qui cite ce verset (chap. XI, vérifié, avec l’ajout « by good works » de la Vulgate). Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:14",
+   "action": "supprimer",
+   "idee": "Le croyant regarde sa mort comme le démontage d’une tente : le corps est une demeure provisoire, en attendant celle que Dieu prépare.",
+   "apres": "",
+   "raison": "L’image du corps comme tente que l’on replie est portée par 2 Corinthiens 5:1 (finale), que la note citait ; la mort de Pierre annoncée par Jésus l’est par Jean 21:19 (finale). Le départ de Pierre et ce qui lui survit restent sous 2 Pierre 1:15.",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : idée et verset d’appui déjà sous 2 Corinthiens 5:1 et Jean 21:19."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "Le témoignage des apôtres ne meurt pas avec eux : l’Église le garde et le transmet, aussi par écrit.",
+   "apres": "Pour dire “après mon départ”, Pierre emploie le grec *exodos*, le mot de Luc pour la mort de Jésus dont parlaient Moïse et Élie à la Transfiguration : “Ils parlaient de son exode” (Luc 9:31). Saint Irénée, au IIe siècle, rapporte qu’après le départ de Pierre et de Paul, Marc, disciple et interprète de Pierre, nous a transmis par écrit ce que Pierre prêchait (Contre les hérésies, III, 1, 1). La prédication de l’apôtre est restée dans l’Église après sa mort.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1841.htm",
+    "https://www.newadvent.org/fathers/0103301.htm",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Retouche légère : le sujet de “parlaient de son exode” était mal placé (Moïse et Élie, pas Luc). Irénée III, 1, 1 vérifié. Luc 9:31 conforme. Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:16",
+   "action": "supprimer",
+   "idee": "La foi chrétienne repose sur le témoignage de ceux qui ont vu les faits.",
+   "apres": "",
+   "raison": "La foi appuyée sur des témoins qui ont vu est portée par 1 Jean 1:1 (même unité) et par Luc 1:2 (finale), qui cite déjà Dei Verbum, n° 19 avec la même phrase. Le témoignage de Pierre à la Transfiguration est dit sous 2 Pierre 1:17.",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même citation de Dei Verbum 19 que Luc 1:2 ; idée voisine de 1 Jean 1:1 et de 2 Pierre 1:17."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:17",
+   "action": "reecrire",
+   "idee": "À la Transfiguration, le Père proclame Jésus son Fils bien-aimé, et la Trinité tout entière se manifeste.",
+   "apres": "Sur la montagne, le Père rend à Jésus “honneur et gloire” par une voix : “Celui-ci est mon Fils, mon bien-aimé, en qui je me complais.” La même voix s’était fait entendre au baptême de Jésus (Matthieu 3:17). Le Catéchisme reprend ici saint Thomas d’Aquin : « Toute la Trinité apparut : le Père dans la voix, le Fils dans l’homme, l’Esprit dans la nuée lumineuse » (n° 555). Pierre a entendu le Père nommer son Fils, et c’est ce témoignage qu’il transmet à l’Église.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation de saint Thomas au n° 555 exacte (__P1I), absente des autres notes ; Matthieu 3:17 conforme. Une idée : la Trinité manifestée, dont Pierre est témoin."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:19",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité est l’étoile du matin qui se lève dans les cœurs, au terme de la nuit qu’éclaire la parole des prophètes.",
+   "apres": "“L’étoile du matin” traduit le grec *phōsphoros*, « porteur de lumière », que la Vulgate latine rend par *lucifer*. À la fin de l’Apocalypse, Jésus se nomme lui-même “l’étoile resplendissante du matin” (Apocalypse 22:16). La nuit de Pâques, l’Exsultet chante ce titre en latin : que l’astre du matin, *lucifer*, trouve encore allumée la flamme du cierge pascal, cet astre qui ne connaît pas de couchant, le Christ ressuscité. La parole des prophètes éclaire la nuit jusqu’à ce lever.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "https://biblehub.com/greek/5459.htm",
+    "https://www.biblegateway.com/passage/?search=2+Peter+1%3A19&version=VULGATE",
+    "https://www.michaelerkirche.at/docs/rauch-erhard/2020-04-12_Exsultet_lat-dt_1999.pdf",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Phōsphoros (hapax), Vulgate lucifer et Exsultet (« lucifer… qui nescit occasum ») vérifiés ; Apocalypse 22:16 conforme. Une idée, propre au verset."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "L’Écriture s’interprète dans l’Église, et son interprétation authentique revient au Magistère.",
+   "apres": "“Interprétation personnelle” traduit le grec *idias epilyseōs*, « explication qui vient de soi-même ». Puisque l’Écriture vient de l’Esprit Saint (2 Pierre 1:21), on ne la comprend pas seul, mais dans l’Église que cet Esprit habite. Le Catéchisme dit à qui revient le dernier mot : la charge d’interpréter de façon authentique la Parole de Dieu, écrite ou transmise, « a été confiée au seul Magistère vivant de l’Église » (n° 85), c’est-à-dire aux évêques en communion avec le pape.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM (n° 85)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note empilait les n° 113 et 85 ; le n° 113 (même citation) est déjà sous Actes 8:31. Gardé le seul n° 85, vérifié. Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "1:21",
+   "action": "reecrire",
+   "idee": "Les auteurs sacrés ont écrit portés par l’Esprit Saint : Dieu est l’auteur de l’Écriture, et eux en sont de vrais auteurs.",
+   "apres": "“Poussés” traduit le grec *pheromenoi*, « portés » : Luc emploie le même verbe pour le navire de Paul que le vent emporte (Actes 27:15). Les prophètes ont parlé comme avance un bateau sous le vent, avec leur propre voix, mais portés par le souffle de l’Esprit. L’Église enseigne que « Dieu est l’Auteur de l’Écriture Sainte » (Catéchisme, n° 105), et qu’il a choisi des hommes dont il s’est servi dans le plein usage de leurs facultés, si bien qu’ils ont écrit en vrais auteurs (n° 106).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1.htm",
+    "https://biblehub.com/interlinear/acts/27.htm",
+    "https://www.vatican.va/archive/FRA0013/__PQ.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Les n° 105-106 sont vérifiés (__PQ) ; ils reviennent sous Actes 28:25 et 2 Timothée 3:16, mais l’image propre de pheromenoi (Actes 27:15) donne à cette note son entrée. Une idée."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "2:1",
+   "action": "supprimer",
+   "idee": "L’hérésie, refus obstiné d’une vérité de foi, renie le Christ qui a racheté même ceux qui le renient.",
+   "apres": "",
+   "raison": "L’étymologie de « hérésie » et la définition du n° 2089 sont déjà sous Tite 3:10 (finale), mot pour mot ; le rachat de tous par le Christ est porté par 1 Jean 2:2 (même unité).",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/2.htm",
+    "https://biblehub.com/greek/139.htm",
+    "https://www.cnrtl.fr/etymologie/hérésie",
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même étymologie et même citation du n° 2089 que Tite 3:10."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "Les anges déchus sont devenus démons par leur libre choix, un refus de Dieu radical et sans retour.",
+   "apres": "Pierre parle d’“anges qui avaient péché” : les démons ne sont pas mauvais par nature, ils le sont devenus par leur faute. Le Catéchisme renvoie à ce verset : « L’Écriture parle d’un péché de ces anges ». Il explique que cette chute consiste dans « le choix libre de ces esprits créés », qui ont « radicalement et irrévocablement refusé Dieu et son Règne » (n° 392). Leur sort est déjà fixé : ils sont “gardés pour le jugement”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (n° 392)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La citation du concile du Latran IV (n° 391) est déjà sous Jean 8:44, Isaïe 14:12 et d’autres ; le n° 393 est pris par Jude 1:6. Remplacés par le n° 392, qui cite ce verset (vérifié). Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "2:19",
+   "action": "supprimer",
+   "idee": "Le péché, présenté comme une liberté, rend esclave ; la liberté grandit avec le bien.",
+   "apres": "",
+   "raison": "Le péché qui rend esclave, avec Jean 8:34 et le n° 1733, est déjà porté par Jean 8:34, Romains 6:16 et Néhémie 9:36 (finales), avec les mêmes appuis.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5H.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée, même verset de Jean et même numéro que Jean 8:34 et Romains 6:16."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "2:21",
+   "action": "supprimer",
+   "idee": "Le chrétien qui a connu la voie du Christ peut la quitter, et sa faute pèse d’autant plus lourd.",
+   "apres": "",
+   "raison": "La perte de la grâce par le péché grave (n° 1861) est portée par Ézéchiel 18:24 (finale) et d’autres ; Luc 12:48 sert déjà sous Amos 3:2. Le verset ne garde pas d’idée de foi propre que ces notes ne disent pas.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : idée et appuis déjà sous Ézéchiel 18:24 (n° 1861) et Amos 3:2 (Luc 12:48)."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "3:4",
+   "action": "supprimer",
+   "idee": "Les moqueurs nient le retour du Christ parce qu’il tarde.",
+   "apres": "",
+   "raison": "Le verset rapporte l’objection des moqueurs ; la réponse de foi (Dieu hors du temps, délai qui est patience de Dieu, attente active du Jour) est portée par 3:8, 3:9 et 3:12, qui ont leur note. L’ancienne note redisait en outre la foi au retour du Christ, commune à des dizaines de versets.",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset rapporte l’objection ; la réponse est portée par 3:8, 3:9 et 3:12."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "3:8",
+   "action": "reecrire",
+   "idee": "Dieu n’est pas soumis au temps : la durée humaine ne mesure pas son action.",
+   "apres": "Pierre reprend un psaume, “Mille ans, à tes yeux, sont comme hier” (Psaumes 90:4), et il en tire aussi l’inverse : pour le Seigneur, un jour est comme mille ans. Dieu domine le temps tout entier. Saint Augustin le dit dans ses Confessions : les années de Dieu ne vont ni ne viennent, elles sont un seul jour, et ce jour n’est pas chaque jour, mais aujourd’hui (Confessions, XI, 13). Ce que les moqueurs appellent un retard n’en est pas un pour lui.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/110111.htm",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 600 (même citation) est déjà sous Judith 9:5, Daniel 13:42, Actes 13:48, Romains 8:30 et 1 Pierre 2:8, à propos de la prédestination. Remplacé par Augustin, Confessions XI, 13 (vérifié), qui dit l’éternité de Dieu. Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "Le délai avant le retour du Christ est la patience de Dieu, qui veut que tous se convertissent.",
+   "apres": "Le Seigneur “patiente”, en grec *makrothymei*, de *makros*, « long », et *thymos*, « colère » : il est lent à s’irriter. Le temps qui reste avant son retour est donné pour la conversion, car Dieu “veut que tous les hommes soient sauvés” (1 Timothée 2:4). Le Catéchisme cite ce verset : « Dieu ne prédestine personne à aller en enfer » ; il faut pour cela se détourner volontairement de lui et persister jusqu’à la fin. L’Église implore la miséricorde de celui qui veut “qu’aucun ne se perde” (n° 1037).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/3.htm",
+    "https://biblehub.com/greek/3114.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Le n° 1037 cite 2 P 3,9 (vérifié, __P2J) : c’est le verset source. Makrothymei exact."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "Le chrétien hâte la venue du Seigneur par une vie sainte et par la prière qui l’appelle.",
+   "apres": "Pierre écrit “vous attendez et hâtez” : le second verbe, en grec *speudontes*, veut dire « presser », « faire venir plus vite ». Le croyant hâte le Jour de Dieu par une vie “sainte et pieuse” (2 Pierre 3:11) et par la prière. L’Église le demande chaque jour dans le Notre Père, “que ton règne vienne” (Matthieu 6:10), et le Catéchisme cite à ce propos la prière de Tertullien : « Seigneur, hâte donc la venue de ton règne ! » (n° 2817).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA2.HTM (n° 2817)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le Marana tha et le cri « Viens, Seigneur Jésus » du n° 2817 sont déjà sous 1 Corinthiens 16:22 et Apocalypse 22:20 ; gardée la seule phrase de Tertullien sur la hâte, vérifiée. Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "3:13",
+   "action": "reecrire",
+   "idee": "L’attente des cieux nouveaux, où habite la justice, éveille le souci de la terre présente.",
+   "apres": "Pierre attend “selon sa promesse”, celle que Dieu a faite par Isaïe : des cieux nouveaux et une terre nouvelle (Isaïe 65:17). Il dit ce qui marquera ce monde : la justice y “habite”, en grec *katoikei*, elle y est chez elle. Cette attente renvoie à la terre présente. Le Catéchisme, reprenant le concile Vatican II, l’enseigne : « l’attente de la terre nouvelle, loin d’affaiblir en nous le souci de cultiver cette terre, doit plutôt le réveiller » (n° 1049).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2L.HTM (n° 1049)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La phrase du n° 1047 (« l’univers visible… transformé ») est déjà sous Isaïe 65:17 (qui cite ce verset) et Apocalypse 21:1. Recentrée sur la justice qui habite ce monde et le n° 1049 (vérifié). Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "3:14",
+   "action": "supprimer",
+   "idee": "Pour entrer dans la gloire de Dieu, il faut être sans tache, et Dieu achève cette purification après la mort chez ceux qui meurent dans sa grâce.",
+   "apres": "",
+   "raison": "Le purgatoire, avec Apocalypse 21:27 et le n° 1030, est porté par Apocalypse 21:27 (relue), 2 Maccabées 12:45 et 1 Corinthiens 3:15 ; le verset lui-même parle de l’effort présent, déjà dit sous 2 Pierre 3:12.",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée, même verset d’appui et même citation que la note d’Apocalypse 21:27."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "Dès le temps des apôtres, les lettres de Paul sont reçues comme Écriture : la Tradition apostolique a fait discerner le canon.",
+   "apres": "Pierre range les lettres de Paul à côté des “autres Écritures” : elles ont déjà, pour lui, le même rang que la Loi et les Prophètes. La liste des livres saints s’appelle le canon. Le Catéchisme enseigne : « C’est la Tradition apostolique qui a fait discerner à l’Église quels écrits devaient être comptés dans la liste des Livres Saints » (n° 120).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (n° 120)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Fin retouchée : la dernière phrase (passages difficiles) ajoutait une seconde idée. Citation du n° 120 vérifiée et complétée. Passée par humaniser."
+  },
+  {
+   "livre": "2-pierre",
+   "ref": "3:18",
+   "action": "supprimer",
+   "idee": "La grâce reçue grandit tout au long de la vie chrétienne.",
+   "apres": "",
+   "raison": "La croissance dans la grâce (concile de Trente, chapitre 10, ou n° 2010) est portée par Hébreux 10:14 (finale) et Jacques 2:24 ; la gloire rendue au Christ comme à Dieu est dite sous 2 Pierre 1:1.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : idée déjà sous Hébreux 10:14 ; la doxologie est reprise par la note de 2 Pierre 1:1."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Le Verbe de vie s’est fait homme réellement : les apôtres l’ont vu et touché, et la foi repose sur leur témoignage.",
+   "apres": "Jean énumère les sens : entendre, voir, contempler, toucher. Le dernier verbe, en grec *psēlaphaō*, « palper », est celui de Jésus ressuscité devant ses disciples : “Touchez-moi, regardez : un esprit n’a ni chair ni os” (Luc 24:39). Celui qui “était dès le commencement” a eu un corps que des mains ont pu toucher. Le Catéchisme cite ces premiers versets pour dire ce qu’est la transmission de la foi : « c’est d’abord l’annonce de Jésus-Christ, pour conduire à la foi en Lui » (n° 425).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/1.htm",
+    "https://biblehub.com/greek/5584.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1E.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Psēlaphaō commun à Luc 24:39 (vérifié) ; n° 425 exact et cite 1 Jn 1,1-4 (__P1E). Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "L’annonce des apôtres fait entrer dans leur communion, qui est communion avec le Père et le Fils.",
+   "apres": "“Communion” traduit le grec *koinōnia*, « mise en commun », « participation ». Jean en donne les deux faces : en recevant le témoignage des apôtres, on entre en communion “avec nous”, et cette communion est “avec le Père et avec son Fils Jésus Christ”. La communion avec Dieu passe par la communion avec l’Église des apôtres. Le concile Vatican II ouvre sa constitution sur la Révélation, Dei Verbum, par ces versets de Jean : l’Église annonce le salut pour que le monde entier croie, espère et aime (n° 1).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/1.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Dei Verbum n° 1 cite bien 1 Jn 1,2-3 et finit sur « croie… espère… aime » (vérifié). Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Dieu est lumière : il est la Vérité même, sans aucune part de mensonge ni de mal.",
+   "apres": "Dieu est lumière, sans “aucune ténèbre”. Dans la Bible, la lumière va avec la vérité et la sainteté, les ténèbres avec le mensonge et le mal. Le Catéchisme cite ce verset pour dire que Dieu est la Vérité : « Il est la Vérité », écrit-il, et il en donne pour preuve la parole de Jean (n° 214). Celui qui marche dans les ténèbres ne peut se dire en communion avec lui (1 Jean 1:6).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (n° 214)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 311 (Dieu n’est pas cause du mal moral) est déjà cité sous plus de vingt versets ; Jacques 1:13 et 1:17 ont leur propre note. Remplacé par le n° 214, qui cite 1 Jn 1,5 (vérifié). Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "Le sang du Christ purifie sans cesse de tout péché ceux qui marchent dans la lumière.",
+   "apres": "“Nous purifie” est au présent en grec, *katharizei* : le sang de Jésus continue de purifier, jour après jour, ceux qui marchent dans la lumière. Jean parle à des croyants qui pèchent encore, et pour qui le pardon reste ouvert. Ce sang est celui que Jésus a donné à la Cène : “ceci est mon sang, le sang de l’Alliance, versé pour la multitude, pour le pardon des péchés” (Matthieu 26:28).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/1.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Katharizei au présent exact ; Matthieu 26:28 conforme. Une idée propre (purification continue des croyants qui pèchent encore)."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "Tout chrétien, même justifié, commet des péchés : seule la Vierge Marie en a été préservée par un privilège de Dieu.",
+   "apres": "Jean s’inclut dans ce “nous” : même l’apôtre ne se dit pas sans péché. Le concile de Trente, en 1547, a condamné l’idée qu’un homme justifié puisse éviter pendant toute sa vie tous les péchés, même véniels, sans un privilège spécial de Dieu, comme l’Église le tient pour la Vierge Marie (session VI, canon 23). Le péché véniel « ne rompt pas l’Alliance avec Dieu » (Catéchisme, n° 1863), mais nul n’en est exempt. Se croire sans péché, c’est fermer la porte au pardon que Jean annonce ensuite.",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm",
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Canon 23 de la session VI de Trente vérifié (« as the Church holds in regard of the Blessed Virgin ») ; n° 1863 exact (__P66). Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Dieu pardonne à celui qui confesse ses péchés, par fidélité à sa promesse.",
+   "apres": "“Confessons” traduit le grec *homologeō*, « dire la même chose » : confesser son péché, c’est en dire ce que Dieu en dit. Jean fonde le pardon sur Dieu lui-même, “fidèle et juste”, qui tient sa promesse. Le Catéchisme cite ce verset : « L’accueil de sa miséricorde réclame de nous l’aveu de nos fautes » (n° 1847). L’Église reçoit cet aveu dans le sacrement de pénitence, appelé aussi confession, car l’aveu des péchés au prêtre en est un élément essentiel (n° 1424).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/1.htm",
+    "https://biblehub.com/greek/3670.htm",
+    "https://www.vatican.va/archive/FRA0013/__P63.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P42.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1847 exact et cite 1 Jn 1,8-9 ; n° 1424 exact (vérifiés). Homologeō exact."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:1",
+   "action": "reecrire",
+   "idee": "Jésus ressuscité plaide pour les pécheurs auprès du Père : il est le premier Paraclet.",
+   "apres": "“Défenseur” traduit le grec *paraklētos*, « celui qu’on appelle auprès de soi », l’avocat. Dans l’Évangile de Jean, ce mot désigne l’Esprit Saint, et Jésus dit : “il vous donnera un autre Paraclet” (Jean 14:16). Un autre, parce que le premier est Jésus lui-même. Le Catéchisme relève ce lien : Paraclet se traduit d’ordinaire par « Consolateur », Jésus étant le premier consolateur, et il renvoie à ce verset (n° 692). Ressuscité, Jésus plaide pour le pécheur auprès du Père, lui “le juste”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 692 vérifié (Jésus « premier consolateur », cf. 1 Jn 2,1) : ce verset est la source. Jean 14:16 et Romains 8:34 le citent, mais c’est ici que Jésus est nommé paraklētos."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "Le sacrifice du Christ obtient le pardon pour tous les hommes, sans exception.",
+   "apres": "“Victime de propitiation” traduit le grec *hilasmos*, le sacrifice qui obtient le pardon et réconcilie avec Dieu ; le Nouveau Testament ne l’emploie que dans cette lettre (1 Jean 4:10). Jean élargit aussitôt : le Christ s’est offert pour nos péchés, et pour “ceux du monde entier”. Le Catéchisme cite ce verset et reprend le concile de Quierzy, en 853 : « Il n’y a, il n’y a eu et il n’y aura aucun homme pour qui le Christ n’ait pas souffert » (n° 605).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2434.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 605 vérifié : il cite 1 Jn 2,2 et le concile de Quierzy (« Quiercy » sur vatican.va). Verset source de l’idée ; hilasmos exact."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "Connaître Dieu, c’est être lié à lui, et cette connaissance se vérifie dans l’obéissance à ses commandements.",
+   "apres": "Celui qui dit “Je le connais” prétend à une relation avec Dieu, car dans la Bible connaître, c’est être uni. Jean met cette parole à l’épreuve des actes : sans les commandements gardés, elle est un mensonge. Jésus avait donné le même critère : “Si vous m’aimez, vous garderez mes commandements” (Jean 14:15). Il avait aussi prévenu qu’il ne suffit pas de l’appeler Seigneur pour entrer dans le Royaume, il faut “faire la volonté de mon Père” (Matthieu 7:21).",
+   "raison": "",
+   "sources": [
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Fin retouchée : la note finissait sur une leçon générale (« Connaître Dieu engage toute la vie »). Citations conformes. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:6",
+   "action": "supprimer",
+   "idee": "Demeurer dans le Christ engage à vivre comme lui : le disciple imite son Maître et vit de sa vie.",
+   "apres": "",
+   "raison": "La citation du n° 521 est mot pour mot sous Philippiens 2:5 (finale), qui porte la même idée (vivre comme le Christ) ; Jean 15:4 sert déjà sous Jean 6:56. La demeure dans le Christ est portée par 1 Jean 2:24 et 3:24.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée et même citation que Philippiens 2:5."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:8",
+   "action": "supprimer",
+   "idee": "Le commandement de l’amour est nouveau parce que le Christ l’a vécu le premier et le rend possible en ses disciples.",
+   "apres": "",
+   "raison": "Le commandement nouveau, avec Jean 13:34 et le n° 1823, est la note de Jean 13:34 (finale), mot pour mot.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée, même verset d’appui et même citation que Jean 13:34."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:16",
+   "action": "reecrire",
+   "idee": "Le désordre du désir, suite du premier péché, prend trois formes : la convoitise de la chair, celle des yeux et l’orgueil.",
+   "apres": "Jean nomme trois convoitises : celle de la chair, celle des yeux et “l’orgueil de la richesse”, en grec *alazoneia tou biou*, la vantardise de celui qui se fie à ce qu’il possède. Le Catéchisme reprend cette liste (n° 2514). Il appelle concupiscence le mouvement du désir sensible qui contrarie la raison : elle vient de la désobéissance du premier péché et incline l’homme à pécher (n° 2515). La création reste bonne ; le “monde” qui passe, c’est le désir qui se détourne de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/212.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8K.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Le n° 2514 cite 1 Jn 2,16 (« trois espèces de convoitise ») ; n° 2515 vérifié. Verset source."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "Depuis la venue du Christ, l’humanité vit sa dernière heure : le temps de l’Église est déjà le temps de la fin.",
+   "apres": "Jean écrit que “c’est la dernière heure”, et l’histoire dure pourtant depuis vingt siècles. Le Catéchisme explique cette parole : « Depuis l’Ascension, le dessein de Dieu est entré dans son accomplissement », et nous sommes déjà à « la dernière heure » (n° 670). Aucune autre étape du salut ne reste à attendre avant le retour du Christ ; la fin des temps a commencé avec lui. Les “antichrists”, ceux qui s’opposent au Christ, en sont un signe : le combat de la fin est déjà engagé.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 670 vérifié : il cite « la dernière heure » (1 Jn 2,18). Verset source."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:19",
+   "action": "reecrire",
+   "idee": "Appartenir à l’Église, c’est demeurer dans la communion des apôtres ; la séparation révèle une rupture de cette communion.",
+   "apres": "“Ils sont sortis de chez nous” : des membres de la communauté l’ont quittée en abandonnant la foi des apôtres. Jean en tire un critère : “s’ils avaient été des nôtres, ils seraient restés avec nous”. On appartient à l’Église en demeurant dans ses liens visibles. Le Catéchisme les nomme : « la profession d’une seule foi reçue des apôtres », « la célébration commune du culte divin, surtout des sacrements », et « la succession apostolique par le sacrement de l’ordre » (n° 815).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Les trois liens du n° 815 vérifiés mot pour mot ; Romains 16:17 n’en cite qu’un. Une idée propre (« ils sont sortis de chez nous »)."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:20",
+   "action": "supprimer",
+   "idee": "Le croyant a reçu l’onction de l’Esprit Saint et porte ainsi le nom du Christ, l’Oint.",
+   "apres": "",
+   "raison": "Chrisma, Christos et le n° 1289 sont déjà sous 2 Corinthiens 1:21 (finale), mot pour mot ; l’onction qui fait connaître la vérité est portée par 1 Jean 2:27, que Lumen gentium 12 cite avec ce verset.",
+   "sources": [
+    "https://biblehub.com/greek/5545.htm",
+    "https://biblehub.com/greek/5547.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3L.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée et même citation que 2 Corinthiens 1:21 ; reste couvert par 2:27."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:22",
+   "action": "supprimer",
+   "idee": "Nier le Fils, c’est nier le Père, car Dieu est éternellement Père en relation à son Fils.",
+   "apres": "",
+   "raison": "« Dieu Père dans un sens inouï » (n° 240) est déjà sous Matthieu 11:27, Luc 10:22 et Tobie 13:4 ; l’antichrist est présenté sous 1 Jean 2:18.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée et même citation que Matthieu 11:27 et Luc 10:22."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:24",
+   "action": "reecrire",
+   "idee": "Garder la foi apostolique reçue au commencement, c’est demeurer dans le Fils et dans le Père.",
+   "apres": "Jean répète “ce que vous avez entendu dès le commencement” : la prédication des apôtres. Celui qui la garde demeure “dans le Fils et dans le Père” : rester fidèle à la foi transmise, c’est rester uni à Dieu. L’Église appelle cette transmission la Tradition. Par elle, dit le Catéchisme en reprenant le concile Vatican II, « l’Église perpétue dans sa doctrine, sa vie et son culte » et transmet à chaque génération « tout ce qu’elle est elle-même, tout ce qu’elle croit » (n° 78).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PL.HTM (n° 78)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La citation de Dei Verbum n° 8 (« Cette Tradition qui vient des Apôtres progresse… ») est mot pour mot sous Jean 16:13. Remplacée par le n° 78 (Dei Verbum 8, autre phrase), vérifié. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "2:27",
+   "action": "reecrire",
+   "idee": "L’Esprit donne à l’ensemble des fidèles un sens de la foi qui ne peut se tromper.",
+   "apres": "“Vous n’avez pas besoin qu’on vous enseigne” : Jean, qui enseigne pourtant dans cette lettre, parle de l’onction de l’Esprit, qui fait reconnaître la vérité de l’intérieur. Le concile Vatican II cite ce verset : « La collectivité des fidèles, ayant l’onction qui vient du Saint (cf. 1 Jn 2, 20.27), ne peut se tromper dans la foi », quand elle est unanime en matière de foi et de mœurs. Ce sens de la foi s’exerce sous la conduite du Magistère (Lumen gentium, n° 12).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lumen gentium 12 vérifié mot pour mot ; il cite 1 Jn 2,20.27. Verset source du sens de la foi."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Les baptisés sont réellement enfants de Dieu, par pure grâce.",
+   "apres": "Jean ajoute trois mots : “Et nous le sommes.” Le titre d’enfants de Dieu dit une réalité, donnée par le Père. Jean s’émerveille de l’amour qui la donne, “quel amour”, en grec *potapēn*, « de quelle sorte ». Le Catéchisme explique ce don : la grâce est une participation à la vie de Dieu, et le baptisé, devenu « fils adoptif », peut appeler Dieu « Père », en union avec le Fils unique (n° 1997). Le monde ne reconnaît pas cette filiation, comme il n’a pas reconnu le Fils.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4217.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (n° 1997)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La définition du n° 1996 (« le secours gratuit… ») est déjà sous onze autres versets. Remplacée par le n° 1997, vérifié, qui dit la filiation adoptive. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "Au terme, les élus verront Dieu tel qu’il est, et cette vision les rendra semblables à lui.",
+   "apres": "Jean distingue ce que nous sommes déjà, enfants de Dieu, et ce qui n’a pas encore été manifesté. La promesse tient en deux mots : nous verrons Dieu “tel qu’il est”, et cette vue nous rendra “semblables” à lui. Le Catéchisme reprend ces mots de Jean pour dire la vie des élus au ciel : ils voient Dieu tel qu’il est, face à face (n° 1023). L’Église appelle cette contemplation « la vision béatifique », celle qui rend heureux (n° 1028).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM (n° 1023, 1028)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La phrase de Benedictus Deus (« vision intuitive et même face à face ») est mot pour mot sous Apocalypse 22:4. Retirée ; gardé le n° 1023, qui cite « tel qu’il est » (1 Jn 3,2), vérifié. Ce verset est la source de l’idée. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:3",
+   "action": "reecrire",
+   "idee": "L’espérance de voir Dieu engage à purifier son cœur dès maintenant.",
+   "apres": "“Se purifie” traduit le grec *hagnizei*, le verbe des pèlerins qui montaient à Jérusalem avant la Pâque, “pour se purifier” (Jean 11:55). Le chrétien marche vers une autre fête : il verra Dieu (1 Jean 3:2). Son espérance le prépare dès maintenant à cette rencontre, et elle lui donne une mesure, “comme lui-même est pur”. Jésus avait lié les deux : “Heureux les cœurs purs, car ils verront Dieu !” (Matthieu 5:8).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/48.htm",
+    "https://biblehub.com/interlinear/john/11.htm",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note redisait Matthieu 5:8 (finale) avec le même n° 2519. Recentrée sur le verbe propre au verset (hagnizō, celui de Jean 11:55). Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Le Fils s’est fait homme pour ôter le péché du monde, lui qui est sans péché.",
+   "apres": "“Enlever les péchés” reprend le mot de Jean-Baptiste : “Voici l’Agneau de Dieu, celui qui enlève le péché du monde” (Jean 1:29) ; le verbe grec est le même, *airō*, « ôter », « porter ». Le Catéchisme cite ce verset parmi les raisons de l’Incarnation, avec saint Grégoire de Nysse : « Malade, notre nature demandait à être guérie ; déchue, à être relevée ; morte, à être ressuscitée » (n° 457). Celui qui vient ôter le péché n’en a aucun : “il n’y a pas de péché en lui”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (n° 457)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La citation de Chalcédoine (n° 467) et Hébreux 4:15 sont déjà sous Hébreux 4:15 (finale). Remplacées par le n° 457, qui cite 1 Jn 3,5, et la phrase de Grégoire de Nysse (vérifiées). Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:8",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu est venu défaire l’œuvre du diable, pécheur dès l’origine.",
+   "apres": "Le diable pèche “depuis le commencement” : Jésus disait de lui que “dès le commencement, il a été un meurtrier” (Jean 8:44). Contre cette œuvre, le Fils est venu la “détruire”, en grec *lysē*, « délier », « défaire ». Le Catéchisme cite ce verset et rappelle que la plus grave des œuvres du diable a été la séduction mensongère qui a conduit l’homme à désobéir à Dieu (n° 394). Le Christ est venu défaire ce que cette désobéissance avait fait.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 394 vérifié (« séduction mensongère »), et le n° 392 cite aussi 1 Jn 3,8 ; Jean 8:44 conforme. Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "La vie de Dieu, reçue comme une semence à la nouvelle naissance, ne peut s’accorder avec le péché choisi.",
+   "apres": "“La semence de Dieu”, en grec *sperma*, est la vie divine déposée dans le croyant à sa naissance nouvelle ; elle demeure en lui et grandit. Jean a pourtant dit que celui qui se prétend sans péché se trompe (1 Jean 1:8). Les verbes grecs, au présent, décrivent une manière de vivre : celui qui est né de Dieu peut tomber, mais il ne fait pas du péché sa voie. La vie de Dieu en lui et le péché choisi ne peuvent pas cohabiter.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/3.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Explication juste des présents grecs ; renvoi à 1 Jean 1:8 exact. Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "La haine du juste naît de l’envie devant le bien d’autrui.",
+   "apres": "“Égorgea” traduit le grec *sphazō*, le verbe de l’abattage des bêtes. Jean donne la cause du premier meurtre : Caïn tua Abel “parce que ses œuvres étaient mauvaises, et celles de son frère, justes”. Le bien d’Abel lui était un reproche. Le Catéchisme renvoie à cette histoire quand il montre que l’envie, la tristesse devant le bien d’autrui, « peut conduire aux pires méfaits » (n° 2538). Jean prévient ses lecteurs : “ne vous étonnez pas, frères, si le monde vous hait” (1 Jean 3:13).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4969.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8P.HTM (n° 2538)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La définition du n° 2539 et Sagesse 2:24 sont mot pour mot sous 1 Samuel 18:9 (finale). Remplacés par le n° 2538, qui renvoie à Gn 4,3-7 (vérifié). Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:14",
+   "action": "reecrire",
+   "idee": "L’amour des frères est le signe qu’on a déjà reçu la vie éternelle.",
+   "apres": "“Nous sommes passés de la mort à la vie” reprend une parole de Jésus : celui qui croit “est déjà passé de la mort à la vie” (Jean 5:24). Dans les deux textes, le grec est au parfait, *metabebēkamen* ici : le passage est accompli et son effet demeure. La vie éternelle commence donc dès maintenant, et Jean en donne le signe visible, l’amour des frères. Celui qui n’aime pas “demeure dans la mort”, même s’il est vivant aux yeux des hommes.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/3.htm",
+    "https://biblehub.com/text/john/5-24.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Metabebēkamen et Jean 5:24 vérifiés. Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:15",
+   "action": "reecrire",
+   "idee": "La haine volontaire du frère est déjà un meurtre dans le cœur et chasse de l’homme la vie de Dieu.",
+   "apres": "Jean suit Jésus, qui disait : “tout homme qui se met en colère contre son frère en répondra devant le tribunal” (Matthieu 5:22). Le meurtre commence dans le cœur. Le Catéchisme l’enseigne : « La haine volontaire est contraire à la charité », et « La haine du prochain est un péché grave quand on lui souhaite délibérément un tort grave » (n° 2303). Celui qui garde cette haine n’a pas “la vie éternelle qui demeure en lui” : elle s’en va avec l’amour.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Deux phrases du n° 2303 exactes (__P7W) ; Matthieu 5:22 conforme. Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "L’amour se connaît à la croix, et le disciple est appelé à donner sa vie pour ses frères.",
+   "apres": "“Il a donné sa vie” reprend la parole du bon pasteur : “je donne ma vie pour mes brebis” (Jean 10:15). Jean en fait un devoir : “Nous devons, nous aussi, donner notre vie pour nos frères.” Le concile Vatican II voit dans le martyre, où le disciple est assimilé à son Maître, « la preuve suprême de la charité ». Il ajoute : « Que si cela n’est donné qu’à un petit nombre, tous cependant doivent être prêts à confesser le Christ devant les hommes » (Lumen gentium, n° 42).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lumen gentium 42 vérifié mot pour mot ; il cite 1 Jn 3,16. Verset source."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:17",
+   "action": "reecrire",
+   "idee": "L’amour de Dieu en nous se vérifie dans le partage avec le frère qui manque du nécessaire.",
+   "apres": "“Il lui ferme son cœur” : le grec dit qu’il ferme ses *splanchna*, ses entrailles, où la Bible place la compassion. Jean ne voit pas d’amour de Dieu possible chez celui qui garde ses biens devant un frère dans le besoin. Le Catéchisme renvoie à ce verset en parlant des œuvres de miséricorde, ces « actions charitables par lesquelles nous venons en aide à notre prochain » dans ses besoins du corps et de l’âme (n° 2447).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 2447 vérifié ; il renvoie à 1 Jn 3,17. Splanchna exact."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:20",
+   "action": "reecrire",
+   "idee": "Quand la conscience accuse, Dieu, plus grand que notre cœur, reste le juge qui sait tout et qui fait miséricorde.",
+   "apres": "Le “cœur” désigne ici la conscience, qui juge nos actes et peut nous accuser. Jean porte ce reproche devant Dieu, qui est plus grand : il connaît tout. Le Catéchisme cite ce passage à propos de la conscience : quand l’homme a fait le mal, le jugement de sa conscience reste un gage d’espérance et de miséricorde, et lui rappelle le pardon à demander (n° 1781). Celui qui s’accuse peut donc se tourner vers celui qui sait tout.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5T.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1781 vérifié : il cite 1 Jn 3,19-20 (« gage d’espérance et de miséricorde »). Paraphrase fidèle."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:23",
+   "action": "reecrire",
+   "idee": "Croire au Christ et aimer ses frères forment un seul commandement.",
+   "apres": "Jean écrit “son commandement”, au singulier, et y met deux choses : croire au nom du Fils et s’aimer les uns les autres. Paul dit de même que ce qui compte est “la foi qui agit par la charité” (Galates 5:6). Croire “au nom” de Jésus, c’est se fier à sa personne, car dans la Bible, dit le Catéchisme, « Le nom exprime l’essence, l’identité de la personne et le sens de sa vie » (n° 203).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 203 exact (__P17) ; Galates 5:6 conforme. Une idée (un seul commandement)."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "3:24",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint donné au croyant atteste que Dieu demeure en lui.",
+   "apres": "Jean parle d’une demeure mutuelle : le croyant “demeure en Dieu, et Dieu en lui”. Il dit comment on le sait : “par l’Esprit qu’il nous a donné”. Paul enseigne la même chose : “C’est l’Esprit lui-même qui atteste à notre esprit que nous sommes enfants de Dieu” (Romains 8:16). Le concile Vatican II dit que l’Esprit « habite dans l’Église et dans le cœur des fidèles comme dans un temple », et qu’il prie en eux (Lumen gentium, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lumen gentium 4 vérifié (« comme dans un temple ») ; Romains 8:16 conforme. Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:1",
+   "action": "supprimer",
+   "idee": "Toute inspiration se discerne : ce qui vient de Dieu s’accorde avec la foi reçue des apôtres.",
+   "apres": "",
+   "raison": "Le discernement par la foi reçue des apôtres est porté par 1 Jean 4:2 (le critère) et 4:6 (l’enseignement apostolique) ; le n° 67 sur les révélations privées sert déjà sous Deutéronome 13:4 et Jérémie 23:28.",
+   "sources": [
+    "https://biblehub.com/greek/1381.htm",
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : trois notes de suite sur le discernement ; le n° 67 est déjà sous Deutéronome 13:4 et Jérémie 23:28."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "La foi en l’Incarnation réelle est le signe distinctif de la foi chrétienne.",
+   "apres": "“Venu dans la chair” : le Fils de Dieu a pris un vrai corps. Le Catéchisme cite ce verset et l’explique : « La foi en l’Incarnation véritable du Fils de Dieu est le signe distinctif de la foi chrétienne » (n° 463). Au début du IIe siècle, saint Ignace d’Antioche combattait déjà ceux qui disaient que le Christ n’avait souffert qu’en apparence : il a vraiment souffert, écrit-il, comme il s’est vraiment ressuscité (Lettre aux Smyrniotes, 2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
+    "https://www.newadvent.org/fathers/0109.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 463 vérifié : il cite 1 Jn 4,2 (verset source) ; Ignace, Smyrniotes 2, vérifié."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:4",
+   "action": "supprimer",
+   "idee": "La victoire sur le Mauvais est acquise par le Christ, et Dieu qui habite le croyant est plus fort que lui.",
+   "apres": "",
+   "raison": "La victoire sur le prince de ce monde, avec la même citation du n° 2853, est la note de Jean 12:31 (finale) ; la victoire au passé est portée par 1 Jean 5:4 dans cette unité.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA7.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même citation du n° 2853 que Jean 12:31 ; idée reprise par 1 Jean 5:4."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "Écouter les apôtres et leurs successeurs, c’est écouter le Christ : la vérité se reconnaît dans la communion avec leur enseignement.",
+   "apres": "“Qui connaît Dieu nous écoute” : Jean parle au nom des apôtres, que le Christ a envoyés avec sa propre autorité. Leur parole devient le critère pour reconnaître “l’esprit de la vérité”. Ce critère demeure dans l’Église. Le concile Vatican II enseigne que les évêques succèdent aux apôtres comme pasteurs, « en sorte que, qui les écoute, écoute le Christ, qui les rejette, rejette le Christ », et rejette celui qui l’a envoyé (Lumen gentium, n° 20).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 20)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La phrase de Dei Verbum 10 (« n’est pas au-dessus de la Parole de Dieu ») est déjà sous 1 Rois 22:14, 2 Chroniques 18:13 et Deutéronome 4:2 ; Luc 10:16 sert sous Jude 1:17. Remplacés par Lumen gentium 20, vérifié. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "L’amour véritable vient de Dieu : celui qui aime de cet amour participe à la vie de Dieu.",
+   "apres": "“L’amour vient de Dieu” : en grec, *ek tou theou*, « il sort de Dieu ». L’amour dont parle Jean a sa source en Dieu avant d’être dans l’homme, et celui qui aime ainsi “est né de Dieu”. L’Église compte la charité parmi les vertus théologales, qui sont « infusées par Dieu dans l’âme des fidèles pour les rendre capables d’agir comme ses enfants » (Catéchisme, n° 1813). Paul le dit aussi : “l’amour de Dieu a été répandu dans nos cœurs par l’Esprit Saint” (Romains 5:5).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1813 exact (__P60) ; ek tou theou exact ; Romains 5:5 conforme. Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:9",
+   "action": "supprimer",
+   "idee": "L’Incarnation manifeste l’amour de Dieu, qui donne son Fils unique pour nous donner la vie.",
+   "apres": "",
+   "raison": "L’Incarnation qui manifeste l’amour, avec Jean 3:16 et la même phrase du n° 458, est la note de Jean 3:16 (finale) ; l’envoi du Fils par amour est dit sous 1 Jean 4:10.",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/4.htm",
+    "https://biblehub.com/greek/3439.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée, même verset d’appui et même citation que Jean 3:16."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:10",
+   "action": "reecrire",
+   "idee": "L’amour de Dieu précède tout mérite : il nous a aimés pécheurs, jusqu’à donner son Fils pour nos péchés.",
+   "apres": "Jean définit l’amour en partant de Dieu : “ce n’est pas nous qui avons aimé Dieu, c’est lui qui nous a aimés”. L’initiative vient de lui, et il nous a aimés pécheurs, puisqu’il envoie son Fils “comme victime de propitiation pour nos péchés”, le sacrifice qui obtient le pardon (1 Jean 2:2). Le Catéchisme cite ce verset en premier pour enseigner qu’en livrant son Fils, Dieu montre que son dessein sur nous est « un dessein d’amour bienveillant qui précède tout mérite de notre part » (n° 604).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 604)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note citait Romains 5:8, dont la note finale cite déjà ce verset avec le même n° 604. Retiré Romains 5:8 ; le n° 604 cite d’abord 1 Jn 4,10 (vérifié), il reste donc ici. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "Le Dieu invisible se rend présent dans l’amour fraternel.",
+   "apres": "“Personne n’a jamais vu Dieu” : l’Évangile de Jean dit la même chose, et ajoute que le Fils unique “l’a fait connaître” (Jean 1:18). Ici, Jean montre une autre présence : quand nous nous aimons, “Dieu demeure en nous”. Benoît XVI commente ce verset dans l’encyclique Deus caritas est (2005) : « Dieu n’est pas pour nous totalement invisible » ; il s’est rendu visible en Jésus, et il vient encore à nous dans les sacrements, spécialement dans l’Eucharistie, et par des hommes à travers lesquels il transparaît (n° 17).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/benedict-xvi/fr/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Deus caritas est 17 vérifié (« Dieu n’est pas pour nous totalement invisible », sacrements, Eucharistie) ; Jean 1:18 conforme."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:14",
+   "action": "supprimer",
+   "idee": "Jésus est le Sauveur de tous les hommes, envoyé par le Père pour le monde entier.",
+   "apres": "",
+   "raison": "Le titre de Sauveur du monde est la note de Jean 4:42 (finale), qui cite déjà ce verset ; le salut offert à tous est porté par 1 Jean 2:2, et le n° 430 sert sous une quinzaine de versets.",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : même idée et même ouverture que Jean 4:42."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:16",
+   "action": "reecrire",
+   "idee": "Dieu est amour en lui-même : il est échange éternel d’amour entre le Père, le Fils et l’Esprit Saint.",
+   "apres": "“Dieu est amour” : Jean dit ce que Dieu est, et pas seulement ce qu’il fait. Le Catéchisme y voit la révélation de son secret le plus intime : « Il est Lui-même éternellement échange d’amour : Père, Fils et Esprit Saint, et Il nous a destinés à y avoir part » (n° 221). C’est pourquoi “celui qui demeure dans l’amour demeure en Dieu” : en aimant, l’homme entre dans la vie même de la Trinité.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (n° 221)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Retiré la dernière phrase (ouverture de Deus caritas est), fait qui ne servait pas l’idée ; 4:12 et 4:20 citent déjà l’encyclique. Citation du n° 221 vérifiée. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:17",
+   "action": "reecrire",
+   "idee": "L’amour vécu prépare au jugement et donne l’assurance devant Dieu.",
+   "apres": "“Assurance” traduit le grec *parrēsia*, la liberté de parole de celui qui peut parler à visage découvert. Celui en qui l’amour a grandi peut se tenir devant Dieu au jour du jugement sans se cacher, parce qu’il ressemble au Christ : “tel il est, tels nous sommes”. Le Catéchisme enseigne que chaque homme reçoit dès sa mort sa rétribution éternelle en un jugement particulier, et il cite saint Jean de la Croix : « Au soir de notre vie, nous serons jugés sur l’amour » (n° 1022).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3954.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2G.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1022 vérifié (jugement particulier, Jean de la Croix) ; parrēsia exact. Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:18",
+   "action": "reecrire",
+   "idee": "L’amour parfait fait passer de la crainte de l’esclave à la confiance de l’enfant.",
+   "apres": "La crainte dont parle Jean est celle du châtiment, celle de l’esclave devant son maître. Le Catéchisme cite saint Basile, qui distingue trois façons de se détourner du mal : par crainte du châtiment, et l’on est alors « dans la disposition de l’esclave » ; pour la récompense, comme des mercenaires ; ou pour le bien lui-même et par amour de celui qui commande, et « nous sommes alors dans la disposition des enfants » (n° 1828). Plus l’amour est parfait, moins il reste de place pour la peur.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Saint Basile au n° 1828 vérifié (trois dispositions). Verset source de l’idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:19",
+   "action": "reecrire",
+   "idee": "Notre amour pour Dieu est lui-même un don de sa grâce, qui nous précède.",
+   "apres": "“Lui nous a aimés le premier” : l’amour de l’homme pour Dieu est une réponse, et cette réponse même vient de Dieu. Le concile d’Orange, en 529, l’a enseigné contre ceux qui pensaient que l’homme déchu pouvait, par ses propres forces, faire le premier pas vers la grâce : aimer Dieu est tout entier un don de Dieu, et nous sommes aimés, même quand nous lui déplaisons, pour recevoir de quoi lui plaire (canon 25).",
+   "raison": "",
+   "sources": [
+    "https://www.ewtn.com/catholicism/library/local-council-history-and-text-1472 (canon 25 et présentation du concile contre la doctrine semi-pélagienne)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Point signalé vérifié : la page de l’EWTN donne le canon 25 (« It is wholly a gift of God to love God ») et dit que le concile visait la doctrine semi-pélagienne, selon laquelle l’homme déchu pourrait atteindre la grâce par sa seule volonté. Retiré le n° 2001, déjà cité sous onze versets. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "4:20",
+   "action": "reecrire",
+   "idee": "L’amour de Dieu et l’amour du frère sont inséparables.",
+   "apres": "Le frère se voit, Dieu ne se voit pas. Refuser d’aimer le frère qu’on a sous les yeux, c’est mentir en disant aimer Dieu. Benoît XVI commente ce verset dans l’encyclique Deus caritas est : « C’est le lien inséparable entre amour de Dieu et amour du prochain qui est souligné. » Il ajoute que « fermer les yeux sur son prochain rend aveugle aussi devant Dieu » (n° 16). Jean en tire la règle : “Que celui qui aime Dieu aime aussi son frère” (1 Jean 4:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/benedict-xvi/fr/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html (n° 16)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 2840 (pardon dans le Notre Père, « notre cœur se referme ») est déjà sous Matthieu 6:12, Marc 11:25, Luc 11:4 et d’autres, et parle du pardon plus que de l’idée du verset. Remplacé par Deus caritas est 16, qui commente ce verset (vérifié). Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "Les commandements ne sont pas un fardeau, car Dieu donne la grâce de les accomplir.",
+   "apres": "Les commandements “ne sont pas pesants”, comme Jésus le disait de son joug : “mon joug est facile à porter, et mon fardeau, léger” (Matthieu 11:30). Ils ne pèsent pas, parce que Dieu donne la force de les accomplir. Le concile de Trente cite ces deux paroles pour enseigner que garder les commandements n’est pas impossible au chrétien justifié, et il condamne ceux qui prétendent le contraire (session VI, chapitre 11).",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (chap. XI)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La phrase de saint Augustin reprise par Trente (« Dieu ne commande pas l’impossible… ») est déjà sous Philippiens 4:13 (finale). Gardé le chapitre XI, qui cite ce verset et Matthieu 11:30, sur un autre point vérifié (« rash saying… impossible for one that is justified »). Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:4",
+   "action": "reecrire",
+   "idee": "La foi unit le croyant à la victoire que le Christ a déjà remportée sur le monde.",
+   "apres": "Le mot grec *nikē*, « victoire », n’apparaît qu’ici dans le Nouveau Testament, et Jean l’accompagne d’un verbe au passé : la victoire “a vaincu le monde”. Le combat est déjà gagné par le Christ, qui avait dit : “prenez courage : j’ai vaincu le monde” (Jean 16:33). La foi est cette victoire, parce qu’elle unit le croyant au vainqueur et lui fait partager ce que lui seul a accompli. Jean précise de quelle foi il s’agit : croire “que Jésus est le Fils de Dieu” (1 Jean 5:5).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3529.htm",
+    "https://biblehub.com/interlinear/1_john/5.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Nikē hapax (biblehub 3529) ; Jean 16:33 et 1 Jean 5:5 conformes. Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:6",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu en personne a été baptisé et a versé son sang : il est vraiment mort pour nous.",
+   "apres": "Jean insiste : Jésus Christ est venu “non pas avec l’eau seulement, mais avec l’eau et avec le sang”. L’eau rappelle son baptême au Jourdain, le sang sa mort sur la croix. Saint Irénée rapporte l’enseignement d’un certain Cérinthe : le Christ serait descendu sur Jésus au baptême, puis l’aurait quitté avant la Passion, et Jésus seul aurait souffert (Contre les hérésies, I, 26, 1). Pour la foi de l’Église, le baptisé du Jourdain est le Fils de Dieu qui a versé son sang.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103126.htm",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : le n° 1225 et Jean 19:34 (types du baptême et de l’Eucharistie) sont la note de Jean 19:34 (finale) et reviennent sous Exode 17:6, Ézéchiel 47:1 et Zacharie 13:1. Recentrée sur « non pas avec l’eau seulement », avec Irénée, I, 26, 1 (vérifié). Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:7",
+   "action": "supprimer",
+   "idee": "Trois témoins rendent témoignage au Fils.",
+   "apres": "",
+   "raison": "L’ancienne note portait sur une question de texte (l’ajout latin dit « comma johanneum », absent des deux traductions du site), sans point de foi propre au verset ; le témoignage de l’Esprit, de l’eau et du sang est porté par la note de 5:6.",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : question de texte (comma johanneum) sans point de foi propre."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:12",
+   "action": "reecrire",
+   "idee": "La vie éternelle est dans le Fils : on la reçoit en le recevant, et tout salut vient de lui.",
+   "apres": "Jean vient de dire que la vie éternelle “est dans son Fils” (1 Jean 5:11). Avoir la vie, c’est donc avoir le Fils. Jésus le disait de lui-même : “Je suis le chemin, la vérité et la vie” (Jean 14:6). Toute vie divine passe par lui : selon le Catéchisme, « tout salut vient du Christ-Tête par l’Église » (n° 846). Ceux qui ignorent l’Évangile sans faute, mais cherchent Dieu d’un cœur sincère, peuvent être sauvés en suivant sa volonté sous l’influence de sa grâce (n° 847).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 846 exact ; paraphrase du n° 847 fidèle (__P23). Le n° 847 garde la note d’une lecture étroite du verset."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:13",
+   "action": "reecrire",
+   "idee": "La certitude du croyant d’avoir la vie éternelle repose sur la foi en la parole de Dieu, et non sur ses sentiments.",
+   "apres": "Jean écrit à ceux qui croient “au nom du Fils de Dieu”, pour qu’ils sachent qu’ils ont la vie éternelle. Cette certitude repose sur le témoignage de Dieu : “Dieu nous a donné la vie éternelle” (1 Jean 5:11). Le Catéchisme précise que la grâce « échappe à notre expérience et ne peut être connue que par la foi », et que nous ne pouvons nous fonder sur nos sentiments ou nos œuvres pour en déduire que nous sommes justifiés et sauvés (n° 2005).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Deux phrases du n° 2005 vérifiées (__P6T). Une idée."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:14",
+   "action": "reecrire",
+   "idee": "La prière accordée à la volonté de Dieu est écoutée.",
+   "apres": "Jean met une condition à l’écoute de Dieu : demander “selon sa volonté”. Jésus a prié ainsi à Gethsémani : “que ce ne soit pas ma volonté qui se fasse, mais la tienne” (Luc 22:42). Le Catéchisme renvoie à ce verset en commentant la demande du Notre Père « Que ta volonté soit faite » : « Si quelqu’un fait la volonté de Dieu, celui-là Dieu l’exauce » (n° 2827). Celui qui prie ainsi accorde son désir à celui de Dieu, et sa demande rejoint ce que Dieu veut lui donner.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA3.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 2827 exact ; il renvoie à 1 Jn 5,14 (cf.). Luc 22:42 conforme."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:16",
+   "action": "reecrire",
+   "idee": "L’Écriture distingue le péché qui mène à la mort, le péché mortel, et celui qui n’y mène pas, le péché véniel.",
+   "apres": "Jean distingue deux péchés : l’un “ne mène pas à la mort”, l’autre y mène. Le Catéchisme cite ce passage : la distinction entre péché mortel et péché véniel « s’est imposée dans la tradition de l’Église » (n° 1854). « Le péché mortel détruit la charité dans le cœur de l’homme par une infraction grave à la loi de Dieu » ; le péché véniel la laisse subsister (n° 1855). Pour le frère dont le péché ne mène pas à la mort, Jean demande de prier.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1854 cite 1 Jn 5,16-17 ; n° 1855 exact. Verset source de la distinction."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:18",
+   "action": "reecrire",
+   "idee": "Celui qui est né de Dieu est sous sa garde, et le Mauvais n’a pas de prise sur celui qui se confie en Dieu.",
+   "apres": "“Le Mauvais ne le touche pas” : le verbe grec, *haptetai*, veut dire « toucher », « mettre la main sur ». Celui qui est né de Dieu n’est pas à l’abri de la tentation, mais l’ennemi n’a pas de prise sur lui tant qu’il demeure en Dieu. Le Catéchisme cite ce verset en commentant la dernière demande du Notre Père, « délivre-nous du Mal », et il reprend la parole de saint Ambroise : « Qui se confie en Dieu ne redoute pas le Démon » (n° 2852).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/680.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA7.HTM (n° 2852)",
+    "Chérubin et Séraphin du site (contenu/bible.json, contenu/bible-seraphin.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Point signalé : le n° 2852 cite le verset sous la forme « l’Engendré de Dieu le garde », mais il n’identifie pas cet Engendré au Fils (vérifié), et les deux Bibles du site lisent « se garde lui-même ». Lecture retirée. La phrase d’Ambroise est exacte. Passée par humaniser."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:19",
+   "action": "reecrire",
+   "idee": "Le monde soumis au Mauvais fait de la vie humaine un combat, où l’on tient par la grâce.",
+   "apres": "“Est au pouvoir du Mauvais” traduit un verbe grec, *keitai*, « il est couché », « il gît » : le monde entier gît sous l’emprise de l’ennemi. Jean oppose deux appartenances : “nous sommes de Dieu”, et le monde est soumis au Mauvais. Le Catéchisme cite ce verset pour décrire la situation née du péché originel : elle « fait de la vie de l’homme un combat », où l’homme ne parvient au bien qu’au prix de grands efforts, avec l’aide de la grâce de Dieu (n° 409).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_john/5.htm",
+    "https://biblehub.com/greek/2749.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 409 vérifié : il cite 1 Jn 5,19 (« fait de la vie de l’homme un combat »). Keitai exact."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:20",
+   "action": "reecrire",
+   "idee": "Jésus Christ est le vrai Dieu.",
+   "apres": "La lettre finit en nommant Jésus : “C’est lui le vrai Dieu et la vie éternelle.” Le mot “lui” renvoie au dernier nommé, “son Fils Jésus Christ”. Jésus avait appelé le Père “le seul vrai Dieu” (Jean 17:3), et Jean donne au Fils le même titre, car le Père et le Fils sont un seul Dieu. L’Église le confesse dans le Credo de Nicée-Constantinople : le Fils est « vrai Dieu, né du vrai Dieu ». Celui qui est “en son Fils” est donc dans le vrai Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P14.HTM (Credo de Nicée-Constantinople)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "« vrai Dieu, né du vrai Dieu » vérifié dans le Credo sur vatican.va (__P14) ; Jean 17:3 conforme. Verset source. Source du Credo remplacée par vatican.va."
+  },
+  {
+   "livre": "1-jean",
+   "ref": "5:21",
+   "action": "supprimer",
+   "idee": "Toute idolâtrie consiste à mettre une créature à la place du vrai Dieu.",
+   "apres": "",
+   "raison": "La définition de l’idolâtrie du n° 2113 est citée sous dix-sept autres versets ; l’opposition entre le vrai Dieu et les faux est portée par la note de 1 Jean 5:20.",
+   "sources": [
+    "https://biblehub.com/greek/1497.htm",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doublon : note qui convient sous des dizaines de versets ; le n° 2113 y est déjà dix-sept fois."
+  }
+ ]
+}
