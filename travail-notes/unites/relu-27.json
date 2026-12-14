@@ -1,0 +1,1266 @@
+{
+ "unite": 27,
+ "decisions": [
+  {
+   "livre": "daniel",
+   "ref": "3:18",
+   "action": "reecrire",
+   "idee": "La fidélité à Dieu ne dépend pas de la délivrance : c’est la foi des martyrs.",
+   "apres": "Les trois jeunes gens viennent de dire que Dieu peut les délivrer (Daniel 3:17). Ils ajoutent “même s’il ne le fait pas” : leur fidélité ne dépend pas de l’issue. Ils adorent Dieu parce qu’il est Dieu, qu’il les sauve du feu ou non. C’est la foi des martyrs, et le Catéchisme appelle le martyre « le suprême témoignage rendu à la vérité de la foi » (n° 2473).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Paraphrase du n° 2473 vérifiée sur vatican.va (« Le martyre est le suprême témoignage rendu à la vérité de la foi ; il désigne un témoignage qui va jusqu’à la mort ») : elle était fidèle mais inversait « suprême témoignage » ; la note cite désormais les mots exacts entre guillemets. Le reste est juste et porte une seule idée."
+  },
+  {
+   "livre": "daniel",
+   "ref": "3:24",
+   "action": "reecrire",
+   "idee": "La prière d’Azarias et le cantique, absents de la Bible hébraïque, sont reçus par l’Église comme Écriture inspirée.",
+   "apres": "Ici commence un passage que la Bible hébraïque ne contient pas : la prière d’Azarias et le cantique des trois jeunes gens, conservés en grec. L’Église les reçoit comme Parole de Dieu. Le concile de Trente a déclaré sacrés et canoniques les livres de la Bible entiers, avec toutes leurs parties, tels que l’Église catholique a coutume de les lire. Ces pages appartiennent au livre de Daniel au même titre que le reste.",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/fourth-session.htm",
+    "https://biblehub.com/interlinear/daniel/3-24.htm",
+    "https://en.wikipedia.org/wiki/Additions_to_Daniel"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés : le passage est absent du texte araméen de la Bible hébraïque, où 3:24 est l’étonnement du roi (biblehub), et c’est une insertion grecque placée après 3:23, gardée dans les deux versions grecques, Septante et Théodotion (Jewish Encyclopedia) ; le concile de Trente reçoit les livres « entiers avec toutes leurs parties » tels qu’on les lit dans l’Église catholique, Daniel compris (papalencyclicals). Point de foi propre au verset : le canon des Écritures."
+  },
+  {
+   "livre": "daniel",
+   "ref": "3:29",
+   "action": "reecrire",
+   "idee": "La communion des saints : le juste porte devant Dieu le péché de tout son peuple.",
+   "apres": "Azarias est dans le feu pour sa fidélité, et il dit pourtant “nous avons péché”. Il se range parmi les coupables et porte devant Dieu la faute de tout son peuple. Les croyants forment un seul corps, ce que l’Église appelle la communion des saints. Le Catéchisme enseigne que le moindre acte fait dans la charité profite à tous, et que tout péché nuit à cette communion (n° 953).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "3:39",
+   "action": "reecrire",
+   "idee": "Le cœur contrit est l’offrande que Dieu accueille ; l’Église en a fait la prière du prêtre à l’offertoire.",
+   "apres": "Azarias vient de dire qu’il n’y a plus ni Temple ni sacrifice (Daniel 3:38). Il offre à la place une âme brisée, comme le psalmiste : “Le sacrifice qui plaît à Dieu, c’est un esprit brisé” (Psaumes 51:19). L’Église a gardé cette prière dans la messe : à l’offertoire, le prêtre incliné reprend ce verset, *In spiritu humilitatis et in animo contrito*, « avec un esprit humble et un cœur contrit », et demande que l’offrande soit accueillie.",
+   "raison": "",
+   "sources": [
+    "https://www.newliturgicalmovement.org/2025/02/the-in-spiritu-humilitatis.html",
+    "https://adoremus.org/2021/09/the-quiet-that-speaks-in-spiritu-humilitatis-with-humble-spirit/"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "3:50",
+   "action": "supprimer",
+   "idee": "Dieu se rend présent dans l’épreuve.",
+   "apres": "",
+   "raison": "La présence de Dieu au milieu du feu est mieux portée par Daniel 3:92, où paraît le quatrième personnage ; la note sur la garde des anges convient à des dizaines de versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : La présence de Dieu au milieu du feu est mieux portée par Daniel 3:92, où paraît le quatrième personnage ; la note sur la garde des anges convient à des dizaines de versets."
+  },
+  {
+   "livre": "daniel",
+   "ref": "3:52",
+   "action": "reecrire",
+   "idee": "La bénédiction, mouvement de fond de la prière, peut précéder la délivrance.",
+   "apres": "Les trois jeunes gens bénissent Dieu au milieu des flammes, avant d’en être sortis. Le Catéchisme voit dans la bénédiction « le mouvement de fond de la prière chrétienne » : l’homme y répond aux dons de Dieu (n° 2626). Ici, la louange précède la délivrance. Elle s’adresse au “Dieu de nos pères”, celui qui a déjà montré sa fidélité aux générations passées.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P91.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "3:57",
+   "action": "reecrire",
+   "idee": "Toute la création est appelée à bénir Dieu, et l’homme lui offre la création.",
+   "apres": "À partir de ce verset, le cantique appelle chaque créature à bénir Dieu : les anges, les cieux, les pluies, les montagnes, les poissons et les oiseaux, puis les enfants des hommes. Les créatures louent leur Créateur par ce qu’elles sont, et l’homme leur prête sa voix. Le Catéchisme enseigne que Dieu a tout créé pour l’homme, et que l’homme a été créé pour servir et aimer Dieu et lui offrir toute la création (n° 358).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "3:86",
+   "action": "reecrire",
+   "idee": "Les âmes des justes vivent devant Dieu, et la liturgie de la terre rejoint la leur.",
+   "apres": "Le cantique appelle aussi les “âmes des justes” à bénir Dieu. Ceux qui sont morts dans la fidélité vivent devant lui : “Les âmes des justes sont dans la main de Dieu” (Sagesse 3:1). La louange de la terre rejoint la leur. Le concile Vatican II l’enseigne de la liturgie : « Dans la liturgie terrestre, nous participons par un avant-goût à cette liturgie céleste » (Sacrosanctum Concilium, n° 8).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "3:92",
+   "action": "reecrire",
+   "idee": "Le quatrième personnage dans le feu, lu comme le Fils de Dieu présent auprès des siens avant l’Incarnation.",
+   "apres": "Le roi voit un quatrième homme dans le feu, semblable à “un fils des dieux”, en araméen *bar ’elahin*, et il parle ensuite de l’ange que Dieu a envoyé (Daniel 3:95). Les scolies sur Daniel attribuées à saint Hippolyte de Rome, au IIIe siècle, reconnaissent dans ce personnage le Fils de Dieu, que le roi voit avant qu’il soit né de la Vierge. Le Fils se tenait déjà auprès des siens dans l’épreuve.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/daniel/3-25.htm",
+    "https://www.newadvent.org/fathers/0502.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur newadvent (Hippolyte, Scholia on Daniel, 3:92) : « Tell me, Nebuchadnezzar, when did you see the Son of God… », vu « while not incarnate », « not yet that Jesus born of the Virgin » (3:93). L’araméen *bar ’elahin* est confirmé (biblehub). Une seule idée, juste."
+  },
+  {
+   "livre": "daniel",
+   "ref": "4:14",
+   "action": "reecrire",
+   "idee": "Toute autorité humaine est reçue de Dieu, qui domine sur la royauté des hommes.",
+   "apres": "Le songe a un but : que les vivants sachent que “le Très-Haut domine sur la royauté des hommes”. Tout pouvoir humain est reçu de Dieu, même celui d’un roi païen. Paul l’enseigne : “il n’y a pas d’autorité qui ne vienne de Dieu” (Romains 13:1), et Jésus le dit à Pilate : “Tu n’aurais aucun pouvoir sur moi s’il ne t’avait été donné d’en haut” (Jean 19:11). Celui qui exerce le pouvoir en répond devant celui qui le lui a confié.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "4:24",
+   "action": "reecrire",
+   "idee": "L’aumône, qui est justice rendue au pauvre, est un fruit de la conversion qui couvre les péchés.",
+   "apres": "Le mot araméen rendu ici par “aumône”, *tsidqah*, veut dire d’abord « justice » : donner au pauvre, c’est lui rendre justice. La Vulgate a traduit *peccata tua eleemosynis redime*, « rachète tes péchés par des aumônes ». L’aumône ne paie pas le pardon, qui reste un don de Dieu ; elle est un fruit de la conversion. Pierre le dit de la charité : “l’amour couvre une multitude de péchés” (1 Pierre 4:8).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/daniel/4-27.htm",
+    "https://biblehub.com/vul/daniel/4.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "4:27",
+   "action": "reecrire",
+   "idee": "L’orgueil, premier des péchés capitaux, s’attribue ce que Dieu a donné.",
+   "apres": "Le roi dit “ma force” et “ma majesté” : il s’attribue ce que Dieu lui a donné (Daniel 4:14). C’est l’orgueil, que le Catéchisme nomme en premier parmi les péchés capitaux, ainsi appelés parce qu’ils « sont générateurs d’autres péchés » (n° 1866). Le Siracide en montre la racine : “Le commencement de l’orgueil, c’est de s’éloigner du Seigneur” (Siracide 10:12). La sentence tombe à l’instant, et le roi perd la raison.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "4:31",
+   "action": "reecrire",
+   "idee": "La conversion est d’abord l’œuvre de la grâce, qui fait revenir le cœur à Dieu et rend l’homme à lui-même.",
+   "apres": "Nabuchodonosor lève les yeux vers le ciel, et la raison lui revient. Il s’était glorifié lui-même et vivait comme une bête des champs ; il redevient un homme en reconnaissant son Créateur. Ce retour vient de Dieu, qui avait fixé le terme de l’épreuve (Daniel 4:22). Le Catéchisme le dit de toute conversion : elle est « d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui » (n° 1432).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "Profaner ce qui est consacré à Dieu est un sacrilège.",
+   "apres": "Ces vases avaient été consacrés au service de Dieu dans son Temple. Balthazar s’en sert pour boire en célébrant ses idoles (Daniel 5:4), et “à cet instant” paraît la main qui écrit sur la paroi (Daniel 5:5). L’Église appelle sacrilège le fait de profaner ou de traiter indignement les sacrements, les actions liturgiques, et les personnes, les choses et les lieux consacrés à Dieu (Catéchisme, n° 2120).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "5:23",
+   "action": "reecrire",
+   "idee": "Dieu maintient à chaque instant sa créature dans l’être : chaque souffle vient de lui.",
+   "apres": "Daniel oppose les idoles, “qui ne voient, n’entendent et ne connaissent rien”, au Dieu “qui tient ton souffle dans sa main”. Le roi doit à Dieu chaque respiration. Le Catéchisme enseigne que Dieu ne cesse de soutenir sa créature : « il la maintient à chaque instant dans l’être » (n° 301). Paul le dit aux Athéniens : “c’est en lui que nous avons la vie, le mouvement et l’être” (Actes des Apôtres 17:28).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "5:27",
+   "action": "reecrire",
+   "idee": "Le jugement particulier : à sa mort, chacun reçoit la rétribution de sa vie.",
+   "apres": "*Teqel*, en araméen, veut dire « pesé ». Le roi est pesé par Dieu, et “cette nuit-là même” il est tué (Daniel 5:30) : sa vie est jugée au moment où elle s’arrête. L’Église enseigne ce jugement de chacun à sa mort : « Chaque homme reçoit dans son âme immortelle sa rétribution éternelle dès sa mort en un jugement particulier » (Catéchisme, n° 1022).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/daniel/5-27.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2G.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "6:8",
+   "action": "supprimer",
+   "idee": "Obéir à Dieu plutôt qu’aux hommes.",
+   "apres": "",
+   "raison": "Le verset rapporte la ruse des ministres ; le refus d’adorer un autre que Dieu est porté par Daniel 3:18 et la prière fidèle de Daniel par 6:11.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : Le verset rapporte la ruse des ministres ; le refus d’adorer un autre que Dieu est porté par Daniel 3:18 et la prière fidèle de Daniel par 6:11."
+  },
+  {
+   "livre": "daniel",
+   "ref": "6:11",
+   "action": "reecrire",
+   "idee": "La prière à heures fixes, que l’Église garde dans la Liturgie des Heures.",
+   "apres": "Daniel prie trois fois par jour, à genoux, tourné vers Jérusalem, “comme il l’avait toujours fait”, décret ou non. Saint Cyprien de Carthage, au IIIe siècle, rapporte que Daniel et ses compagnons observaient les heures de prière, la troisième, la sixième et la neuvième, et il y voit un signe de la Trinité (La Prière du Seigneur, 34). L’Église garde cette prière à heures fixes dans la Liturgie des Heures, qu’elle offre à Dieu au long du jour.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/050704.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "6:18",
+   "action": "reecrire",
+   "idee": "La fosse scellée dont Daniel sort vivant à l’aube annonce le tombeau scellé du Christ ressuscité.",
+   "apres": "Le roi scelle la pierre “pour que rien ne soit changé au sort de Daniel”. Au tombeau de Jésus, les grands prêtres font le même geste : “ils scellèrent la pierre et y postèrent la garde” (Matthieu 27:66). La précaution des hommes reste vaine. Daniel est retrouvé vivant dès l’aube (Daniel 6:20), et c’est “à l’aube du premier jour de la semaine” que les femmes trouvent vide le tombeau du Christ (Matthieu 28:1-6). Daniel sorti de la fosse annonce la Résurrection.",
+   "raison": "",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Corrigée sur un point d’exactitude : la note disait que le Christ « ressuscite avant l’aube » en renvoyant à Matthieu 28:1, qui dit seulement que les femmes viennent au tombeau à l’aube et le trouvent vide. La phrase dit maintenant ce que dit le texte."
+  },
+  {
+   "livre": "daniel",
+   "ref": "6:23",
+   "action": "reecrire",
+   "idee": "Daniel est sauvé par sa foi, comme le dit la lettre aux Hébreux.",
+   "apres": "Daniel attribue sa délivrance à Dieu, qui a envoyé son ange, et le récit en donne la raison : “parce qu’il s’était confié en son Dieu” (Daniel 6:24). La lettre aux Hébreux compte ce salut parmi les œuvres de la foi : les croyants de l’ancienne Alliance ont, “par la foi”, “fermé la gueule des lions” (Hébreux 11:33).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Gardée. La mention de la recommandation de l’âme reste hors de la note : une transcription de l’ancienne prière (catholicculture.org) nomme les trois jeunes gens et Suzanne mais pas Daniel, et aucune source lue ne confirme la demande sur Daniel ; elle ajouterait d’ailleurs une seconde idée. La note dit le point de foi par Hébreux 11:33, citations vérifiées dans la Chérubin."
+  },
+  {
+   "livre": "daniel",
+   "ref": "7:9",
+   "action": "reecrire",
+   "idee": "L’éternité de Dieu, dont le Christ ressuscité porte les traits.",
+   "apres": "“L’Ancien des jours”, en araméen *‘attiq yomin*, « l’ancien en jours », est Dieu lui-même. Ses cheveux blancs “comme la laine pure” disent son éternité. L’Apocalypse donne ces mêmes traits au Christ ressuscité : “Sa tête et ses cheveux étaient blancs comme la laine blanche, comme la neige” (Apocalypse 1:14). Le Fils porte ce qui était dit du Père, car il partage son éternité et sa divinité.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/daniel/7-9.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "7:10",
+   "action": "reecrire",
+   "idee": "Au jugement dernier, la vérité de chacun devant Dieu sera mise à nu.",
+   "apres": "Le tribunal siège et “des livres furent ouverts” : rien de ce qu’un homme a vécu n’échappe à Dieu. L’Apocalypse reprend la scène pour le jugement dernier, où les morts sont jugés “selon leurs œuvres” (Apocalypse 20:12). Le Catéchisme précise qu’alors « sera définitivement mise à nu la vérité sur la relation de chaque homme à Dieu » (n° 1039). Le juge sera le Christ, qui a donné sa vie pour ceux qu’il jugera.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "7:13",
+   "action": "reecrire",
+   "idee": "Jésus est le Fils d’homme de Daniel, qui siège auprès de Dieu et reviendra dans la gloire, comme le professe le Credo.",
+   "apres": "Ce “Fils d’homme” vient “avec les nuées du ciel” jusqu’au trône de l’Ancien des jours. Devant le grand prêtre, Jésus se reconnaît dans cette vision : “vous verrez le Fils de l’homme siéger à la droite du Tout-Puissant et venir avec les nuées du ciel” (Marc 14:62). Le grand prêtre crie au blasphème (Marc 14:64), car Jésus réclame une place auprès de Dieu. L’Église confesse dans le Credo ce qu’il a annoncé : « Il reviendra dans la gloire ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P14.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Réécrite. Le point christologique était juste (Marc 14:62 réunit la vision de Daniel et la place à la droite de Dieu ; le grand prêtre y entend un blasphème), mais la fin, « une place que seul le Fils peut occuper », restait vague pour un novice. La note finit sur l’article du Credo qui reprend la venue sur les nuées : « Il reviendra dans la gloire » (texte du Symbole de Nicée-Constantinople vérifié sur vatican.va, Catéchisme, __P14). Citations de Marc vérifiées dans la Chérubin."
+  },
+  {
+   "livre": "daniel",
+   "ref": "7:14",
+   "action": "reecrire",
+   "idee": "Le règne éternel donné au Fils d’homme est celui du Christ, que l’Église professe dans le Credo : « son règne n’aura pas de fin ».",
+   "apres": "Au Fils d’homme sont donnés la royauté et un royaume qui “ne sera jamais détruit”. Le Catéchisme voit cette vision s’accomplir quand le Christ ressuscité siège à la droite du Père : c’est « l’inauguration du règne du Messie, accomplissement de la vision du prophète Daniel concernant le Fils de l’homme » (n° 664). L’ange l’avait promis à Marie, “son règne n’aura pas de fin” (Luc 1:33), et l’Église le professe avec ces mots dans le Credo.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P14.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Réécrite pour rendre la mention du Credo, retirée à tort : le n° 664 du Catéchisme rattache lui-même Daniel 7:14 au « Règne qui n’aura pas de fin » du Symbole de Nicée-Constantinople, et le Credo dit « et son règne n’aura pas de fin » (vatican.va, __P1Q et __P14). La citation du n° 664 est vérifiée mot pour mot. L’attribution de la formule au concile de 381, qui figurait dans la note d’origine, n’est pas reprise : le Catéchisme parle seulement du Symbole."
+  },
+  {
+   "livre": "daniel",
+   "ref": "7:18",
+   "action": "reecrire",
+   "idee": "Le Christ partage sa royauté avec son peuple.",
+   "apres": "Le royaume donné au Fils d’homme (Daniel 7:14) est donné aussi aux “saints du Très-Haut” : le roi partage sa royauté avec son peuple. Paul le promet aux croyants : “si nous tenons ferme, avec lui nous régnerons” (2 Timothée 2:12). Le Catéchisme l’enseigne de l’Église : « Le Peuple de Dieu participe enfin à la fonction royale du Christ » (n° 786).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "7:25",
+   "action": "reecrire",
+   "idee": "L’épreuve finale de l’Église est réelle et limitée par Dieu.",
+   "apres": "La persécution dure “un temps, des temps et la moitié d’un temps”, soit trois temps et demi, la moitié de sept : l’épreuve est réelle, et Dieu en a fixé la fin. L’Apocalypse reprend la formule pour le temps où la Femme, figure du peuple de Dieu, est gardée au désert (Apocalypse 12:14). Le Catéchisme enseigne qu’avant le retour du Christ l’Église « doit passer par une épreuve finale qui ébranlera la foi de nombreux croyants » (n° 675).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "8:11",
+   "action": "supprimer",
+   "idee": "Antiochus IV fait cesser le sacrifice perpétuel.",
+   "apres": "",
+   "raison": "Note historique sur Antiochus IV ; le verset ne porte pas de point de foi qui lui soit propre, et la limite que Dieu met au persécuteur est portée par Daniel 7:25.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : Note historique sur Antiochus IV ; le verset ne porte pas de point de foi qui lui soit propre, et la limite que Dieu met au persécuteur est portée par Daniel 7:25."
+  },
+  {
+   "livre": "daniel",
+   "ref": "8:14",
+   "action": "reecrire",
+   "idee": "Le sanctuaire purifié annonce le Christ, consacré par le Père, vrai sanctuaire.",
+   "apres": "Le sanctuaire profané sera purifié. Judas Maccabée consacra de nouveau l’autel, et l’on célébra chaque année “les jours de la dédicace de l’autel” (1 Maccabées 4:59). Jésus se rend au Temple pour cette fête (Jean 10:22) et s’y présente comme “celui que le Père a consacré et envoyé dans le monde” (Jean 10:36). Le vrai sanctuaire est désormais son propre corps, le “sanctuaire de son corps” (Jean 2:21).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "8:27",
+   "action": "supprimer",
+   "idee": "Les passages obscurs de l’Écriture s’éclairent dans le Christ.",
+   "apres": "",
+   "raison": "L’idée vaudrait pour des dizaines d’autres versets ; celui-ci rapporte seulement le trouble de Daniel.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : L’idée vaudrait pour des dizaines d’autres versets ; celui-ci rapporte seulement le trouble de Daniel."
+  },
+  {
+   "livre": "daniel",
+   "ref": "9:2",
+   "action": "reecrire",
+   "idee": "La lecture de l’Écriture conduit à la prière ; la promesse de Dieu appelle la demande.",
+   "apres": "Daniel comprend, en lisant le prophète Jérémie, que l’exil doit durer soixante-dix ans (Jérémie 25:11), et il se met aussitôt à prier (Daniel 9:3). Il demande ce que Dieu a promis. Le concile Vatican II recommande cette union : « la prière doit aller de pair avec la lecture de la Sainte Écriture, pour que s’établisse un dialogue entre Dieu et l’homme » (Dei Verbum, n° 25).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "9:3",
+   "action": "reecrire",
+   "idee": "Les signes extérieurs de la pénitence expriment la conversion du cœur.",
+   "apres": "Daniel cherche Dieu “par le jeûne, sous le sac et la cendre” : le corps prend part à la prière. Ces signes valent par le cœur qu’ils expriment. Le Catéchisme enseigne que l’appel à la pénitence vise d’abord la conversion du cœur, avant « le sac et la cendre » ; sans elle, « les œuvres de pénitence restent stériles et mensongères », et avec elle, la conversion intérieure s’exprime « en des signes visibles, des gestes et des œuvres de pénitence » (n° 1430).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "9:5",
+   "action": "reecrire",
+   "idee": "Confesser son péché, c’est aussi louer la sainteté et la miséricorde de Dieu.",
+   "apres": "Daniel vient de dire qu’il fait “cette confession” (Daniel 9:4). Le verbe hébreu, *’etwaddeh*, vient de la racine *yadah*, qui veut dire aussi « louer » et « rendre grâce ». Avouer “nous avons péché”, c’est reconnaître que Dieu est juste et fidèle. Le Catéchisme le dit du sacrement du pardon : il est aussi une confession au sens de « reconnaissance et louange de la sainteté de Dieu » (n° 1424).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3034.htm",
+    "https://www.vatican.va/archive/FRA0013/__P42.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "9:18",
+   "action": "reecrire",
+   "idee": "La grâce n’est pas méritée : on prie Dieu au nom de sa tendresse.",
+   "apres": "Daniel ne fait valoir aucun mérite : il prie “au nom de ta grande tendresse”, et non “au nom de notre justice”. Le concile de Trente l’enseigne de la justification : rien de ce qui la précède, ni la foi ni les œuvres, ne mérite la grâce de la justification (session VI, chapitre 8). Le Catéchisme le redit : « La grâce est la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (n° 1996).",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "9:21",
+   "action": "reecrire",
+   "idee": "Gabriel répond à la prière à l’heure de l’offrande, comme il le fera à Zacharie, pour annoncer le salut.",
+   "apres": "Gabriel arrive “à l’heure de l’offrande du soir”, pendant que Daniel prie, comme si sa prière montait avec l’offrande : “Que ma prière monte devant toi comme l’encens, mes mains levées, comme l’offrande du soir !” (Psaumes 141:2). Le même ange viendra à Zacharie “à l’heure de l’offrande de l’encens” (Luc 1:10-11), puis à Marie (Luc 1:26). Gabriel, qui se tient “devant Dieu” (Luc 1:19), annonce chaque fois la venue du salut promis.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "9:24",
+   "action": "reecrire",
+   "idee": "Les soixante-dix semaines s’achèvent dans le Christ, l’Oint, qui expie la faute.",
+   "apres": "Le verbe “oindre”, en hébreu *mashaḥ*, est celui dont vient *mashiaḥ*, « oint », le Messie. Au terme des soixante-dix semaines, la faute est expiée, une justice éternelle s’établit et le “Saint des saints” reçoit l’onction. Tertullien, vers l’an 200, compte ces semaines jusqu’à la naissance et à la passion du Christ (Contre les Juifs, 8). Dans cette lecture, l’attente d’Israël s’achève dans le Christ, l’Oint qui expie le péché.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/daniel/9-24.htm",
+    "https://www.newadvent.org/fathers/0308.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "9:26",
+   "action": "reecrire",
+   "idee": "L’Oint retranché annonce la mort du Christ, abandonné de tous.",
+   "apres": "“Un Oint sera retranché, et il n’aura personne pour lui” : l’hébreu dit littéralement « et rien pour lui ». Le verbe *karat*, « couper », « retrancher », dit ici une vie supprimée. Tertullien rattache cette prophétie à la passion du Christ (Contre les Juifs, 8). Le Messie meurt seul et dépouillé de tout, et c’est par ce don de sa vie qu’il sauve.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/daniel/9-26.htm",
+    "https://www.newadvent.org/fathers/0308.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "La prière humble est entendue dès le premier jour, même si la réponse tarde.",
+   "apres": "L’ange précise quand la prière de Daniel a été entendue : “dès le premier jour où tu as mis ton cœur à comprendre et à t’humilier”. Dieu a répondu aussitôt, même si la réponse a mis trois semaines à paraître (Daniel 10:2). Le Catéchisme le dit de toute prière : « L’humilité est le fondement de la prière » (n° 2559).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "10:13",
+   "action": "reecrire",
+   "idee": "L’histoire humaine est traversée par un combat spirituel où les anges de Dieu prennent part.",
+   "apres": "Le messager de Dieu est retenu vingt et un jours par “le prince du royaume de Perse”, une puissance spirituelle hostile, et Michel vient le secourir. Derrière l’histoire des peuples se livre un combat invisible. Paul le dit aux chrétiens : “ce n’est pas contre des adversaires de chair et de sang que nous luttons” (Éphésiens 6:12). Le Catéchisme reprend le concile : « Un dur combat contre les puissances des ténèbres passe à travers toute l’histoire des hommes » (n° 409).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "10:19",
+   "action": "supprimer",
+   "idee": "La crainte filiale devant Dieu.",
+   "apres": "",
+   "raison": "Le verset redit l’encouragement de Daniel 10:12 ; l’idée de crainte filiale n’est pas propre à ce verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : Le verset redit l’encouragement de Daniel 10:12 ; l’idée de crainte filiale n’est pas propre à ce verset."
+  },
+  {
+   "livre": "daniel",
+   "ref": "11:35",
+   "action": "reecrire",
+   "idee": "La mort des martyrs les purifie et les blanchit dans le sang de l’Agneau.",
+   "apres": "Les sages qui tombent sont “éprouvés, purifiés et blanchis” : leur mort les purifie. L’Apocalypse reprend l’image pour les martyrs : “ils ont lavé leurs robes et les ont blanchies dans le sang de l’Agneau” (Apocalypse 7:14). Leur blancheur vient du sang du Christ, auquel leur propre sang est uni : la mort donnée pour Dieu purifie parce qu’elle est jointe à la sienne.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0301.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie : la phrase de Tertullien sur le sang des chrétiens, semence de l’Église, ajoutait une seconde idée (la fécondité du martyre) à celle de la note (la purification par le sang de l’Agneau). La note finit sur son point de foi."
+  },
+  {
+   "livre": "daniel",
+   "ref": "11:36",
+   "action": "reecrire",
+   "idee": "Le roi qui s’élève au-dessus de tout dieu est la figure de l’Antichrist.",
+   "apres": "Ce roi “s’élèvera et se grandira au-dessus de tout dieu”. Paul reprend ces mots pour l’adversaire de la fin des temps, “celui qui s’oppose et s’élève au-dessus de tout ce qu’on appelle dieu” (2 Thessaloniciens 2:4). Le roi de Daniel devient la figure de l’Antichrist. Le Catéchisme l’enseigne : « L’imposture religieuse suprême est celle de l’Anti-Christ », où l’homme se glorifie lui-même à la place de Dieu (n° 675).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "12:1",
+   "action": "reecrire",
+   "idee": "Michel, le grand prince, veille sur le peuple de Dieu : l’Église vit de l’aide des anges.",
+   "apres": "Michel est “le grand prince, celui qui veille sur les fils de ton peuple”. Son nom hébreu, *Mika’el*, veut dire « Qui est comme Dieu ? » : il combat avec la force de Dieu, qu’il sert. L’Apocalypse le montre encore à l’œuvre pour le peuple de la nouvelle Alliance : “Michel et ses anges combattirent contre le Dragon” (Apocalypse 12:7). Le Catéchisme l’enseigne : « toute la vie de l’Église bénéficie de l’aide mystérieuse et puissante des anges » (n° 334).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM",
+    "https://biblehub.com/hebrew/4317.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Réécrite. La note finissait sur la fête des archanges (n° 335), un fait de calendrier plutôt qu’un point de foi. Le sens du nom de Michel, vérifié (biblehub, Strong 4317 : « qui est comme Dieu ? »), est remis parce qu’il dit d’où vient sa force ; la note finit sur le point de foi du n° 334, cité mot pour mot (vatican.va, __P1B)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "12:2",
+   "action": "reecrire",
+   "idee": "La résurrection de tous les morts, justes et méchants, que Jésus reprend et que l’Église professe.",
+   "apres": "Ceux qui “dorment dans la poussière de la terre” se réveilleront : la mort est un sommeil dont on sortira. C’est l’une des annonces les plus nettes de la résurrection dans l’Ancien Testament, pour les justes comme pour les méchants. Jésus la reprend : “ceux qui auront fait le bien, pour une résurrection de vie ; ceux qui auront fait le mal, pour une résurrection de jugement” (Jean 5:29). Le Catéchisme cite ces deux passages pour dire qui ressuscitera : tous les hommes qui sont morts (n° 998).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Réécrite. La citation du n° 999 (« avec leur propre corps, qu’ils ont maintenant », Latran IV) est exacte, mais elle porte sur la manière de ressusciter, alors que le verset dit qui ressuscite. Le n° 998 répond à cette question et renvoie lui-même à Jean 5:29 et à Daniel 12:2 (vérifié sur vatican.va, __P2C). La note a ainsi une seule idée."
+  },
+  {
+   "livre": "daniel",
+   "ref": "12:3",
+   "action": "reecrire",
+   "idee": "Ceux qui mènent les autres à la justice prennent part à l’œuvre du Serviteur et brilleront dans le Royaume.",
+   "apres": "“Ceux qui auront conduit la multitude à la justice” traduit l’hébreu *matsdiqe harabbim*. Isaïe emploie le même verbe et le même mot pour le Serviteur souffrant : “le juste, mon serviteur, justifiera les multitudes” (Isaïe 53:11). Celui qui mène les autres à Dieu prend part à l’œuvre du Christ, seul à rendre juste. Jésus promet la même lumière : “les justes resplendiront comme le soleil dans le royaume de leur Père” (Matthieu 13:43).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/daniel/12-3.htm",
+    "https://biblehub.com/interlinear/isaiah/53-11.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "12:13",
+   "action": "reecrire",
+   "idee": "La mort du juste est un repos dans l’attente de la résurrection.",
+   "apres": "L’ange promet à Daniel deux choses : “repose-toi”, puis “tu te lèveras”. La mort du juste est un repos dans l’attente de la résurrection. Paul parle de même des défunts comme de “ceux qui sont endormis” (1 Thessaloniciens 4:13). L’Église prie dans ce sens pour ses morts quand elle demande pour eux « le repos éternel » : un repos en Dieu, en attendant l’héritage promis “à la fin des jours”.",
+   "raison": "",
+   "sources": [
+    "https://dioceseparis.fr/priere-pour-les-defunts-au.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "13:1",
+   "action": "reecrire",
+   "idee": "Suzanne, figure de l’Église, épouse du Christ, calomniée et gardée par Dieu.",
+   "apres": "Le récit de Suzanne s’ouvre sur son mari, Joakim. Saint Hippolyte de Rome, au IIIe siècle, lit toute l’histoire comme une figure : Suzanne représente l’Église, Joakim le Christ, son époux, et les deux anciens deux peuples qui complotent contre elle ; Babylone figure le monde. L’Église, épouse du Christ, vit dans le monde, calomniée et gardée par Dieu, comme Suzanne.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0502.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "13:9",
+   "action": "reecrire",
+   "idee": "La convoitise aveugle le regard sur Dieu ; la pureté du cœur prépare à le voir.",
+   "apres": "Les deux anciens “détournèrent les yeux, pour ne plus regarder le ciel” : le désir qu’ils nourrissent les rend aveugles à Dieu, puis à la justice qu’ils doivent rendre. Jésus promet l’inverse aux cœurs purs : “Heureux les cœurs purs, car ils verront Dieu !” (Matthieu 5:8). Le Catéchisme le résume : « La pureté du cœur est le préalable à la vision » (n° 2519).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8L.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "13:23",
+   "action": "reecrire",
+   "idee": "Il existe des actes qu’on ne doit jamais commettre, même au prix de sa vie.",
+   "apres": "Suzanne est prise entre deux morts (Daniel 13:22). Elle choisit d’être condamnée innocente plutôt que de pécher. Jean-Paul II cite ses paroles dans l’encyclique *La Splendeur de la vérité* (1993, n° 91) : son exemple montre qu’on ne doit jamais faire, même pour obtenir un bien, ce que la Loi de Dieu qualifie de mal. Il existe des actes que rien ne permet, même pour sauver sa vie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "13:41",
+   "action": "supprimer",
+   "idee": "Le jugement des hommes peut condamner l’innocent.",
+   "apres": "",
+   "raison": "La lecture de Suzanne comme figure de l’Église passe sous Daniel 13:1, et la faute de juger sans preuve sous Daniel 13:48.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : La lecture de Suzanne comme figure de l’Église passe sous Daniel 13:1, et la faute de juger sans preuve sous Daniel 13:48."
+  },
+  {
+   "livre": "daniel",
+   "ref": "13:42",
+   "action": "reecrire",
+   "idee": "Dieu connaît tout, même ce qui est caché, et le juste lui remet sa cause.",
+   "apres": "Suzanne s’adresse au “Dieu éternel”, qui connaît “les choses cachées” et sait tout “avant qu’elles n’arrivent”. Personne n’a vu ce qui s’est passé dans le jardin, sauf Dieu, et elle remet sa cause à celui qui sait. Le Catéchisme enseigne que pour Dieu tous les moments du temps sont présents (n° 600). Sa prière est aussitôt exaucée : “Le Seigneur écouta sa voix” (Daniel 13:44).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "13:45",
+   "action": "reecrire",
+   "idee": "L’Esprit de Dieu se donne aux petits et aux jeunes.",
+   "apres": "Dieu éveille “l’esprit saint d’un tout jeune garçon” pour sauver l’innocente, alors que les anciens, juges du peuple, ont failli. Jésus loue le Père d’avoir révélé ses secrets “aux tout-petits” (Matthieu 11:25). Saint Benoît en tire une règle pour ses moines : l’abbé consulte toute la communauté, parce que le Seigneur révèle souvent au plus jeune ce qui est meilleur (Règle, chapitre 3). L’Esprit souffle où il veut, sans regarder l’âge ni le rang.",
+   "raison": "",
+   "sources": [
+    "https://saintjohnsabbey.org/rule"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "13:48",
+   "action": "reecrire",
+   "idee": "Juger sans preuve est un jugement téméraire, contraire au huitième commandement.",
+   "apres": "Daniel reproche à l’assemblée d’avoir condamné “sans enquête et sans preuve”. Le Catéchisme appelle jugement téméraire la faute de « celui qui, même tacitement admet comme vrai, sans fondement suffisant, un défaut moral chez le prochain » (n° 2477). La parole de deux anciens respectés ne suffisait pas : la vérité demandait qu’on examine. Le huitième commandement protège ainsi la réputation de chacun, et d’abord celle de l’innocent.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "13:60",
+   "action": "reecrire",
+   "idee": "L’espérance, qui s’appuie sur Dieu seul, est sauvée.",
+   "apres": "L’assemblée bénit Dieu “qui sauve ceux qui espèrent en lui”. Suzanne n’avait plus aucun appui humain : “son cœur avait confiance dans le Seigneur” (Daniel 13:35). Le Catéchisme définit l’espérance comme « la vertu théologale par laquelle nous désirons comme notre bonheur le Royaume des cieux et la Vie éternelle », en nous appuyant sur le secours de la grâce de l’Esprit Saint (n° 1817).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "14:5",
+   "action": "reecrire",
+   "idee": "L’idole est l’œuvre de l’homme ; le Dieu vivant est le Créateur.",
+   "apres": "Daniel oppose deux sortes de dieux : les idoles “faites de main d’homme” et “le Dieu vivant, qui a créé le ciel et la terre”. L’idole est fabriquée par celui qui l’adore ; le vrai Dieu a fait l’homme. Le Catéchisme rappelle que l’Écriture ne cesse de rejeter les « idoles, or et argent, œuvres de mains d’hommes », qui ont une bouche et ne parlent pas (n° 2112).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "14:25",
+   "action": "reecrire",
+   "idee": "L’adoration est due au seul Dieu vivant, Créateur et Sauveur.",
+   "apres": "Le roi prétend que le dragon est “un dieu vivant” (Daniel 14:24). Daniel répond que le Seigneur seul est “le Dieu vivant” et que l’adoration lui revient. Le Catéchisme l’enseigne : « De la vertu de religion, l’adoration est l’acte premier », et adorer Dieu, c’est le reconnaître comme Dieu, comme le Créateur et le Sauveur (n° 2096). Rendre ce culte à une créature, même vivante et redoutable, c’est l’ôter à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "daniel",
+   "ref": "14:34",
+   "action": "supprimer",
+   "idee": "Dieu se sert des mains des hommes pour secourir les autres.",
+   "apres": "",
+   "raison": "L’idée (œuvres de miséricorde, providence) conviendrait à des dizaines de versets ; le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : L’idée (œuvres de miséricorde, providence) conviendrait à des dizaines de versets ; le verset ne porte pas de point de foi qui lui soit propre."
+  },
+  {
+   "livre": "daniel",
+   "ref": "14:41",
+   "action": "reecrire",
+   "idee": "La fidélité du croyant conduit les autres à rendre gloire à Dieu.",
+   "apres": "Le roi païen confesse le Dieu de Daniel : “il n’y en a pas d’autre que toi”. La fidélité de Daniel, gardé vivant dans la fosse, a fait connaître Dieu au roi. Jésus le promet à ses disciples : “voyant ce que vous faites de bien, ils rendront gloire à votre Père qui est dans les cieux” (Matthieu 5:16).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "1:1",
+   "action": "supprimer",
+   "idee": "L’Esprit Saint a parlé par les prophètes.",
+   "apres": "",
+   "raison": "La note conviendrait au premier verset de n’importe quel livre prophétique ; le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : La note conviendrait au premier verset de n’importe quel livre prophétique ; le verset ne porte pas de point de foi qui lui soit propre."
+  },
+  {
+   "livre": "osee",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "L’Alliance de Dieu avec son peuple est un mariage, et l’idolâtrie une infidélité conjugale.",
+   "apres": "Dieu demande à Osée de vivre dans son mariage ce que Dieu vit avec son peuple : aimer une épouse qui le trahit. La “prostitution” désigne ici l’idolâtrie d’Israël, qui “se prostitue sans cesse en abandonnant le Seigneur”. Le Catéchisme rappelle que les prophètes ont présenté l’Alliance de Dieu avec Israël « sous l’image d’un amour conjugal exclusif et fidèle » (n° 1611).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "Le chef unique qui rassemble le peuple divisé est le Christ, mort pour rassembler les enfants de Dieu.",
+   "apres": "Juda et Israël, les deux royaumes séparés, “se donneront un chef unique”. L’Évangile dit pourquoi Jésus meurt : “pour rassembler dans l’unité les enfants de Dieu dispersés” (Jean 11:52). Le chef unique est le Christ, et l’unité de son peuple naît de sa croix.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "2:10",
+   "action": "supprimer",
+   "idee": "Tout bien est reçu de Dieu et appelle l’action de grâce.",
+   "apres": "",
+   "raison": "L’idée de reconnaissance conviendrait à des dizaines de versets et elle est déjà portée par la note d’Ecclésiaste 2:24.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : L’idée de reconnaissance conviendrait à des dizaines de versets et elle est déjà portée par la note d’Ecclésiaste 2:24."
+  },
+  {
+   "livre": "osee",
+   "ref": "2:16",
+   "action": "reecrire",
+   "idee": "Dieu conduit son peuple au désert pour lui parler au cœur, comme l’Église au Carême.",
+   "apres": "Dieu conduit son épouse infidèle “au désert”, là où il l’avait aimée au temps de l’Exode (Osée 2:17), pour “parler à son cœur”, en hébreu *dibbarti ‘al-libbah*, lui parler avec tendresse. Le désert, lieu du dépouillement, devient celui des fiançailles retrouvées. L’Église y entre chaque année : « L’Église s’unit chaque année par les quarante jours du Grand Carême au mystère de Jésus au désert » (Catéchisme, n° 540).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/2-14.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "Dieu veut être aimé comme un époux, non servi comme un maître.",
+   "apres": "Israël appelait Dieu “mon Baal”, en hébreu *ba‘li*, « mon maître », le nom même de l’idole cananéenne. Il l’appellera *ishi*, “mon époux”. Dieu veut être aimé de son peuple comme un époux. Paul le dit des baptisés : “Vous n’avez pas reçu un esprit d’esclavage pour retomber dans la crainte ; vous avez reçu l’Esprit de l’adoption filiale” (Romains 8:15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/2-16.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "2:20",
+   "action": "reecrire",
+   "idee": "La paix messianique, fruit de l’Alliance renouvelée, s’étend à toute la création.",
+   "apres": "Le renouvellement de l’Alliance touche la création entière : paix avec les bêtes sauvages, fin de l’arc et de l’épée. Isaïe annonce la même paix au temps du Messie : “Le loup habitera avec l’agneau” (Isaïe 11:6). Le Catéchisme enseigne que « la paix terrestre est image et fruit de la paix du Christ » (n° 2305). La paix entre les hommes découle de la réconciliation avec Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "2:21",
+   "action": "reecrire",
+   "idee": "Dieu reprend pour épouse son peuple infidèle : l’Église est l’épouse du Christ.",
+   "apres": "“Je te fiancerai” revient trois fois (Osée 2:21-22) : le verbe hébreu *’aras* désigne l’engagement du mariage. Dieu pardonne à l’infidèle et la prend de nouveau pour épouse, “pour toujours”. Paul reprend l’image pour l’Église : “je vous ai fiancés à un unique époux, pour vous présenter au Christ comme une vierge pure” (2 Corinthiens 11:2). Le Catéchisme le dit : « Le thème du Christ Époux de l’Église a été préparé par les prophètes » (n° 796).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/2-19.htm",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "2:25",
+   "action": "reecrire",
+   "idee": "L’appel des païens dans le peuple de Dieu est une miséricorde gratuite.",
+   "apres": "Dieu change les noms des enfants d’Osée : “Non-aimée” sera aimée, “Pas-mon-peuple” deviendra son peuple. Paul et Pierre lisent dans ce verset l’appel des païens (Romains 9:25-26) : “vous qui autrefois n’étiez pas un peuple, et qui maintenant êtes le peuple de Dieu ; vous qui n’aviez pas obtenu miséricorde, et qui maintenant avez obtenu miséricorde” (1 Pierre 2:10). Entrer dans le peuple de Dieu est une miséricorde reçue.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "L’amour de Dieu pour son peuple survit à ses pires infidélités.",
+   "apres": "“Va encore, aime” : le prophète doit aimer de nouveau une femme adultère, “comme le Seigneur aime les enfants d’Israël” alors qu’ils se tournent vers d’autres dieux. L’amour de Dieu survit à l’infidélité de ceux qu’il aime. Le Catéchisme le compare à celui d’un père et d’un époux, et le dit « vainqueur même des pires infidélités » (n° 219).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "Le rachat de l’épouse infidèle annonce le rachat de l’Église par le sang du Christ.",
+   "apres": "Osée paie de l’argent et de l’orge pour reprendre la femme infidèle. Pierre emploie ce langage du rachat pour le salut : “ce n’est pas par des biens périssables, l’argent ou l’or, que vous avez été rachetés”, “mais par un sang précieux”, “le sang du Christ” (1 Pierre 1:18-19). Le prix payé par Osée annonce celui que le Christ paie pour son Église.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Israël reviendra à “David son roi”, le Messie, à la fin des temps.",
+   "apres": "Après de longs jours sans roi (Osée 3:4), Israël cherchera “David leur roi”, alors que David est mort depuis des siècles : le prophète annonce le Messie, fils de David. Jérémie parle de même de “David leur roi, que je leur susciterai” (Jérémie 30:9). Paul attend ce retour : “tout Israël sera sauvé” (Romains 11:26). Le Catéchisme lie la venue glorieuse du Christ à la reconnaissance du Messie par tout Israël (n° 674).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "4:3",
+   "action": "reecrire",
+   "idee": "Le péché de l’homme blesse la création entière.",
+   "apres": "Le péché du peuple a des effets jusque sur la terre : “le pays est en deuil”, et les bêtes, les oiseaux et les poissons dépérissent avec lui. Le Catéchisme enseigne que la première faute a brisé l’harmonie de l’homme avec la création : « L’harmonie avec la création est rompue » (n° 400). Paul voit la création entière qui “gémit maintenant encore dans les douleurs de l’enfantement” (Romains 8:22), en attente de la rédemption.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "Le peuple périt faute de connaître Dieu, et les prêtres ont d’abord la charge de l’annoncer.",
+   "apres": "“Mon peuple périt faute de connaissance” : il s’agit de la connaissance de Dieu, en hébreu *da‘at*, dont le prophète constate l’absence dans le pays (Osée 4:1). Le reproche vise d’abord les prêtres, chargés de transmettre cette connaissance (Malachie 2:7). Le concile Vatican II rappelle que les prêtres ont « pour premier devoir d’annoncer l’Évangile à tous les hommes » (Presbyterorum ordinis, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_presbyterorum-ordinis_fr.html",
+    "https://biblehub.com/interlinear/hosea/6-6.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "4:9",
+   "action": "reecrire",
+   "idee": "Le prêtre sera jugé sur sa conduite, mais son indignité n’empêche pas le Christ d’agir dans les sacrements.",
+   "apres": "“Il en sera du prêtre comme du peuple” : la charge sacrée ne met pas le prêtre à l’abri du jugement, et il rendra compte de sa conduite. Sa faute n’empêche pas pour autant Dieu d’agir par son ministère. Le Catéchisme enseigne que c’est le Christ qui agit dans les sacrements, et que l’indignité du ministre n’empêche pas le Christ d’agir (n° 1584). Le fidèle reçoit avec confiance les sacrements, quel que soit celui qui les donne.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4S.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "5:6",
+   "action": "supprimer",
+   "idee": "Le culte sans conversion du cœur ne trouve pas Dieu.",
+   "apres": "",
+   "raison": "L’idée est mieux portée par Osée 6:6, que Jésus cite lui-même.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : L’idée est mieux portée par Osée 6:6, que Jésus cite lui-même."
+  },
+  {
+   "livre": "osee",
+   "ref": "6:2",
+   "action": "reecrire",
+   "idee": "Le troisième jour : annonce de la résurrection du Christ, dont vivent les baptisés.",
+   "apres": "“Le troisième jour il nous relèvera” : le peuple espère que Dieu le relèvera bientôt après l’épreuve. Saint Augustin lit dans ce verset l’annonce de la résurrection du Christ le troisième jour (La Cité de Dieu, XVIII, 28). Paul dit que le Christ “est ressuscité le troisième jour, conformément aux Écritures” (1 Corinthiens 15:4). Ce qu’Osée espère pour tout le peuple se réalise d’abord dans le Christ, et les baptisés partagent sa vie, eux à qui il est promis : “nous vivrons devant lui”.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/120118.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "Dieu veut l’amour fidèle plus que le sacrifice : le culte extérieur exprime le don du cœur.",
+   "apres": "Le mot traduit par “miséricorde” est l’hébreu *ḥesed*, l’amour fidèle que Dieu attend de son peuple. Jésus cite ce verset deux fois, quand on lui reproche de manger avec les pécheurs (Matthieu 9:13) et quand on accuse ses disciples (Matthieu 12:7). Le Catéchisme en tire une règle du culte : le sacrifice extérieur doit exprimer un sacrifice intérieur, l’offrande d’un cœur qui aime Dieu et le prochain (n° 2100).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/6-6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "6:7",
+   "action": "reecrire",
+   "idee": "Tout péché refait la faute d’Adam : désobéissance et défiance envers Dieu.",
+   "apres": "Dieu reproche à son peuple d’avoir, “comme Adam”, transgressé l’Alliance : son infidélité refait la faute du premier homme. Adam avait reçu le jardin et un commandement, Israël la terre et la Loi, et tous deux ont trahi. Le Catéchisme voit dans le péché d’Adam le modèle de tout péché : « Tout péché, par la suite, sera une désobéissance à Dieu et un manque de confiance en sa bonté » (n° 397).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "7:13",
+   "action": "reecrire",
+   "idee": "Dieu veut le salut de tous, et l’homme peut le refuser.",
+   "apres": "“Moi, je voudrais les racheter” : le verbe hébreu *padah*, « racheter », « libérer », est à l’inaccompli, comme un désir qui attend une réponse. Dieu veut sauver ceux qui le fuient, et eux refusent. Paul le dit de Dieu : il “veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité” (1 Timothée 2:4). Ce désir respecte la liberté de l’homme, que Dieu ne force pas.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/7-13.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "8:2",
+   "action": "reecrire",
+   "idee": "Dire qu’on connaît Dieu ne suffit pas sans faire sa volonté.",
+   "apres": "Israël crie “nous te connaissons”, alors qu’il a transgressé l’Alliance et s’est révolté contre la Loi (Osée 8:1). Le cri ne suffit pas quand la vie dit le contraire. Jésus demande davantage que ce cri : “il faut faire la volonté de mon Père qui est aux cieux” (Matthieu 7:21). Jacques le dit de la foi : “si elle n’a pas d’œuvres, elle est morte en elle-même” (Jacques 2:17).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "8:12",
+   "action": "reecrire",
+   "idee": "La Loi écrite au-dehors reste étrangère ; la Loi nouvelle est la grâce de l’Esprit inscrite au cœur.",
+   "apres": "Dieu pourrait écrire pour Israël “les mille articles” de sa Loi : écrite au-dehors, elle lui resterait étrangère. Jérémie annonce le remède : “je l’écrirai sur leur cœur” (Jérémie 31:33). Le Catéchisme le dit de la Loi de l’Évangile : « La Loi nouvelle est la grâce du Saint-Esprit donnée aux fidèles par la foi au Christ » (n° 1966). L’Esprit inscrit la Loi au-dedans et donne la force de l’accomplir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6Q.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "9:10",
+   "action": "reecrire",
+   "idee": "On devient ce qu’on aime : l’idolâtre ressemble à son idole, celui qui aime Dieu participe à sa vie.",
+   "apres": "Les pères d’Israël “sont devenus aussi abominables que ce qu’ils aimaient” : on finit par ressembler à ce qu’on aime. Saint Augustin en tire une règle : chacun est tel qu’est son amour, et celui qui aime Dieu est appelé à participer à sa vie (Commentaire de la première lettre de Jean, II, 14). Le Catéchisme cite saint Athanase sur le but de l’Incarnation : « le Fils de Dieu s’est fait homme pour nous faire Dieu » (n° 460).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/170202.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Allégée : trois appuis s’empilaient (Psaume 115, Augustin, Catéchisme). Le psaume, qui redisait le verset, est retiré. Augustin vérifié sur newadvent (« such is each one as is his love ») ; la phrase du n° 460 est citée mot pour mot et attribuée à saint Athanase, comme le fait le Catéchisme."
+  },
+  {
+   "livre": "osee",
+   "ref": "10:8",
+   "action": "reecrire",
+   "idee": "Nul ne peut se cacher de Dieu au jour du jugement.",
+   "apres": "Au jour du châtiment, les idolâtres supplient les montagnes de les couvrir : ils voudraient disparaître plutôt que paraître devant Dieu. Jésus reprend ces mots en montant au Calvaire, quand il parle aux femmes de Jérusalem (Luc 23:30), et l’Apocalypse les met dans la bouche de ceux qui fuient “la colère de l’Agneau” (Apocalypse 6:16). Personne ne peut se cacher de Dieu, et le seul refuge devant son jugement est sa miséricorde.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "L’homme cherche Dieu, mais la justice vient de Dieu comme une pluie.",
+   "apres": "Le prophète appelle à chercher le Seigneur : l’homme laboure et sème, mais la justice vient de Dieu, qui la fait pleuvoir. Le verbe hébreu *yarah* veut dire « faire pleuvoir », et aussi « enseigner ». Isaïe prie dans le même sens : “que les nuages fassent pleuvoir la justice !” (Isaïe 45:8). Dans le Christ, dit Paul, nous devenons “justice de Dieu” (2 Corinthiens 5:21).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/10-12.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "11:1",
+   "action": "reecrire",
+   "idee": "Le Fils unique refait le chemin d’Israël, fils de Dieu, et en lui les baptisés reçoivent l’adoption filiale.",
+   "apres": "Le fils que Dieu appelle d’Égypte, c’est d’abord Israël, son peuple. Matthieu applique la parole à l’enfant Jésus revenu d’Égypte (Matthieu 2:15) : le Fils unique refait le chemin de son peuple, et le Catéchisme voit dans ce retour un rappel de l’Exode (n° 530). Ce qu’Israël était par le choix de Dieu, Jésus l’est par nature, et c’est en lui que les baptisés reçoivent “l’adoption filiale” (Galates 4:5).",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json"
+   ],
+   "verdict": "bonne",
+   "remarque": "Note validée (fixes.json), reprise telle quelle."
+  },
+  {
+   "livre": "osee",
+   "ref": "11:3",
+   "action": "reecrire",
+   "idee": "La tendresse de Dieu se dit par les images du père et de la mère, et les dépasse.",
+   "apres": "Dieu apprend à marcher à Éphraïm et le prend par les bras, comme un parent son petit enfant. Il le guérissait, et l’enfant ne l’a pas compris. Le Catéchisme dit que cette tendresse « peut aussi être exprimée par l’image de la maternité », car Dieu dépasse la différence des sexes : « Il n’est ni homme, ni femme, il est Dieu » (n° 239). Le père et la mère humains donnent une image de son amour, qui les dépasse tous deux.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "11:8",
+   "action": "reecrire",
+   "idee": "L’amour de Dieu pour son peuple est si grand qu’il retourne Dieu contre lui-même.",
+   "apres": "“Mon cœur se retourne en moi” : devant le péché de son peuple, Dieu laisse voir un combat en lui-même, entre le châtiment mérité et la compassion. Benoît XVI s’appuie sur ce passage dans l’encyclique *Dieu est amour* (2005, n° 10) : l’amour de Dieu pour l’homme « est si grand qu’il retourne Dieu contre lui-même, son amour contre sa justice ». La compassion l’emporte, et Dieu épargne son peuple.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/benedict-xvi/fr/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "11:9",
+   "action": "reecrire",
+   "idee": "Dieu montre sa toute-puissance surtout en pardonnant.",
+   "apres": "“Je suis Dieu et non un homme” : Dieu renonce à sa colère, et ce pardon montre qu’il est Dieu. Là où l’homme offensé se venge, le Saint pardonne. Le Catéchisme enseigne que Dieu manifeste sa puissance « au plus haut point en pardonnant librement les péchés » (n° 270), et il cite la prière du Missel : « Dieu, qui donnes la preuve suprême de ta puissance, lorsque tu patientes et prends pitié » (n° 277).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Corrigée sur un mot : le n° 270 dit que Dieu montre « sa puissance » au plus haut point en pardonnant, non « sa toute-puissance » ; la paraphrase suit le texte. Les deux citations (n° 270 et 277) sont vérifiées mot pour mot."
+  },
+  {
+   "livre": "osee",
+   "ref": "12:5",
+   "action": "reecrire",
+   "idee": "La prière est un combat de la foi que gagnent les larmes et la persévérance.",
+   "apres": "Osée relit le combat de Jacob avec l’ange et ajoute un détail que la Genèse ne donne pas : “il pleura et implora sa grâce”. Jacob l’a emporté par les larmes et la supplication. Le Catéchisme retient de ce récit « le symbole de la prière comme combat de la foi et victoire de la persévérance » (n° 2573). Celui qui prie ainsi ne lâche pas Dieu avant d’avoir été béni (Genèse 32:27).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "12:7",
+   "action": "supprimer",
+   "idee": "L’espérance s’appuie sur la grâce.",
+   "apres": "",
+   "raison": "L’idée d’espérance est portée par Daniel 13:60, avec la même définition du Catéchisme ; le verset est un appel général à la conversion.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : L’idée d’espérance est portée par Daniel 13:60, avec la même définition du Catéchisme ; le verset est un appel général à la conversion."
+  },
+  {
+   "livre": "osee",
+   "ref": "12:9",
+   "action": "reecrire",
+   "idee": "La richesse ne prouve pas la justice ; la fraude est contraire au septième commandement.",
+   "apres": "Éphraïm, qui “tient une balance fausse” (Osée 12:8), se croit innocent parce qu’il s’est enrichi et que personne ne l’accuse. Le succès ne prouve pas la justice. Le Catéchisme range la fraude dans le commerce parmi les fautes contre le septième commandement, qui interdit « toute manière de prendre et de détenir injustement le bien d’autrui », même quand la loi civile ne s’y oppose pas (n° 2409).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "13:1",
+   "action": "reecrire",
+   "idee": "Le péché grave est une mort de l’âme, dont le sacrement de pénitence relève.",
+   "apres": "Éphraïm “était grand en Israël”, puis il s’est livré à Baal, “et il est mort”, alors qu’il vit encore. Le prophète appelle mort la rupture avec Dieu. Le Catéchisme parle de même du péché mortel, qui « détruit la charité dans le cœur de l’homme » et entraîne « la privation de la grâce sanctifiante » (n° 1855 et 1861). Le sacrement de pénitence est donné à ceux qui, après le baptême, sont tombés dans le péché grave (n° 1446).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "13:4",
+   "action": "reecrire",
+   "idee": "Dieu seul sauve, et le nom de Jésus dit que Dieu lui-même vient sauver.",
+   "apres": "Dieu le déclare : “hors de moi il n’y a pas de sauveur”. Le salut appartient à Dieu seul. Le nom de Jésus veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430), et Pierre l’affirme devant le Sanhédrin : “En nul autre il n’y a de salut” (Actes des Apôtres 4:12). Le Catéchisme en conclut : « Le nom de Jésus signifie que le nom même de Dieu est présent en la personne de son Fils » (n° 432).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "13:9",
+   "action": "reecrire",
+   "idee": "Dieu ne prédestine personne à la perte : l’homme se perd en refusant son secours.",
+   "apres": "“Ce qui te perd, Israël, c’est de t’être dressé contre moi” : la perte vient de celui qui se dresse contre Dieu, alors que Dieu reste “ton secours”. L’Église l’enseigne de l’enfer : « Dieu ne prédestine personne à aller en enfer » ; il faut pour cela se détourner volontairement de lui par un péché mortel et y persister jusqu’à la fin (Catéchisme, n° 1037).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "13:14",
+   "action": "reecrire",
+   "idee": "Le Christ a vaincu la mort et délivré les justes du séjour des morts.",
+   "apres": "“Où est ton aiguillon, ô séjour des morts ?” Paul reprend ce défi pour chanter la victoire du Christ ressuscité : “Où est-elle, ô mort, ta victoire ? Où est-il, ô mort, ton aiguillon ?” (1 Corinthiens 15:55). Dieu promet de délivrer “du pouvoir du séjour des morts”. Le Catéchisme enseigne que le Christ y est descendu, non pour délivrer les damnés, mais « pour libérer les justes qui l’avaient précédé » (n° 633).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "14:3",
+   "action": "reecrire",
+   "idee": "La louange est le sacrifice des lèvres qui remplace les sacrifices de bêtes.",
+   "apres": "L’hébreu dit littéralement « les taureaux de nos lèvres », *parim sefatenu* : la louange offerte à la place des sacrifices de bêtes. La Septante, la traduction grecque, a lu « le fruit des lèvres », et la lettre aux Hébreux reprend cette expression pour le culte chrétien : “offrons donc sans cesse à Dieu un sacrifice de louange, c’est-à-dire le fruit de lèvres qui confessent son nom” (Hébreux 13:15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/14-2.htm",
+    "https://biblehub.com/sepd/hosea/14.htm",
+    "https://biblehub.com/interlinear/hebrews/13-15.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "14:4",
+   "action": "supprimer",
+   "idee": "L’idolâtrie met sa sécurité ailleurs qu’en Dieu.",
+   "apres": "",
+   "raison": "L’idolâtrie est traitée sous Daniel 14:5 avec le même paragraphe du Catéchisme ; le renoncement aux idoles est repris en Osée 14:9.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : L’idolâtrie est traitée sous Daniel 14:5 avec le même paragraphe du Catéchisme ; le renoncement aux idoles est repris en Osée 14:9."
+  },
+  {
+   "livre": "osee",
+   "ref": "14:5",
+   "action": "reecrire",
+   "idee": "Dieu guérit l’infidélité elle-même ; le Christ est le médecin des âmes.",
+   "apres": "“Je guérirai leur infidélité” : le mot hébreu *meshubah* vient du verbe *shuv*, « se détourner », « revenir ». Dieu, qui vient d’appeler Israël à revenir (Osée 14:2), guérit lui-même ce qui le faisait se détourner, et il aime “de bon cœur”, d’un amour donné librement. Le Catéchisme nomme le Christ « médecin de nos âmes et de nos corps », qui continue son œuvre de guérison par la pénitence et l’onction des malades (n° 1421).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/14-4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P40.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "14:6",
+   "action": "reecrire",
+   "idee": "Dieu est comme la rosée : l’Esprit Saint sanctifie les dons à la messe.",
+   "apres": "Dieu sera “comme la rosée pour Israël” : la rosée tombe la nuit, sans bruit, et la terre reverdit. La liturgie donne cette image à l’Esprit Saint. Dans la deuxième prière eucharistique, le prêtre demande au Père de sanctifier le pain et le vin par la rosée de son Esprit, *Spiritus tui rore sanctifica*, pour qu’ils deviennent le Corps et le Sang du Christ.",
+   "raison": "",
+   "sources": [
+    "https://liberlocorumcommunium.blogspot.com/2015/08/a-finger-on-eucharistic-prayer-ii.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "14:9",
+   "action": "reecrire",
+   "idee": "Tout bien que fait l’homme vient de Dieu, qui l’associe à l’œuvre de sa grâce.",
+   "apres": "“C’est de moi que vient ton fruit” : le bien que fait Israël vient de Dieu, comme le fruit vient de l’arbre. Jésus reprend l’image : “Celui qui demeure en moi, et moi en lui, porte beaucoup de fruit ; car, sans moi, vous ne pouvez rien faire” (Jean 15:5). Le Catéchisme en tire la doctrine du mérite : « Dieu a librement disposé d’associer l’homme à l’œuvre de sa grâce » (n° 2008). L’initiative vient de Dieu, et l’homme y collabore.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une seule idée de foi, propre au verset ; citations de la Chérubin vérifiées par script, citations et numéros du Catéchisme ou des documents de l’Église vérifiés à la source (vatican.va, newadvent, biblehub)."
+  },
+  {
+   "livre": "osee",
+   "ref": "14:10",
+   "action": "supprimer",
+   "idee": "Lire l’Écriture dans la prière.",
+   "apres": "",
+   "raison": "Conclusion générale du livre ; l’union de la lecture et de la prière est portée par Daniel 9:2 avec le même passage de Dei Verbum.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : Conclusion générale du livre ; l’union de la lecture et de la prière est portée par Daniel 9:2 avec le même passage de Dei Verbum."
+  }
+ ]
+}

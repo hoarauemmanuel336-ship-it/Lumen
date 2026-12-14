@@ -1,0 +1,1015 @@
+{
+ "unite": 28,
+ "decisions": [
+  {
+   "livre": "joel",
+   "ref": "1:1",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Simple titre du livre : la note sur l’inspiration des prophètes conviendrait au premier verset de n’importe quel livre prophétique.",
+   "sources": []
+  },
+  {
+   "livre": "joel",
+   "ref": "1:3",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le verset demande de raconter le fléau aux enfants ; l’idée de la transmission de la foi d’âge en âge est mieux portée par des versets qui en font leur objet (Deutéronome 6:7, Psaumes 78:4-6), et la note restait un exposé général.",
+   "sources": []
+  },
+  {
+   "livre": "joel",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Le culte rendu chaque jour à Dieu est la vie du peuple : en être privé est le premier des malheurs.",
+   "apres": "L’offrande de céréales et la libation de vin accompagnaient l’agneau offert au Temple chaque matin et chaque soir : c’était “l’holocauste perpétuel”, le rendez-vous où Dieu promettait : “là, je vous rencontrerai” (Exode 29:42). Le fléau fait cesser ce rendez-vous, et les prêtres en prennent le deuil avant même le deuil de la terre (Joël 1:10). L’Église vit de la même rencontre, dans l’eucharistie, que le concile Vatican II appelle « source et sommet de toute la vie chrétienne » (Lumen gentium, n° 11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (LG 11)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "La pénitence se vit aussi en peuple : toute l’Église jeûne et prie ensemble.",
+   "apres": "Le jeûne est proclamé pour tous, des anciens à tous les habitants du pays, et la supplication monte d’une seule assemblée, dans la maison du Seigneur. Le péché a frappé tout le peuple, et c’est tout le peuple qui revient à Dieu. L’Église garde ce jeûne commun : le Catéchisme nomme comme temps forts de sa pénitence « le temps du carême, chaque vendredi en mémoire de la mort du Seigneur » (n° 1438). Le chrétien qui fait pénitence en ces jours la fait avec toute l’Église.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM (CEC 1438)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "Le « jour du Seigneur » annoncé par les prophètes est, pour le Nouveau Testament, le jour du retour du Christ.",
+   "apres": "Joël parle cinq fois du “jour du Seigneur”, le jour où Dieu vient en personne juger et sauver ; le fléau des sauterelles en donne ici un avant-goût. Les apôtres reprennent l’expression pour le retour du Christ : “le jour du Seigneur vient comme un voleur dans la nuit” (1 Thessaloniciens 5:2). Le Seigneur qui vient, c’est Jésus, et l’Église le confesse dans le Credo : « Il reviendra dans la gloire, pour juger les vivants et les morts ».",
+   "raison": "",
+   "sources": [
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html (Symbole de Nicée-Constantinople, texte liturgique)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "Personne ne tient par ses propres forces devant le jugement de Dieu : seul le pardon fait tenir.",
+   "apres": "Aucun homme ne tient par ses seules forces devant le jugement de Dieu, et la question du prophète reste sans réponse humaine. Le psalmiste la pose dans les mêmes termes et donne la réponse : “Si tu retiens les fautes, Seigneur, Seigneur, qui subsistera ? Mais auprès de toi se trouve le pardon” (Psaumes 130:3-4). Joël l’apporte au verset suivant, où Dieu lui-même appelle : “revenez à moi” (Joël 2:12). Celui qui tient au jour du Seigneur est le pécheur pardonné.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "2:12",
+   "action": "reecrire",
+   "idee": "La conversion est un retour vers Dieu, et c’est Dieu qui appelle le premier.",
+   "apres": "“Revenez” traduit l’hébreu *shuv*, « faire demi-tour », « retourner » : se convertir, c’est revenir vers quelqu’un. L’appel vient de Dieu, et il dit “maintenant encore”, alors même que son jour approche. Le Catéchisme le rappelle : la conversion est d’abord l’œuvre de la grâce de Dieu, qui fait revenir nos cœurs vers lui (n° 1432). L’Église lit ce passage le mercredi des Cendres, au premier jour du Carême.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7725.htm (shub : revenir, se détourner, se repentir)",
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1432)",
+    "https://www.vaticannews.va/fr/evangile-du-jour/2026/02/18.html (mercredi des Cendres, 1re lecture Jl 2,12-18)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "2:13",
+   "action": "reecrire",
+   "idee": "La pénitence vaut par la conversion du cœur, et elle s’appuie sur la miséricorde de Dieu.",
+   "apres": "Déchirer ses vêtements était le geste du deuil et du repentir. Dieu demande un cœur déchiré, c’est-à-dire le regret du péché. Le Catéchisme renvoie à ce verset : l’appel à la conversion vise d’abord le cœur, et sans cette conversion intérieure les œuvres de pénitence restent vaines (n° 1430). Le pécheur ose revenir parce que Dieu s’est fait connaître ainsi à Moïse : “Dieu plein de tendresse et de bienveillance, lent à la colère” (Exode 34:6).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1430, renvoi à Jl 2,12-13)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "Le prêtre intercède pour le peuple qui a péché ; le Christ, grand prêtre, le fait pour toujours.",
+   "apres": "Les prêtres se tiennent entre le portique du Temple et l’autel, au lieu même de leur service, et ils pleurent pour un peuple qui a péché. Leur prière est devenue celle de l’Église en Carême, dans le chant *Parce, Domine*, « Épargne, Seigneur, épargne ton peuple ». La lettre aux Hébreux dit du prêtre qu’il est “établi en faveur des hommes dans le service de Dieu” (Hébreux 5:1). Le Christ accomplit ce service pour toujours, lui qui est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25).",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parce_Domine (chant de Carême tiré de Joël 2:17)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "2:19",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le blé, le vin et l’huile sont la bénédiction ordinaire de l’alliance ; leur lecture sacramentelle n’est pas appuyée par le texte, et la réponse de Dieu à la prière est déjà au verset 18.",
+   "sources": []
+  },
+  {
+   "livre": "joel",
+   "ref": "2:21",
+   "action": "reecrire",
+   "idee": "La création elle-même aura part au salut que Dieu donne à l’homme.",
+   "apres": "Dieu adresse la parole à la terre elle-même, ravagée par le fléau, puis aux bêtes des champs (Joël 2:22) : la création a souffert avec le peuple, elle se réjouira avec lui. Paul l’annonce pour la fin des temps : la création “sera libérée de l’esclavage de la corruption, pour entrer dans la glorieuse liberté des enfants de Dieu” (Romains 8:21). Le Catéchisme parle de « la profonde communauté de destin du monde matériel et de l’homme » (n° 1046).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2L.HTM (CEC 1046, renvoi à Rm 8,19-23)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "2:23",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note expliquait le double sens de l’hébreu môreh (pluie d’automne, maître) : explication de texte, sans point de foi propre au verset ; le don de l’Esprit est porté par Joël 3:1.",
+   "sources": []
+  },
+  {
+   "livre": "joel",
+   "ref": "2:25",
+   "action": "reecrire",
+   "idee": "Dieu répare par pure miséricorde ce que le péché a fait perdre.",
+   "apres": "“Je vous dédommagerai” traduit l’hébreu *shillem*, le verbe que la Loi emploie pour celui qui doit réparer un dommage qu’il a causé : “celui qui a allumé le feu paiera le dommage” (Exode 22:5). Dieu se l’applique à lui-même, alors que le fléau était un châtiment juste, envoyé par lui : “ma grande armée que j’avais envoyée contre vous”. Rien ne l’oblige à rendre ces années perdues. Il les rend par miséricorde, et sa grâce répare jusqu’aux pertes que le péché a causées.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/joel/2-25.htm (wə·šil·lam·tî, Strong 7999)",
+    "https://biblehub.com/interlinear/exodus/22-6.htm (šal·lêm yə·šal·lêm, Strong 7999 ; Ex 22,5 dans la numérotation hébraïque)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "À la Pentecôte, l’Esprit Saint est répandu sur tout le peuple de Dieu, et tous les baptisés ont part à la mission prophétique du Christ.",
+   "apres": "Pierre cite ce verset le jour de la Pentecôte pour expliquer ce que voit la foule : “c’est ce qu’avait annoncé le prophète Joël” (Actes 2:16). L’Esprit, qui reposait jusque-là sur quelques prophètes, est répandu “sur tout être de chair”, fils et filles, jeunes et anciens, et jusque sur “les serviteurs et les servantes” (Joël 3:2). Tous les baptisés le reçoivent, et le Catéchisme enseigne que « le Peuple saint de Dieu participe aussi à la fonction prophétique du Christ » (n° 785).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 785)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "3:4",
+   "action": "reecrire",
+   "idee": "Avec la venue du Christ et le don de l’Esprit, les derniers temps ont commencé.",
+   "apres": "Pierre cite aussi ce verset à la Pentecôte, et il ouvre la prophétie par les mots “dans les derniers jours” (Actes 2:17). Le don de l’Esprit montre que le jour du Seigneur s’est mis en marche : depuis la venue du Christ, l’histoire est entrée dans son dernier temps. Le Catéchisme l’enseigne : depuis l’Ascension, « le dessein de Dieu est entré dans son accomplissement », et nous sommes déjà à la dernière heure (n° 670). Les signes du ciel annoncent un jour dont l’heure reste cachée.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 670)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Le Nouveau Testament applique à Jésus le nom de « Seigneur » qu’on invoque pour être sauvé : il est Dieu.",
+   "apres": "Ici, “le Seigneur” rend le nom propre du Dieu d’Israël. Paul applique pourtant le verset à Jésus : “Si, de ta bouche, tu confesses que Jésus est Seigneur… tu seras sauvé”, car “quiconque invoquera le nom du Seigneur sera sauvé” (Romains 10:9.13). Invoquer Jésus, c’est invoquer Dieu. Le Catéchisme rappelle que la Bible grecque rendait le nom divin par « Seigneur », et qu’en donnant ce titre à Jésus, l’Église le reconnaît comme Dieu lui-même (n° 446).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 446-449)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "4:3",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La condamnation de la vente des personnes est portée par Amos 2:6, qui en fait l’objet de sa note ; ici la note répétait l’idée.",
+   "sources": []
+  },
+  {
+   "livre": "joel",
+   "ref": "4:9",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Appel ironique aux armes adressé aux nations : le verset ne porte pas de point de foi qui lui soit propre, et la note se bornait à écarter un contresens.",
+   "sources": []
+  },
+  {
+   "livre": "joel",
+   "ref": "4:10",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le retournement de l’image d’Isaïe 2:4 relève de l’explication de texte ; la paix messianique a sa place sous Isaïe 2:4, et la note glissait vers un exposé général sur le combat spirituel.",
+   "sources": []
+  },
+  {
+   "livre": "joel",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "Dieu juge toutes les nations, et il a remis ce jugement au Fils.",
+   "apres": "“Josaphat” signifie en hébreu « le Seigneur a jugé » : le nom de la vallée dit ce qui s’y passe. Toutes les nations y comparaissent, et c’est Dieu lui-même qui siège. Jésus révèle qui tient ce siège : “Le Père ne juge personne : il a remis au Fils le jugement tout entier” (Jean 5:22). Le Catéchisme ajoute que le Christ détient ce droit « en tant que Rédempteur du monde » et qu’il l’a acquis par sa croix (n° 679).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3092.htm (Yehoshaphat, « the LORD has judged »)",
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 679)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "4:13",
+   "action": "reecrire",
+   "idee": "Dieu laisse le temps de la croissance, puis vient la moisson du jugement, à l’heure qu’il a fixée.",
+   "apres": "La faucille et le pressoir disent le jugement : quand le mal est mûr, Dieu y met un terme. Jésus reprend ces mots pour le Royaume : la semence pousse sans qu’on sache comment, et “dès que le fruit est mûr, il y met aussitôt la faucille” (Marc 4:29). Il en donne le sens : “la moisson, c’est la fin du monde” (Matthieu 13:39). Jusque-là, Dieu laisse le temps de la croissance, et la moisson vient à l’heure qu’il a fixée.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "4:14",
+   "action": "reecrire",
+   "idee": "Au jugement dernier, Dieu prononce par son Fils sa parole définitive sur toute l’histoire.",
+   "apres": "Le mot traduit par “Décision”, l’hébreu *ḥaruts*, veut dire « tranché », « entaillé », et désigne aussi le traîneau à battre le grain. Dans cette vallée, Dieu tranche, et son verdict tombe sur les foules des nations. Le Catéchisme dit du jugement dernier que Dieu, par son Fils Jésus-Christ, y prononcera « sa parole définitive sur toute l’histoire » (n° 1040). Ce jour-là, ajoute-t-il, « nous connaîtrons le sens ultime de toute l’œuvre de la création ».",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/joel/3-14.htm (he·ḥā·rūṣ, Strong 2742 : incised, threshing-sledge, determination)",
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM (CEC 1040)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "4:17",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La demeure de Dieu en Sion est l’idée de Joël 4:21, dernier verset du livre, qui la porte mieux ; la note sur la sainteté de l’Église restait générale.",
+   "sources": []
+  },
+  {
+   "livre": "joel",
+   "ref": "4:18",
+   "action": "reecrire",
+   "idee": "La source qui jaillit de la maison de Dieu annonce l’Esprit Saint, l’eau vive qui jaillit du Christ crucifié.",
+   "apres": "Une source jaillit de la maison du Seigneur, comme l’eau qu’Ézéchiel voit sortir “de sous le seuil du Temple” (Ézéchiel 47:1). Jésus appelle son corps un sanctuaire (Jean 2:21), et de son côté ouvert sur la croix “il en sortit du sang et de l’eau” (Jean 19:34). Le Catéchisme reconnaît dans cette eau l’Esprit Saint, « l’Eau vive qui jaillit du Christ crucifié » comme de sa source (n° 694). Le Temple d’où coule la vie, c’est le Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM (CEC 694)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "joel",
+   "ref": "4:21",
+   "action": "reecrire",
+   "idee": "Dieu vient habiter au milieu de son peuple, et il le fait en son Fils fait chair.",
+   "apres": "Le livre s’achève sur ces mots : “le Seigneur habitera en Sion”. Le verbe hébreu *shakan*, « demeurer », a donné le nom de la tente où Dieu résidait au désert, le *mishkan*, la Demeure. Jean emploie la même image pour l’Incarnation : le Verbe “a dressé sa tente parmi nous” (Jean 1:14). L’Apocalypse en montre le terme : “Voici la Demeure de Dieu avec les hommes !” (Apocalypse 21:3). La promesse de Joël s’accomplit en Jésus, Dieu venu habiter avec les hommes.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/joel/3-21.htm (šō·ḵên, Strong 7931)",
+    "https://biblehub.com/hebrew/4908.htm (mishkan, de shakan)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "1:1",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Titre du livre ; la note générale sur l’inspiration conviendrait à tout livre prophétique, et l’appel d’Amos, berger, est porté par Amos 7:15.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Dieu juge aussi les peuples qui n’ont pas reçu la Loi, d’après la loi naturelle inscrite dans leur cœur.",
+   "apres": "Amos commence par des peuples qui n’ont jamais reçu la Loi de Moïse : Damas, Gaza, Tyr, Édom, Ammon, Moab. Dieu les juge pourtant pour leur cruauté, car ils savaient que c’était mal. Paul l’explique : chez les païens, “l’œuvre voulue par la Loi est inscrite dans leur cœur, leur conscience en rendant témoignage” (Romains 2:15). L’Église appelle cela la loi naturelle : « présente dans le cœur de chaque homme et établie par la raison », elle vaut pour tous (Catéchisme, n° 1956).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6O.HTM (CEC 1956)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "La vie de l’enfant à naître compte devant Dieu et doit être protégée dès la conception.",
+   "apres": "Parmi tous les crimes de guerre, Dieu nomme celui-ci : tuer des femmes enceintes, et avec elles les enfants qu’elles portaient, pour gagner du terrain. L’enfant à naître compte devant lui, comme il le dit à Jérémie : “Avant de te former dans le ventre de ta mère, je te connaissais” (Jérémie 1:5). L’Église en tire son enseignement : « La vie humaine doit être respectée et protégée de manière absolue depuis le moment de la conception » (Catéchisme, n° 2270).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM (CEC 2270)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "2:1",
+   "action": "reecrire",
+   "idee": "Le corps d’un défunt, même ennemi, appelle le respect, dans l’espérance de la résurrection.",
+   "apres": "Le crime de Moab ne touche pas Israël : il vise le roi d’Édom, un ennemi, et un mort. Dieu le condamne quand même, car outrager un cadavre, c’est outrager la personne. L’Église le demande pour tous : « Les corps des défunts doivent être traités avec respect et charité dans la foi et l’espérance de la résurrection » (Catéchisme, n° 2300). Le corps d’un ennemi est lui aussi appelé à ressusciter.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM (CEC 2300)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "2:6",
+   "action": "reecrire",
+   "idee": "Une personne ne se vend pas : sa dignité n’a pas de prix.",
+   "apres": "Israël est jugé à son tour, et son premier crime est de vendre des hommes : le juste contre de l’argent, le pauvre pour le prix d’une paire de sandales. Une personne devient une marchandise. Le Catéchisme condamne tout ce qui conduit à asservir des êtres humains, à les acheter, à les vendre ou à les échanger comme des marchandises, au mépris de leur dignité (n° 2414). Le pauvre a une valeur qu’aucun prix ne mesure, parce que Dieu l’a créé à son image.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM (CEC 2414)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "2:11",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Les prophètes et les nazirs suscités par Dieu sont repris par la note d’Amos 2:12, qui porte l’idée avec le détail propre du verset ; l’envoi des prophètes par Dieu est porté par Amos 3:7 et 7:15.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "2:12",
+   "action": "reecrire",
+   "idee": "Dieu met à part des personnes consacrées pour son peuple ; les détourner de leur consécration, c’est refuser son don.",
+   "apres": "Le nazir, en hébreu « consacré », « mis à part », s’était voué au Seigneur et s’abstenait de vin (Nombres 6:2-3). Jean-Baptiste vivra ainsi, lui qui “ne boira ni vin ni boisson forte” (Luc 1:15). Ces consacrés et ces prophètes, Dieu les avait suscités pour son peuple (Amos 2:11). Les faire boire ou les faire taire, c’est refuser ce que Dieu donne.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/5139.htm (nazir : consacré, mis à part)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "L’élection rend responsable : à qui Dieu a beaucoup donné, il demande beaucoup.",
+   "apres": "Quand Dieu dit “je vous ai connus”, le verbe désigne un choix plein d’intimité : il a choisi Israël entre toutes les familles de la terre. Le prophète en tire une conclusion inattendue : parce que Dieu l’a choisi, il lui demandera compte de toutes ses fautes. Jésus pose la même règle devant ses disciples : “À qui l’on a beaucoup donné, on demandera beaucoup” (Luc 12:48). Le baptisé, qui a reçu la grâce, est tenu par ce qu’il a reçu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "3:6",
+   "action": "reecrire",
+   "idee": "Rien n’échappe à la providence de Dieu, et pourtant il n’est jamais l’auteur du péché.",
+   "apres": "Le “malheur” dont parle Amos est la calamité qui frappe une ville, la guerre ou la famine. Le prophète refuse d’y voir un hasard, car rien n’échappe à Dieu ; Isaïe dit de même : “je fais le bonheur et je crée le malheur” (Isaïe 45:7). L’Église précise : Dieu « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral », le péché. Il le permet, en respectant la liberté de ses créatures, et il sait en tirer un bien (Catéchisme, n° 311).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 311)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "3:7",
+   "action": "reecrire",
+   "idee": "Dieu fait de ceux qu’il envoie ses amis, en leur confiant son dessein.",
+   "apres": "Le mot traduit par “secret”, l’hébreu *sod*, désigne le conseil intime, la confidence qu’on fait à un proche. Dieu admet ses prophètes dans son conseil. Jésus va plus loin avec ses disciples : “je vous appelle mes amis, car tout ce que j’ai entendu de mon Père, je vous l’ai fait connaître” (Jean 15:15). Le concile Vatican II le dit de toute la Révélation : Dieu, dans son amour, s’adresse aux hommes « comme à des amis » (Dei Verbum, n° 2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/amos/3-7.htm (sod, Strong 5475 : council, intimacy, secret)",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (DV 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "3:8",
+   "action": "reecrire",
+   "idee": "Celui à qui Dieu a parlé ne peut plus garder sa parole pour lui.",
+   "apres": "Le rugissement du lion fait trembler sans qu’on l’ait décidé, et la parole de Dieu oblige de même celui qui l’a entendue à la redire. Jérémie avoue cette contrainte : quand il voulait se taire, “il y avait en mon cœur comme un feu dévorant” (Jérémie 20:9). Pierre et Jean répondent aux chefs du peuple qui leur interdisent de parler de Jésus : “il nous est impossible de taire ce que nous avons vu et entendu” (Actes 4:20). Recevoir la parole de Dieu, c’est être envoyé la dire.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "3:12",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Explication de la coutume du berger (Exode 22:12) : la note restait une explication de texte ; l’idée du reste sauvé par la miséricorde est portée par Amos 5:15.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "4:1",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le luxe payé par l’oppression des pauvres est repris par Amos 6:6 (indifférence des notables) ; deux notes voisines redisaient la même idée.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "Dieu se sert des épreuves pour appeler son peuple à revenir à lui.",
+   "apres": "Le refrain revient cinq fois dans ce chapitre, après la famine, la sécheresse, les récoltes perdues, la peste et la ruine : “vous n’êtes pas revenus à moi”. Chaque épreuve était un appel, et Dieu en attendait un retour. L’Apocalypse décrit le même refus devant les fléaux de la fin : les hommes “ne se convertirent pas pour autant” (Apocalypse 9:20). Dieu parle par les événements pour appeler à la conversion, et l’homme reste libre de ne pas répondre.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "Chaque homme rencontrera son Dieu, et il doit s’y préparer dès maintenant.",
+   "apres": "Après cinq appels restés sans réponse, Dieu annonce une rencontre : “prépare-toi à rencontrer ton Dieu”. Chaque homme rencontrera Dieu. Le Catéchisme enseigne que chacun reçoit, dès sa mort, sa rétribution éternelle, dans un jugement particulier qui réfère sa vie au Christ (n° 1022). Jésus donne la même consigne à ses disciples : “Tenez-vous donc prêts, vous aussi” (Matthieu 24:44).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2G.HTM (CEC 1022)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "5:4",
+   "action": "reecrire",
+   "idee": "C’est Dieu lui-même qu’il faut chercher, et lui seul donne la vie.",
+   "apres": "Le verset suivant précise l’appel : “Ne cherchez pas Béthel, ne venez pas à Guilgal” (Amos 5:5). Ces sanctuaires étaient fréquentés, on y offrait des sacrifices chaque matin (Amos 4:4), et Dieu les écarte : on peut fréquenter les lieux saints sans le chercher, lui. La vie promise vient de Dieu lui-même, que les rites ne remplacent pas. Jésus le dit dans sa prière : “la vie éternelle, c’est qu’ils te connaissent, toi le seul vrai Dieu” (Jean 17:3).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "5:8",
+   "action": "reecrire",
+   "idee": "Le Dieu qui parle par les prophètes est le Créateur de tout, et la raison peut le connaître par ses œuvres.",
+   "apres": "Les étoiles que chacun voit la nuit, les Pléiades et Orion, sont des œuvres de Dieu, comme le jour, la nuit et la mer. Le Dieu qui parle par Amos a fait le ciel, et le monde entier lui appartient. L’Église enseigne, avec le premier concile du Vatican, que Dieu, « principe et fin de toutes choses », peut être connu avec certitude par la lumière naturelle de la raison, à partir des choses créées (Catéchisme, n° 36). Le prophète conclut : “le Seigneur est son nom”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PC.HTM (CEC 36, citant Vatican I, DS 3004)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "5:12",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La corruption des juges est un thème que reprennent Amos 5:15 et 5:24 ; la note restait un exposé général sur le septième commandement.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "5:13",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le verset décrit un temps mauvais sans enseigner de point de foi ; la note devait elle-même préciser qu’il ne fallait pas en faire une règle.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "5:15",
+   "action": "reecrire",
+   "idee": "Dieu sauve un reste, par grâce, parmi ceux qui reviennent au bien.",
+   "apres": "Haïr le mal, aimer le bien, rendre la justice : c’est le retour qu’Amos demande. Il n’en promet pas pour autant le salut, il dit “peut-être”. La pitié de Dieu reste un don, et il l’accordera à un “reste”, une part du peuple épargnée. Paul voit ce reste dans les croyants de son temps : “il subsiste un reste, choisi par grâce” (Romains 11:5). Le salut se reçoit de la miséricorde de Dieu, et celui qui se convertit peut tout en espérer.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "5:18",
+   "action": "reecrire",
+   "idee": "Attendre le salut sans se convertir, c’est la présomption.",
+   "apres": "Israël attendait le jour du Seigneur comme sa victoire sur les nations, sûr d’être du bon côté. Amos retourne l’attente : pour un peuple qui vit dans l’injustice, ce jour sera “ténèbres, et non lumière”. L’Église nomme ce péché la présomption : compter sur la miséricorde de Dieu en espérant le pardon sans se convertir (Catéchisme, n° 2092). L’attente du retour du Christ est une espérance pour celui qui se laisse convertir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM (CEC 2092)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "5:21",
+   "action": "reecrire",
+   "idee": "Le culte n’est agréé que s’il exprime le don du cœur et rejoint l’amour du prochain.",
+   "apres": "Ces fêtes, Dieu les avait lui-même prescrites, et il dit pourtant qu’il les hait, parce qu’un peuple qui écrase les pauvres les célèbre. Le Catéchisme renvoie à ce passage : le sacrifice extérieur doit exprimer le sacrifice spirituel, et les prophètes ont dénoncé les sacrifices offerts sans participation intérieure ou sans amour du prochain (n° 2100). Le culte que Dieu agrée passe par le cœur et rejoint le frère.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM (CEC 2100, renvoi à Am 5,21-25)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "5:24",
+   "action": "reecrire",
+   "idee": "La justice est une volonté constante de rendre à chacun ce qui lui est dû.",
+   "apres": "Le torrent que décrit Amos est *eitan* en hébreu, « qui ne tarit pas », un cours d’eau qui coule en toute saison. Dieu demande une justice de ce genre, qui ne s’arrête jamais. Le Catéchisme la définit comme « la constante et ferme volonté de donner à Dieu et au prochain ce qui leur est dû » (n° 1807). Après les fêtes qu’il refuse (Amos 5:21), voilà le culte que Dieu attend.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/amos/5-24.htm (’ê·ṯān, Strong 386 : ever-flowing, perennial)",
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM (CEC 1807)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "5:25",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La citation d’Amos par Étienne (Actes 7:42-43) relève de l’explication de texte ; l’idée du culte sans le cœur est portée par Amos 5:21.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "6:1",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La fausse sécurité de ceux qui comptent sur leur appartenance au peuple de Dieu est l’idée d’Amos 5:18 (présomption), qui la porte mieux.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "L’indifférence aux souffrances de ses frères est un péché.",
+   "apres": "Le reproche porte sur la fin du verset : ces notables “ne s’affligent pas de la ruine de Joseph”. Leur péché est l’indifférence. Jésus en fait le cœur d’une parabole : le riche qui “faisait chaque jour brillante fête” laisse le pauvre Lazare, couvert d’ulcères, gisant à sa porte (Luc 16:19-20). Le pape François a dénoncé ce même mal dans notre monde : « on a développé une mondialisation de l’indifférence » (Evangelii gaudium, n° 54).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/francesco/fr/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html (EG 54)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "6:10",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Verset obscur sur la peur de prononcer le nom du Seigneur ; la note reposait sur une interprétation incertaine, sans point de foi propre et sûr.",
+   "sources": []
+  },
+  {
+   "livre": "amos",
+   "ref": "6:13",
+   "action": "reecrire",
+   "idee": "S’attribuer sa réussite à soi-même ferme le cœur à Dieu, de qui tout est reçu.",
+   "apres": "Le verset joue sur deux noms de villes : Lo-Debar, qui sonne en hébreu comme « rien », et Qarnaïm, « les cornes », image de la force. Israël se glorifie de victoires qu’il croit devoir à lui-même. Moïse l’avait mis en garde : “Ne va pas dire en ton cœur : « C’est ma force et la vigueur de ma main qui m’ont valu cette grande richesse. »” (Deutéronome 8:17). Paul pose la question à tout croyant : “Qu’as-tu que tu n’aies reçu ?” (1 Corinthiens 4:7).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/amos/6-13.htm (lə·lō ḏā·ḇār, Lo-Debar ; qar·nā·yim, Strong 7161 : corne, force)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "7:2",
+   "action": "reecrire",
+   "idee": "L’intercession s’appuie sur la miséricorde de Dieu, et non sur les mérites de ceux pour qui l’on prie.",
+   "apres": "Amos sait que le peuple a péché, et il ne plaide pas son innocence. Il avance un seul argument, la faiblesse de Jacob : “Il est si petit !” Il s’adresse ainsi à la pitié de Dieu pour ce qui est fragile. Le Catéchisme le dit de toute intercession : c’est « une prière de demande qui nous conforme de près à la prière de Jésus », l’unique intercesseur auprès du Père en faveur de tous les hommes, et des pécheurs en particulier (n° 2634).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM (CEC 2634)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "7:3",
+   "action": "reecrire",
+   "idee": "Dieu a voulu que la prière compte réellement dans son gouvernement du monde.",
+   "apres": "“Alors le Seigneur y renonça” : l’Écriture parle de Dieu comme d’un homme qui change d’avis, et pourtant Dieu ne change pas. Saint Thomas d’Aquin l’explique : nous ne prions pas pour changer ce que Dieu a disposé, mais pour obtenir ce qu’il a disposé d’accorder par nos prières (Somme théologique, II-II, q. 83, a. 2). Dieu a voulu de toute éternité que la prière d’Amos épargne le peuple, et elle a vraiment compté dans son dessein.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3083.htm (II-II, q. 83, a. 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "7:8",
+   "action": "reecrire",
+   "idee": "La Loi de Dieu est la mesure droite à laquelle se juge une vie.",
+   "apres": "Le fil à plomb dit au maçon si un mur est droit. Dieu le pose au milieu de son peuple : sa Loi est la mesure à laquelle se juge la conduite d’Israël, et le mur qui penche est condamné à tomber. Le Catéchisme appelle la loi morale une « œuvre de la Sagesse divine » : elle montre les chemins qui mènent à la béatitude promise et écarte de ceux qui éloignent de Dieu (n° 1950).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6N.HTM (CEC 1950)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "7:13",
+   "action": "reecrire",
+   "idee": "L’annonce de la parole de Dieu ne dépend d’aucun pouvoir politique.",
+   "apres": "Amasias, le prêtre de Béthel (Amos 7:10), fait du sanctuaire une affaire d’État : c’est “un sanctuaire royal”, et la parole de Dieu doit s’y taire si elle déplaît au roi. Les apôtres répondront à un ordre semblable : “Il faut obéir à Dieu plutôt qu’aux hommes” (Actes 5:29). Le concile Vatican II l’enseigne : « La liberté de l’Église est un principe fondamental dans les relations de l’Église avec les pouvoirs publics » (Dignitatis humanae, n° 13).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_fr.html (DH 13)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "7:15",
+   "action": "reecrire",
+   "idee": "Toute vocation naît de l’initiative de Dieu.",
+   "apres": "Amos vient de le dire : “Je n’étais pas prophète, ni fils de prophète ; j’étais berger” (Amos 7:14). Personne ne l’a formé ni nommé, le Seigneur l’a pris derrière son troupeau. Toute vocation commence ainsi, par l’appel de Dieu. Jésus le dit aux Douze : “Ce n’est pas vous qui m’avez choisi ; c’est moi qui vous ai choisis” (Jean 15:16). L’Église lit ce récit le quinzième dimanche du temps ordinaire, année B, avec l’Évangile de l’envoi des Douze en mission (Marc 6:7-13).",
+   "raison": "",
+   "sources": [
+    "https://www.educationdelafoi.ulaval.ca/wp-content/uploads/Annee-B_Ord_15e-dim.pdf (15e dimanche B : Am 7,12-15 ; Mc 6,7-13)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "8:2",
+   "action": "reecrire",
+   "idee": "Le temps laissé pour se convertir a un terme.",
+   "apres": "La vision repose sur un jeu de mots hébreu : la corbeille de fruits mûrs de la fin de l’été, *qayits*, annonce “la fin”, *qets*. Deux fois, la prière d’Amos avait obtenu un sursis (Amos 7:3.6) ; le temps de la patience arrive maintenant à son terme. Le temps laissé à chacun pour se convertir a lui aussi une limite, et Paul presse les chrétiens de ne pas le laisser passer : “Le voici maintenant, le temps favorable ; le voici, le jour du salut” (2 Corinthiens 6:2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/amos/8-2.htm (qā·yiṣ, Strong 7019 ; haq·qêṣ, Strong 7093)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "8:5",
+   "action": "reecrire",
+   "idee": "Le jour du repos libère l’homme de l’esclavage du gain.",
+   "apres": "Ces marchands observent le sabbat, mais en comptant les heures : le repos les empêche de vendre, et ils ont hâte de reprendre leurs balances truquées. Le Catéchisme dit du sabbat : « C’est un jour de protestation contre les servitudes du travail et le culte de l’argent » (n° 2172). Le dimanche garde ce sens pour les chrétiens : un jour rendu à Dieu, où le gain cesse de commander.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7I.HTM (CEC 2172)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "8:9",
+   "action": "reecrire",
+   "idee": "Le soleil obscurci en plein midi annonce les ténèbres de la mort du Christ.",
+   "apres": "Le soleil qui se couche à midi annonce un deuil, “comme celui d’un fils unique”, dit le verset suivant (Amos 8:10). Saint Irénée de Lyon, au IIe siècle, lit dans ces deux versets l’annonce de l’obscurcissement du soleil à la crucifixion (Contre les hérésies, IV, 33, 12). L’Évangile le rapporte : “À partir de la sixième heure, les ténèbres couvrirent toute la terre” (Matthieu 27:45), et la sixième heure est midi. Le deuil annoncé par Amos est celui du Fils unique.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103433.htm (Irénée, Adv. Haer. IV, 33, 12, citant Am 8,9-10)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "8:11",
+   "action": "reecrire",
+   "idee": "La parole de Dieu est une nourriture, et en être privé est la vraie famine.",
+   "apres": "Le pire châtiment annoncé par Amos est une famine de la parole : Dieu se tait. Jésus le dit au tentateur : “L’homme ne vit pas de pain seul, mais de toute parole qui sort de la bouche de Dieu” (Matthieu 4:4). Le concile Vatican II enseigne que l’Église vénère les Écritures comme le Corps même du Seigneur, et qu’elle offre aux fidèles le pain de vie à la table de la Parole comme à celle du Corps du Christ (Dei Verbum, n° 21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (DV 21)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "9:7",
+   "action": "reecrire",
+   "idee": "La providence de Dieu et son dessein de salut s’étendent à tous les peuples.",
+   "apres": "Israël pensait que l’Exode faisait de lui le seul peuple dont Dieu prenne soin. Dieu répond qu’il a conduit aussi les Philistins et les Araméens dans leurs migrations, et que les lointains Éthiopiens comptent pour lui. Le concile Vatican II enseigne que tous les peuples ont une seule origine et « une seule fin dernière, Dieu, dont la providence, les témoignages de bonté et les desseins de salut s’étendent à tous » (Nostra aetate, n° 1). L’élection d’Israël servait ce salut offert à toutes les nations.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html (NA 1)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "9:9",
+   "action": "reecrire",
+   "idee": "Dieu permet l’épreuve qui trie, et il garde les siens sans en perdre un seul.",
+   "apres": "Le crible secoue le grain pour le trier, et Dieu promet qu’aucun “bon grain” ne tombera à terre : l’exil purifiera son peuple sans perdre un seul de ceux qui sont à lui. Jésus reprend l’image la veille de sa Passion : “Satan vous a réclamés pour vous passer au crible comme le blé. Mais moi, j’ai prié pour toi, afin que ta foi ne défaille pas” (Luc 22:31-32). L’épreuve secoue les disciples, et la prière du Christ garde leur foi.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "9:11",
+   "action": "reecrire",
+   "idee": "Le Christ relève la maison de David et y fait entrer toutes les nations.",
+   "apres": "Au concile de Jérusalem, l’apôtre Jacques cite ce verset pour régler une question : faut-il imposer la Loi de Moïse aux païens qui croient au Christ ? Il y lit l’annonce de leur entrée dans le peuple de Dieu : Dieu rebâtit la hutte de David “afin que le reste des hommes cherche le Seigneur, ainsi que toutes les nations” (Actes 15:17). Le royaume de David, relevé en Jésus, s’ouvre à tous les peuples.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "amos",
+   "ref": "9:15",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Promesse finale de restauration : l’idée est portée par Amos 9:11, plus précise ; la note restait générale.",
+   "sources": []
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:1",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Titre du livre ; la note sur la brièveté du livre et l’inspiration des prophètes ne porte pas de point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "L’orgueil consiste à se croire hors d’atteinte, sans besoin de Dieu, et Dieu le renverse.",
+   "apres": "Édom habitait des montagnes escarpées, et sa sécurité lui montait à la tête : “Qui me fera tomber à terre ?” L’orgueil consiste à se croire hors d’atteinte, sans besoin de Dieu. Dieu répond au verset suivant : “de là je te ferais tomber” (Abdias 1:4). Pierre rappelle la même loi : “Dieu résiste aux orgueilleux, mais aux humbles il donne sa grâce” (1 Pierre 5:5). Le Catéchisme met l’orgueil en tête des péchés capitaux, ceux qui en engendrent d’autres (n° 1866).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (CEC 1866)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:7",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La trahison par ceux qui partagent le pain a sa place sous Psaumes 41:10, que Jésus cite ; le rapprochement avec Judas était étranger au verset.",
+   "sources": []
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:10",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La fraternité blessée d’Édom et de Jacob est reprise dans la note d’Abdias 1:12 (« ton frère ») ; la note restait un exposé général sur la solidarité.",
+   "sources": []
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:11",
+   "action": "reecrire",
+   "idee": "On porte une part du péché d’autrui quand on le laisse faire alors qu’on devait l’empêcher.",
+   "apres": "Au jour du pillage de Jérusalem, Édom se tenait à l’écart, et Dieu le juge pourtant “comme l’un d’eux”. Regarder faire le mal qu’on devrait empêcher, c’est y prendre part. Le Catéchisme compte parmi les façons de coopérer au péché des autres le fait de ne pas les en empêcher « quand on y est tenu » (n° 1868). Au début de la messe, chacun avoue avoir péché « par action et par omission ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (CEC 1868)",
+    "https://dioceseparis.fr/nouvelle-traduction-francaise-du.html (Confiteor)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "Se réjouir du malheur d’un frère est un péché du cœur, fruit de l’envie.",
+   "apres": "Le verset dit “ton frère” : Édom descend d’Ésaü, le frère de Jacob. Se réjouir de son malheur est déjà un péché, même sans rien faire contre lui. Le Catéchisme range parmi les fruits de l’envie, avec saint Grégoire le Grand, « la joie causée par le malheur du prochain » (n° 2539). La charité fait l’inverse, dit Paul : “elle ne se réjouit pas de l’injustice, mais elle trouve sa joie dans la vérité” (1 Corinthiens 13:6).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8P.HTM (CEC 2539)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "Dieu jugera chacun selon ce qu’il a fait aux autres, et la miséricorde donnée prépare celle qu’on recevra.",
+   "apres": "La règle est posée : “comme tu as fait, il te sera fait”, et le jugement de Dieu rend à chacun ce qu’il a fait aux autres. Jésus reprend cette règle pour ses disciples : “c’est avec la mesure dont vous mesurez qu’on mesurera pour vous” (Matthieu 7:2). Jacques en tire la conséquence : “le jugement est sans miséricorde pour qui n’a pas fait miséricorde ; mais la miséricorde l’emporte sur le jugement” (Jacques 2:13). La miséricorde donnée aux autres prépare celle qu’on recevra.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Le Christ a bu la coupe du jugement que méritaient les pécheurs.",
+   "apres": "Boire la coupe, c’est subir le jugement de Dieu ; Isaïe dit à Jérusalem : “Toi qui as bu de la main du Seigneur la coupe de sa colère” (Isaïe 51:17). Jésus nomme ainsi sa Passion : “Mon Père, s’il est possible, que cette coupe passe loin de moi !” (Matthieu 26:39). Le Catéchisme enseigne qu’à Gethsémani, il l’accepte « des mains du Père » (n° 612). L’innocent boit la coupe que méritaient les pécheurs, et il leur donne à boire celle de la Nouvelle Alliance.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 612)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:17",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Les rescapés de Sion sont repris par Joël 3:5, qui cite ce verset (« comme l’a dit le Seigneur »), et l’idée du reste sauvé par grâce est portée par Amos 5:15.",
+   "sources": []
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:18",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la note se bornait à tempérer la dureté du texte par un exposé général.",
+   "sources": []
+  },
+  {
+   "livre": "abdias",
+   "ref": "1:21",
+   "action": "reecrire",
+   "idee": "L’histoire des peuples va vers le règne de Dieu, que l’Église demande chaque jour.",
+   "apres": "Abdias termine sur ces mots : “la royauté appartiendra au Seigneur”. Toute l’histoire des peuples, avec ses violences, va vers ce règne. L’Apocalypse entend la même proclamation dans le ciel : “La royauté du monde est passée à notre Seigneur et à son Christ, et il régnera pour les siècles des siècles” (Apocalypse 11:15). C’est ce règne que les chrétiens demandent chaque jour en disant : « que ton règne vienne ».",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "L’Église est missionnaire par nature : Dieu veut rejoindre tous les peuples, même les plus éloignés de lui.",
+   "apres": "Dieu envoie un prophète d’Israël à Ninive, la grande ville de l’Assyrie, l’empire qui menaçait son peuple. Il veut que cette ville païenne entende elle aussi un appel. L’Église se reconnaît dans cet envoi : le concile Vatican II enseigne que « par nature, l’Église, durant son pèlerinage sur terre, est missionnaire », car elle tire son origine de la mission du Fils et de celle de l’Esprit Saint (Ad gentes, n° 2). Aucun peuple n’est trop loin pour que Dieu veuille le rejoindre.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_ad-gentes_fr.html (AG 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Le péché est une fuite loin de la face de Dieu, et personne ne peut sortir de sa présence.",
+   "apres": "Jonas fuit “loin du Seigneur”, en hébreu « loin de la face du Seigneur ». Le péché a pris cette forme dès le commencement : Adam et sa femme “se cachèrent du Seigneur Dieu” (Genèse 3:8), Caïn “s’éloigna de la présence du Seigneur” (Genèse 4:16). Personne pourtant ne sort de la présence de Dieu, et le psalmiste le sait : “Où aller, loin de ton Esprit ? Où fuir, loin de ton visage ?” (Psaumes 139:7). La tempête qui suit montre que Dieu poursuit celui qui le fuit.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/jonah/1-3.htm (mil·lip̄·nê, Strong 6440 : de devant la face)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:4",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La providence qui se sert de la tempête est reprise par Jonas 1:3 (Dieu poursuit le fuyard) et Jonas 1:16 (le bien tiré de la fuite) ; la note restait générale.",
+   "sources": []
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Les hommes de toutes les religions cherchent Dieu, et cette quête attend la réponse de Dieu.",
+   "apres": "Pendant que les marins prient, chacun son dieu, le prophète du vrai Dieu dort au fond du navire. Ces païens cherchent pourtant Dieu à leur manière. Le Catéchisme le reconnaît : à travers l’histoire, les hommes ont exprimé leur quête de Dieu par leurs croyances et leurs gestes religieux, « prières, sacrifices, cultes, méditations » (n° 28). Cette recherche attend une réponse, et Dieu la donnera à ces marins par la bouche de Jonas lui-même (Jonas 1:9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA.HTM (CEC 28)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:6",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note sur l’acédie était un exposé général ; le verset ne porte pas de point de foi propre que ne portent déjà Jonas 1:5 et 1:9.",
+   "sources": []
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Le Dieu d’Israël est le seul Dieu, Créateur du ciel, de la mer et de la terre.",
+   "apres": "Jonas confesse le Dieu “qui a fait la mer et la terre ferme”, alors que les marins invoquent chacun le sien. Il dit sans le vouloir pourquoi la tempête obéit : la mer qu’il croyait fuir appartient à son Dieu. C’est la foi que le Credo place en tête : « Je crois en un seul Dieu, le Père tout-puissant, créateur du ciel et de la terre ».",
+   "raison": "",
+   "sources": [
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html (Symbole de Nicée-Constantinople)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "Un seul livré pour que les autres vivent : Jonas coupable annonce le Christ innocent, qui meurt pour tous.",
+   "apres": "Jonas sait qu’il est coupable et accepte d’être jeté à la mer pour que les autres vivent : un seul est livré, et tous sont sauvés. Le Christ accomplit ce geste en innocent. Le grand prêtre Caïphe dit, sans mesurer ses paroles, qu’“il vaut mieux qu’un seul homme meure pour le peuple” (Jean 11:50), et l’évangéliste ajoute qu’il “prophétisa que Jésus allait mourir pour la nation” (Jean 11:51). Jésus l’a dit de lui-même : “il y a ici bien plus que Jonas” (Matthieu 12:41).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:14",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La prière des marins et leur passage au vrai Dieu sont portés par Jonas 1:16 ; la note sur le caractère sacré de la vie restait générale.",
+   "sources": []
+  },
+  {
+   "livre": "jonas",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Dieu tire un bien de l’infidélité même de son prophète : la fuite de Jonas fait connaître le Seigneur à des païens.",
+   "apres": "Au début, les marins criaient chacun vers son dieu (Jonas 1:5) ; à la fin, ils craignent le Seigneur, lui offrent un sacrifice et lui font des vœux. La fuite de Jonas a servi à faire connaître Dieu à des païens. Le Catéchisme enseigne que Dieu, « dans sa providence toute-puissante, peut tirer un bien des conséquences d’un mal » commis par ses créatures (n° 312). La désobéissance du prophète n’a pas arrêté le dessein de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 312)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "2:1",
+   "action": "reecrire",
+   "idee": "Les trois jours de Jonas dans le poisson sont le signe de la mort et de la résurrection du Christ.",
+   "apres": "Jésus donne lui-même le sens de ce verset : “de même que Jonas est resté trois jours et trois nuits dans le ventre du grand poisson, de même le Fils de l’homme restera trois jours et trois nuits au cœur de la terre” (Matthieu 12:40). C’est le seul signe qu’il accepte de donner à ceux qui en réclament (Matthieu 12:39). Jonas sort vivant du poisson, le Christ sort vivant du tombeau, et l’Église le confesse dans le Credo : « Il ressuscita le troisième jour, conformément aux Écritures ».",
+   "raison": "",
+   "sources": [
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html (Symbole de Nicée-Constantinople)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "La prière confiante tient déjà pour accordé ce qu’elle demande à Dieu.",
+   "apres": "Jonas prie au passé : “il m’a répondu”, “tu as entendu ma voix”, alors qu’il est encore dans le ventre du poisson (Jonas 2:2). Il rend grâce avant d’être délivré, parce qu’il sait déjà que Dieu l’a entendu, même “du sein du séjour des morts”. Jésus enseigne cette confiance : “tout ce que vous demandez dans la prière, croyez que vous l’avez déjà reçu, et cela vous sera accordé” (Marc 11:24).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "2:8",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La prière qui monte vers Dieu depuis la détresse est portée par Jonas 2:3 ; la note reprenait une définition générale de la prière.",
+   "sources": []
+  },
+  {
+   "livre": "jonas",
+   "ref": "2:9",
+   "action": "reecrire",
+   "idee": "L’idolâtrie abandonne Dieu, qui est l’amour fidèle de l’homme.",
+   "apres": "Les mots “amour fidèle” traduisent l’hébreu *ḥesed*, la bonté fidèle que Dieu garde envers son peuple. Le verset dit mot à mot que ceux qui s’attachent aux idoles « abandonnent leur *ḥesed* » : Dieu est leur amour fidèle, et ils le quittent. Jérémie fait le même reproche : “ils m’ont abandonné, moi, la source d’eau vive, pour se creuser des citernes, des citernes crevassées” (Jérémie 2:13). L’idolâtrie échange Dieu contre ce qui ne peut rien donner.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/jonah/2-8.htm (ḥas·dām, Strong 2617 ; ya·‘ă·zō·ḇū, Strong 5800 : abandonner)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "Le salut vient du Seigneur, et il porte un nom : Jésus, « Dieu sauve ».",
+   "apres": "“Au Seigneur appartient le salut” : le mot hébreu *yeshu‘ah*, « salut », vient de la même racine que le nom de Jésus, qui veut dire « Dieu sauve » (Catéchisme, n° 430). L’ange l’explique à Joseph : “tu lui donneras le nom de Jésus, car c’est lui qui sauvera son peuple de ses péchés” (Matthieu 1:21). Le salut que Jonas rend au Seigneur porte un nom, et l’Apocalypse le chante : “Le salut appartient à notre Dieu, qui siège sur le trône, et à l’Agneau” (Apocalypse 7:10).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/jonah/2-9.htm (yə·šū·‘ā·ṯāh, Strong 3444)",
+    "https://biblehub.com/hebrew/3444.htm (de yasha‘, Strong 3467)",
+    "https://biblehub.com/hebrew/3091.htm (Yehoshua, de 3068 et 3467)",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 430)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ]
+}

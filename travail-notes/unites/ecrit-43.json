@@ -1,0 +1,814 @@
+{
+ "unite": 43,
+ "decisions": [
+  {
+   "livre": "1-corinthiens",
+   "ref": "16:2",
+   "action": "reecrire",
+   "idee": "Dès l’origine, le don pour les pauvres est lié au rassemblement du dimanche et à l’Eucharistie.",
+   "apres": "Le “premier jour de la semaine” est celui où les chrétiens se réunissaient “pour rompre le pain” (Actes 20:7). Paul y rattache la collecte pour les pauvres de Jérusalem. Le Catéchisme rappelle que, dès le début, les chrétiens apportent à l’Eucharistie, avec le pain et le vin, leurs dons pour ceux qui sont dans le besoin (n° 1351). Au IIe siècle, saint Justin décrit cette quête du dimanche, que celui qui préside distribue aux orphelins, aux veuves et aux malades (Première Apologie, 67).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3V.HTM (CEC 1351)",
+    "https://www.newadvent.org/fathers/0126.htm (Justin, 1 Apol. 67)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "16:13",
+   "action": "reecrire",
+   "idee": "Le courage que Paul demande est la vertu de force, qui s’appuie sur la victoire du Christ.",
+   "apres": "“Soyez courageux” traduit le grec *andrizesthe*, formé sur *anēr*, « homme » : « conduisez-vous en hommes ». Le verbe ne paraît qu’ici dans le Nouveau Testament. Paul demande la vertu que l’Église appelle la force : « La force est la vertu morale qui assure dans les difficultés la fermeté et la constance dans la poursuite du bien » (Catéchisme, n° 1808). Le Catéchisme lui donne pour appui la parole du Christ : “prenez courage : j’ai vaincu le monde” (Jean 16:33).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/407.htm",
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM (CEC 1808)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "16:22",
+   "action": "reecrire",
+   "idee": "Les premiers chrétiens priaient Jésus comme le Seigneur et appelaient sa venue ; l’Église garde ce cri dans le Notre Père.",
+   "apres": "*Marana tha* est de l’araméen. Paul garde cette prière telle quelle dans une lettre écrite en grec, et la Didachè, un très ancien écrit chrétien, la place à la fin de sa prière d’action de grâce (chap. 10). Les premiers chrétiens s’adressaient ainsi à Jésus comme au Seigneur dont ils attendaient la venue. Le Catéchisme entend ce cri dans la demande “que ton règne vienne” (Matthieu 6:10), avec l’appel de l’Apocalypse : “Viens, Seigneur Jésus !” (Apocalypse 22:20 ; n° 2817).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0714.htm (Didachè 10)",
+    "https://www.vatican.va/archive/FRA0013/__PA2.HTM (CEC 2817)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Dieu est le Père des miséricordes, et l’Église l’invoque sous ce nom au moment du pardon sacramentel.",
+   "apres": "Paul appelle Dieu “le Père des miséricordes” : la miséricorde vient de lui comme de sa source. L’Église reprend ce nom au moment même du pardon. La formule d’absolution du sacrement de pénitence commence, en latin, par *Deus, Pater misericordiarum*, « Dieu, Père des miséricordes », qui par la mort et la résurrection de son Fils a réconcilié le monde avec lui (Catéchisme, n° 1449). En français, le prêtre dit : « Que Dieu notre Père vous montre sa miséricorde ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/dam/wss/archive/catechism_lt/p2s2c2a4_lt.htm (CEC 1449, latin)",
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM (CEC 1449, français)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "La consolation vient de Dieu, et celui qu’il console devient à son tour consolateur.",
+   "apres": "Le mot grec de la consolation, *paraklēsis*, revient six fois en cinq versets. Il est de la même famille que *Paraklētos*, le nom que Jésus donne à l’Esprit Saint, le “Paraclet” (Jean 14:16). Le Catéchisme explique que ce nom désigne celui qu’on appelle à ses côtés, et qu’on le traduit d’ordinaire par Consolateur (n° 692). Dieu console pour que le consolé console à son tour, et l’Église compte « consoler » parmi les œuvres de miséricorde spirituelle (n° 2447).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3874.htm",
+    "https://www.vatican.va/archive/ENG0015/__P21.HTM (CEC 692)",
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2447)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Uni au Christ, le chrétien partage ses souffrances et reçoit par lui sa consolation.",
+   "apres": "Paul parle des “souffrances du Christ” qui “débordent sur nous”. Les épreuves du disciple sont celles du Christ, parce que le Christ forme un seul corps avec ses membres. Paul l’écrira aux Colossiens : “ce qui manque aux détresses du Christ, je le complète en ma chair pour son corps, qui est l’Église” (Colossiens 1:24). Jean-Paul II cite notre verset dans sa lettre sur le sens chrétien de la souffrance (Salvifici doloris, 1984, n° 20) : celui qui souffre avec le Christ reçoit aussi par lui la consolation.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html (n° 20, 24)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "L’espérance chrétienne s’appuie sur Dieu qui ressuscite les morts, non sur nos forces.",
+   "apres": "En Asie, Paul a été accablé “au point de désespérer même de rester en vie” (2 Corinthiens 1:8). Il en tire une leçon : compter sur “Dieu qui ressuscite les morts”. Abraham avait cru de la même façon au “Dieu qui fait vivre les morts” (Romains 4:17). C’est l’espérance, que le Catéchisme décrit comme une confiance dans les promesses du Christ, qui prend appui « non sur nos forces, mais sur le secours de la grâce du Saint-Esprit » (n° 1817).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1817)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "La conscience est le sanctuaire où l’homme se tient seul devant Dieu, et elle peut rendre témoignage de sa conduite.",
+   "apres": "Paul s’appuie sur “le témoignage de notre conscience”. Il écrit aux Romains que la conscience rend ce témoignage même chez ceux qui n’ont pas la Loi de Moïse (Romains 2:15). Avec le concile Vatican II, l’Église la décrit comme « le centre le plus intime et le plus secret de l’homme », le sanctuaire où il est seul avec Dieu et où se fait entendre la voix de Dieu (Catéchisme, n° 1776).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5S.HTM (CEC 1776, GS 16)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "Le Christ est le « oui » de Dieu à ses promesses, et l’Amen de l’Église monte au Père par lui.",
+   "apres": "En hébreu, *amen* vient de la même racine que le verbe « croire » et dit ce qui est solide, digne de confiance (Catéchisme, n° 1062). Toutes les promesses de Dieu sont tenues dans le Christ, qui est lui-même l’Amen du Père (n° 1065). À la messe, la prière eucharistique s’achève par « Par lui, avec lui et en lui », et l’assemblée répond « Amen ». Elle fait ce que dit Paul : “par lui, nous disons l’Amen à Dieu, pour sa gloire”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2N.HTM (CEC 1062-1065)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "1:21",
+   "action": "reecrire",
+   "idee": "Dieu fait participer les croyants à l’onction de son Fils, l’Oint : c’est le sens du nom de chrétien.",
+   "apres": "“Donné l’onction” traduit le grec *chriō*, « oindre », de la même famille que *Christos*, « l’Oint ». Jésus est le Christ parce que Dieu lui “a donné l’onction de l’Esprit Saint” (Actes 10:38), et Dieu fait participer les croyants à cette onction. Le Catéchisme le voit dans le saint chrême de la confirmation : cette onction illustre le nom de chrétien, qui signifie « oint » et vient de celui du Christ (n° 1289).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3L.HTM (CEC 1289)",
+    "https://biblehub.com/interlinear/2_corinthians/1.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "1:22",
+   "action": "reecrire",
+   "idee": "Le sceau de l’Esprit marque pour toujours l’appartenance au Christ, et l’Esprit reçu est l’acompte de l’héritage promis.",
+   "apres": "Le Catéchisme cite ce verset à propos de la confirmation : le chrétien est marqué du sceau de l’Esprit, comme le Christ s’est dit marqué du sceau du Père (Jean 6:27). Ce sceau « marque l’appartenance totale au Christ, la mise à son service pour toujours » (n° 1296). L’“acompte” traduit le grec *arrabōn*, la part du prix versée d’avance pour garantir le reste : l’Esprit déjà reçu est le premier versement de l’héritage promis (Éphésiens 1:14).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3M.HTM (CEC 1296)",
+    "https://biblehub.com/greek/728.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "2:7",
+   "action": "supprimer",
+   "idee": "Pardonner au coupable pour qu’il ne sombre pas dans la tristesse.",
+   "apres": "",
+   "raison": "Le pardon donné dans l’Église est mieux porté par 2:10 (« en la personne du Christ »), et la tristesse qui mène ou non à Dieu par 7:10 ; la note actuelle repose sur le droit canonique, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "Le pardon accordé dans l’Église est donné dans la personne du Christ.",
+   "apres": "Paul pardonne “en la personne du Christ”, en grec *en prosōpō Christou*, « devant la face du Christ ». La Vulgate, la Bible latine de l’Église, rend ces mots par *in persona Christi*. L’Église emploie la même expression pour le prêtre : en vertu du sacrement de l’ordre, il agit *in persona Christi Capitis*, « en la personne du Christ Tête » (Catéchisme, n° 1548). Quand il absout, c’est le Christ qui pardonne par lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/2_corinthians/2-10.htm",
+    "https://www.blueletterbible.org/vul/2co/2 (Vulgate)",
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM (CEC 1548)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Par la croix, le Christ a triomphé des puissances du mal, et l’apôtre marche dans son cortège de vainqueur.",
+   "apres": "Le verbe grec *thriambeuō* évoque le triomphe romain, le défilé où le général vainqueur entrait dans la ville suivi de ses captifs. Le Nouveau Testament ne l’emploie qu’une autre fois, pour la croix : le Christ y a dépouillé les puissances du mal, “les traînant dans son cortège triomphal par la croix” (Colossiens 2:15). Paul se voit dans ce cortège, à la suite du vainqueur, et il ajoute : “nous sommes, pour Dieu, la bonne odeur du Christ” (2 Corinthiens 2:15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2358.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "3:3",
+   "action": "reecrire",
+   "idee": "La Loi nouvelle est écrite par l’Esprit dans les cœurs, comme l’avaient annoncé les prophètes.",
+   "apres": "Paul oppose les “tables de pierre” du Sinaï aux “tables de chair que sont les cœurs”. Il reprend les promesses des prophètes : “je l’écrirai sur leur cœur” (Jérémie 31:33) ; “j’ôterai de votre chair le cœur de pierre et je vous donnerai un cœur de chair” (Ézéchiel 36:26). L’Église appelle Loi nouvelle cette Loi écrite au-dedans : elle est la grâce même de l’Esprit Saint, donnée par la foi au Christ (Catéchisme, n° 1965-1966).",
+   "raison": "",
+   "sources": [
+    "CEC 1965-1966 (à vérifier, voir rapport)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Le bien qui mène au salut commence toujours par un don de la grâce.",
+   "apres": "Paul attribue à Dieu jusqu’à la capacité de concevoir le bien. Au VIe siècle, le concile d’Orange cite ce verset contre ceux qui pensaient pouvoir, par leurs seules forces naturelles, choisir ce qui sert au salut sans l’illumination et l’inspiration de l’Esprit Saint (canon 7). Le même concile enseigne que le commencement même de la foi, et jusqu’au désir de croire, est un don de la grâce (canon 5).",
+   "raison": "",
+   "sources": [
+    "https://www.ewtn.com/catholicism/library/local-council-history-and-text-1472 (Orange, 529, can. 5 et 7)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "3:6",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint donne la vie que la Loi seule ne pouvait donner.",
+   "apres": "“L’Esprit donne la vie” : le grec *zōopoiei*, « il fait vivre », est le verbe que le Credo de Nicée-Constantinople reprend pour l’Esprit Saint, « qui est Seigneur et qui donne la vie ». Saint Augustin a commenté ce verset dans son traité De l’esprit et de la lettre : la lettre qui tue, c’est le commandement privé de l’aide de l’Esprit, qui fait connaître le péché sans libérer de lui. L’Esprit donne la force d’accomplir ce que la Loi demandait.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2227.htm",
+    "https://en.wikipedia.org/wiki/Nicene_Creed (texte grec de 381)",
+    "https://www.vatican.va/archive/FRA0013/__P14.HTM (Credo)",
+    "https://www.newadvent.org/fathers/1502.htm (Augustin, De spiritu et littera, 6)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "3:14",
+   "action": "reecrire",
+   "idee": "Le Christ est la clé de l’Ancien Testament : en lui, son sens se dévoile.",
+   "apres": "Le voile est celui de Moïse, qui couvrait son visage rayonnant après avoir parlé avec le Seigneur (Exode 34:33-35). Paul en fait une image : pour qui lit l’ancienne Alliance sans le Christ, son sens reste couvert, et le Christ ôte ce voile, car c’est vers lui que tout le texte conduit. Le Catéchisme reprend l’adage reçu de saint Augustin : « Le Nouveau se cache dans l’Ancien et dans le Nouveau l’Ancien se dévoile » (n° 129).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (CEC 129)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "3:17",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint rend l’homme libre : la grâce fait grandir la liberté au lieu de la réduire.",
+   "apres": "Le Catéchisme cite ce verset parmi ceux qui disent la liberté que donne le Christ : par sa croix, il a racheté les hommes de l’esclavage du péché (n° 1741). Cette liberté vient de l’Esprit, qui agit au-dedans. Plus l’homme se laisse conduire par la grâce, plus grandit sa liberté intérieure ; c’est ainsi que « l’Esprit Saint nous éduque à la liberté spirituelle » (n° 1742).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5I.HTM (CEC 1741-1742)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "3:18",
+   "action": "reecrire",
+   "idee": "En contemplant la gloire du Christ, le croyant est transfiguré peu à peu à son image.",
+   "apres": "“Nous sommes transformés” traduit le grec *metamorphoumetha*. Le même verbe dit la Transfiguration de Jésus : “Il fut transfiguré devant eux” (Matthieu 17:2). La gloire qui a brillé sur le visage du Christ transforme ceux qui la contemplent, peu à peu, “de gloire en gloire”. C’est le but même de l’Incarnation, que le Catéchisme dit avec saint Athanase : « le Fils de Dieu s’est fait homme pour nous faire Dieu » (n° 460).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3339.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (CEC 460)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "Le Christ est l’image visible du Dieu invisible ; c’est pourquoi l’Église vénère les saintes images.",
+   "apres": "Le Christ est “l’image de Dieu”, en grec *eikōn*. Paul le redit aux Colossiens : “Il est l’image du Dieu invisible” (Colossiens 1:15). Sur ce mystère, le deuxième concile de Nicée, en 787, a fondé la vénération des icônes : depuis que le Fils de Dieu s’est fait chair, on peut représenter son visage, et « l’honneur rendu à une image remonte au modèle original », comme dit saint Basile (Catéchisme, n° 2131-2132). Cet honneur reste distinct de l’adoration, due à Dieu seul.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7A.HTM (CEC 2131-2132)",
+    "https://biblehub.com/interlinear/2_corinthians/4.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "4:5",
+   "action": "reecrire",
+   "idee": "Dans l’Église, le ministère est un service : ceux qui l’exercent sont serviteurs du Christ et de tous.",
+   "apres": "Paul se dit “serviteurs”, en grec *douloi*, « esclaves », à cause de Jésus. Le Catéchisme applique ce mot à tous les ministres de l’Église : à l’image du Christ, qui a pris “la condition de serviteur” (Philippiens 2:7), ils sont des « esclaves du Christ », car la parole et la grâce qu’ils transmettent ne leur appartiennent pas (n° 876). Saint Grégoire le Grand, pape de 590 à 604, s’est nommé « serviteur des serviteurs de Dieu », titre qui ouvre encore les bulles des papes.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 876)",
+    "https://www.newadvent.org/cathen/13737a.htm",
+    "https://en.wikipedia.org/wiki/Servant_of_the_servants_of_God",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "Le Dieu qui a créé la lumière illumine les cœurs par le Christ : c’est pourquoi le baptême s’appelle illumination.",
+   "apres": "Paul rappelle le premier jour, quand Dieu dit : “Que la lumière soit !” (Genèse 1:3). Le même Dieu fait briller sa lumière dans les cœurs, et la foi est une création nouvelle. L’Église en tire l’un des noms du baptême, l’« illumination » : en recevant le Christ, la vraie lumière, le baptisé devient enfant de lumière (Catéchisme, n° 1216). Il voit désormais la gloire de Dieu sur le visage de Jésus.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM (CEC 1216)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "Dieu agit par des ministres fragiles : l’efficacité des sacrements vient du Christ, et non de la sainteté du ministre.",
+   "apres": "Les “vases d’argile” sont des pots de terre cuite, communs et fragiles. Dieu y dépose son trésor pour qu’on voie d’où vient la force. L’Église en tire une conséquence pour les sacrements : ils agissent *ex opere operato*, en latin « par le fait même que l’action est accomplie ». Leur efficacité vient de la puissance du Christ et de son Esprit, et non de la sainteté du ministre (Catéchisme, n° 1128).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2Y.HTM (CEC 1128)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "4:10",
+   "action": "reecrire",
+   "idee": "Le chrétien vit dans son corps le mystère pascal : il partage la mort de Jésus et sa vie s’y manifeste.",
+   "apres": "Le grec *nekrōsis* désigne la mise à mort, le mourir lui-même. Dans ses épreuves d’apôtre, Paul porte en son corps ce mourir de Jésus, et la vie du Ressuscité s’y montre. C’est le mystère pascal, le passage du Christ par la mort à la vie, commencé pour chaque croyant au baptême, où nous avons été “ensevelis avec lui” pour mener “une vie nouvelle” (Romains 6:4). Paul peut dire : “ce n’est plus moi qui vis, c’est le Christ qui vit en moi” (Galates 2:20).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3500.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "4:16",
+   "action": "reecrire",
+   "idee": "La vie de la grâce, reçue à la justification, grandit de jour en jour.",
+   "apres": "L’“homme intérieur” est la vie nouvelle que Dieu donne au croyant, et elle grandit. Le concile de Trente reprend ce verset quand il enseigne que la justification, l’état de celui que Dieu a rendu juste, peut croître : les justes sont renouvelés de jour en jour, comme dit l’Apôtre, en gardant les commandements et en faisant le bien (session 6, 1547, chap. 10).",
+   "raison": "",
+   "sources": [
+    "https://history.hanover.edu/texts/trent/ct06.html (Trente, sess. 6, chap. 10)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "4:17",
+   "action": "reecrire",
+   "idee": "La gloire promise dépasse sans mesure les épreuves présentes.",
+   "apres": "Paul met en balance une “détresse d’un moment, si légère” et un “poids éternel de gloire”. L’image vient de l’hébreu : le mot de la gloire, *kavod*, se rattache à la racine *kabad*, « être lourd ». La gloire de Dieu est ce qui a du poids, et le croyant est appelé à la partager. Paul le dit aussi aux Romains : “il n’y a pas de commune mesure entre les souffrances du temps présent et la gloire qui va se révéler en nous” (Romains 8:18).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3519.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "Pour le croyant, la mort ne détruit pas la vie : elle la transforme et ouvre la demeure éternelle.",
+   "apres": "Paul compare le corps à une “tente”, qu’on démonte quand le voyage s’achève. L’Église a fait de ce verset une prière pour les défunts. La préface de la messe des défunts, citée par le Catéchisme, dit : « Pour tous ceux qui croient en toi, Seigneur, la vie n’est pas détruite, elle est transformée ; et lorsque prend fin leur séjour sur la terre, ils ont déjà une demeure éternelle dans les cieux » (n° 1012).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1012)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:7",
+   "action": "reecrire",
+   "idee": "Sur la terre, le croyant connaît Dieu par la foi, en attendant de le voir face à face.",
+   "apres": "“Vision” traduit le grec *eidos*, « ce qui se voit ». Sur la terre, le croyant connaît Dieu sans le voir encore. Le Catéchisme cite ce verset pour dire que la foi, en cette vie, est une connaissance imparfaite, comme “dans un miroir” (1 Corinthiens 13:12), souvent éprouvée par le mal, la souffrance et la mort (n° 164). Paul annonce dans la même phrase ce qui viendra : “alors, ce sera face à face”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_corinthians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 164)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:8",
+   "action": "reecrire",
+   "idee": "Les âmes des justes entièrement purifiées voient Dieu dès leur mort, avant la résurrection des corps.",
+   "apres": "Paul attend d’être “auprès du Seigneur” dès qu’il aura quitté son corps, sans attendre la fin des temps. Le pape Benoît XII l’a défini en 1336, dans la constitution Benedictus Deus : les âmes des saints, entièrement purifiées, voient Dieu face à face aussitôt après leur mort, « avant même la résurrection dans leur corps et le Jugement général » (Catéchisme, n° 1023). Paul le dit aussi aux Philippiens : “j’ai le désir de partir et d’être avec le Christ” (Philippiens 1:23).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM (CEC 1023)",
+    "https://www.vatican.va/content/benedictus-xii/la/documents/constitutio-benedictus-deus-29-ian-1336.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:10",
+   "action": "reecrire",
+   "idee": "Au jugement, toute vie sera mise en pleine lumière devant le Christ.",
+   "apres": "“À découvert” traduit le grec *phanerōthēnai*, « être rendu manifeste » : devant le Christ, rien ne restera caché. Le Catéchisme le dit du jugement dernier : « C’est face au Christ qui est la Vérité que sera définitivement mise à nu la vérité sur la relation de chaque homme à Dieu » (n° 1039). Ce juge est aussi celui qui est “mort pour tous” (2 Corinthiens 5:15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_corinthians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM (CEC 1039)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:14",
+   "action": "reecrire",
+   "idee": "Le Christ est mort pour tous les hommes sans exception.",
+   "apres": "“Un seul est mort pour tous” : aucun homme n’est exclu de la mort rédemptrice du Christ. Le concile de Quiercy, en 853, l’a enseigné : « Il n’y a, il n’y a eu et il n’y aura aucun homme pour qui le Christ n’ait pas souffert » (Catéchisme, n° 605). Cet amour “nous presse”, dit Paul : il le pousse à porter l’Évangile à tous ceux pour qui le Christ est mort.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 605)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:16",
+   "action": "reecrire",
+   "idee": "Depuis sa résurrection, le Christ se laisse rejoindre dans les sacrements de son Église.",
+   "apres": "Connaître le Christ “selon la chair”, c’est ne voir en lui qu’un homme, avec un regard seulement humain. Depuis sa résurrection, on le rejoint autrement. Saint Léon le Grand l’a dit en une phrase que reprend le Catéchisme : « Ce qui était visible en notre Sauveur est passé dans ses mystères » (Sermon 74, 2 ; n° 1115). Le Christ ressuscité agit désormais dans les sacrements de son Église, où il se laisse rencontrer.",
+   "raison": "",
+   "sources": [
+    "https://www.communautesaintmartin.org/wp-content/uploads/2021/12/CEC-1113-1116.pdf (CEC 1115)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:17",
+   "action": "reecrire",
+   "idee": "Le baptisé est réellement recréé : il devient une création nouvelle dans le Christ.",
+   "apres": "“Création nouvelle” traduit le grec *kainē ktisis*, que Paul emploie aussi en Galates 6:15 : le croyant uni au Christ est recréé, comme au premier jour. L’Église le dit du baptême : il ne purifie pas seulement de tous les péchés, il fait du baptisé « une création nouvelle », enfant adoptif de Dieu, membre du Christ et demeure de l’Esprit Saint (Catéchisme, n° 1265). La grâce change réellement celui qui la reçoit.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2937.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (CEC 1265)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:18",
+   "action": "reecrire",
+   "idee": "La réconciliation vient de l’initiative de Dieu, qui en confie le ministère à l’Église.",
+   "apres": "“Tout cela vient de Dieu” : c’est lui qui prend l’initiative et réconcilie l’homme avec lui par le Christ, “sans mettre au compte des hommes leurs fautes” (2 Corinthiens 5:19). Puis il confie ce “ministère de la réconciliation” à des hommes. Le Catéchisme cite ce verset : le Christ veut que toute l’Église soit signe et instrument du pardon, et il a confié le pouvoir d’absoudre au ministère apostolique (n° 1442).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM (CEC 1442)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:20",
+   "action": "reecrire",
+   "idee": "La conversion est d’abord l’œuvre de la grâce : l’homme se laisse réconcilier par Dieu.",
+   "apres": "“Laissez-vous réconcilier” : en grec, *katallagēte* est un impératif passif. Paul demande aux Corinthiens de consentir à ce que Dieu fait en eux. Le Catéchisme le dit de toute conversion : « La conversion est d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui » (n° 1432). L’Église lit ce passage le mercredi des Cendres, au seuil du Carême, le temps de quarante jours qui prépare à Pâques.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/2_corinthians/5-20.htm",
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1432)",
+    "Lectionnaire du mercredi des Cendres : 2 Co 5,20-6,2 (lavaur.catholique.fr)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "5:21",
+   "action": "reecrire",
+   "idee": "Le Christ sans péché s’est offert en sacrifice pour nos péchés, pour que nous recevions en lui la justice de Dieu.",
+   "apres": "Le Christ, qui n’a jamais péché, a pris la place des pécheurs (Catéchisme, n° 602-603). Saint Augustin éclaire la formule “Dieu l’a fait péché” par la Loi de Moïse, où l’hébreu *ḥaṭṭat* veut dire à la fois « péché » et « sacrifice pour le péché » : sous l’ancienne Alliance, dit-il, les sacrifices pour le péché étaient appelés péchés (Enchiridion, 41). Le Christ a été fait sacrifice pour nos fautes, afin qu’en lui nous devenions “justice de Dieu”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 602-603)",
+    "https://www.newadvent.org/fathers/1302.htm (Enchiridion 41)",
+    "https://biblehub.com/hebrew/2403.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "6:2",
+   "action": "reecrire",
+   "idee": "Le temps du salut annoncé par les prophètes est le temps présent, qui s’achève pour chacun à sa mort.",
+   "apres": "Paul reprend une parole d’Isaïe (Isaïe 49:8) et ajoute : “Le voici maintenant”. Le temps favorable promis par le prophète est venu avec le Christ, et chaque jour est offert pour accueillir le salut. Ce temps a une fin pour chacun : selon le Catéchisme, la mort met fin au temps de grâce et de miséricorde que Dieu offre à l’homme pour décider de son destin éternel (n° 1013). La conversion ne se remet donc pas à plus tard.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1013)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "6:10",
+   "action": "supprimer",
+   "idee": "Les apôtres, pauvres en apparence, enrichissent les autres.",
+   "apres": "",
+   "raison": "L’idée de la pauvreté qui enrichit est portée avec plus de force par 2 Corinthiens 8:9 (le Christ s’est fait pauvre pour nous enrichir) ; la note sur la pauvreté du cœur conviendrait à beaucoup d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "6:14",
+   "action": "supprimer",
+   "idee": "Pas d’attelage disparate avec les incroyants.",
+   "apres": "",
+   "raison": "L’incompatibilité entre le culte du vrai Dieu et l’idolâtrie est portée par 6:16 (le temple de Dieu et les idoles) ; la note actuelle mêle plusieurs idées (idolâtrie, Gaudium et spes, mariages mixtes) sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "6:16",
+   "action": "reecrire",
+   "idee": "La présence de Dieu promise à Israël habite maintenant son peuple, l’Église, temple de l’Esprit.",
+   "apres": "Paul assemble des paroles de la Loi et des prophètes, dont celle-ci : “Je marcherai au milieu de vous, je serai votre Dieu, et vous serez mon peuple” (Lévitique 26:12). La présence que Dieu promettait à Israël habite maintenant son peuple lui-même. L’Église est le temple de l’Esprit Saint, et saint Augustin le dit ainsi : ce que l’âme est à nos membres, l’Esprit Saint l’est aux membres du Christ (Catéchisme, n° 797). Ce temple n’a pas de place pour les idoles.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 797)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "6:18",
+   "action": "reecrire",
+   "idee": "La promesse faite au fils de David s’accomplit dans le Christ et rejoint en lui chaque baptisé, homme ou femme, devenu enfant de Dieu.",
+   "apres": "Paul reprend la promesse faite à David pour son fils : “Je serai pour lui un père, et il sera pour moi un fils” (2 Samuel 7:14). La lettre aux Hébreux l’applique au Christ (Hébreux 1:5). Paul l’étend à tous les croyants et ajoute “des filles”, que la prophétie ne nommait pas. En Christ, chaque baptisé, homme ou femme, devient enfant adoptif de Dieu (Catéchisme, n° 1265).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (CEC 1265)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "7:1",
+   "action": "supprimer",
+   "idee": "Se purifier et achever sa sanctification.",
+   "apres": "",
+   "raison": "L’appel universel à la sainteté conviendrait à des dizaines d’autres versets ; le verset tire la conséquence des promesses de 6:16-18, dont les notes portent le point de foi.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "7:10",
+   "action": "reecrire",
+   "idee": "La tristesse selon Dieu conduit à la conversion ; l’Église y reconnaît la douleur salutaire du repentir.",
+   "apres": "Paul distingue deux tristesses. Celle “selon Dieu” regrette la faute devant Dieu et conduit à la conversion ; la “tristesse du monde” reste enfermée dans le regret et “produit la mort”. Le Catéchisme parle de la première : la conversion du cœur s’accompagne d’une douleur salutaire, que les Pères ont appelée *animi cruciatus*, « affliction de l’esprit », et *compunctio cordis*, « repentir du cœur » (n° 1431).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1431)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "8:9",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu s’est fait pauvre en prenant notre humanité pour nous donner part à sa richesse : c’est l’admirable échange.",
+   "apres": "Le Christ “était riche” de la gloire de Dieu ; “il s’est fait pauvre” en prenant notre condition humaine, pour nous donner part à sa richesse. La liturgie de Noël appelle cela un échange. Le Catéchisme cite l’antienne de l’octave de Noël : « O admirable échange ! Le créateur du genre humain, assumant un corps et une âme, a daigné naître d’une vierge » (n° 526).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 526)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "8:14",
+   "action": "reecrire",
+   "idee": "Les biens de la terre sont donnés pour tous : le superflu des uns revient aux pauvres.",
+   "apres": "Paul appuie la collecte sur le récit de la manne : “Celui qui avait beaucoup recueilli n’eut rien de trop, et celui qui avait peu recueilli ne manqua de rien” (2 Corinthiens 8:15 ; Exode 16:18). Dieu donne ses biens pour tous, et le superflu des uns revient à ceux qui manquent. Saint Jean Chrysostome, cité par le Catéchisme, le dit des pauvres : « Ce ne sont pas nos biens que nous détenons, mais les leurs » (n° 2446).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2446)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "9:7",
+   "action": "reecrire",
+   "idee": "Le don qui plaît à Dieu est libre et joyeux : c’est celui d’un fils, non d’un esclave.",
+   "apres": "“Avec joie” traduit le grec *hilaros*, qui ne paraît qu’ici dans le Nouveau Testament. Dieu regarde le cœur de celui qui donne, “sans tristesse ni contrainte”. Le Catéchisme décrit cette liberté des enfants de Dieu : celui que la charité anime ne se tient plus devant Dieu « comme un esclave, dans la crainte servile », ni comme un mercenaire qui attend son salaire, mais comme un fils qui répond à l’amour de celui qui l’a aimé le premier (n° 1828).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2431.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1828)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "9:10",
+   "action": "supprimer",
+   "idee": "Dieu fournit la semence et fait croître les fruits de la générosité.",
+   "apres": "",
+   "raison": "L’idée du don reçu de Dieu et rendu à Dieu est portée par la note d’Ecclésiaste 2:24 (prière de l’offertoire) ; la collecte et son sens ont déjà leurs notes en 8:9, 8:14, 9:7 et 9:12.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "9:12",
+   "action": "reecrire",
+   "idee": "L’aide aux frères est un culte rendu à Dieu : Paul l’appelle « liturgie ».",
+   "apres": "“Le service de cette offrande” traduit le grec *leitourgia*, d’où vient le mot « liturgie ». Luc emploie ce mot pour le service de Zacharie au Temple (Luc 1:23). Paul l’applique à une collecte pour les chrétiens pauvres de Jérusalem : l’aide aux frères est un culte rendu à Dieu, et elle fait monter vers lui l’action de grâce. Le Catéchisme rappelle que le mot « liturgie » signifie d’abord « œuvre publique », un service rendu en faveur du peuple (n° 1069).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3009.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2O.HTM (CEC 1069)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "10:5",
+   "action": "reecrire",
+   "idee": "La foi est l’obéissance libre de l’intelligence à la parole de Dieu.",
+   "apres": "Paul dit : “nous faisons prisonnière toute pensée pour l’amener à obéir au Christ”. C’est l’obéissance de la foi. Le mot « obéir » vient du latin *ob-audire*, « écouter », et le Catéchisme explique : « Obéir (ob-audire) dans la foi, c’est se soumettre librement à la parole écoutée » (n° 144).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM (CEC 144)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "10:8",
+   "action": "supprimer",
+   "idee": "L’autorité des pasteurs est donnée pour édifier.",
+   "apres": "",
+   "raison": "Le caractère de service du ministère est déjà porté par la note de 4:5 (même n° 876 du Catéchisme) ; le verset ne porte pas d’autre point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "11:2",
+   "action": "reecrire",
+   "idee": "L’Église est l’épouse vierge du Christ : sa virginité, c’est la foi gardée entière.",
+   "apres": "Paul a fiancé l’Église de Corinthe au Christ, et il veille sur elle jusqu’aux noces. La “vierge pure” qu’il veut présenter à l’Époux, c’est cette communauté. Le concile Vatican II reprend l’image : l’Église est vierge parce qu’elle garde entière la foi qu’elle a reçue de son Époux (Lumen gentium, 1964, n° 64). Les versets suivants disent ce qui la menace : “un autre Jésus”, “un autre Évangile” (2 Corinthiens 11:4).",
+   "raison": "",
+   "sources": [
+    "https://vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html (LG 64)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "11:3",
+   "action": "reecrire",
+   "idee": "Le tentateur agit en trompant la pensée pour tuer la confiance envers Dieu, comme au premier péché.",
+   "apres": "Paul rapproche la tentation des Corinthiens de celle d’Ève : “Le serpent m’a trompée” (Genèse 3:13). Le diable agit en égarant la pensée, pour détourner le cœur de sa “simplicité” envers le Christ, de son attachement sans partage. Le Catéchisme décrit ainsi le premier péché : « L’homme, tenté par le diable, a laissé mourir dans son cœur la confiance envers son créateur » (n° 397).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 397)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "11:4",
+   "action": "reecrire",
+   "idee": "La mesure de la foi est ce que les apôtres ont transmis, le dépôt confié à toute l’Église.",
+   "apres": "“Un autre Jésus”, “un autre Évangile” : pour Paul, la mesure de la foi est ce que les apôtres ont annoncé. L’Église appelle « dépôt de la foi » cet héritage, contenu dans la Tradition et dans l’Écriture, que les apôtres ont confié à l’Église entière (Catéchisme, n° 84). Saint Vincent de Lérins en a donné la règle : tenir la foi qui a été crue partout, toujours et par tous (Commonitorium, 2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM (CEC 84)",
+    "https://www.newadvent.org/fathers/3506.htm (Commonitorium 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "11:14",
+   "action": "reecrire",
+   "idee": "Le diable, ange créé bon et devenu mauvais par sa faute, se présente sous l’apparence du bien.",
+   "apres": "Satan “se déguise en ange de lumière” : le mal se présente sous l’apparence du bien. Il est un ange déchu, et l’Église l’a défini au concile de Latran IV, en 1215 : « Le diable et les autres démons ont certes été créés par Dieu naturellement bons, mais c’est eux qui se sont rendus mauvais » (Catéchisme, n° 391). Paul vise les “faux apôtres” de Corinthe, qui “se déguisent en apôtres du Christ” (2 Corinthiens 11:13).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 391)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "11:24",
+   "action": "supprimer",
+   "idee": "La peine des trente-neuf coups subie par Paul.",
+   "apres": "",
+   "raison": "Détail historique sur la peine de la synagogue (Deutéronome 25:3, Mishna) : le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "11:28",
+   "action": "reecrire",
+   "idee": "Les successeurs des apôtres portent, avec leur Église propre, la sollicitude de l’Église entière.",
+   "apres": "Paul porte “le souci de toutes les Églises”, au-delà de celle où il se trouve. Le concile Vatican II enseigne la même charge pour les évêques, successeurs des apôtres : chacun gouverne l’Église qui lui est confiée, et chacun est tenu, par l’institution et le commandement du Christ, d’avoir de la sollicitude pour l’Église entière (Lumen gentium, 1964, n° 23).",
+   "raison": "",
+   "sources": [
+    "https://vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html (LG 23)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "12:2",
+   "action": "supprimer",
+   "idee": "Le ravissement de Paul au troisième ciel.",
+   "apres": "",
+   "raison": "Même expérience qu’en 12:4, dont la note porte le point de foi (le paradis) ; la note actuelle sur les révélations privées ne s’applique pas bien à l’expérience d’un apôtre rapportée par l’Écriture.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "12:4",
+   "action": "reecrire",
+   "idee": "Le paradis, perdu à l’origine, est la vie avec Dieu que le Christ rouvre aux siens.",
+   "apres": "Le mot “paradis”, en grec *paradeisos*, vient du perse et veut dire « jardin » ; la Bible grecque l’emploie pour le jardin d’Éden. Le Nouveau Testament ne l’emploie que trois fois. Jésus promet au larron repentant : “aujourd’hui, avec moi, tu seras dans le paradis” (Luc 23:43), et l’Apocalypse y place “l’arbre de vie” (Apocalypse 2:7). Le jardin perdu au commencement est rouvert par le Christ : c’est la vie avec Dieu, que Paul a entrevue.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3857.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "12:7",
+   "action": "reecrire",
+   "idee": "Dieu permet l’action du démon et la fait servir au bien de ceux qui l’aiment.",
+   "apres": "L’épreuve vient d’“un ange de Satan”, et pourtant Paul écrit : “il m’a été donné une écharde dans la chair”. Dieu la permet et la fait servir à garder son apôtre humble. Le Catéchisme appelle « un grand mystère » cette permission divine de l’activité diabolique, et il ajoute avec Paul : “Nous savons d’ailleurs que tout concourt au bien de ceux qui aiment Dieu” (Romains 8:28 ; n° 395).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 395)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "12:9",
+   "action": "reecrire",
+   "idee": "La grâce du Christ suffit : sa puissance vient habiter la faiblesse de celui qui la reconnaît.",
+   "apres": "La grâce du Christ “suffit” : sa puissance se montre là où l’homme reconnaît sa faiblesse. Le verbe traduit par “dresse sa tente”, en grec *episkēnoō*, est formé sur celui que Jean emploie pour le Verbe qui “a dressé sa tente parmi nous” (Jean 1:14). Le Christ vient habiter la faiblesse de son apôtre. Le Catéchisme cite ce verset : la foi se glorifie de ses faiblesses afin d’attirer sur elle la puissance du Christ (n° 273).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1981.htm",
+    "https://biblehub.com/greek/4637.htm",
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM (CEC 273)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "12:12",
+   "action": "reecrire",
+   "idee": "Les miracles accompagnent l’annonce de l’Évangile comme des signes qui la rendent croyable.",
+   "apres": "Paul nomme les “signes, prodiges et miracles” accomplis à Corinthe : ils accompagnaient sa prédication et en attestaient l’origine. Le concile Vatican I, cité par le Catéchisme, compte les miracles du Christ et des saints parmi les motifs de croire : ce sont des « signes certains de la Révélation, adaptés à l’intelligence de tous » (n° 156).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 156)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "12:15",
+   "action": "supprimer",
+   "idee": "Paul prêt à se dépenser pour les âmes.",
+   "apres": "",
+   "raison": "Le don de soi du pasteur est déjà porté par 4:5 (ministère comme service) et 11:28 (souci de toutes les Églises) ; la note actuelle s’appuie sur le droit canonique, sans point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "13:4",
+   "action": "reecrire",
+   "idee": "La Résurrection est l’œuvre de la puissance de Dieu, Père, Fils et Esprit, et le croyant vivra par cette puissance.",
+   "apres": "Paul dit la Passion et la Résurrection en deux mots : “faiblesse” et “puissance de Dieu”. Le Catéchisme renvoie à ce verset quand il enseigne que la Résurrection est une intervention de Dieu lui-même, où les trois Personnes divines agissent ensemble : le Père relève son Fils, et l’Esprit donne la vie à son corps (n° 648). Le croyant, faible avec le Christ, vivra avec lui par cette même puissance.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 648)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "13:5",
+   "action": "reecrire",
+   "idee": "S’examiner soi-même, comme avant l’Eucharistie, pour reconnaître le Christ qui habite en nous.",
+   "apres": "“Éprouvez-vous” traduit le grec *dokimazete*, le verbe que Paul emploie pour la préparation à l’Eucharistie : “Que chacun donc s’examine lui-même, et qu’ainsi il mange de ce pain” (1 Corinthiens 11:28). L’Église en tire l’examen de conscience avant la communion ; celui qui se sait en état de péché grave reçoit d’abord le sacrement de la réconciliation (Catéchisme, n° 1385). Paul ajoute : “Ne reconnaissez-vous pas que Jésus Christ est en vous ?”",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1381.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM (CEC 1385)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "13:12",
+   "action": "reecrire",
+   "idee": "Le baiser de paix exprime la charité qui unit les frères avant la communion.",
+   "apres": "Le “saint baiser” s’échangeait quand l’Église était rassemblée. Au IIe siècle, saint Justin décrit l’Eucharistie : les prières achevées, les chrétiens se saluent par un baiser, puis on apporte le pain et la coupe à celui qui préside (Première Apologie, 65). La messe garde ce geste dans le rite de la paix, avant la communion : l’Église y implore « la paix et l’unité pour elle-même et toute la famille humaine » (Présentation générale du Missel romain, n° 82).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0126.htm (Justin, 1 Apol. 65)",
+    "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_fr.html (PGMR 82)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "13:13",
+   "action": "reecrire",
+   "idee": "Dès les apôtres, la foi en la Trinité est à la racine de la prière de l’Église.",
+   "apres": "Paul bénit les Corinthiens au nom du Père, du Fils et de l’Esprit, chacun avec son don : la grâce du Christ, l’amour de Dieu le Père, la communion de l’Esprit. Le Catéchisme cite ce verset, que la liturgie de la messe a repris comme salutation, et il en conclut : « La vérité révélée de la Sainte Trinité a été dès les origines à la racine de la foi vivante de l’Église » (n° 249).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM (CEC 249)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ]
+}

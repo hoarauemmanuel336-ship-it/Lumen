@@ -1,0 +1,951 @@
+{
+ "unite": 10,
+ "decisions": [
+  {
+   "livre": "2-rois",
+   "ref": "8:12",
+   "action": "reecrire",
+   "idee": "Dieu connaît d'avance le mal que l'homme fera sans en être la cause, et son prophète en pleure.",
+   "apres": "Élisée voit d’avance les crimes d’Hazaël, et il pleure. Connaître ce qu’un homme fera ne revient pas à le lui faire faire : Hazaël agira librement, et le Catéchisme enseigne que Dieu « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral » (n° 311). Ses larmes montrent que Dieu ne veut pas ce mal. Jésus pleurera de même sur Jérusalem en annonçant sa ruine : “ils t’écraseront, toi et tes enfants au-dedans de tes murs” (Luc 19:44).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "8:19",
+   "action": "reecrire",
+   "idee": "Dieu tient sa promesse à David malgré l'infidélité des rois.",
+   "apres": "Joram vient de faire “ce qui est mal aux yeux du Seigneur” (2 Rois 8:18), et Dieu épargne pourtant Juda à cause d’une promesse. La “lampe”, en hébreu *nir*, est le fils de David qui règne à Jérusalem (1 Rois 11:36). Dieu tient sa parole quelle que soit la conduite du roi, et Paul en fait une vérité pour tout croyant : “si nous sommes infidèles, lui reste fidèle, car il ne peut se renier lui-même” (2 Timothée 2:13).",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (texte définitif)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "9:6",
+   "action": "supprimer",
+   "idee": "L'onction fait le roi choisi par Dieu ; le mot Messie veut dire « oint ».",
+   "apres": "",
+   "raison": "L'idée (onction, Messie, Christ) est mieux portée par 1 Chroniques 11:3, l'onction de David, ancêtre du Christ ; l'onction de Jéhu n'y ajoute rien de propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-rois",
+   "ref": "10:31",
+   "action": "reecrire",
+   "idee": "Dieu regarde le cœur, et non l'éclat du zèle.",
+   "apres": "Jéhu se vantait de son “zèle pour le Seigneur de l’univers” (2 Rois 10:16), et il a détruit le culte de Baal. Il garde pourtant les veaux d’or de Béthel et de Dan, que Jéroboam avait dressés pour tenir le peuple loin de Jérusalem (1 Rois 12:27-28). Plus tard, Dieu demande compte à sa maison “du sang versé à Yizréel” (Osée 1:4). L’acte commandé ne suffit pas à Dieu, car “le Seigneur regarde le cœur” (1 Samuel 16:7).",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "11:2",
+   "action": "reecrire",
+   "idee": "La Providence accomplit son dessein par l'action libre des hommes.",
+   "apres": "Athalie veut “exterminer toute la descendance royale” (2 Rois 11:1), et la lignée de David, qui porte la promesse, ne tient plus qu’à un enfant. Dieu la sauve par le courage d’une femme, Yehosheba, qui cache Joas six ans dans la maison du Seigneur. Le Catéchisme l’enseigne : Dieu donne à ses créatures « la dignité d’agir elles-mêmes » et de « coopérer ainsi à l’accomplissement de son dessein » (n° 306).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "12:3",
+   "action": "supprimer",
+   "idee": "Une foi portée par un guide doit devenir personnelle.",
+   "apres": "",
+   "raison": "L'idée est mieux portée par 2 Chroniques 24:17, qui raconte la chute de Joas après la mort de Yehoyada et a sa note sur la foi qui doit devenir personnelle.",
+   "sources": []
+  },
+  {
+   "livre": "2-rois",
+   "ref": "12:16",
+   "action": "supprimer",
+   "idee": "Honnêteté dans la gestion des biens du Temple.",
+   "apres": "",
+   "raison": "Le verset porte une remarque de probité, sans point de foi qui lui soit propre ; la note conviendrait à bien d'autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "2-rois",
+   "ref": "13:19",
+   "action": "reecrire",
+   "idee": "Dieu donne à la mesure du désir de celui qui demande.",
+   "apres": "Élisée a promis la victoire, et le roi frappe le sol trois fois, puis s’arrête (2 Rois 13:18). Le don de Dieu se mesure ici au désir de celui qui le reçoit. Saint Augustin l’explique à propos de la prière : Dieu veut que notre désir s’exerce en le priant, pour que nous devenions capables de recevoir ce qu’il prépare, car ses dons sont très grands et notre capacité bien petite (Lettre 130, 17).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1102130.htm",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "13:21",
+   "action": "reecrire",
+   "idee": "Dieu agit par le corps de ses saints, ce qui fonde la vénération des reliques.",
+   "apres": "Même mort, Élisée reste l’instrument de Dieu : “jusque dans le tombeau son corps prophétisa” (Siracide 48:13). L’Église vénère pour la même raison les reliques des saints, c’est-à-dire leurs restes. Le concile de Trente enseigne que leurs corps furent membres vivants du Christ et temples de l’Esprit Saint, qu’ils ressusciteront pour la gloire, et que Dieu accorde par eux de nombreux bienfaits aux hommes (session 25).",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/twenty-fifth-session.htm",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "13:23",
+   "action": "reecrire",
+   "idee": "L'Alliance avec les patriarches demeure : Israël reste aimé à cause de ses pères.",
+   "apres": "Dieu épargne Israël “à cause de son Alliance avec Abraham, Isaac et Jacob”. Paul le dit du peuple juif qui n’a pas reconnu le Christ : “ils sont aimés, à cause de leurs pères. Car les dons de Dieu et son appel sont irrévocables” (Romains 11:28-29). Le concile Vatican II reprend ces mots : les Juifs restent, à cause de leurs pères, « très chers à Dieu », dont les dons et l’appel « sont sans repentance » (Nostra aetate, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "14:6",
+   "action": "supprimer",
+   "idee": "Chacun répond de son propre péché.",
+   "apres": "",
+   "raison": "Le verset cite la Loi (Deutéronome 24:16), dont la note porte déjà cette idée, comme celle d'Ézéchiel 18:20.",
+   "sources": []
+  },
+  {
+   "livre": "2-rois",
+   "ref": "14:25",
+   "action": "reecrire",
+   "idee": "Jonas, prophète d'Israël, devient le signe de la résurrection du Christ.",
+   "apres": "Ce Jonas, fils d’Amittaï, est le prophète du livre de Jonas, que le livre des Rois situe sous Jéroboam, fils de Joas. Jésus fait de son histoire le seul signe donné à sa génération : “de même que Jonas est resté trois jours et trois nuits dans le ventre du grand poisson, de même le Fils de l’homme restera trois jours et trois nuits au cœur de la terre” (Matthieu 12:40). Le Catéchisme lit dans ce « signe de Jonas » l’annonce de sa résurrection (n° 994).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "15:5",
+   "action": "supprimer",
+   "idee": "Le roi frappé de lèpre pour avoir usurpé l'office des prêtres.",
+   "apres": "",
+   "raison": "Le verset ne donne pas la raison de la lèpre ; elle est en 2 Chroniques 26:16-19, dont les notes portent l'idée (orgueil d'Ozias, sacerdoce réservé).",
+   "sources": []
+  },
+  {
+   "livre": "2-rois",
+   "ref": "15:29",
+   "action": "supprimer",
+   "idee": "La Galilée humiliée par l'exil reçoit la lumière du Christ.",
+   "apres": "",
+   "raison": "Isaïe 8:23 porte déjà cette idée, en renvoyant à ce verset et à Matthieu 4:13-16.",
+   "sources": []
+  },
+  {
+   "livre": "2-rois",
+   "ref": "16:11",
+   "action": "reecrire",
+   "idee": "La liturgie se reçoit ; personne ne la règle à son goût.",
+   "apres": "Achaz s’est déclaré “ton serviteur et ton fils” devant le roi d’Assyrie (2 Rois 16:7) ; il fait copier l’autel de Damas pour le Temple, et l’autel de bronze voulu par Dieu est poussé de côté (2 Rois 16:14). Le culte suit désormais les alliances du roi. L’Église reçoit sa liturgie : le concile Vatican II déclare que personne, « même prêtre, ne peut, de son propre chef, ajouter, enlever ou changer quoi que ce soit dans la liturgie » (Sacrosanctum Concilium, n° 22).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "17:13",
+   "action": "reecrire",
+   "idee": "Avant de châtier, Dieu appelle à la conversion par ses prophètes, car il veut que le pécheur vive.",
+   "apres": "Avant la chute de Samarie, Dieu a parlé par “tous ses prophètes et tous ses voyants”, et son premier mot est un appel : “Revenez de vos voies mauvaises”. Le châtiment n’arrive qu’après l’avertissement refusé (2 Rois 17:14). Dieu dit par Ézéchiel ce qu’il cherche en envoyant ses prophètes : “je ne prends aucun plaisir à la mort du méchant, mais à ce qu’il se convertisse, qu’il quitte sa conduite et qu’il vive” (Ézéchiel 33:11).",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "17:15",
+   "action": "reecrire",
+   "idee": "On devient semblable à ce que l'on adore.",
+   "apres": "Le mot “néant” traduit l’hébreu *hevel*, « vide », « vanité », et le verbe qui suit, “devinrent eux-mêmes néant”, est formé sur le même mot : Israël a fini par ressembler à ce qu’il servait. Le psaume le dit des idoles qui ne voient ni n’entendent : “Qu’ils leur ressemblent, ceux qui les font” (Psaumes 115:8). Le Catéchisme le résume en une phrase : « Ces idoles vaines rendent vain » (n° 2112).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_kings/17-15.htm",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "17:33",
+   "action": "reecrire",
+   "idee": "Dieu ne se laisse pas ajouter aux autres dieux : on ne peut servir deux maîtres.",
+   "apres": "Ces peuples “craignaient le Seigneur”, mais comme un dieu de plus, à côté des leurs. Le Dieu d’Israël ne se laisse pas ranger parmi d’autres : il demande tout le culte. Jésus le dit de l’argent, qui peut devenir une idole : “Nul ne peut servir deux maîtres” (Matthieu 6:24). Le Catéchisme cite cette parole pour montrer qu’il y a idolâtrie partout où l’homme divinise une créature à la place de Dieu (n° 2113).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "18:4",
+   "action": "reecrire",
+   "idee": "L'honneur rendu à une image va à celui qu'elle représente ; l'objet qui le retient pour lui devient une idole.",
+   "apres": "Le serpent de bronze avait été fait sur l’ordre de Dieu (Nombres 21:8-9), mais le peuple lui offrait de l’encens. Ézékias le brise, et son nom, *Nehoushtân*, veut dire « chose de bronze ». L’Église vénère les images parce que, selon saint Basile, « l’honneur rendu à une image remonte au modèle original » (Catéchisme, n° 2132). Un objet qui retient cet honneur pour lui-même est devenu une idole.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/5180.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7A.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "19:19",
+   "action": "reecrire",
+   "idee": "La prière demande d'abord la gloire de Dieu, comme le Notre Père.",
+   "apres": "Ézékias demande le salut de Jérusalem, et il en donne le but : “pour que tous les royaumes de la terre sachent que toi seul, Seigneur, es Dieu”. Sa demande sert d’abord la gloire de Dieu. Le Notre Père suit cet ordre : avant le pain et le pardon, il demande “que ton nom soit sanctifié, que ton règne vienne” (Matthieu 6:9-10). Le Catéchisme le dit de ces premières demandes : « La première vague nous porte vers Lui, pour Lui » (n° 2804).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA0.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "19:31",
+   "action": "reecrire",
+   "idee": "Dieu garde un reste par grâce, œuvre de son zèle.",
+   "apres": "Devant l’armée assyrienne, Dieu promet qu’un “reste” sortira de Jérusalem, et il en donne la cause : “le zèle du Seigneur de l’univers”. Isaïe emploie la même formule pour le règne du fils promis à David (Isaïe 9:6). Le reste existe parce que Dieu le veut. Paul le redit des Juifs qui ont cru au Christ : “au temps présent, il subsiste un reste, choisi par grâce” (Romains 11:5).",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "20:5",
+   "action": "reecrire",
+   "idee": "Dieu a voulu que nos prières aient part à ce qu'il accorde.",
+   "apres": "Dieu répond avant même qu’Isaïe ait quitté la cour du milieu : “J’ai entendu ta prière, j’ai vu tes larmes”. La prière d’Ézékias obtient quelque chose sans que Dieu change d’avis. Saint Thomas d’Aquin l’explique : nous ne prions pas pour modifier ce que Dieu a disposé, mais pour obtenir ce qu’il a disposé d’accorder par nos prières (Somme théologique, II-II, q. 83, a. 2). Les larmes d’Ézékias avaient leur place dans le dessein de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3083.htm",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "20:7",
+   "action": "reecrire",
+   "idee": "Dieu guérit aussi par les remèdes : prière et médecine vont ensemble.",
+   "apres": "Dieu vient de promettre la guérison, et Isaïe fait appliquer une masse de figues sur l’ulcère. Le remède et la prière vont ensemble, car Dieu guérit aussi par les remèdes. Le Siracide l’enseigne : “Le Seigneur a créé de la terre les remèdes, et l’homme prudent ne les dédaigne pas” (Siracide 38:4). Le Catéchisme le rappelle : « La vie et la santé physique sont des biens précieux confiés par Dieu » (n° 2288).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "20:13",
+   "action": "reecrire",
+   "idee": "Se glorifier des dons reçus comme s'ils venaient de soi est de l'orgueil.",
+   "apres": "Ézékias vient d’être guéri et délivré par Dieu, et il fait tout voir de ses trésors aux envoyés de Babylone : l’argent, l’or, les aromates, l’arsenal. Ce que Dieu lui a donné devient sa propre gloire. Isaïe lui annonce que tout partira à Babylone (2 Rois 20:17). Paul pose la question qui démasque cet orgueil : “Qu’as-tu que tu n’aies reçu ? Et si tu l’as reçu, pourquoi t’en glorifier comme si tu ne l’avais pas reçu ?” (1 Corinthiens 4:7).",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "21:16",
+   "action": "reecrire",
+   "idee": "Le sang innocent crie vers Dieu, qui l'entend.",
+   "apres": "Manassé a rempli Jérusalem de “sang innocent”, et le livre y revient pour expliquer la chute du royaume (2 Rois 24:4). Depuis Abel, ce sang a une voix : “La voix du sang de ton frère crie vers moi depuis le sol” (Genèse 4:10). Le Catéchisme range le sang d’Abel parmi les « péchés qui crient vers le ciel » (n° 1867). Dieu entend les victimes, même quand le meurtrier est roi.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "22:11",
+   "action": "supprimer",
+   "idee": "La Parole lue atteint la conscience et convertit.",
+   "apres": "",
+   "raison": "La même scène a sa note en 2 Chroniques 34:19, et la réponse de Dieu au cœur de Josias est portée par 2 Rois 22:19.",
+   "sources": []
+  },
+  {
+   "livre": "2-rois",
+   "ref": "22:19",
+   "action": "reecrire",
+   "idee": "Dieu répond au cœur qui se laisse toucher par sa Parole.",
+   "apres": "Dieu répond à Josias en nommant ce qu’il a vu : un cœur qui “s’est attendri” en entendant la Parole, des vêtements déchirés, des larmes. Le peuple, lui, avait refusé d’écouter les prophètes : “ils raidirent leur nuque” (2 Rois 17:14). Le psaume dit ce que Dieu attend du pécheur : “un cœur brisé et broyé, ô Dieu, tu ne le méprises pas” (Psaumes 51:19). La conversion commence quand la Parole touche le cœur, et c’est à ce cœur que Dieu répond.",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:2",
+   "action": "reecrire",
+   "idee": "Le Christ parle quand l'Écriture est lue dans l'assemblée.",
+   "apres": "Josias lit le livre retrouvé à “tout le peuple, du plus petit au plus grand”, et le peuple, après l’avoir entendu, adhère à l’Alliance (2 Rois 23:3). La Parole lue devant l’assemblée la rassemble et l’engage. Le concile Vatican II enseigne que, dans l’Église, le Christ « est là présent dans sa parole, car c’est lui qui parle tandis qu’on lit dans l’Église les Saintes Écritures » (Sacrosanctum Concilium, n° 7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:4",
+   "action": "reecrire",
+   "idee": "L'Église est sainte et toujours appelée à se purifier.",
+   "apres": "La réforme de Josias commence par la maison de Dieu elle-même : on retire du Temple les objets faits pour Baal, pour Ashéra et pour les astres. Le lieu saint lui-même avait besoin d’être purifié. Le concile Vatican II le dit de l’Église : elle « enferme des pécheurs dans son propre sein, elle est donc à la fois sainte et toujours appelée à se purifier » (Lumen gentium, n° 8).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:10",
+   "action": "reecrire",
+   "idee": "Le lieu des sacrifices d'enfants a donné son nom à la géhenne, l'enfer dont parle Jésus.",
+   "apres": "Le Topheth se trouvait dans la vallée de Ben-Hinnom, en hébreu *Gê-Hinnom*, où l’on brûlait des enfants en l’honneur de Molek. De ce nom vient la géhenne, le mot de Jésus pour l’enfer, quand il parle d’aller “dans la géhenne, dans le feu qui ne s’éteint pas” (Marc 9:43). Ce lieu de mort est devenu l’image de la perte de Dieu. Le Catéchisme relève que Jésus parle souvent de la géhenne (n° 1034).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1067.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:21",
+   "action": "supprimer",
+   "idee": "La Pâque juive accomplie dans l'Eucharistie.",
+   "apres": "",
+   "raison": "La même Pâque de Josias a sa note en 2 Chroniques 35:1, avec la même idée (Catéchisme, n° 1340).",
+   "sources": []
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:25",
+   "action": "reecrire",
+   "idee": "Josias vit le premier commandement, aimer Dieu de tout son être.",
+   "apres": "Le livre décrit Josias avec les mots mêmes du grand commandement : “Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force” (Deutéronome 6:5). Aucun roi n’a vécu comme lui ce que la Loi demande en premier. Jésus donnera ce commandement comme le premier de tous (Marc 12:29-30) : aimer Dieu de tout son être reste la mesure de la sainteté pour chaque croyant.",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "24:3",
+   "action": "reecrire",
+   "idee": "Le péché d'un seul façonne tout un peuple : les structures de péché.",
+   "apres": "Le malheur de Juda est rattaché aux péchés de Manassé, mort depuis longtemps, car Manassé “les égara” : il a entraîné tout le peuple avec lui (2 Rois 21:9). Le péché d’un homme qui gouverne laisse des habitudes et des institutions qui lui survivent. Le Catéchisme appelle ces situations des « structures de péché » : elles « sont l’expression et l’effet des péchés personnels » et « induisent leurs victimes à commettre le mal à leur tour » (n° 1869).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "25:9",
+   "action": "reecrire",
+   "idee": "Le vrai Temple, demeure définitive de Dieu, est le corps du Christ.",
+   "apres": "Le Temple de Salomon brûle, et avec lui la demeure de Dieu au milieu de son peuple semble perdue. Jésus parlera d’un autre sanctuaire : “Détruisez ce sanctuaire, et en trois jours je le relèverai” (Jean 2:19), et l’évangéliste précise que “lui parlait du sanctuaire de son corps” (Jean 2:21). Le Catéchisme dit que Jésus s’est identifié au Temple « en se présentant comme la demeure définitive de Dieu parmi les hommes » (n° 586).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "25:27",
+   "action": "supprimer",
+   "idee": "La lignée de David subsiste après la ruine : Dieu garde sa promesse.",
+   "apres": "",
+   "raison": "Le même récit (Jérémie 52:31) a sa note avec la même idée, déjà portée aussi par 2 Rois 8:19.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Le genre humain forme une unité, et le Christ appartient à toute la famille humaine.",
+   "apres": "Les Chroniques ouvrent l’histoire d’Israël sur Adam : avant d’être celle d’un peuple, elle est celle de tous les hommes. Luc fait le chemin inverse et remonte la généalogie de Jésus jusqu’au premier homme : “fils de Seth, fils d’Adam, fils de Dieu” (Luc 3:38). Le Christ appartient ainsi à toute la famille humaine, et l’Église enseigne que « grâce à la communauté d’origine le genre humain forme une unité » (Catéchisme, n° 360).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "1:5",
+   "action": "supprimer",
+   "idee": "L'universalité du salut (« catholique »).",
+   "apres": "",
+   "raison": "Simple liste de peuples ; l'idée d'universalité est portée par 1 Chroniques 1:1.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "1:27",
+   "action": "reecrire",
+   "idee": "Abraham, par le nom reçu de Dieu, est le père de tous les croyants.",
+   "apres": "Les Chroniques notent le changement de nom : Abram devient Abraham, parce que Dieu a fait de lui “le père d’une multitude de nations” (Genèse 17:5). Paul y voit une paternité selon la foi : Abraham “est notre père à tous”, Juifs et païens, “devant celui en qui il a cru” (Romains 4:16-17). Le nom reçu de Dieu annonçait une famille plus large que le sang, celle de tous les croyants.",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu entre dans une lignée réelle, marquée par le péché, pour sauver les pécheurs.",
+   "apres": "L’histoire de Tamar et de Juda est celle d’une famille blessée, où Juda finit par reconnaître : “Elle est plus juste que moi” (Genèse 38:26). Matthieu nomme pourtant Thamar dans la généalogie de Jésus (Matthieu 1:3), parmi les rares femmes qu’il cite. Le Fils de Dieu a pris place dans une lignée réelle, avec ses fautes, lui qui dira : “je ne suis pas venu appeler les justes, mais les pécheurs” (Matthieu 9:13).",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "2:12",
+   "action": "reecrire",
+   "idee": "Le Messie est la racine de Jessé, attendue par les nations.",
+   "apres": "Jessé, père de David, est la souche d’où Isaïe voit sortir le Messie : “la racine de Jessé se dressera comme un étendard pour les peuples ; les nations la chercheront” (Isaïe 11:10). Paul cite cette promesse pour montrer que le Christ est venu aussi pour les païens (Romains 15:12). L’Église la chante le 19 décembre, dans l’antienne « Ô Racine de Jessé », pour préparer Noël.",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/O_Antiphons",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "3:5",
+   "action": "supprimer",
+   "idee": "Jésus fils de David par Salomon et par Natan.",
+   "apres": "",
+   "raison": "Remarque de généalogie plutôt que point de foi ; Jésus fils de David est porté par d'autres notes (2 Samuel 7, 2 Rois 8:19).",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "3:17",
+   "action": "supprimer",
+   "idee": "La lignée de David survit à l'exil jusqu'à Zorobabel.",
+   "apres": "",
+   "raison": "Idée portée par Aggée 2:23 (texte définitif) et Jérémie 52:31.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "4:10",
+   "action": "reecrire",
+   "idee": "La prière de demande exprime notre dépendance et nous tourne déjà vers Dieu.",
+   "apres": "Sa mère l’avait nommé d’après la peine de sa naissance (1 Chroniques 4:9), et Yaebeç demande à Dieu de ne pas connaître la peine. Le nom reçu ne fixe pas son sort : il prie, et “Dieu lui accorda ce qu’il avait demandé”. Le Catéchisme voit dans la demande la forme de prière la plus spontanée : celui qui demande reconnaît qu’il n’est pas le maître de sa vie, et il se tourne déjà vers Dieu (n° 2629).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P92.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "5:20",
+   "action": "supprimer",
+   "idee": "La confiance dans la prière, exaucée au combat.",
+   "apres": "",
+   "raison": "Idée générale (Dieu exauce ceux qui se confient en lui) qui conviendrait à de nombreux versets ; la prière exaucée est déjà portée par 1 Chroniques 4:10.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "6:34",
+   "action": "reecrire",
+   "idee": "Le propitiatoire, lieu du pardon, s'accomplit dans le Christ et son sang.",
+   "apres": "Les fils d’Aaron font “l’expiation pour Israël” : le sang des sacrifices obtient le pardon des fautes du peuple. Au jour du Grand Pardon, le grand prêtre en aspergeait le propitiatoire, posé sur l’arche (Lévitique 16:15), et le Catéchisme rappelle que « le propitiatoire était le lieu de la présence de Dieu » (n° 433). Paul dit du Christ : “C’est lui que Dieu a présenté comme le propitiatoire, le lieu du pardon, par son sang” (Romains 3:25).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "9:33",
+   "action": "reecrire",
+   "idee": "La louange de Dieu ne s'interrompt pas : la Liturgie des Heures.",
+   "apres": "Les chantres du Temple sont déchargés de toute autre tâche, “à l’ouvrage jour et nuit” : la louange de Dieu ne s’interrompt pas. L’Église garde cette louange continue dans la Liturgie des Heures. Le Catéchisme la rattache à la consigne de Paul, “Priez sans relâche” (1 Thessaloniciens 5:17), et dit qu’elle est faite pour que « le déroulement du jour et de la nuit soit consacré par la louange de Dieu » (n° 1174).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P34.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "10:4",
+   "action": "supprimer",
+   "idee": "Le suicide et l'espérance du salut.",
+   "apres": "",
+   "raison": "Le même récit a sa note en 1 Samuel 31:4, avec le même enseignement (Catéchisme, n° 2280-2283).",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "10:13",
+   "action": "supprimer",
+   "idee": "Le refus de toute divination.",
+   "apres": "",
+   "raison": "L'idée est portée par 1 Samuel 28:7, la scène elle-même, et par 2 Chroniques 33:6.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "11:3",
+   "action": "reecrire",
+   "idee": "Le Messie, le Christ, est l'oint de Dieu, fils de David.",
+   "apres": "Les anciens “oignirent David pour roi” : l’huile le consacre pour la mission que Dieu lui confie. Celui qui a reçu l’onction est, en hébreu, le *mashiah*, l’« oint ». Le Catéchisme explique que le mot « Christ » traduit en grec l’hébreu « Messie », qui veut dire « oint » (n° 436). Appeler Jésus le Christ, c’est le reconnaître comme l’Oint promis à la maison de David.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "11:18",
+   "action": "supprimer",
+   "idee": "La libation de David : offrir à Dieu ce qui a coûté la vie.",
+   "apres": "",
+   "raison": "La même scène a sa note en 2 Samuel 23:16.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "12:33",
+   "action": "reecrire",
+   "idee": "Discerner les signes des temps à la lumière de l'Évangile.",
+   "apres": "Les fils d’Issachar savent lire leur époque pour voir “ce que devait faire Israël”. Jésus reproche à ses auditeurs d’en être incapables : “L’aspect du ciel, vous savez l’interpréter ; mais les signes des temps, vous n’en êtes pas capables !” (Matthieu 16:3). L’Église reçoit cette tâche : elle « a le devoir, à tout moment, de scruter les signes des temps et de les interpréter à la lumière de l’Évangile » (Gaudium et spes, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "13:10",
+   "action": "supprimer",
+   "idee": "La sainteté de Dieu (mort d'Ouzza).",
+   "apres": "",
+   "raison": "Le même récit a sa note en 2 Samuel 6:7 ; l'explication propre aux Chroniques est portée par 1 Chroniques 15:13.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "13:14",
+   "action": "supprimer",
+   "idee": "Marie, arche d'alliance (trois mois chez Obed-Édom).",
+   "apres": "",
+   "raison": "L'idée (l'arche et la Visitation, les trois mois) est portée par 2 Samuel 6:9.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "14:10",
+   "action": "supprimer",
+   "idee": "Consulter Dieu avant d'agir.",
+   "apres": "",
+   "raison": "Le même récit a sa note en 2 Samuel 5:23, avec la même idée.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "15:13",
+   "action": "reecrire",
+   "idee": "Le service des choses saintes se reçoit de Dieu ; nul ne s'attribue le sacerdoce.",
+   "apres": "La première fois, l’arche avait été chargée sur un chariot, alors que seuls les lévites devaient la porter, “car c’est eux que le Seigneur a choisis” (1 Chroniques 15:2). Le service des choses saintes se reçoit de Dieu. La lettre aux Hébreux le dit du sacerdoce : “Nul ne s’attribue à soi-même cet honneur ; on y est appelé par Dieu, comme le fut Aaron” (Hébreux 5:4), et le Catéchisme en conclut que « nul n’a un droit à recevoir le sacrement de l’Ordre » (n° 1578).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4R.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "15:16",
+   "action": "reecrire",
+   "idee": "Le chant sacré fait partie du culte rendu à Dieu.",
+   "apres": "Pour accompagner l’arche, David établit des chantres avec harpes, lyres et cymbales : la joie du culte doit se faire entendre. Le chant entre dans la prière d’Israël, et l’Église l’a gardé dans la sienne. Le concile Vatican II affirme que la tradition musicale de l’Église « constitue un trésor d’une valeur inestimable », qui l’emporte sur les autres arts (Sacrosanctum Concilium, n° 112).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "15:29",
+   "action": "supprimer",
+   "idee": "La joie de la foi exprimée par le corps.",
+   "apres": "",
+   "raison": "La même scène a ses notes en 2 Samuel 6:14 et 6:22.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:4",
+   "action": "reecrire",
+   "idee": "Faire mémoire de Dieu rend présentes ses œuvres : le sens du mémorial.",
+   "apres": "Les lévites sont établis pour “faire mémoire du Seigneur”, lui rendre grâce et le louer. Dans la Bible, faire mémoire va plus loin que se souvenir : le Catéchisme explique que, dans la célébration liturgique des événements du salut, « ils deviennent d’une certaine façon présents et actuels » (n° 1363). C’est en ce sens que l’Eucharistie est le mémorial de la Pâque du Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:10",
+   "action": "reecrire",
+   "idee": "Chercher Dieu est déjà une joie, et c'est lui qui appelle chacun à le chercher.",
+   "apres": "Le chant fait de la recherche de Dieu une joie : “que se réjouisse le cœur de ceux qui cherchent le Seigneur”. Le Catéchisme cite ce verset du psaume 105 et ajoute que, si l’homme peut oublier Dieu, « Dieu, Lui, ne cesse d’appeler tout homme à Le chercher pour qu’il vive et trouve le bonheur » (n° 30). Celui qui cherche Dieu répond déjà à son appel.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:23",
+   "action": "reecrire",
+   "idee": "Le salut à annoncer porte un nom : Jésus, « Dieu sauve ».",
+   "apres": "Dans “annoncez son salut”, le mot hébreu est *yeshouah*, « salut », de la racine qui veut dire « sauver ». Le nom de Jésus dit la même chose : le Catéchisme rappelle qu’il veut dire en hébreu « Dieu sauve » (n° 430). L’ange l’explique à Joseph : “c’est lui qui sauvera son peuple de ses péchés” (Matthieu 1:21). Le salut que la terre entière doit annoncer de jour en jour porte désormais un nom.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_chronicles/16-23.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:26",
+   "action": "reecrire",
+   "idee": "Le Créateur seul est Dieu ; les idoles ne sont rien.",
+   "apres": "Le texte joue sur les mots : les dieux, en hébreu *elohim*, ne sont que des *elilim*, des « riens », des choses sans valeur. Ce qui les sépare du vrai Dieu tient en une phrase : “le Seigneur a fait les cieux”. Le Créateur seul est Dieu. Paul annonce la même chose aux païens de Lystre : il faut “quitter ces idoles vaines pour vous tourner vers le Dieu vivant, qui a fait le ciel, la terre, la mer et tout ce qu’ils renferment” (Actes des Apôtres 14:15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_chronicles/16-26.htm",
+    "https://biblehub.com/hebrew/457.htm",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:29",
+   "action": "reecrire",
+   "idee": "L'adoration, premier acte de la religion, reconnaît Dieu comme Dieu.",
+   "apres": "Le chant appelle à se prosterner : “prosternez-vous devant le Seigneur, éclatant de sainteté”. Le corps dit alors ce que le cœur reconnaît. Le Catéchisme fait de l’adoration l’acte premier de la vertu de religion : « Adorer Dieu, c’est le reconnaître comme Dieu, comme le Créateur et le Sauveur » (n° 2096).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:34",
+   "action": "supprimer",
+   "idee": "L'amour fidèle (*ḥesed*) de Dieu est éternel.",
+   "apres": "",
+   "raison": "Ce refrain a sa note en Psaumes 136:1, avec la même idée (Catéchisme, n° 214).",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:36",
+   "action": "reecrire",
+   "idee": "Dire Amen est un acte de foi.",
+   "apres": "Le chant s’achève sur le “Amen !” de tout le peuple. Le Catéchisme explique que ce mot hébreu vient de la même racine que le mot « croire », une racine qui exprime « la solidité, la fiabilité, la fidélité » (n° 1062). Quand le peuple dit Amen à la louange de Dieu, il fait un acte de foi : il s’appuie sur la fidélité de celui qu’il bénit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2N.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "17:12",
+   "action": "supprimer",
+   "idee": "Le règne du fils de David n'aura pas de fin.",
+   "apres": "",
+   "raison": "La même promesse a ses notes en 2 Samuel 7:12 et 7:16, avec Luc 1:32-33.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "17:13",
+   "action": "reecrire",
+   "idee": "Le fils promis à David est le Fils de Dieu, que la lettre aux Hébreux reconnaît dans le Christ.",
+   "apres": "Les Chroniques reprennent la promesse faite à David sans la phrase qui suit dans le livre de Samuel : “S’il commet une faute, je le corrigerai” (2 Samuel 7:14). Le fils annoncé y paraît sans faute. La lettre aux Hébreux applique ces mots au Christ, plus grand que les anges : “Je serai pour lui un père, et il sera pour moi un fils” (Hébreux 1:5). Jésus est ce Fils au sens plein, le Fils éternel du Père.",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "17:16",
+   "action": "supprimer",
+   "idee": "L'humilité dans la prière devant les promesses de Dieu.",
+   "apres": "",
+   "raison": "La même prière a sa note en 2 Samuel 7:18, et l'humilité comme fondement de la prière est portée par 2 Samuel 6:22.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "18:14",
+   "action": "supprimer",
+   "idee": "Le roi juste et le Messie, Germe juste.",
+   "apres": "",
+   "raison": "Le même verset (2 Samuel 8:15) a sa note avec la même idée, comme Jérémie 23:5.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "19:13",
+   "action": "supprimer",
+   "idee": "Agir de toutes ses forces et remettre l'issue à Dieu.",
+   "apres": "",
+   "raison": "Le même verset (2 Samuel 10:12) a sa note avec la même idée (Catéchisme, n° 2834).",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "20:3",
+   "action": "supprimer",
+   "idee": "Le sort des Ammonites et le respect des prisonniers.",
+   "apres": "",
+   "raison": "Note surtout textuelle (variante d'une lettre avec 2 Samuel 12:31), sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:1",
+   "action": "reecrire",
+   "idee": "Satan tente, Dieu le permet ; sa puissance est limitée.",
+   "apres": "Le livre de Samuel disait que le Seigneur “excita David” à faire le dénombrement (2 Samuel 24:1). Les Chroniques nomment l’auteur de la tentation : Satan. Dieu permet l’action du tentateur, mais “lui-même ne tente personne” (Jacques 1:13). Le Catéchisme enseigne que Satan « n’est qu’une créature » et que sa puissance « n’est cependant pas infinie », car son action est permise par la Providence (n° 395).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:8",
+   "action": "supprimer",
+   "idee": "La contrition et l'aveu du péché.",
+   "apres": "",
+   "raison": "Le même aveu a ses notes en 2 Samuel 24:10 et 12:13 (contrition, Catéchisme, n° 1451).",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:15",
+   "action": "reecrire",
+   "idee": "Dieu est immuable ; la Bible dit en langage humain sa miséricorde.",
+   "apres": "Quand “le Seigneur regarda et renonça au malheur”, la Bible parle de Dieu comme d’un homme qui revient sur sa décision. L’Église lit ces mots à la lumière de sa foi en un Dieu immuable, que confesse le IVe concile du Latran (Catéchisme, n° 202). Le texte dit dans une langue humaine ce que Dieu veut depuis toujours, et que Jacques résume : “la miséricorde l’emporte sur le jugement” (Jacques 2:13).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:17",
+   "action": "supprimer",
+   "idee": "Le roi pasteur qui s'offre pour ses brebis.",
+   "apres": "",
+   "raison": "La même prière a sa note en 2 Samuel 24:17, avec la même idée.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:24",
+   "action": "supprimer",
+   "idee": "Ne pas offrir à Dieu ce qui ne coûte rien.",
+   "apres": "",
+   "raison": "La même parole a sa note en 2 Samuel 24:24, avec la même idée.",
+   "sources": []
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "22:1",
+   "action": "reecrire",
+   "idee": "Dieu fixe sa demeure là où il a fait grâce.",
+   "apres": "David reconnaît le lieu du Temple sur l’aire d’Ornân, là où le feu du ciel a répondu à sa prière et où l’ange “remit son épée au fourreau” (1 Chroniques 21:26-27). La maison de Dieu s’élèvera à l’endroit même où Dieu a arrêté le châtiment et accueilli le sacrifice du pécheur repenti.",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "22:9",
+   "action": "reecrire",
+   "idee": "Le roi de paix annonce le Christ, Prince de la paix, source de toute paix.",
+   "apres": "Le nom de Salomon, en hébreu *Shelomoh*, vient de *shalom*, « paix » : Dieu le donne au fils qui bâtira le Temple, parce que David a versé trop de sang (1 Chroniques 22:8). Isaïe annonce un plus grand que lui, le “Prince de la paix” (Isaïe 9:5), et le Catéchisme enseigne que « la paix terrestre est image et fruit de la paix du Christ » (n° 2305).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_chronicles/22-9.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "23:13",
+   "action": "reecrire",
+   "idee": "Le sacerdoce d'Aaron préfigure celui du Christ, unique médiateur.",
+   "apres": "Aaron et ses fils sont “mis à part” pour offrir l’encens, servir Dieu et “bénir en son nom”. Le Catéchisme rappelle que Dieu avait choisi, au sein d’Israël, la tribu de Lévi pour le service liturgique (n° 1539), et que tout ce que ce sacerdoce préfigurait trouve son accomplissement dans le Christ, unique médiateur entre Dieu et les hommes (n° 1544).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "23:30",
+   "action": "reecrire",
+   "idee": "Le matin et le soir, pôles de la prière de l'Église.",
+   "apres": "Les lévites louent Dieu “chaque matin et chaque soir”, aux heures du sacrifice quotidien (Exode 29:39). Le psaume fait de la prière du soir une offrande : “Que ma prière monte devant toi comme l’encens, mes mains levées, comme l’offrande du soir !” (Psaumes 141:2). L’Église a gardé ce rythme : selon le concile Vatican II, les laudes du matin et les vêpres du soir « constituent les deux pôles de l’office quotidien » (Sacrosanctum Concilium, n° 89).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "24:10",
+   "action": "reecrire",
+   "idee": "Dieu ouvre la Nouvelle Alliance au cœur du culte de l'Ancienne.",
+   "apres": "Abiya donne son nom à la huitième classe de prêtres. Près de mille ans plus tard, Luc présente Zacharie, “de la classe sacerdotale d’Abia” (Luc 1:5) : c’est pendant le service de sa classe, à l’heure de l’encens, qu’un ange lui annonce la naissance de Jean-Baptiste (Luc 1:8-11). Dieu ouvre la Nouvelle Alliance au cœur même du culte qu’il avait donné à Israël.",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "28:9",
+   "action": "reecrire",
+   "idee": "Dieu se laisse trouver par qui le cherche ; seul l'abandon volontaire sépare de lui pour toujours.",
+   "apres": "David met devant Salomon deux chemins : chercher Dieu, et il “se laissera trouver”, ou l’abandonner, et il le rejettera “pour toujours”. Le rejet suit l’abandon, il ne le précède pas. L’Église l’enseigne de l’enfer : « Dieu ne prédestine personne à aller en enfer » ; il y faut « une aversion volontaire de Dieu » (Catéchisme, n° 1037). Jésus le promet à tous : “qui cherche trouve” (Matthieu 7:8).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "28:19",
+   "action": "reecrire",
+   "idee": "Le Temple terrestre est la copie du sanctuaire du ciel, où le Christ est entré.",
+   "apres": "David remet à Salomon un modèle qu’il dit tenir de Dieu, comme Moïse avait reçu le modèle de la Tente : “Regarde, et fais tout selon le modèle qui t’est montré sur la montagne” (Exode 25:40). La lettre aux Hébreux en tire que ce culte “n’est qu’une copie et une ombre des réalités célestes” (Hébreux 8:5). Le Christ, lui, est entré “dans le ciel même, pour paraître désormais, en notre faveur, devant la face de Dieu” (Hébreux 9:24).",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:9",
+   "action": "reecrire",
+   "idee": "Dieu aime celui qui donne librement et avec joie.",
+   "apres": "Le peuple donne “d’un cœur intègre”, sans y être contraint, et la joie gagne jusqu’au roi. Le don qui plaît à Dieu vient du cœur, et Paul en fait une règle pour l’Église : “Que chacun donne selon ce qu’il a décidé dans son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie” (2 Corinthiens 9:7).",
+   "raison": "",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:11",
+   "action": "reecrire",
+   "idee": "La louange rend à Dieu la royauté, la puissance et la gloire, comme la doxologie du Notre Père.",
+   "apres": "David rend tout à Dieu : “la grandeur, la puissance, la splendeur, la victoire et la majesté”, puis “la royauté”. La doxologie qui conclut le Notre Père rend de même à Dieu le règne, la puissance et la gloire. Le Catéchisme explique qu’elle reprend les trois premières demandes, le Nom, le Règne et la Volonté de Dieu, sous forme d’adoration et d’action de grâce (n° 2855).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA8.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:14",
+   "action": "reecrire",
+   "idee": "Offrir à Dieu, c'est lui rendre ses propres dons, comme à la présentation des dons de la messe.",
+   "apres": "“Tout vient de toi, et nous te donnons ce que nous avons reçu de ta main” : l’offrande rend à Dieu ses propres dons. L’Eucharistie commence de la même manière. Le Catéchisme cite saint Irénée : l’Église offre au Créateur, « avec action de grâce ce qui provient de sa création », et la présentation des offrandes « confie les dons du créateur entre les mains du Christ » (n° 1350).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3V.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:15",
+   "action": "reecrire",
+   "idee": "Le croyant est un pèlerin sur la terre, en marche vers la patrie céleste.",
+   "apres": "David et son peuple se disent devant Dieu des “immigrés” et des “hôtes de passage”, comme leurs pères. La lettre aux Hébreux dit des patriarches qu’ils se confessaient “étrangers et voyageurs sur la terre” (Hébreux 11:13), parce qu’ils désiraient “la patrie céleste” (Hébreux 11:16). Le concile Vatican II parle de même de « l’Église en pèlerinage » (Lumen gentium, n° 48) : les croyants sont en route, et leur demeure est auprès de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:28",
+   "action": "supprimer",
+   "idee": "Se préparer à une bonne mort.",
+   "apres": "",
+   "raison": "« Rassasié de jours » se dit aussi d'Abraham, d'Isaac et de Job : la note sur la préparation à la mort n'a rien de propre à ce verset.",
+   "sources": []
+  }
+ ]
+}

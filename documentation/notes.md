@@ -42,5 +42,6 @@ Une note est la même pour la Chérubin et pour la Séraphin : elle tient au ver
 ## Façon de travailler
 
 - Les notes s'écrivent et se relisent par des agents, un par livre ou par groupe de livres, selon l'ampleur. Un autre agent, qui n'a pas écrit les notes, les relit ensuite sur ces règles et sur l'exactitude des faits ; l'IA principale corrige d'après son rapport.
+- À la toute fin, après la relecture et ses corrections, chaque note passe une dernière fois par la skill humaniser, et l'on cherche dans chaque livre, chapitre par chapitre, les versets qui portent un point de foi fort et n'ont pas encore de note. Une note créée à ce moment est relue à son tour par un autre agent, puis passe par humaniser.
 - Pour montrer des notes à Emmanuel, l'IA donne le verset, la note d'avant et la note d'après, en texte complet.
 - L'interrupteur `contenu/notes-bible.json` montre ou masque toutes les notes sur le site ; il reste fermé tant qu'Emmanuel n'a pas validé les notes reprises.

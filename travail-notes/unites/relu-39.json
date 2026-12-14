@@ -1,0 +1,938 @@
+{
+ "unite": 39,
+ "decisions": [
+  {
+   "livre": "actes",
+   "ref": "13:2",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint, Personne divine, appelle lui-même à la mission, et l’Église l’écoute dans la prière.",
+   "apres": "L’Esprit Saint parle en personne : il réclame Barnabé et Saul pour lui, “pour l’œuvre à laquelle je les ai appelés”. L’expression “Mettez-moi à part” traduit le grec *aphorizō*, « séparer », « réserver », celui que Paul emploie pour dire sa vocation : “mis à part pour la Bonne Nouvelle de Dieu” (Romains 1:1). L’Église d’Antioche reçoit cet appel pendant qu’elle célèbre le culte et jeûne. Elle impose les mains à ceux que l’Esprit a choisis, et Luc précise qu’ils partent envoyés par l’Esprit Saint (Actes 13:4).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/acts/13.htm (Ac 13:2, ἀφορίσατε, Strong 873)",
+    "https://biblehub.com/interlinear/romans/1.htm (Rm 1:1, ἀφωρισμένος, Strong 873)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Mot grec *aphorizō* vérifié (Actes 13:2 et Romains 1:1) ; point de foi propre (l’Esprit parle en personne et appelle)."
+  },
+  {
+   "livre": "actes",
+   "ref": "13:9",
+   "action": "supprimer",
+   "idee": "Le double nom de Saul-Paul.",
+   "apres": "",
+   "raison": "La note retraçait l’usage des noms Saul et Paul : un fait d’histoire, sans point de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : fait d’histoire (les deux noms), sans point de foi."
+  },
+  {
+   "livre": "actes",
+   "ref": "13:22",
+   "action": "reecrire",
+   "idee": "David est l’homme « selon le cœur de Dieu » par sa docilité et son repentir, modèle de la prière.",
+   "apres": "Paul unit deux paroles de l’Écriture : “J’ai trouvé David, mon serviteur” (Psaumes 89:21) et “un homme selon son cœur” (1 Samuel 13:14). Ce David a pourtant péché gravement. Ce qui le rend cher à Dieu, c’est qu’il revient toujours à lui et cherche à faire “toutes mes volontés”. Le Catéchisme le nomme le roi « selon le cœur de Dieu », dont la soumission à la volonté divine, la louange et le repentir sont devenus le modèle de la prière du peuple (n° 2579).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM (n° 2579)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2579 vérifiée ; versets de la Chérubin exacts."
+  },
+  {
+   "livre": "actes",
+   "ref": "13:33",
+   "action": "reecrire",
+   "idee": "La Résurrection manifeste que Jésus est le Fils de Dieu.",
+   "apres": "Le deuxième psaume met ces mots dans la bouche du Seigneur parlant au roi qu’il a établi sur Sion (Psaumes 2:6-7). Paul y lit la Résurrection : ce jour-là, Dieu montre au grand jour qui est Jésus, “établi Fils de Dieu avec puissance selon l’Esprit de sainteté par sa résurrection d’entre les morts” (Romains 1:4). Le Catéchisme cite ce passage des Actes et conclut : « La vérité de la divinité de Jésus est confirmée par sa Résurrection » (n° 653). Pâques révèle ce que Jésus est depuis toujours.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (n° 653, citant Ac 13, 32.34)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 653 vérifiée (le Catéchisme y cite Ac 13, 32.34)."
+  },
+  {
+   "livre": "actes",
+   "ref": "13:38",
+   "action": "reecrire",
+   "idee": "La Loi ne pouvait rendre juste ; le Christ justifie celui qui croit, en le renouvelant intérieurement.",
+   "apres": "La Loi de Moïse montrait le bien, mais elle ne pouvait pas rendre l’homme juste ; Paul annonce que, par le Christ, “quiconque croit se trouve justifié” (Actes 13:39). Le Catéchisme dit de la Loi qu’elle « ne donne pas de soi la force, la grâce de l’Esprit pour l’accomplir » (n° 1963). La justification donne cette grâce : elle « comporte donc la rémission des péchés, la sanctification et la rénovation de l’homme intérieur » (n° 1989, d’après le concile de Trente).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6P.HTM (n° 1963)",
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM (n° 1989)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 1963 et 1989 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "13:46",
+   "action": "reecrire",
+   "idee": "Israël a reçu la parole de Dieu le premier, et son refus n’annule pas l’appel de Dieu.",
+   "apres": "“C’est à vous d’abord” : dans chaque ville, Paul va d’abord à la synagogue, et il en fait une règle de l’Évangile, “du Juif d’abord, puis du Grec” (Romains 1:16). Le refus d’une partie d’Israël ouvre la mission aux nations, mais il ne révoque pas le choix de Dieu, car “les dons de Dieu et son appel sont irrévocables” (Romains 11:29). Le Vendredi saint, l’Église prie pour le peuple juif, celui « à qui Dieu a parlé en premier » (Catéchisme, n° 839).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 839, MR, Vendredi saint, oraison universelle VI)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 839 vérifiée (oraison universelle du Vendredi saint)."
+  },
+  {
+   "livre": "actes",
+   "ref": "13:47",
+   "action": "reecrire",
+   "idee": "La mission de l’Église est de porter à toutes les nations la lumière du Christ.",
+   "apres": "Isaïe disait ces mots du Serviteur du Seigneur (Isaïe 49:6), et Syméon les applique à l’enfant Jésus (Luc 2:32). Paul et Barnabé les reçoivent comme un ordre adressé à eux : la lumière du Christ passe par ses envoyés. Le concile Vatican II ouvre sa constitution sur l’Église par ces mots : « Le Christ est la lumière des peuples », et il veut répandre sur tous les hommes, par l’annonce de l’Évangile, cette clarté qui resplendit sur le visage de l’Église (Lumen gentium, n° 1 ; Catéchisme, n° 748).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P20.HTM (n° 748, citant LG 1)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Paraphrase de Lumen gentium 1 rendue exacte : c’est le Concile qui désire répandre la clarté du Christ, qui resplendit sur le visage de l’Église (vérifié au n° 748)."
+  },
+  {
+   "livre": "actes",
+   "ref": "13:48",
+   "action": "reecrire",
+   "idee": "La foi répond à un dessein de Dieu qui précède l’homme et inclut sa réponse libre.",
+   "apres": "Le mot “destinés” traduit le grec *tetagmenoi*, du verbe *tassō*, « ranger », « assigner » : la foi de ces païens répond à un dessein de Dieu qui les précède. L’Église n’en fait pas un sort fixé d’avance malgré l’homme. Pour Dieu, dit le Catéchisme, « tous les moments du temps sont présents dans leur actualité », et il établit son dessein éternel de prédestination « en y incluant la réponse libre de chaque homme à sa grâce » (n° 600).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5021.htm (τεταγμένοι, Ac 13:48)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 600)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*tetagmenoi* (*tassō*) et citations du n° 600 vérifiés."
+  },
+  {
+   "livre": "actes",
+   "ref": "14:15",
+   "action": "reecrire",
+   "idee": "Le sacrifice, signe d’adoration, n’est dû qu’à Dieu seul, le Créateur.",
+   "apres": "On veut offrir à Barnabé et à Paul des taureaux en sacrifice, comme à Zeus et à Hermès (Actes 14:13). Ils déchirent leurs vêtements, le geste que l’Écriture connaît devant un blasphème (Matthieu 26:65), et ils renvoient la foule au “Dieu vivant, qui a fait le ciel, la terre, la mer”. Le sacrifice revient à lui seul : « Il est juste d’offrir à Dieu des sacrifices en signe d’adoration et de reconnaissance, de supplication et de communion » (Catéchisme, n° 2099).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM (n° 2099)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2099 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "14:17",
+   "action": "reecrire",
+   "idee": "Dieu se fait connaître de tout homme par la création, et la raison peut le connaître avec certitude.",
+   "apres": "Paul parle à des païens qui n’ont pas les Écritures. Il part de ce qu’ils voient : la pluie, les saisons, la nourriture, par lesquelles Dieu “n’a pas cessé de se rendre témoignage”. L’Église en fait un point de foi : elle « tient et enseigne que Dieu, principe et fin de toutes choses, peut être connu avec certitude par la lumière naturelle de la raison humaine à partir des choses créées » (Catéchisme, n° 36, d’après le concile Vatican I).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PC.HTM (n° 36, DS 3004)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 36 vérifiée (Vatican I, DS 3004)."
+  },
+  {
+   "livre": "actes",
+   "ref": "14:22",
+   "action": "reecrire",
+   "idee": "Le disciple entre dans le Royaume par le chemin de croix de son Maître.",
+   "apres": "Les mots “il nous faut” traduisent le grec *dei*, « il est nécessaire ». C’est le verbe que Jésus ressuscité emploie pour sa Passion : “Ne fallait-il pas que le Christ souffre cela et qu’il entre dans sa gloire ?” (Luc 24:26). Le disciple prend le chemin de son Maître, par l’épreuve jusqu’au Royaume. Le Catéchisme le rappelle : le Christ appelle ses disciples « à prendre leur croix et à le suivre », et il offre à tous la possibilité d’être associés à son mystère pascal (n° 618).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/acts/14-22.htm (δεῖ, Strong 1163)",
+    "https://biblehub.com/text/luke/24-26.htm (ἔδει, Strong 1163)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 618)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Paraphrase du n° 618 rendue exacte : le Christ « offre » à tous la possibilité d’être associés au mystère pascal (la note disait qu’il le « donne à chacun »)."
+  },
+  {
+   "livre": "actes",
+   "ref": "14:23",
+   "action": "reecrire",
+   "idee": "Les Apôtres donnent à chaque Église des ministres ; de là vient le ministère des prêtres.",
+   "apres": "Le mot “presbytres” transcrit le grec *presbyteros*, « plus âgé », « ancien », d’où vient le mot français « prêtre ». Dans chaque Église qu’ils ont fondée, Paul et Barnabé établissent des responsables, après la prière et le jeûne : la communauté reçoit ses pasteurs des Apôtres. Le Catéchisme reprend le concile Vatican II : « Le ministère ecclésiastique, institué par Dieu, est exercé dans la diversité des ordres par ceux que déjà depuis l’antiquité on appelle évêques, prêtres, diacres » (n° 1554).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/acts/14-23.htm (πρεσβυτέρους, Strong 4245)",
+    "https://www.cnrtl.fr/etymologie/prêtre",
+    "https://www.vatican.va/archive/FRA0013/__P4O.HTM (n° 1554, citant LG 28)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*presbyteros* et l’étymologie de « prêtre » vérifiés ; citation du n° 1554 exacte (d’après LG 28) ; idée distincte d’Actes 6:6 (imposition des mains) et de 20:28."
+  },
+  {
+   "livre": "actes",
+   "ref": "14:27",
+   "action": "reecrire",
+   "idee": "C’est Dieu qui ouvre la porte de la foi et qui agit par ses envoyés.",
+   "apres": "Paul et Barnabé rendent compte de leur mission en nommant son auteur : Dieu a agi “avec eux”, et c’est lui qui “avait ouvert aux païens la porte de la foi”. Ses envoyés travaillent, mais l’entrée dans la foi reste son œuvre. Benoît XVI a repris l’image dans sa lettre *Porta fidei*, « la porte de la foi » (2011) : cette porte « introduit à la vie de communion avec Dieu et permet l’entrée dans son Église » (n° 1).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/benedict-xvi/fr/motu_proprio/documents/hf_ben-xvi_motu-proprio_20111011_porta-fidei.html (n° 1)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation de Porta fidei, n° 1, vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "15:6",
+   "action": "supprimer",
+   "idee": "L’assemblée de Jérusalem tranche une question de foi.",
+   "apres": "",
+   "raison": "L’autorité de l’assemblée de Jérusalem, guidée par l’Esprit, est mieux portée par la note de 15:28, où la décision est attribuée à l’Esprit Saint et aux Apôtres.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’autorité de l’assemblée guidée par l’Esprit est portée par 15:28, qui reprend le n° 891."
+  },
+  {
+   "livre": "actes",
+   "ref": "15:11",
+   "action": "reecrire",
+   "idee": "Juifs et païens sont sauvés de la même manière : par la grâce du Christ, reçue dans la foi.",
+   "apres": "On demandait si les païens devaient se faire circoncire pour être sauvés (Actes 15:1). Pierre retourne la question : les Juifs eux-mêmes sont sauvés “exactement comme eux”, “par la grâce du Seigneur Jésus”. Il n’y a qu’un chemin de salut pour tous, et c’est un don. Paul le dira aux Romains : “il n’y a pas de différence : tous ont péché et sont privés de la gloire de Dieu, et ils sont justifiés gratuitement par sa grâce” (Romains 3:22-24).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Actes 15:1, Romains 3:22-24"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La définition de la grâce (Catéchisme, n° 1996) est déjà citée sous Actes 9:15 (unité 38) ; remplacée par Romains 3:22-24, qui porte l’idée propre du verset : un seul chemin de salut, sans différence entre Juifs et païens."
+  },
+  {
+   "livre": "actes",
+   "ref": "15:20",
+   "action": "supprimer",
+   "idee": "Les abstentions demandées aux païens convertis.",
+   "apres": "",
+   "raison": "Le décret porte des mesures de discipline propres à ce temps ; ce que le passage a de doctrinal (l’autorité des Apôtres guidés par l’Esprit) est porté par la note de 15:28.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : mesures de discipline de ce temps ; le doctrinal est en 15:28."
+  },
+  {
+   "livre": "actes",
+   "ref": "15:28",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint assiste les pasteurs de l’Église quand ils tranchent ensemble une question de foi ; l’assemblée de Jérusalem en est le premier exemple.",
+   "apres": "“L’Esprit Saint et nous-mêmes” : les Apôtres et les presbytres réunis à Jérusalem nomment l’Esprit en premier, comme l’auteur de leur décision. Jésus l’avait promis : l’Esprit de vérité “vous conduira dans la vérité tout entière” (Jean 16:13). L’Église garde cette assurance quand ses pasteurs tranchent ensemble une question de foi : « L’infaillibilité promise à l’Église réside aussi dans le corps des évêques » quand il exerce son magistère suprême avec le successeur de Pierre, surtout dans un concile œcuménique (Catéchisme, n° 891).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 891, citant LG 25)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Deux citations du Catéchisme (n° 884 et 891) empilées : une seule gardée, le n° 891, avec sa suite exacte (magistère suprême avec le successeur de Pierre, surtout dans un concile œcuménique), qui reprend ce que portait la note supprimée de 15:6. « Anciens » remplacé par « presbytres », le mot de la Chérubin (Actes 15:22-23)."
+  },
+  {
+   "livre": "actes",
+   "ref": "15:39",
+   "action": "supprimer",
+   "idee": "Le désaccord entre Paul et Barnabé.",
+   "apres": "",
+   "raison": "Le désaccord est un fait de l’histoire missionnaire ; l’idée de la note (Dieu tire un bien de ce qu’il permet) conviendrait à quantité d’autres versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée générale (Dieu tire le bien du mal) qui conviendrait à quantité de versets."
+  },
+  {
+   "livre": "actes",
+   "ref": "16:7",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint est l’Esprit du Fils autant que du Père, inséparable de lui ; par lui, le Christ ressuscité conduit sa mission.",
+   "apres": "Le verset 6 parle de “l’Esprit Saint”, le verset 7 de “l’Esprit de Jésus” : c’est le même Esprit, que Paul appelle aussi “l’Esprit de son Fils” (Galates 4:6). Il est l’Esprit du Père et du Fils, de même nature divine qu’eux. Le Catéchisme le dit : « Consubstantiel au Père et au Fils, il en est inséparable » (n° 689). En barrant à Paul la route de la Bithynie, c’est donc le Christ ressuscité qui conduit sa mission par son Esprit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1U.HTM (n° 689)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La citation du n° 689 ne contenait pas ce que la note lui faisait dire ; remplacée par la phrase exacte (« Consubstantiel… inséparable »), qui donne l’angle propre du verset (l’Esprit de Jésus) et évite de redire Actes 5:3 (l’Esprit est Dieu)."
+  },
+  {
+   "livre": "actes",
+   "ref": "16:9",
+   "action": "supprimer",
+   "idee": "La vision du Macédonien.",
+   "apres": "",
+   "raison": "La vision marque une étape de la mission (le passage en Europe) ; la note en tirait une leçon générale sans point de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : étape de la mission, leçon générale."
+  },
+  {
+   "livre": "actes",
+   "ref": "16:14",
+   "action": "reecrire",
+   "idee": "La foi naît d’une grâce de Dieu qui ouvre le cœur, à laquelle l’homme répond librement.",
+   "apres": "Lydie écoute, mais c’est le Seigneur qui “lui ouvrit le cœur”. Sa foi commence par un don. Le Catéchisme l’enseigne : « Pour prêter cette foi, l’homme a besoin de la grâce prévenante et aidante de Dieu » (n° 153), une grâce qui vient avant tout effort et qui le soutient. La réponse reste libre, car « dans la foi, l’intelligence et la volonté humaines coopèrent avec la grâce divine » (n° 155), et Lydie y répond en se faisant baptiser avec sa maison (Actes 16:15).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (n° 153, 155)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 153 et 155 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "16:18",
+   "action": "reecrire",
+   "idee": "Le pouvoir sur le mal appartient au nom de Jésus ; l’Église l’exerce par l’exorcisme.",
+   "apres": "Paul dit à l’esprit : “Au nom de Jésus Christ, je te l’ordonne”. C’est ce nom qui agit, comme Jésus l’avait promis : “en mon nom, ils chasseront les démons” (Marc 16:17). L’Église continue ce ministère. « Quand l’Église demande publiquement et avec autorité, au nom de Jésus-Christ », qu’une personne soit protégée contre l’emprise du Malin, on parle d’exorcisme ; l’exorcisme solennel « ne peut être pratiqué que par un prêtre et avec la permission de l’évêque » (Catéchisme, n° 1673).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P52.HTM (n° 1673)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 1673 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "16:25",
+   "action": "reecrire",
+   "idee": "La louange rend gloire à Dieu pour lui-même, jusque dans l’épreuve.",
+   "apres": "Battus, les pieds dans les entraves, Paul et Silas chantent en pleine nuit, comme le psalmiste : “En pleine nuit, je me lève pour te rendre grâce” (Psaumes 119:62). Leur journée ne leur a rien donné dont remercier. Ils louent Dieu pour ce qu’il est. Le Catéchisme le dit de toute louange : « Elle le chante pour Lui-même, elle lui rend gloire, au-delà de ce qu’il fait, parce qu’IL EST » (n° 2639).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P95.HTM (n° 2639)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2639 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "16:31",
+   "action": "reecrire",
+   "idee": "La foi reçue en famille fait de la maison une Église domestique.",
+   "apres": "Paul et Silas promettent le salut au geôlier, “toi et ta maison”, et il est baptisé la nuit même, “lui et tous les siens” (Actes 16:33). Le Catéchisme renvoie à ce verset : aux origines, ceux qui se convertissaient voulaient que toute leur maison soit sauvée, et ces familles devenues croyantes « étaient des îlots de vie chrétienne dans un monde incroyant » (n° 1655). Le concile Vatican II nomme la famille, d’une vieille expression, « *Ecclesia domestica* », l’Église de la maison (n° 1656).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P50.HTM (n° 1655, citant Ac 16, 31 ; n° 1656)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le baptême des petits enfants et la « tradition immémoriale » du n° 1252 sont déjà portés par Actes 2:39 (unité 38) : la note passe à l’idée que le Catéchisme rattache à ce verset même (n° 1655, qui cite Ac 16, 31) : la famille croyante, Église domestique."
+  },
+  {
+   "livre": "actes",
+   "ref": "17:3",
+   "action": "reecrire",
+   "idee": "La Passion du Messie était annoncée par les Écritures, qui s’ouvrent à la lumière du Christ.",
+   "apres": "Les mots “il en expliquait le sens” traduisent le grec *dianoigō*, « ouvrir » : Paul ouvre les Écritures comme Jésus ressuscité sur la route d’Emmaüs, quand les disciples sentaient leur cœur brûler “tandis qu’il nous parlait sur la route et nous ouvrait les Écritures” (Luc 24:32). Ce qu’elles montrent alors, c’est un Messie qui souffre. Le dessein de Dieu, dit le Catéchisme, « avait été annoncé par avance dans l’Écriture comme un mystère de rédemption universelle » (n° 601).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1272.htm (διανοίγων Ac 17:3 ; διήνοιγεν Lc 24:32)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 601)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*dianoigō* vérifié en Actes 17:3 et Luc 24:32 ; citation du n° 601 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "17:11",
+   "action": "reecrire",
+   "idee": "Lire chaque jour l’Écriture, c’est apprendre à connaître le Christ.",
+   "apres": "Les Juifs de Bérée reçoivent Paul avec ardeur et vont chaque jour vérifier dans les Écritures ce qu’il annonce. Luc les en loue, car l’annonce du Christ se vérifie dans les Écritures. L’Église exhorte de même tous les chrétiens à lire souvent l’Écriture, avec le mot de saint Jérôme : « ignorer les Écritures, c’est ignorer le Christ » (Catéchisme, n° 133, d’après le concile Vatican II).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PT.HTM (n° 133, citant DV 25 et saint Jérôme)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 133 (saint Jérôme, DV 25) vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "17:23",
+   "action": "reecrire",
+   "idee": "Ce qui est vrai dans la recherche religieuse des hommes prépare à l’Évangile, que le Christ accomplit.",
+   "apres": "Paul prend au sérieux l’autel “Au dieu inconnu” : il y voit une attente, et il vient lui donner un nom. L’Église regarde ainsi les religions des hommes. Elle y reconnaît la recherche « du Dieu inconnu mais proche », et elle considère « tout ce qui peut se trouver de bon et de vrai dans les religions » comme « une préparation évangélique », une préparation à recevoir l’Évangile (Catéchisme, n° 843, d’après le concile Vatican II). Cette recherche trouve sa réponse dans le Christ, que Paul annonce.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 843, citant LG 16 ; cf. NA 2)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Exact au regard du concile : le n° 843 cite Lumen gentium 16 et renvoie à Nostra aetate 2 ; « d’après le concile Vatican II » est juste. Ajout des mots du n° 843 qui reprennent ce discours (« Dieu inconnu mais proche ») et explication de « préparation évangélique » pour le novice."
+  },
+  {
+   "livre": "actes",
+   "ref": "17:26",
+   "action": "reecrire",
+   "idee": "Le genre humain forme une seule famille par son origine commune.",
+   "apres": "Devant les Athéniens, Paul affirme que tous les peuples viennent d’un seul homme. Le Catéchisme cite ce verset pour enseigner que « grâce à la communauté d’origine le genre humain forme une unité » (n° 360). Aucun peuple ne peut donc se croire d’une autre souche que les autres : tous les hommes sont frères, créés par le même Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (n° 360, citant Ac 17, 26)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Chute finale qui redisait l’idée resserrée en une phrase (humaniser)."
+  },
+  {
+   "livre": "actes",
+   "ref": "17:28",
+   "action": "reecrire",
+   "idee": "Dieu est présent au plus intime de chaque créature, qu’il maintient dans l’être.",
+   "apres": "Paul le dit aux Athéniens : c’est en Dieu que nous avons “la vie, le mouvement et l’être”. La créature tient de lui, à chaque instant, ce qu’elle est, car le Créateur porte le monde qu’il a fait. Le Catéchisme cite ce verset : Dieu, infiniment plus grand que ses œuvres, « est présent au plus intime de ses créatures » (n° 300). Saint Augustin le disait « plus intime que le plus intime » de lui-même (Confessions, III, 6, 11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (n° 300, citant Ac 17, 28 et S. Augustin, Conf. 3, 6, 11)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Entrée corrigée : la note attribuait aux poètes grecs la phrase sur la vie, le mouvement et l’être, alors que le verset ne leur attribue que « Nous sommes aussi de sa race ». Citations du n° 300 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "17:30",
+   "action": "reecrire",
+   "idee": "L’ignorance involontaire excuse en partie, mais la venue du Christ fait de la conversion un appel pour tous.",
+   "apres": "Dieu a supporté avec patience les temps où les peuples ne le connaissaient pas. L’Église garde cette indulgence envers qui ignore sans faute : « L’ignorance involontaire peut diminuer sinon excuser l’imputabilité d’une faute grave » (Catéchisme, n° 1860). Mais le Christ est venu, et Dieu l’a ressuscité d’entre les morts (Actes 17:31) : la lumière est donnée, et l’appel à se convertir s’adresse désormais “à tous les hommes, partout”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM (n° 1860)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1860 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "17:32",
+   "action": "reecrire",
+   "idee": "La résurrection de la chair est le point de la foi qui rencontre le plus de contradiction.",
+   "apres": "Les Athéniens écoutaient Paul parler du Dieu créateur. Au mot de résurrection, ils se moquent ou s’en vont. Le Catéchisme renvoie à ce verset : « Dès le début, la foi chrétienne en la résurrection a rencontré incompréhensions et oppositions », et il cite saint Augustin : « Sur aucun point la foi chrétienne ne rencontre plus de contradiction que sur la résurrection de la chair » (n° 996). On admet volontiers une survie de l’âme ; le retour à la vie de ce corps mortel heurte davantage.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (n° 996)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 996 vérifiées (le Catéchisme renvoie à Ac 17, 32)."
+  },
+  {
+   "livre": "actes",
+   "ref": "17:34",
+   "action": "supprimer",
+   "idee": "Les premiers convertis d’Athènes.",
+   "apres": "",
+   "raison": "La note portait sur l’histoire de Denys l’Aréopagite et des écrits du Pseudo-Denys, sans point de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : histoire de Denys et du Pseudo-Denys, sans point de foi."
+  },
+  {
+   "livre": "actes",
+   "ref": "18:3",
+   "action": "reecrire",
+   "idee": "Le travail, vécu en union avec le Christ, sanctifie et collabore à son œuvre.",
+   "apres": "L’apôtre gagne son pain de ses mains en fabriquant des tentes, “pour n’être à la charge d’aucun de vous” (1 Thessaloniciens 2:9). Le Catéchisme donne au travail son sens chrétien : en le supportant « en union avec Jésus, l’artisan de Nazareth et le crucifié du Calvaire », « l’homme collabore d’une certaine façon avec le Fils de Dieu dans son Œuvre rédemptrice » ; le travail « peut être un moyen de sanctification » (n° 2427).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P88.HTM (n° 2427)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 2427 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "18:9",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité se tient avec ceux qu’il envoie, comme le Seigneur avec ses prophètes, et il l’a promis à toute son Église.",
+   "apres": "Le Seigneur donne lui-même la raison de son “Sois sans crainte” : “Car je suis avec toi” (Actes 18:10). Ce sont les mots de Dieu au jeune Jérémie : “Ne les crains pas, car je suis avec toi pour te délivrer” (Jérémie 1:8). Le Christ ressuscité parle à son envoyé comme le Seigneur parlait à ses prophètes, et cette présence ne lui sera pas retirée : il l’a promise à toute son Église, “tous les jours, jusqu’à la fin du monde” (Matthieu 28:20).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Actes 18:10, Jérémie 1:8, Matthieu 28:20"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Note appuyée sur l’Écriture seule, mais le point de foi est propre et nommé (le Ressuscité parle avec la formule de Dieu aux prophètes et reste présent à son Église). Leçon générale finale retirée ; la note s’arrête sur la promesse."
+  },
+  {
+   "livre": "actes",
+   "ref": "18:18",
+   "action": "reecrire",
+   "idee": "Le vœu, promesse libre faite à Dieu, est un acte de la vertu de religion.",
+   "apres": "Paul se fait couper les cheveux à cause d’un vœu, selon la coutume juive. Le Catéchisme cite ce verset parmi ses exemples. Il définit le vœu comme « la promesse délibérée et libre faite à Dieu d’un bien possible et meilleur », qui « doit être accompli au titre de la vertu de religion » (n° 2102). L’Église reconnaît une valeur exemplaire aux vœux par lesquels des chrétiens s’engagent à suivre de plus près le Christ pauvre, chaste et obéissant (n° 2103).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM (n° 2102, 2103)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 2102-2103 vérifiées (le n° 2102 cite Ac 18, 18)."
+  },
+  {
+   "livre": "actes",
+   "ref": "18:26",
+   "action": "reecrire",
+   "idee": "Les laïcs, par leur baptême et leur confirmation, ont part à l’annonce de l’Évangile.",
+   "apres": "Priscille et Aquila sont des époux, artisans comme Paul (Actes 18:3). Ils prennent chez eux Apollos, un prédicateur éloquent, et lui exposent “plus exactement la Voie de Dieu”. Le Catéchisme enseigne que les laïcs, « comme tous les fidèles », sont « chargés par Dieu de l’apostolat en vertu du baptême et de la confirmation » ; ils ont donc le droit et le devoir de faire connaître le message du salut (n° 900).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 900)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 900 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "19:5",
+   "action": "reecrire",
+   "idee": "Le baptême chrétien, au nom de Jésus, n’est pas le baptême de Jean : il fait entrer dans le Christ.",
+   "apres": "Ces disciples avaient reçu le baptême de Jean, “un baptême de conversion” qui préparait à croire en celui qui venait (Actes 19:4). Ils reçoivent maintenant le baptême “au nom du Seigneur Jésus”, puis l’Esprit Saint vient sur eux (Actes 19:6). Celui de Jean annonçait le Christ ; celui-ci fait entrer en lui. L’Église l’a défini au concile de Trente : le baptême de Jean n’avait pas le même effet que le baptême du Christ (session VII, canons sur le baptême, canon 1).",
+   "raison": "",
+   "sources": [
+    "https://www.ewtn.com/catholicism/library/decree-concerning-the-sacraments--decree-concerning-reform-1497 (Trente, session VII, canons sur le baptême, canon 1)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Quatre versets empilés sans appui de l’Église ; la note s’appuie désormais sur la définition du concile de Trente (canon 1 sur le baptême, vérifié, rendu en paraphrase). Romains 6:3 et Matthieu 3:11 retirés."
+  },
+  {
+   "livre": "actes",
+   "ref": "19:12",
+   "action": "reecrire",
+   "idee": "Dieu agit par les objets liés à ses saints : de là la vénération des reliques.",
+   "apres": "Luc précise que c’est Dieu qui “accomplissait par les mains de Paul des miracles peu ordinaires” (Actes 19:11), jusque par des linges qui avaient touché l’apôtre. L’Ancien Testament connaissait déjà ce signe : un mort reprit vie au contact des ossements d’Élisée (2 Rois 13:21). L’Église compte la vénération des reliques parmi les expressions de la piété des fidèles (Catéchisme, n° 1674). Elle y honore les saints et, à travers eux, Dieu qui a agi en eux.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P52.HTM (n° 1674)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1674 vérifié (vénération des reliques)."
+  },
+  {
+   "livre": "actes",
+   "ref": "19:13",
+   "action": "reecrire",
+   "idee": "Le nom de Jésus agit dans la foi ; s’en servir comme d’une formule est de la superstition.",
+   "apres": "Ces exorcistes récitent le nom de Jésus comme une formule, “ce Jésus que Paul proclame”, sans croire en lui. L’esprit mauvais le leur fait sentir : “Jésus, je le connais ; Paul, je sais qui il est ; mais vous, qui êtes-vous ?” (Actes 19:15). Le Catéchisme range dans la superstition le fait d’« attacher à la seule matérialité des prières ou des signes sacramentels leur efficacité », sans les dispositions intérieures qu’ils demandent (n° 2111).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (n° 2111)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2111 vérifiée ; la suite est bien en paraphrase."
+  },
+  {
+   "livre": "actes",
+   "ref": "19:19",
+   "action": "reecrire",
+   "idee": "La conversion rompt avec la magie, gravement contraire à la vertu de religion.",
+   "apres": "Ces croyants brûlent devant tous leurs livres de magie, d’une valeur de cinquante mille pièces d’argent : leur conversion leur coûte, et ils l’assument publiquement. La magie cherche à s’assurer des puissances cachées au lieu de s’en remettre à Dieu. Le Catéchisme déclare gravement contraires à la vertu de religion les pratiques « par lesquelles on prétend domestiquer les puissances occultes » pour obtenir un pouvoir sur autrui (n° 2117).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (n° 2117)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2117 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "19:24",
+   "action": "reecrire",
+   "idee": "L’argent peut devenir une idole qui prend la place de Dieu.",
+   "apres": "Démétrius défend Artémis parce qu’elle fait vivre son commerce, et il s’inquiète d’abord pour “notre métier” (Actes 19:27). Derrière la déesse, c’est le gain qu’il sert. Jésus l’avait dit : “Vous ne pouvez pas servir Dieu et l’Argent” (Matthieu 6:24). Le Catéchisme compte l’argent parmi les idoles : « Il y a idolâtrie dès lors que l’homme honore et révère une créature à la place de Dieu », qu’il s’agisse du pouvoir, du plaisir ou de l’argent (n° 2113).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (n° 2113)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2113 vérifiée (l’argent figure dans la liste)."
+  },
+  {
+   "livre": "actes",
+   "ref": "20:7",
+   "action": "reecrire",
+   "idee": "Dès les Apôtres, les chrétiens se rassemblent pour l’Eucharistie le jour de la Résurrection, le dimanche.",
+   "apres": "Le “premier jour de la semaine” est celui où le Christ est ressuscité, et c’est ce jour-là que la communauté de Troas se réunit pour “rompre le pain”, c’est-à-dire pour célébrer l’Eucharistie (Catéchisme, n° 1329). Un siècle plus tard, saint Justin décrit la même assemblée : « Nous nous assemblons tous le jour du soleil », parce que ce jour-là Jésus Christ notre Sauveur « ressuscita d’entre les morts » (Première Apologie, 67 ; Catéchisme, n° 2174). L’Eucharistie du dimanche remonte aux Apôtres.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM (n° 1329, citant Ac 20, 7.11)",
+    "https://www.vatican.va/archive/FRA0013/__P7J.HTM (n° 2174)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La citation du n° 1329 sur la « fraction du pain » est déjà portée par Actes 2:42 (unité 38) : elle devient un simple renvoi, et la note se centre sur le jour de la Résurrection (saint Justin, n° 2174, vérifié)."
+  },
+  {
+   "livre": "actes",
+   "ref": "20:28",
+   "action": "reecrire",
+   "idee": "La charge des pasteurs vient de Dieu, et le peuple qu’ils gardent appartient à Dieu, qui l’a racheté par le sang du Christ.",
+   "apres": "Paul rappelle aux presbytres d’Éphèse d’où vient leur charge : c’est l’Esprit Saint qui les a établis “gardiens”, en grec *episkopoi*, d’où vient le mot « évêque ». Et le troupeau qu’ils gardent appartient à Dieu : c’est “l’Église de Dieu, qu’il s’est acquise par son propre sang”. Le Catéchisme l’enseigne : « Le Christ est lui-même la source du ministère dans l’Église » (n° 874). Le pasteur reçoit sa charge du Christ, pour servir un peuple que le Christ a racheté de sa vie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/acts/20-28.htm (ἐπισκόπους, Strong 1985 ; περιεποιήσατο ; τοῦ αἵματος τοῦ ἰδίου)",
+    "https://www.cnrtl.fr/etymologie/évêque",
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 874)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "*episkopoi* et l’étymologie d’« évêque » vérifiés ; « anciens » remplacé par « presbytres », le mot de la Chérubin (Actes 20:17). La note ne s’appuyait que sur l’Écriture et ne nommait pas d’où vient la charge des pasteurs, que le verset dit (« l’Esprit Saint vous a établis ») : appui du n° 874, vérifié. Hébreux 13:17 retiré."
+  },
+  {
+   "livre": "actes",
+   "ref": "20:30",
+   "action": "reecrire",
+   "idee": "La foi reçue des Apôtres se garde contre l’erreur ; le magistère sert la Parole en la gardant.",
+   "apres": "Paul annonce que le danger viendra aussi “du milieu de vous” : des hommes de l’Église déformeront la foi pour se faire des disciples. D’où la consigne qu’il donne à Timothée : “garde le dépôt” (1 Timothée 6:20). L’Église confie la garde de ce dépôt au magistère, le pape et les évêques, et le Catéchisme précise : « ce Magistère n’est pas au-dessus de la parole de Dieu, mais il la sert, n’enseignant que ce qui fut transmis » (n° 86).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM (n° 86)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 86 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "20:32",
+   "action": "reecrire",
+   "idee": "La parole de Dieu a en elle la force de construire la vie des croyants.",
+   "apres": "Paul part et ne reverra plus ces anciens. Il les confie à Dieu et à “la parole de sa grâce”, qui a “le pouvoir de vous édifier”, c’est-à-dire de bâtir leur vie comme on bâtit une maison. Le concile Vatican II cite ce verset au terme d’un passage sur la force de la parole de Dieu : elle est pour les fidèles « la nourriture de leur âme, la source pure et permanente de leur vie spirituelle » (Dei Verbum, n° 21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (n° 21, citant Ac 20, 32)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation de Dei Verbum, n° 21, vérifiée (le Concile y cite Ac 20, 32)."
+  },
+  {
+   "livre": "actes",
+   "ref": "20:35",
+   "action": "reecrire",
+   "idee": "Les paroles du Seigneur ont été transmises de vive voix avant d’être écrites : c’est la Tradition.",
+   "apres": "Paul cite une parole de Jésus que les quatre Évangiles ne rapportent pas : “Il y a plus de bonheur à donner qu’à recevoir.” Elle s’est transmise de vive voix dans l’Église. Les Apôtres ont en effet transmis, « dans la prédication orale, dans les exemples et les institutions », ce qu’ils avaient appris du Christ (Catéchisme, n° 76). L’Église nomme Tradition cette « transmission vivante, accomplie dans l’Esprit Saint » (n° 78).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : recherche de la parole dans Matthieu, Marc, Luc et Jean (absente)",
+    "https://www.vatican.va/archive/FRA0013/__PL.HTM (n° 76, 78)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le fait ne dépend plus d’un commentaire : l’absence de cette parole dans les quatre Évangiles a été vérifiée sur le texte même. L’hypothèse sur la façon dont Paul l’avait reçue est retirée. Citation du n° 76 corrigée (« ce qu’ils avaient appris de la bouche du Christ » rendu en paraphrase) et définition exacte de la Tradition au n° 78."
+  },
+  {
+   "livre": "actes",
+   "ref": "21:4",
+   "action": "supprimer",
+   "idee": "Discerner une parole donnée par l’Esprit.",
+   "apres": "",
+   "raison": "Le verset pose une question d’interprétation (l’Esprit annonce l’épreuve, les disciples en tirent un conseil que Paul ne suit pas) ; la note en tirait une règle générale de discernement qui ne lui est pas propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : question d’interprétation, règle générale de discernement."
+  },
+  {
+   "livre": "actes",
+   "ref": "21:9",
+   "action": "reecrire",
+   "idee": "La virginité consacrée au Seigneur existe dans l’Église dès les Apôtres.",
+   "apres": "Luc note deux choses des filles de Philippe : elles sont vierges, et elles prophétisent. La virginité vécue pour le Seigneur appartient à l’Église depuis ses débuts. Le Catéchisme rappelle que, dès le temps des Apôtres, des vierges chrétiennes, appelées à s’attacher au Seigneur sans partage, avec plus de liberté de cœur, de corps et d’esprit, ont choisi avec l’approbation de l’Église de vivre dans la virginité « à cause du Royaume des cieux » (n° 922).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 922)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Paraphrase du n° 922 fidèle ; « à cause du Royaume des cieux » exact."
+  },
+  {
+   "livre": "actes",
+   "ref": "21:13",
+   "action": "reecrire",
+   "idee": "Grâce au Christ, la mort du chrétien a un sens positif : elle appartient au Christ comme sa vie.",
+   "apres": "Paul est prêt “à mourir à Jérusalem pour le nom du Seigneur Jésus”. Sa vie est donnée au Christ, et sa mort lui appartient aussi : il l’a écrit aux Philippiens, “pour moi, vivre c’est le Christ, et mourir est un gain” (Philippiens 1:21). Le Catéchisme cite ces mots pour enseigner le sens chrétien de la mort : « Grâce au Christ, la mort chrétienne a un sens positif » (n° 1010).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (n° 1010, citant Ph 1, 21)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Deux versets empilés sans point de foi nommé. Le martyre (n° 2473) est déjà porté par Actes 12:2 (unité 38) ; la note prend le sens chrétien de la mort, que le Catéchisme enseigne avec Philippiens 1:21 (n° 1010, vérifié)."
+  },
+  {
+   "livre": "actes",
+   "ref": "21:14",
+   "action": "reecrire",
+   "idee": "S’en remettre à la volonté de Dieu, à l’exemple du Christ à Gethsémani.",
+   "apres": "Les disciples cessent d’insister et prient : “Que la volonté du Seigneur se fasse !” Ce sont les mots du Notre Père, et ceux de Jésus au jardin des Oliviers : “que ce ne soit pas ma volonté qui se fasse, mais la tienne” (Luc 22:42). Le Catéchisme explique cette demande : par nous-mêmes, « nous en sommes radicalement impuissants », « mais unis à Jésus et avec la puissance de son Esprit Saint, nous pouvons lui remettre notre volonté » (n° 2825).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA3.HTM (n° 2825)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 2825 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "21:24",
+   "action": "supprimer",
+   "idee": "Paul se joint à un rite de purification au Temple.",
+   "apres": "",
+   "raison": "Le rite se rattache au vœu dont parle la note de 18:18 (le Catéchisme, n° 2102, cite les deux passages) ; le rapport entre la Loi et la grâce est porté par les notes de 13:38 et 15:11.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le vœu est porté par 18:18 (le n° 2102 cite les deux passages), la Loi et la grâce par 13:38 et 15:11, qui existent dans la décision finale."
+  },
+  {
+   "livre": "actes",
+   "ref": "22:16",
+   "action": "reecrire",
+   "idee": "Le baptême lave de tous les péchés, même du passé le plus lourd.",
+   "apres": "Saul a persécuté l’Église jusqu’à la mort de ses membres, et Ananie lui dit pourtant : “sois lavé de tes péchés”, en invoquant le nom de celui-là même qu’il persécutait. Aucune faute n’échappe à ce bain. Le Catéchisme l’enseigne : « Par le Baptême, tous les péchés sont remis, le péché originel et tous les péchés personnels ainsi que toutes les peines du péché » (n° 1263).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (n° 1263)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1263 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "22:25",
+   "action": "reecrire",
+   "idee": "La torture est contraire au respect de la personne et de sa dignité.",
+   "apres": "Le commandant voulait “le mettre à la question sous le fouet” pour savoir pourquoi la foule criait contre lui (Actes 22:24), et Paul oppose son droit à ce procédé. L’Église le juge : « La torture qui use de violence physique ou morale pour arracher des aveux, pour châtier des coupables, effrayer des opposants, satisfaire la haine est contraire au respect de la personne et de la dignité humaine » (Catéchisme, n° 2297).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM (n° 2297)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2297 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "23:5",
+   "action": "reecrire",
+   "idee": "On doit le respect à une charge d’autorité, même quand celui qui l’exerce agit mal.",
+   "apres": "Paul vient de traiter le grand prêtre de “muraille blanchie” (Actes 23:3). Apprenant qui il est, il se reprend en citant la Loi : “Tu ne maudiras pas un chef de ton peuple” (Exode 22:27). Il ne retire rien de l’injustice qu’il a dénoncée, mais il respecte la charge. Le Catéchisme le demande à tous : « Le devoir d’obéissance impose à tous de rendre à l’autorité les honneurs qui lui sont dus », et d’entourer de respect ceux qui l’exercent (n° 1900).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6D.HTM (n° 1900)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note ne s’appuyait que sur l’Écriture ; le point de foi (le respect dû à l’autorité, même mal exercée) est nommé avec le n° 1900, vérifié. 1 Pierre 2:17 retiré."
+  },
+  {
+   "livre": "actes",
+   "ref": "23:6",
+   "action": "reecrire",
+   "idee": "L’espérance chrétienne de la résurrection accomplit l’espérance d’Israël.",
+   "apres": "Paul se dit encore pharisien, car il partage leur espérance. « La résurrection des morts a été révélée progressivement par Dieu à son Peuple », dit le Catéchisme, et il cite ce verset pour rappeler que les Pharisiens, comme bien des contemporains du Seigneur, « espéraient la résurrection » (n° 992-993). Devant le roi Agrippa, Paul dira qu’il est jugé “pour l’espérance de la promesse faite par Dieu à nos pères” (Actes 26:6). En Jésus ressuscité, cette promesse s’est accomplie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (n° 992, 993)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 992-993 vérifiées (le n° 993 cite Ac 23, 6)."
+  },
+  {
+   "livre": "actes",
+   "ref": "23:8",
+   "action": "reecrire",
+   "idee": "L’existence des anges est une vérité de foi.",
+   "apres": "Les sadducéens n’admettaient ni résurrection ni anges ; les pharisiens professaient l’une et les autres. Sur ce point, l’Église est du côté des pharisiens : l’existence des êtres spirituels que l’Écriture nomme anges « est une vérité de foi » (Catéchisme, n° 328). Ce sont des « créatures personnelles » et « immortelles » (n° 330), et dans sa liturgie l’Église « se joint aux anges pour adorer le Dieu trois fois saint » (n° 335).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (n° 328, 330, 335)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 328, 330 et 335 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "23:11",
+   "action": "reecrire",
+   "idee": "La providence de Dieu conduit les événements, même l’échec apparent, vers son dessein.",
+   "apres": "Le Seigneur le dit à Paul, “il te faut aussi témoigner à Rome” : sa route est tracée par Dieu. Jésus avait envoyé ses témoins “jusqu’aux extrémités de la terre” (Actes 1:8), et Paul ira jusqu’à Rome, la capitale de l’Empire, par les chaînes mêmes qui semblaient l’arrêter. Le Catéchisme l’enseigne : « la sollicitude de la divine providence est concrète et immédiate » ; elle prend soin de tout, des moindres choses jusqu’aux grands événements de l’histoire (n° 303).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (n° 303)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 303 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "24:15",
+   "action": "reecrire",
+   "idee": "Tous les morts ressusciteront, justes et injustes, avant le Jugement dernier.",
+   "apres": "Paul l’affirme devant le gouverneur : la résurrection concernera “des justes et des injustes”. Jésus l’avait annoncé : tous sortiront des tombeaux, “ceux qui auront fait le bien, pour une résurrection de vie ; ceux qui auront fait le mal, pour une résurrection de jugement” (Jean 5:29). Le Catéchisme cite ce verset : la résurrection de tous les morts, « des justes et des pécheurs », « précédera le Jugement dernier » (n° 1038).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM (n° 1038)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 1038 vérifiées (le Catéchisme cite Ac 24, 15)."
+  },
+  {
+   "livre": "actes",
+   "ref": "24:16",
+   "action": "reecrire",
+   "idee": "La conscience droite se forme et se garde, devant Dieu et devant les hommes.",
+   "apres": "Paul s’applique à garder sa conscience “irréprochable” devant Dieu et devant les hommes. Le Catéchisme définit la conscience morale comme « un jugement de la raison par lequel la personne humaine reconnaît la qualité morale » d’un acte (n° 1778). Elle ne se garde pas droite d’elle-même : « La conscience doit être informée et le jugement moral éclairé » (n° 1783), et « dans la formation de la conscience la Parole de Dieu est la lumière sur notre route » (n° 1785).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5T.HTM (n° 1778)",
+    "https://www.vatican.va/archive/FRA0013/__P5U.HTM (n° 1783, 1785)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 1778, 1783 et 1785 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "24:25",
+   "action": "reecrire",
+   "idee": "Ce que l’Église enseigne du jugement est un appel pressant à la conversion, qui ne se remet pas à plus tard.",
+   "apres": "Félix est saisi de crainte quand Paul parle de justice, de maîtrise de soi et du “jugement à venir”. Cette crainte pouvait l’ouvrir à la conversion, mais il renvoie Paul à “quand j’aurai un moment”. Le Catéchisme le dit de ce que l’Église enseigne sur le jugement et l’enfer : c’est « un appel pressant à la conversion » (n° 1036). Un tel appel ne se remet pas à plus tard : “Le voici maintenant, le temps favorable ; le voici, le jour du salut” (2 Corinthiens 6:2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM (n° 1036)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Note appuyée sur l’Écriture seule, avec un fait accessoire (l’argent espéré par Félix) et une leçon finale ; elle s’appuie sur le n° 1036 (vérifié), lié au « jugement à venir » du verset."
+  },
+  {
+   "livre": "actes",
+   "ref": "25:19",
+   "action": "reecrire",
+   "idee": "La Résurrection de Jésus est le cœur de la foi chrétienne.",
+   "apres": "Pour le gouverneur Festus, toute l’affaire tourne autour “d’un certain Jésus, mort, que Paul affirmait vivant”. Sans le vouloir, il résume la foi chrétienne. Le Catéchisme appelle la Résurrection de Jésus « la vérité culminante de notre foi dans le Christ » (n° 638). Tout ce que Paul enseigne repose sur ce fait : Jésus est vraiment mort, et il est vivant pour toujours.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (n° 638)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le verset cité était entre « » : il passe entre “ ”, selon la règle. Citation du n° 638 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "26:18",
+   "action": "reecrire",
+   "idee": "La conversion et le baptême arrachent l’homme au pouvoir de Satan pour le donner à Dieu.",
+   "apres": "Le Christ envoie Paul ramener les païens “des ténèbres à la lumière et du pouvoir de Satan à Dieu”, par la foi et le pardon des péchés. Ce passage est une délivrance. Paul le rappelle aux Colossiens : Dieu “nous a arrachés au pouvoir des ténèbres et nous a transférés dans le royaume de son Fils bien-aimé” (Colossiens 1:13). L’Église le dit du baptême : il « signifie la libération du péché et de son instigateur, le diable » (Catéchisme, n° 1237).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM (n° 1237)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le baptême comme « illumination » (saint Justin, n° 1216) est déjà porté par Actes 9:18 (unité 38) : la note prend l’autre moitié du verset, le passage « du pouvoir de Satan à Dieu », avec le n° 1237 (vérifié)."
+  },
+  {
+   "livre": "actes",
+   "ref": "26:23",
+   "action": "reecrire",
+   "idee": "Le Christ, premier ressuscité, est le principe de notre propre résurrection.",
+   "apres": "Le Christ est “ressuscité le premier d’entre les morts” : d’autres le suivront. Paul l’appelle ailleurs “le Premier-né d’entre les morts” (Colossiens 1:18) et “prémices de ceux qui se sont endormis” (1 Corinthiens 15:20), c’est-à-dire les premiers fruits d’une récolte qui vient. Le Catéchisme en tire que le Christ « est le principe de notre propre résurrection », « dès maintenant par la justification de notre âme », « plus tard par la vivification de notre corps » (n° 658).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (n° 658)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 658 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "26:29",
+   "action": "reecrire",
+   "idee": "L’annonce de l’Évangile naît de l’amour qui veut pour l’autre le bien que l’on a reçu.",
+   "apres": "Agrippa esquive : “Encore un peu, et tu me persuaderais de me faire chrétien” (Actes 26:28). Paul répond par une prière, pour le roi et pour tous ceux qui l’écoutent : qu’ils deviennent tels que lui, chaînes exceptées. Il veut pour eux le bien qu’il a reçu, le Christ. L’Église voit là la source de la mission : « C’est de l’amour de Dieu pour tous les hommes que l’Église a de tout temps tiré l’obligation et la force de son élan missionnaire » (Catéchisme, n° 851).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 851)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 851 vérifiée."
+  },
+  {
+   "livre": "actes",
+   "ref": "27:31",
+   "action": "reecrire",
+   "idee": "Dieu accomplit ses promesses en associant à son œuvre l’action libre des hommes.",
+   "apres": "Dieu a promis à Paul la vie de tous ceux qui sont à bord (Actes 27:24), et Paul exige pourtant que les marins restent sur le navire. La promesse ne dispense pas d’agir : Dieu sauve par les moyens humains. Le Catéchisme le dit de la providence : Dieu donne à ses créatures « la dignité d’agir elles-mêmes, d’être causes et principes les unes des autres » (n° 306), et il fait des hommes des « collaborateurs de Dieu » (n° 307).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (n° 306, 307)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 306 et 307 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "27:35",
+   "action": "reecrire",
+   "idee": "Rendre grâce à Dieu est le cœur de la prière chrétienne, d’où l’Eucharistie tient son nom.",
+   "apres": "Sur le navire, Paul refait les gestes de Jésus : il prend le pain, rend grâce, le rompt. Les mots “rendit grâce” traduisent le grec *eucharisteō*, le verbe d’où vient le mot « Eucharistie ». Ce repas n’est pas une messe, mais le geste est le même. Le Catéchisme explique que le sacrement s’appelle Eucharistie « parce qu’il est action de grâces à Dieu » (n° 1328).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/acts/27-35.htm (εὐχαρίστησεν, Strong 2168)",
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM (n° 1328)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raison douteuse retirée (« puisque tout l’équipage y prend part »). Mot grec et n° 1328 vérifiés."
+  },
+  {
+   "livre": "actes",
+   "ref": "28:5",
+   "action": "reecrire",
+   "idee": "Les miracles sont des signes qui appuient la parole de Dieu et rendent la foi raisonnable.",
+   "apres": "Jésus avait promis ce signe à ses envoyés : “ils prendront des serpents dans leurs mains” (Marc 16:18). Le signe appuie la parole : laissés à eux-mêmes, les habitants de Malte font de Paul un meurtrier, puis un dieu (Actes 28:4-6). L’Église range les miracles du Christ et des saints parmi ce qui rend la foi raisonnable : ils « sont des signes certains de la Révélation, adaptés à l’intelligence de tous » (Catéchisme, n° 156, d’après le concile Vatican I).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (n° 156, DS 3008-3010)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Note appuyée sur l’Écriture seule, qui finissait sur une leçon générale ; le point de foi (les miracles, signes certains de la Révélation) est nommé avec le n° 156, vérifié. Marc 16:20 retiré."
+  },
+  {
+   "livre": "actes",
+   "ref": "28:8",
+   "action": "reecrire",
+   "idee": "Paul guérit par la prière et l’imposition des mains, gestes que l’Église garde dans l’onction des malades.",
+   "apres": "Paul prie avant d’imposer les mains : c’est le Christ qu’il invoque qui guérit, par son apôtre. L’Église garde ces deux gestes dans le sacrement de l’onction des malades, dont parle la lettre de Jacques (Jacques 5:14). Aujourd’hui encore, les prêtres imposent les mains aux malades et « prient sur les malades dans la foi de l’Église » (Catéchisme, n° 1519).",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (note validée)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Note validée (fixes.json), laissée telle quelle."
+  },
+  {
+   "livre": "actes",
+   "ref": "28:15",
+   "action": "supprimer",
+   "idee": "L’accueil de Paul par les frères de Rome.",
+   "apres": "",
+   "raison": "Le verset rapporte l’accueil de Paul par les frères de Rome ; la note y attachait la primauté de l’Église de Rome, qui n’est pas propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "La suppression tient : le verset rapporte l’accueil des frères et la reconnaissance de Paul ; la primauté de l’Église de Rome (n° 834) n’y est pas, et la communion fraternelle est une idée générale."
+  },
+  {
+   "livre": "actes",
+   "ref": "28:23",
+   "action": "reecrire",
+   "idee": "Les deux Testaments ne font qu’un : l’Ancien annonce le Christ, le Nouveau le dévoile.",
+   "apres": "Pour annoncer Jésus, Paul n’a besoin que de “la Loi de Moïse et des Prophètes”, les Écritures que connaissent ses auditeurs. Le Christ y est déjà, en annonce. Le Catéchisme en tire la règle : « Les chrétiens lisent donc l’Ancien Testament à la lumière du Christ mort et ressuscité », et il cite saint Augustin : « Le Nouveau se cache dans l’Ancien et dans le Nouveau l’Ancien se dévoile » (n° 129).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (n° 129)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Ordre des deux citations du n° 129 rétabli (la règle vient d’abord, l’adage d’Augustin ensuite) ; citations vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "28:25",
+   "action": "reecrire",
+   "idee": "Dieu est l’auteur de l’Écriture, écrite par des hommes inspirés par l’Esprit Saint.",
+   "apres": "Pour citer Isaïe, Paul nomme d’abord l’Esprit Saint : c’est lui qui a parlé “par le prophète”. Isaïe a écrit avec ses mots d’homme, et la parole venait de Dieu. L’Église l’enseigne : « Dieu est l’Auteur de l’Écriture Sainte » (Catéchisme, n° 105). Il a choisi des hommes qu’il a employés « dans le plein usage de leurs facultés et de leurs moyens », de sorte qu’ils écrivent « en vrais auteurs » ce qu’il voulait (n° 106).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PQ.HTM (n° 105, 106)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 105 et 106 vérifiées."
+  },
+  {
+   "livre": "actes",
+   "ref": "28:31",
+   "action": "reecrire",
+   "idee": "La parole de Dieu n’est pas enchaînée : l’Évangile poursuit sa course dans l’Église.",
+   "apres": "Le livre des Actes se termine sur le mot grec *akōlytōs*, “sans aucun obstacle”. Paul est prisonnier, et la Parole qu’il annonce reste libre, comme il l’écrit à Timothée : “la parole de Dieu n’est pas enchaînée” (2 Timothée 2:9). Luc ne raconte pas la mort de Paul. Son récit s’arrête sur l’Évangile qui avance, et l’histoire se poursuit dans celle de l’Église.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/acts/28-31.htm (ἀκωλύτως, dernier mot du livre)",
+    "https://biblehub.com/greek/209.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "*akōlytōs*, dernier mot du livre, vérifié. Appui sur l’Écriture seule, mais une seule idée, propre au verset."
+  }
+ ]
+}

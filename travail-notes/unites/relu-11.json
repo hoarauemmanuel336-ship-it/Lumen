@@ -1,0 +1,1259 @@
+{
+ "unite": 11,
+ "decisions": [
+  {
+   "livre": "2-chroniques",
+   "ref": "1:10",
+   "action": "reecrire",
+   "idee": "Qui cherche d’abord ce que Dieu veut reçoit de lui le reste en plus.",
+   "apres": "Salomon demande la sagesse pour bien conduire le peuple de Dieu, et Dieu lui donne en plus ce qu’il n’a pas demandé : “des richesses, des biens et une gloire” (2 Chroniques 1:12). Jésus fait de cet ordre une règle pour ses disciples : “Cherchez d’abord le règne de Dieu et sa justice, et tout cela vous sera donné en plus” (Matthieu 6:33). Qui demande d’abord ce que Dieu veut reçoit le reste de sa main.",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 1:12 ; Matthieu 6:33"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La dernière phrase (Jacques 1:5, la sagesse reçue dans la prière) ajoutait une seconde idée ; la note s’arrête maintenant sur son point de foi."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "L’encens et l’offrande du soir sont devenus l’image de la prière, que l’Église garde au rythme du matin et du soir.",
+   "apres": "Le Temple aura chaque jour son encens et ses holocaustes du matin et du soir. Le psalmiste en fait l’image de sa propre prière : “Que ma prière monte devant toi comme l’encens, mes mains levées, comme l’offrande du soir !” (Psaumes 141:2). L’Église prie encore à ce rythme dans la Liturgie des Heures : les laudes du matin et les vêpres du soir en « constituent les deux pôles de l’office quotidien », dit le concile Vatican II (Sacrosanctum Concilium, n° 89).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Psaumes 141:2",
+    "vatican.va, Sacrosanctum Concilium, n° 89"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation de Sacrosanctum Concilium, n° 89, vérifié à la source (vatican.va : « constituent les deux pôles de l’office quotidien »)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "2:5",
+   "action": "supprimer",
+   "idee": "Aucun édifice ne contient Dieu.",
+   "apres": "",
+   "raison": "La même parole revient dans la prière de la dédicace (2 Chroniques 6:18), qui la porte mieux et garde la note.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la même parole est mieux portée par 6:18."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "2:13",
+   "action": "supprimer",
+   "idee": "Le talent de l’artisan mis au service du culte.",
+   "apres": "",
+   "raison": "Le verset décrit les savoir-faire d’un artisan ; il ne porte pas de point de foi qui lui soit propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : liste de savoir-faire, sans point de foi."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Le Temple s’élève là où Abraham annonçait que Dieu pourvoirait lui-même à l’agneau : le Christ.",
+   "apres": "Le nom de Moriah ne revient qu’une autre fois dans la Bible : c’est au “pays de Moriah” qu’Abraham devait offrir Isaac (Genèse 22:2). Les sacrifices du Temple prennent place là où Abraham avait dit à son fils : “Dieu lui-même pourvoira à l’agneau pour l’holocauste” (Genèse 22:8). Cet agneau, Jean-Baptiste le désigne en Jésus : “Voici l’Agneau de Dieu, celui qui enlève le péché du monde” (Jean 1:29).",
+   "raison": "",
+   "sources": [
+    "biblehub.com, Strong 4179 (Moriyyah) : 2 occurrences, Genèse 22:2 et 2 Chroniques 3:1",
+    "Chérubin : Genèse 22:2, 22:8 ; Jean 1:29"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée, partie d’un détail propre (Moriah, deux emplois dans la Bible) ; citations de la Chérubin exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "3:14",
+   "action": "reecrire",
+   "idee": "Le voile du Temple, déchiré à la mort de Jésus, figure sa chair par laquelle l’homme entre auprès de Dieu.",
+   "apres": "Ce voile fermait le Saint des saints, où “le grand prêtre seul entre, une seule fois par an” (Hébreux 9:7). À la mort de Jésus, “le voile du sanctuaire se déchira en deux, de haut en bas” (Matthieu 27:51). La lettre aux Hébreux dit par où passe désormais le croyant : “par ce chemin nouveau et vivant qu’il a inauguré pour nous à travers le voile, c’est-à-dire par sa chair” (Hébreux 10:20).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Hébreux 9:7 ; Matthieu 27:51 ; Hébreux 10:20"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée propre (le voile, la chair du Christ), portée par l’Écriture ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "5:7",
+   "action": "supprimer",
+   "idee": "L’arche, figure de Marie.",
+   "apres": "",
+   "raison": "L’idée de l’arche figure de Marie est portée par 2 Chroniques 6:41, que l’Église rattache à l’Assomption ; deux notes voisines diraient la même chose.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’arche figure de Marie est portée par 6:41."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "5:13",
+   "action": "reecrire",
+   "idee": "Dieu vient habiter au milieu du peuple qui chante son amour fidèle, le ḥesed de l’Alliance.",
+   "apres": "Le refrain “car il est bon, car son amour fidèle est éternel” est celui du Psaume 136, repris à chacun de ses versets (Psaumes 136:1). Les mots “amour fidèle” traduisent l’hébreu *ḥesed* : la bonté de Dieu qui reste loyale à son Alliance. C’est au moment où les chantres disent ce refrain d’une seule voix que la nuée remplit la maison. Le Dieu dont on chante la fidélité vient habiter au milieu de son peuple.",
+   "raison": "",
+   "sources": [
+    "biblehub.com, Strong 2617 (checed) : bonté, amour fidèle, loyauté de l’Alliance",
+    "Chérubin : Psaumes 136:1"
+   ],
+   "verdict": "bonne",
+   "remarque": "Le mot *ḥesed* et le refrain chanté au moment où la nuée descend donnent une idée propre ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "6:18",
+   "action": "reecrire",
+   "idee": "La question de Salomon reçoit sa réponse dans l’Incarnation : le Verbe a dressé sa tente parmi les hommes.",
+   "apres": "Salomon pose une question qu’il ne peut résoudre : “Dieu habiterait-il vraiment avec les hommes sur la terre ?” L’Évangile de Jean y répond : “le Verbe s’est fait chair, il a dressé sa tente parmi nous” (Jean 1:14). Le verbe grec *skēnoō*, « dresser sa tente », rappelle la tente du désert où Dieu demeurait. Ce que les cieux ne contiennent pas habite en Jésus, car “en lui habite corporellement toute la plénitude de la divinité” (Colossiens 2:9).",
+   "raison": "",
+   "sources": [
+    "biblehub.com, Strong 4637 (skénoó) : dresser sa tente, demeurer, employé en Jean 1:14",
+    "Chérubin : Jean 1:14 ; Colossiens 2:9"
+   ],
+   "verdict": "bonne",
+   "remarque": "La question de Salomon et sa réponse dans l’Incarnation ; *skēnoō* conforme au lexique."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "6:30",
+   "action": "reecrire",
+   "idee": "Dieu seul connaît le cœur : l’homme peut juger un acte, il confie à Dieu le jugement des personnes.",
+   "apres": "Salomon le reconnaît : “toi seul connais le cœur des hommes”. L’Écriture le redit ailleurs : “l’homme regarde l’apparence, mais le Seigneur regarde le cœur” (1 Samuel 16:7). L’Église en tire une règle pour juger autrui. Elle enseigne que, « si nous pouvons juger qu’un acte est en soi une faute grave, nous devons confier le jugement sur les personnes à la justice et à la miséricorde de Dieu » (Catéchisme, n° 1861).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 1 Samuel 16:7",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1861"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1861, vérifié à la source (vatican.va FRA0013)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "6:33",
+   "action": "reecrire",
+   "idee": "Dès sa dédicace, la maison de Dieu est destinée à la prière de tous les peuples.",
+   "apres": "Salomon prie pour l’étranger venu de loin, afin que “tous les peuples de la terre” connaissent le nom du Seigneur. Isaïe reprend cette espérance : “ma maison sera appelée une maison de prière pour tous les peuples” (Isaïe 56:7). Jésus cite cette parole quand il chasse les marchands du Temple (Marc 11:17). Dès le jour de sa dédicace, la maison de Dieu est promise à toutes les nations.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Isaïe 56:7 ; Marc 11:17"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée propre (la maison de prière pour tous les peuples) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "6:36",
+   "action": "reecrire",
+   "idee": "Nul ne vit sans péché : sans un privilège spécial de Dieu, reconnu à la seule Vierge Marie, personne n’évite toute sa vie tous les péchés, même véniels.",
+   "apres": "Le concile de Trente enseigne en 1547 ce que Salomon dit ici en passant : même l’homme que la grâce a rendu juste ne peut éviter, durant toute sa vie, tous les péchés, même véniels, c’est-à-dire légers, sans un privilège spécial de Dieu, comme l’Église le tient de la Vierge Marie. Saint Jean le dit aux chrétiens : “Si nous disons que nous n’avons pas de péché, nous nous égarons nous-mêmes, et la vérité n’est pas en nous” (1 Jean 1:8).",
+   "raison": "",
+   "sources": [
+    "history.hanover.edu, concile de Trente, VIe session (13 janvier 1547), canon 23",
+    "Chérubin : 1 Jean 1:8"
+   ],
+   "verdict": "corrigee",
+   "remarque": "« Le concile de Trente a fait de cette parole un point de doctrine » laissait croire que le concile s’appuie sur ce verset, ce que le canon 23 ne dit pas ; le canon vise aussi l’homme justifié, ce que la note précise maintenant."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "6:41",
+   "action": "reecrire",
+   "idee": "L’arche qui monte au lieu du repos de Dieu figure Marie élevée au ciel.",
+   "apres": "Salomon prie avec les mots du Psaume 132 (Psaumes 132:8) : l’arche entre au lieu du repos de Dieu. Elle portait les tables de la Loi, comme Marie a porté le Verbe fait chair. En 1950, dans la constitution où il définit que Marie a été élevée corps et âme à la gloire du ciel, Pie XII rappelle que des théologiens, à la suite des Pères, ont vu dans l’arche, faite d’un bois incorruptible, une figure de son corps très pur (Munificentissimus Deus, n° 26 et 44).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Pie XII, Munificentissimus Deus (1er novembre 1950), n° 26 (théologiens et prédicateurs, l’arche de bois incorruptible, figure du corps très pur de Marie) et n° 44 (définition)",
+    "Chérubin : Psaumes 132:8"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note attribuait à Pie XII lui-même la lecture du psaume ; au n° 26, il rapporte celle de théologiens et de prédicateurs qui suivent les Pères. Corrigé d’après la constitution."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "7:3",
+   "action": "reecrire",
+   "idee": "Se prosterner devant Dieu, c’est reconnaître de tout son être qu’on est sa créature ; cette adoration revient au Christ.",
+   "apres": "Devant la gloire du Seigneur, le peuple tombe “le visage contre terre”. Le Catéchisme le formule ainsi : « L’adoration est la première attitude de l’homme qui se reconnaît créature devant son Créateur » (n° 2628). Paul annonce que cette adoration revient à Jésus : “qu’au nom de Jésus tout genou fléchisse, au ciel, sur la terre et sous la terre” (Philippiens 2:10).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2628",
+    "Chérubin : Philippiens 2:10"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2628, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "7:14",
+   "action": "reecrire",
+   "idee": "La conversion est un demi-tour de toute la vie vers Dieu, et Dieu y répond par le pardon.",
+   "apres": "Dieu dit ce qu’il attend de son peuple : s’humilier, prier, chercher son visage, se détourner “de ses mauvais chemins”. Ce dernier verbe traduit l’hébreu *shouv*, « faire demi-tour », le verbe qui dit la conversion dans la Bible. Le Catéchisme la décrit comme « une réorientation radicale de toute la vie, un retour, une conversion vers Dieu de tout notre cœur » (n° 1431). À ce retour répond la promesse : Dieu écoute, pardonne et guérit.",
+   "raison": "",
+   "sources": [
+    "biblehub.com, interlinéaire 2 Chroniques 7:14 : weyashuvu, Strong 7725 (shuv)",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1431"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1431, vérifié à la source ; *shouv* conforme à l’interlinéaire."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "9:6",
+   "action": "reecrire",
+   "idee": "La sagesse que la reine de Saba admirait en Salomon est dépassée en Jésus, sagesse de Dieu.",
+   "apres": "La reine de Saba a fait un long voyage pour entendre Salomon, et elle trouve plus qu’on ne lui avait dit. Jésus la cite contre ceux qui refusent de l’écouter : “elle est venue des extrémités de la terre pour écouter la sagesse de Salomon, et il y a ici bien plus que Salomon” (Matthieu 12:42). Paul nomme le Christ “puissance de Dieu et sagesse de Dieu” (1 Corinthiens 1:24).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Matthieu 12:42 ; 1 Corinthiens 1:24"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (le Christ, sagesse de Dieu, plus grand que Salomon) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "9:29",
+   "action": "supprimer",
+   "idee": "Les sources du récit du règne de Salomon.",
+   "apres": "",
+   "raison": "Le verset renvoie aux écrits des prophètes pour la suite du règne ; il ne porte pas de point de foi.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : renvoi aux sources du récit."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "10:15",
+   "action": "reecrire",
+   "idee": "Dieu conduit l’histoire à travers les fautes libres des hommes sans être jamais cause du mal.",
+   "apres": "Le texte dit deux choses à la fois : Roboam refuse d’écouter le peuple, et “Dieu conduisait ainsi les choses” pour accomplir la parole du prophète Ahiya. L’Église les tient ensemble. Dieu « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral » ; il le permet, en respectant la liberté de sa créature, et il sait en tirer le bien (Catéchisme, n° 311). Roboam répond de sa dureté, et le dessein de Dieu passe à travers elle.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 311"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 311, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "11:4",
+   "action": "supprimer",
+   "idee": "La division du royaume vient de Dieu ; la guerre entre frères est évitée.",
+   "apres": "",
+   "raison": "La main de Dieu dans la division du royaume est portée par 2 Chroniques 10:15 ; le reste de la note était un appel moral général contre la guerre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la main de Dieu dans la division est portée par 10:15 ; le reste était un appel général."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "12:6",
+   "action": "reecrire",
+   "idee": "Reconnaître la justice de Dieu contre soi-même est l’humilité à laquelle Dieu répond aussitôt par le pardon.",
+   "apres": "“Le Seigneur est juste” : le roi et les chefs donnent raison à Dieu contre eux-mêmes. Daniel fera de même dans sa prière pour le peuple, en disant “À toi, Seigneur, la justice ; à nous, la honte au visage” (Daniel 9:7). Dieu répond aussitôt : “Ils se sont humiliés : je ne les détruirai pas” (2 Chroniques 12:7). La promesse faite à la dédicace du Temple, pardonner au peuple qui s’humilie (2 Chroniques 7:14), s’accomplit ici.",
+   "raison": "",
+   "sources": [
+    "biblehub.com, interlinéaires 2 Chroniques 7:14 et 12:6 : même verbe kana’ (Strong 3665), « s’humilier »",
+    "Chérubin : Daniel 9:7 ; 2 Chroniques 12:7"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée propre, reliée à la promesse de 7:14 ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "12:8",
+   "action": "reecrire",
+   "idee": "Le pardon remet la peine éternelle, mais des peines temporelles demeurent, et elles instruisent.",
+   "apres": "Dieu épargne Jérusalem, mais le peuple passe au service de Shishaq, roi d’Égypte, pour apprendre “la différence entre me servir et servir les royaumes”. Le pardon n’efface pas toutes les suites de la faute, et ces suites enseignent. Le Catéchisme le dit : le pardon du péché entraîne la remise des peines éternelles, « mais des peines temporelles du péché demeurent » (n° 1473). Le chrétien les reçoit comme une purification.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1473",
+    "Chérubin : 2 Chroniques 12:9"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1473, vérifié à la source ; l’application à la servitude sous Shishaq suit 12:7-8."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "13:5",
+   "action": "reecrire",
+   "idee": "L’Alliance de sel est une alliance que rien ne corrompt : la promesse faite à David s’accomplit dans le règne sans fin de Jésus.",
+   "apres": "Abiya parle d’une “Alliance de sel”. La Loi employait déjà cette expression pour un don fait aux prêtres “par une loi perpétuelle” : “C’est une Alliance de sel, perpétuelle, devant le Seigneur” (Nombres 18:19). L’Alliance de sel est une alliance que Dieu ne reprend pas, et la royauté donnée à David en est une. L’ange l’annonce accomplie en Jésus : “le Seigneur Dieu lui donnera le trône de David, son père”, et “son règne n’aura pas de fin” (Luc 1:32-33).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Nombres 18:19 ; Luc 1:32-33 ; 2 Chroniques 13:5 (« pour toujours »)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le sens du sel « qui préserve de la corruption » venait des commentaires de biblehub, qui ne sont pas des sources de l’Église ; la note tire maintenant le sens de l’expression de l’Écriture elle-même (Nombres 18:19 et « pour toujours » dans ce verset) et finit sur le règne sans fin du Christ."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "13:9",
+   "action": "reecrire",
+   "idee": "Nul ne se fait prêtre lui-même : le sacerdoce est un appel de Dieu, et nul n’y a droit.",
+   "apres": "Chez Jéroboam, il suffisait de se présenter avec “un jeune taureau et sept béliers” pour devenir prêtre. La lettre aux Hébreux pose la règle contraire : “Nul ne s’attribue à soi-même cet honneur ; on y est appelé par Dieu, comme le fut Aaron” (Hébreux 5:4). L’Église la garde : « Nul n’a un droit à recevoir le sacrement de l’Ordre » (Catéchisme, n° 1578).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Hébreux 5:4",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1578"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1578, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "14:10",
+   "action": "supprimer",
+   "idee": "Dieu secourt le faible comme le puissant.",
+   "apres": "",
+   "raison": "La confiance d’Asa en Dieu est reprise en 2 Chroniques 16:8-9, dont la note met en regard ses deux appuis ; deux notes diraient la même idée.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la prière du faible qui s’appuie sur Dieu est portée par 20:12 et 16:9."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "15:2",
+   "action": "reecrire",
+   "idee": "Dieu ne se retire jamais le premier : il se laisse trouver par qui le cherche et n’abandonne que celui qui l’abandonne.",
+   "apres": "Azarya promet : “si vous le cherchez, il se laissera trouver”. Dieu ne se retire jamais le premier. Le concile de Trente l’enseigne en 1547 : Dieu n’abandonne pas ceux qu’il a une fois justifiés par sa grâce, s’il n’est d’abord abandonné par eux. Jérémie donne la condition de cette rencontre : “Vous me chercherez et vous me trouverez, si vous me cherchez de tout votre cœur” (Jérémie 29:13).",
+   "raison": "",
+   "sources": [
+    "history.hanover.edu, concile de Trente, VIe session (13 janvier 1547), chapitre 11",
+    "Chérubin : 2 Chroniques 15:1 ; Jérémie 29:13"
+   ],
+   "verdict": "bonne",
+   "remarque": "Concile de Trente, VIe session, chapitre 11, vérifié à la source (« God forsakes not those who have been once justified… »)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "15:7",
+   "action": "reecrire",
+   "idee": "Le travail des fidèles a sa récompense, parce que Dieu a voulu associer l’homme à l’œuvre de sa grâce.",
+   "apres": "Azarya promet : “votre œuvre aura sa récompense”. Paul dit la même chose aux Corinthiens : “dans le Seigneur, votre peine n’est pas vaine” (1 Corinthiens 15:58). L’Église parle ici de mérite, et dit d’où il vient : « Le mérite de l’homme auprès de Dieu dans la vie chrétienne provient de ce que Dieu a librement disposé d’associer l’homme à l’œuvre de sa grâce » (Catéchisme, n° 2008).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 1 Corinthiens 15:58",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2008"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2008, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "15:13",
+   "action": "reecrire",
+   "idee": "La foi est une réponse libre : personne ne doit y être contraint.",
+   "apres": "Cette peine relève de la loi d’un royaume ancien, où la vie religieuse et la vie publique se confondaient. L’Évangile montre que Dieu attend une réponse libre. Le Catéchisme, citant Vatican II, enseigne que la réponse de la foi doit être volontaire et que « personne ne doit être contraint à embrasser la foi malgré soi » ; et il ajoute : « le Christ a invité à la foi et à la conversion, il n’y a nullement contraint » (n° 160).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 160"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 160, vérifié à la source ; la note éclaire un verset difficile par un point de foi net."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "16:9",
+   "action": "reecrire",
+   "idee": "Dieu soutient ceux dont le cœur est entier, sans partager sa confiance entre lui et les appuis humains.",
+   "apres": "Le voyant Hanani rappelle à Asa qu’il avait vaincu une immense armée “parce que tu t’appuyais sur le Seigneur” (2 Chroniques 16:8), et qu’il vient de s’appuyer sur le roi d’Aram. Dieu soutient ceux dont le cœur est “tout entier à lui”, en hébreu *shalem*, « complet », sans partage. Jérémie dit où mène ce choix : “Béni soit l’homme qui met sa confiance dans le Seigneur, et dont le Seigneur est l’assurance !” (Jérémie 17:7).",
+   "raison": "",
+   "sources": [
+    "biblehub.com, interlinéaire 2 Chroniques 16:9 : shalem, Strong 8003 (complet, entier)",
+    "Chérubin : 2 Chroniques 16:7-8 ; Jérémie 17:7"
+   ],
+   "verdict": "bonne",
+   "remarque": "*shalem* conforme à l’interlinéaire ; idée propre (le cœur sans partage), distincte de 20:12 et 20:15."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "16:12",
+   "action": "reecrire",
+   "idee": "La prière et les soins vont ensemble : le malade prie d’abord, puis laisse agir le médecin.",
+   "apres": "Le reproche vise l’oubli de Dieu, non le recours aux médecins : Asa “ne chercha pas le Seigneur, il chercha les médecins”. Le Siracide donne l’ordre juste : “Mon fils, si tu es malade, ne néglige rien, mais prie le Seigneur, et il te guérira” ; puis “laisse agir le médecin, car lui aussi le Seigneur l’a créé” (Siracide 38:9-12). La prière et les soins viennent du même Dieu.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Siracide 38:9-12"
+   ],
+   "verdict": "bonne",
+   "remarque": "Siracide 38:9-12 cité exactement ; une idée."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "17:9",
+   "action": "supprimer",
+   "idee": "L’enseignement de la Loi au peuple.",
+   "apres": "",
+   "raison": "L’idée de la Parole étudiée et enseignée est mieux portée par Esdras 7:10, qui garde sa note.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’étude et l’enseignement de la Loi sont portés par Esdras 7:10."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "18:13",
+   "action": "reecrire",
+   "idee": "Celui qui parle au nom de Dieu ne dit que ce que Dieu dit : le Magistère sert la Parole de Dieu.",
+   "apres": "Quatre cents prophètes promettent au roi ce qu’il veut entendre (2 Chroniques 18:5). Michée, lui, se lie d’avance à la parole de Dieu, avant même de l’avoir reçue. L’Église demande cette dépendance à ceux qui enseignent en son nom. Le Magistère, l’autorité d’enseignement du pape et des évêques, « n’est pas au-dessus de la Parole de Dieu, mais il est à son service, n’enseignant que ce qui a été transmis » (Dei Verbum, n° 10).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 18:5",
+    "vatican.va, Dei Verbum, n° 10"
+   ],
+   "verdict": "bonne",
+   "remarque": "Dei Verbum, n° 10, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "18:22",
+   "action": "reecrire",
+   "idee": "Dieu, qui est la Vérité, ne trompe pas : il démasque le mensonge et avertit jusqu’au bout.",
+   "apres": "Michée raconte une vision du conseil de Dieu pour dire au roi que ses prophètes mentent. Dieu ne trompe pas : « Dieu est la Vérité même, ses paroles ne peuvent tromper » (Catéchisme, n° 215). Il laisse Achab aux voix qu’il a choisies, mais lui fait entendre la vérité par Michée dans la même phrase : “le Seigneur a prononcé le malheur contre toi”. Le roi reçoit encore un avertissement.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 215"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 215, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "19:2",
+   "action": "reecrire",
+   "idee": "Aimer ses ennemis ne veut pas dire faire cause commune avec le mal qu’ils font.",
+   "apres": "Jéhu reproche à Yehoshafat d’avoir combattu aux côtés d’Achab, roi infidèle au Seigneur. Jésus commande pourtant : “aimez vos ennemis” (Matthieu 5:44). Les deux paroles s’accordent, car aimer quelqu’un n’oblige pas à s’allier au mal qu’il fait. Le Catéchisme fait la distinction : l’Évangile exclut « la haine de l’ennemi en tant que personne », mais non « la haine du mal qu’il fait en tant qu’ennemi » (n° 1933).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Matthieu 5:44",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013), n° 1933"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La citation était exacte, mais le Catéchisme en donne pour sujet « la libération dans l’esprit de l’Évangile », non « l’esprit de l’Évangile » ; la note cite maintenant les deux fragments sans déplacer le sujet."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "19:6",
+   "action": "reecrire",
+   "idee": "Celui qui juge exerce une autorité reçue de Dieu, au nom de qui il juge.",
+   "apres": "Yehoshafat rappelle aux juges qu’ils jugent “pour le Seigneur”, présent quand ils rendent la sentence. Moïse l’avait dit aux premiers juges d’Israël : “le jugement appartient à Dieu” (Deutéronome 1:17). Paul l’étend à toute autorité : “il n’y a pas d’autorité qui ne vienne de Dieu” (Romains 13:1). Celui qui juge ou commande exerce un pouvoir reçu, et il doit l’exercer comme Dieu, chez qui “il n’y a ni injustice, ni partialité, ni corruption” (2 Chroniques 19:7).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Deutéronome 1:17 ; Romains 13:1 ; 2 Chroniques 19:7"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (l’autorité reçue de Dieu) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "20:3",
+   "action": "reecrire",
+   "idee": "Le jeûne peut être la pénitence de tout un peuple qui cherche Dieu ensemble.",
+   "apres": "Yehoshafat ne jeûne pas seul : il proclame un jeûne “pour tout Juda”, et “de toutes les villes de Juda on vint chercher le Seigneur” (2 Chroniques 20:4). Le prophète Joël appelle à la même pénitence commune : “Sonnez du cor en Sion, proclamez un jeûne, convoquez une assemblée solennelle !” (Joël 2:15). L’Église lit ce passage de Joël le mercredi des Cendres, quand elle entre tout entière dans le Carême.",
+   "raison": "",
+   "sources": [
+    "aelf.org, messe du mercredi des Cendres (18 février 2026) : première lecture Joël 2:12-18",
+    "Chérubin : 2 Chroniques 20:4 ; Joël 2:15"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lecture de Joël 2:12-18 au mercredi des Cendres exacte ; idée propre (le jeûne de tout un peuple)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "20:12",
+   "action": "reecrire",
+   "idee": "Quand les mots et les moyens manquent, la prière tient dans le regard levé vers Dieu.",
+   "apres": "Yehoshafat avoue : “nous ne savons que faire, mais nos yeux se tournent vers toi”. Quand les moyens manquent, la prière tient dans ce regard levé, comme dans le psaume : “ainsi nos yeux sont fixés sur le Seigneur notre Dieu, jusqu’à ce qu’il nous prenne en pitié” (Psaumes 123:2). Le Catéchisme reprend la définition de saint Jean Damascène : « La prière est l’élévation de l’âme vers Dieu ou la demande à Dieu des biens convenables » (n° 2559).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Psaumes 123:2",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2559"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2559, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "20:15",
+   "action": "reecrire",
+   "idee": "Le salut vient de Dieu, qui combat pour son peuple ; le peuple le reçoit par la confiance.",
+   "apres": "Le prophète annonce : “ce combat n’est pas le vôtre, mais celui de Dieu”. La promesse reprend celle de la mer Rouge, où Moïse disait : “Le Seigneur combattra pour vous ; vous, tenez-vous tranquilles” (Exode 14:14). Le prophète ajoute : “voyez le salut que le Seigneur accomplira pour vous” (2 Chroniques 20:17), les mots mêmes de Moïse (Exode 14:13). Le salut vient de Dieu, et le peuple le reçoit en lui faisant confiance.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Exode 14:13-14 ; 2 Chroniques 20:17"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (le salut vient de Dieu), appuyée sur l’Exode ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "20:20",
+   "action": "reecrire",
+   "idee": "Croire, c’est s’appuyer sur Dieu, et celui qui s’appuie sur lui est affermi : c’est la racine du mot « amen ».",
+   "apres": "En hébreu, “ayez foi” et “vous tiendrez ferme” viennent de la même racine, *’aman* : *ha’aminou*, « croyez », et *wete’amenou*, « vous serez affermis ». Isaïe fait le même rapprochement (Isaïe 7:9). Le mot « amen » vient de cette racine, qui exprime, dit le Catéchisme, « la solidité, la fiabilité, la fidélité » (n° 1062). Celui qui s’appuie sur Dieu reçoit de lui sa fermeté.",
+   "raison": "",
+   "sources": [
+    "biblehub.com, interlinéaire 2 Chroniques 20:20 : ha’aminu et wete’amenu, Strong 539",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1062",
+    "Chérubin : Isaïe 7:9"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1062, vérifié à la source ; formes hébraïques conformes à l’interlinéaire."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "20:21",
+   "action": "reecrire",
+   "idee": "La louange chante Dieu pour lui-même, avant même d’avoir reçu.",
+   "apres": "Yehoshafat place les chantres devant les soldats : la louange précède la bataille. “Au moment où ils entonnaient les cris de joie et la louange”, Dieu agit (2 Chroniques 20:22). Le peuple loue avant d’avoir rien reçu. Le Catéchisme dit de la louange : « Elle le chante pour Lui-même, elle lui rend gloire, au-delà de ce qu’il fait, parce qu’IL EST » (n° 2639).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 20:22",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2639"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2639, vérifié à la source (« elle lui rend gloire » est bien en minuscule)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "21:7",
+   "action": "supprimer",
+   "idee": "Dieu garde la lampe de David malgré l’infidélité du roi.",
+   "apres": "",
+   "raison": "Verset parallèle à 2 Rois 8:19, dont la note validée porte déjà cette idée et cette promesse.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : parallèle de 2 Rois 8:19, dont la note validée porte la même idée."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "22:11",
+   "action": "reecrire",
+   "idee": "Dieu conduit l’histoire du salut même quand ses chemins restent cachés : la lignée du Messie survit par un enfant caché.",
+   "apres": "Athalie fait massacrer la descendance royale, et la lignée de David, d’où doit venir le Messie, ne tient plus qu’à un enfant. Yehosheba le sauve, et “il resta six ans caché avec eux dans la maison de Dieu” (2 Chroniques 22:12). Pendant ces années, rien ne laisse voir que Dieu agit. Le Catéchisme le dit de toute l’histoire : « Nous croyons fermement que Dieu est le Maître du monde et de l’histoire. Mais les chemins de sa providence nous sont souvent inconnus » (n° 314).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 22:12",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013), n° 314"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note redisait, avec 2 Samuel 7:16, la promesse du trône éternel que porte déjà 2 Chroniques 13:5 dans la même unité ; elle se recentre sur ce que ce verset a de propre, la providence qui agit sans se montrer (Catéchisme, n° 314)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "23:11",
+   "action": "reecrire",
+   "idee": "Le roi oint d’Israël annonce le Christ, l’Oint, dont le nom même veut dire « oint ».",
+   "apres": "Le jeune Joas reçoit le diadème, le “Témoignage”, c’est-à-dire la Loi que le roi devait garder près de lui (Deutéronome 17:18), et l’onction. Le roi d’Israël était un oint, en hébreu *mashiaḥ*, d’où vient « Messie ». Le titre de Jésus reprend ce mot : le Catéchisme rappelle que « Christ » vient de la traduction grecque du terme hébreu « Messie », qui veut dire « oint » (n° 436). Chaque roi oint de Juda annonçait le Christ.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Deutéronome 17:18",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 436"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 436, vérifié à la source (paraphrase fidèle)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "24:17",
+   "action": "reecrire",
+   "idee": "La foi reçue des autres doit devenir une réponse personnelle à Dieu.",
+   "apres": "Joas avait fait le bien “tout le temps que vécut le prêtre Yehoyada” (2 Chroniques 24:2). Yehoyada mort, il écoute les chefs qui se prosternent devant lui : sa fidélité tenait à un appui extérieur. La foi se reçoit d’autres croyants, mais chacun doit la faire sienne. Le Catéchisme la définit comme un acte personnel, « la réponse libre de l’homme à l’initiative de Dieu qui se révèle » (n° 166).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 24:2",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 166"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 166, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "24:22",
+   "action": "reecrire",
+   "idee": "Le sang des martyrs de l’Ancienne Alliance demande justice ; le sang du Christ demande le pardon.",
+   "apres": "Zacharie, lapidé dans le parvis du Temple, meurt en disant : “Que le Seigneur voie et demande compte !” Jésus évoque le sang de “Zacharie, qui a péri entre l’autel et le sanctuaire”, dont “il en sera demandé compte” (Luc 11:51). Le sang du Christ parle autrement, c’est le “sang de l’aspersion qui parle mieux que celui d’Abel” (Hébreux 12:24), et le premier martyr chrétien meurt en priant : “Seigneur, ne leur compte pas ce péché” (Actes 7:60).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 24:21 ; Luc 11:51 ; Hébreux 12:24 ; Actes 7:60"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (le sang qui demande justice et celui qui demande pardon) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "25:4",
+   "action": "reecrire",
+   "idee": "Chacun répond de son propre péché ; le péché originel n’est pas, chez les descendants d’Adam, une faute personnelle.",
+   "apres": "Amasias suit la Loi, qui dit : “chacun sera mis à mort pour son propre péché” (Deutéronome 24:16), et Ézéchiel le redira (Ézéchiel 18:20). Le péché originel ne contredit pas ce principe. Le Catéchisme précise qu’il n’a, « en aucun descendant d’Adam, un caractère de faute personnelle » : c’est « la privation de la sainteté et de la justice originelles », reçue avec la nature humaine (n° 405).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Deutéronome 24:16 ; Ézéchiel 18:20",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 405"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 405, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "25:15",
+   "action": "reecrire",
+   "idee": "L’idolâtrie consiste à diviniser ce qui n’est pas Dieu, jusqu’à adorer ce qui n’a pu sauver personne.",
+   "apres": "Amasias vient de battre les Édomites, et il adore les dieux qu’il leur a pris (2 Chroniques 25:14). Le prophète met le doigt sur l’absurdité : ces dieux n’ont même pas sauvé leur propre peuple. L’idolâtrie ne s’arrête pas aux statues : elle « consiste à diviniser ce qui n’est pas Dieu » (Catéchisme, n° 2113). La question du prophète vaut pour tout ce dont on attend le salut à la place de Dieu.",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 25:14",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2113"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2113, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "26:16",
+   "action": "reecrire",
+   "idee": "L’orgueil naît quand l’homme oublie que sa réussite vient de Dieu ; il est un péché capital.",
+   "apres": "La réussite d’Ozias venait de Dieu : “tant qu’il chercha le Seigneur, Dieu le fit réussir” (2 Chroniques 26:5). Devenu puissant, il l’oublie. Moïse avait prévenu Israël : “Ne va pas dire en ton cœur : « C’est ma force et la vigueur de ma main qui m’ont valu cette grande richesse. »” (Deutéronome 8:17). L’Église compte l’orgueil parmi les péchés capitaux, ainsi nommés « parce qu’ils sont générateurs d’autres péchés, d’autres vices » (Catéchisme, n° 1866).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 26:5 ; Deutéronome 8:17",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1866"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1866, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "26:18",
+   "action": "reecrire",
+   "idee": "Le sacerdoce ministériel diffère par essence du sacerdoce commun des baptisés : ni le rang ni le pouvoir ne le donnent.",
+   "apres": "Le roi veut offrir l’encens, et les prêtres s’y opposent : ce service revient aux “prêtres, fils d’Aaron, consacrés pour cela”. Dans l’Église, tous les baptisés ont part au sacerdoce du Christ, mais Vatican II enseigne que ce sacerdoce commun et le sacerdoce ministériel des prêtres ont entre eux « une différence essentielle et non seulement de degré » (Lumen gentium, n° 10). Le prêtre reçoit sa charge par une consécration, que le rang ne remplace pas.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Lumen gentium, n° 10"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lumen gentium, n° 10, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "28:3",
+   "action": "reecrire",
+   "idee": "La vallée de Hinnom, lieu de sacrifices d’enfants, a donné son nom à la géhenne, la perdition dont parle Jésus.",
+   "apres": "La vallée de Ben-Hinnom, au pied de Jérusalem, se dit en hébreu *gê hinnom*, « vallée de Hinnom ». Le grec en a fait *geenna*, d’où vient « géhenne » : le lieu où l’on brûlait des enfants pour de faux dieux a donné son nom à la perdition. Jésus parle souvent de la « géhenne » et du « feu qui ne s’éteint pas », réservé, dit le Catéchisme, à ceux qui refusent jusqu’à la fin de leur vie de croire et de se convertir (n° 1034).",
+   "raison": "",
+   "sources": [
+    "biblehub.com, Strong 1067 (geenna) : de l’hébreu gay (vallée) et Hinnom",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1034"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1034, vérifié à la source ; *geenna* conforme au lexique."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "28:10",
+   "action": "supprimer",
+   "idee": "Nul ne peut réduire ses frères en esclavage.",
+   "apres": "",
+   "raison": "L’épisode porte son point de foi au verset 28:15, où les captifs sont relevés ; la note de 28:10 était un rappel moral général.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’épisode porte son point de foi en 28:15."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "28:15",
+   "action": "reecrire",
+   "idee": "Le prochain qu’on doit aimer, c’est aussi l’ennemi d’hier : l’épisode annonce la parabole du bon Samaritain.",
+   "apres": "Des hommes du royaume de Samarie relèvent leurs ennemis de Juda : ils les vêtent, les nourrissent, les oignent d’huile, chargent les plus faibles sur des ânes et les mènent à Jéricho. Jésus raconte une histoire toute proche : sur la route qui descend “de Jérusalem à Jéricho” (Luc 10:30), un Samaritain soigne un blessé “en y versant de l’huile et du vin” et le charge “sur sa propre monture” (Luc 10:34). Le prochain à aimer, c’est aussi l’ennemi d’hier.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Luc 10:30, 10:34"
+   ],
+   "verdict": "bonne",
+   "remarque": "Le parallèle avec le bon Samaritain est porté par le texte (Jéricho, l’huile, la monture) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "29:5",
+   "action": "reecrire",
+   "idee": "Le renouveau commence par la sainteté de ceux qui servent : l’Église est sainte et toujours appelée à se purifier.",
+   "apres": "Ézékias commence la réforme par ceux qui servent : “Sanctifiez-vous maintenant”, puis “sanctifiez la maison du Seigneur”. Ceux qui purifient le Temple doivent d’abord être purifiés. Vatican II dit de l’Église, qui compte des pécheurs dans son sein, qu’elle « est donc à la fois sainte et toujours appelée à se purifier, poursuivant constamment son effort de pénitence et de renouvellement » (Lumen gentium, n° 8).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Lumen gentium, n° 8"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lumen gentium, n° 8, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "29:24",
+   "action": "reecrire",
+   "idee": "Les sacrifices répétés pour tout Israël annoncent l’unique sacrifice du Christ, offert pour le monde entier.",
+   "apres": "Le sacrifice est offert “pour tout Israël”, et le texte le répète. Ces sacrifices se renouvelaient sans fin et “ne peuvent jamais enlever les péchés”, dit la lettre aux Hébreux ; le Christ, lui, a offert “pour les péchés un unique sacrifice” (Hébreux 10:11-12). Son offrande va plus loin que tout Israël : il est la victime de propitiation “non seulement pour les nôtres, mais aussi pour ceux du monde entier” (1 Jean 2:2).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Hébreux 10:11-12 ; 1 Jean 2:2"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (l’unique sacrifice du Christ pour le monde entier) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "29:27",
+   "action": "reecrire",
+   "idee": "Le chant sacré fait partie de la liturgie elle-même, comme le chant commençait avec l’holocauste.",
+   "apres": "Le chant commence au moment même où commence l’holocauste : la musique fait partie du sacrifice. Vatican II le dit de la liturgie de l’Église : en tant que « chant sacré lié aux paroles, il fait partie nécessaire ou intégrante de la liturgie solennelle » (Sacrosanctum Concilium, n° 112). À la messe, le chant appartient à la prière elle-même.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Sacrosanctum Concilium, n° 112"
+   ],
+   "verdict": "bonne",
+   "remarque": "Sacrosanctum Concilium, n° 112, vérifié à la source (« chant sacré lié aux paroles, il fait partie nécessaire ou intégrante de la liturgie solennelle »)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "30:9",
+   "action": "reecrire",
+   "idee": "Le retour vers Dieu est toujours possible parce qu’il repose sur ce que Dieu a révélé de lui-même : tendresse et bienveillance.",
+   "apres": "Ézékias appuie son appel sur le nom que Dieu s’est donné : “bienveillant et plein de tendresse”. Ce sont les mots de la révélation du Sinaï, quand le Seigneur passa devant Moïse en proclamant : “Dieu plein de tendresse et de bienveillance, lent à la colère, riche en amour et en fidélité” (Exode 34:6). Le retour vers Dieu reste possible, parce qu’il repose sur ce que Dieu est.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Exode 34:6"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée propre (le nom révélé au Sinaï) ; citation exacte."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "30:18",
+   "action": "reecrire",
+   "idee": "Intercéder pour les autres, même pour ceux qui sont en faute, est le propre d’un cœur accordé à la miséricorde de Dieu.",
+   "apres": "Ézékias ne chasse pas ceux qui ont mangé la Pâque sans être purifiés. Il prie pour eux, et le texte conclut : “Le Seigneur exauça Ézékias et guérit le peuple” (2 Chroniques 30:20). C’est la prière d’intercession, que le Catéchisme décrit ainsi : « Intercéder, demander en faveur d’un autre, est, depuis Abraham, le propre d’un cœur accordé à la miséricorde de Dieu » (n° 2635).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 30:20",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2635"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2635, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "31:4",
+   "action": "reecrire",
+   "idee": "Les fidèles font vivre ceux qui se consacrent au service de Dieu ; c’est un précepte de l’Église.",
+   "apres": "Ézékias fait donner leur part aux prêtres et aux lévites “pour qu’ils puissent se consacrer à la Loi du Seigneur”. Paul applique cette règle aux ministres de l’Évangile : “ceux qui servent à l’autel reçoivent leur part de l’autel”, et “le Seigneur a prescrit à ceux qui annoncent l’Évangile de vivre de l’Évangile” (1 Corinthiens 9:13-14). L’Église en fait un précepte : les fidèles subviennent aux nécessités matérielles de l’Église, chacun selon ses possibilités (Catéchisme, n° 2043).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 1 Corinthiens 9:13-14",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2043"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2043, vérifié à la source (paraphrase fidèle)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "32:8",
+   "action": "supprimer",
+   "idee": "La confiance en Dieu plutôt que dans le bras de chair.",
+   "apres": "",
+   "raison": "L’idée de s’appuyer sur Dieu plutôt que sur les forces humaines est portée par 2 Chroniques 16:9 et 20:15, qui gardent leur note.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la confiance en Dieu plutôt qu’en la force humaine est portée par 16:9."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "32:21",
+   "action": "reecrire",
+   "idee": "Les anges sont des serviteurs que Dieu envoie pour le salut des siens ; leur existence est une vérité de foi.",
+   "apres": "Ézékias et Isaïe ont prié (2 Chroniques 32:20), et Dieu répond en envoyant un ange. La lettre aux Hébreux dit ce que sont les anges : “des esprits chargés d’un service, envoyés pour le bien de ceux qui doivent recevoir en héritage le salut” (Hébreux 1:14). L’Église tient pour une vérité de foi l’existence de ces êtres spirituels, sans corps, que l’Écriture nomme anges (Catéchisme, n° 328).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 32:20 ; Hébreux 1:14",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 328"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 328, vérifié à la source (paraphrase fidèle)."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "32:25",
+   "action": "reecrire",
+   "idee": "L’action de grâce est la réponse due aux bienfaits de Dieu ; l’ingratitude ouvre la porte à l’orgueil.",
+   "apres": "Ézékias a été guéri d’une maladie mortelle (2 Chroniques 32:24), et il “ne paya pas de retour le bienfait reçu” : son cœur s’enorgueillit. Sur dix lépreux purifiés, un seul revient rendre grâce à Jésus, qui demande : “Et les neuf autres, où sont-ils ?” (Luc 17:17). L’action de grâce est la réponse due aux bienfaits de Dieu. Elle reconnaît que le bien reçu vient de lui, et elle garde ainsi le cœur de l’orgueil.",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 32:24 ; Luc 17:15-17"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note finissait sur une question du Psaume 116 sans nommer son point de foi ; elle le nomme maintenant (l’action de grâce) et garde le lien entre ingratitude et orgueil que porte le verset."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "32:31",
+   "action": "reecrire",
+   "idee": "Dieu éprouve pour révéler le cœur de l’homme ; il ne tente personne.",
+   "apres": "Dieu laisse Ézékias à lui-même “pour l’éprouver et connaître tout ce qui était dans son cœur”, comme il avait éprouvé Israël au désert “pour t’humilier, pour t’éprouver et connaître le fond de ton cœur” (Deutéronome 8:2). Dieu sait déjà ce qu’il y a dans l’homme ; l’épreuve le met au jour pour l’homme lui-même. Elle diffère de la tentation, qui pousse au mal : “Dieu ne peut être tenté par le mal, et lui-même ne tente personne” (Jacques 1:13).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Deutéronome 8:2 ; Jacques 1:13"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (l’épreuve n’est pas la tentation) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "33:6",
+   "action": "reecrire",
+   "idee": "La divination et la magie cherchent à maîtriser l’avenir sans Dieu ; le croyant le remet à la Providence.",
+   "apres": "À ses sacrifices d’enfants, Manassé ajoute l’astrologie, la divination et l’appel aux morts : il veut connaître et maîtriser l’avenir sans Dieu. Le Catéchisme enseigne que « toutes les formes de divination sont à rejeter », horoscopes et astrologie compris, car elles « recèlent une volonté de puissance sur le temps, sur l’histoire et finalement sur les hommes » (n° 2116). Le chrétien s’en remet avec confiance à la Providence pour ce qui concerne le futur (n° 2115).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2115-2116"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2115 et 2116, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "33:13",
+   "action": "reecrire",
+   "idee": "Aucun pécheur n’est trop loin pour être pardonné s’il se repent sincèrement.",
+   "apres": "Manassé avait dressé des autels et une idole dans la maison du Seigneur, et fait passer ses fils par le feu (2 Chroniques 33:6-7). Dieu l’exauce pourtant dès qu’il “s’humilia profondément” (2 Chroniques 33:12). Sa conversion tient en une phrase : “Alors Manassé reconnut que le Seigneur est Dieu.” L’Église l’enseigne : « Il n’est personne, si méchant et si coupable qu’il soit, qui ne doive espérer avec assurance son pardon, pourvu que son repentir soit sincère » (Catéchisme, n° 982).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 33:6-7, 33:12",
+    "vatican.va, Catéchisme de l’Église catholique, n° 982"
+   ],
+   "verdict": "corrigee",
+   "remarque": "« Versé le sang de ses fils » ne se lit pas dans les Chroniques, qui disent qu’il les fit « passer par le feu » (33:6) ; corrigé d’après le texte."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "33:18",
+   "action": "supprimer",
+   "idee": "La prière de Manassé et son statut canonique.",
+   "apres": "",
+   "raison": "La note traitait de l’histoire du canon (la « Prière de Manassé » en appendice de la Vulgate) et non d’un point de foi ; la conversion de Manassé est portée par 33:13.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : histoire du canon, sans point de foi ; la conversion est portée par 33:13."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "34:3",
+   "action": "reecrire",
+   "idee": "Dieu attire l’homme vers lui dès la jeunesse, et l’homme ne trouve qu’en lui le bonheur qu’il cherche.",
+   "apres": "Josias, roi à huit ans (2 Chroniques 34:1), commence à chercher Dieu “encore adolescent”. Cette recherche est la réponse à un appel : le Catéchisme enseigne que « Dieu ne cesse d’attirer l’homme vers Lui », et que « ce n’est qu’en Dieu que l’homme trouvera la vérité et le bonheur qu’il ne cesse de chercher » (n° 27). L’Ecclésiaste y invite : “Souviens-toi de ton Créateur aux jours de ta jeunesse” (Ecclésiaste 12:1).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 34:1 ; Ecclésiaste 12:1",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 27"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 27, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "34:19",
+   "action": "reecrire",
+   "idee": "La parole de Dieu atteint le cœur et le pousse à la conversion.",
+   "apres": "Josias déchire ses vêtements, le geste du deuil et du repentir : la Loi qu’on lui lit lui fait voir l’infidélité de son peuple. La parole de Dieu atteint le cœur, elle est “plus tranchante qu’aucune épée à deux tranchants” et “juge les intentions et les pensées du cœur” (Hébreux 4:12). À la Pentecôte, la prédication de Pierre produit le même effet, et ceux qui l’écoutent demandent, “le cœur transpercé”, ce qu’ils doivent faire (Actes 2:37).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Hébreux 4:12 ; Actes 2:37"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (la parole de Dieu atteint le cœur et appelle la conversion) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "34:31",
+   "action": "reecrire",
+   "idee": "Garder les commandements de tout son cœur, c’est aimer Dieu.",
+   "apres": "Josias s’engage à garder les commandements “de tout son cœur et de toute son âme” : ce sont les mots du premier commandement, “Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force” (Deutéronome 6:5). L’obéissance à la Loi est une affaire d’amour, et Jésus le dit à ses disciples : “Si vous m’aimez, vous garderez mes commandements” (Jean 14:15).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Deutéronome 6:5 ; Jean 14:15"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée propre (les mots du premier commandement) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "35:1",
+   "action": "reecrire",
+   "idee": "La Pâque juive reçoit son sens définitif dans la Pâque du Christ, l’Agneau immolé.",
+   "apres": "La Pâque fait mémoire de la nuit où Dieu libéra Israël d’Égypte, et l’agneau était immolé “le quatorzième jour du premier mois”. Le Catéchisme enseigne : « En célébrant la dernière Cène avec ses apôtres au cours du repas pascal, Jésus a donné son sens définitif à la pâque juive » (n° 1340). Paul l’écrit : “le Christ, notre Pâque, a été immolé” (1 Corinthiens 5:7).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1340",
+    "Chérubin : 1 Corinthiens 5:7"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1340, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "35:22",
+   "action": "reecrire",
+   "idee": "Dieu peut parler par une voix inattendue ; même le croyant fidèle doit discerner, avec prudence et l’aide de l’Esprit.",
+   "apres": "Josias meurt pour n’avoir pas écouté Néko, roi païen dont les paroles “venaient pourtant de la bouche de Dieu”. Dieu peut parler par une voix inattendue, et même un roi fidèle doit discerner. Le Catéchisme décrit ce travail de la conscience : l’homme s’efforce d’interpréter les données de l’expérience et les signes des temps « grâce à la vertu de prudence, aux conseils des personnes avisées et à l’aide de l’Esprit Saint et de ses dons » (n° 1788).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1788"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1788, vérifié à la source."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "36:16",
+   "action": "reecrire",
+   "idee": "La patience de Dieu envoie messager après messager, et finalement son Fils, pour appeler à la conversion.",
+   "apres": "Dieu envoyait “sans cesse ses messagers, car il avait pitié de son peuple” (2 Chroniques 36:15), et chacun d’eux a été raillé. Jésus raconte la même histoire dans la parabole des vignerons : le maître envoie serviteur après serviteur. “Finalement, il leur envoya son fils” (Matthieu 21:37). Pierre dit le but de cette patience : Dieu veut “que tous parviennent à la conversion” (2 Pierre 3:9).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 2 Chroniques 36:15 ; Matthieu 21:37 ; 2 Pierre 3:9"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (la patience de Dieu jusqu’au Fils) ; citations exactes."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "36:21",
+   "action": "supprimer",
+   "idee": "Le repos de la terre pendant l’exil accomplit la Loi et Jérémie.",
+   "apres": "",
+   "raison": "La note expliquait l’accomplissement de Lévitique 26:34 et de Jérémie 25:11 sans porter de point de foi propre ; l’espérance du retour est portée par 36:23 et Esdras 1:1.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : accomplissement de prophéties sans point de foi propre."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "36:23",
+   "action": "reecrire",
+   "idee": "La vie du peuple de Dieu est une montée vers Jérusalem, qui mène l’Église vers la Jérusalem céleste.",
+   "apres": "Les Chroniques racontent l’histoire du peuple de Dieu depuis Adam (1 Chroniques 1:1), et leur dernier mot est un appel, en hébreu *weya‘al*, « et qu’il monte ! ». Le livre se ferme sur la route qui ramène vers Jérusalem et la maison de Dieu. L’Église se sait elle aussi en chemin, vers une autre ville, que la lettre aux Hébreux montre déjà au chrétien : “vous vous êtes approchés de la montagne de Sion, de la cité du Dieu vivant, la Jérusalem céleste” (Hébreux 12:22).",
+   "raison": "",
+   "sources": [
+    "biblehub.com, interlinéaire 2 Chroniques 36:23 : dernier mot weya‘al, Strong 5927 (monter)",
+    "Chérubin : 1 Chroniques 1:1 ; Hébreux 12:22"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La place des Chroniques à la fin de la Bible hébraïque venait d’un commentaire de biblehub et ne vaut pas pour l’ordre catholique des livres, où Esdras suit ; la note s’appuie maintenant sur le livre lui-même (il commence à Adam et finit sur « qu’il monte ! ») pour arriver au même point de foi."
+  },
+  {
+   "livre": "esdras",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Dieu mène son dessein en se servant aussi de ceux qui ne le connaissent pas.",
+   "apres": "Un roi païen accomplit la parole de Jérémie, parce que “le Seigneur éveilla l’esprit de Cyrus”. Isaïe l’avait annoncé : “Ainsi parle le Seigneur à son oint, à Cyrus” (Isaïe 45:1), appelé par son nom “alors que tu ne me connaissais pas” (Isaïe 45:4). Le Catéchisme le dit de toute l’histoire : pour la réalisation de son dessein, Dieu « se sert aussi du concours des créatures », et c’est le signe de sa grandeur et de sa bonté (n° 306).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Isaïe 45:1, 45:4",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 306"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 306, vérifié à la source."
+  },
+  {
+   "livre": "esdras",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Le premier pas vers Dieu est déjà l’œuvre de sa grâce, et l’homme y répond librement.",
+   "apres": "Le verbe qui a mis Cyrus en mouvement (Esdras 1:1) revient ici, *he‘ir*, « éveiller » : Dieu “avait éveillé l’esprit” de ceux qui partent. Le retour commence par une action de Dieu dans les cœurs, et les exilés y répondent en se levant pour bâtir. L’Église l’enseigne de toute vie avec Dieu : « La préparation de l’homme à l’accueil de la grâce est déjà une œuvre de la grâce » (Catéchisme, n° 2001).",
+   "raison": "",
+   "sources": [
+    "biblehub.com, interlinéaires Esdras 1:1 et 1:5 : he‘ir, Strong 5782",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2001"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2001, vérifié à la source ; *he‘ir* conforme à l’interlinéaire."
+  },
+  {
+   "livre": "esdras",
+   "ref": "2:62",
+   "action": "reecrire",
+   "idee": "Le sacerdoce de l’Ancienne Alliance passait par la naissance ; celui du Christ vient de la puissance d’une vie indestructible.",
+   "apres": "Ces prêtres sont écartés faute de pouvoir prouver qu’ils descendent d’Aaron : dans l’Ancienne Alliance, le sacerdoce passait par la naissance. La lettre aux Hébreux présente le Christ prêtre à la manière de Melchisédek, “sans généalogie” (Hébreux 7:3), “institué non selon la règle d’une prescription charnelle, mais selon la puissance d’une vie indestructible” (Hébreux 7:16). Son sacerdoce ne tient pas à un registre de famille.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Hébreux 7:3, 7:16"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (le sacerdoce du Christ ne tient pas à la naissance) ; citations exactes."
+  },
+  {
+   "livre": "esdras",
+   "ref": "2:68",
+   "action": "supprimer",
+   "idee": "La générosité pour la maison de Dieu.",
+   "apres": "",
+   "raison": "Le soutien matériel du culte et de ses ministres est porté par 2 Chroniques 31:4 ; la note était générale.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le soutien du culte est porté par 2 Chroniques 31:4."
+  },
+  {
+   "livre": "esdras",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "L’autel est le cœur du culte ; l’autel de la Nouvelle Alliance est la Croix du Seigneur.",
+   "apres": "Les rapatriés rebâtissent l’autel avant même de poser les fondations du Temple : le sacrifice passe avant les murs. L’Église a aussi son autel, et la lettre aux Hébreux le nomme : “Nous avons un autel dont ceux qui servent la tente n’ont pas le droit de manger” (Hébreux 13:10). Le Catéchisme dit, en citant ce verset, que l’autel de la Nouvelle Alliance est la Croix du Seigneur, de laquelle découlent les sacrements du mystère pascal (n° 1182).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Hébreux 13:10",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1182"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1182, vérifié à la source (paraphrase fidèle)."
+  },
+  {
+   "livre": "esdras",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "Le sacrifice du matin et du soir.",
+   "apres": "",
+   "raison": "Même scène que 3:2 ; l’idée de la prière du matin et du soir est portée par 2 Chroniques 2:3.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : même scène que 3:2 ; la prière du matin et du soir est portée par 2 Chroniques 2:3."
+  },
+  {
+   "livre": "esdras",
+   "ref": "3:11",
+   "action": "supprimer",
+   "idee": "La louange et la musique sacrée.",
+   "apres": "",
+   "raison": "Le refrain de l’amour fidèle est expliqué en 2 Chroniques 5:13, la louange en 2 Chroniques 20:21 et la musique liturgique en 2 Chroniques 29:27.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : refrain, louange et musique sont déjà portés par 2 Chroniques 5:13, 20:21 et 29:27."
+  },
+  {
+   "livre": "esdras",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "Le pauvre Temple rebâti aura une gloire plus grande que le premier, car le Seigneur y viendra.",
+   "apres": "Les anciens pleurent : ce Temple leur paraît pauvre à côté de celui de Salomon. Le prophète Aggée leur répond : “La gloire de cette maison-ci, la dernière, sera plus grande que celle de la première” (Aggée 2:9). Malachie dit pourquoi : “soudain viendra dans son Temple le Seigneur que vous cherchez” (Malachie 3:1). L’Église lit cette prophétie à la fête de la Présentation, quand Jésus enfant est porté au Temple (Luc 2:27).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Aggée 2:9 ; Malachie 3:1 ; Luc 2:27",
+    "aelf.org, messe de la Présentation du Seigneur (2 février 2026) : première lecture Malachie 3:1-4, Évangile Luc 2:22-40"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lecture de Malachie 3:1-4 à la Présentation exacte ; citations exactes."
+  },
+  {
+   "livre": "esdras",
+   "ref": "4:3",
+   "action": "supprimer",
+   "idee": "Le refus de l’aide des voisins.",
+   "apres": "",
+   "raison": "La note tirait de ce refus une leçon sur l’unité de l’Église et le dialogue qui force le texte ; le verset ne porte pas de point de foi propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la leçon sur l’unité de l’Église forçait le texte."
+  },
+  {
+   "livre": "esdras",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "La parole de Dieu s’exprime dans les langues humaines et en prend les manières, comme le Verbe a pris notre chair.",
+   "apres": "Cette lettre au roi de Perse était “rédigée en araméen”, et le livre la cite dans cette langue : il passe ici de l’hébreu à l’araméen jusqu’à 6:18, puis de nouveau de 7:12 à 7:26. L’Écriture garde ainsi la marque des langues des hommes. Vatican II en donne le sens : les paroles de Dieu, passant par les langues humaines, « sont devenues semblables au langage des hommes », comme le Verbe, en prenant notre chair, est devenu semblable aux hommes (Dei Verbum, n° 13).",
+   "raison": "",
+   "sources": [
+    "biblehub.com, interlinéaires d’Esdras : 4:8, 6:18, 7:12 et 7:26 en araméen ; 6:19, 7:11 et 7:27 en hébreu",
+    "vatican.va, Dei Verbum, n° 13"
+   ],
+   "verdict": "corrigee",
+   "remarque": "L’araméen « langue officielle de l’administration perse » venait des commentaires de biblehub ; la note s’appuie maintenant sur le verset lui-même (une lettre au roi de Perse “rédigée en araméen”), et le fait reste au service du point de foi (Dei Verbum, n° 13)."
+  },
+  {
+   "livre": "esdras",
+   "ref": "5:2",
+   "action": "supprimer",
+   "idee": "La parole des prophètes relance le chantier.",
+   "apres": "",
+   "raison": "Le verset rapporte la reprise des travaux ; la note était un appel général à mettre la Parole en pratique, sans point de foi propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : reprise des travaux, sans point de foi propre."
+  },
+  {
+   "livre": "esdras",
+   "ref": "5:5",
+   "action": "supprimer",
+   "idee": "Le regard de Dieu veille sur les anciens.",
+   "apres": "",
+   "raison": "L’idée du regard de Dieu qui soutient les siens est portée par 2 Chroniques 16:9.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le regard de Dieu sur les siens est porté par 2 Chroniques 16:9."
+  },
+  {
+   "livre": "esdras",
+   "ref": "6:10",
+   "action": "reecrire",
+   "idee": "Les chrétiens prient pour ceux qui gouvernent, même quand ils ne partagent pas leur foi.",
+   "apres": "Darius, roi païen, demande qu’on prie pour sa vie. Paul fait de cette prière une règle pour les chrétiens : “J’exhorte donc, avant tout, à faire des demandes, des prières, des intercessions et des actions de grâce pour tous les hommes, pour les rois et pour tous ceux qui détiennent l’autorité” (1 Timothée 2:1-2). Vers l’an 200, sous des empereurs païens, Tertullien écrit que les chrétiens prient pour la sauvegarde des princes (Apologétique, 30).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 1 Timothée 2:1-2",
+    "newadvent.org, Tertullien, Apologétique, ch. 30"
+   ],
+   "verdict": "bonne",
+   "remarque": "Tertullien, Apologétique, 30, vérifié à la source (newadvent : prière pour la vie des empereurs et la sécurité de l’empire)."
+  },
+  {
+   "livre": "esdras",
+   "ref": "6:17",
+   "action": "reecrire",
+   "idee": "Le petit reste offre pour les douze tribus : le peuple de Dieu reste un ; Jésus reprend ce nombre en choisissant les Douze.",
+   "apres": "Les rapatriés viennent surtout de Juda et de Benjamin (Esdras 1:5), et pourtant le sacrifice pour le péché est offert pour “tout Israël”, avec “douze boucs, selon le nombre des tribus”. Ce petit reste se sait porteur du peuple entier. Jésus reprend ce nombre en choisissant les Douze, à qui il promet de juger “les douze tribus d’Israël” (Matthieu 19:28) ; le Catéchisme dit qu’ils représentent les douze tribus et qu’ils sont les pierres d’assise de la Jérusalem nouvelle (n° 765).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Esdras 1:5 ; Matthieu 19:28",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 765"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 765, vérifié à la source (paraphrase fidèle)."
+  },
+  {
+   "livre": "esdras",
+   "ref": "6:19",
+   "action": "supprimer",
+   "idee": "La Pâque des rapatriés.",
+   "apres": "",
+   "raison": "Le sens chrétien de la Pâque est porté par 2 Chroniques 35:1, et la préparation au repas pascal par Esdras 6:20.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le sens chrétien de la Pâque est porté par 2 Chroniques 35:1."
+  },
+  {
+   "livre": "esdras",
+   "ref": "6:20",
+   "action": "reecrire",
+   "idee": "On se prépare avant de prendre part au repas pascal : qui a conscience d’un péché grave reçoit la réconciliation avant de communier.",
+   "apres": "Avant d’immoler la Pâque, prêtres et lévites se purifient “comme un seul homme”. Pour le repas de la Nouvelle Alliance, Paul demande la même préparation : “Que chacun donc s’examine lui-même, et qu’ainsi il mange de ce pain et boive de cette coupe” (1 Corinthiens 11:28). L’Église en tire sa règle : celui qui est conscient d’un péché grave doit recevoir le sacrement de la Réconciliation avant d’accéder à la communion (Catéchisme, n° 1385).",
+   "raison": "",
+   "sources": [
+    "Chérubin : 1 Corinthiens 11:28",
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 1385"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 1385, vérifié à la source (paraphrase fidèle)."
+  },
+  {
+   "livre": "esdras",
+   "ref": "6:21",
+   "action": "reecrire",
+   "idee": "Ceux qui se tournent vers le Seigneur sont admis à la table de son peuple ; dans le Christ, les étrangers deviennent concitoyens des saints.",
+   "apres": "Des gens qui ne viennent pas de l’exil mangent la Pâque : ils se sont séparés de l’impureté des nations pour chercher le Seigneur. La Loi le prévoyait : l’immigré qui veut célébrer la Pâque “sera comme un enfant du pays” (Exode 12:48). Dans le Christ, la porte s’ouvre à tous les peuples, et Paul écrit aux païens devenus croyants : “vous n’êtes plus des étrangers ni des hôtes de passage ; vous êtes concitoyens des saints” (Éphésiens 2:19).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Exode 12:48 ; Éphésiens 2:19"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (les étrangers admis à la table du peuple de Dieu) ; citations exactes."
+  },
+  {
+   "livre": "esdras",
+   "ref": "7:6",
+   "action": "supprimer",
+   "idee": "La Loi donnée par Dieu et la valeur de l’Ancien Testament.",
+   "apres": "",
+   "raison": "La note conviendrait sous tout verset qui nomme la Loi ; l’étude et l’enseignement de la Loi sont portés par 7:10.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : note générale sur l’Ancien Testament ; l’étude de la Loi est portée par 7:10."
+  },
+  {
+   "livre": "esdras",
+   "ref": "7:10",
+   "action": "reecrire",
+   "idee": "Celui qui enseigne la Parole la pratique d’abord.",
+   "apres": "Esdras met son cœur à étudier la Loi, à la pratiquer, puis à l’enseigner : la pratique passe avant l’enseignement. Jésus donne le même ordre : “celui qui les met en pratique et les enseigne sera déclaré grand dans le royaume des Cieux” (Matthieu 5:19). Celui qui transmet la Parole l’a d’abord laissée changer sa vie.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Matthieu 5:19"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée, courte et propre ; citation exacte."
+  },
+  {
+   "livre": "esdras",
+   "ref": "7:25",
+   "action": "reecrire",
+   "idee": "Instruire celui qui ne sait pas est une œuvre de miséricorde spirituelle.",
+   "apres": "Le roi confie à Esdras deux tâches : juger ceux qui connaissent les lois de Dieu, et instruire ceux qui les ignorent. Le Catéchisme le dit : « Instruire, conseiller, consoler, conforter sont des œuvres de miséricorde spirituelle », comme pardonner et supporter avec patience (n° 2447). Enseigner la foi, c’est venir en aide au prochain dans un besoin de l’esprit.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2447"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2447, vérifié à la source."
+  },
+  {
+   "livre": "esdras",
+   "ref": "7:27",
+   "action": "reecrire",
+   "idee": "La bénédiction, qui rend grâce à Dieu pour ses dons, est le mouvement de fond de la prière chrétienne.",
+   "apres": "Esdras ouvre son récit par une bénédiction : “Béni soit le Seigneur”, qui a agi dans le cœur d’un roi païen. Le Catéchisme voit dans la bénédiction le mouvement de fond de la prière chrétienne : « elle est rencontre de Dieu et de l’homme », où le don de Dieu et l’accueil de l’homme se rejoignent (n° 2626). Paul ouvre sa lettre aux Éphésiens de la même façon : “Béni soit Dieu, le Père de notre Seigneur Jésus Christ !” (Éphésiens 1:3).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2626",
+    "Chérubin : Éphésiens 1:3"
+   ],
+   "verdict": "bonne",
+   "remarque": "Catéchisme, n° 2626, vérifié à la source."
+  },
+  {
+   "livre": "esdras",
+   "ref": "8:21",
+   "action": "reecrire",
+   "idee": "Jeûner, c’est s’humilier devant Dieu et reconnaître qu’on dépend de lui.",
+   "apres": "Esdras proclame un jeûne “pour nous humilier devant notre Dieu”. Le verbe hébreu, *‘anah*, veut dire « se courber », et l’Écriture l’emploie pour le jeûne : “je m’humiliais par le jeûne” (Psaumes 35:13). Jeûner, c’est se faire petit devant Dieu et reconnaître qu’on dépend de lui pour la route. Dieu répond à cette prière : “Nous jeûnâmes donc et implorâmes notre Dieu à ce sujet, et il nous exauça” (Esdras 8:23).",
+   "raison": "",
+   "sources": [
+    "biblehub.com, interlinéaires Esdras 8:21 et Psaumes 35:13 : même verbe ‘anah, Strong 6031 (être courbé, s’humilier)",
+    "Chérubin : Psaumes 35:13 ; Esdras 8:23"
+   ],
+   "verdict": "bonne",
+   "remarque": "*‘anah* conforme au lexique (même verbe en Psaumes 35:13) ; citations exactes."
+  },
+  {
+   "livre": "esdras",
+   "ref": "8:22",
+   "action": "reecrire",
+   "idee": "La foi professée se prouve par les actes : le croyant n’a pas honte de compter sur Dieu devant les autres.",
+   "apres": "Esdras a dit au roi : “La main de notre Dieu est sur tous ceux qui le cherchent”. Réclamer ensuite une escorte aurait démenti sa parole devant un païen. Il prie et jeûne à la place (Esdras 8:23). Paul y exhorte Timothée : “N’aie donc pas honte de rendre témoignage à notre Seigneur” (2 Timothée 1:8). Cette confiance ne condamne pas la prudence : Néhémie, lui, voyagera avec l’escorte du roi (Néhémie 2:9).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Esdras 8:23 ; 2 Timothée 1:8 ; Néhémie 2:9"
+   ],
+   "verdict": "bonne",
+   "remarque": "Idée distincte de 8:21 (le témoignage de la foi devant un païen) ; citations exactes."
+  },
+  {
+   "livre": "esdras",
+   "ref": "8:28",
+   "action": "reecrire",
+   "idee": "Ce qui est saint est confié à des personnes consacrées ; par le baptême, tout chrétien est consacré à Dieu.",
+   "apres": "Esdras dit aux chefs des prêtres : “Vous êtes consacrés au Seigneur, et ces objets sont sacrés”. Ce qui est saint est confié à des hommes mis à part pour Dieu. Pierre donne ce titre à tous les baptisés : “vous êtes une descendance choisie, un sacerdoce royal, une nation sainte” (1 Pierre 2:9). Le chrétien appartient à Dieu, et il garde avec fidélité ce que Dieu lui confie.",
+   "raison": "",
+   "sources": [
+    "Chérubin : Esdras 8:24 ; 1 Pierre 2:9"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (la consécration des baptisés) ; citation exacte."
+  }
+ ]
+}

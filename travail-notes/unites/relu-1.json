@@ -1,0 +1,1373 @@
+{
+ "unite": 1,
+ "decisions": [
+  {
+   "livre": "genese",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Créer à partir de rien n’appartient qu’à Dieu.",
+   "apres": "Le verbe “créa” traduit l’hébreu *bara* ; employé en ce sens, il n’a jamais que Dieu pour sujet. Créer, au sens plein, n’appartient qu’à lui. L’Église enseigne que Dieu crée librement « de rien », sans aucune matière préexistante et sans aide (Catéchisme, n° 296). La mère des sept frères martyrs le disait déjà à son fils : “Dieu les a faits à partir de rien” (2 Maccabées 7:28).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/1254.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 296 et 2 Maccabées 7:28 vérifiées ; *bara* a toujours Dieu pour sujet au sens de créer."
+  },
+  {
+   "livre": "genese",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint, qui donne la vie dès la création, sanctifie l’eau du baptême.",
+   "apres": "Le verbe “planait” traduit l’hébreu *raḥaf*, celui que le Deutéronome emploie pour l’aigle qui “plane au-dessus de ses petits” (Deutéronome 32:11). L’Esprit de Dieu se tient sur les eaux comme sur une couvée, pour leur donner la vie. L’Église s’en souvient en bénissant l’eau du baptême : « Dès le commencement du monde, c’est ton Esprit qui planait sur les eaux pour qu’elles reçoivent en germe la force qui sanctifie » (Catéchisme, n° 1218).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7363.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Fait inexact corrigé : *raḥaf* revient trois fois dans la Bible (Genèse 1:2, Deutéronome 32:11, Jérémie 23:9 ; biblehub 7363), non deux. La prière citée est rendue en entier depuis son début (« Dès le commencement du monde », Catéchisme n° 1218, vérifié)."
+  },
+  {
+   "livre": "genese",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Dieu crée par sa Parole, qui est le Fils.",
+   "apres": "Dieu crée en parlant : il dit, et la lumière est. Saint Jean nomme cette Parole qui crée : “Au commencement était le Verbe” (Jean 1:1) ; “Tout a été fait par lui” (Jean 1:3). Le Catéchisme en conclut que Dieu a tout créé « par le Verbe Éternel, son Fils bien-aimé » (n° 291).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Dernière phrase retirée : elle redisait l'idée et était inexacte (la première parole de la Bible n'est pas ce verset). La note finit sur le point de foi ; citation du n° 291 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "1:26",
+   "action": "reecrire",
+   "idee": "Le pluriel de « Faisons » laisse entrevoir le Fils et la Trinité.",
+   "apres": "Dieu dit “Faisons”, au pluriel. Saint Justin, au IIe siècle, en conclut que Dieu s’adresse ici à quelqu’un de distinct de lui, son Fils, qui était auprès du Père avant toute créature (Dialogue avec Tryphon, 62). Saint Augustin rapporte ce pluriel à la Trinité (La Cité de Dieu, XVI, 6). L’homme est donc créé à l’image d’un Dieu unique en trois personnes.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/01285.htm",
+    "https://www.newadvent.org/fathers/120116.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Justin (Dialogue 62) et Augustin (Cité de Dieu XVI, 6) vérifiés sur newadvent."
+  },
+  {
+   "livre": "genese",
+   "ref": "1:27",
+   "action": "reecrire",
+   "idee": "L’image de Dieu est donnée ensemble à l’homme et à la femme, égaux en dignité.",
+   "apres": "Le verset dit trois fois “créa”, et la troisième fois il nomme l’homme et la femme : l’image de Dieu est donnée aux deux. Le Catéchisme enseigne qu’ils sont voulus par Dieu « dans une parfaite égalité en tant que personnes humaines », chacun dans son être d’homme ou de femme (n° 369). Leur différence appartient au dessein de Dieu et ne retire rien à cette égalité.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 369 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "1:28",
+   "action": "reecrire",
+   "idee": "L’homme reçoit la terre en intendant de Dieu, sans pouvoir arbitraire sur elle.",
+   "apres": "Dieu bénit avant de confier : la terre est remise à l’homme comme un don. Le Catéchisme précise le sens de “soumettez” : l’homme et la femme soumettent la terre en intendants de Dieu, et « cette souveraineté ne doit pas être une domination arbitraire et destructrice » (n° 373). Ils gouvernent la création au nom de celui qui l’a faite.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Double négation retirée (humaniser, §1) ; citation du n° 373 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "1:31",
+   "action": "reecrire",
+   "idee": "Toute la création, matière comprise, est bonne parce qu’elle vient de Dieu.",
+   "apres": "Six fois, Dieu a vu que son œuvre était bonne ; devant l’ensemble achevé, l’homme compris, il la dit “très bon”. Rien de ce qui est créé n’est mauvais en soi. « Issue de la bonté divine, la création participe à cette bonté », dit le Catéchisme, qui rappelle que l’Église a dû souvent « défendre la bonté de la création, y compris du monde matériel » (n° 299).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 299 vérifiées ; six « bon » avant le « très bon » du verset 31."
+  },
+  {
+   "livre": "genese",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "Dieu consacre un temps de repos, et ce repos est promis à son peuple.",
+   "apres": "Le verbe “sanctifia” traduit l’hébreu *qadash*, « mettre à part », « consacrer ». À sa première apparition dans la Bible, ce que Dieu consacre est un jour : le temps lui-même devient saint. Le repos de Dieu est aussi une promesse pour l’homme, que la lettre aux Hébreux lui fait entendre : “Il reste donc un repos de sabbat pour le peuple de Dieu” (Hébreux 4:9).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/6942.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "2:7",
+   "action": "reecrire",
+   "idee": "L’homme est un seul être, corps et âme, et son âme vient directement de Dieu.",
+   "apres": "L’homme, en hébreu *adam*, est tiré de l’*adamah*, le sol : son nom dit qu’il vient de la terre. Il ne vit qu’au moment où Dieu lui insuffle son souffle. La personne humaine est ainsi « un être à la fois corporel et spirituel » (Catéchisme, n° 362), et son âme vient de Dieu sans intermédiaire : « chaque âme spirituelle est immédiatement créée par Dieu », elle n’est pas produite par les parents (n° 366).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/127.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 362 et 366 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "2:15",
+   "action": "reecrire",
+   "idee": "Le travail est une collaboration avec Dieu voulue avant la faute.",
+   "apres": "Dieu place l’homme dans le jardin “pour le cultiver et le garder”, avant toute faute : le travail fait partie de son dessein dès l’origine. Le Catéchisme le dit en ces termes : « le travail n’est pas une peine », il est « la collaboration de l’homme et de la femme avec Dieu dans le perfectionnement de la création visible » (n° 378). La fatigue n’y entrera qu’après le péché (Genèse 3:17).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 378 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "L’unique interdit rappelle à l’homme qu’il est créature et l’appelle à la confiance.",
+   "apres": "Dieu a donné à l’homme “tous les arbres du jardin” (Genèse 2:16), sauf un. Cet unique interdit lui rappelle qu’il est une créature. Le Catéchisme y voit le symbole de « la limite infranchissable que l’homme, en tant que créature, doit librement reconnaître et respecter avec confiance » (n° 396). Obéir, ici, revient à se fier à celui qui a tout donné.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 396 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "L’homme et la femme sont créés l’un pour l’autre, et l’« aide » n’est pas une inférieure.",
+   "apres": "Le mot “aide” traduit l’hébreu *ʿezer*, que la Bible emploie aussi pour Dieu lui-même : “Mon secours vient du Seigneur” (Psaumes 121:2). Être l’aide de quelqu’un ne place donc pas au-dessous de lui. Dieu crée la femme comme celle qui correspond à l’homme, et le Catéchisme enseigne qu’ils sont voulus par Dieu « l’un pour l’autre » (n° 371), pour une communion de personnes (n° 372).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/5828.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "« l’un pour l’autre » vérifié au n° 371."
+  },
+  {
+   "livre": "genese",
+   "ref": "2:22",
+   "action": "reecrire",
+   "idee": "L’Église naît du côté ouvert du Christ, comme Ève du côté d’Adam.",
+   "apres": "Le mot rendu par “côte” est l’hébreu *tsela*, qui veut dire aussi « côté ». La femme est tirée du côté de l’homme plongé dans le sommeil. Le Catéchisme lit cette scène à la lumière de la croix : « De même qu’Eve a été formée du côté d’Adam endormi, ainsi l’Église est née du cœur transpercé du Christ mort sur la Croix » (n° 766, d’après saint Ambroise). De ce côté ouvert “il en sortit du sang et de l’eau” (Jean 19:34).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/6763.htm",
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 766 vérifiée (orthographe « Eve » du texte officiel)."
+  },
+  {
+   "livre": "genese",
+   "ref": "2:24",
+   "action": "reecrire",
+   "idee": "Le mariage voulu par Dieu dès l’origine est indissoluble.",
+   "apres": "Le verbe “s’attachera” traduit l’hébreu *davaq*, « coller », « adhérer » : l’union des époux est faite pour tenir. Jésus cite ce verset pour fonder l’indissolubilité du mariage : “Ainsi, ils ne sont plus deux, mais une seule chair. Que l’homme ne sépare donc pas ce que Dieu a uni !” (Matthieu 19:6). Le Catéchisme le redit : l’union de l’homme et de la femme « est indissoluble : Dieu lui-même l’a conclue » (n° 1614).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/1692.htm",
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1614 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "La tentation commence par faire douter de la bonté de Dieu.",
+   "apres": "Le serpent déforme d’emblée la parole de Dieu : Dieu avait donné tous les arbres sauf un, et il lui fait dire qu’il les a tous défendus. L’Apocalypse nomme ce tentateur “le serpent ancien, appelé le diable et Satan” (Apocalypse 12:9). Sa ruse est de faire paraître Dieu avare de ses dons, et le Catéchisme décrit ainsi le premier péché : l’homme « a laissé mourir dans son cœur la confiance envers son créateur » (n° 397).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 397 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "3:6",
+   "action": "reecrire",
+   "idee": "Le péché d’Adam se transmet à tous comme un état, et non comme une faute commise.",
+   "apres": "Adam mange à son tour, et sa faute touche tous ceux qui naîtront de lui. Saint Paul l’écrit : “par la désobéissance d’un seul homme, la multitude a été constituée pécheresse” (Romains 5:19). Ce péché des origines, chacun le reçoit sans l’avoir commis : le Catéchisme l’appelle un péché « contracté » et non pas « commis », « un état et non pas un acte » (n° 404). Le même verset de Paul annonce le remède, l’obéissance d’un seul, le Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 404 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "Après la faute, c’est Dieu qui cherche l’homme le premier.",
+   "apres": "Après la faute, c’est Dieu qui cherche l’homme. Il sait où est Adam ; sa question l’appelle à sortir de sa cachette. Le Catéchisme le souligne : « Après sa chute, l’homme n’a pas été abandonné par Dieu » (n° 410). Toute prière commence ainsi, car même quand l’homme se cache, « le Dieu vivant et vrai appelle inlassablement chaque personne à la rencontre mystérieuse de la prière » (n° 2567).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P8V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 410 et 2567 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "Le pardon passe par l’aveu de sa propre faute.",
+   "apres": "Adam accuse la femme, et à travers elle Dieu, qui la lui a donnée : “La femme que tu as mise auprès de moi”. Le pardon suit le chemin inverse, celui de l’aveu. Le Catéchisme le dit de la confession : « Par l’aveu, l’homme regarde en face les péchés dont il s’est rendu coupable », il en prend la responsabilité et s’ouvre de nouveau à Dieu (n° 1455). “Si nous confessons nos péchés, lui, fidèle et juste, nous pardonne” (1 Jean 1:9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1455 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "3:15",
+   "action": "reecrire",
+   "idee": "Dès la chute, Dieu promet la victoire d’un descendant de la femme : le Christ.",
+   "apres": "Le Catéchisme rappelle que ce passage a été appelé le Protévangile, la première annonce du Messie rédempteur, faite au moment même de la chute (n° 410). Un descendant de la femme écrasera la tête du serpent, mais la victoire passe par une blessure : “tu le blesseras au talon”. La tradition chrétienne y reconnaît le « nouvel Adam », le Christ, dont l’obéissance jusqu’à la mort de la croix répare en surabondance la désobéissance d’Adam (n° 411).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 410-411 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "La domination dans le couple vient du péché et non du dessein de Dieu.",
+   "apres": "Ce verset décrit ce que le péché fait du couple. Le Catéchisme le dit des premiers époux après la faute : « leurs rapports seront marqués par la convoitise et la domination » (n° 400). Ce désordre, précise-t-il, « ne vient pas de la nature de l’homme et de la femme, ni de la nature de leurs relations, mais du péché » (n° 1607).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Chute finale qui répétait la citation remplacée par la fin de la phrase du Catéchisme, qui nomme le péché ; citations des n° 400 et 1607 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "3:19",
+   "action": "reecrire",
+   "idee": "La mort entre dans le monde par le péché, et le Christ rend la vie.",
+   "apres": "La mort entre ici dans l’histoire comme le salaire de la faute. Le Catéchisme l’enseigne : « Bien que l’homme possédât une nature mortelle, Dieu le destinait à ne pas mourir », et la mort « entra dans le monde comme conséquence du péché » (n° 1008). Paul annonce le renversement : “de même que tous meurent en Adam, de même tous seront rendus à la vie dans le Christ” (1 Corinthiens 15:22).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 1008 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "3:20",
+   "action": "reecrire",
+   "idee": "Marie est la nouvelle Ève, par qui vient la vie.",
+   "apres": "Ève reçoit son nom juste après l’annonce de la mort : elle reste “la mère de tous les vivants”. L’Église voit en Marie la « nouvelle Eve » (Catéchisme, n° 411), mère de celui qui donne la vie éternelle. Le concile Vatican II reprend deux formules des Pères : « Le nœud dû à la désobéissance d’Ève s’est dénoué par l’obéissance de Marie », et « Par Ève la mort, par Marie la vie » (Lumen gentium, n° 56).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "« nouvelle Eve » (n° 411) et les deux formules de Lumen gentium 56 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "Dieu regarde la foi de celui qui offre avant son offrande.",
+   "apres": "Le texte dit que le Seigneur regarde favorablement “Abel et son offrande” : il regarde l’homme avant le don. Abel offre le meilleur de son troupeau, les premiers-nés et leur graisse, et la lettre aux Hébreux nomme ce qui le rend agréable à Dieu : “Par la foi, Abel offrit à Dieu un sacrifice meilleur que celui de Caïn” (Hébreux 11:4). Une offrande plaît à Dieu par la foi de celui qui l’offre.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "La tentation laisse l’homme libre et responsable : il peut dominer le péché.",
+   "apres": "Le péché est “tapi” à la porte : l’hébreu *rovets* se dit d’une bête couchée, à l’affût. Dieu avertit Caïn avant le crime et lui laisse le choix : “c’est à toi de le dominer”. La tentation n’est pas encore le péché, et l’homme qu’elle guette garde sa liberté. Paul l’assure à tout croyant : Dieu “ne permettra pas que vous soyez tentés au-delà de vos forces” (1 Corinthiens 10:13).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7257.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "4:8",
+   "action": "reecrire",
+   "idee": "Le meurtre commence dans le cœur, par la haine du frère.",
+   "apres": "Saint Jean tire la leçon de ce premier meurtre : Caïn “était du Mauvais et égorgea son frère” (1 Jean 3:12). Le crime a commencé dans le cœur, et Jean l’étend à chacun : “Quiconque hait son frère est un meurtrier” (1 Jean 3:15). Le Catéchisme lit dans ce récit, dès les débuts de l’histoire, « la présence dans l’homme de la colère et de la convoitise », suites du péché originel (n° 2259).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2259 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "4:10",
+   "action": "reecrire",
+   "idee": "Le sang du Christ parle mieux que celui d’Abel : il obtient le pardon.",
+   "apres": "Le sang d’Abel crie vers Dieu, qui entend la victime que son meurtrier voulait faire taire. La lettre aux Hébreux met ce cri en face d’un autre sang, celui de Jésus, le “sang de l’aspersion qui parle mieux que celui d’Abel” (Hébreux 12:24). Le sang d’Abel réclame justice contre celui qui l’a versé. Celui du Christ obtient le pardon : “Père, pardonne-leur, car ils ne savent pas ce qu’ils font” (Luc 23:34).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "5:24",
+   "action": "reecrire",
+   "idee": "Marcher avec Dieu, c’est vivre de la foi qui plaît à Dieu.",
+   "apres": "Hénok “marcha avec Dieu” : sa vie entière se passe dans la familiarité de Dieu. La lettre aux Hébreux dit ce qui l’a rendu agréable : “Par la foi, Hénoch fut enlevé pour ne pas voir la mort” ; or “sans la foi, il est impossible de plaire à Dieu” (Hébreux 11:5-6). Celui qui marche avec Dieu dans la foi est accueilli par lui au terme du chemin.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "Dieu ne change pas, et le péché touche pourtant réellement son cœur.",
+   "apres": "Le verbe “regretta” traduit l’hébreu *naḥam*, qui dit aussi la peine et la compassion. L’Écriture emploie ce même verbe pour affirmer que Dieu ne se dédit pas : “Dieu n’est pas un homme, pour mentir, ni un fils d’homme, pour se rétracter” (Nombres 23:19). Dieu ne change pas d’avis comme nous. Ce langage humain dit que le mal de l’homme atteint vraiment son cœur, comme l’offense atteint celui qui aime.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/5162.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "6:14",
+   "action": "reecrire",
+   "idee": "L’arche est la figure de l’Église, née du côté ouvert du Christ, qui sauve du déluge.",
+   "apres": "L’arche porte une porte “sur le côté” (Genèse 6:16). Saint Augustin y voit une figure de l’Église en pèlerinage dans ce monde, et dans cette porte la blessure faite par la lance au côté du Crucifié (La Cité de Dieu, XV, 26) : on entre dans l’Église par le Christ. Le Catéchisme reprend l’image : l’Église est « figurée par l’Arche de Noé qui seule sauve du déluge » (n° 845).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/120115.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Augustin, Cité de Dieu XV, 26 et n° 845 vérifiés. Idée distincte de 7:23 (l’Église / le baptême)."
+  },
+  {
+   "livre": "genese",
+   "ref": "7:23",
+   "action": "reecrire",
+   "idee": "Le déluge est la figure du baptême, qui sauve à travers l’eau.",
+   "apres": "Un monde s’achève dans les eaux, et ceux qui sont dans l’arche passent au monde nouveau. Saint Pierre y voit le baptême : dans l’arche, “quelques personnes, huit en tout, furent sauvées à travers l’eau” (1 Pierre 3:20). Il ajoute : “Cette eau, aujourd’hui, vous sauve à votre tour par le baptême” (1 Pierre 3:21). Le Catéchisme le redit : « L’Église a vu dans l’Arche de Noé une préfiguration du salut par le Baptême » (n° 1219).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1219 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "8:11",
+   "action": "reecrire",
+   "idee": "La colombe annonce l’Esprit Saint qui apporte la paix de Dieu au baptisé.",
+   "apres": "La colombe revient avec un rameau d’olivier : les eaux du jugement ont baissé, la paix est rendue à la terre. Tertullien, vers l’an 200, y lit le baptême : comme la colombe annonçait la fin de la colère divine, la colombe de l’Esprit Saint vient sur notre chair qui sort de la fontaine baptismale et lui apporte la paix de Dieu (Traité du baptême, 8). L’Esprit descend sous cette forme sur Jésus baptisé (Matthieu 3:16).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0321.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Tertullien, Du baptême 8, vérifié sur newadvent."
+  },
+  {
+   "livre": "genese",
+   "ref": "8:21",
+   "action": "reecrire",
+   "idee": "L’offrande de Noé annonce le sacrifice du Christ, parfum agréable à Dieu.",
+   "apres": "L’expression “l’odeur apaisante” revient dans la Loi pour dire l’offrande que Dieu agrée (Lévitique 1:9). Saint Paul la reprend pour le sacrifice du Christ, qui “s’est livré lui-même pour nous, en offrande et sacrifice, un parfum qui plaît à Dieu” (Éphésiens 5:2). L’holocauste de Noé obtient une promesse pour toute la terre ; l’offrande du Christ réconcilie le monde avec Dieu.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "9:6",
+   "action": "reecrire",
+   "idee": "La vie humaine est sacrée parce que l’homme est l’image de Dieu.",
+   "apres": "L’interdit du meurtre repose ici sur une raison : “Dieu a fait l’homme à son image”. Verser le sang d’un homme, c’est porter la main sur l’image de Dieu. Le Catéchisme cite ce passage pour fonder le respect de la vie humaine, et rappelle que « l’Ancien Testament a toujours considéré le sang comme un signe sacré de la vie » (n° 2260). Dieu seul est maître de la vie qu’il a donnée.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2260 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "9:11",
+   "action": "reecrire",
+   "idee": "L’alliance avec Noé embrasse toute l’humanité et toutes les nations.",
+   "apres": "Avant l’appel d’Abraham, Dieu fait alliance avec Noé, ses fils et “tous les êtres vivants” (Genèse 9:12) : une alliance avec l’humanité entière. Le Catéchisme y voit le principe de la conduite de Dieu envers les nations, et précise que « l’alliance avec Noé est en vigueur tant que dure le temps des nations » (n° 56-58). Aucun peuple n’est hors de la fidélité de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PH.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 58 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "9:23",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le geste de Sem et Japhet relève de la piété filiale, idée qui conviendrait sous de nombreux versets et que porte mieux le commandement d’honorer ses parents (Exode 20:12) ; la lecture allégorique d’Augustin n’y apporte pas de point de foi propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : piété filiale générale, lecture allégorique sans point de foi propre."
+  },
+  {
+   "livre": "genese",
+   "ref": "9:25",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note réfutait un usage ancien du verset ; le verset lui-même ne porte pas de point de foi propre, et l’unité du genre humain est portée par la note de Genèse 10:32.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la note réfutait un usage du verset ; l’unité du genre humain est sous 10:32."
+  },
+  {
+   "livre": "genese",
+   "ref": "10:32",
+   "action": "reecrire",
+   "idee": "Toutes les nations ont une seule origine : le genre humain est un.",
+   "apres": "La table des peuples rattache toutes les nations aux trois fils de Noé : l’humanité forme une seule famille. Paul le dit aux Athéniens : “D’un seul homme, il a fait tous les peuples de l’humanité” (Actes 17:26). Le Catéchisme en tire que, par la communauté d’origine, « le genre humain forme une unité » (n° 360). Aucune nation n’a une autre origine ni une autre dignité que les autres.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 360 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "11:4",
+   "action": "reecrire",
+   "idee": "L’orgueil veut se faire un nom et une unité sans Dieu ; Dieu donne le nom à celui qui croit.",
+   "apres": "“Faisons-nous un nom” : les bâtisseurs veulent tirer leur gloire et leur unité d’eux-mêmes. Le Catéchisme lit dans ce récit l’orgueil d’une humanité qui « voudrait faire par elle-même son unité à la manière de Babel » (n° 57). Au chapitre suivant, Dieu promet à Abram : “je rendrai ton nom grand” (Genèse 12:2). Le nom que l’orgueil cherche à se faire, Dieu le donne à celui qui lui fait confiance.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PH.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 57 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "11:9",
+   "action": "reecrire",
+   "idee": "À la Pentecôte, l’Esprit rassemble ce que Babel avait dispersé.",
+   "apres": "À Babel, les langues se brouillent et les hommes se dispersent. À la Pentecôte, l’Esprit Saint fait le chemin inverse : des Juifs “venus de toutes les nations qui sont sous le ciel” (Actes 2:5) entendent les apôtres, et “chacun les entendait parler dans sa propre langue” (Actes 2:6). L’unité que les bâtisseurs voulaient obtenir par eux-mêmes, l’Esprit la donne dans l’Église, qui annonce une seule foi dans toutes les langues.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "12:1",
+   "action": "reecrire",
+   "idee": "La foi est l’obéissance confiante à la parole de Dieu qui appelle.",
+   "apres": "Dieu demande à Abram de tout quitter sans lui dire où il ira : “pour le pays que je te montrerai”. La lettre aux Hébreux y voit l’acte même de la foi : “il partit sans savoir où il allait” (Hébreux 11:8). Le Catéchisme appelle cette réponse l’obéissance de la foi : « Obéir (*ob-audire*) dans la foi, c’est se soumettre librement à la parole écoutée » (n° 144).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 144 vérifiée (*ob-audire* en italique dans le texte officiel)."
+  },
+  {
+   "livre": "genese",
+   "ref": "12:3",
+   "action": "reecrire",
+   "idee": "La promesse faite à Abraham est l’Évangile annoncé d’avance à toutes les nations.",
+   "apres": "La promesse faite à un seul homme vise “toutes les familles de la terre”. Saint Paul y lit l’Évangile annoncé d’avance : “l’Écriture, prévoyant que Dieu justifierait les nations par la foi, a annoncé d’avance à Abraham cette Bonne Nouvelle” (Galates 3:8). Dès le premier appel, Dieu choisit un homme en vue de tous, et l’élection d’Abram prépare le salut des nations.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "12:13",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le mensonge d’Abram est rapporté sans être approuvé ; une note sur le mensonge conviendrait sous de nombreux versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le mensonge d’Abram est rapporté sans être approuvé."
+  },
+  {
+   "livre": "genese",
+   "ref": "13:8",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La paix entre parents est une idée morale générale qui conviendrait sous de nombreux versets ; le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée morale générale."
+  },
+  {
+   "livre": "genese",
+   "ref": "14:18",
+   "action": "reecrire",
+   "idee": "Le pain et le vin de Melchisédek préfigurent l’Eucharistie.",
+   "apres": "Melchisédek, roi de Salem et prêtre du Très-Haut, apporte du pain et du vin, puis bénit Abram. Le psaume annonce un prêtre “pour toujours selon l’ordre de Melchisédek” (Psaumes 110:4), et la lettre aux Hébreux applique cette parole au Christ (Hébreux 7:17). L’Église voit dans le geste de ce roi-prêtre « une préfiguration de sa propre offrande » : le pain et le vin de l’Eucharistie (Catéchisme, n° 1333).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1333 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "15:6",
+   "action": "reecrire",
+   "idee": "La foi est le commencement et la racine de la justification, qui reste un don gratuit de Dieu.",
+   "apres": "Abram n’a encore ni fils ni terre : il croit la promesse, et Dieu le tient pour juste. Saint Paul cite ce verset pour enseigner que l’homme est justifié, rendu juste devant Dieu, par la foi (Romains 4:3). Le concile de Trente (1547) en donne le sens : la foi est le commencement du salut, le fondement et la racine de toute justification. Celle-ci reste un don gratuit, car rien de ce qui la précède, ni la foi ni les œuvres, ne mérite cette grâce.",
+   "raison": "",
+   "sources": [
+    "https://history.hanover.edu/texts/trent/CT06D1.html",
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le texte écrit restait chez saint Paul et finissait sur une formule (« en se fiant à la parole de Dieu ») qui pouvait se lire comme la foi seule de confiance. La note donne maintenant le sens catholique de la justification par la foi, d'après le décret de Trente sur la justification (session VI, chapitre 8, vérifié : la foi « commencement, fondement et racine », justification gratuite que ni la foi ni les œuvres ne méritent), en paraphrase sans guillemets."
+  },
+  {
+   "livre": "genese",
+   "ref": "15:17",
+   "action": "reecrire",
+   "idee": "Dieu s’engage seul dans l’alliance : la promesse est un don gratuit.",
+   "apres": "Pour conclure une alliance, on passait entre les moitiés d’animaux partagés, et celui qui rompait sa parole appelait sur lui le sort de ces bêtes : Jérémie rappelle ce rite (Jérémie 34:18). Ici, seul passe le feu, signe de la présence de Dieu, pendant qu’Abram est plongé dans un profond sommeil (Genèse 15:12). Dieu s’engage seul et sans condition. Paul le rappelle : “c’est par une promesse que Dieu en a fait don à Abraham” (Galates 3:18).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "16:13",
+   "action": "reecrire",
+   "idee": "Dieu voit chaque personne : sa providence est concrète et immédiate.",
+   "apres": "Agar, servante étrangère et maltraitée, appelle Dieu “le Dieu qui me voit”, en hébreu *El Roï* ; le mot *roï* veut dire « vue », « regard ». Celle que personne ne regardait se découvre vue par Dieu. Le Catéchisme le dit de la providence : sa sollicitude est « concrète et immédiate », elle prend soin de tout, « des moindres petites choses jusqu’aux grands événements du monde et de l’histoire » (n° 303).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7210.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 303 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "17:1",
+   "action": "reecrire",
+   "idee": "Note définitive reprise telle quelle de fixes.json.",
+   "apres": "Le mot “irréprochable” traduit l’hébreu *tamim*, « entier », « sans défaut » : Dieu demande à Abram un cœur qui lui appartienne tout entier. C’est l’appel à la sainteté, et l’Église enseigne que cet appel « à la perfection de la charité » s’adresse à « tous ceux qui croient au Christ » (Catéchisme, n° 2013). Dieu se présente d’abord comme “le Dieu Tout-Puissant” : sa force rend possible ce qu’il demande.",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json"
+   ],
+   "verdict": "bonne",
+   "remarque": "Note validée (fixes.json), laissée telle quelle."
+  },
+  {
+   "livre": "genese",
+   "ref": "17:5",
+   "action": "reecrire",
+   "idee": "Abraham est le père de tous les croyants.",
+   "apres": "Dieu change le nom d’Abram : Abraham sera “le père d’une multitude de nations”. Le nom nouveau dit une mission qui dépasse sa descendance selon le sang. Saint Paul l’explique : par la foi, Abraham “est notre père à tous” (Romains 4:16). Le Catéchisme le dit devenu « le père de tous ceux qui croiraient » (n° 146).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "« le père de tous ceux qui croiraient » vérifié au n° 146."
+  },
+  {
+   "livre": "genese",
+   "ref": "17:11",
+   "action": "reecrire",
+   "idee": "La circoncision préfigure le baptême, circoncision du Christ.",
+   "apres": "La circoncision marque dans la chair l’appartenance au peuple de l’Alliance. Jésus l’a reçue le huitième jour, et le Catéchisme y voit le « signe de son insertion dans la descendance d’Abraham » ; il ajoute : « Ce signe préfigure “la circoncision du Christ” qu’est le Baptême » (n° 527). Paul le dit aux baptisés : “En lui vous avez aussi été circoncis d’une circoncision qui n’est pas de main d’homme” (Colossiens 2:11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 527 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "17:20",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La bénédiction d’Ismaël ne porte pas un point de foi propre ; le lien avec les musulmans n’est pas un enseignement de l’Église sur ce verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : Nostra aetate ne rattache pas les musulmans à Ismaël."
+  },
+  {
+   "livre": "genese",
+   "ref": "18:2",
+   "action": "reecrire",
+   "idee": "Accueillir l’hôte, c’est accueillir le Seigneur.",
+   "apres": "Abraham voit trois hommes et leur parle comme à un seul : “Seigneur” (Genèse 18:3). Le récit s’ouvrait sur une apparition du Seigneur (Genèse 18:1) : c’est lui qu’Abraham reçoit en accueillant ces voyageurs. La lettre aux Hébreux s’en souvient : “certains, sans le savoir, ont accueilli des anges” (Hébreux 13:2). Le Christ le dira de tout étranger reçu : “vous m’avez accueilli” (Matthieu 25:35).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "18:14",
+   "action": "reecrire",
+   "idee": "Rien n’est impossible à Dieu, de Sara à Marie.",
+   "apres": "Le mot “impossible” traduit l’hébreu *pala*, « être extraordinaire », « trop difficile ». La question revient à dire : y a-t-il une chose trop merveilleuse pour le Seigneur ? L’ange Gabriel donne la réponse à Marie, quand il lui annonce qu’elle enfantera le Fils de Dieu : “rien n’est impossible à Dieu” (Luc 1:37). De Sara, trop âgée, à la Vierge de Nazareth, Dieu accomplit ses promesses là où la nature ne peut plus rien.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/6381.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "18:23",
+   "action": "reecrire",
+   "idee": "L’intercession ose plaider auprès de Dieu pour les autres.",
+   "apres": "Abraham s’approche et plaide : il ose discuter avec Dieu pour sauver une ville qui ne le mérite pas. Le Catéchisme y voit la prière d’intercession, et dit d’Abraham qu’« il ose intercéder pour eux avec une confiance audacieuse » (n° 2571). Il obtient que quelques justes, dix seulement, suffisent à épargner toute la ville (Genèse 18:32). L’intercesseur se tient entre Dieu et les pécheurs.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2571 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "19:5",
+   "action": "reecrire",
+   "idee": "Le Catéchisme juge les actes homosexuels désordonnés et demande d’accueillir les personnes avec respect.",
+   "apres": "Le Catéchisme cite ce récit parmi les passages de l’Écriture qui présentent les actes homosexuels « comme des dépravations graves », et rappelle que la Tradition de l’Église les a toujours déclarés « intrinsèquement désordonnés » (n° 2357). Des hommes et des femmes qui ont ces tendances, il dit : « Ils doivent être accueillis avec respect, compassion et délicatesse. On évitera à leur égard toute marque de discrimination injuste » (n° 2358).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P80.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Tenue exactement au Catéchisme : retrait de l'ouverture « veulent abuser des hôtes de Lot », interprétation que le Catéchisme ne donne pas, et ajout du jugement de la Tradition (« intrinsèquement désordonnés ») que le n° 2357 énonce avec la référence à Genèse 19:1-29. Toutes les citations des n° 2357 et 2358 vérifiées mot pour mot."
+  },
+  {
+   "livre": "genese",
+   "ref": "19:26",
+   "action": "reecrire",
+   "idee": "La conversion quitte le péché sans se retourner vers lui.",
+   "apres": "La femme de Lot regarde en arrière malgré l’ordre reçu : “Ne regarde pas en arrière” (Genèse 19:17). Son cœur est resté dans la ville qu’elle quittait. Jésus rappelle son sort quand il parle de son retour : “Rappelez-vous la femme de Lot” (Luc 17:32). Se convertir, c’est quitter le péché sans se retourner vers lui, les yeux fixés sur le Seigneur qui sauve.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "20:6",
+   "action": "reecrire",
+   "idee": "La grâce de Dieu agit au-delà des frontières visibles de son peuple.",
+   "apres": "Abimélek, roi étranger à l’Alliance, a agi “le cœur intègre”, et Dieu dit l’avoir lui-même retenu de pécher : sa grâce agit au-delà de son peuple. L’Église l’enseigne de ceux qui, « sans faute de leur part, ignorent l’Évangile du Christ et son Église », mais cherchent Dieu d’un cœur sincère et s’efforcent, sous l’influence de sa grâce, d’accomplir sa volonté : ils « peuvent arriver au salut éternel » (Catéchisme, n° 847).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 847 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "21:1",
+   "action": "reecrire",
+   "idee": "Dieu est fidèle à ses promesses, et la foi compte sur cette fidélité.",
+   "apres": "Dieu intervient “comme il l’avait dit” : Sara enfante au temps annoncé, contre toute attente (Genèse 21:2). La lettre aux Hébreux attribue cette naissance à la foi de Sara elle-même : elle reçut la force de fonder une descendance “parce qu’elle tint pour fidèle celui qui avait promis” (Hébreux 11:11). Croire, c’est compter sur la fidélité de Dieu plus que sur ce que l’on voit.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "22:2",
+   "action": "reecrire",
+   "idee": "Le Père donne son Fils unique, comme Abraham est prêt à le faire.",
+   "apres": "Dieu insiste : “ton fils, ton unique, celui que tu aimes”. Chaque mot rend l’épreuve plus lourde, et chaque mot annonce un autre Père et un autre Fils. Ce que Dieu demande à Abraham, il l’accomplira lui-même : “Dieu a tant aimé le monde qu’il a donné son Fils unique” (Jean 3:16). Paul s’en souvient : “Lui qui n’a pas épargné son propre Fils, mais l’a livré pour nous tous” (Romains 8:32).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "22:6",
+   "action": "reecrire",
+   "idee": "Isaac portant le bois annonce le Christ portant sa croix.",
+   "apres": "Isaac porte lui-même le bois sur lequel il doit être offert, et son père tient le feu et le couteau. Saint Augustin y voit le Christ : Isaac porta le bois du sacrifice comme le Seigneur porta lui-même sa croix (La Cité de Dieu, XVI, 32). L’évangile de Jean note le même geste au Calvaire : “Portant lui-même sa croix, il sortit vers le lieu dit du Crâne” (Jean 19:17).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/120116.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Augustin, Cité de Dieu XVI, 32 vérifié."
+  },
+  {
+   "livre": "genese",
+   "ref": "22:8",
+   "action": "reecrire",
+   "idee": "Dieu fournit lui-même l’Agneau : le Christ.",
+   "apres": "Abraham répond plus loin qu’il ne le sait : “Dieu lui-même pourvoira à l’agneau”. Le verbe hébreu est *yirʾeh*, « il verra » : Dieu voit le besoin et y répond. Ce jour-là, un bélier prend la place d’Isaac. L’agneau annoncé, l’Évangile le montre en Jésus : “Voici l’Agneau de Dieu, celui qui enlève le péché du monde” (Jean 1:29). Dieu fournit lui-même la victime que l’homme ne pouvait offrir.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/genesis/22-8.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "22:13",
+   "action": "reecrire",
+   "idee": "Le bélier offert à la place d’Isaac annonce le Christ mort à la place des pécheurs.",
+   "apres": "Le bélier meurt à la place d’Isaac, qui redescend vivant de la montagne. Saint Augustin reconnaît dans ce bélier retenu par les cornes dans un buisson Jésus, couronné d’épines avant d’être offert (La Cité de Dieu, XVI, 32). La foi chrétienne lit ici l’annonce de la croix, où le Christ a souffert “lui le juste pour les injustes, afin de vous conduire à Dieu” (1 Pierre 3:18).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/120116.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Augustin, Cité de Dieu XVI, 32 vérifié."
+  },
+  {
+   "livre": "genese",
+   "ref": "22:18",
+   "action": "reecrire",
+   "idee": "La descendance d’Abraham en qui les nations sont bénies est le Christ.",
+   "apres": "Toutes les nations seront bénies par la descendance d’Abraham (Genèse 22:17). Saint Paul relève que l’Écriture ne parle pas de plusieurs descendances, mais de “ta descendance”, au singulier, “comme d’un seul” : “c’est-à-dire le Christ” (Galates 3:16). Ceux qui lui appartiennent entrent à leur tour dans la promesse : “Et si vous êtes au Christ, vous êtes donc la descendance d’Abraham” (Galates 3:29).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "23:19",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’ensevelissement de Sara ne porte pas de point de foi propre ; l’idée du pèlerinage vers la cité de Dieu est portée par la note de Genèse 47:9.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le pèlerinage des patriarches est porté par 47:9."
+  },
+  {
+   "livre": "genese",
+   "ref": "24:58",
+   "action": "reecrire",
+   "idee": "Le mariage naît du consentement libre des époux.",
+   "apres": "On consulte Rébecca, et c’est elle qui répond : “Je partirai.” Le mariage naît de ce oui libre. Pour l’Église, l’échange des consentements est l’élément indispensable, celui qui « fait le mariage » (Catéchisme, n° 1626), et « aucun pouvoir humain ne peut se substituer à ce consentement » (n° 1628).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4X.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations des n° 1626 et 1628 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "25:23",
+   "action": "reecrire",
+   "idee": "Le choix de Dieu est gratuit et ne prédestine personne à la perte.",
+   "apres": "Avant même la naissance des jumeaux, Dieu annonce que “l’aîné servira le cadet”. Saint Paul y voit la gratuité du choix de Dieu, qui tient “non aux œuvres, mais à celui qui appelle” (Romains 9:12). Ce choix confie une mission dans l’histoire du salut ; il ne condamne pas l’autre frère. L’Église enseigne que « Dieu ne prédestine personne à aller en enfer » (Catéchisme, n° 1037).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1037 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "25:34",
+   "action": "reecrire",
+   "idee": "Mépriser les dons de Dieu pour une satisfaction immédiate est une profanation.",
+   "apres": "Ésaü “méprisa son droit d’aînesse” : il tient pour rien ce que la naissance lui avait donné, l’héritage et la bénédiction du père. La lettre aux Hébreux fait de lui un avertissement pour les chrétiens : qu’il n’y ait parmi eux aucun “profanateur comme Ésaü, qui pour un seul plat vendit son droit d’aînesse” (Hébreux 12:16). On méprise ainsi les dons de Dieu quand on leur préfère une satisfaction immédiate.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "26:18",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La lecture allégorique d’Origène (puits = Écritures) n’est pas un point de foi propre au verset, et ses Homélies sur la Genèse n’ont pu être vérifiées en ligne.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : allégorie d’Origène, sans point de foi propre."
+  },
+  {
+   "livre": "genese",
+   "ref": "27:19",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Une note sur le mensonge conviendrait sous de nombreux versets ; la gratuité du choix de Jacob est portée par la note de Genèse 25:23.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la gratuité du choix de Jacob est sous 25:23."
+  },
+  {
+   "livre": "genese",
+   "ref": "28:12",
+   "action": "reecrire",
+   "idee": "Le Christ est l’échelle qui relie le ciel et la terre.",
+   "apres": "L’échelle du songe relie la terre au ciel. Jésus s’en sert pour dire qui il est : “vous verrez le ciel ouvert et les anges de Dieu monter et descendre sur le Fils de l’homme” (Jean 1:51). Le lieu où le ciel touche la terre est désormais une personne, le Christ, Dieu fait homme. En lui, Dieu descend vers les hommes, et les hommes montent vers Dieu.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "28:17",
+   "action": "reecrire",
+   "idee": "L’église est maison de Dieu et image de la maison du Père.",
+   "apres": "Jacob découvre que Dieu habite un lieu qu’il croyait ordinaire, et il le nomme Béthel, “Maison de Dieu” (Genèse 28:19). Chaque église est cette maison : « la maison de prière où l’Eucharistie est célébrée et conservée », dit le Catéchisme (n° 1181). Elle annonce aussi le ciel : « L’église visible symbolise la maison paternelle vers laquelle le peuple de Dieu est en marche » (n° 1186).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P35.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Phrase mal construite (« Chaque église porte ce nom au sens fort : « La maison de prière… » ») et paraphrase du seuil retirées ; la note finit sur la « porte du ciel » du verset. Citations des n° 1181 et 1186 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "29:35",
+   "action": "reecrire",
+   "idee": "Dieu fait naître le Messie de la lignée de celle que les hommes négligeaient.",
+   "apres": "Juda, en hébreu *Yehudah*, vient du verbe *yadah*, « louer » : Léa nomme son fils d’après sa louange. Elle était la mal-aimée, et le Seigneur l’avait vue (Genèse 29:31). C’est de ce fils que naîtra le Messie : “notre Seigneur est issu de Juda” (Hébreux 7:14). Dieu fait passer son dessein par celle que les hommes négligeaient.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3063.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "30:1",
+   "action": "reecrire",
+   "idee": "L’enfant n’est pas un dû, mais un don de Dieu.",
+   "apres": "Rachel crie sa détresse, et Jacob lui répond qu’il n’est pas “à la place de Dieu” (Genèse 30:2). Le Catéchisme cite ce cri pour dire la souffrance des couples sans enfant (n° 2374), et il enseigne que « l’enfant n’est pas un dû, mais un don » (n° 2378). La vie vient de Dieu, et c’est lui qui répond à Rachel : “Dieu se souvint de Rachel ; il l’exauça et la rendit féconde” (Genèse 30:22).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P81.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Rachel (Gn 30, 1) au n° 2374 et citation du n° 2378 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "31:50",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Prendre Dieu à témoin d’un accord est une idée générale sur le serment, qui conviendrait sous de nombreux versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée générale sur le serment."
+  },
+  {
+   "livre": "genese",
+   "ref": "32:11",
+   "action": "reecrire",
+   "idee": "L’humilité est le fondement de la prière.",
+   "apres": "“Je suis trop petit” : l’hébreu *qatonti* veut dire « je suis petit », « je suis indigne ». Jacob, qui a tant rusé, ouvre sa prière en reconnaissant que tout lui a été donné, puis il demande d’être délivré (Genèse 32:12). Le Catéchisme le dit de toute prière : « L’humilité est le fondement de la prière » (n° 2559). On prie en vérité quand on se présente devant Dieu les mains vides.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/6994.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2559 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "32:25",
+   "action": "reecrire",
+   "idee": "La prière est un combat de la foi où la persévérance l’emporte.",
+   "apres": "Jacob lutte toute la nuit et refuse de lâcher prise sans bénédiction (Genèse 32:27). Le Catéchisme retient de ce récit « le symbole de la prière comme combat de la foi et victoire de la persévérance » (n° 2573). Jacob sort de la lutte boiteux et béni (Genèse 32:32) : la prière qui persévère transforme celui qui prie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2573 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "32:29",
+   "action": "reecrire",
+   "idee": "L’Église est le nouvel Israël.",
+   "apres": "Le verset explique lui-même le nom d’Israël : “tu as lutté avec Dieu”. Le nom reçu au sortir de la lutte devient celui de tout le peuple. Saint Paul parle de “l’Israël de Dieu” (Galates 6:16), et le concile Vatican II appelle l’Église « le nouvel Israël qui s’avance dans le siècle présent en quête de la cité future » (Lumen gentium, n° 9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation de Lumen gentium 9 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "32:31",
+   "action": "reecrire",
+   "idee": "Les élus verront Dieu face à face.",
+   "apres": "Peniel veut dire « face de Dieu » : Jacob a vu Dieu “face à face” et il est resté vivant. Ce qu’il a entrevu dans la nuit est promis aux saints en plénitude : “À présent, nous voyons dans un miroir, comme en énigme ; mais alors, ce sera face à face” (1 Corinthiens 13:12). Le Catéchisme le dit des élus : ils sont pour toujours semblables à Dieu, parce qu’ils le voient « tel qu’il est », face à face (n° 1023).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/6439.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1023 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "33:4",
+   "action": "reecrire",
+   "idee": "Le frère qui pardonne accueille comme Dieu accueille le pécheur.",
+   "apres": "Ésaü “courut à sa rencontre”, “se jeta à son cou et l’embrassa”. Jésus prête les mêmes gestes au père de la parabole qui voit revenir son fils : “il courut se jeter à son cou et le couvrit de baisers” (Luc 15:20). Le frère offensé accueille comme Dieu accueille le pécheur qui revient, et Jacob le dit à Ésaü : “j’ai vu ton visage comme on voit le visage de Dieu” (Genèse 33:10).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "34:25",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La condamnation de la vengeance conviendrait sous de nombreux récits de violence ; le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : condamnation générale de la vengeance."
+  },
+  {
+   "livre": "genese",
+   "ref": "35:2",
+   "action": "reecrire",
+   "idee": "On ne s’approche de Dieu qu’en quittant les idoles.",
+   "apres": "Avant de monter à Béthel, où Dieu lui est apparu, Jacob fait ôter les dieux étrangers de sa maison. On ne s’approche du vrai Dieu qu’en quittant les idoles. Le Catéchisme élargit le sens du mot : « Il y a idolâtrie dès lors que l’homme honore et révère une créature à la place de Dieu », qu’il s’agisse « de pouvoir, de plaisir, de la race », de l’État ou de l’argent (n° 2113).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 2113 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "35:19",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La mort de Rachel près de Bethléem ne porte pas de point de foi propre ; la plainte de Rachel trouve mieux sa place sous Jérémie 31:15 et Matthieu 2:18.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la plainte de Rachel a sa place sous Jérémie 31:15."
+  },
+  {
+   "livre": "genese",
+   "ref": "37:11",
+   "action": "reecrire",
+   "idee": "Garder dans son cœur une parole de Dieu qu’on ne comprend pas encore, comme Marie.",
+   "apres": "Ses frères jalousent Joseph, et son père “gardait la chose dans son cœur” : Jacob ne comprend pas encore le songe, mais il le garde. Saint Luc dira de Marie, devant une parole qu’elle ne comprenait pas : “Sa mère gardait tous ces événements dans son cœur” (Luc 2:51). Garder ce que Dieu fait voir, sans tout comprendre, en attendant qu’il l’éclaire, est déjà une manière de prier.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "37:28",
+   "action": "reecrire",
+   "idee": "Joseph vendu par ses frères annonce le Christ livré par les siens.",
+   "apres": "Joseph est vendu par ses frères pour vingt pièces d’argent. Saint Étienne rappelle son histoire devant ceux qui ont rejeté Jésus : “Les patriarches, jaloux de Joseph, le vendirent pour l’Égypte. Mais Dieu était avec lui” (Actes 7:9). Jésus sera lui aussi livré par l’un des siens contre de l’argent, “trente pièces d’argent” (Matthieu 26:15), et il deviendra le Sauveur de ceux qui l’ont rejeté, comme Joseph le sera pour ses frères.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "38:9",
+   "action": "reecrire",
+   "idee": "L’union conjugale ne se sépare pas volontairement de la transmission de la vie.",
+   "apres": "Onân accepte l’union mais refuse l’enfant qu’elle pouvait donner à son frère défunt : “Ce qu’il faisait était mal aux yeux du Seigneur” (Genèse 38:10). Pie XI, citant saint Augustin, rappelle ce récit dans l’encyclique Casti connubii (1930) pour condamner l’acte conjugal rendu volontairement infécond. Le Catéchisme enseigne de même que toute action qui vise à rendre la procréation impossible est intrinsèquement mauvaise (n° 2370).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html",
+    "https://www.vatican.va/archive/FRA0013/__P81.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Casti connubii (Augustin sur Onan) et n° 2370 vérifiés ; n° 2370 rendu en paraphrase."
+  },
+  {
+   "livre": "genese",
+   "ref": "38:26",
+   "action": "reecrire",
+   "idee": "Le Messie entre dans une histoire humaine marquée par le péché, pour sauver les pécheurs.",
+   "apres": "Juda, qui voulait faire brûler Tamar (Genèse 38:24), reconnaît publiquement : “Elle est plus juste que moi”. La lignée continue par elle, et Matthieu inscrit Tamar dans la généalogie de Jésus (Matthieu 1:3). Le Messie prend place dans une histoire marquée par le péché des hommes, lui qui a dit : “je ne suis pas venu appeler les justes, mais les pécheurs” (Matthieu 9:13).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "39:9",
+   "action": "reecrire",
+   "idee": "Tout péché est d’abord une offense faite à Dieu.",
+   "apres": "Joseph refuse en nommant la vraie gravité de la faute : “pécher contre Dieu”. L’adultère ferait tort à son maître, mais toute faute atteint d’abord Dieu. Le Catéchisme le dit du péché, qu’il est une offense à Dieu, et cite la prière de David : “Contre toi, toi seul, j’ai péché” (Psaumes 51:6 ; Catéchisme, n° 1850).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P64.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "n° 1850 vérifié (rendu en paraphrase)."
+  },
+  {
+   "livre": "genese",
+   "ref": "39:12",
+   "action": "reecrire",
+   "idee": "Devant certaines tentations, la sagesse est de fuir.",
+   "apres": "Cette fois, Joseph ne discute plus : il laisse son vêtement et s’enfuit. Devant certaines tentations, la sagesse consiste à partir. Saint Paul donne la même consigne aux chrétiens : “Fuyez la débauche” (1 Corinthiens 6:18). Joseph aime mieux perdre son manteau, et bientôt sa liberté (Genèse 39:20), que pécher contre Dieu.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "40:7",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’attention de Joseph aux prisonniers est une idée morale générale, sans point de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée morale générale."
+  },
+  {
+   "livre": "genese",
+   "ref": "41:16",
+   "action": "reecrire",
+   "idee": "Tout don vient de Dieu, et la gloire lui revient.",
+   "apres": "Joseph refuse le titre de devin : “Ce n’est pas moi : c’est Dieu”. Il sait interpréter les songes, mais le sens vient de Dieu, et il le dit devant Pharaon. Daniel répondra de même au roi de Babylone : “il y a dans le ciel un Dieu qui dévoile les mystères” (Daniel 2:28). Paul en fait une règle pour tout don : “Qu’as-tu que tu n’aies reçu ?” (1 Corinthiens 4:7).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "41:55",
+   "action": "reecrire",
+   "idee": "L’Église se confie à saint Joseph, son patron, comme l’Égypte au patriarche.",
+   "apres": "Pendant la famine, Pharaon renvoie tout le peuple à Joseph, qui a fait des réserves pour tous. Le pape François rapporte que la confiance du peuple chrétien en saint Joseph se résume dans l’expression latine *Ite ad Joseph*, tirée de ce verset (Patris corde, 1). Le patriarche nourrissait l’Égypte ; l’époux de Marie a nourri et gardé Jésus, et le bienheureux Pie IX l’a déclaré patron de l’Église catholique (Patris corde, introduction).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/francesco/fr/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le rapprochement avec Cana ajoutait une seconde idée (Marie) ; la note reste sur la confiance de l'Église en saint Joseph, son patron. Patris corde vérifié (« ite ad Joseph », Gn 41, 55 ; Pie IX, patron de l'Église catholique)."
+  },
+  {
+   "livre": "genese",
+   "ref": "42:21",
+   "action": "reecrire",
+   "idee": "La conscience accuse pour ouvrir au pardon de Dieu.",
+   "apres": "Des années après, la détresse réveille la mémoire des frères : “nous sommes coupables envers notre frère”. La conscience parle encore après un long silence. Le Catéchisme enseigne qu’elle « permet d’assumer la responsabilité des actes posés », et il ajoute, avec saint Jean, que celui qui se reconnaît coupable peut s’en remettre à Dieu : “si notre cœur nous condamne, Dieu est plus grand que notre cœur” (1 Jean 3:20 ; Catéchisme, n° 1781).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5T.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1781 et 1 Jean 3:20 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "43:9",
+   "action": "reecrire",
+   "idee": "Le Christ est le garant qui répond de nous devant le Père.",
+   "apres": "“Je me porte garant de lui” : l’hébreu *ʿarav* dit l’engagement de celui qui répond pour un autre, ici sur sa propre vie. La lettre aux Hébreux donne ce titre à Jésus : “Jésus est donc devenu le garant d’une Alliance d’autant meilleure” (Hébreux 7:22). Le Christ répond de nous devant le Père, comme Juda répond de Benjamin devant Jacob.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/6148.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "44:33",
+   "action": "reecrire",
+   "idee": "La conversion du cœur se montre par des actes.",
+   "apres": "Juda, qui avait proposé de vendre Joseph (Genèse 37:27), s’offre maintenant comme esclave pour que Benjamin reparte libre. Sa conversion se voit dans un acte : il donne sa liberté pour un frère. Le Catéchisme le dit de la conversion du cœur, qui s’exprime par « des signes visibles, des gestes et des œuvres de pénitence » (n° 1430). C’est devant ce changement que Joseph se fait reconnaître (Genèse 45:1).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation du n° 1430 vérifiée."
+  },
+  {
+   "livre": "genese",
+   "ref": "45:5",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La providence qui tire le bien du mal est portée par la note de Genèse 50:20, que le Catéchisme cite (n° 312) ; deux notes voisines porteraient la même idée.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la note de Genèse 50:20 (unité 2, gardée) porte la même idée, que le Catéchisme cite (n° 312)."
+  },
+  {
+   "livre": "genese",
+   "ref": "46:4",
+   "action": "reecrire",
+   "idee": "Dieu accompagne les siens jusque dans l’exil.",
+   "apres": "Jacob quitte la terre promise pour l’Égypte, et Dieu lui dit : “Moi-même je descendrai avec toi”. Dieu ne reste pas au pays de la promesse : il accompagne les siens dans l’exil. Il le redira à Moïse au buisson ardent : “Je suis descendu pour le délivrer” (Exode 3:8). Le Christ ressuscité donne la même assurance à ses disciples : “je suis avec vous tous les jours, jusqu’à la fin du monde” (Matthieu 28:20).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "47:9",
+   "action": "reecrire",
+   "idee": "Le croyant vit sur la terre en pèlerin, en marche vers la cité de Dieu.",
+   "apres": "Jacob appelle sa vie un “pèlerinage”. La lettre aux Hébreux dit des patriarches qu’ils sont morts dans la foi, “confessant qu’ils étaient étrangers et voyageurs sur la terre” (Hébreux 11:13), car ils attendaient “la cité aux solides fondations, dont Dieu est l’architecte et le bâtisseur” (Hébreux 11:10). Le chrétien vit ses années de la même façon, en marche vers la patrie que Dieu prépare.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  },
+  {
+   "livre": "genese",
+   "ref": "48:14",
+   "action": "reecrire",
+   "idee": "La bénédiction de Dieu passe par la croix du Christ.",
+   "apres": "Jacob croise les mains pour poser la droite sur le cadet. Tertullien, vers l’an 200, voit dans ces mains posées en travers l’une sur l’autre la figure du Christ en croix, et l’annonce de la bénédiction qui viendrait par lui (Traité du baptême, 8). La bénédiction promise à Abraham et transmise de père en fils passe par la croix.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0321.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Tertullien, Du baptême 8, vérifié."
+  },
+  {
+   "livre": "genese",
+   "ref": "48:16",
+   "action": "reecrire",
+   "idee": "Chaque vie humaine est entourée de la garde des anges.",
+   "apres": "Jacob mourant reconnaît que sa vie a été gardée : l’Ange l’a “racheté de tout mal”. L’Église enseigne que, du début de l’existence jusqu’à la mort, la vie humaine est entourée de la garde des anges (Catéchisme, n° 336). Elle cite saint Basile : « Chaque fidèle a à ses côtés un ange comme protecteur et pasteur pour le conduire à la vie ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 336 vérifiées."
+  },
+  {
+   "livre": "genese",
+   "ref": "49:10",
+   "action": "reecrire",
+   "idee": "Le roi attendu de la tribu de Juda est le Christ.",
+   "apres": "Jacob annonce que le pouvoir restera à Juda “jusqu’à ce que vienne celui à qui il appartient, celui à qui les peuples obéiront”. Saint Justin, au IIe siècle, lit cette prophétie comme l’annonce du Christ : les Juifs, dit-il, ont eu leurs propres chefs jusqu’à la venue de Jésus (Première Apologie, 32). L’Apocalypse donne au Christ vainqueur le nom de “lion de la tribu de Juda” (Apocalypse 5:5).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0126.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Justin, Première Apologie 32, vérifié."
+  },
+  {
+   "livre": "genese",
+   "ref": "49:18",
+   "action": "reecrire",
+   "idee": "Le salut attendu par Jacob porte le nom de Jésus.",
+   "apres": "Au milieu de ses bénédictions, Jacob s’arrête pour prier : “J’attends ton salut, Seigneur !” Le mot “salut” traduit l’hébreu *yeshuʿah*, de la même racine que le nom de Jésus. L’ange l’explique à Joseph : “tu lui donneras le nom de Jésus, car c’est lui qui sauvera son peuple de ses péchés” (Matthieu 1:21). Le vieillard Siméon pourra dire, l’enfant dans les bras : “mes yeux ont vu ton salut” (Luc 2:30).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3444.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Versets cités vérifiés dans la Chérubin ; idée de foi propre au verset, une seule idée."
+  }
+ ]
+}

@@ -1,0 +1,863 @@
+{
+ "unite": 38,
+ "decisions": [
+  {
+   "livre": "actes",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Le Ressuscité donne à ses témoins des preuves certaines de sa résurrection corporelle.",
+   "apres": "Les “nombreuses preuves” traduisent le grec *tekmērion*, la preuve décisive, celle qui ne laisse plus de doute ; le Nouveau Testament n’emploie ce mot qu’ici. Pendant quarante jours, le Ressuscité se laisse voir et entendre, il partage le repas des siens (Actes 1:4). Le Catéchisme explique qu’il établit ainsi avec eux des rapports directs, par le toucher et le repas, pour montrer qu’il n’est pas un esprit, et que son corps, le même que celui du Crucifié, est désormais un corps glorieux (n° 645).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5039.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "Le jour du retour du Christ reste le secret du Père, et le chrétien vit dans l'attente vigilante.",
+   "apres": "Les Apôtres demandent quand viendra le Royaume, et Jésus ne donne aucune date. Le Catéchisme l’enseigne : depuis l’Ascension, le retour glorieux du Christ est toujours imminent, mais son heure relève de la seule décision du Père, et il peut survenir à tout instant (n° 673). Jésus ne demande pas de calculer la fin des temps ; il demande d’être prêt : “Veillez donc, car vous ne savez pas quel jour votre Seigneur viendra” (Matthieu 24:42).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "La mission de l'Église, de Jérusalem jusqu'aux extrémités de la terre, est l'œuvre de l'Esprit Saint.",
+   "apres": "Ce verset trace le plan du livre des Actes : le témoignage part de Jérusalem (chapitres 1 à 7), gagne la Judée et la Samarie (chapitre 8), puis les nations, jusqu’à Rome (chapitre 28). La force qui le porte, en grec *dynamis*, est celle de l’Esprit promis. Le Catéchisme reprend les mots de Jean-Paul II : « L’Esprit Saint est le protagoniste de toute la mission ecclésiale » (n° 852).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM",
+    "https://biblehub.com/interlinear/acts/1-8.htm"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Par l'Ascension, l'humanité du Christ entre dans la gloire de Dieu, et il nous y précède.",
+   "apres": "Jésus est élevé au ciel avec son corps, sous les yeux de ses Apôtres. Pour le Catéchisme, l’Ascension marque « l’entrée définitive de l’humanité de Jésus dans le domaine céleste de Dieu » (n° 665). Le Christ, Tête de l’Église, nous précède dans le Royaume du Père, pour que nous, les membres de son Corps, vivions dans l’espérance d’être un jour avec lui pour toujours (n° 666).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "1:11",
+   "action": "reecrire",
+   "idee": "Le Christ reviendra dans la gloire, visiblement, comme il est parti.",
+   "apres": "Les deux hommes en blanc annoncent que Jésus reviendra “de la même manière” qu’il est parti. Une nuée l’a dérobé à leurs yeux, et il reviendra sur les nuées, comme il l’avait annoncé : “elles verront le Fils de l’homme venir sur les nuées du ciel, avec grande puissance et grande gloire” (Matthieu 24:30). Dans l’Écriture, la nuée révèle la présence du Dieu vivant, et le Catéchisme dit de celle de l’Ascension qu’elle « le révélera Fils de l’homme dans sa Gloire au Jour de son Avènement » (n° 697).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "Marie prie au cœur de l'Église naissante et implore avec elle le don de l'Esprit.",
+   "apres": "Marie prie avec les Apôtres dans la chambre haute, en attendant l’Esprit promis, celui qui l’avait déjà couverte de son ombre à l’Annonciation (Luc 1:35). Le concile Vatican II la montre « appelant elle aussi de ses prières le don de l’Esprit » (Lumen gentium, n° 59), et le Catéchisme ajoute qu’après l’Ascension, elle a « assisté de ses prières l’Église naissante » (n° 965). L’Église la prie comme sa mère, qui intercède pour elle depuis le premier jour.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P26.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P1X.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "1:22",
+   "action": "reecrire",
+   "idee": "L'apôtre est d'abord le témoin du Christ ressuscité, et l'Église est bâtie sur ce témoignage.",
+   "apres": "Pour compléter les Douze, Pierre cherche un homme qui ait suivi Jésus du baptême de Jean jusqu’à l’Ascension, et qui devienne “témoin de sa résurrection”. Le premier titre de l’apôtre est d’avoir vu le Ressuscité. Le Catéchisme le dit : comme témoins du Ressuscité, les apôtres sont les pierres de fondation de l’Église (n° 642), qui est bâtie sur des « témoins choisis et envoyés en mission par le Christ lui-même » (n° 857).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "1:24",
+   "action": "reecrire",
+   "idee": "C'est Dieu, qui connaît les cœurs, qui choisit ses ministres.",
+   "apres": "Les mots “toi qui connais le cœur de tous” traduisent un seul mot grec, *kardiognōstēs*, « qui connaît les cœurs ». Le Nouveau Testament ne l’emploie que deux fois, ici et en Actes 15:8, et toujours pour Dieu. La communauté demande au Seigneur de montrer celui qu’il a déjà choisi. L’Église garde cette règle pour tout ministère : « nul ne s’arroge à soi-même cette charge. On y est appelé par Dieu » (Catéchisme, n° 1578).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2589.htm",
+    "https://www.vatican.va/archive/FRA0013/__P4R.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:1",
+   "action": "reecrire",
+   "idee": "La Pentecôte accomplit la Pâque du Christ par le don de l'Esprit.",
+   "apres": "La Pentecôte, en grec *pentēkostē*, est le « cinquantième » jour : la Loi fixait cette fête de la moisson cinquante jours après la Pâque (Lévitique 23:16). Jésus est mort et ressuscité à la Pâque ; cinquante jours plus tard, l’Esprit est donné. Le Catéchisme lie les deux fêtes : au terme des sept semaines pascales, « la Pâque du Christ s’accomplit dans l’effusion de l’Esprit Saint » (n° 731).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4005.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1Y.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "Le feu de l'Esprit transforme ceux qu'il touche, et il se pose sur chacun.",
+   "apres": "Une langue de feu se pose sur chacun des disciples. Jean-Baptiste l’avait annoncé : “Lui vous baptisera dans l’Esprit Saint et le feu” (Luc 3:16). Pour le Catéchisme, le feu symbolise l’énergie qui transforme tout ce que l’Esprit touche, et il compte les langues de la Pentecôte parmi les signes de ce feu (n° 696). L’Esprit, donné à toute l’Église, vient habiter chacun personnellement.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "L'Église naît catholique : l'Esprit rassemble les peuples que Babel avait dispersés.",
+   "apres": "Les Apôtres parlent d’autres langues, et chacun des pèlerins venus de tous les pays les entend “dans sa propre langue” (Actes 2:6). À Babel, la confusion des langues avait dispersé les hommes (Genèse 11:9) ; à la Pentecôte, l’Esprit les rassemble sans effacer leurs langues. Le concile Vatican II voit là l’Église qui parle toutes les langues, les embrasse dans sa charité et « triomphe ainsi de la dispersion de Babel » (Ad gentes, n° 4). Elle est catholique, universelle, dès le jour de sa naissance.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_ad-gentes_fr.html"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Pierre exerce, au milieu des Apôtres, la première place que le Christ lui a donnée.",
+   "apres": "Pierre se lève “avec les Onze” et prend la parole au nom de tous : c’est la première annonce publique de l’Évangile. Le Christ a donné aux Douze la forme d’un collège et placé Pierre à sa tête (Catéchisme, n° 880) ; il a fait de lui « la pierre de son Église » (n° 881). Le pape, successeur de Pierre, garde cette primauté, et les évêques continuent avec lui la charge confiée aux Apôtres (n° 881).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "Avec la Pentecôte, les derniers temps ont commencé : c'est le temps de l'Église.",
+   "apres": "Joël avait dit “Après cela” (Joël 3:1) ; Pierre cite l’oracle en disant “Dans les derniers jours”. Avec la Pentecôte, la fin des temps a commencé. Le Catéchisme le dit avec le concile Vatican II : « Ainsi donc déjà les derniers temps sont arrivés pour nous » (n° 670). L’Esprit répandu sur tous, fils et filles, jeunes et anciens, ouvre le temps de l’Église, « le Royaume déjà hérité, mais pas encore consommé » (n° 732).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P1Y.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:21",
+   "action": "reecrire",
+   "idee": "Le Seigneur qu'on invoque pour être sauvé est Jésus, et invoquer son nom est la prière des chrétiens.",
+   "apres": "Chez Joël, “le Seigneur” qu’on invoque est le Dieu d’Israël (Joël 3:5) ; Pierre, puis Paul (Romains 10:13), appliquent la promesse à Jésus. Invoquer son nom devient la prière même des chrétiens : « Le nom de Jésus est au cœur de la prière chrétienne » (Catéchisme, n° 435). Les spirituels du Sinaï, de Syrie et de l’Athos en ont tiré une invocation toute simple : « Jésus, Christ, Fils de Dieu, Seigneur, aie pitié de nous, pécheurs ! » (n° 2667).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:23",
+   "action": "reecrire",
+   "idee": "La mort de Jésus entre dans le dessein de Dieu sans ôter leur liberté à ceux qui l'ont livré.",
+   "apres": "Pierre tient ensemble deux vérités : Jésus est livré “selon le dessein bien arrêté et la prescience de Dieu”, et ceux qui l’ont mis à mort ont agi librement. Le Catéchisme le dit : la mort violente de Jésus n’est pas le fruit du hasard, elle appartient au dessein de Dieu, et ceux qui l’ont livré ne sont pas les simples exécutants d’un scénario écrit d’avance (n° 599). Comme pour Joseph vendu par ses frères, le dessein de Dieu tourne le mal en bien (Genèse 50:20).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:24",
+   "action": "reecrire",
+   "idee": "La mort de Jésus débouche sur une naissance : il est le Premier-né d'entre les morts.",
+   "apres": "Le mot traduit par “douleurs de la mort”, en grec *ōdines*, désigne d’abord les douleurs de l’accouchement. La mort ne pouvait garder Jésus : elle devient le passage d’une naissance, et Paul l’appelle “le Premier-né d’entre les morts” (Colossiens 1:18). Cette vie nouvelle est définitive : “le Christ, ressuscité des morts, ne meurt plus : la mort n’a plus d’empire sur lui” (Romains 6:9).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5604.htm"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:31",
+   "action": "reecrire",
+   "idee": "Le corps du Christ, resté uni à la personne du Fils, n'a pas connu la corruption.",
+   "apres": "Pierre lit dans le psaume 16 l’annonce de la résurrection : la chair du Christ “n’a pas vu la corruption” (Psaumes 16:10). Jésus est vraiment mort, mais la personne divine du Fils est restée unie à son âme et à son corps, séparés par la mort, et ce corps n’est pas devenu une dépouille comme les autres. Le Catéchisme cite saint Thomas d’Aquin : « la vertu divine a préservé le corps du Christ de la corruption » (n° 626-627).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1M.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:36",
+   "action": "reecrire",
+   "idee": "Le titre de Seigneur, nom de Dieu dans la Bible grecque, est donné à Jésus ressuscité.",
+   "apres": "“Seigneur” est le mot par lequel la Bible grecque rend le nom du Dieu d’Israël, et il devient, dit le Catéchisme, « le nom le plus habituel pour désigner la divinité même du Dieu d’Israël » (n° 446). En donnant ce titre à Jésus, les premières confessions de foi affirment que l’honneur dû à Dieu lui revient (n° 449). “Dieu l’a fait Seigneur” : la résurrection manifeste dans son humanité ce qu’il est depuis toujours, “établi Fils de Dieu avec puissance” (Romains 1:4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:38",
+   "action": "reecrire",
+   "idee": "Le baptême donne le pardon des péchés et la naissance nouvelle dans l'Esprit Saint.",
+   "apres": "Pierre nomme les deux dons du baptême : “le pardon de ses péchés” et “le don de l’Esprit Saint”. Le Catéchisme renvoie à ce verset pour dire que les deux effets principaux du baptême sont « la purification des péchés et la nouvelle naissance dans l’Esprit Saint » (n° 1262). Il note aussi que l’Église baptise depuis ce jour même : « Dès le jour de la Pentecôte, l’Église a célébré et administré le saint Baptême » (n° 1226).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:39",
+   "action": "reecrire",
+   "idee": "La promesse de l'Esprit vaut aussi pour les enfants, que l'Église baptise depuis les origines.",
+   "apres": "La promesse vaut “pour vos enfants”. L’Église baptise les petits enfants : elle tient cette pratique pour « une tradition immémoriale » et rappelle que, dans les Actes, des « maisons » entières ont reçu le baptême, comme celle de Lydie (Catéchisme, n° 1252 ; Actes 16:15). L’enfant n’a rien fait pour mériter ce don : « La pure gratuité de la grâce du salut est particulièrement manifeste dans le Baptême des enfants » (n° 1250).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3F.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:42",
+   "action": "reecrire",
+   "idee": "La fraction du pain est l'Eucharistie, au cœur de la vie de la première Église.",
+   "apres": "La “fraction du pain” est le geste de Jésus à table, par lequel les disciples d’Emmaüs l’ont reconnu (Luc 24:35), et c’est de ce nom que les premiers chrétiens ont désigné leurs assemblées eucharistiques (Catéchisme, n° 1329). Le verset donne déjà l’ordre de la vie de l’Église : la foi reçue des Apôtres, la charité fraternelle, l’Eucharistie et la prière. Le Catéchisme voit dans cette séquence une forme « typique de la prière de l’Église » (n° 2624).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P90.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "2:44",
+   "action": "supprimer",
+   "idee": "Les premiers croyants mettent leurs biens en commun.",
+   "apres": "",
+   "raison": "Même idée qu’en Actes 4:32, qui la porte mieux (« qu’un cœur et qu’une âme ») et où le Catéchisme cite le passage (n° 952) ; deux notes si proches se répéteraient.",
+   "sources": []
+  },
+  {
+   "livre": "actes",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Les Apôtres gardent les heures de prière d'Israël, que l'Église a reçues dans la Liturgie des Heures.",
+   "apres": "La “neuvième heure” est trois heures de l’après-midi, l’heure où Jésus a crié vers son Père sur la croix (Marc 15:34). Pierre et Jean gardent les heures fixes de la prière de leur peuple. L’Église les a reçues dans la Liturgie des Heures, pour que « le déroulement du jour et de la nuit soit consacré par la louange de Dieu » (Catéchisme, n° 1174). L’office de None, que l’on peut dire vers quinze heures, porte encore le nom de cette neuvième heure.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P34.HTM",
+    "https://liturgie.catholique.fr/wp-content/uploads/sites/11/2026/02/C13-Liturgie_Heures-Fiche5-Glossaire-et-bibliographie.pdf"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "3:6",
+   "action": "reecrire",
+   "idee": "Au nom de Jésus, c'est le Christ lui-même qui agit par ses disciples.",
+   "apres": "Pierre n’a ni or ni argent ; il donne ce qu’il a reçu, la puissance du nom de Jésus. Dans la Bible, le nom dit la personne, et Pierre expliquera que c’est ce nom, reçu avec foi, qui a rendu la force à l’infirme (Actes 3:16). Jésus l’avait promis : “celui qui croit en moi accomplira, lui aussi, les œuvres que je fais” (Jean 14:12). Quand ses disciples agissent en son nom, c’est le Christ qui agit par eux.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "actes",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "Le ministre est un instrument : la grâce ne dépend pas de sa sainteté.",
+   "apres": "Pierre refuse qu’on attribue la guérison à sa “propre force” ou à sa “piété” : c’est le Christ qui agit par lui. L’Église l’enseigne pour les sacrements, qui agissent *ex opere operato*, en latin « par l’œuvre accomplie » : ils tiennent leur efficacité du Christ, non de la valeur de celui qui les donne. Le Catéchisme cite saint Thomas d’Aquin : le sacrement « n’est pas réalisé par la justice de l’homme qui le donne ou le reçoit, mais par la puissance de Dieu » (n° 1128).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2Y.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "3:15",
+   "action": "reecrire",
+   "idee": "Jésus est le Prince de la vie, celui qui ouvre aux hommes le chemin de la vie.",
+   "apres": "“Prince de la vie” traduit le grec *archēgos*, celui qui ouvre la marche et entraîne les autres à sa suite, ou qui est à l’origine d’une chose. La lettre aux Hébreux donne ce titre à Jésus, “le chef qui les guide vers le salut” (Hébreux 2:10). Les hommes ont tué l’auteur de la vie, et Dieu l’a ressuscité. Le Catéchisme reprend ce titre : Jésus, « le Prince de la vie », a réduit à l’impuissance celui qui avait le pouvoir de la mort (n° 635).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/747.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "3:17",
+   "action": "reecrire",
+   "idee": "La mort de Jésus ne peut être imputée collectivement aux Juifs.",
+   "apres": "Pierre parle d’ignorance, chez les chefs comme chez le peuple, et il appelle aussitôt chacun à la conversion. L’Église en tire un enseignement ferme : vu la complexité du procès de Jésus, on ne peut attribuer la responsabilité de sa mort « à l’ensemble des Juifs de Jérusalem », et le concile Vatican II demande de ne pas présenter les Juifs comme réprouvés par Dieu (Catéchisme, n° 597). La faute que Pierre dénonce appelle le pardon, que Dieu offre à tous.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "3:19",
+   "action": "reecrire",
+   "idee": "Dieu efface les péchés de celui qui se convertit.",
+   "apres": "Le verbe traduit par “effacés”, en grec *exaleiphō*, veut dire « essuyer », « effacer ». Paul emploie le même verbe pour la croix : le Christ “a effacé l’acte rédigé contre nous” (Colossiens 2:14). Le péché pardonné disparaît comme une dette dont l’acte a été rayé. Dieu l’avait promis par Isaïe : “c’est moi, moi qui efface tes révoltes” (Isaïe 43:25). Ce pardon est offert à celui qui revient vers lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1813.htm"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "3:21",
+   "action": "reecrire",
+   "idee": "Le retour du Christ glorieux est lié à sa reconnaissance par Israël.",
+   "apres": "Les mots “où tout sera rétabli” traduisent le grec *apokatastasis*, « rétablissement ». Le Christ ressuscité demeure au ciel jusqu’à ce temps. Le Catéchisme lit ce discours de Pierre avec Paul : la venue du Messie glorieux est suspendue à sa reconnaissance par « tout Israël » (n° 674), car “tout Israël sera sauvé” (Romains 11:26). L’Église attend ce jour où le peuple de l’Alliance reconnaîtra en Jésus son Messie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/605.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "4:11",
+   "action": "reecrire",
+   "idee": "Jésus rejeté est devenu la pierre d'angle sur laquelle l'Église est bâtie.",
+   "apres": "Pierre applique à Jésus le psaume 118 : “La pierre qu’ont rejetée les bâtisseurs est devenue la pierre d’angle” (Psaumes 118:22). Jésus se l’était appliqué lui-même devant les chefs du Temple (Matthieu 21:42), et Pierre le redit devant ces mêmes chefs. Leur rejet n’a pas empêché le dessein de Dieu : la pierre écartée porte tout l’édifice. Le Catéchisme le rappelle : l’Église est la « construction » de Dieu, et c’est sur ce fondement que les apôtres la bâtissent (n° 756).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "Jésus est l'unique Sauveur, et son nom est offert à tous les hommes.",
+   "apres": "Devant le Sanhédrin, Pierre l’affirme : il n’y a pas d’autre Sauveur que Jésus. Le Catéchisme cite ce verset et explique que le nom même de Dieu est présent dans son Fils fait homme, pour la rédemption de tous les péchés ; par l’Incarnation, il s’est uni à tous les hommes, si bien que son nom peut être invoqué par tous (n° 432).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "4:13",
+   "action": "reecrire",
+   "idee": "La liberté de parole des disciples naît de leur vie avec Jésus.",
+   "apres": "Le mot “assurance” traduit le grec *parrēsia*, la liberté de celui qui ose tout dire. Les chefs voient des hommes “sans instruction” parler ainsi, et ils en trouvent la source : ils ont été avec Jésus. Le Catéchisme emploie ce mot pour l’esprit dans lequel on prie le Notre Père : « simplicité sans détour, confiance filiale, joyeuse assurance, humble audace, certitude d’être aimé » (n° 2778).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3954.htm",
+    "https://www.vatican.va/archive/FRA0013/__P9V.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "4:20",
+   "action": "reecrire",
+   "idee": "Le témoin du Christ ne peut taire ce qu'il a vu, et tout chrétien doit professer sa foi.",
+   "apres": "Pierre et Jean ne peuvent taire “ce que nous avons vu et entendu”. Jean ouvre sa première lettre par les mêmes mots : “ce que nous avons vu et entendu, nous vous l’annonçons à vous aussi” (1 Jean 1:3). Le Catéchisme en fait un devoir de tout chrétien : quand la situation demande le témoignage de la foi, il doit « la professer sans équivoque » (n° 2471), en paroles et en actes (n° 2472).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "4:24",
+   "action": "supprimer",
+   "idee": "Les disciples prient Dieu créateur dans la persécution.",
+   "apres": "",
+   "raison": "Le verset ouvre une prière sans porter de point de foi qui lui soit propre ; l’ancienne note parlait de la prière des psaumes en général, idée qui conviendrait sous des dizaines de versets. L’assurance demandée dans cette prière est traitée en Actes 4:13.",
+   "sources": []
+  },
+  {
+   "livre": "actes",
+   "ref": "4:32",
+   "action": "reecrire",
+   "idee": "La communion des croyants va jusqu'au partage des biens.",
+   "apres": "La multitude des croyants “n’avait qu’un cœur et qu’une âme”, et cette unité va jusqu’aux biens : personne ne dit sien ce qu’il possède. Le Catéchisme cite ce passage pour la communion des saints, qui est aussi une communion de la charité : « Tout ce que le vrai chrétien possède, il doit le regarder comme un bien qui lui est commun avec tous », et il doit être prêt à secourir celui qui est dans le besoin (n° 952).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "Mentir à l'Esprit Saint, c'est mentir à Dieu : l'Esprit est Dieu.",
+   "apres": "Pierre dit d’abord à Ananie qu’il a menti “à l’Esprit Saint”, puis qu’il a menti “à Dieu” (Actes 5:4). Mentir à l’Esprit, c’est mentir à Dieu, car l’Esprit Saint est Dieu, une personne divine avec le Père et le Fils. L’Église le confesse dans le Credo de la messe : « Je crois en l’Esprit Saint, qui est Seigneur et qui donne la vie ; […] avec le Père et le Fils, il reçoit même adoration et même gloire ».",
+   "raison": "",
+   "sources": [
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "5:4",
+   "action": "supprimer",
+   "idee": "Ananie a menti à Dieu en feignant de tout donner.",
+   "apres": "",
+   "raison": "Le point de foi du passage, l’Esprit Saint est Dieu, se tire des versets 3 et 4 ensemble et reste sous Actes 5:3 ; l’ancienne note sur la sincérité du don était une remarque morale générale.",
+   "sources": []
+  },
+  {
+   "livre": "actes",
+   "ref": "5:29",
+   "action": "reecrire",
+   "idee": "On doit obéir à Dieu plutôt qu'à une autorité humaine qui commande contre lui.",
+   "apres": "Devant le Sanhédrin, la plus haute autorité de leur peuple, les Apôtres refusent de se taire. L’Église tire de ce verset un principe pour toute société : le citoyen « est obligé en conscience de ne pas suivre les prescriptions des autorités civiles » quand elles sont contraires aux exigences de l’ordre moral (Catéchisme, n° 2242). Toute autorité vient de Dieu (Romains 13:1) : elle ne peut donc commander contre lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7R.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "5:39",
+   "action": "supprimer",
+   "idee": "Une œuvre qui vient de Dieu ne peut être détruite.",
+   "apres": "",
+   "raison": "Le conseil de Gamaliel est une prudence humaine, et la note était surtout un récit (sa réputation, la flagellation qui suit, l’élève Paul) ; le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "actes",
+   "ref": "5:41",
+   "action": "reecrire",
+   "idee": "Souffrir pour le Christ est une grâce et une joie.",
+   "apres": "Battus, les Apôtres repartent “tout joyeux d’avoir été jugés dignes” de souffrir pour le Nom, c’est-à-dire pour Jésus. Ils vivent la béatitude qu’il leur avait donnée pour les jours de persécution : “Réjouissez-vous, soyez dans l’allégresse” (Matthieu 5:12). Paul dit aux Philippiens que cette souffrance est un don : “il vous a été fait la grâce, pour le Christ, non seulement de croire en lui, mais aussi de souffrir pour lui” (Philippiens 1:29).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "actes",
+   "ref": "6:3",
+   "action": "reecrire",
+   "idee": "Le service des pauvres est un ministère spirituel, à l'origine du diaconat.",
+   "apres": "Le “service quotidien” des veuves et le “service de la Parole” portent en grec le même nom, *diakonia* (Actes 6:1 et 6:4), d’où vient le mot « diacre ». Les Apôtres confient le premier aux Sept et les veulent “remplis de l’Esprit et de sagesse” : servir les pauvres est un ministère spirituel. Saint Irénée, au IIe siècle, appelle Étienne le premier diacre choisi par les Apôtres (Contre les hérésies, III, 12, 10).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103312.htm",
+    "https://biblehub.com/interlinear/acts/6.htm"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "L'imposition des mains avec la prière est le rite du sacrement de l'ordre.",
+   "apres": "Les Apôtres prient, puis imposent les mains : ce double geste confie aux Sept leur ministère. Paul rappellera à Timothée “le don de Dieu qui est en toi par l’imposition de mes mains” (2 Timothée 1:6). L’Église l’a gardé : pour les évêques, les prêtres et les diacres, le rite essentiel du sacrement de l’ordre est l’imposition des mains par l’évêque, avec la prière qui demande à Dieu l’effusion de l’Esprit Saint et de ses dons (Catéchisme, n° 1573).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4P.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "6:7",
+   "action": "reecrire",
+   "idee": "Croire, c'est obéir à la parole de Dieu en s'y soumettant librement.",
+   "apres": "Des prêtres du Temple “obéissaient à la foi”, et Paul parle de même de “l’obéissance de la foi” (Romains 1:5). Obéir vient du latin *ob-audire*, formé sur *audire*, « écouter ». Le Catéchisme part de ce mot pour dire ce qu’est la foi : « Obéir (*ob-audire*) dans la foi, c’est se soumettre librement à la parole écoutée » (n° 144). Croire, c’est écouter Dieu qui parle et lui remettre sa vie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "7:35",
+   "action": "reecrire",
+   "idee": "Moïse, rejeté puis envoyé comme rédempteur, annonce le Christ.",
+   "apres": "Étienne appelle Moïse “libérateur”, en grec *lytrōtēs*, « rédempteur », de la famille du verbe « racheter » ; le Nouveau Testament n’emploie ce mot qu’ici. Moïse, renié par les siens, est celui que Dieu envoie pour les délivrer : Étienne raconte déjà l’histoire de Jésus, rejeté puis établi Sauveur. L’Église appelle typologie cette lecture qui reconnaît dans les œuvres de Dieu sous l’Ancienne Alliance l’annonce de ce qu’il a accompli dans son Fils (Catéchisme, n° 128).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3086.htm",
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "7:38",
+   "action": "reecrire",
+   "idee": "L'Église est le peuple que Dieu convoque, héritière de l'assemblée du Sinaï.",
+   "apres": "Le mot “assemblée” traduit ici le grec *ekklēsia*, le mot qui a donné « Église ». Il signifie « convocation » : le peuple que Dieu appelle et rassemble. Le Catéchisme rappelle que la Bible grecque l’employait surtout pour l’assemblée du Sinaï, où Israël reçut la Loi et devint le peuple de Dieu ; en s’appelant « Église », la première communauté chrétienne s’est reconnue héritière de cette assemblée (n° 751).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/acts/7-38.htm",
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "7:48",
+   "action": "reecrire",
+   "idee": "Dieu n'habite pas un bâtiment : le vrai Temple est le corps du Christ ressuscité.",
+   "apres": "Les mots “faites de main d’homme” traduisent le grec *cheiropoiētos*, celui des faux témoins contre Jésus : “Je détruirai ce sanctuaire bâti de main d’homme, et en trois jours j’en bâtirai un autre” (Marc 14:58). Jésus parlait “du sanctuaire de son corps” (Jean 2:21). Aucun bâtiment ne contient Dieu, et le vrai Temple est désormais le Christ ressuscité. Le culte de la Nouvelle Alliance « n’est pas lié à un lieu exclusif » (Catéchisme, n° 1179).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5499.htm",
+    "https://www.vatican.va/archive/FRA0013/__P35.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "7:51",
+   "action": "reecrire",
+   "idee": "Dieu demande un cœur circoncis, ouvert à son Esprit.",
+   "apres": "Les mots “incirconcis de cœur” reprennent l’appel de la Loi : “Circoncisez donc votre cœur et ne raidissez plus votre nuque” (Deutéronome 10:16). Le signe de l’Alliance gravé dans la chair ne suffit pas si le cœur reste fermé à Dieu. Paul le dira : “la circoncision, c’est celle du cœur, selon l’Esprit” (Romains 2:29). Résister à l’Esprit Saint, c’est garder ce cœur fermé quand Dieu parle par ses envoyés.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "actes",
+   "ref": "7:55",
+   "action": "reecrire",
+   "idee": "Le Christ, avec son humanité, est entré dans la gloire de Dieu, et le martyr l'y voit.",
+   "apres": "Au moment de mourir, Étienne voit “Jésus debout à la droite de Dieu”. Jésus l’avait annoncé à ses juges : “le Fils de l’homme siégera à la droite du Dieu tout-puissant” (Luc 22:69). Par la droite du Père, explique saint Jean Damascène cité par le Catéchisme, « nous entendons la gloire et l’honneur de la divinité » (n° 663). Le Christ y est entré avec son humanité, et le martyr le voit déjà dans cette gloire.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "7:59",
+   "action": "reecrire",
+   "idee": "Étienne prie Jésus comme on prie Dieu : l'Église adresse aussi sa prière au Christ.",
+   "apres": "Jésus avait remis son esprit au Père : “Père, en tes mains je remets mon esprit” (Luc 23:46). Étienne adresse la même prière à Jésus : “Seigneur Jésus, reçois mon esprit.” Le premier martyr prie le Christ comme on prie Dieu. L’Église a toujours fait de même : sa prière s’adresse surtout au Père, mais elle comporte, « dans toutes les traditions liturgiques, des formes de prière adressées au Christ » (Catéchisme, n° 2665).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "7:60",
+   "action": "ajouter",
+   "idee": "Le martyr pardonne à ses bourreaux comme le Christ : le pardon montre que l'amour est plus fort que le péché.",
+   "apres": "Étienne meurt en priant pour ceux qui le lapident, comme Jésus en croix : “Père, pardonne-leur, car ils ne savent pas ce qu’ils font” (Luc 23:34). Le Catéchisme le dit à propos du Notre Père : « Le pardon témoigne aussi que, dans notre monde, l’amour est plus fort que le péché », et « les martyrs, d’hier et d’aujourd’hui, portent ce témoignage de Jésus » (n° 2844).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "8:4",
+   "action": "reecrire",
+   "idee": "Tout baptisé est appelé à annoncer l'Évangile.",
+   "apres": "Chassés de Jérusalem, les croyants “parcoururent le pays en annonçant la Parole”, alors que les Apôtres étaient restés dans la ville (Actes 8:1). Ce sont de simples disciples qui portent l’Évangile au-delà de Jérusalem. Le concile Vatican II l’enseigne : « La vocation chrétienne est aussi par nature vocation à l’apostolat » (Apostolicam actuositatem, n° 2, cité par le Catéchisme, n° 863).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "8:17",
+   "action": "reecrire",
+   "idee": "Le don de l'Esprit par l'imposition des mains des Apôtres est l'origine de la confirmation.",
+   "apres": "Les Samaritains sont déjà baptisés (Actes 8:16) ; Pierre et Jean viennent de Jérusalem prier pour eux et leur imposer les mains, et ils reçoivent l’Esprit Saint. L’Église reconnaît là le sacrement de la confirmation, le don de l’Esprit qui « porte à son achèvement la grâce du Baptême » (Catéchisme, n° 1288). Les Apôtres sont venus en personne : aujourd’hui encore, « le ministre originaire de la Confirmation est l’évêque », successeur des Apôtres (n° 1312-1313).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3L.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P3P.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "8:20",
+   "action": "reecrire",
+   "idee": "Les dons de Dieu ne s'achètent pas : la simonie est une faute contre la religion.",
+   "apres": "Simon a voulu acheter le pouvoir de donner l’Esprit. Son nom a donné le mot « simonie », que le Catéchisme définit comme « l’achat ou la vente des réalités spirituelles », en citant la réponse de Pierre (n° 2121). Les dons de Dieu sont des grâces, et Jésus en avait fait la règle de ses envoyés : “Vous avez reçu gratuitement : donnez gratuitement” (Matthieu 10:8).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "8:31",
+   "action": "reecrire",
+   "idee": "L'Écriture se lit avec un guide, dans l'Esprit qui l'a inspirée et dans la Tradition de l'Église.",
+   "apres": "L’eunuque demande qu’on le “guide” : le verbe grec, *hodēgeō*, « conduire sur le chemin », est celui que Jésus emploie pour l’Esprit Saint : “il vous conduira dans la vérité tout entière” (Jean 16:13). Lire l’Écriture demande un guide. Le Catéchisme demande de la lire « à la lumière du même Esprit qui la fit rédiger » (n° 111), dans « la Tradition vivante de toute l’Église » (n° 113). Philippe, envoyé par l’Esprit, devient ce guide pour l’eunuque.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3594.htm",
+    "https://www.vatican.va/archive/FRA0013/__PR.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "8:35",
+   "action": "reecrire",
+   "idee": "L'Ancien Testament s'éclaire par le Christ, qu'il annonce.",
+   "apres": "Philippe part du chant du Serviteur souffrant, lu par l’eunuque dans Isaïe, et lui annonce Jésus. Le Ressuscité avait fait de même avec les disciples d’Emmaüs : “commençant par Moïse et par tous les prophètes, il leur expliqua, dans toutes les Écritures, ce qui le concernait” (Luc 24:27). Saint Augustin, cité par le Catéchisme, le résume : « Le Nouveau se cache dans l’Ancien et dans le Nouveau l’Ancien se dévoile » (n° 129).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "8:38",
+   "action": "reecrire",
+   "idee": "Le baptême plonge dans la mort du Christ pour faire ressusciter avec lui.",
+   "apres": "Philippe et l’eunuque “descendirent dans l’eau”. Baptiser, en grec *baptizein*, veut dire « plonger », « immerger » : la plongée dans l’eau signifie l’ensevelissement dans la mort du Christ, d’où l’on ressort avec lui par la résurrection (Catéchisme, n° 1214). Paul l’écrit : “Par le baptême en sa mort, nous avons donc été ensevelis avec lui” (Romains 6:4). L’Église baptise par immersion ou en versant l’eau sur la tête (n° 1239).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "9:2",
+   "action": "reecrire",
+   "idee": "Être chrétien, c'est suivre le Christ, qui est le chemin.",
+   "apres": "Avant d’être appelés chrétiens, les disciples sont ceux de “la Voie”, en grec *hodos*, « chemin ». Les Actes emploient encore ce nom pour la foi nouvelle (Actes 19:9 ; 24:14). Il fait écho à la parole de Jésus : “Je suis le chemin, la vérité et la vie. Personne ne vient au Père sans passer par moi” (Jean 14:6). Être chrétien, c’est suivre le Christ, qui est lui-même le chemin vers le Père.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/acts/9-2.htm"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "9:4",
+   "action": "reecrire",
+   "idee": "Le Christ ne fait qu'un avec son Église : persécuter les disciples, c'est le persécuter.",
+   "apres": "Saul poursuit des disciples, et Jésus lui dit : “pourquoi me persécutes-tu ?” Le Ressuscité ne fait qu’un avec les siens, car l’Église est son corps : “vous êtes le Corps du Christ” (1 Corinthiens 12:27). Le Catéchisme parle du « Christ total » et cite saint Augustin : « Voilà le Christ total, Tête et Corps, un seul formé de beaucoup » (n° 795). Ce qu’on fait à un chrétien, on le fait au Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "9:15",
+   "action": "reecrire",
+   "idee": "Dieu choisit et appelle par pure grâce, sans mérite de la part de l'homme.",
+   "apres": "Saul est l’“instrument” choisi par le Seigneur, en grec *skeuos*, « vase ». Paul reprendra ce mot : “ce trésor, nous le portons dans des vases d’argile” (2 Corinthiens 4:7). Dieu choisit son persécuteur sans aucun mérite de sa part : la grâce est « la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (Catéchisme, n° 1996), et Paul le reconnaîtra : “ce que je suis, je le suis par la grâce de Dieu” (1 Corinthiens 15:10).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4632.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "9:18",
+   "action": "reecrire",
+   "idee": "Le baptême est une illumination : celui qui le reçoit passe des ténèbres à la lumière du Christ.",
+   "apres": "Des “écailles” tombent des yeux de Saul, et il est baptisé. Les premiers chrétiens appelaient le baptême « illumination » : saint Justin, au IIe siècle, explique que ce bain porte ce nom parce que ceux qui reçoivent l’enseignement de la foi ont l’esprit illuminé (Catéchisme, n° 1216). La lettre aux Hébreux parle des baptisés comme de “ceux qui ont une fois été illuminés” (Hébreux 6:4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "9:27",
+   "action": "reecrire",
+   "idee": "Nul ne se donne à lui-même sa mission : même Paul entre dans la communion des Apôtres.",
+   "apres": "Saul a vu le Seigneur, et pourtant Barnabé le conduit aux Apôtres. Paul racontera qu’il est monté à Jérusalem “pour faire la connaissance de Céphas” (Galates 1:18). Même appelé directement par le Christ, il entre dans la communion de ceux que le Christ a établis. Le Catéchisme le dit de toute mission : « Personne ne peut se donner lui-même le mandat et la mission d’annoncer l’Évangile » (n° 875).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "9:31",
+   "action": "reecrire",
+   "idee": "L'Esprit Saint est le Paraclet, qui se tient auprès de l'Église et la console.",
+   "apres": "Le “réconfort de l’Esprit Saint” traduit le grec *paraklēsis*, de la même famille que *paraklētos*, le Paraclet, nom que Jésus donne à l’Esprit : “il vous donnera un autre Paraclet” (Jean 14:16). Le Catéchisme explique que ce nom veut dire « celui qui est appelé auprès », et qu’on le traduit habituellement par « Consolateur » (n° 692). L’Église grandit parce que l’Esprit se tient auprès d’elle et la console.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3874.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "9:36",
+   "action": "reecrire",
+   "idee": "L'aumône est une œuvre de miséricorde, témoignage de la charité fraternelle.",
+   "apres": "Tabitha est “riche des bonnes œuvres et des aumônes”. Le mot grec de l’aumône, *eleēmosynē*, vient de *eleos*, « miséricorde » : donner au pauvre, c’est lui faire miséricorde. Les veuves montrent les vêtements qu’elle a faits pour elles (Actes 9:39). Le Catéchisme compte parmi les œuvres de miséricorde corporelle « vêtir les déguenillés », et il voit dans l’aumône « un des principaux témoignages de la charité fraternelle » (n° 2447).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1654.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "9:40",
+   "action": "reecrire",
+   "idee": "Le retour de Tabitha à la vie terrestre annonce la résurrection, qui est autre chose.",
+   "apres": "Pierre refait les gestes de Jésus chez la fille de Jaïre : il fait sortir tout le monde (Marc 5:40), puis il dit “Tabitha, lève-toi”, comme Jésus avait dit “Talitha koum” (Marc 5:41). Mais il prie d’abord, car la vie vient du Christ qu’il invoque. Tabitha revient à la vie terrestre et mourra de nouveau ; le Catéchisme distingue ces retours de la résurrection du Christ, qui passe à une autre vie, au-delà du temps et de l’espace (n° 646).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "10:4",
+   "action": "reecrire",
+   "idee": "Dieu reçoit la prière et l'aumône comme un sacrifice.",
+   "apres": "Les prières et les aumônes de Corneille sont montées “en mémorial” devant Dieu. Le mot grec, *mnēmosynon*, est celui de la Bible grecque pour la part de l’offrande qu’on brûlait sur l’autel, “la part de mémorial” (Lévitique 2:9). Dieu reçoit la prière et l’aumône comme un sacrifice : “c’est à de tels sacrifices que Dieu prend plaisir” (Hébreux 13:16). Il écoute ce païen qui le cherche, et il lui envoie Pierre.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3422.htm"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "10:15",
+   "action": "reecrire",
+   "idee": "Dans le Christ, la séparation du pur et de l'impur tombe, pour les aliments comme pour les peuples.",
+   "apres": "La vision parle d’aliments, et Pierre comprend bientôt qu’elle parle des hommes : “Dieu m’a montré, à moi, qu’il ne faut déclarer aucun homme souillé ou impur” (Actes 10:28). Jésus avait déjà déclaré “purs tous les aliments” (Marc 7:19 ; Catéchisme, n° 582). La barrière entre Juifs et païens tombe avec eux : le Christ, des deux peuples, “n’en a fait qu’un, et il a abattu le mur qui les séparait” (Éphésiens 2:14).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "10:26",
+   "action": "supprimer",
+   "idee": "Pierre refuse la prosternation de Corneille.",
+   "apres": "",
+   "raison": "L’idée (la gloire due à Dieu seul, le ministre qui n’est qu’un homme) est portée par Actes 12:23, qui cite ce verset, et par Actes 3:12 pour le ministre instrument ; l’ancienne note portait surtout un titre du pape sans lien propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "actes",
+   "ref": "10:34",
+   "action": "reecrire",
+   "idee": "Dieu appelle les hommes de toute nation et veut les sauver en faisant d'eux un peuple.",
+   "apres": "Le grec dit que Dieu n’est pas *prosōpolēmptēs*, littéralement « qui reçoit le visage » : il ne juge pas sur l’apparence. Le Nouveau Testament n’emploie ce mot qu’ici. Pierre en tire la suite : “en toute nation, celui qui le craint et pratique la justice lui est agréable” (Actes 10:35). Le concile Vatican II reprend ces mots, et ajoute que Dieu a voulu sauver les hommes non pas séparément, hors de tout lien mutuel, mais en faisant d’eux un peuple (Lumen gentium, n° 9 ; Catéchisme, n° 781).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4381.htm",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "10:38",
+   "action": "reecrire",
+   "idee": "Jésus est le Christ, oint par le Père de l'Esprit Saint.",
+   "apres": "Le nom de “Christ” veut dire « oint », et Pierre dit ici comment Jésus a reçu cette onction : Dieu l’a oint “de l’Esprit Saint et de la puissance”, au baptême reçu de Jean. Le Catéchisme y voit sa consécration messianique (n° 436 et 438), et il cite saint Irénée : dans le nom de Christ sont sous-entendus celui qui a oint, le Père, celui qui a été oint, le Fils, et l’onction elle-même, l’Esprit (n° 438).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "10:42",
+   "action": "reecrire",
+   "idee": "Le Christ, venu pour sauver, est établi juge des vivants et des morts.",
+   "apres": "Le Christ est établi “juge des vivants et des morts”, et le Credo le redit chaque dimanche. Le Catéchisme précise que le Père a remis tout jugement au Fils, celui-là même qui est venu pour sauver, et que chacun se juge déjà lui-même par l’accueil ou le refus de la grâce (n° 679). Le juge des hommes est celui qui a donné sa vie pour eux.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "10:47",
+   "action": "reecrire",
+   "idee": "Dieu n'est pas lié aux sacrements, mais il conduit au baptême ceux qu'il touche.",
+   "apres": "L’Esprit tombe sur Corneille et les siens avant le baptême, et Pierre les fait pourtant baptiser : le don de l’Esprit conduit au sacrement. Le Catéchisme le formule ainsi : « Dieu a lié le salut au sacrement du Baptême, mais il n’est pas lui-même lié à ses sacrements » (n° 1257). Dieu peut agir au-delà des signes qu’il a donnés, et l’Église les reçoit de lui comme le chemin ordinaire du salut.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3H.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "11:18",
+   "action": "reecrire",
+   "idee": "La conversion est d'abord un don de Dieu.",
+   "apres": "Les croyants de Jérusalem reconnaissent que c’est Dieu qui “a donné la conversion” aux païens. La conversion, en grec *metanoia*, est un retournement de la pensée et du cœur, et Dieu en est la source : « La conversion est d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui » (Catéchisme, n° 1432). Le Catéchisme cite la prière des Lamentations qui la demande : « Convertis-nous, Seigneur, et nous serons convertis ».",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/acts/11-18.htm",
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "11:26",
+   "action": "reecrire",
+   "idee": "Le chrétien porte le nom du Christ et a part à son onction.",
+   "apres": "À Antioche, les disciples reçoivent le nom de “chrétiens”, formé sur « Christ », qui veut dire « oint ». Ce nom dit ce qu’ils sont : ceux qui ont part à l’onction de Jésus. Le Catéchisme le rattache à l’huile parfumée, le saint chrême, dont on oint les confirmés : cette onction illustre le nom de « chrétien », qui signifie « oint » et tire son origine du Christ lui-même (n° 1289).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3L.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "12:2",
+   "action": "reecrire",
+   "idee": "Le martyre fait boire au disciple la coupe de son Maître.",
+   "apres": "Jacques est le premier des Douze dont l’Écriture rapporte la mort pour le Christ. Jésus lui avait annoncé, ainsi qu’à son frère Jean : “La coupe que je vais boire, vous la boirez” (Marc 10:39). La coupe, c’est la Passion. Le martyre unit le disciple à la mort de son Maître, et l’Église y voit « le suprême témoignage rendu à la vérité de la foi » (Catéchisme, n° 2473).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "12:5",
+   "action": "reecrire",
+   "idee": "L'Église intercède pour ses pasteurs, et sa prière rejoint celle de Jésus.",
+   "apres": "Pierre est en prison, et l’Église prie pour lui “sans relâche”. Le Catéchisme cite ce verset pour montrer que les premières communautés chrétiennes « ont vécu intensément » la prière d’intercession (n° 2636), cette prière qui « nous conforme de près à la prière de Jésus » (n° 2634). L’Église la garde à chaque messe : la prière eucharistique nomme le pape et l’évêque du lieu.",
+   "raison": "",
+   "sources": [
+    "https://fr.aleteia.org/2024/07/20/pourquoi-le-pape-et-les-eveques-sont-ils-mentionnes-dans-la-priere-eucharistique/",
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "12:15",
+   "action": "reecrire",
+   "idee": "Chaque fidèle a près de lui un ange qui le garde.",
+   "apres": "Les disciples croient que c’est “son ange” qui frappe. Jésus l’avait enseigné : chacun a près de Dieu un ange, “leurs anges dans les cieux voient sans cesse le visage de mon Père” (Matthieu 18:10). L’Église enseigne que la vie humaine est entourée de la garde des anges, et le Catéchisme cite saint Basile : « Chaque fidèle a à ses côtés un ange comme protecteur et pasteur pour le conduire à la vie » (n° 336).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM"
+   ]
+  },
+  {
+   "livre": "actes",
+   "ref": "12:23",
+   "action": "reecrire",
+   "idee": "L'orgueil, qui s'approprie la gloire due à Dieu, est le premier des péchés capitaux.",
+   "apres": "Le peuple crie que c’est “la voix d’un dieu” (Actes 12:22), et Hérode accepte l’honneur dû à Dieu seul. Pierre, lui, avait relevé Corneille prosterné : “Moi aussi, je ne suis qu’un homme” (Actes 10:26). L’orgueil s’approprie la gloire de Dieu ; le Catéchisme le place en tête des péchés capitaux, appelés ainsi « parce qu’ils sont générateurs d’autres péchés, d’autres vices » (n° 1866).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM"
+   ]
+  }
+ ]
+}

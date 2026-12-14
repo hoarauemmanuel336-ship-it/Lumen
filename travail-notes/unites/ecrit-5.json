@@ -1,0 +1,890 @@
+{
+ "unite": 5,
+ "decisions": [
+  {
+   "livre": "deuteronome",
+   "ref": "1:17",
+   "action": "reecrire",
+   "idee": "Le juge humain exerce un jugement qui appartient à Dieu, et il doit juger comme Dieu, sans favoritisme.",
+   "apres": "“Le jugement appartient à Dieu” : le juge d’Israël rend une sentence qui n’est pas la sienne, il l’exerce au nom de Dieu. Il doit donc juger comme lui, qui “ne fait pas de favoritisme et n’accepte pas de présent” (Deutéronome 10:17). Le roi Josaphat le redira aux juges de Juda : “ce n’est pas pour les hommes que vous jugez, mais pour le Seigneur” (2 Chroniques 19:6). Celui qui juge son frère répond de sa sentence devant Dieu.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "1:31",
+   "action": "reecrire",
+   "idee": "Dieu se révèle Père d’Israël, qu’il porte comme un fils.",
+   "apres": "Moïse prend l’image d’un père qui porte son enfant tout au long de la route : c’est ainsi que Dieu a traversé le désert avec Israël. Osée reprend le même geste : “j’apprenais à marcher à Éphraïm, je le prenais par les bras” (Osée 11:3). Le Catéchisme explique que Dieu est Père d’Israël « en raison de l’alliance et du don de la Loi à Israël son “fils premier-né” » (n° 238, citant Exode 4:22).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "2:30",
+   "action": "reecrire",
+   "idee": "Dieu n’est pas la cause du mal moral : il permet le refus libre de l’homme et sait en tirer un bien.",
+   "apres": "Sihôn avait reçu de Moïse des “paroles de paix” (Deutéronome 2:26), et il les a refusées. Quand l’Écriture dit que Dieu a endurci son cœur, elle rapporte tout à Dieu, maître de l’histoire, sans faire de lui l’auteur de ce refus. Le Catéchisme le précise : Dieu « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral ». « Il le permet cependant, respectant la liberté de sa créature, et, mystérieusement, il sait en tirer le bien » (n° 311).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "3:26",
+   "action": "reecrire",
+   "idee": "Le croyant dont la prière n’est pas exaucée s’en remet à la volonté de Dieu, comme le fera Jésus à Gethsémani.",
+   "apres": "Moïse supplie pour entrer dans le pays, et Dieu lui répond : “Assez !” L’Écriture garde cette prière non exaucée du plus grand des prophètes. Moïse obéit : il reçoit l’ordre d’affermir Josué, qui fera entrer le peuple à sa place (Deutéronome 3:28), et il sert jusqu’au bout une promesse qu’il ne verra que de loin. Sa prière rejoint celle de Jésus à Gethsémani : “que ce ne soit pas ma volonté qui se fasse, mais la tienne” (Luc 22:42).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "La Parole de Dieu se reçoit et se garde sans rien y ajouter : le Magistère de l’Église la sert.",
+   "apres": "Israël garde la Loi telle qu’il l’a reçue de Dieu, sans rien y ajouter ni en retrancher. L’Église se tient de même devant la Parole de Dieu. Son Magistère, la charge d’enseigner confiée aux évêques en communion avec le pape, en reçoit la règle : « ce Magistère n’est pas au-dessus de la parole de Dieu, mais il la sert, n’enseignant que ce qui fut transmis » (Catéchisme, n° 86). La Bible se ferme sur le même avertissement (Apocalypse 22:18).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "Dieu se fait proche de celui qui l’invoque, et cette proximité prend chair dans le Christ, l’Emmanuel.",
+   "apres": "Les grandes nations ont leurs dieux ; Israël a un Dieu qui répond “chaque fois que nous l’invoquons”. Le psaume le redit : “Le Seigneur est proche de tous ceux qui l’appellent” (Psaumes 145:18). Toute prière repose sur cette proximité. Dans le Christ, elle va jusqu’à prendre chair : l’enfant de la Vierge reçoit le nom d’“Emmanuel”, ce qui se traduit “Dieu avec nous” (Matthieu 1:23).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "Dieu, qui ne montrait aucune forme et se faisait connaître par sa parole, se fait voir dans son Fils, le Verbe fait chair.",
+   "apres": "Au Sinaï, Israël entend Dieu sans voir aucune forme : “rien qu’une voix”. Dieu se fait connaître par sa parole, et c’est pourquoi le peuple ne doit se faire aucune image de lui (Deutéronome 4:15-16). Cette Parole a pris chair. Jean l’écrit au début de son évangile : “Dieu, personne ne l’a jamais vu ; Dieu, le Fils unique, qui est dans le sein du Père, c’est lui qui l’a fait connaître” (Jean 1:18). En Jésus, le Dieu sans forme se laisse voir.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "4:24",
+   "action": "reecrire",
+   "idee": "La jalousie de Dieu est l’amour qui veut le cœur entier de son peuple et consume les idoles.",
+   "apres": "“Jaloux” traduit l’hébreu *qanna*, un mot que l’Écriture ne dit que de Dieu, et toujours là où elle défend l’Alliance contre les idoles. C’est la jalousie d’un époux qui ne partage pas le cœur de celle qu’il aime. La lettre aux Hébreux reprend l’autre image du verset : “notre Dieu est un feu dévorant” (Hébreux 12:29). Ce feu est son amour même, qui consume l’idole et purifie celui qui se laisse saisir.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7067.htm"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "4:29",
+   "action": "reecrire",
+   "idee": "Même au fond de l’exil, Dieu se laisse trouver par celui qui le cherche de tout son cœur.",
+   "apres": "“De là” : du fond de l’exil, au milieu de dieux de bois et de pierre, le chemin vers Dieu reste ouvert. Jérémie redira la promesse aux déportés de Babylone : “Vous me chercherez et vous me trouverez, si vous me cherchez de tout votre cœur” (Jérémie 29:13). Le Catéchisme voit dans cette recherche la joie des cœurs qui cherchent Dieu, et cite saint Augustin : « notre cœur est sans repos tant qu’il ne se repose en Toi » (n° 30).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "4:31",
+   "action": "reecrire",
+   "idee": "La tendresse de Dieu est celle d’une mère : même après la faute et l’exil, il n’oublie pas son Alliance.",
+   "apres": "“Plein de tendresse” traduit l’hébreu *raḥoum*, un mot que l’Écriture ne dit que de Dieu, de la même famille que *rèḥèm*, le sein maternel. Il désigne une tendresse qui vient des entrailles, celle d’une mère pour l’enfant qu’elle a porté. Moïse l’annonce à un peuple qu’il voit déjà infidèle et exilé : même après la faute, Dieu n’oublie pas son Alliance, et le pécheur qui revient retrouve ce cœur-là.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7349.htm",
+    "https://biblehub.com/hebrew/7358.htm",
+    "https://biblehub.com/interlinear/deuteronomy/4-31.htm"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "L’Alliance se reçoit au présent : chaque génération est rejointe par ce que Dieu a fait, comme dans le mémorial de la liturgie.",
+   "apres": "Les hommes qui se tenaient à l’Horeb ont disparu au désert (Deutéronome 2:14), et pourtant Moïse dit à leurs fils : c’est avec nous, aujourd’hui, que l’Alliance a été conclue. Ce que Dieu a fait jadis rejoint chaque génération qui l’écoute. L’Église vit ainsi sa liturgie : le mémorial « n’est pas seulement le souvenir des événements du passé », et à chaque Pâque, « les événements de l’Exode sont rendus présents à la mémoire des croyants » (Catéchisme, n° 1363).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:6",
+   "action": "supprimer",
+   "idee": "Le Décalogue s’ouvre sur la libération donnée par Dieu.",
+   "apres": "",
+   "raison": "Le même prologue du Décalogue a sa note sous Exode 20:2, qui en est le premier texte ; le verset du Deutéronome n’ajoute pas d’idée propre.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:7",
+   "action": "supprimer",
+   "idee": "Le premier commandement écarte toute idole.",
+   "apres": "",
+   "raison": "Idée portée par la note d’Exode 20:3, texte premier du Décalogue ; rien de propre au Deutéronome dans ce verset.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:8",
+   "action": "supprimer",
+   "idee": "L’interdit des images et la vénération des icônes.",
+   "apres": "",
+   "raison": "Idée portée par Exode 20:4 et par Lévitique 26:1 (l’honneur rendu à l’image remonte à son modèle) ; le Deutéronome 4:12 garde la note sur le Dieu sans forme qui se fait voir dans le Christ.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:9",
+   "action": "supprimer",
+   "idee": "La miséricorde de Dieu l’emporte sur la sanction.",
+   "apres": "",
+   "raison": "Même texte qu’Exode 20:5, dont la note porte déjà cette idée (trois ou quatre générations contre mille) ; la responsabilité personnelle est traitée sous Deutéronome 24:16.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:11",
+   "action": "supprimer",
+   "idee": "Le respect du nom de Dieu.",
+   "apres": "",
+   "raison": "Même texte qu’Exode 20:7, qui a sa note ; le mot hébreu *shaw’*, propre aux deux versets, sert la note de Deutéronome 5:20.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:12",
+   "action": "supprimer",
+   "idee": "Le dimanche accomplit le sabbat.",
+   "apres": "",
+   "raison": "Idée portée par Exode 20:8 et Lévitique 23:3 ; ce que le Deutéronome a de propre sur le sabbat (le mémorial de la libération) est sous 5:15.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:15",
+   "action": "reecrire",
+   "idee": "Pour le Deutéronome, le sabbat est le mémorial de la libération : le peuple libéré donne le repos à tous, serviteurs et immigrés compris.",
+   "apres": "L’Exode fonde le sabbat sur le repos du Créateur (Exode 20:11). Le Deutéronome lui donne une autre raison : Israël a été esclave, et Dieu l’a fait sortir d’Égypte. Le Catéchisme y voit « un mémorial de la libération d’Israël » (n° 2170). C’est pourquoi le repos revient aussi au serviteur, à la servante et à l’immigré : le jour du Seigneur, le peuple libéré ne tient plus personne en servitude.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7I.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:16",
+   "action": "reecrire",
+   "idee": "Honorer ses parents, c’est leur donner du poids ; c’est le premier commandement auquel Dieu attache une promesse.",
+   "apres": "“Honore” traduit l’hébreu *kabbed*, d’une racine qui veut dire « être lourd » : honorer ses parents, c’est leur donner du poids, leur reconnaître une place que rien n’efface. Saint Paul remarque que c’est “le premier commandement auquel s’attache une promesse” (Éphésiens 6:2). Le Catéchisme le redit : « L’observation du quatrième commandement comporte sa récompense » (n° 2200). Dieu attache sa bénédiction au respect de ceux par qui il a donné la vie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/5-16.htm",
+    "https://biblehub.com/hebrew/3513.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7M.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:17",
+   "action": "supprimer",
+   "idee": "La vie humaine est sacrée.",
+   "apres": "",
+   "raison": "Même texte qu’Exode 20:13, dont la note porte cette idée (Catéchisme, n° 2258) ; Nombres 35:33 la reprend.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:18",
+   "action": "supprimer",
+   "idee": "La fidélité conjugale.",
+   "apres": "",
+   "raison": "Même texte qu’Exode 20:14, qui a sa note ; Nombres 5:12 porte le lien entre adultère et infidélité envers Dieu.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:19",
+   "action": "supprimer",
+   "idee": "Le respect du bien d’autrui.",
+   "apres": "",
+   "raison": "Même texte qu’Exode 20:15, dont la note porte cette idée (Catéchisme, n° 2401).",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:20",
+   "action": "reecrire",
+   "idee": "Le faux témoignage est une parole vide de vérité, qui offense le Dieu de vérité.",
+   "apres": "Pour dire “faux témoignage”, le Deutéronome emploie l’hébreu *shaw’*, « vide », « néant » : c’est le mot du commandement sur le nom de Dieu invoqué “en vain” (Deutéronome 5:11). L’Exode, lui, disait *shèqèr*, « mensonge » (Exode 20:16). Un témoignage sans vérité est une parole creuse, et il offense Dieu lui-même. Le Catéchisme fonde ce commandement en lui : « Dieu est source de toute vérité » (n° 2465).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/5-20.htm",
+    "https://biblehub.com/hebrew/7723.htm",
+    "https://biblehub.com/interlinear/exodus/20-16.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8D.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:21",
+   "action": "reecrire",
+   "idee": "Le dernier commandement vise le cœur et distingue deux désirs : celui de la femme du prochain et celui de ses biens.",
+   "apres": "Le Deutéronome sépare ici deux désirs. Il nomme d’abord la femme du prochain, avec le verbe hébreu *ḥamad*, « convoiter », puis la maison et les biens, avec un autre verbe, *’awah*, « désirer ». L’Exode mettait la maison en tête, avec un seul verbe (Exode 20:17). L’Église, qui suit la division de saint Augustin (Catéchisme, n° 2066), compte de même deux commandements : le neuvième garde la pureté du cœur, le dixième le détache des biens d’autrui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/5-21.htm",
+    "https://biblehub.com/interlinear/exodus/20-17.htm",
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "5:24",
+   "action": "reecrire",
+   "idee": "Dieu parle à l’homme sans le détruire : la Révélation est une parole adressée à des amis.",
+   "apres": "À l’Horeb, Israël découvre une chose inouïe : Dieu peut parler à l’homme sans que l’homme meure. C’est le cœur de la Révélation. Le concile Vatican II enseigne que le Dieu invisible « s’adresse aux hommes en son surabondant amour comme à des amis » et qu’« il s’entretient avec eux » (Dei Verbum, 2). Jésus le dira aux siens : “je vous appelle mes amis, car tout ce que j’ai entendu de mon Père, je vous l’ai fait connaître” (Jean 15:15).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "6:4",
+   "action": "reecrire",
+   "idee": "Dieu est l’unique Seigneur, et Jésus confirme cette foi d’Israël, que la Trinité ne divise pas.",
+   "apres": "Avant de recevoir un commandement, Israël entend qui est son Dieu : le seul. Le Catéchisme y voit le moment où Dieu « S’est révélé comme l’Unique » à Israël (n° 201). Jésus cite ce verset quand on lui demande le premier commandement (Marc 12:29), et confirme ainsi que Dieu est « l’unique Seigneur » (n° 202). La foi chrétienne en la Trinité garde cette unité : un seul Dieu, Père, Fils et Saint-Esprit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "6:5",
+   "action": "reecrire",
+   "idee": "L’amour dû à Dieu n’a pas de mesure : il engage tout l’homme.",
+   "apres": "“De toute ta force” traduit l’hébreu *me’od*, qui veut dire d’ordinaire « beaucoup », « extrêmement ». Aimer Dieu de tout son *me’od*, c’est l’aimer à l’extrême, sans rien garder en réserve. Jésus place ce verset en tête de toute la Loi (Marc 12:29-30). Saint Bernard, au XIIe siècle, en tire la règle : la mesure de l’amour dû à Dieu est un amour sans mesure (De l’amour de Dieu, 1).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/6-5.htm",
+    "https://biblehub.com/hebrew/3966.htm",
+    "https://ccel.org/ccel/bernard/loving_god/loving_god.iii.html"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "6:7",
+   "action": "reecrire",
+   "idee": "Les parents sont les premiers à transmettre la foi à leurs enfants, en la redisant au fil des jours.",
+   "apres": "“Tu les répéteras” traduit l’hébreu *shinnantam*, du verbe *shanan*, « aiguiser » : les parents aiguisent la Parole dans l’esprit de leurs enfants à force de la redire, à la maison, en chemin, au coucher et au lever. L’Église le rappelle : « Les parents sont les premiers responsables de l’éducation de leurs enfants » (Catéchisme, n° 2223), et l’éducation à la foi « doit commencer dès la plus tendre enfance » (n° 2226).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/6-7.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "6:8",
+   "action": "supprimer",
+   "idee": "Garder la Parole sur ses actes et devant ses yeux.",
+   "apres": "",
+   "raison": "L’idée de la Parole gardée sans cesse est portée par 6:7 ; la note sur les bandeaux d’Écriture tenait de l’information sur un usage, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "6:13",
+   "action": "reecrire",
+   "idee": "L’adoration n’est due qu’à Dieu : Jésus le rappelle au tentateur.",
+   "apres": "Au tentateur qui lui offre tous les royaumes du monde, Jésus répond par ce verset : “C’est le Seigneur, ton Dieu, que tu adoreras, et c’est lui seul que tu serviras” (Matthieu 4:10). Le Catéchisme fait de l’adoration le premier acte de la vertu de religion : adorer, c’est reconnaître Dieu comme le Créateur et le Sauveur, le Seigneur de tout ce qui existe (n° 2096). Se prosterner devant un autre, quel qu’en soit le prix, c’est le renier.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "6:16",
+   "action": "reecrire",
+   "idee": "Tenter Dieu, c’est exiger de lui une preuve au lieu de lui faire confiance.",
+   "apres": "À Massa, le peuple assoiffé avait exigé une preuve : “Le Seigneur est-il au milieu de nous, oui ou non ?” (Exode 17:7). Tenter Dieu, dit le Catéchisme, consiste en « une mise à l’épreuve, en parole ou en acte, de sa bonté et de sa toute-puissance » (n° 2119). Quand le tentateur pousse Jésus à se jeter du haut du Temple pour forcer Dieu à le sauver, Jésus répond par ce verset (Matthieu 4:7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "7:2",
+   "action": "supprimer",
+   "idee": "La lecture chrétienne des récits de guerre de l’Ancien Testament.",
+   "apres": "",
+   "raison": "La question des textes durs de l’Ancien Testament est traitée une fois, sous Nombres 31:17 (Dei Verbum, 15) ; le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "7:6",
+   "action": "reecrire",
+   "idee": "Israël est le trésor de Dieu, mis à part pour lui ; les baptisés reçoivent ce titre pour annoncer ses hauts faits.",
+   "apres": "“Peuple particulier” traduit l’hébreu *segoullah*, le bien précieux qu’on garde pour soi ; le mot désigne aussi “les trésors des rois” (Ecclésiaste 2:8). Parmi tous les peuples, Israël est le trésor de Dieu. Pierre donne ce titre aux baptisés : “une nation sainte, un peuple que Dieu s’est acquis, pour que vous proclamiez les hauts faits de celui qui vous a appelés” (1 Pierre 2:9). Le trésor de Dieu est mis à part pour annoncer sa lumière.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/5459.htm",
+    "https://biblehub.com/interlinear/deuteronomy/7-6.htm"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "7:8",
+   "action": "reecrire",
+   "idee": "Dieu a choisi Israël pour une seule raison : son amour gratuit.",
+   "apres": "Dieu donne lui-même la raison de son choix. Il n’a rien trouvé en Israël, “le plus petit de tous” les peuples (Deutéronome 7:7), qui l’y oblige : il l’a choisi “parce que le Seigneur vous aime”, et parce qu’il tient sa parole. Le Catéchisme le résume : Israël a découvert que Dieu n’avait qu’une raison de l’avoir choisi, « son amour gratuit » (n° 218). Dieu ne cherche pas ses raisons dans ceux qu’il appelle.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "8:3",
+   "action": "reecrire",
+   "idee": "L’homme vit de la parole de Dieu ; l’Église se nourrit à la table de la Parole comme à celle du Corps du Christ.",
+   "apres": "La manne tombait chaque jour parce que Dieu l’avait dit (Exode 16:4) : au désert, Israël a appris que sa vie dépendait de cette parole plus que du pain. Affamé à son tour, Jésus répond au tentateur par ce verset (Matthieu 4:4). L’Église vit de cette nourriture : le concile Vatican II dit qu’elle ne cesse de « prendre le pain de vie sur la table de la Parole de Dieu et sur celle du Corps du Christ » (Dei Verbum, 21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "8:5",
+   "action": "reecrire",
+   "idee": "Les épreuves du croyant sont l’éducation que Dieu donne à ses fils.",
+   "apres": "“Corriger” traduit l’hébreu *yasar*, qui veut dire « châtier » et aussi « instruire » : la faim et la fatigue du désert étaient l’éducation donnée par un père. La lettre aux Hébreux l’applique aux épreuves de tout croyant : “Ce que vous endurez sert à votre discipline : Dieu vous traite en fils” (Hébreux 12:7). Le croyant éprouvé peut y reconnaître la main d’un Père qui le forme.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/8-5.htm"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "8:10",
+   "action": "reecrire",
+   "idee": "Le repas reçu devient bénédiction de Dieu ; l’Eucharistie tient son nom de cette action de grâce.",
+   "apres": "Rassasié, Israël bénit Dieu pour le pays reçu : le repas devient action de grâce. À la Cène, Jésus prend le pain et “prononça la bénédiction” (Matthieu 26:26). Le Catéchisme explique que les mots grecs de ces récits, *eulogein*, « bénir », et *eucharistein*, « rendre grâce », rappellent les bénédictions juives qui proclament les œuvres de Dieu, surtout pendant le repas (n° 1328). L’Eucharistie tient son nom de cette action de grâce.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "8:17",
+   "action": "reecrire",
+   "idee": "Tout ce que l’homme possède, même la force de l’acquérir, il l’a reçu de Dieu.",
+   "apres": "La richesse fait oublier d’où elle vient. Moïse répond aussitôt : “c’est lui qui te donne la force d’acquérir cette richesse” (Deutéronome 8:18). Même la force de travailler est un don. Paul pose la question à ceux qui se croient au-dessus des autres : “Qu’as-tu que tu n’aies reçu ? Et si tu l’as reçu, pourquoi t’en glorifier comme si tu ne l’avais pas reçu ?” (1 Corinthiens 4:7). Le croyant rend grâce pour ce qu’il a gagné.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "9:5",
+   "action": "reecrire",
+   "idee": "Le don de Dieu ne se mérite pas : il vient de sa promesse et de sa miséricorde.",
+   "apres": "Trois fois de suite, Moïse répète que le pays n’est pas donné pour la justice d’Israël (Deutéronome 9:4-6) : Dieu donne parce qu’il a promis. Paul dit la même chose du salut : “il nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde” (Tite 3:5). L’Église l’enseigne : « personne ne peut mériter la grâce première », celle qui ouvre la conversion, le pardon et la justification (Catéchisme, n° 2010).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "9:10",
+   "action": "supprimer",
+   "idee": "Le doigt de Dieu désigne l’Esprit Saint.",
+   "apres": "",
+   "raison": "Idée portée par la note d’Exode 31:18, premier récit des tables écrites du doigt de Dieu, avec la même citation du Catéchisme (n° 700).",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "9:26",
+   "action": "supprimer",
+   "idee": "L’intercession de Moïse pour le peuple pécheur.",
+   "apres": "",
+   "raison": "Le Deutéronome redit ici la prière de l’Exode après le veau d’or ; l’intercession de Moïse a ses notes sous Exode 32 et Nombres 14:18.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "10:5",
+   "action": "reecrire",
+   "idee": "L’arche qui garde la Loi annonce Marie, qui a porté la Parole faite chair.",
+   "apres": "L’arche est faite pour garder les tables de la Loi, la Parole de Dieu écrite sur la pierre. Marie a porté en elle la Parole faite chair. Le Catéchisme lui donne ce titre : « Marie, en qui vient habiter le Seigneur lui-même, est en personne la fille de Sion, l’arche de l’Alliance » (n° 2676).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "10:9",
+   "action": "supprimer",
+   "idee": "Le Seigneur est l’héritage de ceux qui le servent.",
+   "apres": "",
+   "raison": "Idée portée par Nombres 18:20, où Dieu le dit lui-même à Aaron ; le Catéchisme (n° 1539) s’y rattache.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "Toute la Loi se ramène à la réponse d’un cœur entier : craindre Dieu, l’aimer et le servir.",
+   "apres": "À la question de ce qu’“attend de toi le Seigneur”, Moïse répond par quelques verbes : craindre Dieu, marcher dans ses voies, l’aimer, le servir de tout son cœur. Le prophète Michée reprendra la question presque mot pour mot : “ce que le Seigneur attend de toi : rien d’autre que pratiquer le droit, aimer la bonté, et marcher humblement avec ton Dieu” (Michée 6:8). Les nombreux commandements tiennent ensemble dans cette seule réponse d’un cœur tourné vers Dieu.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "10:16",
+   "action": "supprimer",
+   "idee": "La circoncision du cœur.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 26:41 (Dieu circoncit lui-même le cœur) et Lévitique 12:3 (le baptême, « circoncision du Christ »).",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "10:19",
+   "action": "supprimer",
+   "idee": "L’amour de l’immigré, au nom de la mémoire de l’Égypte.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 19:34, avec le même motif et Matthieu 25:35.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "11:12",
+   "action": "reecrire",
+   "idee": "La providence de Dieu prend soin de tout, de façon concrète et immédiate.",
+   "apres": "L’Égypte vivait de l’eau du Nil, que le paysan amenait à ses champs, dit Moïse, “à la force de tes pieds” (Deutéronome 11:10). La terre promise boit la pluie du ciel : elle dépend du regard de Dieu, posé sur elle “du début à la fin de l’année”. C’est la providence, et le Catéchisme précise que « la sollicitude de la divine providence est concrète et immédiate » (n° 303).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "11:13",
+   "action": "supprimer",
+   "idee": "L’amour de Dieu et la promesse des récoltes.",
+   "apres": "",
+   "raison": "L’amour de Dieu de tout son cœur a sa note sous 6:5 ; la promesse de la pluie n’ajoute pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "12:5",
+   "action": "reecrire",
+   "idee": "Le lieu unique où Dieu met son nom annonce le Christ, vrai sanctuaire ; le culte nouveau n’est plus lié à un lieu.",
+   "apres": "Dieu choisit un lieu “pour y mettre son nom et y faire sa demeure” : ce sera Jérusalem. Jésus annonce l’heure où l’on n’adorera le Père “ni sur cette montagne ni à Jérusalem” (Jean 4:21), car le vrai sanctuaire est son corps (Jean 2:21). Le Catéchisme en tire la conséquence : le culte « en esprit et en vérité » de la Nouvelle Alliance « n’est pas lié à un lieu exclusif » (n° 1179). Dieu demeure là où est le Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P35.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "12:23",
+   "action": "supprimer",
+   "idee": "Le sang est la vie, et le Christ donne son sang.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 17:11, texte premier sur le sang, avec Jean 6:54.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "13:4",
+   "action": "reecrire",
+   "idee": "Un prodige ne prouve pas qu’un message vient de Dieu ; toute révélation se juge à la foi reçue.",
+   "apres": "Un signe extraordinaire ne suffit pas à authentifier un prophète : s’il détourne du vrai Dieu, il ne vient pas de lui. Paul applique la même règle à l’Évangile : il tient pour maudit même “un ange venu du ciel” qui annoncerait “une Bonne Nouvelle différente” (Galates 1:8). L’Église juge ainsi les révélations privées : elles n’appartiennent pas au dépôt de la foi, et leur rôle n’est pas de compléter la Révélation du Christ (Catéchisme, n° 67).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "13:10",
+   "action": "reecrire",
+   "idee": "La foi ne s’impose pas par la force : la réponse de la foi doit être libre.",
+   "apres": "Cette loi punissait de mort celui qui poussait à servir d’autres dieux. Jésus ferme ce chemin : quand Jacques et Jean veulent faire descendre le feu du ciel sur un village qui a refusé de le recevoir, il “se retourna et les réprimanda” (Luc 9:55). L’Église enseigne que « la réponse de la foi donnée par l’homme à Dieu doit être volontaire » et que « personne ne doit être contraint à embrasser la foi malgré soi » (Catéchisme, n° 160).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "14:1",
+   "action": "ajouter",
+   "idee": "Les fils du Dieu vivant vivent le deuil dans l’espérance.",
+   "apres": "“Vous êtes les fils du Seigneur” : la Loi en tire une conséquence pour le deuil. Celui qui appartient au Dieu vivant ne se fait pas d’incisions et ne se rase pas le front pour un mort. Le chagrin garde sa place, et Jésus lui-même a pleuré son ami (Jean 11:35), mais il se vit dans l’espérance. Paul le dit aux chrétiens : “pour que vous ne soyez pas dans la tristesse comme les autres, qui n’ont pas d’espérance” (1 Thessaloniciens 4:13).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "14:2",
+   "action": "supprimer",
+   "idee": "Israël, peuple saint et trésor de Dieu.",
+   "apres": "",
+   "raison": "Le verset reprend mot pour mot Deutéronome 7:6, qui porte cette idée ; le chapitre 14 reçoit sa note au verset 1.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "14:3",
+   "action": "supprimer",
+   "idee": "La fin des interdits alimentaires.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 11:2, avec Marc 7:19.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "15:1",
+   "action": "reecrire",
+   "idee": "La remise des dettes annonce la rémission des péchés, reçue de Dieu et donnée aux autres.",
+   "apres": "Tous les sept ans, le créancier lâche sa prise et la dette tombe. La Septante, l’ancienne traduction grecque de la Bible, rend cette “remise” par *aphesis*, le mot que le Nouveau Testament emploie pour le pardon : Jésus verse son sang “pour le pardon des péchés” (Matthieu 26:28). Ce que la Loi faisait pour les dettes, Dieu le fait pour les fautes, et il demande de le faire à son tour : “Remets-nous nos dettes” (Matthieu 6:12).",
+   "raison": "",
+   "sources": [
+    "https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=15",
+    "https://biblehub.com/interlinear/matthew/26-28.htm"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "15:7",
+   "action": "supprimer",
+   "idee": "Ne pas fermer son cœur au frère pauvre.",
+   "apres": "",
+   "raison": "Le devoir envers le pauvre a sa note sous 15:11, le verset que Jésus reprend.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "15:11",
+   "action": "reecrire",
+   "idee": "La présence durable des pauvres oblige chaque génération à leur ouvrir la main.",
+   "apres": "Jésus fait sienne cette parole à Béthanie : “Des pauvres, vous en aurez toujours avec vous” (Jean 12:8), et le Catéchisme le relève (n° 2449). Le verset entier interdit d’y lire de la résignation : puisque le pauvre ne disparaîtra jamais, Dieu commande : “Ouvre largement ta main”. La parole de Jésus renvoie à ce commandement, que chaque génération accomplit envers les pauvres qu’elle a sous les yeux.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "15:12",
+   "action": "supprimer",
+   "idee": "La libération de l’esclave hébreu.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 25:44 (la fraternité étendue à tous, le refus de réduire l’homme en marchandise).",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "16:3",
+   "action": "supprimer",
+   "idee": "Les pains sans levain et la Pâque du Christ.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 23:5 et 23:6 (la Pâque accomplie dans l’Eucharistie, le pain sans levain selon 1 Corinthiens 5:7-8).",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "16:10",
+   "action": "supprimer",
+   "idee": "La fête des Semaines devient la Pentecôte.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 23:16 et Nombres 28:26.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "16:20",
+   "action": "reecrire",
+   "idee": "La justice se poursuit sans relâche, et le disciple cherche d’abord la justice du Royaume.",
+   "apres": "L’hébreu répète le mot : *tsèdèq, tsèdèq*, « la justice, la justice ». Il l’accompagne du verbe *radaf*, « poursuivre » : la justice se cherche sans relâche, comme on court après ce qu’on veut atteindre. Jésus déclare heureux “ceux qui ont faim et soif de la justice” (Matthieu 5:6) et demande de chercher d’abord “le règne de Dieu et sa justice” (Matthieu 6:33).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/16-20.htm"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "17:19",
+   "action": "reecrire",
+   "idee": "Celui qui gouverne reste disciple de la Parole : la lecture quotidienne de l’Écriture garde le cœur humble.",
+   "apres": "Le roi d’Israël copie la Loi de sa main et la lit chaque jour, “pour que son cœur ne s’élève pas au-dessus de ses frères” (Deutéronome 17:20). Celui qui gouverne reste un disciple de la Parole. Le concile Vatican II recommande à tous les fidèles la lecture assidue de l’Écriture et cite saint Jérôme : « l’ignorance des Écritures, c’est l’ignorance du Christ » (Dei Verbum, 25).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "18:10",
+   "action": "supprimer",
+   "idee": "Le rejet de la divination et de la magie.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 19:31 et Nombres 23:23 ; le verset suivant (18:13) garde la note sur l’appartenance entière à Dieu.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "18:13",
+   "action": "reecrire",
+   "idee": "Être tout entier à Dieu : c’est l’appel à la perfection que Jésus reprend dans le Sermon sur la montagne.",
+   "apres": "“Tout entier” traduit l’hébreu *tamim*, « intègre », « d’une seule pièce ». La Septante, l’ancienne traduction grecque, a mis *teleios*, « parfait ». Jésus emploie le même mot grec dans le Sermon sur la montagne : “soyez parfaits comme votre Père céleste est parfait” (Matthieu 5:48). Israël devait appartenir à Dieu sans partage, loin des devins et des idoles ; le disciple est appelé à la même perfection, celle de l’amour du Père.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/18-13.htm",
+    "https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=18",
+    "https://biblehub.com/interlinear/matthew/5-48.htm"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "18:15",
+   "action": "reecrire",
+   "idee": "Jésus est le prophète annoncé par Moïse, celui que le Père ordonne d’écouter.",
+   "apres": "Moïse annonce un prophète semblable à lui et ne donne qu’une consigne : “c’est lui que vous écouterez”. Pierre applique cette promesse à Jésus devant le peuple de Jérusalem (Actes des Apôtres 3:22). À la Transfiguration, la voix du Père la reprend : “Écoutez-le !” (Matthieu 17:5). La traduction grecque du Deutéronome et l’Évangile emploient le même verbe, *akouō*, « écouter ». Le prophète annoncé est le Fils lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=18",
+    "https://biblehub.com/interlinear/matthew/17-5.htm",
+    "https://biblehub.com/interlinear/deuteronomy/18-15.htm"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "19:4",
+   "action": "supprimer",
+   "idee": "L’intention et la responsabilité de l’acte.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 4:2 (l’ignorance involontaire diminue la responsabilité) ; les villes de refuge ont leur note sous Nombres 35:11.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "19:15",
+   "action": "reecrire",
+   "idee": "Jésus invoque la loi des deux témoins : le Père témoigne avec lui.",
+   "apres": "Un seul témoin ne suffit pas : la Loi protège l’accusé contre la parole d’un seul. Jésus s’appuie sur cette règle pour dire qui il est : “Dans votre propre Loi, il est écrit que le témoignage de deux personnes est vrai. Or, je me rends témoignage à moi-même, et le Père qui m’a envoyé me rend aussi témoignage” (Jean 8:17-18). Le Fils ne parle jamais seul : le Père atteste avec lui la vérité de sa mission.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "19:21",
+   "action": "supprimer",
+   "idee": "La loi du talion.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 24:20, avec Matthieu 5:38-39.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "20:10",
+   "action": "reecrire",
+   "idee": "La paix vient en premier : même la guerre commence par une offre de paix.",
+   "apres": "Avant d’assiéger une ville, Israël doit lui offrir la paix ; le siège ne vient qu’après son refus (Deutéronome 20:12). Le disciple du Christ va plus loin : Paul demande de vivre “en paix avec tous” autant qu’il dépend de nous (Romains 12:18), et Jésus envoie les siens dire d’abord, dans toute maison : “Paix à cette maison” (Luc 10:5). Il déclare heureux “les artisans de paix, car ils seront appelés fils de Dieu” (Matthieu 5:9).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "20:19",
+   "action": "reecrire",
+   "idee": "La création a sa valeur propre : même la guerre ne donne pas le droit de détruire ce qui nourrit.",
+   "apres": "“L’arbre des champs est-il un homme, pour que tu l’assièges ?” L’arbre n’est pas l’ennemi : il porte du fruit et nourrit, même ceux qui assiègent. La Loi limite la destruction jusque dans la guerre. Le Catéchisme enseigne que les animaux, les plantes et les êtres inanimés « sont naturellement destinés au bien commun de l’humanité passée, présente et future » (n° 2415) : nul n’a le droit de ruiner aujourd’hui ce qui doit nourrir demain.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "21:23",
+   "action": "reecrire",
+   "idee": "Le Christ, pendu au bois, s’est fait malédiction pour nous racheter.",
+   "apres": "Paul lit ce verset devant la croix : “Le Christ nous a rachetés de la malédiction de la Loi en devenant malédiction pour nous, car il est écrit : « Maudit soit quiconque est pendu au bois »” (Galates 3:13). Les apôtres annoncent Jésus, “que vous aviez fait mourir en le pendant au bois” (Actes des Apôtres 5:30). Celui que la Loi déclarait maudit a pris sur lui la malédiction du péché, et la croix est devenue le lieu de notre rachat.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "22:1",
+   "action": "reecrire",
+   "idee": "Passer à côté du besoin de son frère est un péché : le péché d’omission.",
+   "apres": "“Tu ne t’en détourneras pas” rend un verbe hébreu, *hit‘allem*, « se cacher », « faire comme si l’on n’avait rien vu ». La Loi vise celui qui passe à côté du besoin de son frère sans rien faire. C’est la faute du prêtre et du lévite de la parabole, qui voient le blessé et passent “de l’autre côté” (Luc 10:31-32). L’Église compte parmi les péchés ceux que l’on commet « par omission » (Catéchisme, n° 1853).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/22-1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P65.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "22:6",
+   "action": "supprimer",
+   "idee": "Les égards dus aux animaux.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 22:28 (les égards dus à l’animal, créature de Dieu).",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "22:12",
+   "action": "supprimer",
+   "idee": "Les franges du manteau touchées par la femme malade.",
+   "apres": "",
+   "raison": "Idée portée par Nombres 15:38, texte premier sur les franges, avec Matthieu 9:20.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "23:2",
+   "action": "supprimer",
+   "idee": "(note définitive : supprimée)",
+   "apres": "",
+   "raison": "Note fixée comme supprimée dans le fichier des notes définitives.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "23:20",
+   "action": "supprimer",
+   "idee": "Le prêt sans intérêt au frère.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 25:36 (prêter sans intérêt au frère pauvre, Catéchisme n° 2449).",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "23:22",
+   "action": "supprimer",
+   "idee": "Le vœu engage envers Dieu.",
+   "apres": "",
+   "raison": "Idée portée par Nombres 30:3 et Nombres 6:2.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "24:1",
+   "action": "reecrire",
+   "idee": "La répudiation tolérée par Moïse était une concession à la dureté du cœur ; le mariage est indissoluble dès l’origine.",
+   "apres": "Moïse ne crée pas la répudiation : il encadre une coutume déjà pratiquée. Jésus cite ce passage et en donne le sens : “C’est à cause de la dureté de votre cœur que Moïse vous a permis de renvoyer vos femmes ; mais au commencement, il n’en était pas ainsi” (Matthieu 19:8). L’Église enseigne, d’après cette parole, que « l’union matrimoniale de l’homme et de la femme est indissoluble », telle que le Créateur l’a voulue au commencement (Catéchisme, n° 1614).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "24:15",
+   "action": "supprimer",
+   "idee": "Retenir le salaire de l’ouvrier crie vers Dieu.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 19:13, avec Jacques 5:4 et le Catéchisme, n° 1867.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "24:16",
+   "action": "reecrire",
+   "idee": "Nul ne porte la faute personnelle d’un autre ; le péché originel est contracté, non commis.",
+   "apres": "Le roi Amasias applique cette loi : il punit les meurtriers de son père sans faire mourir leurs fils (2 Rois 14:6). Chacun répond de ses propres actes. L’Église garde cette règle jusque dans sa doctrine du péché originel : l’enfant d’Adam naît privé de la sainteté originelle sans avoir commis la faute d’Adam. C’est un péché « “contracté” et non pas “commis”, un état et non pas un acte » (Catéchisme, n° 404).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "24:19",
+   "action": "supprimer",
+   "idee": "La gerbe oubliée revient au pauvre.",
+   "apres": "",
+   "raison": "Idée portée par Lévitique 19:9 (ce qui reste du champ revient de droit au pauvre).",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "25:4",
+   "action": "reecrire",
+   "idee": "L’Ancien Testament a été écrit aussi pour nous : sous la lettre, Dieu parle déjà à son Église.",
+   "apres": "Paul cite ce précepte pour défendre le droit des apôtres à vivre de leur travail, et il demande : “Serait-ce des bœufs que Dieu se préoccupe ?” Il répond lui-même : “c’est pour nous que cela a été écrit” (1 Corinthiens 9:9-10). L’Église lit ainsi l’Ancien Testament : sous une règle de battage, Dieu parlait déjà à son peuple d’aujourd’hui. “Tout ce qui a été écrit autrefois l’a été pour notre instruction” (Romains 15:4).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "25:5",
+   "action": "reecrire",
+   "idee": "Face à la mort, la vraie réponse n’est pas la descendance mais la résurrection : Dieu est le Dieu des vivants.",
+   "apres": "Cette loi, qu’on appelle le lévirat, donnait par son frère une descendance au mort, pour que son nom ne s’efface pas d’Israël. Des sadducéens, qui nient la résurrection, s’en servent pour piéger Jésus (Matthieu 22:24). Il leur répond : “À la résurrection, en effet, on ne prend ni femme ni mari”, et Dieu “n’est pas le Dieu des morts, mais des vivants” (Matthieu 22:30-32). Ce que la Loi cherchait par une descendance, Dieu le donne par la résurrection.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "25:13",
+   "action": "reecrire",
+   "idee": "L’honnêteté dans les échanges compte devant Dieu : la fraude est une injustice qu’il voit.",
+   "apres": "Deux jeux de poids, un lourd et un léger, permettaient de tromper l’acheteur comme le vendeur sans que personne le voie. La Loi déclare cette fraude “une abomination pour le Seigneur” (Deutéronome 25:16), et les Proverbes le redisent : “La balance faussée est en abomination au Seigneur” (Proverbes 11:1). Le Catéchisme range la fraude dans le commerce parmi les fautes contre le septième commandement, même quand la loi civile ne la punit pas (n° 2409).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "26:5",
+   "action": "reecrire",
+   "idee": "La foi d’Israël est le récit de ce que Dieu a fait pour lui ; l’Église proclame cette profession de foi au début du Carême.",
+   "apres": "“Errant” traduit l’hébreu *’oved*, d’un verbe qui veut dire « se perdre », « périr » : l’ancêtre descendu en Égypte était un homme sans terre, menacé de disparaître. En apportant ses premiers fruits, l’Israélite raconte ce que Dieu a fait de cet errant : un peuple libéré, installé dans un pays. Sa profession de foi est un récit. L’Église la proclame le premier dimanche de Carême de l’année C (Deutéronome 26:4-10), au seuil du chemin vers Pâques.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/26-5.htm",
+    "https://www.aelf.org/2025-03-09/romain/messe"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "26:17",
+   "action": "reecrire",
+   "idee": "L’Alliance est une parole donnée de part et d’autre ; le baptême engage le chrétien dans l’Alliance nouvelle.",
+   "apres": "“Tu as fait déclarer” rend le verbe hébreu *’amar*, « dire », à une forme qui fait dire : Israël fait dire au Seigneur qu’il sera son Dieu, et le Seigneur fait dire à Israël qu’il sera son peuple (Deutéronome 26:18). L’Alliance est une parole donnée de part et d’autre. Jérémie en annonce une nouvelle, écrite sur le cœur : “je serai leur Dieu, et ils seront mon peuple” (Jérémie 31:33). Le baptême y fait entrer par “l’engagement envers Dieu d’une bonne conscience” (1 Pierre 3:21).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/deuteronomy/26-17.htm"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1107 @@
+{
+ "unite": 48,
+ "decisions": [
+  {
+   "livre": "2-timothee",
+   "ref": "1:3",
+   "action": "supprimer",
+   "idee": "Paul prie sans cesse pour Timothée.",
+   "apres": "",
+   "raison": "L’intercession pour un proche n’est pas propre à ce verset : Paul la mentionne au début de presque toutes ses lettres. L’idée est portée par la note de Colossiens 4:12 (note fixée).",
+   "sources": []
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "La foi se transmet d’abord dans la famille, Église domestique, où les parents sont les premiers à l’annoncer.",
+   "apres": "Paul remonte trois générations : la foi de Timothée a d’abord “habité” sa grand-mère, puis sa mère, une croyante juive (Actes 16:1). Le verbe grec, *enoikeō*, « habiter dans », est celui que Paul emploie pour l’Esprit Saint “qui habite en nous” (2 Timothée 1:14) : la foi prend demeure dans une famille. Le concile Vatican II appelle la famille croyante *Ecclesia domestica*, « Église domestique », et le Catéchisme rappelle que les parents y sont les premiers à annoncer la foi à leurs enfants (n° 1656).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/1.htm (enoikeō, v. 5 et 14)",
+    "https://www.vatican.va/archive/FRA0013/__P50.HTM (CEC 1656)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "La grâce de l’ordination demeure pour toujours et demande à être ravivée.",
+   "apres": "“Ranime” traduit le grec *anazōpyreō*, « rallumer », raviver un feu à partir de ses braises. Le don reçu par l’imposition des mains est comparé à un feu qu’on attise. Le Catéchisme lit dans ce verset l’ordination de Timothée (n° 1590), et il enseigne que ce sacrement est donné une fois pour toutes : il imprime un caractère qui ne s’efface pas (n° 1582). Le don demeure toujours ; sa flamme se ravive dans la fidélité au ministère reçu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/329.htm",
+    "https://www.vatican.va/archive/FRA0013/__P4T.HTM (CEC 1590)",
+    "https://www.vatican.va/archive/FRA0013/__P4S.HTM (CEC 1582)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "L’Esprit que Dieu donne chasse la lâcheté et donne la force.",
+   "apres": "Le mot traduit par “peur”, en grec *deilia*, désigne la timidité qui fait reculer, la lâcheté. L’Esprit que Dieu donne produit l’inverse : la force, l’amour et la maîtrise de soi. L’Église compte la force parmi les sept dons de l’Esprit Saint, ces dispositions qui rendent le croyant docile à ses impulsions (Catéchisme, n° 1830-1831). Celui qui craint de témoigner reçoit de Dieu le courage qu’il ne trouve pas en lui-même.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/1.htm (deilia, sōphronismos)",
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM (CEC 1830-1831)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "Le chrétien rend témoignage au Christ sans honte, avec la force de Dieu.",
+   "apres": "Rendre témoignage, c’est dire publiquement qui est le Seigneur, et ne pas renier un ami enchaîné à cause de lui. Le Catéchisme cite ce verset quand il traite du témoignage : le disciple n’a pas à rougir du Christ, et quand la foi doit être attestée, il la professe sans équivoque, comme Paul devant ses juges (n° 2471). Paul donne aussi le moyen de tenir : souffrir pour l’Évangile “par la force de Dieu”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM (CEC 2471)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Le salut vient d’un dessein gratuit de Dieu, voulu dans le Christ avant la création.",
+   "apres": "La grâce a été donnée “avant les temps éternels”, avant que le monde existe, et donc avant toute œuvre humaine. Le salut vient du “propre dessein” de Dieu, conçu dans son Fils. Le Catéchisme cite ce verset et le suivant pour parler de ce « dessein bienveillant » : Dieu veut de toute éternité communiquer aux hommes la gloire de sa vie bienheureuse en faisant d’eux ses fils adoptifs (n° 257). Ce dessein s’est manifesté à la venue du Christ (2 Timothée 1:10).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM (CEC 257, qui cite 2 Tm 1, 9-10)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:10",
+   "action": "supprimer",
+   "idee": "Le Christ a détruit la mort.",
+   "apres": "",
+   "raison": "Les versets 9 et 10 forment une seule phrase : la manifestation du dessein de Dieu est dite sous le verset 9, et la victoire du Christ sur la mort est portée par la note d’Hébreux 2:14, qui la dit avec plus de précision.",
+   "sources": []
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "La foi est d’abord un attachement personnel à Dieu, en qui l’on se confie.",
+   "apres": "Paul écrit : “je sais en qui j’ai mis ma foi”. Sa foi s’attache à une personne. Le verbe grec est au parfait, *pepisteuka* : une confiance donnée autrefois, qui dure encore. Le Catéchisme le dit de toute foi : elle « est d’abord une adhésion personnelle de l’homme à Dieu » (n° 150). Celui qui croit se remet à quelqu’un. Paul a confié à Dieu sa vie, son “dépôt”, et il sait que Dieu le gardera jusqu’au jour du retour du Seigneur.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/1.htm (pepisteuka, parfait)",
+    "https://www.vatican.va/archive/FRA0013/__PX.HTM (CEC 150)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "L’Église garde fidèlement la foi reçue des apôtres grâce à l’Esprit Saint qui habite en elle.",
+   "apres": "Timothée doit garder le “bon dépôt”, la foi reçue des apôtres, et il ne le garde pas seul : la garde se fait “par l’Esprit Saint qui habite en nous”. Jésus l’avait promis : l’Esprit de vérité “vous conduira dans la vérité tout entière” (Jean 16:13). Le Catéchisme cite ce verset pour dire que ce dépôt de la foi, contenu dans la Tradition et dans l’Écriture, a été confié à toute l’Église (n° 84). Sa fidélité tient à l’Esprit qui habite les croyants.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM (CEC 84, qui cite 2 Tm 1, 12-14)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "1:18",
+   "action": "reecrire",
+   "idee": "L’Église prie pour les défunts, et Paul en donne peut-être déjà l’exemple.",
+   "apres": "Paul prie pour qu’Onésiphore trouve miséricorde “en ce jour-là”, le jour du jugement. La lettre salue sa maison sans jamais le saluer lui (2 Timothée 4:19), et l’on peut en conclure qu’il était déjà mort : Paul prierait ici pour un défunt. L’Église le fait depuis ses origines. Le Catéchisme fonde cette prière sur l’Écriture, avec le sacrifice offert par Judas Maccabée “afin qu’ils soient délivrés de leur péché” (2 Maccabées 12:46), et recommande pour les morts surtout l’Eucharistie (n° 1032).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM (CEC 1032)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "La Tradition : l’Évangile reçu des apôtres se transmet de génération en génération par des témoins.",
+   "apres": "Quatre générations tiennent dans ce verset : Paul, Timothée, des hommes sûrs, puis d’autres encore. L’Évangile passe de bouche en bouche, confié à des témoins qui en répondent. Le Catéchisme appelle Tradition cette transmission vivante : les apôtres ont transmis par leur prédication ce qu’ils avaient reçu du Christ (n° 76), et cet enseignement passe de génération en génération (n° 78). Ce que l’Église enseigne aujourd’hui lui vient par cette chaîne de témoins.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PL.HTM (CEC 76-78)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:8",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité est un vivant, en qui s’accomplissent les promesses faites à David.",
+   "apres": "“Ressuscité” traduit un participe parfait grec, *egēgermenon* : Jésus a été relevé d’entre les morts et il demeure vivant. Se souvenir de lui, c’est se tourner vers quelqu’un qui vit aujourd’hui, car “le Christ, ressuscité des morts, ne meurt plus” (Romains 6:9). Le verset joint à la Résurrection la naissance dans la lignée de David : en Jésus, Dieu accomplit la promesse faite au roi. Paul appelle ces deux traits “mon Évangile”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/2.htm (egēgermenon, participe parfait)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:9",
+   "action": "reecrire",
+   "idee": "La parole de Dieu garde sa liberté et sa force même quand ses messagers sont enchaînés.",
+   "apres": "Paul est enchaîné comme un malfaiteur, et la parole qu’il annonce reste libre. Sa force vient de Dieu, qui l’a dit par Isaïe : “ma parole, sortie de ma bouche, ne me revient pas sans effet” (Isaïe 55:11). Paul l’a constaté pendant une autre captivité : “ce qui m’est arrivé a plutôt fait progresser l’Évangile” (Philippiens 1:12). Dieu reste maître de sa parole quand ses témoins sont réduits au silence.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/2.htm (dedetai)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:10",
+   "action": "supprimer",
+   "idee": "Paul souffre pour le salut des élus.",
+   "apres": "",
+   "raison": "La participation du disciple aux souffrances du Christ pour le salut des autres est portée par la note de Colossiens 1:24, qui la dit plus pleinement.",
+   "sources": []
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "La mort du chrétien achève le « mourir avec le Christ » commencé au baptême.",
+   "apres": "“Si nous sommes morts avec lui” : le verbe grec, *synapethanomen*, est à un temps du passé, il désigne une mort déjà vécue, celle du baptême. Le Catéchisme cite ce verset pour dire ce que devient alors la mort du corps : « Grâce au Christ, la mort chrétienne a un sens positif ». Le baptisé est déjà mort avec le Christ dans le sacrement, et s’il meurt dans la grâce, sa mort physique achève cette union (n° 1010). Elle ouvre sur la promesse : “avec lui nous vivrons”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/2.htm (synapethanomen, aoriste)",
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1010, qui cite 2 Tm 2, 11)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:13",
+   "action": "reecrire",
+   "idee": "La fidélité de Dieu ne dépend pas de la nôtre, car elle tient à ce qu’il est.",
+   "apres": "Paul vient d’écrire : “si nous le renions, lui aussi nous reniera” (2 Timothée 2:12). Ici, il parle d’une autre faute. Renier, en grec *arneomai*, c’est refuser le Christ ; être infidèle, *apisteō*, c’est manquer de foi, faiblir. Même alors, le Seigneur “reste fidèle”, parce que manquer à sa parole serait se renier lui-même. Sa fidélité ne se règle pas sur la nôtre : elle tient à ce qu’il est.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/2.htm (arnēsometha, apistoumen, arnēsasthai)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:15",
+   "action": "reecrire",
+   "idee": "La parole de vérité s’enseigne droite, sans être pliée aux idées de celui qui l’enseigne.",
+   "apres": "“Qui dispense avec droiture” : le verbe grec *orthotomeō* veut dire « couper droit », comme on trace un chemin sans dévier. Celui qui enseigne la parole de vérité la suit dans sa ligne propre, sans la plier à ses idées ni en garder seulement ce qui lui plaît. L’Église demande de lire chaque passage en tenant compte de toute l’Écriture, de la Tradition vivante et de l’accord des vérités de la foi entre elles (Catéchisme, n° 112-114).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3718.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "Le baptisé est déjà ressuscité avec le Christ, et il attend la résurrection de son corps au dernier jour.",
+   "apres": "Dire que la résurrection a déjà eu lieu, c’est retirer au corps son avenir. L’Église tient ensemble deux vérités : le Christ nous ressuscitera « au dernier jour », et pourtant, d’une certaine façon, le baptisé est déjà ressuscité avec lui (Catéchisme, n° 1002). L’erreur d’Hyménée et de Philète gardait le « déjà » et supprimait le « pas encore ». Le Credo professe la résurrection de la chair : le corps lui-même attend la vie que le Christ ressuscité lui promet.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 1002)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:19",
+   "action": "reecrire",
+   "idee": "L’Église repose sur le choix de Dieu, qui connaît les siens, et sur l’appel à la sainteté.",
+   "apres": "Le fondement posé par Dieu porte deux inscriptions. La première reprend la version grecque de Nombres 16:5, au moment où Coré se révolte contre Moïse : Dieu y montre qu’il connaît ceux qui sont à lui. La seconde demande à ceux qui invoquent son nom de s’éloigner du mal. L’Église tient sur ces deux paroles, le choix de Dieu et la sainteté qu’il demande en réponse. Les égarements d’Hyménée et de Philète ne l’ébranlent pas.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/sep/numbers/16.htm (Nombres 16:5 selon la Septante, trad. Brenton : « God has visited and known those that are his »)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:20",
+   "action": "reecrire",
+   "idee": "L’Église est sainte et compte pourtant des pécheurs : elle est toujours appelée à se purifier.",
+   "apres": "Paul appelle ailleurs l’Église “la maison de Dieu” (1 Timothée 3:15). Dans cette grande maison se côtoient des vases d’or et des vases de terre, des usages nobles et des usages vils. Elle rassemble des saints et des pécheurs, et le concile Vatican II la dit « à la fois sainte et appelée à se purifier » (Lumen gentium, n° 8 ; Catéchisme, n° 827). Le verset suivant ouvre une issue : celui qui se purifie devient “un vase noble” (2 Timothée 2:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 827, citant LG 8)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:22",
+   "action": "supprimer",
+   "idee": "Fuir les passions de la jeunesse et rechercher la vertu.",
+   "apres": "",
+   "raison": "Conseil moral général (fuir les passions, rechercher la justice et la paix), qui conviendrait sous bien d’autres versets : le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "2:25",
+   "action": "reecrire",
+   "idee": "La conversion est un don de Dieu, première œuvre de sa grâce.",
+   "apres": "Paul écrit : “peut-être Dieu leur donnera-t-il de se convertir”. La conversion, en grec *metanoia*, est donnée par Dieu. Le serviteur du Seigneur instruit avec douceur ; Dieu seul retourne le cœur. Le Catéchisme le dit : « La première œuvre de la grâce de l’Esprit Saint est la conversion » (n° 1989). Celui qui reprend un frère sème et prie, et il laisse à Dieu l’heure de la conversion.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/2.htm (metanoian, dōē)",
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM (CEC 1989)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Les « derniers jours » sont le temps de l’Église, déjà commencé.",
+   "apres": "Pour le Nouveau Testament, les “derniers jours” ont commencé. Pierre l’annonce à la Pentecôte : “Dans les derniers jours, dit Dieu, je répandrai de mon Esprit” (Actes 2:17). Le Catéchisme le dit aussi : depuis l’Ascension, nous vivons déjà la « dernière heure » (n° 670). Les temps difficiles que Paul annonce appartiennent donc à toute l’histoire de l’Église, celle de Timothée comme la nôtre.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 670)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "3:8",
+   "action": "supprimer",
+   "idee": "Jannès et Jambrès, figures des faux maîtres.",
+   "apres": "",
+   "raison": "Les noms des magiciens de Pharaon relèvent de la tradition juive et de l’histoire : le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "La persécution accompagne ceux qui suivent le Christ.",
+   "apres": "Paul en fait une règle : “tous” ceux qui veulent vivre avec piété “dans le Christ Jésus” seront persécutés. Jésus l’avait annoncé : “S’ils m’ont persécuté, ils vous persécuteront, vous aussi” (Jean 15:20). Le disciple partage le sort de son maître. Le Catéchisme reprend saint Augustin : « l’Église avance dans son pèlerinage à travers les persécutions du monde et les consolations de Dieu » (n° 769).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 769, citant Augustin, Cité de Dieu 18, 51)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "3:14",
+   "action": "supprimer",
+   "idee": "Demeurer dans l’enseignement reçu des apôtres.",
+   "apres": "",
+   "raison": "La fidélité à l’enseignement reçu des apôtres est portée par les notes de 2 Timothée 2:2 (la Tradition) et 2 Timothée 1:14 (le dépôt gardé par l’Esprit).",
+   "sources": []
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "3:15",
+   "action": "reecrire",
+   "idee": "L’Ancien Testament, lu à la lumière du Christ, conduit au salut.",
+   "apres": "Les Écritures que Timothée connaît depuis sa petite enfance sont celles d’Israël, que lui a transmises sa mère, une croyante juive (Actes 16:1). Paul affirme que ces livres donnent la sagesse qui mène au salut, “par la foi qui est dans le Christ Jésus”. L’Église tient qu’ils sont divinement inspirés et « conservent une valeur permanente » (Catéchisme, n° 121), et les chrétiens les lisent à la lumière du Christ mort et ressuscité (n° 129).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (CEC 121, 129)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "Dieu est l’auteur de l’Écriture, qu’il a inspirée.",
+   "apres": "“Inspirée de Dieu” traduit un seul mot grec, *theopneustos*, « soufflé par Dieu ». L’Église en tire que Dieu est l’auteur de l’Écriture : il a choisi des hommes qui ont écrit en vrais auteurs, et leurs affirmations sont tenues pour celles de l’Esprit Saint (Catéchisme, n° 105-107). Les livres saints enseignent donc sans erreur « la vérité que Dieu a voulu voir consignée pour notre salut dans les Lettres sacrées » (n° 107).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/3.htm (theopneustos)",
+    "https://www.vatican.va/archive/FRA0013/__PQ.HTM (CEC 105-107)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:1",
+   "action": "reecrire",
+   "idee": "Le Christ jugera les vivants et les morts, par droit de Rédempteur.",
+   "apres": "Paul prend à témoin “le Christ Jésus, qui va juger les vivants et les morts”, la formule même du Credo. Le Catéchisme cite ce verset et dit d’où vient ce pouvoir : « Le plein droit de juger définitivement les œuvres et les cœurs des hommes appartient à Lui en tant que Rédempteur du monde » (n° 679). Celui qui jugera est celui qui a donné sa vie pour ceux qu’il juge.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 679, qui cite 2 Tm 4, 1)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "Annoncer la Parole est la première charge des évêques et des prêtres.",
+   "apres": "Paul confie à Timothée, qu’il a ordonné (2 Timothée 1:6), une charge qui ne connaît pas de saison : proclamer la Parole, que l’occasion soit favorable ou non. L’Église la place en tête du ministère. Les évêques, avec les prêtres, « ont pour première tâche d’annoncer l’Évangile de Dieu à tous les hommes » (Catéchisme, n° 888, citant le concile Vatican II, Presbyterorum ordinis, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 888, citant PO 4)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:3",
+   "action": "reecrire",
+   "idee": "La « saine doctrine » garde la foi en bonne santé, et le Magistère la sert sans la dominer.",
+   "apres": "“Saine” traduit le grec *hygiainō*, « être en bonne santé » : la doctrine des apôtres garde la foi en bonne santé, et les lettres à Timothée et à Tite y reviennent souvent (1 Timothée 1:10 ; Tite 2:1). Ceux dont parle Paul ont “l’oreille les démangeant” et se choisissent des maîtres à leur goût. L’Église, elle, reçoit sa doctrine : son Magistère « n’est pas au-dessus de la parole de Dieu, mais il la sert » (Catéchisme, n° 86).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/4.htm (hygiainousēs, knēthomenoi)",
+    "https://biblehub.com/interlinear/titus/1.htm (hygiainō)",
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM (CEC 86)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "Pour le chrétien, la mort est un départ vers le Christ, offert à Dieu.",
+   "apres": "Paul nomme sa mort prochaine d’un mot grec, *analysis*, « départ ». Dans une autre lettre, il en parlait comme d’un désir : “j’ai le désir de partir et d’être avec le Christ” (Philippiens 1:23). Le Catéchisme cite cette parole : dans la mort, Dieu appelle l’homme vers lui, et le chrétien peut faire de sa mort un acte d’obéissance et d’amour envers le Père (n° 1011). Paul s’y prépare comme à une offrande versée devant Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/4.htm (spendomai, analyseōs)",
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1011, citant Ph 1, 23)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "La foi est un don qui se garde jusqu’au bout, par la persévérance.",
+   "apres": "Le dernier verbe, *tetērēka*, « j’ai gardé », est au parfait grec : Paul a gardé la foi, et elle reste gardée au moment où il écrit. La foi est un don qui peut se perdre, et Paul avait averti Timothée que quelques-uns y avaient “fait naufrage” (1 Timothée 1:19). Le Catéchisme en tire que, pour persévérer jusqu’à la fin, il faut nourrir la foi de la Parole de Dieu et demander au Seigneur de l’augmenter (n° 162).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/4.htm (tetērēka, parfait)",
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 162, qui cite 1 Tm 1, 18-19)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:8",
+   "action": "reecrire",
+   "idee": "La vie éternelle est une vraie récompense, et ce que Dieu couronne, ce sont ses propres dons.",
+   "apres": "Paul attend une “couronne de justice” des mains du “juste Juge” : la vie éternelle est une vraie récompense. Elle reste une grâce, car le bien qu’elle récompense venait déjà de Dieu. La liturgie le chante dans la préface des saints, que le Catéchisme place en tête de son article sur le mérite : « lorsque tu couronnes leurs mérites, tu couronnes tes propres dons » (n° 2006). La promesse vaut pour “tous ceux qui auront aimé sa manifestation”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (citation de la préface des saints en tête de l’article, CEC 2006-2011)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:10",
+   "action": "reecrire",
+   "idee": "Ce que le cœur aime décide de la fidélité : la venue du Christ ou le monde qui passe.",
+   "apres": "Paul emploie deux fois le même verbe, *agapaō*, « aimer ». La couronne attend ceux qui “auront aimé sa manifestation” (2 Timothée 4:8) ; Démas est parti “par amour du monde présent”. Tout se joue dans ce que le cœur aime. Jean le disait : “Si quelqu’un aime le monde, l’amour du Père n’est pas en lui” (1 Jean 2:15). Démas avait été compagnon de travail de Paul (Philémon 1:24) : son abandon a commencé par un amour qui s’est déplacé.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/4.htm (ēgapēkosi v. 8, agapēsas v. 10)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:11",
+   "action": "supprimer",
+   "idee": "Marc, utile au ministère.",
+   "apres": "",
+   "raison": "Renseignement d’histoire (la réconciliation de Paul avec Marc, la tradition sur l’évangéliste) sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:16",
+   "action": "reecrire",
+   "idee": "Le chrétien pardonne et intercède pour ceux qui l’ont blessé, à la suite du Christ.",
+   "apres": "“Que cela ne leur soit pas imputé” : abandonné de tous, Paul prie pour ceux qui l’ont laissé seul, comme Étienne lapidé avait prié pour ses bourreaux, “Seigneur, ne leur compte pas ce péché” (Actes 7:60), à la suite de Jésus en croix (Luc 23:34). Le Catéchisme décrit ce chemin du pardon : le cœur qui s’offre à l’Esprit Saint « retourne la blessure en compassion et purifie la mémoire en transformant l’offense en intercession » (n° 2843).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/4.htm (logistheiē)",
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM (CEC 2843)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:17",
+   "action": "supprimer",
+   "idee": "Le Seigneur a assisté Paul et l’a délivré.",
+   "apres": "",
+   "raison": "La délivrance que Paul attend du Seigneur est portée par la note du verset suivant (2 Timothée 4:18) ; l’image du lion n’ajoute pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:18",
+   "action": "reecrire",
+   "idee": "La dernière demande du Notre Père : être délivré du Mauvais.",
+   "apres": "Paul reprend les mots de la dernière demande du Notre Père : “délivre-nous du Mal” (Matthieu 6:13). Le grec a dans les deux cas le même verbe, *rhyomai*, « délivrer », et le même mot, *ponēros*, « mauvais ». Le Catéchisme explique que dans cette demande « le Mal n’est pas une abstraction, mais il désigne une personne, Satan, le Mauvais » (n° 2851). Paul sait sa mort proche : ce qu’il attend du Seigneur, c’est d’être gardé du Mauvais jusqu’au “royaume céleste”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/2_timothy/4.htm (rhysetai, ponērou)",
+    "https://www.vatican.va/archive/FRA0013/__PA7.HTM (CEC 2851)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:21",
+   "action": "reecrire",
+   "idee": "L’Église de Rome est reliée aux apôtres par la succession de ses évêques, dont le premier fut Lin.",
+   "apres": "Parmi ceux qui saluent Timothée se trouve Linus. Saint Irénée de Lyon, vers 180, écrit qu’après avoir fondé l’Église de Rome, les apôtres confièrent la charge d’évêque à Lin, celui dont Paul fait mention dans les lettres à Timothée (Contre les hérésies, III, 3, 3). Irénée dresse ensuite la liste des évêques de Rome jusqu’à son temps : par cette succession, l’enseignement des apôtres est parvenu jusqu’à lui.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103303.htm (Irénée, Contre les hérésies III, 3, 3)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "L’espérance repose sur la véracité de Dieu, qui ne ment pas.",
+   "apres": "“Le Dieu qui ne ment pas” traduit un seul mot grec, *apseudēs*, « sans mensonge ». Une promesse vaut ce que vaut celui qui la fait, et la lettre aux Hébreux le dit aussi : il est “impossible que Dieu mente” (Hébreux 6:18). Le Catéchisme le confesse : « Dieu est la Vérité même, ses paroles ne peuvent tromper » (n° 215). L’espérance de la vie éternelle repose sur cette parole donnée “avant les temps éternels”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/1.htm (apseudēs)",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 215)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Les apôtres ont institué des ministres pour continuer leur mission.",
+   "apres": "Paul charge Tite d’établir des “presbytres” dans chaque ville. Le mot grec *presbyteros*, « ancien », a donné notre mot « prêtre ». Le Catéchisme cite ce verset parmi ceux qui montrent l’ordination à l’œuvre dans l’Église des apôtres (n° 1590). Les apôtres ont institué des hommes pour poursuivre leur œuvre, et ils ont pris des dispositions pour que d’autres hommes éprouvés reprennent ce ministère après eux, comme en témoigne saint Clément de Rome (n° 861).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/1.htm (presbyterous)",
+    "https://www.vatican.va/archive/FRA0013/__P4T.HTM (CEC 1590)",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 861, citant LG 20 et Clément de Rome)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "1:6",
+   "action": "supprimer",
+   "idee": "Le presbytre, mari d’une seule femme.",
+   "apres": "",
+   "raison": "Le célibat des prêtres et l’ordination d’hommes mariés relèvent de la discipline, et la question est déjà traitée sous 1 Timothée 3:2 : le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "Le ministre est l’intendant des biens de Dieu, et le Christ agit par lui.",
+   "apres": "L’évêque est “intendant de Dieu” : le grec *oikonomos* désigne celui qui gère une maison qui n’est pas la sienne. Paul se range de même parmi les “intendants des mystères de Dieu” (1 Corinthiens 4:1). Ce que le ministre donne, la Parole et les sacrements, appartient au Christ, et Paul exige de lui une vie irréprochable. Son indignité n’arrête pourtant pas la grâce : le Catéchisme cite saint Augustin, pour qui elle traverse le ministre comme la lumière, sans se souiller (n° 1584).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/1.htm (oikonomon)",
+    "https://www.vatican.va/archive/FRA0013/__P4S.HTM (CEC 1584)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "1:9",
+   "action": "supprimer",
+   "idee": "La saine doctrine.",
+   "apres": "",
+   "raison": "L’idée de la saine doctrine est portée par la note de 2 Timothée 4:3, et celle du dépôt de la foi par 1 Timothée 6:20 et 2 Timothée 1:14.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "1:12",
+   "action": "supprimer",
+   "idee": "Paul cite un poète crétois.",
+   "apres": "",
+   "raison": "Citation d’un poète païen sur les Crétois : le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "Rien de ce que Dieu a créé n’est impur en soi : l’impureté vient du cœur.",
+   "apres": "Paul répond à des maîtres attachés à des “préceptes d’hommes” sur le pur et l’impur (Tite 1:14). La souillure, dit-il, atteint “leur intelligence même et leur conscience” : elle se joue dans le cœur, et les choses elles-mêmes sont pures. Jésus l’avait enseigné en disant que ce qui entre dans l’homme ne le souille pas, et Marc commente : “Ainsi il déclarait purs tous les aliments” (Marc 7:19). Le Catéchisme voit là Jésus interpréter la Loi avec une autorité divine (n° 582).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/1.htm (kathara, syneidēsis)",
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM (CEC 582)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "1:16",
+   "action": "supprimer",
+   "idee": "Une foi démentie par les actes.",
+   "apres": "",
+   "raison": "La foi sans les œuvres est portée par les notes de Jacques 2:17 et de Jacques 2:25 (note fixée), qui citent le Catéchisme, n° 1815.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "2:3",
+   "action": "supprimer",
+   "idee": "La mission des femmes âgées.",
+   "apres": "",
+   "raison": "Conseil de vie familiale ; la Journée mondiale des grands-parents n’est pas un point de foi : le verset ne porte pas de point de doctrine propre.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "2:5",
+   "action": "supprimer",
+   "idee": "Les jeunes épouses et le témoignage.",
+   "apres": "",
+   "raison": "La soumission mutuelle des époux, à la lumière de leur égale dignité, est portée par la note d’Éphésiens 5:21.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "2:7",
+   "action": "supprimer",
+   "idee": "Être un modèle.",
+   "apres": "",
+   "raison": "L’exemplarité de celui qui enseigne est un conseil général, qui conviendrait sous bien d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "2:9",
+   "action": "supprimer",
+   "idee": "Les esclaves et l’Évangile.",
+   "apres": "",
+   "raison": "L’enseignement de l’Église sur l’esclavage est porté par la note de Philémon 1:16, verset que cite le Catéchisme (n° 2414).",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "À Noël, la grâce de Dieu s’est rendue visible dans le Christ, pour le salut de tous.",
+   "apres": "“Elle s’est manifestée” traduit le grec *epephanē*, le verbe d’où vient le mot « épiphanie » : la grâce de Dieu est apparue dans un enfant. L’Église lit ce passage à la messe de la nuit de Noël. Cette grâce est “source de salut”, en grec *sōtērios*, et elle l’est “pour tous les hommes” : Dieu l’offre à tous, lui “qui veut que tous les hommes soient sauvés” (1 Timothée 2:4).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/2.htm (epephanē, sōtērios)",
+    "https://lavaur.catholique.fr/wp-content/uploads/sites/3/2024/12/LECTURES_2024-12-24.pdf (messe de la nuit de Noël : Tite 2, 11-14)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "2:12",
+   "action": "reecrire",
+   "idee": "La grâce éduque : elle forme l’homme dans la durée.",
+   "apres": "Le verbe *paideuō*, traduit par “éduque”, est celui de l’éducation des enfants, avec ce qu’elle demande de patience et de correction. La grâce pardonne, et elle forme aussi : elle apprend à refuser l’impiété, puis à vivre “avec mesure, justice et piété” dans le monde présent. Le Catéchisme dit que la grâce est le secours gratuit que Dieu donne pour répondre à son appel et devenir ses enfants (n° 1996). Ce secours agit dans la durée, comme une éducation.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/2.htm (paideuousa, « developing through discipline »)",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 1996)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "2:13",
+   "action": "reecrire",
+   "idee": "L’Église attend le retour de Jésus Christ, qui est Dieu.",
+   "apres": "Le grec ne met qu’un seul article devant “grand Dieu” et “Sauveur”, ce qui rattache les deux titres à une même personne, Jésus Christ : Paul l’appelle “notre grand Dieu”. La “bienheureuse espérance” est son retour dans la gloire. La messe reprend ces mots chaque jour : dans la prière latine qui suit le Notre Père, *expectantes beatam spem*, l’Église attend la bienheureuse espérance et la venue de son Sauveur, Jésus Christ.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/2.htm (un seul article tou devant megalou Theou kai Sōtēros)",
+    "https://en.wikipedia.org/wiki/Embolism_(liturgy) (texte latin de l’embolisme du Missel de 1969)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "En se donnant sur la croix, le Christ s’est acquis un peuple qui lui appartient, l’Église.",
+   "apres": "“Son trésor particulier” traduit le grec *periousios*, le mot de la version grecque de l’Exode pour Israël : “vous serez pour moi un trésor particulier parmi tous les peuples” (Exode 19:5). Au Sinaï, Dieu s’attachait un peuple par l’Alliance. Ici, le Christ s’acquiert le sien en se donnant lui-même : il le rachète et le purifie. L’Église est ce peuple, né de la Croix et “ardent aux belles œuvres”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4041.htm (periousios, Septante d’Ex 19, 5 pour segullah)",
+    "https://biblehub.com/interlinear/titus/2.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "3:1",
+   "action": "supprimer",
+   "idee": "La soumission aux autorités.",
+   "apres": "",
+   "raison": "Le devoir envers les autorités légitimes est porté par la note de Romains 13:1.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "La médisance blesse injustement la réputation, même quand elle dit vrai.",
+   "apres": "“Ne dire du mal de personne” : le grec dit *blasphēmein*, le verbe qui, tourné vers Dieu, a donné « blasphème ». Paul l’applique au prochain. Le Catéchisme nomme médisance la faute de « celui qui, sans raison objectivement valable, dévoile à des personnes qui l’ignorent les défauts et les fautes d’autrui » (n° 2477). Une parole vraie peut donc pécher contre la justice, quand elle détruit sans raison la réputation d’un autre.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/3.htm (blasphēmein)",
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM (CEC 2477)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "Nous aussi, nous étions égarés.",
+   "apres": "",
+   "raison": "Le contraste entre la vie d’avant et le salut reçu est porté par la note de Tite 3:5, qui suit.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "3:4",
+   "action": "reecrire",
+   "idee": "À Noël, Dieu a montré son amour pour les hommes.",
+   "apres": "“Son amour pour les hommes” traduit le grec *philanthrōpia*, d’où vient notre mot « philanthropie ». Cette bonté de Dieu s’est manifestée : elle a pris un visage dans le Christ, et l’Église lit ce passage à la messe de l’aurore de Noël. Le Catéchisme dit que le Verbe s’est fait chair pour que nous connaissions l’amour de Dieu (n° 458). L’enfant de Bethléem montre que Dieu aime l’homme.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/3.htm (philanthrōpia, epephanē)",
+    "https://paris.fraternites-jerusalem.org/wp-content/uploads/sites/2/2024/12/2024_12_25_Noel-Aurore-C-v-f.pdf (messe de l’aurore : Tite 3, 4-7)",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (CEC 458)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Le baptême est une nouvelle naissance, donnée par miséricorde.",
+   "apres": "“Le bain de la nouvelle naissance” traduit deux mots grecs : *loutron*, « bain », et *palingenesia*, « naissance à nouveau ». Paul nomme ainsi le baptême, et le Catéchisme reprend l’expression : il est « le bain de la régénération et de la rénovation en l’Esprit Saint » (n° 1215). Il accomplit la parole de Jésus : “naître de l’eau et de l’Esprit” (Jean 3:5). Cette naissance est donnée “selon sa miséricorde”, avant toute œuvre de notre part.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/3.htm (loutrou, palingenesias)",
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM (CEC 1215, qui cite Tt 3, 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "3:6",
+   "action": "supprimer",
+   "idee": "L’Esprit répandu en abondance.",
+   "apres": "",
+   "raison": "L’effusion de l’Esprit est portée par la note de Romains 5:5 (note fixée), et le don de l’Esprit au baptême par celle de Tite 3:5.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "3:7",
+   "action": "reecrire",
+   "idee": "Justifiés par la grâce, les baptisés deviennent héritiers de la vie éternelle.",
+   "apres": "La grâce fait de nous des fils, et des fils sont “héritiers”. Paul le dit ailleurs : “Enfants, et donc héritiers : héritiers de Dieu, cohéritiers du Christ” (Romains 8:17). Le Catéchisme décrit la justification comme l’œuvre d’une grâce qui fait de nous des fils adoptifs, participants de la vie éternelle (n° 1996). L’héritage reste “selon l’espérance” : il est promis et assuré, et il n’est pas encore possédé.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/titus/3.htm (klēronomoi)",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 1996)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "3:8",
+   "action": "supprimer",
+   "idee": "Les belles œuvres, fruit de la foi.",
+   "apres": "",
+   "raison": "Les œuvres comme fruit de la grâce, et leur récompense, sont portées par la note de 2 Timothée 4:8.",
+   "sources": []
+  },
+  {
+   "livre": "tite",
+   "ref": "3:10",
+   "action": "reecrire",
+   "idee": "L’hérésie est le choix d’une opinion propre contre une vérité de la foi.",
+   "apres": "Le grec dit *hairetikos*, d’où vient « hérétique ». Le mot dérive d’un verbe qui veut dire « choisir » : l’hérétique se choisit une opinion à lui et rompt la communion pour elle. Le Catéchisme définit l’hérésie comme « la négation obstinée, après la réception du baptême, d’une vérité qui doit être crue de foi divine et catholique » (n° 2089). Paul demande deux avertissements : la sanction ne vient qu’après l’appel à revenir.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/141.htm (hairetikos, de haireomai, « choisir »)",
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM (CEC 2089)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "tite",
+   "ref": "3:14",
+   "action": "supprimer",
+   "idee": "Les œuvres de miséricorde.",
+   "apres": "",
+   "raison": "Le secours aux besoins urgents est une exhortation générale, qui conviendrait sous bien d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:2",
+   "action": "supprimer",
+   "idee": "L’Église qui se réunit dans une maison.",
+   "apres": "",
+   "raison": "La famille comme Église domestique est portée par la note de 2 Timothée 1:5 ; la réunion dans une maison est un fait d’histoire.",
+   "sources": []
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:3",
+   "action": "supprimer",
+   "idee": "Grâce et paix.",
+   "apres": "",
+   "raison": "Salutation commune à toutes les lettres de Paul : la note conviendrait sous des dizaines de versets.",
+   "sources": []
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:4",
+   "action": "supprimer",
+   "idee": "Paul fait mémoire de Philémon dans ses prières.",
+   "apres": "",
+   "raison": "L’intercession et l’action de grâce pour un frère sont portées par la note de Colossiens 4:12 (note fixée).",
+   "sources": []
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "La foi est une communion : un trésor qui grandit en étant partagé.",
+   "apres": "“Ta communion dans la foi” traduit le grec *koinōnia*, « mise en commun », « participation ». La foi de Philémon ne lui appartient pas seul : il la partage avec toute l’Église, et Paul prie pour qu’elle devienne “agissante”. Le Catéchisme le dit de la foi de tous : « La foi des fidèles est la foi de l’Église reçue des apôtres, trésor de vie qui s’enrichit en étant partagé » (n° 949).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/philemon/1.htm (koinōnia)",
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM (CEC 949)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Dans l’Église, l’autorité s’exerce comme un service, au nom de l’amour.",
+   "apres": "Paul a autorité pour commander, et il choisit de prier “au nom de l’amour”. Il suit la règle que Jésus avait donnée aux Douze : “celui qui commande, comme celui qui sert” (Luc 22:26). L’autorité de l’apôtre reste entière ; elle s’exerce comme un service et cherche l’adhésion libre de Philémon.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:10",
+   "action": "supprimer",
+   "idee": "Paul, père d’Onésime dans la foi.",
+   "apres": "",
+   "raison": "La paternité spirituelle de celui qui engendre à la foi par l’Évangile est portée par la note de 1 Corinthiens 4:15.",
+   "sources": []
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:11",
+   "action": "reecrire",
+   "idee": "La grâce transforme une vie et rend à chacun sa vocation.",
+   "apres": "Onésime, en grec *Onēsimos*, veut dire « utile ». Paul joue sur ce nom : l’esclave autrefois *achrēstos*, « inutile », est devenu *euchrēstos*, « bien utile ». La rencontre du Christ, auprès de Paul en prison, a fait de lui ce que son nom annonçait. Paul l’écrit ailleurs : “Si donc quelqu’un est dans le Christ, il est une création nouvelle” (2 Corinthiens 5:17).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3682.htm",
+    "https://biblehub.com/interlinear/philemon/1.htm (achrēston, euchrēston)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:12",
+   "action": "supprimer",
+   "idee": "Onésime, le cœur de Paul.",
+   "apres": "",
+   "raison": "Le mot *splanchna* dit l’affection de Paul : le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "Le bien que Dieu aime est fait librement.",
+   "apres": "Paul pourrait obtenir ce qu’il veut ; il attend que le bienfait de Philémon soit “volontaire”, en grec *hekousion*, et non “forcé”, *kata anankēn*. Un acte bon vaut par la liberté de celui qui le fait. Le Catéchisme définit la liberté comme « le pouvoir, enraciné dans la raison et la volonté, d’agir ou de ne pas agir », et ajoute qu’elle atteint sa perfection quand elle est ordonnée à Dieu (n° 1731). “Dieu aime celui qui donne avec joie” (2 Corinthiens 9:7).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/philemon/1.htm (anankēn, hekousion)",
+    "https://www.vatican.va/archive/FRA0013/__P5H.HTM (CEC 1731)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "La providence de Dieu sait tirer un bien d’un mal.",
+   "apres": "Onésime a “été séparé” de son maître : le verbe grec est au passif, comme si un autre que l’esclave fugitif avait conduit les choses. Paul dit “peut-être”, sans prétendre lire le plan de Dieu. Il sait pourtant que Dieu tire le bien du mal, comme Joseph le disait à ses frères : “Le mal que vous aviez projeté de me faire, le dessein de Dieu l’a tourné en bien” (Genèse 50:20). Le Catéchisme cite cet exemple et rappelle que le mal ne devient pas un bien pour autant (n° 312).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/philemon/1.htm (echōristhē, aoriste passif)",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 312)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Dans le Christ, l’esclave est un frère, et l’Église condamne l’esclavage.",
+   "apres": "Paul demande à Philémon de recevoir Onésime “comme un frère bien-aimé”, “dans la chair comme dans le Seigneur” : la fraternité née du baptême atteint aussi la vie sociale. L’Église en a tiré la condamnation de l’esclavage. Le Catéchisme cite ce verset et range parmi les péchés contre le septième commandement les actes qui « conduisent à asservir des êtres humains, à méconnaître leur dignité personnelle », à les acheter ou à les vendre comme des marchandises (n° 2414).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM (CEC 2414, qui cite Phm 16)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:17",
+   "action": "supprimer",
+   "idee": "Accueille-le comme moi-même.",
+   "apres": "",
+   "raison": "Le geste de Paul qui se met à la place d’Onésime est porté par la note du verset suivant (Philémon 1:18).",
+   "sources": []
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:18",
+   "action": "reecrire",
+   "idee": "Le pardon a un prix : le Christ a pris sur lui la dette des pécheurs.",
+   "apres": "“Mets-le à mon compte” : le verbe grec *ellogaō* est un mot de comptable. Paul prend sur lui la dette d’Onésime pour qu’il soit reçu. Son geste fait penser à celui du Christ, qui a pris nos fautes sur lui : “Il a effacé l’acte rédigé contre nous” et l’a supprimé “en le clouant à la croix” (Colossiens 2:14). Le Catéchisme enseigne que, par son obéissance jusqu’à la mort, Jésus a réparé nos fautes et satisfait pour nous auprès du Père (n° 615).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/philemon/1.htm (elloga, « charge to the account »)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 615)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:22",
+   "action": "supprimer",
+   "idee": "Paul espère être rendu grâce aux prières.",
+   "apres": "",
+   "raison": "La confiance dans la prière d’intercession est une idée générale, qui conviendrait sous bien d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "philemon",
+   "ref": "1:25",
+   "action": "supprimer",
+   "idee": "La grâce du Seigneur avec votre esprit.",
+   "apres": "",
+   "raison": "Formule finale de bénédiction, commune aux lettres de Paul : la note conviendrait sous bien d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Dieu a tout dit dans son Fils : la Révélation est achevée en lui.",
+   "apres": "“Bien des fois et de bien des manières” traduit deux mots grecs, *polymerōs* et *polytropōs* : Dieu parlait par parties, à travers des prophètes successifs. Dans le Fils, il dit tout. Le Catéchisme cite saint Jean de la Croix, qui commente ce passage : en nous donnant son Fils, sa Parole unique, Dieu nous a tout dit d’un coup (n° 65). Ainsi « aucune nouvelle révélation publique n’est dès lors à attendre » avant le retour glorieux du Seigneur (n° 66).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/1.htm (polymerōs, polytropōs)",
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM (CEC 65-66)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:2",
+   "action": "supprimer",
+   "idee": "Par le Fils, Dieu a créé les mondes.",
+   "apres": "",
+   "raison": "La création par le Fils est portée par les notes de Jean 1:3 et de Colossiens 1:16, et la Parole définitive dite dans le Fils par la note d’Hébreux 1:1 (les versets 1 et 2 forment une seule phrase).",
+   "sources": []
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Le Fils est de même nature que le Père, dont il est le reflet parfait.",
+   "apres": "Deux images disent qui est le Fils. Il est le “rayonnement”, en grec *apaugasma*, l’éclat qui émane de la lumière. Il est l’“empreinte”, *charaktēr*, la représentation exacte de la “substance” de Dieu. Le Fils est le reflet parfait du Père et il en a la nature. Le concile de Nicée, en 325, l’a confessé de même substance que le Père, en grec *homoousios*, et le Credo le dit lumière née de la lumière.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/1.htm (apaugasma, charaktēr, hypostaseōs)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Le Fils est engendré éternellement par le Père : sa naissance n’a pas de commencement.",
+   "apres": "Le Psaume 2 faisait dire à Dieu, pour le roi d’Israël : “Tu es mon Fils ; aujourd’hui, je t’ai engendré” (Psaumes 2:7). Appliquée au Christ, la parole prend toute sa mesure. Saint Augustin remarque qu’en Dieu rien n’est passé ni à venir : tout est présent. Cet “aujourd’hui” est celui de l’éternité, où le Père engendre le Fils sans commencement. Aucun ange n’a reçu ce nom de Fils : les anges sont créés, le Fils est engendré.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1801002.htm (Augustin, Exposition sur le Psaume 2, 6)",
+    "https://biblehub.com/interlinear/hebrews/1.htm (sēmeron, gegennēka)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "Les anges adorent le Fils fait homme : l’adoration due à Dieu lui revient.",
+   "apres": "“Que tous les anges de Dieu l’adorent” : le verbe grec, *proskyneō*, « se prosterner », « adorer », est celui que Jésus emploie quand il réserve l’adoration à Dieu : “C’est le Seigneur, ton Dieu, que tu adoreras” (Matthieu 4:10). Les anges adorent pourtant le Premier-né qui entre dans le monde. Le Catéchisme cite ce verset : de l’Incarnation à l’Ascension, la vie du Christ est entourée de l’adoration et du service des anges (n° 333). L’Église le lit à la messe du jour de Noël.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/1.htm (proskynēsatōsan)",
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (CEC 333, qui cite He 1, 6)",
+    "https://www.vaticannews.va/fr/evangile-du-jour/2025/12/25.html (messe du jour de Noël : He 1, 1-6)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "Le Fils est appelé Dieu, et sa royauté est éternelle et juste.",
+   "apres": "Le Psaume 45, chant des noces d’un roi, s’adressait au souverain : “Ton trône, ô Dieu, subsiste pour toujours” (Psaumes 45:7). La lettre l’entend du Fils, à qui Dieu lui-même donne ainsi le nom de “Dieu”. Sa royauté ne passe pas : l’ange l’avait annoncé à Marie, “son règne n’aura pas de fin” (Luc 1:33), et le Credo le redit. Le sceptre de ce roi est celui de “la droiture” : son règne est celui de la justice.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/1.htm (v. 8, ho Theos)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité siège avec son humanité dans la gloire de Dieu.",
+   "apres": "“Assieds-toi à ma droite” : la lettre reprend un psaume royal (Psaumes 110:1), et le Credo dit du Christ qu’il est assis à la droite du Père. Le Catéchisme cite saint Jean Damascène : « Par droite du Père nous entendons la gloire et l’honneur de la divinité » (n° 663). Le Fils y siège désormais avec son corps, sa chair glorifiée. Aucun ange n’a reçu cette place : c’est un homme, Jésus, qui l’occupe.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (CEC 663)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "Les anges sont envoyés au service du salut des hommes.",
+   "apres": "Les anges sont des “esprits chargés d’un service”, en grec *leitourgika pneumata*, d’un mot qui a donné « liturgie ». Dieu les envoie pour ceux qui doivent hériter du salut. Le Catéchisme cite ce verset quand il fait du Christ le centre du monde des anges, messagers de son salut (n° 331). Il dit la vie humaine entourée de leur garde et de leur intercession, et cite saint Basile : « Chaque fidèle a à ses côtés un ange comme protecteur et pasteur pour le conduire à la vie » (n° 336).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/1.htm (leitourgika pneumata)",
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (CEC 331, 336)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "2:3",
+   "action": "supprimer",
+   "idee": "Le salut annoncé par le Seigneur, confirmé par les témoins.",
+   "apres": "",
+   "raison": "La transmission de l’Évangile par ceux qui l’ont reçu est portée par la note de 2 Timothée 2:2.",
+   "sources": []
+  },
+  {
+   "livre": "hebreux",
+   "ref": "2:6",
+   "action": "reecrire",
+   "idee": "La vocation de l’homme se révèle dans le Christ, l’homme accompli.",
+   "apres": "La lettre cite le Psaume 8 : l’homme, si petit, a reçu de Dieu gloire et pouvoir sur la création. Elle constate que tout ne lui est “pas encore” soumis (Hébreux 2:8), puis elle montre Jésus, en qui le psaume s’accomplit (Hébreux 2:9). Le concile Vatican II en a fait une clé : « c’est seulement dans le mystère du Verbe incarné que s’éclaire véritablement le mystère de l’homme » (Gaudium et spes, n° 22 ; Catéchisme, n° 359).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 359, citant GS 22)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "2:9",
+   "action": "reecrire",
+   "idee": "Jésus a vraiment connu la mort, pour tous.",
+   "apres": "“Il goûte la mort” : le grec *geuomai*, « goûter », dit une expérience faite soi-même. Jésus a éprouvé la mort, et “pour tous”. Le Catéchisme le dit : « La mort du Christ a été une vraie mort en tant qu’elle a mis fin à son existence humaine terrestre » (n° 627). Le psaume parlait d’un homme “de peu inférieur aux anges” : Jésus l’a été jusqu’à mourir, et c’est par cette mort qu’il est couronné de gloire.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/2.htm (geusētai)",
+    "https://www.vatican.va/archive/FRA0013/__P1M.HTM (CEC 627)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "Le Christ est le guide qui ouvre aux siens le chemin du salut, en passant par la souffrance.",
+   "apres": "Le Christ est appelé ici le “chef” du salut, en grec *archēgos* : celui qui marche en tête et ouvre la route aux autres. Le Nouveau Testament lui donne ce titre quatre fois, dont “le Prince de la vie” (Actes 3:15) et celui “qui est à l’origine de la foi” (Hébreux 12:2). Dieu l’a mené à son accomplissement “par des souffrances” : sa mission de Sauveur passe par la Passion, et les fils qu’il conduit à la gloire suivent la même route.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/747.htm (archēgos, quatre emplois)",
+    "https://biblehub.com/interlinear/hebrews/2.htm (teleiōsai)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "2:11",
+   "action": "ajouter",
+   "idee": "Par l’Incarnation, le Fils de Dieu fait des hommes ses frères.",
+   "apres": "Celui qui sanctifie, le Christ, et ceux qu’il sanctifie ont “une même origine”, et il n’a “pas honte de les appeler frères”. Le verset suivant cite le Psaume 22 : “J’annoncerai ton nom à mes frères” (Hébreux 2:12). Ressuscité, Jésus envoie Marie de Magdala vers ses disciples : “va trouver mes frères” (Jean 20:17). Le Fils unique devient ainsi “le premier-né d’une multitude de frères” (Romains 8:29).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/2.htm (adelphous, epaischynetai)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Le Fils prend notre chair pour mourir et, par sa mort, briser le pouvoir du diable sur la mort.",
+   "apres": "Pour mourir, il fallait une chair : le Fils de Dieu prend part au “sang” et à la “chair” des hommes afin de pouvoir passer par la mort. Le Catéchisme cite ce verset quand il parle de la descente du Christ aux enfers, le séjour des morts : par sa mort, il a « réduit à l’impuissance » le diable, et il a délivré ceux que la peur de la mort tenait esclaves (n° 635).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/2.htm (kekoinōnēken, katargēsē)",
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 635, qui cite He 2, 14-15)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "hebreux",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "Pour être grand prêtre miséricordieux, le Fils devait devenir semblable en tout à ses frères.",
+   "apres": "La lettre fonde le sacerdoce du Christ sur son Incarnation : il devait “devenir en tout semblable à ses frères” pour être “un grand prêtre miséricordieux et fidèle”. Un grand prêtre est pris “d’entre les hommes” pour les représenter devant Dieu (Hébreux 5:1). Jésus l’est en plénitude, et il expie les péchés du peuple, en grec *hilaskomai*. Le Catéchisme voit tout le sacerdoce de l’Ancienne Alliance s’accomplir en lui, l’« unique médiateur entre Dieu et les hommes » (n° 1544).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/2.htm (homoiōthēnai, eleēmōn, hilaskesthai)",
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM (CEC 1544)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ]
+}

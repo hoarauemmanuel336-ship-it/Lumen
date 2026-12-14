@@ -1,0 +1,786 @@
+{
+ "unite": 13,
+ "decisions": [
+  {
+   "livre": "judith",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "La vérité de l’Écriture se reçoit selon le genre littéraire de chaque livre ; Judith est un récit composé pour enseigner.",
+   "apres": "Le livre fait régner Nabuchodonosor sur les Assyriens, à Ninive. Or ce roi régnait à Babylone (2 Rois 24:1), et Ninive avait été détruite en 612 av. J.-C., avant son règne. Ces écarts signalent un récit composé pour enseigner, où ce roi rassemble en lui tous les ennemis d’Israël. Le concile Vatican II demande de lire chaque texte selon son genre littéraire, car la vérité ne s’exprime pas de la même façon dans un récit historique, une prophétie ou un poème (Dei Verbum, n° 12).",
+   "raison": "",
+   "sources": [
+    "https://bible.usccb.org/bible/judith/0",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "3:8",
+   "action": "reecrire",
+   "idee": "Exiger d’être adoré comme un dieu est l’idolâtrie du pouvoir, que les martyrs ont refusée.",
+   "apres": "Nabuchodonosor veut que tous les peuples l’invoquent “comme dieu”, et il fait détruire tous les dieux du pays pour rester seul adoré. Le Catéchisme compte l’État parmi les réalités que l’homme peut diviniser, et il nomme cela idolâtrie. Il rappelle aussi que « de nombreux martyrs sont morts pour ne pas adorer » la Bête de l’Apocalypse, le pouvoir qui se fait adorer, « en refusant même d’en simuler le culte » (n° 2113).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "5:17",
+   "action": "supprimer",
+   "idee": "Fidélité et bonheur d’Israël.",
+   "apres": "",
+   "raison": "Le lien entre fidélité et prospérité d’Israël convient à des dizaines de versets (Deutéronome, Juges) ; la note ne porte pas d’idée propre à ce verset, et l’histoire d’Achior a sa note en 14:10.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "4:13",
+   "action": "reecrire",
+   "idee": "Dieu voit la détresse de son peuple et entend son cri, comme au temps de l’Exode.",
+   "apres": "“Le Seigneur entendit leur voix et vit leur détresse” : ces mots rappellent ceux que Dieu adressait à Moïse au buisson ardent : “J’ai vu, oui, j’ai vu la misère de mon peuple en Égypte, et j’ai entendu le cri que lui arrachent ses oppresseurs” (Exode 3:7). Le Dieu qui a tiré Israël d’Égypte se penche maintenant sur Jérusalem en deuil. Il reste celui qui voit la détresse de son peuple et répond à son cri.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "6:18",
+   "action": "supprimer",
+   "idee": "Adorer Dieu d’abord.",
+   "apres": "",
+   "raison": "Se prosterner pour adorer avant de supplier se lit sous de nombreux versets ; l’adoration due à Dieu seul a sa note sous Esther 3:2, et le refus de diviniser le pouvoir sous Judith 3:8.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "7:30",
+   "action": "supprimer",
+   "idee": "L’espérance d’Ozias.",
+   "apres": "",
+   "raison": "La note reproche surtout à Ozias le délai fixé à Dieu, idée mieux portée par la parole de Judith en 8:12 ; l’espérance a sa note sous 1 Maccabées 2:61.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "8:1",
+   "action": "supprimer",
+   "idee": "Le nom de Judith.",
+   "apres": "",
+   "raison": "Verset de généalogie : le sens du nom ne porte pas à lui seul un point de foi ; l’idée que Dieu sauve par les faibles est portée par 9:11.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "8:6",
+   "action": "reecrire",
+   "idee": "La fête l’emporte sur le jeûne : la joie de la présence de Dieu suspend la pénitence.",
+   "apres": "Judith jeûne chaque jour, sauf aux sabbats, aux nouvelles lunes et aux fêtes : la joie de la fête suspend la pénitence. Jésus en donne la raison : “Les invités de la noce peuvent-ils jeûner pendant que l’époux est avec eux ?” (Marc 2:19). L’Église garde cette règle : l’abstinence du vendredi est levée quand ce jour tombe sur « l’un des jours marqués comme solennité » (Code de droit canonique, canon 1251).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/cod-iuris-canonici/fra/documents/cic_libro4_cann1249-1253_fr.html"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "8:8",
+   "action": "supprimer",
+   "idee": "La crainte de Dieu.",
+   "apres": "",
+   "raison": "La crainte de Dieu comme don de l’Esprit conviendrait sous des dizaines de versets ; elle revient dans le cantique (16:16), dont la note porte une autre idée.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "8:12",
+   "action": "reecrire",
+   "idee": "Fixer à Dieu un délai, c’est le tenter : mettre à l’épreuve sa bonté et sa puissance.",
+   "apres": "Les chefs ont donné cinq jours à Dieu pour agir. Judith appelle cela “mettre Dieu à l’épreuve”, et le Catéchisme le définit ainsi : « L’action de tenter Dieu consiste en une mise à l’épreuve, en parole ou en acte, de sa bonté et de sa toute-puissance » (n° 2119). Au désert, quand le tentateur lui propose de forcer Dieu à le sauver, Jésus répond : “Tu ne mettras pas le Seigneur, ton Dieu, à l’épreuve” (Matthieu 4:7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "8:14",
+   "action": "reecrire",
+   "idee": "Dieu demeure un mystère que l’esprit humain ne peut sonder.",
+   "apres": "Judith raisonne du plus petit au plus grand : l’homme ne peut sonder le cœur d’un autre homme, il peut encore moins scruter les pensées de Dieu. Le Catéchisme le dit de Dieu même quand il se fait connaître : « Dieu, en se révélant, demeure mystère ineffable » (n° 230), c’est-à-dire au-delà de toute parole. Il cite saint Augustin : « Si tu Le comprenais, ce ne serait pas Dieu. » Paul s’écrie de même : “Que ses jugements sont insondables, et ses chemins impénétrables !” (Romains 11:33).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "8:25",
+   "action": "reecrire",
+   "idee": "On rend grâce à Dieu jusque dans l’épreuve.",
+   "apres": "Judith demande de rendre grâce au moment où la ville meurt de soif. L’action de grâce vaut aussi pour les jours sombres : « tout événement et tout besoin peuvent devenir offrande d’action de grâces », enseigne le Catéchisme (n° 2638). Paul le demande aux chrétiens : “Rendez grâce en toute circonstance, car c’est là ce que Dieu veut pour vous dans le Christ Jésus” (1 Thessaloniciens 5:18). Remercier Dieu dans l’épreuve revient à croire qu’il la conduit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P94.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "8:27",
+   "action": "reecrire",
+   "idee": "Dieu corrige ceux qu’il aime, comme un père, sans se venger.",
+   "apres": "Judith distingue la vengeance de la correction : Dieu ne se venge pas de son peuple, il l’éprouve pour l’avertir. Le livre des Proverbes le dit avec l’image du père : “le Seigneur reprend celui qu’il aime, comme un père le fils qu’il chérit” (Proverbes 3:12). La lettre aux Hébreux cite ce verset pour des chrétiens éprouvés : “le Seigneur corrige celui qu’il aime” (Hébreux 12:6). L’épreuve vient alors d’un Père qui éduque ses enfants.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "8:33",
+   "action": "supprimer",
+   "idee": "Dieu agit par la main de Judith.",
+   "apres": "",
+   "raison": "L’idée que Dieu associe ses créatures à son œuvre a sa note sous Esther 4:14, et celle qu’il sauve par les faibles sous Judith 9:11.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "9:1",
+   "action": "reecrire",
+   "idee": "La prière des fidèles monte vers Dieu comme l’encens, unie au culte de son peuple.",
+   "apres": "Judith prie à l’heure où l’on offre l’encens du soir au Temple : loin de Jérusalem, elle unit sa supplication au culte qu’on y célèbre. Le psalmiste demandait déjà : “Que ma prière monte devant toi comme l’encens, mes mains levées, comme l’offrande du soir !” (Psaumes 141:2). L’Apocalypse montre la même image au ciel : “la fumée des parfums monta, avec les prières des saints” (Apocalypse 8:4). Même seul, celui qui prie rejoint la louange de tout le peuple de Dieu.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "9:2",
+   "action": "supprimer",
+   "idee": "La vengeance de Siméon.",
+   "apres": "",
+   "raison": "La note porte une précaution de lecture (le jugement de Genèse 49 sur Siméon, l’amour des ennemis) plutôt qu’un point de foi propre au verset ; la question des éléments imparfaits de l’Ancien Testament a sa note sous 10:12.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "9:5",
+   "action": "reecrire",
+   "idee": "Tout le temps est présent à Dieu, qui conçoit le passé, le présent et l’avenir.",
+   "apres": "Judith confesse un Dieu qui a conçu le passé, le présent et l’avenir, et devant qui ses décisions se présentent, prêtes à s’accomplir (Judith 9:6). Le Catéchisme le dit ainsi : « À Dieu tous les moments du temps sont présents dans leur actualité » (n° 600). L’homme découvre l’avenir jour après jour ; Dieu le voit d’un seul regard. Judith peut donc lui confier ce qu’elle s’apprête à faire, avant même de savoir comment cela finira.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "9:11",
+   "action": "reecrire",
+   "idee": "Dieu se plaît à agir par les faibles, pour que la victoire se reconnaisse comme la sienne.",
+   "apres": "“Ta force n’est pas dans le nombre” : Judith le sait, elle qui part seule au-devant d’une armée. Paul en fait une loi de l’action de Dieu : “ce qui est faible dans le monde, Dieu l’a choisi pour confondre ce qui est fort” (1 Corinthiens 1:27). Le Seigneur le lui a dit à lui-même : “la puissance se déploie tout entière dans la faiblesse” (2 Corinthiens 12:9). Dieu choisit les petits, et la victoire se reconnaît alors comme la sienne.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "9:14",
+   "action": "reecrire",
+   "idee": "La prière demande d’abord que Dieu soit reconnu comme Dieu : c’est la sanctification de son nom.",
+   "apres": "Judith termine sa prière sur la gloire de Dieu : que tout Israël reconnaisse “que c’est toi qui es Dieu”. Le chrétien demande la même chose dans le Notre Père, en disant « que ton nom soit sanctifié ». Le Catéchisme ajoute : « Il dépend inséparablement de notre vie et de notre prière que son Nom soit sanctifié parmi les nations » (n° 2814). Judith joint les deux : elle prie, puis elle risque sa vie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA1.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "Le mensonge reste condamnable : l’Écriture loue la foi de Judith, sans approuver sa ruse.",
+   "apres": "Judith ment aux soldats pour entrer chez Holopherne. Le livre loue sa foi et son courage, et l’Église n’en tire aucune permission de tromper : « Le mensonge est condamnable dans sa nature » (Catéchisme, n° 2485), car il consiste « à dire le faux avec l’intention de tromper » (n° 2482). Le concile Vatican II rappelle que les livres de l’Ancien Testament contiennent aussi de l’imparfait et du provisoire, tout en montrant comment Dieu éduque son peuple (Dei Verbum, n° 15).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "11:6",
+   "action": "reecrire",
+   "idee": "Dieu peut tirer le bien du mal que les hommes commettent, sans que ce mal devienne un bien.",
+   "apres": "Holopherne entend dans ces paroles l’annonce de sa victoire ; le lecteur sait que l’œuvre que Dieu mènera par lui sera sa perte. L’orgueil du général va servir, sans qu’il le sache, la délivrance d’Israël. Le Catéchisme enseigne que Dieu peut tirer le bien du mal lui-même, sans que ce mal devienne un bien : du rejet et du meurtre de son Fils, le plus grand mal jamais commis, il a tiré « le plus grand des biens : la glorification du Christ et notre Rédemption » (n° 312).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "12:2",
+   "action": "reecrire",
+   "idee": "La fidélité à Dieu dans les petites choses prépare la fidélité dans les grandes.",
+   "apres": "Seule dans le camp ennemi, Judith refuse les mets d’Holopherne pour rester fidèle à la Loi, comme Daniel à la cour de Babylone : il “prit dans son cœur la résolution de ne pas se souiller avec les mets du roi” (Daniel 1:8). Jésus, plus tard, “déclarait purs tous les aliments” (Marc 7:19), et la règle a passé. Sa leçon demeure : “Celui qui est fidèle dans une toute petite affaire est fidèle aussi dans une grande” (Luc 16:10).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "12:8",
+   "action": "supprimer",
+   "idee": "Prier en toute circonstance.",
+   "apres": "",
+   "raison": "Le thème de la prière possible partout conviendrait sous de nombreux versets ; le livre de Judith a déjà ses notes sur la prière (9:1, 9:14).",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "13:7",
+   "action": "reecrire",
+   "idee": "La force est une vertu et un don de l’Esprit : on la demande à Dieu.",
+   "apres": "Au moment d’agir, Judith demande la force à Dieu : “Rends-moi forte aujourd’hui, Seigneur”. Le Catéchisme définit cette vertu : « La force est la vertu morale qui assure dans les difficultés la fermeté et la constance dans la poursuite du bien » (n° 1808), et il la compte aussi parmi les sept dons du Saint-Esprit (n° 1831). Elle se reçoit autant qu’elle s’exerce, et Paul le dit pour lui-même : “Je peux tout en celui qui me rend fort” (Philippiens 4:13).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "13:8",
+   "action": "supprimer",
+   "idee": "Le geste de Judith et le canon des Écritures.",
+   "apres": "",
+   "raison": "La note mêle trois idées (absence de règle de conduite, canonicité, Dieu qui sauve par un instrument fragile) ; la canonicité a sa note sous Esther 1:1 et le salut par les faibles sous Judith 9:11.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "13:14",
+   "action": "supprimer",
+   "idee": "La louange.",
+   "apres": "",
+   "raison": "La définition de la louange conviendrait sous des dizaines de versets qui appellent à louer Dieu.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "13:16",
+   "action": "reecrire",
+   "idee": "La chasteté est une vertu et aussi une grâce que Dieu garde en celui qui la lui demande.",
+   "apres": "Judith attribue au Seigneur d’être sortie du camp sans souillure : c’est lui qui l’a “gardée sur le chemin”. Le Catéchisme dit de la chasteté : « La chasteté est une vertu morale. Elle est aussi un don de Dieu, une grâce, un fruit de l’œuvre spirituelle » (n° 2345). Elle demande vigilance et effort, et elle se demande à Dieu dans la prière, comme Judith l’a fait chaque nuit dans le camp.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P80.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "13:18",
+   "action": "reecrire",
+   "idee": "La bénédiction de Judith, qui remonte aussitôt à Dieu, annonce celle de Marie, que l’Église lui applique dans sa liturgie.",
+   "apres": "Ozias bénit Judith, puis aussitôt le Seigneur qui l’a guidée : la louange de la créature remonte à Dieu. Élisabeth dira de même à Marie : “Tu es bénie entre toutes les femmes, et le fruit de tes entrailles est béni” (Luc 1:42). L’Église reconnaît en Judith une figure de la Vierge : le graduel de la messe de l’Immaculée Conception chante pour Marie ces paroles d’Ozias, avec celles du grand prêtre et des anciens de Jérusalem (Judith 15:9).",
+   "raison": "",
+   "sources": [
+    "https://schola-sainte-cecile.com/programmes/2015-2016/09-sanctoral/12-08-Immaculee-Conception.pdf"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "14:10",
+   "action": "reecrire",
+   "idee": "L’étranger qui croit entre dans le peuple de Dieu ; sa circoncision annonce le baptême.",
+   "apres": "Achior est ammonite, d’un peuple que la Loi tenait hors de l’assemblée du Seigneur (Deutéronome 23:4). Il y entre pourtant, parce qu’il a cru. La circoncision qui l’agrège à Israël annonce celle que reçoivent les baptisés, “la circoncision du Christ” (Colossiens 2:11). Le Catéchisme le dit de ce signe : il préfigure « la circoncision du Christ » qu’est le Baptême (n° 527). Par la foi et le baptême, les nations entrent à leur tour dans le peuple de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "15:9",
+   "action": "supprimer",
+   "idee": "Judith, figure de Marie.",
+   "apres": "",
+   "raison": "L’usage marial de ces acclamations dans la liturgie est dit sous Judith 13:18, qui cite ce verset ; deux notes mariales voisines feraient double emploi.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "16:5",
+   "action": "supprimer",
+   "idee": "La victoire par la main d’une femme.",
+   "apres": "",
+   "raison": "Le salut par les faibles est porté par 9:11 et la lecture mariale par 13:18 ; la note reliait aussi Genèse 3:15 à Judith de façon trop lointaine.",
+   "sources": []
+  },
+  {
+   "livre": "judith",
+   "ref": "16:13",
+   "action": "reecrire",
+   "idee": "Le chant nouveau de la délivrance trouve son accomplissement dans le chant des rachetés de l’Agneau.",
+   "apres": "Judith promet à Dieu “un chant nouveau”, celui que fait naître une délivrance. L’Église a placé ce cantique dans sa prière du matin : elle le chante aux laudes du mercredi de la première semaine. Dans l’Apocalypse, le chant nouveau est celui des rachetés, qui disent à l’Agneau : “tu as été immolé et tu as racheté pour Dieu, par ton sang, des hommes de toute tribu” (Apocalypse 5:9). Le chrétien chante la victoire de Judith à la lumière de celle du Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.kergonan.org/wp-content/uploads/2020/06/laudes-mercredi.pdf"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "16:14",
+   "action": "reecrire",
+   "idee": "Dieu crée par sa Parole et par son Esprit.",
+   "apres": "Pour Judith, la création naît de la parole de Dieu et de son Esprit : “tu as parlé, et les êtres ont existé ; tu as envoyé ton Esprit, et il les a formés”. De même, le psaume : “Par la parole du Seigneur, les cieux furent faits” (Psaumes 33:6). L’Église y lit l’œuvre du Fils et de l’Esprit : « La Parole de Dieu et son Souffle sont à l’origine de l’être et de la vie de toute créature » (Catéchisme, n° 703).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1W.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "16:16",
+   "action": "reecrire",
+   "idee": "Le sacrifice extérieur ne vaut que comme expression du don intérieur de soi.",
+   "apres": "Judith met en balance les holocaustes et la crainte du Seigneur, et c’est la crainte qui l’emporte. Le psaume du pécheur repentant dit la même chose : “Le sacrifice qui plaît à Dieu, c’est un esprit brisé” (Psaumes 51:19). Le Catéchisme en tire la règle de tout culte : « Pour être véridique, le sacrifice extérieur doit être l’expression du sacrifice spirituel » (n° 2100). Une offrande vaut par le cœur qui se donne avec elle.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "16:17",
+   "action": "reecrire",
+   "idee": "Le châtiment éternel de ceux qui refusent Dieu, annoncé par les prophètes et enseigné par Jésus.",
+   "apres": "Le cantique annonce un châtiment sans fin, des pleurs “pour toujours”. Isaïe emploie les mêmes images : “leur ver ne mourra pas, leur feu ne s’éteindra pas” (Isaïe 66:24), et Jésus les reprend pour parler de la géhenne, “là où leur ver ne meurt pas et où le feu ne s’éteint pas” (Marc 9:48). Le Catéchisme le note : « Jésus parle souvent de la géhenne du feu qui ne s’éteint pas », réservée à ceux qui refusent jusqu’au bout de croire et de se convertir (n° 1034).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM"
+   ]
+  },
+  {
+   "livre": "judith",
+   "ref": "16:22",
+   "action": "reecrire",
+   "idee": "Le veuvage vécu pour Dieu est une forme de chasteté que l’Église honore.",
+   "apres": "Judith reste veuve toute sa vie, alors que beaucoup la demandent en mariage. L’Église honore ce choix. Le Catéchisme cite saint Ambroise : « Il existe trois formes de la vertu de chasteté : l’une des épouses, l’autre du veuvage, la troisième de la virginité » (n° 2349). Paul décrit ainsi la veuve qui s’est donnée à Dieu : elle “a mis son espérance en Dieu et persévère nuit et jour dans les supplications et les prières” (1 Timothée 5:5).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P80.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Les parties grecques d’Esther sont Écriture inspirée, reçue comme telle par l’Église.",
+   "apres": "Ce songe de Mardochée, avec les prières et les édits qui suivent, ne se lit que dans la version grecque du livre ; le texte hébreu ne nomme jamais Dieu. L’Église reçoit pourtant ces pages comme Parole de Dieu : le concile de Trente, le 8 avril 1546, a déclaré sacrés et canoniques, c’est-à-dire reçus dans la liste des livres inspirés, les livres de la Bible entiers, avec toutes leurs parties. Dès cette première page, le songe montre ce que “Dieu avait résolu de faire”.",
+   "raison": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_IV/Canonical_Scriptures",
+    "https://bible.usccb.org/bible/esther/0"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "1:10",
+   "action": "supprimer",
+   "idee": "Ivresse et tempérance.",
+   "apres": "",
+   "raison": "Remarque morale générale (ivresse, tempérance) sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "1:12",
+   "action": "supprimer",
+   "idee": "Dignité de la femme.",
+   "apres": "",
+   "raison": "Le verset rapporte seulement le refus de Vasthi ; la note plaque sur lui un enseignement général qui conviendrait ailleurs.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "1:22",
+   "action": "supprimer",
+   "idee": "Autorité du mari.",
+   "apres": "",
+   "raison": "L’édit est un détail de la cour perse ; la note oppose à ce verset un enseignement sur le mariage qu’il ne porte pas.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "2:7",
+   "action": "supprimer",
+   "idee": "Adoption d’une orpheline.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la note applique au récit une remarque générale sur l’adoption.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "2:17",
+   "action": "supprimer",
+   "idee": "Esther reine, image de Marie.",
+   "apres": "",
+   "raison": "La lecture mariale d’Esther n’a pas pu être vérifiée à une source ; la royauté de Marie n’est pas portée par ce verset.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "2:22",
+   "action": "supprimer",
+   "idee": "Loyauté envers l’autorité.",
+   "apres": "",
+   "raison": "Remarque générale sur le devoir civique ; la suite de cette dénonciation relève de la providence, dont le livre a ses notes (3:7, 10:3).",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "L’adoration revient à Dieu seul : on peut honorer un homme, on ne lui rend pas la gloire due à Dieu.",
+   "apres": "Mardochée refuse de se prosterner devant Aman, et il en donne la raison dans sa prière : il l’a fait “pour ne pas mettre la gloire d’un homme au-dessus de la gloire de Dieu” (Esther 4:17). Il dit même qu’il aurait baisé les pieds d’Aman pour sauver Israël. L’adoration revient à Dieu seul, et le Catéchisme en fait le premier acte de la religion : « De la vertu de religion, l’adoration est l’acte premier » (n° 2096).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "3:6",
+   "action": "reecrire",
+   "idee": "L’Église condamne la haine du peuple juif et tout projet d’exterminer un peuple.",
+   "apres": "La colère d’Aman visait un homme ; elle s’étend à tout son peuple, parce que Mardochée est juif. L’Église condamne un tel projet : « l’extermination d’un peuple, d’une nation ou d’une minorité ethnique doit être condamnée comme un péché mortel » (Catéchisme, n° 2313). Le concile Vatican II déplore les haines, les persécutions et toutes les manifestations d’antisémitisme, c’est-à-dire de haine des Juifs, dirigées contre eux en quelque temps et par quelque personne que ce soit (Nostra aetate, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM",
+    "https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/nostra-aetate-n--4/en.html"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "3:7",
+   "action": "reecrire",
+   "idee": "Le hasard lui-même reste dans la main de Dieu.",
+   "apres": "Aman fait tirer au sort le jour du massacre, comme si le hasard devait trancher. Ce sort, que le texte appelle “pour”, donnera son nom à la fête de la délivrance, les Pourim (Esther 9:26). L’Écriture l’enseigne : “On jette le sort dans un pan de manteau, mais toute décision vient du Seigneur” (Proverbes 16:33). Le hasard n’échappe pas à la providence, le soin que Dieu prend de toute sa création : le jour tiré pour la perte des Juifs deviendra celui de leur salut.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "3:13",
+   "action": "reecrire",
+   "idee": "Le mensonge sert le meurtre : il vient de celui qui est menteur et homicide dès le commencement.",
+   "apres": "L’édit d’Aman parle de paix et de douceur, et il ordonne un massacre en accusant tout un peuple de crimes qu’il n’a pas commis. Le mensonge sert ici le meurtre. Jésus a dit du diable : “Dès le commencement, il a été un meurtrier ; il ne s’est pas tenu dans la vérité” (Jean 8:44). Le Catéchisme reprend ce verset pour montrer d’où vient le mensonge : de celui qui est « menteur et père du mensonge » (n° 2482).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "4:3",
+   "action": "reecrire",
+   "idee": "Les gestes de pénitence n’ont de sens que s’ils expriment la conversion du cœur.",
+   "apres": "Le sac, la cendre et les larmes disent par le corps le deuil des Juifs. Le prophète Joël en donne le sens : “Déchirez vos cœurs et non vos vêtements, et revenez au Seigneur votre Dieu” (Joël 2:13). Le Catéchisme le redit : l’appel à la pénitence vise d’abord la conversion du cœur, et « sans elle, les œuvres de pénitence restent stériles et mensongères » (n° 1430). Les cendres du mercredi qui ouvre le Carême gardent ce double langage.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "4:14",
+   "action": "reecrire",
+   "idee": "Dieu associe ses créatures à la réalisation de son dessein : chacun y reçoit sa part.",
+   "apres": "“Qui sait si ce n’est pas pour un temps comme celui-ci que tu es parvenue à la royauté ?” Mardochée invite Esther à voir dans sa place à la cour un appel. Le Catéchisme le dit de toute vie : « Dieu est le Maître souverain de son dessein », et il se sert aussi, pour le réaliser, du concours de ses créatures (n° 306). Mardochée sait que la délivrance viendra ; il demande à Esther si elle acceptera d’y prendre part.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "4:16",
+   "action": "supprimer",
+   "idee": "Le jeûne pour Esther.",
+   "apres": "",
+   "raison": "La pénitence a sa note sous 4:3 et la prière d’Esther sous 4:17 ; la note répétait les mêmes numéros du Catéchisme.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "4:17",
+   "action": "reecrire",
+   "idee": "La prière de demande part de l’aveu qu’on n’a d’autre secours que Dieu.",
+   "apres": "Seule devant le danger, Esther prie : “viens à mon secours, moi qui suis seule et qui n’ai que toi, Seigneur”. L’Église lit cette prière à la messe du jeudi de la première semaine du Carême, avec l’Évangile où Jésus dit : “Demandez, on vous donnera ; cherchez, vous trouverez ; frappez, on vous ouvrira” (Matthieu 7:7). La confiance qu’il demande commence par l’aveu d’Esther : celui qui prie reconnaît qu’il n’a pas d’autre secours que Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vaticannews.va/fr/evangile-du-jour/2025/03/13.html"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "Dieu agit dans les décisions des hommes, et même dans le cœur des rois.",
+   "apres": "Le roi regarde Esther avec colère, puis, dit le texte grec, “Dieu changea le cœur du roi et le rendit doux”. Les Proverbes l’enseignent : “Le cœur du roi est un ruisseau dans la main du Seigneur : il l’incline partout où il veut” (Proverbes 21:1). Dieu agit dans la décision du roi sans lui ôter sa liberté, car, dit le Catéchisme, « Dieu agit en tout agir de ses créatures » (n° 308). Le changement que demandait la prière d’Esther vient de lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "5:8",
+   "action": "supprimer",
+   "idee": "Prudence d’Esther.",
+   "apres": "",
+   "raison": "La prudence d’Esther est une remarque de conduite, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "5:13",
+   "action": "supprimer",
+   "idee": "L’orgueil insatiable.",
+   "apres": "",
+   "raison": "Remarque morale générale sur l’orgueil, qui conviendrait sous de nombreux versets.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "6:1",
+   "action": "supprimer",
+   "idee": "La providence dans une nuit sans sommeil.",
+   "apres": "",
+   "raison": "La providence a ses notes sous 3:7 (le sort) et 10:3 (le songe accompli) ; une troisième note voisine répéterait l’idée.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "6:11",
+   "action": "supprimer",
+   "idee": "Dieu élève les humbles.",
+   "apres": "",
+   "raison": "Le renversement des puissants est déjà porté par le Magnificat cité ailleurs ; la note illustre la scène sans point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "6:13",
+   "action": "reecrire",
+   "idee": "Dieu reste fidèle à son peuple Israël : ses dons et son appel sont irrévocables.",
+   "apres": "Les proches d’Aman pressentent qu’on ne l’emporte pas contre un homme de “descendance juive”. Le livre laisse deviner derrière ce peuple la fidélité de Dieu. Paul l’affirme de l’élection d’Israël : “Car les dons de Dieu et son appel sont irrévocables” (Romains 11:29). Le Catéchisme cite ce verset pour parler du peuple juif, à qui appartiennent l’adoption filiale, les alliances et le Christ selon la chair (n° 839).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "7:3",
+   "action": "supprimer",
+   "idee": "Esther intercède, image de Marie.",
+   "apres": "",
+   "raison": "La lecture mariale de ce verset n’a pas pu être vérifiée à une source ; la prière d’Esther a sa note sous 4:17.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "7:10",
+   "action": "supprimer",
+   "idee": "Aman pendu au gibet.",
+   "apres": "",
+   "raison": "La note passe du retournement du récit au jugement dernier, que le verset ne porte pas ; le jugement a sa note sous Judith 16:17.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "8:12",
+   "action": "supprimer",
+   "idee": "Liberté religieuse.",
+   "apres": "",
+   "raison": "La liberté religieuse a sa note sous 1 Maccabées 1:41, où le verset la porte directement ; la lettre du roi est un document de cour.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "8:17",
+   "action": "reecrire",
+   "idee": "La foi est une réponse libre : personne ne doit être contraint à l’embrasser.",
+   "apres": "Beaucoup se font Juifs, “car la crainte des Juifs les avait saisis”. Le livre rapporte le fait sans en faire un modèle. Pour l’Église, la foi est une réponse libre : « la réponse de la foi donnée par l’homme à Dieu doit être volontaire », et « personne ne doit être contraint à embrasser la foi malgré soi » (Catéchisme, n° 160). Dieu attend de l’homme une adhésion du cœur, qu’aucune peur ne peut obtenir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "9:13",
+   "action": "supprimer",
+   "idee": "Les fils d’Aman pendus.",
+   "apres": "",
+   "raison": "Précaution de lecture générale (imperfection de l’Ancien Testament), dite sous Judith 10:12 ; le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "9:16",
+   "action": "supprimer",
+   "idee": "Légitime défense.",
+   "apres": "",
+   "raison": "La légitime défense est un thème moral sans lien propre avec la foi dans ce verset ; le combat pour la vie a sa note sous 1 Maccabées 2:41.",
+   "sources": []
+  },
+  {
+   "livre": "esther",
+   "ref": "9:22",
+   "action": "reecrire",
+   "idee": "La fête qui célèbre un don de Dieu s’ouvre aux pauvres par l’aumône.",
+   "apres": "Mardochée prescrit pour les Pourim des repas partagés et “des dons aux pauvres” : la joie d’Israël sauvé s’étend à ceux qui n’ont rien. Le Catéchisme dit de l’aumône qu’elle « est un des principaux témoignages de la charité fraternelle » et « une pratique de justice qui plaît à Dieu » (n° 2447).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "9:28",
+   "action": "reecrire",
+   "idee": "Le mémorial rend présents les événements du salut ; l’Eucharistie est le mémorial de la Pâque du Christ.",
+   "apres": "Les Pourim doivent être “rappelés et célébrés de génération en génération”. Dans l’Écriture, le mémorial est plus qu’un souvenir. Le Catéchisme l’explique : dans la célébration liturgique des événements du salut, « ils deviennent d’une certaine façon présents et actuels » (n° 1363). L’Église le vit à chaque messe, quand elle fait ce que Jésus a demandé : “Faites cela en mémoire de moi” (1 Corinthiens 11:24).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM"
+   ]
+  },
+  {
+   "livre": "esther",
+   "ref": "10:3",
+   "action": "reecrire",
+   "idee": "Ce que Dieu annonce s’accomplit : sa parole ne revient pas sans effet.",
+   "apres": "Mardochée relit son songe à la lumière des événements et constate que “rien de ce qu’il annonçait n’est resté sans effet”. Ce que Dieu fait connaître s’accomplit, comme il le dit par Isaïe : “ma parole, sortie de ma bouche, ne me revient pas sans effet : elle accomplit ce que je veux” (Isaïe 55:11). Mardochée en tire sa confession de foi : “Tout cela vient de Dieu !”",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "1:11",
+   "action": "reecrire",
+   "idee": "S’allier au monde contre Dieu, c’est quitter son Alliance ; le croyant ne se conforme pas au monde.",
+   "apres": "Ces Israélites proposent une autre alliance : “faisons alliance avec les nations”. Le récit montre aussitôt ce qu’elle coûte : “reniant l’Alliance sainte, ils s’associèrent aux nations” (1 Maccabées 1:15). Choisir l’alliance des nations revient, pour eux, à quitter celle de Dieu. Paul donne aux chrétiens la consigne inverse : “Ne vous conformez pas au monde présent, mais laissez-vous transformer par le renouvellement de votre intelligence” (Romains 12:2).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "1:41",
+   "action": "reecrire",
+   "idee": "Nul ne doit être forcé d’agir contre sa conscience en matière religieuse.",
+   "apres": "Antiochus veut faire de tous ses sujets “un seul peuple”, sous une même religion imposée. L’Église enseigne qu’en matière religieuse nul ne doit être forcé d’agir contre sa conscience, en privé comme en public, dans de justes limites (concile Vatican II, Dignitatis humanae, n° 2). Ce droit à la liberté religieuse repose sur la dignité même de la personne humaine, et le pouvoir civil doit le respecter.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html"
+   ]
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "1:43",
+   "action": "supprimer",
+   "idee": "Idolâtrie.",
+   "apres": "",
+   "raison": "La définition de l’idolâtrie (Catéchisme, n° 2113) a sa note sous Judith 3:8 ; la note répète une remarque générale sous un verset voisin de 1:41.",
+   "sources": []
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "1:54",
+   "action": "reecrire",
+   "idee": "La profanation du Temple annonce l’épreuve finale de l’Église avant le retour du Christ.",
+   "apres": "L’expression “abomination de la désolation” désigne l’idole dressée sur l’autel du Temple, comme Daniel l’avait annoncé (Daniel 11:31). Jésus la reprend pour parler des derniers temps : “Quand donc vous verrez l’abomination de la désolation, dont a parlé le prophète Daniel, installée dans le lieu saint” (Matthieu 24:15). Le Catéchisme enseigne qu’« avant l’avènement du Christ, l’Église doit passer par une épreuve finale qui ébranlera la foi de nombreux croyants » (n° 675).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ]
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "1:56",
+   "action": "reecrire",
+   "idee": "L’Église vénère les Écritures comme le Corps du Seigneur.",
+   "apres": "Le persécuteur brûle les livres de la Loi, parce que le peuple vit de la Parole de Dieu. L’Église vénère l’Écriture de la même façon : le concile Vatican II enseigne qu’elle a toujours vénéré les divines Écritures comme elle vénère le Corps même du Seigneur (Dei Verbum, n° 21). À la messe, elle offre aux fidèles le pain de vie à la table de la Parole comme à celle du Corps du Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+   ]
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "1:62",
+   "action": "reecrire",
+   "idee": "Le martyre est le témoignage suprême rendu à la vérité de la foi, porté par l’espérance de la résurrection.",
+   "apres": "Ces Israélites préfèrent mourir plutôt que de “profaner l’Alliance sainte” (1 Maccabées 1:63). Le Catéchisme nomme ce témoignage : « Le martyre est le suprême témoignage rendu à la vérité de la foi » (n° 2473). Le livre suivant montre ce qui soutient les martyrs d’Israël, quand l’un des sept frères dit à son bourreau : “le Roi de l’univers nous ressuscitera, nous qui mourons pour ses lois” (2 Maccabées 7:9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM"
+   ]
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "2:12",
+   "action": "supprimer",
+   "idee": "Le sacrilège.",
+   "apres": "",
+   "raison": "La profanation du sanctuaire a sa note sous 1:54 ; la définition du sacrilège plaquée sur cette lamentation n’ajoute pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "2:19",
+   "action": "reecrire",
+   "idee": "On doit refuser d’obéir à une autorité qui ordonne ce que Dieu défend.",
+   "apres": "Même si toutes les nations obéissaient au roi, Mattathias refuserait, parce que l’ordre contredit l’Alliance. Le Catéchisme en fait un devoir : « Le citoyen est obligé en conscience de ne pas suivre les prescriptions des autorités civiles quand ces préceptes sont contraires aux exigences de l’ordre moral, aux droits fondamentaux des personnes ou aux enseignements de l’Évangile » (n° 2242). Les Apôtres l’ont dit au Sanhédrin : “Il faut obéir à Dieu plutôt qu’aux hommes” (Actes 5:29).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7R.HTM"
+   ]
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "2:24",
+   "action": "reecrire",
+   "idee": "Le zèle pour Dieu trouve sa forme accomplie dans le Christ, qui se donne lui-même.",
+   "apres": "Mattathias brûle de zèle, “comme l’avait fait Pinhas” (1 Maccabées 2:26), et son zèle va jusqu’à tuer. Jésus montre un autre zèle quand il chasse les marchands du Temple, et ses disciples se rappellent l’Écriture : “Le zèle de ta maison me dévorera” (Jean 2:17). Ce zèle consume Jésus lui-même, qui donnera sa vie sur la croix. Le chrétien sert la cause de Dieu de cette manière, en se donnant, sans contraindre personne à croire.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "2:41",
+   "action": "reecrire",
+   "idee": "Protéger la vie le jour du sabbat est un bien que la Loi de Dieu permet.",
+   "apres": "Après le massacre de leurs frères, tués sans se défendre un jour de sabbat, les fidèles décident de combattre ce jour-là pour sauver leur vie. Jésus pose la même question : “Le jour du sabbat, est-il permis de faire le bien ou de faire le mal ? De sauver une vie ou de tuer ?” (Marc 3:4). Le jour consacré à Dieu n’empêche pas de protéger la vie, car “le sabbat a été fait pour l’homme, et non l’homme pour le sabbat” (Marc 2:27).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "2:52",
+   "action": "reecrire",
+   "idee": "La foi qui justifie vit dans l’obéissance et s’accomplit par les œuvres.",
+   "apres": "Mattathias réunit deux pages de la vie d’Abraham : sa foi, que Dieu “lui compta comme justice” (Genèse 15:6), et sa fidélité dans l’épreuve, quand il offrit Isaac. Jacques fait le même lien : “Tu vois que la foi agissait avec ses œuvres, et que par les œuvres la foi fut menée à sa perfection” (Jacques 2:22). La foi qui justifie vit dans l’obéissance, et l’épreuve la conduit à son accomplissement.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "2:61",
+   "action": "reecrire",
+   "idee": "L’espérance, vertu théologale, s’appuie sur la fidélité de Dieu et ne déçoit pas.",
+   "apres": "Mattathias appuie l’espérance sur l’histoire : d’âge en âge, ceux qui ont espéré en Dieu n’ont pas défailli. Le Catéchisme en fait une vertu théologale, c’est-à-dire qui vient de Dieu et mène à lui : par elle, nous désirons le Royaume des cieux et la Vie éternelle, « en mettant notre confiance dans les promesses du Christ et en prenant appui, non sur nos forces, mais sur le secours de la grâce du Saint-Esprit » (n° 1817). Paul le dit en une phrase : “l’espérance ne déçoit pas” (Romains 5:5).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM"
+   ]
+  }
+ ]
+}

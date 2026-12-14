@@ -1,0 +1,888 @@
+{
+ "unite": 44,
+ "decisions": [
+  {
+   "livre": "galates",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "L'apostolat de Paul vient directement du Christ ressuscité : être témoin choisi de la Résurrection est la part de la charge des apôtres qui ne se transmet pas.",
+   "apres": "Paul tient à le dire d’entrée : son apostolat ne lui vient d’aucun homme. Il l’a reçu du Christ et du Père “qui l’a ressuscité”, et il a vu lui-même le Ressuscité : “N’ai-je pas vu Jésus notre Seigneur ?” (1 Corinthiens 9:1). Le Catéchisme distingue deux aspects dans la charge des apôtres. Le premier ne se transmet pas : « être les témoins choisis de la Résurrection du Seigneur » et les fondements de l’Église (n° 860). Le second, permanent, passe à leurs successeurs, les évêques (n° 861).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 860-861)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "Par le don de lui-même, voulu avec le Père, le Christ accomplit un nouvel exode : il arrache les hommes au monde mauvais.",
+   "apres": "“Arracher” traduit le grec *exaireō*, « tirer hors », « délivrer ». Étienne emploie ce verbe quand il rappelle ce que Dieu dit à Moïse au buisson : “je suis descendu pour les délivrer” (Actes 7:34). Le Christ accomplit un nouvel exode : comme Dieu avait tiré Israël d’Égypte, il fait sortir les hommes du “monde présent, ce monde mauvais”. Il le fait en se donnant lui-même, et ce don accomplit “la volonté de notre Dieu et Père” : le Fils et le Père veulent le même salut.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1807.htm (Ga 1:4, Ac 7:34)",
+    "https://biblehub.com/interlinear/galatians/1.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "1:6",
+   "action": "supprimer",
+   "idee": "L'abandon de l'Évangile par les Galates.",
+   "apres": "",
+   "raison": "L'unicité de l'Évangile, que nul ne peut changer, est portée par Galates 1:8 ; la perte de la grâce par le péché grave, par Galates 5:21.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "Personne, ni apôtre ni ange, n'a autorité pour changer l'Évangile reçu : l'Église garde la foi transmise sans y retrancher ni y ajouter.",
+   "apres": "Paul se met lui-même sous l’avertissement : “si nous-mêmes, ou un ange venu du ciel” annonçait un autre Évangile. Celui qui annonce la Bonne Nouvelle n’en est pas le maître, si grand soit-il. Au Ve siècle, saint Vincent de Lérins commente longuement ce verset (Commonitorium, 8-9) et en conclut qu’annoncer aux chrétiens autre chose que ce qu’ils ont reçu n’a jamais été permis, ne l’est pas et ne le sera jamais. L’Église garde ainsi la foi reçue des apôtres, sans rien y retrancher ni y ajouter.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/3506.htm (Commonitorium 8-9, § 21-26)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "1:16",
+   "action": "supprimer",
+   "idee": "La révélation du Fils au-dedans de Paul.",
+   "apres": "",
+   "raison": "L'origine divine de l'apostolat de Paul est portée par Galates 1:1, et la foi comme don de Dieu par Éphésiens 2:8.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "1:18",
+   "action": "reecrire",
+   "idee": "Pierre, premier témoin du Ressuscité, est le point de référence de la foi apostolique : Paul, instruit par révélation, va pourtant le rencontrer.",
+   "apres": "“Faire la connaissance” traduit le grec *historeō*, que le Nouveau Testament n’emploie qu’ici : aller voir quelqu’un pour apprendre de lui. Paul a reçu l’Évangile par révélation, et pourtant il monte à Jérusalem pour rencontrer Pierre et reste quinze jours auprès de lui. Pierre est le premier des apôtres à qui le Ressuscité est apparu : “il est apparu à Céphas, puis aux Douze” (1 Corinthiens 15:5). Le Catéchisme rappelle que la communauté a proclamé la Résurrection sur son témoignage (n° 641).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2477.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 641)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "1:19",
+   "action": "reecrire",
+   "idee": "Les « frères » de Jésus sont de proches parents : l'Église confesse la virginité perpétuelle de Marie.",
+   "apres": "“Frère” traduit le grec *adelphos*, que la Bible emploie aussi pour un proche parent. Abram dit à Lot, son neveu : “nous sommes parents” (Genèse 13:8), et l’hébreu porte littéralement *’aḥim*, « frères ». Le Catéchisme lit de cette façon les frères de Jésus dont parlent les Évangiles : Jacques et Joseph sont les fils d’une autre Marie, et « il s’agit de proches parents de Jésus, selon une expression connue de l’Ancien Testament » (n° 500). L’Église confesse ainsi la virginité perpétuelle de Marie (n° 499).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/genesis/13-8.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM (CEC 499-500)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Genèse 12:5 : Lot, fils du frère d’Abram)"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "1:23",
+   "action": "supprimer",
+   "idee": "La conversion du persécuteur.",
+   "apres": "",
+   "raison": "Le verset rapporte ce que disaient les Églises de Judée ; le retournement de Saul et l'identité du Christ et de l'Église persécutée sont portés par Actes 9:4.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "2:9",
+   "action": "reecrire",
+   "idee": "Une seule communion unit des missions différentes : Pierre vers Israël, Paul vers les nations, dans la même foi.",
+   "apres": "La poignée de main scelle une “communion”, en grec *koinōnia*, « mise en commun », « partage ». Pierre, Jacques et Jean reconnaissent la grâce donnée à Paul : chacun ira vers des peuples différents, avec la même foi. L’Église garde la mémoire de cette entente en fêtant ensemble Pierre et Paul, le 29 juin. La préface de cette messe les associe : le premier a établi l’Église naissante parmi le reste d’Israël, le second a été le maître des nations appelées au salut.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/galatians/2-9.htm",
+    "https://kergonan.org/wp-content/uploads/2024/07/240629-PierrePaul.pdf (homélie du 29 juin citant la préface)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "L'amour des pauvres fait partie de la communion dans la foi : Paul appelle la collecte pour Jérusalem du même mot que la communion des apôtres.",
+   "apres": "Les apôtres ne posent qu’une condition : se souvenir des pauvres. Paul tient parole, et les Églises qu’il a fondées font une collecte pour les pauvres de Jérusalem. Il la nomme du mot qu’il vient d’employer pour la poignée de main des apôtres, *koinōnia* : “un geste de partage en faveur des pauvres” (Romains 15:26). La communion dans la foi se prolonge dans le partage des biens, et l’Église rappelle que l’amour des pauvres fait partie de sa tradition constante (Catéchisme, n° 2444).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/romans/15-26.htm",
+    "https://biblehub.com/text/galatians/2-9.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2444)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "Le primat de Pierre ne le rend pas impeccable : l'infaillibilité touche l'enseignement définitif, non chacun de ses actes.",
+   "apres": "Paul reproche à Pierre sa conduite, et non sa foi : par crainte, Pierre cesse de manger avec les chrétiens venus du paganisme. Il agit ainsi contre ce qu’il déclare lui-même à Jérusalem au sujet des païens : “il n’a fait aucune différence entre eux et nous” (Actes 15:9). Son primat ne le rend pas impeccable : l’infaillibilité vaut quand le pape « proclame, par un acte définitif, un point de doctrine touchant la foi et les mœurs » (Catéchisme, n° 891), et non pour chacun de ses actes.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 891)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "2:16",
+   "action": "supprimer",
+   "idee": "La justification par la foi et non par les œuvres de la Loi.",
+   "apres": "",
+   "raison": "Idée portée par Romains 3:28 (le concile de Trente sur la foi, commencement et racine de la justification) et Romains 3:24.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "2:19",
+   "action": "supprimer",
+   "idee": "Être crucifié avec le Christ.",
+   "apres": "",
+   "raison": "La mort au péché avec le Christ par le baptême est portée par Romains 6:3 et 6:5 ; le verset suivant (Galates 2:20) porte l'idée propre du passage.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "2:20",
+   "action": "reecrire",
+   "idee": "L'amour du Christ atteint chacun personnellement : il s'est livré pour chaque homme.",
+   "apres": "Paul parle ici à la première personne : le Fils de Dieu “m’a aimé et s’est livré lui-même pour moi”. Le Catéchisme cite ce verset en parlant du Cœur du Christ : « Jésus nous a tous et chacun connus et aimés durant sa vie, son agonie et sa passion » (n° 478). Chaque croyant peut redire la phrase de Paul en son propre nom, car l’amour du Christ atteint chacun, et c’est pour chacun qu’il s’est livré.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (CEC 478)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "2:21",
+   "action": "supprimer",
+   "idee": "Si la justice venait de la Loi, le Christ serait mort pour rien.",
+   "apres": "",
+   "raison": "Idée portée par Romains 3:24 (la justification, pur don que personne ne mérite).",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "3:6",
+   "action": "supprimer",
+   "idee": "La foi d'Abraham comptée comme justice.",
+   "apres": "",
+   "raison": "Idée portée par Romains 4:3, qui cite le même verset de la Genèse.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "3:8",
+   "action": "reecrire",
+   "idee": "L'Évangile était déjà annoncé à Abraham : un seul dessein de Dieu va de la promesse au Christ, et la bénédiction promise rejoint les nations qui croient.",
+   "apres": "Paul emploie ici un mot que le Nouveau Testament n’a nulle part ailleurs, *proeuangelizomai*, « annoncer d’avance la Bonne Nouvelle ». L’Évangile était déjà contenu dans la promesse faite à Abraham : “En toi seront bénies toutes les familles de la terre” (Genèse 12:3). Les nations bénies sont les païens qui croient au Christ. Jésus dit lui-même qu’Abraham a vu de loin cet accomplissement : “Abraham, votre père, a exulté de joie à la pensée de voir mon jour : il l’a vu, et il s’est réjoui” (Jean 8:56).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4283.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "3:13",
+   "action": "reecrire",
+   "idee": "Le Christ nous a rachetés en prenant sur lui la malédiction de la Loi, et cette croix maudite devient source de bénédiction pour les nations.",
+   "apres": "Le verbe racheter traduit le grec *exagorazō*, formé sur *agora*, la place du marché : c’est libérer quelqu’un en payant le prix. Ce prix, c’est le Christ lui-même. La Loi déclarait maudit le condamné “pendu au bois”, et le Christ a accepté cette mort pour prendre sur lui la malédiction qui pesait sur les pécheurs. Paul en donne aussitôt le fruit : par cette croix, “la bénédiction d’Abraham” (Galates 3:14) parvient aux nations.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1805.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "La descendance promise à Abraham est le Christ, en qui tous deviennent héritiers.",
+   "apres": "Paul s’appuie sur un singulier : la promesse vise “ta descendance”, et non des descendances. Le mot hébreu de la Genèse, *zera‘*, « semence », désigne souvent tout un peuple ; Paul y lit une seule personne, le Christ. Le Catéchisme reprend cette lecture : « Cette descendance sera le Christ », en qui l’effusion de l’Esprit Saint rassemble dans l’unité les enfants de Dieu dispersés (n° 706). Ceux qui appartiennent au Christ deviennent en lui héritiers de la promesse (Galates 3:29).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1W.HTM (CEC 706)",
+    "https://biblehub.com/hebrew/2233.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "3:24",
+   "action": "reecrire",
+   "idee": "La Loi a eu un rôle de gardien provisoire : conduire le peuple jusqu'au Christ, qui seul justifie.",
+   "apres": "Dans l’Antiquité, le “pédagogue”, en grec *paidagōgos*, n’était pas le maître d’école. C’était un esclave qui surveillait l’enfant et le conduisait chez le maître. Paul donne ce rôle à la Loi : elle a gardé le peuple et l’a mené jusqu’au Christ, qui seul justifie. Le Catéchisme reprend l’image et dit que la Loi a été donnée comme un pédagogue pour conduire le peuple vers le Christ (n° 708). Le guide a achevé sa tâche quand l’enfant arrive : “nous ne sommes plus sous ce pédagogue” (Galates 3:25).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3807.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1W.HTM (CEC 708)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "3:27",
+   "action": "reecrire",
+   "idee": "Le baptême revêt le croyant du Christ : le vêtement blanc en est le signe.",
+   "apres": "Le verbe revêtir est celui du vêtement qu’on enfile. La liturgie du baptême rend l’image visible : on remet au nouveau baptisé un vêtement blanc. Le Catéchisme explique que ce vêtement signifie que le baptisé a revêtu le Christ et qu’il est ressuscité avec lui (n° 1243). Le baptême enveloppe le croyant de la vie du Christ comme le vêtement enveloppe le corps, et c’est revêtu du Christ qu’il vit désormais.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM (CEC 1243)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "3:28",
+   "action": "reecrire",
+   "idee": "Les baptisés ne font qu'un avec le Christ : unis en lui, ils sont devenus le Christ lui-même.",
+   "apres": "“Vous n’êtes qu’un” : le grec dit *heis*, « un seul », au masculin, comme on le dit d’une personne. Tous les baptisés ne font qu’un avec le Christ et en lui. Juif ou Grec, esclave ou homme libre, homme ou femme : les différences demeurent, et aucune ne sépare plus ceux qui ont revêtu le Christ. Saint Augustin s’en émerveillait, et le Catéchisme cite sa parole : « Félicitons-nous donc et rendons grâces de ce que nous sommes devenus, non seulement des chrétiens, mais le Christ lui-même » (n° 795).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/galatians/3-28.htm (εἷς, adjectif masculin)",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 795, Augustin, ev. Jo. 21, 8)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "Le Fils éternel est né d'une femme : Marie est vraiment Mère de Dieu.",
+   "apres": "“Né d’une femme” : le Fils éternel que Dieu envoie naît d’une mère, comme tout homme. Celui que Marie a mis au monde est donc le Fils de Dieu lui-même, et non un homme auquel Dieu se serait uni ensuite. C’est pourquoi l’Église « confesse que Marie est vraiment Mère de Dieu (*Theotokos*) » (Catéchisme, n° 495).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM (CEC 495)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "L'envoi du Fils et l'envoi de l'Esprit sont inséparables : l'Esprit met en nous la prière du Fils.",
+   "apres": "Paul reprend le verbe du verset 4, “Dieu envoya son Fils” (Galates 4:4), pour dire qu’il “a envoyé dans nos cœurs l’Esprit de son Fils”. En grec, c’est le même mot, *exapesteilen*. Les deux envois vont ensemble : le Fils prend notre condition, l’Esprit fait de nous des fils. Le Catéchisme le dit : « Du commencement à la consommation du temps, quand Dieu envoie son Fils, il envoie toujours son Esprit » (n° 743). L’Esprit met alors dans le cœur du croyant la prière du Fils, “Abba”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/galatians/4.htm (ἐξαπέστειλεν en 4:4 et 4:6)",
+    "https://www.vatican.va/archive/FRA0013/__P1Z.HTM (CEC 742-743)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "4:10",
+   "action": "supprimer",
+   "idee": "Paul blâme le retour aux observances de calendrier.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi qui lui soit propre ; la liberté chrétienne à l'égard des anciennes servitudes est portée par Galates 5:1.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "4:19",
+   "action": "reecrire",
+   "idee": "La vie chrétienne consiste à laisser le Christ prendre forme dans le croyant.",
+   "apres": "Paul se compare à une mère qui endure “les douleurs de l’enfantement”, jusqu’à ce que le Christ soit “formé” en ses fidèles. Le verbe grec *morphoō*, « donner forme », dit une forme qui se dessine peu à peu. La vie chrétienne consiste en cela : le Christ lui-même prend forme dans le croyant, au long de toute sa vie. Le Catéchisme cite ce verset : « Les disciples du Christ doivent se conformer à Lui jusqu’à ce qu’il soit formé en eux » (n° 562).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/galatians/4.htm (μορφωθῇ)",
+    "https://biblehub.com/greek/3445.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 562)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "4:24",
+   "action": "reecrire",
+   "idee": "L'Église lit l'Écriture selon le sens allégorique : les événements anciens prennent leur signification dans le Christ.",
+   "apres": "“Il y a là une allégorie” traduit un verbe grec que le Nouveau Testament n’emploie qu’ici, *allēgoreō*, « parler en figure ». Paul lit l’histoire d’Agar et de Sara comme un récit qui en annonce un autre : deux femmes, deux alliances. L’Église a reçu de lui cette lecture. Elle appelle sens allégorique la signification que les événements prennent dans le Christ : ainsi, dit le Catéchisme, « la traversée de la Mer Rouge est un signe de la victoire du Christ, et ainsi du Baptême » (n° 117).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/238.htm",
+    "https://www.vatican.va/archive/FRA0013/__PR.HTM (CEC 117)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "4:26",
+   "action": "reecrire",
+   "idee": "L'Église est la Jérusalem d'en haut, notre mère, qui enfante des fils libres.",
+   "apres": "Paul oppose deux villes : “la Jérusalem d’aujourd’hui” (Galates 4:25), esclave, et “la Jérusalem d’en haut”, libre, qui est “notre mère”. L’Église a reconnu sa propre figure dans cette mère : le Catéchisme compte « la Jérusalem d’en haut » et « notre mère » parmi les noms de l’Église (n° 757). Une mère donne la vie. L’Église enfante des fils libres, qui sont, à la manière d’Isaac, “enfants de la promesse” (Galates 4:28).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 757)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "La liberté chrétienne est un don obtenu par la croix du Christ, qui a racheté les hommes de l'esclavage du péché.",
+   "apres": "La liberté chrétienne est un don obtenu sur la croix avant d’être un effort de l’homme. Le Catéchisme cite ce verset et en donne la raison : « Par sa Croix glorieuse, le Christ a obtenu le salut de tous les hommes. Il les a rachetés du péché qui les détenait en esclavage » (n° 1741). Celui que le Christ a délivré peut pourtant retomber sous le joug, et Paul demande : “Tenez donc ferme”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5I.HTM (CEC 1741)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "5:4",
+   "action": "supprimer",
+   "idee": "Être déchu de la grâce en cherchant la justice par la Loi.",
+   "apres": "",
+   "raison": "La justification par la grâce est portée par Romains 3:24 ; la perte de la grâce par le péché grave, par Galates 5:21.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "5:6",
+   "action": "reecrire",
+   "idee": "La charité est la forme de la foi : la foi vivante est celle qui agit par l'amour.",
+   "apres": "Paul parle d’une foi “qui agit par la charité”. Le grec *energoumenē* dit une force à l’œuvre : la charité donne à la foi son énergie. Saint Thomas d’Aquin en tire une formule restée classique : la charité est appelée la forme de la foi, parce que l’acte de foi est achevé et formé par elle (Somme théologique, II-II, q. 4, a. 3). Sans la charité, la foi peut subsister, mais elle reste inachevée ; la foi vivante est celle qui aime.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/galatians/5.htm (ἐνεργουμένη)",
+    "https://www.newadvent.org/summa/3004.htm (II-II, q. 4, a. 3)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "5:13",
+   "action": "reecrire",
+   "idee": "La liberté chrétienne se vit en servant les autres par amour, à l'exemple du Christ serviteur.",
+   "apres": "Paul joue sur les mots. À ceux que le Christ a libérés, il demande : “mettez-vous au service les uns des autres”, et le grec dit *douleuete*, du verbe qui désigne le travail de l’esclave. Le chrétien libre choisit de servir, “par l’amour” et sans contrainte. Il suit en cela le Christ, venu “pour servir et donner sa vie en rançon pour la multitude” (Marc 10:45).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1398.htm",
+    "https://biblehub.com/interlinear/galatians/5.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "5:14",
+   "action": "supprimer",
+   "idee": "Toute la Loi s'accomplit dans l'amour du prochain.",
+   "apres": "",
+   "raison": "Idée portée par Romains 13:10 (l'amour, plénitude de la Loi, avec le double commandement de l'amour).",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "5:17",
+   "action": "supprimer",
+   "idee": "Le combat de la chair et de l'Esprit.",
+   "apres": "",
+   "raison": "Idée portée par Romains 7:17 (la concupiscence selon le concile de Trente) et Romains 8:6 (la chair n'est pas le corps).",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "5:21",
+   "action": "reecrire",
+   "idee": "Un baptisé peut perdre la grâce : le péché mortel exclut du Royaume s'il n'est pas racheté par le repentir.",
+   "apres": "Paul avertit des baptisés : “ceux qui agissent ainsi n’hériteront pas du règne de Dieu”. Un chrétien peut donc perdre la vie reçue au baptême. L’Église nomme ce péché mortel : il « entraîne la perte de la charité et la privation de la grâce sanctifiante », et, s’il n’est pas racheté par le repentir et le pardon de Dieu, « il cause l’exclusion du Royaume du Christ » (Catéchisme, n° 1861).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM (CEC 1861)",
+    "https://www.vatican.va/archive/FRA0013/__P65.HTM (CEC 1852)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "5:22",
+   "action": "reecrire",
+   "idee": "L'Esprit fait mûrir dans le croyant un seul fruit, où l'amour vient en tête, prémices de la gloire.",
+   "apres": "Paul parle des “œuvres de la chair” (Galates 5:19) au pluriel, puis du “fruit de l’Esprit” au singulier, en grec *karpos*. Le péché éparpille la vie en actes qui se contredisent ; l’Esprit fait mûrir une seule vie, où l’amour vient en tête. Le Catéchisme relève cette opposition (n° 1852) et définit les fruits de l’Esprit comme « des perfections que forme en nous le Saint-Esprit comme des prémices de la gloire éternelle » (n° 1832). Suivant la Bible latine, la tradition de l’Église en compte douze.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/galatians/5.htm (ἔργα pluriel, καρπὸς singulier)",
+    "https://www.vatican.va/archive/FRA0013/__P65.HTM (CEC 1852)",
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM (CEC 1832)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "5:24",
+   "action": "supprimer",
+   "idee": "Crucifier la chair avec ses passions.",
+   "apres": "",
+   "raison": "Idée portée par Romains 8:13 (la mortification par l'Esprit) et Romains 6:3.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "6:1",
+   "action": "reecrire",
+   "idee": "Reprendre un frère qui a péché, c'est le relever avec douceur, en se sachant soi-même fragile.",
+   "apres": "“Redressez” traduit le grec *katartizō*, le verbe des pêcheurs qui réparent leurs filets : “en train de réparer leurs filets” (Matthieu 4:21). Reprendre un frère tombé, c’est le remettre en état, comme on raccommode un filet pour qu’il serve de nouveau. Paul demande de le faire “dans un esprit de douceur”, en sachant qu’on peut soi-même être tenté et tomber.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2675.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "6:2",
+   "action": "reecrire",
+   "idee": "La loi du Christ est de porter les fardeaux des autres comme il a porté sa croix et nos péchés.",
+   "apres": "“Portez” traduit le grec *bastazō*, le verbe que Jean emploie pour Jésus marchant vers le Calvaire : “Portant lui-même sa croix” (Jean 19:17). La “loi du Christ” consiste à faire pour les autres ce qu’il a fait pour nous. Il “a porté lui-même nos péchés sur le bois” (1 Pierre 2:24), et le chrétien porte à son tour une part de ce qui accable ses frères, leurs fautes comme leurs peines.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/941.htm (Jn 19:17 ; Ga 6:2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "6:7",
+   "action": "reecrire",
+   "idee": "La vie présente est le temps des semailles : on ne trompe pas Dieu, et la moisson sera éternelle.",
+   "apres": "“On ne se moque pas de Dieu” : le grec *myktērizō*, formé sur *myktēr*, « le nez », veut dire lever le nez avec mépris. On ne trompe pas Dieu. Paul prend l’image des semailles : la vie présente est le temps où l’on sème, la vie éternelle sera la moisson. Le Catéchisme le dit à sa manière : « La mort met fin à la vie de l’homme comme temps ouvert à l’accueil ou au rejet de la grâce divine manifestée dans le Christ » (n° 1021).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3456.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2G.HTM (CEC 1021)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "6:10",
+   "action": "supprimer",
+   "idee": "Faire le bien envers tous.",
+   "apres": "",
+   "raison": "Note générale sur la charité, qui conviendrait sous de nombreux versets ; le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "6:14",
+   "action": "reecrire",
+   "idee": "La croix, scandale et folie pour le monde, est la seule fierté du chrétien, parce que le salut vient par elle.",
+   "apres": "La croix était pour les uns un scandale, pour les autres une folie : “un Christ crucifié, scandale pour les Juifs, folie pour les païens” (1 Corinthiens 1:23). Paul en fait sa seule fierté, parce que le salut est venu par elle. L’Église a repris ce verset au seuil de la Passion : l’introït de la messe du soir du Jeudi saint en est tiré, et il chante qu’il convient de nous glorifier dans la croix de notre Seigneur Jésus Christ.",
+   "raison": "",
+   "sources": [
+    "https://fr.aleteia.org/2019/04/17/tresor-du-gregorien-lintroit-nos-autem-gloriari-du-jeudi-saint/ (introït Nos autem gloriari, d’après Ga 6:14)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "galates",
+   "ref": "6:15",
+   "action": "supprimer",
+   "idee": "La création nouvelle.",
+   "apres": "",
+   "raison": "Idée portée par 2 Corinthiens 5:17 (la créature nouvelle donnée par le baptême).",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "6:16",
+   "action": "supprimer",
+   "idee": "L'Israël de Dieu.",
+   "apres": "",
+   "raison": "Le sens de l'expression est discuté et aucun enseignement de l'Église ne s'y rattache en propre ; le peuple de Dieu rassemblé dans le Christ est porté par 1 Pierre 2:9, la fidélité de Dieu à Israël par Romains 11.",
+   "sources": []
+  },
+  {
+   "livre": "galates",
+   "ref": "6:17",
+   "action": "reecrire",
+   "idee": "L'apôtre porte dans son corps la passion de Jésus, signe qu'il lui appartient.",
+   "apres": "Les “marques” se disent en grec *stigmata* : le signe imprimé dans la chair d’un esclave ou d’un soldat pour dire à qui il appartient. Les marques de Paul sont les cicatrices des coups reçus pour l’Évangile : “Trois fois j’ai été battu de verges, une fois lapidé” (2 Corinthiens 11:25). Elles le désignent comme l’homme de Jésus. L’apôtre porte dans sa chair la passion de son Seigneur, comme il l’écrit ailleurs : “nous portons toujours en notre corps la mort de Jésus” (2 Corinthiens 4:10).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4742.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:1",
+   "action": "supprimer",
+   "idee": "Les fidèles appelés « saints ».",
+   "apres": "",
+   "raison": "Idée portée par Romains 1:7 (tous les baptisés sont saints, mis à part pour Dieu).",
+   "sources": []
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Le Père bénit le premier en donnant ; la liturgie de l'Église lui rend cette bénédiction en action de grâce.",
+   "apres": "Le même mot revient trois fois : “Béni soit Dieu”, qui “nous a bénis de toute bénédiction spirituelle”. Dieu bénit le premier, en donnant, et l’homme le bénit en retour, en rendant grâce. Le Catéchisme s’appuie sur ce passage pour parler de la liturgie (n° 1077) : « Bénir est une action divine qui donne la vie et dont le Père est la source », une bénédiction « à la fois parole et don » (n° 1078). La liturgie de l’Église répond à ce don par la foi et l’amour (n° 1083).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2Q.HTM (CEC 1077, 1078, 1083)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "La sainteté que Dieu a voulue pour tous avant la création est déjà accomplie en Marie, élue sainte et immaculée.",
+   "apres": "Dieu a choisi les croyants “avant la création du monde” pour qu’ils soient “saints et immaculés devant lui”. Ce dessein s’est accompli pleinement en une créature, Marie. Le Catéchisme lui applique ce verset : le Père « l’a élue en Lui, dès avant la fondation du monde, pour être sainte et immaculée en sa présence, dans l’amour » (n° 492). Rachetée par les mérites de son Fils, elle a été préservée de tout péché dès sa conception.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM (CEC 491-492)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Dieu prédestine à l'adoption filiale, par amour ; il ne prédestine personne à l'enfer.",
+   "apres": "Le mot “prédestinés” peut inquiéter. Paul dit à quoi Dieu destine l’homme : à “l’adoption filiale”, à devenir son enfant, et cela par pure “bienveillance”. La prédestination dont parle l’Écriture est un dessein d’amour. L’Église l’affirme : « Dieu ne prédestine personne à aller en enfer » ; il faut pour cela « une aversion volontaire de Dieu (un péché mortel), et y persister jusqu’à la fin » (Catéchisme, n° 1037). Celui qui se perd refuse lui-même l’amour qui l’appelait.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM (CEC 1037)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "La rédemption vient avant tout par le sang de la croix, mais elle est à l'œuvre dans toute la vie du Christ.",
+   "apres": "Paul nomme le prix de la rédemption : “par son sang”. Le Catéchisme cite ce verset : « La Rédemption nous vient avant tout par le sang de la Croix », et il ajoute aussitôt : « mais ce mystère est à l’œuvre dans toute la vie du Christ » (n° 517). La croix couronne une vie tout entière donnée : de la crèche à Pâques, chaque acte de Jésus appartient déjà à l’œuvre qui délivre du péché.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 517)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Le « mystère » est le dessein de Dieu révélé dans le Christ : Dieu se révèle lui-même et fait connaître sa volonté.",
+   "apres": "Pour Paul, le “mystère” est le dessein de Dieu, longtemps caché et maintenant dévoilé dans le Christ ; le verset suivant en donne le contenu, tout réunir sous le Christ. Le concile Vatican II a repris ces mots au début de sa constitution sur la Révélation (*Dei Verbum*, n° 2), et le Catéchisme les cite : « Il a plu à Dieu dans sa sagesse et sa bonté de se révéler en personne et de faire connaître le mystère de sa volonté » (n° 51).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PG.HTM (CEC 51, citant DV 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:10",
+   "action": "reecrire",
+   "idee": "Le Christ récapitule en lui toute l'histoire humaine et tout l'univers.",
+   "apres": "“Récapituler” traduit le grec *anakephalaioō*, « résumer », « réunir en un tout ». Paul emploie le même verbe quand il écrit que les commandements “se résument” (Romains 13:9) dans l’amour du prochain. Ici, c’est toute l’histoire et tout l’univers qui se résument dans le Christ. Saint Irénée de Lyon a repris ce mot, et le Catéchisme cite sa parole : le Fils fait homme « a récapitulé en lui-même la longue histoire des hommes et nous a procuré le salut en raccourci » (n° 518).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/346.htm (Ep 1:10 ; Rm 13:9)",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 518, Irénée, hær. 3, 18, 1)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "Le sceau de l'Esprit marque l'appartenance totale au Christ : l'Église le donne dans la confirmation.",
+   "apres": "Le “sceau” marque un objet comme appartenant à son propriétaire. Paul dit que les croyants ont été “marqués du sceau de l’Esprit Saint”. L’Église a gardé ce mot dans le rite de la confirmation, qui se fait avec ces paroles : « Sois marqué de l’Esprit Saint, le don de Dieu » (Catéchisme, n° 1300). Ce sceau « marque l’appartenance totale au Christ, la mise à son service pour toujours » (n° 1296), et c’est pourquoi la confirmation ne se reçoit qu’une fois.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3M.HTM (CEC 1296, 1300)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "L'Esprit est l'acompte de l'héritage : le croyant possède déjà une part réelle de la vie éternelle, garantie du reste.",
+   "apres": "“Acompte” traduit le grec *arrabōn*, venu de l’hébreu *‘ērābôn*, le “gage” (Genèse 38:17) que Tamar demande à Juda. C’est la part versée d’avance qui garantit le paiement entier. L’Esprit Saint donné au croyant est cet acompte : déjà une part réelle de l’héritage, et la garantie du reste. Celui qui a reçu l’Esprit possède dès maintenant le commencement de la vie éternelle, et Dieu s’engage à lui donner la suite.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/728.htm (origine hébraïque, Gn 38:17-20)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:18",
+   "action": "reecrire",
+   "idee": "La foi est une lumière que Dieu donne au cœur, centre de la personne, pour qu'il connaisse l'espérance promise.",
+   "apres": "Paul demande pour les croyants des “yeux” au cœur. Dans la Bible, le cœur est le centre même de la personne. Le Catéchisme le dit : « Le cœur est la demeure où je suis, où j’habite », et il est « le lieu de la vérité, là où nous choisissons la vie ou la mort » (n° 2563). La foi est une lumière que Dieu met en ce centre : elle ne voit pas encore l’héritage promis, mais elle en mesure déjà la grandeur et en vit dans l’espérance.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM (CEC 2563)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité siège à la droite du Père avec son humanité glorifiée.",
+   "apres": "“Assieds-toi à ma droite” (Psaumes 110:1), disait Dieu au Messie. Paul voit cette parole accomplie : le Père a fait asseoir le Christ ressuscité à sa droite. Le Catéchisme cite saint Jean Damascène : « Par droite du Père nous entendons la gloire et l’honneur de la divinité », où le Fils s’est assis « corporellement » après son incarnation (n° 663). Avec le Christ, un homme siège désormais auprès du Père, dans sa chair glorifiée.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (CEC 663)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:22",
+   "action": "supprimer",
+   "idee": "Le Christ tête de l'Église.",
+   "apres": "",
+   "raison": "Idée portée par Colossiens 1:18 (le Christ tête du corps qu'est l'Église) ; le verset suivant (Éphésiens 1:23) porte l'idée propre du passage.",
+   "sources": []
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "1:23",
+   "action": "reecrire",
+   "idee": "L'Église est la plénitude du Christ : celui qui remplit tout veut être complété par son corps.",
+   "apres": "Paul appelle l’Église “la plénitude” du Christ, en grec *plērōma*, « ce qui remplit », « ce qui complète ». Le Christ remplit tout, et il veut pourtant être complété par son corps. Saint Jean Chrysostome s’en émerveillait : la tête est complétée par le corps, et le Christ l’est par l’Église, faite de tous ses membres (Homélies sur l’Épître aux Éphésiens, 3).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/230103.htm (Chrysostome, homélie 3 sur Éphésiens)",
+    "https://biblehub.com/greek/4138.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "Le diable agit réellement chez ceux qui refusent Dieu, mais sa puissance est limitée : il n'est qu'une créature.",
+   "apres": "Paul nomme une puissance à l’œuvre chez ceux qui refusent Dieu : “le prince du royaume de l’air”, le diable. L’Église tient à la fois la réalité de son action et ses limites : « La puissance de Satan n’est cependant pas infinie. Il n’est qu’une créature, puissante du fait qu’il est pur esprit, mais toujours une créature : il ne peut empêcher l’édification du Règne de Dieu » (Catéchisme, n° 395). Le Christ règne “bien au-dessus de toute principauté” (Éphésiens 1:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 395)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:3",
+   "action": "supprimer",
+   "idee": "Par nature voués à la colère.",
+   "apres": "",
+   "raison": "Idée (le péché originel reçu en naissant) portée par Romains 5:12.",
+   "sources": []
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "Dieu est riche en miséricorde : c'est le Père que Jésus révèle, qui rend la vie à ceux qui étaient morts.",
+   "apres": "Saint Jean-Paul II a pris ces mots pour titre de son encyclique sur la miséricorde, *Dives in misericordia*, « riche en miséricorde » (1980), et il l’ouvre en disant que c’est ce Dieu que Jésus Christ nous a révélé comme Père. La miséricorde est l’amour de Dieu tourné vers l’homme perdu. Paul en montre la mesure au verset suivant : Dieu nous a rendus à la vie “alors que nous étions morts par nos fautes” (Éphésiens 2:5).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:6",
+   "action": "reecrire",
+   "idee": "Par le baptême, le croyant participe déjà réellement à la vie céleste du Christ ressuscité.",
+   "apres": "Paul met les verbes au passé : Dieu “nous a ressuscités”, il “nous a fait asseoir dans les cieux”. Le Catéchisme cite ce verset et l’explique : « Unis au Christ par le Baptême, les croyants participent déjà réellement à la vie céleste du Christ ressuscité » (n° 1003). Cette vie est encore cachée, “cachée avec le Christ en Dieu” (Colossiens 3:3), mais elle est réelle : le baptisé vit sur la terre, et dans le Christ il a déjà sa place auprès du Père.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 1003)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:8",
+   "action": "reecrire",
+   "idee": "Même la foi, et jusqu'à son commencement, est un don de la grâce.",
+   "apres": "Le salut vient “par la grâce”, “au moyen de la foi”, et Paul ajoute : “cela ne vient pas de vous, c’est le don de Dieu”. La foi elle-même, par laquelle on reçoit le salut, est un don. Le concile d’Orange, en 529, cite ce verset pour l’enseigner : la croissance de la foi, et aussi son commencement et le désir même de croire, viennent de la grâce, par l’inspiration de l’Esprit Saint, qui tourne la volonté de l’incrédulité vers la foi (canon 5).",
+   "raison": "",
+   "sources": [
+    "https://www.ewtn.com/catholicism/library/local-council-history-and-text-1472 (Orange, canon 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "Les bonnes œuvres ne sont pas la cause du salut mais son but : Dieu les a préparées pour ceux qu'il a recréés dans le Christ.",
+   "apres": "“Son ouvrage” traduit le grec *poiēma*, « ce qui est fait », d’où vient notre mot « poème ». Les croyants sont l’œuvre de Dieu, “créés dans le Christ Jésus”. Les bonnes œuvres ne leur obtiennent pas le salut, Paul vient de l’exclure (Éphésiens 2:9) : elles en sont le but. Dieu les a “préparées d’avance”, et le croyant y avance comme sur un chemin tracé pour lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4161.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Le Christ est en personne notre paix : par sa croix il a réconcilié Juifs et païens en un seul peuple.",
+   "apres": "Le “mur” abattu séparait Israël et les nations. Paul identifie la paix à une personne : “c’est lui qui est notre paix”, et il l’a faite “dans sa chair”, sur la croix. Le concile Vatican II reprend ce passage : le Christ, « notre paix, a réconcilié les Juifs et les Gentils par sa croix », et des deux il a fait un seul peuple en lui-même (Nostra aetate, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html (n° 4)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:15",
+   "action": "reecrire",
+   "idee": "Les rites qui séparaient Israël des nations annonçaient le Christ et cessent à sa venue, pour qu'un seul peuple naisse en lui.",
+   "apres": "La Loi “avec ses commandements et leurs prescriptions” mettait Israël à part des nations : circoncision, règles de pureté, interdits de nourriture. Le Christ l’a abolie en ce sens. Saint Thomas d’Aquin explique pourquoi ces rites devaient cesser à sa venue : ils annonçaient le Christ à venir, et la figure s’efface quand paraît la réalité qu’elle annonçait (Somme théologique, I-II, q. 103, a. 3). Les commandements moraux demeurent. Le mur des rites tombe, pour qu’un “seul homme nouveau” naisse des deux peuples.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/2103.htm (I-II, q. 103, a. 3)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "La prière chrétienne va au Père, par le Fils, dans l'Esprit.",
+   "apres": "Une seule phrase nomme les trois personnes divines : “par lui”, le Christ, nous avons accès “auprès du Père”, “dans un seul Esprit”. Le mot grec *prosagōgē* veut dire « accès », « approche » : la possibilité de s’avancer jusqu’à Dieu. Toute prière chrétienne suit ce chemin, et la messe le montre : la prière eucharistique s’achève en rendant gloire au Père « par lui, avec lui et en lui », le Christ, « dans l’unité du Saint-Esprit ».",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4318.htm",
+    "https://www.vannes.catholique.fr/wp-content/uploads/2021/11/Quelques-traductions-nouvelles-du-MR.pdf (doxologie, Missel romain 2021)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:20",
+   "action": "supprimer",
+   "idee": "L'Église bâtie sur les apôtres, le Christ pierre d'angle.",
+   "apres": "",
+   "raison": "Idée portée par 1 Corinthiens 3:11 (le Christ fondement et pierre d'angle) et Romains 1:1 (l'Église apostolique).",
+   "sources": []
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "2:21",
+   "action": "supprimer",
+   "idee": "L'Église, temple saint.",
+   "apres": "",
+   "raison": "Idée portée par 1 Corinthiens 3:16 (la communauté, temple où l'Esprit habite) et 1 Pierre 2:5.",
+   "sources": []
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Avec le Christ et ses apôtres, la Révélation publique est achevée ; l'Église en saisit peu à peu toute la portée.",
+   "apres": "Le mystère caché aux générations passées est “maintenant” révélé aux apôtres et aux prophètes. Avec le Christ et ses apôtres, la Révélation est complète. Le Catéchisme le dit : l’économie chrétienne, Alliance nouvelle et définitive, « ne passera donc jamais », et « aucune nouvelle révélation publique n’est dès lors à attendre » avant la venue glorieuse du Christ (n° 66). Elle n’est pourtant « pas complètement explicitée » : il reste à la foi de l’Église d’en saisir peu à peu toute la portée.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM (CEC 66)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "3:6",
+   "action": "reecrire",
+   "idee": "Tous les peuples forment un seul corps dans le Christ : c'est le sens du mot « catholique ».",
+   "apres": "Le mystère tient en trois mots que Paul construit sur la préposition grecque *syn*, « avec » : les païens sont cohéritiers, membres d’“un même corps”, coparticipants de la promesse. Le deuxième, *syssōmos*, ne se trouve nulle part ailleurs dans le Nouveau Testament. Les peuples entrent dans l’Église à égalité, dans un seul corps. C’est le sens du mot « catholique » : l’Église « est catholique parce qu’elle est envoyée en mission par le Christ à l’universalité du genre humain » (Catéchisme, n° 831).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4954.htm",
+    "https://biblehub.com/interlinear/ephesians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 831)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "3:10",
+   "action": "reecrire",
+   "idee": "L'Église, où des peuples si divers deviennent un seul corps, fait voir la sagesse de Dieu jusqu'aux anges.",
+   "apres": "“Dans son infinie diversité” traduit le grec *polypoikilos*, « aux multiples couleurs », un mot qui se disait d’une étoffe ou d’une peinture bigarrée ; le Nouveau Testament ne l’emploie qu’ici. Cette sagesse se laisse voir dans l’Église, où des peuples si divers deviennent un seul corps. Les anges eux-mêmes l’apprennent par elle. Pierre le dit de l’Évangile annoncé : “Les anges eux-mêmes désirent y plonger le regard” (1 Pierre 1:12).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4182.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "3:12",
+   "action": "supprimer",
+   "idee": "L'assurance d'accéder à Dieu.",
+   "apres": "",
+   "raison": "Idée portée par Hébreux 4:16 (s'approcher avec assurance, Catéchisme n° 2778) et par Éphésiens 2:18 (l'accès au Père par le Christ dans l'Esprit).",
+   "sources": []
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "3:15",
+   "action": "reecrire",
+   "idee": "Toute paternité vient de Dieu : la paternité divine est la source de la paternité humaine.",
+   "apres": "Paul fait un jeu de mots que le français ne rend pas : le grec *patēr*, « père », et *patria*, « famille », un mot formé sur le premier. Toute famille tient son nom du Père : ce sont les pères humains qui reflètent la paternité de Dieu, et non l’inverse. Le Catéchisme en tire une conséquence : « La paternité divine est la source de la paternité humaine », et « c’est elle qui fonde l’honneur des parents » (n° 2214).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3965.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM (CEC 2214)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "3:17",
+   "action": "reecrire",
+   "idee": "Par la foi, le Christ vient habiter à demeure dans le cœur du croyant.",
+   "apres": "“Habite” traduit le grec *katoikeō* : s’installer à demeure, à la différence de *paroikeō*, séjourner en passant. Paul demande au Père que le Christ s’établisse durablement dans le cœur, “par la foi”. Jésus l’avait promis : “nous viendrons vers lui et, chez lui, nous ferons notre demeure” (Jean 14:23). Les images qui suivent disent sur quoi tient cette demeure : les croyants sont “enracinés et fondés dans l’amour”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2730.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "3:18",
+   "action": "reecrire",
+   "idee": "Les dimensions de l'amour du Christ se mesurent à la croix.",
+   "apres": "Paul nomme la largeur, la longueur, la hauteur et la profondeur sans dire de quoi. Saint Augustin y a vu la croix : la largeur de la traverse où s’étendent les mains, la longueur du sol jusqu’à la traverse, la hauteur où repose la tête, la profondeur cachée dans la terre (De la doctrine chrétienne, II, 41). Il y lit toute la vie chrétienne : faire le bien, persévérer, espérer le ciel, respecter les sacrements. L’amour du Christ se mesure à sa croix.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/12022.htm (II, 41, 62)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "3:19",
+   "action": "supprimer",
+   "idee": "La plénitude de Dieu, la divinisation.",
+   "apres": "",
+   "raison": "Idée portée par 2 Pierre 1:4 (la participation à la nature divine, saint Athanase).",
+   "sources": []
+  }
+ ]
+}

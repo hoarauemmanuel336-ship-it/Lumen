@@ -1,0 +1,1069 @@
+{
+ "unite": 40,
+ "decisions": [
+  {
+   "livre": "romains",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "L'apôtre est l'envoyé du Christ, comme le Christ est l'envoyé du Père, et l'Église reste fondée sur cette mission.",
+   "apres": "« Apôtre » traduit le grec *apostolos*, « envoyé ». Paul ne s’est pas donné cette charge : il y a été “appelé” et “mis à part”. Jésus avait dit aux Douze : “Comme le Père m’a envoyé, moi aussi je vous envoie” (Jean 20:21). L’envoi part du Père, passe par le Fils et rejoint les apôtres. L’Église se dit apostolique parce qu’elle repose sur eux, garde leur enseignement et reste conduite par leurs successeurs, les évêques unis au successeur de Pierre (Catéchisme, n° 857-858).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 857-858)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Le Christ est une seule personne : fils de David par sa naissance humaine, et Fils de Dieu, ce que sa résurrection manifeste avec puissance.",
+   "apres": "Paul dit le Fils en deux traits : “né de la descendance de David selon la chair”, puis “établi Fils de Dieu avec puissance” par sa résurrection (Romains 1:4). Le premier dit sa naissance humaine dans la lignée royale promise, le second la gloire qui se révèle à Pâques. Jésus n’est pas devenu Fils de Dieu en ressuscitant : le Catéchisme lit ici que sa filiation divine, qu’il avait depuis toujours, apparaît alors dans la puissance de son humanité glorifiée (n° 445).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 445)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Croire est une obéissance : écouter Dieu qui parle et se remettre librement à sa parole.",
+   "apres": "Le mot grec traduit par “obéissance”, *hypakoē*, est formé sur le verbe *akouō*, « entendre » : obéir, c’est se mettre à l’écoute. Le latin fait le même chemin, et le Catéchisme s’en sert : « Obéir (*ob-audire*) dans la foi, c’est se soumettre librement à la parole écoutée » (n° 144). Pour Paul, croire, c’est d’abord entendre Dieu qui parle, puis lui remettre sa vie. Il a reçu sa mission pour que toutes les nations entrent dans cette écoute.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/1.htm",
+    "https://biblehub.com/greek/5218.htm",
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM (CEC 144) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "Tous les baptisés sont “saints” : mis à part pour Dieu par son appel, avant tout effort de leur part.",
+   "apres": "Paul nomme “saints” tous les chrétiens de Rome. Le mot grec *hagios* désigne ce qui est mis à part pour Dieu : la sainteté commence par l’appel de Dieu, qui choisit et consacre. Paul le rappelle aux Corinthiens, dont il connaît pourtant les fautes : “vous avez été lavés, vous avez été sanctifiés, vous avez été justifiés au nom du Seigneur Jésus Christ” (1 Corinthiens 6:11). Reçue au baptême, cette sainteté demande ensuite à grandir dans toute la vie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/1.htm",
+    "https://biblehub.com/greek/40.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "L'action de grâce chrétienne monte vers le Père par Jésus Christ.",
+   "apres": "Paul rend grâce “par Jésus Christ” : la reconnaissance du chrétien passe par le Fils pour monter jusqu’au Père. Le verbe grec *eucharisteō*, « rendre grâce », a donné son nom à l’Eucharistie, la grande action de grâce de l’Église. Le Catéchisme remarque que les lettres de Paul s’ouvrent et se ferment souvent par une action de grâce où le Seigneur Jésus est toujours présent, et que « tout événement et tout besoin peuvent devenir offrande d’action de grâces » (n° 2638).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM (CEC 1328)",
+    "https://www.vatican.va/archive/FRA0013/__P94.HTM (CEC 2638)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Le chrétien confesse l'Évangile sans honte, parce que la force qui sauve vient de Dieu.",
+   "apres": "Paul répond à une parole de Jésus, qui aura honte, à sa venue, de celui qui “aura honte de moi et de mes paroles” (Marc 8:38). Il peut tenir ferme parce que l’Évangile est “puissance de Dieu” : la force qui sauve vient de Dieu lui-même. L’Église en fait un devoir pour tout baptisé : le disciple du Christ « ne doit pas seulement garder la foi et en vivre », il doit aussi la professer et en témoigner (Catéchisme, n° 1816).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1816)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:17",
+   "action": "reecrire",
+   "idee": "La justice de Dieu révélée dans l'Évangile est celle par laquelle Dieu rend juste celui qui croit.",
+   "apres": "“La justice de Dieu” désigne ici la justice que Dieu donne. Le concile de Trente l’enseigne à propos de la justification : la justice qui nous rend justes est la justice de Dieu, non celle par laquelle il est juste lui-même, mais celle par laquelle il nous rend justes (session 6, chapitre 7). Paul s’appuie sur le prophète : “le juste vivra par sa foi” (Habacuc 2:4). La foi reçoit ce don et en vit, du premier pas jusqu’au terme.",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (chap. 7)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:18",
+   "action": "reecrire",
+   "idee": "La colère de Dieu n'est pas une passion : c'est son jugement juste contre le mal.",
+   "apres": "Saint Thomas d’Aquin explique ce que l’Écriture appelle “la colère de Dieu”. On la lui attribue par image, à cause de la ressemblance des effets : punir est l’acte propre de l’homme en colère, et l’on appelle colère la peine que Dieu inflige (Somme théologique, I, q. 3, a. 2). Elle désigne le juste jugement du Dieu saint contre le mal. Paul la voit tomber sur ceux qui “retiennent la vérité captive” : ils savent ce qui est vrai et l’étouffent.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/1003.htm (I, q. 3, a. 2, ad 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "La raison humaine peut connaître Dieu avec certitude à partir de la création.",
+   "apres": "Paul affirme que l’homme peut connaître Dieu en regardant ses œuvres, et l’Église en a fait un enseignement de foi. Le concile Vatican I déclare que Dieu, principe et fin de toutes choses, « peut être connu avec certitude par la lumière naturelle de la raison humaine à partir des choses créées » (Catéchisme, n° 36). C’est pourquoi les hommes sont “inexcusables” : la création parlait de son Créateur. Cette connaissance reste limitée, et l’homme a besoin que Dieu se révèle lui-même (n° 38).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PC.HTM (CEC 36, 38)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:21",
+   "action": "reecrire",
+   "idee": "Le péché commence par le refus de rendre gloire et grâce à Dieu, et ce refus obscurcit l'intelligence.",
+   "apres": "Paul place l’ingratitude au départ de l’égarement : les hommes ont connu Dieu, mais “ne lui ont pas rendu la gloire ni l’action de grâce”. L’obscurité du cœur vient ensuite. Rendre gloire à Dieu, c’est l’adorer, et le Catéchisme le dit simplement : « Adorer Dieu, c’est le reconnaître comme Dieu, comme le Créateur et le Sauveur » (n° 2096). Celui qui refuse cette reconnaissance perd la vérité sur Dieu, puis sur lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM (CEC 2096) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:23",
+   "action": "reecrire",
+   "idee": "L'idolâtrie échange la gloire de Dieu contre une créature.",
+   "apres": "Paul reprend les mots du psaume qui raconte le veau d’or : “Ils échangèrent leur gloire contre l’image d’un bœuf qui broute l’herbe” (Psaumes 106:20). Il y voit le geste de toute idolâtrie : mettre une créature à la place de Dieu. Le Catéchisme précise qu’elle ne concerne pas seulement les faux cultes du paganisme : elle « reste une tentation constante de la foi » et « consiste à diviniser ce qui n’est pas Dieu » (n° 2113).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/romans/1-23.htm (renvoi au Psaume 106:20)",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (CEC 2113) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:24",
+   "action": "reecrire",
+   "idee": "Dieu “livre” l'homme à ses choix : il respecte sa liberté sans jamais être la cause du mal.",
+   "apres": "Paul répète que Dieu “les a livrés” (Romains 1:26 ; 1:28). Dieu ne pousse personne au mal : il laisse l’homme aller là où il a choisi d’aller, et le péché porte alors ses propres fruits. Le Catéchisme le dit nettement : Dieu « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral ». « Il le permet cependant, respectant la liberté de sa créature », et il sait en tirer le bien (n° 311).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 311) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "1:26",
+   "action": "reecrire",
+   "idee": "Les actes homosexuels sont contraires au dessein du Créateur ; les personnes sont accueillies avec respect et appelées à la chasteté.",
+   "apres": "Paul parle de relations “contre nature”, contraires à l’union de l’homme et de la femme voulue par le Créateur. Le Catéchisme cite ce passage parmi les textes de l’Écriture qui présentent les actes homosexuels « comme des dépravations graves », et la Tradition les déclare « intrinsèquement désordonnés » (n° 2357). Les personnes, elles, « doivent être accueillies avec respect, compassion et délicatesse » (n° 2358), et elles sont appelées, comme tout chrétien, à la chasteté (n° 2359).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P80.HTM (CEC 2357-2359)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:1",
+   "action": "reecrire",
+   "idee": "On peut juger qu'un acte est mauvais, mais le jugement des personnes appartient à Dieu.",
+   "apres": "Paul surprend celui qui juge en train de faire ce qu’il condamne. Jésus avait dit : “Ne jugez pas, pour ne pas être jugés” (Matthieu 7:1). L’Église distingue deux jugements : on peut juger qu’un acte est en soi une faute grave, mais « nous devons confier le jugement sur les personnes à la justice et à la miséricorde de Dieu » (Catéchisme, n° 1861). Lui seul voit le fond des cœurs, et celui qui juge son frère se met à sa place.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM (CEC 1861)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "La bonté patiente de Dieu est déjà ce qui conduit le pécheur à la conversion.",
+   "apres": "Paul dit que la bonté de Dieu “pousse à la conversion” : c’est Dieu qui fait le premier pas, et sa patience est déjà une grâce. Pierre explique de la même façon le délai du jugement : “il patiente à votre égard, voulant qu’aucun ne se perde, mais que tous parviennent à la conversion” (2 Pierre 3:9). Le Catéchisme le confirme : « La conversion est d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui » (n° 1432).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P44.HTM (CEC 1432) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:5",
+   "action": "reecrire",
+   "idee": "Le cœur qui refuse la miséricorde s'enferme lui-même dans la condamnation.",
+   "apres": "L’homme endurci, dit Paul, amasse “contre toi un trésor de colère” : il accumule lui-même ce qui le condamnera. Dieu, lui, ne retire pas son pardon. Le Catéchisme l’affirme : « Il n’y a pas de limites à la miséricorde de Dieu », mais celui qui refuse délibérément de l’accueillir par le repentir rejette le pardon et le salut offert par l’Esprit Saint. Un tel endurcissement peut conduire à l’impénitence finale, le refus de se convertir jusqu’à la mort (n° 1864).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM (CEC 1864)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:6",
+   "action": "reecrire",
+   "idee": "Dieu récompense les œuvres du juste, qui sont d'abord des dons de sa grâce.",
+   "apres": "Paul reprend un psaume : “tu rends à chacun selon ses actes” (Psaumes 62:13). Les œuvres comptent devant Dieu, parce que sa grâce les rend possibles. Le Catéchisme l’explique : « Le mérite de l’homme auprès de Dieu dans la vie chrétienne provient de ce que Dieu a librement disposé d’associer l’homme à l’œuvre de sa grâce » (n° 2008). La liturgie le chante, et le Catéchisme le cite en tête de son enseignement sur le mérite : « lorsque tu couronnes leurs mérites, tu couronnes tes propres dons ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (CEC 2008 ; préface citée en tête du passage sur le mérite)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:13",
+   "action": "supprimer",
+   "idee": "Ceux qui mettent la Loi en pratique seront justifiés.",
+   "apres": "",
+   "raison": "L'idée (le jugement selon les œuvres, la foi qui agit) est portée par la note de Romains 2:6 et par celle de Jacques 2:25.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "La loi naturelle, inscrite par Dieu dans la raison, fait connaître le bien à tout homme.",
+   "apres": "Les païens n’ont pas reçu la Loi de Moïse, et pourtant ils en accomplissent “naturellement” une part. Saint Thomas d’Aquin cite ce verset pour montrer qu’il existe une loi naturelle : la lumière de la raison, par laquelle l’homme discerne le bien et le mal, est en lui une empreinte de la lumière divine (Somme théologique, I-II, q. 91, a. 2). Le Catéchisme la dit « présente dans le cœur de chaque homme et établie par la raison » (n° 1956).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/2091.htm (I-II, q. 91, a. 2)",
+    "https://www.vatican.va/archive/FRA0013/__P6O.HTM (CEC 1956) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:15",
+   "action": "reecrire",
+   "idee": "La conscience est le lieu où l'homme entend la loi que Dieu a inscrite en lui.",
+   "apres": "Paul voit la conscience rendre témoignage au-dedans de l’homme, tantôt pour l’accuser, tantôt pour le défendre. Le concile Vatican II la décrit comme le lieu où l’homme découvre une loi qu’il ne s’est pas donnée lui-même et à laquelle il doit obéir, « le sanctuaire où il est seul avec Dieu » (Catéchisme, n° 1776). Cette voix le presse sans cesse d’aimer et d’accomplir le bien, et d’éviter le mal.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5T.HTM (CEC 1776) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:16",
+   "action": "reecrire",
+   "idee": "Dieu juge par le Christ : le juge des hommes est leur Sauveur.",
+   "apres": "Paul précise que Dieu jugera “par le Christ Jésus”. Jésus l’avait dit : “Le Père ne juge personne : il a remis au Fils le jugement tout entier” (Jean 5:22). Celui qui jugera est donc celui qui a donné sa vie pour les hommes. Devant lui, rien ne restera caché : « C’est face au Christ qui est la Vérité que sera définitivement mise à nu la vérité sur la relation de chaque homme à Dieu » (Catéchisme, n° 1039).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM (CEC 1039) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:24",
+   "action": "reecrire",
+   "idee": "La vie des croyants fait honorer ou blasphémer le nom de Dieu.",
+   "apres": "Paul cite l’Écriture : quand le peuple de Dieu vit mal, les nations méprisent le Dieu qu’il prie. Le nom de Dieu est saint, et sa sainteté se montre ou se cache à travers ceux qui le portent. C’est le sens de la première demande du Notre Père, « que ton nom soit sanctifié » : il « dépend inséparablement de notre vie et de notre prière que son Nom soit sanctifié parmi les nations » (Catéchisme, n° 2814).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA1.HTM (CEC 2814) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "2:29",
+   "action": "reecrire",
+   "idee": "La vraie circoncision est celle du cœur, que Dieu opère et que le baptême accomplit.",
+   "apres": "La circoncision du cœur vient de la Loi elle-même : “Le Seigneur, ton Dieu, circoncira ton cœur” (Deutéronome 30:6). Dieu promettait d’ôter lui-même ce qui fermait le cœur à son amour. Paul voit la promesse tenue dans le Christ : “En lui vous avez aussi été circoncis d’une circoncision qui n’est pas de main d’homme” (Colossiens 2:11). Le Catéchisme nomme cette circoncision : « Ce signe préfigure “la circoncision du Christ” qu’est le Baptême » (n° 527).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 527) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "Israël a reçu le premier la Parole de Dieu, et l'Église reçoit de lui l'Ancien Testament.",
+   "apres": "Les “paroles de Dieu” sont les Écritures, confiées à Israël comme un dépôt remis à sa garde. Le Catéchisme rappelle que le peuple juif est celui à qui Dieu a parlé en premier, et que sa foi est déjà une réponse à la Révélation de l’Ancienne Alliance (n° 839). Le concile Vatican II ajoute que l’Église a reçu la révélation de l’Ancien Testament « par ce peuple avec lequel Dieu, dans sa miséricorde indicible, a daigné conclure l’antique Alliance » (Nostra aetate, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 839)",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html (n° 4)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:4",
+   "action": "reecrire",
+   "idee": "Dieu reste vrai et fidèle quand l'homme le trahit, et l'aveu du pécheur le proclame juste.",
+   "apres": "Paul cite le psaume de David après sa faute avec Bethsabée : “tu es juste quand tu parles” (Psaumes 51:6). Le pécheur qui avoue sa faute reconnaît que Dieu avait raison contre lui. L’infidélité des hommes n’annule pas la fidélité de Dieu (Romains 3:3), car « Dieu est la Vérité même, ses paroles ne peuvent tromper » (Catéchisme, n° 215). Sa promesse ne dépend pas de la constance de ceux qui la reçoivent.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 215) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:8",
+   "action": "reecrire",
+   "idee": "Il n'est jamais permis de faire le mal pour qu'il en sorte un bien.",
+   "apres": "On accusait Paul d’enseigner qu’il fallait faire le mal “pour qu’en sorte le bien”, et il rejette la calomnie sans discuter. L’Église en a fait une règle de la vie morale, qui vaut dans tous les cas : « Il n’est jamais permis de faire le mal pour qu’il en résulte un bien » (Catéchisme, n° 1789). Une bonne intention ne rend pas bon un acte mauvais en lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5V.HTM (CEC 1789)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:10",
+   "action": "supprimer",
+   "idee": "Personne n'est juste devant Dieu.",
+   "apres": "",
+   "raison": "L'idée (le péché touche tous les hommes) est portée par les notes de Romains 3:23 et 5:12 ; la blessure de la nature humaine, par celle de Romains 7:15.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "3:20",
+   "action": "reecrire",
+   "idee": "La Loi fait connaître le péché sans donner la force de l'éviter ; cette force vient du Christ.",
+   "apres": "La Loi montre le bien à faire et dénonce le péché, mais elle ne change pas le cœur. Le Catéchisme dit qu’elle « ne donne pas de soi la force, la grâce de l’Esprit pour l’accomplir » (n° 1963). Celui qui la prend au sérieux découvre qu’il ne peut l’accomplir seul. Paul en tire la suite de sa lettre : la justice vient de Dieu par la foi au Christ, “indépendamment de la Loi” (Romains 3:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6P.HTM (CEC 1963) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:22",
+   "action": "supprimer",
+   "idee": "La justice de Dieu est donnée par la foi en Jésus Christ à tous ceux qui croient.",
+   "apres": "",
+   "raison": "La note portait sur une question de traduction ; l'idée de foi (la justice de Dieu reçue par la foi) est portée par les notes de Romains 1:17, 3:24 et 3:28.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "3:23",
+   "action": "reecrire",
+   "idee": "Tous ont péché, et Marie elle-même doit au Christ d'avoir été préservée du péché.",
+   "apres": "“Tous ont péché” dit la condition de l’humanité depuis Adam. L’Église y reconnaît une seule créature préservée, et par le Christ lui-même : la Vierge Marie. Pie IX a défini en 1854 qu’elle a été, dès le premier instant de sa conception, « préservée intacte de toute souillure du péché originel » (Catéchisme, n° 491). Elle aussi doit tout au Sauveur : elle a été rachetée « de façon éminente », en considération des mérites de son Fils (n° 492).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM (CEC 491-492)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:24",
+   "action": "reecrire",
+   "idee": "La justification est un pur don de Dieu, que personne ne mérite.",
+   "apres": "“Gratuitement” traduit le grec *dōrean*, « en pur don », le mot que Jésus emploie en envoyant les Douze : “Vous avez reçu gratuitement : donnez gratuitement” (Matthieu 10:8). Personne n’achète sa justification. Le Catéchisme le dit : « Notre justification vient de la grâce de Dieu », et la grâce est « la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (n° 1996). « Personne ne peut mériter la grâce première » (n° 2010).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1432.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 1996)",
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (CEC 2010) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:25",
+   "action": "reecrire",
+   "idee": "Le Christ est le vrai propitiatoire, le lieu où Dieu pardonne par le sang.",
+   "apres": "Le “propitiatoire” était le couvercle d’or de l’arche, dans le Saint des saints. Au jour de l’expiation, une fois par an, le grand prêtre y faisait l’aspersion du sang “sur le propitiatoire et devant le propitiatoire” (Lévitique 16:15). Paul donne au Christ ce même nom, en grec *hilastērion*. Ce que figurait l’arche, il l’est en personne. Le pardon que le grand prêtre obtenait derrière le voile, Dieu le donne désormais sur la croix, par le sang de son Fils, à tous ceux qui croient.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2435.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:28",
+   "action": "reecrire",
+   "idee": "La foi est le commencement et la racine de la justification, que rien ne mérite.",
+   "apres": "Le concile de Trente explique en quel sens l’homme est “justifié par la foi”. Il l’est par la foi, parce qu’elle est le commencement du salut, le fondement et la racine de toute justification. Il l’est gratuitement, parce que rien de ce qui précède la justification, ni la foi ni les œuvres, ne mérite cette grâce (session 6, chapitre 8). Les “œuvres de la Loi” n’y ont pas de part : la justification commence par la foi qui accueille le don.",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (chap. 8)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "3:31",
+   "action": "supprimer",
+   "idee": "La foi ne détruit pas la Loi, elle l'affermit.",
+   "apres": "",
+   "raison": "L'idée (la Loi demeure et s'accomplit par la grâce) est portée par les notes de Romains 7:12 et 8:2.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "4:3",
+   "action": "reecrire",
+   "idee": "La foi d'Abraham, confiance totale en la parole de Dieu, est le modèle de toute foi.",
+   "apres": "Paul cite la Genèse : “Abram eut foi dans le Seigneur, et le Seigneur le lui compta comme justice” (Genèse 15:6). Dieu venait de lui promettre une descendance aussi nombreuse que les étoiles, alors qu’il n’avait pas d’enfant. Abraham a cru sans rien voir, sur la seule parole de Dieu. C’est pourquoi le Catéchisme l’appelle « le père de tous ceux qui croiraient » (n° 146).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM (CEC 146) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "4:5",
+   "action": "reecrire",
+   "idee": "Dieu justifie l'impie, et la justification appelle la libre réponse de l'homme à la grâce.",
+   "apres": "Dieu “justifie l’impie” : de celui qui n’était pas juste, il fait un juste. Ce don ne supprime pas la liberté de celui qui le reçoit. Le Catéchisme enseigne que « la justification établit la collaboration entre la grâce de Dieu et la liberté de l’homme » : l’homme y donne l’assentiment de sa foi à la Parole de Dieu qui l’invite à se convertir (n° 1993). Cette réponse est elle-même un fruit de la grâce, jamais un prix payé.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM (CEC 1993)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "Le pardon de Dieu ôte vraiment le péché et renouvelle l'homme intérieur.",
+   "apres": "Dans le psaume que Paul cite, la faute n’est pas seulement couverte : la révolte est “enlevée” (Psaumes 32:1). Le concile de Trente refuse que l’homme soit justifié par la seule imputation de la justice du Christ ou par la seule rémission des péchés, sans la grâce et la charité que l’Esprit Saint répand dans le cœur (session 6, canon 11). La justification comporte « la rémission des péchés, la sanctification et la rénovation de l’homme intérieur » (Catéchisme, n° 1989).",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (canon 11)",
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM (CEC 1989)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "4:11",
+   "action": "reecrire",
+   "idee": "Le sceau de la circoncision confirmait la foi d'Abraham ; le baptême marque le chrétien du sceau du Seigneur.",
+   "apres": "Paul appelle la circoncision un “sceau”, en grec *sphragis*, la marque qui authentifie un acte. Abraham a été reconnu juste par sa foi avant d’être circoncis : le signe est venu confirmer ce que la foi avait déjà reçu. L’Église emploie ce mot pour le baptême, qui marque le chrétien comme appartenant au Christ : le Catéchisme parle du « sceau du Seigneur », d’après saint Augustin (n° 1274).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (CEC 1274)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "4:16",
+   "action": "supprimer",
+   "idee": "Abraham est le père de tous les croyants, et l'héritage vient de la foi pour être donné par grâce.",
+   "apres": "",
+   "raison": "L'idée (Abraham père de tous ceux qui croient) est portée par les notes de Romains 4:11 et 4:18 ; la gratuité du don, par celle de Romains 3:24.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "4:17",
+   "action": "reecrire",
+   "idee": "Le Dieu qui crée à partir de rien peut aussi ressusciter les morts.",
+   "apres": "Paul joint deux œuvres de Dieu : il “fait vivre les morts” et “appelle à l’existence ce qui n’existe pas”. Une mère juive les liait déjà en exhortant son fils au martyre : “sache que Dieu les a faits à partir de rien” (2 Maccabées 7:28). Le Catéchisme cite ce verset pour en tirer la conséquence : puisque Dieu peut créer de rien, il peut aussi rendre la vie du corps aux défunts par la résurrection (n° 298).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 297-298)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "4:18",
+   "action": "reecrire",
+   "idee": "L'espérance chrétienne s'appuie sur la promesse de Dieu quand tout semble impossible.",
+   "apres": "“Espérant contre toute espérance” : Abraham avait environ cent ans, et le sein de Sara était “éteint lui aussi” (Romains 4:19). Rien ne soutenait la promesse, sinon Dieu qui l’avait faite. Le Catéchisme voit dans cette confiance l’origine et le modèle de l’espérance chrétienne, qui « reprend et accomplit l’espérance du peuple élu » (n° 1819). Le chrétien espère comme Abraham : sur la parole de Dieu, même quand ce qu’il voit semble la démentir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1819)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "4:21",
+   "action": "reecrire",
+   "idee": "La foi est certaine parce qu'elle repose sur la parole de Dieu, qui ne peut mentir.",
+   "apres": "Abraham est “pleinement convaincu” : sa certitude vient de la puissance de celui qui a promis. Le Catéchisme le dit de toute foi : elle est certaine, plus certaine que toute connaissance humaine, parce qu’elle est fondée sur la parole même de Dieu, qui ne peut mentir (n° 157). Il cite le mot du cardinal Newman : « Dix mille difficultés ne font pas un seul doute ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 157)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "4:25",
+   "action": "reecrire",
+   "idee": "La mort et la résurrection du Christ forment un seul mystère qui délivre du péché et donne la vie nouvelle.",
+   "apres": "Paul unit les deux moments de Pâques : Jésus a été “livré pour nos fautes et ressuscité pour notre justification”. Le Catéchisme explique ce double aspect du mystère pascal : par sa mort le Christ nous libère du péché, par sa résurrection il nous ouvre l’accès à une vie nouvelle, qui est d’abord la justification nous remettant dans la grâce de Dieu (n° 654). Le Vendredi saint et le matin de Pâques forment un seul mystère de salut.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 654)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:1",
+   "action": "supprimer",
+   "idee": "Justifiés par la foi, nous sommes en paix avec Dieu.",
+   "apres": "",
+   "raison": "La note portait sur une variante des manuscrits grecs ; l'idée de foi (la paix avec Dieu, fruit de la réconciliation) est portée par la note de Romains 5:10.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "5:2",
+   "action": "reecrire",
+   "idee": "La grâce est un état stable où le justifié se tient et grandit.",
+   "apres": "Par le Christ, le croyant a “accès” à la grâce, et Paul ajoute que “nous demeurons” en elle : le verbe grec dit que nous nous y tenons debout. L’Église nomme ce don la grâce sanctifiante, « un don habituel, une disposition stable et surnaturelle » qui perfectionne l’âme pour la rendre capable de vivre avec Dieu (Catéchisme, n° 2000). La grâce est un lieu où l’on se tient, et d’où l’on avance vers “la gloire de Dieu”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 2000)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "L'épreuve vécue dans la foi forme la persévérance et conduit à l'espérance.",
+   "apres": "Paul enchaîne : la détresse produit la persévérance, la persévérance “une vertu éprouvée, et la vertu éprouvée l’espérance” (Romains 5:4). Jacques dit la même chose : “la mise à l’épreuve de votre foi produit la persévérance” (Jacques 1:3). La souffrance ne vaut pas par elle-même. Le Christ « a donné un sens nouveau à la souffrance » : elle « peut désormais nous configurer à lui et nous unir à sa passion rédemptrice » (Catéchisme, n° 1505).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4F.HTM (CEC 1505) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:5",
+   "action": "reecrire",
+   "idee": "L'amour de Dieu, répandu une fois pour toutes par l'Esprit, demeure dans le cœur et fonde l'espérance.",
+   "apres": "Les mots “a été répandu” traduisent un verbe grec au parfait, *ekkechytai* : une action accomplie une fois, dont l’effet demeure. L’amour de Dieu a été versé dans le cœur du croyant et il y reste, porté par l’Esprit Saint qui l’habite. Le Catéchisme cite ce verset pour dire que l’Amour est le premier don de Dieu, celui qui contient tous les autres (n° 733). L’espérance tient parce qu’elle s’appuie sur ce don déjà présent.",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (note validée, reprise telle quelle)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:8",
+   "action": "reecrire",
+   "idee": "L'amour de Dieu précède tout mérite : le Christ est mort pour des pécheurs.",
+   "apres": "Dieu “prouve” son amour par un fait : la mort de son Fils pour des hommes qui étaient encore pécheurs. Jean le dit aussi : “ce n’est pas nous qui avons aimé Dieu, c’est lui qui nous a aimés” (1 Jean 4:10). Le Catéchisme cite ce verset pour montrer que le dessein de Dieu sur nous est un dessein d’amour bienveillant « qui précède tout mérite de notre part » (n° 604).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 604)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:10",
+   "action": "reecrire",
+   "idee": "C'est Dieu qui prend l'initiative de réconcilier avec lui ses ennemis.",
+   "apres": "Paul dit “ennemis” : le péché avait fait de l’homme l’adversaire de Dieu. C’est pourtant Dieu, l’offensé, qui fait le premier pas : “Tout cela vient de Dieu, qui nous a réconciliés avec lui par le Christ” (2 Corinthiens 5:18). La réconciliation commencée par la mort du Fils s’achève par sa vie : le Christ ressuscité, vivant pour toujours, mène à son terme le salut de ceux qu’il a réconciliés.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:12",
+   "action": "reecrire",
+   "idee": "Le péché d'Adam passe à tous les hommes par propagation, comme un état reçu en naissant.",
+   "apres": "L’Église voit dans ce verset un appui de la doctrine du péché originel. Avec le concile de Trente, elle tient que ce péché est transmis « non par imitation, mais par propagation » (Catéchisme, n° 419). Chaque homme le reçoit en naissant, sans l’avoir commis : le Catéchisme le dit « contracté » et non « commis », « un état et non pas un acte ». Le baptême l’efface. Sa transmission reste « un mystère que nous ne pouvons pas comprendre pleinement » (n° 404).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 404, 419)",
+    "https://www.papalencyclicals.net/councils/trent/fifth-session.htm (canon 3)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:14",
+   "action": "reecrire",
+   "idee": "Adam est la “figure” du Christ : l'Ancien Testament annonce le Nouveau.",
+   "apres": "“Figure” traduit le grec *typos*, l’empreinte que laisse un coup ou un sceau. Adam porte en creux les traits de celui qui devait venir : un seul homme dont l’acte engage toute l’humanité. De ce mot vient la « typologie », la lecture qui reconnaît dans les personnes et les événements de l’Ancien Testament l’annonce du Christ. Le Catéchisme explique que l’Église éclaire ainsi l’unité du dessein de Dieu dans les deux Testaments (n° 128).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5179.htm",
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (CEC 128)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:18",
+   "action": "reecrire",
+   "idee": "Le Christ est mort pour tous les hommes, sans exception.",
+   "apres": "“Tous les hommes” revient deux fois : la faute d’Adam les touche tous, et l’œuvre du Christ est offerte à tous. Le Catéchisme le dit avec le concile de Quierzy, en 853 : « Il n’y a, il n’y a eu et il n’y aura aucun homme pour qui le Christ n’ait pas souffert » (n° 605). Le salut est proposé à chacun, et chacun reste libre de l’accueillir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 605)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:19",
+   "action": "reecrire",
+   "idee": "L'obéissance du Christ jusqu'à la croix répare la désobéissance d'Adam.",
+   "apres": "Le péché d’Adam fut une désobéissance ; le salut vient d’une obéissance. Le Fils s’est abaissé, “devenant obéissant jusqu’à la mort, et la mort de la croix” (Philippiens 2:8). Là où le premier homme avait dit non, il dit oui au Père au nom de tous. Le Catéchisme cite ce verset et ajoute : « Par son obéissance jusqu’à la mort, Jésus a accompli la substitution du Serviteur souffrant », qui offre sa vie en sacrifice pour la multitude (n° 615).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 615)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "5:20",
+   "action": "reecrire",
+   "idee": "La grâce du Christ déborde le péché, et Dieu tire de la faute un plus grand bien.",
+   "apres": "Là où le péché a abondé, la grâce a “surabondé” : le don de Dieu déborde la faute. L’Exsultet de la nuit de Pâques, cité par le Catéchisme, le chante : « O heureuse faute qui a mérité un tel et un si grand Rédempteur » (n° 412). Le même passage cite saint Thomas : « Dieu permet, en effet, que les maux se fassent pour en tirer un plus grand bien ». Paul ferme aussitôt la porte à l’abus : on ne demeure pas dans le péché “pour que la grâce abonde” (Romains 6:1).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 412)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "6:3",
+   "action": "reecrire",
+   "idee": "Le baptême plonge le chrétien dans la mort du Christ pour qu'il ressuscite avec lui.",
+   "apres": "Le mot “baptisés” vient du verbe grec *baptizein*, « plonger ». Le Catéchisme explique le geste : la plongée dans l’eau symbolise l’ensevelissement du catéchumène dans la mort du Christ, d’où il sort par la résurrection avec lui, comme une « nouvelle créature » (n° 1214).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM (CEC 1214)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "6:4",
+   "action": "supprimer",
+   "idee": "Ensevelis avec le Christ par le baptême, nous menons une vie nouvelle.",
+   "apres": "",
+   "raison": "L'idée (le baptême fait mourir et ressusciter avec le Christ) est portée par la note de Romains 6:3.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "6:5",
+   "action": "reecrire",
+   "idee": "Uni au Christ dans sa mort par le baptême, le chrétien participe déjà à sa résurrection.",
+   "apres": "“Fait corps avec lui” traduit le grec *symphytos*, « qui a poussé avec », comme deux plantes qui grandissent ensemble. Le baptisé vit de la vie même du Christ : uni à sa mort, il le sera à sa résurrection. Le Catéchisme le dit des baptisés : « d’une certaine façon, nous sommes déjà ressuscités avec le Christ » (n° 1002). Ce qui est donné en germe s’accomplira au dernier jour, dans leur corps même.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4854.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 1002)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "6:9",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité est entré dans une vie où la mort n'a plus de prise.",
+   "apres": "Lazare, la fille de Jaïre, le jeune homme de Naïm étaient revenus à la vie ordinaire, et ils devaient mourir encore. La résurrection du Christ « est essentiellement différente » de ces retours à la vie, dit le Catéchisme (n° 646) : son corps glorieux est passé au-delà de la mort, dans la vie de Dieu. Paul le dit en une phrase : “la mort n’a plus d’empire sur lui”. Celui qui s’unit à lui reçoit une vie que la mort ne peut plus reprendre.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 646)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "6:10",
+   "action": "reecrire",
+   "idee": "Le sacrifice du Christ est unique ; la messe le rend présent sans le répéter.",
+   "apres": "“Une fois pour toutes” traduit le grec *ephapax* : la mort du Christ ne se répète pas. La lettre aux Hébreux le redit : “cela, il l’a fait une fois pour toutes en s’offrant lui-même” (Hébreux 7:27). La messe n’ajoute donc pas un autre sacrifice. Le Catéchisme enseigne que le sacrifice du Christ et celui de l’Eucharistie sont un unique sacrifice : la victime est la même, et celui qui offre est le même, seule la manière d’offrir diffère (n° 1367).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM (CEC 1367)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "6:11",
+   "action": "reecrire",
+   "idee": "Le baptisé se regarde avec les yeux de la foi : mort au péché et vivant pour Dieu.",
+   "apres": "“Estimez-vous” traduit le verbe grec *logizomai*, celui qui disait d’Abraham : “cela lui fut compté comme justice” (Romains 4:3). Dieu a compté Abraham juste ; le baptisé doit maintenant se compter mort au péché et vivant pour Dieu, parce que le baptême l’a réellement fait. Le Catéchisme ouvre sur ce verset sa présentation de la vie morale : incorporés au Christ par le baptême, les chrétiens sont « morts au péché et vivants à Dieu dans le Christ Jésus » (n° 1694).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3049.htm",
+    "https://www.vatican.va/archive/FRA0013/__P57.HTM (CEC 1694)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "6:12",
+   "action": "reecrire",
+   "idee": "La concupiscence demeure après le baptême pour le combat, et la grâce du Christ permet de la vaincre.",
+   "apres": "Paul demande au baptisé de ne pas laisser régner le péché : c’est donc qu’il peut encore le tenter. Le baptême efface tout péché, mais il reste une inclination au mal, que la Tradition appelle la concupiscence. Le Catéchisme précise qu’elle est laissée pour le combat, et qu’elle ne peut nuire à ceux qui n’y consentent pas et lui résistent avec courage par la grâce du Christ (n° 1264). Le péché règne seulement chez celui qui lui obéit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (CEC 1264)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "6:16",
+   "action": "reecrire",
+   "idee": "La liberté grandit dans le service du bien, et le péché rend esclave.",
+   "apres": "Paul ne connaît que deux maîtres : le péché ou l’obéissance à Dieu. Jésus l’avait dit : “quiconque commet le péché est esclave du péché” (Jean 8:34). Le Catéchisme en tire une règle de la liberté : « Plus on fait le bien, plus on devient libre », et « le choix de la désobéissance et du mal est un abus de la liberté » qui conduit à l’esclavage du péché (n° 1733).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5H.HTM (CEC 1733) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "6:23",
+   "action": "reecrire",
+   "idee": "La mort est le salaire du péché, et la vie éternelle un pur don de Dieu.",
+   "apres": "Paul oppose deux mots. Le “salaire”, en grec *opsōnion*, est la solde du soldat : le péché paie ceux qui le servent, et il paie en mort. La vie éternelle est un “don gratuit”, *charisma*, que personne ne gagne. Le Catéchisme le dit : cette vocation à la vie éternelle est surnaturelle et « dépend entièrement de l’initiative gratuite de Dieu » (n° 1998).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3800.htm",
+    "https://biblehub.com/greek/5486.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 1998)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "7:2",
+   "action": "reecrire",
+   "idee": "Le lien du mariage unit les époux jusqu'à la mort.",
+   "apres": "Pour dire que le baptisé est libéré de la Loi, Paul prend l’exemple du mariage : seule la mort du mari délie la femme du lien qui l’unissait à lui. L’image suppose ce que Jésus enseignait : “Que l’homme ne sépare donc pas ce que Dieu a uni !” (Matthieu 19:6). L’Église en tient l’indissolubilité : le lien matrimonial est établi par Dieu lui-même, de sorte que le mariage conclu et consommé entre baptisés ne peut jamais être dissous (Catéchisme, n° 1640).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4Y.HTM (CEC 1640)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "7:6",
+   "action": "supprimer",
+   "idee": "Le chrétien sert Dieu sous le régime nouveau de l'Esprit.",
+   "apres": "",
+   "raison": "L'idée (la Loi nouvelle est la grâce de l'Esprit) est portée par la note de Romains 8:2.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "7:12",
+   "action": "reecrire",
+   "idee": "La Loi est sainte, et les commandements obligent toujours le chrétien.",
+   "apres": "Paul vient de dire que la Loi fait connaître le péché, et il prévient un malentendu : “la Loi est sainte”. Le mal vient du péché, et le commandement reste “saint, juste et bon”. Les dix commandements demeurent donc le chemin du chrétien. Le Catéchisme rappelle que, selon le concile de Trente, ils obligent les chrétiens, et que l’homme justifié est encore tenu de les observer (n° 2068). La grâce ne les abolit pas : elle donne la force de les vivre.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM (CEC 2068)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "7:15",
+   "action": "reecrire",
+   "idee": "L'homme blessé par le péché originel garde le désir du bien, mais se découvre divisé.",
+   "apres": "Paul dit ce que tout homme éprouve : il veut le bien et fait le mal qu’il déteste. Le Catéchisme en donne la raison : séduit par le Malin, l’homme a abusé de sa liberté ; « Il conserve le désir du bien, mais sa nature porte la blessure du péché originel » (n° 1707). Au cri de Paul répond pourtant aussitôt l’action de grâce : “Grâce soit rendue à Dieu, par Jésus Christ notre Seigneur !” (Romains 7:25).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5A.HTM (CEC 1707)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "7:17",
+   "action": "reecrire",
+   "idee": "La concupiscence vient du péché et incline au péché, sans être elle-même un péché.",
+   "apres": "Paul parle du “péché qui habite en moi”. Le concile de Trente a précisé le sens du mot : l’inclination au mal qui reste chez le baptisé, la concupiscence, l’Apôtre l’appelle péché parce qu’elle vient du péché et incline au péché, et non parce qu’elle serait vraiment un péché chez celui qui est né de nouveau (session 5, canon 5). Tant que l’homme n’y consent pas, elle ne le rend pas coupable : elle devient le lieu de son combat.",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/fifth-session.htm (canon 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "7:24",
+   "action": "supprimer",
+   "idee": "Le cri de l'homme qui attend sa délivrance.",
+   "apres": "",
+   "raison": "La note portait sur une question d'exégèse (qui dit « je » dans ce passage) ; le cri reçoit sa réponse en Romains 7:25, cité dans la note de Romains 7:15, et l'idée de la délivrance par le Christ est portée par les notes de Romains 8:1 et 8:2.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "8:1",
+   "action": "reecrire",
+   "idee": "Le baptême ôte toute condamnation : en celui qui est né de nouveau, Dieu ne hait rien.",
+   "apres": "“Aucune condamnation” : Paul parle de ceux qui sont “dans le Christ Jésus”, unis à lui par le baptême. Le Catéchisme enseigne que par le baptême « tous les péchés sont remis, le péché originel et tous les péchés personnels ainsi que toutes les peines du péché » (n° 1263). Le concile de Trente le dit plus fortement encore : en ceux qui sont nés de nouveau, Dieu ne hait rien (session 5, canon 5). Le baptisé peut se tenir devant Dieu comme un fils.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (CEC 1263)",
+    "https://www.papalencyclicals.net/councils/trent/fifth-session.htm (canon 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:2",
+   "action": "reecrire",
+   "idee": "La Loi nouvelle est la grâce même de l'Esprit Saint.",
+   "apres": "Saint Thomas d’Aquin explique ce qu’est la Loi de l’Évangile, que Paul appelle ici “la loi de l’Esprit” : elle est principalement la grâce même de l’Esprit Saint, donnée à ceux qui croient au Christ ; l’enseignement écrit ne vient qu’en second (Somme théologique, I-II, q. 106, a. 1). Le Catéchisme reprend : « La Loi nouvelle est la grâce du Saint-Esprit donnée aux fidèles par la foi au Christ » (n° 1966). Elle agit au-dedans, comme une force qui fait aimer le bien et donne de l’accomplir.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/2106.htm (I-II, q. 106, a. 1, qui cite Romains 8:2)",
+    "https://www.vatican.va/archive/FRA0013/__P6Q.HTM (CEC 1966) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:3",
+   "action": "reecrire",
+   "idee": "Le Fils a pris une chair semblable à la nôtre, sans le péché, pour condamner le péché dans cette chair.",
+   "apres": "Paul pèse ses mots : le Fils est venu “dans une chair semblable à celle du péché”. Sa chair est vraiment la nôtre, fragile et mortelle, mais le péché n’y a aucune part. La lettre aux Hébreux le dit : “il a été, comme nous, éprouvé en tout, à l’exception du péché” (Hébreux 4:15). C’est dans cette chair-là, la nôtre, que Dieu “a condamné le péché” : le péché est vaincu là même où il régnait, par un homme qui ne l’a jamais commis.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:6",
+   "action": "reecrire",
+   "idee": "Pour Paul, la “chair” désigne l'homme fermé à Dieu, et non le corps, que Dieu a fait bon.",
+   "apres": "La “chair” dont parle Paul ne désigne pas le corps : le corps humain participe à la dignité d’« image de Dieu » (Catéchisme, n° 364). Elle désigne l’homme qui se ferme sur lui-même et se dresse contre Dieu. Le Catéchisme rattache à ce mot la concupiscence, que l’Apôtre identifie à la révolte de la « chair » contre l’« esprit » (n° 2515). Ce que veut l’Esprit mène à “la vie et la paix”, pour l’âme comme pour le corps.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 364)",
+    "https://www.vatican.va/archive/FRA0013/__P8K.HTM (CEC 2515)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:9",
+   "action": "reecrire",
+   "idee": "L'Esprit Saint est l'Esprit du Père et l'Esprit du Fils.",
+   "apres": "Paul nomme le même Esprit “Esprit de Dieu” et “Esprit du Christ”. L’Église y lit le lien de l’Esprit avec le Père et avec le Fils : la tradition latine du Credo confesse qu’il « procède du Père et du Fils (*filioque*) », et le concile de Florence précise qu’il tient son être du Père et du Fils ensemble (Catéchisme, n° 246). Recevoir l’Esprit, c’est donc appartenir au Christ, car c’est son propre Esprit qui vient habiter le croyant.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM (CEC 246)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:11",
+   "action": "reecrire",
+   "idee": "L'Esprit qui habite le croyant ressuscitera son propre corps.",
+   "apres": "Paul fonde la résurrection sur une présence : l’Esprit de celui qui a ressuscité Jésus “habite en vous”. Ce même Esprit rendra la vie à “vos corps mortels”. Il s’agit bien de notre corps, et le IVe concile du Latran l’a défini : « tous ressusciteront avec leur propre corps, qu’ils ont maintenant » (Catéchisme, n° 999). Le corps du baptisé, où l’Esprit fait sa demeure, est promis à la gloire.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 999) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:13",
+   "action": "reecrire",
+   "idee": "La mortification fait mourir les œuvres du péché par la force de l'Esprit.",
+   "apres": "“Faites mourir” se dit en latin *mortificare*, d’où vient le mot « mortification » : la Bible latine porte ici *mortificatis*. Il s’agit de faire mourir les œuvres du péché pour vivre, et Paul précise que cela se fait “par l’Esprit”, avec sa force plus qu’avec la seule volonté. Le Catéchisme le rappelle : « Le chemin de la perfection passe par la croix. Il n’y a pas de sainteté sans renoncement et sans combat spirituel » (n° 2015). Ce renoncement mène à la vie : “vous vivrez”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_epist-romanos_lt.html",
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (CEC 2015)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:14",
+   "action": "reecrire",
+   "idee": "Les fils de Dieu se reconnaissent à ce qu'ils se laissent conduire par l'Esprit.",
+   "apres": "Paul reconnaît les fils de Dieu à un signe : l’Esprit les “conduit”. L’Église nomme les dons qui rendent le croyant docile à cette conduite : « la sagesse, l’intelligence, le conseil, la force, la science, la piété et la crainte de Dieu » (Catéchisme, n° 1831). Ce sont des « dispositions permanentes qui rendent l’homme docile à suivre les impulsions de l’Esprit Saint » (n° 1830), et le Catéchisme cite ce verset à leur propos.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM (CEC 1830-1831)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:15",
+   "action": "reecrire",
+   "idee": "Par l'Esprit, le baptisé prie Dieu avec le mot même de Jésus : “Abba”.",
+   "apres": "“Abba” est le mot araméen pour « père ». C’est celui de Jésus à Gethsémani : “Abba, Père, tout t’est possible” (Marc 14:36). L’Esprit de l’adoption met dans la bouche du baptisé la prière du Fils lui-même. C’est pourquoi, à la messe, l’assemblée est invitée à prier le Notre Père « avec une audace filiale » (Catéchisme, n° 2777) : celle des enfants qui parlent à leur Père.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9V.HTM (CEC 2777)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:17",
+   "action": "reecrire",
+   "idee": "Le chrétien hérite de la gloire du Christ en partageant ses souffrances.",
+   "apres": "“Cohéritiers du Christ, si du moins nous souffrons avec lui” : l’héritage passe par le chemin que le Christ a pris. Le Catéchisme enseigne qu’il « veut en effet associer à son sacrifice rédempteur ceux-là même qui en sont les premiers bénéficiaires », et qu’il appelle ses disciples à prendre leur croix et à le suivre (n° 618). Unie à la sienne, la souffrance du chrétien devient le chemin de la gloire qu’il partagera avec lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 618)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:21",
+   "action": "reecrire",
+   "idee": "La création entière sera libérée et transformée avec les enfants de Dieu.",
+   "apres": "Paul voit la création elle-même attendre sa délivrance : elle sera libérée de “l’esclavage de la corruption” avec les enfants de Dieu. Le Catéchisme parle de « la profonde communauté de destin du monde matériel et de l’homme » (n° 1046), et enseigne que « l’univers visible est donc destiné, lui aussi, à être transformé » (n° 1047). Dieu ne sauve pas les hommes en abandonnant le monde : il fera “un ciel nouveau et une terre nouvelle” (Apocalypse 21:1).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2L.HTM (CEC 1046-1047)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:24",
+   "action": "reecrire",
+   "idee": "Le salut est déjà donné, mais en espérance : il attend son accomplissement.",
+   "apres": "“Nous avons été sauvés, mais c’est en espérance” : le salut est réel, et il n’est pas encore pleinement visible. Benoît XVI a pris les mots latins de ce verset pour titre de son encyclique sur l’espérance, *Spe salvi* (2007). L’espérance est la vertu « par laquelle nous désirons comme notre bonheur le Royaume des cieux et la Vie éternelle », en nous appuyant sur la grâce de l’Esprit (Catéchisme, n° 1817). Le chrétien vit entre le don reçu et la gloire attendue.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/benedict-xvi/fr/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html (n° 1)",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1817)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:26",
+   "action": "reecrire",
+   "idee": "L'Esprit Saint prie en nous quand nous ne savons pas prier.",
+   "apres": "Paul avoue que “nous ne savons pas ce que nous devons demander pour prier comme il faut”. Le Catéchisme part de cet aveu pour dire que « L’humilité est le fondement de la prière » (n° 2559). Celui qui reconnaît sa pauvreté laisse place à l’Esprit, qui intercède lui-même “par des gémissements inexprimables”. Quand les mots manquent, la prière continue en lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM (CEC 2559)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:28",
+   "action": "reecrire",
+   "idee": "Dieu fait servir toute chose, même le mal, au bien de ceux qui l'aiment.",
+   "apres": "Paul ne dit pas que tout est bon, mais que tout “concourt au bien” de ceux qui aiment Dieu. Dieu n’est pas l’auteur du mal ; il le permet et sait en tirer le bien (Catéchisme, n° 311). Le Catéchisme cite ce verset et ajoute que le témoignage des saints confirme cette vérité : Thomas More, à la veille de son martyre, écrivait à sa fille que rien n’arrive que Dieu ne l’ait voulu, et que ce qu’il veut est le meilleur pour nous (n° 313).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 311, 313)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:29",
+   "action": "reecrire",
+   "idee": "Dieu destine l'homme à reproduire l'image de son Fils.",
+   "apres": "Paul nomme le but du dessein de Dieu : que les hommes deviennent “conformes à l’image de son Fils”. Le Catéchisme le reprend : l’homme est prédestiné à reproduire l’image du Fils de Dieu fait homme, pour que le Christ soit le premier-né d’une multitude de frères et de sœurs (n° 381). Le Fils unique devient l’aîné d’une famille : ce qu’il est par nature, les hommes le deviennent par grâce, à sa ressemblance.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 381)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:30",
+   "action": "reecrire",
+   "idee": "Dieu voit d'un seul regard tout le chemin du salut, en y incluant la réponse libre de chacun.",
+   "apres": "Paul met au passé jusqu’à la gloire : ceux qu’il a justifiés, “il les a aussi glorifiés”, alors qu’elle reste à venir. Pour Dieu, tout le chemin est déjà présent. Le Catéchisme l’explique : « À Dieu tous les moments du temps sont présents dans leur actualité », et il établit son dessein de prédestination en y incluant la réponse libre de chaque homme à sa grâce (n° 600).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 600)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:32",
+   "action": "reecrire",
+   "idee": "Le don du Fils garantit tous les autres dons de Dieu.",
+   "apres": "Paul raisonne du plus grand au plus petit : Dieu a donné son propre Fils, il ne refusera rien de ce qui reste. Le don de Jésus contient tous les autres, car il est fait “pour nous tous”, et tout est donné “avec lui”. Jésus l’avait dit : “Dieu a tant aimé le monde qu’il a donné son Fils unique” (Jean 3:16). Le croyant qui demande à Dieu ce dont il a besoin s’appuie sur ce don déjà fait.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:34",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité intercède sans cesse pour nous auprès du Père.",
+   "apres": "Devant l’accusation, Paul dresse le Christ : mort, ressuscité, à la droite de Dieu, et qui “intercède pour nous”. Son œuvre se poursuit au ciel : la lettre aux Hébreux le dit “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25). Le Catéchisme l’appelle « l’unique Intercesseur auprès du Père en faveur de tous les hommes, des pécheurs en particulier » (n° 2634). Jean le dit aussi : “nous avons un défenseur auprès du Père, Jésus Christ, le juste” (1 Jean 2:1).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM (CEC 2634) (citation vérifiée par d'autres unités)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:35",
+   "action": "reecrire",
+   "idee": "Le martyre montre que rien ne sépare le croyant de l'amour du Christ.",
+   "apres": "La liste de Paul finit par “l’épée”, et il cite aussitôt le psaume : “C’est à cause de toi qu’on nous tue tout le jour” (Romains 8:36). Il pense à ceux qui meurent pour le Christ. L’Église voit dans leur mort la preuve de ce que dit le verset : « Le martyre est le suprême témoignage rendu à la vérité de la foi », et le martyr rend témoignage au Christ « auquel il est uni par la charité » (Catéchisme, n° 2473).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM (CEC 2473)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "8:38",
+   "action": "reecrire",
+   "idee": "Aucune puissance spirituelle ne l'emporte sur le Christ, vainqueur des puissances du mal.",
+   "apres": "“Les anges”, “les principautés”, “les puissances” : Paul nomme des êtres spirituels, et parmi eux ceux qui se dressent contre Dieu et contre l’homme. Il sait que le Christ les a vaincus sur la croix : “Il a dépouillé les principautés et les autorités” (Colossiens 2:15). Le Catéchisme le dit de Satan : la victoire sur le prince de ce monde « est acquise, une fois pour toutes », à l’Heure où Jésus se livre librement à la mort (n° 2853). Aucune force, visible ou invisible, ne l’emporte sur l’amour de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA7.HTM (CEC 2853)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ]
+}

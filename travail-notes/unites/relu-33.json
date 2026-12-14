@@ -1,0 +1,1673 @@
+{
+ "unite": 33,
+ "decisions": [
+  {
+   "livre": "marc",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "La Bonne Nouvelle a un contenu : Jésus lui-même, le Christ, le Fils de Dieu.",
+   "apres": "“Bonne Nouvelle” traduit le grec *euangelion*, d’où vient le mot « évangile ». Dès sa première ligne, Marc en donne le contenu : une personne, Jésus, qu’il nomme Christ et Fils de Dieu. Le Catéchisme ouvre son enseignement sur le Christ avec ce verset, « la Bonne Nouvelle touchant Jésus-Christ, Fils de Dieu » : en envoyant son Fils, Dieu a tenu ses promesses bien au-delà de ce qu’on attendait (n° 422). Croire à l’Évangile, c’est s’attacher à lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2098.htm",
+    "https://www.cnrtl.fr/etymologie/évangile",
+    "https://www.vatican.va/archive/FRA0013/__P1E.HTM (n° 422)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:4",
+   "action": "supprimer",
+   "idee": "Jean prépare la venue du Christ par un baptême de conversion.",
+   "apres": "",
+   "raison": "Le baptême de Jean et son rapport au baptême du Christ sont mieux portés par 1:8, et l’appel à la conversion par 1:15 ; la note actuelle parle surtout du rôle de Jean dans l’Avent, sans point de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : 1:8 porte le rapport entre le baptême de Jean et celui du Christ, 1:15 la conversion."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "Le baptême du Christ donne l’Esprit Saint lui-même, là où celui de Jean appelait à la conversion.",
+   "apres": "Jean oppose deux baptêmes. Le sien, dans l’eau, appelle à changer de vie ; celui du Christ donnera l’Esprit Saint. Jésus reprend la promesse avant de monter au ciel : “Jean a baptisé avec de l’eau ; mais vous, d’ici peu de jours, vous serez baptisés dans l’Esprit Saint” (Actes 1:5). Elle s’accomplit à la Pentecôte, et le baptême chrétien unit l’eau et l’Esprit : on y naît “de l’eau et de l’Esprit” (Jean 3:5).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:11",
+   "action": "reecrire",
+   "idee": "La voix du Père révèle Jésus comme le Fils et comme le Serviteur qui prend sur lui le péché.",
+   "apres": "La voix du Père unit deux passages de l’Écriture. “Tu es mon Fils” est la parole de Dieu à son Oint, le roi, dans le psaume (Psaumes 2:7) ; le Serviteur, lui, est celui dont Dieu dit : “mon élu, en qui je me complais : j’ai mis sur lui mon Esprit” (Isaïe 42:1). Jésus est le Fils, et il accomplira sa mission en Serviteur. Le Catéchisme voit dans ce baptême « l’acceptation et l’inauguration de sa mission de Serviteur souffrant » (n° 536).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 536)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "Au désert, Jésus reste fidèle là où Israël et Adam ont succombé, et il remporte la victoire pour nous.",
+   "apres": "Quarante jours au désert : Jésus revit l’épreuve d’Israël, qui avait passé quarante ans au désert et y avait mis Dieu à l’épreuve (Psaumes 95:9-10). Là où le peuple a cédé, il tient bon. Le Catéchisme le présente comme le nouvel Adam, « resté fidèle là où le premier a succombé à la tentation » (n° 539). Sa victoire sur Satan est remportée pour nous, et l’Église s’y unit chaque année par les quarante jours du Carême (n° 540).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 539-540)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "La conversion est la réponse à la présence du règne de Dieu en Jésus.",
+   "apres": "“Convertissez-vous” traduit le grec *metanoeite*, « changez de pensée » : se retourner tout entier vers Dieu. Jésus en donne la raison : “Le temps est accompli”, Dieu vient régner, et il est là en la personne de Jésus. La conversion répond à cette présence. Le Catéchisme en fait une partie essentielle de l’annonce du Royaume (n° 1427), et elle se poursuit toute la vie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3340.htm",
+    "https://www.vatican.va/archive/FRA0013/__P44.HTM (n° 1427)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:17",
+   "action": "reecrire",
+   "idee": "La mission du disciple naît de l’appel du Christ : c’est lui qui fait les pêcheurs d’hommes.",
+   "apres": "Jésus appelle des pêcheurs à le suivre, et c’est lui qui fera d’eux des pêcheurs d’hommes : la mission vient de son appel. Le Catéchisme le dit de tout ministère dans l’Église : « Personne ne peut se donner lui-même le mandat et la mission d’annoncer l’Évangile » (n° 875). Simon et André répondent sans attendre : “laissant leurs filets, ils le suivirent” (Marc 1:18).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 875)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:22",
+   "action": "reecrire",
+   "idee": "Jésus enseigne avec une autorité propre, celle de la Parole même de Dieu.",
+   "apres": "Les scribes enseignaient en expliquant la Loi ; Jésus parle en son propre nom. Le Catéchisme y voit plus que l’enseignement d’un rabbin : en lui retentit « la même Parole de Dieu qui avait retenti au Sinaï » (n° 581). Celui qui avait donné la Loi parle de nouveau, et ses auditeurs, sans encore le comprendre, en sont frappés.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM (n° 581)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:25",
+   "action": "reecrire",
+   "idee": "Jésus chasse les démons par sa propre autorité, et l’Église exorcise en son nom.",
+   "apres": "Un ordre bref suffit : “Tais-toi, et sors de cet homme !” Le premier miracle que raconte Marc est la délivrance d’un possédé. Le Catéchisme le dit : « Les exorcismes de Jésus libèrent des hommes de l’emprise des démons » et annoncent sa victoire sur « le prince de ce monde » (n° 550). L’Église tient de lui ce pouvoir : quand elle exorcise, elle demande au nom de Jésus Christ qu’une personne soit soustraite à l’emprise du Malin (n° 1673).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 550)",
+    "https://www.vatican.va/archive/FRA0013/__P52.HTM (n° 1673)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:35",
+   "action": "reecrire",
+   "idee": "Jésus, le Fils, prie le Père à l’écart, et sa mission naît de cette prière.",
+   "apres": "La veille au soir, Marc le note : “La ville entière se pressait à la porte” (Marc 1:33). Jésus se lève dans la nuit et va prier seul. Le Catéchisme relève qu’il se retire souvent à l’écart, « de préférence de nuit, pour prier » (n° 2602). Au retour, il ne revient pas à la foule qui le cherche : “Allons ailleurs, dans les bourgs voisins, pour que j’y prêche aussi” (Marc 1:38). Sa mission vient de sa prière au Père.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM (n° 2602)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:41",
+   "action": "reecrire",
+   "idee": "La compassion du Christ rejoint celui que la Loi tenait à l’écart, et sa sainteté purifie au lieu d’être souillée.",
+   "apres": "“Saisi de compassion” traduit le grec *splanchnistheis*, une émotion qui prend aux entrailles. La Loi tenait le lépreux à distance : “il habitera à l’écart, sa demeure sera hors du camp” (Lévitique 13:46). Jésus le touche, et c’est le lépreux qui devient pur : la sainteté passe de lui au malade, et sa volonté le dit : “Je le veux, sois purifié”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/mark/1-41.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "1:44",
+   "action": "supprimer",
+   "idee": "Jésus impose le silence et renvoie le lépreux au prêtre, selon la Loi.",
+   "apres": "",
+   "raison": "La consigne du silence est mieux portée par 8:29-31 et la royauté révélée à la croix (15:18) ; le rapport de Jésus à la Loi par 2:28 et 7:19. Le verset n’a pas de point de foi qui lui soit propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le silence et le renvoi au prêtre ne portent pas de point de foi propre ; les thèmes sont mieux portés ailleurs."
+  },
+  {
+   "livre": "marc",
+   "ref": "2:5",
+   "action": "reecrire",
+   "idee": "La foi de ceux qui portent le paralysé obtient pour lui le pardon : c’est l’intercession.",
+   "apres": "Jésus voit “leur foi”, celle des quatre hommes qui ont ouvert le toit pour descendre le paralysé (Marc 2:3-4). Leur confiance obtient pour un autre le pardon et la guérison. L’Église appelle intercession cette prière faite pour autrui : « Intercéder, demander en faveur d’un autre, est, depuis Abraham, le propre d’un cœur accordé à la miséricorde de Dieu » (Catéchisme, n° 2635).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM (n° 2635)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "Jésus pardonne les péchés parce qu’il est Dieu, et il donne ce pouvoir à des hommes pour qu’ils l’exercent en son nom.",
+   "apres": "Les scribes l’ont dit : “Qui peut remettre les péchés, sinon Dieu seul ?” (Marc 2:7). Jésus revendique ce pouvoir “sur la terre”, et il en donne la preuve visible en guérissant. Le Catéchisme en tire deux vérités : il pardonne parce qu’il est le Fils de Dieu, et, de son autorité divine, il donne ce pouvoir à des hommes pour qu’ils l’exercent en son nom (n° 1441). Le pardon que donne le prêtre dans la confession est le sien.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM (n° 1441)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "Le Christ est le médecin venu pour les pécheurs, qui se savent malades.",
+   "apres": "Jésus se compare au médecin, et l’Église lui garde ce nom : « médecin de nos âmes et de nos corps » (Catéchisme, n° 1421). Il est venu pour ceux qui se savent malades. Le Catéchisme cite ce verset : Jésus invite les pécheurs à la table du Royaume, et il les appelle « à la conversion sans laquelle on ne peut entrer dans le Royaume » (n° 545).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P40.HTM (n° 1421)",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 545)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "2:19",
+   "action": "reecrire",
+   "idee": "Jésus se donne le nom d’Époux, que les prophètes réservaient à Dieu.",
+   "apres": "Chez les prophètes, l’époux d’Israël, c’est Dieu : “ton époux, c’est ton Créateur” (Isaïe 54:5). Jésus prend ce nom pour lui. Ses disciples sont les invités de la noce, et sa présence est la fête des noces promises. Le Catéchisme le relève : « Le Seigneur s’est lui-même désigné comme “l’Époux” » (n° 796). Le peuple que Dieu voulait épouser est rassemblé autour du Christ, et c’est l’Église.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (n° 796)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "2:22",
+   "action": "supprimer",
+   "idee": "La nouveauté apportée par Jésus demande un cœur renouvelé.",
+   "apres": "",
+   "raison": "Image de la nouveauté de l’Évangile sans point de foi propre ; la note actuelle juxtapose plusieurs idées. La venue de l’Époux (2:19) et l’accomplissement de la Loi (2:28, 7:19) portent mieux ce que Jésus apporte de neuf.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : image générale de la nouveauté, sans point de foi propre ; 2:19 et 2:28 portent ce que Jésus apporte de neuf."
+  },
+  {
+   "livre": "marc",
+   "ref": "2:28",
+   "action": "reecrire",
+   "idee": "Jésus est le Seigneur du sabbat : il a autorité sur le jour que Dieu a sanctifié.",
+   "apres": "Le sabbat est le jour que Dieu a sanctifié et donné à son peuple. En s’en disant maître, Jésus parle comme Dieu seul peut le faire. Il ne l’abolit pas : il en donne le sens, “Le sabbat a été fait pour l’homme” (Marc 2:27), et il y fait le bien. Le Catéchisme le dit : « jamais Jésus ne manque à la sainteté de ce jour », et il en donne avec autorité l’interprétation authentique (n° 2173).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7I.HTM (n° 2173)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 2173 ne dit pas que Jésus interprète le sabbat « car il en est le maître » : il juxtapose l’interprétation authentique et la citation de Marc 2:28. Liaison causale retirée ; citation « jamais Jésus ne manque à la sainteté de ce jour » vérifiée mot pour mot."
+  },
+  {
+   "livre": "marc",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu a aimé avec un cœur d’homme : sa colère et sa peine sont celles d’un homme véritable.",
+   "apres": "Marc laisse voir les sentiments de Jésus : la colère et la peine devant des cœurs fermés. Le Fils de Dieu a pris une âme humaine avec ses émotions, et le Catéchisme, citant le concile Vatican II, le dit : il « a aimé avec un cœur d’homme » (n° 470). Sa colère naît de cet amour, parce qu’on se sert de l’homme malade pour lui tendre un piège le jour même où Dieu veut le bien.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (n° 470)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "3:14",
+   "action": "reecrire",
+   "idee": "Les Douze, image des douze tribus, sont le fondement du peuple de Dieu rassemblé par Jésus.",
+   "apres": "Douze, comme les douze tribus d’Israël : en choisissant les Douze, Jésus rassemble le peuple de Dieu autour de lui. Ils sont appelés d’abord à être avec lui, puis envoyés. Le Catéchisme le dit : représentant les douze tribus, ils sont « les pierres d’assise de la nouvelle Jérusalem » (n° 765). L’Apocalypse le montre : la muraille de la ville sainte a “douze fondations, et sur elles les douze noms des douze apôtres de l’Agneau” (Apocalypse 21:14).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (n° 765)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "En donnant à Simon le nom de Pierre, le Christ fait de lui la pierre de son Église.",
+   "apres": "Jésus donne à Simon un nom nouveau, Pierre, que l’évangile de Jean donne aussi sous la forme “Céphas” (Jean 1:42). Dans l’Écriture, quand Dieu change un nom, il confie une mission, comme à Abram devenu Abraham (Genèse 17:5). Ce nom annonce la parole : “tu es Pierre, et sur cette pierre je bâtirai mon Église” (Matthieu 16:18). Le Catéchisme le dit : « Le Seigneur a fait du seul Simon, auquel Il donna le nom de Pierre, la pierre de son Église » (n° 881).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 881)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "3:27",
+   "action": "reecrire",
+   "idee": "Jésus est plus fort que Satan : il le lie et lui reprend ceux qu’il retenait.",
+   "apres": "L’homme fort, c’est Satan, et Jésus est plus fort que lui : chaque délivrance pille la maison de l’ennemi. Le Catéchisme cite ce verset : Jésus est vainqueur du diable, il a « ligoté l’homme fort » pour lui reprendre son butin (n° 539). Sa victoire au désert annonce celle de la Passion, où il libère ceux que le mal tenait captifs.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 539)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "3:29",
+   "action": "reecrire",
+   "idee": "Le péché contre l’Esprit est le refus délibéré du pardon que Dieu offre.",
+   "apres": "Le verset suivant dit pourquoi Jésus parle ainsi : les scribes disaient “Il est possédé par un esprit impur” (Marc 3:30). Ils appellent œuvre de Satan l’œuvre de l’Esprit. Le Catéchisme explique ce péché : il n’y a pas de limites à la miséricorde de Dieu, mais celui qui refuse délibérément de l’accueillir par le repentir rejette le pardon et le salut que l’Esprit offre (n° 1864).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM (n° 1864)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "3:31",
+   "action": "supprimer",
+   "idee": "Les « frères » de Jésus sont de proches parents ; Marie est toujours vierge.",
+   "apres": "",
+   "raison": "La virginité perpétuelle de Marie est mieux portée par 6:3, où les « frères » sont nommés et où Marc 15:40 permet de montrer qu’ils ont une autre mère ; la scène elle-même trouve son sens en 3:35.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la virginité perpétuelle de Marie est portée par 6:3, où les « frères » sont nommés ; la scène prend son sens en 3:35."
+  },
+  {
+   "livre": "marc",
+   "ref": "3:35",
+   "action": "reecrire",
+   "idee": "Faire la volonté de Dieu fait entrer dans la famille de Jésus, et Marie en est le modèle.",
+   "apres": "La parole de Jésus élargit sa famille à tous ceux qui font la volonté de Dieu. Le concile Vatican II la lit à propos de Marie : son Fils proclamait bienheureux ceux qui écoutent la Parole de Dieu et l’observent, comme elle le faisait fidèlement (Lumen gentium, n° 58). Marie est la mère de Jésus, et elle est la première à faire la volonté du Père : “qu’il m’advienne selon ta parole” (Luc 1:38).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 58)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Lumen gentium n° 58 vérifié : le texte dit « écoutent et observent », non « gardent » ; paraphrase alignée sur le concile."
+  },
+  {
+   "livre": "marc",
+   "ref": "4:11",
+   "action": "reecrire",
+   "idee": "Le mystère du Royaume se donne à ceux qui deviennent disciples du Christ.",
+   "apres": "Le “mystère” est le dessein de Dieu longtemps caché, maintenant révélé : le règne de Dieu présent en Jésus. Il est “donné”, on le reçoit en s’approchant du Christ. Le Catéchisme cite ce verset : il faut entrer dans le Royaume, c’est-à-dire devenir disciple du Christ, pour en connaître les mystères, et pour ceux qui restent « dehors », tout demeure énigmatique (n° 546). Les paraboles invitent à passer du dehors au dedans.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 546)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "4:20",
+   "action": "supprimer",
+   "idee": "La Parole porte du fruit chez ceux qui l’accueillent.",
+   "apres": "",
+   "raison": "L’idée vaut pour toute la parabole et n’a pas de point de foi propre à ce verset ; la croissance de la Parole par la force de Dieu est portée par 4:27.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée valable pour toute la parabole ; 4:27 porte la croissance de la Parole."
+  },
+  {
+   "livre": "marc",
+   "ref": "4:27",
+   "action": "reecrire",
+   "idee": "Le règne de Dieu grandit par la force de Dieu, au-delà de ce que fait le semeur.",
+   "apres": "Le semeur dort, et la semence grandit : “D’elle-même, la terre produit du fruit” (Marc 4:28). Le grec dit *automatē*, « d’elle-même », sans que l’homme y soit pour rien. Le concile Vatican II lit cette parabole de l’Église : la Parole, accueillie avec foi, germe et croît par sa propre vertu jusqu’au temps de la moisson (Lumen gentium, n° 5). Celui qui annonce l’Évangile sème ; la croissance vient de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/mark/4-28.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "4:39",
+   "action": "reecrire",
+   "idee": "Jésus fait ce que Dieu seul fait : dompter la mer.",
+   "apres": "Dans l’Écriture, Dieu seul dompte la mer : “Il réduisit la tempête au silence, et les vagues se turent” (Psaumes 107:29). Jésus le fait d’une seule parole. Le Catéchisme compte ses « gestes de domination sur la nature » parmi ceux qui démontrent sa souveraineté divine (n° 447). La question des disciples, “Qui est-il donc, pour que même le vent et la mer lui obéissent ?” (Marc 4:41), a sa réponse : il est Dieu.",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (note validée)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Note validée (fixes.json), laissée telle quelle."
+  },
+  {
+   "livre": "marc",
+   "ref": "5:13",
+   "action": "reecrire",
+   "idee": "Le pouvoir des démons est réel mais limité : il dépend de la permission du Christ.",
+   "apres": "Les démons supplient, et ils n’entrent dans les porcs que parce que Jésus “le leur permit”. Leur pouvoir est réel, et pourtant il dépend de lui. Le Catéchisme le dit : « La puissance de Satan n’est cependant pas infinie » ; il n’est qu’une créature, et « il ne peut empêcher l’édification du Règne de Dieu » (n° 395).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (n° 395)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "5:19",
+   "action": "reecrire",
+   "idee": "Ce que fait Jésus, c’est le Seigneur qui le fait : Marc identifie Jésus au Seigneur.",
+   "apres": "Jésus dit : “raconte-leur tout ce que le Seigneur a fait pour toi”, et l’homme va proclamer “tout ce que Jésus avait fait pour lui” (Marc 5:20). Le Seigneur, c’est Dieu, et ce que Dieu a fait, c’est Jésus qui l’a fait. Marc laisse le lecteur tirer la conclusion : en Jésus, c’est le Seigneur qui agit et qui a pitié.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/mark/5-19.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "5:30",
+   "action": "reecrire",
+   "idee": "Les sacrements sont des forces qui sortent du Corps du Christ, comme celle qui guérit la femme.",
+   "apres": "Une force est sortie de Jésus quand la femme a touché son vêtement avec foi. Le Catéchisme reprend cette image pour les sacrements : ils sont des « forces qui sortent » du Corps du Christ, toujours vivant et vivifiant (n° 1116). Le signe est humble, un vêtement autrefois, aujourd’hui de l’eau, de l’huile ou du pain, mais la puissance vient du Christ lui-même, qui guérit qui s’approche de lui avec foi.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2V.HTM (n° 1116)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "5:37",
+   "action": "supprimer",
+   "idee": "Pierre, Jacques et Jean sont les témoins choisis.",
+   "apres": "",
+   "raison": "Le choix des trois témoins n’a pas de point de foi propre ; il prépare la Transfiguration (9:2) et Gethsémani, où les notes portent leur propre idée.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le choix des trois témoins n’a pas de point de foi propre."
+  },
+  {
+   "livre": "marc",
+   "ref": "5:39",
+   "action": "reecrire",
+   "idee": "Pour celui qui a puissance sur la mort, la mort est un sommeil dont on se réveille.",
+   "apres": "Jésus appelle la mort un sommeil, et il fera de même pour Lazare : “Notre ami Lazare s’est endormi ; mais je vais aller le réveiller” (Jean 11:11). Devant lui, la mort a un réveil. Les chrétiens ont repris ce langage pour leurs défunts, “ceux qui se sont endormis” (1 Thessaloniciens 4:14), et le mot « cimetière » vient du grec *koimētērion*, « lieu où l’on dort » : les morts y attendent la résurrection.",
+   "raison": "",
+   "sources": [
+    "https://www.cnrtl.fr/etymologie/cimetière",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "6:3",
+   "action": "reecrire",
+   "idee": "Les « frères » de Jésus sont de proches parents ; Marie est toujours vierge.",
+   "apres": "Jacques et José, nommés ici « frères » de Jésus, ont pour mère une autre Marie, disciple du Christ, que Marc compte parmi les femmes qui regardent la croix de loin : “Marie, mère de Jacques le Petit et de José” (Marc 15:40). Ce sont de proches parents : dans l’Ancien Testament, Abram et son neveu Lot se disent *aḥim*, en hébreu « frères » (Genèse 13:8). « L’Église a toujours compris ces passages comme ne désignant pas d’autres enfants de la Vierge Marie » (Catéchisme, n° 500), qu’elle dit « toujours vierge » (n° 499).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM (n° 499-500)",
+    "https://biblehub.com/text/genesis/13-8.htm (hébreu ’aḥîm, Strong 251)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Réécrite pour suivre le n° 500 pas à pas : les « frères » Jacques et José ont pour mère une autre Marie, disciple du Christ (le Catéchisme cite Matthieu 27:56, parallèle de Marc 15:40) ; il s’agit de proches parents selon une expression de l’Ancien Testament ; la phrase de l’Église est citée mot pour mot (vérifiée). Deux erreurs corrigées : Marie, mère de Jacques, n’était pas « au pied de la croix » (Marc 15:40 : les femmes « regardaient de loin ») ; et la Chérubin traduit Genèse 13:8 par « nous sommes parents », si bien que le renvoi n’y montrait pas le mot « frères » : l’hébreu ’aḥîm est maintenant donné (vérifié sur biblehub ; la Séraphin a « des hommes frères »). « toujours vierge » vérifié au n° 499."
+  },
+  {
+   "livre": "marc",
+   "ref": "6:5",
+   "action": "reecrire",
+   "idee": "Les miracles sont des signes qui appellent la foi ; là où on la refuse, ils perdent leur sens.",
+   "apres": "Marc écrit que Jésus “ne put” faire de miracle à Nazareth. Sa puissance reste entière, mais ses miracles sont des signes qui invitent à croire en lui. Le Catéchisme le dit : « Ils ne veulent pas satisfaire la curiosité et les désirs magiques » (n° 548). Là où l’on refuse de croire, le signe n’a plus de destinataire. Jésus “s’étonnait de leur manque de foi” (Marc 6:6), et il ne force pas la liberté de ceux qui le refusent.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 548)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "6:13",
+   "action": "reecrire",
+   "idee": "L’onction des malades, sacrement institué par le Christ, est déjà annoncée chez Marc.",
+   "apres": "Le concile de Trente a lu dans ce verset une première mention du sacrement de l’onction des malades : institué par le Christ, il est « insinué » chez Marc, puis recommandé et promulgué par l’apôtre Jacques (Catéchisme, n° 1511 ; Jacques 5:14). Envoyés par Jésus, les Douze font déjà ce que l’Église fera après eux : oindre d’huile les malades pour les relever.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4F.HTM (n° 1511)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "6:18",
+   "action": "reecrire",
+   "idee": "On peut donner sa vie pour la vérité morale : la loi de Dieu ne souffre pas de compromis.",
+   "apres": "Jean rappelle à Hérode la Loi : “Tu ne coucheras pas avec la femme de ton frère” (Lévitique 18:16). Il y perd la liberté, puis la vie. Saint Jean-Paul II le compte parmi les martyrs de la loi morale : refusant de taire la Loi du Seigneur et de se compromettre avec le mal, il « a donné sa vie pour la justice et la vérité » (Veritatis splendor, n° 91). Mourir plutôt que de céder sur le bien et le mal est un témoignage rendu à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html (n° 91)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "6:34",
+   "action": "reecrire",
+   "idee": "Jésus est le berger que Dieu avait promis à son peuple, et il le nourrit d’abord de sa Parole.",
+   "apres": "Jésus voit une foule “comme des brebis sans berger”, les mots de Moïse quand il demandait un chef pour le peuple (Nombres 27:17). Dieu avait promis d’y pourvoir lui-même : “C’est moi qui ferai paître mes brebis” (Ézéchiel 34:15). Jésus se montre ce berger. Sa compassion le pousse d’abord à enseigner : il nourrit de la Parole avant de nourrir de pain.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "6:41",
+   "action": "reecrire",
+   "idee": "La multiplication des pains annonce l’Eucharistie.",
+   "apres": "Prendre, bénir, rompre, donner : Marc reprendra ces verbes au dernier repas (Marc 14:22). Le Catéchisme voit dans les multiplications des pains, où le Seigneur bénit, rompt et distribue les pains par ses disciples, l’annonce de l’Eucharistie : elles « préfigurent la surabondance de cet unique pain de son Eucharistie » (n° 1335). Les disciples servent ce qu’il a béni, et le pain ne vient pas d’eux.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM (n° 1335)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "6:50",
+   "action": "reecrire",
+   "idee": "Jésus se fait reconnaître par le nom que Dieu s’était donné : « Je suis ».",
+   "apres": "“C’est moi” traduit le grec *egō eimi*, « je suis ». La Bible grecque met ces mots dans la bouche de Dieu quand il révèle son nom à Moïse : “Je suis celui qui suis” (Exode 3:14). Jésus vient vers ses disciples en marchant sur la mer, au milieu de la nuit, et il se fait reconnaître par ce nom. Leur peur tombe devant celui qui parle comme Dieu parle.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/mark/6-50.htm",
+    "https://www.blueletterbible.org/lxx/exo/3/14/ (Septante, Exode 3:14)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "7:8",
+   "action": "reecrire",
+   "idee": "L’Église distingue la Tradition apostolique des traditions humaines, qui peuvent changer.",
+   "apres": "Jésus reproche aux pharisiens de mettre des usages humains à la place du commandement de Dieu. L’Église fait la même distinction. Elle garde la Tradition reçue des apôtres, transmise sous la conduite de l’Esprit Saint, et elle en distingue les « traditions » théologiques, disciplinaires, liturgiques ou dévotionnelles nées au fil du temps : celles-ci peuvent être maintenues, modifiées ou abandonnées sous la conduite du Magistère (Catéchisme, n° 83).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PM.HTM (n° 83)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "7:19",
+   "action": "reecrire",
+   "idee": "Jésus accomplit la loi sur la pureté des aliments : la vraie pureté est celle du cœur.",
+   "apres": "Marc tire la conséquence de la parole de Jésus : “il déclarait purs tous les aliments”. Ce qui rend l’homme impur sort de lui (Marc 7:15). Le Catéchisme cite ce verset : Jésus accomplit la loi sur la pureté des aliments en en donnant le sens (n° 582). Pierre l’apprendra en vision : “Ce que Dieu a purifié, toi, ne le déclare pas souillé” (Actes 10:15).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM (n° 582)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "7:21",
+   "action": "reecrire",
+   "idee": "La racine du péché est dans le cœur de l’homme.",
+   "apres": "Jésus nomme la source du mal : le cœur. Le Catéchisme le reprend : « La racine du péché est dans le cœur de l’homme, dans sa libre volonté » (n° 1853). Le même cœur est le lieu de la charité. La guérison doit donc venir du dedans, et Dieu l’avait promise : “Je vous donnerai un cœur nouveau” (Ézéchiel 36:26).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P65.HTM (n° 1853)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "7:28",
+   "action": "reecrire",
+   "idee": "La foi humble d’une païenne obtient le salut promis d’abord à Israël.",
+   "apres": "Jésus vient de dire : “Laisse d’abord les enfants se rassasier” (Marc 7:27). La femme, une païenne, accepte que les enfants d’Israël passent d’abord, et elle croit qu’il reste assez de pain pour elle. Sa foi humble obtient la guérison de sa fille. Paul dira que l’Évangile sauve tout homme qui croit, “du Juif d’abord, puis du Grec” (Romains 1:16) : le salut promis à Israël s’ouvre à toutes les nations.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "7:34",
+   "action": "reecrire",
+   "idee": "Le Christ ouvre l’oreille et la bouche du baptisé pour qu’il écoute et proclame la Parole.",
+   "apres": "*Ephphata* est un mot araméen qui veut dire « Ouvre-toi » ; Marc le garde tel que Jésus l’a dit. La liturgie du baptême a gardé ce geste dans un rite qui porte ce nom, l’Effétah : le célébrant touche les oreilles et la bouche de celui qu’on baptise, et demande que le Seigneur Jésus, qui a fait entendre les sourds et parler les muets, lui donne d’écouter sa Parole et de proclamer la foi. Ce que Jésus a fait pour un sourd-muet, il le fait pour chaque baptisé.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2188.htm",
+    "https://www.usccb.org/resources/newsletter-2019-05.pdf (rite de l’Ephphetha du rituel du baptême des enfants : prière « que le Seigneur Jésus, qui a fait entendre les sourds et parler les muets… », rite facultatif)",
+    "https://dphx.org/wp-content/uploads/2023/02/Rite-of-Ephphetha.pdf (même rite dans l’initiation des adultes, n° 197-199)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La version précédente affirmait que le célébrant « dit « Effétah » » au baptême des petits enfants. Dans le rituel romain actuel du baptême des enfants, le rite porte ce nom, mais la formule connue est la prière « que le Seigneur Jésus, qui a fait entendre les sourds et parler les muets… » ; le mot lui-même n’est attesté que dans le rite des adultes (préparation au baptême), et la version française n’a pas pu être lue sur une source officielle. Note réécrite avec prudence : un rite porte ce nom, le célébrant touche oreilles et bouche, et la prière, sans dire que le mot est prononcé ni que le rite est réservé aux enfants."
+  },
+  {
+   "livre": "marc",
+   "ref": "8:6",
+   "action": "reecrire",
+   "idee": "Le mot « Eucharistie » vient de l’action de grâce de Jésus.",
+   "apres": "Marc écrit que Jésus “rendit grâce” : le grec *eucharistēsas* est formé sur le verbe qui a donné le mot « Eucharistie ». Le Catéchisme explique ce nom : le sacrement est « action de grâces à Dieu », et le verbe rappelle les bénédictions juives qui proclament, surtout pendant le repas, les œuvres de Dieu (n° 1328). Avant de nourrir la foule, Jésus remercie le Père : la messe garde ce geste.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/mark/8-6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM (n° 1328)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "8:25",
+   "action": "supprimer",
+   "idee": "La guérison en deux temps figure une foi qui grandit.",
+   "apres": "",
+   "raison": "Lecture symbolique sans appui dans l’enseignement de l’Église ; la croissance de la foi est mieux portée par 9:24.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : lecture symbolique sans appui de l’Église ; la foi qui grandit est portée par 9:24."
+  },
+  {
+   "livre": "marc",
+   "ref": "8:29",
+   "action": "reecrire",
+   "idee": "Jésus est le Christ, le Messie : celui que Dieu a oint pour sa mission.",
+   "apres": "“Christ” vient de la traduction grecque de l’hébreu « Messie », qui veut dire « oint » (Catéchisme, n° 436). En Israël, on oignait au nom de Dieu ceux qui lui étaient consacrés pour une mission venant de lui : les rois, les prêtres, parfois les prophètes. Pierre reconnaît en Jésus celui que Dieu a consacré pour sauver son peuple. Jésus défend d’en parler (Marc 8:30), car il lui reste à montrer, par la croix, de quel Messie il s’agit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (n° 436)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "8:31",
+   "action": "reecrire",
+   "idee": "La Passion fait partie du dessein de Dieu pour le salut.",
+   "apres": "Les mots “il fallait” traduisent le grec *dei*, qui dit la nécessité d’un dessein de Dieu. La mort de Jésus « n’a pas été le fruit du hasard », enseigne le Catéchisme : elle fait partie du mystère du dessein de Dieu, sans enlever leur responsabilité à ceux qui l’ont livré (n° 599). Le Ressuscité le redira aux disciples d’Emmaüs : “Ne fallait-il pas que le Christ souffre cela et qu’il entre dans sa gloire ?” (Luc 24:26).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/mark/8-31.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 599)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "8:33",
+   "action": "reecrire",
+   "idee": "Le disciple suit le Christ sur le chemin de la croix, derrière lui.",
+   "apres": "Pierre veut détourner Jésus de la croix qu’il vient d’annoncer. Jésus reconnaît là la tentation du désert et l’appelle “Satan”, mot hébreu qui veut dire « adversaire ». Le Catéchisme renvoie à cette scène pour dire que Jésus est Messie d’une manière opposée à celle que Satan lui proposait et que les hommes voudraient lui attribuer (n° 540). Ce Messie sauve par la croix, et Pierre doit reprendre sa place de disciple, “derrière” lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 540, renvoi à Mt 16, 21-23)",
+    "https://biblehub.com/hebrew/7854.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "L’ancienne version restait une explication de texte (grec *opisō mou*), finissait sur une leçon générale et recoupait 8:34 (suivre le Christ en portant sa croix). Elle porte maintenant un point de foi propre au verset : Jésus est Messie à l’opposé de ce que propose Satan, enseigné par le n° 540, qui renvoie à cette scène (paraphrase, la phrase n’ayant pu être lue qu’en partie). Sens de l’hébreu *satan* vérifié."
+  },
+  {
+   "livre": "marc",
+   "ref": "8:34",
+   "action": "reecrire",
+   "idee": "Le disciple est associé à l’unique sacrifice du Christ en prenant sa croix.",
+   "apres": "Jésus vient d’annoncer sa Passion (Marc 8:31), et il appelle chacun à prendre sa croix derrière lui. Le Catéchisme le dit : la croix est l’unique sacrifice du Christ, et pourtant il appelle ses disciples à prendre leur croix et à le suivre, car il veut « associer à son sacrifice rédempteur ceux-là même qui en sont les premiers bénéficiaires » (n° 618). Les épreuves portées avec lui prennent part à son œuvre de salut.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 618)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:1",
+   "action": "reecrire",
+   "idee": "Le règne de Dieu venu avec puissance est montré d’avance aux trois disciples à la Transfiguration.",
+   "apres": "Marc enchaîne aussitôt : “Six jours après, Jésus prend avec lui Pierre, Jacques et Jean” (Marc 9:2). Sur la montagne, ces trois-là voient de leur vivant la gloire du règne promis, et saint Jean Chrysostome lit ainsi la promesse (Homélies sur Matthieu, 56). Le Catéchisme le dit de la Transfiguration : elle « nous donne un avant-goût de la glorieuse venue du Christ » (n° 556).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/200156.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 556)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "L’ancienne note restait une explication de texte et finissait sur un résumé. Elle s’achève maintenant sur le point de foi, vérifié au n° 556 : la Transfiguration donne un avant-goût de la venue glorieuse du Christ. Chrysostome (Homélie 56 sur Matthieu) vérifié : le Christ montre son règne en vision aux disciples."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:2",
+   "action": "reecrire",
+   "idee": "La Transfiguration annonce la transformation et la résurrection des croyants.",
+   "apres": "Les mots “il fut transfiguré” traduisent le grec *metamorphōthē*, du verbe « changer de forme ». Paul emploie ce verbe pour les croyants : “nous sommes transformés en cette même image, de gloire en gloire” (2 Corinthiens 3:18). Ce qui se montre en Jésus sur la montagne attend ceux qui sont à lui. Saint Thomas d’Aquin, cité par le Catéchisme, appelle la Transfiguration « le sacrement de la seconde régénération » : elle annonce notre propre résurrection (n° 556).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3339.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 556)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:5",
+   "action": "reecrire",
+   "idee": "La lumière reçue dans la prière est donnée pour le service.",
+   "apres": "Pierre voudrait rester sur la montagne. Saint Augustin, dans un sermon sur ce passage, lui répond : descends, Pierre ; tu voulais te reposer sur la montagne, descends peiner, endurer et prêcher la vérité, car la Vie est descendue pour être mise à mort (Sermon 78). La lumière reçue sur la montagne est donnée pour le chemin qui descend vers les hommes.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/160328.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:7",
+   "action": "reecrire",
+   "idee": "Jésus est le prophète annoncé par Moïse, la Parole définitive du Père, qu’il faut écouter.",
+   "apres": "La voix ne donne qu’un ordre : “écoutez-le”. Moïse avait annoncé un prophète semblable à lui : “c’est lui que vous écouterez” (Deutéronome 18:15). Moïse est là, avec Élie, et c’est Jésus que le Père désigne. Le Catéchisme l’appelle « la Parole unique, parfaite et indépassable du Père » (n° 65) : après lui, « aucune nouvelle révélation publique n’est dès lors à attendre avant la manifestation glorieuse » du Seigneur (n° 66).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM (n° 65-66)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:13",
+   "action": "reecrire",
+   "idee": "Jean le Baptiste est l’Élie qui devait venir, et son sort annonce celui du Christ.",
+   "apres": "Malachie annonçait le retour d’Élie “avant que vienne le jour du Seigneur” (Malachie 3:23). Jésus dit que cet Élie est venu et qu’on l’a traité à sa guise : il parle de Jean le Baptiste, mis à mort par Hérode. Le Catéchisme reconnaît en Jean l’Élie qui doit venir (n° 718). Le sort du précurseur annonce celui du Fils de l’homme, dont il est écrit “qu’il doit beaucoup souffrir” (Marc 9:12).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1X.HTM (n° 718)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:24",
+   "action": "reecrire",
+   "idee": "La foi est un don de Dieu, qu’on lui demande d’augmenter.",
+   "apres": "Ce père croit, et il demande à croire davantage. Le Catéchisme le dit : « la foi est un don de Dieu » (n° 153), et pour qu’elle vive, grandisse et persévère, il faut la nourrir de la Parole de Dieu et « implorer le Seigneur de l’augmenter » (n° 162). Une foi encore mêlée de doute peut déjà prier, et sa prière est entendue : l’enfant est délivré (Marc 9:25-27).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (n° 153, 162)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:29",
+   "action": "reecrire",
+   "idee": "Le pouvoir du disciple sur le mal reste celui du Christ et se reçoit dans la prière.",
+   "apres": "Les Douze avaient reçu “pouvoir sur les esprits impurs” (Marc 6:7), et pourtant ils échouent. Jésus nomme ce qui leur manque : la prière. Ce pouvoir reste celui du Christ, et il se reçoit en se tenant uni à lui, comme il le dira : “sans moi, vous ne pouvez rien faire” (Jean 15:5).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:35",
+   "action": "reecrire",
+   "idee": "Dans l’Église, l’autorité est un service.",
+   "apres": "Les disciples se disputaient pour savoir qui était le plus grand (Marc 9:34). Jésus retourne la question : chez lui, le premier est le serviteur de tous. L’Église le dit de ses ministres, évêques, prêtres et diacres : leur charge a un « caractère de service », et ils sont vraiment « esclaves du Christ » (Catéchisme, n° 876), au service de ceux qui leur sont confiés.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 876)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:40",
+   "action": "reecrire",
+   "idee": "Le bien fait au nom du Christ hors des limites visibles de l’Église vient de lui.",
+   "apres": "Un homme chasse les démons au nom de Jésus sans suivre les Douze (Marc 9:38), et Jésus défend de l’en empêcher : le bien fait en son nom vient de lui. L’Église l’enseigne des chrétiens séparés d’elle : on trouve chez eux « beaucoup d’éléments de sanctification et de vérité », comme « la parole de Dieu écrite, la vie de la grâce, la foi, l’espérance et la charité », et l’Esprit du Christ s’en sert comme de moyens de salut (Catéchisme, n° 819).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 819)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:42",
+   "action": "reecrire",
+   "idee": "Le scandale, qui fait tomber les petits, est une faute grave.",
+   "apres": "Les mots “entraîne la chute” traduisent le grec *skandalizō*, de *skandalon*, le piège où l’on trébuche. L’Église nomme scandale « l’attitude ou le comportement qui portent autrui à faire le mal » (Catéchisme, n° 2284). Il devient plus grave quand il atteint les faibles, et le Catéchisme renvoie à la même parole de Jésus, rapportée par Matthieu (n° 2285). Faire tomber un petit qui croit, c’est s’en prendre à l’un des siens.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4624.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM (n° 2284-2285)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "9:43",
+   "action": "reecrire",
+   "idee": "L’enfer est la perte définitive de ceux qui refusent Dieu jusqu’au bout ; il faut rompre avec ce qui y conduit.",
+   "apres": "La géhenne tire son nom de la vallée de Hinnom, près de Jérusalem, où l’on avait brûlé des enfants en sacrifice (Jérémie 7:31). Jésus en fait l’image de la perte définitive. Le Catéchisme le rappelle : Jésus parle souvent de la géhenne, du “feu qui ne s’éteint pas”, réservée à ceux qui refusent jusqu’à la fin de leur vie de croire et de se convertir (n° 1034). Se couper la main, c’est rompre sans retard avec ce qui mène au péché.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1067.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM (n° 1034)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:9",
+   "action": "reecrire",
+   "idee": "Le lien du mariage est l’œuvre de Dieu : nul pouvoir humain ne peut le défaire.",
+   "apres": "Jésus dit “ce que Dieu a uni” : l’auteur du lien conjugal, c’est Dieu. Jésus revient au dessein du Créateur, d’avant la dureté du cœur (Marc 10:5-6). L’Église en tire sa doctrine : le lien du mariage est établi par Dieu lui-même, si bien que le mariage conclu et consommé entre baptisés ne peut jamais être dissous (Catéchisme, n° 1640).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4Y.HTM (n° 1640)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:11",
+   "action": "reecrire",
+   "idee": "Le lien du premier mariage demeure : une nouvelle union du vivant du conjoint est un adultère qui lui fait tort.",
+   "apres": "Jésus parle d’adultère parce que le premier lien demeure : l’épouse renvoyée reste l’épouse. Le grec *ep’ autēn*, “envers elle”, dit à qui la faute fait tort : à la première femme, toujours unie à son mari. Par fidélité à cette parole, l’Église ne peut reconnaître comme valide une nouvelle union si le premier mariage l’était, et les divorcés remariés civilement se trouvent dans une situation qui contrevient objectivement à la loi de Dieu (Catéchisme, n° 1650).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/mark/10-11.htm",
+    "https://www.vatican.va/archive/FRA0013/__P4Z.HTM (n° 1650)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 1650 ne dit pas « une nouvelle union du vivant du conjoint » : il dit que l’Église, par fidélité à Marc 10:11-12, ne peut reconnaître une nouvelle union si le premier mariage était valide, et que les divorcés remariés civilement sont dans une situation qui contrevient objectivement à la loi de Dieu. Paraphrase alignée sur le texte vérifié. La phrase sur Marc 10:12 (égalité de l’homme et de la femme) ajoutait une seconde idée : retirée."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:14",
+   "action": "reecrire",
+   "idee": "Jésus veut que les enfants viennent à lui : l’Église les baptise et confie à sa miséricorde ceux qui meurent sans baptême.",
+   "apres": "Jésus s’indigne contre ceux qui écartent les enfants. L’Église y entend sa volonté. Elle baptise les petits enfants, car le baptême manifeste la « pure gratuité de la grâce du salut » (Catéchisme, n° 1250). Pour ceux qui meurent sans baptême, elle s’appuie sur cette tendresse de Jésus et sur la miséricorde de Dieu pour espérer qu’il existe pour eux un chemin de salut (n° 1261).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3F.HTM (n° 1250)",
+    "https://www.vatican.va/archive/FRA0013/__P3H.HTM (n° 1261)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:15",
+   "action": "reecrire",
+   "idee": "On entre dans le règne de Dieu en le recevant comme un don, avec la confiance d’un enfant.",
+   "apres": "Un petit enfant reçoit tout, sans rien pouvoir rendre. C’est ainsi qu’on entre dans le règne de Dieu : en le recevant comme un don. Le Catéchisme le dit : « Devenir enfant » par rapport à Dieu est la condition pour entrer dans le Royaume (n° 526). Sainte Thérèse de Lisieux, docteur de l’Église, en a fait sa « petite voie » : l’abandon confiant entre les mains de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 526)",
+    "https://www.vatican.va/content/john-paul-ii/fr/apost_letters/1997/documents/hf_jp-ii_apl_19101997_divini-amoris.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:18",
+   "action": "reecrire",
+   "idee": "Dieu seul est bon : la question du bien conduit à lui.",
+   "apres": "L’homme demande ce qu’il faut faire pour avoir la vie éternelle, et il appelle Jésus “Bon Maître” (Marc 10:17). Jésus le renvoie d’abord à Dieu. Le Catéchisme lit ainsi la scène : avant de rappeler les commandements, Jésus invite à reconnaître Dieu comme « le seul Bon », le Bien par excellence et la source de tout bien (n° 2052). Faire le bien, c’est répondre à celui qui est bon.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM (n° 2052)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:21",
+   "action": "reecrire",
+   "idee": "L’appel à tout quitter pour suivre le Christ naît de son amour ; il fonde la vie consacrée.",
+   "apres": "Marc seul note que Jésus “posa son regard sur lui et l’aima” : l’appel naît de cet amour. Jésus demande à cet homme de tout quitter pour le suivre. L’Église y voit la source des conseils évangéliques, pauvreté, chasteté et obéissance, proposés à tout disciple et vécus dans un état de vie stable par les personnes consacrées, pour « suivre le Christ de plus près » (Catéchisme, n° 915-916).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 915-916)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:27",
+   "action": "reecrire",
+   "idee": "Le salut est impossible à l’homme et donné par Dieu : c’est la grâce.",
+   "apres": "Les disciples demandent : “Alors, qui peut être sauvé ?” (Marc 10:26). Jésus répond que, pour l’homme, c’est impossible : le salut ne se gagne pas. Dieu le donne. L’Église appelle grâce ce don : « La grâce est la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (Catéchisme, n° 1996). Le chameau ne passe pas par le trou d’une aiguille, mais Dieu peut le faire passer.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (n° 1996)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:38",
+   "action": "reecrire",
+   "idee": "Jésus appelle sa Passion un baptême : le baptême chrétien plonge dans sa mort.",
+   "apres": "Jésus parle de sa Passion comme d’un baptême. Le grec *baptizō* veut dire « plonger » : il va être plongé dans la souffrance et la mort. Le Catéchisme cite ce verset pour montrer que le baptême chrétien jaillit de la Pâque du Christ (n° 1225). Paul le dit aux croyants : “c’est dans sa mort que nous avons été baptisés” (Romains 6:3).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/907.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM (n° 1225)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:45",
+   "action": "reecrire",
+   "idee": "Le Christ donne sa vie pour libérer tous les hommes, sans exception.",
+   "apres": "Le grec *lytron*, “rançon”, désigne le prix payé pour libérer un esclave ou un captif. Jésus donne sa vie comme ce prix. Les mots “la multitude” ne désignent pas un petit nombre : le Catéchisme explique que ce terme « n’est pas restrictif », il oppose l’humanité entière à l’unique Rédempteur, et l’Église enseigne que le Christ est « mort pour tous les hommes sans exception » (n° 605).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3083.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 605)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié au n° 605 : « n’est pas restrictif », l’opposition entre l’humanité entière et l’unique Rédempteur, « mort pour tous les hommes sans exception ». Sens de *lytron* (prix du rachat d’un captif) vérifié. Une seule idée, propre au verset."
+  },
+  {
+   "livre": "marc",
+   "ref": "10:47",
+   "action": "reecrire",
+   "idee": "Le cri de Bartimée est devenu la prière de Jésus de la tradition chrétienne.",
+   "apres": "“Fils de David” est un titre du Messie, et l’aveugle le crie malgré ceux qui veulent le faire taire. Son cri est devenu une prière de l’Église. Le Catéchisme rattache à l’appel de ces « mendiants de la lumière » l’invocation transmise par les spirituels du Sinaï, de Syrie et de l’Athos : « Jésus, Christ, Fils de Dieu, Seigneur, aie pitié de nous, pécheurs ! » (n° 2667).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM (n° 2667)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés au n° 2667 (« mendiants de la lumière », renvoi à Marc 10:46-52, formule de l’invocation). Seule la phrase centrale, confuse (« rattache au cri […] comme lui l’invocation »), a été reprise."
+  },
+  {
+   "livre": "marc",
+   "ref": "11:10",
+   "action": "reecrire",
+   "idee": "Le roi qui entre à Jérusalem vient dans chaque Eucharistie : l’Église reprend l’acclamation dans le Sanctus.",
+   "apres": "“Hosanna” vient de l’hébreu *hôshî‘â nâ*, « sauve, de grâce », le cri du psaume : “De grâce, Seigneur, donne le salut !” (Psaumes 118:25). La foule acclame le fils de David qui vient. L’Église reprend ces acclamations dans le Sanctus « pour ouvrir le mémorial de la Pâque du Seigneur » (Catéchisme, n° 559) : celui qui entrait à Jérusalem vient à l’autel.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5614.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 559)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "11:14",
+   "action": "reecrire",
+   "idee": "Dieu attend de son peuple le fruit, et un culte sans fruit tombe sous son jugement.",
+   "apres": "Marc encadre la purification du Temple par le figuier : Jésus le maudit avant d’entrer au Temple, et on le trouve desséché le lendemain (Marc 11:20). Le figuier couvert de feuilles mais sans fruit montre ce que Jésus trouve au Temple : un culte d’apparence, sans le fruit que Dieu attend. Jérémie disait déjà d’Israël infidèle : “plus de figues au figuier” (Jérémie 8:13).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "11:17",
+   "action": "reecrire",
+   "idee": "La maison de Dieu est destinée à toutes les nations ; le Royaume les accueille toutes.",
+   "apres": "Marc seul garde la fin de la parole d’Isaïe (Isaïe 56:7) : la maison de prière est pour toutes les nations. Matthieu et Luc s’arrêtent avant (Matthieu 21:13 ; Luc 19:46). Le Catéchisme le dit du Royaume que Jésus inaugure : annoncé d’abord à Israël, il « est destiné à accueillir les hommes de toutes les nations » (n° 543).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 543)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "11:24",
+   "action": "reecrire",
+   "idee": "Le Christ enseigne l’audace filiale d’une prière qui croit avoir déjà reçu.",
+   "apres": "Jésus apprend à demander en croyant que le don est déjà accordé. Le Catéchisme cite ce verset pour décrire l’audace filiale qu’il enseigne : telle est la force de la prière, “Tout est possible à celui qui croit” (Marc 9:23), d’une foi « qui n’hésite pas » (n° 2610). Cette assurance repose sur la bonté du Père, qui donne ce qui est bon à ceux qui le lui demandent.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM (n° 2610)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "11:25",
+   "action": "reecrire",
+   "idee": "Le pardon accordé au prochain ouvre le cœur au pardon de Dieu.",
+   "apres": "Jésus lie la prière au pardon. Le Catéchisme explique ce lien à propos du Notre Père : le flot de la miséricorde de Dieu « ne peut pénétrer notre cœur tant que nous n’avons pas pardonné à ceux qui nous ont offensés » (n° 2840). Celui qui refuse de pardonner se ferme au pardon qu’il demande ; celui qui pardonne s’ouvre à celui du Père.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM (n° 2840)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:10",
+   "action": "reecrire",
+   "idee": "Le Christ rejeté est devenu la pierre d’angle sur laquelle Dieu bâtit son Église.",
+   "apres": "Le psaume chantait la pierre rejetée devenue “la pierre d’angle” (Psaumes 118:22), celle qui tient l’édifice. Jésus l’applique au fils tué par les vignerons de la parabole : rejeté, il deviendra le fondement. Pierre le proclame après la Résurrection : “Ce Jésus est la pierre que vous, les bâtisseurs, avez rejetée” (Actes 4:11). L’Église, « la construction de Dieu », est bâtie sur cette pierre (Catéchisme, n° 756).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (n° 756)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:17",
+   "action": "reecrire",
+   "idee": "On doit à l’État ce qui lui revient, mais l’obéissance due à Dieu en fixe la limite.",
+   "apres": "La pièce porte l’effigie de César : on lui rend l’impôt qu’on lui doit. L’homme, lui, porte l’image de Dieu (Genèse 1:27), et c’est à Dieu qu’il appartient. L’Église en tire la limite de l’obéissance due à l’État : « Le citoyen est obligé en conscience de ne pas suivre les prescriptions des autorités civiles quand ces préceptes sont contraires aux exigences de l’ordre moral, aux droits fondamentaux des personnes ou aux enseignements de l’Évangile » (Catéchisme, n° 2242).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7R.HTM (n° 2242)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:25",
+   "action": "reecrire",
+   "idee": "Le mariage appartient au monde présent ; la virginité consacrée annonce le monde à venir.",
+   "apres": "Le mariage appartient au monde présent : dans la résurrection, l’union à Dieu sera pleine, et l’on ne prendra plus ni femme ni mari. Le Catéchisme cite ce verset à propos de la virginité consacrée : elle est un signe de l’attente ardente du retour du Christ, qui rappelle que le mariage est une réalité de ce monde qui passe (n° 1619).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM (n° 1619)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:27",
+   "action": "reecrire",
+   "idee": "La fidélité de Dieu à ceux qu’il aime fonde la foi en la résurrection.",
+   "apres": "Dieu s’est nommé “le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob” (Marc 12:26), longtemps après leur mort. S’il reste leur Dieu, ils vivent pour lui. Le Catéchisme le dit : la foi en la résurrection repose sur la confiance en Dieu, qui « n’est pas un Dieu des morts, mais des vivants » (n° 993). La fidélité de Dieu à ceux qu’il aime est plus forte que la mort.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (n° 993)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:29",
+   "action": "reecrire",
+   "idee": "Le premier commandement s’ouvre sur la foi en un Dieu unique.",
+   "apres": "Jésus répond par le *Shema*, la confession de foi d’Israël, qui tient son nom de son premier mot hébreu, « Écoute ». La Loi demande de la redire “quand tu te couches et quand tu te lèves” (Deutéronome 6:7). Le premier commandement commence par la foi en un Dieu unique. Le Catéchisme le relève : Jésus confirme lui-même que Dieu est « l’unique Seigneur » (n° 202). L’Église ouvre le Credo par la même foi : « Je crois en un seul Dieu » (n° 200).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/deuteronomy/6-4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (n° 200, 202)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Faits vérifiés (n° 200, 202). Phrase d’entrée mal construite (« le Shema, du premier mot hébreu ») reprise pour qu’un novice comprenne d’où vient le nom."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:31",
+   "action": "reecrire",
+   "idee": "L’amour de Dieu et l’amour du prochain sont inséparables.",
+   "apres": "On demandait à Jésus un seul commandement, il en donne deux et les tient ensemble : “Il n’y a pas de commandement plus grand que ceux-là”. L’amour de Dieu vient du Deutéronome (Deutéronome 6:5), l’amour du prochain du Lévitique (Lévitique 19:18). Jean en tire la conséquence : “celui qui n’aime pas son frère, qu’il voit, ne peut aimer Dieu, qu’il ne voit pas” (1 Jean 4:20).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:36",
+   "action": "reecrire",
+   "idee": "Le Messie, fils de David, est aussi son Seigneur.",
+   "apres": "David appelle le Messie “mon Seigneur”. Si le Messie est son fils, comment peut-il être aussi son Seigneur ? Le Catéchisme voit là Jésus s’attribuer « de façon voilée » le titre de Seigneur, le nom que la Bible grecque donne à Dieu (n° 446-447). Le Messie descend de David, et il le dépasse : il est le Seigneur.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (n° 446-447)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:44",
+   "action": "reecrire",
+   "idee": "Dieu mesure le don à l’amour et au détachement qu’il demande.",
+   "apres": "Les riches ont donné beaucoup, la veuve deux petites pièces, et Jésus dit qu’elle a mis plus que tous (Marc 12:43). Dieu mesure le don à ce qu’il coûte. Le Catéchisme cite cette veuve parmi les exemples du détachement des richesses que Jésus demande pour entrer dans le Royaume : elle donne de son indigence tout ce qu’elle avait pour vivre (n° 2544).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8R.HTM (n° 2544)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "13:2",
+   "action": "reecrire",
+   "idee": "Jésus remplace le Temple : il est la demeure définitive de Dieu parmi les hommes.",
+   "apres": "Jésus annonce la ruine du Temple, que les Romains détruisirent en 70. Le Catéchisme le note : Jésus a respecté le Temple et en a annoncé la ruine, et il se présente lui-même comme « la demeure définitive de Dieu parmi les hommes » (n° 585-586). Le vrai sanctuaire est son corps : “lui parlait du sanctuaire de son corps” (Jean 2:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM (n° 585-586)",
+    "https://www.newadvent.org/cathen/08386a.htm (Catholic Encyclopedia, History of the Jews : révolte « terminated (A.D. 70) by the capture of Jerusalem by Titus »)",
+    "https://www.newadvent.org/cathen/08344a.htm (siège de 70, incendie du Temple)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Date de 70 confirmée hors Wikipédia par la Catholic Encyclopedia (newadvent) : prise de Jérusalem par Titus en 70, incendie du Temple pendant le siège. Source Wikipédia retirée. Citation du n° 586 vérifiée. Note gardée telle quelle."
+  },
+  {
+   "livre": "marc",
+   "ref": "13:11",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint donne au témoin du Christ la force de défendre la foi.",
+   "apres": "Jésus promet l’Esprit Saint à ceux qu’on traînera devant les tribunaux à cause de lui : c’est l’Esprit qui parlera. L’Église reconnaît cette force dans la confirmation : le sacrement donne une force spéciale de l’Esprit Saint pour répandre et défendre la foi, par la parole et par l’action, en vrais témoins du Christ (Catéchisme, n° 1303).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3N.HTM (n° 1303)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "13:13",
+   "action": "reecrire",
+   "idee": "La persévérance jusqu’à la fin est une grâce qu’on demande à Dieu.",
+   "apres": "Tenir bon jusqu’à la fin : l’Église appelle cette grâce la persévérance finale, et le Catéchisme dit que ses enfants l’espèrent de Dieu (n° 2016). L’Ave Maria la demande chaque jour, quand il prie Marie d’intercéder pour nous « maintenant et à l’heure de notre mort ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (n° 2016)",
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM (n° 2677, Ave Maria)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "13:14",
+   "action": "supprimer",
+   "idee": "La profanation du Temple annoncée par Daniel.",
+   "apres": "",
+   "raison": "Explication historique sans point de foi propre ; la ruine du Temple et ce qu’elle annonce sont portées par 13:2.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : explication historique ; 13:2 porte la ruine du Temple et son sens."
+  },
+  {
+   "livre": "marc",
+   "ref": "13:26",
+   "action": "reecrire",
+   "idee": "Le Christ reviendra dans la gloire comme le Fils de l’homme annoncé par Daniel.",
+   "apres": "Jésus reprend la vision de Daniel : “voici que venait, avec les nuées du ciel, comme un Fils d’homme” (Daniel 7:13). Il s’applique ce titre et annonce son retour dans la gloire. Le Catéchisme l’enseigne : au Jour du Jugement, lors de la fin du monde, « le Christ viendra dans la gloire » (n° 681). L’Église attend ce jour où il rassemblera ses élus “des quatre coins de l’horizon” (Marc 13:27).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (n° 681)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "13:30",
+   "action": "reecrire",
+   "idee": "Depuis l’Ascension, le retour du Christ est imminent, sans qu’on en connaisse le moment.",
+   "apres": "Les disciples avaient demandé quand le Temple serait détruit (Marc 13:4), et leur génération a vu tomber Jérusalem. Mais Jésus parle aussi de sa venue, et le Catéchisme enseigne que, depuis l’Ascension, « l’avènement du Christ dans la gloire est imminent » (n° 673) : il peut venir à tout moment.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (n° 673)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "13:32",
+   "action": "reecrire",
+   "idee": "Le Christ avait une connaissance humaine réelle ; il n’avait pas mission de révéler le jour de la fin.",
+   "apres": "Le Fils dit ne pas connaître le jour. Le Catéchisme l’explique : dans son humanité, le Christ avait une connaissance humaine réelle, et ce qu’il reconnaît ignorer ici, « il déclare ailleurs n’avoir pas mission de le révéler » (n° 474). Avant de monter au ciel, il dira : “Il ne vous appartient pas de connaître les temps et les moments” (Actes 1:7). Le disciple n’a pas à calculer la date, il doit être prêt.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (n° 472-474)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "13:37",
+   "action": "reecrire",
+   "idee": "La vigilance dans l’attente du Seigneur est la tâche de tout disciple.",
+   "apres": "La consigne de veiller, donnée d’abord à quatre disciples (Marc 13:3), Jésus l’étend “à tous”. Veiller, c’est attendre le maître en faisant bien la tâche reçue, comme les serviteurs de la parabole (Marc 13:34). Les premiers chrétiens priaient en araméen : “Marana tha : Notre Seigneur, viens !” (1 Corinthiens 16:22).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:6",
+   "action": "reecrire",
+   "idee": "L’amour qui se donne sans calcul au Christ a sa place, et il annonce sa mort.",
+   "apres": "Les disciples comptent le prix du parfum ; Jésus appelle ce geste “une belle action”. La femme fait pour lui vivant ce qu’on fait pour un mort : “d’avance, elle a parfumé mon corps pour l’ensevelissement” (Marc 14:8). Jésus défend ce don sans calcul fait à sa personne, et il promet que l’Évangile, partout où il sera proclamé, en gardera le souvenir (Marc 14:9).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:12",
+   "action": "reecrire",
+   "idee": "Jésus donne à la Pâque juive son sens définitif : sa propre Pâque, célébrée dans l’Eucharistie.",
+   "apres": "Marc situe le dernier repas au jour où l’on immolait l’agneau pascal, mémoire de la sortie d’Égypte. Le Catéchisme l’enseigne : en célébrant la Cène au cours du repas pascal, Jésus « a donné son sens définitif à la pâque juive » ; son passage au Père par sa mort et sa résurrection, la Pâque nouvelle, est anticipée dans la Cène et célébrée dans l’Eucharistie (n° 1340). Paul le dira : “le Christ, notre Pâque, a été immolé” (1 Corinthiens 5:7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM (n° 1340)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:19",
+   "action": "reecrire",
+   "idee": "Avant de communier, chacun s’examine lui-même.",
+   "apres": "Aucun des Douze ne se croit à l’abri, et chacun demande : “Serait-ce moi ?” L’Église demande ce regard sur soi avant la communion, selon la parole de Paul : “Que chacun donc s’examine lui-même, et qu’ainsi il mange de ce pain et boive de cette coupe” (1 Corinthiens 11:28). Le Catéchisme en tire la règle : « Celui qui est conscient d’un péché grave doit recevoir le sacrement de la Réconciliation avant d’accéder à la communion » (n° 1385).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM (n° 1385)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:22",
+   "action": "reecrire",
+   "idee": "Le pain devient vraiment le corps du Christ : c’est la transsubstantiation.",
+   "apres": "Jésus dit “ceci est mon corps”, et l’Église prend ces mots au sens propre. Le concile de Trente l’enseigne : par la consécration s’opère « le changement de toute la substance du pain en la substance du Corps du Christ », un changement que l’Église appelle transsubstantiation (Catéchisme, n° 1376). La substance est ce qu’une chose est en elle-même. L’aspect et le goût du pain demeurent, mais sa substance est devenue le corps du Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM (n° 1376)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doctrine exacte et citation du n° 1376 vérifiée, mais le mot « substance », sur lequel repose la transsubstantiation, n’était pas expliqué au novice. Il l’est maintenant, et la note finit sur le point de foi (la substance du pain devenue le corps du Christ, les apparences demeurant, selon Trente)."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:24",
+   "action": "reecrire",
+   "idee": "Le sang du Christ scelle la nouvelle Alliance ; l’Eucharistie rend présent son sacrifice.",
+   "apres": "En disant “le sang de l’Alliance”, Jésus reprend les mots de Moïse au Sinaï, quand il aspergea le peuple du sang des sacrifices : “Voici le sang de l’Alliance” (Exode 24:8). La nouvelle Alliance se scelle dans le sang du Christ. Le Catéchisme le dit : « Le caractère sacrificiel de l’Eucharistie est manifesté dans les paroles mêmes de l’institution » (n° 1365), et la messe rend présent le sacrifice de la croix (n° 1366).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM (n° 1365-1366)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié : « Le caractère sacrificiel de l’Eucharistie est manifesté dans les paroles mêmes de l’institution » (n° 1365, mot pour mot) ; le n° 1366 dit que l’Eucharistie rend présent le sacrifice de la croix. Exode 24:8 cité depuis la Chérubin. Distincte de 14:22 (présence réelle) : ici le sacrifice et l’Alliance."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:25",
+   "action": "reecrire",
+   "idee": "La Cène annonce le repas du Royaume : l’Eucharistie fait attendre la venue du Seigneur.",
+   "apres": "Jésus annonce qu’il boira le vin nouveau dans le règne de Dieu : son dernier repas regarde vers le repas du Royaume. Le Catéchisme le relève : à la Cène, le Seigneur a tourné le regard de ses disciples vers l’accomplissement de la Pâque dans le Royaume, et « chaque fois que l’Église célèbre l’Eucharistie, elle se souvient de cette promesse » (n° 1403). Paul le disait déjà : à ce repas, “vous proclamez la mort du Seigneur, jusqu’à ce qu’il vienne” (1 Corinthiens 11:26).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3Y.HTM (n° 1403)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Trois défauts : le n° 1403 était cité deux fois ; « Marana tha » y était traduit par « Viens, Seigneur Jésus », alors que le Catéchisme juxtapose deux invocations distinctes (1 Corinthiens 16:22 et Apocalypse 22:20) et que *Marana tha* veut dire « Notre Seigneur, viens » ; enfin 13:37 citait déjà *Marana tha*. Réécrite avec la phrase du n° 1403 vérifiée mot pour mot et 1 Corinthiens 11:26."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:36",
+   "action": "reecrire",
+   "idee": "Le Christ a une volonté humaine réelle, qui se remet librement à celle du Père.",
+   "apres": "Dans l’angoisse, Jésus prie avec le mot araméen *Abba*, « Père ». Sa volonté humaine, effrayée par la mort, demande que la coupe s’éloigne, puis se remet à celle du Père. Le troisième concile de Constantinople, en 681, a défini que le Christ a « deux volontés et deux opérations naturelles », divine et humaine, qui ne s’opposent pas : la volonté humaine suit la volonté divine (Catéchisme, n° 475). À Gethsémani, on la voit consentir.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (n° 475)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:38",
+   "action": "reecrire",
+   "idee": "Veiller et prier, en communion avec le Christ en agonie, pour ne pas céder à la tentation.",
+   "apres": "Jésus demande à ses disciples ce qu’il fait lui-même dans l’agonie : veiller et prier. Ses mots reviennent dans le Notre Père tel que l’Église le prie aujourd’hui : « ne nous laisse pas entrer en tentation ». Le Catéchisme rattache cette demande à Gethsémani : c’est par sa prière que Jésus est vainqueur du tentateur, et il nous unit à son combat en nous appelant à la vigilance du cœur (n° 2849).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA6.HTM (n° 2849)",
+    "https://www.vaticannews.va/fr/eglise/news/2017-11/france---une-nouvelle-version-du--notre-pere--a-partir-du-3-dece.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note laissait croire que le Catéchisme cite la demande sous la forme « ne nous laisse pas entrer en tentation » ; il emploie l’ancienne traduction (« Ne nous soumets pas à la tentation »). La forme actuelle est maintenant présentée comme celle que l’Église prie aujourd’hui (en usage depuis 2017), et le contenu du n° 2849 est paraphrasé d’après le texte vérifié."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:51",
+   "action": "supprimer",
+   "idee": "L’abandon de tous au moment de l’arrestation.",
+   "apres": "",
+   "raison": "Détail du récit sans point de foi propre ; les hypothèses sur l’identité du jeune homme ne se vérifient pas.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : détail du récit, identité du jeune homme invérifiable."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:62",
+   "action": "reecrire",
+   "idee": "L’accusé est le Juge : le Christ a acquis par sa croix le droit de juger.",
+   "apres": "L’accusé annonce qu’il sera le juge : on le verra siéger à la droite de Dieu et venir sur les nuées. Le Catéchisme l’enseigne : « le plein droit de juger définitivement les œuvres et les cœurs des hommes » appartient au Christ comme Rédempteur du monde, et il l’a acquis par sa croix (n° 679). Le tribunal qui le condamne comparaîtra un jour devant lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (n° 679)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:64",
+   "action": "reecrire",
+   "idee": "La mort de Jésus ne s’impute pas aux Juifs en bloc : les pécheurs en sont les auteurs.",
+   "apres": "Le Catéchisme refuse d’imputer la mort de Jésus au peuple juif : avec le concile Vatican II, il enseigne qu’elle ne peut être imputée « ni indistinctement à tous les Juifs vivant alors, ni aux Juifs de notre temps » (n° 597 ; Nostra aetate, n° 4). Il ajoute que « les pécheurs eux-mêmes furent les auteurs » de la Passion (n° 598). Chacun peut se reconnaître dans ce tribunal.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 597-598)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "14:72",
+   "action": "reecrire",
+   "idee": "Les larmes de Pierre sont le modèle de la conversion du cœur, obtenue par le regard du Christ.",
+   "apres": "Pierre se souvient, et il pleure. Le Catéchisme fait de sa conversion le modèle du repentir : après le triple reniement, le regard de miséricorde de Jésus provoque les larmes, et, après la Résurrection, Pierre redira trois fois son amour (n° 1429 ; Jean 21:15-17). Tombé, il est relevé, et Jésus lui garde sa charge.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P44.HTM (n° 1429)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "15:15",
+   "action": "reecrire",
+   "idee": "Jésus prend la place des coupables : c’est la substitution du Serviteur souffrant.",
+   "apres": "Pilate relâche un coupable et livre un innocent : Barabbas sort libre parce que Jésus prend sa place. Le Catéchisme l’enseigne : par son obéissance jusqu’à la mort, Jésus a accompli « la substitution du Serviteur souffrant » qui porte la faute des multitudes (n° 615). Isaïe l’avait dit : “c’est par ses blessures que nous sommes guéris” (Isaïe 53:5).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 615)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "15:18",
+   "action": "reecrire",
+   "idee": "La royauté de Jésus se révèle sur la croix.",
+   "apres": "Les soldats saluent Jésus par dérision, et l’écriteau de la croix portera le même titre : “Le roi des Juifs” (Marc 15:26). Ils disent vrai sans le savoir. Le Catéchisme le dit : « le vrai sens de sa royauté n’est manifesté que du haut de la Croix » (n° 440). Jésus règne en donnant sa vie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (n° 440)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "15:21",
+   "action": "supprimer",
+   "idee": "Simon de Cyrène porte la croix derrière Jésus.",
+   "apres": "",
+   "raison": "L’idée (porter sa croix à la suite du Christ) est portée par 8:34 ; la note actuelle repose surtout sur des hypothèses (Rufus de Romains 16:13).",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : 8:34 porte la croix du disciple ; la note reposait sur des hypothèses (Rufus)."
+  },
+  {
+   "livre": "marc",
+   "ref": "15:34",
+   "action": "reecrire",
+   "idee": "Sur la croix, le Christ prend en notre nom la détresse du pécheur loin de Dieu.",
+   "apres": "Jésus prie le premier verset du psaume 22, dans sa langue. Le Catéchisme précise qu’il n’a pas été rejeté par Dieu : « Jésus n’a pas connu la réprobation comme s’il avait lui-même péché ». Dans l’amour qui l’unissait toujours au Père, il a pris sur lui l’éloignement de Dieu où le péché nous tient, au point de crier ces mots en notre nom (n° 603). Le psaume qu’il commence s’achève dans la louange : “J’annoncerai ton nom à mes frères” (Psaumes 22:23).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 603)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "L’ancienne version omettait la précision essentielle du n° 603 : Jésus n’a pas connu la réprobation et restait uni au Père par l’amour. Sans elle, le lecteur pouvait comprendre que le Père avait rejeté son Fils. Phrase d’ouverture du n° 603 vérifiée mot pour mot et citée ; la fin de la citation du Catéchisme, fondue avec la citation de la Chérubin, a été remplacée par une paraphrase."
+  },
+  {
+   "livre": "marc",
+   "ref": "15:37",
+   "action": "supprimer",
+   "idee": "La mort de Jésus est le sacrifice qui rachète le monde.",
+   "apres": "",
+   "raison": "La valeur rédemptrice de la mort du Christ est portée par 10:45 et 14:24, sa mort réelle par 15:46, et ce que révèle sa mort par 15:38-39.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la valeur rédemptrice de la mort est portée par 10:45 et 14:24, la mort réelle par 15:46, ce qu’elle révèle par 15:38-39."
+  },
+  {
+   "livre": "marc",
+   "ref": "15:38",
+   "action": "reecrire",
+   "idee": "À la mort du Christ, l’accès à Dieu s’ouvre.",
+   "apres": "Le voile fermait le Saint des Saints, où le grand prêtre n’entrait qu’une fois par an (Hébreux 9:7). Le verbe “se déchira” traduit le grec *schizō*, que Marc n’emploie qu’une autre fois : pour les cieux qui se déchirent au baptême de Jésus (Marc 1:10). À la mort du Fils, l’accès à Dieu s’ouvre, “par ce chemin nouveau et vivant qu’il a inauguré pour nous à travers le voile, c’est-à-dire par sa chair” (Hébreux 10:20).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4977.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "15:39",
+   "action": "reecrire",
+   "idee": "C’est sur la croix que Jésus se révèle Fils de Dieu.",
+   "apres": "Dans Marc, aucun homme n’avait encore appelé Jésus Fils de Dieu : seuls le Père et les esprits impurs l’avaient fait (Marc 1:11 ; 3:11). Le premier est un païen, l’officier romain de l’exécution, et il le dit en voyant Jésus mourir. Marc avait ouvert son livre par ce titre (Marc 1:1) : le Fils de Dieu se fait reconnaître sur la croix.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "15:46",
+   "action": "reecrire",
+   "idee": "Le Christ est vraiment mort et enseveli ; son corps, uni à la personne divine, n’a pas connu la corruption.",
+   "apres": "Joseph descend le corps, l’enveloppe et roule la pierre : Jésus est vraiment mort, et il est enseveli. Paul transmet cette foi : “il a été enseveli, il est ressuscité le troisième jour” (1 Corinthiens 15:4). Le Catéchisme le dit : le Christ a connu l’état de mort, la séparation de l’âme et du corps, mais la personne divine du Fils a continué d’assumer son corps, que « la vertu divine a préservé » de la corruption (n° 624-627).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1M.HTM (n° 624-627)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "16:6",
+   "action": "reecrire",
+   "idee": "Le Ressuscité reste le Crucifié.",
+   "apres": "Les mots “le Crucifié” traduisent un participe grec au parfait, *estaurōmenon* : celui qui a été crucifié et le demeure. Le Ressuscité reste celui qui est mort sur la croix, et le Catéchisme rappelle qu’il montre aux disciples « les traces de sa passion » (n° 645). Paul ne veut rien savoir d’autre que “Jésus Christ, et Jésus Christ crucifié” (1 Corinthiens 2:2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/mark/16-6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (n° 645)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "16:7",
+   "action": "reecrire",
+   "idee": "Le Ressuscité appelle Pierre, qui l’a renié, à être le premier témoin et à affermir ses frères.",
+   "apres": "Le messager nomme à part “Pierre”, celui qui a renié : le Ressuscité le fait appeler. Paul le confirme : “il est apparu à Céphas, puis aux Douze” (1 Corinthiens 15:5). Le Catéchisme le dit : Pierre, « appelé à confirmer la foi de ses frères », voit le Ressuscité avant les autres apôtres (n° 641). Le témoin de la Résurrection est un pécheur pardonné.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (n° 641)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "16:9",
+   "action": "reecrire",
+   "idee": "Marie Madeleine, délivrée par Jésus, est la première messagère de la Résurrection.",
+   "apres": "Marie Madeleine, que Jésus avait délivrée de sept démons, est la première à voir le Ressuscité. Le Catéchisme le relève : les femmes furent les « premières messagères de la Résurrection » auprès des apôtres (n° 641). Dieu confie l’annonce de la vie à celle qu’il avait arrachée au pouvoir du mal.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (n° 641)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "16:15",
+   "action": "reecrire",
+   "idee": "L’Église est missionnaire par nature : l’Évangile est pour toute la création.",
+   "apres": "Jésus envoie ses disciples “à toute la création” : l’Évangile est pour tous les peuples. L’Église est envoyée « aux nations pour être le sacrement universel du salut » (Catéchisme, n° 849), et le concile Vatican II la dit missionnaire de par sa nature, parce qu’elle a sa source dans la mission du Fils et dans celle de l’Esprit Saint (Ad gentes, n° 2 ; Catéchisme, n° 850).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 849-850)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "16:16",
+   "action": "reecrire",
+   "idee": "Le baptême est nécessaire au salut, mais Dieu n’est pas lié à ses sacrements.",
+   "apres": "Croire et être baptisé vont ensemble. L’Église en tire la nécessité du baptême pour ceux à qui l’Évangile a été annoncé et qui ont pu demander ce sacrement (Catéchisme, n° 1257). Elle ajoute que Dieu a lié le salut au baptême, mais qu’il n’est pas lui-même lié à ses sacrements : le martyre, et le désir du baptême, sauvent aussi ceux qui n’ont pas pu le recevoir (n° 1257-1259).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3H.HTM (n° 1257-1259)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié aux n° 1257-1259 : nécessité du baptême pour ceux à qui l’Évangile a été annoncé et qui ont pu le demander ; « Dieu a lié le salut au sacrement du Baptême, mais il n’est pas lui-même lié à ses sacrements » (rendu en paraphrase, sans guillemets) ; baptême de sang et de désir. Exact et propre au verset."
+  },
+  {
+   "livre": "marc",
+   "ref": "16:18",
+   "action": "reecrire",
+   "idee": "Les signes sont des dons de Dieu ; les provoquer serait mettre Dieu à l’épreuve.",
+   "apres": "Ces signes accompagnent l’annonce de l’Évangile, et c’est Dieu qui les donne. À Malte, Paul est mordu par une vipère et “n’en éprouva aucun mal” (Actes 28:5). Provoquer le danger pour forcer un miracle serait mettre Dieu à l’épreuve, ce que Jésus refuse au désert : “Tu ne mettras pas le Seigneur, ton Dieu, à l’épreuve” (Matthieu 4:7).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "16:19",
+   "action": "reecrire",
+   "idee": "Assis à la droite du Père, le Christ fait entrer son humanité dans la gloire de Dieu et intercède pour nous.",
+   "apres": "Jésus “s’assit à la droite de Dieu” : il entre avec son humanité dans la gloire du Père. Saint Jean Damascène, cité par le Catéchisme, l’explique : la droite du Père désigne « la gloire et l’honneur de la divinité », où le Fils, après s’être incarné, « s’est assis corporellement » (n° 663). Là, il est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (n° 663)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "marc",
+   "ref": "16:20",
+   "action": "reecrire",
+   "idee": "La mission de l’Église est l’œuvre du Christ, qui agit avec ses disciples.",
+   "apres": "Les disciples prêchent, et le Seigneur agit avec eux. L’Église le croit de toute sa vie : le Christ est présent dans le sacrifice de la messe, dans les sacrements, dans sa parole et dans la prière de l’Église, si bien que, « lorsque quelqu’un baptise, c’est le Christ Lui-même qui baptise » (Catéchisme, n° 1088, citant Vatican II, Sacrosanctum Concilium, n° 7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2R.HTM (n° 1088)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Point de foi propre au verset, une seule idée ; citations de l’Église et faits vérifiés à la source (vatican.va, newadvent, biblehub), citations de la Chérubin vérifiées par script."
+  }
+ ]
+}

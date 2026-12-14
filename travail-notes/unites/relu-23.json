@@ -1,0 +1,1354 @@
+{
+ "unite": 23,
+ "decisions": [
+  {
+   "livre": "isaie",
+   "ref": "41:8",
+   "action": "reecrire",
+   "idee": "Abraham est appelé « celui qui aime Dieu », son ami ; Jésus ouvre cette amitié à ses disciples.",
+   "apres": "“Mon ami” traduit l’hébreu *ohavi*, littéralement « celui qui m’aime » : Dieu désigne Abraham comme celui qui l’aime. Saint Jacques rattache ce titre à sa foi : Abraham crut, “et il fut appelé ami de Dieu” (Jacques 2:23). Jésus ouvre cette amitié à ses disciples : “je vous appelle mes amis, car tout ce que j’ai entendu de mon Père, je vous l’ai fait connaître” (Jean 15:15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/41-8.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Hébreu *ohavi* vérifié (participe de *ahav*, « celui qui m’aime ») ; citations de Jacques 2:23 et Jean 15:15 conformes. Une idée, propre au verset."
+  },
+  {
+   "livre": "isaie",
+   "ref": "41:10",
+   "action": "reecrire",
+   "idee": "La seule raison donnée contre la peur est la présence de Dieu, qui prend un nom en Jésus, l’Emmanuel.",
+   "apres": "Contre la peur, Dieu donne une raison, sa présence : “je suis avec toi”. Cette promesse prend un nom quand le Fils naît de la Vierge : Emmanuel, “Dieu avec nous” (Matthieu 1:23). Jésus ressuscité la renouvelle au moment d’envoyer ses disciples dans le monde : “je suis avec vous tous les jours, jusqu’à la fin du monde” (Matthieu 28:20).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (la présence de Dieu contre la peur), accomplie dans l’Emmanuel ; citations conformes."
+  },
+  {
+   "livre": "isaie",
+   "ref": "41:14",
+   "action": "reecrire",
+   "idee": "Dieu se fait le goël, le proche parent qui rachète ; le Fils devient notre parent en prenant notre chair pour nous racheter.",
+   "apres": "“Rédempteur” traduit l’hébreu *go’el* : dans la Loi, c’est le proche parent qui rachète un membre de sa famille vendu comme esclave (Lévitique 25:48-49). En prenant ce titre, Dieu se déclare de la famille de ce “pauvre vermisseau” qu’est son peuple. Le Fils est allé jusqu’au bout de ce lien : les enfants de Dieu “ont en commun le sang et la chair”, et “lui aussi, pareillement, y a pris part”, pour les délivrer (Hébreux 2:14-15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/41-14.htm",
+    "https://biblehub.com/hebrew/1350.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*go’el* et Lévitique 25:48-49 exacts ; Hébreux 2:14-15 conforme. Point de foi clair (le Fils se fait notre parent pour nous racheter)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "41:17",
+   "action": "supprimer",
+   "idee": "Dieu entend les pauvres qui ont soif.",
+   "apres": "",
+   "raison": "La note parlait de l’amour préférentiel de l’Église pour les pauvres, idée générale qui conviendrait sous de nombreux versets ; la soif comblée gratuitement par Dieu est mieux portée par Isaïe 55:1, qui garde sa note.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la note d’origine portait une idée générale (l’amour des pauvres) qui conviendrait sous de nombreux versets."
+  },
+  {
+   "livre": "isaie",
+   "ref": "42:1",
+   "action": "reecrire",
+   "idee": "Au baptême, Jésus est désigné comme le Serviteur sur qui repose l’Esprit et commence sa mission de Serviteur souffrant, tournée vers sa mort.",
+   "apres": "Matthieu applique ce chant à Jésus (Matthieu 12:18-21), et la voix du baptême en reprend les mots : “Celui-ci est mon Fils bien-aimé, en qui je me complais” (Matthieu 3:17). L’Esprit descend alors sur lui, comme l’annonçait le verset. Le Catéchisme voit dans ce baptême « l’acceptation et l’inauguration de sa mission de Serviteur souffrant » (n° 536). Au Jourdain, Jésus se range déjà parmi les pécheurs et s’avance vers sa mort, qu’il appellera lui-même un baptême (Luc 12:50).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Chant du Serviteur : la note s’arrêtait sur la formule du Catéchisme sans dire en quoi le baptême regarde la Passion. Ajout, d’après le même n° 536 (vérifié sur vatican.va, qui renvoie à Is 42, 1 et à Lc 12, 50) : Jésus se range parmi les pécheurs et anticipe le « baptême » de sa mort. Citation du n° 536 conforme mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "42:3",
+   "action": "reecrire",
+   "idee": "Le Christ ne brise pas ce qui est faible : il relève la foi et la vie à bout de forces.",
+   "apres": "Matthieu applique ce verset à Jésus, qui guérit les foules en défendant qu’on le fasse connaître (Matthieu 12:15-20). Le roseau froissé et la mèche qui fume encore sont l’image d’une vie à bout de forces, d’une foi presque éteinte. Le Serviteur ne les achève pas, il les relève. Le Christ se tient ainsi devant les pécheurs et les faibles, et c’est par cette douceur qu’il établit son droit.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Matthieu 12:18-21 applique le passage à Jésus ; une idée (la douceur du Christ envers ce qui est faible)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "42:6",
+   "action": "reecrire",
+   "idee": "Le Christ est la lumière des nations, reconnue par Syméon et confessée par l’Église.",
+   "apres": "Le Serviteur est donné comme “lumière des nations”. Au Temple, le vieillard Syméon reconnaît dans l’enfant Jésus la “lumière pour éclairer les nations” (Luc 2:32). Le concile Vatican II ouvre sur ces mots sa constitution sur l’Église : « Le Christ est la lumière des peuples » (Lumen gentium, n° 1). L’Église reçoit de lui cette lumière et veut en éclairer tous les hommes.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lumen gentium n° 1 vérifié mot pour mot ; Luc 2:32 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "42:14",
+   "action": "supprimer",
+   "idee": "Dieu se compare à une femme qui enfante.",
+   "apres": "",
+   "raison": "L’image maternelle de Dieu est mieux portée par Isaïe 49:15, que le Catéchisme cite (n° 219) ; la note doublait cette idée avec le même appui (n° 239).",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’image maternelle de Dieu est portée par Isaïe 49:15, que le Catéchisme cite (n° 219)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "43:1",
+   "action": "reecrire",
+   "idee": "Dieu appelle chacun par son nom et le fait sien ; le baptisé reçoit son nom dans l’Église.",
+   "apres": "Dieu parle à son peuple comme à une personne : “je t’ai appelé par ton nom, tu es à moi”. Le Catéchisme cite ce verset pour enseigner que « Dieu appelle chacun par son nom » et que « le nom de tout homme est sacré » (n° 2158). Le bon berger appelle ainsi ses brebis “chacune par son nom” (Jean 10:3). Au baptême, le chrétien reçoit son nom dans l’Église (n° 2156) : il est appelé et il appartient au Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7F.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citations du n° 2158 (qui cite Is 43, 1) et renvoi au n° 2156 vérifiés sur vatican.va."
+  },
+  {
+   "livre": "isaie",
+   "ref": "43:4",
+   "action": "reecrire",
+   "idee": "Chaque personne a du prix parce que Dieu l’aime et l’a voulue pour elle-même.",
+   "apres": "Dieu dit à son peuple : “tu as du prix à mes yeux”. La valeur d’Israël vient du regard de Dieu et de son amour, avant tout mérite. L’Église le dit de chaque être humain, « la seule créature sur terre que Dieu a voulue pour elle-même » (Catéchisme, n° 356, citant Gaudium et spes, n° 24). Cette dignité ne se gagne pas et ne se perd pas avec la santé ou l’âge : elle tient à l’amour de celui qui a voulu chacun.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 356 (citant Gaudium et spes 24) vérifié mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "43:10",
+   "action": "reecrire",
+   "idee": "Jésus reprend pour lui le « Je suis » par lequel Dieu se désigne comme le seul Dieu.",
+   "apres": "“Je suis” rend l’hébreu *ani hu*, « moi, lui », par lequel Dieu se désigne comme le seul Dieu. La version grecque ancienne le traduit *egō eimi*, et Jésus reprend presque mot pour mot ce verset : “pour qu’au moment où cela arrivera, vous croyiez que Je suis” (Jean 13:19). Il s’attribue le nom que Dieu se donne. Croire en lui, c’est le reconnaître comme Dieu, ce que ce verset demandait déjà : que vous “me croyiez et compreniez que Je suis”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/43-10.htm",
+    "https://www.blueletterbible.org/lxx/isa/43/10/",
+    "https://biblehub.com/text/john/13-19.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*ani hu*, *egō eimi* et Jean 13:19 exacts ; point de foi fort (Jésus prend le nom divin)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "43:11",
+   "action": "reecrire",
+   "idee": "Dieu seul est Sauveur, et c’est lui qui sauve en Jésus, dont le nom veut dire « Dieu sauve ».",
+   "apres": "Le Seigneur se réserve le titre de sauveur : il n’y en a “pas d’autre” que lui. Les apôtres le donnent pourtant à Jésus, dont le nom veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430), et Pierre déclare : “En nul autre il n’y a de salut” (Actes 4:12). Ils ne retirent rien à ce verset : en Jésus, c’est le Dieu unique qui vient sauver, et son nom est « le nom divin qui seul apporte le salut » (n° 432).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 430 et 432 vérifiés ; Actes 4:12 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "43:19",
+   "action": "reecrire",
+   "idee": "La chose nouvelle annoncée par Dieu est la création nouvelle donnée dans le Christ.",
+   "apres": "Dieu demande d’oublier jusqu’à la sortie d’Égypte (Isaïe 43:16-18), tant ce qu’il prépare la dépasse. Saint Paul voit cette nouveauté arrivée dans le Christ : “Si donc quelqu’un est dans le Christ, il est une création nouvelle : ce qui était ancien est passé, voici que du nouveau est né” (2 Corinthiens 5:17). Le baptisé vit déjà de ce monde nouveau, que le Christ achèvera quand il fera “toutes choses nouvelles” (Apocalypse 21:5).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (la création nouvelle dans le Christ), citations conformes."
+  },
+  {
+   "livre": "isaie",
+   "ref": "43:25",
+   "action": "reecrire",
+   "idee": "Dieu pardonne à cause de lui-même, par pure grâce, et oublie le péché : c’est la marque de la Nouvelle Alliance.",
+   "apres": "Les versets précédents accusent : Israël n’a rien offert, il a fatigué Dieu de ses fautes. Le pardon vient donc “à cause de moi-même”, de la seule bonté de Dieu. L’Église l’enseigne : l’initiative étant à Dieu, « personne ne peut mériter la grâce première », celle qui pardonne et justifie (Catéchisme, n° 2010). La lettre aux Hébreux voit dans l’oubli promis ici la marque de la Nouvelle Alliance : “De leurs péchés et de leurs iniquités, je ne me souviendrai plus jamais” (Hébreux 10:17).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 2010 vérifié ; Hébreux 10:17 conforme ; longueur limite (85 mots) mais chaque fait sert l’idée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "44:3",
+   "action": "ajouter",
+   "idee": "L’Esprit répandu comme l’eau sur la terre sèche est l’eau vive que Jésus promet à ceux qui croient.",
+   "apres": "Dieu met côte à côte l’eau versée sur le sol assoiffé et son Esprit répandu sur la descendance de Jacob. Jésus reprend l’image : “Si quelqu’un a soif, qu’il vienne à moi, et qu’il boive”, et l’évangéliste explique : “Il parlait de l’Esprit que devaient recevoir ceux qui croiraient en lui” (Jean 7:37-39). L’Esprit Saint est cette eau vive, que le Catéchisme dit jaillir « du Christ crucifié » (n° 694) et que reçoit le baptisé.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Ajout justifié (verset fort sur l’Esprit répandu) ; n° 694 vérifié (« l’Eau vive qui jaillit du Christ crucifié », il renvoie à Jn 7, 38) ; Jean 7:37-39 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "44:5",
+   "action": "reecrire",
+   "idee": "Le baptisé appartient au Christ et en porte une marque spirituelle que rien n’efface.",
+   "apres": "Chacun se déclare au Seigneur, et l’un va jusqu’à l’écrire sur sa main : il appartient à Dieu et le porte sur lui. Le baptême donne au chrétien une marque de ce genre, invisible : il le scelle d’« une marque spirituelle indélébile » de son appartenance au Christ, et « cette marque n’est effacée par aucun péché ». C’est pourquoi le baptême ne se reçoit qu’une fois (Catéchisme, n° 1272).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Idée juste et propre au verset ; citations du n° 1272 vérifiées mot pour mot sur vatican.va. Le n° 1272 dit aussi que le baptême « ne peut pas être réitéré » : le renvoi au n° 1280, non vérifié, est remplacé par ce seul numéro."
+  },
+  {
+   "livre": "isaie",
+   "ref": "44:6",
+   "action": "reecrire",
+   "idee": "Le titre du Dieu unique, « le premier et le dernier », est pris par le Christ ressuscité.",
+   "apres": "Dieu se nomme “le premier” et “le dernier” : il est avant toute chose et il demeure au terme de tout, et il n’y a pas d’autre Dieu. Dans l’Apocalypse, le Christ ressuscité prend ce titre pour lui-même : “Ne crains pas. Je suis le premier et le dernier” (Apocalypse 1:17) ; “Je suis l’Alpha et l’Oméga, le premier et le dernier, le commencement et la fin” (Apocalypse 22:13). Saint Jean confesse ainsi que Jésus partage le nom et la gloire du Dieu unique.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Apocalypse 1:17 et 22:13 conformes ; point de foi clair."
+  },
+  {
+   "livre": "isaie",
+   "ref": "44:15",
+   "action": "reecrire",
+   "idee": "L’idole prend la place de Dieu ; l’image chrétienne renvoie à celui qu’elle représente.",
+   "apres": "Le prophète se moque de l’homme qui cuit son pain avec un morceau de bois et se prosterne devant l’autre morceau. L’idole prend la place de Dieu. L’image chrétienne, elle, renvoie à celui qu’elle représente : selon le concile de Nicée II, en 787, « quiconque vénère une image, vénère en elle la personne qui y est dépeinte » (Catéchisme, n° 2132). On honore l’image, et l’adoration reste due à Dieu seul.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7A.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 2132 (Nicée II) vérifié mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "45:1",
+   "action": "reecrire",
+   "idee": "Cyrus, roi païen, est appelé « oint » ; le mot annonce le Christ, l’Oint par excellence.",
+   "apres": "Cyrus, roi perse qui ne connaissait pas le Dieu d’Israël (Isaïe 45:4), reçoit le titre d’“oint”, en hébreu *mashiah* : celui que Dieu consacre pour une mission. Dieu se sert de lui pour renvoyer les exilés chez eux (Isaïe 45:13). Le même mot annonce Jésus : le nom de Christ traduit en grec ce terme hébreu de Messie, qui veut dire « oint » (Catéchisme, n° 436). Ce que Cyrus fait pour un temps, le Christ l’accomplit pour toujours en libérant les hommes du péché.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/45-1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*mashiah* exact ; n° 436 vérifié (« Christ vient de la traduction grecque du terme hébreu « Messie » qui veut dire « oint » »)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "45:7",
+   "action": "reecrire",
+   "idee": "Dieu gouverne toute l’histoire, bonheur et malheur, sans être jamais la cause du mal moral.",
+   "apres": "“Malheur” traduit l’hébreu *ra’*, qui désigne aussi bien le mal que la calamité ; il s’oppose ici au “bonheur”, *shalom*. Le prophète parle des événements de l’histoire, guerres et chutes d’empires, que Dieu gouverne tous : aucune autre puissance ne lui tient tête. Il ne parle pas du péché : le Catéchisme précise que « Dieu n’est en aucune façon, ni directement ni indirectement, la cause du mal moral » (n° 311). Il le permet, et sait en tirer le bien.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/45-7.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "*ra’* / *shalom* exacts ; n° 311 vérifié mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "45:8",
+   "action": "reecrire",
+   "idee": "La justice et le salut attendus du ciel ont un visage : le Juste, le Sauveur, que l’Église attend dans l’Avent.",
+   "apres": "La Vulgate, la traduction latine de saint Jérôme, a lu ce verset comme l’attente d’une personne : les nuées doivent faire pleuvoir *iustum*, « le Juste », et la terre faire germer *Salvatorem*, « le Sauveur ». L’Église en a fait l’antienne d’ouverture de la messe du quatrième dimanche de l’Avent, le *Rorate caeli*. La justice et le salut qu’Israël attendait ont pris le visage du Christ, venu du ciel et né sur notre terre.",
+   "raison": "",
+   "sources": [
+    "https://liturgia.diocesidicomo.it/wp-content/uploads/sites/7/2024/12/SUSSIDIO-IV-DOMENICA-DI-AVVENTO-2024-1.pdf",
+    "https://opusdei.org/fr/meditation/meditation-4eme-dimanche-de-lavent-cycle-c/",
+    "https://www.newadvent.org/bible/isa045.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Usage liturgique confirmé : l’antienne d’ouverture (antifona d’ingresso) du IVe dimanche de l’Avent dans le Missel romain actuel est « Rorate, caeli, desuper, et nubes pluant iustum; aperiatur terra et germinet Salvatorem » (Is 45, 8), texte du Messale Romano reproduit par le service de liturgie du diocèse de Côme ; Opus Dei (méditation du 4e dimanche, cycle C) le confirme en français. La formule « le chant de l’Avent… qui ouvre la messe » confondait l’hymne et l’antienne : elle devient « l’antienne d’ouverture »."
+  },
+  {
+   "livre": "isaie",
+   "ref": "45:9",
+   "action": "reecrire",
+   "idee": "La créature ne siège pas au-dessus de son Créateur pour le juger.",
+   "apres": "L’argile qui demande des comptes au potier : l’image montre ce qu’est une créature qui prétend juger son Créateur. Saint Paul la reprend contre ceux qui contestent la manière dont Dieu conduit le salut : “qui es-tu donc, ô homme, pour discuter avec Dieu ?” (Romains 9:20). La plainte reste permise, et Job ou les psaumes la portent devant Dieu, mais la créature ne siège pas au-dessus de son Créateur.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Romains 9:20 conforme ; une idée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "45:15",
+   "action": "reecrire",
+   "idee": "Dieu reste caché même quand il se révèle, et il s’est fait connaître dans son Fils.",
+   "apres": "Le prophète parle d’“un Dieu caché”, en latin *Deus absconditus* : Dieu agit dans l’histoire sans se laisser voir, et le prophète le reconnaît pourtant comme “Sauveur”. Même quand il se révèle, il dépasse ce que l’homme comprend : le Catéchisme le dit « mystère ineffable » (n° 230). Ce Dieu caché s’est fait connaître dans son Fils : “Dieu, personne ne l’a jamais vu ; Dieu, le Fils unique, qui est dans le sein du Père, c’est lui qui l’a fait connaître” (Jean 1:18).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/bible/isa045.htm",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*Deus absconditus* (Vulgate) exact ; « mystère ineffable » vérifié au n° 230 ; Jean 1:18 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "45:22",
+   "action": "reecrire",
+   "idee": "Le Dieu unique appelle tous les peuples à se tourner vers lui pour être sauvés.",
+   "apres": "“Tournez-vous vers moi” : l’appel s’adresse ici à “vous tous, jusqu’aux extrémités de la terre”. Puisqu’il n’y a qu’un Dieu, il n’y a qu’un salut, et il est offert à tous. Saint Paul le redit de Dieu notre Sauveur, “qui veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité” (1 Timothée 2:4). L’Église, envoyée à tous les peuples, porte cet appel à se convertir.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (salut offert à tous par le Dieu unique) ; 1 Timothée 2:4 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "45:23",
+   "action": "reecrire",
+   "idee": "L’hommage dû au seul Dieu est rendu à Jésus : il est Seigneur, de rang divin.",
+   "apres": "Dieu jure qu’un jour tout genou fléchira devant lui. Saint Paul applique ce serment à Jésus : “afin qu’au nom de Jésus tout genou fléchisse, au ciel, sur la terre et sous la terre” (Philippiens 2:10). L’hommage que le Dieu unique réservait à lui seul revient au Christ. Le Catéchisme y voit l’affirmation de sa divinité : les premières confessions de foi lui attribuent « le titre divin de Seigneur » (n° 449).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 449 vérifié ; Philippiens 2:10 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "46:4",
+   "action": "reecrire",
+   "idee": "Les idoles doivent être portées ; le vrai Dieu porte son peuple de la naissance à la vieillesse.",
+   "apres": "Le chapitre s’ouvre sur les dieux de Babylone chargés sur des bêtes de somme : il faut porter ces idoles, et elles partent en captivité (Isaïe 46:1-2). Le Dieu d’Israël, lui, porte son peuple depuis le sein de sa mère jusqu’à ses cheveux blancs. Celui qui a fait l’homme le soutient à tout âge et le sauve.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Idée bonne et propre au verset (les idoles portées, le vrai Dieu qui porte). Fin resserrée : « Aucun âge de la vie n’échappe à ses soins » redisait la phrase précédente, et « Croire en lui, c’est… » finissait sur une leçon générale."
+  },
+  {
+   "livre": "isaie",
+   "ref": "46:10",
+   "action": "reecrire",
+   "idee": "Dieu conduit toute l’histoire vers son terme : c’est la providence.",
+   "apres": "Dieu annonce la fin dès le commencement : il conduit l’histoire vers le but qu’il a fixé, et son “projet tiendra”. L’Église appelle providence « les dispositions par lesquelles Dieu conduit sa création » vers sa perfection (Catéchisme, n° 302). Cette providence est proche : « elle prend soin de tout, des moindres petites choses jusqu’aux grands événements du monde et de l’histoire » (n° 303). Dieu y associe la liberté des hommes, qu’il fait servir à son dessein.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 302 et 303 vérifiés mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "47:8",
+   "action": "reecrire",
+   "idee": "L’orgueil consiste à se mettre à la place de Dieu, comme Babylone qui reprend pour elle les mots du Dieu unique.",
+   "apres": "“Moi, et personne d’autre !” : Babylone reprend pour elle la formule que Dieu emploie tout au long de ces chapitres, “il n’y en a pas d’autre” (Isaïe 45:6). L’orgueil consiste à se mettre à la place de Dieu, et Babylone s’y croit à l’abri du malheur. L’Apocalypse prête les mêmes pensées à la Babylone de la fin, qui dit dans son cœur : “Je trône en reine, je ne suis pas veuve, jamais je ne connaîtrai le deuil” (Apocalypse 18:7).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Isaïe 45:6 et Apocalypse 18:7 conformes ; une idée (l’orgueil qui prend la place de Dieu)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "48:10",
+   "action": "reecrire",
+   "idee": "Dieu purifie par l’épreuve comme au creuset, ici-bas et, pour ceux qui en ont besoin, après la mort.",
+   "apres": "Dieu compare l’épreuve au creuset où l’on affine les métaux : elle sert à purifier son peuple. Saint Pierre reprend l’image pour la foi, “plus précieuse que l’or périssable que l’on éprouve pourtant par le feu” (1 Pierre 1:7). L’Église renvoie, entre autres, à ce verset de Pierre pour parler d’un « feu purificateur » après la mort : le Purgatoire, « purification finale des élus », qui achève ce que l’épreuve a commencé (Catéchisme, n° 1031).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1031 vérifié (« feu purificateur », « purification finale des élus », renvoi à 1 P 1, 7) ; le lien par 1 Pierre est celui même du Catéchisme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "48:18",
+   "action": "reecrire",
+   "idee": "Les commandements de Dieu sont le chemin de la paix qu’il veut donner ; il regrette qu’on les refuse.",
+   "apres": "“Ah ! si tu avais été attentif” : Dieu se plaint comme un père qui voit son enfant manquer le bonheur qu’il lui offrait. Ses commandements étaient donnés “pour ton bien” (Isaïe 48:17), et leur fruit aurait été une paix “comme un fleuve”. Jésus pleure sur Jérusalem avec le même regret : “Ah, si toi aussi tu avais reconnu, en ce jour, ce qui donne la paix !” (Luc 19:42).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (les commandements donnés pour la paix), Luc 19:42 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "49:1",
+   "action": "reecrire",
+   "idee": "Dieu connaît et appelle l’être humain dès le sein de sa mère ; d’où le respect de la vie dès la conception.",
+   "apres": "Le Serviteur sait que Dieu l’a appelé avant sa naissance, “dès le sein maternel”. Jérémie (Jérémie 1:5) et saint Paul (Galates 1:15) disent la même chose de leur propre vocation. Dieu connaît et appelle l’être humain dès qu’il existe, avant que personne ne le voie. C’est pourquoi l’Église enseigne, en citant la parole faite à Jérémie, que « la vie humaine doit être respectée et protégée de manière absolue depuis le moment de la conception » (Catéchisme, n° 2270).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 2270 vérifié mot pour mot (il cite Jr 1, 5)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "49:3",
+   "action": "reecrire",
+   "idee": "Le Christ accomplit en sa personne la vocation d’Israël : être le serviteur en qui Dieu montre sa gloire.",
+   "apres": "Le Serviteur porte le nom d’“Israël”, et pourtant sa mission est de ramener Jacob à Dieu (Isaïe 49:5) : il est à la fois le peuple et quelqu’un qui agit pour le peuple. L’Église reconnaît en Jésus celui qui accomplit en sa personne la vocation d’Israël, être le serviteur en qui Dieu montre sa gloire. Au soir de la Cène, Jésus parle ainsi de sa Passion : “Maintenant le Fils de l’homme est glorifié, et Dieu est glorifié en lui” (Jean 13:31).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée (le Christ accomplit la vocation d’Israël) ; Jean 13:31 conforme ; distincte d’Isaïe 52:13 depuis la reprise de cette note."
+  },
+  {
+   "livre": "isaie",
+   "ref": "49:6",
+   "action": "reecrire",
+   "idee": "Le salut est pour toutes les nations, et l’Église reçoit la mission du Serviteur.",
+   "apres": "Relever Israël, c’est “trop peu” pour le Serviteur : il est donné comme “lumière des nations”, pour que le salut aille “jusqu’aux extrémités de la terre”. À Antioche de Pisidie, Paul et Barnabé citent ce verset comme un ordre reçu du Seigneur, au moment de se tourner vers les païens (Actes 13:46-47). L’Église se sait chargée de la même mission : le concile Vatican II enseigne qu’elle est, par nature, missionnaire (Ad gentes, n° 2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_ad-gentes_fr.html",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Chant du Serviteur : le point de foi (l’Église missionnaire par nature, Ad gentes 2, vérifié sur vatican.va et rendu en paraphrase) est exact et appuyé par Ac 13, 47 ; ce chant parle de la mission du Serviteur auprès des nations, non de sa Passion. Correction : la citation “les extrémités de la terre” n’était pas mot pour mot (la Chérubin dit “jusqu’aux extrémités de la terre”)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "49:8",
+   "action": "reecrire",
+   "idee": "Le temps de grâce annoncé est venu avec le Christ : c’est aujourd’hui le jour du salut.",
+   "apres": "“Au temps favorable, je t’ai exaucé” : saint Paul cite ce verset et ajoute : “Le voici maintenant, le temps favorable ; le voici, le jour du salut” (2 Corinthiens 6:2). Le temps de grâce annoncé par le prophète est arrivé avec le Christ, et il s’offre aujourd’hui à chacun. Juste avant, Paul supplie : “laissez-vous réconcilier avec Dieu” (2 Corinthiens 5:20).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Bonne note ; seule la chute « Cet appel ne se remet pas à plus tard », qui redisait l’idée en leçon générale, est retirée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "49:15",
+   "action": "reecrire",
+   "idee": "L’amour de Dieu pour les siens est plus fort que l’amour d’une mère.",
+   "apres": "Le Catéchisme renvoie à ce verset pour dire que l’amour de Dieu pour son peuple « est plus fort que l’amour d’une mère pour ses enfants » (n° 219). Dieu prend l’image la plus sûre de l’attachement humain, puis la dépasse : une mère peut oublier, lui jamais. Il reste le Père, et sa tendresse peut se dire aussi sous les traits d’une mère (n° 239). Celui qui se croit oublié de tous ne l’est pas de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 219 (qui renvoie à Is 49, 14-15) et 239 vérifiés."
+  },
+  {
+   "livre": "isaie",
+   "ref": "50:4",
+   "action": "reecrire",
+   "idee": "Le Fils parle en disciple : il dit ce qu’il a entendu du Père.",
+   "apres": "Le mot “disciples” traduit l’hébreu *limmudim*, « ceux qui sont enseignés ». Avant de parler, le Serviteur écoute, chaque matin, et sa parole vient de ce qu’il a reçu. Jésus dit de lui-même : “je ne fais rien de moi-même : je dis ce que le Père m’a enseigné” (Jean 8:28). Le Fils parle en disciple de son Père, et sa parole porte celle de Dieu à ceux qui sont épuisés.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/50-4.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*limmudim* exact ; Jean 8:28 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "50:6",
+   "action": "reecrire",
+   "idee": "Le Serviteur se livre de lui-même aux outrages : Jésus a librement accepté sa Passion par amour du Père et des hommes.",
+   "apres": "Le Serviteur ne se dérobe pas : il livre son dos aux coups et ne cache pas son visage devant les crachats. Au procès de Jésus, la scène se réalise : “Certains se mirent à cracher sur lui, à lui voiler le visage et à le frapper à coups de poing” (Marc 14:65). Jésus a voulu cette souffrance : il « a librement accepté sa passion et sa mort par amour de son Père et des hommes », enseigne le Catéchisme (n° 609).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Chant du Serviteur : la note mêlait deux idées (Passion libre, mort « selon les Écritures ») et donnait comme parole du Catéchisme (n° 601) ce qui est la confession de saint Paul (1 Corinthiens 15:3), que la Chérubin rend d’ailleurs « conformément aux Écritures ». Le point de foi est maintenant celui que le verset porte en propre, le don volontaire : Jésus « a librement accepté sa passion et sa mort » (n° 609, vérifié mot pour mot sur vatican.va). L’idée du sacrifice offert reste à Isaïe 53:10."
+  },
+  {
+   "livre": "isaie",
+   "ref": "51:2",
+   "action": "reecrire",
+   "idee": "Dieu tire un peuple d’un seul croyant : Abraham est le père de tous ceux qui croient.",
+   "apres": "Abraham “était seul” quand Dieu l’a appelé, et Dieu a fait de lui un peuple. Le prophète le rappelle aux exilés peu nombreux : celui qui a tiré une multitude d’un seul homme peut relever un petit reste. Saint Paul voit dans cette fécondité l’œuvre de la foi : “Espérant contre toute espérance, il crut et devint ainsi le père d’une multitude de nations” (Romains 4:18). Tous ceux qui croient sont ses enfants : “Il est notre père à tous” (Romains 4:16).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Romains 4:16 et 4:18 conformes ; une idée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "51:10",
+   "action": "reecrire",
+   "idee": "Le passage de la mer, figure du retour d’exil, annonce la libération donnée par le baptême.",
+   "apres": "Le prophète rappelle la mer ouverte “pour y faire passer les rachetés” afin d’annoncer un nouveau passage, le retour d’exil. L’Église lit dans ce même événement la figure du baptême : la traversée de la mer Rouge, « véritable libération d’Israël de l’esclavage d’Égypte », annonce la libération que donne le baptême (Catéchisme, n° 1221). Le baptisé traverse l’eau à son tour et passe de l’esclavage du péché à la vie de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1221 vérifié mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "51:22",
+   "action": "reecrire",
+   "idee": "La coupe que Dieu retire à son peuple, le Fils accepte de la boire dans sa Passion.",
+   "apres": "Dieu retire à Jérusalem la coupe de sa colère, qu’elle avait bue “jusqu’à la lie” (Isaïe 51:17). À Gethsémani, Jésus prie au sujet d’une coupe : “éloigne de moi cette coupe. Pourtant, non pas ce que je veux, mais ce que tu veux” (Marc 14:36). Le Catéchisme dit qu’il l’accepte alors « des mains du Père » (n° 612). La coupe que Dieu ôte des mains de son peuple, c’est son Fils qui la boit, pour le salut des pécheurs.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 612 vérifié (« des mains du Père ») ; Marc 14:36 conforme ; point de foi exact sur la Passion."
+  },
+  {
+   "livre": "isaie",
+   "ref": "52:3",
+   "action": "reecrire",
+   "idee": "Le salut est gratuit pour l’homme et a coûté au Christ son sang.",
+   "apres": "Israël a été livré sans qu’on le paie, et Dieu le reprend sans verser de rançon. Saint Pierre dit le prix de la nouvelle libération : “ce n’est pas par des biens périssables, l’argent ou l’or, que vous avez été rachetés”, mais “par un sang précieux, comme celui d’un agneau sans défaut et sans tache, le sang du Christ” (1 Pierre 1:18-19). Le salut est gratuit pour l’homme, et il a coûté au Fils sa vie.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Bonne note ; raccourcie (86 mots) en retirant « personne n’a de droit à faire valoir contre lui », glose qui n’apportait rien au point de foi."
+  },
+  {
+   "livre": "isaie",
+   "ref": "52:7",
+   "action": "reecrire",
+   "idee": "La foi naît de l’annonce : Dieu envoie des messagers porter la bonne nouvelle du Christ.",
+   "apres": "Saint Paul cite ce verset à propos de ceux que Dieu envoie annoncer l’Évangile (Romains 10:15), et il en tire une loi de la foi : “la foi naît de la prédication entendue, et cette prédication se fait par la parole du Christ” (Romains 10:17). Personne ne croit sans que le Christ lui ait été annoncé. L’Église existe pour porter cette nouvelle et dire au monde : “Ton Dieu règne !”",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Romains 10:15-17 conformes ; une idée (la foi naît de l’annonce)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "52:13",
+   "action": "reecrire",
+   "idee": "L’élévation du Serviteur annonce celle du Christ : élevé sur la croix, il est déjà en marche vers la gloire de l’Ascension.",
+   "apres": "Le quatrième chant du Serviteur commence par la fin : le Serviteur “sera porté au plus haut”, avant même le récit de ses souffrances. La version grecque ancienne dit ici qu’il sera « élevé », en grec *hypsoō*, le verbe que Jésus emploie pour sa croix : “quand j’aurai été élevé de terre, j’attirerai à moi tous les hommes” (Jean 12:32). Le Catéchisme l’explique : « L’élévation sur la Croix signifie et annonce l’élévation de l’Ascension au ciel » (n° 662).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM",
+    "https://www.blueletterbible.org/lxx/isa/52/13/",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Chant du Serviteur : « La croix est déjà le lieu de sa gloire » restait une formule sans appui, et redisait Isaïe 49:3 (Jean 13:31). Le point de foi est maintenant celui de l’Église, exact et vérifié : l’élévation sur la Croix annonce et commence l’Ascension (Catéchisme, n° 662, mot pour mot sur vatican.va, qui cite Jn 12, 32). Le lien textuel est vérifié : la Septante d’Is 52, 13 porte ὑψωθήσεται, du verbe ὑψόω que reprend Jn 12, 32."
+  },
+  {
+   "livre": "isaie",
+   "ref": "53:2",
+   "action": "reecrire",
+   "idee": "Le Messie, racine de Jessé, vient dans la pauvreté et se laisse reconnaître par la foi.",
+   "apres": "Le Serviteur grandit comme une “racine sortie d’une terre aride”. Le mot hébreu *shoresh*, « racine », est celui de la “racine de Jessé” (Isaïe 11:10), le roi promis de la famille de David. Le Messie attendu vient donc sans éclat, sans rien qui attire le regard. Saint Paul dit du Fils qu’“il s’est anéanti lui-même, prenant la condition de serviteur” (Philippiens 2:7) : Dieu se laisse reconnaître par la foi, sous une apparence pauvre.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/53-2.htm",
+    "https://biblehub.com/interlinear/isaiah/11-10.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*shoresh* et « racine de Jessé » (Isaïe 11:10) exacts ; Philippiens 2:7 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "53:4",
+   "action": "reecrire",
+   "idee": "Le Christ porte nos souffrances, et la souffrance unie à la sienne prend un sens nouveau.",
+   "apres": "Matthieu cite ce verset au soir d’une journée de guérisons : “C’est lui qui a pris nos infirmités et porté nos maladies” (Matthieu 8:17). Jésus porte la souffrance des hommes avant de porter leur péché sur la croix. Le Catéchisme en tire le sens chrétien de la maladie : par sa Passion, le Christ a donné à la souffrance un sens nouveau, et elle « peut désormais nous configurer à lui et nous unir à sa passion rédemptrice » (n° 1505).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4F.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1505 vérifié mot pour mot (il cite Mt 8, 17 et Is 53, 4) ; point de foi exact sur la Passion et la souffrance."
+  },
+  {
+   "livre": "isaie",
+   "ref": "53:5",
+   "action": "reecrire",
+   "idee": "Le châtiment porté par le Serviteur rend la paix : la mort du Christ est le sacrifice de la Nouvelle Alliance qui réconcilie l’homme avec Dieu.",
+   "apres": "Sur le Serviteur tombe “le châtiment qui nous rend la paix” : il souffre pour les coupables, et la paix avec Dieu leur revient. Saint Pierre applique le verset à la croix du Christ : “Par ses blessures, vous avez été guéris” (1 Pierre 2:24). L’Église voit dans cette mort le sacrifice de la Nouvelle Alliance, qui « remet l’homme en communion avec Dieu » en le réconciliant avec lui par le sang versé (Catéchisme, n° 613).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Chant du Serviteur : la note (89 mots) portait la justification méritée par la Passion (concile de Trente, n° 617), la même idée que la note d’Isaïe 53:11 (« justifiera les multitudes », n° 615). Elle porte maintenant ce que le verset a en propre, la paix rendue : la mort du Christ est le sacrifice de la Nouvelle Alliance qui réconcilie l’homme avec Dieu (n° 613, vérifié sur vatican.va ; seule la proposition entre « » est citée, la suite est rendue en paraphrase car le Catéchisme y insère un renvoi)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "53:7",
+   "action": "reecrire",
+   "idee": "Jésus est l’Agneau de Dieu, le Serviteur qui se laisse mener en silence à la mort.",
+   "apres": "Le Serviteur se tait “comme l’agneau qu’on mène à l’abattoir”. Jean-Baptiste montre Jésus en disant : “Voici l’Agneau de Dieu, celui qui enlève le péché du monde” (Jean 1:29). Le Catéchisme y voit Jésus à la fois « le Serviteur souffrant qui, silencieux, se laisse mener à l’abattoir » et l’agneau de la Pâque (n° 608). L’Église reprend la parole de Jean à chaque messe, au moment de la communion.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 608 vérifié mot pour mot ; Jean 1:29 conforme ; point de foi exact (l’Agneau de Dieu, Serviteur conduit à la mort)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "53:8",
+   "action": "reecrire",
+   "idee": "Le Christ est la clé de l’Ancien Testament : les chrétiens le lisent à sa lumière.",
+   "apres": "C’est le passage que lisait l’eunuque éthiopien sur la route de Gaza, sans le comprendre : “de qui le prophète parle-t-il ainsi ?” Philippe, “partant de ce passage de l’Écriture, lui annonça la Bonne Nouvelle de Jésus” (Actes 8:34-35). Le Christ donne la clé des Écritures d’Israël. L’Église l’enseigne : « Les chrétiens lisent donc l’Ancien Testament à la lumière du Christ mort et ressuscité » (Catéchisme, n° 129).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 129 vérifié mot pour mot ; Actes 8:34-35 conforme ; la clé donnée est le Christ « mort et ressuscité »."
+  },
+  {
+   "livre": "isaie",
+   "ref": "53:10",
+   "action": "reecrire",
+   "idee": "Le Serviteur devient lui-même le sacrifice de réparation : la croix est ce sacrifice, don du Père et offrande du Fils.",
+   "apres": "Les mots “sacrifice de réparation” traduisent l’hébreu *asham*, l’offrande que la Loi prescrit pour réparer une faute (Lévitique 5:15). Ici, la victime est le Serviteur lui-même. L’Église reconnaît ce sacrifice dans la croix du Christ : il est « d’abord un don de Dieu le Père lui-même », qui livre son Fils pour nous réconcilier avec lui, et en même temps l’offrande du Fils, qui donne sa vie à son Père « pour réparer notre désobéissance » (Catéchisme, n° 614).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/53-10.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Chant du Serviteur : la note (88 mots) empilait l’asham, Jean 10:18 et le n° 604, et son « don libre » redisait la note d’Isaïe 50:6. Elle tient maintenant en un point de foi exact, que le n° 614 dit en propres termes : la croix est le sacrifice de réparation, don du Père et offrande du Fils ; le « il a plu au Seigneur » du verset y est éclairé sans laisser croire que le Père se plaît à la souffrance. Citations du n° 614 vérifiées mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "isaie",
+   "ref": "53:11",
+   "action": "reecrire",
+   "idee": "Le Christ justifie la multitude en portant ses fautes : le pécheur reçoit de lui une justice qu’il n’avait pas.",
+   "apres": "Le Serviteur “justifiera les multitudes, en portant lui-même leurs fautes”. Le Catéchisme lit ici l’œuvre de Jésus : « Par son obéissance jusqu’à la mort, Jésus a accompli la substitution du Serviteur souffrant » (n° 615). Saint Paul dit la même chose : “par l’obéissance d’un seul, la multitude sera constituée juste” (Romains 5:19). Justifier, c’est rendre juste : le pécheur reçoit du Christ une justice qu’il n’avait pas.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 615 vérifié mot pour mot ; Romains 5:19 conforme ; point de foi exact (la justification par l’obéissance du Christ jusqu’à la mort), seul désormais à porter la justification dans ce chant."
+  },
+  {
+   "livre": "isaie",
+   "ref": "53:12",
+   "action": "reecrire",
+   "idee": "Compté parmi les criminels, le Christ intercède pour les pécheurs, et il intercède toujours.",
+   "apres": "La veille de sa mort, Jésus s’applique ce verset : il fallait que s’accomplisse en lui la parole “Il a été compté parmi les criminels” (Luc 22:37). Sur la croix, entre deux malfaiteurs, il intercède pour ceux qui le crucifient : “Père, pardonne-leur, car ils ne savent pas ce qu’ils font” (Luc 23:34). Cette prière ne cesse pas : ressuscité, le Christ “est toujours vivant pour intercéder en leur faveur” (Hébreux 7:25).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Luc 22:37, 23:34 et Hébreux 7:25 conformes ; point de foi exact (le Christ compté parmi les criminels intercède, et intercède toujours)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "54:1",
+   "action": "reecrire",
+   "idee": "L’Église, Jérusalem d’en haut, est la mère féconde des enfants de toutes les nations.",
+   "apres": "Jérusalem, vidée par l’exil, est comparée à une femme sans enfants, à qui Dieu promet une descendance plus nombreuse qu’avant. Saint Paul cite ce verset à propos de “la Jérusalem d’en haut”, qui “est libre, et c’est elle notre mère” (Galates 4:26-27). L’Église se reconnaît dans cette mère : par le baptême, elle reçoit des enfants de toutes les nations. La fécondité vient de Dieu, là où l’homme ne voyait que stérilité.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Galates 4:26-27 conforme ; une idée (l’Église mère féconde)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "54:5",
+   "action": "reecrire",
+   "idee": "Le Créateur est aussi l’Époux de son peuple, et le Christ se présente comme cet Époux.",
+   "apres": "Le prophète dit à Jérusalem : “ton époux, c’est ton Créateur”. Celui qui a fait Israël est aussi celui qui s’unit à lui par l’Alliance, comme un mari à sa femme. Jésus se présente comme cet Époux : “Les invités de la noce peuvent-ils jeûner pendant que l’époux est avec eux ?” (Marc 2:19). Saint Paul en tire l’image de l’Église : “le Christ a aimé l’Église : il s’est livré lui-même pour elle” (Éphésiens 5:25).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Marc 2:19 et Éphésiens 5:25 conformes ; idée distincte d’Isaïe 62:5 (le Créateur Époux, le Christ Époux de l’Église)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "54:10",
+   "action": "reecrire",
+   "idee": "L’amour d’Alliance de Dieu est plus stable que les montagnes : sa parole ne trompe pas.",
+   "apres": "“Mon amour” traduit l’hébreu *ḥesed*, l’amour fidèle par lequel Dieu s’engage dans l’Alliance et s’y tient. Le verset précédent rappelle le serment fait après le déluge (Isaïe 54:9) : Dieu a juré de ne plus submerger la terre, et il a tenu parole. Son amour est plus stable que les montagnes. Le Catéchisme le résume : « Dieu est la Vérité même, ses paroles ne peuvent tromper » (n° 215).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/54-10.htm",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Bonne note (citation du n° 215 vérifiée) ; la chute « On peut se fier à sa promesse quand tout vacille » est retirée pour finir sur le point de foi."
+  },
+  {
+   "livre": "isaie",
+   "ref": "54:13",
+   "action": "reecrire",
+   "idee": "La foi naît d’un enseignement intérieur du Père, qui conduit au Fils.",
+   "apres": "Le mot “disciples” traduit l’hébreu *limmudim*, « ceux qui sont enseignés », le mot que le Serviteur emploie pour lui-même (Isaïe 50:4). Jésus cite ce verset pour dire comment l’on vient à lui : “Quiconque écoute le Père et se laisse instruire par lui vient à moi” (Jean 6:45). La foi naît de cet enseignement que le Père donne au cœur, et il conduit au Fils.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/54-13.htm",
+    "https://biblehub.com/interlinear/isaiah/50-4.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "*limmudim* exact ; Jean 6:45 conforme ; idée distincte d’Isaïe 50:4."
+  },
+  {
+   "livre": "isaie",
+   "ref": "55:1",
+   "action": "reecrire",
+   "idee": "Le salut est un don gratuit, offert à quiconque a soif.",
+   "apres": "Dieu invite à acheter “sans argent, sans rien payer”. Le salut est de cet ordre : l’Église définit la grâce comme « la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (Catéchisme, n° 1996). Personne ne la paie, et personne n’en est exclu faute de moyens. La Bible s’achève sur la même invitation : “Que celui qui a soif vienne ; que celui qui le désire reçoive gratuitement de l’eau de la vie” (Apocalypse 22:17).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1996 vérifié mot pour mot ; Apocalypse 22:17 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "55:3",
+   "action": "reecrire",
+   "idee": "L’amour fidèle promis à David s’accomplit dans la résurrection de Jésus, fils de David.",
+   "apres": "Dieu promet d’étendre à tous “l’amour fidèle promis à David”, celui d’un roi de sa lignée qui régnerait pour toujours. À Antioche de Pisidie, saint Paul cite ce verset pour annoncer la résurrection de Jésus : Dieu l’a ressuscité “pour qu’il ne retourne plus jamais à la corruption” (Actes 13:34). Le fils de David vit et règne sans fin, et l’Alliance faite avec un roi devient une Alliance éternelle offerte à quiconque écoute et vient.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Actes 13:34 conforme ; une idée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "55:7",
+   "action": "reecrire",
+   "idee": "Aucune faute n’est trop grave pour le pardon de Dieu, pourvu que le pécheur revienne.",
+   "apres": "Dieu est celui “qui pardonne sans mesure” : l’hébreu dit qu’il multiplie le pardon. Aucune faute n’est hors de portée de sa miséricorde, et le Catéchisme le dit du pouvoir confié à l’Église : « Il n’y a aucune faute, aussi grave soit-elle, que la Sainte Église ne puisse remettre », et tout pécheur peut espérer son pardon avec assurance, pourvu que son repentir soit sincère (n° 982). Il faut seulement que le méchant “abandonne son chemin” et revienne.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/55-7.htm",
+    "https://www.vatican.va/archive/FRA0013/__P29.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Citation du n° 982 vérifiée ; la paraphrase « personne ne doit désespérer » est alignée sur le texte (« qui ne doive espérer avec assurance son pardon »). Hébreu *yarbeh lisloaḥ*, « il multipliera pour pardonner », vérifié."
+  },
+  {
+   "livre": "isaie",
+   "ref": "55:8",
+   "action": "reecrire",
+   "idee": "Les pensées de Dieu dépassent les nôtres, d’abord par sa miséricorde ; ses chemins restent souvent obscurs ici-bas.",
+   "apres": "“Autant le ciel est élevé au-dessus de la terre” (Isaïe 55:9), autant les pensées de Dieu dépassent les nôtres, et d’abord par sa miséricorde, puisque le verset précédent parle de pardon. Ce qui paraît obscur dans sa conduite le reste souvent : « Les chemins de sa providence nous sont souvent inconnus », dit le Catéchisme, et nous ne les connaîtrons pleinement qu’en le voyant face à face (n° 314).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 314 vérifié (« Mais les chemins de sa providence nous sont souvent inconnus »)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "55:11",
+   "action": "reecrire",
+   "idee": "La parole de Dieu est efficace, et le Christ parle quand l’Église lit les Écritures.",
+   "apres": "La parole de Dieu fait ce qu’elle dit : envoyée comme la pluie, elle ne revient pas sans avoir porté son fruit. La lettre aux Hébreux le dit : “Elle est vivante, en effet, la parole de Dieu, et agissante” (Hébreux 4:12). Quand l’Église la proclame, elle agit encore, car le Christ « est là présent dans sa parole, car c’est lui qui parle tandis qu’on lit dans l’Église les Saintes Écritures » (Sacrosanctum Concilium, n° 7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Sacrosanctum Concilium n° 7 vérifié mot pour mot ; Hébreux 4:12 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "56:2",
+   "action": "supprimer",
+   "idee": "Le bonheur de celui qui garde le sabbat.",
+   "apres": "",
+   "raison": "Le jour du Seigneur, sa joie et son accomplissement dans le dimanche sont portés par Isaïe 58:13, qui garde sa note ; ici le sabbat n’est qu’un exemple de fidélité dans une béatitude générale, et la note doublait cette idée.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’idée du dimanche est portée par Isaïe 58:13."
+  },
+  {
+   "livre": "isaie",
+   "ref": "56:4",
+   "action": "reecrire",
+   "idee": "Dans le peuple de Dieu, la fidélité à l’Alliance compte, et ni le corps ni l’origine n’en excluent.",
+   "apres": "La Loi fermait l’assemblée du Seigneur à l’homme mutilé (Deutéronome 23:2). Dieu promet ici aux eunuques fidèles une place “dans ma maison” et “un nom éternel, qui jamais ne s’effacera” (Isaïe 56:5). La promesse s’accomplit quand Philippe baptise l’eunuque de Candace, reine d’Éthiopie (Actes 8:38). Dans le peuple de la Nouvelle Alliance, la fidélité ouvre la porte, et ni le corps ni l’origine n’en excluent personne.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Deutéronome 23:2 et Actes 8:38 exacts ; une idée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "56:7",
+   "action": "reecrire",
+   "idee": "La maison de Dieu est ouverte à tous les peuples, et Jésus la purifie par amour pour son Père.",
+   "apres": "Le Temple sera appelé “une maison de prière pour tous les peuples” : les étrangers y seront reçus. Jésus cite ce verset en chassant les marchands du Temple : “Ma maison sera appelée maison de prière pour toutes les nations” (Marc 11:17). Le Catéchisme explique ce geste : le Temple est pour lui « la demeure de son Père, une maison de prière », et il le purifie « par amour jaloux pour son Père » (n° 584).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 584 vérifié mot pour mot ; Marc 11:17 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "56:10",
+   "action": "reecrire",
+   "idee": "Le pasteur qui se tait par peur quand il devrait avertir manque à sa charge.",
+   "apres": "Les “gardiens” devaient avertir le peuple, et ils se taisent : “ce sont tous des chiens muets, incapables d’aboyer”. Saint Grégoire le Grand, pape au VIe siècle, cite ce verset contre les pasteurs qui n’osent pas dire ce qui est juste, par peur de perdre la faveur des hommes (Règle pastorale, II, 4). Se taire par lâcheté quand on a charge d’âmes est une faute : le pasteur doit parler, avec charité.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/36012.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Grégoire le Grand, Règle pastorale II, 4, vérifié sur newadvent (cite Is 56, 10 contre les pasteurs qui craignent de perdre la faveur des hommes)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "57:1",
+   "action": "reecrire",
+   "idee": "Dieu recueille le juste dans la mort et le fait entrer dans sa paix.",
+   "apres": "La mort du juste passe inaperçue, et pourtant Dieu l’emporte “pour lui épargner le malheur” : il “entre dans la paix” (Isaïe 57:2). Le livre de la Sagesse reprend cette pensée : “Le juste, même s’il meurt avant l’âge, sera dans le repos” (Sagesse 4:7). Dieu ne perd pas de vue celui qui meurt fidèle : il le recueille auprès de lui. L’Église prie pour ses défunts dans cette espérance.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Isaïe 57:2 et Sagesse 4:7 conformes ; une idée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "57:15",
+   "action": "reecrire",
+   "idee": "Le Dieu très haut habite avec le cœur broyé : la contrition ouvre l’âme à sa présence.",
+   "apres": "Le Dieu très haut, qui “demeure éternellement”, habite aussi “avec celui qui est broyé”. Ce cœur broyé, l’Église le nomme contrition : « une douleur de l’âme et une détestation du péché commis avec la résolution de ne plus pécher à l’avenir » (Catéchisme, n° 1451, d’après le concile de Trente). Le cœur qui regrette sa faute devient la demeure de Dieu, qui vient lui rendre la vie.",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (texte définitif)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Note validée (fixes.json), laissée telle quelle."
+  },
+  {
+   "livre": "isaie",
+   "ref": "57:19",
+   "action": "reecrire",
+   "idee": "La paix promise à ceux qui sont loin et à ceux qui sont proches est le Christ, qui réunit Juifs et païens.",
+   "apres": "La paix est promise “à celui qui est loin comme à celui qui est proche”. Saint Paul reprend ces mots pour les Juifs et les païens réunis dans le Christ : il “est venu annoncer la paix à vous qui étiez loin, et la paix à ceux qui étaient proches” (Éphésiens 2:17), car “c’est lui qui est notre paix : des deux peuples il n’en a fait qu’un” (Éphésiens 2:14). La paix promise ici est une personne, et la croix l’a faite (Éphésiens 2:16).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Éphésiens 2:14-17 conformes ; une idée (la paix est le Christ)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "58:6",
+   "action": "reecrire",
+   "idee": "Le jeûne qui plaît à Dieu va avec la justice et le partage : il exprime la conversion envers Dieu et envers les autres.",
+   "apres": "Le jeûne qui plaît à Dieu se tourne vers le prochain : briser les chaînes, partager son pain (Isaïe 58:7). L’Église garde cet ordre : elle nomme le jeûne avec la prière et l’aumône, pratiques « qui expriment la conversion par rapport à soi-même, par rapport à Dieu et par rapport aux autres » (Catéchisme, n° 1434).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Bonne note (n° 1434 vérifié) ; la chute moralisante « Se priver sans aimer ne rapproche pas de Dieu » est retirée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "58:13",
+   "action": "reecrire",
+   "idee": "Le jour du Seigneur est un délice : le dimanche accomplit le sabbat dans la joie de la Pâque.",
+   "apres": "Le mot “délice” traduit l’hébreu *oneg*, « plaisir exquis » : le jour du Seigneur se vit dans la joie. Le Catéchisme enseigne que le dimanche, jour de la Résurrection, « accomplit, dans la Pâque du Christ, la vérité spirituelle du sabbat juif » (n° 2175), et il demande de garder ce jour-là « la joie propre au Jour du Seigneur » (n° 2185).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/58-13.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7J.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Citations des n° 2175 et 2185 vérifiées ; le troisième appui (n° 2186, œuvres de charité du dimanche) s’empilait sans servir l’idée de la joie et est retiré."
+  },
+  {
+   "livre": "isaie",
+   "ref": "59:2",
+   "action": "reecrire",
+   "idee": "Le péché est d’abord rupture de la communion avec Dieu ; la distance vient de l’homme, non de Dieu.",
+   "apres": "La main du Seigneur n’est pas trop courte (Isaïe 59:1) : la distance vient des “fautes”, qui ont creusé un fossé. Le péché sépare de Dieu, et c’est là sa nature : « Le péché est avant tout offense à Dieu, rupture de la communion avec Lui » (Catéchisme, n° 1440). Le fossé se comble quand le pécheur revient et reçoit le pardon.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1440 vérifié mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "59:17",
+   "action": "reecrire",
+   "idee": "Le croyant combat avec l’armure que Dieu a d’abord revêtue pour le sauver.",
+   "apres": "Voyant que personne ne secourt son peuple, Dieu revêt lui-même une armure : la justice pour cuirasse, le salut pour casque. Saint Paul confie cette armure aux chrétiens : “revêtez la cuirasse de la justice” (Éphésiens 6:14). “Recevez aussi le casque du salut” (Éphésiens 6:17). Le combat spirituel se mène avec les armes de Dieu : le croyant porte ce que Dieu a d’abord porté pour le sauver.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Éphésiens 6:14 et 6:17 conformes."
+  },
+  {
+   "livre": "isaie",
+   "ref": "59:20",
+   "action": "reecrire",
+   "idee": "Dieu n’a pas retiré sa promesse à Israël : le Rédempteur viendra pour lui.",
+   "apres": "Saint Paul cite librement ce verset pour annoncer le salut d’Israël : “De Sion viendra le Libérateur, il écartera de Jacob les impiétés” (Romains 11:26). Dieu n’a pas retiré sa promesse à son peuple, car “les dons de Dieu et son appel sont irrévocables” (Romains 11:29). Le Catéchisme enseigne que la venue du Christ dans la gloire est suspendue à sa reconnaissance par « tout Israël » (n° 674).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 674 vérifié (« suspendue… à sa reconnaissance par « tout Israël » », il cite Rm 11, 26) ; Romains 11:26 et 11:29 conformes."
+  },
+  {
+   "livre": "isaie",
+   "ref": "60:1",
+   "action": "reecrire",
+   "idee": "La lumière qui se lève sur Jérusalem est le Christ manifesté aux nations à l’Épiphanie.",
+   "apres": "Jérusalem resplendit d’une lumière qui ne vient pas d’elle : “ta lumière est venue, et la gloire du Seigneur s’est levée sur toi”. L’Église lit ce passage à l’Épiphanie, qui est « la manifestation de Jésus comme Messie d’Israël, Fils de Dieu et Sauveur du monde » (Catéchisme, n° 528). La lumière qui se lève est le Christ, et ceux qui le reçoivent deviennent lumineux à leur tour, comme Jérusalem vers qui marchent les nations (Isaïe 60:3).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "https://www.virc.at/storage/media/virc/pdf/francais/ABC_06_01_f.pdf",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Usage liturgique confirmé : Is 60, 1-6 est la première lecture de l’Épiphanie du Seigneur (Vatican News, Parole du jour du 5 janvier 2025). N° 528 vérifié mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "60:6",
+   "action": "reecrire",
+   "idee": "Les présents des nations annoncent ceux des mages, qui confessent en l’enfant le roi, le vrai Dieu et l’homme qui va mourir.",
+   "apres": "Ceux de Saba viennent “chargés d’or et d’encens”, comme les mages qui offrent à l’enfant “de l’or, de l’encens et de la myrrhe” (Matthieu 2:11). Saint Irénée, au IIe siècle, lit ces présents comme une profession de foi : la myrrhe parce qu’il devait mourir pour les hommes, l’or parce qu’il est roi, l’encens parce qu’il est Dieu (Contre les hérésies, III, 9, 2). Les mages adorent dans le même enfant le Dieu véritable et l’homme qui allait mourir.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103309.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Épiphanie : l’usage liturgique (Is 60, 1-6, première lecture de l’Épiphanie) est confirmé par Vatican News, mais il est dit sous Isaïe 60:1. Ici la note reprenait aussi le n° 528, déjà cité sous 60:1 : elle finit maintenant sur la profession de foi des présents, d’après saint Irénée (Contre les hérésies III, 9, 2, vérifié sur newadvent : myrrhe, or, encens, dans cet ordre). Accord corrigé (« Les caravanes… “chargés” »)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "60:19",
+   "action": "reecrire",
+   "idee": "Dans la Jérusalem nouvelle, Dieu lui-même sera la lumière des élus.",
+   "apres": "Le soleil et la lune ne seront plus nécessaires : le Seigneur lui-même sera la lumière de Jérusalem. L’Apocalypse voit cette promesse accomplie dans la Jérusalem nouvelle : “La ville n’a besoin ni du soleil ni de la lune pour l’éclairer, car la gloire de Dieu l’illumine, et sa lampe, c’est l’Agneau” (Apocalypse 21:23). Au ciel, les élus voient Dieu “face à face” (1 Corinthiens 13:12), et sa lumière les remplit.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Apocalypse 21:23 et 1 Corinthiens 13:12 conformes."
+  },
+  {
+   "livre": "isaie",
+   "ref": "61:1",
+   "action": "reecrire",
+   "idee": "Jésus est l’Oint sur qui repose l’Esprit : l’onction est le signe de l’Esprit Saint.",
+   "apres": "L’Esprit repose sur celui que Dieu a “consacré par l’onction”. Dans la synagogue de Nazareth, Jésus lit ce verset et le dit de lui-même (Luc 4:18). Il est l’Oint, le Christ. Le Catéchisme explique que le symbolisme de l’onction d’huile est significatif de l’Esprit Saint, « jusqu’à en devenir le synonyme », et que Jésus est constitué Christ par l’Esprit, en renvoyant à ce passage (n° 695).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 695 vérifié (« jusqu’à en devenir le synonyme », « Jésus est constitué Christ par l’Esprit Saint » (guillemets internes omis), renvoi à Lc 4, 18-19 et Is 61, 1)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "61:2",
+   "action": "reecrire",
+   "idee": "Avec Jésus s’ouvre l’année de grâce : le temps présent est celui de la miséricorde.",
+   "apres": "À Nazareth, Jésus lit cette prophétie et s’arrête sur “une année de grâce du Seigneur” (Luc 4:19), sans lire “un jour de vengeance de notre Dieu”. Puis il déclare : “Aujourd’hui s’est accompli ce passage de l’Écriture que vous venez d’entendre” (Luc 4:21). L’année de grâce évoque le jubilé, où chacun retrouvait sa terre et sa liberté (Lévitique 25:10). Avec Jésus s’ouvre le temps de la miséricorde, et le jugement viendra à son heure.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Luc 4:19-21 et Lévitique 25:10 exacts ; une idée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "61:6",
+   "action": "reecrire",
+   "idee": "Tous les baptisés forment un peuple sacerdotal, distinct du sacerdoce ministériel.",
+   "apres": "Le peuple entier recevra le nom de “prêtres du Seigneur”. Saint Pierre le dit des baptisés : “vous êtes une descendance choisie, un sacerdoce royal” (1 Pierre 2:9). Par le baptême, chaque fidèle offre à Dieu sa prière et sa vie, et le concile Vatican II parle d’« un sacerdoce saint » (Lumen gentium, n° 10). Le Catéchisme le distingue du sacerdoce des prêtres ordonnés : les deux diffèrent essentiellement, tout en étant ordonnés l’un à l’autre (n° 1547).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Lumen gentium n° 10 vérifié (« un sacerdoce saint », « différence essentielle et non seulement de degré ») ; 1 Pierre 2:9 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "61:10",
+   "action": "reecrire",
+   "idee": "Marie, revêtue du salut dès sa conception, chante la joie que lui donne la grâce de son Fils.",
+   "apres": "Ces paroles de joie ouvrent la messe de l’Immaculée Conception, dont l’introït commence par *Gaudens gaudebo*, « Je tressaille de joie ». L’Église les met sur les lèvres de Marie, revêtue “des habits du salut” dès le premier instant : elle a été « préservée intacte de toute souillure du péché originel » (Catéchisme, n° 491, citant Pie IX, 1854), en vue des mérites du Christ. Le salut qui la couvre est celui de son Fils.",
+   "raison": "",
+   "sources": [
+    "https://praytellblog.com/index.php/2019/12/05/introitus-immaculate-conception/",
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Usage liturgique confirmé sur vatican.va : le livret de la messe de l’Immaculée Conception du 8 décembre 2015 donne pour antienne d’ouverture « Gaudens gaudebo in Domino » (Is 61, 10). N° 491 vérifié mot pour mot (Pie IX, 1854, « en vue des mérites de Jésus-Christ »)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "62:5",
+   "action": "reecrire",
+   "idee": "Dieu se réjouit de son peuple comme un époux, et les noces annoncées commencent avec Jésus.",
+   "apres": "Dieu se réjouit de son peuple comme un jeune marié : “comme la mariée fait la joie du marié, tu feras la joie de ton Dieu”. Le Catéchisme renvoie à ce passage : Dieu aime son peuple « plus qu’un époux sa bien-aimée » (n° 219). Jésus fait son premier signe à des noces, à Cana : “Il manifesta ainsi sa gloire, et ses disciples crurent en lui” (Jean 2:11). Avec lui commencent les noces annoncées par les prophètes entre Dieu et son peuple.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Bonne note (n° 219 vérifié, il renvoie à Is 62, 4-5) ; raccourcie de 89 à environ 75 mots."
+  },
+  {
+   "livre": "isaie",
+   "ref": "62:6",
+   "action": "reecrire",
+   "idee": "Dieu veut qu’on le prie sans relâche, et l’Église consacre le jour et la nuit par la Liturgie des Heures.",
+   "apres": "Dieu poste des sentinelles qui ne se taisent “ni le jour ni la nuit”, et demande qu’on ne lui laisse “aucun repos” (Isaïe 62:7). Il veut être prié sans relâche. L’Église répond par la Liturgie des Heures, organisée « de telle façon que le déroulement du jour et de la nuit soit consacré par la louange de Dieu » (Catéchisme, n° 1174). Prier avec insistance revient à reconnaître qu’on a besoin de Dieu à chaque heure.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P34.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1174 vérifié mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "62:11",
+   "action": "reecrire",
+   "idee": "Le Sauveur annoncé à la fille de Sion entre à Jérusalem dans la douceur, pour aller à sa Passion.",
+   "apres": "“Voici que ton Sauveur vient” : Matthieu reprend le début de ce verset, “Dites à la fille de Sion”, pour l’entrée de Jésus à Jérusalem, et le joint à un oracle de Zacharie (Zacharie 9:9) : “Voici que ton roi vient à toi, doux et monté sur une ânesse” (Matthieu 21:5). Le Sauveur annoncé arrive dans la douceur, sur la monture des humbles, et il entre dans la ville pour y donner sa vie.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Matthieu 21:5 (qui joint Isaïe 62:11 et Zacharie 9:9) conforme ; point de foi sur l’entrée du Sauveur vers sa Passion."
+  },
+  {
+   "livre": "isaie",
+   "ref": "63:3",
+   "action": "reecrire",
+   "idee": "Le Christ remporte seul la victoire sur le mal, vêtu de sang comme celui qui foule la cuve.",
+   "apres": "Le vainqueur revient le vêtement rouge, comme celui qui foule le raisin, et il a “foulé la cuve tout seul”. L’Apocalypse applique cette image au Christ : il est “vêtu d’un manteau trempé de sang”, et c’est lui “qui foule la cuve du vin de l’ardente colère de Dieu” (Apocalypse 19:13-15). Le Christ remporte seul la victoire sur le mal : personne ne pouvait la gagner à sa place.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Bonne note ; la fin vague « et il en donne le fruit à ceux qu’il sauve » est retirée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "63:9",
+   "action": "reecrire",
+   "idee": "Dieu sauve en personne, et il l’a fait pleinement en venant lui-même dans son Fils.",
+   "apres": "Ce n’est ni un messager ni un ange qui a sauvé Israël. Le texte hébreu, difficile, parle de la « face » de Dieu, en hébreu *panav*, c’est-à-dire de sa présence même ; la version grecque ancienne comprend : le Seigneur lui-même. Dieu sauve en personne, sans intermédiaire. La foi chrétienne voit cette parole accomplie quand le Fils de Dieu se fait homme : “le Fils de l’homme est venu chercher et sauver ce qui était perdu” (Luc 19:10).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/isaiah/63-9.htm",
+    "https://www.blueletterbible.org/lxx/isa/63/9/",
+    "contenu/bible.json et contenu/bible-seraphin.json (vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note disait « que suit la Chérubin » et citait comme verset une formule propre à la Chérubin (“c’est lui-même qui les sauva”), alors que la Séraphin traduit “sa face les sauva” : une note vaut pour les deux traductions. Les deux lectures (hébreu *panav*, grec « le Seigneur lui-même ») sont maintenant données sans renvoyer à l’une des Bibles du site."
+  },
+  {
+   "livre": "isaie",
+   "ref": "63:10",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint est une Personne divine, que le péché attriste.",
+   "apres": "Les Israélites, dit le prophète, “attristèrent son Esprit Saint” : on n’attriste qu’une personne. Saint Paul reprend ces mots pour les baptisés : “N’attristez pas l’Esprit Saint de Dieu : c’est par lui que vous avez été marqués d’un sceau pour le jour de la rédemption” (Éphésiens 4:30). L’Église confesse cet Esprit comme une Personne divine, Seigneur qui donne la vie, adoré et glorifié avec le Père et le Fils, selon le Credo du concile de Constantinople (381).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Éphésiens 4:30 conforme ; Credo de Constantinople rendu en paraphrase."
+  },
+  {
+   "livre": "isaie",
+   "ref": "63:16",
+   "action": "reecrire",
+   "idee": "Dieu est Père de son peuple, et Jésus révèle qu’il est éternellement Père de son Fils ; le baptisé dit « Abba ».",
+   "apres": "Le peuple le dit à Dieu : “c’est toi notre père”, même si Abraham et Israël, les pères selon la chair, ne reconnaissent plus leurs enfants. Israël appelait déjà Dieu Père, comme Créateur et comme Dieu de l’Alliance (Catéchisme, n° 238). Jésus révèle davantage : Dieu est éternellement Père de son Fils unique (n° 240). Par l’Esprit, le baptisé entre dans cette relation et crie à son tour : “Abba, Père !” (Romains 8:15).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 238 et 240 vérifiés (paraphrases fidèles) ; Romains 8:15 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "63:19",
+   "action": "reecrire",
+   "idee": "Le cri d’Israël pour que Dieu descende est exaucé en Jésus, sur qui les cieux se déchirent.",
+   "apres": "“Ah ! si tu déchirais les cieux, si tu descendais” : le peuple supplie Dieu de franchir lui-même la distance. Marc raconte qu’au baptême de Jésus, celui-ci “vit les cieux se déchirer et l’Esprit descendre sur lui comme une colombe” (Marc 1:10). En Jésus, Dieu est descendu. L’Église reprend ce cri au premier dimanche de l’Avent, dans l’attente du retour du Christ dans la gloire.",
+   "raison": "",
+   "sources": [
+    "https://www.diocesi.brescia.it/persona/turismo/messe-in-lingua-straniera/1_domenica_avvento_03122023_fra",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Usage liturgique confirmé sur l’AELF : 1er dimanche de l’Avent, année B, première lecture Is 63, 16b-17.19b ; 64, 2b-7, « Ah ! Si tu déchirais les cieux, si tu descendais ! ». Marc 1:10 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "64:3",
+   "action": "reecrire",
+   "idee": "Ce que Dieu prépare à ceux qui l’aiment dépasse tout ce que l’homme peut imaginer.",
+   "apres": "Personne n’a jamais vu un dieu agir comme le Dieu d’Israël “en faveur de qui espère en lui”. Saint Paul reprend librement ce verset : “Ce que l’œil n’a pas vu, ce que l’oreille n’a pas entendu, ce que le cœur de l’homme n’a pas imaginé, voilà ce que Dieu a préparé pour ceux qui l’aiment” (1 Corinthiens 2:9). L’Église y entend la promesse du ciel : la vie avec Dieu dépasse tout ce que l’homme peut se représenter.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "1 Corinthiens 2:9 conforme ; une idée."
+  },
+  {
+   "livre": "isaie",
+   "ref": "64:5",
+   "action": "reecrire",
+   "idee": "Nos mérites viennent de la charité du Christ en nous ; nos propres justices ont des taches.",
+   "apres": "Même les “bonnes actions” du peuple paraissent souillées devant Dieu : l’homme n’a rien qui le rende juste par lui-même. L’Église situe la source des œuvres bonnes : « La charité du Christ est en nous la source de tous nos mérites devant Dieu » (Catéchisme, n° 2011). Le Catéchisme cite ensuite sainte Thérèse de Lisieux : « Toutes nos justices ont des taches à vos yeux », et elle voulait se revêtir de la propre justice de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 2011 vérifié (« La charité du Christ est en nous la source de tous nos mérites devant Dieu », « Toutes nos justices ont des taches à vos yeux », « me revêtir de votre propre Justice », rendu en paraphrase)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "65:1",
+   "action": "reecrire",
+   "idee": "Dieu se laisse trouver par ceux qui ne le cherchaient pas : l’initiative est toujours la sienne.",
+   "apres": "Dieu se laisse trouver par ceux qui ne le cherchaient pas, et il dit “Me voici !” à une nation qui ne l’invoquait pas. Saint Paul applique ce verset aux païens qui ont accueilli l’Évangile (Romains 10:20). L’initiative vient de Dieu. Le Catéchisme le dit de toute prière : « Cette démarche d’amour du Dieu fidèle est toujours première », même quand l’homme oublie son Créateur ou se cache loin de sa face (n° 2567).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8V.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 2567 vérifié mot pour mot ; Romains 10:20 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "65:2",
+   "action": "reecrire",
+   "idee": "Les mains tendues de Dieu vers un peuple rebelle annoncent les bras du Christ étendus sur la croix.",
+   "apres": "Tout le jour, Dieu tend les mains vers un peuple qui lui résiste. Saint Paul cite ce verset à propos d’Israël (Romains 10:21). Saint Justin, au IIe siècle, y lit la croix : Jésus a étendu les mains quand il fut crucifié, au milieu de ceux qui le contredisaient (Première Apologie, 35). Sur la croix, Dieu tend encore les bras à ceux qui le refusent.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0126.htm",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Justin, Première Apologie 35, vérifié sur newadvent (Is 65, 2 ; Jésus étend les mains, crucifié par ceux qui le contredisaient)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "65:17",
+   "action": "reecrire",
+   "idee": "Dieu fera toutes choses nouvelles : l’univers lui-même sera transformé.",
+   "apres": "Dieu annonce une création nouvelle, où l’on n’entendra plus “le bruit des pleurs” (Isaïe 65:19). Saint Pierre reprend la promesse : “nous attendons des cieux nouveaux et une terre nouvelle, où la justice habite” (2 Pierre 3:13). Le Catéchisme enseigne qu’à la fin des temps le Royaume de Dieu arrivera à sa plénitude, et que « l’univers visible est donc destiné, lui aussi, à être transformé » (n° 1047). Le chrétien espère donc aussi pour le monde.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2L.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1047 vérifié (seule la majuscule initiale diffère, la citation étant prise dans la phrase) ; 2 Pierre 3:13 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "65:24",
+   "action": "reecrire",
+   "idee": "Dieu nous devance dans la prière : prier, c’est rencontrer celui qui nous attendait déjà.",
+   "apres": "Dieu exauce avant même qu’on l’appelle. Jésus le dit : “votre Père sait ce dont vous avez besoin, avant même que vous le lui demandiez” (Matthieu 6:8). Prier revient alors à se tourner vers celui qui attendait déjà. Le Catéchisme le dit ainsi : « La prière, que nous le sachions ou non, est la rencontre de la soif de Dieu et de la nôtre » (n° 2560).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 2560 vérifié mot pour mot ; Matthieu 6:8 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "66:1",
+   "action": "reecrire",
+   "idee": "Aucune maison ne contient Dieu : le culte de la Nouvelle Alliance n’est lié à aucun lieu exclusif.",
+   "apres": "Le ciel est le trône de Dieu, et aucune maison bâtie par l’homme ne peut le contenir. Étienne cite ce verset devant le Sanhédrin : “le Très-Haut n’habite pas dans des demeures faites de main d’homme” (Actes 7:48-49). Le Catéchisme en tire la règle du culte chrétien : il n’est « pas lié à un lieu exclusif » (n° 1179), et dans l’église, ce qui compte d’abord, ce sont les fidèles rassemblés, les « pierres vivantes ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P35.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "bonne",
+   "remarque": "N° 1179 vérifié (« pas lié à un lieu exclusif », « pierres vivantes ») ; Actes 7:48-49 conforme."
+  },
+  {
+   "livre": "isaie",
+   "ref": "66:7",
+   "action": "reecrire",
+   "idee": "Marie est restée vierge même dans l’enfantement de son Fils.",
+   "apres": "Sion enfante avant d’être en travail : le peuple renaît d’un coup, comme par miracle. Saint Jean Damascène, au VIIIe siècle, applique ce verset à la naissance de Jésus : aucun plaisir ne l’avait précédée, aucune douleur ne l’a suivie (Exposé de la foi orthodoxe, IV, 14). L’Église confesse « la virginité réelle et perpétuelle de Marie », gardée « même dans l’enfantement du Fils de Dieu fait homme » (Catéchisme, n° 499).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/33044.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Jean Damascène, Exposé de la foi orthodoxe IV, 14, vérifié sur newadvent ; n° 499 vérifié mot pour mot."
+  },
+  {
+   "livre": "isaie",
+   "ref": "66:13",
+   "action": "reecrire",
+   "idee": "Dieu console ses enfants par la Jérusalem nouvelle, l’Église, qui est leur mère.",
+   "apres": "Dieu console comme une mère, et sa consolation se reçoit “dans Jérusalem”, la ville qui nourrit ses enfants de “sa mamelle qui console” (Isaïe 66:11). L’Église est mère de cette façon : c’est en elle que les croyants reçoivent la foi et la vie nouvelle. Le Catéchisme reprend le mot de saint Cyprien : « Nul ne peut avoir Dieu pour Père qui n’a pas l’Église pour mère » (n° 181).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P13.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P10.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La phrase « Nous croyons l’Église comme la mère de notre nouvelle naissance » était donnée comme parole du Catéchisme ; le n° 169 la cite de Fauste de Riez. Elle est retirée pour garder un seul appui, la parole de saint Cyprien (n° 181, vérifiée mot pour mot)."
+  },
+  {
+   "livre": "isaie",
+   "ref": "66:21",
+   "action": "reecrire",
+   "idee": "Le sacerdoce de la Nouvelle Alliance vient du Christ, prêtre selon l’ordre de Melchisédek : il s’ouvre aux hommes de tous les peuples.",
+   "apres": "Dieu prendra des prêtres parmi les nations ramenées à Jérusalem, alors que le sacerdoce était réservé aux fils de Lévi. Le Christ lui-même n’était pas de cette tribu (Hébreux 7:14) : il est “prêtre pour toujours selon l’ordre de Melchisédek” (Hébreux 7:17), et son sacerdoce ne passe plus par la naissance. Par le sacrement de l’ordre, il associe à ce sacerdoce des hommes de tous les peuples.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note empilait trois faits (Isaïe 66:20, Romains 15:16, Actes 14:23) sans nommer de point de foi. Elle dit maintenant pourquoi des païens peuvent devenir prêtres : le sacerdoce de la Nouvelle Alliance vient du Christ, prêtre selon l’ordre de Melchisédek et non de Lévi, qui y fait participer par le sacrement de l’ordre."
+  },
+  {
+   "livre": "isaie",
+   "ref": "66:24",
+   "action": "reecrire",
+   "idee": "L’enfer est la séparation éternelle de Dieu choisie librement ; Dieu n’y destine personne.",
+   "apres": "Le livre s’achève sur le sort de ceux qui se sont révoltés contre Dieu. Jésus reprend ces mots pour parler de la géhenne, “là où leur ver ne meurt pas et où le feu ne s’éteint pas” (Marc 9:48). L’Église enseigne que l’enfer est l’état de celui qui reste séparé de Dieu pour toujours par son propre choix libre (Catéchisme, n° 1033), et que « Dieu ne prédestine personne à aller en enfer » (n° 1037).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM",
+    "contenu/bible.json (Chérubin, vérification locale)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Bonne note (n° 1033 en paraphrase, n° 1037 vérifié mot pour mot) ; raccourcie de 87 mots en retirant la citation du verset lui-même, que le lecteur vient de lire."
+  }
+ ]
+}

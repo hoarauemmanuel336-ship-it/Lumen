@@ -1,0 +1,959 @@
+{
+ "unite": 3,
+ "decisions": [
+  {
+   "livre": "levitique",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "Par l’imposition de la main, l’offrant s’unit à la victime agréée à sa place ; le sacrifice unique du Christ accomplit et dépasse ces sacrifices.",
+   "apres": "“Il posera la main” traduit l’hébreu *samakh*, « appuyer », « s’appuyer sur » : celui qui offre pèse de sa main sur la bête et s’unit à elle, si bien que l’holocauste sera “agréé en sa faveur”. La victime tient sa place devant Dieu. Le Christ a pris cette place pour tous, et le Catéchisme dit de son sacrifice qu’il « est unique, il achève et dépasse tous les sacrifices » (n° 614).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/5564.htm (samak, Lv 1:4)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 614 (__P1L)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "L’« odeur apaisante » de l’holocauste, don total, est reprise par Paul pour l’offrande du Christ sur la croix.",
+   "apres": "Le Lévitique dit de l’holocauste, la bête brûlée tout entière, qu’il est “une odeur apaisante pour le Seigneur”. La Septante, ancienne traduction grecque, rend ces mots par *osmē euōdias*, « odeur de bonne senteur ». Paul les reprend pour la croix : le Christ “s’est livré lui-même pour nous, en offrande et sacrifice, un parfum qui plaît à Dieu” (Éphésiens 5:2). Le don entier de l’holocauste annonçait celui du Fils.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/strongs/greek/2175.htm (euōdia : Lv 1:9 LXX, Ep 5:2)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "La part de « mémorial » monte vers Dieu ; l’Écriture applique ce mot à la prière et à l’aumône, qui deviennent une offrande.",
+   "apres": "La “part de mémorial”, en hébreu *azkarah*, vient du verbe *zakar*, « se souvenir » : la poignée brûlée sur l’autel monte vers Dieu comme un rappel de celui qui l’offre. La Septante la nomme *mnēmosynon*. L’ange reprend ce mot pour Corneille, officier romain qui n’était pas juif : “Tes prières et tes aumônes sont montées en mémorial devant Dieu” (Actes 10:4). La prière et l’aumône deviennent à leur tour une offrande que Dieu reçoit.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/234.htm (azkarah)",
+    "sacred-texts.com/bib/sep/lev002.htm (Lv 2:2 LXX μνημόσυνον)",
+    "biblehub.com/interlinear/acts/10-4.htm (εἰς μνημόσυνον)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "2:11",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le levain comme image du mal est porté par la note de Lévitique 23:6 (1 Corinthiens 5:7-8) ; la note actuelle porte sur une discipline liturgique (pain azyme ou levé), sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "2:13",
+   "action": "reecrire",
+   "idee": "Le sel de l’offrande dit une Alliance qui ne se corrompt pas, que le disciple est appelé à garder vivante.",
+   "apres": "Le sel garde les aliments de la corruption, et il entre dans toute offrande comme “le sel de l’Alliance”. La Loi parle ailleurs d’une “Alliance de sel, perpétuelle, devant le Seigneur” (Nombres 18:19) : un engagement de Dieu qui ne se gâte pas. Jésus reprend l’image pour ses disciples : “Vous êtes le sel de la terre” (Matthieu 5:13). Celui qui appartient à l’Alliance nouvelle en porte la fidélité dans le monde.",
+   "raison": "",
+   "sources": [
+    "Texte de Nombres 18:19 et Matthieu 5:13 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Le sacrifice de paix est un sacrifice qui se mange en communion ; Paul s’en sert pour expliquer l’Eucharistie, sacrifice et repas.",
+   "apres": "Le “sacrifice de paix”, en hébreu *shelamim*, vient d’une racine qui dit ce qui est complet. C’est un sacrifice qui se mange : Dieu reçoit la graisse, le prêtre sa part, et celui qui offre mange le reste avec les siens. Paul s’en sert pour parler de l’Eucharistie : “ceux qui mangent les victimes ne sont-ils pas en communion avec l’autel ?” (1 Corinthiens 10:18). La messe est de même sacrifice et repas de communion au Corps et au Sang du Seigneur (Catéchisme, n° 1382).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/8002.htm (shelem, de shalam « être complet »)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1382 (__P3X)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "3:16",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Idée générale (donner à Dieu le meilleur) qui conviendrait sous de nombreux versets ; aucun point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "3:17",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’interdit du sang et son sens sont portés par la note de Lévitique 17:11 ; la note actuelle s’appuie sur un fait non vérifié (concile de Florence).",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "Même la faute commise sans le savoir demande purification, et l’ignorance involontaire diminue la responsabilité.",
+   "apres": "“Par inadvertance” traduit l’hébreu *shegagah*, la faute commise par erreur, sans le vouloir. La Loi prévoit pourtant un sacrifice pour elle : même ignorée, la faute reste un désordre qui demande à être purifié. Le psalmiste prie dans ce sens : “Qui aperçoit ses propres erreurs ? Purifie-moi de celles qui m’échappent” (Psaumes 19:13). L’Église en tient compte pour juger la faute : « L’ignorance involontaire peut diminuer sinon excuser l’imputabilité d’une faute grave » (Catéchisme, n° 1860).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/7684.htm (shegagah, Lv 4:2)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1860 (__P66)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "4:3",
+   "action": "reecrire",
+   "idee": "Le péché du prêtre de l’ancienne loi pesait sur le peuple ; dans l’Alliance nouvelle, le Christ agit par ses ministres et leur indignité ne l’empêche pas d’agir.",
+   "apres": "Le péché du prêtre consacré rend “le peuple coupable” : sous l’Ancienne Alliance, la faute de celui qui offre pèse sur ceux pour qui il offre. Dans l’Alliance nouvelle, c’est le Christ qui agit et sauve par le prêtre. Le Catéchisme en tire une assurance pour les fidèles : puisque le Christ opère le salut à travers le ministre ordonné, « l’indignité de celui-ci n’empêche pas le Christ d’agir » (n° 1584).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1584 (__P4S)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "Le sacrifice pour le péché brûlé hors du camp annonce la Passion du Christ hors de la ville, que le disciple rejoint.",
+   "apres": "Le taureau offert pour le péché du prêtre est brûlé tout entier hors du camp. La lettre aux Hébreux y voit l’annonce de la Passion : “Jésus, lui aussi, pour sanctifier le peuple par son propre sang, a souffert hors de la porte” (Hébreux 13:12). Crucifié hors de Jérusalem, le Christ a porté le rejet jusqu’au bout, et le disciple est appelé à le rejoindre là : “Sortons donc vers lui, hors du camp, en portant son humiliation” (Hébreux 13:13).",
+   "raison": "",
+   "sources": [
+    "Texte d’Hébreux 13:11-13 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "4:20",
+   "action": "reecrire",
+   "idee": "Le prêtre accomplit le rite, mais c’est Dieu qui pardonne ; l’absolution garde cet ordre, Dieu pardonnant par le ministère de l’Église.",
+   "apres": "Le prêtre accomplit le rite, mais le verbe final est au passif : “il leur sera pardonné”, et c’est Dieu qui pardonne. La lettre aux Hébreux ajoute que “le sang des taureaux et des boucs” ne pouvait enlever les péchés (Hébreux 10:4) : ces sacrifices attendaient celui du Christ. L’absolution garde cet ordre : Dieu, qui a réconcilié le monde par la Pâque de son Fils, donne le pardon « par le ministère de l’Église » (Catéchisme, n° 1449).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1449 (__P47)",
+    "Texte d’Hébreux 10:4 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "5:5",
+   "action": "reecrire",
+   "idee": "Le pardon passe par l’aveu de la faute, que l’Église garde dans la confession sacramentelle.",
+   "apres": "Le coupable “confessera le péché qu’il a commis” : avant le sacrifice vient l’aveu, de sa propre bouche. Saint Jean garde cet ordre pour les chrétiens : “Si nous confessons nos péchés, lui, fidèle et juste, nous pardonne nos péchés et nous purifie de toute injustice” (1 Jean 1:9). L’Église le vit dans le sacrement de pénitence. Le Catéchisme note que l’aveu des péchés, même d’un point de vue simplement humain, libère celui qui le fait et facilite sa réconciliation avec les autres (n° 1455).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1455 (__P48)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "5:24",
+   "action": "reecrire",
+   "idee": "Le pardon demande de réparer le tort fait au prochain, en restituant ce qui a été pris.",
+   "apres": "Rendre ce qui a été pris, avec un cinquième en plus, fait partie du pardon. Zachée, quand Jésus vient chez lui, va plus loin encore : “si j’ai extorqué quelque chose à quelqu’un, je lui rends quatre fois plus” (Luc 19:8). L’Église en fait une exigence de justice : « la réparation de l’injustice commise exige la restitution du bien dérobé » (Catéchisme, n° 2412). Le pécheur pardonné doit encore réparer, autant qu’il le peut, le tort fait au prochain (n° 1459).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2412 (__P86)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1459 (__P48)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "6:6",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Image générale (prière continuelle) sans point de foi propre au verset ; la présence continuelle devant Dieu est portée par la note de Lévitique 24:2.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "6:13",
+   "action": "reecrire",
+   "idee": "L’offrande du matin et du soir se prolonge dans la Liturgie des Heures, dont les laudes et les vêpres sont les deux pôles.",
+   "apres": "L’offrande d’Aaron se partage entre le matin et le soir. Le psalmiste en fait une prière : “Que ma prière monte devant toi comme l’encens, mes mains levées, comme l’offrande du soir !” (Psaumes 141:2). L’Église garde ce rythme dans la Liturgie des Heures : pour le concile Vatican II, les laudes du matin et les vêpres du soir sont « les deux pôles de l’office quotidien » (Sacrosanctum Concilium, n° 89).",
+   "raison": "",
+   "sources": [
+    "Sacrosanctum Concilium 89 a, traduction française (laici.op.org, PDF)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "7:12",
+   "action": "reecrire",
+   "idee": "Le sacrifice d’action de grâce (todah) annonce l’Eucharistie, sacrifice d’action de grâce au Père.",
+   "apres": "L’“action de grâce” se dit en hébreu *todah*, du verbe *yadah*, « rendre grâce », « louer » : c’est le sacrifice offert pour remercier Dieu, et il s’accompagne de pains. La lettre aux Hébreux invite à offrir “sans cesse à Dieu un sacrifice de louange” (Hébreux 13:15). Le nom même d’Eucharistie signifie d’abord action de grâce, et le Catéchisme la nomme « un sacrifice d’action de grâce au Père » (n° 1360).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/8426.htm (todah, Lv 7:12)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1360 (__P3W)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "7:20",
+   "action": "reecrire",
+   "idee": "Manger le sacrifice en état d’impureté exclut ; de même, celui qui a conscience d’un péché grave se confesse avant de communier.",
+   "apres": "Manger la viande du sacrifice de paix en état d’impureté retranche du peuple. Paul applique la même exigence à l’Eucharistie : “celui qui mangera le pain ou boira la coupe du Seigneur indignement sera coupable envers le corps et le sang du Seigneur” (1 Corinthiens 11:27). L’Église en tire une règle précise : « Celui qui est conscient d’un péché grave doit recevoir le sacrement de la Réconciliation avant d’accéder à la communion » (Catéchisme, n° 1385).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1385 (__P3X)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "8:12",
+   "action": "reecrire",
+   "idee": "L’onction d’Aaron fait de lui un « oint » : Jésus est le Christ, l’Oint par excellence, prêtre consacré par l’Esprit.",
+   "apres": "Moïse verse l’huile sur la tête d’Aaron : le verbe hébreu est *mashaḥ*, « oindre », et l’oint se dit *mashiaḥ*, le Messie. Le Catéchisme rappelle que « Christ » traduit ce mot en grec, et qu’en Israël on oignait ceux que Dieu chargeait d’une mission : rois, prêtres et parfois prophètes (n° 436). Jésus accomplit ces trois missions. Pierre dit de lui que “Dieu a donné l’onction de l’Esprit Saint et de la puissance à Jésus de Nazareth” (Actes 10:38).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/4886.htm (mashach, Lv 8:12)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 436 (__P1F)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "9:1",
+   "action": "reecrire",
+   "idee": "Le huitième jour, après la semaine de consécration, la gloire de Dieu apparaît : c’est le jour de la Résurrection, qui commence la création nouvelle.",
+   "apres": "Aaron et ses fils ont été consacrés pendant sept jours ; le huitième jour, ils offrent leur premier sacrifice et “la gloire du Seigneur apparut à tout le peuple” (Lévitique 9:23). Le huitième jour, qui suit la semaine accomplie, est aussi celui où le Christ ressuscite. Le Catéchisme en donne le sens : « Le septième jour achève la première création. Le huitième jour commence la nouvelle création » (n° 349).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 349 (__P1B)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "9:7",
+   "action": "reecrire",
+   "idee": "Le grand prêtre de l’ancienne loi offre d’abord pour ses propres péchés ; le Christ, sans péché, s’offre une fois pour toutes pour les autres.",
+   "apres": "Aaron doit offrir “pour toi” avant d’offrir “pour le peuple” : le grand prêtre est un pécheur parmi ceux qu’il représente. La lettre aux Hébreux marque la différence avec le Christ : “Il n’a pas besoin, comme les grands prêtres, d’offrir chaque jour des sacrifices, d’abord pour ses propres péchés, puis pour ceux du peuple ; cela, il l’a fait une fois pour toutes en s’offrant lui-même” (Hébreux 7:27). Sans péché, il peut se donner tout entier pour les autres.",
+   "raison": "",
+   "sources": [
+    "Texte d’Hébreux 7:27 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "9:22",
+   "action": "reecrire",
+   "idee": "Le grand prêtre bénit le peuple après le sacrifice ; le Christ ressuscité, grand prêtre, bénit les siens en montant au ciel.",
+   "apres": "Le sacrifice achevé, Aaron lève les mains et bénit le peuple. Luc termine son Évangile sur le même geste : le Christ ressuscité emmène ses disciples vers Béthanie, “et, levant les mains, il les bénit”, puis, “tandis qu’il les bénissait, il se sépara d’eux et fut emporté au ciel” (Luc 24:50-51). Son sacrifice offert, le grand prêtre de l’Alliance nouvelle bénit les siens et entre auprès du Père en les bénissant encore.",
+   "raison": "",
+   "sources": [
+    "Texte de Luc 24:50-51 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "9:24",
+   "action": "reecrire",
+   "idee": "Devant Dieu qui accepte l’offrande, le peuple se prosterne avec joie : c’est l’adoration, attitude première de la créature.",
+   "apres": "Le feu sorti “de devant le Seigneur” montre que Dieu accepte l’offrande. Le peuple répond par deux gestes à la fois : il crie de joie et tombe face contre terre. C’est l’adoration, « la première attitude de l’homme qui se reconnaît créature devant son Créateur » (Catéchisme, n° 2628). La scène se répète à la dédicace du Temple : le feu descend, et le peuple se prosterne en chantant “Car il est bon, car son amour fidèle est éternel !” (2 Chroniques 7:3).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2628 (__P91)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "10:1",
+   "action": "reecrire",
+   "idee": "Le culte se reçoit de Dieu : nul ne peut changer de son propre chef la liturgie de l’Église.",
+   "apres": "Le “feu profane” est en hébreu *esh zarah*, un « feu étranger » : Nadab et Abihou s’approchent de Dieu avec un feu de leur choix, “qu’il ne leur avait pas commandé”. Dieu répond : “En ceux qui m’approchent, je montrerai ma sainteté” (Lévitique 10:3). Le culte se reçoit de lui. C’est pourquoi le concile Vatican II enseigne que nul, « même prêtre, ne peut, de son propre chef, ajouter, enlever ou changer » quoi que ce soit dans la liturgie (Sacrosanctum Concilium, n° 22).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/text/leviticus/10-1.htm (esh zarah, Strong 2114)",
+    "Sacrosanctum Concilium 22, traduction française (laici.op.org, PDF)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "11:2",
+   "action": "reecrire",
+   "idee": "Les lois alimentaires avaient un rôle pédagogique ; Jésus déclare purs tous les aliments et montre que l’impureté vient du cœur.",
+   "apres": "Ces lois distinguent les animaux purs, qu’Israël peut manger, et les impurs. Jésus en donne le but : “rien de ce qui entre du dehors dans l’homme ne peut le rendre impur”, et Marc conclut : “Ainsi il déclarait purs tous les aliments” (Marc 7:18-19). Le Catéchisme voit là Jésus révélant le sens pédagogique de la Loi sur la pureté des aliments : ce qui rend l’homme impur sort de son cœur (n° 582).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 582 (__P1K)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "11:44",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’appel « Soyez saints, car je suis saint » revient en Lévitique 19:2, où il ouvre la loi de sainteté et porte la note ; deux notes sur la même parole feraient doublon.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "12:2",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le verset décrit une impureté rituelle sans point de foi propre ; la note actuelle écarte une idée reçue plus qu’elle n’enseigne. L’accomplissement de cette loi par Marie est porté par 12:8.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "12:3",
+   "action": "reecrire",
+   "idee": "La circoncision reçue par Jésus le huitième jour annonce le baptême, « circoncision du Christ ».",
+   "apres": "Jésus a reçu ce signe : “Le huitième jour, quand arriva le temps de circoncire l’enfant, on lui donna le nom de Jésus” (Luc 2:21). Le Catéchisme voit dans sa circoncision son entrée dans le peuple de l’Alliance et sa soumission à la Loi, et une figure du baptême (n° 527). Paul nomme ce baptême “la circoncision du Christ” (Colossiens 2:11) : les baptisés y sont “ensevelis avec lui” (Colossiens 2:12).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 527 (__P1I)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "12:8",
+   "action": "reecrire",
+   "idee": "Marie et Joseph accomplissent cette loi avec l’offrande des pauvres : le Fils de Dieu s’est fait pauvre pour nous.",
+   "apres": "Marie et Joseph ont accompli cette loi après la naissance de Jésus : ils vinrent offrir “une paire de tourterelles ou deux jeunes pigeons” (Luc 2:24), l’offrande prévue pour ceux qui n’avaient pas les moyens d’un agneau. Le Fils de Dieu est né dans une famille pauvre et présenté au Temple avec l’offrande des pauvres. Paul résume ce choix : “lui qui était riche, il s’est fait pauvre pour vous, afin de vous enrichir par sa pauvreté” (2 Corinthiens 8:9).",
+   "raison": "",
+   "sources": [
+    "Texte de Luc 2:22-24 et 2 Corinthiens 8:9 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "13:2",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note repose sur une lecture allégorique attribuée à Origène que je n’ai pas pu vérifier ; le sort du lépreux et sa guérison par le Christ sont portés par 13:46 et 14:2.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "13:46",
+   "action": "reecrire",
+   "idee": "Le lépreux tenu à l’écart est touché par Jésus, dont la compassion va jusqu’à s’identifier aux souffrants.",
+   "apres": "Le lépreux vit seul, hors du camp, et crie “Impur, impur !” à qui s’approche (Lévitique 13:45). Jésus fait le geste que la Loi interdisait : devant un lépreux, “saisi de compassion, Jésus étendit la main, le toucha” (Marc 1:41), et le malade fut purifié. Le contact qui aurait dû rendre Jésus impur guérit le lépreux. Le Catéchisme dit du Christ : « Sa compassion envers tous ceux qui souffrent va si loin qu’il s’identifie avec eux » (n° 1503).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1503 (__P4F)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "14:2",
+   "action": "reecrire",
+   "idee": "Le prêtre constate la guérison que seul Dieu donne ; les lépreux purifiés par Jésus sont un signe que le Messie est venu.",
+   "apres": "La Loi charge le prêtre de constater que le lépreux est guéri et de le rendre à la communauté : la guérison elle-même vient de Dieu. Jésus guérit, puis envoie le malade au prêtre : “va te montrer au prêtre, et présente pour ta purification l’offrande prescrite par Moïse : ce sera pour eux un témoignage” (Marc 1:44). Le prêtre devait constater ce que Dieu seul pouvait faire. Aux envoyés de Jean-Baptiste, Jésus donne ce signe de sa venue : “les lépreux sont purifiés” (Luc 7:22).",
+   "raison": "",
+   "sources": [
+    "Texte de Marc 1:40-44 et Luc 7:22 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "14:4",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La lecture des deux oiseaux comme figure de la mort et de la résurrection du Christ n’a pas pu être vérifiée chez un Père précis ; sans elle, le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "14:21",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Idée générale (amour des pauvres) qui conviendrait sous de nombreux versets ; l’offrande des pauvres accomplie par la Sainte Famille est portée par 12:8.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "15:18",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le verset décrit une impureté rituelle ; la note se borne à écarter une idée fausse, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "15:25",
+   "action": "reecrire",
+   "idee": "La femme que la Loi tenait pour impure est guérie en touchant Jésus, dont sort une force ; les sacrements sont ces forces qui sortent du Corps du Christ.",
+   "apres": "Cette loi tenait pour impure, tant que durait son mal, la femme qui perdait du sang. Une femme dans ce cas depuis douze ans touche le manteau de Jésus : son contact, au lieu de le rendre impur, la guérit, et “Jésus, se rendant compte qu’une force était sortie de lui”, se retourne vers elle (Marc 5:30). Le Catéchisme reprend ce mot pour les sacrements, « forces qui sortent » du Corps du Christ (n° 1116) : par eux, sa force continue d’atteindre les hommes.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1116 (__P2V)",
+    "Texte de Marc 5:25-30 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "16:2",
+   "action": "reecrire",
+   "idee": "Le voile qui fermait l’accès au lieu très saint s’est déchiré : par le sang du Christ, le chemin vers Dieu est ouvert.",
+   "apres": "Le grand prêtre ne peut passer le voile qu’une fois par an, avec du sang, sous peine de mort. À la mort de Jésus, “le voile du sanctuaire se déchira en deux, de haut en bas” (Marc 15:38). Le chemin vers Dieu est ouvert : nous avons l’assurance “d’entrer dans le sanctuaire par le sang de Jésus, par ce chemin nouveau et vivant qu’il a inauguré pour nous à travers le voile” (Hébreux 10:19-20).",
+   "raison": "",
+   "sources": [
+    "Texte de Lévitique 16:34, Marc 15:38, Hébreux 10:19-20 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "16:8",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Note philologique (sens du nom d’Azazel) sans point de foi ; l’idée du bouc qui emporte les fautes est portée par 16:21.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "16:14",
+   "action": "reecrire",
+   "idee": "Le propitiatoire aspergé de sang annonce le Christ, en qui Dieu réconcilie le monde avec lui par son sang.",
+   "apres": "Le propitiatoire est le couvercle d’or de l’arche, le lieu de la présence de Dieu ; le grand prêtre l’asperge de sang au jour des Expiations. La Septante le nomme *hilastērion*, et Paul applique ce mot à Jésus : “C’est lui que Dieu a présenté comme le propitiatoire, le lieu du pardon, par son sang” (Romains 3:25). Le Catéchisme en tire le sens : dans l’humanité du Christ, c’est Dieu qui réconciliait le monde avec lui (n° 433).",
+   "raison": "",
+   "sources": [
+    "blueletterbible.org/lexicon/g2435 (hilastērion : Lv 16:14 LXX, Rm 3:25)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 433 (__P1F)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "16:21",
+   "action": "reecrire",
+   "idee": "Le bouc qui « porte » les fautes du peuple annonce le Serviteur et l’Agneau de Dieu qui porte et enlève le péché du monde.",
+   "apres": "Aaron pose les mains sur le bouc et confesse sur lui les fautes du peuple ; puis “le bouc emportera sur lui toutes leurs fautes” (Lévitique 16:22). Le verbe hébreu *nasa*, « porter », « soulever », est celui qu’Isaïe emploie pour le Serviteur souffrant, qui “portait le péché des multitudes” (Isaïe 53:12). Jean-Baptiste montre celui qui accomplit cette figure : “Voici l’Agneau de Dieu, celui qui enlève le péché du monde” (Jean 1:29).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/5375.htm (nasa : Lv 16:22, Is 53:12)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "16:29",
+   "action": "reecrire",
+   "idee": "S’humilier au jour des Expiations, c’est jeûner : le jeûne dit avec le corps la conversion, et l’Église le garde parmi les formes de la pénitence.",
+   "apres": "Au jour des Expiations, la Loi ordonne : “vous vous humilierez”. Dans l’Écriture, s’humilier ainsi désigne le jeûne : “je m’humiliais par le jeûne”, dit le psalmiste (Psaumes 35:13). Le jeûne dit avec le corps le regret du péché et le retour vers Dieu. L’Église le garde dans la pénitence chrétienne : « L’Écriture et les Pères insistent surtout sur trois formes : le jeûne, la prière, l’aumône » (Catéchisme, n° 1434).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/inneiti_6031.htm (Ps 35:13)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1434 (__P46)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "17:11",
+   "action": "reecrire",
+   "idee": "La vie est dans le sang et appartient à Dieu ; le Christ donne à boire son sang, qui porte sa vie donnée pour le pardon.",
+   "apres": "La vie est dans le sang, et la vie appartient à Dieu : Israël ne mange pas le sang, et le sang versé sur l’autel fait l’expiation. Jésus, lui, donne son sang à boire : “Celui qui mâche ma chair et boit mon sang a la vie éternelle” (Jean 6:54). Ce qui était réservé à Dieu est offert aux croyants, car le sang du Christ porte sa vie, et cette vie a été donnée pour le pardon des péchés.",
+   "raison": "",
+   "sources": [
+    "Texte de Jean 6:53-56 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "18:5",
+   "action": "reecrire",
+   "idee": "La Loi promet la vie à qui l’accomplit, mais nul n’est justifié par elle : la Loi nouvelle est la grâce de l’Esprit donnée par la foi au Christ.",
+   "apres": "La Loi promet la vie à celui qui l’accomplit. Paul cite cette parole, “Celui qui mettra ces préceptes en pratique vivra par eux” (Galates 3:12), pour montrer que nul n’est justifié devant Dieu par la Loi, car “le juste vivra par la foi” (Galates 3:11). La vie promise est donnée par le Christ : « La Loi nouvelle est la grâce du Saint-Esprit donnée aux fidèles par la foi au Christ » (Catéchisme, n° 1966).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1966 (__P6Q)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "18:6",
+   "action": "reecrire",
+   "idee": "Les interdits de parenté relèvent de la loi morale que l’Église garde : elle définit l’inceste d’après ces versets et saint Paul.",
+   "apres": "Cette loi fixe les degrés de parenté où l’union est interdite. Ses règles touchent la loi morale, et elles valent pour les chrétiens : Paul condamne à Corinthe une union qu’elle interdit, “l’un de vous vit avec la femme de son père !” (1 Corinthiens 5:1 ; Lévitique 18:8). Le Catéchisme renvoie à ces deux passages pour définir l’inceste : « des relations intimes entre parents ou alliés, à un degré qui interdit entre eux le mariage » (n° 2388).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2388 (__P82)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "18:21",
+   "action": "reecrire",
+   "idee": "Tuer un enfant en sacrifice profane le nom de Dieu ; l’Église défend depuis le premier siècle la vie de l’enfant avant sa naissance.",
+   "apres": "Faire passer un enfant par le feu en l’honneur de Moloch, c’est le tuer en sacrifice à une idole, et Dieu dit que ce crime profane son nom. L’Église défend de même la vie de l’enfant avant sa naissance. La Didachè, écrit chrétien très ancien, ordonne déjà : « Tu ne tueras pas l’embryon par l’avortement et tu ne feras pas périr le nouveau-né » (Didachè, 2). Le Catéchisme rappelle que cet enseignement n’a pas changé depuis le premier siècle (n° 2271).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2271 (__P7U)",
+    "ccel.org, Didachè 2 (Lightfoot)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "18:22",
+   "action": "reecrire",
+   "idee": "L’Écriture juge les actes homosexuels gravement désordonnés ; l’Église garde ce jugement et demande d’accueillir les personnes avec respect.",
+   "apres": "La Loi qualifie cet acte d’“abomination”, et le Nouveau Testament garde ce jugement : Paul parle des hommes qui commettent “l’infamie d’homme à homme” (Romains 1:27). S’appuyant sur l’Écriture, la Tradition enseigne que « les actes d’homosexualité sont intrinsèquement désordonnés » (Catéchisme, n° 2357). Le Catéchisme parle aussi des personnes qui ont ces tendances : « Ils doivent être accueillis avec respect, compassion et délicatesse » (n° 2358).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2357-2358 (__P80)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:2",
+   "action": "reecrire",
+   "idee": "Dieu est saint, mis à part de tout mal, et appelle tout son peuple à lui ressembler dans toute sa conduite.",
+   "apres": "“Saint” traduit l’hébreu *qadosh*, « mis à part » : Dieu est saint, séparé de tout mal, et il appelle toute la communauté à lui ressembler. Ce chapitre montre ce que cela veut dire : respect des parents, part laissée au pauvre, salaire payé sans retard, amour du prochain. Pierre reprend la parole pour les chrétiens : “à l’image du Saint qui vous a appelés, soyez saints, vous aussi, dans toute votre conduite” (1 Pierre 1:15).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/6918.htm (qadosh, Lv 19:2)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:9",
+   "action": "reecrire",
+   "idee": "Ce qui reste du champ revient de droit au pauvre : ne pas partager ses biens avec lui, c’est le voler.",
+   "apres": "Le propriétaire laisse le bord de son champ et ce qui reste à glaner : la Loi le destine “au pauvre et à l’immigré” (Lévitique 19:10). Ce reste appartient de droit à celui qui manque de tout. L’Église le redit avec saint Jean Chrysostome : « Ne pas faire participer les pauvres à ses propres biens, c’est les voler et leur enlever la vie » (Catéchisme, n° 2446).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2446 (__P8A)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:12",
+   "action": "reecrire",
+   "idee": "Jurer faussement, c’est prendre Dieu pour garant d’un mensonge ; Jésus demande une parole vraie qui se passe de serment.",
+   "apres": "Jurer, c’est prendre Dieu pour garant de sa parole ; jurer faux, c’est le rendre garant d’un mensonge, et la Loi appelle cela profaner son nom. Le Catéchisme le redit : « Faire serment ou jurer, c’est prendre Dieu à témoin de ce que l’on affirme » (n° 2150). Jésus demande davantage, une parole qui n’a pas besoin de serment : “Quand vous dites oui, que ce soit oui ; quand vous dites non, que ce soit non” (Matthieu 5:37).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2150 (__P7E)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:13",
+   "action": "reecrire",
+   "idee": "Retenir le salaire de l’ouvrier est une injustice qui crie vers Dieu.",
+   "apres": "Le journalier vit de son salaire du jour : le garder jusqu’au matin, c’est le priver de quoi vivre. L’Écriture dit que cette injustice monte jusqu’à Dieu : “Voici qu’il crie, le salaire dont vous avez frustré les ouvriers” (Jacques 5:4). Le Catéchisme compte l’injustice envers le salarié parmi les péchés qui crient vers le ciel (n° 1867), et rappelle que « le juste salaire est le fruit légitime du travail » (n° 2434).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1867 (__P67)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2434 (__P88)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:14",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Interdit moral général (respect des faibles) sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:17",
+   "action": "reecrire",
+   "idee": "Ne pas haïr son frère, c’est aussi oser le reprendre : la correction fraternelle est une forme de l’amour.",
+   "apres": "La Loi lie deux commandements : ne pas haïr son frère dans son cœur, et le reprendre quand il fait le mal. Celui qui se tait laisse grandir la rancune et se charge de la faute de l’autre. Reprendre son frère est une forme de l’amour, et Jésus en donne la manière : “Si ton frère a commis un péché contre toi, va lui parler seul à seul et reprends-le. S’il t’écoute, tu as gagné ton frère” (Matthieu 18:15).",
+   "raison": "",
+   "sources": [
+    "Texte de Matthieu 18:15 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:18",
+   "action": "reecrire",
+   "idee": "Jésus fait de ce verset le second grand commandement et étend le « prochain » à tout homme dont on se fait proche.",
+   "apres": "La Loi commande d’aimer comme soi-même “les tiens”, les fils de son peuple. Jésus en fait le second des deux plus grands commandements (Marc 12:31). Quand un docteur de la Loi lui demande : “Et qui est mon prochain ?” (Luc 10:29), il répond par la parabole du Samaritain, où un étranger se fait proche du blessé, puis il conclut : “Va, et toi aussi, fais de même” (Luc 10:37). Pour le disciple, est prochain tout homme dont il se fait proche.",
+   "raison": "",
+   "sources": [
+    "Texte de Marc 12:31 et Luc 10:29-37 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:28",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Interdit d’un rite de deuil païen ; la note actuelle parle de l’espérance chrétienne devant la mort, idée qui n’est pas propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:31",
+   "action": "reecrire",
+   "idee": "Chercher l’avenir auprès des morts ou des devins détourne de Dieu ; l’Église rejette toute forme de divination.",
+   "apres": "Interroger les morts ou les devins, c’est chercher hors de Dieu la connaissance de l’avenir, et la Loi y voit une souillure. L’Église garde cet interdit : « Toutes les formes de divination sont à rejeter », dit le Catéchisme, qui nomme l’évocation des morts et les pratiques qui prétendent dévoiler l’avenir (n° 2116). L’avenir appartient à Dieu, et le croyant le remet à sa Providence.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2116 (__P79)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:32",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Commandement moral général (honorer les anciens) sans point de foi propre ; la note actuelle convient sous de nombreux versets.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:34",
+   "action": "reecrire",
+   "idee": "L’amour du prochain s’étend à l’immigré, au nom du salut reçu ; le Christ se reconnaît dans l’étranger accueilli.",
+   "apres": "La Loi étend à l’immigré l’amour dû au prochain : “tu l’aimeras comme toi-même”. Elle en donne le motif, la mémoire du salut : Israël a été immigré en Égypte, et Dieu l’en a fait sortir. Le Christ ajoute un motif plus fort, car il se reconnaît dans l’étranger : “j’étais un étranger, et vous m’avez accueilli” (Matthieu 25:35). Au jugement, l’accueil de l’étranger comptera parmi les actes faits au Christ lui-même.",
+   "raison": "",
+   "sources": [
+    "Texte de Matthieu 25:31-40 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "19:36",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Règle d’honnêteté commerciale sans point de foi propre ; la note actuelle convient sous de nombreux versets.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "20:2",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La condamnation des sacrifices d’enfants est portée par la note de 18:21 ; la note actuelle traite de la peine de mort, sujet qui n’est pas propre à ce verset.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "20:10",
+   "action": "reecrire",
+   "idee": "Devant la femme adultère que la Loi condamnait, Jésus pardonne et appelle à ne plus pécher.",
+   "apres": "Les scribes invoquent la Loi de Moïse contre une femme surprise en adultère : “dans la Loi, Moïse nous a ordonné de lapider ces femmes-là. Et toi, qu’en dis-tu ?” (Jean 8:5). Jésus ne nie pas la faute. Il renvoie chacun à son propre péché, puis il pardonne : “Moi non plus, je ne te condamne pas. Va, et désormais ne pèche plus” (Jean 8:11). La miséricorde du Christ rend la vie à la pécheresse et l’appelle à changer de vie.",
+   "raison": "",
+   "sources": [
+    "Texte de Jean 8:3-11 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "21:6",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Idée générale (sainteté des prêtres) ; la note actuelle juxtapose plusieurs faits sans idée propre au verset ; la perfection du grand prêtre est portée par 21:17.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "21:17",
+   "action": "reecrire",
+   "idee": "L’intégrité exigée du prêtre de l’ancienne loi annonce le Christ, grand prêtre saint et sans tache.",
+   "apres": "Le prêtre qui offre doit être sans défaut corporel, mais la Loi lui laisse sa part des choses saintes : “Il pourra manger le pain de son Dieu” (Lévitique 21:22). L’exigence porte sur le signe et ne juge pas la valeur de la personne. Elle annonce le seul prêtre parfait : “Tel est bien le grand prêtre qu’il nous fallait : saint, innocent, sans tache, séparé des pécheurs” (Hébreux 7:26). L’intégrité demandée au corps des fils d’Aaron, le Christ l’a dans toute sa personne.",
+   "raison": "",
+   "sources": [
+    "Texte de Lévitique 21:21-22 et Hébreux 7:26 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "22:10",
+   "action": "reecrire",
+   "idee": "Comme les offrandes saintes étaient réservées à la maison du prêtre, l’Eucharistie est réservée aux baptisés.",
+   "apres": "Les offrandes saintes se mangent seulement dans la maison du prêtre. L’Église a gardé une règle semblable pour l’Eucharistie. La Didachè, écrit chrétien très ancien, demande que nul n’en mange ni n’en boive s’il n’a été baptisé au nom du Seigneur (Didachè, 9), et saint Justin, au IIe siècle, la réserve à celui qui croit à l’enseignement de l’Église et a reçu le baptême (Première Apologie, 66). Pour communier au Corps du Christ, il faut d’abord lui appartenir par le baptême.",
+   "raison": "",
+   "sources": [
+    "ccel.org, Didachè 9 (Lightfoot)",
+    "logoslibrary.org, Justin, Première Apologie 66"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "22:20",
+   "action": "reecrire",
+   "idee": "L’offrande sans défaut annonce le Christ, agneau sans tache dont le sang nous rachète.",
+   "apres": "La bête offerte doit être sans défaut pour être agréée. Pierre reprend ces mots pour le prix de notre rachat : nous avons été rachetés “par un sang précieux, comme celui d’un agneau sans défaut et sans tache, le sang du Christ” (1 Pierre 1:19). Le Christ, sans péché, est la seule offrande parfaite, et c’est pourquoi son sacrifice est agréé pour tous.",
+   "raison": "",
+   "sources": [
+    "Texte de 1 Pierre 1:18-19 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "22:28",
+   "action": "reecrire",
+   "idee": "Même dans le culte, l’homme doit des égards à l’animal, créature de Dieu.",
+   "apres": "La Loi interdit d’immoler le même jour une bête et son petit, et laisse le nouveau-né sept jours auprès de sa mère (Lévitique 22:27). Même dans le culte, l’homme doit des égards à l’animal. Le Catéchisme le rappelle : « Les animaux sont des créatures de Dieu » (n° 2416), et « il est contraire à la dignité humaine de faire souffrir inutilement les animaux et de gaspiller leurs vies » (n° 2418).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2416, 2418 (__P86)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "22:32",
+   "action": "reecrire",
+   "idee": "Dieu veut que son nom soit reconnu saint : c’est la première demande du Notre Père.",
+   "apres": "Dieu veut être “reconnu saint” au milieu de son peuple, lui qui le sanctifie. Jésus met ce désir en tête de la prière qu’il enseigne : “Notre Père, qui es aux cieux, que ton nom soit sanctifié” (Matthieu 6:9). Le Catéchisme explique que « sanctifier » veut dire ici « reconnaître comme saint, traiter d’une manière sainte » (n° 2807). Le nom de Dieu est reconnu saint dans la prière, et par une vie droite qui le fait bénir (n° 2814).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2807, 2814 (__PA1)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "23:3",
+   "action": "reecrire",
+   "idee": "Le dimanche succède au sabbat et en accomplit la vérité spirituelle dans la Pâque du Christ.",
+   "apres": "Le septième jour est “le sabbat du Seigneur”, un temps qui lui appartient. Les chrétiens célèbrent le dimanche, jour de la Résurrection. Le Catéchisme précise le lien : le dimanche « se distingue expressément du Sabbat auquel il succède chronologiquement », et pourtant « il accomplit, dans la Pâque du Christ, la vérité spirituelle du sabbat juif » (n° 2175). Le repos donné à Dieu chaque semaine prend son sens plein le jour où le Christ est ressuscité.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2175 (__P7J)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "23:5",
+   "action": "reecrire",
+   "idee": "Jésus a donné à la Pâque juive son sens définitif en instituant l’Eucharistie pendant le repas pascal.",
+   "apres": "La Pâque fait mémoire de la nuit où Dieu a libéré Israël d’Égypte. Jésus a choisi ce repas pour donner l’Eucharistie : « En célébrant la dernière Cène avec ses apôtres au cours du repas pascal, Jésus a donné son sens définitif à la pâque juive » (Catéchisme, n° 1340). Son passage vers le Père, par sa mort et sa résurrection, est la Pâque nouvelle, que l’Église célèbre à chaque messe.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1340 (__P3U)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "23:6",
+   "action": "reecrire",
+   "idee": "Le pain sans levain devient pour le chrétien l’image d’une vie purifiée du mal par la Pâque du Christ.",
+   "apres": "Les pains sans levain rappellent le départ d’Égypte. Paul en fait une image de la vie chrétienne, où le vieux levain est le mal qui gagne toute la pâte : “Purifiez-vous du vieux levain pour être une pâte nouvelle, puisque vous êtes des pains sans levain. Car le Christ, notre Pâque, a été immolé” (1 Corinthiens 5:7). Racheté par cette Pâque, le baptisé vit “avec les pains sans levain de la droiture et de la vérité” (1 Corinthiens 5:8).",
+   "raison": "",
+   "sources": [
+    "Texte de 1 Corinthiens 5:6-8 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "23:11",
+   "action": "reecrire",
+   "idee": "La gerbe des prémices offerte le lendemain du sabbat annonce le Christ ressuscité, prémices et principe de notre résurrection.",
+   "apres": "La gerbe des prémices, la première de la moisson, est offerte “le lendemain du sabbat”. C’est le lendemain du sabbat, le premier jour de la semaine, que le Christ ressuscite, et Paul lui donne ce nom : “Le Christ est ressuscité des morts, prémices de ceux qui se sont endormis” (1 Corinthiens 15:20). La première gerbe annonçait toute la moisson ; le Christ ressuscité est « le principe de notre propre résurrection » (Catéchisme, n° 658).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 658 (__P1P)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "23:16",
+   "action": "reecrire",
+   "idee": "La fête des cinquante jours devient la Pentecôte, où la Pâque du Christ s’accomplit dans le don de l’Esprit.",
+   "apres": "Sept semaines après la gerbe des prémices, au cinquantième jour, Israël offre le grain de la nouvelle moisson. C’est “le jour de la Pentecôte” que l’Esprit Saint descend sur les apôtres (Actes 2:1). Le Catéchisme le relie à Pâques : « Le jour de la Pentecôte (au terme des sept semaines Pascales), la Pâque du Christ s’accomplit » dans l’effusion de l’Esprit Saint (n° 731).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 731 (__P1Y)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "23:34",
+   "action": "reecrire",
+   "idee": "À la fête des Tentes, Jésus promet l’eau vive de l’Esprit à ceux qui croient en lui.",
+   "apres": "C’est à la fête des Tentes que Jésus fait une promesse solennelle. Le dernier jour de la fête, il s’écrie : “Si quelqu’un a soif, qu’il vienne à moi, et qu’il boive” (Jean 7:37). L’évangéliste en donne le sens : “Il parlait de l’Esprit que devaient recevoir ceux qui croiraient en lui” (Jean 7:39). La fête qui rappelait la marche au désert devient l’annonce du don de l’Esprit Saint.",
+   "raison": "",
+   "sources": [
+    "Texte de Jean 7:2, 7:37-39 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "23:42",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La condition de pèlerin sur la terre est portée par la note de 25:23 ; la fête des Tentes est commentée en 23:34.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "24:2",
+   "action": "reecrire",
+   "idee": "La lampe qui brûle sans cesse devant Dieu se retrouve devant le tabernacle, pour signaler et honorer la présence du Christ.",
+   "apres": "Les lampes doivent brûler “sans cesse” devant le Seigneur, dans la tente où il habite au milieu de son peuple. L’Église garde ce signe devant le tabernacle, où l’Eucharistie est conservée : « une lampe spéciale sera constamment allumée » (Code de droit canonique, can. 940), pour signaler et honorer la présence du Christ. Sa petite flamme dit que le Seigneur demeure là, réellement présent.",
+   "raison": "",
+   "sources": [
+    "vatican.va, Code de droit canonique, can. 940"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "24:8",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La lecture eucharistique des pains de proposition n’a pas pu être vérifiée chez un auteur précis ; le rapprochement par les seuls mots « Alliance perpétuelle » reste trop lâche.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "24:16",
+   "action": "reecrire",
+   "idee": "Jésus est accusé de blasphème au nom de cette loi parce qu’il se dit Dieu, ce qu’il est vraiment.",
+   "apres": "Cette loi punit de lapidation le blasphème contre le Nom. Quand Jésus dit : “Le Père et moi, nous sommes un” (Jean 10:30), on veut le lapider pour cette raison : “Ce n’est pas pour une œuvre bonne que nous voulons te lapider, mais pour un blasphème : toi, un homme, tu te fais Dieu !” (Jean 10:33). Le grand prêtre le condamne de même : “Il a blasphémé !” (Matthieu 26:65). Jésus meurt pour s’être dit Fils de Dieu, ce qu’il est vraiment.",
+   "raison": "",
+   "sources": [
+    "Texte de Jean 10:30-33 et Matthieu 26:65-66 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "24:20",
+   "action": "reecrire",
+   "idee": "La loi du talion limite la vengeance ; Jésus demande de renoncer à rendre le mal pour le mal.",
+   "apres": "Cette règle limite la vengeance : la peine ne doit pas dépasser le tort subi. Jésus la cite, “Œil pour œil, dent pour dent” (Matthieu 5:38), pour aller plus loin : “Eh bien, moi, je vous dis de ne pas résister au méchant” (Matthieu 5:39). Le disciple renonce à rendre le mal pour le mal, et la justice de la Loi s’accomplit dans un amour qui va jusqu’à l’ennemi.",
+   "raison": "",
+   "sources": [
+    "Texte de Matthieu 5:38-44 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "25:2",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Idée générale (respect de la création) ; l’appartenance de la terre à Dieu est portée par la note de 25:23.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "25:10",
+   "action": "reecrire",
+   "idee": "La libération du jubilé (deror) est reprise par Isaïe et accomplie par Jésus, qui proclame l’année de grâce du Seigneur.",
+   "apres": "“La liberté” traduit l’hébreu *deror*, « libération » : au jubilé, chacun retrouve sa terre, et celui qui s’était vendu retrouve sa liberté. Isaïe emploie ce mot pour l’envoyé de Dieu, chargé d’“annoncer aux captifs la délivrance” (Isaïe 61:1). Dans la synagogue de Nazareth, Jésus lit ce passage, qui annonce “une année de grâce du Seigneur” (Luc 4:19), puis il dit : “Aujourd’hui s’est accompli ce passage de l’Écriture que vous venez d’entendre” (Luc 4:21).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/1865.htm (deror : Lv 25:10, Is 61:1)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "25:12",
+   "action": "reecrire",
+   "idee": "L’année sainte de l’Église s’accompagne de l’indulgence, qui remet la peine due aux péchés déjà pardonnés.",
+   "apres": "“Il sera saint pour vous” : l’année du jubilé est mise à part pour Dieu. L’Église appelle aussi jubilés ses années saintes, dont le pape Boniface VIII a proclamé la première en 1300. Elles s’accompagnent du don de l’indulgence, « la rémission devant Dieu de la peine temporelle due pour les péchés dont la faute est déjà effacée » (Catéchisme, n° 1471). Les suites du péché pardonné sont remises à leur tour.",
+   "raison": "",
+   "sources": [
+    "vaticannews.va, « Boniface VIII et l’idée du premier jubilé » (2024)",
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1471 (__P4B)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "25:23",
+   "action": "reecrire",
+   "idee": "La terre est à Dieu et l’homme n’y est qu’hôte : les croyants se savent étrangers et voyageurs en marche vers la patrie céleste.",
+   "apres": "“Le pays est à moi” : Israël n’est que l’hôte de Dieu sur sa terre, et c’est pourquoi elle ne se vend pas pour toujours. Les croyants ont appris à se dire “étrangers et voyageurs sur la terre” (Hébreux 11:13), en route vers “la patrie céleste” (Hébreux 11:16). Pierre s’adresse aux chrétiens comme à “des étrangers et des exilés” (1 Pierre 2:11). Le chrétien use des biens de ce monde en sachant que sa demeure définitive est auprès de Dieu.",
+   "raison": "",
+   "sources": [
+    "Texte d’Hébreux 11:13-16 et 1 Pierre 2:11 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "25:25",
+   "action": "reecrire",
+   "idee": "Le parent racheteur (go’el) annonce le Christ, qui s’est fait notre frère pour nous racheter.",
+   "apres": "Le parent qui rachète se dit en hébreu *go’el*, « racheteur » : quand un frère tombe dans la pauvreté, son plus proche parent le rachète. Job attend un tel racheteur : “je sais, moi, que mon Rédempteur est vivant” (Job 19:25). Le Christ s’est fait notre parent pour nous racheter : il a pris notre chair et notre sang, et il devait “devenir en tout semblable à ses frères” (Hébreux 2:17). Notre Rédempteur est aussi notre frère.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/1350.htm (ga’al, go’el : Lv 25:25, Jb 19:25)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "25:36",
+   "action": "reecrire",
+   "idee": "Prêter sans intérêt au frère pauvre, pour qu’il vive : Jésus étend ce don gratuit à tous.",
+   "apres": "Prêter sans intérêt au frère pauvre, c’est l’aider à vivre sans tirer profit de sa détresse : “afin que ton frère vive auprès de toi”. Le Catéchisme range cette interdiction du prêt à intérêt parmi les mesures par lesquelles la Loi voulait secourir les pauvres (n° 2449). Jésus étend ce don gratuit à tous : “prêtez sans rien espérer en retour. Alors votre récompense sera grande, et vous serez fils du Très-Haut” (Luc 6:35).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2449 (__P8A)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "25:44",
+   "action": "reecrire",
+   "idee": "La fraternité que la Loi réservait aux fils d’Israël, l’Évangile l’étend à tous ; l’Église condamne toute réduction de l’homme en marchandise.",
+   "apres": "La Loi tolère encore l’esclavage des étrangers, mais elle l’interdit entre fils d’Israël, parce qu’ils sont les serviteurs de Dieu, qu’il a fait sortir d’Égypte (Lévitique 25:42). L’Évangile étend cette fraternité : Paul renvoie l’esclave Onésime à son maître “non plus comme un esclave, mais bien mieux qu’un esclave : comme un frère bien-aimé” (Philémon 1:16). L’Église condamne tout ce qui conduit à acheter, vendre ou échanger des êtres humains comme des marchandises (Catéchisme, n° 2414).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2414 (__P86)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "26:1",
+   "action": "reecrire",
+   "idee": "L’interdit des idoles demeure, mais l’Église vénère les images saintes, car l’honneur rendu à l’image remonte à son modèle.",
+   "apres": "La Loi interdit de dresser une image pour se prosterner devant elle comme devant un dieu. L’Église vénère pourtant les icônes du Christ, de la Mère de Dieu, des anges et des saints : le concile de Nicée II, en 787, les a défendues en s’appuyant sur le mystère du Verbe incarné (Catéchisme, n° 2131). Elle n’adore pas l’image ; avec saint Basile, elle enseigne que « l’honneur rendu à une image remonte au modèle original » (n° 2132).",
+   "raison": "",
+   "sources": [
+    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 2131-2132 (__P7A)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "26:12",
+   "action": "reecrire",
+   "idee": "La promesse « je marcherai au milieu de vous » s’accomplit dans l’Église, temple du Dieu vivant.",
+   "apres": "“Je serai votre Dieu, et vous serez mon peuple” : c’est le cœur de l’Alliance. Paul cite cette promesse pour l’Église : “nous sommes, nous, le temple du Dieu vivant”, car Dieu a dit qu’il habiterait au milieu de son peuple et marcherait parmi lui (2 Corinthiens 6:16). Le Dieu qui marchait au milieu d’Israël habite désormais en ceux qui croient, devenus son temple.",
+   "raison": "",
+   "sources": [
+    "Texte de 2 Corinthiens 6:16 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "26:14",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note est surtout une précaution de lecture ; le retour à Dieu après le châtiment est porté par 26:41 et la fidélité de Dieu par 26:42.",
+   "sources": []
+  },
+  {
+   "livre": "levitique",
+   "ref": "26:41",
+   "action": "reecrire",
+   "idee": "Le cœur fermé à Dieu doit être circoncis ; Dieu lui-même opère cette conversion par l’Esprit.",
+   "apres": "Un “cœur incirconcis” est un cœur fermé, qui n’écoute pas Dieu. Le Deutéronome promet que Dieu lui-même l’ouvrira : “Le Seigneur, ton Dieu, circoncira ton cœur et le cœur de ta descendance, pour que tu aimes le Seigneur” (Deutéronome 30:6). Paul voit cette promesse accomplie par l’Esprit : “la circoncision, c’est celle du cœur, selon l’Esprit et non selon la lettre” (Romains 2:29). La conversion est d’abord l’œuvre de Dieu dans le cœur.",
+   "raison": "",
+   "sources": [
+    "Texte de Deutéronome 30:6 et Romains 2:29 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "levitique",
+   "ref": "26:42",
+   "action": "reecrire",
+   "idee": "Dieu se souvient de son Alliance malgré l’infidélité de son peuple ; la venue du Christ accomplit ce souvenir.",
+   "apres": "Après l’infidélité et l’exil, Dieu promet de se souvenir de l’Alliance faite aux pères. Zacharie, le père de Jean-Baptiste, chante l’accomplissement de cette parole : Dieu est venu “se souvenir de son Alliance sainte, du serment qu’il a fait à Abraham, notre père” (Luc 1:72-73). La venue du Christ montre que Dieu n’oublie pas ses promesses, même quand son peuple les a oubliées.",
+   "raison": "",
+   "sources": [
+    "Texte de Luc 1:68-73 (Chérubin)"
+   ]
+  }
+ ]
+}

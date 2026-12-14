@@ -1,0 +1,1020 @@
+{
+ "unite": 16,
+ "decisions": [
+  {
+   "livre": "psaumes",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Le Psautier s’ouvre sur une béatitude que saint Augustin applique d’abord au Christ, le juste que rien n’a détourné de Dieu.",
+   "apres": "Le livre des Psaumes s’ouvre sur une béatitude, comme le Sermon sur la montagne : “Heureux les pauvres de cœur” (Matthieu 5:3). Saint Augustin reconnaît dans cet homme heureux le Christ lui-même : il a traversé le chemin des pécheurs sans s’y laisser retenir et n’a cherché aucun royaume de la terre (Discours sur le Psaume 1). Le bonheur que promet le psaume se reçoit en marchant à sa suite.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1801001.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "Méditer la Loi, c’est la redire à mi-voix (hébreu hagah) jusqu’à la savoir par cœur ; la méditation est l’une des trois expressions majeures de la prière.",
+   "apres": "Le verbe “médite” traduit l’hébreu *hagah*, « murmurer », « dire à mi-voix ». Méditer, c’est redire la Loi à mi-voix, jour et nuit, jusqu’à la savoir par cœur, comme Dieu l’ordonne à Josué avec le même verbe : “Que ce livre de la Loi ne s’éloigne pas de ta bouche : médite-le jour et nuit” (Josué 1:8). L’Église compte la méditation parmi les trois expressions majeures de la prière, avec la prière vocale et l’oraison (Catéchisme, n° 2699).",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "L’Oint du psaume est le Messie, le Christ, et la ligue des puissants contre lui s’accomplit à la Passion de Jésus.",
+   "apres": "“Oint” traduit l’hébreu *mashiaḥ*, d’où vient le mot « Messie » ; traduit en grec, il a donné « Christ » (Catéchisme, n° 436). Persécutés, les apôtres relisent ce psaume dans leur prière et nomment ceux qui se sont ligués : “contre ton saint serviteur Jésus, que tu as consacré par l’onction, Hérode et Ponce Pilate avec les nations et les peuples d’Israël” (Actes 4:27). Le complot contre l’Oint, c’est la Passion du Christ.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/2-2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "2:7",
+   "action": "reecrire",
+   "idee": "Le Père engendre le Fils dans l’aujourd’hui de l’éternité, et la résurrection de Jésus manifeste qu’il est ce Fils.",
+   "apres": "Paul lit ce verset à la lumière de Pâques : Dieu a tenu sa promesse “en ressuscitant Jésus, comme il est écrit au deuxième psaume” (Actes 13:33). Saint Augustin y entend aussi la naissance éternelle du Fils. En Dieu, rien n’est passé ni à venir : cet “aujourd’hui” est le présent de l’éternité, où le Père engendre son Fils unique (Discours sur le Psaume 2). La résurrection révèle aux hommes ce que le Fils est depuis toujours.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1801002.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "3:6",
+   "action": "reecrire",
+   "idee": "Le Christ parle dans ce verset : il s’est endormi dans la mort et s’est réveillé à la résurrection, et ses membres peuvent le redire avec lui.",
+   "apres": "Saint Augustin entend ici la voix du Christ. “Je me couche et je m’endors” : c’est la mort, qu’il a acceptée de lui-même dans sa Passion. Puis “je me réveille, car le Seigneur me soutient” : c’est sa résurrection (Discours sur le Psaume 3). Augustin ajoute que l’Église et chaque croyant peuvent dire ces mots, comme membres unis à leur Tête. Le chrétien qui s’endort le soir les prie dans l’espérance de la résurrection.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1801003.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "3:8",
+   "action": "supprimer",
+   "idee": "La demande contre les ennemis se prie comme un combat contre le mal.",
+   "apres": "",
+   "raison": "L’idée (les ennemis des psaumes compris comme le mal et le péché) n’est pas propre à ce verset et revient sous de nombreux psaumes ; le Psaume 58:7 porte la question des psaumes d’imprécation.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "4:9",
+   "action": "reecrire",
+   "idee": "La vraie paix du soir est le repos en Dieu, qui ne change pas.",
+   "apres": "Saint Augustin raconte qu’en lisant ce psaume, il a poussé un grand cri à ces mots : “En paix”. Le repos dont parle le verset, il le trouve en Dieu, qui reste toujours le même et ne change pas : en lui est le repos qui fait oublier toute peine (Confessions, IX, 4). Le psalmiste dit “toi seul, Seigneur” : la sécurité de la nuit ne vient d’aucune autre source que Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/110109.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "5:4",
+   "action": "reecrire",
+   "idee": "Le croyant offre à Dieu le commencement du jour : il met en ordre sa prière devant lui et attend sa réponse.",
+   "apres": "Les mots “je me tourne vers toi” traduisent le verbe hébreu *‘arak*, « disposer », « mettre en ordre » : dès le matin, le psalmiste range sa prière devant Dieu, puis il attend sa réponse. Le premier moment du jour appartient à Dieu. L’Église garde cette prière de l’aube dans les Laudes, la prière du matin de la Liturgie des Heures, qui consacre à la louange le commencement de chaque journée.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/5-3.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "5:11",
+   "action": "supprimer",
+   "idee": "Les psaumes qui réclament le châtiment des ennemis restent Parole de Dieu.",
+   "apres": "",
+   "raison": "Même idée que la note du Psaume 58:7, qui la porte mieux puisque ce psaume entier est concerné ; ce verset n’a pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "6:3",
+   "action": "reecrire",
+   "idee": "Le pécheur est un malade que le Christ, médecin des âmes et des corps, vient guérir par les sacrements de guérison.",
+   "apres": "Le psalmiste parle comme un malade, “guéris-moi, Seigneur”, et la tradition a placé ce psaume en tête des sept psaumes de la pénitence, déjà nommés ainsi par Cassiodore au VIe siècle : la maladie y figure le péché. Le Catéchisme appelle le Christ « médecin de nos âmes et de nos corps » : il a voulu que son Église continue son œuvre de guérison par la Pénitence et l’onction des malades (n° 1421).",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Penitential_Psalms",
+    "https://www.vatican.va/archive/FRA0013/__P40.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "Le séjour des morts, privé de la vision de Dieu, a été visité par le Christ, qui y est descendu en Sauveur.",
+   "apres": "Le “séjour des morts” traduit le *Shéol* hébreu. Pour le psalmiste, on n’y loue plus Dieu, et le Catéchisme dit pourquoi : ceux qui s’y trouvent sont privés de la vision de Dieu (n° 633). L’Église confesse que le Christ y est descendu par son âme, en Sauveur, pour annoncer la bonne nouvelle aux morts et délivrer les justes qui l’attendaient (n° 632-633). Ce cri du psaume reçoit sa réponse à Pâques.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "7:10",
+   "action": "reecrire",
+   "idee": "Dieu seul sonde les reins et les cœurs, et le Christ ressuscité s’attribue ce pouvoir divin.",
+   "apres": "Les reins, dans la Bible, sont le siège des désirs cachés, et le cœur celui des pensées et des choix : Dieu seul voit l’homme jusque-là. Jérémie le fait dire au Seigneur : “je sonde les cœurs, j’éprouve les reins” (Jérémie 17:10). Dans l’Apocalypse, le Christ ressuscité prend ces mots pour lui : “je suis celui qui sonde les reins et les cœurs” (Apocalypse 2:23). Ce que l’Écriture réserve à Dieu, Jésus le dit de lui-même.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "8:3",
+   "action": "reecrire",
+   "idee": "Jésus accepte pour lui la louange que le psaume rend à Dieu, et Dieu se fait reconnaître par les petits.",
+   "apres": "Dans le Temple, les enfants acclament Jésus, et les grands prêtres s’en indignent. Jésus leur répond par ce verset : “Par la bouche des tout-petits et des nourrissons, tu t’es préparé une louange” (Matthieu 21:16). Le psaume parle de la louange que Dieu reçoit, et Jésus l’accepte pour lui-même. Il laisse ainsi entendre qui il est, et ce sont les petits qui l’ont reconnu les premiers.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "8:5",
+   "action": "reecrire",
+   "idee": "La grandeur promise à l’homme s’accomplit d’abord dans le Christ, le Fils de l’homme couronné de gloire après sa mort.",
+   "apres": "La lettre aux Hébreux cite ce verset et la suite du psaume, puis donne un nom à ce “fils de l’homme” : “celui qui a été fait de peu inférieur aux anges, Jésus, nous le voyons couronné de gloire et d’honneur parce qu’il a souffert la mort” (Hébreux 2:9). La question du psaume trouve sa réponse en lui. La gloire que Dieu destine à l’homme se réalise d’abord dans le Christ, et c’est par lui qu’elle rejoint chacun.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "9:19",
+   "action": "reecrire",
+   "idee": "Dieu prend la cause du pauvre, et l’Église en tire son amour de préférence pour ceux qu’accable la misère.",
+   "apres": "Le pauvre ne sera pas oublié “pour toujours” : Dieu prend sa cause, même quand il semble se taire. Le Christ s’est identifié aux plus petits, et l’Église en tire ce que le Catéchisme nomme « un amour de préférence » pour ceux qu’accable la misère : elle s’efforce de les soulager, de les défendre et de les libérer (n° 2448).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "10:1",
+   "action": "supprimer",
+   "idee": "La plainte adressée à Dieu reste une prière.",
+   "apres": "",
+   "raison": "L’idée de foi (la plainte est une prière) est portée par la note du Psaume 13:2 ; le reste de l’ancienne note (numérotation des psaumes) n’est pas un point de foi.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "11:7",
+   "action": "reecrire",
+   "idee": "Les justes verront Dieu face à face : c’est le bonheur du ciel.",
+   "apres": "La promesse “les hommes droits verront son visage” est la plus haute de la foi. Ceux qui meurent dans la grâce de Dieu et parfaitement purifiés vivent pour toujours avec le Christ et voient Dieu face à face, comme l’a défini le pape Benoît XII (Catéchisme, n° 1023). Le psaume lie cette vision à la droiture : le Dieu juste se laisse voir par les cœurs droits.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "12:7",
+   "action": "reecrire",
+   "idee": "La parole de Dieu est entièrement vraie, sans mélange, et l’on peut s’y fier quand la parole des hommes trompe.",
+   "apres": "L’argent passé sept fois au creuset ne garde aucune scorie, et le chiffre sept dit la plénitude. Ainsi des paroles du Seigneur : elles n’ont rien des “lèvres flatteuses” et du “cœur double” dont se plaint le psalmiste (Psaumes 12:3). Les Proverbes le redisent : “Toute parole de Dieu est éprouvée au feu” (Proverbes 30:5). Le croyant peut s’appuyer sur la parole de Dieu quand celle des hommes le trompe.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "13:2",
+   "action": "reecrire",
+   "idee": "La plainte adressée à Dieu est déjà une prière, et elle conduit à la confiance.",
+   "apres": "Quatre fois, le psalmiste crie “Jusqu’à quand ?”. Cette plainte est dans l’Écriture : Dieu lui-même met sur les lèvres de son peuple le cri de celui qui se croit oublié. Le croyant peut donc lui dire sa lassitude sans faire semblant, et ce cri est déjà une prière, puisqu’il s’adresse à lui. En quelques versets, le psaume passe à la confiance : “Moi, je compte sur ton amour fidèle” (Psaumes 13:6).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "14:1",
+   "action": "reecrire",
+   "idee": "Le refus de Dieu est lié à une vie corrompue ; l’athéisme volontaire est un péché contre la vertu de religion.",
+   "apres": "“L’insensé” traduit l’hébreu *nabal*, un mot où la sottise et la méchanceté se rejoignent. Le premier livre de Samuel joue sur ce nom : “il s’appelle Nabal, l’Insensé, et la sottise l’habite” (1 Samuel 25:25). Le psaume lie le refus de Dieu à une vie corrompue. Le Catéchisme le dit : « En tant qu’il rejette ou refuse l’existence de Dieu, l’athéisme est un péché contre la vertu de religion », même si la faute peut être fortement atténuée selon les intentions et les circonstances (n° 2125).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/14-1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "14:3",
+   "action": "reecrire",
+   "idee": "Nul n’est juste par lui-même, et le salut vient de la grâce du Christ, reçue comme un don.",
+   "apres": "Paul reprend ce verset pour montrer que personne n’est juste par lui-même : “Tous se sont détournés, tous ensemble pervertis” (Romains 3:12). Il conclut plus loin : “tous ont péché et sont privés de la gloire de Dieu, et ils sont justifiés gratuitement par sa grâce, en vertu de la rédemption accomplie dans le Christ Jésus” (Romains 3:23-24). Le constat sévère du psaume prépare à recevoir le salut comme un don.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "15:1",
+   "action": "reecrire",
+   "idee": "Pour entrer chez Dieu, il faut une vie droite : l’Église garde ce lien entre le culte et la conduite, jusque dans l’accès à la communion.",
+   "apres": "La “tente” est la demeure de Dieu au milieu de son peuple. Pour y être reçu, le psaume demande une vie droite : “Celui qui marche sans reproche et pratique la justice, qui dit la vérité du fond du cœur” (Psaumes 15:2). L’Église garde ce lien entre le culte et la conduite : celui qui a conscience d’un péché grave « doit recevoir le sacrement de la Réconciliation avant d’accéder à la communion » (Catéchisme, n° 1385).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "16:5",
+   "action": "reecrire",
+   "idee": "Dieu lui-même est la part d’héritage du croyant, comme il l’était pour les prêtres d’Israël.",
+   "apres": "La tribu de Lévi, celle des prêtres, n’a pas reçu de terre en Israël. Dieu dit à Aaron : “c’est moi qui suis ta part et ton héritage au milieu des fils d’Israël” (Nombres 18:20). Le psalmiste fait sienne la part des prêtres : sa richesse, c’est Dieu lui-même, et sa vie est entre ses mains. Le croyant qui a reçu Dieu pour héritage possède le seul bien qu’on ne peut lui enlever.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "16:10",
+   "action": "reecrire",
+   "idee": "Le verset annonce la résurrection du Christ, dont le corps n’a pas connu la corruption.",
+   "apres": "Le jour de la Pentecôte, Pierre cite ce verset et montre que David ne parlait pas de lui : “le patriarche David est mort, il a été enseveli, et son tombeau est encore aujourd’hui chez nous” (Actes 2:29). David annonçait le Christ : “sa chair n’a pas vu la corruption” (Actes 2:31). Le Catéchisme le reprend : la puissance divine a préservé de la corruption le corps du Christ déposé au tombeau (n° 627).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1M.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "17:15",
+   "action": "reecrire",
+   "idee": "Le réveil du juste annonce la résurrection, où il verra Dieu et se rassasiera de sa présence.",
+   "apres": "Le verbe hébreu du “réveil”, *quts*, est celui que le prophète Daniel emploie pour la résurrection : “beaucoup de ceux qui dorment dans la poussière de la terre se réveilleront, les uns pour la vie éternelle” (Daniel 12:2). Le juste espère, au-delà de la mort, voir le visage de Dieu et se rassasier de sa présence. L’Église confesse dans le Credo la résurrection de la chair : l’homme tout entier aura part à cette vision.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/17-15.htm",
+    "https://biblehub.com/interlinear/daniel/12-2.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "18:2",
+   "action": "reecrire",
+   "idee": "Le psalmiste aime Dieu avec le mot qui dit ailleurs la tendresse de Dieu, et répond ainsi au premier commandement.",
+   "apres": "“Je t’aime” traduit le verbe hébreu *raḥam*, parent de *reḥem*, le sein maternel. Ce verbe dit d’ordinaire la tendresse de Dieu pour son peuple ; sous cette forme et avec ce sens, « aimer », on ne le lit qu’ici. Le même chant, en 2 Samuel 22:2, commence sans cet aveu. Le psalmiste rend à Dieu la tendresse qu’il en reçoit, et il répond ainsi au premier commandement : “Tu aimeras le Seigneur, ton Dieu, de tout ton cœur” (Deutéronome 6:5).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/18-1.htm",
+    "https://biblehub.com/hebrew/7355.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "18:50",
+   "action": "reecrire",
+   "idee": "La louange du roi d’Israël parmi les nations annonce l’entrée des païens dans l’Alliance par le Christ.",
+   "apres": "Paul cite ce verset pour montrer que les nations païennes rendent gloire à Dieu pour sa miséricorde : “C’est pourquoi je te louerai parmi les nations, et je chanterai ton nom” (Romains 15:9). Dans la bouche du roi d’Israël, la louange monte déjà au milieu des peuples étrangers. Le Christ, fils de David, l’accomplit : par lui, les nations entrent dans l’Alliance et chantent le Dieu d’Israël.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "19:2",
+   "action": "reecrire",
+   "idee": "L’homme peut connaître Dieu à partir de la création, dont l’ordre et la beauté font reconnaître son auteur.",
+   "apres": "Les cieux parlent sans paroles. Paul en tire une doctrine : “depuis la création du monde, ses perfections invisibles, sa puissance éternelle et sa divinité, se laissent voir à l’intelligence à travers ses œuvres” (Romains 1:20). L’Église enseigne ainsi que l’homme peut connaître Dieu à partir du monde : le mouvement, l’ordre et la beauté des choses font reconnaître leur origine et leur fin (Catéchisme, n° 32).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PB.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "19:8",
+   "action": "reecrire",
+   "idee": "La Loi de Dieu est bonne et fait vivre ; le Christ ne l’abolit pas, il l’accomplit.",
+   "apres": "La Loi “rend vie à l’âme” : le psaume la reçoit comme un don qui fait vivre. Paul le confirme : “la Loi est sainte, et le commandement est saint, juste et bon” (Romains 7:12). Jésus le dit de lui-même : “je ne suis pas venu les abolir, mais les accomplir” (Matthieu 5:17). Les commandements gardent leur valeur pour le chrétien, qui les vit avec la grâce du Christ.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "19:13",
+   "action": "reecrire",
+   "idee": "La conscience ne voit pas toutes ses fautes : l’examen de conscience à la lumière de la Parole de Dieu prépare le pardon.",
+   "apres": "Le psalmiste demande pardon même pour les fautes qu’il ne voit pas : la conscience ne perçoit pas tout, et l’habitude cache bien des manquements. L’Église demande de préparer la confession par un examen de conscience « fait à la lumière de la Parole de Dieu » (Catéchisme, n° 1454). L’Écriture éclaire ce que le regard sur soi laisse dans l’ombre, et Dieu purifie même ce qu’on n’a pas su nommer.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "20:8",
+   "action": "supprimer",
+   "idee": "La force du peuple est dans le nom du Seigneur, non dans ses armes.",
+   "apres": "",
+   "raison": "Idée générale de confiance en Dieu plutôt qu’en ses moyens, qui conviendrait sous de nombreux versets ; l’ancienne note n’énonçait pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "21:5",
+   "action": "reecrire",
+   "idee": "La vie demandée par le roi et donnée pour toujours est la résurrection du Christ.",
+   "apres": "Le roi demande la vie, et Dieu lui donne des jours “pour toujours et à jamais” : aucun roi d’Israël n’a vécu ainsi. Saint Augustin y lit la résurrection du Christ, qui a demandé la vie quand il priait : “Glorifie ton Fils” (Jean 17:1) ; le Père la lui a donnée (Discours sur le Psaume 21). Paul l’affirme : “le Christ, ressuscité des morts, ne meurt plus” (Romains 6:9).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1801021.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "22:2",
+   "action": "reecrire",
+   "idee": "Sur la croix, Jésus a pris sur lui l’éloignement de Dieu où nous met le péché, et il l’a crié en notre nom.",
+   "apres": "Sur la croix, Jésus crie ce verset : “Éli, Éli, lema sabactani ?” (Matthieu 27:46). Le Catéchisme précise qu’il n’a pas connu la réprobation, comme s’il avait lui-même péché. Uni au Père par l’amour, il a pris sur lui l’éloignement de Dieu où le péché nous a jetés, au point de le crier en notre nom (n° 603). Le psaume qu’il commence s’achève dans la louange.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "22:17",
+   "action": "reecrire",
+   "idee": "Les mains et les pieds percés annoncent la crucifixion de Jésus.",
+   "apres": "Au IIe siècle, saint Justin oppose ce verset à un juif qui conteste la foi chrétienne : quand on a crucifié Jésus en enfonçant les clous, on lui a percé les mains et les pieds, et aucun autre roi d’Israël n’est mort ainsi (Dialogue avec Tryphon, 97). L’Évangile garde la trace des clous : Thomas veut voir “la marque des clous dans ses mains” (Jean 20:25). Le psaume du juste souffrant décrit d’avance la Passion.",
+   "raison": "",
+   "sources": [
+    "https://logoslibrary.org/justin/trypho/097.html"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "22:23",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité fait des hommes ses frères et proclame le Père au milieu de l’Église.",
+   "apres": "Ici le psaume passe de la plainte à la louange. La lettre aux Hébreux met ce verset dans la bouche du Christ : “il n’a pas honte de les appeler frères” (Hébreux 2:11), car il a pris notre nature. Le Fils fait homme, passé par la souffrance, annonce le nom du Père à ceux qu’il a rachetés, et il le loue au milieu de l’assemblée, qui est l’Église.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "23:1",
+   "action": "reecrire",
+   "idee": "Le berger d’Israël est Dieu, et Jésus se donne ce titre en allant jusqu’à donner sa vie pour ses brebis.",
+   "apres": "Dans l’Ancien Testament, le berger d’Israël, c’est Dieu : “C’est moi qui ferai paître mes brebis” (Ézéchiel 34:15). Jésus prend ce titre pour lui : “Je suis le bon pasteur. Le bon pasteur donne sa vie pour ses brebis” (Jean 10:11). En se disant berger, il dit qu’il vient faire l’œuvre de Dieu, et il va plus loin que le psaume : ce berger meurt pour son troupeau.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "23:4",
+   "action": "reecrire",
+   "idee": "Le Christ est avec celui qui traverse la mort ; l’Église le lui donne dans l’Eucharistie reçue comme viatique.",
+   "apres": "Jusqu’ici, le psalmiste parlait du Seigneur ; dans la vallée obscure, il se met à lui parler : “car tu es avec moi”. L’Église accompagne ainsi le mourant. Elle lui donne l’Eucharistie comme viatique, la nourriture du dernier passage, que le Catéchisme appelle « semence de vie éternelle et puissance de résurrection » (n° 1524). Le Christ a traversé la mort avant nous, et il est là quand on la traverse.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4I.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "23:5",
+   "action": "reecrire",
+   "idee": "La table, l’huile et la coupe du psaume sont lues par saint Ambroise comme les sacrements de l’initiation chrétienne.",
+   "apres": "Saint Ambroise, au IVe siècle, met ce psaume sur les lèvres des nouveaux baptisés qui s’approchent de l’autel pour la première fois. Voyant l’autel préparé, ils disent avec David : “Tu dresses la table devant moi” ; puis ils chantent l’huile sur leur tête et la coupe (Des mystères, 43). L’onction reçue au baptême conduit à la table du Seigneur : le psaume décrit le chemin du baptisé jusqu’à l’Eucharistie.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/3405.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "24:7",
+   "action": "reecrire",
+   "idee": "Les portes éternelles sont celles du ciel, qui s’ouvrent devant le Christ ressuscité à son Ascension.",
+   "apres": "Au IIe siècle, saint Justin lit dans ces portes celles du ciel : quand le Christ est ressuscité et monté au ciel, les puissances célestes reçoivent l’ordre de les ouvrir pour que le Roi de gloire entre (Dialogue avec Tryphon, 36). La question “Qui donc est ce roi de gloire ?” (Psaumes 24:8), dit Justin, vient de ces puissances, qui ne le reconnaissaient pas sous l’aspect humilié de sa Passion.",
+   "raison": "",
+   "sources": [
+    "https://logoslibrary.org/justin/trypho/036.html"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "25:1",
+   "action": "reecrire",
+   "idee": "La prière est d’abord l’élévation de l’âme vers Dieu.",
+   "apres": "Ce verset ouvre, en latin *Ad te levavi*, le chant d’entrée du premier dimanche de l’Avent, au début de l’année liturgique. Le Catéchisme reprend la définition de saint Jean Damascène : « La prière est l’élévation de l’âme vers Dieu ou la demande à Dieu des biens convenables » (n° 2559). Avant de demander quoi que ce soit, celui qui prie tourne son âme vers Dieu.",
+   "raison": "",
+   "sources": [
+    "https://aleteia.org/2018/12/02/hymn-of-the-week-ad-te-levavi/",
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "26:6",
+   "action": "reecrire",
+   "idee": "Celui qui s’approche de l’autel a besoin d’un cœur pur, que Dieu seul peut lui donner.",
+   "apres": "Pendant des siècles, le prêtre disait ce verset et la fin du psaume en se lavant les mains, après la préparation des offrandes ; le rite en a gardé son nom, *lavabo*, « je laverai ». Aujourd’hui, il dit à voix basse une demande du Psaume 51 : “Lave-moi tout entier de ma faute, purifie-moi de mon péché” (Psaumes 51:4). Le psalmiste affirmait son innocence, la prière actuelle la demande : Dieu seul purifie celui qui s’approche de son autel.",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lavabo",
+    "https://adoremus.org/2021/10/the-quiet-that-speaks-lava-me-domine-wash-me-o-lord/"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "27:4",
+   "action": "reecrire",
+   "idee": "Une seule chose est nécessaire : demeurer auprès de Dieu pour le contempler.",
+   "apres": "“Une seule chose” : le psalmiste ramène tous ses désirs à un seul, demeurer auprès de Dieu pour le contempler. Jésus le redit chez Marthe et Marie : “Une seule chose est nécessaire : Marie a choisi la meilleure part” (Luc 10:42). L’Église nomme contemplation ce regard, et le Catéchisme la définit comme « regard de foi, fixé sur Jésus » (n° 2715).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9H.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "27:8",
+   "action": "reecrire",
+   "idee": "Le visage de Dieu que cherche le psalmiste s’est montré dans le Christ.",
+   "apres": "“Cherchez mon visage” : Dieu appelle le premier, et le cœur répond. Ce visage que cherchait le psalmiste, Dieu l’a montré dans son Fils : “Celui qui m’a vu a vu le Père” (Jean 14:9). Paul parle de “la gloire de Dieu, qui rayonne sur le visage de Jésus Christ” (2 Corinthiens 4:6). Pour le chrétien, chercher le visage de Dieu, c’est tourner les yeux vers le Christ.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "28:9",
+   "action": "reecrire",
+   "idee": "Le peuple et l’héritage que Dieu sauve et porte comme un berger, c’est l’Église.",
+   "apres": "L’Église a repris ce verset dans la dernière partie du *Te Deum*, l’hymne latine d’action de grâce : *Salvum fac populum tuum, Domine, et benedic hereditati tuae*, « Sauve ton peuple, Seigneur, et bénis ton héritage ». Elle le chante à l’office des lectures, les dimanches hors du Carême et aux fêtes. Le peuple que Dieu porte comme un berger, c’est l’Église, rachetée par le Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.ewtn.com/catholicism/teachings/te-deum-12745"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "29:3",
+   "action": "reecrire",
+   "idee": "La voix de Dieu sur les eaux annonce le baptême de Jésus, où se manifeste la Trinité.",
+   "apres": "Sept fois, le psaume nomme la “voix du Seigneur”, et elle retentit d’abord sur les eaux. Au baptême de Jésus, une voix vient du ciel au-dessus du Jourdain : “Celui-ci est mon Fils bien-aimé, en qui je me complais” (Matthieu 3:17), tandis que l’Esprit descend comme une colombe. Sur les eaux se manifestent le Père, le Fils et l’Esprit. Le chrétien est baptisé “au nom du Père, et du Fils, et du Saint-Esprit” (Matthieu 28:19).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "30:12",
+   "action": "reecrire",
+   "idee": "Dieu change le deuil en joie, comme le Christ l’a promis à ses disciples avant sa Passion.",
+   "apres": "Le deuil se change en danse pour celui que Dieu a fait “remonter du séjour des morts” (Psaumes 30:4). Jésus fait la même promesse à ses disciples la veille de sa Passion : “vous serez dans la tristesse, mais votre tristesse se changera en joie” (Jean 16:20). Cette joie est celle de Pâques : elle vient après la croix, et personne ne peut l’enlever à ceux qui l’ont reçue.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "31:6",
+   "action": "reecrire",
+   "idee": "Jésus meurt en remettant son esprit au Père, et le chrétien remet sa vie au Christ.",
+   "apres": "Jésus meurt en priant ce verset, auquel il ajoute un mot : “Père, en tes mains je remets mon esprit” (Luc 23:46). Il s’abandonne au Père avec la confiance d’un Fils. Étienne, le premier martyr, reprend la prière en s’adressant à Jésus : “Seigneur Jésus, reçois mon esprit” (Actes 7:59). Le chrétien remet sa vie et sa mort entre les mains du Christ, comme le Christ les a remises au Père.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "32:1",
+   "action": "reecrire",
+   "idee": "Le pardon de Dieu ne couvre pas seulement le péché : il renouvelle l’homme de l’intérieur.",
+   "apres": "Paul cite ce verset pour montrer que Dieu justifie le pécheur par grâce : “Heureux ceux dont les fautes sont remises et dont les péchés sont couverts !” (Romains 4:7). Le péché couvert est aussi guéri. Le Catéchisme cite le concile de Trente : la justification comprend la rémission des péchés, et aussi « la sanctification et la rénovation de l’homme intérieur » (n° 1989). Dieu pardonne en renouvelant le cœur.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "32:5",
+   "action": "reecrire",
+   "idee": "L’aveu du péché ouvre au pardon ; l’Église lui donne sa forme dans la confession au prêtre.",
+   "apres": "“Tant que je me taisais, mes os s’usaient à gémir” (Psaumes 32:3) ; dès que le psalmiste avoue, Dieu enlève le poids de son péché. L’Église donne à cet aveu sa forme dans le sacrement de pénitence : « L’aveu au prêtre constitue une partie essentielle du sacrement de Pénitence » (Catéchisme, n° 1456). Jean l’assure : “Si nous confessons nos péchés, lui, fidèle et juste, nous pardonne nos péchés” (1 Jean 1:9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "33:6",
+   "action": "reecrire",
+   "idee": "La création est l’œuvre commune de la Trinité : le Père crée par sa Parole et son Souffle.",
+   "apres": "Le “souffle” traduit l’hébreu *ruaḥ*, qui veut dire à la fois le vent, le souffle et l’esprit. Le Catéchisme cite ce verset pour dire que la création est « l’œuvre commune de la Sainte Trinité » (n° 292) : le Père crée par sa Parole, qui est le Fils, et par son Souffle, qui est l’Esprit. Saint Irénée appelle le Fils et l’Esprit les « mains » du Père.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/33-6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "34:8",
+   "action": "reecrire",
+   "idee": "Dieu entoure chaque fidèle de la garde de ses anges.",
+   "apres": "Le Catéchisme cite ce verset pour dire que la vie humaine, de son commencement à la mort, est entourée de la garde et de l’intercession des anges (n° 336). Il reprend saint Basile : « Chaque fidèle a à ses côtés un ange comme protecteur et pasteur pour le conduire à la vie ». Le croyant n’est jamais seul : Dieu le fait garder par ses anges, même quand il ne voit rien.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "34:9",
+   "action": "reecrire",
+   "idee": "La bonté du Seigneur se goûte dans l’Eucharistie, où les fidèles reçoivent le Corps et le Sang du Christ.",
+   "apres": "Au IVe siècle, saint Cyrille de Jérusalem explique aux nouveaux baptisés qu’un chantre les invite à la communion avec ce verset. Ce qu’ils sont appelés à goûter, dit-il, ce n’est pas du pain et du vin, c’est le Corps et le Sang du Christ (Catéchèses mystagogiques, V, 20). Pierre fait écho au psaume : “si vous avez goûté combien le Seigneur est bon” (1 Pierre 2:3).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/310123.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "34:21",
+   "action": "reecrire",
+   "idee": "Aucun os de Jésus n’est brisé : il est l’Agneau pascal véritable.",
+   "apres": "L’évangile de Jean voit ce verset accompli à la croix : les soldats ne brisent pas les jambes de Jésus, déjà mort, et Jean écrit : “Aucun de ses os ne sera brisé” (Jean 19:36). Il pense aussi à l’agneau de la Pâque, dont la Loi disait : “vous n’en briserez aucun os” (Exode 12:46). Le juste que Dieu garde et l’agneau pascal se rejoignent en Jésus, l’Agneau véritable, qui délivre du péché et de la mort.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "35:19",
+   "action": "reecrire",
+   "idee": "Le Christ fait sienne la prière du juste haï sans raison.",
+   "apres": "Jésus s’applique cette plainte la veille de sa Passion : “Ils m’ont haï sans raison” (Jean 15:25). Elle revient au Psaume 69 : “ceux qui me haïssent sans raison” (Psaumes 69:5). Le Christ fait sienne la prière du juste persécuté, et les chrétiens lisent ce psaume à la lumière de son procès. Celui qui subit une haine injuste peut le prier avec lui.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "36:10",
+   "action": "reecrire",
+   "idee": "On ne connaît Dieu que par Dieu : dans la lumière de l’Esprit, on voit le Fils, qui conduit au Père.",
+   "apres": "Saint Basile lit ce verset comme une parole sur l’Esprit Saint. C’est dans sa lumière que l’esprit humain peut regarder le Fils, l’image du Dieu invisible, et être conduit par lui jusqu’au Père : la connaissance de Dieu va de l’Esprit, par le Fils, jusqu’au Père (Traité du Saint-Esprit, 18, 47). La lumière qui fait voir Dieu vient de Dieu lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/3203.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "37:11",
+   "action": "reecrire",
+   "idee": "La terre promise aux doux est le Royaume, que Jésus promet dans les Béatitudes.",
+   "apres": "Jésus reprend ce verset dans les Béatitudes : “Heureux les doux, car ils recevront la terre en héritage !” (Matthieu 5:5). La terre promise aux doux devient le Royaume de Dieu. Le doux ne se venge pas : il remet sa cause à Dieu, comme le psaume l’y invite dès ses premiers versets, “Confie au Seigneur ton chemin, compte sur lui, et il agira” (Psaumes 37:5).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "38:19",
+   "action": "reecrire",
+   "idee": "La douleur d’avoir péché, jointe à l’aveu, est la contrition, premier acte de celui qui demande pardon.",
+   "apres": "Le psalmiste avoue sa faute, et c’est le péché lui-même qui le tient dans l’angoisse. L’Église nomme contrition cette douleur. Le Catéchisme la définit avec le concile de Trente : « une douleur de l’âme et une détestation du péché commis avec la résolution de ne plus pécher à l’avenir » (n° 1451). Elle est le premier acte de celui qui revient à Dieu pour recevoir son pardon.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "39:5",
+   "action": "reecrire",
+   "idee": "Se savoir mortel apprend à vivre devant Dieu le temps limité qu’il donne.",
+   "apres": "Le psalmiste demande à connaître la mesure de ses jours pour savoir combien il est fragile. Le Catéchisme dit la même sagesse : la mort, terme de la vie terrestre, rappelle que « nous n’avons qu’un temps limité pour réaliser notre vie » (n° 1007). Regarder sa mort en face apprend à vivre devant Dieu et à ne pas remettre à plus tard sa conversion.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "40:8",
+   "action": "reecrire",
+   "idee": "Le Christ entre dans le monde pour faire la volonté du Père et s’offre lui-même à la place des sacrifices anciens.",
+   "apres": "La lettre aux Hébreux met ce verset dans la bouche du Christ entrant dans le monde : “Voici, je viens, ô Dieu, pour faire ta volonté” (Hébreux 10:7). Il remplace les sacrifices d’animaux par l’offrande de son corps, “tu m’as formé un corps” (Hébreux 10:5). Le Catéchisme le redit : le Fils est descendu du ciel pour faire la volonté du Père qui l’a envoyé (n° 606). Toute sa vie est obéissance.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "41:2",
+   "action": "reecrire",
+   "idee": "Celui qui prend soin du pauvre recevra la miséricorde de Dieu : le psaume annonce une béatitude de Jésus.",
+   "apres": "“Heureux celui qui pense au pauvre” : le psaume annonce une béatitude que Jésus reprendra, “Heureux les miséricordieux, car ils obtiendront miséricorde !” (Matthieu 5:7). Celui qui prend soin du faible trouvera Dieu au jour du malheur. Le Catéchisme compte l’aumône faite aux pauvres parmi les principaux témoignages de la charité fraternelle (n° 2447), et Jésus s’identifie à eux : “c’est à moi que vous l’avez fait” (Matthieu 25:40).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "41:10",
+   "action": "reecrire",
+   "idee": "Jésus a connu la trahison d’un ami, Judas, qu’il avait admis à sa table.",
+   "apres": "À la Cène, Jésus cite ce verset au sujet de Judas : “Celui qui mâche mon pain a levé le talon contre moi” (Jean 13:18). Partager le pain, c’était partager la vie ; c’est à sa table qu’un ami l’a trahi. Jésus savait qui le livrerait, et il ne l’a pas chassé. Il a porté la trahison sans haine, et celui qui a été trahi peut prier ce psaume avec lui.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "42:2",
+   "action": "reecrire",
+   "idee": "La soif de Dieu inscrite dans l’homme répond à la soif que Dieu a de lui.",
+   "apres": "La soif du cerf dit le désir de Dieu inscrit au fond de l’homme. Le Catéchisme montre que Dieu a soif le premier. Au puits de Samarie, Jésus vient à la rencontre d’une femme et lui demande à boire : la prière est la rencontre de deux soifs, car « Dieu a soif que nous ayons soif de Lui » (n° 2560).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "43:4",
+   "action": "reecrire",
+   "idee": "La messe fait monter vers l’autel de Dieu, où l’âme éprouvée retrouve sa joie.",
+   "apres": "Dans l’ancienne forme de la messe romaine, le prêtre et les servants disaient ce psaume au pied de l’autel, en se répondant, avant de commencer la célébration ; l’usage a cessé en 1964. Le psaume dit ce qu’est la messe : on monte vers l’autel où le Christ rend présent son sacrifice, et l’âme éprouvée y retrouve “le Dieu qui est ma joie et mon allégresse”.",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Psalm_43"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "44:23",
+   "action": "reecrire",
+   "idee": "Le martyre est le suprême témoignage rendu au Christ, et la persécution ne sépare pas de son amour.",
+   "apres": "Paul cite ce verset au cœur de sa plus grande profession d’espérance : “C’est à cause de toi qu’on nous tue tout le jour” (Romains 8:36), et il ajoute : “en tout cela nous sommes plus que vainqueurs par celui qui nous a aimés” (Romains 8:37). Le Catéchisme appelle le martyre le suprême témoignage rendu à la vérité de la foi : « Le martyr rend témoignage au Christ, mort et ressuscité, auquel il est uni par la charité » (n° 2473).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "45:7",
+   "action": "reecrire",
+   "idee": "Le roi des noces est appelé Dieu : la lettre aux Hébreux l’applique au Fils, vrai Dieu.",
+   "apres": "Le psaume chante les noces d’un roi, et ce roi est appelé “Dieu”. La lettre aux Hébreux applique ce verset au Fils, pour montrer qu’il est au-dessus des anges : “Ton trône, ô Dieu, subsiste pour les siècles des siècles” (Hébreux 1:8). L’Église y lit la divinité du Christ : le Fils fait homme, roi d’un royaume de droiture, est Dieu.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "45:10",
+   "action": "reecrire",
+   "idee": "Marie, élevée au ciel, se tient à la droite du Christ comme Reine.",
+   "apres": "La liturgie lit ce psaume à la messe de l’Assomption et reconnaît Marie dans la reine qui se tient à la droite du roi. Le Catéchisme enseigne que la Vierge, préservée du péché originel, a été élevée corps et âme à la gloire du ciel au terme de sa vie terrestre, et « exaltée par le Seigneur comme la Reine de l’univers » (n° 966). Elle partage déjà la gloire de son Fils.",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Psalm_45",
+    "https://www.vatican.va/archive/FRA0013/__P26.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "46:11",
+   "action": "reecrire",
+   "idee": "Reconnaître Dieu demande de cesser l’agitation et de se taire devant lui : l’oraison est silence.",
+   "apres": "“Arrêtez” traduit l’hébreu *harpou*, du verbe *raphah*, « relâcher », « laisser aller » : Dieu demande de lâcher prise et de cesser l’agitation pour le reconnaître. Le Catéchisme le dit de la prière : « L’oraison est silence » ; dans ce silence, le Père nous dit son Verbe incarné (n° 2717).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/46-10.htm",
+    "https://www.vatican.va/archive/FRA0013/__P9H.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "47:6",
+   "action": "reecrire",
+   "idee": "Le Christ monté au ciel nous précède dans la gloire du Père, et ses membres espèrent l’y rejoindre.",
+   "apres": "L’Église chante ce psaume à la fête de l’Ascension : celui qui “monte” au son du cor, c’est le Christ ressuscité, qui entre avec son humanité dans la gloire du Père. Le Catéchisme le dit : le Christ, tête de l’Église, « nous précède dans le Royaume glorieux du Père », pour que nous, membres de son corps, vivions dans l’espérance d’être un jour avec lui pour toujours (n° 666).",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Psalm_47",
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "48:3",
+   "action": "reecrire",
+   "idee": "La ville du grand Roi annonce la Jérusalem nouvelle, où Dieu demeure avec les hommes.",
+   "apres": "Jésus reprend le titre que ce verset donne à Jérusalem quand il interdit de jurer “par Jérusalem, car c’est la ville du grand Roi” (Matthieu 5:35). Le grand Roi, c’est Dieu, qui avait fait de Sion sa demeure parmi son peuple. Cette ville annonce celle que Jean voit descendre du ciel, “la Jérusalem nouvelle”, où retentit la parole : “Voici la Demeure de Dieu avec les hommes !” (Apocalypse 21:2-3).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "49:16",
+   "action": "reecrire",
+   "idee": "Dieu seul rachète la vie de la mort et prend le fidèle auprès de lui.",
+   "apres": "Le psalmiste dit de Dieu : “il me prendra avec lui”. Le verbe hébreu est *laqaḥ*, celui de l’histoire d’Hénok, qui “disparut, car Dieu l’avait enlevé” (Genèse 5:24). Le psalmiste ose espérer pour lui ce que Dieu fit pour Hénok : être pris auprès de Dieu, au lieu de rester au pouvoir de la mort. Aucune richesse ne rachète une vie, “nul ne peut racheter son frère” (Psaumes 49:8) ; Dieu seul le peut.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/49-15.htm",
+    "https://biblehub.com/interlinear/genesis/5-24.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "50:14",
+   "action": "reecrire",
+   "idee": "Dieu veut le sacrifice d’action de grâce, qui s’accomplit dans l’Eucharistie.",
+   "apres": "Plutôt que la chair des taureaux, Dieu demande l’“action de grâce”, en hébreu *todah*, le mot du sacrifice de reconnaissance. Le grec *eucharistia* veut dire « action de grâce » et a donné son nom à la messe. Le Catéchisme le dit : « L’Eucharistie est un sacrifice d’action de grâce au Père » ; l’Église y rend grâce pour la création, la rédemption et la sanctification (n° 1360).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/50-14.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "51:4",
+   "action": "supprimer",
+   "idee": "Dieu purifie l’homme de l’intérieur.",
+   "apres": "",
+   "raison": "L’idée de purification est mieux portée par la note du verset 51:9, et l’usage de ce verset au lavement des mains de la messe est dit dans la note du Psaume 26:6.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "51:6",
+   "action": "reecrire",
+   "idee": "Le péché est d’abord une offense envers Dieu.",
+   "apres": "David avait gravement offensé des hommes, Urie et Bethsabée, et il voit pourtant d’abord en Dieu celui qu’il a offensé : “Contre toi, toi seul, j’ai péché”. Le Catéchisme cite ce verset pour définir le péché : une offense envers Dieu, qui se dresse contre son amour pour nous et détourne de lui nos cœurs (n° 1850). Paul en reprend la fin : “Ainsi tu seras reconnu juste dans tes paroles” (Romains 3:4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P64.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "51:7",
+   "action": "reecrire",
+   "idee": "L’homme naît marqué par le péché originel, dont Marie seule a été préservée.",
+   "apres": "Le psalmiste se reconnaît pécheur depuis son origine, avant toute faute personnelle. L’Église y lit le péché originel, que Paul enseigne : “par un seul homme le péché est entré dans le monde, et par le péché la mort” (Romains 5:12). Chaque homme naît marqué par cette blessure, que Dieu guérit par le baptême. Marie seule en a été préservée (Catéchisme, n° 966).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P26.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "51:9",
+   "action": "reecrire",
+   "idee": "Dieu purifie le pécheur et le rend plus blanc que la neige ; l’Église chante cette demande à l’aspersion.",
+   "apres": "L’hysope est le petit bouquet dont Israël se servait pour asperger : avec lui, on marqua de sang les portes à la première Pâque (Exode 12:22). Le pécheur demande à Dieu de l’asperger lui-même et de le laver. L’Église chante ce verset dans l’antienne latine *Asperges me* pendant l’aspersion d’eau bénite ; au temps pascal, l’antienne *Vidi aquam* la remplace. Le baptême accomplit cette demande.",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asperges_me"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "51:12",
+   "action": "ajouter",
+   "idee": "Un cœur pur est une création nouvelle que Dieu seul peut faire.",
+   "apres": "“Crée” traduit l’hébreu *bara*, le verbe du premier verset de la Bible : “Au commencement, Dieu créa le ciel et la terre” (Genèse 1:1). Dans l’Écriture, ce verbe n’a jamais d’autre sujet que Dieu. Le pécheur sait qu’un cœur pur ne se répare pas de ses mains : il faut une création nouvelle. Paul l’annonce : “Si donc quelqu’un est dans le Christ, il est une création nouvelle” (2 Corinthiens 5:17).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/51-10.htm",
+    "https://biblehub.com/hebrew/1254.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "51:19",
+   "action": "reecrire",
+   "idee": "Le sacrifice extérieur n’a de valeur que s’il exprime l’offrande du cœur, unie au sacrifice du Christ.",
+   "apres": "Après sa faute, le psalmiste comprend que Dieu ne veut pas d’abord des victimes : “tu ne veux pas de sacrifice, sinon j’en offrirais” (Psaumes 51:18). Le Catéchisme cite ce verset : le sacrifice extérieur doit exprimer le sacrifice du cœur, et le chrétien s’unit au seul sacrifice parfait, celui du Christ en croix, pour faire de sa vie une offrande (n° 2100). Le cœur humble devient l’offrande.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "52:10",
+   "action": "supprimer",
+   "idee": "Le juste qui se confie en Dieu est comme un olivier toujours vert.",
+   "apres": "",
+   "raison": "L’image du juste comme un arbre est déjà portée par le Psaume 1:3, et la confiance en l’amour fidèle de Dieu ne donne pas à ce verset de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "54:3",
+   "action": "reecrire",
+   "idee": "Le nom qui sauve, Dieu l’a donné à son Fils : Jésus, « Dieu sauve ».",
+   "apres": "Le psalmiste demande : “sauve-moi par ton nom”. Dans la Bible, le nom dit la personne elle-même. Ce nom qui sauve, Dieu l’a donné à son Fils : « Jésus » veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430), et l’ange l’explique à Joseph : “c’est lui qui sauvera son peuple de ses péchés” (Matthieu 1:21). Le nom même de Dieu est présent dans la personne de son Fils fait homme (n° 432).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "55:23",
+   "action": "reecrire",
+   "idee": "Le croyant remet ses soucis à Dieu dans un abandon filial à sa providence.",
+   "apres": "Pierre reprend ce verset pour les chrétiens éprouvés : “Déchargez sur lui tous vos soucis, car il prend soin de vous” (1 Pierre 5:7). Le Catéchisme parle d’abandon filial : Jésus demande de s’en remettre à la providence du Père, qui sait de quoi ses enfants ont besoin (n° 305). Le psaume promet que Dieu soutiendra celui qui porte le fardeau.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "56:9",
+   "action": "reecrire",
+   "idee": "Dieu garde mémoire de chaque larme, et il les essuiera toutes.",
+   "apres": "Dieu compte les pas du fugitif et garde ses larmes dans son outre, comme on garde ce qui a du prix. Rien de la souffrance des siens ne lui échappe : sa providence s’occupe de tout, des plus petites choses jusqu’aux grands événements (Catéchisme, n° 303). Ces larmes recueillies, Dieu les essuiera un jour : “Il essuiera toute larme de leurs yeux” (Apocalypse 21:4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "57:9",
+   "action": "supprimer",
+   "idee": "L’éveil de l’aurore figure la résurrection du Christ.",
+   "apres": "",
+   "raison": "L’idée (le réveil comme résurrection du Christ, selon saint Augustin) est déjà portée par la note du Psaume 3:6, qui la tient de façon plus nette.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "58:7",
+   "action": "reecrire",
+   "idee": "Les psaumes d’imprécation restent Parole de Dieu : ils remettent à Dieu le jugement de l’injustice.",
+   "apres": "Ce psaume demande à Dieu de briser les crocs des juges injustes. La Liturgie des Heures réformée après le concile Vatican II l’a retiré de son cycle de psaumes. Il reste pourtant Parole de Dieu. Il crie que l’injustice des puissants n’aura pas le dernier mot et laisse la vengeance à Dieu, jusqu’à ce qu’on dise : “oui, il y a un Dieu qui juge la terre !” (Psaumes 58:12).",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Psalm_58"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "59:17",
+   "action": "supprimer",
+   "idee": "La délivrance arrive avec le matin.",
+   "apres": "",
+   "raison": "Image (la délivrance au matin) sans point de foi propre ; l’idée de la louange du matin est portée par la note du Psaume 5:4.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "60:13",
+   "action": "reecrire",
+   "idee": "L’homme ne peut rien sans Dieu, et la grâce rend son action féconde.",
+   "apres": "Après une défaite, le peuple reconnaît que “le secours de l’homme n’est que néant”, puis conclut : “Avec Dieu, nous ferons des exploits” (Psaumes 60:14). L’homme agit, et c’est Dieu qui rend son action féconde. Jésus le dit à ses disciples : “sans moi, vous ne pouvez rien faire” (Jean 15:5). La grâce n’ôte rien à l’effort humain ; elle le rend capable du bien.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "61:3",
+   "action": "reecrire",
+   "idee": "Ce cri est la voix du Christ et de son Corps, l’Église, éprouvée parmi les nations et victorieuse en lui.",
+   "apres": "Saint Augustin entend dans ce cri la voix du Christ et de son Corps, l’Église, répandue jusqu’au bout de la terre : la Tête est au ciel, les membres sont encore sur terre, et ils ne font qu’un. Éprouvés en lui, dit-il, nous sommes vainqueurs du diable en lui (Discours sur le Psaume 61). Le rocher trop haut, Augustin le rapporte au mot de Paul : “ce rocher, c’était le Christ” (1 Corinthiens 10:4).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1801061.htm"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "62:2",
+   "action": "reecrire",
+   "idee": "Le cœur de l’homme, fait pour Dieu, ne trouve son repos qu’en lui.",
+   "apres": "“En Dieu seul” : le psalmiste ne trouve le repos nulle part ailleurs. Saint Augustin dit la même chose au début de ses Confessions, que cite le Catéchisme : « notre cœur est sans repos tant qu’il ne se repose en Toi » (Confessions, I, 1 ; Catéchisme, n° 30). Dieu a fait le cœur de l’homme pour lui, et aucune réussite ne le comble.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "62:13",
+   "action": "reecrire",
+   "idee": "Dieu juge chacun selon ses actes, et ce jugement est celui d’un Dieu qui aime.",
+   "apres": "Paul cite ce verset en parlant du jugement : Dieu “rendra à chacun selon ses œuvres” (Romains 2:6). Le psaume joint ce jugement à l’amour fidèle de Dieu, dans le même verset : le Dieu qui juge selon les actes est celui qui aime. Sa patience laisse à chacun le temps de revenir à lui, car “cette bonté de Dieu te pousse à la conversion” (Romains 2:4).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "63:2",
+   "action": "supprimer",
+   "idee": "L’âme et la chair ont soif de Dieu.",
+   "apres": "",
+   "raison": "L’idée de la soif de Dieu est portée par la note du Psaume 42:2 ; les faits liturgiques de l’ancienne note (Laudes du dimanche) n’ont pu être vérifiés à la source et ne font pas un point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "64:4",
+   "action": "reecrire",
+   "idee": "La parole blesse comme une arme : médisance et calomnie détruisent la réputation et l’honneur du prochain.",
+   "apres": "Le psaume compare la langue à une épée et les paroles à des flèches : une parole blesse comme une arme. Le Catéchisme nomme ces fautes : la médisance, qui révèle sans raison valable les défauts d’autrui à qui les ignore, et la calomnie, qui nuit à sa réputation par le mensonge (n° 2477). Toutes deux atteignent le droit de chacun « à l’honneur de son nom, à sa réputation et au respect » (n° 2479).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "65:2",
+   "action": "reecrire",
+   "idee": "Devant Dieu, le silence d’un cœur apaisé est déjà louange.",
+   "apres": "“Pour toi, ô Dieu, le silence est louange” : l’hébreu a ici *dumiyyah*, « silence », « attente tranquille ». Le latin de l’Église lit autrement, *Te decet hymnus, Deus, in Sion*, « À toi convient la louange, ô Dieu, dans Sion », et chante ces mots au début de la messe des défunts, après le *Requiem aeternam*. Les deux lectures vont ensemble : devant Dieu, la louange naît d’un cœur apaisé qui attend tout de lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/psalms/65-1.htm",
+    "https://chantblog.blogspot.com/2009/06/missa-pro-defunctis-requiem-aeternam.html"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "66:18",
+   "action": "reecrire",
+   "idee": "Un cœur attaché au mal ferme sa propre prière ; la demande de pardon est le premier mouvement de la prière.",
+   "apres": "Un cœur qui garde le mal se ferme à Dieu, et sa prière ne monte pas. Le Catéchisme l’enseigne : « La demande du pardon est le premier mouvement de la prière de demande » ; cette humilité confiante rétablit la communion avec Dieu et prépare une prière juste (n° 2631). C’est pourquoi la messe commence par reconnaître ses péchés. Pour prier, il faut renoncer à garder le mal.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P92.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "67:3",
+   "action": "reecrire",
+   "idee": "Dieu bénit son peuple pour que toutes les nations connaissent son salut : l’Église est missionnaire par nature.",
+   "apres": "Le psaume reprend la bénédiction des prêtres d’Israël, “qu’il fasse briller sur nous son visage” (Psaumes 67:2 ; Nombres 6:25), et il en donne la raison : “Ainsi l’on connaîtra ta voie sur la terre”. Israël est béni pour que les nations connaissent le salut. L’Église reçoit cette mission : « Par nature, l’Église, durant son pèlerinage sur terre, est missionnaire » (Vatican II, Ad gentes, n° 2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_ad-gentes_fr.html"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "68:19",
+   "action": "reecrire",
+   "idee": "Le Christ monté au ciel répand ses dons sur son Église pour bâtir son corps.",
+   "apres": "Paul applique ce verset au Christ : “Il est monté dans les hauteurs, il a emmené des captifs, il a fait des dons aux hommes” (Éphésiens 4:8). Le psaume disait à Dieu : “tu as reçu des dons parmi les hommes” ; Paul dit que le Christ en fait. Monté au ciel, il donne à son Église des apôtres, des prophètes, des pasteurs, “pour l’édification du Corps du Christ” (Éphésiens 4:11-12).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "69:10",
+   "action": "reecrire",
+   "idee": "Le zèle de Jésus pour la maison de son Père le conduit à prendre sur lui les outrages faits à Dieu.",
+   "apres": "Quand Jésus chasse les marchands du Temple, ses disciples se souviennent de ce verset : “Le zèle de ta maison me dévorera” (Jean 2:17). Le Catéchisme y voit le zèle de Jésus pour son Père, dont le Temple est la maison (n° 584). Paul cite la seconde moitié du verset : “Les insultes de ceux qui t’insultent sont retombées sur moi” (Romains 15:3). Le Christ porte les outrages faits à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "69:22",
+   "action": "reecrire",
+   "idee": "Le fiel et le vinaigre du psaume se retrouvent dans la Passion : le juste outragé est le Christ.",
+   "apres": "Sur la croix, Jésus dit : “J’ai soif”, “pour que l’Écriture s’accomplisse jusqu’au bout” (Jean 19:28), et l’on approche de sa bouche une éponge imbibée de vinaigre. Matthieu rapporte aussi le vin “mêlé de fiel” qu’on lui avait offert (Matthieu 27:34). Le fiel et le vinaigre du psaume se retrouvent dans la Passion : le juste outragé dont parle le psaume, c’est le Christ.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "psaumes",
+   "ref": "70:2",
+   "action": "reecrire",
+   "idee": "L’homme ne peut rien sans le secours de Dieu, et cette prière brève peut accompagner toute la vie.",
+   "apres": "Ce verset, en latin *Deus in adjutorium meum intende*, ouvre les offices de la Liturgie des Heures. Au Ve siècle, Jean Cassien le recommande aux moines comme prière continuelle : il convient à toute situation, dans l’épreuve pour en être délivré, dans la prospérité pour ne pas s’enorgueillir (Conférences, X, 10). Il dit en peu de mots que l’homme ne peut rien sans le secours de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Psalm_70",
+    "https://www.newadvent.org/fathers/350810.htm"
+   ]
+  }
+ ]
+}

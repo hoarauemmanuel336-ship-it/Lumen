@@ -1,0 +1,1219 @@
+{
+ "unite": 21,
+ "decisions": [
+  {
+   "livre": "ecclesiastique",
+   "ref": "14:2",
+   "action": "reecrire",
+   "idee": "La paix de la conscience se reçoit devant Dieu, plus grand que notre cœur, et l’espérance tient même quand elle accuse.",
+   "apres": "La conscience juge l’homme du dedans, et le sage appelle heureux celui qu’elle ne condamne pas. Jean reprend la même pensée : “si notre cœur ne nous condamne pas, nous avons de l’assurance devant Dieu” (1 Jean 3:21). Il parle aussi du cœur qui accuse : “si notre cœur nous condamne, Dieu est plus grand que notre cœur, et il connaît tout” (1 Jean 3:20). L’espérance dont parle le sage tient encore quand la conscience accuse, car elle repose sur Dieu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "15:5",
+   "action": "reecrire",
+   "idee": "L’Église reconnaît dans l’enseignement de ses docteurs la sagesse que Dieu donne à ceux qui la cherchent.",
+   "apres": "La Bible latine lit ici *in medio ecclesiae aperiet os eius*, « au milieu de l’assemblée, elle lui ouvrira la bouche ». L’Église en a fait le chant d’entrée de la messe des docteurs de l’Église, ces saints dont elle reconnaît l’enseignement comme un guide sûr pour la foi : *In medio Ecclesiae aperuit os eius*, « au milieu de l’Église, il lui a ouvert la bouche ». Leur parole juste vient de la sagesse que Dieu leur a donnée.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_ecclesiasticus_lt.html",
+    "https://liturgicalnotes.blogspot.com/2015/05/s-athanasius-and-his-mouth.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "15:11",
+   "action": "reecrire",
+   "idee": "Dieu ne pousse jamais l’homme au péché : la faute vient de la liberté et de la convoitise de l’homme.",
+   "apres": "Le sage écarte une excuse aussi ancienne que le péché, celle qui rejette la faute sur Dieu. Adam l’avait déjà fait, en accusant “la femme que tu as mise auprès de moi” (Genèse 3:12). Jacques reprend l’avertissement presque mot pour mot : “Que nul, dans la tentation, ne dise : « C’est Dieu qui me tente. » Car Dieu ne peut être tenté par le mal, et lui-même ne tente personne” (Jacques 1:13). Dieu déteste le mal, et il n’y pousse jamais.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "15:14",
+   "action": "reecrire",
+   "idee": "Dieu a créé l’homme libre pour qu’il le cherche et s’attache à lui librement.",
+   "apres": "Le Catéchisme cite ce verset pour dire pourquoi l’homme est libre : Dieu l’a laissé à son propre conseil pour qu’il puisse « chercher son Créateur » et, « en adhérant librement à Lui, parvenir à la pleine et bienheureuse perfection » (n° 1730, d’après le concile Vatican II). Dieu veut être aimé par une créature qui le choisit, et la liberté est donnée à l’homme pour aller à lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5G.HTM (CEC 1730)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "15:15",
+   "action": "reecrire",
+   "idee": "La liberté et la grâce agissent ensemble : Dieu donne de vouloir ce qu’il commande.",
+   "apres": "Saint Augustin cite ce verset pour montrer que l’homme est libre : Dieu ne commanderait pas à qui ne pourrait obéir. Il ajoute aussitôt qu’il est certain que nous gardons les commandements si nous le voulons, mais que la volonté elle-même est préparée par le Seigneur, et qu’il faut lui demander de vouloir autant qu’il le faut (La grâce et le libre arbitre, 16, 32). La liberté et la grâce agissent ensemble, et Dieu donne de vouloir ce qu’il commande.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1510.htm (chapitres 3 et 32 [XVI])",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "16:12",
+   "action": "reecrire",
+   "idee": "Dieu, miséricordieux et juste, jugera chacun selon ses œuvres.",
+   "apres": "Le sage tient ensemble la miséricorde et la sévérité de Dieu, et il conclut : “il juge chacun selon ses œuvres”. Paul reprend la formule pour le jugement final, où Dieu “rendra à chacun selon ses œuvres” (Romains 2:6), et Jésus annonce que le Fils de l’homme viendra dans la gloire de son Père et “rendra à chacun selon sa conduite” (Matthieu 16:27). Dieu pardonne, et il prend au sérieux ce que l’homme fait de sa liberté.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "17:3",
+   "action": "reecrire",
+   "idee": "L’homme, fait à l’image de Dieu, est la seule créature que Dieu a voulue pour elle-même.",
+   "apres": "Le sage relit la création de l’homme : “Dieu créa l’homme à son image, à l’image de Dieu il le créa” (Genèse 1:27). Le pouvoir que l’homme reçoit sur la terre (Siracide 17:2) découle de cette image. Le Catéchisme dit ce qui le distingue de toutes les autres créatures : il est « la seule créature sur terre que Dieu a voulue pour elle-même », et il est appelé à partager, par la connaissance et l’amour, la vie de Dieu (n° 356).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 356)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "17:7",
+   "action": "reecrire",
+   "idee": "Dieu a inscrit dans le cœur de tout homme la connaissance du bien et du mal : c’est la loi naturelle.",
+   "apres": "Dieu “leur a montré le bien et le mal” : chaque homme porte en lui la connaissance du bien à faire et du mal à éviter. L’Église l’appelle la loi naturelle. Paul la reconnaît chez les païens, qui n’ont pas reçu la Loi de Moïse : ils montrent que “l’œuvre voulue par la Loi est inscrite dans leur cœur, leur conscience en rendant témoignage” (Romains 2:15). Cette loi vaut pour tout homme, croyant ou non, parce qu’elle vient du Créateur.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "17:25",
+   "action": "reecrire",
+   "idee": "La conversion est un retour à Dieu, et c’est d’abord Dieu qui le rend possible.",
+   "apres": "“Reviens au Seigneur” : la conversion est un retour vers celui qu’on a quitté. Le verset précédent dit qui en prend l’initiative : c’est Dieu qui “ouvre le retour” à ceux qui se convertissent (Siracide 17:24). Le Catéchisme l’enseigne : « La conversion est d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui » (n° 1432). Il cite la prière des Lamentations : “Fais-nous revenir à toi, Seigneur, et nous reviendrons” (Lamentations 5:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1432)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "17:27",
+   "action": "reecrire",
+   "idee": "Le séjour des morts, où l’Ancien Testament ne voyait que silence, a été ouvert par le Christ descendu vers les justes.",
+   "apres": "Pour le sage, le séjour des morts est un lieu de silence où nul ne loue Dieu ; Isaïe le dit aussi : “le séjour des morts ne te célèbre pas” (Isaïe 38:18). La révélation n’avait pas encore tout dit. Le Christ mort est descendu dans ce séjour, et le Catéchisme enseigne qu’il y est allé « pour libérer les justes qui l’avaient précédé » (n° 633). Depuis sa résurrection, la mort ne retient plus ceux qui sont à lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 633)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "18:1",
+   "action": "reecrire",
+   "idee": "Dieu seul a tout créé, le monde spirituel et le monde visible, dès le commencement.",
+   "apres": "La Bible latine traduit : *creavit omnia simul*, « il a créé toutes choses ensemble ». Le IVe concile du Latran, en 1215, confesse de même que Dieu « a tout ensemble, dès le commencement du temps, créé de rien l’une et l’autre créature, la spirituelle et la corporelle, c’est-à-dire les anges et le monde terrestre » (Catéchisme, n° 327). Tout ce qui existe, visible et invisible, vient de l’unique Créateur, “celui qui vit éternellement”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_ecclesiasticus_lt.html",
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (CEC 327)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "18:13",
+   "action": "reecrire",
+   "idee": "La miséricorde de Dieu s’étend à tous et va chercher l’égaré : le Christ en est le bon pasteur.",
+   "apres": "La miséricorde du Seigneur s’étend “à tout être vivant”, et elle agit comme le berger qui “ramène” son troupeau. Jésus raconte ce berger qui laisse les quatre-vingt-dix-neuf brebis “pour aller chercher celle qui est perdue, jusqu’à ce qu’il la retrouve” (Luc 15:4), puis il se nomme lui-même : “Je suis le bon pasteur. Le bon pasteur donne sa vie pour ses brebis” (Jean 10:11). La miséricorde de Dieu va jusqu’au don de la vie du Fils.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "18:20",
+   "action": "reecrire",
+   "idee": "Se juger soi-même devant Dieu, par l’examen de conscience, prépare au pardon.",
+   "apres": "S’examiner avant le jugement, c’est se juger soi-même devant Dieu tant qu’il en est temps. Paul le demande à ceux qui s’approchent de l’Eucharistie : “Si nous savions nous juger nous-mêmes, nous ne serions pas jugés” (1 Corinthiens 11:31). L’Église en garde la pratique dans l’examen de conscience, qui prépare le sacrement de la réconciliation (Catéchisme, n° 1454). Celui qui reconnaît sa faute trouve le pardon quand Dieu le visite.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM (CEC 1454)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "18:23",
+   "action": "reecrire",
+   "idee": "Le vœu engage envers Dieu lui-même : il se prépare avant d’être fait.",
+   "apres": "Le Catéchisme définit le vœu comme « la promesse délibérée et libre faite à Dieu d’un bien possible et meilleur » (n° 2102). Le sage demande de s’y préparer : un vœu se pèse avant d’être prononcé. Promettre à Dieu à la légère, c’est faire comme celui “qui tente le Seigneur”, en engageant sa parole envers lui sans réfléchir. Une fois fait, le vœu engage, et le verset précédent demande de l’accomplir à temps (Siracide 18:22).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM (CEC 2102)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "19:15",
+   "action": "supprimer",
+   "idee": "Vérifier un rapport avant d’y croire.",
+   "apres": "",
+   "raison": "Conseil de prudence sur les rumeurs, sans point de foi propre au verset ; les fautes de la langue contre la réputation du prochain sont portées par la note de Siracide 28:13.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "20:24",
+   "action": "reecrire",
+   "idee": "Le mensonge fait ressembler l’homme au diable, menteur et père du mensonge.",
+   "apres": "Le mensonge souille l’homme parce qu’il l’éloigne de Dieu, qui est vérité. Jésus dit du diable : “il n’y a pas de vérité en lui. Quand il ment, il parle de son propre fonds, car il est menteur et père du mensonge” (Jean 8:44). Le Catéchisme cite cette parole quand il traite du mensonge, qui consiste « à dire le faux avec l’intention de tromper » (n° 2482).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM (CEC 2482)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "20:29",
+   "action": "supprimer",
+   "idee": "Les présents faussent le jugement.",
+   "apres": "",
+   "raison": "Mise en garde contre la corruption, déjà portée par la Loi (Exode 23:8), sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "21:1",
+   "action": "reecrire",
+   "idee": "La contrition comprend la résolution de ne plus pécher.",
+   "apres": "Le sage donne au pécheur deux gestes : ne pas recommencer, et prier pour ses fautes passées. Jésus dit de même à la femme qu’il n’a pas condamnée : “Va, et désormais ne pèche plus” (Jean 8:11). L’Église met cette résolution au cœur de la contrition, qu’elle définit comme « une douleur de l’âme et une détestation du péché commis avec la résolution de ne plus pécher à l’avenir » (Catéchisme, n° 1451).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM (CEC 1451)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "21:10",
+   "action": "reecrire",
+   "idee": "Le chemin facile du péché mène à la perdition ; le Christ appelle au chemin étroit qui mène à la vie.",
+   "apres": "La voie des pécheurs est “pavée de dalles” : facile à suivre, elle mène pourtant au séjour des morts. Jésus reprend l’image des deux chemins : “elle est large, la porte, et spacieux, le chemin qui mène à la perdition”, tandis qu’“elle est étroite, la porte, et resserré, le chemin qui mène à la vie” (Matthieu 7:13-14). Il appelle ses disciples à prendre le second : “Entrez par la porte étroite” (Matthieu 7:13).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "21:27",
+   "action": "reecrire",
+   "idee": "Satan tente sans contraindre : l’homme reste responsable de son péché.",
+   "apres": "*Satan* est un mot hébreu qui veut dire « adversaire ». L’impie qui le maudit l’accuse de ce qu’il a lui-même choisi, et se condamne ainsi. Le tentateur n’oblige personne : sa puissance, dit le Catéchisme, « n’est cependant pas infinie », car son action est permise par la Providence (n° 395). Jacques nomme la source de la faute : “Chacun est tenté par sa propre convoitise, qui l’attire et le séduit” (Jacques 1:14).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7854.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 395)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "22:22",
+   "action": "supprimer",
+   "idee": "La réconciliation entre amis reste possible.",
+   "apres": "",
+   "raison": "Conseil sur l’amitié et ses ruptures, sans point de foi propre au verset ; le lien entre le pardon donné au prochain et le pardon de Dieu est porté par la note de Siracide 28:2.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "23:1",
+   "action": "reecrire",
+   "idee": "Dieu est Père, et le Notre Père reprend la prière du croyant qui lui demande de le garder du péché.",
+   "apres": "Le sage s’adresse à Dieu en l’appelant “Père”, et il le redit quelques versets plus loin : “Seigneur, Père et Dieu de ma vie” (Siracide 23:4). En Israël, rappelle le Catéchisme, Dieu est appelé Père « en tant que Créateur du monde », et « plus encore en raison de l’alliance et du don de la Loi » (n° 238). Jésus fait de ce nom le cœur de la prière de ses disciples, où revient la demande du sage : “ne nous laisse pas entrer en tentation” (Matthieu 6:13).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM (CEC 238)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "23:6",
+   "action": "reecrire",
+   "idee": "La gourmandise et la luxure sont des péchés capitaux, et la prière demande à Dieu la force de leur résister.",
+   "apres": "Le sage demande à Dieu d’être gardé de la gourmandise et de la luxure. L’Église compte l’une et l’autre parmi les péchés capitaux, appelés ainsi « parce qu’ils sont générateurs d’autres péchés, d’autres vices » (Catéchisme, n° 1866). Le sage ne compte pas sur ses seules forces, et il prie : “ne me livre pas à une âme sans pudeur”. Jésus donne le même conseil à ses disciples : “Veillez et priez, pour ne pas entrer en tentation” (Matthieu 26:41).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (CEC 1866)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "23:9",
+   "action": "reecrire",
+   "idee": "Le nom de Dieu est saint : on ne le prend pas en témoin à tout propos.",
+   "apres": "Le sage met en garde contre l’habitude de jurer et de prononcer le Nom à tout propos. Jésus va plus loin et demande une parole si droite qu’elle n’ait pas besoin de serment : “Quand vous dites oui, que ce soit oui ; quand vous dites non, que ce soit non” (Matthieu 5:37). Le nom de Dieu est saint. Le prendre en témoin de paroles ordinaires, c’est le traiter comme une chose commune.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "23:19",
+   "action": "reecrire",
+   "idee": "Dieu voit tout, même ce qui est caché aux hommes.",
+   "apres": "L’adultère se croit caché parce que les hommes ne le voient pas. Le sage lui oppose les yeux du Seigneur, qui “pénètrent les recoins les plus cachés”. La lettre aux Hébreux le dit de Dieu : “aucune créature n’est cachée à son regard ; tout est nu et découvert aux yeux de celui à qui nous devons rendre compte” (Hébreux 4:13). Pour le disciple, ce regard est aussi une consolation : le Père “voit dans le secret” (Matthieu 6:4) le bien fait sans témoin.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "24:3",
+   "action": "reecrire",
+   "idee": "La Sagesse sortie de la bouche du Très-Haut est le Verbe, le Fils éternel de Dieu.",
+   "apres": "La Sagesse dit d’elle-même : “Je suis sortie de la bouche du Très-Haut”. L’Église reprend ces mots le 17 décembre, dans la première des grandes antiennes de l’Avent : « Ô Sagesse », sortie de la bouche du Très-Haut. Elle les adresse au Christ, la Parole éternelle du Père : “Au commencement était le Verbe, et le Verbe était auprès de Dieu, et le Verbe était Dieu” (Jean 1:1). La Sagesse qui sort de la bouche de Dieu est son Fils, engendré du Père.",
+   "raison": "",
+   "sources": [
+    "https://fsspx.news/fr/news/preparation-la-fete-noel-les-antiennes-o-17-decembre-27173 (vérifié par l’unité 18, Proverbes 1:20)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "24:8",
+   "action": "reecrire",
+   "idee": "La Sagesse qui dresse sa tente en Israël annonce le Verbe qui a dressé sa tente parmi nous : l’Incarnation.",
+   "apres": "Dieu ordonne à la Sagesse : “Dresse ta tente en Jacob”. Jean reprend l’image pour le Verbe : “le Verbe s’est fait chair, il a dressé sa tente parmi nous” (Jean 1:14). Le verbe grec de Jean, *skēnoō*, est formé sur *skēnos*, « tente » : la Sagesse qui habitait Israël par la Loi vient maintenant habiter parmi les hommes en personne. Dans le Fils fait homme, Dieu demeure avec son peuple.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4637.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "24:19",
+   "action": "reecrire",
+   "idee": "Jésus parle comme la Sagesse de Dieu en personne et appelle tous les hommes à lui.",
+   "apres": "La Sagesse appelle : “Venez à moi”. Jésus reprend ces mots pour lui-même : “Venez à moi, vous tous qui peinez et ployez sous le fardeau, et moi, je vous donnerai le repos” (Matthieu 11:28). Il ajoute : “Prenez sur vous mon joug” (Matthieu 11:29), comme le sage invite à plier le cou sous le joug de la Sagesse (Siracide 51:26). Jésus parle comme la Sagesse en personne, et Paul l’appelle “sagesse de Dieu” (1 Corinthiens 1:24).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "24:21",
+   "action": "reecrire",
+   "idee": "Le désir de Dieu grandit à mesure qu’on le goûte, et le Christ, pain de vie, seul le comble.",
+   "apres": "La Sagesse promet une faim qui se renouvelle : “Ceux qui me mangent auront encore faim”. Jésus, qui parle comme la Sagesse, va plus loin : “Je suis le pain de la vie. Celui qui vient à moi n’aura plus jamais faim, celui qui croit en moi n’aura plus jamais soif” (Jean 6:35). Le désir de Dieu grandit à mesure qu’on le goûte, et le Christ seul le comble, lui qui se donne en nourriture dans l’Eucharistie.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "24:23",
+   "action": "reecrire",
+   "idee": "La Loi de Moïse était un don de la Sagesse de Dieu qui préparait l’Évangile ; son aboutissement est le Christ.",
+   "apres": "Le sage reconnaît la Sagesse de Dieu dans la Loi donnée à Moïse : Dieu s’est fait connaître à Israël par ses commandements. Le Catéchisme appelle la Loi ancienne « une préparation à l’Évangile » (n° 1964). Paul en nomme le terme : “l’aboutissement de la Loi, c’est le Christ, pour que soit justifié tout homme qui croit” (Romains 10:4). La Sagesse qui habitait la Loi se donne en personne dans le Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6P.HTM (CEC 1964)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "25:24",
+   "action": "reecrire",
+   "idee": "Le péché des origines est celui de nos premiers parents, et il atteint tous leurs descendants.",
+   "apres": "Le sage lit la Genèse du côté d’Ève, qui mangea la première du fruit. Paul fait remonter le péché à l’homme : “par un seul homme le péché est entré dans le monde, et par le péché la mort” (Romains 5:12). L’Église enseigne que ce premier péché est celui d’Adam et d’Ève, et qu’il touche la nature humaine qu’ils transmettent à tous leurs descendants (Catéchisme, n° 404). Chacun naît ainsi privé de la sainteté des origines.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 404)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "25:26",
+   "action": "reecrire",
+   "idee": "Le Christ ramène le mariage au dessein du Créateur : l’union des époux est indissoluble.",
+   "apres": "Le sage permet de renvoyer l’épouse, comme la Loi de Moïse le permettait. Jésus remonte au dessein du Créateur : “c’est à cause de la dureté de votre cœur que Moïse vous a permis de renvoyer vos femmes ; mais au commencement, il n’en était pas ainsi” (Matthieu 19:8). Il conclut : “Que l’homme ne sépare donc pas ce que Dieu a uni !” (Matthieu 19:6). Le Catéchisme en tire que l’union des époux « est indissoluble : Dieu lui-même l’a conclue » (n° 1614).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM (CEC 1614)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "26:15",
+   "action": "reecrire",
+   "idee": "La chasteté est une vertu et aussi un don de Dieu.",
+   "apres": "Le sage appelle la femme pudique “grâce entre les grâces”, et il place l’âme chaste au-dessus de tout trésor. L’Église le dit de la chasteté de chacun, homme ou femme : « La chasteté est une vertu morale. Elle est aussi un don de Dieu, une grâce, un fruit de l’œuvre spirituelle » (Catéchisme, n° 2345). Celui qui la cherche la reçoit de Dieu autant qu’il la travaille.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P80.HTM (CEC 2345)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "27:6",
+   "action": "reecrire",
+   "idee": "La parole révèle le cœur : la conversion commence au-dedans.",
+   "apres": "Le sage juge l’homme à sa parole, comme on juge l’arbre à son fruit. Jésus reprend l’image et la conduit jusqu’au cœur : “Chaque arbre se reconnaît à son fruit”, et “la bouche parle de ce qui déborde du cœur” (Luc 6:44-45). La parole montre ce que l’homme porte en lui : c’est donc le cœur qu’il faut convertir pour que la parole devienne bonne.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "27:16",
+   "action": "supprimer",
+   "idee": "Trahir un secret ruine l’amitié.",
+   "apres": "",
+   "raison": "Conseil sur la discrétion entre amis, sans point de foi propre au verset ; le sceau de la confession, que développait l’ancienne note, est étranger au verset.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "28:2",
+   "action": "reecrire",
+   "idee": "Le pardon de Dieu ne pénètre que dans un cœur qui pardonne au prochain.",
+   "apres": "Le sage lie le pardon reçu de Dieu au pardon accordé au prochain, et Jésus en fait une demande du Notre Père : “Remets-nous nos dettes, comme nous-mêmes nous avons remis leurs dettes à ceux qui nous doivent” (Matthieu 6:12). Il ajoute : “si vous ne pardonnez pas aux hommes, votre Père non plus ne pardonnera pas vos fautes” (Matthieu 6:15). Le Catéchisme le dit : ce flot de miséricorde « ne peut pénétrer notre cœur tant que nous n’avons pas pardonné à ceux qui nous ont offensés » (n° 2840).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM (CEC 2840)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "28:13",
+   "action": "reecrire",
+   "idee": "La médisance et la calomnie blessent la réputation du prochain et demandent réparation.",
+   "apres": "Le “rapporteur” répand ce qui nuit au prochain, et “l’homme à la langue double” dit une chose devant lui et une autre derrière. Le Catéchisme nomme ces fautes : la médisance dévoile sans raison valable les défauts d’autrui à ceux qui les ignorent, la calomnie nuit à sa réputation par des paroles contraires à la vérité (n° 2477). Celui qui a terni la réputation d’un autre doit réparer, même s’il a été pardonné (n° 2487).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM (CEC 2477, 2487)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "29:2",
+   "action": "supprimer",
+   "idee": "Prêter et rendre.",
+   "apres": "",
+   "raison": "Conseil de justice dans le prêt, sans point de foi propre au verset ; le don au pauvre comme trésor auprès de Dieu est porté par la note de Siracide 29:11.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "29:11",
+   "action": "reecrire",
+   "idee": "Ce qui est donné aux pauvres devient un trésor auprès de Dieu.",
+   "apres": "Placer son trésor selon les commandements, c’est le donner aux pauvres : le verset suivant parle de l’aumône qui “te délivrera de tout malheur” (Siracide 29:12). Jésus reprend l’image du trésor : “Amassez-vous plutôt des trésors dans le ciel, où ni les mites ni la rouille ne dévorent” (Matthieu 6:20). Ce qui est donné au pauvre n’est pas perdu : Dieu le garde comme un trésor.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "30:1",
+   "action": "reecrire",
+   "idee": "Aimer, c’est corriger : l’éducation chrétienne imite la façon dont Dieu éduque ses enfants.",
+   "apres": "Le sage parle selon les mœurs de son temps, où le fouet faisait partie de l’éducation. L’Écriture garde l’idée qu’aimer, c’est corriger, et elle l’applique à Dieu : “le Seigneur corrige celui qu’il aime” (Hébreux 12:6). Paul demande aux pères de corriger sans blesser : “n’exaspérez pas vos enfants ; élevez-les plutôt en les corrigeant et en les avertissant selon le Seigneur” (Éphésiens 6:4). Le père chrétien éduque à la manière de Dieu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "30:15",
+   "action": "supprimer",
+   "idee": "La santé vaut plus que l’or.",
+   "apres": "",
+   "raison": "Sagesse humaine sans point de foi propre au verset ; la guérison qui vient de Dieu et l’honneur dû au médecin sont portés par la note de Siracide 38:1.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "30:17",
+   "action": "reecrire",
+   "idee": "Devant la souffrance qui fait désirer la mort, l’Église refuse l’euthanasie et demande de soulager.",
+   "apres": "Le sage dit la plainte de celui que la maladie accable : “Mieux vaut la mort qu’une vie amère”. L’Église écoute cette souffrance et lui répond par le soin. Elle enseigne que l’euthanasie, qui met fin à la vie d’un malade, « est moralement irrecevable » (Catéchisme, n° 2277), et elle demande de soulager la douleur : les soins palliatifs « constituent une forme privilégiée de la charité désintéressée » (n° 2279).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM (CEC 2277, 2279)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "30:22",
+   "action": "reecrire",
+   "idee": "La joie véritable est un fruit de l’Esprit Saint.",
+   "apres": "Le sage voit dans la joie du cœur la vie même de l’homme. Paul en donne la source : la joie est un fruit de l’Esprit Saint, nommé aussitôt après l’amour (Galates 5:22). Elle tient à la présence du Seigneur, et Paul demande aux chrétiens de la garder en toute circonstance : “Réjouissez-vous toujours dans le Seigneur ; je le répète, réjouissez-vous” (Philippiens 4:4). La tristesse que le sage veut chasser recule devant cette joie qui vient de Dieu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "31:5",
+   "action": "reecrire",
+   "idee": "L’amour de l’argent est une idolâtrie qui détourne de Dieu.",
+   "apres": "Le sage voit l’amour de l’or conduire à la faute. Paul l’écrit à Timothée : “l’amour de l’argent est une racine de tous les maux ; pour s’y être livrés, certains se sont égarés loin de la foi” (1 Timothée 6:10). L’argent aimé pour lui-même prend la place de Dieu : “Vous ne pouvez pas servir Dieu et l’Argent” (Matthieu 6:24). Le Catéchisme compte l’argent parmi les idoles, car l’idolâtrie « consiste à diviniser ce qui n’est pas Dieu » (n° 2113).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (CEC 2113)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "31:8",
+   "action": "reecrire",
+   "idee": "Le riche qui garde son cœur libre de l’argent le doit à la grâce, car pour Dieu tout est possible.",
+   "apres": "Le sage s’étonne : un riche resté sans tache est si rare qu’il faut le proclamer heureux. Jésus le dit plus fortement : “il est plus facile à un chameau de passer par le trou d’une aiguille qu’à un riche d’entrer dans le règne de Dieu”. Aux disciples stupéfaits, il répond : “Pour les hommes, c’est impossible ; mais pour Dieu, tout est possible” (Matthieu 19:24-26). Le riche qui garde son cœur libre de l’or le doit à la grâce.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "31:27",
+   "action": "supprimer",
+   "idee": "Le vin bu avec mesure réjouit.",
+   "apres": "",
+   "raison": "Conseil de tempérance sur le vin, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "32:1",
+   "action": "reecrire",
+   "idee": "Dans l’Église, l’autorité est un service, à l’exemple du Christ.",
+   "apres": "Celui qui préside le repas sert d’abord les autres. Jésus donne cette règle à ses apôtres pendant le dernier repas : “celui qui commande, comme celui qui sert”, et il se désigne lui-même : “moi, je suis au milieu de vous comme celui qui sert” (Luc 22:26-27). Il vient de leur laver les pieds dans l’Évangile de Jean (Jean 13:14). Dans l’Église, l’autorité reçue du Christ s’exerce comme il l’a exercée, en servant.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "33:12",
+   "action": "reecrire",
+   "idee": "Dieu distribue librement ses dons, mais il ne prédestine personne à l’enfer.",
+   "apres": "Le sage voit Dieu distribuer ses dons comme le potier modèle l’argile, et Paul reprend l’image : “Le potier n’est-il pas maître de son argile, pour faire de la même pâte un vase précieux et un vase ordinaire ?” (Romains 9:21). Dieu est libre dans ses choix. L’Église précise que cette liberté n’est pas un destin : « Dieu ne prédestine personne à aller en enfer », il y faut « une aversion volontaire de Dieu » où l’on persiste jusqu’à la fin (Catéchisme, n° 1037).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM (CEC 1037)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "33:31",
+   "action": "reecrire",
+   "idee": "Dans le Christ, l’esclave est un frère : l’Église condamne toute réduction de l’homme à une marchandise.",
+   "apres": "Le sage demande de traiter l’esclave comme soi-même, puis : “Traite-le en frère” (Siracide 33:32). Paul va au bout de cette parole quand il renvoie l’esclave Onésime à son maître : qu’il le reçoive “non plus comme un esclave, mais bien mieux qu’un esclave : comme un frère bien-aimé” (Philémon 1:16). Dans le Christ, maître et esclave sont frères. L’Église condamne aujourd’hui tout ce qui achète et vend des êtres humains comme des marchandises (Catéchisme, n° 2414).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM (CEC 2414)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "34:5",
+   "action": "reecrire",
+   "idee": "Toute divination est à rejeter : l’avenir se remet à la Providence de Dieu.",
+   "apres": "Le sage tient pour vains les présages et les songes, sauf quand Dieu lui-même visite l’homme (Siracide 34:6). L’Église dit de même : « toutes les formes de divination sont à rejeter », car elles veulent prendre en main l’avenir sans Dieu (Catéchisme, n° 2116). Elle demande au chrétien de s’en remettre « avec confiance entre les mains de la Providence » pour ce qui touche l’avenir (n° 2115).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (CEC 2115-2116)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "34:14",
+   "action": "reecrire",
+   "idee": "La crainte de Dieu délivre de toutes les autres peurs.",
+   "apres": "Qui craint le Seigneur “ne redoute rien” : une seule crainte délivre de toutes les autres. Jésus le dit aux disciples qu’il envoie en mission : “Ne craignez pas ceux qui tuent le corps sans pouvoir tuer l’âme ; craignez plutôt celui qui peut faire périr, dans la géhenne, l’âme aussi bien que le corps” (Matthieu 10:28). Cette crainte est celle d’un fils qui ne veut pas perdre son Père, et elle va avec l’espérance : “Dieu est son espérance”, dit le sage.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "34:20",
+   "action": "reecrire",
+   "idee": "Le culte rendu à Dieu ne se sépare pas de la justice envers les pauvres.",
+   "apres": "L’offrande prise sur le bien des pauvres, Dieu la voit comme le meurtre d’un fils sous les yeux de son père. Saint Jean Chrysostome le redisait aux fidèles qui ornaient les églises : tu veux honorer le corps du Christ, ne le méprise pas quand il est nu ; ne l’honore pas ici par des étoffes de soie pour le laisser dehors souffrir du froid (Homélies sur Matthieu, 50, 4). Le culte rendu à Dieu ne se sépare pas de la justice envers le pauvre.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/200150.htm (Homélie 50 sur Matthieu, 4)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "34:22",
+   "action": "reecrire",
+   "idee": "Priver l’ouvrier de son juste salaire est un péché qui crie vers le ciel.",
+   "apres": "Priver l’ouvrier de son salaire, c’est “verser le sang”. Jacques reprend l’accusation contre les riches : “Voici qu’il crie, le salaire dont vous avez frustré les ouvriers” (Jacques 5:4). L’Église compte ce péché parmi les « péchés qui crient vers le ciel » (Catéchisme, n° 1867), et elle enseigne : « Le juste salaire est le fruit légitime du travail. Le refuser ou le retenir, peut constituer une grave injustice » (n° 2434).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (CEC 1867)",
+    "https://www.vatican.va/archive/FRA0013/__P88.HTM (CEC 2434)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "34:26",
+   "action": "reecrire",
+   "idee": "Les œuvres de pénitence valent par la conversion du cœur.",
+   "apres": "Jeûner pour ses péchés puis les recommencer, c’est se laver après avoir touché un mort et le toucher de nouveau. Joël demande une pénitence qui atteint le cœur : “Déchirez vos cœurs et non vos vêtements, et revenez au Seigneur votre Dieu” (Joël 2:13). Le Catéchisme le dit des œuvres de pénitence : sans la conversion du cœur, elles « restent stériles et mensongères » (n° 1430). Le jeûne vaut par le retour à Dieu qu’il exprime.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1430)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "35:4",
+   "action": "reecrire",
+   "idee": "L’aumône est un sacrifice offert à Dieu.",
+   "apres": "Pour le sage, l’aumône est un “sacrifice de louange”, une offrande faite à Dieu. La lettre aux Hébreux l’entend de même. Par le Christ, “offrons donc sans cesse à Dieu un sacrifice de louange”, dit-elle, et elle ajoute : “N’oubliez pas la bienfaisance et le partage, car c’est à de tels sacrifices que Dieu prend plaisir” (Hébreux 13:15-16). Ce qui est donné au pauvre monte vers Dieu comme une offrande.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "35:11",
+   "action": "reecrire",
+   "idee": "Dieu aime celui qui donne avec joie.",
+   "apres": "Le sage veut un visage joyeux à chaque offrande. Paul le redit aux Corinthiens au moment d’une collecte pour les chrétiens de Jérusalem : “Que chacun donne selon ce qu’il a décidé dans son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie” (2 Corinthiens 9:7). Dieu regarde le cœur de celui qui donne plus que la valeur du don.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "35:21",
+   "action": "reecrire",
+   "idee": "L’humilité est le fondement de la prière : Dieu entend celui qui se sait pauvre devant lui.",
+   "apres": "La prière de l’humble “traverse les nuées” et parvient jusqu’à Dieu. Jésus en donne l’exemple avec le collecteur d’impôts qui n’ose pas lever les yeux et prie : “Mon Dieu, prends pitié du pécheur que je suis !” C’est lui qui “redescendit chez lui justifié” (Luc 18:13-14). Le Catéchisme le dit de toute prière : « L’humilité est le fondement de la prière » (n° 2559).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM (CEC 2559)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "36:1",
+   "action": "reecrire",
+   "idee": "L’Église prie pour que tous les peuples reconnaissent le seul vrai Dieu.",
+   "apres": "Cette prière d’Israël opprimé demande que les nations apprennent “qu’il n’y a pas d’autre Dieu que toi, Seigneur” (Siracide 36:5). L’Église l’a reçue dans sa prière : la Liturgie des Heures la chante comme cantique aux laudes, la prière du matin, le lundi de la deuxième semaine, et saint Jean-Paul II l’a commentée le 23 janvier 2002. L’Église y demande ce que Jésus apprend à demander : “que ton nom soit sanctifié” (Matthieu 6:9), c’est-à-dire que Dieu soit connu de tous.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/en/audiences/2002/documents/hf_jp-ii_aud_20020123.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "36:9",
+   "action": "supprimer",
+   "idee": "Cri contre l’ennemi.",
+   "apres": "",
+   "raison": "L’ancienne note donnait un enseignement général sur l’amour des ennemis, sans point de foi propre au verset ; la prière de Siracide 36 a sa note sous 36:1.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "36:13",
+   "action": "reecrire",
+   "idee": "Le Christ rassemble dans l’unité les enfants de Dieu dispersés, et l’Église est le signe de cette unité.",
+   "apres": "Le peuple prie Dieu de rassembler les tribus dispersées de Jacob. Jean voit cette prière exaucée au-delà d’Israël : Jésus allait mourir “non pas pour la nation seulement, mais aussi pour rassembler dans l’unité les enfants de Dieu dispersés” (Jean 11:52). L’Église se reconnaît dans ce rassemblement : le concile Vatican II la dit « le signe et le moyen de l’union intime avec Dieu et de l’unité de tout le genre humain » (Lumen gentium, n° 1).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 1)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "36:26",
+   "action": "reecrire",
+   "idee": "L’homme et la femme sont créés l’un pour l’autre, selon le dessein de Dieu.",
+   "apres": "“Une aide qui lui correspond” : le sage reprend les mots de la Genèse, où Dieu dit avant de créer la femme : “Il n’est pas bon que l’homme soit seul. Je vais lui faire une aide qui lui corresponde” (Genèse 2:18). L’épouse est le premier des biens parce que Dieu l’a voulue pour l’homme, et l’homme pour elle. Le Catéchisme dit que Dieu les a voulus « l’un pour l’autre », et qu’il « les a créés pour une communion de personnes » (n° 372).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 372)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "37:15",
+   "action": "supprimer",
+   "idee": "Prier avant de décider.",
+   "apres": "",
+   "raison": "Idée juste mais générale, qui conviendrait sous de nombreux versets ; la demande de la sagesse dans la prière est portée par la note de Siracide 51:13.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "38:1",
+   "action": "reecrire",
+   "idee": "Dieu guérit par le médecin, et le Christ est le médecin des âmes et des corps.",
+   "apres": "Le sage demande d’honorer le médecin, car “le Seigneur l’a créé”, et il précise : “c’est du Très-Haut que vient la guérison” (Siracide 38:2). Le soin des malades sert l’œuvre de Dieu. Jésus se donne lui-même ce nom : “Ce ne sont pas les bien portants qui ont besoin du médecin, mais les malades” (Matthieu 9:12), et le Catéchisme l’appelle « médecin de nos âmes et de nos corps » (n° 1421).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P40.HTM (CEC 1421)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "38:9",
+   "action": "reecrire",
+   "idee": "Prière, pardon des péchés et guérison se rejoignent dans le sacrement de l’onction des malades.",
+   "apres": "Le malade prie, renonce à sa faute, puis laisse agir le médecin (Siracide 38:12) : le sage tient ensemble la guérison du corps et celle du cœur. Jacques les réunit dans un geste de l’Église : “L’un de vous est-il malade ? Qu’il appelle les presbytres de l’Église”, c’est-à-dire les anciens, les prêtres, et “la prière de la foi sauvera le malade, et le Seigneur le relèvera ; s’il a commis des péchés, ils lui seront pardonnés” (Jacques 5:14-15). L’Église y reconnaît le sacrement de l’onction des malades.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "38:16",
+   "action": "reecrire",
+   "idee": "Le corps des défunts s’honore dans l’espérance de la résurrection.",
+   "apres": "Le sage demande de pleurer le mort et de ne pas négliger sa sépulture. L’Église compte l’ensevelissement des morts parmi les œuvres de miséricorde, et le Catéchisme en donne la raison : « Les corps des défunts doivent être traités avec respect et charité dans la foi et l’espérance de la résurrection » (n° 2300). Le corps mis en terre attend de ressusciter, et c’est pour cela que le chrétien l’honore.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM (CEC 2300)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "38:23",
+   "action": "reecrire",
+   "idee": "Le chrétien pleure ses morts dans l’espérance de la résurrection.",
+   "apres": "Le sage demande de laisser reposer le mort et de se consoler. Paul donne à cette consolation sa raison : “pour que vous ne soyez pas dans la tristesse comme les autres, qui n’ont pas d’espérance. Car si nous croyons que Jésus est mort et qu’il est ressuscité, de même ceux qui se sont endormis, Dieu, par Jésus, les emmènera avec lui” (1 Thessaloniciens 4:13-14). Le chrétien pleure ses morts dans l’espérance de les retrouver.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "38:34",
+   "action": "reecrire",
+   "idee": "Le travail fait devant Dieu devient prière et chemin de sainteté.",
+   "apres": "Les artisans ne siègent pas au conseil, mais “ils soutiennent l’édifice du monde, et leur prière est dans l’exercice de leur métier”. Le travail fait devant Dieu devient prière. Le Catéchisme l’enseigne : « Le travail peut être un moyen de sanctification et une animation des réalités terrestres dans l’Esprit du Christ » (n° 2427). Jésus lui-même a travaillé de ses mains, et à Nazareth on l’appelait “le charpentier” (Marc 6:3).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P88.HTM (CEC 2427)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "39:1",
+   "action": "reecrire",
+   "idee": "Le disciple lit l’Écriture comme un trésor où il trouve le Christ, dans l’Ancien comme dans le Nouveau Testament.",
+   "apres": "Le sage médite la Loi, scrute la sagesse des anciens et les prophéties : il reçoit ce qui lui a été transmis pour y chercher Dieu. Jésus donne ce portrait au disciple : “tout scribe devenu disciple du royaume des Cieux est comparable à un maître de maison qui tire de son trésor du neuf et de l’ancien” (Matthieu 13:52). L’ancien et le neuf parlent du Christ, et saint Jérôme le résume : « ignorer les Écritures, c’est ignorer le Christ » (Catéchisme, n° 133).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PT.HTM (CEC 133)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "39:16",
+   "action": "reecrire",
+   "idee": "Toute la création, matière comprise, est bonne parce que Dieu l’a faite.",
+   "apres": "“Toutes les œuvres du Seigneur sont très bonnes” : le sage reprend le regard de Dieu au soir de la création : “Et Dieu vit tout ce qu’il avait fait : cela était très bon” (Genèse 1:31). L’Église tient fermement cette bonté. Le Catéchisme rappelle qu’elle a dû, à plusieurs reprises, « défendre la bonté de la création, y compris du monde matériel » (n° 299). Le mal ne vient pas de ce que Dieu a fait.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 299)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "39:17",
+   "action": "reecrire",
+   "idee": "La Providence conduit tout, même ce dont nous ne voyons pas encore le sens.",
+   "apres": "Le sage arrête la question “À quoi bon ?” : “tout se comprendra en son temps”. Le Catéchisme dit la même confiance : les chemins de la Providence nous sont souvent inconnus, et nous ne les connaîtrons pleinement qu’à la fin, quand nous verrons Dieu « face à face » (n° 314). D’ici là, le croyant s’en remet à Dieu, qui conduit toutes choses, même celles dont il ne voit pas le sens.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 314)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "40:1",
+   "action": "reecrire",
+   "idee": "La peine des fils d’Adam vient du péché des origines, et la création attend d’en être libérée.",
+   "apres": "“Un joug pesant accable les fils d’Adam”, de la naissance jusqu’au retour à la terre. L’Église rattache cette peine au premier péché : après la faute, l’harmonie de l’homme avec la création est brisée, et la mort entre dans l’histoire humaine (Catéchisme, n° 400). Paul ouvre pourtant une espérance : la création qui gémit “sera libérée de l’esclavage de la corruption, pour entrer dans la glorieuse liberté des enfants de Dieu” (Romains 8:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 400)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "40:28",
+   "action": "supprimer",
+   "idee": "Ne pas mendier.",
+   "apres": "",
+   "raison": "Conseil de dignité sociale, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "41:3",
+   "action": "reecrire",
+   "idee": "Grâce au Christ, la mort chrétienne a un sens positif.",
+   "apres": "Le sage demande de ne pas redouter la mort, sort commun de tous les hommes. La foi chrétienne lui donne un sens nouveau. Paul écrit : “pour moi, vivre c’est le Christ, et mourir est un gain” (Philippiens 1:21), et le Catéchisme cite ces mots pour dire : « Grâce au Christ, la mort chrétienne a un sens positif » (n° 1010). Pour celui qui vit dans le Christ, mourir, c’est aller vers lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1010)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "41:12",
+   "action": "supprimer",
+   "idee": "Prendre soin de son nom.",
+   "apres": "",
+   "raison": "Soin de la réputation : sagesse humaine sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "42:1",
+   "action": "reecrire",
+   "idee": "Le disciple ne rougit pas de la Loi de Dieu ni du Christ devant les hommes.",
+   "apres": "Le sage distingue deux hontes : celle qui retient de trahir un secret, et celle qui fait rougir de la Loi de Dieu devant les autres. On appelle cette seconde honte le respect humain. Jésus l’écarte de ses disciples : “Celui qui aura honte de moi et de mes paroles devant cette génération adultère et pécheresse, le Fils de l’homme aussi aura honte de lui” (Marc 8:38). Paul pouvait écrire : “je n’ai pas honte de l’Évangile” (Romains 1:16).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "42:14",
+   "action": "reecrire",
+   "idee": "L’homme et la femme ont une égale dignité, créés ensemble à l’image de Dieu.",
+   "apres": "Ce jugement sur la femme porte la marque d’une société ancienne. L’Écriture conduit plus loin. Dès la création, l’homme et la femme sont faits ensemble à l’image de Dieu : “homme et femme il les créa” (Genèse 1:27). Le Catéchisme enseigne qu’ils sont créés « dans une parfaite égalité en tant que personnes humaines » (n° 369), et Paul ajoute que dans le Christ “il n’y a plus l’homme et la femme : car tous, vous n’êtes qu’un dans le Christ Jésus” (Galates 3:28).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 369)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "42:16",
+   "action": "reecrire",
+   "idee": "La création est pleine de la gloire de Dieu, que l’Église chante avec les séraphins dans le Sanctus.",
+   "apres": "“L’œuvre du Seigneur est pleine de sa gloire” : le sage entend dans la création le chant des séraphins vus par Isaïe, “Saint, saint, saint, le Seigneur de l’univers ! Toute la terre est remplie de sa gloire” (Isaïe 6:3). L’Église reprend ce chant à chaque messe dans le Sanctus : « Le ciel et la terre sont remplis de ta gloire ». Elle loue Dieu avec les anges pour la gloire qui remplit ses œuvres.",
+   "raison": "",
+   "sources": [
+    "https://www.sos-messe.fr/messe-de-saint-andre (Sanctus, texte AELF)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "43:7",
+   "action": "reecrire",
+   "idee": "Pâques, fixée d’après la lune comme la Pâque d’Israël, accomplit la Pâque juive.",
+   "apres": "La lune réglait les fêtes d’Israël : la Pâque se célébrait “le premier mois, le quatorzième jour” (Lévitique 23:5), à la pleine lune. L’Église a gardé ce lien entre la Pâque juive et celle du Christ : au concile de Nicée, en 325, les Églises se sont accordées pour célébrer Pâques « le dimanche qui suit la pleine lune (14 Nisan) après l’équinoxe de printemps » (Catéchisme, n° 1170). La résurrection du Christ accomplit la Pâque d’Israël.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P34.HTM (CEC 1170)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "43:11",
+   "action": "reecrire",
+   "idee": "La beauté des créatures conduit à louer leur Créateur.",
+   "apres": "Le sage s’arrête devant la beauté de l’arc-en-ciel et bénit celui qui l’a fait. Le livre de la Sagesse donne la raison de ce mouvement : “la grandeur et la beauté des créatures font, par analogie, contempler leur Auteur” (Sagesse 13:5). L’arc-en-ciel porte en plus une promesse : Dieu l’a mis dans les nuées comme “le signe de l’Alliance entre moi et la terre” (Genèse 9:13).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "43:27",
+   "action": "reecrire",
+   "idee": "Dieu dépasse infiniment ses œuvres et leur est pourtant présent au plus intime ; il n’est pas le monde.",
+   "apres": "“Il est tout” : la formule dit la grandeur de Dieu, que le verset suivant place “au-dessus de toutes ses œuvres” (Siracide 43:28). Elle ne fait pas du monde une partie de Dieu. Le Catéchisme tient ensemble les deux vérités : Dieu est « infiniment plus grand que toutes ses œuvres », et il est pourtant « présent au plus intime de ses créatures » (n° 300). Paul le dit : “tout est de lui, et par lui, et pour lui” (Romains 11:36).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 300, qui cite Siracide 43:28)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "43:30",
+   "action": "reecrire",
+   "idee": "Dieu dépasse toujours ce que nous disons de lui : notre langage sur Dieu doit sans cesse se purifier.",
+   "apres": "On a beau exalter Dieu de toutes ses forces, “il vous dépassera toujours”. L’Église en a fait une règle pour parler de lui : le IVe concile du Latran, en 1215, enseigne qu’entre le Créateur et la créature on ne peut marquer aucune ressemblance sans que la dissemblance soit plus grande encore (Catéchisme, n° 43). Nos mots disent vrai de Dieu sans pouvoir l’enfermer, et la louange reste toujours en deçà de lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PD.HTM (CEC 43)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "44:1",
+   "action": "reecrire",
+   "idee": "L’Église continue l’éloge des justes : la mémoire des saints soutient ceux qui viennent après eux.",
+   "apres": "Le sage ouvre l’éloge des “hommes illustres” d’Israël, d’Hénok jusqu’au grand prêtre Simon (Siracide 50:1). La lettre aux Hébreux fait le même parcours des croyants de l’Ancien Testament, puis elle en tire la leçon : “entourés d’une si grande nuée de témoins, rejetons tout fardeau et le péché qui nous enveloppe si facilement” (Hébreux 12:1). L’Église poursuit cet éloge en fêtant ses saints, dont l’exemple soutient ceux qui sont encore en route.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "44:16",
+   "action": "reecrire",
+   "idee": "Sans la foi, il est impossible de plaire à Dieu : Hénok en est le témoin.",
+   "apres": "Hénok “plut au Seigneur” et fut enlevé. La lettre aux Hébreux en fait un témoin de la foi : “Par la foi, Hénoch fut enlevé pour ne pas voir la mort”, et elle en tire aussitôt une règle : “sans la foi, il est impossible de plaire à Dieu” (Hébreux 11:5-6). Le sage voit aussi en Hénok un “modèle de conversion” pour les générations : sa vie tournée vers Dieu montre le chemin du retour.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "44:17",
+   "action": "reecrire",
+   "idee": "Le salut de Noé dans l’arche préfigure le baptême.",
+   "apres": "Noé, trouvé juste, sauve un reste de l’humanité dans l’arche. Pierre lit ce salut comme une annonce du baptême : dans l’arche, “quelques personnes, huit en tout, furent sauvées à travers l’eau. Cette eau, aujourd’hui, vous sauve à votre tour par le baptême, dont elle était la figure” (1 Pierre 3:20-21). Le Catéchisme le redit : « L’Église a vu dans l’Arche de Noé une préfiguration du salut par le Baptême » (n° 1219).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM (CEC 1219)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "44:19",
+   "action": "reecrire",
+   "idee": "Abraham est père de tous les croyants par sa foi.",
+   "apres": "Abraham est “l’illustre père d’une multitude de nations”, et Paul dit comment il l’est devenu : par la foi. “Espérant contre toute espérance, il crut et devint ainsi le père d’une multitude de nations” (Romains 4:18). Sa paternité s’étend à tous ceux qui croient comme lui, Juifs ou païens, car “Il est notre père à tous” (Romains 4:16).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "45:4",
+   "action": "reecrire",
+   "idee": "Moïse, médiateur doux et humble, annonce le Christ doux et humble de cœur.",
+   "apres": "Dieu choisit Moïse “pour sa fidélité et sa douceur”. Le livre des Nombres le disait déjà : “Moïse était un homme très humble, plus qu’aucun homme sur la face de la terre” (Nombres 12:3). Le médiateur de l’ancienne Alliance annonce celui de la nouvelle, qui se présente ainsi : “je suis doux et humble de cœur” (Matthieu 11:29).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "45:7",
+   "action": "reecrire",
+   "idee": "Le sacerdoce éternel promis à Aaron s’accomplit dans le sacerdoce du Christ, qui ne passe pas.",
+   "apres": "Dieu conclut avec Aaron “une Alliance éternelle” et lui donne le sacerdoce. La lettre aux Hébreux montre où mène cette promesse. Les prêtres de la lignée d’Aaron “se sont succédé en grand nombre, parce que la mort les empêchait de durer” ; le Christ, lui, “parce qu’il demeure pour toujours, possède un sacerdoce qui ne passe pas” (Hébreux 7:23-24). Le sacerdoce éternel promis à Aaron s’accomplit dans celui du Christ.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "45:22",
+   "action": "reecrire",
+   "idee": "Le prêtre a le Seigneur pour part et pour héritage : c’est le sens du mot clerc.",
+   "apres": "Le Seigneur est la part d’Aaron, comme il le lui avait dit : “c’est moi qui suis ta part et ton héritage au milieu des fils d’Israël” (Nombres 18:20). Saint Jérôme y rattache le mot « clerc », du grec *klēros*, « part », « héritage » : le clerc a le Seigneur pour part, ou il est lui-même la part du Seigneur (Lettre 52, à Népotien, 5). Celui qui sert l’autel reçoit Dieu pour héritage.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/3001052.htm (Lettre 52, 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "45:23",
+   "action": "reecrire",
+   "idee": "Le zèle pour Dieu trouve son accomplissement dans le Christ dévoré par le zèle de la maison de son Père.",
+   "apres": "Pinhas est loué pour son “zèle” : quand le peuple se livra aux idoles de Moab, il défendit l’honneur de Dieu, et le fléau s’arrêta (Nombres 25:7-11). Le Psaume le rappelle : “Pinhas se leva, il fit justice, et le fléau s’arrêta” (Psaumes 106:30). Le Christ porte ce zèle à son accomplissement quand il chasse les marchands du Temple, et ses disciples se rappellent l’Écriture : “Le zèle de ta maison me dévorera” (Jean 2:17).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "46:1",
+   "action": "reecrire",
+   "idee": "Josué porte le nom de Jésus, « Dieu sauve », et annonce le Sauveur.",
+   "apres": "Josué fut grand, “fidèle à son nom”. Moïse lui avait donné ce nom (Nombres 13:16), *Yehoshua* en hébreu : c’est aussi le nom de Jésus, qui veut dire « Dieu sauve » (Catéchisme, n° 430). Josué fit entrer Israël dans la terre promise. L’ange annonce à Joseph ce que fera l’enfant qui portera ce nom : “c’est lui qui sauvera son peuple de ses péchés” (Matthieu 1:21).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3091.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 430)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "46:20",
+   "action": "supprimer",
+   "idee": "Samuel prophétise après sa mort.",
+   "apres": "",
+   "raison": "Rappel du récit d’Endor (1 Samuel 28), sans point de foi propre au verset ; le rejet de la divination est porté par la note de Siracide 34:5.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "47:8",
+   "action": "reecrire",
+   "idee": "La prière de David, inspirée par l’Esprit Saint, est devenue celle de l’Église.",
+   "apres": "David chantait des hymnes “de tout son cœur” et “aima celui qui l’avait fait”. Jésus cite un de ses psaumes en disant que “David lui-même, inspiré par l’Esprit Saint”, l’a prononcé (Marc 12:36) : la prière du roi est aussi parole de Dieu. L’Église l’a reçue comme telle, et elle prie les psaumes chaque jour dans la Liturgie des Heures.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "47:11",
+   "action": "reecrire",
+   "idee": "Dieu pardonne le péché le plus grave à celui qui le reconnaît.",
+   "apres": "“Le Seigneur pardonna ses péchés” : David avait commis l’adultère et fait tuer Urie. Dès qu’il avoue, “J’ai péché contre le Seigneur”, le prophète Natan lui répond : “Le Seigneur, de son côté, a pardonné ton péché” (2 Samuel 12:13). Le psaume 51, le Miserere, est rattaché par son titre à ce moment (Psaumes 51:2). Aucune faute n’est trop grave pour le pardon de Dieu quand le pécheur la reconnaît.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "47:22",
+   "action": "reecrire",
+   "idee": "Dieu reste fidèle à sa promesse à David, accomplie en Jésus, racine de David.",
+   "apres": "Malgré les fautes de Salomon et la division du royaume, Dieu laisse “à David une racine issue de lui” : sa promesse demeure. Isaïe l’annonçait : “Un rameau sortira de la souche de Jessé” (Isaïe 11:1), Jessé étant le père de David. Jésus ressuscité reprend ce titre pour lui-même : “Je suis la racine et la descendance de David” (Apocalypse 22:16).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "48:1",
+   "action": "reecrire",
+   "idee": "La prière du juste est puissante : Élie en est le modèle.",
+   "apres": "Élie est “prophète pareil au feu” : à sa prière, “le feu du Seigneur tomba du ciel” sur le Carmel (1 Rois 18:38). Jacques le donne en modèle à tous les croyants : “Élie était un homme semblable à nous ; il pria avec instance pour qu’il ne pleuve pas, et il ne tomba pas de pluie sur la terre pendant trois ans et six mois” (Jacques 5:17). Juste avant, il écrit : “La prière du juste agit avec une grande puissance” (Jacques 5:16).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "48:10",
+   "action": "reecrire",
+   "idee": "Le retour d’Élie annoncé s’accomplit en Jean le Baptiste, précurseur du Christ.",
+   "apres": "Malachie annonçait le retour d’Élie avant le jour du Seigneur : “Il ramènera le cœur des pères vers leurs enfants” (Malachie 3:24). L’ange applique cette parole à Jean le Baptiste : il marchera “avec l’esprit et la puissance d’Élie, pour ramener le cœur des pères vers leurs enfants” (Luc 1:17). Jésus le confirme : “Élie est déjà venu, et ils ne l’ont pas reconnu” (Matthieu 17:12). Jean prépare la venue du Christ en appelant à la conversion.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "48:13",
+   "action": "supprimer",
+   "idee": "Le corps d’Élisée prophétise après sa mort.",
+   "apres": "",
+   "raison": "La vénération des reliques est portée par la note de 2 Rois 13:21, qui raconte le prodige et cite déjà ce verset.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "48:24",
+   "action": "reecrire",
+   "idee": "Les promesses de consolation d’Isaïe s’accomplissent dans le Christ.",
+   "apres": "Isaïe “consola les affligés de Sion” : son livre en garde l’appel, “Consolez, consolez mon peuple, dit votre Dieu” (Isaïe 40:1). Il “vit les derniers temps”, et le Nouveau Testament lit ses oracles comme accomplis dans le Christ. À Nazareth, Jésus lit le rouleau d’Isaïe, “L’Esprit du Seigneur est sur moi”, puis déclare : “Aujourd’hui s’est accompli ce passage de l’Écriture que vous venez d’entendre” (Luc 4:18-21).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "49:7",
+   "action": "reecrire",
+   "idee": "Toute vie humaine est connue et voulue de Dieu dès la conception.",
+   "apres": "Jérémie fut “consacré prophète dès le sein maternel”, comme Dieu le lui avait dit : “Avant de te former dans le ventre de ta mère, je te connaissais” (Jérémie 1:5). Le Catéchisme cite cette parole pour fonder le respect de toute vie dès son commencement : « La vie humaine doit être respectée et protégée de manière absolue depuis le moment de la conception » (n° 2270). Avant de naître, chacun est connu de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM (CEC 2270, qui cite Jérémie 1:5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "49:8",
+   "action": "reecrire",
+   "idee": "L’existence des anges est une vérité de foi ; les chérubins servent la gloire de Dieu.",
+   "apres": "Ézéchiel voit la gloire de Dieu sur un char porté par des êtres vivants, et il comprend ensuite “que c’étaient des chérubins” (Ézéchiel 10:20). L’Écriture place ces anges auprès du trône de Dieu, au service de sa gloire. L’Église enseigne que l’existence des anges, êtres spirituels créés par Dieu, est « une vérité de foi » (Catéchisme, n° 328).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (CEC 328)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "49:16",
+   "action": "reecrire",
+   "idee": "Adam est la figure du Christ, le dernier Adam, en qui s’éclaire le mystère de l’homme.",
+   "apres": "Le sage place Adam au-dessus de tout vivant. Paul voit en lui l’annonce d’un autre : Adam “est la figure de celui qui devait venir” (Romains 5:14). Le premier Adam reçut la vie ; “le dernier Adam est devenu un esprit qui donne la vie” (1 Corinthiens 15:45). Le Catéchisme le dit avec le concile Vatican II : « c’est seulement dans le mystère du Verbe incarné que s’éclaire véritablement le mystère de l’homme » (n° 359).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 359)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "50:11",
+   "action": "reecrire",
+   "idee": "La beauté du culte sert la gloire de Dieu.",
+   "apres": "Le grand prêtre Simon, vêtu de sa “robe de gloire”, faisait “resplendir l’enceinte du sanctuaire”. La beauté du culte sert la gloire de Dieu. Le concile Vatican II demande, pour les églises, les vêtements et les objets du culte, que l’on recherche « une noble beauté plutôt que la seule somptuosité » (Sacrosanctum Concilium, n° 124).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html (n° 124)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "50:17",
+   "action": "reecrire",
+   "idee": "L’adoration est la première attitude de la créature devant son Créateur, et le corps y prend part.",
+   "apres": "Le peuple tombe “face contre terre pour adorer son Seigneur”. L’adoration, dit le Catéchisme, est « la première attitude de l’homme qui se reconnaît créature devant son Créateur » (n° 2628). Le corps la dit avec l’âme : Ézéchiel tombe ainsi devant la gloire de Dieu (Ézéchiel 1:28), et l’Église garde ce geste : le Vendredi saint, les prêtres ouvrent la célébration de la Passion en se prosternant.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P91.HTM (CEC 2628)",
+    "https://fr.wikipedia.org/wiki/Vendredi_saint",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "50:20",
+   "action": "reecrire",
+   "idee": "La bénédiction du grand prêtre s’accomplit dans celle du Christ ressuscité, qui monte au ciel en bénissant.",
+   "apres": "Le grand prêtre lève les mains sur l’assemblée et donne “de ses lèvres la bénédiction du Seigneur”, celle que Dieu avait confiée à Aaron : “Que le Seigneur te bénisse et te garde !” (Nombres 6:24). Luc achève son Évangile sur le même geste : Jésus ressuscité, “levant les mains, il les bénit”, et “tandis qu’il les bénissait, il se sépara d’eux et fut emporté au ciel” (Luc 24:50-51).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "50:26",
+   "action": "reecrire",
+   "idee": "Dans le Christ, aucun peuple n’est exclu du salut, pas même le peuple méprisé.",
+   "apres": "Le sage dit son aversion pour “le peuple insensé qui habite Sichem”, les Samaritains. Jésus prend le chemin inverse : à Sychar, en Samarie (Jean 4:5), il demande à boire à une Samaritaine, qui s’en étonne : “Les Juifs, en effet, évitent tout contact avec les Samaritains” (Jean 4:9). Il fait d’un Samaritain le modèle de l’amour du prochain (Luc 10:33). Dans le Christ, aucun peuple n’est exclu du salut.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "51:13",
+   "action": "reecrire",
+   "idee": "La sagesse est un don de Dieu qui se demande dans la prière.",
+   "apres": "“J’ai cherché ouvertement la sagesse dans ma prière” : le sage l’a demandée à Dieu avant de l’étudier. Jacques en fait une promesse : “Si l’un de vous manque de sagesse, qu’il la demande à Dieu, qui donne à tous généreusement, sans rien reprocher, et elle lui sera donnée” (Jacques 1:5). La sagesse est un don, et l’Église la compte parmi les sept dons du Saint-Esprit (Catéchisme, n° 1831).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM (CEC 1831)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "51:25",
+   "action": "reecrire",
+   "idee": "Le don de Dieu est gratuit : la grâce ne s’achète pas.",
+   "apres": "La sagesse s’acquiert “sans argent” : le sage reprend l’appel d’Isaïe, “Même sans argent, venez, achetez et mangez” (Isaïe 55:1). L’Apocalypse le redit à la fin de l’Écriture : “que celui qui le désire reçoive gratuitement de l’eau de la vie” (Apocalypse 22:17). Le don de Dieu ne s’achète pas, et le Catéchisme appelle la grâce « la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (n° 1996).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 1996)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ]
+}

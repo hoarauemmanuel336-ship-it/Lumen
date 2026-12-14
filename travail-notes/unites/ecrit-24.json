@@ -1,0 +1,1152 @@
+{
+ "unite": 24,
+ "decisions": [
+  {
+   "livre": "jeremie",
+   "ref": "1:4",
+   "action": "supprimer",
+   "idee": "La parole de Dieu est donnée au prophète.",
+   "apres": "",
+   "raison": "Formule d’introduction d’oracle qui revient des dizaines de fois dans le livre ; l’idée de la parole de Dieu donnée par les prophètes passe sous 1:9 (note ajoutée), où le geste de Dieu la porte.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Dieu connaît et choisit chaque personne avant sa naissance : toute vie humaine est voulue de lui dès son commencement.",
+   "apres": "Dieu connaissait Jérémie avant de le former, et il l’avait consacré avant sa naissance. Paul dit la même chose de lui-même : Dieu “m’avait mis à part dès le sein de ma mère” (Galates 1:15). L’Église cite ce verset pour enseigner que toute vie humaine est voulue de Dieu dès son origine : elle « doit être respectée et protégée de manière absolue depuis le moment de la conception » (Catéchisme, n° 2270).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM (CEC 2270, cite Jr 1, 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "La mission reçue de Dieu repose sur sa présence auprès de l’envoyé.",
+   "apres": "À Jérémie qui se disait trop jeune (Jérémie 1:6), Dieu répond par une promesse de présence : “je suis avec toi”. Il avait répondu de même à Moïse : “Je serai avec toi” (Exode 3:12). Le Christ ressuscité le promet à son tour à ceux qu’il envoie : “je suis avec vous tous les jours, jusqu’à la fin du monde” (Matthieu 28:20). Celui que Dieu envoie ne part jamais seul.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "1:9",
+   "action": "ajouter",
+   "idee": "Dieu parle par les prophètes : leurs paroles sont les siennes.",
+   "apres": "Dieu touche la bouche de Jérémie : les paroles que dira le prophète seront celles de Dieu. C’est la promesse faite à Moïse au sujet d’un prophète à venir : “je mettrai mes paroles dans sa bouche” (Deutéronome 18:18). L’Église le confesse dans le Credo, où elle dit de l’Esprit Saint : « il a parlé par les prophètes ». À travers des mots d’hommes, c’est Dieu lui-même qui parle.",
+   "raison": "",
+   "sources": [
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html (Symbole de Nicée-Constantinople)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "Dieu veille sur sa parole jusqu’à son accomplissement : on peut s’y fier entièrement.",
+   "apres": "Jérémie voit une branche d’amandier, en hébreu *shaqed*, et Dieu lui répond : “je veille”, *shoqed*. Le nom de l’arbre vient du verbe *shaqad*, « veiller », si bien que la vision et la parole se répondent. Ce que Dieu a dit, il le garde jusqu’à ce que cela arrive. Le Catéchisme fonde là-dessus la confiance du croyant : Dieu est la Vérité même, ses paroles ne peuvent tromper, et l’on peut se fier à sa parole en toutes choses (n° 215).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/1-11.htm (8247, « from shaqad »)",
+    "https://biblehub.com/text/jeremiah/1-12.htm (8245 shaqad, « to watch »)",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 215)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "1:17",
+   "action": "supprimer",
+   "idee": "Dieu affermit l’envoyé devant ceux qui s’opposent à lui.",
+   "apres": "",
+   "raison": "L’idée (ne pas craindre, Dieu soutient celui qu’il envoie) est déjà portée par 1:8 ; la note actuelle tient à un détail de vêtement et au lectionnaire, sans point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "L’Alliance est un amour de fiançailles entre Dieu et son peuple, que l’Église vit avec le Christ.",
+   "apres": "Dieu se souvient du désert comme du temps des fiançailles : Israël le suivait sans rien posséder, sur une terre où l’on ne sème pas, et Dieu appelle cela un amour de fiancée. Les prophètes voient l’Alliance comme un mariage, et Jérémie fera dire à Dieu qu’il était l’“époux” de son peuple (Jérémie 31:32). Paul reprend l’image pour l’Église : “je vous ai fiancés à un unique époux, pour vous présenter au Christ comme une vierge pure” (2 Corinthiens 11:2).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "2:13",
+   "action": "reecrire",
+   "idee": "Le péché est d’abandonner Dieu, source de vie, pour des biens qui ne peuvent combler ; le Christ donne l’eau vive.",
+   "apres": "L’eau vive est celle d’une source, qui coule d’elle-même ; une citerne ne garde que l’eau de pluie, et celle-ci est fendue. Le peuple a quitté la source pour des réserves creusées de ses mains, qui se vident. Jésus reprend l’image auprès de la Samaritaine : “L’eau que je lui donnerai deviendra en lui une source jaillissant jusqu’à la vie éternelle” (Jean 4:14). Ce que l’homme cherche en vain dans les biens créés, Dieu seul le donne.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM (CEC 2561, la plainte du Dieu vivant)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "2:20",
+   "action": "reecrire",
+   "idee": "À sa racine, le péché est un refus de servir Dieu, que le Christ renverse par son obéissance.",
+   "apres": "La Bible latine de saint Jérôme rend ce cri par *non serviam*, « je ne servirai pas ». Le peuple a brisé le joug de l’Alliance pour se donner à d’autres dieux, et le péché se montre ici à sa racine : le refus de dépendre de Dieu. Le Catéchisme reprend la définition de saint Augustin : « amour de soi jusqu’au mépris de Dieu » (n° 1850). Le Christ a pris le chemin inverse, “devenant obéissant jusqu’à la mort” (Philippiens 2:8).",
+   "raison": "",
+   "sources": [
+    "https://www.biblestudytools.com/vul/jeremiah/2-20.html (Vulgate : dixisti non serviam)",
+    "https://www.vatican.va/archive/FRA0013/__P64.HTM (CEC 1850)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "2:21",
+   "action": "reecrire",
+   "idee": "Dieu avait planté son peuple dans la fidélité ; le Christ est la vraie vigne où elle porte son fruit.",
+   "apres": "Les mots “d’un plant franc” traduisent l’hébreu *zera emet*, « semence de vérité » : Dieu avait planté une vigne fidèle, et elle lui est devenue étrangère. Isaïe chante la même déception du vigneron : “Qu’y avait-il encore à faire pour ma vigne que je n’aie pas fait ?” (Isaïe 5:4). Jésus répond à cette longue histoire quand il dit : “Je suis la vraie vigne, et mon Père est le vigneron” (Jean 15:1). En lui, la vigne de Dieu porte le fruit attendu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/2-21.htm (zera 2233, emet 571)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "La colère de Dieu contre le péché a un terme, et sa fidélité rouvre le chemin du retour.",
+   "apres": "Le Nord désigne le royaume d’Israël, déjà emmené en exil : Dieu appelle encore ce peuple qu’on croyait perdu. Il en donne la raison : “je suis fidèle”. Michée le dit aussi : “Il ne garde pas sa colère pour toujours, car ce qui lui plaît, c’est l’amour fidèle” (Michée 7:18). La colère de Dieu contre le péché a un terme, et c’est sa fidélité qui ouvre le chemin du retour.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "3:15",
+   "action": "reecrire",
+   "idee": "Dieu ne laisse pas son peuple sans pasteurs, et le Christ accomplit cette promesse en personne.",
+   "apres": "Dieu promet des bergers “selon mon cœur”, qui conduiront son peuple comme lui-même le ferait. Jean-Paul II a ouvert sur ce verset son exhortation de 1992 sur la formation des prêtres, *Pastores dabo vobis*, « je vous donnerai des pasteurs » : par ces mots, écrit-il, Dieu promet à son peuple de ne jamais le laisser sans pasteur qui le rassemble et le guide (n° 1). Le Christ accomplit la promesse en personne : “Je suis le bon pasteur” (Jean 10:11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/apost_exhortations/documents/hf_jp-ii_exh_25031992_pastores-dabo-vobis.html (n° 1)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "La présence de Dieu ne sera plus liée à un objet sacré : elle habitera la cité de Dieu tout entière.",
+   "apres": "L’arche de l’Alliance, le coffre sacré où se tenait la présence de Dieu, disparaîtra, et personne ne la regrettera. La raison suit aussitôt : Jérusalem tout entière sera appelée “le trône du Seigneur”, et les nations s’y rassembleront (Jérémie 3:17). La présence de Dieu ne tiendra plus dans un coffre. L’Apocalypse montre la promesse accomplie : la ville nouvelle n’a pas de sanctuaire, “car son sanctuaire, c’est le Seigneur Dieu, le Tout-Puissant, ainsi que l’Agneau” (Apocalypse 21:22).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "3:22",
+   "action": "reecrire",
+   "idee": "La conversion est un retour vers Dieu en personne, et Dieu guérit la pente même qui éloigne de lui.",
+   "apres": "La même racine hébraïque revient trois fois : “Revenez”, *shouvou*, “fils infidèles”, littéralement « fils qui se détournent », et “vos infidélités”, vos « détournements ». Le péché consiste à se détourner de Dieu, la conversion à revenir à lui, et Dieu promet de guérir cette pente elle-même. Le peuple répond aussitôt, en nommant celui vers qui il revient : “Nous voici, nous venons à toi, car c’est toi, le Seigneur notre Dieu.”",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/3-22.htm (7725, 7726, 4878 : même racine shuv)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "Dieu demande la circoncision du cœur, que le chrétien reçoit au baptême.",
+   "apres": "La circoncision marquait l’Alliance dans la chair ; Dieu demande que le cœur lui-même soit ouvert et livré. Paul en fait le signe du vrai croyant : “la circoncision, c’est celle du cœur, selon l’Esprit et non selon la lettre” (Romains 2:29). Le chrétien reçoit cette circoncision intérieure au baptême, que Paul appelle “la circoncision du Christ” (Colossiens 2:11), comme le rappelle le Catéchisme (n° 527).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 527, cite Col 2, 11-13)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "4:23",
+   "action": "reecrire",
+   "idee": "Le péché de l’homme défait l’œuvre du Créateur et atteint le monde qui lui était confié.",
+   "apres": "Les mots “informe et vide” sont, en hébreu, *tohou* et *bohou*, ceux de Genèse 1:2 qui décrivent la terre avant que Dieu ne parle. Jérémie voit la création revenir en arrière et la lumière s’éteindre, à cause de l’infidélité de son peuple. Le Catéchisme le dit du premier péché : l’harmonie établie par Dieu est détruite, et la création devient étrangère et hostile à l’homme (n° 400). Le péché de l’homme atteint le monde qui lui avait été confié.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/4-23.htm",
+    "https://biblehub.com/text/genesis/1-2.htm (8414, 922)",
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 400)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "Dieu pardonnerait pour un seul juste ; ce juste que l’homme n’a pas fourni, Dieu le donne dans le Christ.",
+   "apres": "Abraham avait obtenu que Sodome soit épargnée pour dix justes (Genèse 18:32) ; ici, un seul suffirait, et on ne le trouve pas. Ézéchiel entend la même plainte : “J’ai cherché parmi eux quelqu’un pour relever le mur et se tenir sur la brèche devant moi” (Ézéchiel 22:30). Ce juste que Jérusalem ne pouvait fournir, Dieu l’a donné : “par l’obéissance d’un seul, la multitude sera constituée juste” (Romains 5:19).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "6:14",
+   "action": "reecrire",
+   "idee": "Il n’y a pas de paix sans guérison du péché ; le Christ fait la paix par sa croix.",
+   "apres": "Les faux prophètes posent un pansement léger sur une plaie profonde : ils annoncent la paix sans appeler à quitter le mal. En hébreu, *shalom* désigne un état où tout est entier et sain, et ce mot ne peut être vrai tant que la blessure reste ouverte. Le Christ donne la paix à un autre prix : Dieu a voulu “tout réconcilier par lui et pour lui, en faisant la paix par le sang de sa croix” (Colossiens 1:20).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7965.htm (shalom : completeness, soundness, welfare, peace)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "6:16",
+   "action": "reecrire",
+   "idee": "Le repos de l’âme se trouve sur la voie de Dieu, que le Christ ouvre en se donnant lui-même.",
+   "apres": "Dieu invite son peuple à s’arrêter au carrefour et à reprendre la route ancienne de l’Alliance, celle qui mène au bien. Jésus reprend presque mot pour mot la fin du verset : “Prenez sur vous mon joug et apprenez de moi, car je suis doux et humble de cœur, et vous trouverez le repos pour vos âmes” (Matthieu 11:29). Le chemin que Jérémie montrait sans être suivi, le Christ l’ouvre en se donnant lui-même pour chemin.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "7:4",
+   "action": "reecrire",
+   "idee": "Appartenir au lieu saint ne sauve pas sans la conversion du cœur et la charité.",
+   "apres": "Le peuple répète “le Temple du Seigneur” comme une formule qui protège, tout en vivant dans l’injustice (Jérémie 7:5-6). Le lieu saint ne sauve pas celui dont la vie reste loin de Dieu. Le concile Vatican II le dit de l’Église elle-même : n’est pas sauvé celui qui, incorporé à l’Église, ne persévère pas dans la charité, car il y demeure de corps et non de cœur (Catéchisme, n° 837, d’après Lumen gentium, n° 14).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 837)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "7:6",
+   "action": "supprimer",
+   "idee": "Dieu protège l’étranger, l’orphelin et la veuve.",
+   "apres": "",
+   "raison": "L’idée (le cri de l’étranger, de la veuve et de l’orphelin) est portée par la note d’Exode 22:22 ; ici le verset détaille les conditions de 7:5, dont l’idée reste sous 7:4.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "7:11",
+   "action": "reecrire",
+   "idee": "Jésus reprend la parole de Jérémie sur le Temple et se désigne lui-même comme le vrai sanctuaire.",
+   "apres": "Une caverne de brigands est le repaire où les voleurs se cachent après leurs coups. Jésus cite ce verset quand il chasse les marchands du Temple (Matthieu 21:13), et comme Jérémie il annonce la ruine du sanctuaire (Catéchisme, n° 585). Il en désigne alors un autre : “Mais lui parlait du sanctuaire de son corps” (Jean 2:21). La rencontre de Dieu passe désormais par le Christ, en qui Dieu habite parmi les hommes (Catéchisme, n° 586).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM (CEC 584-586)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "7:16",
+   "action": "reecrire",
+   "idee": "La miséricorde de Dieu n’a pas de limite, mais elle ne s’impose pas à celui qui la refuse.",
+   "apres": "Dieu interdit à Jérémie d’intercéder, car le peuple refuse d’écouter, et la prière d’un autre ne peut convertir un cœur à sa place. Le Catéchisme l’explique : il n’y a pas de limite à la miséricorde de Dieu, mais celui qui refuse délibérément de l’accueillir par le repentir rejette le pardon de ses péchés (n° 1864). Dieu respecte la liberté de celui qui se ferme à lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM (CEC 1864)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "7:23",
+   "action": "reecrire",
+   "idee": "Dieu demande d’abord qu’on écoute sa voix : la foi est une écoute qui obéit.",
+   "apres": "Avant tout sacrifice, Dieu a demandé une chose : “Écoutez ma voix”. En hébreu, « écouter la voix », *shama‘ be-qol*, veut dire aussi obéir. Samuel l’avait dit au roi Saül : “Obéir vaut mieux que sacrifier” (1 Samuel 15:22). Le Catéchisme appelle « obéissance de la foi » la réponse de l’homme au Dieu qui se révèle (n° 143).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PV.HTM (CEC 143)",
+    "https://biblehub.com/hebrew/8085.htm (BDB : shama‘ be-qol = obey)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "7:31",
+   "action": "reecrire",
+   "idee": "Dieu n’a jamais voulu la mort d’un innocent : la vie humaine est sacrée et n’appartient qu’à lui.",
+   "apres": "Au Topheth, on brûlait des enfants pour obtenir la faveur des dieux. Dieu répond que cela “ne m’était pas même venu à l’esprit” : il n’a jamais voulu la mort d’un innocent. À Abraham, il avait arrêté la main levée sur Isaac : “Ne porte pas la main sur l’enfant” (Genèse 22:12). Le Catéchisme enseigne que la vie humaine est sacrée dès son origine, que Dieu seul en est le maître et que nul ne peut détruire directement un être humain innocent (n° 2258).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7T.HTM (CEC 2258)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "8:22",
+   "action": "reecrire",
+   "idee": "Le Christ est le médecin venu pour les pécheurs qui se reconnaissent malades.",
+   "apres": "Le baume de Galaad, une résine que les marchands emportaient jusqu’en Égypte (Genèse 37:25), passait pour soigner les plaies. Jérémie s’étonne : le remède existe, et le peuple ne guérit pas. Jésus se présente comme ce médecin : “Ce ne sont pas les bien portants qui ont besoin du médecin, mais les malades. Je ne suis pas venu appeler les justes, mais les pécheurs” (Marc 2:17). Le pécheur qui se reconnaît malade trouve en lui sa guérison.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "9:7",
+   "action": "supprimer",
+   "idee": "Le mensonge et la duplicité blessent le prochain.",
+   "apres": "",
+   "raison": "Enseignement général sur le mensonge, qui conviendrait sous de nombreux versets (Psaumes, Proverbes, Jacques) ; le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "9:23",
+   "action": "reecrire",
+   "idee": "La seule gloire de l’homme est de connaître Dieu, de qui il reçoit tout bien.",
+   "apres": "Le sage, le fort et le riche n’ont pas à se glorifier de ce qu’ils ont (Jérémie 9:22) : la seule fierté permise est de connaître le Seigneur. Paul résume ce verset en une phrase, “celui qui se glorifie se glorifie dans le Seigneur” (1 Corinthiens 1:31), et il en donne la raison : “Qu’as-tu que tu n’aies reçu ?” (1 Corinthiens 4:7). Tout ce que l’homme a de bon lui vient de Dieu, et c’est en Dieu qu’il s’en réjouit.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "10:5",
+   "action": "reecrire",
+   "idee": "L’idole doit être portée par l’homme ; le Dieu vivant porte ceux qu’il a faits.",
+   "apres": "L’idole est fabriquée, puis portée, car elle ne marche pas. Isaïe tire de ce détail une parole de Dieu : les idoles de Babylone sont chargées sur des bêtes de somme (Isaïe 46:1), mais Dieu dit à son peuple : “C’est moi qui vous ai faits, et c’est moi qui vous porterai” (Isaïe 46:4). Il n’y a rien à craindre de ce que l’homme a fait de ses mains. Le Dieu vivant, lui, porte ceux qu’il a créés.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "10:7",
+   "action": "reecrire",
+   "idee": "Dieu est le roi de tous les peuples, et l’Église attend le Christ comme Roi des nations.",
+   "apres": "Jérémie donne à Dieu le titre de “Roi des nations” : aucun peuple n’échappe à son règne. L’Apocalypse reprend le titre et la question dans le cantique de l’Agneau : “Roi des nations ! Qui ne te craindrait, Seigneur, et ne rendrait gloire à ton nom ?” (Apocalypse 15:3-4). Le 22 décembre, l’Église chante l’antienne *O Rex gentium*, « Ô Roi des nations », et appelle le Christ, désiré par tous les peuples.",
+   "raison": "",
+   "sources": [
+    "https://www.wdtprs.com/JTZ/o_antiphons/o_ant_22_dec.htm (texte latin : O Rex gentium, et desideratus earum)",
+    "https://www.aelf.org/2026-12-22/romain/vepres",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "10:23",
+   "action": "reecrire",
+   "idee": "Dieu conduit la route de chaque homme par une providence concrète, et le croyant lui remet ses pas.",
+   "apres": "Jérémie reconnaît que l’homme ne tient pas seul la direction de sa vie, et il demande aussitôt : “Corrige-moi, Seigneur, mais avec mesure” (Jérémie 10:24). Les Proverbes disent la même chose : “L’homme projette en son cœur sa route, mais c’est le Seigneur qui assure ses pas” (Proverbes 16:9). Le Catéchisme parle d’une providence « concrète et immédiate », qui prend soin de tout, des plus petites choses aux grands événements de l’histoire (n° 303).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 303)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "11:5",
+   "action": "reecrire",
+   "idee": "Dire « amen », c’est croire : adhérer aux paroles et aux promesses de Dieu, accomplies dans le Christ.",
+   "apres": "Jérémie répond à l’Alliance par un mot : “Amen”. Le Catéchisme explique qu’en hébreu ce mot se rattache à la même racine que « croire », celle de la solidité et de la fidélité (n° 1062). Croire, dit-il, c’est dire amen aux paroles, aux promesses et aux commandements de Dieu (n° 1064). Le Christ est lui-même appelé “l’Amen, le témoin fidèle et véritable” (Apocalypse 3:14) : en lui, Dieu a dit oui à toutes ses promesses.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2N.HTM (CEC 1062-1065)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "11:19",
+   "action": "reecrire",
+   "idee": "Jérémie persécuté, agneau mené à l’abattoir, annonce le Christ dans sa Passion.",
+   "apres": "Jérémie ne savait rien du complot que tramaient contre lui les gens de son village (Jérémie 11:21) : il se compare à l’agneau qu’on mène à l’abattoir sans qu’il se doute de rien. Isaïe emploie la même image pour le Serviteur souffrant (Isaïe 53:7). Saint Justin, au IIe siècle, lit ce verset de Jérémie comme une annonce de la Passion, où le Christ est représenté comme un agneau sans malice (Dialogue avec Tryphon, 72). Ce que le prophète a souffert, Jésus l’a porté jusqu’au bout.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/01286.htm (Dialogue avec Tryphon, 72)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "12:1",
+   "action": "reecrire",
+   "idee": "La question du mal se pose à l’intérieur de la foi, et la foi chrétienne tout entière y répond.",
+   "apres": "Jérémie reconnaît d’abord la justice de Dieu, puis il lui demande pourquoi les méchants réussissent : sa question naît de la foi elle-même. Le Catéchisme admet qu’aucune réponse rapide ne suffit : « Il n’y a pas un trait du message chrétien qui ne soit pour une part une réponse à la question du mal » (n° 309). La plainte du prophète a sa place dans la prière, car elle s’adresse au seul qui peut répondre.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 309)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "13:11",
+   "action": "reecrire",
+   "idee": "Dieu veut que son peuple lui soit attaché comme la ceinture au corps, d’un lien d’alliance.",
+   "apres": "Le verbe “attacher”, en hébreu *dabaq*, est celui du mariage : l’homme “s’attachera à sa femme” (Genèse 2:24). C’est aussi ce que la Loi demande envers Dieu : “à lui tu t’attacheras” (Deutéronome 10:20). Dieu a serré son peuple contre lui comme une ceinture contre le corps, pour qu’il soit son honneur parmi les nations. La ceinture pourrie que Jérémie retrouve montre ce que devient ce peuple quand il se détache de lui (Jérémie 13:7).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/13-11.htm (1692 dabaq)",
+    "https://biblehub.com/text/genesis/2-24.htm (1692)",
+    "https://biblehub.com/text/deuteronomy/10-20.htm (1692)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "13:23",
+   "action": "reecrire",
+   "idee": "L’homme ne peut se changer lui-même : la grâce de Dieu est à l’origine de la conversion.",
+   "apres": "Pas plus qu’un Éthiopien ne change de peau, l’homme habitué au mal ne se refait pas par ses seules forces : la conversion doit venir d’ailleurs. L’Église l’enseigne : « personne ne peut mériter la grâce première, à l’origine de la conversion, du pardon et de la justification » (Catéchisme, n° 2010). Ce qui est impossible à l’homme, Dieu commence de le faire en lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (CEC 2010)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "14:9",
+   "action": "reecrire",
+   "idee": "Celui qui porte le nom de Dieu peut s’en réclamer devant lui dans la détresse.",
+   "apres": "Au cœur de la sécheresse, le peuple rappelle à Dieu que “ton nom est invoqué sur nous” : il lui appartient, Dieu l’a marqué de son nom, et il s’en réclame. Le chrétien porte ce nom depuis son baptême : « Dans le baptême, le nom du Seigneur sanctifie l’homme » (Catéchisme, n° 2156). L’Église lit ce verset aux complies du vendredi, la dernière prière du jour : avant la nuit, elle rappelle à Dieu qu’elle est à lui.",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2026-12-11/romain/complies (lecture brève Jr 14, 7-9)",
+    "https://www.vatican.va/archive/FRA0013/__P7F.HTM (CEC 2156)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "14:20",
+   "action": "supprimer",
+   "idee": "Le peuple confesse ses péchés et ceux de ses pères.",
+   "apres": "",
+   "raison": "Confession générale des péchés du peuple et des pères, qui revient en Daniel 9, Néhémie 9 et Psaumes 106 ; le verset ne porte pas d’idée qui lui soit propre, et la note actuelle juxtapose plusieurs sujets.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "15:1",
+   "action": "reecrire",
+   "idee": "Dieu lui-même atteste le poids de la prière d’intercession des justes.",
+   "apres": "Pour dire que le peuple s’est fermé, Dieu nomme les deux grands intercesseurs d’Israël. Moïse avait obtenu le pardon du peuple après le veau d’or (Exode 32:14), et le psaume rappelle Samuel “parmi ceux qui l’invoquaient : ils appelaient le Seigneur, et il leur répondait” (Psaumes 99:6). Le Catéchisme voit dans la prière de Moïse « la figure saisissante de la prière d’intercession » (n° 2574). Dieu atteste ici la force de la prière du juste.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM (CEC 2574)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "15:16",
+   "action": "reecrire",
+   "idee": "La parole de Dieu est une nourriture qui réjouit et fait vivre l’âme.",
+   "apres": "Jérémie mange les paroles de Dieu comme un pain, et elles deviennent sa joie. Ézéchiel recevra lui aussi un rouleau à manger, “doux comme du miel” (Ézéchiel 3:3). Le concile Vatican II dit que la parole de Dieu est pour les enfants de l’Église « la solidité de leur foi, la nourriture de leur âme, la source pure et permanente de leur vie spirituelle » (Dei Verbum, n° 21). Reçue avec foi, l’Écriture nourrit celui qui la lit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (n° 21)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "15:18",
+   "action": "reecrire",
+   "idee": "La sécheresse dans la prière est l’heure de la foi pure, qui reste avec le Christ.",
+   "apres": "Dieu s’était appelé “la source d’eau vive” (Jérémie 2:13) ; Jérémie, épuisé, se demande s’il n’est pas devenu pour lui un torrent qui se dessèche. La prière connaît cette épreuve. Le Catéchisme la nomme sécheresse, l’heure où le cœur est sevré, « sans goût pour les pensées, souvenirs et sentiments, même spirituels » ; et il ajoute : « C’est le moment de la foi pure qui se tient fidèlement avec Jésus dans l’agonie et au tombeau » (n° 2731).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9L.HTM (CEC 2731)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "15:19",
+   "action": "reecrire",
+   "idee": "Pour parler au nom de Dieu, le prophète doit lui-même se convertir et discerner ce qui vient de Dieu.",
+   "apres": "Dieu répond à la plainte de Jérémie par un appel à la conversion : “Si tu reviens vers moi, je te rétablirai”. Le prophète doit lui-même revenir, puis trier dans ses paroles le précieux du vil, ce qui vient de Dieu et ce qui vient de son amertume. À ce prix, il sera “comme ma bouche”. Paul donne la même règle à tout croyant : “examinez tout, retenez ce qui est bon” (1 Thessaloniciens 5:21).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "16:2",
+   "action": "reecrire",
+   "idee": "Renoncer au mariage pour Dieu fait de la vie entière un signe.",
+   "apres": "Dieu demande à Jérémie de renoncer au mariage : sa vie solitaire devient une annonce, celle d’un pays où les enfants vont mourir (Jérémie 16:3-4). Le célibat consacré pour le Royaume est lui aussi un signe, cette fois plein d’espérance : le Catéchisme y voit « un signe puissant de la prééminence du lien au Christ » et de l’attente ardente de son retour (n° 1619).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM (CEC 1619)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "17:5",
+   "action": "supprimer",
+   "idee": "Mettre sa confiance dans l’homme à la place de Dieu dessèche le cœur.",
+   "apres": "",
+   "raison": "Ce verset forme une seule antithèse avec 17:7, dont la note porte l’idée des deux confiances ; deux notes voisines diraient la même chose.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "17:7",
+   "action": "reecrire",
+   "idee": "Le bonheur vient de la confiance en Dieu : Jésus reprend cette opposition dans les béatitudes.",
+   "apres": "Jérémie oppose deux hommes : celui qui s’appuie sur un mortel et se dessèche (Jérémie 17:5), et celui qui se fie au Seigneur, “comme un arbre planté au bord de l’eau” (Jérémie 17:8). L’Église lit ce passage avec les béatitudes et les malheurs de Luc, au 6e dimanche du temps ordinaire de l’année C : “Heureux, vous les pauvres” (Luc 6:20), “malheur à vous, les riches” (Luc 6:24). Le bonheur promis par Jésus est celui de l’homme qui se fie à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2025-02-16/romain/messe (Jr 17, 5-8 ; Lc 6, 17.20-26)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "17:9",
+   "action": "reecrire",
+   "idee": "Seul Dieu connaît le cœur de l’homme, et le croyant lui demande de le sonder.",
+   "apres": "Le cœur se cache même à celui qui le porte. Dieu répond aussitôt à la question : “Moi, le Seigneur, je sonde les cœurs” (Jérémie 17:10). Le Catéchisme appelle le cœur « la demeure où je suis, où j’habite », un centre caché que seul l’Esprit de Dieu peut sonder et connaître (n° 2563). Le croyant le remet donc à Dieu, comme le psalmiste : “Sonde-moi, ô Dieu, connais mon cœur” (Psaumes 139:23).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM (CEC 2563)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "17:14",
+   "action": "reecrire",
+   "idee": "Dieu seul guérit et sauve vraiment, et ce salut porte le nom de Jésus.",
+   "apres": "“Guéris-moi, Seigneur, et je serai guéri” : Jérémie sait que la guérison qui vient de Dieu est entière. Le verbe “sauve-moi” vient de la racine hébraïque *yasha‘*, « sauver », celle du nom de Jésus, qui veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430). L’ange en donne la raison à Joseph : “c’est lui qui sauvera son peuple de ses péchés” (Matthieu 1:21). Le salut que le prophète demandait porte un nom.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/17-14.htm (3467 yasha)",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 430)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "17:22",
+   "action": "reecrire",
+   "idee": "Jésus donne au sabbat son vrai sens : il a été fait pour l’homme.",
+   "apres": "C’est sur cette défense de porter un fardeau que repose le reproche fait au paralysé que Jésus vient de guérir : “C’est le sabbat, tu n’as pas le droit de porter ton brancard” (Jean 5:10). Jésus donne au sabbat le sens que Dieu voulait : “Le sabbat a été fait pour l’homme, et non l’homme pour le sabbat” (Marc 2:27). Le Catéchisme dit qu’il en donne « avec autorité l’interprétation authentique » (n° 2173).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7I.HTM (CEC 2173)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "18:6",
+   "action": "reecrire",
+   "idee": "Le croyant se laisse façonner par Dieu comme l’argile entre les mains du potier.",
+   "apres": "Le potier refait le vase gâté (Jérémie 18:4) : tant que l’argile reste souple, rien n’est perdu. Saint Irénée de Lyon, au IIe siècle, en tire un conseil : offrir à Dieu un cœur souple et docile, garder la forme que le Créateur nous a donnée et garder en soi l’humidité, pour ne pas perdre en durcissant l’empreinte de ses doigts (Contre les hérésies, IV, 39, 2).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103439.htm (Contre les hérésies, IV, 39, 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "18:8",
+   "action": "reecrire",
+   "idee": "Les menaces de Dieu sont un appel à la conversion : l’homme change, Dieu reste le même.",
+   "apres": "Ninive l’a vécu : “Dieu vit ce qu’ils faisaient, comment ils se détournaient de leur mauvaise conduite ; alors il renonça au malheur dont il les avait menacés” (Jonas 3:10). La menace était un appel. Saint Thomas d’Aquin explique que Dieu ne change pas de volonté : quand l’Écriture dit qu’il se repent, elle parle par image, et selon un mot de saint Grégoire, il change sa sentence sans changer son dessein (Somme théologique, I, q. 19, a. 7).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/1019.htm (I, q. 19, a. 7, ad 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "18:20",
+   "action": "reecrire",
+   "idee": "Jérémie, qui a prié pour ses persécuteurs, annonce le Christ priant pour ceux qui le tuent.",
+   "apres": "Jérémie avait prié pour ceux qui creusent maintenant sa fosse, puis il demande justice contre eux (Jérémie 18:21). L’Église lit ce passage le mercredi de la deuxième semaine de Carême, avec l’évangile où Jésus annonce sa Passion (Matthieu 20:17-28). Le Christ va plus loin que le prophète : sur la croix, il prie pour ceux qui le tuent, “Père, pardonne-leur, car ils ne savent pas ce qu’ils font” (Luc 23:34).",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2026-03-04/romain/messe (Jr 18, 18-20 ; Mt 20, 17-28)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "19:11",
+   "action": "reecrire",
+   "idee": "La patience de Dieu appelle une conversion sans retard : le temps du salut, c’est maintenant.",
+   "apres": "Chez le potier, le vase gâté pouvait encore être refait (Jérémie 18:4). Ici la cruche est cuite, et une fois brisée, on ne la répare plus. Les deux scènes se suivent : Dieu patiente tant que l’argile est souple, et le refus endurci mène au jugement. Paul en tire l’urgence de la conversion : “Le voici maintenant, le temps favorable ; le voici, le jour du salut” (2 Corinthiens 6:2).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "20:7",
+   "action": "reecrire",
+   "idee": "L’appel de Dieu est un amour qui saisit l’homme et l’emporte.",
+   "apres": "Dans “Tu m’as séduit”, le verbe hébreu est *patah*, « persuader », « attirer ». Osée emploie ce verbe quand Dieu parle de son peuple comme d’une épouse : “voici que je vais la séduire, la conduire au désert et parler à son cœur” (Osée 2:16). Jérémie se plaint d’avoir été pris par cet amour, et il le reconnaît : “tu as été plus fort que moi”. Sa plainte avoue une vocation : Dieu l’a attiré à lui, et il s’est laissé prendre.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/20-7.htm (6601)",
+    "https://biblehub.com/text/hosea/2-14.htm (6601)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "20:9",
+   "action": "reecrire",
+   "idee": "La parole de Dieu reçue pousse à l’annoncer, et tout le peuple de Dieu participe à la fonction prophétique du Christ.",
+   "apres": "Jérémie voulait se taire, et la parole de Dieu brûlait en lui comme un feu qu’il ne pouvait contenir. Paul dit la même contrainte : “Malheur à moi si je n’annonce pas la Bonne Nouvelle !” (1 Corinthiens 9:16). Elle ne concerne pas les seuls prophètes : « Le Peuple saint de Dieu participe aussi à la fonction prophétique du Christ » (Catéchisme, n° 785). Tout baptisé est appelé à témoigner de la parole qu’il a reçue.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 785)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "20:11",
+   "action": "reecrire",
+   "idee": "Dieu tient sa promesse de présence auprès du témoin persécuté.",
+   "apres": "Au milieu des moqueries, Jérémie retrouve la promesse reçue au jour de son appel : “ils ne pourront rien contre toi, car je suis avec toi pour te délivrer” (Jérémie 1:19). Il peut dire maintenant : “le Seigneur est avec moi”. L’Église lit ce passage avec la parole de Jésus à ses disciples envoyés en mission : “Ne les craignez donc pas” (Matthieu 10:26). Le témoin calomnié remet sa cause à Dieu, qui ne l’abandonne pas.",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2026-06-21/romain/messe (Jr 20, 10-13 ; Mt 10, 26-33)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "20:14",
+   "action": "reecrire",
+   "idee": "Même la détresse la plus noire peut être dite à Dieu et devenir prière.",
+   "apres": "Jérémie maudit le jour de sa naissance, comme Job : “Périsse le jour où je suis né” (Job 3:3). L’Écriture garde ces mots sans les adoucir. Le Catéchisme renvoie à ce passage parmi les prières des prophètes, qui sont « parfois un débat ou une plainte, toujours une intercession » (n° 2584). Le croyant peut porter devant Dieu jusqu’à sa détresse la plus noire, et la lui dire, c’est encore se tenir devant lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM (CEC 2584, cite Jr 20, 7-18)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "21:8",
+   "action": "supprimer",
+   "idee": "Dieu place devant l’homme le chemin de la vie et celui de la mort.",
+   "apres": "",
+   "raison": "L’idée des deux voies est portée par la note de Deutéronome 30:19 ; ici, « le chemin de la vie » désigne concrètement la reddition aux Chaldéens (Jérémie 21:9).",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "22:13",
+   "action": "supprimer",
+   "idee": "Refuser son salaire à l’ouvrier est une grave injustice.",
+   "apres": "",
+   "raison": "Le juste salaire est porté par les notes de Deutéronome 24:15 et de Jacques 5:4 ; l’idée propre au passage (la justice comme connaissance de Dieu) est sous 22:16.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "22:16",
+   "action": "reecrire",
+   "idee": "Connaître Dieu, c’est pratiquer sa justice envers le pauvre.",
+   "apres": "Dieu parle du roi Josias, le père du roi bâtisseur qu’il vient de condamner (Jérémie 22:15) : il défendait le pauvre, et Dieu dit que c’était là le connaître. Dans la Bible, connaître Dieu dépasse le savoir : c’est vivre selon ce qu’il aime. Jean le dit à sa manière : “celui qui n’aime pas son frère, qu’il voit, ne peut aimer Dieu, qu’il ne voit pas” (1 Jean 4:20).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "22:30",
+   "action": "reecrire",
+   "idee": "La promesse faite à David s’accomplit dans le Christ, dont le règne n’aura pas de fin et n’est pas de ce monde.",
+   "apres": "Aucun descendant de Jékonias ne régnera sur Juda, et Matthieu le garde pourtant dans la généalogie de Jésus (Matthieu 1:12). La promesse faite à David s’accomplit autrement : l’ange annonce à Marie que “le Seigneur Dieu lui donnera le trône de David, son père” et que “son règne n’aura pas de fin” (Luc 1:32-33). Ce règne, Jésus le dit devant Pilate, “n’est pas de ce monde” (Jean 18:36).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "23:1",
+   "action": "reecrire",
+   "idee": "Les pasteurs rendront compte à Dieu de son troupeau, et le Christ est le bon pasteur qui donne sa vie.",
+   "apres": "Dieu joue sur un même verbe hébreu, *paqad*, « prendre soin », « visiter » : les bergers n’ont pas pris soin des brebis, Dieu va donc s’occuper d’eux (Jérémie 23:2). Ceux qui conduisent son peuple lui rendront compte du troupeau. Jésus oppose de même au mercenaire, qui s’enfuit et laisse les brebis se disperser (Jean 10:12), le bon pasteur qui “donne sa vie pour ses brebis” (Jean 10:11).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/23-2.htm (6485 paqad)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "23:5",
+   "action": "reecrire",
+   "idee": "Le Germe promis à David est le Christ, lumière qui se lève sur son peuple.",
+   "apres": "Le “Germe”, en hébreu *tsemah*, est une pousse : la maison de David, abattue par l’exil, repartira d’un rejeton juste. La traduction grecque ancienne, la Septante, rend ce mot par *anatolè*, « lever » du soleil. Zacharie, le père de Jean-Baptiste, emploie ce même mot pour annoncer le Christ : “l’Astre levant venu d’en haut nous visitera” (Luc 1:78). Le Germe promis et la lumière qui se lève désignent le même Messie.",
+   "raison": "",
+   "sources": [
+    "https://sacred-texts.com/bib/sep/jer023.htm (LXX : ἀνατολὴν δικαίαν)",
+    "https://biblehub.com/text/luke/1-78.htm (395 anatolē)",
+    "https://biblehub.com/text/jeremiah/23-5.htm (6780 tsemach, « a sprout »)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "23:6",
+   "action": "reecrire",
+   "idee": "La justice du peuple de Dieu est reçue de Dieu : c’est le Christ.",
+   "apres": "Le roi promis s’appellera, en hébreu, *YHWH tsidqénou*, “le Seigneur, notre justice” : le peuple recevra sa justice de Dieu. Paul reconnaît ce nom dans le Christ, “devenu pour nous sagesse venant de Dieu, justice, sanctification et rédemption” (1 Corinthiens 1:30). Dieu rend juste le pécheur en lui donnant le Christ.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/23-6.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "23:24",
+   "action": "reecrire",
+   "idee": "Dieu est présent partout et au plus intime de chacun.",
+   "apres": "Personne ne peut se cacher de Dieu : il est proche et lointain à la fois (Jérémie 23:23), et il remplit tout ce qu’il a créé. Le Catéchisme dit qu’il est infiniment plus grand que ses œuvres et pourtant présent au plus intime de ses créatures (n° 300). Saint Augustin le disait dans sa prière : Dieu est plus haut que ce qu’il y a de plus haut en lui, et plus intime que son intimité même (Confessions, III, 6, 11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 300, cite Confessions 3, 6, 11)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "23:28",
+   "action": "reecrire",
+   "idee": "Une expérience privée ne s’ajoute pas à la parole de Dieu ni ne la complète.",
+   "apres": "Dieu distingue le songe, que le prophète peut raconter comme le sien, et sa parole, qu’il faut transmettre sans y rien changer : l’un est de la paille, l’autre du blé. L’Église garde cette distinction pour les révélations privées, même reconnues : « Elles n’appartiennent cependant pas au dépôt de la foi », et leur rôle n’est pas d’améliorer ou de compléter la Révélation définitive du Christ (Catéchisme, n° 67).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM (CEC 67)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "23:29",
+   "action": "reecrire",
+   "idee": "La parole de Dieu agit avec puissance et transforme celui qui l’écoute.",
+   "apres": "Les faux prophètes racontent des songes qui rassurent ; la parole de Dieu brûle comme un feu et brise comme un marteau ce qui lui résiste. La lettre aux Hébreux dit la même puissance : “Elle est vivante, en effet, la parole de Dieu, et agissante, plus tranchante qu’aucune épée à deux tranchants” (Hébreux 4:12). Celui qui l’écoute vraiment accepte d’être dérangé par elle, car c’est ainsi qu’elle le change.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "24:5",
+   "action": "reecrire",
+   "idee": "Le malheur n’est pas le signe d’un rejet de Dieu : il peut devenir le lieu où Dieu refait le cœur.",
+   "apres": "Les bonnes figues sont les déportés, ceux qui ont tout perdu, et non ceux qui sont restés à Jérusalem en se croyant épargnés. Dieu les regarde avec faveur et leur fait une promesse : “Je leur donnerai un cœur pour me connaître” (Jérémie 24:7). L’épreuve ne prouve pas que Dieu rejette : elle peut devenir le lieu où il refait le cœur de ceux qui reviennent à lui.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "25:4",
+   "action": "reecrire",
+   "idee": "Dieu ne se lasse pas d’appeler son peuple, jusqu’à lui envoyer son Fils.",
+   "apres": "Les mots “sans se lasser” traduisent une expression hébraïque, *hashkem*, « en se levant tôt » : Dieu est comme un maître qui se lève à l’aube, jour après jour, pour envoyer ses messagers. Jésus reprend cette histoire dans la parabole des vignerons : le maître envoie des serviteurs, puis d’autres encore, et “Finalement, il leur envoya son fils” (Matthieu 21:37). La patience de Dieu va jusqu’au don de son Fils.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/25-4.htm (7925 shakam)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "25:11",
+   "action": "supprimer",
+   "idee": "Dieu fixe un terme à l’épreuve de l’exil.",
+   "apres": "",
+   "raison": "Le chiffre des soixante-dix ans est une donnée de l’histoire d’Israël sans point de foi propre ; l’espérance donnée aux exilés est portée par 29:11, et la souveraineté de Dieu sur Babylone par 27:6.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "25:15",
+   "action": "reecrire",
+   "idee": "Le Christ a bu la coupe que méritait le péché, pour donner aux hommes la coupe du salut.",
+   "apres": "Dans l’Écriture, boire la coupe de la colère, c’est subir le jugement de Dieu sur le mal. À Gethsémani, Jésus prie : “Mon Père, s’il est possible, que cette coupe passe loin de moi !” (Matthieu 26:39). Le Catéchisme rappelle que cette coupe de la Nouvelle Alliance, Jésus l’avait anticipée à la Cène en s’offrant lui-même, et qu’il l’accepte alors des mains du Père (n° 612). Le Christ a bu ce qui revenait au péché, et il donne aux hommes la coupe du salut.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 612)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "25:31",
+   "action": "reecrire",
+   "idee": "Toutes les nations comparaîtront devant le Christ juge, et la vérité de chaque vie sera mise à nu.",
+   "apres": "Le jugement que Jérémie annonce atteint “tout être de chair” : aucun peuple n’y échappe. Jésus reprend cette vision : “Toutes les nations seront rassemblées devant lui ; il séparera les hommes les uns des autres, comme le berger sépare les brebis des boucs” (Matthieu 25:32). Le Catéchisme enseigne que devant le Christ sera mise à nu la vérité de la relation de chaque homme à Dieu, avec le bien qu’il a fait ou omis de faire (n° 1039).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM (CEC 1038-1039)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "26:12",
+   "action": "reecrire",
+   "idee": "Le disciple professe sa foi et en témoigne même au risque de sa vie.",
+   "apres": "Accusé de mériter la mort pour avoir parlé contre la ville (Jérémie 26:11), Jérémie ne retire rien : il redit que le Seigneur l’a envoyé et remet sa vie à ses juges. Jésus, accusé à son tour d’avoir parlé contre le sanctuaire (Matthieu 26:61), garde la même fermeté. Le Catéchisme demande au disciple de garder la foi, de la professer, d’en témoigner avec assurance et de la répandre (n° 1816).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1816)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "27:6",
+   "action": "reecrire",
+   "idee": "Dieu est maître de l’histoire : même les pouvoirs païens servent son dessein.",
+   "apres": "Dieu appelle “mon serviteur” Nabuchodonosor, le roi païen qui va détruire Jérusalem. Le conquérant l’ignore, et pourtant son pouvoir entre dans le dessein de Dieu. Isaïe le dit de même du roi perse : “Ainsi parle le Seigneur à son oint, à Cyrus” (Isaïe 45:1). Jésus le rappelle à Pilate : “Tu n’aurais aucun pouvoir sur moi s’il ne t’avait été donné d’en haut” (Jean 19:11). Aucun pouvoir humain n’échappe à la souveraineté de Dieu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "28:9",
+   "action": "reecrire",
+   "idee": "Une parole ne vient pas de Dieu parce qu’elle plaît : il faut éprouver les esprits.",
+   "apres": "Face à Hananya, qui annonce la paix, Jérémie donne le critère de la Loi : une parole qui ne se réalise pas ne vient pas du Seigneur (Deutéronome 18:22). Une prophétie agréable n’est pas pour autant une prophétie vraie. Jean demande aux chrétiens la même vigilance : “Bien-aimés, ne croyez pas tout esprit, mais éprouvez les esprits pour voir s’ils viennent de Dieu” (1 Jean 4:1).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "29:7",
+   "action": "reecrire",
+   "idee": "Le peuple de Dieu, en pèlerinage, cherche la paix de la cité terrestre et prie pour elle.",
+   "apres": "Dieu demande aux exilés de prier pour Babylone, la ville de leurs vainqueurs. Saint Augustin cite ce verset dans La Cité de Dieu (XIX, 26) : tant que les deux cités sont mêlées, le peuple de Dieu en marche vers la cité du ciel profite lui aussi de la paix de Babylone. Paul en fait une règle de la prière chrétienne : prier “pour les rois et pour tous ceux qui détiennent l’autorité, afin que nous menions une vie paisible et tranquille” (1 Timothée 2:2).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/120119.htm (La Cité de Dieu, XIX, 26)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "29:11",
+   "action": "reecrire",
+   "idee": "Même au cœur de l’épreuve, Dieu a pour son peuple des projets de paix qui ouvrent un avenir.",
+   "apres": "Le retour ne viendra qu’au bout de soixante-dix ans (Jérémie 29:10), et Dieu affirme dès maintenant que ses projets sont de paix et qu’ils ouvrent un avenir. Paul dit la même confiance : “tout concourt au bien de ceux qui aiment Dieu” (Romains 8:28). Le Catéchisme la redit avec les saints : « Tout procède de l’amour, tout est ordonné au salut de l’homme » (n° 313).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 313)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "29:13",
+   "action": "reecrire",
+   "idee": "Dieu se laisse trouver par qui le cherche de tout son cœur.",
+   "apres": "La promesse reprend celle du Deutéronome : “tu le trouveras, si tu le cherches de tout ton cœur et de toute ton âme” (Deutéronome 4:29). Dieu ne se cache pas à celui qui le cherche vraiment. Le Catéchisme dit qu’il ne cesse d’appeler tout homme à le chercher, et que cette recherche demande l’effort de l’intelligence, la rectitude de la volonté, « un cœur droit », et le témoignage des autres (n° 30).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA.HTM (CEC 30)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "30:11",
+   "action": "reecrire",
+   "idee": "Dieu corrige son peuple comme un père, avec mesure et pour son bien.",
+   "apres": "Dieu châtie son peuple sans le perdre : il le corrige “avec mesure”, la mesure que Jérémie demandait pour lui-même (Jérémie 10:24). La lettre aux Hébreux explique cette correction : “le Seigneur corrige celui qu’il aime” (Hébreux 12:6), et il le fait “pour notre bien, afin de nous faire participer à sa sainteté” (Hébreux 12:10). L’épreuve reçue de Dieu porte la marque d’un père.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:3",
+   "action": "reecrire",
+   "idee": "L’amour éternel de Dieu précède toute réponse et attire l’homme à lui.",
+   "apres": "Dieu dit à son peuple qu’il l’a aimé “d’un amour éternel” : cet amour précède toute réponse et ne s’use pas. Le Catéchisme rappelle que l’amour de Dieu est éternel, plus stable que les montagnes et les collines (n° 220). Cet amour attire : “je t’ai attirée”. Jésus emploie le même mot pour la foi : “Personne ne peut venir à moi si le Père qui m’a envoyé ne l’attire” (Jean 6:44).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 220)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:9",
+   "action": "reecrire",
+   "idee": "Dieu se révèle Père de son peuple, et Jésus révèle pleinement ce nom.",
+   "apres": "Dieu dit : “je suis un père pour Israël”, et il ramène ses enfants en larmes par un chemin où ils ne trébuchent pas. L’Ancien Testament appelle Dieu Père à cause de l’Alliance, et Israël “mon fils, mon premier-né” (Exode 4:22), comme le rappelle le Catéchisme (n° 238). Jésus révèle ce nom de Père dans sa plénitude et apprend à ses disciples à le prier comme leur Père.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM (CEC 238, cite Ex 4, 22)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:10",
+   "action": "reecrire",
+   "idee": "Dieu rassemble ce qu’il avait dispersé, et le Christ meurt pour rassembler les enfants de Dieu.",
+   "apres": "L’annonce est adressée aux nations et aux “îles lointaines” : le monde entier doit apprendre que Dieu rassemble ce qu’il avait dispersé. L’Église chante ce passage aux laudes du jeudi de la première semaine. Jean voit la promesse accomplie dans la mort de Jésus, venu “pour rassembler dans l’unité les enfants de Dieu dispersés” (Jean 11:52).",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2026-12-03/romain/laudes (cantique Jr 31, 10-14)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:15",
+   "action": "reecrire",
+   "idee": "Dieu entend la mère qui pleure ses enfants et lui promet une consolation ; l’Église honore les Innocents comme martyrs.",
+   "apres": "Rachel, l’épouse de Jacob, pleure les enfants de son peuple emmenés loin d’elle. Matthieu entend ce cri dans le massacre des enfants de Bethléem (Matthieu 2:18), et l’Église lit cet évangile le 28 décembre, à la fête des saints Innocents, qu’elle honore comme martyrs. Dieu répond aussitôt à la mère : “ta peine aura sa récompense” (Jérémie 31:16).",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2026-12-28/romain/messe (Les saints Innocents, martyrs ; Mt 2, 13-18)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:18",
+   "action": "reecrire",
+   "idee": "La conversion est d’abord une grâce de Dieu, à laquelle l’homme consent librement.",
+   "apres": "“Fais-moi revenir, et je reviendrai” : Éphraïm demande à Dieu la conversion elle-même. Le Catéchisme l’enseigne : « La conversion est d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui » (n° 1432). Le concile de Trente ajoute que l’homme n’y reste pas inerte : touché par la grâce, il peut l’accueillir ou la repousser, et il ne peut sans elle se tourner vers Dieu (décret sur la justification, ch. 5).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1432)",
+    "https://history.hanover.edu/texts/trent/ct06.html (session VI, ch. 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:20",
+   "action": "reecrire",
+   "idee": "La miséricorde de Dieu est une tendresse de père qui court au-devant du pécheur.",
+   "apres": "Les mots “mon cœur s’émeut” traduisent une expression hébraïque, *mé‘aï hamou*, « mes entrailles frémissent ». Dieu a beau parler contre Éphraïm, il ne peut l’oublier. Le père du fils prodigue éprouve la même émotion : “Comme il était encore loin, son père le vit et fut saisi de compassion” (Luc 15:20), d’un verbe grec qui désigne lui aussi un mouvement des entrailles. La miséricorde de Dieu court au-devant du pécheur avant qu’il ait parlé.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/31-20.htm (4578, 1993, 7355)",
+    "https://biblehub.com/text/luke/15-20.htm (4697)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:22",
+   "action": "reecrire",
+   "idee": "Dieu crée du nouveau : les Pères y ont lu la conception virginale du Christ.",
+   "apres": "La fin du verset reste obscure. La Bible latine dit *femina circumdabit virum*, « une femme entourera un homme », et saint Jérôme, avec d’autres Pères, y a vu la Vierge Marie portant le Christ en son sein. Le “nouveau” que Dieu crée sur la terre prend alors tout son sens : l’Église confesse que Jésus a été conçu de la Vierge Marie par la seule puissance de l’Esprit Saint.",
+   "raison": "",
+   "sources": [
+    "https://www.biblestudytools.com/vul/jeremiah/31-22.html (Vulgate)",
+    "https://mail.biblehub.com/commentaries/jeremiah/31-22.htm (lecture de Jérôme et des Pères)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:29",
+   "action": "reecrire",
+   "idee": "Chacun répond de ses propres actes : le péché originel n’est une faute personnelle chez aucun descendant d’Adam.",
+   "apres": "Le proverbe disait que les fils paient pour les fautes de leurs pères. Dieu annonce la fin de cette fatalité : “celui qui pèche, c’est lui qui mourra” (Ézéchiel 18:4). Le péché d’Adam blesse pourtant tous les hommes, et l’Église précise : « le péché originel n’a, en aucun descendant d’Adam, un caractère de faute personnelle » (Catéchisme, n° 405).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 405)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:31",
+   "action": "reecrire",
+   "idee": "Jésus inaugure dans son sang l’Alliance nouvelle annoncée par Jérémie.",
+   "apres": "Dieu promet une Alliance nouvelle, après celle que le peuple a rompue (Jérémie 31:32). À la Cène, Jésus reprend le mot : “Cette coupe est la nouvelle Alliance en mon sang, versé pour vous” (Luc 22:20). La lettre aux Hébreux cite tout l’oracle (Hébreux 8:8-12) et en conclut : “En disant « Alliance nouvelle », Dieu a rendu ancienne la première” (Hébreux 8:13).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:33",
+   "action": "reecrire",
+   "idee": "La Loi nouvelle est écrite dans le cœur par l’Esprit Saint.",
+   "apres": "La Loi du Sinaï était gravée sur la pierre ; la Loi nouvelle sera écrite au fond du cœur. Paul voit la promesse réalisée chez les croyants, lettre “écrite non avec de l’encre, mais avec l’Esprit du Dieu vivant, non sur des tables de pierre, mais sur ces tables de chair que sont les cœurs” (2 Corinthiens 3:3). Le Catéchisme le résume : « La Loi nouvelle est la grâce du Saint-Esprit donnée aux fidèles par la foi au Christ » (n° 1966).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6Q.HTM (CEC 1965-1966, cite Jr 31, 31-34)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:34",
+   "action": "reecrire",
+   "idee": "Le pardon de Dieu, obtenu par le Christ, est total : Dieu ne se souvient plus du péché.",
+   "apres": "Dieu promet un pardon si complet qu’il ne se souviendra plus du péché. La lettre aux Hébreux cite ces mots pour dire ce que le sacrifice du Christ a obtenu : “De leurs péchés et de leurs iniquités, je ne me souviendrai plus jamais” ; et elle ajoute : “là où il y a pardon, il n’y a plus d’offrande pour le péché” (Hébreux 10:17-18). Le pécheur pardonné n’a plus à porter ce que Dieu a effacé.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "31:36",
+   "action": "reecrire",
+   "idee": "Dieu reste fidèle à Israël : ses dons et son appel sont irrévocables.",
+   "apres": "Dieu lie la durée d’Israël à l’ordre du soleil, de la lune et des étoiles (Jérémie 31:35) : son peuple durera autant que la création. Le concile Vatican II, à la suite de Paul (Romains 11:29), en tire la conséquence : les Juifs « restent encore, à cause de leurs pères, très chers à Dieu, dont les dons et l’appel sont sans repentance » (Nostra aetate, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html (n° 4)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "32:15",
+   "action": "reecrire",
+   "idee": "L’espérance agit dès maintenant, sur la seule parole de Dieu.",
+   "apres": "Jérusalem est assiégée, Jérémie enfermé, et Dieu lui fait acheter un champ, signer l’acte et le ranger dans un vase de terre “pour qu’ils se conservent longtemps” (Jérémie 32:14). Ce geste parie sur la promesse : la terre sera rendue. Le Catéchisme dit que l’espérance garde du découragement (n° 1818). Elle agit dès maintenant, sur la seule parole de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1818)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "32:27",
+   "action": "reecrire",
+   "idee": "Rien n’est impossible à Dieu, et cette certitude affermit la foi et l’espérance.",
+   "apres": "Jérémie venait de dire à Dieu : “rien ne t’est impossible” (Jérémie 32:17) ; Dieu le confirme par une question. C’est celle qu’il posait à Abraham au sujet de Sara (Genèse 18:14), et l’ange Gabriel la change en affirmation devant Marie : “rien n’est impossible à Dieu” (Luc 1:37). Le Catéchisme dit que rien n’affermit mieux la foi et l’espérance que cette conviction (n° 274).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM (CEC 274)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "32:40",
+   "action": "reecrire",
+   "idee": "Dieu donne lui-même la fidélité qu’il demande, par la crainte filiale, don de l’Esprit Saint.",
+   "apres": "Dans l’Alliance éternelle, Dieu met lui-même dans le cœur de son peuple la crainte qui le gardera de s’écarter. Cette crainte est l’un des sept dons de l’Esprit Saint, avec « la sagesse, l’intelligence, le conseil, la force, la science, la piété » (Catéchisme, n° 1831) : le respect d’un fils qui aime son père et ne veut pas le perdre. Paul en tire la même assurance : “celui qui a commencé en vous une œuvre bonne en poursuivra l’achèvement” (Philippiens 1:6).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM (CEC 1831)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "33:11",
+   "action": "reecrire",
+   "idee": "La louange d’action de grâce revient avec le salut, et l’Église la vit dans l’Eucharistie.",
+   "apres": "Jérémie avait annoncé la fin du chant des noces (Jérémie 7:34) ; Dieu promet son retour, avec le refrain de la louange : “Rendez grâce au Seigneur de l’univers, car le Seigneur est bon”. Ce refrain ouvre le Psaume 136, et les fidèles l’accompagnaient de leurs offrandes d’action de grâce. L’Église vit cette louange à chaque messe : « Eucharistie signifie d’abord : action de grâce » (Catéchisme, n° 1360).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM (CEC 1360)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "33:15",
+   "action": "supprimer",
+   "idee": "Dieu fera germer pour David un Germe juste.",
+   "apres": "",
+   "raison": "Le verset reprend presque mot pour mot 23:5, dont la note porte l’idée du Germe ; la note actuelle tient surtout au lectionnaire de l’Avent.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "33:18",
+   "action": "reecrire",
+   "idee": "La promesse d’un sacerdoce perpétuel s’accomplit dans le Christ, prêtre pour toujours.",
+   "apres": "La promesse semble démentie : depuis la ruine du Temple, aucun prêtre lévite n’offre plus de sacrifice. La lettre aux Hébreux montre où elle s’accomplit : “lui, parce qu’il demeure pour toujours, possède un sacerdoce qui ne passe pas” (Hébreux 7:24). Le Christ, prêtre éternel, s’est offert une fois pour toutes, et l’Église rend présent son sacrifice chaque jour à l’autel.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "34:11",
+   "action": "reecrire",
+   "idee": "Celui que Dieu a libéré ne peut asservir son frère.",
+   "apres": "Le roi et les grands avaient libéré leurs esclaves hébreux, puis ils les ont repris. Dieu leur rappelle d’où ils viennent : il a fait sortir leurs pères “de la maison de servitude” (Jérémie 34:13), et sa Loi voulait que le frère vendu retrouve sa liberté au bout de six ans (Jérémie 34:14). Un peuple libéré par Dieu ne peut tenir son frère en esclavage. Reprendre la parole donnée, dit Dieu, c’est profaner son nom (Jérémie 34:16).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jeremie",
+   "ref": "34:18",
+   "action": "supprimer",
+   "idee": "Celui qui rompt une alliance conclue devant Dieu appelle sur lui son propre châtiment.",
+   "apres": "",
+   "raison": "Le rite des animaux partagés et sa portée sont expliqués sous Genèse 15:17, qui cite ce verset ; la faute du passage (reprendre les esclaves libérés) est portée par 34:11.",
+   "sources": []
+  },
+  {
+   "livre": "jeremie",
+   "ref": "35:14",
+   "action": "supprimer",
+   "idee": "L’obéissance des Récabites fait honte au peuple qui n’écoute pas Dieu.",
+   "apres": "",
+   "raison": "L’idée (écouter la voix de Dieu, que le peuple refuse) est portée par 7:23, et l’insistance de Dieu « sans se lasser » par 25:4.",
+   "sources": []
+  }
+ ]
+}

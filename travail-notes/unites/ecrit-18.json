@@ -1,0 +1,976 @@
+{
+ "unite": 18,
+ "decisions": [
+  {
+   "livre": "proverbes",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "La crainte du Seigneur est le fondement de toute connaissance de Dieu, et l’Esprit la donne comme un de ses dons.",
+   "apres": "Le mot “commencement” traduit l’hébreu *reshit*, qui désigne le premier en temps comme en rang : la crainte du Seigneur est le point de départ et le fondement de toute connaissance de Dieu. Isaïe annonce que reposera sur le Messie un “esprit de science et de crainte du Seigneur” (Isaïe 11:2). L’Église y lit les dons du Saint-Esprit, et la crainte de Dieu en fait partie (Catéchisme, n° 1831) : le croyant la reçoit de l’Esprit.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/1-7.htm",
+    "https://biblehub.com/hebrew/7225.htm",
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "1:8",
+   "action": "supprimer",
+   "idee": "Les parents transmettent la foi à leurs enfants.",
+   "apres": "",
+   "raison": "Idée générale sur l’éducation, sans point de foi propre au verset ; elle est mieux portée par Proverbes 22:6 (éducation de l’enfant) et 23:22 (devoirs envers les parents), qui gardent leur note.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "La Sagesse qui appelle tout le monde sur les places est le Christ, Sagesse de Dieu, que l’Église invoque dans l’Avent.",
+   "apres": "La Sagesse parle comme une personne et appelle là où passe tout le monde, dans les rues et sur les places. Paul donne ce nom au Christ : “le Christ, puissance de Dieu et sagesse de Dieu” (1 Corinthiens 1:24). L’Église le prie ainsi aux vêpres du 17 décembre, dans la première des grandes antiennes de l’Avent : « Ô Sagesse », sortie de la bouche du Très-Haut, viens nous enseigner le chemin de la prudence. Le Christ vient lui-même appeler les hommes.",
+   "raison": "",
+   "sources": [
+    "https://fsspx.news/fr/news/preparation-la-fete-noel-les-antiennes-o-17-decembre-27173",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "1:24",
+   "action": "reecrire",
+   "idee": "Dieu appelle et tend la main sans contraindre : l’homme peut refuser son appel.",
+   "apres": "Dieu appelle et tend la main, et l’homme peut refuser. Isaïe prête à Dieu le même geste : “Tout le jour, j’ai tendu les mains vers un peuple rebelle et qui me contredit” (Isaïe 65:2), et Paul applique cette parole à Israël devant l’Évangile (Romains 10:21). Dieu appelle sans contraindre, et le refus pèse sur le sort de celui qui le choisit, comme le disent les versets qui suivent.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "La sagesse cachée qu’il faut chercher comme un trésor se trouve dans le Christ.",
+   "apres": "Les mots “trésor caché” traduisent l’hébreu *matmonim*, les richesses cachées qu’il faut fouiller pour les trouver. Jésus reprend l’image pour le Royaume, “un trésor caché dans un champ” pour lequel l’homme vend tout ce qu’il possède (Matthieu 13:44). Paul dit où se cache cette sagesse : dans le Christ, “en qui sont cachés tous les trésors de la sagesse et de la connaissance” (Colossiens 2:3). Chercher la sagesse, c’est chercher le Christ.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/2-4.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "2:6",
+   "action": "reecrire",
+   "idee": "La sagesse est un don de Dieu, qui se demande dans la prière.",
+   "apres": "La sagesse vient “de sa bouche” : elle se reçoit de Dieu. Salomon l’a compris, lui qui demande au Seigneur “un cœur qui écoute” (1 Rois 3:9). Jacques en fait une promesse pour tout croyant : “Si l’un de vous manque de sagesse, qu’il la demande à Dieu, qui donne à tous généreusement, sans rien reprocher, et elle lui sera donnée” (Jacques 1:5).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "3:2",
+   "action": "supprimer",
+   "idee": "Les promesses de longue vie faites au sage.",
+   "apres": "",
+   "raison": "La note portait une règle générale de lecture des promesses de bénédiction, valable pour des dizaines de versets du livre, sans point de foi propre à celui-ci.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Se confier à Dieu de tout son cœur, c’est l’abandon filial à sa providence.",
+   "apres": "Se confier au Seigneur “de tout ton cœur”, c’est lui remettre sa vie entière, sans faire de son propre jugement l’appui dernier. Jésus demande cette confiance : “Cherchez d’abord le règne de Dieu et sa justice, et tout cela vous sera donné en plus” (Matthieu 6:33). Le Catéchisme la nomme « abandon filial » « à la providence du Père céleste », qui prend soin des besoins de ses enfants (n° 305).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "Offrir à Dieu la première part de ses biens, c’est reconnaître que tout vient de lui.",
+   "apres": "Le mot “prémices” traduit l’hébreu *reshit*, la première part et la meilleure. Israël offrait à Dieu le premier fruit de la récolte et confessait : “voici que j’apporte les prémices des produits du sol que tu m’as donné, Seigneur” (Deutéronome 26:10). Rendre à Dieu la première part, c’est reconnaître que tout vient de lui. L’Église garde ce devoir dans ses commandements : « Les fidèles sont tenus par l’obligation de subvenir aux besoins de l’Église », chacun selon ses moyens (Catéchisme, n° 2043).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/3-9.htm",
+    "https://biblehub.com/hebrew/7225.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6Z.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "L’épreuve que Dieu permet est la correction d’un Père qui aime et veut rendre saint.",
+   "apres": "La lettre aux Hébreux cite ce verset pour des chrétiens éprouvés : “le Seigneur corrige celui qu’il aime” (Hébreux 12:6). Elle y voit le signe que Dieu les traite en fils, et elle donne le but de cette correction : “pour notre bien, afin de nous faire participer à sa sainteté” (Hébreux 12:10). Le Christ ressuscité parle de même à l’Église de Laodicée : “Moi, tous ceux que j’aime, je les reprends et je les corrige” (Apocalypse 3:19).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "3:18",
+   "action": "reecrire",
+   "idee": "La Sagesse rend l’accès à l’arbre de vie perdu en Éden, que le Christ donne dans le Royaume.",
+   "apres": "L’“arbre de vie” renvoie au jardin d’Éden : après la faute, Dieu en fit garder le chemin par les chérubins (Genèse 3:24). Le sage annonce que la Sagesse le rend à qui la saisit. Le Christ en fait la promesse : “Au vainqueur, je donnerai à manger de l’arbre de vie, qui est dans le paradis de Dieu” (Apocalypse 2:7). Dans la ville nouvelle, “il y a un arbre de vie”, et “ses feuilles servent à guérir les nations” (Apocalypse 22:2).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "3:27",
+   "action": "reecrire",
+   "idee": "Le bien qu’on peut faire au pauvre lui est dû : le lui refuser est une injustice.",
+   "apres": "Les mots “à qui y a droit” traduisent l’hébreu *mibbe‘alav*, mot à mot « à ses maîtres », à ses propriétaires : le bienfait qu’on retient est présenté comme un dû. Saint Jean Chrysostome, au IVe siècle, le dit des pauvres : « Ne pas faire participer les pauvres à ses propres biens, c’est les voler et leur enlever la vie » (Catéchisme, n° 2446). Saint Grégoire le Grand ajoute qu’en leur donnant, nous remplissons un devoir de justice plus que nous ne faisons un acte de charité (même numéro).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/3-27.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "3:34",
+   "action": "reecrire",
+   "idee": "Dieu donne sa grâce aux humbles : l’humilité est la condition pour la recevoir.",
+   "apres": "Le Nouveau Testament reprend ce verset pour parler de la grâce : “Dieu résiste aux orgueilleux, mais aux humbles il donne sa grâce” (Jacques 4:6 ; 1 Pierre 5:5). La grâce est un don, et seul celui qui sait qu’il en manque peut l’accueillir. Le Catéchisme le dit de la prière : « L’humilité est le fondement de la prière » (n° 2559), et celui qui prie s’y découvre mendiant de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/james/4-6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "4:18",
+   "action": "reecrire",
+   "idee": "La sainteté est une croissance : l’Esprit transforme peu à peu le juste à l’image du Christ.",
+   "apres": "La lumière de l’aube grandit jusqu’au plein jour : le juste avance, et sa vie s’éclaire à mesure qu’il marche avec Dieu. Paul décrit cette croissance chez les chrétiens qui contemplent la gloire du Seigneur : “nous sommes transformés en cette même image, de gloire en gloire, par le Seigneur, qui est Esprit” (2 Corinthiens 3:18). La sainteté est un chemin, où l’Esprit fait grandir jour après jour la ressemblance avec le Christ.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "4:23",
+   "action": "reecrire",
+   "idee": "Le cœur est le lieu caché où l’homme décide et rencontre Dieu ; de lui sort le bien comme le mal.",
+   "apres": "Dans la Bible, le cœur est le centre caché de la personne. Le Catéchisme le nomme « le lieu de la décision », de la vérité et de la rencontre avec Dieu, un lieu que seul l’Esprit de Dieu peut sonder (n° 2563). Jésus montre pourquoi il faut le garder : “c’est du cœur que sortent les pensées mauvaises” (Matthieu 15:19). Le péché naît au-dedans avant de passer aux actes, et la vie avec Dieu aussi.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "5:18",
+   "action": "reecrire",
+   "idee": "L’amour des époux et sa joie sont bénis par Dieu et gardés par la fidélité.",
+   "apres": "Par “ta source”, le sage désigne l’épouse : il vient d’inviter le mari à boire “l’eau de ta propre citerne” (Proverbes 5:15) et à trouver sa joie auprès de “la femme de ta jeunesse”. L’Écriture bénit l’amour des époux et le bonheur qu’ils se donnent. Le concile Vatican II dit cet amour « éminemment humain », parce qu’il « enveloppe le bien de la personne tout entière » (Gaudium et spes, n° 49). La fidélité garde cette joie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "La paresse est un péché capital, que la fourmi fait voir par contraste.",
+   "apres": "La fourmi n’a “ni chef, ni surveillant, ni maître” (Proverbes 6:7) : personne ne la pousse. Le paresseux attend qu’on le contraigne, et le sage l’envoie à l’école de la création. L’Église range « la paresse ou acédie » parmi les péchés capitaux, ainsi nommés parce qu’ils en engendrent d’autres (Catéchisme, n° 1866).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "6:16",
+   "action": "supprimer",
+   "idee": "La liste des sept choses que Dieu déteste.",
+   "apres": "",
+   "raison": "La note parlait de l’orgueil et des péchés capitaux, deux idées mieux portées par Proverbes 16:18 (l’orgueil précède la chute) et 6:6 (la paresse, péché capital), qui gardent leur note.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "6:32",
+   "action": "reecrire",
+   "idee": "L’adultère est une injustice envers l’époux, et celui qui le commet se détruit lui-même.",
+   "apres": "Les mots “il se détruit lui-même” traduisent l’hébreu *mashḥit nafsho*, « il détruit son âme », sa vie même. Paul le dit du péché de la chair : “celui qui se livre à la débauche pèche contre son propre corps” (1 Corinthiens 6:18). Le Catéchisme ajoute : « L’adultère est une injustice. » Il blesse « le signe de l’Alliance qu’est le lien matrimonial » (n° 2381).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/6-32.htm",
+    "https://www.vatican.va/archive/FRA0013/__P82.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "7:25",
+   "action": "supprimer",
+   "idee": "Résister à la tentation de la séductrice.",
+   "apres": "",
+   "raison": "Conseil moral général sur la tentation, sans point de foi propre ; la faute elle-même est traitée sous Proverbes 6:32.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "8:17",
+   "action": "reecrire",
+   "idee": "Dieu se laisse trouver par celui qui le cherche avec empressement.",
+   "apres": "Les mots “ceux qui me cherchent” traduisent un verbe hébreu tiré de *shaḥar*, « l’aurore » : chercher dès l’aube, avec empressement. La Sagesse se laisse trouver par qui la cherche ainsi. Jésus fait la même promesse à ses disciples : “cherchez, vous trouverez” (Matthieu 7:7), car “qui cherche trouve” (Matthieu 7:8). Dieu se donne à celui qui le désire de tout son cœur.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/8-17.htm",
+    "https://biblehub.com/hebrew/7836.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "8:22",
+   "action": "reecrire",
+   "idee": "La Sagesse engendrée avant toutes choses est le Fils, engendré et non créé, comme l’a défendu Nicée contre les ariens.",
+   "apres": "Les mots “m’a engendrée” traduisent l’hébreu *qanani*, d’un verbe qui veut dire « acquérir », « posséder » ou « créer ». Au IVe siècle, les ariens lisaient « le Seigneur m’a créée » et en tiraient que le Fils est une créature. Saint Athanase leur répond que ce mot ne touche pas l’être éternel du Verbe, mais son Incarnation, quand il prend notre chair (Discours contre les ariens, II). Le concile de Nicée (325) confesse le Fils « engendré, non pas créé » (Catéchisme, n° 465).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/8-22.htm",
+    "https://biblehub.com/hebrew/7069.htm",
+    "https://www.newadvent.org/fathers/28162.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "8:23",
+   "action": "supprimer",
+   "idee": "Application liturgique du passage à la Vierge Marie.",
+   "apres": "",
+   "raison": "L’idée de la Sagesse éternelle est portée par la note de Proverbes 8:22 ; l’usage de ce passage aux messes de la Vierge, qui faisait l’originalité de la note, n’a pas pu être vérifié à la source (limite de recherche atteinte), et le dogme de l’Immaculée Conception ne tient pas à ce verset.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "8:30",
+   "action": "reecrire",
+   "idee": "Le monde a été créé par la Sagesse, que le Nouveau Testament reconnaît dans le Verbe.",
+   "apres": "Les mots “maître d’œuvre” traduisent l’hébreu *amon*, l’artisan, l’architecte qui conçoit et bâtit ; le mot ne paraît qu’ici dans la Bible. La Sagesse se tient auprès de Dieu quand il fait le monde, et elle y prend sa joie. Jean le dit du Verbe : “Tout a été fait par lui, et rien de ce qui existe n’a été fait sans lui” (Jean 1:3). La création porte la marque du Fils, par qui le Père a tout fait.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/8-30.htm",
+    "https://biblehub.com/hebrew/525.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "8:31",
+   "action": "reecrire",
+   "idee": "La joie de la Sagesse à être parmi les hommes s’accomplit dans l’Incarnation.",
+   "apres": "La Sagesse trouve ses “délices parmi les humains”. Cette joie d’être avec les hommes s’accomplit dans l’Incarnation : “le Verbe s’est fait chair, il a dressé sa tente parmi nous” (Jean 1:14). Celui par qui tout a été fait est venu habiter avec ceux qu’il avait faits.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "9:1",
+   "action": "reecrire",
+   "idee": "Le repas de la Sagesse annonce l’Eucharistie, où le Christ se donne en nourriture.",
+   "apres": "La Sagesse bâtit sa maison, dresse sa table et invite : “Venez, mangez de mon pain, buvez le vin que j’ai mêlé” (Proverbes 9:5). Saint Cyprien, évêque de Carthage au IIIe siècle, lit dans ce vin mêlé l’annonce de la coupe du Seigneur, où l’on mêle l’eau au vin (Lettre 62, 5). Le Christ, Sagesse de Dieu, dresse cette table pour son Église : “Je suis le pain de la vie” (Jean 6:35).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/050662.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "9:10",
+   "action": "reecrire",
+   "idee": "Le sommet de l’intelligence est de connaître Dieu lui-même, connaissance qui est la vie éternelle.",
+   "apres": "Les mots “le Saint” traduisent un pluriel hébreu, *qedoshim*, qui désigne ici Dieu lui-même. La crainte du Seigneur ouvre le chemin, et la connaissance du Saint en est le sommet. Cette connaissance est une communion de vie : “Or, la vie éternelle, c’est qu’ils te connaissent, toi le seul vrai Dieu, et celui que tu as envoyé, Jésus Christ” (Jean 17:3).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/9-10.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "9:17",
+   "action": "reecrire",
+   "idee": "Le péché séduit par l’attrait de l’interdit et promet une fausse liberté.",
+   "apres": "La Folie promet que l’interdit rend le plaisir plus doux. Saint Augustin s’est reconnu dans ce piège : adolescent, il vola des poires sans avoir faim, et il avoue n’avoir aimé que le vol lui-même (Confessions, livre II). Il y voit une imitation faussée de la toute-puissance de Dieu : faire impunément ce qui est défendu pour se croire libre. Il conclut que celui qui pèche fuit son Seigneur et suit une ombre.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/110102.htm"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "10:2",
+   "action": "reecrire",
+   "idee": "La justice qui délivre de la mort comprend l’aumône, l’une des trois formes de la pénitence.",
+   "apres": "La “justice” dont parle le verset, en hébreu *tsedaqah*, comprend la générosité envers le pauvre. Le livre de Tobie reprend la même promesse en nommant l’aumône : “L’aumône délivre de la mort et purifie de tout péché” (Tobie 12:9). L’Église compte l’aumône, avec le jeûne et la prière, parmi les formes de la pénitence : « L’Écriture et les Pères insistent surtout sur trois formes : le jeûne, la prière, l’aumône » (Catéchisme, n° 1434).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/6666.htm",
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "L’amour couvre les fautes du prochain comme Dieu couvre le péché qu’il pardonne.",
+   "apres": "Pierre reprend ce verset pour les chrétiens : “l’amour couvre une multitude de péchés” (1 Pierre 4:8). Le verbe “couvre” traduit l’hébreu *kasah*, le verbe que le psalmiste emploie pour le pardon de Dieu : “Heureux celui dont la révolte est enlevée, dont le péché est couvert !” (Psaumes 32:1). Couvrir la faute d’un frère, c’est la laisser au pardon au lieu de l’entretenir par la rancune, comme Dieu le fait pour nous.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/10-12.htm",
+    "https://biblehub.com/interlinear/psalms/32-1.htm",
+    "https://biblehub.com/1_peter/4-8.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "10:19",
+   "action": "reecrire",
+   "idee": "Trop parler conduit à la faute : la maîtrise de la parole est un chemin de perfection.",
+   "apres": "Le mot “faute” traduit ici l’hébreu *pesha‘*, la révolte, la transgression voulue : la parole qui déborde finit par blesser Dieu et le prochain. Saint Benoît cite ce verset dans le chapitre de sa Règle consacré au silence (chapitre 6). Jacques fait de la parole la mesure de la sainteté : “Si quelqu’un ne trébuche pas en paroles, c’est un homme parfait” (Jacques 3:2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/10-19.htm",
+    "https://biblehub.com/hebrew/6588.htm",
+    "https://ccel.org/ccel/benedict/rule.viii.html",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "11:1",
+   "action": "reecrire",
+   "idee": "La fraude dans les échanges offense le prochain et Dieu : la justice commutative oblige strictement.",
+   "apres": "Dieu se soucie de la balance du marchand : tricher sur un poids, c’est tromper le prochain sous le regard du Seigneur. Le Catéchisme range le fait de « frauder dans le commerce » parmi les fautes contre le septième commandement, qui défend le vol (n° 2409). Il rappelle que la justice des échanges entre personnes, dite commutative, « oblige strictement » (n° 2411).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "11:13",
+   "action": "reecrire",
+   "idee": "Garder un secret confié est une fidélité, que l’Église porte à l’absolu dans le sceau de la confession.",
+   "apres": "Le cœur fidèle garde ce qu’on lui a confié. L’Église porte cette fidélité à l’absolu dans la confession : le prêtre garde « un secret absolu » sur les péchés qu’il a entendus, un secret qui « n’admet pas d’exceptions » et qu’on appelle le « sceau sacramentel » (Catéchisme, n° 1467). Le pénitent peut tout avouer, parce que rien de son aveu ne sortira.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P49.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "11:24",
+   "action": "reecrire",
+   "idee": "Celui qui donne largement s’enrichit devant Dieu : Dieu aime celui qui donne avec joie.",
+   "apres": "Le sage constate un paradoxe : celui qui donne largement s’enrichit. Paul en fait une règle de la vie chrétienne : “à semer chichement, on moissonne chichement ; à semer largement, on moissonne largement” (2 Corinthiens 9:6), car “Dieu aime celui qui donne avec joie” (2 Corinthiens 9:7). Jésus le promet aussi : “Donnez, et l’on vous donnera” (Luc 6:38).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "11:28",
+   "action": "reecrire",
+   "idee": "Mettre sa confiance dans la richesse en fait une idole à la place de Dieu.",
+   "apres": "Se fier à sa richesse, c’est lui demander ce que Dieu seul peut donner. Paul demande aux riches “de ne pas mettre leur espérance dans des richesses incertaines, mais en Dieu” (1 Timothée 6:17). Le Catéchisme compte l’argent parmi les créatures que l’homme peut honorer à la place de Dieu, et rappelle la parole de Jésus : « Vous ne pouvez servir Dieu et Mammon » (n° 2113). Le juste, qui s’appuie sur Dieu, verdit comme le feuillage.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "12:10",
+   "action": "reecrire",
+   "idee": "Les animaux sont des créatures de Dieu, et la bonté envers eux fait partie de la justice.",
+   "apres": "Le juste “connaît les besoins de sa bête” : la bonté envers les animaux fait partie de la justice. Le Catéchisme le dit : « Les animaux sont des créatures de Dieu », et saint François d’Assise ou saint Philippe Néri les traitaient avec douceur (n° 2416). Il ajoute qu’« il est contraire à la dignité humaine de faire souffrir inutilement les animaux » (n° 2418).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "12:22",
+   "action": "reecrire",
+   "idee": "Le mensonge offense Dieu, qui est vérité, et vient du diable, père du mensonge.",
+   "apres": "Le mensonge est une “abomination” pour le Seigneur parce qu’il s’oppose à Dieu, qui est vérité. Jésus en désigne l’origine : le diable “est menteur et père du mensonge” (Jean 8:44). Le Catéchisme reprend la définition de saint Augustin : « Le mensonge consiste à dire le faux avec l’intention de tromper » (n° 2482). Celui qui agit avec vérité suit le Christ, qui a dit : “Je suis le chemin, la vérité et la vie” (Jean 14:6).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "13:12",
+   "action": "reecrire",
+   "idee": "Le désir de bonheur vient de Dieu, qui l’a mis dans le cœur pour l’attirer à lui.",
+   "apres": "Le sage connaît la peine de l’attente et la joie du désir comblé, qu’il compare à un “arbre de vie”. Le Catéchisme enseigne que le désir de bonheur vient de Dieu : « Dieu l’a mis dans le cœur de l’homme afin de l’attirer à Lui qui seul peut le combler » (n° 1718). Toute attente humaine porte la trace de ce désir, que Dieu seul rassasie pleinement.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5D.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "13:24",
+   "action": "supprimer",
+   "idee": "La correction des enfants.",
+   "apres": "",
+   "raison": "L’idée (l’éducation des enfants par les parents) est portée par Proverbes 22:6, et celle de la correction comme signe d’amour par Proverbes 3:12 ; les trois notes se répétaient.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "14:12",
+   "action": "reecrire",
+   "idee": "La conscience peut se tromper, et l’homme est responsable de la former.",
+   "apres": "Un chemin peut paraître droit et mener à la mort : la conscience peut se tromper. Le Catéchisme le reconnaît : elle peut porter « des jugements erronés », et l’homme en est coupable quand il « se soucie peu de rechercher le vrai et le bien » (n° 1790-1791). D’où le devoir de former sa conscience à la lumière de la Parole de Dieu, pour que ce qui paraît droit le soit vraiment.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5W.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "14:31",
+   "action": "reecrire",
+   "idee": "Le pauvre est l’œuvre et l’image de Dieu : l’opprimer, c’est offenser son Créateur.",
+   "apres": "Le pauvre a le même Créateur que le riche : “c’est le Seigneur qui les a faits tous deux” (Proverbes 22:2). Tout homme est créé “à l’image de Dieu” (Genèse 1:27), et la dignité du pauvre vient de là. Opprimer le pauvre, c’est donc outrager Celui qui l’a fait ; avoir pitié de lui, c’est honorer Dieu lui-même.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "14:34",
+   "action": "supprimer",
+   "idee": "La justice grandit une nation.",
+   "apres": "",
+   "raison": "Idée sociale générale (bien commun, structures de péché) qui conviendrait à beaucoup de versets ; elle n’a pas de point de foi propre à ce verset.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "15:1",
+   "action": "reecrire",
+   "idee": "La douceur, que le Christ a vécue et proclamée, est un fruit de l’Esprit Saint.",
+   "apres": "Une réponse douce désarme la colère. Jésus revendique cette douceur pour lui-même : “je suis doux et humble de cœur” (Matthieu 11:29), et il en fait une béatitude : “Heureux les doux, car ils recevront la terre en héritage !” (Matthieu 5:5). L’Église la compte parmi les fruits de l’Esprit Saint, sous le nom de mansuétude (Catéchisme, n° 1832) : l’Esprit la donne à qui se laisse conduire par lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "16:3",
+   "action": "reecrire",
+   "idee": "Remettre ses œuvres à Dieu, c’est lui confier le poids de sa vie, et il l’établit.",
+   "apres": "“Remets” traduit l’hébreu *gol*, « roule » : on fait rouler ses œuvres sur le Seigneur, comme on se décharge d’un fardeau sur plus fort que soi. Le psalmiste emploie le même verbe : “Confie au Seigneur ton chemin, compte sur lui, et il agira” (Psaumes 37:5). Pierre le redit aux chrétiens : “Déchargez sur lui tous vos soucis, car il prend soin de vous” (1 Pierre 5:7).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/16-3.htm",
+    "https://biblehub.com/interlinear/psalms/37-5.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "16:4",
+   "action": "reecrire",
+   "idee": "Dieu ne prédestine personne au mal ni à l’enfer : l’homme se perd par son refus libre.",
+   "apres": "Pris seul, ce verset pourrait faire croire que Dieu crée certains hommes pour le mal. Le concile d’Orange, en 529, rejette cette idée : il ne croit pas que certains soient prédestinés au mal par la puissance de Dieu, et il frappe d’anathème ceux qui le croiraient. Le Catéchisme le redit : « Dieu ne prédestine personne à aller en enfer » (n° 1037). Il y faut une aversion volontaire de Dieu, maintenue jusqu’à la fin.",
+   "raison": "",
+   "sources": [
+    "https://sourcebooks.web.fordham.edu/basis/orange.txt",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "16:9",
+   "action": "reecrire",
+   "idee": "Dieu conduit nos pas en agissant par notre liberté : il est la cause première qui opère par les causes secondes.",
+   "apres": "L’homme fait ses projets, et Dieu “assure ses pas” : les deux agissent ensemble. Le Catéchisme le dit ainsi : Dieu « est la cause première qui opère dans et par les causes secondes » (n° 308), et il donne à ses créatures « la dignité d’agir elles-mêmes » (n° 306). Dieu conduit l’homme à travers la liberté qu’il lui a donnée.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "16:18",
+   "action": "reecrire",
+   "idee": "L’orgueil, qui détourne de Dieu, est le commencement du péché et mène à la chute.",
+   "apres": "Le sage place l’orgueil juste avant la chute. Le Siracide en montre la racine : “Le commencement de l’orgueil, c’est de s’éloigner du Seigneur et de détourner son cœur de celui qui l’a fait” (Siracide 10:12). Saint Augustin, s’appuyant sur ce livre, voit dans l’orgueil le commencement du péché : l’âme se détourne de Dieu pour faire d’elle-même sa propre fin, et la chute suit (La Cité de Dieu, XIV, 13).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/120114.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "16:31",
+   "action": "supprimer",
+   "idee": "L’honneur dû à la vieillesse.",
+   "apres": "",
+   "raison": "La note portait surtout un fait d’actualité (journée des grands-parents) sans point de foi propre au verset ; le devoir envers les parents âgés est porté par Proverbes 23:22.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "16:32",
+   "action": "reecrire",
+   "idee": "La victoire sur soi est un fruit de l’Esprit : la maîtrise de soi.",
+   "apres": "Dominer son humeur demande plus de force que prendre une ville : la victoire sur soi se gagne au-dedans. Paul compte “la maîtrise de soi” parmi les fruits de l’Esprit, avec la patience (Galates 5:22-23). Le chrétien la reçoit de l’Esprit Saint avant de l’acquérir par l’effort, et elle grandit à mesure qu’il se laisse conduire par lui.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "16:33",
+   "action": "reecrire",
+   "idee": "La providence de Dieu s’étend jusqu’aux plus petites choses, même à ce qui semble hasard.",
+   "apres": "Israël tirait au sort en sachant que la décision venait de Dieu. Les apôtres le font encore pour remplacer Judas, après avoir prié : “On tira au sort, et le sort tomba sur Matthias” (Actes 1:26). L’Église enseigne que la providence de Dieu est « concrète » et « immédiate » : elle prend soin de tout, des plus petites choses aux grands événements de l’histoire (Catéchisme, n° 303).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "17:3",
+   "action": "reecrire",
+   "idee": "Dieu purifie les cœurs par l’épreuve, et après la mort par la purification du purgatoire.",
+   "apres": "Le creuset et le fourneau purifient le métal par le feu. Dieu éprouve ainsi les cœurs dès cette vie, et Pierre reprend l’image : “la valeur éprouvée de votre foi, plus précieuse que l’or périssable que l’on éprouve pourtant par le feu” (1 Pierre 1:7). L’Église parle aussi d’un feu purificateur après la mort, pour ceux qui meurent dans la grâce sans être tout à fait purifiés : elle nomme « Purgatoire » cette purification (Catéchisme, n° 1030-1031).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "17:17",
+   "action": "supprimer",
+   "idee": "L’ami fidèle dans l’épreuve.",
+   "apres": "",
+   "raison": "Idée morale sur l’amitié ; le point de foi sur l’amitié (le Christ ami, la charité amitié avec Dieu) est porté par Proverbes 18:24, qui garde sa note.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "18:10",
+   "action": "reecrire",
+   "idee": "Le nom du Seigneur est un refuge : l’Église invoque le Nom de Jésus comme prière continuelle.",
+   "apres": "Se réfugier dans le nom du Seigneur, c’est l’appeler. Le Nouveau Testament donne ce nom à Jésus : “aucun autre nom n’a été donné aux hommes par lequel nous devions être sauvés” (Actes 4:12). L’Église en fait une prière : le Nom de Jésus « contient tout : Dieu et l’homme », et « L’invocation du saint Nom de Jésus est le chemin le plus simple de la prière continuelle » (Catéchisme, n° 2666 et 2668).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "18:13",
+   "action": "reecrire",
+   "idee": "Juger sans avoir écouté est un jugement téméraire ; la charité interprète d’abord en bien.",
+   "apres": "Répondre avant d’avoir écouté, c’est juger sans savoir. Le Catéchisme appelle jugement téméraire le fait d’admettre comme vrai, « sans fondement suffisant », un défaut moral chez le prochain (n° 2477). Il cite la règle de saint Ignace de Loyola : « Tout bon chrétien doit être plus prompt à sauver la proposition du prochain qu’à la condamner » (n° 2478).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "18:21",
+   "action": "reecrire",
+   "idee": "Nos paroles pèsent devant Dieu : elles nous justifieront ou nous condamneront.",
+   "apres": "La langue a pouvoir de vie et de mort : elle peut bénir ou détruire. Jacques le constate : “De la même bouche sortent la bénédiction et la malédiction” (Jacques 3:10). Jésus en tire une conséquence pour le jugement : “c’est d’après tes paroles que tu seras justifié, et d’après tes paroles que tu seras condamné” (Matthieu 12:37). Les fruits de la langue se récoltent jusque devant Dieu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "18:24",
+   "action": "reecrire",
+   "idee": "Le Christ appelle ses disciples ses amis, et la charité est une amitié de l’homme avec Dieu.",
+   "apres": "Un ami “plus attaché qu’un frère” : le croyant reconnaît cet ami dans le Christ. Jésus le dit à ses disciples : “je vous appelle mes amis, car tout ce que j’ai entendu de mon Père, je vous l’ai fait connaître” (Jean 15:15). Saint Thomas d’Aquin s’appuie sur cette parole pour définir la charité comme l’amitié de l’homme avec Dieu (Somme théologique, II-II, q. 23, a. 1).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3023.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "19:11",
+   "action": "supprimer",
+   "idee": "Passer sur les offenses.",
+   "apres": "",
+   "raison": "L’idée (couvrir la faute du prochain, pardonner) est déjà portée par Proverbes 10:12, que le Nouveau Testament cite ; les deux notes se répétaient.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "19:17",
+   "action": "reecrire",
+   "idee": "Ce qu’on donne au pauvre, on le prête au Seigneur, qui s’identifie aux plus petits.",
+   "apres": "Donner au pauvre, c’est prêter au Seigneur, qui se porte garant de la dette. Saint Basile de Césarée, au IVe siècle, cite ce verset contre l’usure : ce qu’on donne au pauvre pour le Seigneur est un don, puisqu’on n’attend rien de lui, et un prêt, puisque le Seigneur rendra (Homélie sur le Psaume 14). Jésus va plus loin : “chaque fois que vous l’avez fait à l’un de ces plus petits de mes frères, c’est à moi que vous l’avez fait” (Matthieu 25:40).",
+   "raison": "",
+   "sources": [
+    "https://earlychurchtexts.com/main/basilofcaes/homily_on_psalm_14_usury.shtml",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "20:9",
+   "action": "reecrire",
+   "idee": "Tout homme est pécheur, et seul Dieu peut donner un cœur pur.",
+   "apres": "Personne ne peut se dire net de tout péché : “tous ont péché et sont privés de la gloire de Dieu” (Romains 3:23). Jean le dit aux chrétiens eux-mêmes : “Si nous disons que nous n’avons pas de péché, nous nous égarons nous-mêmes” (1 Jean 1:8). Le cœur pur se demande à Dieu : “Crée en moi un cœur pur, ô Dieu” (Psaumes 51:12).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "20:22",
+   "action": "supprimer",
+   "idee": "Renoncer à la vengeance.",
+   "apres": "",
+   "raison": "L’idée est portée par Proverbes 25:21, que Paul cite dans le même passage de Romains 12 ; les deux notes se répétaient.",
+   "sources": []
+  },
+  {
+   "livre": "proverbes",
+   "ref": "20:27",
+   "action": "reecrire",
+   "idee": "Le souffle que Dieu a mis en l’homme est une lumière intérieure : la conscience, où Dieu se fait entendre.",
+   "apres": "“Le souffle de l’homme” traduit l’hébreu *nishmat adam*, le mot du souffle de vie que Dieu insuffla au premier homme (Genèse 2:7). Ce souffle reçu de Dieu est une lampe qu’il allume pour éclairer le fond de l’être. Le concile Vatican II décrit de même la conscience : « centre le plus secret de l’homme, le sanctuaire où il est seul avec Dieu et où sa voix se fait entendre » (Gaudium et spes, n° 16).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/20-27.htm",
+    "https://biblehub.com/interlinear/genesis/2-7.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "21:1",
+   "action": "reecrire",
+   "idee": "Le cœur des puissants reste dans la main de Dieu, qui conduit l’histoire : on prie donc pour ceux qui gouvernent.",
+   "apres": "Le mot “ruisseau” traduit l’hébreu *palgé mayim*, des canaux où l’on conduit l’eau là où l’on veut. Le cœur des puissants reste ainsi dans la main de Dieu, qui mène l’histoire même à travers eux. C’est pourquoi Paul demande de prier “pour les rois et pour tous ceux qui détiennent l’autorité, afin que nous menions une vie paisible et tranquille” (1 Timothée 2:2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/21-1.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "21:3",
+   "action": "reecrire",
+   "idee": "Le culte rendu à Dieu ne vaut que s’il exprime un cœur et une vie justes.",
+   "apres": "Dieu préfère la justice aux sacrifices, car une offrande sans droiture de vie sonne faux. Osée le dit avec force : “c’est la miséricorde que je veux, et non le sacrifice” (Osée 6:6), et Jésus reprend cette parole contre ceux qui lui reprochent de manger avec les pécheurs (Matthieu 9:13). Le Catéchisme rappelle que le sacrifice extérieur doit exprimer le sacrifice spirituel, et que les prophètes ont dénoncé les sacrifices offerts « sans participation intérieure » (n° 2100).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "22:6",
+   "action": "reecrire",
+   "idee": "Éduquer un enfant, c’est l’initier et le consacrer au chemin de Dieu, mission première des parents.",
+   "apres": "“Élève” traduit l’hébreu *ḥanokh*, le verbe qui sert aussi pour la dédicace d’une maison ou du Temple : éduquer un enfant, c’est l’initier et le consacrer au chemin qu’il doit suivre. Le Catéchisme dit le rôle éducatif des parents si important qu’il est presque impossible de les remplacer (n° 2221). Leur foyer est l’école des vertus, fait de tendresse, de pardon et de fidélité (n° 2223), et ce qu’on y reçoit demeure jusque dans la vieillesse.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/22-6.htm",
+    "https://biblehub.com/hebrew/2596.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "22:22",
+   "action": "reecrire",
+   "idee": "Dieu prend lui-même la cause du pauvre opprimé : son oppression est un péché qui crie vers le ciel.",
+   "apres": "Dépouiller le pauvre “parce qu’il est pauvre”, c’est profiter de sa faiblesse. Le verset suivant annonce que “le Seigneur prendra leur cause en main” (Proverbes 22:23). L’Église range parmi les péchés qui « crient vers le ciel » la plainte de l’étranger, de la veuve et de l’orphelin, et l’injustice envers le salarié (Catéchisme, n° 1867) : Dieu entend lui-même la clameur des petits.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "23:11",
+   "action": "reecrire",
+   "idee": "Dieu se fait lui-même le Rédempteur (go’el) de l’orphelin, figure du Christ Rédempteur.",
+   "apres": "“Rédempteur” traduit l’hébreu *go’el*, le plus proche parent, chargé de racheter la terre ou la liberté d’un membre de sa famille et de défendre ses droits. L’orphelin n’a plus personne pour ce rôle, et Dieu le prend lui-même. Job emploie le même mot : “je sais, moi, que mon Rédempteur est vivant” (Job 19:25). Les chrétiens reconnaissent ce Rédempteur dans le Christ, qui “n’a pas honte de les appeler frères” (Hébreux 2:11) et les rachète.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/23-11.htm",
+    "https://biblehub.com/hebrew/1350.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "23:22",
+   "action": "reecrire",
+   "idee": "Le quatrième commandement oblige les enfants devenus adultes envers leurs parents âgés.",
+   "apres": "Le quatrième commandement vaut à tout âge, et il pèse davantage quand les parents vieillissent. Le Siracide le dit : “Mon fils, viens en aide à ton père dans sa vieillesse” (Siracide 3:12). Le Catéchisme demande aux enfants devenus adultes d’aider leurs parents, matériellement et moralement, dans la vieillesse, la maladie ou la détresse (n° 2218).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "23:31",
+   "action": "reecrire",
+   "idee": "Le vin est un don de Dieu, que la tempérance garde de l’excès.",
+   "apres": "Le vin est un don de Dieu, et le sage met en garde contre son attrait quand il mène à l’excès. L’Église en tire la vertu de tempérance, qui « dispose à éviter toutes les sortes d’excès », de la table comme de l’alcool (Catéchisme, n° 2290). Elle juge grave la faute de celui qui, en état d’ivresse, met en danger la vie d’autrui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "24:11",
+   "action": "reecrire",
+   "idee": "La vie du prochain nous est confiée : refuser d’assister une personne en danger est une faute.",
+   "apres": "Le sage ne permet pas de détourner les yeux devant celui qu’on mène à la mort, et le verset suivant écarte l’excuse de l’ignorance. Le Catéchisme en fait une exigence du cinquième commandement : la loi morale défend « d’exposer sans raison grave quelqu’un à un risque mortel », et aussi de refuser l’assistance à une personne en danger (n° 2269).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "24:12",
+   "action": "ajouter",
+   "idee": "Dieu, qui pèse les cœurs, jugera chacun selon ses actes.",
+   "apres": "Celui qui “pèse les cœurs” voit ce que l’homme cache, et jusqu’à ses excuses. Il “rendra à chacun selon ses actes” : Paul le dit du jugement de Dieu, “lui qui rendra à chacun selon ses œuvres” (Romains 2:6), et Jésus l’annonce pour son retour dans la gloire, quand “il rendra à chacun selon sa conduite” (Matthieu 16:27). Au jugement, Dieu regarde à la fois le cœur et les actes.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "24:16",
+   "action": "reecrire",
+   "idee": "Le juste tombe mais se relève : la conversion est un combat de toute la vie.",
+   "apres": "Le juste tombe souvent, et c’est en se relevant qu’il se distingue du méchant. Le fils prodigue en donne le geste : “Je vais me lever, aller vers mon père” (Luc 15:18). Le Catéchisme parle d’une seconde conversion, celle des baptisés, qui est « une tâche ininterrompue pour toute l’Église » (n° 1428) : la sainteté passe par des chutes et des relèvements, portés par la grâce.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P44.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "25:2",
+   "action": "reecrire",
+   "idee": "Dieu se cache dans le mystère, et ce mystère appelle la foi à chercher et à comprendre.",
+   "apres": "Dieu se cache, et sa gloire est dans ce mystère : Isaïe s’écrie “Vraiment, tu es un Dieu caché, Dieu d’Israël, Sauveur !” (Isaïe 45:15). Ce mystère appelle la recherche. L’Église le dit de la foi, avec saint Anselme : « La foi cherche à comprendre » (Catéchisme, n° 158). Le croyant scrute avec amour ce que Dieu révèle, sans jamais l’épuiser.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "25:7",
+   "action": "reecrire",
+   "idee": "Celui qui s’abaisse sera élevé : Jésus reprend ce conseil comme loi du Royaume, qu’il a vécue lui-même.",
+   "apres": "Jésus reprend ce conseil dans une parabole sur les invités d’un repas. Il conseille la dernière place, pour que l’hôte vienne dire : “Mon ami, monte plus haut” (Luc 14:10), et il en fait une loi du Royaume : “quiconque s’élève sera abaissé, et quiconque s’abaisse sera élevé” (Luc 14:11). Le Christ l’a vécu le premier, lui qui “s’est abaissé lui-même, devenant obéissant jusqu’à la mort” (Philippiens 2:8).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "25:21",
+   "action": "reecrire",
+   "idee": "Le chrétien répond au mal par le bien et aime ses ennemis, comme Dieu nous a aimés.",
+   "apres": "Paul cite ce verset pour dire comment le chrétien répond au mal : “si ton ennemi a faim, donne-lui à manger ; s’il a soif, donne-lui à boire” (Romains 12:20), et il conclut : “triomphe du mal par le bien” (Romains 12:21). Jésus va jusqu’à la prière : “aimez vos ennemis et priez pour ceux qui vous persécutent” (Matthieu 5:44). Dieu a agi ainsi envers nous : “étant ennemis, nous avons été réconciliés avec Dieu par la mort de son Fils” (Romains 5:10).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "26:4",
+   "action": "reecrire",
+   "idee": "Aucune règle ne dispense de juger chaque situation : c’est l’œuvre de la prudence.",
+   "apres": "Ce conseil est suivi d’un conseil inverse : “réponds à l’insensé selon sa folie” (Proverbes 26:5). Mis côte à côte, ils montrent qu’aucune règle ne dispense de juger chaque situation : tantôt répondre fait entrer dans la querelle, tantôt se taire laisse le sot se croire sage. L’Église nomme prudence la vertu « qui dispose la raison pratique à discerner en toute circonstance notre véritable bien » (Catéchisme, n° 1806).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "26:11",
+   "action": "reecrire",
+   "idee": "Retomber dans le péché sans regret s’oppose à la contrition, qui déteste la faute et résout de ne plus pécher.",
+   "apres": "Pierre applique ce proverbe à ceux qui, après avoir connu le Christ, retournent à leurs désordres : “Le chien retourne à son vomi” (2 Pierre 2:22). L’insensé revient à sa faute sans la regretter. La conversion passe au contraire par la contrition, « une douleur de l’âme et une détestation du péché commis avec la résolution de ne plus pécher à l’avenir » (Catéchisme, n° 1451). Le pécheur qui retombe peut toujours revenir au pardon.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "27:1",
+   "action": "reecrire",
+   "idee": "La vie est entre les mains de Dieu : on reçoit chaque jour de lui, sans présumer du lendemain.",
+   "apres": "Personne ne sait ce que demain apportera. Jacques le rappelle à ceux qui font des projets sans Dieu, “vous qui ne savez pas ce que sera votre vie demain !”, et il leur apprend à dire : “Si le Seigneur le veut, nous vivrons et nous ferons ceci ou cela” (Jacques 4:14-15). Jésus montre le riche qui amasse pour des années, à qui Dieu dit : “Cette nuit même, on te redemande ta vie” (Luc 12:20).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "27:5",
+   "action": "reecrire",
+   "idee": "La charité demande la correction fraternelle, faite avec douceur pour gagner le frère.",
+   "apres": "Un reproche franc sert mieux un ami qu’un silence complaisant. La charité, dit le Catéchisme, « exige la bienfaisance et la correction fraternelle » (n° 1829). Jésus en donne la manière : “va lui parler seul à seul et reprends-le. S’il t’écoute, tu as gagné ton frère” (Matthieu 18:15). Paul demande de le faire “dans un esprit de douceur” (Galates 6:1).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "28:13",
+   "action": "reecrire",
+   "idee": "Avouer et quitter sa faute ouvre à la miséricorde : l’Église en fait le sacrement de pénitence.",
+   "apres": "Cacher sa faute enferme le pécheur, l’avouer ouvre à la miséricorde. Jean le promet : “Si nous confessons nos péchés, lui, fidèle et juste, nous pardonne nos péchés” (1 Jean 1:9). Le verset ajoute que celui qui avoue ses fautes “les délaisse” : l’aveu va avec la conversion. Dans le sacrement de pénitence, l’aveu au prêtre est une partie essentielle (Catéchisme, n° 1456), et la confession « nous libère » (n° 1455).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "29:18",
+   "action": "reecrire",
+   "idee": "Sans la parole révélée de Dieu, le peuple se perd : ignorer les Écritures, c’est ignorer le Christ.",
+   "apres": "Le mot “vision” traduit l’hébreu *ḥazon*, la révélation que Dieu donne à ses prophètes. Privé de la parole de Dieu, le peuple perd toute retenue. Amos annonce cette famine : “non pas une faim de pain ni une soif d’eau, mais celle d’entendre les paroles du Seigneur” (Amos 8:11). L’Église reprend le mot de saint Jérôme : « ignorer les Écritures, c’est ignorer le Christ » (Catéchisme, n° 133).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/29-18.htm",
+    "https://biblehub.com/hebrew/2377.htm",
+    "https://www.vatican.va/archive/FRA0013/__PT.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "29:25",
+   "action": "reecrire",
+   "idee": "La crainte de Dieu libère de la peur des hommes, jusqu’au martyre.",
+   "apres": "La peur des hommes fait taire et fait plier ; la confiance en Dieu rend libre. Jésus le dit à ses disciples envoyés en mission : “Ne craignez pas ceux qui tuent le corps sans pouvoir tuer l’âme” (Matthieu 10:28). Devant le Sanhédrin, Pierre et les Apôtres répondent : “Il faut obéir à Dieu plutôt qu’aux hommes” (Actes 5:29). Les martyrs ont vécu ce verset jusqu’au bout.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "30:4",
+   "action": "reecrire",
+   "idee": "Seul le Fils, descendu du ciel et remonté au ciel, fait connaître Dieu.",
+   "apres": "Agur pose des questions auxquelles nul homme ne peut répondre : qui est monté au ciel et en est descendu, et quel est le nom de son fils ? Jésus y répond en parlant de lui-même : “Nul n’est monté au ciel, sinon celui qui est descendu du ciel, le Fils de l’homme” (Jean 3:13). Paul le redit : “Celui qui est descendu est aussi celui qui est monté au-dessus de tous les cieux” (Éphésiens 4:10).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "30:6",
+   "action": "reecrire",
+   "idee": "La Révélation est achevée dans le Christ : rien ne s’ajoute à la parole de Dieu.",
+   "apres": "Ajouter à la parole de Dieu, c’est lui faire dire ce qu’il n’a pas dit. La Loi le défendait déjà (Deutéronome 4:2), et l’Apocalypse s’achève sur le même avertissement (Apocalypse 22:18). L’Église enseigne que la Révélation est achevée dans le Christ : « aucune nouvelle révélation publique n’est dès lors à attendre » avant son retour glorieux (Catéchisme, n° 66). Les révélations privées « n’appartiennent cependant pas au dépôt de la foi » (n° 67).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  },
+  {
+   "livre": "proverbes",
+   "ref": "30:8",
+   "action": "reecrire",
+   "idee": "On demande à Dieu le pain du jour, sa part fixée, comme Israël au désert et comme dans le Notre Père.",
+   "apres": "Agur demande “le pain qu’il me faut”, en hébreu *leḥem ḥuqqi*, « le pain de ma part », la ration fixée. Il ne veut ni la richesse qui fait oublier Dieu ni la misère qui pousse au vol (Proverbes 30:9). Israël a appris cette prière au désert, où chacun ramassait la manne “chaque jour sa part” (Exode 16:4). Jésus la met sur les lèvres de ses disciples : “Donne-nous aujourd’hui notre pain de ce jour” (Matthieu 6:11).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/30-8.htm",
+    "https://biblehub.com/hebrew/2706.htm",
+    "Bible Chérubin du site (contenu/bible.json)"
+   ]
+  }
+ ]
+}

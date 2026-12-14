@@ -1,0 +1,1038 @@
+{
+ "unite": 19,
+ "decisions": [
+  {
+   "livre": "proverbes",
+   "ref": "31:8",
+   "action": "reecrire",
+   "idee": "Le pouvoir est donné pour défendre ceux qui n’ont pas de voix, et l’Église porte aux pauvres un amour de préférence.",
+   "apres": "La mère du roi Lemuel lui apprend à quoi sert le pouvoir : parler pour “celui qui ne peut parler”, en hébreu *illem*, « muet » : celui qu’on n’écoute pas au tribunal. Le verset suivant le redit : “juge avec justice, défends le droit du pauvre et de l’indigent” (Proverbes 31:9). L’Église en a fait sa mission : à la suite du Christ, qui s’est identifié aux plus petits, elle porte aux pauvres et aux opprimés un amour de préférence (Catéchisme, n° 2448).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/31-8.htm",
+    "https://www.scborromeo.org/ccc/p3s2c2a7.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Idée juste et propre (illem, Proverbes 31:9, « amour de préférence » du n° 2448 conforme au texte français). Seule retouche : longueur ramenée sous 85 mots."
+  },
+  {
+   "livre": "proverbes",
+   "ref": "31:10",
+   "action": "supprimer",
+   "idee": "Ouverture du portrait de la femme de valeur.",
+   "apres": "",
+   "raison": "Le portrait de la femme de valeur (31:10-31) se lit d’un bloc, et son point de foi, la crainte du Seigneur qui fait sa valeur, est porté par la note de 31:30. Le verset d’ouverture n’en porte pas de propre ; les faits de l’ancienne note (emploi liturgique, lectures typologiques) n’ont pas été retenus.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "proverbes",
+   "ref": "31:30",
+   "action": "reecrire",
+   "idee": "La crainte du Seigneur est la source de la sagesse : le livre des Proverbes s’achève comme il s’ouvre.",
+   "apres": "La beauté passe : elle est dite *hével* en hébreu, « vapeur », le mot que l’Ecclésiaste répète pour tout ce qui ne dure pas. Ce qu’on loue chez cette femme, c’est la crainte du Seigneur. Le livre des Proverbes se clôt ainsi sur ce qui l’ouvrait : “La crainte du Seigneur est le commencement de la connaissance” (Proverbes 1:7). Toute la sagesse que le livre enseigne naît de cette révérence filiale envers Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/proverbs/31-30.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "Ce qui passe n’est pas voué au néant : la création soumise à la « vanité » attend sa libération (Romains 8:20-21).",
+   "apres": "“Vapeur” traduit l’hébreu *hével*, la buée qui se dissipe. La Bible grecque le rend par *mataiotēs*, « vanité », et Paul reprend ce mot quand il écrit : “La création a été soumise au néant” (Romains 8:20). Il ajoute aussitôt : “pourtant elle garde l’espérance, car elle aussi sera libérée de l’esclavage de la corruption” (Romains 8:20-21). Ce que Qohélet, le sage de ce livre, voit s’évanouir, Dieu le destine à la liberté glorieuse de ses enfants.",
+   "raison": "",
+   "sources": [
+    "https://www.blueletterbible.org/lxx/ecc/1/",
+    "https://biblehub.com/greek/3153.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Belle note (hével, mataiotēs de la Septante repris en Romains 8:20). Retouche : la citation “pourtant elle garde l’espérance” reçoit sa référence, et la fin suit Romains 8:21 (« liberté glorieuse des enfants de Dieu »)."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "La seule vraie nouveauté sous le soleil est le Christ, venu en personne.",
+   "apres": "Qohélet regarde un monde qui tourne sur lui-même et n’y voit “rien de nouveau sous le soleil”. L’Apocalypse fait entendre une autre parole, celle de Dieu sur son trône : “Voici, je fais toutes choses nouvelles” (Apocalypse 21:5). Saint Irénée de Lyon, au IIe siècle, dit d’où vient cette nouveauté : le Seigneur a apporté toute nouveauté en s’apportant lui-même, lui qui avait été annoncé (Contre les hérésies, IV, 34, 1). Ce qui est neuf sous le soleil, c’est le Christ venu parmi les hommes.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103434.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "Le vrai bonheur ne se trouve dans aucune œuvre humaine, mais en Dieu seul.",
+   "apres": "Qohélet fait le compte de ses œuvres et n’y trouve “aucun profit”, en hébreu *yitron*, « avantage », ce qui resterait une fois les comptes faits. Jésus pose la même question : “Que sert-il à l’homme de gagner le monde entier, s’il perd sa vie ?” (Marc 8:36). Le Catéchisme en tire la règle du bonheur : il ne se trouve ni dans la richesse, ni dans la gloire, ni dans aucune œuvre humaine, si utile soit-elle, mais en Dieu seul, source de tout bien (n° 1723).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ecclesiastes/2-11.htm",
+    "https://www.vatican.va/archive/FRA0013/__P5E.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "2:24",
+   "action": "reecrire",
+   "idee": "Les biens de la vie viennent de la main de Dieu et se reçoivent avec action de grâce.",
+   "apres": "Qohélet, le sage de ce livre, voit le repas et la joie du travail venir “de la main de Dieu”. Paul l’enseigne : “tout ce que Dieu a créé est bon, et rien n’est à rejeter, si on le reçoit avec action de grâce” (1 Timothée 4:4). La messe reçoit le pain de cette façon : « Tu es béni, Seigneur, Dieu de l’univers : nous avons reçu de ta bonté le pain que nous te présentons, fruit de la terre et du travail des hommes ».",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (note définitive)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Note validée (fixes.json), laissée telle quelle."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Chaque moment vient de Dieu, et dans le Christ le temps du salut est venu.",
+   "apres": "Le mot “temps” rend l’hébreu *‘et*, que la Bible grecque traduit ici par *kairos* : le moment juste, celui qui vient à son heure. Jésus ouvre sa prédication avec ce mot : “Le temps est accompli, et le règne de Dieu s’est approché” (Marc 1:15). Chaque chose a son temps sous le ciel, et dans le Christ le temps du salut est arrivé. Paul le dit au présent : “Le voici maintenant, le temps favorable” (2 Corinthiens 6:2).",
+   "raison": "",
+   "sources": [
+    "https://www.blueletterbible.org/lxx/ecc/3",
+    "https://biblehub.com/interlinear/mark/1-15.htm",
+    "https://biblehub.com/interlinear/2_corinthians/6-2.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "3:11",
+   "action": "reecrire",
+   "idee": "Le désir de Dieu est inscrit dans le cœur de l’homme, créé par Dieu et pour Dieu.",
+   "apres": "Les mots “le sens de l’éternité” traduisent l’hébreu *ha‘olam*, « l’éternité » : Dieu a déposé dans le cœur humain une attente plus grande que tout ce qui passe. Le Catéchisme l’appelle le désir de Dieu, inscrit dans le cœur de l’homme parce que l’homme est créé par Dieu et pour Dieu, et Dieu ne cesse de l’attirer à lui (n° 27). Saint Augustin le disait dans sa prière : notre cœur est sans repos tant qu’il ne repose pas en Dieu (Confessions, I, 1).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ecclesiastes/3-11.htm",
+    "https://www.scborromeo.org/ccc/p1s1c1.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste (ha‘olam, n° 27, Confessions I, 1). Retouche : longueur ramenée sous 85 mots."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "3:17",
+   "action": "supprimer",
+   "idee": "Dieu jugera le juste et le méchant.",
+   "apres": "",
+   "raison": "Le jugement de Dieu sur toute œuvre est dit plus pleinement à la fin du livre (12:14), dont la note porte cette idée ; une seconde note la répéterait.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "3:19",
+   "action": "supprimer",
+   "idee": "L’homme meurt comme la bête.",
+   "apres": "",
+   "raison": "Qohélet constate ici la mort commune ; la réponse de la foi sur le souffle de l’homme qui retourne à Dieu est donnée par le livre lui-même en 12:7, dont la note la porte.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "3:20",
+   "action": "reecrire",
+   "idee": "La mort, retour à la poussière, est entrée dans le monde par le péché.",
+   "apres": "Le mot “poussière” traduit l’hébreu *‘afar*, celui de la sentence portée contre Adam après la faute : “tu es poussière, et tu retourneras à la poussière” (Genèse 3:19). Dieu destinait pourtant l’homme à ne pas mourir, enseigne l’Église : la mort est entrée dans le monde à cause du péché (Catéchisme, n° 1008). Paul l’écrit : “par un seul homme le péché est entré dans le monde, et par le péché la mort” (Romains 5:12).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ecclesiastes/3-20.htm",
+    "https://biblehub.com/interlinear/genesis/3-19.htm",
+    "https://www.scborromeo.org/ccc/p123a11.htm",
+    "https://www.newadvent.org/cathen/01775b.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Idée juste, mais la dernière phrase disait à tort que le prêtre redit Genèse 3:19 à chaque fidèle le mercredi des Cendres (c’est l’une des deux formules) et ajoutait un fait de plus. Remplacée par Romains 5:12 ; « Dieu le destinait à ne pas mourir » vérifié au n° 1008 (vatican.va, français)."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "4:1",
+   "action": "reecrire",
+   "idee": "Aux opprimés sans consolateur, Dieu donne le Paraclet, l’Esprit consolateur.",
+   "apres": "Deux fois, le verset constate que les opprimés n’ont “personne pour les consoler”. La Bible grecque dit ici *parakalōn*, « celui qui console », du verbe d’où vient *paraklētos*, le Paraclet, « celui qu’on appelle à ses côtés ». Jésus promet ce consolateur : “il vous donnera un autre Paraclet, pour qu’il soit avec vous à jamais” (Jean 14:16). Aux larmes que Qohélet voyait sans réponse, Dieu répond par le don de son Esprit.",
+   "raison": "",
+   "sources": [
+    "https://www.blueletterbible.org/lxx/ecc/4",
+    "https://biblehub.com/greek/3875.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "4:6",
+   "action": "supprimer",
+   "idee": "Mieux vaut peu avec le repos.",
+   "apres": "",
+   "raison": "Proverbe de sagesse sur le contentement, sans point de foi propre ; le repos du jour du Seigneur, dont parlait l’ancienne note, conviendrait sous bien d’autres versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "4:9",
+   "action": "supprimer",
+   "idee": "Mieux vaut être deux que seul.",
+   "apres": "",
+   "raison": "L’entraide des compagnons relève de la sagesse humaine ; la nature sociale de l’homme, dont parlait l’ancienne note, n’est pas propre à ce verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "La prière part de la juste place de la créature devant Dieu, et non de la multitude des paroles.",
+   "apres": "“Dieu est au ciel, et toi sur la terre” : la prière commence par la juste place de la créature devant son Créateur, et elle se passe d’un flot de paroles. Jésus reprend la leçon : “Quand vous priez, ne rabâchez pas comme les païens : ils s’imaginent qu’à force de paroles ils seront exaucés” (Matthieu 6:7). Il en donne aussitôt la raison : “votre Père sait ce dont vous avez besoin, avant même que vous le lui demandiez” (Matthieu 6:8).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "Un vœu est une promesse libre faite à Dieu, qui doit être accomplie.",
+   "apres": "Qohélet reprend ici la Loi : “Quand tu auras fait un vœu au Seigneur, ton Dieu, tu ne tarderas pas à l’accomplir” (Deutéronome 23:22). Un vœu est une promesse délibérée et libre faite à Dieu, d’un bien possible et meilleur (Catéchisme, n° 2102). L’accomplir est un acte de la vertu de religion, comme adorer Dieu et le prier (n° 2135), car la fidélité aux promesses faites à Dieu manifeste « le respect dû à la Majesté divine » (n° 2101).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s2c1a1.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note s’ouvrait sur le Catéchisme et non sur le verset, et lui prêtait une formule (« rendre à Dieu ce qu’on lui a promis ») absente du n° 2102. Réécrite à partir du verset ; n° 2102, 2135 et 2101 vérifiés sur la page française de vatican.va."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "5:9",
+   "action": "reecrire",
+   "idee": "L’amour de l’argent ne rassasie pas : c’est l’avarice, un péché capital.",
+   "apres": "L’argent ne rassasie jamais celui qui l’aime, parce que ce désir n’a pas de fond. L’Église nomme cette pente l’avarice et la compte parmi les péchés capitaux, ceux qui en engendrent d’autres (Catéchisme, n° 1866). Jésus met en garde de la même façon : “gardez-vous de toute avidité : même si l’on est dans l’abondance, la vie ne dépend pas des biens que l’on possède” (Luc 12:15).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s1c1a8.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "5:14",
+   "action": "reecrire",
+   "idee": "On n’emporte rien au-delà de la mort, sinon le trésor amassé dans le ciel.",
+   "apres": "Job l’avait dit au jour de son malheur : “Nu je suis sorti du ventre de ma mère, et nu j’y retournerai” (Job 1:21). Rien de ce que l’homme a gagné par son travail ne le suit au-delà de la mort. Jésus désigne pourtant un bien qui ne se perd pas : “Amassez-vous plutôt des trésors dans le ciel, où ni les mites ni la rouille ne dévorent” (Matthieu 6:20). Ce qu’on donne et ce qu’on fait pour Dieu demeure devant lui.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "5:17",
+   "action": "supprimer",
+   "idee": "La joie du travail est la part que Dieu donne.",
+   "apres": "",
+   "raison": "La joie du travail reçue comme un don de Dieu est l’idée de la note de 2:24, qui la porte déjà ; une seconde note la répéterait.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "6:12",
+   "action": "reecrire",
+   "idee": "Le Christ révèle à l’homme ce qui est bon pour lui et quelle est sa vocation.",
+   "apres": "Qohélet demande “qui sait ce qui est bon pour l’homme dans la vie”, et laisse la question ouverte. Le concile Vatican II y répond par le Christ : nouvel Adam, en révélant le mystère du Père et de son amour, il « manifeste pleinement l’homme à lui-même » et lui découvre la sublimité de sa vocation (Gaudium et spes, n° 22). Ce qui est bon pour l’homme se découvre en regardant Jésus.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste ; citation de Gaudium et spes 22 vérifiée en français. Retouches : « sublimité » (mot du texte français, au lieu de « grandeur ») et fin resserrée : « ce qui arrivera après lui, sous le soleil » parle de la terre après sa mort, non de l’au-delà."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "7:1",
+   "action": "reecrire",
+   "idee": "Pour le chrétien, la mort est l’entrée dans la vie auprès du Christ.",
+   "apres": "Qohélet place le jour de la mort au-dessus du jour de la naissance. L’Église fête la plupart des saints au jour de leur mort, qu’elle appelle *dies natalis*, en latin « jour de naissance » : leur naissance au ciel. Dans la mort, Dieu appelle l’homme à lui, et le chrétien peut dire avec Paul : “j’ai le désir de partir et d’être avec le Christ” (Philippiens 1:23). Sainte Thérèse de l’Enfant-Jésus disait : « Je ne meurs pas, j’entre dans la vie » (Catéchisme, n° 1011).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p123a11.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "L’entrée (« Ce mot de Qohélet prend son plein sens dans la foi ») restait générale et « ce mot » était ambigu. Réécrite à partir du détail du verset (jour de la mort et jour de la naissance), avec le dies natalis des saints. Mot de sainte Thérèse vérifié mot pour mot au n° 1011 sur vatican.va (« Je ne meurs pas, j’entre dans la vie »), de même que l’appel de Dieu dans la mort."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "7:2",
+   "action": "reecrire",
+   "idee": "L’Église invite à se préparer à l’heure de la mort.",
+   "apres": "La maison du deuil met sous les yeux “la fin de tout homme”, et le vivant, dit l’hébreu *yitten el-libbo*, la « met à son cœur ». L’Église invite de même à se préparer à l’heure de la mort (Catéchisme, n° 1014). Chaque Ave Maria confie ce moment à la Mère de Dieu, en lui demandant de prier pour nous « maintenant et à l’heure de notre mort ».",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p123a11.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Les faits s’empilaient (litanie, Ave Maria, Imitation) et la note recopiait le n° 1014 sans partir du verset. Réécrite autour d’une idée : se préparer à la mort, à partir de l’hébreu « met à son cœur » (biblehub). N° 1014 vérifié en français ; formule de l’Ave Maria exacte (« maintenant et à l’heure de notre mort »)."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "7:14",
+   "action": "reecrire",
+   "idee": "Bonheur et malheur arrivent sous la providence de Dieu, qui fait tout concourir au bien.",
+   "apres": "“Dieu a fait l’un comme l’autre” : jours heureux et jours d’épreuve arrivent dans un monde que Dieu conduit. Job répondait déjà : “Nous recevons de Dieu le bonheur : ne recevrions-nous pas aussi le malheur ?” (Job 2:10). L’Église appelle providence la façon dont Dieu mène sa création vers sa perfection, et reconnaît que ses chemins nous sont souvent inconnus (Catéchisme, n° 302 et 314). Paul en donne la certitude : “tout concourt au bien de ceux qui aiment Dieu” (Romains 8:28).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p1s2c1p4.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le verset parle des jours heureux et malheureux ; la note invoquait le n° 311 sur le mal moral, hors sujet. Recentrée sur la providence, n° 302 et 314 vérifiés en français."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "7:16",
+   "action": "reecrire",
+   "idee": "Les vertus morales tiennent le juste milieu ; les vertus théologales n’ont pas d’excès.",
+   "apres": "Le verset met en garde contre une justice raide, qui se croit parfaite et se détruit à force de rigueur. Saint Thomas d’Aquin enseigne que les vertus morales tiennent un juste milieu entre le trop et le trop peu (Somme théologique, I-II, q. 64, a. 1). Il en excepte la foi, l’espérance et la charité, qui ont Dieu pour mesure : on ne peut jamais aimer Dieu autant qu’il doit être aimé (a. 4).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/2064.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "7:20",
+   "action": "reecrire",
+   "idee": "Nul homme, même juste, ne vit sans péché, sauf privilège de Dieu comme pour Marie.",
+   "apres": "Personne ne fait le bien sans jamais pécher. Jean le redit : “Si nous disons que nous n’avons pas de péché, nous nous égarons nous-mêmes” (1 Jean 1:8). Le concile de Trente l’enseigne aussi : le juste ne peut, toute sa vie, éviter tous les péchés, même légers, sans un privilège spécial de Dieu, comme l’Église le tient de la Vierge Marie (session VI, 1547, canon 23). Le croyant vit donc du pardon de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "7:26",
+   "action": "reecrire",
+   "idee": "Celui qui plaît à Dieu échappe au piège de la convoitise : la grâce en délivre.",
+   "apres": "Le verset décrit une séduction qui enchaîne, et la délivrance qui vient de Dieu : “Celui qui plaît à Dieu lui échappe”. Qohélet ne condamne pas la femme, lui qui conseille ailleurs : “Goûte la vie avec la femme que tu aimes” (Ecclésiaste 9:9). Le piège est la convoitise. Le Catéchisme rappelle que le baptisé doit encore lutter contre les désirs désordonnés, et qu’il en triomphe avec la grâce de Dieu, par la chasteté, la pureté du regard et la prière (n° 2520).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s2c2a9.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "7:29",
+   "action": "reecrire",
+   "idee": "Dieu a créé l’homme droit, dans la justice originelle ; le péché vient de l’homme.",
+   "apres": "Le mot “droit” traduit l’hébreu *yashar*, « droit », « juste » : l’homme est sorti des mains de Dieu sans détour. L’Église enseigne que les premiers parents furent établis dans un état de sainteté et de justice originelles, une grâce qui les faisait participer à la vie divine (Catéchisme, n° 375-376). Les “détours” sont en hébreu *ḥishshevonot*, « calculs », « inventions » : c’est par ses propres calculs que l’homme a quitté la droiture où Dieu l’avait créé.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ecclesiastes/7-29.htm",
+    "https://www.scborromeo.org/ccc/p1s2c1p6.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "8:2",
+   "action": "reecrire",
+   "idee": "L’autorité humaine vient de Dieu, et l’obéissance qu’on lui doit s’arrête à la loi de Dieu.",
+   "apres": "Qohélet fonde l’obéissance au roi sur un “serment prêté devant Dieu” : l’autorité humaine se tient sous celle de Dieu. Paul l’écrit : “il n’y a pas d’autorité qui ne vienne de Dieu” (Romains 13:1). Cette obéissance a donc une limite. Le Catéchisme demande de refuser les ordres contraires à l’ordre moral, aux droits fondamentaux de la personne ou à l’Évangile (n° 2242), selon la parole des Apôtres : “Il faut obéir à Dieu plutôt qu’aux hommes” (Actes 5:29).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s2c2a4.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste (Romains 13:1, n° 2242, Actes 5:29). Retouche de forme : le livre se nomme « Actes » sur le site."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "8:11",
+   "action": "reecrire",
+   "idee": "Le délai du jugement est la patience de Dieu qui appelle à la conversion.",
+   "apres": "La sentence tarde, et les hommes prennent la patience de Dieu pour de l’indifférence. Pierre répond à ce soupçon : le Seigneur “patiente à votre égard, voulant qu’aucun ne se perde, mais que tous parviennent à la conversion” (2 Pierre 3:9). Paul le dit aussi : “cette bonté de Dieu te pousse à la conversion” (Romains 2:4). Le temps que Dieu laisse au pécheur est une grâce, donnée pour qu’il revienne à lui.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "8:14",
+   "action": "reecrire",
+   "idee": "Au Calvaire, le Juste a pris sur lui le sort des injustes.",
+   "apres": "Des justes traités comme des méchants : Qohélet n’y voit que “vapeur”. Au Calvaire, cette injustice devient le chemin du salut. Pierre l’écrit : “le Christ, lui aussi, a souffert une seule fois pour les péchés, lui le juste pour les injustes, afin de vous conduire à Dieu” (1 Pierre 3:18). Le Juste a pris sur lui le sort des coupables, et le juste qui souffre sans l’avoir mérité peut s’unir à lui.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "8:17",
+   "action": "reecrire",
+   "idee": "Les mystères de Dieu dépassent l’intelligence, même une fois révélés et crus.",
+   "apres": "Même le sage ne peut saisir toute l’œuvre de Dieu. Le concile Vatican I le dit des mystères de la foi : ils dépassent tellement l’intelligence créée que, même révélés et reçus par la foi, ils restent couverts du voile de cette foi et comme enveloppés d’obscurité (Dei Filius, 1870, chap. 4). Croire, c’est se fier à Dieu là où l’on ne voit pas encore.",
+   "raison": "",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/ecum20.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "9:1",
+   "action": "reecrire",
+   "idee": "La grâce échappe à l’expérience : nul ne peut se dire certain d’être justifié.",
+   "apres": "La Vulgate, la Bible latine de l’Église, lit ici que l’homme ne sait pas s’il est digne d’amour ou de haine. L’Église enseigne que la grâce échappe à notre expérience : personne ne peut tirer de ses sentiments ou de ses œuvres la certitude d’être justifié. Interrogée par ses juges sur son état de grâce, Jeanne d’Arc répondit : « Si je n’y suis, Dieu m’y veuille mettre ; si j’y suis, Dieu m’y veuille garder » (Catéchisme, n° 2005).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/bible/ecc009.htm",
+    "https://www.scborromeo.org/ccc/p3s1c3a2.htm",
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste ; n° 2005 vérifié sur vatican.va, réponse de Jeanne d’Arc désormais citée mot pour mot. Longueur ramenée sous 85 mots."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "9:7",
+   "action": "reecrire",
+   "idee": "Le pain et le vin pris dans la joie annoncent l’Eucharistie.",
+   "apres": "Saint Cyrille de Jérusalem, au IVe siècle, cite ce verset aux nouveaux baptisés, dans sa catéchèse sur le corps et le sang du Christ (Catéchèses mystagogiques, IV, 8). Il y entend un appel au salut, et reconnaît dans ce pain et ce vin le pain et le vin spirituels de l’Eucharistie. Le repas pris “dans la joie” devient celui où le Christ se donne : à la messe, le pain et le vin deviennent son corps et son sang.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/310122.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "9:10",
+   "action": "reecrire",
+   "idee": "Le Christ est descendu au séjour des morts pour en délivrer les justes.",
+   "apres": "Le “séjour des morts” est en hébreu le *shéol*, où les morts, privés de la vision de Dieu, attendaient le Rédempteur (Catéchisme, n° 633). Qohélet n’y voit ni œuvre ni connaissance. Le Christ mort y est descendu pour libérer les justes qui l’avaient précédé et leur ouvrir les portes du ciel (n° 633, 637).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p122a5p1.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "9:15",
+   "action": "supprimer",
+   "idee": "Le pauvre sage qui sauve la ville.",
+   "apres": "",
+   "raison": "La lecture qui voit le Christ dans le pauvre sage, attribuée par l’ancienne note à saint Jérôme, n’a pu être vérifiée à la source ; sans elle, la parabole enseigne une sagesse humaine sans point de foi propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression maintenue : la lecture de saint Jérôme n’a pu être vérifiée à la source."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "10:1",
+   "action": "reecrire",
+   "idee": "Le péché véniel, faute légère, affaiblit pourtant la charité.",
+   "apres": "Quelques mouches mortes suffisent à gâter un parfum de prix. Paul emploie une image voisine : “un peu de levain fait lever toute la pâte” (1 Corinthiens 5:6). L’Église le dit du péché véniel, la faute légère qui ne rompt pas l’amitié avec Dieu : il affaiblit pourtant la charité, et, voulu de propos délibéré et laissé sans repentir, il dispose peu à peu au péché mortel (Catéchisme, n° 1863).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s1c1a8.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "11:1",
+   "action": "reecrire",
+   "idee": "L’aumône donnée sans retour trouve sa récompense auprès de Dieu.",
+   "apres": "Lancer son pain sur l’eau, c’est le donner sans savoir ce qu’il deviendra. Jésus promet un retour à celui qui donne à qui ne peut pas rendre : “cela te sera rendu à la résurrection des justes” (Luc 14:14). L’Église compte l’aumône faite aux pauvres parmi les principaux témoignages de la charité fraternelle, et la tient pour une pratique de justice qui plaît à Dieu (Catéchisme, n° 2447).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s2c2a7.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "11:2",
+   "action": "supprimer",
+   "idee": "Donner une part à sept et à huit.",
+   "apres": "",
+   "raison": "Le sens spirituel des nombres sept et huit, prêté par l’ancienne note à saint Ambroise et saint Jérôme, n’a pu être vérifié ; le conseil de partager largement rejoint l’idée de 11:1, qui a sa note.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression maintenue : sens des nombres non vérifié ; partage déjà porté par 11:1."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "11:3",
+   "action": "supprimer",
+   "idee": "L’arbre reste où il tombe.",
+   "apres": "",
+   "raison": "La lecture de l’arbre tombé comme image de l’état de l’homme à sa mort, attribuée à saint Jérôme, n’a pu être vérifiée ; dans son contexte, le verset parle de ce que l’homme ne maîtrise pas dans la nature. La fin du temps de grâce à la mort se dit mieux sous Hébreux 9:27.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression maintenue : lecture de Jérôme non vérifiée ; le sens obvie parle de la nature."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "11:5",
+   "action": "reecrire",
+   "idee": "Chaque vie humaine commence par un acte du Créateur : l’âme est créée directement par Dieu.",
+   "apres": "L’enfant se forme dans le ventre de sa mère par une œuvre que personne ne voit. Le psalmiste l’attribue à Dieu : “tu m’as tissé dans le sein de ma mère” (Psaumes 139:13). L’Église enseigne que chaque âme spirituelle est créée directement par Dieu, sans être produite par les parents, et qu’elle est immortelle (Catéchisme, n° 366).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p1s2c1p6.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "11:9",
+   "action": "supprimer",
+   "idee": "Joie de la jeunesse et jugement.",
+   "apres": "",
+   "raison": "La joie reçue comme un don de Dieu est portée par la note de 2:24, et le jugement de toute œuvre par celle de 12:14 ; l’ancienne note, sur la conscience, ne tenait pas à ce verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "12:1",
+   "action": "reecrire",
+   "idee": "Dieu, créateur, donne l’être à sa créature et la soutient à chaque instant.",
+   "apres": "Les mots “ton Créateur” traduisent l’hébreu *bor’eykha*, du verbe *bara’*, « créer ». Se souvenir de lui, c’est savoir que l’on reçoit de lui sa vie à chaque instant. Le Catéchisme l’enseigne : Dieu ne laisse pas sa créature à elle-même, il lui donne l’être, la soutient à tout moment et la conduit vers sa fin (n° 301). Qohélet invite à le reconnaître dès la jeunesse, avant les jours où les forces s’en vont.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ecclesiastes/12-1.htm",
+    "https://www.scborromeo.org/ccc/p1s2c1p4.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "12:3",
+   "action": "reecrire",
+   "idee": "L’Église accompagne la vieillesse par le sacrement de l’onction des malades.",
+   "apres": "Qohélet peint ici, en images, le corps qui s’use avec l’âge. L’Église accompagne ce temps de la vie par un sacrement : l’onction des malades n’est pas réservée aux mourants, et le moment opportun pour la recevoir est venu dès que la maladie ou la vieillesse met le fidèle en danger de mort (Catéchisme, n° 1514).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p2s2c2a5.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "12:7",
+   "action": "reecrire",
+   "idee": "À la mort, l’âme se sépare du corps et va à Dieu, en attendant la résurrection.",
+   "apres": "Le corps retourne à la poussière, et le “souffle”, en hébreu *ruaḥ*, retourne à Dieu qui l’a donné. Qohélet demandait plus haut qui sait où va le souffle de l’homme (Ecclésiaste 3:21) ; ici, il répond. L’Église enseigne qu’à la mort l’âme se sépare du corps et va à la rencontre de Dieu, en attendant d’être réunie à son corps glorifié (Catéchisme, n° 997). Jésus meurt en disant : “Père, en tes mains je remets mon esprit” (Luc 23:46).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ecclesiastes/12-7.htm",
+    "https://www.scborromeo.org/ccc/p123a11.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "12:11",
+   "action": "reecrire",
+   "idee": "Les auteurs de l’Écriture sont nombreux, mais Dieu en est l’unique auteur.",
+   "apres": "Les sages sont nombreux, mais leurs paroles viennent “d’un seul Pasteur”, en hébreu *ro‘eh eḥad*. L’Église le dit de toute l’Écriture : Dieu en est l’auteur, et il a choisi des hommes qui ont écrit en vrais auteurs, avec leurs propres facultés, tout ce qu’il voulait et seulement cela (Catéchisme, n° 105-106, d’après Dei Verbum, n° 11).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ecclesiastes/12-11.htm",
+    "https://www.scborromeo.org/ccc/p1s1c2a3.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "12:13",
+   "action": "reecrire",
+   "idee": "La crainte de Dieu demandée est la crainte filiale, don de l’Esprit Saint.",
+   "apres": "Tout le livre aboutit à ces mots : “crains Dieu et observe ses commandements, car c’est là tout l’homme”. Saint Thomas d’Aquin distingue la crainte servile, qui redoute le châtiment, et la crainte filiale, qui redoute d’offenser Dieu (Somme théologique, II-II, q. 19, a. 2). Seule la seconde compte parmi les sept dons de l’Esprit Saint (a. 9 ; Catéchisme, n° 1831). C’est la crainte d’un fils, qui garde les commandements par amour.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3019.htm",
+    "https://www.scborromeo.org/ccc/p3s1c1a7.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "ecclesiaste",
+   "ref": "12:14",
+   "action": "reecrire",
+   "idee": "Au jugement, Dieu jugera par le Christ les œuvres cachées.",
+   "apres": "Le livre s’achève sur le jugement de “toute œuvre, même cachée”. Paul reprend cette annonce et la rattache au Christ : “Dieu jugera par le Christ Jésus les secrets des hommes” (Romains 2:16). Le Catéchisme précise qu’au jugement dernier la vérité de la relation de chacun avec Dieu sera mise à nu, avec le bien qu’il a fait ou omis de faire (n° 1039).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p123a12.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Le Cantique chante l’amour humain comme reflet de l’amour de Dieu pour son peuple.",
+   "apres": "Ce livre est un poème d’amour entre un homme et une femme, et l’Église le compte parmi les livres inspirés de l’Ancien Testament (Catéchisme, n° 120). La Tradition, dit le Catéchisme, y a toujours vu une expression unique de l’amour humain, en tant qu’il reflète l’amour de Dieu, cet amour “fort comme la mort” (Cantique des cantiques 8:6 ; n° 1611).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p1s1c2a3.htm",
+    "https://www.scborromeo.org/ccc/p2s2c3a7.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste (n° 120 et 1611). Retouche : la dernière phrase sur l’Alliance pensée comme un amour d’époux redisait l’idée de la note de 2:16, qui la porte mieux ; retirée."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "Le baiser désiré est l’Incarnation : le Verbe uni à la nature humaine dans le Christ.",
+   "apres": "Saint Bernard de Clairvaux, au XIIe siècle, s’arrête longuement sur ce baiser dans ses sermons sur le Cantique. Il y voit l’Incarnation : la bouche qui donne le baiser est le Verbe, celle qui le reçoit est la nature humaine qu’il prend, et le baiser est le Christ, “un seul médiateur entre Dieu et les hommes : un homme, le Christ Jésus” (1 Timothée 2:5 ; Sermons sur le Cantique, 2). Demander ce baiser, c’est désirer la venue du Fils de Dieu dans la chair.",
+   "raison": "",
+   "sources": [
+    "https://themathesontrust.org/papers/christianity/StBernard-SongOfSongs-1-43-A4.pdf"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Le nom de Jésus contient tout, et l’invoquer est la prière la plus simple.",
+   "apres": "L’épouse chante : “ton nom est un parfum qui se répand”. Saint Bernard y reconnaît le nom de Jésus et lui donne les trois vertus de l’huile : prêché, il éclaire ; médité, il nourrit ; invoqué, il apaise (Sermons sur le Cantique, 15). Le Catéchisme dit de ce nom qu’il contient tout, Dieu et l’homme et toute l’économie de la création et du salut, et que le redire d’un cœur humble est la manière la plus simple de prier toujours (n° 2666, 2668).",
+   "raison": "",
+   "sources": [
+    "https://themathesontrust.org/papers/christianity/StBernard-SongOfSongs-1-43-A4.pdf",
+    "https://www.scborromeo.org/ccc/p4s1c2a2.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "La grâce de Dieu précède et attire la libre réponse de l’homme.",
+   "apres": "“Entraîne-moi après toi, courons” : l’épouse court parce qu’elle est attirée. Jésus le dit de toute foi : “Personne ne peut venir à moi si le Père qui m’a envoyé ne l’attire” (Jean 6:44). L’Église enseigne que la préparation de l’homme à recevoir la grâce est déjà l’œuvre de la grâce, qui éveille et soutient sa libre coopération (Catéchisme, n° 2001).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s1c3a2.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "L’Église est à la fois sainte et toujours appelée à se purifier.",
+   "apres": "Les Pères de l’Église ont lu dans l’épouse du Cantique une figure de l’Église. Elle se dit ici “noire, mais belle” : marquée par le péché de ses membres, et belle de la beauté que le Christ lui donne. Le concile Vatican II dit de l’Église, qui renferme des pécheurs dans son sein, qu’elle est « à la fois sainte et toujours appelée à se purifier », et qu’elle avance sans cesse sur le chemin de la pénitence et du renouvellement (Lumen gentium, n° 8).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "https://www.scborromeo.org/ccc/p123a9p3.htm",
+    "https://www.newadvent.org/fathers/050701.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "1:6",
+   "action": "supprimer",
+   "idee": "La vigne non gardée.",
+   "apres": "",
+   "raison": "L’ancienne note tirait du verset une leçon morale générale (examen de conscience) qui ne lui est pas propre et conviendrait sous bien d’autres versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : leçon morale générale."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "L’âme désire la pleine vision de Dieu, réservée au ciel ; ici-bas, la foi.",
+   "apres": "L’épouse demande où son bien-aimé fait reposer son troupeau “à midi”. Saint Bernard voit dans ce midi la pleine lumière de Dieu, un jour qui ne connaît pas de soir, que l’âme ne goûtera qu’au ciel ; ici-bas, la foi vit dans la lumière du matin (Sermons sur le Cantique, 33). Paul dit la même attente : “À présent, nous voyons dans un miroir, comme en énigme ; mais alors, ce sera face à face” (1 Corinthiens 13:12).",
+   "raison": "",
+   "sources": [
+    "https://themathesontrust.org/papers/christianity/StBernard-SongOfSongs-1-43-A4.pdf"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "2:3",
+   "action": "supprimer",
+   "idee": "Le pommier et son ombre.",
+   "apres": "",
+   "raison": "La lecture du pommier comme figure du Christ et de son ombre comme la croix est attribuée par l’ancienne note à « la tradition des Pères » sans source précise ; elle n’a pu être vérifiée.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression maintenue : la lecture christologique du pommier n’apporte pas de point de foi qui ne soit déjà porté par 1:2 (Incarnation)."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "2:5",
+   "action": "supprimer",
+   "idee": "Malade d’amour.",
+   "apres": "",
+   "raison": "Le désir de Dieu que lui seul comble est porté par la note d’Ecclésiaste 3:11 ; le rapprochement avec le Cantique spirituel de saint Jean de la Croix n’a pu être vérifié à la source.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée portée par Ecclésiaste 3:11."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "2:7",
+   "action": "reecrire",
+   "idee": "La chasteté intègre la sexualité dans la personne et dans le don de soi.",
+   "apres": "Ce refrain revient trois fois dans le Cantique : l’amour a son heure, et on ne le force pas. Attendre qu’il s’éveille de lui-même, c’est ce que l’Église appelle la chasteté : l’intégration réussie de la sexualité dans la personne, l’unité intérieure de l’homme dans son être corporel et spirituel (Catéchisme, n° 2337). La sexualité devient alors pleinement humaine dans le don entier et durable que s’échangent un homme et une femme.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s2c2a6.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "2:10",
+   "action": "supprimer",
+   "idee": "L’appel du bien-aimé.",
+   "apres": "",
+   "raison": "L’appel du bien-aimé rejoint l’idée de 5:2 (le Christ frappe et attend la réponse), qui a sa note ; l’emploi liturgique au 21 décembre cité par l’ancienne note n’a pu être vérifié.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression maintenue : la lecture du 21 décembre est un usage liturgique sans point de foi propre ; l’appel du Christ est porté par 5:2."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Les plaies du Christ sont le refuge de l’âme et laissent voir l’amour de son cœur.",
+   "apres": "La colombe se cache “au creux du rocher”. Saint Bernard, commentant ce verset, cherche son refuge dans les plaies du Christ : par ces ouvertures, dit-il, on voit le secret de son cœur, le grand mystère de son amour (Sermons sur le Cantique, 61). Jean rapporte qu’“un des soldats lui transperça le côté avec sa lance” (Jean 19:34). L’âme qui cherche un abri le trouve dans le cœur ouvert du Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.crossroadsinitiative.com/media/articles/wounds-of-christ-saint-bernard/"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "2:15",
+   "action": "supprimer",
+   "idee": "Les petits renards.",
+   "apres": "",
+   "raison": "La lecture de saint Bernard (renards comme hérésies) n’a pu être vérifiée à la source ; la gravité des petites fautes est portée par la note d’Ecclésiaste 10:1.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression maintenue : la gravité des petites fautes est portée par Ecclésiaste 10:1."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "2:16",
+   "action": "reecrire",
+   "idee": "L’appartenance mutuelle des époux dit l’Alliance entre Dieu et son peuple.",
+   "apres": "“Mon bien-aimé est à moi, et je suis à lui” : ces mots ont la forme de l’Alliance. Dieu la promet ainsi par Jérémie : “je serai leur Dieu, et ils seront mon peuple” (Jérémie 31:33). L’appartenance des époux l’un à l’autre dit celle que Dieu veut vivre avec les siens. Le Catéchisme voit dans cette alliance nuptiale de Dieu avec Israël la préparation de l’Alliance nouvelle, où le Fils de Dieu s’unit l’humanité qu’il sauve (n° 1612).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p2s2c3a7.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "La quête nocturne de l’épouse est lue de Marie Madeleine au tombeau : la Résurrection, d’abord rencontrée et annoncée par les femmes.",
+   "apres": "La liturgie fait lire ce passage à la fête de sainte Marie Madeleine. Au matin de Pâques, “alors qu’il faisait encore sombre” (Jean 20:1), elle cherche au tombeau le corps du Seigneur et ne le trouve pas. Le Ressuscité vient à elle et lui demande : “Qui cherches-tu ?” (Jean 20:15). L’Église enseigne que les saintes femmes furent les premières à rencontrer le Ressuscité, et les premières messagères de sa Résurrection auprès des apôtres eux-mêmes (Catéchisme, n° 641).",
+   "raison": "",
+   "sources": [
+    "https://www.vaticannews.va/fr/evangile-du-jour/2025/07/22.html",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Suppression annulée : le verset porte un vrai point de foi propre par la façon dont l’Église le lit. Le Cantique 3:1-4a est la première lecture de la messe de sainte Marie Madeleine (vérifié, Vatican News, 22 juillet), et Jean 20 en fait l’écho (nuit, recherche, « Qui cherches-tu ? »). Point de foi : la Résurrection, d’abord rencontrée et annoncée par les femmes (n° 641 vérifié en français). Distinct de 3:4 (l’Église, notre mère)."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "3:4",
+   "action": "reecrire",
+   "idee": "Le Christ trouvé se reçoit dans l’Église, notre mère dans la foi.",
+   "apres": "L’épouse a retrouvé celui qu’elle aime, et elle le conduit “dans la maison de ma mère”. Le croyant fait de même : le Christ qu’il a trouvé, il le reçoit et le garde dans l’Église, que la foi appelle mère. Le Catéchisme le dit : le salut vient de Dieu seul, mais c’est par l’Église que nous recevons la vie de la foi, et c’est pourquoi elle est notre mère (n° 169).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p1s1c3a2.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "Marie a été préservée de toute tache du péché originel : l’Immaculée Conception.",
+   "apres": "Toute belle et sans tache : la liturgie de l’Église applique ces mots à la Vierge Marie. Ils disent ce que Pie IX a défini en 1854 comme dogme de foi : par une grâce unique de Dieu et en vue des mérites du Christ, Marie a été préservée de toute tache du péché originel dès le premier instant de sa conception (Catéchisme, n° 491).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/cathen/07674d.htm",
+    "https://www.scborromeo.org/ccc/p122a3p2.htm",
+    "https://www.papalencyclicals.net/pius09/p9ineff.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "4:9",
+   "action": "reecrire",
+   "idee": "La contemplation est un simple regard de foi fixé sur Jésus.",
+   "apres": "Un seul regard de l’épouse suffit à ravir le cœur de l’époux. Le Catéchisme décrit la contemplation comme un regard de foi fixé sur Jésus (n° 2715). Il rapporte le mot d’un paysan qui priait devant le tabernacle : il regardait Jésus, et Jésus le regardait. La prière la plus simple tient dans ce regard échangé, et elle est à la portée de chacun.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p4s1c3a1.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "Marie est vierge avant, pendant et après la naissance de Jésus.",
+   "apres": "Jardin fermé, source scellée : saint Jérôme reconnaît dans ce qui est fermé et scellé la mère du Seigneur, mère et vierge (Contre Jovinien, I, 31). L’Église confesse la virginité réelle et perpétuelle de Marie, même dans l’enfantement : la naissance du Christ n’a pas diminué l’intégrité virginale de sa mère, elle l’a consacrée. C’est pourquoi la liturgie la célèbre comme la « toujours vierge » (Catéchisme, n° 499).",
+   "raison": "",
+   "sources": [
+    "https://bkv.unifr.ch/en/works/ccel2061/versions/against-jovinianus/divisions/33",
+    "https://www.papalencyclicals.net/pius09/p9ineff.htm",
+    "https://www.scborromeo.org/ccc/p122a3p2.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste ; Jérôme, Contre Jovinien I, 31, vérifié. Retouche : la mention de Pie IX (ces images parmi les figures de Marie dans Ineffabilis Deus) n’a pas été retrouvée à la source et empilait un fait de plus ; retirée."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "4:16",
+   "action": "reecrire",
+   "idee": "Les mérites de l’homme sont des dons de Dieu.",
+   "apres": "L’épouse appelle le vent sur “mon jardin”, puis invite son bien-aimé à entrer “dans son jardin” : ce qui y a poussé lui appartient. L’Église le dit des mérites : Dieu associe librement l’homme à l’œuvre de sa grâce, si bien que le mérite des bonnes œuvres revient d’abord à Dieu (Catéchisme, n° 2008). Le concile de Trente et saint Augustin le résument : nos mérites sont des dons de Dieu (n° 2009).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s1c3a2.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "L’invitation au festin annonce l’Eucharistie, qui unit au Christ.",
+   "apres": "“Mangez, mes amis, buvez, enivrez-vous d’amour !” Saint Ambroise, au IVe siècle, entend dans ces mots l’Église qui invite ses enfants à venir ensemble aux sacrements, dans sa catéchèse sur l’Eucharistie (Des mystères, 58). Le Catéchisme enseigne que la communion unit plus intimement au Christ (n° 1391) et qu’elle est le gage de la vie à venir (n° 1402). L’ivresse dont parle l’époux est celle de cette union.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/3405.htm",
+    "https://www.scborromeo.org/ccc/p2s2c1a3.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "5:2",
+   "action": "reecrire",
+   "idee": "Le Christ frappe à la porte du cœur et attend la libre réponse.",
+   "apres": "L’époux frappe et demande qu’on lui ouvre. Le Christ reprend ce geste dans l’Apocalypse : “Voici que je me tiens à la porte et je frappe. Si quelqu’un entend ma voix et ouvre la porte, j’entrerai chez lui” (Apocalypse 3:20). Il frappe au cœur, que le Catéchisme appelle le lieu de la décision et de la vérité, le lieu de la rencontre et de l’Alliance (n° 2563).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p4s1.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "5:6",
+   "action": "reecrire",
+   "idee": "La sécheresse dans la prière est un temps de foi pure.",
+   "apres": "L’épouse a ouvert, et son bien-aimé a disparu ; elle l’appelle, et il ne répond pas. Ceux qui prient connaissent ces heures. Le Catéchisme nomme cette épreuve la sécheresse : le cœur n’a plus de goût pour rien, même pour les choses spirituelles. C’est alors le moment de la foi pure, qui s’attache fidèlement à Jésus dans son agonie et dans son tombeau (n° 2731).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p4s1c3a2.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "5:16",
+   "action": "reecrire",
+   "idee": "Le Christ est la beauté qui attire l’âme.",
+   "apres": "L’épouse achève le portrait de son bien-aimé : “toute sa personne, un enchantement”. Le psaume des noces du roi chante de même : “Tu es le plus beau des enfants des hommes” (Psaumes 45:3), et la lettre aux Hébreux applique ce psaume au Fils (Hébreux 1:8). Le Catéchisme nomme Dieu la « Beauté Suréminente Invisible de Vérité et d’Amour, apparue dans le Christ » (n° 2502).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/110110.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note empilait trois références sans nommer de point de foi, et Augustin parlait de Dieu sans dire le lien avec le Christ. Réécrite : la beauté de Dieu apparue dans le Christ, n° 2502 cité mot pour mot d’après vatican.va (majuscules du texte français)."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "6:9",
+   "action": "reecrire",
+   "idee": "L’Église est une, et son unité a sa source dans la Trinité.",
+   "apres": "L’époux le dit : “unique est ma colombe, ma parfaite”. Saint Cyprien de Carthage, au IIIe siècle, applique ce verset à l’Église : c’est elle, dit-il, que l’Esprit Saint désigne dans le Cantique (De l’unité de l’Église, 4). Le Catéchisme enseigne que l’unité appartient à l’essence de l’Église : elle a sa source dans la Trinité, son fondateur dans le Christ, qui a réuni tous les hommes en un seul peuple, et son âme dans l’Esprit Saint (n° 813).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/050701.htm",
+    "https://www.scborromeo.org/ccc/p123a9p3.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "6:10",
+   "action": "reecrire",
+   "idee": "Marie a été élevée corps et âme dans la gloire : l’Assomption.",
+   "apres": "Belle comme la lune, éclatante comme le soleil : Pie XII rappelle que théologiens et prédicateurs ont appliqué ces images du Cantique à l’Assomption de Marie (Munificentissimus Deus, 1950, n° 26). Jean voit dans le ciel une Femme qui porte les mêmes astres, “revêtue du soleil, la lune sous ses pieds” (Apocalypse 12:1). L’Église croit que Marie a été élevée corps et âme dans la gloire du ciel ; son Assomption anticipe la résurrection des autres chrétiens (Catéchisme, n° 966).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/pius-xii/en/apost_constitutions/documents/hf_p-xii_apc_19501101_munificentissimus-deus.html",
+    "https://www.scborromeo.org/ccc/p123a9p6.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 27 de Munificentissimus Deus parle de la Femme de l’Apocalypse, non de ce verset ; c’est le n° 26 qui renvoie au Cantique, et sa note cite précisément ce verset (6:9 dans la Vulgate). Réécrite pour partir du verset et citer le bon numéro (vérifié sur vatican.va)."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "7:7",
+   "action": "reecrire",
+   "idee": "La sexualité vécue dans le mariage est bonne et voulue par le Créateur.",
+   "apres": "Le poème chante la beauté et le désir sans gêne. Le Catéchisme enseigne, avec le concile Vatican II, que les actes qui réalisent l’union intime et chaste des époux sont honnêtes et dignes, et que la sexualité est source de joie et de plaisir, voulus par le Créateur (n° 2362). Vécue de façon vraiment humaine, cette union favorise le don mutuel des époux.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s2c2a6.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste. Retouche : « nobles et dignes » venait de l’anglais ; le texte français du n° 2362 dit « honnêtes et dignes » (vérifié)."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "7:11",
+   "action": "reecrire",
+   "idee": "Dieu désire l’homme le premier ; la prière répond à ce désir.",
+   "apres": "L’épouse le sait : “son désir se porte vers moi”. Le mot hébreu *teshuqah*, « désir », ne paraît que trois fois dans la Bible ; ici, c’est le désir de l’époux pour l’épouse. L’Église le dit de Dieu : dans la prière, c’est lui qui vient d’abord vers nous, et il a soif de nous pour que nous ayons soif de lui (Catéchisme, n° 2560). Prier, c’est répondre à ce désir de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/8669.htm",
+    "https://www.scborromeo.org/ccc/p4s1.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "8:5",
+   "action": "reecrire",
+   "idee": "L’Église avance en pèlerinage, appuyée sur le Christ.",
+   "apres": "L’épouse “monte du désert, appuyée sur son bien-aimé”. L’Église vit la même traversée. Le concile Vatican II reprend une parole de saint Augustin : l’Église « avance dans son pèlerinage à travers les persécutions du monde et les consolations de Dieu » (Lumen gentium, n° 8 ; La Cité de Dieu, XVIII, 51). Dans cette marche, elle s’appuie sur le Christ, son époux, comme l’épouse sur son bien-aimé.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Faits vérifiés, une seule idée propre au verset."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "8:6",
+   "action": "reecrire",
+   "idee": "L’amour a sa source en Dieu : il est une flamme du Seigneur.",
+   "apres": "“Une flamme du Seigneur” rend l’hébreu *shalhevetyah*. Sa finale, *Yah*, est la forme brève du nom de Dieu : certains n’y voient qu’un superlatif, « une flamme immense », mais beaucoup y lisent une flamme qui vient de Dieu. L’amour qui embrase les époux a sa source en lui. Jean le dit sans image : “l’amour vient de Dieu, et quiconque aime est né de Dieu et connaît Dieu” (1 Jean 4:7), car “Dieu est amour” (1 Jean 4:8).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/songs/8-6.htm",
+    "https://www.thetorah.com/article/yhwhs-flame-a-love-metaphor-in-the-song-of-songs"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note présentait la lecture *Yah* = nom de Dieu comme acquise. Le texte hébreu écrit un seul mot (biblehub), et beaucoup y voient un simple superlatif. La note dit maintenant les deux lectures et garde celle des deux Bibles du site, qui porte le point de foi."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "8:7",
+   "action": "reecrire",
+   "idee": "La grâce, comme l’amour, ne s’achète pas : elle est un don gratuit.",
+   "apres": "Les grandes eaux n’éteignent pas l’amour, et toute la fortune d’une maison ne l’achète pas. Il en va de même de l’amour de Dieu. Pierre le dit à Simon le magicien, qui offrait de l’argent pour recevoir le pouvoir de donner l’Esprit Saint : “tu as cru acheter le don de Dieu à prix d’argent” (Actes 8:20). La grâce, enseigne l’Église, est « la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (Catéchisme, n° 1996).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p3s1c3a2.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Idée juste mais mince. Ajout d’Actes 8:20, qui dit la même gratuité dans l’Écriture, et définition du n° 1996 citée mot pour mot (vérifiée sur vatican.va)."
+  },
+  {
+   "livre": "cantique-des-cantiques",
+   "ref": "8:14",
+   "action": "reecrire",
+   "idee": "L’Église attend le retour du Christ et l’appelle à chaque Eucharistie.",
+   "apres": "Le Cantique s’achève sans retrouvailles définitives : l’épouse appelle encore son bien-aimé, léger comme la gazelle. La Bible entière se termine de même sur un appel : “Viens, Seigneur Jésus !” (Apocalypse 22:20). L’Église vit dans l’attente du retour du Christ, et sa prière l’appelle avec le mot araméen des premiers chrétiens : “Marana tha : Notre Seigneur, viens !” (1 Corinthiens 16:22 ; Catéchisme, n° 1403).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/p2s2c1a3.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le verset dit « Fuis », non « viens », et *Marana tha* était glosé « Viens, Seigneur Jésus » ; « à chaque Eucharistie » allait au-delà du n° 1403. Réécrite : l’appel de l’épouse, puis la prière de l’Église avec 1 Corinthiens 16:22, comme le cite le n° 1403 (vérifié)."
+  }
+ ]
+}

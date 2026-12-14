@@ -1,0 +1,1175 @@
+{
+ "unite": 2,
+ "decisions": [
+  {
+   "livre": "genese",
+   "ref": "50:20",
+   "action": "reecrire",
+   "idee": "Dieu, dans sa providence, peut tirer un bien du mal que les hommes commettent, sans que ce mal devienne un bien.",
+   "apres": "Le verbe hébreu est le même pour les frères et pour Dieu : *ḥashab*, « former un dessein ». Deux desseins se croisent, et celui de Dieu l’emporte. Le Catéchisme cite ce verset pour enseigner que Dieu, dans sa providence, peut tirer un bien des conséquences d’un mal ; « le mal n’en devient pas pour autant un bien » (n° 312). Il en donne le plus grand exemple : la mort du Fils de Dieu, d’où sont venues sa gloire et notre rédemption.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/genesis/50-20.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 312)"
+   ]
+  },
+  {
+   "livre": "genese",
+   "ref": "50:25",
+   "action": "reecrire",
+   "idee": "La foi de Joseph s’attache à une promesse de Dieu qu’il ne verra pas s’accomplir.",
+   "apres": "Joseph va mourir en Égypte, et il parle de la sortie comme d’une chose sûre : Dieu interviendra. La lettre aux Hébreux range ces dernières volontés parmi les actes de foi : “Par la foi, Joseph, à sa fin, évoqua l’exode des fils d’Israël et donna des ordres au sujet de ses ossements” (Hébreux 11:22). Il croit à une promesse dont il ne verra pas l’accomplissement, et il engage les siens à l’attendre avec lui. Moïse emportera ses os à la sortie d’Égypte (Exode 13:19).",
+   "raison": "",
+   "sources": [
+    "Hébreux 11:22 ; Exode 13:19 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "1:17",
+   "action": "reecrire",
+   "idee": "La crainte de Dieu oblige à refuser un ordre injuste, même venu du pouvoir.",
+   "apres": "Les sages-femmes reçoivent un ordre de mort du roi lui-même, et elles “craignaient Dieu” : cette crainte l’emporte sur la peur du pouvoir. Le Catéchisme enseigne que le citoyen est tenu en conscience de ne pas suivre les prescriptions de l’autorité civile contraires à l’ordre moral, et il rappelle la réponse des apôtres : “Il faut obéir à Dieu plutôt qu’aux hommes” (Actes des Apôtres 5:29 ; Catéchisme, n° 2242). Le récit garde le nom de ces deux femmes, Shifra et Poua (Exode 1:15), et tait celui du roi.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2242.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "1:22",
+   "action": "supprimer",
+   "idee": "Ordre de Pharaon de noyer les garçons.",
+   "apres": "",
+   "raison": "Le verset rapporte l’ordre de Pharaon sans porter de point de foi qui lui soit propre ; le rapprochement avec le massacre des Innocents n’est qu’une lecture de tradition, et le respect de la vie est porté par Exode 1:17 et Exode 20:13.",
+   "sources": []
+  },
+  {
+   "livre": "exode",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "Dieu sauve à travers les eaux, figure du salut par le baptême.",
+   "apres": "La “corbeille” est en hébreu *tébah*, le mot qui désigne l’arche de Noé, et la Bible ne l’emploie pour rien d’autre. Menacé par les eaux où Pharaon fait jeter les garçons, Moïse les traverse dans une petite arche, comme Noé dans la grande. L’Église voit dans l’arche de Noé une préfiguration du salut par le baptême (Catéchisme, n° 1219). L’enfant sauvé des eaux deviendra celui par qui Dieu fera passer son peuple à travers la mer.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/8392.htm",
+    "https://www.scborromeo.org/ccc/para/1219.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "2:12",
+   "action": "reecrire",
+   "idee": "Dieu forme ses serviteurs à partir d’un zèle encore mal réglé.",
+   "apres": "Moïse a “regardé de côté et d’autre” : il sait que son geste doit rester caché. Saint Augustin juge qu’il a mal agi, car il n’avait reçu aucune autorité pour tuer, et il rapproche ce coup de celui de Pierre tranchant l’oreille du serviteur : un zèle trop prompt, qui demandait à être corrigé. Il compare ce cœur à une terre fertile encore couverte de mauvaises herbes, bonne pourtant pour le blé (Contre Fauste, XXII, 70). Dieu cultivera ce zèle à Madian avant d’en faire le guide de son peuple.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/140622.htm (Contre Fauste XXII, 70)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "2:24",
+   "action": "reecrire",
+   "idee": "Quand Dieu se souvient de son Alliance, il agit pour tenir sa promesse.",
+   "apres": "“Dieu se souvint”, en hébreu *zakar* : le souvenir de Dieu se traduit aussitôt en acte. Il se rappelle l’Alliance conclue avec Abraham, et la libération se met en marche : au chapitre suivant, il appelle Moïse au buisson ardent. Marie chante le même Dieu dans le Magnificat : “Il est venu au secours d’Israël, son serviteur, en souvenir de sa miséricorde, comme il l’avait promis à nos pères, en faveur d’Abraham et de sa descendance” (Luc 1:54-55).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/2-24.htm",
+    "Luc 1:54-55 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "Le buisson qui brûle sans se consumer est une figure de la virginité de Marie, Mère de Dieu.",
+   "apres": "Le feu habite le buisson, et le buisson ne se consume pas. La tradition de l’Église, en Orient comme en Occident, y reconnaît une figure de Marie : elle porte en elle le Fils de Dieu, et sa virginité demeure intacte. Le Catéchisme enseigne que la naissance du Christ n’a pas diminué l’intégrité virginale de sa mère, mais l’a consacrée, et que l’Église confesse sa virginité réelle et perpétuelle (n° 499). La présence de Dieu ne détruit pas la créature qui la reçoit.",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Burning_bush (lecture mariale en Orient et en Occident)",
+    "https://www.scborromeo.org/ccc/para/499.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Devant la sainteté de Dieu, l’homme découvre sa petitesse.",
+   "apres": "Avant de confier sa mission à Moïse, Dieu lui demande de se déchausser : le sol est saint parce que Dieu s’y rend présent. Le Catéchisme cite cette scène : devant la présence fascinante et mystérieuse de Dieu, l’homme découvre sa petitesse, et Moïse ôte ses sandales et se voile la face devant la sainteté divine (n° 208). Dieu ne repousse pas pour autant celui qui tremble : il se fait connaître aussitôt comme “le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob” (Exode 3:6).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/208.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "3:14",
+   "action": "reecrire",
+   "idee": "Dieu seul est, par lui-même, la plénitude de l’être.",
+   "apres": "En hébreu, *’ehyeh ’asher ’ehyeh*, « je suis qui je suis » : Dieu se nomme par le verbe être lui-même. Le Catéchisme en tire que la révélation de ce nom contient la vérité que Dieu seul EST, et que la tradition de l’Église, à la suite de la traduction grecque de la Bible, y a lu un Dieu qui possède la plénitude de l’être, sans commencement ni fin (n° 213). Jésus prend ce nom pour lui-même : “avant qu’Abraham fût, Je suis” (Jean 8:58).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/3-14.htm",
+    "https://www.scborromeo.org/ccc/para/213.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "4:11",
+   "action": "reecrire",
+   "idee": "Dieu agit à travers la faiblesse de ceux qu’il envoie.",
+   "apres": "Moïse objecte sa “bouche lourde” (Exode 4:10), et Dieu lui répond en Créateur : c’est lui qui a fait la bouche de l’homme. La faiblesse de l’envoyé n’arrête pas la mission, car c’est Dieu qui parlera par lui : “je serai avec ta bouche” (Exode 4:12). Paul le dira de tous ceux que Dieu appelle : “ce qui est faible dans le monde, Dieu l’a choisi pour confondre ce qui est fort” (1 Corinthiens 1:27).",
+   "raison": "",
+   "sources": [
+    "Exode 4:10-12 ; 1 Corinthiens 1:27 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "4:21",
+   "action": "reecrire",
+   "idee": "Dieu n’est pas la cause du mal ; Pharaon s’endurcit par ses propres refus.",
+   "apres": "Le récit dit tantôt que Dieu endurcit le cœur de Pharaon, tantôt que Pharaon “appesantit son cœur” lui-même (Exode 8:11). Le Catéchisme explique que l’Écriture attribue souvent à Dieu des actions sans nommer les causes secondes, pour rappeler qu’il est le maître de l’histoire (n° 304). Dieu « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral » (n° 311), et il ne prédestine personne à se perdre (n° 1037). Pharaon se ferme par ses propres refus, plaie après plaie.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/304.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 311)",
+    "https://www.scborromeo.org/ccc/para/1037.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "4:22",
+   "action": "reecrire",
+   "idee": "Israël est le fils premier-né de Dieu, par une filiation d’adoption.",
+   "apres": "Dieu appelle Israël son fils, et il le dit à Pharaon, qui tient ce fils en esclavage. Le Catéchisme explique que dans l’Ancien Testament ce titre de « fils de Dieu » est donné au peuple élu et à ses rois : il dit une filiation adoptive, une intimité particulière entre Dieu et sa créature (n° 441). “Premier-né”, en hébreu *bekhor*, ajoute le rang et l’héritage. La libération qui suit est l’œuvre d’un père qui réclame son enfant : “Laisse partir mon fils” (Exode 4:23).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/441.htm",
+    "https://biblehub.com/text/exodus/4-22.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "4:25",
+   "action": "supprimer",
+   "idee": "Circoncision du fils de Moïse par Çippora.",
+   "apres": "",
+   "raison": "Passage très obscur, dont le sens reste discuté ; il ne porte pas de point de foi clair, et le signe de la circoncision est mieux porté par Genèse 17.",
+   "sources": []
+  },
+  {
+   "livre": "exode",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "Dieu libère son peuple pour qu’il le serve dans le culte.",
+   "apres": "La demande revient à chaque rencontre avec Pharaon : laisser partir le peuple pour qu’il rende un culte à Dieu (Exode 4:23 ; 7:16). En hébreu, rendre un culte se dit *‘abad*, « servir », le verbe même de l’esclavage imposé par l’Égypte (Exode 1:13). Israël quitte le service de Pharaon pour entrer dans celui de Dieu, et c’est là sa liberté. Sa liberté a pour but la louange et l’adoration.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/1-13.htm",
+    "https://biblehub.com/text/exodus/4-23.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "6:3",
+   "action": "reecrire",
+   "idee": "Dieu se révèle progressivement, et la révélation fondamentale est celle de son nom à Moïse.",
+   "apres": "Les patriarches connaissaient Dieu comme *El Shaddaï*, « le Dieu Tout-Puissant » ; c’est à Moïse qu’il se fait connaître sous son nom propre, les quatre lettres YHWH, qu’Israël, par respect, ne prononce pas (Catéchisme, n° 209). Le Catéchisme le résume : Dieu s’est révélé progressivement et sous divers noms, et la révélation fondamentale pour l’Ancienne et la Nouvelle Alliance fut celle de son nom à Moïse (n° 204). Dieu se fait connaître pas à pas, au fil de l’histoire de son peuple.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/204.htm",
+    "https://www.scborromeo.org/ccc/para/209.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "Dieu rachète son peuple comme un proche parent, et le Christ accomplit ce rachat.",
+   "apres": "“Je vous rachèterai” : le verbe hébreu *ga’al* est celui du *go’el*, le proche parent qui rachète un membre de sa famille vendu comme esclave (Lévitique 25:48-49). Dieu se présente comme le parent d’Israël, qui prend sur lui de le libérer. Le Christ accomplit ce rachat : il est venu “donner sa vie en rançon pour la multitude” (Marc 10:45). L’Église nomme son œuvre la rédemption, le rachat de l’homme captif du péché.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/1350.htm",
+    "Marc 10:45 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "7:11",
+   "action": "supprimer",
+   "idee": "Imitation des signes par les magiciens.",
+   "apres": "",
+   "raison": "Le verset raconte l’imitation des magiciens sans point de foi propre ; la condamnation de la magie est mieux portée par Deutéronome 18:10, qui a sa note.",
+   "sources": []
+  },
+  {
+   "livre": "exode",
+   "ref": "7:20",
+   "action": "reecrire",
+   "idee": "La sanction de Dieu prend la forme même de la faute.",
+   "apres": "Le Nil, où Pharaon faisait jeter les garçons des Hébreux, se change en sang. Le livre de la Sagesse relit ce premier fléau comme la réponse au crime : les eaux du fleuve furent troublées de sang “en châtiment du décret qui tuait les nouveau-nés” (Sagesse 11:7). Il en tire une loi de la justice divine : “on est puni par où l’on a péché” (Sagesse 11:16). Le mal commis revient sur celui qui l’a voulu, et Dieu le lui fait voir.",
+   "raison": "",
+   "sources": [
+    "Sagesse 11:6-7.16 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "8:15",
+   "action": "reecrire",
+   "idee": "Le doigt de Dieu, qui fait reculer le mal, est l’Esprit de Dieu.",
+   "apres": "Les magiciens, qui imitaient les signes de Moïse, échouent et avouent : “C’est le doigt de Dieu !” Jésus reprend l’expression : “si c’est par le doigt de Dieu que, moi, je chasse les démons, alors le règne de Dieu est venu jusqu’à vous” (Luc 11:20). Matthieu rapporte la même parole avec d’autres mots : “si c’est par l’Esprit de Dieu que je chasse les démons” (Matthieu 12:28). Le doigt de Dieu est son Esprit, la puissance qui fait reculer le mal.",
+   "raison": "",
+   "sources": [
+    "Luc 11:20 ; Matthieu 12:28 (Chérubin)",
+    "https://www.scborromeo.org/ccc/para/700.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "9:16",
+   "action": "reecrire",
+   "idee": "Dieu fait servir jusqu’à la résistance de ses adversaires à la proclamation de son nom.",
+   "apres": "Paul cite ce verset dans la lettre aux Romains : “Voici pourquoi je t’ai suscité : pour montrer en toi ma puissance, et pour que mon nom soit proclamé par toute la terre” (Romains 9:17). Pharaon refuse librement, et Dieu fait servir ce refus à son dessein : les signes de l’Égypte feront connaître le Seigneur aux nations. Quarante ans plus tard, Rahab le dira aux envoyés d’Israël : “nous avons appris comment le Seigneur a mis à sec devant vous les eaux de la mer Rouge” (Josué 2:10).",
+   "raison": "",
+   "sources": [
+    "Romains 9:17 ; Josué 2:10 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "9:27",
+   "action": "reecrire",
+   "idee": "Le regret né de la seule peur du châtiment ne suffit pas à convertir le cœur.",
+   "apres": "Sous la grêle, Pharaon avoue sa faute, et dès que l’orage cesse il “pécha de nouveau” (Exode 9:34). Son aveu naît de la peur du châtiment. L’Église appelle ce regret contrition imparfaite, ou attrition : il est déjà un don de Dieu et peut amorcer une conversion que la grâce achève, mais il n’obtient pas à lui seul le pardon des péchés graves ; il y dispose dans le sacrement de pénitence (Catéchisme, n° 1453). Chez Pharaon, la peur passe et le cœur reste fermé.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1453.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "10:2",
+   "action": "reecrire",
+   "idee": "La foi se transmet par le récit que les parents font à leurs enfants.",
+   "apres": "Dieu veut que ses actes soient racontés “à ton fils et au fils de ton fils” : la foi d’Israël passe par le récit des parents. La Pâque prévoit même le moment où l’enfant demandera : “Que signifie pour vous ce rite ?” (Exode 12:26). Le Catéchisme confie aux parents cette éducation à la foi, et il demande qu’elle commence dès la plus tendre enfance (n° 2226). Raconter ce que Dieu a fait, c’est faire entrer l’enfant dans l’histoire du salut.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2226.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "10:23",
+   "action": "reecrire",
+   "idee": "La lumière est le signe de ceux que Dieu prend pour siens ; le baptême fait passer des ténèbres à la lumière.",
+   "apres": "Les ténèbres couvrent l’Égypte, mais la lumière demeure dans les maisons des fils d’Israël. Le livre de la Sagesse médite la scène : “Pour tes saints, au contraire, brillait une très grande lumière” (Sagesse 18:1). Le baptême fait entrer le chrétien dans cette lumière, et l’Église l’appelle aussi illumination (Catéchisme, n° 1216). Paul le rappelle aux baptisés : “Autrefois, vous étiez ténèbres ; maintenant, dans le Seigneur, vous êtes lumière” (Éphésiens 5:8).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1216.htm",
+    "Sagesse 18:1 ; Éphésiens 5:8 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "11:5",
+   "action": "reecrire",
+   "idee": "Dieu fait justice aux opprimés et défend son fils premier-né.",
+   "apres": "Cette page est l’une des plus dures de l’Exode, et le récit l’a préparée : Dieu avait dit à Pharaon “Israël est mon fils, mon premier-né”, et l’avait averti qu’il frapperait son premier-né s’il refusait de le laisser partir (Exode 4:22-23). Le livre de la Sagesse y voit la justice de Dieu envers ceux qui “avaient résolu de faire mourir les tout-petits des saints” (Sagesse 18:5). Le Dieu de l’Exode se fait le défenseur des petits que les puissants écrasent.",
+   "raison": "",
+   "sources": [
+    "Exode 4:22-23 ; Sagesse 18:5 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "12:5",
+   "action": "reecrire",
+   "idee": "L’agneau sans défaut de la Pâque annonce le Christ, Agneau innocent qui rachète par son sang.",
+   "apres": "“Sans défaut” traduit l’hébreu *tamim*, « entier », « intact ». Pierre reprend l’image pour le Christ : les croyants ont été rachetés “par un sang précieux, comme celui d’un agneau sans défaut et sans tache, le sang du Christ” (1 Pierre 1:19). L’agneau de la Pâque annonçait l’innocent qui donne sa vie pour les autres. Jean-Baptiste le montre du doigt : “Voici l’Agneau de Dieu, celui qui enlève le péché du monde” (Jean 1:29).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/12-5.htm",
+    "1 Pierre 1:19 ; Jean 1:29 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "12:13",
+   "action": "reecrire",
+   "idee": "Le sang de l’agneau qui épargne les maisons annonce le sang du Christ qui délivre de la mort.",
+   "apres": "“Je passerai par-dessus vous” : le verbe hébreu *pasaḥ* a donné son nom à la fête, *pesaḥ*, la Pâque. Dieu épargne les maisons marquées du sang de l’agneau. Saint Justin, au IIe siècle, y lit l’annonce du salut chrétien : comme ce sang a sauvé ceux qui étaient en Égypte, le sang du Christ délivrera de la mort ceux qui ont cru (Dialogue avec Tryphon, 111).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/12-13.htm",
+    "https://biblehub.com/hebrew/6453.htm",
+    "https://www.newadvent.org/fathers/01288.htm (Dialogue 111)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "12:14",
+   "action": "reecrire",
+   "idee": "Le mémorial rend présent ce qu’il célèbre ; la messe est le mémorial de la Pâque du Christ.",
+   "apres": "“Mémorial”, en hébreu *zikkaron* : un souvenir qu’on célèbre. Le Catéchisme explique qu’au sens de l’Écriture, le mémorial proclame les merveilles que Dieu a faites, et que dans la célébration ces événements deviennent en quelque sorte présents et réels ; c’est ainsi qu’Israël vit sa libération à chaque Pâque (n° 1363). Jésus donne ce sens à son dernier repas : “Faites cela en mémoire de moi” (Luc 22:19). La messe rend présent le sacrifice de la croix (n° 1366).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/12-14.htm",
+    "https://www.scborromeo.org/ccc/para/1363.htm",
+    "https://www.scborromeo.org/ccc/para/1366.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "12:15",
+   "action": "reecrire",
+   "idee": "Celui qui a part à la Pâque du Christ se purifie du vieux levain du péché.",
+   "apres": "Le levain fait lever toute la pâte : il faut l’ôter de la maison avant la fête. Paul donne au geste son sens chrétien : “Purifiez-vous du vieux levain pour être une pâte nouvelle, puisque vous êtes des pains sans levain. Car le Christ, notre Pâque, a été immolé” (1 Corinthiens 5:7). Le vieux levain est “celui de la malice et de la méchanceté”, et la fête se célèbre avec “les pains sans levain de la droiture et de la vérité” (1 Corinthiens 5:8).",
+   "raison": "",
+   "sources": [
+    "1 Corinthiens 5:6-8 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "12:42",
+   "action": "reecrire",
+   "idee": "La nuit de la Pâque d’Israël s’accomplit dans la nuit de la Résurrection, que l’Église veille.",
+   "apres": "Cette nuit appartient au Seigneur, et Israël doit la veiller d’âge en âge. L’Église garde cette veille dans la nuit de Pâques. L’Exsultet, chanté au début de la veillée pascale devant le cierge allumé, proclame : « Voici la nuit où tu as tiré d’Égypte les enfants d’Israël, nos pères ». Il chante dans la même nuit le Christ qui, « brisant les liens de la mort », s’est relevé victorieux. La libération de l’Exode s’accomplit dans la Résurrection.",
+   "raison": "",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Exultet (texte latin et traduction liturgique française)",
+    "https://en.wikipedia.org/wiki/Exsultet"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "12:46",
+   "action": "reecrire",
+   "idee": "Jésus meurt comme le véritable agneau de la Pâque.",
+   "apres": "Les os de l’agneau pascal doivent rester intacts. Au Calvaire, les soldats brisent les jambes des deux crucifiés, mais trouvent Jésus déjà mort et ne brisent pas les siennes (Jean 19:32-33). Jean y voit l’Écriture accomplie : “Aucun de ses os ne sera brisé” (Jean 19:36). Il présente ainsi Jésus comme le véritable agneau de la Pâque, dont la mort libère le peuple de Dieu.",
+   "raison": "",
+   "sources": [
+    "Jean 19:32-36 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "13:2",
+   "action": "reecrire",
+   "idee": "Jésus, présenté au Temple selon cette loi, est le Premier-né qui appartient au Seigneur.",
+   "apres": "Tout premier-né appartient à Dieu, en mémoire de la nuit où il a épargné ceux d’Israël (Exode 13:15). Luc cite cette loi quand Marie et Joseph présentent Jésus au Temple : “Tout garçon, premier fruit du sein maternel, sera consacré au Seigneur” (Luc 2:23). Le Catéchisme voit dans cette présentation Jésus manifesté comme le Fils premier-né qui appartient au Seigneur (n° 529). L’enfant offert au Temple est le Fils qui s’offrira lui-même au Père.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/529.htm",
+    "Luc 2:23 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "13:21",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité, figuré par le cierge pascal, guide son peuple comme la colonne de feu.",
+   "apres": "Dieu marche lui-même en tête de son peuple, dans la nuée le jour, dans le feu la nuit. L’Église reprend l’image dans la nuit de Pâques : le cierge pascal, allumé dans l’obscurité et porté en procession, figure le Christ ressuscité qui ouvre la marche. L’Exsultet chante : « Voici la nuit où le feu d’une colonne lumineuse a dissipé les ténèbres du péché ». Le chrétien suit le Christ comme Israël suivait la colonne.",
+   "raison": "",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Exultet",
+    "https://en.wikipedia.org/wiki/Exsultet (procession du cierge pascal)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "14:22",
+   "action": "reecrire",
+   "idee": "Le passage de la mer Rouge annonce la libération opérée par le baptême.",
+   "apres": "Israël passe au milieu de la mer et en sort libre. Le Catéchisme voit dans cette traversée, véritable libération de l’esclavage d’Égypte, l’annonce de la libération opérée par le baptême ; il cite la prière de bénédiction de l’eau baptismale, où le passage de la mer Rouge est l’image du peuple libéré par le baptême (n° 1221). Paul le dit des pères : “tous ils furent baptisés en Moïse dans la nuée et dans la mer” (1 Corinthiens 10:2).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1221.htm",
+    "1 Corinthiens 10:2 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "15:1",
+   "action": "reecrire",
+   "idee": "La louange est la première réponse du peuple sauvé.",
+   "apres": "Le premier geste du peuple sauvé est un chant. Aucune demande ne s’y mêle : Israël célèbre Dieu pour ce qu’il a fait. Le Catéchisme dit que la louange est la forme de prière qui reconnaît le plus immédiatement que Dieu est Dieu (n° 2639). L’Apocalypse montre les vainqueurs chantant au ciel “le cantique de Moïse, le serviteur de Dieu, et le cantique de l’Agneau” (Apocalypse 15:3) : le chant de la mer Rouge devient celui des sauvés de la fin des temps.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2639.htm",
+    "Apocalypse 15:3 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "15:2",
+   "action": "reecrire",
+   "idee": "Le salut que chante Israël prend un nom et un visage en Jésus, « Dieu sauve ».",
+   "apres": "“Il a été mon salut” : le mot hébreu est *yeshu‘ah*, de la racine qui dit « sauver », celle du nom de Jésus, qui veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430). Ce que le peuple chante au bord de la mer, Dieu le fera en personne. L’ange dit à Joseph de nommer l’enfant Jésus, “car c’est lui qui sauvera son peuple de ses péchés” (Matthieu 1:21).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3444.htm",
+    "https://www.scborromeo.org/ccc/para/430.htm",
+    "Matthieu 1:21 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "15:25",
+   "action": "reecrire",
+   "idee": "Le bois qui adoucit l’eau amère est une figure de la croix, qui donne au baptême sa force.",
+   "apres": "L’eau amère devient douce quand Moïse y jette le bois que Dieu lui montre. Saint Ambroise lit dans ce bois la croix du Christ : l’eau sans l’annonce de la croix du Seigneur ne sert de rien au salut, et c’est le mystère de la croix qui rend l’eau du baptême douce pour la grâce (Des mystères, 14). La croix change l’amertume de la mort en source de vie.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/3405.htm (Des mystères, 14)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "15:26",
+   "action": "reecrire",
+   "idee": "Dieu se révèle comme celui qui guérit son peuple.",
+   "apres": "“Celui qui te guérit” traduit l’hébreu *rophe’*, du verbe *rapha’*, « guérir » : Dieu se donne un nom de médecin. Le Catéchisme cite cette parole pour montrer comment l’homme de l’Ancien Testament vit la maladie devant Dieu : il lui confie sa plainte et implore sa guérison du maître de la vie et de la mort (n° 1502). Jésus accomplit ce nom quand il guérit les malades, et l’Église prolonge son geste par le sacrement de l’onction des malades.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/15-26.htm",
+    "https://www.scborromeo.org/ccc/para/1502.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "16:4",
+   "action": "reecrire",
+   "idee": "Dieu éprouve la confiance de son peuple en lui donnant son pain jour après jour.",
+   "apres": "Dieu donne la manne “chaque jour sa part”, et Moïse interdit d’en garder pour le lendemain (Exode 16:19) : l’épreuve porte sur la confiance. Israël doit recevoir sa vie de Dieu jour après jour. Jésus fait prier ses disciples de la même manière : “Donne-nous aujourd’hui notre pain de ce jour” (Matthieu 6:11). Le Catéchisme voit dans cet « aujourd’hui » une parole de confiance que le Seigneur nous apprend (n° 2836).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2836.htm",
+    "Exode 16:19 ; Matthieu 6:11 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "16:15",
+   "action": "reecrire",
+   "idee": "Le pain du ciel se reconnaît par la parole et la foi, non par les sens.",
+   "apres": "“Qu’est-ce que c’est ?”, en hébreu *man hu’* : le pain en garde le nom de manne. Les yeux ne reconnaissent pas ce pain, et c’est la parole de Moïse qui dit ce qu’il est. Jésus se présente comme “le vrai pain venu du ciel” (Jean 6:32), et devant l’Eucharistie la foi fait de même : avec saint Thomas d’Aquin, le Catéchisme enseigne que la présence du Christ ne se saisit pas par les sens, mais par la foi seule, qui s’appuie sur l’autorité de Dieu (n° 1381).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/16-15.htm",
+    "https://www.scborromeo.org/ccc/para/1381.htm",
+    "Jean 6:32 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "16:18",
+   "action": "reecrire",
+   "idee": "Les biens reçus de Dieu sont destinés à tous et appellent le partage.",
+   "apres": "Chacun ramasse beaucoup ou peu, et personne n’a trop ni trop peu. Paul cite ce verset (2 Corinthiens 8:15) pour la collecte qu’il organise entre les Églises : “votre superflu pourvoit à leur dénuement” (2 Corinthiens 8:14). Le Catéchisme enseigne qu’au commencement Dieu a confié la terre et ses ressources à la gérance commune de l’humanité (n° 2402). Ce que chacun reçoit de Dieu est fait pour être partagé.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2402.htm",
+    "2 Corinthiens 8:14-15 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "17:6",
+   "action": "reecrire",
+   "idee": "Le rocher frappé d’où jaillit l’eau figure le Christ, d’où naissent les sacrements.",
+   "apres": "L’eau jaillit du rocher frappé. Paul en donne le sens : les pères “buvaient à un rocher spirituel qui les accompagnait, et ce rocher, c’était le Christ” (1 Corinthiens 10:4). Sur la croix, la lance frappe à son tour le Christ, “et aussitôt il en sortit du sang et de l’eau” (Jean 19:34). Le Catéchisme y voit les figures du baptême et de l’Eucharistie, les sacrements de la vie nouvelle (n° 1225).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1225.htm",
+    "1 Corinthiens 10:4 ; Jean 19:34 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "17:7",
+   "action": "reecrire",
+   "idee": "Tenter Dieu, c’est exiger de lui des preuves de sa bonté et de sa puissance.",
+   "apres": "“Le Seigneur est-il au milieu de nous, oui ou non ?” Le peuple exige une preuve du Dieu qui vient de le sauver. Le Catéchisme définit ce péché : tenter Dieu, c’est mettre à l’épreuve, en parole ou en acte, sa bonté et sa toute-puissance (n° 2119). Le psaume en garde le souvenir comme un avertissement pour chaque génération : “n’endurcissez pas votre cœur comme à Meriba, comme au jour de Massa dans le désert” (Psaumes 95:8).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2119.htm",
+    "Psaumes 95:8 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "17:11",
+   "action": "reecrire",
+   "idee": "La prière d’intercession de Moïse, figure de la croix où le Christ obtient la victoire.",
+   "apres": "Le Catéchisme voit dans la prière de Moïse « la figure saisissante de la prière d’intercession », qui s’accomplit dans le Christ, l’unique médiateur entre Dieu et les hommes (n° 2574). Saint Justin, au IIe siècle, reconnaît dans les bras étendus de Moïse la forme de la croix : Israël l’emportait, dit-il, tant que Moïse gardait cette forme (Dialogue avec Tryphon, 90). Sur la croix, le Christ étend les bras à son tour et obtient pour son peuple la victoire sur le péché et la mort.",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (texte définitif)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "18:21",
+   "action": "supprimer",
+   "idee": "Conseil de Jéthro sur le choix des chefs.",
+   "apres": "",
+   "raison": "Conseil d’organisation du peuple, sans point de foi propre ; le rapprochement avec la subsidiarité est une application sociale lointaine que le verset ne porte pas.",
+   "sources": []
+  },
+  {
+   "livre": "exode",
+   "ref": "19:6",
+   "action": "reecrire",
+   "idee": "Tout le peuple de Dieu est un peuple de prêtres ; le sacerdoce baptismal est donné à tous les fidèles.",
+   "apres": "“Un royaume de prêtres et une nation sainte” : tout Israël est mis à part pour le service de Dieu. Pierre applique ces mots aux baptisés : “vous êtes une descendance choisie, un sacerdoce royal, une nation sainte” (1 Pierre 2:9). Le Catéchisme enseigne que le Christ a fait de son Église un royaume de prêtres, et que tous les fidèles y ont part par le baptême. Le sacerdoce des prêtres ordonnés en diffère par nature, et il est à son service (n° 1546-1547).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1546.htm",
+    "https://www.scborromeo.org/ccc/para/1547.htm",
+    "1 Pierre 2:9 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "19:18",
+   "action": "reecrire",
+   "idee": "Le don de la Loi au Sinaï annonce le don de l’Esprit à la Pentecôte.",
+   "apres": "Dieu descend sur le Sinaï dans le feu pour donner la Loi. Saint Augustin remarque que cinquante jours séparent la Pâque de l’agneau immolé du don de la Loi écrite du doigt de Dieu, comme la Résurrection du don de l’Esprit Saint, qui est le doigt de Dieu (Lettre 55, 16). À la Pentecôte, le feu revient : “des langues qu’on aurait dites de feu” se posent sur chacun des disciples (Actes des Apôtres 2:3). Le Dieu qui donnait la Loi dans le feu se donne lui-même dans l’Esprit.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1102055.htm (Lettre 55, ch. 16)",
+    "Actes 2:3 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:2",
+   "action": "reecrire",
+   "idee": "La Loi vient après la libération : les commandements disent comment vivre en peuple libéré.",
+   "apres": "Avant le premier commandement, Dieu rappelle ce qu’il a fait : il a tiré Israël de la “maison de servitude”. La Loi vient après la libération, et elle la protège. Le Catéchisme demande de lire le Décalogue dans ce contexte de l’Exode : les dix paroles disent les conditions d’une vie libérée de l’esclavage du péché (n° 2057). Obéir aux commandements, c’est répondre à un Dieu qui a sauvé le premier.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2057.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:3",
+   "action": "reecrire",
+   "idee": "Toute la vie de l’homme se tient devant la face de Dieu, et aucun autre dieu ne peut y avoir place.",
+   "apres": "“Devant ma face”, en hébreu *‘al-panay*, « en ma présence » : l’homme vit tout entier sous le regard de Dieu, et aucun autre dieu ne peut s’y tenir à côté de lui. Une idole gardée dans un coin de la vie se tient encore devant sa face. Le Catéchisme explique que ce commandement condamne le polythéisme : il interdit de croire en d’autres divinités que le Dieu unique et de leur rendre un culte (n° 2112). La place qui revient à Dieu est la vie entière.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/20-3.htm",
+    "https://www.scborromeo.org/ccc/para/2112.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:4",
+   "action": "reecrire",
+   "idee": "Depuis l’Incarnation, le Dieu invisible a un visage, ce qui fonde les images chrétiennes.",
+   "apres": "La Loi interdit de représenter Dieu, que personne n’a vu. Depuis que le Fils de Dieu s’est fait homme, le Dieu invisible a un visage : le Christ “est l’image du Dieu invisible” (Colossiens 1:15). Le Catéchisme explique qu’en s’incarnant, le Fils de Dieu a ouvert un temps nouveau pour les images (n° 2131). Le IIe concile de Nicée, en 787, les a défendues : l’honneur rendu à une image remonte à celui qu’elle représente (n° 2131-2132), et l’adoration reste due à Dieu seul.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2131.htm",
+    "https://www.scborromeo.org/ccc/para/2132.htm",
+    "Colossiens 1:15 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:5",
+   "action": "reecrire",
+   "idee": "Le péché est personnel, mais il laisse des suites chez ceux qui viennent après, et la miséricorde de Dieu les dépasse.",
+   "apres": "Trois ou quatre générations pour la faute, “mille générations” pour l’amour fidèle (Exode 20:6) : la miséricorde de Dieu pèse bien plus lourd que sa justice. La faute reste personnelle, et Ézéchiel le dit nettement : “Le fils ne portera pas la faute du père” (Ézéchiel 18:20). Le péché laisse pourtant des traces chez ceux qui viennent après : le Catéchisme parle de situations et d’institutions contraires à la bonté de Dieu, nées des péchés personnels, qu’il appelle « structures de péché » (n° 1869).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1869.htm",
+    "Exode 20:6 ; Ézéchiel 18:20 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:7",
+   "action": "reecrire",
+   "idee": "Le nom de Dieu est saint et ne doit servir ni au vide ni au mensonge.",
+   "apres": "“En vain” traduit l’hébreu *shav’*, « le vide », « la fausseté » : le nom de Dieu ne doit servir ni à une parole creuse ni à couvrir un mensonge. Le Catéchisme range sous ce commandement le respect du nom du Seigneur, et il en exclut le blasphème et le faux serment (n° 2142-2155). Le chrétien commence au contraire sa journée, ses prières et ses actions par le signe de la croix, « au nom du Père et du Fils et du Saint-Esprit » (n° 2157).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/20-7.htm",
+    "https://www.scborromeo.org/ccc/para/2157.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:8",
+   "action": "reecrire",
+   "idee": "Le dimanche accomplit, dans la Pâque du Christ, la vérité spirituelle du sabbat.",
+   "apres": "“Souviens-toi” : le sabbat garde la mémoire du Dieu qui a fait le monde en six jours et s’est reposé le septième (Exode 20:11). Les chrétiens se rassemblent le premier jour de la semaine, jour de la Résurrection. Le Catéchisme explique que le dimanche remplace pour eux l’observance cérémonielle du sabbat, et qu’il en accomplit, dans la Pâque du Christ, la vérité spirituelle, en annonçant le repos éternel de l’homme en Dieu (n° 2175).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2175.htm",
+    "Exode 20:11 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:12",
+   "action": "reecrire",
+   "idee": "Honorer ses parents, c’est leur donner du poids ; l’amour du prochain commence dans la famille.",
+   "apres": "“Honore” traduit l’hébreu *kabbed*, d’une racine qui dit le poids : honorer ses parents, c’est leur donner du poids dans sa vie. Paul remarque que c’est “le premier commandement auquel s’attache une promesse” (Éphésiens 6:2). Ce commandement ouvre la seconde table de la Loi, celle des devoirs envers le prochain (Catéchisme, n° 2197) : l’amour d’autrui commence dans la famille.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3513.htm",
+    "https://www.scborromeo.org/ccc/para/2197.htm",
+    "Éphésiens 6:2 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:13",
+   "action": "reecrire",
+   "idee": "La vie humaine est sacrée, car Dieu seul en est le maître.",
+   "apres": "Le verbe hébreu *ratsaḥ* désigne le meurtre, la mise à mort illégitime d’un être humain. Le Catéchisme fonde ce commandement sur la sainteté de la vie : elle engage dès son origine l’action créatrice de Dieu, elle demeure pour toujours dans une relation spéciale avec lui, et Dieu seul en est le maître, de son commencement à sa fin (n° 2258). Jésus en élargit la portée : “tout homme qui se met en colère contre son frère en répondra devant le tribunal” (Matthieu 5:22).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7523.htm",
+    "https://www.scborromeo.org/ccc/para/2258.htm",
+    "Matthieu 5:22 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:14",
+   "action": "reecrire",
+   "idee": "La fidélité conjugale se garde jusque dans le regard et le désir.",
+   "apres": "Le Catéchisme voit dans l’adultère une injustice : celui qui le commet manque à son engagement, blesse le lien du mariage, signe de l’Alliance, et lèse le droit de l’autre conjoint (n° 2381). Jésus porte le commandement jusqu’au cœur : “tout homme qui regarde une femme avec convoitise a déjà commis l’adultère avec elle dans son cœur” (Matthieu 5:28).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2381.htm",
+    "Matthieu 5:28 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:15",
+   "action": "reecrire",
+   "idee": "La justice demande de rendre ce qu’on a pris injustement.",
+   "apres": "Le Catéchisme explique que ce commandement interdit de prendre ou de retenir injustement le bien du prochain (n° 2401). Celui qui a pris le bien d’autrui doit le rendre, ou en donner l’équivalent, et le Catéchisme donne en exemple Zachée, que Jésus bénit pour sa promesse (n° 2412) : “si j’ai extorqué quelque chose à quelqu’un, je lui rends quatre fois plus” (Luc 19:8).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2401.htm",
+    "https://www.scborromeo.org/ccc/para/2412.htm",
+    "Luc 19:8 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:16",
+   "action": "reecrire",
+   "idee": "Le faux témoignage blesse la justice ; le Christ lui-même en a été la victime.",
+   "apres": "Le commandement vise d’abord le tribunal : témoigner “contre ton prochain” pour le perdre. Jésus en a été la victime : “Beaucoup, en effet, portaient de faux témoignages contre lui” (Marc 14:56). Le Catéchisme enseigne qu’une affirmation contraire à la vérité prend une gravité particulière quand elle est publique : en justice, elle devient faux témoignage, et sous serment, parjure (n° 2476). Le disciple de celui qui est la Vérité doit une parole sûre.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2476.htm",
+    "Marc 14:56 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:17",
+   "action": "reecrire",
+   "idee": "Les deux derniers commandements portent sur le désir lui-même, là où naît le mal.",
+   "apres": "L’Église, à la suite de saint Augustin, tire de ce verset deux commandements, le neuvième et le dixième (Catéchisme, n° 2066). Le neuvième interdit la convoitise de la chair, le dixième celle des biens d’autrui (n° 2514). Tous deux portent sur le désir lui-même, avant tout acte : le mal naît dans le cœur, et Dieu demande ce cœur tout entier.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2066.htm",
+    "https://www.scborromeo.org/ccc/para/2514.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "20:21",
+   "action": "reecrire",
+   "idee": "Même en se révélant, Dieu demeure un mystère qui dépasse toute connaissance.",
+   "apres": "Le peuple reste à distance, et Moïse s’avance vers la “nuée épaisse”, en hébreu *‘arafel*, l’obscurité profonde. Dieu se laisse approcher dans une nuit : il est là, et il dépasse tout ce que l’homme peut voir. Salomon le dira au Temple : “Le Seigneur a déclaré qu’il habiterait dans la nuée obscure” (1 Rois 8:12). Le Catéchisme le rappelle : même en se révélant, Dieu demeure un mystère qu’aucune parole n’épuise, et il cite saint Augustin : si tu le comprenais, ce ne serait pas Dieu (n° 230).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/20-21.htm",
+    "https://www.scborromeo.org/ccc/para/230.htm",
+    "1 Rois 8:12 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "21:2",
+   "action": "reecrire",
+   "idee": "La Loi de Moïse est une étape de la pédagogie de Dieu ; l’Église enseigne que l’esclavage offense la dignité humaine.",
+   "apres": "La Loi n’abolit pas l’esclavage, mais elle le limite : l’Hébreu asservi sort libre la septième année. L’Église lit ces règles comme une étape de la pédagogie de Dieu, qui prépare son peuple par degrés à la révélation pleine donnée dans le Christ (Catéchisme, n° 53). Elle enseigne aujourd’hui que réduire des personnes à leur rendement ou à une source de profit pèche contre leur dignité et leurs droits fondamentaux (n° 2414), et le concile Vatican II déclare l’esclavage infâme (Gaudium et spes, n° 27).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/53.htm",
+    "https://www.scborromeo.org/ccc/para/2414.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html (n° 27)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "21:24",
+   "action": "reecrire",
+   "idee": "Le Christ accomplit la Loi en dépassant la mesure du talion par le refus de rendre le mal.",
+   "apres": "La loi du talion fixait une mesure à la peine : pas plus que le tort subi. Jésus la cite (Matthieu 5:38) et va plus loin : “Eh bien, moi, je vous dis de ne pas résister au méchant” (Matthieu 5:39). Le Catéchisme explique que le Sermon sur la montagne n’abolit pas les préceptes de la Loi ancienne : il en dégage les virtualités cachées et en fait surgir des exigences nouvelles, en réformant le cœur (n° 1968).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1968.htm",
+    "Matthieu 5:38-39 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "22:20",
+   "action": "reecrire",
+   "idee": "Dieu fonde l’accueil de l’étranger sur la mémoire de son peuple, et le Christ s’identifie à l’étranger.",
+   "apres": "Dieu fonde l’accueil de l’étranger sur la mémoire d’Israël : “car vous avez été des immigrés au pays d’Égypte”. Le Catéchisme demande aux nations plus prospères d’accueillir, autant qu’elles le peuvent, l’étranger en quête de sécurité et de ressources vitales, et reconnaît aux autorités le droit de régler l’immigration en vue du bien commun (n° 2241). Le Christ s’identifie à lui : “j’étais un étranger, et vous m’avez accueilli” (Matthieu 25:35).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2241.htm",
+    "Matthieu 25:35 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "22:22",
+   "action": "reecrire",
+   "idee": "Dieu se fait le défenseur des faibles : l’oppression de la veuve et de l’orphelin crie vers le ciel.",
+   "apres": "La veuve et l’orphelin n’ont personne pour les défendre, et Dieu se fait leur défenseur : “j’entendrai leur cri”. Le Catéchisme range la plainte de l’étranger, de la veuve et de l’orphelin parmi les péchés qui crient vers le ciel (n° 1867) : des injustices si graves que Dieu lui-même s’en fait le juge.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1867.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "22:25",
+   "action": "reecrire",
+   "idee": "Dans la Loi, le droit du pauvre passe avant celui du créancier, car Dieu est compatissant.",
+   "apres": "Le manteau du pauvre est aussi sa couverture pour la nuit : le prêteur qui l’a pris en gage doit le rendre au coucher du soleil, “car je suis compatissant”, dit Dieu (Exode 22:26). Le Catéchisme compte cette limite mise au gage parmi les mesures par lesquelles l’Ancien Testament répond à l’appel à ouvrir la main au pauvre (n° 2449). Dans la Loi, le droit du pauvre passe avant celui du créancier.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2449.htm",
+    "Exode 22:26 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "23:2",
+   "action": "reecrire",
+   "idee": "Chacun répond de ses actes devant sa conscience, même quand la foule pense autrement.",
+   "apres": "Le nombre ne fait pas la vérité : celui qui témoigne répond de sa parole, même quand la foule pense autrement. Le Catéchisme décrit la conscience comme le centre le plus secret de l’homme, le sanctuaire où il est seul avec Dieu et où sa voix se fait entendre (n° 1776). C’est devant elle que chacun répond de ses actes, et une majorité ne peut décharger personne de ce jugement.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1776.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "23:3",
+   "action": "reecrire",
+   "idee": "La justice de Dieu ne fait acception de personne, pas même du pauvre.",
+   "apres": "La pitié ne doit pas plus fausser un jugement que l’intérêt : le Lévitique le dit pour les deux côtés, “tu ne favoriseras pas le faible et tu ne flatteras pas le puissant” (Lévitique 19:15). L’Église porte aux pauvres un amour de préférence (Catéchisme, n° 2448) ; elle le vit dans le secours et la défense de leurs droits, jamais dans un verdict qui trahirait la vérité.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2448.htm",
+    "Lévitique 19:15 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "23:4",
+   "action": "reecrire",
+   "idee": "L’ennemi reste un prochain ; la Loi prépare l’amour des ennemis.",
+   "apres": "L’ennemi reste un prochain : son bœuf égaré doit lui être ramené. La Loi prépare ainsi ce que Jésus demandera : “aimez vos ennemis et priez pour ceux qui vous persécutent” (Matthieu 5:44). Le Catéchisme enseigne que le devoir d’aimer le prochain s’étend à ceux qui pensent ou agissent autrement que nous, que l’enseignement du Christ exige le pardon des offenses, et que le commandement de l’amour s’étend à tous les ennemis (n° 1933).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1933.htm",
+    "Matthieu 5:44 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "23:20",
+   "action": "reecrire",
+   "idee": "Dieu confie chaque homme à la garde d’un ange.",
+   "apres": "Dieu envoie un ange “pour te garder en chemin”. Le Catéchisme enseigne que, de son commencement jusqu’à la mort, la vie humaine est entourée de la garde et de l’intercession des anges, et qu’auprès de chaque fidèle se tient un ange comme protecteur et pasteur pour le conduire à la vie (n° 336). Le chemin d’Israël vers la terre promise devient l’image de toute vie conduite vers Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/336.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "24:8",
+   "action": "reecrire",
+   "idee": "Le sang de l’Alliance du Sinaï annonce le sang du Christ, qui scelle la nouvelle Alliance.",
+   "apres": "L’Alliance du Sinaï se scelle dans le sang : Moïse en asperge le peuple en disant “Voici le sang de l’Alliance”. À la Cène, Jésus reprend ces mots sur la coupe : “Ceci est mon sang, le sang de l’Alliance, versé pour la multitude” (Marc 14:24). Son sang scelle la nouvelle Alliance, et le Catéchisme enseigne que l’Eucharistie est un sacrifice parce qu’elle rend présent le sacrifice de la croix (n° 1366).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1366.htm",
+    "Marc 14:24 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "24:10",
+   "action": "reecrire",
+   "idee": "Personne n’a vu Dieu ; le Fils l’a fait connaître.",
+   "apres": "Les anciens “virent le Dieu d’Israël”, et le récit ne décrit que ce qui est sous ses pieds, un pavement de saphir, pur comme le ciel. Dieu dira à Moïse que l’homme ne peut voir sa face et rester en vie (Exode 33:20) : ce qu’ils voient reste un reflet. Jean en donne la clé : “Dieu, personne ne l’a jamais vu ; Dieu, le Fils unique, qui est dans le sein du Père, c’est lui qui l’a fait connaître” (Jean 1:18).",
+   "raison": "",
+   "sources": [
+    "Exode 33:20 ; Jean 1:18 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "24:11",
+   "action": "reecrire",
+   "idee": "Le repas devant Dieu scelle l’Alliance ; l’Eucharistie anticipe le banquet du ciel.",
+   "apres": "L’Alliance conclue, les anciens “contemplèrent Dieu, puis ils mangèrent et burent” : le repas pris devant Dieu scelle la communion avec lui. L’Eucharistie est le repas de l’Alliance nouvelle, et le Catéchisme la décrit comme une anticipation de la gloire du ciel, qui donne le gage de la vie à venir (n° 1402).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1402.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "25:8",
+   "action": "reecrire",
+   "idee": "Dieu veut habiter au milieu de son peuple ; il le fait pleinement dans le Verbe fait chair.",
+   "apres": "“Je demeurerai au milieu d’eux” : le verbe hébreu *shakan* veut dire « résider », « rester à demeure ». Dieu veut habiter parmi les siens, sous une tente comme eux. Jean reprend l’image pour l’Incarnation : “le Verbe s’est fait chair, il a dressé sa tente parmi nous” (Jean 1:14), avec le verbe grec *skēnoō*, « camper sous la tente ». Le sanctuaire du désert annonçait le corps du Christ, où Dieu habite parmi les hommes ; Jésus parlait ainsi “du sanctuaire de son corps” (Jean 2:21).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/25-8.htm",
+    "https://biblehub.com/greek/4637.htm",
+    "Jean 1:14 ; 2:21 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "25:22",
+   "action": "reecrire",
+   "idee": "Le propitiatoire, lieu où Dieu pardonne et parle, annonce le Christ.",
+   "apres": "Le couvercle d’or de l’arche s’appelle en hébreu *kapporet*, d’une racine liée à l’expiation : c’est le lieu où Dieu pardonne, et d’où il parle à Moïse. La Bible grecque le traduit *hilastērion*, et Paul emploie ce mot pour le Christ, que Dieu a présenté “comme le propitiatoire, le lieu du pardon, par son sang” (Romains 3:25). Le lieu où Dieu rencontre son peuple et lui pardonne est désormais une personne, le Christ.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3727.htm",
+    "https://biblehub.com/greek/2435.htm",
+    "Romains 3:25 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "25:40",
+   "action": "reecrire",
+   "idee": "Le culte de la terre est l’image et l’avant-goût de la liturgie du ciel.",
+   "apres": "Moïse doit bâtir d’après un modèle vu sur la montagne. La lettre aux Hébreux cite ce verset : le culte de la première Alliance n’était “qu’une copie et une ombre des réalités célestes” (Hébreux 8:5). Le concile Vatican II enseigne que, dans la liturgie de la terre, l’Église participe par un avant-goût à la liturgie du ciel, célébrée dans la Jérusalem d’en haut, où le Christ siège à la droite de Dieu (Sacrosanctum Concilium, n° 8). Chaque messe s’unit à ce culte du ciel.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html (n° 8)",
+    "Hébreux 8:5 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "26:33",
+   "action": "reecrire",
+   "idee": "Par sa mort, le Christ ouvre à tous l’accès à Dieu.",
+   "apres": "Le voile ferme le Saint des saints, où le grand prêtre seul entre une fois par an (Hébreux 9:7). À la mort de Jésus, “le voile du sanctuaire se déchira en deux, de haut en bas” (Matthieu 27:51). La lettre aux Hébreux explique ce signe : le Christ a inauguré pour nous “ce chemin nouveau et vivant” qui passe “à travers le voile, c’est-à-dire par sa chair” (Hébreux 10:20). Par sa mort, l’accès à Dieu est ouvert à tous.",
+   "raison": "",
+   "sources": [
+    "Hébreux 9:7 ; 10:20 ; Matthieu 27:51 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "27:21",
+   "action": "reecrire",
+   "idee": "La lampe allumée devant Dieu annonce la lampe qui honore la présence du Christ dans le tabernacle.",
+   "apres": "La lampe brûle devant le Seigneur du soir au matin, sans s’éteindre. L’Église garde ce signe : le droit canonique demande qu’une lampe spéciale brille en permanence devant le tabernacle où l’on conserve l’Eucharistie, pour indiquer et honorer la présence du Christ (code de droit canonique, canon 940). Sa flamme rappelle que le Seigneur est là, et elle invite à l’adoration.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html (canon 940)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "28:1",
+   "action": "reecrire",
+   "idee": "Nul ne s’attribue le sacerdoce : il faut y être appelé par Dieu.",
+   "apres": "Aaron ne se choisit pas : Dieu dit à Moïse de le faire approcher. La lettre aux Hébreux en tire une règle : “Nul ne s’attribue à soi-même cet honneur ; on y est appelé par Dieu, comme le fut Aaron” (Hébreux 5:4). Le Catéchisme l’applique au sacrement de l’ordre : personne n’a droit à le recevoir, nul ne s’arroge cette charge, il faut y être appelé par Dieu (n° 1578).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1578.htm",
+    "Hébreux 5:4 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "28:29",
+   "action": "reecrire",
+   "idee": "Le prêtre porte son peuple devant Dieu ; le Christ intercède pour nous sans cesse.",
+   "apres": "Aaron entre devant Dieu avec les noms des douze tribus gravés sur le pectoral, “sur son cœur” : le prêtre porte son peuple dans sa prière. Le Christ accomplit cette figure : il “est toujours vivant pour intercéder en leur faveur” (Hébreux 7:25). Le Catéchisme le montre exerçant pour toujours son sacerdoce au ciel, grand prêtre des biens à venir (n° 662).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/662.htm",
+    "Hébreux 7:25 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "29:7",
+   "action": "reecrire",
+   "idee": "L’onction consacre pour une mission ; Jésus est le Christ, l’Oint par excellence.",
+   "apres": "L’onction d’huile consacre Aaron pour le service de Dieu. Le mot Messie vient de l’hébreu « oint », et le grec le traduit par *Christos*. Le Catéchisme explique qu’en Israël on oignait ceux que Dieu consacrait pour une mission, rois, prêtres et parfois prophètes, et que Jésus accomplit en lui ces trois fonctions (n° 436). L’Église garde l’onction du saint chrême, signe de consécration, à la confirmation et à l’ordination (n° 1294).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/436.htm",
+    "https://www.scborromeo.org/ccc/para/1294.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "29:38",
+   "action": "reecrire",
+   "idee": "L’Église consacre le jour à Dieu par la prière du matin et du soir.",
+   "apres": "Chaque jour, un agneau le matin et un autre au crépuscule (Exode 29:39) : la journée d’Israël s’ouvre et se ferme sur l’offrande. L’Église a gardé ce rythme dans la Liturgie des Heures : le concile Vatican II fait des laudes, prière du matin, et des vêpres, prière du soir, les deux pivots de l’office quotidien, à tenir pour ses heures principales (Sacrosanctum Concilium, n° 89).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html (n° 89)",
+    "Exode 29:39 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "30:7",
+   "action": "reecrire",
+   "idee": "L’encens figure la prière qui monte vers Dieu.",
+   "apres": "Chaque matin et chaque soir, l’encens monte devant le voile (Exode 30:8). Le psalmiste en fait l’image de sa prière : “Que ma prière monte devant toi comme l’encens” (Psaumes 141:2). L’Apocalypse montre au ciel la même offrande : “la fumée des parfums monta, avec les prières des saints, de la main de l’ange, devant Dieu” (Apocalypse 8:4). L’encens de la liturgie garde ce sens.",
+   "raison": "",
+   "sources": [
+    "Exode 30:8 ; Psaumes 141:2 ; Apocalypse 8:4 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "30:20",
+   "action": "reecrire",
+   "idee": "On ne s’approche pas du Dieu saint sans être purifié.",
+   "apres": "Les prêtres se lavent avant d’approcher l’autel “afin de ne pas mourir” : on ne s’approche pas du Dieu saint sans être purifié. À la messe, après avoir préparé les offrandes, le prêtre se lave les mains en demandant à Dieu, avec les mots du psaume, de laver sa faute et de le purifier de son péché (Psaumes 51:4). Pour la communion, l’Église demande à celui qui a conscience d’un péché grave de recevoir d’abord le sacrement de la réconciliation (Catéchisme, n° 1385).",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lavabo (prière du lavabo, psaume 51)",
+    "https://www.scborromeo.org/ccc/para/1385.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "31:3",
+   "action": "reecrire",
+   "idee": "Le talent de l’artiste est un don de l’Esprit au service de la louange de Dieu.",
+   "apres": "Beçaléel est “rempli de l’Esprit de Dieu” pour travailler l’or, la pierre et le bois du sanctuaire : le talent de l’artisan est un don de l’Esprit. Le concile Vatican II compte les beaux-arts, et surtout l’art religieux, parmi les plus nobles activités de l’esprit humain (Sacrosanctum Concilium, n° 122). Le Catéchisme ajoute que l’art sacré est vrai et beau quand sa forme répond à sa vocation propre : évoquer et glorifier le mystère de Dieu (n° 2502).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html (n° 122)",
+    "https://www.scborromeo.org/ccc/para/2502.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "31:18",
+   "action": "reecrire",
+   "idee": "Le doigt de Dieu qui écrit la Loi est l’Esprit Saint, qui l’écrit désormais dans les cœurs.",
+   "apres": "Les tables sont “écrites du doigt de Dieu”. L’hymne *Veni Creator* appelle l’Esprit Saint le doigt de la droite du Père. Paul oppose les deux écritures : la lettre du Christ est “écrite non avec de l’encre, mais avec l’Esprit du Dieu vivant, non sur des tables de pierre, mais sur ces tables de chair que sont les cœurs” (2 Corinthiens 3:3). Le Catéchisme réunit ces passages pour faire du doigt un symbole de l’Esprit Saint (n° 700).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/700.htm",
+    "2 Corinthiens 3:3 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "32:4",
+   "action": "reecrire",
+   "idee": "L’idolâtrie consiste à diviniser ce qui n’est pas Dieu, et elle reste une tentation de la foi.",
+   "apres": "Le peuple appelle le veau d’or “tes dieux, Israël, qui t’ont fait monter du pays d’Égypte”, et Aaron annonce pour le lendemain une “fête pour le Seigneur” (Exode 32:5) : on croit encore honorer le vrai Dieu en adorant ce qu’on a façonné. Le Catéchisme dit que l’idolâtrie ne concerne pas seulement les faux cultes païens : elle reste une tentation constante de la foi, et elle consiste à diviniser ce qui n’est pas Dieu (n° 2113).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2113.htm",
+    "Exode 32:5 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "32:11",
+   "action": "reecrire",
+   "idee": "L’intercession s’appuie sur l’amour et la fidélité de Dieu pour le peuple qu’il s’est acquis.",
+   "apres": "Dieu vient de dire à Moïse : “ton peuple, celui que tu as fait monter du pays d’Égypte” (Exode 32:7). Moïse lui renvoie le mot : c’est “ton peuple, que tu as fait sortir du pays d’Égypte”. Il rappelle à Dieu sa propre œuvre. Le Catéchisme voit en Moïse le modèle de l’intercession : il ne prie pas pour lui, mais pour le peuple que Dieu s’est acquis, et ses arguments en appellent à l’amour de Dieu, à sa fidélité et à la gloire de son nom (n° 2577).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2577.htm",
+    "Exode 32:7 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "32:14",
+   "action": "reecrire",
+   "idee": "Dieu ne change pas : le « repentir » de Dieu dit sa miséricorde qui répond à la prière.",
+   "apres": "Le verbe hébreu *naḥam*, « se raviser », parle de Dieu à la manière des hommes. Ailleurs l’Écriture affirme que Dieu “n’est pas un homme, pour se repentir” (1 Samuel 15:29), avec le même verbe. L’Église confesse Dieu immuable (Catéchisme, n° 202). Le changement est du côté de l’homme : la prière de Moïse obtient ce que Dieu voulait donner, et le langage du récit dit sa miséricorde qui répond à cette prière.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/32-14.htm",
+    "https://biblehub.com/text/1_samuel/15-29.htm",
+    "https://www.scborromeo.org/ccc/para/202.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "32:32",
+   "action": "reecrire",
+   "idee": "Celui qui intercède se tient avec ceux pour qui il prie, jusqu’à lier son sort au leur.",
+   "apres": "Moïse lie son sort à celui du peuple coupable : que Dieu pardonne, ou qu’il l’efface “du livre que tu as écrit”. Ce livre est celui des vivants, que le Nouveau Testament appelle “le livre de vie” (Philippiens 4:3 ; Apocalypse 3:5). Paul aura le même amour : “je souhaiterais être moi-même maudit, séparé du Christ, pour mes frères” (Romains 9:3). Celui qui intercède se tient avec ceux pour qui il prie, et le Christ ira jusqu’à prendre sur lui leur péché (2 Corinthiens 5:21).",
+   "raison": "",
+   "sources": [
+    "Philippiens 4:3 ; Apocalypse 3:5 ; Romains 9:3 ; 2 Corinthiens 5:21 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "33:11",
+   "action": "reecrire",
+   "idee": "La prière est un échange d’amitié avec Dieu.",
+   "apres": "“Face à face, comme un homme parle avec son ami” : la prière de Moïse est une conversation. Le Catéchisme y voit le caractère propre de la prière contemplative (n° 2576). Il cite sainte Thérèse d’Avila, pour qui l’oraison n’est rien d’autre qu’un échange intime d’amitié, où l’on s’entretient souvent seul à seul avec ce Dieu dont on se sait aimé (n° 2709). Jésus ouvre cette amitié à ses disciples : “je vous appelle mes amis” (Jean 15:15).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2576.htm",
+    "https://www.scborromeo.org/ccc/para/2709.htm",
+    "Jean 15:15 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "33:20",
+   "action": "reecrire",
+   "idee": "Ce que nul ne peut voir sur la terre, les élus le verront face à face : la vision de Dieu au ciel.",
+   "apres": "Personne ne peut voir la face de Dieu et rester en vie : sur la terre, Dieu dépasse tout regard. La foi espère pourtant cette vision : “nous le verrons tel qu’il est” (1 Jean 3:2). Le Catéchisme enseigne que ceux qui meurent dans la grâce de Dieu et sont parfaitement purifiés voient Dieu face à face (n° 1023) ; l’Église appelle cette contemplation la vision béatifique (n° 1028).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/1023.htm",
+    "1 Jean 3:2 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "34:6",
+   "action": "reecrire",
+   "idee": "Dieu révèle son nom comme miséricorde et fidélité, au moment même où son peuple l’a trahi.",
+   "apres": "Après le veau d’or, Dieu proclame lui-même son nom : “plein de tendresse et de bienveillance, lent à la colère, riche en amour et en fidélité”. En hébreu, *ḥesed* et *’emet*, l’amour fidèle et la vérité. Le Catéchisme voit dans ces mots le cœur de la révélation du Nom : Dieu se fait connaître miséricordieux au moment où son peuple vient de le trahir (n° 210-211). Jean dira du Verbe fait chair qu’il est “plein de grâce et de vérité” (Jean 1:14).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/34-6.htm",
+    "https://www.scborromeo.org/ccc/para/210.htm",
+    "https://www.scborromeo.org/ccc/para/211.htm",
+    "Jean 1:14 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "34:28",
+   "action": "reecrire",
+   "idee": "Le jeûne de quarante jours, repris par Jésus, unit l’Église chaque année à son mystère dans le Carême.",
+   "apres": "Quarante jours et quarante nuits sans pain ni eau : Moïse vit de la présence de Dieu. Jésus jeûne à son tour “quarante jours et quarante nuits” au désert (Matthieu 4:2). Le Catéchisme explique que par les quarante jours du Carême, l’Église s’unit chaque année au mystère de Jésus au désert (n° 540). Le jeûne apprend que l’homme vit de Dieu avant de vivre de pain (Deutéronome 8:3).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/540.htm",
+    "Matthieu 4:2 ; Deutéronome 8:3 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "34:29",
+   "action": "reecrire",
+   "idee": "Celui qui contemple Dieu est transformé à son image.",
+   "apres": "Le visage de Moïse rayonne d’avoir parlé avec Dieu, et il ne le sait pas. Paul en fait la vocation de tout baptisé : “nous tous qui, le visage découvert, réfléchissons comme en un miroir la gloire du Seigneur, nous sommes transformés en cette même image, de gloire en gloire” (2 Corinthiens 3:18). La lumière qui passait sur le visage de Moïse, l’Esprit la met dans le cœur du croyant, qui se laisse transformer à mesure qu’il contemple.",
+   "raison": "",
+   "sources": [
+    "2 Corinthiens 3:18 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "34:33",
+   "action": "reecrire",
+   "idee": "L’Ancien Testament se lit à la lumière du Christ, qui en lève le voile.",
+   "apres": "Moïse voile son visage devant le peuple. Paul y voit le voile qui couvre encore le sens de l’ancienne Alliance : “c’est dans le Christ qu’il disparaît” (2 Corinthiens 3:14). Le concile Vatican II reprend la formule de saint Augustin : le Nouveau Testament est caché dans l’Ancien, et l’Ancien est dévoilé dans le Nouveau (Dei Verbum, n° 16). Le Catéchisme en tire que les chrétiens lisent l’Ancien Testament à la lumière du Christ mort et ressuscité (n° 129).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (n° 16)",
+    "https://www.scborromeo.org/ccc/para/129.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "35:29",
+   "action": "reecrire",
+   "idee": "Dieu aime le don libre et joyeux.",
+   "apres": "L’offrande est “volontaire”, en hébreu *nedabah*, le don que le cœur pousse à faire. Paul le dit aux Corinthiens : “Que chacun donne selon ce qu’il a décidé dans son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie” (2 Corinthiens 9:7). Le Catéchisme rappelle que les fidèles ont le devoir de subvenir aux besoins matériels de l’Église, chacun selon ses possibilités (n° 2043).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/exodus/35-29.htm",
+    "https://www.scborromeo.org/ccc/para/2043.htm",
+    "2 Corinthiens 9:7 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "37:9",
+   "action": "reecrire",
+   "idee": "Dieu lui-même a commandé des images qui conduisent au salut.",
+   "apres": "Les chérubins d’or couvrent de leurs ailes le propitiatoire, le couvercle de l’arche. La Loi qui interdit les idoles commande donc elle-même des images. Le Catéchisme cite ces chérubins : dès l’Ancien Testament, Dieu a ordonné ou permis des images qui conduiraient symboliquement au salut par le Verbe incarné (n° 2130). Une image tournée vers Dieu sert la foi ; l’idole prend sa place.",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/2130.htm"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "39:43",
+   "action": "reecrire",
+   "idee": "La Demeure de Dieu achève la création, faite en vue du culte et de l’adoration.",
+   "apres": "“Moïse vit tout l’ouvrage”, puis il bénit : le récit reprend les mots de la création, où “Dieu vit tout ce qu’il avait fait”, acheva son œuvre et bénit le septième jour (Genèse 1:31 ; 2:2-3). La Demeure de Dieu parmi son peuple achève ce que la création commençait. Le Catéchisme enseigne que la création a été faite en vue du sabbat, et donc du culte et de l’adoration de Dieu (n° 347).",
+   "raison": "",
+   "sources": [
+    "https://www.scborromeo.org/ccc/para/347.htm",
+    "Genèse 1:31 ; 2:2-3 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "exode",
+   "ref": "40:34",
+   "action": "reecrire",
+   "idee": "La nuée qui couvre la Demeure annonce l’Esprit qui couvre Marie de son ombre à l’Incarnation.",
+   "apres": "La nuée couvre la tente, et la gloire du Seigneur remplit la Demeure. Pour dire que la nuée couvrait la tente de son ombre, la Bible grecque emploie le verbe *episkiazō* (Exode 40:35), celui que l’ange emploie à l’Annonciation : “la puissance du Très-Haut te couvrira de son ombre” (Luc 1:35). Le Catéchisme voit dans la nuée une figure de l’Esprit Saint, qui couvre la Vierge Marie de son ombre pour qu’elle conçoive Jésus (n° 697). Marie devient la Demeure où Dieu habite.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1982.htm",
+    "https://www.scborromeo.org/ccc/para/697.htm",
+    "Luc 1:35 (Chérubin)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1076 @@
+{
+ "unite": 7,
+ "decisions": [
+  {
+   "livre": "juges",
+   "ref": "1:1",
+   "action": "supprimer",
+   "idee": "Consulter Dieu avant d’agir.",
+   "apres": "",
+   "raison": "Idée générale de discernement, valable sous des dizaines de versets ; le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "Les sources d’en haut et d’en bas figurent, selon saint Grégoire le Grand, les deux componctions : les larmes de la crainte et celles de l’amour.",
+   "apres": "Saint Grégoire le Grand lit dans la demande d’Aksa la prière de l’âme qui désire la componction, c’est-à-dire la douleur du cœur touché par Dieu. Il en distingue deux sortes (Dialogues, III, 34). L’âme reçoit la source d’en bas quand elle pleure ses péchés par crainte de l’enfer, et la source d’en haut quand elle pleure par désir du ciel. La seconde, née de l’amour, est pour lui la plus haute.",
+   "raison": "",
+   "sources": [
+    "https://tertullian.org/fathers/gregory_03_dialogues_book3.htm"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "1:28",
+   "action": "supprimer",
+   "idee": "Le péché toléré finit par s’installer.",
+   "apres": "",
+   "raison": "Lecture morale générale du combat spirituel ; l’appui sur Origène n’a pas pu être vérifié à la source. L’infidélité d’Israël et la réponse de Dieu sont portées par 2:1.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "2:1",
+   "action": "reecrire",
+   "idee": "Dieu reste fidèle à son Alliance même quand son peuple la rompt.",
+   "apres": "L’Ange parle comme Dieu lui-même : “Je vous ai fait sortir d’Égypte”. Il rappelle la promesse : “Jamais je ne romprai mon Alliance avec vous”. Le verset suivant dit qui l’a rompue : “vous ne m’avez pas écouté” (Juges 2:2). Le châtiment viendra, et l’Alliance tient pourtant du côté de Dieu. Paul le redit d’Israël : “les dons de Dieu et son appel sont irrévocables” (Romains 11:29).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "2:4",
+   "action": "supprimer",
+   "idee": "Les larmes ne suffisent pas à la conversion.",
+   "apres": "",
+   "raison": "Idée générale de conversion, mieux portée par 1 Samuel 7:3 (mot hébreu *shuv*, Catéchisme n° 1431).",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "La foi se transmet par le récit des œuvres de Dieu, confié d’abord aux parents.",
+   "apres": "Cette génération ne connaît pas le Seigneur, “ni ce qu’il avait fait pour Israël” : on connaît Dieu par ses œuvres, et quelqu’un doit les raconter. Le psaume en fait une tâche des pères : “nous dirons les titres de gloire du Seigneur, sa puissance et les merveilles qu’il a faites” (Psaumes 78:4). Le Catéchisme confie ce récit d’abord aux parents, qui ont reçu « la responsabilité et le privilège d’évangéliser leurs enfants » (n° 2225).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "2:12",
+   "action": "supprimer",
+   "idee": "L’idolâtrie, tentation constante.",
+   "apres": "",
+   "raison": "L’idolâtrie est reprise sous 2:17 (image de l’adultère, Catéchisme n° 2380) et sous 1 Samuel 5:3 (Catéchisme n° 2113) ; la note était générale.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "L’idolâtrie est un adultère : elle trahit l’Alliance, vécue comme des noces entre Dieu et son peuple.",
+   "apres": "Le verbe “se prostituaient” traduit l’hébreu *zanah*, qui se dit de la femme infidèle. L’Écriture voit l’Alliance comme des noces entre Dieu et son peuple, si bien que courir après d’autres dieux revient à tromper un époux. Le Catéchisme le rappelle à propos du mariage : les prophètes « voient dans l’adultère la figure du péché d’idolâtrie » (n° 2380). Le péché d’Israël est la trahison d’un amour.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/2-17.htm",
+    "https://www.vatican.va/archive/FRA0013/__P82.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "Dieu sauve par pitié, en suscitant des sauveurs qui annoncent Jésus, dont le nom veut dire « Dieu sauve ».",
+   "apres": "Le Seigneur suscite un juge parce qu’il est “pris de pitié en les entendant gémir”, sans attendre que le peuple ait changé de conduite. Le livre appelle le premier juge un *moshia*, mot hébreu qui veut dire « celui qui délivre », « sauveur » (Juges 3:9). Ces sauveurs meurent, et le peuple retombe. Jésus porte ce salut dans son nom même, qui « veut dire en hébreu : “Dieu sauve” » (Catéchisme, n° 430).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/3-9.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "3:4",
+   "action": "reecrire",
+   "idee": "Dieu éprouve son peuple pour faire grandir sa fidélité ; il ne tente personne.",
+   "apres": "Le verbe “éprouver” traduit l’hébreu *nasah*, « mettre à l’épreuve ». Dieu n’a pas besoin d’apprendre ce qu’il ignore : l’épreuve fait paraître la fidélité d’Israël, et la fait grandir. Jacques précise que Dieu “ne tente personne” (Jacques 1:13). Le Catéchisme distingue ainsi l’épreuve, nécessaire à la croissance de l’homme intérieur, de la tentation, qui conduit au péché et à la mort (n° 2847).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/3-4.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA6.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "3:10",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint agit déjà dans l’Ancien Testament ; il vient sur les juges pour une mission et reposera sur le Messie.",
+   "apres": "Otniel est le premier juge, et le premier dont le livre dit : “L’Esprit du Seigneur fut sur lui”. L’Esprit agissait donc avant la venue du Christ : jusqu’à elle, enseigne le Catéchisme, la mission conjointe du Fils et de l’Esprit « demeure cachée, mais elle est à l’œuvre » (n° 702). Sur les juges, l’Esprit vient pour un combat. Sur le Messie, annonce Isaïe, il “reposera” (Isaïe 11:2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1W.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "4:4",
+   "action": "supprimer",
+   "idee": "Débora, prophétesse et juge.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi qui lui soit propre ; la note restait générale.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "4:21",
+   "action": "supprimer",
+   "idee": "Lire les récits violents à la lumière du Christ.",
+   "apres": "",
+   "raison": "Note générale sur la lecture des récits violents, valable sous de nombreux versets ; la figure de Jahel est traitée sous 5:24.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "5:3",
+   "action": "supprimer",
+   "idee": "Le chant dans la liturgie.",
+   "apres": "",
+   "raison": "Idée générale (le chant sacré), sans lien propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "5:24",
+   "action": "reecrire",
+   "idee": "La louange « bénie entre les femmes » passe de Jahel et Judith à Marie, par qui Dieu donne la victoire sans violence.",
+   "apres": "Jahel est “bénie entre les femmes” pour avoir abattu le chef qui opprimait Israël. Judith reçoit plus tard la même louange : “tu es bénie du Dieu Très-Haut plus que toutes les femmes de la terre” (Judith 13:18). Élisabeth la reprend pour Marie : “Tu es bénie entre toutes les femmes, et le fruit de tes entrailles est béni” (Luc 1:42). Marie ne tue personne : la victoire de Dieu passe par l’enfant qu’elle porte.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "5:31",
+   "action": "reecrire",
+   "idee": "Les justes resplendiront comme le soleil dans le royaume du Père.",
+   "apres": "Débora demande que “ceux qui t’aiment” soient “comme le soleil quand il se lève dans toute sa force”. Jésus reprend l’image : “les justes resplendiront comme le soleil dans le royaume de leur Père” (Matthieu 13:43). Le souhait du cantique devient une promesse : ceux qui aiment Dieu resplendiront de sa lumière à la fin des temps.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "6:12",
+   "action": "reecrire",
+   "idee": "« Le Seigneur est avec toi » : la présence de Dieu accompagne celui qu’il envoie et fait sa force.",
+   "apres": "L’Ange salue Gédéon avec les mots que Gabriel dira à Marie : “le Seigneur est avec toi” (Luc 1:28). Cette parole accompagne un envoi : Dieu promet sa présence à celui qu’il appelle, et il la redit à Gédéon : “Je serai avec toi” (Juges 6:16). Gédéon bat son blé en cachette pour le soustraire à Madian (Juges 6:11). Il n’a rien d’un “vaillant guerrier”, et il le devient parce que Dieu est avec lui.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "6:14",
+   "action": "reecrire",
+   "idee": "Celui que Dieu envoie reçoit de lui la force d’accomplir sa mission (grâces d’état).",
+   "apres": "Dieu envoie Gédéon “avec la force qui est la tienne”, puis il ajoute : “N’est-ce pas moi qui t’envoie ?” La force de l’envoyé lui vient de celui qui l’envoie. L’Église parle de grâces d’état : des grâces spéciales qui accompagnent l’exercice des responsabilités de la vie chrétienne et des ministères (Catéchisme, n° 2004). Celui que Dieu charge d’une mission reçoit de lui de quoi l’accomplir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "6:15",
+   "action": "supprimer",
+   "idee": "Dieu choisit les petits.",
+   "apres": "",
+   "raison": "L’idée (Dieu choisit les faibles pour que la gloire lui revienne) est mieux portée par 7:2 ; la note de 6:14 dit déjà d’où vient la force de l’envoyé.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "6:23",
+   "action": "supprimer",
+   "idee": "Dieu rassure Gédéon.",
+   "apres": "",
+   "raison": "Le don de la paix est repris sous 6:24, où Gédéon nomme l’autel d’après cette parole ; l’appui sur la constitution Benedictus Deus était étranger au verset.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "6:24",
+   "action": "reecrire",
+   "idee": "La paix est un don de Dieu, et c’est Dieu lui-même : le Christ est notre paix.",
+   "apres": "Gédéon nomme l’autel d’après la parole qu’il vient d’entendre. Il avait cru mourir pour avoir vu l’Ange face à face (Juges 6:22), et Dieu lui a dit, en hébreu, *shalom*, « paix » (Juges 6:23). L’autel s’appelle *YHWH shalom*, « le Seigneur est paix » : la paix est Dieu lui-même qui se donne. Paul le dit du Christ : “c’est lui qui est notre paix” (Éphésiens 2:14).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/6-24.htm",
+    "https://biblehub.com/interlinear/judges/6-23.htm"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "6:25",
+   "action": "reecrire",
+   "idee": "Le combat contre le mal commence par la rupture avec l’idole de sa propre maison, comme le baptême commence par la renonciation à Satan.",
+   "apres": "Avant de combattre Madian, Gédéon doit renverser l’autel de Baal qui appartient à son propre père. La lutte contre l’ennemi commence par la rupture avec l’idole de la maison. L’Église garde cet ordre au baptême : avant de professer la foi, le candidat « renonce explicitement à Satan » (Catéchisme, n° 1237), car le baptême signifie la libération du péché et de celui qui y pousse.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "6:34",
+   "action": "reecrire",
+   "idee": "L’Esprit « revêt » l’homme pour agir par lui, comme il revêtira les apôtres de la puissance d’en haut.",
+   "apres": "Le texte hébreu dit que l’Esprit du Seigneur “revêtit” Gédéon : le verbe *labash* est celui du vêtement qu’on enfile. L’Esprit enveloppe l’homme et agit à travers lui, et c’est ainsi que Gédéon ose sonner du cor. Jésus promet la même chose aux apôtres, avec la même image : “demeurez dans la ville jusqu’à ce que vous soyez revêtus de la puissance d’en haut” (Luc 24:49). La promesse s’accomplit à la Pentecôte.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/6-34.htm",
+    "https://biblehub.com/interlinear/luke/24-49.htm"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "6:37",
+   "action": "supprimer",
+   "idee": "Demander un signe à Dieu.",
+   "apres": "",
+   "raison": "La note mettait en garde contre l’exigence de signes, idée générale ; le sens donné par l’Église au signe de la toison est porté par 6:38.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "6:38",
+   "action": "reecrire",
+   "idee": "La rosée sur la seule toison figure la parole de Dieu donnée d’abord à Israël, puis à toutes les nations (saint Ambroise).",
+   "apres": "Saint Ambroise, au IVe siècle, lit le double signe de la toison comme une prophétie (Sur le Saint-Esprit, I, introduction). La rosée figure la parole de Dieu, qui descend comme elle. Elle tombe d’abord sur la seule toison : la foi est donnée au peuple d’Israël. Au second signe, tout le sol en est couvert (Juges 6:40) : la foi s’étend aux nations. Paul dit de l’Évangile qu’il sauve tout croyant, “du Juif d’abord, puis du Grec” (Romains 1:16).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/34021.htm"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "7:2",
+   "action": "reecrire",
+   "idee": "Le salut vient de Dieu seul : personne ne peut mériter la grâce première, et la gloire revient à Dieu.",
+   "apres": "Dieu renvoie la plus grande partie de l’armée pour qu’Israël ne puisse pas dire : “C’est ma propre main qui m’a sauvé.” Le salut vient de Dieu. L’Église l’enseigne de la grâce : l’initiative appartient à Dieu, et personne ne peut mériter la grâce première, celle qui commence la conversion, le pardon et la justification (Catéchisme, n° 2010). Paul en tire la règle : “celui qui se glorifie se glorifie dans le Seigneur” (1 Corinthiens 1:31).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "7:15",
+   "action": "supprimer",
+   "idee": "L’adoration.",
+   "apres": "",
+   "raison": "Idée générale (l’adoration, Catéchisme n° 2096), sans détail propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "7:20",
+   "action": "reecrire",
+   "idee": "La lumière de Dieu passe par des vases fragiles : la faiblesse de l’homme montre que la force vient de Dieu.",
+   "apres": "La lumière des torches était cachée dans des cruches vides (Juges 7:16), et elle paraît quand on les brise. Paul emploie une image proche pour l’apôtre : “ce trésor, nous le portons dans des vases d’argile, pour que la puissance extraordinaire soit celle de Dieu et ne vienne pas de nous” (2 Corinthiens 4:7). La lumière du Christ passe par des hommes fragiles, et leur faiblesse montre d’où vient la victoire.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "8:23",
+   "action": "supprimer",
+   "idee": "Le Seigneur seul est roi.",
+   "apres": "",
+   "raison": "La royauté de Dieu est reprise sous 1 Samuel 8:7, où Dieu la dit lui-même et où la promesse du Messie roi l’accomplit.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "8:27",
+   "action": "reecrire",
+   "idee": "L’adoration est due à Dieu seul ; un objet de culte qui la reçoit devient un piège.",
+   "apres": "Gédéon vient de dire que le Seigneur seul régnera, et il fabrique avec l’or du butin un éphod, un objet de culte. Cet objet devient “un piège”, en hébreu *moqesh*, l’appât du chasseur, car tout Israël lui rend ce qui revient à Dieu. L’Église fait la distinction : l’honneur rendu aux saintes images est une « vénération respectueuse », non une adoration « qui ne convient qu’à Dieu seul » (Catéchisme, n° 2132).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/8-27.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7A.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "9:15",
+   "action": "supprimer",
+   "idee": "L’autorité comme service.",
+   "apres": "",
+   "raison": "Fable politique sans point de foi propre ; l’autorité comme service est portée par 1 Samuel 8:11.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "9:23",
+   "action": "reecrire",
+   "idee": "Dieu n’est pas la cause du mal moral : l’Écriture lui attribue ce qu’il permet, et il juge en laissant le mal retomber sur ses auteurs.",
+   "apres": "Le récit attribue à Dieu le “mauvais esprit” qui divise Abimélek et Sichem. L’Écriture rapporte souvent à Dieu des actions sans nommer les causes secondes (Catéchisme, n° 304) ; elle ne fait pas de lui l’auteur du crime, car Dieu n’est « en aucune façon, ni directement ni indirectement, la cause du mal moral » (n° 311). La discorde naît du meurtre commis ensemble, et “Dieu fit retomber sur Abimélek le mal qu’il avait commis” (Juges 9:56).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "9:54",
+   "action": "supprimer",
+   "idee": "L’orgueil jusqu’à la mort.",
+   "apres": "",
+   "raison": "Leçon morale générale (l’orgueil), sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "10:15",
+   "action": "supprimer",
+   "idee": "La contrition.",
+   "apres": "",
+   "raison": "Note générale sur la contrition ; la conversion d’Israël et la réponse de Dieu sont portées par 10:16.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "10:16",
+   "action": "reecrire",
+   "idee": "Dieu n’est pas indifférent à la souffrance de son peuple : l’Écriture dit sa compassion avec des mots humains.",
+   "apres": "Le texte hébreu dit littéralement que l’âme du Seigneur « devint courte » devant la misère d’Israël. La même tournure dit plus loin que Samson, harcelé par Dalila, est “excédé jusqu’à en mourir” (Juges 16:16). L’Écriture prend ces mots humains pour dire que Dieu ne reste pas indifférent à la souffrance de son peuple. Osée le fait parler de la même façon : “Mon cœur se retourne en moi, toute ma compassion s’émeut” (Osée 11:8).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/10-16.htm",
+    "https://biblehub.com/interlinear/judges/16-16.htm"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "11:31",
+   "action": "reecrire",
+   "idee": "Un vœu ne peut porter que sur un bien : promettre la mort d’un innocent n’est pas un acte de religion.",
+   "apres": "Jephté promet au Seigneur, en holocauste, “le premier qui sortira des portes de ma maison”, sans savoir qui ce sera. L’Église définit le vœu comme une « promesse délibérée et libre faite à Dieu d’un bien possible et meilleur » (Catéchisme, n° 2102), et la mort d’un innocent n’en est pas un. Saint Thomas d’Aquin reprend le jugement de saint Jérôme : Jephté fut insensé en faisant ce vœu, et coupable en l’accomplissant (Somme théologique, IIa-IIae, q. 88, a. 2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM",
+    "https://www.newadvent.org/summa/3088.htm"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "11:39",
+   "action": "supprimer",
+   "idee": "La vie de l’innocent est sacrée.",
+   "apres": "",
+   "raison": "L’enseignement sur le vœu de Jephté et son accomplissement est réuni sous 11:31.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "12:4",
+   "action": "supprimer",
+   "idee": "La colère fratricide.",
+   "apres": "",
+   "raison": "Leçon morale générale (la colère), sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "13:3",
+   "action": "reecrire",
+   "idee": "Les naissances accordées aux femmes stériles préparent la naissance de Jésus d’une mère vierge.",
+   "apres": "L’Ange annonce à une femme stérile : “tu vas concevoir et mettre au monde un fils”. Gabriel dira à Marie presque les mêmes mots : “Voici que tu concevras dans ton sein et enfanteras un fils” (Luc 1:31). Le Catéchisme le note : tout au long de l’Ancienne Alliance, la mission de Marie a été préparée par celle de saintes femmes (n° 489). Cette fois, la mère est vierge, et son fils “sauvera son peuple de ses péchés” (Matthieu 1:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "13:5",
+   "action": "reecrire",
+   "idee": "L’appel de Dieu précède toute réponse : Samson est consacré dès le sein de sa mère, comme Jean-Baptiste.",
+   "apres": "*Nazir*, en hébreu, veut dire « consacré », « mis à part ». D’ordinaire, on devient nazir par un vœu et pour un temps (Nombres 6:2) ; Samson l’est “dès le sein de sa mère”, sans l’avoir choisi. Dieu appelle avant toute réponse. Luc dit la même chose de Jean-Baptiste : “Il ne boira ni vin ni boisson forte, et il sera rempli de l’Esprit Saint dès le sein de sa mère” (Luc 1:15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/13-5.htm"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "13:18",
+   "action": "reecrire",
+   "idee": "Le nom « Merveilleux » place l’Ange du côté de Dieu : avant l’Incarnation, c’est déjà le Fils qui vient à la rencontre des hommes.",
+   "apres": "“Merveilleux” traduit l’hébreu *pil’i*, « qui dépasse l’entendement » : l’Ange porte un nom qui le place du côté de Dieu. Isaïe donne un nom de la même racine à l’enfant promis, le Messie : “Conseiller merveilleux, Dieu fort” (Isaïe 9:5). Saint Justin, au IIe siècle, reconnaît dans l’Ange des apparitions de l’Ancien Testament le Fils de Dieu, que l’Écriture appelle aussi Ange, Dieu et Seigneur (Dialogue avec Tryphon, 61). Avant de prendre chair, c’est déjà lui qui venait à la rencontre des hommes.",
+   "raison": "",
+   "sources": [
+    "note définitive (fixes.json)"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "13:23",
+   "action": "reecrire",
+   "idee": "L’espérance s’appuie sur ce que Dieu a déjà donné : celui qui a tant donné ne veut pas notre perte.",
+   "apres": "La femme de Manué tire des dons reçus une certitude sur Dieu : celui qui a accepté leur offrande et leur a annoncé un fils ne veut pas leur mort. Paul raisonne de la même façon, du plus grand don à tous les autres : “Lui qui n’a pas épargné son propre Fils, mais l’a livré pour nous tous, comment ne nous donnera-t-il pas tout, avec lui ?” (Romains 8:32). L’espérance chrétienne s’appuie sur ce que Dieu a déjà donné.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "14:4",
+   "action": "reecrire",
+   "idee": "La Providence conduit l’histoire même à travers des choix humains discutables, et tire le bien du mal sans l’approuver.",
+   "apres": "Les parents de Samson ignorent que son choix d’une Philistine sert le dessein de Dieu. Le Seigneur conduit l’histoire même à travers des décisions humaines discutables, sans les approuver. Le Catéchisme rappelle la parole de Joseph à ses frères : “Le mal que vous aviez projeté de me faire, le dessein de Dieu l’a tourné en bien” (Genèse 50:20). Du plus grand mal, la mort du Fils, Dieu a tiré « le plus grand des biens » (n° 312).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "14:14",
+   "action": "reecrire",
+   "idee": "L’énigme de Samson figure, selon saint Ambroise, les nations païennes devenues le peuple du Christ, mystère compris après la Passion.",
+   "apres": "Saint Ambroise lit l’énigme de Samson comme un mystère (Sur le Saint-Esprit, II, introduction). Le lion figure les nations païennes, autrefois sauvages. Le miel trouvé dans sa carcasse (Juges 14:8) figure la foi qu’elles ont reçue en devenant le peuple du Christ. Selon lui, l’énigme ne pouvait se comprendre qu’après la Passion, par la foi de l’Église, comme les apôtres eux-mêmes ne comprenaient pas avant que Jésus soit glorifié.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/34022.htm"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "15:19",
+   "action": "reecrire",
+   "idee": "Dieu entend la prière de demande pour les besoins les plus concrets.",
+   "apres": "Épuisé, Samson a crié vers Dieu : “faut-il que je meure de soif et que je tombe entre les mains de ces incirconcis ?” (Juges 15:18). Dieu répond en fendant le rocher, et la source garde la mémoire de cette prière : En-Hakkoré, en hébreu *Ên haqqoré*, veut dire « la source de celui qui appelle ». Toute nécessité peut devenir objet de demande, rappelle le Catéchisme (n° 2633). L’homme qui vient d’abattre mille ennemis présente à Dieu sa soif, et Dieu l’entend.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/judges/15-19.htm",
+    "https://www.vatican.va/archive/FRA0013/__P92.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "16:3",
+   "action": "supprimer",
+   "idee": "Samson emportant les portes de Gaza, figure de la Résurrection.",
+   "apres": "",
+   "raison": "Le seul appui de la note (une homélie de saint Grégoire le Grand) n’a pas pu être vérifié à la source ; sans lui, le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "16:20",
+   "action": "reecrire",
+   "idee": "La grâce échappe à notre expérience : on peut la perdre par le péché grave sans s’en apercevoir.",
+   "apres": "Samson se lève sûr de lui : “Il ne savait pas que le Seigneur s’était retiré de lui.” Il en va de même de la grâce : « étant d’ordre surnaturel, la grâce échappe à notre expérience et ne peut être connue que par la foi » (Catéchisme, n° 2005). On ne la mesure pas à ce qu’on ressent. Le péché mortel la fait perdre, car il entraîne « la privation de la grâce sanctifiante » (n° 1861), même quand celui qui pèche se croit encore fort.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "16:28",
+   "action": "reecrire",
+   "idee": "Dieu entend le pécheur qui, au bout de ses forces, se tourne de nouveau vers lui.",
+   "apres": "Aveugle et captif, Samson revient à la prière : “souviens-toi de moi, je t’en prie !” Sa demande mêle encore la vengeance à la foi, et Dieu l’exauce pourtant. La lettre aux Hébreux compte Samson parmi les témoins de la foi (Hébreux 11:32), ceux qui ont “retrouvé la force dans la faiblesse” (Hébreux 11:34). Dieu entend le pécheur qui, au bout de ses forces, se tourne de nouveau vers lui.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "16:30",
+   "action": "reecrire",
+   "idee": "La vie appartient à Dieu : se donner la mort est un péché, et saint Augustin n’excuse Samson que par un ordre secret de l’Esprit.",
+   "apres": "Samson meurt en faisant tomber le temple sur les Philistins. Pour saint Augustin, se donner la mort est un péché, et il n’excuse Samson que d’une manière : l’Esprit qui accomplissait des miracles par lui le lui avait commandé en secret (La Cité de Dieu, I, 21). L’Église garde cette règle : « Nous sommes les intendants et non les propriétaires de la vie que Dieu nous a confiée » (Catéchisme, n° 2280).",
+   "raison": "",
+   "sources": [
+    "https://logoslibrary.org/augustine/city/0121.html",
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "17:6",
+   "action": "supprimer",
+   "idee": "Chacun faisait ce qui lui semblait bon.",
+   "apres": "",
+   "raison": "Le même refrain clôt le livre en 21:25 ; la note est réunie là.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "17:13",
+   "action": "supprimer",
+   "idee": "La superstition.",
+   "apres": "",
+   "raison": "La superstition (Catéchisme n° 2111) est portée par 1 Samuel 4:3, où l’arche est traitée comme un porte-bonheur.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "18:27",
+   "action": "supprimer",
+   "idee": "La violence contre un peuple paisible.",
+   "apres": "",
+   "raison": "Leçon morale générale, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "19:20",
+   "action": "supprimer",
+   "idee": "L’hospitalité.",
+   "apres": "",
+   "raison": "Idée générale (œuvres de miséricorde), valable sous de nombreux versets.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "19:25",
+   "action": "supprimer",
+   "idee": "Le viol, atteinte à la dignité.",
+   "apres": "",
+   "raison": "Leçon morale générale ; le verset rapporte un crime sans porter de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "19:30",
+   "action": "supprimer",
+   "idee": "La responsabilité dans le péché d’autrui.",
+   "apres": "",
+   "raison": "L’idée (Catéchisme n° 1868) est mieux portée par 1 Samuel 3:13, où Éli est jugé pour n’avoir pas repris ses fils.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "20:23",
+   "action": "supprimer",
+   "idee": "Les voies obscures de la Providence.",
+   "apres": "",
+   "raison": "Idée générale ; l’épisode trouve son sens sous 20:26, où le peuple se tourne vers Dieu par la pénitence avant la victoire.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "20:26",
+   "action": "reecrire",
+   "idee": "Le jeûne et les pleurs devant le Seigneur font de la prière une pénitence.",
+   "apres": "Deux fois battus alors qu’ils avaient consulté Dieu, les Israélites changent d’attitude : tout le peuple monte à Béthel, pleure, jeûne jusqu’au soir et offre des sacrifices “devant le Seigneur”. Leur demande devient pénitence. Le jeûne est l’une des trois formes de pénitence sur lesquelles insistent l’Écriture et les Pères, avec la prière et l’aumône (Catéchisme, n° 1434). C’est après ce jour que Dieu promet : “demain je les livrerai entre tes mains” (Juges 20:28).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "21:11",
+   "action": "supprimer",
+   "idee": "La fin ne justifie pas les moyens.",
+   "apres": "",
+   "raison": "Leçon morale générale, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "juges",
+   "ref": "21:21",
+   "action": "reecrire",
+   "idee": "C’est le consentement libre des époux qui fait le mariage : un enlèvement ne fait pas une épouse.",
+   "apres": "Liés par leur serment (Juges 21:1), les anciens conseillent aux Benjaminites d’enlever des jeunes filles de Silo. Le récit rapporte l’expédient sans l’approuver. Pour l’Église, c’est le consentement des époux qui fait le mariage : « Si le consentement manque, il n’y a pas de mariage » (Catéchisme, n° 1626). Il doit être libre de violence ou de crainte grave (n° 1628), et une jeune fille enlevée n’a rien consenti.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4X.HTM"
+   ]
+  },
+  {
+   "livre": "juges",
+   "ref": "21:25",
+   "action": "reecrire",
+   "idee": "Le jugement de chacun doit être éclairé par la Parole de Dieu : la conscience se forme.",
+   "apres": "Le livre se ferme sur le refrain du chapitre 17 : “chacun faisait ce qui lui semblait bon”. La Loi avait écarté cette conduite : “Vous n’agirez pas comme nous le faisons ici aujourd’hui, chacun selon ce qui lui semble bon” (Deutéronome 12:8). Le jugement de chacun a besoin de lumière. « La conscience doit être informée et le jugement moral éclairé », enseigne le Catéchisme (n° 1783), et dans cette formation la Parole de Dieu est « la lumière sur notre route » (n° 1785).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5U.HTM"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "Dieu « visite » son peuple : il prend l’initiative du salut, ce que Zacharie chante pour la venue du Messie.",
+   "apres": "Noémi apprend que “le Seigneur était intervenu en faveur de son peuple” : l’hébreu dit *paqad*, « visiter », « prendre soin ». La famine cesse parce que Dieu est venu voir son peuple, et c’est ce qui rend possible le retour de Noémi. Zacharie chante la venue du Messie avec la même image : “il a visité son peuple et l’a racheté” (Luc 1:68). Tout retour vers Dieu commence quand il vient le premier.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ruth/1-6.htm"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "Le *ḥesed*, l’amour fidèle de Dieu, passe par la fidélité des hommes.",
+   "apres": "Noémi souhaite à ses belles-filles l’“amour fidèle” du Seigneur, en hébreu *ḥesed* : la bonté qui reste fidèle à un lien. C’est le mot par lequel Dieu se nomme lui-même au Sinaï, “riche en amour et en fidélité” (Exode 34:6). Noémi reconnaît ce même amour chez deux Moabites, envers leurs maris morts et envers elle. Dans tout le livre, la fidélité de Dieu passe par celle des hommes.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ruth/1-8.htm",
+    "https://biblehub.com/interlinear/exodus/34-6.htm"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Recevoir la foi et rejoindre le peuple qui la porte ne font qu’un.",
+   "apres": "Ruth dit “ton peuple” avant “ton Dieu”. Elle a connu le Dieu d’Israël dans la famille de Noémi, et c’est en s’attachant à elle et aux siens qu’elle l’adopte. Le Catéchisme le dit de toute foi : elle est un acte personnel, et pourtant « nul ne peut croire seul, comme nul ne peut vivre seul » (n° 166). Pour Ruth, recevoir la foi et rejoindre le peuple qui la porte ne font qu’un.",
+   "raison": "",
+   "sources": [
+    "note définitive (fixes.json)"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "La plainte adressée à Dieu reste une prière.",
+   "apres": "Noémi accuse le Tout-Puissant de son malheur, et le livre ne lui en fait aucun reproche. Le croyant peut dire à Dieu sa peine telle qu’elle est. Les psaumes de supplication le font, et Jésus en croix prie avec l’un d’eux : “Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ?” (Matthieu 27:46 ; Psaumes 22:2). Une plainte adressée à Dieu reste une prière, et le livre s’achèvera sur la vie rendue à Noémi (Ruth 4:15).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "ruth",
+   "ref": "1:22",
+   "action": "reecrire",
+   "idee": "Bethléem, « maison du pain », reçoit celui qui est le pain de la vie.",
+   "apres": "Bethléem, en hébreu *Bet-leḥem*, veut dire « maison du pain ». Noémi y revient au début de la moisson, quand Dieu a rendu du pain à son peuple (Ruth 1:6), et Ruth y trouvera de quoi vivre. Le nom prend tout son sens quand naît dans cette ville celui qui dira : “Je suis le pain de la vie” (Jean 6:35). Le Christ se donne en nourriture dans l’Eucharistie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ruth/1-22.htm"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "La Providence agit dans ce que les hommes appellent le hasard.",
+   "apres": "Le texte dit que “le hasard voulut”, et l’hébreu emploie ici le mot *miqreh*, « ce qui arrive », « la chance ». Ce hasard conduit Ruth dans le champ d’un parent qui a sur elle le droit de rachat (Ruth 2:20). La foi y reconnaît la Providence, car « la sollicitude de la divine providence est concrète et immédiate, elle prend soin de tout » (Catéchisme, n° 303), jusqu’aux rencontres d’un jour de moisson.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ruth/2-3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "2:4",
+   "action": "supprimer",
+   "idee": "La salutation de Boaz et la salutation liturgique.",
+   "apres": "",
+   "raison": "Le rapprochement avec la salutation de la messe n’a pas pu être vérifié à la source (texte du Missel non accessible) ; sans lui, la note reste générale (le travail vécu devant Dieu).",
+   "sources": []
+  },
+  {
+   "livre": "ruth",
+   "ref": "2:10",
+   "action": "supprimer",
+   "idee": "L’accueil de l’étranger.",
+   "apres": "",
+   "raison": "Idée générale (Catéchisme n° 2241) ; l’étrangère accueillie dans le peuple de Dieu est portée par 1:16 et 4:17.",
+   "sources": []
+  },
+  {
+   "livre": "ruth",
+   "ref": "2:12",
+   "action": "reecrire",
+   "idee": "Dieu exauce par des mains humaines : il donne aux hommes de participer à sa providence.",
+   "apres": "Boaz souhaite à Ruth la récompense du Dieu “sous les ailes de qui tu es venue t’abriter”. Le mot hébreu des ailes, *kanaf*, revient quand Ruth lui demande : “Étends sur ta servante l’aile de ton manteau” (Ruth 3:9). Boaz devient lui-même la réponse de Dieu à sa prière. Le Catéchisme le dit de la Providence : aux hommes, Dieu accorde « de pouvoir participer librement à sa providence » (n° 307).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ruth/2-12.htm",
+    "https://biblehub.com/interlinear/ruth/3-9.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "2:14",
+   "action": "supprimer",
+   "idee": "Nourrir l’affamé.",
+   "apres": "",
+   "raison": "La charité envers le pauvre est reprise sous 2:15, avec la loi du glanage qui est propre au passage.",
+   "sources": []
+  },
+  {
+   "livre": "ruth",
+   "ref": "2:15",
+   "action": "reecrire",
+   "idee": "Donner au pauvre, c’est lui rendre ce qui lui revient : une dette de justice.",
+   "apres": "La Loi demandait de laisser aux pauvres ce qui reste à glaner : “tu les laisseras au pauvre et à l’immigré” (Lévitique 19:10). Boaz va plus loin : “Laissez-la glaner même entre les gerbes, sans lui faire honte.” Ce qu’on donne au pauvre lui revient de droit. Saint Grégoire le Grand, cité par le Catéchisme, dit qu’en donnant aux pauvres le nécessaire, nous leur « rendons ce qui est à eux » (n° 2446).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "2:20",
+   "action": "supprimer",
+   "idee": "La fidélité de Dieu aux vivants et aux morts.",
+   "apres": "",
+   "raison": "La note glissait vers la prière pour les défunts, que le verset ne porte pas ; le *ḥesed* est traité sous 1:8 et le droit de rachat sous 3:9.",
+   "sources": []
+  },
+  {
+   "livre": "ruth",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "Dieu est le *go’el*, le proche parent qui rachète ; en Jésus, il devient vraiment notre proche.",
+   "apres": "Le *go’el*, en hébreu, est le proche parent qui a le droit et le devoir de racheter : relever la terre, le nom et la famille d’un parent tombé dans le malheur. L’Écriture donne ce titre à Dieu lui-même : “ton Rédempteur, c’est le Saint d’Israël” (Isaïe 41:14). En Jésus, Dieu devient vraiment notre proche : il devait “devenir en tout semblable à ses frères” (Hébreux 2:17) pour les racheter.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/ruth/3-9.htm",
+    "https://biblehub.com/interlinear/isaiah/41-14.htm"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "3:14",
+   "action": "supprimer",
+   "idee": "La réputation et la chasteté.",
+   "apres": "",
+   "raison": "Leçon morale générale, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "ruth",
+   "ref": "4:10",
+   "action": "supprimer",
+   "idee": "Le lévirat.",
+   "apres": "",
+   "raison": "Le lévirat et la discussion des sadducéens portent sur d’autres textes (Deutéronome 25, Matthieu 22) ; le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "ruth",
+   "ref": "4:13",
+   "action": "reecrire",
+   "idee": "La vie vient de Dieu : l’enfant est un don, et non un dû.",
+   "apres": "Dans tout le livre, le narrateur ne fait agir le Seigneur directement que deux fois : il donne du pain à son peuple (Ruth 1:6), et ici il donne à Ruth de concevoir. Le reste passe par la fidélité de Ruth, de Noémi et de Boaz. La vie, elle, vient de Dieu, et l’Église le redit de chaque enfant : « L’enfant n’est pas un dû, mais un don » (Catéchisme, n° 2378).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P81.HTM"
+   ]
+  },
+  {
+   "livre": "ruth",
+   "ref": "4:15",
+   "action": "supprimer",
+   "idee": "L’espérance dans le deuil.",
+   "apres": "",
+   "raison": "Idée générale d’espérance ; l’enfant reçu comme don de Dieu est porté par 4:13.",
+   "sources": []
+  },
+  {
+   "livre": "ruth",
+   "ref": "4:17",
+   "action": "reecrire",
+   "idee": "Le Christ, descendant d’une étrangère pauvre, n’a honte de rien de ce qui est à nous et reçoit l’Église comme Boaz a reçu Ruth.",
+   "apres": "Obed est le grand-père de David, et Matthieu nomme Ruth dans la généalogie de Jésus : “Booz engendra Obed, dont la mère était Ruth” (Matthieu 1:5). Saint Jean Chrysostome s’arrête sur cette étrangère pauvre (Homélies sur Matthieu, 3) : le Christ, dit-il, n’a honte de rien de ce qui est à nous. Il reçoit l’Église comme Boaz a reçu Ruth, sans mépriser ni sa pauvreté ni son origine.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/200103.htm"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "La stérilité n’est pas un mal absolu ni une punition ; elle peut s’unir à la Croix, source de toute fécondité spirituelle.",
+   "apres": "Le texte dit que “le Seigneur avait rendue stérile” Anne, et sa rivale s’en sert pour l’humilier (1 Samuel 1:6). Ce n’est pas une punition : Elqana l’aime, et Dieu exaucera sa prière. L’Église rappelle que « la stérilité physique n’est pas un mal absolu » (Catéchisme, n° 2379) : les époux qui la portent peuvent s’associer à la Croix du Seigneur, « source de toute fécondité spirituelle ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P81.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "1:11",
+   "action": "supprimer",
+   "idee": "Anne et le Magnificat.",
+   "apres": "",
+   "raison": "Le rapprochement avec le Magnificat est porté par 2:1 (qui cite ce verset), et le don de l’enfant à Dieu par 1:28.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "La prière silencieuse du cœur, que Dieu entend : Anne, figure de l’Église qui prie (saint Cyprien).",
+   "apres": "Anne prie sans voix, et Éli la croit ivre. Saint Cyprien de Carthage, au IIIe siècle, la donne en modèle dans son commentaire du Notre Père (De l’oraison dominicale, 5). Elle parlait avec son cœur, non avec sa voix, dit-il, parce qu’elle savait que Dieu entend ainsi. Cyprien voit en elle une figure de l’Église : sa prière était cachée, et sa foi manifeste.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/050704.htm"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "1:14",
+   "action": "supprimer",
+   "idee": "Le jugement téméraire.",
+   "apres": "",
+   "raison": "Leçon morale générale (Catéchisme n° 2477-2478), sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "1:28",
+   "action": "reecrire",
+   "idee": "Ce que Dieu donne, le croyant le lui offre en retour : Anne rend l’enfant demandé, comme Marie et Joseph présenteront Jésus.",
+   "apres": "Le verbe traduit par “cède” vient de l’hébreu *sha’al*, « demander », le mot même de la prière d’Anne : “le Seigneur m’a accordé ce que je lui demandais” (1 Samuel 1:27). L’enfant demandé, elle le rend à Dieu “pour tous les jours de sa vie”. Ce que Dieu donne, le croyant peut le lui offrir en retour. Marie et Joseph feront ce geste au Temple, venus “pour le présenter au Seigneur” (Luc 2:22).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_samuel/1-28.htm"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "2:1",
+   "action": "reecrire",
+   "idee": "Le cantique d’Anne annonce celui de Marie.",
+   "apres": "Le cantique d’Anne annonce celui de Marie. Anne commence : “Mon cœur exulte dans le Seigneur” ; Marie : “mon esprit exulte en Dieu, mon Sauveur” (Luc 1:47). Anne avait prié Dieu de “regarder la misère de ta servante” (1 Samuel 1:11), et Marie chante qu’“il a posé son regard sur son humble servante” (Luc 1:48). Les deux femmes reçoivent un fils comme un don, et leur joie vient du salut que Dieu accorde aux humbles.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "2:6",
+   "action": "reecrire",
+   "idee": "Dieu règne jusque sur le séjour des morts, où le Christ est descendu pour en libérer les justes.",
+   "apres": "Le séjour des morts se dit en hébreu *she’ol*. Le Credo l’appelle les enfers : ceux qui s’y trouvent, explique le Catéchisme, « sont privés de la vision de Dieu », et le Christ mort y est descendu « pour libérer les justes qui l’avaient précédé » (n° 633). Anne chante un Dieu qui “fait descendre au séjour des morts et en fait remonter”. La Résurrection du Christ accomplit cette parole.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_samuel/2-6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "2:8",
+   "action": "reecrire",
+   "idee": "Dieu relève les pauvres qui attendent tout de lui ; en eux l’Esprit prépare un peuple pour le Seigneur.",
+   "apres": "Le Psaume 113 dit presque mot pour mot la même chose : “De la poussière, il relève le faible ; du tas d’ordures, il retire le pauvre” (Psaumes 113:7). Pour le Catéchisme, ces pauvres, qui attendent tout de Dieu, sont le peuple que l’Esprit Saint préparait à la venue du Christ : « En ces pauvres, l’Esprit prépare au Seigneur “un peuple bien disposé” » (n° 716).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1W.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "Anne annonce « l’oint », le *mashiaḥ* : le Messie, le Christ.",
+   "apres": "Le cantique s’achève sur “son oint”, en hébreu *mashiaḥ*, alors qu’Israël n’a pas encore de roi. Le mot a donné « Messie », et sa traduction grecque « Christ ». En Israël, explique le Catéchisme, « étaient oints au nom de Dieu ceux qui lui étaient consacrés pour une mission venant de lui » (n° 436). Anne annonce un roi oint, et la foi reconnaît en Jésus l’Oint par excellence.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_samuel/2-10.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "Le péché des ministres du culte est un scandale qui entraîne le peuple au mal.",
+   "apres": "Le péché des fils d’Éli est “très grand” parce qu’ils sont prêtres et méprisent l’offrande du Seigneur. Leur père le leur dit : “vous faites pécher le peuple du Seigneur” (1 Samuel 2:24). L’Église nomme scandale « l’attitude ou le comportement qui portent autrui à faire le mal » (Catéchisme, n° 2284), et elle ajoute qu’il « revêt une gravité particulière en vertu de l’autorité de ceux qui le causent » (n° 2285).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "2:25",
+   "action": "reecrire",
+   "idee": "Contre Dieu, aucun homme ne peut s’interposer ; le Christ est l’intercesseur auprès du Père.",
+   "apres": "Éli emploie deux fois le même verbe hébreu, *palal* : “Dieu est là pour arbitrer”, puis “qui intercédera pour lui ?” Le mot veut dire s’interposer, aussi bien pour juger que pour prier. Quand on pèche contre Dieu lui-même, aucun homme ne peut s’interposer. Le Nouveau Testament donne la réponse : Jésus “est toujours vivant pour intercéder en leur faveur” (Hébreux 7:25), et “nous avons un défenseur auprès du Père” (1 Jean 2:1).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_samuel/2-25.htm"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "2:26",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu a vraiment grandi comme un homme.",
+   "apres": "Samuel “grandissait, et il plaisait au Seigneur comme aux hommes”. Luc décrit Jésus à Nazareth presque avec les mêmes mots : “Jésus grandissait en sagesse, en taille et en grâce, devant Dieu et devant les hommes” (Luc 2:52). Le Fils de Dieu a vraiment grandi comme un enfant. Le Catéchisme cite ce verset de Luc pour dire que l’âme humaine qu’il a assumée « est douée d’une vraie connaissance humaine » (n° 472).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "2:35",
+   "action": "reecrire",
+   "idee": "Le « prêtre fidèle » annoncé est le Christ, prêtre de la Nouvelle Alliance (saint Augustin).",
+   "apres": "Dieu annonce un “prêtre fidèle, qui agira selon mon cœur”. Saint Augustin y reconnaît le Christ, vrai prêtre de la Nouvelle Alliance et médiateur entre Dieu et les hommes (La Cité de Dieu, XVII, 5). Samuel, qui succède à Éli, en est une figure. La “maison durable” promise est, pour Augustin, la Jérusalem éternelle.",
+   "raison": "",
+   "sources": [
+    "https://logoslibrary.org/augustine/city/1705.html"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "La prière commence par l’écoute de Dieu ; Samuel l’apprend d’Anne et d’Éli.",
+   "apres": "Éli, qui a failli comme père, sait encore apprendre à l’enfant comment répondre à Dieu : “Parle, Seigneur, ton serviteur écoute.” Le Catéchisme voit là une éducation à la prière : Samuel a appris de sa mère Anne comment « se tenir devant le Seigneur », et du prêtre Éli « comment écouter Sa Parole » (n° 2578). Prier commence par se mettre à l’écoute.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "3:13",
+   "action": "reecrire",
+   "idee": "On prend part au péché d’autrui en ne l’empêchant pas quand on y est tenu.",
+   "apres": "Éli connaissait la faute de ses fils et “il ne les a pas repris”. Il leur avait parlé (1 Samuel 2:23), sans les arrêter. Le Catéchisme compte parmi les manières de prendre part au péché d’autrui le fait de ne pas l’empêcher « quand on y est tenu » (n° 1868). Un père et un prêtre y sont tenus : corriger avec fermeté fait partie de leur charge.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "3:18",
+   "action": "reecrire",
+   "idee": "L’abandon filial à la volonté de Dieu, même dans le jugement mérité.",
+   "apres": "Éli entend l’arrêt prononcé contre sa maison et répond : “C’est le Seigneur : qu’il fasse ce qui lui semble bon.” Job dira de même : “Le Seigneur a donné, le Seigneur a repris” (Job 1:21). Le vieux prêtre accepte le jugement qu’il a mérité. Jésus demande à ses disciples cet « abandon filial à la providence du Père céleste » (Catéchisme, n° 305).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "4:3",
+   "action": "reecrire",
+   "idee": "La superstition prête à un signe sacré une efficacité qui contraindrait Dieu.",
+   "apres": "Les anciens se demandent pourquoi Dieu les a laissés battre, puis cherchent la réponse dans un objet. Ils veulent l’arche : “qu’elle vienne au milieu de nous et nous sauve”, sans revenir au Seigneur. Le Catéchisme appelle superstition le fait d’« attacher à la seule matérialité des prières ou des signes sacramentels leur efficacité » (n° 2111). Les signes sacrés conduisent à Dieu, et personne ne s’en sert pour le contraindre : l’arche sera prise (1 Samuel 4:11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "4:21",
+   "action": "reecrire",
+   "idee": "La gloire de Dieu est sa présence, qui revient habiter parmi les hommes en Jésus.",
+   "apres": "Ikabod veut dire en hébreu « sans gloire ». La gloire, *kavod*, vient d’une racine qui évoque le poids : la gloire de Dieu est sa présence, qui pèse dans l’histoire de son peuple, et l’arche en était le signe. Ézéchiel verra cette gloire quitter le Temple (Ézéchiel 10:18). Jean annonce qu’elle revient habiter parmi les hommes en Jésus : “nous avons contemplé sa gloire” (Jean 1:14).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_samuel/4-21.htm"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "Les idoles tombent devant le vrai Dieu ; l’idolâtrie reste une tentation constante de la foi.",
+   "apres": "Au matin, Dagon gît “la face contre terre devant l’arche du Seigneur”, dans la posture d’un adorateur. L’idole s’incline devant le vrai Dieu, puis on la retrouve brisée le lendemain (1 Samuel 5:4). Le premier commandement condamne l’idolâtrie, et le Catéchisme rappelle qu’elle « reste une tentation constante de la foi » (n° 2113) : le pouvoir, le plaisir, l’argent ou l’État peuvent prendre la place de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "6:20",
+   "action": "reecrire",
+   "idee": "Devant la sainteté de Dieu, l’homme découvre sa petitesse ; mais le Saint ne vient pas pour détruire.",
+   "apres": "Les gens de Beth-Shémesh ont éprouvé la sainteté de Dieu et la craignent : “Qui pourrait tenir devant le Seigneur, ce Saint ?” Le Catéchisme le note : « Devant la présence attirante et mystérieuse de Dieu, l’homme découvre sa petitesse » (n° 208). Le Saint ne vient pourtant pas pour détruire, et Osée le fait parler ainsi : “je suis Dieu et non un homme, le Saint au milieu de toi, et je ne viendrai pas dans la fureur” (Osée 11:9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "7:3",
+   "action": "reecrire",
+   "idee": "La conversion est un retour de tout le cœur, qui commence par ôter ce qu’on a mis à la place de Dieu.",
+   "apres": "Le verbe “revenez” traduit l’hébreu *shuv*, « faire demi-tour » : c’est le mot de la conversion. Samuel lui donne un contenu précis : ôter les idoles, tourner le cœur vers le Seigneur et ne servir que lui. Le Catéchisme décrit la conversion comme « une réorientation radicale de toute la vie » (n° 1431), qui rompt avec le péché et s’appuie sur « l’espérance de la miséricorde divine ».",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_samuel/7-3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "7:6",
+   "action": "reecrire",
+   "idee": "L’aveu des péchés devant Dieu ouvre au pardon et à la délivrance.",
+   "apres": "À Miçpa, le peuple répand de l’eau devant le Seigneur, jeûne et dit : “Nous avons péché contre le Seigneur.” Les Lamentations emploient la même image pour la prière : “Répands ton cœur comme de l’eau devant le Seigneur” (Lamentations 2:19). Après l’aveu, Dieu délivre Israël des Philistins (1 Samuel 7:10). Jean en donne la promesse : “Si nous confessons nos péchés, lui, fidèle et juste, nous pardonne nos péchés” (1 Jean 1:9).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "7:12",
+   "action": "reecrire",
+   "idee": "La mémoire des bienfaits de Dieu nourrit l’action de grâce et la confiance.",
+   "apres": "Samuel dresse une pierre pour que le peuple n’oublie pas le secours reçu. Son “Jusqu’ici” regarde en arrière, vers la victoire de Miçpa, et en avant : le Dieu qui a secouru secourra encore. Le psaume demande cette mémoire : “n’oublie aucun de ses bienfaits” (Psaumes 103:2). Le Catéchisme ajoute que « tout événement et tout besoin peuvent devenir offrande d’action de grâces » (n° 2638).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P94.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "8:7",
+   "action": "reecrire",
+   "idee": "Rejeté comme roi, Dieu reprend la royauté par la lignée de David, d’où naît le Messie dont le règne n’aura pas de fin.",
+   "apres": "Le peuple réclame un roi “comme en ont toutes les nations” (1 Samuel 8:5), et Dieu dit à Samuel : “c’est moi qu’ils rejettent”. Il accorde pourtant ce roi, et c’est de la lignée royale de David qu’il fera naître le Messie. L’ange l’annonce à Marie : “le Seigneur Dieu lui donnera le trône de David, son père” (Luc 1:32), et “son règne n’aura pas de fin” (Luc 1:33). Dieu reprend ainsi la royauté qu’on lui refusait.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "8:11",
+   "action": "reecrire",
+   "idee": "L’autorité vient de Dieu et s’exerce comme un service ; le Christ est venu pour servir.",
+   "apres": "Samuel décrit le roi qui “prendra” : les fils, les filles, les champs, le bétail, jusqu’à faire du peuple ses esclaves (1 Samuel 8:11-17). Ce pouvoir se sert lui-même. Le Catéchisme rappelle que « l’autorité ne tire pas d’elle-même sa légitimité morale » et qu’elle ne doit pas se comporter de manière despotique (n° 1902). Jésus renverse ce modèle : “le Fils de l’homme n’est pas venu pour être servi, mais pour servir” (Marc 10:45).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6D.HTM"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "9:9",
+   "action": "reecrire",
+   "idee": "Le prophète voit ce que Dieu lui montre et parle en son nom, poussé par l’Esprit Saint.",
+   "apres": "Le “voyant”, en hébreu *ro’eh*, est celui qui voit ; le “prophète”, *navi*, celui qui parle au nom d’un autre. Les deux noms disent les deux moments de sa mission : il voit ce que Dieu lui montre, puis il le dit. Le prophète de la Bible ne devine pas l’avenir par son art : “c’est poussés par l’Esprit Saint que des hommes ont parlé de la part de Dieu” (2 Pierre 1:21).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_samuel/9-9.htm"
+   ]
+  }
+ ]
+}

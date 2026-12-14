@@ -1,0 +1,1014 @@
+{
+ "unite": 4,
+ "decisions": [
+  {
+   "livre": "levitique",
+   "ref": "27:2",
+   "action": "supprimer",
+   "idee": "Le vœu engage envers Dieu.",
+   "apres": "",
+   "raison": "Le verset ouvre un barème de rachat des vœux ; l’idée du vœu qui engage est portée plus fortement par Nombres 30:3, où la Loi dit que celui qui fait un vœu ne manquera pas à sa parole.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’idée du vœu est mieux portée par Nombres 30:3."
+  },
+  {
+   "livre": "levitique",
+   "ref": "27:26",
+   "action": "supprimer",
+   "idee": "Le premier-né appartient déjà au Seigneur.",
+   "apres": "",
+   "raison": "Idée portée par Nombres 3:13, qui donne la raison de ce droit (la Pâque d’Égypte) et que Luc 2:23 relie à la présentation de Jésus.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : Nombres 3:13 porte l’idée avec sa raison (la Pâque) et Luc 2:23."
+  },
+  {
+   "livre": "levitique",
+   "ref": "27:29",
+   "action": "supprimer",
+   "idee": "L’Ancien Testament contient de l’imparfait.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la question des textes durs de l’Ancien Testament est traitée une fois, sous Nombres 31:17.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la question des textes durs est traitée une fois, sous Nombres 31:17."
+  },
+  {
+   "livre": "levitique",
+   "ref": "27:30",
+   "action": "supprimer",
+   "idee": "La dîme appartient au Seigneur.",
+   "apres": "",
+   "raison": "La dîme est traitée sous Nombres 18:21, où elle fait vivre ceux qui servent au sanctuaire ; la note actuelle est générale.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la dîme est traitée sous Nombres 18:21."
+  },
+  {
+   "livre": "nombres",
+   "ref": "1:2",
+   "action": "supprimer",
+   "idee": "Dieu connaît chacun par son nom.",
+   "apres": "",
+   "raison": "Recensement des hommes en âge de combattre, sans point de foi propre ; la note plaquait une idée générale sur le nom.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : aucun point de foi propre au recensement."
+  },
+  {
+   "livre": "nombres",
+   "ref": "2:2",
+   "action": "supprimer",
+   "idee": "Le peuple campe autour de la Demeure.",
+   "apres": "",
+   "raison": "Lecture d’Origène citée sans référence vérifiable et point de foi vague, qui irait sous bien d’autres versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée vague, qui irait sous bien d’autres versets."
+  },
+  {
+   "livre": "nombres",
+   "ref": "3:4",
+   "action": "reecrire",
+   "idee": "Le culte se reçoit de Dieu et de l’Église : nul ne le modifie à son gré.",
+   "apres": "Le “feu profane”, en hébreu *esh zarah*, est un « feu étranger » : un feu que Dieu “ne leur avait pas commandé” (Lévitique 10:1). Nadab et Abihou ont inventé leur propre façon d’adorer. Le culte vient de Dieu, et l’Église en garde la règle pour les sacrements : « aucun rite sacramentel ne peut être modifié ou manipulé au gré du ministre ou de la communauté » (Catéchisme, n° 1125). Le prêtre qui célèbre sert une liturgie qu’il a reçue de l’Église.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/3-4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2X.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *esh zarah* et Catéchisme, n° 1125, vérifiés mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "3:13",
+   "action": "reecrire",
+   "idee": "Les premiers-nés appartiennent au Seigneur depuis la Pâque, et cette loi s’accomplit en Jésus présenté au Temple.",
+   "apres": "Dieu fonde son droit sur les premiers-nés dans la nuit de la Pâque : il a frappé ceux de l’Égypte et gardé ceux d’Israël, qui sont désormais “à moi”. Marie et Joseph obéissent à cette loi quand ils présentent Jésus au Temple : “Tout garçon, premier fruit du sein maternel, sera consacré au Seigneur” (Luc 2:23). Le Catéchisme voit dans cette présentation le Christ montré « comme le Premier-Né appartenant au Seigneur » (n° 529). La loi des premiers-nés trouve en Jésus celui qui appartient tout entier au Père.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 529, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "4:15",
+   "action": "supprimer",
+   "idee": "Respect des choses saintes.",
+   "apres": "",
+   "raison": "Le verset règle le transport des objets du sanctuaire ; le lien avec la préparation à la communion était plaqué.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le lien avec la communion était plaqué."
+  },
+  {
+   "livre": "nombres",
+   "ref": "5:7",
+   "action": "reecrire",
+   "idee": "Le pardon d’une faute qui a lésé autrui demande l’aveu et la réparation.",
+   "apres": "La Loi demande deux gestes : “ils confesseront la faute commise”, puis le coupable rend ce qu’il a pris, avec un cinquième en plus. Quand on a lésé quelqu’un, l’aveu appelle la réparation. L’Église garde cette exigence dans le sacrement de pénitence : « Beaucoup de péchés causent du tort au prochain. Il faut faire le possible pour le réparer » (Catéchisme, n° 1459). Zachée l’a compris de lui-même : “si j’ai extorqué quelque chose à quelqu’un, je lui rends quatre fois plus” (Luc 19:8).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 1459, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "5:12",
+   "action": "reecrire",
+   "idee": "L’infidélité conjugale porte le même nom que l’infidélité envers Dieu, car l’alliance des époux est sainte.",
+   "apres": "Le mot “infidèle” traduit l’hébreu *ma’al*, « trahison ». La Loi vient d’employer ce mot pour la faute contre Dieu : celui qui pèche “se montre ainsi infidèle au Seigneur” (Nombres 5:6). Trahir son époux porte le même nom, car l’alliance des époux est sainte. Le Catéchisme rappelle que les prophètes ont vu l’Alliance de Dieu avec Israël « sous l’image d’un amour conjugal exclusif et fidèle », et préparé ainsi le peuple à comprendre que le mariage unit un seul homme et une seule femme, pour toujours (n° 1611).",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json"
+   ],
+   "verdict": "bonne",
+   "remarque": "Note validée (fixes.json), laissée telle quelle."
+  },
+  {
+   "livre": "nombres",
+   "ref": "6:2",
+   "action": "reecrire",
+   "idee": "Tout fidèle, homme ou femme, peut se donner à Dieu par un vœu, ce que l’Église honore dans la vie consacrée.",
+   "apres": "“Naziréat” vient de l’hébreu *nazir*, « consacré », « mis à part » : un homme ou une femme, sans être prêtre, choisit de se mettre à part pour le Seigneur pendant un temps. La Loi ouvre ainsi à tout fidèle la possibilité de se donner à Dieu par un vœu. L’Église « reconnaît une valeur exemplaire aux vœux de pratiquer les conseils évangéliques » (Catéchisme, n° 2103), la chasteté, la pauvreté et l’obéissance, que promettent ceux qui entrent dans la vie consacrée.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/6-2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Deux citations du Catéchisme empilées (n° 2103 puis n° 915) : la seconde devient une courte apposition qui explique au novice les conseils évangéliques. Citations vérifiées (n° 2103, n° 915), *nazir* vérifié."
+  },
+  {
+   "livre": "nombres",
+   "ref": "6:3",
+   "action": "supprimer",
+   "idee": "Le renoncement du naziréen.",
+   "apres": "",
+   "raison": "Le naziréat et le don de soi à Dieu sont expliqués sous Nombres 6:2 ; même idée.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : même idée que Nombres 6:2."
+  },
+  {
+   "livre": "nombres",
+   "ref": "6:24",
+   "action": "reecrire",
+   "idee": "Par la bénédiction des prêtres, c’est Dieu qui bénit et pose son nom sur son peuple.",
+   "apres": "Les prêtres prononcent la bénédiction, mais celui qui bénit, c’est Dieu : “Ainsi ils poseront mon nom sur les fils d’Israël, et moi, je les bénirai” (Nombres 6:27). L’Église le dit de toute bénédiction : « Bénir est une action divine qui donne la vie et dont le Père est la source » (Catéchisme, n° 1078). Redit trois fois sur le peuple, le nom du Seigneur le marque comme son bien et le place sous sa garde.",
+   "raison": "",
+   "sources": [
+    "https://www.intratext.com/IXT/FRA0013/__P2Q.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note s’ouvrait sur un fait liturgique (messe du 1er janvier) étranger à l’idée et ne nommait aucun appui de l’Église ; elle entre maintenant dans l’idée (Dieu seul bénit, par les prêtres) et l’appuie sur le Catéchisme, n° 1078, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "7:89",
+   "action": "reecrire",
+   "idee": "Le propitiatoire, lieu où Dieu parle et pardonne, annonce le Christ.",
+   "apres": "Le “propitiatoire” est le couvercle d’or de l’arche, en hébreu *kapporet*, de la même racine que *kaphar*, « faire l’expiation ». C’est de là que Dieu parle à Moïse, et c’est sur lui qu’au jour du Grand Pardon le grand prêtre asperge le sang (Lévitique 16:14-15). La traduction grecque de l’Ancien Testament le nomme *hilastērion*, et Paul applique ce mot au Christ : “C’est lui que Dieu a présenté comme le propitiatoire, le lieu du pardon, par son sang” (Romains 3:25). Le lieu où Dieu parle et pardonne, c’est désormais Jésus.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/3727.htm",
+    "https://biblehub.com/greek/2435.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "« De la racine “couvrir” » est contesté par le lexique (Brown-Driver-Briggs rejette le sens « couvercle » de la racine) : la note rattache maintenant *kapporet* à *kaphar*, « faire l’expiation », ce qui sert directement l’idée."
+  },
+  {
+   "livre": "nombres",
+   "ref": "8:2",
+   "action": "supprimer",
+   "idee": "Les lampes du chandelier.",
+   "apres": "",
+   "raison": "Lien avec la lampe du tabernacle plaqué ; le verset règle la disposition des lampes, sans point de foi propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : lien avec la lampe du tabernacle extérieur au verset."
+  },
+  {
+   "livre": "nombres",
+   "ref": "9:10",
+   "action": "supprimer",
+   "idee": "Une seconde Pâque pour l’empêché.",
+   "apres": "",
+   "raison": "Point de foi faible ; le lien avec la communion et la confession était plaqué.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : point de foi faible, lien plaqué."
+  },
+  {
+   "livre": "nombres",
+   "ref": "9:12",
+   "action": "reecrire",
+   "idee": "Jésus est l’Agneau de la Pâque nouvelle, dont aucun os n’est brisé.",
+   "apres": "La Loi de la Pâque interdit de briser les os de l’agneau. Jean voit cette loi accomplie au Calvaire : les soldats ne brisent pas les jambes de Jésus, et il écrit : “Aucun de ses os ne sera brisé” (Jean 19:36). Le Catéchisme voit s’accomplir en Jésus ce que signifiait l’agneau de la première Pâque, la rédemption d’Israël (n° 608), et Paul écrit : “le Christ, notre Pâque, a été immolé” (1 Corinthiens 5:7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note redisait deux fois que Jésus est l’agneau pascal et ajoutait au Catéchisme une affirmation qu’il ne porte pas (« sa mort libère le peuple de Dieu ») ; paraphrase du n° 608 resserrée et fin sur 1 Corinthiens 5:7."
+  },
+  {
+   "livre": "nombres",
+   "ref": "9:17",
+   "action": "reecrire",
+   "idee": "L’Esprit, figuré par la nuée, conduit le peuple de Dieu.",
+   "apres": "La nuée posée sur la Demeure donne au peuple le signal du départ et de la halte. Le Catéchisme compte la nuée parmi les symboles de l’Esprit Saint : dans l’Ancien Testament, elle révèle le Dieu vivant et sauveur tout en voilant sa gloire (n° 697). Israël marchait au rythme de la nuée ; le chrétien avance au rythme de l’Esprit, car “tous ceux que conduit l’Esprit de Dieu, ceux-là sont fils de Dieu” (Romains 8:14).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : paraphrase fidèle du Catéchisme, n° 697."
+  },
+  {
+   "livre": "nombres",
+   "ref": "10:33",
+   "action": "supprimer",
+   "idee": "L’arche ouvre la marche.",
+   "apres": "",
+   "raison": "L’arche en marche est traitée sous Nombres 10:35 ; la lecture mariale n’est pas propre à ce verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la lecture mariale de l’arche n’est pas propre à ce verset."
+  },
+  {
+   "livre": "nombres",
+   "ref": "10:35",
+   "action": "reecrire",
+   "idee": "Le Seigneur qui se lève devant son peuple, l’Église le reconnaît dans le Christ ressuscité.",
+   "apres": "À chaque départ de l’arche, Moïse appelle Dieu à se lever devant son peuple. Le Psaume 68 reprend cette prière : “Que Dieu se lève, et ses ennemis se dispersent” (Psaumes 68:2). Les chrétiens d’Orient chantent ce verset à Pâques, en tête des chants de la Résurrection. Le Dieu qui se lève, c’est le Christ sorti du tombeau, devant qui la mort recule.",
+   "raison": "",
+   "sources": [
+    "https://www.newliturgicalmovement.org/2025/04/the-paschal-stichera-of-byzantine-rite.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : les stichères pascals byzantins s’ouvrent bien sur Psaume 67(68):2 (vérifié)."
+  },
+  {
+   "livre": "nombres",
+   "ref": "11:6",
+   "action": "reecrire",
+   "idee": "La manne annonce le pain véritable, l’Eucharistie, que l’on peut aussi refuser par lassitude.",
+   "apres": "Le peuple n’a plus de goût pour la manne, le pain que Dieu lui donne chaque matin ; il l’appellera bientôt “cette nourriture misérable” (Nombres 21:5). Jésus oppose à la manne le pain qu’il donne : “Si quelqu’un mange de ce pain, il vivra pour toujours. Et le pain que je donnerai, c’est ma chair” (Jean 6:51). Ce don aussi peut être dédaigné : « La première annonce de l’Eucharistie a divisé les disciples » (Catéchisme, n° 1336), et “beaucoup de ses disciples s’en retournèrent” (Jean 6:66).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le point de foi (l’Eucharistie) n’était pas nommé : la note le nomme par le Catéchisme, n° 1336, vérifié mot pour mot, et garde une seule idée, le don qui peut être dédaigné."
+  },
+  {
+   "livre": "nombres",
+   "ref": "11:17",
+   "action": "reecrire",
+   "idee": "Le ministère des prêtres est un partage, par l’Esprit, de la charge du pasteur.",
+   "apres": "Dieu prend “un peu de l’Esprit” qui est sur Moïse pour le donner à soixante-dix anciens, qui porteront avec lui la charge du peuple. L’Église y voit une figure des prêtres : dans la prière par laquelle l’évêque les ordonne, elle rappelle à Dieu qu’il a « communiqué l’Esprit donné à Moïse aux soixante-dix hommes pleins de sagesse ». Le ministère du prêtre est un don de l’Esprit, reçu pour porter avec l’évêque la charge du peuple de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vannes.catholique.fr/wp-content/uploads/2019/06/Priere-dordination.pdf",
+    "https://www.vatican.va/archive/FRA0013/__P4P.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : la phrase de la prière d’ordination est vérifiée mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "11:29",
+   "action": "reecrire",
+   "idee": "Le souhait de Moïse s’accomplit à la Pentecôte : l’Esprit est donné à tout le peuple de Dieu.",
+   "apres": "Moïse voudrait que tout le peuple reçoive l’Esprit et prophétise. Le prophète Joël en fait une promesse : “je répandrai mon Esprit sur tout être de chair : vos fils et vos filles prophétiseront” (Joël 3:1). Le jour de la Pentecôte, Pierre l’annonce accomplie (Actes 2:16-17). L’Esprit qui reposait sur Moïse et sur quelques anciens est désormais donné à tous les disciples, “même sur mes serviteurs et sur mes servantes” (Actes 2:18).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne : idée distincte de Nombres 11:17 (l’Esprit donné à tous, et non le ministère)."
+  },
+  {
+   "livre": "nombres",
+   "ref": "11:34",
+   "action": "reecrire",
+   "idee": "La convoitise, désir qui se ferme sur ce qu’il réclame, conduit à la mort.",
+   "apres": "Qibroth-Taava signifie « tombeaux de la convoitise » : *ta’avah*, en hébreu, est le désir avide. Le peuple a réclamé de la viande au point d’oublier celui qui le nourrissait. Paul lit cet épisode comme un avertissement pour l’Église : “Tout cela est arrivé pour nous servir de figures, afin que nous ne convoitions pas le mal comme eux l’ont convoité” (1 Corinthiens 10:6). Jacques en décrit l’enchaînement : “la convoitise, ayant conçu, enfante le péché ; et le péché, arrivé à son terme, engendre la mort” (Jacques 1:15).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/11-34.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *ta’avah* vérifié."
+  },
+  {
+   "livre": "nombres",
+   "ref": "12:1",
+   "action": "reecrire",
+   "idee": "L’épouse étrangère de Moïse annonce l’Église rassemblée parmi les nations.",
+   "apres": "Miriam et Aaron reprochent à Moïse son épouse kouchite, une étrangère : Koush est le pays au sud de l’Égypte. Dieu prend le parti de Moïse. Saint Irénée de Lyon, au IIe siècle, voit dans cette épouse éthiopienne l’Église prise parmi les nations païennes : l’olivier sauvage est greffé sur l’olivier franc et reçoit sa sève (Contre les hérésies, IV, 20, 12). Le peuple de Dieu s’ouvre à tous les peuples.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103420.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Irénée, Contre les hérésies, IV, 20, 12, vérifié."
+  },
+  {
+   "livre": "nombres",
+   "ref": "12:3",
+   "action": "reecrire",
+   "idee": "L’humble, comme Moïse et comme Jésus, remet sa cause à Dieu.",
+   "apres": "Le mot “humble” traduit l’hébreu *anav*, « humble », « doux », que la traduction grecque de l’Ancien Testament rend par *praus*, « doux ». L’Écriture le dit de Moïse au moment où sa sœur et son frère l’attaquent : il ne se défend pas, et Dieu prend sa défense. Jésus se dit à son tour “doux et humble de cœur” (Matthieu 11:29), avec le même mot grec, et dans sa Passion il “s’en remettait à celui qui juge avec justice” (1 Pierre 2:23).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/12-3.htm",
+    "https://www.blueletterbible.org/lxx/num/12",
+    "https://biblehub.com/interlinear/matthew/11-29.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note finissait sur une leçon générale ; elle montre maintenant ce qui est propre au verset (le grec *praus*, le même mot qu’en Matthieu 11:29) et finit sur le Christ qui remet sa cause au Père. *Praus* vérifié dans la Septante et en Matthieu."
+  },
+  {
+   "livre": "nombres",
+   "ref": "12:7",
+   "action": "ajouter",
+   "idee": "Moïse fut fidèle en serviteur ; le Christ l’est en Fils, sur la maison de Dieu, qui est l’Église.",
+   "apres": "Dieu dit de Moïse qu’il est “fidèle” dans toute sa maison, c’est-à-dire dans tout son peuple. La lettre aux Hébreux reprend ce verset pour distinguer deux fidélités : Moïse “a été fidèle dans toute la maison de Dieu, comme un serviteur”, “mais le Christ l’est comme un fils, à la tête de sa maison. Et sa maison, c’est nous” (Hébreux 3:5-6). Le peuple que Moïse servait en serviteur, le Christ le conduit en Fils : c’est l’Église, la maison de Dieu.",
+   "raison": "",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Ajout : la lettre aux Hébreux cite ce verset même pour dire que le Christ est Fils, et non serviteur, sur la maison de Dieu qu’est l’Église. Idée distincte de Nombres 12:8 (Dieu rendu visible en Jésus)."
+  },
+  {
+   "livre": "nombres",
+   "ref": "12:8",
+   "action": "reecrire",
+   "idee": "Moïse parle à Dieu bouche à bouche sans voir sa face ; en Jésus, Dieu se fait voir.",
+   "apres": "Dieu parle à Moïse “bouche à bouche”, plus intimement qu’à tout autre prophète, et Moïse ne voit pourtant que “la forme du Seigneur” : sa face reste cachée, car “l’homme ne peut me voir et rester en vie” (Exode 33:20). En Jésus, Dieu se laisse voir : “Dieu, le Fils unique, qui est dans le sein du Père, c’est lui qui l’a fait connaître” (Jean 1:18), et il peut dire : “Celui qui m’a vu a vu le Père” (Jean 14:9).",
+   "raison": "",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Note trop longue (88 mots) : retrait de la phrase de liaison qui n’apportait rien."
+  },
+  {
+   "livre": "nombres",
+   "ref": "12:13",
+   "action": "reecrire",
+   "idee": "Prier pour celui qui nous a blessés, comme Moïse et comme Jésus.",
+   "apres": "Miriam vient de parler contre Moïse, et c’est pour elle qu’il crie vers Dieu. Sa prière tient en cinq mots hébreux, *El na refa na lah*, « Ô Dieu, guéris-la, je t’en prie ». Prier pour celui qui nous a blessés, Jésus le demande à ses disciples : “aimez vos ennemis et priez pour ceux qui vous persécutent” (Matthieu 5:44). Il le fait lui-même sur la croix : “Père, pardonne-leur” (Luc 23:34).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/12-13.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : les cinq mots hébreux vérifiés."
+  },
+  {
+   "livre": "nombres",
+   "ref": "13:16",
+   "action": "reecrire",
+   "idee": "Josué porte le nom de Jésus et l’annonce : le Seigneur sauve et fait entrer son peuple dans l’héritage.",
+   "apres": "Osée, en hébreu *Hoshea*, veut dire « salut ». Moïse y joint le nom du Seigneur : *Yehoshua*, « le Seigneur sauve ». La traduction grecque de l’Ancien Testament l’écrit *Iēsous*, le nom même de Jésus, qui veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430). Saint Justin, au IIe siècle, remarque que Josué, et non Moïse, fit entrer le peuple dans la Terre sainte : il annonçait Jésus, qui donne aux siens un héritage éternel (Dialogue avec Tryphon, 113).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/1954.htm",
+    "https://biblehub.com/hebrew/3091.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "https://www.logoslibrary.org/justin/trypho/113.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *Hoshea*, *Yehoshua*, *Iēsous* de la Septante, Catéchisme, n° 430, et Justin, Dialogue, 113, vérifiés."
+  },
+  {
+   "livre": "nombres",
+   "ref": "13:23",
+   "action": "supprimer",
+   "idee": "La grappe portée sur le bois.",
+   "apres": "",
+   "raison": "La lecture d’Augustin citée n’a pas pu être vérifiée à la source ; sans elle, la grappe reste un détail du récit.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression maintenue : la grappe portée sur le bois est une image, mais elle ne porte pas de point de foi nommable au-delà du Christ crucifié en général."
+  },
+  {
+   "livre": "nombres",
+   "ref": "13:30",
+   "action": "reecrire",
+   "idee": "La force, vertu qui fait vaincre la peur, naît chez Caleb de la confiance en Dieu.",
+   "apres": "Dix explorateurs ont vu les fils d’Anaq et se sont sentis “comme des sauterelles” (Nombres 13:33) ; Caleb s’appuie sur la promesse : “le Seigneur est avec nous : n’ayez pas peur d’eux !” (Nombres 14:9). Le Catéchisme nomme force la vertu « qui assure dans les difficultés la fermeté et la constance dans la poursuite du bien » et qui « rend capable de vaincre la peur » (n° 1808). Chez Caleb, cette force vient de Dieu : “un autre esprit l’anime” (Nombres 14:24).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 1808, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "14:18",
+   "action": "reecrire",
+   "idee": "La prière d’intercession s’appuie sur ce que Dieu a révélé de lui-même.",
+   "apres": "Pour obtenir le pardon du peuple, Moïse redit à Dieu ce que Dieu a proclamé de lui-même au Sinaï (Exode 34:6-7) : “Le Seigneur est lent à la colère, riche en amour et en fidélité”. Le peuple révolté n’a rien à faire valoir ; Moïse ne s’appuie que sur cette parole. Le Catéchisme y voit la source de son intercession : « Dans cette intimité avec le Dieu fidèle, lent à la colère et plein d’amour », « Moïse a puisé la force et la ténacité de son intercession » (n° 2577).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le point de foi (l’intercession appuyée sur ce que Dieu a révélé de lui-même) n’était pas nommé : la note s’achève sur le Catéchisme, n° 2577, qui le dit de Moïse, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "14:20",
+   "action": "reecrire",
+   "idee": "Le péché pardonné laisse une peine temporelle à purifier.",
+   "apres": "Dieu pardonne, et pourtant cette génération ne verra pas le pays (Nombres 14:23). L’Église enseigne que le pardon remet la peine éternelle du péché, mais qu’il en reste une peine temporelle : l’attachement aux créatures que tout péché laisse en l’homme doit être purifié, ici-bas ou au purgatoire (Catéchisme, n° 1472-1473). David reçoit la même réponse : le Seigneur “a pardonné ton péché”, et l’enfant né de sa faute mourra pourtant (2 Samuel 12:13-14).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4B.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 1472-1473, paraphrase fidèle."
+  },
+  {
+   "livre": "nombres",
+   "ref": "14:34",
+   "action": "reecrire",
+   "idee": "Les quarante jours de Jésus au désert accomplissent les quarante ans d’Israël.",
+   "apres": "Quarante jours d’exploration valent au peuple quarante ans de désert. Jésus refait ce chemin : conduit par l’Esprit au désert, il y jeûne quarante jours (Matthieu 4:1-2). Pour le Catéchisme, « Jésus accomplit parfaitement la vocation d’Israël », lui qui reste fidèle là où le peuple avait provoqué Dieu « pendant quarante ans au désert » (n° 539). Chaque année, l’Église s’unit à ce mystère par les quarante jours du Carême (n° 540).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 539, vérifié mot pour mot ; n° 540 en paraphrase."
+  },
+  {
+   "livre": "nombres",
+   "ref": "14:44",
+   "action": "reecrire",
+   "idee": "La présomption compte sur ses propres forces au lieu de se convertir.",
+   "apres": "“Ils s’obstinèrent” traduit l’hébreu *‘aphal*, « s’enfler » : le peuple, qui refusait la veille de monter, monte maintenant de lui-même, sans l’arche ni Moïse, et il est battu. Le Catéchisme nomme ce péché présomption et en distingue deux formes : compter sur ses propres forces pour se sauver sans l’aide de Dieu, ou compter sur sa miséricorde pour obtenir le pardon sans se convertir (n° 2092). Le regret du peuple ne s’est pas fait obéissance.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/14-44.htm",
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *‘aphal* (« s’enfler ») et paraphrase du Catéchisme, n° 2092, vérifiés."
+  },
+  {
+   "livre": "nombres",
+   "ref": "15:5",
+   "action": "supprimer",
+   "idee": "La libation de vin.",
+   "apres": "",
+   "raison": "Rite d’offrande sans point de foi propre ; le lien avec l’offertoire de la messe était plaqué.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : rite sans point de foi propre."
+  },
+  {
+   "livre": "nombres",
+   "ref": "15:15",
+   "action": "reecrire",
+   "idee": "Dieu ne fait pas de différence entre les hommes : l’étranger a la même place que l’enfant du pays.",
+   "apres": "Devant le Seigneur, l’immigré et l’enfant du pays ont la même loi, et donc la même place. Ailleurs, Dieu en donne la raison : “vous avez été immigrés au pays d’Égypte” (Lévitique 19:34). Pierre découvre jusqu’où va cette égalité quand Dieu l’envoie chez le centurion Corneille : “Dieu ne fait pas de différence entre les hommes ; mais, en toute nation, celui qui le craint et pratique la justice lui est agréable” (Actes 10:34-35).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne."
+  },
+  {
+   "livre": "nombres",
+   "ref": "15:30",
+   "action": "reecrire",
+   "idee": "Le péché commis délibérément, en pleine connaissance, rompt avec Dieu : c’est le péché mortel.",
+   "apres": "“Délibérément” rend l’hébreu *beyad ramah*, « à main levée » : l’homme pèche en levant la main contre Dieu, en sachant ce qu’il fait. La Loi le distingue de la faute commise “par inadvertance”, qu’un sacrifice expie (Nombres 15:27-28). L’Église garde cette distinction : un péché est mortel quand il porte sur une matière grave et qu’il est commis avec « pleine connaissance » et « entier consentement » (Catéchisme, n° 1857-1859). Celui qui pèche ainsi se retranche de la vie de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/15-30.htm",
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *beyad ramah* et Catéchisme, n° 1859, vérifiés."
+  },
+  {
+   "livre": "nombres",
+   "ref": "15:35",
+   "action": "supprimer",
+   "idee": "Le sabbat est saint.",
+   "apres": "",
+   "raison": "Le sabbat et le dimanche sont mieux portés ailleurs ; la note défendait la sanction plutôt qu’elle n’enseignait un point de foi propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la note défendait la sanction sans enseigner de point de foi."
+  },
+  {
+   "livre": "nombres",
+   "ref": "15:38",
+   "action": "reecrire",
+   "idee": "Jésus portait les franges de la Loi, et c’est en les touchant avec foi que les malades sont guéris.",
+   "apres": "Ces franges se portaient aux pans du manteau pour rappeler les commandements (Nombres 15:39-40). Jésus, fidèle à la Loi, en portait : la femme malade depuis douze ans “toucha la frange de son manteau” (Matthieu 9:20), et le mot grec de l’évangile, *kraspedon*, désigne ces franges. Plus tard, “tous ceux qui la touchèrent furent sauvés” (Matthieu 14:36). Le signe de la Loi devient le point où la foi rejoint la puissance du Christ.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2899.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *kraspedon* vérifié."
+  },
+  {
+   "livre": "nombres",
+   "ref": "15:39",
+   "action": "supprimer",
+   "idee": "Les franges rappellent les commandements.",
+   "apres": "",
+   "raison": "Le sens des franges est porté par Nombres 15:38 ; le lien avec les sacramentaux était extérieur au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le sens des franges est porté par Nombres 15:38."
+  },
+  {
+   "livre": "nombres",
+   "ref": "16:3",
+   "action": "reecrire",
+   "idee": "Tout le peuple est saint, et le sacerdoce ministériel se reçoit de Dieu.",
+   "apres": "Coré dit vrai sur un point : “tous, dans la communauté, sont saints”. Il en tire une conclusion fausse, comme si personne n’était choisi pour le sacerdoce. L’Église tient les deux ensemble : tous les baptisés ont part au sacerdoce commun, et le sacerdoce ministériel des évêques et des prêtres en diffère essentiellement, tout en lui étant ordonné (Catéchisme, n° 1547). Ce ministère se reçoit : “Nul ne s’attribue à soi-même cet honneur ; on y est appelé par Dieu, comme le fut Aaron” (Hébreux 5:4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : paraphrase fidèle du Catéchisme, n° 1547."
+  },
+  {
+   "livre": "nombres",
+   "ref": "16:30",
+   "action": "supprimer",
+   "idee": "Le shéol, séjour des morts.",
+   "apres": "",
+   "raison": "La descente du Christ aux enfers n’est pas propre à ce verset ; le séjour des morts est mieux traité ailleurs.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le séjour des morts et la descente aux enfers ne sont pas propres à ce verset."
+  },
+  {
+   "livre": "nombres",
+   "ref": "17:13",
+   "action": "reecrire",
+   "idee": "Aaron, intercesseur entre les morts et les vivants, annonce le Christ, seul médiateur.",
+   "apres": "Aaron court avec l’encens au milieu du peuple et se tient entre ceux qui sont déjà morts et ceux qui vivent encore : sa prière arrête le fléau. Le livre de la Sagesse relit la scène : il a vaincu “non par la vigueur du corps ni par la force des armes, mais par la parole” (Sagesse 18:22). Le Christ accomplit ce sacerdoce. Seul “médiateur entre Dieu et les hommes” (1 Timothée 2:5), il est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne."
+  },
+  {
+   "livre": "nombres",
+   "ref": "17:23",
+   "action": "reecrire",
+   "idee": "Dieu choisit lui-même ses ministres, et les apôtres ont transmis leur charge.",
+   "apres": "Douze bâtons secs sont posés devant Dieu, et seul celui d’Aaron fleurit et porte des amandes : Dieu montre lui-même qui il a choisi. Le bâton sera gardé dans l’arche (Hébreux 9:4). Clément de Rome, vers l’an 96, rappelle ce signe aux Corinthiens divisés au sujet de leurs ministres : comme Moïse, les apôtres ont établi des ministres et prévu qu’après eux d’autres hommes éprouvés leur succèdent (Première lettre aux Corinthiens, 43-44). La charge que Dieu confie se transmet dans l’Église.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1010.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Clément de Rome, 43-44, vérifié."
+  },
+  {
+   "livre": "nombres",
+   "ref": "17:28",
+   "action": "reecrire",
+   "idee": "Par le sang du Christ, le croyant s’approche de Dieu avec assurance.",
+   "apres": "Après la mort de Coré et le fléau, le peuple conclut qu’on ne peut approcher de Dieu sans mourir. La lettre aux Hébreux répond à cette peur : “nous avons l’assurance d’entrer dans le sanctuaire par le sang de Jésus, par ce chemin nouveau et vivant qu’il a inauguré pour nous” (Hébreux 10:19-20). Le chrétien s’approche de Dieu avec confiance parce que le Christ lui en a ouvert l’accès : “Approchons-nous donc avec assurance du trône de la grâce” (Hébreux 4:16).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne."
+  },
+  {
+   "livre": "nombres",
+   "ref": "18:20",
+   "action": "reecrire",
+   "idee": "Le Seigneur est la part et l’héritage de ceux qui se donnent à lui.",
+   "apres": "Aaron et ses fils ne recevront pas de terre en Canaan : “c’est moi qui suis ta part et ton héritage”, leur dit le Seigneur. Le psalmiste fait sienne cette parole : “Seigneur, ma part d’héritage et ma coupe, c’est toi” (Psaumes 16:5). Les prêtres de l’Église latine la vivent dans le célibat, qu’ils embrassent « en vue du Royaume des cieux » (Catéchisme, n° 1579) : Dieu leur tient lieu de bien et d’héritage.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4R.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 1579, vérifié."
+  },
+  {
+   "livre": "nombres",
+   "ref": "18:21",
+   "action": "reecrire",
+   "idee": "Ceux qui servent Dieu vivent de l’offrande des fidèles, qui ont le devoir de subvenir aux besoins de l’Église.",
+   "apres": "Les lévites n’ont pas de terre : ils vivent de la dîme, “en échange du service qu’ils font”. Paul en tire une règle pour l’Église : “ceux qui servent à l’autel reçoivent leur part de l’autel”, et “le Seigneur a prescrit à ceux qui annoncent l’Évangile de vivre de l’Évangile” (1 Corinthiens 9:13-14). Les fidèles ont donc le devoir de « subvenir aux nécessités matérielles de l’Église, chacun selon ses possibilités » (Catéchisme, n° 2043).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6Z.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 2043, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "19:9",
+   "action": "reecrire",
+   "idee": "La victime brûlée hors du camp, dont la cendre purifie, annonce le sang du Christ qui purifie la conscience.",
+   "apres": "La vache rousse est immolée hors du camp, et sa cendre, mêlée à l’eau, purifie celui qui a touché un mort. La lettre aux Hébreux part de ce rite : si la cendre d’une génisse rendait la pureté de la chair, combien plus le sang du Christ “purifiera-t-il notre conscience des œuvres mortes” (Hébreux 9:14). Comme la victime, Jésus a été mis à mort hors de la ville : il a voulu “sanctifier le peuple par son propre sang” et “a souffert hors de la porte” (Hébreux 13:12).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne."
+  },
+  {
+   "livre": "nombres",
+   "ref": "20:11",
+   "action": "reecrire",
+   "idee": "Le rocher d’où jaillit l’eau est le Christ, source de l’Esprit.",
+   "apres": "L’eau jaillit du rocher frappé et le peuple boit. Paul y reconnaît le Christ : “ils buvaient à un rocher spirituel qui les accompagnait, et ce rocher, c’était le Christ” (1 Corinthiens 10:4). Au Calvaire, le côté de Jésus est transpercé et “il en sortit du sang et de l’eau” (Jean 19:34). Le Catéchisme le dit : l’Esprit est « l’Eau vive qui jaillit du Christ crucifié » (n° 694), cette eau que le baptisé reçoit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 694, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "20:12",
+   "action": "reecrire",
+   "idee": "Le nom de Dieu se sanctifie par la vie et la parole de ceux qui le servent.",
+   "apres": "Dieu avait dit de parler au rocher ; Moïse le frappe deux fois et lance : “Est-ce de ce rocher que nous vous ferons jaillir de l’eau ?” (Nombres 20:10). Il se met en avant au lieu de “manifester ma sainteté”, en hébreu *lehaqdisheni*, « me sanctifier » aux yeux du peuple. C’est la première demande du Notre Père, « que ton nom soit sanctifié », et le Catéchisme précise qu’il « dépend inséparablement de notre vie et de notre prière que son Nom soit sanctifié parmi les nations » (n° 2814).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/20-12.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA1.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *lehaqdisheni* et Catéchisme, n° 2814, vérifiés."
+  },
+  {
+   "livre": "nombres",
+   "ref": "20:28",
+   "action": "reecrire",
+   "idee": "Le sacerdoce d’Aaron passe avec la mort ; celui du Christ ne passe pas.",
+   "apres": "Sur la montagne, Moïse ôte à Aaron ses vêtements de grand prêtre et en revêt son fils Éléazar. Le sacerdoce d’Aaron se transmet parce que la mort l’interrompt. La lettre aux Hébreux le remarque : “les prêtres se sont succédé en grand nombre, parce que la mort les empêchait de durer” (Hébreux 7:23). Jésus, ressuscité, n’a pas de successeur : “parce qu’il demeure pour toujours”, il “possède un sacerdoce qui ne passe pas” (Hébreux 7:24).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne."
+  },
+  {
+   "livre": "nombres",
+   "ref": "21:9",
+   "action": "reecrire",
+   "idee": "Le serpent élevé annonce le Christ en croix : le regarder avec foi donne la vie.",
+   "apres": "Les Israélites mordus regardent le serpent de bronze élevé sur la perche, et ils vivent. Le livre de la Sagesse précise que celui qui se tournait vers ce signe “était sauvé, non par ce qu’il avait sous les yeux, mais par toi, le Sauveur de tous” (Sagesse 16:7). Jésus lit dans ce signe sa propre croix : “Comme Moïse a élevé le serpent dans le désert, ainsi faut-il que le Fils de l’homme soit élevé, afin que quiconque croit ait en lui la vie éternelle” (Jean 3:14-15).",
+   "raison": "",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "La note finissait sur le Catéchisme, n° 2130, qui traite de la légitimité des images saintes, une autre idée ; elle s’appuie maintenant sur Sagesse 16:7 (ce n’est pas l’objet qui sauve, mais Dieu) et finit sur la foi au Christ élevé."
+  },
+  {
+   "livre": "nombres",
+   "ref": "22:31",
+   "action": "supprimer",
+   "idee": "Dieu ouvre les yeux de Balaam.",
+   "apres": "",
+   "raison": "Point de foi faible et général ; Balaam est traité sous Nombres 23:19, 24:17 et 31:8.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : point de foi faible et général."
+  },
+  {
+   "livre": "nombres",
+   "ref": "23:12",
+   "action": "supprimer",
+   "idee": "Dieu parle par un instrument imparfait.",
+   "apres": "",
+   "raison": "Le lien avec la validité des sacrements était plaqué ; idée faible pour ce verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : lien avec les sacrements plaqué."
+  },
+  {
+   "livre": "nombres",
+   "ref": "23:19",
+   "action": "reecrire",
+   "idee": "Dieu ne ment pas et tient ses promesses : la foi et l’espérance reposent sur sa parole.",
+   "apres": "Balaam, appelé pour maudire Israël, doit annoncer que Dieu ne revient pas sur ses promesses : “Dieu n’est pas un homme, pour mentir”. Le Catéchisme en fait un trait de Dieu lui-même : « Dieu est la Vérité même, ses paroles ne peuvent tromper » (n° 215), et l’on peut s’y fier en tout. La lettre aux Hébreux fonde l’espérance chrétienne sur cette fidélité : la promesse de Dieu repose sur deux réalités “où il est impossible que Dieu mente” (Hébreux 6:18).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 215, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "23:21",
+   "action": "supprimer",
+   "idee": "Dieu n’aperçoit pas d’iniquité en Jacob.",
+   "apres": "",
+   "raison": "Le lien avec la doctrine de la justification était plaqué sur un oracle de bénédiction.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : lien avec la justification plaqué."
+  },
+  {
+   "livre": "nombres",
+   "ref": "23:23",
+   "action": "reecrire",
+   "idee": "La divination et la magie n’ont aucun pouvoir sur ceux que Dieu garde, et l’Église les rejette.",
+   "apres": "Balaam est un devin payé pour maudire, et c’est lui qui doit reconnaître qu’aucune magie n’atteint le peuple que Dieu garde. Les mots hébreux *naḥash* et *qesem* désignent les présages et la divination. L’Église rejette toutes les formes de divination : elles « sont en contradiction avec l’honneur et le respect, mêlé de crainte aimante, que nous devons à Dieu seul » (Catéchisme, n° 2116). Celui qui se confie à Dieu n’a rien à craindre des sortilèges.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/23-23.htm",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *naḥash*, *qesem* et Catéchisme, n° 2116, vérifiés."
+  },
+  {
+   "livre": "nombres",
+   "ref": "24:17",
+   "action": "reecrire",
+   "idee": "L’astre sorti de Jacob annonce le Messie, que les nations viennent adorer.",
+   "apres": "Balaam, un devin païen, voit de loin “un astre” qui “sort de Jacob”. Origène, au IIIe siècle, pense que les mages connaissaient cette prophétie et qu’ils ont compris, en voyant l’étoile, que l’homme annoncé était né (Contre Celse, I, 60). Le Catéchisme renvoie à ce verset : les mages cherchent en Israël, « à la lumière messianique de l’étoile de David », « celui qui sera le roi des nations » (n° 528). Des païens viennent les premiers adorer le Messie d’Israël.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/04161.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Origène, Contre Celse, I, 60, et Catéchisme, n° 528, vérifiés."
+  },
+  {
+   "livre": "nombres",
+   "ref": "25:3",
+   "action": "supprimer",
+   "idee": "L’idolâtrie de Péor.",
+   "apres": "",
+   "raison": "Note générale sur l’idolâtrie, qui irait sous bien d’autres versets ; Péor est évoqué sous Nombres 31:8.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : note générale sur l’idolâtrie."
+  },
+  {
+   "livre": "nombres",
+   "ref": "25:11",
+   "action": "supprimer",
+   "idee": "Le zèle de Pinhas.",
+   "apres": "",
+   "raison": "La note défendait un geste violent sans enseigner de point de foi propre ; la jalousie de Dieu est mieux portée ailleurs.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la note défendait un geste violent sans point de foi propre."
+  },
+  {
+   "livre": "nombres",
+   "ref": "26:11",
+   "action": "reecrire",
+   "idee": "Chacun répond de son propre péché, et Dieu a tiré des fils du rebelle des prières pour son peuple.",
+   "apres": "Coré a péri dans sa révolte, mais ses fils ne meurent pas avec lui. Ézéchiel posera la règle : “Le fils ne portera pas la faute du père” (Ézéchiel 18:20). Leurs descendants louent le Seigneur parmi les lévites (2 Chroniques 20:19), et plusieurs psaumes portent leur nom, dont celui qui commence : “Comme le cerf soupire après les eaux vives, ainsi mon âme soupire après toi, ô Dieu” (Psaumes 42:2). De la maison du rebelle, Dieu a tiré des prières que l’Église chante encore.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne."
+  },
+  {
+   "livre": "nombres",
+   "ref": "26:65",
+   "action": "reecrire",
+   "idee": "L’incrédulité ferme l’entrée du repos de Dieu ; l’Église appelle chaque jour à ne pas endurcir son cœur.",
+   "apres": "Le recensement le constate : de la génération sortie d’Égypte, seuls Caleb et Josué restent en vie. La lettre aux Hébreux en donne la raison, “ils ne purent entrer à cause de leur incrédulité” (Hébreux 3:19), et presse les chrétiens de ne pas s’endurcir “tant que l’on peut dire « aujourd’hui »” (Hébreux 3:13). Chaque jour, l’Église ouvre la Liturgie des Heures par un psaume d’invitation, d’ordinaire le Psaume 95 : “Aujourd’hui, si vous entendez sa voix” (Psaumes 95:7).",
+   "raison": "",
+   "sources": [
+    "https://liturgie.catholique.fr/wp-content/uploads/sites/11/2024/04/PRESENTATION_GENERALE_DE_LA_LITURGIE_DES_HEURES.pdf"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : l’invitatoire et le psaume 94(95) vérifiés dans la Présentation générale de la Liturgie des Heures, n° 34."
+  },
+  {
+   "livre": "nombres",
+   "ref": "27:7",
+   "action": "reecrire",
+   "idee": "Dieu donne à l’homme et à la femme une égale dignité.",
+   "apres": "Les filles de Çelophhad n’ont pas de frère, et le nom de leur père risque de disparaître avec son héritage (Nombres 27:4). Elles portent leur cause devant Moïse, qui la porte devant Dieu, et Dieu leur donne raison : la Loi change pour elles. Le Catéchisme le dit de la création elle-même : Dieu donne « la dignité personnelle d’une manière égale à l’homme et à la femme » (n° 2334).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7Z.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 2334, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "27:13",
+   "action": "reecrire",
+   "idee": "Moïse, réuni à son peuple, reste vivant pour Dieu et paraît dans la gloire auprès du Christ.",
+   "apres": "Moïse meurt sans entrer dans le pays qu’il contemple (Deutéronome 34:4). À la Transfiguration, il paraît pourtant avec Élie : tous deux, “apparus dans la gloire”, parlent avec Jésus “de son exode, qu’il allait accomplir à Jérusalem” (Luc 9:31). Le Catéchisme rappelle que Moïse et Élie « avaient vu la gloire de Dieu sur la Montagne » (n° 555). Réuni à son peuple, Moïse vit pour Dieu, car “tous vivent pour lui” (Luc 20:38).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 555, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "27:17",
+   "action": "reecrire",
+   "idee": "Jésus est le berger que Moïse demandait pour le peuple de Dieu.",
+   "apres": "Avant de mourir, Moïse demande à Dieu un chef, pour que le peuple ne soit pas “comme des brebis sans berger”. Marc reprend la formule quand Jésus voit la foule : “Il fut saisi de compassion pour eux, car ils étaient comme des brebis sans berger, et il se mit à leur enseigner beaucoup de choses” (Marc 6:34). La prière de Moïse trouve en Jésus sa réponse : il est le berger qui rassemble le peuple de Dieu et le nourrit de sa parole.",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne."
+  },
+  {
+   "livre": "nombres",
+   "ref": "27:18",
+   "action": "reecrire",
+   "idee": "L’imposition des mains transmet une charge et l’Esprit qui l’accompagne ; l’Église l’a gardée dans l’ordination.",
+   "apres": "Moïse doit imposer la main à Josué, “un homme en qui habite l’Esprit”, devant le prêtre et toute la communauté. Le Deutéronome dit ce que le geste a donné : Josué “était rempli de l’esprit de sagesse, car Moïse lui avait imposé les mains” (Deutéronome 34:9). L’Église a gardé ce geste : dans le sacrement de l’Ordre, le rite essentiel est l’imposition des mains par l’évêque, avec la prière de consécration (Catéchisme, n° 1573).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4P.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : paraphrase fidèle du Catéchisme, n° 1573."
+  },
+  {
+   "livre": "nombres",
+   "ref": "28:3",
+   "action": "reecrire",
+   "idee": "Le sacrifice perpétuel du matin et du soir devient la prière de l’Église aux Laudes et aux Vêpres.",
+   "apres": "Chaque jour, un agneau est offert le matin et un autre le soir : c’est l’holocauste *tamid*, « perpétuel ». Le psalmiste en fait une prière : “Que ma prière monte devant toi comme l’encens, mes mains levées, comme l’offrande du soir !” (Psaumes 141:2). L’Église garde ce rythme dans la Liturgie des Heures, où les Laudes du matin et les Vêpres du soir « constituent les deux pôles de l’office quotidien » (Vatican II, Sacrosanctum Concilium, n° 89).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/28-3.htm",
+    "https://laici.op.org/wp-content/uploads/sites/12/2025/07/Sacrosanctum-Concilium-FRANCAIS.pdf"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *tamid* et Sacrosanctum Concilium, n° 89, vérifiés mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "28:16",
+   "action": "supprimer",
+   "idee": "La date de la Pâque.",
+   "apres": "",
+   "raison": "Verset de calendrier ; la Pâque est traitée sous Nombres 9:12 et dans l’Exode.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : verset de calendrier ; la Pâque est portée par Nombres 9:12."
+  },
+  {
+   "livre": "nombres",
+   "ref": "28:26",
+   "action": "reecrire",
+   "idee": "La fête des Semaines devient la Pentecôte, où la Pâque du Christ s’accomplit dans le don de l’Esprit.",
+   "apres": "La fête des Semaines tombe sept semaines après la Pâque, au temps de la moisson. En grec, on l’appelle Pentecôte, *pentēkostē*, « cinquantième » jour. C’est ce jour-là que l’Esprit Saint descend sur les apôtres (Actes 2:1-4). Le Catéchisme l’écrit : « Le jour de la Pentecôte (au terme des sept semaines Pascales), la Pâque du Christ s’accomplit » dans l’effusion de l’Esprit (n° 731). La fête des premiers fruits de la moisson voit alors les premiers fruits de l’Église : “environ trois mille personnes furent adjointes à la communauté” (Actes 2:41).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4005.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1Y.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La dernière phrase posait un fait sans dire ce qu’il montre : elle relie maintenant les prémices de la moisson aux premiers fruits de l’Église. Catéchisme, n° 731, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "29:7",
+   "action": "supprimer",
+   "idee": "Le jour de l’Expiation.",
+   "apres": "",
+   "raison": "Le jour du Grand Pardon est traité sous Lévitique 16 ; le lien avec le Carême était plaqué.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le Grand Pardon est porté par Lévitique 16 ; lien avec le Carême plaqué."
+  },
+  {
+   "livre": "nombres",
+   "ref": "30:3",
+   "action": "reecrire",
+   "idee": "Une parole donnée à Dieu lui appartient : le vœu engage.",
+   "apres": "Le texte hébreu dit que celui qui fait un vœu « ne profanera pas sa parole » : le verbe *ḥalal*, « profaner », s’emploie pour ce qui est saint. Une parole donnée à Dieu lui appartient. Le Catéchisme définit le vœu comme « la promesse délibérée et libre faite à Dieu d’un bien possible et meilleur » (n° 2102), et voit dans la fidélité aux promesses faites à Dieu « une manifestation du respect dû à la Majesté divine » (n° 2101).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/numbers/30-2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note dérivait vers une leçon générale sur la droiture de toute parole (Matthieu 5:37) ; elle reste sur le vœu et finit sur le Catéchisme, n° 2101, vérifié mot pour mot. *ḥalal* vérifié (Nombres 30:3 hébreu = 30:2 des lexiques anglais)."
+  },
+  {
+   "livre": "nombres",
+   "ref": "31:8",
+   "action": "reecrire",
+   "idee": "Les dons de Dieu, même la prophétie, ne sauvent pas sans la charité.",
+   "apres": "Balaam a prononcé de vrais oracles sur Israël, et il meurt parmi les ennemis du peuple : c’est sur son conseil que les Madianites avaient entraîné Israël dans l’affaire de Péor (Nombres 31:16). Le don de prophétie ne l’a pas sauvé, car il “aima le salaire de l’injustice” (2 Pierre 2:15). Paul le dit de tout don reçu de Dieu : “Quand j’aurais le don de prophétie”, “si je n’ai pas la charité, je ne suis rien” (1 Corinthiens 13:2).",
+   "raison": "",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Bonne."
+  },
+  {
+   "livre": "nombres",
+   "ref": "31:17",
+   "action": "reecrire",
+   "idee": "L’Ancien Testament contient de l’imparfait, mais il témoigne d’une pédagogie de Dieu qui mène au Christ.",
+   "apres": "Ce verset rapporte un ordre de massacre, et il heurte le lecteur. L’Église ne lit pas chaque récit de l’Ancien Testament comme un modèle à suivre : le concile Vatican II enseigne que ces livres, « bien qu’ils contiennent de l’imparfait et du caduc, sont pourtant les témoins d’une véritable pédagogie divine » (Dei Verbum, n° 15). Dieu a conduit pas à pas un peuple marqué par les mœurs de son temps, jusqu’au Christ, qui révèle pleinement son visage.",
+   "raison": "",
+   "sources": [
+    "https://gnodet.github.io/epubs/pdf/vat-ii_const_1965-11-18_dei-verbum_fr.pdf"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Dei Verbum, n° 15, vérifié mot pour mot."
+  },
+  {
+   "livre": "nombres",
+   "ref": "32:6",
+   "action": "supprimer",
+   "idee": "La solidarité entre frères.",
+   "apres": "",
+   "raison": "Note morale générale, sans point de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : note morale générale."
+  },
+  {
+   "livre": "nombres",
+   "ref": "33:2",
+   "action": "supprimer",
+   "idee": "Les étapes du désert.",
+   "apres": "",
+   "raison": "La lecture d’Origène citée n’a pas pu être vérifiée à la source ; une liste d’étapes sans point de foi propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression maintenue : la lecture d’Origène (les étapes de l’âme) est spirituelle, sans point de foi propre ; le pèlerinage de l’Église irait sous bien d’autres versets."
+  },
+  {
+   "livre": "nombres",
+   "ref": "34:2",
+   "action": "supprimer",
+   "idee": "Les frontières de la terre promise.",
+   "apres": "",
+   "raison": "Idée générale de la terre promise comme figure du Royaume, qui irait sous bien d’autres versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée générale de la terre promise."
+  },
+  {
+   "livre": "nombres",
+   "ref": "35:11",
+   "action": "reecrire",
+   "idee": "Le croyant trouve refuge dans le Christ comme l’homicide dans la ville de refuge.",
+   "apres": "Les villes de refuge abritent du vengeur celui qui a tué “par mégarde”, jusqu’à son jugement : il fuit vers elles et y trouve la vie sauve. La lettre aux Hébreux décrit les croyants avec le même mouvement, “nous qui avons cherché refuge en saisissant l’espérance qui nous est offerte” (Hébreux 6:18). Le verbe grec *katapheugō* veut dire « fuir pour trouver refuge ». Le pécheur qui fuit vers le Christ trouve en lui un abri sûr.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hebrews/6-18.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : *katapheugō* vérifié."
+  },
+  {
+   "livre": "nombres",
+   "ref": "35:25",
+   "action": "reecrire",
+   "idee": "La mort du Christ, grand prêtre, libère le pécheur.",
+   "apres": "L’homicide involontaire reste dans la ville de refuge jusqu’à la mort du grand prêtre “qui a été oint de l’huile sainte”. Saint Ambroise reconnaît dans ce grand prêtre le Fils de Dieu, le Verbe (De la fuite du monde, 13). La mort du Christ, “grand prêtre miséricordieux et fidèle” (Hébreux 2:17), rend au pécheur sa liberté : il a pris notre chair pour “délivrer ceux que la peur de la mort tenait esclaves leur vie durant” (Hébreux 2:15).",
+   "raison": "",
+   "sources": [
+    "https://azbyka.ru/otechnik/Amvrosij_Mediolanskij/o-begstve-ot-mira/",
+    "https://catenabible.com/com/5838da65205c248f42e5299d"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Suppression annulée : la mort du grand prêtre qui libère l’homicide est un détail propre à ce verset, et il porte un point de foi fort, la rédemption par la mort du Christ grand prêtre, distinct du refuge de Nombres 35:11. La lecture d’Ambroise est vérifiée (De fuga saeculi, § 13 : le grand prêtre est le Fils de Dieu, le Verbe) ; celle de Jérôme, invérifiée, reste hors de la note."
+  },
+  {
+   "livre": "nombres",
+   "ref": "35:33",
+   "action": "reecrire",
+   "idee": "La vie humaine est sacrée parce que l’homme est fait à l’image de Dieu, qui seul en est le maître.",
+   "apres": "Le sang versé souille le pays, car la vie de l’homme appartient à Dieu, qui en demande compte : “à quiconque tue son frère, je demanderai compte de la vie de l’homme” (Genèse 9:5). La raison est donnée aussitôt : “Dieu a fait l’homme à son image” (Genèse 9:6). L’Église l’enseigne : « La vie humaine est sacrée », parce que dès son origine elle comporte l’action créatrice de Dieu, et « Dieu seul est le maître de la vie de son commencement à son terme » (Catéchisme, n° 2258).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7T.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : Catéchisme, n° 2258, vérifié mot pour mot."
+  }
+ ]
+}

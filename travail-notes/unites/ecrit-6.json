@@ -1,0 +1,942 @@
+{
+ "unite": 6,
+ "decisions": [
+  {
+   "livre": "deuteronome",
+   "ref": "27:15",
+   "action": "reecrire",
+   "idee": "Dire « Amen » à la parole de Dieu est un acte de foi qui engage celui qui le dit.",
+   "apres": "Le mot hébreu *amen*, « c’est sûr », « c’est vrai », vient de la même racine que le verbe « croire » (Catéchisme, n° 1062). En répondant “Amen !” à chaque malédiction, Israël tient pour vraie la parole qu’il entend et s’engage à en vivre. Le chrétien fait le même acte de foi quand il conclut par ce mot la prière de l’Église.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/543.htm (amen, de 'aman, croire ; employé en Dt 27:15)",
+    "CEC 1062 (vatican.va/archive/FRA0013/__P2N.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "27:26",
+   "action": "reecrire",
+   "idee": "La Loi montre le bien sans donner la force de l’accomplir ; le Christ délivre de sa malédiction.",
+   "apres": "Cette dernière malédiction porte sur “toutes les paroles de cette Loi”. Paul la cite pour montrer que la Loi ne justifie personne : “tous ceux qui s’appuient sur les œuvres de la Loi sont sous la malédiction” (Galates 3:10). La Loi ancienne est sainte, dit le Catéchisme, mais elle « ne donne pas de soi la force, la grâce de l’Esprit pour l’accomplir » (n° 1963). Cette grâce vient du Christ, qui “nous a rachetés de la malédiction de la Loi” (Galates 3:13).",
+   "raison": "",
+   "sources": [
+    "Galates 3:10 et 3:13 (Chérubin)",
+    "CEC 1963 (vatican.va/archive/FRA0013/__P6P.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "28:1",
+   "action": "reecrire",
+   "idee": "Les bénédictions terrestres promises à l’écoute de Dieu s’accomplissent dans les Béatitudes, ordonnées au Royaume.",
+   "apres": "Les bénédictions promises ici sont des biens de la terre : le fruit du sol et du bétail, la pluie en son temps, la victoire sur l’ennemi (Deutéronome 28:4-12). Jésus reprend ces promesses dans les Béatitudes, et le Catéchisme explique qu’il les accomplit « en les ordonnant non plus à la seule jouissance d’une terre, mais au Royaume des Cieux » (n° 1716). L’écoute de la voix de Dieu ouvre désormais sur ce Royaume.",
+   "raison": "",
+   "sources": [
+    "Deutéronome 28:4-12 (Chérubin)",
+    "CEC 1716 (vatican.va/archive/FRA0013/__P5C.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "28:15",
+   "action": "supprimer",
+   "idee": "Les malédictions annoncent les suites de la rupture de l’Alliance.",
+   "apres": "",
+   "raison": "Le verset annonce la liste des malédictions sans point de foi qui lui soit propre ; la note parlait de la souffrance qui n’est pas un châtiment, idée qui appartient à Jean 9:3 ou au livre de Job.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "28:47",
+   "action": "reecrire",
+   "idee": "Dieu veut être servi de bon cœur, dans la joie.",
+   "apres": "Le reproche porte sur la manière de servir : Israël a servi Dieu sans joie, au milieu de l’abondance qu’il lui donnait. Le psaume invite : “Servez le Seigneur dans la joie” (Psaumes 100:2), et Paul rappelle que “Dieu aime celui qui donne avec joie” (2 Corinthiens 9:7). Dieu attend de ses enfants une obéissance qui vienne du cœur et qui le reconnaisse comme la source de tous leurs biens.",
+   "raison": "",
+   "sources": [
+    "Psaumes 100:2 ; 2 Corinthiens 9:7 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "29:3",
+   "action": "reecrire",
+   "idee": "Comprendre les œuvres de Dieu est un don de sa grâce, que le Christ accorde.",
+   "apres": "Le peuple a vu les signes et les prodiges sans les comprendre, et Moïse attribue cette intelligence à un don que Dieu ne lui a pas encore fait. L’Église dit de même que « la foi est un don de Dieu, une vertu surnaturelle infuse par Lui » (Catéchisme, n° 153). Ce cœur pour comprendre, le Christ ressuscité le donne à ses disciples : “il leur ouvrit l’intelligence pour comprendre les Écritures” (Luc 24:45).",
+   "raison": "",
+   "sources": [
+    "CEC 153 (vatican.va/archive/FRA0013/__PY.HTM)",
+    "Luc 24:45 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "29:14",
+   "action": "reecrire",
+   "idee": "L’Alliance rejoint chaque génération dans l’« aujourd’hui » de la liturgie.",
+   "apres": "Moïse inclut dans l’Alliance ceux qui ne sont pas là : les générations à venir. Le mot “aujourd’hui”, qui revient tout au long de ce discours, fait de chaque auditeur futur un partenaire de l’Alliance conclue en Moab. L’Église prie avec ce même mot : « Lorsque l’Église célèbre le mystère du Christ, il est un mot qui scande sa prière : Aujourd’hui ! » (Catéchisme, n° 1165). Dans la liturgie, l’Alliance est offerte à celui qui l’entend, au jour où il l’entend.",
+   "raison": "",
+   "sources": [
+    "Deutéronome 29:9-17 (Chérubin, « aujourd’hui » aux v. 9, 11, 12, 14, 17)",
+    "CEC 1165 (vatican.va/archive/FRA0013/__P34.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "29:28",
+   "action": "reecrire",
+   "idee": "Certaines vérités de Dieu ne se connaissent que par sa révélation, donnée pour être vécue.",
+   "apres": "Le verset distingue ce que Dieu garde pour lui et ce qu’il a fait connaître. L’Église parle elle aussi de « mystères cachés en Dieu, qui ne peuvent être connus s’ils ne sont révélés d’en haut », comme la Trinité (Catéchisme, n° 237, d’après le concile Vatican I). Ce que Dieu révèle est donné “à nous et à nos fils, pour toujours”, et le verset dit dans quel but : pour qu’on en vive.",
+   "raison": "",
+   "sources": [
+    "CEC 237 (vatican.va/archive/FRA0013/__P18.HTM, citant Vatican I, DS 3015)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "30:6",
+   "action": "reecrire",
+   "idee": "Dieu donne lui-même le cœur capable de l’aimer qu’il commande.",
+   "apres": "Plus haut, Moïse ordonnait au peuple : “Circoncisez donc votre cœur” (Deutéronome 10:16). Ici, Dieu promet de le faire lui-même : l’amour qu’il commande, il le donnera. Paul voit cette promesse accomplie par l’Esprit, car la vraie circoncision “c’est celle du cœur, selon l’Esprit” (Romains 2:29). Saint Augustin en a fait sa prière : « Donne ce que tu ordonnes, et ordonne ce que tu veux » (Confessions, X, 29).",
+   "raison": "",
+   "sources": [
+    "Deutéronome 10:16 ; Romains 2:29 (Chérubin)",
+    "Augustin, Confessions X, 29, 40 (newadvent.org/fathers/110110.htm)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "30:11",
+   "action": "reecrire",
+   "idee": "Ce que Dieu commande, il le rend possible par sa grâce.",
+   "apres": "Le commandement de Dieu est à la portée de l’homme, parce que Dieu ne demande rien qu’il ne donne. Le Catéchisme le dit en une phrase : « Ce que Dieu commande, Il le rend possible par sa grâce » (n° 2082). Jean l’écrit aux premiers chrétiens : “aimer Dieu, c’est garder ses commandements ; et ses commandements ne sont pas pesants” (1 Jean 5:3).",
+   "raison": "",
+   "sources": [
+    "CEC 2082 (vatican.va/archive/FRA0013/__P74.HTM)",
+    "1 Jean 5:3 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "30:19",
+   "action": "reecrire",
+   "idee": "Dieu place l’homme devant un choix libre entre la voie de la vie et celle de la mort.",
+   "apres": "Dieu met la vie et la mort devant son peuple et le presse de choisir la vie. Les premiers chrétiens ont repris cet enseignement des deux voies : la Didachè, un ancien écrit chrétien, s’ouvre sur ces mots : « Il y a deux voies, l’une de la vie, l’autre de la mort ; mais entre les deux, une grande différence » (Catéchisme, n° 1696). Le verset suivant dit en quoi consiste la vie : aimer le Seigneur, “car il est ta vie”.",
+   "raison": "",
+   "sources": [
+    "CEC 1696 (vatican.va/archive/FRA0013/__P57.HTM, citant Didachè 1, 1)",
+    "Deutéronome 30:20 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "31:6",
+   "action": "supprimer",
+   "idee": "Dieu ne délaisse pas les siens.",
+   "apres": "",
+   "raison": "La promesse « il ne te délaissera pas » est mieux portée par Hébreux 13:5, qui la cite et a sa note sur la même idée ; elle revient aussi en Deutéronome 31:8 et Josué 1:5.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "31:11",
+   "action": "reecrire",
+   "idee": "La Parole lue devant l’assemblée est le Christ qui parle.",
+   "apres": "Tous les sept ans, à la fête des Tentes, la Loi est lue à haute voix devant le peuple rassemblé, enfants et immigrés compris : Dieu veut que sa parole soit entendue ensemble. L’Église vit cela à chaque messe dans la liturgie de la Parole, et le concile Vatican II en dit la raison : le Christ « est là présent dans sa parole, car c’est lui qui parle tandis qu’on lit dans l’Église les Saintes Écritures » (Sacrosanctum Concilium, n° 7).",
+   "raison": "",
+   "sources": [
+    "Deutéronome 31:10-12 (Chérubin)",
+    "Sacrosanctum Concilium 7 (vatican.va, version française)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:4",
+   "action": "reecrire",
+   "idee": "Dieu est le Rocher : sa fidélité ne change pas, et sa parole ne trompe pas.",
+   "apres": "“Rocher” traduit l’hébreu *tsour*, le roc qui ne bouge pas. Le Cantique de Moïse donne plusieurs fois ce nom à Dieu, “le Rocher de son salut” (Deutéronome 32:15), et l’explique aussitôt : “c’est un Dieu fidèle, sans injustice”. Face à un peuple qui change, Dieu reste ce qu’il est. Le Catéchisme en tire la raison de croire : « Dieu est la Vérité même, ses paroles ne peuvent tromper » (n° 215).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/6697.htm (tsur, Dt 32:4, 13, 15, 18, 30, 31, 37)",
+    "CEC 215 (vatican.va/archive/FRA0013/__P17.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:6",
+   "action": "reecrire",
+   "idee": "Dieu est Père d’Israël comme Créateur et par l’Alliance ; Jésus le révèle Père de son Fils unique.",
+   "apres": "Le Cantique appelle Dieu “ton père” et “ton créateur” dans la même phrase. Le Catéchisme cite ce verset : « En Israël, Dieu est appelé Père en tant que Créateur du monde » (n° 238), et il l’est aussi par l’Alliance qui a fait d’Israël son peuple. Jésus révèle que Dieu est Père en un sens nouveau : « Il est éternellement Père en relation à son Fils unique » (n° 240).",
+   "raison": "",
+   "sources": [
+    "CEC 238 et 240 (vatican.va/archive/FRA0013/__P18.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:8",
+   "action": "reecrire",
+   "idee": "Dieu gouverne toutes les nations, et l’Écriture le montre se servant de ses anges.",
+   "apres": "Un manuscrit hébreu retrouvé à Qumrân lit ici “fils de Dieu”, et la Septante, la traduction grecque, « anges de Dieu » : Dieu répartit les nations selon le nombre de ses anges, et garde Israël pour sa part (Deutéronome 32:9). Daniel parle de même du “prince de Perse” et de Michel, “votre prince” (Daniel 10:20-21). L’Église tient l’existence des anges pour « une vérité de foi » (Catéchisme, n° 328), et la providence de Dieu sur les peuples passe aussi par eux.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/deuteronomy/32-8.htm (leçon « fils de Dieu » des manuscrits de la mer Morte, « anges de Dieu » de la Septante)",
+    "Daniel 10:20-21 (Chérubin)",
+    "CEC 328 (vatican.va/archive/FRA0013/__P1B.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:11",
+   "action": "reecrire",
+   "idee": "Le soin de Dieu pour son peuple, image de l’aigle, Jésus le revendique comme le sien.",
+   "apres": "Dieu se compare à l’aigle qui éveille ses petits, puis les prend et les porte sur ses ailes. Il l’avait dit au Sinaï : “je vous ai portés sur des ailes d’aigle et amenés jusqu’à moi” (Exode 19:4). Devant Jérusalem, Jésus s’attribue ce soin que le Cantique donne au Seigneur, avec la même image des ailes : “combien de fois ai-je voulu rassembler tes enfants, comme la poule rassemble ses poussins sous ses ailes !” (Matthieu 23:37).",
+   "raison": "",
+   "sources": [
+    "Exode 19:4 ; Matthieu 23:37 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:17",
+   "action": "reecrire",
+   "idee": "Derrière l’idolâtrie agissent des démons ; on ne peut à la fois communier au Seigneur et à eux.",
+   "apres": "Le mot “démons” traduit l’hébreu *shedim*, des esprits mauvais. Les idoles ne sont rien, mais des puissances réelles se servent du culte qu’on leur rend. Paul le redit à propos des viandes offertes aux idoles : “ce qu’on offre en sacrifice, on l’offre à des démons et non à Dieu” (1 Corinthiens 10:20). D’où son avertissement : on ne peut avoir part “à la table du Seigneur et à la table des démons” (1 Corinthiens 10:21).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/7700.htm (shed, « démon, esprit mauvais »)",
+    "1 Corinthiens 10:20-21 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:21",
+   "action": "reecrire",
+   "idee": "La jalousie que Dieu suscite en appelant les nations vise le retour d’Israël.",
+   "apres": "Israël a rendu Dieu jaloux avec “ce qui n’est pas Dieu” ; Dieu répond en éveillant la jalousie d’Israël par “ce qui n’est pas un peuple”. Paul cite ce verset (Romains 10:19) et y lit l’entrée des nations païennes dans le salut. Cette entrée a un but : “par leur faux pas, le salut est venu aux nations, pour exciter la jalousie d’Israël” (Romains 11:11). La jalousie que Dieu suscite vise le retour de son peuple.",
+   "raison": "",
+   "sources": [
+    "Romains 10:19 ; 11:11 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:35",
+   "action": "supprimer",
+   "idee": "La vengeance appartient à Dieu.",
+   "apres": "",
+   "raison": "L’idée est portée par Romains 12:19, qui cite ce verset et a sa note sur le renoncement à la vengeance.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:39",
+   "action": "reecrire",
+   "idee": "Le pouvoir de donner la vie, que l’Écriture réserve à Dieu, le Fils l’exerce comme le sien.",
+   "apres": "Faire mourir et faire vivre appartient à Dieu seul, et Anne le chantera à son tour : “Le Seigneur fait mourir et fait vivre” (1 Samuel 2:6). Ce pouvoir que l’Écriture réserve à Dieu, Jésus l’exerce comme le sien : “Comme le Père relève les morts et leur donne la vie, ainsi le Fils donne la vie à qui il veut” (Jean 5:21). En rendant la vie, le Fils fait l’œuvre propre de Dieu et se montre Dieu avec le Père.",
+   "raison": "",
+   "sources": [
+    "1 Samuel 2:6 ; Jean 5:21 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "32:43",
+   "action": "reecrire",
+   "idee": "L’adoration que le Cantique réserve à Dieu, la lettre aux Hébreux la rend au Fils, qui est Dieu.",
+   "apres": "La lettre aux Hébreux cite ce verset d’après la Septante, la traduction grecque : “Que tous les anges de Dieu l’adorent” (Hébreux 1:6). Dans le Cantique, cette adoration revient au Seigneur, qui vient de dire : “il n’y a pas d’autre dieu que moi” (Deutéronome 32:39). L’auteur l’applique au Fils, au moment où le Père “introduit de nouveau le Premier-né dans le monde”. Rendre au Fils l’adoration due à Dieu seul, c’est le confesser Dieu.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrews/1-6.htm (Pulpit et Ellicott : citation de Dt 32:43 selon la Septante)",
+    "Hébreux 1:6 ; Deutéronome 32:39 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "33:12",
+   "action": "supprimer",
+   "idee": "Benjamin, bien-aimé du Seigneur, repose auprès de lui.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre : la note reposait sur une interprétation géographique (Jérusalem en Benjamin) et un rapprochement libre avec le disciple bien-aimé.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "33:27",
+   "action": "reecrire",
+   "idee": "Dieu porte et maintient dans l’être tout ce qu’il a créé.",
+   "apres": "Dans sa dernière bénédiction, Moïse montre Dieu en dessous de son peuple, comme celui qui le porte. Le “Dieu des origines”, qui était avant toute chose, soutient ce qu’il a fait exister. Le Catéchisme le dit de toute créature : « Avec la création, Dieu n’abandonne pas sa créature à elle-même », « il la maintient à chaque instant dans l’être » (n° 301). Le croyant qui s’abandonne à lui s’appuie sur celui qui le fait vivre.",
+   "raison": "",
+   "sources": [
+    "CEC 301 (vatican.va/archive/FRA0013/__P1A.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "34:4",
+   "action": "reecrire",
+   "idee": "Le passage que Moïse n’a pas achevé, Jésus l’accomplit par sa Pâque.",
+   "apres": "Moïse voit le pays et meurt sur le seuil, à cause de son infidélité à Meriba (Deutéronome 32:51-52). Il reparaît aux côtés de Jésus à la Transfiguration, et Luc précise de quoi ils parlent : de “son exode, qu’il allait accomplir à Jérusalem” (Luc 9:31). Le mot grec, *exodos*, est celui qui nomme la sortie d’Égypte (Hébreux 11:22). Le passage que Moïse n’a pas achevé, Jésus l’accomplit par sa mort et sa résurrection, et il y fait entrer son peuple.",
+   "raison": "",
+   "sources": [
+    "Deutéronome 32:51-52 ; Luc 9:31 ; Hébreux 11:22 (Chérubin)",
+    "biblehub.com/greek/1841.htm (exodos : Lc 9:31, He 11:22, 2 P 1:15)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "34:6",
+   "action": "supprimer",
+   "idee": "Le tombeau de Moïse reste inconnu.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la note juxtaposait des faits (Jude 9, Transfiguration) sans idée doctrinale.",
+   "sources": []
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "34:9",
+   "action": "reecrire",
+   "idee": "Dieu se sert du geste de l’imposition des mains pour donner son Esprit.",
+   "apres": "Le texte relie la sagesse de Josué au geste de Moïse : l’esprit lui est venu par l’imposition des mains. Les apôtres feront de même : “Pierre et Jean leur imposèrent les mains, et ils reçurent l’Esprit Saint” (Actes des Apôtres 8:17). Le Catéchisme range la main parmi les symboles de l’Esprit et note que « c’est par l’imposition des mains des apôtres que l’Esprit Saint est donné » (n° 699). Dieu se sert d’un geste humain pour communiquer son Esprit.",
+   "raison": "",
+   "sources": [
+    "Actes des Apôtres 8:17 (Chérubin)",
+    "CEC 699 (vatican.va/archive/FRA0013/__P1V.HTM)"
+   ]
+  },
+  {
+   "livre": "deuteronome",
+   "ref": "34:10",
+   "action": "reecrire",
+   "idee": "Le face-à-face avec Dieu, privilège de Moïse, est promis à tous les élus.",
+   "apres": "Dieu connaissait Moïse “face à face”, et c’est son privilège unique. Au Sinaï, pourtant, Dieu lui avait dit : “l’homme ne peut me voir et rester en vie” (Exode 33:20). Ce que Moïse a connu en partie, Paul le promet aux croyants : “À présent, nous voyons dans un miroir, comme en énigme ; mais alors, ce sera face à face” (1 Corinthiens 13:12). L’Église enseigne qu’au ciel les saints voient Dieu « face à face » (Catéchisme, n° 1023).",
+   "raison": "",
+   "sources": [
+    "Exode 33:20 ; 1 Corinthiens 13:12 (Chérubin)",
+    "CEC 1023 (vatican.va/archive/FRA0013/__P2H.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Josué porte le nom de Jésus, « le Seigneur sauve » : il annonce celui qui sauve du péché.",
+   "apres": "Josué porte en hébreu le nom de *Yehoshoua*, « le Seigneur sauve », qui devient en grec *Iēsous*, Jésus. L’ange en donne le sens à Joseph : “tu lui donneras le nom de Jésus, car c’est lui qui sauvera son peuple de ses péchés” (Matthieu 1:21). Après Moïse, Josué fait entrer le peuple dans le pays promis ; Jésus, qui porte le même nom, fait entrer dans le salut.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/3091.htm (Yehoshua, « le Seigneur est salut »)",
+    "biblehub.com/text/hebrews/4-8.htm (Iēsous pour Josué)",
+    "Matthieu 1:21 (Chérubin)",
+    "CEC 430 (vatican.va/archive/FRA0013/__P1F.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "Lire sans cesse l’Écriture conduit à connaître le Christ.",
+   "apres": "Dieu demande au chef du peuple de garder l’Écriture sans cesse à la bouche. L’Église fait de ce conseil celui de tous les fidèles : le concile Vatican II les exhorte à acquérir le savoir du Christ « par la lecture fréquente des divines Écritures », et reprend la parole de saint Jérôme : « ignorer les Écritures, c’est ignorer le Christ » (Catéchisme, n° 133). Méditer la Loi jour et nuit mène à celui qu’elle annonce.",
+   "raison": "",
+   "sources": [
+    "CEC 133 (vatican.va/archive/FRA0013/__PT.HTM, citant Dei Verbum 25 et saint Jérôme)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "La force du croyant s’appuie sur la présence de Dieu.",
+   "apres": "Le courage demandé à Josué repose sur une raison : “le Seigneur, ton Dieu, est avec toi partout où tu iras”. L’Église appelle force « la vertu morale qui assure dans les difficultés la fermeté et la constance dans la poursuite du bien » (Catéchisme, n° 1808). Chez le croyant, cette fermeté s’appuie sur une présence, que Jésus promet à ses disciples : “je suis avec vous tous les jours, jusqu’à la fin du monde” (Matthieu 28:20).",
+   "raison": "",
+   "sources": [
+    "CEC 1808 (vatican.va/archive/FRA0013/__P5Z.HTM)",
+    "Matthieu 28:20 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "Le mensonge reste mauvais même pour une bonne cause ; on peut taire la vérité à qui n’y a pas droit.",
+   "apres": "Rahab ment pour sauver les envoyés d’Israël. Saint Augustin distingue ce que Dieu a récompensé en elle : sa bonté envers le peuple de Dieu, non sa tromperie (Contre le mensonge, 32). L’Église enseigne que « le mensonge est condamnable dans sa nature » (Catéchisme, n° 2485), et elle précise que « personne n’est tenu de révéler la vérité à qui n’a pas droit de la connaître » (n° 2489).",
+   "raison": "",
+   "sources": [
+    "Augustin, Contre le mensonge 32 (newadvent.org/fathers/1313.htm)",
+    "CEC 2485 (__P8F.HTM) et 2489 (__P8G.HTM), vatican.va"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "La foi naît de la parole entendue, et Dieu la fait naître même chez une païenne.",
+   "apres": "Rahab, une Cananéenne, confesse la foi d’Israël presque mot pour mot ; Moïse avait dit : “c’est le Seigneur qui est Dieu, en haut dans le ciel et en bas sur la terre” (Deutéronome 4:39). Elle n’a vu aucun prodige, elle a seulement “appris” ce que Dieu avait fait (Josué 2:10). Sa foi est née de ce qu’elle a entendu, comme Paul le dira : “la foi naît de la prédication entendue” (Romains 10:17).",
+   "raison": "",
+   "sources": [
+    "Deutéronome 4:39 ; Josué 2:10 ; Romains 10:17 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "2:13",
+   "action": "supprimer",
+   "idee": "Rahab demande le salut des siens.",
+   "apres": "",
+   "raison": "Le salut de la famille de Rahab est mieux porté par Josué 2:18-19 et 6:25 ; la note sur l’intercession conviendrait sous des dizaines de versets.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "Le cordon écarlate annonce le salut par le sang du Christ.",
+   "apres": "Le cordon écarlate noué à la fenêtre est le signe auquel les envoyés reconnaîtront la maison à épargner. Saint Clément de Rome y lit une annonce : par ce signe, dit-il, il était montré que la rédemption viendrait par le sang du Seigneur pour tous ceux qui croient et espèrent en Dieu (Première lettre aux Corinthiens, 12).",
+   "raison": "",
+   "sources": [
+    "Clément de Rome, Première lettre aux Corinthiens 12 (newadvent.org/fathers/1010.htm)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "2:19",
+   "action": "reecrire",
+   "idee": "Dieu sauve les siens en les rassemblant dans une même maison, figure de l’Église.",
+   "apres": "Le salut est promis à ceux qui restent dans la maison marquée, comme à la Pâque d’Égypte : “Aucun de vous ne franchira la porte de sa maison jusqu’au matin” (Exode 12:22). Dieu sauve en rassemblant les siens sous un même toit. Le Catéchisme emploie une image semblable pour l’Église, que les Pères voyaient « figurée par l’Arche de Noé qui seule sauve du déluge » (n° 845).",
+   "raison": "",
+   "sources": [
+    "Exode 12:22 (Chérubin)",
+    "CEC 845 (vatican.va/archive/FRA0013/__P23.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "L’arche précède le peuple ; Marie, arche de l’Alliance.",
+   "apres": "",
+   "raison": "Le rapprochement marial est mieux placé sous 2 Samuel 6 ou Luc 1 ; le verset lui-même ne porte pas de point de foi propre que la note de Josué 3:17 ne dise déjà.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Recevoir l’œuvre de Dieu demande de s’y préparer ; l’Église le demande avant la communion.",
+   "apres": "“Sanctifiez-vous” traduit l’hébreu *hitqaddeshou*, « mettez-vous à part », « consacrez-vous ». Le peuple se prépare la veille du jour où Dieu va agir. L’Église demande la même préparation avant la communion : « nous devons nous préparer à ce moment si grand et si saint », et « celui qui est conscient d’un péché grave doit recevoir le sacrement de la Réconciliation avant d’accéder à la communion » (Catéchisme, n° 1385).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/text/joshua/3-5.htm (hitqaddeshu, qadash, « être mis à part, consacré »)",
+    "CEC 1385 (vatican.va/archive/FRA0013/__P3X.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "3:17",
+   "action": "reecrire",
+   "idee": "Le passage du Jourdain préfigure le baptême.",
+   "apres": "Les prêtres tiennent l’arche au milieu du fleuve jusqu’à ce que tout Israël ait passé : Dieu demeure au milieu des eaux tant que son peuple traverse. Le Catéchisme y voit une figure du baptême : « le Baptême est préfiguré dans la traversée du Jourdain par laquelle le peuple de Dieu reçoit le don de la terre promise à la descendance d’Abraham, image de la vie éternelle » (n° 1222). C’est dans ce même Jourdain que Jésus sera baptisé (Marc 1:9).",
+   "raison": "",
+   "sources": [
+    "CEC 1222 (vatican.va/archive/FRA0013/__P3D.HTM)",
+    "Marc 1:9 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "Le mémorial biblique rend présents les actes de Dieu, ce que l’Eucharistie accomplit pour la Pâque du Christ.",
+   "apres": "Les douze pierres sont un “mémorial”, en hébreu *zikkaron*, le mot qui désigne aussi la Pâque (Exode 12:14). Le mémorial de l’Écriture « n’est pas seulement le souvenir des événements du passé » : quand on les célèbre, « ils deviennent d’une certaine façon présents et actuels » (Catéchisme, n° 1363). À la messe, l’Église fait ainsi mémoire de la Pâque du Christ, « et celle-ci devient présente » (n° 1364).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/2146.htm (zikkaron, Jos 4:7 et Ex 12:14)",
+    "CEC 1363-1364 (vatican.va/archive/FRA0013/__P3W.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "4:21",
+   "action": "supprimer",
+   "idee": "Les enfants demandent le sens des pierres.",
+   "apres": "",
+   "raison": "Le verset reprend Josué 4:6-7 ; la transmission de la foi en famille est portée par Juges 2:10, dont la note dit la même chose.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "4:24",
+   "action": "supprimer",
+   "idee": "Faire connaître la puissance de Dieu et craindre le Seigneur.",
+   "apres": "",
+   "raison": "La note sur la crainte de Dieu, don de l’Esprit, conviendrait sous des dizaines de versets ; le verset n’a pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "5:2",
+   "action": "reecrire",
+   "idee": "La seconde circoncision faite par Josué annonce celle du cœur, que le Christ opère.",
+   "apres": "Josué circoncit le peuple “une seconde fois”, avec des couteaux de pierre, à l’entrée du pays. Saint Justin, au IIe siècle, y voit l’annonce de la circoncision que le Christ opère dans le cœur des croyants : elle les purifie de l’idolâtrie et du péché, et les couteaux de pierre figurent les paroles des apôtres du Christ, la pierre d’angle (Dialogue avec Tryphon, 113-114). Paul l’appelle “la circoncision du Christ” (Colossiens 2:11).",
+   "raison": "",
+   "sources": [
+    "Justin, Dialogue avec Tryphon 113-114 (newadvent.org/fathers/01288.htm)",
+    "Colossiens 2:11 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "5:9",
+   "action": "supprimer",
+   "idee": "Dieu enlève le déshonneur de l’Égypte.",
+   "apres": "",
+   "raison": "L’idée baptismale est déjà portée par Josué 5:2 et 3:17, et la lecture attribuée aux Pères n’a pu être vérifiée.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "5:11",
+   "action": "reecrire",
+   "idee": "La manne cesse à l’entrée du pays ; Jésus donne le pain qui fait vivre pour toujours, viatique du dernier passage.",
+   "apres": "La manne, nourriture de la route au désert, cesse le lendemain, au seuil du pays promis (Josué 5:12). Jésus se présente comme le pain qui la dépasse : “Vos pères ont mangé la manne dans le désert, et ils sont morts” (Jean 6:49), et “Si quelqu’un mange de ce pain, il vivra pour toujours” (Jean 6:51). L’Église le donne aux mourants comme viatique, « sacrement du passage de la mort à la vie, de ce monde vers le Père » (Catéchisme, n° 1524).",
+   "raison": "",
+   "sources": [
+    "Josué 5:12 ; Jean 6:49-51 (Chérubin)",
+    "CEC 1524 (vatican.va/archive/FRA0013/__P4I.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "5:14",
+   "action": "reecrire",
+   "idee": "Le chef de l’armée du Seigneur est, selon saint Justin, le Fils avant l’Incarnation.",
+   "apres": "L’homme à l’épée ne se range dans aucun camp humain : il commande “l’armée du Seigneur”, et Josué se prosterne devant lui. Saint Justin, au IIe siècle, cite cette apparition parmi celles où se montre, avant l’Incarnation, celui qui est engendré du Père avant toutes les créatures (Dialogue avec Tryphon, 62). La suite du récit le confirme : il fait ôter ses sandales à Josué, comme Dieu l’avait fait pour Moïse devant le buisson (Exode 3:5).",
+   "raison": "",
+   "sources": [
+    "Justin, Dialogue avec Tryphon 62 (newadvent.org/fathers/01285.htm)",
+    "Exode 3:5 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "5:15",
+   "action": "supprimer",
+   "idee": "Le lieu est saint, Josué ôte ses sandales.",
+   "apres": "",
+   "raison": "Le geste est déjà commenté sous Exode 3:5, dont la note porte la même idée ; la note de Josué 5:14 y renvoie.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "6:20",
+   "action": "reecrire",
+   "idee": "Jéricho tombe par la foi, non par la force des armes.",
+   "apres": "Les murailles tombent sans assaut, après sept jours de marche autour de la ville et au cri du peuple. La lettre aux Hébreux attribue cette victoire à la foi : “Par la foi, les murailles de Jéricho tombèrent, après qu’on en eut fait le tour pendant sept jours” (Hébreux 11:30). Israël a obéi à un ordre qui semblait sans effet, et Dieu a agi.",
+   "raison": "",
+   "sources": [
+    "Hébreux 11:30 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "6:21",
+   "action": "reecrire",
+   "idee": "L’Ancien Testament contient de l’imparfait et du provisoire, qui fait partie de la pédagogie de Dieu.",
+   "apres": "L’interdit, en hébreu *ḥérem*, voue à la destruction tout ce que contient la ville. L’Église ne cache pas ce que ces pages ont de dur : les livres de l’Ancien Testament, dit le Catéchisme avec le concile Vatican II, « contiennent de l’imparfait et du provisoire », et montrent pourtant « toute la divine pédagogie de l’amour salvifique de Dieu » (n° 122). Dieu a conduit son peuple pas à pas, jusqu’au Christ qui commande : “aimez vos ennemis” (Matthieu 5:44).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/2764.htm (cherem, Jos 6:17-18 ; 7:1)",
+    "CEC 122 (vatican.va/archive/FRA0013/__PS.HTM, d’après Dei Verbum 15)",
+    "Matthieu 5:44 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "6:25",
+   "action": "reecrire",
+   "idee": "Une étrangère pécheresse entre dans la lignée du Messie.",
+   "apres": "Rahab, la Cananéenne de Jéricho, devient membre du peuple qu’elle a protégé. Matthieu la nomme dans la généalogie de Jésus : “Salmôn engendra Booz, dont la mère était Rahab” (Matthieu 1:5). Une étrangère, connue comme prostituée, compte parmi les ancêtres du Messie. Le Fils de Dieu entre dans une famille humaine telle qu’elle est, avec les païens et les pécheurs qu’il vient sauver.",
+   "raison": "",
+   "sources": [
+    "Matthieu 1:5 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "7:1",
+   "action": "reecrire",
+   "idee": "Le péché d’un seul atteint tout le peuple : c’est la communion des saints vue du côté du péché.",
+   "apres": "Akan est seul à voler, et le texte dit pourtant : “les fils d’Israël commirent une grande infidélité”. Le péché d’un membre atteint tout le peuple. L’Église enseigne cette solidarité dans la communion des saints : « Le moindre de nos actes fait dans la charité retentit au profit de tous », et « tout péché nuit à cette communion » (Catéchisme, n° 953).",
+   "raison": "",
+   "sources": [
+    "CEC 953 (vatican.va/archive/FRA0013/__P25.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "7:19",
+   "action": "reecrire",
+   "idee": "Avouer sa faute rend gloire à Dieu.",
+   "apres": "Le mot hébreu traduit par “confession”, *todah*, veut dire aussi « louange » et « action de grâce ». Avouer sa faute, c’est reconnaître que Dieu est juste, et c’est déjà lui rendre gloire. Le Catéchisme compte l’aveu des péchés parmi les actes du pénitent dans le sacrement de pénitence (n° 1455), et Jean promet : “Si nous confessons nos péchés, lui, fidèle et juste, nous pardonne nos péchés et nous purifie de toute injustice” (1 Jean 1:9).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/8426.htm (todah : action de grâce, louange, confession ; Jos 7:19)",
+    "1 Jean 1:9 (Chérubin)",
+    "CEC 1455 (titre de section « Les actes du pénitent », vatican.va/archive/FRA0013/__P48.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "7:21",
+   "action": "reecrire",
+   "idee": "Le péché commence dans le désir, que vise le dernier commandement.",
+   "apres": "Akan avoue en trois verbes : j’ai vu, j’ai convoité, j’ai pris. Ève avait suivi le même chemin : elle “vit” le fruit, puis “en prit” (Genèse 3:6). Le verbe hébreu de la convoitise, *ḥamad*, est celui du dernier commandement : “Tu ne convoiteras pas” (Exode 20:17). Dieu veille sur le désir lui-même, là où le péché commence avant de devenir un acte.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/2530.htm (chamad, Ex 20:17 et Jos 7:21)",
+    "Genèse 3:6 ; Exode 20:17 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "7:26",
+   "action": "reecrire",
+   "idee": "Le lieu du péché devient, par la miséricorde de Dieu, une porte d’espérance.",
+   "apres": "Akor veut dire « trouble », « malheur » : le lieu garde le souvenir de la faute et de son châtiment. Osée reprend ce nom pour annoncer l’avenir : “je ferai de la vallée d’Akor une porte d’espérance” (Osée 2:17). Dans la bouche du prophète, Dieu parle de son peuple infidèle qu’il ramène à lui. Par sa miséricorde, le lieu du péché devient celui où commence le retour.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/5911.htm (Akor, « trouble » ; Jos 7:24, 26 ; Os 2:15/17)",
+    "Osée 2:17 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "8:31",
+   "action": "supprimer",
+   "idee": "Holocaustes et sacrifices de paix sur l’autel d’Ébal.",
+   "apres": "",
+   "raison": "La note reliait de façon générale les sacrifices anciens à l’Eucharistie, idée qui conviendrait sous des dizaines de versets ; le verset n’a pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "8:35",
+   "action": "reecrire",
+   "idee": "Toute l’Écriture est donnée à tout le peuple ; l’Église ouvre largement les trésors de la Bible.",
+   "apres": "Josué lit toute la Loi, bénédictions et malédictions, sans omettre un mot, devant l’assemblée entière. La Parole est donnée en entier au peuple entier. Le concile Vatican II a voulu que la messe fasse de même : « on ouvrira plus largement les trésors de la Bible », pour présenter aux fidèles « avec plus de richesse la table de la Parole de Dieu » (Sacrosanctum Concilium, n° 51).",
+   "raison": "",
+   "sources": [
+    "Josué 8:34 (Chérubin)",
+    "Sacrosanctum Concilium 51 (vatican.va, version française)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "9:14",
+   "action": "reecrire",
+   "idee": "Avant de décider, le croyant demande la lumière de Dieu ; le conseil est un don de l’Esprit.",
+   "apres": "Les Israélites examinent les provisions des Gabaonites et se fient à ce qu’ils voient, sans consulter le Seigneur : ils décident sans prier. L’Église compte le conseil parmi les sept dons du Saint-Esprit (Catéchisme, n° 1831), annoncés par Isaïe : “esprit de conseil et de force” (Isaïe 11:2). Le croyant qui doit choisir demande cette lumière à Dieu avant de s’engager.",
+   "raison": "",
+   "sources": [
+    "CEC 1831 (vatican.va/archive/FRA0013/__P61.HTM)",
+    "Isaïe 11:2 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "9:19",
+   "action": "reecrire",
+   "idee": "Une promesse faite au nom de Dieu engage l’honneur de Dieu.",
+   "apres": "Les Gabaonites ont menti, et les chefs tiennent pourtant leur serment, parce qu’il a été prêté “par le Seigneur”. Le Catéchisme dit pourquoi : « Les promesses faites à autrui au nom de Dieu engagent l’honneur, la fidélité, la véracité et l’autorité divines » (n° 2147). Bien plus tard, Saül violera ce serment en tuant les Gabaonites, et une famine frappera le pays (2 Samuel 21:1).",
+   "raison": "",
+   "sources": [
+    "CEC 2147 (vatican.va/archive/FRA0013/__P7D.HTM)",
+    "2 Samuel 21:1 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "10:13",
+   "action": "reecrire",
+   "idee": "L’Écriture parle du monde selon les apparences ; elle enseigne ce qui sert au salut.",
+   "apres": "Le texte cite le Livre du Juste et décrit le ciel tel qu’on le voit. Léon XIII l’a rappelé dans l’encyclique Providentissimus Deus (1893) : l’Esprit Saint, par les auteurs sacrés, n’a pas voulu enseigner la nature intime du monde visible, qui ne sert pas au salut, et ces auteurs décrivent les choses comme elles apparaissent aux sens. Le récit enseigne ce qui sert au salut : le Seigneur a écouté la voix d’un homme et combattu pour son peuple (Josué 10:14).",
+   "raison": "",
+   "sources": [
+    "Léon XIII, Providentissimus Deus 18 (vatican.va)",
+    "Josué 10:14 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "10:14",
+   "action": "supprimer",
+   "idee": "Dieu écoute la prière d’un homme.",
+   "apres": "",
+   "raison": "L’idée est reprise à la fin de la note de Josué 10:13 ; la note sur la prière de demande conviendrait sous des dizaines de versets.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "11:6",
+   "action": "supprimer",
+   "idee": "Ne pas fonder sa force sur les chars et les chevaux.",
+   "apres": "",
+   "raison": "L’idée est portée par Psaumes 20:8, qui a sa note sur la même confiance en Dieu plutôt qu’en la force des armes.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "11:20",
+   "action": "reecrire",
+   "idee": "Dieu n’est pas la cause du mal moral : il le permet en respectant la liberté.",
+   "apres": "Le texte attribue au Seigneur l’endurcissement des rois de Canaan, comme celui de Pharaon. L’Église lit ces mots à la lumière de toute la foi : « Dieu n’est en aucune façon, ni directement ni indirectement, la cause du mal moral. Il le permet cependant, respectant la liberté de sa créature, et, mystérieusement, il sait en tirer le bien » (Catéchisme, n° 311). Le cœur se ferme par le refus de l’homme, que Dieu laisse faire.",
+   "raison": "",
+   "sources": [
+    "CEC 311 (vatican.va/archive/FRA0013/__P1A.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "13:1",
+   "action": "supprimer",
+   "idee": "Il reste un grand pays à conquérir.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la lecture d’Origène n’a pu être vérifiée, et l’appel au combat spirituel conviendrait sous des dizaines de versets.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "13:33",
+   "action": "supprimer",
+   "idee": "Le Seigneur est l’héritage de Lévi.",
+   "apres": "",
+   "raison": "L’idée est portée par Nombres 18:20, où Dieu la dit lui-même et qui a sa note sur la même vocation.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "14:14",
+   "action": "supprimer",
+   "idee": "Caleb a pleinement suivi le Seigneur.",
+   "apres": "",
+   "raison": "L’appel universel à la sainteté conviendrait sous des dizaines de versets ; il est porté par Genèse 17:1.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "15:8",
+   "action": "reecrire",
+   "idee": "La vallée de Hinnom a donné son nom à la géhenne, dont Jésus parle pour dire l’enfer.",
+   "apres": "La frontière de Juda passe par la vallée de Ben-Hinnom, au sud de Jérusalem. On y brûla plus tard des enfants en sacrifice, au Topheth, ce que Jérémie dénonce (Jérémie 7:31). De son nom hébreu, *gê Hinnom*, « vallée de Hinnom », vient le grec *geenna*, la géhenne. Jésus prend ce mot pour parler de l’enfer, et le Catéchisme rappelle qu’il « parle souvent de la géhenne du feu qui ne s’éteint pas » (n° 1034).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/greek/1067.htm (geenna, de gê Hinnom)",
+    "Jérémie 7:31 (Chérubin)",
+    "CEC 1034 (vatican.va/archive/FRA0013/__P2J.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "17:4",
+   "action": "supprimer",
+   "idee": "Les filles de Çelophhad reçoivent leur héritage.",
+   "apres": "",
+   "raison": "L’idée est portée par Nombres 27:7, où Dieu leur donne raison et qui a sa note.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "18:1",
+   "action": "supprimer",
+   "idee": "La tente de la rencontre dressée à Silo.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la note juxtaposait des faits sur Silo sans idée doctrinale nette.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "18:3",
+   "action": "supprimer",
+   "idee": "Les tribus tardent à prendre possession du pays.",
+   "apres": "",
+   "raison": "La note sur la coopération entre la grâce et la liberté conviendrait sous des dizaines de versets.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "18:10",
+   "action": "supprimer",
+   "idee": "Le partage par le sort devant le Seigneur.",
+   "apres": "",
+   "raison": "L’idée est portée par Proverbes 16:33, qui a sa note sur le sort jeté devant le Seigneur et le choix de Matthias.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "19:49",
+   "action": "supprimer",
+   "idee": "Josué reçoit son héritage en dernier.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la note tirait du récit une leçon sur le service qu’il ne dit pas.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "20:6",
+   "action": "supprimer",
+   "idee": "La mort du grand prêtre libère le meurtrier involontaire.",
+   "apres": "",
+   "raison": "L’idée est portée par Nombres 35:25, qui a sa note sur la même figure, avec saint Ambroise et saint Jérôme.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "21:44",
+   "action": "reecrire",
+   "idee": "Le repos donné par Josué annonçait le repos de Dieu.",
+   "apres": "Dieu donne à Israël “le repos de tous côtés”, et la promesse semble accomplie. La lettre aux Hébreux regarde plus loin : “si Josué leur avait donné le repos, Dieu n’aurait pas parlé, après cela, d’un autre jour” (Hébreux 4:8). Le repos du pays annonçait celui de Dieu lui-même : “Il reste donc un repos de sabbat pour le peuple de Dieu” (Hébreux 4:9).",
+   "raison": "",
+   "sources": [
+    "Hébreux 4:8-9 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "21:45",
+   "action": "supprimer",
+   "idee": "Aucune bonne parole de Dieu n’est restée sans effet.",
+   "apres": "",
+   "raison": "La même phrase revient en Josué 23:14 et 1 Rois 8:56 ; la fidélité de Dieu à sa parole est portée par la note de Deutéronome 32:4.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "22:16",
+   "action": "supprimer",
+   "idee": "Un second autel pris pour une rupture.",
+   "apres": "",
+   "raison": "Le rapprochement avec l’unité de l’Église était forcé ; l’épisode est commenté sous Josué 22:31.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "22:31",
+   "action": "reecrire",
+   "idee": "Écouter avant de juger : interpréter le prochain dans le sens le plus favorable.",
+   "apres": "Les tribus de l’est avaient bâti un autel, et le reste d’Israël s’était réuni pour leur faire la guerre (Josué 22:12). Pinhas les écoute d’abord, puis reconnaît qu’il n’y a pas eu d’infidélité. Le Catéchisme demande cette prudence : « chacun veillera à interpréter autant que possible dans un sens favorable les pensées, paroles et actions de son prochain » (n° 2478), et il cite saint Ignace : « Tout bon chrétien doit être plus prompt à sauver la proposition du prochain qu’à la condamner ».",
+   "raison": "",
+   "sources": [
+    "Josué 22:12 (Chérubin)",
+    "CEC 2478 (vatican.va/archive/FRA0013/__P8F.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "23:7",
+   "action": "supprimer",
+   "idee": "Ne pas servir les dieux des nations.",
+   "apres": "",
+   "raison": "La note sur l’idolâtrie conviendrait sous des dizaines de versets ; le verset n’a pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "23:11",
+   "action": "supprimer",
+   "idee": "Aimer le Seigneur.",
+   "apres": "",
+   "raison": "Le commandement de l’amour est porté par Deutéronome 6:5, qui a sa note.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "23:14",
+   "action": "reecrire",
+   "idee": "Le croyant regarde sa mort à la lumière de la fidélité de Dieu.",
+   "apres": "Josué s’en va “par le chemin de toute la terre”, une façon biblique de nommer la mort que David reprendra presque mot pour mot (1 Rois 2:2). Il la regarde en face et rappelle que Dieu a tenu toutes ses promesses. Cette fidélité éclaire la mort du croyant, et le Catéchisme l’affirme : « Grâce au Christ, la mort chrétienne a un sens positif » (n° 1010).",
+   "raison": "",
+   "sources": [
+    "1 Rois 2:2 (Chérubin)",
+    "CEC 1010 (vatican.va/archive/FRA0013/__P2D.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "24:2",
+   "action": "reecrire",
+   "idee": "L’élection est l’initiative gratuite de Dieu, qui appelle Abraham d’une famille idolâtre.",
+   "apres": "Le récit de l’histoire sainte commence par un aveu : les pères d’Israël “servaient d’autres dieux”. Dieu est venu prendre Abraham “d’au-delà du Fleuve” (Josué 24:3), dans une famille qui ne le connaissait pas. Le Catéchisme situe là le commencement de l’histoire du salut : « Pour rassembler l’humanité dispersée, Dieu élit Abram » (n° 59). L’élection vient de Dieu seul, qui appelle celui qu’il veut là où il se trouve.",
+   "raison": "",
+   "sources": [
+    "Josué 24:3 (Chérubin)",
+    "CEC 59 (vatican.va/archive/FRA0013/__PH.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "24:13",
+   "action": "reecrire",
+   "idee": "Personne ne peut mériter la grâce première : tout commence par le don de Dieu.",
+   "apres": "Une terre qu’on n’a pas travaillée, des villes qu’on n’a pas bâties, des vignes qu’on n’a pas plantées : Israël vit de ce qu’il a reçu. L’Église dit la même chose de la grâce : « L’initiative appartenant à Dieu dans l’ordre de la grâce, personne ne peut mériter la grâce première, à l’origine de la conversion, du pardon et de la justification » (Catéchisme, n° 2010). Le croyant commence par recevoir.",
+   "raison": "",
+   "sources": [
+    "CEC 2010 (vatican.va/archive/FRA0013/__P6U.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "24:15",
+   "action": "reecrire",
+   "idee": "La famille croyante est une Église domestique.",
+   "apres": "Josué parle pour lui et pour sa maison : la foi se vit en famille. Les premiers chrétiens devenaient croyants « avec toute leur maison », rappelle le Catéchisme (n° 1655 ; Actes des Apôtres 18:8), et le concile Vatican II appelle la famille, d’une vieille expression, l’« Ecclesia domestica », l’Église domestique (Lumen gentium, n° 11 ; Catéchisme, n° 1656).",
+   "raison": "",
+   "sources": [
+    "Actes des Apôtres 18:8 (Chérubin)",
+    "CEC 1655-1656 (vatican.va/archive/FRA0013/__P50.HTM, citant LG 11)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "24:19",
+   "action": "reecrire",
+   "idee": "La fidélité à Dieu dépasse les forces humaines : la grâce la donne et l’achève.",
+   "apres": "Le peuple vient de promettre, et Josué répond : “Vous ne pourrez pas servir le Seigneur”. Il avertit Israël que la fidélité à un Dieu saint dépasse ses forces. Jésus le dira à ses disciples : “sans moi, vous ne pouvez rien faire” (Jean 15:5). L’Église enseigne que la grâce donne aussi d’aller jusqu’au bout : « Dieu achève en nous ce qu’il a commencé » (Catéchisme, n° 2001, d’après saint Augustin).",
+   "raison": "",
+   "sources": [
+    "Jean 15:5 (Chérubin)",
+    "CEC 2001 (vatican.va/archive/FRA0013/__P6T.HTM)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "24:22",
+   "action": "reecrire",
+   "idee": "L’Alliance se renouvelle par un engagement libre, comme les promesses du baptême à la nuit pascale.",
+   "apres": "Le peuple se déclare lui-même témoin de son choix : l’Alliance est renouvelée par un engagement libre et public. L’Église fait renouveler de même l’engagement du baptême : elle célèbre chaque année, dans la nuit pascale, « le renouvellement des promesses du Baptême » (Catéchisme, n° 1254). Les baptisés y redisent librement le choix fait pour eux ou par eux, comme Israël à Sichem écarte ses idoles pour servir le Seigneur (Josué 24:23).",
+   "raison": "",
+   "sources": [
+    "CEC 1254 (vatican.va/archive/FRA0013/__P3F.HTM)",
+    "Josué 24:23 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "josue",
+   "ref": "24:31",
+   "action": "supprimer",
+   "idee": "Israël reste fidèle tant que vivent les témoins.",
+   "apres": "",
+   "raison": "L’idée de la foi qui ne se transmet pas d’elle-même est portée par Juges 2:10, que la note citait et qui a la sienne.",
+   "sources": []
+  },
+  {
+   "livre": "josue",
+   "ref": "24:32",
+   "action": "reecrire",
+   "idee": "Dieu tient sa promesse au-delà de la mort de celui qui a cru.",
+   "apres": "Joseph avait demandé qu’on emporte ses os d’Égypte (Genèse 50:25). La lettre aux Hébreux voit dans cette demande un acte de foi : “Par la foi, Joseph, à sa fin, évoqua l’exode des fils d’Israël et donna des ordres au sujet de ses ossements” (Hébreux 11:22). Après l’Exode et la conquête, ses ossements reposent enfin dans le pays promis : Dieu a tenu parole au-delà de la mort de celui qui avait cru.",
+   "raison": "",
+   "sources": [
+    "Genèse 50:25 ; Hébreux 11:22 (Chérubin)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1125 @@
+{
+ "unite": 8,
+ "decisions": [
+  {
+   "livre": "1-samuel",
+   "ref": "10:9",
+   "action": "reecrire",
+   "idee": "La conversion est d’abord l’œuvre de Dieu, qui donne un cœur nouveau, et ce don appelle la libre réponse de l’homme.",
+   "apres": "L’hébreu dit que Dieu « tourna » pour Saül *lev aḥer*, « un autre cœur ». Samuel l’avait annoncé : “tu seras changé en un autre homme” (1 Samuel 10:6). Le changement vient de Dieu, avant tout effort de Saül : la grâce prend l’initiative. L’Église enseigne que cette libre initiative de Dieu appelle la libre réponse de l’homme (Catéchisme, n° 2002). Saül a reçu un cœur nouveau ; la suite du livre dira s’il y est resté fidèle.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/1_samuel/10-9.htm (wayyahafokh, Strong 2015 « tourner » ; aḥer lev)",
+    "vatican.va/archive/FRA0013/__P6T.HTM (n° 2002)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "11:13",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le verset n’a pas de point de foi qui lui soit propre ; l’idée que la victoire vient de Dieu est mieux portée par 1 Samuel 14:6 et 17:45, qui ont leur note.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "12:3",
+   "action": "reecrire",
+   "idee": "Celui qui exerce une autorité en répond devant Dieu, et se laisser acheter est une faute contre la justice.",
+   "apres": "Samuel se soumet au jugement du peuple “devant le Seigneur et devant son oint” : celui qui a gouverné rend des comptes. Le “présent pour fermer les yeux” est en hébreu un *kopher*, la somme qui achète un juge. L’Église range parmi les fautes contre la justice « la corruption par laquelle on détourne le jugement de ceux qui doivent prendre des décisions selon le droit » (Catéchisme, n° 2409).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/1_samuel/12-3.htm (kopher, Strong 3724, « pot-de-vin, rançon »)",
+    "vatican.va/archive/FRA0013/__P86.HTM (n° 2409)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "12:23",
+   "action": "reecrire",
+   "idee": "Prier pour ceux dont on a la charge est un devoir envers Dieu ; y manquer serait un péché.",
+   "apres": "Le peuple vient de supplier Samuel : “Prie le Seigneur, ton Dieu, pour tes serviteurs” (1 Samuel 12:19). Samuel répond que cesser de prier pour eux serait “pécher contre le Seigneur”, alors même que ce peuple l’a écarté en réclamant un roi. Prier pour les autres devient ici un devoir envers Dieu lui-même. Le Catéchisme dit de l’intercession que demander en faveur d’un autre est « le propre d’un cœur accordé à la miséricorde de Dieu » (n° 2635).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P93.HTM (n° 2635)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "13:9",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La faute de Saül, qui n’attend pas Samuel comme il en avait reçu l’ordre, est portée par 13:14 et surtout par 15:22 (obéir vaut mieux que sacrifier). La note plaquait sur ce verset la doctrine du sacerdoce ministériel, que le récit ne porte pas (David et Salomon offrent aussi des sacrifices).",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "13:14",
+   "action": "reecrire",
+   "idee": "Dieu choisit lui-même celui qu’il appelle, et son choix de David prépare la venue du Sauveur.",
+   "apres": "Le peuple avait réclamé Saül ; Dieu cherche lui-même l’homme qu’il veut, “selon son cœur”. À la synagogue d’Antioche de Pisidie, Paul reprend ces mots : “J’ai trouvé David, fils de Jessé, un homme selon mon cœur”, et il enchaîne aussitôt : “De sa descendance, selon sa promesse, Dieu a fait sortir pour Israël un Sauveur, Jésus” (Actes 13:22-23). En choisissant David, Dieu préparait déjà la venue du Christ.",
+   "raison": "",
+   "sources": [
+    "Actes 13:14.22-23 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "14:6",
+   "action": "reecrire",
+   "idee": "La puissance de Dieu ne dépend pas des moyens humains, et la foi compte sur elle.",
+   "apres": "Les mots “rien n’empêche” traduisent l’hébreu *ma‘tsor*, « entrave », « obstacle » : la puissance de Dieu ne bute sur aucune limite, ni le petit nombre ni la faiblesse des hommes. Jonathan risque l’attaque sur cette seule certitude. Paul a reçu la même assurance pour sa propre faiblesse : “Ma grâce te suffit, car la puissance se déploie tout entière dans la faiblesse” (2 Corinthiens 12:9).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/1_samuel/14-6.htm (ma‘tsor, Strong 4622, « restraint, hindrance »)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "14:44",
+   "action": "reecrire",
+   "idee": "Un serment qui oblige à commettre une injustice ne lie pas : le tenir serait pécher.",
+   "apres": "Saül s’est lié par un serment imprudent (1 Samuel 14:24), et il est prêt à faire mourir son fils pour le tenir. Le peuple s’y oppose, et “le peuple racheta Jonathan” (1 Samuel 14:45). Saint Thomas d’Aquin l’enseigne : un serment ne doit pas être tenu quand le tenir entraîne un péché, et celui qui jure de faire le mal pèche en jurant puis pèche encore en tenant parole (Somme théologique, II-II, question 89, article 7).",
+   "raison": "",
+   "sources": [
+    "newadvent.org/summa/3089.htm (II-II q. 89 a. 7, corps et réponse 2)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "15:3",
+   "action": "reecrire",
+   "idee": "L’Église reconnaît dans l’Ancien Testament des pages imparfaites, témoins d’une pédagogie divine qui s’accomplit dans l’Évangile, et ne les donne pas pour modèle.",
+   "apres": "L’ordre “voue à l’interdit” emploie le verbe hébreu *ḥaram* : tout ce qui est pris à l’ennemi est retiré de l’usage humain et détruit, comme réservé à Dieu. L’Église ne donne pas en exemple cette pratique des guerres anciennes. Le concile Vatican II dit des livres de l’Ancien Testament que, « bien qu’ils contiennent de l’imparfait et du caduc », c’est-à-dire du dépassé, ils « sont pourtant les témoins d’une véritable pédagogie divine » (Dei Verbum, n° 15). Cette éducation s’achève dans l’Évangile : “aimez vos ennemis” (Matthieu 5:44).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/1_samuel/15-3.htm (ḥaram, Strong 2763, « vouer à un usage religieux »)",
+    "vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (n° 15)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "15:11",
+   "action": "reecrire",
+   "idee": "Dieu ne change pas : quand l’Écriture dit qu’il « se repent », elle exprime en langage humain sa réponse à l’homme qui se détourne.",
+   "apres": "Le verbe hébreu est *niḥamti*, de *naḥam*, « regretter ». Le même chapitre emploie ce verbe pour dire l’inverse : “La Gloire d’Israël ne ment pas et ne se repent pas, car il n’est pas un homme, pour se repentir” (1 Samuel 15:29). L’Écriture parle de Dieu avec des mots d’homme pour dire sa peine devant le refus de Saül. Dieu, lui, ne change pas : il « demeure toujours fidèle à Lui-même et à ses promesses » (Catéchisme, n° 212). C’est Saül qui s’est détourné.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/1_samuel/15-11.htm et 15-29.htm (naḥam, Strong 5162, dans les deux versets)",
+    "vatican.va/archive/FRA0013/__P17.HTM (n° 212)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "15:22",
+   "action": "reecrire",
+   "idee": "Le sacrifice que Dieu attend est l’obéissance du cœur, que le Christ accomplit en offrant sa propre volonté.",
+   "apres": "Saül a gardé le meilleur du bétail voué à l’interdit, “pour le sacrifier au Seigneur” (1 Samuel 15:21). Samuel répond que Dieu cherche d’abord la docilité à sa voix. La lettre aux Hébreux montre le Christ entrant dans le monde avec cette parole : “Tu n’as voulu ni sacrifice ni offrande, mais tu m’as formé un corps”, puis “Voici, je viens, ô Dieu, pour faire ta volonté” (Hébreux 10:5-7). Le sacrifice qui sauve le monde est une obéissance.",
+   "raison": "",
+   "sources": [
+    "Hébreux 10:5-7 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "15:30",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée de la vraie contrition est mieux portée par 2 Samuel 12:13, où David avoue sa faute sans chercher à sauver la face ; la note répétait la même définition du concile de Trente.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "16:7",
+   "action": "reecrire",
+   "idee": "Dieu juge l’homme sur son cœur, le centre caché où il décide et se tient devant lui.",
+   "apres": "Samuel croyait voir le roi dans Éliab, l’aîné (1 Samuel 16:6). Dieu regarde ailleurs. Le “cœur”, en hébreu *lev*, désigne dans la Bible l’intérieur de la personne : ce qu’elle pense, ce qu’elle aime, ce qu’elle choisit. Le Catéchisme le dit du cœur : « Il est le lieu de la décision » (n° 2563). C’est là que Dieu choisit et juge.",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P8U.HTM (n° 2563)",
+    "biblehub.com/interlinear/1_samuel/10-9.htm (lev, Strong 3820)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "16:13",
+   "action": "reecrire",
+   "idee": "L’onction et le don de l’Esprit vont ensemble ; le chrétien les reçoit dans la confirmation.",
+   "apres": "L’huile versée et l’Esprit qui “fondit sur David” arrivent le même jour : le geste visible accompagne le don invisible de Dieu. L’Église garde ce lien dans la confirmation, où le baptisé est oint du saint chrême, une huile parfumée : « Par cette onction, le confirmand reçoit “la marque”, le sceau de l’Esprit Saint » (Catéchisme, n° 1295). Comme David, il reçoit l’Esprit pour la mission que Dieu lui confie.",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P3M.HTM (n° 1295)",
+    "vatican.va/archive/FRA0013/__P3L.HTM (n° 1289, chrême)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "16:14",
+   "action": "reecrire",
+   "idee": "L’Esprit de Dieu est un don que l’infidélité peut faire perdre ; David pécheur priera pour le garder.",
+   "apres": "Le verset précédent disait de David que l’Esprit “ne le quitta plus” (1 Samuel 16:13). De Saül, qui a rejeté la parole de Dieu, l’Esprit s’est retiré. L’Esprit est un don, que l’infidélité peut faire perdre. David s’en souviendra après sa propre faute, dans le psaume composé “quand le prophète Natan vint le trouver” (Psaumes 51:2) : “Ne me chasse pas loin de ta présence, ne me reprends pas ton Esprit Saint” (Psaumes 51:13).",
+   "raison": "",
+   "sources": [
+    "Psaumes 51:2.13 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "16:23",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note portait sur la musique sacrée en général (Sacrosanctum Concilium), une idée qui conviendrait sous des dizaines de versets ; le verset ne porte pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "17:45",
+   "action": "reecrire",
+   "idee": "Venir au nom du Seigneur, c’est s’appuyer sur Dieu lui-même ; le chrétien invoque de la même façon le nom de Jésus.",
+   "apres": "Goliath compte sur l’épée, la lance et le javelot ; David vient avec le nom du Seigneur, c’est-à-dire avec Dieu lui-même, qu’il appelle à combattre pour lui. Il le dit aussitôt : “ce n’est ni par l’épée ni par la lance que le Seigneur sauve” (1 Samuel 17:47). Le chrétien a reçu un nom à invoquer de la même façon, celui de Jésus : « L’invocation du saint Nom de Jésus est le chemin le plus simple de la prière continuelle » (Catéchisme, n° 2668).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P9A.HTM (n° 2668)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "17:51",
+   "action": "reecrire",
+   "idee": "Le Christ a vaincu le diable avec ses propres armes : par sa mort, il a détruit celui qui tenait le pouvoir de la mort.",
+   "apres": "David achève Goliath avec l’épée de Goliath. Saint Augustin y voit le Christ, notre David, qui a renversé le diable avec ses propres armes (Commentaire du psaume 144). La lettre aux Hébreux dit comment : le Christ a pris notre chair “afin de réduire à l’impuissance, par sa mort, celui qui détenait le pouvoir de la mort, c’est-à-dire le diable” (Hébreux 2:14).",
+   "raison": "",
+   "sources": [
+    "newadvent.org/fathers/1801144.htm (Augustin, Exposition on Psalm 144, titre « contre Goliath »)",
+    "Hébreux 2:14 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "18:1",
+   "action": "reecrire",
+   "idee": "L’amitié est un grand bien, et le Christ lui donne son plus haut sens en appelant ses disciples ses amis.",
+   "apres": "Les mots “se lia” traduisent l’hébreu *niqsherah*, du verbe *qashar*, « nouer » : l’âme de Jonathan est nouée à celle de David. Cette amitié tiendra dans l’épreuve, au prix de la faveur d’un père et d’un trône. L’Église tient l’amitié pour « un grand bien pour tous » (Catéchisme, n° 2347). Jésus lui donne son sens le plus haut quand il dit à ses disciples : “je vous appelle mes amis” (Jean 15:15).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/1_samuel/18-1.htm (qashar, Strong 7194, « lier »)",
+    "vatican.va/archive/FRA0013/__P80.HTM (n° 2347)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "18:9",
+   "action": "reecrire",
+   "idee": "L’envie, tristesse devant le bien d’autrui, est un vice capital qui conduit au pire.",
+   "apres": "Saül vient d’entendre les femmes chanter : “Saül a tué ses mille, et David ses dix mille !” (1 Samuel 18:7). L’envie entre en lui, et elle le mènera jusqu’à vouloir tuer. Le Catéchisme range l’envie parmi les vices capitaux : « Elle désigne la tristesse éprouvée devant le bien d’autrui et le désir immodéré de se l’approprier, fût-ce indûment » (n° 2539). L’Écriture fait remonter à elle la première mort : “c’est par l’envie du diable que la mort est entrée dans le monde” (Sagesse 2:24).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P8P.HTM (n° 2539)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "19:4",
+   "action": "reecrire",
+   "idee": "Défendre la réputation du prochain fait partie du respect de la vérité et de la charité.",
+   "apres": "Jonathan parle de David “en bien” devant un père qui veut sa mort, au risque de sa propre faveur. Défendre la réputation d’un autre est un devoir de vérité et de charité. Le Catéchisme reprend la règle de saint Ignace de Loyola : « Tout bon chrétien doit être plus prompt à sauver la proposition du prochain qu’à la condamner » (n° 2478), c’est-à-dire à prendre en bonne part ce qu’il dit. Jonathan l’applique aux actes de son ami : “ses actes t’ont grandement servi”.",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P8F.HTM (n° 2478)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "20:42",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée de l’amitié vécue devant Dieu est portée par 18:1, et la fidélité de David au serment fait à Jonathan par 2 Samuel 9:7 ; la note répétait le récit sans point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "21:3",
+   "action": "reecrire",
+   "idee": "Le mensonge est mauvais par nature, même chez un saint, et l’Écriture le raconte sans l’approuver.",
+   "apres": "Pour obtenir du pain, David invente une mission secrète. Le mensonge paraît sans gravité, mais Doëg l’Édomite est là (1 Samuel 21:8), et le prêtre Ahimélek et les siens le paieront de leur vie. David le reconnaîtra : “C’est moi qui suis responsable de la mort de toute la maison de ton père” (1 Samuel 22:22). L’Écriture raconte les fautes des saints sans les approuver, et l’Église le rappelle : « Le mensonge est condamnable dans sa nature » (Catéchisme, n° 2485).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P8F.HTM (n° 2485)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "21:7",
+   "action": "reecrire",
+   "idee": "Jésus cite cet épisode pour se révéler plus grand que le Temple et maître du sabbat.",
+   "apres": "Ces pains de l’offrande, déposés devant le Seigneur, étaient réservés aux prêtres. Jésus rappelle l’épisode quand on reproche à ses disciples d’arracher des épis un jour de sabbat (Matthieu 12:1-4). Puis il ajoute : “il y a ici plus grand que le Temple” et “le Fils de l’homme est maître du sabbat” (Matthieu 12:6-8). Celui qui parle ainsi a autorité sur la Loi et sur le Temple : il est le Seigneur que le culte d’Israël servait.",
+   "raison": "",
+   "sources": [
+    "Matthieu 12:1-8 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "21:14",
+   "action": "reecrire",
+   "idee": "Dans l’Eucharistie, le Christ se donne lui-même : il se tient dans ses mains en disant « ceci est mon corps ».",
+   "apres": "La Bible latine que lisait saint Augustin rendait autrement ce verset : David y était porté dans ses propres mains. Augustin remarque que les mots s’appliquent au Christ à la Cène, quand il prit le pain en disant : “ceci est mon corps” (Matthieu 26:26). Il se portait alors en quelque sorte lui-même dans ses mains (Commentaire du psaume 34). L’Eucharistie est ce don que le Christ fait de lui-même aux siens.",
+   "raison": "",
+   "sources": [
+    "newadvent.org/fathers/1801034.htm (Augustin, Exposition on Psalm 34)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "22:2",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le rapprochement typologique avec Matthieu 11:28 restait vague et sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "22:17",
+   "action": "reecrire",
+   "idee": "Nul ne doit obéir à un ordre contraire à la loi de Dieu : il faut obéir à Dieu plutôt qu’aux hommes.",
+   "apres": "Les gardes refusent de lever la main sur les prêtres : ils désobéissent au roi pour ne pas désobéir à Dieu. L’Église l’enseigne : « Le citoyen est obligé en conscience de ne pas suivre les prescriptions des autorités civiles » quand elles sont contraires aux exigences de l’ordre moral (Catéchisme, n° 2242). Elle le fonde sur la réponse des apôtres au Sanhédrin : “Il faut obéir à Dieu plutôt qu’aux hommes” (Actes 5:29).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P7R.HTM (n° 2242)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "23:16",
+   "action": "reecrire",
+   "idee": "Soutenir un frère dans la foi, c’est le tourner vers Dieu, et les croyants se doivent cet encouragement.",
+   "apres": "À la lettre, Jonathan « fortifia sa main en Dieu » : le verbe hébreu *ḥazaq* dit l’affermissement. Jonathan ramène David à Dieu. Plus tard, seul, David fera pour lui-même ce que son ami a fait pour lui, avec le même verbe : il “reprit courage dans le Seigneur, son Dieu” (1 Samuel 30:6). La lettre aux Hébreux en fait un devoir entre croyants : “encouragez-vous les uns les autres, chaque jour” (Hébreux 3:13).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/1_samuel/23-16.htm et 30-6.htm (ḥazaq, Strong 2388, dans les deux versets)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "24:7",
+   "action": "reecrire",
+   "idee": "La vengeance appartient à Dieu : le juste lui remet sa cause au lieu de se faire justice.",
+   "apres": "David tient Saül à sa merci et refuse de le frapper. Il le dira à Saül lui-même : “Que le Seigneur juge entre toi et moi” et “ma main ne se lèvera pas contre toi” (1 Samuel 24:13). Il remet sa cause à Dieu. Paul en fait une règle pour tout chrétien, en citant la Loi : “Ne vous vengez pas vous-mêmes” car il est écrit : “À moi la vengeance, c’est moi qui rétribuerai, dit le Seigneur” (Romains 12:19).",
+   "raison": "",
+   "sources": [
+    "Romains 12:19 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "25:29",
+   "action": "reecrire",
+   "idee": "La vie du juste est gardée en Dieu comme un bien précieux : c’est l’espérance de la vie éternelle.",
+   "apres": "Le “faisceau” traduit l’hébreu *tseror*, la bourse nouée où l’on serre ce qui a du prix, comme l’argent d’un voyage. Abigaïl souhaite à David que Dieu garde ainsi sa vie “auprès” de lui, tandis qu’il lance au loin celle de ses ennemis. L’image annonce l’espérance chrétienne : la vie du croyant est déjà mise à l’abri en Dieu, comme l’écrit Paul : “votre vie est cachée avec le Christ en Dieu” (Colossiens 3:3).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/hebrew/6872.htm (tseror : paquet, bourse ; Genèse 42:35, Proverbes 7:20)",
+    "biblehub.com/interlinear/1_samuel/25-29.htm"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "25:33",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée du refus de la vengeance est portée par 24:7 ; la note sur la prudence d’Abigaïl était générale et ne tenait pas à la parole de David.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "26:24",
+   "action": "reecrire",
+   "idee": "Dieu fait miséricorde à celui qui fait miséricorde.",
+   "apres": "David ne réclame rien à Saül. Il a épargné sa vie, et il remet sa propre vie entre les mains de Dieu avec cette confiance : la mesure qu’il a appliquée à son ennemi sera celle que Dieu lui appliquera. Jésus fait de cette espérance une béatitude : “Heureux les miséricordieux, car ils obtiendront miséricorde !” (Matthieu 5:7).",
+   "raison": "",
+   "sources": [
+    "Matthieu 5:7 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "27:1",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la remarque sur l’entraînement au péché conviendrait sous de nombreux versets.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "28:7",
+   "action": "reecrire",
+   "idee": "Toute divination, et d’abord l’évocation des morts, s’oppose à la confiance due à Dieu seul.",
+   "apres": "Saül avait lui-même “chassé du pays les nécromanciens et les devins” (1 Samuel 28:3). Dieu ne lui répond plus (1 Samuel 28:6), et il va chercher ce qu’il avait interdit. Le Catéchisme range « l’évocation des morts » parmi les formes de divination à rejeter, qui recèlent « une volonté de puissance sur le temps, sur l’histoire » (n° 2116). Il demande au contraire de s’en remettre, pour l’avenir, « entre les mains de la Providence » (n° 2115).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P79.HTM (n° 2115-2116)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "29:4",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée de la providence qui conduit l’histoire à travers les décisions des hommes est mieux portée par 2 Samuel 17:14, où le récit le dit lui-même.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "30:6",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’espérance en Dieu dans l’angoisse conviendrait sous des dizaines de versets ; ce verset est repris dans la note de 23:16, où le même verbe hébreu donne une idée propre.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "30:13",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note sur la dignité de toute personne était générale et sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "30:24",
+   "action": "reecrire",
+   "idee": "Dans la communion des saints, le bien de chacun profite à tous, même à ceux qui restent à l’arrière.",
+   "apres": "Deux cents hommes, trop épuisés, sont restés près des bagages (1 Samuel 30:10), et les “vauriens” voudraient les priver du butin (1 Samuel 30:22). David décide que tous partageront. L’Église vit de la même règle dans la communion des saints : « Puisque tous les croyants forment un seul corps, le bien des uns est communiqué aux autres » (Catéchisme, n° 947). Celui qui prie à l’écart a part à ce que font ceux qui sont envoyés.",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P25.HTM (n° 947)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "31:4",
+   "action": "reecrire",
+   "idee": "Le suicide est gravement contraire au juste amour de soi, mais l’Église ne désespère pas du salut de ceux qui se sont donné la mort.",
+   "apres": "Saül meurt de sa propre main, pour échapper aux outrages. L’Église dit du suicide qu’il est « gravement contraire au juste amour de soi » (Catéchisme, n° 2281). Elle sait aussi que l’angoisse ou la peur « peuvent diminuer la responsabilité du suicidaire » (n° 2282), et elle garde l’espérance : « On ne doit pas désespérer du salut éternel des personnes qui se sont donné la mort » (n° 2283).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P7U.HTM (n° 2281-2283)"
+   ]
+  },
+  {
+   "livre": "1-samuel",
+   "ref": "31:12",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée de la sépulture des morts dans l’espérance de la résurrection est portée par 2 Samuel 2:5, où David bénit ce même geste.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "Le titre d’« oint du Seigneur » annonce Jésus, le Christ, l’Oint par excellence.",
+   "apres": "Le mot “oint” traduit l’hébreu *mashiaḥ*, d’où vient notre mot « Messie ». Le roi oint d’huile appartenait à Dieu qui l’avait choisi, et David tient cette consécration pour sacrée jusque chez Saül, son persécuteur. Le titre annonçait plus grand que les rois d’Israël. Le Catéchisme rappelle que « Christ », en grec, traduit l’hébreu « Messie », qui veut dire « oint » (n° 436) : Jésus est l’Oint que ces rois préparaient.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/2_samuel/1-14.htm (mashiaḥ, Strong 4899)",
+    "vatican.va/archive/FRA0013/__P1F.HTM (n° 436)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "1:17",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La complainte ne porte pas de prière pour les défunts ; le lien avec le n° 1032 du Catéchisme était forcé et l’idée générale.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "1:26",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée de l’amitié est portée par 1 Samuel 18:1 ; le rappel du deuil et de la communion avec les défunts était général.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "2:1",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Consulter Dieu avant d’agir revient sous de nombreux versets (1 Samuel 23:2, 30:8, 2 Samuel 5:19.23) ; la note n’avait pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "2:5",
+   "action": "reecrire",
+   "idee": "Ensevelir les morts est une œuvre de fidélité et de charité, car le corps est promis à la résurrection.",
+   "apres": "Les hommes de Yabesh ont repris le corps de Saül et l’ont enseveli (1 Samuel 31:11-13). David appelle leur geste un “devoir de fidélité”, en hébreu *ḥesed*, l’amour fidèle de l’alliance, et il les bénit au nom du Seigneur. L’Église garde cette fidélité envers les morts : « Les corps des défunts doivent être traités avec respect et charité dans la foi et l’espérance de la résurrection » (Catéchisme, n° 2300).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/2_samuel/2-5.htm (ḥesed, Strong 2617)",
+    "vatican.va/archive/FRA0013/__P7V.HTM (n° 2300)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "2:26",
+   "action": "reecrire",
+   "idee": "La paix est œuvre de la justice et effet de la charité, et la guerre entre frères la contredit.",
+   "apres": "La guerre oppose ici les tribus d’un même peuple, et Abner demande quand on cessera de “poursuivre ses frères”. L’épée, dit-il, “dévore” : laissée à elle-même, elle ne s’arrête pas. L’Église définit la paix avec saint Augustin comme la « tranquillité de l’ordre » ; elle est « œuvre de la justice » et « effet de la charité » (Catéchisme, n° 2304).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P7W.HTM (n° 2304)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "3:39",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée de remettre la vengeance à Dieu est portée par 1 Samuel 24:7 ; la note redisait la même doctrine.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "4:11",
+   "action": "reecrire",
+   "idee": "Nul n’a le droit de tuer un innocent, même pour servir une cause qu’il croit bonne.",
+   "apres": "Les assassins d’Ishboshet croyaient servir David en lui apportant la tête de son rival. David appelle leur victime “un homme juste” et punit le crime commis en sa faveur. La Loi le disait : “Ne fais pas mourir l’innocent et le juste” (Exode 23:7), et le Catéchisme cite cette parole pour préciser l’interdit du cinquième commandement (n° 2261). Aucune cause, même celle d’un roi choisi par Dieu, ne rend permis le meurtre d’un innocent.",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P7U.HTM (n° 2261)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "5:2",
+   "action": "reecrire",
+   "idee": "Jésus est le roi-berger promis à la maison de David.",
+   "apres": "Dieu donne au roi d’Israël le nom de “berger” : il conduit un troupeau qui ne lui appartient pas, le peuple de Dieu. Ces mots reviennent dans la prophétie que Matthieu applique à Jésus né à Bethléem : “de toi sortira un chef qui sera le berger de mon peuple Israël” (Matthieu 2:6). Le fils de David attendu est un roi qui garde le peuple de Dieu comme un pasteur.",
+   "raison": "",
+   "sources": [
+    "Matthieu 2:6 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "5:7",
+   "action": "reecrire",
+   "idee": "Sion, la cité de David, annonce la Jérusalem céleste vers laquelle marchent les croyants.",
+   "apres": "La forteresse conquise devient la “Cité de David”, puis la montagne où Dieu habite au milieu de son peuple. Le Nouveau Testament donne ce nom au but de la foi chrétienne : “vous vous êtes approchés de la montagne de Sion, de la cité du Dieu vivant, la Jérusalem céleste” (Hébreux 12:22). La ville prise par David annonce la cité où le Christ rassemble les siens auprès de Dieu.",
+   "raison": "",
+   "sources": [
+    "Hébreux 12:22 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "5:12",
+   "action": "reecrire",
+   "idee": "L’autorité est donnée pour le bien du peuple et s’exerce comme un service.",
+   "apres": "David comprend que Dieu l’a élevé “à cause de son peuple Israël” : la royauté lui est confiée pour les autres. L’Église en tire la règle de toute autorité : « Ceux qui exercent une autorité doivent l’exercer comme un service » (Catéchisme, n° 2235). Jésus en donne la mesure à ses disciples : “le Fils de l’homme n’est pas venu pour être servi, mais pour servir et donner sa vie en rançon pour la multitude” (Marc 10:45).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P7R.HTM (n° 2235)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "5:23",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Redemander à Dieu sa volonté est une idée générale qui revient sous plusieurs versets (2 Samuel 2:1, 5:19) ; pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "6:7",
+   "action": "reecrire",
+   "idee": "Dieu est saint, et l’on s’approche de lui par les chemins qu’il a lui-même donnés.",
+   "apres": "Le geste d’Ouzza paraît bien intentionné. Mais la Loi réservait le transport des objets saints aux lévites, qui les portaient sans les toucher, “sous peine de mort” (Nombres 4:15), et l’arche avait été chargée sur un chariot neuf (2 Samuel 6:3). David le reconnaîtra plus tard : “nous ne l’avions pas cherché selon la règle” (1 Chroniques 15:13). Dieu est saint : on s’approche de lui par les chemins qu’il a lui-même donnés.",
+   "raison": "",
+   "sources": [
+    "Nombres 4:15 ; 1 Chroniques 15:13 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "6:9",
+   "action": "reecrire",
+   "idee": "Marie, qui porte le Seigneur, est l’arche de la nouvelle Alliance.",
+   "apres": "Le récit de la Visitation rappelle cette scène. Élisabeth s’étonne comme David : “Comment m’est-il donné que la mère de mon Seigneur vienne jusqu’à moi ?” (Luc 1:43), et Marie reste “environ trois mois” chez elle (Luc 1:56), comme l’arche chez Obed-Édom (2 Samuel 6:11). L’arche portait les signes de la présence de Dieu ; Marie porte Dieu lui-même. Le Catéchisme le dit : Marie « est en personne la fille de Sion, l’arche de l’Alliance » (n° 2676).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P9A.HTM (n° 2676)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "6:14",
+   "action": "reecrire",
+   "idee": "La prière engage le corps : l’homme loue Dieu de tout son être.",
+   "apres": "David danse devant l’arche “de toutes ses forces”, revêtu de l’éphod de lin que portait déjà le jeune Samuel au service du sanctuaire (1 Samuel 2:18). Toute sa personne loue Dieu. L’Église le reconnaît pour la prière : « Nous sommes corps et esprit, et nous éprouvons le besoin de traduire extérieurement nos sentiments » (Catéchisme, n° 2702). Se lever, s’agenouiller ou chanter font partie de la louange.",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P9F.HTM (n° 2702)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "6:22",
+   "action": "reecrire",
+   "idee": "Dieu élève celui qui s’abaisse devant lui ; l’humilité est le fondement de la prière.",
+   "apres": "Mikal reproche au roi de s’être donné en spectacle (2 Samuel 6:20). David répond qu’il se fera plus petit encore devant le Seigneur, et que c’est ainsi qu’il sera honoré. Jésus en fait une loi du Royaume : “quiconque s’abaisse sera élevé” (Luc 14:11). L’Église y voit la porte de toute prière : « L’humilité est le fondement de la prière » (Catéchisme, n° 2559).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P8U.HTM (n° 2559)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "7:11",
+   "action": "reecrire",
+   "idee": "Dans l’alliance, l’initiative vient de Dieu, qui donne avant qu’on lui donne.",
+   "apres": "David voulait bâtir une maison pour l’arche (2 Samuel 7:2). Dieu retourne le projet : c’est lui qui fera à David une “maison”, mot qui en hébreu, *bayit*, désigne aussi une famille et une dynastie. Le don de Dieu précède ce que l’homme veut lui offrir. Le Catéchisme le dit de toute prière : « Dieu, le premier, appelle l’homme » (n° 2567).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/2_samuel/7-11.htm (bayit, Strong 1004)",
+    "vatican.va/archive/FRA0013/__P8V.HTM (n° 2567)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "7:12",
+   "action": "reecrire",
+   "idee": "La promesse faite à David s’accomplit dans la résurrection du Christ, son descendant.",
+   "apres": "Dieu promet un descendant pour le temps où “tu reposeras avec tes pères”, c’est-à-dire après la mort de David. Le jour de la Pentecôte, Pierre lit cette promesse à la lumière de Pâques : David “est mort, il a été enseveli”, mais Dieu lui avait juré de faire asseoir sur son trône “le fruit de ses reins”, et David “a vu d’avance la résurrection du Christ” (Actes 2:29-31). Le règne promis passe par la mort et la résurrection de Jésus.",
+   "raison": "",
+   "sources": [
+    "Actes 2:1.29-31 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "7:13",
+   "action": "reecrire",
+   "idee": "La maison de Dieu promise au fils de David est le corps du Christ ressuscité, où Dieu habite parmi les hommes.",
+   "apres": "Salomon bâtira le Temple de Jérusalem. Jésus parle d’un autre sanctuaire : “Détruisez ce sanctuaire, et en trois jours je le relèverai”, et Jean précise : “lui parlait du sanctuaire de son corps” (Jean 2:19-21). La maison que le fils de David devait bâtir pour toujours est le corps du Christ ressuscité, car “en lui habite corporellement toute la plénitude de la divinité” (Colossiens 2:9).",
+   "raison": "",
+   "sources": [
+    "Jean 2:19-21 ; Colossiens 2:9 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "7:14",
+   "action": "reecrire",
+   "idee": "La filiation promise au roi était une adoption ; en Jésus elle devient la vérité de son être de Fils éternel.",
+   "apres": "Pour le roi de la lignée de David, être “fils” de Dieu voulait dire une adoption, « une filiation adoptive qui établit entre Dieu et sa créature des relations d’une intimité particulière » (Catéchisme, n° 441). La lettre aux Hébreux applique pourtant ce verset au Christ, pour montrer qu’il dépasse les anges (Hébreux 1:5). Salomon était fils par adoption ; Jésus est le Fils éternel du Père.",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P1F.HTM (n° 441)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "7:16",
+   "action": "reecrire",
+   "idee": "Le règne promis pour toujours à la maison de David est celui du Christ, qui n’aura pas de fin.",
+   "apres": "La royauté de Juda a pris fin avec l’exil à Babylone, et la promesse d’un trône “affermi pour toujours” semblait démentie. À l’Annonciation, l’ange Gabriel la reprend pour l’enfant de Marie : “le Seigneur Dieu lui donnera le trône de David, son père. Il régnera pour toujours sur la maison de Jacob, et son règne n’aura pas de fin” (Luc 1:32-33).",
+   "raison": "",
+   "sources": [
+    "Luc 1:32-33 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "7:18",
+   "action": "reecrire",
+   "idee": "L’action de grâce commence par reconnaître que tout vient de Dieu.",
+   "apres": "David vient d’entendre la promesse. Avant de rien demander, il s’assoit devant Dieu et s’étonne : “Qui suis-je, Seigneur Dieu ?” Il mesure la distance entre ce qu’il est et ce qu’il reçoit. C’est le premier mouvement de l’action de grâce : reconnaître que tout est don, et en remercier Dieu. Marie priera de la même façon : “le Puissant a fait pour moi de grandes choses” (Luc 1:49).",
+   "raison": "",
+   "sources": [
+    "Luc 1:49 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "8:15",
+   "action": "reecrire",
+   "idee": "Le roi messianique, fils de David, est celui qui exerce le droit et la justice.",
+   "apres": "Le droit et la justice résument ce que Dieu attend d’un roi, et David les a exercés, non sans fautes. Les prophètes en ont fait la marque du roi à venir : “je susciterai à David un Germe juste : il régnera en roi avisé, il exercera le droit et la justice dans le pays” (Jérémie 23:5). L’Église reconnaît ce Germe en Jésus, le fils de David dont le règne est juste sans réserve.",
+   "raison": "",
+   "sources": [
+    "Jérémie 23:5 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "9:7",
+   "action": "reecrire",
+   "idee": "La grâce est une bonté gratuite, donnée à cause d’un autre et sans mérite.",
+   "apres": "Mefiboshet, petit-fils de Saül, infirme des deux pieds, n’a aucun titre à faire valoir et craint pour sa vie. David lui rend ses terres et l’assoit pour toujours à sa table, “à cause de ton père Jonathan”, et il appelle cela “une bonté qui vienne de Dieu” (2 Samuel 9:3). Ainsi agit la grâce : « La grâce est la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (Catéchisme, n° 1996).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P6T.HTM (n° 1996)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "Le croyant agit de toutes ses forces et remet l’issue à Dieu.",
+   "apres": "Joab met tout son courage dans la bataille, puis laisse l’issue à Dieu : “que le Seigneur fasse ce qui lui semblera bon !” L’effort humain et la confiance en Dieu vont ensemble. Le Catéchisme cite une maxime attribuée à saint Ignace de Loyola : « Priez comme si tout dépendait de Dieu et travaillez comme si tout dépendait de vous » (n° 2834).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__PA4.HTM (n° 2834)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "11:2",
+   "action": "reecrire",
+   "idee": "Le péché commence dans le regard et le désir du cœur, avant l’acte.",
+   "apres": "Tout commence par un regard depuis la terrasse. David voit, désire, fait venir la femme, puis ment et fait tuer son mari : une faute en entraîne une autre. Jésus place le péché à sa source : “tout homme qui regarde une femme avec convoitise a déjà commis l’adultère avec elle dans son cœur” (Matthieu 5:28).",
+   "raison": "",
+   "sources": [
+    "Matthieu 5:28 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "11:11",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note sur la solidarité était générale ; la loyauté d’Urie sert le récit mais ne porte pas de point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "11:27",
+   "action": "reecrire",
+   "idee": "Le bien et le mal se jugent sous le regard de Dieu, et non selon ce que les hommes s’accordent à tolérer.",
+   "apres": "David avait fait dire à Joab : “Ne vois pas cette affaire d’un mauvais œil” (2 Samuel 11:25), littéralement « que cette affaire ne soit pas mauvaise à tes yeux ». Le récit reprend la même expression hébraïque pour conclure : elle fut mauvaise “aux yeux du Seigneur”. Les hommes peuvent s’accorder pour fermer les yeux ; le mal reste mal sous le regard de Dieu, à qui “tout est nu et découvert” (Hébreux 4:13).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/2_samuel/11-25.htm et 11-27.htm (ra‘a, Strong 7489, be‘ene, Strong 5869, dans les deux versets)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "12:7",
+   "action": "reecrire",
+   "idee": "La Parole de Dieu éclaire la conscience et fait reconnaître son propre péché.",
+   "apres": "David s’est indigné contre l’homme riche de la parabole sans se reconnaître en lui. Une seule phrase du prophète lui ouvre les yeux. La Parole de Dieu fait voir à chacun le péché qu’il condamne chez les autres. C’est pourquoi l’Église demande de se préparer au sacrement du pardon « par un examen de conscience fait à la lumière de la Parole de Dieu » (Catéchisme, n° 1454).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P48.HTM (n° 1454)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "12:13",
+   "action": "reecrire",
+   "idee": "L’aveu sincère du péché, sans excuse, ouvre au pardon de Dieu.",
+   "apres": "En hébreu, l’aveu tient en deux mots, *ḥatati la-YHWH*, « j’ai péché contre le Seigneur », et le pardon est annoncé aussitôt. Le psaume 51, rattaché à ce moment (Psaumes 51:2), prolonge cet aveu : “Contre toi, toi seul, j’ai péché” (Psaumes 51:6). L’Église définit la contrition comme « une douleur de l’âme et une détestation du péché commis avec la résolution de ne plus pécher à l’avenir » (Catéchisme, n° 1451).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/2_samuel/12-13.htm (ḥatati, Strong 2398)",
+    "vatican.va/archive/FRA0013/__P48.HTM (n° 1451)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "12:14",
+   "action": "reecrire",
+   "idee": "Le pardon remet la faute, mais le péché laisse des suites, la peine temporelle.",
+   "apres": "Le pardon vient d’être accordé (2 Samuel 12:13), et pourtant la faute garde ses suites. L’Église distingue les deux : le pardon remet la faute et la peine éternelle, « mais des peines temporelles du péché demeurent » (Catéchisme, n° 1473). Le récit relie cette mort précise à la faute du roi, sans faire de tout deuil une punition ; Jésus l’a dit d’un aveugle : “Ni lui ni ses parents n’ont péché” (Jean 9:3).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P4B.HTM (n° 1472-1473)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "12:20",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée (se tourner vers Dieu dans le deuil) est générale ; le rapprochement avec les funérailles chrétiennes ne tenait pas au verset.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "12:23",
+   "action": "reecrire",
+   "idee": "Les justes morts avant le Christ attendaient leur Libérateur, qui leur a ouvert le ciel.",
+   "apres": "David sait qu’il rejoindra son enfant dans la mort, sans savoir encore ce que Dieu prépare au-delà. Pour l’Ancien Testament, les morts descendaient au séjour des morts. Le Christ y est descendu à son tour, vers ces âmes « qui attendaient leur Libérateur dans le sein d’Abraham » (Catéchisme, n° 633), et « il a ouvert aux justes qui l’avaient précédé les portes du ciel » (n° 637).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P1O.HTM (n° 633 et 637)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "12:24",
+   "action": "reecrire",
+   "idee": "Là où le péché a abondé, la grâce a surabondé : Dieu bâtit l’histoire du salut à partir d’une histoire blessée.",
+   "apres": "Après l’adultère, le meurtre et le deuil, Dieu donne un fils et l’aime : Natan l’appelle Yedidya, “l’Aimé du Seigneur” (2 Samuel 12:25). La lignée du Messie passe par cet enfant, et Matthieu ne cache rien dans la généalogie de Jésus : “David engendra Salomon, dont la mère avait été la femme d’Urie” (Matthieu 1:6). Paul en donne la clé : “là où le péché a abondé, la grâce a surabondé” (Romains 5:20).",
+   "raison": "",
+   "sources": [
+    "2 Samuel 12:25 ; Matthieu 1:6 ; Romains 5:20 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "13:14",
+   "action": "reecrire",
+   "idee": "Le viol est toujours un acte intrinsèquement mauvais, qui blesse la justice et la charité.",
+   "apres": "Tamar a supplié : “On n’agit pas ainsi en Israël ; ne commets pas cette infamie” (2 Samuel 13:12). Amnon passe outre et use de sa force. L’Église nomme cet acte sans détour : le viol « est atteinte à la justice et à la charité », et « il est toujours un acte intrinsèquement mauvais » (Catéchisme, n° 2356), c’est-à-dire mauvais en lui-même, quelles que soient les circonstances ou les intentions.",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P80.HTM (n° 2356)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "13:15",
+   "action": "reecrire",
+   "idee": "La luxure fait de l’autre un objet ; elle est le contraire de l’amour et se retourne en mépris.",
+   "apres": "Amnon hait Tamar plus qu’il ne l’avait aimée. Ce qu’il appelait amour était la convoitise d’un corps. L’Église la nomme : « La luxure est un désir désordonné ou une jouissance déréglée du plaisir vénérien » (Catéchisme, n° 2351), c’est-à-dire du plaisir sexuel. Elle se sert de l’autre au lieu de l’aimer ; une fois le plaisir pris, il ne reste pour la personne que du mépris : “Lève-toi, va-t’en !”",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P80.HTM (n° 2351)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "13:21",
+   "action": "reecrire",
+   "idee": "Aimer un enfant inclut de le corriger : les parents sont les premiers responsables de son éducation.",
+   "apres": "David s’irrite, mais ne fait rien, “car il l’aimait, étant son aîné”. Cette indulgence laisse Tamar sans justice et Amnon sans correction, et Absalom se vengera deux ans plus tard (2 Samuel 13:23-29). L’Église rappelle que « les parents sont les premiers responsables de l’éducation de leurs enfants », et qu’ils doivent savoir les guider et les corriger (Catéchisme, n° 2223).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P7P.HTM (n° 2223)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "14:14",
+   "action": "reecrire",
+   "idee": "Dieu veut le retour du pécheur et forme lui-même le dessein qui ramène celui qui s’est éloigné.",
+   "apres": "La femme de Teqoa plaide pour le retour d’Absalom, mais sa phrase dit une vérité sur Dieu : il n’ôte pas la vie, “il forme des plans pour que le banni ne reste pas exclu de sa présence”. C’est le dessein du salut. Dieu le dit par Ézéchiel : “je ne prends aucun plaisir à la mort du méchant, mais à ce qu’il se convertisse” (Ézéchiel 33:11), et Paul l’affirme : Dieu “veut que tous les hommes soient sauvés” (1 Timothée 2:4).",
+   "raison": "",
+   "sources": [
+    "Ézéchiel 33:11 ; 1 Timothée 2:4 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "15:6",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée de l’autorité comme service est portée par 2 Samuel 5:12 ; la note redisait la même doctrine à partir d’un contre-exemple.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "15:21",
+   "action": "reecrire",
+   "idee": "Suivre le Christ, c’est être là où il est, dans la vie comme dans la mort.",
+   "apres": "Ittaï est un étranger arrivé la veille, et David le laissait libre de repartir (2 Samuel 15:20). Il choisit de suivre le roi chassé, “pour mourir ou pour vivre”. Jésus demande cette fidélité avec des mots tout proches : “Si quelqu’un veut me servir, qu’il me suive ; et là où je suis, là aussi sera mon serviteur” (Jean 12:26). Le disciple suit son maître jusque dans le rejet et la mort.",
+   "raison": "",
+   "sources": [
+    "Jean 12:26 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "15:25",
+   "action": "reecrire",
+   "idee": "Dieu ne se manipule pas : un signe sacré n’est pas une garantie magique, et le croyant s’en remet à sa volonté.",
+   "apres": "Autrefois, Israël avait emporté l’arche au combat pour qu’elle le “sauve” à coup sûr, et l’arche avait été prise (1 Samuel 4:3.11). David la renvoie à Jérusalem et remet son sort à Dieu : “Si je trouve grâce aux yeux du Seigneur, il me ramènera”. Il refuse de traiter un signe sacré comme une garantie. L’Église nomme superstition cette dérive : « la déviation du sentiment religieux et des pratiques qu’il impose » (Catéchisme, n° 2111).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P79.HTM (n° 2111)",
+    "1 Samuel 4:3.11 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "15:30",
+   "action": "reecrire",
+   "idee": "Jésus, fils de David, prend dans sa Passion le chemin du roi rejeté et trahi.",
+   "apres": "David vient de franchir le Cédron (2 Samuel 15:23), et il gravit le mont des Oliviers en pleurant, trahi par son fils et par Ahitofel, son conseiller (2 Samuel 15:31). Le soir où il est livré, Jésus “traversa le torrent du Cédron” (Jean 18:1) et se rendit “au mont des Oliviers” (Luc 22:39), trahi lui aussi par l’un des siens. Le fils de David prend le chemin de son père rejeté, pour régner par la croix.",
+   "raison": "",
+   "sources": [
+    "Jean 18:1 ; Luc 22:39 ; 2 Samuel 15:23.31 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "16:10",
+   "action": "reecrire",
+   "idee": "Le juste reçoit l’insulte sans la rendre et remet sa cause à Dieu, comme le Christ dans sa Passion.",
+   "apres": "David reçoit les malédictions de Shiméï sans les rendre, et il voit dans cette humiliation une épreuve que Dieu permet : “Peut-être le Seigneur regardera-t-il ma misère” (2 Samuel 16:12). Il attend de Dieu ce qu’il refuse de prendre par la force. Pierre décrit ainsi le Christ dans sa Passion : “insulté, ne rendait pas l’insulte ; souffrant, ne menaçait pas, mais s’en remettait à celui qui juge avec justice” (1 Pierre 2:23).",
+   "raison": "",
+   "sources": [
+    "1 Pierre 2:23 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "17:14",
+   "action": "reecrire",
+   "idee": "Dieu exauce la prière en conduisant les libres décisions des hommes.",
+   "apres": "David avait prié en apprenant la trahison : “Seigneur mon Dieu, réduis à néant, je t’en prie, les conseils d’Ahitofel !” (2 Samuel 15:31). La prière est exaucée par la décision libre d’Absalom et de ses hommes. Dieu gouverne l’histoire sans supprimer la liberté : il donne à ses créatures « la dignité d’agir elles-mêmes », et pourtant « Dieu agit en tout agir de ses créatures » (Catéchisme, n° 306 et 308).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P1A.HTM (n° 306 et 308)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "17:23",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La doctrine sur le suicide est déjà portée par 1 Samuel 31:4, avec les mêmes numéros du Catéchisme.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "18:5",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’amour de David pour son fils rebelle est repris par 19:1, qui porte mieux l’idée ; la note générale sur la patience de Dieu faisait doublon avec 14:14.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "19:1",
+   "action": "reecrire",
+   "idee": "Le Christ a donné sa vie pour des pécheurs, comme David aurait voulu mourir à la place de son fils rebelle.",
+   "apres": "Absalom avait pris le trône et cherché la mort de son père. David pleure pourtant : “Que ne suis-je mort à ta place !” Il n’a pas pu mourir pour son fils. Le Christ l’a fait pour des rebelles : “Dieu prouve son amour envers nous : alors que nous étions encore pécheurs, le Christ est mort pour nous” (Romains 5:8). Le cri de David devient, en Jésus, le don réel d’une vie à la place des pécheurs.",
+   "raison": "",
+   "sources": [
+    "Romains 5:8 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "19:23",
+   "action": "reecrire",
+   "idee": "Le pardon des offenses, que le chrétien demande dans le Notre Père, fait de la victoire un temps de miséricorde.",
+   "apres": "Abishaï réclame la mort de Shiméï, qui avait “maudit l’oint du Seigneur” (2 Samuel 19:22). David refuse : le jour où il retrouve son trône commence par une grâce. Jésus lie le pardon que nous recevons de Dieu à celui que nous accordons, et il le met dans la prière de chaque jour : “Remets-nous nos dettes, comme nous-mêmes nous avons remis leurs dettes à ceux qui nous doivent” (Matthieu 6:12).",
+   "raison": "",
+   "sources": [
+    "Matthieu 6:12 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "19:31",
+   "action": "reecrire",
+   "idee": "La pauvreté de cœur préfère la personne du Roi à ses propres biens.",
+   "apres": "Mefiboshet vient d’apprendre qu’il partagera ses terres avec Çiba (2 Samuel 19:30). Il répond que Çiba peut tout prendre : le roi est revenu, cela lui suffit. Son attachement va au roi plus qu’à ses biens. L’Église voit dans ce détachement une condition pour entrer dans le Royaume (Catéchisme, n° 2544), selon la béatitude : “Heureux les pauvres de cœur, car le royaume des Cieux est à eux !” (Matthieu 5:3).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P8R.HTM (n° 2544-2547)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "20:9",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le rapprochement avec le baiser de Judas reste de l’explication de texte, sans point de foi propre ; la trahison du Christ par un proche est portée par 15:30.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "21:6",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "La note reprenait Dei Verbum 15 sur les pages imparfaites de l’Ancien Testament, idée déjà portée par 1 Samuel 15:3.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "21:14",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée du respect dû aux corps des défunts est portée par 2 Samuel 2:5 ; la note faisait doublon.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "21:19",
+   "action": "reecrire",
+   "idee": "L’Écriture enseigne sans erreur la vérité que Dieu a voulu consigner pour notre salut, et l’Église ne cache pas ses difficultés.",
+   "apres": "Ce verset donne à Elhanân la victoire sur Goliath, alors que David l’avait abattu (1 Samuel 17:50), et les Chroniques disent qu’Elhanân “abattit Lahmi, le frère de Goliath de Gath” (1 Chroniques 20:5). L’Église ne cache pas ces difficultés du texte transmis. Le concile Vatican II enseigne que les livres de l’Écriture enseignent « fermement, fidèlement et sans erreur la vérité que Dieu a voulu voir consignée dans les Lettres sacrées pour notre salut » (Dei Verbum, n° 11).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (n° 11)",
+    "1 Chroniques 20:5 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "22:3",
+   "action": "reecrire",
+   "idee": "Le Christ est la « corne de salut » que Dieu a suscitée dans la maison de David : la force qui sauve.",
+   "apres": "La corne, en hébreu *qeren*, est dans la Bible le symbole de la force. David appelle Dieu sa “corne de salut” : la force qui le sauve. Zacharie reprend ces mots à la naissance de Jean-Baptiste pour annoncer Jésus : “il a fait surgir pour nous une corne de salut dans la maison de David, son serviteur” (Luc 1:69). En Jésus, fils de David, la force de Dieu vient sauver son peuple.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/2_samuel/22-3.htm ; biblehub.com/hebrew/7161.htm (qeren, symbole de force)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "22:21",
+   "action": "reecrire",
+   "idee": "Les mérites de l’homme sont d’abord des dons de Dieu : en couronnant nos mérites, Dieu couronne ses propres dons.",
+   "apres": "David parle de “ma justice” et de “la pureté de mes mains”, alors que le même livre a raconté son péché. Il désigne ainsi sa fidélité à l’alliance (2 Samuel 22:22), et il sait de qui elle vient. L’Église enseigne qu’« à l’égard de Dieu, il n’y a pas, au sens d’un droit strict, de mérite de la part de l’homme » (Catéchisme, n° 2007), et elle prie : « lorsque tu couronnes leurs mérites, tu couronnes tes propres dons » (Missel romain, préface des saints).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P6U.HTM (n° 2007 et citation de la préface des saints avant le n° 2006)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "22:50",
+   "action": "reecrire",
+   "idee": "Le salut d’Israël est destiné à toutes les nations, qui rendent gloire à Dieu dans l’Église.",
+   "apres": "Un roi d’Israël promet de louer Dieu “parmi les nations”, devant les peuples étrangers ; le psaume 18 redit ces mots (Psaumes 18:50). Paul les cite pour montrer que le salut annoncé à Israël rejoint tous les peuples : “quant aux nations, elles rendent gloire à Dieu pour sa miséricorde” (Romains 15:9). Dans l’Église, rassemblée de toutes les nations, la louange de David continue.",
+   "raison": "",
+   "sources": [
+    "Romains 15:9 ; Psaumes 18:50 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "23:2",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint est l’auteur de l’Écriture, qui parle par des hommes, vrais auteurs.",
+   "apres": "David se sait porte-parole : la parole est “sur ma langue”, mais c’est l’Esprit qui parle. Pierre le dira à propos des psaumes : “l’Esprit Saint, par la bouche de David, avait parlé d’avance” (Actes 1:16). L’Église en tire sa foi en l’inspiration de l’Écriture : Dieu a choisi des hommes qui ont écrit « en vrais auteurs » ce qu’il voulait transmettre (Dei Verbum, n° 11).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (n° 11)",
+    "Actes 1:16 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "23:4",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "Le portrait du roi juste est porté par 2 Samuel 8:15 (le droit et la justice, Jérémie 23:5) ; la note mêlait plusieurs idées sans point propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "23:5",
+   "action": "reecrire",
+   "idee": "L’alliance éternelle promise à David s’accomplit dans l’alliance scellée par le sang du Christ.",
+   "apres": "David appelle la promesse faite à sa maison une “Alliance éternelle”, et il attend que Dieu fasse “germer” son salut. Le Nouveau Testament reprend le mot pour Jésus : Dieu a ramené d’entre les morts, “par le sang d’une Alliance éternelle, le grand pasteur des brebis, notre Seigneur Jésus” (Hébreux 13:20). L’alliance avec David trouve son accomplissement dans la mort et la résurrection du Christ, fils de David.",
+   "raison": "",
+   "sources": [
+    "Hébreux 13:20 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "23:16",
+   "action": "supprimer",
+   "idee": "",
+   "apres": "",
+   "raison": "L’idée de l’offrande qui coûte est mieux portée par 2 Samuel 24:24 ; la note faisait doublon.",
+   "sources": []
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "24:1",
+   "action": "reecrire",
+   "idee": "Dieu n’est jamais la cause du mal moral ; il le permet, et l’Écriture lui attribue parfois ce qu’il permet.",
+   "apres": "Le récit dit que Dieu “excita David” à recenser le peuple ; les Chroniques, qui racontent la même scène, écrivent : “Satan se dressa contre Israël et incita David à dénombrer Israël” (1 Chroniques 21:1). L’Écriture invite elle-même à lire ce verset à la lumière de la foi : « Dieu n’est en aucune façon, ni directement ni indirectement, la cause du mal moral ». « Il le permet cependant, respectant la liberté de sa créature » (Catéchisme, n° 311).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P1A.HTM (n° 311)",
+    "1 Chroniques 21:1 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "24:10",
+   "action": "reecrire",
+   "idee": "La conscience, où l’homme est seul avec Dieu, accuse le péché et conduit au repentir.",
+   "apres": "Personne n’a encore accusé David : c’est son cœur qui « le frappa », selon le verbe hébreu *nakah*, celui des coups. Le même verbe disait déjà son remords quand il avait coupé le pan du manteau de Saül (1 Samuel 24:6). L’Église appelle conscience ce lieu intérieur, « le sanctuaire où il est seul avec Dieu » (Catéchisme, n° 1776), où l’homme entend l’appel à faire le bien et à éviter le mal.",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/2_samuel/24-10.htm et 1_samuel/24-5.htm (nakah, Strong 5221)",
+    "vatican.va/archive/FRA0013/__P5S.HTM (n° 1776)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "24:14",
+   "action": "reecrire",
+   "idee": "La miséricorde de Dieu, tendresse venue des entrailles, est plus sûre que la clémence des hommes.",
+   "apres": "Les mots “sa tendresse” traduisent l’hébreu *raḥamim*, de la même racine que *reḥem*, le sein maternel : une tendresse qui vient des entrailles. Même sous le châtiment, David préfère les mains de Dieu à celles des hommes, parce qu’il connaît son cœur. L’Église confesse ce Dieu révélé à Moïse comme « Dieu de tendresse et de pitié, lent à la colère, riche en grâce et en fidélité » (Catéchisme, n° 210).",
+   "raison": "",
+   "sources": [
+    "biblehub.com/interlinear/2_samuel/24-14.htm ; biblehub.com/hebrew/7356.htm (raḥamim, même racine que reḥem)",
+    "vatican.va/archive/FRA0013/__P17.HTM (n° 210)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "24:17",
+   "action": "reecrire",
+   "idee": "Le bon pasteur prend sur lui le mal pour épargner ses brebis : David le désire, le Christ l’accomplit.",
+   "apres": "David voit le fléau tomber sur le peuple à cause de sa faute, et il demande que la main de Dieu frappe le berger plutôt que les brebis. Le Christ, bon pasteur, a fait plus encore : innocent, il a pris sur lui la faute des autres. “Le bon pasteur donne sa vie pour ses brebis” (Jean 10:11). Le désir de David, berger coupable, s’accomplit dans le don du berger sans péché.",
+   "raison": "",
+   "sources": [
+    "Jean 10:11 (Chérubin)"
+   ]
+  },
+  {
+   "livre": "2-samuel",
+   "ref": "24:24",
+   "action": "reecrire",
+   "idee": "L’offrande vraie exprime le don de soi, et ce don coûte.",
+   "apres": "Aravna offrait tout pour rien ; David refuse d’offrir à Dieu “des holocaustes qui ne me coûtent rien”. Une offrande vaut par ce qu’elle engage de celui qui la fait. L’Église le dit du culte : « Pour être véridique, le sacrifice extérieur doit être l’expression du sacrifice spirituel » (Catéchisme, n° 2100). Jésus loue la veuve qui a donné deux petites pièces : “sur son indigence, elle a tout mis, tout ce qu’elle avait pour vivre” (Marc 12:44).",
+   "raison": "",
+   "sources": [
+    "vatican.va/archive/FRA0013/__P78.HTM (n° 2100)"
+   ]
+  }
+ ]
+}

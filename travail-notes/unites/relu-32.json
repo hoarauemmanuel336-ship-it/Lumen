@@ -1,0 +1,1261 @@
+{
+ "unite": 32,
+ "decisions": [
+  {
+   "livre": "matthieu",
+   "ref": "13:11",
+   "action": "reecrire",
+   "idee": "Comprendre le Royaume est un don, fait à celui qui devient disciple du Christ.",
+   "apres": "Jésus dit qu’il est “donné” aux disciples de connaître les mystères du Royaume : les comprendre est un don de Dieu. Le Catéchisme précise à qui ce don est fait : il faut entrer dans le Royaume, c’est-à-dire devenir disciple du Christ, pour « connaître les mystères du Royaume des cieux » ; pour ceux qui restent « dehors », tout demeure énigmatique (n° 546). Les paraboles s’ouvrent à ceux qui restent auprès de Jésus et l’interrogent, comme les disciples le font ici (Matthieu 13:10).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 546)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "13:23",
+   "action": "reecrire",
+   "idee": "Écouter la Parole avec foi, c’est accueillir le Royaume lui-même, qui porte alors son fruit.",
+   "apres": "Matthieu oppose deux auditeurs : celui qui entend la Parole “sans la comprendre” (Matthieu 13:19), et celui-ci, qui “entend la Parole et la comprend”. Comprendre, ici, c’est laisser la Parole entrer jusqu’au cœur, où elle porte son fruit. Le Catéchisme, avec le concile Vatican II, compare la parole du Seigneur à une semence : ceux qui l’écoutent avec foi ont accueilli « son royaume lui-même » (n° 543). La semence a sa force propre, et la bonne terre la laisse agir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 543, citant LG 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "13:24",
+   "action": "reecrire",
+   "idee": "Le mal ne vient pas de Dieu, mais il reste mêlé au bien, jusque dans l’Église, jusqu’à la fin des temps.",
+   "apres": "Le maître n’a semé que du bon grain. L’ivraie vient d’“un ennemi” (Matthieu 13:28), et Jésus le nomme lui-même : “l’ennemi qui la sème, c’est le diable” (Matthieu 13:39). Le mal n’est pas l’œuvre de Dieu. Il pousse pourtant au milieu du blé jusqu’à la moisson, et le Catéchisme le reconnaît jusque dans l’Église, dont tous les membres doivent se reconnaître pécheurs : « En tous, l’ivraie du péché se trouve encore mêlée au bon grain de l’Évangile jusqu’à la fin des temps » (n° 827).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 827)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "13:31",
+   "action": "reecrire",
+   "idee": "Le Royaume commence tout petit et grandit jusqu’à abriter les peuples ; l’Église en est le germe sur la terre.",
+   "apres": "La graine de moutarde est “la plus petite de toutes les semences” (Matthieu 13:32). Le Royaume commence ainsi, avec un prédicateur de Galilée et quelques disciples. Il devient pourtant un arbre où “les oiseaux du ciel viennent s’abriter”, l’image qu’Ézéchiel donnait au règne promis par Dieu : “Les oiseaux de toute espèce habiteront sous lui” (Ézéchiel 17:23). Le Catéchisme voit dans l’Église, sur la terre, le « germe et commencement de ce Royaume » (n° 669).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 669)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "13:33",
+   "action": "reecrire",
+   "idee": "Le Royaume agit caché, du dedans, jusqu’à transformer le monde entier ; les laïcs y travaillent comme un ferment.",
+   "apres": "La femme “enfouit” le levain dans la farine : on ne le voit plus, et pourtant “toute la pâte” finit par lever. Le Royaume grandit de cette façon, caché dans le monde, qu’il transforme du dedans. Le Catéchisme reprend l’image pour les laïcs, dont la vie se mène au milieu du monde : Dieu les appelle « à exercer leur apostolat dans le monde à la manière d’un ferment » (n° 940).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 940)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "13:44",
+   "action": "reecrire",
+   "idee": "Le Royaume vaut plus que tout, et celui qui l’a trouvé donne tout dans la joie.",
+   "apres": "L’homme vend tout “dans sa joie”. Il a trouvé ce qui vaut plus que tout le reste, et son renoncement naît de cette découverte. Le marchand de la parabole suivante fait de même pour la perle : il “va vendre tout ce qu’il possède” (Matthieu 13:46). Le Catéchisme tire de ces paraboles l’exigence d’un choix radical : « pour acquérir le Royaume, il faut tout donner » (n° 546).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 546)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "13:52",
+   "action": "reecrire",
+   "idee": "Le disciple reçoit l’Ancien et le Nouveau Testament ensemble : le Christ accomplit l’un et révèle l’autre.",
+   "apres": "Le scribe connaissait l’Écriture d’Israël ; devenu disciple, il la lit à la lumière du Christ, et son trésor s’enrichit sans rien perdre : il garde l’ancien, que le Christ accomplit, et reçoit le neuf, qui l’éclaire. Les deux Testaments vont ensemble, et le Catéchisme reprend l’adage de saint Augustin : « le Nouveau Testament est caché dans l’Ancien, alors que l’Ancien est dévoilé dans le Nouveau » (n° 129).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (CEC 129, S. Augustin, Hept. 2, 73)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. Le n° 129 présente la formule comme « un vieil adage » et renvoie à saint Augustin (Hept. 2, 73) : la note reste exacte."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "13:55",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu a vécu la plupart de sa vie dans le travail ordinaire de Nazareth, et cette vie cachée rejoint la nôtre.",
+   "apres": "Pour les gens de Nazareth, Jésus est un artisan du village dont ils connaissent la mère et les proches, et c’est ce qui les fait trébucher (Matthieu 13:57). Le Fils de Dieu a pourtant vécu ainsi la plus grande partie de sa vie : le Catéchisme parle d’« une vie quotidienne sans apparente grandeur, vie de travail manuel » (n° 531). Cette vie cachée permet à chacun de rejoindre Jésus « par les voies les plus quotidiennes de la vie » (n° 533).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 531, 533)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "14:10",
+   "action": "reecrire",
+   "idee": "Jean, le précurseur, précède le Christ jusque dans sa mort injuste, subie pour la vérité.",
+   "apres": "Jean meurt pour avoir dit à Hérode : “Il ne t’est pas permis de l’avoir pour femme” (Matthieu 14:4). Il a annoncé le Christ et l’a baptisé, et sa mort injuste annonce celle de Jésus, qui le dira lui-même : “De même, le Fils de l’homme va souffrir par eux” (Matthieu 17:12). Le Catéchisme voit en Jean le précurseur, qui rend témoignage au Christ par sa prédication, par son baptême de conversion et « finalement son martyre » (n° 523).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 523)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. « finalement son martyre » (n° 523) exact."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "14:19",
+   "action": "reecrire",
+   "idee": "La multiplication des pains annonce l’Eucharistie : mêmes gestes que la Cène, et le pain donné par les mains des disciples.",
+   "apres": "Jésus prend les pains, prononce la bénédiction, les rompt et les donne : ce sont les gestes du dernier repas, où il “prit du pain, prononça la bénédiction, le rompit et, le donnant aux disciples”, dit : “ceci est mon corps” (Matthieu 26:26). Le Catéchisme voit dans ce miracle l’annonce de l’Eucharistie : le Seigneur « dit la bénédiction, rompit et distribua les pains par ses disciples pour nourrir la multitude », et ces multiplications « préfigurent la surabondance de cet unique pain de son Eucharistie » (n° 1335).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM (CEC 1335)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "14:23",
+   "action": "reecrire",
+   "idee": "Le Fils éternel prie en homme, seul avec le Père, et il porte les hommes dans sa prière.",
+   "apres": "Jésus a nourri la foule ; il monte ensuite seul sur la montagne et prie jusqu’au soir. Le Fils éternel prie en homme, avec un cœur humain tourné vers son Père. Le Catéchisme relève cette habitude : « Jésus se retire souvent à l’écart, dans la solitude, sur la montagne, de préférence de nuit, pour prier ». Il ajoute que, dans cette prière, Jésus porte les hommes et les offre au Père (n° 2602).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM (CEC 2602)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "14:27",
+   "action": "reecrire",
+   "idee": "En disant « je suis » sur les eaux, Jésus se fait connaître avec le nom et les gestes de Dieu.",
+   "apres": "“C’est moi” traduit le grec *egō eimi*, « je suis ». Dans la Septante, la traduction grecque de l’Ancien Testament, Dieu se révèle à Moïse par ces mots : *egō eimi ho ōn*, « je suis celui qui est » (Exode 3:14). Et Dieu seul, dit Job, “marche sur les vagues de la mer” (Job 9:8). Jésus vient sur les eaux et se nomme comme Dieu se nomme. Les disciples se prosternent : “Vraiment, tu es le Fils de Dieu !” (Matthieu 14:33).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/14-27.htm (egō eimi)",
+    "https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=2&page=3 (Exode 3:14 LXX : ἐγώ εἰμι ὁ ὤν)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie (86 mots) ; même idée et mêmes faits, vérifiés (egō eimi, Exode 3:14 de la Septante sur ellopos.net, Job 9:8 dans la Chérubin). La phrase finale nomme le point de foi : Jésus se nomme comme Dieu se nomme."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "14:31",
+   "action": "reecrire",
+   "idee": "Une foi faible et partagée, qui crie vers le Christ, est saisie et sauvée par lui.",
+   "apres": "Dans “as-tu douté”, le verbe grec *distazō* est formé sur un mot qui veut dire « deux fois » : Pierre est partagé entre Jésus, vers qui il marche, et le vent qui lui fait peur. Le Nouveau Testament n’emploie ce verbe qu’une autre fois, pour des disciples devant le Ressuscité (Matthieu 28:17). La foi de Pierre est faible, mais elle a crié “Seigneur, sauve-moi !” (Matthieu 14:30), et Jésus le saisit aussitôt. Ce qui sauve Pierre, c’est le Christ vers qui sa foi se tourne.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/14-31.htm",
+    "https://biblehub.com/greek/1365.htm (distazō, de dis « deux fois » ; Mt 14:31 et 28:17 seulement)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note finissait sur le récit (« Jésus le saisit aussitôt ») sans nommer le point de foi : elle s’arrête maintenant sur lui (le salut vient du Christ vers qui la foi se tourne, même faible). Faits vérifiés : biblehub 1365, distazō de dis, deux emplois (Matthieu 14:31 ; 28:17)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "15:19",
+   "action": "reecrire",
+   "idee": "Le péché naît dans le cœur, d’où vient aussi la charité ; c’est le cœur qui rend l’homme pur ou impur.",
+   "apres": "Les pharisiens reprochaient aux disciples de manger sans s’être lavé les mains (Matthieu 15:2). Jésus déplace la question : ce qui rend l’homme impur sort de son cœur, et il nomme les péchés qui en viennent. Le Catéchisme en tire que « la racine du péché est dans le cœur de l’homme, dans sa libre volonté ». Il ajoute : « Dans le cœur réside aussi la charité, principe des œuvres bonnes et pures, que blesse le péché » (n° 1853).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P65.HTM (CEC 1853)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "15:28",
+   "action": "reecrire",
+   "idee": "Jésus admire la foi humble et persévérante d’une païenne, plus grande que celle des disciples.",
+   "apres": "Peu avant, Jésus disait à Pierre : “Homme de peu de foi” (Matthieu 14:31). Il loue ici la foi d’une païenne, qu’il avait d’abord laissée sans un mot (Matthieu 15:23). Elle a accepté la place des “petits chiens” sous la table (Matthieu 15:27) et a continué de demander. Le Catéchisme rapproche ces scènes : Jésus est attristé par le « peu de foi » de ses disciples, autant qu’il est saisi d’admiration devant la « grande foi » du centurion romain et de la Cananéenne (n° 2610).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM (CEC 2610)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "16:3",
+   "action": "reecrire",
+   "idee": "Dieu se fait connaître dans les événements, et d’abord en Jésus ; l’Église doit lire les signes des temps à la lumière de l’Évangile.",
+   "apres": "Les pharisiens et les sadducéens réclamaient “un signe venant du ciel” (Matthieu 16:1). Les signes étaient devant eux, dans les paroles et les œuvres de Jésus, et ils ne savaient pas les lire. Le concile Vatican II a repris l’expression pour l’Église de tous les temps : elle a le devoir de scruter les signes des temps et de les interpréter à la lumière de l’Évangile (Gaudium et spes, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html (n° 4)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "16:16",
+   "action": "reecrire",
+   "idee": "La foi au Christ, Fils du Dieu vivant, est un don du Père.",
+   "apres": "Pierre confesse que Jésus est le Christ, le Messie attendu, et “le Fils du Dieu vivant”. Jésus répond aussitôt que cette foi ne vient pas de lui : “ce n’est pas la chair et le sang qui t’ont révélé cela, mais mon Père qui est aux cieux” (Matthieu 16:17). Le Catéchisme en tire ce qu’est la foi : « La foi est un don de Dieu, une vertu surnaturelle infuse par Lui » (n° 153), c’est-à-dire mise en l’homme par Dieu lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 153)",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 442)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "16:18",
+   "action": "reecrire",
+   "idee": "Le Christ fait de Pierre le rocher de son Église, et cette charge appartient aux fondements de l’Église.",
+   "apres": "Jésus donne à Simon un nom nouveau. Jean le rapporte avec sa forme araméenne : “tu t’appelleras Céphas” (Jean 1:42), un nom qui veut dire « rocher », que le grec et le français rendent par Pierre. Le Catéchisme en tire que « le Seigneur a fait du seul Simon, auquel Il donna le nom de Pierre, la pierre de son Église ». Cette charge pastorale de Pierre et des autres apôtres « appartient aux fondements de l’Église » ; elle continue chez les évêques, sous la primauté du pape (n° 881).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 881)",
+    "https://biblehub.com/greek/2786.htm (Kēphas)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. Vérifié sur vatican.va : les deux citations du n° 881 sont exactes, et la phrase suivante dit bien « Elle est continuée par les évêques sous la primauté du Pape ». Céphas, « rocher » (biblehub 2786). Une idée : la charge de Pierre au fondement de l’Église."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "16:19",
+   "action": "reecrire",
+   "idee": "Pierre reçoit les clés : l’autorité de gouverner la maison de Dieu, d’absoudre, de juger en matière de foi.",
+   "apres": "Les clés viennent d’Isaïe : Dieu y retire sa charge à l’intendant du palais et promet à Élyaqim “la clé de la maison de David : ce qu’il ouvre, nul ne le fermera” (Isaïe 22:22). Jésus confie à Pierre cette charge d’intendant pour son Royaume. Le Catéchisme précise que le pouvoir des clés désigne « l’autorité pour gouverner la maison de Dieu, qui est l’Église », et que lier et délier veut dire absoudre les péchés, prononcer des jugements doctrinaux et prendre des décisions disciplinaires (n° 553).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 553)",
+    "https://www.vaticannews.va/fr/evangile-du-jour/2026/08/23.html (21e dimanche A : Isaïe 22:19-23 lu avec Matthieu 16:13-20)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. Le n° 553 (vatican.va) donne mot pour mot l’autorité « pour gouverner la maison de Dieu, qui est l’Église » et, en paraphrase exacte, l’absolution des péchés, les jugements doctrinaux et les décisions disciplinaires. Le n° 553 ne cite pas Isaïe : le lien entre Isaïe 22:22 et les clés, signalé sans source, s’appuie maintenant sur la liturgie, qui lit Isaïe 22:19-23 avec Matthieu 16:13-20 au 21e dimanche du temps ordinaire, année A (source ajoutée)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "16:21",
+   "action": "reecrire",
+   "idee": "La Passion appartient au dessein de Dieu, que le Fils accepte librement.",
+   "apres": "Les mots “il lui fallait” traduisent le grec *dei*, « il faut » : Jésus parle d’une nécessité voulue par Dieu. Sa Passion accomplit le dessein du Père, qu’il accepte librement. Le Catéchisme le dit : la mort violente de Jésus « n’a pas été le fruit du hasard », elle appartient au mystère du dessein de Dieu, sans faire des hommes qui l’ont condamné de simples exécutants (n° 599). Ressuscité, Jésus le redira : “Ne fallait-il pas que le Christ souffre cela et qu’il entre dans sa gloire ?” (Luc 24:26).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 599)",
+    "https://biblehub.com/interlinear/matthew/16-21.htm (dei)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "16:23",
+   "action": "reecrire",
+   "idee": "Vouloir un Messie sans la croix, c’est la tentation de Satan ; le disciple marche derrière le Christ.",
+   "apres": "Au désert, Jésus avait dit au tentateur : “Va-t’en, Satan !” (Matthieu 4:10). Pierre, qui refuse la croix (Matthieu 16:22), reprend la même tentation, et le Catéchisme renvoie à cette scène quand il décrit la manière d’être Messie qui est celle du Fils, « à l’opposé de celle que lui propose Satan » (n° 540). Jésus dit pourtant à Pierre : “Passe derrière moi”, en grec *opisō mou*, les mots qui, au verset suivant, disent la place du disciple, à la suite de son Maître (Matthieu 16:24).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 540, qui renvoie à Mt 16, 21-23)",
+    "https://biblehub.com/interlinear/matthew/16-23.htm et 16-24.htm (opisō mou)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "16:24",
+   "action": "reecrire",
+   "idee": "Suivre le Christ, c’est se renier soi-même plutôt que le renier ; il n’y a pas de sainteté sans la croix.",
+   "apres": "Le verbe grec de “se renie”, *aparneomai*, est celui que Jésus emploiera pour Pierre au soir de la Passion : “tu m’auras renié trois fois” (Matthieu 26:34). Le disciple se trouve devant ce choix : se renier lui-même pour suivre Jésus, ou renier Jésus pour se garder. Le Catéchisme en fait la loi de toute sainteté : « Le chemin de la perfection passe par la croix. Il n’y a pas de sainteté sans renoncement et sans combat spirituel » (n° 2015).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/16-24.htm et 26-34.htm (Strong 533)",
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (CEC 2015)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "16:26",
+   "action": "reecrire",
+   "idee": "L’âme vaut plus que le monde entier, et l’homme ne peut rien donner pour la racheter.",
+   "apres": "Dans “sa vie”, le mot grec est *psychē*, qui veut dire la vie et l’âme. Le Catéchisme explique que l’âme désigne souvent dans l’Écriture la vie humaine ou la personne entière, et aussi « ce qu’il y a de plus intime en l’homme » et « de plus grande valeur en lui » (n° 363). Le monde entier ne la vaut pas, et rien ne peut la racheter : “nul ne peut racheter son frère ni payer à Dieu sa rançon” (Psaumes 49:8).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/16-26.htm (psychē, antallagma)",
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 363)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie (90 mots). Le n° 363 parle du mot « âme » (non du grec *psychē*) et dit « souvent » : la paraphrase suit désormais le texte. Citations du n° 363 vérifiées sur vatican.va."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "17:2",
+   "action": "reecrire",
+   "idee": "La Transfiguration montre pour un instant la gloire divine du Fils, qui passera par la croix.",
+   "apres": "Le visage de Moïse rayonnait parce qu’il avait parlé avec le Seigneur (Exode 34:29). Celui de Jésus “resplendit comme le soleil”, d’une gloire qui est la sienne. Le Catéchisme l’explique : « Pour un instant, Jésus montre sa gloire divine », « confirmant ainsi la confession de Pierre », et il montre aussi que, pour entrer dans sa gloire, « il doit passer par la Croix à Jérusalem » (n° 555). Il vient d’annoncer sa Passion (Matthieu 16:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 555)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "17:12",
+   "action": "reecrire",
+   "idee": "Jean le Baptiste accomplit la mission d’Élie, annoncée par Malachie, en préparant le peuple au Seigneur.",
+   "apres": "Malachie annonçait l’envoi d’Élie “avant que vienne le jour du Seigneur” (Malachie 3:23), et les scribes l’attendaient. Jésus déclare qu’il est déjà venu, et les disciples comprennent “qu’il leur parlait de Jean le Baptiste” (Matthieu 17:13). L’ange l’avait annoncé à Zacharie : Jean marcherait “avec l’esprit et la puissance d’Élie” (Luc 1:17). Le Catéchisme voit en lui l’Élie qui doit venir, envoyé pour « préparer au Seigneur un peuple bien disposé » (n° 718).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1X.HTM (CEC 718)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "18:3",
+   "action": "reecrire",
+   "idee": "Pour entrer dans le Royaume, il faut se faire petit devant Dieu et naître de lui comme ses enfants.",
+   "apres": "Les disciples demandaient : “Qui donc est le plus grand dans le royaume des Cieux ?” (Matthieu 18:1). Jésus leur répond en plaçant un enfant au milieu d’eux. Pour entrer dans le Royaume, il faut changer et se tenir devant Dieu comme un enfant qui reçoit tout. Le Catéchisme en fait la condition de l’entrée : « Devenir enfant » par rapport à Dieu, c’est s’abaisser et devenir petit, et plus encore « naître d’en haut » pour devenir enfant de Dieu (n° 526).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 526)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "18:6",
+   "action": "reecrire",
+   "idee": "Faire tomber un croyant fragile est une faute grave, d’autant plus grave que la victime est faible.",
+   "apres": "Les mots “entraîne la chute” traduisent le grec *skandalizō*, de *skandalon*, le piège posé sur le chemin pour faire trébucher, d’où vient notre mot « scandale ». Le Catéchisme le définit : « Le scandale est l’attitude ou le comportement qui portent autrui à faire le mal » (n° 2284). Il devient particulièrement grave « en vertu de l’autorité de ceux qui le causent ou de la faiblesse de ceux qui le subissent » (n° 2285). Jésus parle des “petits qui croient en moi” : leur faiblesse alourdit la faute.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/18-6.htm (skandalisē, mylos onikos)",
+    "https://www.cnrtl.fr/etymologie/scandale",
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM (CEC 2284-2285)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie (90 mots) : la phrase sur la meule « qu’un âne fait tourner » est retirée (biblehub ne donne pour *onikos* que « qui concerne l’âne », « grosse ») ; la note finit sur le verset lui-même. Renvois précisés : définition au n° 2284, gravité au n° 2285 (vérifiés sur vatican.va)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "18:10",
+   "action": "reecrire",
+   "idee": "Les anges gardiens se tiennent devant Dieu et gardent les hommes qui leur sont confiés.",
+   "apres": "Jésus défend les petits en révélant qui veille sur eux : leurs anges “voient sans cesse le visage” du Père. Ils se tiennent devant Dieu et gardent en même temps ceux qui leur sont confiés. L’Église en tire sa foi aux anges gardiens : du début de l’existence jusqu’à la mort, la vie humaine est entourée de leur garde et de leur intercession. Saint Basile le disait : « Chaque fidèle a à ses côtés un ange comme protecteur et pasteur pour le conduire à la vie » (Catéchisme, n° 336).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (CEC 329, 336)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne (86 mots, dans la marge). Citation de saint Basile exacte ; la phrase sur la garde des anges est une paraphrase fidèle du n° 336 (« du début (de l’existence) au trépas »)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "18:14",
+   "action": "reecrire",
+   "idee": "Le Père ne veut perdre personne : le Christ a souffert pour tous les hommes sans exception.",
+   "apres": "Jésus vient de raconter le berger qui part chercher la brebis égarée (Matthieu 18:12). Le Père ne veut pas qu’un seul de ces petits se perde. Le Catéchisme cite ce verset pour dire que l’amour rédempteur du Christ est « sans exclusion », et il reprend l’enseignement du concile de Quiercy, en 853 : « Il n’y a, il n’y a eu et il n’y aura aucun homme pour qui le Christ n’ait pas souffert » (n° 605).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 605)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "18:15",
+   "action": "reecrire",
+   "idee": "La correction fraternelle est une exigence de la charité, qui cherche à regagner le frère.",
+   "apres": "La correction se fait d’abord “seul à seul”, et son but est dit aussitôt : “tu as gagné ton frère”. Reprendre un frère qui a péché est un acte de charité, qui cherche à le ramener sans l’humilier devant les autres. Le Catéchisme le dit de la charité : « elle exige la bienfaisance et la correction fraternelle » (n° 1829). Les étapes suivantes, avec un ou deux témoins puis devant l’Église, gardent le même but (Matthieu 18:16-17).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1829)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "18:17",
+   "action": "reecrire",
+   "idee": "L’Église reçoit du Christ le pouvoir d’exclure de sa communion et d’y réadmettre, ce qui touche à la communion avec Dieu.",
+   "apres": "Le mot traduit par “Église” est le grec *ekklēsia*, de *ek-kalein*, « appeler hors », c’est-à-dire la « convocation » de ceux que Dieu appelle (Catéchisme, n° 751). La communauté des disciples reçoit ici le pouvoir de lier et de délier (Matthieu 18:18), et elle peut tenir à l’écart le frère qui s’obstine. Le Catéchisme explique : « celui que vous exclurez de votre communion, celui-là sera exclu de la communion avec Dieu ». Il ajoute : « La réconciliation avec l’Église est inséparable de la réconciliation avec Dieu » (n° 1445).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 751)",
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM (CEC 1445)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "18:20",
+   "action": "reecrire",
+   "idee": "Le Christ est présent au milieu de ceux qui prient en son nom, l’une des formes de sa présence dans la liturgie.",
+   "apres": "Jésus promet sa présence à ceux qui se réunissent “en mon nom”, si peu nombreux soient-ils. Le Catéchisme, avec le concile Vatican II, en fait l’une des formes de la présence du Christ dans la liturgie. Il est présent dans sa parole, dans les sacrements et, au plus haut point, sous les espèces eucharistiques, et il est là encore « lorsque l’Église prie et chante les psaumes », « Lui qui a promis » d’être au milieu de deux ou trois (n° 1088).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2R.HTM (CEC 1088, citant SC 7)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "18:22",
+   "action": "reecrire",
+   "idee": "Le pardon chrétien est sans limite, parce qu’il reçoit et redonne le pardon de Dieu.",
+   "apres": "Lamek, descendant de Caïn, se vantait d’être vengé “soixante-dix-sept fois” (Genèse 4:24), et la Septante, la traduction grecque de l’Ancien Testament, emploie pour lui les mots mêmes de Jésus. À cette vengeance sans fin, Jésus oppose un pardon sans fin. Le Catéchisme le dit : « Il n’y a ni limite ni mesure à ce pardon essentiellement divin » (n° 2845). Le disciple redonne le pardon qu’il a reçu : le maître de la parabole a remis à son serviteur “toute cette dette” (Matthieu 18:32).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/18-22.htm (hebdomēkontakis hepta)",
+    "https://biblehub.com/greek/1441.htm (Thayer : même mot en Genèse 4:24, Septante)",
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM (CEC 2845, cite Mt 18, 21-22)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le rapprochement avec Lamek était posé sans appui : il est maintenant fondé (biblehub 1441, lexique de Thayer : *hebdomēkontakis* se lit aussi en Genèse 4:24 dans la Septante ; interlinéaire de Matthieu 18:22). Lamek descendant de Caïn : Genèse 4:17-18. Le n° 2845 est exact et cite Matthieu 18:21-22 (vatican.va). « dépasse celle de Lamek » est retiré, puisque le grec emploie la même expression aux deux endroits."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "19:4",
+   "action": "reecrire",
+   "idee": "Le mariage vient de Dieu, qui l’a voulu dès la création de l’homme et de la femme.",
+   "apres": "On interrogeait Jésus sur le droit de renvoyer sa femme (Matthieu 19:3). Il remonte “au commencement”, avant la loi de Moïse, jusqu’à l’œuvre du Créateur : “homme et femme il les créa” (Genèse 1:27). Le Catéchisme le dit : « Dieu lui-même est l’auteur du mariage » (n° 1603). Jésus enseigne ainsi « le sens originel de l’union de l’homme et de la femme, telle que le Créateur l’a voulue au commencement » (n° 1614).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM (CEC 1603, 1614)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "19:6",
+   "action": "reecrire",
+   "idee": "C’est Dieu qui unit les époux ; le lien du mariage entre baptisés, conclu et consommé, est indissoluble.",
+   "apres": "Jésus dit “ce que Dieu a uni” : c’est Dieu qui unit les époux. Leur consentement est libre, et pourtant le lien qui en naît ne leur appartient plus. Le Catéchisme le dit : « Le lien matrimonial est donc établi par Dieu lui-même ». Il en tire que le mariage conclu et consommé entre baptisés « ne peut jamais être dissout » (n° 1640).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4Y.HTM (CEC 1640)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "19:12",
+   "action": "reecrire",
+   "idee": "Le célibat pour le Royaume est un don, signe du lien au Christ et de son retour attendu.",
+   "apres": "Jésus parle de ceux qui renoncent au mariage “à cause du royaume des Cieux”, et il précise que tous ne comprennent pas cette parole, “mais seulement ceux à qui cela est donné” (Matthieu 19:11). Ce célibat est un don. Le Catéchisme y voit « un déploiement de la grâce baptismale », un signe de l’attachement au Christ et de l’attente de son retour. Il rappelle aussi que le mariage appartient au monde présent, qui passe (n° 1619).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM (CEC 1619)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. Le n° 1619 dit « une réalité de l’éon présent qui passe » : la paraphrase est fidèle."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "19:14",
+   "action": "reecrire",
+   "idee": "L’Église baptise les petits enfants : la grâce du salut est un don gratuit, qu’ils ne peuvent mériter.",
+   "apres": "Jésus dit “ne les empêchez pas”, et le même verbe grec revient dans les Actes, quand l’eunuque demande : “qu’est-ce qui empêche que je sois baptisé ?” (Actes des Apôtres 8:36). L’Église ne refuse pas le baptême aux petits enfants. Le Catéchisme explique que « les enfants eux aussi ont besoin de la nouvelle naissance dans le Baptême », et il ajoute : « La pure gratuité de la grâce du salut est particulièrement manifeste dans le Baptême des enfants » (n° 1250).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2967.htm (kōlyō : Mt 19:14 et Ac 8:36)",
+    "https://www.vatican.va/archive/FRA0013/__P3F.HTM (CEC 1250)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "19:17",
+   "action": "reecrire",
+   "idee": "Dieu seul est bon, et ses commandements conduisent à la vie parce qu’ils viennent de lui.",
+   "apres": "Le jeune homme demandait ce qu’il devait faire “de bon” (Matthieu 19:16) ; Jésus le renvoie d’abord à Dieu : “Un seul est bon.” Le Catéchisme commente : Jésus invoque la nécessité de reconnaître Dieu comme « le seul Bon », « comme le Bien par excellence et comme la source de tout bien », puis il lui montre la route des commandements (n° 2052). Ils conduisent à la vie parce qu’ils viennent de celui qui est le Bien.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM (CEC 2052)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "19:21",
+   "action": "reecrire",
+   "idee": "La perfection consiste à suivre le Christ ; les conseils évangéliques en sont la forme de vie consacrée.",
+   "apres": "Jésus a d’abord renvoyé le jeune homme aux commandements. Il lui propose maintenant davantage : tout vendre, puis “viens, suis-moi”. La perfection consiste à suivre une personne. Le Catéchisme précise que cette seconde réponse « n’annule pas la première » : la Loi demeure, et elle s’accomplit dans « la suite de Jésus Christ » (n° 2053). L’Église y voit l’origine des conseils évangéliques, que vivent les personnes consacrées : la chasteté dans le célibat pour le Royaume, la pauvreté et l’obéissance (n° 915).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM (CEC 2053)",
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 915)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "19:24",
+   "action": "reecrire",
+   "idee": "Personne ne se sauve par ses propres forces ; Dieu rend possible le détachement que le salut demande.",
+   "apres": "Le chameau qui passe par le trou d’une aiguille est une image de l’impossible, et les disciples le comprennent : “Qui donc peut être sauvé ?” (Matthieu 19:25). Jésus répond : “Pour les hommes, c’est impossible ; mais pour Dieu, tout est possible” (Matthieu 19:26). Personne ne se sauve par ses propres forces, et la grâce peut détacher un cœur riche. Le Catéchisme le rappelle : « Le précepte du détachement des richesses est obligatoire pour entrer dans le Royaume des cieux » (n° 2544).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8R.HTM (CEC 2544)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "20:15",
+   "action": "reecrire",
+   "idee": "La grâce est un don de la bonté de Dieu, que personne ne peut réclamer comme un salaire dû.",
+   "apres": "Le “mauvais œil”, dans la Bible, est le regard de l’envieux, que le bien d’un autre attriste. Les ouvriers de la première heure jugent injuste la bonté du maître. Or la parabole parle de la grâce, qu’on ne réclame pas comme un salaire. À l’égard de Dieu, enseigne le Catéchisme, « il n’y a pas, au sens d’un droit strict, de mérite de la part de l’homme » (n° 2007). Le mérite vient de ce que Dieu associe librement l’homme à l’œuvre de sa grâce (n° 2008).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (CEC 2007-2008)",
+    "https://biblehub.com/commentaries/matthew/20-15.htm (« mauvais œil » = envie)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie (87 mots), sans changer l’idée. Faits vérifiés : n° 2007-2008 sur vatican.va ; « mauvais œil » = envie (Ellicott, Barnes sur biblehub, avec Deutéronome 15:9 et Proverbes 23:6)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "20:22",
+   "action": "reecrire",
+   "idee": "La coupe est le jugement que Jésus va boire pour les pécheurs, et ses disciples y auront part.",
+   "apres": "Dans les prophètes, la coupe est souvent celle que Dieu fait boire à son peuple infidèle : Jérusalem, “qui as bu de la main du Seigneur la coupe de sa colère” (Isaïe 51:17). Jésus va la boire, lui l’innocent, pour les pécheurs ; il la nommera encore à Gethsémani (Matthieu 26:39). Jacques et Jean demandent la gloire, et il leur offre de partager ses souffrances. Jacques la boira : Hérode “fit périr par l’épée Jacques, le frère de Jean” (Actes des Apôtres 12:2).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "20:28",
+   "action": "reecrire",
+   "idee": "Le Christ donne sa vie comme le prix de notre libération, à la place de tous.",
+   "apres": "Le mot traduit par “en rançon” est le grec *lytron*, le prix payé pour libérer un captif. Jésus donne sa vie “pour la multitude”, en grec *anti pollōn*, « à la place de beaucoup », comme le Serviteur d’Isaïe qui “portait le péché des multitudes” (Isaïe 53:12). Le Catéchisme précise que ce dernier terme « n’est pas restrictif » : il oppose l’ensemble de l’humanité à l’unique personne du Rédempteur qui se livre pour la sauver (n° 605).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/20-28.htm (lytron, anti pollōn)",
+    "https://biblehub.com/greek/3083.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 605)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "21:9",
+   "action": "reecrire",
+   "idee": "La foule appelle le salut et le reconnaît en Jésus ; l’Église reprend ce cri pour ouvrir l’Eucharistie.",
+   "apres": "“Hosanna” vient de l’hébreu *hoshia na*, « sauve donc ! », le cri du Psaume 118 : “De grâce, Seigneur, donne le salut !” (Psaumes 118:25). Le psaume poursuit : “Béni soit celui qui vient au nom du Seigneur !” (Psaumes 118:26). La foule demande le salut et salue en Jésus le Fils de David qui l’apporte. L’Église reprend cette acclamation dans le Sanctus, le « Saint, saint, saint » de la messe, « pour ouvrir le mémorial de la Pâque du Seigneur » (Catéchisme, n° 559).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5614.htm (hosanna, Ps 118:25)",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 559)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. Le n° 559 nomme le Sanctus et y place l’acclamation « pour ouvrir le mémorial de la Pâque du Seigneur » (vatican.va). *hoshia na* : biblehub 5614."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "21:13",
+   "action": "reecrire",
+   "idee": "Le Fils purifie la maison de son Père, destinée à être une maison de prière pour tous les peuples.",
+   "apres": "Jésus joint deux prophètes. Isaïe annonçait : “ma maison sera appelée une maison de prière pour tous les peuples” (Isaïe 56:7) ; Jérémie reprochait au peuple d’avoir fait du Temple “une caverne de brigands” (Jérémie 7:11). Dans ces paroles, c’est Dieu qui dit “ma maison”, et Jésus agit en Fils dans la maison de son Père. Le Catéchisme le montre chassant les marchands « par amour jaloux pour son Père » : le Temple était pour lui « une maison de prière » (n° 584).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM (CEC 584)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "21:19",
+   "action": "supprimer",
+   "idee": "Le figuier sans fruit est un signe de jugement sur une religion sans fruits.",
+   "apres": "",
+   "raison": "Le verset est un geste prophétique dont Jésus tire lui-même la leçon sur la prière de foi (Matthieu 21:21-22) : cette leçon est portée par la note de Matthieu 21:22. La note d’origine reposait sur une remarque de saint Jean Chrysostome et finissait sur un avertissement général.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression juste, raison corrigée : l’ancienne raison renvoyait à une note sur les fruits attendus de la vigne (Matthieu 21:33-43) qui n’existe pas ; la note de 21:33 porte la filiation de Jésus. La leçon du figuier reste portée par 21:22."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "21:22",
+   "action": "reecrire",
+   "idee": "La prière faite avec foi est exaucée : Jésus apprend aux siens l’audace filiale.",
+   "apres": "Après le figuier desséché, Jésus promet : “si vous avez la foi et si vous ne doutez pas”, même une montagne obéira (Matthieu 21:21). La promesse tient à la foi, qui s’en remet à Dieu comme un fils à son père. Le Catéchisme nomme cette « audace filiale » que Jésus apprend à ses disciples, et cite la même promesse chez Marc : “tout ce que vous demandez dans la prière, croyez que vous l’avez déjà reçu” (Marc 11:24 ; Catéchisme, n° 2610).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM (CEC 2610)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie (89 mots). « audace filiale » et la citation de Marc 11:24 au n° 2610 vérifiées sur vatican.va (le Catéchisme dit « en priant » ; la note cite le verset dans la Chérubin, ce qui est la règle)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "21:33",
+   "action": "reecrire",
+   "idee": "Jésus se révèle comme le Fils, distinct des serviteurs que Dieu avait envoyés avant lui.",
+   "apres": "Jésus reprend le chant de la vigne d’Isaïe, où le maître “y bâtit une tour, y creusa un pressoir” (Isaïe 5:2), et où “la vigne du Seigneur de l’univers, c’est la maison d’Israël” (Isaïe 5:7). Le maître envoie des serviteurs, puis “son fils” (Matthieu 21:37). Le Catéchisme lit dans cette parabole la filiation unique de Jésus : il se désigne comme « le Fils », distinct des serviteurs que Dieu avait envoyés avant lui à son peuple (n° 443).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 443)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "21:42",
+   "action": "reecrire",
+   "idee": "Le Christ rejeté et ressuscité est la pierre d’angle sur laquelle l’Église est bâtie.",
+   "apres": "La pierre rejetée vient du Psaume 118, celui que la foule chantait à l’entrée de Jésus dans Jérusalem (Psaumes 118:26 ; Matthieu 21:9). Jésus l’applique à lui-même : rejeté par les chefs du peuple, il devient la pierre qui porte l’édifice. Pierre l’annoncera après la Résurrection : “Ce Jésus est la pierre que vous, les bâtisseurs, avez rejetée, et qui est devenue la pierre d’angle” (Actes des Apôtres 4:11). Le Catéchisme le dit : « Sur ce fondement, l’Église est construite par les apôtres » (n° 756).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 756)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "22:11",
+   "action": "reecrire",
+   "idee": "L’invitation au Royaume est gratuite, mais il faut y entrer revêtu du Christ, dans une vie transformée.",
+   "apres": "Les serviteurs ont rassemblé tout le monde, “les mauvais comme les bons” (Matthieu 22:10) ; l’homme entré sans vêtement de noce ne peut pourtant pas rester. L’invitation est gratuite, et elle demande d’être revêtu. Paul le dit aux baptisés : “vous avez revêtu le Christ” (Galates 3:27). L’Apocalypse donne le sens du vêtement des noces de l’Agneau : “Ce lin fin, ce sont les actions justes des saints” (Apocalypse 19:8). Le baptisé entre aux noces revêtu du Christ, et sa vie le montre.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "22:14",
+   "action": "reecrire",
+   "idee": "Dieu appelle tous les hommes et ne prédestine personne à l’enfer ; la perte vient du refus libre et persistant.",
+   "apres": "Le grec distingue les *klētoi*, « appelés », et les *eklektoi*, « élus », c’est-à-dire choisis. L’appel va à tous, puisque le roi fait inviter tous ceux qu’on trouve ; l’homme sans vêtement de noce est entré sans se laisser changer. Cette parole ne compte pas les sauvés, et elle ne dit pas que Dieu en écarte certains d’avance : « Dieu ne prédestine personne à aller en enfer ». Il y faut « une aversion volontaire de Dieu (un péché mortel), et y persister jusqu’à la fin » (Catéchisme, n° 1037).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/22-14.htm (klētoi, eklektoi)",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM (CEC 1037)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "22:21",
+   "action": "reecrire",
+   "idee": "L’homme porte l’image de Dieu : il appartient à Dieu tout entier, au-dessus de ce qu’il doit à l’autorité civile.",
+   "apres": "Jésus vient de demander : “Cette image et cette inscription, de qui sont-elles ?” (Matthieu 22:20). La pièce porte l’image de César ; l’homme porte celle de Dieu, qui l’a créé “à son image” (Genèse 1:27). L’écrivain chrétien Tertullien en tire la conclusion : il faut rendre à César l’argent, et à Dieu soi-même (De l’idolâtrie, 15). L’autorité civile a droit à ce qui lui revient ; l’homme tout entier appartient à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0302.htm (Tertullien, De l’idolâtrie, 15)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "22:30",
+   "action": "reecrire",
+   "idee": "La vie des ressuscités est une vie transformée, qui ne connaît plus la mort ; son comment n’est accessible qu’à la foi.",
+   "apres": "Les sadducéens, “qui prétendent qu’il n’y a pas de résurrection” (Matthieu 22:23), imaginaient la vie des ressuscités comme une suite de la vie présente. Jésus répond qu’elle sera transformée : les ressuscités “ne peuvent plus mourir, car ils sont semblables aux anges” (Luc 20:36). Ils ne deviennent pas des anges, mais ils vivent d’une vie que la mort n’atteint plus. Le Catéchisme le reconnaît : ce « comment » dépasse notre imagination et notre entendement ; « il n’est accessible que dans la foi » (n° 1000).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 1000)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "22:37",
+   "action": "reecrire",
+   "idee": "Parce que Dieu est l’unique Seigneur, il demande d’être aimé de tout l’être, sans partage.",
+   "apres": "Jésus répond par le commandement qui suit l’appel “Écoute, Israël : le Seigneur notre Dieu est l’unique Seigneur” (Deutéronome 6:4). Dieu est unique, et il demande d’être aimé de tout le cœur, de toute l’âme et de tout l’esprit, c’est-à-dire de l’homme entier, sans partage. Le Catéchisme le dit : « Jésus a résumé les devoirs de l’homme envers Dieu par cette parole », qui « fait immédiatement écho à l’appel solennel » du Deutéronome (n° 2083).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P75.HTM (CEC 2083)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "22:44",
+   "action": "reecrire",
+   "idee": "Le Messie est plus que le fils de David : il est son Seigneur, assis à la droite de Dieu dans la gloire de la divinité.",
+   "apres": "Jésus cite le Psaume 110, où David appelle “mon Seigneur” le roi que Dieu fait asseoir à sa droite (Psaumes 110:1). Si le Messie est le Seigneur de David, il est plus que son descendant, et personne ne sait lui répondre (Matthieu 22:46). L’Église confesse que le Christ ressuscité siège à la droite du Père ; le Catéchisme explique avec saint Jean Damascène que cette droite désigne « la gloire et l’honneur de la divinité » (n° 663).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (CEC 663)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "23:9",
+   "action": "reecrire",
+   "idee": "Dieu seul est Père au sens plein ; toute paternité humaine vient de lui et se reçoit pour servir.",
+   "apres": "Jésus réserve à Dieu le nom de Père au sens plein, car toute paternité vient de lui : Paul fléchit les genoux “devant le Père, de qui toute famille, au ciel et sur la terre, tient son nom” (Éphésiens 3:14-15). Le Catéchisme le dit : « La paternité divine est la source de la paternité humaine » (n° 2214). Paul peut donc se dire père de ceux qu’il a fait naître à la foi : “c’est moi qui, par l’Évangile, vous ai engendrés dans le Christ Jésus” (1 Corinthiens 4:15).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM (CEC 2214)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie (89 mots) : l’entrée sur les titres recherchés (Matthieu 23:6-7) est retirée, pour garder la réponse à la question que pose ce verset (pourquoi l’Église appelle-t-elle encore des hommes « père » ?). Fait vérifié : le n° 2214 dit mot pour mot « La paternité divine est la source de la paternité humaine » et renvoie à Éphésiens 3:14 (vatican.va). Le reste s’appuie sur les versets cités, vérifiés dans la Chérubin."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "23:11",
+   "action": "reecrire",
+   "idee": "Dans l’Église, l’autorité est un service, à l’image du Christ qui a pris la condition d’esclave.",
+   "apres": "Jésus vient d’écarter les titres de maître et de guide recherchés pour dominer (Matthieu 23:8-10). Dans l’Église, la grandeur prend la forme du service. Le Catéchisme le dit du ministère des évêques et des prêtres : il a un « caractère de service », et ceux qui le reçoivent deviennent « esclaves du Christ », à l’image de celui qui a pris librement pour nous « la forme d’esclave » (n° 876).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 876)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "24:2",
+   "action": "reecrire",
+   "idee": "Le Temple de pierre laisse place à la demeure définitive de Dieu parmi les hommes : le Christ.",
+   "apres": "Jésus annonce la ruine du Temple, la maison de Dieu au milieu de son peuple. Une autre demeure le remplace : quand Jésus parlait de relever le sanctuaire en trois jours, “lui parlait du sanctuaire de son corps” (Jean 2:21). Le Catéchisme le dit : Jésus s’est présenté comme « la demeure définitive de Dieu parmi les hommes ». Sa mort annonce la destruction du Temple, qui marque « l’entrée dans un nouvel âge de l’histoire du salut » (n° 586).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM (CEC 585-586)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "24:13",
+   "action": "reecrire",
+   "idee": "Tenir jusqu’au bout est une grâce que l’Église espère et demande : la persévérance finale.",
+   "apres": "Jésus parle des persécutions et de l’amour qui se refroidira chez beaucoup (Matthieu 24:9-12). Tenir jusqu’au bout est une grâce que Dieu donne, et les fidèles espèrent « la grâce de la persévérance finale » (Catéchisme, n° 2016). L’Église la demande chaque fois qu’elle prie le Je vous salue Marie : elle confie à la Mère de Dieu « l’heure de notre mort » (n° 2677).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (CEC 2016)",
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM (CEC 2677)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Vérifié sur vatican.va : le texte français du n° 2677 est bien au tutoiement (« Sainte Marie, Mère de Dieu, prie pour nous… », « Prie pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort »), si bien que la citation d’origine était exacte. Comme elle aurait dérouté le lecteur, qui prie « priez pour nous », la note ne cite plus que les mots communs aux deux formes : « l’heure de notre mort », que le n° 2677 met entre guillemets (« lui abandonner dès maintenant, “l’heure de notre mort” »). Le n° 2016 : ce sont « les enfants de notre mère la Sainte Église » qui espèrent cette grâce ; « l’Église espère » devient « les fidèles espèrent »."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "24:14",
+   "action": "reecrire",
+   "idee": "Le temps qui reste jusqu’à la fin est donné à l’annonce de l’Évangile à toutes les nations : temps de l’Esprit et du témoignage.",
+   "apres": "La fin ne viendra pas avant que l’Évangile ait été proclamé “dans le monde entier”, “devant toutes les nations” : le temps qui reste est donné à l’annonce. Le mot “témoignage” traduit le grec *martyrion*, de la même famille que « martyr » : l’Évangile se transmet par ceux qui en vivent, parfois jusqu’au sang. Le Catéchisme décrit ainsi le temps présent : il est « le temps de l’Esprit et du témoignage » (n° 672).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/24-14.htm (martyrion)",
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 672)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "24:15",
+   "action": "supprimer",
+   "idee": "L’abomination de la désolation annonce la profanation du Temple.",
+   "apres": "",
+   "raison": "Note d’histoire et d’exégèse (Daniel, Antiochus Épiphane), sans point de foi propre ; l’épreuve finale qui précède le retour du Christ est portée par la nouvelle note de Matthieu 24:24 (Catéchisme, n° 675), et la ruine du Temple par celle de Matthieu 24:2.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : note d’histoire (Daniel, Antiochus) ; l’épreuve finale est portée par la nouvelle note de 24:24, la ruine du Temple par 24:2."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "24:24",
+   "action": "ajouter",
+   "idee": "Avant le retour du Christ, l’Église traversera une épreuve finale, une imposture religieuse qui ébranlera la foi de beaucoup.",
+   "apres": "Jésus annonce de faux christs, capables de “grands signes” et de prodiges, “au point d’égarer, si c’était possible, même les élus”. L’Église en tire sa foi sur l’épreuve qui précédera le retour du Christ : « une épreuve finale qui ébranlera la foi de nombreux croyants ». Elle viendra « sous la forme d’une imposture religieuse », un faux messianisme où l’homme se met à la place de Dieu, et elle se paiera « au prix de l’apostasie de la vérité », c’est-à-dire de l’abandon de la foi (Catéchisme, n° 675).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 675)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Ajout justifié : le verset porte l’épreuve finale avant le retour du Christ. Les trois citations du n° 675 sont exactes (vatican.va) ; « faux messianisme où l’homme se met à la place de Dieu » est une paraphrase fidèle."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "24:30",
+   "action": "reecrire",
+   "idee": "Le Christ reviendra dans la gloire comme le Fils de l’homme annoncé par Daniel, pour juger les vivants et les morts.",
+   "apres": "Jésus reprend la vision de Daniel, où “venait, avec les nuées du ciel, comme un Fils d’homme”, à qui furent donnés la gloire et une royauté éternelle (Daniel 7:13-14). Devant le grand prêtre, il dira qu’on le verra “venir sur les nuées du ciel” (Matthieu 26:64) : ce Fils de l’homme, c’est lui. Matthieu nomme ce retour sa “Venue” (Matthieu 24:3), en grec *parousia*, « arrivée, présence ». Le Credo le confesse : il reviendra dans la gloire pour juger les vivants et les morts.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/24-3.htm (parousia)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "24:36",
+   "action": "reecrire",
+   "idee": "Le Christ, dans son intelligence humaine, connaît les desseins de Dieu, mais il n’a pas mission de révéler le jour de la fin.",
+   "apres": "En disant “pas même le Fils”, Jésus semble avouer qu’il ignore le jour de la fin. Le Catéchisme répond que le Christ, uni à la Sagesse divine, connaissait pleinement dans son intelligence humaine les desseins éternels qu’il était venu révéler : « Ce qu’il reconnaît ignorer dans ce domaine, il déclare ailleurs n’avoir pas mission de le révéler » (n° 474). Aux apôtres, il dira : “Il ne vous appartient pas de connaître les temps et les moments que le Père a fixés” (Actes des Apôtres 1:7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (CEC 474)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Légèrement resserrée (88 mots). Citation du n° 474 vérifiée (le texte y intercale le renvoi « cf. Mc 13, 32 », sans autre écart) ; le n° 474 cite bien Actes 1:7."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "25:1",
+   "action": "reecrire",
+   "idee": "L’Église attend l’Époux qui vient ; le temps présent est un temps de veille, où chacun répond pour soi.",
+   "apres": "Les dix jeunes filles attendent l’époux, et Matthieu a déjà nommé cet époux : Jésus lui-même (Matthieu 9:15). Toutes s’endorment. Ce qui les sépare, c’est l’huile prévue d’avance, que les prévoyantes ne peuvent pas prêter au dernier moment (Matthieu 25:9). Jésus conclut : “Veillez donc, car vous ne connaissez ni le jour ni l’heure” (Matthieu 25:13). Le Catéchisme décrit ainsi le temps de l’Église jusqu’au retour du Christ : « un temps d’attente et de veille » (n° 672).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 672)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "25:14",
+   "action": "reecrire",
+   "idee": "Les dons de Dieu nous sont confiés pour porter du fruit, et il en demandera compte.",
+   "apres": "Le maître confie “ses biens” : ce que chaque serviteur reçoit reste au maître, qui revient et leur “demanda des comptes” (Matthieu 25:19). Les dons de Dieu, la vie, la foi et les capacités de chacun, sont confiés pour porter du fruit, et chacun en répondra devant lui. Pierre le dit aux chrétiens : “Que chacun mette au service des autres le don qu’il a reçu, en bons intendants de la grâce de Dieu” (1 Pierre 4:10).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie (88 mots) et ramenée à une seule idée : la phrase sur la peur du troisième serviteur, seconde idée, est retirée. Citations de la Chérubin vérifiées par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "25:31",
+   "action": "reecrire",
+   "idee": "Le juge du dernier jour est le Christ, qui a acquis ce droit par sa Croix : celui qui juge est celui qui sauve.",
+   "apres": "Le juge qui siège sur le trône de gloire est “le Fils de l’homme”, celui qui a donné sa vie. Le Catéchisme le dit : « Le plein droit de juger définitivement les œuvres et les cœurs des hommes appartient à Lui en tant que Rédempteur du monde », et il l’a acquis par sa Croix (n° 679). Le Fils a été envoyé pour que “le monde soit sauvé” (Jean 3:17) ; celui qui refuse sa grâce dès cette vie se juge déjà lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 679)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Une inexactitude corrigée : le n° 679 ne dit pas que chacun se juge « par l’accueil ou le refus » de la grâce, mais qu’« en refusant la grâce dès cette vie, chacun se juge déjà lui-même ». Le reste est vérifié sur vatican.va (citation exacte, droit acquis par la Croix, renvoi à Jean 3:17)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "25:40",
+   "action": "reecrire",
+   "idee": "Le Christ s’identifie aux plus petits : l’amour envers eux est la condition de l’entrée dans son Royaume.",
+   "apres": "Le Roi appelle les plus petits “mes frères”. Ce qu’on fait pour eux, on le fait pour lui, même sans le savoir, comme les justes qui demandent quand ils l’ont vu avoir faim (Matthieu 25:37). Le Catéchisme le dit de Jésus : il « s’identifie aux pauvres de toutes sortes » et « fait de l’amour actif envers eux la condition de l’entrée dans son Royaume » (n° 544).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 544)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. Citations du n° 544 exactes (vatican.va)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "25:46",
+   "action": "reecrire",
+   "idee": "Le châtiment et la vie du dernier jour sont l’un et l’autre éternels : l’enfer est la séparation définitive d’avec Dieu.",
+   "apres": "Le même adjectif grec, *aiōnios*, « éternel », qualifie le châtiment et la vie : l’enfer n’a pas plus de fin que le ciel. L’Église « affirme l’existence de l’enfer et son éternité » : « La peine principale de l’enfer consiste en la séparation éternelle d’avec Dieu » (Catéchisme, n° 1035). Le Catéchisme appelle enfer « cet état d’auto-exclusion définitive de la communion avec Dieu et avec les bienheureux » (n° 1033) : l’homme s’en exclut en refusant Dieu jusqu’au bout.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/25-46.htm (aiōnion deux fois)",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM (CEC 1033, 1035)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. *aiōnios* aux deux membres du verset ; n° 1033 et 1035 cités mot pour mot (vatican.va)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:11",
+   "action": "reecrire",
+   "idee": "La présence constante des pauvres fonde un devoir : Jésus se laisse reconnaître en eux.",
+   "apres": "Jésus reprend le Deutéronome : “Le pauvre ne disparaîtra jamais du pays”, et Moïse en tirait un commandement : ouvrir largement sa main à son frère (Deutéronome 15:11). La présence des pauvres fonde un devoir. Le Catéchisme précise que cette parole n’ôte rien à la force des anciens oracles contre l’injustice, et que Jésus nous invite à le reconnaître lui-même dans les pauvres, ses frères. Sainte Rose de Lima le disait : « Quand nous servons les pauvres et les malades, nous servons Jésus » (n° 2449).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2449)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. Le n° 2449 cite la même parole d’après Jean 12:8, avec Deutéronome 15:11 et la phrase de sainte Rose de Lima, exacte (vatican.va)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:26",
+   "action": "reecrire",
+   "idee": "Le pain consacré devient réellement le corps du Christ : c’est la transsubstantiation.",
+   "apres": "Jésus dit “ceci est mon corps”, et l’Église prend cette parole à la lettre. Le concile de Trente résume sa foi : par la consécration se fait « le changement de toute la substance du pain en la substance du Corps du Christ notre Seigneur », et ce changement, « l’Église catholique l’a justement et exactement appelé transsubstantiation » (Catéchisme, n° 1376). La substance est ce qu’une chose est en elle-même : l’aspect du pain demeure, et ce que Jésus donne, c’est lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM (CEC 1376)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Resserrée (86 mots) : la phrase d’entrée « ne dit pas que ce pain représente son corps » est allégée. Les deux citations de Trente au n° 1376 sont exactes (vatican.va), et le n° 1376 dit bien que Trente « résume la foi catholique »."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:28",
+   "action": "reecrire",
+   "idee": "Le sang du Christ scelle la Nouvelle Alliance et remet les péchés : sa mort est le sacrifice de cette Alliance.",
+   "apres": "En disant “le sang de l’Alliance”, Jésus reprend les mots de Moïse qui aspergeait le peuple au Sinaï : “Voici le sang de l’Alliance que le Seigneur a conclue avec vous” (Exode 24:8). La première Alliance avait été scellée dans le sang des sacrifices ; la nouvelle, annoncée par Jérémie (Jérémie 31:31), l’est dans le sang du Christ. Le Catéchisme voit dans sa mort « le sacrifice de la Nouvelle Alliance », qui réconcilie l’homme avec Dieu par le sang versé « en rémission des péchés » (n° 613).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 610, 613)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Resserrée (86 mots), même idée. Citations du n° 613 exactes (vatican.va : « le sacrifice de la Nouvelle Alliance », « le sang répandu pour la multitude en rémission des péchés »)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:29",
+   "action": "reecrire",
+   "idee": "Chaque Eucharistie se tourne vers le banquet du Royaume que Jésus a promis.",
+   "apres": "Jésus laisse la coupe en annonçant un autre repas : il boira le vin “nouveau” avec les siens dans le royaume de son Père. La dernière Cène regarde vers cet accomplissement. Le Catéchisme le dit de chaque messe : l’Église « se souvient de cette promesse », et son regard se tourne vers celui qui vient (n° 1403). Elle prie comme les premiers chrétiens : “Marana tha : Notre Seigneur, viens !” (1 Corinthiens 16:22).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3Y.HTM (CEC 1403)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:30",
+   "action": "supprimer",
+   "idee": "Jésus marche vers sa Passion en chantant les psaumes du Hallel.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la note reposait sur une hypothèse (« très probablement le Hallel ») et parlait de la prière des psaumes en général. La prière de Jésus dans sa Passion est portée par les notes de Matthieu 26:39 et 26:41.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : la note reposait sur une hypothèse (le Hallel) et parlait de la prière des psaumes en général."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:39",
+   "action": "reecrire",
+   "idee": "Le Christ a une volonté humaine, qui suit sans opposition sa volonté divine et celle du Père.",
+   "apres": "Jésus demande d’abord que la coupe s’éloigne, puis il s’en remet au Père : “non pas comme je veux, mais comme tu veux”. On voit là sa volonté humaine, qui a horreur de la mort, et son accord avec la volonté du Père. Le concile de Constantinople III, en 681, a défini que le Christ a « deux volontés et deux opérations naturelles », divine et humaine, et que sa volonté humaine suit la volonté divine sans lui résister ni s’y opposer (Catéchisme, n° 475).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (CEC 475)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 612)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Resserrée (88 mots). Vérifié au n° 475 : « deux volontés et deux opérations naturelles », Constantinople III en 681, volonté humaine « sans être en résistance ni en opposition » (rendu en paraphrase)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:41",
+   "action": "reecrire",
+   "idee": "Le Christ est vainqueur de la tentation par sa prière, et il appelle les siens à veiller en communion avec lui.",
+   "apres": "Jésus demande à ses disciples de veiller et de prier au moment où il veille et prie lui-même : “Restez ici et veillez avec moi” (Matthieu 26:38). Ils s’endorment, et il leur montre d’où vient la force. Le Catéchisme le dit : « C’est par sa prière que Jésus est vainqueur du Tentateur », au désert comme dans l’ultime combat de son agonie. La vigilance du cœur demandée aux disciples se vit en communion avec la sienne (n° 2849).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA6.HTM (CEC 2849)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:69",
+   "action": "reecrire",
+   "idee": "Le reniement de Pierre devient le modèle de la conversion : le regard de Jésus provoque les larmes et relève le pécheur.",
+   "apres": "La question d’une servante suffit à faire tomber Pierre, qui avait juré : “je ne te renierai jamais” (Matthieu 26:35). Le Catéchisme cite sa conversion pour montrer que le disciple qui tombe peut encore revenir : « Le regard d’infinie miséricorde de Jésus provoque les larmes du repentir », puis, après la Résurrection, vient « la triple affirmation de son amour envers lui » (n° 1429). Le Seigneur confie alors ses brebis à celui qui l’avait renié (Jean 21:17).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P44.HTM (CEC 1429)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Le n° 1429 dit que la conversion de Pierre « témoigne » de la conversion continuelle des baptisés ; il ne la nomme pas « modèle ». La note suit ce qu’il dit. Phrase-chute « Son reniement n’est pourtant pas la fin de son histoire » retirée. Citations vérifiées sur vatican.va."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "27:5",
+   "action": "reecrire",
+   "idee": "Le remords sans espérance mène au désespoir, péché contre l’espérance ; on ne désespère pourtant du salut de personne.",
+   "apres": "Judas a regretté son acte et l’a avoué : “J’ai péché : j’ai livré un sang innocent” (Matthieu 27:4). Il l’a dit à des hommes qui l’ont repoussé, et il n’a plus rien espéré, alors que Pierre, après son reniement, a pleuré et s’est laissé relever. Le Catéchisme nomme ce péché contre l’espérance : « Par le désespoir, l’homme cesse d’espérer de Dieu son salut personnel » (n° 2091). L’Église ne désespère pourtant pas du salut éternel de ceux qui se sont donné la mort (n° 2283).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM (CEC 2091)",
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM (CEC 2283 : « On ne doit pas désespérer du salut éternel des personnes qui se sont donné la mort »)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "27:9",
+   "action": "supprimer",
+   "idee": "Matthieu réunit Zacharie et Jérémie dans une seule prophétie.",
+   "apres": "",
+   "raison": "Note d’exégèse sur l’attribution de la citation à Jérémie, sans point de foi propre au verset ; elle ne relève pas de la règle des notes, doctrinales et spirituelles.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : note d’exégèse sur l’attribution à Jérémie, sans point de foi propre au verset."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "27:25",
+   "action": "reecrire",
+   "idee": "La Passion ne peut être imputée au peuple juif : ce sont tous les pécheurs qui en sont les auteurs.",
+   "apres": "Ce cri a servi à accuser tout le peuple juif, et l’Église rejette cette accusation. Avec le concile Vatican II, elle enseigne que la Passion ne peut être imputée « ni indistinctement à tous les Juifs vivant alors, ni aux Juifs de notre temps » (Catéchisme, n° 597). Elle en désigne les auteurs : « les pécheurs eux-mêmes furent les auteurs et comme les instruments de toutes les peines qu’endura le divin Rédempteur » (n° 598). Le sang de Jésus a été versé “pour le pardon des péchés” (Matthieu 26:28).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 597-598)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne (86 mots, dans la marge). Citations des n° 597 et 598 exactes (vatican.va)."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "27:32",
+   "action": "reecrire",
+   "idee": "Le Christ associe à sa croix ceux qu’il sauve : Simon fait ce que Jésus demande à tout disciple.",
+   "apres": "Pour Simon, Matthieu emploie les mots de l’appel au disciple : il est réquisitionné “pour porter la croix”, avec le même verbe grec, *airō*, que dans la parole de Jésus : “qu’il prenne sa croix et qu’il me suive” (Matthieu 16:24). Sans l’avoir choisi, Simon fait ce que Jésus demande à tous. Le Catéchisme le dit de la Croix : le Christ « veut en effet associer à son sacrifice rédempteur ceux-là même qui en sont les premiers bénéficiaires » (n° 618).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/matthew/27-32.htm et 16-24.htm (Strong 142)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 618)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "27:46",
+   "action": "reecrire",
+   "idee": "Sur la croix, le Christ prend sur lui l’éloignement de Dieu causé par notre péché, sans avoir péché, et crie en notre nom.",
+   "apres": "Jésus crie les premiers mots du Psaume 22 : “Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ?” (Psaumes 22:2). Il n’a pas cessé d’être uni au Père, et le Catéchisme précise que « Jésus n’a pas connu la réprobation comme s’il avait lui-même péché » : Dieu ne l’a pas rejeté. Par amour, il a rejoint les pécheurs dans l’éloignement de Dieu où le péché les tient, « au point de pouvoir dire en notre nom sur la croix » ce cri du psaume (n° 603).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 603)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Ramenée à une seule idée : la phrase sur la fin du psaume en louange (Psaumes 22:23), seconde idée, est retirée, et la note explique « réprobation » pour le novice. Le n° 603 vérifié sur vatican.va : les deux citations sont exactes, et il parle de « l’amour rédempteur qui l’unissait toujours au Père » et de « l’égarement de notre péché par rapport à Dieu », que la note rend en paraphrase."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "27:51",
+   "action": "reecrire",
+   "idee": "Par sa mort, le Christ ouvre aux hommes l’accès au sanctuaire de Dieu : le voile, c’est sa chair.",
+   "apres": "Le voile fermait la partie la plus sainte du sanctuaire, où “le grand prêtre seul entre, une seule fois par an” (Hébreux 9:7). Il se déchire “de haut en bas” à l’instant où Jésus meurt. La lettre aux Hébreux en donne le sens : nous entrons dans le sanctuaire “par ce chemin nouveau et vivant qu’il a inauguré pour nous à travers le voile, c’est-à-dire par sa chair” (Hébreux 10:20).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "27:52",
+   "action": "reecrire",
+   "idee": "La mort du Christ atteint les justes morts avant lui : il est descendu les libérer.",
+   "apres": "Matthieu dit de ces morts qu’ils “s’étaient endormis”, comme Paul parle de “ceux qui se sont endormis” dans l’attente de la résurrection (1 Thessaloniciens 4:14). Au moment où Jésus meurt, des tombeaux s’ouvrent, et ces saints en sortent “après la résurrection de Jésus” (Matthieu 27:53). Le Catéchisme renvoie à ce passage quand il explique que le Christ est descendu aux enfers, le séjour des morts, « pour libérer les justes qui l’avaient précédé » (n° 633).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 633, qui cite Mt 27, 52-53)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "27:60",
+   "action": "reecrire",
+   "idee": "Le Christ est vraiment mort et enseveli, mais son corps, uni à la personne du Fils, n’a pas connu la corruption.",
+   "apres": "Jésus est déposé dans un tombeau fermé par une grande pierre : il est vraiment mort, et le Credo dit qu’il a été enseveli. Le Catéchisme l’affirme : « La mort du Christ a été une vraie mort en tant qu’elle a mis fin à son existence humaine terrestre ». Mais son corps est resté uni à la personne du Fils, et « il n’est pas devenu une dépouille mortelle comme les autres » (n° 627). Le psaume l’annonçait : “tu ne laisseras pas ton fidèle voir la corruption” (Psaumes 16:10).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1M.HTM (CEC 627)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "28:6",
+   "action": "reecrire",
+   "idee": "Le tombeau vide, annoncé par Jésus, est le premier signe de la Résurrection.",
+   "apres": "L’ange montre aux femmes la place vide : “Venez voir l’endroit où il reposait.” Jésus est ressuscité “comme il l’avait dit”, lui qui avait annoncé sa résurrection le troisième jour (Matthieu 16:21 ; 17:23 ; 20:19). Le Catéchisme le relève : « le premier élément que l’on rencontre est le sépulcre vide ». « Il n’est pas en soi une preuve directe », mais il a été pour tous un signe essentiel (n° 640).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 640)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "28:9",
+   "action": "reecrire",
+   "idee": "Le Ressuscité a un vrai corps, et on l’adore : il est Dieu.",
+   "apres": "Les femmes saisissent les pieds de Jésus : le Ressuscité a un vrai corps, qu’on peut toucher. Et elles “l’adorèrent”. Matthieu emploie ce mot pour les mages devant l’enfant (Matthieu 2:11) et pour les disciples sur la montagne (Matthieu 28:17). Or Jésus a dit au tentateur qu’on n’adore que Dieu : “C’est le Seigneur, ton Dieu, que tu adoreras” (Matthieu 4:10). En l’adorant, ses disciples le reconnaissent pour Dieu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "28:19",
+   "action": "reecrire",
+   "idee": "On baptise « au nom » du Père, du Fils et de l’Esprit : un seul nom, car il n’y a qu’un seul Dieu en trois Personnes.",
+   "apres": "Jésus dit “au nom” : un seul nom pour le Père, le Fils et le Saint-Esprit. Le Catéchisme en tire la foi en la Trinité : les chrétiens sont baptisés au nom du Père et du Fils et du Saint-Esprit, et non pas aux noms de ceux-ci, « car il n’y a qu’un seul Dieu » (n° 233). Le baptisé est plongé dans la vie du Dieu unique en trois Personnes.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM (CEC 233)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne. Le n° 233 (vatican.va) dit « au nom » et non « aux noms », « car il n’y a qu’un seul Dieu » : exact. La formule de Matthieu 28:19 est citée au n° 232, la note reste juste."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "28:20",
+   "action": "reecrire",
+   "idee": "Le Ressuscité demeure avec son Église tous les jours, jusqu’à la fin des temps.",
+   "apres": "L’Évangile de Matthieu s’ouvre sur le nom d’Emmanuel, “Dieu avec nous” (Matthieu 1:23), et se ferme sur cette promesse : “je suis avec vous tous les jours”. Le Ressuscité ne quitte pas les siens. Le Catéchisme le dit : « Jésus n’a pas laissé orphelins ses disciples ». « Il leur a promis de rester avec eux jusqu’à la fin des temps », et il leur a envoyé son Esprit (n° 788).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 788)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi tirée du verset, citations de l’Église vérifiées mot pour mot sur vatican.va (ou sources indiquées), versets de la Chérubin vérifiés par script."
+  }
+ ]
+}

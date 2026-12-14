@@ -1,0 +1,1006 @@
+{
+ "unite": 14,
+ "decisions": [
+  {
+   "livre": "1-maccabees",
+   "ref": "3:19",
+   "action": "reecrire",
+   "idee": "Dieu tout-puissant sauve par ce qui est faible, et seule la foi adhère à ces voies de sa toute-puissance.",
+   "apres": "Judas a la foi de Jonathan, fils de Saül, parti à l’attaque avec son seul écuyer : “rien n’empêche le Seigneur de sauver, que ce soit par un grand nombre ou par un petit” (1 Samuel 14:6). Dieu tout-puissant agit souvent par ce qui est faible. Pour le Catéchisme, « seule la foi peut adhérer aux voies mystérieuses de la Toute-Puissance de Dieu », une foi qui se glorifie de ses faiblesses pour attirer sur elle la puissance du Christ (n° 273 ; 2 Corinthiens 12:9).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : 1 Samuel 14:6, 2 Corinthiens 12:9",
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM (n° 273)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Trois versets empilés sans point de foi nommé ; Gédéon retiré, la note s’appuie sur le n° 273 du Catéchisme (toute-puissance de Dieu et foi qui se glorifie de ses faiblesses), vérifié."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "3:47",
+   "action": "supprimer",
+   "idee": "Le jeûne, le sac et la cendre expriment la pénitence.",
+   "apres": "",
+   "raison": "Gestes de pénitence communs à de nombreux versets (Joël, Jonas, Néhémie…) ; rien de propre à ce verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : gestes de pénitence communs à de nombreux versets (Joël, Jonas, Néhémie…) ; rien de propre à ce verset."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "3:48",
+   "action": "supprimer",
+   "idee": "La Parole de Dieu guide dans la détresse.",
+   "apres": "",
+   "raison": "Verset obscur, et l’idée générale de la lecture de l’Écriture conviendrait sous des dizaines de versets ; la consolation des Écritures est portée par 1 Maccabées 12:9.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : verset obscur, et l’idée générale de la lecture de l’Écriture conviendrait sous des dizaines de versets ; la consolation des Écritures est portée par 1 Maccabées 12:9."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "3:60",
+   "action": "reecrire",
+   "idee": "S’en remettre à la volonté de Dieu après avoir fait tout ce qu’on doit faire, comme le Christ à Gethsémani.",
+   "apres": "Judas a tout préparé pour le combat, puis il laisse l’issue à Dieu. Ses mots annoncent la prière de Jésus à Gethsémani, la veille de sa Passion : “Mon Père, si cette coupe ne peut passer sans que je la boive, que ta volonté soit faite !” (Matthieu 26:42). Le Notre Père met cette demande sur les lèvres de chaque disciple : “que ta volonté soit faite sur la terre comme au ciel” (Matthieu 6:10).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Matthieu 26:42, Matthieu 6:10"
+   ],
+   "verdict": "bonne",
+   "remarque": "Une idée, entrée par les mots du verset, Gethsémani et le Notre Père cités exactement."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:9",
+   "action": "reecrire",
+   "idee": "Faire mémoire de ce que Dieu a fait, c’est s’appuyer sur lui aujourd’hui : c’est le sens biblique du mémorial.",
+   "apres": "Judas rappelle la mer Rouge : le Dieu qui a sauvé les pères peut sauver leurs fils. Dans l’Écriture, dit le Catéchisme, « le mémorial n’est pas seulement le souvenir des événements du passé » : il proclame les merveilles que Dieu a faites, et « c’est de cette manière qu’Israël comprend sa libération d’Égypte » (n° 1363). La messe vit de la même foi, car « l’Eucharistie est le mémorial de la Pâque du Christ » (n° 1362).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Mémorial biblique et eucharistique, n° 1362-1363 vérifiés mot pour mot."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:11",
+   "action": "reecrire",
+   "idee": "Le Dieu qui rachète Israël a accompli son œuvre en Jésus, dont le nom veut dire « Dieu sauve ».",
+   "apres": "Judas veut que les nations sachent qu’il y a quelqu’un qui “rachète et sauve Israël”. Zacharie, le père de Jean-Baptiste, bénit Dieu d’avoir accompli cette attente à la naissance du Messie : “Béni soit le Seigneur, le Dieu d’Israël, car il a visité son peuple et l’a racheté” (Luc 1:68). Celui qui sauve porte désormais un nom : Jésus, qui veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Luc 1:68",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Guillemets imbriqués (“Dieu sauve” n’est pas un verset) : dernière phrase reprise en paraphrase avec la courte citation exacte du n° 430, vérifié."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:24",
+   "action": "reecrire",
+   "idee": "Le ḥesed, l’amour fidèle de Dieu, est au cœur du nom que Dieu se donne.",
+   "apres": "Les vainqueurs chantent le refrain que le Psaume 136 reprend à chacun de ses vingt-six versets : “car il est bon, car son amour fidèle est éternel” (Psaumes 136:1). Les mots “amour fidèle” traduisent l’hébreu *ḥesed* : l’attachement de Dieu à ceux qu’il a pris dans son Alliance. Devant Moïse, Dieu se nomme lui-même “riche en amour et en fidélité” (Exode 34:6), et le Catéchisme voit dans ces deux termes, de façon condensée, « les richesses du nom divin » (n° 214).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/psalms/136-1.htm",
+    "https://biblehub.com/text/exodus/34-6.htm",
+    "Bible Chérubin : Psaumes 136, Exode 34:6",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (n° 214)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note finissait sur une remarque de récit (« une preuve de plus ») sans point de foi nommé ; elle s’achève maintenant sur la révélation du nom divin (Exode 34:6, même mot *ḥesed*, Catéchisme n° 214), vérifié."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:30",
+   "action": "reecrire",
+   "idee": "La prière commence par bénir Dieu pour ce qu’il a fait : la bénédiction est le mouvement de fond de la prière.",
+   "apres": "Judas commence par “Béni sois-tu” et rappelle ce que Dieu a fait par David et par Jonathan ; il ne demande qu’ensuite. Paul ouvre de même sa lettre aux Éphésiens : “Béni soit Dieu, le Père de notre Seigneur Jésus Christ !” (Éphésiens 1:3). Pour le Catéchisme, la bénédiction « exprime le mouvement de fond de la prière chrétienne » : en elle, « le Don de Dieu et l’accueil de l’homme s’appellent et s’unissent » (n° 2626).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P91.HTM",
+    "Bible Chérubin : Éphésiens 1:3"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bénédiction comme mouvement de fond de la prière, n° 2626 vérifié."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:43",
+   "action": "supprimer",
+   "idee": "La purification précède le culte.",
+   "apres": "",
+   "raison": "Le lien avec l’acte pénitentiel de la messe est plaqué ; l’idée de la demeure purifiée à garder est portée par 2 Maccabées 14:36.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le lien avec l’acte pénitentiel de la messe est plaqué ; l’idée de la demeure purifiée à garder est portée par 2 Maccabées 14:36."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:46",
+   "action": "reecrire",
+   "idee": "Israël attend un prophète ; Dieu a dit sa Parole définitive dans le Christ.",
+   "apres": "Personne n’ose décider du sort des pierres profanées : il faudrait la parole d’un prophète, et le livre constate que l’on n’en voit plus (1 Maccabées 9:27). Cette attente trouve sa réponse dans le Christ, que le Catéchisme appelle « la Parole unique, parfaite et indépassable du Père » (n° 65). Après lui, « aucune nouvelle révélation publique n’est dès lors à attendre avant la manifestation glorieuse » du Seigneur (n° 66).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM",
+    "Bible Chérubin : 1 Maccabées 9:27"
+   ],
+   "verdict": "bonne",
+   "remarque": "Attente du prophète et Parole définitive du Christ, n° 65-66 vérifiés ; distincte de 14:41 (sacerdoce)."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:54",
+   "action": "supprimer",
+   "idee": "L’autel consacré figure la croix.",
+   "apres": "",
+   "raison": "Même idée que la note de 2 Maccabées 10:3, et la doctrine de l’autel conviendrait sous de nombreux versets ; la dédicace est portée par 1 Maccabées 4:56.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : même idée que la note de 2 Maccabées 10:3, et la doctrine de l’autel conviendrait sous de nombreux versets ; la dédicace est portée par 1 Maccabées 4:56."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:56",
+   "action": "reecrire",
+   "idee": "La fête de la Dédicace, où Jésus se dit consacré par le Père, annonce le vrai sanctuaire : son corps.",
+   "apres": "Cette fête de huit jours est Hanoukka, de l’hébreu *ḥanukkah*, « dédicace », « consécration ». L’Évangile la nomme : “On célébrait alors à Jérusalem la fête de la Dédicace” (Jean 10:22), et Jésus était au Temple. Pendant cette fête, il se dit “celui que le Père a consacré et envoyé dans le monde” (Jean 10:36). Le Temple consacré de nouveau par Judas annonçait le vrai Temple, celui dont Jésus parlait, le “sanctuaire de son corps” (Jean 2:21).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/2598.htm",
+    "https://biblehub.com/greek/1456.htm",
+    "https://biblehub.com/text/john/10-36.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "*ḥanukkah* vérifié (biblehub 2598) ; lien propre par Jean 10:22 et 10:36."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "4:59",
+   "action": "supprimer",
+   "idee": "Les fêtes annuelles gardent la mémoire du salut.",
+   "apres": "",
+   "raison": "Même fête que 1 Maccabées 4:56, qui la porte ; l’idée du mémorial est portée par 1 Maccabées 4:9.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : même fête que 1 Maccabées 4:56, qui la porte ; l’idée du mémorial est portée par 1 Maccabées 4:9."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "5:28",
+   "action": "supprimer",
+   "idee": "Les violences de l’Ancien Testament se lisent à la lumière du Christ.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; une telle note conviendrait sous tous les récits de guerre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre ; une telle note conviendrait sous tous les récits de guerre."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "5:57",
+   "action": "reecrire",
+   "idee": "Le salut est l’œuvre de Dieu, qui le confie à qui il veut ; chercher à se faire un nom mène à l’échec.",
+   "apres": "“Faisons-nous un nom” : c’était déjà le mot des bâtisseurs de Babel (Genèse 11:4). Joseph et Azarias cherchent leur propre gloire, contre l’ordre de Judas de ne pas combattre avant son retour (1 Maccabées 5:19). Ils sont battus, et le livre en donne la raison : “ils n’étaient pas de la lignée de ces hommes aux mains desquels était remis le salut d’Israël” (1 Maccabées 5:62). Le salut vient de Dieu, et il le remet à ceux qu’il choisit.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Genèse 11:4, 1 Maccabées 5:19, 5:62"
+   ],
+   "verdict": "bonne",
+   "remarque": "Écho de Babel propre au verset ; citations exactes."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "6:12",
+   "action": "reecrire",
+   "idee": "Le regret né du malheur est une contrition imparfaite ; la contrition parfaite naît de l’amour de Dieu.",
+   "apres": "Au seuil de la mort, Antiochus se souvient du mal fait à Jérusalem et y voit la cause de ses malheurs. Ce regret naît de la peine qui le frappe. L’Église connaît une contrition dite imparfaite, qui « naît de la considération de la laideur du péché ou de la crainte de la damnation éternelle » (Catéchisme, n° 1453) ; elle dispose au pardon. La contrition parfaite vient d’ailleurs : elle « provient de l’amour de Dieu aimé plus que tout » (n° 1452).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Contrition imparfaite et parfaite, n° 1452-1453 vérifiés."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "6:44",
+   "action": "supprimer",
+   "idee": "Donner sa vie pour son peuple.",
+   "apres": "",
+   "raison": "Idée portée par 1 Maccabées 9:10 et par les martyrs de 2 Maccabées 7 ; le geste d’Éléazar Avaran mêle aussi le désir de « s’acquérir un nom ».",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée portée par 1 Maccabées 9:10 et par les martyrs de 2 Maccabées 7 ; le geste d’Éléazar Avaran mêle aussi le désir de « s’acquérir un nom »."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "6:62",
+   "action": "reecrire",
+   "idee": "Manquer à une promesse faite sous serment est un parjure, qui offense le nom de Dieu.",
+   "apres": "Le roi s’était engagé par serment envers les assiégés (1 Maccabées 6:61) ; à peine entré, il fait raser les murailles. Jurer, dit le Catéchisme, « c’est prendre Dieu à témoin de ce que l’on affirme » (n° 2150). Celui qui, « après avoir promis sous serment, ne s’y tient pas » est parjure (n° 2152) : il prend Dieu pour garant d’un mensonge et offense gravement le nom du Seigneur, que le deuxième commandement demande de respecter.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : 1 Maccabées 6:61",
+    "https://www.vatican.va/archive/FRA0013/__P7E.HTM (n° 2150-2152)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Suppression annulée : le verset raconte précisément un serment violé, et le Catéchisme définit le parjure par ce cas même (n° 2152) ; point de foi propre au verset, vérifié à la source."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "7:38",
+   "action": "supprimer",
+   "idee": "Le chrétien prie pour ses ennemis plutôt que pour leur perte.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la prière pour l’ennemi est portée par 2 Maccabées 3:33.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre ; la prière pour l’ennemi est portée par 2 Maccabées 3:33."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "7:41",
+   "action": "supprimer",
+   "idee": "Les anges sont serviteurs et messagers de Dieu.",
+   "apres": "",
+   "raison": "Le verset rappelle 2 Rois 19:35 ; l’idée des anges envoyés au secours est portée par 2 Maccabées 11:6.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset rappelle 2 Rois 19:35 ; l’idée des anges envoyés au secours est portée par 2 Maccabées 11:6."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "8:16",
+   "action": "supprimer",
+   "idee": "Diversité légitime des régimes politiques.",
+   "apres": "",
+   "raison": "Description des institutions romaines, sans point de foi propre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : description des institutions romaines, sans point de foi propre."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "9:10",
+   "action": "reecrire",
+   "idee": "La force, vertu qui tient ferme dans le bien jusqu’au don de sa vie.",
+   "apres": "Ses hommes lui conseillent de fuir ; Judas choisit de tenir : “mourons bravement pour nos frères”, dit-il, et il tombe dans ce combat (1 Maccabées 9:18). L’Église nomme cette vertu la force, « la vertu morale qui assure dans les difficultés la fermeté et la constance dans la poursuite du bien ». Elle « dispose à aller jusqu’au renoncement et au sacrifice de sa vie pour défendre une juste cause » (Catéchisme, n° 1808).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vertu de force, n° 1808 vérifié mot pour mot."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "10:20",
+   "action": "reecrire",
+   "idee": "Le sacerdoce est un appel de Dieu, que nul ne s’attribue et qu’aucun pouvoir ne distribue.",
+   "apres": "Jonathan reçoit le souverain sacerdoce par la lettre d’Alexandre, un roi païen qui cherche un allié. La charge la plus sainte d’Israël dépend ici d’un calcul politique. La lettre aux Hébreux rappelle la règle : “Nul ne s’attribue à soi-même cet honneur ; on y est appelé par Dieu, comme le fut Aaron” (Hébreux 5:4). Le Christ lui-même n’a pas pris cette gloire : “il l’a reçue” du Père (Hébreux 5:5).",
+   "raison": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jonathan_Apphus",
+    "Bible Chérubin : Hébreux 5:4-5"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Date de 152 av. J.-C. (prise sur Wikipédia) retirée : elle ne sert pas l’idée ; le texte lui-même date l’événement de « l’an cent soixante » (1 Maccabées 10:21)."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "11:71",
+   "action": "supprimer",
+   "idee": "L’humilité est le fondement de la prière.",
+   "apres": "",
+   "raison": "Gestes de deuil et de prière communs à de nombreux versets ; rien de propre à celui-ci.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : gestes de deuil et de prière communs à de nombreux versets ; rien de propre à celui-ci."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "12:9",
+   "action": "reecrire",
+   "idee": "Les Écritures consolent et font tenir dans l’espérance.",
+   "apres": "Les Juifs n’ont pas besoin d’appuis humains : ils ont “pour consolation les livres saints”. Paul le dit des Écritures d’Israël : “tout ce qui a été écrit autrefois l’a été pour notre instruction, afin que, par la persévérance et par le réconfort que donnent les Écritures, nous ayons l’espérance” (Romains 15:4). L’Écriture console parce qu’elle raconte la fidélité de Dieu à son peuple, et cette fidélité fonde l’espérance.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Romains 15:4"
+   ],
+   "verdict": "bonne",
+   "remarque": "Consolation des Écritures, Romains 15:4 exact ; idée propre au verset."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "12:11",
+   "action": "reecrire",
+   "idee": "Se souvenir de ses frères dans la prière et le culte, c’est l’intercession.",
+   "apres": "Dans leurs fêtes, leurs sacrifices et leurs prières, les Juifs se souviennent de leurs frères lointains de Sparte. C’est l’intercession, que le Catéchisme décrit ainsi : « Intercéder, demander en faveur d’un autre, est, depuis Abraham, le propre d’un cœur accordé à la miséricorde de Dieu » (n° 2635). Paul prie de la même façon pour les chrétiens de Rome, chez qui il n’a pas encore pu venir (Romains 1:13) : “je fais sans cesse mémoire de vous” (Romains 1:9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM",
+    "Bible Chérubin : Romains 1:9"
+   ],
+   "verdict": "bonne",
+   "remarque": "Intercession, n° 2635 vérifié ; porte aussi l’idée de 2 Maccabées 1:6, supprimée à juste titre."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "12:15",
+   "action": "supprimer",
+   "idee": "Confiance en la Providence.",
+   "apres": "",
+   "raison": "Idée générale ; la force reçue de Dieu est portée par 1 Maccabées 3:19.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée générale ; la force reçue de Dieu est portée par 1 Maccabées 3:19."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "13:25",
+   "action": "supprimer",
+   "idee": "Ensevelir les morts est une œuvre de miséricorde.",
+   "apres": "",
+   "raison": "Fait de récit ; l’œuvre de l’ensevelissement est portée bien plus fortement par le livre de Tobie.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : fait de récit ; l’œuvre de l’ensevelissement est portée bien plus fortement par le livre de Tobie."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "13:46",
+   "action": "reecrire",
+   "idee": "Le pécheur en appelle à la miséricorde, non à son mérite ; celui qui la reçoit la donne.",
+   "apres": "Les assiégés n’invoquent aucun droit : ils en appellent à la clémence de Simon contre ce qu’ils ont mérité. C’est la prière du pécheur devant Dieu, et le psaume la change en action de grâce : “Il ne nous traite pas selon nos péchés, il ne nous rend pas selon nos fautes” (Psaumes 103:10). Simon se laisse fléchir. Le Notre Père en fait la loi du disciple : “Remets-nous nos dettes, comme nous-mêmes nous avons remis leurs dettes à ceux qui nous doivent” (Matthieu 6:12).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Psaumes 103:10, Matthieu 6:12"
+   ],
+   "verdict": "bonne",
+   "remarque": "Miséricorde reçue et donnée ; citations exactes."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "14:12",
+   "action": "reecrire",
+   "idee": "La paix de Simon annonce la paix messianique, que le Christ donne.",
+   "apres": "Chacun assis “sous sa vigne et sous son figuier” : l’image dit la paix du temps de Salomon (1 Rois 5:5), et Michée en fait la promesse des derniers jours, quand “on n’apprendra plus à faire la guerre” (Michée 4:3-4). La paix de Simon en donne un avant-goût. L’Église y reconnaît l’annonce d’une autre paix : « La paix terrestre est image et fruit de la paix du Christ, le “Prince de la paix” messianique » (Catéchisme, n° 2305).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : 1 Rois 5:5, Michée 4:3-4",
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Paix messianique, n° 2305 vérifié (guillemets intérieurs conformes à la source et à Isaïe 9:5)."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "14:14",
+   "action": "supprimer",
+   "idee": "Amour de préférence pour les pauvres.",
+   "apres": "",
+   "raison": "Idée générale ; le service des veuves et des orphelins est porté par 2 Maccabées 8:28.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée générale ; le service des veuves et des orphelins est porté par 2 Maccabées 8:28."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "14:35",
+   "action": "supprimer",
+   "idee": "L’autorité est un service.",
+   "apres": "",
+   "raison": "Idée générale qui conviendrait sous de nombreux versets ; rien de propre à celui-ci.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée générale qui conviendrait sous de nombreux versets ; rien de propre à celui-ci."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "14:41",
+   "action": "reecrire",
+   "idee": "Le sacerdoce « pour toujours » de Simon reste provisoire ; le Christ seul est prêtre pour toujours.",
+   "apres": "Le peuple donne à Simon le sacerdoce “pour toujours”, et ajoute aussitôt : “jusqu’à ce que se lève un prophète digne de foi”. Ce « toujours » reste provisoire : les prêtres se succèdent, car “la mort les empêchait de durer” (Hébreux 7:23). Le psaume avait annoncé un autre prêtre : “Tu es prêtre pour toujours selon l’ordre de Melchisédek” (Psaumes 110:4). C’est le Christ : “lui, parce qu’il demeure pour toujours, possède un sacerdoce qui ne passe pas” (Hébreux 7:24).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Hébreux 7:23-24, Psaumes 110:4"
+   ],
+   "verdict": "bonne",
+   "remarque": "Sacerdoce éternel du Christ, citations exactes ; distincte de 4:46 et 10:20."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "16:13",
+   "action": "supprimer",
+   "idee": "L’orgueil est un péché capital.",
+   "apres": "",
+   "raison": "Idée générale qui conviendrait sous de nombreux versets ; rien de propre à celui-ci.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée générale qui conviendrait sous de nombreux versets ; rien de propre à celui-ci."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Le cœur qui adore Dieu est lui-même un don de Dieu : la grâce précède et prépare.",
+   "apres": "Les Juifs de Jérusalem demandent à Dieu de donner à leurs frères le cœur même qui l’adore. Ézéchiel l’avait promis : “Je vous donnerai un cœur nouveau et je mettrai en vous un esprit nouveau” (Ézéchiel 36:26). L’Église l’enseigne : « La préparation de l’homme à l’accueil de la grâce est déjà une œuvre de la grâce » (Catéchisme, n° 2001), la grâce étant l’aide gratuite de Dieu. Le désir même d’aimer Dieu se demande à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM",
+    "Bible Chérubin : Ézéchiel 36:26"
+   ],
+   "verdict": "bonne",
+   "remarque": "Grâce prévenante, n° 2001 vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "1:6",
+   "action": "supprimer",
+   "idee": "Prier pour des frères éloignés.",
+   "apres": "",
+   "raison": "L’intercession pour des frères lointains est portée par 1 Maccabées 12:11.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’intercession pour des frères lointains est portée par 1 Maccabées 12:11."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "1:27",
+   "action": "reecrire",
+   "idee": "Le rassemblement des dispersés, attendu par Israël, s’accomplit dans le Christ et l’Eucharistie.",
+   "apres": "Les prêtres demandent à Dieu de rassembler son peuple dispersé parmi les nations. L’Évangile dit que Jésus allait mourir “pour rassembler dans l’unité les enfants de Dieu dispersés” (Jean 11:52). Les premiers chrétiens ont repris cette demande sur le pain eucharistique : la Didachè, l’« Enseignement des douze Apôtres », prie pour que l’Église soit rassemblée des extrémités de la terre, comme ce pain, d’abord dispersé sur les collines, a été réuni en un seul.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Jean 11:52",
+    "https://www.newadvent.org/fathers/0714.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Didachè 9 vérifiée (newadvent), paraphrase fidèle."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "La Loi gardée dans le cœur annonce la Loi nouvelle, écrite dans les cœurs par l’Esprit Saint.",
+   "apres": "Jérémie presse les déportés de garder la Loi dans leur cœur. C’est lui qui a reçu la promesse de l’Alliance nouvelle, où Dieu fera lui-même ce qu’il demande ici : “je mettrai ma Loi au fond d’eux-mêmes, je l’écrirai sur leur cœur” (Jérémie 31:33). L’Église voit cette promesse accomplie dans la Loi de l’Évangile : « La Loi nouvelle est la grâce du Saint-Esprit donnée aux fidèles par la foi au Christ » (Catéchisme, n° 1966).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Jérémie 31:33",
+    "https://www.vatican.va/archive/FRA0013/__P6Q.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Loi nouvelle, n° 1966 vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "2:7",
+   "action": "reecrire",
+   "idee": "L’arche cachée reparaît dans l’Apocalypse ; l’Église reconnaît en Marie l’arche de l’Alliance nouvelle.",
+   "apres": "L’arche de l’Alliance, le coffre sacré qui gardait les tables de la Loi, doit rester cachée jusqu’au jour de la miséricorde. L’Apocalypse la montre de nouveau : “l’arche de son Alliance apparut dans son sanctuaire” (Apocalypse 11:19), et aussitôt paraît “une Femme, revêtue du soleil” (Apocalypse 12:1). L’Église reconnaît en Marie l’arche nouvelle, qui a porté en elle le Fils de Dieu : le Catéchisme l’appelle « la fille de Sion, l’arche de l’Alliance » (n° 2676).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Apocalypse 11:19, 12:1",
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifiée : le n° 2676 dit bien de Marie qu’elle est « la fille de Sion, l’arche de l’Alliance » (minuscule conforme) ; Apocalypse 11:19 et 12:1 cités exactement. Lecture juste et propre au verset."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Israël a gardé ses Écritures ; la Tradition apostolique a fait discerner à l’Église le canon, où figurent les Maccabées.",
+   "apres": "Judas rassemble les livres dispersés par la guerre, comme Néhémie avait réuni ceux des rois et des prophètes (2 Maccabées 2:13). Israël a gardé ses Écritures à travers les persécutions, et l’Église les a reçues de lui. C’est la Tradition apostolique qui lui a fait discerner quels écrits forment la liste des Livres saints, qu’on appelle le canon (Catéchisme, n° 120). Les deux livres des Maccabées y figurent.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Canon et Tradition apostolique, n° 120 vérifié (les deux livres des Maccabées y figurent)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "Royauté, sacerdoce et sainteté sont donnés à tout le peuple de Dieu : par le baptême, chaque fidèle participe au sacerdoce et à la royauté du Christ.",
+   "apres": "Dieu rend à tout son peuple “l’héritage, la royauté, le sacerdoce et la sainteté”, comme il l’avait promis au Sinaï : “Vous serez pour moi un royaume de prêtres et une nation sainte” (Exode 19:6). Pierre le dit des croyants : “vous êtes une descendance choisie, un sacerdoce royal, une nation sainte” (1 Pierre 2:9). L’Église y reconnaît le don du baptême : par lui, les fidèles « participent au sacerdoce du Christ, à sa mission prophétique et royale » (Catéchisme, n° 1268).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Exode 19:6, 1 Pierre 2:9",
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (n° 1268)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note s’arrêtait sur 1 Pierre 2:9 sans nommer la doctrine ; ajout du sacerdoce baptismal (Catéchisme n° 1268), vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "3:26",
+   "action": "supprimer",
+   "idee": "Les anges sont des créatures spirituelles.",
+   "apres": "",
+   "raison": "Idée générale ; l’envoi des anges au secours du peuple est porté par 2 Maccabées 11:6.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée générale ; l’envoi des anges au secours du peuple est porté par 2 Maccabées 11:6."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "3:33",
+   "action": "reecrire",
+   "idee": "Dieu fait grâce à un ennemi par la prière d’un juste.",
+   "apres": "Onias offre un sacrifice pour Héliodore, l’homme venu piller le Temple, et les deux envoyés de Dieu disent au coupable : “c’est à cause de lui que le Seigneur t’accorde la vie”. La prière d’un juste obtient grâce pour son ennemi. Jésus en fera un commandement : “aimez vos ennemis et priez pour ceux qui vous persécutent” (Matthieu 5:44). Jacques en dit la puissance : “La prière du juste agit avec une grande puissance” (Jacques 5:16).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Matthieu 5:44, Jacques 5:16"
+   ],
+   "verdict": "bonne",
+   "remarque": "Prière du juste pour son ennemi ; citations exactes."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "4:8",
+   "action": "reecrire",
+   "idee": "Acheter une charge sacrée est la simonie : les dons de Dieu ne s’achètent pas.",
+   "apres": "Jason achète le souverain sacerdoce par une promesse d’argent. L’Église nomme ce péché simonie et le définit comme « l’achat ou la vente des réalités spirituelles » (Catéchisme, n° 2121). Elle le rattache à Simon le magicien, qui voulut acheter aux apôtres le pouvoir de donner l’Esprit et s’entendit répondre : “Périsse ton argent, et toi avec lui, puisque tu as cru acheter le don de Dieu à prix d’argent !” (Actes 8:20).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM",
+    "Bible Chérubin : Actes des Apôtres 8:18-20"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste ; nom du livre corrigé en « Actes » (forme du site). N° 2121 vérifié (définition et Simon le magicien)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "4:14",
+   "action": "supprimer",
+   "idee": "Le zèle des prêtres pour l’autel.",
+   "apres": "",
+   "raison": "Exhortation générale sans point de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : exhortation générale sans point de foi propre au verset."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "5:19",
+   "action": "reecrire",
+   "idee": "Le lieu saint existe pour le peuple ; le culte de la Nouvelle Alliance n’est lié à aucun lieu exclusif.",
+   "apres": "Dieu a choisi un peuple, et le lieu saint existe pour lui : c’est pourquoi le Temple a partagé ses malheurs. Jésus annonce le jour où l’on adorera le Père “ni sur cette montagne ni à Jérusalem” (Jean 4:21). L’Église en tire que le culte de la Nouvelle Alliance « n’est pas lié à un lieu exclusif » (Catéchisme, n° 1179). Ses églises de pierre abritent l’Église vivante, les baptisés rassemblés, que le Catéchisme appelle les « pierres vivantes ».",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Jean 4:21",
+    "https://www.vatican.va/archive/FRA0013/__P35.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Culte non lié à un lieu exclusif et « pierres vivantes », n° 1179 vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "6:6",
+   "action": "reecrire",
+   "idee": "Interdire l’aveu de sa foi viole la liberté religieuse, fondée sur la dignité de la personne.",
+   "apres": "Après le sabbat et les fêtes, le persécuteur interdit l’aveu même de la foi : il s’attaque à la conscience. Le concile Vatican II demande qu’« en matière religieuse, nul ne soit forcé d’agir contre sa conscience », ni empêché d’agir selon elle, dans de justes limites, en privé comme en public. Ce droit, la liberté religieuse, a « son fondement réel dans la dignité même de la personne humaine » (Dignitatis humanae, n° 2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_fr.html"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La citation coupait le texte du concile en omettant « dans de justes limites » ; la fin passe en paraphrase fidèle, les deux citations restantes sont mot pour mot (vérifié)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "6:12",
+   "action": "supprimer",
+   "idee": "Les épreuves corrigent sans détruire.",
+   "apres": "",
+   "raison": "Même idée que 2 Maccabées 6:16, qui la porte avec la miséricorde qui ne se retire pas.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : même idée que 2 Maccabées 6:16, qui la porte avec la miséricorde qui ne se retire pas."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "6:16",
+   "action": "reecrire",
+   "idee": "Dieu corrige son peuple comme un père, par amour, sans lui retirer sa miséricorde.",
+   "apres": "L’auteur lit les malheurs de son peuple comme la correction d’un père : Dieu éprouve Israël sans lui retirer sa miséricorde. La lettre aux Hébreux étend cette lecture à tout croyant : “le Seigneur corrige celui qu’il aime” (Hébreux 12:6), et il le fait “pour notre bien, afin de nous faire participer à sa sainteté” (Hébreux 12:10).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Hébreux 12:6, 12:10"
+   ],
+   "verdict": "bonne",
+   "remarque": "Correction paternelle, Hébreux 12 cité exactement ; porte l’idée de 6:12."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "6:19",
+   "action": "reecrire",
+   "idee": "Le martyre est le témoignage suprême rendu à la foi, jusqu’à la mort.",
+   "apres": "Éléazar marche librement au supplice plutôt que de trahir la Loi de Dieu. L’Église appelle ce témoignage le martyre, du grec *martys*, « témoin ». Le Catéchisme le définit comme « le suprême témoignage rendu à la vérité de la foi », un témoignage qui va jusqu’à la mort (n° 2473). Le martyr atteste par sa vie donnée que Dieu vaut plus que la vie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3144.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Martyre, n° 2473 et *martys* vérifiés."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "6:24",
+   "action": "reecrire",
+   "idee": "Le scandale entraîne autrui au mal, et pèse plus lourd chez celui qui a autorité.",
+   "apres": "Éléazar pourrait feindre et sauver sa vie, mais les jeunes le regardent : sa comédie les égarerait. L’Église nomme scandale « l’attitude ou le comportement qui portent autrui à faire le mal » (Catéchisme, n° 2284). Il « revêt une gravité particulière en vertu de l’autorité de ceux qui le causent » (n° 2285).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Scandale, n° 2284-2285 vérifiés."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "6:31",
+   "action": "reecrire",
+   "idee": "L’Église vénère comme saints des justes de l’Ancienne Alliance, morts avant la venue du Christ.",
+   "apres": "Éléazar laisse “un exemple de courage et un mémorial de vertu”, et l’Église garde ce mémorial. Elle vénère comme des saints des justes de l’Ancienne Alliance, morts avant la venue du Christ : « Les patriarches et les prophètes et d’autres personnages de l’Ancien Testament ont été et seront toujours vénérés comme saints dans toutes les traditions liturgiques de l’Église » (Catéchisme, n° 61). Les sept frères martyrisés après Éléazar ont ainsi leur fête, le 1er août.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PH.HTM (n° 61)",
+    "https://www.newliturgicalmovement.org/2021/08/the-feast-of-holy-maccabees.html"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Faits pris sur Wikipédia non confirmés tels quels : la fête du 1er août est celle des sept frères (et de leur mère), Éléazar n’y est pas attesté, et sa présence au martyrologe actuel n’est pas vérifiée. La note s’appuie désormais sur le Catéchisme n° 61 (vérifié) et ne garde du 1er août que la fête des sept frères (confirmée)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "7:9",
+   "action": "reecrire",
+   "idee": "La résurrection, révélée peu à peu à Israël, s’appuie sur la fidélité de Dieu à son Alliance.",
+   "apres": "Le deuxième frère meurt en confessant que le Roi de l’univers ressuscitera ceux qui meurent pour ses lois. Le Catéchisme cite les martyrs Maccabées pour montrer que « la résurrection des morts a été révélée progressivement par Dieu à son Peuple » (n° 992). Cette espérance repose sur la fidélité de Dieu : le Créateur est aussi celui qui « maintient fidèlement son alliance avec Abraham et sa descendance ». Ceux qui meurent fidèles à son Alliance, il ne les laisse pas à la mort.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (n° 992)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Redisait l’idée de 2 Maccabées 7:28 (le Créateur peut rendre la vie) ; recentrée sur l’autre appui que donne le n° 992, la fidélité de Dieu à son Alliance, propre à ce frère qui meurt « pour ses lois » (vérifié)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "7:11",
+   "action": "reecrire",
+   "idee": "La résurrection est celle du corps même que l’on a maintenant.",
+   "apres": "Le troisième frère tend ses mains et dit qu’il espère les recevoir de nouveau : il attend la résurrection de ce corps-là, et non d’un autre. C’est la foi de l’Église, qui confesse avec le quatrième concile du Latran que « tous ressusciteront avec leur propre corps, qu’ils ont maintenant » (Catéchisme, n° 999). Le corps reçu de Dieu est appelé à la gloire, et c’est pourquoi le chrétien le respecte.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Résurrection du corps propre, Latran IV au n° 999 vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "7:14",
+   "action": "reecrire",
+   "idee": "Tous ressusciteront, mais il y a une résurrection de vie et une résurrection de jugement.",
+   "apres": "Le quatrième frère distingue deux sorts : il attend d’être ressuscité par Dieu, et annonce au roi qu’il n’y aura pas pour lui de “résurrection pour la vie”. Jésus fait la même distinction : “ceux qui auront fait le bien, pour une résurrection de vie ; ceux qui auront fait le mal, pour une résurrection de jugement” (Jean 5:29). Tous les morts ressusciteront, « des justes et des pécheurs », avant le Jugement dernier (Catéchisme, n° 1038).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Jean 5:29",
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Résurrection de vie et de jugement, n° 1038 vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "7:22",
+   "action": "reecrire",
+   "idee": "Chaque âme est créée directement par Dieu ; les parents ne la produisent pas.",
+   "apres": "La mère ne sait pas comment ses fils sont apparus dans son sein : elle a porté leur corps, mais leur vie vient d’ailleurs. Le psaume le dit à Dieu : “tu m’as tissé dans le sein de ma mère” (Psaumes 139:13). L’Église enseigne que « chaque âme spirituelle est immédiatement créée par Dieu » et qu’« elle n’est pas “produite” par les parents » (Catéchisme, n° 366). Les parents transmettent la vie, et Dieu crée l’âme de chaque enfant.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Psaumes 139:13",
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Création immédiate de l’âme, n° 366 vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "7:28",
+   "action": "reecrire",
+   "idee": "Dieu a créé à partir de rien ; celui qui a tout créé peut rendre la vie aux morts.",
+   "apres": "Pour donner courage à son fils, la mère lui montre le ciel et la terre : Dieu les a faits “à partir de rien”. Le Catéchisme cite ce verset pour la création à partir de rien, une vérité qu’il dit pleine d’espérance (n° 297). Celui qui a tout tiré du néant peut aussi rendre la vie du corps aux morts par la résurrection (n° 298). La mère peut donc envoyer son fils à la mort en sachant que Dieu le lui rendra.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Création de rien, n° 297-298 vérifiés."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "7:29",
+   "action": "reecrire",
+   "idee": "La mère espère retrouver ses fils dans la communion du ciel.",
+   "apres": "La mère espère retrouver son fils “avec eux dans la miséricorde de Dieu”, et la mort ne lui paraît plus une séparation définitive. L’Église appelle « le ciel » la vie parfaite de communion avec la Trinité, la Vierge Marie, les anges et tous les bienheureux (Catéchisme, n° 1024). C’est là qu’elle attend ses sept fils, réunis en Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Communion du ciel, n° 1024 vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "7:38",
+   "action": "reecrire",
+   "idee": "Le Christ associe à son sacrifice rédempteur ceux qui souffrent avec lui pour les autres.",
+   "apres": "Le dernier frère offre sa mort pour que la colère de Dieu s’arrête sur son peuple : sa souffrance devient une prière pour les autres. Le Christ seul rachète le monde, mais il « veut en effet associer à son sacrifice rédempteur ceux-là même qui en sont les premiers bénéficiaires » (Catéchisme, n° 618). Paul le vit : “ce qui manque aux détresses du Christ, je le complète en ma chair pour son corps, qui est l’Église” (Colossiens 1:24).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "Bible Chérubin : Colossiens 1:24"
+   ],
+   "verdict": "bonne",
+   "remarque": "Association au sacrifice rédempteur, n° 618 vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "8:27",
+   "action": "supprimer",
+   "idee": "Le sabbat, puis le dimanche, jour de louange.",
+   "apres": "",
+   "raison": "Le passage du sabbat au dimanche est mieux porté par d’autres versets (Apocalypse 1:10) ; rien de propre ici.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le passage du sabbat au dimanche est mieux porté par d’autres versets (Apocalypse 1:10) ; rien de propre ici."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "8:28",
+   "action": "reecrire",
+   "idee": "Servir les veuves et les orphelins est la marque d’une religion vraie.",
+   "apres": "Avant de partager le butin entre eux, les vainqueurs en donnent une part aux victimes de la persécution, aux veuves et aux orphelins. La Loi réservait déjà à “l’immigré, l’orphelin et la veuve” une part de chaque récolte (Deutéronome 24:19). Jacques en fait la marque de la foi vraie : “La religion pure et sans tache devant Dieu le Père, la voici : visiter les orphelins et les veuves dans leur détresse” (Jacques 1:27).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Deutéronome 24:19, Jacques 1:27"
+   ],
+   "verdict": "bonne",
+   "remarque": "Religion pure, Deutéronome 24:19 et Jacques 1:27 exacts."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "9:13",
+   "action": "supprimer",
+   "idee": "Un repentir centré sur soi n’est pas la contrition.",
+   "apres": "",
+   "raison": "Même idée que la note d’1 Maccabées 6:12 sur le regret d’Antiochus, qui la porte.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : même idée que la note d’1 Maccabées 6:12 sur le regret d’Antiochus, qui la porte."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "10:3",
+   "action": "supprimer",
+   "idee": "L’autel nouveau figure la croix.",
+   "apres": "",
+   "raison": "Même idée que l’ancienne note d’1 Maccabées 4:54 ; doctrine de l’autel commune à de nombreux versets.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : même idée que l’ancienne note d’1 Maccabées 4:54 ; doctrine de l’autel commune à de nombreux versets."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "10:8",
+   "action": "supprimer",
+   "idee": "Les fêtes annuelles font mémoire du salut.",
+   "apres": "",
+   "raison": "L’idée du mémorial est portée par 1 Maccabées 4:9, et la fête de la Dédicace par 1 Maccabées 4:56.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’idée du mémorial est portée par 1 Maccabées 4:9, et la fête de la Dédicace par 1 Maccabées 4:56."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "11:6",
+   "action": "reecrire",
+   "idee": "Dieu envoie ses anges au secours des hommes et les confie à leur garde.",
+   "apres": "Judas et le peuple demandent à Dieu “un bon ange” pour sauver Israël, et un cavalier vêtu de blanc paraît bientôt à leur tête (2 Maccabées 11:8). Tobie parlait déjà ainsi : “Un bon ange l’accompagnera” (Tobie 5:22). L’Église croit que Dieu confie chaque homme à ses anges : du début de l’existence jusqu’à la mort, « la vie humaine est entourée de leur garde » et de leur intercession (Catéchisme, n° 336).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : 2 Maccabées 11:8, Tobie 5:22",
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Garde des anges, n° 336 vérifié ; porte l’idée des notes d’anges supprimées."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "12:16",
+   "action": "supprimer",
+   "idee": "Les violences de l’Ancien Testament se lisent à la lumière du Christ.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; une telle note conviendrait sous tous les récits de guerre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre ; une telle note conviendrait sous tous les récits de guerre."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "12:32",
+   "action": "reecrire",
+   "idee": "La Pentecôte juive devient le jour où la Pâque du Christ s’accomplit dans le don de l’Esprit.",
+   "apres": "La fête des Semaines (2 Maccabées 12:31) prend ici le nom de Pentecôte, du grec *pentēkostē*, « cinquantième » : on la célébrait cinquante jours après la Pâque. C’est en ce jour que l’Esprit Saint descendit sur les apôtres (Actes 2:1). Le Catéchisme y voit l’achèvement de la Pâque : « Le jour de la Pentecôte (au terme des sept semaines Pascales), la Pâque du Christ s’accomplit » dans l’effusion de l’Esprit Saint (n° 731).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4005.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1Y.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste ; nom du livre corrigé en « Actes ». *pentēkostē* et n° 731 vérifiés (« Pascales » avec majuscule dans la source)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "12:42",
+   "action": "supprimer",
+   "idee": "Communion entre vivants et défunts.",
+   "apres": "",
+   "raison": "Idée portée par les notes de 2 Maccabées 12:44-46, qui se suivent sur la prière pour les morts.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée portée par les notes de 2 Maccabées 12:44-46, qui se suivent sur la prière pour les morts."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "12:43",
+   "action": "supprimer",
+   "idee": "Offrande pour les défunts.",
+   "apres": "",
+   "raison": "Idée portée par 2 Maccabées 12:46 (sacrifice et suffrages pour les morts) et 12:44 (la résurrection qui fonde cette prière).",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée portée par 2 Maccabées 12:46 (sacrifice et suffrages pour les morts) et 12:44 (la résurrection qui fonde cette prière)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "12:44",
+   "action": "reecrire",
+   "idee": "La prière pour les morts suppose qu’ils vivent pour Dieu et ressusciteront.",
+   "apres": "Le livre donne lui-même la raison de la prière pour les morts : elle n’a de sens que si les morts doivent ressusciter. Jésus le dit du Dieu d’Abraham, d’Isaac et de Jacob : “Dieu n’est pas le Dieu des morts, mais des vivants ; car tous vivent pour lui” (Luc 20:38). C’est pourquoi l’Église prie pour ses défunts : elle les tient pour vivants devant Dieu, dans l’attente de la résurrection.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : Luc 20:37-38"
+   ],
+   "verdict": "bonne",
+   "remarque": "Prière pour les morts fondée sur la résurrection ; distincte de 12:45 et 12:46."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "12:45",
+   "action": "reecrire",
+   "idee": "Ceux qui meurent fidèles mais imparfaitement purifiés passent par le purgatoire.",
+   "apres": "Ceux qui “s’endorment dans la piété” sont morts fidèles, et Judas prie pourtant pour qu’ils soient délivrés de leur péché. L’Église y lit le purgatoire : ceux qui meurent « dans la grâce et l’amitié de Dieu, mais imparfaitement purifiés, bien qu’assurés de leur salut éternel », sont purifiés après la mort pour entrer dans la joie du ciel (Catéchisme, n° 1030). Elle appelle purgatoire cette « purification finale des élus » (n° 1031).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Purgatoire, n° 1030-1031 vérifiés."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "12:46",
+   "action": "reecrire",
+   "idee": "L’Église offre pour les défunts des suffrages, d’abord le sacrifice eucharistique.",
+   "apres": "Le Catéchisme cite ce verset : dès les premiers temps, l’Église honore la mémoire des défunts et offre pour eux des suffrages, des prières et des œuvres faites à leur intention, « en particulier le sacrifice eucharistique ». Elle recommande aussi « les aumônes, les indulgences et les œuvres de pénitence » (n° 1032). Mourante, sainte Monique demanda seulement à ses fils de se souvenir d’elle à l’autel du Seigneur (Augustin, Confessions, IX, 11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM",
+    "https://www.newadvent.org/fathers/110109.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Suffrages, n° 1032 (qui cite 2 Maccabées 12:46) et Confessions IX, 11 vérifiés."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "13:12",
+   "action": "supprimer",
+   "idee": "Jeûne et prière dans le danger.",
+   "apres": "",
+   "raison": "Gestes de pénitence communs à de nombreux versets ; rien de propre à celui-ci.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : gestes de pénitence communs à de nombreux versets ; rien de propre à celui-ci."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "13:14",
+   "action": "supprimer",
+   "idee": "Dieu agit par l’action des hommes.",
+   "apres": "",
+   "raison": "Idée proche de 1 Maccabées 3:60 (s’en remettre à Dieu après avoir tout préparé) et de 2 Maccabées 15:27 (prier en agissant), qui la portent.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : idée proche de 1 Maccabées 3:60 (s’en remettre à Dieu après avoir tout préparé) et de 2 Maccabées 15:27 (prier en agissant), qui la portent."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "14:36",
+   "action": "reecrire",
+   "idee": "Le baptisé est temple de l’Esprit Saint, une demeure que Dieu garde pure.",
+   "apres": "Les prêtres demandent que la demeure de Dieu, à peine purifiée, reste pure à jamais. Paul dit du chrétien qu’il est lui-même cette demeure : “votre corps est le temple de l’Esprit Saint, qui est en vous et que vous tenez de Dieu” (1 Corinthiens 6:19). L’Église l’enseigne du baptême, qui purifie de tous les péchés et fait du baptisé un « temple de l’Esprit Saint » (Catéchisme, n° 1265).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : 1 Corinthiens 6:19",
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (n° 1265)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Finissait sur une exhortation ; s’arrête maintenant sur le point de foi (le baptême fait du chrétien un temple de l’Esprit Saint, Catéchisme n° 1265, vérifié)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "14:41",
+   "action": "reecrire",
+   "idee": "La vie appartient à Dieu : le suicide n’est pas un modèle, et l’Église ne désespère pas du salut de ceux qui se sont donné la mort.",
+   "apres": "Le narrateur admire Razis, qui se tue pour échapper à ses ennemis ; l’Église ne propose pas ce geste en modèle. Razis invoque lui-même en mourant “le Maître de la vie et du souffle” (2 Maccabées 14:46) : la vie appartient à Dieu, et « nous sommes les intendants et non les propriétaires de la vie que Dieu nous a confiée » (Catéchisme, n° 2280). Pourtant, « on ne doit pas désespérer du salut éternel des personnes qui se sont donné la mort » (n° 2283).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : 2 Maccabées 14:46",
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM (n° 2280, 2283)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Doctrine juste et citations exactes (2280, 2281, 2283 vérifiées), mais trois citations empilées ; le n° 2281 cède la place à un détail propre au récit, Razis qui invoque lui-même « le Maître de la vie et du souffle », qui montre d’où vient la règle."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "15:14",
+   "action": "reecrire",
+   "idee": "Les justes auprès de Dieu continuent d’intercéder pour ceux qui vivent sur la terre.",
+   "apres": "Onias, assassiné des années plus tôt (2 Maccabées 4:34), prie pour le peuple, et il présente Jérémie, mort lui aussi, comme “l’ami de ses frères, qui prie beaucoup pour le peuple”. Les justes auprès de Dieu continuent de prier pour ceux qui vivent sur la terre. L’Église dit des saints qu’ils « ne cessent d’intercéder pour nous auprès du Père » (Catéchisme, n° 956). Leur prière passe par le Christ, l’unique médiateur, et soutient la nôtre.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM",
+    "Bible Chérubin : 2 Maccabées 4:34"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Juste ; la citation du n° 956 commençait par une majuscule qui n’est pas dans la source : intégrée à la phrase. Vérifié."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "15:27",
+   "action": "reecrire",
+   "idee": "On peut prier sans cesse, au milieu même de l’action.",
+   "apres": "Les soldats se battent de leurs mains et prient Dieu dans leur cœur : l’action n’interrompt pas leur prière. Paul demande : “Priez sans relâche” (1 Thessaloniciens 5:17). Le Catéchisme cite saint Jean Chrysostome : « Il est possible, même au marché ou dans une promenade solitaire, de faire une fréquente et fervente prière » (n° 2743).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin : 1 Thessaloniciens 5:17",
+    "https://www.vatican.va/archive/FRA0013/__P9N.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Prière continuelle, citation de Chrysostome au n° 2743 vérifiée."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "15:38",
+   "action": "reecrire",
+   "idee": "Dieu inspire l’Écriture par des auteurs humains qui écrivent avec leurs propres moyens, en vrais auteurs.",
+   "apres": "L’auteur avoue les limites de son travail : il a fait ce qu’il a pu. L’Église tient pourtant son livre pour inspiré, c’est-à-dire écrit sous l’action de l’Esprit Saint. Pour écrire les livres saints, Dieu a choisi des hommes qui ont travaillé « dans le plein usage de leurs facultés et de leurs moyens », et qui ont écrit « en vrais auteurs » (Dei Verbum, n° 11). Les limites de l’écrivain n’empêchent pas Dieu de parler par lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Inspiration et vrais auteurs, Dei Verbum 11 vérifié."
+  }
+ ]
+}

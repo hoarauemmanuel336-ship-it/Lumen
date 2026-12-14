@@ -1,0 +1,825 @@
+{
+ "unite": 41,
+ "decisions": [
+  {
+   "livre": "romains",
+   "ref": "9:3",
+   "action": "reecrire",
+   "idee": "L’amour de Paul pour son peuple, prêt à être « anathème » à sa place, reflète l’amour du Christ devenu malédiction pour nous.",
+   "apres": "“Maudit” traduit le grec *anathema*, ce qui est voué à Dieu pour être détruit. Paul accepterait d’être ainsi “séparé du Christ” si cela pouvait sauver ses frères. Moïse avait prié de la même façon pour son peuple coupable : “Sinon, efface-moi du livre que tu as écrit” (Exode 32:32). Ce vœu impossible laisse voir l’amour du Christ lui-même, qui nous a rachetés “en devenant malédiction pour nous” (Galates 3:13).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/331.htm",
+    "https://biblehub.com/interlinear/romans/9.htm"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "9:5",
+   "action": "reecrire",
+   "idee": "Le Christ, né d’Israël selon la chair, est Dieu au-dessus de tout.",
+   "apres": "Paul dit de Jésus deux choses à la fois. “Selon la chair”, il descend d’Israël ; et il est “au-dessus de tout, Dieu béni pour les siècles”, en grec *ho ōn epi pantōn theos*, « celui qui est au-dessus de tout, Dieu ». Au IIe siècle, saint Irénée cite déjà ce verset pour dire du Christ né d’Israël qu’il est Dieu au-dessus de tout (Contre les hérésies, III, 16, 3).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/9.htm",
+    "https://www.newadvent.org/fathers/0103316.htm"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "9:8",
+   "action": "reecrire",
+   "idee": "On appartient au peuple de Dieu par la promesse qu’il tient, reçue dans la foi, et non par la seule naissance.",
+   "apres": "Abraham eut d’abord Ismaël, fils de la servante, né “selon la chair” (Galates 4:23), puis Isaac, né de Sara qui “était stérile” (Genèse 11:30) : un fils que seule la promesse de Dieu pouvait donner. La descendance que Dieu compte est celle-là. On entre dans son peuple par le don qu’il fait, reçu dans la foi, et Paul le dit aux baptisés : “Or vous, frères, à la manière d’Isaac, vous êtes enfants de la promesse” (Galates 4:28).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Genèse 11:30, Galates 4:23, Galates 4:28"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "9:11",
+   "action": "supprimer",
+   "idee": "Dieu choisit librement, avant toute œuvre.",
+   "apres": "",
+   "raison": "L’idée (l’élection ne repose sur aucun mérite) est mieux portée par la note de 9:16, deux versets plus loin ; la note ajoutait en outre des considérations générales sans point propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "9:13",
+   "action": "ajouter",
+   "idee": "Le « J’ai haï Ésaü » dit un choix de Dieu dans son dessein, non une haine : Dieu aime tout ce qu’il a fait.",
+   "apres": "Paul cite le prophète Malachie (Malachie 1:2-3). Dans la Bible, « haïr » mis en face d’« aimer » veut souvent dire « aimer moins » : Jésus demande de “haïr” son père et sa mère (Luc 14:26), là où Matthieu dit de ne pas les aimer “plus que moi” (Matthieu 10:37). Le verset parle du choix de Jacob pour porter la promesse. Il ne dit pas une haine de Dieu pour Ésaü, car le Seigneur aime toutes ses créatures : “tu aimes tout ce qui existe” (Sagesse 11:24).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Malachie 1:2-3, Luc 14:26, Matthieu 10:37, Sagesse 11:24",
+    "https://biblehub.com/interlinear/romans/9.htm"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "9:16",
+   "action": "reecrire",
+   "idee": "Le salut part de la miséricorde de Dieu, dont la grâce prévient et suscite la libre réponse de l’homme.",
+   "apres": "Paul prend l’image de la course : le salut ne se gagne pas à force de vouloir et de courir. Il part de Dieu “qui fait miséricorde”. Le Catéchisme le dit ainsi : « L’initiative divine dans l’œuvre de la grâce prévient, prépare et suscite la libre réponse de l’homme » (Catéchisme, n° 2022). Le croyant court bel et bien, et c’est la grâce qui le met en route et le porte.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6W.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "9:18",
+   "action": "reecrire",
+   "idee": "L’endurcissement ne fait pas de Dieu l’auteur du mal : il permet le refus de l’homme sans le causer.",
+   "apres": "L’Exode dit tour à tour que “le Seigneur endurcit le cœur de Pharaon” (Exode 9:12) et que Pharaon lui-même “appesantit son cœur” (Exode 8:11). Dieu laisse un cœur qui se ferme aller au bout de son refus, sans produire lui-même ce refus. L’Église l’enseigne : Dieu « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral », il le permet en respectant la liberté de sa créature (Catéchisme, n° 311).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "Chérubin : Exode 8:11, Exode 9:12"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "9:21",
+   "action": "supprimer",
+   "idee": "Dieu est le Créateur, maître de sa créature.",
+   "apres": "",
+   "raison": "L’image du potier prolonge 9:20 et son idée de souveraineté, sans perdition décidée d’avance, est portée par les notes de 9:18 et 9:22 ; la note répétait des généralités valables sous de nombreux versets.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "9:22",
+   "action": "reecrire",
+   "idee": "Dieu prépare les vases de miséricorde pour la gloire, mais ne prédestine personne à la perdition.",
+   "apres": "Paul ne parle pas des deux sortes de vases de la même manière. Des vases de miséricorde, il dit que Dieu les a “d’avance préparés pour la gloire” (Romains 9:23), avec un verbe grec actif. Ceux de la colère sont “tout prêts pour la perdition”, en grec *katērtismena*, un participe qui ne dit pas qui les a rendus tels. Dieu, lui, “a supporté avec une grande patience” ces vases de colère. Le Catéchisme est net : « Dieu ne prédestine personne à aller en enfer » (Catéchisme, n° 1037).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/9.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "9:26",
+   "action": "reecrire",
+   "idee": "Dieu fait son peuple de ceux qui n’étaient pas son peuple : la promesse d’Osée s’accomplit pour les nations.",
+   "apres": "Paul cite le prophète Osée. Dieu avait fait nommer un fils du prophète “Pas-mon-peuple”, en hébreu *Lo-Ammi*, pour dire la rupture de l’Alliance par Israël infidèle (Osée 1:9). Il promettait pourtant qu’on dirait à ce peuple : “Fils du Dieu vivant” (Osée 2:1). Paul voit la promesse s’accomplir aussi pour les païens. Pierre le redit aux baptisés : “vous qui autrefois n’étiez pas un peuple, et qui maintenant êtes le peuple de Dieu” (1 Pierre 2:10).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/hosea/1.htm",
+    "Chérubin : Osée 1:9, Osée 2:1, 1 Pierre 2:10"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "9:32",
+   "action": "reecrire",
+   "idee": "Le Christ est la pierre posée par Dieu : fondement pour qui croit, pierre d’achoppement pour qui cherche sa justice dans ses œuvres.",
+   "apres": "La “pierre d’achoppement” vient de deux oracles d’Isaïe que Paul réunit au verset suivant (Isaïe 28:16 ; Isaïe 8:14), et Pierre les applique aussi à Jésus (1 Pierre 2:6-8). Le Christ est la pierre posée par Dieu : qui s’appuie sur lui par la foi trouve un fondement, qui cherche sa justice dans ses propres œuvres bute contre lui. Le Catéchisme le dit de la justification : elle est « l’accueil de la justice de Dieu par la foi en Jésus-Christ » (n° 1991).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM",
+    "Chérubin : Isaïe 28:16, Isaïe 8:14, 1 Pierre 2:6-8"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "10:4",
+   "action": "reecrire",
+   "idee": "Le Christ est le terme et le but de la Loi : lui seul donne la justice qu’elle annonçait.",
+   "apres": "“Aboutissement” traduit le grec *telos*, qui veut dire à la fois « fin » et « but ». La Loi de Moïse menait vers le Christ, et elle trouve en lui son terme. Le Catéchisme cite ce verset pour dire que la loi morale trouve dans le Christ sa plénitude : il « est la fin de la Loi, car lui seul enseigne et donne la justice de Dieu » (n° 1953).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5056.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6N.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "10:8",
+   "action": "supprimer",
+   "idee": "La parole de la foi est proche, dans la bouche et dans le cœur.",
+   "apres": "",
+   "raison": "La note donnait surtout un renvoi et un usage liturgique ; l’idée de la parole crue du cœur et confessée de la bouche est portée par les notes de 10:9 et 10:10.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "10:9",
+   "action": "reecrire",
+   "idee": "Confesser « Jésus est Seigneur », c’est lui reconnaître le nom et la gloire de Dieu.",
+   "apres": "Dire “Jésus est Seigneur”, c’est lui donner le nom de Dieu. Dans la traduction grecque de l’Ancien Testament, « le nom ineffable sous lequel Dieu s’est révélé à Moïse » est rendu par *Kyrios*, « Seigneur » (Catéchisme, n° 446). En appelant Jésus Seigneur, les premières confessions de foi lui reconnaissent l’honneur et la gloire dus au Père, et sa résurrection manifeste cette souveraineté (n° 449). Paul ajoute que nul ne peut le dire “sinon sous l’action de l’Esprit Saint” (1 Corinthiens 12:3).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "https://biblehub.com/interlinear/romans/10.htm"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "10:10",
+   "action": "reecrire",
+   "idee": "La foi du cœur demande à être professée : elle se dit, dès le baptême.",
+   "apres": "Paul joint le cœur et la bouche : la foi naît au-dedans, et elle demande à être dite. Le disciple du Christ, enseigne le Catéchisme, doit garder la foi et en vivre, mais aussi la professer et en témoigner (n° 1816). Il précise que « la première profession de foi se fait lors du Baptême » (n° 189).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P15.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "10:13",
+   "action": "reecrire",
+   "idee": "Invoquer le nom de Jésus, qui veut dire « Dieu sauve », est une prière de salut.",
+   "apres": "Paul cite le prophète Joël (Joël 3:5), chez qui “le Seigneur” est le nom de Dieu, et il l’entend de Jésus. Invoquer ce nom est déjà prier. Jésus veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430), et prier « Jésus », c’est l’invoquer et l’appeler en nous (n° 2666). Les spirituels du Sinaï, de Syrie et du mont Athos ont transmis une forme de cette invocation, qui demande à Jésus, Christ, Fils de Dieu et Seigneur, d’avoir pitié de nous, pécheurs (n° 2667).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM",
+    "Chérubin : Joël 3:5"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "10:15",
+   "action": "reecrire",
+   "idee": "Nul ne s’envoie lui-même annoncer l’Évangile : la mission vient du Christ, qui envoie.",
+   "apres": "“Envoyé” traduit un verbe grec, *apostellō*, d’où vient le mot « apôtre ». La chaîne que décrit Paul remonte toujours à un envoi. Le Catéchisme ouvre sur ces versets son enseignement sur le ministère dans l’Église, et il en tire que « personne ne peut se donner lui-même le mandat et la mission d’annoncer l’Évangile » (n° 875). Celui qui prêche parle au nom du Christ, qui l’envoie par son Église.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/10.htm",
+    "https://biblehub.com/greek/652.htm",
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "10:17",
+   "action": "reecrire",
+   "idee": "La foi naît d’une écoute : on la reçoit d’autres croyants, et elle vient de la parole du Christ.",
+   "apres": "Le grec *akoē*, “prédication entendue”, désigne à la fois l’ouïe et le message qu’on écoute. La foi commence par une écoute : on la reçoit de ceux qui l’ont reçue avant nous. Le Catéchisme le dit : « Nul ne s’est donné la foi à lui-même comme nul ne s’est donné la vie à lui-même » (n° 166). Cette foi reçue vient de “la parole du Christ”, qui parle par ceux qu’il envoie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/10.htm",
+    "https://www.vatican.va/archive/FRA0013/__PZ.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "10:18",
+   "action": "supprimer",
+   "idee": "L’Évangile a été annoncé jusqu’au bout du monde.",
+   "apres": "",
+   "raison": "Le verset reprend le Psaume 19 dans un argument sur Israël, sans point de foi propre ; la note se réduisait à un renvoi et à un usage liturgique. L’idée de la prédication qui fait naître la foi est portée par 10:15 et 10:17.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "11:1",
+   "action": "reecrire",
+   "idee": "Dieu n’a pas rejeté son peuple : l’Église est née de croyants juifs, dont Paul lui-même.",
+   "apres": "Pour montrer que Dieu n’a pas rejeté son peuple, Paul se donne en exemple : il est Israélite, de la tribu de Benjamin, et il croit au Christ. L’Église est née de ce peuple. Le concile Vatican II rappelle « que les Apôtres, fondements et colonnes de l’Église, sont nés du peuple juif, ainsi qu’un grand nombre des premiers disciples qui annoncèrent au monde l’Évangile du Christ » (Nostra aetate, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:6",
+   "action": "reecrire",
+   "idee": "La grâce est par nature un don gratuit, que nul ne peut mériter au commencement.",
+   "apres": "Paul vient de parler d’un reste “choisi par grâce” (Romains 11:5). La grâce, en grec *charis*, est un don : si on la gagnait par ses œuvres, elle deviendrait un salaire. Le Catéchisme la définit ainsi : « La grâce est la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (n° 1996). Et « personne ne peut mériter la grâce première », celle qui ouvre la conversion et la justification (n° 2010).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/11.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:17",
+   "action": "reecrire",
+   "idee": "Les païens croyants sont greffés sur la racine sainte d’Israël, dont l’Église se nourrit.",
+   "apres": "Paul compare le peuple de Dieu à un olivier cultivé, et les païens devenus croyants à un “olivier sauvage” greffé parmi ses branches. Ils vivent de la sève d’une racine qu’ils n’ont pas plantée. Le Catéchisme reprend l’image : dans le champ de Dieu « croît l’antique olivier dont les patriarches furent la racine sainte » (n° 755). Le concile Vatican II précise que l’Église « se nourrit de la racine de l’olivier franc » sur lequel les païens ont été greffés (Nostra aetate, n° 4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:22",
+   "action": "reecrire",
+   "idee": "Le croyant peut tomber : il lui faut demeurer dans la bonté de Dieu et espérer la grâce de la persévérance.",
+   "apres": "“Sévérité” traduit le grec *apotomia*, d’une famille de mots qui évoque ce qui est « coupé net » : le mot fait écho à “retranché”. Le croyant greffé peut tomber à son tour s’il ne reste pas dans la bonté de Dieu. Le concile de Trente enseigne que personne ne peut se promettre avec une certitude absolue de persévérer jusqu’à la fin, et que chacun doit travailler à son salut avec crainte (session 6, chap. 13). Les fidèles espèrent de Dieu « la grâce de la persévérance finale » (Catéchisme, n° 2016).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/663.htm",
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:26",
+   "action": "reecrire",
+   "idee": "À la fin des temps, Israël reconnaîtra son Messie, après l’entrée de la plénitude des nations.",
+   "apres": "Paul annonce un événement à venir. Quand “la plénitude des nations” sera entrée (Romains 11:25), Israël reconnaîtra son Messie. Le Catéchisme lie cet événement au retour du Christ : la venue du Messie glorieux est suspendue à sa reconnaissance par « tout Israël », et il annonce l’entrée de la plénitude des juifs dans le salut messianique, à la suite de celle des païens (n° 674).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:29",
+   "action": "reecrire",
+   "idee": "Dieu ne reprend pas ses dons : Israël reste aimé à cause des pères.",
+   "apres": "“Irrévocables” traduit le grec *ametamelēta*, « dont on ne se repent pas » : Dieu ne regrette pas ce qu’il a donné. Paul parle d’Israël, aimé “à cause de leurs pères” (Romains 11:28). Le concile Vatican II cite ce verset : les Juifs restent, « à cause de leurs pères, très chers à Dieu, dont les dons et l’appel sont sans repentance » (Nostra aetate, n° 4). Le Catéchisme le redit : l’Ancienne Alliance « n’a jamais été révoquée » (n° 121).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/278.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html",
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:32",
+   "action": "reecrire",
+   "idee": "Tous sont pris dans la désobéissance pour que tous reçoivent la même miséricorde.",
+   "apres": "Le verbe grec *synekleisen*, “a enfermé”, veut dire « enfermer ensemble », comme dans une prison. Paul l’emploie aussi quand il écrit que “l’Écriture a tout enfermé sous le péché” (Galates 3:22). Juifs et païens sont tous pris dans la désobéissance, et la miséricorde leur ouvre à tous la même issue. Dieu “veut que tous les hommes soient sauvés” (1 Timothée 2:4) : personne n’est sauvé par ses mérites, et personne n’est exclu d’avance de sa miséricorde.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/11.htm",
+    "https://biblehub.com/interlinear/galatians/3.htm"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:33",
+   "action": "reecrire",
+   "idee": "Les desseins de Dieu dépassent l’intelligence humaine : le croyant y répond par l’adoration.",
+   "apres": "“Impénétrables” traduit le grec *anexichniastoi*, « dont on ne peut suivre les traces » : les chemins de Dieu ne laissent pas d’empreintes qu’on pourrait remonter jusqu’à lui. Après trois chapitres sur son dessein, Paul conclut par une louange. Le concile Vatican I l’enseigne : les mystères divins dépassent par nature l’intelligence créée, et même reçus dans la foi, ils restent voilés tant que dure notre vie mortelle (Dei Filius, chap. 4).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/421.htm",
+    "https://www.papalencyclicals.net/councils/ecum20.htm"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:35",
+   "action": "reecrire",
+   "idee": "Personne n’a de droit strict devant Dieu : le mérite lui-même est un don de sa grâce.",
+   "apres": "La question reprend le livre de Job : “Qui m’a donné le premier, pour que j’aie à lui rendre ?” (Job 41:3). Devant Dieu, dit le Catéchisme, « il n’y a pas, au sens d’un droit strict, de mérite de la part de l’homme », car nous avons tout reçu de lui (n° 2007). Si nos actes ont du prix à ses yeux, c’est que « Dieu a librement disposé d’associer l’homme à l’œuvre de sa grâce » (n° 2008).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM",
+    "Chérubin : Job 41:3"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "11:36",
+   "action": "reecrire",
+   "idee": "Tout vient de Dieu, tout est fait par lui et tout va vers lui : le monde est créé pour sa gloire.",
+   "apres": "Trois petites prépositions grecques disent le mouvement de toute la création : *ex autou*, *di’ autou*, *eis auton*, “de lui, et par lui, et pour lui”. Tout vient de Dieu, tout est fait par lui, et tout va vers lui. Le Catéchisme le résume : « Le monde a été créé pour la gloire de Dieu » (Catéchisme, n° 293), pour la manifester et la communiquer, et non pour l’accroître.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/11.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "12:1",
+   "action": "reecrire",
+   "idee": "La vie entière du croyant devient une offrande spirituelle, unie à celle du Christ dans l’Eucharistie.",
+   "apres": "Paul emploie les mots du Temple, “sacrifice”, “saint”, “agréable à Dieu”, mais l’offrande est vivante : c’est le croyant lui-même. Le “culte spirituel”, en grec *logikē latreia*, est le culte selon la raison, celui qui convient à l’homme. Le concile Vatican II l’applique à toute la vie des fidèles : leur travail, leur vie de famille, leurs prières et leurs épreuves deviennent « offrandes spirituelles, agréables à Dieu par Jésus Christ », offertes au Père avec le Corps du Seigneur dans l’Eucharistie (Lumen gentium, n° 34).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/12.htm",
+    "https://biblehub.com/greek/3050.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "12:2",
+   "action": "reecrire",
+   "idee": "La grâce transforme le croyant de l’intérieur, jusqu’à lui faire discerner la volonté de Dieu, surtout dans la prière.",
+   "apres": "“Laissez-vous transformer” traduit le grec *metamorphousthe*, le verbe de la Transfiguration : sur la montagne, Jésus “fut transfiguré” (Matthieu 17:2), en grec *metemorphōthē*. Dieu change le croyant de l’intérieur, en renouvelant son intelligence, jusqu’à ce qu’il reconnaisse ce que Dieu veut. Le Catéchisme cite ce verset en parlant de la prière : c’est en priant que nous pouvons « discerner quelle est la volonté de Dieu » (n° 2826).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/12.htm",
+    "https://biblehub.com/interlinear/matthew/17.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA3.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "12:5",
+   "action": "reecrire",
+   "idee": "Dans le corps du Christ, chaque croyant appartient aux autres.",
+   "apres": "Paul pousse l’image du corps jusqu’au bout : les croyants sont “membres les uns des autres”, chacun appartient aux autres. Le Catéchisme l’enseigne de l’Église, corps du Christ : « L’unité du corps n’abolit pas la diversité des membres » (n° 791), et l’Esprit y distribue des dons variés pour le bien de tous. Ce qui arrive à l’un touche tous les autres : “Si un membre souffre, tous les membres partagent sa souffrance” (1 Corinthiens 12:26).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM",
+    "Chérubin : 1 Corinthiens 12:26"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "12:6",
+   "action": "reecrire",
+   "idee": "Les dons de l’Esprit s’exercent en accord avec l’ensemble de la foi.",
+   "apres": "Les dons de la grâce varient d’un croyant à l’autre, et Paul demande que la prophétie s’exerce “selon l’analogie de la foi”, en grec *analogia*, « proportion », « accord ». Le Catéchisme reprend l’expression pour la lecture de l’Écriture : il appelle analogie de la foi « la cohésion des vérités de la foi entre elles » et dans tout le plan de la Révélation (n° 114). Un don qui vient de l’Esprit s’accorde avec la foi de l’Église.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/12.htm",
+    "https://www.vatican.va/archive/FRA0013/__PR.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "12:12",
+   "action": "reecrire",
+   "idee": "La prière chrétienne demande la fidélité dans la durée, et elle est toujours possible.",
+   "apres": "“Persévérance” traduit ici le grec *proskartereō*, « rester attaché », « tenir bon ». Luc emploie le même verbe pour la première communauté de Jérusalem : “Ils étaient assidus à l’enseignement des Apôtres et à la communion fraternelle, à la fraction du pain et aux prières” (Actes des Apôtres 2:42). La prière demande cette fidélité dans la durée, et elle est toujours possible, car « le temps du chrétien est celui du Christ ressuscité », présent avec nous tous les jours (Catéchisme, n° 2743).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4342.htm",
+    "https://www.vatican.va/archive/FRA0013/__P9N.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "12:14",
+   "action": "reecrire",
+   "idee": "Bénir ceux qui persécutent, à l’exemple du Christ en croix : la prière chrétienne va jusqu’au pardon des ennemis.",
+   "apres": "Paul reprend presque mot pour mot la parole de Jésus : “bénissez ceux qui vous maudissent” (Luc 6:28). Bénir, en grec *eulogeō*, c’est dire du bien et appeler sur l’autre la bonté de Dieu. Jésus l’a fait sur la croix : “Père, pardonne-leur” (Luc 23:34), et Étienne après lui, sous les pierres : “Seigneur, ne leur compte pas ce péché” (Actes des Apôtres 7:60). L’Église l’enseigne : « La prière chrétienne va jusqu’au pardon des ennemis » (Catéchisme, n° 2844).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2127.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "12:19",
+   "action": "reecrire",
+   "idee": "Remettre la vengeance à Dieu, sans renoncer à la justice.",
+   "apres": "Paul cite le Deutéronome : “À moi la vengeance et la rétribution” (Deutéronome 32:35). Laisser la vengeance à Dieu, c’est lui remettre le jugement, sans renoncer à la justice. Le Catéchisme distingue : « Désirer la vengeance pour le mal de celui qu’il faut punir est illicite », mais il est louable de demander réparation pour corriger le mal et maintenir la justice (n° 2302).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM",
+    "Chérubin : Deutéronome 32:35"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "12:20",
+   "action": "supprimer",
+   "idee": "Faire du bien à son ennemi.",
+   "apres": "",
+   "raison": "L’idée (aimer et servir l’ennemi, vaincre le mal par le bien) est portée par les notes voisines de 12:14 et 12:21 ; la note n’apportait pas de point propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "12:21",
+   "action": "reecrire",
+   "idee": "Le mal ne se vainc que par le bien, comme le Christ l’a vaincu sur la croix.",
+   "apres": "Jean-Paul II a pris ce verset pour thème de son message de la Journée mondiale de la paix, le 1er janvier 2005. « Le mal ne se vainc pas par le mal », y écrit-il : celui qui prend ce chemin se fait vaincre par lui. La seule manière de sortir du cercle vicieux du mal rendu pour le mal est d’accueillir la parole de l’Apôtre. C’est le chemin du Christ, qui sur la croix a répondu à la haine par l’amour.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/messages/peace/documents/hf_jp-ii_mes_20041216_xxxviii-world-day-for-peace.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "13:1",
+   "action": "reecrire",
+   "idee": "L’autorité appartient à l’ordre voulu par Dieu, et elle n’oblige pas contre la loi morale.",
+   "apres": "“Établies” traduit le grec *tetagmenai*, d’un verbe qui veut dire « mettre en ordre ». L’autorité appartient à l’ordre voulu par Dieu, car une société a besoin de quelqu’un qui veille au bien commun. Le Catéchisme cite ce verset : « L’autorité exigée par l’ordre moral émane de Dieu » (n° 1899). Il précise que le citoyen ne doit pas suivre des prescriptions contraires à l’ordre moral, car “il faut obéir à Dieu plutôt qu’aux hommes” (n° 2242 ; Actes des Apôtres 5:29).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/13.htm",
+    "https://biblehub.com/greek/5021.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6D.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P7R.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "13:4",
+   "action": "reecrire",
+   "idee": "L’autorité qui punit est servante de Dieu pour le bien commun, dans les limites de la dignité humaine.",
+   "apres": "Paul appelle l’autorité “au service de Dieu”, en grec *diakonos*, « serviteur », le mot d’où vient « diacre ». Le pouvoir de punir lui est confié pour le bien de tous. Le Catéchisme le reconnaît : « L’autorité publique légitime a le droit et le devoir d’infliger des peines proportionnelles à la gravité du délit » (n° 2266). Il enseigne aussi que « la peine de mort est inadmissible car elle attente à l’inviolabilité et à la dignité de la personne » (n° 2267).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/13.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7U.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "13:7",
+   "action": "reecrire",
+   "idee": "Payer l’impôt est un devoir de conscience, au service du bien commun.",
+   "apres": "Paul fait écho à la parole de Jésus : “Rendez donc à César ce qui est à César, et à Dieu ce qui est à Dieu” (Matthieu 22:21). Payer l’impôt est un devoir de conscience, qui découle du service du bien commun. Le Catéchisme le dit : la soumission à l’autorité et la coresponsabilité du bien commun « exigent moralement le paiement des impôts, l’exercice du droit de vote, la défense du pays » (n° 2240).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7R.HTM",
+    "Chérubin : Matthieu 22:21"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "13:10",
+   "action": "reecrire",
+   "idee": "La charité remplit les commandements : elle est la plénitude de la Loi.",
+   "apres": "“Accomplissement” traduit le grec *plērōma*, « plénitude », ce qui remplit. L’amour remplit les commandements au lieu de les mettre de côté : celui qui aime son prochain ne lui prend ni sa vie, ni son conjoint, ni ses biens (Romains 13:9). Le Catéchisme cite ce passage : « Le Décalogue doit être interprété à la lumière de ce double et unique commandement de la charité, plénitude de la Loi » (n° 2055).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4138.htm",
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "13:11",
+   "action": "reecrire",
+   "idee": "Chaque jour rapproche de la venue du Seigneur : la foi vit éveillée, comme l’Avent l’apprend.",
+   "apres": "Le “temps” dont parle Paul est, en grec, le *kairos* : le moment favorable que Dieu donne. Chaque jour rapproche le croyant de la venue du Seigneur, et la foi se vit éveillée. L’Église lit ce passage le premier dimanche de l’Avent de l’année A. L’Avent prépare à fêter la première venue du Fils de Dieu à Noël, et il tourne en même temps vers son second avènement à la fin des temps (Normes universelles de l’année liturgique et du calendrier).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2540.htm",
+    "https://www.vaticannews.va/fr/evangile-du-jour/2025/11/30.html",
+    "https://dioceseparis.fr/-le-sens-"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "13:14",
+   "action": "reecrire",
+   "idee": "Revêtir le Christ, c’est vivre la grâce du baptême.",
+   "apres": "Saint Augustin raconte que ce passage l’a converti : dans un jardin, il entend une voix d’enfant répéter « Prends, lis », ouvre le livre de l’Apôtre et tombe sur ces versets (Confessions, livre VIII, chap. 12). “Revêtez” traduit le grec *endysasthe*, le geste de passer un vêtement. Paul emploie le même verbe pour le baptême : “vous avez revêtu le Christ” (Galates 3:27). Le vêtement blanc du baptême le signifie encore (Catéchisme, n° 1243).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/110108.htm",
+    "https://biblehub.com/greek/1746.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "14:4",
+   "action": "reecrire",
+   "idee": "Le jugement sur le cœur du prochain appartient au Seigneur : le jugement téméraire est une faute.",
+   "apres": "Celui qui juge son frère prend une place qui n’est pas la sienne : ce frère est “le serviteur d’un autre”, et son maître est le Seigneur. Le Catéchisme range parmi les fautes contre la réputation le jugement téméraire, celui qui « admet comme vrai, sans fondement suffisant, un défaut moral chez le prochain » (n° 2477). Il demande d’« interpréter autant que possible dans un sens favorable les pensées, paroles et actions de son prochain » (n° 2478).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "14:8",
+   "action": "reecrire",
+   "idee": "La mort ne rompt pas l’appartenance au Seigneur : vivants et morts restent unis, d’où la prière pour les défunts.",
+   "apres": "La mort ne rompt ni l’appartenance au Seigneur ni le lien entre ceux qui lui appartiennent : vivants et morts restent unis dans le Christ. C’est pourquoi, « dès les premiers temps, l’Église a honoré la mémoire des défunts et offert des suffrages en leur faveur », en particulier le sacrifice eucharistique (Catéchisme, n° 1032). Elle tient pour « une pensée sainte et pieuse » de prier pour les morts (n° 958).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "14:9",
+   "action": "ajouter",
+   "idee": "Par sa mort et sa résurrection, le Christ est devenu le Seigneur des morts et des vivants.",
+   "apres": "Le Christ a connu la mort et il en est revenu vivant : il règne ainsi sur les vivants et sur les morts. Le Catéchisme ouvre sur ce verset l’article du Credo sur le retour du Christ, et il explique que l’Ascension signifie « sa participation, dans son humanité, à la puissance et à l’autorité de Dieu lui-même » (n° 668).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "14:10",
+   "action": "reecrire",
+   "idee": "Le Christ, Rédempteur, est le juge de tous : le tribunal de Dieu est celui du Christ.",
+   "apres": "Le “tribunal”, en grec *bēma*, est l’estrade où siège le juge. Paul le dit ici “de Dieu”, et ailleurs “du Christ” : “il nous faudra tous comparaître à découvert devant le tribunal du Christ” (2 Corinthiens 5:10). Le Père a remis tout jugement au Fils, et le Catéchisme enseigne que « le plein droit de juger définitivement les œuvres et les cœurs des hommes » lui appartient en tant que Rédempteur du monde (n° 679).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/968.htm",
+    "https://biblehub.com/interlinear/romans/14.htm",
+    "https://biblehub.com/interlinear/2_corinthians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "14:14",
+   "action": "reecrire",
+   "idee": "Jésus a déclaré purs tous les aliments : l’impureté vient du cœur.",
+   "apres": "Paul s’appuie sur l’enseignement de Jésus lui-même, qu’il sait “dans le Seigneur Jésus”. Dans l’Évangile de Marc, Jésus explique que ce qui entre dans l’homme ne le souille pas, et l’évangéliste conclut : “Ainsi il déclarait purs tous les aliments” (Marc 7:19). Le Catéchisme y voit Jésus révéler le sens de la Loi sur le pur et l’impur : ce qui souille l’homme sort de son cœur (n° 582).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM",
+    "Chérubin : Marc 7:19"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "14:15",
+   "action": "reecrire",
+   "idee": "Le frère pour qui le Christ est mort passe avant ma liberté : le scandale est une faute contre la charité.",
+   "apres": "Le frère que l’on blesse est celui “pour qui le Christ est mort” : son salut a coûté la vie du Christ, et la liberté du plus fort ne peut pas le mettre en danger. Le Catéchisme appelle scandale « l’attitude ou le comportement qui portent autrui à faire le mal » (n° 2284), et il le dit plus grave en raison de la faiblesse de ceux qui le subissent (n° 2285). La charité renonce à un droit plutôt que de faire tomber un frère.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "14:17",
+   "action": "reecrire",
+   "idee": "Le règne de Dieu est fait des biens que l’Esprit donne ; il est déjà là et s’accomplira au retour du Christ.",
+   "apres": "Ce qui fait le règne de Dieu, ce sont les biens que l’Esprit donne déjà au cœur des croyants, bien plus que les règles sur la nourriture. Le Catéchisme cite ce verset (n° 2819) quand il explique la demande du Notre Père sur la venue du Règne. Ce Règne vient « dès la sainte Cène et dans l’Eucharistie, il est au milieu de nous » (n° 2816), et il attend sa venue finale au retour du Christ (n° 2818).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA2.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "14:23",
+   "action": "reecrire",
+   "idee": "Agir contre sa conscience est un péché : il faut toujours suivre le jugement certain de sa conscience.",
+   "apres": "La “foi” dont parle Paul est ici la conviction d’agir bien devant Dieu. Celui qui fait une chose en pensant mal faire pèche, même si l’acte est permis en lui-même. Le Catéchisme l’enseigne : « L’être humain doit toujours obéir au jugement certain de sa conscience » (n° 1790). Quand la conscience doute, il faut d’abord chercher à l’éclairer avant d’agir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5W.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "15:3",
+   "action": "reecrire",
+   "idee": "Le Christ a pris sur lui les outrages faits à Dieu, sans se chercher lui-même : il est le modèle de ceux qui portent les faibles.",
+   "apres": "Paul cite le Psaume 69, où le juste souffre pour la cause de Dieu : “les insultes de ceux qui t’insultent retombent sur moi” (Psaumes 69:10). Les premiers chrétiens y ont entendu la voix du Christ, et ses disciples se rappellent la première moitié du même verset quand il chasse les vendeurs du Temple (Jean 2:17). Jésus a pris sur lui les outrages faits à Dieu, sans chercher à se plaire, et il devient le modèle des “forts” qui portent les faibles (Romains 15:1).",
+   "raison": "",
+   "sources": [
+    "Chérubin : Psaumes 69:10, Jean 2:17, Romains 15:1",
+    "https://biblehub.com/interlinear/romans/15.htm"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "15:4",
+   "action": "reecrire",
+   "idee": "Les Écritures d’Israël sont parole de Dieu pour l’Église, écrites pour préparer la venue du Christ.",
+   "apres": "Les Écritures d’Israël, que nous appelons Ancien Testament, ont été écrites “pour notre instruction”. L’Église les reçoit comme parole de Dieu. Leur raison d’être principale, dit le Catéchisme, était « de préparer l’avènement du Christ Sauveur du monde » (n° 122). Le concile Vatican II demande aux chrétiens de les recevoir « avec vénération », car elles contiennent « d’admirables trésors de prières » (Dei Verbum, n° 15).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "15:6",
+   "action": "reecrire",
+   "idee": "L’unité des croyants s’accomplit dans la louange commune, que la liturgie célèbre au nom de toute l’Église.",
+   "apres": "Paul attend de la concorde entre croyants un fruit précis : une louange commune au Père de Jésus Christ. La liturgie en est le lieu. Le concile Vatican II enseigne que « les actions liturgiques ne sont pas des actions privées, mais des célébrations de l’Église », qui est le sacrement de l’unité (Sacrosanctum Concilium, n° 26).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "15:9",
+   "action": "reecrire",
+   "idee": "Les nations sont appelées à se joindre à la louange d’Israël : c’est le mystère de l’Épiphanie.",
+   "apres": "Paul cite un chant de David : “C’est pourquoi je te louerai parmi les nations, Seigneur, et je chanterai ton nom” (Psaumes 18:50). Cette louange s’accomplit quand les peuples païens se joignent à celle d’Israël. La fête de l’Épiphanie la célèbre : elle est, dit le Catéchisme, « la manifestation de Jésus comme Messie d’Israël, Fils de Dieu et Sauveur du monde », et l’Évangile voit dans les mages « les prémices des nations » (n° 528).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "Chérubin : Psaumes 18:50"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "15:16",
+   "action": "reecrire",
+   "idee": "L’annonce de l’Évangile est un service sacré, qui fait des nations une offrande sanctifiée par l’Esprit.",
+   "apres": "Paul décrit sa mission avec les mots du culte. Il est “ministre”, en grec *leitourgos*, de la famille du mot « liturgie », et il exerce un “service sacré”, *hierourgeō*, littéralement « faire l’œuvre du Temple », comme le prêtre qui offre. L’offrande, ce sont les nations elles-mêmes, sanctifiées par l’Esprit. Le concile Vatican II cite ce verset pour les prêtres, que la grâce de Dieu fait « ministres du Christ Jésus parmi les nations » (Presbyterorum ordinis, n° 2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/15.htm",
+    "https://biblehub.com/greek/3011.htm",
+    "https://biblehub.com/greek/2418.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_presbyterorum-ordinis_fr.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "15:20",
+   "action": "supprimer",
+   "idee": "Annoncer l’Évangile là où le Christ n’est pas connu.",
+   "apres": "",
+   "raison": "Le verset dit la façon de faire propre à Paul ; la note donnait un enseignement général sur la mission, valable sous de nombreux versets. L’envoi en mission est porté par 10:15 et le sens de l’évangélisation par 15:16.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "15:27",
+   "action": "reecrire",
+   "idee": "Dans l’Église, biens spirituels et biens matériels circulent entre les membres : c’est la communion.",
+   "apres": "“Ont eu part” traduit le grec *koinōneō*, de la même famille que *koinōnia*, « communion ». Les nations ont reçu de Jérusalem l’Évangile, et elles lui rendent une aide matérielle : dans l’Église, les biens de l’esprit et ceux du corps passent d’un membre à l’autre. Le Catéchisme le dit de la communion des saints : « Le moindre de nos actes fait dans la charité retentit au profit de tous » (n° 953).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/15.htm",
+    "https://biblehub.com/greek/2841.htm",
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "15:30",
+   "action": "reecrire",
+   "idee": "L’intercession mutuelle unit l’apôtre et la communauté dans un même combat de prière.",
+   "apres": "“Combattre avec moi” traduit le grec *synagōnizomai*, « lutter ensemble ». L’apôtre demande la prière de ceux qu’il évangélise. Le Catéchisme décrit cette intercession des premières communautés : Paul les fait participer à son ministère de l’Évangile, et il intercède aussi pour elles (n° 2636). Dans l’Église, chacun porte les autres devant Dieu et se laisse porter par eux.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4865.htm",
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "16:1",
+   "action": "supprimer",
+   "idee": "Phœbé, servante de l’Église de Cenchrées.",
+   "apres": "",
+   "raison": "Verset de recommandation : la note était historique (rôle de Phœbé, porteuse probable de la lettre, mémoire au Martyrologe) et ne portait pas de point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "16:5",
+   "action": "reecrire",
+   "idee": "La famille croyante est une Église domestique.",
+   "apres": "“L’Église qui se réunit dans leur maison” traduit le grec *kat’ oikon ekklēsia* : les chrétiens se rassemblent chez Prisca et Aquilas, comme ils le faisaient déjà en Asie (1 Corinthiens 16:19). Le Catéchisme le rappelle : « Ces familles devenues croyantes étaient des îlots de vie chrétienne dans un monde incroyant » (n° 1655). Le concile Vatican II appelle encore la famille, d’une vieille expression, « Ecclesia domestica », l’Église domestique (n° 1656).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/16.htm",
+    "https://www.vatican.va/archive/FRA0013/__P50.HTM",
+    "Chérubin : 1 Corinthiens 16:19"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "16:7",
+   "action": "supprimer",
+   "idee": "Andronicus et Junia, éminents parmi les apôtres.",
+   "apres": "",
+   "raison": "Liste de salutations ; la note dérivait vers un enseignement général sur l’apostolat et la mission des baptisés, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "romains",
+   "ref": "16:16",
+   "action": "reecrire",
+   "idee": "Le baiser de paix, geste liturgique dès les origines, dit la réconciliation avant la communion au Christ.",
+   "apres": "Le “saint baiser” est déjà un geste de la liturgie. Au IIe siècle, saint Justin décrit l’Eucharistie des chrétiens : une fois les prières finies, ils se saluent d’un baiser, puis on apporte à celui qui préside le pain et une coupe de vin mêlé d’eau (Première Apologie, 65). La messe garde ce geste dans le rite de la paix, avant la communion : on se réconcilie avec ses frères avant de recevoir le Christ, comme Jésus le demande (Matthieu 5:23-24).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0126.htm",
+    "Chérubin : Matthieu 5:23-24"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "16:17",
+   "action": "reecrire",
+   "idee": "L’unité de l’Église repose sur la foi reçue des apôtres ; ceux qui s’en écartent pour diviser la blessent.",
+   "apres": "Paul met en garde contre ceux qui créent des “divisions”, en grec *dichostasiai*, « le fait de se tenir à part », contre “l’enseignement” reçu, la *didachē*. L’unité de l’Église tient à la foi transmise par les apôtres : le Catéchisme compte parmi ses liens visibles « la profession d’une seule foi reçue des apôtres » (n° 815).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/16.htm",
+    "https://biblehub.com/greek/1370.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "16:19",
+   "action": "reecrire",
+   "idee": "La prudence chrétienne unit la lucidité sur le bien à un cœur sans mélange avec le mal.",
+   "apres": "Paul fait écho à la parole de Jésus : “Soyez donc prudents comme les serpents et candides comme les colombes” (Matthieu 10:16). “Innocents” traduit le grec *akeraios*, « sans mélange », le mot que Jésus emploie pour les colombes. Le chrétien garde un cœur sans mélange avec le mal et un regard lucide sur le bien à faire. C’est la prudence, « la vertu qui dispose la raison pratique à discerner en toute circonstance notre véritable bien » (Catéchisme, n° 1806).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/185.htm",
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "16:20",
+   "action": "reecrire",
+   "idee": "La promesse de Genèse 3:15 s’accomplit : le Christ a vaincu Satan, et ses fidèles partagent sa victoire.",
+   "apres": "“Écrasera bientôt Satan sous vos pieds” rappelle la première promesse de la Bible, adressée au serpent après la chute : “il t’écrasera la tête” (Genèse 3:15). L’Église appelle ce passage le Protévangile, la première annonce du Messie rédempteur (Catéchisme, n° 410). Paul en voit l’accomplissement : le Christ a vaincu l’adversaire, et le Dieu de paix donne à ses fidèles de partager cette victoire.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/16.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "Chérubin : Genèse 3:15"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "16:22",
+   "action": "reecrire",
+   "idee": "L’Écriture a été écrite par des hommes, vrais auteurs, dont Dieu s’est servi : c’est l’inspiration.",
+   "apres": "Tertius tient la plume : Paul dicte, et son secrétaire glisse ici son propre salut. Dieu a fait écrire l’Écriture ainsi, par des hommes. Le concile Vatican II l’enseigne : Dieu a choisi des hommes et s’est servi d’eux « dans le plein usage de leurs facultés et de leurs moyens », pour qu’ils mettent par écrit, « en vrais auteurs », tout ce qui était conforme à son désir, « et cela seulement » (Dei Verbum, n° 11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "16:25",
+   "action": "reecrire",
+   "idee": "Le mystère du dessein de Dieu, longtemps caché, est révélé en Jésus Christ.",
+   "apres": "Le “mystère”, en grec *mystērion*, est le dessein de Dieu longtemps caché, “gardé dans le silence depuis des temps éternels”, et maintenant dévoilé en Jésus Christ. Paul en parle aussi aux Colossiens : “le mystère tenu caché depuis les siècles et les générations, mais maintenant manifesté à ses saints” (Colossiens 1:26). Le concile Vatican II ouvre par là son enseignement sur la Révélation : « Il a plu à Dieu dans sa bonté et sa sagesse de se révéler en personne et de faire connaître le mystère de sa volonté » (Dei Verbum, n° 2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/romans/16.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "romains",
+   "ref": "16:26",
+   "action": "supprimer",
+   "idee": "Le mystère porté à toutes les nations par les écrits des prophètes.",
+   "apres": "",
+   "raison": "L’« obéissance de la foi » a déjà sa note sous Romains 1:5 (même expression, avec Dei Verbum, n° 5), et la place des Écritures d’Israël est portée par 15:4 ; la révélation du mystère est portée par 16:25.",
+   "sources": []
+  }
+ ]
+}

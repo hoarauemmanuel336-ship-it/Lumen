@@ -1,0 +1,1248 @@
+{
+ "unite": 25,
+ "decisions": [
+  {
+   "livre": "jeremie",
+   "ref": "36:4",
+   "action": "reecrire",
+   "idee": "L’Écriture est parole de Dieu écrite par des hommes, qui en sont de vrais auteurs.",
+   "apres": "Le Seigneur parle à Jérémie, Jérémie dicte, Baruch écrit : le rouleau contient “toutes les paroles que le Seigneur lui avait dites”. L’Église reconnaît ce chemin dans toute l’Écriture. Dieu en est l’auteur, et il a choisi des hommes qui ont écrit, « en vrais auteurs, tout ce qui était conforme à son désir, et cela seulement » (Catéchisme, n° 106). La parole passe par une voix et par une main humaines, et elle reste celle de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PQ.HTM (Catéchisme, n° 106)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 106, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "36:23",
+   "action": "reecrire",
+   "idee": "La parole qui avertit est une offre de pardon : la détruire, c’est refuser la miséricorde.",
+   "apres": "Dieu avait fait écrire ce rouleau pour que Juda revienne de sa mauvaise voie : “alors je pardonnerai sa faute et son péché” (Jérémie 36:3). Le roi jette donc au feu une offre de pardon. Son père Josias, en entendant le livre de la Loi, avait déchiré ses vêtements (2 Rois 22:11). Joïaqim et ses serviteurs entendent la même parole sans déchirer les leurs (Jérémie 36:24), et le roi découpe le rouleau. Refuser la parole qui avertit, c’est refuser la miséricorde qu’elle apporte.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jérémie 36:3, 36:24, 45:1 (Joïaqim fils de Josias) ; 2 Rois 22:11"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Corrigée : la note finissait sur un détail du récit (le rouleau découpé) ; elle se termine maintenant sur le point de foi, le refus de la miséricorde offerte. Citations de Jérémie 36:3 et des faits de 36:24 et 2 Rois 22:11 contrôlées dans la Chérubin."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "37:17",
+   "action": "reecrire",
+   "idee": "La foi est obéissance : entendre la parole de Dieu sans s’y soumettre, c’est l’écouter sans croire.",
+   "apres": "Sédécias veut savoir ce que Dieu dit, et il le demande en secret. Il ne fera rien de la réponse : il a peur de ses chefs, devant qui il “ne peut rien” (Jérémie 38:5), et des Judéens passés à l’ennemi (Jérémie 38:19). Le Catéchisme dit ce qui lui manque : « Obéir (*ob-audire*) dans la foi, c’est se soumettre librement à la parole écoutée » (n° 144). Le roi a écouté la parole, et il ne s’y est pas soumis.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PW.HTM (Catéchisme, n° 144)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 144, vérifié mot pour mot sur vatican.va (début de la phrase, cité sans la suite)."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "38:6",
+   "action": "reecrire",
+   "idee": "La parole de Dieu oblige à choisir, et celui qui la porte en paie le prix, comme le Christ l’annonce.",
+   "apres": "Les chefs veulent la mort de Jérémie parce que sa parole “décourage les hommes de guerre” (Jérémie 38:4). L’Église lit ce récit au 20e dimanche du temps ordinaire de l’année C, avec la parole de Jésus : “Pensez-vous que je sois venu mettre la paix sur la terre ? Non, je vous le dis, mais bien la division” (Luc 12:51). La parole de Dieu oblige à choisir, et celui qui la porte en paie le prix, de la citerne de Jérémie jusqu’à la croix.",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2025-08-17/romain/messe (20e dimanche C : Jérémie 38:4-6.8-10 ; Luc 12:49-53)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Lecture du 20e dimanche C (Jérémie 38:4-6.8-10 ; Luc 12:49-53) vérifiée sur aelf.org."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "38:12",
+   "action": "supprimer",
+   "idee": "Le geste d’Ébed-Mélek envers le prophète.",
+   "apres": "",
+   "raison": "Le geste d’Ébed-Mélek est repris, avec ce que Dieu en dit, par la note de Jérémie 39:18 : une seule note suffit pour ce personnage, et la note actuelle plaquait les œuvres de miséricorde sans idée de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "39:18",
+   "action": "reecrire",
+   "idee": "Dieu récompense la foi qui a poussé un étranger à sauver son prophète.",
+   "apres": "Ébed-Mélek, un Éthiopien, eunuque du palais (Jérémie 38:7), a obtenu du roi la grâce de Jérémie et l’a tiré de la citerne. Dieu nomme la source de ce geste : “parce que tu as mis ta confiance en moi”. La foi de cet étranger est devenue un acte de courage, et elle lui vaut la vie sauve. Jésus fera la même promesse : “Qui accueille un prophète parce qu’il est prophète recevra une récompense de prophète” (Matthieu 10:41).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jérémie 38:7-13 ; Matthieu 10:41"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "40:6",
+   "action": "supprimer",
+   "idee": "Le choix de Jérémie de rester dans le pays.",
+   "apres": "",
+   "raison": "Le verset raconte un déplacement de Jérémie sans point de foi qui lui soit propre ; la note actuelle y plaquait l’amour de préférence pour les pauvres, qui ne vient d’aucun mot du verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "42:20",
+   "action": "reecrire",
+   "idee": "Demander à Dieu sa volonté n’a de sens que si l’on est prêt à la faire.",
+   "apres": "Ils avaient promis : “Que ce soit agréable ou non, nous obéirons à la voix du Seigneur notre Dieu” (Jérémie 42:6). La réponse leur déplaît, et ils accusent Jérémie : “Tu mens !” (Jérémie 43:2). Leur décision était prise avant leur prière. Le Notre Père apprend à demander autrement : “que ta volonté soit faite” (Matthieu 6:10). Chercher la volonté de Dieu, c’est accepter d’avance une réponse qu’on n’attendait pas.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jérémie 42:6, 43:2 ; Matthieu 6:10"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "43:7",
+   "action": "reecrire",
+   "idee": "Désobéir à Dieu, c’est refaire à l’envers le chemin de la libération et retourner en servitude.",
+   "apres": "Le peuple reprend la route de l’Égypte, que Dieu avait fermée : “Vous ne reprendrez plus jamais ce chemin” (Deutéronome 17:16). Parmi les malédictions de l’Alliance, Moïse avait même annoncé ce retour : “le Seigneur te ramènera en Égypte” (Deutéronome 28:68). En désobéissant, Israël refait à l’envers le chemin de sa libération. Jésus dit où mène ce chemin : “quiconque commet le péché est esclave du péché” (Jean 8:34).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Deutéronome 17:16, 28:68 ; Jean 8:34"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "44:17",
+   "action": "reecrire",
+   "idee": "Marie, que l’Église appelle Reine, est vénérée comme une créature élevée par Dieu ; l’adoration va à Dieu seul.",
+   "apres": "La « reine du ciel » est ici une déesse, honorée par des gâteaux “à son image” (Jérémie 44:19). L’Église donne pourtant à Marie le titre de reine : elle a été « exaltée par le Seigneur comme la Reine de l’univers » (Catéchisme, n° 966). Elle reste une créature, et le culte qu’on lui rend « n’en est pas moins essentiellement différent du culte d’adoration qui est rendu au Verbe incarné ainsi qu’au Père et à l’Esprit Saint » (n° 971).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P26.HTM (Catéchisme, n° 966 et 971)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 966 et 971, vérifiés mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "45:5",
+   "action": "reecrire",
+   "idee": "Dieu ne promet pas la grandeur à celui qui sert sa parole, mais la vie, et l’humilité suffit devant lui.",
+   "apres": "Baruch, le secrétaire qui écrit sous la dictée de Jérémie, se plaint : “je m’épuise à gémir et ne trouve pas de repos” (Jérémie 45:3). Dieu ne lui promet ni succès ni renom. Au milieu de la ruine, il lui garde la vie, et ce sera tout son butin. Paul donne la même consigne aux chrétiens : “ne visez pas ce qui est trop haut, mais laissez-vous attirer par ce qui est humble” (Romains 12:16). Servir sans gloire la parole d’un autre suffit devant Dieu.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jérémie 45:1-3 ; Romains 12:16"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "47:6",
+   "action": "supprimer",
+   "idee": "Le cri du prophète devant l’épée.",
+   "apres": "",
+   "raison": "Le verset est un cri au milieu de l’oracle contre les Philistins, et le verset suivant répond que l’épée ne peut se reposer puisque Dieu l’a envoyée ; la note actuelle y plaquait une prière pour la paix et un enseignement général sur la guerre, sans idée de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "48:47",
+   "action": "reecrire",
+   "idee": "La miséricorde de Dieu s’étend jusqu’aux nations ennemies de son peuple.",
+   "apres": "Dieu avait promis à son peuple : “je changerai le sort de mon peuple” (Jérémie 30:3). Jérémie étend ici la même promesse à Moab, puis aux fils d’Ammon (Jérémie 49:6) et à Élam (Jérémie 49:39), des peuples ennemis d’Israël. Le jugement n’a pas le dernier mot sur eux. Au jour de la Pentecôte, des “Élamites” sont parmi ceux qui entendent les apôtres annoncer “les merveilles de Dieu” (Actes 2:9-11) : la promesse commence à s’accomplir.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jérémie 30:3, 49:6, 49:39 ; Actes 2:9-11"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "49:11",
+   "action": "reecrire",
+   "idee": "Dieu se fait le père des orphelins et le défenseur des veuves, même chez le peuple ennemi.",
+   "apres": "L’oracle contre Édom annonce la ruine, puis s’arrête sur les plus faibles : Dieu prend lui-même en charge les orphelins et les veuves d’un peuple ennemi. Le psaume le nomme ainsi : “Père des orphelins, défenseur des veuves, tel est Dieu dans sa sainte demeure” (Psaumes 68:6). Sa justice frappe l’orgueil d’Édom, et sa tendresse garde ceux qui n’ont plus personne.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Psaumes 68:6"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "50:6",
+   "action": "reecrire",
+   "idee": "Jésus est envoyé aux brebis perdues : Dieu vient lui-même chercher le troupeau égaré par ses bergers.",
+   "apres": "Le troupeau s’est perdu parce que ses bergers l’ont égaré. Jésus reprend l’expression pour dire sa mission : “Je n’ai été envoyé qu’aux brebis perdues de la maison d’Israël” (Matthieu 15:24), et il envoie les Douze vers le même troupeau (Matthieu 10:6). Là où les bergers ont dispersé, Dieu vient lui-même chercher les siens, comme le berger de la parabole qui part “chercher celle qui est perdue, jusqu’à ce qu’il la retrouve” (Luc 15:4).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Matthieu 10:6, 15:24 ; Luc 15:4"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "50:20",
+   "action": "reecrire",
+   "idee": "Le pardon de Dieu ôte la faute jusqu’à la trace, et le baptême donne ce pardon entier.",
+   "apres": "On cherchera la faute, et elle n’existera plus : le pardon de Dieu ôte le péché jusqu’à la trace. Michée le dit avec une image : “Tu jetteras au fond de la mer tous leurs péchés” (Michée 7:19). L’Église reconnaît ce pardon entier dans le baptême : « Par le Baptême, tous les péchés sont remis, le péché originel et tous les péchés personnels ainsi que toutes les peines du péché » (Catéchisme, n° 1263).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (Catéchisme, n° 1263)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Michée 7:19"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 1263, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "50:34",
+   "action": "reecrire",
+   "idee": "Dieu se fait le proche parent qui rachète son peuple et défend sa cause.",
+   "apres": "“Rédempteur” traduit l’hébreu *go’el* : dans la Loi, c’est le plus proche parent, qui rachète le bien vendu par son frère pauvre (Lévitique 25:25) ou le rachète lui-même de l’esclavage (Lévitique 25:48). Les déportés sont retenus de force (Jérémie 50:33). Dieu se fait leur parent pour les racheter et plaider leur cause. En Jésus, il devient vraiment notre proche : les hommes ayant en commun “le sang et la chair”, il y a pris part lui aussi (Hébreux 2:14).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/1350.htm (ga’al / go’el : racheter, agir en proche parent ; Jérémie 50:34)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lévitique 25:25, 25:48 ; Jérémie 50:33 ; Hébreux 2:14"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "51:8",
+   "action": "supprimer",
+   "idee": "La chute de Babylone, image de la fin des puissances opposées à Dieu.",
+   "apres": "",
+   "raison": "L’idée (la chute de Babylone, reprise par l’Apocalypse, image de la fin des puissances opposées à Dieu) est portée par la note d’Isaïe 21:9, qui annonce le même cri.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "51:45",
+   "action": "supprimer",
+   "idee": "L’appel à sortir de Babylone.",
+   "apres": "",
+   "raison": "L’Apocalypse cite ce verset (Apocalypse 18:4), et la note de ce verset porte déjà l’idée du chrétien qui vit dans le monde sans prendre part à son péché.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "52:13",
+   "action": "supprimer",
+   "idee": "L’incendie du Temple et le sanctuaire du corps du Christ.",
+   "apres": "",
+   "raison": "L’idée (le Temple détruit, Jésus sanctuaire de son corps, demeure définitive de Dieu ; Catéchisme, n° 583-586) est portée par la note de Jean 2:19. La note de 2 Rois 25:9, verset identique, a elle aussi été supprimée (unité 10) au profit de Jean 2:19.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Suppression maintenue, mais la raison est corrigée : la note de 2 Rois 25:9 qu’elle invoquait a été supprimée en unité 10 ; l’idée reste portée par Jean 2:19."
+  },
+  {
+   "livre": "jeremie",
+   "ref": "52:31",
+   "action": "reecrire",
+   "idee": "La promesse faite à David survit à l’exil et conduit jusqu’au Christ.",
+   "apres": "Le livre de Jérémie, rempli de ruines, se termine sur ce geste : le roi Joachin, descendant de David, sort de prison et mange désormais à la table du roi de Babylone (Jérémie 52:33). La dynastie n’a plus de trône, mais elle a encore un héritier. Dieu avait promis à David : “ton trône sera affermi pour toujours” (2 Samuel 7:16). Matthieu compte ce roi, sous le nom de Jékonias, parmi les ancêtres de Jésus (Matthieu 1:11-12).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jérémie 52:33 ; 2 Samuel 7:16 ; Matthieu 1:11-12"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Les Lamentations, chantées par l’Église pendant la Semaine sainte, deviennent un appel à revenir à Dieu.",
+   "apres": "Ce chant de deuil sur Jérusalem détruite, l’Église l’a chanté pendant des siècles à l’office des Ténèbres, la prière de nuit des trois derniers jours de la Semaine sainte. Chaque leçon tirée de ce livre s’y achevait par un appel adapté du prophète Osée : *Jerusalem, convertere ad Dominum Deum tuum*, « Jérusalem, reviens au Seigneur ton Dieu » (Osée 14:2). Le deuil devient une invitation : celui qui pleure ses ruines est appelé à revenir à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.divinumofficium.com/www/horas/English/Tempora/Quad6-6.txt (Samedi saint, matines : leçons des Lamentations, chacune close par « Jerusalem, Jerusalem, return unto the Lord thy God »)",
+    "https://www.newadvent.org/cathen/14506a.htm (Ténèbres : matines et laudes des trois derniers jours de la Semaine sainte)",
+    "https://catholicism.org/the-lamentations-of-jeremias-art-and-music.html (texte latin « Jerusalem convertere ad Dominum Deum tuum »)",
+    "Bible Chérubin du site (contenu/bible.json) : Osée 14:2"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Corrigée légèrement : « les matines » (terme non expliqué au novice) devient « la prière de nuit des trois derniers jours de la Semaine sainte ». *Jerusalem convertere* confirmé sur une source liturgique : le bréviaire romain (divinumofficium.com, office du Samedi saint) termine chaque leçon tirée des Lamentations par « Jerusalem, Jerusalem, return unto the Lord thy God » ; texte latin donné par catholicism.org."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Jésus refuse de mesurer la faute au malheur subi, et il fait de tout malheur un appel à la conversion.",
+   "apres": "Le poète lie la ruine de Jérusalem à ses “révoltes sans nombre” : c’est le regard des prophètes sur l’exil. Jésus refuse pourtant de mesurer la culpabilité au malheur subi. Les hommes tués par la chute d’une tour à Jérusalem n’étaient pas “plus coupables que tous les autres habitants de Jérusalem” (Luc 13:4). Il en tire un appel pour tous : “si vous ne vous convertissez pas, vous périrez tous pareillement” (Luc 13:5).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Luc 13:4-5"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "1:8",
+   "action": "supprimer",
+   "idee": "Le péché comme souillure.",
+   "apres": "",
+   "raison": "La note actuelle plaque une définition générale du péché, qui conviendrait sous des dizaines de versets ; l’idée du péché qui enchaîne est portée par la note de Lamentations 1:14, et l’aveu du péché par celle de Lamentations 5:7.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "L’Église entend dans ce cri de Jérusalem la voix du Christ dans sa Passion, qui souffre pour les fautes des autres.",
+   "apres": "En latin, *O vos omnes qui transitis per viam*, « Ô vous tous qui passez sur le chemin ». Ces mots forment un répons, le chant qui répond à une lecture, dans l’office des Ténèbres, la prière de nuit de la Semaine sainte. Chantés le Samedi saint, quand le Christ repose au tombeau, ils font entendre sa voix : le Crucifié appelle chaque passant à regarder sa douleur. Jérusalem souffrait de ses propres fautes ; le Christ souffre pour les fautes des autres.",
+   "raison": "",
+   "sources": [
+    "https://cantusdatabase.org/chant/380246 (répons « O vos omnes qui transitis per… », Sabbato Sancto, matines, position 2.2 ; verset « Attendite universi populi »)",
+    "https://www.divinumofficium.com/www/horas/English/Tempora/Quad6-6.txt (Samedi saint, matines : répons 5, « O all ye that pass by »)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Corrigée : la source Wikipédia est remplacée par deux sources liturgiques, qui confirment le fait (répons du Samedi saint, matines, deuxième répons du deuxième nocturne, soit le cinquième répons de l’office ; verset « Attendite universi populi »). L’office des Ténèbres est expliqué au novice, la phrase sur le répons est remise d’aplomb."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "Le péché devient pour le pécheur sa propre chaîne, que seul le Christ dénoue.",
+   "apres": "Le poète voit les fautes de Jérusalem s’entrelacer en un joug que la main de Dieu noue sur son cou : Dieu laisse le péché devenir sa propre chaîne. Les Proverbes le disaient déjà : “Le méchant sera pris par ses propres fautes, retenu dans les liens de son péché” (Proverbes 5:22). Ce lien, l’homme ne le défait pas seul. Paul annonce aux baptisés qu’il a été brisé : “C’est pour la liberté que le Christ nous a libérés” (Galates 5:1).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Proverbes 5:22 ; Galates 5:1"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Le consolateur que Jérusalem ne trouve pas, c’est Dieu lui-même.",
+   "apres": "Le refrain traverse tout le chapitre : personne ne console Jérusalem (Lamentations 1:2, 1:9, 1:17, 1:21). Ses amis l’ont trahie, et celui qui la consolerait est loin. Isaïe donne la réponse de Dieu : “C’est moi, c’est moi qui vous console” (Isaïe 51:12). Le consolateur qui manque à Sion sera Dieu lui-même, et Jésus en fait une béatitude : “Heureux ceux qui pleurent, car ils seront consolés !” (Matthieu 5:4).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 1:2, 1:9, 1:17, 1:21 ; Isaïe 51:12 ; Matthieu 5:4"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "1:18",
+   "action": "supprimer",
+   "idee": "L’aveu de la justice de Dieu.",
+   "apres": "",
+   "raison": "L’aveu collectif de la faute est porté par la note de Baruch 1:15 (« au Seigneur notre Dieu la justice »), et le passage de l’excuse à l’aveu par celle de Lamentations 5:7 ; la note actuelle reprenait aussi la définition de la contrition déjà citée sous Isaïe 57:15.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:5",
+   "action": "supprimer",
+   "idee": "Dieu « comme un ennemi ».",
+   "apres": "",
+   "raison": "L’idée (la colère de Dieu ne veut pas la perte de son peuple) est mieux portée par la note de Lamentations 3:33, où le texte lui-même dit que Dieu n’afflige pas de son cœur.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:6",
+   "action": "reecrire",
+   "idee": "Le jour du Seigneur fait vivre le peuple de Dieu : les martyrs d’Abitina n’ont pas pu vivre sans lui.",
+   "apres": "En perdant le Temple, Sion perd ses fêtes et son sabbat, et le poète compte cette perte parmi les plus lourdes. Pendant la persécution de Dioclétien, des chrétiens d’Abitina, en Afrique, ont bravé l’interdiction de se réunir. À leurs juges, ils ont répondu : « C’est sans crainte aucune que nous avons célébré la Cène du Seigneur, parce qu’on ne peut y renoncer ; c’est notre loi » (Jean-Paul II, Dies Domini, n° 46). Pour le chrétien, l’Eucharistie du dimanche est une nécessité de vie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/apost_letters/1998/documents/hf_jp-ii_apl_05071998_dies-domini.html (n° 46, « Le précepte dominical »)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Corrigée : la citation « Nous ne pouvons pas vivre sans la Cène du Seigneur » ne figure pas dans Dies Domini n° 46 ; elle est remplacée par la réponse des martyrs telle que la lettre la donne, mot pour mot (vérifiée sur vatican.va). La note finit maintenant sur le point de foi, que le pape tire de leur témoignage (le précepte dominical repose sur une nécessité intérieure)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:9",
+   "action": "supprimer",
+   "idee": "Le silence des prophètes.",
+   "apres": "",
+   "raison": "L’idée (Dieu a tout dit dans le Christ, plus de révélation publique nouvelle ; Catéchisme, n° 65-66) est portée par les notes d’Hébreux 1:1 et de 1 Maccabées 4:46.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:11",
+   "action": "supprimer",
+   "idee": "Les larmes du prophète devant les enfants mourants.",
+   "apres": "",
+   "raison": "La note actuelle pose la question générale du mal (Catéchisme, n° 309), qui conviendrait sous des dizaines de versets ; les larmes devant Jérusalem sont portées par la note de Luc 19:41.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:12",
+   "action": "supprimer",
+   "idee": "Les enfants qui réclament du pain.",
+   "apres": "",
+   "raison": "La note actuelle plaque les œuvres de miséricorde corporelles, sans idée de foi propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:13",
+   "action": "supprimer",
+   "idee": "Qui pourra guérir la blessure de Jérusalem ?",
+   "apres": "",
+   "raison": "L’idée (le Christ médecin, Catéchisme, n° 1421, et les sacrements de guérison) est déjà portée par la note de Jérémie 8:22, qui pose la même question.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Taire son péché à celui qui le commet, c’est le laisser se perdre : avertir est un devoir d’amour.",
+   "apres": "Les prophètes de Jérusalem ont annoncé des oracles vains et tu la faute du peuple. Le poète leur en fait porter le poids : s’ils avaient dévoilé ce péché, l’exil aurait pu être évité. Dieu le dit au prophète Ézéchiel, qui doit avertir le méchant : s’il se tait, “ce méchant mourra dans sa faute, mais c’est à toi que je demanderai compte de son sang” (Ézéchiel 3:18). Nommer le péché peut servir le salut d’un frère.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Ézéchiel 3:18"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:15",
+   "action": "reecrire",
+   "idee": "Les moqueries des passants devant Jérusalem en ruine annoncent celles du Calvaire.",
+   "apres": "Le geste des passants qui hochent la tête revient dans le psaume du juste persécuté : “ils ricanent, ils hochent la tête” (Psaumes 22:8). Matthieu le retrouve au pied de la croix : “Les passants l’injuriaient en hochant la tête” (Matthieu 27:39). La ville raillée dans sa ruine annonçait le Christ raillé sur la croix. Il prend sur lui l’humiliation de son peuple.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Psaumes 22:8 ; Matthieu 27:39"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "2:19",
+   "action": "reecrire",
+   "idee": "La prière répand tout le cœur devant Dieu, détresse comprise, et elle intercède pour les autres.",
+   "apres": "“Répands ton cœur comme de l’eau” : la prière vide le cœur devant Dieu sans rien retenir, même l’angoisse. Le psaume invite à la même confiance : “épanchez vos cœurs devant lui : Dieu est notre refuge” (Psaumes 62:9). Anne, qui priait en pleurant pour avoir un fils, disait : “j’épanchais mon âme devant le Seigneur” (1 Samuel 1:15). Ici le cœur se répand pour d’autres : les mains levées demandent la vie des petits enfants.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Psaumes 62:9 ; 1 Samuel 1:15"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:1",
+   "action": "supprimer",
+   "idee": "L’homme qui parle au chapitre 3.",
+   "apres": "",
+   "raison": "L’application des Lamentations à la Passion du Christ est portée par la note de Lamentations 1:12 (le répons des Ténèbres) ; la note actuelle ne s’appuie sur aucun mot propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:18",
+   "action": "supprimer",
+   "idee": "L’espérance perdue.",
+   "apres": "",
+   "raison": "Le passage du désespoir à l’espérance est porté par la note de Lamentations 3:21, où le texte bascule ; la note actuelle renvoyait à saint Jean de la Croix sans référence vérifiable.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:21",
+   "action": "reecrire",
+   "idee": "L’espérance renaît du souvenir de ce que Dieu est, et elle s’appuie sur sa grâce.",
+   "apres": "Le poète vient de dire sa misère et son âme qui “défaille” (Lamentations 3:20). Le chant bascule sur un acte de mémoire : il se rappelle qui est Dieu, et l’espérance revient. Rien n’a changé autour de lui ; le souvenir de l’amour fidèle de Dieu suffit à le relever (Lamentations 3:22). Le Catéchisme dit que l’espérance prend appui, « non sur nos forces, mais sur le secours de la grâce du Saint-Esprit » (n° 1817).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (Catéchisme, n° 1817)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 1817, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:22",
+   "action": "reecrire",
+   "idee": "La survie même du peuple atteste l’amour fidèle de Dieu, une tendresse de mère que la faute n’épuise pas.",
+   "apres": "Au fond de la ruine, le poète découvre que le peuple a survécu, et il en dit la cause : l’amour fidèle de Dieu, en hébreu *ḥesed*, la bonté qui reste loyale à l’Alliance. Il ajoute “ses tendresses”, en hébreu *raḥamim*, un mot apparenté à *reḥem*, « le sein maternel ». Dieu aime son peuple comme une mère aime l’enfant qu’elle a porté. La faute de l’enfant n’a pas épuisé cet amour.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/7356.htm (raḥamim, apparenté à reḥem, le sein maternel ; Lamentations 3:22)",
+    "biblehub.com, Strong 2617 (ḥesed : bonté, amour fidèle de l’Alliance)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Note bien en place : *ḥesed* et *raḥamim* (de la même racine que *reḥem*, « sein maternel ») vérifiés sur biblehub (Strong 7356, Lamentations 3:22 cité). Idée distincte de 3:21 et 3:23."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:23",
+   "action": "reecrire",
+   "idee": "La miséricorde de Dieu se renouvelle chaque matin, et l’Église l’accueille par la prière du matin.",
+   "apres": "La tendresse de Dieu se donne au jour le jour, comme la manne que les Hébreux ramassaient “chaque matin” au désert (Exode 16:21). Le psaume joint les deux mots de ce verset, l’amour et la fidélité, et fixe l’heure de la louange : “proclamer le matin ton amour, et ta fidélité au long des nuits” (Psaumes 92:3). L’Église ouvre ainsi chaque journée par les laudes, la prière du matin, pour accueillir ce don neuf.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Exode 16:21 ; Psaumes 92:3"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Note bien en place, idée propre (le renouvellement quotidien, les laudes) ; citations d’Exode 16:21 et Psaumes 92:3 contrôlées."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:24",
+   "action": "reecrire",
+   "idee": "Quand tout héritage est perdu, Dieu lui-même reste la part du croyant, et l’espérance repose sur lui.",
+   "apres": "Le peuple a perdu sa terre : “Notre héritage est passé à des étrangers” (Lamentations 5:2). Il lui reste une part que personne ne peut lui prendre : Dieu lui-même. Dieu l’avait dit aux prêtres, qui ne reçurent pas de terre en Israël : “c’est moi qui suis ta part et ton héritage” (Nombres 18:20). Celui qui a tout perdu peut le dire à son tour, et son espérance repose sur ce bien qui ne passe pas.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 5:2 ; Nombres 18:20"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:26",
+   "action": "reecrire",
+   "idee": "L’espérance attend en silence le salut, dans la confiance.",
+   "apres": "Les mots “en silence” traduisent l’hébreu *doumam*, « silencieusement ». Ce silence est celui de la confiance, qui laisse à Dieu l’heure de son salut. Le psaume dit la même attente avec le mot *doumiyya*, « silence », « attente paisible » : “En Dieu seul, mon âme trouve le repos ; de lui vient mon salut” (Psaumes 62:2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/lamentations/3-26.htm (doumam, Strong 1748 : en silence)",
+    "https://biblehub.com/hebrew/1747.htm (doumiyya : silence, attente paisible ; Psaumes 62:2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Psaumes 62:2"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. *doumam* (Strong 1748) vérifié sur l’interlinéaire de biblehub."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:27",
+   "action": "reecrire",
+   "idee": "La discipline de Dieu, reçue tôt et portée avec patience, porte du fruit.",
+   "apres": "Le joug est ici la discipline qui forme l’homme, reçue tôt et portée avec patience. C’est un homme éprouvé qui dit qu’il est “bon” de le porter. La lettre aux Hébreux le reprend : “Sur le moment, toute discipline paraît un sujet de tristesse, non de joie ; mais plus tard, à ceux qu’elle a exercés, elle rapporte un fruit de paix et de justice” (Hébreux 12:11).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Hébreux 12:11"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:30",
+   "action": "reecrire",
+   "idee": "Renoncer à rendre le coup en remettant sa cause à Dieu : Jésus enseigne et vit cette patience.",
+   "apres": "Tendre la joue, se laisser insulter sans rendre le mal : le poète décrit celui qui remet sa cause à Dieu, car “le Seigneur ne rejette pas pour toujours” (Lamentations 3:31). Jésus fait de ce geste une règle pour ses disciples : “si quelqu’un te gifle sur la joue droite, tends-lui encore l’autre” (Matthieu 5:39). Il l’a vécu lui-même, quand on l’a giflé pendant sa Passion (Matthieu 26:67).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 3:31 ; Matthieu 5:39, 26:67"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:32",
+   "action": "supprimer",
+   "idee": "La compassion après l’affliction.",
+   "apres": "",
+   "raison": "Le verset forme une seule pensée avec Lamentations 3:33, dont la note le cite ; la note actuelle reprenait les peines temporelles, déjà portées par la note d’Hébreux 12:6.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:33",
+   "action": "reecrire",
+   "idee": "Dieu n’afflige pas « de son cœur » : l’épreuve n’est jamais ce qu’il désire, et sa miséricorde l’emporte.",
+   "apres": "L’hébreu dit que Dieu n’afflige pas *millibbo*, « de son cœur ». L’épreuve peut passer par sa main, et elle ne vient pas de ce qu’il désire. Le verset précédent dit ce qui vient de son cœur : “S’il afflige, il a compassion, tant est grand son amour fidèle” (Lamentations 3:32). Dieu permet la peine pour ramener son peuple, et son cœur reste du côté de la miséricorde.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/lamentations/3-33.htm (millibbo : de son cœur)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 3:32"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. *millibbo*, « de son cœur », vérifié sur l’interlinéaire de biblehub."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:36",
+   "action": "supprimer",
+   "idee": "Dieu voit l’injustice faite au procès.",
+   "apres": "",
+   "raison": "La note actuelle reprend les péchés qui crient vers le ciel (Catéchisme, n° 1867), idée générale déjà portée par plusieurs notes (Proverbes 22:22, Job 24:12, 2 Rois 21:16).",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:38",
+   "action": "reecrire",
+   "idee": "Dieu permet le malheur et en reste le maître, sans être jamais la cause du péché.",
+   "apres": "Le poète parle des malheurs qui frappent Jérusalem, et il les voit passer par la main de Dieu, maître de l’histoire. Le péché, il le renvoie à l’homme dans le verset suivant : “Que chacun se plaigne plutôt de ses péchés” (Lamentations 3:39). L’Église garde cette distinction : Dieu permet le mal et sait en tirer le bien, mais il « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral » (Catéchisme, n° 311).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (Catéchisme, n° 311)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 3:39"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 311, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:40",
+   "action": "reecrire",
+   "idee": "L’examen de conscience sert le retour vers Dieu, et le peuple le fait ensemble.",
+   "apres": "Le verset va de l’examen au retour : on scrute sa conduite pour revenir au Seigneur, et l’examen n’a pas d’autre but. Le poète dit “nous” : tout le peuple se met en route. L’Église demande de préparer le sacrement de la réconciliation par « un examen de conscience fait à la lumière de la Parole de Dieu » (Catéchisme, n° 1454). La Parole éclaire la conduite, et le pardon de Dieu attend au bout du chemin.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM (Catéchisme, n° 1454)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Corrigée : « les deux verbes du verset » était inexact (le verset en compte trois : examiner, scruter, revenir). Citation du Catéchisme, n° 1454, vérifiée mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:41",
+   "action": "reecrire",
+   "idee": "Élever le cœur vers Dieu : la messe reprend cet appel avant la prière eucharistique.",
+   "apres": "Le geste du corps et celui du cœur vont ensemble : on lève les mains, et le cœur monte avec elles vers Dieu. La messe garde cet appel au seuil de la prière eucharistique. Le prêtre dit « Élevons notre cœur », et l’assemblée répond « Nous le tournons vers le Seigneur ». En latin, *Sursum corda*, « Haut les cœurs ». Avant de rendre grâce, toute l’assemblée fait ce que demandait le poète.",
+   "raison": "",
+   "sources": [
+    "https://media.cathocambrai.com/1048857.pdf (dialogue de la préface, traduction française du Missel romain)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Dialogue de la préface vérifié sur la traduction française du Missel (cathocambrai)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:55",
+   "action": "supprimer",
+   "idee": "La prière du fond de la fosse.",
+   "apres": "",
+   "raison": "Le verset est repris dans la note de Lamentations 3:57, qui dit la réponse de Dieu à cette prière ; la prière « des profondeurs » est portée par la note de Psaumes 130:1.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:57",
+   "action": "reecrire",
+   "idee": "Dieu répond à celui qui crie du fond de la détresse : il s’approche et il parle.",
+   "apres": "Du fond de la fosse, celui qui prie a crié (Lamentations 3:55), et Dieu a répondu de deux façons : il s’est approché, et il a parlé. Sa parole est celle qu’il adresse dans l’Écriture à ceux vers qui il vient, celle de l’ange à Marie : “Ne crains pas, Marie” (Luc 1:30). Jacques en fait une promesse pour tous : “Approchez-vous de Dieu, et il s’approchera de vous” (Jacques 4:8).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 3:55 ; Luc 1:30 ; Jacques 4:8"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:58",
+   "action": "supprimer",
+   "idee": "Dieu rachète la vie de celui qui prie.",
+   "apres": "",
+   "raison": "Le verset associe les mêmes mots que Jérémie 50:34 (prendre la cause, racheter : en hébreu *ga’al*), dont la note porte l’idée du Dieu proche parent qui rachète.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "3:64",
+   "action": "reecrire",
+   "idee": "La victime remet à Dieu sa cause et son cri de justice, et le Christ y ajoute le pardon.",
+   "apres": "Le poète laisse à Dieu le soin de juger, et sa prière remet la cause entre les mains de celui qui voit tout. Les martyrs de l’Apocalypse crient de même vers Dieu : “Jusqu’à quand, Maître saint et véritable, tarderas-tu à faire justice et à venger notre sang” (Apocalypse 6:10). Le cri de la victime a sa place dans la prière, et le Christ en croix y ajoute le pardon : “Père, pardonne-leur” (Luc 23:34).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Apocalypse 6:10 ; Luc 23:34"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "La dignité de l’homme vient de Dieu et ne se perd pas avec la fortune.",
+   "apres": "Les fils de Sion valaient leur poids d’or, et les voilà comptés pour des pots de terre, qu’on jette quand ils sont brisés. Le regard des hommes change avec la fortune, et celui de Dieu demeure. L’Église l’enseigne : « La dignité de la personne humaine s’enracine dans sa création à l’image et à la ressemblance de Dieu » (Catéchisme, n° 1700). L’homme humilié garde aux yeux de son Créateur toute sa valeur.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P59.HTM (Catéchisme, n° 1700)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 1700, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "La faute pèse d’autant plus lourd que Dieu a donné plus de lumière.",
+   "apres": "Sodome n’avait reçu ni la Loi ni les prophètes ; Jérusalem avait tout reçu, et sa faute pèse plus lourd. Jésus emploie la même comparaison pour les villes où il a fait ses miracles : “au jour du jugement, le pays de Sodome sera traité avec moins de rigueur que toi” (Matthieu 11:24). Plus Dieu donne de lumière, plus il attend de fidélité.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Matthieu 11:23-24"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "4:13",
+   "action": "reecrire",
+   "idee": "Le péché atteint jusqu’aux ministres de Dieu, et l’Église, sainte, est toujours appelée à se purifier.",
+   "apres": "Le poète accuse ceux qui devaient garder la ville : ses prophètes et ses prêtres. Le péché atteint jusqu’aux ministres de Dieu. L’Église le sait d’elle-même : sainte par le Christ, elle « renferme des pécheurs dans son propre sein », et elle « est donc à la fois sainte et appelée à se purifier ». Elle poursuit pour cela « constamment son effort de pénitence et de renouvellement » (Catéchisme, n° 827).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (Catéchisme, n° 827)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 827, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "4:20",
+   "action": "reecrire",
+   "idee": "Saint Irénée lit dans « l’oint du Seigneur » livré la Passion du Christ.",
+   "apres": "Le roi de Juda, pris par les Babyloniens, est appelé ici “l’oint du Seigneur”. Le mot “oint” traduit l’hébreu *mashiaḥ*, d’où vient « Messie », et le grec l’a traduit par « Christ » (Catéchisme, n° 436). Saint Irénée, au IIe siècle, lit ce verset du Christ : l’Écriture annonçait que lui, l’Esprit de Dieu, deviendrait un homme souffrant, et l’ombre sous laquelle on vit, dit-il, est son corps, tombé à terre par ses souffrances (Démonstration de la prédication apostolique, 71).",
+   "raison": "",
+   "sources": [
+    "https://www.earlychristianwritings.com/text/demonstrationapostolic.html (Irénée, Démonstration, 71)",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (Catéchisme, n° 436)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 436 (paraphrase fidèle de sa première phrase) et Irénée, Démonstration, 71 (Christ, Esprit de Dieu, devenu homme souffrant ; l’ombre est son corps, tombé à terre par ses souffrances) vérifiés à la source."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "4:22",
+   "action": "reecrire",
+   "idee": "Dieu fixe un terme au châtiment, et ce terme ouvre le temps du pardon.",
+   "apres": "Le mot traduit par “peine”, l’hébreu *‘awon*, désigne à la fois la faute et la peine qu’elle entraîne. Le poète annonce que cette peine est achevée : l’exil ne durera pas toujours. Isaïe ouvre son livre de la consolation sur la même nouvelle, qu’il faut crier à Jérusalem : “son service est accompli”, “sa faute est expiée” (Isaïe 40:2). Dieu fixe un terme au châtiment, et ce terme ouvre le temps du pardon.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/hebrew/5771.htm (‘awon : faute, culpabilité, peine de la faute ; Lamentations 4:22 au sens de peine)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Isaïe 40:2"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "Quand Dieu se souvient, il agit : la prière lui demande ce souvenir.",
+   "apres": "“Souviens-toi” : dans l’Écriture, quand Dieu se souvient, il agit. “Dieu se souvint de Noé”, et aussitôt il fit passer un souffle sur la terre, et les eaux se calmèrent (Genèse 8:1). Le peuple humilié demande ce souvenir-là. Au Calvaire, le larron fait la même prière : “Jésus, souviens-toi de moi quand tu viendras dans ton royaume” (Luc 23:42), et la réponse vient le jour même (Luc 23:43).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Genèse 8:1 ; Luc 23:42-43"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "Dans le Christ, les croyants ne sont plus orphelins : Dieu est leur Père.",
+   "apres": "Le peuple se dit “orphelins, sans père” : il a perdu son roi et sa terre, et il se croit oublié de Dieu (Lamentations 5:20). Jésus fait à ses disciples, la veille de sa mort, la promesse inverse : “Je ne vous laisserai pas orphelins : je viens vers vous” (Jean 14:18). Par lui, le baptisé reçoit Dieu pour Père, et aucun abandon ne lui retire ce lien.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 5:20 ; Jean 14:18"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "5:7",
+   "action": "reecrire",
+   "idee": "La conversion commence quand on cesse d’accuser les autres pour reconnaître sa propre faute.",
+   "apres": "Le peuple commence par charger ses pères : ils ont péché, et c’est nous qui payons. Neuf versets plus loin, le ton change : “Malheur à nous, car nous avons péché !” (Lamentations 5:16). La prière a fait son chemin, de l’excuse à l’aveu. La solidarité dans le malheur est réelle, et la conversion commence pourtant quand chacun reconnaît devant Dieu sa propre faute.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 5:16"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "5:16",
+   "action": "supprimer",
+   "idee": "L’aveu du péché.",
+   "apres": "",
+   "raison": "Le verset est repris dans la note de Lamentations 5:7, qui montre le passage de l’excuse (5:7) à l’aveu (5:16) ; la note actuelle plaquait l’acte pénitentiel de la messe, déjà porté par la note de Luc 18:13.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "5:19",
+   "action": "reecrire",
+   "idee": "Le trône de Dieu demeure quand son Temple est détruit.",
+   "apres": "Le mont Sion est dévasté, les renards y rôdent (Lamentations 5:18), et le Temple, que Jérémie appelait “Trône de gloire” (Jérémie 17:12), n’est plus. Le poète confesse pourtant que le trône de Dieu “subsiste d’âge en âge”. Dieu ne dépend pas de la maison qu’on lui avait bâtie. Sa royauté traverse la ruine de tout ce qui la signifiait sur la terre.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Lamentations 5:18 ; Jérémie 17:12"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "5:21",
+   "action": "reecrire",
+   "idee": "La conversion est d’abord une œuvre de la grâce de Dieu, qui fait revenir le cœur à lui.",
+   "apres": "Avant de promettre “nous reviendrons”, le peuple demande à Dieu de le faire revenir. Le Catéchisme cite ce verset pour enseigner que « la conversion est d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui » (n° 1432). Le premier pas vient de Dieu, et l’homme y répond. La suite de la prière demande davantage : “renouvelle nos jours”, car la grâce rend possible un recommencement.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (Catéchisme, n° 1432, citant Lamentations 5:21)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 1432, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "lamentations",
+   "ref": "5:22",
+   "action": "supprimer",
+   "idee": "Dieu a-t-il rejeté son peuple ?",
+   "apres": "",
+   "raison": "Paul répond à cette question en toutes lettres (Romains 11:1), et la note de ce verset porte l’idée (Dieu n’a pas rejeté son peuple, l’Ancienne Alliance n’a jamais été révoquée).",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "L’Église a reçu Baruch parmi les livres inspirés, discernés par la Tradition apostolique.",
+   "apres": "Le livre de Baruch ne figure pas dans la Bible hébraïque : on le lit dans la Bible grecque des Septante. L’Église le reçoit pourtant comme Écriture inspirée, car « c’est la Tradition apostolique qui a fait discerner à l’Église quels écrits devaient être comptés dans la liste des Livres Saints » (Catéchisme, n° 120), et Baruch y figure. On appelle ces livres deutérocanoniques, du grec *deuteros*, « second » : leur place dans la liste a été reconnue après celle des autres.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (Catéchisme, n° 120)",
+    "https://www.newadvent.org/cathen/02319c.htm (livre deutérocanonique)",
+    "https://en.wikipedia.org/wiki/Book_of_Baruch (absent de la Bible hébraïque, présent dans la Septante)"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Corrigée : « entrés « en second » » mettait entre guillemets une glose comme si c’était une citation ; le mot grec est donné selon la règle. La citation du Catéchisme, n° 120, est complétée et vérifiée mot pour mot (majuscules comprises), ainsi que la place de Baruch dans la liste, entre Lamentations et Ézéchiel."
+  },
+  {
+   "livre": "baruch",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Prière, jeûne et don vont ensemble dans la pénitence de l’Église.",
+   "apres": "Les exilés pleurent, jeûnent et prient, puis ils réunissent de l’argent, “chacun selon ses moyens” (Baruch 1:6), pour les sacrifices de Jérusalem (Baruch 1:10). Leur pénitence touche la prière, le corps et les biens. L’Église en garde les trois formes : « L’Écriture et les Pères insistent surtout sur trois formes : le jeûne, la prière, l’aumône » (Catéchisme, n° 1434). Elle les vit chaque année pendant le Carême, les quarante jours qui préparent Pâques.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM (Catéchisme, n° 1434)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Baruch 1:6, 1:10"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 1434, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "baruch",
+   "ref": "1:11",
+   "action": "reecrire",
+   "idee": "Le croyant prie même pour l’ennemi qui l’a vaincu.",
+   "apres": "Les exilés prient pour la vie de Nabuchodonosor, le roi qui a incendié Jérusalem et son Temple. Jérémie leur avait demandé de chercher la paix de Babylone et de prier pour elle (Jérémie 29:7) ; ce livre fait prier pour le vainqueur lui-même. Jésus en fera une règle pour ses disciples : “aimez vos ennemis et priez pour ceux qui vous persécutent” (Matthieu 5:44).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jérémie 29:7 ; Matthieu 5:44"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "baruch",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "Le peuple de Dieu reconnaît son péché ensemble, comme un seul corps.",
+   "apres": "La confession des exilés commence par Dieu, juste, et se termine par nous, couverts de honte. Le prophète Daniel prie avec presque les mêmes mots : “À toi, Seigneur, la justice ; à nous, la honte au visage” (Daniel 9:7). Les exilés disent “nous” : rois, princes, prêtres, prophètes et pères sont nommés ensemble (Baruch 1:16). Le peuple de Dieu reconnaît son péché comme un seul corps, et chacun s’y compte.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Daniel 9:7 ; Baruch 1:16"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "baruch",
+   "ref": "1:22",
+   "action": "reecrire",
+   "idee": "Le cœur garde une pente vers le mal, la concupiscence, que le baptisé combat par la grâce.",
+   "apres": "Chacun a suivi “le penchant de son cœur mauvais”. La Bible connaît cette pente depuis le Déluge, quand Dieu constate que “le cœur de l’homme est porté au mal dès sa jeunesse” (Genèse 8:21). L’Église appelle cette inclination concupiscence. Elle demeure après le baptême, et elle ne nuit pas à ceux qui, « n’y consentant pas, résistent avec courage par la grâce du Christ » (Catéchisme, n° 1264).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (Catéchisme, n° 1264)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Genèse 8:21"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 1264, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "baruch",
+   "ref": "2:17",
+   "action": "supprimer",
+   "idee": "Les morts du séjour des morts.",
+   "apres": "",
+   "raison": "L’idée (le séjour des morts où l’on ne loue plus Dieu, ouvert par la descente du Christ) est portée par la note de Psaumes 6:6, qui pose la même question, et par celles de 1 Pierre 3:19 et 4:6.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "2:19",
+   "action": "supprimer",
+   "idee": "La prière fondée sur la seule miséricorde.",
+   "apres": "",
+   "raison": "Le verset reprend presque mot pour mot la prière de Daniel 9:18, dont la note porte la même idée (on prie en s’appuyant sur la miséricorde de Dieu, sans faire valoir sa propre justice).",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "2:31",
+   "action": "supprimer",
+   "idee": "Dieu donne un cœur et des oreilles qui entendent.",
+   "apres": "",
+   "raison": "L’idée (le cœur qui comprend est un don de Dieu) est portée par la note de Deutéronome 29:3, dont ce verset est la promesse inverse, et la grâce qui précède la conversion par celle de Lamentations 5:21.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "2:35",
+   "action": "supprimer",
+   "idee": "L’Alliance éternelle.",
+   "apres": "",
+   "raison": "L’idée (l’Alliance éternelle accomplie dans le Christ, « le sang de l’Alliance nouvelle et éternelle ») est portée par les notes de Jérémie 31:31 et 32:40.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "Le cri « prends pitié », celui des exilés, est resté la prière de l’Église au début de la messe.",
+   "apres": "Les aveugles qui appellent Jésus crient de même : “Aie pitié de nous, Seigneur, Fils de David !” (Matthieu 20:30). L’Église a gardé ce cri en grec au début de la messe, le *Kyrie eleison*, « Seigneur, prends pitié », par lequel « les fidèles acclament le Seigneur et implorent sa miséricorde » (Présentation générale du Missel romain, n° 52). Les exilés en donnent la raison, la même pour tout pécheur : “car nous avons péché devant toi”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_fr.html (Présentation générale du Missel romain, n° 52)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Matthieu 20:30"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Présentation générale du Missel romain, n° 52, vérifiée mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "baruch",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "La nuit de Pâques, l’Église fait entendre aux baptisés où se trouve la vie : dans la parole que Dieu donne à garder.",
+   "apres": "“Écoute, Israël” : Baruch reprend l’appel du Deutéronome (Deutéronome 6:4) et le lie à la vie. L’Église lit ce passage la nuit de Pâques, à la Vigile pascale : c’est la sixième lecture, juste avant celle d’Ézéchiel sur l’eau pure et le cœur nouveau (Ézéchiel 36:25-26). Cette nuit-là, l’Église baptise, et les nouveaux baptisés entendent où se trouve la vie : dans les commandements que Dieu donne à garder.",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2025-04-20/romain/messe (Vigile pascale : sixième lecture Baruch 3:9-15.32-4:4, septième Ézéchiel 36:16-28 ; psaume « lorsqu’il y a baptême »)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Deutéronome 6:4 ; Ézéchiel 36:25-26"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Vigile pascale (6e lecture Baruch 3:9-15.32-4:4, 7e Ézéchiel 36) vérifiée sur aelf.org."
+  },
+  {
+   "livre": "baruch",
+   "ref": "3:17",
+   "action": "supprimer",
+   "idee": "Les riches qui ont disparu.",
+   "apres": "",
+   "raison": "L’idée (vanité de la confiance dans les richesses) est générale et portée par les notes de Luc 12:20 et 1 Timothée 6:17.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "3:29",
+   "action": "supprimer",
+   "idee": "Personne ne monte au ciel chercher la sagesse.",
+   "apres": "",
+   "raison": "L’idée (la Sagesse ne s’atteint pas par l’effort de l’homme, c’est Dieu qui la donne et vient lui-même parmi les hommes) est portée par la note de Baruch 3:38, aboutissement du même passage.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "3:35",
+   "action": "reecrire",
+   "idee": "Les créatures rendent gloire à Dieu en répondant à son appel, et l’homme prête sa voix à leur louange.",
+   "apres": "Les étoiles répondent à l’appel de Dieu “Nous voici !” et brillent avec joie pour lui : le poète prête à la création la joie d’obéir. En existant et en tenant sa place, chaque créature rend gloire à celui qui l’a faite. Le psaume appelle ce chœur à chanter : “Louez-le, soleil et lune ; louez-le, toutes les étoiles brillantes !” (Psaumes 148:3). L’homme, qui seul peut dire cette louange, lui prête sa voix.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Psaumes 148:3"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "baruch",
+   "ref": "3:38",
+   "action": "reecrire",
+   "idee": "Dieu, qui seul possède la Sagesse, est venu vivre parmi les hommes : l’Incarnation.",
+   "apres": "Après avoir donné la Sagesse à Israël, Dieu “a paru sur la terre et a vécu parmi les hommes”. Saint Augustin lit ce verset comme une prophétie du Christ, Dieu venu habiter avec nous (La Cité de Dieu, XVIII, 33). Jean le dit du Verbe : “le Verbe s’est fait chair, il a dressé sa tente parmi nous” (Jean 1:14). La Sagesse que personne ne pouvait atteindre est venue elle-même à notre rencontre.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/120118.htm (Augustin, La Cité de Dieu, XVIII, 33)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jean 1:14"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Note bien en place : Augustin, La Cité de Dieu, XVIII, 33, cite Baruch 3:36-38 comme prophétie du Christ (vérifié sur newadvent)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "4:1",
+   "action": "supprimer",
+   "idee": "La sagesse identifiée à la Loi.",
+   "apres": "",
+   "raison": "L’idée (la Sagesse de Dieu donnée dans la Loi) est portée par la note de Siracide 24:23, et l’idée des commandements qui mènent à la vie par celle de Matthieu 19:17.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "Connaître la volonté de Dieu est une grâce : Dieu se révèle par bonté, et cette révélation fait le bonheur du croyant.",
+   "apres": "Israël se dit heureux de savoir ce qui plaît à Dieu. Il ne l’a pas découvert seul : Dieu le lui a fait connaître. Le psaume s’en émerveille : “Pour aucune autre nation, il n’a fait de même” (Psaumes 147:20). Le concile Vatican II décrit ainsi la révélation : « Il a plu à Dieu dans sa bonté et sa sagesse de se révéler en personne et de faire connaître le mystère de sa volonté » (Dei Verbum, n° 2).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (n° 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Psaumes 147:20"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Dei Verbum, n° 2, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "baruch",
+   "ref": "4:6",
+   "action": "supprimer",
+   "idee": "L’exil comme correction.",
+   "apres": "",
+   "raison": "L’idée (Dieu corrige comme un père, pour le retour de ses enfants, et les épreuves deviennent purification) est portée par la note d’Hébreux 12:6.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "4:8",
+   "action": "reecrire",
+   "idee": "Le péché blesse aussi la communion avec l’Église, mère des croyants.",
+   "apres": "Jérusalem parle comme une mère blessée par ses enfants : ils ont oublié Dieu, et c’est elle qu’ils affligent. La tradition chrétienne voit dans cette mère l’Église, que Paul nomme “la Jérusalem d’en haut” et “notre mère” (Galates 4:26). Le péché offense Dieu et touche aussi l’Église : le Catéchisme dit qu’il « porte en même temps atteinte à la communion avec l’Église » (n° 1440). Le pécheur blesse la mère qui l’a fait naître à la foi.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM (Catéchisme, n° 1440)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Galates 4:26"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 1440, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "baruch",
+   "ref": "4:23",
+   "action": "reecrire",
+   "idee": "Dieu change le deuil de ses enfants en une joie qui demeure.",
+   "apres": "Jérusalem a vu partir ses enfants en pleurant, et elle attend leur retour comme une mère. La joie promise vient de Dieu, et elle durera “pour toujours”. Jésus fait la même promesse à ses disciples avant sa Passion : “vous serez dans la tristesse, mais votre tristesse se changera en joie” (Jean 16:20). La tristesse elle-même se change, comme celle de la femme qui accouche et oublie sa souffrance dans la joie de l’enfant né (Jean 16:21).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Jean 16:20-21"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Citations de la Chérubin contrôlées par script."
+  },
+  {
+   "livre": "baruch",
+   "ref": "4:28",
+   "action": "reecrire",
+   "idee": "Le pécheur revenu à Dieu le cherche avec plus d’ardeur, et le temps perdu devient un motif d’aimer davantage.",
+   "apres": "Le prophète demande aux exilés de chercher Dieu avec dix fois plus d’ardeur qu’ils n’en ont mis à s’éloigner de lui. Saint Augustin, converti après des années loin de Dieu, a dit ce retour dans une prière célèbre : « Je t’ai aimée bien tard, Beauté si ancienne et si nouvelle » (Confessions, X, 27). Pour celui qui revient, le temps perdu devient un motif d’aimer davantage.",
+   "raison": "",
+   "sources": [
+    "https://www.oratoire.org/wp-content/uploads/2020/10/Saint-Augustin-Confessions-X-27.pdf (Augustin, Confessions, X, 27, traduction française)",
+    "https://www.newadvent.org/fathers/110110.htm (Confessions, X, 27)"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Traduction de Confessions, X, 27 vérifiée sur la source citée (Oratoire)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "4:37",
+   "action": "supprimer",
+   "idee": "Le rassemblement des fils dispersés.",
+   "apres": "",
+   "raison": "L’idée (Dieu rassemble ses enfants dispersés, accompli par le Christ) est portée par la note de Jean 11:52 ; l’universalité de l’Église par celle de Matthieu 8:11.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "5:1",
+   "action": "supprimer",
+   "idee": "Le vêtement de gloire.",
+   "apres": "",
+   "raison": "L’idée (le vêtement blanc du baptême, signe que le baptisé a revêtu le Christ) est portée par la note de Galates 3:27 ; la liturgie de ce chapitre est dite par la note de Baruch 5:7.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "5:7",
+   "action": "reecrire",
+   "idee": "Le chemin que Dieu aplanit pour son peuple est celui de la venue du Christ, que l’on prépare par la conversion.",
+   "apres": "Baruch reprend l’image d’Isaïe, qui annonçait une route aplanie pour le retour de l’exil (Isaïe 40:4). L’Église lit ce chapitre au deuxième dimanche de l’Avent de l’année C, avec l’évangile où Jean le Baptiste applique l’image à la venue du Christ : “Toute vallée sera comblée, toute montagne et toute colline seront abaissées” (Luc 3:5). Le chemin que Dieu aplanit pour son peuple, le pécheur le prépare à son tour par la conversion.",
+   "raison": "",
+   "sources": [
+    "https://www.aelf.org/2021-12-05/romain/messe (2e dimanche de l’Avent C : Baruch 5:1-9 ; Luc 3:1-6)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Isaïe 40:4 ; Luc 3:5"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. 2e dimanche de l’Avent C (Baruch 5:1-9 ; Luc 3:1-6) vérifié sur aelf.org."
+  },
+  {
+   "livre": "baruch",
+   "ref": "6:2",
+   "action": "supprimer",
+   "idee": "La durée de l’exil.",
+   "apres": "",
+   "raison": "Le verset donne une durée symbolique de l’exil, sans point de foi qui lui soit propre ; la note actuelle tirait une leçon générale sur les épreuves.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "6:5",
+   "action": "reecrire",
+   "idee": "L’adoration est due à Dieu seul, et elle se garde d’abord dans le cœur, même au milieu des foules idolâtres.",
+   "apres": "Les exilés verront à Babylone des foules porter et adorer des idoles (Baruch 6:3-4). La lettre leur donne une prière intérieure : “C’est toi, Seigneur, qu’il faut adorer”. L’adoration est d’abord un acte du cœur, qui reconnaît Dieu pour Dieu là où personne ne le voit. Le Catéchisme le dit : « Adorer Dieu, c’est le reconnaître comme Dieu, comme le Créateur et le Sauveur » (n° 2096).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM (Catéchisme, n° 2096)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script : Baruch 6:3-4"
+   ],
+   "verdict": "bonne",
+   "remarque": "Bonne : une idée de foi propre au verset, faits et citations exacts. Catéchisme, n° 2096, vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "baruch",
+   "ref": "6:6",
+   "action": "supprimer",
+   "idee": "L’ange qui veille sur les exilés.",
+   "apres": "",
+   "raison": "L’idée (Dieu envoie son ange garder les siens en chemin ; Catéchisme, n° 336) est portée par la note d’Exode 23:20 et par celles de Psaumes 91:11 et Tobie 5:4.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "6:7",
+   "action": "supprimer",
+   "idee": "Les idoles fabriquées par les artisans.",
+   "apres": "",
+   "raison": "L’idée (vénération des images, adoration réservée à Dieu ; Catéchisme, n° 2132) est portée par les notes de Sagesse 14:15 et 2 Rois 18:4.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "6:37",
+   "action": "supprimer",
+   "idee": "Les idoles sans pitié pour la veuve et l’orphelin.",
+   "apres": "",
+   "raison": "L’idée (Dieu, père des orphelins et défenseur des veuves) est portée par la note de Jérémie 49:11 ; la note actuelle plaquait les œuvres de miséricorde.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "6:59",
+   "action": "supprimer",
+   "idee": "Les astres qui obéissent.",
+   "apres": "",
+   "raison": "L’idée (les astres obéissent à Dieu et le louent en accomplissant leur service) est portée par la note de Baruch 3:35.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  },
+  {
+   "livre": "baruch",
+   "ref": "6:72",
+   "action": "supprimer",
+   "idee": "Le juste sans idoles.",
+   "apres": "",
+   "raison": "L’idée (l’idolâtrie, tentation constante, et la mise en garde finale contre les idoles) est portée par la note de 1 Jean 5:21, qui clôt de même une lettre.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : le verset ne porte pas de point de foi propre, ou son idée est portée par une note qui existe encore (vérifié dans les fichiers de notes et les décisions des autres unités)."
+  }
+ ]
+}

@@ -1,0 +1,1146 @@
+{
+ "unite": 34,
+ "decisions": [
+  {
+   "livre": "luc",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "Les Évangiles reposent sur le témoignage de ceux qui ont vu Jésus de leurs yeux.",
+   "apres": "“Témoins oculaires” traduit le grec *autoptai*, « ceux qui ont vu de leurs propres yeux », un mot que le Nouveau Testament n’emploie qu’ici. Luc recueille ce que les Apôtres ont vu, puis annoncé de vive voix. Vatican II s’appuie sur ce prologue de Luc pour affirmer que les quatre Évangiles transmettent fidèlement ce que Jésus a réellement fait et enseigné (Dei Verbum, n° 19).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/845.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "La grâce de Dieu saisit Jean avant même sa naissance pour le préparer à sa mission.",
+   "apres": "Jean est rempli de l’Esprit Saint avant même de naître : la grâce le saisit avant qu’il puisse rien faire ou mériter. Saint Thomas d’Aquin s’appuie sur ce verset pour enseigner qu’il a été sanctifié dans le sein de sa mère (Somme théologique, IIIa, q. 27, a. 6), comme Jérémie, à qui Dieu disait : “avant que tu sortes de son sein, je t’ai consacré” (Jérémie 1:5). Sa mission de précurseur commence avant sa naissance.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/4027.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:28",
+   "action": "reecrire",
+   "idee": "Marie est remplie de grâce dès sa conception : c’est l’Immaculée Conception.",
+   "apres": "“Comblée de grâce” traduit un seul mot grec, *kecharitōmenē*, et l’ange salue Marie par ce mot, sans dire son nom. C’est un participe parfait : la grâce l’a remplie, et elle y demeure. L’Église y lit l’Immaculée Conception, définie par Pie IX en 1854 : Marie a été, « au premier instant de sa conception », « préservée intacte de toute souillure du péché originel », « en vue des mérites de Jésus-Christ » (Catéchisme, n° 491).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5487.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:31",
+   "action": "reecrire",
+   "idee": "Le nom de Jésus dit qui il est : Dieu qui sauve.",
+   "apres": "Le nom vient de Dieu, par l’ange, avant même la conception. Il veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430), et le Catéchisme ajoute que, dans ce nom, le nom même de Dieu est présent en la personne de son Fils fait homme (n° 432). L’enfant porte dans son nom ce qu’il vient faire. Pierre le proclamera : “sous le ciel, aucun autre nom n’a été donné aux hommes par lequel nous devions être sauvés” (Actes 4:12).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:33",
+   "action": "reecrire",
+   "idee": "Jésus accomplit la promesse faite à David d’un règne sans fin.",
+   "apres": "L’ange reprend la promesse faite à David : “ton trône sera affermi pour toujours” (2 Samuel 7:16). Les rois de Juda sont tombés, et la promesse semblait perdue avec eux. Jésus l’accomplit au-delà de ce qu’elle disait : son règne est sans fin parce que le roi est le Fils de Dieu, et ce règne n’est pas de ce monde (Jean 18:36). Le Credo de la messe reprend les mots de l’ange : « et son règne n’aura pas de fin ».",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)",
+    "https://www.mameeditions.com/media/wysiwyg/Missel_Romain_A5_OK.pdf (Missel romain, Credo)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:34",
+   "action": "reecrire",
+   "idee": "La question de Marie montre qu’elle s’est donnée à Dieu dans la virginité, qu’elle garde toute sa vie.",
+   "apres": "Zacharie demandait un signe (Luc 1:18) ; Marie demande seulement comment. Fiancée à Joseph, elle ne poserait pas cette question si elle comptait vivre en épouse comme les autres. Saint Augustin en conclut qu’elle avait déjà voué sa virginité à Dieu (De la sainte virginité, 4). L’Église confesse « la virginité réelle et perpétuelle de Marie, même dans l’enfantement » (Catéchisme, n° 499).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1310.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:35",
+   "action": "reecrire",
+   "idee": "La présence de Dieu qui couvrait la tente vient habiter le sein de Marie : le Fils de Dieu y est conçu par l’Esprit.",
+   "apres": "“Te couvrira de son ombre” traduit le grec *episkiazō*. La Bible grecque emploie ce verbe pour la nuée qui couvrait la tente de la rencontre, quand “la gloire du Seigneur remplissait la Demeure” (Exode 40:35), et Luc le reprend pour la nuée de la Transfiguration (Luc 9:34). Le Catéchisme le dit de l’Esprit Saint, qui vient sur Marie et la prend « sous son ombre » pour qu’elle conçoive Jésus (n° 697). Dieu habite en elle comme dans sa Demeure.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1982.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:37",
+   "action": "reecrire",
+   "idee": "Marie croit à la toute-puissance de Dieu, comme Abraham devant la promesse faite à Sara.",
+   "apres": "L’ange reprend la question posée à Abraham quand Sara riait de la promesse d’un fils : “Y a-t-il quelque chose d’impossible au Seigneur ?” (Genèse 18:14). Élisabeth, la femme stérile, attend un enfant : Dieu a déjà tenu parole. Marie répond aussitôt : “qu’il m’advienne selon ta parole” (Luc 1:38). Le Catéchisme fait d’elle le modèle de la foi en la toute-puissance de Dieu, elle qui a cru que « rien n’est impossible à Dieu » (n° 273).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)",
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:38",
+   "action": "reecrire",
+   "idee": "Par son oui libre, Marie dénoue la désobéissance d’Ève et coopère au salut.",
+   "apres": "“Servante” traduit le grec *doulē* : Marie se remet tout entière à Dieu, et elle le fait librement. Saint Irénée de Lyon, au IIe siècle, la met en face d’Ève : « Le nœud dû à la désobéissance d’Ève, s’est dénoué par l’obéissance de Marie ». Par son obéissance, elle est devenue, dit-il, « pour elle-même et pour tout le genre humain, cause de salut » (Catéchisme, n° 494). Le oui de Marie répond au refus du commencement.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1399.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:41",
+   "action": "reecrire",
+   "idee": "Le Christ, porté par Marie, remplit Jean de l’Esprit Saint : la Visitation est une visite de Dieu.",
+   "apres": "L’ange avait annoncé que Jean serait “rempli de l’Esprit Saint dès le sein de sa mère” (Luc 1:15). Cela s’accomplit ici, au moment où Marie, qui porte Jésus, salue Élisabeth. Le Catéchisme précise par qui : Jean est rempli de l’Esprit « par le Christ lui-même », que la Vierge vient de concevoir. La visite de Marie à Élisabeth devient ainsi une « visite de Dieu à son peuple » (n° 717).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1X.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:43",
+   "action": "reecrire",
+   "idee": "Marie est la Mère de Dieu, car celui qu’elle porte est le Seigneur.",
+   "apres": "Dans la Bible grecque, “Seigneur”, *Kyrios*, rend le nom de Dieu (Catéchisme, n° 446). Élisabeth, remplie de l’Esprit Saint, appelle Marie “la mère de mon Seigneur” avant même la naissance de l’enfant. Le Catéchisme cite ce verset pour fonder le titre de Mère de Dieu, *Theotokos* en grec (n° 495), proclamé au concile d’Éphèse en 431 : Marie est mère de la personne du Fils éternel fait homme, sans être l’origine de sa nature divine (n° 466).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:45",
+   "action": "supprimer",
+   "idee": "La foi de Marie, source de son bonheur.",
+   "apres": "",
+   "raison": "L’idée (Marie heureuse parce qu’elle a cru, et ce bonheur offert à tout disciple) est portée par la note de Luc 11:28, qui renvoie à ce verset.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "1:46",
+   "action": "reecrire",
+   "idee": "La louange de Marie devient la prière de toute l’Église.",
+   "apres": "“Exalte” traduit le grec *megalynei*, « rend grand » : Marie proclame la grandeur de Dieu, elle qui se dit son humble servante. Le Catéchisme voit dans ce cantique, le Magnificat, « à la fois le cantique de la Mère de Dieu et celui de l’Église » (n° 2619). Les croyants qui le chantent louent Dieu avec les mots mêmes de Marie.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3170.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM",
+    "https://biblehub.com/greek/3170.htm"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:48",
+   "action": "reecrire",
+   "idee": "L’Église accomplit cette parole par la piété envers Marie, distincte de l’adoration due à Dieu.",
+   "apres": "Marie annonce une louange qui ne finira pas. Le Catéchisme cite ce verset pour dire que la piété envers elle est « intrinsèque au culte chrétien » (n° 971). Ce culte présente « un caractère absolument unique », mais il « n’en est pas moins essentiellement différent du culte d’adoration » rendu à Dieu seul. La raison est dans le verset : Dieu a posé son regard sur l’humilité de sa servante, et c’est lui qu’on loue en elle.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P26.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "1:49",
+   "action": "supprimer",
+   "idee": "Les grandes choses faites pour Marie.",
+   "apres": "",
+   "raison": "L’ancienne note rattachait l’Assomption à ce verset, qui n’en parle pas ; la louange de Dieu en Marie est portée par les notes de Luc 1:46 et 1:48.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "1:53",
+   "action": "supprimer",
+   "idee": "Le renversement en faveur des pauvres.",
+   "apres": "",
+   "raison": "L’idée (Dieu comble les pauvres, les riches restent les mains vides) est portée par les notes de Luc 6:20 et 6:24, où Jésus la reprend.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "1:78",
+   "action": "reecrire",
+   "idee": "Le Messie promis est la lumière qui se lève sur ceux qui sont dans la nuit.",
+   "apres": "“L’Astre levant” traduit le grec *anatolē*, le lever de la lumière. La Bible grecque emploie ce même mot pour le “Germe” que Dieu promet de faire naître, le Messie (Zacharie 6:12). Le père de Jean réunit les deux images : le Messie est une lumière qui se lève “pour illuminer ceux qui habitent les ténèbres et l’ombre de la mort” (Luc 1:79). L’enfant qu’il annonce vient d’en haut, de Dieu lui-même.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/395.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:7",
+   "action": "reecrire",
+   "idee": "Premier-né sans autre enfant selon la chair, Jésus est l’aîné d’une multitude de frères dont Marie est la mère.",
+   "apres": "“Premier-né” est le titre que la Loi donne au fils qui ouvre le sein de sa mère et qu’elle consacre au Seigneur (Luc 2:23). Le mot ne dit rien d’autres enfants : « Jésus est le Fils unique de Marie » (Catéchisme, n° 501). Mais Paul l’appelle aussi “le premier-né d’une multitude de frères” (Romains 8:29), et le Catéchisme en tire la maternité spirituelle de Marie, qui s’étend à tous les hommes que son Fils est venu sauver (n° 501).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "Le salut que l’Écriture attendait de Dieu seul vient en personne dans cet enfant.",
+   "apres": "Marie chantait “Dieu, mon Sauveur” (Luc 1:47) ; l’ange donne maintenant ce titre à un nouveau-né. Le Seigneur l’avait dit par Isaïe : “il n’y a pas d’autre sauveur que moi” (Isaïe 43:11). Les deux autres titres le confirment. Le Catéchisme voit dans cette annonce la naissance du Messie promis à Israël (n° 437), et “Seigneur”, *Kyrios*, est le mot par lequel la Bible grecque rend le nom même de Dieu (n° 446).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "La paix annoncée aux hommes vient de la bienveillance gratuite de Dieu.",
+   "apres": "Dans “aux hommes qu’il aime”, le grec dit *eudokia*, « bienveillance », « bon plaisir » : littéralement, les hommes de la bienveillance de Dieu. La paix que chantent les anges a sa source en lui, dans la bonté qui le fait se pencher vers les hommes, et elle se reçoit comme un don. L’Église reprend ce chant au début du Gloria de la messe : « Gloire à Dieu, au plus haut des cieux, et paix sur la terre aux hommes, qu’Il aime ».",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2107.htm",
+    "https://www.mameeditions.com/media/wysiwyg/Missel_Romain_A5_OK.pdf (Missel romain, Gloria)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:19",
+   "action": "reecrire",
+   "idee": "Méditer, c’est rapprocher les événements pour y lire le dessein de Dieu, comme Marie, de qui Jésus a appris à prier.",
+   "apres": "“Méditait” traduit le grec *symballousa*, de *symballō*, « jeter ensemble », « rapprocher ». Marie rapproche ce qu’elle vit (la crèche, les bergers, la parole des anges) pour y comprendre ce que Dieu fait. Le Catéchisme voit dans ce cœur qui garde et médite l’école où Jésus a appris à prier : de sa mère, qui méditait les « grandes choses faites par le Tout-Puissant » (n° 2599).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4820.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:21",
+   "action": "reecrire",
+   "idee": "Par la circoncision, Jésus entre dans l’Alliance et annonce le baptême.",
+   "apres": "Le huitième jour, Jésus reçoit la circoncision comme tout garçon d’Israël. Le Catéchisme y voit le signe de son insertion dans la descendance d’Abraham et dans le peuple de l’Alliance, et de sa soumission à la Loi (n° 527). Ce rite préfigure la « circoncision du Christ » qu’est le baptême : Paul dit aux baptisés qu’ils ont reçu “la circoncision du Christ” (Colossiens 2:11), “ensevelis avec lui dans le baptême” (Colossiens 2:12).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:22",
+   "action": "reecrire",
+   "idee": "Jésus, le premier-né qui appartient à Dieu, est offert au Temple : le Seigneur entre dans sa maison.",
+   "apres": "La Loi demandait de consacrer à Dieu tout premier-né, car “il m’appartient” (Exode 13:2). Marie et Joseph accomplissent ce rite, et le Catéchisme y voit Jésus montré comme « le Premier-Né appartenant au Seigneur » (n° 529). Malachie avait annoncé : “soudain viendra dans son Temple le Seigneur que vous cherchez” (Malachie 3:1). L’enfant qu’on présente à Dieu est ce Seigneur qui entre dans sa maison.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:32",
+   "action": "reecrire",
+   "idee": "Le Christ est la lumière offerte à tous les peuples.",
+   "apres": "Siméon reprend les mots d’Isaïe, qui annonçait le Serviteur du Seigneur comme “la lumière des nations” (Isaïe 49:6). Le salut promis à Israël s’ouvre à tous les peuples, et un enfant de quarante jours en est déjà la lumière. Vatican II ouvre sa constitution sur l’Église par ces mots, qui lui donnent son titre latin, *Lumen gentium* : « Le Christ est la lumière des peuples » (Lumen gentium, n° 1).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:35",
+   "action": "reecrire",
+   "idee": "Marie est associée à l’offrande de son Fils sur la croix.",
+   "apres": "Siméon annonce à Marie une épée qui lui transpercera l’âme. Le Catéchisme y voit l’annonce de l’offrande de la croix, « parfaite et unique » (n° 529). Au Calvaire, Marie se tient près de son Fils, « associée d’un cœur maternel à son sacrifice » (n° 964, citant Vatican II). Sa douleur entre dans l’œuvre du salut : la mère s’unit à l’offrande de son enfant.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P26.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:49",
+   "action": "reecrire",
+   "idee": "Dès ses premières paroles, Jésus se sait Fils et voué à la volonté de son Père.",
+   "apres": "Ce sont les premières paroles de Jésus dans l’Évangile de Luc, et il y appelle Dieu “mon Père”. “Il me faut” traduit le grec *dei*, le mot qui reviendra pour annoncer sa Passion : “Il faut que le Fils de l’homme souffre beaucoup” (Luc 9:22). Le Catéchisme voit dans cette scène la « consécration totale à une mission découlant de sa filiation divine » (n° 534).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/luke/2-49.htm",
+    "https://biblehub.com/text/luke/9-22.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:51",
+   "action": "reecrire",
+   "idee": "L’obéissance de Jésus à ses parents accomplit le quatrième commandement et commence à réparer la désobéissance d’Adam.",
+   "apres": "Le Fils de Dieu obéit à Marie et à Joseph pendant les longues années de Nazareth. Le Catéchisme dit que cette soumission « accomplit parfaitement le quatrième commandement » et qu’elle est « l’image temporelle de son obéissance filiale à son Père céleste » (n° 532). Elle commence aussi à rétablir « ce que la désobéissance d’Adam avait détruit ». Une vie ordinaire, vécue dans l’obéissance, sert déjà le salut.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "2:52",
+   "action": "reecrire",
+   "idee": "Vrai homme, Jésus a une intelligence humaine qui grandit et apprend.",
+   "apres": "Jésus est vrai Dieu, et il est aussi vrai homme, avec une âme et une intelligence humaines qui grandissent. Le Catéchisme cite ce verset : sa connaissance humaine « était exercée dans les conditions historiques de son existence dans l’espace et le temps », et il devait apprendre ce que, dans la condition humaine, on apprend par l’expérience (n° 472). Le Fils de Dieu a pris notre humanité jusqu’à la lenteur de grandir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "Le baptême de conversion.",
+   "apres": "",
+   "raison": "L’idée de la conversion est portée par la note de Luc 3:8 ; la différence entre le baptême de Jean et celui du Christ, par la note de Luc 3:16.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "3:6",
+   "action": "supprimer",
+   "idee": "Le salut offert à toute chair.",
+   "apres": "",
+   "raison": "L’idée (le salut s’ouvre à tous les peuples) est portée par la note de Luc 2:32.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "3:8",
+   "action": "reecrire",
+   "idee": "La conversion du cœur se montre en actes ; appartenir au peuple de Dieu ne dispense pas de se convertir.",
+   "apres": "Jean ôte à ses auditeurs une fausse assurance : “Nous avons Abraham pour père.” Appartenir au peuple de Dieu ne dispense pas de changer de vie. Les “fruits” qu’il réclame sont les signes visibles d’un cœur converti. Le Catéchisme le dit de toute pénitence : sans la conversion du cœur, les œuvres restent « stériles et mensongères », et la conversion intérieure, elle, pousse à s’exprimer « en des signes visibles » (n° 1430). Le baptisé reçoit la même exigence.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "Le Christ baptise dans l’Esprit Saint, feu qui transforme.",
+   "apres": "Jean baptise dans l’eau, pour la conversion ; le Christ baptisera “dans l’Esprit Saint et le feu”. Le feu est l’image de l’Esprit qui transforme ce qu’il touche : le Catéchisme parle de « l’énergie transformante des actes de l’Esprit Saint » (n° 696). À la Pentecôte, l’Esprit descend sur les disciples en “langues qu’on aurait dites de feu” (Actes 2:3). Le baptême chrétien donne ce même Esprit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "3:22",
+   "action": "reecrire",
+   "idee": "Au baptême, le Père révèle Jésus comme son Fils et comme le Serviteur qui donnera sa vie.",
+   "apres": "La voix du Père reprend deux passages de l’Écriture. “Tu es mon Fils” vient du psaume où Dieu parle à son roi (Psaumes 2:7) ; “en toi je me complais” est dit du Serviteur sur qui Dieu met son Esprit (Isaïe 42:1). Jésus est à la fois le Fils et le Serviteur. Le Catéchisme voit dans son baptême l’acceptation de sa mission de « Serviteur souffrant », à laquelle le Père répond en proclamant son Fils bien-aimé (n° 536).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "3:38",
+   "action": "reecrire",
+   "idee": "En remontant jusqu’à Adam, Luc montre que Jésus reprend en lui toute l’histoire humaine.",
+   "apres": "Matthieu fait partir la généalogie de Jésus d’Abraham (Matthieu 1:2) ; Luc la fait remonter jusqu’à Adam, “fils de Dieu”. Jésus appartient à toute l’humanité, et il vient en reprendre l’histoire depuis l’origine. Saint Irénée de Lyon parle de récapitulation : en se faisant homme, le Fils « a récapitulé en lui-même la longue histoire des hommes » et nous a procuré le salut (Catéchisme, n° 518).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "Le Fils revit au désert l’épreuve d’Israël et reste fidèle ; l’Église s’y unit par le Carême.",
+   "apres": "Quarante jours au désert : Jésus revit les quarante ans d’Israël, que Dieu avait conduit au désert “pour t’humilier, pour t’éprouver” (Deutéronome 8:2). Là où le peuple avait murmuré, le Fils reste fidèle et repousse le tentateur. Chaque année, dit le Catéchisme, l’Église s’unit « par les quarante jours du Grand Carême au mystère de Jésus au désert » (n° 540).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "L’homme vit de la parole de Dieu comme de pain.",
+   "apres": "Jésus répond par le Deutéronome : Dieu avait nourri Israël de la manne “pour t’apprendre que l’homme ne vit pas de pain seul” (Deutéronome 8:3). Le Fils, qui a faim, refuse de changer la pierre en pain : il vit de la parole de son Père. Vatican II dit que l’Église ne cesse de prendre le pain de vie sur la table de la Parole de Dieu et sur celle du Corps du Christ, pour l’offrir aux fidèles (Dei Verbum, n° 21).",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "4:6",
+   "action": "supprimer",
+   "idee": "Le pouvoir que revendique le diable.",
+   "apres": "",
+   "raison": "L’idée (Jésus refuse un pouvoir reçu du tentateur) est portée par la note de Luc 4:8.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "4:8",
+   "action": "reecrire",
+   "idee": "L’adoration revient à Dieu seul.",
+   "apres": "Le diable offre les royaumes de la terre à qui se prosternera devant lui ; Jésus répond par la Loi : l’adoration revient à Dieu seul. Le Catéchisme appelle l’adoration l’acte premier de la vertu de religion : « Adorer Dieu, c’est le reconnaître comme Dieu » (n° 2096). Jésus refuse tout pouvoir qui ne vient pas de son Père, et il garde au Père seul l’adoration.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "Tenter Dieu, c’est exiger qu’il prouve sa puissance ; la confiance s’en remet à lui.",
+   "apres": "Le diable a cité un psaume pour pousser Jésus à se jeter du haut du Temple (Luc 4:9-11). Jésus lui répond par une autre parole de la Loi. Le Catéchisme explique que tenter Dieu consiste à mettre à l’épreuve, en parole ou en acte, sa bonté et sa toute-puissance, et il cite cette scène : « Satan voulait obtenir de Jésus qu’il se jette du Temple et force Dieu, par ce geste, à agir » (n° 2119).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "4:18",
+   "action": "reecrire",
+   "idee": "Jésus est le Christ, l’oint de l’Esprit Saint envoyé aux pauvres.",
+   "apres": "Jésus lit Isaïe et s’applique la prophétie : “il m’a consacré par l’onction”. « Christ » vient du grec qui traduit l’hébreu « Messie », qui veut dire « oint » (Catéchisme, n° 436). L’onction de Jésus est l’Esprit Saint lui-même, qui repose sur lui. Pierre le dira : “Dieu a donné l’onction de l’Esprit Saint et de la puissance à Jésus de Nazareth” (Actes 10:38). Cette onction l’envoie d’abord vers les pauvres et les captifs.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "4:21",
+   "action": "reecrire",
+   "idee": "Le Christ accomplit l’Écriture et parle encore quand elle est lue dans l’Église.",
+   "apres": "“Aujourd’hui” : la promesse d’Isaïe s’accomplit dans celui qui parle. Luc reprend ce mot aux grandes heures du salut : à la naissance de Jésus (Luc 2:11), chez Zachée (Luc 19:9), sur la croix (Luc 23:43). Vatican II enseigne que le Christ est présent dans sa parole, car « c’est lui qui parle tandis qu’on lit dans l’Église les Saintes Écritures » (Sacrosanctum Concilium, n° 7). À chaque lecture de l’Évangile, cet aujourd’hui se renouvelle.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "4:35",
+   "action": "reecrire",
+   "idee": "Jésus a autorité sur le démon, et il a confié à son Église le pouvoir d’exorciser.",
+   "apres": "Jésus chasse le démon d’une seule parole. Le Catéchisme voit dans ses exorcismes l’annonce de sa victoire sur le « prince de ce monde » (n° 550). Il a laissé ce pouvoir à son Église : quand elle demande « publiquement et avec autorité, au nom de Jésus-Christ, qu’une personne ou un objet soit protégé contre l’emprise du Malin et soustrait à son empire », on parle d’exorcisme (n° 1673).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P52.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "4:43",
+   "action": "reecrire",
+   "idee": "La mission de Jésus, annoncer le règne de Dieu, devient celle de l’Église.",
+   "apres": "“Il me faut annoncer” : Jésus se sait envoyé pour cela, et il refuse de se laisser retenir par la foule (Luc 4:42). Paul VI cite ce verset pour résumer toute sa mission (Evangelii nuntiandi, n° 6), puis en tire celle de l’Église : « Évangéliser est, en effet, la grâce et la vocation propre de l’Église, son identité la plus profonde » (n° 14). L’Église existe pour porter la Bonne Nouvelle aux autres villes, à chaque génération.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)",
+    "https://www.vatican.va/content/paul-vi/fr/apost_exhortations/documents/hf_p-vi_exh_19751208_evangelii-nuntiandi.html"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "5:4",
+   "action": "supprimer",
+   "idee": "Avancer au large sur la parole du Christ.",
+   "apres": "",
+   "raison": "L’ancienne note portait sur un document pontifical plutôt que sur un point de foi du verset ; l’appel de Pierre et sa mission sont portés par la note de Luc 5:10.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "5:10",
+   "action": "reecrire",
+   "idee": "Jésus appelle un pécheur et lui confie de prendre des hommes pour la vie.",
+   "apres": "“Tu prendras” traduit ici le grec *zōgreō*, « prendre vivant », formé sur le mot qui veut dire « vivant ». Le pêcheur tire les poissons de l’eau pour qu’ils meurent ; Pierre prendra des hommes pour qu’ils vivent. Jésus confie cette mission à un homme qui vient de lui dire : “Éloigne-toi de moi, Seigneur, car je suis un homme pécheur” (Luc 5:8). Il ne s’éloigne pas, et sa grâce rend Pierre capable de servir.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2221.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "5:16",
+   "action": "reecrire",
+   "idee": "La prière de Jésus est le retour constant du Fils vers son Père.",
+   "apres": "Les foules accourent, et Jésus se retire pour prier : Luc en parle comme d’une habitude. Le Catéchisme le décrit : « Jésus se retire souvent à l’écart, dans la solitude, sur la montagne, de préférence de nuit, pour prier » (n° 2602). Le Fils qui donne tout aux foules revient sans cesse vers le Père, de qui il reçoit tout. Le disciple apprend de lui à garder ce temps à l’écart.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "5:20",
+   "action": "reecrire",
+   "idee": "La foi des uns obtient la grâce pour un autre : c’est l’intercession.",
+   "apres": "“Voyant leur foi” : Jésus regarde la foi des porteurs, qui ont descendu le paralysé à travers le toit (Luc 5:19). Leur foi obtient à un autre le pardon, puis la guérison. Le Catéchisme appelle intercession cette prière de demande « qui nous conforme de près à la prière de Jésus », l’unique Intercesseur auprès du Père (n° 2634). Celui qui prie pour un autre le porte devant le Seigneur, comme ces hommes ont porté le malade.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "5:24",
+   "action": "reecrire",
+   "idee": "Jésus a le pouvoir divin de remettre les péchés, et il le donne à des hommes.",
+   "apres": "Les scribes se demandent : “Qui peut remettre les péchés, sinon Dieu seul ?” (Luc 5:21). Ils ont raison, et Jésus le montre en guérissant le paralysé. Le Catéchisme le redit : « Dieu seul pardonne les péchés » ; mais le Christ, par son autorité divine, « donne ce pouvoir aux hommes pour qu’ils l’exercent en son nom » (n° 1441). “Sur la terre” : le pardon de Dieu se reçoit ici-bas, dans le sacrement de la réconciliation.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "5:32",
+   "action": "reecrire",
+   "idee": "Jésus appelle les pécheurs pour les ramener à Dieu, et les réintègre dans son peuple.",
+   "apres": "Marc rapporte : “Je ne suis pas venu appeler les justes, mais les pécheurs” (Marc 2:17). Luc ajoute deux mots : “à la conversion”. Jésus mange avec les pécheurs pour les faire revenir à Dieu. Le Catéchisme dit qu’il les invite à la table du Royaume (n° 545), et qu’en partageant leur repas il a « réintégré les pécheurs pardonnés dans la communauté du peuple de Dieu » (n° 1443).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P47.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "5:35",
+   "action": "reecrire",
+   "idee": "Jésus est l’Époux, et le jeûne de l’Église fait mémoire de sa mort.",
+   "apres": "Jésus se nomme “l’époux”, l’image par laquelle les prophètes disaient l’amour de Dieu pour son peuple : “comme la mariée fait la joie du marié, tu feras la joie de ton Dieu” (Isaïe 62:5). Tant qu’il est là, c’est la noce ; quand il sera “enlevé”, ses disciples jeûneront. L’Église garde cette parole : parmi ses temps de pénitence, le Catéchisme nomme le Carême et « chaque vendredi en mémoire de la mort du Seigneur » (n° 1438).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:5",
+   "action": "reecrire",
+   "idee": "Jésus parle avec l’autorité de Dieu, qui a institué le sabbat.",
+   "apres": "Dieu avait institué le sabbat ; Jésus se dit “maître du sabbat”. Il revendique ainsi l’autorité de celui qui a donné la Loi. Le Catéchisme précise qu’il ne viole jamais la sainteté de ce jour, mais qu’il « en donne avec autorité l’interprétation authentique » (n° 2173). Jésus le rappelle ailleurs : “Le sabbat a été fait pour l’homme, et non l’homme pour le sabbat” (Marc 2:27).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7I.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:12",
+   "action": "reecrire",
+   "idee": "Les Apôtres sont choisis dans la prière du Fils au Père.",
+   "apres": "Avant de choisir les Douze, Jésus passe toute la nuit à prier. Le Catéchisme compte ce choix parmi les moments décisifs de sa mission, que Luc fait précéder de sa prière : Jésus prie « avant de choisir et d’appeler les Douze » (n° 2600). Les Apôtres sortent de ce dialogue avec le Père. Jésus le dira : “Ils étaient à toi, tu me les as donnés” (Jean 17:6).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:13",
+   "action": "reecrire",
+   "idee": "Les Douze, fondement du peuple de Dieu, ont pour successeurs les évêques.",
+   "apres": "Jésus choisit douze hommes parmi ses disciples. Le Catéchisme rappelle qu’ils représentent les douze tribus d’Israël et qu’ils sont les pierres d’assise de la nouvelle Jérusalem (n° 765). Leur charge ne s’arrête pas avec eux : « les évêques, en vertu de l’institution divine, succèdent aux apôtres, comme pasteurs de l’Église » (n° 862).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:20",
+   "action": "reecrire",
+   "idee": "Dieu donne son règne aux pauvres, et l’Église en tire son amour de préférence pour eux.",
+   "apres": "Luc écrit “vous les pauvres”, là où Matthieu dit “les pauvres de cœur” (Matthieu 5:3). Jésus s’adresse à des disciples qui viennent de tout quitter pour le suivre (Luc 5:11) : Dieu donne son règne à ceux qui n’ont rien d’autre que lui. L’amour de l’Église pour les pauvres s’inspire, dit le Catéchisme, de l’Évangile des béatitudes, de la pauvreté de Jésus et de son attention aux pauvres (n° 2444).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:24",
+   "action": "reecrire",
+   "idee": "Le riche qui trouve sa consolation dans ses biens ferme son cœur à celle de Dieu.",
+   "apres": "“Consolation” traduit le grec *paraklēsis*, le mot que Luc emploie pour “la consolation d’Israël” qu’attendait Siméon (Luc 2:25). Le riche a déjà la sienne : il l’a trouvée dans ses biens et n’attend plus rien de Dieu. Le Catéchisme cite ce verset : « Le Seigneur se lamente sur les riches, parce qu’ils trouvent dans la profusion des biens leur consolation » (n° 2547).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3874.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8R.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:27",
+   "action": "reecrire",
+   "idee": "L’amour des ennemis va jusqu’au pardon, comme le Christ sur la croix.",
+   "apres": "Jésus demande d’aimer l’ennemi, de lui faire du bien et, au verset suivant, de prier pour lui (Luc 6:28). Il le fera lui-même sur la croix : “Père, pardonne-leur, car ils ne savent pas ce qu’ils font” (Luc 23:34). Le Catéchisme dit que la prière chrétienne va jusqu’au pardon des ennemis, et qu’elle transfigure ainsi le disciple en le configurant à son Maître (n° 2844).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:29",
+   "action": "supprimer",
+   "idee": "Ne pas rendre le mal pour le mal.",
+   "apres": "",
+   "raison": "L’idée (répondre au mal par le bien) est portée par la note de Luc 6:27 ; l’ancienne note mêlait une question de légitime défense que le verset ne pose pas.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "6:31",
+   "action": "reecrire",
+   "idee": "La règle d’or guide la conscience et pousse à prendre l’initiative du bien.",
+   "apres": "Jésus donne ici la règle d’or : agir envers les autres comme on voudrait qu’ils agissent envers soi. Le Catéchisme la compte parmi les règles qui « s’appliquent dans tous les cas » pour guider la conscience (n° 1789). Luc la place au cœur de l’amour des ennemis : elle demande de faire le premier pas, sans attendre que l’autre commence. Le verset suivant le précise : “Les pécheurs aussi aiment ceux qui les aiment” (Luc 6:32).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:36",
+   "action": "reecrire",
+   "idee": "La perfection du Père est sa miséricorde, et le disciple y participe du fond du cœur.",
+   "apres": "Matthieu rapporte : “soyez parfaits comme votre Père céleste est parfait” (Matthieu 5:48) ; Luc dit “miséricordieux”. La perfection du Père, c’est sa miséricorde, lui qui “est bon pour les ingrats et les méchants” (Luc 6:35). Le Catéchisme précise que ce « comme » ne demande pas d’imiter Dieu de l’extérieur : il s’agit d’une participation vitale, venue « du fond du cœur », à son amour (n° 2842).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "6:37",
+   "action": "reecrire",
+   "idee": "Juger le cœur du prochain appartient à Dieu seul.",
+   "apres": "Le jugement que Jésus défend est celui qui condamne une personne. Le Catéchisme appelle téméraire le jugement qui, même tacitement, admet comme vrai, sans fondement suffisant, un défaut moral chez le prochain (n° 2477). Il demande d’« interpréter autant que possible dans un sens favorable les pensées, paroles et actions de son prochain » (n° 2478). On peut nommer le mal ; le cœur de l’autre, Dieu seul le juge.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "7:7",
+   "action": "reecrire",
+   "idee": "Personne ne mérite l’Eucharistie : on la reçoit avec l’humble foi du centurion.",
+   "apres": "Le centurion, un païen, ne se juge pas digne de recevoir Jésus chez lui, et il croit que sa parole suffit, même de loin. L’Église met ses mots sur les lèvres des fidèles juste avant la communion : « Seigneur, je ne suis pas digne de te recevoir, mais dis seulement une parole et je serai guéri » (Catéchisme, n° 1386). Personne ne mérite l’Eucharistie ; on la reçoit avec la foi humble de cet officier romain.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "7:14",
+   "action": "reecrire",
+   "idee": "En rendant la vie à des morts, Jésus annonce sa propre Résurrection.",
+   "apres": "Jésus touche le brancard et rend à la veuve son fils unique, vivant. Le Catéchisme cite ce miracle : en rendant la vie à certains morts, Jésus donne un signe de la résurrection, « annonçant par là sa propre Résurrection qui sera cependant d’un autre ordre » (n° 994). Le jeune homme de Naïn mourra un jour ; le Christ, “ressuscité des morts, ne meurt plus” (Romains 6:9), et il promet cette vie-là à ceux qui croient en lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "7:22",
+   "action": "reecrire",
+   "idee": "Les signes de Jésus attestent qu’il est le Messie et annoncent la libération du péché.",
+   "apres": "Jean demande si Jésus est “celui qui doit venir” (Luc 7:19). Jésus répond par les signes qu’Isaïe promettait pour le temps du salut : “s’ouvriront les yeux des aveugles” (Isaïe 35:5). Le Catéchisme dit que ces signes attestent qu’il est « le Messie annoncé » (n° 547). Ils ne suppriment pas tous les maux d’ici-bas : ils annoncent une libération plus profonde, celle de « l’esclavage le plus grave, celui du péché » (n° 549).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "7:28",
+   "action": "reecrire",
+   "idee": "La grâce du Royaume dépasse même la grandeur de Jean, le dernier des prophètes.",
+   "apres": "Jean est le plus grand des hommes nés d’une femme : le Catéchisme dit qu’il dépasse tous les prophètes et qu’il en est le dernier (n° 523). Il a montré du doigt celui qu’ils annonçaient. Le plus petit dans le règne de Dieu est pourtant plus grand que lui : Jésus parle du don qu’il apporte. Celui qui entre dans le Royaume reçoit la vie même de Dieu, que l’ancienne attente ne faisait qu’espérer.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "7:47",
+   "action": "reecrire",
+   "idee": "L’amour de la pécheresse répond au pardon ; la contrition née de l’amour de Dieu obtient le pardon.",
+   "apres": "La parabole qui précède montre que l’amour suit le pardon : celui à qui l’on remet la plus grosse dette aime davantage (Luc 7:41-43). L’amour de cette femme est le signe du pardon reçu, et il en est aussi le chemin. Le Catéchisme enseigne que la contrition qui vient de « l’amour de Dieu aimé plus que tout » est dite parfaite : elle obtient le pardon même des péchés mortels, si elle comporte la ferme résolution de se confesser dès que possible (n° 1452).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "7:50",
+   "action": "supprimer",
+   "idee": "La foi qui sauve.",
+   "apres": "",
+   "raison": "L’idée (le pardon reçu de Dieu par la femme) est portée par la note de Luc 7:47 ; la formule « Ta foi t’a sauvé » revient sous d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "8:2",
+   "action": "reecrire",
+   "idee": "Des femmes suivent Jésus et deviennent les premières messagères de sa Résurrection.",
+   "apres": "Luc nomme des femmes qui suivent Jésus avec les Douze et les assistent de leurs biens (Luc 8:3) ; plusieurs avaient été guéries par lui, comme Marie Madeleine. Elles regarderont la crucifixion (Luc 23:49), puis viendront au tombeau le matin de Pâques (Luc 24:10). Le Catéchisme rappelle qu’elles ont été « les premières à rencontrer le Ressuscité », et ainsi « les premières messagères de la Résurrection du Christ pour les apôtres eux-mêmes » (n° 641).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "8:11",
+   "action": "supprimer",
+   "idee": "La semence de la Parole.",
+   "apres": "",
+   "raison": "L’idée (la Parole doit être accueillie et gardée) est portée par la note de Luc 8:15.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "8:15",
+   "action": "reecrire",
+   "idee": "La Parole porte du fruit dans la persévérance, nourrie au long des jours.",
+   "apres": "“Persévérance” traduit le grec *hypomonē*, « endurance », le fait de tenir sous l’épreuve. Le fruit ne vient pas d’un coup : la Parole gardée dans un cœur bon mûrit avec le temps et à travers les difficultés. Le Catéchisme le dit de la foi : pour « vivre, croître et persévérer jusqu’à la fin dans la foi », il faut la nourrir par la Parole de Dieu (n° 162).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5281.htm",
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "8:21",
+   "action": "reecrire",
+   "idee": "Les « frères » de Jésus ne sont pas d’autres enfants de Marie ; sa vraie famille naît de la foi.",
+   "apres": "Ceux qui écoutent et pratiquent la Parole, Jésus les appelle sa mère et ses frères. Les “frères” dont parle ce passage (Luc 8:19) ne sont pas d’autres enfants de Marie : le Catéchisme note que Jacques et Joseph, appelés frères de Jésus, sont les fils d’une autre Marie, disciple du Christ, et que l’Église a toujours compris ces passages comme « ne désignant pas d’autres enfants de la Vierge Marie » (n° 500).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "8:24",
+   "action": "supprimer",
+   "idee": "Jésus commande au vent et à la mer.",
+   "apres": "",
+   "raison": "L’idée (Jésus fait ce que Dieu seul peut faire) est portée par la note définitive de Marc 4:39, sur le même récit.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "8:46",
+   "action": "reecrire",
+   "idee": "Les sacrements sont des forces qui sortent du Corps du Christ vivant.",
+   "apres": "“Une force”, en grec *dynamis*, sort de Jésus et guérit la femme qui l’a touché avec foi. Luc le dit aussi de la foule : “une force sortait de lui et les guérissait tous” (Luc 6:19). Le Catéchisme cite ces versets pour dire ce que sont les sacrements : des « forces qui sortent » du Corps du Christ, toujours vivant et vivifiant (n° 1116). Le Christ touche et guérit encore, par eux.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "9:16",
+   "action": "reecrire",
+   "idee": "La multiplication des pains annonce l’Eucharistie.",
+   "apres": "Jésus prend les pains, lève les yeux au ciel, les bénit, les rompt et les donne : ce sont les gestes de la Cène, où il “prit du pain, rendit grâce, le rompit et le leur donna” (Luc 22:19). Le Catéchisme dit que les multiplications des pains « préfigurent la surabondance de cet unique pain de son Eucharistie » (n° 1335). Jésus confie le pain aux disciples pour qu’ils le servent à la foule.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "9:20",
+   "action": "reecrire",
+   "idee": "Jésus est le Messie, mais sa royauté passe par la croix.",
+   "apres": "Pierre reconnaît en Jésus “le Christ de Dieu”, le Messie promis. Jésus accepte ce titre, et il annonce aussitôt que “le Fils de l’homme” doit souffrir, être mis à mort et ressusciter (Luc 9:22). Le Catéchisme le relève : Jésus a accepté la profession de foi de Pierre « en annonçant la passion prochaine du Fils de l’Homme » (n° 440). Sa royauté de Messie passe par la croix.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "9:23",
+   "action": "reecrire",
+   "idee": "Le disciple porte sa croix chaque jour, associé au sacrifice du Christ.",
+   "apres": "Marc rapporte : “qu’il prenne sa croix et qu’il me suive” (Marc 8:34). Luc ajoute “chaque jour”. La croix du disciple comprend la fidélité ordinaire, reprise chaque matin. Le Catéchisme dit que le Christ appelle ses disciples à prendre leur croix et à le suivre, car il veut « associer à son sacrifice rédempteur ceux-là même qui en sont les premiers bénéficiaires » (n° 618).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "9:31",
+   "action": "reecrire",
+   "idee": "La mort de Jésus à Jérusalem est un exode, un passage de la mort à la vie.",
+   "apres": "Moïse et Élie parlent avec Jésus de son “exode”, en grec *exodos*, « sortie », « départ ». Le mot désigne sa mort, et il rappelle la sortie d’Égypte : comme Moïse a fait passer Israël de la servitude à la liberté, Jésus va accomplir à Jérusalem le passage de la mort à la vie. Le Catéchisme voit dans la Transfiguration l’annonce que, pour entrer dans sa gloire, il doit « passer par la Croix » (n° 555).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1841.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "9:35",
+   "action": "reecrire",
+   "idee": "Jésus est le prophète annoncé par Moïse, qu’il faut écouter.",
+   "apres": "“Écoutez-le” reprend la promesse de Moïse : Dieu suscitera “un prophète comme moi : c’est lui que vous écouterez” (Deutéronome 18:15). Moïse est là, sur la montagne, et le Père désigne celui que la Loi attendait. Pierre appliquera cette prophétie à Jésus (Actes 3:22). La voix du Père ne donne qu’un ordre : écouter le Fils.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "9:50",
+   "action": "reecrire",
+   "idee": "Le bien fait au nom du Christ dépasse le cercle visible de ses disciples et pousse vers l’unité.",
+   "apres": "Un homme chasse des démons au nom de Jésus sans faire partie des Douze, et Jésus défend qu’on l’en empêche. Ce que le Christ fait par son nom ne s’arrête pas au cercle visible des disciples. Vatican II l’enseigne de l’Église : l’Église du Christ subsiste dans l’Église catholique, et pourtant « des éléments nombreux de sanctification et de vérité se trouvent hors de sa sphère » ; ces dons, propres à l’Église du Christ, « portent par eux-mêmes à l’unité catholique » (Lumen gentium, n° 8).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "9:51",
+   "action": "reecrire",
+   "idee": "Jésus marche librement vers sa Passion, qui est une offrande.",
+   "apres": "Le grec dit littéralement qu’il « affermit son visage » pour aller à Jérusalem, une expression hébraïque qui marque une décision ferme. Jésus sait ce qui l’attend là-bas. Le Catéchisme cite ce verset : par cette décision, il signifiait qu’il montait à Jérusalem « prêt à mourir » (n° 557). Personne ne lui prend sa vie : “c’est moi qui la donne, librement” (Jean 10:18).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4741.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "9:55",
+   "action": "supprimer",
+   "idee": "Jésus refuse la vengeance.",
+   "apres": "",
+   "raison": "L’idée (le disciple ne répond pas au rejet par la violence) est portée par la note de Luc 6:27.",
+   "sources": []
+  },
+  {
+   "livre": "luc",
+   "ref": "9:60",
+   "action": "reecrire",
+   "idee": "L’annonce du Royaume passe avant les liens les plus sacrés.",
+   "apres": "La réponse est rude, car enterrer son père était un devoir sacré. Jésus montre que l’annonce du Royaume passe même avant ce devoir. Le Catéchisme enseigne que « les liens familiaux, s’ils sont importants, ne sont pas absolus », et que « la vocation première du chrétien est de suivre Jésus » (n° 2232).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7Q.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:1",
+   "action": "reecrire",
+   "idee": "Le Seigneur envoie aussi les laïcs préparer sa venue là où ils vivent.",
+   "apres": "Après les Douze, Jésus envoie d’autres disciples, deux par deux, devant lui. Vatican II applique ce verset aux laïcs : le Seigneur les envoie eux aussi « en toute ville et en tout lieu où il doit aller lui-même » (Apostolicam actuositatem, exhortation finale). Tout baptisé est envoyé pour préparer la venue du Seigneur là où il vit.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651118_apostolicam-actuositatem_fr.html"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:2",
+   "action": "reecrire",
+   "idee": "Les vocations sont un don de Dieu, maître de la moisson, qui se demande dans la prière.",
+   "apres": "La moisson appartient à Dieu, et c’est lui qui envoie les ouvriers : avant de les envoyer, Jésus demande à ses disciples de prier. Les vocations sont un don à demander. Paul VI a institué en 1964 la Journée mondiale de prière pour les vocations, célébrée le quatrième dimanche de Pâques. Chaque fidèle a part, par sa prière, à l’appel de ceux que Dieu envoie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/paul-vi/it/messages/vocations/documents/hf_p-vi_mes_19640411_i-word-day-for-vocations.pdf",
+    "https://www.vaticannews.va/fr/pape/news/2024-04/le-pape-invite-a-considerer-le-don-de-l-appel-du-seigneur-adress.print.html"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:16",
+   "action": "reecrire",
+   "idee": "Jésus parle par ceux qu’il envoie ; les fidèles reçoivent l’enseignement des pasteurs comme venant de lui.",
+   "apres": "Jésus s’identifie à ceux qu’il envoie : les écouter, c’est l’écouter, et en lui écouter le Père. Le Catéchisme cite ce verset : se rappelant cette parole du Christ, les fidèles reçoivent avec docilité les enseignements et directives que leurs pasteurs leur donnent (n° 87). L’autorité des pasteurs vient du Christ, et elle les oblige à transmettre sa parole.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:20",
+   "action": "reecrire",
+   "idee": "La vraie joie du disciple est d’être connu de Dieu et appelé à la vie éternelle.",
+   "apres": "Les disciples reviennent joyeux d’avoir chassé des démons ; Jésus leur montre une joie plus sûre. Leurs noms sont “inscrits dans les cieux” : ils sont connus de Dieu et appartiennent pour toujours à son peuple. Paul parle de ses compagnons “dont les noms sont dans le livre de vie” (Philippiens 4:3). Les pouvoirs reçus pour la mission passent ; le salut demeure, et il est un don.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:21",
+   "action": "reecrire",
+   "idee": "Dans la joie de l’Esprit, le Fils bénit le Père qui se révèle aux petits.",
+   "apres": "Luc est le seul à noter que Jésus “exulta de joie sous l’action de l’Esprit Saint” : Matthieu rapporte la même prière sans cette mention (Matthieu 11:25). Le Fils se réjouit dans l’Esprit et bénit le Père. Le Catéchisme cite cette prière : Jésus « confesse le Père, le reconnaît et le bénit » d’avoir révélé ses mystères aux « tout petits » (n° 2603), ceux qui reçoivent comme un don ce que la science n’obtient pas.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:22",
+   "action": "ajouter",
+   "idee": "Le Père et le Fils se connaissent d’une connaissance éternelle, que le Fils seul révèle.",
+   "apres": "Le Père et le Fils se connaissent l’un l’autre comme personne d’autre ne les connaît. Le Catéchisme cite cette parole, telle que Matthieu la rapporte (Matthieu 11:27) : Dieu est Père dans un sens inouï, éternellement Père en relation à son Fils unique, qui n’est Fils qu’en relation à son Père (n° 240). L’homme ne peut entrer seul dans ce mystère : il le reçoit de celui “à qui le Fils veut le révéler”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:27",
+   "action": "reecrire",
+   "idee": "L’amour de Dieu et celui du prochain forment un seul commandement, qui éclaire toute la Loi.",
+   "apres": "C’est le légiste qui répond, et Jésus l’approuve (Luc 10:28). Il joint deux passages de la Loi (Deutéronome 6:5 ; Lévitique 19:18) en une seule phrase, sous un seul verbe : “Tu aimeras”. Les deux amours ne font qu’un. Le Catéchisme dit que le Décalogue « doit être interprété à la lumière de ce double et unique commandement de la charité, plénitude de la Loi » (n° 2055).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:34",
+   "action": "reecrire",
+   "idee": "Le Christ est le bon Samaritain qui soigne l’humanité blessée et la confie à l’Église.",
+   "apres": "Les Pères de l’Église ont lu cette parabole comme l’histoire du salut. Origène, au IIIe siècle, rapporte une interprétation reçue d’un ancien : l’homme blessé est Adam, le Samaritain est le Christ, l’auberge est l’Église, qui reçoit tous ceux qui veulent y entrer (Homélies sur Luc, 34). Le Christ s’approche de l’humanité blessée par le péché, la soigne lui-même et la confie à son Église jusqu’à son retour.",
+   "raison": "",
+   "sources": [
+    "https://lectionarycentral.com/trinity13/Origen.html (Origène, Homélie 34 sur Luc, PG 13, col. 1886)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "10:42",
+   "action": "reecrire",
+   "idee": "Écouter la parole du Seigneur est la meilleure part, qui ne sera pas enlevée.",
+   "apres": "Marie, assise aux pieds du Seigneur, “écoutait sa parole” (Luc 10:39). Jésus reconnaît le service de Marthe et lui montre ce qui doit le nourrir. Saint Thomas d’Aquin s’appuie sur ce verset pour enseigner que la vie contemplative est en elle-même meilleure que la vie active (Somme théologique, IIa-IIae, q. 182, a. 1). Parmi ses raisons, il reprend la fin du verset : cette part “ne lui sera pas enlevée”.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3182.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:1",
+   "action": "reecrire",
+   "idee": "La prière de Jésus éveille celle des disciples, qui l’apprennent de lui.",
+   "apres": "Les disciples voient Jésus prier, et c’est ce qui leur donne le désir de prier. Le Catéchisme part de cette scène : « N’est-ce-pas d’abord en contemplant son Maître prier que le disciple du Christ désire prier ? Il peut alors l’apprendre du Maître de la prière » (n° 2601). Jésus répond en leur donnant le Notre Père : la prière chrétienne se reçoit de lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:2",
+   "action": "reecrire",
+   "idee": "Le disciple appelle Dieu « Père » avec les mots mêmes du Fils.",
+   "apres": "Luc donne la prière sous une forme brève, qui s’ouvre sur un seul mot : “Père”. C’est le mot de Jésus lui-même, quand il bénit le Père (Luc 10:21), à Gethsémani (Luc 22:42) et sur la croix (Luc 23:46). Il le donne à ses disciples. Le Catéchisme le dit : nous pouvons invoquer Dieu comme « Père » parce qu’il nous est révélé par son Fils devenu homme (n° 2780).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9W.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:3",
+   "action": "reecrire",
+   "idee": "Le pain demandé est le pain de chaque jour et le pain de vie, le Corps du Christ.",
+   "apres": "“Pain de ce jour” traduit le grec *epiousios*, un mot qu’on ne trouve nulle part ailleurs que dans le Notre Père. Le Catéchisme lui reconnaît plusieurs sens (n° 2837). Au sens qualitatif, il signifie le nécessaire à la vie. Pris à la lettre, *epi-ousios*, « sur-essentiel », il désigne directement le pain de vie, le Corps du Christ. La même demande confie à Dieu la faim du corps et celle de l’âme.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1967.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA4.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:4",
+   "action": "reecrire",
+   "idee": "Le pardon de Dieu ne peut entrer dans un cœur qui refuse de pardonner.",
+   "apres": "Luc écrit “nos péchés”, puis parle de la “dette” que nous remettons aux autres : le péché est une dette envers Dieu, et lui seul peut la remettre. Le Catéchisme avertit que ce flot de miséricorde « ne peut pénétrer notre cœur tant que nous n’avons pas pardonné à ceux qui nous ont offensés » (n° 2840). Le pardon reçu et le pardon donné vont ensemble.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:9",
+   "action": "reecrire",
+   "idee": "La prière persévérante obtient du Père le don par excellence, l’Esprit Saint.",
+   "apres": "Jésus encourage à demander, à chercher, à frapper sans se lasser, et il dit à la fin ce que le Père donne : “combien plus le Père du ciel donnera-t-il l’Esprit Saint à ceux qui le lui demandent !” (Luc 11:13). Là où Matthieu écrit “de bonnes choses” (Matthieu 7:11), Luc nomme le don par excellence que reçoit celui qui prie : l’Esprit de Dieu lui-même.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:20",
+   "action": "reecrire",
+   "idee": "Le doigt de Dieu, c’est l’Esprit Saint, par qui Jésus chasse les démons.",
+   "apres": "Matthieu dit “par l’Esprit de Dieu” (Matthieu 12:28) ; Luc dit “par le doigt de Dieu”, comme les magiciens d’Égypte devant les plaies : “C’est le doigt de Dieu !” (Exode 8:15). Le Catéchisme fait ce lien avec l’Esprit Saint, que l’hymne *Veni Creator* invoque comme « le doigt de la droite du Père » (n° 700). Par l’Esprit, Jésus chasse les démons, et le règne de Dieu est déjà là.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:28",
+   "action": "reecrire",
+   "idee": "Le bonheur de Marie vient d’abord de sa foi, et il est offert à tout disciple.",
+   "apres": "Une femme vient de bénir le sein qui a porté Jésus (Luc 11:27). Jésus répond : plus heureux encore celui qui écoute la parole de Dieu et la garde. Marie l’a fait la première, et Élisabeth l’avait dite heureuse parce qu’elle avait cru (Luc 1:45). Saint Augustin écrit que Marie a été plus heureuse de recevoir la foi du Christ que de concevoir sa chair (De la sainte virginité, 3). Ce bonheur est offert à tout disciple.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1310.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:30",
+   "action": "reecrire",
+   "idee": "Le signe donné à cette génération est Jésus lui-même, sa parole qui appelle à la conversion.",
+   "apres": "Chez Luc, Jonas est un signe par sa prédication : les habitants de Ninive “se sont convertis en écoutant la prédication de Jonas, et il y a ici bien plus que Jonas” (Luc 11:32). Matthieu y ajoute les trois jours dans le poisson, figure de la mort et de la résurrection (Matthieu 12:40). Le signe que Dieu donne à cette génération est le Fils de l’homme lui-même : sa parole appelle à la conversion.",
+   "raison": "",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "11:41",
+   "action": "reecrire",
+   "idee": "L’aumône, faite avec le cœur, purifie et plaît à Dieu.",
+   "apres": "Les pharisiens lavent l’extérieur des plats (Luc 11:39). Jésus leur propose une autre pureté : donner ce qui est à l’intérieur, et avec lui le cœur. L’Écriture le disait déjà : “L’aumône délivre de la mort et purifie de tout péché” (Tobie 12:9). Le Catéchisme appelle l’aumône faite aux pauvres « un des principaux témoignages de la charité fraternelle » et « une pratique de justice qui plaît à Dieu » (n° 2447).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  }
+ ]
+}

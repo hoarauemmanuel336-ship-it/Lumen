@@ -1,0 +1,946 @@
+{
+ "unite": 15,
+ "decisions": [
+  {
+   "livre": "job",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Dieu se fait connaître aux justes qui le cherchent hors du peuple de l’Alliance.",
+   "apres": "Ouç est un pays de l’Orient, hors d’Israël (Lamentations 4:21) : Job n’est pas Israélite, et l’Écriture en fait pourtant un modèle de justice. Dieu n’attend pas les frontières de son peuple pour se faire connaître à ceux qui le cherchent. Le concile Vatican II enseigne que ceux qui, sans faute de leur part, ignorent l’Évangile et cherchent Dieu d’un cœur sincère « peuvent arriver au salut éternel » (Lumen gentium, n° 16).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 16)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Le père de famille prie et offre pour ses enfants : le foyer est une Église domestique.",
+   "apres": "Sur un simple doute, Job se lève de bon matin et offre pour chacun de ses fils un holocauste, un sacrifice où la victime est entièrement brûlée pour Dieu. Le chef de famille agit ici comme le prêtre de sa maison. L’Église appelle le foyer chrétien une Église domestique : le père, la mère et les enfants y exercent le sacerdoce reçu au baptême (Catéchisme, n° 1656-1657).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P50.HTM (CEC 1656-1657)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "Satan, l’adversaire et l’accusateur des hommes, n’est qu’une créature.",
+   "apres": "L’Accusateur est en hébreu *ha-satan*, « l’adversaire ». L’Apocalypse lui donne le titre que porte ce verset : “l’Accusateur de nos frères, celui qui les accuse jour et nuit devant notre Dieu” (Apocalypse 12:10). Il vient ici se présenter devant le Seigneur, au milieu des autres êtres célestes. L’Église enseigne que sa puissance « n’est cependant pas infinie » : il n’est qu’une créature, et il ne peut empêcher l’édification du Règne de Dieu (Catéchisme, n° 395).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/1-6.htm (Strong 7854)",
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 395)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Aimer Dieu gratuitement, pour lui-même, et non pour ses dons.",
+   "apres": "“Pour rien” traduit l’hébreu *ḥinnam*, « gratuitement », un mot formé sur *ḥen*, la faveur, la grâce. L’Accusateur soupçonne la piété de Job d’être intéressée : un homme ne servirait Dieu que pour ses bienfaits. Tout le livre met ce soupçon à l’épreuve. La foi y répond par la charité, la vertu théologale « par laquelle nous aimons Dieu par-dessus toute chose pour Lui-même » (Catéchisme, n° 1822).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/1-9.htm (Strong 2600)",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1822)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "Dieu permet le mal sans le vouloir, le borne et sait en tirer le bien.",
+   "apres": "Dieu laisse agir l’Accusateur et lui trace une limite : “seulement, ne porte pas la main sur lui”. Le mal n’échappe jamais à son pouvoir. Dieu le permet, « respectant la liberté de sa créature », et il sait en tirer le bien (Catéchisme, n° 311). Saint Augustin, cité au même endroit, dit que Dieu ne laisserait aucun mal exister dans ses œuvres s’il n’était assez puissant et bon pour faire sortir le bien du mal lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 311)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "1:21",
+   "action": "reecrire",
+   "idee": "Bénir Dieu au cœur de la perte : l’adoration de la créature devant son Créateur.",
+   "apres": "L’Accusateur avait juré que Job maudirait Dieu (Job 1:11). Le verbe hébreu de cette menace est *barakh*, qui veut dire « bénir » et peut servir à dire « maudire ». Après avoir tout perdu, Job prononce ce même verbe au sens de « bénir » : “que le nom du Seigneur soit béni !” Il vient de se prosterner à terre (Job 1:20). L’adoration est « la première attitude de l’homme qui se reconnaît créature devant son Créateur » (Catéchisme, n° 2628).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/1-11.htm (Strong 1288)",
+    "https://biblehub.com/text/job/1-21.htm (Strong 1288)",
+    "https://www.vatican.va/archive/FRA0013/__P91.HTM (CEC 2628)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "2:3",
+   "action": "supprimer",
+   "idee": "Intégrité de Job.",
+   "apres": "",
+   "raison": "L’intégrité de Job est déjà dite sous Job 1:1, avec les mêmes mots ; sa persévérance, que loue la lettre de Jacques, est reprise sous Job 42:12, où le verset de Jacques trouve sa place.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "2:7",
+   "action": "supprimer",
+   "idee": "Maladie de Job.",
+   "apres": "",
+   "raison": "Le verset décrit la maladie de Job sans porter de point de foi qui lui soit propre ; la note parlait du sacrement des malades, qui pourrait se dire sous n’importe quel récit de maladie.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "2:9",
+   "action": "reecrire",
+   "idee": "La tentation du désespoir, qui renonce à attendre de Dieu le salut.",
+   "apres": "La traduction grecque ancienne, la Septante, prête à la femme de Job un long discours, repris dans ce verset. Elle rappelle à son mari sa propre parole : “je patiente encore un peu, dans l’espérance de mon salut”. Son conseil vise cette espérance même. Maudire Dieu et mourir, c’est céder au désespoir, par lequel l’homme « cesse d’espérer de Dieu son salut personnel, les secours pour y parvenir ou le pardon de ses péchés » (Catéchisme, n° 2091).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/sep/job/2.htm (Job 2:9A-D, Septante)",
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM (CEC 2091)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "Tout concourt au bien de ceux qui aiment Dieu, même le malheur reçu de sa main.",
+   "apres": "Job reçoit de Dieu le malheur comme il en a reçu le bonheur, et il ne pèche pas en paroles. Sa confiance anticipe ce que Paul écrira : “tout concourt au bien de ceux qui aiment Dieu” (Romains 8:28). Le Catéchisme cite cette parole pour parler de la providence de Dieu dans l’épreuve, et il ajoute que « le témoignage des saints ne cesse de confirmer cette vérité » (n° 313).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 313)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "2:13",
+   "action": "supprimer",
+   "idee": "Présence silencieuse des amis.",
+   "apres": "",
+   "raison": "Le silence des amis est un beau geste humain, sans point de foi propre au verset ; la note sur les œuvres de miséricorde conviendrait sous bien d’autres passages.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "Job maudit le jour de sa naissance.",
+   "apres": "",
+   "raison": "La plainte adressée à Dieu au cœur de l’épreuve est mieux portée par Job 30:20, où le cri de Job rejoint celui du Christ en croix.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "3:20",
+   "action": "reecrire",
+   "idee": "La vie reste un don de Dieu, même brisée par la souffrance.",
+   "apres": "Job parle de ceux qui “attendent la mort, et elle ne vient pas” (Job 3:21). L’Écriture laisse entendre ce cri de qui voudrait mourir. L’Église garde pourtant la vie de celui qui souffre. L’euthanasie, qui met fin à une vie pour supprimer la souffrance, « est moralement irrecevable » (Catéchisme, n° 2277). Les soins palliatifs, qui soulagent sans donner la mort, « constituent une forme privilégiée de la charité désintéressée » (n° 2279).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/_P7U.HTM (CEC 2277, 2279)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "4:7",
+   "action": "supprimer",
+   "idee": "Thèse d’Éliphaz : l’innocent ne périt jamais.",
+   "apres": "",
+   "raison": "C’est l’erreur d’Éliphaz, que Dieu condamne à la fin du livre ; l’idée que la souffrance n’est pas toujours la punition d’une faute est portée par Job 42:7.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "4:17",
+   "action": "reecrire",
+   "idee": "Nul n’est juste devant Dieu par ses propres forces : la justification vient de la grâce.",
+   "apres": "La question d’Éliphaz est juste, même s’il s’en sert contre Job : aucun mortel n’est juste devant son Créateur par ses propres forces. Paul y répond : “tous ont péché et sont privés de la gloire de Dieu, et ils sont justifiés gratuitement par sa grâce” (Romains 3:23-24). L’Église l’enseigne à sa suite : « Notre justification vient de la grâce de Dieu » (Catéchisme, n° 1996).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 1996)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "5:17",
+   "action": "reecrire",
+   "idee": "Dieu éduque par l’épreuve, comme un père corrige le fils qu’il aime.",
+   "apres": "Éliphaz reprend un mot de la sagesse d’Israël : “le Seigneur reprend celui qu’il aime, comme un père le fils qu’il chérit” (Proverbes 3:12). La lettre aux Hébreux cite ce proverbe aux chrétiens éprouvés et en tire : “Dieu vous traite en fils. Quel est le fils que son père ne corrige pas ?” (Hébreux 12:7). L’épreuve peut être l’éducation donnée par un Père. Éliphaz a tort d’en faire la clef du malheur de Job, que Dieu dit frappé “sans raison” (Job 2:3).",
+   "raison": "",
+   "sources": [
+    "Proverbes 3:12 ; Hébreux 12:5-7 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "6:14",
+   "action": "reecrire",
+   "idee": "La charité envers l’affligé refuse le jugement téméraire.",
+   "apres": "Job attend de ses amis la bonté qu’on doit à un homme accablé, même si sa foi vacille. Eux le soupçonnent d’une faute cachée. L’Église appelle jugement téméraire le fait d’admettre comme vrai, « sans fondement suffisant, un défaut moral chez le prochain » (Catéchisme, n° 2477). Elle demande au contraire d’« interpréter autant que possible dans un sens favorable les pensées, paroles et actions de son prochain » (n° 2478).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM (CEC 2477-2478)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "7:1",
+   "action": "reecrire",
+   "idee": "Le Christ prend sur lui la peine de l’homme et ses infirmités.",
+   "apres": "Le mot “corvée” traduit l’hébreu *tsava*, le temps de service du soldat enrôlé : Job voit la vie comme une peine imposée, sans repos. L’Église lit ce passage au cinquième dimanche du temps ordinaire de l’année B, avec l’Évangile où Jésus guérit la belle-mère de Simon, puis beaucoup de malades (Marc 1:29-39). Matthieu voit dans ces guérisons la parole d’Isaïe accomplie : “C’est lui qui a pris nos infirmités et porté nos maladies” (Matthieu 8:17).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/7-1.htm (Strong 6635)",
+    "https://www.conferenciaepiscopal.es/liturgia/francais/bo5.pdf (5e dimanche B : Jb 7, 1-4.6-7 ; Mc 1, 29-39)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "7:17",
+   "action": "reecrire",
+   "idee": "L’homme est voulu et regardé par Dieu pour lui-même.",
+   "apres": "Job reprend la question du Psaume : “qu’est-ce que l’homme, pour que tu penses à lui” (Psaumes 8:5). Le psalmiste s’émerveille de l’attention de Dieu ; Job, dans sa douleur, la ressent comme une surveillance qui ne le lâche pas. La foi garde la lecture du Psaume : l’homme est « la seule créature sur terre que Dieu a voulue pour elle-même » (Catéchisme, n° 356), et le regard que Dieu pose sur lui est celui d’un Père.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 356)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "8:4",
+   "action": "supprimer",
+   "idee": "Bildad attribue la mort des fils de Job à leur péché.",
+   "apres": "",
+   "raison": "L’idée que la souffrance n’est pas toujours la punition d’une faute est portée par Job 42:7, où Dieu donne son verdict ; la réponse de Jésus à propos de l’aveugle-né y est reprise.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "9:8",
+   "action": "reecrire",
+   "idee": "Jésus fait ce que Dieu seul fait : il marche sur la mer.",
+   "apres": "Pour Job, marcher sur les vagues est l’œuvre de Dieu “à lui seul”, comme déployer les cieux. Marc raconte que Jésus vient vers ses disciples “en marchant sur la mer”, à la fin de la nuit, et leur dit : “Confiance ! C’est moi ; n’ayez pas peur” (Marc 6:48-50). Il accomplit le geste que l’Écriture réservait au Créateur, et montre ainsi aux disciples qui il est.",
+   "raison": "",
+   "sources": [
+    "Marc 6:48-50 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "9:33",
+   "action": "reecrire",
+   "idee": "Le Christ, vrai Dieu et vrai homme, est l’unique médiateur que Job ne trouvait pas.",
+   "apres": "L’“arbitre” est en hébreu *mokiaḥ*, celui qui tranche entre deux parties. Job n’en trouve aucun qui puisse poser la main à la fois sur Dieu et sur lui, car “Dieu n’est pas un homme comme moi” (Job 9:32). Ce que Job tenait pour impossible s’accomplit en Jésus : “un seul médiateur entre Dieu et les hommes : un homme, le Christ Jésus” (1 Timothée 2:5). Vrai Dieu et vrai homme, il réconcilie les deux par sa croix (Catéchisme, n° 618).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/9-33.htm (Strong 3198)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 618)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "10:8",
+   "action": "supprimer",
+   "idee": "Dieu a formé Job de ses mains.",
+   "apres": "",
+   "raison": "La création de chaque personne par Dieu est portée par Job 31:15 et Job 33:4 ; au même passage, Job 10:12 porte la fidélité de Dieu, et deux notes si proches se recouvriraient.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "Dans la nuit, le croyant se souvient de la fidélité et de la providence de Dieu.",
+   "apres": "“Amour fidèle” traduit l’hébreu *ḥesed*, la bonté loyale de Dieu envers ceux qu’il s’est attachés. “Providence” rend *pequddah*, le soin de celui qui veille et vient visiter. Au milieu de sa plainte, Job reconnaît que ces deux dons l’ont accompagné depuis sa naissance. Il ne comprend plus ce que Dieu fait de lui, et pourtant il s’appuie sur la bonté reçue.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/10-12.htm (Strong 2617, 6486)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "11:7",
+   "action": "reecrire",
+   "idee": "Dieu est incompréhensible : l’esprit humain ne peut l’épuiser.",
+   "apres": "Çophar dit vrai sur ce point : l’homme ne peut sonder Dieu jusqu’au bout. Dieu dépasse tout ce que l’esprit humain peut en saisir, et saint Augustin le dit d’une phrase que cite le Catéchisme : « Si tu Le comprenais, ce ne serait pas Dieu » (n° 230). Le tort de Çophar est de se servir de ce mystère pour accuser un homme qui souffre.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 230)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "12:7",
+   "action": "reecrire",
+   "idee": "La création fait connaître son Créateur.",
+   "apres": "Job renvoie ses amis aux bêtes et aux oiseaux : toute la création sait “que la main du Seigneur a fait tout cela” (Job 12:9). Paul l’enseigne : les perfections invisibles de Dieu “se laissent voir à l’intelligence à travers ses œuvres” (Romains 1:20). Le Catéchisme reprend cette invitation avec saint Augustin : « Interroge la beauté de la terre, interroge la beauté de la mer » ; leur beauté renvoie à celui qui les a faites (n° 32).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PB.HTM (CEC 32)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "12:10",
+   "action": "reecrire",
+   "idee": "Dieu maintient à chaque instant dans l’être tout ce qui vit.",
+   "apres": "La vie de tout vivant et le souffle de tout homme sont tenus “en sa main” : Dieu ne les a pas donnés une fois pour les laisser ensuite. Le Catéchisme le dit de toute créature : « il la maintient à chaque instant dans l’être » (n° 301). Paul l’annonce aux Athéniens : “c’est en lui que nous avons la vie, le mouvement et l’être” (Actes des Apôtres 17:28).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 301)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "13:15",
+   "action": "reecrire",
+   "idee": "L’espérance théologale tient quand tout semble perdu.",
+   "apres": "Job espère en Dieu au moment même où il le croit prêt à le faire mourir. Son espérance ne s’appuie plus sur ce qu’il voit. C’est la vertu théologale, reçue de Dieu, « par laquelle nous désirons comme notre bonheur le Royaume des cieux et la Vie éternelle » (Catéchisme, n° 1817). Paul dit d’Abraham qu’il crut “espérant contre toute espérance” (Romains 4:18). Job espère ainsi, et il garde le droit de plaider sa cause devant Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1817)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "14:1",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu, né d’une femme, a pris notre vie brève et douloureuse.",
+   "apres": "“L’homme né de la femme” : Job désigne ainsi tout être humain, voué à une vie courte et pleine de peines. Paul dit du Fils de Dieu qu’il est “né d’une femme” (Galates 4:4). En naissant de Marie, il a pris cette condition, avec sa brièveté et ses souffrances. La vie que Job pleure est devenue celle de Dieu fait homme, et c’est par elle qu’il a sauvé les hommes.",
+   "raison": "",
+   "sources": [
+    "Galates 4:4 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "14:4",
+   "action": "reecrire",
+   "idee": "Le péché originel se transmet par la naissance, et le baptême l’efface.",
+   "apres": "Personne ne tire le pur de l’impur : Job sent que l’homme naît déjà marqué. Le psalmiste le dit aussi : “je suis né dans la faute, et dans le péché ma mère m’a conçu” (Psaumes 51:7). L’Église nomme cet état le péché originel ; il se transmet avec la nature humaine, « non par imitation, mais par propagation » (Catéchisme, n° 419). Ce que nul homme ne peut faire, Dieu le fait par le baptême, qui « efface le péché originel » (n° 405).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 405, 419)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "14:13",
+   "action": "reecrire",
+   "idee": "Le Christ est descendu au séjour des morts pour en délivrer les justes.",
+   "apres": "Job voudrait que Dieu le cache au séjour des morts, en hébreu *sheol*, puis se souvienne de lui. Le Christ est venu chercher ceux qui y attendaient : descendu au séjour des morts, il a délivré « ces âmes saintes, qui attendaient leur Libérateur » (Catéchisme, n° 633). Une ancienne homélie pour le Samedi saint, citée au même endroit, commence ainsi : « Un grand silence règne aujourd’hui sur la terre » (n° 635).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/14-13.htm (Strong 7585)",
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 633, 635)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "14:14",
+   "action": "reecrire",
+   "idee": "La résurrection des morts a été révélée peu à peu.",
+   "apres": "Job pose la question sans pouvoir y répondre : il attend sa “relève” comme un soldat attend la fin de son service, car “corvée” traduit ici l’hébreu *tsava*, le service armé. Dieu a fait connaître peu à peu ce que Job cherchait : « La résurrection des morts a été révélée progressivement par Dieu à son Peuple » (Catéchisme, n° 992). L’interrogation de Job appartient à ce chemin, qui aboutit au matin de Pâques.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/14-14.htm (Strong 6635, 2487)",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 992)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "15:7",
+   "action": "reecrire",
+   "idee": "Le Fils, Sagesse de Dieu, est engendré du Père avant tous les siècles.",
+   "apres": "Éliphaz raille Job : serait-il né avant les collines ? Il emploie les mots de la Sagesse divine, qui dit d’elle-même : “avant les collines, j’ai été enfantée” (Proverbes 8:25), avec le même verbe hébreu, *ḥul*, « être enfanté ». Le Nouveau Testament appelle le Christ “sagesse de Dieu” (1 Corinthiens 1:24), et le Credo le confesse « né du Père avant tous les siècles ». Ce qu’Éliphaz refuse à tout homme appartient au Fils éternel.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/15-7.htm (Strong 2342)",
+    "https://biblehub.com/text/proverbs/8-25.htm (Strong 2342)",
+    "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html (Credo de Nicée-Constantinople)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "16:10",
+   "action": "reecrire",
+   "idee": "Job outragé est une figure du Christ dans sa Passion.",
+   "apres": "Job décrit des hommes qui le giflent avec mépris. Le Serviteur annoncé par Isaïe livre “mes joues à ceux qui m’arrachaient la barbe” (Isaïe 50:6), et pendant la Passion, “d’autres le giflèrent” (Matthieu 26:67). Saint Grégoire le Grand voit en Job une figure du Rédempteur, qui devait venir avec son Corps, l’Église (Morales sur Job, préface, 14).",
+   "raison": "",
+   "sources": [
+    "https://lectionarycentral.com/GregoryMoralia/Preface.html (préface, 14)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "16:19",
+   "action": "reecrire",
+   "idee": "Le Christ est dans le ciel le défenseur qui intercède pour les hommes.",
+   "apres": "Abandonné de ses amis, Job sait qu’il a dans les cieux un témoin qui plaide pour lui. Saint Jean nomme ce défenseur : “nous avons un défenseur auprès du Père, Jésus Christ, le juste” (1 Jean 2:1), et la lettre aux Hébreux le dit “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25). « C’est Lui l’unique Intercesseur auprès du Père en faveur de tous les hommes, des pécheurs en particulier » (Catéchisme, n° 2634).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM (CEC 2634)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "17:3",
+   "action": "supprimer",
+   "idee": "Dieu dépose lui-même une caution pour Job.",
+   "apres": "",
+   "raison": "L’idée que Dieu fournit lui-même ce qui rachète l’homme est portée par Job 33:24 (la rançon que Dieu trouve) ; avec Job 9:33, 16:19 et 19:25, une note de plus sur le Christ médiateur redirait la même chose.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "18:14",
+   "action": "reecrire",
+   "idee": "Le Christ délivre de la peur de la mort.",
+   "apres": "Bildad appelle la mort “le Roi des terreurs” : un souverain qui règne sur l’homme par la peur. La lettre aux Hébreux annonce la fin de ce règne. Le Fils a pris notre chair et notre sang “afin de réduire à l’impuissance, par sa mort, celui qui détenait le pouvoir de la mort, c’est-à-dire le diable, et de délivrer ceux que la peur de la mort tenait esclaves” (Hébreux 2:14-15). Le chrétien meurt encore, mais il n’est plus l’esclave de cette peur.",
+   "raison": "",
+   "sources": [
+    "Hébreux 2:14-15 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "19:21",
+   "action": "supprimer",
+   "idee": "Job demande la pitié de ses amis.",
+   "apres": "",
+   "raison": "La note tirait le verset vers la prière pour les défunts par un usage liturgique ancien que la source n’a pas permis de vérifier ; le verset lui-même ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "19:25",
+   "action": "reecrire",
+   "idee": "Le Christ est le Rédempteur, le proche parent qui rachète l’homme.",
+   "apres": "“Rédempteur” traduit l’hébreu *go’el* : le plus proche parent, qui a le droit et le devoir de racheter son frère tombé dans la misère (Lévitique 25:25). Abandonné de tous, Job affirme que ce défenseur est vivant et qu’il se lèvera le dernier. Le Christ s’est fait ce parent : il a pris notre chair, il “n’a pas honte de les appeler frères” (Hébreux 2:11), et il les rachète.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/19-25.htm (Strong 1350)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "19:26",
+   "action": "reecrire",
+   "idee": "La résurrection de la chair : le corps est appelé à voir Dieu.",
+   "apres": "Job attend de voir Dieu après la destruction de sa peau : “dans ma chair, je verrai Dieu”. La foi de l’Église confesse la résurrection de la chair : le corps compte dans le salut, et il est appelé à vivre avec Dieu. Le quatrième concile du Latran l’a affirmé : « tous ressusciteront avec leur propre corps, qu’ils ont maintenant » (Catéchisme, n° 999). Le corps qui souffre aujourd’hui est celui-là même qui verra Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 999)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "19:27",
+   "action": "reecrire",
+   "idee": "La vision de Dieu face à face, bonheur du ciel.",
+   "apres": "Job insiste : c’est lui, de ses propres yeux, qui verra Dieu, et nul autre à sa place. L’Église appelle ce bonheur la vision béatifique. Saint Jean l’annonce : “nous le verrons tel qu’il est” (1 Jean 3:2). Le pape Benoît XII l’a défini : les âmes des justes voient Dieu face à face, tel qu’il est (Catéchisme, n° 1023).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM (CEC 1023, Benoît XII : DS 1000)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "20:20",
+   "action": "supprimer",
+   "idee": "L’avidité du méchant.",
+   "apres": "",
+   "raison": "Mise en garde générale contre l’avidité, qui conviendrait sous des dizaines d’autres versets ; dans la bouche de Çophar, le verset ne porte pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "21:7",
+   "action": "reecrire",
+   "idee": "Le sort terrestre ne donne pas le dernier mot : Dieu juge au-delà de la mort.",
+   "apres": "Job voit des méchants vieillir dans la prospérité, et ce spectacle contredit la thèse de ses amis. Jésus éclaire cette question par la parabole du riche et de Lazare. Après la mort, Abraham dit au riche : “tu as reçu tes biens durant ta vie, et Lazare, lui, les maux ; maintenant, ici, il est consolé, et toi, tu souffres” (Luc 16:25). Le bonheur d’un homme sur la terre ne dit pas ce que Dieu pense de lui.",
+   "raison": "",
+   "sources": [
+    "Luc 16:19-25 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "22:2",
+   "action": "reecrire",
+   "idee": "Dieu n’a besoin de rien : il crée pour donner, par amour.",
+   "apres": "Éliphaz dit vrai : l’homme n’ajoute rien à Dieu, qui se suffit à lui-même. Le concile Vatican I l’enseigne : Dieu a créé « non pour augmenter sa béatitude, ni pour acquérir sa perfection, mais pour la manifester » par les biens qu’il accorde à ses créatures (Catéchisme, n° 293). Éliphaz en tire une conclusion fausse, que la conduite de Job n’importe pas à Dieu. Or c’est par amour, sans en avoir besoin, que Dieu se soucie de l’homme.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 293)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "22:22",
+   "action": "supprimer",
+   "idee": "Recevoir la parole de Dieu dans son cœur.",
+   "apres": "",
+   "raison": "Conseil général d’accueillir la parole de Dieu, qui conviendrait sous de nombreux versets ; la note n’avait pas d’idée de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "23:8",
+   "action": "reecrire",
+   "idee": "La foi éprouvée : Dieu semble absent, et le croyant marche sans voir.",
+   "apres": "À l’est, à l’ouest, au nord, au sud : Job cherche Dieu de tous côtés et ne le voit nulle part. Le Catéchisme le reconnaît : « nous cheminons dans la foi, non dans la claire vision », et « la foi peut être mise à l’épreuve » (n° 164). Il dit que la Vierge Marie elle-même est allée jusque dans la « nuit de la foi » (n° 165). Dieu n’en est pas moins là, comme Job le dira aussitôt (Job 23:10).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 164-165)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "23:10",
+   "action": "reecrire",
+   "idee": "L’épreuve purifie la foi comme le feu affine l’or.",
+   "apres": "Job ne voit plus Dieu, et il sait pourtant que Dieu voit son chemin. Il compare son épreuve au feu qui affine l’or : elle le rendra plus pur. Saint Pierre reprend l’image pour les chrétiens éprouvés : “la valeur éprouvée de votre foi, plus précieuse que l’or périssable que l’on éprouve pourtant par le feu” sera reconnue “digne de louange, de gloire et d’honneur, lorsque se révélera Jésus Christ” (1 Pierre 1:7).",
+   "raison": "",
+   "sources": [
+    "1 Pierre 1:7 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "24:12",
+   "action": "reecrire",
+   "idee": "Le cri des opprimés monte vers Dieu, qui l’entend.",
+   "apres": "Job accuse Dieu de rester sourd au cri des blessés de la ville. L’Écriture lui répond par la parole de Dieu à Moïse : “j’ai entendu le cri que lui arrachent ses oppresseurs ; oui, je connais ses souffrances” (Exode 3:7). L’Église compte ce cri parmi ceux qui « crient vers le ciel » : celui du peuple opprimé, de l’étranger, de la veuve et de l’orphelin, et l’injustice envers le salarié (Catéchisme, n° 1867).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (CEC 1867)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "24:16",
+   "action": "reecrire",
+   "idee": "Celui qui fait le mal fuit la lumière, qui est le Christ.",
+   "apres": "Les malfaiteurs dont parle Job agissent la nuit et se terrent le jour : “ils ne connaissent pas la lumière”. Jésus donne la raison de cette fuite : “celui qui fait le mal hait la lumière : il ne vient pas à la lumière, de peur que ses œuvres ne soient dévoilées” (Jean 3:20). Cette lumière, Jésus dit qu’elle est lui-même : “Je suis la lumière du monde” (Jean 8:12).",
+   "raison": "",
+   "sources": [
+    "Jean 3:20 ; 8:12 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "25:6",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu a pris sur lui l’abaissement de l’homme.",
+   "apres": "Bildad réduit l’homme à un ver, en hébreu *tola’at*. Le Psaume 22 met le même mot dans la bouche du juste persécuté : “Mais moi, je suis un ver, non plus un homme” (Psaumes 22:7). Jésus a crié sur la croix le début de ce psaume (Matthieu 27:46). Le Fils de Dieu a pris sur lui cet abaissement, et c’est en lui que l’homme découvre sa grandeur : selon le concile Vatican II, le Christ manifeste pleinement l’homme à lui-même (Gaudium et spes, n° 22).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/25-6.htm (Strong 8438)",
+    "https://biblehub.com/text/psalms/22-6.htm (Strong 8438)",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html (n° 22)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "26:14",
+   "action": "supprimer",
+   "idee": "Nous ne percevons que la frange des œuvres de Dieu.",
+   "apres": "",
+   "raison": "L’incompréhensibilité de Dieu est portée par Job 11:7, et la connaissance de Dieu par ses œuvres par Job 12:7 ; une troisième note redirait la même chose.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "27:6",
+   "action": "reecrire",
+   "idee": "Une conscience en paix ne justifie pas : le jugement appartient à Dieu.",
+   "apres": "Job tient à sa justice, et sa conscience ne lui reproche rien. Le concile Vatican II appelle la conscience le centre le plus secret de l’homme, où il est seul avec Dieu (Gaudium et spes, n° 16), et Job a raison de s’y tenir. Paul parle presque comme lui, puis ajoute : “Ma conscience, il est vrai, ne me reproche rien, mais ce n’est pas pour autant que je suis justifié : celui qui me juge, c’est le Seigneur” (1 Corinthiens 4:4).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html (n° 16)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "28:23",
+   "action": "supprimer",
+   "idee": "Dieu seul connaît le chemin de la Sagesse.",
+   "apres": "",
+   "raison": "La Sagesse divine reconnue dans le Fils est portée par Job 15:7 ; au même chapitre, Job 28:28 porte la sagesse que Dieu donne à l’homme.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "28:28",
+   "action": "reecrire",
+   "idee": "La crainte filiale de Dieu est le commencement de la sagesse.",
+   "apres": "Le poème s’achève sur la sagesse que Dieu donne à l’homme : craindre le Seigneur. Les Proverbes le disent aussi : “Le commencement de la sagesse, c’est la crainte du Seigneur” (Proverbes 9:10). Saint Thomas d’Aquin distingue la crainte servile, qui redoute la punition, de la crainte filiale, celle de l’enfant qui redoute d’offenser son père (Somme théologique, II-II, q. 19, a. 2). C’est la crainte filiale qui est un don de l’Esprit Saint (a. 9 ; Catéchisme, n° 1831).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3019.htm (II-II, q. 19, a. 2 et 9)",
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM (CEC 1831)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "29:15",
+   "action": "reecrire",
+   "idee": "Le secours apporté aux infirmes annonce et prolonge l’œuvre du Christ.",
+   "apres": "Job a été pour l’aveugle et le boiteux ce qui leur manquait. Jésus donne ces infirmités guéries comme signes de sa venue : “les aveugles retrouvent la vue, les boiteux marchent” (Matthieu 11:5). Il dit aussi que le bien fait au plus petit lui est fait à lui-même : “c’est à moi que vous l’avez fait” (Matthieu 25:40). L’amour de l’Église pour les pauvres « fait partie de sa tradition constante » (Catéchisme, n° 2444).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2444)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "30:20",
+   "action": "reecrire",
+   "idee": "Le Christ a fait sien le cri de celui que Dieu semble abandonner.",
+   "apres": "Job crie, et Dieu se tait. Ce silence, le Christ l’a traversé : sur la croix, il a crié “Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ?” (Marc 15:34), les premiers mots d’un psaume de détresse. Le Catéchisme précise qu’il a dit ces mots en notre nom (n° 603). Celui qui crie vers Dieu sans recevoir de réponse ne prie donc pas seul : le Fils a prié ainsi avant lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 603)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "31:1",
+   "action": "reecrire",
+   "idee": "La pureté du cœur commence par la garde du regard.",
+   "apres": "Job a conclu “une alliance avec mes yeux” : il garde son regard pour garder son cœur. Jésus situe la pureté au même endroit : “tout homme qui regarde une femme avec convoitise a déjà commis l’adultère avec elle dans son cœur” (Matthieu 5:28). Le Catéchisme rattache cette pureté à la sixième béatitude : « Bienheureux les cœurs purs, car ils verront Dieu » (n° 2518).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8L.HTM (CEC 2518)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "31:15",
+   "action": "reecrire",
+   "idee": "Tous les hommes, maîtres et serviteurs, ont la même dignité, reçue du même Créateur.",
+   "apres": "Job s’interdit de mépriser son serviteur pour une raison de foi : le même Dieu les a formés tous deux dans le sein de leur mère. La dignité de l’homme vient de son Créateur, et elle est la même pour le maître et pour l’esclave. « Créés à l’image du Dieu unique, dotés d’une même âme raisonnable, tous les hommes ont même nature et même origine » (Catéchisme, n° 1934).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6J.HTM (CEC 1934)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "31:17",
+   "action": "reecrire",
+   "idee": "Partager avec le pauvre est un devoir de justice.",
+   "apres": "Job n’a pas mangé seul son pain : l’orphelin en a eu sa part. Pour la foi chrétienne, ce partage relève de la justice autant que de la générosité. Le Catéchisme cite saint Jean Chrysostome : « Ne pas faire participer les pauvres à ses propres biens, c’est les voler et leur enlever la vie » (n° 2446).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2446)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "31:29",
+   "action": "reecrire",
+   "idee": "L’amour des ennemis refuse de se réjouir de leur malheur.",
+   "apres": "Job ne s’est pas réjoui du malheur de son ennemi. Il pratique déjà ce que Jésus demandera : “aimez vos ennemis et priez pour ceux qui vous persécutent” (Matthieu 5:44). La charité chrétienne prend sa source dans l’amour même de Dieu : le Christ est mort par amour pour nous alors que nous étions encore ses ennemis (Catéchisme, n° 1825 ; Romains 5:10). Celui qui a été aimé ainsi ne peut se réjouir de la chute d’un adversaire.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1825)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "31:33",
+   "action": "reecrire",
+   "idee": "L’aveu de la faute, contraire de la cachette d’Adam, libère.",
+   "apres": "Après la faute, l’homme et sa femme se cachèrent “parmi les arbres du jardin” (Genèse 3:8). Job affirme n’avoir jamais caché ainsi ses fautes. L’aveu fait le chemin inverse : dans le sacrement de pénitence, on nomme ses péchés devant Dieu pour en recevoir le pardon. Le Catéchisme remarque que « la confession des péchés (l’aveu), même d’un point de vue simplement humain, nous libère » (n° 1455).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM (CEC 1455)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "32:8",
+   "action": "supprimer",
+   "idee": "L’esprit de Dieu donne l’intelligence.",
+   "apres": "",
+   "raison": "L’Esprit qui donne la vie est porté par le verset voisin, Job 33:4, qui le dit plus fortement ; les dons de l’Esprit Saint sont évoqués sous Job 28:28.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "33:4",
+   "action": "reecrire",
+   "idee": "L’Esprit de Dieu est à l’origine de la vie de toute créature.",
+   "apres": "Élihou se sait fait par l’Esprit de Dieu, animé par le souffle du Tout-Puissant. Il reprend le récit de la création, où Dieu “insuffla dans ses narines un souffle de vie” (Genèse 2:7). « La Parole de Dieu et son Souffle sont à l’origine de l’être et de la vie de toute créature » (Catéchisme, n° 703). Le Credo confesse l’Esprit Saint « qui est Seigneur et qui donne la vie ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1W.HTM (CEC 703)",
+    "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html (Credo de Nicée-Constantinople)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "33:23",
+   "action": "reecrire",
+   "idee": "Dieu donne à chacun un ange qui le garde et le conduit vers lui.",
+   "apres": "L’ange dont parle Élihou est en hébreu *mal’akh*, « envoyé », et *melits*, « interprète » : il fait comprendre à l’homme ce que Dieu attend de lui et le ramène au Seigneur. L’Église croit que Dieu donne à chacun un tel compagnon. Saint Basile l’écrit, cité au Catéchisme : « Chaque fidèle a à ses côtés un ange comme protecteur et pasteur pour le conduire à la vie » (n° 336).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/33-23.htm (Strong 4397, 3887)",
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (CEC 336)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "33:24",
+   "action": "reecrire",
+   "idee": "Dieu trouve lui-même la rançon de l’homme : son Fils.",
+   "apres": "“Rançon” traduit l’hébreu *kofer*, le prix payé pour racheter une vie. Ici, c’est Dieu qui le trouve, et l’homme est délivré de la fosse sans avoir rien payé. Jésus dit de lui-même qu’il est venu “donner sa vie en rançon pour la multitude” (Marc 10:45). Le salut est un rachat que Dieu accomplit lui-même, en livrant son Fils.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/job/33-24.htm (Strong 3724)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "34:12",
+   "action": "reecrire",
+   "idee": "Dieu n’est en aucune façon la cause du mal moral.",
+   "apres": "Élihou défend Dieu : il ne fait pas le mal et ne fausse pas le droit. La lettre de Jacques le dit aussi : “Dieu ne peut être tenté par le mal, et lui-même ne tente personne” (Jacques 1:13). L’Église l’enseigne : « Dieu n’est en aucune façon, ni directement ni indirectement, la cause du mal moral » (Catéchisme, n° 311). Le mal moral vient du mauvais usage que la créature fait de sa liberté.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 311)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "35:10",
+   "action": "reecrire",
+   "idee": "Dieu fait naître la louange au cœur de l’épreuve.",
+   "apres": "Élihou appelle Dieu celui “qui fait monter des chants dans la nuit”. Le psalmiste l’a vécu : “la nuit, son chant est avec moi” (Psaumes 42:9). En prison, “vers minuit, Paul et Silas priaient et chantaient les louanges de Dieu” (Actes des Apôtres 16:25). Dans l’épreuve, la louange vient de Dieu lui-même, qui la fait naître.",
+   "raison": "",
+   "sources": [
+    "Psaumes 42:9 ; Actes 16:25 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "36:15",
+   "action": "supprimer",
+   "idee": "Dieu ouvre l’oreille par l’épreuve.",
+   "apres": "",
+   "raison": "L’épreuve comme éducation donnée par Dieu est portée par Job 5:17, qui s’appuie sur la lettre aux Hébreux ; une seconde note redirait la même idée.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "37:14",
+   "action": "supprimer",
+   "idee": "Considérer les merveilles de Dieu.",
+   "apres": "",
+   "raison": "La beauté de la création qui conduit à Dieu est portée par Job 12:7 ; le verset n’ajoute rien qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "38:1",
+   "action": "reecrire",
+   "idee": "Dieu répond en se montrant ; ses voies se comprendront face à face.",
+   "apres": "Après tant de discours, Dieu parle enfin, “du sein de la tempête et des nuées”. Il ne donne pas à Job la raison de son épreuve, il se montre à lui. Saint Thomas d’Aquin voyait dans tout le livre une démonstration que les affaires humaines sont gouvernées par la providence de Dieu (Exposition littérale sur Job, prologue). Ses voies restent souvent cachées, et le Catéchisme le reconnaît : nous ne les comprendrons pleinement que lorsque nous verrons Dieu « face à face » (n° 314).",
+   "raison": "",
+   "sources": [
+    "https://livingbulwark.net/on-gods-providence-in-human-affairs/ (Thomas d’Aquin, Expositio super Iob, prologue)",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 314)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "38:4",
+   "action": "reecrire",
+   "idee": "Dieu a créé seul, librement, sans besoin ni aide.",
+   "apres": "Dieu rappelle à Job qu’il n’était pas là quand la terre a été fondée. Personne n’a aidé Dieu à créer : « Dieu n’a besoin de rien de préexistant ni d’aucune aide pour créer » (Catéchisme, n° 296). Le monde vient de sa sagesse et de sa liberté : il « n’est pas le produit d’une nécessité quelconque, d’un destin aveugle ou du hasard » (n° 295). Devant ce dessein, l’homme qui voudrait juger Dieu découvre qu’il arrive après.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 295-296)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "38:7",
+   "action": "reecrire",
+   "idee": "Les anges sont là dès la création, et l’Église s’unit à leur louange.",
+   "apres": "Les “fils de Dieu” qui crient de joie sont les anges. Le Catéchisme cite ce verset pour dire qu’ils sont là « dès la création » (n° 332) : avant l’homme, des créatures purement spirituelles louaient déjà leur Créateur. L’Église se joint à cette louange : « Dans sa liturgie, l’Église se joint aux anges pour adorer le Dieu trois fois saint » (n° 335).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (CEC 330, 332, 335)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "38:11",
+   "action": "reecrire",
+   "idee": "Celui qui commande à la mer est le Créateur : Jésus le fait.",
+   "apres": "Dieu fixe à la mer une limite qu’elle ne franchit pas : elle obéit à sa parole. L’Église lit ce passage au douzième dimanche du temps ordinaire de l’année B, avec l’Évangile de la tempête apaisée (Marc 4:35-41). Jésus menace le vent, la mer se calme, et les disciples se demandent : “Qui est-il donc, pour que même le vent et la mer lui obéissent ?” (Marc 4:41). Job donne la réponse : la mer n’obéit qu’à son Créateur.",
+   "raison": "",
+   "sources": [
+    "https://www.vaticannews.va/fr/evangile-du-jour/2024/06/23.html (12e dimanche B : Jb 38, 1.8-11 ; Mc 4, 35-41)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "38:17",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité tient les clés de la mort.",
+   "apres": "Aucun homme n’a vu les portes de la mort pour en revenir. Le Christ les a franchies et il en est revenu vainqueur : “J’étais mort, et voici que je suis vivant pour les siècles des siècles ; je tiens les clés de la mort et du séjour des morts” (Apocalypse 1:18). Il a promis à son Église que “les portes du séjour des morts ne l’emporteront pas sur elle” (Matthieu 16:18).",
+   "raison": "",
+   "sources": [
+    "Apocalypse 1:18 ; Matthieu 16:18 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "38:41",
+   "action": "reecrire",
+   "idee": "Dieu prend soin de toute créature, et plus encore de l’homme.",
+   "apres": "Dieu nourrit les petits du corbeau quand ils crient vers lui. Jésus prend le même oiseau pour exemple : “Observez les corbeaux : ils ne sèment ni ne moissonnent, ils n’ont ni cellier ni grenier, et Dieu les nourrit. Combien valez-vous plus que les oiseaux !” (Luc 12:24). Les animaux sont des créatures de Dieu, qui « les entoure de sa sollicitude providentielle » (Catéchisme, n° 2416), et l’homme compte plus encore à ses yeux.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM (CEC 2416)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "40:4",
+   "action": "reecrire",
+   "idee": "Le silence de l’adoration devant la grandeur de Dieu.",
+   "apres": "Job, qui voulait plaider contre Dieu, met la main sur sa bouche. Son silence est celui de l’adoration devant une grandeur qui le dépasse. Le prophète Habacuc le demande à toute la terre : “Le Seigneur, lui, est dans son saint temple : silence devant lui, terre entière !” (Habacuc 2:20). La messe garde ce silence : selon le Missel romain, il « fait partie de la célébration », après les lectures ou l’homélie et après la communion (Présentation générale, n° 45).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_fr.html (n° 45)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "40:8",
+   "action": "reecrire",
+   "idee": "La créature ne peut se faire juge de son Créateur.",
+   "apres": "Dieu met au jour la pente de Job : pour défendre sa propre justice, il en vient à accuser celle de Dieu. Dieu ne lui reproche pas d’avoir crié vers lui, puisqu’il dira que Job a parlé de lui avec droiture (Job 42:7). Il lui refuse le droit de le juger. Paul pose la même question à qui conteste Dieu : “qui es-tu donc, ô homme, pour discuter avec Dieu ?” (Romains 9:20).",
+   "raison": "",
+   "sources": [
+    "Romains 9:20 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "40:25",
+   "action": "reecrire",
+   "idee": "Le Christ prend le démon à l’hameçon de son humanité.",
+   "apres": "Aucun homme ne peut prendre le Léviathan à l’hameçon. Saint Grégoire le Grand voit dans ce monstre une figure du diable, et dans l’hameçon le mystère de l’Incarnation : le diable s’est jeté sur l’appât, le corps mortel du Christ, et la pointe de sa divinité l’a transpercé (Morales sur Job, livre XXXIII, 17). Ce que nul homme ne pouvait faire, le Christ l’a fait par sa mort et sa résurrection.",
+   "raison": "",
+   "sources": [
+    "https://lectionarycentral.com/GregoryMoralia/Book33.html (livre XXXIII, 17)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "41:3",
+   "action": "reecrire",
+   "idee": "La grâce est gratuite : l’homme n’a aucun droit strict sur Dieu.",
+   "apres": "Paul reprend cette question au terme de sa méditation sur le salut : “qui lui a donné le premier, pour devoir être payé de retour ?” (Romains 11:35). Personne n’a de créance sur Dieu. « À l’égard de Dieu, il n’y a pas, au sens d’un droit strict, de mérite de la part de l’homme » (Catéchisme, n° 2007). Si le croyant peut mériter, c’est que « Dieu a librement disposé d’associer l’homme à l’œuvre de sa grâce » (n° 2008).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (CEC 2007-2008)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "41:26",
+   "action": "supprimer",
+   "idee": "Le Léviathan, roi des orgueilleux.",
+   "apres": "",
+   "raison": "Le Léviathan figure du diable est porté par Job 40:25 ; la note sur l’orgueil, premier des péchés capitaux, conviendrait sous bien d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "job",
+   "ref": "42:2",
+   "action": "reecrire",
+   "idee": "La toute-puissance de Dieu, seule nommée dans le Credo.",
+   "apres": "Au terme de son épreuve, Job commence sa réponse par un acte de foi : Dieu peut tout. C’est le seul attribut de Dieu que nomme la profession de foi : « De tous les attributs divins, seule la Toute-Puissance de Dieu est nommée dans le Symbole » (Catéchisme, n° 268). Job la confesse après l’avoir éprouvée au plus bas de sa faiblesse, quand rien ne la laissait voir.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM (CEC 268)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "42:5",
+   "action": "reecrire",
+   "idee": "La foi passe de l’ouï-dire à la rencontre, avant-goût de la vision.",
+   "apres": "Job connaissait Dieu “par ouï-dire”, par ce qu’on lui en avait appris. Il le connaît maintenant par une rencontre, et cette rencontre lui suffit, alors qu’il ne sait toujours pas pourquoi il a souffert. Ici-bas, “nous marchons dans la foi, non dans la vision” (2 Corinthiens 5:7). La foi nous fait pourtant « goûter comme à l’avance, la joie et la lumière de la vision béatifique » (Catéchisme, n° 163).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 163)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "42:6",
+   "action": "reecrire",
+   "idee": "La conversion naît de la rencontre de Dieu.",
+   "apres": "Job ne se reconnaît pas coupable des fautes que ses amis lui prêtaient. Il se repent d’avoir parlé de Dieu “sans comprendre” (Job 42:3), et se tient comme Abraham devant le Seigneur, “poussière et cendre” (Genèse 18:27). Sa conversion naît de la rencontre de Dieu. Le Catéchisme la décrit comme « une réorientation radicale de toute la vie », un retour vers Dieu de tout son cœur (n° 1431).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1431)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "42:7",
+   "action": "reecrire",
+   "idee": "Toute souffrance n’est pas la punition d’une faute.",
+   "apres": "Dieu donne tort aux amis de Job, qui voyaient dans son malheur le châtiment d’une faute cachée. Jésus refusera le même raisonnement devant l’aveugle-né : “Ni lui ni ses parents n’ont péché” (Jean 9:3). Saint Jean-Paul II lit ainsi le livre de Job : il n’est pas vrai « que toute souffrance soit une conséquence de la faute et ait un caractère de punition » (Salvifici doloris, n° 11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html (n° 11)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "42:10",
+   "action": "reecrire",
+   "idee": "Le pardon change l’offense en intercession.",
+   "apres": "Le sort de Job change au moment où il prie pour ses amis, ceux-là mêmes qui l’avaient blessé. Dieu l’avait annoncé : “Mon serviteur Job priera pour vous” (Job 42:8). Le Catéchisme décrit ce qui se passe dans un cœur qui pardonne : livré à l’Esprit Saint, il change la blessure en compassion et purifie la mémoire « en transformant l’offense en intercession » (n° 2843).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM (CEC 2843)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "42:12",
+   "action": "reecrire",
+   "idee": "Dieu récompense la persévérance, et sa récompense achevée est la vie éternelle.",
+   "apres": "La lettre de Jacques donne la fin de Job en exemple aux chrétiens éprouvés : “Vous avez entendu parler de la persévérance de Job, et vous avez vu la fin que le Seigneur lui a ménagée, car le Seigneur est plein de tendresse et de miséricorde” (Jacques 5:11). Jésus promet à qui a tout quitté pour lui qu’il “recevra le centuple, et il aura en héritage la vie éternelle” (Matthieu 19:29). Les biens rendus à Job annoncent ce don plus grand.",
+   "raison": "",
+   "sources": [
+    "Jacques 5:11 ; Matthieu 19:29 (Bible du site)"
+   ]
+  },
+  {
+   "livre": "job",
+   "ref": "42:17",
+   "action": "reecrire",
+   "idee": "Job ressuscitera avec ceux que le Seigneur ressuscite.",
+   "apres": "La traduction grecque ancienne, la Septante, ajoute à la fin du livre une phrase, reprise ici : “Il est écrit qu’il ressuscitera avec ceux que le Seigneur ressuscite.” Ce que Job cherchait à tâtons (Job 14:14) y est dit clairement. Jésus le promet à tout croyant : “moi, je le ressusciterai au dernier jour” (Jean 6:40), et l’Église confesse que « ceux qui auront fait le bien ressusciteront pour la vie » (Catéchisme, n° 998).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/sep/job/42.htm (Job 42:17A, Septante)",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 998)"
+   ]
+  }
+ ]
+}

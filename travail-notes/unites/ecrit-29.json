@@ -1,0 +1,986 @@
+{
+ "unite": 29,
+ "decisions": [
+  {
+   "livre": "jonas",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "L’appel de Dieu tient malgré la fuite de celui qu’il a appelé.",
+   "apres": "La parole est la même qu’au début du livre (Jonas 1:2). Dieu n’a pas cherché un autre prophète : celui qui avait fui vers Tarsis, il le renvoie à la même mission. Son appel tient malgré la fuite de l’appelé, comme Paul le dit d’Israël : “les dons de Dieu et son appel sont irrévocables” (Romains 11:29). Le pécheur qui revient retrouve la place que Dieu lui avait donnée.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "3:4",
+   "action": "reecrire",
+   "idee": "Le délai de quarante jours est un temps de grâce offert pour la conversion, que l’Église reprend dans le Carême.",
+   "apres": "La menace porte en elle un délai : quarante jours. Dieu annonce la ruine en laissant à la ville le temps de se retourner, et elle se retourne (Jonas 3:10). Ces quarante jours sont devenus ceux du Carême : chaque année, dit le Catéchisme, l’Église s’unit par les quarante jours du Grand Carême « au mystère de Jésus au désert » (n° 540).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 540)"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "La foi prompte des païens de Ninive juge ceux qui entendent le Christ lui-même.",
+   "apres": "Les gens de Ninive croient d’abord, puis ils jeûnent. Ce sont des païens, qui n’ont entendu qu’une phrase d’un prophète étranger. Jésus les donne en exemple à ceux qui l’écoutent : “les habitants de Ninive se lèveront avec cette génération, et ils la condamneront ; car ils se sont convertis en écoutant la prédication de Jonas, et il y a ici bien plus que Jonas” (Luc 11:32). L’Église lit ce chapitre et cet évangile le même jour, dans la première semaine du Carême.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.aelf.org/2026-02-25/romain/messe (mercredi de la 1re semaine de Carême : Jon 3, 1-10 ; Lc 11, 29-32)"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "3:6",
+   "action": "supprimer",
+   "idee": "Le sac et la cendre, signes de pénitence.",
+   "apres": "",
+   "raison": "Le sens des gestes de pénitence, qui expriment le retour du cœur, est porté par la note de Joël 2:13 ; la foi et la conversion de Ninive ont leurs notes en Jonas 3:5 et 3:10.",
+   "sources": []
+  },
+  {
+   "livre": "jonas",
+   "ref": "3:8",
+   "action": "supprimer",
+   "idee": "La conversion change la conduite.",
+   "apres": "",
+   "raison": "L’idée (se détourner de sa mauvaise conduite) est dite par le texte même de Jonas 3:10, qui a sa note ; la note reprenait une définition générale de la pénitence qui conviendrait sous de nombreux versets.",
+   "sources": []
+  },
+  {
+   "livre": "jonas",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "L’espérance du pécheur attend le pardon comme une grâce, sans l’exiger.",
+   "apres": "“Qui sait ?” Le roi ne réclame rien : il sait que le pardon dépend de Dieu seul, et il espère quand même. Il fait sa part, le jeûne et l’abandon de la violence, sans savoir ce que Dieu décidera. Joël appelle Israël à la même espérance, avec les mêmes mots : “Qui sait s’il ne reviendra pas et ne se ravisera pas” (Joël 2:14). L’espérance du pécheur attend la miséricorde comme une grâce.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "3:10",
+   "action": "reecrire",
+   "idee": "Dieu ne change pas : sa menace était conditionnelle, et c’est Ninive qui a changé.",
+   "apres": "Dieu “renonça au malheur” : sa menace était conditionnelle, comme il l’explique à Jérémie : “si cette nation, que j’avais menacée, revient de sa méchanceté, alors je renonce au malheur que j’avais résolu de lui faire” (Jérémie 18:8). Saint Thomas d’Aquin cite ce passage pour montrer que la volonté de Dieu est immuable : avec saint Grégoire, il dit que Dieu change sa sentence, non son dessein (Somme théologique, I, q. 19, a. 7). Ninive a changé ; Dieu voulait depuis toujours qu’elle vive.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.newadvent.org/summa/1019.htm (I, q. 19, a. 7, ad 2)"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "4:1",
+   "action": "reecrire",
+   "idee": "Jonas s’irrite de la miséricorde faite aux autres, comme le fils aîné de la parabole.",
+   "apres": "L’hébreu dit littéralement : « ce fut un mal pour Jonas, un grand mal ». Le mot *ra‘ah*, « mal », est celui qui désignait la méchanceté de Ninive et le malheur dont Dieu l’avait menacée (Jonas 3:10). Dieu a renoncé au mal, et Jonas ressent ce pardon comme un mal. Jésus peint le même cœur dans le fils aîné, devant le pardon accordé à son frère : “le fils aîné se mit en colère et refusait d’entrer” (Luc 15:28).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/interlinear/jonah/4-1.htm",
+    "https://biblehub.com/interlinear/jonah/3-10.htm"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "La miséricorde qui scandalise Jonas est le nom même que Dieu a révélé à Moïse.",
+   "apres": "Jonas cite presque mot pour mot ce que Dieu a proclamé de lui-même devant Moïse, après le veau d’or : “Dieu plein de tendresse et de bienveillance, lent à la colère, riche en amour et en fidélité” (Exode 34:6). Le Catéchisme y voit la révélation du nom de Dieu, un Dieu qui pardonne (n° 210-211). Jonas connaît bien ce nom. C’est même pour cela qu’il a fui : il ne voulait pas que cette miséricorde atteigne Ninive, l’ennemie de son peuple.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 210-211)"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "Dieu reprend la colère par une question qui éveille la conscience, comme il l’avait fait pour Caïn.",
+   "apres": "À la colère de Jonas, Dieu répond par une question. Il avait parlé de même à Caïn, irrité de la faveur faite à son frère : “Pourquoi es-tu irrité ? Pourquoi ton visage est-il fermé ?” (Genèse 4:6). La question laisse le coupable libre de rentrer en lui-même et de juger ce qui l’habite. Dieu la reposera à Jonas (Jonas 4:9), avec la même patience.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jonas",
+   "ref": "4:6",
+   "action": "supprimer",
+   "idee": "Le ricin, ombre de passage.",
+   "apres": "",
+   "raison": "La note portait sur le nom de la plante et une querelle de traduction, sans point de foi propre ; la leçon que Dieu tire du ricin est portée par la note de Jonas 4:11.",
+   "sources": []
+  },
+  {
+   "livre": "jonas",
+   "ref": "4:11",
+   "action": "reecrire",
+   "idee": "La pitié de Dieu s’étend à tous les hommes, même aux ennemis de son peuple.",
+   "apres": "Dieu a pitié de Ninive, capitale de l’Assyrie, l’ennemie d’Israël : des foules “incapables de distinguer leur droite de leur gauche”, et jusqu’à leurs bêtes. Sa pitié passe les frontières de son peuple. Le livre s’arrête sur cette question, sans donner la réponse de Jonas, comme si chaque lecteur devait la donner à sa place. Paul dit la même volonté de Dieu, “qui veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité” (1 Timothée 2:4).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Le nom du prophète confesse que Dieu est sans égal, et son livre montre qu’il l’est par son pardon.",
+   "apres": "Le nom de Michée, en hébreu *Mikah*, abrège un nom plus long qui veut dire « Qui est comme le Seigneur ? ». Israël avait chanté cette question après la traversée de la mer : “Qui est comme toi parmi les dieux, Seigneur ?” (Exode 15:11). Le livre de Michée s’achève sur elle : “Quel Dieu est semblable à toi, qui enlève la faute et pardonne la révolte au reste de son héritage ?” (Michée 7:18). Ce qui rend Dieu sans égal, pour Michée, c’est son pardon.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/hebrew/4318.htm",
+    "https://biblehub.com/interlinear/micah/7-18.htm"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "1:3",
+   "action": "supprimer",
+   "idee": "Le Seigneur vient juger.",
+   "apres": "",
+   "raison": "Image de la venue de Dieu commune à de nombreux oracles ; la note y plaquait le jugement dernier et l’Avent sans point propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "1:7",
+   "action": "supprimer",
+   "idee": "Les idoles de Samarie brisées.",
+   "apres": "",
+   "raison": "Note générale sur l’idolâtrie, qui conviendrait sous des dizaines de versets ; l’idée est portée par la note de Michée 5:9.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "1:13",
+   "action": "supprimer",
+   "idee": "Lakish, commencement du péché.",
+   "apres": "",
+   "raison": "La note tirait du verset une leçon générale sur le scandale, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "Le péché naît dans la convoitise du cœur avant de passer à la main : c’est ce que vise le dernier commandement.",
+   "apres": "Le verbe “convoitent” traduit l’hébreu *ḥamad*, celui du dernier commandement : “Tu ne convoiteras pas la maison de ton prochain”, ni son champ (Exode 20:17). Michée montre le chemin du péché : le désir d’abord, puis la main qui s’empare, et la famille dépouillée. La Loi juge déjà le désir, et Jésus en donne la raison : “c’est du cœur que sortent les pensées mauvaises”, et avec elles les vols (Matthieu 15:19).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/interlinear/micah/2-2.htm",
+    "https://biblehub.com/hebrew/2530.htm"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "Un peuple qui choisit ses prophètes selon ses désirs se ferme à la parole de Dieu.",
+   "apres": "Le peuple choisit ses prophètes : il veut entendre parler de vin, et non de conversion. Michée accuse ici ceux qui écoutent autant que les faux prophètes. Paul annonce le même danger pour l’Église : “un temps viendra où les hommes ne supporteront plus la saine doctrine ; au gré de leurs propres désirs, l’oreille les démangeant, ils s’entoureront d’une foule d’enseignants” (2 Timothée 4:3). La parole de Dieu se reçoit telle qu’il la donne.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "2:12",
+   "action": "supprimer",
+   "idee": "Le rassemblement du reste.",
+   "apres": "",
+   "raison": "L’idée du reste rassemblé par Dieu est portée par la note de Michée 4:6, et celle du pasteur qui conduit le troupeau par la note du verset suivant (Michée 2:13).",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "2:13",
+   "action": "reecrire",
+   "idee": "Le Seigneur lui-même ouvre le passage et marche en tête de son troupeau, comme le Christ bon pasteur.",
+   "apres": "“Celui qui ouvre la brèche” passe le premier à travers le mur, et le troupeau sort derrière lui. La fin du verset dit qui il est : “le Seigneur est à leur tête”. Jésus se présente de la même façon : le bon pasteur fait sortir ses brebis, “il marche à leur tête, et les brebis le suivent” (Jean 10:4). Il est aussi la porte : “Si quelqu’un entre par moi, il sera sauvé” (Jean 10:9).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "3:1",
+   "action": "supprimer",
+   "idee": "Les chefs doivent connaître le droit.",
+   "apres": "",
+   "raison": "Leçon générale sur l’autorité comme service, qui conviendrait sous de nombreux versets ; l’idée du droit que Dieu attend est portée par la note de Michée 6:8.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Les dons de Dieu se donnent gratuitement ; les vendre est un péché.",
+   "apres": "Ces prophètes ajustent leur message à ce qu’on leur donne : la paix pour qui les nourrit, la guerre pour qui ne paie pas. Jésus pose la règle inverse en envoyant les Douze : “Vous avez reçu gratuitement : donnez gratuitement” (Matthieu 10:8). Pierre la rappelle à Simon le magicien : “tu as cru acheter le don de Dieu à prix d’argent !” (Actes des Apôtres 8:20). L’Église a gardé son nom pour ce péché, la simonie, « l’achat ou la vente des réalités spirituelles » (Catéchisme, n° 2121).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (CEC 2121)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "3:8",
+   "action": "reecrire",
+   "idee": "C’est l’Esprit du Seigneur qui fait le vrai prophète et lui donne le courage de nommer le péché.",
+   "apres": "Face aux prophètes qui parlent pour un salaire (Michée 3:5), Michée tient sa force d’ailleurs : il est rempli “de l’Esprit du Seigneur”. C’est l’Esprit qui fait le prophète et lui donne le courage de dire le péché, même aux puissants. L’Église le confesse dans le Credo, quand elle dit de l’Esprit Saint : « il a parlé par les prophètes ».",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html (Credo de Nicée-Constantinople)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "3:11",
+   "action": "reecrire",
+   "idee": "La présomption compte sur la présence de Dieu pour échapper à la conversion.",
+   "apres": "Les chefs vendent la justice, et pourtant ils se croient à l’abri : “Le Seigneur n’est-il pas au milieu de nous ?” (Michée 3:11). La présence de Dieu leur sert de garantie, comme à ceux que Jérémie reprendra plus tard : “C’est ici le Temple du Seigneur, le Temple du Seigneur, le Temple du Seigneur !” (Jérémie 7:4). L’Église nomme présomption cette attente du pardon sans conversion (Catéchisme, n° 2092). Dieu habite au milieu de son peuple pour le changer.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM (CEC 2092)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "L’annonce du châtiment est un appel à la conversion : Ézékias l’a entendue, et Dieu a renoncé au malheur.",
+   "apres": "Un siècle plus tard, cette menace sauva Jérémie. Comme il annonçait à son tour la ruine du Temple, des anciens rappelèrent que Michée avait dit la même chose sous le roi Ézékias. Le roi ne l’avait pas fait mourir : il avait imploré le Seigneur, et “le Seigneur a renoncé au malheur qu’il avait prononcé contre eux” (Jérémie 26:19). La parole qui menace sert la conversion, et Dieu se laisse toucher par celui qui revient.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "4:1",
+   "action": "supprimer",
+   "idee": "La montagne de la maison du Seigneur.",
+   "apres": "",
+   "raison": "Michée 4:1-3 reprend presque mot pour mot Isaïe 2:2-4 : l’idée est portée par la note d’Isaïe 2:2.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "4:2",
+   "action": "supprimer",
+   "idee": "La parole du Seigneur part de Jérusalem pour toutes les nations.",
+   "apres": "",
+   "raison": "Michée 4:1-3 reprend presque mot pour mot Isaïe 2:2-4 ; la note d’Isaïe 2:2 porte déjà cette idée, avec Isaïe 2:3 et Luc 24:47.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "4:3",
+   "action": "supprimer",
+   "idee": "Les épées changées en socs.",
+   "apres": "",
+   "raison": "Même oracle qu’Isaïe 2:4, dont la note porte cette image de la paix messianique.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "4:4",
+   "action": "supprimer",
+   "idee": "Chacun sous sa vigne et son figuier.",
+   "apres": "",
+   "raison": "La paix messianique est portée par la note d’Isaïe 2:4 et par celle de Michée 5:4 ; la note tirait du verset une leçon générale sur la terre nouvelle.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "4:5",
+   "action": "supprimer",
+   "idee": "Marcher au nom du Seigneur.",
+   "apres": "",
+   "raison": "La note juxtaposait le signe de la croix et le dialogue avec les religions sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "Dieu fait son peuple avec ceux que le monde rejette : les boiteux, les exclus, ceux qu’il a lui-même frappés.",
+   "apres": "Dieu rassemble d’abord la brebis boiteuse et celle qu’on avait chassée, et même celle qu’il avait frappée : il guérit ceux qu’il a châtiés. De cette troupe blessée, il fait le reste de son peuple (Michée 4:7). Jésus agit de même dans la parabole du festin : le maître fait entrer “les pauvres, les estropiés, les aveugles et les boiteux” (Luc 14:21).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "Le règne éternel que Dieu promet sur Sion est donné au Fils de Marie.",
+   "apres": "De ce reste, Dieu fait une nation, et il règne sur elle “dès maintenant et à jamais”. L’ange Gabriel parle en écho de l’enfant de Marie : “Il régnera pour toujours sur la maison de Jacob, et son règne n’aura pas de fin” (Luc 1:33). Le règne que Michée attendait de Dieu lui-même est confié au Fils, et l’Église le confesse dans le Credo : « et son règne n’aura pas de fin ».",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html (Credo de Nicée-Constantinople)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "4:8",
+   "action": "supprimer",
+   "idee": "La tour du troupeau.",
+   "apres": "",
+   "raison": "Le retour de la royauté à Sion est porté par les notes de Michée 4:7 et 5:1 ; le rapprochement avec les bergers de Luc reste conjectural.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "4:14",
+   "action": "reecrire",
+   "idee": "Le juge d’Israël frappé sur la joue annonce le Christ, juge des vivants et des morts, outragé dans sa Passion.",
+   "apres": "Le “juge d’Israël” est frappé “sur la joue”, un affront humiliant pour celui qui gouverne, et le verset suivant annonce le chef qui sortira de Bethléem (Michée 5:1). Dans sa Passion, Jésus, que Dieu a établi “juge des vivants et des morts” (Actes des Apôtres 10:42), est giflé chez le grand prêtre (Jean 18:22), puis frappé “à la tête” avec un roseau (Matthieu 27:30). Il ne rend pas l’outrage : il “s’en remettait à celui qui juge avec justice” (1 Pierre 2:23).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "L’enfant né à Bethléem a ses origines dans l’éternité : c’est le Fils éternel venu dans le temps.",
+   "apres": "Les grands prêtres et les scribes citent ce verset à Hérode quand les mages cherchent le roi qui vient de naître (Matthieu 2:5-6). Michée dit aussi d’où vient cet enfant : “ses origines remontent aux temps anciens, aux jours d’éternité” (Michée 5:1). L’Église y reconnaît le Fils, que le Credo dit « né du Père avant tous les siècles », et qui naît dans le temps, à Bethléem.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html (Credo de Nicée-Constantinople)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "5:2",
+   "action": "reecrire",
+   "idee": "« Celle qui doit enfanter » annonce Marie, que l’Église lit avec la Vierge d’Isaïe 7:14.",
+   "apres": "Michée annonce une mère, comme Isaïe avait annoncé que “la Vierge concevra et enfantera un fils” (Isaïe 7:14). Le concile Vatican II rapproche les deux oracles pour parler de Marie : c’est elle, « la Vierge, qui concevra et enfantera un fils auquel sera donné le nom d’Emmanuel » (Lumen gentium, n° 55), en renvoyant à Isaïe et à Michée. Le temps où Dieu livre son peuple prend fin avec cette naissance : le salut vient par l’enfant de Marie.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 55)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "5:3",
+   "action": "supprimer",
+   "idee": "Le Messie berger.",
+   "apres": "",
+   "raison": "Le Messie berger est porté par la note de Michée 2:13 et par Matthieu 2:6, cité sous Michée 5:1 ; la note sur la catholicité de l’Église était générale.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "5:4",
+   "action": "reecrire",
+   "idee": "Le Messie est lui-même la paix.",
+   "apres": "Michée dit du Messie : “il sera la paix”. La paix promise est sa personne même. Paul le dit du Christ : “c’est lui qui est notre paix : des deux peuples il n’en a fait qu’un, et il a abattu le mur qui les séparait” (Éphésiens 2:14). Recevoir cette paix, c’est le recevoir, lui qui réconcilie les hommes avec Dieu et entre eux.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "5:6",
+   "action": "reecrire",
+   "idee": "La rosée qui n’attend rien de l’homme est l’image de la grâce, don gratuit de Dieu.",
+   "apres": "Le reste de Jacob sera parmi les peuples “comme une rosée venue du Seigneur”, une pluie dont les gouttes “n’attendent rien de l’homme”. La rosée se reçoit, personne ne la fait tomber. L’image dit la grâce, que le Catéchisme définit comme « la faveur, le secours gratuit que Dieu nous donne pour répondre à son appel » (n° 1996). Même l’accueil de ce don vient de Dieu : « La préparation de l’homme à l’accueil de la grâce est déjà une œuvre de la grâce » (n° 2001).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 1996, 2001)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "5:9",
+   "action": "reecrire",
+   "idee": "Dieu retire à son peuple tout ce qui lui tient lieu de Dieu, pour qu’il ne s’appuie que sur lui.",
+   "apres": "Dans ce passage, Dieu promet d’arracher à son peuple tout ce qui lui tient lieu de Dieu : chevaux et chars, villes fortes, sortilèges, idoles (Michée 5:9-13). Ce qui ressemble à une ruine est une purification : Israël ne pourra plus s’appuyer que sur le Seigneur. Dieu le dit à la fin du passage : “tu ne te prosterneras plus devant l’ouvrage de tes mains” (Michée 5:12).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "5:11",
+   "action": "supprimer",
+   "idee": "Le rejet des sortilèges et des devins.",
+   "apres": "",
+   "raison": "Le verset fait partie de la purification décrite en Michée 5:9-13, que porte la note de Michée 5:9 ; le rejet de la divination a sa place sous les lois qui l’interdisent.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "6:3",
+   "action": "reecrire",
+   "idee": "Dans son procès avec son peuple, Dieu ne lui reproche que ses bienfaits ; l’Église met ces mots dans la bouche du Christ en croix.",
+   "apres": "Le Seigneur est en procès avec son peuple (Michée 6:2), et c’est lui qui demande à son peuple ce qu’il lui a fait. Pour toute réponse, il rappelle ses bienfaits (Michée 6:4). L’Église met ces mots dans la bouche du Christ le Vendredi saint : pendant l’adoration de la croix, on chante les reproches, en latin *Improperia*, qui commencent par *Popule meus, quid feci tibi ?*, « Mon peuple, que t’ai-je fait ? ». Le Crucifié parle comme le Dieu de l’Exode, car c’est le même Seigneur.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.newadvent.org/cathen/07703a.htm",
+    "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_michaeae_lt.html"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "6:5",
+   "action": "supprimer",
+   "idee": "Se souvenir des œuvres de Dieu.",
+   "apres": "",
+   "raison": "Appel général au souvenir des bienfaits de Dieu, qui conviendrait sous de nombreux versets ; la note de Michée 6:3 porte les bienfaits rappelés dans ce procès.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "6:6",
+   "action": "supprimer",
+   "idee": "Quelle offrande présenter à Dieu ?",
+   "apres": "",
+   "raison": "La question des versets 6 et 7 trouve sa note en Michée 6:7 (le premier-né) et sa réponse en Michée 6:8.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "6:7",
+   "action": "reecrire",
+   "idee": "Ce que l’homme ne peut ni ne doit offrir pour sa faute, Dieu l’a donné : son propre Fils.",
+   "apres": "La surenchère va jusqu’à l’impensable : donner son premier-né pour sa faute. Dieu avait interdit ces sacrifices d’enfants (Lévitique 18:21), que l’homme ne peut ni ne doit offrir. Ce qu’il refuse de recevoir, il l’a donné lui-même : “Lui qui n’a pas épargné son propre Fils, mais l’a livré pour nous tous, comment ne nous donnera-t-il pas tout, avec lui ?” (Romains 8:32).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "6:8",
+   "action": "reecrire",
+   "idee": "Dieu attend une manière de vivre : le droit, l’amour fidèle et l’humble marche avec lui.",
+   "apres": "Aux offrandes imaginées dans les versets précédents, le Seigneur répond par une manière de vivre : “pratiquer le droit, aimer la bonté, et marcher humblement avec ton Dieu”. La “bonté” traduit l’hébreu *ḥesed*, le mot qui dit l’amour fidèle de Dieu lui-même (Michée 7:18) : l’homme est appelé à aimer comme Dieu aime. Jésus reprend ces exigences contre ceux qui négligent “ce qu’il y a de plus grave dans la Loi : la justice, la miséricorde et la fidélité” (Matthieu 23:23).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/interlinear/micah/6-8.htm",
+    "https://biblehub.com/interlinear/micah/7-18.htm"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "6:11",
+   "action": "supprimer",
+   "idee": "Balances fausses.",
+   "apres": "",
+   "raison": "La justice dans le commerce est portée par la note de Proverbes 11:1 ; la note était une leçon générale sur le septième commandement.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "7:6",
+   "action": "reecrire",
+   "idee": "Jésus reprend ce verset : suivre le Christ passe avant les liens de famille.",
+   "apres": "Jésus reprend ce verset presque mot pour mot : “chacun aura pour ennemis les gens de sa propre maison” (Matthieu 10:36). Chez Michée, c’est le signe d’une société qui se défait ; chez Jésus, c’est le prix que peut coûter la fidélité à son nom, car il ajoute : “Celui qui aime son père ou sa mère plus que moi n’est pas digne de moi” (Matthieu 10:37). Le Catéchisme le dit simplement : « Les liens familiaux, s’ils sont importants, ne sont pas absolus » (n° 2232).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P7Q.HTM (CEC 2232)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "7:7",
+   "action": "supprimer",
+   "idee": "J’espère dans le Dieu de mon salut.",
+   "apres": "",
+   "raison": "Note générale sur l’espérance ; l’espérance du pécheur tombé est portée par la note de Michée 7:8.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "7:8",
+   "action": "reecrire",
+   "idee": "Celui qui est tombé peut se relever, car sa lumière vient de Dieu.",
+   "apres": "“Si je suis tombée, je me relèverai” : Jérusalem répond à l’ennemie qui se réjouit de sa chute. Elle tire cette certitude de Dieu : “le Seigneur est ma lumière”, comme chante le psaume : “Le Seigneur est ma lumière et mon salut : de qui aurais-je peur ?” (Psaumes 27:1). Le croyant tombé dans le péché peut redire ces mots : Dieu reste sa lumière, et c’est lui qui le relève.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "7:9",
+   "action": "reecrire",
+   "idee": "Le pécheur pardonné accepte de réparer, dans la confiance que Dieu le relèvera.",
+   "apres": "Jérusalem reconnaît sa faute et accepte d’en porter le poids : “Je porterai la colère du Seigneur, car j’ai péché contre lui”. Elle sait aussi que ce temps finira et que Dieu prendra sa défense. L’Église garde ce double mouvement dans la pénitence : le pécheur pardonné doit encore réparer, il doit « satisfaire » de manière appropriée ou « expier » ses péchés (Catéchisme, n° 1459), dans la confiance que Dieu le fera sortir à la lumière.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM (CEC 1459)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "7:14",
+   "action": "supprimer",
+   "idee": "Le Seigneur berger de son peuple.",
+   "apres": "",
+   "raison": "La lecture liturgique de ce passage avec la parabole du fils prodigue est reprise sous Michée 7:18 ; l’image du pasteur est portée par Michée 2:13.",
+   "sources": []
+  },
+  {
+   "livre": "michee",
+   "ref": "7:18",
+   "action": "reecrire",
+   "idee": "Dieu prend plaisir à pardonner : la miséricorde est sa joie.",
+   "apres": "Le verset s’achève ainsi : “ce qui lui plaît, c’est l’amour fidèle”. L’hébreu dit que Dieu prend plaisir au *ḥesed*, l’amour qui reste fidèle malgré la faute. Dieu pardonne avec joie. L’Église lit ce passage en Carême avec la parabole du fils prodigue (Luc 15:11-32), dont le père court au-devant de son fils. Jésus dit la même joie : “il y aura plus de joie dans le ciel pour un seul pécheur qui se convertit que pour quatre-vingt-dix-neuf justes” (Luc 15:7).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/interlinear/micah/7-18.htm",
+    "https://www.aelf.org/2026-03-07/romain/messe (samedi de la 2e semaine de Carême : Mi 7, 14-15.18-20 ; Lc 15, 1-3.11-32)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "7:19",
+   "action": "reecrire",
+   "idee": "Le pardon est un nouvel exode : Dieu engloutit les péchés comme il a englouti l’armée qui poursuivait Israël.",
+   "apres": "“Tu jetteras au fond de la mer tous leurs péchés” : Michée emploie le verbe et le mot qui disent, dans la prière de Néhémie, le sort de l’armée égyptienne : “tu les as jetés dans les profondeurs, comme une pierre au fond des eaux puissantes” (Néhémie 9:11). Le pardon est un nouvel exode, où les fautes sont englouties comme les poursuivants d’Israël. Le Catéchisme dit de la traversée de la mer Rouge qu’elle « annonce la libération opérée par le Baptême » (n° 1221).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/interlinear/micah/7-19.htm",
+    "https://biblehub.com/interlinear/nehemiah/9-11.htm",
+    "https://biblehub.com/hebrew/4688.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM (CEC 1221)"
+   ]
+  },
+  {
+   "livre": "michee",
+   "ref": "7:20",
+   "action": "reecrire",
+   "idee": "La fidélité de Dieu au serment fait à Abraham s’accomplit dans la venue du Christ, comme le chantent Marie et Zacharie.",
+   "apres": "Michée termine sur la fidélité de Dieu au serment fait à Abraham. Marie et Zacharie font écho à ce verset quand la promesse s’accomplit. Dieu agit, chante Marie, “comme il l’avait promis à nos pères, en faveur d’Abraham et de sa descendance, pour toujours” (Luc 1:55). Zacharie le bénit de se souvenir “du serment qu’il a fait à Abraham, notre père” (Luc 1:73). Ce que Dieu avait juré, il le tient en envoyant son Fils.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "nahum",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Dieu console son peuple opprimé : il est le Dieu de toute consolation.",
+   "apres": "Le nom de Nahum vient de l’hébreu *naḥam*, « consoler », et veut dire « plein de consolation ». C’est le verbe qui ouvre le message de consolation d’Isaïe : “Consolez, consolez mon peuple, dit votre Dieu” (Isaïe 40:1). L’annonce de la chute de Ninive console un peuple écrasé par l’Assyrie : Dieu ne laisse pas l’opprimé sans réponse. Paul l’appelle “le Dieu de toute consolation” (2 Corinthiens 1:3).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/hebrew/5151.htm",
+    "https://biblehub.com/interlinear/isaiah/40-1.htm"
+   ]
+  },
+  {
+   "livre": "nahum",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "La jalousie de Dieu est l’amour qui veut tout le cœur, et sa vengeance lui appartient : l’homme n’a pas à se venger.",
+   "apres": "Le mot “jaloux” traduit l’hébreu *qanno’*, qui ne revient qu’une autre fois dans la Bible, et pour Dieu aussi (Josué 24:19). Sa jalousie est celle d’un amour qui veut son peuple tout entier et ne le partage avec aucune idole. Sa vengeance est le jugement de celui qui défend les opprimés. Parce qu’elle appartient à Dieu, elle est retirée à l’homme : “Ne vous vengez pas vous-mêmes, bien-aimés, mais laissez agir la colère de Dieu” (Romains 12:19).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/hebrew/7072.htm"
+   ]
+  },
+  {
+   "livre": "nahum",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "La patience de Dieu vient de sa toute-puissance.",
+   "apres": "Nahum joint deux choses qu’on croirait opposées : Dieu est “lent à la colère et grand par sa puissance”. Sa patience vient de sa force, comme le dit le livre de la Sagesse : “tu as pitié de tous, parce que tu peux tout” (Sagesse 11:23). L’Église le redit dans la prière d’ouverture du 26e dimanche du temps ordinaire : Dieu montre sa toute-puissance surtout en pardonnant et en faisant miséricorde. Cette patience ne ferme pas les yeux sur le mal : il “ne laisse rien impuni”.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://wdtprs.com/?p=95214 (collecte : Deus, qui omnipotentiam tuam parcendo maxime et miserando manifestas)",
+    "https://archive.onlineministries.creighton.edu/CollaborativeMinistry/OrdinaryTime/Collect-OT-26.html"
+   ]
+  },
+  {
+   "livre": "nahum",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "Dieu connaît personnellement ceux qui se confient en lui, comme le bon pasteur connaît ses brebis.",
+   "apres": "Au milieu des annonces de jugement, une phrase de confiance : “Le Seigneur est bon : il est un refuge au jour de la détresse”. La fin du verset dit un lien personnel : il “connaît ceux qui se confient en lui”. Jésus parle ainsi du bon pasteur : “je connais mes brebis, et mes brebis me connaissent” (Jean 10:14), et Paul l’écrit à Timothée : “Le Seigneur connaît les siens” (2 Timothée 2:19).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "nahum",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "Dieu brise le joug de l’oppresseur ; le Christ délivre de l’esclavage du péché et donne son joug léger.",
+   "apres": "Dieu promet de briser le joug assyrien qui pèse sur Juda. Le joug, pièce de bois posée sur la nuque des bêtes de labour, est dans la Bible l’image de la servitude. Le Christ délivre d’une servitude plus profonde : par sa Croix, il a racheté les hommes « du péché qui les détenait en esclavage » (Catéchisme, n° 1741). Il donne en échange son propre joug : “mon joug est facile à porter, et mon fardeau, léger” (Matthieu 11:30).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P5I.HTM (CEC 1741)"
+   ]
+  },
+  {
+   "livre": "nahum",
+   "ref": "2:1",
+   "action": "supprimer",
+   "idee": "Le messager de bonne nouvelle.",
+   "apres": "",
+   "raison": "Le même oracle se lit en Isaïe 52:7, que Paul cite pour les envoyés de l’Évangile (Romains 10:15) ; l’idée est portée par la note d’Isaïe 52:7.",
+   "sources": []
+  },
+  {
+   "livre": "nahum",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Le péché des personnes peut devenir la règle d’une société entière : les « structures de péché ».",
+   "apres": "Ninive est appelée “la ville de sang, tout entière mensonge”, qui “ne lâche jamais sa proie”. Le crime y est devenu la manière de vivre de la cité entière. L’Église parle ici de « structures de péché », et précise qu’elles « sont l’expression et l’effet des péchés personnels » (Catéchisme, n° 1869). Le prophète vise la ville, et à travers elle chacun de ceux qui la font vivre ainsi.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (CEC 1869)"
+   ]
+  },
+  {
+   "livre": "nahum",
+   "ref": "3:4",
+   "action": "supprimer",
+   "idee": "Prostitution et sortilèges de Ninive.",
+   "apres": "",
+   "raison": "Note générale sur l’idolâtrie et la magie ; l’idolâtrie est portée par les notes de Michée 5:9 et d’Habacuc 1:16.",
+   "sources": []
+  },
+  {
+   "livre": "nahum",
+   "ref": "3:7",
+   "action": "reecrire",
+   "idee": "Dieu offre sa miséricorde à qui revient, et son jugement atteint la violence qui s’obstine : Jonas et Nahum se répondent.",
+   "apres": "“Où te chercher des consolateurs ?” Le mot hébreu, *menaḥamim*, est de la même racine que le nom de Nahum : la consolation promise à Juda n’atteint plus la ville qui l’opprimait. Au temps de Jonas, Dieu avait pourtant eu pitié de cette même Ninive, quand elle s’était convertie (Jonas 3:10). Les deux livres se répondent : la miséricorde de Dieu est offerte à tout pécheur qui revient, et son jugement atteint la violence qui s’obstine.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/interlinear/nahum/3-7.htm",
+    "https://biblehub.com/hebrew/5151.htm"
+   ]
+  },
+  {
+   "livre": "nahum",
+   "ref": "3:8",
+   "action": "supprimer",
+   "idee": "La chute de Thèbes.",
+   "apres": "",
+   "raison": "Leçon générale sur la fragilité des puissants, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "nahum",
+   "ref": "3:19",
+   "action": "supprimer",
+   "idee": "La fin de Ninive.",
+   "apres": "",
+   "raison": "La note n’avait pas de point de foi propre ; le jugement et la miséricorde de Dieu envers Ninive sont portés par la note de Nahum 3:7.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "La plainte adressée à Dieu est une vraie prière, que le Christ a faite sienne sur la croix.",
+   "apres": "Le livre s’ouvre sur une plainte : “Jusqu’à quand, Seigneur”. L’Écriture garde ce cri comme une prière, et les psaumes l’emploient avec les mêmes mots (Psaumes 13:2). Sur la croix, Jésus fait sienne la plainte d’un psaume : “Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ?” (Matthieu 27:46). Le Catéchisme dit que toutes les détresses et les demandes de l’histoire du salut « sont recueillies dans ce Cri du Verbe incarné » (n° 2606).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM (CEC 2606)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "1:4",
+   "action": "supprimer",
+   "idee": "La Loi engourdie.",
+   "apres": "",
+   "raison": "La plainte du prophète est portée par les notes d’Habacuc 1:2 et 1:13 ; la note développait une théorie générale de la loi injuste.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "L’œuvre incroyable annoncée par Habacuc devient, chez Paul, la résurrection du Christ et le pardon offert en son nom.",
+   "apres": "Dieu annonce une œuvre “que vous ne croiriez pas si on vous la racontait”. À Antioche de Pisidie, Paul cite ce verset à la fin de sa prédication sur Jésus mort et ressuscité, après avoir annoncé que “c’est par lui que le pardon des péchés vous est annoncé” (Actes des Apôtres 13:38). L’œuvre incroyable est désormais la résurrection du Christ et le pardon offert en son nom. Le refuser, c’est être de ceux qu’il appelle “vous qui méprisez” (Actes des Apôtres 13:41).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "Dieu n’est jamais cause du mal, mais sa Providence gouverne même l’histoire des empires.",
+   "apres": "Dieu dit qu’il “suscite” les Chaldéens, l’armée de Babylone. Il ne commet pas leur violence : le Catéchisme affirme qu’il n’est « en aucune façon, ni directement ni indirectement, la cause du mal moral » (n° 311). Mais rien n’échappe à sa Providence, qui prend soin « des moindres petites choses jusqu’aux grands événements du monde et de l’histoire » (n° 303). Le conquérant reste responsable de ses crimes, et Dieu fait pourtant servir l’histoire à son dessein.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 303, 311)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "La question du mal se pose dans la foi, et c’est la foi tout entière qui y répond.",
+   "apres": "Habacuc confesse la sainteté de Dieu, “Tes yeux sont trop purs pour voir le mal”, puis il ose demander pourquoi Dieu se tait quand le méchant dévore le juste. La foi ne fait pas taire cette question. Le Catéchisme la dit « aussi pressante qu’inévitable », et il ajoute : « C’est l’ensemble de la foi chrétienne qui constitue la réponse à cette question » (n° 309). Habacuc recevra la sienne en attendant la vision que Dieu lui promet (Habacuc 2:3).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 309)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Adorer l’instrument de sa réussite est une idolâtrie.",
+   "apres": "Le conquérant offre des sacrifices à son filet : il adore l’instrument de sa réussite, lui qui “fait de sa force son dieu” (Habacuc 1:11). Le prophète décrit une idolâtrie sans statue. Le Catéchisme la compte parmi les formes de l’idolâtrie, qui consiste à honorer « une créature à la place de Dieu », que ce soit le pouvoir, le plaisir ou l’argent (n° 2113).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (CEC 2113)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:1",
+   "action": "supprimer",
+   "idee": "Le prophète à son poste de guet.",
+   "apres": "",
+   "raison": "Leçon générale sur la prière d’écoute, qui conviendrait sous de nombreux versets ; l’attente de la réponse de Dieu est portée par la note d’Habacuc 2:3.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:2",
+   "action": "supprimer",
+   "idee": "Écris la vision.",
+   "apres": "",
+   "raison": "L’inspiration de l’Écriture conviendrait aussi bien sous d’autres ordres d’écrire ; la vision elle-même a ses notes en Habacuc 2:3 et 2:4.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "La promesse de Dieu a son heure ; la lettre aux Hébreux la lit comme l’annonce du retour du Christ.",
+   "apres": "“Si elle se fait attendre, attends-la : elle viendra sûrement” : la promesse de Dieu a son heure, et le croyant tient bon jusque-là. La Bible grecque lit : attends-le, car il viendra sûrement, comme s’il s’agissait d’une personne. La lettre aux Hébreux reprend cette lecture pour le retour du Christ : “celui qui vient viendra, il ne tardera pas” (Hébreux 10:37). L’attente de la vision devient l’attente du Seigneur.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/sep/habakkuk/2.htm (Septante, trad. Brenton)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "Le juste vit de sa foi, fidélité qui s’appuie sur Dieu et agit par la charité.",
+   "apres": "Le mot “foi” traduit l’hébreu *’emunah*, la fermeté de celui qui tient bon en se fiant à Dieu. Paul fait de ce verset le cœur de l’Évangile : “Le juste vivra par la foi” (Romains 1:17). Cette foi s’appuie sur Dieu et engage toute la vie : c’est “la foi qui agit par la charité” (Galates 5:6). Le verset l’oppose à l’orgueilleux, qui ne compte que sur lui-même.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/interlinear/habakkuk/2-4.htm"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:6",
+   "action": "supprimer",
+   "idee": "Malheur à qui entasse le bien d’autrui.",
+   "apres": "",
+   "raison": "Leçon générale sur le vol et la restitution ; la convoitise du bien d’autrui est portée par la note de Michée 2:2.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "L’injustice ne reste pas muette devant Dieu : elle crie vers le ciel.",
+   "apres": "La maison bâtie avec des gains malhonnêtes (Habacuc 2:9) accuse son propriétaire : “la pierre criera du mur, et la poutre lui répondra”. Le mal fait au prochain ne reste pas muet devant Dieu, depuis le sang d’Abel : “La voix du sang de ton frère crie vers moi depuis le sol” (Genèse 4:10). Le Catéchisme parle des péchés qui « crient vers le ciel », parmi lesquels « l’injustice envers le salarié » (n° 1867).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (CEC 1867)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:12",
+   "action": "reecrire",
+   "idee": "Sans la justice, la cité n’est plus qu’une entreprise de brigands.",
+   "apres": "Une ville bâtie “dans le sang” et fondée “sur l’injustice” n’a plus de cité que le nom. Saint Augustin pose la question à sa manière : sans la justice, que sont les royaumes, sinon de grandes bandes de brigands ? (La Cité de Dieu, IV, 4). Le pouvoir n’a de sens que s’il sert la justice, et le prophète annonce sa ruine quand il se met au service du crime.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.newadvent.org/fathers/120104.htm (La Cité de Dieu, IV, 4)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Au terme de l’histoire, la connaissance de la gloire de Dieu remplira la terre.",
+   "apres": "Au milieu des malédictions contre l’empire, une promesse : “la terre sera remplie de la connaissance de la gloire du Seigneur”. Les peuples peinent “pour le feu” (Habacuc 2:13), et leurs empires passent ; la gloire de Dieu, elle, couvrira tout. Isaïe le disait du règne du Messie (Isaïe 11:9). Paul en donne le dernier mot : tout sera soumis au Fils, “afin que Dieu soit tout en tous” (1 Corinthiens 15:28).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:17",
+   "action": "supprimer",
+   "idee": "La violence faite au Liban.",
+   "apres": "",
+   "raison": "Leçon générale sur le respect de la création, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:18",
+   "action": "supprimer",
+   "idee": "L’idole fabriquée.",
+   "apres": "",
+   "raison": "L’idolâtrie est portée par les notes d’Habacuc 1:16 et 2:19, qui se suivent de près.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:19",
+   "action": "reecrire",
+   "idee": "La vénération des images saintes n’est pas l’idolâtrie que raille le prophète : l’honneur rendu à l’image va à la personne vivante qu’elle représente.",
+   "apres": "Le prophète se moque de l’idole “plaquée d’or et d’argent”, sans un souffle de vie. L’Église vénère pourtant les images saintes : le concile de Nicée II (787) en a justifié le culte, car « l’honneur rendu à une image remonte au modèle original » (Catéchisme, n° 2132). Devant une icône, le chrétien s’adresse au Christ ou au saint, qui sont vivants. Il vénère l’image ; l’adoration « ne convient qu’à Dieu seul ».",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/FRA0013/__P7A.HTM (CEC 2131-2132)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "2:20",
+   "action": "reecrire",
+   "idee": "Devant le Dieu vivant, c’est l’homme qui se tait : le silence de l’adoration.",
+   "apres": "Après l’idole muette du verset précédent, le Dieu vivant : “silence devant lui, terre entière !”. Devant l’idole, c’est la pierre qui se tait ; devant Dieu, c’est l’homme, et son silence est celui de l’adoration. L’Église garde ce silence dans sa liturgie : le concile Vatican II demande qu’on y observe « en son temps un silence sacré » (Sacrosanctum Concilium, n° 30).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html (n° 30)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "3:1",
+   "action": "supprimer",
+   "idee": "Prière d’Habacuc.",
+   "apres": "",
+   "raison": "Titre du cantique ; la note portait sur son usage liturgique sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "La miséricorde de Dieu l’emporte sur sa colère, et la prière en appelle à elle.",
+   "apres": "Habacuc reconnaît la colère de Dieu et lui demande pourtant, “dans ta colère, souviens-toi d’avoir pitié”. Il prie Dieu d’être fidèle à lui-même, car sa pitié est plus forte que sa colère. Jacques dit la même victoire : “la miséricorde l’emporte sur le jugement” (Jacques 2:13). Toute prière pour les pécheurs s’appuie sur cette certitude.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "Dieu vient de Témân.",
+   "apres": "",
+   "raison": "La note expliquait des noms de lieux et le mot Séla, sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "3:13",
+   "action": "reecrire",
+   "idee": "Dieu sort pour sauver son oint : le chrétien y entend le Christ, que le Père a sauvé de la mort.",
+   "apres": "Dieu sort “pour sauver ton oint”. L’hébreu *mashiaḥ*, « oint », a donné le mot Messie, et sa traduction grecque le mot Christ (Catéchisme, n° 436). L’oint est ici le roi ou le peuple consacré ; le chrétien y entend le Christ, que le Père a sauvé de la mort. La lettre aux Hébreux dit que Jésus offrit ses prières “à celui qui pouvait le sauver de la mort, et il fut exaucé” (Hébreux 5:7) : la résurrection est la réponse du Père à son Oint.",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/interlinear/habakkuk/3-13.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 436)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "3:17",
+   "action": "supprimer",
+   "idee": "Quand tout manque.",
+   "apres": "",
+   "raison": "Ce verset et le suivant forment une seule phrase : l’idée est portée par la note d’Habacuc 3:18.",
+   "sources": []
+  },
+  {
+   "livre": "habacuc",
+   "ref": "3:18",
+   "action": "reecrire",
+   "idee": "La joie du croyant vient de Dieu son Sauveur, même quand tout manque : Marie la chante avec les mêmes mots.",
+   "apres": "Tout manque, le figuier, la vigne, les troupeaux (Habacuc 3:17), et pourtant le prophète exulte : sa joie vient de Dieu, elle ne dépend pas de la récolte. Dans la Bible grecque, la fin du verset se lit « en Dieu mon Sauveur ». Marie chante presque les mêmes mots : “mon esprit exulte en Dieu, mon Sauveur” (Luc 1:47).",
+   "raison": "",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script",
+    "https://biblehub.com/sep/habakkuk/3.htm (Septante, trad. Brenton : « I will joy in God my Saviour »)"
+   ]
+  },
+  {
+   "livre": "habacuc",
+   "ref": "3:19",
+   "action": "supprimer",
+   "idee": "Le Seigneur est ma force.",
+   "apres": "",
+   "raison": "Confiance générale en la force de Dieu, déjà dite dans les deux versets qui précèdent (Habacuc 3:17-18, note en 3:18).",
+   "sources": []
+  }
+ ]
+}

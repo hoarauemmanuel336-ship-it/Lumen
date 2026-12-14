@@ -1,0 +1,1111 @@
+{
+ "unite": 20,
+ "decisions": [
+  {
+   "livre": "sagesse",
+   "ref": "1:1",
+   "action": "supprimer",
+   "idee": "Appel à aimer la justice et à chercher Dieu d’un cœur simple.",
+   "apres": "",
+   "raison": "La note parlait du canon des Écritures, sujet qui ne tient pas au verset ; l’appel à chercher Dieu y est général et le verset suivant (1:2) porte mieux le point de foi.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "Mettre Dieu à l’épreuve est une faute contre le premier commandement ; Dieu se laisse trouver par qui se fie à lui.",
+   "apres": "Mettre Dieu à l’épreuve, c’est exiger de lui une preuve avant de se fier à lui. Le Catéchisme range cette attitude parmi les fautes contre le premier commandement : « L’action de tenter Dieu consiste en une mise à l’épreuve, en parole ou en acte, de sa bonté et de sa toute-puissance » (n° 2119). Jésus l’a refusée quand Satan l’invitait à se jeter du haut du Temple : “Tu ne mettras pas le Seigneur, ton Dieu, à l’épreuve” (Matthieu 4:7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "Dieu habite l’âme qui l’aime ; le péché grave la prive de la grâce.",
+   "apres": "La Sagesse cherche une demeure, et elle “n’habite pas” dans un corps esclave du péché. Jésus promet cette présence à celui qui l’aime : “nous viendrons vers lui et, chez lui, nous ferons notre demeure” (Jean 14:23). Le péché grave, que l’Église appelle mortel, la rompt : il « entraîne la perte de la charité et la privation de la grâce sanctifiante » (Catéchisme, n° 1861), c’est-à-dire de la vie de Dieu donnée à l’âme.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint, qui remplit déjà toute la création, est celui que l’Église célèbre à la Pentecôte.",
+   "apres": "La messe de la Pentecôte s’ouvre sur ce verset : son chant d’entrée proclame que l’Esprit du Seigneur remplit l’univers. L’Église y reconnaît l’Esprit Saint. Celui qui descend sur les apôtres est déjà présent dans toute la création, qu’il fait vivre et tient ensemble, et rien de ce qui se dit ne lui échappe. À la Pentecôte, il vient en plus habiter le cœur des disciples, comme Jésus l’avait promis.",
+   "raison": "",
+   "sources": [
+    "https://www.basilicasangiovanni.va/content/dam/basilicasangiovanni/multimedia/antifone-ingresso/pasqua/Pentecoste-Ingresso.pdf"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "1:11",
+   "action": "supprimer",
+   "idee": "Mise en garde contre la médisance.",
+   "apres": "",
+   "raison": "La médisance est un sujet moral que portent de nombreux versets, surtout dans le Siracide ; la note ne partait d’aucun trait propre à ce verset.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "La mort n’entre pas dans le dessein premier de Dieu : elle est venue par le péché et sera détruite.",
+   "apres": "Dieu n’a pas voulu la mort : le Catéchisme cite ce verset pour l’enseigner (n° 413). Il précise : « Bien que l’homme possédât une nature mortelle, Dieu le destinait à ne pas mourir », et la mort est entrée dans le monde à cause du péché (n° 1008). Elle reste donc une ennemie, dont Paul annonce la fin : “Le dernier ennemi qui sera détruit, c’est la mort” (1 Corinthiens 15:26).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "2:2",
+   "action": "reecrire",
+   "idee": "L’homme n’est pas le fruit du hasard : le monde et chaque vie viennent de la volonté libre de Dieu.",
+   "apres": "“Nous sommes nés par hasard” : les impies en tirent leur programme, jouir de la vie avant le néant. La foi répond que le monde « n’est pas le produit d’une nécessité quelconque, d’un destin aveugle ou du hasard » : il procède « de la volonté libre de Dieu » (Catéchisme, n° 295). Chaque vie humaine est donc voulue par Dieu, et elle a un sens.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "2:10",
+   "action": "supprimer",
+   "idee": "Discours des impies qui oppriment le pauvre et la veuve.",
+   "apres": "",
+   "raison": "Le verset rapporte le discours des impies ; le devoir envers le pauvre et la veuve est un thème moral que portent beaucoup d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "2:12",
+   "action": "supprimer",
+   "idee": "Le juste persécuté parce qu’il gêne.",
+   "apres": "",
+   "raison": "L’annonce de la Passion dans ce passage est mieux portée par 2:18, que l’Évangile reprend presque mot pour mot et qui a sa note.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "Le juste outragé qui se dit fils de Dieu annonce la Passion du Christ.",
+   "apres": "Au pied de la croix, les chefs du peuple raillent Jésus avec presque les mêmes mots : “Il a mis sa confiance en Dieu : que Dieu le délivre maintenant, s’il l’aime !” (Matthieu 27:43). Le juste de ce chapitre, qui se dit fils de Dieu et qu’on condamne “à une mort infâme” (Sagesse 2:20), prend les traits du Christ. L’Église lit ce passage le 25e dimanche du temps ordinaire, année B, avec l’évangile où Jésus annonce sa Passion (Marc 9:30-37).",
+   "raison": "",
+   "sources": [
+    "https://www.virc.at/storage/media/virc/pdf/francais/B/B_25_f.pdf"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "2:23",
+   "action": "reecrire",
+   "idee": "L’homme est créé pour l’incorruptibilité, que la résurrection lui donnera.",
+   "apres": "“Incorruptibilité” traduit le grec *aphtharsia* : une vie que rien ne détruit. Dieu a créé l’homme pour elle. Paul emploie le même mot pour la résurrection : le corps “est semé dans la corruption, il ressuscite dans l’incorruptibilité” (1 Corinthiens 15:42). Ce que Dieu voulait pour l’homme dès la création, il le lui donnera à la résurrection, jusque dans son corps.",
+   "raison": "",
+   "sources": [
+    "https://sacred-texts.com/bib/sep/wis002.htm",
+    "https://biblehub.com/greek/861.htm"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "2:24",
+   "action": "reecrire",
+   "idee": "La mort est entrée par l’envie du diable, créature bonne devenue mauvaise, meurtrier dès l’origine.",
+   "apres": "“Envie” traduit le grec *phthonos*, la jalousie. Le diable a jalousé l’homme créé pour la vie, et l’a entraîné vers la mort. Jésus le dit : “Dès le commencement, il a été un meurtrier” (Jean 8:44). L’Église précise que le diable et les démons ont été « créés par Dieu naturellement bons », « mais c’est eux qui se sont rendus mauvais » (Catéchisme, n° 391, d’après le IVe concile du Latran) : il reste une créature.",
+   "raison": "",
+   "sources": [
+    "https://sacred-texts.com/bib/sep/wis002.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Les âmes des justes morts vivent, gardées dans la main de Dieu.",
+   "apres": "Aux yeux des hommes, les justes ont disparu, “mais ils sont dans la paix” (Sagesse 3:3) : leur âme vit, gardée dans la main de Dieu. Jésus meurt en se remettant à cette main, avec les mots du psaume : “Père, en tes mains je remets mon esprit” (Luc 23:46 ; Psaumes 31:6). Le chrétien qui meurt dans le Christ se confie aux mêmes mains, et elles le gardent.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Les épreuves des justes les purifient comme le feu purifie l’or.",
+   "apres": "Le verset suivant donne l’image : Dieu a éprouvé les justes “comme l’or au creuset” (Sagesse 3:6), où le feu sépare l’or de ce qui n’est pas lui. Pierre la reprend pour les chrétiens “affligés par diverses épreuves” : leur foi éprouvée, “plus précieuse que l’or périssable que l’on éprouve pourtant par le feu”, sera reconnue au jour où se révélera Jésus Christ (1 Pierre 1:6-7).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "3:13",
+   "action": "reecrire",
+   "idee": "La fécondité d’une vie fidèle ne se réduit pas aux enfants : Dieu lui donne son fruit.",
+   "apres": "La stérilité était vécue comme une honte, et Élisabeth remercie Dieu d’avoir voulu “enlever ma honte devant les hommes” (Luc 1:25). Ce verset promet pourtant un “fruit” à la femme sans enfant restée fidèle. L’Église le dit des époux : « Les époux auxquels Dieu n’a pas donné d’avoir des enfants, peuvent néanmoins avoir une vie conjugale pleine de sens », et leur mariage peut rayonner « d’une fécondité de charité, d’accueil et de sacrifice » (Catéchisme, n° 1654).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4Z.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "3:14",
+   "action": "supprimer",
+   "idee": "Fidélité de l’eunuque récompensée.",
+   "apres": "",
+   "raison": "L’idée d’une vie fidèle féconde sans enfants est portée par 3:13 ; la lecture de la note sur le célibat consacré dépassait ce que dit le verset.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "3:16",
+   "action": "supprimer",
+   "idee": "Les enfants des unions coupables resteront sans avenir.",
+   "apres": "",
+   "raison": "Le verset ne porte pas de point de foi propre ; la note corrigeait le verset au lieu d’en tirer un enseignement.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "4:13",
+   "action": "reecrire",
+   "idee": "Une vie est accomplie devant Dieu quand elle atteint la sainteté, quelle que soit sa durée.",
+   "apres": "Le passage parle du juste mort jeune : “la vieillesse honorable ne tient pas à la longueur de la vie” (Sagesse 4:8). Devant Dieu, une vie est accomplie quand elle a atteint la sainteté, et cela peut aller vite. Thérèse de Lisieux est morte en 1897, à vingt-quatre ans ; cent ans plus tard, en 1997, Jean-Paul II l’a proclamée docteur de l’Église.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/en/homilies/1997/documents/hf_jp-ii_hom_19101997.html",
+    "https://en.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_of_Lisieux"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "5:3",
+   "action": "reecrire",
+   "idee": "Au jugement, la vérité de chaque vie paraîtra devant le Christ.",
+   "apres": "Ceux qui se moquaient du juste le voient enfin tel qu’il est, et se voient eux-mêmes. L’Église attend cela du jugement dernier : « C’est face au Christ qui est la Vérité que sera définitivement mise à nu la vérité sur la relation de chaque homme à Dieu » (Catéchisme, n° 1039). Le bien accompli comme le bien omis y paraîtront jusque dans leurs conséquences.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "5:18",
+   "action": "reecrire",
+   "idee": "Les armes de Dieu, sa justice et son salut, sont données au croyant pour le combat spirituel.",
+   "apres": "Isaïe montrait déjà le Seigneur qui “a revêtu la justice comme une cuirasse, mis sur sa tête le casque du salut” (Isaïe 59:17). Paul reprend ces armes et les donne aux chrétiens : “revêtez la cuirasse de la justice”, “recevez aussi le casque du salut” (Éphésiens 6:14-17). Ce que Dieu porte pour défendre les siens, il le confie au croyant pour le combat contre le Mauvais.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "6:3",
+   "action": "reecrire",
+   "idee": "Tout pouvoir vient de Dieu, et ceux qui l’exercent lui en rendront compte.",
+   "apres": "Les rois ont reçu leur pouvoir : il ne leur appartient pas, et celui qui l’a donné leur en demandera compte. Le Catéchisme le dit de toute autorité : « L’autorité exigée par l’ordre moral émane de Dieu » (n° 1899). Jésus le rappelle à Pilate, qui se vante de pouvoir le relâcher ou le crucifier : “Tu n’aurais aucun pouvoir sur moi s’il ne t’avait été donné d’en haut” (Jean 19:11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6D.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "6:13",
+   "action": "reecrire",
+   "idee": "Dieu devance celui qui le cherche : la grâce précède toute démarche de l’homme.",
+   "apres": "La Sagesse “devance” ceux qui la désirent et se fait connaître d’eux la première. L’Église dit la même chose de la grâce : « La préparation de l’homme à l’accueil de la grâce est déjà une œuvre de la grâce » (Catéchisme, n° 2001). Le désir même de chercher Dieu vient de lui. Jean en tire la source de tout amour chrétien : “Nous, nous aimons, parce que lui nous a aimés le premier” (1 Jean 4:19).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "6:18",
+   "action": "reecrire",
+   "idee": "Aimer Dieu, c’est garder ses commandements, et cela conduit à la vie près de lui.",
+   "apres": "Ce verset est un maillon d’une chaîne qui monte du désir de s’instruire jusqu’à la vie “près de Dieu” (Sagesse 6:19). Au milieu se tient l’amour, qui garde les lois. Jésus le dit à ses disciples : “Si vous m’aimez, vous garderez mes commandements” (Jean 14:15). Les commandements donnent à l’amour sa forme concrète, et ils mènent à l’incorruptibilité, la vie que rien ne détruit.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "7:1",
+   "action": "reecrire",
+   "idee": "Tous les hommes, le roi compris, ont la même nature et une égale dignité.",
+   "apres": "Le roi qui parle dans ce livre se dit “un mortel comme tous”, né du premier homme : sa couronne ne change rien à sa condition. L’Église en tire l’égalité de tous les hommes. Créés à l’image du Dieu unique, dotés d’une même âme raisonnable et rachetés par le Christ, ils ont la même nature et la même origine : « tous jouissent donc d’une égale dignité » (Catéchisme, n° 1934).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6J.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "7:7",
+   "action": "reecrire",
+   "idee": "La sagesse est un don de Dieu, que l’on obtient en la demandant.",
+   "apres": "Le roi a reçu la sagesse parce qu’il l’a demandée, comme Salomon demandait à Dieu “un cœur qui écoute” (1 Rois 3:9). Jacques en fait une promesse pour tout chrétien : “Si l’un de vous manque de sagesse, qu’il la demande à Dieu”, et “elle lui sera donnée” (Jacques 1:5). L’Église place la sagesse en tête des sept dons du Saint-Esprit (Catéchisme, n° 1831).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "7:17",
+   "action": "reecrire",
+   "idee": "La connaissance du monde vient de Dieu ; la foi et la raison ne peuvent se contredire.",
+   "apres": "La science du monde, des éléments et des astres, le sage la reçoit de Dieu comme un don. L’Église en tire l’accord de la foi et de la raison : « le même Dieu qui révèle les mystères et communique la foi a fait descendre dans l’esprit humain la lumière de la raison ». C’est pourquoi il ne peut jamais y avoir entre elles « de vrai désaccord » (Catéchisme, n° 159, d’après le concile Vatican I).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "7:25",
+   "action": "supprimer",
+   "idee": "La Sagesse, émanation de la gloire de Dieu, lue comme figure du Fils.",
+   "apres": "",
+   "raison": "La lecture de la Sagesse comme figure du Fils est mieux portée par 7:26, dont le mot grec est repris par Hébreux 1:3 ; deux notes voisines diraient la même idée.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "7:26",
+   "action": "reecrire",
+   "idee": "Ce que ce livre dit de la Sagesse, le Nouveau Testament le dit du Fils.",
+   "apres": "“Rayonnement” traduit le grec *apaugasma*, l’éclat qui jaillit d’une lumière. Le Nouveau Testament n’emploie ce mot qu’une fois, pour le Fils : “Ce Fils est le rayonnement de sa gloire et l’empreinte de sa substance” (Hébreux 1:3). L’auteur reprend pour le Christ ce que ce livre disait de la Sagesse. Le rayonnement ne se sépare pas de sa source : le Fils est Dieu, né du Père sans en être détaché.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/541.htm"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "7:27",
+   "action": "reecrire",
+   "idee": "La Sagesse fait des hommes des amis de Dieu ; le Christ appelle ses disciples ses amis.",
+   "apres": "La Sagesse fait des âmes saintes des “amis de Dieu”. L’Écriture donne ce titre à Abraham, qui “fut appelé ami de Dieu” (Jacques 2:23). Jésus l’ouvre à tous ses disciples : “je vous appelle mes amis, car tout ce que j’ai entendu de mon Père, je vous l’ai fait connaître” (Jean 15:15). Cette amitié naît de ce que Dieu se fait connaître.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "8:1",
+   "action": "reecrire",
+   "idee": "Dieu gouverne toute sa création par sa providence, avec force et douceur.",
+   "apres": "Le Catéchisme reprend ce verset pour dire la providence, le soin par lequel Dieu conduit sa création : il la gouverne « atteignant avec force d’une extrémité à l’autre et disposant tout avec douceur » (n° 302, avec le concile Vatican I). L’Église le chante aussi le 17 décembre, dans l’antienne « Ô Sagesse », la première des antiennes qui, aux vêpres des jours avant Noël, appellent le Christ par ses titres.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "https://en.wikipedia.org/wiki/O_Antiphons",
+    "https://fr.wikipedia.org/wiki/Antiennes_O"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "8:7",
+   "action": "reecrire",
+   "idee": "Les quatre vertus cardinales sont les charnières de la vie morale.",
+   "apres": "Tempérance, prudence, justice et force : le Catéchisme cite ce verset pour présenter les quatre vertus que l’Église appelle cardinales (n° 1805). Les vertus humaines sont « des attitudes fermes, des dispositions stables, des perfections habituelles de l’intelligence et de la volonté » (n° 1804). Ces quatre-là sont dites cardinales parce que « Quatre vertus jouent un rôle charnière » : les autres s’articulent autour d’elles.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "8:19",
+   "action": "reecrire",
+   "idee": "Chaque âme est créée directement par Dieu ; elle n’existe pas avant le corps.",
+   "apres": "Le sage dit qu’“il m’était échu une âme bonne”, et le verset suivant semble dire qu’elle est venue dans un corps (Sagesse 8:20). L’Église n’y lit pas une âme qui existerait avant le corps : elle enseigne que « chaque âme spirituelle est immédiatement créée par Dieu », qu’elle n’est pas « produite » par les parents (Catéchisme, n° 366), et qu’avec le corps elle forme une unique nature (n° 365).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "8:21",
+   "action": "reecrire",
+   "idee": "Savoir que tout vient de Dieu ouvre la prière, qui a pour fondement l’humilité.",
+   "apres": "Le roi comprend qu’il ne possédera la Sagesse que si Dieu la lui donne, et il appelle cela déjà de la prudence. Cette lucidité ouvre la prière. Le Catéchisme la définit avec saint Jean Damascène : « La prière est l’élévation de l’âme vers Dieu ou la demande à Dieu des biens convenables », et il ajoute : « L’humilité est le fondement de la prière » (n° 2559). Qui sait de qui vient la grâce se tourne vers lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "9:1",
+   "action": "reecrire",
+   "idee": "Dieu crée par sa Parole et sa Sagesse, où la foi reconnaît le Fils et l’Esprit.",
+   "apres": "Dieu fait l’univers “par ta parole” et, au verset suivant, forme l’homme “par ta sagesse” (Sagesse 9:2). Saint Irénée de Lyon y voit l’œuvre de la Trinité : le Père crée « par le Fils et l’Esprit », qui sont comme « ses mains ». Le Catéchisme conclut : « La création est l’œuvre commune de la Sainte Trinité » (n° 292). Jean nomme cette Parole : “Au commencement était le Verbe” (Jean 1:1).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "9:13",
+   "action": "reecrire",
+   "idee": "Le dessein de Dieu ne se connaît que s’il le révèle par sa Sagesse et son Esprit.",
+   "apres": "La question reçoit sa réponse quatre versets plus loin : “qui aurait connu ton dessein, si tu n’avais donné la Sagesse et envoyé d’en haut ton Esprit Saint ?” (Sagesse 9:17). Paul le redit : “nul ne connaît ce qui est en Dieu, sinon l’Esprit de Dieu” (1 Corinthiens 2:11). L’homme a besoin de la révélation pour connaître les vérités religieuses et morales « sans difficulté, avec une ferme certitude et sans mélange d’erreur » (Catéchisme, n° 38).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PC.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "9:15",
+   "action": "reecrire",
+   "idee": "Le corps est bon ; ce qui pèse sur l’âme est sa corruption, peine du péché.",
+   "apres": "On a lu ce verset comme un mépris du corps. Saint Augustin remarque que le texte dit “corruptible” : ce qui alourdit l’âme est la corruption du corps, et cette corruption est la peine du premier péché, et non sa cause (La Cité de Dieu, livre XIV, chapitre 3). Le corps est une œuvre bonne de Dieu, et à la résurrection “cet être corruptible” revêtira “l’incorruptibilité” (1 Corinthiens 15:53).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/120114.htm"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "10:2",
+   "action": "reecrire",
+   "idee": "Adam, le premier pécheur, a été relevé : le Christ descendu chez les morts va le chercher.",
+   "apres": "La Sagesse “l’a relevé de sa faute” : Adam, le premier pécheur, n’est pas abandonné à sa perte. L’Église voit ce relèvement accompli quand le Christ descend chez les morts. Une ancienne homélie pour le Samedi saint, que cite le Catéchisme, le montre : « Il va chercher Adam, notre premier Père, la brebis perdue » (n° 635). Le salut apporté par le Christ remonte jusqu’au premier homme.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "10:4",
+   "action": "reecrire",
+   "idee": "L’arche, qui sauva le juste à travers l’eau, annonce le baptême.",
+   "apres": "Le “simple bois” est l’arche de Noé, qui porta le juste à travers les eaux du déluge. Pierre y voit la figure du baptême : dans l’arche, “huit en tout, furent sauvées à travers l’eau”, et “cette eau, aujourd’hui, vous sauve à votre tour par le baptême, dont elle était la figure” (1 Pierre 3:20-21). Le Catéchisme compte l’arche parmi les annonces du baptême dans l’Ancien Testament (n° 1219).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "10:10",
+   "action": "reecrire",
+   "idee": "L’échelle de Jacob, où le ciel s’ouvre, se réalise dans le Christ.",
+   "apres": "Le juste en fuite est Jacob. La Sagesse “lui montra le royaume de Dieu” : c’est le songe de Béthel, où une échelle touchait le ciel “et des anges de Dieu y montaient et descendaient” (Genèse 28:12). Jésus s’applique cette vision : “vous verrez le ciel ouvert et les anges de Dieu monter et descendre sur le Fils de l’homme” (Jean 1:51). Le Christ est l’échelle où le ciel et la terre se rejoignent.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "10:13",
+   "action": "reecrire",
+   "idee": "Dieu tire le bien du mal, comme pour Joseph, et plus encore dans la mort du Christ.",
+   "apres": "Le juste vendu est Joseph, livré par ses frères, qui leur dira : “Le mal que vous aviez projeté de me faire, le dessein de Dieu l’a tourné en bien” (Genèse 50:20). Le Catéchisme part de cette histoire pour montrer que Dieu sait tirer un bien du mal. Du meurtre de son Fils, il « a tiré le plus grand des biens : la glorification du Christ et notre Rédemption », sans que le mal devienne pour autant un bien (n° 312).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "10:18",
+   "action": "reecrire",
+   "idee": "La traversée de la mer Rouge annonce la libération qu’opère le baptême.",
+   "apres": "Paul relit ce passage de la mer : nos pères “furent baptisés en Moïse dans la nuée et dans la mer” (1 Corinthiens 10:2). Le Catéchisme voit dans « la traversée de la Mer Rouge, véritable libération d’Israël de l’esclavage d’Égypte », ce « qui annonce la libération opérée par le Baptême » (n° 1221). Le baptisé sort de l’esclavage du péché comme Israël sortit d’Égypte.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "10:21",
+   "action": "reecrire",
+   "idee": "Dieu met sa louange dans la bouche des petits.",
+   "apres": "Après le passage de la mer, tout le peuple chante, et la Sagesse donne la parole aux muets et aux tout-petits. Jésus défend ainsi les enfants qui l’acclament au Temple, en citant le psaume : “Par la bouche des tout-petits et des nourrissons, tu t’es préparé une louange” (Matthieu 21:16). Dieu donne sa louange d’abord à ceux qui n’ont ni force ni savoir.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "11:20",
+   "action": "reecrire",
+   "idee": "Dieu a créé avec sagesse : la création porte un ordre que l’intelligence peut lire.",
+   "apres": "“Mesure, nombre et poids” : Dieu n’a rien fait au hasard. Le Catéchisme cite ce verset pour enseigner que la création, œuvre de sa sagesse, a un ordre : « Puisque Dieu crée avec sagesse, la création est ordonnée » (n° 299). Le monde a donc une logique que l’intelligence humaine peut découvrir. Le savant qui mesure et qui compte lit l’ordre que le Créateur y a mis.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "11:23",
+   "action": "reecrire",
+   "idee": "Dieu manifeste sa toute-puissance surtout en pardonnant.",
+   "apres": "“Tu as pitié de tous, parce que tu peux tout” : la miséricorde de Dieu vient de sa puissance. Le Catéchisme l’enseigne : « Dieu manifeste sa Toute-Puissance en nous convertissant de nos péchés et en nous rétablissant dans son amitié par la grâce » (n° 277). Il cite la prière du 26e dimanche du temps ordinaire : « Dieu, qui donnes la preuve suprême de ta puissance, lorsque tu patientes et prends pitié ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "11:24",
+   "action": "reecrire",
+   "idee": "Tout ce qui existe est aimé de Dieu, qui le maintient dans l’être.",
+   "apres": "Exister, pour une créature, c’est être aimée de Dieu : s’il avait haï quelque chose, il ne l’aurait pas formé. Le Catéchisme cite ce passage pour enseigner que Dieu n’abandonne pas ce qu’il a fait : « il la maintient à chaque instant dans l’être, lui donne d’agir et la porte à son terme » (n° 301). Le livre poursuit : “Comment subsisterait ce que tu n’aurais pas voulu ?” (Sagesse 11:25).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "12:1",
+   "action": "supprimer",
+   "idee": "Le souffle de Dieu en toute chose.",
+   "apres": "",
+   "raison": "La présence de Dieu dans toute la création est portée par 1:7 et 11:24, qui ont leur note ; le verset n’ajoute pas d’idée propre.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "12:6",
+   "action": "supprimer",
+   "idee": "Jugement des peuples de Canaan.",
+   "apres": "",
+   "raison": "Récit du jugement des Cananéens sans point de foi propre ; la note défendait le texte au lieu d’en tirer un enseignement.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "12:10",
+   "action": "supprimer",
+   "idee": "Dieu juge par étapes pour laisser le temps de la conversion.",
+   "apres": "",
+   "raison": "La patience de Dieu qui laisse le temps de se convertir est portée par 11:23 et 12:19 ; la note sur la « malice innée » corrigeait le verset plus qu’elle n’enseignait.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "12:19",
+   "action": "reecrire",
+   "idee": "La conversion est d’abord un don de Dieu.",
+   "apres": "“Après les péchés, tu donnes la conversion” : le retour vers Dieu est lui-même un don. L’Église l’enseigne : « Le cœur de l’homme est lourd et endurci », et « La conversion est d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui » (Catéchisme, n° 1432). Le pécheur peut donc la demander, avec la prière des Lamentations : “Fais-nous revenir à toi, Seigneur, et nous reviendrons” (Lamentations 5:21).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "13:1",
+   "action": "reecrire",
+   "idee": "Dieu, « Celui qui est », peut être connu à partir de ses œuvres.",
+   "apres": "“Celui qui est” traduit le grec *ton onta*. C’est le nom que Dieu révèle à Moïse dans la traduction grecque de l’Ancien Testament, *ho ōn*, « celui qui est » (Exode 3:14). Les hommes auraient pu remonter des œuvres jusqu’à lui. Le concile Vatican I l’enseigne : Dieu « peut être connu avec certitude par la lumière naturelle de la raison humaine à partir des choses créées » (Catéchisme, n° 36).",
+   "raison": "",
+   "sources": [
+    "https://freely-given.org/OBD/par/WIS/C13V1.htm",
+    "https://sacred-texts.com/bib/sep/exo003.htm",
+    "https://www.vatican.va/archive/FRA0013/__PC.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "13:5",
+   "action": "reecrire",
+   "idee": "La beauté des créatures fait connaître Dieu par analogie, lui qui les dépasse toujours.",
+   "apres": "“Par analogie” : on dit de Dieu ce que la création montre de grand et de beau, en sachant qu’il le dépasse. Le Catéchisme cite ce verset (n° 41), et le IVe concile du Latran, en 1215, précise qu’« entre le Créateur et la créature on ne peut marquer tellement de ressemblance que la dissemblance entre eux » ne soit plus grande encore (n° 43). La beauté du monde conduit vers Dieu, plus beau que tout ce qu’elle montre.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PD.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "13:10",
+   "action": "supprimer",
+   "idee": "Folie de ceux qui mettent leur espoir dans des idoles.",
+   "apres": "",
+   "raison": "L’idolâtrie est mieux portée par 14:27, qui en fait la racine des désordres, et par 14:15 ; la note donnait une idée générale qui conviendrait à beaucoup de versets.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "14:3",
+   "action": "reecrire",
+   "idee": "Dieu est Père, créateur et allié de son peuple, et le chrétien le prie comme fils.",
+   "apres": "Ici, le sage prie Dieu en l’appelant “Père”. Israël le nommait ainsi parce qu’il est le Créateur du monde, et plus encore en raison de l’alliance qui faisait d’Israël son « fils premier-né » (Catéchisme, n° 238). Le soin de Dieu pour le navire en mer est la providence d’un Père. Jésus a donné ce nom à la prière de ses disciples : “Notre Père, qui es aux cieux” (Matthieu 6:9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "14:7",
+   "action": "reecrire",
+   "idee": "Le bois qui sauva du déluge annonce le bois de la croix.",
+   "apres": "Le bois béni est d’abord le radeau où “l’espérance du monde se réfugia” au temps du déluge (Sagesse 14:6). Les chrétiens y ont reconnu la croix. Saint Ambroise, expliquant le baptême, évoque le bois de l’arche, puis précise : ce bois est celui où le Seigneur Jésus fut cloué quand il souffrit pour nous (Des mystères, n° 10-11). Au Vendredi saint, l’Église présente la croix aux fidèles, qui viennent la vénérer.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/3405.htm",
+    "https://fr.wikipedia.org/wiki/Vendredi_saint"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "14:15",
+   "action": "reecrire",
+   "idee": "L’honneur rendu aux images saintes va à celui qu’elles représentent, et l’adoration reste à Dieu seul.",
+   "apres": "Le livre raconte comment une image devient une idole : le portrait d’un enfant mort finit par recevoir un culte. L’Église vénère pourtant les images du Christ et des saints, car « l’honneur rendu à une image remonte au modèle original », selon saint Basile. Ce culte est une « vénération respectueuse », l’adoration restant réservée à Dieu seul (Catéchisme, n° 2132). Le concile de Nicée II l’a défendu en 787 (n° 2131).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7A.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "14:21",
+   "action": "reecrire",
+   "idee": "Le Nom réservé à Dieu seul est donné à Jésus, qui est donc Dieu.",
+   "apres": "Le “Nom incommunicable” est le nom révélé à Moïse, qu’aucune créature ne peut porter. La traduction grecque de l’Ancien Testament le rend par *Kyrios*, « Seigneur », et le Nouveau Testament donne ce titre à Jésus, reconnu ainsi comme Dieu lui-même (Catéchisme, n° 446). Dieu “lui a donné le Nom qui est au-dessus de tout nom”, pour que toute langue proclame : “Jésus Christ est Seigneur” (Philippiens 2:9-11).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "14:27",
+   "action": "reecrire",
+   "idee": "Se détourner du vrai Dieu vers les idoles désordonne toute la vie.",
+   "apres": "Le livre fait du culte des idoles la source des désordres qu’il vient d’énumérer. Paul suit le même chemin dans la lettre aux Romains : les hommes “ont échangé la gloire du Dieu incorruptible contre des images”, et Dieu les a livrés “au gré des convoitises de leur cœur” (Romains 1:23-24). L’idolâtrie, dit le Catéchisme, « consiste à diviniser ce qui n’est pas Dieu » (n° 2113) : quand la créature prend la place du Créateur, la vie entière perd son ordre.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "15:3",
+   "action": "reecrire",
+   "idee": "Connaître Dieu est la vie éternelle.",
+   "apres": "Dans la Bible, connaître Dieu, c’est vivre avec lui, le reconnaître et l’aimer. Le sage fait de cette connaissance “la racine de l’immortalité”. Jésus le dit dans sa prière au Père : “Or, la vie éternelle, c’est qu’ils te connaissent, toi le seul vrai Dieu, et celui que tu as envoyé, Jésus Christ” (Jean 17:3). La vie éternelle commence dans cette connaissance.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "15:7",
+   "action": "reecrire",
+   "idee": "Dieu est libre dans ses choix, et il ne destine personne à la perdition.",
+   "apres": "Le potier décide de l’usage de chaque vase. Paul reprend l’image pour dire la liberté de Dieu : “Le potier n’est-il pas maître de son argile, pour faire de la même pâte un vase précieux et un vase ordinaire ?” (Romains 9:21). L’Église lit cette liberté avec ce que Dieu a révélé de sa volonté : « Dieu ne prédestine personne à aller en enfer » (Catéchisme, n° 1037), car il veut “que tous parviennent à la conversion” (2 Pierre 3:9).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "15:11",
+   "action": "reecrire",
+   "idee": "L’âme, insufflée par Dieu, anime le corps : l’homme est une seule nature.",
+   "apres": "Le potier oublie celui qui lui a insufflé “une âme agissante”, comme Dieu insuffla à Adam “un souffle de vie” (Genèse 2:7). L’âme fait vivre le corps : l’Église dit qu’elle est la « forme » du corps, ce qui en fait un corps humain et vivant. Ainsi « l’esprit et la matière, dans l’homme, ne sont pas deux natures unies, mais leur union forme une unique nature » (Catéchisme, n° 365).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "16:6",
+   "action": "reecrire",
+   "idee": "Le serpent de bronze annonce la croix, et c’est Dieu qui sauve par ce signe.",
+   "apres": "Le “signe de salut” est le serpent de bronze élevé par Moïse au désert. Celui qui le regardait était sauvé, précise le verset suivant, “non par ce qu’il avait sous les yeux, mais par toi, le Sauveur de tous” (Sagesse 16:7). Jésus lit ce signe comme l’annonce de sa croix : “Comme Moïse a élevé le serpent dans le désert, ainsi faut-il que le Fils de l’homme soit élevé” (Jean 3:14). L’Église lit ces deux récits le 14 septembre, à la fête de la Croix glorieuse.",
+   "raison": "",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Exaltation_de_la_Sainte-Croix"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "16:12",
+   "action": "reecrire",
+   "idee": "La parole du Seigneur guérit, et l’Église la demande avant la communion.",
+   "apres": "Le peuple est guéri par la parole du Seigneur, sans herbe ni onguent. Le centurion de l’Évangile croit à cette puissance : “Seigneur, je ne suis pas digne que tu entres sous mon toit ; mais dis seulement une parole, et mon serviteur sera guéri” (Matthieu 8:8). Avant de communier, le fidèle reprend sa prière : « Seigneur, je ne suis pas digne de te recevoir, mais dis seulement une parole et je serai guéri » (Catéchisme, n° 1386).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "16:20",
+   "action": "reecrire",
+   "idee": "La manne, pain venu du ciel, annonce le Christ, pain de vie donné dans l’Eucharistie.",
+   "apres": "La manne est un “pain venu du ciel”. Jésus reprend ce nom pour lui-même : “c’est mon Père qui vous donne le vrai pain venu du ciel”, puis : “Je suis le pain de la vie” (Jean 6:32-35). Le Catéchisme rattache ce discours à l’Eucharistie, où le Christ se désigne comme le pain de vie descendu du ciel (n° 1338). La nourriture du désert annonçait celle que le Christ donne à son Église.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "16:26",
+   "action": "reecrire",
+   "idee": "L’homme vit de la parole de Dieu plus que du pain.",
+   "apres": "La manne apprenait à Israël que la vie vient de la parole de Dieu plus que des récoltes. Le Deutéronome le disait déjà : Dieu a nourri son peuple de la manne “pour t’apprendre que l’homme ne vit pas de pain seul” (Deutéronome 8:3), et Jésus répond ainsi au tentateur (Matthieu 4:4). Le souvenir de la manne, dit le Catéchisme, rappellera toujours à Israël « qu’il vit du pain de la Parole de Dieu » (n° 1334).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3U.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "16:28",
+   "action": "reecrire",
+   "idee": "Commencer le jour par la louange de Dieu : l’Église en a fait les laudes.",
+   "apres": "La manne fondait au premier rayon du soleil (Sagesse 16:27), et le livre en tire une leçon : prier avant le lever du jour. L’Église a fait de cette prière du matin les laudes, qui, avec les vêpres du soir, « constituent les deux pôles de l’office quotidien » (concile Vatican II, Sacrosanctum Concilium, n° 89). La Liturgie des Heures, prière de l’Église, consacre ainsi à Dieu le début et la fin de chaque journée.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "17:11",
+   "action": "reecrire",
+   "idee": "La conscience juge l’homme de l’intérieur, comme un témoin.",
+   "apres": "La méchanceté est “condamnée par son propre témoignage” : la conscience accuse celui qui fait le mal, même quand personne ne le voit. Paul le dit des païens, “leur conscience en rendant témoignage, et leurs pensées tour à tour les accusant ou les défendant” (Romains 2:15). Le concile Vatican II l’appelle « le centre le plus intime et le plus secret de l’homme, le sanctuaire où il est seul avec Dieu » (Gaudium et spes, n° 16 ; Catéchisme, n° 1776).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5S.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "18:9",
+   "action": "reecrire",
+   "idee": "La Pâque d’Israël annonce la Pâque du Christ.",
+   "apres": "Le sacrifice offert “en secret” est celui de la Pâque, la nuit de la sortie d’Égypte : chaque famille immole l’agneau, et déjà l’on chante les louanges des pères. Paul y voit l’annonce du Christ : “Car le Christ, notre Pâque, a été immolé” (1 Corinthiens 5:7). L’Église célèbre cette Pâque nouvelle dans l’Eucharistie.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "18:15",
+   "action": "reecrire",
+   "idee": "La Parole toute-puissante qui descend du ciel au cœur de la nuit annonce le Verbe fait chair.",
+   "apres": "“Ta Parole” traduit le grec *logos*. Elle descend du ciel au cœur de la nuit, “tandis qu’un silence paisible enveloppait toutes choses” (Sagesse 18:14), pour frapper l’Égypte et libérer Israël. Les chrétiens reconnaissent dans cette Parole une personne : “le Verbe s’est fait chair, il a dressé sa tente parmi nous” (Jean 1:14). La Parole toute-puissante de Dieu est venue parmi les hommes pour les sauver.",
+   "raison": "",
+   "sources": [
+    "https://freely-given.org/OBD/par/WIS/C18V15.htm"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "18:21",
+   "action": "reecrire",
+   "idee": "Aaron, intercédant entre les morts et les vivants, annonce le Christ, unique intercesseur.",
+   "apres": "L’homme irréprochable est Aaron, le grand prêtre : avec l’encens, “il se tint entre les morts et les vivants, et le fléau s’arrêta” (Nombres 17:13). Sa prière annonce celle du Christ, “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25). Le Catéchisme le nomme « l’unique Intercesseur auprès du Père en faveur de tous les hommes, des pécheurs en particulier » (n° 2634).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P93.HTM"
+   ]
+  },
+  {
+   "livre": "sagesse",
+   "ref": "19:14",
+   "action": "supprimer",
+   "idee": "Faute de ceux qui asservissent les étrangers.",
+   "apres": "",
+   "raison": "L’accueil de l’étranger est un thème moral que portent de nombreux versets de la Loi et de l’Évangile ; la note ne tenait pas à un trait propre du verset.",
+   "sources": []
+  },
+  {
+   "livre": "sagesse",
+   "ref": "19:22",
+   "action": "reecrire",
+   "idee": "Dieu ne laisse jamais son peuple ; le Christ ressuscité promet d’être avec l’Église jusqu’à la fin.",
+   "apres": "Le livre s’achève sur la fidélité de Dieu, qui se tient aux côtés de son peuple “en tout temps et en tout lieu”. Le Christ ressuscité fait la même promesse à son Église au moment de l’envoyer : “Et voici que je suis avec vous tous les jours, jusqu’à la fin du monde” (Matthieu 28:20). Ce que Dieu a été pour Israël en Égypte et au désert, il l’est pour l’Église jusqu’à la fin de l’histoire.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "La Sagesse qui demeure en Dieu pour toujours a un nom : le Christ.",
+   "apres": "Toute sagesse vient du Seigneur, et la Sagesse “est avec lui pour toujours”. Le Nouveau Testament nomme cette Sagesse : pour ceux qui croient, “c’est le Christ, puissance de Dieu et sagesse de Dieu” (1 Corinthiens 1:24). Jean dit de même du Verbe qu’il était au commencement “auprès de Dieu” (Jean 1:1). La sagesse que Dieu répand sur ses œuvres vient de celle qui demeure en lui.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "Le Fils, Sagesse éternelle, n’est pas une créature ; ce qui est créé, c’est l’empreinte de la Sagesse dans les œuvres.",
+   "apres": "Le mot “créée” a servi aux ariens pour faire du Fils une créature. Saint Athanase leur répond à propos d’un verset semblable des Proverbes, que leur Bible grecque lisait aussi « créée » (Proverbes 8:22). La Sagesse véritable, le Fils, est créatrice ; ce qui est créé, c’est son empreinte, mise dans les œuvres de Dieu (Discours contre les ariens, II, 78-80). Ce livre le dit lui-même : Dieu l’a “répandue sur toutes ses œuvres” (Siracide 1:9).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/28162.htm"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "La crainte du Seigneur qui commence la sagesse est la crainte filiale, don de l’Esprit Saint.",
+   "apres": "Saint Thomas d’Aquin distingue deux craintes. La crainte servile se tourne vers Dieu par peur du châtiment ; la crainte filiale redoute d’offenser Dieu, comme un fils redoute de blesser son père (Somme théologique, II-II, question 19). C’est la crainte filiale qui ouvre la sagesse, et l’Église la compte, sous le nom de crainte de Dieu, parmi les sept dons du Saint-Esprit (Catéchisme, n° 1831).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3019.htm",
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "2:1",
+   "action": "reecrire",
+   "idee": "Servir Dieu passe par l’épreuve, qui fait grandir, à distinguer de la tentation.",
+   "apres": "Le sage prévient : qui veut servir le Seigneur rencontrera l’épreuve, car “l’or s’éprouve dans le feu” (Siracide 2:5). L’Église distingue l’épreuve de la tentation. L’épreuve est « nécessaire à la croissance de l’homme intérieur » et donne une « vertu éprouvée » ; la tentation, elle, « conduit au péché et à la mort » (Catéchisme, n° 2847). Dieu permet l’épreuve pour affermir celui qui le sert.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA6.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "La miséricorde de Dieu est à la mesure de sa grandeur : on peut se remettre entre ses mains.",
+   "apres": "Le sage reprend le choix de David. Puni pour sa faute, le roi préféra le châtiment venu de Dieu : “Tombons plutôt entre les mains du Seigneur, car sa tendresse est très grande ; mais que je ne tombe pas entre les mains des hommes !” (2 Samuel 24:14). La miséricorde de Dieu est à la mesure de sa grandeur, et le pécheur peut toujours se remettre entre ses mains.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "Honorer son père expie les péchés.",
+   "apres": "",
+   "raison": "Le respect des parents est porté par 3:12 et 7:27, que le Catéchisme cite, et l’expiation des péchés par les œuvres par 3:30.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "Prendre soin de ses parents âgés fait partie du quatrième commandement.",
+   "apres": "Le Catéchisme cite ce verset pour dire ce que le quatrième commandement demande aux enfants devenus grands : « l’aide matérielle et morale, dans les années de vieillesse, et durant le temps de maladie, de solitude ou de détresse » (n° 2218). Le verset suivant demande la patience envers le père dont l’esprit faiblit (Siracide 3:13). L’honneur dû aux parents ne diminue pas avec leurs forces.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "3:18",
+   "action": "reecrire",
+   "idee": "La grandeur chrétienne est de servir, à l’exemple du Christ qui s’est abaissé.",
+   "apres": "Plus on est grand, plus on doit s’abaisser : Jésus en fait la loi de ses disciples. “Celui qui veut devenir grand parmi vous sera votre serviteur”, dit-il, et il donne son exemple : “le Fils de l’homme n’est pas venu pour être servi, mais pour servir et donner sa vie” (Marc 10:43-45). Le Fils de Dieu “s’est abaissé lui-même, devenant obéissant jusqu’à la mort” (Philippiens 2:8). L’humble trouve grâce parce qu’il lui ressemble.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "3:30",
+   "action": "reecrire",
+   "idee": "L’aumône, fruit de la conversion, efface le péché.",
+   "apres": "Saint Cyprien de Carthage commente ce verset : comme l’eau du baptême éteint le feu de la géhenne, l’aumône et les œuvres de justice éteignent la flamme des péchés commis après le baptême (Des œuvres et de l’aumône, n° 2). L’Église compte l’aumône, avec le jeûne et la prière, parmi les formes de la pénitence (Catéchisme, n° 1434). Pierre l’écrivait déjà : “l’amour couvre une multitude de péchés” (1 Pierre 4:8).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/050708.htm",
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "4:1",
+   "action": "supprimer",
+   "idee": "Ne pas refuser au pauvre sa subsistance.",
+   "apres": "",
+   "raison": "Le devoir envers le pauvre est un thème moral que portent beaucoup de versets ; 4:10 porte l’idée de foi propre à ce passage.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "4:10",
+   "action": "reecrire",
+   "idee": "La miséricorde rend semblable au Père : elle fait vivre en fils du Très-Haut.",
+   "apres": "Celui qui prend soin des orphelins devient “comme un fils du Très-Haut”. Jésus reprend la promesse pour ceux qui aiment jusqu’à leurs ennemis : “vous serez fils du Très-Haut, car il est bon pour les ingrats et les méchants” (Luc 6:35). Il ajoute : “Soyez miséricordieux comme votre Père est miséricordieux” (Luc 6:36). Le fils ressemble à son Père : faire miséricorde, c’est vivre en enfant de Dieu.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "4:17",
+   "action": "supprimer",
+   "idee": "La sagesse éprouve celui qui la cherche.",
+   "apres": "",
+   "raison": "L’idée de l’épreuve qui précède le don de Dieu est portée par 2:1 ; la note sur les trois voies de la vie spirituelle dépassait ce que dit le verset.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "4:26",
+   "action": "reecrire",
+   "idee": "Avouer ses fautes libère, et Dieu pardonne à qui les confesse.",
+   "apres": "Avouer ses fautes demande de vaincre la honte. Jean promet le pardon à celui qui le fait : “Si nous confessons nos péchés, lui, fidèle et juste, nous pardonne nos péchés et nous purifie de toute injustice” (1 Jean 1:9). L’Église en vit dans le sacrement de la réconciliation, et le Catéchisme note que l’aveu, même d’un point de vue simplement humain, « nous libère et facilite notre réconciliation avec les autres » (n° 1455).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P48.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "4:28",
+   "action": "reecrire",
+   "idee": "Combattre pour la vérité jusqu’à la mort, c’est le martyre, à l’exemple du Christ.",
+   "apres": "Jésus est venu “pour rendre témoignage à la vérité” (Jean 18:37), et il l’a fait jusqu’à la croix. Ceux qui le suivent jusque-là, l’Église les appelle martyrs : « Le martyre est le suprême témoignage rendu à la vérité de la foi », enseigne le Catéchisme (n° 2473). Le martyr ne combat pas seul : le Seigneur, promet le sage, combat pour lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "5:6",
+   "action": "reecrire",
+   "idee": "Compter sur la miséricorde pour ne pas se convertir est le péché de présomption.",
+   "apres": "“Il pardonnera” : le pécheur compte sur la tendresse de Dieu pour ne rien changer. L’Église appelle cela présomption. L’homme, dit le Catéchisme, « présume de la toute-puissance ou de la miséricorde divines », espérant obtenir son pardon sans conversion (n° 2092). La miséricorde de Dieu appelle au retour, et le sage le dit aussitôt : “Ne tarde pas à revenir au Seigneur” (Siracide 5:7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "5:11",
+   "action": "supprimer",
+   "idee": "Être prompt à écouter et lent à répondre.",
+   "apres": "",
+   "raison": "Conseil de sagesse pratique sans point de foi propre ; la note ne faisait que rapprocher Jacques 1:19.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "6:14",
+   "action": "supprimer",
+   "idee": "L’ami fidèle est un trésor.",
+   "apres": "",
+   "raison": "L’éloge de l’amitié relève de la sagesse humaine ; le verset ne porte pas de point de foi propre, et le traité cité par la note n’a pas pu être vérifié à la source.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "6:37",
+   "action": "supprimer",
+   "idee": "Méditer sans cesse les commandements.",
+   "apres": "",
+   "raison": "La méditation de la parole de Dieu est mieux portée par Psaumes 1:2, dont la note traite le même point.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "7:14",
+   "action": "reecrire",
+   "idee": "Prier ne consiste pas à multiplier les mots ; la répétition humble et aimante reste une vraie prière.",
+   "apres": "Rabâcher sa prière, c’est croire obtenir quelque chose de Dieu à force de mots. Jésus le dit : “ne rabâchez pas comme les païens : ils s’imaginent qu’à force de paroles ils seront exaucés”, car “votre Père sait ce dont vous avez besoin” (Matthieu 6:7-8). La répétition aimante garde sa place : l’invocation du nom de Jésus, « souvent répétée par un cœur humblement attentif », ne se disperse pas dans un flot de paroles (Catéchisme, n° 2668).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "7:27",
+   "action": "reecrire",
+   "idee": "Honorer ses parents, c’est reconnaître qu’on leur doit la vie.",
+   "apres": "Le Catéchisme cite ce verset et le suivant pour dire ce qu’est le respect filial (n° 2215). Le sage en donne la raison : “souviens-toi que par eux tu es venu au monde : que leur rendras-tu de ce qu’ils t’ont donné ?” (Siracide 7:28). L’honneur dû aux parents naît de la reconnaissance pour la vie reçue, et “les douleurs de ta mère” rappellent ce que cette vie lui a coûté.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "7:29",
+   "action": "reecrire",
+   "idee": "Le prêtre mérite l’estime parce que le Christ agit par lui.",
+   "apres": "Le sage demande d’honorer les prêtres de l’ancienne Alliance. L’Église donne à cette estime une raison nouvelle : dans le ministère du prêtre ordonné, « c’est le Christ lui-même qui est présent à son Église en tant que Tête de son corps » (Catéchisme, n° 1548). Le prêtre agit *in persona Christi Capitis*, en latin « en la personne du Christ Tête ». L’estime qu’on lui porte va au Christ qui agit par lui.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "7:33",
+   "action": "reecrire",
+   "idee": "La bonté envers les morts se fait prière pour eux, offerte surtout dans l’Eucharistie.",
+   "apres": "La bonté envers les morts continue après leur départ. Judas Maccabée fit “offrir ce sacrifice d’expiation pour les morts, afin qu’ils soient délivrés de leur péché” (2 Maccabées 12:46). L’Église fait de même : « Dès les premiers temps, l’Église a honoré la mémoire des défunts et offert des suffrages en leur faveur », c’est-à-dire des prières et des offrandes, en particulier le sacrifice eucharistique (Catéchisme, n° 1032).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "7:36",
+   "action": "reecrire",
+   "idee": "Se souvenir de ses fins dernières garde du péché.",
+   "apres": "La Bible latine lit ce verset ainsi : *In omnibus operibus tuis memorare novissima tua et in aeternum non peccabis*, « dans toutes tes œuvres, souviens-toi de tes fins dernières, et jamais tu ne pécheras ». On appelle fins dernières ce qui attend l’homme au terme de sa vie : la mort, le jugement, puis le ciel ou l’enfer (Catéchisme, n° 1020-1060). Les garder en mémoire place chaque choix sous le regard de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_ecclesiasticus_lt.html",
+    "https://www.vatican.va/archive/FRA0013/_INDEX.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "8:5",
+   "action": "supprimer",
+   "idee": "Ne pas faire honte au pécheur qui se convertit.",
+   "apres": "",
+   "raison": "La note ne faisait que rapprocher Romains 3:23 ; le verset relève de la sagesse pratique et n’a pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "9:8",
+   "action": "reecrire",
+   "idee": "La pureté se garde dès le regard, et le Christ juge le cœur.",
+   "apres": "Le sage demande de détourner les yeux, car le désir naît du regard. Jésus va jusqu’au cœur : “tout homme qui regarde une femme avec convoitise a déjà commis l’adultère avec elle dans son cœur” (Matthieu 5:28). Le Catéchisme compte « la pureté du regard, extérieur et intérieur » parmi les moyens de garder un cœur pur (n° 2520), et il ajoute : « La pudeur préserve l’intimité de la personne » (n° 2521).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8M.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "10:4",
+   "action": "supprimer",
+   "idee": "Le pouvoir sur la terre est dans la main du Seigneur.",
+   "apres": "",
+   "raison": "L’origine divine de l’autorité est portée par Sagesse 6:3, dont la note cite le Catéchisme (n° 1899) ; deux notes rediraient la même idée.",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "10:9",
+   "action": "reecrire",
+   "idee": "L’homme n’est que poussière : ce souvenir guérit de l’orgueil et ouvre à la conversion.",
+   "apres": "“Terre et cendre” : le sage rappelle à l’orgueilleux d’où il vient. Dieu l’avait dit à Adam : “tu es poussière, et tu retourneras à la poussière” (Genèse 3:19). L’Église redit ces mots le mercredi des Cendres, au début du Carême, en imposant les cendres : « Souviens-toi que tu es poussière et que tu retourneras en poussière », ou bien : « Convertissez-vous et croyez à l’Évangile ». Reconnaître sa fragilité ouvre le chemin du retour à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Mercredi_des_Cendres"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "L’orgueil, qui détourne de Dieu, est à la racine du péché.",
+   "apres": "L’orgueil commence quand l’homme se détourne de celui qui l’a fait. La Bible latine dit un peu plus loin : *initium omnis peccati est superbia*, « le commencement de tout péché est l’orgueil ». Saint Augustin cite cette phrase pour dire que la volonté mauvaise naît de l’orgueil (La Cité de Dieu, livre XIV, chapitre 13). Le Catéchisme nomme l’orgueil en premier parmi les péchés capitaux, « générateurs d’autres péchés » (n° 1866).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_ecclesiasticus_lt.html",
+    "https://www.newadvent.org/fathers/120114.htm",
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "10:14",
+   "action": "reecrire",
+   "idee": "Dieu renverse les puissants et élève les humbles, comme le chante le Magnificat.",
+   "apres": "Marie chante le même renversement dans le Magnificat : “Il a renversé les puissants de leurs trônes et il a élevé les humbles” (Luc 1:52). Elle en est le premier exemple, elle dont Dieu a regardé “son humble servante” (Luc 1:48). La grandeur que Dieu donne passe par l’humilité : il élève ceux qui se savent petits devant lui.",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "10:19",
+   "action": "supprimer",
+   "idee": "Quelle descendance est honorable.",
+   "apres": "",
+   "raison": "L’égale dignité de tous les hommes est portée par Sagesse 7:1, dont la note cite le Catéchisme (n° 1934).",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "11:14",
+   "action": "reecrire",
+   "idee": "Tout est dans la main de Dieu, qui permet le malheur sans être l’auteur du mal moral.",
+   "apres": "Le sage dit que biens et maux viennent du Seigneur. Job l’avait dit dans son malheur : “Nous recevons de Dieu le bonheur : ne recevrions-nous pas aussi le malheur ?” (Job 2:10). Les maux dont il s’agit sont les épreuves de la vie. L’Église précise que « Dieu n’est en aucune façon, ni directement ni indirectement, la cause du mal moral » ; « Il le permet cependant, respectant la liberté de sa créature » (Catéchisme, n° 311).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "11:19",
+   "action": "reecrire",
+   "idee": "Amasser pour soi fait oublier la mort ; il faut être riche en vue de Dieu.",
+   "apres": "Le riche qui se promet le repos ignore qu’il va mourir. Jésus en fait la parabole du riche insensé, à qui Dieu dit : “Insensé ! Cette nuit même, on te redemande ta vie ; et ce que tu as préparé, pour qui sera-ce ?” Il conclut : “Voilà ce qui attend celui qui amasse pour lui-même au lieu d’être riche en vue de Dieu” (Luc 12:20-21).",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "11:28",
+   "action": "reecrire",
+   "idee": "La mort clôt le temps où l’homme peut accueillir ou refuser la grâce : le salut demande la persévérance.",
+   "apres": "Nul n’est dit heureux avant sa mort, car jusqu’au bout il peut accueillir ou refuser Dieu. Le Catéchisme le dit : « La mort met fin à la vie de l’homme comme temps ouvert à l’accueil ou au rejet de la grâce divine manifestée dans le Christ » (n° 1021). Jésus promet le salut à celui qui persévère : “celui qui tiendra bon jusqu’à la fin, celui-là sera sauvé” (Matthieu 24:13).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2G.HTM"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "12:4",
+   "action": "reecrire",
+   "idee": "Le conseil de réserver le bien aux justes appartient à une étape de la Révélation que l’amour des ennemis accomplit.",
+   "apres": "Ce conseil appartient à une étape de la Révélation. Le concile Vatican II dit des livres de l’Ancien Testament : « Ces livres, bien qu’ils contiennent de l’imparfait et du caduc, sont pourtant les témoins d’une véritable pédagogie divine » (Dei Verbum, n° 15). Jésus mène cette pédagogie à son terme : “aimez vos ennemis et priez pour ceux qui vous persécutent”, pour être fils du Père qui fait lever son soleil “sur les méchants et sur les bons” (Matthieu 5:44-45).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ]
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "13:24",
+   "action": "reecrire",
+   "idee": "La richesse est bonne quand elle sert : les biens de la création sont destinés à tous.",
+   "apres": "La richesse “est bonne quand elle est sans péché” : l’Écriture ne condamne pas la possession des biens. L’Église en reconnaît le droit, et elle rappelle que les biens de la création sont « destinés à tout le genre humain » (Catéchisme, n° 2402). Celui qui possède « ne doit jamais tenir les choses qu’il possède légitimement comme n’appartenant qu’à lui » (n° 2404) : il les fait servir aussi aux autres.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P85.HTM"
+   ]
+  }
+ ]
+}
