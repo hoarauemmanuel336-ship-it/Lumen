@@ -1,0 +1,1328 @@
+{
+ "unite": 42,
+ "decisions": [
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "La sainteté du baptisé est d’abord un don reçu, qui devient ensuite un appel à vivre.",
+   "apres": "Paul écrit à une Église divisée, et il dit pourtant ses membres “sanctifiés dans le Christ Jésus”. Le grec *hēgiasmenoi* est un participe parfait passif : une sainteté reçue, qui demeure. Elle est un don avant d’être une tâche, et Paul ajoute aussitôt : “appelés à être saints”. Le concile Vatican II le dit de tous les baptisés : devenus par le baptême « réellement saints », ils doivent, avec la grâce de Dieu, garder et achever cette sainteté par leur vie (Lumen gentium, n° 40).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/1.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Lumen gentium n° 40 (« réellement saints » ; sanctification à « conserver et achever par leur vie »). Participe parfait passif *hēgiasmenoi* exact. Une idée, nommée, propre au verset."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:10",
+   "action": "reecrire",
+   "idee": "La division des chrétiens blesse l’unité de l’Église, qui vient de Dieu lui-même.",
+   "apres": "Le mot “divisions” traduit le grec *schismata*, « déchirures », d’où vient le mot « schisme ». Paul supplie “par le nom de notre Seigneur Jésus Christ” : se déchirer entre disciples touche au Christ, en qui tous sont un. Le Catéchisme rappelle que des scissions sont apparues dès l’origine dans l’Église, et que l’Apôtre les réprouve « avec vigueur comme condamnables » (n° 817). L’unité de l’Église a sa source et son modèle dans l’unité des trois Personnes divines (n° 813).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4978.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 817 (« réprouve avec vigueur comme condamnables », « dès l’origine certaines scissions ») et n° 813 (paraphrase fidèle). *schismata* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "Le baptême donne au Christ seul : c’est lui qui agit par le ministre.",
+   "apres": "Les Corinthiens se réclament de Paul, d’Apollos ou de Céphas (1 Corinthiens 1:12), comme si le baptême les liait à celui qui l’avait donné. Paul les ramène au Christ, le seul crucifié pour eux et le seul au nom de qui ils sont baptisés. Le ministre n’est qu’un serviteur. Le concile Vatican II le dit : le Christ est présent par sa puissance dans les sacrements, au point que, lorsque quelqu’un baptise, « c’est le Christ lui-même qui baptise » (Sacrosanctum Concilium, n° 7).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Sacrosanctum Concilium n° 7, « c’est le Christ lui-même qui baptise », mot pour mot. Idée propre au verset (baptisés au nom de Paul ?)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:18",
+   "action": "reecrire",
+   "idee": "La croix, folie aux yeux du monde, est l’instrument par lequel Dieu sauve, et l’Église la vénère comme son unique espérance.",
+   "apres": "Pour Paul, le “langage de la croix” est “puissance de Dieu”. Le supplice infamant où Jésus est mort est l’instrument même par lequel Dieu sauve. Le concile de Trente l’enseigne : « Par sa sainte passion, sur le bois de la Croix, Il nous a mérité la justification ». Aussi l’Église vénère-t-elle la croix en chantant : « Salut, O Croix, notre unique espérance » (Catéchisme, n° 617).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Réécrite : la note redisait 1:21 (Romains 1:16, la parole annoncée qui sauve) et 1:25 (la force de Dieu dans la faiblesse) ; elle porte maintenant un point propre, la croix instrument du salut, vénérée par l’Église. Catéchisme n° 617 vérifié sur vatican.va, les deux citations mot pour mot (concile de Trente, DS 1529 ; hymne Vexilla Regis)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:21",
+   "action": "reecrire",
+   "idee": "Dieu sauve par la parole annoncée et reçue dans la foi.",
+   "apres": "La “proclamation” traduit le grec *kērygma*, l’annonce que lance le héraut sur la place publique. Les sages n’ont pas trouvé Dieu par leurs raisonnements ; Dieu a choisi de se faire connaître par une nouvelle criée à tous et reçue dans la foi. Le salut commence donc par une parole entendue, comme Paul l’écrit aux Romains : “la foi naît de la prédication entendue, et cette prédication se fait par la parole du Christ” (Romains 10:17).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2782.htm",
+    "https://biblehub.com/interlinear/1_corinthians/1.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Citation de Romains 10:17 conforme à la Chérubin (script). *kērygma* exact. Idée distincte de 1:18 (croix) et 1:25 (toute-puissance)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:25",
+   "action": "reecrire",
+   "idee": "Dieu manifeste sa toute-puissance dans l’abaissement et la résurrection de son Fils.",
+   "apres": "Paul ose parler de “folie de Dieu” et de “faiblesse de Dieu” : il pense à la croix. Le Catéchisme s’appuie sur ce passage quand la foi au Dieu tout-puissant est mise à l’épreuve par le mal et la souffrance (n° 272). Dieu y paraît absent et impuissant ; or c’est dans l’abaissement volontaire et dans la Résurrection de son Fils que le Père a montré sa puissance, et par eux il a vaincu le mal.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 272, qui cite bien 1 Co 1, 24-25 ; paraphrase fidèle (abaissement volontaire et Résurrection du Fils)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:27",
+   "action": "reecrire",
+   "idee": "Le choix de Dieu est gratuit : il ne répond à aucun mérite humain.",
+   "apres": "Trois fois, en grec *exelexato*, Paul répète que Dieu “a choisi” ce que le monde méprise. Dieu agissait déjà ainsi avec Israël : “Si le Seigneur s’est attaché à vous et vous a choisis, ce n’est pas que vous soyez plus nombreux que tous les peuples, car vous êtes le plus petit de tous” (Deutéronome 7:7). Son choix vient de son seul amour, “afin qu’aucun homme ne puisse se glorifier devant Dieu” (1 Corinthiens 1:29).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/1.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Trois *exelexato* en 1:27-28 : exact. Deutéronome 7:7 et 1 Corinthiens 1:29 conformes à la Chérubin. Cette note porte aussi la fierté exclue (1:29), d’où la suppression de 1:31."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:30",
+   "action": "reecrire",
+   "idee": "Tous les biens du salut se reçoivent dans le Christ, qui est lui-même notre justice.",
+   "apres": "Paul rapporte tous les biens du salut à une personne : le Christ “est devenu pour nous” sagesse, justice, sanctification et rédemption. Le dernier mot, en grec *apolytrōsis*, désigne la libération d’un captif contre rançon. Le croyant ne possède rien de cela hors du Christ ; il le reçoit en étant “dans le Christ Jésus”. Le Catéchisme dit que la justification nous a été méritée par la Passion du Christ et qu’elle est accordée par le baptême, sacrement de la foi (n° 1992).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/629.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1992 (« méritée par la Passion du Christ », accordée par le Baptême), paraphrase fidèle. *apolytrōsis* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "1:31",
+   "action": "supprimer",
+   "idee": "La seule gloire du croyant est de connaître le Seigneur.",
+   "apres": "",
+   "raison": "Même idée que la note de 1:27, qui s’achève sur 1:29 (“afin qu’aucun homme ne puisse se glorifier devant Dieu”), et que la note de Jérémie 9:23, qui commente justement la parole citée ici ; le reste de la note expliquait le contexte de Jérémie et de Corinthe sans point de foi propre.",
+   "sources": [],
+   "verdict": "corrigee",
+   "remarque": "Supprimée : la note était surtout de l’explication de texte (contexte de Jérémie, sociologie de Corinthe) et redisait 1:27 ; la note de Jérémie 9:23 (unité 24) porte déjà ce verset de Paul."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "2:8",
+   "action": "reecrire",
+   "idee": "Celui qui est mort sur la croix est vrai Dieu : la souffrance de son humanité se dit de sa personne divine.",
+   "apres": "Paul dit que les puissants ont crucifié “le Seigneur de la gloire”, un titre qui revient à Dieu, comme “le roi de gloire” (Psaumes 24:7). Celui qui meurt sur la croix est le Fils de Dieu fait homme, et ce que souffre son humanité se dit de sa personne divine. Le deuxième concile de Constantinople (553) le confesse : celui qui a été crucifié dans la chair « est vrai Dieu, Seigneur de la gloire et Un de la sainte Trinité » (Catéchisme, n° 468).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Retouche de forme : la référence du psaume suit directement la citation (alerte du script). Catéchisme n° 468 vérifié sur vatican.va : citation mot pour mot, attribuée au cinquième concile, Constantinople 553 (DS 432). Psaumes 24:7 conforme à la Chérubin."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "2:9",
+   "action": "reecrire",
+   "idee": "Le bonheur du ciel dépasse tout ce que l’homme peut voir ou imaginer.",
+   "apres": "Paul cite librement Isaïe : “nul œil n’a vu un autre Dieu que toi agir ainsi en faveur de qui espère en lui” (Isaïe 64:3). Ce que Dieu prépare à ceux qui l’aiment échappe à l’œil, à l’oreille et à l’imagination. Le Catéchisme cite ce verset à propos du ciel : ce mystère de communion bienheureuse avec Dieu « dépasse toute compréhension et toute représentation », et l’Écriture n’en parle qu’en images : vie, lumière, paix, festin de noces, maison du Père (n° 1027).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/commentaries/1_corinthians/2-9.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1027 (cite 1 Co 2, 9 ; « dépasse toute compréhension et toute représentation » ; liste d’images exacte). Isaïe 64:3 conforme à la Chérubin."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "L’Esprit qui connaît Dieu de l’intérieur est Dieu lui-même.",
+   "apres": "Paul compare : l’esprit de l’homme connaît ce qui est en l’homme, et l’Esprit de Dieu connaît ce qui est en Dieu, “jusqu’aux profondeurs de Dieu” (1 Corinthiens 2:10). Aucune créature ne connaît Dieu ainsi, du dedans ; l’Esprit le connaît parce qu’il est en Dieu. Le Catéchisme cite ce verset quand il parle de l’Esprit qui nous révèle le Christ (n° 687), et l’Église confesse de cet Esprit : « avec le Père et le Fils, il reçoit même adoration et même gloire ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1T.HTM",
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 687 cite 1 Co 2, 11 ; Credo du Missel 2021 (dioceseparis.fr) : « avec le Père et le Fils, il reçoit même adoration et même gloire ». Idée : divinité de l’Esprit."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "2:13",
+   "action": "supprimer",
+   "idee": "Les réalités de l’Esprit ne se reçoivent que par l’Esprit.",
+   "apres": "",
+   "raison": "Le verset prolonge 2:12 et prépare 2:14, dont la note porte la même idée (l’homme livré à ses seules forces ne reçoit pas ce qui vient de l’Esprit) ; la règle de lecture de l’Écriture dans l’Esprit (Dei Verbum, n° 12) se tient mieux sous un verset sur l’inspiration de l’Écriture.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : l’idée (recevoir ce qui vient de l’Esprit) est portée par 2:14, et la lecture de l’Écriture dans l’Esprit se tient mieux ailleurs."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Les vérités de la foi se reçoivent par une lumière que donne l’Esprit Saint.",
+   "apres": "Paul oppose deux hommes. Le grec *psychikos*, “naturel”, désigne celui qui s’en tient à ses seules forces humaines ; *pneumatikos*, “spirituel”, celui que l’Esprit Saint éclaire (1 Corinthiens 2:15). Ce qui vient de Dieu ne se reçoit pas par la seule intelligence. Le Catéchisme le dit de la foi : pour croire, l’homme a besoin de la grâce de Dieu et « des secours intérieurs du Saint-Esprit », qui touche le cœur et « ouvre les yeux de l’esprit » (n° 153).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Une paraphrase inexacte corrigée : le Catéchisme dit que l’Esprit « touche le cœur et le tourne vers Dieu », non qu’il le « meut ». Les deux citations du n° 153 vérifiées mot pour mot sur vatican.va. Distincte de 12:3, recentrée sur la prière."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "3:7",
+   "action": "supprimer",
+   "idee": "Dieu seul donne la croissance ; les ministres travaillent avec lui.",
+   "apres": "",
+   "raison": "Même idée que la note de 3:9, qui la porte mieux : Paul y nomme les ministres “collaborateurs de Dieu”, et le Catéchisme (n° 307) cite ce verset-là.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : 3:9 porte la même idée avec le Catéchisme (n° 307), qui cite 3:9."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "Dieu associe librement des hommes à son œuvre : ils deviennent ses collaborateurs.",
+   "apres": "Le mot “collaborateurs” traduit le grec *synergoi*, « ceux qui travaillent avec ». Paul a planté, Apollos a arrosé, “mais c’est Dieu qui donnait la croissance” (1 Corinthiens 3:6). Dieu pourrait tout faire seul, et il associe pourtant des hommes à son œuvre. Le Catéchisme cite ce verset : Dieu accorde aux hommes de participer librement à sa providence, « par leurs actions, par leurs prières, mais aussi par leurs souffrances », et ils deviennent alors pleinement « collaborateurs de Dieu » (n° 307).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 307, les trois citations mot pour mot ; il cite 1 Co 3, 9. *synergoi* exact. 1 Corinthiens 3:6 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "3:11",
+   "action": "reecrire",
+   "idee": "Le Christ est l’unique fondement de l’Église ; les apôtres en sont fondement parce qu’ils le transmettent.",
+   "apres": "Paul dit le Christ seul fondement. Ailleurs, il écrit : “Vous avez été bâtis sur le fondement que sont les apôtres et les prophètes, et le Christ Jésus lui-même est la pierre d’angle” (Éphésiens 2:20). Il n’y a pas là deux fondements : Paul a posé à Corinthe le seul fondement, le Christ, en l’annonçant (1 Corinthiens 3:10). Le Catéchisme renvoie à ce verset quand il dit que, sur le Christ, « l’Église est construite par les apôtres » (n° 756).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Retouche : la citation d’Éphésiens 2:20 est reprise entière depuis la Chérubin, la référence juste après (alerte du script). Catéchisme n° 756 vérifié sur vatican.va : « l’Église est construite par les apôtres (cf. 1 Co 3, 11) »."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "3:15",
+   "action": "reecrire",
+   "idee": "Après la mort, ceux qui sont sauvés mais imparfaitement purifiés passent par une purification : le purgatoire.",
+   "apres": "Au jour du jugement, l’œuvre de chacun passera par le feu (1 Corinthiens 3:13). Celui qui a bâti sur le Christ avec des matériaux sans valeur “sera sauvé, mais comme à travers le feu”. Le Catéchisme cite ce verset parmi ceux d’où la Tradition tire l’idée d’un feu purificateur (n° 1031). Ceux qui meurent dans l’amitié de Dieu, mais imparfaitement purifiés, sont assurés de leur salut et passent après leur mort par une purification : le purgatoire (n° 1030-1031).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2I.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie (86 mots, au-delà de la limite). Catéchisme n° 1030-1031 vérifié sur vatican.va : le n° 1031 cite 1 Co 3, 15 avec 1 P 1, 7 pour le feu purificateur."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "La communauté des baptisés forme ensemble le sanctuaire où habite l’Esprit de Dieu.",
+   "apres": "Pour dire “temple”, Paul emploie le grec *naos* : le sanctuaire lui-même, le lieu de la présence de Dieu, et non toute l’enceinte du Temple. Le verbe est au pluriel : c’est la communauté réunie qui forme ce sanctuaire. Le Catéchisme le dit de l’Église : l’Esprit Saint en fait « le Temple du Dieu Vivant », et il cite saint Augustin : « Ce que notre esprit, je veux dire notre âme, est à nos membres, l’Esprit Saint l’est aux membres du Christ » (n° 797).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3485.htm",
+    "https://biblehub.com/interlinear/1_corinthians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Citation rendue mot pour mot : le Catéchisme écrit « le Temple du Dieu Vivant » (majuscule à Vivant), vérifié sur vatican.va, de même que la citation d’Augustin. *naos* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "4:1",
+   "action": "reecrire",
+   "idee": "Les ministres de l’Église dispensent les sacrements sans en être les maîtres.",
+   "apres": "Paul se dit “intendant”, en grec *oikonomos* : celui qui gère la maison d’un maître et lui en rend compte. Les biens qu’il gère sont les “mystères de Dieu” ; le Catéchisme rappelle que le grec *mystērion* a été rendu en latin par *mysterium* et par *sacramentum*, « sacrement » (n° 774). Le ministre dispense les sacrements sans en disposer : « aucun rite sacramentel ne peut être modifié ou manipulé au gré du ministre ou de la communauté » (n° 1125).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3623.htm",
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P2X.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 774 (*mysterium* et *sacramentum*) et n° 1125 (« aucun rite sacramentel ne peut être modifié ou manipulé… ») mot pour mot. *oikonomos* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "Personne ne peut se dire justifié d’après ce qu’il ressent ; le jugement appartient au Seigneur.",
+   "apres": "Paul ne se reproche rien, et il refuse d’en conclure qu’il est justifié. La grâce, dit le Catéchisme, « échappe à notre expérience » : on ne peut se fonder sur ses sentiments ou sur ses œuvres pour conclure que l’on est justifié et sauvé (n° 2005). Il cite la réponse de Jeanne d’Arc à ses juges, qui lui demandaient si elle était en état de grâce : « Si je n’y suis, Dieu m’y veuille mettre ; si j’y suis, Dieu m’y veuille garder ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 2005 (« échappe à notre expérience » ; réponse de Jeanne d’Arc mot pour mot)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "4:5",
+   "action": "reecrire",
+   "idee": "Au jugement dernier, le Seigneur mettra à nu les intentions des cœurs ; avant ce jour, l’homme ne juge pas les cœurs.",
+   "apres": "Le Seigneur seul voit “les intentions des cœurs”, et il les “rendra manifestes”. Le Catéchisme l’enseigne : face au Christ sera « mise à nu la vérité sur la relation de chaque homme à Dieu », et le jugement dernier révélera jusque dans ses ultimes conséquences ce que chacun aura fait de bien ou omis de faire (n° 1039). Le dernier mot sur une vie appartient à Dieu, et ce peut être une louange : “chacun recevra de Dieu la louange qui lui revient”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1039 (« mise à nu la vérité sur la relation de chaque homme à Dieu ») mot pour mot. Distincte de 4:4 (jugement dernier, et non certitude de la grâce)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "Même le commencement de la foi est un don de Dieu.",
+   "apres": "Saint Augustin raconte que cette question l’a fait changer d’avis. Il pensait autrefois que la foi par laquelle on croit en Dieu ne vient pas d’un don de Dieu, mais de l’homme ; c’est surtout ce verset, dit-il, qui l’a convaincu de son erreur (La prédestination des saints, 3, 7). Celui qui se compare aux autres pour s’élever au-dessus d’eux oublie que tout ce qu’il a de bon lui a été donné, jusqu’au premier mouvement de sa foi.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/15121.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Retouche de l’ordre : la note finissait sur une leçon morale ; elle finit maintenant sur le point de foi (même le commencement de la foi est reçu). Newadvent vérifié : Augustin dit avoir cru que la foi venait de nous, et avoir été convaincu « surtout » par ce témoignage (chapitre 7 [III] de l’édition anglaise)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "4:15",
+   "action": "reecrire",
+   "idee": "Celui qui transmet la foi engendre à la vie dans le Christ : c’est la paternité spirituelle du ministre.",
+   "apres": "Le mot “guides” traduit le grec *paidagōgos* : l’esclave qui accompagnait l’enfant à l’école et veillait sur lui, sans être son père. Paul, lui, a engendré les Corinthiens à la vie dans le Christ en leur annonçant l’Évangile. Le concile Vatican II reprend ce verset pour les prêtres : ils doivent un souci paternel aux fidèles « qu’ils ont engendrés spirituellement par le baptême et l’enseignement » (Lumen gentium, n° 28).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3807.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Lumen gentium n° 28 (« qu’ils ont engendrés spirituellement par le baptême et l’enseignement ») mot pour mot. *paidagōgos* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "5:5",
+   "action": "reecrire",
+   "idee": "Les sanctions de l’Église visent la conversion et le salut du coupable.",
+   "apres": "Paul demande qu’on retranche de la communauté l’auteur d’une faute grave (1 Corinthiens 5:2), rendu ainsi au monde, hors de l’Église. La sanction a un but : “afin que son esprit soit sauvé au jour du Seigneur”. L’Église garde cette pratique dans l’excommunication, « la peine ecclésiastique la plus sévère », qui empêche de recevoir les sacrements (Catéchisme, n° 1463). Son droit la range parmi les peines médicinales, levées quand le coupable s’est vraiment repenti (Code de droit canonique, canons 1312 et 1358).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/commentaries/1_corinthians/5-5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P49.HTM",
+    "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib6-cann1311-1363_en.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1463 (« la peine ecclésiastique la plus sévère », empêche la réception des sacrements) ; Code de droit canonique, can. 1312 § 1 (peines médicinales ou censures) et 1358 § 1 avec 1347 § 2 (rémission après vrai repentir)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "5:7",
+   "action": "reecrire",
+   "idee": "Le Christ est l’agneau de la vraie Pâque, immolé une fois pour toutes.",
+   "apres": "Avant la Pâque, chaque famille d’Israël faisait disparaître le levain de sa maison (Exode 12:15) et immolait l’agneau. Paul applique ces rites aux chrétiens : l’agneau de la vraie Pâque est déjà immolé, et c’est le Christ. Le Catéchisme le dit : sa mort est le sacrifice pascal « qui accomplit la rédemption définitive des hommes », « par l’Agneau qui porte le péché du monde » (n° 613). Les chrétiens sont des “pains sans levain” parce que ce sacrifice les a déjà purifiés.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Deux corrections. La citation du n° 613 n’était pas mot pour mot (le texte de vatican.va écrit « sacrifice Pascal ») : le début passe hors des guillemets, et la note reprend la suite exacte. La fin glissait vers 5:8 (le levain de la malice) ; elle s’arrête sur le point de foi, le sacrifice qui purifie (“puisque vous êtes des pains sans levain. Car le Christ… a été immolé”). Exode 12:15 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "6:9",
+   "action": "reecrire",
+   "idee": "Le péché grave sans repentir prive de l’héritage du Royaume.",
+   "apres": "Paul parle du règne de Dieu comme d’un “héritage”, en grec *klēronomeō*, « hériter » : on le reçoit comme on reçoit les biens d’un père. Certaines conduites en privent : ce sont des péchés graves. Le Catéchisme l’enseigne : le péché mortel, s’il n’est pas racheté par le repentir et le pardon de Dieu, « cause l’exclusion du Royaume du Christ » (n° 1861).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie : la dernière phrase annonçait 6:11 (“lavés”), dont la note porte justement ce point ; la note s’arrête sur son idée. Catéchisme n° 1861 vérifié sur vatican.va ; biblehub : *klēronomēsousin*, de *klēronomeō*."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "6:11",
+   "action": "reecrire",
+   "idee": "Le baptême a remis tous les péchés de ceux qui le reçoivent, si lourd que soit leur passé.",
+   "apres": "Paul vient d’énumérer des péchés graves (1 Corinthiens 6:9-10), et il ajoute : voilà ce que certains d’entre vous étaient. Les trois verbes, “lavés”, “sanctifiés”, “justifiés”, sont en grec à l’aoriste, le temps d’une action accomplie une fois : le baptême, reçu “au nom du Seigneur Jésus Christ et par l’Esprit de notre Dieu”. Le Catéchisme dit ce qu’il opère : « Par le Baptême, tous les péchés sont remis, le péché originel et tous les péchés personnels ainsi que toutes les peines du péché » (n° 1263).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P57.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Recentrée : la seconde moitié (la vie morale découle de ce que le baptisé est devenu, n° 1695) redisait l’idée de 1:2 (sainteté reçue puis à vivre). La note porte maintenant une seule idée, le pardon de tous les péchés par le baptême, que le verset montre (“voilà ce que certains d’entre vous étaient”). Catéchisme n° 1263 vérifié mot pour mot sur vatican.va (sans virgule avant « ainsi que ») ; biblehub : trois aoristes."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "6:12",
+   "action": "reecrire",
+   "idee": "La vraie liberté grandit en faisant le bien ; le mal la rend esclave.",
+   "apres": "“Tout m’est permis” était sans doute un mot d’ordre qui circulait à Corinthe ; Paul le reprend deux fois et le corrige deux fois. Le Catéchisme le dit : « Plus on fait le bien, plus on devient libre », et le choix de la désobéissance et du mal est un abus de la liberté, qui conduit à l’esclavage du péché (n° 1733).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/commentaries/1_corinthians/6-12.htm",
+    "https://www.vatican.va/archive/FRA0013/__P5H.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1733 (« Plus on fait le bien, plus on devient libre » ; abus de la liberté qui conduit à l’esclavage du péché)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "6:17",
+   "action": "reecrire",
+   "idee": "L’union du croyant au Christ est plus profonde que l’union des corps : elle fait un seul esprit avec lui.",
+   "apres": "Le verbe rendu par “s’unit” est en grec *kollaō*, « coller », « s’attacher étroitement ». Paul vient de rappeler la parole de la Genèse sur l’union de l’homme et de la femme : “Les deux ne feront plus qu’une seule chair” (1 Corinthiens 6:16). L’union du croyant au Christ est plus intime encore : elle fait de lui “un seul esprit” avec le Seigneur. Le corps du baptisé appartient déjà à cette union, et il ne peut se donner à une autre qui la contredit.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2853.htm",
+    "https://biblehub.com/interlinear/1_corinthians/6.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Biblehub : *kollōmenos*, de *kollaō*, exact. 1 Corinthiens 6:16 conforme à la Chérubin. Idée propre (union au Christ plus intime que l’union des corps), distincte de 6:18 et 6:19."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "6:18",
+   "action": "reecrire",
+   "idee": "La débauche blesse la personne dans son corps, car la sexualité engage la personne entière.",
+   "apres": "Paul met ce péché à part des autres : il atteint le corps lui-même. Le corps est la personne même, qui se donne ou se perd dans l’union des corps. Le Catéchisme le dit : « La sexualité affecte tous les aspects de la personne humaine, dans l’unité de son corps et de son âme » (n° 2332). C’est pourquoi Paul rappelle que le corps “est pour le Seigneur” (1 Corinthiens 6:13).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7Z.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Réécrite : l’exemple de Joseph (Genèse 39:12) ne servait pas l’idée (la sexualité engage la personne entière) et redisait la note de Genèse 39:12, qui porte la fuite devant la tentation. Catéchisme n° 2332 vérifié mot pour mot sur vatican.va ; 1 Corinthiens 6:13 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "6:19",
+   "action": "reecrire",
+   "idee": "Racheté par le Christ, le corps du baptisé est le temple de l’Esprit Saint.",
+   "apres": "Le baptisé ne s’appartient plus, et Paul en donne la raison au verset suivant : “vous avez été rachetés à grand prix” (1 Corinthiens 6:20). Le corps a été racheté avec la personne, et l’Esprit Saint y habite. Le Catéchisme cite ce passage pour dire la dignité du corps humain : c’est « la personne humaine toute entière qui est destinée à devenir, dans le Corps du Christ, le Temple de l’Esprit » (n° 364). Le baptisé rend donc gloire à Dieu dans son corps.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 364, citation mot pour mot (« toute entière » est bien la graphie du texte). Distincte de 3:16 (le temple communautaire)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "7:7",
+   "action": "reecrire",
+   "idee": "Le mariage et le célibat pour le Royaume sont tous deux des dons de Dieu.",
+   "apres": "Le mot “don” traduit le grec *charisma*, celui que Paul emploie pour les dons de l’Esprit (1 Corinthiens 12:4). Il l’applique ici au célibat qu’il vit et au mariage : l’un et l’autre sont des dons de la grâce, et chacun reçoit le sien. Le Catéchisme le dit : le sacrement du mariage et la virginité pour le Royaume de Dieu « viennent du Seigneur lui-même », qui leur donne sens et accorde la grâce de les vivre (n° 1620).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/7.htm",
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1620 (« viennent du Seigneur lui-même »). *charisma* exact, employé en 12:4."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "7:11",
+   "action": "reecrire",
+   "idee": "Le lien du mariage ne se rompt pas, même quand les époux doivent se séparer.",
+   "apres": "Paul transmet ici un commandement de Jésus : “j’ordonne, non pas moi, mais le Seigneur” (1 Corinthiens 7:10), qui rejoint la parole de l’Évangile : “Que l’homme ne sépare donc pas ce que Dieu a uni !” (Marc 10:9). Paul envisage pourtant la séparation, et l’Église l’admet quand la vie commune devient pratiquement impossible. Mais le lien demeure : « Les époux ne cessent pas d’être mari et femme devant Dieu ; ils ne sont pas libres de contracter une nouvelle union » (Catéchisme, n° 1649).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4Z.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1649, citation mot pour mot ; séparation admise quand la cohabitation est pratiquement impossible. Marc 10:9 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "7:14",
+   "action": "reecrire",
+   "idee": "Par sa vie conjugale, l’époux croyant porte la grâce du Christ dans son foyer.",
+   "apres": "La sainteté du baptisé rejaillit sur ceux qui partagent sa vie, son conjoint et ses enfants. Le Catéchisme cite ce verset à propos des mariages entre un catholique et un non-baptisé, où « l’époux catholique a une tâche particulière ». Il en dit les moyens : « L’amour conjugal sincère, la pratique humble et patiente des vertus familiales et la prière persévérante » peuvent préparer l’autre conjoint à accueillir la grâce de la conversion (n° 1637).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4X.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Réécrite : la note s’ouvrait en redisant le verset. Elle entre directement dans l’idée et donne ce que le Catéchisme enseigne de concret. Catéchisme n° 1637 vérifié sur vatican.va, citations mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "7:15",
+   "action": "reecrire",
+   "idee": "Le « privilège paulin » protège la liberté de celui qui reçoit la foi.",
+   "apres": "L’Église tire de ce verset le « privilège paulin », du nom de l’apôtre. Quand deux non-baptisés sont mariés et que l’un d’eux reçoit le baptême, si l’autre refuse de cohabiter avec lui, ou de cohabiter en paix, leur mariage peut être dissous en faveur de la foi, par le nouveau mariage de la partie baptisée (Code de droit canonique, canon 1143). L’Église protège ainsi celui qui a reçu la foi, selon la parole de Paul : “C’est dans la paix que Dieu vous a appelés.”",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/cod-iuris-canonici/fra/documents/cic_libro4_cann1141-1150_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Code de droit canonique, can. 1143 § 1-2 vérifié sur vatican.va (dissolution par le nouveau mariage de la partie baptisée, départ de la partie non baptisée qui refuse de cohabiter en paix). Juste."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "7:21",
+   "action": "reecrire",
+   "idee": "Dans le Christ, l’esclave est libre et l’homme libre est serviteur : la dignité ne dépend pas de la condition sociale.",
+   "apres": "La condition sociale ne décide pas de la valeur d’une vie devant Dieu : “l’esclave qui a été appelé dans le Seigneur est un affranchi du Seigneur ; de même, l’homme libre qui a été appelé est un esclave du Christ” (1 Corinthiens 7:22). Le Catéchisme condamne l’asservissement des hommes comme « un péché contre la dignité des personnes », et rappelle que Paul demandait à un maître chrétien de traiter son esclave « comme un frère » (n° 2414).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 2414 (« un péché contre la dignité des personnes », « comme un frère ») mot pour mot. 1 Corinthiens 7:22 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "7:31",
+   "action": "reecrire",
+   "idee": "Ce qui passe, c’est la forme présente du monde ; Dieu prépare une terre nouvelle.",
+   "apres": "Le mot “figure” traduit le grec *schēma*, la forme extérieure, l’aspect qu’une chose prend pour un temps. Ce qui passe, c’est cette forme du monde présent. Le concile Vatican II renvoie à ce verset, et le Catéchisme le reprend : « Elle passe, certes, la figure de ce monde déformée par le péché », mais Dieu nous prépare une nouvelle demeure et une nouvelle terre où régnera la justice (Gaudium et spes, n° 39 ; Catéchisme, n° 1048).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/7-31.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_fr.html",
+    "https://www.vatican.va/archive/FRA0013/__P2L.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Paraphrase rapprochée du texte : le Catéchisme dit « où régnera la justice » (vatican.va), non « où la justice habitera ». Citation du n° 1048 vérifiée mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "7:32",
+   "action": "reecrire",
+   "idee": "Le célibat pour le Royaume libère le cœur pour les affaires du Seigneur ; l’Église latine le demande à ses prêtres.",
+   "apres": "Celui qui n’est pas marié peut, d’un cœur sans partage, avoir “le souci des affaires du Seigneur” ; l’homme marié, dit Paul, est “partagé” (1 Corinthiens 7:34). Le Catéchisme cite ce verset à propos des prêtres de l’Église latine, normalement choisis parmi des hommes qui vivent dans le célibat et veulent le garder « en vue du Royaume des cieux » (n° 1579). Accepté d’un cœur joyeux, ce célibat « annonce de façon rayonnante le Règne de Dieu ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4R.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1579 (cite 1 Co 7, 32 ; « en vue du Royaume des cieux » ; « annonce de façon rayonnante le Règne de Dieu ») mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "7:38",
+   "action": "reecrire",
+   "idee": "La virginité pour le Royaume est meilleure que le mariage, sans abaisser le mariage.",
+   "apres": "Paul compare deux biens : épouser sa fiancée est bien, ne pas l’épouser est mieux. Le concile de Trente l’a défini contre ceux qui mettaient l’état du mariage au-dessus de la virginité : il est meilleur et plus heureux de demeurer dans la virginité ou le célibat que de se marier (session 24, canon 10). Cette préférence ne rabaisse pas le mariage. Le Catéchisme cite saint Jean Chrysostome : « Dénigrer le mariage, c’est amoindrir du même coup la gloire de la virginité » (n° 1620).",
+   "raison": "",
+   "sources": [
+    "https://ewtn.com/catholicism/library/twentyfourth-session-of-the-council-of-trent-1491",
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Concile de Trente, session 24, canon 10, vérifié (EWTN) : paraphrase fidèle. Catéchisme n° 1620, citation de Jean Chrysostome mot pour mot (vatican.va). Distincte de 7:7."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "8:1",
+   "action": "reecrire",
+   "idee": "La connaissance de la foi se met au service de la charité, qui bâtit l’Église.",
+   "apres": "Paul oppose deux verbes. La connaissance “enfle”, en grec *physioō*, « gonfler comme un soufflet » ; l’amour “édifie”, *oikodomeō*, « bâtir une maison ». Les Corinthiens savaient que les idoles ne sont rien, et ce savoir les rendait durs envers les frères moins éclairés. Paul met la connaissance de Dieu au service de l’amour, et il conclut : “si quelqu’un aime Dieu, celui-là est connu de lui” (1 Corinthiens 8:3).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5448.htm",
+    "https://biblehub.com/interlinear/1_corinthians/8.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Biblehub 5448 : *physioō* dérivé de *physa*, « soufflet », exact ; *oikodomeō* exact. 1 Corinthiens 8:3 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "8:6",
+   "action": "reecrire",
+   "idee": "Jésus est le seul Seigneur, par qui tout existe : il est Dieu avec le Père.",
+   "apres": "Ce verset a déjà la forme d’un credo : “un seul Dieu, le Père, de qui tout vient”, et “un seul Seigneur, Jésus Christ, par qui tout existe”. Dans la Bible grecque, *Kyrios*, « Seigneur », traduisait le nom divin révélé à Moïse ; le donner à Jésus, c’est le reconnaître Dieu (Catéchisme, n° 446). Paul lui attribue aussi la création. Le Credo reprend ces mots : « Je crois en un seul Seigneur, Jésus Christ », « et par lui tout a été fait ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 446 (YHWH rendu par *Kyrios*). Credo du Missel 2021 vérifié (dioceseparis.fr). Recoupe en partie la note de Romains 10:9 (n° 446) : à regarder à la passe finale entre livres."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "8:9",
+   "action": "reecrire",
+   "idee": "Le scandale : un geste permis devient une faute s’il fait tomber un frère fragile.",
+   "apres": "L’“occasion de chute” traduit le grec *proskomma*, la pierre où le pied bute. Un geste permis en lui-même peut faire tomber un frère dont la conscience est fragile. Le Catéchisme appelle scandale « l’attitude ou le comportement qui portent autrui à faire le mal » (n° 2284), et il le dit plus grave quand il atteint ceux qui sont faibles (n° 2285). Avant d’user d’un droit, le chrétien regarde ce que son geste produit chez les plus fragiles.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/8.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 2284 (définition mot pour mot) et n° 2285 (gravité selon la faiblesse de ceux qui le subissent). *proskomma* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "9:14",
+   "action": "reecrire",
+   "idee": "Ceux qui annoncent l’Évangile ont droit à en vivre, et les fidèles subviennent aux besoins de l’Église.",
+   "apres": "Paul rappelle une parole du Seigneur, qui disait en envoyant ses disciples : “l’ouvrier mérite son salaire” (Luc 10:7). Ceux qui donnent leur vie à l’annonce de l’Évangile ont droit à en vivre. L’Église en a fait l’un de ses commandements : les fidèles sont tenus de subvenir aux nécessités matérielles de l’Église, « chacun selon ses possibilités » (Catéchisme, n° 2043).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6Z.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Raccourcie : la dernière phrase (Paul renonce à ce droit, 9:18) sortait de l’idée ; la note finit sur le point de foi. Catéchisme n° 2043 vérifié sur vatican.va. Luc 10:7 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "9:16",
+   "action": "reecrire",
+   "idee": "Annoncer l’Évangile est la vocation même de l’Église.",
+   "apres": "Le mot “nécessité” traduit le grec *anankē*, une contrainte à laquelle on ne peut se soustraire. Le Christ a saisi Paul, et l’apôtre ne peut garder pour lui ce qu’il a reçu : “Malheur à moi si je n’annonce pas la Bonne Nouvelle !” L’Église entière se reconnaît dans ce cri. Paul VI l’a écrit : « Évangéliser est, en effet, la grâce et la vocation propre de l’Église, son identité la plus profonde. Elle existe pour évangéliser » (Evangelii nuntiandi, n° 14).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/9.htm",
+    "https://www.vatican.va/content/paul-vi/fr/apost_exhortations/documents/hf_p-vi_exh_19751208_evangelii-nuntiandi.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Evangelii nuntiandi n° 14 : texte conforme (la page écrit « Evangéliser », « Eglise » sans accent sur la capitale ; la note rétablit l’accent). *anankē* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "9:22",
+   "action": "reecrire",
+   "idee": "Celui qui transmet la foi garde le même Évangile et adapte sa parole à chacun.",
+   "apres": "Paul garde le même Évangile et va vers chacun là où il est. Le Catéchisme fait de ce verset une règle pour ceux qui enseignent la foi (n° 24). À la suite du Catéchisme romain, il leur demande de se faire tout à tous : les uns sont comme des enfants nouveau-nés dans le Christ, d’autres comme des adolescents, d’autres déjà adultes, et la parole doit s’ajuster à l’esprit et à l’intelligence de ceux qui l’écoutent.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 24 (cite 1 Co 9, 22 et le Catéchisme romain ; enfants nouveau-nés, adolescents, en possession de leurs forces) : paraphrase fidèle."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "9:25",
+   "action": "reecrire",
+   "idee": "Il n’y a pas de sainteté sans renoncement : la maîtrise de soi vise une couronne qui ne passe pas.",
+   "apres": "Le verbe grec *enkrateuomai*, rendu par “s’impose une discipline”, désigne la maîtrise de soi de l’athlète, qui se prive pour gagner. Le vainqueur des jeux recevait une couronne de feuillage, qui se fanait. Celle que Paul attend ne se flétrit pas : c’est la vie avec Dieu. Le Catéchisme le dit de tout chrétien : « Le chemin de la perfection passe par la croix. Il n’y a pas de sainteté sans renoncement et sans combat spirituel » (n° 2015).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/9-25.htm",
+    "https://biblehub.com/commentaries/1_corinthians/9-25.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 2015, citation mot pour mot. *enkrateuomai* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "10:4",
+   "action": "reecrire",
+   "idee": "L’eau du rocher au désert annonçait les dons du Christ, déjà présent avec son peuple.",
+   "apres": "Paul voit le Christ présent au désert : le rocher d’où Moïse fit jaillir l’eau (Exode 17:6) “accompagnait” Israël, “et ce rocher, c’était le Christ”. L’histoire d’Israël annonçait déjà ses dons. Le Catéchisme renvoie à ce passage : « l’eau du rocher était la figure des dons spirituels du Christ », comme la manne au désert préfigurait l’Eucharistie (n° 1094).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2S.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1094 (cite 1 Co 10, 1-6 ; « l’eau du rocher était la figure des dons spirituels du Christ ») mot pour mot ; manne et Eucharistie."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "10:12",
+   "action": "reecrire",
+   "idee": "Nul baptisé n’est dispensé de vigilance : la persévérance finale est une grâce à espérer et à demander.",
+   "apres": "Paul vient de rappeler que les Hébreux du désert, nourris et abreuvés par Dieu, sont pourtant tombés, et que cela “fut écrit pour nous avertir” (1 Corinthiens 10:11). Avoir reçu les dons de Dieu ne dispense pas de veiller. L’Église compte la persévérance jusqu’à la fin parmi les grâces que l’on espère : « Les enfants de notre mère la Sainte Église espèrent justement la grâce de la persévérance finale » (Catéchisme, n° 2016).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Citation rendue mot pour mot : vatican.va écrit « la Sainte Église ». 1 Corinthiens 10:11 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "10:13",
+   "action": "reecrire",
+   "idee": "Dieu est fidèle : avec la tentation, il donne l’issue et la force.",
+   "apres": "Paul fonde tout sur une certitude : “Dieu est fidèle”, comme il l’écrivait au début de la lettre (1 Corinthiens 1:9). Dieu ne tente personne (Jacques 1:13), mais il laisse le croyant traverser l’épreuve, et il ne le laisse pas sans secours. Avec la tentation, il donne “le moyen d’en sortir”, en grec *ekbasis*, « l’issue », le passage par où l’on sort. La victoire sur la tentation est donc possible, parce qu’elle repose sur la fidélité de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1545.htm",
+    "https://biblehub.com/interlinear/1_corinthians/10.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Biblehub : *ekbasis* exact. 1 Corinthiens 1:9 cité sans guillemets, juste. Point de foi (fidélité de Dieu) propre au verset, sans source d’Église, ce qui suffit ici."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "10:16",
+   "action": "reecrire",
+   "idee": "Dans l’Eucharistie, le fidèle a réellement part au corps et au sang du Christ.",
+   "apres": "Le mot “communion” traduit le grec *koinōnia*, « participation », « mise en commun ». Celui qui boit la coupe bénie et mange le pain rompu a réellement part au sang et au corps du Christ. Le concile de Trente l’a enseigné : dans l’Eucharistie, le corps et le sang du Christ, avec son âme et sa divinité, et donc le Christ tout entier, sont « contenus vraiment, réellement et substantiellement » (Catéchisme, n° 1374).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/10.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Citation rendue mot pour mot : dans le n° 1374, le mot « sont » est hors des guillemets (vérifié sur vatican.va)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "10:17",
+   "action": "reecrire",
+   "idee": "L’Eucharistie fait l’Église : en recevant le corps du Christ, les fidèles deviennent un seul corps.",
+   "apres": "Un seul pain, un seul corps : en recevant le corps du Christ, les fidèles deviennent ensemble ce corps. Le Catéchisme le dit en une formule : « l’Eucharistie fait l’Église ». Ceux qui la reçoivent sont unis plus étroitement au Christ, et par lui à tous les fidèles, en un seul corps (n° 1396). Il cite saint Augustin, qui disait au fidèle qui va communier : « Sois donc un membre du Christ pour que soit vrai ton Amen » (Sermon 272).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1396 (« l’Eucharistie fait l’Église » ; Augustin, « Sois donc un membre du Christ pour que soit vrai ton Amen ») mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "10:31",
+   "action": "reecrire",
+   "idee": "Toute la vie, jusqu’aux gestes ordinaires, peut devenir une offrande à Dieu.",
+   "apres": "Paul part des gestes les plus ordinaires, manger et boire, pour dire que toute la vie peut rendre gloire à Dieu. Le Catéchisme l’enseigne des laïcs, à la suite du concile Vatican II : leur vie conjugale et familiale, « leurs labeurs quotidiens, leurs détentes d’esprit et de corps », vécus dans l’Esprit de Dieu, deviennent une « offrande spirituelle, agréable à Dieu par Jésus-Christ » (n° 901).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 901, les deux citations mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "11:2",
+   "action": "reecrire",
+   "idee": "La foi se reçoit et se transmet : la Tradition et l’Écriture forment un seul dépôt de la parole de Dieu.",
+   "apres": "Le mot “traditions” traduit le grec *paradoseis*, « ce qui est transmis », et “transmises” vient du même verbe, *paradidōmi*. Paul emploie ce vocabulaire pour l’Eucharistie (1 Corinthiens 11:23) et pour la mort et la résurrection du Christ (1 Corinthiens 15:3) : la foi passe de main en main. Le concile Vatican II enseigne que la Tradition et l’Écriture jaillissent « de la même source divine » et forment « un unique dépôt sacré de la Parole de Dieu » (Dei Verbum, n° 9-10).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/11.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Dei Verbum n° 9 (« de la même source divine ») et n° 10 (« un unique dépôt sacré de la Parole de Dieu ») mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "11:3",
+   "action": "reecrire",
+   "idee": "Le Christ a Dieu pour tête sans lui être inférieur : la tête dit un ordre de relation, non une inégalité de nature.",
+   "apres": "Le mot “tête”, en grec *kephalē*, a fait difficulté dès les premiers siècles : des hérétiques tiraient de “la tête du Christ, c’est Dieu” que le Fils est inférieur au Père. Saint Jean Chrysostome leur répondait que le Fils, tout en ayant le Père pour tête, est de même substance que lui et reçoit le même honneur (Homélies sur la première lettre aux Corinthiens, 26). Le mot dit ici un ordre dans la relation, qui laisse entière l’égalité de nature.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/11.htm",
+    "https://www.newadvent.org/fathers/220126.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Newadvent, Jean Chrysostome, Homélie 26 sur 1 Corinthiens : il répond aux hérétiques que le Fils est de même substance que le Père et a le même honneur. Paraphrase fidèle."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "11:11",
+   "action": "reecrire",
+   "idee": "L’homme et la femme, égaux en dignité, sont faits l’un pour l’autre.",
+   "apres": "Paul vient de parler de la tête (1 Corinthiens 11:3), et il écarte aussitôt toute lecture qui abaisserait la femme : “si la femme a été tirée de l’homme, l’homme naît de la femme, et tout vient de Dieu” (1 Corinthiens 11:12). Le Catéchisme enseigne que l’homme et la femme sont créés « dans une parfaite égalité en tant que personnes humaines » (n° 369), et qu’ils sont faits « l’un pour l’autre » (n° 372).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Entrée corrigée : la note commençait en redisant le verset. Elle entre par ce que le verset fait dans le passage (corriger une lecture de 11:3). Catéchisme n° 369 et 372 vérifiés mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "11:22",
+   "action": "reecrire",
+   "idee": "L’Eucharistie engage envers les pauvres.",
+   "apres": "À Corinthe, le repas pris en commun autour de l’Eucharistie laissait affamés ceux qui n’avaient rien : “l’un a faim, tandis que l’autre est ivre” (1 Corinthiens 11:21). Le Catéchisme le dit : l’Eucharistie engage envers les pauvres, et pour recevoir dans la vérité le corps et le sang du Christ, il faut le reconnaître dans les plus pauvres, ses frères (n° 1397). Il cite saint Jean Chrysostome : « Tu as goûté au sang du Seigneur et tu ne reconnais pas même ton frère ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1397 (citation de Jean Chrysostome mot pour mot)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "11:24",
+   "action": "reecrire",
+   "idee": "L’Eucharistie est le mémorial du sacrifice du Christ, qui le rend présent.",
+   "apres": "Les mots “en mémoire de moi” traduisent le grec *anamnēsis*, « mémorial ». Au sens de l’Écriture, le mémorial « n’est pas seulement le souvenir des événements du passé » : dans la célébration, ces événements « deviennent d’une certaine façon présents et actuels » (Catéchisme, n° 1363). Quand l’Église fait ce que Jésus a commandé, « le sacrifice que le Christ a offert une fois pour toutes sur la Croix demeure toujours actuel » (n° 1364).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/11-24.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1363 et 1364, les trois citations mot pour mot. *anamnēsis* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "11:26",
+   "action": "reecrire",
+   "idee": "Chaque Eucharistie annonce la mort du Seigneur et attend son retour.",
+   "apres": "Chaque Eucharistie annonce la mort du Seigneur “jusqu’à ce qu’il vienne” : elle regarde à la fois vers la croix et vers le retour du Christ. Le Catéchisme le dit : quand l’Église célèbre l’Eucharistie, son regard se tourne vers « Celui qui vient », et elle appelle sa venue avec le cri araméen que Paul écrit à la fin de cette lettre : “Marana tha : Notre Seigneur, viens !” (1 Corinthiens 16:22 ; Catéchisme, n° 1403).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3Y.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1403 (« Celui qui vient », *Marana tha*, 1 Co 16, 22). 1 Corinthiens 16:22 conforme. La note de 16:22 (unité 43) porte un autre angle (la prière araméenne)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "11:27",
+   "action": "reecrire",
+   "idee": "Celui qui a conscience d’un péché grave se confesse avant de communier.",
+   "apres": "Recevoir le corps du Seigneur “indignement” fait de celui qui communie un coupable envers ce corps. Paul demande : “Que chacun donc s’examine lui-même” avant de manger ce pain (1 Corinthiens 11:28). Le Catéchisme en tire une règle précise : « Celui qui est conscient d’un péché grave doit recevoir le sacrement de la Réconciliation avant d’accéder à la communion » (n° 1385).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1385, citation mot pour mot. Distincte de 11:29."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "11:29",
+   "action": "reecrire",
+   "idee": "Communier, c’est reconnaître dans le pain consacré le corps du Seigneur, avec foi et humilité.",
+   "apres": "Le verbe “discerner” traduit le grec *diakrinō*, « distinguer », « juger avec discernement » : reconnaître que ce pain n’est plus un pain ordinaire, qu’il est le corps du Seigneur. Devant la grandeur du sacrement, dit le Catéchisme, le fidèle ne peut que reprendre humblement et avec une foi ardente la parole du centurion : « Seigneur, je ne suis pas digne de te recevoir, mais dis seulement une parole et je serai guéri » (n° 1386).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/11-29.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1386, prière du centurion mot pour mot. *diakrinō* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "12:3",
+   "action": "reecrire",
+   "idee": "C’est l’Esprit Saint qui nous fait confesser et prier Jésus comme Seigneur.",
+   "apres": "La confession de foi tient ici en deux mots grecs, *Kyrios Iēsous*, “Jésus est Seigneur”. Personne ne peut les dire en vérité sans l’Esprit Saint, car l’Esprit conduit au Christ, comme Jésus l’avait annoncé : “Lui me glorifiera” (Jean 16:14). Le Catéchisme en tire une règle pour la prière : « Chaque fois que nous commençons à prier Jésus, c’est l’Esprit Saint qui, par sa grâce prévenante, nous attire sur le Chemin de la prière » (n° 2670). Prévenante, c’est-à-dire qui devance tout effort de notre part.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/12.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1S.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Recentrée : la note redisait 2:14 (la foi vient de l’Esprit) et touchait celle de Romains 10:9, qui cite déjà ce verset. Elle porte maintenant l’angle de la prière : c’est l’Esprit qui nous fait prier Jésus. Catéchisme n° 2670 vérifié sur vatican.va, mot pour mot (« Chemin » avec majuscule), et il cite 1 Co 12, 3. Le terme « prévenante » est expliqué pour le novice."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "12:4",
+   "action": "reecrire",
+   "idee": "Les dons viennent des trois Personnes divines, qui agissent ensemble.",
+   "apres": "Paul parle des dons en trois temps : “le même Esprit”, puis “le même Seigneur” (1 Corinthiens 12:5), puis “le même Dieu qui, en tous, accomplit tout” (1 Corinthiens 12:6). Les trois Personnes divines sont nommées ensemble, à la source des dons. Le Catéchisme l’enseigne : « Toute l’économie divine est l’œuvre commune des trois personnes divines » ; comme la Trinité n’a qu’une seule nature, elle n’a qu’une seule opération (n° 258). La diversité des dons vient d’un seul Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 258 (« Toute l’économie divine est l’œuvre commune des trois personnes divines » ; une seule opération). 1 Corinthiens 12:5-6 conformes."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "12:7",
+   "action": "reecrire",
+   "idee": "Les charismes sont donnés pour le bien de tous et pour bâtir l’Église.",
+   "apres": "Le don reçu est appelé “manifestation de l’Esprit”, en grec *phanerōsis* : par lui, l’Esprit se rend visible dans l’Église. Il est donné “en vue du bien de tous”, *pros to sympheron*, « pour ce qui est utile ». Le Catéchisme le dit des charismes : « Extraordinaires ou simples et humbles, les charismes sont des grâces de l’Esprit Saint », « ordonnés qu’ils sont à l’édification de l’Église, au bien des hommes et aux besoins du monde » (n° 799).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/12.htm",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 799, les deux citations mot pour mot. *phanerōsis*, *pros to sympheron* exacts."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "12:12",
+   "action": "reecrire",
+   "idee": "Le Christ et ses membres forment un seul Christ : le « Christ total ».",
+   "apres": "Paul achève sa comparaison de façon inattendue : “ainsi en est-il du Christ”, là où l’on attendait l’Église. La tête et les membres forment un seul Christ. Le Catéchisme parle du « Christ total » et cite saint Augustin : « Félicitons-nous donc et rendons grâces de ce que nous sommes devenus, non seulement des chrétiens, mais le Christ lui-même » (n° 795).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 795 (« Christ total » ; citation d’Augustin mot pour mot)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "12:13",
+   "action": "reecrire",
+   "idee": "Le baptême fait entrer dans un seul corps, au-delà de toutes les différences humaines.",
+   "apres": "Le baptême fait entrer dans un seul corps, par un seul Esprit, ceux que tout séparait : “Juifs ou Grecs, esclaves ou hommes libres”. Le Catéchisme cite ce verset quand il dit que le baptême incorpore à l’Église : « Des fonts baptismaux naît l’unique peuple de Dieu de la Nouvelle Alliance », qui dépasse les limites des nations, des cultures, des races et des sexes (n° 1267).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1267 (cite 1 Co 12, 13 ; citation mot pour mot ; limites des nations, cultures, races et sexes)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "12:26",
+   "action": "reecrire",
+   "idee": "La communion des saints : le moindre acte de charité profite à tous.",
+   "apres": "Les membres d’un même corps partagent la souffrance et la joie. Le Catéchisme cite ce verset à propos de la communion des saints, qui est une communion de charité : « Le moindre de nos actes fait dans la charité retentit au profit de tous » (n° 953). Le bien qu’un chrétien fait en secret profite donc à toute l’Église, et sa faute la blesse.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 953 (cite 1 Co 12, 26-27 ; « Le moindre de nos actes… » mot pour mot ; « Tout péché nuit à cette communion »)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "12:28",
+   "action": "reecrire",
+   "idee": "Les évêques succèdent aux apôtres, que Dieu a placés en tête dans l’Église.",
+   "apres": "Paul classe les charges que Dieu a établies, et il place en tête “les apôtres”. Leur charge ne s’est pas éteinte avec eux. Le Catéchisme rappelle qu’ils ont donné mandat, comme par testament, à leurs coopérateurs immédiats d’achever leur tâche (n° 861). Le concile Vatican II enseigne que les évêques, « en vertu de l’institution divine, succèdent aux Apôtres », comme pasteurs de l’Église (Lumen gentium, n° 20).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 861 (« comme par testament », « coopérateurs immédiats ») ; Lumen gentium n° 20 (« en vertu de l’institution divine, succèdent aux Apôtres ») mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "12:31",
+   "action": "reecrire",
+   "idee": "La charité est la voie qui dépasse tous les dons et l’âme de toute vocation.",
+   "apres": "La “voie qui les dépasse tous”, c’est la charité, que Paul chante au chapitre suivant. Sainte Thérèse de Lisieux cherchait sa place dans l’Église ; en relisant ces chapitres, elle a trouvé sa vocation : « dans le Cœur de l’Église, ma Mère, je serai l’Amour » (François, C’est la confiance, n° 38-39). Le Catéchisme cite son témoignage pour dire que « la charité est l’âme de la sainteté à laquelle tous sont appelés » (n° 826).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/content/francesco/fr/apost_exhortations/documents/20231015-santateresa-delbambinogesu.html",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : C’est la confiance n° 38-39 (relecture de 1 Co 12-13 ; « dans le Cœur de l’Église, ma Mère, je serai l’Amour ») et Catéchisme n° 826 (« La charité est l’âme de la sainteté à laquelle tous sont appelés »). La citation de Thérèse vient bien de l’exhortation, non du Catéchisme : la note le dit justement."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "13:1",
+   "action": "reecrire",
+   "idee": "Sans la charité, les plus grands dons ne valent rien : elle l’emporte sur toutes les vertus.",
+   "apres": "Paul emploie le grec *agapē*, l’amour qui se donne, que la tradition latine a rendu par *caritas*, la charité. Sans elle, le langage le plus beau n’est qu’un bruit de métal, et la prophétie, la foi ou le don de ses biens ne servent de rien (1 Corinthiens 13:2-3). Le Catéchisme le dit : « La charité est supérieure à toutes les vertus » ; sans elle, privilège, service et vertu même ne servent de rien (n° 1826).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Recentrée sur l’idée propre au verset (sans la charité, les dons ne valent rien) : la mention de la « première des vertus théologales » anticipait 13:13. Catéchisme n° 1826 vérifié sur vatican.va (« La charité est supérieure à toutes les vertus », « tout ce qui est privilège, service, vertu même »)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "13:4",
+   "action": "reecrire",
+   "idee": "La charité porte les traits de Dieu lui-même, d’abord sa patience.",
+   "apres": "Le premier trait de la charité est d’être “patiente”, en grec *makrothymei*, « être lent à la colère ». C’est le nom que Dieu se donne devant Moïse : “Dieu plein de tendresse et de bienveillance, lent à la colère” (Exode 34:6). La charité est l’amour de Dieu répandu dans un cœur humain, et elle en garde les traits. Le Catéchisme cite ce passage comme « un incomparable tableau de la charité » (n° 1825).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3114.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme, « un incomparable tableau de la charité » (n° 1825, alinéa qui suit la définition). Exode 34:6 conforme ; *makrothymei* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "13:12",
+   "action": "reecrire",
+   "idee": "Au ciel, les élus verront Dieu face à face.",
+   "apres": "Les miroirs anciens, en métal poli, ne donnaient qu’une image trouble. Ici-bas, la connaissance de Dieu est vraie, mais indirecte, “comme en énigme”. Au ciel, elle sera “face à face”. Le Catéchisme cite ce verset quand il enseigne, avec le pape Benoît XII, que les âmes des saints, parfaitement purifiées, voient « l’essence divine d’une vision intuitive et même face à face, sans la médiation d’aucune créature » (n° 1023).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/commentaries/1_corinthians/13-12.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1023 (cite Benoît XII et 1 Co 13, 12 ; citation mot pour mot)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "13:13",
+   "action": "reecrire",
+   "idee": "Des trois vertus théologales, seule la charité demeure dans la vision de Dieu.",
+   "apres": "La foi, l’espérance et la charité sont les vertus théologales : « Elles ont Dieu Un et Trine pour origine, pour motif et pour objet » (Catéchisme, n° 1812). Quand Dieu sera vu, la foi fera place à la vision, et l’espérance n’aura plus d’objet, car “voir ce que l’on espère, ce n’est plus espérer” (Romains 8:24). La charité, elle, “ne passera jamais” (1 Corinthiens 13:8) : c’est pourquoi elle est la plus grande.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1812, citation mot pour mot. Romains 8:24 et 1 Corinthiens 13:8 conformes. Distincte de 13:1 (que j’ai recentrée sur les dons sans la charité)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "14:4",
+   "action": "supprimer",
+   "idee": "Les dons de l’Esprit servent à bâtir l’Église.",
+   "apres": "",
+   "raison": "L’idée (le don sert l’édification de tous, d’où la préférence de Paul pour la prophétie) est portée par la note de 12:7 sur les charismes donnés « en vue du bien de tous » ; la note actuelle répétait la même doctrine (Catéchisme, n° 2003) sans point propre au verset.",
+   "sources": [],
+   "verdict": "bonne",
+   "remarque": "Suppression juste : 12:7 porte l’idée des dons donnés pour le bien de tous."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "14:15",
+   "action": "reecrire",
+   "idee": "La prière chrétienne engage le cœur et l’intelligence : l’esprit s’accorde avec la voix.",
+   "apres": "Prier “avec l’esprit” et “avec l’intelligence”, c’est prier de tout son être, le cœur et la pensée ensemble. Saint Benoît le demande à ses moines pour le chant des psaumes : que « notre esprit concorde avec notre voix » (Règle, chapitre 19). Le concile Vatican II prie dans le Seigneur les prêtres et tous ceux qui participent à l’office divin d’« harmoniser » leur âme avec leur voix (Sacrosanctum Concilium, n° 90).",
+   "raison": "",
+   "sources": [
+    "https://bkv.unifr.ch/en/works/cpl-1852/versions/regula-benedicti/divisions/21",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Exactitude : le concile ne dit pas « doivent », mais « sont priés dans le Seigneur », et il vise les prêtres et ceux qui participent à l’office divin (Sacrosanctum Concilium n° 90, vérifié sur vatican.va). Règle de saint Benoît, chapitre 19, vérifiée (*ut mens nostra concordet voci nostrae*)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "14:16",
+   "action": "reecrire",
+   "idee": "Par son « Amen », l’assemblée fait sienne la prière de celui qui préside.",
+   "apres": "Celui qui écoute répond “Amen” à la prière de celui qui préside, et il doit pouvoir la comprendre. En hébreu, dit le Catéchisme, « Amen » se rattache à la même racine que le mot « croire » (n° 1062) : dire amen, c’est s’appuyer sur ce qui vient d’être dit. Au IIe siècle, saint Justin décrit la messe : quand celui qui préside a achevé les prières et l’action de grâce, tout le peuple présent donne son accord en disant « Amen » (Première Apologie, 65).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2N.HTM",
+    "https://www.newadvent.org/fathers/0126.htm"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1062 (« Amen » de la même racine que « croire » : paraphrase). Newadvent, Justin, Première Apologie 65 : tout le peuple donne son assentiment en disant Amen."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "14:34",
+   "action": "reecrire",
+   "idee": "L’Église lit ce verset comme une interdiction d’enseigner officiellement dans l’assemblée, non de prier ou de prophétiser.",
+   "apres": "Ce verset surprend : quelques chapitres plus haut, Paul parle de la femme “qui prie ou prophétise” (1 Corinthiens 11:5) dans l’assemblée. La Congrégation pour la doctrine de la foi l’explique dans sa déclaration Inter insigniores (1976, n° 4) : Paul « ne s’oppose aucunement au droit, qu’il reconnaît par ailleurs aux femmes, de prophétiser dans l’assemblée », et sa défense « concerne uniquement la fonction officielle d’enseigner dans l’assemblée chrétienne ».",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19761015_inter-insigniores_fr.html"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Retouche de forme seulement : la référence suit directement la citation (alerte du script). Inter insigniores n° 4 vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "14:40",
+   "action": "reecrire",
+   "idee": "La liturgie suit un ordre reçu de l’Église, que personne ne modifie de son propre chef.",
+   "apres": "Paul conclut ses règles pour l’assemblée : “avec dignité et dans l’ordre”, en grec *kata taxin*, « selon un ordre fixé ». La prière commune n’appartient à aucun de ceux qui la célèbrent. Le concile Vatican II l’applique à la liturgie : son règlement dépend de l’autorité de l’Église, et « absolument personne d’autre, même prêtre, ne peut, de son propre chef, ajouter, enlever ou changer quoi que ce soit dans la liturgie » (Sacrosanctum Concilium, n° 22).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/14-40.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Sacrosanctum Concilium n° 22, citation mot pour mot. *kata taxin* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:3",
+   "action": "reecrire",
+   "idee": "La mort du Christ pour nos péchés accomplit les Écritures, en particulier la prophétie du Serviteur souffrant.",
+   "apres": "Paul transmet un résumé de la foi qu’il a lui-même “reçu” : le Christ est mort “pour nos péchés, conformément aux Écritures”. Isaïe l’avait dit du Serviteur de Dieu : “il a été transpercé à cause de nos révoltes, broyé à cause de nos fautes” (Isaïe 53:5). Le Catéchisme cite ce verset de Paul et voit dans la mort rédemptrice de Jésus l’accomplissement de la prophétie du Serviteur souffrant (n° 601).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 601 (cite 1 Co 15, 3 ; prophétie du Serviteur souffrant). Isaïe 53:5 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:4",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité est vivant pour toujours.",
+   "apres": "Paul met deux verbes côte à côte. “Il a été enseveli” est en grec à l’aoriste, *etaphē*, un fait passé. “Il est ressuscité” est au parfait, *egēgertai* : une action accomplie dont l’effet demeure. Relevé le matin de Pâques, le Christ reste depuis le Ressuscité, vivant aujourd’hui. Paul l’écrit aux Romains : “le Christ, ressuscité des morts, ne meurt plus : la mort n’a plus d’empire sur lui” (Romains 6:9).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/15-4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
+    "https://biblehub.com/interlinear/1_corinthians/15.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Recentrée sur l’idée annoncée (le Christ ressuscité est vivant pour toujours) : la note ajoutait la datation de la lettre (Catéchisme n° 639) et la valeur de l’ensevelissement, deux autres idées. Biblehub : *etaphē* aoriste, *egēgertai* parfait. Romains 6:9 conforme à la Chérubin."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:5",
+   "action": "reecrire",
+   "idee": "Pierre est le premier des Apôtres à voir le Ressuscité, et la foi de la communauté s’appuie sur son témoignage.",
+   "apres": "Céphas est le nom araméen de Pierre, *kêpha*, « rocher ». Dans la liste que Paul transmet, il est le premier témoin nommé, avant les Douze. L’Évangile le confirme : “Le Seigneur est vraiment ressuscité, et il est apparu à Simon !” (Luc 24:34). Le Catéchisme le relève : Pierre, appelé à affermir la foi de ses frères, « voit donc le Ressuscité avant eux », et la foi de la communauté s’appuie sur son témoignage (n° 641).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/2786.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 641 (« voit donc le Ressuscité avant eux »). Luc 24:34 conforme. Recoupe les notes de Luc 24:34 et Marc 16:7 (même n° 641) : à regarder à la passe finale entre livres."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:8",
+   "action": "reecrire",
+   "idee": "L’apparition du Ressuscité à Paul est unique : elle fait de lui un apôtre.",
+   "apres": "Paul se dit “avorton”, en grec *ektrōma*, l’enfant né avant terme : il est venu au Christ hors du temps des autres témoins, et après avoir persécuté l’Église (1 Corinthiens 15:9). Le Catéchisme qualifie cette dernière apparition de « tout à fait exceptionnelle et unique », et il ajoute qu’elle le « constitue apôtre » (n° 659). L’ancien persécuteur devient l’un des témoins de la Résurrection.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/15-8.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 659 (cite 1 Co 15, 8 ; « tout à fait exceptionnelle et unique », « constitue apôtre »). Biblehub : *ektrōma* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:10",
+   "action": "reecrire",
+   "idee": "La grâce agit avec la liberté de l’homme : elle suscite et soutient sa collaboration.",
+   "apres": "Paul vient de dire qu’il a travaillé plus que tous, et il se reprend aussitôt : “non pas moi toutefois, mais la grâce de Dieu qui est avec moi”. La grâce n’a pas pris la place de son travail ; elle a travaillé avec lui. Le Catéchisme l’enseigne : « La préparation de l’homme à l’accueil de la grâce est déjà une œuvre de la grâce », et celle-ci est nécessaire pour « susciter et soutenir notre collaboration » (n° 2001).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 2001, deux citations mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:12",
+   "action": "reecrire",
+   "idee": "La résurrection du Christ et la résurrection des morts sont inséparables.",
+   "apres": "Certains Corinthiens croyaient au Christ ressuscité et niaient la résurrection des morts. Paul montre que les deux tiennent ensemble : “S’il n’y a pas de résurrection des morts, le Christ non plus n’est pas ressuscité” (1 Corinthiens 15:13). Le Catéchisme cite Tertullien : « Une conviction des chrétiens : la résurrection des morts ; cette croyance nous fait vivre » (n° 991).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2B.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Une phrase retirée (« Le Christ ressuscite en premier, et les siens à sa suite ») : c’est l’idée de 15:20. Catéchisme n° 991 vérifié mot pour mot sur vatican.va."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:14",
+   "action": "reecrire",
+   "idee": "La résurrection confirme tout ce que le Christ a fait et enseigné.",
+   "apres": "Paul met toute la foi en jeu : sans la résurrection, la proclamation “est vide, et vide aussi votre foi”. Le mot grec *kenos* veut dire « creux », « sans contenu ». Le Catéchisme cite ce verset et dit que la Résurrection est d’abord la confirmation de tout ce que le Christ a fait et enseigné : toutes les vérités, même les plus inaccessibles à l’esprit humain, trouvent leur justification si, en ressuscitant, le Christ a donné la preuve définitive de son autorité divine (n° 651).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/15-14.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 651 (cite 1 Co 15, 14 ; confirmation de tout ce que le Christ a fait et enseigné ; preuve de son autorité divine) : paraphrase fidèle. *kenos* exact."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:19",
+   "action": "reecrire",
+   "idee": "L’espérance chrétienne vise la vie au-delà de la mort.",
+   "apres": "Si l’espérance chrétienne s’arrêtait à la mort, la vie de Paul, faite de fatigues et de dangers, serait la plus misérable. Il la tourne vers la résurrection. L’Église le chante aux funérailles, dans la préface des défunts que cite le Catéchisme : « Pour tous ceux qui croient en toi, Seigneur, la vie n’est pas détruite, elle est transformée » (n° 1012).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1012, préface des défunts mot pour mot."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:20",
+   "action": "reecrire",
+   "idee": "La résurrection du Christ est les prémices et la source de la nôtre.",
+   "apres": "Le mot “prémices”, en grec *aparchē*, désigne la première part de la récolte, offerte à Dieu. Les prémices sont de la même moisson que le reste, et elles l’annoncent : ce qui est arrivé au Christ dans son corps arrivera aux siens. Le Catéchisme cite ce verset : la Résurrection du Christ est « principe et source de notre résurrection future » (n° 655).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/536.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
+    "https://biblehub.com/interlinear/1_corinthians/15.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Retouche : le rapprochement avec la gerbe offerte “le lendemain du sabbat” (Lévitique 23:11) est la note même de Lévitique 23:11 (unité 3) ; il cède la place au sens des prémices, même récolte que la moisson. Catéchisme n° 655 vérifié sur vatican.va ; biblehub : *aparchē*."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:22",
+   "action": "reecrire",
+   "idee": "Adam et le Christ sont deux commencements : en Adam la mort pour tous, dans le Christ la vie pour tous.",
+   "apres": "Adam et le Christ sont deux commencements, et chaque homme est relié à l’un et à l’autre. Le Catéchisme dit du péché d’Adam qu’il « sera transmis par propagation à toute l’humanité » : c’est le péché originel (n° 404). Le Christ est le nouvel Adam qui, par son « obéissance jusqu’à la mort de la Croix », « répare en surabondance la désobéissance d’Adam » (n° 411). Par lui, tous seront rendus à la vie.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 404 et 411, les trois citations mot pour mot. Distincte de 15:47 (conception virginale)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:26",
+   "action": "reecrire",
+   "idee": "La mort est l’ennemie de l’homme, et le Christ l’a déjà transformée.",
+   "apres": "La mort n’appartient pas au dessein premier de Dieu : elle est une ennemie, la dernière que le Christ détruira. Le Catéchisme cite ce verset : la mort est entrée dans le monde par le péché, et elle est « le dernier ennemi » de l’homme à vaincre (n° 1008). Le Christ l’a déjà transformée : « L’obéissance de Jésus a transformé la malédiction de la mort en bénédiction » (n° 1009).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1008 (« le dernier ennemi », 1 Co 15, 26) et n° 1009 (citation mot pour mot)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:28",
+   "action": "reecrire",
+   "idee": "À la fin, le Fils remet au Père le Royaume achevé, et Dieu sera tout en tous.",
+   "apres": "Paul écrit que “le Fils lui-même se soumettra” : à la fin, le Christ “remettra le royaume à Dieu le Père” (1 Corinthiens 15:24), son œuvre achevée. Cette soumission ne fait pas du Fils un inférieur : le Credo le confesse « consubstantiel au Père ». Le Catéchisme décrit ce terme : à la fin des temps, « le Royaume de Dieu arrivera à sa plénitude », et Dieu sera alors « tout en tous », dans la vie éternelle (n° 1060).",
+   "raison": "",
+   "sources": [
+    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html",
+    "https://www.vatican.va/archive/FRA0013/__P2M.HTM"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Citation rendue mot pour mot : vatican.va écrit « A la fin des temps » ; les mots d’introduction passent hors des guillemets. Credo du Missel 2021 (« consubstantiel au Père ») vérifié sur dioceseparis.fr."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:29",
+   "action": "reecrire",
+   "idee": "Le baptême se reçoit dans la foi en la résurrection de la chair ; Paul cite une pratique de Corinthe sans l’approuver.",
+   "apres": "Paul évoque une pratique de Corinthe dont on ignore la nature exacte, et il s’en sert pour défendre la résurrection sans l’approuver. Saint Jean Chrysostome blâmait les disciples de l’hérétique Marcion, qui faisaient répondre un vivant à la place d’un catéchumène mort. Pour lui, être baptisé “pour les morts”, c’est l’être en vue de son propre corps mortel, dans la foi qu’il ressuscitera (Homélies sur la première lettre aux Corinthiens, 40). Le baptême se reçoit dans la foi en la résurrection de la chair.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/220140.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "La note restait de l’explication de texte et ne nommait pas de point de foi (l’« idée » parlait de la prière pour les défunts, absente du texte). Elle finit maintenant sur le point de foi que donne la lecture de Chrysostome. Newadvent vérifié, Homélie 40 : les marcionites et le vivant caché sous le lit du mort ; « pour les morts », c’est-à-dire les corps morts, en vue de leur résurrection."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:33",
+   "action": "supprimer",
+   "idee": "Ce que l’on croit de la résurrection façonne la manière de vivre.",
+   "apres": "",
+   "raison": "Le verset est un proverbe moral (un vers de Ménandre) ; la note en donnait l’origine littéraire et une leçon sur les fréquentations, sans point de foi propre. Le lien entre foi en la résurrection et conduite est déjà porté par les notes de 15:12, 15:14 et 15:19.",
+   "sources": [
+    "https://biblehub.com/commentaries/1_corinthians/15-33.htm"
+   ],
+   "verdict": "corrigee",
+   "remarque": "Supprimée : explication de texte et leçon générale, sans point de foi de l’Église tiré de ce verset."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:42",
+   "action": "reecrire",
+   "idee": "Le corps mis en terre est semé pour ressusciter ; l’Eucharistie en est déjà le gage.",
+   "apres": "Paul parle du corps mis en terre comme d’une semence : “Ce que tu sèmes ne prend vie qu’en mourant” (1 Corinthiens 15:36). Le Catéchisme reconnaît que la manière de la résurrection dépasse notre imagination et notre entendement, et qu’elle n’est accessible que dans la foi. Il ajoute que l’Eucharistie nous en donne déjà « un avant-goût », et cite saint Irénée : « nos corps qui participent à l’eucharistie ne sont plus corruptibles, puisqu’ils ont l’espérance de la résurrection » (n° 1000).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1000 (le « comment » accessible seulement dans la foi ; « un avant-goût » ; citation d’Irénée mot pour mot). 1 Corinthiens 15:36 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:44",
+   "action": "reecrire",
+   "idee": "Le « corps spirituel » est un vrai corps, le nôtre, transfiguré et animé par l’Esprit.",
+   "apres": "Le “corps spirituel” n’est pas un corps fait d’esprit. Le grec *pneumatikos* qualifie ce qui est animé et conduit par l’Esprit Saint, comme l’“homme spirituel” (1 Corinthiens 2:15). Le corps ressuscité reste un vrai corps, le nôtre. Le Catéchisme l’enseigne : tous ressusciteront avec leur propre corps, mais ce corps sera transfiguré en corps de gloire, en « corps spirituel » (n° 999).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_corinthians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 999 (« corps spirituel », propre corps transfiguré en corps de gloire). 1 Corinthiens 2:15 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:47",
+   "action": "reecrire",
+   "idee": "Le Christ, second homme venu du ciel, inaugure la création nouvelle.",
+   "apres": "Le premier homme vient de la terre, le second “vient du ciel”. Le Catéchisme cite ce verset à propos de la conception de Jésus par l’Esprit Saint : Jésus est conçu dans le sein de la Vierge Marie parce qu’il est le nouvel Adam, qui inaugure la création nouvelle (n° 504). Né d’Adam, le baptisé reçoit déjà la vie du second homme, et Paul promet : “nous porterons aussi l’image de l’homme céleste” (1 Corinthiens 15:49).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 504 (cite 1 Co 15, 47 ; « le Nouvel Adam (…) qui inaugure la création nouvelle »). 1 Corinthiens 15:49 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:52",
+   "action": "reecrire",
+   "idee": "Au dernier jour, au retour du Christ, les morts ressusciteront et les vivants seront transformés.",
+   "apres": "La résurrection viendra d’un coup, “en un instant, en un clin d’œil”, au son de “la dernière trompette”. Le Catéchisme la situe « au dernier jour », « à la fin du monde », et la lie au retour glorieux du Christ (n° 1001). Ceux qui vivront encore ce jour-là seront transformés : “Il faut en effet que cet être corruptible revête l’incorruptibilité” (1 Corinthiens 15:53).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 1001 (« au dernier jour », « à la fin du monde », lien avec la Parousie). 1 Corinthiens 15:53 conforme."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:55",
+   "action": "reecrire",
+   "idee": "Par sa mort et sa résurrection, le Christ a ôté à la mort son aiguillon, le péché.",
+   "apres": "Paul reprend une parole d’Osée : “Où est ta peste, ô mort ? Où est ton aiguillon, ô séjour des morts ?” (Osée 13:14). “L’aiguillon de la mort, c’est le péché” (1 Corinthiens 15:56), et le Christ, en ôtant le péché, a désarmé la mort. La séquence de Pâques chante ce combat : « La mort et la vie s’affrontèrent en un duel prodigieux. Le Maître de la vie mourut ; vivant, il règne. »",
+   "raison": "",
+   "sources": [
+    "https://notredamedespeuples-valence.cef.fr/wp-content/uploads/2020/04/Lectures-du-dimanche-de-Paques.pdf"
+   ],
+   "verdict": "bonne",
+   "remarque": "Séquence de Pâques vérifiée (texte de la messe du jour de Pâques) : « La mort et la vie s’affrontèrent en un duel prodigieux. Le Maître de la vie mourut ; vivant, il règne. » Osée 13:14 conforme. Distincte de la note d’Osée 13:14 (descente aux enfers)."
+  },
+  {
+   "livre": "1-corinthiens",
+   "ref": "15:58",
+   "action": "reecrire",
+   "idee": "Le travail fait dans le Seigneur n’est pas perdu : Dieu associe l’homme à l’œuvre de sa grâce.",
+   "apres": "Paul conclut le chapitre de la résurrection : parce que le corps ressuscitera, la peine prise “dans le Seigneur” n’est pas perdue. Le Catéchisme l’enseigne : « Dieu a librement disposé d’associer l’homme à l’œuvre de sa grâce », et les mérites des œuvres bonnes « doivent être attribués à la grâce de Dieu d’abord, au fidèle ensuite » (n° 2008). Le travail du croyant compte devant Dieu, et il reste un don de sa grâce.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM"
+   ],
+   "verdict": "bonne",
+   "remarque": "Vérifié sur vatican.va : Catéchisme n° 2008, deux citations mot pour mot. Distincte de 15:10 (grâce qui prépare et soutient) : ici, le mérite."
+  }
+ ]
+}
