@@ -28,3 +28,11 @@ Une décision par note de l'unité, plus les ajouts. Termine par un court rappor
 ## Limites de lecture web
 
 Quand la recherche ou la lecture web est limitée, ouvre directement les pages connues (vatican.va, newadvent.org, biblehub.com, aelf.org). Si la limite horaire de lecture est atteinte, attends qu'elle soit levée (fais une pause de quelques minutes avec la commande sleep, puis réessaie) et reprends la vérification. Un fait juste et utile au point de foi se vérifie plus tard ; il ne se retire pas seulement parce que la vérification doit attendre.
+
+## La Bible à utiliser
+
+Les seules Bibles de référence sont celles du site : `/home/claude/lumen/contenu/bible.json` (Chérubin) et `contenu/bible-seraphin.json` (Séraphin), ou leur copie en texte, une ligne par verset, dans `/home/claude/bible-site/cherubin/` et `/home/claude/bible-site/seraphin/` (un fichier par livre, recherche avec grep sur « Livre c:v »). **N'utilise jamais la skill « bible »** : elle n'est plus à jour (des centaines de versets y diffèrent du site). Toute citation se copie depuis la Bible du site.
+
+## Contrôle par script
+
+`python3 /home/claude/outils/controle.py <ton fichier>` contrôle tout ton fichier contre la Bible du site : références dans les deux Bibles, citations de la Chérubin mot pour mot, typographie, longueur. Lance-le avant de rendre, corrige chaque alerte réelle ; une alerte « citation sans référence » peut être juste (mot repris d'un autre verset ou d'un Père) : vérifie-la à la main.

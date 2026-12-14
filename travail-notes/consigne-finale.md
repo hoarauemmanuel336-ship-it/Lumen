@@ -30,3 +30,11 @@ Quand la recherche ou la lecture web est limitée, ouvre directement les pages c
  "journal": "<ce que tu as changé et pourquoi>"}
 ```
 « notes » contient toutes les notes finales de l'unité (y compris les nouvelles et les rétablies) ; « supprimees » toutes les suppressions finales. Termine par un court rapport en français : nombre de notes, notes nouvelles ou rétablies (avec leur référence), ce que tu n'as pas pu vérifier.
+
+## La Bible à utiliser
+
+Les seules Bibles de référence sont celles du site : `/home/claude/lumen/contenu/bible.json` (Chérubin) et `contenu/bible-seraphin.json` (Séraphin), ou leur copie en texte, une ligne par verset, dans `/home/claude/bible-site/cherubin/` et `/home/claude/bible-site/seraphin/` (un fichier par livre, recherche avec grep sur « Livre c:v »). **N'utilise jamais la skill « bible »** : elle n'est plus à jour (des centaines de versets y diffèrent du site). Toute citation se copie depuis la Bible du site.
+
+## Contrôle par script
+
+`python3 /home/claude/outils/controle.py <ton fichier>` contrôle tout ton fichier contre la Bible du site : références dans les deux Bibles, citations de la Chérubin mot pour mot, typographie, longueur. Lance-le avant de rendre, corrige chaque alerte réelle ; une alerte « citation sans référence » peut être juste (mot repris d'un autre verset ou d'un Père) : vérifie-la à la main.
