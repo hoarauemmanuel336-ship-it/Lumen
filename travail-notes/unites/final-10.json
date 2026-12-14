@@ -1,0 +1,565 @@
+{
+ "unite": 10,
+ "notes": [
+  {
+   "livre": "2-rois",
+   "ref": "8:12",
+   "texte": "Élisée voit d’avance les crimes d’Hazaël, et il pleure. Savoir ce qu’un homme fera ne le lui fait pas faire : Hazaël agira librement, et le Catéchisme enseigne que Dieu « n’est en aucune façon, ni directement ni indirectement, la cause du mal moral » (n° 311). Les larmes du prophète montrent que Dieu ne veut pas ce mal. Jésus pleurera de même sur Jérusalem en annonçant sa ruine (Luc 19:41-44).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "8:19",
+   "texte": "Joram vient de faire “ce qui est mal aux yeux du Seigneur” (2 Rois 8:18), et Dieu épargne pourtant Juda à cause d’une promesse. La “lampe”, en hébreu *nir*, est le fils de David qui règne à Jérusalem (1 Rois 11:36). Dieu tient sa parole quelle que soit la conduite du roi, et Paul en fait une vérité pour tout croyant : “si nous sommes infidèles, lui reste fidèle, car il ne peut se renier lui-même” (2 Timothée 2:13).",
+   "origine": "relue",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (texte définitif)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "10:31",
+   "texte": "Dieu avait approuvé ce que Jéhu avait exécuté contre la maison d’Achab (2 Rois 10:30). Mais son cœur n’était pas tout à Dieu, et il donnait son zèle en spectacle : “tu verras mon zèle pour le Seigneur de l’univers” (2 Rois 10:16). Osée annoncera que Dieu demande compte à sa maison “du sang versé à Yizréel” (Osée 1:4). Le Catéchisme l’enseigne : « une intention mauvaise surajoutée (ainsi la vaine gloire) rend mauvais un acte qui, de soi, peut être bon » (n° 1753).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5L.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "13:19",
+   "texte": "Élisée a promis la victoire, et le roi frappe le sol trois fois, puis s’arrête (2 Rois 13:18). Le don de Dieu se mesure ici au désir de celui qui le reçoit. Saint Augustin l’explique à propos de la prière : Dieu veut que notre désir s’exerce en le priant, pour nous rendre capables de recevoir ce qu’il prépare, car ses dons sont très grands et notre capacité bien petite (Lettre 130, 17).",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/1102130.htm",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "13:21",
+   "texte": "Même mort, Élisée reste l’instrument de Dieu : “jusque dans le tombeau son corps prophétisa” (Siracide 48:13). C’est pour la même raison que l’Église vénère les reliques des saints, c’est-à-dire leurs restes. Le concile de Trente enseigne que leurs corps furent membres vivants du Christ et temples de l’Esprit Saint, qu’ils ressusciteront pour la gloire, et que Dieu accorde par eux de nombreux bienfaits aux hommes (session 25).",
+   "origine": "relue",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/twenty-fifth-session.htm",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "18:4",
+   "texte": "Le serpent de bronze avait été fait sur l’ordre de Dieu (Nombres 21:8-9), mais le peuple lui offrait de l’encens, et Ézékias le brise. On l’appelait *Nehoushtân*, un nom hébreu formé sur *neḥoshet*, « bronze ». L’Église vénère les images parce que, selon saint Basile, « l’honneur rendu à une image remonte au modèle original » (Catéchisme, n° 2132). Un objet qui garde cet honneur pour lui-même est devenu une idole.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/hebrew/5180.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7A.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "19:19",
+   "texte": "Ézékias demande le salut de Jérusalem et en donne le but : “pour que tous les royaumes de la terre sachent que toi seul, Seigneur, es Dieu”. Sa demande sert d’abord la gloire de Dieu. Le Notre Père suit cet ordre : avant le pain et le pardon, il demande “que ton nom soit sanctifié, que ton règne vienne” (Matthieu 6:9-10). Le Catéchisme dit de ces premières demandes : « La première vague nous porte vers Lui, pour Lui » (n° 2804).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA0.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "20:5",
+   "texte": "Isaïe venait d’annoncer à Ézékias sa mort (2 Rois 20:1), et Dieu exauce aussitôt sa prière : “J’ai entendu ta prière, j’ai vu tes larmes”. Dieu ne change pas d’avis pour autant. Saint Thomas d’Aquin l’explique : nous ne prions pas pour modifier ce que Dieu a disposé, mais pour obtenir ce qu’il a disposé d’accorder par nos prières (Somme théologique, II-II, q. 83, a. 2). Les larmes d’Ézékias avaient leur place dans le dessein de Dieu.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/summa/3083.htm",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "20:13",
+   "texte": "Ézékias vient d’être guéri et délivré par Dieu, et il fait voir tous ses trésors aux envoyés de Babylone : l’argent, l’or, les aromates, l’arsenal. Ce que Dieu lui a donné devient sa propre gloire. Isaïe lui annonce que tout partira à Babylone (2 Rois 20:17). Paul démasque cet orgueil par une question : “Qu’as-tu que tu n’aies reçu ? Et si tu l’as reçu, pourquoi t’en glorifier comme si tu ne l’avais pas reçu ?” (1 Corinthiens 4:7).",
+   "origine": "relue",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "22:19",
+   "texte": "Dieu répond à Josias en nommant ce qu’il a vu : un cœur qui “s’est attendri” en entendant sa parole, des vêtements déchirés, des larmes. Le peuple, lui, avait refusé d’écouter les prophètes : “ils raidirent leur nuque” (2 Rois 17:14). Le psaume le dit : “un cœur brisé et broyé, ô Dieu, tu ne le méprises pas” (Psaumes 51:19). Dieu se laisse toucher par celui qui s’humilie devant lui.",
+   "origine": "relue",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:25",
+   "texte": "Le livre décrit Josias avec les mots mêmes du grand commandement : “Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force” (Deutéronome 6:5). Aucun roi n’a vécu comme lui ce que la Loi demande en premier, ce commandement que Jésus donnera comme le premier de tous (Marc 12:29-30).",
+   "origine": "relue",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "2-rois",
+   "ref": "24:3",
+   "texte": "Le malheur de Juda est rattaché aux péchés de Manassé, mort depuis longtemps, car Manassé “les égara” (2 Rois 21:9) : il a entraîné tout le peuple avec lui. Le péché d’un homme qui gouverne laisse des habitudes et des institutions qui lui survivent. Le Catéchisme appelle ces situations des « structures de péché » : elles « sont l’expression et l’effet des péchés personnels » et « induisent leurs victimes à commettre le mal à leur tour » (n° 1869).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "4:10",
+   "texte": "Sa mère l’avait nommé d’après la peine de sa naissance (1 Chroniques 4:9), et Yaebeç demande à Dieu de ne pas connaître la peine. Le nom reçu ne fixe pas son sort : il prie, et “Dieu lui accorda ce qu’il avait demandé”. Le Catéchisme voit dans la demande la forme de prière la plus spontanée : celui qui demande reconnaît qu’il n’est pas le maître de sa vie, et en demandant il se tourne déjà vers Dieu (n° 2629).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P92.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:10",
+   "texte": "Le chant fait de la recherche de Dieu une joie : “que se réjouisse le cœur de ceux qui cherchent le Seigneur”. Le Catéchisme cite ce verset du psaume 105 et ajoute que, si l’homme peut oublier Dieu, « Dieu, Lui, ne cesse d’appeler tout homme à Le chercher pour qu’il vive et trouve le bonheur » (n° 30). Celui qui cherche Dieu répond déjà à son appel.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:26",
+   "texte": "Les dieux, en hébreu *elohim*, ne sont que des *elilim*, des « riens », des choses sans valeur : le texte joue sur les deux mots. Ce qui sépare d’eux le vrai Dieu, c’est que “le Seigneur a fait les cieux”. Le Créateur seul est Dieu. Paul annonce de même aux païens de Lystre “qu’il faut quitter ces idoles vaines pour vous tourner vers le Dieu vivant, qui a fait le ciel, la terre, la mer et tout ce qu’ils renferment” (Actes 14:15).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/1_chronicles/16-26.htm",
+    "https://biblehub.com/hebrew/457.htm",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:1",
+   "texte": "Le mot hébreu *satan* veut dire « adversaire ». Dans le livre de Job, il porte l’article, *ha-satan*, « l’adversaire » (Job 1:6) ; ici, il vient seul, comme un nom propre. Celui qui pousse David au péché est quelqu’un. L’Église l’enseigne en expliquant la dernière demande du Notre Père : le Mal « n’est pas une abstraction, mais il désigne une personne, Satan, le Mauvais, l’ange qui s’oppose à Dieu » (Catéchisme, n° 2851).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/1_chronicles/21-1.htm",
+    "https://biblehub.com/interlinear/job/1-6.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA7.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "22:9",
+   "texte": "Le nom de Salomon, en hébreu *Shelomoh*, a la même racine que *shalom*, « paix ». Dieu le donne au fils qui bâtira le Temple, parce que David a versé trop de sang (1 Chroniques 22:8). Isaïe annonce un plus grand que lui, le “Prince de la paix” (Isaïe 9:5), et le Catéchisme enseigne que « la paix terrestre est image et fruit de la paix du Christ » (n° 2305).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/1_chronicles/22-9.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "24:10",
+   "texte": "Abiya donne son nom à la huitième classe de prêtres. Près de mille ans plus tard, Luc présente Zacharie, “de la classe sacerdotale d’Abia” (Luc 1:5) : c’est pendant le service de sa classe, à l’heure de l’encens, qu’un ange lui annonce la naissance de Jean-Baptiste (Luc 1:8-11). La Nouvelle Alliance commence dans le culte même que Dieu avait donné à Israël.",
+   "origine": "relue",
+   "sources": [
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "25:1",
+   "texte": "Les chantres du Temple “prophétisaient au son des lyres” : le verbe hébreu *naba’* est celui des prophètes, et il dit une parole prononcée ou chantée sous l’inspiration de Dieu. Le psaume 78 porte le nom de l’un d’eux, Asaf (Psaumes 78:1), et Matthieu en cite un verset comme “la parole du prophète” (Matthieu 13:35). L’Église chante les psaumes pour cette raison : « Le Psautier est le livre où la Parole de Dieu devient prière de l’homme » (Catéchisme, n° 2587).",
+   "origine": "nouvelle",
+   "sources": [
+    "https://biblehub.com/interlinear/1_chronicles/25-1.htm",
+    "https://biblehub.com/hebrew/5012.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:11",
+   "texte": "David rend tout à Dieu : “la grandeur, la puissance, la splendeur, la victoire et la majesté”, puis “la royauté”. La doxologie qui conclut le Notre Père rend de même à Dieu le règne, la puissance et la gloire. Le Catéchisme explique qu’elle reprend les trois premières demandes, le Nom, le Règne et la Volonté de Dieu, sous forme d’adoration et d’action de grâce (n° 2855).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA8.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:14",
+   "texte": "“Tout vient de toi, et nous te donnons ce que nous avons reçu de ta main” : l’offrande rend à Dieu ses propres dons. L’Eucharistie commence de la même manière. Le Catéchisme cite saint Irénée : l’Église offre au Créateur, « avec action de grâce ce qui provient de sa création », et la présentation des offrandes « confie les dons du créateur entre les mains du Christ » (n° 1350).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3V.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:23",
+   "texte": "Salomon “s’assit sur le trône du Seigneur” : les Chroniques donnent ce nom au trône de David, “le trône de la royauté du Seigneur” (1 Chroniques 28:5). Le roi d’Israël règne au nom de Dieu, le vrai roi de son peuple. Le Christ, fils de David, siège sur ce trône en Fils : “je me suis assis avec mon Père sur son trône” (Apocalypse 3:21). À la fin de l’Apocalypse, il n’y a plus qu’un trône, “le trône de Dieu et de l’Agneau” (Apocalypse 22:3).",
+   "origine": "nouvelle",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  }
+ ],
+ "supprimees": [
+  {
+   "livre": "2-rois",
+   "ref": "9:6",
+   "raison": "L’idée (l’onction, *mashiaḥ*, Messie, Christ) est déjà portée par de nombreuses notes : Psaumes 2:2, 1 Samuel 2:10, 2 Samuel 1:14, 1 Rois 1:39. L’onction de Jéhu n’y ajoute rien de propre."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "11:2",
+   "raison": "La même scène (Athalie, Joas sauvé par Yehosheba, la promesse faite à David tenue par le courage d’une femme) a sa note en 2 Chroniques 22:11, avec la même idée ; la fidélité de Dieu à sa promesse malgré tout est aussi portée par 2 Rois 8:19."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "12:3",
+   "raison": "L'idée est mieux portée par 2 Chroniques 24:17, qui raconte la chute de Joas après la mort de Yehoyada et a sa note sur la foi qui doit devenir personnelle."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "12:16",
+   "raison": "Le verset porte une remarque de probité, sans point de foi qui lui soit propre ; la note conviendrait à bien d'autres versets."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "13:23",
+   "raison": "L’idée (Dieu épargne son peuple par fidélité à sa promesse, malgré l’infidélité des rois) est portée dans cette même unité par 2 Rois 8:19 (note validée) ; l’amour irrévocable de Dieu pour Israël « à cause de leurs pères » a sa note en Romains 11:29 et en Esther 6:13."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "14:6",
+   "raison": "Le verset cite la Loi (Deutéronome 24:16), dont la note porte déjà cette idée, comme celle d'Ézéchiel 18:20."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "14:25",
+   "raison": "Le signe de Jonas et la résurrection ont leur note en Matthieu 12:40 et en Jonas 2:1 ; ce verset ne fait que situer le prophète dans l’histoire."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "15:5",
+   "raison": "Le verset ne donne pas la raison de la lèpre ; elle est en 2 Chroniques 26:16-19, dont les notes portent l'idée (orgueil d'Ozias, sacerdoce réservé)."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "15:29",
+   "raison": "Isaïe 8:23 porte déjà cette idée, en renvoyant à ce verset et à Matthieu 4:13-16."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "16:11",
+   "raison": "L’idée (la liturgie se reçoit, personne ne la change de son propre chef, Sacrosanctum Concilium n° 22) a sa note en 1 Rois 12:33, où Jéroboam invente un culte à sa mesure ; Achaz n’y ajoute rien de propre."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "17:13",
+   "raison": "L’idée (Dieu envoie ses prophètes avertir et appeler à la conversion avant le châtiment, parce qu’il veut que le pécheur vive) a sa note en 2 Chroniques 36:16, au même moment de l’histoire pour Juda."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "17:15",
+   "raison": "L’idée (l’homme devient semblable aux idoles qu’il sert, Psaumes 115:8) a sa note en Psaumes 115:4."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "17:33",
+   "raison": "L’idée (servir le Seigneur et d’autres dieux à la fois, “Nul ne peut servir deux maîtres”) a sa note en 1 Rois 18:21, la question d’Élie."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "19:31",
+   "raison": "L’idée (le reste existe par la grâce de Dieu, Romains 11:5) a sa note en 1 Rois 19:18 et en Esdras 9:8."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "20:7",
+   "raison": "L’idée (la prière et les remèdes vont ensemble, le Siracide sur le médecin) a sa note en 2 Chroniques 16:12."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "21:16",
+   "raison": "L’idée (le sang innocent crie vers Dieu comme celui d’Abel, Genèse 4:10, péchés qui crient vers le ciel) a sa note en 1 Rois 21:19, avec la même citation et le même numéro du Catéchisme, et en Genèse 4:10."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "22:11",
+   "raison": "La même scène a sa note en 2 Chroniques 34:19, et la réponse de Dieu au cœur de Josias est portée par 2 Rois 22:19."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:2",
+   "raison": "L’idée (la Parole lue devant l’assemblée, le Christ présent dans sa parole, Sacrosanctum Concilium n° 7) a sa note en Deutéronome 31:11 et en Néhémie 8:3, avec la même citation."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:4",
+   "raison": "L’idée (purifier d’abord la maison de Dieu, l’Église sainte et toujours à purifier, Lumen gentium n° 8) a sa note en 2 Chroniques 29:5, la réforme d’Ézékias."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:10",
+   "raison": "L’idée (de *Gê-Hinnom* vient la géhenne, le mot de Jésus pour la perdition) a déjà sa note en Josué 15:8 et en 2 Chroniques 28:3 ; le sacrifice des enfants au Topheth a la sienne en Jérémie 7:31."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "23:21",
+   "raison": "La même Pâque de Josias a sa note en 2 Chroniques 35:1, avec la même idée (Catéchisme, n° 1340)."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "25:9",
+   "raison": "L’idée (Jésus, demeure définitive de Dieu, Temple de son corps, Catéchisme n° 586) a sa note en Jean 2:19."
+  },
+  {
+   "livre": "2-rois",
+   "ref": "25:27",
+   "raison": "Le même récit (Jérémie 52:31) a sa note avec la même idée, déjà portée aussi par 2 Rois 8:19."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "1:1",
+   "raison": "L’idée (l’histoire de tous les hommes commence en Adam, unité du genre humain, généalogie de Luc jusqu’à Adam) a sa note en Genèse 10:32 (Catéchisme n° 360) et en Luc 3:38."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "1:5",
+   "raison": "Simple liste de peuples ; l’unité de toutes les nations est portée par Genèse 10:32."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "1:27",
+   "raison": "L’idée (Abram devenu Abraham, père de tous les croyants, Romains 4:16-17) a sa note en Genèse 17:5 et en Néhémie 9:7."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "2:4",
+   "raison": "L’idée (Tamar dans la généalogie de Jésus, le Messie venu pour les pécheurs, Matthieu 9:13) a sa note en Genèse 38:26, avec les mêmes citations, et en Matthieu 1:3."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "2:12",
+   "raison": "L’idée (la racine de Jessé, étendard pour les nations, Isaïe 11:10, Romains 15:12) a sa note en Isaïe 11:10 et en Isaïe 11:1 ; ce verset n’est qu’un maillon de généalogie."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "3:5",
+   "raison": "Remarque de généalogie plutôt que point de foi ; Jésus fils de David est porté par d'autres notes (2 Samuel 7, 2 Rois 8:19)."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "3:17",
+   "raison": "Idée portée par Aggée 2:23 (texte définitif) et Jérémie 52:31."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "5:20",
+   "raison": "Idée générale (Dieu exauce ceux qui se confient en lui) qui conviendrait à de nombreux versets ; la prière exaucée est déjà portée par 1 Chroniques 4:10."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "6:34",
+   "raison": "L’idée (le propitiatoire aspergé de sang, lieu de la présence de Dieu, appliqué au Christ en Romains 3:25, Catéchisme n° 433) a sa note en Lévitique 16:14."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "9:33",
+   "raison": "La louange continue de l’Église dans la Liturgie des Heures a déjà sa note en Psaumes 119:164 (Catéchisme n° 1174), et le rythme matin et soir en Exode 29:38."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "10:4",
+   "raison": "Le même récit a sa note en 1 Samuel 31:4, avec le même enseignement (Catéchisme, n° 2280-2283)."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "10:13",
+   "raison": "L'idée est portée par 1 Samuel 28:7, la scène elle-même, et par 2 Chroniques 33:6."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "11:3",
+   "raison": "L’idée (l’onction, *mashiaḥ*, Messie, Christ, Catéchisme n° 436) est portée par de nombreuses notes : Psaumes 2:2, 1 Samuel 2:10, 2 Samuel 1:14, 1 Rois 1:39, Exode 29:7, Lévitique 8:12."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "11:18",
+   "raison": "L’offrande qui coûte est portée par 2 Samuel 24:24 ; la vie répandue en libation pour Dieu par Philippiens 2:17. L’ancienne note (renoncement, Catéchisme n° 2015) convenait à des dizaines de versets."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "12:33",
+   "raison": "L’idée (discerner les signes des temps, Matthieu 16:3, Gaudium et spes n° 4) a sa note en Matthieu 16:3 et en Luc 12:56, avec la même citation conciliaire."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "13:10",
+   "raison": "Le même récit a sa note en 2 Samuel 6:7 ; l'explication propre aux Chroniques est portée par 1 Chroniques 15:13."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "13:14",
+   "raison": "L'idée (l'arche et la Visitation, les trois mois) est portée par 2 Samuel 6:9."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "14:10",
+   "raison": "Consulter Dieu avant d’agir est une idée générale qui revient sous de nombreux versets ; elle n’a pas de point de foi propre ici."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "15:13",
+   "raison": "La règle donnée par Dieu pour porter l’arche est portée par 2 Samuel 6:7, qui cite ce verset ; l’appel au sacerdoce (Hébreux 5:4, Catéchisme n° 1578) a sa note en Exode 28:1 et en Nombres 16:3."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "15:16",
+   "raison": "L’idée (le chant fait partie de la liturgie, trésor de l’Église, Sacrosanctum Concilium n° 112) a sa note en 2 Chroniques 29:27."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "15:29",
+   "raison": "La même scène a ses notes en 2 Samuel 6:14 et 6:22."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:4",
+   "raison": "L’idée (le mémorial rend présents les événements du salut, Catéchisme n° 1363) a sa note en Exode 12:14, Josué 4:7, Psaumes 111:4 et Esther 9:28."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:23",
+   "raison": "L’idée (*yeshu‘ah*, « salut », la racine du nom de Jésus, Catéchisme n° 430) a sa note en Exode 15:2, et le nom de Jésus en Matthieu 1:21."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:29",
+   "raison": "Se prosterner devant Dieu, acte premier de l’adoration, est une idée qui conviendrait à des dizaines de psaumes ; elle a sa note en 2 Chroniques 7:3."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:34",
+   "raison": "Ce refrain a sa note en Psaumes 136:1, avec la même idée (Catéchisme, n° 214)."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "16:36",
+   "raison": "L’idée (le mot *amen* a la racine de « croire », Catéchisme n° 1062) a sa note en Deutéronome 27:15 et en Néhémie 8:6, avec le même numéro du Catéchisme."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "17:12",
+   "raison": "La même promesse a ses notes en 2 Samuel 7:12 et 7:16, avec Luc 1:32-33."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "17:13",
+   "raison": "L’idée (le fils promis à David, Hébreux 1:5, accompli en Jésus, Fils éternel du Père) a sa note en 2 Samuel 7:14, le même verset dans le livre de Samuel."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "17:16",
+   "raison": "La même prière a sa note en 2 Samuel 7:18, et l'humilité comme fondement de la prière est portée par 2 Samuel 6:22."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "18:14",
+   "raison": "Le même verset (2 Samuel 8:15) a sa note avec la même idée, comme Jérémie 23:5."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "19:13",
+   "raison": "Le même verset (2 Samuel 10:12) a sa note avec la même idée (Catéchisme, n° 2834)."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "20:3",
+   "raison": "Note surtout textuelle (variante d'une lettre avec 2 Samuel 12:31), sans point de foi propre au verset."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:8",
+   "raison": "Le même aveu a ses notes en 2 Samuel 24:10 et 12:13 (contrition, Catéchisme, n° 1451)."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:15",
+   "raison": "L’idée (Dieu « renonce au malheur » : langage humain, Dieu immuable, Catéchisme n° 202) a sa note en Exode 32:14, et aussi en Jérémie 18:8 et Jonas 3:10 ; la prière qui obtient sans changer Dieu est portée dans cette unité par 2 Rois 20:5."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:17",
+   "raison": "La même prière a sa note en 2 Samuel 24:17, avec la même idée."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "21:24",
+   "raison": "La même parole a sa note en 2 Samuel 24:24, avec la même idée."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "22:1",
+   "raison": "Le lieu du Temple, rattaché au mont Moriah et au sacrifice d’Isaac, a sa note en 2 Chroniques 3:1 ; la réécriture ne nommait aucun point de foi de l’Église."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "23:13",
+   "raison": "Le sacerdoce d’Aaron qui prépare celui du Christ convient à de nombreux versets ; l’appel au sacerdoce a sa note en Exode 28:1 et Nombres 16:3, la bénédiction donnée au nom de Dieu en Nombres 6:24."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "23:30",
+   "raison": "Le rythme du matin et du soir, gardé par les laudes et les vêpres (Sacrosanctum Concilium n° 89), a sa note en Exode 29:38 et en Sagesse 16:28 ; Psaumes 141:2 a la sienne."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "28:9",
+   "raison": "L’idée (Dieu ne prédestine personne à l’enfer, Catéchisme n° 1037) a sa note en Proverbes 16:4 ; la recherche de Dieu est portée dans cette unité par 1 Chroniques 16:10."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "28:19",
+   "raison": "L’idée (le modèle reçu de Dieu, culte terrestre copie et ombre du ciel, Hébreux 8:5) a sa note en Exode 25:40 et en Hébreux 8:5."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:9",
+   "raison": "L’idée (Dieu aime celui qui donne avec joie, 2 Corinthiens 9:7) a sa note en 2 Corinthiens 9:7 ; ce verset n’y ajoute rien de propre."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:15",
+   "raison": "L’idée (les croyants étrangers et voyageurs sur la terre, en marche vers la patrie céleste, Hébreux 11:13) a sa note en Hébreux 11:13."
+  },
+  {
+   "livre": "1-chroniques",
+   "ref": "29:28",
+   "raison": "« Rassasié de jours » se dit aussi d'Abraham, d'Isaac et de Job : la note sur la préparation à la mort n'a rien de propre à ce verset."
+  }
+ ],
+ "journal": "Dernier passage de l'unité 10 (2 Rois 8-25, 1 Chroniques 1-29), d'après relu-10.json : 21 notes gardées, 67 suppressions, 1 note ajoutée par le relecteur.\n\nHumaniser : la skill a été appliquée note par note, sans toucher aux faits, aux citations ni aux références. 2 Rois 8:19 est laissée telle quelle (texte validé de fixes.json). Retouches de forme : 2 Rois 8:12 (« disent » devient « montrent »), 10:31 (« faisait de son zèle un spectacle » devient « donnait son zèle en spectacle », « Le Catéchisme le dit » devient « l’enseigne », la note passe de 87 à 85 mots), 13:19, 13:21, 18:4 (deux phrases courtes fondues en une), 19:19, 20:13 (« la question qui démasque cet orgueil » devient « démasque cet orgueil par une question »), 22:19, 24:3 (la référence 2 Rois 21:9 est placée juste après la citation “les égara”, ce qui lève l’alerte du contrôle), 1 Chroniques 4:10, 16:26 (phrase d’Actes 14:15 citée sous sa forme exacte, « qu’il faut quitter… », pour que la phrase reste grammaticale ; 86 mots ramenés à 83), 22:9, 24:10 (dernière phrase rendue active). Les autres notes (20:5, 23:25, 16:10, 21:1, 29:11, 29:14) étaient déjà nettes : seule la typographie a été vérifiée.\n\nNote ajoutée par le relecteur, relue en entier : 1 Chroniques 29:23. L’idée propre aux Chroniques (le trône de David appelé « trône du Seigneur », 28:5 et 29:23) est gardée, avec Apocalypse 3:21. Corrigée : sa fin citait le Catéchisme n° 664 (« l’inauguration du règne du Messie »), la même citation qui conclut déjà la note de Daniel 7:14 sur la même idée ; elle finit maintenant sur Apocalypse 22:3, “le trône de Dieu et de l’Agneau”, un seul trône partagé par Dieu et le Christ, ce qui ramène la note à ce que le verset a de propre. Citations vérifiées dans la Chérubin du site.\n\nVersets sans note parcourus : tous les versets de 2 Rois 8-25 et de 1 Chroniques 1-29, chapitre par chapitre, comparés à l’index de toutes les notes existantes (final-*, relu-*, ecrit-*, fixes.json et contenu/notes). Pistes examinées et écartées parce qu’une autre note porte déjà l’idée : 2 Rois 9:13 (manteaux étendus et cri « Jéhu est roi », déjà dit par Zacharie 9:9 avec le Catéchisme n° 559), 10:10 (la parole qui ne tombe pas, Isaïe 55:11), 11:12 et 11:17 (le Témoignage, 2 Chroniques 23:11 ; renouvellement de l’Alliance, Josué 24:22), 18:5 et 18:19-30 (la confiance, Isaïe 36:4), 19:15 (Isaïe 37:14), 19:35 (Isaïe 37:36), 20:3 (Isaïe 38:2), 22:8 et 23:3 (2 Chroniques 34:19 et 34:31), 17:24-41 (les Samaritains, Jean 4:22 et 4:42) ; 1 Chroniques 1:1 (2 Chroniques 36:23 renvoie à Adam), 5:2 (Genèse 49:10), 9:1 (livre de vie, Luc 10:20, Philippiens 4:3), 10:14 (causes secondes, Catéchisme n° 304 déjà dans Exode 4:21 et Juges 9:23), 11:1 (Hébreux 2:11-17), 12:19 (l’Esprit qui « revêt », Juges 6:34 ; confession inspirée, 1 Corinthiens 12:3), 12:39 (Actes 4:32), 14:2 (2 Samuel 5:12), 16:11 et 22:19 (chercher Dieu, déjà 1 Chroniques 16:10), 16:35 (Jean 11:52), 17:14 (même idée que 29:23 et 2 Samuel 7:16), 17:25 (Dieu premier dans la prière, Catéchisme n° 2567, déjà dans 1 Rois 3:5 et 2 Samuel 7:11), 21:13 (2 Samuel 24:14, Siracide 2:18), 28:2 (Psaumes 99:5), 29:18 (1 Rois 8:58).\n\nNote nouvelle : 1 Chroniques 25:1. Les Chroniques disent des chantres du Temple qu’ils « prophétisaient » (*naba’*, « prophétiser, parler ou chanter par inspiration », biblehub 5012, qui cite 1 Chroniques 25:1-3) ; Matthieu cite un verset du psaume 78, « d’Asaf », comme “la parole du prophète” (Matthieu 13:35) ; Catéchisme n° 2587 vérifié mot pour mot sur vatican.va. Aucune note ne portait cette idée (les chants du Temple comme parole inspirée) ; 2 Rois 3:15 parle de la musique qui prépare le prophète, 2 Chroniques 29:27 du chant dans la liturgie. Note passée par humaniser.\n\nPoint particulier (unité très allégée, 67 suppressions sur 88) : la recherche a été faite verset par verset sur les 47 chapitres, en vérifiant pour chaque piste la note qui la porte ailleurs. Les suppressions pour « idée portée ailleurs » se confirment à la lecture : 1 Chroniques 1-3, 5-15, 17-20, 23 et 26-28 et 2 Rois 9, 11, 12, 14-17, 21 et 25 restent sans note, car leurs versets forts ont leur parallèle dans 2 Samuel, les Psaumes, Isaïe ou 2 Chroniques, où la note existe déjà, ou ne portent pas de point de foi propre (généalogies, listes, récits de guerre). Les raisons des 67 suppressions sont gardées telles quelles.\n\nContrôle par script (controle.py) : 0 alerte."
+}
