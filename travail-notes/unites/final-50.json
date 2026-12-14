@@ -313,13 +313,14 @@
   {
    "livre": "1-pierre",
    "ref": "1:15",
-   "texte": "“Conduite” traduit le grec *anastrophē*, la manière de vivre tout entière, un mot que Pierre emploie six fois dans cette lettre. La sainteté s’étend donc à toute la vie, parce qu’elle répond au “Saint qui vous a appelés”. Le pape François le redit : « Nous sommes tous appelés à être des saints en vivant avec amour et en offrant un témoignage personnel dans nos occupations quotidiennes, là où chacun se trouve » (Gaudete et exsultate, n° 14).",
+   "texte": "“Conduite” traduit le grec *anastrophē*, la manière de vivre tout entière ; Pierre emploie ce mot six fois dans sa lettre. La sainteté touche donc toute l’existence, puisqu’elle répond au “Saint qui vous a appelés”. Le pape François le redit : « Nous sommes tous appelés à être des saints en vivant avec amour et en offrant un témoignage personnel dans nos occupations quotidiennes, là où chacun se trouve » (Gaudete et exsultate, n° 14).",
    "origine": "retablie",
    "sources": [
-    "https://biblehub.com/greek/391.htm (anastrophē : 13 emplois, dont 6 dans 1 Pierre)",
-    "https://www.vatican.va/content/francesco/fr/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html (n° 14, citation vérifiée)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://biblehub.com/greek/391.htm",
+    "https://www.vatican.va/content/francesco/fr/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html (n° 14)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",
@@ -374,23 +375,25 @@
   {
    "livre": "1-pierre",
    "ref": "2:5",
-   "texte": "Pierre donne aux baptisés un “sacerdoce saint” et dit ce qu’ils offrent : “des sacrifices spirituels”, leur vie elle-même, qui ne sont “agréables à Dieu” que “par Jésus Christ”, unis à son offrande. La messe le dit à la fin de la préparation des dons, quand le prêtre invite l’assemblée : « Priez, frères et sœurs : que mon sacrifice, qui est aussi le vôtre, soit agréable à Dieu le Père tout-puissant ». Le sacrifice du Christ, présenté par le prêtre, porte avec lui l’offrande des fidèles.",
+   "texte": "Pierre donne aux baptisés un “sacerdoce saint” et dit ce qu’ils offrent : “des sacrifices spirituels”, leur vie elle-même, qui ne sont “agréables à Dieu” que “par Jésus Christ”, unis à son offrande. La messe le dit à la fin de la préparation des dons, quand le prêtre invite l’assemblée : « Priez, frères et sœurs : que mon sacrifice, qui est aussi le vôtre, soit agréable à Dieu le Père tout-puissant. » Le sacrifice du Christ, présenté par le prêtre, emporte avec lui l’offrande des fidèles.",
    "origine": "retablie",
    "sources": [
-    "https://fr.aleteia.org/2021/11/26/missel-la-nouvelle-longue-formule-que-les-fideles-devront-memoriser/ (« Priez, frères et sœurs… », nouvelle traduction du Missel)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.mameeditions.com/media/wysiwyg/Missel_Romain_A5_OK.pdf (ordinaire de la messe, invitation « Priez, frères et sœurs »)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",
    "ref": "2:9",
-   "texte": "“Un sacerdoce royal” : Pierre réunit en un seul titre la dignité du roi et celle du prêtre, et il la donne à tous les baptisés. Saint Léon le Grand, au Ve siècle, dit d’où elle leur vient : « De tous les régénérés dans le Christ le signe de la Croix fait des rois, l’onction du Saint-Esprit les consacre comme prêtres » (Sermon 4, 1 ; Catéchisme, n° 786). Pierre nomme aussitôt leur mission : “que vous proclamiez les hauts faits de celui qui vous a appelés”.",
+   "texte": "“Un sacerdoce royal” : Pierre donne à tous les baptisés la dignité du prêtre et celle du roi, et il y joint une mission de prophète, “que vous proclamiez les hauts faits” de Dieu. Le Catéchisme cite ce verset quand il enseigne : « Par le Baptême ils participent au sacerdoce du Christ, à sa mission prophétique et royale » (n° 1268). Le Christ a été oint « Prêtre, Prophète et Roi » (n° 783), et chaque baptisé a part à ces trois fonctions.",
    "origine": "retablie",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 786, citation de saint Léon vérifiée : serm. 4, 1 ; PL 54, 149)",
-    "https://crossroadsinitiative.com/?p=3809 (saint Léon, Sermo 4, 1-2, sermon pour l’anniversaire de son ordination)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (CEC 1268)",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 783)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",
@@ -416,13 +419,14 @@
   {
    "livre": "1-pierre",
    "ref": "2:24",
-   "texte": "Le Christ a porté nos péchés “sur le bois”. La préface de la Croix glorieuse dit que Dieu y a attaché le salut des hommes, « pour que la vie surgisse à nouveau là où la mort avait pris naissance », « et que l’Ennemi, victorieux sur le bois, fût à son tour vaincu sur le bois ». Pierre en donne le fruit : “morts à nos péchés, nous vivions pour la justice”. Le mot grec, *apoginomai*, veut dire « s’éloigner » : le croyant a quitté le péché.",
+   "texte": "“Sur le bois” : le grec *xylon* veut dire à la fois « bois » et « arbre ». La liturgie y entend l’arbre du paradis : la préface de la Croix glorieuse rend grâce à Dieu d’avoir attaché le salut à la croix, « pour que la vie surgisse à nouveau là où la mort avait pris naissance, et que l’Ennemi, victorieux sur le bois, fût à son tour vaincu sur le bois ». Pierre donne le fruit de ce nouvel arbre : “morts à nos péchés, nous vivions pour la justice”.",
    "origine": "retablie",
    "sources": [
-    "https://liturgie.catholique.fr/wp-content/uploads/sites/11/2023/09/Fete-de-la-Croix-Glorieuse-14-septembre.pdf (préface de la Croix glorieuse, extraits vérifiés)",
-    "https://biblehub.com/greek/581.htm (apoginomai, seule occurrence)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://biblehub.com/greek/3586.htm (xylon)",
+    "https://liturgie.catholique.fr/wp-content/uploads/sites/11/2023/09/Fete-de-la-Croix-Glorieuse-14-septembre.pdf (préface)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",
@@ -457,24 +461,26 @@
   {
    "livre": "1-pierre",
    "ref": "3:18",
-   "texte": "“Le juste pour les injustes” : l’innocent meurt à la place des coupables, et cette mort suffit “une seule fois”. Pierre en dit le but : “afin de vous conduire à Dieu”. Le verbe grec *prosagō*, « amener auprès de », est celui que la traduction grecque de l’Ancien Testament emploie pour présenter une offrande à l’autel, et pour faire approcher Aaron et ses fils afin qu’ils exercent le sacerdoce (Exode 28:1). Par sa mort, le Christ introduit les pécheurs eux-mêmes devant Dieu.",
+   "texte": "“Le juste pour les injustes” : l’innocent meurt pour les coupables, et ce sacrifice offert “une seule fois” vaut pour toujours. Pierre en dit le but : “afin de vous conduire à Dieu”. Le verbe grec *prosagō*, « amener auprès de », est celui que la traduction grecque de l’Ancien Testament emploie pour présenter une offrande à l’autel ou pour faire approcher les prêtres, comme Aaron et ses fils (Exode 28:1). Par sa mort, le Christ fait entrer les pécheurs eux-mêmes dans la présence de Dieu.",
    "origine": "retablie",
    "sources": [
-    "https://biblehub.com/greek/4317.htm (prosagō ; Septante : offrandes, Lévitique 1:5 et 3:3 ; prêtres, Exode 28:1)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://biblehub.com/greek/4317.htm (prosagō, Septante)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",
    "ref": "3:19",
-   "texte": "“Proclamer” traduit le grec *kēryssō*, le verbe du héraut qui annonce une nouvelle en public, celui de la prédication de l’Évangile. Mort dans sa chair, le Christ porte cette annonce jusqu’au séjour des morts. Le Catéchisme lit ainsi ce passage : le Christ « y est descendu en Sauveur, proclamant la bonne nouvelle aux esprits qui y étaient détenus » (n° 632). C’est l’article du Symbole des Apôtres qui dit de Jésus : il « est descendu aux enfers ».",
+   "texte": "“Proclamer” traduit le grec *kēryssō*, le verbe du héraut, celui de la prédication de l’Évangile. Le Catéchisme lit ici ce que confesse le Symbole des Apôtres : Jésus « est descendu aux enfers », c’est-à-dire au séjour des morts. Mort comme tous les hommes, il les a rejoints par son âme, et il « y est descendu en Sauveur, proclamant la bonne nouvelle aux esprits qui y étaient détenus » (n° 632). Il n’allait pas délivrer les damnés, mais « libérer les justes qui l’avaient précédé » (n° 633).",
    "origine": "retablie",
    "sources": [
-    "https://biblehub.com/greek/2784.htm (kēryssō, 1 Pierre 3:19)",
-    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 632, citation vérifiée, renvoi à 1 P 3, 18-19)",
-    "https://www.vatican.va/archive/FRA0013/__P1N.HTM (titre de l’article 5 du Credo)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 632-637)",
+    "https://www.vatican.va/archive/FRA0013/__P1N.HTM (CEC 631, titre de l’article 5)",
+    "https://biblehub.com/greek/2784.htm (kēryssō)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",
@@ -499,12 +505,14 @@
   {
    "livre": "1-pierre",
    "ref": "4:8",
-   "texte": "“Ardent” traduit le grec *ektenēs*, « tendu », comme un bras étendu de toutes ses forces : un amour qui ne se relâche pas. Pierre le place “avant tout” juste après avoir écrit que “la fin de toutes choses est proche” (1 Pierre 4:7). Il en donne la raison : “l’amour couvre une multitude de péchés”. Jésus le disait de la pécheresse : “ses péchés, ses nombreux péchés, sont remis, parce qu’elle a montré beaucoup d’amour” (Luc 7:47).",
+   "texte": "“Ardent” traduit le grec *ektenēs*, « tendu » : un amour qui ne se relâche pas. Pierre le demande “avant tout”, et il en donne la raison : “l’amour couvre une multitude de péchés”. Jésus le disait de la pécheresse : “ses péchés, ses nombreux péchés, sont remis, parce qu’elle a montré beaucoup d’amour” (Luc 7:47). À côté du baptême, le Catéchisme compte « la pratique de la charité » parmi les moyens d’obtenir le pardon des péchés, et il cite ce verset (n° 1434).",
    "origine": "retablie",
    "sources": [
-    "https://biblehub.com/greek/1618.htm (ektenēs, « tendu », seule occurrence)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://biblehub.com/greek/1618.htm (ektenēs)",
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM (CEC 1434)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-pierre",

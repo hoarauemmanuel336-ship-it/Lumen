@@ -360,12 +360,13 @@
   {
    "livre": "1-jean",
    "ref": "2:8",
-   "texte": "Le commandement de l’amour est “ancien” : les lecteurs l’ont reçu “dès le commencement” (1 Jean 2:7). Jean le dit pourtant nouveau, “car les ténèbres passent et déjà brille la vraie lumière”. Pour saint Augustin, c’est le même commandement, ancien parce qu’on l’a déjà entendu, nouveau parce que les ténèbres appartiennent au vieil homme et la lumière à l’homme nouveau (Commentaire de la première lettre de Jean, I, 10). Le baptisé a “revêtu l’homme nouveau” (Colossiens 3:10) : en lui, le commandement ancien devient neuf.",
+   "texte": "Le commandement de l’amour est “ancien” : les lecteurs l’ont reçu “dès le commencement” (1 Jean 2:7). Jean le dit pourtant nouveau, “car les ténèbres passent et déjà brille la vraie lumière”. Pour saint Augustin, c’est le même commandement, ancien parce que déjà entendu, nouveau parce que les ténèbres appartiennent au vieil homme, celui du péché, et la lumière à l’homme nouveau (Commentaire de la première lettre de Jean, I, 10). Le chrétien a “revêtu l’homme nouveau” (Colossiens 3:10) : en lui, le commandement ancien devient neuf.",
    "origine": "retablie",
    "sources": [
-    "https://www.newadvent.org/fathers/170201.htm",
-    "Bible Chérubin du site (1 Jean 2:7-8, Colossiens 3:10), citations vérifiées par script"
-   ]
+    "https://www.newadvent.org/fathers/170201.htm (homélie I, 10)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-jean",
@@ -570,12 +571,13 @@
   {
    "livre": "1-jean",
    "ref": "4:1",
-   "texte": "“Ne croyez pas tout esprit” : toute parole qui se dit inspirée ne vient pas de Dieu. Jean donne le critère au verset suivant : confesser “Jésus Christ venu dans la chair” (1 Jean 4:2). Saint Augustin remarque que des hérétiques le confessent aussi de bouche, et il demande de regarder les œuvres : le Christ est venu dans la chair pour mourir par charité, et celui qui n’a pas la charité nie qu’il soit venu dans la chair (Commentaire de la première lettre de Jean, VI, 13).",
+   "texte": "Jean demande d’éprouver toute parole qui se dit inspirée, et il donne aussitôt le critère : confesser “Jésus Christ venu dans la chair” (1 Jean 4:2). Saint Augustin note que des hérétiques le confessent aussi de bouche ; il faut donc regarder les œuvres. Le Christ est venu dans la chair pour mourir par charité, et celui qui n’a pas la charité nie par ses actes qu’il soit venu (Commentaire de la première lettre de Jean, VI, 13). La vraie foi au Christ se reconnaît à l’amour.",
    "origine": "retablie",
    "sources": [
-    "https://www.newadvent.org/fathers/170206.htm",
-    "Bible Chérubin du site (1 Jean 4:1-2), citations vérifiées par script"
-   ]
+    "https://www.newadvent.org/fathers/170206.htm (homélie VI, 12-13)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-jean",

@@ -1,0 +1,127 @@
+{
+ "notes": [
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "1:15",
+   "action": "garder",
+   "texte": "“Conduite” traduit le grec *anastrophē*, la manière de vivre tout entière ; Pierre emploie ce mot six fois dans sa lettre. La sainteté touche donc toute l’existence, puisqu’elle répond au “Saint qui vous a appelés”. Le pape François le redit : « Nous sommes tous appelés à être des saints en vivant avec amour et en offrant un témoignage personnel dans nos occupations quotidiennes, là où chacun se trouve » (Gaudete et exsultate, n° 14).",
+   "verdict": "corrigee",
+   "remarque": "Faits revérifiés : anastrophē, 13 emplois dans le Nouveau Testament dont 6 dans 1 Pierre (1:15, 1:18, 2:12, 3:1, 3:2, 3:16) ; Gaudete et exsultate n° 14 cité mot pour mot. Idée propre au verset (la sainteté de toute la conduite, appel universel à la sainteté) gardée ; liaison « donc… parce que » clarifiée. Doublon avec Lévitique 19:2 et Genèse 17:1 (n° 2013) laissé à traiter du côté de l’autre note, comme demandé ; cette note n’emploie pas le n° 2013. Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://biblehub.com/greek/391.htm",
+    "https://www.vatican.va/content/francesco/fr/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html (n° 14)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "2:5",
+   "action": "garder",
+   "texte": "Pierre donne aux baptisés un “sacerdoce saint” et dit ce qu’ils offrent : “des sacrifices spirituels”, leur vie elle-même, qui ne sont “agréables à Dieu” que “par Jésus Christ”, unis à son offrande. La messe le dit à la fin de la préparation des dons, quand le prêtre invite l’assemblée : « Priez, frères et sœurs : que mon sacrifice, qui est aussi le vôtre, soit agréable à Dieu le Père tout-puissant. » Le sacrifice du Christ, présenté par le prêtre, emporte avec lui l’offrande des fidèles.",
+   "verdict": "bonne",
+   "remarque": "Formule du Missel vérifiée mot pour mot sur le Missel romain (Mame, éditeur liturgique officiel), au lieu de la source Aleteia : « Priez, frères et sœurs : que mon sacrifice, qui est aussi le vôtre, soit agréable à Dieu le Père tout-puissant. » (point final rétabli dans la citation). Idée propre : les sacrifices spirituels des baptisés agréés par Jésus Christ, unis à son sacrifice à la messe ; distincte de 1 Pierre 2:9 (triple fonction) et de Romains 12:1 (Lumen gentium 34). Retouche humaniser : « porte » → « emporte ». Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://www.mameeditions.com/media/wysiwyg/Missel_Romain_A5_OK.pdf (ordinaire de la messe, invitation « Priez, frères et sœurs »)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "2:9",
+   "action": "garder",
+   "texte": "“Un sacerdoce royal” : Pierre donne à tous les baptisés la dignité du prêtre et celle du roi, et il y joint une mission de prophète, “que vous proclamiez les hauts faits” de Dieu. Le Catéchisme cite ce verset quand il enseigne : « Par le Baptême ils participent au sacerdoce du Christ, à sa mission prophétique et royale » (n° 1268). Le Christ a été oint « Prêtre, Prophète et Roi » (n° 783), et chaque baptisé a part à ces trois fonctions.",
+   "verdict": "corrigee",
+   "remarque": "L’ancienne note juxtaposait deux idées (saint Léon : la croix fait des rois, l’onction des prêtres ; puis la mission de proclamer, en chute). Réécrite sur une seule idée que le verset porte en entier et que le Catéchisme lui rattache : la participation des baptisés aux trois fonctions du Christ, prêtre, prophète et roi. Catéchisme n° 1268 (qui cite 1 P 2, 9) et n° 783 vérifiés mot pour mot sur vatican.va. Angle distinct des notes d’Exode 19:6 et Isaïe 61:6 (n° 1546-1547, sacerdoce commun et ministériel) et de Daniel 7:18 (n° 786). Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (CEC 1268)",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 783)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "2:24",
+   "action": "garder",
+   "texte": "“Sur le bois” : le grec *xylon* veut dire à la fois « bois » et « arbre ». La liturgie y entend l’arbre du paradis : la préface de la Croix glorieuse rend grâce à Dieu d’avoir attaché le salut à la croix, « pour que la vie surgisse à nouveau là où la mort avait pris naissance, et que l’Ennemi, victorieux sur le bois, fût à son tour vaincu sur le bois ». Pierre donne le fruit de ce nouvel arbre : “morts à nos péchés, nous vivions pour la justice”.",
+   "verdict": "corrigee",
+   "remarque": "L’ancienne note portait deux idées (le bois de la croix d’après la préface ; *apoginomai*, « s’éloigner », traduction approximative : Thayer donne « être éloigné de », « mourir »). Recentrée sur une idée : “sur le bois”, *xylon*, bois et arbre ; la croix répond à l’arbre du paradis, et Pierre en donne le fruit. *xylon* vérifié sur biblehub (bois, arbre ; Septante pour l’hébreu ʿēṣ, Genèse 2:9). Préface de la Croix glorieuse vérifiée mot pour mot (deux propositions consécutives). *apoginomai* retiré. Angle distinct de Deutéronome 21:23 et Galates 3:13 (la malédiction du pendu) et d’Isaïe 53:5. Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://biblehub.com/greek/3586.htm (xylon)",
+    "https://liturgie.catholique.fr/wp-content/uploads/sites/11/2023/09/Fete-de-la-Croix-Glorieuse-14-septembre.pdf (préface)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "3:18",
+   "action": "garder",
+   "texte": "“Le juste pour les injustes” : l’innocent meurt pour les coupables, et ce sacrifice offert “une seule fois” vaut pour toujours. Pierre en dit le but : “afin de vous conduire à Dieu”. Le verbe grec *prosagō*, « amener auprès de », est celui que la traduction grecque de l’Ancien Testament emploie pour présenter une offrande à l’autel ou pour faire approcher les prêtres, comme Aaron et ses fils (Exode 28:1). Par sa mort, le Christ fait entrer les pécheurs eux-mêmes dans la présence de Dieu.",
+   "verdict": "corrigee",
+   "remarque": "*prosagō* vérifié sur biblehub (Septante : présentation des offrandes, Lévitique 1:5 et 3:3 ; faire approcher les prêtres, Exode 28:1). Exode 28:1 vérifié dans la Chérubin (« fais approcher de toi […] Aaron ton frère et ses fils »). Retouches : « cette mort suffit une seule fois » (tournure gauche) → « ce sacrifice offert une seule fois vaut pour toujours » ; « place » retiré ; chute « introduit… devant Dieu » → « fait entrer… dans la présence de Dieu ». Idée unique : le Christ conduit à Dieu les pécheurs, comme on présentait l’offrande et les prêtres. Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://biblehub.com/greek/4317.htm (prosagō, Septante)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "3:19",
+   "action": "garder",
+   "texte": "“Proclamer” traduit le grec *kēryssō*, le verbe du héraut, celui de la prédication de l’Évangile. Le Catéchisme lit ici ce que confesse le Symbole des Apôtres : Jésus « est descendu aux enfers », c’est-à-dire au séjour des morts. Mort comme tous les hommes, il les a rejoints par son âme, et il « y est descendu en Sauveur, proclamant la bonne nouvelle aux esprits qui y étaient détenus » (n° 632). Il n’allait pas délivrer les damnés, mais « libérer les justes qui l’avaient précédé » (n° 633).",
+   "verdict": "corrigee",
+   "remarque": "Doctrine alignée sur le Catéchisme n° 631-637, lu sur vatican.va : n° 632 (« Jésus a connu la mort comme tous les hommes et les a rejoints par son âme au séjour des morts », « y est descendu en Sauveur, proclamant la bonne nouvelle aux esprits qui y étaient détenus », renvoi à 1 P 3, 18-19), n° 633 (enfers = séjour des morts ; « Jésus n’est pas descendu aux enfers pour y délivrer les damnés ni pour détruire l’enfer de la damnation mais pour libérer les justes qui l’avaient précédé »), n° 637 (le Christ mort, dans son âme unie à sa personne divine). Ajouts : « par son âme » (n° 632, 637) au lieu de « mort dans sa chair », « enfers » expliqué au novice, et la précision du n° 633, qui écarte la lecture d’une seconde chance offerte aux damnés (le verset 20 parle de « ceux qui jadis avaient refusé de croire »). Titre de l’article 5 (« est descendu aux enfers ») vérifié. *kēryssō* : biblehub, « to herald (as a public crier) ». Distincte de 1 Pierre 4:6 (n° 634). Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 632-637)",
+    "https://www.vatican.va/archive/FRA0013/__P1N.HTM (CEC 631, titre de l’article 5)",
+    "https://biblehub.com/greek/2784.htm (kēryssō)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "4:8",
+   "action": "garder",
+   "texte": "“Ardent” traduit le grec *ektenēs*, « tendu » : un amour qui ne se relâche pas. Pierre le demande “avant tout”, et il en donne la raison : “l’amour couvre une multitude de péchés”. Jésus le disait de la pécheresse : “ses péchés, ses nombreux péchés, sont remis, parce qu’elle a montré beaucoup d’amour” (Luc 7:47). À côté du baptême, le Catéchisme compte « la pratique de la charité » parmi les moyens d’obtenir le pardon des péchés, et il cite ce verset (n° 1434).",
+   "verdict": "corrigee",
+   "remarque": "*ektenēs* vérifié sur biblehub (« tendu », de *ekteinō*, seul emploi 1 P 4:8) ; l’image ajoutée « comme un bras étendu de toutes ses forces » retirée. Le contexte « la fin de toutes choses est proche » retiré (hors de l’idée). La note finissait sur Luc 7:47 sans nommer le point de foi : ajout du Catéchisme n° 1434, qui cite ce verset et compte « la pratique de la charité » parmi les moyens d’obtenir le pardon des péchés, à côté de la purification du baptême (vérifié mot pour mot sur vatican.va). Luc 7:47 conforme à la Chérubin. Doublon avec Tobie 12:9, Proverbes 10:12, Siracide 3:30 et Daniel 4:24 laissé à traiter du côté de ces notes ; Jacques 5:20 cite un autre élément du n° 1434 (« le souci du salut du prochain »). Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://biblehub.com/greek/1618.htm (ektenēs)",
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM (CEC 1434)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  },
+  {
+   "unite": 51,
+   "livre": "1-jean",
+   "ref": "2:8",
+   "action": "garder",
+   "texte": "Le commandement de l’amour est “ancien” : les lecteurs l’ont reçu “dès le commencement” (1 Jean 2:7). Jean le dit pourtant nouveau, “car les ténèbres passent et déjà brille la vraie lumière”. Pour saint Augustin, c’est le même commandement, ancien parce que déjà entendu, nouveau parce que les ténèbres appartiennent au vieil homme, celui du péché, et la lumière à l’homme nouveau (Commentaire de la première lettre de Jean, I, 10). Le chrétien a “revêtu l’homme nouveau” (Colossiens 3:10) : en lui, le commandement ancien devient neuf.",
+   "verdict": "corrigee",
+   "remarque": "Saint Augustin, Commentaire de la première lettre de Jean, homélie I, 10, vérifié sur newadvent : « Not another, but the selfsame which he has called old, the same is also new » ; nouveau « because the darkness pertains to the old man, but the light to the new man ». Colossiens 3:10 et 1 Jean 2:7 conformes à la Chérubin. Retouches : « vieil homme » expliqué au novice (« celui du péché ») ; « le baptisé » → « le chrétien », Colossiens 3:10 ne parlant pas du baptême ; tournure allégée. Idée distincte de Jean 13:34 (n° 1823, la mesure du commandement nouveau). Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://www.newadvent.org/fathers/170201.htm (homélie I, 10)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  },
+  {
+   "unite": 51,
+   "livre": "1-jean",
+   "ref": "4:1",
+   "action": "garder",
+   "texte": "Jean demande d’éprouver toute parole qui se dit inspirée, et il donne aussitôt le critère : confesser “Jésus Christ venu dans la chair” (1 Jean 4:2). Saint Augustin note que des hérétiques le confessent aussi de bouche ; il faut donc regarder les œuvres. Le Christ est venu dans la chair pour mourir par charité, et celui qui n’a pas la charité nie par ses actes qu’il soit venu (Commentaire de la première lettre de Jean, VI, 13). La vraie foi au Christ se reconnaît à l’amour.",
+   "verdict": "corrigee",
+   "remarque": "Saint Augustin, homélie VI, 12-13, vérifié sur newadvent : les hérétiques confessent en paroles que Jésus Christ est venu dans la chair ; « sayest in words, deniest in deeds » ; le Christ est venu dans la chair pour mourir pour nous, et qui n’a pas la charité le nie. L’ouverture redisait le verset (“Ne croyez pas tout esprit”) : elle entre maintenant dans l’idée. Ajout d’une dernière phrase qui nomme le point de foi (la vraie foi au Christ se reconnaît à l’amour). 1 Jean 4:2 conforme à la Chérubin. N’emploie ni *dokimazete* ni le n° 801 (1 Thessaloniciens 5:21) ni le n° 463 (1 Jean 4:2). Passée par humaniser (mode intégré).",
+   "sources": [
+    "https://www.newadvent.org/fathers/170206.htm (homélie VI, 12-13)",
+    "Bible Chérubin du site (contenu/bible.json), citations contrôlées par /home/claude/outils/controle.py (0 alerte)"
+   ]
+  }
+ ]
+}
