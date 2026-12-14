@@ -3,16 +3,6 @@
  "notes": [
   {
    "livre": "nombres",
-   "ref": "3:4",
-   "texte": "Le “feu profane”, en hébreu *esh zarah*, « feu étranger », est un feu que Dieu “ne leur avait pas commandé” (Lévitique 10:1) : Nadab et Abihou ont inventé leur propre façon d’adorer. Or le culte vient de Dieu, et l’Église en garde la règle pour les sacrements : « aucun rite sacramentel ne peut être modifié ou manipulé au gré du ministre ou de la communauté » (Catéchisme, n° 1125). Le prêtre qui célèbre sert une liturgie qu’il a reçue de l’Église.",
-   "origine": "relue",
-   "sources": [
-    "https://biblehub.com/interlinear/numbers/3-4.htm",
-    "https://www.vatican.va/archive/FRA0013/__P2X.HTM"
-   ]
-  },
-  {
-   "livre": "nombres",
    "ref": "3:13",
    "texte": "Dieu fonde son droit sur les premiers-nés dans la nuit de la Pâque : il a frappé ceux de l’Égypte et gardé ceux d’Israël, qui sont désormais “à moi”. Marie et Joseph obéissent à cette loi quand ils présentent Jésus au Temple : “Tout garçon, premier fruit du sein maternel, sera consacré au Seigneur” (Luc 2:23). Le Catéchisme voit dans cette présentation le Christ montré « comme le Premier-Né appartenant au Seigneur » (n° 529). Jésus est le premier-né qui appartient tout entier au Père.",
    "origine": "relue",
@@ -158,7 +148,8 @@
    "sources": [
     "https://biblehub.com/hebrews/3-5.htm",
     "contenu/bible.json : Nombres 12:7, Hébreux 3:5-6 (Chérubin)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "nombres",
@@ -442,12 +433,14 @@
   {
    "livre": "nombres",
    "ref": "28:26",
-   "texte": "La fête des Semaines tombe sept semaines après la Pâque, au temps de la moisson. Le grec l’appelle Pentecôte, *pentēkostē*, le « cinquantième » jour, et c’est ce jour-là que l’Esprit Saint descend sur les apôtres (Actes 2:1-4). Le Catéchisme l’écrit : « Le jour de la Pentecôte (au terme des sept semaines Pascales), la Pâque du Christ s’accomplit » dans l’effusion de l’Esprit (n° 731). La fête des prémices voit naître les premiers fruits de l’Église : “environ trois mille personnes furent adjointes à la communauté” (Actes 2:41).",
+   "texte": "La fête des Semaines est aussi “le jour des prémices” : Israël y offrait à Dieu les céréales de la moisson nouvelle. C’est en cette fête que l’Esprit Saint fut donné aux disciples (Actes 2:1), et ce jour-là “environ trois mille personnes furent adjointes à la communauté” (Actes 2:41) : ce sont les premiers fruits de la moisson de l’Église. C’est alors, dit le Catéchisme, que « l’Église se manifesta publiquement devant la multitude » et que commença la diffusion de l’Évangile (n° 767).",
    "origine": "relue",
    "sources": [
-    "https://biblehub.com/greek/4005.htm",
-    "https://www.vatican.va/archive/FRA0013/__P1Y.HTM"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 767, citation vérifiée mot pour mot)",
+    "Bible Chérubin du site (/home/claude/bible-site/cherubin/04-nombres.txt et 51-actes.txt) : Nombres 28:26, Actes 2:1, Actes 2:41"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "nombres",
@@ -493,7 +486,8 @@
     "https://azbyka.ru/otechnik/Amvrosij_Mediolanskij/o-begstve-ot-mira/",
     "https://catenabible.com/com/5838da65205c248f42e5299d",
     "contenu/bible.json : Nombres 35:25, Hébreux 2:15, Hébreux 2:17 (Chérubin)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "nombres",
@@ -635,6 +629,11 @@
    "livre": "nombres",
    "ref": "34:2",
    "raison": "Idée générale de la terre promise comme figure du Royaume, qui irait sous bien d’autres versets."
+  },
+  {
+   "livre": "nombres",
+   "ref": "3:4",
+   "raison": "Le verset rappelle la mort de Nadab et Abihou ; l’idée de leur « feu profane » (en hébreu esh zarah : le culte se reçoit de Dieu et ne s’invente pas) est portée par la note de Lévitique 10:1, verset d’où vient le récit, que cette note citait."
   }
  ],
  "journal": "Humaniser appliqué, une par une, aux 55 notes gardées de l’unité (Nombres 5:12, validée dans fixes.json, laissée mot pour mot). La plupart, déjà sobres après relecture, restent telles quelles. Retouches de forme : Nombres 3:4 (deux premières phrases fondues), 3:13 (conclusion simplifiée), 5:7 (phrase qui redisait l’aveu et la réparation retirée, « rend ce qu’il a pris » ramené au verset : « restitue le montant de son tort »), 9:12 (le doublon « voit… voit » retiré, l’idée de l’Agneau de la nouvelle Pâque nommée), 9:17, 10:35 (la dernière phrase rattachée à la liturgie byzantine qu’elle commente), 15:38 (formule abstraite remplacée par l’idée dite simplement). Longueurs ramenées sous 85 mots : 7:89 (88 → 84), 19:9 (86 → 79), 21:9 (86 → 80), 28:26 (86 → 83). Faits, citations et références inchangés.\nNotes écrites par le relecteur, relues en entier et vérifiées : Nombres 12:7 (ajout, origine « nouvelle ») : la reprise de ce verset par Hébreux 3:5-6 est confirmée (biblehub, commentaires d’Ellicott et du Pulpit, renvois croisés), citations de la Chérubin exactes ; idée distincte de 12:8 ; la dernière phrase, qui redisait la citation, est réécrite. Nombres 35:25 (suppression annulée, origine « rétablie ») : la lecture d’Ambroise est confirmée à la source (De fuga saeculi, § 13 : « qui est ce grand prêtre, sinon le Fils de Dieu, le Verbe de Dieu », traduction russe d’azbyka.ru ; la page de Catena Bible sur ce verset ne porte que l’identification au Christ).\nPoint particulier (Nombres 35:25 et Josué 20:6, unité 6) : Josué 20:6 porte maintenant le retour de l’homicide à son héritage (Hébreux 9:11 et 9:15). Nombres 35:25 garde l’angle de la délivrance, en partant du verset lui-même (« la communauté délivrera l’auteur de l’homicide ») : la communauté le soustrait au vengeur, mais seule la mort du grand prêtre le rend libre ; Ambroise y voit le Fils de Dieu, et Hébreux 2:15 et 2:17 disent la mort du Christ grand prêtre qui délivre de l’esclavage de la peur de la mort. Rien sur le retour, la terre ou l’héritage, ni sur Hébreux 9 ; « a pris notre chair » retiré pour tenir sous 85 mots (91 → 81).\nVersets sans note parcourus un à un dans Lévitique 27 et Nombres 1 à 36 : aucune note nouvelle. Les points forts restés sans note sont déjà portés ailleurs : l’« Amen » de Nombres 5:22 (Deutéronome 27:15, Néhémie 8:6, 2 Corinthiens 1:20), la bénédiction de 6:25-26 (Nombres 6:24, Psaumes 67:3), l’Esprit sur les anciens en 11:25-26 (11:17 et 11:29), « le bras du Seigneur serait-il trop court » en 11:23 (Genèse 18:14, Luc 1:37, Zacharie 8:6, Isaïe 59:2), les prémices de la pâte en 15:20 (Romains 11:29 pour la fidélité de Dieu envers Israël ; Lévitique 23:11, Proverbes 3:9, Néhémie 10:36 pour les prémices), « le Seigneur fera connaître qui est à lui » en 16:5 (2 Timothée 2:19), le « Dieu des esprits de tout être de chair » en 16:22 et 27:16 (création de l’âme : Genèse 2:7, Zacharie 12:1 ; responsabilité personnelle : Nombres 26:11), le sacerdoce donné comme un don en 18:7 (Nombres 16:3, Hébreux 5:4), l’impureté du contact d’un mort en 19:11-13 (Jésus qui touche et purifie : Lévitique 13:46, 15:25, Marc 1:41, Luc 7:14), les serpents et 1 Corinthiens 10:9 en 21:5-6 (tenter Dieu : Exode 17:7, Deutéronome 6:16 ; le Christ présent au désert : Nombres 20:11, 1 Corinthiens 10:4), l’ânesse de Balaam en 22:28 et la fin de Balaam en 23:10 (Nombres 31:8, 2 Pierre 2:15), l’alliance de paix de Pinhas en 25:12-13 (Siracide 45:23), « je demeure au milieu des fils d’Israël » en 35:34 (Lévitique 26:12). Les suppressions renvoyant à d’autres notes gardent leur raison telle quelle.\nVérification par script (controle.py) : références présentes dans les deux Bibles, citations de la Chérubin mot pour mot, espaces insécables, apostrophes courbes, aucun tiret, longueurs de 64 à 85 mots. Les sept alertes « citation sans référence » restantes sont vérifiées à la main : la citation est suivie de la référence d’une citation voisine qui la couvre (Hébreux 3:5 en 12:7, 2 Samuel 12:13 en 14:20, 1 Corinthiens 9:13 en 18:21, Hébreux 13:12 en 19:9, Hébreux 7:24 en 20:28, Luc 9:31 en 27:13, 1 Corinthiens 13:2 en 31:8), toutes conformes à la Chérubin."

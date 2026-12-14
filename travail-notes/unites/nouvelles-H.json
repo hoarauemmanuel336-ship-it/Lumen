@@ -1,0 +1,17 @@
+{
+ "notes": [
+  {
+   "unite": 4,
+   "livre": "nombres",
+   "ref": "28:26",
+   "action": "garder",
+   "texte": "La fête des Semaines est aussi “le jour des prémices” : Israël y offrait à Dieu les céréales de la moisson nouvelle. C’est en cette fête que l’Esprit Saint fut donné aux disciples (Actes 2:1), et ce jour-là “environ trois mille personnes furent adjointes à la communauté” (Actes 2:41) : ce sont les premiers fruits de la moisson de l’Église. C’est alors, dit le Catéchisme, que « l’Église se manifesta publiquement devant la multitude » et que commença la diffusion de l’Évangile (n° 767).",
+   "verdict": "corrigee",
+   "remarque": "Angle propre vérifié : la note d'Actes 2:1 porte les cinquante jours et la Pâque accomplie (CEC 731) ; celle-ci porte les prémices de la moisson devenues les premiers fruits de l'Église (Actes 2:41, CEC 767). Aucune autre note ne cite CEC 767 ni Actes 2:41 (final, relu, ecrit). Citations vérifiées : Nombres 28:26 et Actes 2:41 dans la Chérubin du site, CEC 767 mot pour mot sur vatican.va. Corrigé : « aux apôtres » devient « aux disciples » (Actes 2:1-4 : tous ceux qui étaient réunis reçoivent l'Esprit) ; « le grain » devient « les céréales », mot du verset ; « la première moisson de l'Église » reformulé en « les premiers fruits de la moisson de l'Église », pour rester sur l'image des prémices. Humaniser appliqué.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 767, citation vérifiée mot pour mot)",
+    "Bible Chérubin du site (/home/claude/bible-site/cherubin/04-nombres.txt et 51-actes.txt) : Nombres 28:26, Actes 2:1, Actes 2:41"
+   ]
+  }
+ ]
+}

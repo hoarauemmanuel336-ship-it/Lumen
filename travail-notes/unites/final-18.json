@@ -194,7 +194,8 @@
     "https://www.vatican.va/content/pius-ix/it/documents/18541208-costituzione-apostolica-ineffabilis-deus.html",
     "Bible Chérubin du site (contenu/bible.json)",
     "https://catholic-resources.org/Lectionary/2002USL-Masses-Commons.htm (Commun de la Vierge Marie, n° 707 : Proverbes 8:22-31 parmi les lectures de l’Ancien Testament)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "proverbes",
@@ -542,17 +543,6 @@
   },
   {
    "livre": "proverbes",
-   "ref": "23:11",
-   "texte": "“Rédempteur” traduit l’hébreu *go’el*, le plus proche parent, chargé de racheter la terre ou la liberté d’un membre de sa famille et de défendre ses droits. L’orphelin n’a plus personne pour ce rôle, et Dieu le prend lui-même. Job emploie le même mot : “je sais, moi, que mon Rédempteur est vivant” (Job 19:25). Les chrétiens reconnaissent ce Rédempteur dans le Christ, qui “n’a pas honte de les appeler frères” (Hébreux 2:11) et les rachète.",
-   "origine": "relue",
-   "sources": [
-    "https://biblehub.com/interlinear/proverbs/23-11.htm",
-    "https://biblehub.com/hebrew/1350.htm",
-    "Bible Chérubin du site (contenu/bible.json)"
-   ]
-  },
-  {
-   "livre": "proverbes",
    "ref": "23:22",
    "texte": "Le quatrième commandement vaut à tout âge, et il pèse davantage quand les parents vieillissent. Le Siracide le dit : “Mon fils, viens en aide à ton père dans sa vieillesse” (Siracide 3:12). Le Catéchisme demande aux enfants devenus adultes d’aider leurs parents, matériellement et moralement, dans la vieillesse, la maladie ou la détresse (n° 2218).",
    "origine": "relue",
@@ -783,6 +773,11 @@
    "livre": "proverbes",
    "ref": "20:22",
    "raison": "L’idée est portée par Proverbes 25:21, que Paul cite dans le même passage de Romains 12 ; les deux notes se répétaient."
+  },
+  {
+   "livre": "proverbes",
+   "ref": "23:11",
+   "raison": "L’idée propre du verset (Dieu prend lui-même la cause de l’orphelin, qui n’a plus personne pour le défendre) est portée par la note de Proverbes 22:22, qui cite Proverbes 22:23 et le Catéchisme n° 1867 ; le go’el, appliqué au Christ, est la note de Lévitique 25:25."
   }
  ],
  "journal": "Dernier passage de l’unité 18 (Proverbes 1 à 30), fait depuis relu-18.json : 73 notes finales (72 relues, 1 rétablie) et 11 suppressions, dont les raisons sont gardées telles quelles. Aucune note de l’unité ne figure dans fixes.json. Humaniser (mode intégré) appliqué une à une aux 73 notes. La plupart, déjà sobres après relecture, restent inchangées. Retouches de forme, sans fait, citation ni référence ajouté ou retiré : 1:7 (« le point de départ et le fondement » ramené à une seule idée : la crainte vient d’abord et la connaissance de Dieu repose sur elle) ; 1:20 (la chute « Le Christ vient lui-même appeler les hommes » remplacée par l’idée dite d’entrée : l’Église reconnaît le Christ dans la voix de la Sagesse ; la note finit sur l’antienne « Ô Sagesse ») ; 1:24 (le sujet du verset est la Sagesse, plus « Dieu » ; la répétition « Dieu appelle » / « Dieu appelle sans contraindre » allégée) ; 5:18 (chute « La fidélité garde cette joie » retirée, la note finit sur Gaudium et spes 49) ; 16:4 (dernière phrase, obscure, reformulée au plus près du n° 1037 : se détourner volontairement de Dieu et persister jusqu’à la fin) ; 16:32 (fin qui reprenait mot pour mot celle de 15:1 réécrite : la maîtrise de soi est d’abord un don de l’Esprit, que le chrétien fait grandir). Note rétablie par le relecteur, relue en entier : 8:23. Vérifié à la source : Proverbes 8:22-31 figure parmi les lectures de l’Ancien Testament du Commun de la Vierge Marie (Lectionnaire, n° 707) ; Ineffabilis Deus (argument liturgique) dit que l’Église applique à l’origine de la Vierge les paroles de l’Écriture sur l’origine éternelle de la Sagesse, parce que Dieu a établi « par un seul et même décret » l’origine de Marie et l’Incarnation de la Sagesse. Correction : la note disait que Dieu avait fixé « l’une et l’autre » (l’origine de Marie et l’origine éternelle de la Sagesse) ; la bulle parle de l’Incarnation de la Sagesse, ce que la note dit maintenant. La note 24:12 était un ajout de l’auteur des notes, déjà relu et jugé bon : elle reste « relue ». Versets sans note : Proverbes 1 à 30 parcourus verset par verset (le chapitre 31 relève de l’unité 19). Candidats examinés et écartés parce qu’une autre note porte déjà l’idée : 3:3 et 7:3 (la « table du cœur », Loi écrite dans le cœur : portée par Jérémie 31:33, 2 Corinthiens 3:3, Hébreux 8:10) ; 30:5 (la parole de Dieu éprouvée au feu : Psaumes 12:7 la porte et cite ce verset) ; 1:23 (l’Esprit répandu : Joël et Actes) ; 3:19 et 8:35 (création et vie par la Sagesse : 8:30, 3:18) ; 15:8, 15:29 et 28:9 (prière et justice : 21:3) ; 16:2, 21:2 et 15:3 (Dieu pèse les cœurs : 24:12) ; 17:5 et 22:2 (le pauvre et son Créateur : 14:31) ; 19:21 et 20:24 (16:9) ; 15:33, 18:12 et 29:23 (3:34, 25:7) ; 24:17 et 24:29 (25:21) ; 30:12 (20:9) ; 28:14 (l’endurcissement, porté par Hébreux et l’Exode). Aucune note ajoutée : l’unité est bien couverte. Contrôle par script (controle.py) : deux alertes « citation sans référence » vérifiées à la main et justes : 2:4 “un trésor caché dans un champ” est dans Matthieu 13:44, cité juste après ; 16:32 “la maîtrise de soi” est dans Galates 5:23, couvert par la référence (Galates 5:22-23)."

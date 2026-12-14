@@ -714,7 +714,8 @@
     "https://www.blueletterbible.org/lxx/gen/2/7/",
     "https://www.vatican.va/archive/FRA0013/__P1X.HTM (n° 730)",
     "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jean",

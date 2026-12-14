@@ -477,11 +477,13 @@
   {
    "livre": "josue",
    "ref": "20:6",
-   "texte": "Le grand prêtre mort, l’homicide quitte son refuge et peut “retourner dans sa ville et sa maison”, sur la terre de son héritage. La lettre aux Hébreux appelle le Christ “grand prêtre des biens déjà advenus” (Hébreux 9:11), et elle dit ce que sa mort procure : elle est intervenue “afin que ceux qui sont appelés reçoivent l’héritage éternel promis” (Hébreux 9:15). En mourant, le Christ rouvre au pécheur l’accès à la maison du Père.",
+   "texte": "Le grand prêtre mort, l’homicide quitte son refuge et peut “retourner dans sa ville et sa maison”, sur la part de terre que sa tribu avait reçue en héritage. La lettre aux Hébreux appelle le Christ “grand prêtre des biens déjà advenus” (Hébreux 9:11) et dit ce que procure sa mort : elle est intervenue “afin que ceux qui sont appelés reçoivent l’héritage éternel promis” (Hébreux 9:15). Par la mort du Christ, le pécheur rentre dans l’héritage que Dieu lui destinait, la vie éternelle.",
    "origine": "retablie",
    "sources": [
-    "contenu/bible.json : Josué 20:6, Hébreux 9:11, Hébreux 9:15 (Chérubin)"
-   ]
+    "contenu/bible.json : Josué 20:6, Hébreux 9:11, Hébreux 9:15 (Chérubin)",
+    "https://azbyka.ru/otechnik/Amvrosij_Mediolanskij/o-begstve-ot-mira/ (Ambroise rapproche Nombres 35:28 et Josué 20:6)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "josue",

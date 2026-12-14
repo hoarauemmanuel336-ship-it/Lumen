@@ -1,0 +1,233 @@
+{
+ "notes": [
+  {
+   "unite": 10,
+   "livre": "1-chroniques",
+   "ref": "29:23",
+   "action": "garder",
+   "texte": "Salomon “s’assit sur le trône du Seigneur” : les Chroniques donnent ce nom au trône de David, “le trône de la royauté du Seigneur” (1 Chroniques 28:5). Le roi d’Israël règne au nom de Dieu, le vrai roi de son peuple. Le Christ, fils de David, siège sur ce trône en Fils : “je me suis assis avec mon Père sur son trône” (Apocalypse 3:21). À la fin de l’Apocalypse, il n’y a plus qu’un trône, “le trône de Dieu et de l’Agneau” (Apocalypse 22:3).",
+   "verdict": "bonne",
+   "remarque": "Citations vérifiées dans la Chérubin (1 Chroniques 28:5, Apocalypse 3:21, 22:3). Idée propre (le trône du Seigneur, où le Christ siège en Fils) ; Jérémie 3:16 parle de Jérusalem trône du Seigneur, autre idée. Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "unite": 37,
+   "livre": "jean",
+   "ref": "20:22",
+   "action": "garder",
+   "texte": "Le verbe grec *emphysaō*, « souffler sur », ne se lit qu’ici dans le Nouveau Testament. La traduction grecque de l’Ancien Testament, dite des Septante, l’employait quand Dieu “insuffla” à l’homme “un souffle de vie” (Genèse 2:7). Le Ressuscité refait le geste du Créateur : il donne l’Esprit Saint, et ses disciples sont recréés. Le Catéchisme relie ce don à sa Pâque : vainqueur de la mort, Jésus « donne aussitôt l’Esprit Saint en “soufflant” sur ses disciples » (n° 730).",
+   "verdict": "bonne",
+   "remarque": "emphysaō, seule occurrence du Nouveau Testament, et lien avec Genèse 2:7 dans les Septante vérifiés (biblehub 1720) ; Catéchisme n° 730 vérifié sur vatican.va. Jean 7:39 renvoie à ce verset sans porter la même idée. Passée par humaniser.",
+   "sources": [
+    "https://biblehub.com/greek/1720.htm",
+    "https://www.blueletterbible.org/lxx/gen/2/7/",
+    "https://www.vatican.va/archive/FRA0013/__P1X.HTM (n° 730)",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "unite": 6,
+   "livre": "josue",
+   "ref": "20:6",
+   "action": "garder",
+   "texte": "Le grand prêtre mort, l’homicide quitte son refuge et peut “retourner dans sa ville et sa maison”, sur la part de terre que sa tribu avait reçue en héritage. La lettre aux Hébreux appelle le Christ “grand prêtre des biens déjà advenus” (Hébreux 9:11) et dit ce que procure sa mort : elle est intervenue “afin que ceux qui sont appelés reçoivent l’héritage éternel promis” (Hébreux 9:15). Par la mort du Christ, le pécheur rentre dans l’héritage que Dieu lui destinait, la vie éternelle.",
+   "verdict": "corrigee",
+   "remarque": "Angle propre gardé (retour à l’héritage, Hébreux 9:11 et 9:15), distinct de Nombres 35:25 (délivrance, Ambroise, Hébreux 2:15-17). « Terre de son héritage » n’était pas dans le verset : rendu comme explication ; la note finit sur la vie éternelle. Citations vérifiées dans la Chérubin.",
+   "sources": [
+    "contenu/bible.json : Josué 20:6, Hébreux 9:11, Hébreux 9:15 (Chérubin)",
+    "https://azbyka.ru/otechnik/Amvrosij_Mediolanskij/o-begstve-ot-mira/ (Ambroise rapproche Nombres 35:28 et Josué 20:6)"
+   ]
+  },
+  {
+   "unite": 30,
+   "livre": "zacharie",
+   "ref": "11:13",
+   "action": "garder",
+   "texte": "C’est le Seigneur qui parle : “ce beau prix auquel ils m’ont estimé”. L’hébreu *yaqarti*, « j’ai été estimé », est à la première personne : en méprisant le berger qu’il a envoyé, le peuple a mis un prix sur Dieu lui-même. À la Passion, les grands prêtres achètent avec l’argent de Judas “le champ du Potier” (Matthieu 27:7), et Matthieu cite la prophétie sur “le prix de celui qui fut estimé” (Matthieu 27:9). Celui qu’on a livré pour trente pièces est le Seigneur en personne.",
+   "verdict": "corrigee",
+   "remarque": "L’ancienne fin (Catéchisme n° 599 « pas le fruit du hasard » et n° 601) était déjà portée par Actes 2:23, Luc 24:26, Marc 8:31, Matthieu 16:21, 1 Corinthiens 15:3 et Actes 17:3 ; le prix d’un esclave est sous Zacharie 11:12. Nouvel angle propre au verset : c’est le Seigneur qui dit « ils m’ont estimé » (hébreu yaqarti, 1re personne, vérifié sur biblehub), donc Jésus vendu est le Seigneur. Citations vérifiées dans la Chérubin.",
+   "sources": [
+    "https://biblehub.com/interlinear/zechariah/11-13.htm (yā·qar·tî, « I was valued », dans la parole du Seigneur)",
+    "contenu/bible.json : Zacharie 11:13, Matthieu 27:5-9 (Chérubin)"
+   ]
+  },
+  {
+   "unite": 2,
+   "livre": "exode",
+   "ref": "3:6",
+   "action": "garder",
+   "texte": "Dieu se fait connaître par les hommes qu’il a appelés : il est le Dieu d’Abraham, d’Isaac et de Jacob, « Celui qui avait appelé et guidé les patriarches dans leurs pérégrinations » (Catéchisme, n° 205). Pierre reprend ces mots au Temple, après la Pentecôte : “Le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob, le Dieu de nos pères, a glorifié son serviteur Jésus” (Actes 3:13). Le Dieu du buisson ardent et le Père de Jésus sont un seul et même Dieu.",
+   "verdict": "corrigee",
+   "remarque": "L’ancienne note (Marc 12:27, Catéchisme n° 993, résurrection) répétait presque mot pour mot la note de Marc 12:27, qui porte mieux cette idée. Nouvel angle : le Dieu des pères est le Père qui glorifie Jésus, un seul Dieu d’une Alliance à l’autre (Actes 3:13, sans autre note). Catéchisme n° 205 vérifié sur vatican.va (« Dieu est le Dieu des pères, Celui qui avait appelé et guidé les patriarches dans leurs pérégrinations »). La fidélité aux promesses reste sous Exode 2:24, le voile de Moïse sous Exode 3:5.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (Catéchisme, n° 205)",
+    "contenu/bible.json : Exode 3:6, Actes 3:13 (Chérubin)"
+   ]
+  },
+  {
+   "unite": 7,
+   "livre": "ruth",
+   "ref": "2:4",
+   "action": "garder",
+   "texte": "Boaz salue ses moissonneurs : “Le Seigneur soit avec vous !” Le prêtre salue l’assemblée de la messe avec ces mots, que l’Église a pris dans l’Écriture, en particulier dans ce verset. En la saluant ainsi, il « lui signifie la présence du Seigneur », et la réponse du peuple manifeste « le mystère de l’Église rassemblée » (Présentation générale du Missel romain, n° 50). Jésus l’a promis : “là où deux ou trois sont réunis en mon nom, je suis là, au milieu d’eux” (Matthieu 18:20).",
+   "verdict": "bonne",
+   "remarque": "Origine de « Dominus vobiscum » (Ruth 2:4 et 2 Chroniques 15:2) vérifiée sur newadvent ; PGMR n° 50 vérifiée mot pour mot sur vatican.va ; Matthieu 18:20 vérifié. Aucune autre note ne porte cette idée. Passée par humaniser.",
+   "sources": [
+    "https://www.newadvent.org/cathen/05114a.htm (Catholic Encyclopedia, « Dominus vobiscum » : salutation empruntée à Ruth 2:4 et 2 Chroniques 15:2)",
+    "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_fr.html (PGMR n° 50, citations vérifiées)",
+    "Matthieu 18:20 (Chérubin)"
+   ]
+  },
+  {
+   "unite": 18,
+   "livre": "proverbes",
+   "ref": "8:23",
+   "action": "garder",
+   "texte": "La Sagesse a été établie “dès l’éternité”, avant toute créature, et l’Église lit pourtant ce passage aux messes de la Vierge Marie. Pie IX en donne la raison en 1854, dans la bulle qui proclame l’Immaculée Conception (Ineffabilis Deus) : la liturgie applique à Marie ces paroles sur l’origine éternelle de la Sagesse, parce que Dieu a fixé par un seul décret l’origine de Marie et l’Incarnation de la Sagesse. En voulant de toute éternité l’Incarnation de son Fils, il a voulu aussi sa Mère.",
+   "verdict": "bonne",
+   "remarque": "Ineffabilis Deus (argument liturgique, « by one and the same decree ») vérifié sur newadvent ; Proverbes 8:22-31 au commun de la Vierge Marie (n° 707) vérifié. Idée distincte de Proverbes 8:22 (Athanase) et 8:30. Passée par humaniser.",
+   "sources": [
+    "https://www.newadvent.org/library/docs_pi09id.htm (Ineffabilis Deus, « Liturgical argument »)",
+    "https://www.vatican.va/content/pius-ix/it/documents/18541208-costituzione-apostolica-ineffabilis-deus.html",
+    "Bible Chérubin du site (contenu/bible.json)",
+    "https://catholic-resources.org/Lectionary/2002USL-Masses-Commons.htm (Commun de la Vierge Marie, n° 707 : Proverbes 8:22-31 parmi les lectures de l’Ancien Testament)"
+   ]
+  },
+  {
+   "unite": 40,
+   "livre": "romains",
+   "ref": "8:16",
+   "action": "garder",
+   "texte": "“Atteste” traduit le grec *symmartyrei*, « témoigne avec » : l’Esprit Saint joint son témoignage à celui de notre esprit. Saint Thomas d’Aquin explique comment il le rend : par l’amour filial qu’il produit en nous, sans paroles extérieures qui frapperaient l’oreille (Commentaire sur l’épître aux Romains, n° 645). Le baptisé qui aime Dieu comme un fils aime son père porte en lui ce témoignage, car cet amour est l’œuvre de l’Esprit qui fait de lui un enfant de Dieu.",
+   "verdict": "corrigee",
+   "remarque": "Le concile de Trente et la réponse de Jeanne d’Arc (Catéchisme n° 2005) sont déjà sous 1 Corinthiens 4:4, et la même idée sous 1 Jean 5:13. Nouvel angle : comment l’Esprit témoigne, par l’amour filial (Thomas d’Aquin, Super Romanos, n° 645, vérifié sur catenabible : « through the effect of filial love he produces in us »). Mot grec vérifié sur biblehub (συμμαρτυρεῖ, « bear witness with »). L’adoption comme réalité reste sous 1 Jean 3:1 et Jean 1:12, le cri « Abba » sous Romains 8:15.",
+   "sources": [
+    "https://biblehub.com/greek/4828.htm",
+    "https://catenabible.com/com/574f80193c6effa740ddd737 (Thomas d’Aquin, Commentaire sur Romains, n° 645)",
+    "contenu/bible.json : Romains 8:16 (Chérubin)"
+   ]
+  },
+  {
+   "unite": 23,
+   "livre": "isaie",
+   "ref": "44:3",
+   "action": "garder",
+   "texte": "Les deux moitiés du verset se répondent : “mon Esprit” sur ta descendance, “ma bénédiction” sur tes rejetons. La bénédiction promise, c’est l’Esprit. Paul lit de la même façon la promesse faite à Abraham : le Christ a été crucifié “afin que, dans le Christ Jésus, la bénédiction d’Abraham parvienne aux nations, et que par la foi nous recevions l’Esprit promis” (Galates 3:14). La descendance de Jacob s’ouvre à tous les croyants, et le don que Dieu leur promet est l’Esprit Saint lui-même.",
+   "verdict": "corrigee",
+   "remarque": "L’ancienne note (Jean 7:37-39 et Catéchisme n° 694) redisait celles d’Isaïe 12:3, Zacharie 14:8, Lévitique 23:34, Jean 7:39, Jean 4:10 et Nombres 20:11 ; l’effusion féconde est sous Isaïe 32:15, la promesse « pour vos enfants » sous Actes 2:39. Nouvel angle propre au parallélisme du verset : la bénédiction est l’Esprit (Galates 3:14, vérifié dans la Chérubin ; Galates 3:13 traite du rachat).",
+   "sources": [
+    "contenu/bible.json : Isaïe 44:3, Galates 3:13-14 (Chérubin)"
+   ]
+  },
+  {
+   "unite": 3,
+   "livre": "levitique",
+   "ref": "13:2",
+   "action": "garder",
+   "texte": "Le prêtre examine la plaie et déclare le malade pur ou impur, sans le guérir. Saint Jean Chrysostome, au IVe siècle, part de cette loi pour dire la grandeur du sacerdoce chrétien : les prêtres juifs pouvaient seulement constater qu’un corps était délivré de la lèpre, tandis que les prêtres du Christ purifient l’âme de ses souillures (Sur le sacerdoce, III, 6). Le Christ ressuscité leur a donné ce pouvoir : “Ceux à qui vous remettrez les péchés, ils leur seront remis” (Jean 20:23).",
+   "verdict": "bonne",
+   "remarque": "Jean Chrysostome, Sur le sacerdoce, III, 6 vérifié sur newadvent (les prêtres juifs examinaient seulement ceux qui étaient délivrés de la lèpre ; les nôtres purifient l’âme). Distinct de Lévitique 14:2 (Dieu seul guérit) et de Jean 20:23. Passée par humaniser.",
+   "sources": [
+    "newadvent.org/fathers/19223.htm (Chrysostome, Sur le sacerdoce, III, 6)",
+    "newadvent.org/fathers/19223.htm (Jean Chrysostome, Sur le sacerdoce, III, 6 : prêtres juifs et lèpre du corps, prêtres chrétiens et souillure de l’âme), relu au dernier passage"
+   ]
+  },
+  {
+   "unite": 3,
+   "livre": "levitique",
+   "ref": "14:4",
+   "action": "garder",
+   "texte": "Le prêtre prend deux oiseaux : l’un est égorgé au-dessus d’une eau vive, l’autre, trempé dans son sang, est relâché vivant (Lévitique 14:5-7). Saint Cyrille d’Alexandrie, au Ve siècle, y voit le Christ : il meurt selon la chair et reste vivant comme Dieu, car la mort n’atteint pas la vie du Verbe, le Fils éternel (Lettre à Acace de Scythopolis). Il s’appuie sur Pierre : “mis à mort dans la chair, il a été rendu à la vie dans l’Esprit” (1 Pierre 3:18).",
+   "verdict": "bonne",
+   "remarque": "Cyrille d’Alexandrie, Lettre à Acace de Scythopolis, § 16-18 vérifiée (oiseau vivant : le Verbe, qui meurt comme homme et vit comme Dieu ; 1 Pierre 3:18 au § 17). Citations de la Chérubin vérifiées. Passée par humaniser.",
+   "sources": [
+    "azbyka.ru, Cyrille d’Alexandrie, Lettre à Acace de Scythopolis, 16-18",
+    "azbyka.ru/otechnik/Kirill_Aleksandrijskij/o-kozle-otpushenija-poslanie-episkopu-akakiyu-skifopolskomu (Cyrille d’Alexandrie, Lettre à Acace de Scythopolis, 16-18 : oiseau égorgé = la chair, oiseau vivant = le Verbe ; 1 Pierre 3:18 cité au § 17), relu au dernier passage"
+   ]
+  },
+  {
+   "unite": 3,
+   "livre": "levitique",
+   "ref": "24:8",
+   "action": "garder",
+   "texte": "Chaque sabbat, douze pains sont posés devant le Seigneur, de la part des fils d’Israël : “c’est une Alliance perpétuelle”. Saint Cyrille de Jérusalem, au IVe siècle, l’explique aux nouveaux baptisés : ces pains appartenaient à l’Ancienne Alliance et ont pris fin avec elle, tandis que la Nouvelle a le pain du ciel et la coupe du salut (Catéchèses mystagogiques, IV, 5). Ce pain du ciel, Jésus dit qu’il l’est lui-même : “Je suis le pain vivant, descendu du ciel” (Jean 6:51).",
+   "verdict": "bonne",
+   "remarque": "Cyrille de Jérusalem, Catéchèses mystagogiques, IV, 5 vérifiée sur newadvent (pains de proposition finis avec l’Ancienne Alliance ; pain du ciel et coupe du salut). Autres notes de Cyrille sur d’autres passages (IV, 8 ; V, 20). Passée par humaniser.",
+   "sources": [
+    "newadvent.org/fathers/310122.htm (Cyrille de Jérusalem, Catéchèse 22, 5)",
+    "newadvent.org/fathers/310122.htm (Cyrille de Jérusalem, Catéchèse 22 = mystagogique IV, 5 : pains de proposition finis avec l’Ancienne Alliance, pain du ciel et coupe du salut dans la Nouvelle), relu au dernier passage"
+   ]
+  },
+  {
+   "unite": 12,
+   "livre": "tobie",
+   "ref": "12:18",
+   "action": "garder",
+   "texte": "Raphaël ne garde pour lui aucune reconnaissance : “C’est lui que vous devez bénir”. Devant Jean tombé à ses pieds pour l’adorer, l’ange de l’Apocalypse répond de même : “Je suis un serviteur comme toi”, puis : “Adore Dieu !” (Apocalypse 22:9). L’Église honore les anges, fête saint Raphaël et invoque leur assistance (Catéchisme, n° 335), mais l’adoration revient à Dieu seul.",
+   "verdict": "bonne",
+   "remarque": "Catéchisme n° 335 vérifié sur vatican.va (« elle invoque leur assistance », mémoire de S. Raphaël). Apocalypse 22:9 est aussi cité sous Jean 9:38, mais pour une autre idée (Jésus accepte l’adoration). Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (Catéchisme n° 335 : « elle invoque leur assistance », mémoire de S. Raphaël)",
+    "Bible Chérubin : Tobie 12:18 ; Apocalypse 22:8-9",
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (relu au dernier passage : n° 335, « elle invoque leur assistance », « elle fête plus particulièrement la mémoire de certains anges (S. Michel, S. Gabriel, S. Raphaël, les anges gardiens) »)"
+   ]
+  },
+  {
+   "unite": 4,
+   "livre": "nombres",
+   "ref": "12:7",
+   "action": "garder",
+   "texte": "Dieu dit de Moïse : “dans toute ma maison, il est fidèle”, et cette maison est son peuple. La lettre aux Hébreux reprend le verset pour mettre deux fidélités côte à côte : Moïse “a été fidèle dans toute la maison de Dieu, comme un serviteur”, “mais le Christ l’est comme un fils, à la tête de sa maison. Et sa maison, c’est nous” (Hébreux 3:5-6). Le peuple que Moïse servait, le Christ le gouverne en Fils, et ce peuple est l’Église.",
+   "verdict": "bonne",
+   "remarque": "Hébreux 3:5-6 vérifié dans la Chérubin. Aucune autre note ne porte cette idée. Passée par humaniser.",
+   "sources": [
+    "https://biblehub.com/hebrews/3-5.htm",
+    "contenu/bible.json : Nombres 12:7, Hébreux 3:5-6 (Chérubin)"
+   ]
+  },
+  {
+   "unite": 4,
+   "livre": "nombres",
+   "ref": "35:25",
+   "action": "garder",
+   "texte": "La communauté délivre l’homicide du vengeur, mais il reste lié à sa ville de refuge jusqu’à la mort du grand prêtre “qui a été oint de l’huile sainte” : c’est cette mort qui le rend libre. Saint Ambroise reconnaît dans ce grand prêtre le Fils de Dieu, le Verbe (De la fuite du monde, 13). Le Christ, “grand prêtre miséricordieux et fidèle” (Hébreux 2:17), est mort pour “délivrer ceux que la peur de la mort tenait esclaves leur vie durant” (Hébreux 2:15).",
+   "verdict": "bonne",
+   "remarque": "Ambroise, De la fuite du monde, 13 vérifié (« Qui est ce grand prêtre, sinon le Fils de Dieu, le Verbe de Dieu »). Angle propre gardé : la délivrance par la mort du grand prêtre ; Josué 20:6 garde le retour à l’héritage. Hébreux 2:15 et 2:17 vérifiés. Passée par humaniser.",
+   "sources": [
+    "https://azbyka.ru/otechnik/Amvrosij_Mediolanskij/o-begstve-ot-mira/",
+    "https://catenabible.com/com/5838da65205c248f42e5299d",
+    "contenu/bible.json : Nombres 35:25, Hébreux 2:15, Hébreux 2:17 (Chérubin)"
+   ]
+  },
+  {
+   "unite": 14,
+   "livre": "1-maccabees",
+   "ref": "6:62",
+   "action": "garder",
+   "texte": "Le roi avait juré la paix (1 Maccabées 6:61) ; à peine entré, il fait raser les murailles. « Est parjure celui qui, sous serment, fait une promesse qu’il n’a pas l’intention de tenir, ou qui, après avoir promis sous serment, ne s’y tient pas », dit le Catéchisme. Le juste du psaume tient parole : “S’il a juré à son propre détriment, il ne se dédit pas” (Psaumes 15:4). Le parjure, lui, « constitue un grave manque de respect envers le Seigneur de toute parole » (Catéchisme, n° 2152).",
+   "verdict": "corrigee",
+   "remarque": "La définition du serment (n° 2150) et le faux serment sont déjà sous Lévitique 19:12, la promesse faite au nom de Dieu sous Josué 9:19. Angle resserré sur le cas propre au verset : la promesse jurée puis violée (n° 2152, citations vérifiées sur vatican.va), avec Psaumes 15:4 (Chérubin).",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7E.HTM (n° 2152)",
+    "contenu/bible.json : 1 Maccabées 6:61-62, Psaumes 15:4 (Chérubin)"
+   ]
+  },
+  {
+   "unite": 19,
+   "livre": "cantique-des-cantiques",
+   "ref": "3:1",
+   "action": "garder",
+   "texte": "La liturgie fait lire ce passage le 22 juillet, à la fête de sainte Marie Madeleine. Au tombeau, “alors qu’il faisait encore sombre” (Jean 20:1), elle cherche le corps du Seigneur sans le trouver. Saint Grégoire le Grand, dans l’homélie que l’Église lit ce jour-là, donne le sens de cette attente : « l’attente fait grandir les saints désirs. Si l’attente les fait tomber, ce n’était pas de vrais désirs. » Dieu se fait chercher pour agrandir en nous le désir de lui.",
+   "verdict": "corrigee",
+   "remarque": "La fin (Catéchisme n° 641, les femmes premières messagères) redisait Marc 16:9 ; la quête de Dieu qui appelle le premier est déjà sous Genèse 3:9 et Isaïe 65:1 (n° 2567). Nouvel angle : le désir qui grandit dans l’attente, d’après l’homélie de Grégoire le Grand lue le 22 juillet (texte vérifié sur aelf.org). Lecture Ct 3, 1-4a vérifiée sur aelf.org (22 juillet 2025).",
+   "sources": [
+    "https://www.aelf.org/2025-07-22/romain/messe (Ct 3, 1-4a)",
+    "https://www.aelf.org/2025-07-22/romain/lectures (homélie de saint Grégoire le Grand)",
+    "contenu/bible.json : Jean 20:1 (Chérubin)"
+   ]
+  }
+ ]
+}

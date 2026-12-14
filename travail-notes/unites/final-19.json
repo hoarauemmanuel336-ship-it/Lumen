@@ -456,13 +456,14 @@
   {
    "livre": "cantique-des-cantiques",
    "ref": "3:1",
-   "texte": "La liturgie fait lire ce passage le 22 juillet, à la fête de sainte Marie Madeleine. Au matin de Pâques, “alors qu’il faisait encore sombre” (Jean 20:1), elle cherche au tombeau le corps du Seigneur et ne le trouve pas. Le Ressuscité vient à elle et lui demande : “Qui cherches-tu ?” (Jean 20:15). L’Église enseigne que les saintes femmes furent les premières à rencontrer le Ressuscité, et les premières messagères de sa Résurrection auprès des apôtres eux-mêmes (Catéchisme, n° 641).",
+   "texte": "La liturgie fait lire ce passage le 22 juillet, à la fête de sainte Marie Madeleine. Au tombeau, “alors qu’il faisait encore sombre” (Jean 20:1), elle cherche le corps du Seigneur sans le trouver. Saint Grégoire le Grand, dans l’homélie que l’Église lit ce jour-là, donne le sens de cette attente : « l’attente fait grandir les saints désirs. Si l’attente les fait tomber, ce n’était pas de vrais désirs. » Dieu se fait chercher pour agrandir en nous le désir de lui.",
    "origine": "retablie",
    "sources": [
-    "https://www.vaticannews.va/fr/evangile-du-jour/2025/07/22.html",
-    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
-    "https://www.aelf.org/2025-07-22/romain/messe"
-   ]
+    "https://www.aelf.org/2025-07-22/romain/messe (Ct 3, 1-4a)",
+    "https://www.aelf.org/2025-07-22/romain/lectures (homélie de saint Grégoire le Grand)",
+    "contenu/bible.json : Jean 20:1 (Chérubin)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "cantique-des-cantiques",

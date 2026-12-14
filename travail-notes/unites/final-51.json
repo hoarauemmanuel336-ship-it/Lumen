@@ -104,13 +104,15 @@
   {
    "livre": "2-pierre",
    "ref": "1:7",
-   "texte": "L’échelle des vertus part de la foi (2 Pierre 1:5) et s’achève sur l’amour. L’avant-dernier degré, “l’affection fraternelle”, traduit le grec *philadelphia*, l’amour entre frères. Le dernier est *agapē*, le mot dont Jean se sert pour dire que “Dieu est amour” (1 Jean 4:8). Paul appelle cet amour “le lien de la perfection” (Colossiens 3:14), et le Catéchisme enseigne : « L’exercice de toutes les vertus est animé et inspiré par la charité » (n° 1827).",
+   "texte": "L’échelle des vertus part de la foi (2 Pierre 1:5) et s’achève sur l’amour. L’avant-dernier degré, “l’affection fraternelle”, traduit le grec *philadelphia*, l’amour entre frères dans la foi. Le dernier, l’amour, en grec *agapē*, va plus loin : Paul souhaite aux chrétiens de déborder d’amour “les uns pour les autres et envers tous” (1 Thessaloniciens 3:12). C’est la charité, par laquelle nous aimons Dieu par-dessus toute chose et « notre prochain comme nous-mêmes pour l’amour de Dieu » (Catéchisme, n° 1822).",
    "origine": "relue",
    "sources": [
-    "https://biblehub.com/interlinear/2_peter/1.htm",
-    "https://www.vatican.va/archive/FRA0013/__P60.HTM",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://biblehub.com/interlinear/2_peter/1-7.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1822)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (2 Pierre 1:5, 1 Thessaloniciens 3:12)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "2-pierre",

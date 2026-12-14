@@ -1,0 +1,73 @@
+{
+ "decisions": [
+  {
+   "unite": 32,
+   "livre": "matthieu",
+   "ref": "26:11",
+   "action": "supprimer",
+   "texte": "",
+   "raison": "L’idée (la parole de Jésus renvoie au commandement d’ouvrir la main au pauvre) est portée par la note de Deutéronome 15:11, le verset que Jésus reprend, et la présence du Christ dans les pauvres, avec le n° 2449 et sainte Rose de Lima, par la note de Jean 12:8.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2449)"
+   ],
+   "remarque": "Matthieu 26:11 redisait les deux autres notes : le commandement de Deutéronome 15:11 et le n° 2449 cité avec sainte Rose de Lima, déjà sous Jean 12:8 (même parole de Jésus à Béthanie). La seconde moitié du verset, “mais moi, vous ne m'aurez pas toujours”, mène vers l'ensevelissement (Matthieu 26:12), sans note, et ne porte pas seule de point de foi distinct de ces deux notes. Deutéronome 15:11 garde l'idée, sans changement."
+  },
+  {
+   "unite": 4,
+   "livre": "nombres",
+   "ref": "28:26",
+   "action": "modifier",
+   "texte": "La fête des Semaines est aussi “le jour des prémices” : Israël y offrait à Dieu le grain de la moisson nouvelle. C’est en cette fête que l’Esprit Saint fut donné aux apôtres (Actes 2:1), et ce jour-là “environ trois mille personnes furent adjointes à la communauté” (Actes 2:41) : la première moisson de l’Église. Le Catéchisme le dit de la Pentecôte : c’est alors que « l’Église se manifesta publiquement devant la multitude » et que commença la diffusion de l’Évangile (n° 767).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 767)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Actes 2:1, 2:41)"
+   ],
+   "remarque": "Triple doublon (Pentecôte, *pentēkostē* « cinquantième », n° 731) : l'idée reste sous Actes 2:1, le jour même de la Pentecôte, que les deux autres notes citent. Nombres 28:26 prend l'angle de son mot propre, “le jour des prémices” : la fête de la première moisson devient le jour de la première moisson de l'Église (Actes 2:41, sans note). Appui : n° 767, fragment vérifié mot pour mot sur vatican.va, utilisé par aucune autre note. Distinct de Lévitique 23:11, Néhémie 10:36 (le Christ prémices de la résurrection) et Jacques 1:18 (les chrétiens prémices de la création). Passé par humaniser."
+  },
+  {
+   "unite": 14,
+   "livre": "2-maccabees",
+   "ref": "12:32",
+   "action": "supprimer",
+   "texte": "",
+   "raison": "L’idée (la Pentecôte, cinquantième jour après la Pâque, où la Pâque du Christ s’accomplit dans l’effusion de l’Esprit, Catéchisme n° 731) est portée par la note d’Actes 2:1 ; ce verset ne fait que dater une campagne de Judas.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Y.HTM (CEC 731)"
+   ],
+   "remarque": "Même idée et même citation du n° 731 qu'Actes 2:1. Le verset est une indication de date dans un récit militaire (marche contre Gorgias) : il n'a pas de point de foi propre qui permette un autre angle."
+  },
+  {
+   "unite": 5,
+   "livre": "deuteronome",
+   "ref": "16:10",
+   "action": "raison",
+   "texte": "",
+   "raison": "L’idée (la fête des Semaines, devenue la Pentecôte où l’Esprit est donné) est portée par la note d’Actes 2:1, et la fête des prémices de la moisson par celle de Nombres 28:26.",
+   "sources": [],
+   "remarque": "Conséquence des décisions précédentes : la raison renvoyait à Lévitique 23:16, note supprimée, et à Nombres 28:26, qui ne porte plus l'idée de la Pentecôte."
+  },
+  {
+   "unite": 33,
+   "livre": "marc",
+   "ref": "12:36",
+   "action": "supprimer",
+   "texte": "",
+   "raison": "L’idée (David appelle le Messie “mon Seigneur”, et Jésus s’attribue ainsi de façon voilée le titre de Seigneur, Catéchisme n° 447) est portée par la note de Luc 20:44 ; l’Esprit Saint qui parle par l’auteur sacré, par Actes 28:25 ; la droite du Père, par Psaumes 110:1.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 446-447)"
+   ],
+   "remarque": "Doublon exact avec Luc 20:44 (même n° 447, même raisonnement). Luc 20:44 garde l'idée : sa note est la plus complète (Fils de David par sa naissance, Seigneur parce que Fils de Dieu) et le verset est la question elle-même. Les angles propres de Marc 12:36 sont déjà pris : “inspiré par l'Esprit Saint” sous Actes 28:25 (n° 105-106), “Assieds-toi à ma droite” sous Psaumes 110:1 (n° 663), et *Kyrios* nom divin (n° 446) sous Romains 10:9 et Joël 3:5. Le n° 447 vérifié sur vatican.va (il renvoie à Matthieu 22:41-46)."
+  },
+  {
+   "unite": 32,
+   "livre": "matthieu",
+   "ref": "22:44",
+   "action": "raison",
+   "texte": "",
+   "raison": "L’idée (David appelle le Messie “mon Seigneur”, Catéchisme n° 447) est portée par Luc 20:44 ; la droite du Père, avec saint Jean Damascène au Catéchisme n° 663, est sous Psaumes 110:1, que Jésus cite ici et qui la porte mieux.",
+   "sources": [],
+   "remarque": "Conséquence de la suppression de Marc 12:36 : la raison nommait Marc 12:36 et Luc 20:44 ; elle ne nomme plus que Luc 20:44."
+  }
+ ]
+}

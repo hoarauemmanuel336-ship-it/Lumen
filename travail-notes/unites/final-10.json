@@ -222,7 +222,8 @@
    "sources": [
     "https://www.vatican.va/archive/FRA0013/__P1Q.HTM",
     "Bibles du site (contenu/bible.json, bible-seraphin.json)"
-   ]
+   ],
+   "relue_par_autre": true
   }
  ],
  "supprimees": [

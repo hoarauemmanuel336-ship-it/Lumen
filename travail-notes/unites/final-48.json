@@ -232,16 +232,6 @@
   },
   {
    "livre": "2-timothee",
-   "ref": "4:1",
-   "texte": "Paul prend à témoin “le Christ Jésus, qui va juger les vivants et les morts”, la formule même du Credo. Le Catéchisme cite ce verset et dit d’où vient ce pouvoir : « Le plein droit de juger définitivement les œuvres et les cœurs des hommes appartient à Lui en tant que Rédempteur du monde » (n° 679). Celui qui jugera est celui qui a donné sa vie pour ceux qu’il juge.",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 679, qui cite 2 Tm 4, 1)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
-  },
-  {
-   "livre": "2-timothee",
    "ref": "4:2",
    "texte": "Paul confie à Timothée, qu’il a ordonné (2 Timothée 1:6), une charge qui ne connaît pas de saison : proclamer la Parole, que l’occasion soit favorable ou non. L’Église la place en tête du ministère. Les évêques, avec les prêtres, « ont pour première tâche d’annoncer l’Évangile de Dieu à tous les hommes » (Catéchisme, n° 888, citant le concile Vatican II, Presbyterorum ordinis, n° 4).",
    "origine": "relue",
@@ -353,15 +343,14 @@
   {
    "livre": "tite",
    "ref": "1:5",
-   "texte": "Paul charge Tite d’établir des “presbytres” dans chaque ville. Le mot grec *presbyteros*, « ancien », a donné notre mot « prêtre ». Ces pasteurs sont établis par l’envoyé de l’apôtre, et le Catéchisme cite ce verset parmi ceux qui montrent l’ordination dans l’Église des apôtres (n° 1590). Il en donne la raison : « Personne ne peut se donner lui-même le mandat et la mission d’annoncer l’Évangile » (n° 875). Le prêtre agit en vertu de l’autorité du Christ, qu’il a reçue.",
+   "texte": "Paul a laissé Tite en Crète pour établir des presbytres “dans chaque ville” : chaque communauté reçoit ses pasteurs de l’envoyé de l’apôtre. Le Catéchisme dit des prêtres qu’ils sont les coopérateurs de l’ordre des évêques, leur aide et leur instrument, et il ajoute : « En chaque lieu où se trouve une communauté de fidèles, ils rendent d’une certaine façon présent l’évêque » auquel ils sont associés (n° 1567, d’après Lumen gentium, n° 28). Le prêtre d’une paroisse y rend présent son évêque.",
    "origine": "relue",
    "sources": [
-    "https://biblehub.com/interlinear/titus/1.htm (presbyterous)",
-    "https://www.vatican.va/archive/FRA0013/__P4T.HTM (CEC 1590)",
-    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 861, citant LG 20 et Clément de Rome)",
-    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 875)",
+    "https://www.vatican.va/archive/FRA0013/__P4O.HTM (CEC 1567, citant Lumen gentium 28)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "tite",
@@ -618,16 +607,6 @@
   },
   {
    "livre": "hebreux",
-   "ref": "1:13",
-   "texte": "“Assieds-toi à ma droite” : la lettre reprend un psaume royal (Psaumes 110:1), et le Credo dit du Christ qu’il est assis à la droite du Père. Le Catéchisme cite saint Jean Damascène : « Par droite du Père nous entendons la gloire et l’honneur de la divinité » (n° 663). Le Fils y siège désormais avec son corps, sa chair glorifiée. Aucun ange n’a reçu cette place : c’est un homme, Jésus, qui l’occupe.",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (CEC 663)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
-  },
-  {
-   "livre": "hebreux",
    "ref": "1:14",
    "texte": "Les anges sont des “esprits chargés d’un service”, en grec *leitourgika pneumata*, d’un mot qui a donné « liturgie ». Dieu les envoie pour ceux qui doivent hériter du salut. Le Catéchisme dit toute la vie humaine entourée de leur garde et de leur intercession, et il cite saint Basile : « Chaque fidèle a à ses côtés un ange comme protecteur et pasteur pour le conduire à la vie » (n° 336).",
    "origine": "relue",
@@ -858,6 +837,16 @@
    "livre": "hebreux",
    "ref": "2:3",
    "raison": "La transmission de l’Évangile par ceux qui l’ont reçu est portée par la note de 2 Timothée 2:2."
+  },
+  {
+   "livre": "2-timothee",
+   "ref": "4:1",
+   "raison": "L’idée (le Christ juge parce qu’il est le Rédempteur, Catéchisme n° 679) est portée par Matthieu 25:31, qui la porte mieux ; la formule du Credo « juger les vivants et les morts » est sous Actes 10:42, la “manifestation” du Christ sous 1 Timothée 6:14, la charge de proclamer la Parole sous 2 Timothée 4:2."
+  },
+  {
+   "livre": "hebreux",
+   "ref": "1:13",
+   "raison": "L’idée (la droite du Père, gloire de la divinité, avec saint Jean Damascène au Catéchisme n° 663) est portée par Psaumes 110:1, que la lettre cite et qui la porte mieux ; aucun ange n’a reçu le nom de Fils (Hébreux 1:5), les anges l’adorent (Hébreux 1:6) et sont envoyés pour servir (Hébreux 1:14)."
   }
  ],
  "journal": "Dernier passage de l’unité 48 (2 Timothée, Tite, Philémon, Hébreux 1 et 2), fait depuis relu-48.json (décisions « action » et « apres » reprises). 65 notes finales, toutes d’origine « relue », et 31 suppressions, dont les raisons sont gardées telles quelles. Aucune note de l’unité ne figure dans fixes.json. 1) Humaniser : la skill humaniser a été appliquée en mode intégré, une par une, aux 65 notes gardées. Déjà sobres après relecture, 56 restent telles quelles. Neuf retouches de forme, sans changer aucun fait, citation ni référence : 2 Timothée 1:5 (« emploie aussi pour l’Esprit Saint ») ; 1:6 (deux phrases qui disaient deux fois l’image du feu fondues en une ; la dernière phrase liée) ; 1:12 (la phrase « Celui qui croit se remet à quelqu’un », qui redisait « sa foi s’attache à une personne », est retirée ; ouverture resserrée) ; 1:14 (la chute « Sa fidélité tient à l’Esprit… » redisait la première phrase : la note est réordonnée pour finir sur l’Esprit, avec la même citation de Jean 16:13 et le même n° 84) ; 1:18 (hypothèse sur Onésiphore dite en une phrase, « ce qui laisse penser ») ; 2:9 (« Sa force » ambigu devient « Elle tient sa force », la parole) ; 4:10 (« Tout se joue dans ce que le cœur aime », formule creuse, devient « La fidélité dépend de ce que le cœur aime ») ; Tite 3:4 (chute finale rattachée à la phrase du Catéchisme) ; Hébreux 1:5 (« la parole prend toute sa mesure », formule vague, devient « La lettre l’entend du Christ »). 2) Notes ajoutées ou rétablies par le relecteur : aucune. Hébreux 2:11 (ajout) a été écrite par le rédacteur (action « ajouter » déjà dans ecrit-48) puis largement corrigée par le relecteur : origine « relue », mais je l’ai relue en entier par précaution ; Catéchisme n° 654 vérifié sur vatican.va (« non par nature, mais par don de la grâce », renvoi à Jn 20, 17, « participation réelle à la vie du Fils unique »). J’ai aussi revérifié sur vatican.va les citations introduites par le relecteur dans les notes corrigées : n° 1260 (Tite 2:11), 1810 (Tite 2:12), 1817 (Tite 1:2), 875 et 888 (Tite 1:5, 2 Timothée 4:2), 2854 (2 Timothée 4:18), épigraphe de la préface des saints avant le n° 2006 (2 Timothée 4:8), 333 et 336 (Hébreux 1:6 et 1:14) ; embolisme du Missel romain 2021 sur aleteia.org (Tite 2:13). Tout est conforme. 3) Versets sans note : 2 Timothée 1 à 4, Tite 1 à 3, Philémon et Hébreux 1 et 2 parcourus verset par verset dans la Chérubin, en cherchant chaque idée dans les notes de l’unité, les relu/ecrit/final des autres unités, fixes.json et contenu/notes (unités 46 et 51). Aucune note ajoutée : chaque verset au point de foi fort a déjà sa note ou voit son idée portée ailleurs. Versets examinés et écartés : 2 Timothée 1:10 (victoire sur la mort : Hébreux 2:14), 2:12 (régner avec le Christ : Daniel 7:18, Apocalypse 20:4 ; renier : 2 Timothée 2:13), 2:21 (2:20), 2:26 (le diable : 1 Pierre 5:8, Hébreux 2:14), 3:17 (3:16), 4:14 (jugement selon les œuvres : Romains 2:6, Proverbes 24:12) ; Tite 3:6 (Romains 5:5, Tite 3:5) ; Hébreux 1:2 (Jean 1:3, Colossiens 1:16), 1:7 (1:14), 1:9 (onction du Christ : Actes 10:38, Isaïe 61:1 et les notes sur *mashiaḥ*), 1:10-12 (Psaumes 102:26, qui applique ces versets au Fils), 2:4 (signes qui confirment la prédication : 2 Corinthiens 12:12), 2:12-13 (Psaumes 22:23, Hébreux 2:11), 2:15 (2:14), 2:16 (anges déchus sans rachat : Jude 1:6, 2 Pierre 2:4), 2:18 (Hébreux 4:15). 4) Doublons avec d’autres unités, signalés pour le contrôle commun et laissés tels quels (consigne : humaniser sans changer les faits) : 2 Timothée 4:1 porte la même idée et la même citation du n° 679 que Matthieu 25:31 (final-32) et Actes 10:42 (relu-38) ; Hébreux 1:13 porte la même idée et la même citation du n° 663 que Marc 16:19 (final-33), Psaumes 110:1 (final-17) et Matthieu 22:44 (final-32) ; Hébreux 1:8 est proche de Psaumes 45:7 (final-16). 5) Contrôle : python3 /home/claude/outils/controle.py lancé sur le fichier final."

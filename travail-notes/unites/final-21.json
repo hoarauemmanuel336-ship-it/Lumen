@@ -695,15 +695,6 @@
   },
   {
    "livre": "ecclesiastique",
-   "ref": "44:16",
-   "texte": "Hénok “plut au Seigneur” et fut enlevé. La lettre aux Hébreux en fait un témoin de la foi : “Par la foi, Hénoch fut enlevé pour ne pas voir la mort”, puis pose la règle : “sans la foi, il est impossible de plaire à Dieu ; car celui qui s’approche de Dieu doit croire qu’il existe et qu’il récompense ceux qui le cherchent” (Hébreux 11:5-6). Le “modèle de conversion” que voit le sage est cet homme qui s’est approché de Dieu en croyant.",
-   "origine": "relue",
-   "sources": [
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
-  },
-  {
-   "livre": "ecclesiastique",
    "ref": "44:17",
    "texte": "Noé, trouvé juste, sauve un reste de l’humanité dans l’arche. Pierre lit ce salut comme une annonce du baptême : dans l’arche, “quelques personnes, huit en tout, furent sauvées à travers l’eau. Cette eau, aujourd’hui, vous sauve à votre tour par le baptême, dont elle était la figure” (1 Pierre 3:20-21). Le Catéchisme le redit : « L’Église a vu dans l’Arche de Noé une préfiguration du salut par le Baptême » (n° 1219).",
    "origine": "relue",
@@ -978,6 +969,11 @@
    "livre": "ecclesiastique",
    "ref": "48:13",
    "raison": "La vénération des reliques est portée par la note de 2 Rois 13:21, qui raconte le prodige et cite déjà ce verset."
+  },
+  {
+   "livre": "ecclesiastique",
+   "ref": "44:16",
+   "raison": "Raison : la conversion vécue comme une tâche de toute la vie, avec la même citation du Catéchisme (n° 1428, « seconde conversion », « tâche ininterrompue »), est déjà portée par Apocalypse 2:4 et Proverbes 24:16 ; la marche d'Hénok avec Dieu et sa foi qui plaît à Dieu, par Genèse 5:24 ; l'exemple des ancêtres pour les générations, par Siracide 44:1. Le nouvel angle recréait donc un doublon, et le verset n'a pas d'autre point de foi propre."
   }
  ],
  "journal": "Humaniser : les 94 notes gardées de l’unité (Siracide 14 à 51) sont passées une à une par la skill humaniser, en mode intégré. La plupart étaient déjà sans tic ; cinq retouches de forme, sans changer aucun fait, citation ni référence : 15:5 (dernière phrase qui reprenait le verset en chute, reformulée ; « ces saints », « En latin, *ecclesia* veut dire… ») ; 17:27 (phrase courte détachée « La révélation n’avait pas encore tout dit » rattachée à la suivante) ; 30:17 (« L’Église écoute cette souffrance et lui répond par le soin » allégé en « L’Église répond à cette souffrance par le soin ») ; 35:4 (incise « Par le Christ, …, dit-elle, et elle ajoute » remise dans l’ordre : la citation d’Hébreux 13:15 est réduite à “un sacrifice de louange”, toujours mot pour mot) ; 39:16 (formule d’insistance « L’Église tient fermement cette bonté » retirée, le n° 299 du Catéchisme dit la même chose). Les 13 suppressions sont gardées avec leur raison telle quelle. Notes ajoutées ou rétablies par le relecteur : aucune (relu-21 garde les 107 décisions de ecrit-21, mêmes actions ; aucune note écrite par le relecteur). Versets sans note : Siracide 14:1 à 51:30 parcouru verset par verset dans la Chérubin. Candidats examinés puis écartés parce que leur idée est déjà portée ailleurs : 42:15 et 43:26 (création par la Parole : Genèse 1:3, Psaumes 33:6, Sagesse 9:1) ; 44:21 (les nations bénies dans la descendance d’Abraham, le Christ : Genèse 22:18, Galates 3:16) ; 48:11 (les morts « endormis », espérance de la vie : Daniel 12:2, et Siracide 38:23) ; 24:9 (Sagesse « créée » : Siracide 1:4, unité 20) ; 33:9 (jours sanctifiés : Siracide 43:7, Genèse 2:3) ; 17:29, 18:11-12 (miséricorde et patience de Dieu : Siracide 18:13) ; 21:5, 35:16-17 (prière du pauvre : Siracide 35:21) ; 39:6 (esprit d’intelligence : Siracide 51:13) ; 51:10 (« Père de mon Seigneur » : Siracide 23:1). Aucune note nouvelle. Remarque pour la vérification d’ensemble : la note de Siracide 44:16 (Hénok, Hébreux 11:5-6) est proche de celle de Genèse 5:24 (unité 1), qui cite les mêmes versets ; décision du relecteur gardée. Contrôle par script (controle.py) : seules restent des alertes « citation sans référence » où la référence suit plus loin dans la phrase ; chacune vérifiée à la main dans la Chérubin du site (Matthieu 7:13-14, Luc 6:44, Matthieu 19:24, Luc 22:26, Hébreux 13:15, Luc 18:13, Jacques 5:14, Hébreux 11:5, Hébreux 7:23, Marc 12:36, 2 Samuel 12:13, 1 Rois 18:38, Luc 4:18, Luc 24:50) : toutes mot pour mot."

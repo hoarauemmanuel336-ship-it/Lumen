@@ -268,11 +268,14 @@
   {
    "livre": "job",
    "ref": "19:25",
-   "texte": "“Rédempteur” traduit l’hébreu *go’el* : le plus proche parent, qui a le droit et le devoir de racheter son frère tombé dans la misère (Lévitique 25:25). Abandonné de tous, Job affirme que ce défenseur est vivant et qu’il se lèvera le dernier. Le Christ s’est fait ce parent : il a pris notre chair, il “n’a pas honte de les appeler frères” (Hébreux 2:11), et il les rachète.",
+   "texte": "“Rédempteur” traduit l’hébreu *go’el*, le proche parent qui rachète et défend les siens. Job n’en a plus : “Mes proches m’ont laissé, mes intimes m’ont oublié” (Job 19:14). Il affirme pourtant que son défenseur est vivant et que, le dernier, il se lèvera pour lui. La lettre aux Hébreux dit du Christ ressuscité ce que Job espérait : il est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25). Le croyant n’est jamais sans défenseur auprès de Dieu.",
    "origine": "relue",
    "sources": [
-    "https://biblehub.com/text/job/19-25.htm (Strong 1350)"
-   ]
+    "https://biblehub.com/hebrew/1350.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Job 19:14, Hébreux 7:25)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "job",

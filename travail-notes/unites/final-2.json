@@ -81,12 +81,13 @@
   {
    "livre": "exode",
    "ref": "3:6",
-   "texte": "Jésus s’appuie sur ce verset pour répondre aux sadducéens, qui nient la résurrection : Dieu se nomme le Dieu d’Abraham, d’Isaac et de Jacob, morts depuis longtemps, et “il n’est pas le Dieu des morts, mais des vivants” (Marc 12:27). Pour le Catéchisme, la foi en la résurrection repose sur la foi en ce Dieu-là (n° 993). Ceux que Dieu a liés à lui par son Alliance, la mort ne les lui reprend pas.",
+   "texte": "Dieu se fait connaître par les hommes qu’il a appelés : il est le Dieu d’Abraham, d’Isaac et de Jacob, « Celui qui avait appelé et guidé les patriarches dans leurs pérégrinations » (Catéchisme, n° 205). Pierre reprend ces mots au Temple, après la Pentecôte : “Le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob, le Dieu de nos pères, a glorifié son serviteur Jésus” (Actes 3:13). Le Dieu du buisson ardent et le Père de Jésus sont un seul et même Dieu.",
    "origine": "nouvelle",
    "sources": [
-    "Marc 12:18-27 (Chérubin)",
-    "Catéchisme, n° 993 (vatican.va/archive/FRA0013/__P2C.HTM)"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (Catéchisme, n° 205)",
+    "contenu/bible.json : Exode 3:6, Actes 3:13 (Chérubin)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "exode",
@@ -900,16 +901,6 @@
   },
   {
    "livre": "exode",
-   "ref": "34:33",
-   "texte": "Moïse voile son visage devant le peuple. Paul y voit le voile qui couvre encore le sens de l’ancienne Alliance : “c’est dans le Christ qu’il disparaît” (2 Corinthiens 3:14). Le concile Vatican II reprend la formule de saint Augustin : le Nouveau Testament est caché dans l’Ancien, et l’Ancien est dévoilé dans le Nouveau (Dei Verbum, n° 16). Le Catéchisme en tire que les chrétiens lisent l’Ancien Testament à la lumière du Christ mort et ressuscité (n° 129).",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html (n° 16)",
-    "https://www.scborromeo.org/ccc/para/129.htm"
-   ]
-  },
-  {
-   "livre": "exode",
    "ref": "35:29",
    "texte": "L’offrande est “volontaire”, en hébreu *nedabah*, le don que le cœur pousse à faire. Paul le dit aux Corinthiens : “Que chacun donne selon ce qu’il a décidé dans son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie” (2 Corinthiens 9:7). Le Catéchisme rappelle que les fidèles ont le devoir de subvenir aux besoins matériels de l’Église, chacun selon ses possibilités (n° 2043).",
    "origine": "relue",
@@ -975,6 +966,11 @@
    "livre": "exode",
    "ref": "18:21",
    "raison": "Conseil d’organisation du peuple, sans point de foi propre ; le rapprochement avec la subsidiarité est une application sociale lointaine que le verset ne porte pas."
+  },
+  {
+   "livre": "exode",
+   "ref": "34:33",
+   "raison": "L’idée (le voile de Moïse, qui couvre le sens de l’ancienne Alliance et que le Christ ôte ; l’adage de saint Augustin, Catéchisme n° 129) est portée par la note de 2 Corinthiens 3:14, qui cite Exode 34:33-35 ; le visage rayonnant de Moïse est la note d’Exode 34:29."
   }
  ],
  "journal": "Humaniser appliqué, une par une, aux 95 notes gardées de l’unité (Genèse 50 et Exode). Exode 17:11 vient de fixes.json et reste telle quelle. La plupart des notes, déjà sobres après relecture, ne changent pas. Retouches de forme : chutes qui redisaient l’idée retirées (Exode 1:17, la phrase sur le nom des sages-femmes ; 6:3 ; 7:20), contraste à vide remplacé (3:5), tournures alourdies resserrées (Genèse 50:20, au plus près du Catéchisme n° 312 ; Exode 2:3 ; 3:14, « sans origine et sans fin » comme au n° 213 ; 6:3, n° 204 ; 14:22, la bénédiction de l’eau du n° 1221 rendue au plus près ; 32:14). Citations remises sous la forme que le contrôle peut vérifier, mot pour mot : Exode 4:21 (Exode 8:11), 12:15 (1 Corinthiens 5:8, citée d’un seul tenant ; la note dit en plus ce qu’en tire le baptisé, 84 mots), 26:33 (Hébreux 10:20), 39:43 (Genèse 1:31 ; 2:2-3). « Actes des Apôtres » ramené à « Actes » (Exode 1:17, Actes 5:29 ; 19:18, Actes 2:3), citations vérifiées à la main dans la Chérubin. Correction de fond : Exode 2:12 disait que Dieu « cultivera ce zèle à Madian » ; Augustin (Contre Fauste, XXII, 70, relu sur newadvent) parle de Moïse formé ensuite par l’apparition du buisson ardent, sans nommer Madian : phrase corrigée. Exode 15:25 précise qu’Ambroise parle de l’eau du baptême (Des mystères, 14). Note ajoutée par le relecteur, relue en entier : Exode 3:6 (résurrection, Marc 12:26-27 et Catéchisme n° 993 vérifiés sur vatican.va) ; gardée, avec les sadducéens nommés (Marc 12:18). Point particulier, l’Exsultet (Exode 12:42 et 13:21) : aucune source officielle (AELF, liturgie.catholique.fr) ne donne le texte de la traduction de 2021 en entier. AELF ne publie pas l’Exsultet à la messe de la Veillée pascale ; liturgie.catholique.fr n’en cite que deux fragments, dans un article de 2022 qui ne dit pas de quelle traduction il s’agit. Les deux notes passent donc en paraphrase, sans guillemets : la nuit où Dieu a tiré d’Égypte les fils d’Israël, la nuit où le Christ a brisé les liens de la mort, la colonne de feu qui chasse les ténèbres du péché, le cierge loué comme une colonne. Le contenu est vérifié sur le texte du Missel romain en traduction anglaise (USCCB) et le rôle du cierge sur liturgie.catholique.fr. Versets sans note parcourus un à un dans Genèse 50 et Exode 1 à 40 : aucune note nouvelle. Les points forts restés sans note sont déjà portés ailleurs : Exode 3:12 (« Je serai avec toi ») par Jérémie 1:8, qui le cite avec Matthieu 28:20 ; 33:19 (la miséricorde gratuite) par Romains 9:16 ; 14:13-14 (le Seigneur combat pour vous) par 2 Chroniques 20:15 ; 3:15 et 34:7 par 3:14, 6:3 et 34:6 ; 12:3-11 par les notes de l’agneau (12:5, 12:13, 12:46) ; 13:8 et 13:14 par 10:2 ; 16:29 et 31:13 par 20:8 ; 19:4-5 par 19:6 et Deutéronome 32:11 ; 25:30 et 16:33 par 27:21 ; Genèse 50:19 et 50:24 par 50:20 et 50:25. À signaler pour l’unité 41 : Romains 9:18 reprend la même idée et les mêmes appuis qu’Exode 4:21 (Exode 8:11, Catéchisme n° 311). Contrôle par script sur tout le fichier : aucune alerte (références dans les deux Bibles, citations de la Chérubin mot pour mot, espaces insécables, apostrophes courbes, aucun tiret, longueurs de 40 à 85 mots). Suppressions gardées telles quelles, raisons inchangées (Exode 1:22, 4:25, 7:11, 11:5, 18:21)."

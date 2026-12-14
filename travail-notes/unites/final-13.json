@@ -344,11 +344,14 @@
   {
    "livre": "1-maccabees",
    "ref": "1:41",
-   "texte": "Antiochus veut faire de tous ses sujets “un seul peuple”, sous une même religion imposée. L’Église enseigne qu’en matière religieuse nul ne doit être forcé d’agir contre sa conscience, en privé comme en public, dans de justes limites (concile Vatican II, Dignitatis humanae, n° 2). Ce droit à la liberté religieuse repose sur la dignité même de la personne humaine, et le pouvoir civil doit le respecter.",
+   "texte": "Antiochus veut “un seul peuple”, et le verset suivant en dit le prix : “que chacun abandonnât ses coutumes” (1 Maccabées 1:42). Dieu aussi rassemble un seul peuple, tiré de toutes les nations, et Vatican II dit comment : l’Église « ne retire rien aux richesses temporelles de quelque peuple que ce soit » ; elle assume « les ressources et les formes de vie des peuples en ce qu’elles ont de bon », et « elle les purifie, elle les renforce, elle les élève » (Lumen gentium, n° 13).",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html"
-   ]
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 13)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (1 Maccabées 1:41-42)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "1-maccabees",
@@ -367,15 +370,6 @@
    "sources": [
     "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html",
     "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html"
-   ]
-  },
-  {
-   "livre": "1-maccabees",
-   "ref": "1:62",
-   "texte": "Ces Israélites préfèrent mourir plutôt que de “profaner l’Alliance sainte” (1 Maccabées 1:63). Le Catéchisme nomme ce témoignage : « Le martyre est le suprême témoignage rendu à la vérité de la foi » (n° 2473). Le livre suivant montre ce qui soutient les martyrs d’Israël, quand l’un des sept frères dit à son bourreau : “le Roi de l’univers nous ressuscitera, nous qui mourons pour ses lois” (2 Maccabées 7:9).",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P8E.HTM"
    ]
   },
   {
@@ -568,6 +562,11 @@
    "livre": "1-maccabees",
    "ref": "2:12",
    "raison": "La profanation du sanctuaire a sa note sous 1:54 ; la définition du sacrilège plaquée sur cette lamentation n’ajoute pas de point de foi propre."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "1:62",
+   "raison": "L’idée (mourir plutôt que de trahir l’Alliance : le martyre, « suprême témoignage rendu à la vérité de la foi », Catéchisme n° 2473) est portée par la note de 2 Maccabées 6:19, sur Éléazar ; l’espérance de la résurrection des martyrs est la note de 2 Maccabées 7:9."
   }
  ],
  "journal": "Dernier passage de l’unité 13 (Judith 1 à 16, Esther 1 à 10, 1 Maccabées 1 à 2), d’après relu-13.json. 48 notes finales, toutes d’origine « relue » ; 30 suppressions, raisons gardées telles quelles. Le relecteur n’a ajouté ni rétabli aucune note : il n’y avait donc pas de note à relire en entier. Aucune note de l’unité ne figure dans fixes.json.\nHumaniser (mode intégré) appliqué note par note aux 48 notes gardées. La plupart, déjà sobres, restent inchangées. Retouches de forme, faits et références gardés : Judith 8:14 (89 mots, ramenée sous 85 ; la citation du n° 230 et celle de saint Augustin, relues sur vatican.va, restent mot pour mot) ; Judith 12:2 (« la règle a passé », tournure obscure, devient « la règle des aliments a pris fin, la leçon de fidélité demeure ») ; Judith 13:16 (« dit de la chasteté : « La chasteté… » », répétition, et dernière phrase allégée : Judith rapporte à Dieu sa pureté gardée ; n° 2345 relu à la source) ; Judith 16:14 (la chute « La création est l’œuvre du Père, du Fils et de l’Esprit » redisait la phrase précédente : fondue avec elle) ; Judith 16:16 (« dit la même chose » devient « le dit aussi ») ; Esther 1:1 (« canoniques, c’est-à-dire inspirés » précisé en « reçus parmi les livres inspirés », la chute réécrite) ; Esther 4:3 (« ce double langage », qui pouvait se lire comme une duplicité, remplacé ; « Le Catéchisme le redit » allégé) ; 1 Maccabées 1:56 (la paraphrase de Dei Verbum, n° 21, laissait croire que l’Écriture est vénérée « comme le Corps même du Seigneur », c’est-à-dire comme si elle l’était ; ramenée au texte français du concile, vérifié sur vatican.va : l’Église vénère les Écritures « comme elle le fait aussi pour le Corps même du Seigneur ») ; 1 Maccabées 2:61 (86 mots, ramenée sous 85).\nVersets sans note parcourus un à un : Judith 1 à 16, Esther 1 à 10 avec les parties grecques, 1 Maccabées 1 à 2 (1 Maccabées 3 relève de l’unité 14, qui commence en 3:19 ; 3:1-18 lu aussi). Aucune note nouvelle : les points forts restés sans note sont déjà portés ailleurs. Le Dieu qui « brise les guerres » (Judith 9:7, 16:2) et la victoire par le petit nombre (1 Maccabées 3:18) le sont par Judith 9:11 ; Dieu qu’on ne fait pas plier (Judith 8:15-16) par 8:12 et 8:14 ; le seul Dieu connu d’Israël (8:20) par 9:14 ; la création par la parole (9:12) par 16:14. Esther qui risque sa vie (4:16), dont la note a été supprimée à la relecture, l’est par 4:14 et 4:17. Le renversement du sort (Esther 9:1) l’est par 3:7 et 10:3, la fidélité qui va jusqu’à la mort (1 Maccabées 1:63, 2:37) par 1:62, l’Alliance reniée (1:15) par 1:11, le zèle de Pinhas (2:26, 2:54) par 2:24. La circoncision imposée de force (2:46) relève de la liberté de la foi, dite sous 1 Maccabées 1:41 et Esther 8:17.\nContrôle par script (controle.py) : références présentes dans les deux Bibles, citations de la Chérubin mot pour mot, espaces insécables, apostrophes courbes, aucun tiret, longueurs de 49 à 84 mots. Les deux alertes restantes concernent Judith 16:17 : « géhenne » et « feu qui ne s’éteint pas » sont entre guillemets dans la citation du Catéchisme, n° 1034, vérifiée à la main sur vatican.va. La mention de Deutéronome 23:4 (Judith 14:10), sans citation, a été vérifiée à la main dans les deux Bibles."

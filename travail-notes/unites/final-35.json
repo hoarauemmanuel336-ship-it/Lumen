@@ -899,12 +899,15 @@
   {
    "livre": "luc",
    "ref": "24:34",
-   "texte": "Avant même le récit des deux disciples, les Onze proclament que le Seigneur “est apparu à Simon”. Paul place la même apparition en tête des témoins : “il est apparu à Céphas, puis aux Douze” (1 Corinthiens 15:5). Le Catéchisme relève que Pierre voit le Ressuscité avant les autres, et que son témoignage fonde la foi de la communauté (n° 641). Jésus lui avait confié d’affermir ses frères (Luc 22:32).",
+   "texte": "“Vraiment” traduit le grec *ontōs*, « réellement ». Les Onze, qui n’avaient pas cru les femmes, annoncent maintenant un fait. Le Catéchisme écarte l’idée que la Résurrection serait un « produit » de la foi ou de la crédulité des apôtres : cette hypothèse « est sans consistance ». Leur foi est née, sous l’action de la grâce, « de l’expérience directe de la réalité de Jésus ressuscité » (n° 644).",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
-    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+    "https://biblehub.com/text/luke/24-34.htm (ontōs, Strong 3689)",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 644)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Luc 24:11)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "luc",

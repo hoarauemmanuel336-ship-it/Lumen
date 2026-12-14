@@ -784,16 +784,6 @@
   },
   {
    "livre": "marc",
-   "ref": "12:36",
-   "texte": "David appelle le Messie “mon Seigneur”. Si le Messie est son fils, comment peut-il être aussi son Seigneur ? Le Catéchisme voit là Jésus s’attribuer « de façon voilée » le titre de Seigneur, le nom que la Bible grecque donne à Dieu (n° 446-447). Le Messie descend de David, et il le dépasse : il est le Seigneur.",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (n° 446-447)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
-  },
-  {
-   "livre": "marc",
    "ref": "12:44",
    "texte": "Les riches ont donné beaucoup, la veuve deux petites pièces, et Jésus dit qu’elle a mis plus que tous (Marc 12:43). Dieu mesure le don à ce qu’il coûte. Le Catéchisme cite cette veuve parmi les exemples du détachement des richesses que Jésus demande pour entrer dans le Royaume : elle donne de son indigence tout ce qu’elle avait pour vivre (n° 2544).",
    "origine": "relue",
@@ -1065,12 +1055,13 @@
   {
    "livre": "marc",
    "ref": "16:7",
-   "texte": "Le messager nomme à part “Pierre”, celui qui a renié : le Ressuscité le fait appeler. Paul le confirme : “il est apparu à Céphas, puis aux Douze” (1 Corinthiens 15:5). Selon le Catéchisme, Pierre, « appelé à confirmer la foi de ses frères », voit le Ressuscité avant les autres apôtres (n° 641). Le témoin de la Résurrection est un pécheur pardonné.",
+   "texte": "Le messager nomme à part “Pierre”, qui a renié trois fois son Maître (Marc 14:72). Jésus l’avait annoncé : “Vous allez tous tomber” (Marc 14:27), puis il avait promis : “après ma résurrection, je vous précéderai en Galilée” (Marc 14:28). Ressuscité, il tient parole et rassemble les brebis dispersées. Le premier qu’il fait appeler par son nom est celui qui a le plus gravement failli : il lui offre son pardon avant même de le revoir.",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (n° 641)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Marc 14:27-28, 14:72)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "marc",
@@ -1112,12 +1103,14 @@
   {
    "livre": "marc",
    "ref": "16:19",
-   "texte": "Jésus “s’assit à la droite de Dieu” : il entre avec son humanité dans la gloire du Père. Saint Jean Damascène, cité par le Catéchisme, l’explique : la droite du Père désigne « la gloire et l’honneur de la divinité », où le Fils, après s’être incarné, « s’est assis corporellement » (n° 663). Là, il est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25).",
+   "texte": "Jésus “fut enlevé au ciel”, lui qui en était descendu. Il l’avait dit à Nicodème : “Nul n’est monté au ciel, sinon celui qui est descendu du ciel, le Fils de l’homme” (Jean 3:13). Le Catéchisme lie ces deux mouvements : seul celui qui est « sorti du Père » peut « retourner au Père ». Laissée à ses forces, l’humanité n’a pas accès à la maison du Père ; « le Christ seul a pu ouvrir cet accès à l’homme » (n° 661).",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (n° 663)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (CEC 661)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Jean 3:13)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "marc",
@@ -1184,6 +1177,11 @@
    "livre": "marc",
    "ref": "15:37",
    "raison": "La valeur rédemptrice de la mort du Christ est portée par 10:45 et 14:24, sa mort réelle par 15:46, et ce que révèle sa mort par 15:38-39."
+  },
+  {
+   "livre": "marc",
+   "ref": "12:36",
+   "raison": "L’idée (David appelle le Messie “mon Seigneur”, et Jésus s’attribue ainsi de façon voilée le titre de Seigneur, Catéchisme n° 447) est portée par la note de Luc 20:44 ; l’Esprit Saint qui parle par l’auteur sacré, par Actes 28:25 ; la droite du Père, par Psaumes 110:1."
   }
  ],
  "journal": "Dernier passage de l’unité 33 (Marc 1 à 16), à partir de relu-33.json (décisions « action »/« apres » reprises). 1) Humaniser : la skill humaniser a été appliquée note par note, en mode intégré, aux 110 notes gardées (4:39, note validée de fixes.json, est reprise telle quelle). Les notes étaient déjà propres ; 13 ont reçu des retouches de forme, sans perte ni ajout de fait, de citation ou de référence : la formule d’annonce « Le Catéchisme le dit : », répétée dans 17 notes, est fondue dans la phrase là où elle ne faisait qu’introduire (1:25, 2:28, 3:14, 8:34, 9:24, 10:15, 12:27, 15:18, 15:46, 16:7) ; 3:14 réunit aussi les deux annonces successives (« le dit », « le montre ») ; 1:41 corrige la tournure bancale « et sa volonté le dit » ; 13:13 corrige « l’Ave Maria […] quand il prie Marie » ; 6:3 ramené sous la limite de longueur (86 mots signalés) en retirant « dans l’Ancien Testament », sans perte de fait. Une précision de fait : 12:27 disait que la foi en la résurrection repose « sur la confiance en Dieu » ; le Catéchisme (n° 993, vérifié sur vatican.va) dit « sur la foi en Dieu », d’où la correction. 2) Notes ajoutées ou rétablies par le relecteur : aucune (relu-33 a les mêmes 122 références et les mêmes actions qu’ecrit-33 ; ses corrections portent sur des notes déjà écrites). 3) Versets sans note : Marc 1 à 16 parcourus verset par verset. Candidats écartés parce qu’une autre note porte déjà l’idée : 1:3 (Matthieu 3:3), 1:10 (Matthieu 3:16, Isaïe 63:19, Marc 15:38), 2:20 (Matthieu 9:15, Luc 5:35), 4:12 (Isaïe 6:10), 4:30-32 (Matthieu 13:31), 5:41 (Actes 9:40, Marc 5:39), 7:37 (Matthieu 11:5, Luc 7:22, Isaïe 35:4), 9:37 (Matthieu 10:40), 9:48 (Isaïe 66:24, Marc 9:43), 12:6 (Marc 9:7), 13:31 (Isaïe 40:8), 14:27 (Zacharie 13:7), 14:34 (Luc 22:44), 16:2 (Luc 24:1, Jean 20:1), 16:17 (Actes 2:4) ; d’autres (1:24, 1:31, 5:36, 9:41, 9:50, 10:29-30, 10:52, 14:21, 15:24…) n’ont pas paru porter un point de foi assez fort et propre. Deux notes nouvelles, faits vérifiés à la source puis passées par humaniser : Marc 8:35 (Marc seul ajoute « et de l’Évangile », comparé à Matthieu 16:25 et Luc 9:24 dans la Chérubin et au grec sur biblehub ; Gaudium et spes n° 24, fragments cités vérifiés sur vatican.va, avec sa note 43 qui renvoie à Luc 17:33) et Marc 15:31 (même verbe *sōzō*, à la même forme *sōsai*, qu’en Marc 8:35, vérifié sur biblehub ; Catéchisme n° 616 vérifié sur vatican.va et rendu en paraphrase ; Jean 13:1 copié de la Chérubin). Aucune parallèle de ces deux versets (Matthieu 16:25, Luc 9:24, Luc 17:33, Jean 12:25, Matthieu 27:42, Luc 23:35) n’a de note dans les autres unités. 4) Suppressions : les 11 suppressions de relu-33 sont gardées avec leur raison telle quelle. 5) Contrôle par script (controle.py) : aucune alerte sur le fichier final."

@@ -100,16 +100,6 @@
   },
   {
    "livre": "2-chroniques",
-   "ref": "7:3",
-   "texte": "Devant la gloire du Seigneur, le peuple tombe “le visage contre terre”. C’est l’adoration, « la première attitude de l’homme qui se reconnaît créature devant son Créateur » (Catéchisme, n° 2628). Paul annonce que cette adoration revient à Jésus : “qu’au nom de Jésus tout genou fléchisse, au ciel, sur la terre et sous la terre” (Philippiens 2:10).",
-   "origine": "relue",
-   "sources": [
-    "vatican.va, Catéchisme de l’Église catholique (IntraText FRA0013), n° 2628",
-    "Chérubin : Philippiens 2:10"
-   ]
-  },
-  {
-   "livre": "2-chroniques",
    "ref": "7:14",
    "texte": "Dieu dit ce qu’il attend de son peuple : s’humilier, prier, chercher son visage, se détourner “de ses mauvais chemins”. Ce dernier verbe traduit l’hébreu *shouv*, « faire demi-tour », le verbe qui dit la conversion dans la Bible. Le Catéchisme la décrit comme « une réorientation radicale de toute la vie, un retour, une conversion vers Dieu de tout notre cœur » (n° 1431). À ce retour répond la promesse : Dieu écoute, pardonne et guérit.",
    "origine": "relue",
@@ -832,6 +822,11 @@
    "livre": "esdras",
    "ref": "7:6",
    "raison": "La note conviendrait sous tout verset qui nomme la Loi ; l’étude et l’enseignement de la Loi sont portés par 7:10."
+  },
+  {
+   "livre": "2-chroniques",
+   "ref": "7:3",
+   "raison": "L’idée (le peuple tombe face contre terre : l’adoration, Catéchisme n° 2628) est portée par la note de Lévitique 9:24, qui cite déjà ce verset ; l’adoration rendue à Jésus (Philippiens 2:10) est la note de Philippiens 2:10 et d’Isaïe 45:23."
   }
  ],
  "journal": "Dernier passage fait depuis relu-11.json (2 Chroniques 1 à 36, Esdras 1 à 8). 76 notes finales, toutes « relue » ; 20 suppressions, raisons gardées telles quelles. Aucune note n’avait été ajoutée ni rétablie par le relecteur (relu-11 et ecrit-11 ont les mêmes 96 références et les mêmes actions), et aucune note de l’unité ne figure dans fixes.json. Humaniser (mode intégré) appliqué une à une aux 76 notes. La plupart, déjà sobres, restent telles quelles ; retouches : 2 Chroniques 5:13 (le refrain répété à chaque verset du Psaume 136 est “car son amour fidèle est éternel”, non “car il est bon”, qui n’ouvre que le verset 1 : phrase corrigée d’après la Chérubin, et tournure « C’est au moment où… que » allégée) ; 6:30 (deux phrases fondues, « L’Église en tire une règle… Elle enseigne que » devenait redondant) ; 6:36 (phrase du concile de Trente trop longue, coupée en deux, faits gardés : canon 23 de la VIe session, péchés véniels, privilège de la Vierge) ; 6:41 (86 mots, ramenée sous 85 sans perte de fait) ; 7:3 (« Le Catéchisme le formule ainsi » remplacé par « C’est l’adoration, … ») ; 12:8 (« Le Catéchisme le dit » répété dans l’unité : « l’explique ») ; 24:22 (virgule remplacée par deux-points, phrase finale détachée) ; 36:23 (« se sait elle aussi » allégé) ; Esdras 1:1 (« Le Catéchisme le dit de toute l’histoire », formule déjà employée en 22:11, remplacée par une incise). Versets sans note parcourus verset par verset : 2 Chroniques 1 à 36 et Esdras 1 à 8 (Esdras 9 et 10 relèvent de l’unité 12). Aucune note nouvelle : les points forts restés sans note sont déjà portés ailleurs. Dans l’unité : la gloire et la nuée (5:14, 7:1-2) par 5:13 et 7:3 ; le Dieu sans égal qui garde l’Alliance (6:14-15) et la promesse à David (6:42, 21:7) par 13:5 et 23:11 ; la recherche de Dieu (12:14, 15:4, 15:15, 26:5, 31:21) par 15:2 et 34:3 ; le cœur sans partage (15:17, 25:2) par 16:9 ; l’abandon réciproque (24:20) par 15:2 ; « il y a plus avec nous » (32:7-8) par 16:9 et 20:15 ; le cœur de Dieu sur celui qui le cherche malgré l’impureté (30:19) par 30:18 et 6:30 ; Manassé humilié (33:12) par 33:13 ; Josias attendri (34:27) par 34:19 ; les messagers envoyés sans cesse (36:15) par 36:16 ; l’édit de Cyrus (36:22, Esdras 1:2-3) par 36:23 et Esdras 1:1 ; la main bienveillante de Dieu (Esdras 7:9, 7:28, 8:18, 8:31) par Esdras 8:22 ; le roi dont Dieu tourne le cœur (Esdras 6:22) par Esdras 7:27 ; l’holocauste avant les fondations (Esdras 3:6) par 3:2 ; joie et pleurs mêlés (3:13) par 3:12 ; l’exaucement du jeûne (8:23) par 8:21. Dans d’autres unités : Abraham « ton ami » (2 Chroniques 20:7) par Isaïe 41:8 et Sagesse 7:27 ; les brebis sans berger (18:16) par 1 Rois 22:17, Nombres 27:17 et Marc 6:34 ; la confession « Nous avons péché » (6:37-38) par 1 Rois 8:47 ; le roi assis sur le trône du Seigneur (9:8) par 1 Chroniques 29:23 ; le feu du ciel sur le sacrifice (7:1) par Lévitique 9:24 et 1 Rois 18:38. Remarque laissée au jugement de l’IA principale : 2 Chroniques 7:3 et Lévitique 9:24 citent tous deux le Catéchisme, n° 2628, sur l’adoration ; 7:3 garde son point propre (l’adoration due à Jésus, Philippiens 2:10). Vérification par script (controle.py) : références présentes dans les deux Bibles, citations de la Chérubin mot pour mot, espaces insécables, apostrophes courbes, aucun tiret, longueurs entre 40 et 85 mots. Les 10 alertes restantes sont des citations « sans référence » dont la référence suit plus loin dans la même phrase, vérifiées à la main dans la Chérubin du site : Genèse 22:2 (3:1), Nombres 18:19 et Luc 1:32 (13:5), Siracide 38:9 (16:12), Luc 11:51 (24:22), Luc 10:34 (28:15), Hébreux 10:11 (29:24), 1 Corinthiens 9:13 (31:4), Hébreux 4:12 et Actes 2:37 (34:19)."

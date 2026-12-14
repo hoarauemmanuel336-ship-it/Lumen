@@ -124,12 +124,12 @@
   {
    "livre": "isaie",
    "ref": "44:3",
-   "texte": "Dieu met côte à côte l’eau versée sur le sol assoiffé et son Esprit répandu sur la descendance de Jacob. Jésus reprend l’image : “Si quelqu’un a soif, qu’il vienne à moi, et qu’il boive”, et l’évangéliste explique : “Il parlait de l’Esprit que devaient recevoir ceux qui croiraient en lui” (Jean 7:37-39). L’Esprit Saint est cette eau vive, que le Catéchisme dit jaillir « du Christ crucifié » (n° 694) et que reçoit le baptisé.",
+   "texte": "Les deux moitiés du verset se répondent : “mon Esprit” sur ta descendance, “ma bénédiction” sur tes rejetons. La bénédiction promise, c’est l’Esprit. Paul lit de la même façon la promesse faite à Abraham : le Christ a été crucifié “afin que, dans le Christ Jésus, la bénédiction d’Abraham parvienne aux nations, et que par la foi nous recevions l’Esprit promis” (Galates 3:14). La descendance de Jacob s’ouvre à tous les croyants, et le don que Dieu leur promet est l’Esprit Saint lui-même.",
    "origine": "nouvelle",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
-    "contenu/bible.json (Chérubin, Jean 7:37-39 et Isaïe 44:3, vérification locale)"
-   ]
+    "contenu/bible.json : Isaïe 44:3, Galates 3:13-14 (Chérubin)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "isaie",

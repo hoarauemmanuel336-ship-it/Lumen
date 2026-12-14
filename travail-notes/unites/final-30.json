@@ -570,12 +570,13 @@
   {
    "livre": "zacharie",
    "ref": "11:13",
-   "texte": "Le berger jette les trente pièces “dans la maison du Seigneur, au potier”. Matthieu retrouve ce geste à la Passion : Judas jette l’argent dans le sanctuaire, et les grands prêtres en achètent “le champ du Potier” (Matthieu 27:5-7). L’évangéliste y reconnaît l’Écriture accomplie (Matthieu 27:9-10). L’Église l’enseigne : la mort violente de Jésus « n’a pas été le fruit du hasard », elle appartient au dessein de Dieu, qui l’avait « annoncé par avance dans l’Écriture » (Catéchisme, n° 599 et 601).",
+   "texte": "C’est le Seigneur qui parle : “ce beau prix auquel ils m’ont estimé”. L’hébreu *yaqarti*, « j’ai été estimé », est à la première personne : en méprisant le berger qu’il a envoyé, le peuple a mis un prix sur Dieu lui-même. À la Passion, les grands prêtres achètent avec l’argent de Judas “le champ du Potier” (Matthieu 27:7), et Matthieu cite la prophétie sur “le prix de celui qui fut estimé” (Matthieu 27:9). Celui qu’on a livré pour trente pièces est le Seigneur en personne.",
    "origine": "retablie",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 599 et 601)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://biblehub.com/interlinear/zechariah/11-13.htm (yā·qar·tî, « I was valued », dans la parole du Seigneur)",
+    "contenu/bible.json : Zacharie 11:13, Matthieu 27:5-9 (Chérubin)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "zacharie",

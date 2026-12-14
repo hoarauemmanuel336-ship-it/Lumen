@@ -315,13 +315,14 @@
   {
    "livre": "2-corinthiens",
    "ref": "5:8",
-   "texte": "Paul attend d’être “auprès du Seigneur” dès qu’il aura quitté son corps, sans attendre la fin des temps. Le pape Benoît XII l’a défini en 1336, dans la constitution Benedictus Deus : les âmes des saints, entièrement purifiées, voient Dieu face à face aussitôt après leur mort, « avant même la résurrection dans leur corps et le Jugement général » (Catéchisme, n° 1023). Paul le dit aussi aux Philippiens : “j’ai le désir de partir et d’être avec le Christ” (Philippiens 1:23).",
+   "texte": "Paul voudrait “quitter ce corps pour demeurer auprès du Seigneur”. Le Catéchisme cite ces mots pour dire ce qu’est la mort chrétienne : pour ressusciter avec le Christ, il faut mourir avec lui, et dans ce départ l’âme est séparée du corps. Elle lui sera réunie le jour de la résurrection des morts (n° 1005). Au-delà de sa mort, le chrétien attend donc la résurrection de sa propre chair.",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P2H.HTM (CEC 1023)",
-    "https://www.vatican.va/content/benedictus-xii/la/documents/constitutio-benedictus-deus-29-ian-1336.html",
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1005)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "2-corinthiens",
@@ -406,16 +407,6 @@
    "origine": "relue",
    "sources": [
     "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1013)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
-  },
-  {
-   "livre": "2-corinthiens",
-   "ref": "6:16",
-   "texte": "Paul assemble des paroles de la Loi et des prophètes, dont celle-ci : “Je marcherai au milieu de vous, je serai votre Dieu, et vous serez mon peuple” (Lévitique 26:12). La présence que Dieu promettait à Israël habite maintenant son peuple lui-même. L’Église est le temple de l’Esprit Saint, et saint Augustin le dit ainsi : ce que l’âme est à nos membres, l’Esprit Saint l’est aux membres du Christ (Catéchisme, n° 797).",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 797)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
    ]
   },
@@ -588,24 +579,15 @@
   },
   {
    "livre": "2-corinthiens",
-   "ref": "13:5",
-   "texte": "Pour savoir s’ils sont “dans la foi”, Paul renvoie les Corinthiens à une présence : “Jésus Christ est en vous”. S’examiner, c’est vérifier qu’on demeure en lui. Dieu vient en effet habiter le croyant, comme Jésus l’a promis : “mon Père l’aimera, nous viendrons vers lui et, chez lui, nous ferons notre demeure” (Jean 14:23). Le Catéchisme l’enseigne : « dès maintenant nous sommes appelés à être habités par la Très Sainte Trinité » (n° 260).",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P18.HTM (CEC 260)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
-  },
-  {
-   "livre": "2-corinthiens",
    "ref": "13:12",
-   "texte": "Le “saint baiser” s’échangeait quand l’Église était rassemblée. Au IIe siècle, saint Justin décrit l’Eucharistie : les prières achevées, les chrétiens se saluent par un baiser, puis on apporte le pain et la coupe à celui qui préside (Première Apologie, 65). La messe garde ce geste dans le rite de la paix, avant la communion : l’Église y implore « la paix et l’unité pour elle-même et toute la famille humaine » (Présentation générale du Missel romain, n° 82).",
+   "texte": "Paul appelle “saints” tous les croyants, et ceux d’une Église saluent ceux d’une autre. Ce lien entre baptisés, le Symbole des Apôtres le nomme « la communion des saints », juste après « la sainte Église catholique ». Pour le Catéchisme, les deux articles disent la même réalité. Il cite Nicétas : « Qu’est-ce que l’Église sinon l’assemblée de tous les saints ? », et il conclut : « La communion des saints est précisément l’Église » (n° 946).",
    "origine": "relue",
    "sources": [
-    "https://www.newadvent.org/fathers/0126.htm (Justin, 1 Apol. 65)",
-    "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_fr.html (PGMR 82)",
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM (CEC 946)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "2-corinthiens",
@@ -668,6 +650,16 @@
    "livre": "2-corinthiens",
    "ref": "12:15",
    "raison": "Le don de soi du pasteur est déjà porté par 4:5 (ministère comme service) et 11:28 (souci de toutes les Églises) ; la note actuelle s’appuie sur le droit canonique, sans point de foi propre."
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "6:16",
+   "raison": "L’idée (la formule de l’Alliance accomplie : Dieu habite son peuple, devenu son temple) est portée par Lévitique 26:12 et Ézéchiel 37:27, qui citent ce verset, et par Apocalypse 21:3 pour son terme ; l’Église temple de l’Esprit, avec saint Augustin au Catéchisme n° 797, est sous 1 Corinthiens 3:16, qui la porte mieux."
+  },
+  {
+   "livre": "2-corinthiens",
+   "ref": "13:5",
+   "raison": "L’idée (le Christ habite le croyant, Catéchisme n° 260) est portée par Jean 14:23, que la note citait et qui la porte mieux ; l’examen de soi et l’incertitude sur son propre état de grâce sont sous 1 Corinthiens 4:4 et Philippiens 3:11 (Catéchisme n° 2005)."
   }
  ],
  "journal": "Dernier passage de l’unité 43 (1 Corinthiens 16 ; 2 Corinthiens 1 à 13), à partir de relu-43.json (décisions « action »/« apres » reprises ; aucune note de fixes.json dans ces livres, aucun point de points-finale.json pour l’unité). 1) Humaniser : la skill humaniser a été appliquée note par note, en mode intégré, aux 57 notes gardées. La plupart étaient déjà nettes et restent telles quelles ; six ont reçu des retouches de forme, sans perte de fait, de citation ni de référence : 5:17 (contraste « ne purifie pas seulement…, il fait » remplacé par une phrase directe), 1:9 (« Il en tire une leçon » allégé), 1:20 et 6:16 (chute finale qui redisait le verset coupée), 4:10 (liaison « Paul peut dire » corrigée). Une correction de fait, en 11:2 : la note disait que l’Église garde la foi « qu’elle a reçue de son Époux » ; Lumen gentium n° 64, relu sur vatican.va, dit qu’elle est vierge « ayant donné à son Epoux sa foi, qu’elle garde intègre et pure » ; la note est réécrite en ce sens et sa chute en aphorisme (« Sa virginité est sa fidélité ») remplacée par l’« unique époux » du verset. 2) Notes ajoutées ou rétablies par le relecteur : aucune (relu-43 a les mêmes 67 références qu’ecrit-43 ; le relecteur a corrigé 13 notes et changé 11:3 de « réécrire » en « supprimer », sans rien ajouter ni rétablir). 3) Versets sans note : 1 Corinthiens 16 et 2 Corinthiens 1 à 13 parcourus verset par verset. Une note nouvelle : 2 Corinthiens 2:15 (« la bonne odeur du Christ »), que le Catéchisme cite au n° 1294 pour dire le sens de l’onction du saint chrême à la confirmation ; *euōdia* vérifié sur biblehub (G2175), n° 1289 et 1294 relus sur vatican.va, citation reprise mot pour mot. Candidats écartés parce qu’une autre note porte déjà l’idée : 1 Co 16:19 (Église domestique, Romains 16:5), 1 Co 16:20 (saint baiser, Romains 16:16 et 2 Co 13:12), 2 Co 1:10-11 (intercession, Colossiens 4:12), 1:18-19 (fidélité de Dieu, 1:20), 3:16 (le voile ôté, 3:14 et Exode 34:33), 4:13 (la foi qui parle, Romains 10:10), 4:14 et 5:2-4 (résurrection des corps, 1 Corinthiens 15), 4:18 (5:7), 5:5 (l’Esprit comme acompte, 1:22), 5:15 (5:14), 5:19 (5:18), 6:1 (collaborer à la grâce, 1 Corinthiens 3:9 et 15:10), 10:17 (Jérémie 9:23), 12:8 (prière non exaucée à la lettre, Hébreux 5:7 et Jacques 4:3), 12:10 (12:9), 13:11 (Dieu d’amour, 1 Jean 4). Les autres versets (voyages, salutations, collecte, défense de Paul, liste de ses épreuves) ne portent pas de point de foi propre. 4) Suppressions : les 10 suppressions de relu-43 sont gardées avec leur raison telle quelle. 5) Contrôle : controle.py sur ce fichier, 0 alerte. 6) Doublons possibles avec d’autres unités, signalés pour la vérification d’ensemble et non tranchés ici : 2 Co 13:12 et Romains 16:16 (saint baiser, Justin, Première Apologie 65, rite de la paix) ; 2 Co 5:8 et Philippiens 1:23 (Benedictus Deus, Catéchisme n° 1023, Philippiens 1:23 cité dans les deux) ; 2 Co 6:16 et 1 Corinthiens 3:16 (même citation de saint Augustin, n° 797) ; 2 Co 13:5 et Jean 14:23 (même citation du n° 260) ; 2 Co 3:14 et Exode 34:33 (voile de Moïse, adage d’Augustin, n° 129) ; 2 Co 12:9 et 1 Maccabées 3:19 (n° 273)."

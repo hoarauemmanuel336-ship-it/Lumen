@@ -1,0 +1,174 @@
+{
+ "decisions": [
+  {
+   "unite": 4,
+   "livre": "nombres",
+   "ref": "3:4",
+   "action": "supprimer",
+   "raison": "Le verset rappelle la mort de Nadab et Abihou ; l’idée de leur « feu profane » (en hébreu esh zarah : le culte se reçoit de Dieu et ne s’invente pas) est portée par la note de Lévitique 10:1, verset d’où vient le récit, que cette note citait.",
+   "remarque": "Même mot hébreu, même idée ; Lévitique 10:1 est le récit source, Nombres 3:4 un simple rappel.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 3,
+   "livre": "levitique",
+   "ref": "16:14",
+   "action": "supprimer",
+   "raison": "L’idée (le propitiatoire, en grec hilastērion, appliqué au Christ) est portée par la note de Romains 3:25, qui cite Lévitique 16:15 ; le rite annuel du grand prêtre et le sang du Christ sont aussi la note d’Hébreux 9:12, qui cite Lévitique 16:14-15.",
+   "remarque": "Le point de foi est l’énoncé de Paul : il reste sous Romains 3:25. Le chapitre 16 garde ses notes de 16:2, 16:21 et 16:29. Le renvoi au Catéchisme n° 433, propre à cette note, disparaît avec elle.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 3,
+   "livre": "levitique",
+   "ref": "2:2",
+   "action": "supprimer",
+   "raison": "L’idée (la « part de mémorial », en grec mnēmosynon, reprise pour les prières et les aumônes de Corneille, reçues par Dieu comme une offrande) est portée par la note d’Actes 10:4, qui cite Lévitique 2:9.",
+   "remarque": "La doctrine (prière et aumône comme sacrifice, Hébreux 13:16) est l’énoncé d’Actes 10:4 ; Lévitique 2:2 ne portait que la moitié lexicale de la même idée.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 3,
+   "livre": "levitique",
+   "ref": "23:16",
+   "action": "supprimer",
+   "raison": "L’idée (la Pentecôte, cinquantième jour, où la Pâque du Christ s’accomplit dans l’effusion de l’Esprit, Catéchisme n° 731) est portée par la note d’Actes 2:1, qui cite Lévitique 23:16.",
+   "remarque": "Le point de foi tient à l’événement d’Actes 2:1. Signalé hors de ma liste : Nombres 28:26 et 2 Maccabées 12:32 portent la même idée avec le même n° 731.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 3,
+   "livre": "levitique",
+   "ref": "13:46",
+   "action": "supprimer",
+   "raison": "L’idée (Jésus touche le lépreux tenu hors du camp, et c’est le lépreux qui devient pur) est portée par la note de Marc 1:41, qui cite Lévitique 13:46, et par celle de Matthieu 8:3.",
+   "remarque": "Le geste est celui de Marc 1:41 ; la note de Lévitique 13:46 était un commentaire de Marc. Le n° 1503 du Catéchisme reste sous Jean 5:6.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 15,
+   "livre": "job",
+   "ref": "19:25",
+   "action": "modifier",
+   "texte": "“Rédempteur” traduit l’hébreu *go’el*, le proche parent qui rachète et défend les siens. Job n’en a plus : “Mes proches m’ont laissé, mes intimes m’ont oublié” (Job 19:14). Il affirme pourtant que son défenseur est vivant et que, le dernier, il se lèvera pour lui. La lettre aux Hébreux dit du Christ ressuscité ce que Job espérait : il est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25). Le croyant n’est jamais sans défenseur auprès de Dieu.",
+   "sources": [
+    "https://biblehub.com/text/job/19-25.htm (Strong 1350)",
+    "Bible Chérubin du site : Job 19:14, Job 19:25, Hébreux 7:25"
+   ],
+   "remarque": "Le go’el appliqué au Christ, notre parent (Hébreux 2:11 et 2:17), reste sous Lévitique 25:25, verset qui institue le droit de rachat. Job 19:25 reçoit son angle propre : le défenseur vivant de celui que ses proches ont abandonné (19:14), et le Christ « toujours vivant pour intercéder » (Hébreux 7:25, qui a sa note propre, partie d’un autre point). La résurrection de la chair et la vision de Dieu restent sous Job 19:26 et 19:27. Passée par humaniser.",
+   "raison": ""
+  },
+  {
+   "unite": 18,
+   "livre": "proverbes",
+   "ref": "23:11",
+   "action": "supprimer",
+   "raison": "L’idée propre du verset (Dieu prend lui-même la cause de l’orphelin, qui n’a plus personne pour le défendre) est portée par la note de Proverbes 22:22, qui cite Proverbes 22:23 et le Catéchisme n° 1867 ; le go’el, appliqué au Christ, est la note de Lévitique 25:25.",
+   "remarque": "Pr 23:10-11 redit Pr 22:22-23. La note reprenait aussi Job 19:25 et Hébreux 2:11.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 11,
+   "livre": "2-chroniques",
+   "ref": "7:3",
+   "action": "supprimer",
+   "raison": "L’idée (le peuple tombe face contre terre : l’adoration, Catéchisme n° 2628) est portée par la note de Lévitique 9:24, qui cite déjà ce verset ; l’adoration rendue à Jésus (Philippiens 2:10) est la note de Philippiens 2:10 et d’Isaïe 45:23.",
+   "remarque": "Les deux moitiés de la note étaient portées ailleurs ; le refrain « son amour fidèle est éternel » est la note de Psaumes 136:1.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 13,
+   "livre": "1-maccabees",
+   "ref": "1:41",
+   "action": "modifier",
+   "texte": "Antiochus veut “un seul peuple”, et le verset suivant en dit le prix : “que chacun abandonnât ses coutumes” (1 Maccabées 1:42). Dieu aussi rassemble un seul peuple, tiré de toutes les nations, et Vatican II dit comment : l’Église « ne retire rien aux richesses temporelles de quelque peuple que ce soit » ; elle assume « les ressources et les formes de vie des peuples en ce qu’elles ont de bon », et « elle les purifie, elle les renforce, elle les élève » (Lumen gentium, n° 13).",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 13)",
+    "Bible Chérubin du site : 1 Maccabées 1:41-42"
+   ],
+   "remarque": "Dignitatis humanae n° 2 reste sous 2 Maccabées 6:6, qui le cite mot pour mot. 1 Maccabées 1:41 reçoit l’angle propre de « un seul peuple » : l’unité imposée en effaçant les coutumes, face à l’unité du Peuple de Dieu qui assume ce que les peuples ont de bon (Lumen gentium 13, citations vérifiées sur vatican.va). Isaïe 19:25 cite une autre phrase du même n° 13 (l’appel de tous). Passée par humaniser.",
+   "raison": ""
+  },
+  {
+   "unite": 13,
+   "livre": "1-maccabees",
+   "ref": "1:62",
+   "action": "supprimer",
+   "raison": "L’idée (mourir plutôt que de trahir l’Alliance : le martyre, « suprême témoignage rendu à la vérité de la foi », Catéchisme n° 2473) est portée par la note de 2 Maccabées 6:19, sur Éléazar ; l’espérance de la résurrection des martyrs est la note de 2 Maccabées 7:9.",
+   "remarque": "Angle de repli envisagé (Veritatis splendor 90-91, actes jamais permis) : déjà porté par Marc 6:18. Le n° 2473 est cité sous une douzaine de notes.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 21,
+   "livre": "ecclesiastique",
+   "ref": "44:16",
+   "action": "modifier",
+   "texte": "Le grec dit *hypodeigma metanoias*, « exemple de conversion » : la *metanoia* est le retournement de la pensée et du cœur vers Dieu. La Genèse montre ce que fut la vie d’Hénok : il “marcha avec Dieu pendant trois cents ans” (Genèse 5:22). Se convertir, c’est marcher avec Dieu jour après jour. Le Catéchisme le dit des baptisés : l’appel du Christ à la conversion « continue à retentir dans la vie des chrétiens », et cette « seconde conversion est une tâche ininterrompue » (n° 1428).",
+   "sources": [
+    "https://freely-given.org/OBD/par/SIR/C44V16.htm (grec : ὑπόδειγμα μετανοίας)",
+    "https://www.vatican.va/archive/FRA0013/__P44.HTM (n° 1428)",
+    "Bible Chérubin du site : Siracide 44:16, Genèse 5:22 ; Séraphin : « exemple de conversion »"
+   ],
+   "remarque": "Hébreux 11:5-6 (plaire à Dieu par la foi) reste sous Genèse 5:24, verset source. Siracide 44:16 reçoit l’angle de son mot propre, « modèle de conversion » : la conversion comme marche continue avec Dieu (Catéchisme n° 1428, vérifié). Distinct des notes sur la conversion comme grâce (Actes 11:18, 2 Timothée 2:25). Passée par humaniser.",
+   "raison": ""
+  },
+  {
+   "unite": 17,
+   "livre": "psaumes",
+   "ref": "111:10",
+   "action": "supprimer",
+   "raison": "L’idée (la crainte du Seigneur, commencement de la sagesse, don de l’Esprit annoncé par Isaïe 11:2, Catéchisme n° 1831) est portée par la note de Proverbes 1:7 ; la crainte filiale l’est par celle de Siracide 1:14.",
+   "remarque": "Même phrase biblique, même appui (Isaïe 11:2, n° 1831). Les autres angles possibles (crainte servile et filiale, n° 1828) sont déjà sous 1 Jean 4:18 et Siracide 1:14.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 32,
+   "livre": "matthieu",
+   "ref": "26:11",
+   "action": "rien",
+   "remarque": "La note de Matthieu 26:11 existe (unité 32) et porte toute l’idée de Deutéronome 15:11 (commandement d’ouvrir la main, Catéchisme n° 2449). Remarque : dans les final-N.json, Deutéronome 15:11 est encore parmi les notes (unité 5) et sa suppression ne figure ni dans les final-N.json ni dans ensemble-B ou ensemble-C : la raison à reporter doit nommer Matthieu 26:11.",
+   "texte": "",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "unite": 2,
+   "livre": "exode",
+   "ref": "3:6",
+   "action": "rien",
+   "remarque": "La note porte la résurrection (Marc 12:27, Catéchisme n° 993), pas le voile : aucun doublon avec 2 Corinthiens 3:14.",
+   "texte": "",
+   "raison": "",
+   "sources": []
+  },
+  {
+   "unite": 2,
+   "livre": "exode",
+   "ref": "34:33",
+   "action": "supprimer",
+   "raison": "L’idée (le voile de Moïse, qui couvre le sens de l’ancienne Alliance et que le Christ ôte ; l’adage de saint Augustin, Catéchisme n° 129) est portée par la note de 2 Corinthiens 3:14, qui cite Exode 34:33-35 ; le visage rayonnant de Moïse est la note d’Exode 34:29.",
+   "remarque": "Le point de foi est l’interprétation de Paul. Dei Verbum n° 16 disparaît avec la note, mais 2 Corinthiens 3:14 cite le même adage par le n° 129.",
+   "texte": "",
+   "sources": []
+  },
+  {
+   "unite": 14,
+   "livre": "1-maccabees",
+   "ref": "3:19",
+   "action": "supprimer",
+   "raison": "L’idée (Dieu sauve par le petit nombre ; sa puissance se déploie dans la faiblesse) est portée par la note de 1 Samuel 14:6, dont Judas reprend les mots (1 Maccabées 3:18) et qui cite 2 Corinthiens 12:9, et par la note de 2 Corinthiens 12:9 (Catéchisme n° 273).",
+   "remarque": "La vertu de force (n° 1808) est déjà portée pour Judas par 1 Maccabées 9:10 ; aucun autre angle propre.",
+   "texte": "",
+   "sources": []
+  }
+ ]
+}

@@ -716,14 +716,14 @@
   {
    "livre": "romains",
    "ref": "8:16",
-   "texte": "“Atteste” traduit le grec *symmartyrei*, « témoigne avec » : l’Esprit joint son témoignage à celui de notre esprit et donne au baptisé la confiance d’un fils. Ce n’est pas une certitude de foi d’être en état de grâce : selon le concile de Trente, nul ne peut le savoir d’une certitude exempte d’erreur (session 6, chapitre 9). Jeanne d’Arc, interrogée par ses juges, répondit : « Si je n’y suis, Dieu m’y veuille mettre ; si j’y suis, Dieu m’y veuille garder » (Catéchisme, n° 2005).",
+   "texte": "“Atteste” traduit le grec *symmartyrei*, « témoigne avec » : l’Esprit Saint joint son témoignage à celui de notre esprit. Saint Thomas d’Aquin explique comment il le rend : par l’amour filial qu’il produit en nous, sans paroles extérieures qui frapperaient l’oreille (Commentaire sur l’épître aux Romains, n° 645). Le baptisé qui aime Dieu comme un fils aime son père porte en lui ce témoignage, car cet amour est l’œuvre de l’Esprit qui fait de lui un enfant de Dieu.",
    "origine": "nouvelle",
    "sources": [
-    "https://biblehub.com/greek/4828.htm (symmartyreō, « témoigner avec », Romains 8:16)",
-    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (session 6, chapitre 9)",
-    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (Catéchisme, n° 2005)",
-    "Bible Chérubin du site (contenu/bible.json)"
-   ]
+    "https://biblehub.com/greek/4828.htm",
+    "https://catenabible.com/com/574f80193c6effa740ddd737 (Thomas d’Aquin, Commentaire sur Romains, n° 645)",
+    "contenu/bible.json : Romains 8:16 (Chérubin)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "romains",

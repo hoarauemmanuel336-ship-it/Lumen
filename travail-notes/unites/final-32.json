@@ -552,16 +552,6 @@
   },
   {
    "livre": "matthieu",
-   "ref": "22:44",
-   "texte": "Jésus cite le Psaume 110, où David appelle “mon Seigneur” le roi que Dieu fait asseoir à sa droite (Psaumes 110:1). Si le Messie est le Seigneur de David, il est plus que son descendant, et personne ne sait lui répondre (Matthieu 22:46). L’Église confesse que le Christ ressuscité siège à la droite du Père ; le Catéchisme explique avec saint Jean Damascène que cette droite désigne « la gloire et l’honneur de la divinité » (n° 663).",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (CEC 663)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
-  },
-  {
-   "livre": "matthieu",
    "ref": "23:9",
    "texte": "Jésus réserve à Dieu le nom de Père au sens plein, car toute paternité vient de lui : Paul fléchit les genoux “devant le Père, de qui toute famille, au ciel et sur la terre, tient son nom” (Éphésiens 3:14-15). Le Catéchisme le résume : « La paternité divine est la source de la paternité humaine » (n° 2214). Paul peut donc se dire père de ceux qu’il a fait naître à la foi : “c’est moi qui, par l’Évangile, vous ai engendrés dans le Christ Jésus” (1 Corinthiens 4:15).",
    "origine": "relue",
@@ -700,16 +690,6 @@
    "sources": [
     "https://biblehub.com/interlinear/matthew/25-46.htm (aiōnion deux fois)",
     "https://www.vatican.va/archive/FRA0013/__P2J.HTM (CEC 1033, 1035)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
-  },
-  {
-   "livre": "matthieu",
-   "ref": "26:11",
-   "texte": "Jésus reprend le Deutéronome : “Le pauvre ne disparaîtra jamais du pays”, et Moïse en tirait un commandement : ouvrir largement sa main à son frère (Deutéronome 15:11). La présence des pauvres fonde un devoir. Le Catéchisme précise que cette parole n’ôte rien à la force des anciens oracles contre l’injustice, et que Jésus nous invite à le reconnaître lui-même dans les pauvres, ses frères. Sainte Rose de Lima le disait : « Quand nous servons les pauvres et les malades, nous servons Jésus » (n° 2449).",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2449)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
    ]
   },
@@ -917,6 +897,16 @@
    "livre": "matthieu",
    "ref": "27:9",
    "raison": "Note d’exégèse sur l’attribution de la citation à Jérémie, sans point de foi propre au verset ; elle ne relève pas de la règle des notes, doctrinales et spirituelles."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "22:44",
+   "raison": "L’idée (David appelle le Messie “mon Seigneur”, Catéchisme n° 447) est portée par Luc 20:44 ; la droite du Père, avec saint Jean Damascène au Catéchisme n° 663, est sous Psaumes 110:1, que Jésus cite ici et qui la porte mieux."
+  },
+  {
+   "livre": "matthieu",
+   "ref": "26:11",
+   "raison": "L’idée (la parole de Jésus renvoie au commandement d’ouvrir la main au pauvre) est portée par la note de Deutéronome 15:11, le verset que Jésus reprend, et la présence du Christ dans les pauvres, avec le n° 2449 et sainte Rose de Lima, par la note de Jean 12:8."
   }
  ],
  "journal": "Humaniser : les 85 notes gardées de l’unité (Matthieu 13 à 28) sont passées une à une par la skill humaniser, en mode intégré, puis les 2 notes nouvelles. Aucun fait, citation ni référence n’a changé ; retouches de forme seulement. 1) La formule « Le Catéchisme le dit : » revenait dans 16 notes : elle est fondue dans la phrase dans 16:21, 18:15, 18:22, 19:4, 19:6, 21:42, 22:37, 23:9, 23:11, 24:2, 25:31, 25:40, 26:29, 26:41, 27:32, 28:20 (citations gardées mot pour mot). 2) 14:31 : chute « Ce qui sauve Pierre, c’est le Christ… » rattachée à la phrase précédente. 3) 17:2 : la phrase finale détachée (« Il vient d’annoncer sa Passion ») reliée à la citation du n° 555 (« six jours plus tôt », d’après Matthieu 17:1). 4) 18:10 : « Ils se tiennent devant Dieu », qui redisait « voient sans cesse le visage » du Père, retiré (la note dépassait 85 mots). 5) 24:24 : la première phrase, qui redisait le verset, réduite à « Ces imposteurs pourraient égarer “même les élus” » ; la paraphrase du n° 675 resserrée sur le texte du Catéchisme (« une solution apparente » aux problèmes des hommes, « au prix de l’apostasie de la vérité » ; pseudo-messianisme où l’homme « se glorifie lui-même à la place de Dieu »), revérifié sur vatican.va. 6) « Actes des Apôtres » ramené à « Actes » dans 19:14, 20:22, 21:42, 24:36. Typographie remise d’aplomb partout (espaces insécables). Les 4 suppressions (21:19, 24:15, 26:30, 27:9) sont gardées avec leur raison telle quelle.\nNotes ajoutées ou rétablies par le relecteur : aucune (relu-32 garde les 89 décisions d’ecrit-32, mêmes actions ; 24:24, ajoutée à l’écriture, a déjà été relue et vérifiée par le relecteur : origine « relue »).\nVersets sans note : Matthieu 13:1 à 28:20 parcouru verset par verset dans la Chérubin du site. Candidats écartés parce que leur idée est déjà portée par une note : 17:5 (voix du Père, « écoutez-le » : Marc 9:7, Luc 9:35 ; Trinité : Matthieu 3:17) ; 22:32 (Dieu des vivants : Marc 12:27, Exode 3:6) ; 22:39-40 (double commandement : Marc 12:31, Luc 10:27, Romains 13:10) ; 23:37 (Luc 13:34) ; 24:35 (Luc 21:33, Isaïe 40:8) ; 26:38 (angoisse humaine du Christ : Luc 22:44, Jean 12:27) ; 26:42 (Matthieu 6:10) ; 26:64 (Marc 14:62, Daniel 7:13) ; 27:50 (Luc 23:46, Jean 19:30) ; 27:54 (Marc 15:39) ; 28:1 (Jean 20:1, Luc 24:1) ; 28:10 (« mes frères » : Jean 20:17, Hébreux 2:11) ; 21:5 (Zacharie 9:9) ; 14:14 (compassion : Matthieu 9:36) ; 14:36 (Marc 5:30, Luc 8:46) ; 13:58 (Marc 6:5) ; 16:25 et 16:27 (voisines de 16:24 et 16:26 ; Proverbes 24:12) ; 18:18-19 (18:17, 18:20) ; 18:35 (Matthieu 6:12) ; 19:26 (19:24, Marc 10:27) ; 23:12 (Luc 14:11) ; 25:34 et 25:41 (Matthieu 5:5, 25:46) ; 13:16-17 et 13:43 (13:11, Daniel 12:3). Notes ajoutées : 2. Matthieu 25:21 (« entre dans la joie de ton maître » : la béatitude promise est l’entrée dans la joie de Dieu lui-même ; Catéchisme n° 1720 et 1721 vérifiés sur vatican.va, grec *chara* sur biblehub). Matthieu 28:18 (le Ressuscité reçoit toute autorité au ciel et sur la terre, réponse à « qui t’a donné cette autorité ? » de Matthieu 21:23, même mot grec *exousia* vérifié sur biblehub ; Catéchisme n° 668 vérifié sur vatican.va ; la mission en découle). Matthieu 4:10 (unité 31) cite déjà Matthieu 28:18 en finale, sans en faire son idée. Ces deux notes n’ont pas encore été relues par un autre agent.\nContrôle par script (controle.py) : restent 4 alertes « citation sans référence » où la référence suit plus loin dans la phrase ; vérifiées à la main dans la Chérubin du site : Matthieu 26:26 (note 14:19), Daniel 7:13 (24:30), Deutéronome 15:11 (26:11), 1 Thessaloniciens 4:14 (27:52) : toutes mot pour mot."

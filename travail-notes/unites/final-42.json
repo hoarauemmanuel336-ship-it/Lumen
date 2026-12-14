@@ -411,13 +411,14 @@
   {
    "livre": "1-corinthiens",
    "ref": "8:6",
-   "texte": "Ce verset a déjà la forme d’un credo : “un seul Dieu, le Père, de qui tout vient”, et “un seul Seigneur, Jésus Christ, par qui tout existe”. Dans la Bible grecque, *Kyrios*, « Seigneur », traduisait le nom divin révélé à Moïse ; le donner à Jésus, c’est le reconnaître Dieu (Catéchisme, n° 446). Paul lui attribue aussi la création. Le Credo reprend ces mots : « Je crois en un seul Seigneur, Jésus Christ », « et par lui tout a été fait ».",
+   "texte": "Israël confessait : “le Seigneur notre Dieu est l’unique Seigneur” (Deutéronome 6:4). Paul garde ce Dieu unique (1 Corinthiens 8:4), et il fait entrer Jésus Christ dans la même profession de foi : le Père est “un seul Dieu”, Jésus Christ “un seul Seigneur”, et Paul lui donne ce que Dieu seul fait, puisque tout existe par lui. Le Catéchisme le dit : confesser Jésus Seigneur est le propre de la foi chrétienne, et cela « n’est pas contraire à la foi en Dieu l’Unique » (n° 202).",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
-    "https://dioceseparis.fr/Je-crois-en-Dieu-ou-Credo.html",
-    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 202)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Deutéronome 6:4, 1 Corinthiens 8:4, 8:6)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "1-corinthiens",

@@ -1,0 +1,183 @@
+{
+ "notes": [
+  {
+   "unite": 38,
+   "livre": "actes",
+   "ref": "10:42",
+   "action": "garder",
+   "texte": "Devant Corneille, un païen, Pierre range le jugement parmi ce que les apôtres doivent proclamer. Le verset suivant dit ce qui l’accompagne : “quiconque croit en lui reçoit par son nom le pardon des péchés” (Actes 10:43). Le Catéchisme le dit : « Le message du Jugement dernier appelle à la conversion » tant que dure « le temps favorable, le temps du salut » (n° 1041). Le juge à venir offre dès aujourd’hui son pardon à qui croit en lui.",
+   "verdict": "corrigee",
+   "remarque": "Retiré « l'Église redit ces mots dans le Credo » (la formule du Credo est déjà sous Joël 1:15, Psaumes 96:13 et Matthieu 24:30) et la phrase « celui devant qui tous comparaîtront est aussi celui par qui les péchés sont pardonnés », trop proche de 2 Corinthiens 5:10 (« ce juge est aussi celui qui est mort pour tous ») et de Matthieu 25:31 (n° 679), note dont elle s'était séparée. Angle propre gardé (le jugement annoncé aux païens avec le pardon du verset suivant), appuyé sur le n° 1041, utilisé par aucune autre note ; fragments vérifiés sur vatican.va. Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM (CEC 1041)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Actes 10:43)"
+   ]
+  },
+  {
+   "unite": 42,
+   "livre": "1-corinthiens",
+   "ref": "8:6",
+   "action": "garder",
+   "texte": "Israël confessait : “le Seigneur notre Dieu est l’unique Seigneur” (Deutéronome 6:4). Paul garde ce Dieu unique (1 Corinthiens 8:4), et il fait entrer Jésus Christ dans la même profession de foi : le Père est “un seul Dieu”, Jésus Christ “un seul Seigneur”, et Paul lui donne ce que Dieu seul fait, puisque tout existe par lui. Le Catéchisme le dit : confesser Jésus Seigneur est le propre de la foi chrétienne, et cela « n’est pas contraire à la foi en Dieu l’Unique » (n° 202).",
+   "verdict": "corrigee",
+   "remarque": "La note réécrite recréait un doublon : le n° 291 (« Dieu a tout créé par le Verbe Éternel, son Fils bien-aimé ») est déjà cité mot pour mot sous Genèse 1:3, sur la même idée (création par le Verbe), et « par lui tout a été fait » du Credo termine déjà la note de Jean 1:3. Nouvel angle : Jésus placé dans le Shema sans rompre la foi au Dieu unique, avec le n° 202 (phrases vérifiées sur vatican.va, la première rendue en paraphrase, la seconde citée mot pour mot ; Marc 12:29 cite une autre phrase du même numéro, sur le premier commandement). Reste distinct de Romains 10:9 (*Kyrios*, nom divin, n° 446), note dont elle s'était séparée. Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (CEC 202)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Deutéronome 6:4, 1 Corinthiens 8:4, 8:6)"
+   ]
+  },
+  {
+   "unite": 51,
+   "livre": "2-pierre",
+   "ref": "1:7",
+   "action": "garder",
+   "texte": "L’échelle des vertus part de la foi (2 Pierre 1:5) et s’achève sur l’amour. L’avant-dernier degré, “l’affection fraternelle”, traduit le grec *philadelphia*, l’amour entre frères dans la foi. Le dernier, l’amour, en grec *agapē*, va plus loin : Paul souhaite aux chrétiens de déborder d’amour “les uns pour les autres et envers tous” (1 Thessaloniciens 3:12). C’est la charité, par laquelle nous aimons Dieu par-dessus toute chose et « notre prochain comme nous-mêmes pour l’amour de Dieu » (Catéchisme, n° 1822).",
+   "verdict": "corrigee",
+   "remarque": "Grec vérifié sur biblehub (*philadelphia*, Strong 5360 ; *agapē*, Strong 26) ; fragment du n° 1822 vérifié sur vatican.va. Pas de doublon avec Colossiens 3:14 (n° 1827, la charité forme des vertus), dont elle s'est séparée ; Job 1:9 cite l'autre moitié du n° 1822, sur un autre point. Seul changement : « Le dernier, l'amour, en grec *agapē* » pour que le novice relie le mot grec au verset. Passée par humaniser.",
+   "sources": [
+    "https://biblehub.com/interlinear/2_peter/1-7.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1822)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (2 Pierre 1:5, 1 Thessaloniciens 3:12)"
+   ]
+  },
+  {
+   "unite": 35,
+   "livre": "luc",
+   "ref": "24:34",
+   "action": "garder",
+   "texte": "“Vraiment” traduit le grec *ontōs*, « réellement ». Les Onze, qui n’avaient pas cru les femmes, annoncent maintenant un fait. Le Catéchisme écarte l’idée que la Résurrection serait un « produit » de la foi ou de la crédulité des apôtres : cette hypothèse « est sans consistance ». Leur foi est née, sous l’action de la grâce, « de l’expérience directe de la réalité de Jésus ressuscité » (n° 644).",
+   "verdict": "bonne",
+   "remarque": "*ontōs* vérifié (biblehub, Strong 3689, « really, truly ») ; fragments du n° 644 vérifiés mot pour mot sur vatican.va ; Luc 24:11 dit bien que les apôtres ne crurent pas les femmes. Plus de doublon avec 1 Corinthiens 15:5 (Pierre premier témoin, n° 641) : la note ne parle plus de Pierre. Le n° 644 n'est cité par aucune autre note. Passée par humaniser, sans changement.",
+   "sources": [
+    "https://biblehub.com/text/luke/24-34.htm (ontōs, Strong 3689)",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 644)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Luc 24:11)"
+   ]
+  },
+  {
+   "unite": 15,
+   "livre": "job",
+   "ref": "19:25",
+   "action": "garder",
+   "texte": "“Rédempteur” traduit l’hébreu *go’el*, le proche parent qui rachète et défend les siens. Job n’en a plus : “Mes proches m’ont laissé, mes intimes m’ont oublié” (Job 19:14). Il affirme pourtant que son défenseur est vivant et que, le dernier, il se lèvera pour lui. La lettre aux Hébreux dit du Christ ressuscité ce que Job espérait : il est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25). Le croyant n’est jamais sans défenseur auprès de Dieu.",
+   "verdict": "bonne",
+   "remarque": "*go'el* vérifié sur biblehub (Strong 1350, BDB : parent qui rachète ; sens de défenseur de la cause en Proverbes 23:11, Jérémie 50:34, Lamentations 3:58). Citations vérifiées par script. Pas de doublon avec Lévitique 25:25 (le Christ notre parent racheteur, Hébreux 2:17), dont elle s'est séparée : ici le défenseur vivant de l'abandonné. Hébreux 7:25 porte l'éternité du sacerdoce (n° 2741), autre appui. Passée par humaniser, sans changement.",
+   "sources": [
+    "https://biblehub.com/hebrew/1350.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Job 19:14, Hébreux 7:25)"
+   ]
+  },
+  {
+   "unite": 43,
+   "livre": "2-corinthiens",
+   "ref": "5:8",
+   "action": "garder",
+   "texte": "Paul voudrait “quitter ce corps pour demeurer auprès du Seigneur”. Le Catéchisme cite ces mots pour dire ce qu’est la mort chrétienne : pour ressusciter avec le Christ, il faut mourir avec lui, et dans ce départ l’âme est séparée du corps. Elle lui sera réunie le jour de la résurrection des morts (n° 1005). Au-delà de sa mort, le chrétien attend donc la résurrection de sa propre chair.",
+   "verdict": "corrigee",
+   "remarque": "La fin (« être avec le Christ dès sa mort ») recréait en partie le doublon avec Philippiens 1:23 (n° 1023-1025, être avec le Christ aussitôt après la mort), note dont elle s'était séparée. La note finit maintenant sur l'idée propre du n° 1005 : séparation de l'âme et du corps, puis leur réunion à la résurrection. Contenu du n° 1005 vérifié sur vatican.va (le paragraphe cite 2 Co 5, 8) ; « Elle peut alors être auprès du Seigneur », déduction non écrite au n° 1005, retirée. Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1005)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 43,
+   "livre": "2-corinthiens",
+   "ref": "13:12",
+   "action": "garder",
+   "texte": "Paul appelle “saints” tous les croyants, et ceux d’une Église saluent ceux d’une autre. Ce lien entre baptisés, le Symbole des Apôtres le nomme « la communion des saints », juste après « la sainte Église catholique ». Pour le Catéchisme, les deux articles disent la même réalité. Il cite Nicétas : « Qu’est-ce que l’Église sinon l’assemblée de tous les saints ? », et il conclut : « La communion des saints est précisément l’Église » (n° 946).",
+   "verdict": "corrigee",
+   "remarque": "Citations du n° 946 vérifiées mot pour mot sur vatican.va (le paragraphe parle du Symbole des Apôtres, d'où « Symbole des Apôtres » au lieu de « Credo »). Retiré la dernière phrase sur le saint baiser, qui ramenait vers Romains 16:16 (dont la note s'est séparée) et faisait finir la note hors du point de foi. Les autres notes sur la communion des saints (Actes 4:32, n° 952 ; 1 Corinthiens 12:26, n° 953) portent la communion de la charité, autre aspect. Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P25.HTM (CEC 946)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 52,
+   "livre": "apocalypse",
+   "ref": "2:20",
+   "action": "garder",
+   "texte": "Achab, en épousant Jézabel, alla “servir Baal” (1 Rois 16:31) : le nom donné à cette femme dit déjà l’idolâtrie. Le reproche du Christ vise pourtant l’Église de Thyatire elle-même : “tu laisses faire Jézabel”. Ceux qui ont la charge d’une Église répondent de ce qu’on y enseigne. Le Catéchisme le dit du Magistère : il doit protéger le peuple de Dieu « des déviations et des défaillances », et lui garantir « la possibilité objective de professer sans erreur la foi authentique » (n° 890).",
+   "verdict": "corrigee",
+   "remarque": "Le nouvel angle (discerner les prophètes à leurs fruits, Matthieu 7:16) recréait un doublon avec Apocalypse 13:11, qui cite déjà Matthieu 7:15-16 sur les faux prophètes, et touchait 1 Jean 4:1 (éprouver les paroles inspirées, regarder les œuvres). Nouvel angle propre au mot “tu laisses faire” : la responsabilité des pasteurs envers la foi enseignée, avec le n° 890 (fragments vérifiés sur vatican.va ; numéro utilisé par aucune autre note). Reste distinct de 1 Thessaloniciens 5:21 (n° 801, discernement des charismes), dont elle s'est séparée, et de 2 Timothée 4:3 (n° 86). Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 890)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (1 Rois 16:31)"
+   ]
+  },
+  {
+   "unite": 21,
+   "livre": "ecclesiastique",
+   "ref": "44:16",
+   "action": "supprimer",
+   "texte": "",
+   "verdict": "supprimee",
+   "remarque": "Raison : la conversion vécue comme une tâche de toute la vie, avec la même citation du Catéchisme (n° 1428, « seconde conversion », « tâche ininterrompue »), est déjà portée par Apocalypse 2:4 et Proverbes 24:16 ; la marche d'Hénok avec Dieu et sa foi qui plaît à Dieu, par Genèse 5:24 ; l'exemple des ancêtres pour les générations, par Siracide 44:1. Le nouvel angle recréait donc un doublon, et le verset n'a pas d'autre point de foi propre.",
+   "sources": []
+  },
+  {
+   "unite": 33,
+   "livre": "marc",
+   "ref": "16:7",
+   "action": "garder",
+   "texte": "Le messager nomme à part “Pierre”, qui a renié trois fois son Maître (Marc 14:72). Jésus l’avait annoncé : “Vous allez tous tomber” (Marc 14:27), puis il avait promis : “après ma résurrection, je vous précéderai en Galilée” (Marc 14:28). Ressuscité, il tient parole et rassemble les brebis dispersées. Le premier qu’il fait appeler par son nom est celui qui a le plus gravement failli : il lui offre son pardon avant même de le revoir.",
+   "verdict": "bonne",
+   "remarque": "Citations vérifiées par script (Marc 14:27-28, 14:72 ; les « brebis dispersées » sont en Marc 14:27). Plus de n° 641 ni de 1 Corinthiens 15:5 : pas de doublon avec 1 Corinthiens 15:5 (Pierre premier témoin), ni avec Marc 14:72 (n° 1429, les larmes du repentir). Passée par humaniser, sans changement.",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Marc 14:27-28, 14:72)"
+   ]
+  },
+  {
+   "unite": 33,
+   "livre": "marc",
+   "ref": "16:19",
+   "action": "garder",
+   "texte": "Jésus “fut enlevé au ciel”, lui qui en était descendu. Il l’avait dit à Nicodème : “Nul n’est monté au ciel, sinon celui qui est descendu du ciel, le Fils de l’homme” (Jean 3:13). Le Catéchisme lie ces deux mouvements : seul celui qui est « sorti du Père » peut « retourner au Père ». Laissée à ses forces, l’humanité n’a pas accès à la maison du Père ; « le Christ seul a pu ouvrir cet accès à l’homme » (n° 661).",
+   "verdict": "corrigee",
+   "remarque": "Fragments du n° 661 vérifiés mot pour mot sur vatican.va. Jean 3:13 placé avant le Catéchisme pour que la note finisse sur le point de foi (le Christ seul ouvre l'accès au Père). Pas de doublon : Psaumes 110:1 porte la droite du Père (n° 663), Actes 1:9 les n° 665-666, Hébreux 7:25 l'intercession ; le n° 661 n'est cité par aucune autre note. Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (CEC 661)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Jean 3:13)"
+   ]
+  },
+  {
+   "unite": 48,
+   "livre": "tite",
+   "ref": "1:5",
+   "action": "garder",
+   "texte": "Paul a laissé Tite en Crète pour établir des presbytres “dans chaque ville” : chaque communauté reçoit ses pasteurs de l’envoyé de l’apôtre. Le Catéchisme dit des prêtres qu’ils sont les coopérateurs de l’ordre des évêques, leur aide et leur instrument, et il ajoute : « En chaque lieu où se trouve une communauté de fidèles, ils rendent d’une certaine façon présent l’évêque » auquel ils sont associés (n° 1567, d’après Lumen gentium, n° 28). Le prêtre d’une paroisse y rend présent son évêque.",
+   "verdict": "corrigee",
+   "remarque": "La note recréait deux doublons : l'étymologie *presbyteros* → « prêtre » est déjà sous Actes 14:23 ; le n° 861 (coopérateurs chargés d'achever l'œuvre des apôtres, succession) est déjà sous 1 Corinthiens 12:28 et Galates 1:1 ; le n° 1590 est sous 2 Timothée 1:6. Nouvel angle propre à « dans chaque ville » : le prêtre de chaque communauté rend présent l'évêque (n° 1567, fragment vérifié mot pour mot sur vatican.va, renvoi à LG 28 vérifié ; « coopérateurs avisés de l'ordre épiscopal, dont ils sont l'aide et l'instrument » rendu en paraphrase). Numéro utilisé par aucune autre note. Reste distinct de Romains 10:15 (n° 875). Passée par humaniser.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4O.HTM (CEC 1567, citant Lumen gentium 28)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 41,
+   "livre": "romains",
+   "ref": "10:13",
+   "action": "garder",
+   "texte": "Paul vient d’écrire : “Il n’y a pas de différence entre le Juif et le Grec : tous ont le même Seigneur” (Romains 10:12). La promesse de Joël (Joël 3:5) vaut donc pour “quiconque”, Juif ou païen. Le salut n’est réservé à aucun peuple : il est offert à tout homme qui croit au Christ et l’invoque, quelle que soit sa naissance.",
+   "verdict": "corrigee",
+   "remarque": "Retiré le n° 430 (« Jésus » veut dire « Dieu sauve »), déjà cité par douze notes dont Matthieu 1:21, et la phrase sur Jésus confessé “Seigneur” (Romains 10:9), qui redisait la note de Joël 3:5 (Paul applique le verset à Jésus, *Kyrios*). La note garde son seul angle propre : “quiconque”, Juif ou Grec, d'après Romains 10:12. Reste distinct d'Actes 2:21 (la prière du nom de Jésus), dont elle s'est séparée. Citations vérifiées par script. Passée par humaniser.",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Romains 10:12 ; Joël 3:5)"
+   ]
+  },
+  {
+   "unite": 13,
+   "livre": "1-maccabees",
+   "ref": "1:41",
+   "action": "garder",
+   "texte": "Antiochus veut “un seul peuple”, et le verset suivant en dit le prix : “que chacun abandonnât ses coutumes” (1 Maccabées 1:42). Dieu aussi rassemble un seul peuple, tiré de toutes les nations, et Vatican II dit comment : l’Église « ne retire rien aux richesses temporelles de quelque peuple que ce soit » ; elle assume « les ressources et les formes de vie des peuples en ce qu’elles ont de bon », et « elle les purifie, elle les renforce, elle les élève » (Lumen gentium, n° 13).",
+   "verdict": "bonne",
+   "remarque": "Trois fragments de Lumen gentium 13 vérifiés mot pour mot sur vatican.va. Pas de doublon : 2 Maccabées 6:6 garde Dignitatis humanae 2 (liberté religieuse), Isaïe 19:25 cite une autre phrase du n° 13 (l'appel de tous au Peuple de Dieu). Passée par humaniser, sans changement.",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 13)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (1 Maccabées 1:41-42)"
+   ]
+  }
+ ]
+}

@@ -22,17 +22,6 @@
   },
   {
    "livre": "levitique",
-   "ref": "2:2",
-   "texte": "La “part de mémorial”, en hébreu *azkarah*, vient du verbe *zakar*, « se souvenir » : la poignée brûlée sur l’autel monte vers Dieu comme un rappel de celui qui l’offre. La Septante la nomme *mnēmosynon*. L’ange reprend ce mot pour Corneille, officier romain qui n’était pas juif : “Tes prières et tes aumônes sont montées en mémorial devant Dieu” (Actes 10:4). La prière et l’aumône deviennent à leur tour une offrande que Dieu reçoit.",
-   "origine": "relue",
-   "sources": [
-    "biblehub.com/hebrew/234.htm (azkarah)",
-    "sacred-texts.com/bib/sep/lev002.htm (Lv 2:2 LXX μνημόσυνον)",
-    "biblehub.com/interlinear/acts/10-4.htm (εἰς μνημόσυνον)"
-   ]
-  },
-  {
-   "livre": "levitique",
    "ref": "2:13",
    "texte": "Le sel garde les aliments de la corruption, et il entre dans toute offrande comme “le sel de l’Alliance”. La Loi parle ailleurs d’une “Alliance de sel, perpétuelle, devant le Seigneur” (Nombres 18:19) : un engagement de Dieu qui ne se gâte pas. Jésus reprend l’image pour ses disciples : “Vous êtes le sel de la terre” (Matthieu 5:13). Celui qui appartient à l’Alliance nouvelle en porte la fidélité dans le monde.",
    "origine": "relue",
@@ -228,16 +217,8 @@
    "sources": [
     "newadvent.org/fathers/19223.htm (Chrysostome, Sur le sacerdoce, III, 6)",
     "newadvent.org/fathers/19223.htm (Jean Chrysostome, Sur le sacerdoce, III, 6 : prêtres juifs et lèpre du corps, prêtres chrétiens et souillure de l’âme), relu au dernier passage"
-   ]
-  },
-  {
-   "livre": "levitique",
-   "ref": "13:46",
-   "texte": "Le lépreux vit seul, hors du camp, et crie “Impur, impur !” à qui s’approche (Lévitique 13:45). Quand un lépreux vient à lui, Jésus ne recule pas : “Saisi de compassion, Jésus étendit la main, le toucha” (Marc 1:41), et le malade fut purifié. Selon la Loi, ce contact aurait dû rendre Jésus impur ; c’est le lépreux qui en sort pur. Le Catéchisme dit du Christ : « Sa compassion envers tous ceux qui souffrent va si loin qu’il s’identifie avec eux » (n° 1503).",
-   "origine": "relue",
-   "sources": [
-    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 1503 (__P4F)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "levitique",
@@ -257,7 +238,8 @@
    "sources": [
     "azbyka.ru, Cyrille d’Alexandrie, Lettre à Acace de Scythopolis, 16-18",
     "azbyka.ru/otechnik/Kirill_Aleksandrijskij/o-kozle-otpushenija-poslanie-episkopu-akakiyu-skifopolskomu (Cyrille d’Alexandrie, Lettre à Acace de Scythopolis, 16-18 : oiseau égorgé = la chair, oiseau vivant = le Verbe ; 1 Pierre 3:18 cité au § 17), relu au dernier passage"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "levitique",
@@ -276,16 +258,6 @@
    "origine": "relue",
    "sources": [
     "Texte de Lévitique 16:34, Marc 15:38, Hébreux 10:19-20 (Chérubin)"
-   ]
-  },
-  {
-   "livre": "levitique",
-   "ref": "16:14",
-   "texte": "Le propitiatoire est le couvercle d’or de l’arche, le lieu de la présence de Dieu ; le grand prêtre l’asperge de sang au jour des Expiations. La Septante le nomme *hilastērion*, et Paul applique ce mot à Jésus : “C’est lui que Dieu a présenté comme le propitiatoire, le lieu du pardon, par son sang” (Romains 3:25). Le Catéchisme en tire le sens : dans l’humanité du Christ, c’est Dieu qui réconciliait le monde avec lui (n° 433).",
-   "origine": "relue",
-   "sources": [
-    "blueletterbible.org/lexicon/g2435 (hilastērion : Lv 16:14 LXX, Rm 3:25)",
-    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 433 (__P1F)"
    ]
   },
   {
@@ -519,15 +491,6 @@
   },
   {
    "livre": "levitique",
-   "ref": "23:16",
-   "texte": "Sept semaines après la gerbe des prémices, au cinquantième jour, Israël offre le grain de la nouvelle moisson. C’est “le jour de la Pentecôte” que l’Esprit Saint descend sur les apôtres (Actes 2:1). Le Catéchisme le relie à Pâques : « Le jour de la Pentecôte (au terme des sept semaines Pascales), la Pâque du Christ s’accomplit » dans l’effusion de l’Esprit Saint (n° 731).",
-   "origine": "relue",
-   "sources": [
-    "vatican.va, Catéchisme de l’Église catholique (FRA0013) n° 731 (__P1Y)"
-   ]
-  },
-  {
-   "livre": "levitique",
    "ref": "23:34",
    "texte": "C’est à la fête des Tentes que Jésus fait une promesse solennelle. Le dernier jour de la fête, il s’écrie : “Si quelqu’un a soif, qu’il vienne à moi, et qu’il boive” (Jean 7:37). L’évangéliste en donne le sens : “Il parlait de l’Esprit que devaient recevoir ceux qui croiraient en lui” (Jean 7:39). La fête qui rappelait la marche au désert devient l’annonce du don de l’Esprit Saint.",
    "origine": "relue",
@@ -552,7 +515,8 @@
    "sources": [
     "newadvent.org/fathers/310122.htm (Cyrille de Jérusalem, Catéchèse 22, 5)",
     "newadvent.org/fathers/310122.htm (Cyrille de Jérusalem, Catéchèse 22 = mystagogique IV, 5 : pains de proposition finis avec l’Ancienne Alliance, pain du ciel et coupe du salut dans la Nouvelle), relu au dernier passage"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "levitique",
@@ -754,6 +718,26 @@
    "livre": "levitique",
    "ref": "26:14",
    "raison": "La note est surtout une précaution de lecture ; le retour à Dieu après le châtiment est porté par 26:41 et la fidélité de Dieu par 26:42."
+  },
+  {
+   "livre": "levitique",
+   "ref": "16:14",
+   "raison": "L’idée (le propitiatoire, en grec hilastērion, appliqué au Christ) est portée par la note de Romains 3:25, qui cite Lévitique 16:15 ; le rite annuel du grand prêtre et le sang du Christ sont aussi la note d’Hébreux 9:12, qui cite Lévitique 16:14-15."
+  },
+  {
+   "livre": "levitique",
+   "ref": "2:2",
+   "raison": "L’idée (la « part de mémorial », en grec mnēmosynon, reprise pour les prières et les aumônes de Corneille, reçues par Dieu comme une offrande) est portée par la note d’Actes 10:4, qui cite Lévitique 2:9."
+  },
+  {
+   "livre": "levitique",
+   "ref": "23:16",
+   "raison": "L’idée (la Pentecôte, cinquantième jour, où la Pâque du Christ s’accomplit dans l’effusion de l’Esprit, Catéchisme n° 731) est portée par la note d’Actes 2:1, qui cite Lévitique 23:16."
+  },
+  {
+   "livre": "levitique",
+   "ref": "13:46",
+   "raison": "L’idée (Jésus touche le lépreux tenu hors du camp, et c’est le lépreux qui devient pur) est portée par la note de Marc 1:41, qui cite Lévitique 13:46, et par celle de Matthieu 8:3."
   }
  ],
  "journal": "Unité 3 (Lévitique 1 à 26), dernier passage repris depuis relu-3.json (le passage interrompu n’avait rien écrit) : 71 notes gardées, 18 suppressions dont les raisons sont reprises telles quelles. Humaniser appliqué note par note aux 71 notes. Les notes, déjà sobres après relecture, restent pour la plupart telles quelles ; deux retouches de forme. Lévitique 14:2 : la première phrase enchaînait deux deux-points, elle est coupée en deux (« Le prêtre constate la guérison, il n’a pas de remède à donner. Guérir la lèpre appartient à Dieu… »). Lévitique 14:4 : « Pierre l’écrit » devient « Il s’appuie sur Pierre », car c’est Cyrille lui-même qui cite 1 Pierre 3:18 (§ 17 de sa lettre). Aucun fait, aucune citation ni référence changés. Notes rétablies par le relecteur (suppression annulée), relues en entier et vérifiées à la source : Lévitique 13:2 (Jean Chrysostome, Sur le sacerdoce, III, 6, newadvent : les prêtres juifs constataient la guérison de la lèpre du corps, ceux du Christ ôtent la souillure de l’âme), Lévitique 14:4 (Cyrille d’Alexandrie, Lettre à Acace de Scythopolis, § 16-18, azbyka.ru : l’oiseau égorgé figure la chair qui meurt, l’oiseau vivant le Verbe, qui vit comme Dieu ; 1 Pierre 3:18 cité), Lévitique 24:8 (Cyrille de Jérusalem, Catéchèse mystagogique IV, 5, newadvent : les pains de proposition ont pris fin avec l’Ancienne Alliance, la Nouvelle a le pain du ciel et la coupe du salut). Les trois sont exactes et portent chacune une idée propre ; aucune correction de fond. Aucune note n’avait été ajoutée par le relecteur. Versets sans note parcourus un par un dans Lévitique 1 à 26 : aucune note nouvelle. Les points forts restés sans note sont déjà portés ailleurs : la consécration d’Aaron (8:1-36) et l’appel au sacerdoce par Exode 28:1 (Hébreux 5:4, Catéchisme 1578) et par 8:12 ; « Sanctifiez-vous… je suis le Seigneur qui vous sanctifie » (20:7-8), la grâce et la liberté, par Ézéchiel 18:31 (Catéchisme 1847) et Isaïe 26:12 ; « Que mangerons-nous la septième année ? » (25:20-21), la confiance en la Providence, par Matthieu 6:26, Exode 16:4 et Proverbes 3:5 ; « J’établirai ma Demeure au milieu de vous » (26:11) par Exode 25:8 et les notes qui citent Jean 1:14, et ici par 26:12 ; « je ne les rejetterai pas… » (26:44) par les notes qui citent Romains 11:29 (Juges 2:1, Jérémie 31:36) et par 26:42 ; le jour des Expiations (16:30, 16:34 ; 23:27-32) par 16:2, 16:14, 16:21, 16:29 et 4:20 ; le sacrifice de réparation (5:15) par Isaïe 53:10 ; la confession des fautes (26:40) par 5:5 ; l’Israélite qui ne peut être vendu comme esclave (25:39-55) par 25:44 ; le rachat par le proche parent (25:47-49) par 25:25. Doublons avec d’autres unités relevés pour la vérification d’ensemble, sans y toucher (notes relues, hors de ce passage) : Lévitique 10:1 et Nombres 3:4 (unité 4), même idée du « feu étranger » et du culte reçu ; Lévitique 16:14 et Romains 3:25 (unité 40), même propitiatoire, *hilastērion* ; Lévitique 2:2 et Actes 10:4 (unité 38), même mémorial, *mnēmosynon* ; Lévitique 23:16 et Actes 2:1, Catéchisme 731 dans les deux ; Lévitique 13:46 et Marc 1:41, même renversement de l’impureté par le toucher de Jésus ; Lévitique 25:25 et Job 19:25, *go’el* et Hébreux 2. Contrôle par script (controle.py) : références présentes dans les deux Bibles, citations de la Chérubin mot pour mot, espaces insécables, apostrophes courbes, aucun tiret, longueurs de 62 à 82 mots. Les sept alertes « citation sans référence » restantes sont vérifiées à la main : la citation y est suivie de quelques mots avant sa référence, et chacune est mot pour mot dans la Chérubin (Hébreux 10:4 en 4:20, Luc 24:50 en 9:22, Marc 7:18 en 11:2, Marc 5:30 en 15:25, Psaumes 35:13 en 16:29, Actes 2:1 en 23:16, 2 Corinthiens 6:16 en 26:12)."

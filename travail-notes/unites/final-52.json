@@ -514,12 +514,14 @@
   {
    "livre": "apocalypse",
    "ref": "2:20",
-   "texte": "Le nom de Jézabel rappelle la reine qui entraîna Achab dans le culte de Baal (1 Rois 16:31). Cette femme “se dit prophétesse”, et le Christ reproche à l’Église de Thyatire de la laisser faire. Une parole qui se réclame de l’Esprit doit être éprouvée. Le Catéchisme l’enseigne : « Aucun charisme ne dispense de la référence et de la soumission aux Pasteurs de l’Église », à qui il revient « de tout éprouver pour retenir ce qui est bon » (n° 801).",
+   "texte": "Achab, en épousant Jézabel, alla “servir Baal” (1 Rois 16:31) : le nom donné à cette femme dit déjà l’idolâtrie. Le reproche du Christ vise pourtant l’Église de Thyatire elle-même : “tu laisses faire Jézabel”. Ceux qui ont la charge d’une Église répondent de ce qu’on y enseigne. Le Catéchisme le dit du Magistère : il doit protéger le peuple de Dieu « des déviations et des défaillances », et lui garantir « la possibilité objective de professer sans erreur la foi authentique » (n° 890).",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P22.HTM (n° 801)",
-    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 890)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (1 Rois 16:31)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "apocalypse",

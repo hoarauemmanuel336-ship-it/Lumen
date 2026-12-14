@@ -117,15 +117,13 @@
   {
    "livre": "romains",
    "ref": "10:13",
-   "texte": "Paul cite le prophète Joël (Joël 3:5). Chez Joël, le Seigneur qu’on invoque est le Dieu d’Israël ; Paul l’entend de Jésus. Le nom de Jésus veut dire en hébreu « Dieu sauve » (Catéchisme, n° 430) : l’invoquer, c’est appeler le salut qu’il porte. L’Église en a fait une prière, transmise par les spirituels du Sinaï, de Syrie et de l’Athos : « Jésus, Christ, Fils de Dieu, Seigneur, aie pitié de nous, pécheurs ! » (n° 2667).",
+   "texte": "Paul vient d’écrire : “Il n’y a pas de différence entre le Juif et le Grec : tous ont le même Seigneur” (Romains 10:12). La promesse de Joël (Joël 3:5) vaut donc pour “quiconque”, Juif ou païen. Le salut n’est réservé à aucun peuple : il est offert à tout homme qui croit au Christ et l’invoque, quelle que soit sa naissance.",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
-    "https://www.vatican.va/archive/FRA0013/__P9A.HTM",
-    "Chérubin : Joël 3:5",
-    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
-    "https://www.vatican.va/archive/FRA0013/__P9A.HTM"
-   ]
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Romains 10:12 ; Joël 3:5)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "romains",

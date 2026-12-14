@@ -3,17 +3,6 @@
  "notes": [
   {
    "livre": "1-maccabees",
-   "ref": "3:19",
-   "texte": "Judas a la même foi que Jonathan, fils de Saül, parti à l’attaque avec son seul écuyer : “rien n’empêche le Seigneur de sauver, que ce soit par un grand nombre ou par un petit” (1 Samuel 14:6). Le Dieu tout-puissant agit souvent par ce qui est faible, et « seule la foi peut adhérer aux voies mystérieuses de la Toute-Puissance de Dieu », dit le Catéchisme : une foi qui se glorifie de ses faiblesses pour attirer sur elle la puissance du Christ (n° 273 ; 2 Corinthiens 12:9).",
-   "origine": "relue",
-   "sources": [
-    "Bible Chérubin : 1 Samuel 14:6, 2 Corinthiens 12:9",
-    "https://www.vatican.va/archive/FRA0013/__P19.HTM (n° 273)",
-    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
-  },
-  {
-   "livre": "1-maccabees",
    "ref": "3:60",
    "texte": "Judas a tout préparé pour le combat, puis il laisse l’issue à Dieu. Ses mots annoncent ceux de Jésus à Gethsémani, la veille de sa mort : “Mon Père, si cette coupe ne peut passer sans que je la boive, que ta volonté soit faite !” (Matthieu 26:42). Le Notre Père met cette demande sur les lèvres de chaque disciple : “que ta volonté soit faite sur la terre comme au ciel” (Matthieu 6:10).",
    "origine": "relue",
@@ -113,14 +102,13 @@
   {
    "livre": "1-maccabees",
    "ref": "6:62",
-   "texte": "Le roi avait juré la paix aux assiégés (1 Maccabées 6:61) ; à peine entré, il fait raser les murailles. Or jurer, dit le Catéchisme, « c’est prendre Dieu à témoin de ce que l’on affirme » (n° 2150). Celui qui, « après avoir promis sous serment, ne s’y tient pas » est parjure (n° 2152) : il prend Dieu pour garant d’un mensonge et manque gravement au respect dû au nom du Seigneur, que protège le deuxième commandement.",
+   "texte": "Le roi avait juré la paix (1 Maccabées 6:61) ; à peine entré, il fait raser les murailles. « Est parjure celui qui, sous serment, fait une promesse qu’il n’a pas l’intention de tenir, ou qui, après avoir promis sous serment, ne s’y tient pas », dit le Catéchisme. Le juste du psaume tient parole : “S’il a juré à son propre détriment, il ne se dédit pas” (Psaumes 15:4). Le parjure, lui, « constitue un grave manque de respect envers le Seigneur de toute parole » (Catéchisme, n° 2152).",
    "origine": "retablie",
    "sources": [
-    "Bible Chérubin : 1 Maccabées 6:61",
-    "https://www.vatican.va/archive/FRA0013/__P7E.HTM (n° 2150-2152)",
-    "https://www.vatican.va/archive/FRA0013/__P7E.HTM (n° 2150-2152, relu le 14 décembre 2026)",
-    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P7E.HTM (n° 2152)",
+    "contenu/bible.json : 1 Maccabées 6:61-62, Psaumes 15:4 (Chérubin)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-maccabees",
@@ -440,17 +428,6 @@
   },
   {
    "livre": "2-maccabees",
-   "ref": "12:32",
-   "texte": "La fête des Semaines (2 Maccabées 12:31) prend ici le nom de Pentecôte, du grec *pentēkostē*, « cinquantième » : on la célébrait cinquante jours après la Pâque. C’est ce jour-là que l’Esprit Saint descendit sur les apôtres (Actes 2:1). Le Catéchisme y voit l’achèvement de la Pâque : « Le jour de la Pentecôte (au terme des sept semaines Pascales), la Pâque du Christ s’accomplit » dans l’effusion de l’Esprit Saint (n° 731).",
-   "origine": "relue",
-   "sources": [
-    "https://biblehub.com/greek/4005.htm",
-    "https://www.vatican.va/archive/FRA0013/__P1Y.HTM",
-    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
-  },
-  {
-   "livre": "2-maccabees",
    "ref": "12:44",
    "texte": "Le livre donne lui-même la raison de la prière pour les morts : elle n’a de sens que si les morts doivent ressusciter. Jésus le dit du Dieu d’Abraham, d’Isaac et de Jacob : “Dieu n’est pas le Dieu des morts, mais des vivants ; car tous vivent pour lui” (Luc 20:38). L’Église prie donc pour ses défunts : elle les tient pour vivants devant Dieu, dans l’attente de la résurrection.",
    "origine": "relue",
@@ -680,6 +657,16 @@
    "livre": "2-maccabees",
    "ref": "13:14",
    "raison": "Idée proche de 1 Maccabées 3:60 (s’en remettre à Dieu après avoir tout préparé) et de 2 Maccabées 15:27 (prier en agissant), qui la portent."
+  },
+  {
+   "livre": "1-maccabees",
+   "ref": "3:19",
+   "raison": "L’idée (Dieu sauve par le petit nombre ; sa puissance se déploie dans la faiblesse) est portée par la note de 1 Samuel 14:6, dont Judas reprend les mots (1 Maccabées 3:18) et qui cite 2 Corinthiens 12:9, et par la note de 2 Corinthiens 12:9 (Catéchisme n° 273)."
+  },
+  {
+   "livre": "2-maccabees",
+   "ref": "12:32",
+   "raison": "L’idée (la Pentecôte, cinquantième jour après la Pâque, où la Pâque du Christ s’accomplit dans l’effusion de l’Esprit, Catéchisme n° 731) est portée par la note d’Actes 2:1 ; ce verset ne fait que dater une campagne de Judas."
   }
  ],
  "journal": "Dernier passage de l’unité 14 (1 Maccabées 3 à 16, 2 Maccabées 1 à 15), à partir de relu-14.json : décisions « action » et « apres » reprises telles quelles (50 notes gardées, 29 suppressions dont la raison est gardée mot pour mot). Aucune note de l’unité ne figure dans fixes.json.\n\n1) Humaniser. La skill humaniser a été appliquée en mode intégré à chacune des 50 notes, une par une. Retouches de forme, sans perte ni ajout de citation ou de référence : chutes et formules de mise en scène allégées (« vient d’ailleurs », « en fait la loi », « donc »), phrases fusionnées ou coupées pour varier le rythme (1 Maccabées 3:19, 6:12, 10:20, 13:46 ; 2 Maccabées 1:3, 2:14, 4:8, 5:19, 6:19, 7:9, 7:28, 14:41), sujets répétés évités. Trois retouches touchent l’exactitude : 1 Maccabées 4:24 (le refrain qui revient aux vingt-six versets du Psaume 136 n’est que « car son amour fidèle est éternel » ; « car il est bon » n’est qu’au verset 1, vérifié dans la Chérubin), 4:11 (le cantique de Zacharie est chanté à la naissance de Jean-Baptiste, non à celle du Messie : « pour le Messie qui vient ») et 3:60 (« la veille de sa mort » au lieu de « la veille de sa Passion », Gethsémani faisant partie de la Passion). En 1 Maccabées 12:9, « n’ont pas besoin d’appuis humains » devient « n’ont pas besoin de leur alliance », ce que dit le verset. En 2 Maccabées 6:24, le rang d’Éléazar, « l’un des scribes les plus éminents » (2 Maccabées 6:18), est rappelé pour éclairer la gravité du scandale (n° 2285).\n\n2) Note rétablie par le relecteur. 1 Maccabées 6:62 (serment violé, parjure) relue en entier : le n° 2150 (« c’est prendre Dieu à témoin de ce que l’on affirme ») et le n° 2152 (« après avoir promis sous serment, ne s’y tient pas », parjure, grave manque de respect envers le Seigneur) vérifiés sur vatican.va ; 1 Maccabées 6:61 et 6:62 vérifiés dans les deux Bibles. La note est gardée, humanisée ; elle reste distincte d’Exode 20:7 et 20:16 (unité 2), qui ne parlent du parjure qu’en passant.\n\n3) Versets sans note. Les 31 chapitres de l’unité ont été lus verset par verset dans la Chérubin du site. Les versets qui portent un point de foi (2 Maccabées 14:35, Dieu qui n’a besoin de rien et dresse sa tente parmi les siens ; 2 Maccabées 6:26, jugement après la mort ; 2 Maccabées 7:23 et 7:36, résurrection ; 7:33, correction et réconciliation ; 15:12, prière d’Onias ; 15:21, victoire donnée par Dieu ; 1 Maccabées 7:37, maison de prière ; 9:27, absence de prophète) disent une idée déjà portée par une note de l’unité (2 Maccabées 6:16, 7:9, 7:28, 15:14 ; 1 Maccabées 3:19, 4:46) ou d’une autre unité (Dieu qui demeure parmi les hommes et la tente de Jean 1:14 : 1 Rois 8:27, 2 Chroniques 6:18, Exode 25:8, Jean 1:14 ; jugement particulier : Daniel 5:27, Amos 4:12, Hébreux 9:27). Aucune note ajoutée.\n\n4) À vérifier entre unités. Deux notes de l’unité 13 (1 Maccabées 1 et 2) portent la même idée et la même source que des notes de cette unité : 1 Maccabées 1:41 et 2 Maccabées 6:6 (liberté religieuse, Dignitatis humanae, n° 2) ; 1 Maccabées 1:62 et 2 Maccabées 6:19 (martyre, « le suprême témoignage rendu à la vérité de la foi », Catéchisme, n° 2473). Les deux notes de cette unité sont gardées telles que décidées ; le choix du verset qui garde chaque idée reste à faire une fois les deux unités terminées.\n\n5) Contrôle par script (controle.py) : références, citations de la Chérubin, typographie et longueur. Les alertes « citation sans référence » restantes ont été vérifiées à la main (mots repris d’Hébreux 5:5, de Deutéronome 24:19, ou guillemets intérieurs d’une citation du Catéchisme)."

@@ -468,15 +468,6 @@
   },
   {
    "livre": "actes",
-   "ref": "8:35",
-   "texte": "Philippe part du chant du Serviteur souffrant, lu par l’eunuque dans Isaïe, et lui annonce Jésus. Le Ressuscité avait fait de même avec les disciples d’Emmaüs : “commençant par Moïse et par tous les prophètes, il leur expliqua, dans toutes les Écritures, ce qui le concernait” (Luc 24:27). Saint Augustin, cité par le Catéchisme, le résume : « Le Nouveau se cache dans l’Ancien et dans le Nouveau l’Ancien se dévoile » (n° 129).",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__PS.HTM"
-   ]
-  },
-  {
-   "livre": "actes",
    "ref": "8:38",
    "texte": "Philippe et l’eunuque “descendirent dans l’eau”. Baptiser, en grec *baptizein*, veut dire « plonger », « immerger » : la plongée dans l’eau signifie l’ensevelissement dans la mort du Christ, d’où l’on ressort avec lui par la résurrection (Catéchisme, n° 1214). Paul l’écrit : “Par le baptême en sa mort, nous avons donc été ensevelis avec lui” (Romains 6:4). L’Église baptise par immersion ou en versant l’eau sur la tête (n° 1239).",
    "origine": "relue",
@@ -533,15 +524,6 @@
     "https://biblehub.com/greek/strongs_5207.htm"
    ],
    "relue_par_autre": true
-  },
-  {
-   "livre": "actes",
-   "ref": "9:27",
-   "texte": "Saul a vu le Seigneur, et pourtant Barnabé le conduit aux Apôtres. Paul racontera qu’il est monté à Jérusalem “pour faire la connaissance de Céphas” (Galates 1:18). Même appelé directement par le Christ, il entre dans la communion de ceux que le Christ a établis. Le Catéchisme le dit de toute mission : « Personne ne peut se donner lui-même le mandat et la mission d’annoncer l’Évangile » (n° 875).",
-   "origine": "relue",
-   "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P24.HTM"
-   ]
   },
   {
    "livre": "actes",
@@ -612,11 +594,14 @@
   {
    "livre": "actes",
    "ref": "10:42",
-   "texte": "Le Christ est établi “juge des vivants et des morts”, et le Credo le redit chaque dimanche. Le Catéchisme précise que le Père a remis tout jugement au Fils, celui-là même qui est venu pour sauver, et que chacun se juge déjà lui-même par l’accueil ou le refus de la grâce (n° 679). Le juge des hommes est celui qui a donné sa vie pour eux.",
+   "texte": "Devant Corneille, un païen, Pierre range le jugement parmi ce que les apôtres doivent proclamer. Le verset suivant dit ce qui l’accompagne : “quiconque croit en lui reçoit par son nom le pardon des péchés” (Actes 10:43). Le Catéchisme le dit : « Le message du Jugement dernier appelle à la conversion » tant que dure « le temps favorable, le temps du salut » (n° 1041). Le juge à venir offre dès aujourd’hui son pardon à qui croit en lui.",
    "origine": "relue",
    "sources": [
-    "https://www.vatican.va/archive/FRA0013/__P1R.HTM"
-   ]
+    "https://www.vatican.va/archive/FRA0013/__P2K.HTM (CEC 1041)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script (Actes 10:43)"
+   ],
+   "a_relire": true,
+   "relue_par_autre": true
   },
   {
    "livre": "actes",
@@ -709,6 +694,16 @@
    "livre": "actes",
    "ref": "10:26",
    "raison": "L’idée (la gloire due à Dieu seul, le ministre qui n’est qu’un homme) est portée par Actes 12:23, qui cite ce verset, et par Actes 3:12 pour le ministre instrument ; l’ancienne note portait surtout un titre du pape sans lien propre au verset."
+  },
+  {
+   "livre": "actes",
+   "ref": "8:35",
+   "raison": "L’idée (le Christ clé de l’Ancien Testament, avec la parole de saint Augustin au Catéchisme n° 129) est portée par Luc 24:27, que la note citait et qui la porte mieux ; le guide nécessaire pour lire l’Écriture est sous Actes 8:31, le Serviteur reconnu en Jésus sous Isaïe 53:7, le baptême de l’eunuque sous Actes 8:38."
+  },
+  {
+   "livre": "actes",
+   "ref": "9:27",
+   "raison": "L’idée (Paul, appelé par le Christ lui-même, entre dans la communion des apôtres) est portée par Galates 1:18, sa visite à Céphas, et Galates 2:9, la communion scellée avec les colonnes de l’Église ; la parole du Catéchisme n° 875 est sous Romains 10:15, qui la porte mieux."
   }
  ],
  "journal": "Unité 38 : Actes 1 à 12. Humaniser : les 72 notes gardées de relu-38 (71 réécrites, plus Actes 7:60 ajoutée à l’écriture et approuvée par le relecteur) sont passées une à une par la skill humaniser, en mode intégré. Presque toutes étaient déjà sans tic ; deux retouches de forme, sans changer aucun fait, citation ni référence : Actes 1:7 (contraste « Jésus ne demande pas de calculer la fin des temps ; il demande d’être prêt » dit directement : « Jésus demande seulement aux siens d’être prêts ») ; Actes 1:11 (« Les deux hommes en blanc annoncent… comme il l’avait annoncé » : redite du verbe retirée, la note passe de 87 mots, au-dessus de la limite, à environ 80). Les 5 suppressions (2:44, 4:24, 5:4, 5:39, 10:26) sont gardées avec leur raison telle quelle. Notes écrites par le relecteur lui-même (ajout ou suppression annulée) : aucune ; relu-38 garde les 77 décisions de ecrit-38, mêmes versets et mêmes actions (7:60 était déjà un ajout de l’écriture, que le relecteur a vérifié). Versets sans note : Actes 1 à 12 parcourus verset par verset, en comparant avec les notes de l’unité, celles des autres unités (relu-*, à défaut ecrit-*, fixes.json) et contenu/notes. Écartés parce que l’idée est déjà portée ailleurs : 1:20 (episkopē et succession apostolique, sous Psaumes 109:8), 2:33 (l’Esprit donné par le Christ glorifié, sous Jean 7:39 et 15:26), 2:37 (« le cœur transpercé », sous 2 Chroniques 34:19 ; conversion sous Actes 2:38, 3:19, 11:18), 3:13 (le Serviteur glorifié, sous Isaïe 52:13), 3:22 et 7:37 (le prophète comme Moïse, sous Deutéronome 18:15), 3:25 (la bénédiction des nations, sous Genèse 12:3, 22:18 et Galates 3:8), 7:56 (même vision que 7:55), 11:16 (sous 2:3 et Luc 3:16) ; les autres versets sont du récit sans point de foi propre ou reprennent une note voisine. Une note ajoutée : Actes 9:20, la filiation divine de Jésus, centre de la foi apostolique dès le début ; vérifiée à la source : Catéchisme n° 442 sur vatican.va (qui cite Actes 9:20 ; phrase citée mot pour mot), grec ho Huios tou Theou sur biblehub (Actes 9:20 est le seul verset des Actes qui porte « Fils de Dieu », 8:37 étant absent du texte reçu par les deux Bibles du site, vérifié aussi dans la Chérubin et la Séraphin), Galates 1:16 copié de la Chérubin ; passée par humaniser. À signaler pour la vérification entre unités : Actes 2:21 et Romains 10:13 (unité 41) portent presque la même note (Joël appliqué à Jésus, même citation du n° 2667) ; Actes 8:35 et Luc 24:27 (unité 35) citent toutes deux l’adage d’Augustin du n° 129 pour la même idée ; Actes 9:27 et Tite 1:5 (unité 48) citent le même n° 875. Contrôle par script (controle.py) : aucune alerte."
