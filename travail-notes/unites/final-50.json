@@ -1,0 +1,788 @@
+{
+ "unite": 50,
+ "notes": [
+  {
+   "livre": "jacques",
+   "ref": "1:2",
+   "texte": "Pierre emploie les mêmes mots grecs, *poikilois peirasmois*, « épreuves diverses », pour des chrétiens éprouvés : “Vous en tressaillez de joie, même s’il faut encore, pour un peu de temps, être affligés par diverses épreuves” (1 Pierre 1:6). Aucun des deux apôtres ne fait aimer la souffrance pour elle-même : la joie vient de ce que Dieu en tire, car “la mise à l’épreuve de votre foi produit la persévérance” (Jacques 1:3), et elle tient à la foi, qui sait l’épreuve entre les mains de Dieu.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/james/1.htm (v. 2 : peirasmois poikilois)",
+    "https://biblehub.com/interlinear/1_peter/1.htm (v. 6 : poikilois peirasmois)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:12",
+   "texte": "La “couronne” est en grec *stephanos*, la couronne tressée que recevait le vainqueur des jeux. Celle que Jacques promet est la vie éternelle, donnée à celui qui “tient bon dans l’épreuve”. Elle est promise “à ceux qui l’aiment”, et le Catéchisme reprend ces mots pour dire ce qu’espère le chrétien : « la gloire du ciel promise par Dieu à ceux qui l’aiment » (n° 1821). Celui qui persévère tient par amour, et c’est à l’amour que la vie est promise.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4735.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1821, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:13",
+   "texte": "“Dieu ne peut être tenté par le mal” : Jacques emploie ici un mot que le Nouveau Testament n’a qu’une fois, *apeirastos*, « qu’on ne peut tenter ». Le mal n’a aucune prise sur Dieu, et il n’y pousse donc personne. L’Église lit à cette lumière la demande du Notre Père sur la tentation : Dieu ne tente personne, dit le Catéchisme, « il veut au contraire nous en libérer » (n° 2846). Prier ainsi, c’est demander au Père le secours qu’il veut déjà donner.",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/551.htm (apeirastos, seule occurrence : Jacques 1:13)",
+    "https://www.vatican.va/archive/FRA0013/__PA6.HTM (CEC 2846, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:17",
+   "texte": "Le “Père des lumières” est le Créateur des astres. Leur éclat varie, et leur course fait tourner les ombres sur la terre. Jacques prend à ce vocabulaire deux mots que le Nouveau Testament n’a qu’ici : *parallagē*, « variation », et *aposkiasma*, l’ombre que projette un astre en tournant. En Dieu, rien de tel : sa lumière ne décline jamais. C’est pourquoi ses dons sont sûrs, et “tout don excellent” vient de lui, toujours le même.",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/3883.htm (parallagē, seule occurrence, sens astronomique)",
+    "https://biblehub.com/greek/644.htm (aposkiasma, ombre due à la révolution des astres, seule occurrence)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:18",
+   "texte": "Les “prémices” sont la première gerbe de la moisson, que la Loi faisait apporter au prêtre pour la consacrer à Dieu (Lévitique 23:10). Engendrés par “la parole de vérité”, les chrétiens sont cette première gerbe : la part de la création que Dieu prend déjà pour lui, en attendant toute la récolte. Paul décrit cette attente chez ceux qui ont reçu l’Esprit : “nous aussi, qui possédons les prémices de l’Esprit, nous gémissons intérieurement, attendant l’adoption filiale” (Romains 8:23).",
+   "origine": "relue",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:25",
+   "texte": "La “loi de liberté” est la Loi nouvelle, celle de l’Évangile. Le Catéchisme dit pourquoi elle libère. Elle est « une loi d’amour parce qu’elle fait agir par l’amour qu’infuse l’Esprit Saint plutôt que par la crainte », et une loi de liberté parce qu’elle délivre des observances rituelles et juridiques de l’ancienne Loi (n° 1972). Celui qui s’y tient obéit de l’intérieur, et il est “heureux dans ce qu’il fait”.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6Q.HTM (CEC 1972)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:27",
+   "texte": "“Religion” traduit le grec *thrēskeia*, le culte rendu à Dieu, avec ses rites et ses observances. Jacques dit ce qui le rend pur aux yeux du Père : “visiter les orphelins et les veuves”. Le verbe, *episkeptomai*, est celui de Zacharie pour Dieu qui vient au secours des siens : “il a visité son peuple et l’a racheté” (Luc 1:68). Jésus l’emploie pour le malade : “j’étais malade, et vous m’avez visité” (Matthieu 25:36). Le croyant fait pour les délaissés ce que Dieu a fait pour lui.",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/2356.htm (thrēskeia, culte extérieur)",
+    "https://biblehub.com/greek/1980.htm (episkeptomai : Luc 1:68, Matthieu 25:36, Jacques 1:27)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:1",
+   "texte": "“Partialité” traduit le grec *prosōpolēmpsia*, « recevoir le visage » : juger quelqu’un sur sa mine, son habit, sa fortune. Paul emploie ce mot pour dire que Dieu n’en fait jamais : “Car Dieu est impartial” (Romains 2:11). Pierre l’avait découvert chez Corneille : “Dieu ne fait pas de différence entre les hommes” (Actes 10:34). Devant le Christ, “Seigneur de gloire”, les gloires humaines s’effacent, et le riche et le pauvre de l’assemblée ont le même prix.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4382.htm (Rm 2, 11 ; Jc 2, 1)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:8",
+   "texte": "“Royale” traduit le grec *basilikos*, « qui appartient au roi ». L’amour du prochain est la loi du Royaume, celle que le Roi lui-même a placée juste après l’amour de Dieu (Matthieu 22:39). Ceux qui appartiennent à ce Roi vivent selon cette loi, et elle juge leurs assemblées. Jacques le montre aussitôt : donner la bonne place au riche et laisser le pauvre debout, c’est la transgresser (Jacques 2:9).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/937.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:10",
+   "texte": "La Loi est la parole d’un seul Législateur, “celui qui a dit” chacun des commandements (Jacques 2:11). Manquer à l’un, c’est refuser celui qui les donne tous. Le Catéchisme renvoie à ce passage pour enseigner que le Décalogue forme un tout et que ses commandements ne se séparent pas : « Transgresser un commandement, c’est enfreindre tous les autres » (n° 2069).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM (CEC 2069, cf. Jc 2, 10-11)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:13",
+   "texte": "“L’emporte” traduit le grec *katakauchaomai*, « se glorifier contre », « triompher de ». Saint Thomas d’Aquin cite ce verset pour montrer que Dieu, quand il fait miséricorde, n’agit pas contre sa justice : il va au-delà, comme celui qui rendrait deux cents pièces à un créancier à qui il n’en doit que cent. La miséricorde est ainsi la plénitude de la justice (Somme théologique, I, q. 21, a. 3, ad 2). Celui qui a fait miséricorde peut s’avancer vers le jugement avec confiance.",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/2620.htm (katakauchaomai)",
+    "https://www.newadvent.org/summa/1021.htm (I q. 21 a. 3 ad 2, qui cite Jacques 2:13 ; rendu en paraphrase)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:19",
+   "texte": "“Un seul Dieu” : c’est la foi d’Israël, “Écoute, Israël : le Seigneur notre Dieu est l’unique Seigneur” (Deutéronome 6:4). Les démons le savent, et ils savent même qui est Jésus : “Je sais qui tu es : le Saint de Dieu” (Marc 1:24). Saint Thomas d’Aquin explique qu’ils sont comme forcés de croire par l’évidence des signes, sans que leur volonté se tourne vers le bien (Somme théologique, IIa-IIae, q. 5, a. 2). Eux savent et tremblent ; le croyant sait, et il se confie à Dieu.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/summa/3005.htm (IIa-IIae q. 5 a. 2, corps et ad 1)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:24",
+   "texte": "Paul écrit que “l’homme est justifié par la foi, indépendamment des œuvres de la Loi” (Romains 3:28) : il parle de l’entrée dans la grâce, Jacques de la vie du juste. Le concile de Trente cite ce verset pour enseigner que les justifiés grandissent dans la justice reçue, la foi agissant avec les bonnes œuvres (session 6, chapitre 10). Il condamne celui qui dirait que les bonnes œuvres sont seulement les signes de la justification, et non une cause de sa croissance (canon 24).",
+   "origine": "relue",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (chapitre 10, canon 24)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:25",
+   "texte": "La lettre aux Hébreux compte Rahab parmi les croyants : “Par la foi, Rahab la prostituée ne périt pas” (Hébreux 11:31). Jacques dit qu’elle fut justifiée “par les œuvres”. Les deux parlent du même geste, l’accueil des envoyés d’Israël, où sa foi est devenue un acte. L’Église en tire sa doctrine de la foi vivante, “la foi qui agit par la charité” (Galates 5:6) : privée de l’espérance et de l’amour, dit le Catéchisme, la foi « n’unit pas pleinement le fidèle au Christ » (n° 1815).",
+   "origine": "relue",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (texte définitif repris tel quel)"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:26",
+   "texte": "Le “souffle”, en grec *pneuma*, fait vivre le corps ; sans lui, le corps est encore là, mais mort. Jacques le dit de la foi privée des œuvres : elle demeure, sans vie. Le concile de Trente le précise : celui qui perd la grâce par le péché ne perd pas forcément la foi, et la foi qui lui reste, même sans être vivante, est une vraie foi (session 6, canon 28). Il lui manque la charité, qui la fait vivre.",
+   "origine": "nouvelle",
+   "sources": [
+    "https://www.papalencyclicals.net/councils/trent/sixth-session.htm (canon 28, rendu en paraphrase)",
+    "https://biblehub.com/interlinear/james/2.htm (v. 26 : pneumatos)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:1",
+   "texte": "“Passions” traduit le grec *hēdonai*, « plaisirs », d’où vient le mot « hédonisme ». Ces désirs “combattent dans vos membres”, comme Paul voit “dans mes membres une autre loi, qui combat la loi de ma raison” (Romains 7:23). La guerre commence au-dedans avant de s’étendre au-dehors. Le Catéchisme nomme ce qui menace sans cesse la paix entre les peuples : l’injustice, les inégalités excessives, l’envie, la méfiance et l’orgueil (n° 2317).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2237.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM (CEC 2317)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:3",
+   "texte": "Demander “pour tout dépenser dans vos plaisirs”, c’est faire de Dieu le serviteur de ses désirs. Le Catéchisme commente ce passage : quand nous demandons d’un cœur partagé, « Dieu ne peut nous exaucer, car il veut notre bien, notre vie » (n° 2737). Jésus apprend à demander dans un autre ordre, le Règne d’abord et le pain ensuite : “que ton règne vienne, que ta volonté soit faite […] Donne-nous aujourd’hui notre pain de ce jour” (Matthieu 6:10-11).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9M.HTM (CEC 2737, qui cite Jc 4, 2-3)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:4",
+   "texte": "“Adultères !” : Jacques parle comme les prophètes, pour qui se tourner vers d’autres dieux était trahir l’Époux. Le “monde” ne désigne pas ici la création, que Dieu a faite bonne, mais tout ce qui s’organise sans lui : “la convoitise de la chair, la convoitise des yeux et l’orgueil de la richesse” (1 Jean 2:16). On ne peut être à la fois l’ami de ce monde et l’ami de Dieu, qui veut tout entier le cœur qu’il s’est uni.",
+   "origine": "relue",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:12",
+   "texte": "“Un seul est législateur et juge” : Isaïe le disait déjà, “le Seigneur est notre juge, le Seigneur est notre législateur” (Isaïe 33:22). Celui qui juge son frère d’après sa propre loi prend la place de Dieu. Jean-Paul II le rappelle à partir du récit de la Genèse : « le pouvoir de décider du bien et du mal n’appartient pas à l’homme, mais à Dieu seul » (Veritatis splendor, n° 35). La loi morale se reçoit de lui, comme le jugement sur les personnes lui revient.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html (n° 35, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:7",
+   "texte": "“Venue” traduit le grec *parousia*, « présence », « arrivée » : le Nouveau Testament désigne ainsi le retour glorieux du Christ. Jacques donne en modèle le laboureur. Il a semé et ne peut hâter la récolte ; il attend les pluies que Dieu promettait, “celle de l’automne et celle du printemps” (Deutéronome 11:14). Le croyant attend de même le Seigneur dont il ne connaît pas l’heure, et Jacques lui dit pourquoi tenir : “affermissez vos cœurs, car la Venue du Seigneur est proche” (Jacques 5:8).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/3952.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:11",
+   "texte": "Jacques rappelle “la fin que le Seigneur lui a ménagée” : après l’épreuve, “le Seigneur changea son sort” (Job 42:10). Cette fin dit qui est Dieu. Pour le dire, Jacques emploie un mot que le Nouveau Testament n’a qu’ici, *polysplanchnos*, « aux entrailles nombreuses », c’est-à-dire d’une compassion profonde. Il rejoint le nom que Dieu se donne devant Moïse : “Dieu plein de tendresse et de bienveillance, lent à la colère” (Exode 34:6).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4184.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:13",
+   "texte": "Dans la peine, la supplication ; dans la joie, la louange : chaque état du cœur a sa prière. “Chante des psaumes” traduit le grec *psallō*, d’abord « faire vibrer les cordes », puis chanter la louange de Dieu. Les psaumes savent tout dire devant Dieu, la détresse comme l’action de grâce. Le Catéchisme le rappelle : « Priés et accomplis dans le Christ, les Psaumes sont un élément essentiel et permanent de la prière de son Église » (n° 2597).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/5567.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8X.HTM (CEC 2597)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:14",
+   "texte": "Les “presbytres”, en grec *presbyteroi*, « anciens », sont ceux qui ont reçu la charge de la communauté ; par le latin *presbyter*, leur nom a donné en français « prêtre ». L’Église garde ce geste dans le sacrement de l’onction des malades, et elle dit qui le donne : « Seuls les prêtres (évêques et presbytres) sont les ministres de l’Onction des malades » (Catéchisme, n° 1516). Le malade appelle, et l’Église vient prier sur lui et l’oindre d’huile “au nom du Seigneur”.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4245.htm",
+    "https://www.cnrtl.fr/etymologie/prêtre",
+    "https://www.vatican.va/archive/FRA0013/__P4G.HTM (CEC 1516, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:15",
+   "texte": "Le Seigneur “le relèvera” : la prière de l’Église vise la personne entière, son âme et son corps. Le Catéchisme décrit la grâce de ce sacrement : un réconfort, une paix et un courage pour traverser la maladie grave ou la vieillesse, la guérison de l’âme et, si Dieu le veut, celle du corps. Il cite la fin du verset : les péchés du malade lui sont pardonnés (n° 1520).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4H.HTM (CEC 1520)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:16",
+   "texte": "“Confessez” traduit le grec *exomologeō*, « reconnaître ouvertement » : c’est le verbe des foules qui confessaient leurs péchés au baptême de Jean (Matthieu 3:6). Jacques joint l’aveu fait aux frères et la prière des uns pour les autres. La messe garde ces deux gestes dans le « Je confesse à Dieu » : chacun reconnaît « devant vous, frères et sœurs, que j’ai péché », puis leur demande « de prier pour moi le Seigneur notre Dieu ». Car “la prière du juste agit avec une grande puissance”.",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/1843.htm (exomologeō : Jacques 5:16, Matthieu 3:6)",
+    "https://metz.catholique.fr/wp-content/uploads/sites/19/2021/11/changementsmisselromain28nov.pdf (texte du « Je confesse à Dieu », nouvelle traduction du Missel)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:20",
+   "texte": "Celui qui ramène un frère égaré le tire de la mort : il “sauvera son âme de la mort”. Jacques ajoute qu’il “couvrira une multitude de péchés”, et l’Église en tient compte : parmi les moyens d’obtenir le pardon des péchés, le Catéchisme nomme « le souci du salut du prochain », avec un renvoi à ce verset (n° 1434). En travaillant au salut d’un autre, le chrétien reçoit lui-même la miséricorde.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM (CEC 1434, « le souci du salut du prochain (cf. Jc 5, 20) », vérifié)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:3",
+   "texte": "“Il nous a fait renaître” traduit le grec *anagennaō*, que le Nouveau Testament n’emploie que dans cette lettre (ici et en 1 Pierre 1:23). Cette naissance nouvelle vient “par la résurrection de Jésus Christ d’entre les morts” : l’espérance qu’elle donne est vivante parce qu’elle tient au Christ vivant. Pierre en voit la source dans la “grande miséricorde” de Dieu, et l’Église lit ce passage, l’année A, au deuxième dimanche de Pâques, appelé aussi dimanche de la Divine Miséricorde.",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/313.htm (anagennaō : 1 Pierre 1:3 et 1:23 seulement)",
+    "https://www.aelf.org/2023-04-16/romain/messe (2e dimanche de Pâques ou de la Divine Miséricorde, année A : 1 P 1, 3-9)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:7",
+   "texte": "“Valeur éprouvée” traduit le grec *dokimion*, ce qui a passé l’épreuve et s’est montré authentique ; Jacques emploie le même mot (Jacques 1:3). L’or aussi passe au feu, et il périt pourtant ; la foi éprouvée demeure, et c’est pourquoi elle vaut davantage. Son prix paraîtra “lorsque se révélera Jésus Christ” : elle sera alors reconnue “digne de louange, de gloire et d’honneur”, comme le serviteur à qui son maître dit : “Très bien, serviteur bon et fidèle” (Matthieu 25:21).",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/1383.htm (dokimion : Jacques 1:3 et 1 Pierre 1:7)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:12",
+   "texte": "Les prophètes annonçaient un salut qu’ils ne verraient pas : ils servaient un message destiné “pas pour eux-mêmes, mais pour vous”. Jésus le disait à ses disciples : “beaucoup de prophètes et de justes ont désiré voir ce que vous voyez, et ne l’ont pas vu” (Matthieu 13:17). Toute l’ancienne Alliance préparait la venue du Christ. Ce qu’elle attendait, le croyant le reçoit dans l’Évangile, et Pierre ajoute : “Les anges eux-mêmes désirent y plonger le regard”.",
+   "origine": "relue",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:15",
+   "texte": "“Conduite” traduit le grec *anastrophē*, la manière de vivre tout entière, un mot que Pierre emploie six fois dans cette lettre. La sainteté s’étend donc à toute la vie, parce qu’elle répond au “Saint qui vous a appelés”. Le pape François le redit : « Nous sommes tous appelés à être des saints en vivant avec amour et en offrant un témoignage personnel dans nos occupations quotidiennes, là où chacun se trouve » (Gaudete et exsultate, n° 14).",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/391.htm (anastrophē : 13 emplois, dont 6 dans 1 Pierre)",
+    "https://www.vatican.va/content/francesco/fr/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html (n° 14, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:19",
+   "texte": "Le sang du Christ est “précieux”, en grec *timios*, « de grand prix ». Le Catéchisme dit d’où lui vient ce prix : « Aucun homme, fût-il le plus saint, n’était en mesure de prendre sur lui les péchés de tous les hommes et de s’offrir en sacrifice pour tous. » Dans le Christ est la Personne divine du Fils, qui « rend possible son sacrifice rédempteur pour tous » (n° 616). Ce sang a un prix infini, parce que c’est le sang du Fils de Dieu.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/5093.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 616, citations vérifiées)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:20",
+   "texte": "“Connu d’avance avant la fondation du monde” : la Croix appartient au dessein de Dieu depuis toujours. Le Christ était destiné à cette œuvre avant même la création. Le Catéchisme cite ce passage de Pierre pour résumer la foi des apôtres dans le dessein divin du salut (n° 602). Ce plan éternel s’est réalisé “à la fin des temps”, que la lettre aux Hébreux nomme ainsi : “en ces jours qui sont les derniers, il nous a parlé par le Fils” (Hébreux 1:2).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 602, qui cite 1 P 1, 18-20)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:23",
+   "texte": "La semence qui fait naître le chrétien est la parole de Dieu. Jésus l’avait dit dans la parabole du semeur : “La semence, c’est la parole de Dieu” (Luc 8:11). Cette semence ne meurt pas, et la vie qu’elle donne non plus. La parole annoncée fait naître la foi, et la foi conduit au baptême, où naît l’enfant de Dieu. C’est pourquoi l’Église enseigne que « le Baptême est le sacrement de la foi » (Catéchisme, n° 1253).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3F.HTM (CEC 1253, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:25",
+   "texte": "La parole qui “demeure pour toujours” rejoint les hommes par une voix humaine : c’est “la Bonne Nouvelle qui vous a été annoncée”, la prédication des apôtres. Dieu confie sa parole éternelle à des témoins. Paul remerciait les Thessaloniciens de l’avoir accueillie “non comme une parole d’hommes, mais comme ce qu’elle est vraiment, la parole de Dieu” (1 Thessaloniciens 2:13). Dans l’Évangile que l’Église transmet, c’est Dieu qui parle.",
+   "origine": "relue",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:2",
+   "texte": "L’ancienne liturgie romaine ouvrait la messe du dimanche qui suit Pâques par ces mots, en latin *Quasi modo geniti infantes*, « comme des enfants nouveau-nés ». Ce dimanche-là, les baptisés de la nuit pascale déposaient leur vêtement blanc. L’Église appliquait ces mots aux nouveaux baptisés, mais ils valent pour tout chrétien : il grandit vers le salut en désirant “le lait pur de la parole”.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/cathen/09400a.htm (Low Sunday)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:5",
+   "texte": "Pierre donne aux baptisés un “sacerdoce saint” et dit ce qu’ils offrent : “des sacrifices spirituels”, leur vie elle-même, qui ne sont “agréables à Dieu” que “par Jésus Christ”, unis à son offrande. La messe le dit à la fin de la préparation des dons, quand le prêtre invite l’assemblée : « Priez, frères et sœurs : que mon sacrifice, qui est aussi le vôtre, soit agréable à Dieu le Père tout-puissant ». Le sacrifice du Christ, présenté par le prêtre, porte avec lui l’offrande des fidèles.",
+   "origine": "retablie",
+   "sources": [
+    "https://fr.aleteia.org/2021/11/26/missel-la-nouvelle-longue-formule-que-les-fideles-devront-memoriser/ (« Priez, frères et sœurs… », nouvelle traduction du Missel)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:9",
+   "texte": "“Un sacerdoce royal” : Pierre réunit en un seul titre la dignité du roi et celle du prêtre, et il la donne à tous les baptisés. Saint Léon le Grand, au Ve siècle, dit d’où elle leur vient : « De tous les régénérés dans le Christ le signe de la Croix fait des rois, l’onction du Saint-Esprit les consacre comme prêtres » (Sermon 4, 1 ; Catéchisme, n° 786). Pierre nomme aussitôt leur mission : “que vous proclamiez les hauts faits de celui qui vous a appelés”.",
+   "origine": "retablie",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 786, citation de saint Léon vérifiée : serm. 4, 1 ; PL 54, 149)",
+    "https://crossroadsinitiative.com/?p=3809 (saint Léon, Sermo 4, 1-2, sermon pour l’anniversaire de son ordination)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:13",
+   "texte": "“À cause du Seigneur” : le chrétien obéit aux autorités en regardant vers Dieu. Le Catéchisme cite ce passage : « Ceux qui sont soumis à l’autorité regarderont leurs supérieurs comme représentants de Dieu ». Il en tire une obéissance de collaborateurs loyaux, qui « comporte le droit, parfois le devoir d’exercer une juste remontrance » devant ce qui nuirait à la dignité des personnes et au bien commun (n° 2238).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7R.HTM (CEC 2238, citations vérifiées ; il cite 1 P 2, 13. 16)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:21",
+   "texte": "“Modèle” traduit le grec *hypogrammos*, un mot que le Nouveau Testament n’emploie qu’ici : c’est le modèle d’écriture que l’on donnait aux débutants pour qu’ils apprennent à tracer les lettres. Le disciple apprend la vie chrétienne en repassant les traits du Christ souffrant. Saint Thomas d’Aquin, commentant le Credo, enseigne que la croix ne laisse manquer aucun exemple de vertu : la charité, la patience, l’humilité, l’obéissance, le détachement des biens de la terre (Exposition du Symbole des Apôtres, article 4).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/5261.htm",
+    "https://documentacatholicaomnia.eu/03d/1225-1274,_Thomas_Aquinas,_Commentaire_du_Credo,_FR.pdf (article 4, § 71-76)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:24",
+   "texte": "Le Christ a porté nos péchés “sur le bois”. La préface de la Croix glorieuse dit que Dieu y a attaché le salut des hommes, « pour que la vie surgisse à nouveau là où la mort avait pris naissance », « et que l’Ennemi, victorieux sur le bois, fût à son tour vaincu sur le bois ». Pierre en donne le fruit : “morts à nos péchés, nous vivions pour la justice”. Le mot grec, *apoginomai*, veut dire « s’éloigner » : le croyant a quitté le péché.",
+   "origine": "retablie",
+   "sources": [
+    "https://liturgie.catholique.fr/wp-content/uploads/sites/11/2023/09/Fete-de-la-Croix-Glorieuse-14-septembre.pdf (préface de la Croix glorieuse, extraits vérifiés)",
+    "https://biblehub.com/greek/581.htm (apoginomai, seule occurrence)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:7",
+   "texte": "“Cohéritière” : Pierre déclare la femme héritière avec son mari de “la grâce de la vie”. Dans le mariage chrétien, les deux époux reçoivent la même grâce et vont ensemble vers le même héritage. Le Catéchisme le dit avec le concile Vatican II : « L’égale dignité personnelle qu’il faut reconnaître à la femme et à l’homme dans l’amour plénier qu’ils se portent l’un à l’autre fait clairement apparaître l’unité du mariage » (n° 1645). Le mépris dans le couple entrave jusqu’à la prière commune.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4Z.HTM (CEC 1645, citation vérifiée)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:9",
+   "texte": "Pierre donne la raison de bénir celui qui insulte : le chrétien a été appelé “pour recevoir en héritage la bénédiction”. C’est l’héritage d’Abraham, à qui Dieu avait dit : “je te bénirai […] et tu deviendras une bénédiction” (Genèse 12:2). Celui que Dieu bénit devient à son tour une source de bénédiction pour les autres, et l’ennemi n’en est pas exclu. Rendre l’insulte reviendrait à garder pour soi ce qu’on a reçu pour le donner.",
+   "origine": "relue",
+   "sources": [
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:15",
+   "texte": "“Défendre” rend le grec *apologia*, la plaidoirie de l’accusé devant un tribunal, d’où vient le mot « apologétique ». Le concile Vatican II en fait la tâche de tous les baptisés : ils doivent « porter témoignage du Christ sur toute la surface de la terre, et rendre raison, sur toute requête, de l’espérance qui est en eux d’une vie éternelle » (Lumen gentium, n° 10). Pierre en donne la manière : “avec douceur et respect” (1 Pierre 3:16).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/627.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 10, citation vérifiée, renvoi à 1 P 3, 15)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:18",
+   "texte": "“Le juste pour les injustes” : l’innocent meurt à la place des coupables, et cette mort suffit “une seule fois”. Pierre en dit le but : “afin de vous conduire à Dieu”. Le verbe grec *prosagō*, « amener auprès de », est celui que la traduction grecque de l’Ancien Testament emploie pour présenter une offrande à l’autel, et pour faire approcher Aaron et ses fils afin qu’ils exercent le sacerdoce (Exode 28:1). Par sa mort, le Christ introduit les pécheurs eux-mêmes devant Dieu.",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/4317.htm (prosagō ; Septante : offrandes, Lévitique 1:5 et 3:3 ; prêtres, Exode 28:1)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:19",
+   "texte": "“Proclamer” traduit le grec *kēryssō*, le verbe du héraut qui annonce une nouvelle en public, celui de la prédication de l’Évangile. Mort dans sa chair, le Christ porte cette annonce jusqu’au séjour des morts. Le Catéchisme lit ainsi ce passage : le Christ « y est descendu en Sauveur, proclamant la bonne nouvelle aux esprits qui y étaient détenus » (n° 632). C’est l’article du Symbole des Apôtres qui dit de Jésus : il « est descendu aux enfers ».",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/2784.htm (kēryssō, 1 Pierre 3:19)",
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 632, citation vérifiée, renvoi à 1 P 3, 18-19)",
+    "https://www.vatican.va/archive/FRA0013/__P1N.HTM (titre de l’article 5 du Credo)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:21",
+   "texte": "Le baptême ne lave pas le corps, comme un bain qui enlève “une souillure”. Pierre l’appelle “l’engagement envers Dieu d’une bonne conscience”. Le mot grec *eperōtēma* veut dire d’abord « demande », « question », et l’on y lit souvent la réponse du baptisé, qui s’engage envers Dieu. Cette eau sauve “par la résurrection de Jésus Christ” : elle tire sa force du Christ vivant, auquel le baptême unit.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1906.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:6",
+   "texte": "“Même aux morts” : la Bonne Nouvelle a été portée à ceux qui étaient morts avant la venue du Christ. Le Catéchisme cite ce verset pour dire que la descente du Christ au séjour des morts est la dernière phase de sa mission de Messie : l’« extension de l’œuvre rédemptrice à tous les hommes de tous les temps et de tous les lieux » (n° 634).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 634, qui cite 1 P 4, 6)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:8",
+   "texte": "“Ardent” traduit le grec *ektenēs*, « tendu », comme un bras étendu de toutes ses forces : un amour qui ne se relâche pas. Pierre le place “avant tout” juste après avoir écrit que “la fin de toutes choses est proche” (1 Pierre 4:7). Il en donne la raison : “l’amour couvre une multitude de péchés”. Jésus le disait de la pécheresse : “ses péchés, ses nombreux péchés, sont remis, parce qu’elle a montré beaucoup d’amour” (Luc 7:47).",
+   "origine": "retablie",
+   "sources": [
+    "https://biblehub.com/greek/1618.htm (ektenēs, « tendu », seule occurrence)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:14",
+   "texte": "“Repose sur vous” : Pierre emploie le verbe de la promesse d’Isaïe sur le Messie, “Sur lui reposera l’Esprit du Seigneur” (Isaïe 11:2), où la traduction grecque dit *anapauō*. L’Esprit qui reposait sur Jésus repose sur celui qu’on insulte à cause de lui. Jésus l’avait dit : “Heureux êtes-vous quand on vous insulte […] à cause de moi” (Matthieu 5:11). L’outrage subi pour le Christ montre que son Esprit habite le disciple.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/sepd/isaiah/11.htm (LXX Is 11, 2 : anapausetai)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:19",
+   "texte": "“Créateur” traduit le grec *ktistēs*, un nom que le Nouveau Testament ne donne à Dieu qu’ici. Celui qui souffre remet son âme à celui qui l’a faite, et Pierre l’appelle “fidèle” : Dieu n’abandonne pas ce qu’il a créé. Le psalmiste le priait déjà : “Seigneur, ton amour fidèle est éternel : n’abandonne pas l’œuvre de tes mains !” (Psaumes 138:8). Dans l’épreuve, le croyant s’appuie sur cette fidélité, et il continue de faire le bien.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2939.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ],
+ "supprimees": [
+  {
+   "livre": "jacques",
+   "ref": "1:1",
+   "raison": "Le titre de Seigneur donné à Jésus (*Kyrios*, n° 446) est porté par Isaïe 8:13, Sagesse 14:21, Luc 1:43, Actes 2:36, Romains 10:9 et 1 Corinthiens 8:6 ; les « frères » du Seigneur par Marc 6:3 et Matthieu 12:46 ; les douze tribus par Marc 3:14 et Luc 6:13 ; le service par Matthieu 23:11."
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:4",
+   "raison": "La perfection (*teleios*, Matthieu 5:48) est sous Matthieu 5:48 ; « le chemin de la perfection passe par la croix » (n° 2015) sous Matthieu 16:24, Romains 8:13, 1 Corinthiens 9:25, Éphésiens 6:11 et 1 Timothée 4:8 ; le fruit de l’épreuve sous Jacques 1:2 et 1:12."
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:5",
+   "raison": "Proverbes 2:6, Sagesse 7:7, Siracide 51:13, Daniel 1:17 et 1 Rois 3:9 citent ce verset pour la même idée (la sagesse se demande à Dieu), Sagesse 7:7 et Siracide 51:13 avec le même n° 1831 ; Luc 11:9 cite Luc 11:13."
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:15",
+   "raison": "La concupiscence qui ne nuit pas à qui n’y consent pas (n° 1264, même citation) est sous Baruch 1:22 et Romains 6:12 ; Nombres 11:34 cite ce verset pour l’enchaînement convoitise, péché, mort ; Luc 22:40 dit que la tentation n’est pas encore le péché."
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:19",
+   "raison": "Exode 34:6 (lent à la colère) est cité sous huit notes, dont 1 Corinthiens 13:4 pour la patience de l’amour qui imite Dieu ; la note de Jacques 5:11 le reprend dans l’unité."
+  },
+  {
+   "livre": "jacques",
+   "ref": "1:22",
+   "raison": "Ézéchiel 33:31 cite ce verset pour la même idée (écouter sans mettre en pratique) ; Jacques 1:25 porte la parole mise en œuvre, avec la loi de liberté (n° 1972)."
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:5",
+   "raison": "Luc 6:20 porte la même idée (Dieu donne son règne aux pauvres) ; l’« amour de préférence » (n° 2448, même citation) est sous Psaumes 9:19, Proverbes 31:8 et Exode 23:3 ; 1 Corinthiens 1:27 sous trois notes."
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:14",
+   "raison": "La foi qui reste dans les mots est sous Osée 8:2, avec Matthieu 7:21 et Jacques 2:17 ; la foi morte privée de la charité sous Jacques 2:25 (note validée, n° 1815) ; la justification par les œuvres sous Jacques 2:24."
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:17",
+   "raison": "Le verset ne porte pas d’idée propre à côté de ses voisins : la foi morte, privée de la charité (Catéchisme, n° 1815), est portée par la note fixée de Jacques 2:25, et la foi réduite à des mots par celle de Jacques 2:14."
+  },
+  {
+   "livre": "jacques",
+   "ref": "2:21",
+   "raison": "1 Maccabées 2:52 relie de même la foi d’Abraham (Genèse 15:6) et l’offrande d’Isaac, et cite Jacques 2:22 ; Genèse 15:6 et Romains 4:3 portent la justification par la foi ; Jacques 2:24 porte la croissance de la justice par les œuvres."
+  },
+  {
+   "livre": "jacques",
+   "ref": "3:1",
+   "raison": "Matthieu 23:11 cite Matthieu 23:8-10 (un seul maître, le service) ; Amos 3:2 cite Luc 12:48 (il sera beaucoup demandé) pour la même idée ; la gravité du scandale chez ceux qui enseignent (n° 2285) est sous Matthieu 18:6."
+  },
+  {
+   "livre": "jacques",
+   "ref": "3:2",
+   "raison": "Ecclésiaste 7:20 et 1 Rois 8:46 portent la même idée avec les mêmes appuis : 1 Jean 1:8 et le concile de Trente (personne n’évite tous les péchés véniels sans un privilège spécial de Dieu) ; Proverbes 10:19 cite la seconde moitié du verset."
+  },
+  {
+   "livre": "jacques",
+   "ref": "3:5",
+   "raison": "Image morale de la puissance de la parole, sans point de foi propre au verset : le jugement de Dieu sur nos paroles est porté par Jacques 3:2 et par la note de Proverbes 18:21, la dignité de celui qu’on maudit par Jacques 3:9, la médisance par Jacques 4:11."
+  },
+  {
+   "livre": "jacques",
+   "ref": "3:9",
+   "raison": "Le respect de l’homme fait à l’image de Dieu est sous Genèse 9:6 ; le n° 1700 (même citation) sous Lamentations 4:2 ; la bénédiction et la malédiction de la même bouche sous Proverbes 18:21, qui cite Jacques 3:10."
+  },
+  {
+   "livre": "jacques",
+   "ref": "3:14",
+   "raison": "L’envie (n° 2539, même définition) est sous Ézéchiel 25:6, Jonas 4:1, 1 Samuel 18:9 et Abdias 1:12 ; les péchés capitaux (n° 1866) sous quinze notes."
+  },
+  {
+   "livre": "jacques",
+   "ref": "3:17",
+   "raison": "Le fruit de l’Esprit et le n° 1832 (même citation) sont sous Galates 5:22 ; la sagesse reçue d’en haut sous Proverbes 2:6, Sagesse 7:7 et trois autres notes."
+  },
+  {
+   "livre": "jacques",
+   "ref": "3:18",
+   "raison": "La paix fruit de la justice est sous Isaïe 32:17 ; le n° 2304 (même citation) sous Psaumes 122:6 ; les artisans de paix appelés fils de Dieu sous Matthieu 5:9."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:5",
+   "raison": "Le Dieu “jaloux” (Exode 34:14) et l’amour de l’époux qui ne se partage pas sont sous Zacharie 1:14 ; le n° 2737 est cité dans l’unité sous Jacques 4:3 ; le cœur qui ne se partage pas est sous Jacques 4:4."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:6",
+   "raison": "Proverbes 3:34 cite ce verset et porte la même idée (la grâce donnée aux humbles) ; “la grâce a surabondé” (Romains 5:20) est sous Romains 5:20, 2 Samuel 12:24 et 1 Timothée 1:14."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:7",
+   "raison": "La victoire sur la tentation par la prière (n° 2849) est sous Matthieu 26:41, Marc 14:38 et Apocalypse 16:15 ; l’adoration du seul Dieu au désert sous Matthieu 4:10 ; la puissance limitée du diable (n° 395) sous Siracide 21:27."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:8",
+   "raison": "Zacharie 1:3 cite ce verset avec la même citation du n° 1432 (la conversion, œuvre de la grâce) ; Tobie 13:6 et Lamentations 3:57 portent les retours de Dieu et de l’homme ; le cœur partagé que Dieu unifie est sous Psaumes 86:11."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:10",
+   "raison": "Luc 14:11 et Proverbes 25:7 portent la même idée avec les mêmes versets (Philippiens 2:8-9, Luc 14:11)."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:11",
+   "raison": "La médisance et le jugement téméraire (n° 2477-2478, mêmes citations) sont sous Matthieu 7:1, Luc 6:37, Romains 14:4 et neuf autres notes ; l’idée de prendre la place de Dieu en jugeant est portée dans l’unité par Jacques 4:12."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:14",
+   "raison": "Se préparer à l’heure de la mort (n° 1014) est sous Ecclésiaste 7:2 ; la mort qui achève le temps de grâce (n° 1013) sous Psaumes 90:12, 2 Corinthiens 6:2 et Hébreux 9:27 ; le lendemain incertain sous Proverbes 27:1."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:15",
+   "raison": "Proverbes 27:1 cite ce verset pour la même idée ; l’abandon filial à la providence (n° 305, même citation) est sous Matthieu 6:26, Proverbes 3:5, Psaumes 55:23 et quatre autres notes."
+  },
+  {
+   "livre": "jacques",
+   "ref": "4:17",
+   "raison": "Le péché par omission (n° 1853) est sous Deutéronome 22:1 ; l’aveu « par action et par omission » de la messe sous Abdias 1:11 ; la responsabilité de celui qui a reçu beaucoup (Luc 12:48) sous Amos 3:2."
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:3",
+   "raison": "La citation de saint Jean Chrysostome (n° 2446) est sous huit notes (Job 31:17, Proverbes 3:27, Isaïe 3:14…) ; les derniers temps déjà commencés (n° 670) sous Actes 2:17, Joël 3:4 et 1 Timothée 4:1."
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:4",
+   "raison": "Ce verset est cité pour la même idée sous Lévitique 19:13, Siracide 34:22, Malachie 3:5 et Tobie 4:14 ; les péchés qui crient vers le ciel (n° 1867) sont sous dix notes ; Dieu qui entend le cri sous Exode 22:22."
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:12",
+   "raison": "Matthieu 5:34 porte la même idée avec les mêmes numéros (n° 2153-2154) ; Matthieu 5:37 est cité sous Lévitique 19:12 et Siracide 23:9."
+  },
+  {
+   "livre": "jacques",
+   "ref": "5:17",
+   "raison": "Siracide 48:1 cite ce verset et donne Élie en modèle à tous les croyants ; 1 Rois 17:1 cite le même n° 2582 (« le père des prophètes »)."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:2",
+   "raison": "2 Thessaloniciens 2:13 porte la même idée avec la même citation du n° 258 (le Père choisit, l’Esprit sanctifie) ; le sang de l’aspersion et l’Alliance du Sinaï (Exode 24:8) sont sous Hébreux 12:24 et Exode 24:8."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:5",
+   "raison": "Dieu qui garde les siens et la persévérance reçue de lui sont sous Jean 10:28 (concile de Trente), Matthieu 24:13 et Marc 13:13 (n° 2016)."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:8",
+   "raison": "Jean 20:29 cite ce verset avec la béatitude de ceux qui croient sans voir ; la foi qui fait goûter d’avance la vision (n° 163, même citation) est sous Jean 17:3 et Job 42:5."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:11",
+   "raison": "L’Esprit qui a parlé par les prophètes (n° 702) est sous Ézéchiel 2:2, Zacharie 7:12, Néhémie 9:20 et Juges 3:10 ; Luc 24:26 sous Matthieu 16:21 et Actes 14:22 ; l’Ancien Testament lu à partir du Christ (n° 129) sous Luc 24:27 et six autres notes."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "1:17",
+   "raison": "La crainte filiale, don de l’Esprit (n° 1831, saint Thomas), est sous Job 28:28 et Siracide 1:14 ; le jugement sans partialité est porté dans l’unité par Jacques 2:1."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:3",
+   "raison": "Le verset reprend le Psaume 34:9 ; la note de Psaumes 34:9 porte déjà cette idée, avec saint Cyrille de Jérusalem qui l’applique à la communion, et cite ce verset. Le lien avec la parole est porté par 1 Pierre 2:2."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:7",
+   "raison": "Psaumes 118:22 porte la même idée avec la même citation d’Actes 4:11 ; Matthieu 21:42, Marc 12:10 et Zacharie 10:4 citent aussi Actes 4:11."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:8",
+   "raison": "Isaïe 8:14 cite ce verset (le Christ, pierre où l’on se heurte) ; la prédestination qui inclut la réponse libre (n° 600, même citation) est sous Actes 13:48, à propos du même mot “destinés”, et sous Romains 8:30."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:11",
+   "raison": "Les étrangers et voyageurs (Hébreux 11:13) sont sous Lévitique 25:23, qui cite ce verset, Genèse 47:9 et Psaumes 119:19 ; la Lettre à Diognète (chapitre 5) sous Philippiens 3:20."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:12",
+   "raison": "Matthieu 5:16 (les œuvres qui font rendre gloire au Père) est cité pour la même idée sous Néhémie 6:16 et Daniel 14:41."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:18",
+   "raison": "Philémon 1:16 et le n° 2414 sont sous Philémon 1:16, Siracide 33:31, Lévitique 25:44, 1 Timothée 6:1 et Éphésiens 6:9, pour la même idée."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:23",
+   "raison": "Ce verset est cité pour la même idée (le Christ ne rend pas l’insulte et remet sa cause à Dieu) sous Matthieu 5:39, 2 Samuel 16:10, Nombres 12:3 et Michée 4:14 ; Isaïe 53:7 a sa note."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "2:25",
+   "raison": "Le titre *episkopos* et le mot « évêque » sont sous Actes 20:28 et 1 Timothée 3:1 ; Ézéchiel 34:11 et le berger sous Jean 10:11."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:1",
+   "raison": "1 Corinthiens 7:14 et Esdras 10:3 portent la même idée avec la même citation du n° 1637 ; le témoignage de la conduite sous Néhémie 6:16 et Daniel 14:41."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:20",
+   "raison": "La patience de Dieu qui attend la conversion (2 Pierre 3:9) est sous sept notes (Isaïe 30:18, Romains 2:4, Luc 13:9…) ; l’arche figure du baptême sous Genèse 7:23, Sagesse 10:4 et Siracide 44:17."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "3:22",
+   "raison": "La session à la droite du Père (n° 664, même citation) est sous Daniel 7:14 ; Psaumes 110:1 et Marc 16:19 (n° 663) portent la droite du Père ; la seigneurie du Christ sur toute puissance (n° 668) sous Psaumes 93:1, Matthieu 28:18 et Romains 14:9."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:7",
+   "raison": "La vigilance dans la prière (n° 2612, même citation) est sous Luc 21:36 ; Matthieu 26:41, Marc 14:38 et Luc 22:40 portent la même idée."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:9",
+   "raison": "Genèse 18:2 porte la même idée avec les deux mêmes citations (Hébreux 13:2, Matthieu 25:35)."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:10",
+   "raison": "Matthieu 25:14 cite ce verset (les dons confiés) ; les charismes pour le bien de tous (n° 799, même citation) sont sous 1 Corinthiens 12:7 et Daniel 2:30."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:11",
+   "raison": "La doxologie « Par lui, avec lui et en lui » de la prière eucharistique est sous Éphésiens 2:18 et 2 Corinthiens 1:20 ; la parole des apôtres, parole de Dieu, sous 1 Pierre 1:25 dans l’unité."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:13",
+   "raison": "La communion aux souffrances du Christ (*koinōnia*, Philippiens 3:10) est sous Philippiens 3:10 ; souffrir avec lui pour être glorifié (Romains 8:17) sous Romains 8:17 ; la joie de souffrir pour le Nom sous Philippiens 1:29."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:16",
+   "raison": "Le nom de chrétien (Actes 11:26) est sous Actes 11:26 ; la persécution pour le Christ sous Matthieu 5:10 ; l’insulte « pour le nom du Christ » sous 1 Pierre 4:14 dans l’unité."
+  },
+  {
+   "livre": "1-pierre",
+   "ref": "4:17",
+   "raison": "L’idée (le jugement commence par l’Église, appelée à se purifier) est déjà portée par la note d’Ézéchiel 9:6, d’où vient la règle, qui cite ce verset avec le Catéchisme (n° 827). L’attitude du chrétien dans l’épreuve est portée par la note ajoutée en 1 Pierre 4:19."
+  }
+ ],
+ "journal": "Dernier passage de l’unité 50 (Jacques 1 à 5, 1 Pierre 1 à 4), fait depuis relu-50.json. Résultat : 50 notes (35 relues, dont la note validée de Jacques 2:25 reprise telle quelle et l’ajout du relecteur en 1 Pierre 4:19 ; 14 rétablies ; 1 nouvelle) et 53 suppressions, dont les raisons sont gardées telles quelles.\n\n1) Humaniser. La skill humaniser a été appliquée en mode intégré, note par note, aux 34 notes relues (Jacques 2:25, note validée de fixes.json, n’est pas touchée), puis à chaque note rétablie ou nouvelle une fois écrite. Les notes relues étaient déjà sobres ; trois retouches de forme, sans changer aucun fait, citation ni référence : Jacques 1:2 (trois phrases courtes en enfilade fondues en une, la citation de Jacques 1:3 gardée) ; Jacques 2:19 (chute en parallèle « Ils savent et ils tremblent ; le croyant sait et il se confie » allégée en « Eux savent et tremblent ; le croyant sait, et il se confie à Dieu ») ; Jacques 4:4 (chute d’une ligne qui redisait la phrase précédente, fondue avec elle).\n\n2) Note écrite par le relecteur. Une seule : 1 Pierre 4:19 (ajout). Relue en entier : *ktistēs* vérifié sur biblehub (Strong 2939, seule occurrence du Nouveau Testament), Psaumes 138:8 cité mot pour mot (contrôle par script). Aucune correction ; origine « relue ».\n\n3) Point particulier : les 63 suppressions du relecteur pour doublon avec d’autres livres, reprises une à une avec l’index des notes des autres unités qui citent chaque verset (final-*, à défaut relu-* ou ecrit-*, et nouvelles-A/B). Quatorze versets sont la source de l’idée que d’autres notes leur empruntent ; leur note est rétablie (origine « retablie »), écrite à neuf sur ce qui est propre au verset (mot grec, contexte, reprise par l’Église), chaque fait vérifié à la source (biblehub, vatican.va, newadvent.org, papalencyclicals.net, aelf.org, liturgie.catholique.fr, textes du Missel), puis passée par humaniser. Elles ne recopient aucune note d’un autre livre. Notes rétablies et note de l’autre livre qui fait maintenant doublon : Jacques 1:13 → doublon à alléger : Siracide 15:11 (final-21), Tobie 12:13 (final-12) et Job 34:12 (final-15), qui citent ce verset en entier ; Luc 22:40 (final-35) cite un autre passage du n° 2846; Jacques 1:17 → doublon à alléger : Malachie 3:6 (final-30), qui cite ce verset pour l’immuabilité de Dieu ; 1 Jean 1:5 (ecrit-51) le cite aussi; Jacques 1:27 → doublon à alléger : Isaïe 1:17 (final-22), Zacharie 7:10 (final-30) et 2 Maccabées 8:28 (final-14), qui citent ce verset en entier pour la même idée; Jacques 2:13 → doublon à alléger : Abdias 1:15 (final-28) et Matthieu 5:7 (final-31), qui citent ce verset en entier, et Habacuc 3:2 (final-29) pour « la miséricorde l’emporte sur le jugement »; Jacques 5:16 → doublon à alléger : 2 Maccabées 3:33 (final-14) et Siracide 48:1 (final-21), qui citent « La prière du juste agit avec une grande puissance » ; Abdias 1:11 (final-28) cite une autre ligne du « Je confesse à Dieu »; 1 Pierre 1:3 → doublon à alléger : aucune note ne cite ce verset ; l’idée voisine est sous 1 Corinthiens 15:20 (final-42, n° 655), donnée comme raison de la suppression, qui garde son propre angle (*aparchē*); 1 Pierre 1:7 → doublon à alléger : Job 23:10 (final-15) et Zacharie 13:9 (final-30), qui citent ce verset pour la même idée ; aussi Proverbes 17:3 (final-18), Sagesse 3:5 (final-20) et Isaïe 48:10 (final-23); 1 Pierre 1:15 → doublon à alléger : Lévitique 19:2 (final-3), qui cite ce verset en entier ; Genèse 17:1 (note validée de fixes.json, à ne pas toucher) porte l’appel de tous à la sainteté avec le n° 2013; 1 Pierre 2:5 → doublon à alléger : Romains 12:1 (final-41), qui cite Lumen gentium 34 avec les mots de ce verset (« offrandes spirituelles, agréables à Dieu par Jésus Christ ») ; Apocalypse 1:6 (final-52) cite aussi “des sacrifices spirituels”; 1 Pierre 2:9 → doublon à alléger : Exode 19:6 (final-2), Isaïe 61:6 (final-23), 2 Maccabées 2:17 (final-14) et Esdras 8:28 (final-11), qui citent ce verset pour le sacerdoce des baptisés ; Deutéronome 7:6 (final-5) en cite la fin; 1 Pierre 2:24 → doublon à alléger : Isaïe 53:5 (final-23), Ézéchiel 4:4 (final-26) et Galates 6:2 (final-44), qui citent ce verset ; Deutéronome 21:23 (final-5) et Galates 3:13 (final-44) pour le bois; 1 Pierre 3:18 → doublon à alléger : Ecclésiaste 8:14 (final-19) et Genèse 22:13 (final-1), qui citent “lui le juste pour les injustes, afin de vous conduire à Dieu” ; Lévitique 14:4 (final-3) en cite la fin ; Éphésiens 2:18 (final-44) pour l’accès à Dieu; 1 Pierre 3:19 → doublon à alléger : Psaumes 6:6 (final-16), qui rend en paraphrase la même phrase du n° 632 ; Éphésiens 4:9 (final-45) et Matthieu 12:40 (final-31) portent aussi la descente aux enfers; 1 Pierre 4:8 → doublon à alléger : Proverbes 10:12 (final-18), Tobie 12:9 (final-12), Siracide 3:30 (final-20) et Daniel 4:24 (final-27), qui citent “l’amour couvre une multitude de péchés”.\nLes 49 autres suppressions sont gardées : le verset n’y est qu’une reprise secondaire d’une idée dont la source est ailleurs (par exemple Jacques 1:5, dont l’idée vient de 1 Rois 3:9 ; Jacques 4:6, citation de Proverbes 3:34 ; Jacques 4:8, écho de Zacharie 1:3 ; Jacques 5:4, salaire déjà réglé par la Loi en Lévitique 19:13 et Deutéronome 24:15 ; Jacques 5:12, Matthieu 5:34 ; Jacques 5:17, Siracide 48:1 et 1 Rois 17:1 ; Jacques 2:14 et 2:17, portés désormais par 2:24, 2:25 et 2:26 ; 1 Pierre 2:3, Psaumes 34:9 ; 1 Pierre 2:7-8, Psaumes 118:22 et Isaïe 8:14 ; 1 Pierre 2:11, Lévitique 25:23 ; 1 Pierre 2:23, Isaïe 53:7 et les récits de la Passion, l’imitation du Christ souffrant étant sous 1 Pierre 2:21 ; 1 Pierre 3:20, figure du déluge sous Genèse 7:23 ; 1 Pierre 4:13, Philippiens 3:10 ; 1 Pierre 4:16, Actes 11:26 ; 1 Pierre 4:17, Ézéchiel 9:6). Les quatre suppressions de l’auteur confirmées par le relecteur (Jacques 2:17, 3:5 ; 1 Pierre 2:3, 4:17) restent aussi.\nRemarques pour l’assemblage : la note rétablie de Jacques 5:16 cite le « Je confesse à Dieu », dont Abdias 1:11 cite une autre ligne ; celle de 1 Pierre 2:9 cite le n° 786, dont Daniel 7:18 cite une autre phrase ; celle de Jacques 1:13 cite le n° 2846, dont Luc 22:40 cite un autre passage. Les idées sont différentes.\n\n4) Versets sans note. Jacques 1 à 5 et 1 Pierre 1 à 4 parcourus verset par verset, en comparant avec les notes de l’unité, celles des autres unités (final-*, relu-*, ecrit-* à défaut, nouvelles-A/B) et contenu/notes/. Une note nouvelle : Jacques 2:26, signalé dans la mission ; elle part de l’image du corps sans souffle (*pneuma*, vérifié sur l’interlinéaire de biblehub) et du concile de Trente, session 6, canon 28 (la foi qui demeure sans être vivante est une vraie foi), lu sur papalencyclicals.net et rendu en paraphrase ; doublon à alléger : Jacques 2:26 → doublon à alléger : Galates 5:6 (final-44), dont la dernière phrase (« Sans la charité, la foi peut subsister, mais elle reste inachevée ») porte la même précision ; Jacques 2:25 (note validée) porte la foi vivante avec le n° 1815. Origine « nouvelle » : elle doit être relue par un autre agent, comme les 14 notes rétablies. Aucune autre note nouvelle : les versets restants sans note portent une idée déjà prise ailleurs, par exemple Jacques 1:3 (sous Jacques 1:2 et Romains 5:3), 1:6 et 4:2 (prière, sous Jacques 4:3), 1:21 (la parole semée, sous 1 Pierre 1:23), 2:23 (ami de Dieu, Isaïe 41:8), 5:8-9 (sous Jacques 5:7) ; 1 Pierre 1:4 (héritage réservé, Colossiens 1:5), 1:18 (sous 1 Pierre 1:19), 2:10 (Osée 2:25), 2:22 (Hébreux 4:15), 2:19-20 (Philippiens 1:29), 3:14 (Matthieu 5:10), 4:5 (Actes 10:42, 2 Timothée 4:1), 4:18 (suite de 4:17, dont l’idée est sous Ézéchiel 9:6).\n\n5) Contrôle par script : python3 /home/claude/outils/controle.py sur ce fichier, 0 alerte (références dans les deux Bibles, citations de la Chérubin mot pour mot, typographie, longueur)."
+}
