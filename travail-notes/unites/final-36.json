@@ -74,7 +74,8 @@
     "https://biblehub.com/interlinear/john/1-16.htm",
     "https://biblehub.com/greek/4138.htm",
     "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jean",

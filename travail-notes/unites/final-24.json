@@ -686,7 +686,8 @@
     "https://biblehub.com/text/jeremiah/32-41.htm (bekhol-libbi ouvekhol-nafshi, 3820 et 5315)",
     "https://biblehub.com/text/deuteronomy/6-5.htm (3824 et 5315)",
     "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "jeremie",

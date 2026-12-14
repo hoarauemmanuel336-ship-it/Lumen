@@ -453,13 +453,14 @@
   {
    "livre": "marc",
    "ref": "8:35",
-   "texte": "Matthieu et Luc rapportent “à cause de moi” (Matthieu 16:25 ; Luc 9:24). Marc seul ajoute “et de l’Évangile” : perdre sa vie pour le Christ et la perdre pour l’annoncer ne font qu’un. Le concile Vatican II, renvoyant à la même parole chez Luc (Luc 17:33), en tire une vérité sur tout homme : créature « que Dieu a voulue pour elle-même », l’homme « ne peut pleinement se trouver que par le don désintéressé de lui-même » (Gaudium et spes, n° 24).",
+   "texte": "Matthieu et Luc rapportent seulement “à cause de moi” (Matthieu 16:25 ; Luc 9:24). Marc ajoute “et de l’Évangile”, et il joint encore les deux quand Jésus promet le centuple à ceux qui ont tout quitté (Marc 10:29). Le Christ et l’Évangile ne se séparent pas : Paul VI appelle Jésus lui-même « Évangile de Dieu » (Evangelii nuntiandi, n° 7). Donner sa vie pour annoncer l’Évangile, c’est la donner au Christ, et c’est lui qui la sauve.",
    "origine": "nouvelle",
    "sources": [
-    "https://biblehub.com/text/mark/8-35.htm (ἕνεκεν ἐμοῦ καὶ τοῦ εὐαγγελίου)",
-    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html (n° 24 § 3 et note 43 : Lc 17, 33)",
-    "Bible Chérubin du site : Matthieu 16:25, Luc 9:24, Luc 17:33, Marc 8:35"
-   ]
+    "https://biblehub.com/text/mark/8-35.htm",
+    "https://www.vatican.va/content/paul-vi/fr/apost_exhortations/documents/hf_p-vi_exh_19751208_evangelii-nuntiandi.html (n° 7)",
+    "contenu/bible.json (Matthieu 16:25, Luc 9:24, Marc 10:29)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "marc",
@@ -1002,14 +1003,14 @@
   {
    "livre": "marc",
    "ref": "15:31",
-   "texte": "“Il en a sauvé d’autres” : les grands prêtres emploient le verbe grec *sōzō*, « sauver », celui de la parole de Jésus à ses disciples : “celui qui veut sauver sa vie la perdra” (Marc 8:35). Jésus ne descend pas de la croix pour se sauver lui-même, et c’est par là qu’il sauve les autres. Le Catéchisme enseigne que son sacrifice tient sa valeur de rédemption de l’amour qui va jusqu’à la fin (n° 616) : Jésus “les aima jusqu’au bout” (Jean 13:1).",
+   "texte": "“Il en a sauvé d’autres” : les grands prêtres emploient le verbe grec *sōzō*, « sauver », celui de la parole de Jésus à ses disciples : “celui qui veut sauver sa vie la perdra” (Marc 8:35). Ils pensent montrer son échec, et ils disent sans le savoir comment il sauve : Jésus ne descend pas de la croix, et c’est en ne se sauvant pas lui-même qu’il sauve les autres. Il l’avait annoncé : le Fils de l’homme est venu “donner sa vie en rançon pour la multitude” (Marc 10:45).",
    "origine": "nouvelle",
    "sources": [
-    "https://biblehub.com/text/mark/15-31.htm (ἔσωσεν, σῶσαι, Strong 4982)",
-    "https://biblehub.com/text/mark/8-35.htm (σῶσαι, Strong 4982)",
-    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 616)",
-    "Bible Chérubin du site : Marc 8:35, Jean 13:1"
-   ]
+    "https://biblehub.com/text/mark/15-31.htm",
+    "https://biblehub.com/text/mark/8-35.htm",
+    "contenu/bible.json (Marc 8:35, Marc 10:45)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "marc",

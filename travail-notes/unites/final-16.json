@@ -250,13 +250,14 @@
   {
    "livre": "psaumes",
    "ref": "19:6",
-   "texte": "Le soleil se lève “comme un époux de sa chambre”. Saint Augustin reconnaît dans cet époux le Christ qui sort du sein de la Vierge, où Dieu s’est uni à la nature humaine comme l’époux à l’épouse (Discours sur le Psaume 19). En Marie, Dieu épouse notre humanité. Le Catéchisme appelle l’Incarnation « le mystère de l’admirable union de la nature divine et de la nature humaine dans l’unique Personne du Verbe », c’est-à-dire du Fils (n° 483).",
+   "texte": "Le soleil se lève “comme un époux de sa chambre”. Saint Augustin reconnaît dans cet époux le Christ qui sort du sein de la Vierge, où Dieu s’est uni à la nature humaine comme l’époux à l’épouse (Discours sur le Psaume 19). Le Catéchisme appelle l’Incarnation « le mystère de l’admirable union de la nature divine et de la nature humaine dans l’unique Personne du Verbe », c’est-à-dire du Fils (n° 483).",
    "origine": "nouvelle",
    "sources": [
     "https://www.newadvent.org/fathers/1801019.htm",
     "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
     "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "psaumes",
@@ -724,7 +725,8 @@
     "https://www.liturgyoffice.org.uk/Missal/Text/Sung-Prefaces.pdf",
     "https://www.usccb.org/resources/prefacio-comun-iv.pdf",
     "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "psaumes",

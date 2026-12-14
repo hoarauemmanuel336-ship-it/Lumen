@@ -191,7 +191,8 @@
     "https://biblehub.com/hebrew/5012.htm",
     "https://www.vatican.va/archive/FRA0013/__P8W.HTM",
     "Bibles du site (contenu/bible.json, bible-seraphin.json)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "1-chroniques",

@@ -230,13 +230,14 @@
   {
    "livre": "isaie",
    "ref": "8:13",
-   "texte": "Pierre reprend ce passage pour des chrétiens menacés, à qui il demande de ne pas craindre (1 Pierre 3:14). Là où le prophète nomme le Seigneur de l’univers, il nomme Jésus : “tenez pour saint, dans vos cœurs, le Christ, le Seigneur” (1 Pierre 3:15). Dans la Septante, l’ancienne traduction grecque, le titre de « Seigneur », *Kyrios*, rend le nom de Dieu révélé à Moïse. Le Nouveau Testament le donne au Père et, c’est sa nouveauté, à Jésus, « reconnu ainsi comme Dieu lui-même » (Catéchisme, n° 446).",
+   "texte": "Pierre reprend ce passage pour des chrétiens menacés : “Ne craignez pas leurs menaces” (1 Pierre 3:14). La Bible grecque d’Isaïe disait *Kyrion auton hagiasate*, « tenez pour saint le Seigneur lui-même ». Pierre garde ces mots, mais à la place de « lui-même », il écrit « le Christ » : “tenez pour saint, dans vos cœurs, le Christ, le Seigneur” (1 Pierre 3:15). Le Seigneur de l’univers qu’Isaïe ordonnait de tenir pour saint, l’apôtre le reconnaît en Jésus : le Christ est Dieu.",
    "origine": "nouvelle",
    "sources": [
     "https://www.blueletterbible.org/lxx/isa/8/1/s_687001",
     "https://biblehub.com/text/1_peter/3-15.htm",
-    "https://www.vatican.va/archive/FRA0013/__P1F.HTM"
-   ]
+    "contenu/bible.json (1 Pierre 3:14-15)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "isaie",

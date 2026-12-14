@@ -282,11 +282,12 @@
    "livre": "matthieu",
    "ref": "5:6",
    "origine": "nouvelle",
-   "texte": "Avoir faim et soif de la justice, c’est la désirer comme le pain et l’eau. Saint Augustin dit de quoi ces affamés seront rassasiés (Sur le Sermon sur la montagne, I, 2, 6) : de la nourriture dont parle Jésus, “faire la volonté de celui qui m’a envoyé” (Jean 4:34), car faire la volonté du Père, c’est la justice ; et de l’eau qui devient “une source jaillissant jusqu’à la vie éternelle” (Jean 4:14). Ce désir, Dieu le comble lui-même en faisant vivre de sa volonté.",
+   "texte": "Avoir faim et soif de la justice, c’est la désirer comme le pain et l’eau. Saint Augustin dit de quoi ils seront rassasiés (Sur le Sermon sur la montagne, I, 2, 6) : de la nourriture dont parle Jésus, “faire la volonté de celui qui m’a envoyé” (Jean 4:34), car faire la volonté du Père, c’est la justice ; et de l’eau qui devient “une source jaillissant jusqu’à la vie éternelle” (Jean 4:14). Dieu comble ce désir en donnant de faire sa volonté.",
    "sources": [
     "https://www.newadvent.org/fathers/16011.htm (Augustin, De sermone Domini in monte, I, 2, 6)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "matthieu",

@@ -263,12 +263,13 @@
   {
    "livre": "genese",
    "ref": "4:9",
-   "texte": "Caïn répond à Dieu par une autre question. Jean-Paul II la commente : « Caïn ne veut pas penser à son frère et refuse d’assumer la responsabilité de tout homme vis-à-vis d’un autre » (Evangelium vitae, n° 8). Plus loin, il donne la réponse que Caïn refusait : oui, tout homme est le gardien de son frère, « parce que Dieu confie l’homme à l’homme » (n° 19).",
+   "texte": "Caïn répond à Dieu par une autre question. Le pape Jean-Paul II la commente : « Caïn ne veut pas penser à son frère et refuse d’assumer la responsabilité de tout homme vis-à-vis d’un autre » (Evangelium vitae, n° 8). Plus loin, il donne la réponse que Caïn refusait : oui, tout homme est le gardien de son frère, « parce que Dieu confie l’homme à l’homme » (n° 19).",
    "origine": "nouvelle",
    "sources": [
     "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html (n° 8 et 19)",
     "contenu/bible.json et contenu/bible-seraphin.json (Genèse 4:9)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "genese",
@@ -882,7 +883,8 @@
    "sources": [
     "https://www.newadvent.org/fathers/0126.htm (Première Apologie, 32 : le vêtement lavé dans le sang de la grappe annonce la Passion ; le vêtement = ceux qui croient, purifiés par son sang)",
     "contenu/bible.json (Apocalypse 7:14)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "genese",

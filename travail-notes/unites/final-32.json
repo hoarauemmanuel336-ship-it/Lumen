@@ -668,9 +668,9 @@
    "origine": "nouvelle",
    "sources": [
     "https://www.vatican.va/archive/FRA0013/__P5E.HTM (CEC 1720, 1721)",
-    "https://biblehub.com/interlinear/matthew/25-21.htm (grec *chara*)",
-    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+    "contenu/bible.json (Matthieu 25:21)"
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "matthieu",
@@ -867,13 +867,14 @@
   {
    "livre": "matthieu",
    "ref": "28:18",
-   "texte": "Les grands prêtres et les anciens avaient demandé à Jésus : “Par quelle autorité fais-tu cela ? Et qui t’a donné cette autorité ?” (Matthieu 21:23). Le Ressuscité donne la réponse avec le même mot grec, *exousia*, « autorité », rendu ici par “pouvoir” : elle lui a été donnée, et elle s’étend “au ciel et sur la terre”. Le Catéchisme le confesse : « Jésus-Christ est Seigneur : il possède tout pouvoir dans les cieux et sur la terre » (n° 668). La mission de l’Église en découle : “Allez donc !” (Matthieu 28:19).",
+   "texte": "Les grands prêtres et les anciens avaient demandé à Jésus : “Par quelle autorité fais-tu cela ? Et qui t’a donné cette autorité ?” (Matthieu 21:23). Le Ressuscité donne la réponse avec le même mot grec, *exousia*, « autorité », rendu ici par “pouvoir” : elle lui a été donnée, et elle s’étend “au ciel et sur la terre”. Le Catéchisme le confesse : « Jésus-Christ est Seigneur : il possède tout pouvoir dans les cieux et sur la terre » (n° 668).",
    "origine": "nouvelle",
    "sources": [
     "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 668)",
     "https://biblehub.com/interlinear/matthew/28-18.htm et https://biblehub.com/greek/1849.htm (grec *exousia*, Matthieu 21:23 et 28:18)",
     "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "matthieu",

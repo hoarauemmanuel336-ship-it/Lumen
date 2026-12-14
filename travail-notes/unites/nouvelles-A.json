@@ -1,0 +1,223 @@
+{
+ "notes": [
+  {
+   "unite": 1,
+   "livre": "genese",
+   "ref": "4:9",
+   "action": "garder",
+   "texte": "Caïn répond à Dieu par une autre question. Le pape Jean-Paul II la commente : « Caïn ne veut pas penser à son frère et refuse d’assumer la responsabilité de tout homme vis-à-vis d’un autre » (Evangelium vitae, n° 8). Plus loin, il donne la réponse que Caïn refusait : oui, tout homme est le gardien de son frère, « parce que Dieu confie l’homme à l’homme » (n° 19).",
+   "verdict": "bonne",
+   "remarque": "Evangelium vitae n° 8 et n° 19 vérifiés mot pour mot sur vatican.va (n° 19 : « Oui, tout homme est “le gardien de son frère”, parce que Dieu confie l’homme à l’homme »). Pas de doublon (aucune autre note ne cite Evangelium vitae ; Genèse 4:8 et 4:10 portent d’autres idées). Humaniser : « le pape » ajouté devant Jean-Paul II pour le novice.",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html (n° 8 et 19)",
+    "contenu/bible.json et contenu/bible-seraphin.json (Genèse 4:9)"
+   ]
+  },
+  {
+   "unite": 1,
+   "livre": "genese",
+   "ref": "49:11",
+   "action": "garder",
+   "texte": "Saint Justin, au IIe siècle, lit dans ce vêtement lavé “dans le sang de la grappe” l’annonce de la Passion : le vêtement, ce sont ceux qui croient au Christ, et il les purifie par son sang (Première Apologie, 32). L’Apocalypse reprend l’image pour les élus : “ils ont lavé leurs robes et les ont blanchies dans le sang de l’Agneau” (Apocalypse 7:14). Le roi promis à Juda règne en versant son sang pour les siens.",
+   "verdict": "bonne",
+   "remarque": "Justin, Première Apologie, 32, vérifié sur newadvent : le vêtement désigne ceux qui croient en lui ; laver sa robe dans le sang de la grappe annonce la Passion, « cleansing by His blood those who believe in Him ». Apocalypse 7:14 copié de la Chérubin. Daniel 11:35 cite aussi Apocalypse 7:14, mais pour les martyrs : idée distincte. Humaniser : rien à changer.",
+   "sources": [
+    "https://www.newadvent.org/fathers/0126.htm (Première Apologie, 32 : le vêtement lavé dans le sang de la grappe annonce la Passion ; le vêtement = ceux qui croient, purifiés par son sang)",
+    "contenu/bible.json (Apocalypse 7:14)"
+   ]
+  },
+  {
+   "unite": 7,
+   "livre": "juges",
+   "ref": "16:3",
+   "action": "garder",
+   "texte": "Les Philistins gardent la porte de Gaza en attendant le jour pour tuer Samson, et à minuit il l’emporte sur ses épaules. Saint Grégoire le Grand y voit le Christ ressuscité (Homélies sur les Évangiles, 21). Gaza figure le séjour des morts, où ses ennemis croyaient le tenir. Le Christ en sort avant l’aube et en détruit les barrières ; en montant sur la colline, Samson annonce l’Ascension. Ressuscité, Jésus peut dire : “je tiens les clés de la mort et du séjour des morts” (Apocalypse 1:18).",
+   "verdict": "bonne",
+   "remarque": "Grégoire le Grand, Homélies sur les Évangiles, 21 : contenu confirmé sur une seconde traduction, anglaise (catenabible.com, commentaire de Grégoire sur Juges 16:3) : Samson figure le Rédempteur, Gaza le séjour des morts (lower world), où ses ennemis se réjouissaient de le tenir ; ressuscité avant le jour, il en sort et en brise les défenses ; en montant, il entre au royaume des cieux. Texte latin non lu (pages latines inaccessibles ; la.wikisource bloqué) ; le numéro de section 7 n’a pas été confirmé, la note garde seulement « 21 ». Juges 16:2 (attendre le point du jour) et Apocalypse 1:18 vérifiés dans la Chérubin. Pas de doublon.",
+   "sources": [
+    "https://catenabible.com/com/5de46f398b87fe0847ee87af (Grégoire le Grand sur Juges 16:3, traduction anglaise)"
+   ]
+  },
+  {
+   "unite": 9,
+   "livre": "2-rois",
+   "ref": "5:15",
+   "action": "garder",
+   "texte": "Naaman, un Araméen, confesse le Dieu unique : “il n’y a de Dieu sur toute la terre qu’en Israël”. À Nazareth, Jésus cite son exemple avec celui de la veuve de Sarepta (Luc 4:26) : il y avait beaucoup de lépreux en Israël, et pourtant “aucun d’eux ne fut purifié, mais bien Naaman, le Syrien” (Luc 4:27). Dieu ouvrait déjà son salut aux païens. Le Royaume annoncé par Jésus est « destiné à accueillir les hommes de toutes les nations » (Catéchisme, n° 543).",
+   "verdict": "bonne",
+   "remarque": "Catéchisme n° 543 vérifié sur vatican.va (« Annoncé d’abord aux enfants d’Israël […], ce Royaume messianique est destiné à accueillir les hommes de toutes les nations »). Luc 4:26-27 copiés de la Chérubin. Voisins 2 Rois 5:14 (baptême) et 5:16 (gratuité) portent d’autres idées ; pas de note sur Luc 4:27.",
+   "sources": [
+    "Bible du site : 2 Rois 5:15 ; Luc 4:24-27",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 543 : « Annoncé d’abord aux enfants d’Israël […], ce Royaume messianique est destiné à accueillir les hommes de toutes les nations »)"
+   ]
+  },
+  {
+   "unite": 10,
+   "livre": "1-chroniques",
+   "ref": "25:1",
+   "action": "garder",
+   "texte": "Les chantres du Temple “prophétisaient au son des lyres” : le verbe hébreu *naba’* est celui des prophètes, et il dit une parole prononcée ou chantée sous l’inspiration de Dieu. Le psaume 78 porte le nom de l’un d’eux, Asaf (Psaumes 78:1), et Matthieu en cite un verset comme “la parole du prophète” (Matthieu 13:35). L’Église chante les psaumes pour cette raison : « Le Psautier est le livre où la Parole de Dieu devient prière de l’homme » (Catéchisme, n° 2587).",
+   "verdict": "bonne",
+   "remarque": "Biblehub : le mot est un participe niphal de *naba’* (Strong 5012), « prophétiser, parler ou chanter sous l’inspiration ». Psaumes 78:1 (« Méditation d’Asaf ») et Matthieu 13:35 (« la parole du prophète ») vérifiés dans la Chérubin ; Catéchisme n° 2587 vérifié mot pour mot. Aucune autre note ne cite le n° 2587 ; 2 Rois 3:15 (musique et prophétie chez Élisée) porte une autre idée.",
+   "sources": [
+    "https://biblehub.com/interlinear/1_chronicles/25-1.htm",
+    "https://biblehub.com/hebrew/5012.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8W.HTM",
+    "Bibles du site (contenu/bible.json, bible-seraphin.json)"
+   ]
+  },
+  {
+   "unite": 16,
+   "livre": "psaumes",
+   "ref": "19:6",
+   "action": "garder",
+   "texte": "Le soleil se lève “comme un époux de sa chambre”. Saint Augustin reconnaît dans cet époux le Christ qui sort du sein de la Vierge, où Dieu s’est uni à la nature humaine comme l’époux à l’épouse (Discours sur le Psaume 19). Le Catéchisme appelle l’Incarnation « le mystère de l’admirable union de la nature divine et de la nature humaine dans l’unique Personne du Verbe », c’est-à-dire du Fils (n° 483).",
+   "verdict": "corrigee",
+   "remarque": "Augustin, Discours sur le Psaume 19 (18 de la Vulgate), vérifié sur newadvent : « coming forth out of the Virgin’s womb, where God was united to man’s nature as a bridegroom to a bride ». Catéchisme n° 483 vérifié mot pour mot (en deux morceaux). Pas d’autre note sur le n° 483. Humaniser : retiré la phrase « En Marie, Dieu épouse notre humanité », qui redisait la phrase d’Augustin.",
+   "sources": [
+    "https://www.newadvent.org/fathers/1801019.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "unite": 16,
+   "livre": "psaumes",
+   "ref": "51:17",
+   "action": "garder",
+   "texte": "Le pécheur demande à Dieu de lui ouvrir les lèvres pour le louer : même la louange est un don de Dieu. L’Église en fait le premier mot de sa journée. L’invitatoire, l’appel à la louange qui ouvre la Liturgie des Heures, commence par ce verset (Présentation générale de la Liturgie des Heures, n° 34-35). La préface commune IV, une prière de la messe, le dit à Dieu : il n’a pas besoin de notre louange, et c’est lui qui nous donne de lui rendre grâce.",
+   "verdict": "bonne",
+   "remarque": "Présentation générale de la Liturgie des Heures n° 34-35 vérifiés : l’invitatoire comprend le verset « Seigneur, ouvre mes lèvres… » et le psaume 94, et se place au début de la prière du jour. Préface commune IV vérifiée sur le texte espagnol de l’USCCB (« aunque no necesitas de nuestra alabanza, es don tuyo que seamos agradecidos ») : la note la rend en paraphrase, sans guillemets. Pas de doublon.",
+   "sources": [
+    "https://liturgie.catholique.fr/wp-content/uploads/sites/11/2024/04/PRESENTATION_GENERALE_DE_LA_LITURGIE_DES_HEURES.pdf",
+    "https://www.liturgyoffice.org.uk/Missal/Text/Sung-Prefaces.pdf",
+    "https://www.usccb.org/resources/prefacio-comun-iv.pdf",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "unite": 22,
+   "livre": "isaie",
+   "ref": "8:13",
+   "action": "garder",
+   "texte": "Pierre reprend ce passage pour des chrétiens menacés : “Ne craignez pas leurs menaces” (1 Pierre 3:14). La Bible grecque d’Isaïe disait *Kyrion auton hagiasate*, « tenez pour saint le Seigneur lui-même ». Pierre garde ces mots, mais à la place de « lui-même », il écrit « le Christ » : “tenez pour saint, dans vos cœurs, le Christ, le Seigneur” (1 Pierre 3:15). Le Seigneur de l’univers qu’Isaïe ordonnait de tenir pour saint, l’apôtre le reconnaît en Jésus : le Christ est Dieu.",
+   "verdict": "corrigee",
+   "remarque": "Doublon : la seconde moitié (*Kyrios* rend le nom divin, Catéchisme n° 446) est déjà portée par Actes 2:36, Sagesse 14:21, Joël 3:5, Marc 12:36, Luc 1:43 et Romains 10:9. Elle est remplacée par ce qui est propre au verset : Pierre recopie le grec de la Septante d’Isaïe 8:13, *kyrion auton hagiasate* (blueletterbible), en mettant *ton Christon* à la place de *auton* (*kyrion de ton Christon hagiasate*, biblehub ; le texte reçu lit *Theon*). 1 Pierre 3:14-15 copiés de la Chérubin. Isaïe 8:14 (pierre d’achoppement) porte une autre idée.",
+   "sources": [
+    "https://www.blueletterbible.org/lxx/isa/8/1/s_687001",
+    "https://biblehub.com/text/1_peter/3-15.htm",
+    "contenu/bible.json (1 Pierre 3:14-15)"
+   ]
+  },
+  {
+   "unite": 24,
+   "livre": "jeremie",
+   "ref": "32:41",
+   "action": "garder",
+   "texte": "La Loi demande à Israël d’aimer Dieu “de tout ton cœur, de toute ton âme et de toute ta force” (Deutéronome 6:5). Ici, c’est Dieu qui prend ces mots pour lui : il plantera son peuple “de tout mon cœur et de toute mon âme”, et il mettra sa joie à lui faire du bien. Il donne d’abord l’amour qu’il demande. Jean en tire la règle de la vie chrétienne : “Nous, nous aimons, parce que lui nous a aimés le premier” (1 Jean 4:19).",
+   "verdict": "bonne",
+   "remarque": "Biblehub : *bekhol-libbi uvekhol-nafshi* (3820, 5315), mêmes mots que Deutéronome 6:5 (cœur, âme). Deutéronome 6:5 et 1 Jean 4:19 copiés de la Chérubin. Sagesse 6:13 cite aussi 1 Jean 4:19 pour la grâce prévenante, mais l’angle ici (Dieu prend pour lui les mots du grand commandement) est propre au verset ; Jérémie 32:40 porte la crainte de Dieu.",
+   "sources": [
+    "https://biblehub.com/text/jeremiah/32-41.htm (bekhol-libbi ouvekhol-nafshi, 3820 et 5315)",
+    "https://biblehub.com/text/deuteronomy/6-5.htm (3824 et 5315)",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "unite": 31,
+   "livre": "matthieu",
+   "ref": "5:6",
+   "action": "garder",
+   "texte": "Avoir faim et soif de la justice, c’est la désirer comme le pain et l’eau. Saint Augustin dit de quoi ils seront rassasiés (Sur le Sermon sur la montagne, I, 2, 6) : de la nourriture dont parle Jésus, “faire la volonté de celui qui m’a envoyé” (Jean 4:34), car faire la volonté du Père, c’est la justice ; et de l’eau qui devient “une source jaillissant jusqu’à la vie éternelle” (Jean 4:14). Dieu comble ce désir en donnant de faire sa volonté.",
+   "verdict": "corrigee",
+   "remarque": "Augustin, De sermone Domini in monte, I, 2, 6, vérifié sur newadvent (rassasiés de la nourriture « faire la volonté du Père, qui est la justice », et de l’eau qui jaillit en vie éternelle). Jean 4:34 et 4:14 copiés de la Chérubin. Dernière phrase reprise : « en faisant vivre de sa volonté » était flou ; elle dit maintenant le point de foi (Dieu comble ce désir en donnant de faire sa volonté) ; note raccourcie sous 85 mots. Deutéronome 16:20 cite Matthieu 5:6 mais porte la poursuite de la justice.",
+   "sources": [
+    "https://www.newadvent.org/fathers/16011.htm (Augustin, De sermone Domini in monte, I, 2, 6)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 32,
+   "livre": "matthieu",
+   "ref": "25:21",
+   "action": "garder",
+   "texte": "Le maître promet au serviteur fidèle de l’établir “sur beaucoup”, et il l’invite surtout à entrer “dans la joie de ton maître”, une joie qui est d’abord la sienne. Le Catéchisme range cette « entrée dans la joie du Seigneur » parmi les expressions du Nouveau Testament qui disent la béatitude promise par Dieu, avec la venue du Royaume et la vision de Dieu (n° 1720). Cette béatitude « nous fait participer à la nature divine » (n° 1721) : le serviteur fidèle partage le bonheur de Dieu lui-même.",
+   "verdict": "bonne",
+   "remarque": "Catéchisme n° 1720 (« l’entrée dans la joie du Seigneur », avec l’avènement du Royaume, la vision de Dieu et l’entrée dans le Repos) et n° 1721 (« La béatitude nous fait participer à la nature divine ») vérifiés sur vatican.va. Pas de doublon. Source grecque retirée (la note ne cite pas de mot grec).",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5E.HTM (CEC 1720, 1721)",
+    "contenu/bible.json (Matthieu 25:21)"
+   ]
+  },
+  {
+   "unite": 32,
+   "livre": "matthieu",
+   "ref": "28:18",
+   "action": "garder",
+   "texte": "Les grands prêtres et les anciens avaient demandé à Jésus : “Par quelle autorité fais-tu cela ? Et qui t’a donné cette autorité ?” (Matthieu 21:23). Le Ressuscité donne la réponse avec le même mot grec, *exousia*, « autorité », rendu ici par “pouvoir” : elle lui a été donnée, et elle s’étend “au ciel et sur la terre”. Le Catéchisme le confesse : « Jésus-Christ est Seigneur : il possède tout pouvoir dans les cieux et sur la terre » (n° 668).",
+   "verdict": "corrigee",
+   "remarque": "*exousia* (Strong 1849) vérifié en Matthieu 21:23 et 28:18 (biblehub) ; Matthieu 21:23 copié de la Chérubin ; Catéchisme n° 668 vérifié mot pour mot. Psaumes 93:1 et Romains 14:9 citent d’autres phrases du n° 668. Coupé la dernière phrase (« La mission de l’Église en découle : “Allez donc !” »), qui ajoutait une seconde idée, déjà voisine de Matthieu 28:19 : la note finit sur la seigneurie du Christ.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 668)",
+    "https://biblehub.com/interlinear/matthew/28-18.htm et https://biblehub.com/greek/1849.htm (grec *exousia*, Matthieu 21:23 et 28:18)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "unite": 33,
+   "livre": "marc",
+   "ref": "8:35",
+   "action": "garder",
+   "texte": "Matthieu et Luc rapportent seulement “à cause de moi” (Matthieu 16:25 ; Luc 9:24). Marc ajoute “et de l’Évangile”, et il joint encore les deux quand Jésus promet le centuple à ceux qui ont tout quitté (Marc 10:29). Le Christ et l’Évangile ne se séparent pas : Paul VI appelle Jésus lui-même « Évangile de Dieu » (Evangelii nuntiandi, n° 7). Donner sa vie pour annoncer l’Évangile, c’est la donner au Christ, et c’est lui qui la sauve.",
+   "verdict": "corrigee",
+   "remarque": "Doublon : la citation de Gaudium et spes n° 24 (« ne peut pleinement se trouver que par le don désintéressé de lui-même ») porte déjà la note de Luc 17:33 (unité 35). La note garde l’angle propre à Marc (“et de l’Évangile”, aussi en Marc 10:29) et prend un autre appui : Evangelii nuntiandi n° 7, vérifié sur vatican.va (« Jésus lui-même, Evangile de Dieu, a été le tout premier et le plus grand évangélisateur » ; accent rétabli sur la capitale). Matthieu 16:25, Luc 9:24, Marc 10:29 copiés de la Chérubin. Marc 1:1 dit le contenu du mot *euangelion* ; ici, c’est la vie donnée pour l’Évangile.",
+   "sources": [
+    "https://biblehub.com/text/mark/8-35.htm",
+    "https://www.vatican.va/content/paul-vi/fr/apost_exhortations/documents/hf_p-vi_exh_19751208_evangelii-nuntiandi.html (n° 7)",
+    "contenu/bible.json (Matthieu 16:25, Luc 9:24, Marc 10:29)"
+   ]
+  },
+  {
+   "unite": 33,
+   "livre": "marc",
+   "ref": "15:31",
+   "action": "garder",
+   "texte": "“Il en a sauvé d’autres” : les grands prêtres emploient le verbe grec *sōzō*, « sauver », celui de la parole de Jésus à ses disciples : “celui qui veut sauver sa vie la perdra” (Marc 8:35). Ils pensent montrer son échec, et ils disent sans le savoir comment il sauve : Jésus ne descend pas de la croix, et c’est en ne se sauvant pas lui-même qu’il sauve les autres. Il l’avait annoncé : le Fils de l’homme est venu “donner sa vie en rançon pour la multitude” (Marc 10:45).",
+   "verdict": "corrigee",
+   "remarque": "Doublon : la fin (Catéchisme n° 616, « l’amour jusqu’à la fin », avec Jean 13:1) porte déjà la note de Jean 19:30. Remplacée par Marc 10:45, l’annonce que Jésus avait faite dans le même évangile ; la note de Marc 10:45 traite, elle, du mot *lytron* et de « la multitude ». *sōzō* (Strong 4982) vérifié en Marc 15:31 et 8:35 sur biblehub ; Marc 8:35 et 10:45 copiés de la Chérubin. Le n° 609 (liberté de Jésus) a été écarté : déjà sous Isaïe 50:6 et Jean 10:18.",
+   "sources": [
+    "https://biblehub.com/text/mark/15-31.htm",
+    "https://biblehub.com/text/mark/8-35.htm",
+    "contenu/bible.json (Marc 8:35, Marc 10:45)"
+   ]
+  },
+  {
+   "unite": 34,
+   "livre": "luc",
+   "ref": "1:42",
+   "action": "garder",
+   "texte": "Après la salutation de l’ange, l’Église fait sienne celle d’Élisabeth dans le Je vous salue Marie (Catéchisme, n° 2676). Le Catéchisme y entend la promesse faite à Abraham : “En toi seront bénies toutes les familles de la terre” (Genèse 12:3). Comme lui, Marie a cru, et elle est devenue la mère des croyants : par elle, toutes les nations reçoivent « Celui qui est la bénédiction même de Dieu », le fruit béni de ses entrailles.",
+   "verdict": "bonne",
+   "remarque": "Catéchisme n° 2676 vérifié sur vatican.va : « Après la salutation de l’ange, nous faisons nôtre celle d’Elisabeth » ; Abraham et Genèse 12:3 ; « Celui qui est la bénédiction même de Dieu : Jésus, le fruit bénit de tes entrailles ». Genèse 12:3 copié de la Chérubin. Les autres notes qui citent le n° 2676 (Juges 6:12, Psaumes 132:8, 2 Samuel 6:9, 2 Maccabées 2:7) en prennent d’autres phrases ; Luc 1:41 et 1:43 portent d’autres idées.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM (Catéchisme, n° 2676)",
+    "contenu/bible.json et contenu/bible-seraphin.json (Genèse 12:3, Luc 1:42)"
+   ]
+  },
+  {
+   "unite": 36,
+   "livre": "jean",
+   "ref": "1:16",
+   "action": "garder",
+   "texte": "“Plénitude” traduit le grec *plērōma*, « ce qui remplit ». Le Verbe est “plein de grâce et de vérité” (Jean 1:14), et cette grâce passe de lui à tous, “grâce après grâce”. Le Catéchisme lit ce verset avec Paul, pour qui le Christ est la tête du corps (Colossiens 1:18) : c’est « de sa plénitude » à lui, « tête de l’humanité rachetée », « que nous avons reçu grâce sur grâce » (n° 504). Toute grâce que reçoivent les croyants vient de lui.",
+   "verdict": "bonne",
+   "remarque": "Catéchisme n° 504 vérifié sur vatican.va : « C’est de “sa plénitude” à lui, tête de l’humanité rachetée (cf. Col 1, 18), “que nous avons reçu grâce sur grâce” (Jn 1, 16) ». *plērōma* (Strong 4138) vérifié. Jean 1:14 et Colossiens 1:18 dans la Chérubin. Romains 13:10 emploie aussi *plērōma*, pour un autre sens ; Jean 1:14 porte la tente de l’Incarnation.",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1H.HTM (Catéchisme, n° 504)",
+    "https://biblehub.com/interlinear/john/1-16.htm",
+    "https://biblehub.com/greek/4138.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  }
+ ]
+}

@@ -112,7 +112,8 @@
    "sources": [
     "https://www.vatican.va/archive/FRA0013/__P9A.HTM (Catéchisme, n° 2676)",
     "contenu/bible.json et contenu/bible-seraphin.json (Genèse 12:3, Luc 1:42)"
-   ]
+   ],
+   "relue_par_autre": true
   },
   {
    "livre": "luc",
