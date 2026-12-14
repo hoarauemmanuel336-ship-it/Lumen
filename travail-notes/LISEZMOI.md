@@ -1,5 +1,7 @@
 # Reprise des notes de la Bible : où on en est et comment finir
 
+**Terminé le 14 décembre 2026** : les 3 885 notes reprises sont déposées sur `main` et l'interrupteur est rouvert. Ce dossier reste comme archive du travail (décisions, relectures, rapports).
+
 Ce dossier est le passage de relais. Il suffit de le lire en entier, puis de lire `documentation/notes.md` (la règle d'écriture des notes, validée par Emmanuel), pour continuer le travail sans rien demander.
 
 ## Ce qu'Emmanuel veut
