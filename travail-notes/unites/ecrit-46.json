@@ -1,0 +1,1272 @@
+{
+ "unite": 46,
+ "decisions": [
+  {
+   "livre": "colossiens",
+   "ref": "1:1",
+   "action": "supprimer",
+   "idee": "Paul se présente comme apôtre envoyé par le Christ.",
+   "apres": "",
+   "raison": "Formule d’adresse que Paul reprend en tête de ses lettres : l’idée (l’apostolat reçu du Christ, l’Église apostolique) est portée par les notes de Romains 1:1 et de Galates 1:1.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "L’espérance chrétienne s’appuie sur un bien que Dieu garde déjà en réserve pour le croyant.",
+   "apres": "“Réservée” traduit le grec *apokeimenēn*, « mis de côté », « gardé en réserve ». Paul parle ici de ce qu’on espère : un bien que Dieu garde déjà pour le croyant, dans les cieux. Il emploie le même verbe pour lui-même au terme de sa vie : “Désormais m’est réservée la couronne de justice” (2 Timothée 4:8). L’espérance chrétienne tient à ce bien déposé chez Dieu, que Pierre appelle “un héritage incorruptible” (1 Pierre 1:4).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/1.htm",
+    "https://biblehub.com/greek/606.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "La sagesse et l’intelligence qui font connaître la volonté de Dieu sont des dons de l’Esprit Saint, qu’on reçoit en les demandant.",
+   "apres": "Pour que ses frères connaissent la volonté de Dieu, Paul prie : il demande qu’ils en soient “comblés”. L’intelligence qu’il demande est “spirituelle”, elle vient de l’Esprit Saint. La sagesse et l’intelligence ouvrent d’ailleurs la liste des sept dons de l’Esprit, qui, dit le Catéchisme, « appartiennent en leur plénitude au Christ, Fils de David » (n° 1831). Le croyant les reçoit de lui, et c’est en les demandant qu’il apprend ce que Dieu veut.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P61.HTM (CEC 1831)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "Le ciel est un héritage que le Père donne, comme Israël reçut sa part de la Terre promise.",
+   "apres": "Paul reprend les mots du partage de la Terre promise. “Part” et “héritage” traduisent *meris* et *klēros*, le « lot » tiré au sort : à Silo, Josué “partagea le pays entre les fils d’Israël, selon leurs parts” (Josué 18:10). Les croyants reçoivent à leur tour leur part, “dans la lumière”, auprès de Dieu, et ils ne l’ont pas gagnée : le Père les a “rendus capables”, en grec *hikanōsanti*, « qui a rendu apte ». D’où l’action de grâce qui ouvre le verset.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/1.htm",
+    "https://biblehub.com/greek/2819.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "Le baptême fait passer le croyant du pouvoir du mal au royaume du Christ, ce que le Notre Père demande encore chaque jour.",
+   "apres": "“Arrachés” traduit le grec *errysato*, le verbe de la dernière demande du Notre Père : “délivre-nous du Mal” (Matthieu 6:13). Ce que les chrétiens demandent chaque jour, Paul le dit déjà fait : Dieu les a tirés du pouvoir des ténèbres et les a “transférés” dans le royaume de son Fils. Ce passage se fait au baptême. Le Catéchisme décrit le rite : on prononce sur le candidat un ou plusieurs exorcismes, et il « renonce explicitement à Satan » (n° 1237).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/1.htm",
+    "https://biblehub.com/greek/4506.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM (CEC 1237)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:14",
+   "action": "supprimer",
+   "idee": "La rédemption est le pardon des péchés.",
+   "apres": "",
+   "raison": "L’idée (la rédemption, rachat qui obtient le pardon des péchés) est portée par la note d’Éphésiens 1:7, qui dit la même chose avec le prix, “par son sang”.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "En Jésus, le Dieu invisible se laisse voir, et c’est pourquoi l’Église peut le représenter en images.",
+   "apres": "“Image” traduit le grec *eikōn*, d’où vient notre mot « icône ». Le Dieu que personne ne voit se laisse voir dans le Fils fait homme : “Celui qui m’a vu a vu le Père” (Jean 14:9). L’Église en tire une conséquence pour la prière. L’icône, dit le Catéchisme, « ne peut pas représenter le Dieu invisible et incompréhensible », et c’est l’Incarnation du Fils qui a ouvert le temps des images saintes (n° 1159).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/1.htm",
+    "https://www.cnrtl.fr/etymologie/icône",
+    "https://www.vatican.va/archive/FRA0013/__P33.HTM (CEC 1159)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Les anges, même les plus hautes puissances, sont des créatures du Christ, faites par lui et pour lui.",
+   "apres": "“Trônes et souverainetés, principautés et autorités” : Paul nomme des puissances invisibles, et le Catéchisme cite ce verset en parlant des anges. Plus loin, Paul met en garde contre “le culte des anges” (Colossiens 2:18). Ici, il range toutes ces puissances parmi les créatures du Fils. Le Christ est le centre du monde des anges, dit le Catéchisme : « Ils sont à Lui parce que créés par et pour lui » (n° 331). Aucune puissance du ciel ne lui fait concurrence.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1B.HTM (CEC 331)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:17",
+   "action": "reecrire",
+   "idee": "Le Fils, par qui le monde a été créé, le maintient dans l’être à chaque instant.",
+   "apres": "“Tout tient en lui” : le grec *synestēken* veut dire « tenir ensemble », « garder sa cohésion ». Le Fils, par qui tout a été créé, garde aussi le monde dans l’existence. La lettre aux Hébreux le dit de même : “il soutient l’univers par sa parole puissante” (Hébreux 1:3). Dieu, enseigne le Catéchisme, ne donne pas seulement à sa créature d’exister, « il la maintient à chaque instant dans l’être », et reconnaître cette dépendance est source de sagesse, de liberté, de joie et de confiance (n° 301).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/1.htm",
+    "https://biblehub.com/greek/4921.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (CEC 301)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:18",
+   "action": "reecrire",
+   "idee": "Le Christ, tête de l’Église, est passé le premier par la mort, et son corps le suivra dans la résurrection.",
+   "apres": "Paul joint deux titres : “la tête du corps” et “le Premier-né d’entre les morts”. La tête et le corps ne font qu’un, et le Catéchisme appelle « Christ total » la tête et ses membres ensemble (n° 795). Cette tête est déjà passée par la mort, pour entrer dans une vie qui ne finit pas. Le corps suivra le même chemin, car le Christ ressuscité est « principe et source de notre résurrection future » (n° 655).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 792, 795)",
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (CEC 655)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "Par sa croix, le Christ est l’artisan de la paix entre Dieu et les hommes.",
+   "apres": "“En faisant la paix” traduit le grec *eirēnopoiēsas*, de la même famille que les *eirēnopoioi* des Béatitudes : “Heureux les artisans de paix” (Matthieu 5:9). Le premier artisan de paix est le Christ, et cette paix lui coûte “le sang de sa croix”. Le Catéchisme voit dans toute paix terrestre l’image et le fruit de la paix du Christ, le « Prince de la paix » (Isaïe 9:5), qui a réconcilié les hommes avec Dieu par sa croix (n° 2305).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/1.htm",
+    "https://biblehub.com/greek/1518.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7W.HTM (CEC 2305)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:23",
+   "action": "reecrire",
+   "idee": "La réconciliation reçue appelle la persévérance dans la foi, qui est elle-même une grâce à demander.",
+   "apres": "Après le grand don de la réconciliation vient une condition : “si du moins vous demeurez”. Le salut reçu peut se perdre, et la foi doit tenir jusqu’au bout, “fondés et fermes”, comme un édifice posé sur ses fondations. Cette fermeté vient de Dieu, et l’Église apprend à la demander : ses enfants, dit le Catéchisme, espèrent « la grâce de la persévérance finale » (n° 2016).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (CEC 2016)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:24",
+   "action": "reecrire",
+   "idee": "Le Christ continue de souffrir dans ses membres, et chacun peut unir ses épreuves à sa croix pour le bien de l’Église.",
+   "apres": "Rien ne manque au sacrifice du Christ : « La Croix est l’unique sacrifice du Christ » (Catéchisme, n° 618). Ce qui “manque” tient à son corps, l’Église, en qui il continue de souffrir. Le Ressuscité l’a dit à Paul sur le chemin de Damas : “Saul, Saul, pourquoi me persécutes-tu ?” (Actes 9:4). Il appelle ses disciples à « prendre leur croix et à le suivre » (n° 618), et le Catéchisme cite ce verset pour dire que la souffrance du malade peut s’unir à la sienne (n° 1508).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 618)",
+    "https://www.vatican.va/archive/FRA0013/__P4F.HTM (CEC 1508)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:27",
+   "action": "reecrire",
+   "idee": "Le mystère caché depuis les siècles, c’est le Christ qui habite chez les païens devenus croyants, gage de leur gloire.",
+   "apres": "Le “mystère tenu caché depuis les siècles” (Colossiens 1:26) a un contenu précis : “le Christ en vous”. Paul l’écrit à des païens, autrefois “étrangers” (Colossiens 1:21), chez qui le Christ habite désormais. Sa présence est déjà “l’espérance de la gloire” : ce qui a commencé dans le croyant s’achèvera dans le ciel. Le Catéchisme cite ce verset quand il contemple le mystère de l’Église (n° 772).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 772)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:28",
+   "action": "reecrire",
+   "idee": "Le cœur de l’annonce chrétienne est une personne, le Christ, et son but est de conduire chacun à la communion avec lui.",
+   "apres": "Paul annonce quelqu’un : “C’est lui que nous annonçons”. Le Catéchisme le reprend pour toute catéchèse : « Au cœur de la catéchèse nous trouvons essentiellement une Personne », Jésus de Nazareth, et son but est de mettre en communion avec lui (n° 426). Paul répète trois fois “tout homme” : personne n’est exclu de cette annonce, et chacun est appelé à devenir “parfait dans le Christ”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1E.HTM (CEC 426)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "1:29",
+   "action": "reecrire",
+   "idee": "L’effort de l’apôtre et la force de Dieu agissent ensemble : la grâce travaille dans l’effort humain.",
+   "apres": "Paul dit à la fois “je peine et je lutte” et “sa force qui agit en moi”. Le grec *kopiō* désigne une fatigue qui épuise ; *energeia*, la force en action, est celle de Dieu. Dieu agit dans l’effort même de l’apôtre, qui reste pleinement le sien. Le Catéchisme le dit avec saint Augustin : « Dieu nous a créés sans nous, il n’a pas voulu nous sauver sans nous » (n° 1847).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/1.htm",
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm (kopiaō)",
+    "https://www.vatican.va/archive/FRA0013/__P63.HTM (CEC 1847)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:2",
+   "action": "supprimer",
+   "idee": "Le mystère de Dieu, c’est le Christ.",
+   "apres": "",
+   "raison": "L’idée (le mystère de Dieu est une personne, le Christ) est portée par les notes de Colossiens 1:27 et de Colossiens 2:3, le verset suivant, qui la disent de façon plus propre.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:3",
+   "action": "reecrire",
+   "idee": "Toute la sagesse de Dieu est donnée dans le Christ : il n’y a pas d’autre révélation à chercher.",
+   "apres": "“Cachés” traduit le grec *apokryphoi*. Paul l’écrit contre “des raisonnements séduisants” (Colossiens 2:4) : tous les trésors de la sagesse se trouvent dans le Christ, cachés en lui et offerts à qui le connaît. Saint Jean de la Croix, cité par le Catéchisme, l’explique : en nous donnant son Fils, Dieu « nous a tout dit à la fois et d’un seul coup en cette seule Parole » (n° 65). Aucune nouvelle révélation publique n’est donc à attendre avant le retour du Christ (n° 66).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/2.htm",
+    "https://biblehub.com/greek/614.htm",
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM (CEC 65-66)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:7",
+   "action": "supprimer",
+   "idee": "Le croyant s’enracine dans le Christ et dans la foi reçue.",
+   "apres": "",
+   "raison": "L’idée (la foi reçue telle qu’elle a été transmise, la Tradition) est portée par la note de 2 Thessaloniciens 2:15 ; l’image de l’enracinement conviendrait sous bien d’autres versets.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:8",
+   "action": "reecrire",
+   "idee": "La foi ne s’oppose pas à la raison, mais une sagesse qui écarte le Christ égare.",
+   "apres": "Le mot *philosophia*, « amour de la sagesse », ne paraît qu’ici dans le Nouveau Testament. Paul vise une pensée “selon la tradition des hommes” et “non selon le Christ”, qui prétend se passer de lui. L’Église ne se méfie pas pour autant de la raison : « Bien que la foi soit au-dessus de la raison, il ne peut jamais y avoir de vrai désaccord entre elles » (Catéchisme, n° 159). La sagesse véritable, Paul vient de le dire, a ses trésors dans le Christ (Colossiens 2:3).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5385.htm",
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 159)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:9",
+   "action": "reecrire",
+   "idee": "Le Christ est vrai Dieu et vrai homme : toute la divinité habite dans son corps.",
+   "apres": "Paul choisit un mot rare, *theotēs*, la « divinité », l’être même de Dieu, qui ne paraît qu’ici dans le Nouveau Testament. Toute cette plénitude habite dans le Christ “corporellement”, dans le corps humain né de Marie. L’Église l’a défini au concile de Chalcédoine : un seul et même Christ, reconnu « en deux natures, sans confusion, sans changement, sans division, sans séparation » (Catéchisme, n° 467). Les gestes humains de Jésus sont ainsi les gestes de Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/2.htm",
+    "https://biblehub.com/greek/2320.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (CEC 464, 467)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:11",
+   "action": "reecrire",
+   "idee": "Le baptême est la circoncision du Christ, œuvre de Dieu en celui qui le reçoit.",
+   "apres": "“Pas de main d’homme” traduit le grec *acheiropoiētos*, le mot qui désigne dans l’Évangile le sanctuaire nouveau, “qui ne sera pas de main d’homme” (Marc 14:58). La circoncision marquait la chair et faisait entrer dans l’Alliance. Le Catéchisme le dit de la circoncision de Jésus, au huitième jour : « Ce signe préfigure “la circoncision du Christ” qu’est le Baptême » (n° 527). Au baptême, c’est Dieu qui agit, et il marque l’homme tout entier.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/2.htm",
+    "https://biblehub.com/greek/886.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 527)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:12",
+   "action": "reecrire",
+   "idee": "Le baptême est le sacrement de la foi : il fait ressusciter avec le Christ par la foi en la puissance de Dieu.",
+   "apres": "Paul précise comment le baptisé est ressuscité avec le Christ : “par la foi en l’action de Dieu”. Le mot grec *energeia* désigne la force de Dieu à l’œuvre, celle qui a tiré Jésus du tombeau. Le baptême se reçoit dans la foi en cette puissance. Le Catéchisme l’appelle « le sacrement de la foi », et ajoute que cette foi n’est jamais solitaire : « Ce n’est que dans la foi de l’Église que chacun des fidèles peut croire » (n° 1253).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3F.HTM (CEC 1253)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:14",
+   "action": "reecrire",
+   "idee": "Sur la croix, le Christ a annulé la dette que le péché faisait peser sur l’homme.",
+   "apres": "“L’acte rédigé contre nous” traduit le grec *cheirographon*, la reconnaissance de dette écrite de la main du débiteur. Le péché est une dette envers Dieu, celle que le Notre Père demande de remettre : “Remets-nous nos dettes” (Matthieu 6:12). Paul dit ce que Dieu en a fait : il l’a “effacé” et cloué “à la croix”. La croix règle ce que personne ne pouvait payer, et Dieu nous a ainsi pardonné “toutes nos fautes” (Colossiens 2:13).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/2.htm",
+    "https://biblehub.com/greek/5498.htm",
+    "https://biblehub.com/interlinear/matthew/6.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:15",
+   "action": "reecrire",
+   "idee": "La croix est la victoire du Christ sur les puissances du mal, défaites une fois pour toutes.",
+   "apres": "“Cortège triomphal” rend le grec *thriambeusas* : le triomphe était, à Rome, le défilé du général vainqueur, suivi de ses captifs. Paul applique l’image à la croix, où le monde ne voyait qu’une défaite. Le crucifié y mène les puissances du mal comme des vaincus. Le Catéchisme enseigne que la victoire sur le prince de ce monde est acquise « une fois pour toutes, à l’Heure où Jésus se livre librement à la mort pour nous donner sa Vie » (n° 2853).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/2.htm",
+    "https://biblehub.com/greek/2358.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA7.HTM (CEC 2853)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "Les fêtes et le sabbat de l’ancienne Loi annonçaient le Christ, et le dimanche accomplit le sabbat.",
+   "apres": "Paul oppose “l’ombre” et “le corps” : une ombre annonce celui qui la projette. Les fêtes, les nouvelles lunes et le sabbat (Colossiens 2:16) annonçaient le Christ, qui en est la réalité. La lettre aux Hébreux le dit de la Loi : elle “ne possède que l’ombre des biens à venir” (Hébreux 10:1). Le Catéchisme en tire le sens du dimanche, qui « accomplit, dans la Pâque du Christ, la vérité spirituelle du sabbat juif » (n° 2175).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P7J.HTM (CEC 2175)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "L’adoration n’est due qu’à Dieu ; les anges sont des serviteurs et non des objets de culte.",
+   "apres": "Dans l’Apocalypse, un ange refuse lui-même l’adoration que Jean veut lui rendre : “Garde-t’en bien ! Je suis un serviteur comme toi […]. Adore Dieu !” (Apocalypse 19:10). Le “culte des anges” que Paul dénonce détourne vers des créatures ce qui revient à Dieu seul. Les anges servent Dieu avec nous ; l’adoration lui est réservée, car « adorer Dieu, c’est le reconnaître comme Dieu, comme le Créateur et le Sauveur » (Catéchisme, n° 2096).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P78.HTM (CEC 2096)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "2:23",
+   "action": "reecrire",
+   "idee": "Les pratiques de pénitence n’ont de valeur que si elles naissent de la conversion du cœur.",
+   "apres": "“Dévotion pointilleuse” traduit le grec *ethelothrēskia*, qui ne paraît qu’ici dans le Nouveau Testament : un culte que l’on se choisit soi-même, selon son goût. Des règles ainsi inventées flattent celui qui les suit. Jésus appelle d’abord, dit le Catéchisme, à « la conversion du cœur, la pénitence intérieure », et « sans elle, les œuvres de pénitence restent stériles et mensongères » (n° 1430). Le jeûne et la privation valent par le cœur qui se tourne vers Dieu.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/1479.htm",
+    "https://www.vatican.va/archive/FRA0013/__P45.HTM (CEC 1430)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Le baptisé, déjà ressuscité avec le Christ, tourne toute sa recherche vers le ciel où le Christ règne.",
+   "apres": "Paul part d’un fait : “vous êtes ressuscités avec le Christ”. Le Catéchisme le reprend : « d’une certaine façon, nous sommes déjà ressuscités avec le Christ » (n° 1002). Il en tire un ordre : “recherchez”, en grec *zēteite*, le verbe même de Jésus : “Cherchez d’abord le règne de Dieu” (Matthieu 6:33). Celui qui est déjà uni au Ressuscité cherche ce qui est auprès de lui, là où le Christ est “assis à la droite de Dieu”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "https://biblehub.com/interlinear/matthew/6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 1002)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:2",
+   "action": "reecrire",
+   "idee": "Penser aux choses d’en haut réveille le souci de la terre au lieu de l’éteindre.",
+   "apres": "“Pensez” traduit le grec *phroneite* : avoir à cœur, tourner son désir vers quelque chose. Le chrétien règle sa vie sur ce qui demeure, sans se détourner pour autant des tâches d’ici-bas. Le concile Vatican II l’affirme : « l’attente de la terre nouvelle, loin d’affaiblir en nous le souci de cultiver cette terre », « doit plutôt le réveiller » (Catéchisme, n° 1049). C’est sur cette terre, ajoute le texte, que grandit déjà « quelque ébauche du siècle à venir ».",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2L.HTM (CEC 1049, d’après Gaudium et spes 39)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "La vie du baptisé est cachée avec le Christ en Dieu.",
+   "apres": "",
+   "raison": "L’idée (la vie céleste du baptisé, déjà réelle mais cachée) est portée par la note d’Éphésiens 2:6, qui cite le Catéchisme (n° 1003) et ce verset ; Colossiens 3:4 dit la manifestation de cette vie.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:4",
+   "action": "reecrire",
+   "idee": "La vie du baptisé, encore cachée, sera manifestée dans la gloire au retour du Christ.",
+   "apres": "Le même verbe grec, *phaneroō*, « rendre visible », revient deux fois : quand le Christ sera manifesté, les croyants le seront avec lui. Leur vie est encore “cachée avec le Christ en Dieu” (Colossiens 3:3), et Paul la nomme : “le Christ, votre vie”. Le Catéchisme le dit de la fin des temps : lorsque nous ressusciterons au dernier jour, nous serons « manifestés avec lui pleins de gloire » (n° 1003). Ce que le baptême a commencé en secret paraîtra au grand jour.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 1003)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:5",
+   "action": "supprimer",
+   "idee": "La cupidité est une idolâtrie.",
+   "apres": "",
+   "raison": "L’idée (la cupidité comme idolâtrie, l’argent servi à la place de Dieu) est portée par la note d’Éphésiens 5:5, qui la dit avec le même mot grec et le Catéchisme.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:9",
+   "action": "reecrire",
+   "idee": "Le mensonge appartient au vieil homme dont le baptisé s’est dépouillé ; il est l’œuvre du diable.",
+   "apres": "Paul donne une raison au refus du mensonge : les baptisés se sont “dépouillés du vieil homme”, et le mensonge appartient à cette vie quittée. Jésus en a nommé la source : le diable “est menteur et père du mensonge” (Jean 8:44). Le Catéchisme reprend cette parole : « Le Seigneur dénonce dans le mensonge une œuvre diabolique » (n° 2482). Celui qui a revêtu le Christ, qui est “la vérité” (Jean 14:6), apprend à parler comme lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM (CEC 2482)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:10",
+   "action": "reecrire",
+   "idee": "Dans le Christ, l’image de Dieu abîmée par le péché est restaurée et renouvelée sans cesse.",
+   "apres": "“À l’image de son Créateur” renvoie au récit de la création : “Dieu créa l’homme à son image” (Genèse 1:27). Le péché a terni cette image, et le Christ la restaure : le Catéchisme dit que l’image divine, « altérée dans l’homme par le premier péché, a été restaurée dans sa beauté originelle » (n° 1701). “Renouvelé” traduit un participe présent grec, *anakainoumenon* : l’œuvre se poursuit jour après jour.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P5A.HTM (CEC 1701)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:11",
+   "action": "supprimer",
+   "idee": "Dans le Christ, les divisions de peuple et de condition sont dépassées.",
+   "apres": "",
+   "raison": "L’idée (l’unité de tous les baptisés dans le Christ, par-delà les différences de peuple et de condition) est portée par la note de Galates 3:28, verset parallèle.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:12",
+   "action": "reecrire",
+   "idee": "Les vertus que Paul demande de revêtir sont les traits du Christ, offerts à ceux que Dieu a choisis et aimés.",
+   "apres": "Avant de donner un ordre, Paul rappelle aux croyants qui ils sont : “élus de Dieu, saints et bien-aimés”. L’amour de Dieu vient d’abord, la conduite suit. Les vertus qu’il leur demande de revêtir sont les traits du Christ, qui a dit : “je suis doux et humble de cœur” (Matthieu 11:29). La douceur et l’humilité de la liste sont les siennes. Revêtir ces vertus, c’est se laisser façonner sur le modèle de Jésus.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:13",
+   "action": "supprimer",
+   "idee": "Le croyant pardonne comme le Seigneur lui a pardonné.",
+   "apres": "",
+   "raison": "L’idée (pardonner comme Dieu a pardonné, le « comme » du Notre Père) est portée par la note d’Éphésiens 4:32, verset parallèle, avec le même mot grec et le Catéchisme (n° 2842).",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:14",
+   "action": "reecrire",
+   "idee": "La charité unit et ordonne toutes les vertus : sans elle, elles restent incomplètes.",
+   "apres": "Paul vient d’énumérer des vertus comme des vêtements, et l’amour vient “par-dessus tout cela”. “Lien” traduit le grec *syndesmos*, « ce qui attache ensemble ». Le Catéchisme cite ce verset : la charité « est la forme des vertus ; elle les articule et les ordonne entre elles » (n° 1827). Une patience ou une douceur vécue sans amour n’a pas encore sa vraie forme.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1827)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:15",
+   "action": "reecrire",
+   "idee": "La paix du Christ est l’arbitre qui tranche dans le cœur, et elle fait l’unité du corps.",
+   "apres": "“Règne” traduit le grec *brabeuetō*, un verbe des jeux : le *brabeus* était l’arbitre qui tranchait et remettait le prix. La paix du Christ doit décider dans le cœur, quand les pensées s’opposent. Elle a aussi un but : “former un seul corps”. Les croyants y ont été appelés ensemble, et la paix qui règne en chacun fait l’unité de l’Église. Paul ajoute “soyez reconnaissants”, car cette paix se reçoit.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "https://biblehub.com/greek/1018.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "La parole du Christ doit habiter le croyant par l’Écriture, qui fait connaître le Christ.",
+   "apres": "“Habite” traduit le grec *enoikeitō* : que la parole du Christ s’installe en vous comme dans sa maison. Elle y entre par l’Écriture lue, méditée, chantée dans les psaumes. L’Église en fait une exhortation à tous les fidèles, et elle cite saint Jérôme : « ignorer les Écritures, c’est ignorer le Christ » (Catéchisme, n° 133). Celui qui laisse la Parole habiter en lui apprend à connaître celui qui parle.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__PT.HTM (CEC 133)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:17",
+   "action": "reecrire",
+   "idee": "Toute la vie du baptisé, faite au nom de Jésus, devient une offrande au Père.",
+   "apres": "“Tout ce que vous faites” : Paul ne laisse rien en dehors, ni la parole ni l’acte. Fait au nom de Jésus et avec action de grâce, chaque geste peut être offert au Père. Le Catéchisme le dit des laïcs : leurs activités, leur travail, leur vie de famille, leurs détentes et même leurs épreuves, vécues dans l’Esprit de Dieu, deviennent « offrande spirituelle, agréable à Dieu par Jésus-Christ » (n° 901).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 901)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:18",
+   "action": "supprimer",
+   "idee": "La soumission de la femme à son mari, dans le Seigneur.",
+   "apres": "",
+   "raison": "L’idée (la soumission réciproque des époux, selon Mulieris dignitatem) est portée par la note d’Éphésiens 5:21, qui ouvre le passage parallèle et lui donne sa règle.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:19",
+   "action": "supprimer",
+   "idee": "L’amour du mari pour sa femme.",
+   "apres": "",
+   "raison": "L’idée (l’amour du mari, mesuré sur celui du Christ pour l’Église) est portée par la note d’Éphésiens 5:25, verset parallèle plus développé.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:20",
+   "action": "supprimer",
+   "idee": "L’obéissance des enfants à leurs parents.",
+   "apres": "",
+   "raison": "L’idée (l’obéissance et le respect dus aux parents) est portée par la note d’Éphésiens 6:1, verset parallèle.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:21",
+   "action": "supprimer",
+   "idee": "Les pères ne doivent pas décourager leurs enfants.",
+   "apres": "",
+   "raison": "L’idée (la limite posée à l’autorité des pères et l’éducation selon le Seigneur) est portée par la note d’Éphésiens 6:4, verset parallèle.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:22",
+   "action": "supprimer",
+   "idee": "Les esclaves servent comme pour le Seigneur.",
+   "apres": "",
+   "raison": "L’idée (le service le plus humble offert au Seigneur) est portée par la note d’Éphésiens 6:5, verset parallèle.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:23",
+   "action": "supprimer",
+   "idee": "Le travail fait de tout cœur pour le Seigneur.",
+   "apres": "",
+   "raison": "L’idée (le travail fait “comme pour le Seigneur et non pour des hommes”, moyen de sanctification) est portée par la note d’Éphésiens 6:5, qui cite les mêmes mots (Éphésiens 6:7).",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "3:24",
+   "action": "reecrire",
+   "idee": "La vie éternelle est un héritage reçu en fils et une vraie récompense, parce que Dieu associe l’homme à son œuvre.",
+   "apres": "Paul parle à des esclaves, et il leur promet “l’héritage”, qui revient aux fils : “si tu es fils, tu es aussi héritier” (Galates 4:7). Il l’appelle aussi “récompense”. Les deux mots vont ensemble : le Catéchisme explique que l’adoption filiale peut conférer un véritable mérite, « un droit par grâce, le plein droit de l’amour », qui fait des croyants les cohéritiers du Christ (n° 2009). La récompense est réelle, et elle reste un don.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (CEC 2009)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:1",
+   "action": "supprimer",
+   "idee": "Les maîtres ont eux-mêmes un Maître dans le ciel.",
+   "apres": "",
+   "raison": "L’idée (maîtres et esclaves sous le même Seigneur, égale dignité de tous) est portée par la note d’Éphésiens 6:9, verset parallèle.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "La prière chrétienne est une vigilance, celle que Jésus a demandée à Gethsémani.",
+   "apres": "“Qu’elle vous tienne en éveil” : le grec *grēgoreō* veut dire « rester éveillé ». C’est le verbe de Jésus à Gethsémani : “Veillez et priez, pour ne pas entrer en tentation” (Matthieu 26:41). Les disciples s’y étaient endormis. Le Catéchisme appelle cette vigilance « garde du cœur », et il ajoute que, dans cette prière, le Christ nous unit à son combat et à son agonie (n° 2849).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/4.htm",
+    "https://biblehub.com/greek/1127.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA6.HTM (CEC 2849)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:3",
+   "action": "reecrire",
+   "idee": "Dieu seul ouvre la porte à l’Évangile, et la prière de l’Église obtient cette ouverture.",
+   "apres": "Prisonnier, Paul demande qu’on prie pour que Dieu ouvre une “porte” à la Parole. L’image revient dans les Actes : à leur retour de mission, Paul et Barnabé racontent comment Dieu “avait ouvert aux païens la porte de la foi” (Actes 14:27). C’est Dieu qui ouvre ; l’apôtre annonce, et l’Église prie. Paul l’écrira encore dans les chaînes : “la parole de Dieu n’est pas enchaînée” (2 Timothée 2:9).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/4.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:6",
+   "action": "reecrire",
+   "idee": "La parole du chrétien envers ceux qui ne partagent pas sa foi est un témoignage, rendu avec grâce.",
+   "apres": "Le verset suit un conseil sur “ceux du dehors” (Colossiens 4:5), qui ne partagent pas la foi. “Bienveillante” traduit le grec *en chariti*, « avec grâce », le mot même de la grâce de Dieu. Pierre donne le même conseil : “Soyez toujours prêts à défendre l’espérance qui est en vous, devant quiconque vous en demande raison” (1 Pierre 3:15). Une parole aimable et réfléchie laisse entendre l’Évangile à celui qui interroge.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/colossians/4.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:10",
+   "action": "supprimer",
+   "idee": "Marc, autrefois séparé de Paul, lui est de nouveau recommandé.",
+   "apres": "",
+   "raison": "Renseignement d’histoire (la réconciliation de Paul avec Marc, la tradition sur l’évangéliste) sans point de foi propre au verset ; même décision que pour 2 Timothée 4:11.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:12",
+   "action": "reecrire",
+   "idee": "La prière d’intercession est un combat, une œuvre de charité qui coûte.",
+   "apres": "“Combattre” traduit le grec *agōnizomai*, le verbe de l’athlète qui lutte pour remporter le prix. Le Catéchisme le dit de toute prière : « la prière est un combat » (n° 2725), et elle demande toujours un effort. Prier pour un autre est une œuvre de charité qui coûte. Loin des Colossiens, Épaphras les sert ainsi, et Paul atteste qu’“il se donne beaucoup de peine pour vous” (Colossiens 4:13).",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (texte définitif, repris tel quel)"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:14",
+   "action": "supprimer",
+   "idee": "Luc, le médecin, compagnon de Paul.",
+   "apres": "",
+   "raison": "Salutation et renseignement d’histoire (la tradition sur Luc évangéliste) sans point de foi propre au verset.",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:15",
+   "action": "supprimer",
+   "idee": "L’Église qui se réunit dans la maison de Nympha.",
+   "apres": "",
+   "raison": "La famille comme Église domestique est portée par la note de 2 Timothée 1:5 ; la réunion dans une maison est un fait d’histoire (même décision que pour Philémon 1:2).",
+   "sources": []
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:16",
+   "action": "reecrire",
+   "idee": "Dès les origines, les lettres des apôtres sont lues dans toutes les Églises et reçues comme Écriture.",
+   "apres": "Paul veut que sa lettre passe d’une Église à l’autre : écrite pour Colosses, elle s’adresse aussi à d’autres. On voit naître ici le recueil des lettres de Paul. La deuxième lettre de Pierre les compte déjà parmi les Écritures : “toutes ses lettres […] comme les autres Écritures” (2 Pierre 3:16). Le Catéchisme précise que « c’est la Tradition apostolique qui a fait discerner à l’Église quels écrits devaient être comptés dans la liste des Livres Saints » (n° 120).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (CEC 120)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "colossiens",
+   "ref": "4:18",
+   "action": "supprimer",
+   "idee": "Paul demande qu’on se souvienne de ses chaînes.",
+   "apres": "",
+   "raison": "Formule de conclusion et signature de la main de Paul ; le sens des souffrances de l’apôtre pour l’Église est porté par la note de Colossiens 1:24.",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Paul nomme Jésus Seigneur à côté du Père : l’Église vit en l’un et en l’autre, ce qui confesse la divinité du Christ.",
+   "apres": "Une seule préposition grecque, *en*, relie l’Église à “Dieu le Père” et au “Seigneur Jésus Christ” : elle vit en l’un comme en l’autre. Le titre de Seigneur dit qui est Jésus. Dans la traduction grecque de l’Ancien Testament, le nom divin révélé à Moïse, YHWH, « est rendu par *Kyrios* », et ce titre devient « le nom le plus habituel pour désigner la divinité même du Dieu d’Israël » (Catéchisme, n° 446). Paul le donne à Jésus en le nommant avec le Père.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 446)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "La foi, l’espérance et la charité sont des forces qui agissent et qui se voient dans la vie.",
+   "apres": "Paul nomme les trois vertus théologales et attache à chacune un effort : “l’œuvre” de la foi, en grec *ergon* ; “le labeur” de la charité, *kopos*, la peine qui fatigue ; “la persévérance” de l’espérance, *hypomonē*, le fait de tenir bon. Ces vertus viennent de Dieu, et elles se voient dans la vie d’une communauté toute jeune. Le Catéchisme le dit : « Les vertus théologales fondent, animent et caractérisent l’agir moral du chrétien » (n° 1813).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1813)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "1:4",
+   "action": "supprimer",
+   "idee": "Les croyants ont été choisis par Dieu.",
+   "apres": "",
+   "raison": "L’idée (le choix gratuit de Dieu, l’élection) est portée par les notes d’Éphésiens 1:4 et 1:5 ; le verset suivant (1 Thessaloniciens 1:5) dit comment ce choix s’est montré.",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "La foi naît d’un don de l’Esprit Saint, qui donne sa force à la parole humaine de l’Évangile.",
+   "apres": "Les Thessaloniciens ont entendu des mots, ceux de Paul, et ils ont reçu davantage : la Parole est venue “avec puissance”, “avec l’Esprit Saint” et “une pleine certitude”, en grec *plērophoria*, « conviction entière ». La parole humaine porte l’Évangile, et l’Esprit le fait entrer dans le cœur. Le Catéchisme le dit de toute foi : « La foi est un don de Dieu, une vertu surnaturelle infuse par Lui », et pour croire, l’homme a besoin « de la grâce prévenante et aidante de Dieu » (n° 153).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 153)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "La joie que donne l’Esprit Saint peut habiter le croyant au milieu de la persécution.",
+   "apres": "La communauté de Thessalonique est née dans la persécution : on a assailli la maison de Jason, et Paul a dû partir de nuit (Actes 17:5-10). Les nouveaux croyants ont pourtant accueilli la Parole “avec la joie que donne l’Esprit Saint”. Paul compte la joie parmi les fruits de l’Esprit (Galates 5:22), et elle tient malgré les circonstances. Jésus l’avait promise à ceux qu’on persécuterait à cause de lui : “Réjouissez-vous, soyez dans l’allégresse” (Matthieu 5:12).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/1.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "Une communauté qui vit de sa foi annonce l’Évangile par son témoignage.",
+   "apres": "“A retenti” traduit le grec *exēchētai*, de la famille d’*ēchos*, le son, l’écho. La Parole a résonné depuis Thessalonique parce que les gens ont vu ces croyants changer de vie (1 Thessaloniciens 1:9). Le témoignage a précédé ici la prédication. Paul VI l’a écrit : « L’homme contemporain écoute plus volontiers les témoins que les maîtres », et « s’il écoute les maîtres, c’est parce qu’ils sont des témoins » (Evangelii nuntiandi, 1975, n° 41).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/1.htm",
+    "https://biblehub.com/greek/1837.htm",
+    "https://www.vatican.va/content/paul-vi/fr/apost_exhortations/documents/hf_p-vi_exh_19751208_evangelii-nuntiandi.html (n° 41)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Se convertir, c’est quitter les idoles, qui sont mortes, pour servir le Dieu vivant et vrai.",
+   "apres": "“Vous vous êtes tournés” traduit le grec *epestrepsate*, le verbe de la conversion : on change de direction. Les idoles sont mortes, le Psaume l’avait dit : “Elles ont une bouche et ne parlent pas” (Psaumes 115:5). Le Catéchisme reprend ce psaume et ajoute que Dieu, au contraire, est le « Dieu vivant », qui fait vivre et intervient dans l’histoire (n° 2112). Paul dit “servir” : le converti appartient désormais à ce Dieu-là.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (CEC 2112)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "1:10",
+   "action": "reecrire",
+   "idee": "La vie chrétienne est l’attente du Fils ressuscité, qui délivre déjà du jugement à venir.",
+   "apres": "Paul résume la vie des Thessaloniciens en deux verbes : servir Dieu et “attendre” son Fils. Celui qu’ils attendent est Jésus ressuscité, et le grec emploie un participe présent, *rhyomenon*, « celui qui délivre » : il délivre déjà de “la colère qui vient”, le jugement de Dieu sur le péché. L’Église garde cette attente dans le Credo : « Il reviendra dans la gloire, pour juger les vivants et les morts ». Le croyant attend son juge comme on attend un libérateur.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/1.htm",
+    "https://biblehub.com/greek/4506.htm",
+    "https://www.vatican.va/archive/FRA0013/__P14.HTM (Credo de Nicée-Constantinople)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "L’Évangile est un dépôt confié par Dieu à ceux qu’il a éprouvés, et dont ils lui rendent compte.",
+   "apres": "Le verbe grec *dokimazō*, « éprouver », qui se disait de l’essai des métaux, revient deux fois : Dieu a éprouvé Paul avant de lui “confier l’Évangile”, et il continue d’éprouver son cœur. L’apôtre n’est pas propriétaire du message, il en est l’intendant, et “ce qu’on demande à des intendants, c’est que chacun soit trouvé fidèle” (1 Corinthiens 4:2). L’Église parle d’un dépôt de la foi, « confié par les apôtres à l’ensemble de l’Église » (Catéchisme, n° 84).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/2.htm",
+    "https://biblehub.com/greek/1381.htm",
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM (CEC 84)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "2:8",
+   "action": "reecrire",
+   "idee": "Celui qui annonce l’Évangile donne avec lui sa propre vie, à l’image du Bon Pasteur.",
+   "apres": "Paul vient de se comparer à “une mère qui nourrit ses enfants” (1 Thessaloniciens 2:7). Avec l’Évangile, il donne sa “propre vie” : le grec dit *psychē*, le mot que Jésus emploie pour le bon pasteur qui “donne sa vie pour ses brebis” (Jean 10:11). Annoncer le Christ engage toute la personne de l’apôtre, son temps, ses forces, son affection.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/2.htm",
+    "https://biblehub.com/interlinear/john/10.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "2:13",
+   "action": "reecrire",
+   "idee": "L’Écriture est la parole de Dieu dite par des hommes, et elle agit en ceux qui la reçoivent avec foi.",
+   "apres": "Les Thessaloniciens ont entendu un homme, Paul, et reconnu en lui la voix de Dieu. Cette parole “est à l’œuvre”, en grec *energeitai* : elle agit en ceux qui la reçoivent avec foi. Le Catéchisme s’appuie sur ce verset pour dire comment l’Église reçoit l’Écriture : elle y trouve « sans cesse sa nourriture et sa force », car elle « n’accueille pas seulement une parole humaine, mais ce qu’elle est réellement : la Parole de Dieu » (n° 104).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__PP.HTM (CEC 104)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "2:15",
+   "action": "reecrire",
+   "idee": "La Passion ne peut être imputée au peuple juif comme tel ; les pécheurs en sont les auteurs.",
+   "apres": "Ce verset a servi à accuser le peuple juif tout entier, et l’Église rejette cette lecture. Le concile Vatican II, cité par le Catéchisme, enseigne que ce qui a été commis durant la Passion « ne peut être imputé ni indistinctement à tous les Juifs vivant alors, ni aux Juifs de notre temps », et que les Juifs « ne doivent pas être présentés comme réprouvés par Dieu, ni maudits » (n° 597). Les pécheurs eux-mêmes, rappelle-t-il, furent les auteurs de la Passion (n° 598).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 597-598, d’après Nostra aetate 4)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "2:18",
+   "action": "reecrire",
+   "idee": "Satan peut contrarier l’apôtre, mais il ne peut empêcher le Règne de Dieu.",
+   "apres": "Paul nomme l’adversaire : “Satan nous en a empêchés”. L’obstacle est réel, et pourtant Paul envoie Timothée à sa place (1 Thessaloniciens 3:2), puis écrit cette lettre, que l’Église lit encore. Le Catéchisme fixe la limite de ce pouvoir : Satan « n’est qu’une créature », puissante, et « il ne peut empêcher l’édification du Règne de Dieu » (n° 395).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (CEC 395)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "3:3",
+   "action": "reecrire",
+   "idee": "L’épreuve fait partie de la vie du disciple et du chemin de l’Église.",
+   "apres": "“C’est là notre lot” : le grec *keimetha* veut dire « nous y sommes destinés ». Les détresses font partie du chemin du disciple, et Paul et Barnabé le disaient déjà aux nouveaux croyants : “c’est par bien des épreuves qu’il nous faut entrer dans le règne de Dieu” (Actes 14:22). L’Église tout entière avance ainsi. Elle « avance dans son pèlerinage à travers les persécutions du monde et les consolations de Dieu », dit saint Augustin (Catéchisme, n° 769).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (CEC 769)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "3:10",
+   "action": "reecrire",
+   "idee": "La foi peut toujours grandir : elle se complète par l’enseignement et se demande dans la prière.",
+   "apres": "“Compléter” traduit le grec *katartisai*, le verbe qu’emploie l’Évangile pour Jacques et Jean, qui “réparaient les filets” (Marc 1:19) : remettre en état, rendre apte à servir. Une foi fervente a encore des manques, et Paul veut venir y pourvoir. Le Catéchisme le dit de toute foi : « Pour vivre, croître et persévérer jusqu’à la fin dans la foi nous devons la nourrir par la Parole de Dieu » (n° 162). Paul prie pour cela “nuit et jour”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/3.htm",
+    "https://biblehub.com/greek/2675.htm",
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM (CEC 162)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "3:12",
+   "action": "supprimer",
+   "idee": "Le Seigneur fait grandir l’amour fraternel.",
+   "apres": "",
+   "raison": "L’idée (l’amour fraternel reçu de Dieu et étendu à tous) est portée par les notes de 1 Thessaloniciens 4:9 (l’amour enseigné par Dieu) et 5:15 (le bien recherché envers tous).",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "3:13",
+   "action": "reecrire",
+   "idee": "La sainteté est l’œuvre de Dieu dans les cœurs, et elle trouve son terme à la venue du Christ avec ses saints.",
+   "apres": "Paul demande que Dieu lui-même “affermisse” les cœurs : la sainteté est son œuvre avant d’être la nôtre. Il la regarde à partir de son terme, “la Venue de notre Seigneur Jésus avec tous ses saints”. Il reprend presque mot pour mot le prophète Zacharie : “Alors le Seigneur mon Dieu viendra, et tous les saints avec toi” (Zacharie 14:5). Ce que l’Écriture annonçait de la venue de Dieu, Paul le dit de la venue de Jésus.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/3.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:1",
+   "action": "reecrire",
+   "idee": "La sainteté n’a pas de terme ici-bas : on y progresse toujours.",
+   "apres": "Les Thessaloniciens vivent déjà comme il faut, et Paul leur demande pourtant : “progressez encore”. Le grec *perisseuō* veut dire « déborder », « abonder ». La vie chrétienne est une marche, et la sainteté ne connaît pas de palier. Le Catéchisme cite saint Grégoire de Nysse : « Celui qui monte ne s’arrête jamais d’aller de commencement en commencement, par des commencements qui n’ont pas de fin » (n° 2015).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (CEC 2015)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:3",
+   "action": "reecrire",
+   "idee": "La volonté de Dieu sur chacun est sa sanctification, qui prend aussi la vie du corps.",
+   "apres": "“Ce que Dieu veut” : Paul le dit en un mot, “votre sanctification”. Le grec *hagiasmos* revient trois fois en quelques versets (1 Thessaloniciens 4:3-7), et Paul le relie aussitôt à la conduite du corps et à la sexualité. La sainteté prend toute la personne, corps compris. Le Catéchisme le dit sans exception : « Tout baptisé est appelé à la chasteté » (n° 2348).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P80.HTM (CEC 2348)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "La chasteté est une maîtrise de soi qui rend libre et honore le corps.",
+   "apres": "Le grec dit *skeuos*, « vase », et *ktasthai*, « acquérir » : la maîtrise de son propre corps s’acquiert, elle demande un apprentissage. Le Catéchisme le dit de la chasteté : elle « comporte un apprentissage de la maîtrise de soi, qui est une pédagogie de la liberté humaine » (n° 2339). L’alternative, ajoute-t-il, est claire : ou l’homme commande à ses passions et trouve la paix, ou il s’en laisse asservir. Paul ajoute “dans la sainteté et le respect” : le corps a droit à l’honneur.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P80.HTM (CEC 2339)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:8",
+   "action": "reecrire",
+   "idee": "Rejeter l’enseignement transmis par les apôtres, c’est rejeter Dieu lui-même.",
+   "apres": "Paul reprend une parole de Jésus à ses envoyés : “celui qui vous rejette me rejette ; et celui qui me rejette rejette celui qui m’a envoyé” (Luc 10:16). L’enseignement de l’apôtre vient de Dieu. Le Catéchisme cite la même parole pour dire que les fidèles reçoivent avec docilité l’enseignement de leurs pasteurs (n° 87). Dieu “donne son Esprit Saint” : le grec est au présent, et l’Esprit, toujours donné, rend capable d’accueillir cette parole.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM (CEC 87)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:9",
+   "action": "reecrire",
+   "idee": "L’amour fraternel est enseigné par Dieu lui-même au cœur des croyants, selon la promesse de l’Alliance nouvelle.",
+   "apres": "“Appris de Dieu” traduit un seul mot grec, *theodidaktoi*, « enseignés par Dieu », qui ne paraît qu’ici dans le Nouveau Testament. Le mot rejoint la promesse des prophètes, que Jésus reprend : “Ils seront tous instruits par Dieu” (Jean 6:45). Dieu avait annoncé une Alliance nouvelle où il écrirait sa Loi “sur leur cœur” (Jérémie 31:33). L’amour fraternel est cette loi écrite au-dedans, que Dieu enseigne avant tout maître.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/4.htm",
+    "https://biblehub.com/greek/2312.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:11",
+   "action": "supprimer",
+   "idee": "Travailler de ses mains et vivre dans le calme.",
+   "apres": "",
+   "raison": "L’idée (la valeur du travail ordinaire, devoir et moyen de sanctification) est portée par la note de 2 Thessaloniciens 3:10, qui cite le Catéchisme (n° 2427).",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:13",
+   "action": "reecrire",
+   "idee": "Pour le chrétien, la mort est un sommeil dont il se réveillera : la vie n’est pas détruite, elle est transformée.",
+   "apres": "Paul appelle les morts “ceux qui sont endormis”, en grec *koimōmenoi*. Les chrétiens ont donné à leurs lieux de sépulture un nom de la même famille, *koimētērion*, « lieu où l’on dort », d’où vient notre mot « cimetière ». On dort en attendant de se réveiller. La tristesse demeure, mais elle n’est pas sans espérance. La préface des défunts le chante : « Pour tous ceux qui croient en toi, Seigneur, la vie n’est pas détruite, elle est transformée » (Catéchisme, n° 1012).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/4.htm",
+    "https://biblehub.com/greek/2837.htm",
+    "https://www.cnrtl.fr/etymologie/cimetière",
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1012)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:14",
+   "action": "reecrire",
+   "idee": "La résurrection de Jésus fonde et promet celle des croyants défunts.",
+   "apres": "Paul tire une conséquence d’un article de foi : “si nous croyons que Jésus est mort et qu’il est ressuscité”, alors ceux qui sont morts en lui ressusciteront. Ce qui est arrivé au Christ arrivera à ceux qui sont à lui, car il est “prémices de ceux qui se sont endormis” (1 Corinthiens 15:20). Le Catéchisme le formule ainsi : « Nous croyons fermement, et ainsi nous espérons » que les justes vivront pour toujours avec le Christ ressuscité, et qu’il les ressuscitera au dernier jour (n° 989).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2B.HTM (CEC 989)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:16",
+   "action": "reecrire",
+   "idee": "Au dernier jour, c’est le Seigneur Jésus en personne qui reviendra, et les morts ressusciteront.",
+   "apres": "Paul écrit “le Seigneur lui-même” : celui qui viendra est Jésus en personne. Les deux hommes en blanc l’avaient annoncé aux disciples le jour de l’Ascension : “Ce Jésus […] reviendra de la même manière que vous l’avez vu s’en aller vers le ciel” (Actes 1:11). La voix de l’archange et la trompette disent la solennité de ce jour. Le Catéchisme cite ce verset pour montrer que la résurrection des morts « est intimement associée à la Parousie du Christ » (n° 1001).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 1001)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "4:17",
+   "action": "reecrire",
+   "idee": "Le bonheur du ciel est d’être pour toujours avec le Seigneur.",
+   "apres": "Toute l’image tend vers une phrase : “nous serons pour toujours avec le Seigneur”. “À la rencontre” traduit le grec *apantēsis*, le mot de la parabole où l’on sort au-devant de l’époux (Matthieu 25:6) : les croyants vont à la rencontre du Christ qui vient. Le Catéchisme cite ce verset pour dire ce qu’est le ciel : vivre au ciel, c’est « être avec le Christ ». Les élus y trouvent, ajoute-t-il, « leur vraie identité, leur propre nom » (n° 1025).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/4.htm",
+    "https://biblehub.com/greek/529.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM (CEC 1025)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:2",
+   "action": "reecrire",
+   "idee": "Le retour du Christ viendra sans prévenir, et il appelle à vivre prêt chaque jour.",
+   "apres": "L’image du voleur vient de Jésus : “si le maître de maison avait su à quelle heure de la nuit le voleur devait venir, il aurait veillé” (Matthieu 24:43). Il en tirait la leçon : “Tenez-vous donc prêts, vous aussi” (Matthieu 24:44). Paul la transmet à une Église toute jeune. Le Catéchisme le redit : le retour du Christ est « imminent », mais il ne nous « appartient pas de connaître les temps et les moments que le Père a fixés » (n° 673).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (CEC 673)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:3",
+   "action": "supprimer",
+   "idee": "La ruine surprend ceux qui se croient en sécurité.",
+   "apres": "",
+   "raison": "L’idée (la venue soudaine du jour du Seigneur) est portée par la note du verset précédent, 1 Thessaloniciens 5:2.",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:5",
+   "action": "reecrire",
+   "idee": "Le baptême fait du croyant un fils de la lumière.",
+   "apres": "Paul constate un fait : “vous êtes tous des fils de lumière”. Ils le sont devenus au baptême, que les premiers chrétiens appelaient « illumination ». Le Catéchisme cite saint Justin, au IIe siècle : « Ce bain est appelé illumination, parce que ceux qui reçoivent cet enseignement » ont « l’esprit illuminé » (n° 1216). Le baptisé appartient déjà au jour du Seigneur qui vient, et il vit dans sa lumière.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM (CEC 1216)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:6",
+   "action": "supprimer",
+   "idee": "Restons éveillés et sobres.",
+   "apres": "",
+   "raison": "L’idée (la vigilance chrétienne) est portée par les notes de Colossiens 4:2 (veiller et prier) et de 1 Thessaloniciens 5:8, qui reprend “soyons sobres”.",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:8",
+   "action": "reecrire",
+   "idee": "L’espérance du salut protège le croyant comme un casque contre le découragement.",
+   "apres": "Paul arme le croyant des trois vertus théologales. La foi et la charité forment la “cuirasse”, en grec *thōrax*, qui couvre la poitrine ; l’espérance est le “casque”, *perikephalaia*, qui protège la tête. Le Catéchisme dit de quoi l’espérance protège : « elle protège du découragement ; elle soutient en tout délaissement » (n° 1818). Celui qui espère le salut tient jusqu’au jour du Seigneur.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P60.HTM (CEC 1818)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:9",
+   "action": "reecrire",
+   "idee": "Dieu destine l’homme au salut et ne prédestine personne à la perdition.",
+   "apres": "Le verbe grec *etheto* dit une destination : Dieu “ne nous a pas destinés à la colère”, mais au salut, qui passe “par notre Seigneur Jésus Christ”. Le salut est son projet pour l’homme. L’Église l’affirme nettement : « Dieu ne prédestine personne à aller en enfer » ; il faut pour cela, ajoute le Catéchisme, « une aversion volontaire de Dieu (un péché mortel), et y persister jusqu’à la fin » (n° 1037).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM (CEC 1037)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:10",
+   "action": "supprimer",
+   "idee": "Vivants ou morts, nous vivons avec le Christ.",
+   "apres": "",
+   "raison": "L’idée (la mort ne rompt pas l’union au Seigneur, vivants et morts restent unis en lui) est portée par la note de Romains 14:8.",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:12",
+   "action": "reecrire",
+   "idee": "Ceux qui président la communauté au nom du Seigneur rendent présent le Christ, Tête de son corps.",
+   "apres": "“Qui vous dirigent” traduit le grec *proistamenous*, « ceux qui se tiennent en tête ». Paul ajoute “dans le Seigneur” : ces responsables tiennent leur charge du Christ. Un siècle plus tard, saint Justin décrit la messe où « celui qui préside » prend la parole après les lectures (Catéchisme, n° 1345). L’Église en donne le sens : « Dans le service ecclésial du ministre ordonné, c’est le Christ lui-même qui est présent à son Église » (n° 1548).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3V.HTM (CEC 1345)",
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM (CEC 1548)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:14",
+   "action": "reecrire",
+   "idee": "Avertir, encourager, soutenir et patienter sont des œuvres de miséricorde que chacun doit à ses frères.",
+   "apres": "Paul confie à toute la communauté le soin des plus fragiles : ceux qui vivent “dans le désordre”, ceux qui “perdent courage”, “les faibles”. À chacun sa réponse : avertir, encourager, soutenir. L’Église range ces gestes parmi les œuvres de miséricorde : « Instruire, conseiller, consoler, conforter sont des œuvres de miséricorde spirituelle, comme pardonner et supporter avec patience » (Catéchisme, n° 2447). La patience “envers tous” les accompagne toutes.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2447)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:15",
+   "action": "reecrire",
+   "idee": "Le disciple ne rend pas le mal pour le mal : il étend l’amour jusqu’aux ennemis, selon l’enseignement de Jésus.",
+   "apres": "Paul transmet ici l’enseignement de Jésus : “aimez vos ennemis et priez pour ceux qui vous persécutent” (Matthieu 5:44). Le Catéchisme résume cette exigence : « L’enseignement du Christ va jusqu’à requérir le pardon des offenses. Il étend le commandement de l’amour, qui est celui de la loi nouvelle, à tous les ennemis » (n° 1933). Le bien se cherche “envers tous”, y compris envers celui qui a fait du mal.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6I.HTM (CEC 1933)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:16",
+   "action": "supprimer",
+   "idee": "Soyez toujours dans la joie.",
+   "apres": "",
+   "raison": "L’idée (la joie chrétienne, fruit de l’Esprit, qui tient dans l’épreuve) est portée par les notes de 1 Thessaloniciens 1:6 et de Philippiens 4:4.",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:17",
+   "action": "reecrire",
+   "idee": "La prière continuelle est possible : elle est la loi de la vie chrétienne.",
+   "apres": "“Sans relâche” traduit le grec *adialeiptōs*, « sans interruption ». La prière devient l’état d’un cœur tourné vers Dieu, que le travail n’interrompt pas tout à fait. Le Catéchisme cite ce verset avec Évagre : « Il ne nous a pas été prescrit de travailler, de veiller et de jeûner constamment, tandis que c’est pour nous une loi de prier sans cesse » (n° 2742).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P9N.HTM (CEC 2742)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:18",
+   "action": "reecrire",
+   "idee": "Tout événement, même l’épreuve, peut devenir matière d’action de grâce, parce que Dieu reste à l’œuvre.",
+   "apres": "“En toute circonstance” : Paul n’excepte pas l’épreuve. Le Catéchisme cite ce verset et l’explique : « Comme dans la prière de demande, tout événement et tout besoin peuvent devenir offrande d’action de grâces » (n° 2638). Le chrétien ne remercie pas pour le mal ; il remercie Dieu au milieu de tout, parce que “tout concourt au bien de ceux qui aiment Dieu” (Romains 8:28).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P94.HTM (CEC 2638)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:19",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint est un feu que le croyant peut accueillir ou étouffer.",
+   "apres": "“N’éteignez pas” : le verbe grec *sbennymi* se dit d’un feu ou d’une lampe qu’on éteint. L’Esprit Saint est un feu, et Jésus est venu “jeter un feu sur la terre” (Luc 12:49). Le Catéchisme cite ces deux versets quand il explique ce symbole : « le feu symbolise l’énergie transformante des actes de l’Esprit Saint » (n° 696). Un feu se garde ou se laisse mourir, et le croyant peut accueillir l’action de l’Esprit ou l’étouffer.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM (CEC 696)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:21",
+   "action": "reecrire",
+   "idee": "Les dons de l’Esprit sont à accueillir et à discerner, et ce discernement revient d’abord aux pasteurs.",
+   "apres": "Paul vient de dire : “ne méprisez pas les prophéties” (1 Thessaloniciens 5:20). Il ajoute : “examinez tout”, en grec *dokimazete*, « éprouvez », comme on éprouve un métal. Les dons de l’Esprit sont à recevoir et à discerner. Le Catéchisme confie ce discernement d’abord aux pasteurs : « Aucun charisme ne dispense de la référence et de la soumission aux Pasteurs de l’Église », à qui il revient « de tout éprouver pour retenir ce qui est bon » (n° 801).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://biblehub.com/greek/1381.htm",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 801, d’après Lumen gentium 12)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:23",
+   "action": "reecrire",
+   "idee": "Dieu sanctifie l’homme tout entier, et l’esprit dit l’ouverture de l’âme à Dieu sans faire deux âmes.",
+   "apres": "Paul nomme “l’esprit, l’âme et le corps”, et l’Église n’en fait pas trois parties séparées : la distinction de l’âme et de l’esprit « n’introduit pas une dualité dans l’âme » (Catéchisme, n° 367). L’esprit dit que « l’homme est ordonné dès sa création à sa fin surnaturelle ». Les deux mots grecs *holoteleis* et *holoklēron*, « tout entiers », disent ce que Dieu sanctifie : l’homme entier, corps compris.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/interlinear/1_thessalonians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1C.HTM (CEC 367)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:24",
+   "action": "supprimer",
+   "idee": "Celui qui appelle est fidèle et accomplira son œuvre.",
+   "apres": "",
+   "raison": "L’idée (la fidélité de Dieu qui achève ce qu’il a commencé) est portée par les notes de Philippiens 1:6 et de 2 Thessaloniciens 3:3.",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:25",
+   "action": "supprimer",
+   "idee": "Priez aussi pour nous.",
+   "apres": "",
+   "raison": "L’idée (prier pour ceux qui annoncent l’Évangile) est portée par la note de Colossiens 4:3 et par celle de 2 Thessaloniciens 3:1.",
+   "sources": []
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:26",
+   "action": "reecrire",
+   "idee": "Le baiser de paix des premiers chrétiens vit dans le rite de la paix, avant la communion.",
+   "apres": "Le “saint baiser” était le geste de paix des premiers chrétiens. Vers 155, saint Justin décrit la messe du dimanche : « Quand les prières sont terminées, nous nous donnons un baiser les uns aux autres » (Catéchisme, n° 1345). La messe garde ce geste. Par le rite de la paix, dit le Missel romain, « les fidèles expriment leur communion dans l’Église ainsi que leur amour mutuel avant de communier au sacrement » (Présentation générale, n° 82).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3V.HTM (CEC 1345)",
+    "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_fr.html (PGMR 82)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "1-thessaloniciens",
+   "ref": "5:27",
+   "action": "reecrire",
+   "idee": "Quand l’Écriture est lue dans l’assemblée, c’est le Christ qui parle.",
+   "apres": "Paul exige avec force, “je vous en conjure par le Seigneur”, que sa lettre soit lue “à tous les frères”. L’Église en donne la raison : le Christ « est là présent dans sa parole », et « c’est Lui qui parle tandis qu’on lit dans l’Église les Saintes Écritures » (Catéchisme, n° 1088). À la messe, chaque lecture s’achève par « Parole du Seigneur », et tous répondent : « Nous rendons grâce à Dieu » (Présentation générale du Missel romain, n° 128).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2R.HTM (CEC 1088)",
+    "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_fr.html (PGMR 128)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ]
+}
