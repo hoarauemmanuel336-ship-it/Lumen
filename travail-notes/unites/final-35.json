@@ -1,0 +1,1001 @@
+{
+ "unite": 35,
+ "notes": [
+  {
+   "livre": "luc",
+   "ref": "12:5",
+   "texte": "Jésus vient de dire : “ne craignez pas ceux qui tuent le corps” (Luc 12:4). Celui qui craint Dieu n’a plus à craindre les hommes : eux ne peuvent tuer que le corps, Dieu a pouvoir sur la vie éternelle. Le grec *geenna*, la “géhenne”, vient du nom d’une vallée de Jérusalem, la vallée de Ben-Hinnom, où l’on avait brûlé des enfants en sacrifice (Jérémie 7:31). Jésus en fait le nom de l’enfer, dont il parle souvent (Catéchisme, n° 1034).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1067.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:7",
+   "texte": "Compter les cheveux de quelqu’un, c’est le connaître mieux qu’il ne se connaît lui-même. Jésus dit ainsi que la providence de Dieu, son soin pour chacune de ses créatures, descend jusqu’au plus petit détail. Pas un moineau “n’est oublié devant Dieu” (Luc 12:6), et le disciple compte bien davantage. Le Catéchisme le dit : « la sollicitude de la divine providence est concrète et immédiate » (n° 303).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:10",
+   "texte": "Blasphémer contre l’Esprit Saint, c’est refuser le pardon qu’il apporte. Le Catéchisme l’explique : « Il n’y a pas de limites à la miséricorde de Dieu », mais celui qui refuse délibérément de l’accueillir par le repentir rejette le pardon de ses péchés et le salut offert par l’Esprit Saint (n° 1864). Ce péché reste sans pardon parce qu’il ferme la porte au pardon lui-même, et un tel endurcissement peut conduire à se perdre pour toujours.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:15",
+   "texte": "“Avidité” traduit le grec *pleonexia*, « le désir d’avoir plus » : une faim que l’abondance ne rassasie pas, puisque la vie ne dépend pas des biens qu’on possède. L’Église range ce désir parmi ce que défend le dixième commandement, qui « proscrit l’avidité et le désir d’une appropriation sans mesure des biens terrestres » (Catéchisme, n° 2536). Ce commandement vise le désir lui-même, dans le cœur, là où l’avidité prend naissance.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4124.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8P.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:20",
+   "texte": "Le verbe “redemande” traduit le grec *apaiteō*, « réclamer son dû », celui que Luc emploie pour qui réclame son bien (Luc 6:30). La vie de cet homme ne lui appartenait pas : elle lui était prêtée, et Dieu la reprend quand il le veut. Dieu l’appelle “Insensé”, comme l’insensé du psaume qui se dit : “Dieu n’existe pas” (Psaumes 14:1). La seule richesse qui demeure est d’être “riche en vue de Dieu” (Luc 12:21).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/523.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:32",
+   "texte": "Jésus appelle ses disciples “petit troupeau” et leur promet le règne, que le Père leur donne par pure bonté : “votre Père a trouvé bon”. Le Catéchisme voit dans ce petit groupe l’Église naissante : « Le germe et le commencement du Royaume sont le “petit troupeau” » (n° 764). L’Église tient sa force du don du Père, quel que soit son nombre.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:37",
+   "texte": "Aucun maître ne disait à son serviteur : “Viens vite te mettre à table” ; il lui disait plutôt : “sers-moi” (Luc 17:7-8). Ici le maître qui revient se met en tenue de service et sert lui-même ses serviteurs. Jésus parle de lui. Le bonheur promis à ceux qui veillent est d’être reçus à la table du Seigneur, servis par lui, dans son Royaume.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:48",
+   "texte": "Le serviteur qui ignorait la volonté de son maître est moins frappé que celui qui la connaissait (Luc 12:47). Dieu juge chacun d’après ce qu’il a reçu. L’Église en tire un principe de la morale : la responsabilité d’un acte peut être « diminuée voire supprimée par l’ignorance » (Catéchisme, n° 1735). L’inverse vaut aussi : plus on a reçu de lumière et de dons, plus on en rendra compte.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5H.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:49",
+   "texte": "Jean-Baptiste avait annoncé celui qui “vous baptisera dans l’Esprit Saint et le feu” (Luc 3:16). Le feu que Jésus vient jeter est l’Esprit : le Catéchisme cite ces deux versets pour dire que « le feu symbolise l’énergie transformante des actes de l’Esprit Saint » (n° 696). Jésus désire ce feu, qui ne s’allumera qu’après sa Passion : à la Pentecôte, l’Esprit descend en “langues qu’on aurait dites de feu” (Actes 2:3).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:50",
+   "texte": "Le grec *baptizō* veut dire « immerger », et se dit aussi d’une épreuve qui submerge. Jésus appelle ainsi sa Passion, où il va être submergé par la souffrance et la mort. Il le disait à Jacques et Jean : “Pouvez-vous […] être baptisés du baptême dont je vais être baptisé ?” (Marc 10:38). Le Catéchisme rattache à ces paroles le sacrement du baptême (n° 1225), et Paul l’explique : “baptisés dans le Christ Jésus, c’est dans sa mort que nous avons été baptisés” (Romains 6:3).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3D.HTM",
+    "https://biblehub.com/greek/907.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:51",
+   "texte": "À sa naissance, les anges chantaient “paix sur la terre” (Luc 2:14), et Siméon annonçait un enfant “signe de contradiction” (Luc 2:34). Jésus apporte la paix avec Dieu, et sa personne oblige chacun à choisir pour ou contre lui, si bien que ce choix peut diviser une même maison. Michée le voyait déjà : “chacun a pour ennemis les gens de sa propre maison” (Michée 7:6).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "12:56",
+   "texte": "“Ce temps-ci” traduit le grec *kairos*, le moment fixé, celui qui ne revient pas. Luc emploie le même mot quand Jésus pleure sur Jérusalem, qui n’a “pas reconnu le temps où tu as été visitée” (Luc 19:44). Le temps présent est celui où Dieu visite son peuple en Jésus : il faut le reconnaître et se convertir. Le concile Vatican II demande à l’Église de « scruter les signes des temps et de les interpréter à la lumière de l’Évangile » (Gaudium et spes, n° 4).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2540.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "13:3",
+   "texte": "On pensait que les Galiléens massacrés étaient de plus grands pécheurs que les autres (Luc 13:2). Jésus refuse de lire un malheur comme le châtiment d’une faute précise, et il tourne la question vers ceux qui l’écoutent : tous ont besoin de se convertir. Le grec *metanoein*, « se convertir », veut dire « penser autrement », « changer d’avis » : la conversion commence par un retournement intérieur, avant les gestes qui le montrent.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/3340.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "13:9",
+   "texte": "Le vigneron obtient pour le figuier une année de plus et s’engage à le soigner (Luc 13:8). Dieu laisse au pécheur le temps de porter du fruit. Pierre l’explique : le Seigneur “patiente à votre égard, voulant qu’aucun ne se perde, mais que tous parviennent à la conversion” (2 Pierre 3:9). Ce délai a pourtant une fin, et c’est maintenant que la conversion reste possible.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "13:24",
+   "texte": "“Efforcez-vous” traduit le grec *agōnizesthe*, le verbe de l’athlète qui lutte pour le prix. Entrer dans le Royaume demande un combat de toute la vie. Cette lutte s’appuie sur Dieu : Paul demande de travailler à son salut “avec crainte et tremblement”, “car c’est Dieu qui opère en vous le vouloir et le faire” (Philippiens 2:12-13).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/75.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "13:34",
+   "texte": "Deux volontés se font face : “combien de fois ai-je voulu” et “vous n’avez pas voulu”. Dieu veut “que tous les hommes soient sauvés” (1 Timothée 2:4), et il laisse l’homme libre de refuser. Le Catéchisme le dit : « Dieu ne prédestine personne à aller en enfer » ; ce qui en éloigne est une aversion volontaire de Dieu, maintenue jusqu’à la fin de la vie (n° 1037).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "14:11",
+   "texte": "Cette règle, Jésus l’a vécue le premier. Paul le dit du Christ : “il s’est abaissé lui-même, devenant obéissant jusqu’à la mort” ; “C’est pourquoi Dieu l’a souverainement élevé” (Philippiens 2:8-9). Le grec emploie le même verbe, *tapeinoō*, « abaisser ». Le disciple prend le même chemin en choisissant la dernière place, et le Catéchisme fait de cette humilité la porte de la prière : « L’humilité est le fondement de la prière » (n° 2559).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8U.HTM",
+    "https://biblehub.com/greek/5013.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "14:14",
+   "texte": "Inviter ceux qui ne peuvent rien rendre, c’est donner comme Dieu donne, sans rien attendre en retour. Jésus promet pourtant une récompense : Dieu lui-même la rendra “à la résurrection des justes”. Les Proverbes le disaient déjà : “Qui a pitié du pauvre prête au Seigneur, qui lui rendra son bienfait” (Proverbes 19:17).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "14:23",
+   "texte": "Le verbe grec *anankazō*, « contraindre », dit ici l’insistance du maître, qui veut une maison pleine. Saint Augustin s’en est servi pour justifier qu’on contraigne les donatistes, chrétiens séparés de l’Église d’Afrique, à y revenir (Lettre 185, 24). L’Église enseigne pourtant que l’acte de foi est libre par nature et que « personne ne doit être contraint à embrasser la foi malgré lui » (Vatican II, Dignitatis humanae, n° 10).",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/1102185.htm",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_fr.html",
+    "https://biblehub.com/greek/315.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "14:26",
+   "texte": "“Haïr” rend un tour hébreu qui veut dire « aimer moins », « placer après ». La Genèse dit que Jacob aima Rachel “plus que Léa”, puis que Léa était “mal-aimée” (Genèse 29:30-31) ; l’hébreu emploie là le verbe « haïr ». Matthieu rend la même parole sans image : “Celui qui aime son père ou sa mère plus que moi n’est pas digne de moi” (Matthieu 10:37). Jésus réclame la première place dans le cœur, celle que seul Dieu peut demander.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/text/genesis/29-31.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "14:33",
+   "texte": "“Renonce” traduit le grec *apotassomai*, « dire adieu », « prendre congé », le verbe de l’homme qui disait à Jésus : “permets-moi d’abord de faire mes adieux à ma famille” (Luc 9:61). Le disciple prend congé de ses biens : ils ne commandent plus sa vie. Le Catéchisme en fait une exigence pour tous : Jésus demande à ses disciples de le préférer à tout, et le détachement des richesses est nécessaire pour entrer dans le Royaume (n° 2544).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/657.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8R.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "15:7",
+   "texte": "Le ciel se réjouit plus pour un pécheur qui revient que pour quatre-vingt-dix-neuf justes : la joie de Dieu va à celui qui était perdu. Dieu le disait déjà par Ézéchiel : “Ne voudrais-je pas plutôt qu’il se détourne de sa conduite et qu’il vive ?” (Ézéchiel 18:23). Le berger de la parabole cherche lui-même la brebis jusqu’à ce qu’il la trouve, puis il la charge “tout joyeux” sur ses épaules (Luc 15:5).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "15:18",
+   "texte": "Le fils prépare son aveu avant de se mettre en route : “j’ai péché contre le ciel et contre toi”. Le “ciel” est une façon juive de nommer Dieu sans prononcer son nom : sa faute atteint Dieu avant tout. Le Catéchisme compte parmi les étapes de toute conversion « le repentir et la décision de se déclarer coupable devant son père » (n° 1439). Le pénitent fait cet aveu dans le sacrement de la réconciliation, où il dit ses péchés pour en recevoir le pardon.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "15:20",
+   "texte": "“Saisi de compassion” traduit le grec *splanchnizomai*, de *splanchna*, les entrailles : une pitié qui prend au plus profond. Luc emploie ce verbe pour Jésus devant la veuve de Naïm (Luc 7:13) et pour le Samaritain devant le blessé (Luc 10:33). Ici le père, image de Dieu, court au-devant de son fils avant même d’entendre son aveu : la miséricorde de Dieu devance le pécheur.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4697.htm",
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "15:22",
+   "texte": "Le fils voulait être traité “comme l’un de tes ouvriers” (Luc 15:19). Le père lui rend au contraire ce qui fait de lui un fils : le plus beau vêtement, l’anneau, les sandales. Le Catéchisme lit dans ces signes et dans le festin la vie nouvelle, pure et digne, de celui qui revient à Dieu et à sa famille, l’Église (n° 1439). Le pardon rétablit le pécheur dans sa dignité de fils.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P46.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "15:31",
+   "texte": "Le fils aîné se plaint d’avoir servi sans rien recevoir (Luc 15:29). Le père lui rappelle ce qu’il oubliait : il est fils, toujours avec lui, et tout ce qui est au père est à lui. Paul le dit des baptisés : “Enfants, et donc héritiers : héritiers de Dieu, cohéritiers du Christ” (Romains 8:17). Celui qui se sait fils peut se réjouir du retour de son frère, car l’amour du Père ne lui retire rien.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "16:9",
+   "texte": "L’argent passe, et Jésus apprend à s’en servir pour ce qui demeure. Donné à ceux qui sont dans le besoin, il se change en amitié, et ceux qu’on a aidés accueillent à leur tour “dans les demeures éternelles”. La Bible le disait déjà : “L’aumône délivre de la mort et purifie de tout péché” (Tobie 12:9).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "16:13",
+   "texte": "Le verbe “servir” traduit le grec *douleuein*, « servir en esclave ». Un esclave appartient tout entier à son maître, et il ne peut en avoir deux. L’Argent, en grec *mamōnas*, d’un mot araméen qui veut dire « richesse », devient chez Jésus un maître qui réclame l’homme entier, comme Dieu le réclame. Le Catéchisme cite cette parole quand il parle de l’idolâtrie, qui donne à une créature la place de Dieu (n° 2113).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1398.htm",
+    "https://biblehub.com/greek/3126.htm",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "16:18",
+   "texte": "Jésus ramène le mariage au commencement, quand l’homme et la femme “ne feront plus qu’une seule chair” (Genèse 2:24). Le Catéchisme cite ce verset : « Le Seigneur Jésus a insisté sur l’intention originelle du Créateur qui voulait un mariage indissoluble » ; « Il abroge les tolérances qui s’étaient glissées dans la loi ancienne » (n° 2382). Aucune volonté humaine ne peut défaire ce lien : “Que l’homme ne sépare donc pas ce que Dieu a uni !” (Marc 10:9).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P82.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "16:22",
+   "texte": "Le pauvre est porté par les anges “dans le sein d’Abraham”, près du père des croyants. Le Catéchisme reprend l’expression pour les justes morts avant le Christ, qui attendaient leur Sauveur dans le « sein d’Abraham » jusqu’à ce que le Christ descende les délivrer (n° 633). Il note aussi, d’après cette parabole, que tous les morts n’ont pas le même sort : Lazare est consolé, le riche souffre (Luc 16:25).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "16:31",
+   "texte": "Abraham renvoie à l’Écriture : “Ils ont Moïse et les Prophètes ; qu’ils les écoutent !” (Luc 16:29). Un miracle ne convertit pas un cœur qui refuse d’écouter. La parole prend un sens plus fort après Pâques : quelqu’un est revenu d’entre les morts, et le Ressuscité lui-même conduit ses disciples à la foi par les Écritures, “commençant par Moïse et par tous les prophètes” (Luc 24:27).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "17:2",
+   "texte": "“Entraîner la chute” traduit le grec *skandalizein*, de *skandalon*, le piège ou la pierre où l’on trébuche. Celui qui pousse un autre vers le mal devient pour lui un tentateur, et la faute est grave quand la victime est un petit, faible ou sans défense (Catéchisme, n° 2284-2285). Le scandale, ajoute le Catéchisme, « revêt une gravité particulière en vertu de l’autorité de ceux qui le causent » (n° 2285) : parents, maîtres, pasteurs.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM",
+    "https://biblehub.com/greek/4624.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "17:5",
+   "texte": "Les Apôtres demandent la foi comme on demande un don, parce qu’elle en est un : « La foi est un don de Dieu, une vertu surnaturelle infuse par Lui » (Catéchisme, n° 153). Ce don peut grandir. Le Catéchisme cite justement cette prière pour dire qu’il faut « implorer le Seigneur de l’augmenter » (n° 162), comme le père qui criait : “Je crois ! Viens au secours de mon manque de foi !” (Marc 9:24).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PY.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "17:10",
+   "texte": "Le serviteur qui a fait tout son devoir n’a acquis aucun droit sur son maître. Il en va de même devant Dieu : « il n’y a pas, au sens d’un droit strict, de mérite de la part de l’homme » (Catéchisme, n° 2007). Le bien que l’homme accomplit vient d’abord de la grâce, et Dieu, dans sa bonté, choisit de le récompenser. Sainte Thérèse de l’Enfant-Jésus le savait : « Au soir de cette vie, je paraîtrai devant vous les mains vides » (n° 2011).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "17:19",
+   "texte": "Dix lépreux sont purifiés ; un seul revient rendre grâce, et c’est un Samaritain (Luc 17:15-16). À lui seul Jésus dit : “ta foi t’a sauvé”. Le grec *sōzō* veut dire « guérir » aussi bien que « sauver ». La guérison, les dix l’avaient reçue. Celui qui revient se jeter aux pieds de Jésus reçoit davantage : le salut, qui naît de la foi en celui qui guérit.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4982.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "17:21",
+   "texte": "Le grec *entos* veut dire « au-dedans de » ou « au milieu de ». Les deux lectures se rejoignent : le règne de Dieu est déjà là, parce que le Roi est là, au milieu de ceux qui l’interrogent. Saint Cyprien de Carthage disait que le Christ lui-même peut être le Royaume de Dieu : de même qu’il est notre résurrection, puisque nous ressuscitons en lui, il est le Royaume, puisque nous régnerons en lui (La prière du Seigneur, 13).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1787.htm",
+    "https://www.newadvent.org/fathers/050704.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "17:33",
+   "texte": "Jésus vient de dire : “Rappelez-vous la femme de Lot” (Luc 17:32). Elle “regarda en arrière et devint une colonne de sel” (Genèse 19:26) : qui veut retenir sa vie la perd. Pour “la gardera vivante”, le grec dit *zōogoneō*, au sens premier « mettre au monde vivant » : la vie qu’on donne renaît. Le concile Vatican II renvoie à ce verset pour enseigner que l’homme « ne peut pleinement se trouver que par le don désintéressé de lui-même » (Gaudium et spes, n° 24).",
+   "origine": "nouvelle",
+   "sources": [
+    "https://biblehub.com/greek/2225.htm (zōogoneō : « to bring forth alive », « to preserve alive » ; Luc 17:33, Actes 7:19, 1 Timothée 6:13)",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html (n° 24, note 43 : « Cf. Lc 17, 33 »)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "18:1",
+   "texte": "“Sans se décourager” traduit le grec *enkakein*, « perdre cœur », « se lasser ». Jésus sait que la prière fatigue quand la réponse tarde, et il raconte la veuve qui revient sans cesse devant le juge. Le Catéchisme lit dans cette parabole un appel à la patience : « il faut toujours prier sans se lasser avec la patience de la foi » (n° 2613). Dieu, dit Jésus, entend ses élus “qui crient vers lui jour et nuit” (Luc 18:7).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1573.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "18:8",
+   "texte": "Jésus vient de promettre que Dieu rendra justice à ceux qui prient (Luc 18:7). Sa question tourne le regard vers les disciples : leur foi tiendra-t-elle jusqu’à son retour ? Le Catéchisme cite ce verset quand il annonce qu’avant la venue du Christ, l’Église doit passer par « une épreuve finale qui ébranlera la foi de nombreux croyants » (n° 675). La prière persévérante de la parabole est ce qui garde la foi vivante.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "18:13",
+   "texte": "“Prends pitié” traduit le grec *hilasthēti*, du verbe *hilaskomai*, qui veut dire aussi « expier ». Le Nouveau Testament n’emploie ce verbe qu’une autre fois, pour le Christ, “un grand prêtre miséricordieux et fidèle, qui expie les péchés du peuple” (Hébreux 2:17). Le collecteur d’impôts demande la miséricorde que le Christ obtiendra en se donnant. Sa prière est le modèle de toute demande : « La demande du pardon est le premier mouvement de la prière de demande » (Catéchisme, n° 2631).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/2433.htm",
+    "https://www.vatican.va/archive/FRA0013/__P92.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "18:14",
+   "texte": "Le collecteur d’impôts redescend “justifié”, rendu juste par Dieu, alors que le pharisien se fiait en lui-même (Luc 18:9). La justification est un don : Paul dit que les hommes “sont justifiés gratuitement par sa grâce” (Romains 3:24). Celui qui s’en remet à Dieu en se reconnaissant pécheur la reçoit ; celui qui compte sur ses propres mérites s’en ferme l’accès.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "18:16",
+   "texte": "Luc précise que l’on amenait à Jésus “les tout-petits” (Luc 18:15), en grec *brephē*, des nourrissons. Ils n’ont rien fait pour mériter le Royaume, et il est à eux : le Royaume se reçoit comme un don. L’Église le montre en baptisant les petits enfants : « La pure gratuité de la grâce du salut est particulièrement manifeste dans le Baptême des enfants » (Catéchisme, n° 1250).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1025.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "18:19",
+   "texte": "La question de Jésus conduit le notable jusqu’à la source de toute bonté. Jean-Paul II, commentant la même scène dans Matthieu, écrit : « Dieu seul peut répondre à la question sur le bien, parce qu’il est le Bien » (Veritatis splendor, n° 9). Celui qui cherche le bien cherche Dieu. Le notable a appelé Jésus “Bon Maître” (Luc 18:18) : s’il est bon, c’est qu’il est Dieu, et la question laisse à cet homme le soin de le comprendre.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "18:22",
+   "texte": "Le notable a gardé les commandements depuis sa jeunesse (Luc 18:21). Jésus l’appelle à un pas de plus : tout donner et le suivre. L’Église nomme conseils évangéliques ces appels du Christ, la pauvreté, la chasteté et l’obéissance, et elle enseigne qu’ils « sont, dans leur multiplicité, proposés à tout disciple du Christ » (Catéchisme, n° 915). La tristesse de cet homme montre ce qui le retenait : “car il était très riche” (Luc 18:23).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "18:38",
+   "texte": "L’aveugle donne à Jésus le titre de “Fils de David”, celui du Messie promis à la lignée de David, et il crie plus fort quand on veut le faire taire (Luc 18:39). Le Catéchisme range ce cri parmi les prières de foi que Jésus exauce (n° 2616). L’Église l’a gardé dans la « prière de Jésus », qui réunit l’appel de l’aveugle et celui du publicain : « Jésus, Christ, Fils de Dieu, Seigneur, aie pitié de nous, pécheurs ! » (n° 2667).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "19:8",
+   "texte": "Zachée promet de rendre “quatre fois plus”. La Loi de Moïse demandait ce quadruple pour un mouton volé (Exode 21:37) : Zachée se juge avec la rigueur réservée au voleur. Le Catéchisme cite son engagement pour enseigner que la conversion demande de réparer l’injustice : celui qui a pris le bien d’autrui doit le restituer (n° 2412).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "19:10",
+   "texte": "Dans Ézéchiel, Dieu promettait de venir lui-même s’occuper de son troupeau : “Je vais moi-même prendre soin de mes brebis” (Ézéchiel 34:11) ; “Je chercherai la brebis perdue” (Ézéchiel 34:16). En entrant chez Zachée, Jésus fait ce que Dieu avait dit de lui-même. Il va chercher le pécheur avant que celui-ci ne revienne, et le salut entre dans une maison : “Aujourd’hui, le salut est venu pour cette maison” (Luc 19:9).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "19:26",
+   "texte": "La parole paraît dure : on prend à celui qui n’a rien. Le serviteur puni avait reçu une mine comme les autres, et il l’a gardée “enveloppée dans un linge” (Luc 19:20). Les dons de Dieu grandissent quand on les fait fructifier, et se perdent quand on les enterre. Saint Augustin le dit à sa manière : « Dieu nous a créés sans nous, il n’a pas voulu nous sauver sans nous » (Catéchisme, n° 1847).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P63.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "19:38",
+   "texte": "La foule reprend le psaume : “Béni soit celui qui vient au nom du Seigneur !” (Psaumes 118:26). Luc y ajoute un mot, “le roi” : celui qui entre à Jérusalem est le Messie attendu, et il y entre pour sa Passion. L’Église reprend cette acclamation dans le Sanctus de chaque messe, « pour ouvrir le mémorial de la Pâque du Seigneur » (Catéchisme, n° 559).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "19:41",
+   "texte": "Jésus pleure sur la ville qui va le rejeter. Le Fils de Dieu a pris un cœur humain capable de larmes : selon le concile Vatican II, il « a aimé avec un cœur d’homme » (Gaudium et spes, n° 22). Ses larmes disent la douleur de Dieu devant ceux qui refusent la paix qu’il apporte : “Ah, si toi aussi tu avais reconnu, en ce jour, ce qui donne la paix !” (Luc 19:42).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "19:46",
+   "texte": "Jésus cite deux prophètes. Isaïe annonçait que le Temple serait “une maison de prière pour tous les peuples” (Isaïe 56:7), et Jérémie reprochait déjà d’en faire “une caverne de brigands” (Jérémie 7:11). En chassant les marchands, Jésus rend au Temple sa raison d’être. Le Catéchisme y voit le zèle de Jésus pour la maison de son Père, lieu privilégié de la rencontre avec Dieu (n° 584).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1K.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "20:17",
+   "texte": "Jésus s’applique le psaume 118 : “La pierre qu’ont rejetée les bâtisseurs est devenue la pierre d’angle” (Psaumes 118:22). Rejeté par les chefs de son peuple, il devient la pierre qui tient tout l’édifice. Le Catéchisme rattache à cette image l’Église, bâtie sur le Christ : « Le Seigneur lui-même s’est comparé à la pierre rejetée par les bâtisseurs et devenue pierre angulaire » (n° 756).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "20:25",
+   "texte": "Le denier porte “l’image et l’inscription” de César (Luc 20:24) : il lui revient. L’homme, lui, porte l’image de Dieu, qui l’a créé “à son image” (Genèse 1:27). Tertullien en tirait la conclusion : rendre à César l’image de César qui est sur la pièce, et à Dieu l’image de Dieu qui est en l’homme (De l’idolâtrie, 15). L’État reçoit ce qui lui est dû ; l’homme lui-même appartient à Dieu.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/0302.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "20:36",
+   "texte": "La question des sadducéens supposait une résurrection qui prolongerait la vie d’ici-bas, mariage compris. Jésus annonce une vie d’un autre ordre : les ressuscités ne meurent plus, et ils sont “fils de Dieu, puisqu’ils sont fils de la résurrection”. Ressusciter, c’est entrer pleinement dans la vie de fils que le baptême commence déjà. Jean le dit : “dès maintenant nous sommes enfants de Dieu, et ce que nous serons n’a pas encore été manifesté” (1 Jean 3:2).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "20:44",
+   "texte": "Dans le psaume, David appelle le Messie “mon Seigneur” (Psaumes 110:1). Un père n’appelle pas ainsi son fils : le Messie est donc plus que le fils de David. Le Catéchisme voit dans cette discussion une façon voilée dont Jésus s’attribue le titre de Seigneur (n° 447). Fils de David par sa naissance, il est Seigneur de David parce qu’il est le Fils de Dieu.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "21:4",
+   "texte": "La veuve a donné, sur son indigence, “tout ce qu’elle avait pour vivre” : en grec *bios*, « la vie », ce qui la faisait vivre. Les riches donnaient de leur superflu ; elle se remet tout entière à Dieu, et Jésus mesure son don à cette confiance. Le Catéchisme rappelle qu’il la donne en exemple à ses disciples peu avant sa Passion (n° 2544). Quelques jours plus tard, lui-même donnera tout, jusqu’à sa vie.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/979.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8R.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "21:13",
+   "texte": "“Témoignage” traduit le grec *martyrion*, de la famille de *martys*, « témoin », d’où vient le mot « martyr ». Les persécutions deviennent l’occasion de dire le Christ devant ceux qui jugent, et Jésus promet de donner lui-même les mots (Luc 21:15). Le Catéchisme appelle le martyre « le suprême témoignage rendu à la vérité de la foi » (n° 2473) : le témoin va jusqu’à donner sa vie.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8E.HTM",
+    "https://biblehub.com/greek/3142.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "21:19",
+   "texte": "“Persévérance” traduit le grec *hypomonē*, littéralement « demeurer sous » : l’endurance de celui qui tient bon sous le poids de l’épreuve. Jésus vient de promettre : “pas un cheveu de votre tête ne se perdra” (Luc 21:18), et la persévérance s’appuie sur cette promesse. Luc emploie le même mot pour la bonne terre, ceux qui “portent du fruit par la persévérance” (Luc 8:15).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/5281.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "21:24",
+   "texte": "Jésus annonce la ruine de Jérusalem, puis un temps qui a une fin : “jusqu’à ce que soient accomplis les temps des nations”. Paul parle du même mystère : “l’endurcissement d’une partie d’Israël durera jusqu’à ce que soit entrée la plénitude des nations” (Romains 11:25). Le Catéchisme rapproche les deux textes : le retour glorieux du Christ est lié à l’entrée des nations dans le salut et à la reconnaissance du Messie par tout Israël (n° 674).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "21:28",
+   "texte": "“Rédemption” traduit le grec *apolytrōsis*, de *lytron*, la rançon : une libération obtenue par le paiement d’une rançon. Le Christ l’a payée par sa mort, et son retour l’achèvera. Paul attend de même “la rédemption de notre corps” (Romains 8:23). Pour les disciples, les signes de la fin annoncent donc la délivrance, et Jésus leur dit : “redressez-vous et relevez la tête”.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/629.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "21:33",
+   "texte": "Isaïe disait : “la parole de notre Dieu demeure pour toujours” (Isaïe 40:8). Jésus le dit de ses propres paroles, “mes paroles”, et leur donne ainsi l’autorité que l’Écriture réservait à la parole de Dieu. Elles demeureront quand le ciel et la terre auront passé : ce qu’il promet tient pour toutes les générations.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "21:36",
+   "texte": "Jésus finit son discours sur la fin des temps par un double appel : veiller et prier. Le Catéchisme cite ce passage et les unit : « c’est en veillant dans la prière que l’on n’entre pas en tentation » (n° 2612). Celui qui prie garde son cœur éveillé pour le jour où il se tiendra “debout devant le Fils de l’homme”, c’est-à-dire devant son juge.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P8Y.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:15",
+   "texte": "Le grec redouble le mot : « d’un désir j’ai désiré », pour dire l’intensité. Jésus désire cette Pâque où il va se donner. Le Catéchisme voit dans ce désir le ressort de toute sa vie : il voulait accomplir le dessein d’amour du Père, et « sa passion rédemptrice est la raison d’être de son Incarnation » (n° 607). Il va au-devant de sa mort par amour.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "https://biblehub.com/text/luke/22-15.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:19",
+   "texte": "“En mémoire de moi” : Jésus parle d’un mémorial au sens biblique. Dans la Bible, le mémorial proclame les merveilles de Dieu, et dans la célébration ces événements deviennent d’une certaine façon présents et actuels (Catéchisme, n° 1363). L’Eucharistie rend ainsi présent le sacrifice de la croix, le corps “donné pour vous” : elle en est le mémorial et elle en applique le fruit (n° 1366).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:20",
+   "texte": "Au Sinaï, Moïse avait scellé l’Alliance avec le sang des sacrifices : “Voici le sang de l’Alliance” (Exode 24:8). Jésus scelle de son propre sang, “versé pour vous”, l’Alliance nouvelle que Jérémie annonçait (Jérémie 31:31). Le Catéchisme cite ces paroles pour enseigner que, dans l’Eucharistie, le Christ donne le sang même qu’il a versé sur la croix pour le pardon des péchés (n° 1365).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3W.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:26",
+   "texte": "Les Apôtres se disputent pour savoir qui est le plus grand (Luc 22:24). Jésus renverse l’ordre du monde, et se donne en exemple : “moi, je suis au milieu de vous comme celui qui sert” (Luc 22:27). Toute autorité dans l’Église vient de là. Le Catéchisme rappelle que le ministère dans l’Église a « son caractère de service » et que ses ministres sont vraiment « esclaves du Christ » (n° 876).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:29",
+   "texte": "“Je dispose” traduit le grec *diatithemai*, d’où vient *diathēkē*, l’“Alliance” que Jésus vient de sceller dans son sang (Luc 22:20). Ce verbe dit qu’on attribue un bien par contrat ou par testament : la veille de sa mort, Jésus remet le royaume aux Douze comme le Père le lui a remis, et ils siégeront “pour juger les douze tribus d’Israël” (Luc 22:30). Le Catéchisme cite ces versets : les Apôtres « restent pour toujours associés au Royaume du Christ car celui-ci dirige par eux l’Église » (n° 551).",
+   "origine": "nouvelle",
+   "sources": [
+    "https://biblehub.com/greek/1303.htm (diatithemai : « dispose (by assignment, compact, or bequest) », « to make a covenant », « to make a testament »)",
+    "https://biblehub.com/greek/1242.htm (diathēkē, « From diatithemai » ; Luc 22:20)",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (Catéchisme, n° 551)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:32",
+   "texte": "Jésus prie pour la foi de Pierre, qui va le renier, et lui confie une mission pour après sa chute : “affermis tes frères”. L’Église y lit la charge propre au successeur de Pierre. Le pape est « chargé de confirmer ses frères dans la foi », et c’est à ce titre qu’il jouit de l’infaillibilité quand il proclame de façon définitive une doctrine de foi ou de mœurs (Catéchisme, n° 891).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:40",
+   "texte": "Jésus demande aux siens de prier pour “ne pas entrer en tentation”, avec les mots du Notre Père qu’il leur a appris : “Et ne nous laisse pas entrer en tentation” (Luc 11:4). Être tenté n’est pas encore pécher ; entrer dans la tentation, c’est y consentir. Le Catéchisme explique que le grec veut dire « ne permets pas d’entrer dans » (n° 2846). Jésus lui-même affronte son épreuve en priant.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA6.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:42",
+   "texte": "“Que ce ne soit pas ma volonté qui se fasse, mais la tienne” : Jésus parle de sa volonté d’homme. Il éprouve l’horreur que la mort représente pour sa nature humaine (Catéchisme, n° 612), et cette volonté s’en remet à celle du Père. Le concile de Constantinople III, en 681, a défini que le Christ a deux volontés, divine et humaine, qui ne s’opposent pas : la volonté humaine suit la volonté divine, « en étant subordonnée à cette volonté toute-puissante » (n° 475).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:44",
+   "texte": "“Saisi d’angoisse” traduit le grec *agōnia*, le combat. Jésus souffre dans son corps comme dans son âme. Saint Irénée de Lyon s’appuie sur cette sueur de sang pour montrer que le Christ a pris une vraie chair, tirée de la terre : s’il n’avait eu qu’une apparence de corps, il n’aurait ni pleuré sur Lazare, ni sué des gouttes de sang (Contre les hérésies, III, 22, 2).",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103322.htm",
+    "https://biblehub.com/greek/74.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:62",
+   "texte": "Luc vient d’écrire : “Le Seigneur, se retournant, posa son regard sur Pierre” (Luc 22:61). Ce regard fait naître les larmes. Le Catéchisme voit dans la conversion de Pierre le modèle de la « seconde conversion », celle du baptisé qui a péché : le regard de miséricorde de Jésus provoque les larmes du repentir (n° 1429). Il cite saint Ambroise : l’Église a « l’eau et les larmes », l’eau du baptême et les larmes de la pénitence.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P44.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "22:70",
+   "texte": "À la question du Sanhédrin, le tribunal suprême des Juifs, Jésus répond : “je le suis”. Le Catéchisme cite cette réponse pour montrer que Jésus s’est présenté lui-même comme le Fils de Dieu (n° 443). Ses juges l’ont bien compris : “Nous l’avons entendu nous-mêmes de sa bouche” (Luc 22:71), et c’est pour cette parole qu’ils le condamnent. L’Église le confesse dans le Credo : « vrai Dieu, né du vrai Dieu ».",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "https://lavaur.catholique.fr/wp-content/uploads/sites/3/2024/05/Ordinaire-messe_messe-apprendre-a-prier-com.pdf",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:23",
+   "texte": "Les cris de la foule l’emportent. Le Catéchisme refuse pourtant d’en faire la faute de tout un peuple : « on ne peut en attribuer la responsabilité à l’ensemble des Juifs de Jérusalem », et encore moins aux Juifs d’autres lieux et d’autres temps (n° 597). Pierre lui-même dira aux habitants de Jérusalem : “vous avez agi par ignorance, vos chefs comme vous” (Actes 3:17).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:26",
+   "texte": "Simon porte la croix “derrière Jésus”. Luc reprend ainsi les mots du disciple : Jésus avait dit “qu’il prenne sa croix chaque jour et qu’il me suive” (Luc 9:23). Un homme qui revenait des champs, contraint par les soldats, devient l’image de tout disciple qui porte sa part de la croix. Paul le dira de lui-même : “ce qui manque aux détresses du Christ, je le complète en ma chair pour son corps, qui est l’Église” (Colossiens 1:24).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:28",
+   "texte": "Jésus détourne les femmes de la pitié qu’elles ont pour lui vers leur propre sort : “si l’on traite ainsi le bois vert, qu’en sera-t-il du bois sec ?” (Luc 23:31). Pleurer sur la Passion conduit à pleurer sur le péché qui la cause. Le Catéchisme le dit : « les pécheurs eux-mêmes furent les auteurs et comme les instruments de toutes les peines » du Christ (n° 598).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:34",
+   "texte": "Jésus avait demandé : “priez pour ceux qui vous maltraitent” (Luc 6:28). Sur la croix, il le fait le premier et prie pour ceux qui le crucifient. Le Catéchisme voit dans ce pardon le sommet de la prière chrétienne : « La prière chrétienne va jusqu’au pardon des ennemis » (n° 2844).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:42",
+   "texte": "Le malfaiteur voit un homme crucifié, et il lui parle de son royaume. L’inscription au-dessus de la croix disait par moquerie : “Celui-ci est le roi des Juifs” (Luc 23:38) ; lui le croit vraiment. L’Église lit ce passage à la solennité du Christ, Roi de l’univers, l’année C, et le Catéchisme le dit : « le vrai sens de sa royauté n’est manifesté que du haut de la Croix » (n° 440).",
+   "origine": "relue",
+   "sources": [
+    "https://www.aelf.org/2025-11-23/romain/messe",
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:43",
+   "texte": "Le malfaiteur demandait un souvenir pour plus tard ; Jésus lui promet le paradis “aujourd’hui”, le jour même. Le Catéchisme cite ce verset pour enseigner que l’âme reçoit sa rétribution dès la mort : « Chaque homme reçoit dans son âme immortelle sa rétribution éternelle dès sa mort » (n° 1021-1022). Le paradis promis est d’être “avec moi”, auprès du Christ.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2G.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:45",
+   "texte": "Le voile du sanctuaire fermait le lieu très saint, où le grand prêtre seul entrait “une seule fois par an” (Hébreux 9:7). Il se déchire quand Jésus meurt. La lettre aux Hébreux donne le sens de la scène : le Christ a ouvert “ce chemin nouveau et vivant qu’il a inauguré pour nous à travers le voile, c’est-à-dire par sa chair” (Hébreux 10:20). Par sa mort, l’accès à Dieu est ouvert à tous.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:46",
+   "texte": "Jésus meurt en priant le psaume 31 : “En tes mains je remets mon esprit” (Psaumes 31:6). Il y ajoute un mot, “Père” : il remet sa vie au Père avec la confiance du Fils. Étienne, en mourant, priera de la même façon, mais il s’adressera à Jésus : “Seigneur Jésus, reçois mon esprit” (Actes 7:59). Le chrétien remet son âme au Christ comme le Christ l’a remise au Père.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "23:53",
+   "texte": "Le corps de Jésus est déposé dans un tombeau : sa mort est réelle. Le Catéchisme précise que ce corps n’a pourtant pas connu la corruption, parce que la personne divine du Fils restait unie à lui : « la vertu divine a préservé le corps du Christ de la corruption » (n° 627, citant saint Thomas d’Aquin). Pierre y voit l’accomplissement du psaume : “sa chair n’a pas vu la corruption” (Actes 2:31).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1M.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:1",
+   "texte": "“Le premier jour de la semaine”, au lendemain du sabbat, les femmes trouvent le tombeau vide. Ce jour est celui de la Résurrection, et les chrétiens en ont fait leur jour de fête. Le Catéchisme le dit du dimanche : « Il est devenu pour les chrétiens le premier de tous les jours, la première de toutes les fêtes, le jour du Seigneur » (n° 2174).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7J.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:6",
+   "texte": "Le grec dit *ēgerthē*, « il a été relevé », au passif : c’est Dieu qui a ressuscité Jésus, comme Pierre le proclamera, “Dieu l’a ressuscité” (Actes 2:24). Les anges rappellent aux femmes que Jésus l’avait annoncé : il fallait que, “le troisième jour, il ressuscite” (Luc 24:7). La Résurrection accomplit sa parole, et les femmes “se souvinrent de ses paroles” (Luc 24:8).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/text/luke/24-6.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:9",
+   "texte": "Les femmes sont les premières à porter la nouvelle. Le Catéchisme le dit : « les femmes furent les premières messagères de la Résurrection du Christ pour les apôtres eux-mêmes » (n° 641). Les Apôtres prennent d’abord leurs paroles pour “du radotage” (Luc 24:11). La foi en la Résurrection leur est venue malgré leurs doutes, par les témoins et par les rencontres du Ressuscité.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:26",
+   "texte": "Les deux disciples voyaient dans la croix la fin de leur espérance : “Nous espérions, nous, que c’était lui qui allait racheter Israël” (Luc 24:21). Jésus leur répond avec le grec *edei*, « il fallait », le mot du dessein de Dieu qu’il employait pour annoncer sa Passion (Luc 9:22). Sa mort, enseigne le Catéchisme, « n’a pas été le fruit du hasard » : elle « appartient au mystère du dessein de Dieu » (n° 599). La croix était son chemin vers la gloire.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1163.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:27",
+   "texte": "Jésus ressuscité lit toute l’Écriture à partir de lui-même : la Loi de Moïse, les Prophètes et les Psaumes parlent de lui (Luc 24:44). C’est ainsi que l’Église lit l’Ancien Testament, à la lumière de Pâques. Le Catéchisme cite l’adage de saint Augustin : « Le Nouveau se cache dans l’Ancien et dans le Nouveau l’Ancien se dévoile » (n° 129).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:30",
+   "texte": "Jésus fait les gestes de la Cène : il prend le pain, le bénit, le rompt et le donne (Luc 22:19). Le Catéchisme retrouve dans ce repas la forme de la messe : « chemin faisant, il leur expliquait les Écritures », puis il rompt le pain à table (n° 1347). La liturgie de la Parole et la liturgie eucharistique sont « deux grands moments qui forment une unité foncière » (n° 1346).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3V.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:34",
+   "texte": "Avant même le récit des deux disciples, les Onze proclament que le Seigneur “est apparu à Simon”. Paul place la même apparition en tête des témoins : “il est apparu à Céphas, puis aux Douze” (1 Corinthiens 15:5). Le Catéchisme relève que Pierre voit le Ressuscité avant les autres, et que son témoignage fonde la foi de la communauté (n° 641). Jésus lui avait confié d’affermir ses frères (Luc 22:32).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:35",
+   "texte": "“La fraction du pain” est un des noms de l’Eucharistie. Le Catéchisme explique que ce rite du repas juif, Jésus l’accomplissait en maître de table quand il bénissait et distribuait le pain, et il renvoie au récit d’Emmaüs (n° 1329). Les premiers chrétiens étaient assidus “à la fraction du pain et aux prières” (Actes 2:42). Le Ressuscité se laisse reconnaître là où ce pain est rompu.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:36",
+   "texte": "Le premier mot du Ressuscité à ceux qui l’avaient abandonné est un don de paix. Cette paix vient de sa croix : Paul dit du Christ que “c’est lui qui est notre paix”, lui qui a abattu le mur de la haine “dans sa chair” (Éphésiens 2:14). Jésus l’avait promis : “Je vous laisse la paix, je vous donne ma paix” (Jean 14:27).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:39",
+   "texte": "Le Ressuscité montre ses mains et ses pieds, puis il mange devant ses disciples (Luc 24:43). Son corps est le même que celui qui a été crucifié, mais glorieux (Catéchisme, n° 645). Saint Ignace d’Antioche rapporte cette rencontre contre ceux qui niaient la chair du Christ : le Seigneur invite les siens à le toucher et à voir qu’il n’est pas un esprit sans corps, et ils le touchent et croient (Lettre aux Smyrniotes, 3).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM",
+    "https://www.newadvent.org/fathers/0109.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:45",
+   "texte": "“Ouvrit” traduit le grec *dianoigō*, « ouvrir entièrement ». Luc l’emploie trois fois dans ce chapitre : les yeux des disciples s’ouvrent (Luc 24:31), Jésus leur ouvre les Écritures (Luc 24:32), puis il ouvre leur intelligence. Le Catéchisme cite ce verset : sans le Christ, qui par l’Esprit Saint nous « ouvre l’esprit à l’intelligence des Écritures », elles resteraient « lettre morte » (n° 108).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1272.htm",
+    "https://www.vatican.va/archive/FRA0013/__PQ.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:47",
+   "texte": "Le pardon des péchés est confié à l’annonce des Apôtres, “à toutes les nations”. Le Catéchisme cite ce verset quand il traite du pardon des péchés : le Ressuscité a envoyé les siens « annoncer à toutes les nations le repentir en son nom en vue de la rémission des péchés » (n° 981). L’annonce commence “par Jérusalem”, la ville même qui l’a rejeté.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P29.HTM",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:49",
+   "texte": "“Revêtus” traduit le grec *endyō*, « mettre un vêtement » : la force de l’Esprit Saint enveloppera les Apôtres comme un habit. Luc emploie le même verbe quand le père fait mettre à son fils le plus beau vêtement (Luc 15:22), et Paul pour le baptême : “vous avez revêtu le Christ” (Galates 3:27). Cette puissance est l’Esprit que le Père a promis : “vous allez recevoir une force, celle de l’Esprit Saint” (Actes 1:8).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/1746.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:51",
+   "texte": "Jésus quitte les siens en les bénissant, les mains levées (Luc 24:50), comme le grand prêtre qui “levait les mains sur toute l’assemblée des fils d’Israël” pour donner la bénédiction (Siracide 50:20). L’Évangile de Luc s’ouvrait sur le prêtre Zacharie, sorti muet du sanctuaire (Luc 1:22) ; il se ferme sur le Christ prêtre qui bénit. Au ciel, il est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  },
+  {
+   "livre": "luc",
+   "ref": "24:52",
+   "texte": "Le grec *proskyneō* veut dire « se prosterner, adorer ». Jésus avait répondu au tentateur avec le même verbe : “C’est le Seigneur, ton Dieu, que tu adoreras” (Luc 4:8). Les disciples rendent maintenant à Jésus l’adoration qui n’est due qu’à Dieu : ils reconnaissent en lui le Seigneur. Ils repartent dans la joie, et ils sont “sans cesse dans le Temple à bénir Dieu” (Luc 24:53).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/greek/4352.htm",
+    "contenu/bible.json et contenu/bible-seraphin.json (versets cités)"
+   ]
+  }
+ ],
+ "supprimees": [
+  {
+   "livre": "luc",
+   "ref": "22:38",
+   "raison": "Le verset rapporte un malentendu des disciples sans point de foi qui lui soit propre ; l’ancienne note parlait surtout d’une lecture médiévale (Unam sanctam) qui n’éclaire pas le verset. L’idée de l’Écriture accomplie dans la Passion est mieux portée par les versets de l’agonie et de la croix."
+  },
+  {
+   "livre": "luc",
+   "ref": "24:32",
+   "raison": "L’idée de l’Écriture ouverte et comprise grâce au Christ est portée, dans le même chapitre, par les notes de 24:27 (toute l’Écriture parle du Christ) et de 24:45 (le Christ ouvre l’intelligence, avec le même verbe que ce verset) ; une troisième note voisine redirait la même chose."
+  }
+ ],
+ "journal": "Dernier passage de l’unité 35 (Luc 12 à 24), à partir de relu-35.json (décisions « action »/« apres » reprises ; aucune note de l’unité ne figure dans fixes.json). 1) Humaniser : la skill humaniser a été appliquée en mode intégré, note par note, aux 95 notes gardées et aux 2 notes nouvelles, sans perte ni ajout de fait, de citation ou de référence. Retouches de forme : 12:10 (deux dernières phrases fondues), 12:15 (le mot français traduit, “Avidité”, est nommé devant *pleonexia* ; fin allégée), 15:7 (la chute « la conversion commence par Dieu qui va au-devant du pécheur » redisait la fin de 15:20 ; la note finit sur la joie du berger, “tout joyeux”, Luc 15:5), 15:18 (le “ciel” cité entre guillemets du verset ; dernière phrase raccourcie), 16:13 (phrase sur *mamōnas* démêlée), 16:18 (ramenée de 91 à 85 mots environ, mêmes citations), 22:42 (« pour sa nature humaine », mot du n° 612 vérifié sur vatican.va), 24:9 (« souligne » remplacé), 24:26 (“il fallait” n’est pas mot pour mot dans le verset, qui dit “Ne fallait-il pas” : le mot est donné comme glose du grec *edei*, « il fallait »). Translittérations grecques harmonisées au macron, comme dans le reste des notes (*apaiteō*, *baptizō*, *agōnizesthe*, *tapeinoō*, *anankazō*, *sōzō*, *hilasthēti*, *brephē*, *hypomonē*, *apolytrōsis*, *agōnia*, *ēgerthē*, *dianoigō*, *endyō*, *proskyneō*). Les autres notes, déjà nettes, sont gardées telles quelles. Contrôles de faits ponctuels sur vatican.va pour les notes réécrites par le relecteur : n° 475, 551, 559, 599, 612, 1439, 2536, 2544, 440, tous conformes. 2) Notes ajoutées ou rétablies par le relecteur : aucune (relu-35 a les mêmes 97 références et les mêmes actions que ecrit-35 ; 24:26 était déjà un ajout de l’écrivain, recentré par le relecteur, et ses citations du n° 599 ont été revérifiées). Les deux suppressions (22:38, 24:32) gardent leur raison telle quelle. 3) Versets sans note : Luc 12 à 24 parcouru verset par verset (Luc 1 à 11 appartient à l’unité 34). Deux notes nouvelles : Luc 17:33 (le don de soi : *zōogoneō*, femme de Lot, Gaudium et spes n° 24 qui renvoie à ce verset en note 43 ; la parole « qui perd sa vie la garde » n’a de note nulle part, ni Matthieu 10:39, 16:25, Marc 8:35, Luc 9:24, Jean 12:25) et Luc 22:29 (*diatithemai*/*diathēkē* : le Christ associe les Douze à son Royaume et dirige l’Église par eux, Catéchisme n° 551, cité par aucune autre note ; Matthieu 19:28 n’a pas de note). Candidats écartés parce qu’une autre note porte l’idée : 12:8-9 (Matthieu 10:32), 12:11-12 et 21:14-15 (Marc 13:11, Luc 21:13), 12:31 (Matthieu 6:33), 12:34 (Matthieu 6:21), 12:59 (purgatoire : 2 Maccabées 12:45, Matthieu 12:32, 1 Corinthiens 3:15), 13:16 (Luc 6:5, 11:20), 13:18-21 (Matthieu 13:31, 13:33), 13:29 (Matthieu 8:11), 14:27 (Luc 9:23), 16:26 (Hébreux 9:27), 17:3-4 (Matthieu 18:15, 18:22), 18:17 (18:16), 18:27 (Marc 10:27), 20:37-38 (Exode 3:6, Marc 12:27, 2 Maccabées 12:44), 21:27 (Marc 13:26), 22:16-18 (Marc 14:25, Matthieu 26:29), 22:22 (Actes 2:23), 22:37 (Isaïe 53:12, qui cite ce verset), 22:43 (Hébreux 5:7 ; l’agonie a déjà trois notes, 22:40, 22:42, 22:44), 22:69 (Marc 14:62, 16:19), 23:47 (Marc 15:39), 24:5 (Apocalypse 1:18 porte « le Vivant » ; tombeau vide : Matthieu 28:6, Jean 20:8), 24:12 (Jean 20:8), 24:44 (24:27), 24:48 (Actes 1:8, 24:34). D’autres (12:1, 12:42, 13:32-33, 15:24, 16:10, 16:16-17, 19:5, 19:40, 22:53, 23:41) n’ont pas paru porter un point de foi assez fort et propre. Contrôle par script (outils/controle.py) sur tout le fichier : aucune alerte de référence, de typographie ou de longueur ; restent 7 alertes « citation sans référence » vérifiées à la main, toutes justes (la référence suit une seconde citation du même passage : 12:37 → Luc 17:7, 13:24 → Philippiens 2:12, 14:11 → Philippiens 2:8, 14:26 → Genèse 29:30, 22:29 → Luc 22:20, 24:36 → Éphésiens 2:14, 24:51 → Siracide 50:20)."
+}
