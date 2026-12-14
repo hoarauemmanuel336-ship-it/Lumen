@@ -1,0 +1,832 @@
+{
+ "unite": 45,
+ "notes": [
+  {
+   "livre": "ephesiens",
+   "ref": "4:3",
+   "texte": "L’unité dont parle Paul est “l’unité que donne l’Esprit” : les croyants la reçoivent, et leur part est de la “garder”. Le Catéchisme appelle l’Esprit Saint l’« âme » de l’Église et « le principe de l’Unité de l’Église » (n° 813). Cette unité se garde par “le lien de la paix”, en grec *syndesmos*, le mot que Paul emploie aussi pour les “ligaments” (Colossiens 2:19) : la paix entre frères tient l’Église ensemble comme les ligaments tiennent les membres.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://biblehub.com/interlinear/colossians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 813)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:5",
+   "texte": "Le grec dit *heis Kyrios*, *mia pistis*, *hen baptisma* : le même mot « un » revient trois fois, au masculin, au féminin et au neutre. Le Catéchisme s’appuie sur ce passage pour dire que l’Église est une : elle a un seul Seigneur, confesse une seule foi et naît d’un seul baptême (n° 866). Ce baptême ne se refait jamais, et le Credo le professe : « Je reconnais un seul baptême pour le pardon des péchés ».",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 866)",
+    "https://www.vatican.va/archive/FRA0013/__P3I.HTM (CEC 1272)",
+    "https://www.vatican.va/archive/FRA0013/__P14.HTM (Credo de Nicée-Constantinople)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:6",
+   "texte": "Paul dit du Père, en trois prépositions grecques, comment il est présent : *epi*, “au-dessus de tous”, *dia*, “à travers tous”, et *en*, “en tous”. Saint Irénée de Lyon, au IIe siècle, y reconnaît la Trinité : le Père est au-dessus de tout, le Verbe passe à travers toutes choses, et l’Esprit est en nous tous, l’eau vive que le Seigneur donne aux croyants (Contre les hérésies, V, 18, 2). Le Dieu unique reste au-dessus de sa création et la rejoint par son Verbe et son Esprit.",
+   "origine": "nouvelle",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103518.htm (Irénée, Contre les hérésies, V, 18, 2)",
+    "https://biblehub.com/interlinear/ephesians/4-6.htm (epi, dia, en pantōn/pasin)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:7",
+   "texte": "“À chacun de nous” : aucun baptisé n’est laissé sans don. Paul cite aussitôt le Psaume, “il a fait des dons aux hommes” (Éphésiens 4:8), et il y voit le Christ monté au ciel qui partage ses dons. Chacun reçoit le sien pour les autres, car le corps grandit “selon l’activité propre à chaque membre” (Éphésiens 4:16). L’Église appelle « charismes » ces grâces particulières, qui « ont pour but le bien commun de l’Église » (Catéchisme, n° 2003).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 2003)",
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (CEC 791, 798-799)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:9",
+   "texte": "Les “profondeurs de la terre” traduisent le grec *katōtera merē tēs gēs*, « les régions inférieures de la terre ». Le Catéchisme y lit le séjour des morts : « Jésus est descendu dans les régions inférieures de la terre », et « celui qui est descendu est le même que celui qui est aussi monté » (n° 631). Le Christ y est allé en Sauveur, pour délivrer les justes qui l’avaient précédé (n° 633), avant de monter “au-dessus de tous les cieux” (Éphésiens 4:10).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1N.HTM (CEC 631)",
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (CEC 632-634)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:11",
+   "texte": "Le verbe est “a donné” : apôtres, prophètes, évangélistes, pasteurs et enseignants sont les dons que le Christ monté au ciel fait à son Église (Éphésiens 4:8). Le mot “pasteurs”, en grec *poimenas*, veut dire « bergers ». Le Catéchisme le résume : « Le Christ est lui-même la source du ministère dans l’Église » (n° 874). Ces ministres sont donnés “afin de former les saints pour l’œuvre du ministère” (Éphésiens 4:12) : leur charge sert le peuple entier, pour que chaque baptisé prenne sa part à l’édification du corps.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 874)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:13",
+   "texte": "Le mot “stature”, en grec *hēlikia*, est celui de la croissance d’un enfant : Luc l’emploie pour Jésus qui “grandissait en sagesse, en taille et en grâce” (Luc 2:52). Paul voit l’Église comme un corps qui grandit jusqu’à sa pleine mesure, celle du Christ, et il y va “tous ensemble”, par “l’unité dans la foi”. Le Catéchisme reprend ces mots : la sainteté des fidèles bâtit l’Église jusqu’à ce que soit constitué « l’homme parfait dans la force de l’âge, qui réalise la plénitude du Christ » (n° 2045).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://biblehub.com/interlinear/luke/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P70.HTM (CEC 2045, qui imprime par erreur « Ep 4, 18 »)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:14",
+   "texte": "“Ballottés” traduit le grec *klydōnizomenoi*, « secoués par les vagues ». Le cardinal Joseph Ratzinger a commenté ce verset le 18 avril 2005, avant le conclave qui l’élut pape : la petite barque de la pensée de beaucoup de chrétiens, disait-il, a souvent été secouée par ces vagues, et l’on bâtit une dictature du relativisme. Il en tirait ce qu’est une foi adulte : une foi qui ne suit pas les modes, profondément enracinée dans l’amitié avec le Christ.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://www.vatican.va/gpII/documents/homily-pro-eligendo-pontifice_20050418_en.html",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:15",
+   "texte": "Le grec *alētheuontes* veut dire « disant la vérité » : Paul la lie à l’amour, et c’est ensemble qu’ils font grandir le corps vers sa tête, le Christ. Benoît XVI voit dans ce verset la direction donnée par saint Paul, *veritas in caritate*, « la vérité dans la charité », et il demande de la suivre aussi dans le sens inverse, *caritas in veritate*, « la charité dans la vérité » (Caritas in veritate, 2009, n° 2).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://www.vatican.va/content/benedict-xvi/fr/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html (n° 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:22",
+   "texte": "Se dépouiller, revêtir (Éphésiens 4:24) : ces mots de vêtement, Paul les emploie aussi pour le baptême, “Vous tous en effet qui avez été baptisés dans le Christ, vous avez revêtu le Christ” (Galates 3:27). Le vêtement blanc remis au nouveau baptisé le signifie encore (Catéchisme, n° 1243). Paul écrit pourtant ici à des baptisés : ce que le sacrement a fait une fois, la vie doit l’achever, en renonçant chaque jour aux “convoitises trompeuses” du vieil homme.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM (CEC 1243)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:25",
+   "texte": "Paul fonde le refus du mensonge sur un fait : “nous sommes membres les uns des autres”. Le grec *melē* désigne les membres d’un corps, et ce corps est celui du Christ (Éphésiens 4:16). Quand un membre trompe un autre membre, c’est le corps qui se trompe lui-même. Le Catéchisme dit du mensonge qu’il « sape la confiance entre les hommes et déchire le tissu des relations sociales » (n° 2486).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8F.HTM (CEC 2486)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:26",
+   "texte": "Paul cite le Psaume 4:5 dans sa traduction grecque : *orgizesthe kai mē hamartanete*, « mettez-vous en colère et ne péchez pas ». La colère qui monte n’est pas encore une faute : les passions, enseigne le Catéchisme, « ne sont ni bonnes ni mauvaises » en elles-mêmes, et elles prennent une valeur morale quand la raison et la volonté s’en emparent (n° 1767). Le péché commence quand on la garde et qu’on la nourrit. D’où la limite que Paul fixe : la nuit ne doit pas la trouver encore là.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://biblehub.com/sep/psalms/4.htm (Psaume 4:5 dans la Septante)",
+    "https://www.vatican.va/archive/FRA0013/__P5Q.HTM (CEC 1767)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:28",
+   "texte": "Le voleur qui cesse de voler doit encore travailler de ses mains, et Paul en donne la raison : “pour avoir de quoi partager avec celui qui est dans le besoin”. Le verbe grec *metadidonai* veut dire « faire part », partager ce qu’on a. Le Catéchisme s’appuie sur ce verset pour dire que l’amour des pauvres est « même un des motifs du devoir de travailler » : on travaille aussi pour « pouvoir faire le bien en secourant les nécessiteux » (n° 2444).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2444)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:30",
+   "texte": "Le verbe grec *lypeite*, « attrister », se dit de quelqu’un : l’Esprit Saint est une personne divine, que le péché peut attrister. Paul reprend Isaïe, qui disait du peuple sauvé de la mer : “eux se révoltèrent et attristèrent son Esprit Saint” (Isaïe 63:10). Le contexte nomme ce qui l’attriste : la parole mauvaise, l’aigreur, la colère, l’injure (Éphésiens 4:29-31). Le baptisé, marqué de son “sceau”, vit avec cet hôte divin, qu’il peut accueillir ou attrister.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "4:32",
+   "texte": "Le verbe traduit par “pardonnez-vous”, en grec *charizomenoi*, est de la famille de *charis*, la grâce : pardonner, c’est faire grâce, donner sans contrepartie. Le Catéchisme cite ce verset quand il commente le Notre Père : le pardon que nous accordons est une « participation vitale » à la miséricorde de Dieu, et il vient du fond du cœur (n° 2842). Celui qui a été pardonné dans le Christ pardonne avec le pardon qu’il a reçu.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/4.htm",
+    "https://biblehub.com/greek/5483.htm",
+    "https://www.vatican.va/archive/FRA0013/__PA5.HTM (CEC 2842)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:2",
+   "texte": "“Un parfum qui plaît à Dieu” est la langue des sacrifices de l’Ancien Testament : l’holocauste y est “une odeur apaisante pour le Seigneur” (Lévitique 1:9), et la Bible grecque emploie là les mots mêmes de Paul, *osmē euōdias*. Paul les applique au Christ, qui “s’est livré lui-même pour nous”. Les sacrifices d’animaux annonçaient ce don. Le Catéchisme le dit : le sacrifice du Christ « est unique, il achève et dépasse tous les sacrifices » (n° 614).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/5.htm",
+    "https://biblehub.com/sep/leviticus/1.htm (Lévitique 1:9 dans la Septante)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 614)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:5",
+   "texte": "Paul appelle l’homme cupide “un idolâtre”. Le mot grec *pleonektēs* désigne celui qui veut toujours avoir plus. Celui qui vit pour posséder sert un autre maître, comme Jésus l’a dit : “Vous ne pouvez pas servir Dieu et l’Argent” (Matthieu 6:24). Le Catéchisme compte l’argent parmi les idoles : il y a idolâtrie « dès lors que l’homme honore et révère une créature à la place de Dieu » (n° 2113). Celui qui a choisi cette idole n’a pas “d’héritage dans le règne du Christ et de Dieu”.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P79.HTM (CEC 2113)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:8",
+   "texte": "Paul n’écrit pas « vous étiez dans les ténèbres », mais “vous étiez ténèbres”, et “maintenant […] vous êtes lumière”. Le changement touche l’être même du croyant, et il tient en trois mots : “dans le Seigneur”. Jésus a dit : “Je suis la lumière du monde” (Jean 8:12), puis à ses disciples : “Vous êtes la lumière du monde” (Matthieu 5:14). Le baptisé est lumière parce qu’il est uni au Christ, et sa conduite en porte le fruit, “tout ce qui est bon, juste et vrai” (Éphésiens 5:9).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM (CEC 1216)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:14",
+   "texte": "Paul cite un appel que ses lecteurs connaissent, “il est dit”, qui fait passer du sommeil et de la mort à la lumière du Christ. C’est ce que fait le baptême, que saint Justin appelle « illumination » parce que ceux qui reçoivent l’enseignement de la foi « ont l’esprit illuminé » (Catéchisme, n° 1216). Clément d’Alexandrie, Père de l’Église, reprend cet appel et nomme le Christ Soleil de la résurrection (Exhortation aux païens, 9) : le baptisé se lève à sa lumière comme au matin de Pâques.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3C.HTM (CEC 1216)",
+    "https://www.newadvent.org/fathers/020809.htm (Clément d’Alexandrie, Protreptique, 9)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:18",
+   "texte": "Paul oppose l’ivresse du vin à la plénitude de l’Esprit. À la Pentecôte, la foule prit les apôtres remplis de l’Esprit pour des hommes ivres : “Ils sont pleins de vin doux” (Actes 2:13). Saint Cyrille de Jérusalem fait répondre Pierre qu’ils étaient ivres en effet, mais d’une sobre ivresse, qui fait mourir le péché et donne la vie au cœur (Catéchèses, 17, 19). Saint Ambroise la chante dans une hymne : *sobriam ebrietatem Spiritus*. L’Esprit comble de joie sans ôter la maîtrise de soi.",
+   "origine": "relue",
+   "sources": [
+    "https://www.newadvent.org/fathers/310117.htm (Cyrille de Jérusalem, Catéchèse 17, 19)",
+    "https://www1.cpdl.org/wiki/index.php/Splendor_paternae_gloriae (hymne de saint Ambroise)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:19",
+   "texte": "Psaumes, hymnes, cantiques : Paul décrit la prière chantée des premières communautés, et le cœur y a sa part, “chantez le Seigneur et célébrez-le dans votre cœur”. Le Catéchisme cite ce verset quand il parle de la musique dans la liturgie, avec la parole tirée de saint Augustin : « Celui qui chante prie deux fois » (n° 1156). Il reprend le concile Vatican II, pour qui le chant sacré, uni aux paroles, fait partie de la liturgie solennelle (Sacrosanctum Concilium, n° 112).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P33.HTM (CEC 1156)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:20",
+   "texte": "Le verbe traduit par “rendez grâce” est, en grec, *eucharisteō* : il a donné son nom à l’Eucharistie, sacrement appelé ainsi « parce qu’il est action de grâces à Dieu » (Catéchisme, n° 1328). Paul en trace aussi le chemin : la louange monte “à Dieu le Père”, “au nom de notre Seigneur Jésus Christ”. Toute la liturgie suit cette route, et la plupart des oraisons de la messe s’adressent au Père et se concluent par Jésus Christ, son Fils.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P3T.HTM (CEC 1328)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:21",
+   "texte": "Ce verset ouvre tout le passage sur les époux et lui donne sa règle : “soumettez-vous les uns aux autres”. Saint Jean-Paul II en tire que, dans la relation mari-femme, la soumission « n’est pas unilatérale, mais bien réciproque » (Mulieris dignitatem, 1988, n° 24). La raison est “la crainte du Christ”, le respect dû au Seigneur que chacun sert. Le Catéchisme cite ce verset en parlant de la grâce du mariage : le Christ donne aux époux la force de vivre ainsi (n° 1642).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/content/john-paul-ii/fr/apost_letters/1988/documents/hf_jp-ii_apl_19880815_mulieris-dignitatem.html (n° 24)",
+    "https://www.vatican.va/archive/FRA0013/__P4Y.HTM (CEC 1642)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:25",
+   "texte": "La mesure donnée aux maris est la croix : le Christ “s’est livré lui-même” pour l’Église. Ce modèle est aussi une source. Le concile de Trente cite ce verset pour enseigner que le Christ a mérité par sa passion la grâce qui perfectionne l’amour naturel des époux, affermit leur union indissoluble et les sanctifie (session 24). Le mari reçoit ainsi de la croix la force qu’elle lui demande.",
+   "origine": "relue",
+   "sources": [
+    "https://history.hanover.edu/texts/trent/ct24.html (concile de Trente, session 24, doctrine du sacrement de mariage)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:26",
+   "texte": "Le “bain d’eau que la parole accompagne” est le baptême : l’eau versée, et les mots prononcés avec elle, « je te baptise au nom du Père, et du Fils, et du Saint-Esprit » (Catéchisme, n° 1240). Paul le place dans une histoire d’amour, où l’Époux lave son épouse pour la sanctifier. Le Catéchisme en tire que le baptême est « un mystère nuptial », « le bain de noces qui précède le repas de noces, l’Eucharistie » (n° 1617).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM (CEC 1240)",
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM (CEC 1617)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:27",
+   "texte": "Le Christ veut se présenter une Église “sans tache, ni ride”. Elle est déjà sainte, parce qu’il l’a sanctifiée, et ses membres pèchent pourtant encore : le Catéchisme dit qu’elle est parée sur terre « d’une sainteté véritable, bien qu’imparfaite » (n° 825), « à la fois sainte et appelée à se purifier » (n° 827). Saint Thomas d’Aquin voit dans l’Église sans tache le terme où conduit la passion du Christ, et il précise qu’elle sera telle au ciel (Somme théologique, III, q. 8, a. 3).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 825, 827)",
+    "https://www.newadvent.org/summa/4008.htm (III, q. 8, a. 3, ad 2)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:29",
+   "texte": "Le Christ fait pour l’Église ce que chacun fait pour sa chair : il la nourrit, il en prend soin, “parce que nous sommes les membres de son corps” (Éphésiens 5:30). Sa nourriture est d’abord l’Eucharistie. Le Catéchisme le dit : « Ceux qui reçoivent l’Eucharistie sont unis plus étroitement au Christ », et « par là même, le Christ les unit à tous les fidèles en un seul corps : l’Église » (n° 1396).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3X.HTM (CEC 1396)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:32",
+   "texte": "Le grec *mystērion*, « mystère », est rendu en latin par *sacramentum* : la Vulgate de saint Jérôme porte *sacramentum hoc magnum est*. Paul voit dans l’union de l’homme et de la femme, “une seule chair” (Éphésiens 5:31), l’image de l’union du Christ et de l’Église. L’Église en tire que le mariage entre baptisés est un sacrement : il devient, dit le Catéchisme, « signe efficace, sacrement de l’alliance du Christ et de l’Église » (n° 1617).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/5.htm",
+    "https://vulgate.org/nt/epistle/ephesians_5.htm (Vulgate de saint Jérôme)",
+    "https://www.vatican.va/archive/FRA0013/__P4V.HTM (CEC 1617)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:1",
+   "texte": "Paul donne une raison simple : “cela est juste”. Les enfants ont tout reçu de leurs parents, et leur obéissance répond à cette dette. Le Catéchisme appelle ce respect la piété filiale, faite de « reconnaissance à l’égard de ceux qui, par le don de la vie, leur amour et leur travail, ont mis leurs enfants au monde » (n° 2215). L’obéissance vaut tant que l’enfant vit sous le toit de ses parents ; le respect, lui, demeure toujours (n° 2217).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM (CEC 2215, 2217)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:4",
+   "texte": "Paul pose une limite à l’autorité des pères avant de la leur confier : “n’exaspérez pas vos enfants”. Il lui donne ensuite sa règle, “selon le Seigneur” : les parents transmettent une éducation qui vient de Dieu, ils n’en sont pas la source. Le Catéchisme cite ce verset et demande aux parents d’éduquer d’abord par l’exemple ; en reconnaissant devant leurs enfants leurs propres fautes, ils seront mieux à même de les guider et de les corriger (n° 2223).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7P.HTM (CEC 2223)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:5",
+   "texte": "Paul écrit à des esclaves et donne à leur travail un autre destinataire : ils servent “comme au Christ”, “comme pour le Seigneur et non pour des hommes” (Éphésiens 6:7). Le service le plus humble devient une offrande au Seigneur, qui rendra à chacun le bien qu’il aura fait, “esclave ou homme libre” (Éphésiens 6:8). Le Catéchisme le dit de tout travail humain : il « peut être un moyen de sanctification » (n° 2427).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P88.HTM (CEC 2427)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:9",
+   "texte": "“Leur Maître et le vôtre est dans les cieux” : Paul place les maîtres de la terre sous le même Seigneur que leurs esclaves. Ce Seigneur est “impartial” : le grec dit qu’il n’y a pas chez lui de *prosōpolēmpsia*, il ne regarde pas au rang des personnes. Tous les hommes, dit le Catéchisme, « ont même nature et même origine » et « jouissent donc d’une égale dignité » (n° 1934). L’Église condamne pour cette raison toute mise en esclavage d’êtres humains (n° 2414).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6J.HTM (CEC 1934)",
+    "https://www.vatican.va/archive/FRA0013/__P86.HTM (CEC 2414)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:11",
+   "texte": "“L’armure de Dieu” est celle que Dieu porte lui-même dans l’Écriture : Isaïe le montre qui “a revêtu la justice comme une cuirasse, mis sur sa tête le casque du salut” (Isaïe 59:17). Paul donne cette armure au croyant (Éphésiens 6:14-17), qui affronte le diable “dans le Seigneur et dans sa force souveraine” (Éphésiens 6:10). Le Catéchisme le rappelle : « Il n’y a pas de sainteté sans renoncement et sans combat spirituel » (n° 2015).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (CEC 2015)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:16",
+   "texte": "Le “bouclier”, en grec *thyreos*, est le grand bouclier en forme de porte qui couvre le soldat tout entier. La foi protège ainsi le croyant : elle éteint “les flèches enflammées du Mauvais”, ses tentations et les doutes qu’il sème, parce qu’elle s’appuie sur Dieu. Pierre donne le même conseil : “Résistez-lui, fermes dans la foi” (1 Pierre 5:9). Jean en voit l’issue : “la victoire qui a vaincu le monde, c’est notre foi” (1 Jean 5:4).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/6.htm",
+    "https://biblehub.com/greek/2375.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:17",
+   "texte": "De toute l’armure, le glaive est la seule arme qui frappe, et c’est “la parole de Dieu”, en grec *rhēma*, la parole dite. Jésus s’en est servi au désert : à chaque tentation, il répond par l’Écriture, “Il est écrit” (Matthieu 4:4). Le chrétien qui lit l’Écriture, la médite et la garde en mémoire a ce glaive en main au moment de l’épreuve.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/6.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:18",
+   "texte": "Prier “dans l’Esprit”, c’est laisser l’Esprit Saint prier en soi. Paul l’explique aux Romains : “nous ne savons pas ce que nous devons demander pour prier comme il faut ; mais l’Esprit lui-même intercède pour nous” (Romains 8:26). Le Catéchisme l’appelle « le Maître intérieur de la prière chrétienne » (n° 2672). C’est lui qui rend possible ce que Paul demande ici : prier “en tout temps”, veiller, et intercéder “pour tous les saints”, c’est-à-dire pour tous les croyants.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM (CEC 2672)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "6:19",
+   "texte": "“Ambassadeur dans les chaînes” (Éphésiens 6:20), Paul demande qu’on prie pour sa parole. Le mot “assurance” traduit le grec *parrēsia*, le franc-parler de celui qui ose tout dire. Les premiers chrétiens avaient fait la même prière sous la menace : “donne à tes serviteurs d’annoncer ta parole en toute assurance” (Actes 4:29). Remplis de l’Esprit Saint, ils “annonçaient la parole de Dieu avec assurance” (Actes 4:31) : cette audace se reçoit dans la prière.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/ephesians/6.htm",
+    "https://biblehub.com/interlinear/acts/4.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "1:1",
+   "texte": "La communauté de Philippes a déjà ses responsables : les “évêques”, en grec *episkopoi*, « surveillants », et les “diacres”, *diakonoi*, « serviteurs ». Leurs noms disent leur charge : veiller sur la communauté et la servir. Le Catéchisme rappelle que le ministère, institué par Dieu, est exercé par « ceux que déjà depuis l’antiquité on appelle évêques, prêtres, diacres » (n° 1554). Les mots de Philippes sont restés ceux de l’Église.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/1.htm",
+    "https://biblehub.com/greek/1249.htm",
+    "https://www.vatican.va/archive/FRA0013/__P4O.HTM (CEC 1554)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "1:6",
+   "texte": "Les deux verbes se répondent : celui qui a “commencé”, en grec *enarxamenos*, en “poursuivra l’achèvement”, *epitelesei*. Du début à la fin, le salut est l’œuvre de Dieu. Le concile de Trente reprend ces mots dans son chapitre sur le don de la persévérance : si les hommes ne manquent pas à sa grâce, Dieu achèvera l’œuvre bonne qu’il a commencée (session 6, chap. 13). Le croyant s’appuie sur cette fidélité et s’attache à la grâce qui le garde.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/1.htm",
+    "https://history.hanover.edu/texts/trent/ct06.html (session 6, chap. 13)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "1:21",
+   "texte": "Pour Paul, vivre n’a qu’un contenu, le Christ, et mourir n’a qu’un effet : le gagner pleinement, le grec dit *kerdos*, « gain ». Le Catéchisme cite ce verset pour dire le sens chrétien de la mort : par le baptême, le chrétien est déjà sacramentellement « mort avec le Christ », et sa mort physique achève cette union (n° 1010). Celui qui vit déjà du Christ quitte en mourant ce qui le séparait encore de lui.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2D.HTM (CEC 1010)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "1:23",
+   "texte": "Paul désire “partir”, en grec *analysai*, et “être avec le Christ” : la rencontre suit pour lui la mort elle-même. L’Église l’enseigne : ceux qui meurent dans la grâce de Dieu et sont parfaitement purifiés voient Dieu face à face, avant même la résurrection de leur corps (Catéchisme, n° 1023, d’après la constitution Benedictus Deus du pape Benoît XII). Le Catéchisme renvoie à ce verset pour dire ce qu’est le ciel : vivre au ciel, c’est « être avec le Christ » (n° 1025).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/1.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2H.HTM (CEC 1023, 1025)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "1:29",
+   "texte": "Le verbe grec *echaristhē*, « il vous a été accordé », est de la famille de *charis*, la grâce : Paul range la souffrance pour le Christ parmi les dons, à côté de la foi. Les apôtres l’avaient vécu quand ils sortirent du Sanhédrin “tout joyeux d’avoir été jugés dignes de subir des outrages pour le Nom” (Actes 5:41). Celui qui souffre pour le Christ mène avec Paul “le même combat” (Philippiens 1:30).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/1.htm",
+    "https://biblehub.com/greek/5483.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:3",
+   "texte": "Comment considérer “les autres comme supérieurs à lui-même” sans se mentir ? Saint Thomas d’Aquin distingue en l’homme ce qui vient de Dieu et ce qui vient de lui-même. Pour ce qui est à lui, chacun peut s’abaisser devant tout prochain, en considérant ce que ce prochain a reçu de Dieu (Somme théologique, II-II, q. 161, a. 3). L’humilité, en grec *tapeinophrosynē*, apprend ainsi à reconnaître l’œuvre de Dieu chez les autres, sans nier ses propres dons.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://www.newadvent.org/summa/3161.htm (II-II, q. 161, a. 3)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:5",
+   "texte": "Le verbe grec *phroneite* désigne une manière de penser et de sentir. Paul demande d’avoir en soi celle du Christ, et l’hymne qui suit la décrit : l’abaissement, l’obéissance, le don de soi jusqu’à la croix (Philippiens 2:6-8). Le Catéchisme dit du Christ que « par son abaissement, il nous a donné un exemple à imiter » (n° 520), et il ajoute aussitôt : « Tout ce que le Christ a vécu, il fait que nous puissions le vivre en Lui » (n° 521).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 520-521)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:6",
+   "texte": "“Condition divine” traduit le grec *morphē*, « forme » : le Fils a la manière d’être de Dieu, et “l’égalité avec Dieu”, *isa*, lui appartient. Il ne l’a pas tenue pour *harpagmos*, « quelque chose à saisir » et à garder pour soi. L’Église confesse cette égalité depuis le concile de Nicée, en 325 : le Fils est « consubstantiel » au Père, « c’est-à-dire un seul Dieu avec lui » (Catéchisme, n° 242). Celui qui va s’abaisser est Dieu lui-même.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM (CEC 242)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:7",
+   "texte": "Le verbe grec *ekenōsen*, « il s’est vidé », a donné à la tradition le mot *kénose* pour dire l’abaissement du Fils. Paul précise aussitôt en quoi il consiste : “prenant la condition de serviteur”. Le Fils a pris notre humanité sans rien perdre de sa divinité. Le concile de Chalcédoine, en 451, confesse un seul Christ en deux natures, divine et humaine, unies « sans confusion, sans changement, sans division, sans séparation » (Catéchisme, n° 467).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (CEC 461, 467)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:8",
+   "texte": "Celui qui avait pris “la condition de serviteur” (Philippiens 2:7) va jusqu’au bout du service : “la mort de la croix”. Le portrait rejoint celui du Serviteur d’Isaïe, qui portait le péché des multitudes et “s’est livré lui-même à la mort” (Isaïe 53:12). Le Catéchisme le dit : « Par son obéissance jusqu’à la mort, Jésus a accompli la substitution du Serviteur souffrant » (n° 615), c’est-à-dire qu’il a pris sur lui la place des pécheurs. Son obéissance est celle d’un Fils qui se livre par amour.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (CEC 615)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:10",
+   "texte": "Paul reprend un oracle d’Isaïe, où le Seigneur, qui dit “il n’y a pas d’autre Dieu que moi” (Isaïe 45:21), déclare : “devant moi, tout genou fléchira, toute langue jurera par moi” (Isaïe 45:23). Cet hommage est réservé au Dieu unique, et Paul le fait rendre “au nom de Jésus”, par toute la création, “au ciel, sur la terre et sous la terre”. Plier le genou devant Jésus, c’est adorer Dieu.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:11",
+   "texte": "“Jésus Christ est Seigneur” est l’une des premières confessions de foi de l’Église. Le Catéchisme dit d’où vient cette seigneurie : le Père « a manifesté cette souveraineté de Jésus en le ressuscitant des morts et en l’exaltant dans sa gloire » (n° 449), comme Paul vient de l’écrire, “Dieu l’a souverainement élevé” (Philippiens 2:9). La confession du Fils s’achève donc “à la gloire de Dieu le Père”, car Jésus veut que “tous honorent le Fils comme ils honorent le Père” (Jean 5:23).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (CEC 449)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:12",
+   "texte": "Le verbe traduit par “travaillez”, en grec *katergazesthe*, veut dire mener une œuvre à son terme. Paul demande aux Philippiens d’agir pour leur salut, et il dit aussitôt ce qui le rend possible : “c’est Dieu qui opère en vous” (Philippiens 2:13). Le concile de Trente, cité par le Catéchisme, l’enseigne : sous l’action de la grâce, « l’homme n’est pas sans rien faire en recevant cette inspiration, qu’il peut d’ailleurs rejeter » (n° 1993). D’où la “crainte” : celui qui peut refuser la grâce prend au sérieux sa réponse.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM (CEC 1993)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:13",
+   "texte": "Dieu “opère”, en grec *energōn*, le vouloir et le faire : son action atteint la volonté elle-même. Saint Augustin, cité par le Catéchisme, le dit ainsi : Dieu « commence en faisant en sorte, par son opération, que nous voulions », puis il achève en coopérant avec la volonté déjà convertie (n° 2001). Le croyant n’a donc ni à se glorifier de ses œuvres ni à désespérer de sa faiblesse : son désir même du bien est déjà un don.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 2001)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:15",
+   "texte": "Paul reprend les mots du Cantique de Moïse, qui appelait Israël infidèle “une génération fausse et tortueuse” (Deutéronome 32:5). Le reproche passe au monde, et ceux qui sont devenus “enfants de Dieu sans tache” doivent y briller “comme des astres”, en grec *phōstēres*, « luminaires ». Daniel promettait déjà que les sages “brilleront comme les étoiles” (Daniel 12:3). Le Catéchisme le dit : « La fidélité des baptisés est une condition primordiale pour l’annonce de l’Évangile » (n° 2044).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://biblehub.com/sep/deuteronomy/32.htm (Deutéronome 32:5 dans la Septante)",
+    "https://www.vatican.va/archive/FRA0013/__P70.HTM (CEC 2044)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:17",
+   "texte": "Paul appelle la foi des Philippiens un “sacrifice”, en grec *thysia*, et un “service sacré”, *leitourgia*, le mot d’où vient « liturgie ». Leur foi est un culte rendu à Dieu, et lui-même, s’il meurt, sera la “libation”, le vin versé sur l’offrande. Le Catéchisme le dit de la vie de tous les fidèles : leurs prières, leur travail, leurs épreuves, vécus dans l’Esprit, deviennent « offrande spirituelle, agréable à Dieu par Jésus-Christ » (n° 901).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/2.htm",
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (CEC 901)",
+    "https://www.vatican.va/archive/FRA0013/__P2Q.HTM (CEC 1069, « liturgie »)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:3",
+   "texte": "Paul reconnaît les vrais circoncis à leur culte : “nous qui rendons un culte par l’Esprit de Dieu”. Il écrit aux Colossiens : “En lui vous avez aussi été circoncis d’une circoncision qui n’est pas de main d’homme” (Colossiens 2:11), et il parle aussitôt du baptême. Le Catéchisme, à propos de la circoncision de Jésus, dit que ce signe préfigure « la circoncision du Christ » qu’est le baptême (n° 527). On appartient à Dieu par l’Esprit, “sans placer notre confiance dans la chair”.",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (CEC 527)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:8",
+   "texte": "Paul a tout compté pour “des ordures”, en grec *skybala*, « déchets » : sa naissance, sa fidélité à la Loi, sa réputation (Philippiens 3:5-6). En face, il place “ce bien suprême : connaître le Christ Jésus, mon Seigneur”. Le Catéchisme fait de ce verset la règle de toute catéchèse : celui qui enseigne le Christ doit d’abord chercher « ce gain suréminent qu’est la connaissance du Christ », et « accepter de tout perdre » afin de le gagner (n° 428).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P1E.HTM (CEC 428)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:9",
+   "texte": "Paul oppose deux justices : “ma justice à moi”, celle qu’il pensait acquérir par la Loi, et celle “qui vient de Dieu”, reçue par la foi au Christ. Le concile de Trente enseigne que la foi est le commencement du salut, le fondement et la racine de toute justification (session 6, chap. 8). Le Catéchisme dit que la justification est l’« accueil de la justice de Dieu par la foi en Jésus-Christ », accordée par le baptême, et qu’elle rend le croyant intérieurement juste (n° 1991-1992).",
+   "origine": "relue",
+   "sources": [
+    "https://history.hanover.edu/texts/trent/ct06.html (session 6, chap. 8)",
+    "https://www.vatican.va/archive/FRA0013/__P6S.HTM (CEC 1991-1992)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:10",
+   "texte": "Pour Paul, connaître le Christ, c’est entrer dans sa vie, jusqu’à “la communion à ses souffrances”. Le grec *koinōnia*, « communion », est le mot qu’il emploie aussi pour l’Eucharistie : “communion au sang du Christ” (1 Corinthiens 10:16). Celui qui souffre uni au Christ est rendu “conforme à sa mort”. Le Catéchisme l’enseigne : par sa passion, le Christ a donné un sens nouveau à la souffrance, qui « peut désormais nous configurer à lui et nous unir à sa passion rédemptrice » (n° 1505).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/3.htm",
+    "https://biblehub.com/interlinear/1_corinthians/10.htm",
+    "https://www.vatican.va/archive/FRA0013/__P4F.HTM (CEC 1505)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:11",
+   "texte": "“S’il est possible” : Paul, l’apôtre, ne tient pas sa résurrection glorieuse pour acquise. L’Église garde cette humilité : selon le concile de Trente, personne ne peut savoir avec une certitude de foi qu’il a obtenu la grâce de Dieu (session 6, chap. 9 ; Catéchisme, n° 2005). Le Catéchisme rapporte la réponse de Jeanne d’Arc sur ce point : « Si je n’y suis, Dieu m’y veuille mettre ; si j’y suis, Dieu m’y veuille garder » (n° 2005). L’espérance compte sur Dieu sans présumer de soi.",
+   "origine": "relue",
+   "sources": [
+    "https://history.hanover.edu/texts/trent/ct06.html (session 6, chap. 9)",
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (CEC 2005)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:13",
+   "texte": "“Tendu vers ce qui est devant” traduit le grec *epekteinomenos*, « s’étendant en avant », comme le coureur vers le but (Philippiens 3:14). Saint Grégoire de Nysse, Père de l’Église, a tiré de ce verset une loi de la vie spirituelle, qu’on nomme d’après ce verbe l’*épectase* : Dieu étant sans limite, on ne finit jamais d’avancer vers lui, et l’âme n’en est jamais rassasiée. Le Catéchisme le dit à sa manière : « Le progrès spirituel tend à l’union toujours plus intime avec le Christ » (n° 2014).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/3.htm",
+    "https://www.johnsanidopoulos.com/2019/01/gregory-of-nyssa-and-epektasis.html",
+    "https://iep.utm.edu/gregory/ (Vie de Moïse)",
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (CEC 2014)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:17",
+   "texte": "Paul ose dire “soyez […] mes imitateurs” parce qu’il imite lui-même le Christ : “Imitez-moi, comme moi-même j’imite le Christ” (1 Corinthiens 11:1). Le grec dit *symmimētai*, « imitateurs ensemble » : la vie chrétienne s’apprend en communauté, en regardant ceux qui la vivent. L’Église fait de même quand elle canonise des saints : elle déclare qu’ils ont pratiqué les vertus de façon héroïque et les propose aux fidèles comme modèles et comme intercesseurs (Catéchisme, n° 828).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (CEC 828)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:19",
+   "texte": "“Leur dieu, c’est leur ventre” : ceux que Paul appelle “ennemis de la croix du Christ” (Philippiens 3:18) ont mis leurs appétits à la place de Dieu. Le grec *koilia*, « ventre », désigne ici les désirs du corps qu’on laisse gouverner sa vie. Le Catéchisme compte la gourmandise parmi les péchés capitaux, ainsi nommés parce qu’ils en engendrent d’autres (n° 1866). La croix, que ces hommes rejettent, enseigne l’inverse : se donner au lieu de se servir.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (CEC 1866)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:20",
+   "texte": "Philippes était une “colonie romaine” (Actes 16:12), dont les habitants se disaient “Romains” (Actes 16:21). Paul leur parle leur langue : *politeuma*, « citoyenneté ». Leur cité véritable est au ciel, d’où vient le Sauveur qu’ils attendent. La lettre à Diognète, écrite par un chrétien des premiers siècles, dit des chrétiens qu’ils habitent leur propre patrie comme des étrangers de passage, et qu’ils passent leur vie sur la terre mais sont citoyens du ciel (chap. 5).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/3.htm",
+    "https://www.newadvent.org/fathers/0101.htm (Lettre à Diognète, 5)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "3:21",
+   "texte": "Le Christ “transformera”, en grec *metaschēmatisei*, le corps que nous avons. Ce “corps de misère”, *tapeinōsis*, « humiliation », est notre corps fragile et mortel, et c’est lui qui deviendra “conforme à son corps de gloire”. Le Catéchisme l’enseigne : les corps des croyants seront transfigurés en « corps de gloire », en « corps spirituel » (n° 999). Paul le disait aux Corinthiens : “il est semé dans l’humiliation, il ressuscite dans la gloire” (1 Corinthiens 15:43).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/3.htm",
+    "https://www.vatican.va/archive/FRA0013/__P2C.HTM (CEC 999)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:3",
+   "texte": "Le “livre de vie” est l’image du registre où Dieu inscrit les siens. Moïse le connaissait déjà : “efface-moi du livre que tu as écrit” (Exode 32:32). Jésus en fait la vraie joie de ses disciples : “réjouissez-vous plutôt de ce que vos noms sont inscrits dans les cieux” (Luc 10:20). Paul y range Clément, deux femmes qui ont lutté avec lui pour l’Évangile, et d’autres dont il ne donne pas le nom : l’histoire les a oubliés, Dieu les connaît.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/4.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:4",
+   "texte": "Paul écrit ces mots dans les chaînes (Philippiens 1:13), et il répète l’ordre : “réjouissez-vous”. La joie qu’il commande est “dans le Seigneur” : elle tient à la présence du Christ, que la prison ne lui enlève pas. Il la compte d’ailleurs parmi les fruits de l’Esprit Saint : “le fruit de l’Esprit, c’est l’amour, la joie, la paix” (Galates 5:22). Elle se demande à Dieu autant qu’elle se commande.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/4.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:5",
+   "texte": "“Le Seigneur est proche”, en grec *engys* : les premiers chrétiens attendaient sa venue et priaient : “Marana tha : Notre Seigneur, viens !” (1 Corinthiens 16:22). L’Église garde cette attente à chaque messe, où l’assemblée proclame après la consécration : « nous attendons ta venue dans la gloire ». Paul y rattache la bienveillance qu’il demande envers tous : celui qui attend son Seigneur peut se montrer doux envers chacun.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/4.htm",
+    "https://www.notredamedebercy.com/?p=4870 (anamnèse du Missel romain)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:6",
+   "texte": "“Ne vous inquiétez de rien” rejoint la parole de Jésus : “ne vous faites pas de souci pour votre vie” (Matthieu 6:25), et le grec emploie dans les deux cas le même verbe, *merimnaō*. Paul donne le remède : tout confier à Dieu par la prière, “avec l’action de grâce”. Le Catéchisme renvoie à ce verset pour la prière de demande : celui qui prie ainsi comprend « que tout besoin puisse devenir objet de demande » (n° 2633). Remercier en demandant, c’est déjà se fier à celui qui donne.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/4.htm",
+    "https://biblehub.com/interlinear/matthew/6.htm",
+    "https://www.vatican.va/archive/FRA0013/__P92.HTM (CEC 2633)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:7",
+   "texte": "Le verbe “gardera”, en grec *phrourēsei*, est celui de la sentinelle qui monte la garde : la paix de Dieu veille sur le cœur et les pensées “dans le Christ Jésus”. C’est la paix du Christ lui-même : “Je vous laisse la paix, je vous donne ma paix ; ce n’est pas à la manière du monde que je vous la donne” (Jean 14:27). Elle “surpasse toute intelligence” : elle vient de Dieu, et elle tient même quand la situation reste obscure.",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/4.htm",
+    "https://biblehub.com/greek/5432.htm",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:8",
+   "texte": "Le Catéchisme ouvre sur ce verset son enseignement sur les vertus, et il les définit : « La vertu est une disposition habituelle et ferme à faire le bien » (n° 1803). Ce qui occupe les pensées façonne peu à peu la conduite. Les vertus humaines, précise-t-il, sont des dispositions stables de l’intelligence et de la volonté « qui règlent nos actes, ordonnent nos passions et guident notre conduite selon la raison et la foi » (n° 1804).",
+   "origine": "relue",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P5Y.HTM (CEC 1803)",
+    "https://www.vatican.va/archive/FRA0013/__P5Z.HTM (CEC 1804)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:12",
+   "texte": "“J’ai appris le secret” traduit le grec *memyēmai*, « j’ai été initié », et la clé est au verset suivant : “Je peux tout en celui qui me rend fort” (Philippiens 4:13). Saint Ignace de Loyola en a fait le fondement de ses Exercices spirituels : ne pas vouloir de soi-même la santé plutôt que la maladie, la richesse plutôt que la pauvreté, et choisir seulement ce qui conduit à la fin pour laquelle Dieu nous a créés (n° 23).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/4.htm",
+    "https://www.bc.edu/content/dam/files/offices/ministry/pdf/First%20Principle%20and%20Foundation%20-March%202015%20(2).pdf (Exercices spirituels, n° 23)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:13",
+   "texte": "Le “tout” de Paul est celui des versets précédents : avoir faim ou être rassasié, manquer ou abonder. Sa force vient du Christ, “celui qui me rend fort”, en grec *endynamounti*, « qui me donne la puissance ». Le concile de Trente l’enseigne : Dieu ne commande pas l’impossible, mais en commandant, il nous avertit de faire ce que nous pouvons, de demander ce que nous ne pouvons pas, et il nous aide pour que nous le puissions (session 6, chap. 11).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/4.htm",
+    "https://history.hanover.edu/texts/trent/ct06.html (session 6, chap. 11)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:18",
+   "texte": "Paul décrit le don des Philippiens avec les mots du culte : “un parfum qui plaît à Dieu”, en grec *osmē euōdias*, l’expression même qu’il emploie pour le sacrifice du Christ (Éphésiens 5:2). Partager rejoint ainsi l’offrande de la croix. La lettre aux Hébreux le dit : “N’oubliez pas la bienfaisance et le partage, car c’est à de tels sacrifices que Dieu prend plaisir” (Hébreux 13:16). Le Catéchisme voit dans l’aumône faite aux pauvres une pratique de justice qui plaît à Dieu (n° 2447).",
+   "origine": "relue",
+   "sources": [
+    "https://biblehub.com/interlinear/philippians/4.htm",
+    "https://biblehub.com/interlinear/ephesians/5.htm",
+    "https://www.vatican.va/archive/FRA0013/__P8A.HTM (CEC 2447)",
+    "Bible Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ],
+ "supprimees": [
+  {
+   "livre": "ephesiens",
+   "ref": "5:3",
+   "raison": "Le verset énumère des fautes sans porter de point de foi qui lui soit propre ; l’idée forte du passage (la cupidité est une idolâtrie qui ferme le Royaume) est portée par la note d’Éphésiens 5:5."
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:10",
+   "raison": "Exhortation générale au discernement, sans point de foi propre au verset ; l’idée de la conscience formée qui discerne la volonté de Dieu est portée par la note de Romains 12:2."
+  },
+  {
+   "livre": "ephesiens",
+   "ref": "5:23",
+   "raison": "Idée portée par les notes voisines : la soumission réciproque des époux par Éphésiens 5:21, l’autorité du mari mesurée au don de soi du Christ par Éphésiens 5:25 ; le Christ tête de l’Église revient à Colossiens 1:18 (Éphésiens 1:22 est supprimé pour cette raison dans l’unité 44)."
+  },
+  {
+   "livre": "philippiens",
+   "ref": "1:18",
+   "raison": "Le verset dit la joie de Paul devant l’annonce du Christ, sans point de foi qui lui soit propre ; le rapprochement que faisait la note avec l’efficacité des sacrements n’est pas dans le texte."
+  },
+  {
+   "livre": "philippiens",
+   "ref": "2:4",
+   "raison": "Exhortation générale à la charité, sans point de foi propre au verset ; l’humilité qui regarde l’autre est portée par la note de Philippiens 2:3, et les dispositions du Christ par celle de Philippiens 2:5."
+  },
+  {
+   "livre": "philippiens",
+   "ref": "4:20",
+   "raison": "Doxologie comme on en lit beaucoup dans les lettres de Paul ; la note, sur la louange et l’Amen, conviendrait aussi bien sous des dizaines d’autres versets."
+  }
+ ],
+ "journal": "Humaniser : les 71 notes gardées de l’unité (Éphésiens 4 à 6, Philippiens) sont passées une à une par la skill humaniser, en mode intégré. La plupart étaient déjà propres ; quatre retouches de forme, sans changer aucun fait, citation ni référence : Éphésiens 4:22 (deux deux-points en chaîne dans la première phrase, réécrite) ; Éphésiens 4:28 (contraste « ne se contente pas de… : il… » remplacé par une phrase directe qui cite la fin du verset) ; Éphésiens 4:32 (contraste mis en scène « Le “comme” de Paul dit plus qu’un modèle à copier » retiré ; le Catéchisme n° 2842 est situé dans son commentaire du Notre Père, qui fermait la note) ; Philippiens 2:3 (contraste réparti sur deux phrases, « n’oblige pas à nier ses dons. Elle apprend… », fondu en une phrase). Les 6 suppressions (Éphésiens 5:3, 5:10, 5:23 ; Philippiens 1:18, 2:4, 4:20) sont gardées avec leur raison telle quelle. Notes ajoutées ou rétablies par le relecteur : aucune ; relu-45 garde exactement les mêmes références et les mêmes actions qu’ecrit-45 (aucun ajout, aucune suppression annulée), donc rien à relire à ce titre. Aucune note de l’unité dans fixes.json. Versets sans note : Éphésiens 4:1 à 6:24 et Philippiens 1:1 à 4:23 parcourus verset par verset dans la Chérubin du site. Une note nouvelle : Éphésiens 4:6, sur la lecture trinitaire de saint Irénée (Contre les hérésies, V, 18, 2, vérifié sur newadvent.org : le Père au-dessus de tout, le Verbe à travers tout, l’Esprit en nous tous, l’eau vive) ; prépositions grecques *epi*, *dia*, *en* vérifiées sur l’interlinéaire de biblehub ; passée par humaniser. Elle porte une idée distincte d’Éphésiens 4:5 (l’Église une) et d’Éphésiens 3:15 (unité 44, la paternité de Dieu). Candidats écartés parce que leur idée est déjà portée ailleurs : Éphésiens 4:4 (4:3 et 4:5) ; 4:8, 4:10, 4:12, 4:16 (4:7, 4:9, 4:11) ; 4:24 (4:22) ; 4:27 (4:26, 6:11) ; 5:1 (Matthieu 5:44-48, Luc 6:36) ; 5:9 (5:8) ; 5:22, 5:24, 5:28, 5:30, 5:31 (5:21, 5:25, 5:29, 5:32) ; 6:2-3 (6:1) ; 6:6-8 (6:5) ; 6:10 (6:11) ; 6:12 (Daniel 10:13, unité 27, qui cite ce verset et le Catéchisme n° 409 ; Romains 8:38) ; 6:20 (6:19) ; Philippiens 1:19 (Esprit de Jésus Christ, Romains 8:9 et Galates 4:6) ; 1:20 (1:21) ; 2:9 (2:10 et 2:11, qui cite ce verset avec le Catéchisme n° 449) ; 3:1 (4:4) ; 3:5-7 (3:8) ; 3:12 (2:13 et 3:13) ; 3:14 (3:13) ; 3:18 (3:19) ; 4:10-11 (4:12). Les autres versets (salutations, nouvelles de Timothée et d’Épaphrodite, exhortations générales) ne portent pas de point de foi propre ; ainsi Philippiens 1:9-10, prière pour que l’amour grandisse en discernement. Contrôle par script (controle.py) : 0 alerte sur tout le fichier."
+}
