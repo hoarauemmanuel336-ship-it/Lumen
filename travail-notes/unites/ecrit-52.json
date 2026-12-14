@@ -1,0 +1,953 @@
+{
+ "unite": 52,
+ "decisions": [
+  {
+   "livre": "2-jean",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "L’Église est une mère qui fait naître ses enfants à la vie de la foi.",
+   "apres": "La “Dame élue” et “ses enfants” désignent sans doute une Église et ses fidèles : la lettre se termine sur les salutations des “enfants de ta sœur, l’élue” (2 Jean 1:13), c’est-à-dire d’une autre communauté. L’Ancien parle donc d’une Église comme d’une mère. Le Catéchisme le dit de l’Église entière : « Le salut vient de Dieu seul ; mais parce que nous recevons la vie de la foi à travers l’Église, celle-ci est notre mère » (n° 169).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P10.HTM (n° 169)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-jean",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Le Fils donne la grâce avec le Père : il est Dieu comme lui.",
+   "apres": "La grâce, la miséricorde et la paix viennent “de la part de Dieu le Père et de la part de Jésus Christ” : l’Ancien place le Fils à côté du Père, comme source des mêmes dons. Or seul Dieu peut donner la grâce. Jésus est appelé “le Fils du Père”, et ce nom dit qu’il partage la nature de celui qui l’engendre. L’Église l’a confessé au concile de Nicée, en 325 : le Fils est « consubstantiel » au Père, de même nature que lui (Catéchisme, n° 242).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P18.HTM (n° 242)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-jean",
+   "ref": "1:5",
+   "action": "supprimer",
+   "idee": "Le commandement de l’amour, ancien et nouveau.",
+   "apres": "",
+   "raison": "L’idée du commandement à la fois ancien et nouveau est portée par la note de 1 Jean 2:8, qui la dit mieux ; le lien entre l’amour et les commandements reste sous 2 Jean 1:6.",
+   "sources": []
+  },
+  {
+   "livre": "2-jean",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "L’amour et les commandements s’impliquent l’un l’autre : aimer, c’est faire la volonté de Dieu, et sa volonté se résume dans l’amour.",
+   "apres": "Le verset tourne en cercle : l’amour consiste à marcher selon les commandements, et le commandement est de marcher dans l’amour. Jésus liait déjà les deux : “Si vous m’aimez, vous garderez mes commandements” (Jean 14:15). Paul parcourt le cercle dans l’autre sens : “l’amour est donc l’accomplissement de la Loi” (Romains 13:10). Aimer Dieu, c’est faire ce qu’il veut, et ce qu’il veut tient tout entier dans l’amour.",
+   "raison": "",
+   "sources": [
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-jean",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "Le Fils de Dieu ne quitte pas la chair qu’il a prise : ressuscité, il reste vrai homme.",
+   "apres": "La première lettre de Jean parlait de “Jésus Christ venu dans la chair” (1 Jean 4:2), avec un participe parfait. Celle-ci dit “qui vient dans la chair” : en grec, un participe présent, *erchomenon*. La venue du Fils dans la chair n’est pas un épisode refermé, et le Ressuscité garde son corps : “un esprit n’a ni chair ni os, comme vous voyez que j’en ai” (Luc 24:39). Nier cette chair, c’est le mensonge que Jean appelle l’antichrist.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/2_john/1-7.htm (erchomenon, participe présent)",
+    "https://biblehub.com/text/1_john/4-2.htm (elēlythota, participe parfait)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-jean",
+   "ref": "1:8",
+   "action": "supprimer",
+   "idee": "Persévérer pour ne pas perdre ce qu’on a reçu.",
+   "apres": "",
+   "raison": "L’appel à persévérer est mieux porté par Jude 1:24 (la persévérance finale, don de Dieu) et par 2 Jean 1:9 (demeurer dans l’enseignement du Christ) ; la note alignait des faits généraux sur la foi et le mérite.",
+   "sources": []
+  },
+  {
+   "livre": "2-jean",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "La foi progresse en se comprenant mieux, jamais en dépassant l’enseignement du Christ.",
+   "apres": "“Va trop loin” traduit le grec *proagōn*, « qui va en avant » : certains se croyaient plus avancés que l’enseignement reçu. L’Église connaît un vrai progrès de la foi, et saint Vincent de Lérins, au Ve siècle, le distinguait du changement : la doctrine grandit en restant de même nature, dans la même doctrine, le même sens et la même pensée (Commonitorium, 23). Celui qui demeure dans l’enseignement du Christ a “le Père et le Fils”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/2_john/1-9.htm (proagōn)",
+    "https://www.newadvent.org/fathers/3506.htm (Commonitorium, ch. 23)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-jean",
+   "ref": "1:10",
+   "action": "reecrire",
+   "idee": "Soutenir celui qui enseigne contre le Christ, c’est prendre part à son œuvre.",
+   "apres": "Les prédicateurs itinérants vivaient de l’hospitalité des communautés, comme le montre la troisième lettre de Jean (3 Jean 1:7-8). Héberger celui qui nie la venue du Christ dans la chair revient donc à soutenir sa mission, et le verset suivant le dit : il “participe à ses œuvres mauvaises” (2 Jean 1:11). Le Catéchisme range parmi les façons de coopérer aux péchés d’autrui le fait de les encourager ou de protéger ceux qui font le mal (n° 1868).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P67.HTM (n° 1868)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "2-jean",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "L’Évangile se transmet par l’écrit et par la parole vivante.",
+   "apres": "L’Ancien a plus à dire que ce que contient sa lettre, et il le garde pour la rencontre. Toute la prédication des apôtres a suivi ce double chemin : le Catéchisme rappelle qu’ils ont transmis l’Évangile oralement, par leur parole, leurs exemples et les institutions qu’ils ont établies, et par écrit, sous l’inspiration de l’Esprit Saint (n° 76). L’Église reçoit l’une et l’autre transmission, la Tradition et l’Écriture.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PL.HTM (n° 76)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:2",
+   "action": "reecrire",
+   "idee": "Dieu veut le bien de l’homme entier : la santé du corps est un don qu’on peut lui demander.",
+   "apres": "L’Ancien prie pour la santé de Gaïus autant que pour son âme. La foi ne méprise pas le corps : le Catéchisme appelle la vie et la santé physique « des biens précieux confiés par Dieu » (n° 2288), dont chacun doit prendre soin. Demander la santé est donc une prière juste. L’Ancien en donne pourtant la mesure : il souhaite au corps d’aller aussi bien que l’âme.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7V.HTM (n° 2288)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "Celui qui transmet la foi devient père dans le Christ.",
+   "apres": "L’Ancien appelle “mes enfants” ceux qu’il a conduits à la foi. Paul parlait ainsi aux Corinthiens : “c’est moi qui, par l’Évangile, vous ai engendrés dans le Christ Jésus” (1 Corinthiens 4:15). Annoncer l’Évangile donne une vraie paternité, car la parole reçue fait naître à la vie de Dieu : les croyants sont “nés de nouveau [...] par la parole de Dieu” (1 Pierre 1:23). La joie de ce père est de voir ses enfants vivre de cette parole.",
+   "raison": "",
+   "sources": [
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "Accueillir l’envoyé du Christ, c’est accueillir le Christ et le Père.",
+   "apres": "“Pourvoir à leur voyage” traduit le grec *propempō*, le verbe qu’emploie le Nouveau Testament quand on équipe et accompagne des missionnaires pour la suite de leur route (Actes 15:3 ; Tite 3:13). L’Ancien demande de le faire “d’une manière digne de Dieu”, car c’est Dieu qu’on reçoit en eux. Jésus l’avait promis : “Qui vous accueille m’accueille ; et qui m’accueille accueille celui qui m’a envoyé” (Matthieu 10:40).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4311.htm (propempō : Actes 15:3, Tite 3:13, 3 Jean 1:6)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "« Le Nom », c’est Jésus : en lui, le Nom même de Dieu est présent.",
+   "apres": "“Le Nom”, sans rien ajouter : les premiers chrétiens désignaient ainsi Jésus, comme les apôtres, “tout joyeux d’avoir été jugés dignes de subir des outrages pour le Nom” (Actes 5:41). Dans l’Ancien Testament, le Nom était celui de Dieu. Le Catéchisme en donne la raison : le nom de Jésus signifie que le Nom même de Dieu est présent dans la personne de son Fils (n° 432). Partir pour ce Nom, c’est partir pour Dieu lui-même.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1F.HTM (n° 432)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "En soutenant les envoyés, chaque fidèle devient collaborateur de la vérité, c’est-à-dire du Christ.",
+   "apres": "Le grec *synergoi*, « collaborateurs », est le mot que Paul emploie pour les apôtres : “nous sommes les collaborateurs de Dieu” (1 Corinthiens 3:9). Ici, ceux qui hébergent et équipent les missionnaires deviennent à leur tour “collaborateurs au service de la vérité”. Chez Jean, la vérité a un visage : Jésus a dit “Je suis le chemin, la vérité et la vie” (Jean 14:6). Celui qui reste chez lui prend part, par son aide, à l’annonce du Christ.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4904.htm (synergos : 1 Corinthiens 3:9, 3 Jean 1:8)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Dans l’Église, l’autorité est un service.",
+   "apres": "“Qui aime être le premier” traduit un seul mot grec, *philoprōteuōn*, que le Nouveau Testament n’emploie qu’ici. Diotréphès fait de sa place dans l’Église une affaire d’ambition, au point de fermer la porte aux envoyés de l’apôtre. Jésus avait renversé cet ordre : “celui qui veut être le premier parmi vous sera l’esclave de tous” (Marc 10:44). Le Catéchisme le redit du ministère dans l’Église, qui a par nature un « caractère de service » (n° 876).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5383.htm (philoprōteuō, seule occurrence)",
+    "https://www.vatican.va/archive/FRA0013/__P24.HTM (n° 876)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:11",
+   "action": "reecrire",
+   "idee": "La vie chrétienne s’apprend en imitant ceux qui imitent le Christ.",
+   "apres": "Entre Diotréphès, qui ferme sa porte, et Démétrius, dont l’Ancien dit que “tous lui rendent témoignage” (3 Jean 1:12), l’Ancien demande à Gaïus de choisir son modèle. Le verbe grec est *mimeomai*, « imiter » : on apprend à vivre du Christ en regardant ceux qui en vivent. Paul le disait : “Imitez-moi, comme moi-même j’imite le Christ” (1 Corinthiens 11:1). L’Église propose ainsi les saints aux fidèles, « comme modèles et intercesseurs » (Catéchisme, n° 828).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/3_john/1-11.htm (mimeomai)",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 828)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:12",
+   "action": "supprimer",
+   "idee": "Le témoignage rendu à Démétrius.",
+   "apres": "",
+   "raison": "Démétrius sert d’exemple à l’exhortation du verset 11, dont la note porte l’idée (imiter le bien, à l’exemple de ceux qui vivent du Christ) ; le verset n’a pas de point de foi qui lui soit propre.",
+   "sources": []
+  },
+  {
+   "livre": "3-jean",
+   "ref": "1:15",
+   "action": "reecrire",
+   "idee": "Le pasteur connaît chacun par son nom, à l’image du bon Pasteur ; le nom de chacun est sacré.",
+   "apres": "“Chacun par son nom” : le grec *kat’ onoma* est l’expression même de Jésus pour le bon pasteur, qui appelle ses brebis “chacune par son nom” (Jean 10:3). L’Ancien termine sa lettre comme un berger qui connaît son troupeau personne par personne. Le Catéchisme part du même verset de Jean : « Dieu appelle chacun par son nom », et « le nom de tout homme est sacré » (n° 2158).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/3_john/1-14.htm (kat’ onoma)",
+    "https://biblehub.com/text/john/10-3.htm (kat’ onoma)",
+    "https://www.vatican.va/archive/FRA0013/__P7F.HTM (n° 2158)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Le chrétien est un appelé : l’Église est le peuple que Dieu convoque.",
+   "apres": "Jude nomme les chrétiens “ceux qui sont appelés”, en grec *klētoi*, un mot de la famille du verbe *kalein*, « appeler ». Le nom de l’Église en vient aussi : le Catéchisme explique que *ekklèsia*, du grec *ek-kalein*, « appeler hors », signifie « convocation » (n° 751). L’Église naît donc d’un appel de Dieu. Jude dit d’où il part et où il mène : les appelés sont “aimés en Dieu le Père et gardés pour Jésus Christ”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jude/1-1.htm (klētois)",
+    "https://www.vatican.va/archive/FRA0013/__P21.HTM (n° 751)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "La foi a été transmise une fois pour toutes : c’est le dépôt que l’Église garde intact.",
+   "apres": "“Une fois pour toutes” traduit le grec *hapax* : la foi a été donnée entière, en une seule fois, par le Christ et les apôtres. L’Église appelle cet héritage le dépôt de la foi. Il est « contenu dans la Sainte Tradition et dans l’Écriture Sainte » et il « a été confié par les apôtres à l’ensemble de l’Église » (Catéchisme, n° 84). Combattre pour la foi, c’est garder ce dépôt tel qu’on l’a reçu, sans en rien retrancher.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jude/1-3.htm (hapax)",
+    "https://www.vatican.va/archive/FRA0013/__PN.HTM (n° 84)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "La grâce ne dispense pas des commandements.",
+   "apres": "Ces hommes “changent en débauche la grâce” : sauvés, ils se croient libres de tout. Paul répondait déjà : “Allons-nous pécher, parce que nous ne sommes pas sous la Loi, mais sous la grâce ? Certainement pas !” (Romains 6:15). Le Catéchisme rappelle l’enseignement du concile de Trente : les dix commandements obligent les chrétiens, et l’homme justifié est « encore tenu de les observer » (n° 2068). La grâce qui pardonne donne aussi la force de vivre selon Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P73.HTM (n° 2068)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Le Fils agissait déjà dans l’histoire d’Israël, avant de naître de Marie.",
+   "apres": "Jude écrit que c’est Jésus qui a fait sortir le peuple d’Égypte. Certains manuscrits portent ici « le Seigneur », mais l’édition critique de référence du Nouveau Testament grec (Nestle-Aland, 28e édition) a retenu « Jésus ». Paul dit la même chose du rocher qui abreuvait Israël au désert : “ce rocher, c’était le Christ” (1 Corinthiens 10:4). Le Fils éternel, par qui tout a été fait, conduisait déjà son peuple bien avant de naître de Marie.",
+   "raison": "",
+   "sources": [
+    "https://zondervanacademic.com/blog/jesus-is-back-in-jude-monday-with-mounce-164 (NA28 : Ἰησοῦς au lieu de κύριος en NA27)",
+    "https://biblehub.com/text/jude/1-5.htm",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "Le choix des anges déchus est irrévocable.",
+   "apres": "Jude emploie deux fois le verbe grec *tēreō*, « garder » : ces anges “n’ont pas gardé leur rang”, et Dieu “les garde pour le jugement”. Leur péché ne peut être pardonné, explique le Catéchisme, à cause du « caractère irrévocable de leur choix », et non d’un défaut de la miséricorde divine. Il cite saint Jean Damascène : « Il n’y a pas de repentir pour eux après la chute, comme il n’y a pas de repentir pour les hommes après la mort » (n° 393).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jude/1-6.htm (tērēsantas, tetērēken)",
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (n° 393)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "Le feu éternel dit la réalité de l’enfer, séparation éternelle d’avec Dieu.",
+   "apres": "Sodome et Gomorrhe “sont là en exemple” : leur destruction par le feu (Genèse 19:24) annonce un châtiment plus grand, “un feu éternel”. Jésus emploie la même expression pour le jugement dernier : “allez au feu éternel préparé pour le diable et ses anges” (Matthieu 25:41). L’Église « affirme l’existence de l’enfer et son éternité », et elle précise que sa peine principale est « la séparation éternelle d’avec Dieu » (Catéchisme, n° 1035).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2J.HTM (n° 1035)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "Jésus commande au démon avec l’autorité que l’archange laisse à Dieu seul : il est le Seigneur.",
+   "apres": "L’archange Michel ne condamne pas le diable de sa propre autorité : il remet le jugement à Dieu, avec les mots du livre de Zacharie, “Que le Seigneur te réprime” (Zacharie 3:2). Le verbe grec est *epitimaō*. Marc emploie le même verbe pour Jésus devant l’esprit impur : “Jésus le menaça” (Marc 1:25), et l’esprit sort. Ce que l’archange laisse au Seigneur, Jésus le fait lui-même, en son propre nom.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/jude/1-9.htm (epitimēsai, epitimaō)",
+    "https://biblehub.com/text/mark/1-25.htm (epetimēsen, epitimaō)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:11",
+   "action": "supprimer",
+   "idee": "Caïn, Balaam et Coré, figures des faux docteurs.",
+   "apres": "",
+   "raison": "Le verset aligne trois figures de l’Ancien Testament pour décrire les faux docteurs ; il ne porte pas de point de foi propre, et la note se réduisait à une liste de faits.",
+   "sources": []
+  },
+  {
+   "livre": "jude",
+   "ref": "1:12",
+   "action": "reecrire",
+   "idee": "Le repas fraternel lié au repas du Seigneur demande un cœur qui discerne le corps du Christ.",
+   "apres": "“Vos repas fraternels” traduit le grec *agapai*, les « agapes », repas que les premiers chrétiens prenaient ensemble. À Corinthe, le repas du Seigneur se prenait au cours d’un tel repas, et Paul reprochait déjà aux égoïstes de le défigurer : “ce n’est plus le repas du Seigneur que vous prenez” (1 Corinthiens 11:20). Les hommes que vise Jude font de même. Or “celui qui mange et boit sans discerner le corps mange et boit sa propre condamnation” (1 Corinthiens 11:29).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/26.htm (agapai, repas fraternels, Jude 1:12)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:14",
+   "action": "reecrire",
+   "idee": "C’est l’Église qui discerne les livres inspirés : citer un écrit ne le fait pas entrer dans l’Écriture.",
+   "apres": "Jude cite ici le livre d’Hénoch, un écrit juif que l’Église range parmi les apocryphes, hors des livres saints. Citer un texte ne le rend pas inspiré : Paul cite bien un poète grec devant les Athéniens (Actes 17:28). La lettre de Jude, elle, fait partie de l’Écriture. Le Catéchisme dit qui en décide : « C’est la Tradition apostolique qui a fait discerner à l’Église quels écrits devaient être comptés » dans la liste des livres saints (n° 120).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/cathen/01601a.htm (Livre d’Hénoch parmi les apocryphes d’origine juive)",
+    "https://www.vatican.va/archive/FRA0013/__PS.HTM (n° 120)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:17",
+   "action": "reecrire",
+   "idee": "La foi se mesure au témoignage des apôtres, que l’Église garde par leurs successeurs.",
+   "apres": "Jude renvoie ses lecteurs aux “paroles annoncées d’avance par les apôtres”, comme à la règle de la foi. Ce témoignage ne s’est pas éteint avec eux : le Catéchisme explique que, pour garder l’Évangile intact et vivant, les apôtres ont laissé pour successeurs les évêques et leur ont transmis leur charge d’enseigner (n° 77). Jésus l’avait dit à ses envoyés : “Celui qui vous écoute m’écoute” (Luc 10:16).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PL.HTM (n° 77)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:19",
+   "action": "reecrire",
+   "idee": "L’Esprit Saint fait l’unité de l’Église ; ceux qui divisent agissent sans lui.",
+   "apres": "“Livrés à eux-mêmes” traduit le grec *psychikoi*, des hommes qui ne vivent que de leurs forces naturelles. Paul emploie le même mot : “L’homme naturel n’accueille pas ce qui vient de l’Esprit de Dieu” (1 Corinthiens 2:14). Jude les reconnaît à un signe : ils “provoquent des divisions”. L’Esprit Saint est en effet « le principe de l’Unité de l’Église » (Catéchisme, n° 813) ; celui qui divise montre qu’il n’agit pas par lui.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/5591.htm (psychikos : 1 Corinthiens 2:14, Jude 1:19)",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 813)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "Le chrétien prie dans l’Esprit Saint, qui prie en lui.",
+   "apres": "Prier “dans l’Esprit Saint”, c’est laisser l’Esprit porter sa prière. Paul l’explique : “nous ne savons pas ce que nous devons demander pour prier comme il faut ; mais l’Esprit lui-même intercède pour nous” (Romains 8:26). La prière chrétienne commence là, puisque “nul ne peut dire : « Jésus est Seigneur », sinon sous l’action de l’Esprit Saint” (1 Corinthiens 12:3). Le Catéchisme cite cette parole quand il parle de la prière à l’Esprit Saint (n° 2670).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM (n° 2670)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:21",
+   "action": "reecrire",
+   "idee": "Dieu garde les siens, et il leur demande de se garder : sa grâce appelle la coopération de l’homme.",
+   "apres": "Jude a salué ses lecteurs comme “gardés pour Jésus Christ” (Jude 1:1), et il finira sur “celui qui peut vous garder” (Jude 1:24). Entre les deux, il leur demande : “gardez-vous dans l’amour de Dieu”. Dieu garde, et l’homme doit se garder : la grâce sollicite la liberté. Saint Augustin, cité par le Catéchisme, le résume : « Dieu nous a créés sans nous, il n’a pas voulu nous sauver sans nous » (n° 1847).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P63.HTM (n° 1847)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:22",
+   "action": "reecrire",
+   "idee": "Le doute involontaire est une épreuve qui appelle la pitié et l’aide.",
+   "apres": "Jude demande d’avoir pitié de ceux qui doutent. L’Église distingue deux doutes. Le doute volontaire « néglige ou refuse de tenir pour vrai ce que Dieu a révélé ». Le doute involontaire est une hésitation à croire, une peine devant les objections ou devant l’obscurité de la foi (Catéchisme, n° 2088). Celui qui doute ainsi n’a pas rejeté Dieu : il porte une épreuve, et la charité l’aide à la traverser.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P77.HTM (n° 2088)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:23",
+   "action": "reecrire",
+   "idee": "Le chrétien arrache le pécheur au péché en haïssant le péché et en aimant le pécheur.",
+   "apres": "Les mots de Jude rappellent une vision de Zacharie. Le grand prêtre Josué y est “un tison arraché au feu” (Zacharie 3:2), couvert d’“habits sales” (Zacharie 3:3), que l’ange lui ôte : “j’ai écarté de toi ta faute” (Zacharie 3:4). Le chrétien fait la même œuvre : il arrache le pécheur au feu en détestant le vêtement souillé, c’est-à-dire le péché. Saint Augustin demandait de corriger les fautes avec amour pour les personnes et haine du péché (Lettre 211, 11).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/1102211.htm (Lettre 211, 11)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:24",
+   "action": "reecrire",
+   "idee": "La persévérance finale est un don de Dieu, que l’on demande.",
+   "apres": "Jude ne compte pas sur la force de ses lecteurs : c’est Dieu qui “peut vous garder de toute chute”. Tenir jusqu’au bout est un don. Les enfants de l’Église, dit le Catéchisme, espèrent de Dieu leur Père « la grâce de la persévérance finale » (n° 2016) ; ils la demandent sans se croire sûrs d’eux-mêmes. Au terme, ils seront présentés “sans reproche et dans l’allégresse, devant sa gloire”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6V.HTM (n° 2016)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "jude",
+   "ref": "1:25",
+   "action": "reecrire",
+   "idee": "Toute louange monte au Père par Jésus Christ.",
+   "apres": "La gloire monte “au seul Dieu, notre Sauveur, par Jésus Christ notre Seigneur”. Paul achève sa lettre aux Romains de la même façon : “à Dieu, seul sage, par Jésus Christ, à lui la gloire pour les siècles !” (Romains 16:27). La prière chrétienne va au Père en passant par le Fils, et le Catéchisme le dit simplement : « Il n’est pas d’autre chemin de la prière chrétienne que le Christ » (n° 2664).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9A.HTM (n° 2664)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:1",
+   "action": "reecrire",
+   "idee": "Le livre dévoile Jésus Christ : il est à la fois celui qui révèle et celui qui est révélé.",
+   "apres": "Le titre du livre, en grec *apokalypsis*, veut dire « dévoilement » : on retire le voile qui cachait. “Révélation de Jésus Christ” s’entend de deux façons, toutes deux vraies : Jésus révèle, puisque Dieu lui a donné ce message, et il est révélé, puisque tout le livre conduit vers lui. Le Catéchisme le dit de toute la Révélation : le Christ est « la Parole unique, parfaite et indépassable du Père » (n° 65).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/602.htm (apokalypsis, « dévoilement »)",
+    "https://www.vatican.va/archive/FRA0013/__PI.HTM (n° 65)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:3",
+   "action": "reecrire",
+   "idee": "Quand l’Écriture est lue dans l’Église, c’est le Christ qui parle.",
+   "apres": "Le livre s’ouvre sur la première de ses sept béatitudes, et elle distingue “celui qui lit” de “ceux qui écoutent” : un lecteur proclame, une assemblée entend. L’Apocalypse était donc faite pour être lue dans l’assemblée des croyants. Le Catéchisme dit du Christ ce qui se passe alors : « Il est là présent dans sa parole, car c’est Lui qui parle tandis qu’on lit dans l’Église les Saintes Écritures » (n° 1088).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2R.HTM (n° 1088)",
+    "Sept béatitudes de l’Apocalypse (1:3 ; 14:13 ; 16:15 ; 19:9 ; 20:6 ; 22:7 ; 22:14), relevées dans la Chérubin",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:4",
+   "action": "reecrire",
+   "idee": "Dieu est « celui qui est » : son nom révélé à Moïse dit qu’il est l’Être même, et il vient vers son peuple.",
+   "apres": "Jean écrit ici un grec étrange : après la préposition traduite “de la part de”, il laisse le nom de Dieu au nominatif, *ho ōn*, sans le décliner, comme un nom propre. C’est le nom révélé à Moïse, que la Bible grecque rend par *ho ōn*, « celui qui est » : “Je suis celui qui suis” (Exode 3:14). Le Catéchisme lit dans ce nom « la vérité que Dieu seul EST » (n° 213). Jean ajoute : “qui était et qui vient”.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/revelation/1-4.htm (apo ho ōn, nominatif)",
+    "https://www.blueletterbible.org/lxx/exo/3/14/ (Septante : egō eimi ho ōn)",
+    "https://www.vatican.va/archive/FRA0013/__P17.HTM (n° 213)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:5",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité est le premier d’une multitude : sa résurrection est le principe de la nôtre.",
+   "apres": "“Premier-né des morts” : le Christ est sorti le premier du tombeau pour ne plus mourir, et d’autres naîtront après lui à la même vie. Paul parle de “prémices” (1 Corinthiens 15:20), la première part de la récolte, qui annonce tout le reste. Le Catéchisme en tire la conséquence : le Christ, premier-né d’entre les morts, « est le principe de notre propre résurrection » (n° 658).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1P.HTM (n° 658)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:6",
+   "action": "reecrire",
+   "idee": "Tous les baptisés partagent le sacerdoce du Christ, distinct du sacerdoce ministériel.",
+   "apres": "Au Sinaï, Dieu avait promis à Israël : “Vous serez pour moi un royaume de prêtres” (Exode 19:6). Le Christ accomplit cette promesse par son sang : les baptisés offrent à Dieu “des sacrifices spirituels” (1 Pierre 2:5). « Toute la communauté des croyants est, comme telle, sacerdotale » (Catéchisme, n° 1546). Ce sacerdoce commun et celui des prêtres ordonnés, précise le concile Vatican II, ont entre eux « une différence essentielle et non seulement de degré » (Lumen gentium, n° 10).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P4N.HTM (n° 1546-1547)",
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 10)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:7",
+   "action": "reecrire",
+   "idee": "Celui qui viendra juger est le Crucifié : le juge est le Rédempteur.",
+   "apres": "Jean réunit deux prophéties. Daniel voyait venir “avec les nuées du ciel, comme un Fils d’homme” (Daniel 7:13) ; Zacharie annonçait : “Ils regarderont vers moi, celui qu’ils ont transpercé” (Zacharie 12:10), parole que l’évangéliste rapporte à la croix (Jean 19:37). Celui qui vient juger est donc le Crucifié. Le Catéchisme le dit : le droit de juger les œuvres et les cœurs appartient au Christ « en tant que Rédempteur du monde » (n° 679).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1R.HTM (n° 679)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:8",
+   "action": "reecrire",
+   "idee": "La toute-puissance de Dieu, seul attribut nommé par le Credo, se montre surtout dans la miséricorde.",
+   "apres": "“Tout-Puissant” traduit le grec *Pantokratōr*, « celui qui règne sur tout ». C’est l’attribut que le Credo retient : « De tous les attributs divins, seule la Toute-Puissance de Dieu est nommée dans le Symbole » (Catéchisme, n° 268). Cette puissance va jusqu’au pardon. L’Église prie, au 26e dimanche du temps ordinaire : « Dieu, qui donnes la preuve suprême de ta puissance, lorsque tu patientes et prends pitié » (n° 277).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3841.htm (pantokratōr)",
+    "https://www.vatican.va/archive/FRA0013/__P19.HTM (n° 268, 277)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:9",
+   "action": "reecrire",
+   "idee": "On entre dans le Royaume en passant par l’épreuve, uni au Christ.",
+   "apres": "Jean partage avec ses frères “la détresse, la royauté et la persévérance en Jésus”. Le grec réunit ces trois mots sous un seul article : l’épreuve et le Royaume vont ensemble. Paul et Barnabé le disaient aux disciples : “c’est par bien des épreuves qu’il nous faut entrer dans le règne de Dieu” (Actes 14:22), avec les deux mêmes mots grecs, *thlipsis* et *basileia*. Les croyants sont héritiers avec le Christ, “si du moins nous souffrons avec lui pour être aussi glorifiés avec lui” (Romains 8:17).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/revelation/1-9.htm (un seul article ; thlipsis, basileia, hypomonē)",
+    "https://biblehub.com/text/acts/14-22.htm (thlipsis, basileia)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:10",
+   "action": "reecrire",
+   "idee": "Le jour du Seigneur et le repas du Seigneur portent le même nom : le dimanche est le jour de l’Eucharistie.",
+   "apres": "Le grec dit *kyriakē hēmera*, « le jour qui appartient au Seigneur ». Le Nouveau Testament n’emploie l’adjectif *kyriakos* qu’une autre fois, pour “le repas du Seigneur”, l’Eucharistie (1 Corinthiens 11:20). Le jour et le repas portent le même nom : le premier jour de la semaine, jour de la Résurrection, les chrétiens étaient “réunis pour rompre le pain” (Actes 20:7). Le Catéchisme le redit : « La célébration dominicale du Jour et de l’Eucharistie du Seigneur est au cœur de la vie de l’Église » (n° 2177).",
+   "raison": "",
+   "sources": [
+    "/tmp/opus/v3/fixes.json (texte définitif)"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:13",
+   "action": "reecrire",
+   "idee": "Le Christ ressuscité est le grand prêtre qui intercède sans cesse.",
+   "apres": "La “longue robe” traduit le grec *podērēs*, « qui descend jusqu’aux pieds ». La Bible grecque emploie ce mot pour les vêtements que portent Aaron et ses fils, les prêtres (Exode 28:4). Le Fils d’homme apparaît donc vêtu en prêtre. « Au ciel le Christ exerce en permanence son sacerdoce », dit le Catéchisme (n° 662) : il est “toujours vivant pour intercéder en leur faveur” (Hébreux 7:25).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/4158.htm (podērēs ; Septante, Exode 28:4)",
+    "https://www.vatican.va/archive/FRA0013/__P1Q.HTM (n° 662)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:16",
+   "action": "reecrire",
+   "idee": "Le Christ juge par sa parole, le glaive qui sort de sa bouche.",
+   "apres": "Le glaive sort de la bouche du Christ : c’est une parole. Le Serviteur d’Isaïe disait déjà : “Il a fait de ma bouche une épée tranchante” (Isaïe 49:2), et la lettre aux Hébreux le redit de la parole de Dieu, “plus tranchante qu’aucune épée à deux tranchants” (Hébreux 4:12). Le Christ juge par ce qu’il dit. Il l’avait annoncé : “la parole que j’ai dite, c’est elle qui le jugera au dernier jour” (Jean 12:48).",
+   "raison": "",
+   "sources": [
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:18",
+   "action": "reecrire",
+   "idee": "Par sa mort, le Christ a vaincu la mort et en détient les clés.",
+   "apres": "“J’étais mort” : le Vivant a vraiment traversé la mort, et il en revient avec ses clés, c’est-à-dire avec le pouvoir sur elle. La lettre aux Hébreux explique comment : en mourant, il a réduit à l’impuissance “celui qui détenait le pouvoir de la mort, c’est-à-dire le diable” (Hébreux 2:14). Le Catéchisme cite ce verset quand il parle de la descente du Christ aux enfers : ressuscité, il « détient la clef de la mort et de l’Hadès » (n° 635), le séjour des morts.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1O.HTM (n° 635)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "1:20",
+   "action": "reecrire",
+   "idee": "L’Église porte une lumière qui vient du Christ.",
+   "apres": "Les sept Églises sont des chandeliers : elles portent une lumière dont elles ne sont pas la source. Le Christ se tient au milieu d’elles (Apocalypse 1:13). Le concile Vatican II ouvre sa constitution sur l’Église par ces mots : « Le Christ est la lumière des peuples », et il parle de « la clarté du Christ qui resplendit sur le visage de l’Église » (Lumen gentium, n° 1). L’Église qui ne se convertit pas, le Christ menace de lui ôter son chandelier (Apocalypse 2:5).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html (n° 1)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "2:4",
+   "action": "reecrire",
+   "idee": "Même une Église fidèle doit se convertir sans cesse : c’est la seconde conversion.",
+   "apres": "L’Église d’Éphèse a les œuvres, la peine, la persévérance et la vigilance contre les faux apôtres (Apocalypse 2:2). Le Christ lui reproche pourtant d’avoir “abandonné ton premier amour” et l’appelle à se convertir (Apocalypse 2:5). Des baptisés fidèles ont donc encore à se convertir. Le Catéchisme parle d’une « seconde conversion », qu’il appelle « une tâche ininterrompue pour toute l’Église » (n° 1428).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P44.HTM (n° 1428)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "2:6",
+   "action": "supprimer",
+   "idee": "Les Nicolaïtes.",
+   "apres": "",
+   "raison": "Le verset nomme un groupe historique ; la note donnait l’identification de saint Irénée sans point de foi propre. Le discernement face aux faux enseignements est porté par la note d’Apocalypse 2:20.",
+   "sources": []
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "2:7",
+   "action": "reecrire",
+   "idee": "Le Christ rend au vainqueur l’accès à la vie que l’homme avait perdue au paradis.",
+   "apres": "Après la faute, Dieu avait posté les chérubins “pour garder le chemin de l’arbre de la vie” (Genèse 3:24). Le Christ rouvre ce chemin : au vainqueur, il donne à manger de cet arbre, “dans le paradis de Dieu”. Le grec *paradeisos* est le mot que Jésus emploie sur la croix pour le larron : “aujourd’hui, avec moi, tu seras dans le paradis” (Luc 23:43). Ce qu’Adam a perdu, le Christ le rend à ceux qui lui restent fidèles.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/3857.htm (paradeisos : Luc 23:43, 2 Corinthiens 12:4, Apocalypse 2:7)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "2:9",
+   "action": "reecrire",
+   "idee": "Ce verset ne permet aucune condamnation du peuple juif : l’appel de Dieu à Israël est irrévocable.",
+   "apres": "La communauté de Smyrne subit les insultes de certains qui se disent Juifs. Le Christ juge ici des calomniateurs précis, non un peuple. L’Église l’enseigne : « les Juifs ne doivent pas, pour autant, être présentés comme réprouvés par Dieu ni maudits » (concile Vatican II, Nostra aetate, n° 4). Paul le disait d’Israël : “les dons de Dieu et son appel sont irrévocables” (Romains 11:29), et le Catéchisme cite cette parole en parlant du lien de l’Église avec le peuple juif (n° 839).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html (n° 4)",
+    "https://www.vatican.va/archive/FRA0013/__P23.HTM (n° 839)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "2:10",
+   "action": "reecrire",
+   "idee": "Le mal reste borné par Dieu : l’épreuve a une mesure.",
+   "apres": "Le diable va frapper, mais pour “dix jours” : un temps compté, fixé d’avance. Le Christ annonce l’épreuve et en donne la limite. Le Catéchisme l’enseigne : « La puissance de Satan n’est cependant pas infinie » ; il n’est qu’une créature (n° 395). Paul en tirait sa confiance : “Dieu est fidèle : il ne permettra pas que vous soyez tentés au-delà de vos forces” (1 Corinthiens 10:13). Au bout de la fidélité attend “la couronne de la vie”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1D.HTM (n° 395)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "2:13",
+   "action": "reecrire",
+   "idee": "Le martyr reçoit le titre même du Christ : il est son témoin fidèle.",
+   "apres": "Le Christ appelle Antipas “mon témoin fidèle”, le titre qu’il porte lui-même dès le début du livre, “le témoin fidèle” (Apocalypse 1:5). Le grec *martys*, « témoin », a donné notre mot « martyr » : Antipas a rendu témoignage jusqu’à la mort. Il a suivi son Maître, qui “a rendu témoignage devant Ponce Pilate” (1 Timothée 6:13). Celui qui meurt pour le Christ porte le même nom que lui, parce qu’il a rendu le même témoignage.",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/revelation/2-13.htm (ho martys mou ho pistos mou)",
+    "https://biblehub.com/greek/3144.htm (martys, « martyr », Apocalypse 2:13)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "2:17",
+   "action": "reecrire",
+   "idee": "Chaque personne reçoit de Dieu un nom unique, qui resplendira dans le Royaume.",
+   "apres": "Le caillou blanc porte “un nom nouveau, que nul ne connaît, sinon celui qui le reçoit” : un nom donné par Dieu, propre à une seule personne. Le Catéchisme cite ce verset et le commente : « Le nom reçu est un nom d’éternité. » Dans le Royaume, ajoute-t-il, « le caractère mystérieux et unique de chaque personne marquée du nom de Dieu resplendira en pleine lumière » (n° 2159).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P7F.HTM (n° 2159)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "2:20",
+   "action": "reecrire",
+   "idee": "Une parole qui se dit prophétique se discerne dans l’Église, sous l’autorité des pasteurs.",
+   "apres": "Le nom de Jézabel rappelle la reine qui entraîna Achab dans le culte de Baal (1 Rois 16:31). Cette femme “se dit prophétesse”, et le Christ reproche à l’Église de Thyatire de la laisser faire. Une parole qui se réclame de l’Esprit doit être éprouvée. Le Catéchisme l’enseigne : « Aucun charisme ne dispense de la référence et de la soumission aux Pasteurs de l’Église », à qui il revient « de tout éprouver pour retenir ce qui est bon » (n° 801).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P22.HTM (n° 801)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:1",
+   "action": "reecrire",
+   "idee": "Le péché mortel tue la vie de la grâce, même sous les apparences de la vie.",
+   "apres": "Sardes a la réputation d’être vivante ; le grec dit littéralement « tu as un nom, que tu vis ». Le Christ voit plus loin que le nom. La vie dont il parle est celle de la grâce, et l’Église enseigne que le péché mortel la détruit : il « détruit la charité dans le cœur de l’homme par une infraction grave à la loi de Dieu » (Catéchisme, n° 1855). On peut garder les apparences d’une vie chrétienne après l’avoir perdue. Le Christ appelle Sardes à la vigilance (Apocalypse 3:2).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/text/revelation/3-1.htm (onoma echeis hoti zēs)",
+    "https://www.vatican.va/archive/FRA0013/__P66.HTM (n° 1855)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:3",
+   "action": "supprimer",
+   "idee": "Le Christ vient comme un voleur.",
+   "apres": "",
+   "raison": "La venue du Christ « comme un voleur » est portée par la note d’Apocalypse 16:15 ; l’appel à la conversion des Églises est porté par les notes d’Apocalypse 2:4 et 3:19.",
+   "sources": []
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:5",
+   "action": "reecrire",
+   "idee": "Le vêtement blanc du vainqueur est celui du baptême : le baptisé a revêtu le Christ.",
+   "apres": "Le vainqueur sera “revêtu de vêtements blancs”. Au baptême, l’Église remet au nouveau baptisé un vêtement blanc, et le Catéchisme en donne le sens : il signifie que le baptisé a revêtu le Christ et qu’il est ressuscité avec lui (n° 1243). Paul l’écrit aux baptisés : “vous avez revêtu le Christ” (Galates 3:27). Ce que le baptême commence, la fidélité le garde jusqu’au jour où le Christ reconnaîtra le nom du vainqueur “devant mon Père”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3E.HTM (n° 1243)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:7",
+   "action": "reecrire",
+   "idee": "Le Christ détient la clé du Royaume et en confie le pouvoir à Pierre.",
+   "apres": "La “clé de David” vient d’Isaïe : Dieu annonce qu’il remettra à son serviteur Élyaqim “la clé de la maison de David : ce qu’il ouvre, nul ne le fermera” (Isaïe 22:22). Le Christ détient ce pouvoir sur le Royaume, et il le confie à Pierre : “Je te donnerai les clés du royaume des Cieux” (Matthieu 16:19). Ce pouvoir des clés, précise le Catéchisme, « désigne l’autorité pour gouverner la maison de Dieu, qui est l’Église » (n° 553).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1I.HTM (n° 553)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:14",
+   "action": "reecrire",
+   "idee": "Le Christ est l’Amen de Dieu : en lui toutes ses promesses sont tenues.",
+   "apres": "Le Christ prend pour nom “l’Amen”. Ce mot hébreu, qu’on dit à la fin des prières, veut dire « ferme », « sûr » : ce sur quoi l’on peut s’appuyer. Paul l’avait écrit : “Toutes les promesses de Dieu ont en effet leur « oui » en lui ; c’est pourquoi, par lui, nous disons l’Amen à Dieu” (2 Corinthiens 1:20). Le Catéchisme le dit à son tour : le Christ est l’Amen définitif de l’amour du Père pour nous (n° 1065).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/281.htm (amēn, de l’hébreu, « ferme », « digne de foi » ; Apocalypse 3:14)",
+    "https://www.vatican.va/archive/FRA0013/__P2N.HTM (n° 1065)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:16",
+   "action": "reecrire",
+   "idee": "La tiédeur naît de l’illusion de se suffire à soi-même.",
+   "apres": "La tiédeur de Laodicée a une cause, que le Christ nomme au verset suivant : “Je suis riche, j’ai fait fortune, je ne manque de rien” (Apocalypse 3:17). Celui qui croit ne manquer de rien n’attend plus rien de Dieu. Le Catéchisme décrit une tentation voisine dans la prière, l’acédie, « une forme de dépression due au relâchement de l’ascèse », à laquelle la présomption ouvre la porte (n° 2733). Le remède commence quand on se reconnaît “pauvre, aveugle et nu”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P9L.HTM (n° 2733)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:19",
+   "action": "reecrire",
+   "idee": "Dieu corrige ceux qu’il aime : la correction est un signe de son amour de Père.",
+   "apres": "“Tous ceux que j’aime, je les reprends” : le Christ reprend la parole des Proverbes, “le Seigneur reprend celui qu’il aime, comme un père le fils qu’il chérit” (Proverbes 3:12). La lettre aux Hébreux l’applique aux épreuves des croyants : “le Seigneur corrige celui qu’il aime” (Hébreux 12:6). Les reproches durs adressés à Laodicée viennent donc d’un amour de père, qui refuse de laisser son enfant dans sa tiédeur.",
+   "raison": "",
+   "sources": [
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:20",
+   "action": "reecrire",
+   "idee": "Le Christ frappe et attend la réponse libre de l’homme.",
+   "apres": "Le Christ frappe et attend qu’on lui ouvre, comme le bien-aimé du Cantique : “La voix de mon bien-aimé ! Il frappe : « Ouvre-moi »” (Cantique des cantiques 5:2). Il ne force pas la porte. Le Catéchisme le dit de toute la vie de la grâce : « La libre initiative de Dieu réclame la libre réponse de l’homme » (n° 2002). À celui qui ouvre, il promet le repas partagé, où chacun reçoit l’autre chez soi.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6T.HTM (n° 2002)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "3:21",
+   "action": "reecrire",
+   "idee": "Le Christ fait partager sa victoire et sa royauté à ceux qui lui sont unis.",
+   "apres": "Le Christ promet au vainqueur de s’asseoir “avec moi sur mon trône”, comme lui-même siège avec son Père. Il partage sa victoire. Paul le dit déjà commencé pour les baptisés : Dieu “nous a fait asseoir dans les cieux, dans le Christ Jésus” (Éphésiens 2:6). Le Catéchisme cite saint Thomas d’Aquin : « Le Fils unique de Dieu, voulant que nous participions à sa divinité, assuma notre nature » (n° 460).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1G.HTM (n° 460)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "4:2",
+   "action": "reecrire",
+   "idee": "La liturgie de la terre participe à la liturgie éternelle du ciel.",
+   "apres": "Jean, “saisi en esprit”, voit d’abord un trône et quelqu’un qui y siège : le ciel est tout entier tourné vers Dieu. Le Catéchisme part de ce verset pour décrire la liturgie du ciel, célébrée autour de Dieu par le Christ, les anges et les saints (n° 1137-1138). L’Église de la terre y a part : c’est « à cette Liturgie éternelle que l’Esprit et l’Église nous font participer » quand nous célébrons les sacrements (n° 1139).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P32.HTM (n° 1137-1139)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "4:4",
+   "action": "reecrire",
+   "idee": "L’ancienne et la nouvelle Alliance forment ensemble le peuple de Dieu rassemblé autour de son trône.",
+   "apres": "Vingt-quatre Anciens, c’est deux fois douze. Saint Victorin de Poetovio, évêque mort martyr sans doute en 303, y voyait dans son commentaire de l’Apocalypse les douze patriarches et les douze apôtres. Les deux Alliances entourent ensemble le trône : Israël et l’Église forment un seul peuple de Dieu. Jésus avait promis aux Douze de siéger “sur douze trônes pour juger les douze tribus d’Israël” (Matthieu 19:28).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0712.htm (Commentaire de l’Apocalypse, ch. 4)",
+    "https://www.newadvent.org/cathen/15414a.htm (Victorin, évêque de Pettau, martyr probablement en 303)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "4:7",
+   "action": "reecrire",
+   "idee": "Les quatre évangiles annoncent un seul Évangile, tenu ensemble par un seul Esprit.",
+   "apres": "Les quatre Vivants reprennent ceux d’Ézéchiel, qui avaient une face d’homme, de lion, de taureau et d’aigle (Ézéchiel 1:10). Saint Irénée de Lyon, au IIe siècle, y reconnaît les quatre évangiles. Il en tire une règle : le Verbe nous a donné l’Évangile sous quatre formes, tenu ensemble par un seul Esprit, et les évangiles ne peuvent être ni plus ni moins de quatre (Contre les hérésies, III, 11, 8). L’Église reçoit les quatre récits parce qu’ils annoncent un seul Christ.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103311.htm (Contre les hérésies, III, 11, 8)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "4:8",
+   "action": "reecrire",
+   "idee": "À la messe, l’Église chante avec le ciel le trois fois Saint.",
+   "apres": "Le chant des Vivants est celui que les séraphins criaient devant Isaïe : “Saint, saint, saint, le Seigneur de l’univers !” (Isaïe 6:3). L’Église le reprend à chaque messe, à la fin de la préface. Le Catéchisme explique que toute la communauté s’unit alors à la louange que l’Église du ciel, « les anges et tous les saints, chantent au Dieu trois fois Saint » (n° 1352). Sur la terre, la messe rejoint ce chant qui ne cesse pas, “jour et nuit, sans repos”.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P3V.HTM (n° 1352)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "4:10",
+   "action": "reecrire",
+   "idee": "Les mérites des saints sont des dons de Dieu, et ils les lui rendent.",
+   "apres": "Les Anciens jettent leurs couronnes devant le trône : ils rendent à Dieu la victoire qu’il leur a donnée. Le Catéchisme place en tête de son enseignement sur le mérite la préface des saints, qui reprend saint Augustin : « Tu es glorifié dans l’assemblée des Saints : lorsque tu couronnes leurs mérites, tu couronnes tes propres dons » (avant le n° 2006). Le bien que font les saints leur appartient vraiment, et c’est la grâce de Dieu qui l’a rendu possible.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P6U.HTM (citation de la préface avant le n° 2006)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "4:11",
+   "action": "reecrire",
+   "idee": "Dieu a créé librement, par sa seule volonté, pour faire participer les créatures à sa bonté.",
+   "apres": "Les Anciens donnent la raison de leur louange : Dieu a tout créé, et c’est “par ta volonté” que les choses existent. Rien ne l’y obligeait. Le Catéchisme cite ce verset pour enseigner que le monde « procède de la volonté libre de Dieu qui a voulu faire participer les créatures à son être, sa sagesse et sa bonté » (n° 295). La créature reçoit l’existence comme un don voulu, et elle en rend gloire à Dieu.",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P1A.HTM (n° 295)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "5:1",
+   "action": "reecrire",
+   "idee": "Seul le Christ ouvre le sens des Écritures et du dessein de Dieu.",
+   "apres": "Personne ne peut ouvrir le livre scellé, et Jean en pleure (Apocalypse 5:4). Seul l’Agneau immolé l’ouvrira. Au soir de Pâques, Jésus avait fait la même chose pour ses disciples : “il leur ouvrit l’intelligence pour comprendre les Écritures” (Luc 24:45). Le Catéchisme dit que l’Écriture est une en raison de l’unité du dessein de Dieu, « dont le Christ Jésus est le centre et le cœur, ouvert depuis sa Pâque » (n° 112).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__PR.HTM (n° 112)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "5:5",
+   "action": "ajouter",
+   "idee": "Le Messie promis, lion de Juda et racine de David, a vaincu comme un agneau immolé.",
+   "apres": "L’Ancien annonce un lion : “le lion de la tribu de Juda, la racine de David”. Ce sont deux titres du Messie, tirés de la bénédiction de Jacob, “Juda est un jeune lion” (Genèse 49:9), et d’Isaïe, “la racine de Jessé se dressera comme un étendard pour les peuples” (Isaïe 11:10). Jean regarde, et il voit un agneau “comme immolé” (Apocalypse 5:6). La victoire du lion, c’est la croix : le Messie a vaincu en donnant sa vie.",
+   "raison": "",
+   "sources": [
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "5:6",
+   "action": "reecrire",
+   "idee": "L’Agneau est immolé et vivant : le sacrifice du Christ demeure présent pour toujours.",
+   "apres": "L’Agneau est “debout”, vivant, et pourtant “comme immolé” : il porte encore les marques de sa mort, comme le Ressuscité montrait ses mains à Thomas (Jean 20:27). Son sacrifice ne s’efface pas dans le passé. Le Catéchisme le dit du Mystère pascal : il « ne peut pas rester seulement dans le passé », car « tout ce que le Christ est, et tout ce qu’Il a fait et souffert pour tous les hommes, participe de l’éternité divine » (n° 1085).",
+   "raison": "",
+   "sources": [
+    "https://www.vatican.va/archive/FRA0013/__P2R.HTM (n° 1085)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "5:9",
+   "action": "reecrire",
+   "idee": "Le Christ a payé de son sang le rachat de tous les hommes, sans exception.",
+   "apres": "“Tu as racheté” traduit le grec *agorazō*, « acheter au marché ». Le prix est dit : “par ton sang”. Paul emploie le même verbe : “vous avez été rachetés à grand prix” (1 Corinthiens 6:20). Les rachetés viennent “de toute tribu, langue, peuple et nation” : nul n’est exclu de ce rachat. L’Église l’a enseigné au concile de Quiercy, en 853 : « Il n’y a, il n’y a eu et il n’y aura aucun homme pour qui le Christ n’ait pas souffert » (Catéchisme, n° 605).",
+   "raison": "",
+   "sources": [
+    "https://biblehub.com/greek/59.htm (agorazō : Apocalypse 5:9, 1 Corinthiens 6:20)",
+    "https://www.vatican.va/archive/FRA0013/__P1L.HTM (n° 605)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "6:1",
+   "action": "supprimer",
+   "idee": "L’Agneau ouvre les sceaux : il est maître de l’histoire.",
+   "apres": "",
+   "raison": "L’idée du Christ vainqueur et maître de l’histoire est portée par la note d’Apocalypse 6:2, et l’ouverture du livre par l’Agneau par celle de 5:1 ; le verset n’ajoute pas de point de foi propre.",
+   "sources": []
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "6:2",
+   "action": "reecrire",
+   "idee": "Le Christ a déjà vaincu, et sa victoire avance dans l’histoire jusqu’à la fin.",
+   "apres": "Saint Irénée de Lyon, au IIe siècle, reconnaît dans ce cavalier le Christ lui-même : c’est de lui que Jean dit qu’il “partit en vainqueur, pour vaincre encore” (Contre les hérésies, IV, 21, 3). Le livre appuie cette lecture : plus loin, le cavalier du cheval blanc s’appelle “Fidèle et Véritable” (Apocalypse 19:11). Le Christ a vaincu à la croix, et sa victoire se poursuit jusqu’à son retour.",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/0103421.htm (Contre les hérésies, IV, 21, 3)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "apocalypse",
+   "ref": "6:9",
+   "action": "reecrire",
+   "idee": "La mort des martyrs est unie au sacrifice du Christ.",
+   "apres": "Les âmes des martyrs reposent “sous l’autel” : leur mort est jointe au sacrifice offert sur l’autel. Saint Ambroise de Milan en fit un geste. Il déposa les reliques des martyrs Gervais et Protais sous l’autel de sa basilique, et il en donna la raison : le Christ est sur l’autel, lui qui a souffert pour tous ; eux sont sous l’autel, eux qui ont été rachetés par sa Passion (Lettre 22, 13).",
+   "raison": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/340922.htm (Lettre 22, 2 et 13)",
+    "Chérubin du site (contenu/bible.json), citations vérifiées par script"
+   ]
+  }
+ ]
+}
