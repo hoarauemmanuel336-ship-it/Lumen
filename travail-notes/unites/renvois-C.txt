@@ -1,0 +1,46 @@
+unité 28  joel 1:3  renvoie à Psaumes 78:4-6 : pas de note
+unité 28  amos 3:12  renvoie à Exode 22:12 : pas de note
+unité 28  amos 5:25  renvoie à Actes 7:42-43 : pas de note
+unité 29  jonas 3:8  renvoie à Jonas 3:10 : pas de note
+unité 29  michee 4:1  renvoie à Michée 4:1-3 : pas de note
+unité 29  michee 4:2  renvoie à Michée 4:1-3 : pas de note
+unité 29  michee 4:2  renvoie à Isaïe 2:3 : pas de note
+unité 29  michee 5:3  renvoie à Matthieu 2:6 : pas de note
+unité 33  marc 3:31  renvoie à Marc 15:40 : pas de note
+unité 33  marc 15:21  renvoie à Romains 16:13 : pas de note
+unité 36  jean 7:5  renvoie à Marc 3:31 : pas de note
+unité 36  jean 10:22  renvoie à Jean 10:22 : pas de note
+unité 36  jean 10:34  renvoie à Jean 10:35-36 : pas de note
+unité 40  romains 7:24  renvoie à Romains 7:25 : pas de note
+unité 41  romains 9:18  renvoie à Exode 8:11 : pas de note
+unité 43  2-corinthiens 11:24  renvoie à Deutéronome 25:3 : pas de note
+unité 44  galates 1:19  renvoie à Genèse 13:8 : pas de note
+unité 44  ephesiens 1:20  renvoie à Hébreux 10:12 : pas de note
+unité 45  ephesiens 5:23  renvoie à Éphésiens 1:22 : pas de note
+unité 46  colossiens 3:23  renvoie à Éphésiens 6:7 : pas de note
+unité 46  colossiens 4:10  renvoie à 2 Timothée 4:11 : pas de note
+unité 46  colossiens 4:15  renvoie à Philémon 1:2 : pas de note
+unité 46  1-thessaloniciens 5:3  renvoie à 1 Thessaloniciens 5:2 : pas de note
+unité 47  2-thessaloniciens 1:2  renvoie à 1 Thessaloniciens 1:1 : pas de note
+unité 47  2-thessaloniciens 3:13  renvoie à Galates 6:9 : pas de note
+unité 48  tite 1:16  renvoie à Jacques 2:17 : pas de note
+unité 49  hebreux 10:23  renvoie à Hébreux 6:18 : pas de note
+unité 49  hebreux 11:29  renvoie à 1 Corinthiens 10:2 : pas de note
+unité 49  hebreux 11:31  renvoie à Matthieu 1:5 : pas de note
+unité 49  hebreux 12:6  renvoie à Hébreux 12:10 : pas de note
+unité 49  hebreux 13:2  renvoie à Matthieu 25:35 : pas de note
+unité 50  jacques 1:5  renvoie à Luc 11:13 : pas de note
+unité 50  jacques 2:14  renvoie à Jacques 2:17 : pas de note
+unité 50  jacques 2:17  renvoie à Jacques 2:14 : pas de note
+unité 50  jacques 2:21  renvoie à Jacques 2:22 : pas de note
+unité 50  jacques 3:5  renvoie à Jacques 3:2 : pas de note
+unité 50  jacques 3:5  renvoie à Jacques 3:9 : pas de note
+unité 50  jacques 3:5  renvoie à Jacques 4:11 : pas de note
+unité 50  jacques 3:9  renvoie à Jacques 3:10 : pas de note
+unité 50  jacques 4:5  renvoie à Exode 34:14 : pas de note
+unité 50  jacques 5:12  renvoie à Matthieu 5:37 : pas de note
+unité 50  1-pierre 2:11  renvoie à Hébreux 11:13 : pas de note
+unité 50  1-pierre 2:12  renvoie à Matthieu 5:16 : pas de note
+unité 50  1-pierre 4:9  renvoie à Hébreux 13:2 : pas de note
+unité 50  1-pierre 4:9  renvoie à Matthieu 25:35 : pas de note
+unité 51  1-jean 2:6  renvoie à Jean 15:4 : pas de note

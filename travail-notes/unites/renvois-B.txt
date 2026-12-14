@@ -1,0 +1,41 @@
+unité 1  genese 35:19  renvoie à Matthieu 2:18 : pas de note
+unité 4  levitique 27:26  renvoie à Luc 2:23 : pas de note
+unité 5  deuteronome 5:16  renvoie à Éphésiens 6:2 : pas de note
+unité 5  deuteronome 10:19  renvoie à Matthieu 25:35 : pas de note
+unité 5  deuteronome 22:12  renvoie à Matthieu 9:20 : pas de note
+unité 5  deuteronome 24:15  renvoie à Jacques 5:4 : pas de note
+unité 6  deuteronome 30:11  renvoie à Deutéronome 30:14 : pas de note
+unité 6  deuteronome 30:11  renvoie à Romains 10:8 : pas de note
+unité 6  deuteronome 31:6  renvoie à Deutéronome 31:8 : pas de note
+unité 6  deuteronome 31:6  renvoie à Josué 1:5 : pas de note
+unité 6  josue 11:6  renvoie à Psaumes 20:8 : pas de note
+unité 6  josue 21:45  renvoie à 1 Rois 8:56 : pas de note
+unité 8  2-samuel 2:1  renvoie à 1 Samuel 23:2 : pas de note
+unité 8  2-samuel 2:1  renvoie à 2 Samuel 5:19 : pas de note
+unité 8  2-samuel 5:23  renvoie à 2 Samuel 2:1 : pas de note
+unité 9  1-rois 7:48  renvoie à Exode 25:30 : pas de note
+unité 10  2-rois 15:29  renvoie à Matthieu 4:13-16 : pas de note
+unité 10  2-rois 17:15  renvoie à Psaumes 115:8 : pas de note
+unité 10  2-rois 19:31  renvoie à Romains 11:5 : pas de note
+unité 10  1-chroniques 2:12  renvoie à Romains 15:12 : pas de note
+unité 10  1-chroniques 13:10  renvoie à 1 Chroniques 15:13 : pas de note
+unité 10  1-chroniques 20:3  renvoie à 2 Samuel 12:31 : pas de note
+unité 10  1-chroniques 21:15  renvoie à Jonas 3:10 : pas de note
+unité 10  1-chroniques 28:19  renvoie à Hébreux 8:5 : pas de note
+unité 10  1-chroniques 28:19  renvoie à Hébreux 8:5 : pas de note
+unité 10  1-chroniques 29:15  renvoie à Hébreux 11:13 : pas de note
+unité 10  1-chroniques 29:15  renvoie à Hébreux 11:13 : pas de note
+unité 11  2-chroniques 36:21  renvoie à Lévitique 26:34 : pas de note
+unité 11  2-chroniques 36:21  renvoie à Jérémie 25:11 : pas de note
+unité 14  1-maccabees 4:54  renvoie à 2 Maccabées 10:3 : pas de note
+unité 14  1-maccabees 7:41  renvoie à 2 Rois 19:35 : pas de note
+unité 14  2-maccabees 10:3  renvoie à 1 Maccabées 4:54 : pas de note
+unité 20  ecclesiastique 5:11  renvoie à Jacques 1:19 : pas de note
+unité 21  ecclesiastique 20:29  renvoie à Exode 23:8 : pas de note
+unité 24  jeremie 21:8  renvoie à Jérémie 21:9 : pas de note
+unité 24  jeremie 22:13  renvoie à Jacques 5:4 : pas de note
+unité 25  jeremie 52:13  renvoie à 2 Rois 25:9 : pas de note
+unité 25  lamentations 3:32  renvoie à Hébreux 12:6 : pas de note
+unité 25  lamentations 3:36  renvoie à 2 Rois 21:16 : pas de note
+unité 25  baruch 4:6  renvoie à Hébreux 12:6 : pas de note
+unité 25  baruch 6:72  renvoie à 1 Jean 5:21 : pas de note

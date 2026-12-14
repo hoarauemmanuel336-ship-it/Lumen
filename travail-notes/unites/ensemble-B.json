@@ -1,0 +1,354 @@
+{
+ "decisions": [
+  {
+   "unite": 1,
+   "livre": "genese",
+   "ref": "35:19",
+   "action": "raison",
+   "texte": "",
+   "raison": "La mort de Rachel près de Bethléem ne porte pas de point de foi propre ; la plainte de Rachel est portée par la note de Jérémie 31:15, qui la relie à Matthieu 2:18.",
+   "sources": [],
+   "remarque": "Matthieu 2:18 n’a pas de note ; la note de Jérémie 31:15 (unité 24) existe et porte la plainte de Rachel avec Matthieu 2:18. La raison nommait Matthieu 2:18 comme lieu de l’idée : elle nomme maintenant la seule note qui existe."
+  },
+  {
+   "unite": 4,
+   "livre": "levitique",
+   "ref": "27:26",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison dit « Idée portée par Nombres 3:13 » : cette note existe (unité 4) et cite Luc 2:23, que la raison ne fait que mentionner."
+  },
+  {
+   "unite": 5,
+   "livre": "deuteronome",
+   "ref": "5:16",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "L’idée est portée par la note d’Exode 20:12 (unité 2), qui existe et porte *kabbed* et Éphésiens 6:2 ; Éphésiens 6:2 n’est cité que comme appui."
+  },
+  {
+   "unite": 5,
+   "livre": "deuteronome",
+   "ref": "10:19",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La note de Lévitique 19:34 (unité 3) existe et cite Matthieu 25:35 ; ce dernier n’est qu’un appui cité."
+  },
+  {
+   "unite": 5,
+   "livre": "deuteronome",
+   "ref": "22:12",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La note de Nombres 15:38 (unité 4) existe et cite Matthieu 9:20 ; ce dernier n’est qu’un appui cité."
+  },
+  {
+   "unite": 5,
+   "livre": "deuteronome",
+   "ref": "24:15",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La note de Lévitique 19:13 (unité 3) existe et cite Jacques 5:4 et le n° 1867 ; Jacques 5:4 n’est qu’un appui cité."
+  },
+  {
+   "unite": 6,
+   "livre": "deuteronome",
+   "ref": "30:11",
+   "action": "raison",
+   "texte": "",
+   "raison": "Doublon de 30:6, cinq versets plus haut : « ce que Dieu commande, il le rend possible par sa grâce » et « l’amour qu’il commande, il le donnera » sont la même idée, mieux portée par 30:6, où Dieu promet d’agir lui-même. La lecture que Paul fait de ce passage (la parole “dans ta bouche et dans ton cœur”, Deutéronome 30:14) est portée par la note de Romains 10:10, sur la foi crue du cœur et confessée de la bouche.",
+   "sources": [],
+   "remarque": "La note de 30:6 existe (unité 6). Romains 10:8 a été supprimé (unité 41) au profit de Romains 10:9 et 10:10 ; la note de Romains 10:10 existe et porte le cœur et la bouche. Deutéronome 30:14 n’a pas de note, mais la raison ne le donnait que comme citation : seul le renvoi à Romains 10:8 est corrigé."
+  },
+  {
+   "unite": 6,
+   "livre": "deuteronome",
+   "ref": "31:6",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison dit l’idée portée par Hébreux 13:5 : cette note existe (unité 49), cite la même promesse (sous sa forme de Josué 1:5) et en tire le détachement de l’argent, comme l’ancienne note de Deutéronome 31:6. Deutéronome 31:8 et Josué 1:5 sont seulement cités (« elle revient aussi »)."
+  },
+  {
+   "unite": 6,
+   "livre": "josue",
+   "ref": "11:6",
+   "action": "raison",
+   "texte": "",
+   "raison": "Couper les jarrets des chevaux et brûler les chars, c’est retirer à Israël l’appui de la force des armes ; cette idée est portée par la note de Michée 5:9, où Dieu arrache à son peuple chevaux et chars pour qu’il ne s’appuie plus que sur lui, et par celle d’Isaïe 30:15.",
+   "sources": [],
+   "remarque": "Psaumes 20:8 a été supprimé (unité 16) comme idée générale ; l’idée de l’ancienne note de Josué 11:6 (ne pas fonder sa force sur chevaux et chars) est portée par la note de Michée 5:9 (unité 29), qui nomme « chevaux et chars », et par celle d’Isaïe 30:15 (unité 22), sur Juda qui compte sur ses chevaux. Rien à rétablir."
+  },
+  {
+   "unite": 6,
+   "livre": "josue",
+   "ref": "21:45",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison donne la fidélité de Dieu à sa parole portée par la note de Deutéronome 32:4, qui existe (unité 6). Josué 23:14 (note existante) et 1 Rois 8:56 ne sont cités que comme lieux où la phrase revient."
+  },
+  {
+   "unite": 8,
+   "livre": "2-samuel",
+   "ref": "2:1",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison ne dit pas « idée portée par » : elle cite des versets où revient la consultation de Dieu et juge que la note n’avait pas de point de foi propre. L’idée de demander conseil à Dieu avant d’agir a d’ailleurs sa note en Josué 9:14 (don de conseil, Catéchisme n° 1831)."
+  },
+  {
+   "unite": 8,
+   "livre": "2-samuel",
+   "ref": "5:23",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "Même cas que 2 Samuel 2:1 : la raison cite des versets où l’idée revient, sans dire qu’une note la porte ; Josué 9:14 porte le conseil demandé à Dieu."
+  },
+  {
+   "unite": 9,
+   "livre": "1-rois",
+   "ref": "7:48",
+   "action": "raison",
+   "texte": "",
+   "raison": "Le verset n’est qu’une liste du mobilier du Temple ; la figure du pain de l’offrande n’y est pas propre : elle tient aux versets où l’ordre de ce pain est donné, et elle est portée par la note de Lévitique 24:8.",
+   "sources": [],
+   "remarque": "Exode 25:30 n’a pas de note ; la note de Lévitique 24:8 (unité 3) existe et porte ce pain (Cyrille de Jérusalem, Jean 6:51). 1 Samuel 21:7 a aussi une note sur ces pains, mais sous l’angle de Jésus qui rappelle l’épisode."
+  },
+  {
+   "unite": 10,
+   "livre": "2-rois",
+   "ref": "15:29",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La note d’Isaïe 8:23 (unité 22) existe et cite ce verset et Matthieu 4:13 ; Matthieu 4:13-16 n’est qu’un appui cité."
+  },
+  {
+   "unite": 10,
+   "livre": "2-rois",
+   "ref": "17:15",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La note de Psaumes 115:4 (unité 17) existe et cite Psaumes 115:8 ; la raison la nomme."
+  },
+  {
+   "unite": 10,
+   "livre": "2-rois",
+   "ref": "19:31",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "Les notes de 1 Rois 19:18 (unité 9) et d’Esdras 9:8 (unité 12) existent et citent Romains 11:5 ; la raison les nomme."
+  },
+  {
+   "unite": 10,
+   "livre": "1-chroniques",
+   "ref": "2:12",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "Les notes d’Isaïe 11:10 et d’Isaïe 11:1 (unité 22) existent ; Romains 15:12 n’est qu’un appui cité."
+  },
+  {
+   "unite": 10,
+   "livre": "1-chroniques",
+   "ref": "13:10",
+   "action": "raison",
+   "texte": "",
+   "raison": "Le même récit a sa note en 2 Samuel 6:7, qui donne aussi l’explication propre aux Chroniques en citant 1 Chroniques 15:13 (“nous ne l’avions pas cherché selon la règle”).",
+   "sources": [],
+   "remarque": "1 Chroniques 15:13 a été supprimé (unité 10) au profit de 2 Samuel 6:7 ; la note de 2 Samuel 6:7 (unité 8) existe et cite 1 Chroniques 15:13 et Nombres 4:15."
+  },
+  {
+   "unite": 10,
+   "livre": "1-chroniques",
+   "ref": "20:3",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison ne dit pas « idée portée par » : elle signale une note surtout textuelle (variante avec 2 Samuel 12:31) sans point de foi propre."
+  },
+  {
+   "unite": 10,
+   "livre": "1-chroniques",
+   "ref": "21:15",
+   "action": "raison",
+   "texte": "",
+   "raison": "L’idée (Dieu « renonce au malheur » : langage humain, Dieu immuable, Catéchisme n° 202) a sa note en Exode 32:14 et en Jérémie 18:8, qui cite Jonas 3:10 ; la prière qui obtient sans changer Dieu est portée dans cette unité par 2 Rois 20:5.",
+   "sources": [],
+   "remarque": "Exode 32:14 (unité 2), Jérémie 18:8 (unité 24) et 2 Rois 20:5 (unité 10) existent ; Jonas 3:10 a été supprimé (unité 29) au profit de Jérémie 18:8, dont la note s’ouvre sur ce verset de Jonas. Seul le renvoi à une note de Jonas 3:10 est retiré."
+  },
+  {
+   "unite": 10,
+   "livre": "1-chroniques",
+   "ref": "28:19",
+   "action": "raison",
+   "texte": "",
+   "raison": "L’idée (le modèle reçu de Dieu, culte terrestre copie et ombre du ciel) a sa note en Exode 25:40, qui cite Hébreux 8:5.",
+   "sources": [],
+   "remarque": "Hébreux 8:5 a été supprimé (unité 49) au profit d’Exode 25:40 ; la note d’Exode 25:40 (unité 2) existe et cite « copie et ombre » (Hébreux 8:5)."
+  },
+  {
+   "unite": 10,
+   "livre": "1-chroniques",
+   "ref": "29:15",
+   "action": "raison",
+   "texte": "",
+   "raison": "L’idée (les croyants étrangers et voyageurs sur la terre, en marche vers la patrie céleste, Hébreux 11:13) a sa note en Psaumes 119:19, qui part du même mot hébreu *guer*, « immigré », et aussi en Lévitique 25:23 et Genèse 47:9.",
+   "sources": [],
+   "remarque": "Hébreux 11:13 a été supprimé (unité 49) au profit de Genèse 47:9, Lévitique 25:23 et Psaumes 119:19, qui existent (unités 1, 3, 17) et citent tous Hébreux 11:13. Psaumes 119:19 est le plus proche du verset (immigré, *guer*)."
+  },
+  {
+   "unite": 11,
+   "livre": "2-chroniques",
+   "ref": "36:21",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison ne dit pas que l’idée est portée par Lévitique 26:34 ou Jérémie 25:11 : elle dit que la note n’expliquait que leur accomplissement. L’espérance du retour, qu’elle nomme, est portée par 2 Chroniques 36:23 et Esdras 1:1, qui existent (unité 11)."
+  },
+  {
+   "unite": 14,
+   "livre": "1-maccabees",
+   "ref": "4:54",
+   "action": "raison",
+   "texte": "",
+   "raison": "Même idée que l’ancienne note de 2 Maccabées 10:3, elle aussi supprimée : l’autel de la Nouvelle Alliance, qui est la croix du Seigneur (Catéchisme, n° 1182), est porté par la note d’Esdras 3:2, et la dédicace par celle d’1 Maccabées 4:56.",
+   "sources": [],
+   "remarque": "Renvoi croisé avec 2 Maccabées 10:3, supprimé de même. Les deux anciennes notes (dépôt) portaient la même idée : rite de dédicace, autel = croix et table (n° 1182). Cette idée est portée par la note d’Esdras 3:2 (unité 11), qui cite le n° 1182 et Hébreux 13:10 ; le n° 1383 (l’autel symbole du Christ) est sous Ézéchiel 41:22 ; la dédicace et le vrai sanctuaire sous 1 Maccabées 4:56 et Daniel 8:14. L’idée n’est donc pas orpheline : pas de rétablissement."
+  },
+  {
+   "unite": 14,
+   "livre": "1-maccabees",
+   "ref": "7:41",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison donne l’idée portée par 2 Maccabées 11:6, dont la note existe (unité 14) ; 2 Rois 19:35 est seulement le verset que celui-ci rappelle."
+  },
+  {
+   "unite": 14,
+   "livre": "2-maccabees",
+   "ref": "10:3",
+   "action": "raison",
+   "texte": "",
+   "raison": "Même idée que l’ancienne note d’1 Maccabées 4:54, elle aussi supprimée : l’autel de la Nouvelle Alliance, qui est la croix du Seigneur (Catéchisme, n° 1182), est porté par la note d’Esdras 3:2, où l’autel est rebâti avant le Temple ; la dédicace du Temple purifié l’est par celle d’1 Maccabées 4:56.",
+   "sources": [],
+   "remarque": "Voir 1 Maccabées 4:54 : les deux versets étaient supprimés l’un pour l’autre, mais leur idée commune (n° 1182) a sa note sous Esdras 3:2. Détail propre non exploité : le feu tiré du silex ; il n’était pas dans l’ancienne note et ce n’est pas un renvoi orphelin, donc pas de note créée ici."
+  },
+  {
+   "unite": 20,
+   "livre": "ecclesiastique",
+   "ref": "5:11",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison ne dit pas « idée portée par » : conseil de sagesse sans point de foi propre ; Jacques 1:19 n’est que le rapprochement que faisait l’ancienne note."
+  },
+  {
+   "unite": 21,
+   "livre": "ecclesiastique",
+   "ref": "20:29",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison renvoie au texte de la Loi (Exode 23:8), non à une note : la mise en garde contre les présents qui aveuglent est une règle morale déjà donnée par la Loi, et le verset n’a pas de point de foi propre. Rien à rétablir."
+  },
+  {
+   "unite": 24,
+   "livre": "jeremie",
+   "ref": "21:8",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La note de Deutéronome 30:19 (unité 6) existe et porte les deux voies ; Jérémie 21:9 n’est cité que pour dire le sens concret du chemin de la vie."
+  },
+  {
+   "unite": 24,
+   "livre": "jeremie",
+   "ref": "22:13",
+   "action": "raison",
+   "texte": "",
+   "raison": "Le juste salaire est porté par la note de Lévitique 19:13, qui cite Jacques 5:4 ; l’idée propre du passage (pratiquer la justice, c’est connaître Dieu) est sous 22:16.",
+   "sources": [],
+   "remarque": "Jacques 5:4 a été supprimé (unité 50) au profit de Lévitique 19:13 ; cette note existe (unité 3) et porte le salaire retenu, Jacques 5:4 et les n° 1867 et 2434. La note de Jérémie 22:16 existe (unité 24)."
+  },
+  {
+   "unite": 25,
+   "livre": "jeremie",
+   "ref": "52:13",
+   "action": "rien",
+   "texte": "",
+   "raison": "",
+   "sources": [],
+   "remarque": "La raison nomme la note de Jean 2:19, qui existe (unité 36) ; elle dit déjà que 2 Rois 25:9 a été supprimé."
+  },
+  {
+   "unite": 25,
+   "livre": "lamentations",
+   "ref": "3:32",
+   "action": "raison",
+   "texte": "",
+   "raison": "Le verset forme une seule pensée avec Lamentations 3:33, dont la note le cite ; la note actuelle reprenait les peines temporelles et la correction du Père, déjà portées par la note de Proverbes 3:12, que cite Hébreux 12:6.",
+   "sources": [],
+   "remarque": "Hébreux 12:6 a été supprimé (unité 49) au profit de Proverbes 3:12 ; la note de Proverbes 3:12 (unité 18) existe et porte la correction de Dieu qui aime (Hébreux 12:6.10, Apocalypse 3:19). La note de Lamentations 3:33 existe et cite 3:32."
+  },
+  {
+   "unite": 25,
+   "livre": "lamentations",
+   "ref": "3:36",
+   "action": "raison",
+   "texte": "",
+   "raison": "La note actuelle reprend les péchés qui crient vers le ciel (Catéchisme, n° 1867), idée générale déjà portée par plusieurs notes (Proverbes 22:22, Job 24:12, 1 Rois 21:19).",
+   "sources": [],
+   "remarque": "2 Rois 21:16 a été supprimé (unité 10) au profit de 1 Rois 21:19, dont la note existe (unité 9) ; Proverbes 22:22 (unité 18) et Job 24:12 (unité 15) existent et citent le n° 1867. Job 24:12 porte aussi l’idée que Dieu voit l’injustice faite au faible."
+  },
+  {
+   "unite": 25,
+   "livre": "baruch",
+   "ref": "4:6",
+   "action": "raison",
+   "texte": "",
+   "raison": "L’idée (Dieu corrige comme un père, pour le retour de ses enfants, et les épreuves deviennent purification) est portée par la note de Proverbes 3:12, que cite Hébreux 12:6.",
+   "sources": [],
+   "remarque": "Hébreux 12:6 a été supprimé (unité 49) au profit de Proverbes 3:12, dont la note existe (unité 18) et dit le but de la correction (Hébreux 12:10). Lamentations 3:33 (Dieu n’afflige pas de son cœur) porte aussi l’épreuve qui ramène le peuple."
+  },
+  {
+   "unite": 25,
+   "livre": "baruch",
+   "ref": "6:72",
+   "action": "raison",
+   "texte": "",
+   "raison": "L’idée (rester loin des idoles et n’adorer que Dieu) est portée dans la même lettre par la note de Baruch 6:5, et la vanité des idoles par celle de Psaumes 115:4.",
+   "sources": [],
+   "remarque": "1 Jean 5:21 a été supprimé (unité 51), son idée renvoyée à 1 Jean 5:20, qui parle du Christ vrai Dieu et non de la mise en garde finale. La note de Baruch 6:5 (unité 25, même lettre) porte l’adoration du seul Dieu face aux idoles (n° 2096) ; celle de Psaumes 115:4 (unité 17) la vanité des idoles."
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "decisions": [
+  {
+   "unite": 28,
+   "livre": "joel",
+   "ref": "1:3",
+   "action": "raison",
+   "raison": "Le verset demande de raconter le fléau aux enfants ; l’idée de la transmission de la foi d’âge en âge est mieux portée par la note de Deutéronome 6:7, qui en fait son objet, et la note restait un exposé général.",
+   "remarque": "La raison nommait Deutéronome 6:7 et Psaumes 78:4-6 comme porteurs ; Psaumes 78 n’a de note qu’au v. 24 (la manne). La note de Deutéronome 6:7 (unité 5 : *shanan*, les parents aiguisent la Parole chez leurs enfants, n° 2223 et 2226) porte bien l’idée : seule elle est nommée."
+  },
+  {
+   "unite": 28,
+   "livre": "amos",
+   "ref": "3:12",
+   "action": "rien",
+   "remarque": "Exode 22:12 n’est cité que pour la coutume du berger ; l’idée est portée par Amos 5:15 (le reste, la miséricorde), note présente."
+  },
+  {
+   "unite": 28,
+   "livre": "amos",
+   "ref": "5:25",
+   "action": "rien",
+   "remarque": "Actes 7:42-43 n’est cité que comme reprise par Étienne ; l’idée est portée par Amos 5:21 (culte sans le cœur, n° 2100), note présente."
+  },
+  {
+   "unite": 29,
+   "livre": "jonas",
+   "ref": "3:8",
+   "action": "raison",
+   "raison": "L’idée (se détourner de sa mauvaise conduite et attendre la miséricorde de Dieu) est portée par la note de Jérémie 18:8, qui s’ouvre sur Jonas 3:10, et par celle de Jonas 3:9, où le roi ordonne le jeûne et l’abandon de la violence ; la note reprenait une définition générale de la pénitence qui conviendrait sous de nombreux versets.",
+   "remarque": "Jonas 3:10 est supprimé (unité 29) au profit de Jérémie 18:8 (unité 24), dont la note cite mot pour mot Jonas 3:10 (« se détournaient de leur mauvaise conduite »). Jonas 3:9 (présente) reprend le contenu même du v. 8 (jeûne, abandon de la violence, pardon attendu comme grâce). Rien à rétablir."
+  },
+  {
+   "unite": 29,
+   "livre": "michee",
+   "ref": "4:1",
+   "action": "rien",
+   "remarque": "« Michée 4:1-3 » désigne le passage parallèle ; la porteuse nommée, Isaïe 2:2 (unité 22), existe."
+  },
+  {
+   "unite": 29,
+   "livre": "michee",
+   "ref": "4:2",
+   "action": "rien",
+   "remarque": "Isaïe 2:2 (unité 22) existe et cite bien Isaïe 2:3 et Luc 24:47 : la raison est juste (Isaïe 2:3 et Michée 4:1-3 ne sont que cités)."
+  },
+  {
+   "unite": 29,
+   "livre": "michee",
+   "ref": "5:3",
+   "action": "rien",
+   "remarque": "Matthieu 2:6 est seulement cité, sous Michée 5:1 (qui cite Matthieu 2:5-6, vérifié) ; le Messie berger est porté par Michée 2:13 (Jean 10:4, 10:9), note présente."
+  },
+  {
+   "unite": 33,
+   "livre": "marc",
+   "ref": "3:31",
+   "action": "rien",
+   "remarque": "Marc 15:40 est seulement cité comme appui ; la note porteuse, Marc 6:3, existe et cite Marc 15:40, Genèse 13:8 et les n° 499-500. Marc 3:35 existe aussi."
+  },
+  {
+   "unite": 33,
+   "livre": "marc",
+   "ref": "15:21",
+   "action": "rien",
+   "remarque": "Romains 16:13 est cité comme l’hypothèse de l’ancienne note ; l’idée est portée par Marc 8:34 (n° 618), note présente."
+  },
+  {
+   "unite": 36,
+   "livre": "jean",
+   "ref": "7:5",
+   "action": "raison",
+   "raison": "Le point de foi de la note (les « frères » de Jésus, ses proches parents, et la virginité perpétuelle de Marie, Catéchisme n° 500) est porté par la note de Matthieu 12:46 (unité 31) et par celle de Marc 6:3 (unité 33).",
+   "remarque": "Marc 3:31 a été supprimé (unité 33) au profit de Marc 6:3, dont la note porte exactement ce point (Marc 15:40, Genèse 13:8, n° 499-500). Matthieu 12:46 existe."
+  },
+  {
+   "unite": 36,
+   "livre": "jean",
+   "ref": "10:22",
+   "action": "rien",
+   "remarque": "Le verset ne se renvoie qu’à lui-même comme citation : 1 Maccabées 4:56 et Daniel 8:14 existent et citent bien Jean 10:22 ; Jean 2:19 existe."
+  },
+  {
+   "unite": 36,
+   "livre": "jean",
+   "ref": "10:34",
+   "action": "rien",
+   "remarque": "Jean 10:35-36 n’est que cité, dans la note de Psaumes 82:6 (unité 17), qui existe et le cite bien."
+  },
+  {
+   "unite": 40,
+   "livre": "romains",
+   "ref": "7:24",
+   "action": "rien",
+   "remarque": "Romains 7:25 n’est que cité, dans la note de Romains 7:15 (vérifié) ; les porteuses Romains 8:1 et 8:2 existent."
+  },
+  {
+   "unite": 41,
+   "livre": "romains",
+   "ref": "9:18",
+   "action": "rien",
+   "remarque": "Exode 8:11 n’est cité que comme appui de la note d’Exode 4:21, qui existe et le cite ; Romains 9:16, 9:22 et 11:32 existent."
+  },
+  {
+   "unite": 43,
+   "livre": "2-corinthiens",
+   "ref": "11:24",
+   "action": "rien",
+   "remarque": "Deutéronome 25:3 n’est cité que pour le détail historique ; la raison ne renvoie l’idée à aucune note."
+  },
+  {
+   "unite": 44,
+   "livre": "galates",
+   "ref": "1:19",
+   "action": "rien",
+   "remarque": "Genèse 13:8 n’est cité que comme appui de la note de Marc 6:3, qui existe et le cite ; Matthieu 12:46 existe."
+  },
+  {
+   "unite": 44,
+   "livre": "ephesiens",
+   "ref": "1:20",
+   "action": "raison",
+   "raison": "Le Christ assis à la droite du Père avec son humanité glorifiée (Catéchisme n° 663, saint Jean Damascène) est déjà la note de Marc 16:19, d’Hébreux 1:13, de Psaumes 110:1 et d’Actes 7:55 ; la puissance du Père qui ressuscite le Christ (Catéchisme n° 648) est portée par 2 Corinthiens 13:4.",
+   "remarque": "Hébreux 10:12 a été supprimé (unité 49) au profit d’Hébreux 1:13, Psaumes 110:1 et Marc 16:19. Hébreux 1:13 (unité 48) porte le n° 663, Jean Damascène et le Fils assis « avec son corps » : il remplace Hébreux 10:12. Les autres notes nommées existent (2 Corinthiens 13:4 cite bien le n° 648)."
+  },
+  {
+   "unite": 45,
+   "livre": "ephesiens",
+   "ref": "5:23",
+   "action": "rien",
+   "remarque": "La raison dit elle-même qu’Éphésiens 1:22 est supprimé ; la porteuse nommée, Colossiens 1:18, existe, comme Éphésiens 5:21 et 5:25."
+  },
+  {
+   "unite": 46,
+   "livre": "colossiens",
+   "ref": "3:23",
+   "action": "rien",
+   "remarque": "Éphésiens 6:7 n’est que cité, dans la note d’Éphésiens 6:5 (unité 45), qui existe et le cite."
+  },
+  {
+   "unite": 46,
+   "livre": "colossiens",
+   "ref": "4:10",
+   "action": "rien",
+   "remarque": "« Même décision que pour 2 Timothée 4:11 » : renvoi à une suppression parallèle (2 Timothée 4:11 est bien supprimé), pas à une note porteuse."
+  },
+  {
+   "unite": 46,
+   "livre": "colossiens",
+   "ref": "4:15",
+   "action": "rien",
+   "remarque": "Philémon 1:2 est cité comme suppression parallèle (bien supprimé) ; la porteuse, 2 Timothée 1:5, existe."
+  },
+  {
+   "unite": 46,
+   "livre": "1-thessaloniciens",
+   "ref": "5:3",
+   "action": "rien",
+   "remarque": "1 Thessaloniciens 5:2 n’est que cité, dans la note de Joël 1:15 (vérifié) ; les porteuses Actes 1:7 et Apocalypse 16:15 existent."
+  },
+  {
+   "unite": 47,
+   "livre": "2-thessaloniciens",
+   "ref": "1:2",
+   "action": "raison",
+   "raison": "Formule de salutation que Paul répète en tête de presque toutes ses lettres : la note conviendrait sous chacune. L’idée (Jésus nommé avec le Père comme source de la grâce) est portée dans la même lettre par la note de 2 Thessaloniciens 2:16, où le Fils et le Père sont priés comme un seul qui agit, et le nom de Seigneur donné à Jésus par celle de 1 Corinthiens 8:6.",
+   "remarque": "1 Thessaloniciens 1:1 est supprimé (unité 46) au profit de Romains 10:9 et 1 Corinthiens 8:6 (Kyrios, n° 446). La note de 2 Thessaloniciens 2:16 (unité 47, présente) porte précisément le Père et le Fils qui donnent ensemble (verbes au singulier) ; celle de 1 Corinthiens 8:6 nomme « un seul Dieu, le Père » et « un seul Seigneur, Jésus Christ ». Pas de note à rétablir : une salutation commune n’a pas d’idée propre."
+  },
+  {
+   "unite": 47,
+   "livre": "2-thessaloniciens",
+   "ref": "3:13",
+   "action": "rien",
+   "remarque": "Galates 6:9 n’est cité que comme parole parallèle ; la raison dit que le verset n’a pas de point de foi propre."
+  },
+  {
+   "unite": 48,
+   "livre": "tite",
+   "ref": "1:16",
+   "action": "raison",
+   "raison": "La profession de connaître Dieu que les actes démentent est portée par la note d’Osée 8:2 (“nous te connaissons”), qui cite Matthieu 7:21 et Jacques 2:17, et la foi sans les œuvres par celle de Jacques 2:25 (note fixée), qui cite le Catéchisme, n° 1815.",
+   "remarque": "Jacques 2:17 est supprimé (unité 50). Osée 8:2 (unité 27, présente) est le parallèle exact de Tite 1:16 (Israël crie « nous te connaissons » tout en transgressant l’Alliance) et cite Jacques 2:17 ; Jacques 2:25 (fixes.json) cite bien le n° 1815."
+  },
+  {
+   "unite": 49,
+   "livre": "hebreux",
+   "ref": "10:23",
+   "action": "rien",
+   "remarque": "Hébreux 6:18 n’est que cité, dans la note de Nombres 23:19 (vérifié) ; 2 Rois 8:19 et Hébreux 4:14 existent."
+  },
+  {
+   "unite": 49,
+   "livre": "hebreux",
+   "ref": "11:29",
+   "action": "rien",
+   "remarque": "1 Corinthiens 10:2 n’est que cité, dans la note d’Exode 14:22 (vérifié, avec le n° 1221)."
+  },
+  {
+   "unite": 49,
+   "livre": "hebreux",
+   "ref": "11:31",
+   "action": "rien",
+   "remarque": "Matthieu 1:5 n’est que cité, dans la note de Josué 6:25 (vérifié) ; Josué 2:18 et Jacques 2:25 existent."
+  },
+  {
+   "unite": 49,
+   "livre": "hebreux",
+   "ref": "12:6",
+   "action": "rien",
+   "remarque": "Hébreux 12:10 n’est que cité, dans la note de Proverbes 3:12 (vérifié) ; Judith 8:27, 2 Maccabées 6:16 et Isaïe 27:8 existent."
+  },
+  {
+   "unite": 49,
+   "livre": "hebreux",
+   "ref": "13:2",
+   "action": "rien",
+   "remarque": "Matthieu 25:35 n’est que cité, dans la note de Genèse 18:2 (vérifié), qui porte l’idée."
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "1:5",
+   "action": "rien",
+   "remarque": "Luc 11:13 n’est que cité, dans la note de Luc 11:9 (vérifié) ; toutes les porteuses nommées existent."
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "2:14",
+   "action": "rien",
+   "remarque": "Jacques 2:17 n’est que cité, dans la note d’Osée 8:2, qui existe et le cite ; Jacques 2:25 et 2:24 existent. Le renvoi croisé avec Jacques 2:17 ne laisse pas l’idée sans note : Osée 8:2 et Jacques 2:25 la portent."
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "2:17",
+   "action": "raison",
+   "raison": "Le verset ne porte pas d’idée propre à côté de ses voisins : la foi morte, privée de la charité (Catéchisme, n° 1815), est portée par la note fixée de Jacques 2:25, et la foi réduite à des mots par celle d’Osée 8:2, qui cite ce verset.",
+   "remarque": "Renvoi croisé : Jacques 2:14 (supprimé) renvoie à Osée 8:2, et Jacques 2:17 renvoyait à Jacques 2:14. La note d’Osée 8:2 (unité 27, présente) cite Jacques 2:17 mot pour mot ; Jacques 2:25 (fixes.json) porte le n° 1815. L’idée a ses notes : pas de rétablissement."
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "2:21",
+   "action": "rien",
+   "remarque": "Jacques 2:22 n’est que cité, dans la note de 1 Maccabées 2:52 (vérifié) ; Genèse 15:6, Romains 4:3 et Jacques 2:24 existent."
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "3:5",
+   "action": "raison",
+   "raison": "Image morale de la puissance de la parole, sans point de foi propre au verset : le jugement de Dieu sur nos paroles est porté par la note de Proverbes 18:21, la dignité de l’homme fait à l’image de Dieu par celles de Genèse 9:6 et de Lamentations 4:2, la médisance par celle de Tite 3:2.",
+   "remarque": "Jacques 3:2, 3:9 et 4:11 sont tous trois supprimés (unité 50). Proverbes 18:21 cite Matthieu 12:37 (jugement sur les paroles) ; Jacques 3:9 renvoie lui-même à Genèse 9:6 et Lamentations 4:2 (n° 1700) ; la médisance (n° 2477) est sous Tite 3:2 (unité 48), qui la définit, Jacques 4:11 renvoyant à Matthieu 7:1, Luc 6:37 et Romains 14:4, qui traitent du jugement téméraire. Toutes ces notes existent."
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "3:9",
+   "action": "rien",
+   "remarque": "Jacques 3:10 n’est que cité, dans la note de Proverbes 18:21 (vérifié) ; Genèse 9:6 et Lamentations 4:2 existent."
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "4:5",
+   "action": "rien",
+   "remarque": "Exode 34:14 n’est que cité, dans la note de Zacharie 1:14 (vérifié) ; Jacques 4:3 et 4:4 existent."
+  },
+  {
+   "unite": 50,
+   "livre": "jacques",
+   "ref": "5:12",
+   "action": "rien",
+   "remarque": "Matthieu 5:37 n’est que cité, sous Lévitique 19:12 et Siracide 23:9 (vérifié) ; la porteuse Matthieu 5:34 existe."
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "2:11",
+   "action": "rien",
+   "remarque": "Hébreux 11:13 n’est que cité, dans la note de Lévitique 25:23, qui cite aussi 1 Pierre 2:11 (vérifié) ; Genèse 47:9, Psaumes 119:19 et Philippiens 3:20 (Lettre à Diognète, chap. 5) existent."
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "2:12",
+   "action": "rien",
+   "remarque": "Matthieu 5:16 n’est que cité, sous Néhémie 6:16 et Daniel 14:41 (vérifié), qui portent l’idée."
+  },
+  {
+   "unite": 50,
+   "livre": "1-pierre",
+   "ref": "4:9",
+   "action": "rien",
+   "remarque": "Hébreux 13:2 et Matthieu 25:35 ne sont que cités, dans la note de Genèse 18:2 (vérifié), qui porte l’idée."
+  },
+  {
+   "unite": 51,
+   "livre": "1-jean",
+   "ref": "2:6",
+   "action": "rien",
+   "remarque": "Jean 15:4 n’est que cité, dans la note de Jean 6:56 (vérifié) ; Philippiens 2:5, 1 Jean 2:24 et 3:24 existent."
+  },
+  {
+   "unite": 24,
+   "livre": "jeremie",
+   "ref": "22:13",
+   "action": "raison",
+   "raison": "Le juste salaire est porté par les notes de Lévitique 19:13 et de Siracide 34:22, qui citent Jacques 5:4 et le Catéchisme, n° 2434 ; l’idée propre du passage (pratiquer la justice, c’est connaître Dieu) est sous 22:16.",
+   "remarque": "Notes de soutien : Jacques 5:4 n’a pas de note (supprimé, unité 50, au profit de Lévitique 19:13, Siracide 34:22, Malachie 3:5, Tobie 4:14 et Exode 22:22). Cette suppression le nommait comme porteur du juste salaire. Lévitique 19:13 (unité 3) et Siracide 34:22 (unité 21) portent le juste salaire (n° 2434) ; Jérémie 22:16 existe."
+  },
+  {
+   "unite": 5,
+   "livre": "deuteronome",
+   "ref": "24:15",
+   "action": "rien",
+   "remarque": "Notes de soutien : Deutéronome 24:15 n’a pas de note ; sa propre suppression renvoie à Lévitique 19:13, qui existe et cite bien Jacques 5:4 et le n° 1867. Tobie 4:14 le cite seulement. Rien à faire."
+  }
+ ]
+}

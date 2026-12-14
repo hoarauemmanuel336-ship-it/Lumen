@@ -669,12 +669,12 @@
   {
    "livre": "lamentations",
    "ref": "3:32",
-   "raison": "Le verset forme une seule pensée avec Lamentations 3:33, dont la note le cite ; la note actuelle reprenait les peines temporelles, déjà portées par la note d’Hébreux 12:6."
+   "raison": "Le verset forme une seule pensée avec Lamentations 3:33, dont la note le cite ; la note actuelle reprenait les peines temporelles et la correction du Père, déjà portées par la note de Proverbes 3:12, que cite Hébreux 12:6."
   },
   {
    "livre": "lamentations",
    "ref": "3:36",
-   "raison": "La note actuelle reprend les péchés qui crient vers le ciel (Catéchisme, n° 1867), idée générale déjà portée par plusieurs notes (Proverbes 22:22, Job 24:12, 2 Rois 21:16)."
+   "raison": "La note actuelle reprend les péchés qui crient vers le ciel (Catéchisme, n° 1867), idée générale déjà portée par plusieurs notes (Proverbes 22:22, Job 24:12, 1 Rois 21:19)."
   },
   {
    "livre": "lamentations",
@@ -734,7 +734,7 @@
   {
    "livre": "baruch",
    "ref": "4:6",
-   "raison": "L’idée (Dieu corrige comme un père, pour le retour de ses enfants, et les épreuves deviennent purification) est portée par la note d’Hébreux 12:6."
+   "raison": "L’idée (Dieu corrige comme un père, pour le retour de ses enfants, et les épreuves deviennent purification) est portée par la note de Proverbes 3:12, que cite Hébreux 12:6."
   },
   {
    "livre": "baruch",
@@ -774,7 +774,7 @@
   {
    "livre": "baruch",
    "ref": "6:72",
-   "raison": "L’idée (l’idolâtrie, tentation constante, et la mise en garde finale contre les idoles) est portée par la note de 1 Jean 5:21, qui clôt de même une lettre."
+   "raison": "L’idée (rester loin des idoles et n’adorer que Dieu) est portée dans la même lettre par la note de Baruch 6:5, et la vanité des idoles par celle de Psaumes 115:4."
   }
  ],
  "journal": "Dernier passage de l’unité 25 (Jérémie 36 à 52, Lamentations, Baruch), à partir de relu-25.json (décisions « action »/« apres » reprises ; aucune note de l’unité ne figure dans fixes.json). 1) Humaniser : la skill humaniser a été appliquée en mode intégré, note par note, aux 62 notes gardées. 20 notes ont reçu des retouches de forme, sans perte ni ajout de fait, de citation ou de référence : phrases fusionnées ou liaisons allégées (Jérémie 36:4, 37:17, 39:18, 45:5, 49:11, 52:31 ; Lamentations 2:6, 2:15, 3:21, 3:40, 3:41, 4:2, 5:19 ; Baruch 1:15, 4:4), chutes et formules appuyées reprises (Lamentations 1:1 « Le deuil devient une invitation », 5:19 « Sa royauté traverse la ruine… », Jérémie 42:20, 52:31, qui finit désormais sur la promesse faite à David plutôt que sur la seule généalogie). Jérémie 36:23 : « la même parole » (le livre de la Loi entendu par Josias n’est pas le rouleau de Jérémie) devient « Joïaqim et ses serviteurs écoutent sans déchirer les leurs », d’après 2 Rois 22:11 et Jérémie 36:24 ; la note est ramenée sous 85 mots. Les 42 autres notes, déjà nettes, sont gardées telles quelles. 2) Notes ajoutées ou rétablies par le relecteur : aucune (relu-25 contient les mêmes 99 références et les mêmes actions que ecrit-25 ; ses 7 corrections portent sur des notes déjà écrites ou sur la raison d’une suppression). 3) Versets sans note : Jérémie 36 à 52, Lamentations 1 à 5 et Baruch 1 à 6 parcourus verset par verset (Jérémie 1 à 35 appartient à l’unité 24). Candidats écartés parce qu’une autre note porte déjà l’idée : Jérémie 36:28 et 36:32 (la parole qu’on brûle est réécrite : 2 Timothée 2:9 et Actes 28:31), 44:4 (prophètes envoyés sans se lasser : Jérémie 25:4), 46:27-28 (correction avec mesure : Jérémie 30:11), 50:5 (Alliance éternelle : Jérémie 31:31 et 32:40), 51:15-19 (doublet de Jérémie 10 ; Dieu part de son peuple : Lamentations 3:24), Lamentations 3:25 et 3:31 (déjà portés par les notes voisines 3:21-3:30), Baruch 3:7 (Dieu met sa crainte dans les cœurs : Jérémie 32:40), 3:12 (source de la sagesse : Jérémie 2:13), 4:7 (sacrifices aux démons : Deutéronome 32:17) ; d’autres (Jérémie 48:10, 51:5, 51:7, Baruch 2:14-15, 4:22, 4:30, 5:2) n’ont pas paru porter un point de foi assez fort et propre. Aucune note nouvelle. 4) Point particulier, Baruch 1:1 : l’absence du livre dans la Bible hébraïque ne reposait que sur Wikipédia. Elle est confirmée par la Catholic Encyclopedia, article « Canon of the Holy Scriptures » (newadvent.org/cathen/03267a.htm) : Baruch y est compté parmi les sept livres deutérocanoniques, qui manquent « in the Hebrew Bible », et la Septante est présentée comme le véhicule qui les a transmis à l’Église ; le même article définit *deuteros*, « second », pour des livres dont le caractère d’Écriture a été contesté avant d’être reçu, d’où la fin de la note reformulée en « leur place dans la liste a été discutée avant d’être reconnue ». L’article « Baruch » (02319c) ne dit pas lui-même l’absence dans la Bible hébraïque ; il atteste le caractère deutérocanonique et la définition du concile de Trente. Le Catéchisme, n° 120, a été relu sur vatican.va : citation mot pour mot, Baruch dans la liste entre les Lamentations et Ézéchiel. La source Wikipédia est retirée. 5) Suppressions : les 37 suppressions de relu-25 sont gardées, avec leur raison telle quelle. 6) Contrôle par script (controle.py) : 5 alertes « citation sans référence », vérifiées à la main dans la Chérubin du site et justes : Jérémie 48:47 (« Élamites », Actes 2:9, dans la référence groupée Actes 2:9-11), Jérémie 50:34 (« le sang et la chair », Hébreux 2:14), Lamentations 4:22 (« son service est accompli », Isaïe 40:2, référencé après la seconde citation), Lamentations 5:1 (« Dieu se souvint de Noé », Genèse 8:1), Baruch 4:8 (« la Jérusalem d’en haut », Galates 4:26)."
