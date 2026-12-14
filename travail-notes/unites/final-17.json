@@ -1,0 +1,907 @@
+{
+ "unite": 17,
+ "notes": [
+  {
+   "livre": "psaumes",
+   "ref": "71:9",
+   "texte": "Le psalmiste craint d’être écarté quand ses forces déclinent, comme on écarte ce qui ne sert plus. Dieu a déjà répondu à cette crainte par Isaïe : “Jusqu’à votre vieillesse, c’est moi ; jusqu’à vos cheveux blancs, c’est moi qui vous soutiendrai” (Isaïe 46:4). Celui sur qui il s’appuie “depuis le sein maternel” (Psaumes 71:6) le porte encore au soir de sa vie : la fidélité de Dieu ne se mesure pas à ce que l’homme peut encore faire.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Isaïe 46:4 ; Psaumes 71:6"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "72:11",
+   "texte": "Ce roi reçoit l’hommage de tous les rois de la terre : le psaume annonce un règne sans frontières. Matthieu en montre le commencement quand les mages venus d’Orient, devant l’enfant de Bethléem, “se prosternèrent et l’adorèrent”, puis lui offrirent leurs présents (Matthieu 2:11), comme les rois du psaume qui “apporteront des présents” (Psaumes 72:10). Le Catéchisme voit dans les mages « les prémices des nations qui accueillent la Bonne Nouvelle du salut » (n° 528).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 528 (__P1I)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Matthieu 2:11 ; Psaumes 72:10"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "73:17",
+   "texte": "Le psalmiste enviait le bonheur des méchants, et sa réflexion butait : “J’ai cherché à comprendre : c’était trop lourd pour moi” (Psaumes 73:16). C’est dans le sanctuaire, devant Dieu, qu’il comprend leur “fin”, en hébreu *aḥarit*, ce qui vient en dernier : leur réussite n’est pas le terme de leur histoire. La foi attend ce terme au retour du Christ, quand « le jugement dernier révélera que la justice de Dieu triomphe de toutes les injustices commises par ses créatures » (Catéchisme, n° 1040).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 73:17 (Strong 319)",
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1040 (__P2K)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "73:24",
+   "texte": "Le verbe de “tu me prendras” est en hébreu *laqaḥ*, celui que la Genèse emploie pour Hénok, qui “disparut, car Dieu l’avait enlevé” (Genèse 5:24), et le livre des Rois pour Élie (2 Rois 2:3). Le psalmiste espère pour lui ce que Dieu a fait pour eux : que la mort ne brise pas sa communion avec Dieu. Il le redit deux versets plus loin : “mon partage, c’est Dieu pour toujours” (Psaumes 73:26).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 73:24, Genèse 5:24, 2 Rois 2:3 (Strong 3947)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "74:14",
+   "texte": "Léviathan est le monstre de la mer, figure des forces du chaos que Dieu seul domine. Le psaume met cette victoire à côté de la mer fendue pour Israël (Psaumes 74:13) : le Créateur et le Sauveur sont le même Dieu. Isaïe annonce un dernier combat contre “Léviathan, le serpent tortueux” (Isaïe 27:1). L’Apocalypse donne son nom au “serpent ancien, appelé le diable et Satan” (Apocalypse 12:9), vaincu “par le sang de l’Agneau” (Apocalypse 12:11).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 74:13 ; Isaïe 27:1 ; Apocalypse 12:9, 12:11"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "75:9",
+   "texte": "La coupe est l’image du jugement de Dieu sur le mal : Isaïe parle à Jérusalem, “qui as bu de la main du Seigneur la coupe de sa colère” (Isaïe 51:17). À Gethsémani, Jésus prie : “Mon Père, s’il est possible, que cette coupe passe loin de moi !” (Matthieu 26:39). Puis il dit à Pierre : “La coupe que le Père m’a donnée, ne la boirai-je pas ?” (Jean 18:11). L’innocent boit, à la place des pécheurs, la coupe qui leur revenait.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Isaïe 51:17 ; Matthieu 26:39 ; Jean 18:11"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "76:3",
+   "texte": "Le mot traduit par “tente”, en hébreu *sukko*, désigne une hutte, un abri : à Salem, ancien nom de Jérusalem, Dieu choisit une demeure parmi son peuple. Jean reprend l’image pour l’Incarnation : le Verbe “a dressé sa tente parmi nous” (Jean 1:14), en grec *eskēnōsen*, « il a planté sa tente ». L’Apocalypse l’annonce pour la fin des temps : “Il dressera sa tente avec eux” (Apocalypse 21:3). Le Dieu qui habitait Sion habite désormais la chair du Christ.",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 76:2 (anglais) : sukko (Strong 5520), Salem (Strong 8004) ; Jean 1:14 eskēnōsen (Strong 4637)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "77:12",
+   "texte": "Le psalmiste vient de poser ses questions les plus dures : “Le Seigneur va-t-il rejeter pour toujours, ne plus jamais montrer sa faveur ?” (Psaumes 77:8). Pour y répondre, il se souvient. Il revient à la sortie d’Égypte et à la mer ouverte, où “l’on ne voyait pas tes traces” (Psaumes 77:20) : Dieu agissait sans qu’on le voie. La mémoire de ses œuvres soutient la foi dans les nuits où il paraît absent, comme Moïse le demandait : “Souviens-toi de toute la route” (Deutéronome 8:2).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 77:8, 77:20 ; Deutéronome 8:2"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "78:24",
+   "texte": "Jésus reprend ce verset à Capharnaüm, quand la foule le lui cite : “Il leur a donné à manger un pain venu du ciel” (Jean 6:31). Il en donne le sens : “c’est mon Père qui vous donne le vrai pain venu du ciel” (Jean 6:32). Ce vrai pain, c’est lui-même : “le pain que je donnerai, c’est ma chair, pour la vie du monde” (Jean 6:51). La manne du désert annonçait l’Eucharistie, où le Christ se donne en nourriture.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Jean 6:31-32, 6:51, 6:59"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "79:10",
+   "texte": "Le psaume demande que Dieu venge le sang de ses serviteurs : la vengeance est remise à Dieu seul. Paul en fait une règle pour les chrétiens : “Ne vous vengez pas vous-mêmes, bien-aimés, mais laissez agir la colère de Dieu” (Romains 12:19). Dans l’Apocalypse, les martyrs crient encore vers lui : “Jusqu’à quand, Maître saint et véritable, tarderas-tu à faire justice et à venger notre sang” (Apocalypse 6:10).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Romains 12:19 ; Apocalypse 6:10"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "80:4",
+   "texte": "Les mots “fais-nous revenir” traduisent l’hébreu *hashivénou*, du verbe *shouv*, « revenir » : le peuple demande à Dieu de le ramener lui-même, et ce refrain revient trois fois dans le psaume. Le Catéchisme en tire une vérité sur toute conversion : « La conversion est d’abord une œuvre de la grâce de Dieu qui fait revenir nos cœurs à lui ». Il cite une prière toute proche, celle des Lamentations : “Fais-nous revenir à toi, Seigneur, et nous reviendrons” (Lamentations 5:21 ; Catéchisme, n° 1432).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 80:3, 7, 19 (anglais) : hashivenu (Strong 7725)",
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1432 (__P45)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 80:8, 80:20 ; Lamentations 5:21"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "80:9",
+   "texte": "La vigne arrachée d’Égypte, c’est Israël, et Isaïe le dit en clair : “la vigne du Seigneur de l’univers, c’est la maison d’Israël” (Isaïe 5:7). Jésus reprend l’image pour lui-même : “Je suis la vraie vigne, et mon Père est le vigneron” (Jean 15:1). Le peuple que Dieu a planté vit désormais du Christ, et le Catéchisme dit de l’Église qu’elle fut plantée par le Vigneron céleste « comme une vigne choisie » (n° 755).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 755 (__P21)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Isaïe 5:7 ; Jean 15:1"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "81:17",
+   "texte": "Dieu dit ce qu’il donnerait à son peuple s’il l’écoutait : “Ah ! si mon peuple m’écoutait” (Psaumes 81:14). Le “miel du rocher” rappelle le rocher du désert d’où Dieu fit jaillir l’eau (Exode 17:6), et Paul en donne le sens : “ce rocher, c’était le Christ” (1 Corinthiens 10:4). Saint Augustin, commentant ce verset, voit dans le rocher le Christ et dans le miel sa sagesse. Ce que Dieu veut donner à son peuple, il le donne par le Christ.",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 81, § 21",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 81:14 ; Exode 17:6 ; 1 Corinthiens 10:4"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "82:6",
+   "texte": "Dieu parle ici aux juges, appelés “dieux” parce qu’ils rendent la justice en son nom ; ils mourront pourtant “comme des hommes” (Psaumes 82:7). Jésus cite ce verset quand on l’accuse de blasphème : si l’Écriture “appelle dieux ceux à qui la parole de Dieu fut adressée”, comment reprocher à “celui que le Père a consacré et envoyé dans le monde” de dire : “Je suis le Fils de Dieu” ? (Jean 10:35-36). Eux reçoivent un titre ; lui est le Fils.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 82:2, 82:7 ; Jean 10:34-36"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "83:17",
+   "texte": "Le psalmiste demande la honte de ses ennemis, et il lui donne un but : “pour qu’ils cherchent ton nom, Seigneur”. Il finit sur ce vœu : “Qu’ils sachent que toi seul, dont le nom est le Seigneur, tu es le Très-Haut sur toute la terre” (Psaumes 83:19). La défaite de l’ennemi doit le conduire à Dieu, qui le dit par Ézéchiel : “je ne prends aucun plaisir à la mort du méchant, mais à ce qu’il se convertisse” (Ézéchiel 33:11).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 83:19 ; Ézéchiel 33:11"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "84:6",
+   "texte": "Le psalmiste dit heureux ceux dont “la force est en toi” : ils font la route vers le Temple avec la force que Dieu leur donne. Cette force change même ce qu’ils traversent : “En traversant la vallée des Larmes, ils en font un pays de sources” (Psaumes 84:7), et ils vont “de force en force” (Psaumes 84:8). C’est l’œuvre de la grâce, comme le Seigneur le dit à Paul : “Ma grâce te suffit” (2 Corinthiens 12:9).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 84:7-8 ; 2 Corinthiens 12:9"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "85:12",
+   "texte": "Saint Augustin lit ce verset comme une annonce de Noël. La vérité, dit-il, c’est le Fils de Dieu, et la terre, c’est la chair : la vérité a germé de la terre quand le Christ est né d’une femme. Il ajoute que, sans recevoir de nous une chair mortelle, le Christ n’aurait pas pu mourir. Le verset précédent montre ce que cette naissance accomplit : “Amour et vérité se rencontrent, justice et paix s’embrassent” (Psaumes 85:11).",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 85, § 10",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 85:11"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "86:11",
+   "texte": "Le verbe “unifie” traduit l’hébreu *yaḥed*, du verbe « être un ». Le psalmiste connaît la division de son cœur, partagé entre Dieu et d’autres attaches, et il demande à Dieu d’y faire l’unité. Jésus le dit : “Nul ne peut servir deux maîtres” (Matthieu 6:24). Le verset suivant montre ce cœur rassemblé : “Je te rendrai grâce de tout mon cœur, Seigneur mon Dieu” (Psaumes 86:12).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 86:11 : yached (Strong 3161)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Matthieu 6:24 ; Psaumes 86:12"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "87:5",
+   "texte": "Le psaume voit des peuples étrangers, Babylone, la Philistie, Tyr, l’Éthiopie, inscrits comme nés à Sion (Psaumes 87:4) : Jérusalem devient la mère des nations. Paul reprend l’image : “la Jérusalem d’en haut est libre, et c’est elle notre mère” (Galates 4:26). L’Église est cette mère, et le Catéchisme cite saint Cyprien : « Nul ne peut avoir Dieu pour Père qui n’a pas l’Église pour mère » (n° 181).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 181 (__P13)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 87:4 ; Galates 4:26"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "88:2",
+   "texte": "Ce psaume s’achève sans lumière : “mon seul compagnon, c’est la ténèbre” (Psaumes 88:19). Pourtant, dès le premier mot, celui qui prie appelle Dieu “Dieu de mon salut”, et il crie vers lui le jour et la nuit. Le Catéchisme parle de cette prière sans consolation, la sécheresse, et il y voit « le moment de la foi pure qui se tient fidèlement avec Jésus dans l’agonie et au tombeau » (n° 2731).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 2731 (__P9L)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 88:19"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "89:4",
+   "texte": "Dieu s’engage par serment envers David. À la Pentecôte, Pierre rappelle que Dieu avait juré à David “de faire asseoir sur son trône le fruit de ses reins” (Actes 2:30), et il voit ce serment tenu dans la résurrection de Jésus. L’ange Gabriel l’avait annoncé à Marie : “le Seigneur Dieu lui donnera le trône de David, son père. Il régnera pour toujours” (Luc 1:32-33). Le fils de David promis est un roi que la mort ne détrône plus.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Actes des Apôtres 2:30-31 ; Luc 1:32-33"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "89:28",
+   "texte": "Dieu promet au fils de David le rang de “premier-né”, au-dessus des rois de la terre. L’Apocalypse donne ces titres à Jésus : il est “le Premier-né des morts et le prince des rois de la terre” (Apocalypse 1:5). Il est le premier-né parce qu’il est le premier à ressusciter pour ne plus mourir, et il ne le reste pas seul : Dieu a voulu qu’il soit “le premier-né d’une multitude de frères” (Romains 8:29), appelés à partager sa vie.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 89:28 ; Apocalypse 1:5 ; Romains 8:29"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "90:12",
+   "texte": "Compter ses jours, c’est savoir qu’ils sont comptés : le psaume vient de dire que “le temps passe vite, et nous nous envolons” (Psaumes 90:10). Ce regard lucide sur la mort donne au cœur sa sagesse. L’Église enseigne que la mort met fin au pèlerinage terrestre de l’homme, ce « temps de grâce et de miséricorde que Dieu lui offre » pour mener sa vie selon le dessein de Dieu (Catéchisme, n° 1013).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1013 (__P2D)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 90:10"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "91:11",
+   "texte": "Le Catéchisme cite ce psaume quand il enseigne que Dieu confie chaque homme à la garde de ses anges : de son début jusqu’au trépas, « la vie humaine est entourée de leur garde » et de leur intercession (n° 336). Jésus le dit des plus petits : “leurs anges dans les cieux voient sans cesse le visage de mon Père” (Matthieu 18:10). Même le plus petit a auprès de Dieu un ange qui veille sur lui.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 336 (__P1B), qui cite Psaumes 91:10-13 et Matthieu 18:10",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Matthieu 18:10"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "92:1",
+   "texte": "Le titre destine ce psaume au sabbat, le jour du repos et de la louange d’Israël. Les chrétiens ont reçu ce jour sous une forme nouvelle, le dimanche, jour de la Résurrection. Le Catéchisme dit que le dimanche succède au sabbat et en remplace pour les chrétiens la prescription cérémonielle : « Il accomplit, dans la Pâque du Christ, la vérité spirituelle du sabbat juif » (n° 2175). La louange du psaume, “Il est bon de rendre grâce au Seigneur” (Psaumes 92:2), devient celle du dimanche.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 2175 (__P7J)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 92:2"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "93:1",
+   "texte": "“Le Seigneur est roi” : le psaume acclame le Dieu qui règne sur la création et la tient ferme. L’Apocalypse reprend ce cri dans la louange du ciel : “Alléluia ! Il règne, le Seigneur notre Dieu, le Tout-Puissant” (Apocalypse 19:6). Ce règne est celui du Christ ressuscité : « Le Christ est le Seigneur du cosmos » et de l’histoire, dit le Catéchisme (n° 668).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 668 (__P1R)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Apocalypse 19:6"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "94:11",
+   "texte": "Paul cite ce verset aux Corinthiens, divisés entre leurs maîtres et fiers de leur savoir : “la sagesse de ce monde est folie devant Dieu”, et “Le Seigneur connaît les pensées des sages : elles ne sont qu’un souffle” (1 Corinthiens 3:19-20). Ce que le psaume dit de tous les hommes, Paul l’applique aux sages. La sagesse vient de Dieu qui enseigne, et le psaume le dit aussitôt : “Heureux l’homme que tu corriges, Seigneur” (Psaumes 94:12).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : 1 Corinthiens 3:19-20 ; Psaumes 94:12"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "95:6",
+   "texte": "Le psalmiste emploie trois verbes hébreux qui disent un geste du corps : *shaḥah*, « se prosterner », *kara’*, « se courber », *barak*, « s’agenouiller ». La raison suit aussitôt : le Seigneur “nous a faits”. « L’adoration est la première attitude de l’homme qui se reconnaît créature devant son Créateur », enseigne le Catéchisme (n° 2628). Le corps y prend part, parce que l’homme tout entier vient de Dieu.",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 95:6 (Strong 7812, 3766, 1288)",
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 2628 (__P91)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "95:7",
+   "texte": "La lettre aux Hébreux reprend cet “Aujourd’hui” et l’adresse à chaque génération : Dieu “fixe de nouveau un jour, un « aujourd’hui »” (Hébreux 4:7). Tant que dure le temps, l’appel reste ouvert, et il demande une réponse sans attendre : “encouragez-vous les uns les autres, chaque jour, tant que l’on peut dire « aujourd’hui », pour qu’aucun de vous ne s’endurcisse” (Hébreux 3:13). Le cœur s’endurcit quand il remet sa réponse au lendemain.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Hébreux 3:13, 4:7"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "96:13",
+   "texte": "La mer, la campagne et les arbres des forêts crient de joie (Psaumes 96:11-12), parce que le Seigneur “vient pour juger la terre”. Son jugement est attendu comme une délivrance : il remettra le monde dans la justice et dans sa fidélité. L’Église attend ainsi le retour du Christ, qui viendra juger les vivants et les morts, et la Bible se termine sur ce désir : “Viens, Seigneur Jésus !” (Apocalypse 22:20).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 96:11-12 ; Apocalypse 22:20"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "98:1",
+   "texte": "Le “chant nouveau” répond à une œuvre nouvelle de Dieu : “il a fait des merveilles”, et il a fait connaître son salut aux nations (Psaumes 98:2). L’Apocalypse fait entendre ce chant devant l’Agneau : les Vivants et les Anciens chantent “un cantique nouveau”, et ils lui disent : “tu as été immolé et tu as racheté pour Dieu, par ton sang, des hommes de toute tribu, langue, peuple et nation” (Apocalypse 5:9).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 98:2 ; Apocalypse 5:9"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "99:5",
+   "texte": "L’“escabeau de ses pieds” désignait l’arche de l’Alliance (1 Chroniques 28:2). Saint Augustin se demande comment se prosterner devant un escabeau, et il répond par le Christ : il a pris de Marie une chair faite de terre, et cette chair peut être adorée sans impiété. Il ajoute que personne ne mange cette chair sans l’avoir d’abord adorée. Benoît XVI reprend ces mots pour inviter à l’adoration eucharistique (Sacramentum caritatis, 2007, n° 66).",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 99, § 8",
+    "vatican.va, Benoît XVI, Sacramentum caritatis, n° 66",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : 1 Chroniques 28:2"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "101:1",
+   "texte": "Le psalmiste chante ensemble l’“amour fidèle” et le “droit”, la miséricorde de Dieu et son jugement. Saint Augustin les distingue par le temps : le présent est le temps de la miséricorde, et l’avenir celui du jugement. Aujourd’hui Dieu épargne et appelle ; plus tard il jugera. Paul le dit aux Corinthiens : “Le voici maintenant, le temps favorable ; le voici, le jour du salut” (2 Corinthiens 6:2).",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 101, § 1 et 12",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : 2 Corinthiens 6:2"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "102:26",
+   "texte": "La lettre aux Hébreux cite ces versets et les adresse au Fils : “Au commencement, Seigneur, tu as fondé la terre” (Hébreux 1:10). Le Créateur que chante le psaume, c’est le Christ, par qui Dieu “a aussi créé les mondes” (Hébreux 1:2). Le psaume ajoute que les cieux passeront, “Mais toi, tu es le même, et tes années n’auront pas de fin” (Psaumes 102:28) : le Fils est éternel comme le Père.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Hébreux 1:2, 1:10-12 ; Psaumes 102:28"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "103:8",
+   "texte": "Le psalmiste reprend les mots que Dieu a proclamés devant Moïse en révélant son nom : “Dieu plein de tendresse et de bienveillance, lent à la colère, riche en amour et en fidélité” (Exode 34:6). Le mot “tendresse” traduit l’hébreu *raḥoum*, de la même racine que *réḥem*, le sein maternel. Dieu se fait connaître par un amour qui vient des entrailles, celui d’une mère pour l’enfant qu’elle a porté.",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 103:8 ; lexique Strong 7349 et 7358",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Exode 34:6"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "103:12",
+   "texte": "L’orient et l’occident ne se rejoignent jamais : Dieu met les fautes pardonnées à une distance sans retour. Michée emploie une autre image : “Tu jetteras au fond de la mer tous leurs péchés” (Michée 7:19). Le verset précédent en donne la source : “Autant les cieux dominent la terre, autant son amour fidèle est fort pour ceux qui le craignent” (Psaumes 103:11). Celui que Dieu a pardonné n’a plus à porter ce que Dieu a éloigné de lui.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Michée 7:19 ; Psaumes 103:11"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "104:15",
+   "texte": "Le psaume compte parmi les dons de la création le vin, l’huile et le pain. L’Église a reçu ces dons pour ses sacrements : le pain et le vin deviennent le Corps et le Sang du Christ dans l’Eucharistie, et l’huile sert aux onctions du baptême, de la confirmation, de l’ordination et des malades. Le Catéchisme cite ce verset pour dire que l’huile est signe « de joie » (n° 1293). Ce qui nourrit et réjouit l’homme devient le signe de la grâce.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1293-1294 (__P3M)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "104:30",
+   "texte": "Le même mot hébreu, *rouaḥ*, signifie « souffle » et « esprit ». Au verset précédent, Dieu retire leur *rouaḥ* aux vivants, et ils meurent : “tu leur retires le souffle” (Psaumes 104:29) ; ici, il envoie son *rouaḥ*, et ils sont créés. La vie de toute créature dépend de ce souffle. L’Église y reconnaît l’Esprit Saint : « La Parole de Dieu et son Souffle sont à l’origine de l’être et de la vie de toute créature » (Catéchisme, n° 703).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 104:29-30 (Strong 7307)",
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 703 (__P1W)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 104:29"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "105:8",
+   "texte": "Le psaume raconte l’histoire d’Israël comme une suite de fidélités de Dieu, d’Abraham jusqu’au pays promis : Dieu se souvient de son Alliance. Zacharie, le père de Jean-Baptiste, reprend ces mots à la naissance de son fils, car Dieu a voulu “se souvenir de son Alliance sainte, du serment qu’il a fait à Abraham” (Luc 1:72-73). La parole donnée “pour mille générations” s’accomplit en Jésus.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Luc 1:72-73"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "106:23",
+   "texte": "La “brèche”, en hébreu *pérets*, est l’ouverture dans un mur, par où l’on entre de force. Moïse s’y tient debout, entre Dieu et son peuple, pour que la colère ne passe pas. Plus tard, Dieu cherche en vain un tel homme : “quelqu’un pour relever le mur et se tenir sur la brèche devant moi” (Ézéchiel 22:30). Le Christ est celui qui s’y tient pour toujours : “il est toujours vivant pour intercéder en leur faveur” (Hébreux 7:25).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 106:23 (Strong 6556)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Ézéchiel 22:30 ; Hébreux 7:25"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "109:8",
+   "texte": "Pierre applique ce verset à Judas quand les Apôtres choisissent Matthias pour prendre “la place que Judas a quittée” (Actes 1:25). Pour “sa charge”, Luc emploie le mot grec *episkopē*, « surveillance », qui désigne ensuite la charge des évêques, l’épiscopat. La charge confiée aux Douze passe à d’autres après eux : c’est la succession apostolique, que les évêques reçoivent et transmettent jusqu’à aujourd’hui.",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Actes 1:20 episkopēn (Strong 1984 : « specially, the Christian episcopate »)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Actes des Apôtres 1:20, 1:25-26"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "110:1",
+   "texte": "Jésus cite ce verset pour montrer que le Messie est plus que le fils de David, puisque David l’appelle “Seigneur” (Matthieu 22:45). Après la Résurrection, l’Écriture le voit accompli : le Christ “s’est assis pour toujours à la droite de Dieu” (Hébreux 10:12). Le Catéchisme explique l’image avec saint Jean Damascène : « Par droite du Père nous entendons la gloire et l’honneur de la divinité » (n° 663).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 663 (__P1Q)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Matthieu 22:44-45 ; Hébreux 10:12"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "110:4",
+   "texte": "Dieu fait de son roi un prêtre, et il s’y engage par serment. Melchisédek, roi de Salem et “prêtre du Dieu Très-Haut”, avait offert du pain et du vin (Genèse 14:18). La lettre aux Hébreux voit en Jésus ce prêtre établi par serment (Hébreux 7:21), et elle s’arrête sur les mots “pour toujours” : parce qu’il demeure, il “possède un sacerdoce qui ne passe pas” (Hébreux 7:24).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Genèse 14:18 ; Hébreux 7:21, 7:24"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "111:4",
+   "texte": "Le mot “mémorial” traduit l’hébreu *zékher*, « souvenir ». Au sens de l’Écriture, explique le Catéchisme, le mémorial fait plus que rappeler le passé : dans la célébration, les merveilles de Dieu deviennent d’une certaine façon présentes (n° 1363). Au soir de la Cène, Jésus donne à l’Église son propre mémorial : “Faites cela en mémoire de moi” (Luc 22:19). Quand elle célèbre l’Eucharistie, elle fait mémoire de sa Pâque, et « celle-ci devient présente » (n° 1364).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu Psaumes 111:4 (Strong 2143)",
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1363-1364 (__P3W)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Luc 22:19"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "111:10",
+   "texte": "La “crainte du Seigneur” est le respect de celui qui sait qui est Dieu, et elle ouvre à la sagesse parce qu’elle met chaque chose à sa place. Isaïe la compte parmi les dons de l’Esprit qui reposeront sur le Messie : “esprit de science et de crainte du Seigneur” (Isaïe 11:2). L’Église la nomme parmi les sept dons du Saint-Esprit : « la sagesse, l’intelligence, le conseil, la force, la science, la piété et la crainte de Dieu » (Catéchisme, n° 1831).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1831 (__P61)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Isaïe 11:2"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "112:9",
+   "texte": "Paul cite ce verset pour encourager les Corinthiens à la collecte en faveur des chrétiens de Jérusalem : “Il a distribué, il a donné aux pauvres ; sa justice demeure à jamais” (2 Corinthiens 9:9). Le psaume précédent dit de Dieu lui-même que “sa justice subsiste à jamais” (Psaumes 111:3) : le juste qui donne ressemble à Dieu. Son don ne l’appauvrit pas devant lui, car “Dieu aime celui qui donne avec joie” (2 Corinthiens 9:7).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : 2 Corinthiens 9:7, 9:9 ; Psaumes 111:3"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "113:7",
+   "texte": "Ce verset reprend le cantique d’Anne, la mère de Samuel : “De la poussière il relève le faible, du tas d’ordures il retire le pauvre” (1 Samuel 2:8). Marie chante la même œuvre de Dieu dans le Magnificat : “Il a renversé les puissants de leurs trônes et il a élevé les humbles” (Luc 1:52). Le Dieu qui “siège tout là-haut” (Psaumes 113:5) se penche vers le plus petit.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : 1 Samuel 2:8 ; Luc 1:52 ; Psaumes 113:5-6"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "114:1",
+   "texte": "La sortie d’Égypte est le grand passage d’Israël, de la servitude à la liberté. Paul y lit une figure du baptême : nos pères, dit-il, “passèrent à travers la mer”, et “tous ils furent baptisés en Moïse dans la nuée et dans la mer” (1 Corinthiens 10:1-2). Le chrétien refait ce passage : par l’eau du baptême, il sort de l’esclavage du péché et entre dans le peuple de Dieu.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : 1 Corinthiens 10:1-2"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "115:4",
+   "texte": "Les idoles ont une bouche, des yeux, des mains, et rien de tout cela ne vit (Psaumes 115:5-7). Le psaume en tire la conséquence : “Qu’ils leur ressemblent, ceux qui les font” (Psaumes 115:8). L’homme devient semblable à ce qu’il adore. Paul dit l’inverse des chrétiens : en contemplant la gloire du Seigneur, “nous sommes transformés en cette même image, de gloire en gloire” (2 Corinthiens 3:18).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 115:5-8 ; 2 Corinthiens 3:18"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "116:13",
+   "texte": "En hébreu, la “coupe du salut” est *kos yeshou’ot*, « la coupe des saluts », au pluriel : on la lève pour remercier Dieu de ses délivrances, et le psaume l’unit au “sacrifice d’action de grâce” (Psaumes 116:17). Pour les chrétiens, cette coupe est devenue celle de l’Eucharistie : “La coupe de bénédiction que nous bénissons n’est-elle pas communion au sang du Christ ?” (1 Corinthiens 10:16).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 116:13 (Strong 3563, 3444 au pluriel)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 116:17 ; 1 Corinthiens 10:16"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "116:15",
+   "texte": "Cette mort qui a du prix aux yeux de Dieu, le Christ lui a donné un sens nouveau. Le Catéchisme l’enseigne : « Grâce au Christ, la mort chrétienne a un sens positif », et il cite Paul : “pour moi, vivre c’est le Christ, et mourir est un gain” (Philippiens 1:21 ; Catéchisme, n° 1010). Celui qui meurt uni au Christ va vers lui.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1010 (__P2D)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Philippiens 1:21"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "117:1",
+   "texte": "Le plus court des psaumes appelle toutes les nations à louer le Dieu d’Israël. Paul le cite parmi les versets qui montrent que le salut du Christ s’adresse aux païens comme aux Juifs : “Louez le Seigneur, toutes les nations ; que tous les peuples le célèbrent” (Romains 15:11). L’amour fidèle de Dieu pour Israël (Psaumes 117:2) devient une bonne nouvelle pour tous les peuples.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Romains 15:11 ; Psaumes 117:2"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "118:22",
+   "texte": "Jésus s’applique ce verset devant les chefs du peuple (Matthieu 21:42), et Pierre le leur redit après la Résurrection : “Ce Jésus est la pierre que vous, les bâtisseurs, avez rejetée, et qui est devenue la pierre d’angle” (Actes 4:11). La pierre d’angle tient tout l’édifice. Sur le Christ rejeté, Dieu bâtit son Église, et les croyants y entrent “comme des pierres vivantes” (1 Pierre 2:5).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Matthieu 21:42 ; Actes des Apôtres 4:11 ; 1 Pierre 2:5"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "118:24",
+   "texte": "Pour l’Église, le jour que le Seigneur a fait est celui de la Résurrection : le Catéchisme place ce verset en tête de son passage sur « Le jour du Seigneur », le dimanche (avant le n° 2174). Jésus est ressuscité à l’aube du “premier jour de la semaine” (Matthieu 28:1), et chaque dimanche en fait mémoire. La joie que demande le psaume est celle de Pâques, offerte chaque semaine.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), exergue de la partie « II. Le jour du Seigneur », avant le n° 2174 (__P7J)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Matthieu 28:1"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "118:25",
+   "texte": "Les mots “donne le salut” traduisent l’hébreu *hoshi’ah na*, d’où vient le mot « hosanna » ; le Catéchisme rappelle que « Hosanna » veut dire « sauve donc ! » (n° 559). Quand Jésus entre à Jérusalem, les foules lui crient ce verset et le suivant : “Hosanna au Fils de David ! Béni soit celui qui vient au nom du Seigneur !” (Matthieu 21:9). La prière du psaume s’adresse désormais à celui qui vient sauver.",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 118:25 (Strong 3467, 4994) ; lexique grec 5614",
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 559 (__P1I)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Matthieu 21:9"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "119:19",
+   "texte": "Le mot “immigré” traduit l’hébreu *guer*, l’hôte, l’étranger de passage. Le psalmiste se sait de passage sur la terre, et il demande ce dont l’étranger a besoin : connaître la loi du pays, ici les commandements de Dieu. La lettre aux Hébreux dit des croyants qu’ils se reconnaissaient “étrangers et voyageurs sur la terre” (Hébreux 11:13), en marche vers “la patrie céleste” (Hébreux 11:16).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 119:19 (Strong 1616)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Hébreux 11:13, 11:16"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "119:32",
+   "texte": "Le psalmiste court sur la voie des commandements, et il en donne la raison : “tu élargis mon cœur”. La force d’obéir vient de Dieu avant de venir de l’homme. Saint Augustin, commentant ce verset, dit qu’il n’aurait pas pu courir si Dieu ne lui avait élargi le cœur. La grâce rend l’effort possible, et même joyeux : la marche devient une course.",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 119, § 30 (Vulgate 118:32)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "119:105",
+   "texte": "Une lampe tenue à la main éclaire le pas suivant : la Parole de Dieu montre au croyant ce qu’il doit faire aujourd’hui, même quand il ne voit pas tout le chemin. Pour le chrétien, cette Parole a un visage, le Christ, et le Catéchisme reprend saint Jérôme : « ignorer les Écritures, c’est ignorer le Christ » (n° 133). Lire l’Écriture chaque jour, c’est marcher à la lumière de celui qu’elle annonce.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 133 (__PT)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "119:164",
+   "texte": "Le psalmiste revient sept fois par jour à la louange : sa prière rythme toute sa journée. L’Église a fait de cette louange la Liturgie des Heures, qui répartit la prière du matin au soir et jusque dans la nuit. Le Catéchisme dit que, par elle, le mystère du Christ célébré dans l’Eucharistie « pénètre et transfigure le temps de chaque jour » (n° 1174).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1174 (__P34)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "121:4",
+   "texte": "Le verbe hébreu *shamar*, « garder », revient six fois dans ce court psaume : Dieu est “le gardien d’Israël”, il garde le départ et le retour, le jour et la nuit, et celui qui garde ne dort jamais. La foi nomme cette garde la providence, dont le Catéchisme dit : « Le témoignage de l’Écriture est unanime : la sollicitude de la divine providence est concrète et immédiate » (n° 303).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 121 (Strong 8104 aux versets 3, 4, 5, 7 deux fois, 8)",
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 303 (__P1A)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "122:1",
+   "texte": "Le pèlerin se réjouit d’aller au Temple de Jérusalem, la “maison du Seigneur”. La lettre aux Hébreux annonce aux baptisés une ville plus haute : “vous vous êtes approchés de la montagne de Sion, de la cité du Dieu vivant, la Jérusalem céleste” (Hébreux 12:22). Quand l’Église se rassemble pour prier, elle s’approche déjà de cette ville où Dieu attend les siens.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Hébreux 12:22"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "122:6",
+   "texte": "Prier pour la paix de Jérusalem, c’est demander pour le peuple de Dieu l’unité et la sécurité. Le Catéchisme décrit la paix avec saint Augustin comme la « tranquillité de l’ordre », et il ajoute qu’elle est « œuvre de la justice » et « effet de la charité » (n° 2304). Le Christ la donne lui-même à ses disciples : “Je vous laisse la paix, je vous donne ma paix” (Jean 14:27).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 2304 (__P7W)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Jean 14:27"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "123:2",
+   "texte": "Le serviteur garde les yeux sur la main de son maître pour saisir le moindre signe. Ainsi prie celui qui attend la pitié de Dieu : il regarde vers lui sans rien exiger, et il attend “jusqu’à ce qu’il nous prenne en pitié”. Le Catéchisme le dit de toute prière : « L’humilité est le fondement de la prière » (n° 2559). Celui qui se reconnaît pauvre devant Dieu sait de qui tout dépend.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 2559 (__P8U)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "124:8",
+   "texte": "Le peuple vient d’échapper au filet de l’oiseleur (Psaumes 124:7), et il nomme son libérateur : le Créateur du ciel et de la terre. Celui qui a tout fait peut tout sauver. Benoît XVI rappelle que ce verset est entré depuis des siècles dans la liturgie chrétienne « comme prémices idéales de chacune de nos prières » (audience générale du 22 juin 2005).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Benoît XVI, audience générale du 22 juin 2005",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 124:7"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "126:5",
+   "texte": "Le semeur pleure en mettant la semence en terre, et il reviendra chargé de gerbes (Psaumes 126:6). Jésus emploie l’image de la semence pour sa propre mort : “si le grain de blé tombé en terre ne meurt pas, il demeure seul ; mais s’il meurt, il porte beaucoup de fruit” (Jean 12:24). Le Catéchisme enseigne que le Christ, par sa Passion, « a donné un sens nouveau à la souffrance » : elle peut nous unir à sa passion rédemptrice (n° 1505).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 1505 (__P4F)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 126:6 ; Jean 12:24"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "127:1",
+   "texte": "Le bâtisseur bâtit, la sentinelle veille, mais leur travail n’aboutit qu’avec Dieu, car « Dieu agit en tout agir de ses créatures » (Catéchisme, n° 308). C’est lui qui rend fécond le travail de l’homme, et Jésus le dit à ses disciples : “sans moi, vous ne pouvez rien faire” (Jean 15:5).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 308 (__P1A)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Jean 15:5"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "127:3",
+   "texte": "Le psaume appelle les fils “un héritage du Seigneur” : un bien qu’on reçoit de lui. Le Catéchisme le rappelle : « L’enfant n’est pas un dû, mais un don », et il appelle l’enfant le « don le plus excellent du mariage » (n° 2378). Chaque enfant vient de Dieu, et ses parents le reçoivent de sa main.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 2378 (__P81)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "128:3",
+   "texte": "La maison de celui qui craint le Seigneur est décrite autour de sa table : l’épouse comme une vigne, les enfants comme de jeunes oliviers. La bénédiction de Dieu habite le foyer. Le concile Vatican II l’appelle « cette sorte d’Église qu’est le foyer », où les parents sont pour leurs enfants « les premiers hérauts de la foi » (Lumen gentium, n° 11). La foi se transmet d’abord autour de cette table.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Vatican II, Lumen gentium, n° 11 (texte français)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "129:2",
+   "texte": "Israël se souvient d’avoir été combattu “dès ma jeunesse” sans être vaincu. Saint Augustin met ce psaume dans la bouche de l’Église : elle est ancienne, et déjà en Abel elle était combattue par Caïn. Elle traverse les persécutions avec la promesse de Jésus : “les portes du séjour des morts ne l’emporteront pas sur elle” (Matthieu 16:18).",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 129, § 2-3",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Matthieu 16:18"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "130:1",
+   "texte": "“Des profondeurs” : le psalmiste crie du fond de l’abîme, et la suite montre que cet abîme est celui de la faute : “Si tu retiens les fautes, Seigneur, Seigneur, qui subsistera ?” (Psaumes 130:3). Saint Augustin voit dans cet abîme notre vie mortelle : celui qui s’y reconnaît crie vers Dieu jusqu’à en être tiré. La réponse de Dieu est le pardon : “auprès de toi se trouve le pardon” (Psaumes 130:4).",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 130, § 1",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 130:3-4"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "131:2",
+   "texte": "L’enfant sevré ne réclame plus le sein : il se repose contre sa mère, parce qu’elle est là. Le psalmiste a trouvé cette paix en cessant de courir “après de trop grandes choses” (Psaumes 131:1). Jésus fait de cette attitude la porte du Royaume : “si vous ne changez pas et ne devenez pas comme les petits enfants, vous n’entrerez pas dans le royaume des Cieux” (Matthieu 18:3).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 131:1 ; Matthieu 18:3"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "132:8",
+   "texte": "L’arche, signe de la présence de Dieu, monte vers le lieu de son repos. Luc raconte la visite de Marie à Élisabeth avec des mots qui rappellent l’arche. David disait : “Comment l’arche du Seigneur viendrait-elle jusqu’à moi ?” (2 Samuel 6:9). Élisabeth dit : “Comment m’est-il donné que la mère de mon Seigneur vienne jusqu’à moi ?” (Luc 1:43). Le Catéchisme appelle Marie « l’arche de l’Alliance, le lieu où réside la gloire du Seigneur » (n° 2676).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 2676 (__P9A)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : 2 Samuel 6:9 ; Luc 1:43"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "133:1",
+   "texte": "Saint Augustin dit que ce verset a fait naître les monastères : il a été comme la trompette qui a rassemblé des frères pour vivre ensemble, et le nom même des moines vient du grec *monos*, « un », car ils n’ont qu’un cœur et qu’une âme. Les premiers croyants vivaient déjà ainsi : “La multitude des croyants n’avait qu’un cœur et qu’une âme” (Actes 4:32). Cette unité vient de Dieu, comme la rosée qui descend sur Sion (Psaumes 133:3).",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 133, § 2, 3 et 5",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Actes des Apôtres 4:32 ; Psaumes 133:3"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "135:6",
+   "texte": "Le Catéchisme cite ce verset pour dire la puissance universelle de Dieu (n° 269), et il rappelle : « De tous les attributs divins, seule la Toute-Puissance de Dieu est nommée dans le Symbole » (n° 268). Le psaume montre aussitôt à quoi elle sert : Dieu a choisi Israël “pour son trésor particulier” (Psaumes 135:4) et l’a délivré, tandis que les idoles “ont une bouche et ne parlent pas” (Psaumes 135:16).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 268-269 (__P19)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 135:4, 135:16"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "136:1",
+   "texte": "Les vingt-six versets du psaume finissent par le même refrain, en hébreu *ki le’olam ḥasdo*, “car son amour fidèle est éternel”. Le mot *ḥésed* dit la bonté de Dieu et sa fidélité. Le psaume l’applique à tout : la création des cieux (Psaumes 136:5), la sortie d’Égypte, le désert, et jusqu’à la nourriture donnée “à tout être de chair” (Psaumes 136:25). Chaque œuvre de Dieu, petite ou grande, vient du même amour.",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 136 (26 versets, refrain ; Strong 2617)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 136:5, 136:25"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "137:9",
+   "texte": "Ce cri est l’un des plus durs du Psautier : l’exilé y crie sa douleur contre Babylone. Les Pères de l’Église l’ont prié autrement. Pour saint Augustin, les petits enfants de Babylone sont les mauvais désirs à leur naissance, et le rocher, c’est le Christ : il faut briser ces désirs contre lui pendant qu’ils sont encore petits. Le chrétien prie ainsi contre le mal au moment où il naît dans son cœur.",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 137, § 12"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "138:1",
+   "texte": "L’hébreu dit *négued ’elohim*, « devant les dieux » ; l’ancienne traduction grecque a compris « devant les anges », et la tradition chrétienne a prié le verset ainsi. Celui qui prie chante au milieu de la cour céleste. L’Église le vit à chaque liturgie : « Dans sa liturgie, l’Église se joint aux anges pour adorer le Dieu trois fois saint » (Catéchisme, n° 335).",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 138:1 (Strong 5048, 430) ; Septante, traduction Brenton « before the angels »",
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 335 (__P1B)"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "139:13",
+   "texte": "Dieu forme l’enfant dans le sein de sa mère et le connaît avant sa naissance : “Je n’étais qu’un embryon, et tes yeux me voyaient” (Psaumes 139:16). La vie de chacun est voulue et suivie par Dieu dès son commencement. Le Catéchisme cite ce psaume quand il enseigne : « La vie humaine doit être respectée et protégée de manière absolue depuis le moment de la conception » (n° 2270).",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 2270 (__P7U), qui cite Psaumes 139:15",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 139:16"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "139:22",
+   "texte": "Le psalmiste hait ceux qui se dressent contre Dieu (Psaumes 139:21). Saint Augustin explique cette “haine parfaite” : il haïssait en eux leur iniquité, et il aimait en eux la créature de Dieu. Jésus a fixé la règle : “aimez vos ennemis et priez pour ceux qui vous persécutent” (Matthieu 5:44). Le psalmiste tourne d’ailleurs aussitôt le regard vers lui-même : “Sonde-moi, ô Dieu, connais mon cœur” (Psaumes 139:23).",
+   "origine": "relue",
+   "sources": [
+    "newadvent.org, saint Augustin, Exposition sur le psaume 139, § 18",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 139:21, 139:23 ; Matthieu 5:44"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "140:4",
+   "texte": "Paul reprend ce verset dans sa lettre aux Romains, au milieu d’une suite de versets des Psaumes : “Il n’y a pas de juste, pas même un seul” (Romains 3:10), et plus loin : “un venin de vipère est sous leurs lèvres” (Romains 3:13). Il veut montrer que tous, “Juifs et Grecs”, sont “sous l’empire du péché” (Romains 3:9). La parole qui blesse révèle le cœur, et tous ont besoin d’être sauvés.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Romains 3:9-13"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "141:2",
+   "texte": "L’encens monte tout entier vers Dieu, et le psalmiste demande que sa prière monte de même, ses mains levées comme “l’offrande du soir”, le sacrifice que la Loi prescrivait d’offrir “au crépuscule” (Exode 29:39). L’Apocalypse montre ces prières au ciel : les Anciens tiennent “des coupes d’or pleines de parfums, qui sont les prières des saints” (Apocalypse 5:8). Dieu reçoit la prière des siens comme une offrande.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Exode 29:39 ; Apocalypse 5:8"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "143:2",
+   "texte": "Le psalmiste sait qu’aucun vivant ne peut se présenter juste devant Dieu, et il en appelle à sa fidélité (Psaumes 143:1). Paul reprend ce verset pour enseigner la justification : “personne ne sera justifié devant lui par les œuvres de la Loi” (Romains 3:20), mais “par la foi en Jésus Christ” (Galates 2:16). La justice que l’homme ne peut se donner, Dieu la donne par grâce.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 143:1 ; Romains 3:20 ; Galates 2:16"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "144:4",
+   "texte": "Le mot “souffle” traduit l’hébreu *hevel*, « vapeur », le mot que répète Qohélet : “vapeur des vapeurs, tout est vapeur !” (Ecclésiaste 1:2). Le psalmiste vient pourtant de s’étonner : “Seigneur, qu’est-ce que l’homme, pour que tu le connaisses” (Psaumes 144:3). Cet être qui passe comme une vapeur, Dieu le connaît et pense à lui, et le Fils de Dieu a pris cette condition fragile pour lui donner la vie éternelle.",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec Psaumes 144:4 ; lexique Strong 1892 (Ecclésiaste 1:2)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Ecclésiaste 1:2 ; Psaumes 144:3"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "145:15",
+   "texte": "Tous les vivants attendent leur nourriture de Dieu, et il ouvre sa main pour les rassasier (Psaumes 145:16). Jésus en tire une leçon de confiance : les oiseaux du ciel ne moissonnent pas, “et votre Père céleste les nourrit. Ne valez-vous pas beaucoup plus qu’eux ?” (Matthieu 6:26). Il apprend aussi à demander ce pain chaque jour : “Donne-nous aujourd’hui notre pain de ce jour” (Matthieu 6:11).",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 145:16 ; Matthieu 6:11, 6:26"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "146:7",
+   "texte": "Le psaume énumère ce que fait le Seigneur : il rend justice aux opprimés, nourrit les affamés, délivre les captifs, “ouvre les yeux des aveugles” (Psaumes 146:8). Quand Jean-Baptiste fait demander à Jésus s’il est celui qui doit venir, Jésus répond par ces œuvres : “les aveugles retrouvent la vue, les boiteux marchent” (Luc 7:22). Ce que le psaume attribue au Seigneur, Jésus le fait, et il montre ainsi qui il est.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 146:8 ; Luc 7:22"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "147:19",
+   "texte": "Dieu a confié sa parole à Israël, et le psaume ajoute : “Pour aucune autre nation, il n’a fait de même” (Psaumes 147:20). Paul reconnaît ce privilège : “c’est à eux qu’ont été confiées les paroles de Dieu” (Romains 3:2), et “d’eux vient le Christ selon la chair” (Romains 9:5). Ce don fait à un peuple était destiné à tous : par Israël, la Parole s’est faite chair, et le chrétien reçoit l’Écriture comme un héritage d’Israël.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 147:20 ; Romains 3:2, 9:5"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "148:1",
+   "texte": "Le psaume convoque toute la création à la louange, des anges aux étoiles, des montagnes aux bêtes, et il en donne la raison : “il a commandé, et ils furent créés” (Psaumes 148:5). Le premier concile du Vatican l’enseigne, et le Catéchisme le reprend : « Le monde a été créé pour la gloire de Dieu » (n° 293). L’homme, qui a la parole, prête sa voix à la louange des créatures.",
+   "origine": "relue",
+   "sources": [
+    "vatican.va, Catéchisme de l'Église catholique (FRA0013), n° 293 (__P1A)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Psaumes 148:2-10"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "149:6",
+   "texte": "Les fidèles tiennent à la fois la louange et l’épée. Le Nouveau Testament donne son sens à cette épée : “la parole de Dieu” est “plus tranchante qu’aucune épée à deux tranchants” (Hébreux 4:12), et Paul parle du “glaive de l’Esprit, qui est la parole de Dieu” (Éphésiens 6:17). Le combat du chrétien est spirituel : il se mène par la prière et par la Parole.",
+   "origine": "relue",
+   "sources": [
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Hébreux 4:12 ; Éphésiens 6:17"
+   ]
+  },
+  {
+   "livre": "psaumes",
+   "ref": "150:6",
+   "texte": "Le Psautier s’achève sur un appel à “tout ce qui respire” et sur le mot “Alléluia”, de l’hébreu *halelou-Yah*, « louez Yah », le nom de Dieu en abrégé. Dans le Nouveau Testament, ce mot n’apparaît qu’au chapitre 19 de l’Apocalypse, dans la bouche de la foule immense du ciel : “Alléluia ! Le salut, la gloire et la puissance sont à notre Dieu” (Apocalypse 19:1). Le dernier mot du Psautier est déjà le chant du ciel.",
+   "origine": "relue",
+   "sources": [
+    "biblehub.com, interlinéaire hébreu/grec lexique grec 239 (4 emplois, tous en Apocalypse 19)",
+    "contenu/bible.json (Chérubin), citations vérifiées par script : Apocalypse 19:1"
+   ]
+  }
+ ],
+ "supprimees": [
+  {
+   "livre": "psaumes",
+   "ref": "95:1",
+   "raison": "Le verset porte un appel à la louange que l'on trouve dans bien d'autres psaumes ; l'ancienne note parlait surtout de son usage liturgique (l'invitatoire), sans point de foi propre. Le psaume garde ses deux notes doctrinales, sous 95:6 (l'adoration de la créature) et 95:7 (l'« aujourd'hui » de l'appel de Dieu)."
+  },
+  {
+   "livre": "psaumes",
+   "ref": "97:11",
+   "raison": "L'ancienne note reposait sur l'usage liturgique du psaume (messe de l'aurore de Noël) et sur une méditation autour de l'image de la semence ; le verset ne porte pas de point de foi qui lui soit propre."
+  },
+  {
+   "livre": "psaumes",
+   "ref": "100:3",
+   "raison": "L'ancienne note portait sur une variante du texte hébreu (lecture écrite et lecture transmise), sans point de foi ; l'idée du peuple qui appartient au Dieu qui l'a fait est portée par la note de 95:6, qui part des mêmes mots."
+  },
+  {
+   "livre": "psaumes",
+   "ref": "107:29",
+   "raison": "L'idée (Dieu seul dompte la mer, et Jésus le fait d'une parole) est portée par la note de Marc 4:39, qui cite ce verset ; une seconde note ici la répéterait."
+  },
+  {
+   "livre": "psaumes",
+   "ref": "119:1",
+   "raison": "Note générale sur la Loi, qui conviendrait à tout le psaume 119 et à bien d'autres versets ; les idées propres du psaume sont portées par les notes de 119:19, 119:32, 119:105 et 119:164."
+  },
+  {
+   "livre": "psaumes",
+   "ref": "120:1",
+   "raison": "L'ancienne note décrivait le groupe des psaumes des montées et la vie comme une montée vers Dieu, idée déjà portée par la note de 84:6 sur le pèlerinage ; le verset lui-même (crier dans la détresse et être exaucé) ne porte pas de point de foi propre."
+  },
+  {
+   "livre": "psaumes",
+   "ref": "125:2",
+   "raison": "La garde de Dieu autour de son peuple est déjà dite, avec plus de force, sous 121:4 (la providence qui ne dort pas) ; la note ici n'avait pas d'idée de foi propre au verset."
+  },
+  {
+   "livre": "psaumes",
+   "ref": "134:1",
+   "raison": "L'ancienne note décrivait l'usage du psaume à l'office des Complies, sans point de foi propre au verset."
+  },
+  {
+   "livre": "psaumes",
+   "ref": "142:8",
+   "raison": "L’idée de la note (pour celui qui meurt dans la foi, la mort fait passer à la louange) est celle de 116:15, qui la porte mieux, avec le Catéchisme (n° 1010). Le reste tenait à un fait d’histoire, la mort de saint François récitant ce psaume ; le verset lui-même ne porte pas de point de foi propre."
+  }
+ ],
+ "journal": "Dernier passage fait depuis relu-17.json (Psaumes 71 à 150). 89 notes finales, toutes « relue » ; 9 suppressions, raisons gardées telles quelles (dont 107:29, qui renvoie à Marc 4:39). Aucune note de l’unité ne figure dans fixes.json. Aucune note n’a été écrite ou rétablie par le relecteur lui-même : relu-17 et ecrit-17 ont les mêmes 98 références ; la seule note ajoutée (89:28) l’a été par l’auteur et relue par le relecteur, qui l’a recentrée ; je l’ai relue en entier (ses trois citations sont dans la Chérubin, mot pour mot) et gardée.\n\nHumaniser (mode intégré) appliqué une à une aux 89 notes. La plupart, déjà sobres, restent telles quelles. Retouches, faits, citations et références gardés : 73:17 (« n’a pas le dernier mot… ce dernier mot », formule toute faite, remplacée par le sens de *aḥarit*, « ce qui vient en dernier » (anglais « end, outcome »), vérifié sur le lexique Strong 319 de biblehub) ; 79:10 (phrase finale qui redisait la première, coupée ; la première dit maintenant que la vengeance est remise à Dieu seul) ; 93:1 et 127:3 (« le Catéchisme l’enseigne », trop répété dans l’unité, varié) ; 95:6 et 121:4 (« Le Catéchisme le dit : » devant la citation, remplacé par une incise ou une relative) ; 98:1 (« donne à ce chant son sens plein », formule creuse, remplacée par « fait entendre ce chant devant l’Agneau ») ; 116:15 (première phrase qui redisait le verset, fondue dans la suivante) ; 122:1 (« Pour le chrétien, cette joie va plus loin », mise en scène, remplacée par le fait : la lettre aux Hébreux annonce aux baptisés une ville plus haute) ; 127:1 (quatre phrases hachées liées en deux).\n\nVersets sans note parcourus verset par verset, Psaumes 71 à 150, contre les notes de l’unité, les relu-, ecrit- et final- des autres unités et contenu/notes (unités 46, 50, 51, 52). Aucune note nouvelle : chaque point fort resté sans note est déjà porté ailleurs. Dans l’unité : le Dieu de la vieillesse (71:17-18) par 71:9 ; le règne universel du roi (72:8-10, 72:17) par 72:11, avec Genèse 12:3, 22:18 et Galates 3:8 pour la bénédiction des nations ; « mon partage, c’est Dieu » (73:25-26) par 73:24 ; le pain des anges (78:25) par 78:24 ; le refrain « fais-nous revenir » (80:8, 80:20) par 80:4 ; « Amour et vérité se rencontrent » (85:11) par 85:12 ; « Tu es mon père » (89:27) et le témoin fidèle (89:38) par 89:28 ; le serment à David (89:36, 132:11) par 89:4 ; le repos refusé (95:11) par 95:7 et Hébreux 4:9 ; le Dieu éternel (90:2, 102:28) par 102:26 et 2 Pierre 3:8 ; la tendresse du Père (103:13, 145:8) par 103:8 ; la coupe et l’action de grâce (116:12, 116:17) par 116:13 ; « Béni soit celui qui vient » (118:26) par 118:25 et les notes des évangiles ; la louange des créatures (148:2-12) par 148:1. Dans d’autres unités : Psaumes 90:4 par 2 Pierre 3:8 ; 104:4 et les anges serviteurs par Hébreux 1:14 et Psaumes 91:11 ; « Il envoya sa parole, il les guérit » (107:20) par Sagesse 16:12 et Matthieu 8:8 ; le pardon et la guérison (103:3) par Exode 15:26 et Marc 2:17 ; « J’ai cru, c’est pourquoi j’ai parlé » (116:10, repris en 2 Corinthiens 4:13) par Romains 10:10 et Matthieu 10:32 (foi professée, Catéchisme n° 1816) ; « Non pas à nous, Seigneur » (115:1) par 1 Chroniques 29:14, 2 Samuel 22:21 et Romains 2:6 (Dieu couronne ses propres dons) ; la génération éternelle du Fils (110:3) par Psaumes 2:7 et Hébreux 1:5 ; les paraboles et le mystère caché (78:2, repris en Matthieu 13:35) par Matthieu 13:11, Romains 16:25 et Éphésiens 1:9 ; la brebis perdue (119:176) par Luc 19:10 et Ézéchiel 34:11 ; l’Esprit qui conduit (143:10) par Romains 8:14 et Néhémie 9:20 ; la toute-présence de Dieu (139:7-12) par Jérémie 23:24 et Jonas 1:3 ; le Dieu qui apaise la mer (89:10) et la tempête (107:29) par Marc 4:39.\n\nRemarque laissée au jugement de l’IA principale : la note de Psaumes 111:10 (crainte du Seigneur, Isaïe 11:2, Catéchisme n° 1831) porte la même idée, avec les mêmes appuis, que celle de Proverbes 1:7 (unité 18), dont le verset est presque identique ; Ecclésiastique 1:14 et Job 28:28 la portent aussi. Je l’ai gardée, la décision de la relecture étant de la réécrire.\n\nContrôle par script (controle.py) : aucune alerte de référence, de typographie ni de longueur ; 10 alertes « citation sans référence », toutes vérifiées à la main dans la Chérubin et justes (mots repris d’un verset cité avec sa référence à la fin de la phrase) : 72:11 (Matthieu 2:11), 82:6 (Jean 10:35-36, trois citations), 94:11 (1 Corinthiens 3:19), 98:1 (Apocalypse 5:9), 110:4 (Genèse 14:18), 114:1 (1 Corinthiens 10:1), 140:4 (Romains 3:9), 149:6 (Hébreux 4:12)."
+}
