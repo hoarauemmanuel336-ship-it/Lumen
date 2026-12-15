@@ -541,6 +541,11 @@ if(prepare())veille();else{var o=new MutationObserver(function(){if(prepare()){o
     /* un morceau ne porte que son cours : la page gardée d'un autre cours
        du thème cède la place à l'ouverture du sien */
     if(o.lettre&&lettreDe(e.page,o.lettres)!==o.lettre){e.page='ouverture-'+o.lettre;delete e.pos;}
+    /* un cours allégé s'ouvre sur sa leçon d'arrivée, la seule qu'il porte entière */
+    if(o.leger&&e.page!==o.leger){e.page=o.leger;delete e.pos;}
+    /* le morceau entier qui prend la place d'un cours allégé s'ouvre
+       directement sur la page visée */
+    if(o.pageVisee&&e.page!==o.pageVisee){e.page=o.pageVisee;delete e.pos;}
     return e;
   }
 
@@ -611,6 +616,45 @@ document.addEventListener('DOMContentLoaded',function(){var W=document.querySele
 new MutationObserver(function(ms){if(PARTI||Date.now()-GESTE>2500)return;for(var i=0;i<ms.length;i++){var p=ms[i].target;
 if(p.parentNode===W&&p.classList.contains('on')){var l=p.getAttribute('data-cours');if(l&&l!==ICI){part(p.id,l,false);return;}}}}).observe(W,{attributes:true,attributeFilter:['class'],subtree:true});});
 window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==parent||!d||!d.lvSomOuvre)return;var b=document.querySelector('#barre .bh-som'),S=document.querySelector('#som');if(!b)return;b.click();if(S)requestAnimationFrame(function(){S.scrollTop=Math.max(0,d.lvSomOuvre-1);});});
+})();`+'</scr'+'ipt>';
+
+  /* ── LA LEÇON D'ARRIVÉE D'ABORD ──
+     Pour qu'un cours s'affiche vite (Emmanuel : « que au début ça
+     télécharge que la leçon sur laquelle on va tomber […] et que une
+     fois dessus, ça continue de télécharger toutes les autres leçons »),
+     un cours que l'appareil n'a pas encore s'ouvre d'abord avec sa seule
+     leçon d'arrivée : le serveur rend son morceau où les autres leçons ne
+     gardent que leur squelette (netlify/serveur/lecon.js). Une fois la
+     leçon à l'écran, le morceau entier se télécharge et l'appareil le
+     garde. Quitter la leçon d'arrivée (sommaire, lien, page suivante,
+     flèches du clavier) passe au morceau entier, à l'endroit visé : il
+     se construit sous la leçon affichée et prend sa place quand il est
+     prêt, sans cercle de chargement s'il est déjà arrivé.
+     La leçon d'arrivée est celle de l'ancre, sinon la page gardée du
+     cours (la leçon 1 pour un cours laissé longtemps) ; une page qui
+     n'est pas une leçon (ouverture, bilan, fiches) ouvre le morceau
+     entier. Le script qui suit vit dans le cadre allégé : ce qui mène à
+     une autre page du même cours demande à la page le morceau entier
+     (message lvComplet) au lieu d'afficher le squelette ; les autres
+     cours du thème restent l'affaire du script du morceau. */
+  const leconDe=a=>{const m=/^([a-z]+\d+)(?:-|$)/.exec(String(a||''));return m?m[1]:'';};
+  const LEGER=(l,cible)=>'<scr'+'ipt>'+String.raw`(function(){
+var ICI=${JSON.stringify(l)},CIBLE=${JSON.stringify(cible)},PARTI=false;
+function part(id){if(PARTI)return;PARTI=true;try{parent.postMessage({lvComplet:id||''},'*');}catch(_){}}
+function pg(e){return e&&e.closest?e.closest('section.pg'):null;}
+function ailleurs(p){return !!(p&&p.getAttribute('data-cours')===ICI&&p.id!==CIBLE);}
+document.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;
+var a=t.closest('a[href^="#"]');if(!a||ev.button||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+var id;try{id=decodeURIComponent(a.getAttribute('href').slice(1));}catch(_){return;}
+if(!ailleurs(pg(document.getElementById(id))))return;
+ev.preventDefault();ev.stopImmediatePropagation();part(id);},true);
+document.addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'))return;
+var S=document.querySelector('#som'),t=e.target;if((S&&S.classList.contains('on'))||(t&&/^(input|textarea|select)$/i.test(t.tagName||'')))return;
+var c=document.querySelector('#w > section.pg.on');if(!c)return;var av=e.key==='ArrowRight',p=av?c.nextElementSibling:c.previousElementSibling;
+while(p&&!(p.classList&&p.classList.contains('pg')))p=av?p.nextElementSibling:p.previousElementSibling;
+if(!ailleurs(p))return;e.preventDefault();e.stopImmediatePropagation();part(p.id);},true);
+document.addEventListener('DOMContentLoaded',function(){var W=document.querySelector('#w');if(!W||!window.MutationObserver)return;
+new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){var p=ms[i].target;if(p.parentNode===W&&p.classList.contains('on')&&ailleurs(p)){part(p.id);return;}}}).observe(W,{attributes:true,attributeFilter:['class'],subtree:true});});
 })();`+'</scr'+'ipt>';
 
   /* ── LE CONTENU OUVERT ── */
@@ -694,10 +738,15 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   }
   /* fichier : le thème, dont l'empreinte vaut pour ses morceaux ; nom : ce
      qui se télécharge, le thème ou l'un de ses morceaux */
+  const cleCours=(fichier,nom)=>location.origin+'/__cours/'+encodeURIComponent(nom||fichier)+'?e='+((typeof EMPREINTES_COURS==='object'&&EMPREINTES_COURS[fichier])||'');
+  /* l'appareil a-t-il déjà ce cours, à jour ? */
+  async function dansAppareil(fichier,nom){
+    try{ return !!(EMPREINTES_COURS[fichier]&&window.caches&&await (await caches.open(CACHE_COURS)).match(cleCours(fichier,nom))); }catch(_){return false;}
+  }
   async function chargeCours(fichier,adresse,nom){
     const e=(typeof EMPREINTES_COURS==='object'&&EMPREINTES_COURS[fichier])||'';
+    const cle=cleCours(fichier,nom);
     fichier=nom||fichier;
-    const cle=location.origin+'/__cours/'+encodeURIComponent(fichier)+'?e='+e;
     let boite=null;
     try{ if(e&&window.caches){boite=await caches.open(CACHE_COURS);const r=await boite.match(cle);if(r)return await r.text();} }catch(_){boite=null;}
     let code=await charge(adresse);
@@ -723,6 +772,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   function ferme(){
     if(!OUVERT)return;
     pousse();
+    if(OUVERT.doux){try{OUVERT.doux.f.remove();}catch(_){} OUVERT.doux=null;}
     if(OUVERT.genre==='parcours'&&OUVERT.f&&OUVERT.rendu){PARC=OUVERT;PARC.f.style.visibility='hidden';PARC.f.setAttribute('aria-hidden','true');}
     else{try{OUVERT.f.remove();}catch(_){}}
     OUVERT=null;
@@ -803,7 +853,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     try{o.f.contentWindow.postMessage({lvReprise:reprise(),lvAuto:etatsDesCours()},'*');}catch(_){}
     return true;
   }
-  async function montre(ancre,lettre,som){
+  async function montre(ancre,lettre,som,doux){
     const vt=vueThemeDuLien();
     if(vt){
       if(OUVERT&&OUVERT.id==='vt_'+vt)return;
@@ -825,20 +875,32 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
         const e=litJson('etat',o.id);
         o.lettre=(lettre&&o.lettres.indexOf(lettre)>=0?lettre:'')||lettreDe(ancre,o.lettres)||lettreDe(e&&e.page,o.lettres)||o.lettres[0];
         o.morceau=nomMorceau(fichier,o.lettre);
+        /* la leçon d'arrivée (voir « LA LEÇON D'ARRIVÉE D'ABORD ») */
+        const p=ancre?leconDe(ancre):laisseLongtemps(o.id)?o.lettre+'1':(lettreDe(e&&e.page,o.lettres)===o.lettre?leconDe(e.page):'');
+        if(p&&lettreDe(p,o.lettres)===o.lettre&&!(ancre&&leconDe(ancre)!==p))o.cible=p;
       }
     }
-    if(OUVERT&&OUVERT.id===o.id&&(!OUVERT.lettre||!o.lettre||OUVERT.lettre===o.lettre)){ if(ancre&&OUVERT.f)va(OUVERT,ancre); if(o.genre==='parcours')modeParcours(OUVERT); return; }
+    if(OUVERT&&OUVERT.id===o.id&&(!OUVERT.lettre||!o.lettre||OUVERT.lettre===o.lettre)){ if(ancre&&OUVERT.f)vaOuComplet(OUVERT,ancre); if(o.genre==='parcours')modeParcours(OUVERT); return; }
     ferme();
     if(o.genre==='parcours'&&reprendParcours()){modeParcours(OUVERT);return;}
     o.ancre=ancre||'';
     o.som=som||0;
+    /* passage au morceau entier : l'ancien cadre reste à l'écran jusqu'à
+       ce que le nouveau soit dessiné */
+    o.doux=doux&&doux.f&&doux.f.isConnected?doux:null;
+    if(o.doux&&o.ancre)o.pageVisee=leconDe(o.ancre)||(/^(?:ouverture|bilan|revision)-[a-z0-9]+$/.test(o.ancre)?o.ancre:'');
     OUVERT=o;
-    attend();
+    if(!o.doux)attend();
     /* le parcours tire l'état de ses sujets de la progression de tous les cours */
     const pret=rapatrie(o.genre==='parcours'?[o.id,'_reglages',...idsCours()]:[o.id,'_reglages']);
     let code='';
     try{
-      if(o.morceau){
+      if(o.morceau&&o.cible&&!doux&&!(await dansAppareil(o.fichier,o.morceau))){
+        try{ code=await allege(await chargeUneFois('/parcours/cours/'+encodeURIComponent(o.morceau)+'?lecon='+encodeURIComponent(o.cible))); o.leger=o.cible; }
+        catch(_){ code=''; }
+        if(OUVERT!==o)return;
+      }
+      if(o.morceau&&!code){
         try{ code=await chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau); }
         catch(e){ if(!(e&&e.code===404))throw e; o.lettre=o.morceau=''; }
       }
@@ -866,7 +928,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
        pas dans celle du lecteur. Le contenu se rouvre avec la copie du
        compte, avant de rien afficher ni garder (Emmanuel : au F5, « ça me
        renvoie au cours 1 »). */
-    if(o.genre==='cours'&&o.lettres&&o.lettres.length&&uid0!==LECT.uid){OUVERT=null;montre(ancre,lettre,som);return;}
+    if(o.genre==='cours'&&o.lettres&&o.lettres.length&&uid0!==LECT.uid){const v=o.doux;o.doux=null;OUVERT=null;montre(ancre,lettre,som,v);return;}
     o.uid=LECT.uid;
     o.code=code;
     /* un cours laissé longtemps repart de la leçon 1 (voir plus haut) : la
@@ -915,6 +977,19 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       }
       if(o.som){const y=o.som;o.som=0;try{f.contentWindow.postMessage({lvSomOuvre:y},'*');}catch(_){}}
       o.rendu=true;
+      /* le nouveau cadre paraît une fois sa page posée (le temps que le
+         moteur reçoive son état), et l'ancien s'en va */
+      if(o.doux){
+        const v=o.doux; o.doux=null;
+        setTimeout(()=>{
+          const clavier=document.activeElement===v.f;
+          if(OUVERT===o)f.style.visibility='';
+          try{v.f.remove();}catch(_){}
+          if(clavier&&OUVERT===o)try{f.contentWindow.focus();}catch(_){}
+        },120);
+      }
+      /* la leçon d'arrivée est à l'écran : le morceau entier se télécharge */
+      if(o.leger&&!o.fond)o.fond=chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau).catch(()=>null);
       if(o.apresRendu){o.apresRendu();o.apresRendu=null;}
     });
     /* ── LA PROGRESSION DU COMPTE ARRIVE ──
@@ -956,7 +1031,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
        textes, cadres et marges : sa mise en page est pensée pour un écran plus
        grand (Emmanuel : « la page est trop zoomée », puis « le parcours, juste
        le parcours, pas les cours : 110 », soit 85 % agrandis de 10 %) */
-    let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+poseProgression(code,litJson('prog',o.id)),liensDe(o));
+    let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+(o.leger?LEGER(o.lettre,o.leger):'')+poseProgression(code,litJson('prog',o.id)),liensDe(o));
     o.zoom=zoomPour(o.genre);
     o.tt=texteTel(o.genre);
     if(o.genre==='parcours'){
@@ -995,6 +1070,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
     f.srcdoc=doc;
+    if(o.doux)f.style.visibility='hidden';
     /* le cadre se glisse sous le cercle de chargement, qui le couvre jusqu'au bout */
     acts.parentNode.insertBefore(f,attente||acts);
   }
@@ -1029,6 +1105,24 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
   }
   function va(o,ancre){
     try{o.f.contentWindow.postMessage({lvVa:ancre},'*');}catch(_){}
+  }
+  /* dans un cours allégé, aller hors de la leçon d'arrivée passe au
+     morceau entier (voir « LA LEÇON D'ARRIVÉE D'ABORD ») */
+  function vaOuComplet(o,ancre){
+    if(o.leger&&leconDe(ancre)!==o.leger)passeAuComplet(o,ancre); else va(o,ancre);
+  }
+  async function passeAuComplet(o,ancre){
+    if(o.passe||OUVERT!==o||!o.f)return;
+    o.passe=true;
+    if(!o.fond)o.fond=chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau).catch(()=>null);
+    /* le cercle ne paraît que si le morceau entier n'est pas encore là */
+    const lent=setTimeout(()=>{ if(OUVERT===o)attend(); },150);
+    await o.fond;
+    clearTimeout(lent);
+    if(OUVERT!==o)return;
+    pousse();
+    OUVERT=null;
+    montre(ancre||'',o.lettre,0,o);
   }
   function envoieEtat(o){
     const e=etatPour(o);
@@ -1070,6 +1164,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(typeof d.lvDiagramme==='string'){ ouvreDiagramme(d.lvDiagramme); return; }
     if(typeof d.lvVueTheme==='string'){ ouvreVueTheme(d.lvVueTheme); return; }
     if('lvVideo' in d){ avis('Les vidéos arrivent bientôt.'); return; }
+    if(typeof d.lvComplet==='string'){ if(o.leger&&o.rendu)passeAuComplet(o,/^[A-Za-z0-9_-]{0,80}$/.test(d.lvComplet)?d.lvComplet:''); return; }
     if(typeof d.lvCours==='string'&&d.lvCoursPlace&&typeof d.lvCoursLettre==='string'){ ouvreALaPlace(d.lvCours,d.lvCoursLettre); return; }
     if(typeof d.lvCours==='string'){ ouvreCours(d.lvCours,typeof d.lvCoursAncre==='string'?d.lvCoursAncre:'',typeof d.lvCoursLettre==='string'?d.lvCoursLettre:'',Math.max(0,Math.round(+d.lvSom||0))); return; }
     if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':o.genre==='diagramme'?'un diagramme':'un parcours',o.code,refIA(o)); return; }
@@ -1115,7 +1210,7 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
     if(!/^[a-z0-9]{0,20}$/.test(lettre||''))lettre='';
     if(OUVERT&&OUVERT.fichier===n){
       const l=lettre||lettreDe(ancre,OUVERT.lettres||[]);
-      if(!OUVERT.lettre||!l||l===OUVERT.lettre){ if(ancre)va(OUVERT,ancre); return; }
+      if(!OUVERT.lettre||!l||l===OUVERT.lettre){ if(ancre)vaOuComplet(OUVERT,ancre); return; }
       montre(ancre,l,som); return;
     }
     history.pushState(pas('cours'),'','#c/'+encodeURIComponent(n));

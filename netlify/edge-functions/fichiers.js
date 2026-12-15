@@ -10,6 +10,8 @@
    · /parcours/cours/<nom> sert les cours d'Étude, rangés dans cours/
      du coffre. Ils gardent l'adresse qu'ils avaient sur le site : leur
      progression, gardée par le navigateur sous cette adresse, reste.
+   · /parcours/cours/<morceau>?lecon=<leçon> sert le morceau d'un cours
+     avec sa seule leçon d'arrivée entière (voir sertLecon).
    · /parcours/diagrammes/<nom> sert les diagrammes des vues d'ensemble
      d'Étude, rangés dans diagrammes/ du coffre.
    · Un cours ouvert directement à son adresse (un lecteur
@@ -19,6 +21,7 @@
    ============================================================ */
 import { cleValide, demande, adresseSignee, liste, efface, copie, ecrit, etatSecrets } from '../serveur/r2.js';
 import { REFERENCEMENT } from '../savoir/referencement.js';
+import { seuleLecon } from '../serveur/lecon.js';
 
 const PROPRIETAIRE = 'hoarauemmanuel336@gmail.com';
 /* clé publique par nature (la même que dans les pages) : elle sert
@@ -182,6 +185,29 @@ async function sertCours(req, nom, suite, dossier = 'cours/') {
   return new Response(corps, { status: r.status, headers: h });
 }
 
+/* ── UN COURS AVEC SA SEULE LEÇON D'ARRIVÉE ──
+   « 17-les-prophetes.m.html?lecon=m3 » : le morceau du cours, où seule la
+   leçon d'arrivée reste entière (netlify/serveur/lecon.js). Étude le
+   demande pour afficher vite la leçon où l'on arrive, puis télécharge le
+   morceau entier. Une leçon que le morceau n'a pas, ou un coffre qui ne
+   répond pas, rend 404 : Étude prend alors le morceau entier. */
+async function sertLecon(req, nom, lecon) {
+  const m = /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.([a-z0-9]+)\.html$/.exec(nom);
+  const non = () => new Response('Introuvable.', { status: 404, headers: { 'cache-control': 'no-store' } });
+  if (!m || !/^[a-z0-9]{1,20}\d{1,3}$/.test(lecon)) return non();
+  let r;
+  try { r = await demande('GET', 'cours/' + nom, {}); } catch (e) { return non(); }
+  if (r.status !== 200) return non();
+  const gz = /gzip/i.test(r.headers.get('content-type') || '');
+  const texte = await new Response(gz ? r.body.pipeThrough(new DecompressionStream('gzip')) : r.body).text();
+  const leger = seuleLecon(texte, m[1], lecon);
+  if (!leger) return non();
+  const h = new Headers({ 'content-type': 'text/html; charset=utf-8', 'x-content-type-options': 'nosniff', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow', vary: 'accept-encoding' });
+  let corps = new Blob([leger]).stream();
+  if (/\bgzip\b/i.test(req.headers.get('accept-encoding') || '')) { h.set('content-encoding', 'gzip'); corps = corps.pipeThrough(new CompressionStream('gzip')); }
+  return new Response(corps, { status: 200, headers: h });
+}
+
 /* ── LES DEMANDES DE LA PAGE ── */
 async function api(req) {
   if (req.method !== 'POST') return json({ erreur: 'Méthode non permise.' }, 405);
@@ -243,6 +269,7 @@ export default async (req, context) => {
   let cle = '';
   if (url.pathname.startsWith('/parcours/cours/')) {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/cours/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
+    if (url.searchParams.has('lecon') && req.method === 'GET') return sertLecon(req, cle, url.searchParams.get('lecon') || '');
     return sertCours(req, cle, () => (context && context.next ? context.next() : new Response('Introuvable.', { status: 404 })));
   }
   /* les diagrammes des vues d'ensemble d'Étude (diagrammes/ du coffre) */
