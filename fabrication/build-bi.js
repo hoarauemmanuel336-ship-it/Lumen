@@ -1047,6 +1047,7 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const DIVISIONS=${JSON.stringify(divisionsDuParcours().liste).replace(/</g, '\\u003c')};
   const EMPREINTE_PARCOURS='__EMPREINTE_PARCOURS__';
   const POLICES_COURS=${JSON.stringify(fs.existsSync(RACINE + 'polices-cours') ? fs.readdirSync(RACINE + 'polices-cours').map(f => f.replace(/\.woff2$/, '')) : [])};</script>
+  <script>const LECON_SEULE=(function(){${fs.readFileSync('netlify/serveur/lecon.js', 'utf8').replace(/^export\s+/m, '')}return seuleLecon;})();</script>
   <script>${fs.readFileSync(PAGES + 'etude.js', 'utf8')}</script>`
   }));
 }
@@ -1326,6 +1327,16 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
     console.log(`Parcours : ${sorties} polices servies à part`);
   }
   fs.writeFileSync(`${OUT}/parcours/la-foi-catholique.html`, ph);
+  /* ── LE PARCOURS QU'AFFICHE ÉTUDE ──
+     Dans Étude, les thèmes ne se déplient pas : la liste « ce que tu y
+     apprends » de chaque sujet n'y paraît jamais, et elle fait presque tout
+     le poids du fichier. Étude ouvre donc une copie où chaque sujet ne garde
+     que sa balise (titre, clé, description), bien plus vite construite
+     (Emmanuel : « quand une page est en cache, c'est censé s'afficher
+     directement »). Le fichier entier reste à son adresse, pour l'IA et les
+     moteurs de recherche. */
+  const affiche = ph.replace(/(<sujet\b(?:[^>"]|"[^"]*")*>)[\s\S]*?(<\/sujet>)/g, '$1$2');
+  fs.writeFileSync(`${OUT}/parcours/la-foi-catholique.etude.html`, affiche);
   console.log(`Parcours : ${Object.keys(parTheme).length} thèmes reliés à leur fichier de cours`);
 }
 

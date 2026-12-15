@@ -11,6 +11,8 @@
    même, sauf quand la Bible ou l'IA est ouverte. */
 (function(){
   const PARCOURS='/parcours/la-foi-catholique.html';
+  /* la copie qu'affiche Étude, sans le détail des sujets (voir la fabrication) */
+  const PARCOURS_AFFICHE='/parcours/la-foi-catholique.etude.html';
   const acts=document.getElementById('et-acts');
   if(!acts)return;
   /* ── LE CERCLE DE CHARGEMENT ──
@@ -795,7 +797,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     const dossier=location.origin+'/__parcours?', cle=dossier+'e='+e;
     let boite=null;
     try{ if(e&&window.caches){boite=await caches.open(CACHE_COURS);const r=await boite.match(cle);if(r)return await r.text();} }catch(_){boite=null;}
-    const code=await charge(PARCOURS);
+    const code=await charge(PARCOURS_AFFICHE);
     if(boite){
       try{
         for(const k of await boite.keys())if(k.url.indexOf(dossier)===0)await boite.delete(k);
@@ -836,11 +838,15 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       /* l'endroit visé devient celui du cadre : les rappels de son état
          et de sa place ne le ramènent plus à la leçon d'arrivée */
       if(o.demande){o.ancre=o.demande;o.pageVisee=leconDe(o.demande)||(/^(?:ouverture|bilan|revision)-[a-z0-9]+$/.test(o.demande)?o.demande:'');}
+      /* il paraît quand il dit être sur la page visée (ou au bout de
+         400 ms) : l'ancienne leçon ne se revoit pas au passage */
+      o.attendPage=o.pageVisee||'';
       envoieEtat(o);
       if(o.demande)va(o,o.demande);
-      setTimeout(()=>{ if(OUVERT===o&&o.doux===v)reveleDoux(o); },150);
+      setTimeout(()=>{ o.attendPage=''; if(OUVERT===o&&o.doux===v)reveleDoux(o); },400);
       return;
     }
+    if(o.attendPage)return;
     o.doux=null;
     const clavier=document.activeElement===v.f;
     if(OUVERT===o)o.f.style.visibility='';
@@ -979,6 +985,18 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       if(o.morceau&&o.cible&&!doux&&!(await dansAppareil(o.fichier,o.morceau))){
         try{ code=await allege(await chargeUneFois('/parcours/cours/'+encodeURIComponent(o.morceau)+'?lecon='+encodeURIComponent(o.cible))); o.leger=o.cible; }
         catch(_){ code=''; }
+        if(OUVERT!==o)return;
+      }
+      /* déjà gardé sur l'appareil : le cours se construit lui aussi d'abord
+         avec sa seule leçon d'arrivée, allégé ici même, et le cours entier,
+         déjà là, se construit ensuite derrière (Emmanuel : « quand une
+         page est en cache, c'est censé s'afficher directement ») */
+      else if(o.morceau&&o.cible&&!doux&&typeof LECON_SEULE==='function'){
+        try{
+          const entier=await chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau);
+          const l=LECON_SEULE(entier,o.lettre,o.cible);
+          if(l){code=l;o.leger=o.cible;o.fond=Promise.resolve(entier);}else code=entier;
+        }catch(e){ if(!(e&&e.code===404))throw e; o.lettre=o.morceau=''; }
         if(OUVERT!==o)return;
       }
       if(o.morceau&&!code){
@@ -1266,6 +1284,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       if(typeof d.lvComplet==='string'){ passeAuComplet(o.doux,/^[A-Za-z0-9_-]{0,80}$/.test(d.lvComplet)?d.lvComplet:''); return; }
       o=o.doux;
     }else if(o&&o.doux&&o.f&&ev.source===o.f.contentWindow){
+      if(o.attendPage&&d.lvEtat&&d.lvEtat.page===o.attendPage){const n=o;o.attendPage='';requestAnimationFrame(()=>requestAnimationFrame(()=>{ if(OUVERT===n)reveleDoux(n); }));return;}
       if(!(d.lvEtatVoulu||d.lvPolices))return;
     }
     if(!o||!o.f||ev.source!==o.f.contentWindow)return;

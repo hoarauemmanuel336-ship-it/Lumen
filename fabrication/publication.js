@@ -146,7 +146,7 @@ module.exports = async function publication(OUT, attendu) {
      envoyé (pages/etude.js, « LE PARCOURS GARDÉ SUR L'APPAREIL ») : elle
      est posée ici, une fois le parcours allégé, à la place du marqueur */
   {
-    const e = path.join(OUT, 'etude.html'), pc = path.join(OUT, 'parcours', 'la-foi-catholique.html');
+    const e = path.join(OUT, 'etude.html'), pc = path.join(OUT, 'parcours', 'la-foi-catholique.etude.html');
     if (fs.existsSync(e)) {
       const t = fs.readFileSync(e, 'utf8');
       const v = fs.existsSync(pc) ? crypto.createHash('sha1').update(fs.readFileSync(pc)).digest('hex').slice(0, 16) : '';

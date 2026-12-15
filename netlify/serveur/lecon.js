@@ -11,6 +11,9 @@
    sommaire, les comptes d'acquis et le glossaire restent donc ceux du
    cours entier. Étude télécharge ensuite le morceau entier, et passe à
    lui dès qu'on quitte la leçon d'arrivée (pages/etude.js).
+   Étude fait de même, chez le lecteur, avec un cours déjà gardé sur
+   l'appareil : la fabrication lui donne ce même texte (LECON_SEULE), pour
+   qu'il construise d'abord la seule leçon d'arrivée.
    Le reste du morceau passe tel quel.
    ============================================================ */
 

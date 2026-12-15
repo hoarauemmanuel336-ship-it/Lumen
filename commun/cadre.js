@@ -305,7 +305,7 @@ function pageCadre(code,liens){
     +'function montre(){if(fait)return;fait=true;var s=D.getElementById("lv-pol");if(s)s.parentNode.removeChild(s);'
     +'try{parent.postMessage({lvPolices:1},"*");}catch(e){}setTimeout(reste,50);}'
     +'function rf(f){requestAnimationFrame(function(){requestAnimationFrame(f);});}'
-    +'function verifie(){if(fait)return;rf(function(){try{void D.body.offsetHeight;}catch(e){}'
+    +'function verifie(){if(fait)return;setTimeout(montre,1500);rf(function(){try{void D.body.offsetHeight;}catch(e){}'
     +'if(!D.fonts||!D.fonts.ready){montre();return;}D.fonts.ready.then(function(){rf(montre);},montre);});}'
     /* la page demande à paraître une fois l'état et la place rendus
        (lvPret) ; un contenu sans moteur paraît dès qu'il est construit */
