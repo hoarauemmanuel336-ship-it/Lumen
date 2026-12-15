@@ -41,6 +41,8 @@
       if(OUVERT!==o)return;
       if(o.f&&o.f.tagName==='IFRAME'&&!o.doux)o.f.style.visibility='';
       attente.classList.add('fini');
+      o.visible=true;
+      if(o.attendPre)prepareComplet(o);
     },120)));
   };
   /* le contenu est prêt à paraître : son état et sa place lui sont rendus
@@ -124,7 +126,7 @@
           const o=OUVERT;
           if(!o||['cours','parcours','diagramme'].indexOf(o.genre)<0)return;
           if(o.genre==='parcours'&&PARC===o)PARC=null;
-          try{o.f&&o.f.remove();}catch(_){} OUVERT=null;
+          jette(o); OUVERT=null;
           montre(o.ancre||'',o.ancre?o.lettre:'');
         });
         return;
@@ -812,14 +814,39 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   /* le morceau entier qui remplace un cours allégé paraît une fois sa
      page posée (le temps que le moteur reçoive son état) et ses polices
      prêtes ; l'ancien cadre s'en va alors */
+  /* un cadre jeté emporte avec lui le cadre allégé qu'il devait remplacer */
+  function jette(o){
+    try{o.f&&o.f.remove();}catch(_){}
+    if(o.doux){try{o.doux.f.remove();}catch(_){} o.doux=null;}
+  }
   function reveleDoux(o){
     const v=o.doux;
     if(!v||!o.douxPret||!o.polices)return;
+    /* construit d'avance : il attend qu'on quitte la leçon d'arrivée */
+    if(o.garde){
+      if(o.demande===undefined)return;
+      o.garde=false;
+      /* une affirmation « Je sais… » cochée entre-temps dans la leçon : le
+         cadre construit d'avance porte l'ancienne progression, il est refait */
+      if(lLit('prog',o.id)!==o.progDepart){
+        o.doux=null; try{o.f.remove();}catch(_){}
+        OUVERT=v; v.passe=false; v.pre=false;
+        passeAuComplet(v,o.demande); return;
+      }
+      /* l'endroit visé devient celui du cadre : les rappels de son état
+         et de sa place ne le ramènent plus à la leçon d'arrivée */
+      if(o.demande){o.ancre=o.demande;o.pageVisee=leconDe(o.demande)||(/^(?:ouverture|bilan|revision)-[a-z0-9]+$/.test(o.demande)?o.demande:'');}
+      envoieEtat(o);
+      if(o.demande)va(o,o.demande);
+      setTimeout(()=>{ if(OUVERT===o&&o.doux===v)reveleDoux(o); },150);
+      return;
+    }
     o.doux=null;
     const clavier=document.activeElement===v.f;
     if(OUVERT===o)o.f.style.visibility='';
     try{v.f.remove();}catch(_){}
     if(clavier&&OUVERT===o)try{o.f.contentWindow.focus();}catch(_){}
+    finAttente(o);
   }
   function ferme(){
     if(!OUVERT)return;
@@ -905,7 +932,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     try{o.f.contentWindow.postMessage({lvReprise:reprise(),lvAuto:etatsDesCours()},'*');}catch(_){}
     return true;
   }
-  async function montre(ancre,lettre,som,doux){
+  async function montre(ancre,lettre,som,doux,attendre){
     const vt=vueThemeDuLien();
     if(vt){
       if(OUVERT&&OUVERT.id==='vt_'+vt)return;
@@ -940,6 +967,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     /* passage au morceau entier : l'ancien cadre reste à l'écran jusqu'à
        ce que le nouveau soit dessiné */
     o.doux=doux&&doux.f&&doux.f.isConnected?doux:null;
+    /* construit d'avance, derrière la leçon d'arrivée (voir prepareComplet) */
+    if(o.doux&&attendre){o.garde=true;o.progDepart=lLit('prog',o.id);if(doux.demande!==undefined)o.demande=doux.demande;}
     if(o.doux&&o.ancre)o.pageVisee=leconDe(o.ancre)||(/^(?:ouverture|bilan|revision)-[a-z0-9]+$/.test(o.ancre)?o.ancre:'');
     OUVERT=o;
     if(!o.doux)attend();
@@ -980,7 +1009,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        pas dans celle du lecteur. Le contenu se rouvre avec la copie du
        compte, avant de rien afficher ni garder (Emmanuel : au F5, « ça me
        renvoie au cours 1 »). */
-    if(o.genre==='cours'&&o.lettres&&o.lettres.length&&uid0!==LECT.uid){const v=o.doux;o.doux=null;OUVERT=null;montre(ancre,lettre,som,v);return;}
+    if(o.genre==='cours'&&o.lettres&&o.lettres.length&&uid0!==LECT.uid){const v=o.doux,g=o.garde;o.doux=null;OUVERT=null;if(v&&o.demande!==undefined)v.demande=o.demande;montre(ancre,lettre,som,v,g);return;}
     o.uid=LECT.uid;
     o.code=code;
     /* un cours laissé longtemps repart de la leçon 1 (voir plus haut) : la
@@ -1038,6 +1067,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       prete(o);
       /* la leçon d'arrivée est à l'écran : le morceau entier se télécharge */
       if(o.leger&&!o.fond)o.fond=chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau).catch(()=>null);
+      if(o.leger&&o.fond&&!o.preVu){o.preVu=true;o.fond.then(c=>{ if(c)prepareComplet(o); });}
       if(o.apresRendu){o.apresRendu();o.apresRendu=null;}
     });
     /* ── LA PROGRESSION DU COMPTE ARRIVE ──
@@ -1054,7 +1084,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         if(OUVERT!==o&&PARC!==o)return;
         const c=Array.isArray(ch)?ch:[];
         const refait=c.indexOf(o.id+':prog')>=0||(o.genre==='cours'&&c.indexOf(o.id+':etat')>=0)||o.uid!==LECT.uid;
-        if(refait&&OUVERT===o){try{o.f.remove();}catch(_){} OUVERT=null; montre(o.ancre||'',o.ancre?o.lettre:''); return;}
+        if(refait&&OUVERT===o){jette(o); OUVERT=null; montre(o.ancre||'',o.ancre?o.lettre:''); return;}
         if(c.indexOf(o.id+':etat')>=0||c.indexOf('_reglages:taille')>=0)envoieEtat(o);
         if(o.genre!=='parcours')return;
         const m={lvReprise:reprise(),lvAuto:etatsDesCours()};
@@ -1161,18 +1191,42 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   function vaOuComplet(o,ancre){
     if(o.leger&&leconDe(ancre)!==o.leger)passeAuComplet(o,ancre); else va(o,ancre);
   }
-  async function passeAuComplet(o,ancre){
-    if(o.passe||OUVERT!==o||!o.f)return;
-    o.passe=true;
-    if(!o.fond)o.fond=chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau).catch(()=>null);
-    /* le cercle ne paraît que si le morceau entier n'est pas encore là */
-    const lent=setTimeout(()=>{ if(OUVERT===o)attend(); },150);
-    await o.fond;
-    clearTimeout(lent);
-    if(OUVERT!==o)return;
+  /* Le morceau entier arrivé, il se construit aussitôt, invisible, sous la
+     leçon d'arrivée qu'on continue de lire : quitter la leçon n'a plus qu'à
+     le montrer, à l'endroit visé (Emmanuel : la première leçon changée dans
+     le sommaire faisait « attendre 1-2 secondes »). Pendant ce temps, la
+     leçon affichée garde la main : ce qu'elle envoie (place, état,
+     progression) est gardé comme avant. */
+  function prepareComplet(o){
+    if(o.pre||OUVERT!==o||!o.f||!o.f.isConnected)return;
+    /* la leçon d'arrivée paraît d'abord */
+    if(!o.visible){o.attendPre=true;return;}
+    o.pre=true;
     pousse();
     OUVERT=null;
-    montre(ancre||'',o.lettre,0,o);
+    montre(o.leger,o.lettre,0,o,true);
+  }
+  async function passeAuComplet(o,ancre){
+    ancre=ancre||'';
+    /* le cours entier se construit déjà derrière : il n'a qu'à paraître */
+    const n=OUVERT;
+    if(n&&n.doux===o){
+      if(n.demande===undefined){n.demande=ancre;setTimeout(()=>{ if(OUVERT===n&&n.doux===o)attend(); },150);reveleDoux(n);}
+      return;
+    }
+    if(o.passe||OUVERT!==o||!o.f)return;
+    o.passe=true;
+    o.demande=ancre;
+    if(!o.fond)o.fond=chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau).catch(()=>null);
+    /* le cercle ne paraît que si le cours entier n'est pas encore prêt */
+    setTimeout(()=>{ const m=OUVERT; if(m===o||(m&&m.doux===o))attend(); },150);
+    if(o.pre)return;
+    await o.fond;
+    if(OUVERT!==o||o.pre)return;
+    o.pre=true;
+    pousse();
+    OUVERT=null;
+    montre(ancre,o.lettre,0,o,true);
   }
   function envoieEtat(o){
     const e=etatPour(o);
@@ -1188,7 +1242,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     setTimeout(()=>{
       const o=OUVERT;
       if(!o||!o.f||o.genre==='choix')return;
-      if(o.zoom!==zoomPour(o.genre)||o.tt!==texteTel(o.genre)||o.genre==='diagramme'){try{o.f.remove();}catch(_){} if(PARC===o)PARC=null; OUVERT=null; montre(o.ancre||'',o.ancre?o.lettre:''); return;}
+      if(o.zoom!==zoomPour(o.genre)||o.tt!==texteTel(o.genre)||o.genre==='diagramme'){jette(o); if(PARC===o)PARC=null; OUVERT=null; montre(o.ancre||'',o.ancre?o.lettre:''); return;}
       envoieEtat(o);
     },0);
   });
@@ -1204,8 +1258,17 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       document.body.appendChild(z);z.select();document.execCommand('copy');document.body.removeChild(z);}catch(_){}
   }
   window.addEventListener('message',ev=>{
-    const o=OUVERT, d=ev.data;
-    if(!o||!o.f||ev.source!==o.f.contentWindow||!d||typeof d!=='object')return;
+    let o=OUVERT; const d=ev.data;
+    if(!d||typeof d!=='object')return;
+    /* un cours entier se construit derrière la leçon d'arrivée : la leçon
+       affichée garde la main, le cadre caché ne dit que qu'il est prêt */
+    if(o&&o.doux&&o.doux.f&&ev.source===o.doux.f.contentWindow){
+      if(typeof d.lvComplet==='string'){ passeAuComplet(o.doux,/^[A-Za-z0-9_-]{0,80}$/.test(d.lvComplet)?d.lvComplet:''); return; }
+      o=o.doux;
+    }else if(o&&o.doux&&o.f&&ev.source===o.f.contentWindow){
+      if(!(d.lvEtatVoulu||d.lvPolices))return;
+    }
+    if(!o||!o.f||ev.source!==o.f.contentWindow)return;
     if(d.lvPolices){ if(!o.polices){o.polices=true;prete(o);} return; }
     if(d.lvRecharge){ ferme(); if(PARC===o){try{o.f.remove();}catch(_){} PARC=null;} montre(); return; }
     if(typeof d.lvSujet==='string'){ ouvreSujet(d.lvSujet); return; }
