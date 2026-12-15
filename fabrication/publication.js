@@ -142,6 +142,19 @@ module.exports = async function publication(OUT, attendu) {
   }
   console.log('Allègement : ' + Math.round(avant / 1024) + ' Ko → ' + Math.round(apres / 1024) + ' Ko' + (terser ? '' : ' (terser absent : scripts laissés tels quels)'));
 
+  /* ÉTUDE GARDE LE PARCOURS SUR L'APPAREIL sous l'empreinte du fichier
+     envoyé (pages/etude.js, « LE PARCOURS GARDÉ SUR L'APPAREIL ») : elle
+     est posée ici, une fois le parcours allégé, à la place du marqueur */
+  {
+    const e = path.join(OUT, 'etude.html'), pc = path.join(OUT, 'parcours', 'la-foi-catholique.html');
+    if (fs.existsSync(e)) {
+      const t = fs.readFileSync(e, 'utf8');
+      const v = fs.existsSync(pc) ? crypto.createHash('sha1').update(fs.readFileSync(pc)).digest('hex').slice(0, 16) : '';
+      if (t.includes('__EMPREINTE_PARCOURS__')) fs.writeFileSync(e, t.split('__EMPREINTE_PARCOURS__').join(v));
+      else defauts.push('etude.html : marqueur __EMPREINTE_PARCOURS__ absent');
+    }
+  }
+
   /* 2. CONTRÔLER */
   controlePage.OUT = OUT;
   for (const f of ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html']) {

@@ -1045,6 +1045,7 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const THEMES_COURS=${JSON.stringify(themesDesCours()).replace(/</g, '\\u003c')};
   const DIAGRAMMES=${JSON.stringify(diagrammesDuParcours()).replace(/</g, '\\u003c')};
   const DIVISIONS=${JSON.stringify(divisionsDuParcours().liste).replace(/</g, '\\u003c')};
+  const EMPREINTE_PARCOURS='__EMPREINTE_PARCOURS__';
   const POLICES_COURS=${JSON.stringify(fs.existsSync(RACINE + 'polices-cours') ? fs.readdirSync(RACINE + 'polices-cours').map(f => f.replace(/\.woff2$/, '')) : [])};</script>
   <script>${fs.readFileSync(PAGES + 'etude.js', 'utf8')}</script>`
   }));

@@ -776,8 +776,28 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         const cles=await boite.keys(), dossier=location.origin+'/__cours/'+encodeURIComponent(fichier)+'?';
         for(const k of cles)if(k.url.indexOf(dossier)===0)await boite.delete(k);
         await boite.put(cle,new Response(code,{headers:{'content-type':'text/html; charset=utf-8'}}));
-        const reste=(await boite.keys()).filter(k=>k.url.indexOf(dossier)!==0);
+        const reste=(await boite.keys()).filter(k=>k.url.indexOf(dossier)!==0&&k.url.indexOf('/__cours/')>=0);
         for(let i=0;i<reste.length-(GARDES_COURS-1);i++)await boite.delete(reste[i]);
+      }catch(_){}
+    }
+    return code;
+  }
+  /* ── LE PARCOURS GARDÉ SUR L'APPAREIL ──
+     Comme un cours, le parcours se garde sur l'appareil, sous l'empreinte
+     que la fabrication donne au fichier envoyé (EMPREINTE_PARCOURS) : tant
+     qu'il n'a pas changé, il s'ouvre sans rien demander au réseau ; changé,
+     il est repris et gardé à nouveau (Emmanuel : « quand une page est en
+     cache, c'est censé s'afficher directement »). */
+  async function chargeParcours(){
+    const e=typeof EMPREINTE_PARCOURS==='string'&&/^[0-9a-f]{8,}$/.test(EMPREINTE_PARCOURS)?EMPREINTE_PARCOURS:'';
+    const dossier=location.origin+'/__parcours?', cle=dossier+'e='+e;
+    let boite=null;
+    try{ if(e&&window.caches){boite=await caches.open(CACHE_COURS);const r=await boite.match(cle);if(r)return await r.text();} }catch(_){boite=null;}
+    const code=await charge(PARCOURS);
+    if(boite){
+      try{
+        for(const k of await boite.keys())if(k.url.indexOf(dossier)===0)await boite.delete(k);
+        await boite.put(cle,new Response(code,{headers:{'content-type':'text/html; charset=utf-8'}}));
       }catch(_){}
     }
     return code;
@@ -936,7 +956,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         try{ code=await chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau); }
         catch(e){ if(!(e&&e.code===404))throw e; o.lettre=o.morceau=''; }
       }
-      if(!code)code=await (o.genre==='cours'?chargeCours(o.fichier,o.adresse):charge(o.adresse));
+      if(!code)code=await (o.genre==='cours'?chargeCours(o.fichier,o.adresse):o.genre==='parcours'?chargeParcours():charge(o.adresse));
     }
     catch(e){
       if(OUVERT!==o)return;
