@@ -21,17 +21,35 @@
   const attente=document.getElementById('et-charge');
   const attend=()=>{ if(attente)attente.classList.remove('fini'); };
   /* une page dessinée par Étude même (choix des cours, vues d'un thème)
-     reste sous le cercle jusqu'à ce que ses polices soient prêtes (deux
-     secondes et demie au plus) : pas de police de secours à l'écran */
+     reste invisible, sous le cercle s'il est là, jusqu'à ce que ses polices
+     soient prêtes (deux secondes et demie au plus) : pas de police de
+     secours à l'écran */
   const finQuandPolices=o=>{
-    let fait=false; const fin=()=>{ if(fait)return; fait=true; if(OUVERT===o&&attente)attente.classList.add('fini'); };
+    if(o.f)o.f.style.visibility='hidden';
+    let fait=false; const fin=()=>{ if(fait)return; fait=true; if(o.f)o.f.style.visibility=''; if(OUVERT===o&&attente)attente.classList.add('fini'); };
     try{ void document.body.offsetHeight; document.fonts.ready.then(fin,fin); }catch(_){ fin(); }
     setTimeout(fin,2500);
   };
+  /* Un cadre neuf reste invisible jusque-là : le cercle met un instant à
+     couvrir l'écran, et un cours déjà gardé par l'appareil se dessinerait
+     au travers (Emmanuel : « ça affiche brièvement la leçon sur laquelle
+     je vais tomber »). Il paraît quand le cercle s'efface, sa page, sa
+     place et ses polices posées (voir prete). */
   const finAttente=o=>{
     if(!attente||OUVERT!==o)return;
-    requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(()=>{ if(OUVERT===o)attente.classList.add('fini'); },120)));
+    requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(()=>{
+      if(OUVERT!==o)return;
+      if(o.f&&o.f.tagName==='IFRAME'&&!o.doux)o.f.style.visibility='';
+      attente.classList.add('fini');
+    },120)));
   };
+  /* le contenu est prêt à paraître : son état et sa place lui sont rendus
+     (rendu) et ses polices chargées (polices) */
+  /* les polices propres à Étude (celles des pages du choix des cours et
+     des vues d'un thème) se chargent dès l'arrivée, pour être prêtes
+     quand on ouvre ces pages depuis le parcours */
+  try{ document.fonts.forEach(f=>{ if(/^["']?LV /.test(f.family))f.load().catch(()=>{}); }); }catch(_){}
+  const prete=o=>{ if(o.polices&&o.rendu){finAttente(o);reveleDoux(o);} };
 
   /* ── LA MÉMOIRE DE LECTURE ──
      Pour le parcours et pour chaque fichier de cours, l'état du contenu (page atteinte, sections ouvertes, réglages),
@@ -994,6 +1012,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       /* le nouveau cadre paraît une fois sa page posée (le temps que le
          moteur reçoive son état), et l'ancien s'en va */
       if(o.doux&&!o.douxPret)setTimeout(()=>{o.douxPret=true;reveleDoux(o);},120);
+      prete(o);
       /* la leçon d'arrivée est à l'écran : le morceau entier se télécharge */
       if(o.leger&&!o.fond)o.fond=chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau).catch(()=>null);
       if(o.apresRendu){o.apresRendu();o.apresRendu=null;}
@@ -1029,7 +1048,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     o.rends=()=>{rends();setTimeout(rends,300);setTimeout(rends,1000);};
     /* le cercle s'efface quand le cadre a ses polices (message lvPolices,
        voir commun/cadre.js) ; le chargement du cadre n'en est que le filet */
-    f.addEventListener('load',()=>{setTimeout(()=>{if(!o.polices){o.polices=true;finAttente(o);reveleDoux(o);}},3000);if(code.indexOf('lvEtatVoulu')<0)o.rends();});
+    f.addEventListener('load',()=>{setTimeout(()=>{o.polices=true;o.douxPret=true;finAttente(o);reveleDoux(o);},3000);if(code.indexOf('lvEtatVoulu')<0)o.rends();});
     /* le document du cadre est écrit avant que le cadre entre dans la page :
        un cadre posé vide se charge d'abord à blanc, et ce premier
        chargement passerait pour le sien. L'état gardé serait alors tenu pour
@@ -1078,7 +1097,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
     f.srcdoc=doc;
-    if(o.doux)f.style.visibility='hidden';
+    f.style.visibility='hidden';
     /* le cadre se glisse sous le cercle de chargement, qui le couvre jusqu'au bout */
     acts.parentNode.insertBefore(f,attente||acts);
   }
@@ -1164,7 +1183,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   window.addEventListener('message',ev=>{
     const o=OUVERT, d=ev.data;
     if(!o||!o.f||ev.source!==o.f.contentWindow||!d||typeof d!=='object')return;
-    if(d.lvPolices){ if(!o.polices){o.polices=true;finAttente(o);reveleDoux(o);} return; }
+    if(d.lvPolices){ if(!o.polices){o.polices=true;prete(o);} return; }
     if(d.lvRecharge){ ferme(); if(PARC===o){try{o.f.remove();}catch(_){} PARC=null;} montre(); return; }
     if(typeof d.lvSujet==='string'){ ouvreSujet(d.lvSujet); return; }
     if(typeof d.lvTheme==='string'){ ouvreTheme(d.lvTheme); return; }

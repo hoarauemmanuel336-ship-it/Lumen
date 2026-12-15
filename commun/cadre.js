@@ -46,10 +46,10 @@ function pageCadre(code,liens){
        « swap » : le navigateur dessinerait d'abord le texte dans une police
        de secours, puis le redessinerait (Emmanuel : « on voit le procédé,
        le changement soudain »). Le contenu reste donc invisible, sous le
-       cercle de chargement de la page, jusqu'à ce que les polices de ce qui
-       est à l'écran soient prêtes (deux secondes et demie au plus) ; il le
-       dit alors à la page (message lvPolices), et les autres polices du
-       contenu se chargent aussitôt, pour les pages où l'on ira. La
+       cercle de chargement de la page, jusqu'à ce que toutes ses polices
+       soient prêtes, celles de la page où l'on arrive comme celles des
+       pages où l'on ira (deux secondes et demie au plus) ; il le dit alors
+       à la page (message lvPolices). La
        transparence laisse la mise en page et ses mesures intactes. */
     +'<style id="lv-pol">body{opacity:0!important}</style></he'+'ad><body>'
     +'<div id="lv-mesure">'+code+'</div>'
@@ -300,11 +300,11 @@ function pageCadre(code,liens){
     +'})();</scr'+'ipt>'
     +'<scr'+'ipt>(function(){var D=document,fait=false;'
     +'function montre(){if(fait)return;fait=true;var s=D.getElementById("lv-pol");if(s)s.parentNode.removeChild(s);'
-    +'try{parent.postMessage({lvPolices:1},"*");}catch(e){}'
-    +'try{D.fonts.forEach(function(f){if(f.status==="unloaded")f.load().catch(function(){});});}catch(e){}}'
-    +'function attends(){try{void D.body.offsetHeight;}catch(e){}setTimeout(montre,2500);'
-    +'if(!D.fonts||!D.fonts.ready){montre();return;}'
-    +'D.fonts.ready.then(function(){requestAnimationFrame(function(){requestAnimationFrame(montre);});},montre);}'
+    +'try{parent.postMessage({lvPolices:1},"*");}catch(e){}}'
+    +'function attends(){setTimeout(montre,2500);'
+    +'if(!D.fonts||!D.fonts.forEach){montre();return;}'
+    +'var l=[];try{D.fonts.forEach(function(f){l.push(f.load().catch(function(){}));});}catch(e){}'
+    +'Promise.all(l).then(function(){return D.fonts.ready;}).then(function(){requestAnimationFrame(function(){requestAnimationFrame(montre);});},montre);}'
     +'if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",attends);else attends();'
     +'})();</scr'+'ipt>'
     /* Balise fermante coupée en deux : la fabrication injecte son script sur
