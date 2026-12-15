@@ -46,10 +46,12 @@ function pageCadre(code,liens){
        « swap » : le navigateur dessinerait d'abord le texte dans une police
        de secours, puis le redessinerait (Emmanuel : « on voit le procédé,
        le changement soudain »). Le contenu reste donc invisible, sous le
-       cercle de chargement de la page, jusqu'à ce que toutes ses polices
-       soient prêtes, celles de la page où l'on arrive comme celles des
-       pages où l'on ira (deux secondes et demie au plus) ; il le dit alors
-       à la page (message lvPolices). La
+       cercle de chargement de la page : une fois son état et sa place rendus,
+       la page lui demande de paraître (message lvPret) ; il attend alors
+       les polices de ce qui est à l'écran, celles de la page où l'on
+       arrive, le dit à la page (message
+       lvPolices), puis charge les autres pour les pages où l'on ira. Au
+       bout de quatre secondes, il paraît de toute façon. La
        transparence laisse la mise en page et ses mesures intactes. */
     +'<style id="lv-pol">body{opacity:0!important}</style></he'+'ad><body>'
     +'<div id="lv-mesure">'+code+'</div>'
@@ -299,12 +301,16 @@ function pageCadre(code,liens){
     +'readText:function(){return Promise.reject(new Error("indisponible"));}}});}catch(e){}'
     +'})();</scr'+'ipt>'
     +'<scr'+'ipt>(function(){var D=document,fait=false;'
+    +'function reste(){try{D.fonts.forEach(function(f){if(f.status==="unloaded")f.load().catch(function(){});});}catch(e){}}'
     +'function montre(){if(fait)return;fait=true;var s=D.getElementById("lv-pol");if(s)s.parentNode.removeChild(s);'
-    +'try{parent.postMessage({lvPolices:1},"*");}catch(e){}}'
-    +'function attends(){setTimeout(montre,2500);'
-    +'if(!D.fonts||!D.fonts.forEach){montre();return;}'
-    +'var l=[];try{D.fonts.forEach(function(f){l.push(f.load().catch(function(){}));});}catch(e){}'
-    +'Promise.all(l).then(function(){return D.fonts.ready;}).then(function(){requestAnimationFrame(function(){requestAnimationFrame(montre);});},montre);}'
+    +'try{parent.postMessage({lvPolices:1},"*");}catch(e){}setTimeout(reste,50);}'
+    +'function rf(f){requestAnimationFrame(function(){requestAnimationFrame(f);});}'
+    +'function verifie(){if(fait)return;rf(function(){try{void D.body.offsetHeight;}catch(e){}'
+    +'if(!D.fonts||!D.fonts.ready){montre();return;}D.fonts.ready.then(function(){rf(montre);},montre);});}'
+    /* la page demande à paraître une fois l'état et la place rendus
+       (lvPret) ; un contenu sans moteur paraît dès qu'il est construit */
+    +'window.addEventListener("message",function(e){if(e.source===parent&&e.data&&e.data.lvPret)verifie();});'
+    +'function attends(){setTimeout(montre,4000);}'
     +'if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",attends);else attends();'
     +'})();</scr'+'ipt>'
     /* Balise fermante coupée en deux : la fabrication injecte son script sur

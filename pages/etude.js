@@ -1012,6 +1012,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       /* le nouveau cadre paraît une fois sa page posée (le temps que le
          moteur reçoive son état), et l'ancien s'en va */
       if(o.doux&&!o.douxPret)setTimeout(()=>{o.douxPret=true;reveleDoux(o);},120);
+      /* état et place rendus : le cadre peut paraître, une fois les polices
+         de sa page prêtes (commun/cadre.js) */
+      if(!o.pretDemande){o.pretDemande=true;try{f.contentWindow.postMessage({lvPret:1},'*');}catch(_){}}
       prete(o);
       /* la leçon d'arrivée est à l'écran : le morceau entier se télécharge */
       if(o.leger&&!o.fond)o.fond=chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau).catch(()=>null);
