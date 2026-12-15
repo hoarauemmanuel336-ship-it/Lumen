@@ -20,6 +20,14 @@
      construire sa page. */
   const attente=document.getElementById('et-charge');
   const attend=()=>{ if(attente)attente.classList.remove('fini'); };
+  /* une page dessinée par Étude même (choix des cours, vues d'un thème)
+     reste sous le cercle jusqu'à ce que ses polices soient prêtes (deux
+     secondes et demie au plus) : pas de police de secours à l'écran */
+  const finQuandPolices=o=>{
+    let fait=false; const fin=()=>{ if(fait)return; fait=true; if(OUVERT===o&&attente)attente.classList.add('fini'); };
+    try{ void document.body.offsetHeight; document.fonts.ready.then(fin,fin); }catch(_){ fin(); }
+    setTimeout(fin,2500);
+  };
   const finAttente=o=>{
     if(!attente||OUVERT!==o)return;
     requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(()=>{ if(OUVERT===o)attente.classList.add('fini'); },120)));
@@ -403,13 +411,7 @@ function poseMode(){var W=document.querySelector('#w');if(!W)return;var v=MODE==
 document.documentElement.classList.toggle('lv-vues',v);
 var O=W.querySelector('.lv-ong');if(O){var A=O.querySelectorAll('a');A[0].classList.toggle('on',!v);A[0].setAttribute('aria-selected',v?'false':'true');A[0].setAttribute('href','#');A[1].classList.toggle('on',v);A[1].setAttribute('aria-selected',v?'true':'false');}
 var S=document.querySelector('.bnr-s');if(S){if(SOUS0===null)SOUS0=S.textContent;S.textContent=v?'Un diagramme et une vidéo pour saisir chaque thème d’un regard':SOUS0;}fleche();ajusteDivsBientot();}
-/* le sommaire refermé rend le clavier à la leçon : les flèches font défiler la page, sans nouveau clic */
-var VU=false;
-function rend(){if(!SO||SO.classList.contains('on'))return;var a=document.activeElement,b=document.body;if(!b||(a&&a!==b&&!SO.contains(a)))return;
-if(!b.hasAttribute('tabindex'))b.setAttribute('tabindex','-1');try{b.focus({preventScroll:true});}catch(_){b.focus();}}
-function veille(){if(VU||!SO)return;VU=true;new MutationObserver(rend).observe(SO,{attributes:true,attributeFilter:['class']});}
-var st2=document.createElement('style');st2.textContent='body:focus{outline:none}';(document.head||document.documentElement).appendChild(st2);
-if(prepare())veille();else{var o=new MutationObserver(function(){if(prepare()){o.disconnect();veille();}});o.observe(document.documentElement,{childList:true,subtree:true});}
+if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect();});o.observe(document.documentElement,{childList:true,subtree:true});}
 })();`+'</scr'+'ipt>';
   /* ── LES LEÇONS DU SOMMAIRE D'UN COURS SE REPLIENT ──
      Dans le sommaire d'un cours, chaque leçon s'ouvre repliée : on ne voit
@@ -769,6 +771,18 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      à sa place, avec ses thèmes dépliés. Un cours, lui, est jeté en le
      quittant. */
   let PARC=null;
+  /* le morceau entier qui remplace un cours allégé paraît une fois sa
+     page posée (le temps que le moteur reçoive son état) et ses polices
+     prêtes ; l'ancien cadre s'en va alors */
+  function reveleDoux(o){
+    const v=o.doux;
+    if(!v||!o.douxPret||!o.polices)return;
+    o.doux=null;
+    const clavier=document.activeElement===v.f;
+    if(OUVERT===o)o.f.style.visibility='';
+    try{v.f.remove();}catch(_){}
+    if(clavier&&OUVERT===o)try{o.f.contentWindow.focus();}catch(_){}
+  }
   function ferme(){
     if(!OUVERT)return;
     pousse();
@@ -979,15 +993,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       o.rendu=true;
       /* le nouveau cadre paraît une fois sa page posée (le temps que le
          moteur reçoive son état), et l'ancien s'en va */
-      if(o.doux){
-        const v=o.doux; o.doux=null;
-        setTimeout(()=>{
-          const clavier=document.activeElement===v.f;
-          if(OUVERT===o)f.style.visibility='';
-          try{v.f.remove();}catch(_){}
-          if(clavier&&OUVERT===o)try{f.contentWindow.focus();}catch(_){}
-        },120);
-      }
+      if(o.doux&&!o.douxPret)setTimeout(()=>{o.douxPret=true;reveleDoux(o);},120);
       /* la leçon d'arrivée est à l'écran : le morceau entier se télécharge */
       if(o.leger&&!o.fond)o.fond=chargeCours(o.fichier,'/parcours/cours/'+encodeURIComponent(o.morceau),o.morceau).catch(()=>null);
       if(o.apresRendu){o.apresRendu();o.apresRendu=null;}
@@ -1021,7 +1027,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        Un contenu qui ne se déclare pas (une page sans moteur) suit le
        chargement. */
     o.rends=()=>{rends();setTimeout(rends,300);setTimeout(rends,1000);};
-    f.addEventListener('load',()=>{finAttente(o);if(code.indexOf('lvEtatVoulu')<0)o.rends();});
+    /* le cercle s'efface quand le cadre a ses polices (message lvPolices,
+       voir commun/cadre.js) ; le chargement du cadre n'en est que le filet */
+    f.addEventListener('load',()=>{setTimeout(()=>{if(!o.polices){o.polices=true;finAttente(o);reveleDoux(o);}},3000);if(code.indexOf('lvEtatVoulu')<0)o.rends();});
     /* le document du cadre est écrit avant que le cadre entre dans la page :
        un cadre posé vide se charge d'abord à blanc, et ce premier
        chargement passerait pour le sien. L'état gardé serait alors tenu pour
@@ -1156,6 +1164,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   window.addEventListener('message',ev=>{
     const o=OUVERT, d=ev.data;
     if(!o||!o.f||ev.source!==o.f.contentWindow||!d||typeof d!=='object')return;
+    if(d.lvPolices){ if(!o.polices){o.polices=true;finAttente(o);reveleDoux(o);} return; }
     if(d.lvRecharge){ ferme(); if(PARC===o){try{o.f.remove();}catch(_){} PARC=null;} montre(); return; }
     if(typeof d.lvSujet==='string'){ ouvreSujet(d.lvSujet); return; }
     if(typeof d.lvTheme==='string'){ ouvreTheme(d.lvTheme); return; }
@@ -1351,7 +1360,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     o.f=d;
     OUVERT=o;
     acts.parentNode.insertBefore(d,attente||acts);
-    if(attente)attente.classList.add('fini');
+    finQuandPolices(o);
   }
   /* ── LES VUES D'ENSEMBLE ──
      À côté du parcours, un onglet « Vues d'ensemble » (Emmanuel : « un
@@ -1432,7 +1441,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     o.f=d;
     OUVERT=o;
     acts.parentNode.insertBefore(d,attente||acts);
-    if(attente)attente.classList.add('fini');
+    finQuandPolices(o);
   }
   /* le catalogue des vues d'ensemble, tel que le parcours le dessine */
   function donneesVues(){

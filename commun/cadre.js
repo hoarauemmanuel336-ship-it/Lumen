@@ -40,7 +40,18 @@ function pageCadre(code,liens){
     /* Le contenu est enfermé dans une boîte mesurable. display:flow-root
        retient les marges de ses enfants : sans cela la boîte serait mesurée
        trop courte et le bas du contenu coupé. */
-    +'#lv-mesure{display:flow-root}</style></he'+'ad><body>'
+    +'#lv-mesure{display:flow-root}</style>'
+    /* ── LES BONNES POLICES DÈS LE DÉPART ──
+       Les polices des contenus (cours, parcours, diagrammes) sont posées en
+       « swap » : le navigateur dessinerait d'abord le texte dans une police
+       de secours, puis le redessinerait (Emmanuel : « on voit le procédé,
+       le changement soudain »). Le contenu reste donc invisible, sous le
+       cercle de chargement de la page, jusqu'à ce que les polices de ce qui
+       est à l'écran soient prêtes (deux secondes et demie au plus) ; il le
+       dit alors à la page (message lvPolices), et les autres polices du
+       contenu se chargent aussitôt, pour les pages où l'on ira. La
+       transparence laisse la mise en page et ses mesures intactes. */
+    +'<style id="lv-pol">body{opacity:0!important}</style></he'+'ad><body>'
     +'<div id="lv-mesure">'+code+'</div>'
     /* le cadre dit ce qui y est sélectionné : « Demander à l'IA »
        (commun/question.js) */
@@ -286,6 +297,15 @@ function pageCadre(code,liens){
     +'writeText:function(t){var v=String(t);surPlace(v);relais(v);'
     +'if(nat)return nat(v).catch(function(){return undefined;});return Promise.resolve();},'
     +'readText:function(){return Promise.reject(new Error("indisponible"));}}});}catch(e){}'
+    +'})();</scr'+'ipt>'
+    +'<scr'+'ipt>(function(){var D=document,fait=false;'
+    +'function montre(){if(fait)return;fait=true;var s=D.getElementById("lv-pol");if(s)s.parentNode.removeChild(s);'
+    +'try{parent.postMessage({lvPolices:1},"*");}catch(e){}'
+    +'try{D.fonts.forEach(function(f){if(f.status==="unloaded")f.load().catch(function(){});});}catch(e){}}'
+    +'function attends(){try{void D.body.offsetHeight;}catch(e){}setTimeout(montre,2500);'
+    +'if(!D.fonts||!D.fonts.ready){montre();return;}'
+    +'D.fonts.ready.then(function(){requestAnimationFrame(function(){requestAnimationFrame(montre);});},montre);}'
+    +'if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",attends);else attends();'
     +'})();</scr'+'ipt>'
     /* Balise fermante coupée en deux : la fabrication injecte son script sur
        la première balise de fermeture du corps qu'elle trouve dans le
