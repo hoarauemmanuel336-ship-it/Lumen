@@ -72,7 +72,8 @@ html body .jr-q{font-size:13.5px;line-height:1.3;color:var(--h-t3)}
 html body .lit-jour .jr-o.jr-passe{color:var(--h-t3)}
 html body .lit-jour .jr-o.jr-ici,html body .lit-jour .jr-o.jr-ici .jr-q{color:var(--h-or);font-weight:600}
 html body .jr-o:is(:hover,:focus-visible){color:var(--h-or);outline:none}
-html body .jr-n .ic-chev{width:12px;height:12px;margin-left:3px;vertical-align:-1px;opacity:.6}
+html body .jr-n .ic-chev{width:12px;height:12px;margin-left:3px;vertical-align:-1px;color:var(--h-t3)}
+html body :is(.jr-o,.jr-deux .lit-priere):is(:hover,:focus-visible) .ic-chev{color:var(--h-or)}
 /* la case du soir : « Vêpres » et « Angélus » se touchent chacun */
 html body .jr-deux{cursor:default}
 html body .jr-deux:hover{color:inherit}
