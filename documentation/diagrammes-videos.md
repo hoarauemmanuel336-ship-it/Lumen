@@ -186,7 +186,7 @@ Environ 173 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre
 
 La règle est la même pour tout Étude : le parcours, les cours, les diagrammes et les vidéos (Emmanuel : « que ça soit parcours, diagramme, cours, garde-les pour l'avenir ; la règle doit être la même pour les vidéos »).
 
-1. **Noir et crème d'abord.** Le fond est noir, l'accent est la crème du site (`#e6d0a0`), le texte est blanc à diverses opacités. Une couleur qui sert seulement à décorer ou à repérer (couleur d'un bloc, d'une section, d'une leçon, d'une personne dans une frise, d'une case déjà nommée) devient crème.
+1. **Noir et crème d'abord.** Le fond est noir, l'accent est la crème forte du site (`#d3ae6a`, celle des éléments crème moyens et grands ; dans Étude, les titres des sections d'un diagramme restent blancs), le texte est blanc à diverses opacités. Une couleur qui sert seulement à décorer ou à repérer (couleur d'un bloc, d'une section, d'une leçon, d'une personne dans une frise, d'une case déjà nommée) devient crème.
 2. **Deux choses à opposer** (vrai et faux, retenu et refusé, avant et après, la mer et la terre) : l'une reste crème, l'autre passe en blanc atténué. Pas de couleur vive.
 3. **Une couleur ne reste que si elle porte un sens** sans lequel le dessin ne se comprend plus : une légende de trois teintes ou plus, ou des couleurs qui ont une signification propre (les couleurs liturgiques, les métaux de la statue de Daniel). Ce cas reste rare.
 

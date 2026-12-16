@@ -250,7 +250,13 @@
      Le moteur des cours donne à chaque leçon une couleur (du violet au
      rouge) et en tire ses dégradés. Dans Étude, tout passe à la crème, la
      couleur d'accent du site, comme le parcours (Emmanuel : « il faut aussi
-     supprimer les couleurs des cours »). Le titre de la leçon, les mots
+     supprimer les couleurs des cours »), dans la crème forte du site
+     (#d3ae6a, --h-or-fort), celle des éléments moyens et grands : la crème
+     d'accent paraît presque blanche sur un grand titre (Emmanuel : « il
+     faut augmenter un peu la couleur », « encore un peu »). Les grands
+     chiffres des parties du parcours, sur ordinateur, et les diagrammes
+     (ci-dessous) prennent la même ; les petits repères gardent la crème
+     d'accent. Le titre de la leçon, les mots
      clés, l'étiquette « Pour commencer » et la barre d'avancement la portent
      aussi, sans quoi le moteur leur donnerait du blanc. Les fichiers de cours restent tels
      quels : seule la couleur affichée change. */
@@ -264,8 +270,10 @@
      décidées diagramme par diagramme dans parcours/couleurs-diagrammes.json
      (COULEURS_DIAG) : « garder » la laisse, « blanc » la change en blanc
      atténué, pour qu'une opposition de deux choses reste lisible face à la
-     crème. Le gris, le blanc et le noir ne bougent pas. */
-  const CREME_RGB=[230,208,160],BLANC_RGB=[200,200,200];
+     crème. Le gris, le blanc et le noir ne bougent pas. Les titres des
+     sections restent blancs, non crème (Emmanuel : « les titres de section
+     des diagrammes ne doivent pas être en accent »). */
+  const CREME_RGB=[211,174,106],BLANC_RGB=[200,200,200];
   const vive=(r,g,b)=>{const M=Math.max(r,g,b)/255,m=Math.min(r,g,b)/255,l=(M+m)/2,d=M-m;if(!d)return false;const sat=d/(1-Math.abs(2*l-1));return sat>.25&&l>.15&&l<.92;};
   const hexDe=(r,g,b)=>'#'+[r,g,b].map(x=>x.toString(16).padStart(2,'0')).join('');
   function recolore(doc,fichier){
@@ -278,7 +286,8 @@
       if(!vive(r,g,b)||garde.has(cle))return x;return hexDe(...vers(cle));});
     const rgb=t=>t.replace(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/g,(x,r,g,b)=>{const cle='rgb('+(+r)+','+(+g)+','+(+b)+')';
       if(!vive(+r,+g,+b)||garde.has(cle))return x;const c=vers(cle);return x.replace(/\(\s*\d+\s*,\s*\d+\s*,\s*\d+/,'('+c.join(','));});
-    doc=doc.replace(/var PAL=\[[^\]]*\]/,"var PAL=['#e6d0a0']");
+    doc=doc.replace(/var PAL=\[[^\]]*\]/,"var PAL=['#d3ae6a']");
+    doc=doc.replace('</head>','<style>.sct{color:#fff!important}</style></head>');
     const a=doc.indexOf('<template id="contenu">'),b=a<0?-1:doc.indexOf('</template>',a);
     if(a<0||b<0)return doc;
     return doc.slice(0,a)+rgb(hex(doc.slice(a,b)))+doc.slice(b);
@@ -296,7 +305,7 @@
      ménageait : le titre garde son seul trait qui s'éteint vers la droite,
      et les objectifs suivent à la distance ordinaire */
   const RETOUCHES_COURS='<style>.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
-  const CREME_COURS='<style>*,*::before,*::after{--a:#e6d0a0!important;--r:230 208 160!important;--c:#e6d0a0!important;--arc:linear-gradient(90deg,#e6d0a0,#e6d0a0)!important;--arcx:linear-gradient(90deg,transparent,#e6d0a0,transparent)!important}.bh-prog i{background:#e6d0a0!important;box-shadow:0 0 8px rgba(230,208,160,.7)!important}.ph-t,.terme{color:#e6d0a0!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#e6d0a0!important;box-shadow:inset 0 0 0 1px #e6d0a0!important}</style>';
+  const CREME_COURS='<style>*,*::before,*::after{--a:#d3ae6a!important;--r:211 174 106!important;--c:#d3ae6a!important;--arc:linear-gradient(90deg,#d3ae6a,#d3ae6a)!important;--arcx:linear-gradient(90deg,transparent,#d3ae6a,transparent)!important}.bh-prog i{background:#d3ae6a!important;box-shadow:0 0 8px rgba(211,174,106,.7)!important}.ph-t,.terme{color:#d3ae6a!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#d3ae6a!important;box-shadow:inset 0 0 0 1px #d3ae6a!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
      blocs, et on déplie celui qu'on veut (Emmanuel : « c'est mieux pour la
@@ -435,7 +444,7 @@ css+='@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800
 +'#w .lv-dv{position:relative;display:block;height:0;margin:28px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.1)}'
 +'#w .lv-dv.lv-d1{margin-top:30px}'
 +'#w .lv-dv-l{display:none}'
-+'#w .lv-dv-n{position:absolute;left:12px;top:22px;background:none;padding:0;font:400 46px/1 var(--fc);letter-spacing:0;color:#e6d0a0}'
++'#w .lv-dv-n{position:absolute;left:12px;top:22px;background:none;padding:0;font:400 46px/1 var(--fc);letter-spacing:0;color:#d3ae6a}'
 +'#w .lv-dv-t{position:absolute;left:12px;top:78px;width:160px!important;font:500 12px/1.45 var(--fe);letter-spacing:.18em;color:#fff}'
 +'#w .lv-dv+.bh.lv-b,#w .lv-dv+.bh.lv-b.lv-premier{margin-top:0;padding-top:24px}'
 +'#w .bh.lv-b,#w .lv-dans{margin-left:200px}'

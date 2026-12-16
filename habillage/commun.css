@@ -70,6 +70,11 @@
      « pour ce genre de choses, il faut les garder tels quels ») ; textes,
      traits et petits repères prennent la crème soutenue (--h-or) */
   --h-or-plein:#efe6cf;
+  /* la crème forte des éléments crème moyens et grands (étiquettes
+     encadrées, titres et chiffres d'Étude) : la crème d'accent y paraîtrait
+     presque blanche (Emmanuel : « il faut augmenter un peu la couleur ») ;
+     les petits éléments gardent --h-or */
+  --h-or-fort:#d3ae6a;
 
   /* surfaces : du noir, teinté d'une pointe de crème à mesure qu'elles
      s'élèvent */

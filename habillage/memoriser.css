@@ -761,8 +761,9 @@ html body .vrow.note-on .vnote{display:block;animation:fade .3s ease both}
 html body .vnote-texte{margin:0 0 10px;font-family:var(--h-texte);font-style:italic;font-size:calc(16px*var(--lvz,1));line-height:1.6;color:#fff;text-align:justify;hyphens:auto}
 /* entre le verset et sa note, un petit titre crème suffit à les
    distinguer (Emmanuel : « on n'arrive pas bien à différencier le verset
-   de la note ») ; le reste de l'affichage ne change pas */
-html body .vnote-titre{margin:4px 0 4px;font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or)}
+   de la note ») ; le reste de l'affichage ne change pas. Titre et cadre
+   prennent la crème forte, assez colorée pour se voir bien crème */
+html body .vnote-titre{margin:4px 0 4px;font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or-fort)}
 html body .vnote-pq{margin:0;font-family:var(--h-ui);font-size:calc(15px*var(--lvz,1));line-height:1.6;color:var(--h-t2)}
 html body .vrow.note-on .vtext{visibility:hidden}
 /* le verset ouvert porte d'emblée le fond gris du survol, que le survol ne
@@ -771,7 +772,7 @@ html body .vrow.note-on .vtext{visibility:hidden}
    survol ») */
 html:root body:not(#_):not(#_):not(#_) .vrow.note-on,html:root body:not(#_):not(#_):not(#_) .vrow.note-on:hover{background:rgba(255,255,255,.12)}
 html body .vrow.note-on::before,html body .vrow.note-on+.vrow::before{opacity:0}
-html body .vrow.note-on .vnote-titre{width:fit-content;margin:6px 0 10px;padding:4px 9px 3px;box-shadow:inset 0 0 0 1px var(--h-or)}
+html body .vrow.note-on .vnote-titre{width:fit-content;margin:6px 0 10px;padding:4px 9px 3px;box-shadow:inset 0 0 0 1px var(--h-or-fort)}
 html body .vrow.note-on .dot.act{box-shadow:0 0 0 2.5px #282725,0 0 0 4px currentColor,0 0 14px -2px currentColor}
 @media(max-width:720px){html body .vnote{padding-left:30px}}
 /* sur téléphone, la rangée est une grille : le verset de base n'a ni
@@ -801,7 +802,7 @@ html body .q-pq-b:hover,html body .q-pq-b[aria-expanded="true"]{color:var(--h-or
    dans une proposition, dans la liste) */
 html body .q-pq{margin:22px auto 0;max-width:34em;padding:22px 26px 20px;background:#141312;text-align:left;animation:fade .3s ease both}
 html body .q-pq .pq-tete{margin:0 0 10px}
-html body .pq-lab{display:inline-block;padding:4px 9px 3px;box-shadow:inset 0 0 0 1px var(--h-or);margin-right:6px}
+html body .pq-lab{display:inline-block;padding:4px 9px 3px;box-shadow:inset 0 0 0 1px var(--h-or-fort);margin-right:6px}
 @media(max-width:720px){html body .q-pq{padding:18px 18px 16px}}
 html body .q-pq[hidden]{display:none}
 html body .q-pq .vnote-pq{text-align:justify;hyphens:auto}
