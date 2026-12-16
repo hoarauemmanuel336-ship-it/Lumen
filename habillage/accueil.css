@@ -318,10 +318,10 @@ html body .lect-source:empty{display:none}
 html body .lect-corps .mot-texte{margin:0;font-family:var(--h-texte);font-size:18px;line-height:1.65;color:var(--h-t1);text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 html body .lect-corps .mot-texte sup{line-height:0;font-size:.68em}
 /* la part de la couleur du jour, dans l'explication de la couleur
-   liturgique, dans cette couleur ; le blanc, couleur du texte, s'y
-   distingue par une graisse plus appuyée */
+   liturgique, dans cette couleur ; le blanc, couleur du texte, y prend la
+   crème forte (Emmanuel : « pour le blanc mets la couleur d'accent ») */
 html body .lect-corps .mot-texte .coul-V{color:var(--lit-V)}html body .lect-corps .mot-texte .coul-P{color:var(--lit-P)}html body .lect-corps .mot-texte .coul-R{color:var(--lit-R)}html body .lect-corps .mot-texte .coul-O{color:var(--lit-O)}
-html body .lect-corps .mot-texte .coul-B{color:var(--lit-B);font-weight:600}
+html body .lect-corps .mot-texte .coul-B{color:var(--h-or-fort)}
 html body .ps-zone{margin-top:36px}
 html body .int-sujet{margin:0 0 10px;font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or)}
 html body .int-texte{margin:0 0 34px;font-family:var(--h-texte);font-size:20px;line-height:1.6;color:#fff}
