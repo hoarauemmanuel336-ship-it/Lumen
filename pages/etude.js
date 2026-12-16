@@ -219,7 +219,7 @@
      partout (Emmanuel : « ça fait bien sur 1 avec tout le site ? »). */
   const surplusTel=()=>surPC()?1:Math.max(1,tailleSite()/1.25);
   const texteTel=genre=>{const f=surplusTel();if(f===1||(genre!=='cours'&&genre!=='parcours'))return '';const e=poseRang({},genre,rangSite());return '<style>:root{--z:'+((genre==='parcours'?e.z:e.taille)*f).toFixed(3)+'!important}</style>';};
-  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=1.2342, ZOOM_COURS_PC=1.331;
+  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=1.1725, ZOOM_COURS_PC=1.331;
   /* un diagramme se montre plus petit qu'un cours : à taille égale, ses
      titres en capitales espacées et sa police paraissent plus gros.
      Sur ordinateur, tout le diagramme a un zoom de 102,85 % (85 % agrandis
@@ -1287,11 +1287,12 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        chargement passerait pour le sien. L'état gardé serait alors tenu pour
        rendu trop tôt, et l'état de naissance du contenu (première page,
        sections fermées) l'écraserait. */
-    /* le parcours a un zoom de 123,42 %, toute la page ensemble, textes,
-       cadres et marges : 85 % agrandis deux fois de 10 %, puis de 20 %
-       (Emmanuel : « le parcours, juste le parcours, pas les cours : 110 »,
-       « augmente le zoom du parcours sur PC de 10 pour cent », puis
-       « augmente le zoom dans le parcours de 20 pour cent ») */
+    /* le parcours a un zoom de 117,25 %, toute la page ensemble, textes,
+       cadres et marges : 85 % agrandis deux fois de 10 %, puis de 20 %,
+       moins 5 % (Emmanuel : « le parcours, juste le parcours, pas les
+       cours : 110 », « augmente le zoom du parcours sur PC de 10 pour
+       cent », « augmente le zoom dans le parcours de 20 pour cent »,
+       « réduis de 5 pour cent ») */
     let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+(o.leger?LEGER(o.lettre,o.leger):'')+poseProgression(code,litJson('prog',o.id)),liensDe(o));
     o.zoom=zoomPour(o.genre);
     o.tt=texteTel(o.genre);
