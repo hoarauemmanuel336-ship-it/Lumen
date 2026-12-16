@@ -20,7 +20,8 @@ html body .quatre .q-lien:hover{background:color-mix(in srgb,var(--h-or) 70%,#ff
    Les couleurs liturgiques sont aussi
    vives que celles des skills d'Emmanuel (« elles doivent être aussi vives
    que mes skills ») : c'est la seule exception à la règle des deux couleurs
-   du site, et elle vaut pour ces pastilles et la frise de l'année. */
+   du site, et elle vaut pour ces pastilles, la frise de l'année et la
+   couleur du jour dans son explication. */
 html body{--lit-V:#2ee59d;--lit-P:#b46bff;--lit-B:#ffffff;--lit-R:#ff3b5c;--lit-O:#ff5bd6;--lit-N:#8a8a8a}
 /* la mention de la version bêta, dans le pied de l'accueil, sous le verset */
 html body footer .beta{margin:14px 0 0;font-family:var(--h-ui);font-size:14px;letter-spacing:.02em;color:var(--h-t3);text-align:center}
@@ -313,8 +314,14 @@ html body .lb-po:first-child{margin-top:0}
 html body .lb-po .lb-li{display:block;position:relative;text-wrap:wrap}
 html body .lb-po sup.lb-vn{position:absolute;left:-2.2em;top:.42em;margin-right:0;line-height:1}
 html body .lect-source:empty{display:none}
-html body .lect-corps .mot-texte{margin:0;font-family:var(--h-texte);font-size:18px;line-height:1.65;color:var(--h-t1)}
+/* les explications « En quelques mots » sont justifiées aux deux bords (Emmanuel : « aligne le texte à droite et à gauche ») */
+html body .lect-corps .mot-texte{margin:0;font-family:var(--h-texte);font-size:18px;line-height:1.65;color:var(--h-t1);text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 html body .lect-corps .mot-texte sup{line-height:0;font-size:.68em}
+/* la part de la couleur du jour, dans l'explication de la couleur
+   liturgique, dans cette couleur ; le blanc, couleur du texte, s'y
+   distingue par une graisse plus appuyée */
+html body .lect-corps .mot-texte .coul-V{color:var(--lit-V)}html body .lect-corps .mot-texte .coul-P{color:var(--lit-P)}html body .lect-corps .mot-texte .coul-R{color:var(--lit-R)}html body .lect-corps .mot-texte .coul-O{color:var(--lit-O)}
+html body .lect-corps .mot-texte .coul-B{color:var(--lit-B);font-weight:600}
 html body .ps-zone{margin-top:36px}
 html body .int-sujet{margin:0 0 10px;font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or)}
 html body .int-texte{margin:0 0 34px;font-family:var(--h-texte);font-size:20px;line-height:1.6;color:#fff}

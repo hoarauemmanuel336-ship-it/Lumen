@@ -25,6 +25,8 @@
   var RANG = { S: 'Solennité', F: 'Fête', M: 'Mémoire', D: 'Dimanche', W: 'Férie' };
   var COUL = { V: 'Vert', P: 'Violet', B: 'Blanc', R: 'Rouge', O: 'Rose', N: 'Noir' };
   /* Couleur de chaque temps, dans la fenêtre de l'année et le bloc « Vers … ». */
+  /* le début de la part de chaque couleur dans l'explication de la couleur liturgique */
+  var COUL_SENS = { V: 'le vert pour', P: 'le violet pour', B: 'le blanc pour', R: 'le rouge pour', O: 'le rose pour' };
   var COUL_TEMPS = { AV: 'P', NO: 'B', TO: 'V', CA: 'P', TR: 'R', PA: 'B' };
   var ANNEES = {};
 
@@ -1115,6 +1117,10 @@
     f.querySelector('.lect-titre').textContent = typo(k.indexOf('rang:') === 0 ? k.slice(5) : (TITRES_MOTS[k] || b.textContent));
     f.querySelector('.lect-vv').textContent = '';
     var t = esc(typo(typeof e === 'function' ? e(j, cle(VU) === cle(new Date())) : e)).replace(/&lt;(\/?)sup&gt;/g, '<$1sup>');
+    /* la couleur du jour se reconnaît dans l'explication : sa part de la
+       phrase prend cette couleur liturgique (Emmanuel : « mets en évidence
+       la couleur liturgique du moment », « mets la couleur liturgique ») */
+    if (k === 'couleur' && j && COUL_SENS[j.c]) t = t.replace(new RegExp('(' + COUL_SENS[j.c] + '.*?)(?=, (?:et )?le (?:vert|violet|blanc|rouge|rose) pour|\\.$)'), '<span class="coul-ici coul-' + j.c + '">$1</span>');
     /* l'intention du mois affiché vient en tête, avant ce qu'est une intention */
     var it = k === 'intention' ? INTENTIONS[cle(VU).slice(0, 7)] : null;
     if (it) f.querySelector('.lect-vv').textContent = cap(MOIS[VU.getMonth()]) + ' ' + VU.getFullYear();
