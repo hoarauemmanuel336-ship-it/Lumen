@@ -170,7 +170,7 @@
      DE 125 %, SUR TÉLÉPHONE). Le parcours, fait de grands titres plutôt que de longs textes,
      se tient plus petit que les cours (Emmanuel : « la page est trop
      zoomée ») : trois crans plus bas, et, sur ordinateur, la page entière
-     un peu dézoomée. Sur téléphone, le parcours n'a pas de zoom : sur
+     sous son propre zoom (voir ZOOM_PARCOURS). Sur téléphone, le parcours n'a pas de zoom : sur
      l'iPhone, le zoom élargit la page sans réduire le texte, et le
      parcours n'y avait pas la même taille que l'onglet « Vues
      d'ensemble » (Emmanuel : « quand on passe de cours à vue d'ensemble,
@@ -219,7 +219,7 @@
      partout (Emmanuel : « ça fait bien sur 1 avec tout le site ? »). */
   const surplusTel=()=>surPC()?1:Math.max(1,tailleSite()/1.25);
   const texteTel=genre=>{const f=surplusTel();if(f===1||(genre!=='cours'&&genre!=='parcours'))return '';const e=poseRang({},genre,rangSite());return '<style>:root{--z:'+((genre==='parcours'?e.z:e.taille)*f).toFixed(3)+'!important}</style>';};
-  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=.935, ZOOM_COURS_PC=1.331;
+  const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=1.0285, ZOOM_COURS_PC=1.331;
   /* un diagramme se montre plus petit qu'un cours : à taille égale, ses
      titres en capitales espacées et sa police paraissent plus gros.
      Sur ordinateur, tout le diagramme a un zoom de 102,85 % (85 % agrandis
@@ -1251,10 +1251,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        chargement passerait pour le sien. L'état gardé serait alors tenu pour
        rendu trop tôt, et l'état de naissance du contenu (première page,
        sections fermées) l'écraserait. */
-    /* le parcours se montre un peu dézoomé (93,5 %), toute la page ensemble,
-       textes, cadres et marges : sa mise en page est pensée pour un écran plus
-       grand (Emmanuel : « la page est trop zoomée », puis « le parcours, juste
-       le parcours, pas les cours : 110 », soit 85 % agrandis de 10 %) */
+    /* le parcours a un zoom de 102,85 %, toute la page ensemble, textes,
+       cadres et marges : 85 % agrandis deux fois de 10 % (Emmanuel : « le
+       parcours, juste le parcours, pas les cours : 110 », puis « augmente le
+       zoom du parcours sur PC de 10 pour cent ») */
     let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+(o.leger?LEGER(o.lettre,o.leger):'')+poseProgression(code,litJson('prog',o.id)),liensDe(o));
     o.zoom=zoomPour(o.genre);
     o.tt=texteTel(o.genre);
