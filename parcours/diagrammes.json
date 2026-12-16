@@ -593,13 +593,13 @@
      "paires": [
       {
        "titre": "De la communauté de Jérusalem aux martyrs",
-       "diagramme": null,
+       "diagramme": "27-de-la-communaute-de-jerusalem-aux-martyrs.html",
        "video": null,
        "desc": "Les premières communautés, l’expansion et les persécutions."
       },
       {
        "titre": "L’Empire chrétien et la naissance du monachisme",
-       "diagramme": null,
+       "diagramme": "27-l-empire-chretien-et-la-naissance-du-monachisme.html",
        "video": null,
        "desc": "La paix de l’Église sous Constantin et la naissance des moines."
       }
@@ -612,13 +612,13 @@
      "paires": [
       {
        "titre": "De Nicée I à Chalcédoine",
-       "diagramme": null,
+       "diagramme": "28-de-nicee-i-a-chalcedoine.html",
        "video": null,
        "desc": "Nicée, Constantinople I, Éphèse, Chalcédoine : la divinité du Fils et de l’Esprit, Marie Mère de Dieu, les deux natures du Christ."
       },
       {
        "titre": "De Constantinople II à Nicée II",
-       "diagramme": null,
+       "diagramme": "28-de-constantinople-ii-a-nicee-ii.html",
        "video": null,
        "desc": "Constantinople II et III, Nicée II : les deux volontés du Christ et le culte des images."
       }
@@ -631,13 +631,13 @@
      "paires": [
       {
        "titre": "La conversion des peuples et l’islam",
-       "diagramme": null,
+       "diagramme": "29-la-conversion-des-peuples-et-l-islam.html",
        "video": null,
-       "desc": "La conversion des peuples et la rencontre de l’islam."
+       "desc": "La conversion des peuples, la fin de l’Occident romain et la rencontre de l’islam."
       },
       {
        "titre": "La papauté, les Carolingiens, Cluny et le schisme de 1054",
-       "diagramme": null,
+       "diagramme": "29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054.html",
        "video": null,
        "desc": "La papauté, les Carolingiens, Cluny et la rupture de 1054."
       }
@@ -650,20 +650,20 @@
      "paires": [
       {
        "titre": "La papauté, les croisades et les conciles du Latran, de Lyon et de Vienne",
-       "diagramme": null,
+       "diagramme": "30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vienne.html",
        "video": null,
        "desc": "La papauté, les croisades et les grands conciles."
       },
       {
        "titre": "Le renouveau religieux",
        "desc": "Cîteaux, les ordres mendiants, les universités, les mystiques, les hérésies et l’Inquisition.",
-       "diagramme": null,
+       "diagramme": "30-le-renouveau-religieux.html",
        "video": null
       },
       {
        "titre": "La crise",
        "desc": "Avignon, le Grand Schisme et les conciles du XVe siècle.",
-       "diagramme": null,
+       "diagramme": "30-la-crise.html",
        "video": null
       }
      ],
@@ -675,13 +675,13 @@
      "paires": [
       {
        "titre": "Les Réformes protestantes",
-       "diagramme": null,
+       "diagramme": "31-les-reformes-protestantes.html",
        "video": null,
        "desc": "Luther, Calvin, l’Angleterre et les autres Réformes."
       },
       {
        "titre": "Trente et la Réforme catholique",
-       "diagramme": null,
+       "diagramme": "31-trente-et-la-reforme-catholique.html",
        "video": null,
        "desc": "Le concile de Trente et le renouveau catholique."
       }
@@ -694,13 +694,13 @@
      "paires": [
       {
        "titre": "Les missions, la querelle des rites, le jansénisme et le gallicanisme",
-       "diagramme": null,
+       "diagramme": "32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme.html",
        "video": null,
        "desc": "L’Évangile porté au monde, et les querelles qui divisent l’Église en Europe."
       },
       {
        "titre": "Des Lumières à Vatican I",
-       "diagramme": null,
+       "diagramme": "32-des-lumieres-a-vatican-i.html",
        "video": null,
        "desc": "Des Lumières au concile Vatican I."
       }
@@ -713,13 +713,13 @@
      "paires": [
       {
        "titre": "De Léon XIII à Pie XII",
-       "diagramme": null,
+       "diagramme": "33-de-leon-xiii-a-pie-xii.html",
        "video": null,
        "desc": "De Léon XIII à Pie XII."
       },
       {
        "titre": "Vatican II et après",
-       "diagramme": null,
+       "diagramme": "33-vatican-ii-et-apres.html",
        "video": null,
        "desc": "Le concile Vatican II et ce qui a suivi."
       }
@@ -738,7 +738,7 @@
      "paires": [
       {
        "titre": "Le Dieu unique",
-       "diagramme": null,
+       "diagramme": "34-le-dieu-unique.html",
        "video": null,
        "desc": "Le Dieu unique, son Nom, ce qu’il est et ses attributs."
       }
@@ -751,7 +751,7 @@
      "paires": [
       {
        "titre": "La Trinité révélée",
-       "diagramme": null,
+       "diagramme": "35-la-trinite-revelee.html",
        "video": null,
        "desc": "Le Père, le Fils et l’Esprit dans l’Écriture."
       }
@@ -764,13 +764,13 @@
      "paires": [
       {
        "titre": "L’histoire du dogme, son vocabulaire, le Filioque et les erreurs",
-       "diagramme": null,
+       "diagramme": "36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs.html",
        "video": null,
        "desc": "L’histoire du dogme, ses mots, le Filioque et les erreurs."
       },
       {
        "titre": "Les processions, les relations et les Personnes",
-       "diagramme": null,
+       "diagramme": "36-les-processions-les-relations-et-les-personnes.html",
        "video": null,
        "desc": "Comment le Fils et l’Esprit procèdent du Père, et ce qui distingue les trois Personnes."
       }
@@ -783,7 +783,7 @@
      "paires": [
       {
        "titre": "La Trinité à l’œuvre",
-       "diagramme": null,
+       "diagramme": "37-la-trinite-a-l-oeuvre.html",
        "video": null,
        "desc": "Les trois Personnes dans la création, le salut et la vie du croyant."
       }
@@ -802,7 +802,7 @@
      "paires": [
       {
        "titre": "La création",
-       "diagramme": null,
+       "diagramme": "38-la-creation.html",
        "video": null,
        "desc": "La création à partir de rien, sa bonté et la providence."
       }
@@ -815,7 +815,7 @@
      "paires": [
       {
        "titre": "Les anges et les démons",
-       "diagramme": null,
+       "diagramme": "39-les-anges-et-les-demons.html",
        "video": null,
        "desc": "Les anges, les démons et leur rôle."
       }
@@ -828,7 +828,7 @@
      "paires": [
       {
        "titre": "L’homme, image de Dieu",
-       "diagramme": null,
+       "diagramme": "40-l-homme-image-de-dieu.html",
        "video": null,
        "desc": "L’image de Dieu, le corps et l’âme, l’homme et la femme."
       }
@@ -841,7 +841,7 @@
      "paires": [
       {
        "titre": "Le péché originel",
-       "diagramme": null,
+       "diagramme": "41-le-peche-originel.html",
        "video": null,
        "desc": "La chute, ce qu’elle a fait perdre, sa transmission et la promesse d’un Sauveur."
       }
@@ -854,7 +854,7 @@
      "paires": [
       {
        "titre": "Le mystère du mal",
-       "diagramme": null,
+       "diagramme": "42-le-mystere-du-mal.html",
        "video": null,
        "desc": "Ce que la foi répond à la question du mal."
       }
@@ -873,7 +873,7 @@
      "paires": [
       {
        "titre": "Jésus dans l’histoire et ses titres",
-       "diagramme": null,
+       "diagramme": "43-jesus-dans-l-histoire-et-ses-titres.html",
        "video": null,
        "desc": "Jésus dans l’histoire et les titres qu’on lui donne."
       }
@@ -886,7 +886,7 @@
      "paires": [
       {
        "titre": "L’Incarnation",
-       "diagramme": null,
+       "diagramme": "44-l-incarnation.html",
        "video": null,
        "desc": "Le Fils de Dieu fait homme, et pourquoi."
       }
@@ -899,7 +899,7 @@
      "paires": [
       {
        "titre": "Le dogme christologique",
-       "diagramme": null,
+       "diagramme": "45-le-dogme-christologique.html",
        "video": null,
        "desc": "Vrai Dieu et vrai homme : les conciles et les erreurs écartées."
       }
@@ -912,7 +912,7 @@
      "paires": [
       {
        "titre": "Les mystères de l’enfance et de la vie cachée",
-       "diagramme": null,
+       "diagramme": "46-les-mysteres-de-l-enfance-et-de-la-vie-cachee.html",
        "video": null,
        "desc": "De Jean-Baptiste et la naissance de Jésus à la vie cachée à Nazareth."
       }
@@ -926,19 +926,19 @@
       {
        "titre": "Les débuts et le Royaume",
        "desc": "Le baptême, les tentations, l’annonce du Royaume et le Sermon sur la montagne.",
-       "diagramme": null,
+       "diagramme": "47-les-debuts-et-le-royaume.html",
        "video": null
       },
       {
        "titre": "Les paraboles et les miracles",
-       "diagramme": null,
+       "diagramme": "47-les-paraboles-et-les-miracles.html",
        "video": null,
        "desc": "Les paraboles et les miracles."
       },
       {
        "titre": "Les disciples et la montée vers Jérusalem",
        "desc": "Les controverses, les Douze, Pierre, la Transfiguration et l’entrée à Jérusalem.",
-       "diagramme": null,
+       "diagramme": "47-les-disciples-et-la-montee-vers-jerusalem.html",
        "video": null
       }
      ],
@@ -950,7 +950,7 @@
      "paires": [
       {
        "titre": "La Passion",
-       "diagramme": null,
+       "diagramme": "48-la-passion.html",
        "video": null,
        "desc": "Du dernier repas à la croix."
       }
@@ -963,13 +963,13 @@
      "paires": [
       {
        "titre": "Le sacrifice de la Croix et le salut",
-       "diagramme": null,
+       "diagramme": "49-le-sacrifice-de-la-croix-et-le-salut.html",
        "video": null,
        "desc": "Le sacrifice de la Croix et le salut."
       },
       {
        "titre": "Le triple office du Christ et notre participation à la Croix",
-       "diagramme": null,
+       "diagramme": "49-le-triple-office-du-christ-et-notre-participation-a-la-croix.html",
        "video": null,
        "desc": "Le Christ prêtre, prophète et roi, et notre part à son œuvre."
       }
@@ -982,7 +982,7 @@
      "paires": [
       {
        "titre": "La Résurrection et la gloire",
-       "diagramme": null,
+       "diagramme": "50-la-resurrection-et-la-gloire.html",
        "video": null,
        "desc": "Le tombeau, la Résurrection, les apparitions et l’Ascension."
       }
