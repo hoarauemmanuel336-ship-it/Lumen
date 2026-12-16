@@ -156,7 +156,7 @@
       { n: 'Tierce', q: '9' + NB + 'h', a: 'tierce', h: 9 },
       { n: pr, q: 'midi', p: 1, h: 12 },
       { n: 'Sexte · None', q: '12' + NB + 'h · 15' + NB + 'h', a: o === 'None' ? 'none' : 'sexte', h: 12, o2: 'None' },
-      { n: 'Vêpres · ' + pr, q: '17' + NB + 'h · 18' + NB + 'h', a: 'vepres', h: 17 },
+      { n: 'Vêpres', q: '17' + NB + 'h · 18' + NB + 'h', a: 'vepres', h: 17, p2: pr },
       { n: 'Complies', q: 'avant de dormir', a: 'complies', h: 20 }
     ];
     var ici = 0;
@@ -164,11 +164,18 @@
     if (h < 5) ici = L.length - 1;
     var cur = { Laudes: 1, Tierce: 3, Sexte: 5, None: 5, 'Vêpres': 6, Complies: 7 }[o];
     var r = '<div class="jr-trait" aria-hidden="true"><span class="jr-fait" style="width:' + ((ici + .5) / L.length * 100) + '%"></span><span class="jr-pt" style="left:' + ((ici + .5) / L.length * 100) + '%"></span></div><ol class="jr-l">';
+    /* l'Angélus (ou la Reine du ciel) s'ouvre d'un toucher et porte le
+       chevron de ce qui ouvre un texte ; le soir, il partage sa case avec
+       les Vêpres : chacun des deux noms y mène à son propre texte */
     L.forEach(function (x, i) {
       var cls = 'jr-o' + (i === cur ? ' jr-ici' : i < ici && i ? ' jr-passe' : '');
       var q = i === cur ? 'maintenant' : x.q;
+      if (x.p2) {
+        r += '<li><div class="' + cls + ' jr-deux"><span class="jr-n"><a href="/heures.html#' + x.a + '">' + esc(x.n) + '</a> · <button type="button" class="lit-priere">' + esc(x.p2) + IC_CHEVD + '</button></span><span class="jr-q">' + q + '</span></div></li>';
+        return;
+      }
       r += '<li>' + (x.p ? '<button type="button" class="' + cls + ' lit-priere">' : '<a class="' + cls + '" href="/heures.html#' + x.a + '">')
-        + '<span class="jr-n">' + esc(x.n) + '</span><span class="jr-q">' + q + '</span>' + (x.p ? '</button>' : '</a>') + '</li>';
+        + '<span class="jr-n">' + esc(x.n) + (x.p ? IC_CHEVD : '') + '</span><span class="jr-q">' + q + '</span>' + (x.p ? '</button>' : '</a>') + '</li>';
     });
     return r + '</ol>';
   }
@@ -891,8 +898,7 @@
       h += '<div class="med-rang"><button type="button" class="choix' + (x.date === MED.jour ? ' med-ici-l' : '') + '" data-jour="' + esc(x.date) + '">'
         + '<span class="cx-ic">' + IC_JOUER + '</span>'
         + '<span class="med-l">' + esc(x.titre)
-        + '<small>' + esc(quand) + (x.duree ? ' · ' + minutes(x.duree) : '') + '</small></span></button>'
-        + '<a class="med-dl" href="/api/meditation/' + esc(x.date) + '.mp3?telecharger" download="meditation-' + esc(x.date) + '.mp3" aria-label="Télécharger «' + NB + esc(x.titre) + NB + '»">' + IC_TELE + '</a></div>';
+        + '<small>' + esc(quand) + (x.duree ? ' · ' + minutes(x.duree) : '') + '</small></span></button></div>';
     });
     f.querySelector('.med-liste').innerHTML = h;
   }

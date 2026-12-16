@@ -72,6 +72,12 @@ html body .jr-q{font-size:13.5px;line-height:1.3;color:var(--h-t3)}
 html body .lit-jour .jr-o.jr-passe{color:var(--h-t3)}
 html body .lit-jour .jr-o.jr-ici,html body .lit-jour .jr-o.jr-ici .jr-q{color:var(--h-or);font-weight:600}
 html body .jr-o:is(:hover,:focus-visible){color:var(--h-or);outline:none}
+html body .jr-n .ic-chev{width:12px;height:12px;margin-left:3px;vertical-align:-1px;opacity:.6}
+/* la case du soir : « Vêpres » et « Angélus » se touchent chacun */
+html body .jr-deux{cursor:default}
+html body .jr-deux:hover{color:inherit}
+html body .jr-deux a,html body .jr-deux button{padding:0;border:0;background:none;font:inherit;color:inherit;text-decoration:none;cursor:pointer;transition:color .2s}
+html body .jr-deux :is(a,button):is(:hover,:focus-visible){color:var(--h-or);outline:none}
 /* la méditation et, à sa droite, les lectures et la vie de l'Église */
 html body .lit-milieu{display:flex;gap:48px;margin:52px 0 0;align-items:flex-start}
 html body .lit-milieu>.lit-bloc-med{flex:1;min-width:0}
@@ -188,11 +194,20 @@ html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen 
 /* le nom du mois, en tête des méditations de ce mois */
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .med-mois{margin:22px 0 6px;padding:0 4px;font-family:'EB Garamond',Georgia,serif;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--h-t3)}
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .med-mois:first-child{margin-top:4px}
-/* l'icône qui télécharge, au bout de chaque rangée, sans mot */
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .med-rang{display:flex;align-items:center;gap:4px}
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .med-rang .choix{flex:1 1 auto;min-width:0}
-html body .med-dl{flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-right:6px;border-radius:50%;color:var(--h-t3);transition:color .25s,background .25s}
-html body .med-dl:is(:hover,:focus-visible){color:var(--h-or);background:var(--h-voile);outline:none}
+/* la fenêtre sur le noir pur, son titre souligné d'un trait à l'accent qui
+   s'efface vers les deux bords et court sur toute la largeur de la fenêtre
+   (choix d'Emmanuel) ;
+   le bouton de lecture de chaque rangée a le même cadre carré que les
+   boutons du lecteur de l'accueil, l'icône en blanc ; pas de bouton de
+   téléchargement dans la liste : celui du lecteur suffit (choix
+   d'Emmanuel) */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen>.modal{background:#000}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen :is(.modal-titre,.modal-title)::after{left:-30px!important;width:calc(100% + 140px)!important;background:linear-gradient(90deg,transparent,var(--h-or) 50%,transparent)!important}
+@media(max-width:720px){html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen :is(.modal-titre,.modal-title)::after{left:-22px!important;width:calc(100% + 88px)!important}}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .choix .cx-ic{width:44px;height:44px;color:#fff;background:none;box-shadow:inset 0 0 0 1px var(--h-l2);clip-path:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .choix:is(:hover,:focus-visible) .cx-ic:not(:empty){color:var(--h-or);background:none;box-shadow:inset 0 0 0 1px var(--h-or)}
 /* la méditation affichée, marquée dans la liste */
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille .choix.med-ici-l{color:var(--h-or);background:var(--h-voile)}
 
@@ -208,7 +223,9 @@ html body .med-m-b:disabled{color:var(--h-t3);border-color:var(--h-l1);opacity:.
   html body .lit-haut,html body .lit-milieu,html body .lit-bas{flex-direction:column;gap:28px}
   html body .lit-office,html body .lit-cote,html body .lit-bas>.lit-bloc{flex:none;width:100%}
   html body .lit-cote{padding-left:0;border-left:0;gap:0}
-  html body .lit-cote>.lit-bloc,html body .lit-bas>.lit-bloc:not(.lit-vers){padding-top:24px}
+  /* empilés, les blocs reprennent leur hauteur naturelle : la largeur de
+     360 px d'« À venir » deviendrait sinon une hauteur, avec un grand vide */
+  html body .lit-cote>.lit-bloc,html body .lit-bas>.lit-bloc:not(.lit-vers){flex:none;padding-top:24px}
   html body .lit-bas{padding-top:0;border-top:0}
   html body .lit-bas>.lit-vers{width:100%}
   /* la frise de la journée devient une rangée d'étiquettes qui défile de côté */
