@@ -2477,7 +2477,7 @@ function rangPq(it,notes,avance){
 }
 function htmlPq(notes,i){
   const n=notes[i], plus=notes.length>1;
-  return '<span class="vnote-titre pq-tete">Pourquoi l’apprendre'
+  return '<span class="vnote-titre pq-tete"><span class="pq-lab">Pourquoi l’apprendre</span>'
     +(n.theme?' <span class="pq-th'+(plus?' pq-choix" role="button" tabindex="0" aria-expanded="false" title="Choisir la note d’un autre thème':'')+'">('+besc(n.theme)+(plus?ICONE_CHEV:'')+')</span>':'')+'</span>'
     +(plus?'<span class="pq-liste" hidden>'+notes.map((x,j)=>'<span class="pq-l'+(j===i?' on':'')+'" data-pqi="'+j+'" role="button" tabindex="0">'+besc(x.theme)+'</span>').join('')+'</span>':'')
     +'<span class="vnote-pq">'+fmtNote(n.note)+'</span>';

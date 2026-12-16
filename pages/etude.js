@@ -411,6 +411,13 @@ css+='@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800
 +'#w .lv-rep-l,#w .lv-be{font-family:var(--fe);font-weight:500}'
 +'#w .lv-rep-t{font-family:var(--fc);font-weight:500;font-size:24px}'
 +'#w .lv-rep-v,#w .lv-bv{font-family:var(--fe)}'
+// « Reprendre » : un bouton crème plein sur toute la largeur, comme « Prier … » à l'accueil ; le mot « Reprendre » reste petit et discret devant le titre, et un chevron › remplace la flèche (Emmanuel : « le reprendre prend trop de place, et la flèche je ne l'aime pas »).
++'#w .lv-rep{border:0;background:#efe6cf;color:#000;border-radius:14px;padding:14px 20px;gap:10px;flex-wrap:nowrap;align-items:baseline}'
++'#w .lv-rep:hover{background:#f6f0e0}'
++'#w .lv-rep-l{flex:none;flex-basis:auto;font-size:16px;letter-spacing:0;text-transform:none;color:rgba(0,0,0,.55)}'
++'#w .lv-rep-t{color:#000;font-size:21px}'
++'#w .lv-rep-v{align-self:center;width:14px;height:14px;opacity:.55;background:no-repeat center/14px url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'black\' stroke-width=\'1.8\' stroke-linecap=\'round\' stroke-linejoin=\'round\'%3E%3Cpath d=\'M9 6l6 6-6 6\'/%3E%3C/svg%3E")}'
++'@media (max-width:640px){#w .lv-rep{padding:12px 16px}#w .lv-rep-l{flex-basis:auto;font-size:15px}#w .lv-rep-t{font-size:19px}}'
 +'#w .bh.lv-b{border-top:0;padding:14px 12px;gap:14px;align-items:baseline}'
 +'#w .bh.lv-b:hover{background:rgba(255,255,255,.03)}'
 +'#w .bh.lv-b.lv-o,#w .bh.lv-b.lv-o:hover{background:none}'
@@ -477,7 +484,7 @@ var v=document.createElement('span');v.className='lv-bv';v.textContent='›';h.a
 var dern=L[L.length-1],z=dern.c[dern.c.length-1];
 if(z&&!document.querySelector('#w .lv-fin')){var f=document.createElement('div');f.className='lv-fin';z.parentNode.insertBefore(f,z.nextSibling);}
 if(!document.querySelector('#w .lv-ong')){var O=document.createElement('div');O.className='lv-ong';O.setAttribute('role','tablist');O.innerHTML='<a class="on" role="tab" aria-selected="true">Cours</a><a href="#" role="tab" aria-selected="false" class="lv-ong-v">Vues d’ensemble</a>';L[0].h.parentNode.insertBefore(O,L[0].h);O.querySelector('.lv-ong-v').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE!=='vues')try{parent.postMessage({lvVues:1},'*');}catch(_){}},true);O.querySelector('a').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE==='vues')try{parent.postMessage({lvOngletCours:1},'*');}catch(_){}},true);}
-if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v">→</span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(REP)try{parent.postMessage({lvCours:REP.f},'*');}catch(_){}},true);}
+if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v"></span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(REP)try{parent.postMessage({lvCours:REP.f},'*');}catch(_){}},true);}
 /* les titres des grandes parties se posent en dernier, collés à leur premier bloc, sous les onglets et « Reprendre » */
 if(!document.querySelector('#w>.lv-dv'))DIVS.forEach(function(d,k){var b=L[d.n];if(!b)return;var e=document.createElement('div');e.innerHTML=enteteDiv(d,k);e=e.firstChild;b.h.parentNode.insertBefore(e,b.h);if(seulBloc(k))b.h.classList.add('lv-seul');});
 ajusteDivsBientot();

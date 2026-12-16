@@ -765,6 +765,14 @@ html body .vnote-texte{margin:0 0 10px;font-family:var(--h-texte);font-style:ita
 html body .vnote-titre{margin:4px 0 4px;font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or)}
 html body .vnote-pq{margin:0;font-family:var(--h-ui);font-size:calc(15px*var(--lvz,1));line-height:1.6;color:var(--h-t2)}
 html body .vrow.note-on .vtext{visibility:hidden}
+/* le verset ouvert porte d'emblée le fond gris du survol, que le survol ne
+   change pas, et son « Pourquoi l'apprendre » est encadré comme dans la
+   vignette (Emmanuel : « l'effet de survol doit être là de base, sans
+   survol ») */
+html:root body:not(#_):not(#_):not(#_) .vrow.note-on,html:root body:not(#_):not(#_):not(#_) .vrow.note-on:hover{background:rgba(255,255,255,.12)}
+html body .vrow.note-on::before,html body .vrow.note-on+.vrow::before{opacity:0}
+html body .vrow.note-on .vnote-titre{width:fit-content;margin:6px 0 10px;padding:4px 9px 3px;box-shadow:inset 0 0 0 1px var(--h-or)}
+html body .vrow.note-on .dot.act{box-shadow:0 0 0 2.5px #282725,0 0 0 4px currentColor,0 0 14px -2px currentColor}
 @media(max-width:720px){html body .vnote{padding-left:30px}}
 /* sur téléphone, la rangée est une grille : le verset de base n'a ni
    « déplacer » ni « supprimer », et sa note prend toute la largeur */
@@ -787,34 +795,48 @@ html body .q-pq-b{display:none;position:absolute;top:14px;left:14px;width:36px;h
 html body .q-pq-b.on{display:inline-flex}
 html body .q-pq-b svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
 html body .q-pq-b:hover,html body .q-pq-b[aria-expanded="true"]{color:var(--h-or)}
-html body .q-pq{margin:22px auto 0;max-width:34em;text-align:left;animation:fade .3s ease both}
+/* la note se lit partout dans la même vignette que la question de départ
+   des leçons d'Étude : un bandeau sombre, sans trait sur le côté, et
+   « Pourquoi l'apprendre » en étiquette crème encadrée (sous la question,
+   dans une proposition, dans la liste) */
+html body .q-pq{margin:22px auto 0;max-width:34em;padding:22px 26px 20px;background:#141312;text-align:left;animation:fade .3s ease both}
+html body .q-pq .pq-tete{margin:0 0 10px}
+html body .pq-lab{display:inline-block;padding:4px 9px 3px;box-shadow:inset 0 0 0 1px var(--h-or);margin-right:6px}
+@media(max-width:720px){html body .q-pq{padding:18px 18px 16px}}
 html body .q-pq[hidden]{display:none}
 html body .q-pq .vnote-pq{text-align:justify;hyphens:auto}
 
 /* ── POURQUOI L'APPRENDRE, SUR LES PROPOSITIONS ──
    La case du numéro d'une proposition qui a sa note se touche comme un
-   bouton : le numéro cède la place à l'icône du coin de la question, en
+   bouton : la case se retourne sur l'icône du coin de la question, en
    crème, et la note se déplie sous le texte, dans le cadre de la
-   proposition, sous un filet, avec le même petit titre crème. La case garde
+   proposition, dans la vignette des notes. La case garde
    sa taille : le texte ne bouge pas.
    Le dépli suit celui des cartes de ses diagrammes : la note glisse en
-   s'ouvrant (0,35 s), se replie plus vite (0,25 s), et le cadre ouvert porte
-   un trait crème sur son bord gauche. */
+   s'ouvrant (0,35 s) et se replie plus vite (0,25 s). Le cadre ouvert garde
+   sa couleur (Emmanuel : « le cadre ne doit pas changer de couleur »). */
 html body .opt .num.a-pq{position:relative;cursor:pointer}
 html body .opt .num.a-pq::before{content:'';position:absolute;inset:-10px}
-html body .opt .num-pq{display:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+/* la case se retourne comme une pièce, en restant carrée : au survol du
+   numéro, elle pivote et montre l'icône d'explication au dos ; quand le
+   survol cesse, elle revient sur le numéro. Note ouverte, elle reste sur
+   l'icône (Emmanuel : « que son icône se retourne comme une pièce ») */
+html body .opt .num.a-pq{transform-style:preserve-3d;transition:background .25s,color .25s,transform .45s cubic-bezier(.3,.7,.3,1)}
+html body .opt .num.a-pq .num-n{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+html body .opt .num-pq{position:absolute;top:50%;left:50%;width:16px;height:16px;margin:-8px 0 0 -8px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;transform:rotateY(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+html body .opt.pq-on .num.a-pq{transform:rotateY(180deg)}
+@media (hover:hover) and (pointer:fine){html body .opt:not(:disabled) .num.a-pq:hover{transform:rotateY(180deg)}}
+@media (prefers-reduced-motion:reduce){html body .opt .num.a-pq{transition:background .25s,color .25s}}
 html body .opt.pq-on .num.a-pq{color:var(--h-or)}
 html body .opt.pq-on:not(:disabled) .num.a-pq{background:var(--h-s3);color:var(--h-or)}
 html body .opt.pq-on:is(.ok,.reveal,.bad) .num.a-pq{color:#000}
-html body .opt.pq-on .num-n{display:none}
-html body .opt.pq-on .num-pq{display:block}
-html body .opt.pq-on:not(.ok):not(.bad):not(.reveal){background:rgba(230,208,160,.06)}
 html body .opt-pqw{grid-column:2;display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s cubic-bezier(.4,0,1,1)}
 html body .opt-pqw.on{grid-template-rows:1fr;transition:grid-template-rows .35s cubic-bezier(.2,.7,.3,1)}
 html body .opt-pqr{display:block;min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .25s}
 html body .opt-pqw.on>.opt-pqr{visibility:visible;transition:none}
-html body .opt-pq{display:block;margin-top:12px;padding-top:10px;border-top:1px solid var(--filet);text-align:left;cursor:auto}
-html body .opt-pq .vnote-titre{display:block;margin:0 0 4px;letter-spacing:.14em}
+html body .opt-pq{display:block;margin-top:14px;padding:16px 18px 14px;background:#141312;text-align:left;cursor:auto}
+@media(max-width:720px){html body .opt-pq{padding:14px 14px 12px}}
+html body .opt-pq .vnote-titre{display:block;margin:0 0 10px;letter-spacing:.14em}
 html body .opt-pq .vnote-pq{display:block;letter-spacing:normal;text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 @media (prefers-reduced-motion:reduce){html body .opt-pqw,html body .opt-pqw.on{transition-duration:.01ms}}
 
