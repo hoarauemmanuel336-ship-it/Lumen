@@ -522,7 +522,7 @@
      ouvre la liste de la dernière année, rangée par mois ; un toucher sur l'une la
      pose ici à la place de celle du jour, l'icône à sa droite la
      télécharge. */
-  var MED = { liste: [], aujourdhui: '', jour: '', pause: false };
+  var MED = { liste: [], aujourdhui: '', jour: '', pause: false, enAvance: false };
   var IC_JOUER = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>';
   var IC_PAUSE = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 4.5h3.6v15H7zM13.4 4.5H17v15h-3.6z" fill="currentColor"/></svg>';
   var IC_TELE = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg>';
@@ -673,12 +673,35 @@
       if (!r.ok) throw new Error(r.status);
       return r.json();
     }).then(function (d) {
-      MED.liste = d.liste || [];
-      MED.aujourdhui = d.aujourdhui || cle(new Date());
+      /* La méditation paraît à minuit de La Réunion, mais chacun la garde de
+         son minuit à son minuit (Emmanuel : « il faut quand même que la
+         personne garde la méditation pendant 24 h »). En retard sur La
+         Réunion (la France le soir), on voit celle de son propre jour, et
+         celle du lendemain n'existe pas encore pour soi. En avance (l'Asie),
+         on garde la dernière parue jusqu'à ce que la suivante sorte : la page
+         la redemande alors toutes les quinze minutes. */
+      var ici = cle(new Date()), ren = d.aujourdhui || ici, tout = d.liste || [];
       MED.pause = !!d.pause;
       MED.reprise = !!d.reprise;
+      MED.enAvance = ici > ren;
+      if (ici < ren) {
+        MED.liste = tout.filter(function (x) { return x.date <= ici; });
+        MED.aujourdhui = ici;
+        if (MED.liste[0] && MED.liste[0].date === ici) {
+          fetch('/api/meditation/' + ici, { cache: 'no-cache' }).then(function (r) {
+            if (!r.ok) throw new Error(r.status);
+            return r.json();
+          }).then(function (m) { montreMed(m); }).catch(function () {
+            z.innerHTML = '<p class="lit-doux">La méditation n’a pas pu être chargée.</p>';
+          });
+          return;
+        }
+      } else {
+        MED.liste = tout;
+        MED.aujourdhui = ren;
+      }
       /* un jour prolongé, la méditation de la veille reste celle du jour */
-      if (d.derniere && (d.derniere.date === MED.aujourdhui || d.prolonge)) { montreMed(d.derniere); return; }
+      if (d.derniere && (d.derniere.date === MED.aujourdhui || (d.prolonge && ici >= ren))) { montreMed(d.derniere); return; }
       var h = '<p class="lit-doux">' + (MED.pause ? 'Les méditations sont en pause.'
         : MED.reprise ? 'Les méditations reprennent : la prochaine paraîtra à minuit.'
         : MED.liste.length ? 'La méditation du jour n’a pas encore paru.' : 'La première méditation paraîtra à minuit.') + '</p>';
@@ -1523,6 +1546,13 @@
        comprise */
     if (Z.getAttribute('data-jour') !== cle(new Date()) && !(son && !son.paused)) { MEDSEC = null; demarre(); return; }
     if (Z.getAttribute('data-vu') !== cle(new Date())) return;
+    /* en avance sur La Réunion, la page guette la méditation suivante et ne
+       redessine le lecteur que quand elle est sortie */
+    if (MED.enAvance && new Date().getMinutes() % 15 === 0 && !(son && !son.paused) && (!MED.jour || MED.jour === MED.aujourdhui)) {
+      fetch('/api/meditation', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        if (d && d.aujourdhui && d.aujourdhui !== MED.aujourdhui) meditation();
+      }).catch(function () {});
+    }
     /* l'heure en tête, l'encadré de l'office et la frise de la journée
        suivent l'horloge */
     var j = jour(new Date()), hi = Z.querySelector('.lit-heure-ici'), off = Z.querySelector('.lit-office'), fr = Z.querySelector('.lit-jour');

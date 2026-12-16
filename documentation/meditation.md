@@ -1,6 +1,6 @@
 # La méditation du jour écrite par Claude
 
-La méditation du jour paraît à minuit, heure de La Réunion. Deux plumes peuvent l'écrire :
+La méditation du jour paraît à minuit, heure de La Réunion ; chaque visiteur la garde ensuite de son minuit à son minuit, d'après l'heure de son appareil. Deux plumes peuvent l'écrire :
 
 - **Claude, sur l'abonnement d'Emmanuel**, par une tâche programmée qui tourne chaque soir avant 22 h et prépare la méditation du lendemain (Emmanuel : « que ça soit toi qui le fasse au lieu de l'API ») ;
 - **l'API Claude**, par la fabrique du site (`netlify/functions/meditation-fabrique.mjs`), qui prend le relais tout seul quand la méditation préparée manque : abonnement épuisé, tâche qui n'a pas tourné ou qui a échoué.
