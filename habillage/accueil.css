@@ -11,7 +11,7 @@ html body .quatre h1{font-family:var(--h-titre);font-weight:400;font-size:48px}
 html body .quatre .q-desc{font-family:var(--h-ui);color:var(--h-t2)}
 html body .quatre .q-lien{
   display:inline-flex;align-items:center;min-height:44px;padding:11px 22px;border:0;border-radius:0;
-  background:var(--h-or);color:#000;font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.01em;text-transform:none;
+  background:var(--h-or-plein);color:#000;font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.01em;text-transform:none;
 }
 html body .quatre .q-lien:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000}
 
@@ -55,7 +55,7 @@ html body .off-nom{display:flex;align-items:center;gap:10px;margin:0;font-family
 html body .off-i{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer}
 html body .off-i .ic-info{width:16px;height:16px}
 html body .off-dit{margin:0;font-size:16px;line-height:1.5;color:var(--h-t2)}
-html body .off-prier{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;background:var(--h-or);color:#000;font-family:var(--h-ui);font-size:16px;font-weight:600;text-decoration:none;transition:background .25s,box-shadow .3s}
+html body .off-prier{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;background:var(--h-or-plein);color:#000;font-family:var(--h-ui);font-size:16px;font-weight:600;text-decoration:none;transition:background .25s,box-shadow .3s}
 html body .off-prier:is(:hover,:focus-visible){background:color-mix(in srgb,var(--h-or) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);outline:none}
 html body .off-tous{display:flex;align-items:center;justify-content:space-between;min-height:42px;padding-top:8px;border-top:1px solid var(--h-l1);font-size:15.5px;color:var(--h-t1);text-decoration:none}
 /* la frise de la journée : un trait, la part écoulée en crème, puis les
@@ -114,7 +114,7 @@ html body .vers-cases span{flex:1;height:28px;border:1px solid var(--h-l2);box-s
 html body .vers-cases.fines{gap:3px}
 html body .vers-cases.fines span{height:18px}
 html body .vers-cases .vers-passe{border:0;opacity:.35}
-html body .vers-cases .vers-ici{border:0;background:var(--h-or)}
+html body .vers-cases .vers-ici{border:0;background:var(--h-or-plein)}
 html body .vers-dit{margin:0 0 6px;font-size:15.5px;line-height:1.5;color:var(--h-t2)}
 html body .vers-dit .lit-mot-b{color:var(--h-t2)}
 
@@ -132,7 +132,7 @@ html body .lit-av-n{color:var(--h-t1)}
    s'allument doucement. */
 html body .med-titre{font-family:var(--h-titre);font-weight:400;font-size:30px;line-height:1.15;color:var(--h-t1);margin:-4px 0 18px;text-wrap:balance}
 html body .med-lecteur{display:flex;align-items:center;gap:14px;margin:0 0 20px}
-html body .med-jouer{flex:none;display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;padding:0 0 0 2px;border:0;border-radius:50%;background:var(--h-or);color:#000;cursor:pointer;transition:background .25s,box-shadow .3s,transform .2s}
+html body .med-jouer{flex:none;display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;padding:0 0 0 2px;border:0;border-radius:50%;background:var(--h-or-plein);color:#000;cursor:pointer;transition:background .25s,box-shadow .3s,transform .2s}
 html body .med-jouer:is(:hover,:focus-visible){background:color-mix(in srgb,var(--h-or) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);outline:none}
 html body .med-jouer:active{transform:scale(.96)}
 html body .med-jouer svg{width:18px;height:18px}
@@ -374,14 +374,16 @@ html body .an-ong.on{color:var(--h-or)}
 html body .an-ong.on::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--h-or)}
 html body .an-cal{max-width:540px;margin:0 auto}
 /* « Les temps » : la liste des temps à gauche, le texte du temps touché à
-   droite (choix d'Emmanuel) ; le temps touché a un filet crème et un fond
-   à peine éclairé, sans cadre */
+   droite (choix d'Emmanuel) ; le temps touché se reconnaît à son fond à
+   peine éclairé et à son nom en crème, sans trait ni cadre : sur tout le
+   site, une sélection n'a pas de trait à gauche (Emmanuel : « je ne les
+   aime pas ») */
 html body .an-tps{display:grid;grid-template-columns:240px 1fr;gap:36px;margin-top:22px}
 html body .an-tl{display:flex;flex-direction:column}
-html body .an-tb{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:12px 16px;border:0;border-left:2px solid transparent;background:none;text-align:left;font-family:var(--h-ui);color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s}
+html body .an-tb{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:12px 16px;border:0;background:none;text-align:left;font-family:var(--h-ui);color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s}
 html body .an-tb-n{display:flex;align-items:center;gap:9px;font-size:17px;line-height:1.25}
 html body .an-tb-d{font-size:13px;line-height:1.3;color:var(--h-t3)}
-html body .an-tb.on{border-left-color:var(--h-or);background:rgba(239,230,207,.06)}
+html body .an-tb.on{background:rgba(230,208,160,.07)}
 html body .an-tb.on .an-tb-n{color:var(--h-or)}
 html body .an-tb:focus-visible{outline:none;background:rgba(255,255,255,.05)}
 @media(hover:hover){html body .an-tb:not(.on):hover{background:rgba(255,255,255,.04)}}
@@ -418,7 +420,7 @@ html body .an-j.an-f span{color:var(--h-or);font-weight:600}
 html body .an-j.an-vu::before{content:'';position:absolute;top:12%;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#fff}
 /* le jour choisi dans le calendrier : sa case légèrement éclairée de crème,
    sans cadre, et ce qu'il est, sous la grille */
-html body .an-j.an-choisi{background:rgba(239,230,207,.12);border-radius:6px}
+html body .an-j.an-choisi{background:rgba(230,208,160,.12);border-radius:6px}
 html body .an-j.an-choisi span{color:var(--h-or)}
 html body .an-jour{margin:18px 10px 0;padding:16px 0 4px;border-top:1px solid var(--h-l1)}
 html body .an-jour:empty{display:none}
@@ -562,9 +564,9 @@ html body :is(.an-plus,.saint-plus) u{text-decoration:none;color:var(--h-or)}
   html body .an-tps{display:block;margin-top:18px}
   html body .an-tl{flex-direction:row;gap:8px;overflow-x:auto;margin:0 -18px;padding:0 18px 4px;scrollbar-width:none}
   html body .an-tl::-webkit-scrollbar{display:none}
-  html body .an-tb{flex:none;padding:9px 13px;border:1px solid var(--h-l1);border-left-width:1px}
+  html body .an-tb{flex:none;padding:9px 13px;border:1px solid var(--h-l1)}
   html body .an-tb-n{font-size:15px;white-space:nowrap}
   html body .an-tb-d{display:none}
-  html body .an-tb.on{border-color:var(--h-or)}
+  html body .an-tb.on{background:rgba(230,208,160,.09)}
   html body .an-t{padding:24px 0 0}
 }

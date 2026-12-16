@@ -116,8 +116,8 @@ if (fs.existsSync(CONTENU + 'settings.json')) {
   try {
     const st = JSON.parse(fs.readFileSync(CONTENU + 'settings.json', 'utf8'));
     const a = String(st.accent || '').trim();
-    /* #efe6cf est la couleur d'accent par défaut des pages : la remettre n'est pas une personnalisation */
-    if (/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/.test(a) && a.toLowerCase() !== '#efe6cf') {
+    /* #e6d0a0 est la couleur d'accent par défaut des pages : la remettre n'est pas une personnalisation */
+    if (/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/.test(a) && a.toLowerCase() !== '#e6d0a0') {
       APPEARANCE_CSS = `:root{--or:${a};--or-pale:color-mix(in srgb,${a} 55%,#fff)}`;
       console.log('Apparence : couleur d\'accent personnalisée', a);
     }
@@ -152,7 +152,7 @@ const BARRE_CSS = `
   html{scroll-behavior:auto!important}
 }
 
-a:focus-visible,button:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:1px solid var(--or,#efe6cf);outline-offset:3px}
+a:focus-visible,button:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:1px solid var(--or,#e6d0a0);outline-offset:3px}
 .ll-mob{display:none}
 footer{border-top:1px solid rgba(231,224,207,.14);margin-top:40px;padding:48px 32px 56px;text-align:center;background:none}
 footer .marque{font-family:'Cormorant Garamond',serif;letter-spacing:.34em;text-transform:uppercase;font-size:18px;padding-left:.34em;color:var(--parchemin,#ffffff)}
@@ -181,8 +181,8 @@ footer .copy{margin-top:22px;font-size:13px;letter-spacing:.08em;color:rgba(255,
   html.barre-rangee .nav-bas{display:none}
   .nav-bas a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;color:rgba(255,255,255,.62);text-decoration:none;font-family:'EB Garamond',Georgia,serif;font-size:12.5px;letter-spacing:.02em;line-height:1;transition:color .25s;-webkit-tap-highlight-color:transparent;position:relative}
   .nav-bas a svg{width:22px;height:22px;display:block}
-  .nav-bas a.actif{color:var(--or,#efe6cf)}
-  .nav-bas a.actif::before{content:'';position:absolute;top:-1px;left:22%;right:22%;height:1px;background:var(--or,#efe6cf)}
+  .nav-bas a.actif{color:var(--or,#e6d0a0)}
+  .nav-bas a.actif::before{content:'';position:absolute;top:-1px;left:22%;right:22%;height:1px;background:var(--or,#e6d0a0)}
   /* l'onglet Bible à gauche reste sur téléphone : il ouvre la Bible
      par-dessus la page, sans quitter ce qu'on lit (Emmanuel) ; son réglage
      reste dans « Mon compte » */
@@ -374,7 +374,7 @@ html{scroll-behavior:smooth}
 .auth-modal input{width:100%;background:#161616;border:1px solid var(--filet-fort);color:var(--parchemin);font-family:'EB Garamond',serif;font-size:16px;padding:10px 13px;margin-bottom:12px;outline:none;border-radius:0}
 .auth-modal input:focus{border-color:var(--or)}
 .auth-modal input::placeholder{color:var(--parchemin-att)}
-.auth-m-primary{display:block;width:100%;text-align:center;padding:12px;background:var(--or);color:var(--encre);border:none;font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;margin-top:6px;transition:background .25s}
+.auth-m-primary{display:block;width:100%;text-align:center;padding:12px;background:var(--or-plein,#efe6cf);color:var(--encre);border:none;font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;margin-top:6px;transition:background .25s}
 .auth-m-primary:hover{background:var(--or-pale)}
 .auth-m-or{text-align:center;color:var(--parchemin-att);font-size:13px;margin:16px 0}
 .auth-m-google{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:10px;background:none;border:1px solid var(--filet-fort);color:var(--parchemin);font-family:'EB Garamond',serif;font-size:15px;cursor:pointer;transition:border-color .25s}
@@ -391,7 +391,7 @@ input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit
 
 /* ── Raffinements d'interface ── */
 body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:var(--sel,rgba(239,230,207,.5));color:var(--encre,#000)}
+::selection{background:var(--sel,rgba(230,208,160,.5));color:var(--encre,#000)}
 h1,h2,h3{text-wrap:balance}
 *{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.55) transparent}
 ::-webkit-scrollbar{width:10px;height:10px}

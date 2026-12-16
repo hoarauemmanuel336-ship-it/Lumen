@@ -20,11 +20,11 @@ function pageCadre(code,liens){
        transparent) et un color-scheme sombre pour ce que le navigateur
        dessine de lui-même. */
     +'html{color-scheme:dark}'
-    +'*{scrollbar-width:thin;scrollbar-color:rgba(239,230,207,.35) transparent}'
+    +'*{scrollbar-width:thin;scrollbar-color:rgba(230,208,160,.35) transparent}'
     +'::-webkit-scrollbar{width:10px;height:10px}'
     +'::-webkit-scrollbar-track{background:transparent}'
-    +'::-webkit-scrollbar-thumb{background:rgba(239,230,207,.35);background-clip:content-box;border:3px solid transparent;border-radius:99px}'
-    +'::-webkit-scrollbar-thumb:hover{background:rgba(239,230,207,.6);background-clip:content-box;border:3px solid transparent}'
+    +'::-webkit-scrollbar-thumb{background:rgba(230,208,160,.35);background-clip:content-box;border:3px solid transparent;border-radius:99px}'
+    +'::-webkit-scrollbar-thumb:hover{background:rgba(230,208,160,.6);background-clip:content-box;border:3px solid transparent}'
     /* le texte reste sélectionnable au doigt : sur mobile, la copie par
        appui long reste possible */
     +'body{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}'
@@ -50,8 +50,11 @@ function pageCadre(code,liens){
        la page lui demande de paraître (message lvPret) ; il attend alors
        les polices de ce qui est à l'écran, celles de la page où l'on
        arrive, le dit à la page (message
-       lvPolices), puis charge les autres pour les pages où l'on ira. Au
-       bout de quatre secondes, il paraît de toute façon. La
+       lvPolices), puis charge les autres pour les pages où l'on ira. Il
+       paraît de toute façon trois secondes et demie après la demande, ou
+       quatre secondes après sa construction ; ses polices y sont en
+       « block » (pages/etude.js), si bien qu'un texte encore sans sa police
+       reste invisible au lieu de changer sous les yeux. La
        transparence laisse la mise en page et ses mesures intactes. */
     +'<style id="lv-pol">body{opacity:0!important}</style></he'+'ad><body>'
     +'<div id="lv-mesure">'+code+'</div>'
@@ -305,7 +308,7 @@ function pageCadre(code,liens){
     +'function montre(){if(fait)return;fait=true;var s=D.getElementById("lv-pol");if(s)s.parentNode.removeChild(s);'
     +'try{parent.postMessage({lvPolices:1},"*");}catch(e){}setTimeout(reste,50);}'
     +'function rf(f){requestAnimationFrame(function(){requestAnimationFrame(f);});}'
-    +'function verifie(){if(fait)return;setTimeout(montre,1500);rf(function(){try{void D.body.offsetHeight;}catch(e){}'
+    +'function verifie(){if(fait)return;setTimeout(montre,3500);rf(function(){try{void D.body.offsetHeight;}catch(e){}'
     +'if(!D.fonts||!D.fonts.ready){montre();return;}D.fonts.ready.then(function(){rf(montre);},montre);});}'
     /* la page demande à paraître une fois l'état et la place rendus
        (lvPret) ; un contenu sans moteur paraît dès qu'il est construit */

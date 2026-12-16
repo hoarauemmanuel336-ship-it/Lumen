@@ -250,12 +250,9 @@
      Le moteur des cours donne à chaque leçon une couleur (du violet au
      rouge) et en tire ses dégradés. Dans Étude, tout passe à la crème, la
      couleur d'accent du site, comme le parcours (Emmanuel : « il faut aussi
-     supprimer les couleurs des cours »). Les grands et moyens textes à
-     l'accent (titre de la leçon, mots clés), l'étiquette « Pour commencer » et la barre d'avancement de la
-     lecture prennent une crème un peu plus soutenue, #e6d0a0 : sur une
-     grande surface, la crème pâle paraît presque blanche (Emmanuel : « la
-     perception de la couleur dépend de la taille des choses ») ; les petits
-     textes gardent la crème du site. Les fichiers de cours restent tels
+     supprimer les couleurs des cours »). Le titre de la leçon, les mots
+     clés, l'étiquette « Pour commencer » et la barre d'avancement la portent
+     aussi, sans quoi le moteur leur donnerait du blanc. Les fichiers de cours restent tels
      quels : seule la couleur affichée change. */
   /* ── LES DIAGRAMMES EN NOIR ET CRÈME ──
      Les couleurs vives d'un diagramme passent à la crème au moment où Étude
@@ -268,7 +265,7 @@
      (COULEURS_DIAG) : « garder » la laisse, « blanc » la change en blanc
      atténué, pour qu'une opposition de deux choses reste lisible face à la
      crème. Le gris, le blanc et le noir ne bougent pas. */
-  const CREME_RGB=[239,230,207],BLANC_RGB=[200,200,200];
+  const CREME_RGB=[230,208,160],BLANC_RGB=[200,200,200];
   const vive=(r,g,b)=>{const M=Math.max(r,g,b)/255,m=Math.min(r,g,b)/255,l=(M+m)/2,d=M-m;if(!d)return false;const sat=d/(1-Math.abs(2*l-1));return sat>.25&&l>.15&&l<.92;};
   const hexDe=(r,g,b)=>'#'+[r,g,b].map(x=>x.toString(16).padStart(2,'0')).join('');
   function recolore(doc,fichier){
@@ -281,7 +278,7 @@
       if(!vive(r,g,b)||garde.has(cle))return x;return hexDe(...vers(cle));});
     const rgb=t=>t.replace(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/g,(x,r,g,b)=>{const cle='rgb('+(+r)+','+(+g)+','+(+b)+')';
       if(!vive(+r,+g,+b)||garde.has(cle))return x;const c=vers(cle);return x.replace(/\(\s*\d+\s*,\s*\d+\s*,\s*\d+/,'('+c.join(','));});
-    doc=doc.replace(/var PAL=\[[^\]]*\]/,"var PAL=['#efe6cf']");
+    doc=doc.replace(/var PAL=\[[^\]]*\]/,"var PAL=['#e6d0a0']");
     const a=doc.indexOf('<template id="contenu">'),b=a<0?-1:doc.indexOf('</template>',a);
     if(a<0||b<0)return doc;
     return doc.slice(0,a)+rgb(hex(doc.slice(a,b)))+doc.slice(b);
@@ -290,13 +287,16 @@
      son étiquette et son texte, sur une bande au fond à peine teinté, sans
      trait à gauche, comme une note de la Bible ; la question prend la
      police des titres du cours (piste A, choix d'Emmanuel). Voir CREME_COURS.
-     Deux traits de moins dans un cours (Emmanuel) : le petit carré devant
+     La leçon où l'on est, dans le sommaire, se reconnaît à son fond éclairé,
+     sans trait à gauche (Emmanuel : pas de trait de sélection). Trois traits
+     de moins dans un cours (Emmanuel) : le trait sous le
+     sous-titre de l'ouverture, avec sa marge ; le petit carré devant
      « Bilan », dans le sommaire, et le filet droit sous celui du titre de la
      leçon, en haut des objectifs et prérequis, avec la marge qu'il
      ménageait : le titre garde son seul trait qui s'éteint vers la droite,
      et les objectifs suivent à la distance ordinaire */
-  const RETOUCHES_COURS='<style>#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
-  const CREME_COURS='<style>*,*::before,*::after{--a:#efe6cf!important;--r:239 230 207!important;--c:#efe6cf!important;--arc:linear-gradient(90deg,#efe6cf,#efe6cf)!important;--arcx:linear-gradient(90deg,transparent,#efe6cf,transparent)!important}.bh-prog i{background:#e6d0a0!important;box-shadow:0 0 8px rgba(230,208,160,.7)!important}.ph-t,.terme{color:#e6d0a0!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#e6d0a0!important;box-shadow:inset 0 0 0 1px #e6d0a0!important}</style>';
+  const RETOUCHES_COURS='<style>.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
+  const CREME_COURS='<style>*,*::before,*::after{--a:#e6d0a0!important;--r:230 208 160!important;--c:#e6d0a0!important;--arc:linear-gradient(90deg,#e6d0a0,#e6d0a0)!important;--arcx:linear-gradient(90deg,transparent,#e6d0a0,transparent)!important}.bh-prog i{background:#e6d0a0!important;box-shadow:0 0 8px rgba(230,208,160,.7)!important}.ph-t,.terme{color:#e6d0a0!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#e6d0a0!important;box-shadow:inset 0 0 0 1px #e6d0a0!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
      blocs, et on déplie celui qu'on veut (Emmanuel : « c'est mieux pour la
@@ -384,7 +384,7 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
 +'#w .lv-be{flex:none;font:700 11px/1 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px;border:1px solid currentColor}'
 +'#w .lv-ong{display:flex;gap:28px;margin:28px 0 0;border-bottom:1px solid rgba(255,255,255,.14)}'
 +'#w .lv-ong a{padding:10px 2px;font:600 15px/1.2 Inter,"Helvetica Neue",Arial,sans-serif;letter-spacing:.02em;color:rgba(255,255,255,.5);text-decoration:none;cursor:pointer;box-shadow:inset 0 -1px 0 transparent;transition:color .25s}'
-+'#w .lv-ong a.on{color:#fff;box-shadow:inset 0 -1px 0 #efe6cf;cursor:default}'
++'#w .lv-ong a.on{color:#fff;box-shadow:inset 0 -1px 0 #e6d0a0;cursor:default}'
 +'#w .lv-ong a:not(.on):hover{color:#fff}'
 +'#w .lv-ong+.lv-rep{margin-top:24px}'
 +'#w .lv-be.ok{color:var(--a)}#w .lv-be.part{color:rgba(255,255,255,.7)}#w .lv-be.avenir{color:rgba(255,255,255,.35)}#w .lv-be:empty{display:none}'
@@ -404,7 +404,7 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
    hauteur de son titre (lv-seul). */
 css+='@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:block;src:url(__LV_ORIGINE__/polices-cours/site-eb-garamond-latin-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:block;src:url(__LV_ORIGINE__/polices-cours/site-eb-garamond-latin-ext-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400 700;font-display:block;src:url(__LV_ORIGINE__/polices-cours/site-cormorant-garamond-latin-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400 700;font-display:block;src:url(__LV_ORIGINE__/polices-cours/site-cormorant-garamond-latin-ext-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}'
 +'#w{--fc:"Cormorant Garamond",Georgia,serif;--fe:"EB Garamond",Georgia,serif}'
-+'#w .bh,#w .th,#w .lv-dv,#w .lv-vv .bh,#w .lv-vv .th{--a:#efe6cf!important;--r:239 230 207!important}'
++'#w .bh,#w .th,#w .lv-dv,#w .lv-vv .bh,#w .lv-vv .th{--a:#e6d0a0!important;--r:230 208 160!important}'
 +'#w .bnr-t{font-family:var(--fc);font-weight:500;text-transform:none;letter-spacing:.01em;text-indent:0;font-size:40px}'
 +'#w .bnr-s{font-family:var(--fe);letter-spacing:.16em;font-size:12px}'
 +'#w .lv-ong a{font-family:var(--fe);font-size:17px;font-weight:500;letter-spacing:.01em}'
@@ -516,7 +516,7 @@ var cssV='html.lv-vues #w>.bh,html.lv-vues #w>.th,html.lv-vues #w>.xw,html.lv-vu
 +'#w .lv-vv .th-h{cursor:default}';
 var stV=document.createElement('style');stV.textContent=cssV;(document.head||document.documentElement).appendChild(stV);
 function escV(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function teinteV(c){var h=String(c||'#efe6cf').replace('#',''),n=parseInt(h,16);return '--a:'+c+';--r:'+((n>>16)&255)+' '+((n>>8)&255)+' '+(n&255);}
+function teinteV(c){var h=String(c||'#e6d0a0').replace('#',''),n=parseInt(h,16);return '--a:'+c+';--r:'+((n>>16)&255)+' '+((n>>8)&255)+' '+(n&255);}
 function faitesV(t){return t.p.filter(function(p){return p.dg||p.v;}).length;}
 /* l'étiquette d'un bloc des vues : « Disponible » quand chaque paire a son
    diagramme et sa vidéo ; « Vidéos à venir » quand tous les diagrammes sont
@@ -1131,7 +1131,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
          contenu (message lvRecharge) */
       const raison=String(e&&e.name==='AbortError'?'délai dépassé':(e&&e.message)||'réseau').replace(/[<>&"]/g,'');
       code='<div style="font-family:Georgia,serif;color:#fff;padding:48px 24px;text-align:center"><p style="opacity:.8;margin:0 0 20px">Ce contenu n’a pas pu être ouvert. Vérifiez la connexion, puis réessayez.</p>'
-        +'<button type="button" onclick="parent.postMessage({lvRecharge:1},\'*\')" style="font:500 16px/1 \'EB Garamond\',Georgia,serif;background:#efe6cf;color:#000;border:0;border-radius:999px;padding:10px 22px;cursor:pointer">Réessayer</button>'
+        +'<button type="button" onclick="parent.postMessage({lvRecharge:1},\'*\')" style="font:500 16px/1 \'EB Garamond\',Georgia,serif;background:#e6d0a0;color:#000;border:0;border-radius:999px;padding:10px 22px;cursor:pointer">Réessayer</button>'
         +'<p style="opacity:.35;font-size:12px;margin:18px 0 0">('+raison+')</p></div>';
     }
     if(OUVERT!==o)return;
@@ -1251,6 +1251,15 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     let doc=pageCadre((o.lettre?MORCEAU(o.fichier,o.lettre):'')+(o.leger?LEGER(o.lettre,o.leger):'')+poseProgression(code,litJson('prog',o.id)),liensDe(o));
     o.zoom=zoomPour(o.genre);
     o.tt=texteTel(o.genre);
+    /* ── PAS DE POLICE DE SECOURS À L'ÉCRAN ──
+       Les cours, diagrammes et le parcours déclarent leurs polices en
+       « swap » : tant qu'elles arrivent, le texte s'affiche dans une police
+       de secours, puis change sous les yeux, la première fois surtout
+       (Emmanuel : « on voit les polices se mettre à jour »). Dans Étude,
+       elles passent en « block » : le texte attend, invisible, sa vraie
+       police, et le cadre ne paraît qu'une fois ses polices prêtes
+       (commun/cadre.js). Les fichiers restent tels quels. */
+    doc=doc.replace(/font-display:\s*swap/g,'font-display:block');
     if(o.genre==='parcours'){
       doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS.replace('__LV_VUES__',()=>donneesVues()).replace('__LV_DIVS__',()=>donneesDivisions()).split('__LV_ORIGINE__').join(location.origin));
       { const k=doc.lastIndexOf('</body>'),t=texteTel('parcours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
