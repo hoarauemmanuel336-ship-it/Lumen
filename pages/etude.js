@@ -250,7 +250,12 @@
      Le moteur des cours donne à chaque leçon une couleur (du violet au
      rouge) et en tire ses dégradés. Dans Étude, tout passe à la crème, la
      couleur d'accent du site, comme le parcours (Emmanuel : « il faut aussi
-     supprimer les couleurs des cours »). Les fichiers de cours restent tels
+     supprimer les couleurs des cours »). Les grands et moyens textes à
+     l'accent (titre de la leçon, mots clés), l'étiquette « Pour commencer » et la barre d'avancement de la
+     lecture prennent une crème un peu plus soutenue, #e6d0a0 : sur une
+     grande surface, la crème pâle paraît presque blanche (Emmanuel : « la
+     perception de la couleur dépend de la taille des choses ») ; les petits
+     textes gardent la crème du site. Les fichiers de cours restent tels
      quels : seule la couleur affichée change. */
   /* ── LES DIAGRAMMES EN NOIR ET CRÈME ──
      Les couleurs vives d'un diagramme passent à la crème au moment où Étude
@@ -281,13 +286,17 @@
     if(a<0||b<0)return doc;
     return doc.slice(0,a)+rgb(hex(doc.slice(a,b)))+doc.slice(b);
   }
-  /* deux traits de moins dans un cours (Emmanuel) : le petit carré devant
+  /* La question de départ d'une leçon (« Pour commencer ») se pose, avec
+     son étiquette et son texte, sur une bande au fond à peine teinté, sans
+     trait à gauche, comme une note de la Bible ; la question prend la
+     police des titres du cours (piste A, choix d'Emmanuel). Voir CREME_COURS.
+     Deux traits de moins dans un cours (Emmanuel) : le petit carré devant
      « Bilan », dans le sommaire, et le filet droit sous celui du titre de la
      leçon, en haut des objectifs et prérequis, avec la marge qu'il
      ménageait : le titre garde son seul trait qui s'éteint vers la droite,
      et les objectifs suivent à la distance ordinaire */
   const RETOUCHES_COURS='<style>#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
-  const CREME_COURS='<style>*,*::before,*::after{--a:#efe6cf!important;--r:239 230 207!important;--c:#efe6cf!important;--arc:linear-gradient(90deg,#efe6cf,#efe6cf)!important;--arcx:linear-gradient(90deg,transparent,#efe6cf,transparent)!important}.bh-prog i{background:#efe6cf!important}</style>';
+  const CREME_COURS='<style>*,*::before,*::after{--a:#efe6cf!important;--r:239 230 207!important;--c:#efe6cf!important;--arc:linear-gradient(90deg,#efe6cf,#efe6cf)!important;--arcx:linear-gradient(90deg,transparent,#efe6cf,transparent)!important}.bh-prog i{background:#e6d0a0!important;box-shadow:0 0 8px rgba(230,208,160,.7)!important}.ph-t,.terme{color:#e6d0a0!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#e6d0a0!important;box-shadow:inset 0 0 0 1px #e6d0a0!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
      blocs, et on déplie celui qu'on veut (Emmanuel : « c'est mieux pour la
@@ -419,7 +428,7 @@ css+='@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800
 +'#w .lv-dv{position:relative;display:block;height:0;margin:28px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.1)}'
 +'#w .lv-dv.lv-d1{margin-top:30px}'
 +'#w .lv-dv-l{display:none}'
-+'#w .lv-dv-n{position:absolute;left:12px;top:22px;background:none;padding:0;font:400 46px/1 var(--fc);letter-spacing:0;color:var(--a)}'
++'#w .lv-dv-n{position:absolute;left:12px;top:22px;background:none;padding:0;font:400 46px/1 var(--fc);letter-spacing:0;color:#e6d0a0}'
 +'#w .lv-dv-t{position:absolute;left:12px;top:78px;width:160px!important;font:500 12px/1.45 var(--fe);letter-spacing:.18em;color:#fff}'
 +'#w .lv-dv+.bh.lv-b,#w .lv-dv+.bh.lv-b.lv-premier{margin-top:0;padding-top:24px}'
 +'#w .bh.lv-b,#w .lv-dans{margin-left:200px}'
@@ -1274,6 +1283,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
          cadres ne mets pas aligné à droite et à gauche ») ; un élément
          centré par sa figure le reste. */
       doc=recolore(doc,o.fichier);
+      /* le plan d'un diagramme se lit comme le parcours (Emmanuel : « inspire-toi
+         de la page du parcours ») : les titres des sections en blanc, leur
+         numéro et son cadre à l'accent crème */
+      { const k2=doc.lastIndexOf('</body>'),t2='<style>.sec.col .sct{color:#fff!important}</style>'; doc=k2<0?doc+t2:doc.slice(0,k2)+t2+doc.slice(k2); }
       doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'':':root{--dz:'+(poseRang({},'cours',rangSite()).taille*TEXTE_DIAGRAMME_TEL*surplusTel()).toFixed(3)+'!important}')+'.xpl{font-size:calc(20.5px * var(--z))!important}'+'.xpl p,.xpl li,.crd-d{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
