@@ -37,6 +37,8 @@ html body .modes .mode.on::after{content:none}
    un petit bouton crème à sa droite. */
 html body .block-head{margin-bottom:16px;padding:0 4px;border-bottom:0}
 html body #app .lbl{font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
+/* « Catégories & mémoire » en blanc, non en crème (choix d'Emmanuel) */
+html body #app #lbl-cats{color:#fff}
 
 /* les petits boutons de la page : « Tout désélectionner », les actions
    d'une catégorie, celles de la corbeille. Pleins, crème, à la taille
