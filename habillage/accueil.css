@@ -132,7 +132,8 @@ html body .lit-av-n{color:var(--h-t1)}
 
 /* ── la méditation du jour ──
    Le titre en Cormorant ; le lecteur : un rond crème qui lance et arrête
-   la voix, une piste fine avec ses minutes, puis deux icônes encadrées,
+   la voix, une piste fine avec ses minutes (la part écoulée et le curseur
+   dans la même crème claire que le rond), puis deux icônes encadrées,
    télécharger et les méditations précédentes ; le texte en Literata dans une
    fenêtre de lecture qui suit la voix (pages/accueil.js) : elle défile
    seule pendant l'écoute et jamais à la main, ses bords s'effacent en fondu, les mots dits
@@ -150,11 +151,11 @@ html body .med-ic{flex:none;display:inline-flex;align-items:center;justify-conte
 html body .med-ic:is(:hover,:focus-visible){border-color:var(--h-or);color:var(--h-or);outline:none}
 html body .med-ic[hidden]{display:none}
 html body .med-barre{width:100%;min-width:0;height:22px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;--med-p:0%}
-html body .med-barre::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,var(--h-or) var(--med-p),var(--h-l2) var(--med-p))}
+html body .med-barre::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,var(--h-or-plein) var(--med-p),var(--h-l2) var(--med-p))}
 html body .med-barre::-moz-range-track{height:3px;background:var(--h-l2)}
-html body .med-barre::-moz-range-progress{height:3px;background:var(--h-or)}
-html body .med-barre::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:-5px;border:0;border-radius:50%;background:var(--h-or)}
-html body .med-barre::-moz-range-thumb{width:13px;height:13px;border:0;border-radius:50%;background:var(--h-or)}
+html body .med-barre::-moz-range-progress{height:3px;background:var(--h-or-plein)}
+html body .med-barre::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:-5px;border:0;border-radius:50%;background:var(--h-or-plein)}
+html body .med-barre::-moz-range-thumb{width:13px;height:13px;border:0;border-radius:50%;background:var(--h-or-plein)}
 html body .med-barre:focus-visible{outline:none}
 html body .med-barre:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px var(--h-voile-fort)}
 html body .med-texte{position:relative;height:15.5em;overflow:hidden;scrollbar-width:none;box-sizing:border-box;
