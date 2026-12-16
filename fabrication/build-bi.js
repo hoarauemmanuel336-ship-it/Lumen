@@ -207,10 +207,12 @@ const NAV_BAS = [
   ['/memoriser.html', 'Mémoriser', SVGB('<rect x="4.5" y="7.5" width="11.5" height="13" rx=".5"/><path d="M8 4.5h11.5v13"/>')],
   ['/etude.html', 'Étude', SVGB('<circle cx="5" cy="18.8" r="2.1"/><path d="M7.1 18.8h7.4a3.2 3.2 0 0 0 0-6.4h-5a3.2 3.2 0 0 1 0-6.4h6"/><path d="M16.5 3.2v5.6M16.5 3.2h4.3l-1.2 1.4 1.2 1.4h-4.3"/>')]
 ];
-const VERSET_PIED = '« Le peuple qui marchait dans les ténèbres a vu une grande lumière ; sur ceux qui habitaient au pays de l\u2019ombre de la mort, une lumière a resplendi » <span class="ref-pied">Isaïe 9:1</span>';
+/* le verset en version courte, sur toutes les pages (choix d'Emmanuel) */
+const VERSET_PIED = '« Le peuple qui marchait dans les ténèbres a vu une grande lumière » <span class="ref-pied">Isaïe 9:1</span>';
 
-/* Une seule barre, un seul pied, sans argument, donc sans dérive possible :
-   mêmes balises, mêmes identifiants, mêmes libellés sur toutes les pages.
+/* Une seule barre, un seul pied, donc sans dérive possible : mêmes
+   balises, mêmes identifiants, mêmes libellés sur toutes les pages (le
+   pied de l'accueil reçoit en plus la mention de la version bêta).
    Chaque page branche ses propres ouvertures sur les identifiants gelés
    « rech-ouvrir » et « auth-ouvrir ». */
 function barreCanon() {
@@ -219,6 +221,7 @@ function barreCanon() {
     <a href="/" class="logo">Lumen</a>
     <nav class="menu" id="menu">
       ${NAV_LIENS.map(l => `<a href="${l[0]}">${l[1]}</a>`).join('\n      ')}
+      <span class="menu-sep" aria-hidden="true"></span>
       <span class="rech-loupe" id="rech-ouvrir" role="button" tabindex="0" aria-label="Rechercher" title="Rechercher">${SVG_LOUPE}<span class="ll-mob">Rechercher</span></span>
       <span class="rech-loupe ia-icone" id="ia-ouvrir" role="button" tabindex="0" aria-label="Parler avec l’IA" title="IA">${SVG_IA}<span class="ll-mob">IA</span></span>
       <span class="rech-loupe auth-icone" id="auth-ouvrir" role="button" tabindex="0" aria-label="Compte" title="Mon compte">${SVG_COMPTE}<span class="ll-mob">Compte</span></span>
@@ -229,11 +232,12 @@ function barreCanon() {
   ${NAV_BAS.map(l => `<a href="${l[0]}"${l[0] === '/bible.html' ? ' id="nav-bas-bible"' : ''}>${l[2]}<span>${l[1]}</span></a>`).join('\n  ')}
 </nav>`;
 }
-function piedCanon() {
+function piedCanon(plus = '') {
   /* le pied ne porte que le verset (choix d'Emmanuel) : ni « Lumen »,
-     ni « © année Lumen » */
+     ni « © année Lumen » ; l'accueil seul y ajoute la mention de la
+     version bêta (Emmanuel : « que sur l'accueil ») */
   return `<footer>
-  <div class="verset-pied">${VERSET_PIED}</div>
+  <div class="verset-pied">${VERSET_PIED}</div>${plus}
 </footer>`;
 }
 
@@ -447,8 +451,8 @@ function header(lang) {
 </div>`;
 }
 
-function footer() {
-  return piedCanon();
+function footer(plus) {
+  return piedCanon(plus);
 }
 
 const AUTH_JS = `(function(){
@@ -798,7 +802,7 @@ const RECH_JS = `(function(){
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&overlay.classList.contains('ouvert'))ferme();});
 })();`;
 
-function page({ lang, title, description, base, main, hab = 'accueil', familles = 'index.html', chemin = '' }) {
+function page({ lang, title, description, base, main, hab = 'accueil', familles = 'index.html', chemin = '', pied = '' }) {
   const u = UI[lang];
   /* moteurs de recherche : voir REF, en tête de fichier ; l'adresse
      canonique dit aux moteurs laquelle retenir quand une page répond à
@@ -833,7 +837,7 @@ ${header(lang)}
 <main id="app">
 ${main}
 </main>
-${footer()}
+${footer(pied)}
 <script>
 window.LUMEN={base:${JSON.stringify(base)},lang:${JSON.stringify(lang)},empty:${JSON.stringify(u.search_empty)}};
 </script>
@@ -847,22 +851,22 @@ window.LUMEN={base:${JSON.stringify(base)},lang:${JSON.stringify(lang)},empty:${
 
 /* ---- vues ---- */
 function mainAccueil() {
-  /* Accueil : la croix, la mention de la version bêta (le texte choisi par
+  /* Accueil : « tout ce qui rythme la vie de l'Église » (choix
+     d'Emmanuel), selon le calendrier de France, et la méditation du jour.
+     Le contenu est écrit par pages/accueil.js, d'après /liturgie/ et
+     /api/liturgie. La mention de la version bêta (le texte choisi par
      Emmanuel) et son lien vers « Nouveautés et projets »
-     (racine/nouveautes.html), puis « tout ce qui rythme la vie de l'Église »
-     (choix d'Emmanuel), selon le calendrier de France. Le contenu est
-     écrit par pages/accueil.js, d'après /liturgie/ et /api/liturgie. */
+     (racine/nouveautes.html) se tiennent dans le pied, sous le verset :
+     voir BETA_PIED. */
   const js = fs.readFileSync(PAGES + 'accueil.js', 'utf8');
   return `<div class="vue">
     <h1 class="titre-cache">Lumen Veritatis</h1>
-    <section class="hero hero-lit">
-      <div class="croix" aria-hidden="true"></div>
-      <p class="beta"><b>Version bêta</b>\u00a0: le site est encore en cours de finition. <a href="/nouveautes.html">Nouveautés et projets\u00a0→</a></p>
-    </section>
     <div class="lit" id="lit" aria-live="polite"></div>
   </div>
   <script>${js}</script>`;
 }
+
+const BETA_PIED = '\n  <p class="beta"><b>Version bêta</b> · <a href="/nouveautes.html">Nouveautés</a></p>';
 
 function main404() {
   return `<style>
@@ -912,7 +916,7 @@ function genPaire(spec) {
   const base = '../'.repeat(dir.split('/').filter(Boolean).length);
   ecrire(spec.frFile, page({
     lang, title: spec.title(lang), description: spec.desc(lang), chemin: spec.frPath,
-    base, main: spec.main()
+    base, main: spec.main(), pied: spec.pied || ''
   }));
 }
 
@@ -920,7 +924,7 @@ function genPaire(spec) {
 genPaire({
   frPath: '/', frFile: 'index.html',
   title: l => UI[l].t_home, desc: l => UI[l].site_desc_home,
-  main: () => mainAccueil()
+  main: () => mainAccueil(), pied: BETA_PIED
 });
 
 // 404, à la racine
@@ -1942,7 +1946,8 @@ function poseVersSeraphin(livre) {
 }
 
 /* Garde-fou : la barre et le pied sont identiques sur toutes les pages. La
-   fabrication échoue si l'un d'eux dérive. */
+   fabrication échoue si l'un d'eux dérive. La mention de la version bêta,
+   que l'accueil seul ajoute au pied, est retirée avant la comparaison. */
 {
   const surfaces = ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html'];
   const ref = { h: null, f: null };
@@ -1953,7 +1958,7 @@ function poseVersSeraphin(livre) {
     vues++;
     const t = fs.readFileSync(p, 'utf8');
     const h = (t.match(/<header>[\s\S]*?<\/header>/) || [''])[0];
-    const pied = (t.match(/<footer[^>]*>[\s\S]*?<\/footer>/) || [''])[0];
+    const pied = (t.match(/<footer[^>]*>[\s\S]*?<\/footer>/) || [''])[0].replace(BETA_PIED, '');
     if (ref.h === null) { ref.h = h; ref.f = pied; ref.nom = f; continue; }
     if (h !== ref.h) throw new Error('Barre du haut différente entre ' + ref.nom + ' et ' + f);
     if (pied !== ref.f) throw new Error('Barre du bas différente entre ' + ref.nom + ' et ' + f);
