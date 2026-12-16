@@ -281,6 +281,12 @@
     if(a<0||b<0)return doc;
     return doc.slice(0,a)+rgb(hex(doc.slice(a,b)))+doc.slice(b);
   }
+  /* deux traits de moins dans un cours (Emmanuel) : le petit carré devant
+     « Bilan », dans le sommaire, et le filet droit sous celui du titre de la
+     leçon, en haut des objectifs et prérequis, avec la marge qu'il
+     ménageait : le titre garde son seul trait qui s'éteint vers la droite,
+     et les objectifs suivent à la distance ordinaire */
+  const RETOUCHES_COURS='<style>#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
   const CREME_COURS='<style>*,*::before,*::after{--a:#efe6cf!important;--r:239 230 207!important;--c:#efe6cf!important;--arc:linear-gradient(90deg,#efe6cf,#efe6cf)!important;--arcx:linear-gradient(90deg,transparent,#efe6cf,transparent)!important}.bh-prog i{background:#efe6cf!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
@@ -1254,7 +1260,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       doc=doc.replace('<head>',()=>'<head>'+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}#som,#voile{position:fixed!important;top:0!important;bottom:0!important;height:auto!important}</style>':'')+REPLI_LECONS);
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
-      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+doc.slice(k);
+      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+doc.slice(k);
     }else if(o.genre==='diagramme'){
       /* le texte de lecture d'un diagramme (ses explications) a la taille
          de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
