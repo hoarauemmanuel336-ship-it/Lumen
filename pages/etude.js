@@ -304,6 +304,30 @@
      ménageait : le titre garde son seul trait qui s'éteint vers la droite,
      et les objectifs suivent à la distance ordinaire */
   const RETOUCHES_COURS='<style>.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
+  /* ── LA BARRE DU HAUT D'UN COURS SE RANGE ──
+     Comme la barre du site, la barre du haut d'un cours porte, juste après
+     le nom du cours, un chevron qui la range en un mince bandeau, le
+     chevron seul au centre, et la ressort (Emmanuel : « fais comme la barre
+     du haut du site »). Le cadre n'a pas de stockage à lui : la page garde
+     le choix sur l'appareil (lv_barre_cours) et le pose sur le document
+     du cadre à sa construction (BARRE_RANGEE) ; un changement est aussitôt
+     transmis aux autres cadres ouverts. */
+  const BARRE_COURS='<style>#barre .lv-pg{flex:none;display:flex;align-items:center;justify-content:center;width:36px;height:36px;margin:0 0 0 -8px;padding:0;border:0;background:none;color:rgba(255,255,255,.6);cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .3s}'
+    +'#barre .lv-pg:hover,#barre .lv-pg:focus-visible{color:#e6d0a0;outline:none}#barre .lv-pg svg{display:block;width:22px;height:8px;transition:transform .3s}'
+    +'html[data-lv-rangee] #barre .bh{display:block;height:auto;padding:0}html[data-lv-rangee] #barre .bh>*:not(.lv-pg){display:none!important}'
+    +'html[data-lv-rangee] #barre .lv-pg{width:100%;height:auto;margin:0;padding:7px 0 8px;color:rgba(231,224,207,.42)}html[data-lv-rangee] #barre .lv-pg:hover,html[data-lv-rangee] #barre .lv-pg:focus-visible{color:#e6d0a0}'
+    +'html[data-lv-rangee] #barre .lv-pg svg{width:30px;height:9px;transform:rotate(180deg)}</style>'
+    +'<scr'+'ipt>(function(){var D=document,H=D.documentElement;'
+    +'function dit(){var p=D.querySelector("#barre .lv-pg");if(!p)return;var r=H.hasAttribute("data-lv-rangee");p.setAttribute("aria-expanded",r?"false":"true");var m=r?"Afficher la barre":"Ranger la barre";p.setAttribute("aria-label",m);p.title=m;}'
+    +'function regle(r){if(r)H.setAttribute("data-lv-rangee","");else H.removeAttribute("data-lv-rangee");dit();try{window.dispatchEvent(new Event("resize"));}catch(e){}}'
+    +'function pose(){var b=D.querySelector("#barre .bh");if(!b)return false;if(b.querySelector(".lv-pg"))return true;var p=D.createElement("button");p.type="button";p.className="lv-pg";'
+    +'p.innerHTML=\'<svg viewBox="0 0 30 9" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 6.2 15 2.4l8 3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>\';'
+    +'var c=b.querySelector(".bh-cours");if(c)c.insertAdjacentElement("afterend",p);else b.insertBefore(p,b.firstChild);'
+    +'p.addEventListener("click",function(e){e.stopPropagation();var r=!H.hasAttribute("data-lv-rangee");regle(r);try{parent.postMessage({lvBarreCours:r?1:0},"*");}catch(e2){}});dit();return true;}'
+    +'window.addEventListener("message",function(e){if(e.source===parent&&e.data&&"lvBarre" in e.data)regle(!!e.data.lvBarre);});'
+    +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(H,{childList:true,subtree:true});}'
+    +'})();</scr'+'ipt>';
+  const BARRE_RANGEE=()=>{try{return localStorage.getItem('lv_barre_cours')==='1';}catch(_){return false;}};
   const CREME_COURS='<style>*,*::before,*::after{--a:#d3ae6a!important;--r:211 174 106!important;--c:#d3ae6a!important;--arc:linear-gradient(90deg,#d3ae6a,#d3ae6a)!important;--arcx:linear-gradient(90deg,transparent,#d3ae6a,transparent)!important}.ph-t,.terme{color:#d3ae6a!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#d3ae6a!important;box-shadow:inset 0 0 0 1px #d3ae6a!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
@@ -1321,10 +1345,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
          panneau fixe s'y dessine bien sur ordinateur : sommaire et voile y
          restent fixés au bord de l'écran. Le téléphone, sans zoom, garde
          la pose du moteur. */
-      doc=doc.replace('<head>',()=>'<head>'+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}#som,#voile{position:fixed!important;top:0!important;bottom:0!important;height:auto!important}</style>':'')+REPLI_LECONS);
+      doc=doc.replace('<head>',()=>'<head>'+(BARRE_RANGEE()?'<scr'+'ipt>document.documentElement.setAttribute("data-lv-rangee","")</scr'+'ipt>':'')+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}#som,#voile{position:fixed!important;top:0!important;bottom:0!important;height:auto!important}</style>':'')+REPLI_LECONS);
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
-      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+doc.slice(k);
+      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+doc.slice(k);
     }else if(o.genre==='diagramme'){
       /* le texte de lecture d'un diagramme (ses explications) a la taille
          de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
@@ -1458,6 +1482,15 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   window.addEventListener('message',ev=>{
     let o=OUVERT; const d=ev.data;
     if(!d||typeof d!=='object')return;
+    /* la barre d'un cours rangée ou ressortie : gardée sur l'appareil et
+       transmise aux autres cadres (voir BARRE_COURS) */
+    if('lvBarreCours' in d){
+      const cadres=[...document.querySelectorAll('iframe')];
+      if(!cadres.some(c=>c.contentWindow===ev.source))return;
+      try{localStorage.setItem('lv_barre_cours',d.lvBarreCours?'1':'0');}catch(_){}
+      cadres.forEach(c=>{ if(c.contentWindow!==ev.source){try{c.contentWindow.postMessage({lvBarre:d.lvBarreCours?1:0},'*');}catch(_){}} });
+      return;
+    }
     /* un cours entier se construit derrière la leçon d'arrivée : la leçon
        affichée garde la main, le cadre caché ne dit que qu'il est prêt */
     if(o&&o.doux&&o.doux.f&&ev.source===o.doux.f.contentWindow){
