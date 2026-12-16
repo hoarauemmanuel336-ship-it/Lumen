@@ -895,6 +895,33 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if(!connues.size)return code;
     return code.replace(re,(t,q,b)=>connues.has(b)?'url('+location.origin+'/polices-cours/'+connues.get(b)+'.woff2)':t);
   }
+  /* ── LES POLICES DU CADRE VIENNENT DE LA PAGE ──
+     Le cadre isolé d'un contenu n'a pas d'origine à lui : le navigateur ne
+     lui prête pas ce qu'il garde déjà, et lui ferait retélécharger ses
+     polices à chaque ouverture. Sur une connexion lente, le délai de la
+     police dépassé, le texte paraîtrait dans une police de secours puis
+     changerait sous les yeux (Emmanuel : « on voit les polices se mettre à
+     jour »). La page, elle, les a en mémoire (un an, et hors ligne) : elle
+     les lit une fois et les écrit dans le document du cadre, qui les a
+     ainsi dès sa naissance. Quatre secondes au plus, sans quoi le cadre
+     garde leur adresse. */
+  const POLICES_LUES=new Map();
+  function policeLue(u){
+    if(!POLICES_LUES.has(u))POLICES_LUES.set(u,fetch(u).then(r=>{if(!r.ok)throw new Error(r.status);return r.arrayBuffer();}).then(b=>{
+      const x=new Uint8Array(b);let t='';for(let i=0;i<x.length;i+=0x8000)t+=String.fromCharCode.apply(null,x.subarray(i,i+0x8000));
+      return 'data:font/woff2;base64,'+btoa(t);
+    }).catch(()=>{POLICES_LUES.delete(u);return null;}));
+    return POLICES_LUES.get(u);
+  }
+  async function policesDedans(doc){
+    const re=/url\((["']?)([^"')]*\/polices-cours\/[0-9A-Za-z_.-]+\.woff2)\1\)/g, vues=new Set(); let m;
+    while((m=re.exec(doc))){try{if(new URL(m[2],location.href).origin===location.origin)vues.add(m[2]);}catch(_){}}
+    if(!vues.size)return doc;
+    const lues=await Promise.race([Promise.all([...vues].map(u=>policeLue(u).then(d=>[u,d]))),new Promise(r=>setTimeout(()=>r(null),4000))]);
+    if(!lues)return doc;
+    const t=new Map(lues.filter(x=>x[1]));
+    return doc.replace(re,(c,q,u)=>t.has(u)?'url('+t.get(u)+')':c);
+  }
   /* fichier : le thème, dont l'empreinte vaut pour ses morceaux ; nom : ce
      qui se télécharge, le thème ou l'un de ses morceaux */
   const cleCours=(fichier,nom)=>location.origin+'/__cours/'+encodeURIComponent(nom||fichier)+'?e='+((typeof EMPREINTES_COURS==='object'&&EMPREINTES_COURS[fichier])||'');
@@ -1316,6 +1343,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
+    doc=await policesDedans(doc);
     f.srcdoc=doc;
     f.style.visibility='hidden';
     /* le cadre se glisse sous le cercle de chargement, qui le couvre jusqu'au bout */
