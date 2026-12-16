@@ -257,8 +257,7 @@
      chiffres des parties du parcours, sur ordinateur, et les diagrammes
      (ci-dessous) prennent la même ; les petits repères gardent la crème
      d'accent. Le titre de la leçon, les mots
-     clés, l'étiquette « Pour commencer » et la barre d'avancement la portent
-     aussi, sans quoi le moteur leur donnerait du blanc. Les fichiers de cours restent tels
+     clés et l'étiquette « Pour commencer » la portent aussi, sans quoi le moteur leur donnerait du blanc. Les fichiers de cours restent tels
      quels : seule la couleur affichée change. */
   /* ── LES DIAGRAMMES EN NOIR ET CRÈME ──
      Les couleurs vives d'un diagramme passent à la crème au moment où Étude
@@ -305,7 +304,7 @@
      ménageait : le titre garde son seul trait qui s'éteint vers la droite,
      et les objectifs suivent à la distance ordinaire */
   const RETOUCHES_COURS='<style>.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
-  const CREME_COURS='<style>*,*::before,*::after{--a:#d3ae6a!important;--r:211 174 106!important;--c:#d3ae6a!important;--arc:linear-gradient(90deg,#d3ae6a,#d3ae6a)!important;--arcx:linear-gradient(90deg,transparent,#d3ae6a,transparent)!important}.bh-prog i{background:#d3ae6a!important;box-shadow:0 0 8px rgba(211,174,106,.7)!important}.ph-t,.terme{color:#d3ae6a!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#d3ae6a!important;box-shadow:inset 0 0 0 1px #d3ae6a!important}</style>';
+  const CREME_COURS='<style>*,*::before,*::after{--a:#d3ae6a!important;--r:211 174 106!important;--c:#d3ae6a!important;--arc:linear-gradient(90deg,#d3ae6a,#d3ae6a)!important;--arcx:linear-gradient(90deg,transparent,#d3ae6a,transparent)!important}.ph-t,.terme{color:#d3ae6a!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#d3ae6a!important;box-shadow:inset 0 0 0 1px #d3ae6a!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
      blocs, et on déplie celui qu'on veut (Emmanuel : « c'est mieux pour la
@@ -659,10 +658,12 @@ if(prepare())veille();else{var o=new MutationObserver(function(){if(prepare()){o
      Les cours ne montrent aucun compte de progression (Emmanuel les a
      retirés) : ni « Progression … acquis » ni le compte de chaque cours et
      de chaque leçon dans le sommaire, ni les barres et les comptes du plan
-     du cours, ni la barre au-dessus de l'autoévaluation. Les affirmations
+     du cours, ni la barre au-dessus de l'autoévaluation, ni la barre de
+     lecture sous la barre du haut (Emmanuel : « retire la barre de
+     progression de lecture des cours »). Les affirmations
      « Je sais… » restent à cocher : elles donnent leur état aux sujets du
      parcours. */
-  const SANS_PROGRESSION='<style>#som .ong-c,#som .se-c,.pgen,.pc-p,.ae-h{display:none!important}'
+  const SANS_PROGRESSION='<style>#som .ong-c,#som .se-c,.pgen,.pc-p,.ae-h,.bh-prog{display:none!important}'
     +'</style>';
   function poseRang(e,genre,r){
     const l=genre==='parcours'?CRANS_PARCOURS:CRANS_COURS;
