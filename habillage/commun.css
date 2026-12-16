@@ -298,7 +298,7 @@ html body footer .verset-pied .ref-pied{
   /* sur téléphone, une seule ligne rendrait le verset trop petit (Emmanuel :
      « trop petit sur téléphone ») : il passe sur deux lignes équilibrées, à
      une taille de lecture, la référence restant d'un seul tenant */
-  html body footer .verset-pied{white-space:normal;text-wrap:balance;max-width:340px;font-size:calc(15px*var(--lvz,1));line-height:1.55}
+  html body footer .verset-pied{white-space:normal;text-wrap:balance;max-width:none;font-size:calc(14px*var(--lvz,1));line-height:1.55}
 }
 
 /* ════════════════════════════════════════════════════════════════════
