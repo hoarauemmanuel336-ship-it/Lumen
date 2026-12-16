@@ -977,8 +977,9 @@ function themesDesCours() {
   return r;
 }
 /* Les grandes parties du parcours (parcours/divisions.json) : chacune
-   rassemble des blocs qui se suivent, porte un titre au-dessus d'eux et
-   donne sa couleur à tous ses blocs, dans les deux onglets d'Étude
+   rassemble des blocs qui se suivent et porte un titre, dans les deux
+   onglets d'Étude ; sa couleur reste dans le fichier du parcours (celui
+   que lisent l'IA et les moteurs), mais Étude l'affiche en crème
    (Emmanuel : « mieux séparer encore en donnant à ces divisions leur
    titre »). Les blocs s'y nomment comme dans le parcours, dans le même
    ordre, chacun une fois : la fabrication s'arrête sinon. */
@@ -1048,6 +1049,7 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const LETTRES_COURS=${JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'))).map(([f, d]) => [f, Object.keys(d.cours || {})])))};
   const THEMES_COURS=${JSON.stringify(themesDesCours()).replace(/</g, '\\u003c')};
   const DIAGRAMMES=${JSON.stringify(diagrammesDuParcours()).replace(/</g, '\\u003c')};
+  const COULEURS_DIAG=${JSON.stringify(fs.existsSync('parcours/couleurs-diagrammes.json') ? JSON.parse(fs.readFileSync('parcours/couleurs-diagrammes.json', 'utf8')).diagrammes || {} : {})};
   const DIVISIONS=${JSON.stringify(divisionsDuParcours().liste).replace(/</g, '\\u003c')};
   const EMPREINTE_PARCOURS='__EMPREINTE_PARCOURS__';
   const POLICES_COURS=${JSON.stringify(fs.existsSync(RACINE + 'polices-cours') ? fs.readdirSync(RACINE + 'polices-cours').map(f => f.replace(/\.woff2$/, '')) : [])};</script>
@@ -1197,6 +1199,11 @@ if (fs.existsSync(RACINE + 'polices')) {
 if (fs.existsSync(RACINE + 'polices-cours')) {
   fs.mkdirSync(`${OUT}/polices-cours`, { recursive: true });
   for (const f of fs.readdirSync(RACINE + 'polices-cours')) fs.copyFileSync(RACINE + `polices-cours/${f}`, `${OUT}/polices-cours/${f}`);
+  /* le parcours d'Étude prend les polices du site (Cormorant Garamond, EB
+     Garamond) : son cadre isolé ne les lit qu'ici, à toute origine, sous le
+     nom « site-… » (pages/etude.js, « LE SOMMAIRE DE LIVRE ») */
+  for (const f of ['cormorant-garamond-latin-normal', 'cormorant-garamond-latin-ext-normal', 'eb-garamond-latin-normal', 'eb-garamond-latin-ext-normal'])
+    fs.copyFileSync(RACINE + `polices/${f}.woff2`, `${OUT}/polices-cours/site-${f}.woff2`);
 }
 if (fs.existsSync(RACINE + 'icones')) {
   fs.mkdirSync(`${OUT}/icones`, { recursive: true });

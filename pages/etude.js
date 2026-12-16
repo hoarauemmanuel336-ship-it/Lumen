@@ -13,6 +13,12 @@
   const PARCOURS='/parcours/la-foi-catholique.html';
   /* la copie qu'affiche Étude, sans le détail des sujets (voir la fabrication) */
   const PARCOURS_AFFICHE='/parcours/la-foi-catholique.etude.html';
+  /* les polices du parcours (Cormorant Garamond, EB Garamond, voir « LE
+     SOMMAIRE DE LIVRE ») se demandent dès l'arrivée sur la page, avant que
+     le cadre ne se construise : il les trouve prêtes et n'affiche jamais une
+     police de secours qui changerait sous les yeux (Emmanuel : « on voit les
+     polices se mettre à jour ») */
+  ['cormorant-garamond-latin-normal','eb-garamond-latin-normal'].forEach(f=>{const l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/polices-cours/site-'+f+'.woff2';document.head.appendChild(l);});
   const acts=document.getElementById('et-acts');
   if(!acts)return;
   /* ── LE CERCLE DE CHARGEMENT ──
@@ -240,6 +246,42 @@
      (le bouton « Enregistrer » des cours reste). */
   const SANS_TAILLE_PARCOURS='<style>#w .pied{display:none!important}</style>';
   const SANS_TAILLE_COURS='<style>.rgl .tz{display:none!important}</style>';
+  /* ── LES COURS EN NOIR ET CRÈME ──
+     Le moteur des cours donne à chaque leçon une couleur (du violet au
+     rouge) et en tire ses dégradés. Dans Étude, tout passe à la crème, la
+     couleur d'accent du site, comme le parcours (Emmanuel : « il faut aussi
+     supprimer les couleurs des cours »). Les fichiers de cours restent tels
+     quels : seule la couleur affichée change. */
+  /* ── LES DIAGRAMMES EN NOIR ET CRÈME ──
+     Les couleurs vives d'un diagramme passent à la crème au moment où Étude
+     l'ouvre (Emmanuel : « supprimer les couleurs des cours et diagrammes »),
+     le fichier restant tel quel : la palette des blocs du moteur, la couleur
+     posée sur un bloc et chaque couleur vive des figures. Seules restent les
+     couleurs qui portent un sens dans un dessin ou un schéma (Emmanuel :
+     « pas tout supprimer », « peut-être pas tout non plus dans les schémas »),
+     décidées diagramme par diagramme dans parcours/couleurs-diagrammes.json
+     (COULEURS_DIAG) : « garder » la laisse, « blanc » la change en blanc
+     atténué, pour qu'une opposition de deux choses reste lisible face à la
+     crème. Le gris, le blanc et le noir ne bougent pas. */
+  const CREME_RGB=[239,230,207],BLANC_RGB=[200,200,200];
+  const vive=(r,g,b)=>{const M=Math.max(r,g,b)/255,m=Math.min(r,g,b)/255,l=(M+m)/2,d=M-m;if(!d)return false;const sat=d/(1-Math.abs(2*l-1));return sat>.25&&l>.15&&l<.92;};
+  const hexDe=(r,g,b)=>'#'+[r,g,b].map(x=>x.toString(16).padStart(2,'0')).join('');
+  function recolore(doc,fichier){
+    const regle=(typeof COULEURS_DIAG==='object'&&COULEURS_DIAG&&COULEURS_DIAG[fichier])||{};
+    const garde=new Set((regle.garder||[]).map(c=>String(c).toLowerCase().replace(/\s+/g,'')));
+    const blanc=new Set((regle.blanc||[]).map(c=>String(c).toLowerCase().replace(/\s+/g,'')));
+    const vers=cle=>blanc.has(cle)?BLANC_RGB:CREME_RGB;
+    /* « &#160; » et les autres entités numériques ne sont pas des couleurs */
+    const hex=t=>t.replace(/(&?)#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b/g,(x,amp,h)=>{if(amp)return x;const H=h.length===3?h.replace(/./g,'$&$&'):h,r=parseInt(H.slice(0,2),16),g=parseInt(H.slice(2,4),16),b=parseInt(H.slice(4,6),16),cle=x.toLowerCase();
+      if(!vive(r,g,b)||garde.has(cle))return x;return hexDe(...vers(cle));});
+    const rgb=t=>t.replace(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/g,(x,r,g,b)=>{const cle='rgb('+(+r)+','+(+g)+','+(+b)+')';
+      if(!vive(+r,+g,+b)||garde.has(cle))return x;const c=vers(cle);return x.replace(/\(\s*\d+\s*,\s*\d+\s*,\s*\d+/,'('+c.join(','));});
+    doc=doc.replace(/var PAL=\[[^\]]*\]/,"var PAL=['#efe6cf']");
+    const a=doc.indexOf('<template id="contenu">'),b=a<0?-1:doc.indexOf('</template>',a);
+    if(a<0||b<0)return doc;
+    return doc.slice(0,a)+rgb(hex(doc.slice(a,b)))+doc.slice(b);
+  }
+  const CREME_COURS='<style>*,*::before,*::after{--a:#efe6cf!important;--r:239 230 207!important;--c:#efe6cf!important;--arc:linear-gradient(90deg,#efe6cf,#efe6cf)!important;--arcx:linear-gradient(90deg,transparent,#efe6cf,transparent)!important}.bh-prog i{background:#efe6cf!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
      blocs, et on déplie celui qu'on veut (Emmanuel : « c'est mieux pour la
@@ -264,11 +306,13 @@
 var OUV={},PRET=false,REP=null;
 /* ── LES GRANDES PARTIES ──
    Les blocs se rangent en grandes parties (parcours/divisions.json, posé par
-   la fabrication) : chaque partie porte son numéro et son titre au-dessus de
-   son premier bloc (le trait à sa couleur, le numéro et le titre en blanc), dans l'onglet « Cours » comme dans
-   « Vues d'ensemble » (Emmanuel : « mieux séparer encore en donnant à ces
-   divisions leur titre »). Le titre ne se touche pas : il sépare, il n'ouvre
-   rien. */
+   la fabrication) : chaque partie porte son chiffre romain et son titre, en
+   colonne à gauche de ses blocs comme dans une table des matières (piste
+   « sommaire de livre », choix d'Emmanuel), dans l'onglet « Cours » comme
+   dans « Vues d'ensemble » (Emmanuel : « mieux séparer encore en donnant à
+   ces divisions leur titre »). Sur téléphone, le titre passe au-dessus de
+   ses blocs. Le titre ne se touche pas : il sépare, il n'ouvre rien. */
+try{['500 29px "Cormorant Garamond"','400 15px "EB Garamond"','500 15px "EB Garamond"'].forEach(function(f){document.fonts.load(f,'Aéî').catch(function(){});});}catch(_){}
 var DIVS=__LV_DIVS__,ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
 /* un titre trop long pour une ligne passe sur deux, et sa boîte prend alors
    toute la place : le trait ne garde qu'un bout, poussé au bord. La boîte
@@ -283,9 +327,15 @@ var g=Math.min.apply(null,L.map(function(x){return x.left;})),d=Math.max.apply(n
 var ajD=0;function ajusteDivsBientot(){cancelAnimationFrame(ajD);ajD=requestAnimationFrame(ajusteDivs);}
 try{new ResizeObserver(ajusteDivsBientot).observe(document.documentElement);}catch(_){window.addEventListener('resize',ajusteDivsBientot);}
 try{document.fonts.ready.then(ajusteDivsBientot);}catch(_){}
+/* une partie d'un seul bloc (sa colonne de titre est plus haute que lui) */
+function seulBloc(k){var a=DIVS[k],b=DIVS[k+1];return !!a&&(b?b.n:Infinity)-a.n===1;}
 function enteteDiv(d,k){return '<div class="lv-dv'+(k===0?' lv-d1':'')+'" role="heading" aria-level="2" style="'+teinteV(d.c)+'"><span class="lv-dv-n">'+(ROM[k]||k+1)+'</span><span class="lv-dv-t">'+escV(d.t)+'</span><span class="lv-dv-l"></span></div>';}
-/* Les titres des blocs et des thèmes restent blancs, bloc ouvert ou fermé :
-   seuls leur numéro et les traits portent la couleur de la partie. */
+/* Le parcours n'a plus de couleurs : il est noir et crème comme le reste du
+   site (Emmanuel : les couleurs servaient à différencier les parties, le
+   chiffre romain et le titre de la partie le font maintenant). Il prend
+   aussi les polices du site : Cormorant Garamond pour le titre et les
+   blocs, EB Garamond pour le reste. Les règles d'origine restent dessous,
+   et la fin de la feuille (« LE SOMMAIRE DE LIVRE ») les reprend. */
 var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:22px 12px 22px 12px;border-top:1px solid rgba(255,255,255,.09);cursor:pointer;-webkit-user-select:none;user-select:none}'
 +'#w .bh.lv-b.lv-premier{margin-top:32px}'
 +'#w .lv-rep:not([hidden])+.bh.lv-b.lv-premier{margin-top:24px}'
@@ -331,6 +381,59 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
 +'#w .lv-dv-l{flex:1 1 24px;min-width:24px;height:1px;background:linear-gradient(90deg,rgb(var(--r) / .7),rgb(var(--r) / 0))}'
 +'@media (max-width:640px){#w .lv-dv{gap:10px;margin-top:48px;padding:0 6px}#w .lv-dv.lv-d1{margin-top:30px}#w .lv-dv-t{font-size:13px;letter-spacing:.12em}#w .lv-dv-n{font-size:11px;padding:5px 7px}}'
 +'@media (max-width:640px){#w .lv-be{font-size:10px;padding:4px 6px}#w .lv-rep{flex-wrap:wrap;gap:8px 12px;padding:14px 16px}#w .lv-rep-l{flex-basis:100%}#w .lv-rep-t{font-size:18px}#w .lv-dans{margin-left:14px;padding-left:10px}#w .bh.lv-b{gap:10px;padding:18px 6px}#w .bh.lv-b .bh-n{font-size:23px}#w .lv-bc{display:none}#w .lv-be{letter-spacing:.04em;padding:4px 5px}#w .lv-bv{padding:10px 4px;margin:-10px -4px -10px 0}}';
+/* ── LE SOMMAIRE DE LIVRE ──
+   (voir plus haut) Tout passe en crème ; la partie se tient dans une colonne
+   à gauche de ses blocs, son chiffre romain en grand, son titre dessous ;
+   chaque bloc se lit comme une ligne de table des matières, relié à son
+   nombre de thèmes par des pointillés. Une partie d'un seul bloc garde la
+   hauteur de son titre (lv-seul). */
+css+='@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:block;src:url(__LV_ORIGINE__/polices-cours/site-eb-garamond-latin-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:block;src:url(__LV_ORIGINE__/polices-cours/site-eb-garamond-latin-ext-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400 700;font-display:block;src:url(__LV_ORIGINE__/polices-cours/site-cormorant-garamond-latin-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400 700;font-display:block;src:url(__LV_ORIGINE__/polices-cours/site-cormorant-garamond-latin-ext-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}'
++'#w{--fc:"Cormorant Garamond",Georgia,serif;--fe:"EB Garamond",Georgia,serif}'
++'#w .bh,#w .th,#w .lv-dv,#w .lv-vv .bh,#w .lv-vv .th{--a:#efe6cf!important;--r:239 230 207!important}'
++'#w .bnr-t{font-family:var(--fc);font-weight:500;text-transform:none;letter-spacing:.01em;text-indent:0;font-size:40px}'
++'#w .bnr-s{font-family:var(--fe);letter-spacing:.16em;font-size:12px}'
++'#w .lv-ong a{font-family:var(--fe);font-size:17px;font-weight:500;letter-spacing:.01em}'
++'#w .lv-rep-l,#w .lv-be{font-family:var(--fe);font-weight:500}'
++'#w .lv-rep-t{font-family:var(--fc);font-weight:500;font-size:24px}'
++'#w .lv-rep-v,#w .lv-bv{font-family:var(--fe)}'
++'#w .bh.lv-b{border-top:0;padding:14px 12px;gap:14px;align-items:baseline}'
++'#w .bh.lv-b:hover{background:rgba(255,255,255,.03)}'
++'#w .bh.lv-b.lv-o,#w .bh.lv-b.lv-o:hover{background:none}'
++'#w .lv-bn{border:0;padding:0;font:400 15px/1 var(--fe);letter-spacing:.02em;color:var(--a)}'
++'#w .lv-bt{display:flex;align-items:baseline;gap:12px}'
++'#w .bh.lv-b .bh-n{flex:0 1 auto;font:500 29px/1.15 var(--fc);color:#fff}'
++'#w .lv-bt::after{content:"";flex:1 1 24px;min-width:24px;border-bottom:1px dotted rgba(255,255,255,.22);transform:translateY(-6px)}'
++'#w .lv-bc{font:400 14px/1 var(--fe);letter-spacing:.02em;text-transform:none;color:rgba(255,255,255,.5);white-space:nowrap}'
++'#w .lv-bv{font-size:22px;color:rgba(255,255,255,.5)}'
++'#w .lv-dans{margin-left:42px;padding-left:0;border-left:0}'
++'#w .th-h{background:none!important;-webkit-backdrop-filter:none;backdrop-filter:none}'
++'#w .tag{font-family:var(--fe);font-weight:500;font-size:13px}'
++'#w .th-t{font-family:var(--fe);font-weight:500;text-transform:none;letter-spacing:.01em;text-shadow:none!important;font-size:calc(17px * var(--z,1.3))}'
++'#w .lv-fin{border-top:1px solid rgba(255,255,255,.1)}'
++'#w .lv-dv{position:relative;display:block;height:0;margin:28px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.1)}'
++'#w .lv-dv.lv-d1{margin-top:30px}'
++'#w .lv-dv-l{display:none}'
++'#w .lv-dv-n{position:absolute;left:12px;top:22px;background:none;padding:0;font:400 46px/1 var(--fc);letter-spacing:0;color:var(--a)}'
++'#w .lv-dv-t{position:absolute;left:12px;top:78px;width:160px!important;font:500 12px/1.45 var(--fe);letter-spacing:.18em;color:#fff}'
++'#w .lv-dv+.bh.lv-b,#w .lv-dv+.bh.lv-b.lv-premier{margin-top:0;padding-top:24px}'
++'#w .bh.lv-b,#w .lv-dans{margin-left:200px}'
++'#w .lv-dans{margin-left:242px}'
++'#w .bh.lv-b.lv-seul{min-height:118px}'
++'@media (max-width:640px){'
++'#w .bnr-t{font-size:32px}'
++'#w .lv-dv{height:auto;border-top:0;margin:40px 0 4px;padding:0 6px;display:flex;gap:8px;align-items:baseline}'
++'#w .lv-dv.lv-d1{margin-top:28px}'
++'#w .lv-dv-n,#w .lv-dv-t{position:static;width:auto!important;font:500 12px/1.3 var(--fe);letter-spacing:.18em;text-transform:uppercase;color:var(--a)}'
++'#w .lv-dv-n::after{content:" ·"}'
++'#w .bh.lv-b,#w .lv-dans{margin-left:0}'
++'#w .lv-dans{margin-left:28px}'
++'#w .bh.lv-b{padding:11px 6px;gap:10px}'
++'#w .lv-dv+.bh.lv-b,#w .lv-dv+.bh.lv-b.lv-premier{padding-top:8px}'
++'#w .bh.lv-b .bh-n{font-size:23px}'
++'#w .lv-bc{display:inline;font-size:12px}'
++'#w .lv-bt::after{min-width:12px}'
++'#w .bh.lv-b.lv-seul{min-height:0}'
++'}';
 var st=document.createElement('style');st.textContent=css;(document.head||document.documentElement).appendChild(st);
 function blocs(){var W=document.querySelector('#w');if(!W)return [];var L=[],b=null;
 function range(e){if(e.classList.contains('bh')){b={h:e,c:[]};L.push(b);}else if(e.classList.contains('lv-env'))[].forEach.call(e.children,range);else if(b&&(e.classList.contains('th')||(e.classList.contains('xw')&&e.classList.contains('bp'))))b.c.push(e);}
@@ -361,7 +464,7 @@ if(z&&!document.querySelector('#w .lv-fin')){var f=document.createElement('div')
 if(!document.querySelector('#w .lv-ong')){var O=document.createElement('div');O.className='lv-ong';O.setAttribute('role','tablist');O.innerHTML='<a class="on" role="tab" aria-selected="true">Cours</a><a href="#" role="tab" aria-selected="false" class="lv-ong-v">Vues d’ensemble</a>';L[0].h.parentNode.insertBefore(O,L[0].h);O.querySelector('.lv-ong-v').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE!=='vues')try{parent.postMessage({lvVues:1},'*');}catch(_){}},true);O.querySelector('a').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE==='vues')try{parent.postMessage({lvOngletCours:1},'*');}catch(_){}},true);}
 if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v">→</span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(REP)try{parent.postMessage({lvCours:REP.f},'*');}catch(_){}},true);}
 /* les titres des grandes parties se posent en dernier, collés à leur premier bloc, sous les onglets et « Reprendre » */
-if(!document.querySelector('#w>.lv-dv'))DIVS.forEach(function(d,k){var b=L[d.n];if(!b)return;var e=document.createElement('div');e.innerHTML=enteteDiv(d,k);e=e.firstChild;b.h.parentNode.insertBefore(e,b.h);});
+if(!document.querySelector('#w>.lv-dv'))DIVS.forEach(function(d,k){var b=L[d.n];if(!b)return;var e=document.createElement('div');e.innerHTML=enteteDiv(d,k);e=e.firstChild;b.h.parentNode.insertBefore(e,b.h);if(seulBloc(k))b.h.classList.add('lv-seul');});
 ajusteDivsBientot();
 [].forEach.call(document.querySelectorAll('#w .th-h,#w>.bnr'),function(e){e.removeAttribute('role');e.removeAttribute('tabindex');});
 PRET=true;applique();montreReprise();poseMode();return true;}
@@ -411,7 +514,8 @@ return n===L?(vid?'<span class="lv-be ok">Disponible</span>':'<span class="lv-be
 function construitV(){if(VV)return VV;var W=document.querySelector('#w'),O=W&&W.querySelector('.lv-ong');if(!O)return null;
 var h='';VUES.forEach(function(b,i){var L=b.th.length,et=etiquetteV(b);
 DIVS.forEach(function(d,k){if(d.n===i)h+=enteteDiv(d,k);});
-h+='<div class="bh mul lv-b'+(i===0?' lv-premier':'')+'" role="button" tabindex="0" aria-expanded="false" data-vb="'+i+'" style="'+teinteV(b.c)+'"><span class="lv-bn">'+(i<9?'0':'')+(i+1)+'</span><span class="lv-bt"><span class="bh-n">'+escV(b.nom)+'</span></span>'+et+'<span class="lv-bc">'+L+(L>1?' thèmes':' thème')+'</span><span class="lv-bv">›</span></div>';
+var seul=DIVS.some(function(d,k){return d.n===i&&seulBloc(k);});
+h+='<div class="bh mul lv-b'+(i===0?' lv-premier':'')+(seul?' lv-seul':'')+'" role="button" tabindex="0" aria-expanded="false" data-vb="'+i+'" style="'+teinteV(b.c)+'"><span class="lv-bn">'+(i<9?'0':'')+(i+1)+'</span><span class="lv-bt"><span class="bh-n">'+escV(b.nom)+'</span></span>'+et+'<span class="lv-bc">'+L+(L>1?' thèmes':' thème')+'</span><span class="lv-bv">›</span></div>';
 b.th.forEach(function(t,k){var f=faitesV(t);
 h+='<div class="th lv-dans lv-cache" data-vi="'+i+'" data-vt="'+escV(t.n)+'" style="'+teinteV(b.c)+'"><div class="th-h"><span class="tag">'+escV(t.n)+'</span><div class="th-t">'+escV(t.ti)+'</div>'
 +(f?'<span class="lv-cours lv-cam" role="button" tabindex="0" aria-label="Les vues du thème" title="Les vues du thème">'+IC_CAM+'</span>':'')+'</div>'
@@ -1133,7 +1237,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     o.zoom=zoomPour(o.genre);
     o.tt=texteTel(o.genre);
     if(o.genre==='parcours'){
-      doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS.replace('__LV_VUES__',()=>donneesVues()).replace('__LV_DIVS__',()=>donneesDivisions()));
+      doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS.replace('__LV_VUES__',()=>donneesVues()).replace('__LV_DIVS__',()=>donneesDivisions()).split('__LV_ORIGINE__').join(location.origin));
       { const k=doc.lastIndexOf('</body>'),t=texteTel('parcours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_BARRE+SANS_TAILLE_PARCOURS:doc.slice(0,k)+SANS_BARRE+SANS_TAILLE_PARCOURS+doc.slice(k);
@@ -1150,7 +1254,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       doc=doc.replace('<head>',()=>'<head>'+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}#som,#voile{position:fixed!important;top:0!important;bottom:0!important;height:auto!important}</style>':'')+REPLI_LECONS);
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
-      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+doc.slice(k);
+      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+doc.slice(k);
     }else if(o.genre==='diagramme'){
       /* le texte de lecture d'un diagramme (ses explications) a la taille
          de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
@@ -1163,6 +1267,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
          s'alignent à gauche, sans coupure des mots (Emmanuel : « pour les
          cadres ne mets pas aligné à droite et à gauche ») ; un élément
          centré par sa figure le reste. */
+      doc=recolore(doc,o.fichier);
       doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'':':root{--dz:'+(poseRang({},'cours',rangSite()).taille*TEXTE_DIAGRAMME_TEL*surplusTel()).toFixed(3)+'!important}')+'.xpl{font-size:calc(20.5px * var(--z))!important}'+'.xpl p,.xpl li,.crd-d{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
@@ -1528,7 +1633,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      diagramme ou de la vidéo ; ce qui n'est pas encore fait reste éteint.
      Elle garde la couleur d'accent du site, la crème, et non la couleur du
      bloc (Emmanuel : « ne met pas de couleur mais la couleur d'accent du
-     site ») ; les couleurs des blocs restent dans le parcours. */
+     site »), comme le parcours lui-même. */
   const ICONE_CAMERA='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
   const ICONE_DIAGRAMME='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="7" height="5"/><rect x="14" y="3.5" width="7" height="5"/><rect x="8.5" y="15.5" width="7" height="5"/><path d="M6.5 8.5v3.5h11V8.5M12 12v3.5"/></svg>';
   const VUES_BLOCS=()=>(typeof DIAGRAMMES==='object'&&DIAGRAMMES&&DIAGRAMMES.blocs)||[];

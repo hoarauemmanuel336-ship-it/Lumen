@@ -1,0 +1,52 @@
+{
+ "_lisez-moi": "Les couleurs que les diagrammes gardent dans Étude, qui affiche tout le reste en crème (pages/etude.js, « LES DIAGRAMMES EN NOIR ET CRÈME »). « garder » : la couleur reste ; « blanc » : elle devient un blanc atténué, pour qu'une opposition de deux choses reste lisible. Un diagramme absent de cette liste passe entièrement en crème.",
+ "diagrammes": {
+  "10-les-temps-modernes.html": {
+   "blanc": [
+    "#ff6b6b",
+    "#ff8a8a",
+    "rgb(255,107,107)"
+   ],
+   "raison": "Une seule opposition dans trois figures : refusé/erreur (rouge) contre retenu (crème). Le ✗, le pointillé et la rature suffisent avec un blanc atténué."
+  },
+  "17-daniel.html": {
+   "garder": [
+    "#e8c14a",
+    "#c07a3e",
+    "#a8724a"
+   ],
+   "raison": "Échelle de cinq matières (or, argent #c9ced6, bronze, fer #7d8590, argile) qui figure la décroissance des royaumes de Daniel 2 ; les teintes sont déjà sourdes, réalistes et non vives. L’argent et le fer, gris, ne sont pas en cause."
+  },
+  "19-les-epitres-aux-corinthiens.html": {
+   "blanc": [
+    "rgb(120,190,255)",
+    "rgb(255,120,80)",
+    "rgb(255,150,90)",
+    "rgb(255,150,110)"
+   ],
+   "raison": "Deux oppositions à deux termes seulement (mer/terre, erreur/vérité) ; pour l’orange, ne pas passer en crème, qui est déjà la couleur du vrai (fondement, prémices)."
+  },
+  "20-l-apocalypse.html": {
+   "blanc": [
+    "rgb(120,200,130)"
+   ],
+   "raison": "pastilles « arbre de vie » ; un blanc atténué les sépare du fleuve, qui reste crème"
+  },
+  "25-boece-cassiodore-gregoire-le-grand-isidore-et-bede.html": {
+   "blanc": [
+    "rgb(255,59,92)"
+   ],
+   "raison": "Les couleurs apparaissent en rgba(…, .08/.35/.6/.95) : garder les opacités en changeant seulement la teinte (crème = 239,230,207 ; blanc = 255,255,255). Pour la figure des étymologies, le vert/rouge/orange façon feu tricolore n’a pas de sens propre : deux tons suffisent puisque chaque pastille porte son verdict en toutes lettres."
+  },
+  "65-l-annee-liturgique.html": {
+   "garder": [
+    "#6a3d9a",
+    "#2e8b57",
+    "#c0282d",
+    "#e58fb1",
+    "#cfa63a"
+   ],
+   "raison": "Les pastilles des couleurs liturgiques (.al-vio, .al-ver, .al-rou, .al-ros, .al-or, avec le blanc #f4f1ea et le noir) sont le sujet même de la figure : elles restent. Les couleurs de blocs, elles, passent en crème."
+  }
+ }
+}

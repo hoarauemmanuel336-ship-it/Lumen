@@ -274,21 +274,20 @@ html body footer::before{
   content:'';position:absolute;top:0;left:50%;width:min(420px,70%);height:1px;transform:translateX(-50%);
   background:linear-gradient(90deg,transparent,var(--h-l3),transparent);
 }
+/* le verset tient sur une seule ligne, sur ordinateur comme sur téléphone
+   (choix d'Emmanuel) : sa taille ne dépasse jamais la largeur de l'écran */
 html body footer .verset-pied{
-  max-width:620px;margin:0 auto;font-family:var(--h-texte);font-style:italic;
-  font-size:calc(17px*var(--lvz,1));line-height:1.65;color:#fff;
-  text-shadow:0 0 18px rgba(255,255,255,.28);text-wrap:balance;
+  margin:0 auto;font-family:var(--h-texte);font-style:italic;white-space:nowrap;
+  font-size:min(calc(17px*var(--lvz,1)),calc((100vw - 64px)/34));line-height:1.65;color:#fff;
+  text-shadow:0 0 18px rgba(255,255,255,.28);
 }
 html body footer .verset-pied .ref-pied{
-  font-style:normal;font-family:var(--h-ui);font-weight:700;font-size:calc(15.5px*var(--lvz,1));letter-spacing:.04em;
+  font-style:normal;font-family:var(--h-ui);font-weight:700;font-size:.91em;letter-spacing:.04em;
   color:#fff;white-space:nowrap;margin-left:4px;
 }
 @media(max-width:720px){
   html body footer{margin-top:48px;padding:44px 18px 40px}
-  /* sur téléphone, le verset tient en trois lignes (Emmanuel : « 4 lignes
-     c'est trop ») */
-  html body footer .verset-pied{font-size:calc(14px*var(--lvz,1));line-height:1.55}
-  html body footer .verset-pied .ref-pied{font-size:calc(13px*var(--lvz,1))}
+  html body footer .verset-pied{font-size:min(calc(14px*var(--lvz,1)),calc((100vw - 40px)/34));line-height:1.55}
 }
 
 /* ════════════════════════════════════════════════════════════════════

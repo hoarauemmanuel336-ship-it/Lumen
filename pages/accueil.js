@@ -180,9 +180,9 @@
      « Vers l'Avent » au Temps ordinaire, le temps de Noël jusqu'au Baptême
      du Seigneur. Une case par semaine du temps, celle du jour à l'accent,
      les semaines passées dans la couleur du temps, et dessous la semaine,
-     le compte des jours et les années de lecture. « L'année liturgique »
-     ouvre la fenêtre de l'année sur le temps présent, « Le calendrier »
-     sur son calendrier (voir « La fenêtre de l'année »). */
+     le compte des jours et les années de lecture. « L'année liturgique »,
+     seul lien du bloc (choix d'Emmanuel), ouvre la fenêtre de l'année sur
+     le temps présent (voir « La fenêtre de l'année »). */
   function estAvent1(j) { return j && j.s === 'AV' && j.w === 1 && j.r === 'D'; }
   /* les bornes de l'année liturgique du jour, d'un premier dimanche de
      l'Avent au suivant (la fenêtre de l'année en a besoin) */
@@ -236,7 +236,7 @@
     var ligneSem = j.w && j.s !== 'NO' && j.s !== 'TR' ? (j.sa ? 'Semaine sainte' : ord(j.w) + ' semaine ' + ({ AV: 'de l’Avent', CA: 'de Carême', PA: 'du Temps pascal', TO: 'du Temps ordinaire' })[j.s] + (sem.length > 1 && j.s !== 'TO' ? ' sur ' + sem.length : '')) : '';
     var annees = exBtn('dimanches année ' + esc(j.a), 'dimanches') + ' · ' + exBtn('semaine année ' + (j.b === 2 ? 'paire' : 'impaire'), 'semaine');
     return '<section class="lit-bloc lit-vers"><div class="vers-tete"><h2 class="lit-titre">' + titre + '</h2>'
-      + '<span class="vers-liens"><button type="button" class="med-lien lit-an">L’année liturgique</button><button type="button" class="med-lien lit-cal">Le calendrier</button></span></div>' + cases
+      + '<span class="vers-liens"><button type="button" class="med-lien lit-an">L’année liturgique</button></span></div>' + cases
       + '<p class="vers-dit">' + [ligneSem, cible].filter(Boolean).join(' · ') + '</p><p class="vers-dit">' + annees + '</p></section>';
   }
 
@@ -1349,7 +1349,6 @@
   Z.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null;
     if (!t) return;
-    if (t.closest('.lit-cal')) { ouvreAn('cal'); return; }
     if (t.closest('.lit-an')) { ouvreAn('temps', 'ici'); return; }
     if (t.closest('.lit-priere')) { ouvrePriere(jour(VU) && jour(VU).s === 'PA'); return; }
     var eb = t.closest('[data-ex]');
@@ -1363,10 +1362,12 @@
 
   /* ───────── La fenêtre de l'année ─────────
      « L'année liturgique », dans le bloc « Vers … », l'ouvre en pleine
-     page, comme une lecture, en deux onglets comme Mémoriser. « Les temps » : chaque temps de l'année du
-     jour affiché, dans l'ordre, avec sa couleur, ses dates et ce qu'il
-     est ; la fenêtre s'ouvre sur le temps présent, mis en évidence.
-     « Le calendrier » l'ouvre sur son second onglet. « Calendrier » : la grille d'un mois,
+     page, comme une lecture, en deux onglets comme Mémoriser. « Les temps » (choix d'Emmanuel : la
+     liste et le texte côte à côte) : à gauche, les temps de l'année du
+     jour affiché, dans l'ordre, avec leur couleur et leurs dates ; à
+     droite, ce qu'est le temps touché, le temps présent à l'ouverture. Sur
+     téléphone, les temps passent en rangée au-dessus du texte.
+     « Calendrier » : la grille d'un mois,
      chaque jour de sa couleur liturgique, solennités et fêtes marquées et
      nommées sous la grille ; toucher un jour l'affiche sur l'accueil.
      Rien n'y est encadré (« arrête avec ces cadres ») : le temps touché a
@@ -1406,6 +1407,13 @@
   }
   var fmtJM = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   var fmtJMA = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  var fmtJMc = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long' });
+  var fmtJMAc = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+  /* les dates courtes de la liste des temps, sans les jours de la semaine */
+  function datesCourtes(t) {
+    var deb = t.debSoir || t.deb, fin = t.finPaques || t.fin;
+    return (deb.getFullYear() === fin.getFullYear() ? fmtJMc : fmtJMAc).format(deb) + ' – ' + fmtJMAc.format(fin);
+  }
   function datesDe(t) {
     var deb = t.debSoir || t.deb, fin = t.finPaques || t.fin, f = deb.getFullYear() === fin.getFullYear() ? fmtJM : fmtJMA;
     /* les deux dates, séparées d'un tiret (le Triduum va du Jeudi saint au
@@ -1433,6 +1441,8 @@
       var t = e.target;
       if (!t.closest) return;
       if (t.closest('.an-x')) { fermeAn(); return; }
+      var tb = t.closest('.an-tb');
+      if (tb) { AN.tps = +tb.getAttribute('data-t'); f.querySelector('.an-corps').innerHTML = lesTemps(); montreTps(f); return; }
       var o = t.closest('.an-ong');
       if (o) { AN.onglet = o.getAttribute('data-o'); rendAn(); return; }
       var m = t.closest('.an-mois-fl');
@@ -1447,13 +1457,17 @@
     var f = fenAn();
     AN.onglet = onglet || 'temps';
     AN.vise = vise || '';
+    AN.tps = null;
     AN.mois = new Date(VU.getFullYear(), VU.getMonth(), 1);
     AN.choisi = '';
     rendAn();
     f.classList.add('on');
     document.documentElement.style.overflow = 'hidden';
-    var e = f.querySelector('.an-t.vise');
-    if (e && e.scrollIntoView) e.scrollIntoView({ block: 'center' });
+  }
+  /* sur téléphone, la rangée des temps glisse jusqu'au temps touché */
+  function montreTps(f) {
+    var r = f.querySelector('.an-tl'), b = f.querySelector('.an-tb.on');
+    if (r && b && r.scrollWidth > r.clientWidth) r.scrollLeft = b.offsetLeft - (r.clientWidth - b.offsetWidth) / 2;
   }
   function fermeAn() {
     var f = document.querySelector('.an-vue');
@@ -1468,23 +1482,36 @@
     });
     c.innerHTML = AN.onglet === 'cal' ? calendrier(AN.mois) : lesTemps();
     f.scrollTop = 0;
+    if (AN.onglet !== 'cal') montreTps(f);
   }
   /* les explications des temps sont courtes : elles s'affichent en entier,
      sans « Voir plus » */
   function lesTemps() {
-    var l = tempsDeLAnnee(VU), vise = AN.vise, h = '', kv = cle(VU);
-    l.forEach(function (t) {
-      var dedans = cle(t.deb) <= kv && kv <= cle(t.fin);
-      var v = vise === 'ici' ? dedans
-        : /^jour:/.test(vise) ? cle(t.deb) <= vise.slice(5) && vise.slice(5) <= cle(t.fin)
-        : vise ? COUL_TEMPS[t.s] === vise && l.filter(function (u) { return COUL_TEMPS[u.s] === vise; })[0] === t
-        : dedans;
-      h += '<section class="an-t' + (v ? ' vise' : '') + '">'
-        + '<h3 class="an-t-n"><span class="lit-coul lit-c-' + COUL_TEMPS[t.s] + '" aria-hidden="true"></span>' + esc(TEMPS[t.s]) + (dedans ? '<span class="an-t-ici">' + (cle(VU) === cle(new Date()) ? 'en ce moment' : 'jour affiché') + '</span>' : '') + '</h3>'
-        + '<p class="an-t-d">' + esc(datesDe(t)) + '</p>'
-        + '<p class="an-t-x">' + esc(typo(EXPL[t.k] || EXPL[t.s] || '')) + '</p></section>';
+    var l = tempsDeLAnnee(VU), vise = AN.vise, kv = cle(VU), choisi = AN.tps, liste = '';
+    if (!l.length) return '<p class="lit-doux">Le calendrier de cette année n’a pas pu être chargé.</p>';
+    if (choisi == null || !l[choisi]) {
+      choisi = 0;
+      l.forEach(function (t, i) {
+        var dedans = cle(t.deb) <= kv && kv <= cle(t.fin);
+        var v = vise === 'ici' ? dedans
+          : /^jour:/.test(vise) ? cle(t.deb) <= vise.slice(5) && vise.slice(5) <= cle(t.fin)
+          : vise ? COUL_TEMPS[t.s] === vise && l.filter(function (u) { return COUL_TEMPS[u.s] === vise; })[0] === t
+          : dedans;
+        if (v) choisi = i;
+      });
+      AN.tps = choisi;
+    }
+    l.forEach(function (t, i) {
+      liste += '<button type="button" class="an-tb' + (i === choisi ? ' on' : '') + '" data-t="' + i + '" role="tab" aria-selected="' + (i === choisi) + '">'
+        + '<span class="an-tb-n"><span class="lit-coul lit-c-' + COUL_TEMPS[t.s] + '" aria-hidden="true"></span>' + esc(TEMPS[t.s]) + '</span>'
+        + '<span class="an-tb-d">' + esc(datesCourtes(t)) + '</span></button>';
     });
-    return h || '<p class="lit-doux">Le calendrier de cette année n’a pas pu être chargé.</p>';
+    var t = l[choisi], dedans = cle(t.deb) <= kv && kv <= cle(t.fin);
+    return '<div class="an-tps"><div class="an-tl" role="tablist">' + liste + '</div>'
+      + '<section class="an-t" role="tabpanel">'
+      + '<h3 class="an-t-n"><span class="lit-coul lit-c-' + COUL_TEMPS[t.s] + '" aria-hidden="true"></span>' + esc(TEMPS[t.s]) + (dedans ? '<span class="an-t-ici">' + (cle(VU) === cle(new Date()) ? 'en ce moment' : 'jour affiché') + '</span>' : '') + '</h3>'
+      + '<p class="an-t-d">' + esc(datesDe(t)) + '</p>'
+      + '<p class="an-t-x">' + esc(typo(EXPL[t.k] || EXPL[t.s] || '')) + '</p></section></div>';
   }
   var fmtMoisAn = new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric' });
   /* le calendrier ne montre que sa grille ; toucher un jour dit, sous la

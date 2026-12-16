@@ -181,3 +181,15 @@ Environ 173 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre
 - Le dialogue interreligieux (3) : le regard de l'Église sur les autres religions · les Témoins de Jéhovah · l'hindouisme réunionnais (ces deux vues viennent des cours « Les Témoins de Jéhovah » et « L'hindouisme réunionnais » du thème)
 - La controverse (7) : ce qu'est la controverse, sa méthode et ses grands maîtres · face aux orthodoxes · face aux protestants · face à l'islam · face à l'hindouisme · face aux Témoins de Jéhovah · face à l'athéisme (chaque vue vient des cours de controverse du thème : l'examen de l'interlocuteur, distinct des vues descriptives du dialogue interreligieux)
 - La synthèse (1)
+
+## Les couleurs
+
+La règle est la même pour tout Étude : le parcours, les cours, les diagrammes et les vidéos (Emmanuel : « que ça soit parcours, diagramme, cours, garde-les pour l'avenir ; la règle doit être la même pour les vidéos »).
+
+1. **Noir et crème d'abord.** Le fond est noir, l'accent est la crème du site (`#efe6cf`), le texte est blanc à diverses opacités. Une couleur qui sert seulement à décorer ou à repérer (couleur d'un bloc, d'une section, d'une leçon, d'une personne dans une frise, d'une case déjà nommée) devient crème.
+2. **Deux choses à opposer** (vrai et faux, retenu et refusé, avant et après, la mer et la terre) : l'une reste crème, l'autre passe en blanc atténué. Pas de couleur vive.
+3. **Une couleur ne reste que si elle porte un sens** sans lequel le dessin ne se comprend plus : une légende de trois teintes ou plus, ou des couleurs qui ont une signification propre (les couleurs liturgiques, les métaux de la statue de Daniel). Ce cas reste rare.
+
+Le parcours, les cours et les diagrammes déjà faits suivent cette règle à l'affichage, sans que leurs fichiers soient touchés : Étude les recolore quand il les ouvre (`pages/etude.js`). Les couleurs que garde un diagramme, ou qu'il change en blanc atténué, sont inscrites, avec leur raison, dans `parcours/couleurs-diagrammes.json` ; un diagramme nouveau qui a besoin d'une couleur s'y inscrit. Un diagramme absent de cette liste passe entièrement en crème.
+
+**Les vidéos** suivent la même règle dès leur fabrication : noir et crème, une couleur seulement quand elle porte un sens (point 3), et une opposition de deux choses en crème et blanc atténué (point 2). Une vidéo ne se recolore pas après coup comme une page : la règle s'applique quand on la fait.

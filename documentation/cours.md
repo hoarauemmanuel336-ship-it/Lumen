@@ -49,3 +49,7 @@ Avant la mise en ligne, le cours est relu sur le fond. La relecture de fond se c
 4. Déposer `cours.json`, le sommaire et `memoriser.json` sur `main`.
 
 Comme tout ce qui change ce que voient les lecteurs, l'envoi et le dépôt attendent le « dépose-le » d'Emmanuel, ou celui de l'ami qui l'aide à écrire les cours depuis son propre compte ; un changement de contenu ne demande pas de captures d'écran.
+
+## Les couleurs
+
+Étude affiche les cours en noir et crème : la couleur de chaque leçon et ses dégradés deviennent crème à l'ouverture (`pages/etude.js`, « LES COURS EN NOIR ET CRÈME »), le fichier restant tel quel. La règle, la même pour le parcours, les diagrammes et les vidéos, est écrite dans `documentation/diagrammes-videos.md`, « Les couleurs ».
