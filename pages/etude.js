@@ -302,8 +302,11 @@
      « Bilan », dans le sommaire, et le filet droit sous celui du titre de la
      leçon, en haut des objectifs et prérequis, avec la marge qu'il
      ménageait : le titre garde son seul trait qui s'éteint vers la droite,
-     et les objectifs suivent à la distance ordinaire */
-  const RETOUCHES_COURS='<style>.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
+     et les objectifs suivent à la distance ordinaire. Le texte suivi
+     d'une leçon s'étend sur toute la largeur de la leçon, jusqu'au bord
+     droit des encadrés : il ne laisse plus de marge à droite, et la page
+     paraît centrée (Emmanuel : « texte à la largeur des encadrés ») */
+  const RETOUCHES_COURS='<style>.col{max-width:none!important}.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
   /* ── LA BARRE DU HAUT D'UN COURS SE RANGE ──
      Comme la barre du site, la barre du haut d'un cours porte, juste après
      le nom du cours, un chevron qui la range en un mince bandeau, le
