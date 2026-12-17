@@ -2851,8 +2851,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     copie: '<rect x="8.5" y="8.5" width="11" height="11" rx="1"/><path d="M15.5 8.5v-3a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h3"/>',
     renom: '<path d="M4.5 7V5.5h10V7M9.5 5.5v13M7.5 18.5h4"/><path d="M15 12.5h5M17.5 12.5v6"/>',
     sous: '<path d="M3.5 7.2c0-.9.7-1.7 1.7-1.7h4.1l1.9 2.1h7.6c.9 0 1.7.8 1.7 1.7v8.5c0 .9-.8 1.7-1.7 1.7H5.2c-1 0-1.7-.8-1.7-1.7z"/><path d="M12 10.5v6M9 13.5h6"/>',
-    dossier: '<path d="M3.5 7.2c0-.9.7-1.7 1.7-1.7h4.1l1.9 2.1h7.6c.9 0 1.7.8 1.7 1.7v8.5c0 .9-.8 1.7-1.7 1.7H5.2c-1 0-1.7-.8-1.7-1.7z"/>',
-    livre: '<path d="M12 6.5c-1.6-1.2-3.9-1.7-7.5-1.5v12.5c3.6-.2 5.9.3 7.5 1.5 1.6-1.2 3.9-1.7 7.5-1.5V5c-3.6-.2-5.9.3-7.5 1.5z"/><path d="M12 6.5V19"/>',
     jeter: '<path d="M4.5 7h15M9.5 7V5.2c0-.4.3-.7.7-.7h3.6c.4 0 .7.3.7.7V7M6.5 7l.9 11.6c.1.8.7 1.4 1.5 1.4h6.2c.8 0 1.4-.6 1.5-1.4L17.5 7M10.2 10.5v6M13.8 10.5v6"/>'
   };
   var feuille = document.createElement('div');
@@ -2878,15 +2876,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var p = String(el.getAttribute('data-menu') || '').split(':');
     var type = p[0], id = p.slice(1).join(':');
     var titre, h;
-    if (type === 'tri') {
-      /* le classement des notes : le bouton à droite de la recherche ouvre
-         cette feuille, le choix en cours en crème ; « Livre » range les
-         notes dans l'ordre de la Bible, puis par chapitre et par verset */
-      titre = 'Classer les notes';
-      h = [['cat', 'dossier', 'Catégorie'], ['livre', 'livre', 'Livre']].map(function(o){
-        return rangeeFeuille('data-tri', o[0], o[1], o[2]).replace('class="choix"', 'class="choix' + ((triNotes === 'livre') === (o[0] === 'livre') ? ' tri-on' : '') + '"');
-      }).join('');
-    } else if (type === 'cat' || type === 'scat') {
+    if (type === 'cat' || type === 'scat') {
       var c = catParId(id);
       titre = c ? c.nom : (type === 'cat' ? 'Catégorie' : 'Section');
       h = rangeeFeuille('data-cren', id, 'renom', 'Renommer')
@@ -2975,7 +2965,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       return true;
     }
     if ((el = cible.closest('[data-tri]'))) {
-      if (feuille.contains(el)) fermeFeuille();
       triNotes = el.getAttribute('data-tri') === 'livre' ? 'livre' : 'cat';
       try { localStorage.setItem('lv_bible_notes_tri', triNotes); } catch(e){}
       vueNotes(filtreNotes);
@@ -3094,8 +3083,23 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
           + '</div>';
     if (!surlOn) {
       h += '<div class="nzm-outils"><textarea class="notes-rech champ-ligne" id="notes-rech" rows="1" placeholder="Rechercher dans les notes…">' + esc(filtre || '') + '</textarea>'
-         + (nNotes ? '<span class="nz-tri-b" data-menu="tri:" role="button" tabindex="0" title="Classer les notes" aria-label="Classer les notes : ' + (triNotes === 'livre' ? 'livre' : 'catégorie') + '">'
-           + '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg></span>' : '')
+         /* le classement : un seul bouton, sans cadre ni fenêtre (Emmanuel :
+            « pas de fenêtre, pas de cadre »), qui dit le classement en cours,
+            son icône et son mot, et passe à l'autre d'un toucher (un livre
+            fermé pour « Livre », pour ne pas reprendre le livre ouvert du
+            choix de la traduction) ; « Livre »
+            range les notes dans l'ordre de la Bible, puis par chapitre et
+            par verset */
+         + (nNotes ? (function(){
+             var parLivre = triNotes === 'livre';
+             var ic = parLivre
+               ? '<path d="M6.5 4.5h11v15h-11a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2z"/><path d="M4.5 17.5a2 2 0 0 1 2-2h11"/><path d="M8.5 8h6"/>'
+               : '<path d="M3.5 7.2c0-.9.7-1.7 1.7-1.7h4.1l1.9 2.1h7.6c.9 0 1.7.8 1.7 1.7v8.5c0 .9-.8 1.7-1.7 1.7H5.2c-1 0-1.7-.8-1.7-1.7z"/>';
+             var aide = parLivre ? 'Classées par livre : toucher pour classer par catégorie' : 'Classées par catégorie : toucher pour classer par livre';
+             return '<span class="nz-tri-b" data-tri="' + (parLivre ? 'cat' : 'livre') + '" role="button" tabindex="0" title="' + aide + '" aria-label="' + aide + '">'
+               + '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ic + '</svg>'
+               + '<span>' + (parLivre ? 'Livre' : 'Catégorie') + '</span></span>';
+           })() : '')
          + '</div>';
     }
 

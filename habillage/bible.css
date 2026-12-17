@@ -739,15 +739,19 @@ html:root body .nzm-acts .notes-btn:hover{background:color-mix(in srgb,var(--h-o
 html body .nzm-outils{display:flex;align-items:center;gap:18px;margin:0 0 24px}
 html body .nzm-outils .notes-rech{flex:1;min-width:0;margin:0}
 /* ── LE CLASSEMENT DES NOTES ──
-   Un seul bouton discret, à droite de la recherche, sur ordinateur comme
-   sur téléphone (Emmanuel : « c'est plus discret, c'est mieux ») : il
-   ouvre la feuille « Classer les notes », Catégorie ou Livre, le choix en
-   cours en crème ; il ne prend pas la forme des onglets du haut (Notes,
-   Surlignages), qui ferait doublon (Emmanuel : « c'est redondant »). */
-html body .nz-tri-b{display:inline-flex;flex:none;align-items:center;justify-content:center;align-self:stretch;width:48px;border:1px solid var(--h-l2);background:var(--h-s2);color:var(--h-t2);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s,border-color .25s}
-html body .nz-tri-b:focus-visible{outline:none;color:#fff;border-color:var(--h-or)}
-@media(hover:hover){html body .nz-tri-b:hover{color:#fff;border-color:var(--h-l3)}}
-html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix.tri-on,.choix.tri-on:hover,.choix.tri-on:focus-visible){color:var(--h-or);background:var(--h-voile)}
+   Un seul bouton à droite de la recherche, sur ordinateur comme sur
+   téléphone, sans cadre ni fenêtre (Emmanuel : « pas de fenêtre, pas de
+   cadre ») : l’icône et le mot du classement en cours, un toucher passe à
+   l'autre ; il ne prend pas la forme des onglets du haut (Notes,
+   Surlignages), qui ferait doublon (Emmanuel : « c'est redondant »). Sa
+   largeur est celle de « Catégorie », le mot le plus long, et son contenu
+   part de la gauche : la recherche ne bouge pas d'un classement à l'autre
+   et l'icône reste à la même place. */
+html body .nz-tri-b{display:inline-flex;flex:none;align-items:center;justify-content:flex-start;gap:8px;min-width:5.8em;min-height:44px;padding:0 2px;border:0;background:none;font-family:var(--h-ui);font-size:15px;color:var(--h-t2);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s}
+html body .nz-tri-b svg{color:var(--h-or)}
+html body .nz-tri-b:focus-visible{outline:none;color:#fff}
+@media(hover:hover){html body .nz-tri-b:hover{color:#fff}}
+
 
 html body .nz-liste{margin-top:0}
 html body .nzm-sec,html body #surl-zone .surl-groupe{margin:0 0 16px;border:1px solid var(--h-l1);background:var(--h-s1);transition:border-color .3s}
