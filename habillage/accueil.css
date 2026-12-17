@@ -41,7 +41,9 @@ html body .lit-date{font-size:13px;letter-spacing:.18em;text-transform:uppercase
 html body .lit-fete{font-family:var(--h-titre);font-weight:400;font-size:46px;line-height:1.1;color:var(--h-t1);margin:0;text-wrap:balance}
 html body .lit-etiqs{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 0}
 html body .lit-etiq{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 13px;border:1px solid var(--h-l2);background:none;font-family:var(--h-ui);font-size:16px;color:var(--h-t1);cursor:pointer;white-space:nowrap;transition:border-color .25s,background .25s}
-html body .lit-etiq:is(:hover,:focus-visible){border-color:var(--h-or);background:var(--h-voile);outline:none}
+/* au survol, seul le contour s'allume, comme l'onglet « Bible » du bord
+   gauche : le fond reste vide (Emmanuel) */
+html body .lit-etiq:is(:hover,:focus-visible){border-color:var(--h-or);background:none;outline:none}
 html body .lit-etiq sup,html body .lit-val sup,html body .vers-dit sup{font-size:.62em;line-height:0}
 html body .lit-etiq .lit-coul{margin-right:-1px}
 html body .ic-info,html body .ic-chev{flex:none;color:var(--h-t3);transition:color .25s}
