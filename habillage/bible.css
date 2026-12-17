@@ -739,17 +739,15 @@ html:root body .nzm-acts .notes-btn:hover{background:color-mix(in srgb,var(--h-o
 html body .nzm-outils{display:flex;align-items:center;gap:18px;margin:0 0 24px}
 html body .nzm-outils .notes-rech{flex:1;min-width:0;margin:0}
 /* ── LE CLASSEMENT DES NOTES ──
-   Un seul bouton à droite de la recherche, sur ordinateur comme sur
-   téléphone, sans cadre ni fenêtre (Emmanuel : « pas de fenêtre, pas de
-   cadre ») : les deux icônes côte à côte, catégorie et livre, celle du
-   classement en cours en crème, l'autre éteinte ; un toucher passe à
-   l'autre. Il ne prend pas la forme des onglets du haut (Notes,
+   Un seul bouton carré à droite de la recherche, de sa hauteur, dans un
+   filet fin comme elle, sur ordinateur comme sur téléphone (Emmanuel :
+   « un seul bouton, avec le cadre et tout ») : une seule icône, celle du
+   classement en cours (dossier ou livre), et un toucher passe à l'autre,
+   sans fenêtre. Il ne prend pas la forme des onglets du haut (Notes,
    Surlignages), qui ferait doublon (Emmanuel : « c'est redondant »). */
-html body .nz-tri-b{display:inline-flex;flex:none;align-items:center;gap:12px;min-height:44px;padding:0 4px;border:0;background:none;color:var(--h-t4);cursor:pointer;-webkit-tap-highlight-color:transparent}
-html body .nz-tri-b svg{transition:color .25s}
-html body .nz-tri-b svg.on{color:var(--h-or)}
-html body .nz-tri-b:focus-visible{outline:none;color:var(--h-t2)}
-@media(hover:hover){html body .nz-tri-b:hover{color:var(--h-t2)}}
+html body .nz-tri-b{display:inline-flex;flex:none;align-items:center;justify-content:center;align-self:stretch;width:48px;border:1px solid var(--h-l2);background:var(--h-s2);color:var(--h-t2);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s,border-color .25s}
+html body .nz-tri-b:focus-visible{outline:none;color:#fff;border-color:var(--h-or)}
+@media(hover:hover){html body .nz-tri-b:hover{color:#fff;border-color:var(--h-l3)}}
 
 
 html body .nz-liste{margin-top:0}

@@ -3083,21 +3083,20 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
           + '</div>';
     if (!surlOn) {
       h += '<div class="nzm-outils"><textarea class="notes-rech champ-ligne" id="notes-rech" rows="1" placeholder="Rechercher dans les notes…">' + esc(filtre || '') + '</textarea>'
-         /* le classement : un seul bouton, sans cadre ni fenêtre (Emmanuel :
-            « pas de fenêtre, pas de cadre »), qui montre côte à côte les deux
-            icônes, le dossier des catégories et le livre fermé (pour ne pas
-            reprendre le livre ouvert du choix de la traduction) ; celle du
-            classement en cours est en crème, et un toucher passe à l'autre ;
-            « Livre » range les notes dans l'ordre de la Bible, puis par
-            chapitre et par verset */
+         /* le classement : un seul bouton carré, avec son cadre, sans fenêtre
+            (Emmanuel : « un seul bouton, avec le cadre et tout »), une seule icône, celle du
+            classement en cours : le dossier pour les catégories, le livre
+            fermé pour les livres (pour ne pas reprendre le livre ouvert du
+            choix de la traduction) ; un toucher passe à l'autre ; « Livre » range les notes dans l'ordre de la
+            Bible, puis par chapitre et par verset */
          + (nNotes ? (function(){
              var parLivre = triNotes === 'livre';
-             function ic(on, d){ return '<svg class="' + (on ? 'on' : '') + '" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; }
+             var ic = parLivre
+               ? '<path d="M6.5 4.5h11v15h-11a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2z"/><path d="M4.5 17.5a2 2 0 0 1 2-2h11"/><path d="M8.5 8h6"/>'
+               : '<path d="M3.5 7.2c0-.9.7-1.7 1.7-1.7h4.1l1.9 2.1h7.6c.9 0 1.7.8 1.7 1.7v8.5c0 .9-.8 1.7-1.7 1.7H5.2c-1 0-1.7-.8-1.7-1.7z"/>';
              var aide = parLivre ? 'Classées par livre : toucher pour classer par catégorie' : 'Classées par catégorie : toucher pour classer par livre';
              return '<span class="nz-tri-b" data-tri="' + (parLivre ? 'cat' : 'livre') + '" role="button" tabindex="0" title="' + aide + '" aria-label="' + aide + '">'
-               + ic(!parLivre, '<path d="M3.5 7.2c0-.9.7-1.7 1.7-1.7h4.1l1.9 2.1h7.6c.9 0 1.7.8 1.7 1.7v8.5c0 .9-.8 1.7-1.7 1.7H5.2c-1 0-1.7-.8-1.7-1.7z"/>')
-               + ic(parLivre, '<path d="M6.5 4.5h11v15h-11a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2z"/><path d="M4.5 17.5a2 2 0 0 1 2-2h11"/><path d="M8.5 8h6"/>')
-               + '</span>';
+               + '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ic + '</svg></span>';
            })() : '')
          + '</div>';
     }
