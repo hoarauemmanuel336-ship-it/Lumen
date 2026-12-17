@@ -339,6 +339,8 @@ html body .ra-l{display:flex;flex-wrap:wrap;justify-content:space-between;align-
 html body .ra-l:first-child{border-top:0;padding-top:0}
 html body .ra-l:last-child{padding-bottom:0}
 html body .rech-item{padding:14px 16px;border:0;border-radius:0;transition:background .2s}
+/* un filet fin entre deux résultats, comme dans la recherche de Mémoriser */
+html:root body:not(#_) :is(.rech-item+.rech-item,#brech-res .b-r+.b-r){border-top:1px solid var(--h-l1)}
 html body .rech-item:hover,html body .rech-item.kact{padding-left:16px;background:var(--h-s3)}
 html body .rech-titre{font-family:var(--h-titre);font-size:22px}
 @media(max-width:720px){
