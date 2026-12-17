@@ -529,7 +529,6 @@ html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts){
   box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent);
   -webkit-backdrop-filter:none;backdrop-filter:none;position:static;transform:none;left:auto;
 }
-html:root body:not(#_):not(#_) .nzm-acts{margin-right:0}
 html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){
   position:relative;flex:1 1 auto;min-width:0;min-height:40px;height:auto;margin:0;padding:9px 18px;border:0;border-radius:0;
   background:transparent;box-shadow:none;transform:none;white-space:nowrap;
@@ -1419,5 +1418,5 @@ html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr .modal-titre{padding-ri
   .lbl,.modal-flbl,.mv-ecart-lab,.mv-bible,.sec-nom,.sec-n,.sec-go,.cat-go,.cat-pct,.mini-act,#sel-all,.trash-vcat,.q-label,.move-sec,.srch-th,.sum-t,.vnote-titre,
   .mbib-fil,.mbib-test,.mbib-grp,.mbib-vn,.mbib-tout,.mbib-go,.rech-meta,.bp-page,.qa-l-d,.qa-l-n,.qa-sources-t,.qa-sources a span,.qa-page-cree i,
   .bib-reprendre .br-l,.ch-vulg,.notes-btn,.nz-tri,.notes-cat-nom,.notes-cat-n,.notes-scat-nom,.surl-scat-nom,.surl-scat-n,.surl-plus,.surl-oter,.b-r span,
-  .sgm-lbl,.sgm-sec-nom,.sgm-date,.nzm-lbl,.nzm-date,.med-proprio-l,.ttx-lab,.tog-lab,.reessayer,.ab-principal,.q-lien){font-size:13px}
+  .sgm-lbl,.sgm-sec-nom,.sgm-date,.nzm-date,.med-proprio-l,.ttx-lab,.tog-lab,.reessayer,.ab-principal,.q-lien){font-size:13px}
 }

@@ -359,7 +359,6 @@ html body .notes-btn:is(:hover,:active,:focus-visible){
   box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);
 }
 html body .notes-btn:is(:hover,:active)::before{color:#000}
-/* le classement : ses deux choix prennent la voix des onglets */
 html body .nz-tri{
   gap:2px;padding:4px 4px 4px 13px;margin-left:auto;
   background:var(--h-s2);border:1px solid var(--h-l1);border-radius:0;
@@ -470,7 +469,7 @@ html body .notes-vide-p{font-family:var(--h-ui);font-size:calc(16.5px*var(--lvz,
 @media(max-width:720px){
   html body .notes-rech{margin-top:22px;padding:12px 18px 12px 44px;background-position:left 17px center;font-size:15px}
   html body .notes-btn{flex:1 1 0;padding:0 14px;font-size:13.5px}
-  html body .nz-tri{width:fit-content;margin:4px 0 0}
+  html body .nz-tri{width:fit-content;margin:12px 0 0}
   html body .notes-cat{margin-top:36px;padding:10px 2px 8px}
   html body .notes-cat-nom{font-size:24px;letter-spacing:0}
   html body .notes-scat{padding-left:14px}
@@ -656,13 +655,15 @@ html.panneau body h2.ch-titre{font-size:38px}
 html.panneau body .notes-cat{top:0}
 html.panneau body #sel-barre{bottom:10px;width:calc(100% - 20px)}
 
-/* ── LES CHOIX EXCLUSIFS (voulus par Emmanuel) ──
-   Classement des notes : sans fond teinté ni cadre ; des mots côte à
-   côte, celui qui est choisi en blanc, souligné d'un trait crème. */
-html body .nz-tri{background:none;border:0;box-shadow:none;padding:0;gap:18px}
-html body .nz-tri-o{padding:0 2px;min-height:34px;background:none;box-shadow:inset 0 -1px 0 transparent;color:var(--h-t3)}
+/* ── LE CLASSEMENT DES NOTES ──
+   « Par catégorie » et « Par livre » ne prennent pas la forme des onglets
+   du haut (Notes, Surlignages), qui ferait doublon (Emmanuel : « c'est
+   redondant ») : un petit sélecteur à deux cases dans un filet fin, la
+   case choisie éclairée du voile commun des sélections, son mot en crème. */
+html body .nz-tri{gap:0;padding:2px;background:none;border:1px solid var(--h-l2);box-shadow:none}
+html body .nz-tri-o{min-height:34px;padding:0 14px;margin:0;background:none;box-shadow:none;color:var(--h-t3)}
 html body .nz-tri-o:hover{background:none;color:#fff}
-html body .nz-tri-o.on{background:none;color:#fff;box-shadow:inset 0 -1px 0 var(--h-or)}
+html body .nz-tri-o.on{background:var(--h-voile-fort);color:var(--h-or);cursor:default}
 
 
 /* le ruban : l'appui long ouvre son petit menu, sans le menu du téléphone */
@@ -748,8 +749,7 @@ html body .nzm-mode{
 }
 html body .nzm-mode:hover{color:#fff}
 html body .nzm-mode.on{color:#fff;box-shadow:inset 0 -1px 0 var(--h-or);cursor:default}
-html body .nzm-tete{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 16px;padding:0 4px}
-html body .nzm-lbl{font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
+html body .nzm-bas{display:flex;justify-content:center;margin:28px 0 8px;padding:0 4px}
 html body .nzm-acts{display:flex;gap:8px;flex-wrap:wrap}
 html:root body .nzm-acts .notes-btn{
   display:inline-flex;align-items:center;min-height:34px;padding:7px 15px;margin:0;border:0;
@@ -815,7 +815,7 @@ html body #surl-zone .surl-txt{margin-top:2px;font-family:var(--h-texte);font-si
   html body .nzm-txt{padding-right:0}
 }
 /* une seule colonne pour toute la page des notes, comme Mémoriser */
-html body :is(.nzm-modes,.nzm-tete,.nzm-outils,.sync-ligne,.nz-liste,#surl-zone){box-sizing:border-box;width:100%;max-width:720px;margin-left:auto;margin-right:auto}
+html body :is(.nzm-modes,.nzm-bas,.nzm-outils,.sync-ligne,.nz-liste,#surl-zone){box-sizing:border-box;width:100%;max-width:720px;margin-left:auto;margin-right:auto}
 html body .nzm-modes{margin-top:56px}
 @media(max-width:600px){html body .nzm-modes{margin-top:32px}}
 

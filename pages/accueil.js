@@ -1084,6 +1084,68 @@
     office: 'La Liturgie des Heures est la prière de l’Église répartie sur la journée, faite surtout de psaumes. Chacun de ses moments de prière s’appelle un office : les laudes le matin, tierce, sexte et none au cours de la journée, les vêpres le soir et les complies avant le coucher, sans oublier l’office des lectures, qui se prie à toute heure. L’office du moment est celui qui correspond à l’heure qu’il est ; un appui sur son nom l’ouvre, pour le prier.',
     intention: 'Chaque mois, le pape confie à toute l’Église une intention de prière, que reprend son Réseau mondial de prière. Beaucoup de catholiques la portent dans leur prière du mois.'
   };
+  /* ── la page de chaque rang ──
+     Toucher le rang du jour (« Férie », « Solennité »…) ouvre la page de ce
+     rang, et chaque rang a la sienne (Emmanuel : « chaque chose doit avoir
+     sa page ») : sa phrase, ce qu'il change à la messe et à l'office, des
+     exemples, ce qui se passe quand il tombe le même jour qu'une autre
+     célébration, parfois l'origine du mot et un verset ; en bas, les six
+     rangs dans l'ordre, celui de la page en crème, les autres menant à leur
+     page. Le dimanche est placé entre la solennité et la fête, ce qui
+     simplifie la table de préséance du calendrier romain : la partie
+     « le même jour » de chaque page dit le reste. Les sections : [titre,
+     texte], le texte pouvant porter *mot* pour un mot latin en italique. */
+  var RANGS_ORDRE = ['Solennité', 'Dimanche', 'Fête', 'Mémoire', 'Mémoire facultative', 'Férie'];
+  var RANGS_PAGE = {
+    'Solennité': { s: [
+      ['À la messe et à l’office', 'Elle commence dès la veille au soir, aux premières vêpres, comme un dimanche. À la messe, on chante le Gloria, on dit le Credo et on lit deux lectures avant l’Évangile. Plusieurs solennités ont même leur propre messe la veille au soir, comme Noël ou la Pentecôte.'],
+      ['Des exemples', 'Les mystères du Christ : Noël, l’Épiphanie, l’Annonciation, Pâques, l’Ascension, la Pentecôte, la Sainte Trinité, le Saint-Sacrement, le Sacré-Cœur et le Christ Roi. La Vierge Marie : Marie, Mère de Dieu le 1er janvier, l’Assomption le 15 août, l’Immaculée Conception le 8 décembre. Les saints : saint Joseph, la Nativité de saint Jean-Baptiste, saints Pierre et Paul et la Toussaint.'],
+      ['Quand elle tombe le même jour qu’une autre célébration', 'Elle l’emporte sur presque tout. Seuls passent avant elle le Triduum pascal, le mercredi des Cendres, la Semaine sainte, l’octave de Pâques et les dimanches de l’Avent, du Carême et du Temps pascal. Une solennité empêchée n’est pas perdue : elle est reportée au premier jour libre. Quand le 8 décembre tombe un dimanche de l’Avent, par exemple, l’Immaculée Conception se célèbre le lundi.'],
+      ['Le jour d’obligation', 'En France, quatre solennités sont des jours d’obligation, où les catholiques participent à la messe comme le dimanche : Noël, l’Ascension, l’Assomption et la Toussaint.'],
+      ['D’où vient le mot', '« Solennité » vient du latin *sollemnitas* : une célébration qui revient chaque année et que l’on marque avec éclat.']
+    ], v: ['Parle aux fils d’Israël et dis-leur : Voici les fêtes du Seigneur, que vous proclamerez comme de saintes assemblées ; ce sont mes fêtes.', 'Lévitique 23:2'] },
+    'Dimanche': { s: [
+      ['À la messe et à l’office', 'Il commence dès la veille au soir, aux premières vêpres : c’est pourquoi la messe du samedi soir compte pour le dimanche. À la messe, on dit le Credo et on lit deux lectures avant l’Évangile. On chante le Gloria, sauf pendant l’Avent et le Carême, où on le garde pour la fête qui vient. Les catholiques sont tenus de participer à la messe ce jour-là.'],
+      ['Quand il tombe le même jour qu’une autre célébration', 'Un dimanche du Temps ordinaire ou du temps de Noël ne cède qu’à une solennité ou à une fête du Seigneur, qui prend alors sa place : la Présentation du Seigneur, la Transfiguration, la Croix glorieuse ou la Dédicace de la basilique du Latran. Les dimanches de l’Avent, du Carême et du Temps pascal ne cèdent à rien : une solennité qui y tombe est reportée au lendemain ou au premier jour libre.'],
+      ['D’où vient le mot', '« Dimanche » vient du latin *dies dominica*, « jour du Seigneur » : le jour où le Christ est ressuscité, le premier de la semaine.']
+    ], v: ['Voici le jour que le Seigneur a fait : exultons, réjouissons-nous en ce jour !', 'Psaumes 118:24'] },
+    'Fête': { s: [
+      ['À la messe et à l’office', 'Elle se célèbre sur la seule journée, sans premières vêpres la veille au soir. À la messe, on chante le Gloria mais on ne dit pas le Credo, et on lit une seule lecture avant l’Évangile.'],
+      ['Des exemples', 'Du Christ : la Présentation du Seigneur le 2 février, la Transfiguration le 6 août, la Croix glorieuse le 14 septembre. De la Vierge Marie : la Visitation le 31 mai, sa Nativité le 8 septembre. Les apôtres et les évangélistes, saint Étienne le 26 décembre, les saints Innocents le 28 décembre, les archanges le 29 septembre.'],
+      ['Quand elle tombe le même jour qu’une autre célébration', 'Une fête du Seigneur qui tombe un dimanche du Temps ordinaire prend la place du dimanche et en reçoit tout : les premières vêpres, le Credo, les deux lectures. Les autres fêtes s’effacent devant le dimanche. Une fête empêchée n’est pas reportée : elle n’est pas célébrée cette année-là.']
+    ] },
+    'Mémoire': { s: [
+      ['À la messe et à l’office', 'On fête le saint sur la journée : sa prière à la messe et à l’office, parfois des textes qui lui sont propres. Les lectures de la messe restent d’ordinaire celles du jour. On ne chante pas le Gloria et on ne dit pas le Credo.'],
+      ['Des exemples', 'Sainte Thérèse de l’Enfant-Jésus le 1er octobre, saint François d’Assise le 4 octobre, saint Jean-Marie Vianney, le curé d’Ars, le 4 août.'],
+      ['Quand elle tombe le même jour qu’une autre célébration', 'Elle s’efface devant un rang plus haut et n’est pas reportée. Du 17 au 24 décembre, dans l’octave de Noël et pendant le Carême, une mémoire qui tombe ces jours-là n’est rappelée que par sa prière : on parle alors de commémoration.'],
+      ['D’où vient le mot', '« Mémoire » vient du latin *memoria*, « souvenir » : l’Église fait mémoire du saint, elle se souvient de lui devant Dieu.']
+    ] },
+    'Mémoire facultative': { s: [
+      ['À la messe et à l’office', 'Chaque prêtre ou chaque communauté choisit de la célébrer ou non. Si on la célèbre, elle se fait comme une mémoire ; sinon, le jour reste une férie. Quand plusieurs tombent le même jour, on n’en choisit qu’une.'],
+      ['Des exemples', 'Saint Pierre Canisius le 21 décembre, saint Jean de Kenty le 23 décembre. Le samedi, quand aucune autre célébration n’est prévue, on peut aussi faire mémoire de la Vierge Marie.'],
+      ['Quand elle tombe le même jour qu’une autre célébration', 'Comme la mémoire, elle s’efface devant un rang plus haut et n’est pas reportée ; du 17 au 24 décembre, dans l’octave de Noël et pendant le Carême, elle n’est rappelée que par sa prière.']
+    ] },
+    'Férie': { s: [
+      ['À la messe et à l’office', 'La messe et l’office suivent le temps de l’année : on prend les prières et les lectures prévues pour ce jour de l’Avent, du temps de Noël, du Carême, du Temps pascal ou du Temps ordinaire. On ne dit pas le Credo, et le Gloria ne se chante que dans l’octave de Noël.'],
+      ['Des féries qui comptent plus', 'Certaines féries pèsent plus lourd que les autres. Du 17 au 24 décembre, dans l’octave de Noël et pendant le Carême, on suit toujours les textes du jour, et un saint qui tombe ces jours-là n’est rappelé que par sa prière. Le mercredi des Cendres et les jours de la Semaine sainte passent même avant toutes les solennités.'],
+      ['D’où vient le mot', '« Férie » vient du latin *feria*, « jour de fête » : le latin de l’Église compte les jours de la semaine à partir du dimanche, et le lundi y est la « deuxième férie », comme si chaque jour prolongeait la fête du dimanche.']
+    ] }
+  };
+  function rgTexte(x) {
+    return esc(typo(x)).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\b1er\b/g, '1<sup>er</sup>');
+  }
+  function rangPage(rg) {
+    var r = RANGS_PAGE[rg], h = '';
+    if (!r) return '';
+    r.s.forEach(function (x) { h += '<section class="ps-jour"><h3 class="ps-j">' + esc(typo(x[0])) + '</h3><p class="ps-note">' + rgTexte(x[1]) + '</p></section>'; });
+    if (r.v) h += '<p class="ps-note rg-v"><em>' + esc(typo('« ' + r.v[0] + ' »')) + '</em> <strong>' + esc(r.v[1]) + '</strong></p>';
+    h += '<section class="ps-jour rg-echelle"><h3 class="ps-j">' + esc('Les six rangs, du plus haut au plus simple') + '</h3>';
+    RANGS_ORDRE.forEach(function (n) {
+      h += n === rg ? '<p class="rg-l rg-ici">' + esc(n) + '</p>'
+        : '<button type="button" class="rg-l rg-lien" data-ex="rang:' + esc(n) + '">' + esc(n) + IC_CHEVD + '</button>';
+    });
+    return h + '</section>';
+  }
   function exBtn(label, k) { return '<button type="button" class="lit-mot-b" data-ex="' + esc(k) + '" aria-haspopup="dialog">' + label + IC_INFO + '</button>'; }
   /* une étiquette encadrée (le rang, la couleur, le psautier, sous la fête) :
      le « i » pour une explication, le chevron pour le psautier entier */
@@ -1125,6 +1187,7 @@
     var it = k === 'intention' ? INTENTIONS[cle(VU).slice(0, 7)] : null;
     if (it) f.querySelector('.lect-vv').textContent = cap(MOIS[VU.getMonth()]) + ' ' + VU.getFullYear();
     c.innerHTML = (it ? '<p class="int-sujet">' + esc(typo(cap(it[0]))) + '</p><p class="int-texte">«' + NB + esc(typo(it[1])) + NB + '»</p>' : '') + '<p class="mot-texte">' + t + '</p>' + (k === 'psautier' ? '<div class="ps-zone"><span class="lv-roue petite" role="status" aria-label="Chargement"></span></div>' : '')
+      + (k.indexOf('rang:') === 0 ? rangPage(k.slice(5)) : '')
       + (k === 'dimanches' || k === 'semaine' ? '<div class="ps-zone">' + cycleAnnees(k) + '<div class="dim-zone"><span class="lv-roue petite" role="status" aria-label="Chargement"></span></div></div>' : '');
     ecouteZones(f);
     if (k === 'dimanches') dimanches(c.querySelector('.dim-zone'));
@@ -1186,6 +1249,8 @@
           zz.querySelector('.ps-sem').innerHTML = psSemaine(i);
           return;
         }
+        var rl = t.closest('.rg-lien');
+        if (rl) { montreExpl(rl); return; }
         var dm = t.closest('.dim-mois');
         if (dm) {
           var ouvert = dm.parentNode.classList.toggle('on');
@@ -1374,7 +1439,8 @@
 
   /* ───────── La fenêtre de l'année ─────────
      « L'année liturgique », dans le bloc « Vers … », l'ouvre en pleine
-     page, comme une lecture, en deux onglets comme Mémoriser. « Les temps » (choix d'Emmanuel : la
+     page, comme une lecture, en deux onglets comme Mémoriser, sans grand
+     titre en tête (choix d'Emmanuel) : les onglets ouvrent la page. « Les temps » (choix d'Emmanuel : la
      liste et le texte côte à côte) : à gauche, les temps de l'année du
      jour affiché, dans l'ordre, avec leur couleur et leurs dates ; à
      droite, ce qu'est le temps touché, le temps présent à l'ouverture. Sur
@@ -1443,9 +1509,9 @@
     f.className = 'an-vue';
     f.setAttribute('role', 'dialog');
     f.setAttribute('aria-modal', 'true');
-    f.setAttribute('aria-labelledby', 'an-vue-t');
+    f.setAttribute('aria-label', 'L’année liturgique');
     f.innerHTML = '<button type="button" class="lect-x an-x" aria-label="Fermer">' + IC_X2 + '</button>'
-      + '<div class="an-col"><h2 class="an-titre" id="an-vue-t">L’année liturgique</h2>'
+      + '<div class="an-col">'
       + '<div class="an-ongs" role="tablist"><button type="button" class="an-ong" data-o="temps" role="tab">Les temps</button><button type="button" class="an-ong" data-o="cal" role="tab">Calendrier</button></div>'
       + '<div class="an-corps"></div></div>';
     document.body.appendChild(f);
@@ -1458,7 +1524,7 @@
       var o = t.closest('.an-ong');
       if (o) { AN.onglet = o.getAttribute('data-o'); rendAn(); return; }
       var m = t.closest('.an-mois-fl');
-      if (m && !m.disabled) { AN.mois = new Date(AN.mois.getFullYear(), AN.mois.getMonth() + (+m.getAttribute('data-va')), 1); AN.choisi = ''; rendAn(); return; }
+      if (m && !m.disabled) { AN.mois = new Date(AN.mois.getFullYear(), AN.mois.getMonth() + (+m.getAttribute('data-va')), 1); AN.choisi = choisiDuMois(AN.mois); rendAn(); return; }
       var c = t.closest('[data-jour]');
       if (c) { choisitJour(f, c.getAttribute('data-jour')); return; }
     });
@@ -1471,7 +1537,7 @@
     AN.vise = vise || '';
     AN.tps = null;
     AN.mois = new Date(VU.getFullYear(), VU.getMonth(), 1);
-    AN.choisi = '';
+    AN.choisi = choisiDuMois(AN.mois);
     rendAn();
     f.classList.add('on');
     document.documentElement.style.overflow = 'hidden';
@@ -1526,7 +1592,7 @@
       + '<p class="an-t-x">' + esc(typo(EXPL[t.k] || EXPL[t.s] || '')) + '</p></section></div>';
   }
   var fmtMoisAn = new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric' });
-  /* le calendrier ne montre que sa grille ; toucher un jour dit, sous la
+  /* le calendrier montre sa grille ; le jour touché dit, sous la
      grille, à quoi il correspond : sa célébration, son rang, sa couleur,
      son temps et les autres saints du jour (Emmanuel : « juste le truc sur
      lequel on clique, ça dit c'est quoi ») */
@@ -1539,6 +1605,13 @@
       h += '<p class="lit-aussi">' + pastille(x[2]) + '<span class="lit-aussi-r">' + (rangDe(x[0], x[1], x[3]) || 'Aussi') + NB + ':</span> ' + esc(typo(x[0])) + '</p>';
     });
     return h;
+  }
+  /* à l'arrivée sur le calendrier, le jour affiché sur l'accueil est déjà
+     touché, et ce qu'il est s'affiche sous la grille (choix d'Emmanuel) ;
+     revenir à son mois avec les flèches le touche de nouveau, les autres
+     mois s'ouvrent sans jour touché */
+  function choisiDuMois(m) {
+    return VU.getFullYear() === m.getFullYear() && VU.getMonth() === m.getMonth() ? cle(VU) : '';
   }
   function choisitJour(f, k) {
     AN.choisi = k;

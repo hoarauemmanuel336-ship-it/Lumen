@@ -3090,19 +3090,12 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
              lecture */
           + icTrad()
           + '</div>';
-    h += '<div class="nzm-tete"><span class="nzm-lbl">' + (surlOn ? esc(LVF_TXT.surl) : 'Mes notes') + '</span>'
-       + (!surlOn ? '<span class="nzm-acts"><span class="notes-btn" id="note-libre" role="button" tabindex="0">+ Écrire une note</span>'
-         + '<span class="notes-btn" id="cat-nouvelle" role="button" tabindex="0">+ Nouvelle catégorie</span></span>' : '')
-       + '</div>';
     if (!surlOn) {
       h += '<div class="nzm-outils"><textarea class="notes-rech champ-ligne" id="notes-rech" rows="1" placeholder="Rechercher dans les notes…">' + esc(filtre || '') + '</textarea>'
          + (nNotes ? '<span class="nz-tri">'
            + '<span class="nz-tri-o' + (triNotes !== 'livre' ? ' on' : '') + '" data-tri="cat" role="button" tabindex="0">Par catégorie</span>'
            + '<span class="nz-tri-o' + (triNotes === 'livre' ? ' on' : '') + '" data-tri="livre" role="button" tabindex="0">Par livre</span></span>' : '')
          + '</div>';
-    }
-    if (!UID) {
-      h += '<div class="sync-ligne"><span class="sync-act" id="sync-in" role="button" tabindex="0">Se connecter pour retrouver vos notes</span></div>';
     }
 
     function finSec(){ return '</div>'; }
@@ -3208,7 +3201,17 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       }
     }
     if (corps) h += '<div class="nz-liste">' + corps + '</div>';
+    /* sous l'onglet « Notes », pas de titre « Mes notes » (l'onglet le dit
+       déjà) et les boutons de création viennent tout en bas, après les
+       notes (Emmanuel) ; sous « Surlignages », ni titre ni boutons */
+    if (!surlOn) h += '<div class="nzm-bas"><span class="nzm-acts"><span class="notes-btn" id="note-libre" role="button" tabindex="0">+ Écrire une note</span>'
+         + '<span class="notes-btn" id="cat-nouvelle" role="button" tabindex="0">+ Nouvelle catégorie</span></span></div>';
     if (filtreCat === '__surl__') h += '<div id="surl-zone"></div>';
+    /* sans compte, l'invitation à se connecter vient tout en bas, sous
+       les notes et leurs boutons ou sous les surlignages (Emmanuel) */
+    if (!UID) {
+      h += '<div class="sync-ligne"><span class="sync-act" id="sync-in" role="button" tabindex="0">Se connecter pour retrouver vos notes</span></div>';
+    }
     vue.innerHTML = h;
     remplirSurlignages(filtre);
     var champ = document.getElementById('notes-rech');
