@@ -1164,7 +1164,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       var an = refsDepuis(q);
       if (an.refs.length && !an.mauvais.length) {
         DERNIERES_REFS = an.refs;
-        h += '<span class="b-r b-ref" id="brech-go" role="button" tabindex="0"><span class="rech-meta">Bible</span><b>' + esc(an.refs.map(etiquetteRef).join(', ')) + '</b></span>';
+        h += '<span class="b-r b-ref" id="brech-go" role="button" tabindex="0"><b>' + esc(an.refs.map(etiquetteRef).join(', ')) + '</b></span>';
       }
     }
     z.innerHTML = h || (nq ? '<div class="b-vide">Aucune référence reconnue dans « ' + esc(q) + ' ».</div>' : '');

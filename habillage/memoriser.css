@@ -272,12 +272,20 @@ html body .rap .pastille{width:18px;height:18px;opacity:.32;transition:opacity .
 html body .rap.choisi .pastille{opacity:1;transform:none;box-shadow:0 0 0 3px var(--h-s1),0 0 0 5px currentColor,0 0 22px -2px currentColor}
 html body .rap:disabled:not(.choisi) .pastille{opacity:.12;transform:none}
 
+/* Le gris à peine marqué (rgba(255,255,255,.045)), sans teinte crème, est
+   celui des cases qu'on touche pour choisir et des cadres d'information :
+   propositions, grilles de chapitres, aperçu du verset, listes de
+   déplacement, fin de série ; il ne s'éclaircit pas au survol, seuls le
+   filet et la lueur s'allument (Emmanuel). Les champs, eux, n'ont pas de
+   fond. */
 /* les propositions : des cartes, le numéro dans une case, le texte
-   suspendu à côté */
+   suspendu à côté ; leur fond est le gris à peine marqué des lignes de
+   titre des cadres, sans teinte crème, et ne change pas au survol : seuls
+   le filet, la lueur et le numéro s'allument (Emmanuel) */
 html body .opts{gap:12px;margin-top:24px}
 html body .opt{
   display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;column-gap:14px;
-  padding:16px 44px 16px 16px;border:1px solid var(--h-l1);border-radius:0;background:var(--h-s1);
+  padding:16px 44px 16px 16px;border:1px solid var(--h-l1);border-radius:0;background:rgba(255,255,255,.045);
   color:var(--h-t1);
   transition:border-color .25s,background .25s,box-shadow .3s,color .25s,opacity .3s;
   /* l'entrée en fondu ne retient pas l'opacité une fois jouée : les
@@ -293,7 +301,7 @@ html body .opt .num{
 html body .opts:not(.two) .opt .num{margin-top:calc((17px*var(--lvz,1)*1.5 - 26px)/2 + 1px)}
 html body .opt.refopt{font-family:var(--h-titre);font-weight:500}
 @media (hover:hover) and (pointer:fine){
-  html body .opt:hover:not(:disabled){border-color:var(--h-l3);background:var(--h-s2);color:#fff;box-shadow:var(--h-lueur)}
+  html body .opt:hover:not(:disabled){border-color:var(--h-l3);background:rgba(255,255,255,.045);color:#fff;box-shadow:var(--h-lueur)}
   html body .opt:hover:not(:disabled) .num{background:var(--h-or-plein);color:#000}
 }
 /* juste, faux, révélée : la teinte sourde de la couleur, en fond et en
@@ -385,7 +393,7 @@ html:root body .m-reset{margin-right:auto;text-align:center}
 
 /* listes de choix (déplacer, ranger, menu d'une section) : des rangées
    groupées dans un même cadre */
-html body :is(#move-list,#pick-list):not(:empty){border:1px solid var(--h-l1);border-radius:0;background:var(--h-s2);overflow:hidden}
+html body :is(#move-list,#pick-list):not(:empty){border:1px solid var(--h-l1);border-radius:0;background:rgba(255,255,255,.045);overflow:hidden}
 html body .move-row{
   min-height:50px;padding:13px 18px;margin:0;border:0;box-shadow:inset 0 -1px 0 var(--h-l1);
   font-family:var(--h-ui);font-size:14.5px;font-weight:500;color:var(--h-t1);transition:background .2s,color .2s;
@@ -454,13 +462,13 @@ html body .mbib-grp{font-family:var(--h-ui);font-size:11px;font-weight:600;lette
 html body .mbib-livre{align-items:center;min-height:44px;padding:10px 12px;border-bottom:0;border-radius:0;font-family:var(--h-ui);font-size:16.5px;color:#fff;transition:background .2s,color .2s}
 html body .mbib-livre:hover{color:#fff;background:var(--h-s3)}
 html body .mbib-chaps{grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:8px}
-html body .mbib-chap{min-height:46px;display:flex;align-items:center;justify-content:center;padding:0;border:1px solid var(--h-l1);border-radius:0;background:var(--h-s2);font-family:var(--h-ui);font-size:14px;font-weight:500;color:var(--h-t2);transition:border-color .2s,background .2s,color .2s}
-html body .mbib-chap:hover{border-color:var(--h-l3);background:var(--h-s3);color:#fff}
+html body .mbib-chap{min-height:46px;display:flex;align-items:center;justify-content:center;padding:0;border:1px solid var(--h-l1);border-radius:0;background:rgba(255,255,255,.045);font-family:var(--h-ui);font-size:14px;font-weight:500;color:var(--h-t2);transition:border-color .2s,background .2s,color .2s}
+html body .mbib-chap:hover{border-color:var(--h-l3);background:rgba(255,255,255,.045);color:#fff}
 html body .mbib-v{padding:10px 12px;border-bottom:0;border-radius:0;transition:background .2s}
 html body .mbib-v:hover{background:var(--h-s2)}
 html body .mbib-v.on{background:var(--h-voile-fort);box-shadow:inset 0 0 0 1px var(--h-l2)}
 html body .mbib-vn{font-family:var(--h-ui);font-size:11.5px;font-weight:600;color:var(--h-or);padding-top:4px}
-html body .mbib-apercu{margin-top:12px;padding:14px 16px 10px;border:1px solid var(--h-l1);border-radius:0;background:var(--h-s2)}
+html body .mbib-apercu{margin-top:12px;padding:14px 16px 10px;border:1px solid var(--h-l1);border-radius:0;background:rgba(255,255,255,.045)}
 html body .mbib-apercu.vide{padding:0;border:0;background:none}
 html body .mbib-ref{font-family:var(--h-titre);font-size:18px;font-weight:500;color:#fff}
 html body .mbib-tout{min-height:30px;padding:6px 13px;font-size:12px}
@@ -639,7 +647,7 @@ html body #app .block:has(> .cat-acts){margin-bottom:0}
 
 /* ── LA FIN DE SÉRIE ──
    Le cadre sans lueur, et « verset vu » à côté du nombre, sur la même ligne. */
-html body #summary{background:var(--h-s1);box-shadow:none}
+html body #summary{background:rgba(255,255,255,.045);box-shadow:none}
 html body #summary .sum-num,html body #summary .sum-sub{display:inline-block;vertical-align:baseline}
 html body #summary .sum-sub{margin:0 0 0 14px}
 html body #summary .sum-detail{margin-top:22px}

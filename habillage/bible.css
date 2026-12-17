@@ -39,11 +39,12 @@ html:root body .bib-reprendre{
 html body .bib-reprendre .br-l{font-family:var(--h-ui);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(0,0,0,.58)}
 html body .bib-reprendre .br-r{font-family:var(--h-titre);font-size:21px;font-weight:600;line-height:1;color:#000}
 
-/* ALLER À : un champ large, son bouton crème logé dedans, une loupe
-   discrète devant le texte */
+/* ALLER À : un champ large, sans fond comme les autres champs du site
+   (Emmanuel), son bouton crème logé dedans, une loupe discrète devant le
+   texte */
 html body .bib-aller{
   width:100%;align-items:center;gap:8px;padding:5px 5px 5px 46px;
-  background:var(--h-s1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-opacity='.42' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") no-repeat left 19px center/17px 17px;
+  background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-opacity='.42' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") no-repeat left 19px center/17px 17px;
   border:1px solid var(--h-l2);border-radius:0;
   transition:border-color .25s,box-shadow .25s,background-color .25s;
 }
@@ -116,11 +117,11 @@ html body .chap-grille{
 }
 html body a.chap{
   width:58px;height:58px;border-radius:0;
-  background:var(--h-s1);border:1px solid var(--h-l1);
+  background:rgba(255,255,255,.045);border:1px solid var(--h-l1);
   font-family:var(--h-ui);font-size:15px;font-weight:500;color:var(--h-t2);font-variant-numeric:tabular-nums;
   transition:border-color .25s,box-shadow .3s,color .25s,background .25s;
 }
-html body a.chap:hover{border-color:var(--h-l3);color:#fff;background:var(--h-s2);box-shadow:var(--h-lueur)}
+html body a.chap:hover{border-color:var(--h-l3);color:#fff;background:rgba(255,255,255,.045);box-shadow:var(--h-lueur)}
 
 
 /* ════════════════════════════════════════════════════════════════════
@@ -216,7 +217,7 @@ html body .ch-nav .vide{visibility:hidden}
 
 /* ════════════════════════════════════════════════════════════════════
    4. LA BARRE DE SÉLECTION
-   Une capsule de verre qui flotte au-dessus du bas de l'écran (et du dock
+   Une capsule noire (Emmanuel), qui flotte au-dessus du bas de l'écran (et du dock
    sur téléphone) : à gauche les passages choisis en pastilles, à droite
    les actions réunies dans un seul bandeau crème, segmenté. La palette de
    surlignage s'ouvre dessous, dans la même capsule.
@@ -224,8 +225,7 @@ html body .ch-nav .vide{visibility:hidden}
 html body #sel-barre{
   left:0;right:0;margin:0 auto;width:min(960px,calc(100% - 32px));
   bottom:calc(18px + var(--lv-bas,0px));padding-bottom:0;
-  background:color-mix(in srgb,var(--h-s1) 88%,transparent);
-  -webkit-backdrop-filter:saturate(150%) blur(22px);backdrop-filter:saturate(150%) blur(22px);
+  background:#000;
   border:1px solid var(--h-l2);border-radius:0;
   box-shadow:0 24px 60px -18px rgba(0,0,0,.92),0 0 50px -24px color-mix(in srgb,var(--h-or) 45%,transparent);
 }
@@ -491,12 +491,14 @@ html body .b-ov{
   -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
 }
 html body .b-ov.ouvert{animation:hVoile .25s ease both}
+/* comme la fenêtre de recherche du site : noire, sa barre du haut d'un
+   gris à peine marqué, les résultats sur le noir (Emmanuel) */
 html body .b-ov .b-boite{
   max-width:720px;height:auto;max-height:calc(100% - 14vh);margin:10vh auto 0;padding:0;
-  background:var(--h-s1);border-radius:0;box-shadow:var(--h-ombre);overflow:hidden;
+  background:#000;border:1px solid var(--h-l1);border-radius:0;box-shadow:var(--h-ombre);overflow:hidden;
   animation:hMonte .38s var(--h-doux) both;
 }
-html body .b-ov .b-tete{gap:14px;padding:18px 18px 18px 22px;border-bottom:1px solid var(--h-l1)}
+html body .b-ov .b-tete{gap:14px;padding:18px 18px 18px 22px;border-bottom:1px solid var(--h-l1);background:rgba(255,255,255,.045)}
 html body .b-ov .b-tete>svg{flex:none;width:20px;height:20px;color:var(--h-or)}
 html body .b-champ{font-family:var(--h-titre);font-size:28px;line-height:1.2;color:#fff;padding:2px 0}
 html body .b-champ::placeholder{color:var(--h-t4);font-style:italic}
@@ -886,8 +888,8 @@ html body #sel-barre .sb-fl{
   position:absolute;top:0;bottom:0;z-index:1;width:56px;display:flex;align-items:center;cursor:pointer;
   color:var(--h-t1);-webkit-tap-highlight-color:transparent;transition:color .25s}
 html body #sel-barre .sb-fl[hidden]{display:none}
-html body #sel-barre .sb-fl-g{left:0;justify-content:flex-start;padding-left:4px;background:linear-gradient(90deg,var(--h-s1) 45%,transparent)}
-html body #sel-barre .sb-fl-d{right:0;justify-content:flex-end;padding-right:4px;background:linear-gradient(270deg,var(--h-s1) 45%,transparent)}
+html body #sel-barre .sb-fl-g{left:0;justify-content:flex-start;padding-left:4px;background:linear-gradient(90deg,#000 45%,transparent)}
+html body #sel-barre .sb-fl-d{right:0;justify-content:flex-end;padding-right:4px;background:linear-gradient(270deg,#000 45%,transparent)}
 html body #sel-barre .sb-fl svg{width:26px;height:26px;padding:4px;background:var(--h-s3);box-sizing:border-box}
 html body #sel-barre .sb-fl:hover{color:var(--h-or)}
 
@@ -958,8 +960,7 @@ html:root body:not(#_):not(#_) :is(#sb-cercle,#lv-frag-pop .lvp-libre)::-moz-col
 @media(max-width:600px){html:root body:not(#_):not(#_) #sb-cercle{width:32px;height:32px}}
 
 /* ── LE RÉSULTAT DE RECHERCHE, COMME CELUI DU SITE ──
-   Une petite étiquette « Bible » au-dessus de la référence, rien d'autre. */
-html:root body:not(#_) #brech-res .b-r .rech-meta{display:block;margin:0 0 4px;font-family:var(--h-ui);font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--h-or)}
+   La référence seule, sans étiquette au-dessus (Emmanuel). */
 html:root body:not(#_) #brech-res .b-r b{font-family:var(--h-titre);font-size:22px;font-weight:400}
 
 /* ── LA TRADUCTION, UNE ICÔNE À CÔTÉ DU TITRE ──
@@ -1136,11 +1137,11 @@ html body .nzm-row.nzm-sans-tete .nzm-txt{grid-column:1;grid-row:1;padding-right
    grille, au même dessin que les cases. */
 html body a.intro-lien{
   grid-column:1/-1;display:flex;align-items:center;justify-content:center;height:58px;box-sizing:border-box;
-  background:var(--h-s1);border:1px solid var(--h-l1);
+  background:rgba(255,255,255,.045);border:1px solid var(--h-l1);
   font-family:var(--h-ui);font-size:15px;font-weight:500;letter-spacing:.02em;color:var(--h-t2);
   transition:border-color .25s,box-shadow .3s,color .25s,background .25s;
 }
-html body a.intro-lien:hover{border-color:var(--h-l3);color:#fff;background:var(--h-s2);box-shadow:var(--h-lueur)}
+html body a.intro-lien:hover{border-color:var(--h-l3);color:#fff;background:rgba(255,255,255,.045);box-shadow:var(--h-lueur)}
 html body .intro-sur{
   margin-top:14px;text-align:center;font-family:var(--h-ui);font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or);
 }

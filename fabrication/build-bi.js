@@ -760,7 +760,7 @@ const RECH_JS = `(function(){
     parts.forEach(function(p){var br=brefParse(p);if(br)labs.push(br.lab);else ok=false;});
     if(!ok)return '';
     var href=window.LUMEN_BIBLE.base+'#ref='+encodeURIComponent(String(q).trim());
-    return '<a class="rech-item" href="'+href+'"><div class="rech-meta">Bible</div><div class="rech-titre">'+labs.join(', ')+'</div></a>';
+    return '<a class="rech-item" href="'+href+'"><div class="rech-titre">'+labs.join(', ')+'</div></a>';
   }
   var kidx=-1;
   function kitems(){return res.querySelectorAll('.rech-item');}
