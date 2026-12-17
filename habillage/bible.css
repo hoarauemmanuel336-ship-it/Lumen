@@ -359,17 +359,6 @@ html body .notes-btn:is(:hover,:active,:focus-visible){
   box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);
 }
 html body .notes-btn:is(:hover,:active)::before{color:#000}
-html body .nz-tri{
-  gap:2px;padding:4px 4px 4px 13px;margin-left:auto;
-  background:var(--h-s2);border:1px solid var(--h-l1);border-radius:0;
-  font-family:var(--h-ui);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-t4);
-}
-html body .nz-tri-o{
-  display:inline-flex;align-items:center;min-height:34px;padding:0 14px;margin-left:6px;border-radius:0;
-  font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:none;color:var(--h-t2);
-  transition:color .25s,background .25s;
-}
-html body .nz-tri-o+.nz-tri-o{margin-left:0}
 
 /* la ligne qui invite à se connecter : centrée dans la colonne des notes */
 html body .sync-ligne{margin-top:20px;text-align:center;font-family:var(--h-ui);font-style:normal;font-size:13.5px;color:var(--h-t3)}
@@ -469,7 +458,6 @@ html body .notes-vide-p{font-family:var(--h-ui);font-size:calc(16.5px*var(--lvz,
 @media(max-width:720px){
   html body .notes-rech{margin-top:22px;padding:12px 18px 12px 44px;background-position:left 17px center;font-size:15px}
   html body .notes-btn{flex:1 1 0;padding:0 14px;font-size:13.5px}
-  html body .nz-tri{width:fit-content;margin:12px 0 0}
   html body .notes-cat{margin-top:36px;padding:10px 2px 8px}
   html body .notes-cat-nom{font-size:24px;letter-spacing:0}
   html body .notes-scat{padding-left:14px}
@@ -655,15 +643,6 @@ html.panneau body h2.ch-titre{font-size:38px}
 html.panneau body .notes-cat{top:0}
 html.panneau body #sel-barre{bottom:10px;width:calc(100% - 20px)}
 
-/* ── LE CLASSEMENT DES NOTES ──
-   « Par catégorie » et « Par livre » ne prennent pas la forme des onglets
-   du haut (Notes, Surlignages), qui ferait doublon (Emmanuel : « c'est
-   redondant ») : un petit sélecteur à deux cases dans un filet fin, la
-   case choisie éclairée du voile commun des sélections, son mot en crème. */
-html body .nz-tri{gap:0;padding:2px;background:none;border:1px solid var(--h-l2);box-shadow:none}
-html body .nz-tri-o{min-height:34px;padding:0 14px;margin:0;background:none;box-shadow:none;color:var(--h-t3)}
-html body .nz-tri-o:hover{background:none;color:#fff}
-html body .nz-tri-o.on{background:var(--h-voile-fort);color:var(--h-or);cursor:default}
 
 
 /* le ruban : l'appui long ouvre son petit menu, sans le menu du téléphone */
@@ -759,7 +738,16 @@ html:root body .nzm-acts .notes-btn::before{content:none}
 html:root body .nzm-acts .notes-btn:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000}
 html body .nzm-outils{display:flex;align-items:center;gap:18px;margin:0 0 24px}
 html body .nzm-outils .notes-rech{flex:1;min-width:0;margin:0}
-html body .nzm-outils .nz-tri{margin:0;flex:none}
+/* ── LE CLASSEMENT DES NOTES ──
+   Un seul bouton discret, à droite de la recherche, sur ordinateur comme
+   sur téléphone (Emmanuel : « c'est plus discret, c'est mieux ») : il
+   ouvre la feuille « Classer les notes », Catégorie ou Livre, le choix en
+   cours en crème ; il ne prend pas la forme des onglets du haut (Notes,
+   Surlignages), qui ferait doublon (Emmanuel : « c'est redondant »). */
+html body .nz-tri-b{display:inline-flex;flex:none;align-items:center;justify-content:center;align-self:stretch;width:48px;border:1px solid var(--h-l2);background:var(--h-s2);color:var(--h-t2);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s,border-color .25s}
+html body .nz-tri-b:focus-visible{outline:none;color:#fff;border-color:var(--h-or)}
+@media(hover:hover){html body .nz-tri-b:hover{color:#fff;border-color:var(--h-l3)}}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix.tri-on,.choix.tri-on:hover,.choix.tri-on:focus-visible){color:var(--h-or);background:var(--h-voile)}
 
 html body .nz-liste{margin-top:0}
 html body .nzm-sec,html body #surl-zone .surl-groupe{margin:0 0 16px;border:1px solid var(--h-l1);background:var(--h-s1);transition:border-color .3s}
@@ -809,7 +797,7 @@ html body #surl-zone .surl-txt{margin-top:2px;font-family:var(--h-texte);font-si
 
 @media(max-width:600px){
   html body .nzm-modes{margin-bottom:28px}
-  html body .nzm-outils{flex-direction:column;align-items:stretch;gap:12px}
+  html body .nzm-outils{gap:10px}
   html body .nzm-row,html body .nzm-row:hover{padding-left:14px}
   html body .nzm-date{font-size:11.5px}
   html body .nzm-txt{padding-right:0}
