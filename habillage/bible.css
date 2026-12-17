@@ -578,49 +578,6 @@ html body .ab-oubli{
 }
 html body .ab-oubli:hover{color:var(--h-or);background:var(--h-voile)}
 
-/* LA NOTE : une carte, l'écriture dans un champ sombre, les actions en
-   boutons pleins */
-html body .note-boite{
-  max-width:640px;padding:30px 30px 24px;clip-path:none;
-  background:var(--h-s1);border-radius:0;box-shadow:var(--h-ombre);
-  animation:hMonte .38s var(--h-doux) both;
-}
-html body .nb-titre{margin-bottom:14px;font-family:var(--h-titre);font-weight:500;font-size:29px;line-height:1.2;color:#fff}
-html body .nb-refs{gap:6px}
-html body .nb-zone{
-  min-height:280px;padding:14px 16px;border:1px solid var(--h-l2);border-radius:0;background:#000;
-  transition:border-color .25s,box-shadow .25s;
-}
-html body .nb-zone:focus{border-color:var(--h-or);box-shadow:none}
-html body .nb-zone::placeholder{color:var(--h-t4)}
-html body .nb-cat-lab{font-family:var(--h-ui);font-size:13.5px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--h-t2)}
-html body .note-depl{
-  padding:9px 34px 9px 14px;border:1px solid var(--h-l2);border-radius:0;background:#000;
-  font-family:var(--h-ui);font-size:14px;color:#fff;transition:border-color .25s,box-shadow .25s;
-}
-html body .note-depl:focus{border-color:var(--h-or);box-shadow:none}
-html body .note-sel::after{right:13px;color:var(--h-or)}
-html body .nb-actes{gap:10px;margin-top:18px}
-html body .nb-btn,html body .nb-btn.principal{
-  display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:0;
-  font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.01em;text-transform:none;
-  background:var(--h-or-plein);color:#000;transition:background .25s,box-shadow .3s,transform .2s;
-}
-html body .nb-btn:is(:hover,:focus-visible),html body .nb-btn.principal:is(:hover,:focus-visible){
-  color:#000;background:color-mix(in srgb,var(--h-or) 70%,#fff);
-  box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);
-}
-html body .nb-btn:active{transform:scale(.98)}
-html body .nb-suppr{margin-left:auto}
-@media(max-width:720px){
-  html body .note-boite{max-width:none;border-radius:0;box-shadow:none;padding:22px 18px calc(16px + env(safe-area-inset-bottom))}
-  html body .nb-zone{min-height:0}
-  html body .nb-actes{gap:8px}
-  html body .nb-btn{flex:1 1 auto;padding:0 14px}
-  html body .nb-suppr{margin-left:0}
-}
-
-
 /* ════════════════════════════════════════════════════════════════════
    8. LE CHARGEMENT
    ════════════════════════════════════════════════════════════════════ */
@@ -664,9 +621,7 @@ html body .sgm-mode{
 }
 html body .sgm-mode:hover{color:#fff}
 html body .sgm-mode.on{color:#fff;box-shadow:inset 0 -1px 0 var(--h-or);cursor:default}
-html body .sgm-tete{display:flex;align-items:center;justify-content:space-between;margin:0 0 16px;padding:0 4px}
-html body .sgm-lbl{font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
-html body .sgm-sec{margin:0 0 16px;border:1px solid var(--h-l1);background:var(--h-s1);transition:border-color .3s}
+html body .sgm-sec{margin:0 0 16px;border:1px solid var(--h-l1);background:none;transition:border-color .3s}
 html body .sgm-sec:hover{border-color:var(--h-l2)}
 html body .sgm-sec-tete{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 12px 10px 20px}
 html body .sgm-sec-nom{font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
@@ -683,9 +638,11 @@ html body .sgm-ruban{display:inline-flex;color:var(--h-or)}
 html body .sgm-ruban svg{width:13px;height:17px;fill:currentColor;stroke:none}
 html body .sgm-ref{flex:1;min-width:0;font-family:var(--h-titre);font-size:21px;font-weight:500;line-height:1.25;color:#fff}
 html body .sgm-date{font-family:var(--h-ui);font-size:12.5px;color:var(--h-t3);white-space:nowrap}
-html body .sgm-x{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;color:var(--h-t3);transition:color .2s,background .2s}
-html body .sgm-x{font-size:13px;cursor:pointer}
-html body .sgm-x:hover{color:#fff;background:var(--h-s3)}
+/* retirer un signet : la même croix rouge sourd que pour un surlignage,
+   sans fond, qui s'avive au survol (Emmanuel) */
+html body .sgm-x{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;color:#c75d52;background:none;transition:color .2s,text-shadow .2s}
+html body .sgm-x{font-size:15px;cursor:pointer}
+html body .sgm-x:hover{color:#e07a6e;background:none}
 html body .sgm-vide{margin:0;padding:22px 24px;border:1px dashed var(--h-l2);text-align:center;font-size:calc(17px*var(--lvz,1))}
 @media(max-width:600px){
   html body .sgm-modes{margin-bottom:28px}
@@ -754,7 +711,12 @@ html body .nz-tri-b:focus-visible{outline:none;color:#fff;border-color:var(--h-o
 
 
 html body .nz-liste{margin-top:0}
-html body .nzm-sec,html body #surl-zone .surl-groupe{margin:0 0 16px;border:1px solid var(--h-l1);background:var(--h-s1);transition:border-color .3s}
+/* les cadres des catégories de notes et des groupes de surlignages : le
+   filet seul, sans fond (Emmanuel : le fond ne doit pas être rempli) ;
+   seule leur ligne de titre, en haut, prend un gris à peine marqué, pour
+   qu'elle se détache des rangées quand le cadre est ouvert (Emmanuel) */
+html body .nzm-sec,html body #surl-zone .surl-groupe{margin:0 0 16px;border:1px solid var(--h-l1);background:none;transition:border-color .3s}
+html body .nzm-sec>.notes-cat,html body #surl-zone .surl-scat,html body .sgm-sec-tete{background:rgba(255,255,255,.045)}
 html body .nzm-sec:hover,html body #surl-zone .surl-groupe:hover{border-color:var(--h-l2)}
 html body .nzm-sec>.notes-cat,html body #surl-zone .surl-scat{
   display:flex;align-items:center;gap:10px;min-height:56px;margin:0;padding:10px 12px 10px 20px;border:0;box-shadow:none;
@@ -811,23 +773,20 @@ html body :is(.nzm-modes,.nzm-bas,.nzm-outils,.sync-ligne,.nz-liste,#surl-zone){
 html body .nzm-modes{margin-top:56px}
 @media(max-width:600px){html body .nzm-modes{margin-top:32px}}
 
-/* ── LA FICHE D'UNE NOTE ──
-   Une page plutôt qu'une boîte : en tête le titre, la catégorie à droite ;
-   la référence du passage ; le texte du passage cité en italique, un
-   filet crème à sa gauche ; puis la page où l'on écrit, sans cadre, posée
-   sur un filet ; en bas, la croix rouge de suppression à gauche,
-   « Annuler » et « Enregistrer » à droite. Sur téléphone, la fiche prend
-   tout l'écran. Le titre, la référence et les deux boutons prennent leur
-   forme finale plus bas (« La fenêtre Note comme les autres »). */
-html body .note-boite.nb2{
-  max-width:640px;padding:30px 34px 24px;border:1px solid var(--h-l2);background:#000;clip-path:none;
-  box-shadow:0 30px 80px -20px rgba(0,0,0,.9);
-}
-html body .nb2-tete{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
-html body .nb2 .nb-titre{margin:0;font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
-html body .nb2-cat{display:flex;align-items:center;gap:10px}
-html body .nb2-cat .nb-cat-lab{font-family:var(--h-ui);font-size:12.5px;color:var(--h-t3)}
-html body .nb2-cat .note-sel select{min-height:32px;padding:4px 26px 4px 10px;border:1px solid var(--h-l2);background-color:#000;font-family:var(--h-ui);font-size:13px;color:#fff}
+/* ── LA PAGE D'UNE NOTE ──
+   En haut, « ← Les notes » à gauche, « Enregistrée » et les ⋯ à droite ;
+   la référence du passage en grand, son texte cité en italique, un filet
+   crème à sa gauche ; puis le titre et le texte, sans cadre. Ni bouton ni
+   catégorie : la note s'enregistre seule, la catégorie est dans la bulle
+   des ⋯ (Emmanuel). La page elle-même (plein écran) est plus bas (« La note en
+   pleine page »). */
+html body .nb2-barre{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;margin:0 0 22px}
+html body .nb2-retour{display:inline-flex;align-items:center;min-height:44px;font-family:var(--h-ui);font-size:15px;color:var(--h-t2);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s}
+html body .nb2-retour:focus-visible{outline:none;color:#fff}
+@media(hover:hover){html body .nb2-retour:hover{color:#fff}}
+html body .nb2-dr{display:flex;align-items:center;gap:14px}
+html body .nb2-etat{font-family:var(--h-ui);font-size:13px;color:var(--h-t3)}
+html body .nb2-barre .nb2-menu{position:relative}
 html body .nb2 .nb-refs{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0}
 html body .nb2-ref{font-family:var(--h-titre);font-size:30px;font-weight:500;line-height:1.15;color:#fff}
 html body .nb2 .nb-refs:empty{display:none}
@@ -838,33 +797,37 @@ html body .nb2-verset{
   max-height:7.8em;overflow:auto;
 }
 html body .nb2 .nb-zone,html body .nb2 .nb-zone:focus{
-  display:block;width:100%;min-height:200px;margin:22px 0 0;padding:18px 0 0;resize:vertical;
+  display:block;width:100%;min-height:200px;margin:22px 0 0;padding:18px 0 0;resize:none;
   border:0;border-top:1px solid var(--h-l1);background:none;box-shadow:none;outline:none;
   font-family:var(--h-texte);font-size:19px;line-height:1.6;color:#fff;
 }
 html body .nb2 .nb-zone::placeholder{color:var(--h-t4);font-style:italic}
-html body .nb2 .nb-actes{display:flex;align-items:center;gap:22px;margin-top:20px;padding-top:16px;border-top:1px solid var(--h-l1)}
-html body .nb2 .nb-btn:not(.principal),html body .nb2 .nb-btn:not(.principal):is(:hover,:focus-visible){
-  min-height:0;padding:0;background:none;border:0;box-shadow:none;transform:none;
-  font-family:var(--h-ui);font-size:14px;font-weight:500;color:var(--h-t2);
-}
-html body .nb2 .nb-btn:not(.principal):hover{color:#fff}
-html body .nb2 .nb-suppr,html body .nb2 .nb-suppr:is(:hover,:focus-visible){margin-right:auto;margin-left:0;color:#c75d52}
-html body .nb2 .nb-suppr:hover{color:#e07a6e}
 @media(max-width:720px){
-  html body .note-boite.nb2{border:0;padding:20px 18px calc(16px + env(safe-area-inset-bottom))}
-  html body .nb2-tete{margin-bottom:14px}
-  html body .nb2 .nb-zone{flex:1;min-height:0;resize:none}
-  html body .nb2 .nb-btn.principal{flex:0 0 auto;padding:0 18px}
+  html body .nb2-barre{margin-bottom:16px}
+  html body .nb2 .nb-zone{flex:1;min-height:0}
 }
-html body .nb2 .nb-btn{flex:none}
-html body .nb2 .nb-btn.nb-suppr,html body .nb2 .nb-btn.nb-suppr:focus-visible{color:#c75d52}
-html body .nb2 .nb-btn.nb-suppr:hover{color:#e07a6e}
-html body .nb2 .nb-zone,html body .nb2 .nb-zone:focus{resize:none}
-/* la suppression : une croix rouge, sans cadre. « Enregistrer » ne
-   s'enfonce pas sous le doigt ; sa forme est plus bas (le bandeau crème). */
-html body .nb2 .nb-btn.nb-suppr,html body .nb2 .nb-btn.nb-suppr:is(:hover,:focus-visible){font-size:16px;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:flex-start}
-html body .nb2 .nb-btn.principal{transform:none}
+/* la bulle des ⋯ de la note ouverte, au-dessus de la note, sur le noir de
+   la page (Emmanuel : le fond ne doit pas être plein) ; un filet un peu plus
+   marqué, sans espace, sépare les catégories des actions */
+html body .trad-menu.nb-bulle{z-index:400;max-width:min(320px,calc(100vw - 20px));background:#000;box-shadow:0 20px 46px rgba(0,0,0,.8)}
+html body .trad-menu.nb-bulle::before{background:#000}
+/* les catégories défilent seules quand elles sont nombreuses (hauteur posée
+   par le script, selon la place sous les ⋯) */
+html body .nb-bulle .nb-cats{display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;border-radius:13px 13px 0 0}
+html body .nb-bulle .nb-cats .tm-o + .tm-o{border-top:1px solid var(--h-l1)}
+html body .nb-bulle .nb-cats-boite+.tm-o{border-top:1px solid var(--h-l1)}
+html body .nb-bulle .nb-cats .tm-o:last-child{border-radius:0}
+/* ce qui reste à voir : le bord concerné s'estompe et porte, à droite, un
+   petit chevron dans un rond, qui fait défiler la liste */
+html body .nb-bulle .nb-cats-boite{position:relative;display:flex;flex-direction:column;min-height:0}
+html body .nb-bulle .nb-cats-boite.plus-bas .nb-cats{-webkit-mask-image:linear-gradient(#000 calc(100% - 46px),transparent);mask-image:linear-gradient(#000 calc(100% - 46px),transparent)}
+html body .nb-bulle .nb-cats-boite.plus-haut .nb-cats{-webkit-mask-image:linear-gradient(transparent,#000 46px);mask-image:linear-gradient(transparent,#000 46px)}
+html body .nb-bulle .nb-cats-boite.plus-haut.plus-bas .nb-cats{-webkit-mask-image:linear-gradient(transparent,#000 46px,#000 calc(100% - 46px),transparent);mask-image:linear-gradient(transparent,#000 46px,#000 calc(100% - 46px),transparent)}
+html body .nb-bulle .nb-fl{position:absolute;right:14px;z-index:2;display:none;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid var(--h-l2);border-radius:50%;background:#000;color:var(--h-or);cursor:pointer}
+html body .nb-bulle .nb-fl-h{top:8px}
+html body .nb-bulle .nb-fl-b{bottom:8px}
+html body .nb-bulle .plus-haut .nb-fl-h,html body .nb-bulle .plus-bas .nb-fl-b{display:inline-flex}
+html body .nb-bulle .tm-o.tm-act1{border-top:1px solid var(--h-l3)}
 
 /* ── LA RÉFÉRENCE CHOISIE AU SURVOL ──
    Rien ne s'allume à l'intérieur : seul le contour s'allume. La petite
@@ -895,8 +858,8 @@ html body #menu-flot.mf-signet:has(.mf-act:hover)::before{background:var(--h-s4)
 html body .ch-texte{font-family:var(--h-texte)}
 
 /* ── LE TITRE D'UNE NOTE ──
-   Dans la fiche, le titre facultatif est une ligne sans cadre, posée
-   au-dessus de la page où l'on écrit. */
+   Sur la page d'une note, le titre est une ligne sans cadre, posée
+   au-dessus du texte. Sans verset, il ouvre la page, sans filet au-dessus. */
 html body .nzm-modes{align-items:center;flex-wrap:wrap}
 html body .nb2 .nb2-ti,html body .nb2 .nb2-ti:focus{
   display:block;width:100%;margin:22px 0 0;padding:16px 0 0;border:0;border-top:1px solid var(--h-l1);border-radius:0;
@@ -906,6 +869,7 @@ html body .nb2 .nb2-ti,html body .nb2 .nb2-ti:focus{
 html body .nb2 .nb2-ti::placeholder{color:var(--h-t4);font-style:italic}
 html body .nb2 .nb2-ti+.nb-zone,html body .nb2 .nb2-ti+.nb-zone:focus{margin-top:10px;padding-top:8px;border-top:0}
 @media(max-width:720px){html body .nb2 .nb2-ti{font-size:22px}}
+html body .nb2 .nb2-barre+.nb-refs:empty+.nb2-verset+.nb2-ti{margin-top:0;padding-top:0;border-top:0}
 
 /* ── LA RANGÉE DES RÉFÉRENCES CHOISIES ──
    Sur ordinateur comme sur téléphone, les références tiennent sur une seule
@@ -1054,33 +1018,6 @@ html body .trad-menu .tm-o .coche-trait{position:relative;width:12px;height:14px
 html body .trad-menu .tm-o.on .coche-trait::after{
   content:'';position:absolute;left:3.5px;top:0;width:5px;height:10px;
   border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
-/* la fenêtre « Note » a un grand titre, comme toutes les fenêtres */
-html:root body:not(#_) .nb2 .nb-titre{font-family:var(--h-titre);font-size:28px;font-weight:500;letter-spacing:normal;text-transform:none;color:#fff;line-height:1.2}
-
-/* ── LA FENÊTRE « NOTE » COMME LES AUTRES ──
-   La référence en petite étiquette sous le titre ; « Annuler » et
-   « Enregistrer » en bandeau crème. */
-html:root body:not(#_):not(#_) .nb2-ref{font-family:var(--h-ui);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
-html:root body:not(#_):not(#_) .nb2-sep{font-size:13px}
-html:root body:not(#_):not(#_) .nb2 .nb-refs{margin-top:10px}
-html:root body:not(#_):not(#_):not(#_) .nb2 :is(#nb-annuler,#nb-enregistrer){
-  display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;margin:0;position:relative;
-  font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.01em;text-transform:none;color:#000;background:var(--h-or-plein);box-shadow:none;transition:background .25s,box-shadow .3s}
-html:root body:not(#_):not(#_):not(#_) .nb2 #nb-annuler{border-radius:14px 0 0 14px;margin-left:auto}
-html:root body:not(#_):not(#_):not(#_) .nb2 #nb-enregistrer{border-radius:0 14px 14px 0}
-html:root body:not(#_):not(#_):not(#_) .nb2 #nb-enregistrer::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 70%,#000)}
-html:root body:not(#_):not(#_):not(#_) .nb2 :is(#nb-annuler,#nb-enregistrer):is(:hover,:focus-visible){z-index:1;color:#000;background:color-mix(in srgb,var(--h-or) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
-html:root body:not(#_):not(#_):not(#_) .nb2 .nb-actes{gap:0}
-html:root body:not(#_):not(#_):not(#_) .nb2 .nb-actes .nb-suppr{margin-right:auto}
-html:root body:not(#_):not(#_):not(#_) .nb2 #nb-enregistrer::before{inset:11px auto 11px 0;height:auto;width:1px}
-html:root body:not(#_):not(#_):not(#_) .nb2 .nb-actes:has(:is(#nb-annuler,#nb-enregistrer):hover) #nb-enregistrer::before{opacity:0}
-html:root body:not(#_):not(#_):not(#_) .nb2 .nb-actes #nb-enregistrer{position:relative!important}
-html:root body:not(#_):not(#_):not(#_) .nb2 #nb-enregistrer::before{transform:none}
-/* le menu de la catégorie passe au-dessus de la fenêtre de note */
-html body .trad-menu.cat-menu-n{z-index:400}
-html body .nb2-cat .note-sel{cursor:pointer}
-html body .nb2-cat .note-sel:focus-visible{outline:none}
-html body .nb2-cat .note-sel:focus-visible select{border-color:var(--h-or)}
 /* le titre d'une note, sur sa propre ligne dans « Mes notes » */
 html body .nzm-row .nzm-ti{grid-column:1/-1;display:block;margin:6px 0 2px;font-family:var(--h-titre);font-size:22px;font-weight:500;line-height:1.2;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:44px}
 @media(max-width:600px){html body .nzm-row .nzm-ti{padding-right:0}}
@@ -1161,9 +1098,7 @@ html body .nb2 .nb2-ti,html body .nb2 .nb2-ti:focus{font-size:calc(26px*var(--lv
 /* ── LA NOTE EN PLEINE PAGE ──
    Une note ouverte prend tout l'écran, sur fond noir, sans fenêtre ni cadre
    (Emmanuel : « plus de cadre ou de fenêtre désormais ») ; son contenu tient
-   dans la colonne de lecture du site, centrée. En bas à gauche, une
-   corbeille, en blanc comme les autres actions qui jettent, supprime la
-   note. */
+   dans la colonne de lecture du site, centrée. */
 html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile{padding:0;background:#000;-webkit-backdrop-filter:none;backdrop-filter:none;align-items:stretch;justify-content:stretch}
 html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .note-boite.nb2{
   display:flex;flex-direction:column;box-sizing:border-box;width:100%;max-width:none;height:100%;max-height:none;margin:0;
@@ -1171,9 +1106,6 @@ html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .note-boite.nb2{
   overflow-y:auto;border:0;border-radius:0;background:#000;box-shadow:none;clip-path:none;
 }
 html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .nb2 .nb-zone{flex:1 0 200px;resize:none}
-html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .nb2 .nb-suppr,
-html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .nb2 .nb-suppr:is(:hover,:focus-visible){display:inline-flex;align-items:center;color:var(--h-t2);text-shadow:none}
-html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .nb2 .nb-suppr:is(:hover,:focus-visible){color:#fff}
 @media(max-width:720px){
   html:root body:not(#_):not(#_):not(#_):not(#_) #note-voile .note-boite.nb2{padding:24px 18px calc(16px + env(safe-area-inset-bottom))}
 }
@@ -1331,3 +1263,17 @@ html body .nd-texte em{font-style:italic}
    règle ne vaut que pour une page assez large et un pointeur précis, comme le
    réglage de la taille du texte. */
 @media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.33}}
+
+/* ── LA FEUILLE DES ⋯, COMME LES MÉDITATIONS PRÉCÉDENTES ──
+   La feuille des ⋯ (notes et catégories de « Mes notes ») prend l'allure de la
+   fenêtre des méditations précédentes de l'accueil (Emmanuel) : le noir
+   pur, le titre souligné d'un trait à l'accent qui s'efface vers les deux
+   bords, et chaque pictogramme dans un cadre carré, sans fond ni coin
+   coupé, l'icône en blanc, qui passe à l'accent au survol. */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) #m-choix>.modal{background:#000}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) #m-choix :is(.modal-titre,.modal-title)::after{left:-30px!important;width:calc(100% + 140px)!important;background:linear-gradient(90deg,transparent,var(--h-or) 50%,transparent)!important}
+@media(max-width:720px){html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) #m-choix :is(.modal-titre,.modal-title)::after{left:-22px!important;width:calc(100% + 88px)!important}}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) #m-choix .choix .cx-ic,
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) #m-choix .choix.del .cx-ic{width:44px;height:44px;color:#fff;background:none;box-shadow:inset 0 0 0 1px var(--h-l2);clip-path:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) #m-choix .choix:is(:hover,:focus-visible) .cx-ic:not(:empty),
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) #m-choix .choix.del:is(:hover,:focus-visible) .cx-ic{color:var(--h-or);background:none;box-shadow:inset 0 0 0 1px var(--h-or)}

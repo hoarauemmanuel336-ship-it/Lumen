@@ -60,14 +60,18 @@ html body #sel-all:empty{display:none}
 /* ── 4. LES SECTIONS ──
    Chaque section est un cadre : son nom en sur-titre dans l'en-tête, le
    nombre de catégories dans une petite case, puis ses catégories en
-   rangées séparées de filets. */
+   rangées séparées de filets. Le cadre n'a que son filet, sans fond
+   (Emmanuel : le fond ne doit pas être rempli) ; seule la ligne de titre
+   prend un gris à peine marqué, pour se détacher des catégories quand la
+   section est ouverte (Emmanuel). */
 html body .sec{
-  margin:0 0 16px;border:1px solid var(--h-l1);border-radius:0;background:var(--h-s1);
+  margin:0 0 16px;border:1px solid var(--h-l1);border-radius:0;background:none;
   overflow:hidden;transition:border-color .3s;
 }
 html body .sec:hover{border-color:var(--h-l2)}
 html body .sec-head,html body .sec:first-child .sec-head{
   gap:6px;min-height:56px;padding:10px 12px 10px 20px;border-bottom:0;transition:background .2s;
+  background:rgba(255,255,255,.045);
 }
 html body .sec-head:hover{background:var(--h-s2)}
 html body .sec-nom{font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
@@ -97,7 +101,7 @@ html body .sec:not(.open) .sec-corps{border-top:0}
 html body .sec-vide{padding:18px 20px;font-family:var(--h-ui);font-size:13.5px;line-height:1.55;color:var(--h-t3)}
 
 /* sans section, la liste entière prend le même cadre */
-html body #cat-list:has(>.cat){border:1px solid var(--h-l1);border-radius:0;background:var(--h-s1);overflow:hidden}
+html body #cat-list:has(>.cat){border:1px solid var(--h-l1);border-radius:0;background:none;overflow:hidden}
 
 /* ── 5. LES CATÉGORIES ──
    Des rangées aérées : la case, le nom en Cormorant, la barre de
@@ -215,7 +219,7 @@ html body #app .reset-link:hover{color:var(--rouge);background:color-mix(in srgb
 /* ── 9. LA CORBEILLE ──
    Le même cadre que les sections ; ses versets en rangées, leurs deux
    actions en petits boutons crème. */
-html body #trash-block{border:1px solid var(--h-l1);border-radius:0;background:var(--h-s1);overflow:hidden}
+html body #trash-block{border:1px solid var(--h-l1);border-radius:0;background:none;overflow:hidden}
 html body .trash-body{padding:0 12px 16px;border-top:1px solid var(--h-l1)}
 html body .trash-item{gap:14px;padding:12px 8px;border-top:1px solid var(--h-l1)}
 html body .trash-vref{font-family:var(--h-titre);font-size:17px;font-weight:500;color:#fff}

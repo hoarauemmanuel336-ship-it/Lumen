@@ -53,7 +53,11 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
 .partie{margin:26px 0 0}
 .nom{font-family:'EB Garamond',Georgia,serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin:0 0 8px;line-height:1.5}
 .nom .ref{letter-spacing:.04em;text-transform:none;font-size:15px;color:var(--t3);margin-left:10px}
-.sous{font-family:'EB Garamond',Georgia,serif;font-size:calc(17px*var(--lvz,1));font-style:italic;color:var(--t1);margin:-2px 0 8px}
+/* le titre d'une hymne, d'une lecture ou d'un texte des Pères : un titre
+   droit, dans la police des titres, en crème forte (la crème des éléments
+   moyens), au-dessus du texte blanc, pour qu'il ne se confonde pas avec la
+   première ligne (Emmanuel) */
+.sous{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;font-weight:500;line-height:1.15;color:#d3ae6a;margin:0 0 14px}
 /* le texte de l'office, justifié aux deux bords comme la Bible du site */
 .texte p{margin:0 0 10px;text-align:justify;hyphens:auto;-webkit-hyphens:auto;color:var(--t1)}
 .texte p:last-child{margin-bottom:0}
@@ -73,6 +77,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
 @media (max-width:600px){
   h1{font-size:33px}
   .office h2{font-size:26px}
+  .sous{font-size:25px}
   .modes{gap:4px 20px}
   .mode{font-size:13px;letter-spacing:.14em;padding-bottom:11px}
   /* la Bible du site passe à 18 px sur téléphone : l'office aussi */

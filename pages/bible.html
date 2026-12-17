@@ -423,18 +423,10 @@ body.sel-active #sel-barre{display:block}
 #note-voile{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:none;align-items:flex-start;justify-content:center;padding:90px 20px 40px;overflow-y:auto}
 #note-voile.ouvert{display:flex}
 .note-boite{width:100%;max-width:620px;background:var(--encre);box-shadow:inset 0 0 0 1px var(--filet),inset 0 1px 0 rgba(231,224,207,.05);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%);padding:34px 36px;animation:rise .4s ease both}
-.nb-titre{font-family:var(--display);font-weight:400;font-size:27px;margin-bottom:16px}
 .nb-refs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 /* une seule surface : pas de cadre dans le cadre */
 .nb-zone{width:100%;min-height:320px;background:none;border:none;padding:2px 0 0;font-size:17.5px;line-height:1.6;outline:none;resize:none}
 .nb-zone::placeholder{color:rgba(255,255,255,.3);font-style:italic}
-.nb-actes{display:flex;align-items:center;gap:24px;margin-top:20px}
-.nb-btn{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--pa);cursor:pointer;transition:color .3s;padding:6px 0}
-.nb-btn:hover{color:var(--or-pale)}
-.nb-btn.principal{color:var(--or)}
-.nb-btn.principal:hover{color:var(--or-pale)}
-.nb-suppr{margin-left:auto;color:var(--parchemin-att)}
-.nb-cat-lab{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45)}
 
 /* — Compte / synchronisation — */
 .sync-ligne{box-sizing:border-box;max-width:760px;margin:22px auto 0;font-size:14px;line-height:1.6;font-style:italic;color:rgba(255,255,255,.42)}
@@ -469,9 +461,6 @@ input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit
 .notes-scat-nom{flex:0 1 auto;min-width:0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.66);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .notes-scat-nom::before{content:"";display:inline-block;width:14px;height:1px;background:rgba(231,224,207,.34);vertical-align:middle;margin-right:11px}
 .notes-sgroupe{box-sizing:border-box;max-width:760px;margin:0 auto;padding-left:18px}
-.note-depl{background:#0b0b0b;border:1px solid var(--filet-f);color:#fff;font:inherit;font-size:13px;padding:5px 26px 5px 8px;outline:none;max-width:230px;appearance:none;-webkit-appearance:none;cursor:pointer}
-.note-sel{position:relative;display:inline-block}
-.note-sel::after{content:"›";position:absolute;right:9px;top:50%;transform:translateY(-50%) rotate(90deg);color:rgba(231,224,207,.6);pointer-events:none;font-size:14px;line-height:1}
 @media(max-width:720px){
   .notes-rech{margin-top:20px;font-size:16px;padding:10px 2px 10px 27px;background-size:15px 15px}
   .notes-btn{padding:11px 1px;font-size:11px;letter-spacing:.14em;gap:8px}
@@ -493,12 +482,8 @@ input[type="search"]::-webkit-search-cancel-button,input[type="search"]::-webkit
   /* feuille de note : plein écran, la zone d'écriture prend toute la place */
   #note-voile{padding:0;align-items:stretch;overflow:hidden}
   .note-boite{max-width:none;height:100vh;max-height:100vh;clip-path:none;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;padding:20px 18px calc(16px + env(safe-area-inset-bottom))}
-  .nb-titre{flex:0 0 auto;font-size:23px;margin-bottom:12px}
   .nb-refs{flex:0 0 auto;margin-bottom:12px;max-height:22vh;overflow-y:auto}
   .nb-zone{flex:1 1 auto;min-height:0;resize:none;font-size:17px}
-  .nb-actes{flex:0 0 auto;margin-top:12px;gap:12px}
-  .nb-btn{padding:13px 4px}
-  .note-depl{max-width:none;flex:1;font-size:14px;padding:10px 26px 10px 10px}
 }
 @supports(height:100dvh){@media(max-width:720px){.note-boite{height:100dvh;max-height:100dvh}}}
 .ab-boite{width:100%;max-width:400px;background:var(--encre);border:1px solid var(--filet);padding:32px 34px;animation:rise .4s ease both}
@@ -681,20 +666,15 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     </div>
   </div>
   <div id="note-voile">
-    <div class="note-boite nb2" role="dialog" aria-modal="true" aria-labelledby="nb-titre">
-      <div class="nb2-tete">
-        <div class="nb-titre" id="nb-titre">Note</div>
-        <div class="nb2-cat"><span class="nb-cat-lab">Catégorie</span><span class="note-sel"><select class="note-depl" id="nb-cat"></select></span></div>
+    <div class="note-boite nb2" role="dialog" aria-modal="true" aria-label="Note">
+      <div class="nb2-barre">
+        <span class="nb2-retour" id="nb-retour" role="button" tabindex="0">← Les notes</span>
+        <span class="nb2-dr"><span class="nb2-etat" id="nb-etat" aria-live="polite"></span><span class="nt-menu nb2-menu" id="nb-menu" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false" aria-label="Catégorie et actions de la note">⋯</span></span>
       </div>
       <div class="nb-refs" id="nb-refs"></div>
       <div class="nb2-verset" id="nb-verset"></div>
-      <input class="nb2-ti" id="nb-ti" type="text" placeholder="Titre (facultatif)" autocomplete="off" spellcheck="true" aria-label="Titre de la note">
-      <textarea class="nb-zone" id="nb-zone" placeholder="Écrire la note…"></textarea>
-      <div class="nb-actes">
-        <span class="nb-btn nb-suppr" id="nb-supprimer" role="button" tabindex="0" aria-label="Supprimer la note" title="Supprimer la note"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V5.2c0-.4.3-.7.7-.7h3.6c.4 0 .7.3.7.7V7M6.5 7l.9 11.6c.1.8.7 1.4 1.5 1.4h6.2c.8 0 1.4-.6 1.5-1.4L17.5 7M10.2 10.5v6M13.8 10.5v6"/></svg></span>
-        <span class="nb-btn" id="nb-annuler" role="button" tabindex="0">Annuler</span>
-        <span class="nb-btn principal" id="nb-enregistrer" role="button" tabindex="0">Enregistrer</span>
-      </div>
+      <input class="nb2-ti" id="nb-ti" type="text" placeholder="Titre" autocomplete="off" spellcheck="true" aria-label="Titre de la note">
+      <textarea class="nb-zone" id="nb-zone" placeholder="Écrire la note…" aria-label="Texte de la note"></textarea>
     </div>
   </div>
 
@@ -1393,51 +1373,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     window.addEventListener('scroll', function(){ if (m.classList.contains('ouvert')) ferme(); }, { passive: true });
     window.addEventListener('resize', function(){ if (m.classList.contains('ouvert')) place(); });
   })();
-  /* ───────── Le choix de la catégorie d'une note, sans la liste du système ─────────
-     La liste déroulante du navigateur s'ouvre en bleu : la case garde son
-     allure, mais un clic ouvre le même petit menu que celui de la traduction. */
-  (function(){
-    var sel = document.getElementById('nb-cat'); if (!sel) return;
-    var boite = sel.parentNode;
-    sel.tabIndex = -1; sel.style.pointerEvents = 'none';
-    boite.setAttribute('role', 'button'); boite.tabIndex = 0; boite.setAttribute('aria-haspopup', 'true');
-    var m = document.createElement('div');
-    m.className = 'trad-menu cat-menu-n'; m.setAttribute('role', 'menu');
-    document.body.appendChild(m);
-    function rend(){
-      var h = '';
-      for (var i = 0; i < sel.options.length; i++) {
-        var o = sel.options[i], on = o.value === sel.value;
-        h += '<span class="tm-o' + (on ? ' on' : '') + '" data-v="' + esc(o.value) + '" role="menuitemradio" aria-checked="' + on + '" tabindex="0">'
-           + '<span>' + esc(o.textContent) + '</span><i class="coche-trait" aria-hidden="true"></i></span>';
-      }
-      /* « + » devant ce qui crée : la catégorie se crée ici, sans quitter la
-         note (Emmanuel : on la classait dans une catégorie existante, sans pouvoir en créer) */
-      h += '<span class="tm-o tm-nouv" data-nouv="1" role="menuitem" tabindex="0"><span>+ Nouvelle cat\u00e9gorie</span></span>';
-      m.innerHTML = h;
-    }
-    function ouvre(){
-      rend(); m.classList.add('ouvert');
-      var Z = zp(), r = boite.getBoundingClientRect();
-      m.style.minWidth = Math.round(r.width / Z) + 'px';
-      var w = m.offsetWidth * Z;
-      m.style.left = Math.round(Math.max(10 * Z, Math.min(r.right - w, window.innerWidth - w - 10 * Z)) / Z) + 'px';
-      m.style.top = Math.round((r.bottom + 8 * Z) / Z) + 'px';
-    }
-    function ferme(){ m.classList.remove('ouvert'); }
-    boite.addEventListener('click', function(e){ e.stopPropagation(); m.classList.contains('ouvert') ? ferme() : ouvre(); });
-    boite.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.preventDefault(); ouvre(); var f = m.querySelector('.tm-o'); if (f) f.focus(); } });
-    m.addEventListener('click', function(e){
-      var o = e.target.closest('.tm-o'); if (!o) return;
-      if (o.getAttribute('data-nouv')) { e.stopPropagation(); ferme(); ouvreCat({ mode: 'new', depuisNote: true }); return; }
-      e.stopPropagation(); sel.value = o.getAttribute('data-v');
-      sel.dispatchEvent(new Event('change', { bubbles: true })); ferme(); boite.focus();
-    });
-    m.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { var o = e.target.closest('.tm-o'); if (o) { e.preventDefault(); o.click(); } } });
-    document.addEventListener('click', function(e){ if (m.classList.contains('ouvert') && !m.contains(e.target)) ferme(); });
-    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && m.classList.contains('ouvert')) { e.stopPropagation(); ferme(); boite.focus(); } }, true);
-  })();
-
   /* ───────── Références : analyse de « Matthieu 7:6-8 » ─────────
      LA RECHERCHE EST UNE SEULE ET MÊME CHOSE PARTOUT. Cette analyse existe en
      trois copies qui changent toujours ensemble, à l'identique : ici (loupe
@@ -1965,39 +1900,70 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     ecritTech('meta', { meta: true, m: CATS_M, cats: CATS, t: CATS_T });
   }
   function catParId(id){ for (var i = 0; i < CATS.length; i++) if (CATS[i].id === id) return CATS[i]; return null; }
-  function optionsCats(actuel){
-    var o = '<option value=""' + (!actuel ? ' selected' : '') + '>Non class\u00e9e</option>';
-    CATS.filter(function(c){ return !c.parent; }).forEach(function(c){
-      o += '<option value="' + c.id + '"' + (actuel === c.id ? ' selected' : '') + '>' + esc(c.nom) + '</option>';
-      CATS.filter(function(x){ return x.parent === c.id; }).forEach(function(x){
-        o += '<option value="' + x.id + '"' + (actuel === x.id ? ' selected' : '') + '>\u2014 ' + esc(x.nom) + '</option>';
-      });
-    });
-    return o;
-  }
   var noteEnCours = null;
   function ouvreNote(note){
     noteEnCours = note;
-    /* ── LA FICHE D'UNE NOTE (Emmanuel) ──
-       En tête, « Nouvelle note » ou « Note » en petites capitales, la catégorie
-       à droite ; puis le passage annoté, sa référence en grand et son texte
-       cité dessous ; enfin la page où l'on écrit, sans cadre, et les actions en
-       bas, la corbeille à gauche. La note prend tout l'écran, sans fenêtre
-       (Emmanuel : « plus de cadre ou de fenêtre »). */
-    document.getElementById('nb-titre').textContent = note.id ? 'Note' : 'Nouvelle note';
+    /* ── LA PAGE D'UNE NOTE (Emmanuel) ──
+       La note prend tout l'écran, sans fenêtre ni cadre (Emmanuel : « plus de
+       cadre ou de fenêtre ») et s'enregistre seule pendant qu'on écrit, comme
+       les notes du téléphone (choix d'Emmanuel) : ni « Enregistrer » ni
+       « Annuler ». En haut, « ← Les notes » (ou « ← Le chapitre » depuis la
+       lecture) pour revenir, et à droite « Enregistrée » puis les ⋯ : la
+       catégorie, la copie du texte, la suppression. La catégorie ne s'affiche
+       pas sur la page (Emmanuel). Puis le passage annoté, sa référence en
+       grand et son texte cité dessous, le titre et le texte. */
+    document.getElementById('nb-retour').textContent = location.hash === '#notes' ? '\u2190 Les notes' : '\u2190 Le chapitre';
     document.getElementById('nb-refs').innerHTML = (note.refs || []).map(function(g){
       return '<span class="nb2-ref">' + esc(libelle(g)) + '</span>';
     }).join('<span class="nb2-sep">\u00b7</span>');
     /* le passage annoté, dans la traduction en cours (celle de la page de
-       lecture et de « Mes notes ») ; la fiche n'a pas son propre choix */
+       lecture et de « Mes notes ») ; la page n'a pas son propre choix */
     citeNote(note);
     document.getElementById('nb-ti').value = note.ti || '';
     document.getElementById('nb-zone').value = note.t || '';
-    document.getElementById('nb-cat').innerHTML = optionsCats(note.c || '');
-    document.getElementById('nb-supprimer').style.display = note.id ? '' : 'none';
+    document.getElementById('nb-etat').textContent = '';
     document.getElementById('note-voile').classList.add('ouvert');
     document.getElementById('nb-zone').focus();
   }
+  /* ── L'ENREGISTREMENT AUTOMATIQUE ──
+     Un instant après la dernière frappe, et toujours en quittant la note.
+     Une note nouvelle n'existe qu'à partir de son premier mot : ouverte puis
+     quittée sans rien écrire, elle n'est pas créée. Une note sans verset
+     que l'on vide entièrement disparaît en la quittant, comme sur le
+     téléphone. */
+  var nbMinuterie = null;
+  function enregistreNote(){
+    clearTimeout(nbMinuterie); nbMinuterie = null;
+    if (!noteEnCours) return;
+    var t = document.getElementById('nb-zone').value.trim();
+    var ti = document.getElementById('nb-ti').value.trim();
+    if (!noteEnCours.id && !t && !ti) return;
+    if (noteEnCours.id && t === String(noteEnCours.t || '').trim() && ti === String(noteEnCours.ti || '').trim() && !noteEnCours.aSauver) return;
+    var maintenant = new Date().toISOString(), trouvee = false;
+    if (noteEnCours.id) {
+      for (var i = 0; i < NOTES.length; i++) if (NOTES[i].id === noteEnCours.id) {
+        NOTES[i].t = t; NOTES[i].ti = ti; NOTES[i].m = maintenant; NOTES[i].c = noteEnCours.c || ''; cloudSet(NOTES[i]);
+        trouvee = true;
+      }
+    }
+    /* la note a pu être supprimée ailleurs (autre onglet, autre appareil)
+       pendant qu'on l'écrivait : le texte tapé n'est pas perdu, il devient une
+       note nouvelle, sous un nouvel identifiant */
+    if (!trouvee) {
+      var n = { id: String(Date.now()), d: noteEnCours.d || maintenant, m: maintenant, t: t, ti: ti, refs: noteEnCours.refs || [], c: noteEnCours.c || '', tr: noteEnCours.tr || TRAD };
+      NOTES.unshift(n); cloudSet(n);
+      noteEnCours.id = n.id; noteEnCours.d = n.d;
+    }
+    noteEnCours.t = t; noteEnCours.ti = ti; noteEnCours.aSauver = false;
+    sauveNotes(); marqueNotes();
+    document.getElementById('nb-etat').textContent = 'Enregistr\u00e9e';
+  }
+  function noteFrappe(){
+    document.getElementById('nb-etat').textContent = '';
+    clearTimeout(nbMinuterie); nbMinuterie = setTimeout(enregistreNote, 700);
+  }
+  document.getElementById('nb-zone').addEventListener('input', noteFrappe);
+  document.getElementById('nb-ti').addEventListener('input', noteFrappe);
   function citeNote(note){
     var ve = document.getElementById('nb-verset');
     var refs = (note.refs || []).filter(function(g){ return g && g.slug && g.ch; });
@@ -2020,21 +1986,20 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var l = Object.keys(manque);
     if (l.length) Promise.all(l.map(livreDataSur)).then(remplit);
   }
-  /* Un texte tapé et non enregistré ne se perd pas d'un Échap ou d'un clic à
-     côté de la fiche : on demande d'abord. « force » (vrai) ferme sans rien
-     demander, après un enregistrement ou une suppression. */
-  function noteModifiee(){
-    if (!noteEnCours) return false;
-    var z = document.getElementById('nb-zone');
-    return z.value.trim() !== String(noteEnCours.t || '').trim()
-        || document.getElementById('nb-ti').value.trim() !== String(noteEnCours.ti || '').trim();
-  }
-  function fermeNote(force){
-    if (force !== true && noteModifiee()) {
-      ouvreConf({ titre: 'Abandonner les modifications ?', texte: 'Le texte de cette note n\u2019a pas \u00e9t\u00e9 enregistr\u00e9.', bouton: 'Abandonner', suite: function(){ fermeNote(true); } });
-      return;
+  /* Quitter la note l'enregistre d'abord ; vidée entièrement, une note
+     sans verset disparaît. */
+  function fermeNote(){
+    if (!noteEnCours) return;
+    fermeBulleNote();
+    enregistreNote();
+    var n = noteEnCours;
+    if (n.id && !String(n.t || '').trim() && !String(n.ti || '').trim() && !(n.refs || []).length) {
+      cloudDel(n.id);
+      NOTES = NOTES.filter(function(x){ return x.id !== n.id; });
+      sauveNotes(); marqueNotes();
     }
     document.getElementById('note-voile').classList.remove('ouvert'); noteEnCours = null;
+    if (location.hash === '#notes') vueNotes(filtreNotes);
   }
   var catEnCours = null;
   function ouvreCat(o){
@@ -2062,8 +2027,9 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     } else {
       var nouv = { id: 'c' + Date.now(), nom: nom, parent: catEnCours.mode === 'sub' ? catEnCours.parent : '' };
       CATS.push(nouv);
-      /* créée depuis la fiche d'une note : la note la prend aussitôt */
-      if (catEnCours.depuisNote && noteEnCours) document.getElementById('nb-cat').innerHTML = optionsCats(nouv.id);
+      /* créée depuis la bulle des ⋯ d'une note ouverte : la note la prend
+         aussitôt */
+      if (catEnCours.depuisNote && noteEnCours) { noteEnCours.c = nouv.id; noteEnCours.aSauver = true; enregistreNote(); }
     }
     sauveCats(); fermeCat();
     if (location.hash === '#notes') vueNotes();
@@ -2541,7 +2507,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   function couleurNom(hex){
     for (var i = 0; i < LVF_COUL.length; i++) if (LVF_COUL[i][0] === hex) return LVF_COUL[i][1];
     for (var j = 0; j < LVF_COUL_ANC.length; j++) if (LVF_COUL_ANC[j][0] === hex) return LVF_COUL_ANC[j][1];
-    return 'Couleur libre ' + hex.toUpperCase();
+    /* une couleur choisie hors de la palette s'appelle simplement « Couleur
+       libre » : son code ne dit rien au lecteur, la pastille montre la
+       teinte (Emmanuel) */
+    return 'Couleur libre';
   }
   /* la couleur du groupe passe au CSS (trait à gauche, filet, halo) : la
      pastille n'est pas seule à la porter */
@@ -2714,8 +2683,123 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   actifId('conf-ann', fermeConf);
   document.getElementById('conf-voile').addEventListener('click', function(e){ if (e.target === this) fermeConf(); });
 
-  actifId('nb-annuler', fermeNote);
-  document.getElementById('note-voile').addEventListener('click', function(e){ if (e.target === this) fermeNote(); });
+  actifId('nb-retour', fermeNote);
+  /* ── LA BULLE DES ⋯ DE LA NOTE OUVERTE ──
+     Les ⋯ de la note ouvrent une petite bulle accrochée sous eux, comme le
+     menu de la traduction (Emmanuel : « garder un truc de ce genre-là ») :
+     en haut les catégories, celle de la note cochée, et « + Nouvelle
+     catégorie » ; sous un filet un peu plus marqué, sans espace (Emmanuel),
+     la copie du texte et la suppression, une
+     fois la note enregistrée. Choisir une catégorie range aussitôt la note.
+     La bulle est sur le noir de la page, sans fond plein (Emmanuel). */
+  var nbBulle = document.createElement('div');
+  nbBulle.className = 'trad-menu nb-bulle'; nbBulle.setAttribute('role', 'menu');
+  document.body.appendChild(nbBulle);
+  function bulleOption(attr, v, nom, on){
+    return '<span class="tm-o' + (on ? ' on' : '') + '" ' + attr + '="' + esc(v) + '" role="' + (on === undefined ? 'menuitem' : 'menuitemradio') + '"'
+      + (on === undefined ? '' : ' aria-checked="' + on + '"') + ' tabindex="0"><span>' + esc(nom) + '</span>'
+      + (on === undefined ? '' : '<i class="coche-trait" aria-hidden="true"></i>') + '</span>';
+  }
+  function ouvreBulleNote(){
+    if (!noteEnCours) return;
+    var act = noteEnCours.c || '', h = '<div class="nb-cats-boite"><span class="nb-fl nb-fl-h" data-bfl="-1" aria-hidden="true">' + IC_FL_H + '</span><div class="nb-cats">' + bulleOption('data-bc', '', 'Non class\u00e9e', act === '');
+    CATS.filter(function(c){ return !c.parent; }).forEach(function(c){
+      h += bulleOption('data-bc', c.id, c.nom, act === c.id);
+      CATS.filter(function(x){ return x.parent === c.id; }).forEach(function(x){ h += bulleOption('data-bc', x.id, c.nom + ' \u203a ' + x.nom, act === x.id); });
+    });
+    h += '</div><span class="nb-fl nb-fl-b" data-bfl="1" aria-hidden="true">' + IC_FL_B + '</span></div>' + bulleOption('data-bnouv', '1', '+ Nouvelle cat\u00e9gorie');
+    if (noteEnCours.id) h += bulleOption('data-bcop', '1', 'Copier le texte').replace('class="tm-o"', 'class="tm-o tm-act1"') + bulleOption('data-bsup', '1', 'Supprimer');
+    nbBulle.innerHTML = h;
+    nbBulle.classList.add('ouvert');
+    var b = document.getElementById('nb-menu'); b.setAttribute('aria-expanded', 'true');
+    var Z = zp(), r = b.getBoundingClientRect(), w = nbBulle.offsetWidth * Z;
+    var gauche = Math.max(10 * Z, Math.min(r.right - w, window.innerWidth - w - 10 * Z));
+    nbBulle.style.left = Math.round(gauche / Z) + 'px';
+    nbBulle.style.top = Math.round((r.bottom + 10 * Z) / Z) + 'px';
+    nbBulle.style.setProperty('--pointe', Math.round((r.left + r.width / 2 - gauche) / Z - 5) + 'px');
+    /* beaucoup de catégories : la liste des catégories défile seule dans la
+       bulle, « + Nouvelle catégorie » et les actions restent visibles, et la
+       bulle ne dépasse jamais le bas de l'écran ; la catégorie de la note
+       est amenée en vue */
+    var liste = nbBulle.querySelector('.nb-cats'), reste = nbBulle.offsetHeight - liste.offsetHeight;
+    var place = (window.innerHeight - r.bottom) / Z - 26 - reste;
+    liste.style.maxHeight = Math.max(120, Math.min(place, 330)) + 'px';
+    var coche = liste.querySelector('.tm-o.on');
+    if (coche && coche.offsetTop + coche.offsetHeight > liste.clientHeight) liste.scrollTop = coche.offsetTop - liste.clientHeight / 2 + coche.offsetHeight / 2;
+    liste.addEventListener('scroll', function(){ marqueDefile(liste); }, { passive: true });
+    marqueDefile(liste);
+  }
+  /* ce qui reste à voir dans la liste des catégories se signale : le bord
+     concerné s'estompe et porte un petit chevron (Emmanuel : « comment on
+     voit que c'est défilable ? ») */
+  var IC_FL_H = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg>';
+  var IC_FL_B = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+  function marqueDefile(l){
+    var boite = l.parentNode;
+    boite.classList.toggle('plus-haut', l.scrollTop > 2);
+    boite.classList.toggle('plus-bas', l.scrollTop + l.clientHeight < l.scrollHeight - 2);
+  }
+  /* Les flèches avancent d'une page exactement (Emmanuel) : vers le bas, la
+     dernière catégorie visible, même en partie, devient la première ; vers
+     le haut, la première visible devient la dernière ; au bout de la liste,
+     on s'arrête simplement au bord. La liste se fait aussi défiler à la
+     main, au doigt ou à la molette. */
+  function defileCats(sens){
+    var l = nbBulle.querySelector('.nb-cats'); if (!l) return;
+    var os = l.querySelectorAll('.tm-o'), haut = l.scrollTop, bas = haut + l.clientHeight, cible = null, i;
+    if (sens > 0) {
+      for (i = 0; i < os.length; i++) if (os[i].offsetTop < bas - 1 && os[i].offsetTop + os[i].offsetHeight > bas - 1) { cible = os[i].offsetTop; break; }
+      if (cible === null || cible <= haut) cible = haut + l.clientHeight;
+    } else {
+      for (i = 0; i < os.length; i++) if (os[i].offsetTop <= haut + 1 && os[i].offsetTop + os[i].offsetHeight > haut + 1) { cible = os[i].offsetTop + os[i].offsetHeight - l.clientHeight; break; }
+      if (cible === null || cible >= haut) cible = haut - l.clientHeight;
+    }
+    l.scrollTo({ top: Math.max(0, Math.min(cible, l.scrollHeight - l.clientHeight)), behavior: 'smooth' });
+  }
+  function fermeBulleNote(){
+    if (!nbBulle.classList.contains('ouvert')) return false;
+    nbBulle.classList.remove('ouvert'); nbBulle.innerHTML = '';
+    document.getElementById('nb-menu').setAttribute('aria-expanded', 'false');
+    return true;
+  }
+  function supprimeNoteOuverte(){
+    if (!noteEnCours || !noteEnCours.id) return;
+    var mort = noteEnCours.id;
+    ouvreConf({ titre: 'Supprimer la note', texte: 'Cette note sera retir\u00e9e de tous vos appareils.', bouton: 'Supprimer', suite: function(){
+      cloudDel(mort);
+      NOTES = NOTES.filter(function(n){ return n.id !== mort; });
+      sauveNotes(); marqueNotes();
+      clearTimeout(nbMinuterie); noteEnCours = null;
+      document.getElementById('note-voile').classList.remove('ouvert');
+      if (location.hash === '#notes') vueNotes(filtreNotes);
+    } });
+  }
+  actifId('nb-menu', function(e){
+    if (e && e.stopPropagation) e.stopPropagation();
+    if (!fermeBulleNote()) ouvreBulleNote();
+  });
+  nbBulle.addEventListener('click', function(e){
+    var fl = e.target.closest('[data-bfl]');
+    if (fl) { e.stopPropagation(); defileCats(+fl.getAttribute('data-bfl')); return; }
+    var o = e.target.closest('.tm-o'); if (!o) return;
+    e.stopPropagation();
+    if (o.hasAttribute('data-bc')) {
+      if (noteEnCours) { noteEnCours.c = o.getAttribute('data-bc'); noteEnCours.aSauver = true; enregistreNote(); }
+      fermeBulleNote(); return;
+    }
+    if (o.hasAttribute('data-bnouv')) { fermeBulleNote(); ouvreCat({ mode: 'new', depuisNote: true }); return; }
+    if (o.hasAttribute('data-bsup')) { fermeBulleNote(); supprimeNoteOuverte(); return; }
+    if (o.hasAttribute('data-bcop')) {
+      var txt = document.getElementById('nb-zone').value, lab = o.querySelector('span');
+      var fini = function(){ lab.textContent = 'Copi\u00e9 \u2713'; setTimeout(fermeBulleNote, 1100); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(fini).catch(function(){});
+      else { var ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(_){} ta.remove(); fini(); }
+    }
+  });
+  nbBulle.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { var o = e.target.closest('.tm-o'); if (o) { e.preventDefault(); o.click(); } } });
+  document.addEventListener('click', function(e){ if (nbBulle.classList.contains('ouvert') && !nbBulle.contains(e.target) && !e.target.closest('#nb-menu')) fermeBulleNote(); });
+  /* Échap referme d'abord la bulle, sans quitter la note */
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && fermeBulleNote()) { e.stopPropagation(); document.getElementById('nb-menu').focus(); } }, true);
   document.addEventListener('keydown', function(e){
     if (e.key !== 'Escape') return;
     /* la confirmation, si elle est ouverte, se ferme seule : sinon Échap
@@ -2732,49 +2816,14 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      était resté ouvert dans la Bible (recherche, compte, menus, IA) se
      referme, sinon le passage s'afficherait derrière (Emmanuel : « si j'ai
      déjà des choses qui se passent sur la page de la Bible, ça ne l'ouvre
-     pas »). Une note en cours de rédaction demande d'abord s'il faut
-     abandonner ses modifications, comme avec Échap ; une confirmation en
-     attente reste ouverte. */
+     pas »). Une note ouverte s'enregistre en se fermant, comme avec Échap ;
+     une confirmation en attente reste ouverte. */
   window.lvFermeFenetres = function(){
     if (document.getElementById('conf-voile').classList.contains('ouvert')) return;
     fermePalette(); fermeNoteDoc(); fermeNote(); fermeCat(); fermeAuth(); fermeOv('brech-voile'); fermeFragPop(); fermeMenu();
     document.getElementById('bacct-voile').classList.remove('ouvert');
     if (typeof qaFerme === 'function' && document.documentElement.classList.contains('qa-ouvert')) qaFerme();
   };
-  actifId('nb-enregistrer', function(){
-    if (!noteEnCours) return;
-    var t = document.getElementById('nb-zone').value.trim();
-    var ti = document.getElementById('nb-ti').value.trim();
-    if (!t && !ti && !(noteEnCours.refs || []).length) { fermeNote(true); return; }
-    var maintenant = new Date().toISOString();
-    var trouvee = false;
-    if (noteEnCours.id) {
-      for (var i = 0; i < NOTES.length; i++) if (NOTES[i].id === noteEnCours.id) {
-        NOTES[i].t = t; NOTES[i].ti = ti; NOTES[i].m = maintenant; NOTES[i].c = document.getElementById('nb-cat').value; cloudSet(NOTES[i]);
-        trouvee = true;
-      }
-    }
-    /* la note a pu être supprimée ailleurs (autre onglet, autre appareil)
-       pendant qu'on l'écrivait : le texte tapé n'est pas perdu, il devient une
-       note nouvelle, sous un nouvel identifiant */
-    if (!trouvee) {
-      var n = { id: String(Date.now()), d: noteEnCours.d || maintenant, m: maintenant, t: t, ti: ti, refs: noteEnCours.refs || [], c: document.getElementById('nb-cat').value, tr: noteEnCours.tr || TRAD };
-      NOTES.unshift(n); cloudSet(n);
-    }
-    sauveNotes(); marqueNotes(); fermeNote(true);
-    if (location.hash === '#notes') vueNotes(filtreNotes);
-  });
-  actifId('nb-supprimer', function(){
-    if (!noteEnCours || !noteEnCours.id) return;
-    var mort = noteEnCours.id;
-    ouvreConf({ titre: 'Supprimer la note', texte: 'Cette note sera retirée de tous vos appareils.', bouton: 'Supprimer', suite: function(){
-      cloudDel(mort);
-      NOTES = NOTES.filter(function(n){ return n.id !== mort; });
-      sauveNotes(); marqueNotes(); fermeNote(true);
-      if (location.hash === '#notes') vueNotes(filtreNotes);
-    } });
-  });
-
   /* ───────── Mes notes : un seul gestionnaire, posé une fois ─────────
      Tout passe par un gestionnaire unique sur « vue », qui survit à tous les
      rendus et répond de façon fiable au doigt ; des écouteurs posés élément par
@@ -3405,7 +3454,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     h += '<div class="sgm-modes" role="tablist">' + Object.keys(TRADS).map(function(k){
       return '<span class="sgm-mode' + (k === SG_ONGLET ? ' on' : '') + '" data-sgtab="' + esc(k) + '" role="tab" tabindex="0">' + esc(TRADS[k].nom) + '</span>';
     }).join('') + '</div>';
-    h += '<div class="sgm-tete"><span class="sgm-lbl">Mes signets</span></div>';
+    /* pas de titre « Mes signets » sous les onglets : la page le dit déjà,
+       comme Notes et Surlignages (Emmanuel) */
     var siens = parTrad[SG_ONGLET] || [];
     if (!siens.length) {
       h += '<div class="sg-vide sgm-vide">Aucun signet pour l’instant. Ouvre un chapitre et touche le ruban, '
