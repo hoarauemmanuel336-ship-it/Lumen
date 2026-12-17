@@ -2687,9 +2687,9 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   /* ── LA BULLE DES ⋯ DE LA NOTE OUVERTE ──
      Les ⋯ de la note ouvrent une petite bulle accrochée sous eux, comme le
      menu de la traduction (Emmanuel : « garder un truc de ce genre-là ») :
-     en haut les catégories, celle de la note cochée, et « + Nouvelle
-     catégorie » ; sous un filet un peu plus marqué, sans espace (Emmanuel),
-     la copie du texte et la suppression, une
+     en haut les catégories, celle de la note cochée ; sous un filet crème,
+     sans espace (Emmanuel), les boutons : « + Nouvelle catégorie », puis la
+     copie du texte et la suppression, une
      fois la note enregistrée. Choisir une catégorie range aussitôt la note.
      La bulle est sur le noir de la page, sans fond plein (Emmanuel). */
   var nbBulle = document.createElement('div');
@@ -2707,8 +2707,8 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       h += bulleOption('data-bc', c.id, c.nom, act === c.id);
       CATS.filter(function(x){ return x.parent === c.id; }).forEach(function(x){ h += bulleOption('data-bc', x.id, c.nom + ' \u203a ' + x.nom, act === x.id); });
     });
-    h += '</div><span class="nb-fl nb-fl-b" data-bfl="1" aria-hidden="true">' + IC_FL_B + '</span></div>' + bulleOption('data-bnouv', '1', '+ Nouvelle cat\u00e9gorie');
-    if (noteEnCours.id) h += bulleOption('data-bcop', '1', 'Copier le texte').replace('class="tm-o"', 'class="tm-o tm-act1"') + bulleOption('data-bsup', '1', 'Supprimer');
+    h += '</div><span class="nb-fl nb-fl-b" data-bfl="1" aria-hidden="true">' + IC_FL_B + '</span></div>' + bulleOption('data-bnouv', '1', '+ Nouvelle cat\u00e9gorie').replace('class="tm-o"', 'class="tm-o tm-act1"');
+    if (noteEnCours.id) h += bulleOption('data-bcop', '1', 'Copier le texte') + bulleOption('data-bsup', '1', 'Supprimer');
     nbBulle.innerHTML = h;
     nbBulle.classList.add('ouvert');
     var b = document.getElementById('nb-menu'); b.setAttribute('aria-expanded', 'true');

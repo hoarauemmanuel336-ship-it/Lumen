@@ -809,8 +809,9 @@ html body .nb2 .nb-zone::placeholder{color:var(--h-t4);font-style:italic}
   html body .nb2 .nb-zone{flex:1;min-height:0}
 }
 /* la bulle des ⋯ de la note ouverte, au-dessus de la note, sur le noir de
-   la page (Emmanuel : le fond ne doit pas être plein) ; un filet un peu plus
-   marqué, sans espace, sépare les catégories des actions */
+   la page (Emmanuel : le fond ne doit pas être plein) ; un filet crème bien
+   visible, sans espace, sépare les catégories des boutons (« + Nouvelle catégorie », copier,
+   supprimer) (Emmanuel) */
 html body .trad-menu.nb-bulle{z-index:400;max-width:min(320px,calc(100vw - 20px));background:#000;box-shadow:0 20px 46px rgba(0,0,0,.8)}
 html body .trad-menu.nb-bulle::before{background:#000}
 /* les catégories défilent seules quand elles sont nombreuses (hauteur posée
@@ -829,7 +830,7 @@ html body .nb-bulle .nb-fl{position:absolute;right:14px;z-index:2;display:none;a
 html body .nb-bulle .nb-fl-h{top:8px}
 html body .nb-bulle .nb-fl-b{bottom:8px}
 html body .nb-bulle .plus-haut .nb-fl-h,html body .nb-bulle .plus-bas .nb-fl-b{display:inline-flex}
-html body .nb-bulle .tm-o.tm-act1{border-top:1px solid var(--h-l3)}
+html body .trad-menu.nb-bulle .tm-o.tm-act1,html body .trad-menu.nb-bulle .tm-o.tm-act1:hover{border-top:1px solid color-mix(in srgb,var(--h-or) 55%,transparent)}
 
 /* ── LA RÉFÉRENCE CHOISIE AU SURVOL ──
    Rien ne s'allume à l'intérieur : seul le contour s'allume. La petite
