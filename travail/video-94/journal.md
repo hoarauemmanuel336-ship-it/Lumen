@@ -84,3 +84,6 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Prosterné : avant-bras posés à plat devant la tête.
 - silhouette() trace tout le contour en un seul tracé (une seule lueur) : pire instant ≤ 28 ms en mesures répétées.
 - Page refaite, polices sorties (aucune nouvelle), MP3 identique ; mesures : premier affichage 0,44-0,47 s (téléphone), console vide.
+
+## Retirée du site (18 décembre 2026, à la demande de l'utilisateur)
+- main eda3ef1 : "video": null pour les thèmes 34 et 94, lignes retirées de « Nouveautés et projets ». Les fichiers restent dans le coffre (videos/), le robot n'ayant pas d'espèce pour effacer une vidéo. Tout le travail (texte, audio, instants, film) reste sur cette branche pour une reprise.
