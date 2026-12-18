@@ -36,3 +36,31 @@
 4. Couleurs : veau d'or et feu de l'Horeb en blanc atténué (Dieu n'y est pas), brise légère en crème : d'accord ?
 5. Ajoutez-vous à la carte les lieux du point 7 ci-dessus (Pleiades), ou les place-je moi-même d'après la projection (il me faudrait sa formule exacte) ?
 6. Le rouleau, la tente, l'Horeb, Abraham en marche : les dessiner chez moi pour que vous les reportiez dans le dessin commun ?
+
+---
+
+## Composition (après l'harmonisation) : état au 18/12, 18 h 55
+
+**Fait, regardé en images (planches toutes les 2,5 s, puis gros plans), légèreté mesurée (moins de 27 ms partout de 301 à 484 s, machine chargée).**
+Scènes dans parties/20-ecole-israel.js, dans l'ordre :
+1. `m2-rouleau` 301,3–310,2 : rouleau qui se déroule sous C.source, écriture, puis la frise de 7 figures (Abraham, Jacob, Moïse, Miryam, Anne, David, Élie) avec leurs noms ; la caméra s'avance vers Abraham.
+2. `m2-abram` 310–327,8 : Harân, tente de poil de chèvre, troupeau, Saraï et Lot ; rayon de la lumière à « Le Seigneur dit à Abram » ; Genèse 12:1 puis 12:4 ; le départ.
+3. `m2-carte-abram` 327,5–336,3 : route crème Harân → Damas → Sichem → Hébron (Mambré), « CANAAN », zoom vers la mer Morte, Sodome en zone adoucie.
+4. `m2-sodome` 335,6–357,7 : Abraham sur la hauteur, la ville dans la plaine, la mer Morte ; 50 justes (points) et la suite 50 · 45 · 40 · 30 · 20 · 10 (10 en crème) ; plaide puis s'incline ; Genèse 18:27 ; la lumière passe par lui vers la ville (crème) ; « l'intercession ».
+5. `m2-jacob` 357,6–382,9 : nuit, torrent en blanc atténué, la lutte (poses publiées), l'éclat crème à la hanche, Genèse 32:27, « Israël » crème, l'homme se dissout dans l'aurore, soleil (disque blanc atténué), Jacob boite vers lui ; « un combat de la foi », « la persévérance » (crème).
+6. `m2-buisson` 382,6–393,9 : Moïse berger, troupeau, l'Horeb ; le buisson s'allume ; « Moïse ! Moïse ! » près du buisson, « Me voici. » + Exode 3:4 ; poing sur la poitrine.
+7. `m2-veau` 393,7–409,5 : la montagne et sa lumière au sommet, le camp, le veau d'or (blanc atténué) sur son socle, le peuple qui danse dos à la montagne ; Moïse sur le flanc, une main vers la lumière, l'autre vers le peuple ; rayon ; Exode 32:32.
+8. `m2-tente` 408,9–420,4 : le camp au loin, la tente de la rencontre, la colonne de nuée (lumière blanche en colonne), Moïse en face ; Exode 33:11.
+9. `m2-mediateur` 420–424,7 : le même espace que 7, le peuple tourné vers la montagne, la Croix crème atténuée derrière Moïse puis effacée.
+10. `m2-terre` 424,6–430,1 : collines de Juda, Jérusalem, le peuple qui monte en priant.
+11. `m2-david` 429,1–442,3 : David couronné danse avec la lyre, cortège ; la faute : il pose la lyre, se prosterne, revient à genoux mains levées, rayon ; Psaumes 51:12 et le cœur crème dans sa poitrine.
+12. `m2-temple` 441,6–450 : le Temple de Salomon en perspective (porche, Yakin et Boaz, maison, chambres latérales, fenêtres hautes, marches, autel, Mer de bronze), le peuple dans le parvis ; la nuée remplit la maison et le peuple lève les mains.
+13. `m2-prophetes` 449,3–453,8 : un prophète parle au peuple ; la lumière l'atteint.
+14. `m2-elie` 452,9–466,5 : le même Horeb que Moïse, la grotte ; vent (traînées, rochers), tremblement (l'image tremble, le sol se fend), feu (blanc atténué), chacun nommé en ligne ; brise crème ; Élie se voile le visage ; 1 Rois 19:12.
+15. `m2-psaumes` 465,7–484,0 : le rouleau revient, les figures de la frise y entrent ; « Les Psaumes », 150 lignes (10 colonnes × 15) ; louange, appel au secours, plainte, merci avec leurs figures ; la Parole descend dans le rouleau puis vers les priants ; Jésus à genoux mains levées (option jesus) ; cinq priants d'aujourd'hui ; noir avant 484,07.
+
+**Publié** : `window.ECOLE = { rouleau, lutte: { jacob, homme }, POSES }`.
+
+**Variantes du dessin commun faites dans mon fichier** : poses lutteJacob, lutteHomme, lutteBlesse, ecoute, plaide, humble, entre, danseA, danseB, voile, parle ; rayon() (le rayon de C.source sans ombre floue, pour la légèreté) ; colonne() (la nuée) ; nouvelles formes : rouleau, mouton, tenteBerger, ville, veau, lyre, couronne, horeb, temple.
+
+**Reste** : rien d'obligatoire ; à reprendre si l'IA principale le demande (accord avec les mains 1 et 3).

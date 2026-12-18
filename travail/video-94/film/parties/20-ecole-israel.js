@@ -234,22 +234,40 @@
     plein(c, [[x + l * 0.45, y], [x + l * 0.45, y - h * 0.62], [x + l * 0.5, y - h * 0.75], [x + l * 0.55, y - h * 0.62], [x + l * 0.55, y]], { ep: 1.2, alpha: a * 0.8 });
   }
 
-  /* le veau d'or sur son socle (Exode 32:4), de profil vers +x ; pied du socle en (x, y), hauteur du veau s */
+  /* une courbe douce qui passe par des points (Catmull-Rom), fermée ou non */
+  function lisseCourbe(p, ferme = true, pas = 6) {
+    const n = p.length, out = [], P = i => p[ferme ? (i + n) % n : Math.max(0, Math.min(n - 1, i))];
+    for (let i = 0; i < (ferme ? n : n - 1); i++) {
+      const [a, b, c2, d] = [P(i - 1), P(i), P(i + 1), P(i + 2)];
+      for (let k = 0; k < pas; k++) { const t = k / pas, t2 = t * t, t3 = t2 * t;
+        out.push([0, 1].map(j => 0.5 * (2 * b[j] + (-a[j] + c2[j]) * t + (2 * a[j] - 5 * b[j] + 4 * c2[j] - d[j]) * t2 + (-a[j] + 3 * b[j] - 3 * c2[j] + d[j]) * t3))); }
+    }
+    if (!ferme) out.push(p[n - 1]);
+    return out;
+  }
+  /* le veau d'or sur son socle (Exode 32:4) : un jeune taureau de profil, vers +x,
+     la poitrine profonde, les pattes courtes, les petites cornes ; pied du socle
+     en (x, y), hauteur au garrot s */
   function veau(c, x, y, s, o = {}) {
-    const a = o.alpha == null ? 1 : o.alpha, coul = o.couleur || COUL.blanc, sens = o.sens || 1;
-    const E = ([u, v]) => [x + sens * u * s, y - v * s];
+    const a = o.alpha == null ? 1 : o.alpha, coul = o.couleur || COUL.blanc, sens = o.sens || 1, b = 0.42;
+    const E = ([u, v]) => [x + sens * u * s, y - (v + b) * s];
     /* le socle : un bloc de pierre */
-    plein(c, [E([-0.75, 0]), E([-0.75, 0.42]), E([0.75, 0.42]), E([0.75, 0])], { ep: 1.6, alpha: a, couleur: coul });
-    ligne(c, [E([-0.75, 0.36]), E([0.75, 0.36])], { ep: 1, alpha: a * 0.5, couleur: coul });
-    const b = 0.42;
-    /* les pattes */
-    for (const [px, d, al] of [[-0.42, -0.03, 0.7], [-0.3, 0.04, 1], [0.3, -0.03, 0.7], [0.42, 0.04, 1]]) plein(c, [E([px - 0.05, b + 0.62]), E([px + 0.05, b + 0.62]), E([px + d + 0.035, b]), E([px + d - 0.035, b])], { ep: 1.4, alpha: a * al, couleur: coul });
-    /* le corps, la tête levée, les petites cornes, la queue */
-    const corps = bezier([[-0.55, b + 0.62], [-0.62, b + 0.9], [-0.45, b + 1.08], [-0.1, b + 1.05], [0.2, b + 1.05], [0.42, b + 1.12], [0.55, b + 1.2], [0.6, b + 1.45], [0.78, b + 1.52], [0.88, b + 1.42], [0.95, b + 1.36], [0.95, b + 1.25], [0.86, b + 1.18], [0.75, b + 1.1], [0.6, b + 0.95], [0.5, b + 0.68], [0.2, b + 0.56], [-0.3, b + 0.58], [-0.55, b + 0.62]], 8).map(E);
-    plein(c, corps, { ep: 1.8, alpha: a, couleur: coul });
-    ligne(c, [E([0.66, b + 1.5]), E([0.62, b + 1.64]), E([0.7, b + 1.7])], { ep: 1.6, alpha: a, couleur: coul });
-    ligne(c, [E([0.62, b + 1.44]), E([0.52, b + 1.5])], { ep: 1.4, alpha: a, couleur: coul });
-    ligne(c, bezier([[-0.58, b + 0.92], [-0.7, b + 0.85], [-0.72, b + 0.6], [-0.68, b + 0.45]], 8).map(E), { ep: 1.4, alpha: a, couleur: coul });
+    plein(c, [[x - 0.95 * s, y], [x - 0.95 * s, y - b * s], [x + 1.2 * s, y - b * s], [x + 1.2 * s, y]], { ep: 1.6, alpha: a, couleur: coul });
+    ligne(c, [[x - 0.95 * s, y - b * s + 6], [x + 1.2 * s, y - b * s + 6]], { ep: 1, alpha: a * 0.5, couleur: coul });
+    /* les pattes : deux de chaque côté ; le jarret de derrière plié vers l'arrière */
+    const patte = (pts, al) => plein(c, lisseCourbe(pts, true, 4).map(E), { ep: 1.4, alpha: a * al, couleur: coul });
+    patte([[0.36, 0.46], [0.46, 0.46], [0.45, 0.24], [0.44, 0.04], [0.45, 0], [0.37, 0], [0.38, 0.04], [0.37, 0.24]], 0.7);
+    patte([[-0.46, 0.55], [-0.34, 0.48], [-0.38, 0.28], [-0.36, 0.04], [-0.35, 0], [-0.43, 0], [-0.44, 0.04], [-0.5, 0.26]], 0.7);
+    patte([[0.46, 0.46], [0.56, 0.46], [0.55, 0.24], [0.56, 0.04], [0.57, 0], [0.49, 0], [0.48, 0.04], [0.47, 0.24]], 1);
+    patte([[-0.56, 0.6], [-0.4, 0.5], [-0.44, 0.3], [-0.42, 0.04], [-0.41, 0], [-0.49, 0], [-0.5, 0.04], [-0.58, 0.3]], 1);
+    /* le corps et la tête, d'un seul contour */
+    const corps = [[-0.62, 0.94], [-0.5, 1.0], [-0.1, 0.97], [0.3, 1.01], [0.44, 1.05], [0.58, 1.0], [0.74, 1.0], [0.82, 1.02], [0.94, 0.9], [1.03, 0.74], [1.06, 0.66], [1.0, 0.61], [0.9, 0.66], [0.76, 0.68], [0.64, 0.56], [0.54, 0.46], [0.3, 0.42], [-0.05, 0.42], [-0.36, 0.47], [-0.56, 0.58], [-0.64, 0.76]];
+    plein(c, lisseCourbe(corps, true, 6).map(E), { ep: 1.8, alpha: a, couleur: coul });
+    /* l'oreille, les petites cornes, l'œil n'est pas dessiné ; la queue et sa touffe */
+    plein(c, lisseCourbe([[0.76, 0.97], [0.66, 0.95], [0.6, 0.9], [0.7, 0.92]], true, 4).map(E), { ep: 1.2, alpha: a, couleur: coul });
+    ligne(c, lisseCourbe([[0.82, 1.01], [0.86, 1.08], [0.92, 1.13]], false, 5).map(E), { ep: 2, alpha: a, couleur: coul });
+    ligne(c, lisseCourbe([[-0.62, 0.94], [-0.68, 0.8], [-0.67, 0.6], [-0.66, 0.44]], false, 5).map(E), { ep: 1.4, alpha: a, couleur: coul });
+    plein(c, lisseCourbe([[-0.66, 0.46], [-0.63, 0.38], [-0.66, 0.34], [-0.69, 0.38]], true, 4).map(E), { ep: 1.2, alpha: a, couleur: coul });
   }
 
   /* la lyre de David (le kinnor) : une caisse de résonance, deux montants
@@ -568,8 +586,8 @@
     const am = lisse(entre(t, mo - 0.2, mo + 0.8));
     camp(c, t, { lumiere: 1, cible: null, rayon: 0 });
     /* le veau sur son socle, en blanc atténué : Dieu n'est pas là */
-    veau(c, 1520, sol + 2, 110, { couleur: ATT, alpha: lisse(entre(t, 396.6, 397.6)) });
-    etiquette(c, 'LE VEAU D’OR', 1520, sol + 50, lisse(entre(t, 397.5, 398.1)) * (1 - lisse(entre(t, 402.5, 403.2))), { couleur: 'rgba(255,255,255,0.6)' });
+    veau(c, 1480, sol + 2, 95, { couleur: ATT, alpha: lisse(entre(t, 396.6, 397.6)) });
+    etiquette(c, 'LE VEAU D’OR', 1500, sol + 50, lisse(entre(t, 397.5, 398.1)) * (1 - lisse(entre(t, 402.5, 403.2))), { couleur: 'rgba(255,255,255,0.6)' });
     /* le peuple danse devant le veau, le dos tourné à la montagne */
     for (let i = 0; i < 7; i++) {
       const x = 990 + i * 56 + (i % 2) * 10, ph = t * 2.2 + i * 1.3, u = 0.5 + 0.5 * Math.sin(ph);
