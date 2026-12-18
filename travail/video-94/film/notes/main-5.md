@@ -48,3 +48,7 @@ Note d'intention rendue. Scène d'essai faite, regardée, puis retirée : le fic
 - Légèreté : une demande expliquée, le décor de la figure (adresse, arche, sceau) et les emblèmes déjà repris de la synthèse se posent depuis des images gardées en mémoire ; ce qui est hors de l'image ne se dessine pas. Mesures au calme : au plus 21 ms environ ; sous la charge des autres mains, elles doublent.
 - Variantes dans mon fichier (POSES5) : enseigne, tend, humble, bas, plie, affaisse (assis au sol, les genoux remontés), gethsemani (de secours, si window.JESUS manque), lutteJ et lutteH (de secours, si window.ECOLE manque). Objets propres : l'ombre du Tentateur, le pain, l'arbre du Règne, le rocher, les fonts baptismaux, le soleil sur l'horizon, les pensées qui distraient, les fissures.
 - Défaut du dessin commun relevé : pendant un fondu, une silhouette de C.personne à demi transparente laisse voir ses formes intérieures (bras, jambes, robe qui se chevauchent).
+
+## Corrections d'après la relecture (relecture-5.md)
+Tous les points 1 à 20 sont traités dans mon fichier (le détail est dans le compte rendu). Mesures au calme après correction : au plus 22 ms (1507,5 s), 1244 à 1262 s sous 19 ms.
+Laissé : la pose « jointes » (mains au menton), qui relève du dessin commun ; le passage assis → sur les talons, qui reste un instant accroupi sur la pointe des pieds (0,5 s environ, à 1379,5 s).
