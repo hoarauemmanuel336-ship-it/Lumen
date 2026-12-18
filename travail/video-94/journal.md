@@ -72,3 +72,7 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
   seule, ordinateur : 0,32 s, sauts 0, voix 0,7 s, console vide ;
   dans Étude : la vidéo s'affiche en 0,47 s (téléphone) et 0,38 s (ordinateur) dans son cadre, sans saut ; la page Étude elle-même (0,61 / 0,68 s) avertit que deux polices du site préchargées (EB Garamond, Cormorant) ne servent pas quand on ouvre directement une vidéo : propre à Étude, pas à la vidéo ; Firebase est bloqué dans cet espace.
   Le rond : jamais visible quand la voix avance (lecture, saut de partie, déplacement dans la ligne) ; voix retardée exprès de 3 s, il paraît après 0,45 s et s'efface quand elle repart.
+
+## Déposé (18 décembre 2026, accord de l'utilisateur)
+- Branche envoi/video-94-la-priere (a23a11a, partie de main e34d4a9) : robot Coffre R2 réussi, videos/94-la-priere.html (compressé) et videos/94-la-priere.mp3 (tel quel) ; branche supprimée par le robot.
+- main 12015f7 : catalogue (thème 94, "video": "94-la-priere.html") et ligne datée dans « Nouveautés et projets ». Fabrication locale : 8 pages, aucun défaut.
