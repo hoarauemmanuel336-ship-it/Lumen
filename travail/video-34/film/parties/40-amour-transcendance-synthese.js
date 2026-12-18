@@ -549,6 +549,158 @@
     } });
   })();
 
+  /* ═══════════════ PARTIE 6 · AU-DELÀ DE TOUT, AU PLUS INTIME DE TOUT (969,13 → 1081,80) ═══════════════ */
+  /* le paysage des trois créatures, tel que la main 3 l'a posé dans « Celui qui est » */
+  const PAYS = { horizon: 495, chene: [480, 522, 430], homme: [1180, 800, 330], etoile: [1500, 170, 14], coeurs: [[480, 236], [1180, 560], [1500, 170]] };
+  function paysage(c, t, o = {}) {
+    const a = o.alpha == null ? 1 : o.alpha, pr = o.prog == null ? 1 : o.prog;
+    trace(c, [[120, PAYS.horizon], [1800, PAYS.horizon]], pr, { epaisseur: 1.4, alpha: 0.45 * a * (o.horizon == null ? 1 : o.horizon), lueur: 0 });
+    C.chene(c, ...PAYS.chene, clamp(pr * 1.2), { alpha: a });
+    C.homme(c, ...PAYS.homme, clamp(pr * 1.2 - 0.2), { alpha: a });
+    if (pr > 0.4) C.etoile(c, ...PAYS.etoile, t, { alpha: a * lisse((pr - 0.4) / 0.4) });
+    /* la lumière au plus intime de chacune : le contour reste entier, rien n'est déplacé */
+    const k = o.dedans || 0;
+    if (k > 0) PAYS.coeurs.forEach(([x, y], i) => { const b = 1 + 0.12 * Math.sin(t * 1.3 + i); lueur(c, x, y, 70 * b * (o.grand || 1), CREME_RGB, 0.45 * k * a); lueur(c, x, y, 16, '255,255,255', 0.8 * k * a); });
+  }
+  (function () {
+    const a = T6;
+    const I = {
+      deuxMots: Q('deux mots qui semblent', a), premier: Q('Le premier est la transcendance', a), transc: Q('la transcendance', a), latin1: Q('du latin transcendere', a),
+      ordre: Q('Dieu est d’un autre ordre que tout', a), etre: Q('parce qu’il est l’Être même', a), recoit: Q('toute créature reçoit de lui son être', a),
+      isaie: Q('Il le dit par le prophète Isaïe', a), cit1: Q('Autant le ciel est élevé', a), fin1: QF('et mes pensées, vos pensées', a),
+      second: Q('Le second est l’immanence', a), imman: Q('l’immanence', a), coeur: Q('Dieu est présent au cœur', a), agir: Q('d’être et d’agir', a),
+      paul: Q('Saint Paul le dit', a), cit2: Q('Car c’est en lui que nous avons', a), fin2: QF('le mouvement et l’être', a),
+      accord: Q('Ces deux mots s’accordent', a), ordre2: Q('Dieu est d’un autre ordre que les créatures', a), deplacer: Q('sans la déplacer', a),
+      grandeur: Q('Sa grandeur même', a), augustin: Q('Saint Augustin, qui l’avait', a), cit3: Q('tu étais plus intime', a), intime: Q('plus intime que l’intime', a),
+      haut: Q('plus haut que le plus haut', a), fin3: QF('le plus haut de moi-même', a),
+      degres: Q('Cette présence a des degrés', a), toute: Q('Dieu est présent à toute créature', a), juste: Q('Il habite d’une manière nouvelle', a), temple: Q('comme dans son temple', a),
+      bienheureux: Q('Il se donne à voir', a), christ: Q('Et dans le Christ', a), homme: Q('il s’est fait homme', a), meme: Q('Dieu demeure le même', a),
+      davantage: Q('c’est la créature qui reçoit davantage', a), fin: QF('d’une manière plus intime', a),
+    };
+    const SRC = [[977.6, 960, 58, 36, 0], [979.2, 960, 58, 36, 1, 1.5], [I.second + 2.4, 960, 110, 44, 1, 2.2],
+      [I.augustin + 1.6, 620, 84, 40, 1, 1.8], [I.degres + 2.2, 880, 92, 40, 1, 2.2]];
+    pisteSource('m4-source6', 977.6, 1081.4, SRC);
+    const src = t => placeSource(SRC, t);
+
+    /* L · deux mots qui semblent s'opposer */
+    F.scene({ id: 'm4-deux-mots', t0: 972.2, t1: I.premier + 1.6, fondu: 0.6, dessine(c, s) {
+      const t = s.t, k = vient(t, I.deuxMots, 0.8), g = lisse(ent(t, I.premier, I.premier + 1.4));
+      const o = { police: 'inter', poids: 500, taille: 64 };
+      texteK(c, 'transcendance', mix(560, 60 + 130 * 40 / 64 * 0 + 130, g), mix(440, 56, g), vient(t, I.transc, 0.6), Object.assign({}, o, { taille: mix(64, 40, g), couleur: AT, alpha: k }));
+      texte(c, 'immanence', 1360, 440, Object.assign({}, o, { couleur: AT, alpha: k * (1 - g) }));
+      trace(c, [[860, 420], [1060, 420]], k * (1 - g), { epaisseur: 1.2, alpha: 0.3, lueur: 0, pointille: [6, 8] });
+    } });
+
+    /* M · la transcendance : la source hors du monde créé ; puis le ciel au-dessus de la terre */
+    const ciel = (() => { const r = C.graine(955), p = []; for (let i = 0; i < 140; i++) p.push([r() * 1920, r() * 640, 0.6 + r() * 1.4, r()]); return p; })();
+    const cit1 = { texte: 'Autant le ciel est élevé au-dessus de la terre, autant mes chemins dépassent les vôtres, et mes pensées, vos pensées.', ref: 'Isaïe 55:9', debut: 'Autant le ciel est élevé', apres: a, y: 400, taille: 42, largeur: 1400 };
+    const cit2 = { texte: 'Car c’est en lui que nous avons la vie, le mouvement et l’être.', ref: 'Actes 17:28', debut: 'Car c’est en lui que nous avons', apres: a, x: 690, y: 690, taille: 38, largeur: 780 };
+    const cit3 = { texte: 'tu étais plus intime que l’intime de moi-même, et plus haut que le plus haut de moi-même', ref: 'Saint Augustin, Confessions III, 6, 11', debut: 'tu étais plus intime', apres: a, x: 1330, y: 470, taille: 42, largeur: 880 };
+    /* le regard : 1 = le paysage entier ; z < 1 = le monde s'éloigne sous le ciel ; Augustin = l'homme seul, de près */
+    const vue = t => {
+      const recul = lisse(ent(t, I.isaie + 0.6, I.cit1 + 1.0)) * (1 - lisse(ent(t, I.second, I.second + 2.2)));
+      const pres = lisse(ent(t, I.augustin, I.augustin + 2.0));
+      return { z: mix(1, 0.4, recul), recul, pres };
+    };
+    F.scene({ id: 'm4-monde', t0: I.premier + 0.6, t1: I.degres + 1.2, fondu: 0.8, dessine(c, s) {
+      const t = s.t, v = vue(t), [sx, sy] = src(t);
+      /* le ciel immense, au-dessus de la terre qui s'éloigne */
+      if (v.recul > 0) ciel.forEach(([x, y, r, h]) => { c.save(); c.globalAlpha *= v.recul * (0.35 + 0.4 * h); c.fillStyle = '#fff'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.restore(); });
+      c.save();
+      if (v.pres > 0) { const z = mix(1, 1.45, v.pres); c.translate(mix(1180, 620, v.pres), mix(600, 440, v.pres)); c.scale(z, z); c.translate(-1180, -600); }
+      else { c.translate(960, 830); c.scale(v.z, v.z); c.translate(-960, -830); }
+      const pr = sortie(ent(t, I.premier + 0.8, I.premier + 3.6));
+      const dedans = Math.max(vient(t, I.coeur, 1.2), 0);
+      paysage(c, t, { prog: pr, dedans, horizon: 1 - v.pres, grand: 1 + 0.5 * fenetre(t, I.intime, I.intime + 1.6, 0.4, 1.4) });
+      /* tout ce qu'il a créé, d'un même ordre : un cadre qui les réunit, la source au-dehors */
+      const kc = fenetre(t, I.ordre, I.second + 0.4, 0.8, 1.0);
+      if (kc > 0) {
+        trace(c, [[110, 128], [1810, 128], [1810, 830], [110, 830], [110, 128]], kc, { epaisseur: 1.3, couleur: AT, lueur: 0, pointille: [10, 8] });
+        texte(c, 'TOUT CE QU’IL A CRÉÉ', 1800, 862, { police: 'mono', taille: 18, espace: 4, couleur: AT, align: 'right', alpha: kc });
+      }
+      /* les points d'arrivée des rayons, dans le monde transformé */
+      const M = c.getTransform(), sc = c.canvas.width / F.W, cibles = PAYS.coeurs.map(([x, y]) => [(M.a * x + M.c * y + M.e) / sc, (M.b * x + M.d * y + M.f) / sc]);
+      c.restore();
+      /* la source donne l'être à chacune ; puis elle est au cœur de chacune ; les deux à la fois */
+      const pr2 = sortie(ent(t, I.recoit, I.recoit + 1.2)) * (1 - v.pres), kO = vient(t, I.ordre2, 1);
+      cibles.forEach(([x, y]) => rayon(c, sx, sy + 8, x, y, pr2, { alpha: 0.55 + 0.35 * kO, creme: kO > 0.5, impulsions: kO, t }));
+      if (v.pres > 0) rayon(c, sx, sy + 10, cibles[1][0], cibles[1][1], v.pres, { alpha: 0.6, creme: true });
+      const kh = fenetre(t, I.haut, I.haut + 1.6, 0.4, 1.4);
+      if (kh > 0) lueur(c, sx, sy, 150, CREME_RGB, 0.35 * kh);
+      citer(c, t, cit1, I.cit1 - 0.3, I.second + 0.8);
+      etiquette(c, 'SAINT PAUL AUX ATHÉNIENS · L’ARÉOPAGE', 690, 600, { taille: 17, espace: 3, alpha: fenetre(t, I.paul, I.accord - 0.2, 0.7, 0.8) });
+      citer(c, t, cit2, I.cit2 - 0.3, I.accord + 0.3);
+      citer(c, t, cit3, I.cit3 - 0.3, I.degres + 1.0);
+    } });
+    /* les deux mots, en tête de l'image */
+    F.scene({ id: 'm4-mots', t0: I.premier + 1.4, t1: I.augustin + 0.4, fondu: 0.8, dessine(c, s) {
+      const t = s.t, kI = vient(t, I.imman, 0.6), ac = lisse(ent(t, I.accord + 0.5, I.accord + 2.1));
+      const r = vue(t).recul;
+      const o = { police: 'inter', poids: 500, taille: 40 };
+      const kT = 1 - kI * (1 - ac);
+      texteK(c, 'transcendance', mix(190, 585, ac), mix(56, 650, ac), kT, Object.assign({}, o, { couleur: AT, align: ac > 0.5 ? 'right' : 'center' }));
+      texte(c, 'transcendere · « passer au-delà »', 190, 88, { police: 'inter', italique: true, taille: 22, alpha: vient(t, I.latin1) * (1 - ac) * (1 - kI * 0.5) });
+      texteK(c, 'immanence', mix(1730, 635, ac), mix(56, 650, ac), 1, Object.assign({}, o, { couleur: AT, alpha: kI, align: ac > 0.5 ? 'left' : 'center' }));
+      texte(c, 'immanere · « demeurer dans »', 1730, 88, { police: 'inter', italique: true, taille: 22, alpha: kI * (1 - ac) });
+      if (ac > 0) etiquette(c, 'D’UN AUTRE ORDRE · AU PLUS INTIME DE CHACUNE', 610, 700, { taille: 16, espace: 3, alpha: vient(t, I.ordre2 + 0.6) });
+      void r;
+    } });
+
+    /* P · les degrés de la présence : trois marches, et le Christ, à part */
+    const marche = (x0, x1, haut, bas) => [[x0, bas], [x0, haut], [x0 + 34, haut - 24], [x1 + 34, haut - 24], [x1, haut], [x1, bas]];
+    const MARCHES = [[110, 500, 700], [500, 890, 590], [890, 1280, 480]];
+    F.scene({ id: 'm4-degres', t0: I.degres + 0.3, t1: 1081.4, fondu: 0.8, dessine(c, s) {
+      const t = s.t, [sx, sy] = src(t), base = 800;
+      const pas = [vient(t, I.toute - 0.4, 1.2), vient(t, I.juste - 0.4, 1.2), vient(t, I.bienheureux - 0.4, 1.2)];
+      /* la lumière reçue grandit d'une marche à l'autre ; Dieu, lui, reste le même */
+      const plus = vient(t, I.davantage, 1.4), recu = [0.3, 0.6, 0.95];
+      MARCHES.forEach(([x0, x1, h], i) => {
+        if (pas[i] <= 0) return;
+        forme(c, marche(x0, x1, h, base), { prog: pas[i], ep: 1.8 });
+        trace(c, [[x1, h], [x1, base]], pas[i], { epaisseur: 1.4, alpha: 0.6, lueur: 0 });
+        trace(c, [[x1 + 34, h - 24], [x1 + 34, base - 24]], pas[i], { epaisseur: 1.2, alpha: 0.35, lueur: 0 });
+      });
+      const occupe = (i, cible, k) => { if (pas[i] <= 0) return; rayon(c, sx, sy + 8, cible[0], cible[1], sortie(ent(t, [I.toute, I.juste, I.bienheureux][i] + 0.6, [I.toute, I.juste, I.bienheureux][i] + 1.6)), { alpha: recu[i] * (0.7 + 0.3 * plus), creme: i > 0, ep: 1.6 + i * 0.8 }); };
+      /* toute créature : le chêne, l'homme, l'étoile, qu'ils le sachent ou non */
+      if (pas[0] > 0) {
+        C.chene(c, 210, 700, 170, pas[0]); C.homme(c, 400, 700, 120, pas[0]); C.etoile(c, 300, 545, 8, t, { alpha: pas[0] });
+        [[210, 620], [400, 618], [300, 545]].forEach(([x, y]) => { lueur(c, x, y, 26 * (1 + 0.4 * plus), CREME_RGB, recu[0] * pas[0] * (0.6 + 0.4 * plus)); });
+        occupe(0, [300, 600]);
+        etiquette(c, 'TOUTE CRÉATURE', 305, 752, { taille: 17, espace: 3, alpha: vient(t, I.toute) });
+      }
+      /* le juste : la lumière habite en lui */
+      if (pas[1] > 0) {
+        C.homme(c, 695, 590, 170, pas[1]);
+        lueur(c, 695, 480, 52 * (1 + 0.3 * plus), CREME_RGB, recu[1] * pas[1]); lueur(c, 695, 480, 12, '255,255,255', 0.8 * pas[1]);
+        occupe(1, [695, 470]);
+        etiquette(c, 'LE JUSTE', 695, 646, { taille: 17, espace: 3, alpha: vient(t, I.juste) });
+        texte(c, 'COMME DANS SON TEMPLE', 695, 676, { police: 'mono', taille: 14, espace: 3, couleur: AT, alpha: vient(t, I.temple) });
+      }
+      /* les bienheureux : face à face, baignés de lumière */
+      if (pas[2] > 0) {
+        nappe(c, sx, sy, 1085, 480, 190, 0.07 * pas[2], CREME_RGB);
+        [985, 1085, 1185].forEach((x, k) => { C.homme(c, x, 480, 165, clamp(pas[2] * 1.3 - k * 0.15), { lueur: 14 }); lueur(c, x, 372, 56 * (1 + 0.25 * plus), CREME_RGB, recu[2] * pas[2]); lueur(c, x, 372, 12, '255,255,255', 0.9 * pas[2]); });
+        occupe(2, [1085, 330]);
+        etiquette(c, 'LES BIENHEUREUX', 1085, 536, { taille: 17, espace: 3, alpha: vient(t, I.bienheureux) });
+        texte(c, 'FACE À FACE', 1085, 566, { police: 'mono', taille: 14, espace: 3, couleur: AT, alpha: vient(t, I.bienheureux + 0.8) });
+      }
+      /* le Christ : hors de l'escalier, sur un autre plan ; la Croix toute lumière, où Dieu s'unit l'humanité */
+      const kc = vient(t, I.christ, 1.2), ku = vient(t, I.homme - 0.3, 1.2);
+      if (kc > 0) {
+        trace(c, [[1405, 150], [1405, 800]], kc, { epaisseur: 1, alpha: 0.25, lueur: 0, pointille: [4, 10] });
+        rayon(c, sx, sy + 8, 1640, 497, sortie(ent(t, I.homme - 0.3, I.homme + 0.9)), { creme: true, ep: 3, alpha: 0.9 });
+        lueur(c, 1640, 520, 220, CREME_RGB, 0.22 * ku);
+        C.croix(c, 1640, 770, 380, sortie(ent(t, I.christ, I.christ + 1.8)), { couleur: ku > 0.5 ? CR : COUL.blanc, lueur: 14 + 14 * ku });
+        trace(c, [[1500, 770], [1780, 770]], kc, { epaisseur: 1.2, alpha: 0.4, lueur: 0 });
+        etiquette(c, 'LE CHRIST', 1640, 812, { taille: 17, espace: 3, alpha: kc });
+        texte(c, 'LE FILS S’EST FAIT HOMME', 1640, 842, { police: 'mono', taille: 14, espace: 3, couleur: AT, alpha: ku });
+      }
+      /* Dieu demeure le même */
+      const km = vient(t, I.meme, 0.8);
+      if (km > 0) { etiquette(c, 'DIEU DEMEURE LE MÊME', sx - 70, sy + 8, { taille: 16, espace: 3, alpha: km, align: 'right' }); if (0) etiquette(c, '', sx, sy + 92, { taille: 16, espace: 3, alpha: km }); lueur(c, sx, sy, 120, CREME_RGB, 0.2 * fenetre(t, I.meme, I.meme + 1.5, 0.4, 1.2)); }
+    } });
+  })();
+
   /* BANC D'ESSAI (provisoire) */
   F.scene({ id: 'm4-essai', t0: 1, t1: 3, fondu: 0.01, dessine(c, s) {
     c.fillStyle = '#000'; c.fillRect(0, 0, W, F.H);
