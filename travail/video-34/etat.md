@@ -9,7 +9,7 @@ Fait :
 
 À faire :
 1. ~~humaniser~~ fait : texte-v2.md ;
-2. relecture de fond par des agents qui n'ont pas écrit le texte, corrections, relecture d'ensemble → texte-final.md ; toute erreur trouvée dans le cours se corrige aussi dans le cours ;
-3. livrer le texte pour ElevenLabs, attendre l'audio ;
+2. ~~relecture de fond~~ faite par deux agents (une moitié chacun) ; corrections appliquées (texte-v3.md), relecture d'ensemble → texte-final.md ; aucune erreur trouvée dans le cours ;
+3. texte livré pour ElevenLabs (« Le Dieu unique - texte pour ElevenLabs.txt ») : EN ATTENTE DE L'AUDIO ;
 4. film (skill video-animee), déposé ici partie par partie ;
 5. envoi au coffre (espèce « video ») et inscription au catalogue.
