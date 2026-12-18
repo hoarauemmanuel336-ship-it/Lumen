@@ -19,6 +19,8 @@ async def main():
         err=[]; p.on('pageerror',lambda e:err.append(str(e))); p.on('console',lambda m: err.append(m.text) if m.type=='error' else None)
         await p.goto('file://'+page); await p.wait_for_timeout(1200)
         await p.evaluate('FILM.polices || document.fonts.ready')
+        # l'image seule : le grand bouton d'ouverture du lecteur ne doit pas la couvrir
+        await p.evaluate("document.getElementById('lecteur').classList.add('parti')")
         for t in T:
             await p.evaluate(f'FILM.montre({t})'); await p.wait_for_timeout(60)
             await p.screenshot(path=f'{out}/{t:08.2f}.png', full_page=False) if portrait else await p.locator('#lecteur').screenshot(path=f'{out}/{t:08.2f}.png')

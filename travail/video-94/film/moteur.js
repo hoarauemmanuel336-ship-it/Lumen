@@ -174,9 +174,12 @@
     const a = o.alpha == null ? 1 : o.alpha;
     /* ombre douce qui rend le texte lisible sur ce qui brille derrière */
     c.save(); c.globalAlpha *= a * 0.85;
-    const g = c.createRadialGradient(x, y0 + hautTotal / 2 - taille, 10, x, y0 + hautTotal / 2 - taille, max * 0.75);
-    g.addColorStop(0, 'rgba(0,0,0,0.85)'); g.addColorStop(1, 'rgba(0,0,0,0)');
-    c.fillStyle = g; c.fillRect(x - max, y0 - taille * 2, max * 2, hautTotal + taille * 3); c.restore();
+    /* une ellipse aux bords fondus, qui s'éteint avant ses limites : aucun bord ne se voit sur un fond lumineux */
+    const cyO = y0 + hautTotal / 2 - taille, ry = hautTotal / 2 + taille * 1.6, rx = max * 0.62;
+    c.translate(x, cyO); c.scale(1, ry / rx);
+    const g = c.createRadialGradient(0, 0, 0, 0, 0, rx);
+    g.addColorStop(0, 'rgba(0,0,0,0.85)'); g.addColorStop(0.6, 'rgba(0,0,0,0.7)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    c.fillStyle = g; c.beginPath(); c.arc(0, 0, rx, 0, Math.PI * 2); c.fill(); c.restore();
     const n = motsNorm();
     let k = i0;
     c.save(); c.font = police(taille, 'literata', 400, o.italique !== false); c.textBaseline = 'alphabetic'; c.textAlign = 'left';
@@ -186,10 +189,11 @@
       for (const m of mots) {
         if (norm(m)) { while (k < n.length && !n[k]) k++; }
         const dit = norm(m) ? (k < MOTS.length && t >= MOTS[k].t) : true;
-        const vient = norm(m) && k < MOTS.length ? lisse((t - MOTS[k].t) / 0.25) : 1;
+        const vient = norm(m) && k < MOTS.length ? lisse((t - MOTS[k].t) / 0.5) : 1;
         c.globalAlpha = g0 * a * (dit ? mix(0.5, 1, vient) : 0.5);
         c.fillStyle = dit ? COUL.blanc : COUL.blanc;
-        if (dit && vient > 0) { c.shadowColor = 'rgba(255,255,255,0.6)'; c.shadowBlur = 10 * vient; } else c.shadowBlur = 0;
+        /* la lueur salue le mot à l'instant où la voix le dit, puis s'éteint : une ombre floue par mot dit coûterait trop cher */
+        if (dit && vient > 0 && vient < 1) { c.shadowColor = 'rgba(255,255,255,0.6)'; c.shadowBlur = 10 * Math.sin(vient * Math.PI); } else c.shadowBlur = 0;
         c.fillText(m, xx, yy); xx += c.measureText(m + ' ').width;
         if (norm(m)) k++;
       }

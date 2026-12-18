@@ -62,8 +62,10 @@
         const ex = mix(x, cx, clamp(pr)), ey = mix(y, cy, clamp(pr));
         const g = c.createLinearGradient(x, y, cx, cy);
         g.addColorStop(0, `rgba(${crem},${0.55 * f})`); g.addColorStop(1, `rgba(${crem},${0.18 * f})`);
-        c.strokeStyle = g; c.lineWidth = 2.2; c.shadowColor = `rgb(${crem})`; c.shadowBlur = 10;
-        c.beginPath(); c.moveTo(x, y); c.lineTo(ex, ey); c.stroke();
+        /* la lueur du rayon : un trait large et pâle sous le trait fin (une ombre floue coûterait trop cher) */
+        c.strokeStyle = g; c.lineCap = 'round'; const ga = c.globalAlpha;
+        for (const [w, al] of [[12, 0.18], [6, 0.3], [2.2, 1]]) { c.lineWidth = w; c.globalAlpha = ga * al; c.beginPath(); c.moveTo(x, y); c.lineTo(ex, ey); c.stroke(); }
+        c.globalAlpha = ga;
         if (o.impulsions && pr >= 1) for (let q = 0; q < 3; q++) {
           const u = ((t * 0.45 + q / 3 + k * 0.13) % 1);
           lueur(c, mix(x, cx, u), mix(y, cy, u), r * 0.55, crem, 0.35 * f * o.impulsions * Math.sin(u * Math.PI));
@@ -177,9 +179,27 @@
     S.sol = Math.max(...bas.map(p => p[1]));
     return S;
   }
+  /* une personne à demi transparente (pendant un fondu) se dessine d'abord, pleine, sur une
+     petite toile à part, puis se pose d'un seul coup avec son opacité : sinon ses formes
+     intérieures (membres, robe) transparaîtraient l'une à travers l'autre */
+  const COUCHE = { toile: null };
   C.personne = function (c, x, y, h, pose, o = {}) {
     const a0 = o.alpha == null ? 1 : o.alpha, prog = o.prog == null ? 1 : o.prog;
     if (a0 <= 0 || prog <= 0) return null;
+    const gA = c.globalAlpha * a0;
+    if (gA < 0.995 && !o._couche) {
+      const m = c.getTransform(), k = Math.max(0.2, Math.hypot(m.a, m.b)), sens = o.sens == null ? 1 : o.sens;
+      const bx0 = x - h * 1.3, by0 = y - h * 1.65, bw = h * 2.6, bh = h * 1.8, W = Math.ceil(bw * k), Hh = Math.ceil(bh * k);
+      if (W > 4 && Hh > 4 && W * Hh < 4e6) {
+        let t2 = COUCHE.toile; if (!t2) t2 = COUCHE.toile = document.createElement('canvas');
+        if (t2.width < W || t2.height < Hh) { t2.width = Math.max(t2.width, W); t2.height = Math.max(t2.height, Hh); }
+        const g = t2.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, W, Hh);
+        g.setTransform(k, 0, 0, k, -bx0 * k, -by0 * k);
+        const r = C.personne(g, x, y, h, pose, { ...o, alpha: 1, _couche: true });
+        c.save(); c.globalAlpha = gA; c.drawImage(t2, 0, 0, W, Hh, bx0, by0, bw, bh); c.restore();
+        return r;
+      }
+    }
     pose = typeof pose === 'string' ? C.POSES[pose] : (pose || C.POSES.debout);
     const L = o.enfant ? LE : C.L; const S = squelette(pose, o.marche, L);
     const sens = o.sens == null ? 1 : o.sens, dy = -S.sol;

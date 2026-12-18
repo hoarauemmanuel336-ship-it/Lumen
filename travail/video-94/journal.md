@@ -38,3 +38,8 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Main contient maintenant sertVoix et voix_verifiee, et le lecteur de référence (documentation/video-lecteur/) : lecteur.js remplace celui du film, lecteur-ajout.css s'ajoute à la fin de la feuille de style du gabarit, la voix en preload="none", la case du temps écrit d'emblée « 0:00 / 25:24 ».
 - F.AFFICHE = 1517 : l'image d'ouverture est le titre de fin « La prière » et son étiquette, avant les crédits ; le grand bouton se pose dessous (vérifié en capture).
 - Avant l'envoi : essai sur téléphone simulé à 8 Mbit/s et sur ordinateur, seul et dans Étude (/etude.html#vi/94-la-priere.html) ; captures à l'utilisateur ; envoi seulement après son « dépose-le ».
+
+## Retours des mains 2 et 5 (composées)
+- Main 2 (L'école d'Israël) et main 5 (Notre Père, combat, synthèse) ont composé leur partie ; comptes rendus dans leurs carnets.
+- Repris dans le commun d'après elles : le rayon de C.source sans ombre floue (traits superposés) ; la personne à demi transparente se pose depuis une petite toile, sans que ses formes se voient l'une à travers l'autre ; l'ombre des citations est une ellipse aux bords fondus ; la lueur d'un mot de citation ne dure que l'instant où il est dit (une ombre floue par mot coûtait trop cher).
+- capture.py ôte le grand bouton d'ouverture du lecteur des images regardées.
