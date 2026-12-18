@@ -130,12 +130,14 @@
   }
   function va(t) {
     t = F.clamp(t, 0, DUREE);
+    sonBouge = performance.now();
     affiche = false; montreReprise(false);
     if (t < DUREE_VOIX - 0.05) { virtuel = null; placeVoix(t); if (!pause) lance(); }
     else { voix.pause(); cible = null; virtuel = { depart: performance.now(), t0: t }; }
     dessine(); garde(); session();
   }
   function joue() {
+    sonBouge = performance.now();
     pause = false; affiche = false; lect.classList.add('lit', 'parti');
     if (maintenant() >= DUREE - 0.05) va(0);
     if (virtuel) virtuel = { depart: performance.now(), t0: virtuel.t0 }; else lance();
@@ -146,13 +148,20 @@
 
   /* ── l'attente et l'erreur : le spectateur voit que la voix arrive, ou
      qu'elle n'a pas pu venir, au lieu d'un film figé ── */
-  let enErreur = false;
+  /* le signe d'attente se règle sur la voix elle-même : il paraît quand elle
+     devrait avancer et n'avance plus depuis un instant, et s'efface dès
+     qu'elle repart. Les états que donne le navigateur (readyState, waiting)
+     restent parfois en retard sur le son, surtout après un saut dans le film :
+     le rond tournait alors pendant que la voix parlait. */
+  let enErreur = false, dernierSon = -1, sonBouge = 0;
   function etatAttente() {
-    const attend = !pause && !virtuel && !enErreur && (voix.readyState < 3 || voix.seeking);
-    lect.classList.toggle('attend', attend);
+    const now = performance.now(), ct = voix.currentTime;
+    if (ct !== dernierSon) { dernierSon = ct; sonBouge = now; }
+    const doitAvancer = !pause && !virtuel && !enErreur && !voix.ended;
+    lect.classList.toggle('attend', doitAvancer && now - sonBouge > 450);
   }
-  ['waiting', 'seeking', 'stalled', 'loadstart'].forEach(e => voix.addEventListener(e, etatAttente));
-  ['playing', 'canplay', 'canplaythrough', 'seeked', 'pause', 'loadeddata'].forEach(e => voix.addEventListener(e, () => { if (e === 'playing') { enErreur = false; lect.classList.remove('erreur'); } etatAttente(); }));
+  ['waiting', 'seeking', 'stalled', 'loadstart', 'playing', 'seeked', 'pause', 'timeupdate'].forEach(e => voix.addEventListener(e, etatAttente));
+  voix.addEventListener('playing', () => { enErreur = false; lect.classList.remove('erreur'); });
   voix.addEventListener('error', () => {
     if (!voixDemandee && !voix.src.startsWith('blob:')) return;
     enErreur = true; lect.classList.add('erreur'); lect.classList.remove('attend');
@@ -195,6 +204,7 @@
     temps.textContent = mmss(t) + ' / ' + mmss(DUREE);
     const k = partieA(t); if (nomPartie.textContent !== P[k].nom) nomPartie.textContent = P[k].nom;
     lect.classList.toggle('affiche', affiche);
+    etatAttente();
     if (!pause && t >= DUREE - 0.01) { arrete(); oublie(); }
   }
   let enBoucle = false;

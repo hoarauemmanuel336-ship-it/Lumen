@@ -12,9 +12,10 @@
 #grand-lire button:hover{background:rgba(0,0,0,.75);transform:scale(1.05)}
 #grand-lire svg{width:42%;height:42%;margin-left:6%}
 #lecteur.parti #grand-lire,#lecteur.erreur #grand-lire{display:none}
-#attente{opacity:0;transition:opacity .25s .35s}
-#lecteur.attend #attente{opacity:1}
-#attente i{width:44px;height:44px;border-radius:50%;border:2px solid rgba(255,255,255,.18);border-top-color:#d3ae6a;animation:lv-tourne 1s linear infinite}
+#attente{opacity:0;transition:opacity .15s}
+#lecteur.attend #attente{opacity:1;transition:opacity .25s}
+/* le même rond que partout sur le site (habillage/commun.css, .lv-roue) */
+#attente i{width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(255,255,255,.18);border-top-color:#fff;animation:lv-tourne .8s linear infinite;filter:drop-shadow(0 0 8px #000)}
 @keyframes lv-tourne{to{transform:rotate(360deg)}}
 #erreur{display:none;background:rgba(0,0,0,.6)}
 #lecteur.erreur #erreur{display:flex}

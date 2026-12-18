@@ -20,7 +20,9 @@ export default async (req) => {
   if (!/^20\d\d$/.test(an)) return json({ erreur: 'introuvable' }, 404, 'no-store');
   try {
     const r = await demande('GET', 'intentions/' + an + '.json');
-    if (r.status === 404) return json({ erreur: 'introuvable' }, 404, 'public, max-age=3600');
+    /* une année dont la liste n'est pas (encore) là répond vide, sans erreur :
+       l'accueil demande l'année d'avant et celle d'après à chaque visite */
+    if (r.status === 404) return json({ annee: Number(an), mois: {} }, 200, 'public, max-age=3600');
     if (!r.ok) throw new Error('coffre ' + r.status);
     const d = await r.json();
     return json({ annee: d.annee, mois: d.mois || {} });

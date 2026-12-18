@@ -24,6 +24,12 @@ function json(corps, statut) {
   });
 }
 const introuvable = () => json({ erreur: 'introuvable' }, 404);
+/* un jour sans notice (une férie, ou une notice pas encore écrite) répond
+   vide, sans erreur, et se redemande vite : la notice peut venir dans
+   la journée */
+const sansNotice = j => new Response(JSON.stringify({ date: j, notices: [] }), {
+  headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' },
+});
 
 function dansLaPlage(j) {
   if (!jourValide(j)) return false;
@@ -47,7 +53,7 @@ export default async (req) => {
     }
     if (!dansLaPlage(suite)) return introuvable();
     const r = await demande('GET', DOSSIER + suite + '.json');
-    if (r.status === 404) return introuvable();
+    if (r.status === 404) return sansNotice(suite);
     if (!r.ok) throw new Error('coffre ' + r.status);
     const d = await r.json();
     return json({ date: d.date, genre: d.genre, notices: d.notices || [] });

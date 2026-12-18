@@ -11,9 +11,13 @@
 <link rel="manifest" href="/memoriser-manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icones/memoriser-180.png">
 <meta name="theme-color" content="#000000">
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+<!-- Firebase se télécharge dès l'ouverture, en parallèle, mais ne s'exécute
+     qu'après le haut de la page (voir « FIREBASE » plus bas) : la barre et
+     l'écran s'affichent sans l'attendre. -->
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js">
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js">
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js">
 <style>
 :root{
   --encre:#000000;--encre-2:#0b0b0b;
@@ -793,6 +797,9 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
   </div>
 </div>
 
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
 <script>
 // ════════ FIREBASE ════════
 const firebaseConfig = {

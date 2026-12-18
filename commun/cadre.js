@@ -122,12 +122,24 @@ function pageCadre(code,liens){
     /* Chaque recensement remet à zéro les translations qu'il a posées avant de
        refaire sa liste : un titre qui ne colle plus (section repliée)
        retrouve sa place au lieu de rester figé plus bas. */
-    +'function recense(){var j;for(j=0;j<collants.length;j++){'
+    /* Le recensement lit le style calculé de chaque élément du contenu : sur
+       un grand contenu (le parcours d'Étude, un long cours) et un téléphone,
+       c'est un vrai temps d'arrêt. Il ne se refait donc que si le contenu a
+       changé (éléments ajoutés ou retirés, classes, sections ouvertes) ; une
+       simple hauteur qui bouge (polices qui arrivent) relit seulement l'accroche
+       des titres collants déjà connus (une barre de sélection qui paraît la
+       déplace) et les recale. Les translations que pose le cadre lui-même, et la
+       hauteur qu'il donne à la boîte, ne comptent pas comme un changement. */
+    +'var change=true;try{new MutationObserver(function(rs){for(var k=0;k<rs.length;k++){var r=rs[k];'
+    +'if(r.type==="attributes"&&r.attributeName==="style"&&(r.target===w||r.target.__lvColle))continue;change=true;return;}})'
+    +'.observe(w,{childList:true,subtree:true,attributes:true,attributeFilter:["class","style","open","hidden"]});}catch(_){}'
+    +'function recense(){var j,v;if(!change){for(j=0;j<collants.length;j++){v=parseFloat(getComputedStyle(collants[j].e).top);if(v===v)collants[j].t=v;}colle();return;}'
+    +'change=false;for(j=0;j<collants.length;j++){'
     +'collants[j].e.style.transform="";collants[j].d=0;}'
     +'collants=[];var l=w.getElementsByTagName("*"),i,cs,t;'
     +'for(i=0;i<l.length;i++){cs=getComputedStyle(l[i]);'
     +'if(cs.position==="sticky"){t=parseFloat(cs.top);'
-    +'if(t===t)collants.push({e:l[i],t:t,d:0});}}'
+    +'if(t===t){l[i].__lvColle=1;collants.push({e:l[i],t:t,d:0});}}}'
     +'colle();}'
     /* Le recensement se refait après chaque ouverture ou repli de section. Le
        délai laisse l'animation finir et ramène une cascade de mesures à un

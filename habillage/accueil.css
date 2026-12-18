@@ -613,3 +613,12 @@ html body :is(.an-plus,.saint-plus) u{text-decoration:none;color:var(--h-or)}
   html body .an-tb-d{display:none}
   html body .an-t{padding:24px 0 0}
 }
+
+/* ── rien ne saute pendant le chargement ──
+   L'accueil se construit par le script : tant qu'il est vide, il tient la
+   hauteur de l'écran, pour que le pied de page ne paraisse pas en haut
+   avant d'être repoussé. La méditation, pendant qu'elle arrive, tient
+   déjà la place de son texte, qui est toujours long : les lectures de la
+   messe, en dessous sur téléphone, restent où elles sont. */
+html body .lit:empty{min-height:100vh}
+html body .lit-medit:has(> .lv-roue:only-child){min-height:70vh}

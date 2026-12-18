@@ -26,6 +26,16 @@ function json(corps, statut) {
     headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'private, no-cache' },
   });
 }
+/* La méditation du jour est la même pour tous : le réseau de Netlify la
+   garde une minute, au lieu de la relire dans le coffre à chaque visite
+   (près d'une seconde). Le navigateur, lui, la redemande toujours : une
+   méditation qui paraît à minuit, ou la pause qu'Emmanuel pose, se voient
+   au plus une minute plus tard. */
+function partagee(corps) {
+  const r = json(corps);
+  r.headers.set('netlify-cdn-cache-control', 'public, s-maxage=60, stale-while-revalidate=120');
+  return r;
+}
 const introuvable = () => json({ erreur: 'introuvable' }, 404);
 
 /* ce que la page reçoit d'une méditation : ni le texte préparé pour la
@@ -84,11 +94,15 @@ export default async (req) => {
   const garde = j => jourValide(j) && j >= premier && j <= aujourdhui;
   try {
     if (!suite) {
+      /* la méditation du jour se lit en même temps que le journal, puisque
+         c'est presque toujours elle la dernière : une lecture du coffre de
+         moins à attendre */
+      const duJour = litJson(aujourdhui + '.json').catch(() => null);
       const [journal, r] = await Promise.all([litJson('journal.json'), litJson('reglages.json')]);
       const liste = ((journal && journal.meditations) || []).filter(m => garde(m.date)).sort((a, b) => b.date.localeCompare(a.date))
         .map(m => ({ date: m.date, titre: m.titre, sujet: m.sujet, duree: m.duree || 0 }));
-      const derniere = liste.length ? await litJson(liste[0].date + '.json') : null;
-      return json({ aujourdhui, liste, derniere: derniere && derniere.audio ? publique(derniere) : null, pause: !!(r && r.pause), reprise: !!(r && r.reprise === aujourdhui), prolonge: !!(r && r.prolonge === aujourdhui) });
+      const derniere = !liste.length ? null : liste[0].date === aujourdhui ? await duJour : await litJson(liste[0].date + '.json');
+      return partagee({ aujourdhui, liste, derniere: derniere && derniere.audio ? publique(derniere) : null, pause: !!(r && r.pause), reprise: !!(r && r.reprise === aujourdhui), prolonge: !!(r && r.prolonge === aujourdhui) });
     }
     const mp3 = suite.match(/^(\d{4}-\d{2}-\d{2})\.mp3$/);
     if (mp3) return garde(mp3[1]) ? await voix(req, mp3[1], url) : new Response('Introuvable.', { status: 404 });
@@ -100,4 +114,4 @@ export default async (req) => {
   }
 };
 
-export const config = { path: ['/api/meditation', '/api/meditation/*'] };
+export const config = { path: ['/api/meditation', '/api/meditation/*'], cache: 'manual' };

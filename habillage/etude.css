@@ -65,9 +65,9 @@ html:root body:not(#_):not(#_) .res-plein-acts>.res-plein-bible:hover+.res-plein
    « ne change pas les couleurs »). La carte n'a pas de chevron : elle se
    touche en entier. Au survol, son fond s'éclaire à peine, sans trait à gauche
    (Emmanuel : pas de trait de sélection). */
-@font-face{font-family:'LV Inter';font-weight:400;font-display:swap;src:url(/polices-cours/f011d7daa4fc8148dd4cb766.woff2) format('woff2')}
-@font-face{font-family:'LV Inter';font-weight:700;font-display:swap;src:url(/polices-cours/6d64d0d5c48af00f7a8eb1fc.woff2) format('woff2')}
-@font-face{font-family:'LV Mono';font-weight:700;font-display:swap;src:url(/polices-cours/6b93881df161823846e2be90.woff2) format('woff2')}
+@font-face{font-family:'LV Inter';font-weight:400;font-display:block;src:url(/polices-cours/f011d7daa4fc8148dd4cb766.woff2) format('woff2')}
+@font-face{font-family:'LV Inter';font-weight:700;font-display:block;src:url(/polices-cours/6d64d0d5c48af00f7a8eb1fc.woff2) format('woff2')}
+@font-face{font-family:'LV Mono';font-weight:700;font-display:block;src:url(/polices-cours/6b93881df161823846e2be90.woff2) format('woff2')}
 html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(--h-or,#e6d0a0);overflow-y:auto;-webkit-overflow-scrolling:touch;color:#fff;
   --fs:'LV Inter','Inter','Helvetica Neue',Arial,sans-serif;--fm:'LV Mono','JetBrains Mono',ui-monospace,Menlo,monospace}
 .et-choix-in{max-width:860px;margin:0 auto;padding:clamp(32px,7vh,72px) 24px 120px;font-family:var(--fs)}

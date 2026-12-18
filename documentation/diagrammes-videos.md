@@ -39,6 +39,8 @@ Toute vidéo du site prend le lecteur de référence, rangé dans `documentation
 - **Les sous-titres montent** au-dessus de la barre quand elle paraît.
 - **La reprise** : on retrouve le film là où on l'avait laissé sur cet appareil, avec « Revenir au début » pendant quelques secondes ; un film vu jusqu'au bout repart du début.
 
+Les polices de la page n'y restent pas intégrées : `node fabrication/video-polices.js` les range avec celles des cours (`racine/polices-cours/`, déposées avec le reste), et la page n'en garde que l'adresse ; elle s'allège des deux tiers et l'appareil garde les polices pour toutes les vidéos. La page est la même à l'image près.
+
 Avant l'envoi, l'IA essaie la page sur un téléphone simulé à 8 Mbit/s : le lecteur répond en quelques secondes, la voix part peu après le premier toucher, chaque bouton agit, et la page n'écrit aucune erreur. Elle le fait aussi dans Étude (`/etude.html#vi/fichier`).
 
 ## Faire un diagramme

@@ -50,20 +50,39 @@
   var IC_CHEVD = '<svg class="ic-chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
   var IC_INFO = '<svg class="ic-info" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>';
 
+  /* L'accueil s'affiche dès que le calendrier de l'année est là (un fichier
+     du site, rapide) ; les intentions du pape, qui passent par le serveur,
+     arrivent à côté et prennent leur ligne quand elles sont là (metIntention).
+     L'appareil les garde : à la visite suivante, la ligne est là d'emblée. */
   function charge(an) {
     if (ANNEES[an]) return Promise.resolve();
-    return Promise.all([fetch('/liturgie/' + an + '.json').then(function (r) {
-      if (!r.ok) throw new Error(r.status);
-      return r.json();
-    }).then(function (d) { ANNEES[an] = d; }).catch(function () { ANNEES[an] = null; }),
     /* une année sans liste d'intentions laisse seulement la ligne de côté */
     fetch('/api/intentions/' + an).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
     }).then(function (d) {
       Object.keys(d.mois || {}).forEach(function (m) { INTENTIONS[an + '-' + m] = d.mois[m]; });
-    }).catch(function () {})]);
+      try { localStorage.setItem('lv_intentions', JSON.stringify(INTENTIONS)); } catch (_) {}
+      metIntention();
+    }).catch(function () {});
+    return fetch('/liturgie/' + an + '.json').then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (d) { ANNEES[an] = d; }).catch(function () { ANNEES[an] = null; });
   }
+  /* la ligne de l'intention du pape, posée après coup dans « Aujourd'hui dans
+     l'Église » quand les intentions arrivent après l'affichage */
+  function metIntention() {
+    var v = Z.querySelector('.lit-vie'), k = Z.getAttribute('data-vu');
+    if (!v || !k || v.querySelector('.lit-intention')) return;
+    var intent = INTENTIONS[k.slice(0, 7)];
+    if (!intent) return;
+    v.insertAdjacentHTML('beforeend', ligneIntention(intent, dateDeCle(k)));
+  }
+  function ligneIntention(intent, d) {
+    return '<p class="lit-pt lit-intention">' + exBtn('Intention du pape', 'intention') + ' pour ' + esc(MOIS[d.getMonth()]) + NB + ': «' + NB + esc(typo(intent[0])) + NB + '»</p>';
+  }
+  function dateDeCle(k) { var p = k.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
 
   /* ───────── Ce que dit le temps ───────── */
   function dansLeTemps(j) {
@@ -1004,6 +1023,7 @@
      robot du coffre tient à jour seul, chaque année
      (.github/coffre/intentions.py) ; charge() les range ici, par mois. */
   var INTENTIONS = {};
+  try { INTENTIONS = JSON.parse(localStorage.getItem('lv_intentions') || '{}') || {}; } catch (_) { INTENTIONS = {}; }
   /* ── l'année liturgique, d'Avent en Avent ──
      Elle commence au premier dimanche de l'Avent et porte le nom de
      l'année civile où elle s'achève : 2027 pour celle qui va de l'Avent
@@ -1345,7 +1365,7 @@
       + bloc(auj ? 'Aujourd’hui dans l’Église' : 'Ce jour-là dans l’Église', viePratique(d, j, auj).map(function (x) {
         var k = cleVie(x);
         return k ? '<p class="lit-pt">' + exBtn(esc(typo(x)), k) + '</p>' : '<p class="lit-pt">' + esc(typo(x)) + '</p>';
-      }).join('') + (intent ? '<p class="lit-pt">' + exBtn('Intention du pape', 'intention') + ' pour ' + esc(MOIS[d.getMonth()]) + NB + ': «' + NB + esc(typo(intent[0])) + NB + '»</p>' : ''), 'lit-vie') + '</div>';
+      }).join('') + (intent ? ligneIntention(intent, d) : ''), 'lit-vie') + '</div>';
     h += '</div>';
 
     /* en bas : vers quoi marche le temps présent, et les trois grandes

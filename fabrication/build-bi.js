@@ -57,13 +57,25 @@ function habillage(nomPage) {
   return css ? '<style id="habillage">' + css + '</style>' : '';
 }
 /* Les polices sont servies par le site lui-même et déclarées dans
-   habillage/commun.css. Chaque page précharge les deux fichiers dont elle a
-   besoin tout de suite (lecture et interface, alphabet latin), pour que le
-   texte paraisse dans sa police dès le premier affichage ; les liens vers
-   Google Fonts sont retirés. */
-const POLICES_PRECHARGE = ['literata-latin-normal', 'eb-garamond-latin-normal']
+   habillage/commun.css, en « block » : le texte attend, invisible, sa vraie
+   police au lieu de paraître dans une police de secours puis de changer sous
+   les yeux (Emmanuel : « on voit les polices se mettre à jour »). Pour que
+   cette attente soit courte, chaque page précharge, dès sa tête, chaque
+   police qu'elle montre au premier écran (alphabet latin) : les trois de
+   toutes les pages (lecture, interface, titres), et les italiques qu'elle
+   affiche d'emblée. Une police préchargée que la page n'emploie pas ferait
+   un avertissement : la liste se tient page par page. Les liens vers Google
+   Fonts sont retirés. */
+const PRECHARGE_BASE = ['literata-latin-normal', 'eb-garamond-latin-normal', 'cormorant-garamond-latin-normal'];
+const PRECHARGE_PAGE = {
+  accueil: ['literata-latin-italic', 'eb-garamond-latin-italic'],
+  bible: ['literata-latin-italic', 'cormorant-garamond-latin-italic'],
+  etude: ['literata-latin-italic'],
+  memoriser: [],
+};
+const prechargePour = nom => [...PRECHARGE_BASE, ...(PRECHARGE_PAGE[nom] || [])]
   .map(f => `<link rel="preload" href="/polices/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n');
-const polices = h => h.replace(/<link[^>]*fonts\.(?:googleapis|gstatic)\.com[^>]*>\n?/g, '').replace('</head>', POLICES_PRECHARGE + '\n</head>');
+const polices = (h, nom) => h.replace(/<link[^>]*fonts\.(?:googleapis|gstatic)\.com[^>]*>\n?/g, '').replace('</head>', prechargePour(nom) + '\n</head>');
 /* ── FONCTIONNEMENT COMMUN ──
    Les fonctions partagées vivent dans commun/, un fichier par famille.
    Chaque page reçoit, avant son propre script, exactement les familles dont
@@ -136,7 +148,6 @@ const UI = {
 };
 
 /* ---- préchargement des polices ---- */
-const FONTS = POLICES_PRECHARGE;
 
 const FIREBASE_HEAD = `<script>
 /* Firebase à la demande : chargé après le rendu (ou à la première interaction). */
@@ -823,7 +834,7 @@ function page({ lang, title, description, base, main, hab = 'accueil', familles 
 <meta name="theme-color" content="#0a0a0a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-${FONTS}
+${prechargePour(hab)}
 ${FIREBASE_HEAD}
 <style>${css}${EXTRA_CSS}</style>
 ${COMMUN_TAG}
@@ -1161,7 +1172,7 @@ if (fs.existsSync(PAGES + 'memoriser.html')) {
     console.log('Mémoriser : barre et pied canoniques injectés');
   }
   mh = injecteAvant(mh, '</body>', '<script src="/bible-panneau.js?v=' + PAN_V + '" defer><' + '/script>');
-  mh = polices(injecteAvant(mh, '</head>', habillage('memoriser')));
+  mh = polices(injecteAvant(mh, '</head>', habillage('memoriser')), 'memoriser');
   fs.writeFileSync(`${OUT}/memoriser.html`, mh);
   console.log('Copié : memoriser.html');
 }
@@ -1377,7 +1388,7 @@ if (fs.existsSync(PAGES + 'bible.html')) {
     bh = injecteAvant(bh, '</body>', '<script>' + BARRE_JS + '</scr' + 'ipt>');
     console.log('Bible : barre et pied canoniques injectés');
   }
-  bh = polices(injecteAvant(bh, '</head>', habillage('bible')));
+  bh = polices(injecteAvant(bh, '</head>', habillage('bible')), 'bible');
   fs.writeFileSync(`${OUT}/bible.html`, bh);
   console.log('Copié : bible.html');
 
