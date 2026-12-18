@@ -393,6 +393,16 @@
           } else par.appendChild(document.createTextNode(' '));
           l.forEach(function (n) { par.appendChild(n); });
         });
+        /* l'AELF met des espaces insécables en tête de ligne pour marquer
+           les retraits, et des retours à la ligne jusque dans l'italique
+           d'une citation : en prose, tout cela devient une simple espace */
+        [].slice.call(sortie.querySelectorAll('.lb-par br')).forEach(function (b) { b.parentNode.replaceChild(document.createTextNode(' '), b); });
+        [].slice.call(sortie.querySelectorAll('.lb-par')).forEach(function (q) {
+          var w = document.createTreeWalker(q, NodeFilter.SHOW_TEXT), t, tous = [];
+          while ((t = w.nextNode())) tous.push(t);
+          tous.forEach(function (t) { t.nodeValue = t.nodeValue.replace(/[\s\u00a0\u202f]+/g, ' '); });
+          if (tous.length) tous[0].nodeValue = tous[0].nodeValue.replace(/^ +/, '');
+        });
         return;
       }
       if (lignes.length < 2 || Math.max.apply(null, longueurs) > 110) {
