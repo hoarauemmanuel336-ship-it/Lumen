@@ -106,14 +106,12 @@
     const inter = taille * 1.42, haut = inter + (ref ? inter * 0.9 : 0);
     return { texte: texteL, debut, apres, taille, largeur: 1700, ref, y: base - taille + haut / 2 };
   }
-  /* le Credo, avec la crème qui le gagne (k de 0 à 1) */
+  /* le Credo, avec la crème qui le gagne (k de 0 à 1) : le Credo blanc
+     s'efface sous le même Credo en crème (C.credo, o.couleur) */
   function credo(c, x, y, prog, o = {}) {
-    const k = o.creme || 0, a = o.alpha == null ? 1 : o.alpha;
-    C.credo(c, x, y, prog, { taille: o.taille || 84, alpha: a * (1 - k), etiquette: o.etiquette });
-    if (k > 0) {
-      texte(c, 'Je crois en un seul Dieu', x, y, { police: 'cormorant', poids: 600, taille: o.taille || 84, prog, lueur: 14, alpha: a * k, couleur: COUL.creme });
-      if (o.etiquette !== false) texte(c, 'LE CREDO · PREMIÈRE PHRASE', x, y + (o.taille || 84) * 0.62, { police: 'mono', taille: Math.round((o.taille || 84) * 0.2), couleur: COUL.creme, espace: 4, alpha: a * k * lisse(clamp(prog * 2 - 1)) });
-    }
+    const k = o.creme || 0, a = o.alpha == null ? 1 : o.alpha, taille = o.taille || 84;
+    if (k < 1) C.credo(c, x, y, prog, { taille, alpha: a * (1 - k), etiquette: o.etiquette });
+    if (k > 0) C.credo(c, x, y, prog, { taille, alpha: a * k, couleur: COUL.creme, etiquette: o.etiquette });
   }
 
   /* ════════════════ LES SIGNES DES DIEUX DES NATIONS ════════════════
@@ -573,7 +571,7 @@
     }
     /* « un seul » : les deux se rejoignent au centre, puis vont à leur place dans le Credo */
     if (part > 0) {
-      const va = doux(entre(t, tCont, tUnSeul + 0.3)), monte = doux(entre(t, tConf - 0.1, tConf + 0.9));
+      const va = doux(entre(t, tCont + 0.6, tUnSeul + 0.4)), monte = doux(entre(t, tConf - 0.1, tConf + 0.9));
       const xc = mix(960, placeCredo(c), monte), yc = mix(420, 400, monte), taille = mix(mix(T8, 70, va), 84, monte);
       const fond = 1 - lisse(entre(t, tConf + 0.5, tConf + 1.0));
       [[x1 + wUS / 2, y1], [x2 + wUS / 2, y2]].forEach(([x, y], i) => {

@@ -59,3 +59,11 @@ Le Credo seul, « Je crois en un seul Dieu », x 960, y 400, taille 84, blanc, a
 - C.credo : une option o.couleur (crème). Je l'ai faite en variante locale (credo() : le Credo blanc s'efface sous le même texte crème) pour « le croyant dit qui est Dieu ».
 - La carte : M1.ISRAEL et une fonction des régions (même style partout) mériteraient C.carte (o.israel, o.regions en coordonnées du monde avec taille fixe à l'écran).
 - Les signes des dieux des nations (SIGNES : foudre de Hadad, étoile d'Ishtar, disque ailé, œil de Horus, croissant, disque de Shamash, bêche de Marduk) restent dans mon fichier ; à reporter au commun seulement si une autre main les reprend.
+
+## Tour de circulation (après le retour de la main 4)
+- Le Credo crème passe par C.credo(…, { couleur: COUL.creme }) : le Credo blanc s'efface sous le Credo crème (deux appels du commun), plus de texte recopié.
+- Regardé de nouveau, après les fondus du commun (citations, Shema, chemin qui suivent leur scène) : fins d'Exode 20:2-3, du Shema et de Deutéronome 6:4-5, d'Isaïe 45:5, de Tertullien, de Marc 12:29, du chemin (69,4), et 1 Corinthiens 8:6. Tout s'éteint avec sa scène ; aucune compensation `s.a` ni `globalAlpha =` dans mon fichier.
+- Petits textes à 24 px : l'étiquette du Credo (en grand à y 452, en tête à y 187) ne touche ni la phrase ni les filets du Christ, de l'Église, de la vie éternelle (qui partent de y 490) ; les numéros du chemin tiennent dans leurs cercles et les noms ne se touchent pas.
+- Coupe des citations (plus de coupure à l'espace insécable) : Exode, Deutéronome, Isaïe, Tertullien, Marc et les quatre lignes de 1 Corinthiens 8:6 relues, coupes justes.
+- « un seul » : les deux mots ne partent vers le centre qu'une fois la citation éteinte (ils passaient sur le texte qui s'effaçait).
+- Noms et coordonnées de M1.CAM_NATIONS, M1.ISRAEL, M1.REGIONS et du chemin : inchangés.
