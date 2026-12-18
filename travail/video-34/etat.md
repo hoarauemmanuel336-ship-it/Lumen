@@ -8,7 +8,7 @@ Fait :
 - texte, première version (texte-v1.md), versets vérifiés dans la Chérubin du site.
 
 À faire :
-1. passer le texte par la skill humaniser → texte-v2.md ;
+1. ~~humaniser~~ fait : texte-v2.md ;
 2. relecture de fond par des agents qui n'ont pas écrit le texte, corrections, relecture d'ensemble → texte-final.md ; toute erreur trouvée dans le cours se corrige aussi dans le cours ;
 3. livrer le texte pour ElevenLabs, attendre l'audio ;
 4. film (skill video-animee), déposé ici partie par partie ;
