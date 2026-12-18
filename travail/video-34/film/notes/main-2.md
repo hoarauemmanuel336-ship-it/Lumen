@@ -1,7 +1,8 @@
 # Main 2 · « Un Nom donné » (234,32 → 456,06 s) · carnet
 
 ## Où j'en suis
-Étape 2 : composition. Premier jet de parties/20-un-nom-donne.js écrit (toutes les scènes A → fin) ; à regarder image par image et à corriger.
+Étape 2 : composition. Toutes les scènes A → fin sont écrites et regardées une première fois (images clés) ; corrigé : Moïse (jambes, pieds, voile, silhouette pleine), troupeau (moutons à queue grasse, chèvres, deux poses, silhouettes pleines), montagne de granit dentelée, chemin vers l'Égypte derrière le troupeau, bord droit du paysage fondu au noir, 6 800 (chiffre fixe, plus de compteur), arc « pour toujours », Jean 8:58 sur une ligne, Philippiens / fin sans chevauchement, Nom qui monte après le bandeau.
+Reste : la pellicule complète à 1 s (planches dans /tmp/main-2/pl), puis les passages fins ; retirer `window.__main2` (outil de test) avant de rendre ; le compte rendu.
 
 ## Figures partagées (pour les mains 3 et 4, et pour commun.js)
 
