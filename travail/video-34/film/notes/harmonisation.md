@@ -99,3 +99,17 @@ Deux figures sont composées par une main et reprises par une autre. La main qui
 - Main 3 : étiquettes à 24 px au moins (la règle commune est passée de 18 à 24), y compris CE QU'IL ÉTAIT / EST / SERA, LUI / NOUS, et les mots de la roue rangée en colonne.
 - Main 3 (≈ 483 s) : la licorne en pointillé, regardée de près : ses pattes arrière et l'encolure se lisent mal ; un cheval de profil, membres articulés (épaule, coude, genou, boulet, sabot), corne torsadée sur le front.
 - Tous : FILM.citation ne coupe plus les lignes à l'espace insécable (« : ; ! ? » restent avec leur mot). Les lignes passées à la main (_lignes) restent prioritaires.
+
+## Après le retour de la main 4 : le tour de circulation
+
+### Changements du commun, pour toutes les mains
+- **Fondus** : C.shema, C.tetragramme, le feu de C.buisson, les stations de C.chemin et FILM.citation remplaçaient l'opacité de la scène au lieu de la multiplier ; ils restaient entiers pendant le fondu de leur scène. C'est corrigé : ils suivent maintenant le fondu. Si vous aviez compensé en passant `alpha: s.a`, l'élément s'efface un peu plus vite ; vérifiez vos fins de scène et retirez la compensation si elle n'a plus lieu d'être. Même vérification pour toute écriture `c.globalAlpha = …` dans vos fichiers : elle doit partir de l'opacité reçue.
+- **Guillemets** : toute citation biblique ou d'auteur s'ouvre sur « et se ferme sur », comme dans le texte final ; les paroles rapportées à l'intérieur prennent “ ”. Les mains 3 et 4 en ont sans guillemets.
+- **Petits textes** : 24 px au moins.
+- **Lignes des citations** : plus de coupure à l'espace insécable.
+
+### Regard de l'IA principale sur la partie 4
+- E (≈ 875 s) : Deutéronome 7:7-8 posé sur le tracé de l'Euphrate et de la côte d'Arabie ; les lignes de la carte traversent les mots. Voiler la carte derrière la citation, ou poser la citation dans une partie vide.
+- F (≈ 890 s) : le père penché sur son enfant se lit mal à sa taille (bras, jambes, poids du corps) ; le regarder de près contre un vrai père qui tient les mains d'un enfant qui fait ses premiers pas, et l'agrandir.
+- M (≈ 990 s) : le cadre « TOUT CE QU'IL A CRÉÉ » coupe la couronne du chêne ; le cadre contient entièrement les créatures, et la source reste visiblement au-dehors.
+- Synthèse (≈ 1090 s) : un trait crème part de la station 1 et s'arrête dans le vide ; vérifier que chaque trait rejoint l'image qu'il annonce.
