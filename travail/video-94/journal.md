@@ -22,3 +22,9 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Longueur : environ 4 340 mots, soit environ 25 min de voix.
 - Retouches possibles du cours relevées (à proposer à l'utilisateur, non faites) : l'image de la moisson présentée comme la réponse de saint Thomas ; « premier verset du Psaume 22 » alors que la Chérubin le numérote 22:2 (cours e, leçon 17) ; l'anecdote du paysan d'Ars datée « au début du XIXe siècle » (Vianney arrive à Ars en 1818).
 - Texte prêt pour ElevenLabs : « La priere - texte pour ElevenLabs.txt » ; alias dans mots-a-surveiller.md. En attente de l'audio.
+
+## Film (18 décembre)
+- Audio reçu : 25 min 12 s (ElevenLabs), avec ses sous-titres. Instants mesurés par le robot d'alignement (branche aligne/video-94 de relais-images) : 4 122 mots ; 254 débuts de phrase sur 256 tombent sur une fin de silence.
+- Moteur, lecteur et outils repris de la vidéo 34 (film/moteur.js, lecteur.js, gabarit.html, outils/), avec outils/mesure.py pour le coût de rendu de chaque image (moins de 30 ms sans carte graphique).
+- Dessin commun (commun.js) : C.source, C.personne (personne articulée de profil, sans traits, dans toutes les attitudes de la prière : C.POSES, C.pose ; habit biblique ou moderne ; le Christ par une lumière douce), C.coeur, C.puits, C.eau, C.calice ; repris de la vidéo 34 : C.buisson, C.croix, C.carte ; C.chemin pour les sept étapes.
+- Cinq mains (PLAN.md, CONSIGNES-MAINS.md) : 1 Introduction et Une rencontre ; 2 L'école d'Israël ; 3 Jésus prie ; 4 Ce que la prière dit à Dieu et Les manières de prier ; 5 Le Notre Père, Le combat de la prière et la synthèse.
