@@ -74,6 +74,32 @@ Fichier : parties/10-intro-rencontre.js (deux blocs : introduction, puis « Une 
 
 **Légèreté** : les images les plus lentes mesurent environ 20 à 29 ms (le puits vers 159 s).
 
+## Corrections d'après la relecture 1 (relecture-1.md)
+
+Tous les défauts 1 à 22 sont traités :
+1, 10. L'Esprit : C.esprit plus grand (r 60, force 1,5), en avant du buste, hors du bras ; il s'avive à « dans l'Esprit Saint » et à « Viens » ; « DANS L'ESPRIT SAINT » (sur deux lignes) et « Viens » posés près de lui. Jésus et la source reculés à droite (JX 1200, SX 1660) pour leur faire place. Dans le cœur de « quelqu'un prie avec nous », C.esprit r 46, en avant du cœur.
+2. Le chemin : chaque station prend la crème à son annonce (« D'abord », « Puis la longue école »…, « Puis la prière que Jésus… ») jusqu'à l'annonce suivante ; le nom « Le Notre Père » paraît à « à ses disciples ».
+3. La main : redessinée vue du côté du pouce (pouce opposé, index sur le crayon, majeur dessous, annulaire et auriculaire repliés) ; la main du maître, en contours crème doux, un peu plus grande, posée sur elle ; « Père » s'écrit à la pointe du crayon (Literata italique, à la taille de la ligne), puis se lève du papier en C.pere.
+4. Atténuation sous les citations par C.voile (Damascène, Thérèse, le puits, le champ) ; la nuit de la foi aussi (le jardin sous un voile, Thérèse devant).
+5. Signe de croix : la main suit des points (front, poitrine, épaules) et le bras se calcule à chaque image (cinématique inverse) ; une petite croix crème se trace devant le buste.
+6. Damascène s'éteint avant que la personne d'aujourd'hui paraisse.
+7. Rayons : au Catéchisme, la source à droite des étiquettes ; pendant Romains 8:26, le rayon s'efface ; la ligne Yeshoua décalée hors du rayon.
+8. Étiquettes du bas remontées (sol à 760 et 770, étiquettes à 812 et 822).
+9. L'eau vive : trois fils (C.eau), des gouttes, une onde dans la cruche, nés de Jésus.
+11. Téléphone : étiquettes à 30 px au moins, citations à 46 px au moins (Jean 4:7 à 50).
+12. Le sol sous la table de chevet ; le souffle devenu un seul filet qui monte et s'efface.
+13. L'église : trois bancs, trois priants devant l'autel, trois fenêtres.
+14. Jésus assis de côté sur le rebord de la margelle, le dos à l'ouverture, les jambes à l'extérieur (puits à l'échelle : margelle à la hauteur de la hanche assise).
+15. Le baptême : l'eau seule qui descend (la coquille ôtée).
+16. Le rayon du mendiant part de la lumière elle-même.
+17. « Saint Thomas d'Aquin · XIIIᵉ SIÈCLE » dans sa propre scène, jusqu'à ≈ 285,4 s.
+18. Le semeur : tunique courte ceinte sur des chausses, sac en bandoulière, 200 px à y 760 (deux fois la hauteur des épis à la même distance).
+19. « LE DÉSIR DE RECEVOIR » à gauche de la tête ; le cœur plein dès ≈ 297,6 s, la scène s'éteint de 298,37 à 298,77 s.
+20. « ARAMÉEN · אבא · abba · « père » » posé au-dessus de l'enfant et du père, sous la citation.
+21. Falaise de Mar Saba abaissée ; marronnier abaissé ; « LA NUIT DE LA FOI » à droite de Thérèse.
+22. Romains 8:26 commence par « L'Esprit » (majuscule).
+
+Légèreté après corrections : la plus lente 26,5 ms (95,4 s), tout sous 30 ms.
+
 ## Où j'en suis
-- Fait : toute la partie composée, regardée en images (pas de 3 s, puis de près), transitions vérifiées, légèreté mesurée.
-- Reste : accorder ma partie aux changements des autres mains quand l'IA principale les transmettra.
+- Fait : partie composée, corrigée d'après la relecture, regardée de nouveau (pas de 3 s, gros plans, téléphone), légèreté mesurée.
