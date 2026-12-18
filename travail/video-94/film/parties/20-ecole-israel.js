@@ -347,6 +347,10 @@
 
   /* ════════════ LES SCÈNES ════════════ */
   const T0 = 299.08;
+  /* chaque scène pose d'abord un voile noir à sa propre opacité : pendant un fondu, celle
+     qui arrive recouvre celle qui s'en va, et les figures de l'une ne transparaissent pas
+     à travers celles de l'autre */
+  const scene = o => F.scene({ ...o, dessine(c, s) { C.voile(c, 1); o.dessine(c, s); } });
 
   /* 1. LE ROULEAU ET LA FRISE (301,5 → 310,6) : « au fil d'une longue
      histoire… des hommes et des femmes qui prient ». Le rouleau se déroule
@@ -375,7 +379,7 @@
   /* la caméra finit sur Abraham de la frise, à la place et à la taille de l'Abram de Harân
      (x 900, pied à 794, 330 px) : on passe de l'un à l'autre sans saut */
   const FIN_FRISE = { x: 356.5, y: 278.2, z: 1.1 };
-  F.scene({ id: 'm2-rouleau', t0: 301.3, t1: 310.5, fonduEntree: 0.8, fonduFin: 0.4, dessine(c, s) {
+  scene({ id: 'm2-rouleau', t0: 301.3, t1: 310.5, fonduEntree: 0.8, fonduFin: 0.4, dessine(c, s) {
     const t = s.t, ouvre = sortie(entre(t, 301.4, 305.2));
     /* la caméra s'avance vers Abraham, le premier de la frise, à « Tout commence par une écoute » */
     const u = doux(entre(t, 309.5, 310.4));
@@ -397,7 +401,7 @@
      il part avec Saraï, Lot et le troupeau. */
   const cit121 = { texte: '« Quitte ton pays, ta parenté et la maison de ton père, pour le pays que je te montrerai. »', ref: 'Genèse 12:1', apres: 315, x: 960, y: 125, taille: 40, largeur: 1250 };
   const cit124 = { texte: '« Abram partit, comme le Seigneur le lui avait dit. »', ref: 'Genèse 12:4', apres: 323, x: 960, y: 300, taille: 40, largeur: 1250 };
-  F.scene({ id: 'm2-abram', t0: 310.4, t1: 327.3, fonduEntree: 0.4, fonduFin: 0.5, dessine(c, s) {
+  scene({ id: 'm2-abram', t0: 310.4, t1: 327.3, fonduEntree: 0.4, fonduFin: 0.5, dessine(c, s) {
     const t = s.t, part = Q('Abram partit', 320), sol = 790;
     /* le pas : Abram et les siens marchent vers la droite ; la caméra les suit un peu */
     const m = Math.max(0, t - part - 0.3), dx = m * 62, cam = Math.min(m * 28, 140);
@@ -437,7 +441,7 @@
   /* 3. LA ROUTE, PUIS SODOME SUR LA CARTE (327,2 → 336,2) */
   const SODOME = [956, 632]; /* au sud de la mer Morte : le site exact reste inconnu, d'où une zone aux bords adoucis */
   const ROUTE = lisseCourbe([[1145.5, 244.1], [1080, 350], [1004.2, 466.8], [985, 500], [976, 526], [956, 541], [946.9, 551.6], [941, 575], [937.8, 597]], false, 12);
-  F.scene({ id: 'm2-carte-abram', t0: 327.5, t1: 335.8, fonduEntree: 0.7, fonduFin: 0.5, dessine(c, s) {
+  scene({ id: 'm2-carte-abram', t0: 327.5, t1: 335.8, fonduEntree: 0.7, fonduFin: 0.5, dessine(c, s) {
     const t = s.t, ose = Q('Plus tard il ose', 329), sod = Q('Sodome', 333);
     const u = doux(entre(t, ose, ose + 3.2));
     const cam = [mix(1035, 960, u), mix(430, 600, u), mix(1.7, 4.4, u)];
@@ -463,7 +467,7 @@
   /* 4. ABRAHAM PLAIDE POUR SODOME (335,4 → 357,9) */
   const cit1827 = { texte: '« J’ai osé parler à mon Seigneur, moi qui ne suis que poussière et cendre. »', ref: 'Genèse 18:27', apres: 346, x: 760, y: 120, taille: 40, largeur: 1100 };
   const JUSTES = (function () { const r = g(318), p = []; for (let i = 0; i < 50; i++) p.push([1318 + (i % 10) * 17 + (r() - 0.5) * 6, 404 + Math.floor(i / 10) * 16 + (r() - 0.5) * 6, r()]); return p; })();
-  F.scene({ id: 'm2-sodome', t0: 335.6, t1: 357.2, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
+  scene({ id: 'm2-sodome', t0: 335.6, t1: 357.2, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
     const t = s.t;
     /* la caméra se tient près d'Abraham : le monde est agrandi de 1,3 */
     const Z = 1.3, CX = 860, CY = 520, S = p => [960 + (p[0] - CX) * Z, 440 + (p[1] - CY) * Z];
@@ -544,7 +548,7 @@
 
   /* 5. JACOB AU YABBOQ (357,4 → 382,6) : la nuit, la lutte jusqu'à l'aurore */
   const cit3227 = { texte: '« Je ne te laisserai pas partir avant que tu m’aies béni. »', ref: 'Genèse 32:27', apres: 366, x: 960, y: 118, taille: 42, largeur: 1300 };
-  F.scene({ id: 'm2-jacob', t0: 357.6, t1: 382.3, fonduEntree: 0.7, fonduFin: 0.6, dessine(c, s) {
+  scene({ id: 'm2-jacob', t0: 357.6, t1: 382.3, fonduEntree: 0.7, fonduFin: 0.6, dessine(c, s) {
     const t = s.t, sol = 660, h = 340;
     const lut = Q('Un homme lutte', 360), bl = Q('Blessé à la hanche', 362), isr = Q('Israël et il comprend', 370), eg = Q('L’Église a vu', 375);
     const aube = lisse(entre(t, lut, eg + 4));
@@ -599,7 +603,7 @@
   /* 6. MOÏSE AU BUISSON (382,6 → 393,7) : le berger au pied de l'Horeb ; le feu ; l'appel ; « Me voici » */
   const citMoise = { texte: '« Moïse ! Moïse ! »', debut: 'Moïse Moïse', apres: 388, x: 1250, y: 300, taille: 46, largeur: 900 };
   const citVoici = { texte: '« Me voici. »', ref: 'Exode 3:4', debut: 'Me voici', apres: 391, x: 700, y: 300, taille: 46, largeur: 600 };
-  F.scene({ id: 'm2-buisson', t0: 382.6, t1: 393.5, fonduEntree: 0.7, fonduFin: 0.4, dessine(c, s) {
+  scene({ id: 'm2-buisson', t0: 382.6, t1: 393.5, fonduEntree: 0.7, fonduFin: 0.4, dessine(c, s) {
     const t = s.t, sol = 790, bu = Q('Au buisson ardent', 385), vo = Q('Me voici', 391);
     couche(c, 'm2-horeb1', gx => {
       horeb(gx, -60, 790, 2040, 670, { graine: 77, pied: 0.22 });
@@ -638,7 +642,7 @@
     }, { lueur: 4 });
     C.source(c, SOMMET[0], SOMMET[1], 30, t, { force: o.lumiere });
   }
-  F.scene({ id: 'm2-veau', t0: 393.7, t1: 408.9, fonduEntree: 0.7, fonduFin: 0.6, dessine(c, s) {
+  scene({ id: 'm2-veau', t0: 393.7, t1: 408.7, fonduEntree: 0.7, fonduFin: 0.4, dessine(c, s) {
     const t = s.t, mo = Q('Moïse se tient alors', 398), sol = 800;
     const am = lisse(entre(t, mo - 0.2, mo + 0.8));
     c.save(); F.camera(c, CAM_SINAI.x, CAM_SINAI.y, CAM_SINAI.z);
@@ -658,7 +662,7 @@
     const pm = SS([mp[0] + 10, mp[1] + 44]); etiquette(c, 'MOÏSE', pm[0], pm[1], am * (1 - lisse(entre(t, 402.4, 403))));
     if (t > 402.5) F.citation(c, t, cit3232);
   } });
-  F.scene({ id: 'm2-mediateur', t0: 420.0, t1: 424.3, fonduEntree: 0.5, fonduFin: 0.4, dessine(c, s) {
+  scene({ id: 'm2-mediateur', t0: 420.15, t1: 424.3, fonduEntree: 0.45, fonduFin: 0.4, dessine(c, s) {
     const t = s.t, ch = Q('déjà le Christ', 422), sol = 800;
     c.save(); F.camera(c, CAM_SINAI.x, CAM_SINAI.y, CAM_SINAI.z);
     camp(c, t, { lumiere: 1 });
@@ -674,7 +678,7 @@
 
   /* 8. LA TENTE DE LA RENCONTRE (408,7 → 420,4) : « face à face, comme un homme parle avec son ami » */
   const cit3311 = { texte: '« le Seigneur parlait avec Moïse face à face, comme un homme parle avec son ami. »', ref: 'Exode 33:11', apres: 414, x: 760, y: 130, taille: 40, largeur: 1100 };
-  F.scene({ id: 'm2-tente', t0: 408.9, t1: 420.0, fonduEntree: 0.7, fonduFin: 0.4, dessine(c, s) {
+  scene({ id: 'm2-tente', t0: 409.05, t1: 419.9, fonduEntree: 0.5, fonduFin: 0.35, dessine(c, s) {
     const t = s.t, sol = 790, te = Q('Sous la tente', 411);
     couche(c, 'm2-tente', gx => {
       ligne(gx, crete(-20, 1940, u => 612 + Math.sin(u * 4) * 6, 60, 3, 85), { ep: 1.2, alpha: 0.45 });
@@ -694,7 +698,7 @@
   } });
 
   /* 9. ISRAËL DANS SA TERRE, DAVID (424,6 → 441,9) */
-  F.scene({ id: 'm2-terre', t0: 424.6, t1: 429.3, fonduEntree: 0.6, fonduFin: 0.4, dessine(c, s) {
+  scene({ id: 'm2-terre', t0: 424.6, t1: 429.2, fonduEntree: 0.6, fonduFin: 0.4, dessine(c, s) {
     const t = s.t;
     couche(c, 'm2-judee', gx => {
       /* les collines de Juda, en plans successifs, et Jérusalem sur sa colline */
@@ -716,7 +720,7 @@
     }
   } });
   const cit5112 = { texte: '« Crée en moi un cœur pur, ô Dieu. »', ref: 'Psaumes 51:12', apres: 438, x: 960, y: 130, taille: 46, largeur: 1200 };
-  F.scene({ id: 'm2-david', t0: 429.45, t1: 441.8, fonduEntree: 0.4, fonduFin: 0.5, dessine(c, s) {
+  scene({ id: 'm2-david', t0: 429.55, t1: 441.8, fonduEntree: 0.45, fonduFin: 0.5, dessine(c, s) {
     const t = s.t, sol = 790, pe = Q('quand il a péché', 431), rv = Q('il revient vers', 433), cp = Q('cœur pur', 439);
     couche(c, 'm2-sol-david', gx => {
       ligne(gx, crete(-20, 1940, u => 560 - Math.sin(u * 3 + 0.5) * 40 - Math.sin(u * 9) * 10, 90, 4, 111), { ep: 1.2, alpha: 0.4 });
@@ -816,7 +820,7 @@
   }
   /* un petit cercle, en points */
   function cercleP(x, y, r) { const p = []; for (let i = 0; i < 12; i++) { const q = i / 12 * Math.PI * 2; p.push([x + Math.cos(q) * r, y + Math.sin(q) * r]); } return p; }
-  F.scene({ id: 'm2-temple', t0: 441.6, t1: 449.4, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
+  scene({ id: 'm2-temple', t0: 441.6, t1: 449.4, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
     const t = s.t, ma = Q('devient la maison', 444), sa = Q('Salomon devient', 443);
     couche(c, 'm2-temple', gx => {
       /* au loin, derrière la maison, le mont des Oliviers ; devant, le rebord de l'esplanade */
@@ -842,7 +846,7 @@
   } });
 
   /* 11. LES PROPHÈTES ; ÉLIE À L'HOREB (449,3 → 466,9) */
-  F.scene({ id: 'm2-prophetes', t0: 449.3, t1: 453.3, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
+  scene({ id: 'm2-prophetes', t0: 449.3, t1: 453.3, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
     const t = s.t, sol = 790;
     couche(c, 'm2-sol-proph', gx => { ligne(gx, crete(-20, 1940, u => sol + 3, 50, 3, 131), { ep: 1.6, alpha: 0.7 }); ligne(gx, crete(-20, 1940, u => 590 - Math.sin(u * 5) * 20, 80, 4, 132), { ep: 1.2, alpha: 0.35 }); }, { lueur: 4 });
     /* au milieu de sa mission : il parle au peuple, et sa prière monte vers Dieu */
@@ -853,7 +857,7 @@
     etiquette(c, 'LES PROPHÈTES', 960, 120, lisse(entre(t, 449.6, 450.2)));
   } });
   const cit1912 = { texte: '« le murmure d’une brise légère »', ref: '1 Rois 19:12', debut: 'le murmure', apres: 461, x: 1140, y: 150, taille: 48, largeur: 1100 };
-  F.scene({ id: 'm2-elie', t0: 452.9, t1: 466.0, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
+  scene({ id: 'm2-elie', t0: 452.9, t1: 466.0, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
     const t = s.t, sol = 790;
     const tv = Q('vent violent', 457), tt = Q('tremblement de terre', 458), tf = Q('le feu mais', 460), tb = Q('le murmure', 461);
     /* le tremblement de terre : toute l'image tremble, puis s'apaise */
@@ -918,7 +922,7 @@
     { mot: 'la plainte', cle: 'la plainte', pose: { t: 0.35, tete: 0.75, bp: [0.35, 1.55, 1.75], ba: [0.25, 1.5, 1.7], jp: [1.45, -1.4, 0], ja: [1.4, -1.38, 0], siege: 1 } },
     { mot: 'le merci', cle: 'le merci', pose: 'jointes' },
   ];
-  F.scene({ id: 'm2-psaumes', t0: 465.7, t1: 483.75, fonduEntree: 0.6, fonduFin: 0.3, dessine(c, s) {
+  scene({ id: 'm2-psaumes', t0: 465.7, t1: 483.75, fonduEntree: 0.6, fonduFin: 0.3, dessine(c, s) {
     const t = s.t, ps = Q('les Psaumes Cent', 468), cent = Q('Cent cinquante', 469), pa = Q('la Parole de Dieu', 476), dv = Q('devient prière de', 477), je = Q('Jésus les a priés', 479), eg = Q('l’Église les prie', 480);
     const monte = doux(entre(t, cent + 1.4, cent + 2.0));
     const ry = mix(470, 250, monte), rl = mix(1100, 700, monte);

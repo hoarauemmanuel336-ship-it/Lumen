@@ -64,3 +64,24 @@ Scènes dans parties/20-ecole-israel.js, dans l'ordre :
 **Variantes du dessin commun faites dans mon fichier** : poses lutteJacob, lutteHomme, lutteBlesse, ecoute, plaide, humble, entre, danseA, danseB, voile, parle ; rayon() (le rayon de C.source sans ombre floue, pour la légèreté) ; colonne() (la nuée) ; nouvelles formes : rouleau, mouton, tenteBerger, ville, veau, lyre, couronne, horeb, temple.
 
 **Reste** : rien d'obligatoire ; à reprendre si l'IA principale le demande (accord avec les mains 1 et 3).
+
+---
+
+## Corrections d'après la relecture 2 (18/12, 19 h 25)
+
+Toutes faites dans parties/20-ecole-israel.js, regardées en images (planches toutes les 2,5 s, gros plans de la lutte, du Temple, de la Mer de bronze), légèreté mesurée.
+
+1. Tente de la rencontre : `tenteRencontre()`, une tente de poil de chèvre comme celles du camp, plus grande et seule, avec son rideau d'entrée relevé et noué ; la colonne se tient à l'entrée, Moïse en face.
+2. David prosterné : la pose du commun refaite ; le diadème n'est plus dessiné pendant la prosternation : il est déposé au sol, à côté de la lyre.
+3. Veau d'or : les danseurs sont pleins (opacité 1) : le décor ne passe plus devant eux ; la caméra est recadrée (×1,3).
+4. Lutte : nouvelles poses, têtes côte à côte, chacun les bras passés autour du torse de l'autre, avant-bras qui retombent sur le dos ; une poussée qui va et vient (corps et jambe d'appui).
+5. Légèreté : la frise devient une image figée pendant le mouvement de caméra (`figee()`) ; les fondus se chevauchent moins ; chaque scène pose un voile noir à sa propre opacité (C.voile). 309,9–310,1 : 4 ms ; 429,5–430 : 10–20 ms ; plus lent de la partie : 28 ms.
+6. Intercession : un arc qui monte un peu, de la main d'Abraham à la ville.
+7. Temple : vue de trois quarts franche, tout dans la même perspective ; Yakin et Boaz à chapiteau renflé, treillis, rang de grenades, corolle de lis ; autel à quatre cornes, rampe et fumée légère ; la Mer de bronze au sud-est (1 Rois 7:39), sur ses bœufs.
+8. Temps de lire : frise entière avec ses noms de 306,9 à 309,4 (2,5 s) ; Croix derrière Moïse plus intense (0,75), de 421,5 à 424,7 ; Moïse les bras ouverts ; priants d'aujourd'hui dès « et l'Église », chacun un livre ouvert en main ; extinction 483,75 → 484,05.
+9. Couronne : un bandeau plat (nezer), en blanc, qui suit l'inclinaison de la tête.
+10. Rayons : chaque trait et chaque lumière animée suit l'opacité de sa scène (ils réglaient l'opacité dans l'absolu).
+11. Étiquettes : 30 px au moins ; « MER MORTE » net ; Sodome recadrée (×1,3) ; fissure écartée des mots.
+12. Route : au sud du lac de Tibériade ; la caméra de la frise finit sur Abraham exactement où se tient l'Abram de Harân ; grotte d'Élie en ouverture irrégulière de rocher.
+
+Laissé : les noms de lieux de C.carte (Harân, Damas, Sichem, Hébron) sont dessinés par le commun à 24 px ; je ne peux pas les agrandir depuis mon fichier.
