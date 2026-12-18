@@ -1,0 +1,21 @@
+"""Assemble le film en une page. Usage : assemble.py [--final] [sortie.html]
+Sans --final, l'audio reste à côté (voix.mp3) pour travailler ; avec --final, il est intégré."""
+import json,sys,base64,glob,os
+D='/home/claude/v34/film'; final='--final' in sys.argv
+out=[a for a in sys.argv[1:] if not a.startswith('--')]; out=out[0] if out else D+'/film.html'
+g=open(D+'/gabarit.html',encoding='utf-8').read()
+M=json.load(open('/home/claude/v34/audio/instants.json'))['mots']
+for m in M:
+    if m['f']<m['t']: m['f']=m['t']+0.05
+mots='window.CARTE_PO='+open(D+'/carte-proche-orient.json').read()+';\n'
+pre='FILM_MOTS='+json.dumps([{'m':m['m'],'t':m['t'],'f':m['f']} for m in M],ensure_ascii=False)+';'
+scenes='\n'.join(open(f,encoding='utf-8').read() for f in sorted(glob.glob(D+'/parties/*.js')))
+rep={'__TITRE__':'Le Dieu unique','__POLICES__':open(D+'/build/polices.css').read(),
+ '__MOTS__':pre+'\n'+mots,'__MOTEUR__':open(D+'/moteur.js',encoding='utf-8').read()+'\nFILM.MOTS=FILM_MOTS;',
+ '__COMMUN__':open(D+'/commun.js',encoding='utf-8').read()+'\n'+open(D+'/cadre.js',encoding='utf-8').read(),
+ '__SCENES__':scenes,'__LECTEUR__':open(D+'/lecteur.js',encoding='utf-8').read(),
+ '__AUDIO__':('data:audio/mpeg;base64,'+base64.b64encode(open('/home/claude/v34/audio/voix.mp3','rb').read()).decode()) if final else 'voix.mp3'}
+for k,v in rep.items(): g=g.replace(k,v)
+open(out,'w',encoding='utf-8').write(g)
+if not final and not os.path.exists(os.path.dirname(out)+'/voix.mp3'): os.symlink('/home/claude/v34/audio/voix.mp3',os.path.dirname(out)+'/voix.mp3')
+print(out, len(g)//1024,'Ko')
