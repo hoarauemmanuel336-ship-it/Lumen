@@ -174,13 +174,14 @@
     const n = motsNorm();
     let k = i0;
     c.save(); c.font = police(taille, 'literata', 400, o.italique !== false); c.textBaseline = 'alphabetic'; c.textAlign = 'left';
+    const g0 = c.globalAlpha; /* le fondu de la scène */
     L.forEach((ligne, li) => {
       const mots = ligne.split(' '); const lw = c.measureText(ligne).width; let xx = x - lw / 2; const yy = y0 + li * inter;
       for (const m of mots) {
         if (norm(m)) { while (k < n.length && !n[k]) k++; }
         const dit = norm(m) ? (k < MOTS.length && t >= MOTS[k].t) : true;
         const vient = norm(m) && k < MOTS.length ? lisse((t - MOTS[k].t) / 0.25) : 1;
-        c.globalAlpha = a * (dit ? mix(0.5, 1, vient) : 0.5);
+        c.globalAlpha = g0 * a * (dit ? mix(0.5, 1, vient) : 0.5);
         c.fillStyle = dit ? COUL.blanc : COUL.blanc;
         if (dit && vient > 0) { c.shadowColor = 'rgba(255,255,255,0.6)'; c.shadowBlur = 10 * vient; } else c.shadowBlur = 0;
         c.fillText(m, xx, yy); xx += c.measureText(m + ' ').width;

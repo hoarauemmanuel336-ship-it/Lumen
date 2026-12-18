@@ -108,6 +108,7 @@
     if (feu > 0) {
       const rnd = graine(99);
       c.save(); c.globalCompositeOperation = 'lighter';
+      const g0f = c.globalAlpha; /* le fondu de la scène */
       for (let i = 0; i < 70; i++) {
         const tiges = BRANCHES.filter(x => x.prof < 9); const b = tiges[Math.floor(rnd() * tiges.length)]; const q = b.pts[Math.floor(rnd() * b.pts.length)];
         const ph = rnd() * 10, vit = 1.6 + rnd() * 1.4, haut = (0.12 + rnd() * 0.16) * h;
@@ -115,7 +116,7 @@
         const bx = x + q[0] * h, by = y + q[1] * h, onde = Math.sin(t * 5 + ph * 3) * haut * 0.18;
         const hh = haut * (0.55 + 0.45 * vie);
         const flamme = bezier([[bx - hh * 0.16, by], [bx - hh * 0.22, by - hh * 0.4], [bx + onde * 0.6, by - hh * 0.7], [bx + onde, by - hh], [bx + onde * 0.4, by - hh * 0.6], [bx + hh * 0.2, by - hh * 0.35], [bx + hh * 0.14, by]], 8);
-        c.globalAlpha = 0.55 * feu * (0.4 + 0.6 * vie);
+        c.globalAlpha = g0f * 0.55 * feu * (0.4 + 0.6 * vie);
         c.fillStyle = `rgba(${CREME_RGB},0.55)`; c.shadowColor = `rgba(${CREME_RGB},1)`; c.shadowBlur = 14;
         c.beginPath(); c.moveTo(flamme[0][0], flamme[0][1]); for (const p of flamme) c.lineTo(p[0], p[1]); c.closePath(); c.fill();
       }
@@ -129,12 +130,13 @@
   C.tetragramme = function (c, x, y, taille, prog = 1, o = {}) {
     const lettres = ['י', 'ה', 'ו', 'ה'];
     c.save(); c.font = '500 ' + taille + 'px "Frank Ruhl Libre", serif'; c.textBaseline = 'alphabetic';
+    const g0 = c.globalAlpha; /* le fondu de la scène */
     const ws = lettres.map(l => c.measureText(l).width), gap = taille * 0.12, Lt = ws.reduce((a, b) => a + b, 0) + gap * 3;
     let xx = x + Lt / 2;
     lettres.forEach((l, i) => {
       const a = lisse(clamp(prog * 4 - i));
       xx -= ws[i];
-      if (a > 0) { c.globalAlpha = (o.alpha == null ? 1 : o.alpha) * a; c.fillStyle = o.couleur || COUL.blanc; c.shadowColor = o.couleur || '#fff'; c.shadowBlur = o.lueur == null ? 18 : o.lueur; c.fillText(l, xx, y + (1 - a) * taille * 0.08); }
+      if (a > 0) { c.globalAlpha = g0 * (o.alpha == null ? 1 : o.alpha) * a; c.fillStyle = o.couleur || COUL.blanc; c.shadowColor = o.couleur || '#fff'; c.shadowBlur = o.lueur == null ? 18 : o.lueur; c.fillText(l, xx, y + (1 - a) * taille * 0.08); }
       xx -= gap;
     });
     c.restore();
@@ -168,7 +170,7 @@
     const p = clamp(prog);
     if (p > 0) {
       c.beginPath(); c.rect(droite - L * p - taille * 0.1, y - taille * 1.3, L * p + taille * 0.3, taille * 1.8); c.clip();
-      c.globalAlpha = a0; c.fillStyle = coul; c.shadowColor = coul; c.shadowBlur = o.lueur == null ? 16 : o.lueur;
+      c.globalAlpha *= a0; c.fillStyle = coul; c.shadowColor = coul; c.shadowBlur = o.lueur == null ? 16 : o.lueur;
       c.direction = 'rtl'; c.textAlign = 'right'; c.textBaseline = 'alphabetic';
       c.fillText(m1, droite, y);
       c.fillText(m2, droite - w1 - esp, y);
@@ -211,7 +213,7 @@
       const nom = o.noms ? clamp(o.noms[i] || 0) : 1;
       const allume = Math.max(o.actif === i ? 1 : 0, o.allume ? clamp(o.allume[i] || 0) : 0);
       const coul = allume > 0.5 ? COUL.creme : COUL.blanc;
-      c.save(); c.globalAlpha = a0 * lisse(atteint);
+      c.save(); c.globalAlpha *= a0 * lisse(atteint);
       c.beginPath(); c.arc(x, y, 17, 0, Math.PI * 2); c.fillStyle = '#000'; c.fill();
       c.lineWidth = 2; c.strokeStyle = coul; c.shadowColor = coul; c.shadowBlur = 8 + allume * 14; c.stroke();
       c.restore();
