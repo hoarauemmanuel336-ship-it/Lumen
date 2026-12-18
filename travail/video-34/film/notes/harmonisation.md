@@ -113,3 +113,26 @@ Deux figures sont composées par une main et reprises par une autre. La main qui
 - F (≈ 890 s) : le père penché sur son enfant se lit mal à sa taille (bras, jambes, poids du corps) ; le regarder de près contre un vrai père qui tient les mains d'un enfant qui fait ses premiers pas, et l'agrandir.
 - M (≈ 990 s) : le cadre « TOUT CE QU'IL A CRÉÉ » coupe la couronne du chêne ; le cadre contient entièrement les créatures, et la source reste visiblement au-dehors.
 - Synthèse (≈ 1090 s) : un trait crème part de la station 1 et s'arrête dans le vide ; vérifier que chaque trait rejoint l'image qu'il annonce.
+
+## Après la relecture finale : corrections
+
+Les rapports sont dans notes/relecture-1.md … relecture-4.md. Chaque main corrige les défauts de sa partie ; l'IA principale a corrigé le commun.
+
+### Déjà corrigé dans le commun (ne pas refaire)
+- Sous-titres : la ponctuation qui ferme une phrase reste avec elle ; plus de coupure après un trait d'union ou un petit mot ; « ». » corrigé en « » » dans les instants.
+- Carte : îles, mer Morte, lac de Tibériade, bras de Rosette et de Damiette ; la carte reste au-dessus de y 880 et s'éteint doucement avant la bande des sous-titres ; noms de lieux et de régions posés sur un halo noir (les tracés ne traversent plus leurs lettres), régions à 24 px au moins.
+- C.croix : un seul contour, bois plein (cache ce qui est derrière).
+- C.homme : corps et tête pleins (cachent le décor).
+- C.chene : houppier large et bas (rx 0,56 h, ry 0,28 h), tronc épais, branches gardées dans le feuillage. **Sa silhouette a changé : vérifiez que rien de vos scènes ne touche maintenant la couronne.**
+- C.chemin : noms à 36 px, chiffres à 28 px (la figure prend plus de place : vérifiez qu'elle tient).
+- Crédits à 24 px.
+
+### Décisions de l'IA principale sur les points ouverts
+- Mots animés : en Inter, comme le veut la skill (« son être », « 6 800 fois », etc.). La Cormorant reste aux grands titres, au Credo et aux titres de partie.
+- La source dans le paysage (main 3, et main 4 qui le reprend) reste en (960, 110), mais se distingue d'un coup d'œil de l'étoile : plus grande, avec son halo et ses rayons, comme partout ailleurs dans le film. L'étoile reste petite.
+- Les rayons de la source partent toujours de la source, même quand la roue est rangée en colonne : ils traversent la colonne en plus pâle.
+- Un rayon vers une personne arrive à sa poitrine, jamais au sommet de la tête.
+- Dans le paysage repris par la main 4, le sol garde ses marques (herbe, traits), comme chez la main 3 : l'homme du premier plan se tient sur un sol.
+- « Il s'est fait homme » (main 4, degrés) : la Croix reste à part, et la source descend jusqu'à son croisement à ces mots.
+- Citations sur la carte : 38 px au moins, posées sur une partie vide ou un voile noir.
+- Une citation reste entière 1,5 à 2 s après son dernier mot.
