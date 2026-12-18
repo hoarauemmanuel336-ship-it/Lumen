@@ -1,7 +1,8 @@
 """Assemble le film en une page. Usage : assemble.py [--final] [sortie.html]
-Sans --final, l'audio reste à côté (voix.mp3) pour travailler ; avec --final, il est intégré."""
+Sans --final, la page lit voix.mp3 (lien vers l'audio) pour travailler ; avec --final, elle lit
+94-la-priere.mp3, copié à côté d'elle sans réencodage (règle du site Lumen)."""
 import json,sys,base64,glob,os
-D='/home/claude/v94/film'; A='/home/claude/v94/audio'; final='--final' in sys.argv
+D='/home/claude/v94/film'; A='/home/claude/v94/audio'; NOM='94-la-priere'; final='--final' in sys.argv
 out=[a for a in sys.argv[1:] if not a.startswith('--')]; out=os.path.abspath(out[0]) if out else D+'/film.html'
 g=open(D+'/gabarit.html',encoding='utf-8').read()
 M=json.load(open(A+'/instants.json'))['mots']
@@ -20,12 +21,17 @@ rep={'__TITRE__':'La prière','__POLICES__':open(D+'/build/polices.css').read(),
  '__MOTS__':pre+'\n'+mots,'__MOTEUR__':open(D+'/moteur.js',encoding='utf-8').read()+'\nFILM.MOTS=FILM_MOTS;if(window.FILM_REPERES)FILM.REPERES=FILM_REPERES;if(window.FILM_VOIX_T)FILM.VOIX_T=FILM_VOIX_T;',
  '__COMMUN__':open(D+'/commun.js',encoding='utf-8').read()+'\n'+open(D+'/cadre.js',encoding='utf-8').read(),
  '__SCENES__':scenes,'__LECTEUR__':open(D+'/lecteur.js',encoding='utf-8').read(),
- # la voix intégrée voyage en base64 dans un bloc de texte ; le lecteur la décode en un
-# fichier en mémoire (Blob) : un très long « data: » sur la balise audio se charge mal,
-# surtout sur téléphone, et le lecteur restait alors bloqué à zéro
- '__AUDIOSRC__':'' if final else ' src="voix.mp3"',
- '__AUDIO__':('<script type="text/plain" id="voix-donnees">'+base64.b64encode(open(A+'/voix.mp3','rb').read()).decode()+'</script>') if final else ''}
+ # Pour le site Lumen, la voix n'est jamais intégrée à la page : elle reste un fichier MP3 à côté
+ # d'elle, du même nom (94-la-priere.html et 94-la-priere.mp3), tel qu'ElevenLabs l'a rendu, sans
+ # réencodage. Le site le sert par morceaux : la lecture part tout de suite, même sur téléphone.
+ '__AUDIOSRC__':' src="'+(NOM+'.mp3' if final else 'voix.mp3')+'"',
+ '__AUDIO__':''}
 for k,v in rep.items(): g=g.replace(k,v)
 open(out,'w',encoding='utf-8').write(g)
-if not final and not os.path.exists(os.path.dirname(out)+'/voix.mp3'): os.symlink(A+'/voix.mp3',os.path.dirname(out)+'/voix.mp3')
+import shutil
+if final:
+    # la voix voyage à côté de la page, octet pour octet
+    dst=os.path.join(os.path.dirname(out),NOM+'.mp3')
+    if not os.path.exists(dst) or os.path.getsize(dst)!=os.path.getsize(A+'/voix.mp3'): shutil.copyfile(A+'/voix.mp3',dst)
+elif not os.path.exists(os.path.dirname(out)+'/voix.mp3'): os.symlink(A+'/voix.mp3',os.path.dirname(out)+'/voix.mp3')
 print(out, len(g)//1024,'Ko')

@@ -104,24 +104,30 @@
        o.jesus   le Christ : une lumière douce, crème, se tient derrière lui
        o.alpha, o.prog (le dessin se trace de 0 à 1), o.couleur, o.lueur
      Retourne les points utiles (main, tête, cœur…) en coordonnées d'écran. */
-  const L = { torse: 0.33, cou: 0.03, tete: 0.066, bras: 0.18, avb: 0.155, main: 0.075, cuisse: 0.245, tibia: 0.235, cheville: 0.045, pied: 0.14 };
+  const L = C.L = { torse: 0.33, cou: 0.03, tete: 0.066, bras: 0.18, avb: 0.155, main: 0.075, cuisse: 0.245, tibia: 0.235, cheville: 0.045, pied: 0.14 };
   const P0 = { t: 0, tete: 0, bp: [0.08, 0.1, 0.1], ba: [-0.06, 0, 0], jp: [0.04, 0, 0], ja: [-0.04, 0, 0] };
   C.POSES = {
     debout:      { t: 0.02, tete: 0.05, bp: [0.06, 0.08, 0.1], ba: [-0.05, -0.02, -0.02], jp: [0.03, 0.0, 0], ja: [-0.03, -0.02, 0] },
     /* les bras levés, les mains ouvertes vers le ciel : l'attitude de l'orant */
     orant:       { t: -0.04, tete: -0.25, bp: [2.35, 2.75, 2.9], ba: [2.15, 2.6, 2.75], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
     /* debout, les mains jointes devant la poitrine, la tête un peu penchée */
-    jointes:     { t: 0.04, tete: 0.3, bp: [0.3, 2.3, 2.55], ba: [0.22, 2.25, 2.5], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
+    jointes:     { t: 0.04, tete: 0.3, bp: [0.15, 2.6, 2.85], ba: [0.1, 2.55, 2.8], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
     /* à genoux, le buste droit, les mains jointes */
-    genoux:      { t: 0.02, tete: 0.32, bp: [0.3, 2.3, 2.55], ba: [0.22, 2.25, 2.5], jp: [0.08, -1.5, 1.55], ja: [0.02, -1.55, 1.55] },
+    genoux:      { t: 0.02, tete: 0.32, bp: [0.15, 2.6, 2.85], ba: [0.1, 2.55, 2.8], jp: [0.06, -1.63, 3.1], ja: [0.0, -1.57, 3.1] },
     /* à genoux, les mains levées et ouvertes */
-    genouxOrant: { t: -0.04, tete: -0.2, bp: [2.2, 2.7, 2.85], ba: [2.0, 2.55, 2.7], jp: [0.08, -1.5, 1.55], ja: [0.02, -1.55, 1.55] },
+    genouxOrant: { t: -0.04, tete: -0.2, bp: [2.2, 2.7, 2.85], ba: [2.0, 2.55, 2.7], jp: [0.06, -1.63, 3.1], ja: [0.0, -1.57, 3.1] },
     /* prosterné, le front contre le sol, les mains posées devant la tête */
-    prosterne:   { t: 2.12, tete: 0.15, bp: [1.4, 1.56, 1.6], ba: [1.36, 1.52, 1.56], jp: [0.28, -1.86, 3.14], ja: [0.24, -1.84, 3.14] },
+    prosterne:   { t: 2.12, tete: 0.15, bp: [1.32, 1.57, 1.6], ba: [1.28, 1.55, 1.58], jp: [0.28, -1.86, 3.14], ja: [0.24, -1.84, 3.14] },
     /* assis sur un siège bas, les mains sur les genoux : on écoute */
-    assis:       { t: 0.06, tete: 0.12, bp: [0.2, 1.25, 1.45], ba: [0.14, 1.2, 1.4], jp: [1.45, -1.4, 0], ja: [1.4, -1.38, 0], siege: 1 },
+    assis:       { t: 0.06, tete: 0.12, bp: [0.25, 0.9, 1.2], ba: [0.2, 0.85, 1.15], jp: [1.45, -1.4, 0], ja: [1.4, -1.38, 0], siege: 1 },
     /* debout, tête basse, la main sur la poitrine (le collecteur d'impôts) */
-    poitrine:    { t: 0.12, tete: 0.55, bp: [0.1, 2.75, 3.4], ba: [-0.08, -0.05, -0.05], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
+    poitrine:    { t: 0.12, tete: 0.55, bp: [-0.05, 2.3, 3.6], ba: [-0.08, -0.05, -0.05], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
+    /* couché sur le côté, endormi, la tête vers l'avant, un bras sous la tête */
+    couche:      { t: 1.52, tete: 0.05, bp: [1.0, 2.2, 2.4], ba: [1.25, 1.7, 1.7], jp: [-1.45, 0.2, 3.0], ja: [-1.5, 0.1, 3.0] },
+    /* debout, les deux mains tendues devant soi, ouvertes : on demande, on reçoit */
+    mains:       { t: 0.05, tete: 0.15, bp: [0.35, 1.45, 1.62], ba: [0.3, 1.4, 1.58], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
+    /* debout, l'avant-bras proche porté en avant : la main tient un bâton (option baton) */
+    berger:      { t: 0.03, tete: 0.05, bp: [0.2, 1.15, 1.3], ba: [-0.05, -0.02, -0.02], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
     /* en marche (o.marche, 0→2 : la phase du pas, s'ajoute à la pose) */
     marche:      { t: 0.06, tete: 0.08, bp: [0.06, 0.12, 0.12], ba: [-0.06, 0.02, 0.02], jp: [0, 0, 0], ja: [0, 0, 0] },
   };
@@ -144,7 +150,8 @@
   }
   function ellipse(cx, cy, rx, ry, rot, n = 28) { const p = []; for (let k = 0; k < n; k++) { const q = k / n * Math.PI * 2; const x = Math.cos(q) * rx, y = Math.sin(q) * ry; p.push([cx + x * Math.cos(rot) - y * Math.sin(rot), cy + x * Math.sin(rot) + y * Math.cos(rot)]); } return p; }
   /* la géométrie d'une pose, en unités de taille, pied de référence sous la hanche */
-  function squelette(P, marche) {
+  const LE = { ...L, torse: 0.3, cou: 0.025, tete: 0.088, bras: 0.155, avb: 0.13, main: 0.065, cuisse: 0.215, tibia: 0.2, pied: 0.13 };
+  function squelette(P, marche, L) {
     const pose = { ...P0, ...P };
     let jp = pose.jp.slice(), ja = pose.ja.slice(), bp = pose.bp.slice(), ba = pose.ba.slice();
     if (marche != null) {
@@ -174,7 +181,7 @@
     const a0 = o.alpha == null ? 1 : o.alpha, prog = o.prog == null ? 1 : o.prog;
     if (a0 <= 0 || prog <= 0) return null;
     pose = typeof pose === 'string' ? C.POSES[pose] : (pose || C.POSES.debout);
-    const S = squelette(pose, o.marche);
+    const L = o.enfant ? LE : C.L; const S = squelette(pose, o.marche, L);
     const sens = o.sens == null ? 1 : o.sens, dy = -S.sol;
     const E = p => [x + sens * p[0] * h, y + (p[1] + dy) * h];
     const coul = o.couleur || COUL.blanc, ep = o.epaisseur || Math.max(1.3, h / 210);
@@ -230,8 +237,15 @@
         corps.push([add(S.hanche, n1, w0), add(j.g, n1, w1), add(j.g, n2, w1), add(ourlet, n2, w2), add(ourlet, n2, -w2), add(j.g, n2, -w1), add(j.g, n1, -w1), add(S.hanche, n1, -w0)]);
       }
     }
+    if (!moderne) {
+      /* la robe est d'une seule pièce : elle tombe de la taille jusqu'aux deux ourlets */
+      const oA = [mix(S.jp.k[0], S.jp.talon[0], 0.15), mix(S.jp.k[1], S.jp.talon[1], 0.15)], oB = [mix(S.ja.k[0], S.ja.talon[0], 0.15), mix(S.ja.k[1], S.ja.talon[1], 0.15)];
+      if (Math.abs(oA[1] - oB[1]) < 0.12 && Math.abs(S.jp.k[0] - S.jp.talon[0]) < 0.1 && Math.abs(S.ja.k[0] - S.ja.talon[0]) < 0.1) { const xs = [oA[0], oB[0]].sort((u, v) => u - v), yy = Math.max(oA[1], oB[1]); corps.push([T(0.1, -0.07), T(0.1, 0.065), [xs[1] + 0.07, yy], [xs[0] - 0.07, yy]]); }
+    }
+    /* rien ne passe sous le sol */
+    const auSol = f => f.map(p => [p[0], Math.min(p[1], S.sol)]);
     silhouette([...jambeFormes(S.jp), piedForme(S.jp)], pr(0.2));
-    silhouette(corps, pr(0.1));
+    silhouette(corps.map(auSol), pr(0.1));
     /* 3. la tête : un crâne ovale, le profil du front, du nez et du menton, sans traits */
     const tu2 = [Math.sin(S.ta), -Math.cos(S.ta)], tn2 = [-tu2[1], tu2[0]];
     const H = (s, w) => [S.tete[0] + tu2[0] * s * L.tete + tn2[0] * w * L.tete, S.tete[1] + tu2[1] * s * L.tete + tn2[1] * w * L.tete];
@@ -241,15 +255,15 @@
     const tetieres = [];
     const barbe = o.barbe ? [H(-0.3, 0.9), H(-0.5, 0.92), H(-0.8, 0.86), H(-1.15, 0.62), H(-1.32, 0.3), H(-1.15, 0.0), H(-0.75, -0.15), H(-0.4, 0.2)] : null;
     if (o.tetiere === 'voile') tetieres.push([H(1.12, -0.2), H(1.1, 0.4), H(0.75, 0.62), H(0.2, 0.55), H(-0.4, 0.5), H(-1.1, 0.35), H(-1.9, 0.05), H(-2.3, -0.5), H(-2.2, -1.05), H(-1.2, -1.1), H(-0.2, -1.05), H(0.65, -0.85)]);
-    if (o.tetiere === 'longs') tetieres.push([H(1.1, -0.1), H(1.08, 0.45), H(0.7, 0.62), H(0.4, 0.35), H(-0.2, 0.2), H(-1.0, 0.05), H(-2.0, -0.25), H(-2.6, -0.55), H(-2.5, -0.95), H(-1.3, -1.05), H(-0.2, -1.0), H(0.65, -0.85)]);
+    if (o.tetiere === 'longs') tetieres.push([H(0.78, 0.62), H(1.06, 0.25), H(1.06, -0.3), H(0.75, -0.85), H(0.1, -1.08), H(-0.6, -1.12), H(-1.25, -1.0), H(-1.55, -0.72), H(-1.45, -0.45), H(-0.95, -0.42), H(-0.35, -0.3), H(0.25, 0.05), H(0.55, 0.45)]);
     if (o.tetiere === 'cheveux') tetieres.push([H(1.08, -0.1), H(1.05, 0.5), H(0.72, 0.72), H(0.55, 0.3), H(0.4, -0.1), H(0.1, -0.5), H(-0.3, -0.75), H(-0.6, -0.86), H(-0.3, -1.02), H(0.4, -0.95), H(0.85, -0.65)]);
     silhouette([cou], pr(0));
     /* le voile ou les cheveux se posent derrière le profil, qui reste lisible */
     if (tetieres.length) silhouette(tetieres, pr(0));
     silhouette([tete], pr(0));
-    if (barbe) silhouette([barbe], pr(0.1));
-    if (tetieres.length && o.tetiere !== 'cheveux') { const bord = o.tetiere === 'voile' ? [H(1.12, -0.2), H(1.1, 0.4), H(0.75, 0.62), H(0.3, 0.62), H(-0.3, 0.55), H(-0.9, 0.4)] : [H(1.1, -0.1), H(1.0, 0.45), H(0.7, 0.62), H(0.4, 0.5)];
+    if (tetieres.length && o.tetiere === 'voile') { const bord = o.tetiere === 'voile' ? [H(1.12, -0.2), H(1.1, 0.4), H(0.75, 0.62), H(0.3, 0.62), H(-0.3, 0.55), H(-0.9, 0.4)] : [H(1.1, -0.1), H(1.0, 0.45), H(0.7, 0.62), H(0.4, 0.5)];
       silhouette([bord.concat(tetieres[tetieres.length - 1].slice(6))], pr(0)); }
+    if (barbe) silhouette([barbe], pr(0.1));
     /* 4. le bras proche, devant le corps, et sa main */
     silhouette([...brasFormes(S.bp), ...mainForme(S.bp)], pr(0.3));
     /* le bord de la manche, au poignet */
@@ -264,7 +278,7 @@
       det([T(0.08, -0.074), T(0.1, 0.064)]);
     }
     /* le bâton de berger, tenu par la main proche */
-    if (o.baton) { const m = S.bp.m, haut = [m[0] + 0.02, m[1] - 0.48], bas = [m[0] + 0.035, -S.sol + 0.0]; silhouette([membre(haut, [bas[0], S.sol], 0.012, 0.011)], pr(0.5)); }
+    if (o.baton) { const m = S.bp.m, haut = [m[0] + 0.015, Math.min(m[1] - 0.25, S.sol - 1.08)]; silhouette([membre(haut, [m[0] + 0.03, S.sol], 0.012, 0.011)], pr(0.5)); silhouette([...brasFormes(S.bp).slice(1), ...mainForme(S.bp)], pr(0.5)); }
     /* les points utiles, en coordonnées d'écran */
     return { tete: E(S.tete), main: E(S.bp.m), main2: E(S.ba.m), coeur: E(T(0.72, 0.01)), hanche: E(S.hanche), epaule: E(S.epaule), echelle: h };
   };
@@ -287,6 +301,53 @@
       c.save(); c.globalAlpha *= a0 * al * 0.35; c.fillStyle = COUL.creme; c.beginPath(); c.moveTo(pts[0][0], pts[0][1]); for (const q of pts) c.lineTo(q[0], q[1]); c.fill(); c.restore();
     }
     trace(c, pts, prog, { epaisseur: o.epaisseur || Math.max(2, r / 30), couleur: al > 0.5 ? COUL.creme : COUL.blanc, alpha: a0, lueur: 8 + al * 10 });
+  };
+
+
+  /* ── LE MOT « PÈRE » ── toujours le même : Inter, crème, avec sa lueur.
+     o.texte permet « Notre Père » ; o.prog l'écrit lettre à lettre. */
+  C.pere = function (c, x, y, taille = 120, o = {}) {
+    texte(c, o.texte || 'Père', x, y, { police: 'inter', poids: 500, taille, couleur: COUL.creme, lueur: 18, alpha: o.alpha == null ? 1 : o.alpha, prog: o.prog == null ? 1 : o.prog, align: o.align });
+  };
+
+  /* ── LA DEMANDE DU DISCIPLE ── Luc 11:1, posée de la même façon au début
+     et à la fin du film. Chaque scène garde son propre objet (le moteur y
+     garde ses calculs) : const cit = { ...C.LUC111, apres: debutDuPassage }. */
+  C.LUC111 = { texte: '« Seigneur, apprends-nous à prier. »', ref: 'Luc 11:1', x: 960, y: 150, taille: 50, largeur: 1300 };
+
+  /* ── L'ESPRIT SAINT ── un souffle de lumière crème qui respire : un foyer
+     doux d'où montent de légers voiles, comme un souffle tiède. Il se tient
+     dans le cœur, ou guide une main, ou vient sur une personne. Centre en
+     (x, y), rayon r ; o.force règle l'éclat. (Au baptême, l'Évangile le montre
+     « comme une colombe » ; à la Pentecôte, « comme du feu » : ces deux images
+     bibliques se dessinent là où la voix les appelle.) */
+  C.esprit = function (c, x, y, r, t, o = {}) {
+    const f = (o.force == null ? 1 : o.force) * (0.85 + 0.15 * Math.sin(t * 1.8));
+    lueur(c, x, y, r * 2.2, CREME_RGB, 0.22 * f); lueur(c, x, y, r * 0.8, '255,236,200', 0.35 * f);
+    c.save(); c.globalCompositeOperation = 'lighter';
+    for (let k = 0; k < 4; k++) {
+      const ph = (t * 0.35 + k / 4) % 1, a = Math.sin(ph * Math.PI) * 0.5 * f;
+      const pts = []; for (let i = 0; i <= 12; i++) { const u = i / 12; pts.push([x + Math.sin(u * 5 + k * 1.7 + t) * r * 0.25 * u, y - u * r * (0.6 + ph * 1.2)]); }
+      trace(c, pts, 1, { epaisseur: Math.max(1.5, r / 18), couleur: COUL.creme, alpha: a, lueur: 0 });
+    }
+    c.restore();
+  };
+
+  /* ── LA BIBLE OUVERTE ── un livre ouvert, vu un peu d'en haut : deux pages
+     bombées, la reliure au milieu, les lignes du texte. Centre du dos en
+     (x, y), largeur l ; o.lumiere (0→1) fait luire les pages. */
+  C.bible = function (c, x, y, l, prog = 1, o = {}) {
+    const a0 = o.alpha == null ? 1 : o.alpha, w = l / 2, h = l * 0.34, lu = clamp(o.lumiere || 0);
+    if (lu > 0) lueur(c, x, y - h * 0.4, l * 0.8, CREME_RGB, 0.25 * lu * a0);
+    const page = sg => { const p = []; for (let k = 0; k <= 16; k++) { const u = k / 16; p.push([x + sg * u * w, y - h - Math.sin(u * Math.PI) * h * 0.08 + u * u * h * 0.06]); } p.push([x + sg * w, y + h * 0.06]);
+      for (let k = 16; k >= 0; k--) { const u = k / 16; p.push([x + sg * u * w, y + Math.sin(u * Math.PI) * h * 0.06 + u * h * 0.06 - (1 - u) * h * 0.04]); } return p; };
+    for (const sg of [-1, 1]) {
+      const p = page(sg);
+      c.save(); c.globalAlpha *= a0 * clamp(prog * 3); c.fillStyle = '#000'; c.beginPath(); c.moveTo(p[0][0], p[0][1]); for (const q of p) c.lineTo(q[0], q[1]); c.closePath(); c.fill(); c.restore();
+      trace(c, p.concat([p[0]]), prog, { epaisseur: Math.max(1.4, l / 200), alpha: a0, lueur: 5, couleur: lu > 0.5 ? COUL.creme : COUL.blanc });
+      for (let i = 0; i < 7; i++) { const yy = y - h * 0.82 + i * h * 0.12, u0 = 0.12, u1 = 0.88 - (i === 6 ? 0.35 : 0); trace(c, [[x + sg * u0 * w, yy + u0 * u0 * h * 0.06], [x + sg * u1 * w, yy + u1 * u1 * h * 0.06]], clamp(prog * 2 - 1 - i * 0.05), { epaisseur: Math.max(1, l / 400), alpha: a0 * 0.45, lueur: 0 }); }
+    }
+    trace(c, [[x, y - h * 1.02], [x, y + h * 0.02]], prog, { epaisseur: Math.max(1.2, l / 260), alpha: a0 * 0.8, lueur: 0 });
   };
 
   /* ── LE PUITS ── le puits de Jacob, en Samarie : une margelle de pierres
@@ -509,7 +570,7 @@
      les fait couler ; o.lieux : { nom: { alpha, accent } } ; o.cam :
      [x, y, zoom] pour cadrer une région. */
   C.CARTE = window.CARTE_PO;
-  C.NOMS = { jerusalem: 'Jérusalem', babylone: 'Babylone', ninive: 'Ninive', memphis: 'Memphis', horeb: 'Horeb', damas: 'Damas', athenes: 'Athènes', corinthe: 'Corinthe', nazareth: 'Nazareth', capharnaum: 'Capharnaüm', jericho: 'Jéricho' };
+  C.NOMS = { jerusalem: 'Jérusalem', babylone: 'Babylone', ninive: 'Ninive', memphis: 'Memphis', horeb: 'Horeb', damas: 'Damas', athenes: 'Athènes', corinthe: 'Corinthe', nazareth: 'Nazareth', capharnaum: 'Capharnaüm', jericho: 'Jéricho', haran: 'Harân', hebron: 'Hébron', carmel: 'Mont Carmel', sichem: 'Sichem', samarie: 'Samarie' };
   C.carte = function (c, t, o = {}) {
     const K = C.CARTE; if (!K) return;
     const cam = o.cam || [960, 440, 1];
