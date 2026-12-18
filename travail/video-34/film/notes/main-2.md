@@ -13,6 +13,15 @@ Partie terminée et regardée (pellicule entière à 1,5 s, 236,5 → 457, puis 
 - H : PAR RESPECT POUR SA SAINTETÉ, ON CESSE DE LE PRONONCER (le Nom se voile) ; la chaîne אדני → Κύριος → Dominus → le Seigneur (+ liturgie).
 - I : Κύριος en crème → « Jésus est Seigneur » (1 Corinthiens 12:3), le Nom en crème ; Jean 8:58 et le rappel « Je Suis » (Exode 3:14) ; Philippiens 2:9-11 ; fin : le Nom, « Jésus est Seigneur », « Dieu avec le Père », fondu au noir à 456,2.
 
+## Tour de circulation (fait)
+- `C.buisson` dans le paysage avec `sol: false` ; Y H W H par `C.tetragramme` (`translit` + `translitAlpha`), mon tracé à part retiré.
+- Petits textes à 24 px au moins (étiquettes, régions de la carte, étiquettes du bandeau compensées de son échelle).
+- Espaces insécables dans toutes mes citations et mots affichés (« … », : ; ? »).
+- G : les branches du Nom s'arrêtent au-dessus de « son être » et « sa présence ».
+- B : chèvre redessinée (corps anguleux, cornes en cimeterre recourbées en arrière, barbiche, oreille longue tombante, queue courte dressée, genou et jarret) ; les chèvres gardent la tête levée.
+- Fins de scène revues après le nouveau fondu : chevauchements supprimés entre Exode 3:15 et les trois paroles, la chaîne et Jean 8:58, Jean 8:58 et Philippiens, Philippiens et le Nom final ; les ondes de « appelé » ne croisent plus le trait du nom.
+- MOISE.fente : signature inchangée.
+
 ## Figures partagées (pour les mains 3 et 4, et pour commun.js)
 
 **Moïse** — `window.MOISE`, défini en tête de parties/20-un-nom-donne.js :
