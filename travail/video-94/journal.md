@@ -48,3 +48,8 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Les cinq mains ont rendu leur partie (comptes rendus dans notes/main-N.md). Formes partagées entre mains : window.ECOLE (rouleau, lutte), window.JESUS (Gethsémani, croix…), window.PRIERE.oraison, window.MAIN1 (chemin).
 - Regard de l'IA principale sur les neuf passages : des scènes commençaient ou finissaient sous le titre d'une partie. Le moteur pose désormais les titres (scènes « dessus ») après toutes les autres : leur noir couvre ce qui naît ou s'éteint dessous.
 - Relecture finale lancée : cinq relecteurs (0-299, 296-487, 482-743, 738-1119, 1113-1524), consignes dans film/CONSIGNES-RELECTURE.md, rapports dans film/notes/relecture-N.md.
+
+## Relecture finale : cinq rapports, corrections en cours
+- Cinq rapports (film/notes/relecture-1.md à -5.md) : 22, 12, 18, 18 et 20 défauts ; citations, faits et fond jugés justes partout. Chaque main corrige sa partie d'après le rapport qui la concerne, avec les décisions de l'IA principale (message à chaque main).
+- Corrigé par l'IA principale dans le commun : C.voile (atténuer une scène sous une citation sans que les figures transparaissent) ; l'épaule d'un bras levé descendue sous la mâchoire ; les mains jointes devant le sternum ; la robe à genoux faite de pans convexes (un polygone replié au genou laissait un petit triangle) ; la robe d'une seule pièce reconnue d'après la position réelle des jambes (genou, cheville).
+- Règle de lisibilité donnée aux mains : aucun texte de figure sous 30 px, citations à 46 px au moins.

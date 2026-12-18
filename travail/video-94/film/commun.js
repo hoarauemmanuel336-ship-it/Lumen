@@ -113,9 +113,9 @@
     /* les bras levés, les mains ouvertes vers le ciel : l'attitude de l'orant */
     orant:       { t: -0.04, tete: -0.25, bp: [2.35, 2.75, 2.9], ba: [2.15, 2.6, 2.75], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
     /* debout, les mains jointes devant la poitrine, la tête un peu penchée */
-    jointes:     { t: 0.04, tete: 0.3, bp: [0.15, 2.6, 2.85], ba: [0.1, 2.55, 2.8], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
+    jointes:     { t: 0.04, tete: 0.3, bp: [0.15, 2.45, 2.8], ba: [0.1, 2.4, 2.75], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
     /* à genoux, le buste droit, les mains jointes */
-    genoux:      { t: 0.02, tete: 0.32, bp: [0.15, 2.6, 2.85], ba: [0.1, 2.55, 2.8], jp: [0.06, -1.63, 3.1], ja: [0.0, -1.57, 3.1] },
+    genoux:      { t: 0.02, tete: 0.32, bp: [0.15, 2.45, 2.8], ba: [0.1, 2.4, 2.75], jp: [0.06, -1.63, 3.1], ja: [0.0, -1.57, 3.1] },
     /* à genoux, les mains levées et ouvertes */
     genouxOrant: { t: -0.04, tete: -0.2, bp: [2.2, 2.7, 2.85], ba: [2.0, 2.55, 2.7], jp: [0.06, -1.63, 3.1], ja: [0.0, -1.57, 3.1] },
     /* prosterné, le front contre le sol, les mains posées devant la tête */
@@ -165,7 +165,9 @@
     const epaule = add(hanche, up, L.torse);
     const ta = pose.t + pose.tete, upT = [Math.sin(ta), -Math.cos(ta)];
     const cou = add(epaule, upT, L.cou), tete = add(cou, upT, L.tete);
-    const bras = b => { const e = add(epaule, dirB(b[0]), L.bras), w = add(e, dirB(b[1]), L.avb), m = add(w, dirB(b[2]), L.main * 0.55); return { e, w, m, a: b[2] }; };
+    /* l'articulation de l'épaule se tient un peu sous la base du cou : un bras levé laisse voir la mâchoire */
+    const art = add(epaule, up, -0.045);
+    const bras = b => { const e = add(art, dirB(b[0]), L.bras), w = add(e, dirB(b[1]), L.avb), m = add(w, dirB(b[2]), L.main * 0.55); return { e, w, m, a: b[2] }; };
     const jambe = j => {
       const g = add(hanche, dirB(j[0]), L.cuisse), k = add(g, dirB(j[0] + j[1]), L.tibia);
       /* le pied : du talon à la pointe, à plat pour 0, la pointe descend quand l'angle croît */
@@ -173,7 +175,7 @@
       const talon = add(add(k, [0, 1], L.cheville * Math.cos(Math.min(fa, 1.4))), fv, -0.03), pointe = add(talon, fv, L.pied);
       return { g, k, talon, pointe };
     };
-    const S = { hanche, epaule, cou, tete, ta, t: pose.t, bp: bras(bp), ba: bras(ba), jp: jambe(jp), ja: jambe(ja) };
+    const S = { hanche, epaule, art, cou, tete, ta, t: pose.t, bp: bras(bp), ba: bras(ba), jp: jambe(jp), ja: jambe(ja) };
     /* le sol : le point le plus bas de la pose (semelle, genou, main, front) */
     const bas = [S.jp.talon, S.jp.pointe, S.ja.talon, S.ja.pointe, add(S.jp.g, [0, 1], 0.04), add(S.ja.g, [0, 1], 0.04), add(S.bp.m, [0, 1], 0.02), add(S.ba.m, [0, 1], 0.02), add(S.tete, [0, 1], L.tete * 0.95)];
     S.sol = Math.max(...bas.map(p => p[1]));
@@ -228,7 +230,7 @@
     /* la main : la paume, les doigts serrés, le pouce ; o.pouce = -1 le passe de l'autre côté */
     const MAIN = [[0, -0.017], [0.028, -0.021], [0.05, -0.02], [0.07, -0.013], [0.079, -0.003], [0.075, 0.008], [0.055, 0.015], [0.042, 0.017], [0.045, 0.027], [0.036, 0.034], [0.022, 0.03], [0.01, 0.02], [0, 0.017]];
     const mainForme = b => { const v = dirB(b.a), n = perp(v); return [MAIN.map(([u, w]) => [b.w[0] + v[0] * u + n[0] * w, b.w[1] + v[1] * u + n[1] * w])]; };
-    const brasFormes = b => [membre(S.epaule, b.e, 0.04, 0.034), membre(b.e, b.w, moderne ? 0.03 : 0.034, moderne ? 0.024 : 0.044)];
+    const brasFormes = b => [membre(S.art, b.e, 0.04, 0.034), membre(b.e, b.w, moderne ? 0.03 : 0.034, moderne ? 0.024 : 0.044)];
     const jambeFormes = j => moderne
       ? [membre(S.hanche, j.g, 0.058, 0.04), membre(j.g, j.k, 0.04, 0.03)]
       : [membre(j.g, j.k, 0.032, 0.024)];
@@ -254,13 +256,17 @@
         const v1 = [j.g[0] - S.hanche[0], j.g[1] - S.hanche[1]], l1 = Math.hypot(v1[0], v1[1]) || 1, n1 = [-v1[1] / l1, v1[0] / l1];
         const v2 = [ourlet[0] - j.g[0], ourlet[1] - j.g[1]], l2 = Math.hypot(v2[0], v2[1]) || 1, n2 = [-v2[1] / l2, v2[0] / l2];
         const w0 = 0.075, w1 = 0.07, w2 = 0.095;
-        corps.push([add(S.hanche, n1, w0), add(j.g, n1, w1), add(j.g, n2, w1), add(ourlet, n2, w2), add(ourlet, n2, -w2), add(j.g, n2, -w1), add(j.g, n1, -w1), add(S.hanche, n1, -w0)]);
+        /* la cuisse et la jambe en deux pans convexes, et le genou rond entre eux : un seul polygone
+           replié au genou se tordrait et laisserait un trou */
+        corps.push([add(S.hanche, n1, w0), add(j.g, n1, w1), add(j.g, n1, -w1), add(S.hanche, n1, -w0)]);
+        corps.push([add(j.g, n2, w1), add(ourlet, n2, w2), add(ourlet, n2, -w2), add(j.g, n2, -w1)]);
+        corps.push(ellipse(j.g[0], j.g[1], w1, w1, 0, 20));
       }
     }
     if (!moderne) {
       /* la robe est d'une seule pièce : elle tombe de la taille jusqu'aux deux ourlets */
       const oA = [mix(S.jp.k[0], S.jp.talon[0], 0.15), mix(S.jp.k[1], S.jp.talon[1], 0.15)], oB = [mix(S.ja.k[0], S.ja.talon[0], 0.15), mix(S.ja.k[1], S.ja.talon[1], 0.15)];
-      if (Math.abs(oA[1] - oB[1]) < 0.12 && Math.abs(S.jp.k[0] - S.jp.talon[0]) < 0.1 && Math.abs(S.ja.k[0] - S.ja.talon[0]) < 0.1) { const xs = [oA[0], oB[0]].sort((u, v) => u - v), yy = Math.max(oA[1], oB[1]); corps.push([T(0.1, -0.07), T(0.1, 0.065), [xs[1] + 0.07, yy], [xs[0] - 0.07, yy]]); }
+      if (Math.abs(oA[1] - oB[1]) < 0.12 && [S.jp, S.ja].every(j => j.g[1] - S.hanche[1] > 0.15 && j.k[1] - j.g[1] > 0.12)) { const xs = [oA[0], oB[0]].sort((u, v) => u - v), yy = Math.max(oA[1], oB[1]); corps.push([T(0.1, -0.07), T(0.1, 0.065), [xs[1] + 0.06, yy], [xs[0] - 0.06, yy]]); }
     }
     /* rien ne passe sous le sol */
     const auSol = f => f.map(p => [p[0], Math.min(p[1], S.sol)]);
@@ -329,6 +335,12 @@
   C.pere = function (c, x, y, taille = 120, o = {}) {
     texte(c, o.texte || 'Père', x, y, { police: 'inter', poids: 500, taille, couleur: COUL.creme, lueur: 18, alpha: o.alpha == null ? 1 : o.alpha, prog: o.prog == null ? 1 : o.prog, align: o.align });
   };
+
+
+  /* ── LE VOILE ── pour atténuer une scène sous une citation : un voile noir posé
+     par-dessus (force de 0 à 1). Les figures gardent leur remplissage opaque et
+     rien ne transparaît de l'une à travers l'autre. */
+  C.voile = function (c, force) { if (force <= 0) return; c.save(); c.globalAlpha *= clamp(force); c.fillStyle = '#000'; c.fillRect(-200, -200, F.W + 400, F.ZONE + 200); c.restore(); };
 
   /* ── LA DEMANDE DU DISCIPLE ── Luc 11:1, posée de la même façon au début
      et à la fin du film. Chaque scène garde son propre objet (le moteur y
