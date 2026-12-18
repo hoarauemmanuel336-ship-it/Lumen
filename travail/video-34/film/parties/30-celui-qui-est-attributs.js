@@ -469,36 +469,58 @@ window.ATTRIBUTS = (function () {
      deux les pieds, deux lui servent à voler. Une forme de lumière, sans
      visage (la face est couverte). Centre du corps en (x, y), hauteur h ;
      sens = 1 ou -1 (tourné vers la droite ou la gauche). */
-  function aile(c, B, T, bombe, larg, n, a, coteBord = 1) {
-    const dx = T[0] - B[0], dy = T[1] - B[1], L = Math.hypot(dx, dy), nx = -dy / L * coteBord, ny = dx / L * coteBord;
-    const C1 = [(B[0] + T[0]) / 2 + nx * bombe, (B[1] + T[1]) / 2 + ny * bombe];
-    const bord = []; for (let k = 0; k <= 24; k++) { const v = k / 24, w = 1 - v; bord.push([w * w * B[0] + 2 * w * v * C1[0] + v * v * T[0], w * w * B[1] + 2 * w * v * C1[1] + v * v * T[1]]); }
-    /* le bord de fuite : les pennes, de plus en plus longues vers le bout */
-    const pennes = [];
-    for (let k = n; k >= 1; k--) { const v = k / (n + 1), i = Math.round(v * 24), q = bord[i], w = larg * (0.35 + 0.65 * Math.pow(Math.sin(v * Math.PI * 0.62 + 0.25), 0.8)); pennes.push([q[0] - nx * w, q[1] - ny * w, q]); }
-    const contour = bord.slice();
-    let prev = T;
-    for (const [px, py] of pennes) { const mx = (prev[0] + px) / 2 - nx * larg * 0.06, my = (prev[1] + py) / 2 - ny * larg * 0.06; contour.push([mx, my], [px, py]); prev = [px, py]; }
-    contour.push(B);
-    c.save(); c.globalAlpha *= a; c.fillStyle = '#000'; c.beginPath(); c.moveTo(contour[0][0], contour[0][1]); for (const q of contour) c.lineTo(q[0], q[1]); c.closePath(); c.fill(); c.restore();
-    trace(c, contour, 1, { epaisseur: 1.6, alpha: a, lueur: 8 });
-    for (const [px, py, q] of pennes) trace(c, [[mix(q[0], px, 0.15), mix(q[1], py, 0.15)], [mix(q[0], px, 0.92), mix(q[1], py, 0.92)]], 1, { epaisseur: 0.9, alpha: 0.5 * a, lueur: 0 });
+  /* une aile d'oiseau, dépliée : l'épaule B, le poignet W, le bout T ; les
+     rémiges partent du bord d'attaque (longues au bout, plus courtes vers
+     le corps) et s'orientent de la direction du bout (angTip) à celle du
+     bord de fuite (angDos) ; les couvertures recouvrent leur base. L :
+     longueur des plus longues pennes. */
+  function aile(c, B, W, T, L, angDos, a, n = 13) {
+    const seg = [[T, W, 0.38], [W, B, 0.62]];
+    const le = u => u < 0.38 ? [mix(T[0], W[0], u / 0.38), mix(T[1], W[1], u / 0.38)] : [mix(W[0], B[0], (u - 0.38) / 0.62), mix(W[1], B[1], (u - 0.38) / 0.62)];
+    const angTip = Math.atan2(T[1] - W[1], T[0] - W[0]);
+    const mixA = (p, q, k) => { let d = q - p; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; return p + d * k; };
+    const P = [];
+    for (let i = 0; i <= n; i++) {
+      const u = 0.02 + i / n * 0.93, b0 = le(u);
+      const ang = mixA(angTip, angDos, lisse(clamp(u / 0.5)));
+      const len = L * (u < 0.38 ? mix(0.8, 1, u / 0.38) : mix(1, 0.5, (u - 0.38) / 0.62));
+      P.push({ b: b0, ang, len, w: L * 0.085 });
+    }
+    c.save(); c.globalAlpha *= a;
+    const plume = (b0, ang, len, w, al) => {
+      const ux = Math.cos(ang), uy = Math.sin(ang), nx = -uy, ny = ux;
+      const tip = [b0[0] + ux * len, b0[1] + uy * len];
+      const pts = bezier([[b0[0] + nx * w * 0.4, b0[1] + ny * w * 0.4], [b0[0] + ux * len * 0.45 + nx * w, b0[1] + uy * len * 0.45 + ny * w], [tip[0] + nx * w * 0.9 - ux * w * 0.2, tip[1] + ny * w * 0.9 - uy * w * 0.2], tip,
+        [tip[0] - nx * w * 0.9 - ux * w * 0.2, tip[1] - ny * w * 0.9 - uy * w * 0.2], [b0[0] + ux * len * 0.45 - nx * w, b0[1] + uy * len * 0.45 - ny * w], [b0[0] - nx * w * 0.4, b0[1] - ny * w * 0.4]], 8);
+      c.save(); c.fillStyle = '#000'; c.beginPath(); c.moveTo(pts[0][0], pts[0][1]); for (const q of pts) c.lineTo(q[0], q[1]); c.closePath(); c.fill(); c.restore();
+      trace(c, pts, 1, { epaisseur: 1.3, alpha: al, lueur: 5 });
+      trace(c, [[b0[0] + ux * len * 0.2, b0[1] + uy * len * 0.2], [b0[0] + ux * len * 0.92, b0[1] + uy * len * 0.92]], 1, { epaisseur: 0.8, alpha: al * 0.45, lueur: 0 });
+    };
+    /* des pennes du corps vers le bout : celles du bout passent dessus */
+    for (let i = P.length - 1; i >= 0; i--) plume(P[i].b, P[i].ang, P[i].len, P[i].w, 0.9);
+    /* les couvertures : deux rangs de petites plumes sur la base des pennes */
+    for (const [k, f] of [[0.42, 0.75], [0.22, 0.95]]) for (let i = P.length - 1; i >= 0; i -= 1) plume(P[i].b, P[i].ang, P[i].len * k, P[i].w * 1.15, f);
+    /* le bord d'attaque */
+    const bord = []; for (let k = 0; k <= 30; k++) bord.push(le(k / 30 * 0.97));
+    trace(c, bord, 1, { epaisseur: 2, alpha: 1, lueur: 8 });
+    c.restore();
   }
   function seraphin(c, x, y, h, t, a = 1, sens = 1) {
     if (a <= 0) return;
-    const bat = Math.sin(t * 1.7 + sens) * 0.035 * h;
-    const X = v => x + v * h * sens;
+    const bat = Math.sin(t * 1.7 + sens) * 0.03 * h;
+    const X = v => x + v * h;
     /* les deux ailes qui volent, grandes, levées */
-    aile(c, [X(-0.05), y - 0.16 * h], [X(-0.78), y - 0.62 * h - bat], 0.12 * h, 0.24 * h, 9, a * 0.95, sens);
-    aile(c, [X(0.05), y - 0.16 * h], [X(0.78), y - 0.62 * h - bat], 0.12 * h, 0.24 * h, 9, a * 0.95, -sens);
-    /* le corps, vêtu jusqu'en bas */
-    face(c, [[X(-0.065), y - 0.2 * h], [X(0.065), y - 0.2 * h], [X(0.1), y + 0.3 * h], [X(-0.1), y + 0.3 * h]], a, { alpha: a * 0.8, lueur: 6 });
+    aile(c, [X(-0.06), y - 0.17 * h], [X(-0.34), y - 0.46 * h - bat * 0.5], [X(-0.7), y - 0.5 * h - bat], 0.32 * h, Math.PI / 2 + 0.35, a);
+    aile(c, [X(0.06), y - 0.17 * h], [X(0.34), y - 0.46 * h - bat * 0.5], [X(0.7), y - 0.5 * h - bat], 0.32 * h, Math.PI / 2 - 0.35, a);
+    /* le corps, vêtu d'une longue robe aux plis droits */
+    face(c, [[X(-0.07), y - 0.2 * h], [X(0.07), y - 0.2 * h], [X(0.1), y + 0.36 * h], [X(-0.1), y + 0.36 * h]], 1, { alpha: a * 0.85, lueur: 6 });
+    for (const v of [-0.04, 0, 0.04]) trace(c, [[X(v * 0.8), y - 0.1 * h], [X(v * 1.3), y + 0.34 * h]], 1, { epaisseur: 0.9, alpha: a * 0.4, lueur: 0 });
     /* deux ailes qui couvrent les pieds */
-    aile(c, [X(-0.07), y + 0.02 * h], [X(0.1), y + 0.48 * h], 0.08 * h, 0.12 * h, 6, a, -sens);
-    aile(c, [X(0.07), y + 0.02 * h], [X(-0.1), y + 0.48 * h], 0.08 * h, 0.12 * h, 6, a, sens);
+    aile(c, [X(-0.08), y + 0.06 * h], [X(-0.2), y + 0.24 * h], [X(0.04), y + 0.5 * h], 0.2 * h, 0.55, a, 11);
+    aile(c, [X(0.08), y + 0.06 * h], [X(0.2), y + 0.24 * h], [X(-0.04), y + 0.5 * h], 0.2 * h, Math.PI - 0.55, a, 11);
     /* deux ailes qui couvrent la face */
-    aile(c, [X(-0.08), y - 0.15 * h], [X(0.07), y - 0.5 * h], 0.08 * h, 0.12 * h, 6, a, -sens);
-    aile(c, [X(0.08), y - 0.15 * h], [X(-0.07), y - 0.5 * h], 0.08 * h, 0.12 * h, 6, a, sens);
+    aile(c, [X(-0.07), y - 0.18 * h], [X(-0.17), y - 0.5 * h], [X(0.06), y - 0.44 * h], 0.2 * h, Math.PI / 2 - 0.2, a, 11);
+    aile(c, [X(0.07), y - 0.18 * h], [X(0.17), y - 0.5 * h], [X(-0.06), y - 0.44 * h], 0.2 * h, Math.PI / 2 + 0.2, a, 11);
   }
 
   /* ── LA JARRE ── une jarre à eau de terre cuite, comme en Israël
@@ -553,17 +575,21 @@ window.ATTRIBUTS = (function () {
       /* le passage, qui file vers l'horizon */
       trace(c, [[x - 0.13 * w, y + 0.33 * w], [x - 0.012 * w, hz]], prog, { ...op, alpha: 0.7 });
       trace(c, [[x + 0.13 * w, y + 0.33 * w], [x + 0.012 * w, hz]], prog, { ...op, alpha: 0.7 });
-      /* les deux murailles d'eau, hautes près de nous, basses au loin */
+      /* les deux murailles d'eau, hautes près de nous, basses au loin ; leur
+         face intérieure ruisselle, leur crête écume */
       for (const sg of [-1, 1]) {
         const bas = [x + sg * 0.13 * w, y + 0.33 * w], loin = [x + sg * 0.012 * w, hz];
-        const crete = []; for (let k = 0; k <= 30; k++) { const v = k / 30, bx = mix(bas[0], loin[0], v), by = mix(bas[1], loin[1], v), hh = mix(0.5 * w, 0.03 * w, Math.pow(v, 0.7)); crete.push([bx + sg * 0.02 * w * (1 - v), by - hh + Math.sin(v * 22 + t * 2) * 2.5 * (1 - v)]); }
-        const mur = [[x + sg * 0.5 * w, y + 0.33 * w], bas, ...crete.slice().reverse().slice(0, 0)];
+        const crete = []; for (let k = 0; k <= 30; k++) { const v = k / 30, bx = mix(bas[0], loin[0], v), by = mix(bas[1], loin[1], v), hh = mix(0.62 * w, 0.05 * w, Math.pow(v, 0.6)); crete.push([bx + sg * 0.03 * w * (1 - v), by - hh + Math.sin(v * 26 + t * 2) * 3 * (1 - v)]); }
+        const dessus = []; for (let k = 0; k <= 20; k++) { const v = k / 20; dessus.push([mix(crete[0][0], x + sg * 0.5 * w, v), crete[0][1] + v * 0.04 * w + Math.sin(v * 14 + t * 1.5) * 3]); }
+        face(c, [bas, ...crete, [x + sg * 0.5 * w, hz], [x + sg * 0.5 * w, y + 0.33 * w]], prog, { epaisseur: 0.1, alpha: 0, lueur: 0 });
         trace(c, crete, prog, op);
         trace(c, [bas, crete[0]], prog, op);
-        /* le flanc de la muraille, ses filets d'eau */
-        for (let k = 1; k < 7; k++) { const v = k / 7, q = crete[Math.round(v * 30)], bx = mix(bas[0], loin[0], v), by = mix(bas[1], loin[1], v); trace(c, [[q[0], q[1] + 6], [bx + sg * 0.005 * w, by - 4]], prog, { epaisseur: 0.9, alpha: 0.4, lueur: 0 }); }
-        const ext = [[x + sg * 0.5 * w, crete[0][1] + 0.02 * w], crete[0]];
-        trace(c, ext, prog, { ...op, alpha: 0.7 });
+        trace(c, dessus, prog, { ...op, alpha: 0.75 });
+        /* les couches de l'eau sur la face intérieure, qui fuient vers le loin */
+        for (const f of [0.18, 0.36, 0.54, 0.72, 0.88]) { const ln = []; for (let k = 0; k <= 30; k++) { const v = k / 30, q = crete[k], bx = mix(bas[0], loin[0], v), by = mix(bas[1], loin[1], v); ln.push([mix(bx, q[0], f), mix(by, q[1], f) + Math.sin(v * 30 + f * 9 + t * 1.8) * 2.2 * (1 - v)]); } trace(c, ln, prog, { epaisseur: 0.9, alpha: 0.45, lueur: 0 }); }
+        /* la mer au-dehors, à sa hauteur, de part et d'autre */
+        for (let k = 0; k < 4; k++) { const yy = crete[0][1] + 0.08 * w + k * 0.06 * w, ln = []; for (let q = 0; q <= 16; q++) { const v = q / 16; ln.push([mix(crete[0][0] + sg * 0.02 * w, x + sg * 0.5 * w, v), yy + Math.sin(v * 12 + k + t * 1.4) * 2.5]); } trace(c, ln, prog, { epaisseur: 0.9, alpha: 0.35, lueur: 0 }); }
+        for (let k = 0; k < 6; k++) { const v = k / 6 + 0.04, q = crete[Math.round(v * 30)], r = 0.025 * w * (1 - v); trace(c, F.cercle(q[0] - sg * r * 0.5, q[1] + r * 0.3, r, 16, -Math.PI / 2).slice(0, 12), prog, { epaisseur: 1, alpha: 0.6, lueur: 0 }); }
       }
       /* le peuple en marche, petit, sur le sol sec */
       for (let k = 0; k < 6; k++) { const v = 0.15 + k * 0.12, px = x + Math.sin(k * 2.1) * 0.03 * w * (1 - v), py = mix(y + 0.3 * w, hz, v), hh = mix(0.07 * w, 0.015 * w, v); c.save(); c.globalAlpha *= clamp(prog * 2 - 1) * 0.9; c.fillStyle = '#fff'; c.beginPath(); c.arc(px, py - hh, hh * 0.18, 0, Math.PI * 2); c.fill(); c.fillRect(px - hh * 0.12, py - hh * 0.82, hh * 0.24, hh * 0.82); c.restore(); }
@@ -575,6 +601,8 @@ window.ATTRIBUTS = (function () {
       const roc = bezier([[x - w / 2, sol], [x - 0.45 * w, y + 0.05 * w], [x - 0.35 * w, y - 0.1 * w], [x - 0.18 * w, y - 0.14 * w], [x, y - 0.18 * w], [x + 0.2 * w, y - 0.12 * w], [x + 0.32 * w, y - 0.04 * w], [x + 0.44 * w, y + 0.06 * w], [x + 0.47 * w, y + 0.2 * w], [x + 0.5 * w, sol]], 14);
       face(c, roc, prog, { epaisseur: 1.7 });
       trace(c, [[x - w / 2, sol], [x + w / 2, sol]], prog, { ...op, alpha: 0.6, lueur: 0 });
+      /* les veines et les fissures du roc */
+      for (const [a0, b0, a1, b1] of [[-0.38, 0.0, -0.22, -0.06], [-0.3, 0.14, -0.16, 0.1], [0.06, -0.1, 0.2, -0.05], [0.3, 0.02, 0.4, 0.1], [-0.2, -0.1, -0.1, -0.12]]) trace(c, [[x + a0 * w, y + b0 * w], [x + (a0 + a1) / 2 * w, y + ((b0 + b1) / 2 + 0.012) * w], [x + a1 * w, y + b1 * w]], clamp(prog * 2 - 1), { epaisseur: 0.9, alpha: 0.4, lueur: 0 });
       /* l'entrée basse, taillée dans le roc, ouverte */
       const e = 0.085 * w, top = sol - 0.2 * w;
       const porte = [[x - e, sol], [x - e, top + e * 0.6], ...bezier([[x - e, top + e * 0.6], [x - e, top - e * 0.1], [x + e, top - e * 0.1], [x + e, top + e * 0.6]], 12), [x + e, sol]];
@@ -596,9 +624,7 @@ window.ATTRIBUTS = (function () {
      direction */
   function rayonsScene(c, S, cibles, t, a = 1, imp = 0, prog = 1, x0 = 560, crem = CREME_RGB) {
     c.save(); c.beginPath(); c.rect(x0, 0, F.W - x0, F.H); c.clip();
-    const g = c.createLinearGradient(x0 - 20, 0, x0 + 160, 0); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,1)');
     rayons(c, S, cibles, t, a, imp, prog, crem);
-    c.globalCompositeOperation = 'destination-out'; c.fillStyle = 'rgba(0,0,0,1)';
     c.restore();
   }
 
@@ -702,7 +728,7 @@ window.ATTRIBUTS = (function () {
     /* la lumière déborde : infini (aucun lieu ne le contient), puis la
        générosité qui crée */
     const deborde = Math.max(vers(t, U.infini, 1.4) * (1 - vers(t, U.pourtant + 1.5, 1.5)), vers(t, U.besoin, 1.2) * (1 - vers(t, U.exister + 1, 1.5)));
-    if (deborde > 0) { const S = [mix(960, 150, col), mix(440, 440, col)]; lueur(c, S[0], S[1], 900 + 900 * deborde, CREME_RGB, 0.16 * deborde); }
+    if (deborde > 0) { const S = [mix(960, 150, col), mix(440, 440, col)]; lueur(c, S[0], S[1], 700 + 500 * deborde, CREME_RGB, 0.09 * deborde); }
     ATTRIBUTS(c, 960, 440, 1, { t, colonne: col, mots, allume, liens: t > U.sagesse2 ? liens : null, sourceAlpha: sa, force: 1 + 0.4 * deborde + 0.25 * fin });
     /* « sa sagesse et sa bonté » : rappelées près de la source */
     const rb = vers(t, U.sagesse2, 0.5);
@@ -711,7 +737,14 @@ window.ATTRIBUTS = (function () {
 
   /* ════════ LA SCÈNE LIBRE, à droite de la figure rangée en colonne ════════ */
   const SRC = [150, 440];   /* la source, dans la colonne */
-  const cit = (c, t, texteCit, ref, y, a, o = {}) => F.citation(c, t, { texte: texteCit, ref, x: o.x || SX, y, largeur: o.largeur || 1120, taille: o.taille || 38, alpha: a, apres: o.apres || A2 });
+  /* une citation : la ponctuation haute reste collée au mot qui la précède
+     (espace insécable), y compris au retour à la ligne */
+  const cit = (c, t, texteCit, ref, y, a, o = {}) => {
+    if (a <= 0) return;
+    const taille = o.taille || 38, larg = o.largeur || 1120;
+    const lig = F.lignes(c, texteCit.replace(/ ([!?:;»])/g, '¤$1'), larg, { police: 'literata', taille }).map(l => l.replace(/¤/g, ' '));
+    F.citation(c, t, { texte: texteCit, _lignes: lig, ref, x: o.x || SX, y, largeur: larg, taille, alpha: a, apres: o.apres || A2 });
+  };
 
   /* ── parfait : la vie, l'intelligence, la beauté, chacune dans ses
      limites (un cadre) ; en Dieu, d'une manière plus haute, sans limites ── */
@@ -732,9 +765,9 @@ window.ATTRIBUTS = (function () {
       /* le même mot, sans cadre, monte vers la source */
       const u = doux(clamp((t - U.trouvent - k * 0.25) / 2.2));
       if (u > 0) {
-        const pts = bezier([[x, 650], [x, 80], [300, 40], SRC], 40), i = Math.min(pts.length - 1, Math.round(u * (pts.length - 1)));
-        const a = lisse(clamp(u * 4)) * (1 - lisse(clamp((u - 0.8) / 0.2)));
-        mot(c, nom, pts[i][0], pts[i][1], a, 1, { taille: mix(34, 40, Math.sin(u * Math.PI)) });
+        const pts = bezier([[x, 650], [x, 200], [x, 40], [(x + 200) / 2, 40]], 20).concat(bezier([[(x + 200) / 2, 40], [200, 40], [150, 60], SRC], 20)), i = Math.min(pts.length - 1, Math.round(u * (pts.length - 1)));
+        const a = lisse(clamp(u * 4)) * (1 - lisse(clamp((u - 0.62) / 0.3)));
+        mot(c, nom, pts[i][0], pts[i][1], a, 1, { taille: mix(34, 18, lisse(u)) });
       }
     });
     const arrive = vers(t, U.trouvent + 2.0, 0.5) * (1 - vers(t, U.limites + 0.6, 1));
@@ -746,10 +779,9 @@ window.ATTRIBUTS = (function () {
     const t = s.t, pr = entre(t, U.aucun - 0.2, U.aucun + 0.9);
     const L = [[880, 270], [1600, 270], [1600, 630], [880, 630], [880, 270]];
     trace(c, L, pr, { epaisseur: 1.6, alpha: 0.75, lueur: 4 });
-    /* la lumière passe les bords du cadre */
+    /* la lumière de la source traverse le cadre et passe au-delà */
     const d = vers(t, U.aucun + 0.6, 1.2);
-    if (d > 0) for (let k = 0; k < 14; k++) { const a = (k / 14) * Math.PI * 2 + 0.2, x0 = 1240 + Math.cos(a) * 120, y0 = 450 + Math.sin(a) * 90, x1 = 1240 + Math.cos(a) * 760, y1 = 450 + Math.sin(a) * 520; const g = c.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, `rgba(${CREME_RGB},${0.3 * d})`); g.addColorStop(1, `rgba(${CREME_RGB},0)`); c.save(); c.strokeStyle = g; c.lineWidth = 2; c.beginPath(); c.moveTo(x0, y0); c.lineTo(mix(x0, x1, d), mix(y0, y1, d)); c.stroke(); c.restore(); }
-    lueur(c, 1240, 450, 380, CREME_RGB, 0.22 * d);
+    if (d > 0) rayonsScene(c, SRC, [150, 260, 370, 480, 590, 700].map(y => [2100, y * 1.25 - 110]), t, 0.8 * d, 0, d);
     etiq(c, 'AUCUN LIEU NE LE CONTIENT', 1240, 690, vers(t, U.aucun + 0.3, 0.6), { couleur: 'rgba(255,255,255,0.7)' });
   } });
 
@@ -764,7 +796,7 @@ window.ATTRIBUTS = (function () {
       const pts = []; for (let q = 0; q <= 80; q++) { const an = Math.PI + q / 80 * Math.PI; pts.push([SX + Math.cos(an) * rx, 810 + Math.sin(an) * ry]); }
       trace(c, pts, entre(t, tc, tc + 0.8), { epaisseur: 1.4, couleur: creme(k2), alpha: 0.35 + 0.35 * k2, lueur: 4 + 6 * k2 });
     });
-    temple(c, SX, 810, 230, entre(t, U.salomon + 0.6, U.salomon + 2.6));
+    temple(c, SX, 810, 270, entre(t, U.salomon + 0.6, U.salomon + 2.6));
     etiq(c, 'LE TEMPLE DE JÉRUSALEM', SX, 852, vers(t, U.salomon + 1.6, 0.6) * (1 - vers(t, U.pourtant, 0.6)), { couleur: 'rgba(255,255,255,0.7)', taille: 16 });
     const ca = vers(t, U.maisQuoi - 0.4, 0.5) * (1 - vers(t, U.pourtant + 0.6, 0.6));
     if (ca > 0) cit(c, t, 'Mais quoi ! Dieu habiterait-il vraiment avec les hommes sur la terre ? Voici que les cieux et les cieux des cieux ne peuvent te contenir : combien moins cette maison que j’ai bâtie pour ton nom !', '1 Rois 8:27', 200, ca);
@@ -805,10 +837,6 @@ window.ATTRIBUTS = (function () {
      par morceau ── */
   F.scene({ id: 'm3-eternel', t0: U.eternel - 0.2, t1: U.bible - 0.3, fondu: 0.6, dessine(c, s) {
     const t = s.t, rg = vers(t, U.regard, 0.9);
-    if (rg > 0) {
-      const g = c.createLinearGradient(0, 180, 0, 740); g.addColorStop(0, `rgba(${CREME_RGB},0)`); g.addColorStop(1, `rgba(${CREME_RGB},${0.12 * rg})`);
-      c.save(); c.fillStyle = g; c.fillRect(640, 180, 1180, 560); c.restore();
-    }
     const px = ligneTemps(c, t, 660, 1820, 720, { prog: entre(t, U.eternel, U.eternel + 1.2), passe: vers(t, U.possede, 0.6), present: vers(t, U.eternel + 0.3, 0.6), futur: vers(t, U.possede + 0.4, 0.6), egal: rg, echelle: 0.85 });
     if (rg > 0) rayonsScene(c, SRC, [[px[0], 640], [px[1], 560], [px[2], 520]], t, rg, 0, 1);
     etiq(c, 'SANS AVANT NI APRÈS', 1240, 150, vers(t, U.possede + 1.6, 0.6) * (1 - vers(t, U.regard, 0.6)), { couleur: 'rgba(255,255,255,0.7)' });
@@ -826,16 +854,16 @@ window.ATTRIBUTS = (function () {
     const t = s.t;
     const gl = vers(t, U.isaie, 1.2);
     /* la gloire : une nappe de lumière qui descend sur le Temple */
-    if (gl > 0) { const g = c.createLinearGradient(0, 300, 0, 820); g.addColorStop(0, `rgba(${CREME_RGB},${0.22 * gl})`); g.addColorStop(1, `rgba(${CREME_RGB},0.02)`); c.save(); c.fillStyle = g; c.beginPath(); c.moveTo(SX - 120, 300); c.lineTo(SX + 120, 300); c.lineTo(SX + 300, 820); c.lineTo(SX - 300, 820); c.closePath(); c.fill(); c.restore(); lueur(c, SX, 360, 220, CREME_RGB, 0.3 * gl); }
+    if (gl > 0) { const g = c.createLinearGradient(0, 330, 0, 820); g.addColorStop(0, `rgba(${CREME_RGB},0)`); g.addColorStop(0.3, `rgba(${CREME_RGB},${0.16 * gl})`); g.addColorStop(1, `rgba(${CREME_RGB},0.02)`); c.save(); c.fillStyle = g; c.beginPath(); c.moveTo(SX - 60, 330); c.lineTo(SX + 60, 330); c.lineTo(SX + 300, 820); c.lineTo(SX - 300, 820); c.closePath(); c.fill(); c.restore(); lueur(c, SX, 400, 240, CREME_RGB, 0.3 * gl); }
     /* toute la terre remplie de sa gloire */
     const tg = vers(t, U.gloire, 1.2);
     if (tg > 0) { trace(c, [[SX - mix(0, 610, tg), 822], [SX + mix(0, 610, tg), 822]], 1, { epaisseur: 2.4, couleur: COUL.creme, lueur: 14 }); lueur(c, SX, 822, 620 * tg, CREME_RGB, 0.12 * tg); }
     temple(c, SX, 820, 210, entre(t, U.isaie - 0.2, U.isaie + 1.6), { alpha: 0.85 });
-    seraphin(c, SX - 340, 470, 290, t, vers(t, U.seraphins, 0.8), 1);
-    seraphin(c, SX + 340, 470, 290, t, vers(t, U.seraphins + 0.2, 0.8), -1);
+    seraphin(c, SX - 360, 540, 290, t, vers(t, U.seraphins, 0.8), 1);
+    seraphin(c, SX + 360, 540, 290, t, vers(t, U.seraphins + 0.2, 0.8), -1);
     const ca = vers(t, U.saint1 - 0.4, 0.5);
     cit(c, t, 'Saint, saint, saint, le Seigneur de l’univers ! Toute la terre est remplie de sa gloire.', 'Isaïe 6:3', 170, ca);
-    etiq(c, 'LE SANCTUS · À CHAQUE MESSE', SX, 292, vers(t, U.messe, 0.6));
+    etiq(c, 'LE SANCTUS · À CHAQUE MESSE', SX, 300, vers(t, U.messe, 0.6));
   } });
 
   /* ── vrai : אמת, la vérité, et אמן, amen, d'une même racine ── */
@@ -887,8 +915,7 @@ window.ATTRIBUTS = (function () {
   /* ── Psaume 139 : l'homme, connu, dans la lumière ── */
   F.scene({ id: 'm3-psaume', t0: U.psaume - 0.2, t1: U.veut - 0.4, fondu: 0.6, dessine(c, s) {
     const t = s.t, a = vers(t, U.psaume, 0.6);
-    const g = c.createLinearGradient(560, 0, SX, 0); g.addColorStop(0, `rgba(${CREME_RGB},0)`); g.addColorStop(1, `rgba(${CREME_RGB},${0.1 * a})`);
-    c.save(); c.fillStyle = g; c.beginPath(); c.moveTo(560, 360); c.lineTo(SX + 90, 430); c.lineTo(SX + 90, 830); c.lineTo(560, 560); c.closePath(); c.fill(); c.restore();
+    rayonsScene(c, SRC, [[SX, 530]], t, a, a, 1);
     lueur(c, SX, 640, 220, CREME_RGB, 0.18 * a);
     C.homme(c, SX, 830, 380, entre(t, U.psaume, U.psaume + 1.4));
     cit(c, t, 'Seigneur, tu me sondes et tu me connais. Tu sais quand je m’assois, quand je me lève ; de loin, tu perces ma pensée.', 'Psaume 139:1-2', 230, vers(t, U.sondes - 0.5, 0.5));
@@ -900,8 +927,6 @@ window.ATTRIBUTS = (function () {
     mot(c, 'l’amour', SX, 470, vers(t, U.amour, 0.5) * (1 - vers(t, U.cree - 0.2, 0.6)), 1, { taille: 54 });
     const cr = entre(t, U.cree - 0.1, U.cree + 1.6), aime = vers(t, U.aimee - 0.3, 0.8);
     /* la lumière déborde de la source et vient sur la scène */
-    const flot = vers(t, U.besoin, 1.0);
-    if (flot > 0) { const g = c.createLinearGradient(560, 0, 1860, 0); g.addColorStop(0, `rgba(${CREME_RGB},${0.12 * flot})`); g.addColorStop(1, `rgba(${CREME_RGB},${0.03 * flot})`); c.save(); c.fillStyle = g; c.fillRect(560, 330, 1300, 500); c.restore(); }
     trace(c, [[640, 660], [1860, 660]], cr, { epaisseur: 1.3, alpha: 0.45, lueur: 0 });
     if (cr > 0) rayonsScene(c, SRC, [[900, 520], [1330, 680], [1690, 420]], t, clamp(cr * 1.5), aime, 1, 560, CREME_RGB);
     if (aime > 0) { lueur(c, 900, 520, 150, CREME_RGB, 0.22 * aime); lueur(c, 1330, 680, 80, CREME_RGB, 0.3 * aime); lueur(c, 1690, 420, 60, CREME_RGB, 0.3 * aime); }
