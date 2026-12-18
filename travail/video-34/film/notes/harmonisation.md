@@ -76,3 +76,9 @@ Deux figures sont composées par une main et reprises par une autre. La main qui
 7. **Les degrés (P)** : la voix dit « Dans le Christ, Dieu fait bien plus qu'être présent ». Le Christ n'est donc pas la marche du haut d'un même escalier : les trois degrés (toute créature, le juste, les bienheureux) forment l'escalier, et la Croix toute lumière se tient à part, hors de l'escalier, sur un autre plan, là où la source et l'humanité s'unissent. Pour le juste, le temple esquissé est une image : la lumière habite *en lui*.
 8. **L'amour éternel (K)** : garde la retenue prévue ; l'étiquette dit exactement ce que dit la voix à cet instant (relis la phrase et reprends ses mots).
 9. Le titre « Dieu est amour » occupe l'écran jusqu'à ~790,4 s : ouvre après.
+
+## Après le retour de la main 1
+
+- Le Credo paraissait parfois dans une police de remplacement : le canevas ne demandait ses polices qu'en dessinant. Le lecteur charge maintenant toutes les polices avant la première image (FILM.polices), et capture.py les attend. Rien à changer dans vos parties.
+- La main 1 expose window.M1 en tête de son fichier : M1.ISRAEL, M1.REGIONS, M1.CAM_NATIONS (le cadrage que reprend la main 4 en E), M1.EXODE, M1.EXIL. Voir notes/main-1.md.
+- Avant de rendre, chaque main retire de son fichier toute scène d'essai (la main 1 en a trouvé à 1-3 s dans les fichiers en cours).
