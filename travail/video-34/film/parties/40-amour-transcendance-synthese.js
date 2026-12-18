@@ -152,7 +152,7 @@
     return [mix(v[1], w[1], m), mix(v[2], w[2], m), mix(v[3], w[3], m), mix(v[4], w[4], m)];
   }
   /* une étiquette mono, à la manière des références */
-  const etiquette = (c, s, x, y, o = {}) => texte(c, s, x, y, Object.assign({ police: 'mono', taille: 18, espace: 4, couleur: CR }, o));
+  const etiquette = (c, s, x, y, o = {}) => texte(c, s, x, y, Object.assign({ police: 'mono', taille: 21, espace: 4, couleur: CR }, o));
   /* la place de chaque mot d'une citation affichée par FILM.citation */
   function motsCitation(c, o) {
     const taille = o.taille || 42, max = o.largeur || 1300, inter = o.interligne || taille * 1.42;
@@ -274,21 +274,21 @@
     /* la source : au sommet, puis au-dessus du monde ; elle passe devant
        Moïse, se tient au-dessus d'Israël, puis revient au centre, seule */
     const SRC = [
-      [790.6, 960, 200, 34, 0], [792.2, 960, 200, 34, 1, 1.5], [803.0, 960, 105, 28, 1, 1.8],
+      [791.0, 960, 200, 34, 0], [792.5, 960, 200, 34, 1, 1.5], [803.0, 960, 105, 28, 1, 1.8],
       [851.6, 1690, 468, 26, 1, 2.6], [I.cit3 + 3.6, 230, 468, 26, 1, 3.2], [I.cit3 + 7.2, 960, 105, 28, 1, 2.6],
       [870.8, 767, 40, 20, 1, 2.2], [888.4, 960, 105, 28, 1, 1.8],
       [I.dieuLui + 0.5, 1440, 165, 28, 1, 1.6], [921.8, 960, 105, 28, 1, 1.6],
       [I.amEt + 0.6, 960, 330, 44, 1, 2.4],
     ];
-    pisteSource('m4-source5', 790.6, 968.1, SRC);
+    pisteSource('m4-source5', 791.0, 968.1, SRC);
     const src = t => placeSource(SRC, t);
 
     /* A · le sommet : les chemins parcourus convergent vers la source */
     const cheminsA = [240, 640, 1280, 1680].map((x0, k) => bezier([[x0, 900], [x0 + (k < 2 ? 60 : -60), 640], [mix(x0, 960, 0.75), 430], [960, 228]], 30));
     const cit1 = { texte: 'Celui qui n’aime pas n’a pas connu Dieu, car Dieu est amour.', ref: '1 Jean 4:8', debut: 'Celui qui n’aime pas', apres: a, y: 590, taille: 46, largeur: 1560 };
-    F.scene({ id: 'm4-sommet', t0: 790.6, t1: 801.3, fondu: 0.8, dessine(c, s) {
+    F.scene({ id: 'm4-sommet', t0: 791.0, t1: 801.3, fondu: 0.8, dessine(c, s) {
       const t = s.t;
-      cheminsA.forEach((p, k) => trace(c, p, sortie(ent(t, 790.7 + k * 0.25, 793.0 + k * 0.25)), { epaisseur: 1.6, alpha: mix(0.5, 0.28, vient(t, I.cit1, 1.2)), lueur: 6 }));
+      cheminsA.forEach((p, k) => trace(c, p, sortie(ent(t, 791.1 + k * 0.25, 793.3 + k * 0.25)), { epaisseur: 1.6, alpha: mix(0.5, 0.28, vient(t, I.cit1, 1.2)), lueur: 6 }));
       citer(c, t, cit1, I.cit1 - 0.3, 800.6);
       const k = vient(t, I.fin1 - 0.4, 1.1);
       if (k > 0) texte(c, 'Dieu est amour', 960, 388, { police: 'cormorant', poids: 600, taille: 76, couleur: CR, prog: k, lueur: 10 + 10 * vient(t, I.pourJean, 1) });
@@ -300,7 +300,7 @@
     F.scene({ id: 'm4-don', t0: 801.0, t1: 822.4, fondu: 0.8, dessine(c, s) {
       const t = s.t, [sx, sy] = src(t);
       trace(c, terre, sortie(ent(t, 801.2, 803.2)), { epaisseur: 1.8, alpha: 0.6, lueur: 8 });
-      texte(c, 'LE MONDE', 1640, 632, { police: 'mono', taille: 15, espace: 4, couleur: AT, alpha: vient(t, 802.6) * part(t, I.cit2 + 1) });
+      texte(c, 'LE MONDE', 1640, 632, { police: 'mono', taille: 19, espace: 4, couleur: AT, alpha: vient(t, 802.6) * part(t, I.cit2 + 1) });
       const pr = sortie(ent(t, I.don - 0.2, I.don + 0.9)), kc = vient(t, I.intime, 1.0);
       rayon(c, sx, sy + 10, 960, 598, pr, { alpha: 0.75, creme: kc > 0.5, impulsions: vient(t, I.mesure, 1), t });
       const pc = sortie(ent(t, I.don + 0.4, I.don + 2.2)), eclat = 1 + 0.5 * fenetre(t, I.donne, I.donne + 1.4, 0.4, 1.2);
@@ -318,14 +318,14 @@
       hebreu(c, 'חסד', hx, hy, ht, { alpha: vient(t, I.hessed, 0.8), couleur: kH > 0.5 ? CR : COUL.blanc });
       texte(c, m < 0.5 ? 'hessed' : 'hessed · « amour »', hx, hy + mix(55, 40, m), { police: 'inter', italique: true, taille: mix(34, 24, m), alpha: vient(t, I.hessed + 0.4) * (m > 0 && m < 1 ? Math.abs(m - 0.5) * 2 : 1) });
       texte(c, '« amour »', 520, 345, { police: 'inter', taille: 28, alpha: 0.8 * vient(t, I.amourMot) * (1 - m) });
-      etiquette(c, 'L’AMOUR DE L’ALLIANCE', 520, 388, { taille: 18, alpha: vient(t, I.alliance) * (1 - m) });
+      etiquette(c, 'L’AMOUR DE L’ALLIANCE', 520, 388, { taille: 20, alpha: vient(t, I.alliance) * (1 - m) });
       /* rahamim, et le mot d'où il vient */
       const rx = mix(1330, 1670, m), ry = hy, kR = vient(t, I.tendre2, 0.6);
       hebreu(c, 'רחמים', rx, ry, ht, { alpha: vient(t, I.rahamim, 0.8), couleur: kR > 0.5 ? CR : COUL.blanc });
       texte(c, m < 0.5 ? 'rahamim' : 'rahamim · « tendresse »', rx, ry + mix(55, 40, m), { police: 'inter', italique: true, taille: mix(34, 24, m), alpha: vient(t, I.rahamim + 0.3) * (m > 0 && m < 1 ? Math.abs(m - 0.5) * 2 : 1) });
       texte(c, '« tendresse »', 1330, 345, { police: 'inter', taille: 28, alpha: 0.8 * vient(t, I.tendre1) * (1 - m) });
       hebreu(c, 'רחם', 1700, 256, 68, { alpha: vient(t, I.vient, 0.8) * (1 - m) });
-      etiquette(c, 'LE SEIN MATERNEL', 1700, 302, { taille: 17, espace: 3, alpha: vient(t, I.sein) * (1 - m) });
+      etiquette(c, 'LE SEIN MATERNEL', 1700, 302, { taille: 20, espace: 3, alpha: vient(t, I.sein) * (1 - m) });
       const pf = sortie(ent(t, I.vient + 0.3, I.vient + 1.3)) * (1 - m);
       if (pf > 0) { trace(c, [[1636, 236], [1468, 236]], pf, { epaisseur: 1.6, alpha: 0.7, lueur: 4 }); if (pf > 0.95) trace(c, [[1480, 228], [1466, 236], [1480, 244]], 1, { epaisseur: 1.6, alpha: 0.7 * (1 - m), lueur: 4 }); }
       /* en D, les deux mots de l'Exode se relient à leur mot hébreu */
@@ -378,9 +378,9 @@
       const moise = vient(t, I.nom + 0.4, 1.2);
       personne(c, 957, 560, 74, EPOUX, { sens: 1, prog: moise, barbe: true });
       }
-      etiquette(c, 'SINAÏ · MOÏSE DANS LA FENTE DU ROCHER', 960, 606, { taille: 15, espace: 3, couleur: AT, alpha: vient(t, I.nom + 0.8) * part(t, I.cit3 - 0.4) });
+      etiquette(c, 'SINAÏ · MOÏSE DANS LA FENTE DU ROCHER', 960, 606, { taille: 20, espace: 3, couleur: AT, alpha: vient(t, I.nom + 0.8) * part(t, I.cit3 - 0.4) });
       /* le Nom, proclamé */
-      C.tetragramme(c, 960, 196, 80, sortie(ent(t, I.nom, I.nom + 1.4)), { couleur: CR });
+      C.tetragramme(c, 960, 196, 80, sortie(ent(t, I.nom, I.nom + 1.4)), { couleur: CR, alpha: s.a });
       citer(c, t, cit3, I.cit3 - 0.3, 868.0);
     } });
 
@@ -443,18 +443,20 @@
     /* les arêtes qui descendent des sommets */
     const aretesG = [[[400, 330], [430, 420], [415, 500]], [[520, 300], [500, 390], [530, 470]], [[250, 380], [270, 460]], [[660, 322], [690, 410]]];
     const aretesD = [[[1470, 280], [1440, 370], [1465, 450]], [[1330, 300], [1360, 390]], [[1200, 360], [1215, 450], [1190, 520]], [[1690, 330], [1710, 420]]];
-    const collines = [douce([[-60, 720], [80, 660], [300, 628], [560, 650], [800, 662], [960, 668]], 6).concat([[960, 740], [-60, 740]]),
-                      douce([[960, 668], [1120, 660], [1380, 630], [1650, 648], [1980, 676]], 6).concat([[1980, 740], [960, 740]])];
+    /* les collines : seule leur ligne de crête se trace ; le dessous est plein de noir */
+    const crete2 = douce([[-60, 720], [80, 660], [300, 628], [560, 650], [800, 662], [960, 668], [1120, 660], [1380, 630], [1650, 648], [1980, 676]], 6);
+    const collines = [crete2];
     const neiges = [[[520, 300], [496, 334], [512, 330], [526, 344], [546, 322]], [[1470, 280], [1446, 314], [1462, 310], [1478, 326], [1498, 302]]];
     const cit5 = { texte: 'Quand les montagnes s’écarteraient, quand les collines s’ébranleraient, mon amour ne s’écartera pas de toi, mon Alliance de paix ne sera pas ébranlée, dit le Seigneur, plein de tendresse pour toi.', ref: 'Isaïe 54:10', debut: 'Quand les montagnes', apres: a, y: 788, taille: 36, largeur: 1560 };
     F.scene({ id: 'm4-montagnes', t0: I.isaie + 1.3, t1: 910.7, fondu: 0.8, dessine(c, s) {
       const t = s.t, [sx, sy] = src(t), pr = sortie(ent(t, I.isaie + 1.3, I.isaie + 3.0));
       const dx = 300 * lisse(ent(t, I.ecart + 0.2, I.ecart + 2.0));
       const sec = ent(t, I.ebranle, I.ebranle + 1.6), tremble = sec > 0 && sec < 1 ? Math.sin(t * 46) * 7 * (1 - sec) : 0;
-      forme(c, lointain, { prog: pr, ep: 1.2, alpha: 0.4, lueur: 0 });
-      c.save(); c.translate(-dx, 0); forme(c, massifG, { prog: pr, ep: 2 }); aretesG.forEach(f => trace(c, f, pr, { epaisseur: 1.1, alpha: 0.4, lueur: 0 })); trace(c, neiges[0], pr, { epaisseur: 1.2, alpha: 0.55, lueur: 0 }); c.restore();
-      c.save(); c.translate(dx, 0); forme(c, massifD, { prog: pr, ep: 2 }); aretesD.forEach(f => trace(c, f, pr, { epaisseur: 1.1, alpha: 0.4, lueur: 0 })); trace(c, neiges[1], pr, { epaisseur: 1.2, alpha: 0.55, lueur: 0 }); c.restore();
-      c.save(); c.translate(tremble * 0.6, tremble); collines.forEach(p => forme(c, p, { prog: pr, ep: 1.8 })); c.restore();
+      const massif = (p, o) => { c.save(); c.globalAlpha *= lisse(pr * 1.6 - 0.3); chemin(c, p); c.closePath(); c.fillStyle = '#000'; c.fill(); c.restore(); trace(c, p.slice(1, -1), pr, o); };
+      massif(lointain, { epaisseur: 1.2, alpha: 0.4, lueur: 0 });
+      c.save(); c.translate(-dx, 0); massif(massifG, { epaisseur: 2, lueur: 7 }); aretesG.forEach(f => trace(c, f, pr, { epaisseur: 1.1, alpha: 0.4, lueur: 0 })); trace(c, neiges[0], pr, { epaisseur: 1.2, alpha: 0.55, lueur: 0 }); c.restore();
+      c.save(); c.translate(dx, 0); massif(massifD, { epaisseur: 2, lueur: 7 }); aretesD.forEach(f => trace(c, f, pr, { epaisseur: 1.1, alpha: 0.4, lueur: 0 })); trace(c, neiges[1], pr, { epaisseur: 1.2, alpha: 0.55, lueur: 0 }); c.restore();
+      c.save(); c.translate(tremble * 0.6, tremble); collines.forEach(p => { c.save(); c.globalAlpha *= lisse(pr * 1.6 - 0.3); chemin(c, p.concat([[1980, 900], [-60, 900]])); c.closePath(); c.fillStyle = '#000'; c.fill(); c.restore(); trace(c, p, pr, { epaisseur: 1.8, lueur: 7 }); }); c.restore();
       /* toi : une personne debout, que l'amour ne quitte pas */
       const km = vient(t, I.monAmour, 0.8), ka = vient(t, I.alliance2, 0.8);
       rayon(c, sx, sy + 10, 960, 600, sortie(ent(t, I.isaie + 0.6, I.isaie + 1.8)), { alpha: 0.5 + 0.35 * km + 0.2 * ka, creme: km > 0.5, ep: 2.4 + ka });
@@ -475,14 +477,14 @@
       const fl = sortie(ent(t, I.nous + 1.6, I.nous + 2.8));
       trace(c, [[390, 600], [585, 600]], fl, { epaisseur: 2, pointille: [8, 8], couleur: AT, lueur: 0 });
       if (fl > 0.95) trace(c, [[572, 590], [588, 600], [572, 610]], 1, { epaisseur: 2, couleur: AT, lueur: 0 });
-      texte(c, 'LE BIEN NOUS ATTIRE', 500, 828, { police: 'mono', taille: 17, espace: 4, couleur: AT, alpha: vient(t, I.nous + 1.8) });
+      texte(c, 'LE BIEN NOUS ATTIRE', 500, 828, { police: 'mono', taille: 19, espace: 4, couleur: AT, alpha: vient(t, I.nous + 1.8) });
       /* à droite : des créatures seulement pensées, que son amour fait être, et bonnes */
       const d = vient(t, I.dieuLui, 1), rr = sortie(ent(t, I.bonnes + 0.2, I.bonnes + 1.0)), pl = lisse(ent(t, I.bonnes + 0.6, I.bonnes + 1.6));
       const cib = [[1160, 600], [1440, 640], [1720, 430]];
       cib.forEach(([x, y]) => rayon(c, sx, sy + 8, x, y, rr, { alpha: 0.8, creme: true }));
       if (pl < 1) { const o = { pointille: true, alpha: d * (1 - pl) }; C.chene(c, 1160, 760, 240, 1, o); C.homme(c, 1440, 760, 200, 1, o); C.etoile(c, 1720, 430, 14, t, o); }
       if (pl > 0) { C.chene(c, 1160, 760, 240, 1, { alpha: pl }); C.homme(c, 1440, 760, 200, 1, { alpha: pl }); C.etoile(c, 1720, 430, 14, t, { alpha: pl }); }
-      texte(c, 'BONNES PARCE QU’IL LES AIME', 1440, 828, { police: 'mono', taille: 17, espace: 4, couleur: CR, alpha: vient(t, I.bonnes + 0.4) });
+      texte(c, 'BONNES PARCE QU’IL LES AIME', 1440, 828, { police: 'mono', taille: 19, espace: 4, couleur: CR, alpha: vient(t, I.bonnes + 0.4) });
     } });
 
     /* I · miséricorde : miser, « malheureux », et cor, « cœur » */
@@ -504,7 +506,7 @@
       texte(c, '« malheureux »', xa, 592, { police: 'inter', taille: 30, couleur: AT, alpha: vient(t, I.malheureux) * (1 - k) });
       texte(c, 'cor', xb, 540, { police: 'literata', italique: true, taille: 54, alpha: vient(t, I.cor) * (1 - k) });
       texte(c, '« cœur »', xb, 592, { police: 'inter', taille: 30, couleur: CR, alpha: vient(t, I.coeur) * (1 - k) });
-      etiquette(c, 'LATIN', 960, 500, { taille: 15, alpha: vient(t, I.latin) * (1 - k) });
+      etiquette(c, 'LATIN', 960, 500, { taille: 20, alpha: vient(t, I.latin) * (1 - k) });
     } });
 
     /* J · justice et miséricorde se rejoignent à la Croix */
@@ -520,7 +522,7 @@
       const xJ = mix(330, hx - bras - 26 - wJ / 2, g), xM = mix(1590, hx + bras + 26 + wM / 2, g);
       texteK(c, 'JUSTICE', xJ, ty + 15, kc, Object.assign({}, oJ, { alpha: vient(t, I.justice) }));
       texteK(c, 'MISÉRICORDE', xM, ty + 15, kc, Object.assign({}, oJ, { alpha: vient(t, I.misJ) }));
-      texte(c, 'DONNE À CHAQUE CRÉATURE CE QUI LUI REVIENT', 330, ty + 58, { police: 'mono', taille: 14, espace: 2, couleur: AT, alpha: vient(t, I.donneJ) * (1 - g) });
+      texte(c, 'DONNE À CHAQUE CRÉATURE CE QUI LUI REVIENT', 330, ty + 58, { police: 'mono', taille: 19, espace: 2, couleur: AT, alpha: vient(t, I.donneJ) * (1 - g) });
       /* la lumière court des deux bras et se rejoint au croisement */
       const r = ent(t, I.rejoignent - 0.1, I.rejoignent + 0.6);
       if (r > 0 && r < 1) { lueur(c, mix(hx - bras, hx, r), ty, 40, CREME_RGB, 0.7); lueur(c, mix(hx + bras, hx, r), ty, 40, CREME_RGB, 0.7); }
@@ -545,7 +547,7 @@
         trace(c, arc, 1, { epaisseur: 2, couleur: CR, alpha: al * (0.9 + 0.1 * Math.sin(t * 1.4)), lueur: 14 });
         if (pa < 1) lueur(c, sx + Math.cos(ang) * R, sy + Math.sin(ang) * R, 26, CREME_RGB, 0.8);
       }
-      etiquette(c, 'LE PÈRE AIME LE FILS DANS L’ESPRIT', 960, 612, { taille: 18, alpha: vient(t, I.pereFils + 0.2, 0.8) });
+      etiquette(c, 'LE PÈRE AIME LE FILS DANS L’ESPRIT', 960, 612, { taille: 20, alpha: vient(t, I.pereFils + 0.2, 0.8) });
     } });
   })();
 
@@ -616,7 +618,7 @@
       const kc = fenetre(t, I.ordre, I.second + 0.4, 0.8, 1.0);
       if (kc > 0) {
         trace(c, [[110, 128], [1810, 128], [1810, 830], [110, 830], [110, 128]], kc, { epaisseur: 1.3, couleur: AT, lueur: 0, pointille: [10, 8] });
-        texte(c, 'TOUT CE QU’IL A CRÉÉ', 1800, 862, { police: 'mono', taille: 18, espace: 4, couleur: AT, align: 'right', alpha: kc });
+        texte(c, 'TOUT CE QU’IL A CRÉÉ', 1800, 862, { police: 'mono', taille: 20, espace: 4, couleur: AT, align: 'right', alpha: kc });
       }
       /* les points d'arrivée des rayons, dans le monde transformé */
       const M = c.getTransform(), sc = c.canvas.width / F.W, cibles = PAYS.coeurs.map(([x, y]) => [(M.a * x + M.c * y + M.e) / sc, (M.b * x + M.d * y + M.f) / sc]);
@@ -628,7 +630,7 @@
       const kh = fenetre(t, I.haut, I.haut + 1.6, 0.4, 1.4);
       if (kh > 0) lueur(c, sx, sy, 150, CREME_RGB, 0.35 * kh);
       citer(c, t, cit1, I.cit1 - 0.3, I.second + 0.8);
-      etiquette(c, 'SAINT PAUL AUX ATHÉNIENS · L’ARÉOPAGE', 690, 600, { taille: 17, espace: 3, alpha: fenetre(t, I.paul, I.accord - 0.2, 0.7, 0.8) });
+      etiquette(c, 'SAINT PAUL AUX ATHÉNIENS · L’ARÉOPAGE', 690, 600, { taille: 20, espace: 3, alpha: fenetre(t, I.paul, I.accord - 0.2, 0.7, 0.8) });
       citer(c, t, cit2, I.cit2 - 0.3, I.accord + 0.3);
       citer(c, t, cit3, I.cit3 - 0.3, I.degres + 1.0);
     } });
@@ -642,7 +644,7 @@
       texte(c, 'transcendere · « passer au-delà »', 190, 88, { police: 'inter', italique: true, taille: 22, alpha: vient(t, I.latin1) * (1 - ac) * (1 - kI * 0.5) });
       texteK(c, 'immanence', mix(1730, 635, ac), mix(56, 650, ac), 1, Object.assign({}, o, { couleur: AT, alpha: kI, align: ac > 0.5 ? 'left' : 'center' }));
       texte(c, 'immanere · « demeurer dans »', 1730, 88, { police: 'inter', italique: true, taille: 22, alpha: kI * (1 - ac) });
-      if (ac > 0) etiquette(c, 'D’UN AUTRE ORDRE · AU PLUS INTIME DE CHACUNE', 610, 700, { taille: 16, espace: 3, alpha: vient(t, I.ordre2 + 0.6) });
+      if (ac > 0) etiquette(c, 'D’UN AUTRE ORDRE · AU PLUS INTIME DE CHACUNE', 610, 700, { taille: 20, espace: 3, alpha: vient(t, I.ordre2 + 0.6) });
       void r;
     } });
 
@@ -666,23 +668,23 @@
         C.chene(c, 210, 700, 170, pas[0]); C.homme(c, 400, 700, 120, pas[0]); C.etoile(c, 300, 545, 8, t, { alpha: pas[0] });
         [[210, 620], [400, 618], [300, 545]].forEach(([x, y]) => { lueur(c, x, y, 26 * (1 + 0.4 * plus), CREME_RGB, recu[0] * pas[0] * (0.6 + 0.4 * plus)); });
         occupe(0, [300, 600]);
-        etiquette(c, 'TOUTE CRÉATURE', 305, 752, { taille: 17, espace: 3, alpha: vient(t, I.toute) });
+        etiquette(c, 'TOUTE CRÉATURE', 305, 752, { taille: 20, espace: 3, alpha: vient(t, I.toute) });
       }
       /* le juste : la lumière habite en lui */
       if (pas[1] > 0) {
         C.homme(c, 695, 590, 170, pas[1]);
         lueur(c, 695, 480, 52 * (1 + 0.3 * plus), CREME_RGB, recu[1] * pas[1]); lueur(c, 695, 480, 12, '255,255,255', 0.8 * pas[1]);
         occupe(1, [695, 470]);
-        etiquette(c, 'LE JUSTE', 695, 646, { taille: 17, espace: 3, alpha: vient(t, I.juste) });
-        texte(c, 'COMME DANS SON TEMPLE', 695, 676, { police: 'mono', taille: 14, espace: 3, couleur: AT, alpha: vient(t, I.temple) });
+        etiquette(c, 'LE JUSTE', 695, 646, { taille: 20, espace: 3, alpha: vient(t, I.juste) });
+        texte(c, 'COMME DANS SON TEMPLE', 695, 676, { police: 'mono', taille: 19, espace: 3, couleur: AT, alpha: vient(t, I.temple) });
       }
       /* les bienheureux : face à face, baignés de lumière */
       if (pas[2] > 0) {
         nappe(c, sx, sy, 1085, 480, 190, 0.07 * pas[2], CREME_RGB);
         [985, 1085, 1185].forEach((x, k) => { C.homme(c, x, 480, 165, clamp(pas[2] * 1.3 - k * 0.15), { lueur: 14 }); lueur(c, x, 372, 56 * (1 + 0.25 * plus), CREME_RGB, recu[2] * pas[2]); lueur(c, x, 372, 12, '255,255,255', 0.9 * pas[2]); });
         occupe(2, [1085, 330]);
-        etiquette(c, 'LES BIENHEUREUX', 1085, 536, { taille: 17, espace: 3, alpha: vient(t, I.bienheureux) });
-        texte(c, 'FACE À FACE', 1085, 566, { police: 'mono', taille: 14, espace: 3, couleur: AT, alpha: vient(t, I.bienheureux + 0.8) });
+        etiquette(c, 'LES BIENHEUREUX', 1085, 536, { taille: 20, espace: 3, alpha: vient(t, I.bienheureux) });
+        texte(c, 'FACE À FACE', 1085, 566, { police: 'mono', taille: 19, espace: 3, couleur: AT, alpha: vient(t, I.bienheureux + 0.8) });
       }
       /* le Christ : hors de l'escalier, sur un autre plan ; la Croix toute lumière, où Dieu s'unit l'humanité */
       const kc = vient(t, I.christ, 1.2), ku = vient(t, I.homme - 0.3, 1.2);
@@ -692,12 +694,12 @@
         lueur(c, 1640, 520, 220, CREME_RGB, 0.22 * ku);
         C.croix(c, 1640, 770, 380, sortie(ent(t, I.christ, I.christ + 1.8)), { couleur: ku > 0.5 ? CR : COUL.blanc, lueur: 14 + 14 * ku });
         trace(c, [[1500, 770], [1780, 770]], kc, { epaisseur: 1.2, alpha: 0.4, lueur: 0 });
-        etiquette(c, 'LE CHRIST', 1640, 812, { taille: 17, espace: 3, alpha: kc });
-        texte(c, 'LE FILS S’EST FAIT HOMME', 1640, 842, { police: 'mono', taille: 14, espace: 3, couleur: AT, alpha: ku });
+        etiquette(c, 'LE CHRIST', 1640, 812, { taille: 20, espace: 3, alpha: kc });
+        texte(c, 'LE FILS S’EST FAIT HOMME', 1640, 842, { police: 'mono', taille: 19, espace: 3, couleur: AT, alpha: ku });
       }
       /* Dieu demeure le même */
       const km = vient(t, I.meme, 0.8);
-      if (km > 0) { etiquette(c, 'DIEU DEMEURE LE MÊME', sx - 70, sy + 8, { taille: 16, espace: 3, alpha: km, align: 'right' }); if (0) etiquette(c, '', sx, sy + 92, { taille: 16, espace: 3, alpha: km }); lueur(c, sx, sy, 120, CREME_RGB, 0.2 * fenetre(t, I.meme, I.meme + 1.5, 0.4, 1.2)); }
+      if (km > 0) { etiquette(c, 'DIEU DEMEURE LE MÊME', sx - 70, sy + 8, { taille: 20, espace: 3, alpha: km, align: 'right' }); if (0) etiquette(c, '', sx, sy + 92, { taille: 20, espace: 3, alpha: km }); lueur(c, sx, sy, 120, CREME_RGB, 0.2 * fenetre(t, I.meme, I.meme + 1.5, 0.4, 1.2)); }
     } });
   })();
 
@@ -725,7 +727,7 @@
     const stations = C.cheminPoints(CH);
     const SRC = [[1105.0, 960, 250, 36, 0], [I.etre + 0.9, 960, 250, 36, 1, 1.0], [I.perf + 0.2, 960, 250, 36, 1], [I.perf + 1.2, 960, 330, 36, 0, 1.0],
       [I.dela, 960, 175, 32, 0], [I.dela + 1.2, 960, 175, 32, 1, 1.2], [I.appel + 1.6, 960, 128, 30, 1, 2.0]];
-    pisteSource('m4-source7', 1105.0, 1156.0, SRC);
+    pisteSource('m4-source7', 1105.0, 1155.3, SRC);
     const src = t => placeSource(SRC, t);
 
     /* l'ouverture : une ligne de lumière s'étend sur le noir, puis s'ouvre au Credo */
@@ -770,12 +772,12 @@
         trace(c, [[650, 300], [1270, 300]], k * vient(t, I.createur), { epaisseur: 1.4, alpha: 0.6, lueur: 0 });
         const kr = k * vient(t, I.createur + 0.4);
         C.chene(c, 800, 500, 160, kr, { couleur: AT }); C.homme(c, 960, 500, 120, kr, { couleur: AT }); C.etoile(c, 1120, 380, 9, t, { alpha: kr * 0.6 });
-        etiquette(c, 'RIEN NE LUI EST ÉGAL', 960, 540, { taille: 15, espace: 3, couleur: AT, alpha: k * vient(t, I.egal) });
+        etiquette(c, 'RIEN NE LUI EST ÉGAL', 960, 540, { taille: 20, espace: 3, couleur: AT, alpha: k * vient(t, I.egal) });
       }
       /* 2 · le Nom, « Je suis », donné à Jésus */
       k = al(1);
       if (k > 0) {
-        C.tetragramme(c, 960, 255, 120, sortie(ent(t, I.nom + 0.3, I.nom + 1.6)), { alpha: k });
+        C.tetragramme(c, 960, 255, 120, sortie(ent(t, I.nom + 0.3, I.nom + 1.6)), { alpha: k * s.a });
         texte(c, '« Je suis »', 960, 330, { police: 'literata', italique: true, taille: 40, alpha: k * vient(t, I.jesuis) });
         const kj = k * vient(t, I.jesus, 0.8);
         trace(c, [[960, 368], [960, 418]], kj, { epaisseur: 1.6, couleur: CR, alpha: 1, lueur: 6 });
@@ -787,7 +789,7 @@
         const [sx, sy] = src(t), pr = sortie(ent(t, I.exister, I.exister + 1.2));
         C.chene(c, 760, 520, 190, k); C.homme(c, 1000, 520, 140, k); C.etoile(c, 1200, 340, 10, t, { alpha: k });
         [[760, 410], [1000, 450], [1200, 340]].forEach(([x, y]) => rayon(c, sx, sy + 8, x, y, pr * k, { alpha: 0.85 * k, creme: true, impulsions: 1, t }));
-        etiquette(c, 'L’ÊTRE MÊME', 960, 170, { taille: 17, alpha: k * vient(t, I.etre + 0.6) });
+        etiquette(c, 'L’ÊTRE MÊME', 960, 170, { taille: 20, alpha: k * vient(t, I.etre + 0.6) });
       }
       /* 4 · ses perfections, chacune à son mot */
       k = al(3);
@@ -806,10 +808,10 @@
 
     /* « Dire un seul Dieu » ; puis l'appel d'Israël : le Shema referme le film */
     const cit = { texte: 'Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force.', ref: 'Deutéronome 6:5', debut: 'Tu aimeras le Seigneur', apres: a, y: 610, taille: 44, largeur: 1500 };
-    F.scene({ id: 'm4-shema', t0: I.appel + 0.2, t1: 1156.0, fondu: 0.8, fonduFin: 1.0, dessine(c, s) {
+    F.scene({ id: 'm4-shema', t0: I.appel + 0.2, t1: 1155.3, fondu: 0.8, fonduFin: 0.7, dessine(c, s) {
       const t = s.t;
-      C.shema(c, 960, 360, 120, sortie(ent(t, I.appel + 0.3, I.appel + 1.9)), { sens: ent(t, I.appel + 1.6, I.appel + 3.0) });
-      citer(c, t, cit, I.cit - 0.3, 1156.0);
+      C.shema(c, 960, 360, 120, sortie(ent(t, I.appel + 0.3, I.appel + 1.9)), { sens: ent(t, I.appel + 1.6, I.appel + 3.0), alpha: s.a });
+      citer(c, t, cit, I.cit - 0.3, 1155.3);
     } });
     /* la source, pendant « celui qui est, et qui nous aime le premier » */
     F.scene({ id: 'm4-premier', t0: I.dire, t1: I.appel + 0.4, fondu: 0.6, dessine(c, s) {
