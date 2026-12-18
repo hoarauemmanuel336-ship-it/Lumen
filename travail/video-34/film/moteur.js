@@ -187,7 +187,7 @@
       }
     });
     c.restore();
-    if (o.ref) texte(c, o.ref, x, y0 + L.length * inter + inter * 0.35, { police: 'mono', taille: Math.round(taille * 0.5), couleur: COUL.creme, espace: 3, alpha: a });
+    if (o.ref) texte(c, o.ref, x, y0 + L.length * inter + inter * 0.35, { police: 'mono', taille: Math.max(24, Math.round(taille * 0.5)), couleur: COUL.creme, espace: 3, alpha: a });
   }
 
   /* ── titres de partie ── */

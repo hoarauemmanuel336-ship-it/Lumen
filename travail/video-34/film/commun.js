@@ -93,9 +93,9 @@
   C.buisson = function (c, x, y, h, t, o = {}) {
     const prog = o.prog == null ? 1 : o.prog, feu = o.feu == null ? 0 : o.feu;
     const P = pts => pts.map(([a, b]) => [x + a * h, y + b * h]);
-    /* le sol */
-    trace(c, [[x - h * 0.9, y], [x + h * 0.9, y]], prog, { epaisseur: 1.5, alpha: 0.5, lueur: 0 });
-    for (const p of PIERRES) trace(c, P(p), prog, { epaisseur: 1.4, alpha: 0.55, lueur: 0 });
+    /* le sol ; o.sol === false l'ôte quand le buisson est posé dans un paysage qui a le sien */
+    if (o.sol !== false) trace(c, [[x - h * 0.9, y], [x + h * 0.9, y]], prog, { epaisseur: 1.5, alpha: 0.5, lueur: 0 });
+    if (o.sol !== false) for (const p of PIERRES) trace(c, P(p), prog, { epaisseur: 1.4, alpha: 0.55, lueur: 0 });
     /* la lumière du feu, posée derrière */
     if (feu > 0) { lueur(c, x, y - h * 0.45, h * 1.3, CREME_RGB, 0.22 * feu); lueur(c, x, y - h * 0.4, h * 0.6, '255,236,200', 0.25 * feu); }
     /* les branches, entières, toujours */
@@ -124,7 +124,8 @@
   };
 
   /* ── LE NOM ── יהוה, écrit de droite à gauche, lettre par lettre ;
-     o.translit ajoute « Y H W H » dessous */
+     o.translit (0→1) fait naître « Y H W H » dessous, lettre par lettre ;
+     o.translitAlpha les éteint ensemble */
   C.tetragramme = function (c, x, y, taille, prog = 1, o = {}) {
     const lettres = ['י', 'ה', 'ו', 'ה'];
     c.save(); c.font = '500 ' + taille + 'px "Frank Ruhl Libre", serif'; c.textBaseline = 'alphabetic';
@@ -139,7 +140,7 @@
     c.restore();
     if (o.translit) {
       const L = ['Y', 'H', 'W', 'H'], pas = Lt / 4;
-      L.forEach((l, i) => texte(c, l, x + Lt / 2 - pas * (i + 0.5), y + taille * 0.62, { police: 'mono', taille: taille * 0.2, couleur: COUL.creme, alpha: (o.alpha == null ? 1 : o.alpha) * lisse(clamp(o.translit * 4 - i)), espace: 2 }));
+      L.forEach((l, i) => texte(c, l, x + Lt / 2 - pas * (i + 0.5), y + taille * 0.62, { police: 'mono', taille: taille * 0.2, couleur: COUL.creme, alpha: (o.alpha == null ? 1 : o.alpha) * (o.translitAlpha == null ? 1 : o.translitAlpha) * lisse(clamp(o.translit * 4 - i)), espace: 2 }));
     }
     return Lt;
   };
@@ -151,7 +152,7 @@
     /* o.suite (0→1) : la phrase continue à la ligne, « le Père tout-puissant » */
     const sl = o.suite ? taille * 1.02 : 0;
     if (o.suite) texte(c, 'le Père tout-puissant', x, y + sl, { police: 'cormorant', poids: 600, taille, prog: clamp(o.suite), lueur: 10, alpha: o.alpha, couleur: o.couleurSuite });
-    if (o.etiquette !== false) texte(c, o.etiquette || 'LE CREDO · PREMIÈRE PHRASE', x, y + sl + taille * 0.62, { police: 'mono', taille: Math.round(taille * 0.2), couleur: COUL.creme, espace: 4, alpha: (o.alpha == null ? 1 : o.alpha) * lisse(clamp(prog * 2 - 1)) });
+    if (o.etiquette !== false) texte(c, o.etiquette || 'LE CREDO · PREMIÈRE PHRASE', x, y + sl + taille * 0.62, { police: 'mono', taille: Math.max(24, Math.round(taille * 0.2)), couleur: COUL.creme, espace: 4, alpha: (o.alpha == null ? 1 : o.alpha) * lisse(clamp(prog * 2 - 1)) });
   };
 
   /* ── LE SHEMA ── שמע ישראל, écrit de droite à gauche comme l'hébreu se
@@ -176,7 +177,7 @@
     const cx1 = droite - w1 / 2, sens = o.sens == null ? 0 : clamp(o.sens);
     if (sens > 0) {
       texte(c, 'Shema', cx1, y + taille * 0.62, { police: 'inter', italique: true, taille: Math.round(taille * 0.26), alpha: a0 * lisse(clamp(sens * 2)) });
-      texte(c, 'ÉCOUTE', cx1, y + taille * 0.98, { police: 'mono', taille: Math.round(taille * 0.17), couleur: COUL.creme, espace: 3, alpha: a0 * lisse(clamp(sens * 2 - 1)) });
+      texte(c, 'ÉCOUTE', cx1, y + taille * 0.98, { police: 'mono', taille: Math.max(24, Math.round(taille * 0.17)), couleur: COUL.creme, espace: 3, alpha: a0 * lisse(clamp(sens * 2 - 1)) });
     }
     return { L, gauche, droite, shema: [cx1, y], israel: [gauche + w2 / 2, y] };
   };
@@ -211,10 +212,10 @@
       const allume = Math.max(o.actif === i ? 1 : 0, o.allume ? clamp(o.allume[i] || 0) : 0);
       const coul = allume > 0.5 ? COUL.creme : COUL.blanc;
       c.save(); c.globalAlpha = a0 * lisse(atteint);
-      c.beginPath(); c.arc(x, y, 15, 0, Math.PI * 2); c.fillStyle = '#000'; c.fill();
+      c.beginPath(); c.arc(x, y, 17, 0, Math.PI * 2); c.fillStyle = '#000'; c.fill();
       c.lineWidth = 2; c.strokeStyle = coul; c.shadowColor = coul; c.shadowBlur = 8 + allume * 14; c.stroke();
       c.restore();
-      texte(c, String(i + 1), x, y + 6, { police: 'mono', taille: 17, couleur: coul, alpha: a0 * lisse(atteint) });
+      texte(c, String(i + 1), x, y + 7, { police: 'mono', taille: 20, couleur: coul, alpha: a0 * lisse(atteint) });
       if (nom > 0) {
         const lignes = i === 5 ? ['Au-delà de tout,', 'au plus intime de tout'] : [C.ETAPES[i]];
         const haut = i % 2 === 0; /* les noms alternent au-dessus et au-dessous, pour ne jamais se toucher */
@@ -364,7 +365,7 @@
     F.scene({ id: 'titre-' + i, t0: p.t - 0.25, t1: p.t + 2.4, fonduEntree: 0.35, fonduFin: 0.7, dessine(c, s) {
       c.fillStyle = '#000'; c.fillRect(0, 0, F.W, F.H);
       texte(c, p.nom, F.W / 2, F.ZONE / 2 + 10, { police: 'cormorant', poids: 600, taille: 92, lueur: 12, prog: sortie(s.u / 1.1) });
-      texte(c, 'PARTIE ' + i + ' SUR ' + n, F.W / 2, F.ZONE / 2 + 66, { police: 'mono', taille: 18, espace: 5, couleur: COUL.creme, alpha: lisse((s.u - 0.5) / 0.6) });
+      texte(c, 'PARTIE ' + i + ' SUR ' + n, F.W / 2, F.ZONE / 2 + 66, { police: 'mono', taille: 24, espace: 5, couleur: COUL.creme, alpha: lisse((s.u - 0.5) / 0.6) });
     } });
   };
 
@@ -372,8 +373,8 @@
   C.fin = function (t0, credits) {
     F.scene({ id: 'fin', t0, t1: F.FIN, fonduEntree: 1.2, fonduFin: 0.01, dessine(c, s) {
       texte(c, 'Le Dieu unique', F.W / 2, F.ZONE / 2 - 20, { police: 'cormorant', poids: 600, taille: 110, lueur: 14, prog: sortie(s.u / 1.6) });
-      texte(c, 'LUMEN VERITATIS · LA FOI CATHOLIQUE · THÈME 34', F.W / 2, F.ZONE / 2 + 44, { police: 'mono', taille: 18, espace: 5, couleur: COUL.creme, alpha: lisse((s.u - 1) / 0.8) });
-      credits.forEach((l, k) => texte(c, l, F.W / 2, F.ZONE - 60 + k * 30, { police: 'mono', taille: 15, espace: 1.5, couleur: 'rgba(255,255,255,0.6)', alpha: lisse((s.u - 2.4 - k * 0.3) / 0.8) }));
+      texte(c, 'LUMEN VERITATIS · LA FOI CATHOLIQUE · THÈME 34', F.W / 2, F.ZONE / 2 + 44, { police: 'mono', taille: 24, espace: 5, couleur: COUL.creme, alpha: lisse((s.u - 1) / 0.8) });
+      credits.forEach((l, k) => texte(c, l, F.W / 2, F.ZONE - 60 + k * 30, { police: 'mono', taille: 20, espace: 1.5, couleur: 'rgba(255,255,255,0.6)', alpha: lisse((s.u - 2.4 - k * 0.3) / 0.8) }));
     } });
   };
 

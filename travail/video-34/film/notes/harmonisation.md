@@ -82,3 +82,11 @@ Deux figures sont composées par une main et reprises par une autre. La main qui
 - Le Credo paraissait parfois dans une police de remplacement : le canevas ne demandait ses polices qu'en dessinant. Le lecteur charge maintenant toutes les polices avant la première image (FILM.polices), et capture.py les attend. Rien à changer dans vos parties.
 - La main 1 expose window.M1 en tête de son fichier : M1.ISRAEL, M1.REGIONS, M1.CAM_NATIONS (le cadrage que reprend la main 4 en E), M1.EXODE, M1.EXIL. Voir notes/main-1.md.
 - Avant de rendre, chaque main retire de son fichier toute scène d'essai (la main 1 en a trouvé à 1-3 s dans les fichiers en cours).
+
+## Après le retour de la main 2
+
+- **Taille des petits textes** : toute étiquette, référence ou mot en mono fait au moins 24 px (le téléphone tenu droit réduit l'image au cinquième). Le commun et FILM.citation sont réglés ainsi (référence d'une citation : au moins 24 px). Chaque main vérifie ses propres étiquettes.
+- C.buisson prend `o.sol: false` (sans son trait de sol, dans un paysage qui a le sien).
+- C.tetragramme prend `o.translitAlpha` : Y H W H s'éteignent ensemble.
+- window.MOISE (main 2) : `MOISE.berger(c, x, y, h, prog, o)` et `MOISE.fente(c, x, y, h, prog, o)` ; voir notes/main-2.md. Je le reporterai dans commun.js à la fin.
+- Mesures pour les autres mains (notes/main-2.md) : case FORMULE en Literata italique 44 px ; Nom final C.tetragramme(c, 960, 270, 170) ; « Jésus est Seigneur » en Cormorant 600, 84 px, crème, (960, 560).
