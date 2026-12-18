@@ -25,7 +25,13 @@
       const m = M[i].m, n = cur.length, suivant = M[i + 1];
       const finPhrase = /[.!?]["»”]?$|[.!?]\s*»?\.?$/.test(m) || /^»\.?$/.test(m) && /[.!?]/.test(M[i - 1] ? M[i - 1].m : '');
       const pause = suivant && suivant.t - M[i].f > 0.35;
-      if ((finPhrase && n >= 3) || (n >= 16 && /[,;:]$/.test(m)) || n >= 22 || (pause && n >= 6)) pousse();
+      /* on ne coupe pas après un trait d'union ni après un petit mot qui appelle la suite */
+      const coupable = !/-$/.test(m) && !/^(le|la|les|l’|de|du|des|d’|un|une|et|à|au|aux|en|que|qui|ne|ce|se|son|sa|ses|sur|par|pour|dans)$/i.test(m);
+      if (coupable && ((finPhrase && n >= 3) || (n >= 16 && /[,;:]$/.test(m)) || n >= 22 || (pause && n >= 6))) {
+        /* un guillemet ou une ponctuation qui ferme reste avec la phrase qu'il ferme */
+        while (M[i + 1] && !/[\p{L}\p{N}]/u.test(M[i + 1].m)) cur.push(++i);
+        pousse();
+      }
     }
     pousse();
     /* un sous-titre reste au moins le temps d'être lu */

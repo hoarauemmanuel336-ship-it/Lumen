@@ -214,14 +214,14 @@
       const allume = Math.max(o.actif === i ? 1 : 0, o.allume ? clamp(o.allume[i] || 0) : 0);
       const coul = allume > 0.5 ? COUL.creme : COUL.blanc;
       c.save(); c.globalAlpha *= a0 * lisse(atteint);
-      c.beginPath(); c.arc(x, y, 17, 0, Math.PI * 2); c.fillStyle = '#000'; c.fill();
+      c.beginPath(); c.arc(x, y, 22, 0, Math.PI * 2); c.fillStyle = '#000'; c.fill();
       c.lineWidth = 2; c.strokeStyle = coul; c.shadowColor = coul; c.shadowBlur = 8 + allume * 14; c.stroke();
       c.restore();
-      texte(c, String(i + 1), x, y + 7, { police: 'mono', taille: 20, couleur: coul, alpha: a0 * lisse(atteint) });
+      texte(c, String(i + 1), x, y + 10, { police: 'mono', taille: 28, couleur: coul, alpha: a0 * lisse(atteint) });
       if (nom > 0) {
         const lignes = i === 5 ? ['Au-delà de tout,', 'au plus intime de tout'] : [C.ETAPES[i]];
         const haut = i % 2 === 0; /* les noms alternent au-dessus et au-dessous, pour ne jamais se toucher */
-        lignes.forEach((l, k) => texte(c, l, x, haut ? y - 40 - (lignes.length - 1 - k) * 30 : y + 52 + k * 30, { police: 'inter', poids: 500, taille: 25, couleur: coul, alpha: a0 * lisse(nom) * (0.75 + 0.25 * allume), lueur: allume * 10 }));
+        lignes.forEach((l, k) => texte(c, l, x, haut ? y - 48 - (lignes.length - 1 - k) * 42 : y + 70 + k * 42, { police: 'inter', poids: 500, taille: 36, couleur: coul, alpha: a0 * lisse(nom) * (0.75 + 0.25 * allume), lueur: allume * 10 }));
       }
     });
     return st;
@@ -231,14 +231,17 @@
      tiers supérieur ; pied en (x, y), hauteur h */
   C.croix = function (c, x, y, h, prog = 1, o = {}) {
     const l = h * 0.075, bras = h * 0.33, ht = y - h * 0.72;
-    const montant = [[x - l / 2, y], [x - l / 2, ht + l / 2], [x - l / 2, ht - l / 2], [x - l / 2, y - h], [x + l / 2, y - h], [x + l / 2, ht - l / 2], [x + l / 2, ht + l / 2], [x + l / 2, y], [x - l / 2, y]];
-    const traverse = [[x - l / 2, ht - l / 2], [x - bras, ht - l / 2], [x - bras, ht + l / 2], [x - l / 2, ht + l / 2], [x + l / 2, ht + l / 2], [x + bras, ht + l / 2], [x + bras, ht - l / 2], [x + l / 2, ht - l / 2]];
+    /* un seul contour, celui des deux poutres assemblées : la traverse passe devant le montant */
+    const contour = [[x - l / 2, y], [x - l / 2, ht + l / 2], [x - bras, ht + l / 2], [x - bras, ht - l / 2], [x - l / 2, ht - l / 2], [x - l / 2, y - h],
+      [x + l / 2, y - h], [x + l / 2, ht - l / 2], [x + bras, ht - l / 2], [x + bras, ht + l / 2], [x + l / 2, ht + l / 2], [x + l / 2, y], [x - l / 2, y]];
     const op = { epaisseur: o.epaisseur || 2.4, couleur: o.couleur || COUL.blanc, lueur: o.lueur == null ? 14 : o.lueur, alpha: o.alpha };
-    trace(c, montant, clamp(prog * 1.6), op);
-    trace(c, traverse, clamp(prog * 1.6 - 0.6), op);
-    /* le fil du bois */
-    const rnd = graine(11);
-    for (let i = 0; i < 5; i++) { const xx = x - l / 2 + l * (0.2 + i * 0.15); trace(c, [[xx, y - h * (0.05 + rnd() * 0.1)], [xx + (rnd() - 0.5) * 2, y - h * (0.35 + rnd() * 0.2)]], clamp(prog * 2 - 1), { epaisseur: 0.8, alpha: 0.35 * (o.alpha == null ? 1 : o.alpha), lueur: 0, couleur: op.couleur }); }
+    /* le bois est plein : il cache ce qui passe derrière lui */
+    const plein = lisse(clamp(prog * 2 - 1));
+    if (plein > 0) {
+      c.save(); c.globalAlpha *= (o.alpha == null ? 1 : o.alpha) * plein; c.fillStyle = o.remplir || '#000';
+      c.beginPath(); contour.forEach(([a, b], k) => k ? c.lineTo(a, b) : c.moveTo(a, b)); c.closePath(); c.fill(); c.restore();
+    }
+    trace(c, contour, clamp(prog * 1.15), op);
   };
 
   /* ── LES TROIS CRÉATURES ── */
@@ -251,7 +254,8 @@
     /* le houppier : une ellipse festonnée, chaque feston un arc de cercle
        bombé vers l'extérieur, de tailles inégales comme les masses de
        feuillage d'un chêne */
-    const cx = 0, cy = -0.68, rx = 0.47, ry = 0.34, n = 13, lob = [];
+    /* un chêne isolé : houppier large et bas, plus large que haut */
+    const cx = 0, cy = -0.64, rx = 0.56, ry = 0.28, n = 15, lob = [];
     for (let i = 0; i <= n; i++) { const a = Math.PI * (0.93 + i / n * 1.14); const j = i === 0 || i === n ? 1 : 1 + (rnd() - 0.5) * 0.06; lob.push([cx + Math.cos(a) * rx * j, cy + Math.sin(a) * ry * j]); }
     const contour = [];
     for (let i = 0; i < lob.length - 1; i++) {
@@ -268,13 +272,18 @@
     const op = { couleur: o.couleur || COUL.blanc, alpha: o.alpha, lueur: o.lueur == null ? 8 : o.lueur };
     if (o.pointille) { op.pointille = [5, 7]; op.lueur = 0; op.alpha = (o.alpha == null ? 1 : o.alpha) * 0.45; }
     /* le tronc, large au pied, avec ses racines qui s'étalent */
-    const tronc = bezier([[-0.07, 0], [-0.05, -0.12], [-0.035, -0.25], [-0.03, -0.4]], 10);
-    const tronc2 = bezier([[0.07, 0], [0.05, -0.12], [0.035, -0.25], [0.03, -0.4]], 10);
-    trace(c, P([[-0.16, 0.005], [-0.07, 0]]), clamp(prog * 3), { ...op, epaisseur: 2 });
-    trace(c, P([[0.16, 0.005], [0.07, 0]]), clamp(prog * 3), { ...op, epaisseur: 2 });
+    /* un tronc de vieil arbre, épais, évasé au pied */
+    const tronc = bezier([[-0.1, 0], [-0.065, -0.1], [-0.055, -0.25], [-0.05, -0.4]], 10);
+    const tronc2 = bezier([[0.1, 0], [0.065, -0.1], [0.055, -0.25], [0.05, -0.4]], 10);
+    trace(c, P([[-0.2, 0.005], [-0.1, 0]]), clamp(prog * 3), { ...op, epaisseur: 2 });
+    trace(c, P([[0.2, 0.005], [0.1, 0]]), clamp(prog * 3), { ...op, epaisseur: 2 });
     trace(c, P(tronc), clamp(prog * 3), { ...op, epaisseur: 2.4 });
     trace(c, P(tronc2), clamp(prog * 3), { ...op, epaisseur: 2.4 });
+    /* les branches restent dans le houppier : elles ne sortent jamais du feuillage */
+    c.save(); c.beginPath();
+    P(CHENE.contour.concat(CHENE.bas)).forEach(([a, b], k) => k ? c.lineTo(a, b) : c.moveTo(a, b)); c.closePath(); c.clip();
     for (const b of CHENE.br) trace(c, P(b.pts), clamp(prog * 3 - b.p * 0.45), { ...op, epaisseur: Math.max(1, b.ep * h / 520) });
+    c.restore();
     trace(c, P(CHENE.contour), clamp(prog * 2.2 - 1.1), { ...op, epaisseur: 2.2 });
     trace(c, P(CHENE.bas), clamp(prog * 2.2 - 1.1), { ...op, epaisseur: 1.6, alpha: (o.alpha == null ? 1 : o.alpha) * 0.7 });
   };
@@ -304,6 +313,15 @@
     const P = pts => pts.map(([a, b]) => [x + a * h, y + b * h]);
     const op = { couleur: o.couleur || COUL.blanc, alpha: o.alpha, lueur: o.lueur == null ? 8 : o.lueur, epaisseur: o.epaisseur || 2.2 };
     if (o.pointille) { op.pointille = [5, 7]; op.lueur = 0; op.alpha = (o.alpha == null ? 1 : o.alpha) * 0.45; }
+    /* le corps est plein : il cache ce qui passe derrière lui (sol, herbe, traits du décor) */
+    const plein = o.pointille ? 0 : lisse(clamp(prog * 2 - 1));
+    if (plein > 0) {
+      const corps = P(HOMME.g.concat(HOMME.ourlet, HOMME.d.slice().reverse())), tt = P(HOMME.tete);
+      c.save(); c.globalAlpha *= (o.alpha == null ? 1 : o.alpha) * plein; c.fillStyle = o.remplir || '#000';
+      c.beginPath(); corps.forEach(([a, b], k) => k ? c.lineTo(a, b) : c.moveTo(a, b)); c.closePath(); c.fill();
+      c.beginPath(); tt.forEach(([a, b], k) => k ? c.lineTo(a, b) : c.moveTo(a, b)); c.closePath(); c.fill();
+      c.restore();
+    }
     trace(c, P(HOMME.tete), clamp(prog * 3), op);
     trace(c, P(HOMME.cou), clamp(prog * 3 - 0.5), op); trace(c, P(HOMME.cou2), clamp(prog * 3 - 0.5), op);
     trace(c, P(HOMME.g), clamp(prog * 2 - 0.5), op); trace(c, P(HOMME.d), clamp(prog * 2 - 0.5), op);
@@ -342,6 +360,8 @@
   C.carte = function (c, t, o = {}) {
     const K = C.CARTE; if (!K) return;
     const cam = o.cam || [960, 440, 1];
+    /* la carte reste dans la zone des animations : la bande des sous-titres lui est interdite */
+    c.save(); c.beginPath(); c.rect(0, 0, F.W, F.ZONE); c.clip();
     c.save(); F.camera(c, cam[0], cam[1], cam[2]);
     const z = cam[2], prog = o.prog == null ? 1 : o.prog, al = o.alpha == null ? 1 : o.alpha;
     for (const l of K.cote) trace(c, l, prog, { epaisseur: 1.6 / z, alpha: 0.85 * al, lueur: 6 / z });
@@ -355,11 +375,23 @@
       c.save(); c.globalAlpha *= a; c.fillStyle = coul; c.shadowColor = coul; c.shadowBlur = 10 / z;
       c.beginPath(); c.arc(p.x, p.y, 5.5 / z, 0, Math.PI * 2); c.fill(); c.restore();
       const dx = v.dx == null ? 12 : v.dx, dy = v.dy == null ? 7 : v.dy;
-      texte(c, v.nom || C.NOMS[k], p.x + dx / z, p.y + dy / z, { police: 'inter', poids: 500, taille: 24 / z, couleur: coul, alpha: a, align: v.align || 'left' });
+      const oN = { police: 'inter', poids: 500, taille: 24 / z, couleur: coul, alpha: a, align: v.align || 'left' };
+      halo(c, v.nom || C.NOMS[k], p.x + dx / z, p.y + dy / z, oN, z);
+      texte(c, v.nom || C.NOMS[k], p.x + dx / z, p.y + dy / z, oN);
     }
-    if (o.regions) for (const r of o.regions) texte(c, r.nom, r.x, r.y, { police: 'mono', taille: (r.taille || 20) / z, espace: 6 / z, couleur: r.accent ? COUL.creme : 'rgba(255,255,255,0.55)', alpha: (r.alpha == null ? 1 : r.alpha) * al });
+    if (o.regions) for (const r of o.regions) { const oR = { police: 'mono', taille: Math.max(24, r.taille || 24) / z, espace: 6 / z, couleur: r.accent ? COUL.creme : 'rgba(255,255,255,0.55)', alpha: (r.alpha == null ? 1 : r.alpha) * al }; halo(c, r.nom, r.x, r.y, oR, z); texte(c, r.nom, r.x, r.y, oR); }
+    c.restore();
+    /* le bas de la carte s'éteint doucement avant la bande des sous-titres */
+    c.globalCompositeOperation = 'destination-out';
+    const g = c.createLinearGradient(0, F.ZONE - 80, 0, F.ZONE); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,1)');
+    c.fillStyle = g; c.fillRect(0, F.ZONE - 80, F.W, 80);
     c.restore();
   };
+  /* un halo noir sous un nom posé sur la carte : les tracés qui passent dessous ne traversent plus ses lettres */
+  function halo(c, s, x, y, o, z) {
+    for (let k = 0; k < 3; k++) texte(c, s, x, y, { ...o, couleur: '#000', couleurLueur: '#000', lueur: 10 / z, alpha: o.alpha });
+  }
+  C.halo = halo;
 
   /* ── L'OUVERTURE DE CHAQUE PARTIE ── le titre se pose seul, sur le noir,
      avec sa petite étiquette ; puis la partie commence. */
@@ -376,7 +408,7 @@
     F.scene({ id: 'fin', t0, t1: F.FIN, fonduEntree: 1.2, fonduFin: 0.01, dessine(c, s) {
       texte(c, 'Le Dieu unique', F.W / 2, F.ZONE / 2 - 20, { police: 'cormorant', poids: 600, taille: 110, lueur: 14, prog: sortie(s.u / 1.6) });
       texte(c, 'LUMEN VERITATIS · LA FOI CATHOLIQUE · THÈME 34', F.W / 2, F.ZONE / 2 + 44, { police: 'mono', taille: 24, espace: 5, couleur: COUL.creme, alpha: lisse((s.u - 1) / 0.8) });
-      credits.forEach((l, k) => texte(c, l, F.W / 2, F.ZONE - 60 + k * 30, { police: 'mono', taille: 20, espace: 1.5, couleur: 'rgba(255,255,255,0.6)', alpha: lisse((s.u - 2.4 - k * 0.3) / 0.8) }));
+      credits.forEach((l, k) => texte(c, l, F.W / 2, F.ZONE - 74 + k * 36, { police: 'mono', taille: 24, espace: 1.5, couleur: 'rgba(255,255,255,0.6)', alpha: lisse((s.u - 2.4 - k * 0.3) / 0.8) }));
     } });
   };
 
