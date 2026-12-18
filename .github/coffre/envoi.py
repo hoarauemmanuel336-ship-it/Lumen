@@ -15,7 +15,10 @@ netlify/edge-functions/fichiers.js).
 · Les vidéos des vues d'ensemble d'Étude (espèce « video ») vont dans
   videos/, de la même façon : le fichier est nommé au catalogue, à sa
   paire (« video »). Une vidéo porte souvent le nom du diagramme de sa
-  paire : chacun a alors son sous-dossier dans envoi/.
+  paire : chacun a alors son sous-dossier dans envoi/. Sa voix
+  (« 34-le-dieu-unique.mp3 », même nom que la page) l'accompagne, de la
+  même espèce : elle se range à côté d'elle telle quelle, sans
+  compression, pour que le serveur la serve par morceaux.
 · La méditation du jour écrite par la tâche programmée de Claude (espèce
   « meditation ») va dans meditations/, telle quelle : un fichier
   AAAA-MM-JJ.json, pour aujourd'hui ou demain à La Réunion, avec son titre,
@@ -120,6 +123,17 @@ def video_verifiee(nom, catalogue):
     noms = [p.get('video') for b in catalogue.get('blocs', []) for t in b.get('themes', []) for p in t.get('paires', [])]
     if nom not in noms:
         sys.exit(f'« {nom} » n’est pas nommée au catalogue des vues d’ensemble (parcours/diagrammes.json).')
+
+
+def voix_verifiee(f, nom, catalogue):
+    """la voix d'une vidéo n'entre que si sa page (même nom, .html) est nommée
+    au catalogue, et que le fichier est bien un MP3"""
+    if not re.fullmatch(NOM[:-len(r'\.html')] + r'\.mp3', nom):
+        sys.exit(f'« {nom} » : nom de fichier de voix refusé (lettres, chiffres, points, tirets).')
+    video_verifiee(nom[:-4] + '.html', catalogue)
+    tete = open(f, 'rb').read(3)
+    if tete != b'ID3' and not (tete[0] == 0xFF and tete[1] & 0xE0 == 0xE0):
+        sys.exit(f'« {nom} » n’est pas un fichier MP3.')
 
 
 def texte_corrige(f, nom):
@@ -251,7 +265,10 @@ def main():
             places.append((f, f'diagrammes/{nom}'))
         elif espece == 'video':
             vues = vues or json.load(open('parcours/diagrammes.json', encoding='utf-8'))
-            video_verifiee(nom, vues)
+            if nom.endswith('.mp3'):
+                voix_verifiee(f, nom, vues)
+            else:
+                video_verifiee(nom, vues)
             places.append((f, f'videos/{nom}'))
         elif espece == 'saint':
             places += saint_verifie(f, nom)
@@ -300,6 +317,10 @@ def main():
             json.dump(reglages, open(r, 'w', encoding='utf-8'), ensure_ascii=False)
             places.append((r, 'meditations/reglages.json'))
     for f, cle in places:
+        if cle.startswith('videos/') and cle.endswith('.mp3'):
+            envoie(f, cle, 'audio/mpeg')
+            print(f'{os.path.basename(f)} → {cle}')
+            continue
         if cle.startswith('saints/'):
             envoie(f, cle, 'application/json' if cle.endswith('.json') else 'image/png' if cle.endswith('.png') else 'image/jpeg')
             print(f'{os.path.basename(f)} → {cle}')

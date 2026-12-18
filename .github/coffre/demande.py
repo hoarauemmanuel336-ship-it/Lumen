@@ -11,7 +11,8 @@ recu/fiches.json qui dit lesquels ont été trouvés.
   un fichier inscrit au catalogue parcours/diagrammes.json, pour corriger
   un diagramme en même temps que son cours (documentation/diagrammes-videos.md).
 · Vidéos des vues d'ensemble (espèce « video ») : de même, « titres » nomme
-  une vidéo inscrite au catalogue, pour la corriger.
+  une vidéo inscrite au catalogue, pour la corriger ; sa voix, quand elle
+  est rangée à côté (même nom, .mp3), arrive avec elle.
 · Images d'un saint ou d'une fête (espèce « images-saint ») : « recherches »
   donne quelques recherches pour Wikimedia Commons ; le robot y prend les
   images candidates, en dépose une copie réduite dans recu/images/ et
@@ -72,6 +73,12 @@ for n in dict.fromkeys(voulus):
     if b[:2] == b'\x1f\x8b':  # un fichier rangé compressé redevient lisible
         open(p, 'wb').write(gzip.decompress(b))
     print(f'Reçu : recu/{n}')
+    if espece == 'video':
+        from coffre import existe
+        v = n[:-5] + '.mp3'
+        if existe(f'{dossier}/{v}'):
+            recoit(f'{dossier}/{v}', os.path.join('recu', v))
+            print(f'Reçu : recu/{v}')
 json.dump({'espece': espece, 'fichiers': list(dict.fromkeys(voulus)), 'introuvables': introuvables},
           open('recu/fiches.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 if introuvables:

@@ -15,7 +15,8 @@
    · /parcours/diagrammes/<nom> sert les diagrammes des vues d'ensemble
      d'Étude, rangés dans diagrammes/ du coffre, et /parcours/videos/<nom>
      leurs vidéos, rangées dans videos/ : chaque vidéo est une page qui
-     porte son film et sa voix.
+     porte son film, avec sa voix à côté (même nom, .mp3), servie par
+     morceaux (voir sertVoix).
    · Un cours ouvert directement à son adresse (un lecteur
      venu d'un moteur de recherche, ou le moteur lui-même) reçoit en plus
      son titre, sa description et un lien vers le site (voir habille).
@@ -189,6 +190,39 @@ async function sertCours(req, nom, suite, dossier = 'cours/') {
   return new Response(corps, { status: r.status, headers: h });
 }
 
+/* ── LA VOIX D'UNE VIDÉO ──
+   La voix d'une vidéo d'Étude vit à côté de sa page (« 34-le-dieu-unique.mp3 »
+   près de « 34-le-dieu-unique.html »), telle qu'ElevenLabs l'a rendue, sans
+   compression : rangée dans la page, elle la rendait si lourde que le
+   lecteur restait figé sur 0:00 tant que tout n'était pas arrivé. Elle se
+   sert par morceaux (Range, 206) : la lecture part aussitôt et l'on peut
+   avancer dans le film sans tout charger, sur l'iPhone aussi, qui ne lit
+   un son qu'ainsi. Ouverte à tous, comme la page. Le navigateur la
+   revalide (une voix refaite garde son nom). */
+async function sertVoix(req, nom) {
+  if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.mp3$/.test(nom)) return new Response('Introuvable.', { status: 404 });
+  const entetes = {};
+  for (const h of ['range', 'if-none-match', 'if-modified-since', 'if-range']) {
+    const v = req.headers.get(h);
+    if (v) entetes[h] = v;
+  }
+  let r;
+  try { r = await demande(req.method === 'HEAD' ? 'HEAD' : 'GET', 'videos/' + nom, { entetes }); }
+  catch (e) { return new Response('Le coffre ne répond pas.', { status: 503, headers: { 'cache-control': 'no-store' } }); }
+  if (r.status === 404 || r.status >= 500) return new Response('Introuvable.', { status: r.status === 404 ? 404 : 502, headers: { 'cache-control': 'no-store' } });
+  const h = new Headers();
+  for (const k of ['content-length', 'content-range', 'etag', 'last-modified']) {
+    const v = r.headers.get(k);
+    if (v) h.set(k, v);
+  }
+  h.set('content-type', 'audio/mpeg');
+  h.set('accept-ranges', 'bytes');
+  h.set('x-content-type-options', 'nosniff');
+  h.set('cache-control', 'public, no-cache');
+  h.set('x-robots-tag', 'noindex, nofollow');
+  return new Response(req.method === 'HEAD' ? null : r.body, { status: r.status, headers: h });
+}
+
 /* ── UN COURS AVEC SA SEULE LEÇON D'ARRIVÉE ──
    « 17-les-prophetes.m.html?lecon=m3 » : le morceau du cours, où seule la
    leçon d'arrivée reste entière (netlify/serveur/lecon.js). Étude le
@@ -281,9 +315,11 @@ export default async (req, context) => {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/diagrammes/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'diagrammes/');
   }
-  /* les vidéos des vues d'ensemble d'Étude (videos/ du coffre) */
+  /* les vidéos des vues d'ensemble d'Étude (videos/ du coffre) : la page
+     du film, et sa voix à côté */
   if (url.pathname.startsWith('/parcours/videos/')) {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/videos/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
+    if (/\.mp3$/.test(cle)) return sertVoix(req, cle);
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'videos/');
   }
   try { cle = decodeURIComponent(url.pathname.slice('/fichiers/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
