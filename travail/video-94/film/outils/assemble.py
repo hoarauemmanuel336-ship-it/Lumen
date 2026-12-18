@@ -25,7 +25,9 @@ rep={'__TITRE__':'La prière','__POLICES__':open(D+'/build/polices.css').read(),
  # d'elle, du même nom (94-la-priere.html et 94-la-priere.mp3), tel qu'ElevenLabs l'a rendu, sans
  # réencodage. Le site le sert par morceaux : la lecture part tout de suite, même sur téléphone.
  '__AUDIOSRC__':' src="'+(NOM+'.mp3' if final else 'voix.mp3')+'"',
- '__AUDIO__':''}
+ '__AUDIO__':'',
+ # la case du temps dit d'emblée « 0:00 / durée » (F.FIN, lu dans cadre.js)
+ '__TEMPS__':'0:00 / '+(lambda d:f'{int(d//60)}:{int(d%60):02d}')(float(__import__('re').search(r'F\.FIN = ([\d.]+)',open(D+'/cadre.js').read()).group(1)))}
 for k,v in rep.items(): g=g.replace(k,v)
 open(out,'w',encoding='utf-8').write(g)
 import shutil

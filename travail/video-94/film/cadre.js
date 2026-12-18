@@ -4,6 +4,7 @@
   const F = window.FILM;
   F.DUREE = 1511.84;            /* la voix */
   F.FIN = 1524;                 /* la dernière parole demeure encore un moment, puis vient le titre de fin */
+  F.AFFICHE = 1517;             /* l'image d'ouverture du lecteur : le titre du film, seul, avant les crédits */
   const P = [
     ['Introduction', 0], ['Une rencontre', 80.18], ['L’école d’Israël', 299.08], ['Jésus prie', 484.32],
     ['Ce que la prière dit à Dieu', 740.32], ['Les manières de prier', 863.64], ['Le Notre Père', 1116.56],

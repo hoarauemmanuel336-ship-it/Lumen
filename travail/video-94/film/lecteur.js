@@ -4,6 +4,9 @@
    L'horloge est celle de la voix. Après la dernière parole, le film
    continue quelques secondes sur son titre de fin et ses crédits : une
    horloge interne prend alors le relais de l'audio.
+   La voix vit à côté de la page (même nom, .mp3) et se charge par
+   morceaux, seulement quand on lance la lecture : le lecteur répond dès
+   l'ouverture, sans attendre le son.
    ════════════════════════════════════════════════════════════════════ */
 'use strict';
 (function () {
@@ -11,8 +14,9 @@
   const $ = s => document.querySelector(s);
   const lect = $('#lecteur'), toile = $('#toile'), ctx = toile.getContext('2d');
   const voix = $('#voix'), st = $('#soustitres'), barre = $('#barre');
-  /* la voix intégrée : décodée par morceaux en un fichier en mémoire, que la balise
-     audio lit comme un vrai fichier (chargement rapide, déplacement immédiat) */
+  /* une page faite pour être partagée seule porte sa voix en elle : décodée
+     par morceaux en un fichier en mémoire, que la balise audio lit comme un
+     vrai fichier */
   const donnees = document.getElementById('voix-donnees');
   if (donnees) {
     const b = donnees.textContent.replace(/\s+/g, ''), morceaux = [], pas = 1 << 20;
@@ -27,6 +31,16 @@
   }
   const ligne = $('#ligne'), rempli = $('#rempli'), bulle = $('#bulle');
   const temps = $('#temps'), nomPartie = $('#partie');
+
+  /* les pièces que le lecteur ajoute lui-même : le grand bouton de lecture,
+     le signe d'attente, le message quand la voix ne vient pas, et l'avis de
+     reprise ; ainsi une page plus ancienne les reçoit sans être refaite */
+  const image = $('#image');
+  const piece = (id, html, parent) => { let e = document.getElementById(id); if (!e) { e = document.createElement('div'); e.id = id; e.innerHTML = html; (parent || image).appendChild(e); } return e; };
+  const grand = piece('grand-lire', '<button type="button" aria-label="Lancer la vidéo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>');
+  const attente = piece('attente', '<i></i>');
+  const erreur = piece('erreur', '<button type="button">La voix n’a pas pu se charger.<br>Toucher pour réessayer</button>');
+  const reprise = piece('reprise', '<span></span><button type="button">Revenir au début</button>');
 
   /* ── les sous-titres : la phrase que la voix est en train de dire,
      coupée aux virgules quand elle est longue ── */
@@ -56,7 +70,7 @@
   let stVu = '';
   function sousTitre(t) {
     let x = '';
-    for (const p of PHR) { if (t >= p.t - 0.05 && t <= p.fin) { x = p.x; break; } if (p.t > t) break; }
+    if (!affiche) for (const p of PHR) { if (t >= p.t - 0.05 && t <= p.fin) { x = p.x; break; } if (p.t > t) break; }
     x = x.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
     if (x !== stVu) { st.textContent = x; stVu = x; }
   }
@@ -81,26 +95,75 @@
   }
   const versFilm = t => conv(t, TV || [], TF), versVoix = t => conv(t, TF, TV || []);
   F.versFilm = versFilm;
+  /* la position voulue tant que la voix n'a pas encore son fichier : on peut
+     se déplacer dans le film avant que le son soit là */
+  let cible = null;
   function maintenant() {
     if (virtuel) return Math.min(DUREE, virtuel.t0 + (enLecture() ? (performance.now() - virtuel.depart) / 1000 : 0));
+    if (cible !== null) return cible;
     return versFilm(voix.currentTime || 0);
   }
-  let pause = true;
+  /* la voix ne se demande qu'à la première lecture : sur un téléphone, ouvrir
+     la page ne télécharge pas les 20 Mo du son */
+  let voixDemandee = false;
+  function demandeVoix() {
+    if (voixDemandee) return;
+    voixDemandee = true;
+    if (voix.preload === 'none') { voix.preload = 'auto'; voix.load(); }
+  }
+  function placeVoix(t) {
+    const v = Math.max(0, versVoix(t));
+    if (voix.readyState >= 1) { voix.currentTime = v; cible = null; }
+    else cible = t;
+  }
+  voix.addEventListener('loadedmetadata', () => { if (cible !== null) { const t = cible; cible = null; voix.currentTime = Math.max(0, versVoix(t)); } });
+
+  let pause = true, affiche = true;
   const enLecture = () => !pause;
+  function lance() {
+    demandeVoix();
+    const p = voix.play();
+    if (p) p.catch(e => {
+      /* lecture refusée par le navigateur (rare : elle part toujours d'un geste) */
+      if (e && e.name === 'NotAllowedError') arrete();
+    });
+  }
   function va(t) {
     t = F.clamp(t, 0, DUREE);
-    if (t < DUREE_VOIX - 0.05) { virtuel = null; voix.currentTime = Math.max(0, versVoix(t)); if (!pause) voix.play().catch(() => {}); }
-    else { voix.pause(); virtuel = { depart: performance.now(), t0: t }; }
-    dessine();
+    affiche = false; montreReprise(false);
+    if (t < DUREE_VOIX - 0.05) { virtuel = null; placeVoix(t); if (!pause) lance(); }
+    else { voix.pause(); cible = null; virtuel = { depart: performance.now(), t0: t }; }
+    dessine(); garde(); session();
   }
   function joue() {
-    pause = false; lect.classList.add('lit');
+    pause = false; affiche = false; lect.classList.add('lit', 'parti');
     if (maintenant() >= DUREE - 0.05) va(0);
-    if (virtuel) virtuel = { depart: performance.now(), t0: virtuel.t0 }; else voix.play().catch(() => {});
-    reveille(); boucle();
+    if (virtuel) virtuel = { depart: performance.now(), t0: virtuel.t0 }; else lance();
+    veille(true); etatAttente(); reveille(); boucle(); session();
   }
-  function arrete() { const t = maintenant(); pause = true; lect.classList.remove('lit'); if (virtuel) virtuel = { depart: performance.now(), t0: t }; voix.pause(); reveille(); dessine(); }
+  function arrete() { const t = maintenant(); pause = true; lect.classList.remove('lit'); if (virtuel) virtuel = { depart: performance.now(), t0: t }; voix.pause(); veille(false); etatAttente(); reveille(); dessine(); garde(); session(); }
   voix.addEventListener('ended', () => { if (!pause) virtuel = { depart: performance.now(), t0: DUREE_VOIX }; });
+
+  /* ── l'attente et l'erreur : le spectateur voit que la voix arrive, ou
+     qu'elle n'a pas pu venir, au lieu d'un film figé ── */
+  let enErreur = false;
+  function etatAttente() {
+    const attend = !pause && !virtuel && !enErreur && (voix.readyState < 3 || voix.seeking);
+    lect.classList.toggle('attend', attend);
+  }
+  ['waiting', 'seeking', 'stalled', 'loadstart'].forEach(e => voix.addEventListener(e, etatAttente));
+  ['playing', 'canplay', 'canplaythrough', 'seeked', 'pause', 'loadeddata'].forEach(e => voix.addEventListener(e, () => { if (e === 'playing') { enErreur = false; lect.classList.remove('erreur'); } etatAttente(); }));
+  voix.addEventListener('error', () => {
+    if (!voixDemandee && !voix.src.startsWith('blob:')) return;
+    enErreur = true; lect.classList.add('erreur'); lect.classList.remove('attend');
+    pause = true; lect.classList.remove('lit'); veille(false); reveille();
+  });
+  erreur.querySelector('button').addEventListener('click', ev => {
+    ev.stopPropagation();
+    const t = maintenant();
+    enErreur = false; lect.classList.remove('erreur');
+    voix.load(); cible = t; joue();
+  });
 
   /* ── les parties ── */
   const P = F.PARTIES;
@@ -112,35 +175,70 @@
   const mmss = t => { t = Math.max(0, Math.floor(t)); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
 
   /* ── l'image ── */
+  /* à l'ouverture, le film commence dans le noir : on montre à la place une
+     image qui le présente (F.AFFICHE, l'instant choisi pour elle, sinon le
+     titre de la première partie), sous le grand bouton de lecture */
+  const AFFICHE = typeof F.AFFICHE === 'number' ? F.AFFICHE : (P[1] ? P[1].t + 2.5 : 0);
   function taille() {
     const r = toile.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
     const w = Math.round(r.width * dpr), h = Math.round(r.height * dpr);
     if (toile.width !== w || toile.height !== h) { toile.width = w; toile.height = h; }
+    const hb = barre.offsetHeight + 'px';
+    if (lect.style.getPropertyValue('--barre') !== hb) lect.style.setProperty('--barre', hb);
   }
   function dessine() {
     const t = maintenant();
     taille();
-    F.rendu(ctx, t);
+    F.rendu(ctx, affiche ? AFFICHE : t);
     sousTitre(t);
     rempli.style.width = (t / DUREE * 100) + '%';
     temps.textContent = mmss(t) + ' / ' + mmss(DUREE);
     const k = partieA(t); if (nomPartie.textContent !== P[k].nom) nomPartie.textContent = P[k].nom;
-    if (!pause && t >= DUREE - 0.01) arrete();
+    lect.classList.toggle('affiche', affiche);
+    if (!pause && t >= DUREE - 0.01) { arrete(); oublie(); }
   }
   let enBoucle = false;
   function boucle() { if (enBoucle) return; enBoucle = true; const pas = () => { dessine(); if (!pause) requestAnimationFrame(pas); else enBoucle = false; }; requestAnimationFrame(pas); }
 
   /* ── la barre ── */
-  $('#b-lire').addEventListener('click', () => pause ? joue() : arrete());
-  toile.addEventListener('click', () => pause ? joue() : arrete());
+  const bascule = () => pause ? joue() : arrete();
+  $('#b-lire').addEventListener('click', bascule);
+  grand.querySelector('button').addEventListener('click', ev => { ev.stopPropagation(); joue(); });
+  /* sur un écran tactile, quand la barre est cachée, le premier toucher la
+     fait revenir sans arrêter le film ; un toucher suivant met en pause */
+  let barreCachee = false;
+  toile.addEventListener('pointerdown', ev => { barreCachee = (ev.pointerType === 'touch' || ev.pointerType === 'pen') && !pause && !lect.classList.contains('actif'); }, { passive: true });
+  toile.addEventListener('click', () => {
+    if (barreCachee) { barreCachee = false; reveille(); return; }
+    bascule();
+  });
   $('#b-prec').addEventListener('click', () => { const t = maintenant(), k = partieA(t); va(t - P[k].t > 2 || k === 0 ? P[k].t : P[k - 1].t); });
   $('#b-suiv').addEventListener('click', () => { const k = partieA(maintenant()); if (k + 1 < P.length) va(P[k + 1].t); });
   $('#b-st').addEventListener('click', () => { lect.classList.toggle('sans-st'); $('#b-st').classList.toggle('off'); });
+
+  /* ── le plein écran ── le vrai quand le navigateur le permet ; sur
+     l'iPhone, qui ne le donne qu'aux vidéos natives, la page remplit
+     elle-même l'écran (classe « plein ») */
+  const pleinNatif = () => document.fullscreenElement || document.webkitFullscreenElement;
+  const peutNatif = !!(lect.requestFullscreen || lect.webkitRequestFullscreen) && (document.fullscreenEnabled || document.webkitFullscreenEnabled);
+  function pleinEcran(oui) {
+    document.documentElement.classList.toggle('plein', oui);
+    $('#b-plein').setAttribute('aria-label', oui ? 'Quitter le plein écran' : 'Plein écran');
+    setTimeout(dessine, 60);
+  }
   $('#b-plein').addEventListener('click', async () => {
-    if (document.fullscreenElement || document.webkitFullscreenElement) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
-    try { await (lect.requestFullscreen || lect.webkitRequestFullscreen).call(lect); if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {}); } catch (_) {}
+    if (pleinNatif()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+    if (document.documentElement.classList.contains('plein')) { pleinEcran(false); return; }
+    if (peutNatif) {
+      try {
+        await (lect.requestFullscreen || lect.webkitRequestFullscreen).call(lect);
+        if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {});
+        return;
+      } catch (_) {}
+    }
+    pleinEcran(true);
   });
-  document.addEventListener('fullscreenchange', () => setTimeout(dessine, 60));
+  ['fullscreenchange', 'webkitfullscreenchange'].forEach(e => document.addEventListener(e, () => { $('#b-plein').setAttribute('aria-label', pleinNatif() ? 'Quitter le plein écran' : 'Plein écran'); setTimeout(dessine, 60); }));
   window.addEventListener('resize', () => setTimeout(dessine, 30));
   function positionLigne(ev) { const r = ligne.getBoundingClientRect(); return F.clamp(((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) / r.width) * DUREE; }
   let glisse = false;
@@ -150,17 +248,80 @@
     bulle.textContent = P[partieA(t)].nom + ' · ' + mmss(t); bulle.style.left = ((t / DUREE) * r.width) + 'px'; bulle.classList.add('vu');
     if (glisse) va(t);
   });
-  ligne.addEventListener('pointerup', () => { glisse = false; });
+  ligne.addEventListener('pointerup', () => { glisse = false; bulle.classList.remove('vu'); });
+  ligne.addEventListener('pointercancel', () => { glisse = false; bulle.classList.remove('vu'); });
   ligne.addEventListener('pointerleave', () => bulle.classList.remove('vu'));
   document.addEventListener('keydown', ev => {
-    if (ev.code === 'Space') { ev.preventDefault(); pause ? joue() : arrete(); }
-    if (ev.code === 'ArrowRight') va(maintenant() + 5);
-    if (ev.code === 'ArrowLeft') va(maintenant() - 5);
+    if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    if (ev.code === 'Space' || ev.code === 'KeyK') { ev.preventDefault(); bascule(); }
+    if (ev.code === 'ArrowRight') { ev.preventDefault(); va(maintenant() + 5); }
+    if (ev.code === 'ArrowLeft') { ev.preventDefault(); va(maintenant() - 5); }
+    if (ev.code === 'KeyF') $('#b-plein').click();
+    if (ev.code === 'Escape' && document.documentElement.classList.contains('plein')) pleinEcran(false);
   });
   /* la barre s'efface pendant la lecture après un instant d'immobilité */
   let minuteur = 0;
   function reveille() { lect.classList.add('actif'); clearTimeout(minuteur); if (!pause) minuteur = setTimeout(() => lect.classList.remove('actif'), 2600); }
-  ['pointermove', 'pointerdown', 'touchstart', 'keydown'].forEach(e => lect.addEventListener(e, reveille, { passive: true }));
+  ['pointermove', 'pointerdown', 'keydown'].forEach(e => lect.addEventListener(e, reveille, { passive: true }));
+
+  /* ── l'écran reste allumé pendant la lecture ── sans quoi le téléphone se
+     met en veille au milieu du film, faute qu'on le touche */
+  let verrou = null;
+  async function veille(garder) {
+    try {
+      if (garder && !verrou && navigator.wakeLock && document.visibilityState === 'visible') {
+        verrou = await navigator.wakeLock.request('screen');
+        verrou.addEventListener('release', () => { verrou = null; });
+      } else if (!garder && verrou) { const v = verrou; verrou = null; await v.release(); }
+    } catch (_) { verrou = null; }
+  }
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !pause) { veille(true); dessine(); } });
+
+  /* ── l'écran verrouillé et le centre de contrôle montrent le titre et
+     les commandes du film ── */
+  function session() {
+    const ms = navigator.mediaSession;
+    if (!ms) return;
+    try {
+      ms.playbackState = pause ? 'paused' : 'playing';
+      if (ms.setPositionState && !virtuel) ms.setPositionState({ duration: DUREE, position: F.clamp(maintenant(), 0, DUREE), playbackRate: 1 });
+    } catch (_) {}
+  }
+  if (navigator.mediaSession) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: document.title, artist: 'Lumen Veritatis', album: 'Étude · La foi catholique' });
+      const h = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (_) {} };
+      h('play', () => joue()); h('pause', () => arrete());
+      h('seekbackward', d => va(maintenant() - ((d && d.seekOffset) || 10)));
+      h('seekforward', d => va(maintenant() + ((d && d.seekOffset) || 10)));
+      h('seekto', d => { if (d && typeof d.seekTime === 'number') va(d.seekTime); });
+      h('previoustrack', () => $('#b-prec').click()); h('nexttrack', () => $('#b-suiv').click());
+    } catch (_) {}
+  }
+
+  /* ── la reprise ── on retrouve le film là où on l'avait laissé (sur cet
+     appareil), avec « Revenir au début » à portée pendant quelques secondes ;
+     un film vu jusqu'au bout repart du début */
+  const CLE = 'lv-video:' + location.pathname;
+  const lit = () => { try { return Number(localStorage.getItem(CLE)) || 0; } catch (_) { return 0; } };
+  let dernier = 0;
+  function garde(force) {
+    const t = maintenant();
+    if (affiche || (!force && Math.abs(t - dernier) < 4)) return;
+    dernier = t;
+    try { if (t > 15 && t < DUREE - 20) localStorage.setItem(CLE, String(Math.round(t))); else localStorage.removeItem(CLE); } catch (_) {}
+  }
+  function oublie() { try { localStorage.removeItem(CLE); } catch (_) {} }
+  setInterval(() => { if (!pause) garde(); }, 5000);
+  window.addEventListener('pagehide', () => garde(true));
+  let minuteurReprise = 0;
+  function montreReprise(oui, t) {
+    clearTimeout(minuteurReprise);
+    lect.classList.toggle('reprend', !!oui);
+    if (oui) { reprise.querySelector('span').textContent = 'Reprise à ' + mmss(t); minuteurReprise = setTimeout(() => lect.classList.remove('reprend'), 9000); }
+  }
+  reprise.querySelector('button').addEventListener('click', ev => { ev.stopPropagation(); oublie(); va(0); montreReprise(false); });
+  const repriseA = lit();
 
   marques();
   /* l'IA regarde un instant précis : FILM.montre(t) */
@@ -169,5 +330,8 @@
      d'avance, pour que la première image soit déjà dans les bonnes polices */
   F.polices = Promise.all([...document.fonts].map(f => f.load().catch(() => null))).then(() => document.fonts.ready);
   F.polices.then(() => { lect.classList.add('pret'); dessine(); });
+  if (repriseA > 15 && repriseA < DUREE - 20) {
+    affiche = false; cible = repriseA; dessine(); montreReprise(true, repriseA);
+  }
   dessine(); reveille();
 })();

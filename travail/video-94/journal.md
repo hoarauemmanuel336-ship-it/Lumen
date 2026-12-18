@@ -33,3 +33,8 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Notes d'intention des cinq mains lues ; réponses et décisions dans film/notes/harmonisation.md.
 - Dessin commun corrigé d'après elles : à genoux (genou au sol), prosterné, assis, poitrine, jointes, cheveux longs, barbe sur le voile, robe d'une seule pièce et jamais sous le sol, bâton ; nouvelles poses mains, couche, berger ; enfant ; C.pere, C.LUC111, C.esprit, C.bible ; lieux de Pleiades ajoutés à la carte (Harân, Hébron, Mont Carmel, Sichem, Samarie).
 - Règle nouvelle du site (message relayé par l'utilisateur) : la voix n'est plus intégrée à la page ; elle voyage à côté, 94-la-priere.mp3, telle qu'ElevenLabs l'a rendue, et s'envoie au coffre avec la page (espèce video). outils/assemble.py --final la copie à côté de la page. L'envoi ne part qu'une fois que main contient « sertVoix » (netlify/edge-functions/fichiers.js) et « voix_verifiee » (.github/coffre/envoi.py), branche envoi partant de ce main. Vérifier avant livraison sur téléphone simulé à 8 Mbit/s.
+
+## Lecteur de référence du site
+- Main contient maintenant sertVoix et voix_verifiee, et le lecteur de référence (documentation/video-lecteur/) : lecteur.js remplace celui du film, lecteur-ajout.css s'ajoute à la fin de la feuille de style du gabarit, la voix en preload="none", la case du temps écrit d'emblée « 0:00 / 25:24 ».
+- F.AFFICHE = 1517 : l'image d'ouverture est le titre de fin « La prière » et son étiquette, avant les crédits ; le grand bouton se pose dessous (vérifié en capture).
+- Avant l'envoi : essai sur téléphone simulé à 8 Mbit/s et sur ordinateur, seul et dans Étude (/etude.html#vi/94-la-priere.html) ; captures à l'utilisateur ; envoi seulement après son « dépose-le ».
