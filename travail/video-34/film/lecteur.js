@@ -29,8 +29,10 @@
       const coupable = !/-$/.test(m) && !/^(le|la|les|l’|de|du|des|d’|un|une|et|à|au|aux|en|que|qui|ne|ce|se|son|sa|ses|sur|par|pour|dans)$/i.test(m);
       if (coupable && ((finPhrase && n >= 3) || (n >= 16 && /[,;:]$/.test(m)) || n >= 22 || (pause && n >= 6))) {
         /* un guillemet ou une ponctuation qui ferme reste avec la phrase qu'il ferme */
-        while (M[i + 1] && !/[\p{L}\p{N}]/u.test(M[i + 1].m)) cur.push(++i);
-        pousse();
+        while (M[i + 1] && !/[\p{L}\p{N}]/u.test(M[i + 1].m) && !/^[«“]/.test(M[i + 1].m)) cur.push(++i);
+        /* un guillemet qui ouvre part avec la phrase qu'il ouvre */
+        const ouvre = []; while (cur.length > 1 && /^[«“]$/.test(M[cur[cur.length - 1]].m)) ouvre.unshift(cur.pop());
+        pousse(); cur = ouvre;
       }
     }
     pousse();
