@@ -178,7 +178,7 @@
 
   /* 1 · Jésus enseigne ses disciples ; Matthieu et Luc rapportent sa prière */
   const pente = x => 830 - (x - 200) * 0.03;
-  F.scene({ id: 'np-enseigne', t0: NP + 2.45, t1: 1126.0, fondu: 0.5, dessine(c, s) {
+  F.scene({ id: 'np-enseigne', t0: NP + 3.0, t1: 1126.0, fondu: 0.5, dessine(c, s) {
     const t = s.t;
     trace(c, [[150, pente(150)], [1780, pente(1780)]], 1, { epaisseur: 1.6, alpha: 0.55, lueur: 4 });
     for (const [x, w] of [[420, 16], [560, 10], [1430, 14], [1580, 9]]) trace(c, bezier([[x - w, pente(x)], [x - w, pente(x) - w * 0.6], [x + w, pente(x) - w * 0.6], [x + w, pente(x)]], 8), 1, { epaisseur: 1.2, alpha: 0.45, lueur: 0 });
@@ -197,35 +197,36 @@
   const TXT_B = 'Remets-nous nos dettes, comme nous-mêmes nous avons remis leurs dettes à ceux qui nous doivent.';
   const TXT_C = 'Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal. »';
   const TXT_M = '« pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés »';
-  const citA = { texte: TXT_A, apres: 1126, taille: 40, largeur: 1640 };
-  const citB = { texte: TXT_B, apres: 1139, taille: 40, largeur: 1760 };
-  const citC = { texte: TXT_C, apres: 1145, taille: 40, largeur: 1640, ref: 'Matthieu 6:9-13' };
-  const citM = { texte: TXT_M, debut: 'pardonne-nous nos offenses comme', apres: 1149, taille: 40, largeur: 1640, ref: 'À LA MESSE' };
+  const TNP = 46;   /* la taille du texte du Notre Père : lisible encore sur la largeur d'un téléphone */
+  const citA = { texte: TXT_A, apres: 1126, taille: TNP, largeur: 1830 };
+  const citB = { texte: TXT_B, apres: 1139, taille: TNP, largeur: 1150 };
+  const citC = { texte: TXT_C, apres: 1145, taille: TNP, largeur: 1700, ref: 'Matthieu 6:9-13' };
+  const citM = { texte: TXT_M, debut: 'pardonne-nous nos offenses comme', apres: 1149, taille: TNP, largeur: 1830, ref: 'À LA MESSE' };
   const citT = { texte: '« le résumé de tout l’Évangile »', debut: 'le résumé de tout', apres: 1163, taille: 52, largeur: 1400, ref: 'Tertullien', y: 640 };
   F.scene({ id: 'np-texte', t0: 1126.45, t1: 1170.85, fondu: 0.6, dessine(c, s) {
-    const t = s.t, inter = 40 * 1.42;
+    const t = s.t, inter = TNP * 1.42;
     /* les blocs se posent l'un sous l'autre */
     const haut = o => { if (!o._lignes) o._lignes = F.lignes(c, o.texte, o.largeur, { police: 'literata', taille: o.taille }); return o._lignes.length * inter + (o.ref ? inter * 0.9 : 0); };
-    let y = 64; const pose = (o, g) => { const h = haut(o); o.y = y + h / 2; y += h + g; };
+    let y = 56; const pose = (o, g) => { const h = haut(o); o.y = y + h / 2; y += h + g; };
     pose(citA, 0); pose(citB, 0); pose(citC, 44); pose(citM, 0);
     const tMesse = Q('À la messe, on dit', 1149), tMeme = Q('C’est la même prière', 1149), tCourte = Q('Elle est courte', 1150);
     const messe = fenetre(t, tMesse - 0.2, tCourte - 0.1, 0.6, 0.6);
     const reduit = doux((t - tCourte) / 1.4);
     /* « courte » : la prière entière se resserre en haut de l'image */
-    c.save(); const y0 = (64 + citC.y + haut(citC) / 2) / 2, k = mix(1, 0.5, reduit), cy = mix(y0, 225, reduit);
+    c.save(); const y0 = (56 + citC.y + haut(citC) / 2) / 2, k = mix(1, 0.5, reduit), cy = mix(y0, 225, reduit);
     c.translate(960, cy); c.scale(k, k); c.translate(-960, -y0);
     citA.alpha = 1; citB.alpha = mix(1, 0.45, messe); citC.alpha = 1;
     F.citation(c, t, citA); F.citation(c, t, citB); F.citation(c, t, citC);
     if (reduit > 0) { /* le cadre de la prière, tout entière, courte */
-      const h = citC.y + haut(citC) / 2 - 64 + 40;
+      const h = citC.y + haut(citC) / 2 - 56 + 40;
       c.save(); c.globalAlpha *= reduit; c.strokeStyle = COUL.creme; c.lineWidth = 2.5 / k; c.shadowColor = COUL.creme; c.shadowBlur = 12;
-      c.strokeRect(160, 44, 1600, h); c.restore();
+      c.strokeRect(90, 36, 1740, h); c.restore();
     }
     c.restore();
     if (messe > 0) {
       citM.alpha = messe; F.citation(c, t, citM);
       /* la même prière : un trait relie les deux formes */
-      const wB = Math.max(...citB._lignes.map(l => F.largeur(c, l, { police: 'literata', taille: 40, italique: true }))), wM = Math.max(...citM._lignes.map(l => F.largeur(c, l, { police: 'literata', taille: 40, italique: true })));
+      const wB = Math.max(...citB._lignes.map(l => F.largeur(c, l, { police: 'literata', taille: TNP, italique: true }))), wM = Math.max(...citM._lignes.map(l => F.largeur(c, l, { police: 'literata', taille: TNP, italique: true })));
       const m = lisse((t - tMeme) / 0.6), xb = 960 - Math.max(wB, wM) / 2 - 34, yb = citB.y, ym = citM.y;
       trace(c, [[xb + 22, yb - 40], [xb, yb - 40], [xb, ym + 10], [xb + 22, ym + 10]], m, { epaisseur: 2.4, couleur: COUL.creme, alpha: messe, lueur: 10 });
     }
@@ -510,7 +511,7 @@
   /* 1 · « la prière est un combat » : l'écho de Jacob au gué du Yabboq (Genèse 32),
      deux silhouettes qui luttent dans la nuit et se dissolvent dans l'aurore */
   const ETOILES = (function () { const r = C.graine(1311), p = []; for (let i = 0; i < 60; i++) p.push([r() * 1920, r() * 560, 0.6 + r() * 1.4, r()]); return p; })();
-  F.scene({ id: 'cb-jacob', t0: CB + 2.35, t1: 1316.0, fonduEntree: 0.7, fonduFin: 0.9, dessine(c, s) {
+  F.scene({ id: 'cb-jacob', t0: CB + 2.9, t1: 1316.0, fonduEntree: 0.7, fonduFin: 0.9, dessine(c, s) {
     const t = s.t, aube = lisse((t - 1314.4) / 1.8);
     c.save(); c.fillStyle = '#fff'; for (const [x, y, r, k] of ETOILES) { c.globalAlpha = s.a * (0.25 + 0.4 * k) * (1 - aube); c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill(); } c.restore();
     if (aube > 0) lueur(c, 1760, 720, 700, '255,255,255', 0.14 * aube);
@@ -724,7 +725,7 @@
     esprit: Q('avec l’Esprit Saint qui nous fait dire', SY), pere: Q('« Père »', 1461), moise: Q('Moïse qui parle', SY), psaumes: Q('jusqu’aux Psaumes', SY),
     nuit: Q('la nuit, à Gethsémani', SY), messe: Q('toutes réunies à la messe', SY), silence: Q('et le silence', SY), np: Q('le Notre Père', 1489), pers: Q('la persévérance l’emporte', SY),
   });
-  F.scene({ id: 'sy-chemin', t0: SY + 2.25, t1: 1495.5, fonduEntree: 0.8, fonduFin: 0.7, dessine(c, s) {
+  F.scene({ id: 'sy-chemin', t0: SY + 2.85, t1: 1495.5, fonduEntree: 0.8, fonduFin: 0.7, dessine(c, s) {
     const t = s.t, T = ts(), st = C.cheminPoints();
     const act = T.w.map(([a, b], i) => i === 0 ? (t < b ? 1 : 1 - lisse((t - b) / 0.6)) : fenetre(t, a - 0.1, b, 0.5, 0.6));
     C.chemin(c, { allume: act });

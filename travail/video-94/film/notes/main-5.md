@@ -41,7 +41,10 @@ Je reçois le noir de la main 4 et je reprends tel quel C.source, C.personne, C.
 ## Où j'en suis
 Note d'intention rendue. Scène d'essai faite, regardée, puis retirée : le fichier de scènes ne garde que son en-tête. J'attends le plan harmonisé.
 
-## Composition (en cours)
-- Fait : les trois parties composées (Notre Père, combat, synthèse), regardées en images, puis corrigées : cadrages, tailles des emblèmes, l'ombre du Tentateur faite de voiles de fumée, le houppier de l'arbre fait d'une seule masse, les fonts baptismaux, la coupe des lignes des citations.
-- Légèreté : les demandes expliquées, le décor de la figure et les emblèmes déjà repris dans la synthèse se posent depuis des images gardées en mémoire ; les emblèmes hors de l'image ne se dessinent pas. Mesures (machine au calme) : au plus 21 ms environ. Sous la charge des autres mains, les mesures doublent.
-- À faire : regarder les passages d'une partie à l'autre (1116 → 1120, 1308 → 1312, 1450 → 1454, 1514 → 1515), puis la vue téléphone ; écrire le compte rendu.
+## Composition (faite)
+- Les trois parties sont composées, regardées en images (pellicules dans /tmp/main-5), corrigées, puis regardées de nouveau. J'ai aussi regardé les passages 1116 → 1120, 1170, 1308 → 1312, 1450 → 1454 et 1514 → 1515, et la vue sur téléphone.
+- Les scènes partent après le fondu du titre (titre + 3,0 s, combat + 2,9 s, synthèse + 2,85 s), pour qu'aucune figure ne se pose sur le titre.
+- Le texte du Notre Père est en taille 46 (au lieu de 40), pour rester lisible sur la largeur d'un téléphone ; les lignes sont coupées sans mot orphelin.
+- Légèreté : une demande expliquée, le décor de la figure (adresse, arche, sceau) et les emblèmes déjà repris de la synthèse se posent depuis des images gardées en mémoire ; ce qui est hors de l'image ne se dessine pas. Mesures au calme : au plus 21 ms environ ; sous la charge des autres mains, elles doublent.
+- Variantes dans mon fichier (POSES5) : enseigne, tend, humble, bas, plie, affaisse (assis au sol, les genoux remontés), gethsemani (de secours, si window.JESUS manque), lutteJ et lutteH (de secours, si window.ECOLE manque). Objets propres : l'ombre du Tentateur, le pain, l'arbre du Règne, le rocher, les fonts baptismaux, le soleil sur l'horizon, les pensées qui distraient, les fissures.
+- Défaut du dessin commun relevé : pendant un fondu, une silhouette de C.personne à demi transparente laisse voir ses formes intérieures (bras, jambes, robe qui se chevauchent).
