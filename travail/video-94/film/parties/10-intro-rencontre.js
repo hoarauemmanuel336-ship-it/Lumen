@@ -28,7 +28,7 @@
 
   /* ── outils ── */
   /* une étiquette en petites capitales (JetBrains Mono) */
-  const etiquette = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'mono', taille: o.taille || 27, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: o.alpha == null ? 1 : o.alpha, align: o.align });
+  const etiquette = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'mono', taille: Math.max(30, o.taille || 30), espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: o.alpha == null ? 1 : o.alpha, align: o.align });
   /* un nom ou un mot clé (Inter) */
   const mot = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'inter', poids: o.poids || 500, taille: o.taille || 40, couleur: o.couleur || COUL.blanc, alpha: o.alpha == null ? 1 : o.alpha, align: o.align, lueur: o.lueur, prog: o.prog });
   /* une ligne de sol */
@@ -36,14 +36,6 @@
   /* la géométrie d'une personne sans la dessiner (une toile d'un pixel reçoit le dessin) */
   const TOILE0 = document.createElement('canvas'); TOILE0.width = TOILE0.height = 1; const C0 = TOILE0.getContext('2d');
   const geo = (x, y, h, pose, o = {}) => C.personne(C0, x, y, h, pose, { ...o, alpha: 1, jesus: false });
-  /* passe d'une pose à une autre par étapes : [[t, pose], …] */
-  function poses(t, cles) {
-    if (t <= cles[0][0]) return P(cles[0][1]);
-    for (let i = 1; i < cles.length; i++) if (t < cles[i][0]) {
-      const [ta, a] = cles[i - 1], [tb, b] = cles[i]; return C.pose(P(a), P(b), lisse((t - ta) / Math.max(1e-6, tb - ta)));
-    }
-    return P(cles[cles.length - 1][1]);
-  }
   const P = p => typeof p === 'string' ? C.POSES[p] : p;
   /* bras par cinématique inverse : la main (le poignet) va au point (tx, ty),
      en unités de taille, mesuré depuis l'épaule ; le coude descend */
@@ -57,10 +49,6 @@
     return [sh, fa, fa];
   }
   /* une pose donnée par sa base et la main proche placée par cinématique inverse */
-  const avecBras = (base, cible, haut) => ({ ...P(base), bp: bras(cible[0], cible[1], haut) });
-  /* déroule les angles pour qu'une interpolation ne fasse pas le tour par l'autre côté */
-  function suite(liste) { for (let i = 1; i < liste.length; i++) { const A = liste[i - 1][1].bp, B = liste[i][1].bp; if (!A || !B) continue; liste[i][1] = { ...liste[i][1], bp: B.map((v, k) => { let w = v; while (w - A[k] > Math.PI) w -= 2 * Math.PI; while (A[k] - w > Math.PI) w += 2 * Math.PI; return w; }) }; } return liste; }
-  /* une lueur sur une petite toile : on dessine sans ombre, puis on pose avec une seule ombre */
   const MOD = 'moderne';
 
   /* ═════════════════ INTRODUCTION ═════════════════ */
@@ -71,20 +59,19 @@
   const t_beaucoup = Q('Beaucoup prient', 8);
   /* le signe de croix : front, poitrine, épaule gauche (la plus loin), épaule droite */
   const ASSIS_LIT = { ...C.POSES.assis, siege: 0, tete: 0.18 };
-  const CROIX = suite([
-    [t_croix - 0.5, ASSIS_LIT],
-    [t_croix - 0.1, avecBras(ASSIS_LIT, [0.1, 0.2])],
-    [t_croix + 0.2, avecBras(ASSIS_LIT, [0.11, -0.05], true)],
-    [t_croix + 0.55, avecBras(ASSIS_LIT, [0.11, -0.05], true)],
-    [t_croix + 0.95, avecBras(ASSIS_LIT, [0.13, 0.12])],
-    [t_croix + 1.3, avecBras(ASSIS_LIT, [0.13, 0.12])],
-    [t_croix + 1.65, avecBras(ASSIS_LIT, [0.06, 0.07])],
-    [t_croix + 1.9, avecBras(ASSIS_LIT, [0.06, 0.07])],
-    [t_croix + 2.2, avecBras(ASSIS_LIT, [0.1, 0.09])],
-    [t_croix + 2.45, avecBras(ASSIS_LIT, [0.1, 0.09])],
-    [t_croix + 2.8, avecBras(ASSIS_LIT, [0.12, 0.2])],
-    [t_croix + 3.2, ASSIS_LIT],
-  ]);
+  /* la main va d'un point à l'autre (repère de l'épaule, en unités de taille) ; le bras se calcule à chaque image,
+     ce qui garde la main près du corps : front, poitrine, épaule gauche (la plus loin), épaule droite */
+  const CROIX = [
+    [t_croix - 0.6, [0.166, 0.271]], [t_croix - 0.15, [0.15, 0.12]], [t_croix + 0.2, [0.085, -0.11]], [t_croix + 0.5, [0.085, -0.11]],
+    [t_croix + 0.95, [0.12, 0.11]], [t_croix + 1.25, [0.12, 0.11]], [t_croix + 1.6, [0.05, 0.02]], [t_croix + 1.85, [0.05, 0.02]],
+    [t_croix + 2.2, [0.1, 0.03]], [t_croix + 2.45, [0.1, 0.03]], [t_croix + 3.0, [0.166, 0.271]],
+  ];
+  function poseCroix(t) {
+    let q = CROIX[0][1];
+    if (t >= CROIX[CROIX.length - 1][0]) q = CROIX[CROIX.length - 1][1];
+    else for (let i = 1; i < CROIX.length; i++) if (t < CROIX[i][0]) { const [ta, a] = CROIX[i - 1], [tb, b] = CROIX[i], u = lisse(entre(t, ta, tb)); q = [mix(a[0], b[0], u), mix(a[1], b[1], u)]; break; }
+    return { ...ASSIS_LIT, bp: bras(q[0], q[1]) };
+  }
   /* le merci : le téléphone devant les yeux, puis la tête se relève et la main se pose sur la poitrine */
   const TEL = { ...C.POSES.debout, tete: 0.45, bp: bras(0.13, 0.03) };
   const MERCI = { ...C.POSES.debout, tete: -0.22, bp: [0.05, 2.75, 3.4], ba: bras(0.05, 0.28) };
@@ -132,14 +119,13 @@
     c.globalAlpha *= 0.4 + 0.5 * lu; c.fillStyle = '#fff'; c.fillRect(-w / 2 + 2.5, -hh / 2 + 4, w - 5, hh - 8);
     c.restore();
   }
-  /* un souffle de prière qui monte : quelques traits légers */
-  function souffle(c, x, y, h, t, u, coul = COUL.creme) {
-    if (u <= 0) return;
-    for (let k = 0; k < 3; k++) {
-      const ph = clamp(u * 1.2 - k * 0.18), pts = [];
-      for (let i = 0; i <= 10; i++) { const v = i / 10; pts.push([x + h * 0.04 * k + Math.sin(v * 5 + k + t * 2) * h * 0.02, y - v * h * 0.28]); }
-      trace(c, pts, ph, { epaisseur: 1.6, couleur: coul, alpha: 0.7 * (1 - clamp((u - 1.2) / 0.6)), lueur: 6 });
-    }
+  /* un souffle de prière : un petit filet crème qui monte de la personne et s'efface en montant */
+  function souffle(c, x, y, h, t, u) {
+    if (u <= 0 || u >= 1.6) return;
+    const pts = []; for (let i = 0; i <= 24; i++) { const v = i / 24; pts.push([x + Math.sin(v * 6 + t * 1.5) * h * 0.012 + v * h * 0.03, y - v * h * 0.3]); }
+    const tete = clamp(u), queue = clamp(u - 0.45);
+    const seg = pts.slice(Math.floor(queue * 24), Math.max(Math.floor(queue * 24) + 2, Math.ceil(tete * 24) + 1));
+    trace(c, seg, 1, { couleur: COUL.creme, epaisseur: 1.8, alpha: 0.8 * (1 - clamp((u - 1.0) / 0.6)), lueur: 6 });
   }
 
   F.scene({ id: 'i1-gestes', t0: 0, t1: t_beaucoup - 0.2, fonduEntree: 0.01, fonduFin: 0.7, dessine(c, s) {
@@ -149,7 +135,7 @@
     c.save(); c.translate(960, 470); c.scale(z, z); c.translate(-960, -470);
     /* le sol naît du noir */
     const ap = (t0) => lisse(entre(t, t0, t0 + 0.6));
-    X.forEach((x, i) => sol(c, x - 220, x + 220, Y, sortie(entre(t, 0.15 + i * 0.25, 1.4 + i * 0.25)), 0.45));
+    X.forEach((x, i) => sol(c, x - (i === 2 ? 370 : 220), x + 220, Y, sortie(entre(t, 0.15 + i * 0.25, 1.4 + i * 0.25)), 0.45));   /* le troisième sol passe sous la table de chevet */
     /* 1. le merci */
     const a1 = ap(t_merci - 0.4);
     if (a1 > 0) {
@@ -158,7 +144,7 @@
       const p = C.personne(c, X[0] - 20, Y, H, pose, { habit: MOD, tetiere: 'cheveux', alpha: a1 });
       if (u < 0.6) telephone(c, p.main, H, a1 * (1 - u / 0.6), lisse(entre(t, t_merci, t_merci + 0.4)));
       else { const g = geo(X[0] - 20, Y, H, pose, { habit: MOD }); telephone(c, g.main2, H, a1 * lisse((u - 0.6) / 0.4) * 0.9, 0.3); }
-      souffle(c, p.tete[0] + 20, p.tete[1] - 20, H, t, entre(t, t_bonne, t_bonne + 1.4) * 1.5);
+      souffle(c, p.tete[0] + 14, p.tete[1] - 22, H, t, entre(t, t_bonne, t_bonne + 1.6) * 1.6);
       etiquette(c, 'MERCI', X[0], Y + 60, { alpha: a1 * 0.8, couleur: ATT });
     }
     /* 2. l'appel au secours */
@@ -170,7 +156,7 @@
       const hx = X[1] + 130, hy = Y - H * 0.95;
       c.save(); c.globalAlpha *= a2; c.strokeStyle = '#fff'; c.lineWidth = 2; c.beginPath(); c.arc(hx, hy, 24, 0, Math.PI * 2); c.stroke();
       const ang = t * 0.5; c.beginPath(); c.moveTo(hx, hy); c.lineTo(hx + Math.sin(ang) * 18, hy - Math.cos(ang) * 18); c.moveTo(hx, hy); c.lineTo(hx + 11, hy - 4); c.stroke(); c.restore();
-      souffle(c, p.tete[0] + 10, p.tete[1] - 30, H, t, entre(t, t_secours + 0.6, t_secours + 2) * 1.5);
+      souffle(c, p.tete[0] + 10, p.tete[1] - 30, H, t, entre(t, t_secours + 0.6, t_secours + 2.2) * 1.6);
       etiquette(c, 'AU SECOURS', X[1], Y + 60, { alpha: a2 * 0.8, couleur: ATT });
     }
     /* 3. le signe de croix avant de dormir */
@@ -179,8 +165,15 @@
       /* la personne assise au pied du lit : la hanche sur le matelas, les jambes au-delà */
       const PX = X[2] + 40, hy = geo(PX, Y, H, ASSIS_LIT, { habit: MOD }).hanche[1];
       lit(c, PX + H * 0.1, Y, H, a3, Y - hy - H * 0.06);
-      const pose = poses(t, CROIX);
-      C.personne(c, PX, Y, H, pose, { habit: MOD, tetiere: 'cheveux', alpha: a3 });
+      const pose = poseCroix(t);
+      const P3 = C.personne(c, PX, Y, H, pose, { habit: MOD, tetiere: 'cheveux', alpha: a3 });
+      /* la croix que trace la main, en crème, devant le buste : du front à la poitrine, puis d'une épaule à l'autre */
+      if (P3) {
+        const ep = P3.epaule, k = H, al = a3 * (1 - lisse(entre(t, t_croix + 3.0, t_croix + 3.8)));
+        const v = entre(t, t_croix + 0.5, t_croix + 0.95), hz = entre(t, t_croix + 1.25, t_croix + 2.2);
+        trace(c, [[ep[0] + 0.15 * k, ep[1] - 0.09 * k], [ep[0] + 0.15 * k, ep[1] + 0.13 * k]], v, { couleur: COUL.creme, epaisseur: 2.2, alpha: al * 0.8, lueur: 6 });
+        trace(c, [[ep[0] + 0.1 * k, ep[1] + 0.01 * k], [ep[0] + 0.2 * k, ep[1] + 0.01 * k]], hz, { couleur: COUL.creme, epaisseur: 2.2, alpha: al * 0.8, lueur: 6 });
+      }
       etiquette(c, 'AVANT DE DORMIR', X[2], Y + 60, { alpha: a3 * 0.8, couleur: ATT });
     }
     c.restore();
@@ -221,13 +214,13 @@
       c.fillStyle = 'rgba(255,255,255,0.045)'; c.fillRect(nx0, mur + 14, nx1 - nx0, Y - mur - 14);
       tr([[nx1 - 60, Y], [nx1 - 60, Y - 70], [nx1 - 10, Y - 70], [nx1 - 10, Y]], { a: 0.8 });
       tr([[nx1 - 35, Y - 70], [nx1 - 35, Y - 150]]); tr([[nx1 - 52, Y - 128], [nx1 - 18, Y - 128]]);
-      for (let k = 0; k < 4; k++) { const bx = nx0 + 40 + k * 105; tr([[bx, Y - 34], [bx + 70, Y - 34]], { a: 0.6, l: 0, e: 2.5 }); tr([[bx + 4, Y - 34], [bx + 4, Y]], { a: 0.5, l: 0 }); tr([[bx + 66, Y - 34], [bx + 66, Y]], { a: 0.5, l: 0 }); tr([[bx, Y - 34], [bx - 8, Y - 80]], { a: 0.6, l: 0, e: 2.5 }); }
-      const pr = [[nx0 + 105, 'genoux', 'cheveux'], [nx0 + 210, 'genoux', 'longs'], [nx0 + 315, 'genoux', 'cheveux'], [nx0 + 420, 'genoux', 'longs']];
+      for (let k = 0; k < 3; k++) { const bx = nx0 + 40 + k * 120; tr([[bx, Y - 34], [bx + 70, Y - 34]], { a: 0.6, l: 0, e: 2.5 }); tr([[bx + 4, Y - 34], [bx + 4, Y]], { a: 0.5, l: 0 }); tr([[bx + 66, Y - 34], [bx + 66, Y]], { a: 0.5, l: 0 }); tr([[bx, Y - 34], [bx - 8, Y - 80]], { a: 0.6, l: 0, e: 2.5 }); }
+      const pr = [[nx0 + 105, 'genoux', 'cheveux'], [nx0 + 225, 'genoux', 'longs'], [nx0 + 345, 'genoux', 'cheveux']];
       pr.forEach(([px, po, te], k) => { const p = C.personne(c, px, Y, 96, po, { habit: MOD, tetiere: te, alpha: ap(t_eglise + k * 0.15, 0.5), lueur: 3 }); if (p) coeurs.push([p.coeur, 5]); });
       c.restore();
     } else coeurs.length = 0;
     /* les hautes fenêtres de la nef (devant l'intérieur, elles s'effacent quand il s'ouvre) */
-    for (let k = 0; k < 4; k++) { const fx = nx0 + 50 + k * 140; c.save(); c.globalAlpha *= 1 - eg * 0.85; tr(bezier([[fx, mur + 150], [fx, mur + 60], [fx + 50, mur + 60], [fx + 50, mur + 150]], 10).concat([[fx + 50, mur + 190], [fx, mur + 190], [fx, mur + 150]]), { a: 0.6, l: 0 }); c.restore(); }
+    for (let k = 0; k < 3; k++) { const fx = nx0 + 60 + k * 150; c.save(); c.globalAlpha *= 1 - eg * 0.85; tr(bezier([[fx, mur + 150], [fx, mur + 60], [fx + 50, mur + 60], [fx + 50, mur + 150]], 10).concat([[fx + 50, mur + 190], [fx, mur + 190], [fx, mur + 150]]), { a: 0.6, l: 0 }); c.restore(); }
     /* L'IMMEUBLE, à droite : trois étages de quatre fenêtres ; on prie derrière certaines */
     const ix0 = 1020, ix1 = 1780, itop = Y - 540, fw = 130, fh = 130;
     c.save(); c.fillStyle = '#000'; c.fillRect(ix0, itop, ix1 - ix0, Y - itop); c.restore();
@@ -323,7 +316,7 @@
     const rel = lisse(entre(t, t_relation - 0.2, t_relation + 1));
     if (rel > 0) {
       /* la source au-dessus, son rayon atteint « la prière » */
-      C.source(c, 1845, 290, 34, t, { force: rel, rayons: rel * 0.6 }); rayon(c, [1845, 290], [1745, 735], rel, t);
+      C.source(c, 1850, 640, 30, t, { force: rel, rayons: rel * 0.5 }); rayon(c, [1850, 640], [1760, 742], rel, t);
     }
     etiquette(c, 'LE LIVRE DE TOUTE LA FOI DE L’ÉGLISE', 820, 790, { alpha: lisse(entre(t, t_livre, t_livre + 0.8)) * (1 - lisse(entre(t, t_croit - 1, t_croit))) * 0.85, couleur: ATT });
   } });
@@ -365,7 +358,7 @@
 
   /* ── 5. Le chemin des sept étapes (50,9 → 79,8) ── */
   const T_ST = [Q('D’abord', 52), Q('Puis la longue école', 56), Q('Puis la prière de Jésus', 61), Q('ce que la prière dit', 65), Q('les manières de prier', 67.5), Q('Puis la prière que Jésus', 69), Q('le combat de la prière', 74)];
-  const T_NOM = [Q('ce qu’est la prière', 52), Q('école d’Israël', 56), Q('Jésus lui-même', 62), Q('dit à Dieu', 66), Q('manières de prier', 68), Q('Notre Père', 72), Q('combat de la prière', 74)];
+  const T_NOM = [Q('ce qu’est la prière', 52), Q('école d’Israël', 56), Q('Jésus lui-même', 62), Q('dit à Dieu', 66), Q('manières de prier', 68), Q('à ses disciples', 71), Q('combat de la prière', 74)];
   const t_tenir = Q('permet de tenir', 76);
   const CH = { x0: 170, x1: 1750, y0: 600, y1: 330 };
   F.scene({ id: 'i5-chemin', t0: t_chemin - 0.1, t1: FD('permet de tenir', 76) + 0.05, fonduEntree: 0.01, fonduFin: 0.45, dessine(c, s) {
@@ -384,7 +377,7 @@
     for (let i = 1; i < 7; i++) prog = Math.max(prog, mix((i - 1) / 6, i / 6, sortie(entre(t, T_ST[i] - 0.9, T_ST[i]))) * (t >= T_ST[i] - 0.9 ? 1 : 0));
     const noms = T_NOM.map(x => lisse(entre(t, x - 0.15, x + 0.5)));
     /* la station dont parle la voix est en crème ; à « tenir », la première s'allume : elle ouvre la partie suivante */
-    const allume = T_NOM.map((x, i) => i < 6 ? fenetre(t, x - 0.15, (T_NOM[i + 1] || t_tenir) - 0.5, 0.4, 0.6) : fenetre(t, x - 0.15, t_tenir - 0.3, 0.4, 0.6));
+    const allume = T_ST.map((x, i) => i < 6 ? fenetre(t, x - 0.1, T_ST[i + 1] - 0.3, 0.4, 0.4) : fenetre(t, x - 0.1, t_tenir - 0.3, 0.4, 0.6));
     allume[0] = Math.max(allume[0], lisse(entre(t, t_tenir - 0.2, t_tenir + 0.4)));
     C.chemin(c, { ...CH, prog: m < 1 ? 0 : prog, noms, allume, alpha: lisse(entre(t, t_chemin + 0.9, T_ST[0])) });
   } });
@@ -411,7 +404,7 @@
   }
   const Q = (p, a) => F.quand(p, a), FD = (p, a) => F.finDe(p, a);
   const ATT = COUL.attenue, MOD = 'moderne';
-  const etiquette = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'mono', taille: o.taille || 27, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: o.alpha == null ? 1 : o.alpha, align: o.align });
+  const etiquette = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'mono', taille: Math.max(30, o.taille || 30), espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: o.alpha == null ? 1 : o.alpha, align: o.align });
   const mot = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: o.police || 'inter', poids: o.poids || 500, taille: o.taille || 40, couleur: o.couleur || COUL.blanc, alpha: o.alpha == null ? 1 : o.alpha, align: o.align, lueur: o.lueur, prog: o.prog, italique: o.italique });
   const TOILE0 = document.createElement('canvas'); TOILE0.width = TOILE0.height = 1; const C0 = TOILE0.getContext('2d');
   const geo = (x, y, h, pose, o = {}) => C.personne(C0, x, y, h, pose, { ...o, alpha: 1, jesus: false });
@@ -440,7 +433,7 @@
     /* les falaises du Cédron et le monastère de Saint-Sabas accroché à la paroi */
     c.save(); c.globalAlpha *= a;
     const o = { epaisseur: 1.6, alpha: 0.55, lueur: 0 };
-    trace(c, [[960, 820], [1040, 760], [1060, 640], [1120, 600], [1140, 470], [1210, 430], [1230, 300], [1320, 250], [1380, 150], [1500, 120], [1900, 110]], 1, o);
+    trace(c, [[960, 820], [1040, 760], [1060, 640], [1120, 600], [1140, 470], [1210, 430], [1230, 330], [1320, 300], [1380, 285], [1500, 268], [1900, 258]], 1, o);
     trace(c, [[1900, 820], [1840, 780], [1820, 690], [1760, 640]], 1, { ...o, alpha: 0.3 });
     /* le monastère : des blocs en gradins, une coupole, une tour */
     const tr = (p, al = 0.7) => trace(c, p, 1, { epaisseur: 1.8, alpha: al, lueur: 3 });
@@ -450,10 +443,11 @@
     c.fillStyle = '#000'; c.fillRect(1470, 470, 46, 200); tr([[1470, 670], [1470, 470], [1516, 470], [1516, 670]]); tr([[1466, 470], [1493, 445], [1520, 470]]);
     c.restore();
   }
-  F.scene({ id: 'r1-damascene', t0: 82.95, t1: t_prier - 0.1, fonduEntree: 0.9, fonduFin: 0.8, dessine(c, s) {
+  F.scene({ id: 'r1-damascene', t0: 82.95, t1: t_prier - 0.5, fonduEntree: 0.9, fonduFin: 0.7, dessine(c, s) {
     const t = s.t, Y = 800, X = 560, H = 330;
-    const dim = 1 - 0.45 * lisse(entre(t, t_ecrit, t_ecrit + 0.8));
-    c.save(); c.globalAlpha *= dim;
+    /* sous la citation, la scène passe en retrait derrière un voile noir */
+    const dim = 0.45 * lisse(entre(t, t_ecrit, t_ecrit + 0.8));
+    c.save();
     marSaba(c, ap(t, 83, 1.4));
     trace(c, [[120, Y], [980, Y]], sortie(entre(t, 83, 84.5)), { epaisseur: 1.6, alpha: 0.5, lueur: 0 });
     /* le pupitre : un plan incliné sur un pied, le livre ouvert dessus */
@@ -468,15 +462,16 @@
     trace(c, [[p0[0] + 4, p0[1] - 4], [mix(p0[0], p1[0], 0.5), mix(p0[1], p1[1], 0.5) - 14], [p1[0] - 4, p1[1] - 4]], 1, { epaisseur: 1.6, lueur: 0, alpha: 0.85 });
     c.restore();
     C.personne(c, X, Y, H, ECRIT, { tetiere: 'voile', barbe: true, alpha: ap(t, 83.3, 1), prog: sortie(entre(t, 83.2, 84.6)) });
+    C.voile(c, dim);
     c.restore();
     /* son nom, et d'où il vient */
     const an = ap(t, t_jd, 0.6) * (1 - lisse(entre(t, t_ecrit + 0.4, t_ecrit + 1.2)));
     etiquette(c, 'VIIIᵉ SIÈCLE · PALESTINE', X, 380, { alpha: ap(t, t_huit, 0.6) * (1 - lisse(entre(t, t_ecrit + 0.4, t_ecrit + 1.2))) });
     mot(c, 'Saint Jean Damascène', X, 330, { taille: 46, alpha: an });
   } });
-  citation('r1-cit-damascene', t_ecrit + 0.2, t_mille - 0.6, { texte: '«\u00a0l’élévation de l’âme vers Dieu ou la demande à Dieu des biens convenables\u00a0»', ref: 'Saint Jean Damascène', debut: 'l’élévation de l’âme', apres: 87, taille: 44, largeur: 1300 });
+  citation('r1-cit-damascene', t_ecrit + 0.2, t_mille - 0.6, { texte: '«\u00a0l’élévation de l’âme vers Dieu ou la demande à Dieu des biens convenables\u00a0»', ref: 'Saint Jean Damascène', debut: 'l’élévation de l’âme', apres: 87, taille: 46, largeur: 1300 });
   /* les deux membres de la définition : l'esprit qui s'élève, la main qui demande et reçoit */
-  F.scene({ id: 'r1b-definition', t0: t_prier - 0.6, t1: t_mille - 0.3, fonduEntree: 0.8, fonduFin: 0.8, dessine(c, s) {
+  F.scene({ id: 'r1b-definition', t0: t_prier + 0.15, t1: t_mille - 0.3, fonduEntree: 0.8, fonduFin: 0.8, dessine(c, s) {
     const t = s.t, Y = 810, X = 780, H = 330, SX = 1380, SY = 360;
     trace(c, [[420, Y], [1500, Y]], 1, { epaisseur: 1.6, alpha: 0.45, lueur: 0 });
     C.source(c, SX, SY, 34, t, { force: ap(t, t_prier - 0.4, 1), rayons: 0.6 });
@@ -517,11 +512,11 @@
     trace(c, F.cercle(hx + H * 0.27, cy + R - H * 0.05 + 0, H * 0.045, 24), 1, o);
     c.restore();
   }
-  const HOUPPIER = [[200, 340, 110], [320, 260, 140], [480, 250, 130], [620, 320, 100], [430, 360, 120], [300, 380, 90], [540, 400, 80]];
+  const HOUPPIER = [[160, 450, 110], [280, 370, 140], [440, 360, 130], [580, 430, 100], [390, 470, 120], [260, 490, 90], [500, 510, 80]];
   function marronnier(c, a) {
     c.save(); c.globalAlpha *= a;
-    trace(c, bezier([[300, 800], [318, 650], [300, 520], [330, 380]], 16), 1, { epaisseur: 2.2, alpha: 0.6, lueur: 0 });
-    trace(c, bezier([[360, 800], [350, 650], [372, 520], [360, 400]], 16), 1, { epaisseur: 2.2, alpha: 0.6, lueur: 0 });
+    trace(c, bezier([[260, 820], [278, 700], [262, 620], [290, 500]], 16), 1, { epaisseur: 2.2, alpha: 0.6, lueur: 0 });
+    trace(c, bezier([[320, 820], [310, 700], [332, 620], [320, 510]], 16), 1, { epaisseur: 2.2, alpha: 0.6, lueur: 0 });
     
     /* le feuillage : de grands lobes */
     /* le houppier : un seul contour, celui de l'ensemble des lobes (on garde de chaque lobe ce qui n'est dans aucun autre) */
@@ -538,17 +533,18 @@
     const t = s.t, Y = 820, X = 980, H = 320;
     const cit = fenetre(t, t_interieur + 0.9, t_joie + 0.6, 0.6, 0.8);           /* pendant la citation, la scène se met en retrait */
     const nuit = lisse(entre(t, t_nuit, t_nuit + 1.6));
-    c.save(); c.globalAlpha *= 1 - 0.4 * cit;
-    const jardin = (1 - 0.85 * nuit);
-    marronnier(c, ap(t, t_mille, 1.2) * jardin);
-    trace(c, [[160, Y], [1500, Y]], sortie(entre(t, t_mille - 0.3, t_mille + 1)), { epaisseur: 1.6, alpha: 0.5 * (1 - 0.6 * nuit), lueur: 0 });
+    c.save();
+    marronnier(c, ap(t, t_mille, 1.2));
+    trace(c, [[160, Y], [1500, Y]], sortie(entre(t, t_mille - 0.3, t_mille + 1)), { epaisseur: 1.6, alpha: 0.5, lueur: 0 });
     const pose = C.pose(CAHIER, REGARD, fenetre(t, t_regard, t_cri + 0.6, 0.6, 0.9));
     const g = geo(X, Y, H, pose, { tetiere: 'voile' });
-    fauteuil(c, g, H, ap(t, t_mille + 0.2, 1) * (1 - 0.55 * nuit));
+    fauteuil(c, g, H, ap(t, t_mille + 0.2, 1));
+    /* la nuit de la foi : le jardin s'éteint derrière un voile ; Thérèse reste */
+    C.voile(c, 0.8 * nuit);
     const p = C.personne(c, X, Y, H, pose, { tetiere: 'voile', alpha: ap(t, t_mille + 0.3, 1), prog: sortie(entre(t, t_mille + 0.2, t_carm + 0.8)) });
-    if (!p) { c.restore(); return; }
+    if (!p) { C.voile(c, 0.4 * cit); c.restore(); return; }
     /* le cahier sur ses genoux et le crayon */
-    c.save(); c.globalAlpha *= ap(t, t_carm, 0.8) * (1 - 0.6 * nuit);
+    c.save(); c.globalAlpha *= ap(t, t_carm, 0.8);
     const m = p.main; trace(c, [[m[0] - H * 0.1, m[1] + H * 0.03], [m[0] + H * 0.05, m[1] + H * 0.005]], 1, { epaisseur: 2.4, lueur: 3 });
     c.restore();
     /* « un élan du cœur » : son cœur s'allume ; dans la nuit de la foi, la lumière s'éteint, mais un fil continue de monter */
@@ -559,13 +555,14 @@
       const pts = [[p.coeur[0] + 6, p.coeur[1] - 6], [p.coeur[0] + 40, p.coeur[1] - 120], [p.coeur[0] + 70, p.coeur[1] - 300], [p.coeur[0] + 110, 40]];
       trace(c, bezier(pts, 30), fil, { couleur: COUL.creme, epaisseur: 1.6, alpha: 0.85, lueur: 6 });
     }
+    C.voile(c, 0.4 * cit);
     c.restore();
     const an = ap(t, t_th, 0.6) * (1 - cit) * (1 - nuit);
     etiquette(c, 'CARMEL DE LISIEUX · 1897', X + 130, 430, { alpha: ap(t, t_carm, 0.6) * (1 - cit) * (1 - nuit) });
     mot(c, 'Sainte Thérèse de l’Enfant-Jésus', X + 130, 380, { taille: 46, alpha: an });
-    etiquette(c, 'LA NUIT DE LA FOI', X - 330, 560, { alpha: ap(t, t_nuit + 0.4, 0.8), couleur: ATT });
+    etiquette(c, 'LA NUIT DE LA FOI', X + 290, 560, { alpha: ap(t, t_nuit + 0.4, 0.8), couleur: ATT });
   } });
-  citation('r2-cit-therese', t_interieur + 0.9, t_joie + 1.8, { texte: '«\u00a0Pour moi, la prière, c’est un élan du cœur, c’est un simple regard jeté vers le ciel, c’est un cri de reconnaissance et d’amour au sein de l’épreuve comme au sein de la joie.\u00a0»', ref: 'Sainte Thérèse de Lisieux', debut: 'Pour moi, la prière', apres: 105, taille: 40, largeur: 1560, y: 190 });
+  citation('r2-cit-therese', t_interieur + 0.9, t_joie + 1.8, { texte: '«\u00a0Pour moi, la prière, c’est un élan du cœur, c’est un simple regard jeté vers le ciel, c’est un cri de reconnaissance et d’amour au sein de l’épreuve comme au sein de la joie.\u00a0»', ref: 'Sainte Thérèse de Lisieux', debut: 'Pour moi, la prière', apres: 105, taille: 46, largeur: 1440, x: 1100, y: 205 });
 
   /* ── 3. Dieu commence (125,6 → 130,6) ── */
   const t_commence = Q('que la prière commence', 126), t_jean = Q('L’Évangile de Jean raconte', 128);
@@ -601,10 +598,11 @@
   F.scene({ id: 'r4-puits', t0: t_jean - 0.4, t1: t_deux - 0.2, fonduEntree: 1.0, fonduFin: 0.7, dessine(c, s) {
     const t = s.t;
     const hipH = PY - geo(0, PY, PH, ASSIS_P, {}).hanche[1];
-    const l = Math.round((hipH + 0.0 * PH) / 0.468), WX = 960, WY = PY - 5 - 0.16 * l;
+    /* le puits à l'échelle de l'homme : sa margelle arrive à la hauteur d'un siège */
+    const l = Math.round(hipH / 0.42), WX = 900, WY = PY;
     const cit = Math.max(fenetre(t, t_donne - 0.4, t_vive + 0.8, 0.5, 0.8), fenetre(t, t_aug + 0.2, t_deux + 0.6, 0.6, 0.8) * 0.6);
     const sortieScene = lisse(entre(t, t_deux, t_dsoifs + 0.2));
-    c.save(); c.globalAlpha *= (1 - 0.4 * cit);
+    c.save();
     /* le pays : les collines de Samarie au loin, le sol, le soleil de midi tout en haut */
     const pa = ap(t, t_jean - 0.3, 1.4);
     trace(c, bezier([[60, 600], [300, 560], [420, 520], [640, 540], [860, 560], [1000, 470], [1240, 450], [1480, 430], [1620, 520], [1860, 560]], 20), sortie(pa), { epaisseur: 1.5, alpha: 0.4, lueur: 0 });
@@ -614,8 +612,8 @@
     etiquette(c, 'EN SAMARIE · EN PLEIN MIDI', 300, 520, { alpha: ap(t, t_samarie, 0.6) * (1 - lisse(entre(t, t_donne - 1, t_donne))), couleur: ATT });
     /* le puits */
     C.puits(c, WX, WY, l, t, { prog: sortie(entre(t, t_jean, t_jean + 1.6)), alpha: 1 });
-    /* Jésus arrive en marchant, puis s'assied sur la margelle */
-    const seatX = WX - l * 0.28;
+    /* Jésus arrive en marchant, puis s'assied de côté sur le rebord de la margelle, le dos à l'ouverture, les jambes à l'extérieur */
+    const seatX = WX + l * 0.39;
     const uM = entre(t, t_jean + 0.2, t_assied + 0.3), xj = mix(260, seatX, sortie(uM));
     const assis = lisse(entre(t, t_assied + 0.2, t_assied + 1.1));
     const tourne = lisse(entre(t, t_premier - 0.3, t_premier + 0.5));
@@ -623,30 +621,40 @@
     if (uM < 1) { pj = 'marche'; opts.marche = (t * 1.5) % 2; }
     else pj = C.pose(C.pose('debout', ASSIS_P, assis), ASSIS_P2, tourne);
     const jx = uM < 1 ? xj : seatX;
-    const J = C.personne(c, jx, PY + (assis > 0 ? 6 * assis : 0), PH, pj, opts);
+    const J = C.personne(c, jx, PY, PH, pj, opts);
     /* il parle le premier : quelques ondes, en crème, vont vers la femme */
     const par = fenetre(t, t_premier + 0.3, t_ajoute + 0.2, 0.3, 0.6);
     if (par > 0 && J) for (let k = 0; k < 3; k++) { const u = ((t - t_premier) * 0.9 + k / 3) % 1, r = 20 + u * 60; c.save(); c.globalAlpha *= par * (1 - u); c.strokeStyle = COUL.creme; c.lineWidth = 2; c.beginPath(); c.arc(J.tete[0] + 10, J.tete[1] + 8, r, -0.5, 0.5); c.stroke(); c.restore(); }
     /* la femme vient puiser, sa cruche sur la tête */
     const af = ap(t, t_femme - 0.6, 0.8);
     if (af > 0) {
-      const u = entre(t, t_femme - 0.6, t_premier + 0.2), xf = mix(1880, WX + l * 0.95, sortie(u));
+      const u = entre(t, t_femme - 0.6, t_premier + 0.2), xf = mix(1880, WX + l * 1.62, sortie(u));
       const pose = u < 1 ? PORTE : C.pose({ ...C.POSES.debout, bp: PORTE.bp }, TIENT, lisse(entre(t, t_donne - 0.6, t_donne + 0.4)));
       const p = C.personne(c, xf, PY, PH * 0.94, pose, { tetiere: 'voile', sens: -1, alpha: af, marche: u < 1 ? (t * 1.5 + 0.5) % 2 : null });
       /* la cruche suit la main */
       const ch = PH * 0.2, desc = u < 1 ? 0 : lisse(entre(t, t_donne - 0.6, t_donne + 0.4));
       const surTete = [p.tete[0] + 4, p.tete[1] - PH * 0.06];
       const enMain = [p.main[0], p.main[1] + ch * 0.45];
-      cruche(c, mix(surTete[0], enMain[0], desc), mix(surTete[1], enMain[1], desc), ch, af);
-      F4.femme = p;
+      const cx = mix(surTete[0], enMain[0], desc), cy = mix(surTete[1], enMain[1], desc);
+      cruche(c, cx, cy, ch, af);
+      F4.femme = p; F4.col = [cx, cy - ch];
     }
-    /* « celui qui veut donner » : l'eau vive coule de Jésus vers elle */
+    /* « celui qui veut donner » : l'eau vive naît de Jésus et coule vers elle, en plusieurs fils ; des gouttes tombent dans la cruche, où l'eau frémit */
     const ev = entre(t, t_celui + 0.6, t_veut + 0.8);
-    if (ev > 0 && J && F4.femme) {
-      const a = [J.coeur[0] + 20, J.coeur[1]], b = [F4.femme.main[0] - 10, F4.femme.main[1] + 10];
-      const pts = bezier([a, [a[0] + 120, a[1] - 160], [b[0] - 160, b[1] - 200], b], 40);
-      C.eau(c, pts, t, { prog: sortie(ev), largeur: 9, alpha: 1 - sortieScene });
+    if (ev > 0 && J && F4.col) {
+      const a = [J.coeur[0] + 14, J.coeur[1] - 4], b = [F4.col[0], F4.col[1] - 6];
+      [[0, 9, 1], [-14, 5, 0.75], [12, 4, 0.7]].forEach(([d, w, al], k) => {
+        const pts = bezier([[a[0], a[1] + k * 4], [a[0] + 110, a[1] - 150 + d], [b[0] - 120, b[1] - 170 + d], [b[0] + d * 0.3, b[1]]], 36);
+        C.eau(c, pts, t + k * 0.7, { prog: sortie(clamp(ev * 1.15 - k * 0.08)), largeur: w, alpha: al });
+      });
+      const arrive = lisse(entre(t, t_veut, t_veut + 0.8));
+      if (arrive > 0) {
+        for (let k = 0; k < 6; k++) { const u = ((t * 1.1 + k / 6) % 1); c.save(); c.globalAlpha *= arrive * Math.sin(u * Math.PI); c.fillStyle = COUL.creme; c.beginPath(); c.ellipse(b[0] + (k % 3 - 1) * 5, b[1] - 34 + u * 34, 2.2, 4, 0, 0, Math.PI * 2); c.fill(); c.restore(); }
+        for (let k = 0; k < 2; k++) { const u = ((t * 0.8 + k / 2) % 1); c.save(); c.globalAlpha *= arrive * (1 - u) * 0.9; c.strokeStyle = COUL.creme; c.lineWidth = 1.6; c.beginPath(); c.ellipse(b[0], b[1] + 8, 4 + u * 22, 1.5 + u * 5, 0, 0, Math.PI * 2); c.stroke(); c.restore(); }
+        lueur(c, b[0], b[1] + 8, 50, CREME_RGB, 0.3 * arrive);
+      }
     }
+    C.voile(c, 0.4 * cit);
     c.restore();
     /* saint Augustin : la phrase posée, avec son nom */
     const aa = ap(t, t_aug, 0.6) * (1 - lisse(entre(t, t_dsoifs, t_dsoifs + 0.8)));
@@ -661,8 +669,8 @@
     }
   } });
   const F4 = {};
-  citation('r4-cit-47', t_donne - 0.4, t_ajoute - 0.3, { texte: '«\u00a0Donne-moi à boire.\u00a0»', ref: 'Jean 4:7', debut: 'Donne-moi à boire', apres: 138.5, taille: 48, y: 150 });
-  citation('r4-cit-410', t_ajoute + 0.6, t_vive + 2.2, { texte: '«\u00a0Si tu savais le don de Dieu, et qui est celui qui te dit\u00a0: “Donne-moi à boire”, c’est toi qui l’aurais prié, et il t’aurait donné de l’eau vive.\u00a0»', ref: 'Jean 4:10', debut: 'Si tu savais le don', apres: 141, taille: 42, largeur: 1500, y: 175 });
+  citation('r4-cit-47', t_donne - 0.4, t_ajoute - 0.3, { texte: '«\u00a0Donne-moi à boire.\u00a0»', ref: 'Jean 4:7', debut: 'Donne-moi à boire', apres: 138.5, taille: 50, y: 150 });
+  citation('r4-cit-410', t_ajoute + 0.6, t_vive + 2.2, { texte: '«\u00a0Si tu savais le don de Dieu, et qui est celui qui te dit\u00a0: “Donne-moi à boire”, c’est toi qui l’aurais prié, et il t’aurait donné de l’eau vive.\u00a0»', ref: 'Jean 4:10', debut: 'Si tu savais le don', apres: 141, taille: 46, largeur: 1500, y: 185 });
 
 
   /* ── 5. Les deux soifs, le cœur, l'Esprit (161,4 → 203,2) ── */
@@ -700,7 +708,7 @@
     /* la source : Dieu cherche l'homme le premier, puis son rayon atteint le cœur */
     const att = sortie(entre(t, t_attend, t_attend + 1.2));
     const fS = aS * (1 - 0.6 * fenetre(t, t_paul, t_esf + 0.6, 0.6, 0.8));
-    C.source(c, SR[0], SR[1], 38, t, { force: fS, rayons: 0.8 }); rayon(c, SR, H0, att, t, { force: fS, impulsions: ap(t, t_attend + 1, 1) });
+    C.source(c, SR[0], SR[1], 38, t, { force: fS, rayons: 0.8 }); rayon(c, SR, H0, att, t, { force: aS * (1 - fenetre(t, t_paul - 0.6, t_esf + 2, 0.6, 0.6)), impulsions: ap(t, t_attend + 1, 1) });
     /* le cœur : il naît au point de rencontre, puis entre dans la poitrine */
     const ac = ap(t, t_rencontre + 0.5, 0.8);
     if (ac > 0) {
@@ -712,12 +720,12 @@
       if (sen > 0) for (let k = 0; k < 7; k++) { const q = k / 7 * Math.PI * 2 + t * 0.6, rr = r * (2 + 0.3 * Math.sin(t * 2 + k)); lueur(c, Mx + Math.cos(q) * rr, My + Math.sin(q) * rr, 9, CREME_RGB, 0.8 * sen); }
       /* l'Esprit, dans ce cœur */
       const es = ap(t, t_quelquun, 1.2);
-      if (es > 0) C.esprit(c, Mx, My + 2, r * 1.25, t, { force: es * (1 + 0.6 * fenetre(t, t_gemis, t_gemis + 1.4, 0.3, 0.8)) });
+      if (es > 0) C.esprit(c, Mx - 26, My - 4, 46, t, { force: es * (1.4 + 0.6 * fenetre(t, t_gemis, t_gemis + 1.4, 0.3, 0.8)) });
     }
     c.restore();
     etiquette(c, 'LE CŒUR · LE FOND DE LA PERSONNE', 1500, 230, { alpha: ap(t, t_fond, 0.6) * (1 - lisse(entre(t, t_paul - 0.3, t_paul + 0.3))) });
   } });
-  citation('r5-cit-romains', t_paul + 0.2, t_esf + 1.0, { texte: '«\u00a0l’Esprit vient au secours de notre faiblesse, car nous ne savons pas ce que nous devons demander pour prier comme il faut\u00a0; mais l’Esprit lui-même intercède pour nous par des gémissements inexprimables.\u00a0»', ref: 'Romains 8:26', debut: 'l’Esprit vient au secours', apres: 188, taille: 40, largeur: 1150, x: 760, y: 200 });
+  citation('r5-cit-romains', t_paul + 0.2, t_esf + 1.0, { texte: '«\u00a0L’Esprit vient au secours de notre faiblesse, car nous ne savons pas ce que nous devons demander pour prier comme il faut\u00a0; mais l’Esprit lui-même intercède pour nous par des gémissements inexprimables.\u00a0»', ref: 'Romains 8:26', debut: 'l’Esprit vient au secours', apres: 188, taille: 46, largeur: 1180, x: 740, y: 235 });
 
   /* ── 6. La main du maître et celle de l'élève ; le mot « Père » (201,6 → 212,6) ── */
   const t_guide = Q('guide la main de son élève', 202.5), t_cate2 = Q('Le Catéchisme l’appelle le maître intérieur', 204.5), t_inter = Q('intérieur de la prière', 206.5);
@@ -726,77 +734,96 @@
      (a, b) : a le long du crayon depuis la pointe, b vers le dos de la main ; S la longueur de la main */
   const chaikin = (p, n = 2) => { let q = p; for (let k = 0; k < n; k++) { const r = []; for (let i = 0; i < q.length; i++) { const A = q[i], B = q[(i + 1) % q.length]; r.push([0.75 * A[0] + 0.25 * B[0], 0.75 * A[1] + 0.25 * B[1]], [0.25 * A[0] + 0.75 * B[0], 0.25 * A[1] + 0.75 * B[1]]); } q = r; } return q; };
   const ell = (a, b, ra, rb, n = 20) => { const p = []; for (let k = 0; k < n; k++) { const q = k / n * Math.PI * 2; p.push([a + Math.cos(q) * ra, b + Math.sin(q) * rb]); } return p; };
+  /* une main droite qui tient un crayon, vue du côté du pouce, posée sur la feuille ;
+     coordonnées en longueur de main depuis la pointe du crayon, x vers la droite, y vers le bas */
+  const lisser = p => chaikin(p, 3);
   const MAIN_F = {
-    manche: [[0.84, 0.07], [2.6, 0.9], [2.3, 1.45], [0.8, 0.39]],
-    crayon: [[0, 0], [0.07, -0.017], [0.86, -0.021], [0.88, 0], [0.86, 0.021], [0.07, 0.017]],
-    /* l'annulaire et l'auriculaire repliés sous la paume */
-    replies: [chaikin([[0.47, 0.17], [0.37, 0.16], [0.33, 0.22], [0.37, 0.27], [0.47, 0.26]]), chaikin([[0.5, 0.25], [0.41, 0.26], [0.39, 0.32], [0.43, 0.36], [0.52, 0.33]])],
-    /* le dos de la main : du poignet aux jointures */
-    dos: chaikin([[0.84, 0.07], [0.68, 0.0], [0.5, -0.04], [0.43, 0.0], [0.41, 0.1], [0.42, 0.2], [0.46, 0.3], [0.54, 0.36], [0.7, 0.4], [0.84, 0.39], [0.88, 0.24]], 3),
-    /* le majeur, plié, dont le bout soutient le crayon */
-    majeur: chaikin([[0.44, 0.05], [0.34, 0.045], [0.26, 0.05], [0.22, 0.06], [0.23, 0.09], [0.3, 0.1], [0.44, 0.12]]),
-    /* le pouce, de l'autre côté du crayon */
-    pouce: chaikin([[0.7, 0.02], [0.6, -0.07], [0.42, -0.1], [0.26, -0.085], [0.19, -0.06], [0.2, -0.03], [0.3, -0.03], [0.46, -0.03], [0.6, 0.0]]),
-    /* l'index, allongé sur le crayon jusqu'à la pointe */
-    index: chaikin([[0.5, -0.04], [0.38, -0.042], [0.26, -0.035], [0.15, -0.024], [0.1, -0.006], [0.11, 0.016], [0.17, 0.028], [0.28, 0.035], [0.4, 0.045], [0.48, 0.05]]),
+    /* l'avant-bras et la manche, qui sortent de l'image à droite */
+    manche: [[0.92, -0.36], [3.6, -0.3], [3.6, 0.22], [0.92, 0.08]],
+    /* l'annulaire et l'auriculaire, repliés sous la paume, posés sur la feuille */
+    replies: [lisser([[0.58, -0.02], [0.47, -0.01], [0.4, 0.02], [0.42, 0.06], [0.52, 0.06], [0.62, 0.04]]), lisser([[0.7, 0.0], [0.6, 0.03], [0.55, 0.07], [0.6, 0.1], [0.7, 0.09], [0.78, 0.05]])],
+    /* le dos de la main et la paume, du poignet aux jointures */
+    paume: lisser([[0.5, -0.44], [0.64, -0.47], [0.8, -0.42], [0.96, -0.36], [0.98, -0.12], [0.96, 0.06], [0.82, 0.07], [0.66, 0.04], [0.54, 0.0], [0.45, -0.1], [0.43, -0.26]]),
+    /* le majeur, sous le crayon, dont le bout le soutient près de la pointe */
+    majeur: lisser([[0.5, -0.2], [0.38, -0.17], [0.26, -0.12], [0.16, -0.08], [0.12, -0.06], [0.13, -0.03], [0.2, -0.04], [0.32, -0.07], [0.44, -0.08], [0.52, -0.08]]),
+    /* le pouce, opposé à l'index, qui presse le crayon de côté */
+    pouce: lisser([[0.66, -0.26], [0.52, -0.26], [0.38, -0.22], [0.27, -0.18], [0.2, -0.15], [0.18, -0.11], [0.23, -0.1], [0.34, -0.12], [0.48, -0.13], [0.64, -0.12]]),
+    /* l'index, posé sur le crayon, la phalange relevée */
+    index: lisser([[0.6, -0.49], [0.47, -0.46], [0.36, -0.41], [0.27, -0.33], [0.19, -0.23], [0.13, -0.16], [0.11, -0.12], [0.14, -0.1], [0.2, -0.13], [0.28, -0.21], [0.37, -0.29], [0.48, -0.34], [0.6, -0.36]]),
   };
-  function main(c, tip, S, ang, o = {}) {
-    const d = [Math.cos(ang), Math.sin(ang)], n = [-d[1], d[0]];
-    const E = ([a, b]) => [tip[0] + (a * d[0] + b * n[0]) * S, tip[1] + (a * d[1] + b * n[1]) * S];
+  /* le crayon : de la pointe (0, 0) vers le haut et la droite */
+  const CR_D = [0.8, -0.6], CR_N = [0.6, 0.8];
+  const crayonF = (() => { const P = (a, b) => [CR_D[0] * a + CR_N[0] * b, CR_D[1] * a + CR_N[1] * b]; return [P(0, 0), P(0.08, -0.018), P(0.98, -0.02), P(1.0, 0), P(0.98, 0.02), P(0.08, 0.018)]; })();
+  function main(c, tip, S, o = {}) {
+    const E = ([x, y]) => [tip[0] + x * S, tip[1] + y * S];
     const a0 = o.alpha == null ? 1 : o.alpha, lum = o.lumineuse;
     const forme = (pts) => {
       const q = pts.map(E);
       c.save(); c.globalAlpha *= a0;
       c.beginPath(); q.forEach(([x, y], k) => k ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath();
-      if (lum) { c.fillStyle = `rgba(${CREME_RGB},0.12)`; c.fill(); }
-      else { c.lineJoin = 'round'; c.lineWidth = 3.6; c.strokeStyle = '#fff'; c.shadowColor = '#fff'; c.shadowBlur = 5; c.stroke(); c.shadowBlur = 0; c.fillStyle = '#000'; c.fill(); }
+      c.lineJoin = 'round';
+      if (lum) { c.fillStyle = `rgba(${CREME_RGB},0.06)`; c.fill(); c.lineWidth = 2.6; c.strokeStyle = 'rgba(211,174,106,0.85)'; c.stroke(); }
+      else { c.lineWidth = 3.4; c.strokeStyle = '#fff'; c.stroke(); c.fillStyle = '#000'; c.fill(); }
       c.restore();
     };
     if (lum) {
-      /* la main de lumière : une seule forme douce, sans contour, qui enveloppe celle de l'élève */
-      c.save(); c.globalAlpha *= a0; const g = E([0.5, 0.15]); lueur(c, g[0], g[1], S * 0.6, CREME_RGB, 0.3); c.restore();
-      [MAIN_F.manche, MAIN_F.dos, MAIN_F.pouce, MAIN_F.index, MAIN_F.majeur].forEach(forme);
-      return E([0.6, 0.18]);
+      /* la main de lumière : les contours seuls, en crème doux, avec une lueur posée une seule fois */
+      const g = E([0.55, -0.2]); c.save(); c.globalAlpha *= a0; lueur(c, g[0], g[1], S * 0.75, CREME_RGB, 0.22); c.restore();
+      [MAIN_F.manche, MAIN_F.paume, MAIN_F.majeur, MAIN_F.pouce, MAIN_F.index].forEach(forme);
+      return E([0.6, -0.2]);
     }
-    forme(MAIN_F.manche); trace(c, [[1.25, 0.32], [1.12, 0.62]].map(E), 1, { epaisseur: 1.6, alpha: a0 * 0.7, lueur: 0 });   /* le bord de la manche */
-    forme(MAIN_F.crayon); trace(c, [[0.07, -0.017], [0.07, 0.017]].map(E), 1, { epaisseur: 1.4, alpha: a0 * 0.7, lueur: 0 });
+    forme(MAIN_F.manche);
+    trace(c, [[1.08, -0.36], [1.08, 0.12]].map(E), 1, { epaisseur: 1.6, alpha: a0 * 0.7, lueur: 0 });       /* le bord de la manche */
     MAIN_F.replies.forEach(forme);
-    forme(MAIN_F.dos);
-    forme(MAIN_F.majeur); forme(MAIN_F.pouce); forme(MAIN_F.index);
-    /* les jointures et l'ongle */
-    const fin = { epaisseur: 1.1, alpha: a0 * 0.5, lueur: 0 };
-    trace(c, [[0.115, -0.01], [0.14, -0.014], [0.155, 0.002], [0.14, 0.018], [0.115, 0.014]].map(E), 1, fin);
-    trace(c, [[0.3, -0.034], [0.29, 0.034]].map(E), 1, fin); trace(c, [[0.4, -0.04], [0.395, 0.044]].map(E), 1, fin);
-    trace(c, [[0.36, -0.03], [0.37, -0.095]].map(E), 1, fin);
-    return E([0.6, 0.18]);
+    forme(MAIN_F.paume);
+    forme(MAIN_F.majeur);
+    forme(crayonF);
+    trace(c, [[0.064, -0.059], [0.075, -0.045]].map(E), 1, { epaisseur: 1.2, alpha: a0 * 0.7, lueur: 0 });
+    forme(MAIN_F.pouce); forme(MAIN_F.index);
+    /* les plis des jointures et l'ongle de l'index */
+    const fin = { epaisseur: 1.2, alpha: a0 * 0.55, lueur: 0 };
+    trace(c, [[0.25, -0.31], [0.31, -0.25]].map(E), 1, fin); trace(c, [[0.36, -0.4], [0.4, -0.31]].map(E), 1, fin);
+    trace(c, lisser([[0.13, -0.15], [0.16, -0.17], [0.18, -0.14], [0.155, -0.12]]).map(E), 1, fin);
+    trace(c, [[0.3, -0.19], [0.33, -0.13]].map(E), 1, fin);
+    trace(c, [[0.66, -0.46], [0.74, -0.38], [0.8, -0.34]].map(E), 1, { ...fin, alpha: a0 * 0.35 });
+    return E([0.6, -0.2]);
   }
-  const PERE_X = 960, PERE_Y = 560, PERE_T = 150;
+  /* « Père » s'écrit d'abord à la main sur la ligne du cahier, puis se lève du papier, en Inter crème (C.pere) */
+  const PERE_X = 960, PERE_Y = 400, PERE_T = 150;
+  const ECR = { x0: 720, y: 600, taille: 84 };
   F.scene({ id: 'r6-main', t0: t_comme - 0.1, t1: t_bapt + 0.1, fonduEntree: 0.9, fonduFin: 0.01, dessine(c, s) {
-    const t = s.t, fin = 1 - lisse(entre(t, t_PERE + 0.5, t_bapt + 0.1));
-    /* la feuille, vue de dessus */
+    const t = s.t, fin = 1 - lisse(entre(t, t_PERE + 0.4, t_bapt + 0.1));
+    /* la feuille, vue de dessus, et ses lignes */
     c.save(); c.globalAlpha *= fin;
-    const fe = [[560, 250], [1380, 226], [1400, 760], [580, 784]];
+    const fe = [[470, 250], [1450, 232], [1462, 800], [484, 812]];
     c.fillStyle = 'rgba(255,255,255,0.03)'; c.beginPath(); fe.forEach(([x, y], k) => k ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); c.fill();
     trace(c, fe.concat([fe[0]]), 1, { epaisseur: 1.8, alpha: 0.6, lueur: 0 });
-    for (let k = 0; k < 6; k++) trace(c, [[620, 300 + k * 80 + 0], [1340, 280 + k * 80]], 1, { epaisseur: 1, alpha: 0.13, lueur: 0 });
+    for (let k = 0; k < 6; k++) trace(c, [[520, 360 + k * 80 + 1], [1410, 342 + k * 80]], 1, { epaisseur: 1, alpha: 0.13, lueur: 0 });
     c.restore();
-    /* le mot s'écrit sous la main guidée */
-    const pr = entre(t, t_unmot + 0.1, t_PERE + 0.6);
-    const L = F.largeur(c, 'Père', { police: 'inter', poids: 500, taille: PERE_T }), x0 = PERE_X - L / 2;
-    if (pr > 0) C.pere(c, PERE_X, PERE_Y, PERE_T, { prog: pr });
-    /* la pointe du crayon suit la lettre en train de s'écrire, avec un petit mouvement d'écriture */
-    const tip = [x0 + L * pr + (pr > 0 && pr < 1 ? Math.sin(t * 18) * 6 : 0), PERE_Y - 30 + (pr > 0 && pr < 1 ? Math.cos(t * 14) * 18 : 0)];
-    if (pr >= 1) tip[0] = x0 + L + 20;
-    const ang = -0.72;
+    /* le mot écrit à la pointe du crayon : on le découvre de gauche à droite, à mesure que la pointe avance */
+    const pr = entre(t, t_unmot + 0.15, t_PERE + 0.55);
+    const o = { police: 'literata', italique: true, taille: ECR.taille, poids: 400 }, L = F.largeur(c, 'Père', o);
+    if (pr > 0) {
+      c.save(); c.globalAlpha *= fin; c.beginPath(); c.rect(ECR.x0 - 10, ECR.y - 120, L * pr + 10, 160); c.clip();
+      texte(c, 'Père', ECR.x0, ECR.y, { ...o, align: 'left', couleur: '#fff' });
+      c.restore();
+    }
+    /* puis le mot se lève du papier et devient « Père » */
+    const leve = sortie(entre(t, t_PERE + 0.35, t_bapt + 0.1));
+    if (leve > 0) C.pere(c, mix(ECR.x0 + L / 2, PERE_X, leve), mix(ECR.y, PERE_Y, leve), mix(ECR.taille, PERE_T, leve), { alpha: lisse(leve * 2) });
+    /* la pointe suit le trait : petites boucles de l'écriture, puis elle se lève */
+    const ec = pr > 0 && pr < 1;
+    const tip = [ECR.x0 + L * pr + (ec ? Math.sin(t * 21) * 5 : 0), ECR.y - 22 + (ec ? Math.cos(t * 17) * 24 : 0) - (pr >= 1 ? 30 * lisse(entre(t, t_PERE + 0.5, t_PERE + 0.9)) : 0)];
     const am = ap(t, t_comme - 0.1, 0.8) * fin;
-    const centre = main(c, tip, 300, ang, { alpha: am });
-    /* la main du maître : une main de lumière posée sur celle de l'élève ; au « maître intérieur », elle entre en elle */
+    const S = 330;
+    const centre = main(c, tip, S, { alpha: am });
+    /* la main du maître : une main de lumière, un peu plus grande, posée sur celle de l'élève ; au « maître intérieur », elle entre en elle */
     const entre1 = lisse(entre(t, t_inter - 0.2, t_inter + 1.2));
-    const al = ap(t, t_guide - 0.1, 0.8) * (1 - entre1) * fin;
-    if (al > 0) { const k = mix(1.12, 1.0, entre1); main(c, [tip[0] - 10 * (1 - entre1), tip[1] - 6 * (1 - entre1)], 300 * k, ang, { alpha: al, lumineuse: true }); }
-    const es = ap(t, t_guide - 0.1, 0.8) * fin;
-    if (es > 0) C.esprit(c, centre[0] + 10, centre[1] - 10, mix(70, 46, entre1), t, { force: es * mix(1, 0.7, entre1) });
-    etiquette(c, 'LE MAÎTRE INTÉRIEUR', 960, 860, { alpha: ap(t, t_inter, 0.6) * (1 - lisse(entre(t, t_cemaitre, t_cemaitre + 0.6))) });
+    const al = ap(t, t_guide - 0.2, 0.8) * (1 - entre1) * fin;
+    if (al > 0) main(c, [tip[0] - 12 * (1 - entre1), tip[1] - 8 * (1 - entre1)], S * mix(1.1, 1.0, entre1), { alpha: al, lumineuse: true });
+    const es = ap(t, t_guide - 0.2, 0.8) * fin;
+    if (es > 0) C.esprit(c, centre[0], centre[1] - 10, mix(80, 50, entre1), t, { force: es * mix(1, 0.75, entre1) });
+    etiquette(c, 'LE MAÎTRE INTÉRIEUR', 960, 180, { alpha: ap(t, t_inter, 0.6) * (1 - lisse(entre(t, t_cemaitre, t_cemaitre + 0.6))) });
   } });
 
   /* ── 7. Enfants de Dieu ; Abba ; vers le Père, par le Fils, dans l'Esprit ; Jésus, l'Esprit, Marie (212,5 → 257,2) ── */
@@ -807,17 +834,8 @@
   const t_aussi = Q('On peut aussi prier Jésus', 240), t_nom = Q('en redisant son nom', 242), t_sauve = Q('le Seigneur sauve', 244.5);
   const t_appeler = Q('appeler l’Esprit', 246), t_viens = Q('Viens', 248.5), t_marie = Q('Et l’on peut prier avec Marie', 249.5), t_pourn = Q('prier pour nous', 253), t_jvsm = Q('Je vous salue Marie', 255);
   const t_cote = Q('Du côté de l’homme', 256.5);
-  const GY = 800, PX = 640, JX = 1060, SX = 1580, SY = 250;
-  const CIT_GAL = { texte: '«\u00a0Dieu a envoyé dans nos cœurs l’Esprit de son Fils, qui crie\u00a0: “Abba\u00a0! Père\u00a0!”\u00a0»', ref: 'Galates 4:6', debut: 'Dieu a envoyé dans nos cœurs', apres: 221, taille: 40, largeur: 1100, x: 720, y: 160 };
-  function coquille(c, x, y, r, a) {
-    /* une coquille Saint-Jacques, signe du baptême, d'où l'eau se verse */
-    const p = []; for (let k = 0; k <= 20; k++) { const q = Math.PI * (0.15 + 0.7 * k / 20); p.push([x + Math.cos(q + Math.PI) * r, y - Math.sin(q + Math.PI) * r * 0.75]); }
-    c.save(); c.globalAlpha *= a; c.translate(x, y); c.rotate(0.5); c.translate(-x, -y);
-    c.fillStyle = '#000'; c.beginPath(); c.moveTo(x, y); p.forEach(([u, v]) => c.lineTo(u, v)); c.closePath(); c.fill();
-    trace(c, [[x, y]].concat(p).concat([[x, y]]), 1, { epaisseur: 2, lueur: 4 });
-    for (let k = 1; k < 6; k++) trace(c, [[x, y], p[Math.round(k * 20 / 6)]], 1, { epaisseur: 1, alpha: 0.6, lueur: 0 });
-    c.restore();
-  }
+  const GY = 760, PX = 640, JX = 1200, SX = 1660, SY = 230;
+  const CIT_GAL = { texte: '«\u00a0Dieu a envoyé dans nos cœurs l’Esprit de son Fils, qui crie\u00a0: “Abba\u00a0! Père\u00a0!”\u00a0»', ref: 'Galates 4:6', debut: 'Dieu a envoyé dans nos cœurs', apres: 221, taille: 46, largeur: 1150, x: 740, y: 150 };
   F.scene({ id: 'r7-pere', t0: t_bapt + 0.1, t1: t_cote - 0.3, fonduEntree: 0.01, fonduFin: 0.7, dessine(c, s) {
     const t = s.t, apS = ap(t, t_bapt, 1);
     /* le sol, la source (le Père) */
@@ -834,9 +852,11 @@
     /* l'eau du baptême versée sur la tête */
     const bap = fenetre(t, t_bapt + 0.1, t_uni + 0.3, 0.4, 0.6);
     if (bap > 0) {
-      const hx = P.tete[0] + 8, hy = P.tete[1] - 30;
-      coquille(c, hx + 30, hy - 110, 46, bap);
-      for (let k = 0; k < 9; k++) { const u = ((t - t_bapt) * 1.6 + k / 9) % 1; c.save(); c.globalAlpha *= bap * 0.85 * Math.sin(u * Math.PI); c.fillStyle = '#fff'; c.beginPath(); c.ellipse(hx + 14 - u * 12 + (k % 3) * 3, hy - 90 + u * 95, 2.2, 4.5, 0, 0, Math.PI * 2); c.fill(); c.restore(); }
+      /* l'eau seule descend sur la tête, en un mince filet et des gouttes */
+      const hx = P.tete[0] + 6, hy = P.tete[1] - 26;
+      trace(c, [[hx + 4, hy - 190], [hx, hy]], 1, { epaisseur: 1.6, alpha: bap * 0.5, lueur: 0 });
+      for (let k = 0; k < 10; k++) { const u = ((t - t_bapt) * 1.4 + k / 10) % 1; c.save(); c.globalAlpha *= bap * 0.9 * Math.sin(u * Math.PI); c.fillStyle = '#fff'; c.beginPath(); c.ellipse(hx + (k % 3 - 1) * 4, hy - 190 + u * 190, 2.2, 4.5, 0, 0, Math.PI * 2); c.fill(); c.restore(); }
+      for (let k = 0; k < 4; k++) { const u = ((t - t_bapt) * 1.2 + k / 4) % 1; c.save(); c.globalAlpha *= bap * (1 - u); c.fillStyle = '#fff'; c.beginPath(); c.arc(hx + (k % 2 ? 1 : -1) * (10 + u * 26), hy + 6 + u * u * 40, 2, 0, Math.PI * 2); c.fill(); c.restore(); }
     }
     /* le Père se donne au Fils ; et, par le Fils, à celui qui devient enfant par adoption */
     const ray2 = sortie(entre(t, t_enfant - 0.2, t_enfant + 1.0)) * (1 - lisse(entre(t, t_mvt, t_mvt + 1)));
@@ -858,19 +878,23 @@
         }
       }
       /* l'Esprit dans le cœur */
-      const es = ap(t, t_coeurs, 1);
-      if (es > 0) C.esprit(c, P.coeur[0], P.coeur[1], 28, t, { force: es * (1 + 0.8 * fenetre(t, t_appeler + 1, t_viens + 1.2, 0.5, 0.8)) });
-      /* « Viens » */
+      /* l'Esprit dans le cœur, en avant du buste : il s'avive quand la voix le nomme, et quand on l'appelle */
+      const es = ap(t, t_coeurs, 1), EX = P.coeur[0] + 34, EY = P.coeur[1] + 6;
+      const vif = Math.max(fenetre(t, t_dansE - 0.1, t_dansE + 1.2, 0.3, 0.8), fenetre(t, t_appeler + 0.8, t_viens + 1.4, 0.5, 0.8));
+      if (es > 0) C.esprit(c, EX, EY, 60 + 16 * vif, t, { force: es * (1.5 + 0.9 * vif) });
+      const aE = ap(t, t_dansE, 0.5);
+      etiquette(c, 'DANS L’ESPRIT', EX + 76, EY + 92, { alpha: aE, align: 'left' }); etiquette(c, 'SAINT', EX + 76, EY + 132, { alpha: aE, align: 'left' });
+      /* « Viens », dit à l'Esprit, près de sa lumière */
       const vi = fenetre(t, t_viens - 0.3, t_marie + 0.4, 0.5, 0.8);
-      if (vi > 0) mot(c, '«\u00a0Viens\u00a0»', P.tete[0] + 10, P.tete[1] - 150, { taille: 50, couleur: COUL.creme, alpha: vi, lueur: 12 });
+      if (vi > 0) mot(c, '«\u00a0Viens\u00a0»', EX + 170, EY - 40, { taille: 50, couleur: COUL.creme, alpha: vi, lueur: 12 });
       /* son nom : Jésus, « le Seigneur sauve » */
       const nj = fenetre(t, t_nom, t_appeler + 0.6, 0.6, 0.8), hb = ap(t, t_sauve - 0.2, 0.6) * nj;
       if (nj > 0) {
-        const y0 = 300;
-        mot(c, 'Jésus', JX, y0, { taille: 56, couleur: COUL.creme, alpha: nj, lueur: 10 });
+        const y0 = 290, NX = 940;
+        mot(c, 'Jésus', NX, y0, { taille: 56, couleur: COUL.creme, alpha: nj, lueur: 10 });
         if (hb > 0) {
-          const parts = [['HÉBREU', { police: 'mono', taille: 24, espace: 4, couleur: COUL.creme }], ['  ·  ', { police: 'mono', taille: 24, couleur: ATT }], ['יֵשׁוּעַ', { police: 'hebreu', poids: 500, taille: 44 }], ['  ·  ', { police: 'mono', taille: 24, couleur: ATT }], ['Yeshoua', { police: 'literata', italique: true, taille: 38 }], ['  ·  ', { police: 'mono', taille: 24, couleur: ATT }], ['«\u00a0le Seigneur sauve\u00a0»', { police: 'inter', taille: 36 }]];
-          const ws = parts.map(([tx, o]) => F.largeur(c, tx, o)), W = ws.reduce((a, b) => a + b, 0); let x = JX - W / 2;
+          const parts = [['HÉBREU', { police: 'mono', taille: 30, espace: 4, couleur: COUL.creme }], ['  ·  ', { police: 'mono', taille: 30, couleur: ATT }], ['יֵשׁוּעַ', { police: 'hebreu', poids: 500, taille: 48 }], ['  ·  ', { police: 'mono', taille: 30, couleur: ATT }], ['Yeshoua', { police: 'literata', italique: true, taille: 40 }], ['  ·  ', { police: 'mono', taille: 30, couleur: ATT }], ['«\u00a0le Seigneur sauve\u00a0»', { police: 'inter', taille: 36 }]];
+          const ws = parts.map(([tx, o]) => F.largeur(c, tx, o)), W = ws.reduce((a, b) => a + b, 0); let x = NX - W / 2;
           parts.forEach(([tx, o], k) => { texte(c, tx, x, y0 + 64, { ...o, align: 'left', alpha: hb, couleur: o.couleur || COUL.blanc }); x += ws[k]; });
         }
       }
@@ -881,18 +905,18 @@
     C.pere(c, mix(PERE_X, SX, mv), mix(PERE_Y, SY + 170, mv), mix(PERE_T, 120, mv) * pul, { alpha: pa });
     /* les étiquettes */
     const avant = 1 - lisse(entre(t, t_mvt - 0.6, t_mvt));
-    etiquette(c, 'LE FILS', JX, 852, { alpha: ap(t, t_fils, 0.6) * avant });
-    etiquette(c, 'ENFANT DE DIEU PAR ADOPTION', PX, 852, { alpha: ap(t, t_enfant + 0.4, 0.6) * avant });
+    etiquette(c, 'LE FILS', JX, 812, { alpha: ap(t, t_fils, 0.6) * avant });
+    etiquette(c, 'ENFANT DE DIEU PAR ADOPTION', PX, 812, { alpha: ap(t, t_enfant + 0.4, 0.6) * avant });
     etiquette(c, 'VERS LE PÈRE', SX, SY - 90, { alpha: ap(t, t_monte + 0.3, 0.5) });
-    etiquette(c, 'PAR LE FILS', JX, 852, { alpha: ap(t, t_parF, 0.5) });
-    etiquette(c, 'DANS L’ESPRIT SAINT', PX, 852, { alpha: ap(t, t_dansE, 0.5) });
+    etiquette(c, 'PAR LE FILS', JX, 812, { alpha: ap(t, t_parF, 0.5) });
     /* Abba : un enfant court vers son père */
     const ab = fenetre(t, t_abba - 0.2, t_mvt - 0.2, 0.6, 0.8);
     if (ab > 0) {
-      const y0 = 110;
-      etiquette(c, 'ARAMÉEN', 720, y0, { alpha: ab });
-      const parts = [['אבא', { police: 'hebreu', poids: 500, taille: 60 }], ['   ·   ', { police: 'mono', taille: 26, couleur: ATT }], ['abba', { police: 'literata', italique: true, taille: 50 }], ['   ·   ', { police: 'mono', taille: 26, couleur: ATT }], ['«\u00a0père\u00a0»', { police: 'inter', taille: 46 }]];
-      const ws = parts.map(([tx, o]) => F.largeur(c, tx, o)), W = ws.reduce((a, b) => a + b, 0); let x = 720 - W / 2;
+      /* posé au-dessus de l'enfant et de son père, sous la citation qui s'éteint */
+      const y0 = 340, AX = 420;
+      etiquette(c, 'ARAMÉEN', AX, y0, { alpha: ab });
+      const parts = [['אבא', { police: 'hebreu', poids: 500, taille: 60 }], ['   ·   ', { police: 'mono', taille: 30, couleur: ATT }], ['abba', { police: 'literata', italique: true, taille: 50 }], ['   ·   ', { police: 'mono', taille: 30, couleur: ATT }], ['«\u00a0père\u00a0»', { police: 'inter', taille: 46 }]];
+      const ws = parts.map(([tx, o]) => F.largeur(c, tx, o)), W = ws.reduce((a, b) => a + b, 0); let x = AX - W / 2;
       parts.forEach(([tx, o], k) => { texte(c, tx, x, y0 + 80, { ...o, align: 'left', alpha: ab, couleur: o.couleur || COUL.blanc }); x += ws[k]; });
       const ae = fenetre(t, t_unenf - 0.3, t_mvt - 0.2, 0.6, 0.8);
       if (ae > 0) {
@@ -901,7 +925,7 @@
         C.personne(c, xe, GY, 175, u < 1 ? { ...C.POSES.marche, bp: [1.2, 1.4, 1.5], ba: [1.0, 1.3, 1.4] } : { ...C.POSES.debout, tete: -0.2, bp: [1.6, 1.9, 2.0], ba: [1.5, 1.8, 1.9] }, { habit: MOD, tetiere: 'cheveux', enfant: true, sens: -1, alpha: ae, marche: u < 1 ? (t * 2.6) % 2 : null });
       }
     }
-    if (t > t_gal - 0.5 && t < t_abba + 1) { CIT_GAL.alpha = fenetre(t, t_gal + 0.6, t_abba - 0.4, 0.5, 0.7); if (CIT_GAL.alpha > 0) F.citation(c, t, CIT_GAL); }
+    if (t > t_gal - 0.5 && t < t_abba + 1.2) { CIT_GAL.alpha = fenetre(t, t_gal + 0.6, t_abba + 0.3, 0.5, 0.7); if (CIT_GAL.alpha > 0) F.citation(c, t, CIT_GAL); }
     /* Marie prie avec nous */
     const am = ap(t, t_marie + 0.4, 1);
     if (am > 0) {
@@ -921,7 +945,7 @@
   const MENDIANT = { t: 0.3, tete: 0.5, bp: [1.3, 1.5, 1.55], ba: [0.7, 1.2, 1.3], jp: [2.4, -1.71, 0], ja: [2.3, -1.62, 0] };
   const BAIE = { x0: 1240, x1: 1440, haut: 390 };
   F.scene({ id: 'r8-humilite', t0: t_cote + 0.2, t1: t_eter + 0.2, fonduEntree: 0.9, fonduFin: 0.9, dessine(c, s) {
-    const t = s.t, Y = 800;
+    const t = s.t, Y = 770;
     trace(c, [[200, Y], [1800, Y]], sortie(entre(t, t_cote - 0.3, t_cote + 1)), { epaisseur: 1.6, alpha: 0.5, lueur: 0 });
     /* le mur et la porte : une porte en arc dans un mur de pierre ; à « l'humilité », elle s'ouvre et la lumière sort */
     const am = ap(t, t_cote - 0.2, 1);
@@ -938,7 +962,7 @@
       c.restore();
       C.source(c, (x0 + x1) / 2 + 30, ya + 60, 34, t, { force: fort, rayons: fort * 0.5 });
       c.save(); c.globalAlpha *= 0.22 * fort; const gs = c.createLinearGradient(x0, 0, 700, 0); gs.addColorStop(0, 'rgba(255,248,230,1)'); gs.addColorStop(1, 'rgba(255,248,230,0)'); c.fillStyle = gs;
-      c.beginPath(); c.moveTo(x0, Y); c.lineTo(x1, Y); c.lineTo(640, Y + 70); c.lineTo(640, Y + 18); c.closePath(); c.fill(); c.restore();
+      c.beginPath(); c.moveTo(x0, Y); c.lineTo(x1, Y); c.lineTo(640, Y + 60); c.lineTo(640, Y + 16); c.closePath(); c.fill(); c.restore();
     }
     trace(c, baie, 1, { epaisseur: 2.4, lueur: 5 });
     /* le vantail : il pivote sur ses gonds, côté droit, et s'efface en s'ouvrant */
@@ -957,19 +981,21 @@
     /* la lumière vient dans la main ouverte */
     const re = sortie(entre(t, t_recu - 0.3, t_attendt + 0.5));
     if (re > 0 && p) {
-      const a = [x0 + 20, ya + 120], b = p.main;
+      const a = [(x0 + x1) / 2 + 30, ya + 60], b = p.main;   /* le rayon part de la lumière elle-même */
       trace(c, [a, b], re, { couleur: COUL.creme, epaisseur: 2, alpha: 0.7 * (1 - ri * 0.5), lueur: 10 });
       lueur(c, b[0], b[1], 40 + 30 * ri, CREME_RGB, 0.45 * re);
     }
     if (ri > 0 && p) { lueur(c, p.main[0], p.main[1], 90, CREME_RGB, 0.25 * ri * fort); }
     /* le mot */
     mot(c, 'l’humilité', 960, 170, { taille: 64, couleur: COUL.creme, alpha: ap(t, t_humil, 0.6) * (1 - lisse(entre(t, t_sait, t_sait + 0.8))), lueur: 10 });
-    etiquette(c, 'LE MENDIANT DE DIEU', 860, 852, { alpha: ap(t, t_mend, 0.6) * (1 - ri), couleur: ATT });
-    etiquette(c, 'L’AUDACE', 860, 852, { alpha: ri * (1 - lisse(entre(t, t_sait, t_sait + 0.8))) });
-    /* saint Thomas d'Aquin */
-    const th = ap(t, t_thomas, 0.6);
-    mot(c, 'Saint Thomas d’Aquin', 960, 170, { taille: 46, alpha: th });
-    etiquette(c, 'XIIIᵉ SIÈCLE', 960, 220, { alpha: th });
+    etiquette(c, 'LE MENDIANT DE DIEU', 860, 822, { alpha: ap(t, t_mend, 0.6) * (1 - ri), couleur: ATT });
+    etiquette(c, 'L’AUDACE', 860, 822, { alpha: ri * (1 - lisse(entre(t, t_sait, t_sait + 0.8))) });
+  } });
+
+  /* saint Thomas d'Aquin : son nom reste par-dessus le passage vers le champ */
+  F.scene({ id: 'r8b-thomas', t0: t_thomas - 0.1, t1: t_eter + 2.6, fonduEntree: 0.6, fonduFin: 0.8, dessine(c, s) {
+    mot(c, 'Saint Thomas d’Aquin', 960, 170, { taille: 46 });
+    etiquette(c, 'XIIIᵉ SIÈCLE', 960, 222);
   } });
 
   /* ── 9. Les semailles et la moisson ; la demande creuse le désir (282,0 → 298,8) ── */
@@ -978,23 +1004,32 @@
   const HZ = 520;                                     /* l'horizon du champ */
   const EPIS = (function () { const r = C.graine(2024), out = []; for (let i = 0; i < 120; i++) { const y = HZ + 20 + Math.pow(r(), 0.8) * 330, k = (y - HZ) / 350, x = 960 + (r() - 0.5) * (300 + 1500 * k); out.push([x, y, k, r()]); } return out.sort((a, b) => a[1] - b[1]); })();
   const semeurX = t => mix(260, 1500, entre(t, t_eter - 1.4, t_semailles + 0.8));
-  F.scene({ id: 'r9-semailles', t0: t_eter - 0.6, t1: t_donner - 0.45, fonduEntree: 0.9, fonduFin: 0.6, dessine(c, s) {
+  F.scene({ id: 'r9-semailles', t0: t_eter - 0.6, t1: t_donner - 0.25, fonduEntree: 0.9, fonduFin: 0.4, dessine(c, s) {
     const t = s.t, pa = ap(t, t_eter - 0.5, 1.2);
     const recul = lisse(entre(t, t_endem - 0.3, t_endem + 1.2));          /* le champ passe en retrait quand paraît la personne qui demande */
-    c.save(); c.globalAlpha *= 1 - 0.55 * recul;
+    c.save();
     /* le champ labouré : l'horizon et les sillons qui fuient vers lui */
     trace(c, [[60, HZ], [1860, HZ]], sortie(pa), { epaisseur: 1.5, alpha: 0.5, lueur: 0 });
     for (let k = -9; k <= 9; k++) trace(c, [[960 + k * 70, HZ], [960 + k * 330, 880]], sortie(pa), { epaisseur: 1, alpha: 0.2, lueur: 0 });
     /* le semeur marche le long du champ ; sa main jette le grain à la volée */
-    const sx = semeurX(t), Ys = 700, Hs = 250;
+    /* à sa juste taille dans la perspective du champ : un homme deux fois plus haut que les épis à la même distance */
+    const sx = semeurX(t), Ys = 760, Hs = 200;
     const ph = (t * 1.3) % 2, bal = Math.sin(t * Math.PI * 1.3);
     const pose = { ...C.POSES.marche, tete: 0.15, bp: [0.6 + 0.7 * bal, 0.9 + 0.6 * bal, 1.0 + 0.6 * bal], ba: [0.35, 1.5, 1.6] };
     const as = ap(t, t_eter - 0.4, 0.8) * (1 - recul);
     if (as > 0) {
-      const p = C.personne(c, sx, Ys, Hs, pose, { tetiere: 'cheveux', barbe: true, alpha: as, marche: ph });
-      /* le sac de grain, porté en bandoulière, devant la hanche */
-      if (p) { c.save(); c.globalAlpha *= as; c.fillStyle = '#000'; c.beginPath(); c.ellipse(p.hanche[0] + 0.07 * Hs, p.hanche[1] - 0.02 * Hs, 0.06 * Hs, 0.08 * Hs, 0.2, 0, Math.PI * 2); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 2; c.stroke();
-        c.beginPath(); c.moveTo(p.hanche[0] + 0.04 * Hs, p.hanche[1] - 0.08 * Hs); c.lineTo(p.epaule[0] - 0.03 * Hs, p.epaule[1]); c.stroke(); c.restore();
+      /* le paysan de son temps : une tunique courte, serrée à la taille, sur des chausses ; le sac de semence en bandoulière */
+      const p = C.personne(c, sx, Ys, Hs, pose, { habit: MOD, tetiere: 'cheveux', barbe: true, alpha: as, marche: ph });
+      if (p) {
+        const hx = p.hanche[0], hy = p.hanche[1], ex = p.epaule[0], ey = p.epaule[1];
+        const tun = [[ex - 0.06 * Hs, ey + 0.02 * Hs], [ex + 0.065 * Hs, ey + 0.02 * Hs], [hx + 0.08 * Hs, hy], [hx + 0.12 * Hs, hy + 0.21 * Hs], [hx - 0.1 * Hs, hy + 0.21 * Hs], [hx - 0.08 * Hs, hy]];
+        c.save(); c.globalAlpha *= as; c.lineJoin = 'round';
+        c.beginPath(); tun.forEach(([x, y], k) => k ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); c.fillStyle = '#000'; c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 2.2; c.stroke();
+        c.lineWidth = 1.6; c.beginPath(); c.moveTo(hx - 0.085 * Hs, hy - 0.01 * Hs); c.lineTo(hx + 0.085 * Hs, hy - 0.01 * Hs); c.stroke();
+        /* la sangle, de l'épaule à la hanche opposée, et le sac devant le ventre */
+        c.beginPath(); c.moveTo(ex - 0.04 * Hs, ey + 0.01 * Hs); c.lineTo(hx + 0.07 * Hs, hy - 0.06 * Hs); c.stroke();
+        c.beginPath(); c.ellipse(hx + 0.09 * Hs, hy - 0.03 * Hs, 0.055 * Hs, 0.07 * Hs, 0.2, 0, Math.PI * 2); c.fill(); c.lineWidth = 2; c.stroke();
+        c.restore();
         /* les grains, en arc, qui tombent devant lui */
         for (let k = 0; k < 14; k++) { const u = ((t * 1.3 + k / 14) % 1), gx = p.main[0] + u * 140 + (k % 3) * 12, gy = p.main[1] + u * u * (Ys - p.main[1]) * 1.0 - Math.sin(u * Math.PI) * 30; c.save(); c.globalAlpha *= as * 0.8 * (1 - u); c.fillStyle = '#fff'; c.beginPath(); c.arc(gx, gy, 2, 0, Math.PI * 2); c.fill(); c.restore(); }
       }
@@ -1007,34 +1042,35 @@
       if (pousse <= 0) continue;
       const h = (40 + 90 * k) * pousse, e = 0.4 + 0.6 * k, pen = Math.sin(t * 1.1 + x * 0.01) * 4 * k;
       const coul = mur > 0.5 ? COUL.creme : '#fff';
-      c.globalAlpha = (0.5 + 0.4 * k) * (1 - 0.55 * recul);
+      c.globalAlpha = 0.5 + 0.4 * k;
       c.strokeStyle = coul; c.lineWidth = 1 + k;
       c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + pen * 0.4, y - h * 0.6, x + pen, y - h); c.stroke();
       if (pousse > 0.6) { c.fillStyle = coul; for (let i = 0; i < 4; i++) { c.beginPath(); c.ellipse(x + pen + (i % 2 ? 3 : -3) * e, y - h - i * 7 * e, 2.6 * e, 5 * e, i % 2 ? 0.4 : -0.4, 0, Math.PI * 2); c.fill(); } }
     }
     c.restore();
+    C.voile(c, 0.55 * recul);
     c.restore();
     /* la lumière qui donne la moisson */
     const so = ap(t, t_dieudonne - 0.2, 1);
     const P0 = [960, 150];
     if (so > 0) C.source(c, P0[0], P0[1], 38, t, { force: so, rayons: so });
     etiquette(c, 'LA MOISSON · DIEU', 620, 470, { alpha: ap(t, t_dieudonne, 0.6) * (1 - recul) });
-    etiquette(c, 'LES SEMAILLES · L’HOMME', semeurX(t), 410, { alpha: ap(t, t_semailles, 0.6) * (1 - recul), couleur: ATT });
+    etiquette(c, 'LES SEMAILLES · L’HOMME', semeurX(t), 490, { alpha: ap(t, t_semailles, 0.6) * (1 - recul), couleur: ATT });
     /* la personne qui demande : à genoux, les mains ouvertes ; son cœur se creuse et la lumière le remplit */
     const ap2 = ap(t, t_endem - 0.2, 1);
     if (ap2 > 0) {
       const pose2 = { ...C.POSES.genoux, tete: -0.2, bp: C.POSES.mains.bp, ba: C.POSES.mains.ba };
       const p = C.personne(c, 700, 860, 330, pose2, { habit: MOD, tetiere: 'longs', alpha: ap2 });
-      const cr = lisse(entre(t, t_creuse, t_creuse + 1.6)), rem = lisse(entre(t, t_desir, t_donner));
+      const cr = lisse(entre(t, t_creuse, t_creuse + 1.6)), rem = lisse(entre(t, t_desir, t_desir + 1.0));   /* le cœur est plein avant la fin de la phrase, et le reste */
       const r = mix(20, 34, cr), hx = p.coeur[0], hy = p.coeur[1];
       /* le désir qui se creuse : des contours qui s'enfoncent vers le centre */
       for (let k = 1; k <= 3; k++) if (cr > 0) C.coeur(c, hx, hy + k * 2 * cr, r * (1 - k * 0.2 * cr), 1, { alpha: 0.35 * cr, epaisseur: 1.2 });
       C.coeur(c, hx, hy, r, 1, { allume: rem, t, battement: rem > 0.5, alpha: ap2 });
-      const fl = sortie(entre(t, t_desir - 0.4, t_donner - 0.3));
+      const fl = sortie(entre(t, t_desir - 0.4, t_desir + 0.7));
       if (fl > 0) trace(c, [[P0[0], P0[1] + 30], [hx, hy - r * 0.6]], fl, { couleur: COUL.creme, epaisseur: 2.4, alpha: 0.8, lueur: 12 });
-      etiquette(c, 'LE DÉSIR DE RECEVOIR', hx + 140, hy + 8, { alpha: ap(t, t_desir, 0.6), align: 'left' });
+      etiquette(c, 'LE DÉSIR DE RECEVOIR', p.tete[0] - 50, p.tete[1] - 30, { alpha: ap(t, t_desir, 0.6), align: 'right' });
     }
   } });
 
-  window.MAIN1B = { geo, bras, etiquette, mot, ap, citation };
+  window.MAIN1B = { geo, bras, etiquette, mot, ap, citation, main };
 })();
