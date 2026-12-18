@@ -40,3 +40,8 @@ Je reçois le noir de la main 4 et je reprends tel quel C.source, C.personne, C.
 
 ## Où j'en suis
 Note d'intention rendue. Scène d'essai faite, regardée, puis retirée : le fichier de scènes ne garde que son en-tête. J'attends le plan harmonisé.
+
+## Composition (en cours)
+- Fait : les trois parties composées (Notre Père, combat, synthèse), regardées en images, puis corrigées : cadrages, tailles des emblèmes, l'ombre du Tentateur faite de voiles de fumée, le houppier de l'arbre fait d'une seule masse, les fonts baptismaux, la coupe des lignes des citations.
+- Légèreté : les demandes expliquées, le décor de la figure et les emblèmes déjà repris dans la synthèse se posent depuis des images gardées en mémoire ; les emblèmes hors de l'image ne se dessinent pas. Mesures (machine au calme) : au plus 21 ms environ. Sous la charge des autres mains, les mesures doublent.
+- À faire : regarder les passages d'une partie à l'autre (1116 → 1120, 1308 → 1312, 1450 → 1454, 1514 → 1515), puis la vue téléphone ; écrire le compte rendu.
