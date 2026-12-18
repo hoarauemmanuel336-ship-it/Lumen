@@ -10,8 +10,10 @@
    C.buisson     le buisson de l'Horeb, qui brûle sans se consumer
    C.tetragramme les quatre lettres du Nom, en hébreu
    C.credo       « Je crois en un seul Dieu »
+   C.shema       שמע ישראל, « Shema · écoute »
+   C.chemin      le chemin des six étapes (C.ETAPES, C.cheminPoints)
    C.croix       la Croix
-   C.chene, C.homme, C.etoile   les trois créatures de « Celui qui est »
+   C.chene, C.homme, C.etoile   les trois créatures de « Celui qui est » (o.pointille : seulement pensées)
    C.carte       le Proche-Orient ancien, d'après Natural Earth et Pleiades
    C.titrePartie l'ouverture de chaque partie
    ════════════════════════════════════════════════════════════════════ */
@@ -45,6 +47,25 @@
         c.strokeStyle = g; c.lineWidth = 1.4 + rnd() * 1.6;
         c.beginPath(); c.moveTo(x + Math.cos(a) * r * 0.5, y + Math.sin(a) * r * 0.5); c.lineTo(x + Math.cos(a) * L, y + Math.sin(a) * L); c.stroke();
       }
+      c.restore();
+    }
+    /* o.cibles : [[x, y, prog], …] — un rayon part de la source et atteint
+       chaque créature (l'existence donnée) ; o.impulsions fait courir sur
+       ces rayons des pulsations continues (« à chaque instant »). */
+    if (o.cibles) {
+      c.save(); c.globalCompositeOperation = 'lighter';
+      o.cibles.forEach(([cx, cy, pr = 1], k) => {
+        if (pr <= 0) return;
+        const ex = mix(x, cx, clamp(pr)), ey = mix(y, cy, clamp(pr));
+        const g = c.createLinearGradient(x, y, cx, cy);
+        g.addColorStop(0, `rgba(${crem},${0.55 * f})`); g.addColorStop(1, `rgba(${crem},${0.18 * f})`);
+        c.strokeStyle = g; c.lineWidth = 2.2; c.shadowColor = `rgb(${crem})`; c.shadowBlur = 10;
+        c.beginPath(); c.moveTo(x, y); c.lineTo(ex, ey); c.stroke();
+        if (o.impulsions && pr >= 1) for (let q = 0; q < 3; q++) {
+          const u = ((t * 0.45 + q / 3 + k * 0.13) % 1);
+          lueur(c, mix(x, cx, u), mix(y, cy, u), r * 0.55, crem, 0.35 * f * o.impulsions * Math.sin(u * Math.PI));
+        }
+      });
       c.restore();
     }
     c.save(); c.fillStyle = '#fff'; c.shadowColor = '#fff'; c.shadowBlur = r * 0.8; c.globalAlpha *= f;
@@ -126,8 +147,81 @@
   /* ── LE CREDO ── la première phrase, et sa petite étiquette */
   C.credo = function (c, x, y, prog = 1, o = {}) {
     const taille = o.taille || 84;
-    texte(c, 'Je crois en un seul Dieu', x, y, { police: 'cormorant', poids: 600, taille, prog, lueur: 10, alpha: o.alpha });
-    if (o.etiquette !== false) texte(c, o.etiquette || 'LE CREDO · PREMIÈRE PHRASE', x, y + taille * 0.62, { police: 'mono', taille: Math.round(taille * 0.2), couleur: COUL.creme, espace: 4, alpha: (o.alpha == null ? 1 : o.alpha) * lisse(clamp(prog * 2 - 1)) });
+    texte(c, o.suite ? 'Je crois en un seul Dieu,' : 'Je crois en un seul Dieu', x, y, { police: 'cormorant', poids: 600, taille, prog, lueur: 10, alpha: o.alpha });
+    /* o.suite (0→1) : la phrase continue à la ligne, « le Père tout-puissant » */
+    const sl = o.suite ? taille * 1.02 : 0;
+    if (o.suite) texte(c, 'le Père tout-puissant', x, y + sl, { police: 'cormorant', poids: 600, taille, prog: clamp(o.suite), lueur: 10, alpha: o.alpha, couleur: o.couleurSuite });
+    if (o.etiquette !== false) texte(c, o.etiquette || 'LE CREDO · PREMIÈRE PHRASE', x, y + sl + taille * 0.62, { police: 'mono', taille: Math.round(taille * 0.2), couleur: COUL.creme, espace: 4, alpha: (o.alpha == null ? 1 : o.alpha) * lisse(clamp(prog * 2 - 1)) });
+  };
+
+  /* ── LE SHEMA ── שמע ישראל, écrit de droite à gauche comme l'hébreu se
+     lit ; sous le premier mot, son nom et son sens : « Shema · écoute ».
+     (x, y) est le centre de la ligne ; o.sens (0→1) fait naître l'étiquette. */
+  C.shema = function (c, x, y, taille, prog = 1, o = {}) {
+    const a0 = o.alpha == null ? 1 : o.alpha, coul = o.couleur || COUL.blanc;
+    c.save(); c.font = '500 ' + taille + 'px "Frank Ruhl Libre", serif';
+    const m1 = 'שמע', m2 = 'ישראל', esp = taille * 0.42;
+    const w1 = c.measureText(m1).width, w2 = c.measureText(m2).width, L = w1 + esp + w2;
+    const droite = x + L / 2, gauche = x - L / 2;
+    /* l'écriture avance de droite à gauche : on découvre la ligne depuis la droite */
+    const p = clamp(prog);
+    if (p > 0) {
+      c.beginPath(); c.rect(droite - L * p - taille * 0.1, y - taille * 1.3, L * p + taille * 0.3, taille * 1.8); c.clip();
+      c.globalAlpha = a0; c.fillStyle = coul; c.shadowColor = coul; c.shadowBlur = o.lueur == null ? 16 : o.lueur;
+      c.direction = 'rtl'; c.textAlign = 'right'; c.textBaseline = 'alphabetic';
+      c.fillText(m1, droite, y);
+      c.fillText(m2, droite - w1 - esp, y);
+    }
+    c.restore();
+    const cx1 = droite - w1 / 2, sens = o.sens == null ? 0 : clamp(o.sens);
+    if (sens > 0) {
+      texte(c, 'Shema', cx1, y + taille * 0.62, { police: 'inter', italique: true, taille: Math.round(taille * 0.26), alpha: a0 * lisse(clamp(sens * 2)) });
+      texte(c, 'ÉCOUTE', cx1, y + taille * 0.98, { police: 'mono', taille: Math.round(taille * 0.17), couleur: COUL.creme, espace: 3, alpha: a0 * lisse(clamp(sens * 2 - 1)) });
+    }
+    return { L, gauche, droite, shema: [cx1, y], israel: [gauche + w2 / 2, y] };
+  };
+
+  /* ── LE CHEMIN DES SIX ÉTAPES ── un chemin qui part à gauche et monte
+     doucement vers la droite ; six stations numérotées comme les titres
+     « PARTIE i SUR 6 ». o.prog trace le chemin, o.noms[i] (0→1) pose le
+     nom de chaque station, o.actif est la station dite à cet instant
+     (crème), o.allume[i] (0→1) la rallume en crème. Cadre : x 200 → 1720,
+     y 640 → 300 par défaut. */
+  C.ETAPES = ['Un seul Dieu', 'Un Nom donné', 'Celui qui est', 'Ce que Dieu est', 'Dieu est amour', 'Au-delà de tout, au plus intime de tout'];
+  C.cheminPoints = function (o = {}) {
+    const x0 = o.x0 == null ? 200 : o.x0, x1 = o.x1 == null ? 1720 : o.x1, y0 = o.y0 == null ? 640 : o.y0, y1 = o.y1 == null ? 300 : o.y1;
+    const st = [];
+    for (let i = 0; i < 6; i++) { const u = i / 5; st.push([mix(x0, x1, u), mix(y0, y1, u * u * 0.35 + u * 0.65) + Math.sin(u * Math.PI * 2.2) * 26]); }
+    return st;
+  };
+  C.chemin = function (c, o = {}) {
+    const st = C.cheminPoints(o), a0 = o.alpha == null ? 1 : o.alpha;
+    /* le chemin passe par les six stations en courbe douce */
+    const pts = [];
+    for (let i = 0; i < 5; i++) {
+      const [ax, ay] = st[i], [bx, by] = st[i + 1], mx = (ax + bx) / 2;
+      for (let k = 0; k <= 16; k++) { const u = k / 16; const x = mix(ax, bx, u); const y = mix(ay, by, lisse(u)); if (i === 0 || k > 0) pts.push([x, y]); }
+    }
+    const prog = o.prog == null ? 1 : o.prog;
+    trace(c, pts, prog, { epaisseur: 2, couleur: COUL.blanc, alpha: 0.55 * a0, lueur: 8 });
+    st.forEach(([x, y], i) => {
+      const atteint = clamp((prog * 5 - i) * 3 + 1);
+      if (atteint <= 0) return;
+      const nom = o.noms ? clamp(o.noms[i] || 0) : 1;
+      const allume = Math.max(o.actif === i ? 1 : 0, o.allume ? clamp(o.allume[i] || 0) : 0);
+      const coul = allume > 0.5 ? COUL.creme : COUL.blanc;
+      c.save(); c.globalAlpha = a0 * lisse(atteint);
+      c.beginPath(); c.arc(x, y, 15, 0, Math.PI * 2); c.fillStyle = '#000'; c.fill();
+      c.lineWidth = 2; c.strokeStyle = coul; c.shadowColor = coul; c.shadowBlur = 8 + allume * 14; c.stroke();
+      c.restore();
+      texte(c, String(i + 1), x, y + 6, { police: 'mono', taille: 17, couleur: coul, alpha: a0 * lisse(atteint) });
+      if (nom > 0) {
+        const lignes = i === 5 ? ['Au-delà de tout,', 'au plus intime de tout'] : [C.ETAPES[i]];
+        const haut = i % 2 === 0; /* les noms alternent au-dessus et au-dessous, pour ne jamais se toucher */
+        lignes.forEach((l, k) => texte(c, l, x, haut ? y - 40 - (lignes.length - 1 - k) * 30 : y + 52 + k * 30, { police: 'inter', poids: 500, taille: 25, couleur: coul, alpha: a0 * lisse(nom) * (0.75 + 0.25 * allume), lueur: allume * 10 }));
+      }
+    });
+    return st;
   };
 
   /* ── LA CROIX ── deux poutres de bois équarri, la traverse posée au
@@ -169,6 +263,7 @@
   C.chene = function (c, x, y, h, prog = 1, o = {}) {
     const P = pts => pts.map(([a, b]) => [x + a * h, y + b * h]);
     const op = { couleur: o.couleur || COUL.blanc, alpha: o.alpha, lueur: o.lueur == null ? 8 : o.lueur };
+    if (o.pointille) { op.pointille = [5, 7]; op.lueur = 0; op.alpha = (o.alpha == null ? 1 : o.alpha) * 0.45; }
     /* le tronc, large au pied, avec ses racines qui s'étalent */
     const tronc = bezier([[-0.07, 0], [-0.05, -0.12], [-0.035, -0.25], [-0.03, -0.4]], 10);
     const tronc2 = bezier([[0.07, 0], [0.05, -0.12], [0.035, -0.25], [0.03, -0.4]], 10);
@@ -205,6 +300,7 @@
   C.homme = function (c, x, y, h, prog = 1, o = {}) {
     const P = pts => pts.map(([a, b]) => [x + a * h, y + b * h]);
     const op = { couleur: o.couleur || COUL.blanc, alpha: o.alpha, lueur: o.lueur == null ? 8 : o.lueur, epaisseur: o.epaisseur || 2.2 };
+    if (o.pointille) { op.pointille = [5, 7]; op.lueur = 0; op.alpha = (o.alpha == null ? 1 : o.alpha) * 0.45; }
     trace(c, P(HOMME.tete), clamp(prog * 3), op);
     trace(c, P(HOMME.cou), clamp(prog * 3 - 0.5), op); trace(c, P(HOMME.cou2), clamp(prog * 3 - 0.5), op);
     trace(c, P(HOMME.g), clamp(prog * 2 - 0.5), op); trace(c, P(HOMME.d), clamp(prog * 2 - 0.5), op);
@@ -215,6 +311,12 @@
   /* l'étoile : un point d'une grande intensité, sa lueur et ses aigrettes */
   C.etoile = function (c, x, y, r, t, o = {}) {
     const a = o.alpha == null ? 1 : o.alpha, sc = 1 + 0.06 * Math.sin(t * 2.1);
+    if (o.pointille) {
+      /* l'étoile seulement pensée : le contour de ses quatre branches, en pointillé, sans lumière */
+      const pts = []; for (let k = 0; k <= 8; k++) { const ang = k * Math.PI / 4 - Math.PI / 2, R = k % 2 ? r * 0.45 : r * 2.2; pts.push([x + Math.cos(ang) * R, y + Math.sin(ang) * R]); }
+      trace(c, pts, 1, { epaisseur: 1.6, pointille: [4, 6], lueur: 0, alpha: a * 0.45 });
+      return;
+    }
     c.save(); c.globalAlpha *= a;
     lueur(c, x, y, r * 3.2 * sc, '255,255,255', 0.22);
     lueur(c, x, y, r * 1.1, '255,255,255', 0.7);

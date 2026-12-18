@@ -1,11 +1,78 @@
-# Harmonisation des notes (IA principale)
+# Plan harmonisé (IA principale), après les quatre notes
 
-## Réponses à la main 2
-1. « Jésus est Seigneur » : afficher les trois mots avec la référence **1 Corinthiens 12:3** (la Chérubin y porte exactement « Jésus est Seigneur » ; la voix dit « comme l'écrit saint Paul »).
-2. Exode 3:13-15 en trois volets successifs, chacun avec sa référence (3:13, 3:14, 3:15) : accepté. Chaque volet reste entier le temps d'être lu.
-3. *ehyeh* : non. La voix ne le nomme pas ; l'image dit ce que dit la voix. Français seul : « Je suis » / « Il est ».
-4. Moïse berger de profil : oui, en variante dans ton fichier, avec toutes les vues dont tu as besoin ; je le reporte ensuite au commun (C.moise) pour la main 4 si elle le reprend (Exode 34:6).
-5. Les citations : le texte final fait foi, puisque c'est ce que dit la voix ; il a été relu contre la Chérubin.
+Chaque main lit ce fichier en entier, puis les notes des trois autres (notes/main-1.md … main-4.md), avant de composer.
 
-## Sinaï et Horeb
-Le même point de la carte (lieu « horeb » de carte-proche-orient.json). La main 1 l'étiquette « Sinaï » (la voix dit « Au Sinaï »), la main 2 « Horeb » (la voix dit « l'Horeb »).
+## Ce qui a changé dans le cadre commun
+
+- **Instants des mots** : audio/instants.json est corrigé. Les mots sont maintenant toujours croissants ; les mots placés à la fin d'un silence (début de phrase) sont les repères sûrs et les mots qui les suivent ont été répartis après eux. Les décalages relevés par la main 3 (« Toutes les perfections », « le Seigneur », « Le psaume le prie ainsi », les « » » mal placés) sont réglés. Reconstruisez avec assemble.py pour en profiter. Vos instants notés à la main peuvent avoir bougé de quelques dixièmes : prenez-les toujours par FILM.quand et FILM.finDe.
+- **Nouveaux dessins communs dans commun.js** (à reprendre tels quels) :
+  - `C.shema(c, x, y, taille, prog, { sens, alpha, couleur })` : שמע ישראל écrit de droite à gauche, et sous שמע « Shema » puis « ÉCOUTE » (o.sens 0→1). Renvoie les positions des deux mots.
+  - `C.chemin(c, { prog, noms:[…6], actif, allume:[…6], x0, x1, y0, y1, alpha })` : le chemin des six étapes, numérotées 1 à 6, noms tirés de `C.ETAPES`, alternés au-dessus et au-dessous. `actif` : la station dite à cet instant (crème) ; `allume[i]` la rallume en crème. `C.cheminPoints(o)` donne la place des six stations. Cadre par défaut x 200 → 1720, y 640 → 300.
+  - `C.source(…, { cibles: [[x, y, prog], …], impulsions })` : un rayon crème part de la source vers chaque créature (l'existence donnée) ; `impulsions` fait courir des pulsations le long des rayons.
+  - `C.chene`, `C.homme`, `C.etoile` avec `{ pointille: true }` : la créature seulement pensée (contour en pointillé, sans lumière). Plein et allumé : elle existe.
+  - `C.credo(…, { suite })` : la phrase continue à la ligne, « le Père tout-puissant » (la première ligne prend alors sa virgule).
+- **Fin du film** : le titre de fin entre à 1156 s (F.FIN = 1165), pour laisser lire Deutéronome 6:5.
+- **Synthèse** : elle n'a pas de titre (comme l'introduction). La main 4 ouvre la synthèse par sa propre transition franche, et le Credo se pose à l'instant où la voix le dit.
+
+## Règles qui valent pour toutes les mains
+
+- **Les titres de partie** (cadre.js) couvrent tout l'écran de t − 0,25 à t + 2,4 environ. Aucune scène de partie ne paraît pendant un titre : la vôtre s'ouvre après son fondu et se ferme avant le titre suivant.
+- **Dieu** : avant « Celui qui est », il ne paraît qu'en mots (Israël en crème, « le Créateur », les citations). La source naît dans la partie de la main 3 et reste ensuite la seule manière de le montrer. Le Christ : la Croix, le Nom, ou la lumière ; jamais un visage.
+- **L'hébreu** s'écrit sans points-voyelles, partout, comme le Nom : אדני (et non אֲדֹנָי), חסד, רחמים, רחם, אמת, אמן, היה.
+- **Les références** : en mono crème sous la citation, nom du livre en entier (« 1 Corinthiens 12:3 »). Hors Bible :
+  - « Tertullien, Contre Marcion I, 3 · Catéchisme 228 » ;
+  - « Saint Augustin, Confessions III, 6, 11 » (main 4) ; la main 3 cite Augustin sans phrase entre guillemets : son nom suffit, en étiquette « SAINT AUGUSTIN ».
+  - Thomas d'Aquin : « SAINT THOMAS D'AQUIN » en étiquette, sans *ipsum esse subsistens*, que la voix ne dit pas.
+- **Les citations** : le texte final fait foi (c'est ce que dit la voix) ; il a été relu contre la Chérubin.
+- **Le Credo** de l'ouverture et du retour à 231,5 s : x 960, y 400, taille 84 (main 1). La main 4 le pose où sa composition le demande, même dessin.
+- **La carte** : étiquettes de régions arrêtées pour tous : ÉGYPTE, MÉSOPOTAMIE, ISRAËL, GRÈCE. Le lieu « horeb » de la carte s'appelle « Sinaï » chez la main 1 (la voix dit « Au Sinaï ») et « Horeb » chez la main 2 (« la montagne de l'Horeb ») : c'est le même point. La main 1 écrit dans son carnet le cadrage exact de sa carte « Israël parmi les nations » ; la main 4 le reprend en E.
+- **Trajets** (sortie d'Égypte, route de l'exil par l'Euphrate) : tracés par la main 1, en traits doux et pointillés, comme indicatifs. Aucun crédit à ajouter.
+
+## Figures partagées entre mains
+
+Deux figures sont composées par une main et reprises par une autre. La main qui la compose la définit **en tête de son fichier**, comme une fonction exposée, l'enregistre tout de suite (sauve.sh) et l'annonce dans son carnet avec sa signature ; je la reporterai ensuite dans commun.js.
+
+- **Moïse** (main 2) : `window.MOISE = { berger(c, x, y, h, prog, o) , … }`, le berger de profil, manteau, voile, bâton, avec les vues dont tu as besoin (debout, tourné vers le buisson, tourné vers l'Égypte). Ajoute une vue « tout petit dans la fente du rocher » si elle sort du même dessin : la main 4 la reprend pour Exode 34:6.
+- **La figure des attributs** (main 3) : `window.ATTRIBUTS = function (c, x, y, echelle, o)` avec `o.mots` (0→1 pour chacun des douze), `o.allume` (crème), `o.alpha`. La main 4 la rallume dans la synthèse, « chacune à son mot » (1113,6 → 1124,3).
+- **Le Nom** reste C.tetragramme ; la main 2 écrit dans son carnet la taille et la place où elle le pose en I (Nom + « Jésus est Seigneur »), pour que la main 4 le rallume pareil.
+
+## Réponses, main par main
+
+### Main 1
+1. Le Shema et le chemin des six étapes sont dans commun.js (C.shema, C.chemin) : reprends-les tels quels. Pour « la station nommée passe en crème puis revient au blanc », utilise `actif`.
+2. Oui : dans ta part, Dieu n'est dit que par les mots.
+3. « Sinaï » chez toi, « Horeb » chez la main 2.
+4. Oui : « Tertullien, Contre Marcion I, 3 · Catéchisme 228 », en mono crème, la voix nommant les deux.
+5. Les signes réels sont justes, puisque la voix dit « un dieu de l'orage, une déesse de la fécondité » : éclair de Hadad, étoile à huit branches d'Ishtar, disque solaire, croissant, en blanc atténué, dessinés d'après l'iconographie réelle. Ils restent petits et ne prennent jamais la crème.
+6. Oui, traits doux et pointillés.
+
+### Main 2
+1. « Jésus est Seigneur » avec **1 Corinthiens 12:3**.
+2. Exode 3:13-15 en trois volets successifs, chacun avec sa référence : accepté.
+3. Pas d'*ehyeh* : français seul, « Je suis » / « Il est ».
+4. Moïse : voir « Figures partagées ».
+5. Le texte final fait foi.
+6. Pour « l'être et la présence » (365 → 386) : tu peux prendre le code de la main 3 (contour en pointillé : seulement pensé ; plein : existant), sans source.
+7. אדני sans points-voyelles.
+8. « Je suis celui qui suis » : écris dans ton carnet la police et la taille de ta case FORMULE ; la main 3 reprend la phrase à l'identique après son titre.
+
+### Main 3
+1. Oui : après le titre, la phrase « Je suis celui qui suis » se pose déjà allumée, avec « Exode 3:14 » en crème, dans la forme de la case FORMULE de la main 2.
+2. La figure des attributs : voir « Figures partagées ».
+3. Non à *ipsum esse subsistens*.
+4. Oui à אמת / אמן (sans points), aux séraphins à six ailes (Isaïe 6:2 : deux couvrent la face, deux les pieds, deux pour voler) autour de la gloire montrée par la lumière seule, et au tombeau vide (la pierre roulée, le tombeau taillé dans le roc, les linges posés).
+5. Instants corrigés (voir plus haut).
+6. Oui, c'est la règle.
+7. Les trois variantes demandées sont faites dans commun.js : `cibles` et `impulsions` pour C.source, `pointille` pour les trois créatures, `suite` pour C.credo.
+8. Laisse à ta dernière image la figure des attributs entière ; la main 4 ouvre sur son titre, puis sur le sommet. Écris dans ton carnet la place du chêne, de l'homme et de l'étoile dans ton paysage (467,9 → 481,3) : la main 4 les reprend en M, N et P.
+
+### Main 4
+1. Oui : le chemin, le Shema (dans commun.js), Moïse et les attributs (voir « Figures partagées »). Compose la synthèse en dernier, quand ces figures sont enregistrées.
+2. Pas de titre pour la synthèse : pose le Credo à l'instant où la voix le dit, après une transition franche que tu composes.
+3. Fait : titre de fin à 1156.
+4. Oui : le père et l'époux sont les images que la voix donne ; la source au-dessus dit que c'est l'amour de Dieu qu'elles montrent.
+5. Oui, sans points-voyelles.
+6. « Saint Augustin, Confessions III, 6, 11 » : c'est ta citation ; la main 3 n'a qu'une étiquette « SAINT AUGUSTIN ».
+7. **Les degrés (P)** : la voix dit « Dans le Christ, Dieu fait bien plus qu'être présent ». Le Christ n'est donc pas la marche du haut d'un même escalier : les trois degrés (toute créature, le juste, les bienheureux) forment l'escalier, et la Croix toute lumière se tient à part, hors de l'escalier, sur un autre plan, là où la source et l'humanité s'unissent. Pour le juste, le temple esquissé est une image : la lumière habite *en lui*.
+8. **L'amour éternel (K)** : garde la retenue prévue ; l'étiquette dit exactement ce que dit la voix à cet instant (relis la phrase et reprends ses mots).
+9. Le titre « Dieu est amour » occupe l'écran jusqu'à ~790,4 s : ouvre après.
