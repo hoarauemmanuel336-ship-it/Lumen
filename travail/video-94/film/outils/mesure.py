@@ -3,7 +3,7 @@ Usage : mesure.py page.html A B [pas]  → les instants les plus lents, en milli
 Une image doit se rendre en moins de 30 ms ici : au-delà, le film saccade sur un appareil modeste."""
 import asyncio,sys
 from playwright.async_api import async_playwright
-page,A,B=sys.argv[1],float(sys.argv[2]),float(sys.argv[3]); pas=float(sys.argv[4]) if len(sys.argv)>4 else 2
+page,A,B=__import__('os').path.abspath(sys.argv[1]),float(sys.argv[2]),float(sys.argv[3]); pas=float(sys.argv[4]) if len(sys.argv)>4 else 2
 async def m():
     async with async_playwright() as pw:
         b=await pw.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])

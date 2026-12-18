@@ -211,7 +211,10 @@
     c.save();
     c.setTransform(c.canvas.width / W, 0, 0, c.canvas.height / H, 0, 0);
     c.fillStyle = '#000'; c.fillRect(0, 0, W, H);
-    for (const s of SCENES) {
+    /* deux passes : les scènes « dessus » (les titres des parties) se posent après toutes les
+       autres, si bien qu'un titre couvre de son noir ce qui commence ou finit sous lui */
+    for (const passe of [false, true]) for (const s of SCENES) {
+      if (!!s.dessus !== passe) continue;
       const f = s.fondu == null ? 0.6 : s.fondu;
       if (t < s.t0 - 1e-6 || t > s.t1 + (s.fonduFin == null ? f : s.fonduFin)) continue;
       const a = fenetre(t, s.t0, s.t1, s.fonduEntree == null ? f : s.fonduEntree, s.fonduFin == null ? f : s.fonduFin);

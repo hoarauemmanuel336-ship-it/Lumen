@@ -631,7 +631,7 @@
   /* ── L'OUVERTURE DE CHAQUE PARTIE ── le titre se pose seul, sur le noir,
      avec sa petite étiquette ; puis la partie commence. */
   C.titrePartie = function (p, i, n) {
-    F.scene({ id: 'titre-' + i, t0: p.t - 0.25, t1: p.t + 2.4, fonduEntree: 0.35, fonduFin: 0.7, dessine(c, s) {
+    F.scene({ id: 'titre-' + i, dessus: true, t0: p.t - 0.25, t1: p.t + 2.4, fonduEntree: 0.35, fonduFin: 0.7, dessine(c, s) {
       c.fillStyle = '#000'; c.fillRect(0, 0, F.W, F.H);
       texte(c, p.nom, F.W / 2, F.ZONE / 2 + 10, { police: 'cormorant', poids: 600, taille: 92, lueur: 12, prog: sortie(s.u / 1.1) });
       texte(c, (n ? 'PARTIE ' + i + ' SUR ' + n : 'POUR CONCLURE'), F.W / 2, F.ZONE / 2 + 66, { police: 'mono', taille: 24, espace: 5, couleur: COUL.creme, alpha: lisse((s.u - 0.5) / 0.6) });

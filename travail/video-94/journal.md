@@ -43,3 +43,8 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Main 2 (L'école d'Israël) et main 5 (Notre Père, combat, synthèse) ont composé leur partie ; comptes rendus dans leurs carnets.
 - Repris dans le commun d'après elles : le rayon de C.source sans ombre floue (traits superposés) ; la personne à demi transparente se pose depuis une petite toile, sans que ses formes se voient l'une à travers l'autre ; l'ombre des citations est une ellipse aux bords fondus ; la lueur d'un mot de citation ne dure que l'instant où il est dit (une ombre floue par mot coûtait trop cher).
 - capture.py ôte le grand bouton d'ouverture du lecteur des images regardées.
+
+## Les cinq parties composées ; regard sur les passages
+- Les cinq mains ont rendu leur partie (comptes rendus dans notes/main-N.md). Formes partagées entre mains : window.ECOLE (rouleau, lutte), window.JESUS (Gethsémani, croix…), window.PRIERE.oraison, window.MAIN1 (chemin).
+- Regard de l'IA principale sur les neuf passages : des scènes commençaient ou finissaient sous le titre d'une partie. Le moteur pose désormais les titres (scènes « dessus ») après toutes les autres : leur noir couvre ce qui naît ou s'éteint dessous.
+- Relecture finale lancée : cinq relecteurs (0-299, 296-487, 482-743, 738-1119, 1113-1524), consignes dans film/CONSIGNES-RELECTURE.md, rapports dans film/notes/relecture-N.md.
