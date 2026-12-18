@@ -1,0 +1,39 @@
+# Main 2 · « Un Nom donné » (234,32 → 456,06 s) · carnet
+
+## Où j'en suis
+Étape 1 : note d'intention rendue. Rien de composé. Fichier de scènes à venir : parties/20-un-nom-donne.js.
+
+## Note d'intention
+
+### 1. Scène par scène (instants mesurés sur la voix ; tous seront pris par FILM.quand / finDe)
+
+**A. Le nom (236,7 → 247,4).** Après le titre, sur le noir : un homme (C.homme, petit) et, à côté, un nom écrit qui se relie à lui par un trait : « le nom dit qui est une personne » (241,1). « Donner son nom » (243,3) : le nom passe de lui vers l'extérieur ; deux mots se posent et restent, « se laisser connaître » / « accepter d'être appelé » (244,4 → 247,2). Pas de lumière divine ici : la source naît dans la partie 3.
+
+**B. L'Horeb (247,6 → 259,0).** Fondu vers la carte (C.carte) : Horeb s'allume en crème (249,9), la caméra plonge sur ce point et la carte s'efface dans un paysage : le massif de granit de l'Horeb à l'horizon, un sol de pierres. Moïse (251,0), berger en tunique et manteau, voile sur la tête, bâton à la main, de profil, avec quelques moutons et chèvres (252,0, « troupeau »). Le buisson (C.buisson) paraît à 254,2, prend feu à « brûle » (254,8) ; « sans se consumer » (255,2) : les branches restent blanches et entières sous les flammes crème. « Dieu l'appelle du milieu du buisson » (256,7) : des ondes douces partent du cœur du feu vers Moïse, qui se tourne vers lui. Dieu n'a pas d'autre figure que ce feu.
+
+**C. Exode 3:7 (259,1 → 275,5).** « Avant de se nommer, il se montre proche » : la scène recule à gauche et s'assombrit, la citation se pose à droite (263,9 → 272,8), tenue ~2,5 s après.
+
+**D. « Je serai avec toi » (273,6 → 281,5).** « Il envoie Moïse délivrer Israël » : Moïse se tourne vers la gauche, vers l'Égypte (un trait de chemin qui part). Puis Exode 3:12, « Je serai avec toi », court, en crème, sous le buisson. Cette forme exacte revient en G (379,9) : je la garde identique.
+
+**E. Exode 3:13-15 (279,4 → 324,5).** ~130 mots en 37 s : trop pour un seul bloc lisible. Je la montre en entier en trois volets successifs, chacun avec sa référence, au fil des voix : la question de Moïse (**Exode 3:13**, 284,6 → 296,4) ; les deux premières réponses (**Exode 3:14**, 297,6 → 304,9) ; la troisième (**Exode 3:15**, 307,2 → 322,2). Le buisson brûle petit et sombre en arrière-plan, Moïse devant lui. Le dernier volet reste ~2 s.
+
+**F. Les trois paroles et le Nom (322,8 → 365,4).** Une figure qui s'enrichit et reste : trois cases côte à côte, « Je suis celui qui suis » · FORMULE (325,3), « Je Suis » · NOM (330,0), le nom propre · NOM PROPRE (333,3), d'où partent trois petits traits vers « Dieu d'Abraham, d'Isaac, de Jacob » (335,4). À « en hébreu » (338,4), la troisième case s'ouvre et יהוה s'écrit en grand (C.tetragramme), les deux autres montent en bandeau au-dessus et restent. Y, H, W, H s'allument une à une sur la voix (342,8 / 343,4 / 343,6 / 343,8). « Tétragramme » (345,1) : étiquette « grec *tetragrammaton*, “fait de quatre lettres” ». « Le verbe être » (349,9) : הָיָה *hayah* « être » dessous ; puis deux flèches : à gauche, celui qui parle, « Je suis » (353,5), à droite, le peuple, « Il est » (357,7). « Près de 6 800 fois » (363,3) : le chiffre en crème, et un champ de 6 800 petits points qui se remplit derrière, en reculant.
+
+**G. Les deux lectures (365,9 → 385,8).** יהוה au centre ; deux branches. À gauche « l'être » (370,3) : « par lui-même » en crème face à « tout le reste reçoit d'exister » en blanc atténué (de petites choses qui reçoivent, sans montrer la source). À droite « la présence » (376,2) : « Je serai avec toi » revient, même forme qu'en D (379,9). « Seul celui qui est par lui-même peut promettre d'être là pour toujours » (381,7) : un arc relie les deux branches, « pour toujours » s'y pose. Tout reste jusqu'à 385,8.
+
+**H. Adonaï → Kyrios → Dominus → le Seigneur (386,3 → 407,4).** « Par respect… cessé de prononcer » : יהוה reste écrit mais se voile (on ne le dit plus). Une chaîne se forme dessous, chaque maillon avec sa langue en petite étiquette : אֲדֹנָי *Adonaï* « mon Seigneur » (393,7) · Κύριος *Kyrios* (397,9) · *Dominus* (399,4) · « le Seigneur » (403,1). « La liturgie garde ce même usage » (404,6) : le dernier maillon s'éclaire. La chaîne entière reste.
+
+**I. Le chemin vers le Christ (407,9 → 456,1).** « Ce choix a ouvert un chemin » : le maillon Κύριος s'allume en crème et un trait en part vers « Jésus est Seigneur » (413,6). Puis Jean 8:58 (422,6 → 426,2), où « Je suis » prend la crème à la fin et répond au « Je Suis » de F, rappelé en petit. Philippiens 2:9-11 (429,6 → 447,2), seule, en entier, tenue jusqu'à ~449. Pour finir (447,2 → 456,1) : יהוה en haut, « Jésus est Seigneur » dessous, reliés par Κύριος, et « Dieu avec le Père » ; le Christ montré seulement ainsi, par le Nom (pas de figure). Fondu au noir vers 456,0, avant le titre « Celui qui est ».
+
+### 2. Ce que j'attends des voisins et du commun
+- **Main 1** : sa dernière image est le Credo (≈ 234 s) ; mon titre suit sur le noir, donc pas de raccord d'image direct. J'aimerais connaître sa carte au Sinaï (Exode 20) : cadrage, et si Horeb y est nommé « Horeb » ou « Sinaï », pour que ma plongée en B parte du même cadrage et du même nom.
+- **Main 3** : sa voix s'ouvre sur « Je suis celui qui suis » (456,6), pendant son titre. Je finis sur le Nom et « Jésus est Seigneur » qui s'éteignent dans le noir. Si elle veut faire renaître la formule de F (« Je suis celui qui suis » dans sa case), je peux lui donner sa forme exacte.
+- **Commun** : C.buisson et C.tetragramme tels quels. **Moïse** : C.homme est un homme debout de face, bras le long du corps ; il ne peut pas tenir un bâton ni se tourner vers le buisson. Je propose une variante dans mon fichier : un berger de profil (manteau, voile, bâton, sandales), au même canon (tête = 1/8). À reporter au commun si elle sert ailleurs (Moïse revient-il en partie 4, Exode 34:6 ?).
+- **Mouton et chèvre** : dessin nouveau dans mon fichier.
+
+### 3. Questions
+1. « Jésus est Seigneur » (« comme l'écrit saint Paul ») : quelle référence afficher ? 1 Corinthiens 12:3 ou Romains 10:9 ? Ou montrer ces trois mots sans référence, comme un mot clé plutôt qu'une citation ?
+2. Exode 3:13-15 en trois volets successifs (chacun sa référence) : accepté, ou faut-il un seul bloc ?
+3. « Je Suis » vs « Il est » : puis-je montrer l'hébreu אֶהְיֶה *ehyeh* « je suis » face à יהוה « il est », ou rester en français (le texte dit « il semble venir ») ? Je penche pour le français seul, plus sûr.
+4. Moïse : variante dans mon fichier, puis report au commun ? La partie 4 (Exode 34:6) le reprend-elle ?
+5. Les Bibles du site : faut-il vérifier les citations de la voix contre la Chérubin, ou le texte-final fait foi ?
