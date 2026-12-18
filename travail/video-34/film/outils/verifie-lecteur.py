@@ -18,18 +18,23 @@ async def main():
             # la barre s'efface pendant la lecture : on bouge la souris pour la faire revenir, comme un spectateur
             await pg.mouse.move(640, 600); await pg.mouse.move(642, 640); await pg.wait_for_timeout(250)
             await pg.click(sel)
-        cur = lambda: p.evaluate('document.querySelector("#voix").currentTime')
+        cur = lambda: p.evaluate('FILM.versFilm ? FILM.versFilm(document.querySelector("#voix").currentTime) : document.querySelector("#voix").currentTime')
         # 1. lecture : le temps avance
         await clic('#b-lire'); await p.wait_for_timeout(2500); t1 = await cur(); await p.wait_for_timeout(2000); t2 = await cur()
         ok('la lecture avance', t2 - t1 > 1.5, f'{t1:.2f} → {t2:.2f}')
         # 2. l'image suit l'audio : image jouée = image calculée pour l'instant de l'audio
         for T in (300, 640, 1000):
-            await p.evaluate(f'document.querySelector("#voix").currentTime={T}'); await p.wait_for_timeout(1800)
+            await p.evaluate(f'FILM.montre({T}); document.querySelector("#b-lire")'); await p.wait_for_timeout(1800)
             await clic('#b-lire'); await p.wait_for_timeout(400)
             ta = await cur(); a = await p.evaluate('document.querySelector("#toile").toDataURL("image/png")')
             await p.evaluate(f'FILM.montre({ta})'); await p.wait_for_timeout(200)
             bb = await p.evaluate('document.querySelector("#toile").toDataURL("image/png")')
-            ok(f'image = instant de l\'audio ({T} s)', a == bb, f'audio à {ta:.2f} s')
+            # le retour à un instant de l'audio mp3 tombe à quelques millièmes près : on compare les pixels
+            import base64, io
+            from PIL import Image, ImageChops, ImageStat
+            ia, ib = [Image.open(io.BytesIO(base64.b64decode(x.split(',')[1]))).convert('L') for x in (a, bb)]
+            ecart = ImageStat.Stat(ImageChops.difference(ia, ib)).mean[0]
+            ok(f'image = instant de l\'audio ({T} s)', ecart < 1.5, f'audio à {ta:.2f} s, écart moyen {ecart:.2f}')
             await clic('#b-lire'); await p.wait_for_timeout(300)
         await clic('#b-lire'); await p.wait_for_timeout(300)
         # 3. commandes de partie
@@ -61,7 +66,7 @@ async def main():
         await clic('#b-lire')
         # 7. fluidité : images par seconde pendant la lecture d'un passage chargé
         for T in (90, 520, 1070):
-            await p.evaluate(f'document.querySelector("#voix").currentTime={T}'); await clic('#b-lire'); await p.wait_for_timeout(500)
+            await p.evaluate(f'FILM.montre({T}); document.querySelector("#b-lire")'); await clic('#b-lire'); await p.wait_for_timeout(500)
             n = await p.evaluate('new Promise(r=>{let n=0;const t0=performance.now();(function f(){n++;if(performance.now()-t0<3000)requestAnimationFrame(f);else r(n/3);})();})')
             await clic('#b-lire'); ok(f'fluidité à {T} s', n >= 24, f'{n:.0f} images/s (navigateur sans écran, sans carte graphique)')
         # 8. téléphone tenu droit

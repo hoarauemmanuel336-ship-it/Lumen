@@ -71,3 +71,15 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Retenu : robot « Alignement de la voix » dans relais-images (branche aligne/…, robot/aligne.py). 3 073 mots alignés en 634 s ; les 159 débuts de phrase tombent tous à moins de 0,15 s d'une fin de silence (contre 140 avec l'estimation). Écarts jusqu'à 3 s vers 923 s et 1107 s.
 - Le moteur lit les seuils « après N s » des parties sur les instants estimés (REPERES) et donne les instants mesurés : aucune scène à réécrire, aucune recherche manquée sur tout le film.
 - Film redéposé au coffre (envoi/video-34-recalee). Vérification du lecteur : 16 contrôles sur 17, le dernier tombant dans une pause entre deux phrases, où le sous-titre s'efface.
+
+## Chargement sur le site
+
+- La vidéo restait à 0:00 depuis Étude : l'audio intégré en adresse data: géante. La page décode maintenant l'audio par morceaux en un fichier Blob. Redéposée (envoi/video-34-lecture).
+
+## Audio entièrement refait (voix-v2)
+
+- L'utilisateur a rendu un audio complet régénéré (alias « H » → « hache »). Aligné par le robot (branche aligne/video-34-v2) : 3 073 mots, 159 débuts de phrase sur 159 en fin de silence.
+- Le film garde son minutage d'origine : le lecteur convertit l'instant de la voix v2 en instant du film, mot par mot (FILM_VOIX_T, audio/instants-voix-v2.json). Aucune scène réécrite.
+- Lenteur de la scène de l'Horeb (≈ 300 ms par image sans carte graphique) : une ombre floue par branche et par flamme du buisson. Branches et flammes se dessinent maintenant sur deux petites toiles posées chacune avec une seule lueur (commun.js), et la scène ne passe plus par une toile plein écran : ≈ 26 ms, image identique à l'œil. Lecture à 61 images par seconde à 285 s.
+- Vérification du lecteur : tout passe, sauf le sous-titre à 705 s (pause entre deux phrases) et la fluidité à 520 s (15 images/s sans carte graphique, scène m3-paysage, ombres floues : à alléger dans le futur moteur).
+- Redéposée au coffre (envoi/video-34-voix-v2).

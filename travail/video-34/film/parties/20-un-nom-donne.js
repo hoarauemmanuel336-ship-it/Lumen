@@ -456,6 +456,7 @@ window.MOISE = (function () {
   /* les instants du paysage */
   const tDelivrer = Q('délivrer Israël', 274), fin7 = FD('je connais ses souffrances', 262);
   const tTourne = tDelivrer + 0.35, tRetour = tAlors + 0.2;      /* Moïse se tourne vers l'Égypte, puis revient */
+  let SOL_GARDE = null;
   function paysage(c, t) {
     /* la crête se trace depuis le sommet, là où était le point Horeb, vers les deux côtés */
     const pm = sortie(entre(t, tPlongeFin, tPlongeFin + 1.4));
@@ -465,10 +466,20 @@ window.MOISE = (function () {
     trace(c, MONTAGNE.droite, pm, { epaisseur: 2, alpha: 0.75, lueur: 6 });
     { const a0 = 1 - lisse(entre(t, tPlongeFin + 0.2, tPlongeFin + 1.2)); if (a0 > 0) { c.save(); c.globalAlpha *= a0; c.fillStyle = COUL.creme; c.shadowColor = COUL.creme; c.shadowBlur = 12; c.beginPath(); c.arc(S[0], S[1], 6, 0, 7); c.fill(); c.restore(); } }
     const pr2 = clamp(pm * 1.5 - 0.5);
-    for (const r of MONTAGNE.ravines) trace(c, r, pr2, { epaisseur: 1, alpha: 0.35, lueur: 0 });
-    trace(c, MONTAGNE.pied, pr2, { epaisseur: 1, alpha: 0.35, lueur: 0 });
-    for (const p of MONTAGNE.cailloux) trace(c, p, pr2, { epaisseur: 1, alpha: 0.4, lueur: 0 });
-    for (const p of MONTAGNE.herbes) trace(c, p, pr2, { epaisseur: 0.9, alpha: 0.35, lueur: 0 });
+    /* ravines, pied, cailloux et herbes : des centaines de petits tracés qui ne bougent plus une
+       fois posés ; achevés, ils se dessinent une seule fois sur une toile gardée, puis se reposent
+       tels quels à chaque image (la scène restait sinon à quelques images par seconde) */
+    const sol = cc => {
+      for (const r of MONTAGNE.ravines) trace(cc, r, pr2, { epaisseur: 1, alpha: 0.35, lueur: 0 });
+      trace(cc, MONTAGNE.pied, pr2, { epaisseur: 1, alpha: 0.35, lueur: 0 });
+      for (const p of MONTAGNE.cailloux) trace(cc, p, pr2, { epaisseur: 1, alpha: 0.4, lueur: 0 });
+      for (const p of MONTAGNE.herbes) trace(cc, p, pr2, { epaisseur: 0.9, alpha: 0.35, lueur: 0 });
+    };
+    if (pr2 < 1) sol(c);
+    else {
+      if (!SOL_GARDE) { SOL_GARDE = document.createElement('canvas'); SOL_GARDE.width = 3840; SOL_GARDE.height = 2160; const g = SOL_GARDE.getContext('2d'); g.scale(2, 2); sol(g); }
+      c.drawImage(SOL_GARDE, 0, 0, 1920, 1080);
+    }
     etiq(c, 'L’HOREB, LA MONTAGNE DE DIEU', S[0], 50, fenetre(t, tPlongeFin + 0.5, tAvant, 0.6, 0.8), { couleur: COUL.creme });
 
     /* le buisson, sur la pente, plus loin que Moïse */
@@ -530,23 +541,21 @@ window.MOISE = (function () {
     [fin7 + 1.6, [-470, 0.9, 0.5]], [fin7 + 2.6, [0, 1, 1]],
     [tLivre - 0.1, [0, 1, 1]], [tLivre + 1.6, [-560, 0.78, 0.38]],
   ];
-  /* le paysage se dessine à pleine opacité sur une toile à part, puis se pose atténué :
-     ainsi ce qui est devant (Moïse, le troupeau) cache toujours ce qui est derrière, même voilé */
-  let TOILE = null;
+  /* le paysage se dessine à pleine opacité, puis un voile noir l'atténue : le fond est noir pur,
+     si bien que voiler revient à baisser sa lumière, et ce qui est devant (Moïse, le troupeau)
+     cache toujours ce qui est derrière. (Une toile à part coûtait plusieurs dixièmes de seconde
+     par image.) */
   F.scene({ id: 'n-horeb', t0: tPlongeFin - 0.05, t1: tReponse - 0.1, fonduEntree: 0.05, fonduFin: 1.0, dessine(c, s) {
     const [dx, sc, al] = kf(s.t, CADRE);
-    const cv = c.canvas;
-    if (!TOILE || TOILE.width !== cv.width || TOILE.height !== cv.height) { TOILE = document.createElement('canvas'); TOILE.width = cv.width; TOILE.height = cv.height; }
-    const b = TOILE.getContext('2d');
-    b.setTransform(1, 0, 0, 1, 0, 0); b.globalAlpha = 1; b.globalCompositeOperation = 'source-over'; b.clearRect(0, 0, TOILE.width, TOILE.height);
-    b.setTransform(c.getTransform());
-    b.save(); b.translate(960 + dx, 440); b.scale(sc, sc); b.translate(-960, -440);
-    paysage(b, s.t);
+    c.save(); c.translate(960 + dx, 440); c.scale(sc, sc); c.translate(-960, -440);
+    paysage(c, s.t);
+    c.restore();
+    c.save(); c.globalAlpha = 1;
     /* quand le paysage glisse à gauche, son bord droit se fond dans le noir */
     const fond = clamp(-dx / 470);
-    if (fond > 0) { b.globalCompositeOperation = 'destination-out'; const g = b.createLinearGradient(1500, 0, 1930, 0); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${fond})`); b.fillStyle = g; b.fillRect(1500, -200, 430, 1300); b.fillStyle = `rgba(0,0,0,${fond})`; b.fillRect(1928, -200, 1200, 1300); }
-    b.restore();
-    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha *= al; c.drawImage(TOILE, 0, 0); c.restore();
+    if (fond > 0) { const g = c.createLinearGradient(1500, 0, 1930, 0); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${fond})`); c.fillStyle = g; c.fillRect(1500, -200, 430, 1300); c.fillStyle = `rgba(0,0,0,${fond})`; c.fillRect(1928, -200, 1200, 1300); }
+    if (al < 1) { c.fillStyle = `rgba(0,0,0,${1 - al})`; c.fillRect(-100, -100, 2200, F.ZONE + 100); }
+    c.restore();
   } });
 
   /* ═══════════════ C · EXODE 3:7 ═══════════════ */

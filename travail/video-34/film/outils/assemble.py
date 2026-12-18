@@ -12,17 +12,19 @@ pre='FILM_MOTS='+json.dumps([{'m':m['m'],'t':m['t'],'f':m['f']} for m in M],ensu
 # repères des scènes : les seuils « après N s » écrits dans les parties l'ont été sur les instants
 # estimés ; ils se lisent sur cette échelle-là, puis la recherche se fait sur les instants mesurés
 R='/home/claude/v34/audio/instants-estimes.json'
+V='/home/claude/v34/audio/instants-voix-v2.json'
+if os.path.exists(V): pre+='FILM_VOIX_T='+json.dumps([round(m['t'],3) for m in json.load(open(V))['mots']])+';'
 if os.path.exists(R): pre+='FILM_REPERES='+json.dumps([round(m['t'],3) for m in json.load(open(R))['mots']])+';'
 scenes='\n'.join(open(f,encoding='utf-8').read() for f in sorted(glob.glob(D+'/parties/*.js')))
 rep={'__TITRE__':'Le Dieu unique','__POLICES__':open(D+'/build/polices.css').read(),
- '__MOTS__':pre+'\n'+mots,'__MOTEUR__':open(D+'/moteur.js',encoding='utf-8').read()+'\nFILM.MOTS=FILM_MOTS;if(window.FILM_REPERES)FILM.REPERES=FILM_REPERES;',
+ '__MOTS__':pre+'\n'+mots,'__MOTEUR__':open(D+'/moteur.js',encoding='utf-8').read()+'\nFILM.MOTS=FILM_MOTS;if(window.FILM_REPERES)FILM.REPERES=FILM_REPERES;if(window.FILM_VOIX_T)FILM.VOIX_T=FILM_VOIX_T;',
  '__COMMUN__':open(D+'/commun.js',encoding='utf-8').read()+'\n'+open(D+'/cadre.js',encoding='utf-8').read(),
  '__SCENES__':scenes,'__LECTEUR__':open(D+'/lecteur.js',encoding='utf-8').read(),
  # la voix intégrée voyage en base64 dans un bloc de texte ; le lecteur la décode en un
 # fichier en mémoire (Blob) : un très long « data: » sur la balise audio se charge mal,
 # surtout sur téléphone, et le lecteur restait alors bloqué à zéro
- '__AUDIOSRC__':'' if final else ' src="voix.mp3"',
- '__AUDIO__':('<script type="text/plain" id="voix-donnees">'+base64.b64encode(open('/home/claude/v34/audio/voix.mp3','rb').read()).decode()+'</script>') if final else ''}
+ '__AUDIOSRC__':'' if final else ' src="voix-v2.mp3"',
+ '__AUDIO__':('<script type="text/plain" id="voix-donnees">'+base64.b64encode(open('/home/claude/v34/audio/voix-v2.mp3','rb').read()).decode()+'</script>') if final else ''}
 for k,v in rep.items(): g=g.replace(k,v)
 open(out,'w',encoding='utf-8').write(g)
 if not final and not os.path.exists(os.path.dirname(out)+'/voix.mp3'): os.symlink('/home/claude/v34/audio/voix.mp3',os.path.dirname(out)+'/voix.mp3')

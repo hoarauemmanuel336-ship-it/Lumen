@@ -64,15 +64,32 @@
   /* ── l'horloge ── */
   const DUREE_VOIX = F.DUREE, DUREE = F.FIN;
   let virtuel = null; /* { depart: performance.now(), t0 } après la fin de l'audio */
+  /* L'horloge du film et celle de la voix. Le film est composé sur une prise de
+     la voix ; quand la voix est régénérée, ses mots tombent un peu plus tôt ou
+     plus tard. F.VOIX_T donne l'instant mesuré de chaque mot dans la voix jouée,
+     F.MOTS son instant dans le film : entre deux mots, l'horloge du film suit la
+     voix en ligne droite. Ainsi chaque scène reste calée sans être réécrite. */
+  const TF = (F.MOTS || []).map(m => m.t), TV = F.VOIX_T || null;
+  function conv(t, de, vers) {
+    if (!TV || !de.length) return t;
+    if (t <= de[0]) return t - de[0] + vers[0];
+    const n = de.length - 1;
+    if (t >= de[n]) return t - de[n] + vers[n];
+    let a = 0, b = n; while (b - a > 1) { const m = (a + b) >> 1; if (de[m] <= t) a = m; else b = m; }
+    const u = de[b] > de[a] ? (t - de[a]) / (de[b] - de[a]) : 0;
+    return vers[a] + u * (vers[b] - vers[a]);
+  }
+  const versFilm = t => conv(t, TV || [], TF), versVoix = t => conv(t, TF, TV || []);
+  F.versFilm = versFilm;
   function maintenant() {
     if (virtuel) return Math.min(DUREE, virtuel.t0 + (enLecture() ? (performance.now() - virtuel.depart) / 1000 : 0));
-    return voix.currentTime || 0;
+    return versFilm(voix.currentTime || 0);
   }
   let pause = true;
   const enLecture = () => !pause;
   function va(t) {
     t = F.clamp(t, 0, DUREE);
-    if (t < DUREE_VOIX - 0.05) { virtuel = null; voix.currentTime = t; if (!pause) voix.play().catch(() => {}); }
+    if (t < DUREE_VOIX - 0.05) { virtuel = null; voix.currentTime = Math.max(0, versVoix(t)); if (!pause) voix.play().catch(() => {}); }
     else { voix.pause(); virtuel = { depart: performance.now(), t0: t }; }
     dessine();
   }

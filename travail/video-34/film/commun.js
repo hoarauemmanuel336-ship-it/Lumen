@@ -98,29 +98,45 @@
     if (o.sol !== false) for (const p of PIERRES) trace(c, P(p), prog, { epaisseur: 1.4, alpha: 0.55, lueur: 0 });
     /* la lumière du feu, posée derrière */
     if (feu > 0) { lueur(c, x, y - h * 0.45, h * 1.3, CREME_RGB, 0.22 * feu); lueur(c, x, y - h * 0.4, h * 0.6, '255,236,200', 0.25 * feu); }
+    /* Branches et flammes se dessinent sans ombre sur deux petites toiles à part, à la
+       résolution de l'écran, puis chacune se pose d'un seul coup avec sa lueur : une seule
+       ombre floue par couche au lieu d'une par trait, ce qui garde la même image et rend
+       le buisson assez léger pour une lecture fluide. */
+    const m = c.getTransform(), k = Math.max(0.25, Math.hypot(m.a, m.b));
+    const bx0 = x - h * 0.85, by0 = y - h * 1.35, bw = h * 1.7, bh = h * 1.45;
+    const couche = (cle, dessine) => {
+      const W = Math.ceil(bw * k), Hh = Math.ceil(bh * k);
+      let t2 = C.buisson[cle];
+      if (!t2 || t2.width !== W || t2.height !== Hh) { t2 = C.buisson[cle] = document.createElement('canvas'); t2.width = W; t2.height = Hh; }
+      const g = t2.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; g.clearRect(0, 0, W, Hh);
+      g.setTransform(k, 0, 0, k, -bx0 * k, -by0 * k); dessine(g); return t2;
+    };
     /* les branches, entières, toujours */
-    for (const b of BRANCHES) {
+    const coulB = feu > 0.3 ? '#fff6e8' : COUL.blanc;
+    const tb = couche('_branches', g => { for (const b of BRANCHES) {
       const p0 = clamp(prog * 1.6 - b.prof * 0.13);
-      trace(c, P(b.pts), p0, { epaisseur: Math.max(0.8, b.ep * h / 380), couleur: feu > 0.3 ? '#fff6e8' : COUL.blanc, lueur: 4 + feu * 8, alpha: 0.95 });
-    }
+      trace(g, P(b.pts), p0, { epaisseur: Math.max(0.8, b.ep * h / 380), couleur: coulB, lueur: 0, alpha: 0.95 });
+    } });
+    c.save(); c.shadowColor = coulB; c.shadowBlur = 4 + feu * 8; c.drawImage(tb, bx0, by0, bw, bh); c.restore();
     /* les flammes : des langues qui montent des branches et retombent,
        chacune à son rythme */
     if (feu > 0) {
       const rnd = graine(99);
-      c.save(); c.globalCompositeOperation = 'lighter';
-      const g0f = c.globalAlpha; /* le fondu de la scène */
-      for (let i = 0; i < 70; i++) {
-        const tiges = BRANCHES.filter(x => x.prof < 9); const b = tiges[Math.floor(rnd() * tiges.length)]; const q = b.pts[Math.floor(rnd() * b.pts.length)];
-        const ph = rnd() * 10, vit = 1.6 + rnd() * 1.4, haut = (0.12 + rnd() * 0.16) * h;
-        const k = (t * vit + ph) % 1, vie = Math.sin(k * Math.PI);
-        const bx = x + q[0] * h, by = y + q[1] * h, onde = Math.sin(t * 5 + ph * 3) * haut * 0.18;
-        const hh = haut * (0.55 + 0.45 * vie);
-        const flamme = bezier([[bx - hh * 0.16, by], [bx - hh * 0.22, by - hh * 0.4], [bx + onde * 0.6, by - hh * 0.7], [bx + onde, by - hh], [bx + onde * 0.4, by - hh * 0.6], [bx + hh * 0.2, by - hh * 0.35], [bx + hh * 0.14, by]], 8);
-        c.globalAlpha = g0f * 0.55 * feu * (0.4 + 0.6 * vie);
-        c.fillStyle = `rgba(${CREME_RGB},0.55)`; c.shadowColor = `rgba(${CREME_RGB},1)`; c.shadowBlur = 14;
-        c.beginPath(); c.moveTo(flamme[0][0], flamme[0][1]); for (const p of flamme) c.lineTo(p[0], p[1]); c.closePath(); c.fill();
-      }
-      c.restore();
+      const tf = couche('_flammes', g => {
+        g.globalCompositeOperation = 'lighter'; g.fillStyle = `rgba(${CREME_RGB},0.55)`;
+        for (let i = 0; i < 70; i++) {
+          const tiges = BRANCHES.filter(x => x.prof < 9); const b = tiges[Math.floor(rnd() * tiges.length)]; const q = b.pts[Math.floor(rnd() * b.pts.length)];
+          const ph = rnd() * 10, vit = 1.6 + rnd() * 1.4, haut = (0.12 + rnd() * 0.16) * h;
+          const kk = (t * vit + ph) % 1, vie = Math.sin(kk * Math.PI);
+          const bx = x + q[0] * h, by = y + q[1] * h, onde = Math.sin(t * 5 + ph * 3) * haut * 0.18;
+          const hh = haut * (0.55 + 0.45 * vie);
+          const flamme = bezier([[bx - hh * 0.16, by], [bx - hh * 0.22, by - hh * 0.4], [bx + onde * 0.6, by - hh * 0.7], [bx + onde, by - hh], [bx + onde * 0.4, by - hh * 0.6], [bx + hh * 0.2, by - hh * 0.35], [bx + hh * 0.14, by]], 8);
+          g.globalAlpha = 0.55 * feu * (0.4 + 0.6 * vie);
+          g.beginPath(); g.moveTo(flamme[0][0], flamme[0][1]); for (const p of flamme) g.lineTo(p[0], p[1]); g.closePath(); g.fill();
+        }
+      });
+      c.save(); c.globalCompositeOperation = 'lighter'; c.shadowColor = `rgba(${CREME_RGB},1)`; c.shadowBlur = 14;
+      c.drawImage(tf, bx0, by0, bw, bh); c.shadowBlur = 0; c.restore();
     }
   };
 
