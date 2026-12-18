@@ -9,9 +9,13 @@ for m in M:
     if m['f']<m['t']: m['f']=m['t']+0.05
 mots='window.CARTE_PO='+open(D+'/carte-proche-orient.json').read()+';\n'
 pre='FILM_MOTS='+json.dumps([{'m':m['m'],'t':m['t'],'f':m['f']} for m in M],ensure_ascii=False)+';'
+# repères des scènes : les seuils « après N s » écrits dans les parties l'ont été sur les instants
+# estimés ; ils se lisent sur cette échelle-là, puis la recherche se fait sur les instants mesurés
+R='/home/claude/v34/audio/instants-estimes.json'
+if os.path.exists(R): pre+='FILM_REPERES='+json.dumps([round(m['t'],3) for m in json.load(open(R))['mots']])+';'
 scenes='\n'.join(open(f,encoding='utf-8').read() for f in sorted(glob.glob(D+'/parties/*.js')))
 rep={'__TITRE__':'Le Dieu unique','__POLICES__':open(D+'/build/polices.css').read(),
- '__MOTS__':pre+'\n'+mots,'__MOTEUR__':open(D+'/moteur.js',encoding='utf-8').read()+'\nFILM.MOTS=FILM_MOTS;',
+ '__MOTS__':pre+'\n'+mots,'__MOTEUR__':open(D+'/moteur.js',encoding='utf-8').read()+'\nFILM.MOTS=FILM_MOTS;if(window.FILM_REPERES)FILM.REPERES=FILM_REPERES;',
  '__COMMUN__':open(D+'/commun.js',encoding='utf-8').read()+'\n'+open(D+'/cadre.js',encoding='utf-8').read(),
  '__SCENES__':scenes,'__LECTEUR__':open(D+'/lecteur.js',encoding='utf-8').read(),
  '__AUDIO__':('data:audio/mpeg;base64,'+base64.b64encode(open('/home/claude/v34/audio/voix.mp3','rb').read()).decode()) if final else 'voix.mp3'}

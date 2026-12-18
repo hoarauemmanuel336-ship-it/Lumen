@@ -52,10 +52,16 @@
   const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
   const motsNorm = () => MOTS._n || (MOTS._n = MOTS.map(m => norm(m.m)));
   /* index du premier mot d'une suite de mots, à partir d'un instant */
+  /* Les seuils « après N s » des parties ont été écrits sur les instants estimés
+     de la voix ; les instants mesurés par l'alignement forcé les ont déplacés de
+     quelques dixièmes, parfois de quelques secondes. REPERES garde les instants
+     estimés, mot par mot : le seuil se lit sur eux, et la recherche donne l'instant
+     mesuré du mot trouvé. */
+  let REPERES = null;
   function cherche(phrase, apres = 0) {
     const n = motsNorm(), q = phrase.split(/\s+/).map(norm).filter(Boolean);
     for (let i = 0; i < n.length; i++) {
-      if (MOTS[i].t < apres - 0.01) continue;
+      if ((REPERES ? REPERES[i] : MOTS[i].t) < apres - 0.01) continue;
       let k = i, j = 0;
       while (j < q.length && k < n.length) { if (!n[k]) { k++; continue; } if (n[k] !== q[j]) break; j++; k++; }
       if (j === q.length) return i;
@@ -221,6 +227,7 @@
     cherche, quand, finDe, police, texte, largeur, lignes, lueur, trace, bezier, cercle, longueur, camera, citation,
     scene, rendu, PARTIES, SCENES,
     get MOTS() { return MOTS; }, set MOTS(m) { MOTS = m; MOTS._n = null; },
+    set REPERES(r) { REPERES = r; },
     get DUREE() { return DUREE; }, set DUREE(d) { DUREE = d; },
     get FIN() { return FIN; }, set FIN(d) { FIN = d; },
   };
