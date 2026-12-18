@@ -16,3 +16,13 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Carte : Natural Earth (côtes, fleuves, lacs), lieux de Pleiades avec leur identifiant ; crédits en fin de film.
 - Polices intégrées : Inter, JetBrains Mono, EB Garamond, Literata, Cormorant Garamond (fichiers du site et des cours) ; hébreu : Frank Ruhl Libre (Fontsource, licence OFL).
 - Quatre mains (sous-agents), une grande partie chacune, d'après PLAN.md et CONSIGNES-MAINS.md ; chacune tient un carnet (notes/main-N.md) enregistré sur GitHub à chaque étape.
+
+## Harmonisation des quatre mains
+
+- Les quatre notes d'intention sont lues ; réponses et plan harmonisé dans film/notes/harmonisation.md.
+- Dessin commun complété : C.shema, C.chemin (les six étapes, reprises par la synthèse), rayons de la source vers des cibles avec pulsations, créatures « seulement pensées » en pointillé, Credo prolongé de « le Père tout-puissant ».
+- Instants des mots rendus croissants (outils/lisse-instants.py) : les mots en début de phrase, calés sur la fin d'un silence, sont les repères sûrs. Vérifié sur trois cas avec les silences de l'audio.
+- Titre de fin repoussé à 1156 s pour laisser lire Deutéronome 6:5 ; pas de titre pour la synthèse.
+- Décisions de fond : hébreu sans points-voyelles partout ; pas d'ehyeh ni d'ipsum esse subsistens (la voix ne les dit pas) ; « Jésus est Seigneur » = 1 Corinthiens 12:3 ; dans les degrés de présence, le Christ se tient hors de l'escalier, puisque la voix dit qu'en lui Dieu fait « bien plus qu'être présent ».
+- Figures partagées : Moïse (main 2, window.MOISE) et la figure des attributs (main 3, window.ATTRIBUTS), à reporter dans commun.js après la composition.
+- Les quatre mains composent.
