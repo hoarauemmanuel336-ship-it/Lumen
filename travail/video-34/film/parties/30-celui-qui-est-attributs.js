@@ -121,7 +121,7 @@ window.ATTRIBUTS = (function () {
 
   /* ── outils de la main 3 ── */
   const creme = k => `rgb(${Math.round(255 - 44 * k)},${Math.round(255 - 81 * k)},${Math.round(255 - 149 * k)})`;
-  const etiq = (c, txt, x, y, a = 1, o = {}) => texte(c, txt, x, y, { police: 'mono', taille: Math.max(18, o.taille || 20), espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: a, align: o.align || 'center' });
+  const etiq = (c, txt, x, y, a = 1, o = {}) => texte(c, txt, x, y, { police: 'mono', taille: Math.max(24, o.taille || 24), espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: a, align: o.align || 'center' });
   const mot = (c, txt, x, y, a = 1, k = 0, o = {}) => texte(c, txt, x, y, { police: 'inter', poids: o.poids || 500, taille: o.taille || 40, couleur: creme(k), alpha: a, lueur: 6 + 10 * k, align: o.align || 'center', italique: o.italique, prog: o.prog });
   /* une valeur qui passe de 0 à 1 à partir d'un instant */
   const vers = (t, a, d = 0.6) => lisse((t - a) / d);
@@ -164,35 +164,52 @@ window.ATTRIBUTS = (function () {
   function adoucit(pts, n = 2) { let p = pts; for (let k = 0; k < n; k++) { const q = [p[0]]; for (let i = 0; i < p.length - 1; i++) { const [a, b] = [p[i], p[i + 1]]; q.push([a[0] * 0.75 + b[0] * 0.25, a[1] * 0.75 + b[1] * 0.25], [a[0] * 0.25 + b[0] * 0.75, a[1] * 0.25 + b[1] * 0.75]); } q.push(p[p.length - 1]); p = q; } return p; }
   const LICORNE = (function () {
     const B = bezier;
-    /* garrot à 1 ; tête longue d'un peu moins de la moitié du garrot ;
-       ventre à mi-hauteur ; corps aussi long que le cheval est haut */
-    const corps = B([[-0.64, -0.6], [-0.69, -0.76], [-0.67, -0.93], [-0.55, -1.0], [-0.3, -1.03], [-0.05, -0.93], [0.22, -0.98],
-      [0.38, -1.03], [0.52, -1.24], [0.61, -1.42], [0.64, -1.45], [0.68, -1.44], [0.71, -1.4], [0.78, -1.28], [0.86, -1.15], [0.9, -1.07],
-      [0.93, -1.03], [0.91, -0.99], [0.86, -0.99], [0.82, -0.99], [0.8, -1.02], [0.76, -1.06], [0.69, -1.08], [0.61, -1.12], [0.6, -1.24],
-      [0.6, -1.05], [0.68, -0.9], [0.67, -0.76], [0.65, -0.66], [0.58, -0.58], [0.5, -0.55], [0.25, -0.47], [-0.1, -0.47], [-0.28, -0.55]], 10);
-    const avant = dx => adoucit([[0.57 + dx, -0.62], [0.54 + dx, -0.32], [0.53 + dx, -0.12], [0.545 + dx, -0.05], [0.58 + dx, -0.005], [0.58 + dx, 0], [0.48 + dx, 0], [0.475 + dx, -0.06], [0.47 + dx, -0.28], [0.455 + dx, -0.34], [0.43 + dx, -0.53]]);
-    const arriere = dx => adoucit([[-0.28 + dx, -0.55], [-0.35 + dx, -0.43], [-0.42 + dx, -0.31], [-0.42 + dx, -0.1], [-0.405 + dx, -0.05], [-0.37 + dx, -0.005], [-0.37 + dx, 0], [-0.46 + dx, 0], [-0.475 + dx, -0.06], [-0.48 + dx, -0.26], [-0.53 + dx, -0.33], [-0.57 + dx, -0.45], [-0.64 + dx, -0.6]]);
-    const queue = [B([[-0.66, -0.92], [-0.82, -0.88], [-0.84, -0.6], [-0.76, -0.34]], 14), B([[-0.66, -0.88], [-0.76, -0.78], [-0.77, -0.58], [-0.7, -0.4]], 14), B([[-0.65, -0.95], [-0.88, -0.94], [-0.92, -0.7], [-0.84, -0.46]], 14)];
-    const criniere = []; for (let k = 0; k < 7; k++) { const u = k / 6, x = mix(0.6, 0.26, u), y = mix(-1.4, -1.0, u) - 0.01; criniere.push(B([[x, y], [x - 0.05, y + 0.02], [x - 0.09, y + 0.07], [x - 0.085, y + 0.14]], 8)); }
-    const oreille = [[0.62, -1.43], [0.6, -1.56], [0.665, -1.46]];
-    const corne = [[0.665, -1.45], [0.83, -1.86], [0.71, -1.42]];
-    const spires = []; for (let k = 1; k < 6; k++) { const u = k / 6, bx = mix(0.69, 0.83, u), by = mix(-1.435, -1.86, u), w = 0.026 * (1 - u); spires.push([[bx - w, by + w * 0.6], [bx + w, by - w * 0.2]]); }
-    const naseau = B([[0.875, -1.06], [0.89, -1.075], [0.9, -1.06], [0.895, -1.045]], 6);
-    return { corps, jambes: [avant(-0.09), arriere(0.07), avant(0), arriere(0)], queue, criniere, oreille, corne, spires, naseau, oeil: [0.72, -1.33] };
+    /* un cheval de profil, tourné vers la droite ; garrot à 1. Le contour du
+       corps passe par la pointe de la fesse, la croupe, le dos, le garrot,
+       l'encolure épaisse qui monte à la nuque, le front, le chanfrein, le
+       bout du nez, la ganache ronde, la gorge, la pointe de l'épaule et le
+       poitrail ; puis le ventre, entre les membres */
+    const corps = adoucit([[-0.53, -0.62], [-0.54, -0.78], [-0.49, -0.92], [-0.4, -1.0], [-0.2, -0.97], [-0.05, -0.94], [0.1, -0.97], [0.2, -1.0],
+      [0.32, -1.08], [0.44, -1.22], [0.53, -1.36], [0.61, -1.45], [0.67, -1.45], [0.73, -1.34], [0.79, -1.23], [0.85, -1.13], [0.885, -1.085],
+      [0.875, -1.04], [0.83, -1.03], [0.79, -1.05], [0.74, -1.08], [0.67, -1.1], [0.62, -1.15], [0.59, -1.22], [0.555, -1.13], [0.535, -0.99],
+      [0.56, -0.85], [0.555, -0.73], [0.5, -0.63]], 3);
+    const ventre = adoucit([[0.37, -0.57], [0.2, -0.52], [0.0, -0.51], [-0.15, -0.54], [-0.22, -0.6]], 3);
+    /* l'antérieur : avant-bras, genou, canon, boulet, paturon, sabot */
+    const avant = dx => adoucit([[0.5 + dx, -0.63], [0.49 + dx, -0.46], [0.47 + dx, -0.34], [0.465 + dx, -0.3], [0.462 + dx, -0.13], [0.47 + dx, -0.08], [0.515 + dx, -0.015], [0.535 + dx, 0], [0.445 + dx, 0], [0.44 + dx, -0.04], [0.428 + dx, -0.09], [0.424 + dx, -0.28], [0.418 + dx, -0.34], [0.395 + dx, -0.47], [0.37 + dx, -0.57]], 1);
+    /* le postérieur : cuisse, grasset, jambe, jarret saillant en arrière,
+       canon droit, boulet, sabot */
+    const arriere = dx => adoucit([[-0.22 + dx, -0.6], [-0.26 + dx, -0.47], [-0.32 + dx, -0.35], [-0.35 + dx, -0.27], [-0.35 + dx, -0.12], [-0.343 + dx, -0.075], [-0.3 + dx, -0.015], [-0.285 + dx, 0], [-0.375 + dx, 0], [-0.385 + dx, -0.04], [-0.4 + dx, -0.09], [-0.405 + dx, -0.24], [-0.445 + dx, -0.31], [-0.47 + dx, -0.4], [-0.49 + dx, -0.5], [-0.53 + dx, -0.62]], 1);
+    const queue = [B([[-0.49, -0.92], [-0.66, -0.92], [-0.7, -0.65], [-0.64, -0.36]], 14), B([[-0.5, -0.9], [-0.6, -0.82], [-0.62, -0.6], [-0.57, -0.42]], 14), B([[-0.48, -0.93], [-0.72, -0.98], [-0.78, -0.7], [-0.7, -0.44]], 14)];
+    const criniere = []; for (let k = 0; k < 8; k++) { const u = k / 7, x = mix(0.58, 0.22, u), y = mix(-1.42, -1.02, u); criniere.push(B([[x, y], [x - 0.05, y + 0.02], [x - 0.08, y + 0.07], [x - 0.07, y + 0.14]], 8)); }
+    const toupet = B([[0.645, -1.45], [0.69, -1.42], [0.7, -1.38], [0.69, -1.34]], 8);
+    const oreille = [[0.6, -1.46], [0.585, -1.6], [0.65, -1.48]];
+    const corne = [[0.655, -1.46], [0.84, -1.9], [0.7, -1.43]];
+    const spires = []; for (let k = 1; k < 7; k++) { const u = k / 7, bx = mix(0.677, 0.84, u), by = mix(-1.445, -1.9, u), w = 0.03 * (1 - u); spires.push([[bx - w, by + w * 0.5], [bx + w, by - w * 0.35]]); }
+    const naseau = B([[0.85, -1.1], [0.865, -1.115], [0.875, -1.1], [0.868, -1.085]], 6);
+    const ganache = B([[0.66, -1.17], [0.7, -1.22], [0.74, -1.2], [0.75, -1.13]], 10);
+    const epaule = B([[0.23, -0.97], [0.36, -0.86], [0.44, -0.72], [0.47, -0.62]], 10);
+    const hanche = B([[-0.36, -0.98], [-0.3, -0.85], [-0.25, -0.72], [-0.22, -0.62]], 10);
+    return { corps, ventre, devant: [avant(-0.08), arriere(0.06)], derriere: [avant(0), arriere(0)], queue, criniere, toupet, oreille, corne, spires, naseau, ganache, epaule, hanche, oeil: [0.695, -1.35] };
   })();
   function licorne(c, x, y, h, prog, a) {
-    const P = pts => pts.map(([u, v]) => [x + (u - 0.12) * h, y + v * h]);
-    const op = { epaisseur: 1.8, pointille: [5, 7], lueur: 0, alpha: 0.5 * a };
-    trace(c, P(LICORNE.corps), clamp(prog * 1.6), op);
-    LICORNE.jambes.forEach((j, i) => trace(c, P(j), clamp(prog * 1.6 - 0.4 - i * 0.05), op));
-    LICORNE.queue.forEach(q => trace(c, P(q), clamp(prog * 1.6 - 0.5), op));
-    LICORNE.criniere.forEach(q => trace(c, P(q), clamp(prog * 1.6 - 0.5), { ...op, epaisseur: 1.2 }));
-    trace(c, P(LICORNE.oreille), clamp(prog * 1.6 - 0.4), op);
-    trace(c, P(LICORNE.naseau), clamp(prog * 1.6 - 0.4), { ...op, pointille: null, epaisseur: 1.2 });
-    trace(c, P(LICORNE.corne), clamp(prog * 1.6 - 0.6), op);
-    LICORNE.spires.forEach(q => trace(c, P(q), clamp(prog * 1.6 - 0.6), { ...op, pointille: null, epaisseur: 1.2 }));
+    const P = pts => pts.map(([u, v]) => [x + (u - 0.15) * h, y + v * h]);
+    const op = { epaisseur: 1.8, pointille: [5, 6], lueur: 0, alpha: 0.6 * a };
+    const pr = k => clamp(prog * 1.7 - k);
+    /* les membres de l'autre côté, un peu plus pâles, derrière */
+    LICORNE.devant.forEach(j => trace(c, P(j), pr(0.5), { ...op, alpha: 0.35 * a }));
+    trace(c, P(LICORNE.corps), pr(0), op);
+    trace(c, P(LICORNE.ventre), pr(0.3), op);
+    LICORNE.derriere.forEach(j => trace(c, P(j), pr(0.4), op));
+    for (const q of [LICORNE.epaule, LICORNE.hanche, LICORNE.ganache]) trace(c, P(q), pr(0.6), { ...op, alpha: 0.35 * a });
+    LICORNE.queue.forEach(q => trace(c, P(q), pr(0.6), op));
+    LICORNE.criniere.forEach(q => trace(c, P(q), pr(0.6), { ...op, epaisseur: 1.3 }));
+    trace(c, P(LICORNE.toupet), pr(0.6), { ...op, epaisseur: 1.3 });
+    trace(c, P(LICORNE.oreille), pr(0.5), op);
+    trace(c, P(LICORNE.naseau), pr(0.5), { ...op, pointille: null, epaisseur: 1.3 });
+    trace(c, P(LICORNE.corne), pr(0.7), { ...op, alpha: 0.75 * a });
+    LICORNE.spires.forEach(q => trace(c, P(q), pr(0.7), { ...op, pointille: null, epaisseur: 1.3, alpha: 0.7 * a }));
     const [ox, oy] = P([LICORNE.oeil])[0];
-    c.save(); c.globalAlpha *= 0.5 * a * clamp(prog * 2 - 1); c.fillStyle = '#fff'; c.beginPath(); c.arc(ox, oy, 2.6, 0, Math.PI * 2); c.fill(); c.restore();
+    c.save(); c.globalAlpha *= 0.6 * a * clamp(prog * 2 - 1); c.fillStyle = '#fff'; c.beginPath(); c.arc(ox, oy, 3, 0, Math.PI * 2); c.fill(); c.restore();
   }
 
   /* ── LE PAYSAGE ── un chêne au loin, un homme au premier plan, une
@@ -707,7 +724,7 @@ window.ATTRIBUTS = (function () {
     const sb = [[U.sagesse, 'sagesse', 820], [U.bonte, 'bonté', 1100]];
     sb.forEach(([tt, nom, x0]) => {
       const u = doux(clamp((t - tt - 0.5) / 1.6)), a = vers(t, tt, 0.4) * (1 - lisse(clamp((u - 0.6) / 0.4)));
-      if (a > 0) mot(c, nom, mix(x0, 960, u), mix(600, 452, u), a, 1, { taille: mix(32, 16, u) });
+      if (a > 0) mot(c, nom, mix(x0, 960, u), mix(600, 452, u), a, 1, { taille: mix(32, 24, u) });
     });
     /* il se connaît lui-même : une lumière fait le tour de la source et
        lui revient */
@@ -742,8 +759,9 @@ window.ATTRIBUTS = (function () {
   const cit = (c, t, texteCit, ref, y, a, o = {}) => {
     if (a <= 0) return;
     const taille = o.taille || 38, larg = o.largeur || 1120;
-    const lig = F.lignes(c, texteCit.replace(/ ([!?:;»])/g, '¤$1'), larg, { police: 'literata', taille }).map(l => l.replace(/¤/g, ' '));
-    F.citation(c, t, { texte: texteCit, _lignes: lig, ref, x: o.x || SX, y, largeur: larg, taille, alpha: a, apres: o.apres || A2 });
+    const plein = '«\u00a0' + texteCit + '\u00a0»';
+    const lig = F.lignes(c, plein.replace(/[ \u00a0]([!?:;»])/g, '¤$1').replace(/«[ \u00a0]/g, '«¤'), larg, { police: 'literata', taille }).map(l => l.replace(/¤/g, ' '));
+    F.citation(c, t, { texte: plein, debut: texteCit.split(/\s+/).slice(0, 4).join(' '), _lignes: lig, ref, x: o.x || SX, y, largeur: larg, taille, alpha: a, apres: o.apres || A2 });
   };
 
   /* ── parfait : la vie, l'intelligence, la beauté, chacune dans ses
@@ -766,8 +784,8 @@ window.ATTRIBUTS = (function () {
       const u = doux(clamp((t - U.trouvent - k * 0.25) / 2.2));
       if (u > 0) {
         const pts = bezier([[x, 650], [x, 200], [x, 40], [(x + 200) / 2, 40]], 20).concat(bezier([[(x + 200) / 2, 40], [200, 40], [150, 60], SRC], 20)), i = Math.min(pts.length - 1, Math.round(u * (pts.length - 1)));
-        const a = lisse(clamp(u * 4)) * (1 - lisse(clamp((u - 0.62) / 0.3)));
-        mot(c, nom, pts[i][0], pts[i][1], a, 1, { taille: mix(34, 18, lisse(u)) });
+        const a = lisse(clamp(u * 4)) * (1 - lisse(clamp((u - 0.45) / 0.2)));
+        mot(c, nom, pts[i][0], pts[i][1], a, 1, { taille: mix(34, 24, lisse(u)) });
       }
     });
     const arrive = vers(t, U.trouvent + 2.0, 0.5) * (1 - vers(t, U.limites + 0.6, 1));
@@ -811,15 +829,15 @@ window.ATTRIBUTS = (function () {
   function deuxLignes(c, t, a, nous, brisee, tLui, tNous, tSa) {
     if (a <= 0) return;
     c.save(); c.globalAlpha *= a;
-    trace(c, [[640, 520], [1840, 520]], entre(t, tLui, tLui + 1.2), { epaisseur: 3, couleur: COUL.creme, lueur: 14 });
+    trace(c, [[760, 520], [1840, 520]], entre(t, tLui, tLui + 1.2), { epaisseur: 3, couleur: COUL.creme, lueur: 14 });
     const pn = entre(t, tNous, tNous + 1.6);
     if (pn > 0) {
-      const pts = []; for (let k = 0; k <= 200; k++) { const x = 640 + k * 6; pts.push([x, 660 + Math.sin(k * 0.13 + t * 0.9) * 34 + Math.sin(k * 0.047) * 20]); }
+      const pts = []; for (let k = 0; k <= 180; k++) { const x = 760 + k * 6; pts.push([x, 660 + Math.sin(k * 0.13 + t * 0.9) * 34 + Math.sin(k * 0.047) * 20]); }
       if (!brisee) trace(c, pts, pn, { epaisseur: 2, couleur: COUL.attenue, lueur: 0 });
-      else for (let q = 0; q < 10; q++) { const seg = pts.slice(q * 20, q * 20 + 13); trace(c, seg, clamp(pn * 10 - q), { epaisseur: 2, couleur: COUL.attenue, lueur: 0 }); }
-      etiq(c, 'NOUS', 600, 666, vers(t, tNous + 0.6, 0.6), { align: 'right', couleur: 'rgba(255,255,255,0.6)' });
+      else for (let q = 0; q < 9; q++) { const seg = pts.slice(q * 20, q * 20 + 13); trace(c, seg, clamp(pn * 10 - q), { epaisseur: 2, couleur: COUL.attenue, lueur: 0 }); }
+      etiq(c, 'NOUS', 735, 668, vers(t, tNous + 0.6, 0.6), { align: 'right', couleur: 'rgba(255,255,255,0.6)' });
     }
-    if (tSa) etiq(c, brisee ? 'LUI' : 'SA FIDÉLITÉ', 600, 526, vers(t, tSa, 0.6), { align: 'right' });
+    if (tSa) etiq(c, brisee ? 'LUI' : 'SA FIDÉLITÉ', 735, 528, vers(t, tSa, 0.6), { align: 'right' });
     c.restore();
   }
   F.scene({ id: 'm3-immuable', t0: U.immuable - 0.2, t1: U.eternel - 0.4, fondu: 0.6, dessine(c, s) {
@@ -869,8 +887,8 @@ window.ATTRIBUTS = (function () {
   /* ── vrai : אמת, la vérité, et אמן, amen, d'une même racine ── */
   function hebreu(c, lettres, xDroite, y, taille, cremes, a) {
     c.save(); c.font = '500 ' + taille + 'px "Frank Ruhl Libre", serif'; c.textBaseline = 'alphabetic'; c.textAlign = 'right';
-    let x = xDroite; const pos = [];
-    lettres.forEach((l, i) => { const w = c.measureText(l).width, k = cremes[i] || 0; c.globalAlpha = a; c.fillStyle = creme(k); c.shadowColor = creme(k); c.shadowBlur = 10 + 10 * k; c.fillText(l, x, y); pos.push(x - w / 2); x -= w + taille * 0.04; });
+    const base = c.globalAlpha; let x = xDroite; const pos = [];
+    lettres.forEach((l, i) => { const w = c.measureText(l).width, k = cremes[i] || 0; c.globalAlpha = base * a; c.fillStyle = creme(k); c.shadowColor = creme(k); c.shadowBlur = 10 + 10 * k; c.fillText(l, x, y); pos.push(x - w / 2); x -= w + taille * 0.04; });
     c.restore(); return { pos, gauche: x };
   }
   F.scene({ id: 'm3-vrai', t0: U.vrai - 0.2, t1: U.fidele - 0.3, fondu: 0.5, dessine(c, s) {
@@ -948,7 +966,7 @@ window.ATTRIBUTS = (function () {
     const O = [['creation', 820, U.creation, 'LA CRÉATION'], ['mer', 1240, U.liberation, 'LA LIBÉRATION D’ISRAËL'], ['tombeau', 1660, U.resurrection, 'LA RÉSURRECTION DU CHRIST']];
     O.forEach(([q, x, tt, et]) => {
       oeuvre(c, q, x, 560, 330, t, entre(t, tt - 0.4, tt + 1.2), 1);
-      etiq(c, et, x, 720, vers(t, tt, 0.5), { taille: 15, espace: 3, couleur: creme(accent(t, tt, tt + 1.6)) });
+      etiq(c, et, x, 720, vers(t, tt, 0.5), { espace: 1, couleur: creme(accent(t, tt, tt + 1.6)) });
     });
     cit(c, t, 'Car rien n’est impossible à Dieu.', 'Luc 1:37', 230, vers(t, U.luc - 0.5, 0.5));
   } });

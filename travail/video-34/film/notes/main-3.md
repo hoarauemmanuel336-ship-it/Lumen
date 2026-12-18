@@ -71,3 +71,10 @@ Horizon (ligne de terre) à y 495, de x 120 à 1800 ; c'est aussi la hauteur des
 - Passe entière regardée toutes les 4 s (460 → 788), plus des arrêts image par image sur chaque dessin nouveau ; une capture téléphone (712).
 - Fin de partie : la roue s'éteint à 787,65 (avant le titre « Dieu est amour » à 787,7).
 - Reste possible : affiner le visage couvert des séraphins (les deux ailes du haut sont un peu serrées) ; la mer ouverte reste une petite vignette.
+
+## Tour de circulation (fait, regardé)
+- Citations : « … » avec espaces insécables autour, ajoutés par `cit` (lignes passées à la main, la ponctuation haute reste avec son mot) ; FILM.citation reçoit `debut` pour trouver le premier mot.
+- Petits textes à 24 px au moins (`etiq`) ; LUI / NOUS / SA FIDÉLITÉ déplacés (lignes à partir de x 760, étiquettes alignées à droite en 735) pour ne pas toucher la colonne ; étiquettes des trois œuvres resserrées ; mots qui volent ou entrent dans la source jamais sous 24 px, et ceux qui montent vers la source s'effacent avant la colonne.
+- Licorne redessinée : cheval de profil, encolure épaisse, ganache, épaule et hanche marquées, antérieurs (avant-bras, genou, canon, boulet, paturon, sabot), postérieurs (grasset, jambe, jarret saillant, canon droit), membres de l'autre côté plus pâles, corne torsadée.
+- `hebreu` part de l'opacité reçue (suit le fondu de la scène).
+- ATTRIBUTS et le paysage inchangés (signature et coordonnées figées pour la main 4).
