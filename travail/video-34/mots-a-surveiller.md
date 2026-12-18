@@ -13,4 +13,4 @@
 | immanere | immanéré | « i-mma-né-ré » |
 | miser | missère | « mi-ssère » |
 | cor | kor | « kor » |
-| Y, H, W, H | i grec, ache, double vé, ache | les quatre lettres épelées |
+| Y, H, W, H | i grec, hache, double vé, hache (« ache » a été lu « haché » ; « hache », le nom de l’outil, se dit exactement comme la lettre H) | les quatre lettres épelées |
