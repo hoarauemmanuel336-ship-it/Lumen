@@ -5,7 +5,7 @@
 
 ## Cadrage de la carte « Israël parmi les nations » (repris par la main 4 en E)
 - C.carte(c, t, { cam: [1090, 490, 1.33] }) : de l'Égypte (Memphis, la vallée du Nil) à la Mésopotamie (Ninive, Babylone), Israël au tiers gauche.
-- Régions (étiquettes mono, taille 20/z, espacement 6/z, comme o.regions) : ÉGYPTE au point du monde (690, 745), MÉSOPOTAMIE (1400, 400), ISRAËL (858, 548) à gauche de sa zone (crème quand on le désigne), GRÈCE (300, 215) dans la vue large.
+- Régions (étiquettes mono 21 px, espacement 6, posées en coordonnées d'écran par region()) : ÉGYPTE au point du monde (690, 742), MÉSOPOTAMIE (1290, 338), ISRAËL (858, 548) à gauche de sa zone (crème quand on le désigne), GRÈCE (300, 215) dans la vue large.
 - Israël : une zone crème aux bords adoucis (flou 8 px), polygone du monde M1.ISRAEL (exposé en tête de mon fichier : window.M1.ISRAEL), de Dan à Beer-Sheva, de la côte au Jourdain.
 - Vue large (nations, Corinthe) : cam [860, 420, 0.95].
 - Sinaï : cam [800, 660, 2.3] ; route de la sortie d'Égypte M1.EXODE ; route de l'exil M1.EXIL (Jérusalem → Damas → Ribla → Thapsaque → l'Euphrate jusqu'à Babylone).
@@ -41,3 +41,8 @@ Rappel technique : mes scènes se dessinent APRÈS les titres de cadre.js (ordre
 4. Référence de Tertullien (citation non biblique) : « Tertullien, Contre Marcion I, 3 · Catéchisme 228 » en mono crème, comme les références bibliques ?
 5. Les signes des dieux (éclair de Hadad, étoile d'Ishtar, disque solaire, croissant) : acceptable, ou préfères-tu des signes abstraits sans iconographie païenne ?
 6. Les trajets (sortie d'Égypte, route de l'exil) n'existent dans aucune donnée d'historien : je les trace moi-même, en traits doux et pointillés, comme indicatifs ?
+
+## Journal de composition
+- Fichier écrit en entier (I1 → U7). Regardé : nef et Credo (0 → 16), siècles et « celui qui » (16 → 40), chemin (38 → 69), carte des nations et Sinaï (73 → 118). Corrigé : le « 1 » (Inter, la Cormorant le faisait lire « I »), la ligne des siècles s'efface avant le « 1 », le chemin attend que les quatre lignes partent, la nef en perspective plus ouverte (f 760), le foudre de Hadad redessiné (poignée liée, trois zigzags éventés à chaque bout), signes déplacés hors des côtes, MÉSOPOTAMIE entre les fleuves.
+- Outil : /tmp/main-1/assemble1.py fabrique essai-1/seul.html avec ma seule partie (les autres fichiers ont des scènes d'essai à 1-3 s) ; /tmp/main-1/voir.sh fait les planches.
+- Reste à regarder : U3 Shema (118 → 149), U4 exil (149 → 174,6), U5 Créateur (174,8 → 196), U6 (194 → 214,6), U7 (214 → 234).
