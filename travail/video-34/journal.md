@@ -40,3 +40,9 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Décision avec l'utilisateur : avant les relecteurs, l'IA principale ne regarde que les passages d'une partie à l'autre et ce qui reparaît d'une partie à l'autre ; après eux, seulement ce qu'elle a corrigé et les raccords touchés. Proposition de modification des deux skills vidéo dans ce sens, et rapports écrits obligatoires pour les agents relecteurs (cartes envoyées à l'utilisateur).
 - Raccords regardés (69, 233, 455, 555, 787, 968, 1081, 1155 s) : chaque partie s'éteint avant son titre, chaque titre se pose sur le noir, aucune scène ne recouvre un titre ; le Credo, la source et le Shema gardent leur forme d'une partie à l'autre.
 - Quatre relecteurs lancés (0-236, 232-460, 454-792, 785-1165 s), consignes dans film/CONSIGNES-RELECTURE.md, rapports dans film/notes/relecture-N.md enregistrés au fil du regard.
+
+## Projet noté pour plus tard : un moteur commun aux vidéos
+
+- Décision de l'utilisateur : construire, pour les prochaines vidéos, un moteur réutilisable rangé dans la skill (lecteur, calage sur la voix, citations, fondus, polices chargées, captures, vérifications automatiques du lecteur). Une fois le moteur en place, retirer de la relecture ce qu'il garantit de lui-même.
+- Point de départ : le moteur de ce film (film/moteur.js, lecteur.js, gabarit.html, outils/assemble.py, capture.py, lisse-instants.py) et les défauts déjà corrigés en route (fondus ignorés, polices tardives, coupure à l'espace insécable, petits textes).
+- En attendant : la skill demande de faire fonctionner le lecteur et de le vérifier par mesures et captures avant livraison (carte envoyée).
