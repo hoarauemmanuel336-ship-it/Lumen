@@ -11,3 +11,14 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Versets : Chérubin du site (contenu/bible.json), vérifiés mot pour mot avec verset.py.
 - v2 : passage de la skill humaniser (contrastes « pas X, mais Y », chutes), typographie française.
 - Relecture de fond : deux agents (début → « Jésus prie » ; « Ce que la prière dit à Dieu » → fin), consignes dans CONSIGNES-RELECTURE.md, rapports dans rapports/.
+
+## Relecture de fond et corrections (texte v3)
+- Deux rapports (rapports/relecture-1re-moitie.md, relecture-2de-moitie.md) : citations bibliques toutes exactes ; corrections faites par l'IA principale.
+- Faits : un seul disciple demande « apprends-nous à prier » (Luc 11:1) et Jésus répond « Père » (Luc 11:2) ; « plus de mille ans » entre Jean Damascène et Thérèse ; Jacob reconnaît Dieu après la bénédiction ; le veau d'or (Exode 32) avant la tente de la rencontre (Exode 33) ; « parente » Élisabeth, comme la Chérubin.
+- Doctrine : le cri de la croix accompagné de ce qu'en dit le cours (le Fils uni au Père, le psaume qui finit dans la confiance) ; « enfant de Dieu par adoption » ; la doxologie présentée comme ajoutée par l'Église ; le règne demandé d'abord pour le retour du Christ ; la contemplation reçue comme un don ; l'acédie comme paresse de l'âme ; la distraction involontaire qui laisse à la prière sa valeur.
+- Image de la moisson séparée de la doctrine de saint Thomas (elle illustre, elle n'est pas de lui).
+- Règle des idées fausses : retirés « le cœur n'est pas d'abord le lieu des émotions », « être tenté n'est pas pécher », « plutôt qu'où il se trouve », « il n'est pas besoin de la chasser », la question « pourquoi demander… ».
+- Partie 5 renommée « Les manières de prier » (dans le Catéchisme, « le chemin de la prière » désigne à qui l'on prie).
+- Longueur : environ 4 340 mots, soit environ 25 min de voix.
+- Retouches possibles du cours relevées (à proposer à l'utilisateur, non faites) : l'image de la moisson présentée comme la réponse de saint Thomas ; « premier verset du Psaume 22 » alors que la Chérubin le numérote 22:2 (cours e, leçon 17) ; l'anecdote du paysan d'Ars datée « au début du XIXe siècle » (Vianney arrive à Ars en 1818).
+- Texte prêt pour ElevenLabs : « La priere - texte pour ElevenLabs.txt » ; alias dans mots-a-surveiller.md. En attente de l'audio.
