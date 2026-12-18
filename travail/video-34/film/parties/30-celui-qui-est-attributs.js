@@ -121,7 +121,7 @@ window.ATTRIBUTS = (function () {
 
   /* ── outils de la main 3 ── */
   const creme = k => `rgb(${Math.round(255 - 44 * k)},${Math.round(255 - 81 * k)},${Math.round(255 - 149 * k)})`;
-  const etiq = (c, txt, x, y, a = 1, o = {}) => texte(c, txt, x, y, { police: 'mono', taille: o.taille || 18, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: a, align: o.align || 'center' });
+  const etiq = (c, txt, x, y, a = 1, o = {}) => texte(c, txt, x, y, { police: 'mono', taille: Math.max(18, o.taille || 20), espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: a, align: o.align || 'center' });
   const mot = (c, txt, x, y, a = 1, k = 0, o = {}) => texte(c, txt, x, y, { police: 'inter', poids: o.poids || 500, taille: o.taille || 40, couleur: creme(k), alpha: a, lueur: 6 + 10 * k, align: o.align || 'center', italique: o.italique, prog: o.prog });
   /* une valeur qui passe de 0 à 1 à partir d'un instant */
   const vers = (t, a, d = 0.6) => lisse((t - a) / d);
@@ -657,7 +657,7 @@ window.ATTRIBUTS = (function () {
     ange: Q2('L’ange la promet'), luc: Q2('Car rien n’est'), finLuc: F2('impossible à Dieu'),
     surtout: Q2('Elle se montre surtout'), pardon: Q2('le pardon'), rendre: Q2('rendre juste'), pecheur: Q2('un pécheur'), augustin: Q2('saint Augustin et'), oeuvreG: Q2('une œuvre plus grande'), cielTerre: Q2('créer le ciel'),
     croix: Q2('sur la Croix'), fils: Q2('le Fils choisit'), finMal2: F2('vaincre le mal'),
-    sa: Q2('Sa puissance ne'), sagesse2: F.quand('sa sagesse et sa bonté', 770), bonte2: F.quand('sa bonté', 775), mentir: Q2('mentir'), renier: Q2('se renier, et'), perfection: Q2('une perfection'), fin2: F2('une perfection'),
+    sa: Q2('Sa puissance ne'), sagesse2: F.quand('sa sagesse et sa bonté', 770), bonte2: F.quand('sa bonté', 775), mentir: Q2('mentir'), renier: Q2('se renier, et'), perfection: Q2('est une perfection'), fin2: F2('une perfection'),
   };
   /* le centre de la scène libre quand la figure est rangée en colonne */
   const SX = 1240;
@@ -672,7 +672,7 @@ window.ATTRIBUTS = (function () {
   const FIN_ACCENT = [U.parfait, U.infini, U.pourtant, U.immuable, U.eternel, U.bible, U.vrai, U.fidele, U.connait, U.veut, U.tp, U.sa];
 
   /* ── 5. La figure des attributs, de « facettes » à la dernière image ── */
-  F.scene({ id: 'm3-attributs', t0: A2 + 3.15, t1: U.fin2 + 0.05, fondu: 0.6, fonduFin: 0.55, dessine(c, s) {
+  F.scene({ id: 'm3-attributs', t0: A2 + 3.15, t1: Math.min(U.fin2, 787.95 - 0.25 - 0.6), fondu: 0.6, fonduFin: 0.55, dessine(c, s) {
     const t = s.t, col = colonne(t);
     /* les facettes : nos regards convergent sur la source ; chaque regard
        reçoit un nom, et tous voient la même lumière */
