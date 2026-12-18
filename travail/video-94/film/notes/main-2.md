@@ -34,5 +34,5 @@
 2. La colonne de nuée (la tente) et la nuée qui remplit le Temple : puis-je les dessiner comme une lumière blanche en colonne, variante de C.source ?
 3. La Croix derrière Moïse pour « on voit déjà le Christ » : d'accord ? (sinon, une lumière crème douce derrière lui, comme l'option jesus).
 4. Couleurs : veau d'or et feu de l'Horeb en blanc atténué (Dieu n'y est pas), brise légère en crème : d'accord ?
-5. Ajoutez-vous à la carte les lieux de la question 7 (Pleiades), ou les place-je moi-même d'après la projection (il me faudrait sa formule exacte) ?
+5. Ajoutez-vous à la carte les lieux du point 7 ci-dessus (Pleiades), ou les place-je moi-même d'après la projection (il me faudrait sa formule exacte) ?
 6. Le rouleau, la tente, l'Horeb, Abraham en marche : les dessiner chez moi pour que vous les reportiez dans le dessin commun ?
