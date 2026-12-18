@@ -41,3 +41,22 @@ Un code visuel unique pour les deux parties : un contour en pointillé atténué
 4. Hébreu אמת / אמן, séraphins, tombeau vide : d'accord sur le principe ?
 5. Les instants ont des à-coups : « perfections » (592,5) avant « Toutes » (593,1), « Seigneur » avant « le » (632), « Le psaume le prie ainsi » tout à 707,2, des « » » plus tardifs que le mot suivant (690,6 ; 716,7 ; 740,7). Je prendrai des repères sûrs ; à corriger dans instants.json ?
 6. Les titres sont dessinés avant mes scènes : je n'ouvre rien avant leur fondu, pour ne pas les recouvrir. C'est bien la règle ?
+
+---
+# Étape 2 : composition (commencée)
+
+## Figure partagée : window.ATTRIBUTS (en tête de parties/30-celui-qui-est-attributs.js)
+`ATTRIBUTS(c, x, y, echelle, o)` → renvoie `{ source: [x, y], mots: [[x, y] ×12] }` (milieu de chaque mot).
+- (x, y) : centre de la roue = la source ; echelle 1 : roue de 500 × 290 px de demi-axes, mots Inter 500 de 36 px.
+- `o.mots[i]` (0→1) : naissance du i-ième (rayon tracé depuis la source, puis le mot) ; `o.allume[i]` (0→1) : crème ; `o.alpha` ; `o.t` (respiration de la source) ; `o.force`, `o.sourceAlpha`.
+- `o.colonne` (0→1) : la même figure rangée en colonne à gauche (source en 150, 440 ; mots alignés à x 262, de y 104 à 753) ; la roue s'y transforme sur place.
+- `o.liens` : `[[i, j, prog, alpha]]` : les rayons de i et de j s'allument en crème, en passant par la source.
+- `ATTRIBUTS.NOMS` (ordre de la voix) : 0 simple, 1 parfait, 2 infini, 3 présent partout, 4 immuable, 5 éternel (à gauche, de haut en bas), 6 saint, 7 vrai, 8 fidèle (en haut à droite), 9 il connaît, 10 il veut, 11 tout-puissant (en bas à droite). `ATTRIBUTS.GROUPE` : 0, 1, 2.
+- Ma dernière image (≈ 787,0) : la roue entière en (960, 440), echelle 1, les douze mots en blanc, la source au centre ; elle s'éteint vers le noir avant 787,7.
+
+## Le paysage des trois créatures (467,9 → 528,8), pour la main 4 (M, N, P)
+Horizon (ligne de terre) à y 495, de x 120 à 1800 ; c'est aussi la hauteur des yeux de l'homme.
+- Le chêne, plus loin : `C.chene(c, 560, 522, 430)` (pied en 560, 522 ; cime vers y 90).
+- L'homme, au premier plan : `C.homme(c, 1180, 800, 330)` (pieds en 1180, 800).
+- L'étoile : `C.etoile(c, 1500, 170, 14, t)`.
+- La source (dès 495 s) : `C.source(c, 960, 110, 44, t, …)`, ses rayons vers le cœur du chêne (560, 250), la poitrine de l'homme (1180, 560) et l'étoile (1500, 170).
