@@ -56,7 +56,12 @@ Un code visuel unique pour les deux parties : un contour en pointillé atténué
 
 ## Le paysage des trois créatures (467,9 → 528,8), pour la main 4 (M, N, P)
 Horizon (ligne de terre) à y 495, de x 120 à 1800 ; c'est aussi la hauteur des yeux de l'homme.
-- Le chêne, plus loin : `C.chene(c, 560, 522, 430)` (pied en 560, 522 ; cime vers y 90).
+- Le chêne, plus loin : `C.chene(c, 480, 522, 430)` (pied en 480, 522 ; cime vers y 90).
 - L'homme, au premier plan : `C.homme(c, 1180, 800, 330)` (pieds en 1180, 800).
 - L'étoile : `C.etoile(c, 1500, 170, 14, t)`.
-- La source (dès 495 s) : `C.source(c, 960, 110, 44, t, …)`, ses rayons vers le cœur du chêne (560, 250), la poitrine de l'homme (1180, 560) et l'étoile (1500, 170).
+- La source (dès 495 s) : `C.source(c, 960, 110, 44, t, …)`, ses rayons vers le cœur du chêne (480, 236), la poitrine de l'homme (1180, 560) et l'étoile (1500, 170).
+
+## Avancement
+- [fait, regardé] « Celui qui est » : formule (459,8 → 467,6, Literata italique 62, à accorder sur la case FORMULE de la main 2 quand elle l'aura notée) ; paysage (467,8 → 529) avec l'excursion des deux panneaux ESSENCE / EXISTENCE et la licorne (dessin nouveau, pointillé) ; la source descend d'en haut (rayons dès « elle a reçu d'exister », source visible à « En Dieu ») ; ÊTRE ; Thomas d'Aquin ; rayons à pulsations ; onde qui allume le ciel ; lueur propre des créatures. Augustin : ligne du temps (fonction ligneTemps, reprise pour « éternel »). Connaître sans faire le tour : arc crème qui ne se referme pas, rayons qui débordent ; tout est éteint avant 556,3.
+- Changement de place annoncé plus haut : le chêne est en (480, 522), pas en 560 (pour laisser la place aux mots sous la source). Rayons vers (480, 236), (1180, 562), (1500, 170).
+- [à faire] « Ce que Dieu est ».
