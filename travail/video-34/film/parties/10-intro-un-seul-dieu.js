@@ -122,15 +122,16 @@
     /* le foudre de Hadad, dieu de l'orage : une poignée liée, trois éclairs
        en zigzag à chaque bout, comme le tient le dieu des stèles syriennes */
     eclair(c, x, y, s) {
+      /* le foudre que le dieu de l'orage brandit sur ses stèles : trois éclairs
+         en zigzag au bout d'une poignée liée (un seul bout : à deux bouts, à
+         cette taille, le signe se lit comme un insecte) */
       const L = [];
-      /* la poignée, liée de trois bandes */
-      L.push([[x - s * 0.06, y - s * 0.22], [x - s * 0.06, y + s * 0.22]], [[x + s * 0.06, y - s * 0.22], [x + s * 0.06, y + s * 0.22]]);
-      for (const v of [-0.22, 0, 0.22]) L.push([[x - s * 0.1, y + v * s], [x + s * 0.1, y + v * s]]);
-      /* à chaque bout, trois éclairs en zigzag, serrés, comme le foudre double des stèles */
-      for (const sens of [-1, 1]) for (const ang of [-0.3, 0, 0.3]) {
-        const ux = Math.sin(ang), uy = -Math.cos(ang) * sens, nx = -uy, ny = ux, o0 = [x, y + sens * s * 0.22];
+      L.push([[x - s * 0.05, y - s * 0.2], [x - s * 0.05, y + s * 0.55]], [[x + s * 0.05, y - s * 0.2], [x + s * 0.05, y + s * 0.55]]);
+      for (const v of [-0.2, 0.05, 0.3, 0.55]) L.push([[x - s * 0.09, y + v * s], [x + s * 0.09, y + v * s]]);
+      for (const ang of [-0.32, 0, 0.32]) {
+        const ux = Math.sin(ang), uy = -Math.cos(ang), nx = -uy, ny = ux, o0 = [x, y - s * 0.2];
         const P = (d, l) => [o0[0] + ux * d * s + nx * l * s, o0[1] + uy * d * s + ny * l * s];
-        L.push([P(0, 0), P(0.26, 0.11), P(0.34, -0.09), P(0.6, 0.09), P(0.68, -0.07), P(0.9, 0)]);
+        L.push([P(0, 0), P(0.3, 0.12), P(0.4, -0.1), P(0.72, 0.1), P(0.82, -0.08), P(1.1, 0)]);
       }
       return L;
     },
@@ -280,7 +281,7 @@
 
   /* I2 · « Cette phrase vient de loin » : la ligne des siècles qui défile
      vers le passé, puis la délivrance et l'alliance qui s'y allument */
-  F.scene({ id: 'm1-siecles', t0: tLoin + 0.3, t1: tNombre + 0.1, fonduEntree: 0.5, fonduFin: 0.6, dessine(c, s) {
+  F.scene({ id: 'm1-siecles', t0: tLoin + 0.3, t1: tNombre - 0.3, fonduEntree: 0.5, fonduFin: 0.5, dessine(c, s) {
     const t = s.t, y = 520;
     /* 110 px par siècle : aujourd'hui en 1500, Jésus-Christ en -700, l'exil
        (VIᵉ s. av. J.-C.) en -1346, David (vers l'an mil av. J.-C.) en -1800,
@@ -311,7 +312,7 @@
      en retrait ; de lui partent les quatre « celui qui », qui disent qui il est */
   const QUI = ['celui qui a tout créé', 'celui qui s’est fait connaître par son Nom', 'celui qui est l’Être même', 'et dont saint Jean ose dire qu’il est amour'];
   const XQ = 600, YQ = i => 330 + i * 92;
-  F.scene({ id: 'm1-qui', t0: tNombre + 0.75, t1: tSix + 0.3, fonduEntree: 0.5, fonduFin: 0.5, dessine(c, s) {
+  F.scene({ id: 'm1-qui', t0: tNombre + 0.2, t1: tSix + 0.3, fonduEntree: 0.5, fonduFin: 0.5, dessine(c, s) {
     const t = s.t, part = doux(entre(t, tSix, tSix + 1.2)), range = doux(entre(t, tQui - 0.8, tQui + 0.5));
     const ux = mix(960, 430, range), uy = mix(560, 520, range), ut = mix(260, 190, range);
     texte(c, '1', ux, uy - part * 60, { police: 'inter', poids: 300, taille: ut, couleur: ATT, lueur: 6 });
@@ -347,7 +348,7 @@
   const DIEUX = [
     { nom: 'disque', p: [600, 690], s: 28, t: 'foule', d: 0 },
     { nom: 'oudjat', p: [575, 778], s: 24, t: 'foule', d: 0.25 },
-    { nom: 'eclair', p: [1050, 392], s: 58, t: 'orage', d: 0 },
+    { nom: 'eclair', p: [1050, 392], s: 56, t: 'orage', d: 0 },
     { nom: 'ishtar', p: [1440, 330], s: 26, t: 'fec', d: 0 },
     { nom: 'croissant', p: [1175, 262], s: 22, t: 'foule', d: 0.5 },
     { nom: 'shamash', p: [1540, 560], s: 24, t: 'nait', d: 0 },
@@ -365,7 +366,7 @@
       if (prog <= 0) return;
       let [x, y] = scr(cam, g.p);
       /* deux dieux guerriers se heurtent : le foudre de Hadad et la bêche de Marduk */
-      if (g.nom === 'eclair' || g.nom === 'marru') { const [ox, oy] = scr(cam, g.nom === 'eclair' ? DIEUX[6].p : DIEUX[2].p); x = mix(x, ox, heurt * 0.43); y = mix(y, oy, heurt * 0.43); }
+      if (g.nom === 'eclair' || g.nom === 'marru') { const [ox, oy] = scr(cam, g.nom === 'eclair' ? DIEUX[6].p : DIEUX[2].p); x = mix(x, ox, heurt * 0.46); y = mix(y, oy, heurt * 0.46); }
       const naissance = g.t === 'nait' ? sortie(prog) : 1;
       const accent = g.t === 'orage' ? fenetre(t, tOrage + 0.3, tFec, 0.4, 0.6) : g.t === 'fec' ? fenetre(t, tFec + 0.5, tNait, 0.4, 0.6) : 0;
       const s = g.s * cam[2] / 1.33 * naissance * (1 + 0.15 * accent);
@@ -383,7 +384,7 @@
   }
 
   /* U1 + U2 : une seule carte ; la caméra descend vers le Sinaï */
-  const tU1 = 72.75; /* le titre achève son fondu : la carte se trace vite, Israël et les empires sont là vers 73,3 s */
+  const tU1 = 73.0; /* le titre achève son fondu : la carte se trace vite, Israël et les empires sont là vers 73,3 s */
   F.scene({ id: 'm1-nations', t0: tU1, t1: tFinU2 + 0.2, fonduEntree: 0.35, fonduFin: 0.6, dessine(c, s) {
     const t = s.t;
     const cam = camAu(t, [[tU1, M1.CAM_NATIONS], [tDel2 + 0.2, M1.CAM_NATIONS], [tSinai + 0.9, M1.CAM_SINAI]]);
