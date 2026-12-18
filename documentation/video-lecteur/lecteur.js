@@ -330,7 +330,11 @@
     lect.classList.toggle('reprend', !!oui);
     if (oui) { reprise.querySelector('span').textContent = 'Reprise à ' + mmss(t); minuteurReprise = setTimeout(() => lect.classList.remove('reprend'), 9000); }
   }
-  reprise.querySelector('button').addEventListener('click', ev => { ev.stopPropagation(); oublie(); va(0); montreReprise(false); });
+  /* revenir au début avant d'avoir lancé le film rend aussi son image d'ouverture */
+  reprise.querySelector('button').addEventListener('click', ev => {
+    ev.stopPropagation(); oublie(); va(0); montreReprise(false);
+    if (!lect.classList.contains('parti')) { affiche = true; dessine(); }
+  });
   const repriseA = lit();
 
   marques();
