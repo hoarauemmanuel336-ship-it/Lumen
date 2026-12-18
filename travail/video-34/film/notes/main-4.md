@@ -7,6 +7,17 @@
 - Dernière image : le Shema et Deutéronome 6:5 sous la source, effacés à 1156,0 ; le titre de fin suit sur le noir.
 - Si une reprise est demandée : relire ce carnet, puis refaire assemble.py et capture.py dans essai-4.
 
+## Corrections après la relecture finale (faites, regardées)
+- Paysage M/N/O : le sol de la main 3 (même graine) ; la source du paysage (halo 330, r 64, force 1,15, rayons 1,1, 32 rayons).
+- Rayons vers les personnes : à la poitrine (G et I en nappe, H/O/P source de côté) ; bienheureux en nappe.
+- D : la caméra s'approche de la fente (zoom 3,9, Moïse ≈ 125 px) ; la source passe devant lui à « passa devant » ; fils sans croisement (citation en trois lignes passées à la main).
+- E : citation 38 px sur voile ; figurines en foule ; nappe floue ; Jérusalem à gauche de son point ; régions sur halo.
+- F : épouse qui revient tête baissée, mains jointes à « reprend » ; père (cou, épaule, mains, sans barbe en masque).
+- C : mère qui serre l'enfant, tête au creux du cou ; *rehem* sous רחם.
+- H gardé jusqu'à 923 ; I à droite ; J/K/I sans chevauchement ; K éteint avant le titre.
+- Degrés : juste posé, temple esquissé ; bienheureux de profil, visage levé ; la source descend au croisement de la Croix à « il s'est fait homme » et remonte à « Dieu demeure le même ».
+- Synthèse : parfait/vrai atténués ; formes entières dans les vignettes ; l'homme et sa lumière à « au plus intime de chacun de nous » ; Shema après l'extinction du Credo ; « Jésus est Seigneur » en Inter 600.
+
 ## Tour de circulation (fait)
 - Compensations `alpha: s.a` retirées (le commun suit maintenant le fondu) ; dernière scène regardée : le Shema s'efface avec sa citation avant 1156.
 - Guillemets « » avec espaces insécables sur toutes mes citations (Exode 34:6 garde ses “ ” intérieurs) ; « Je suis », « amour », « tendresse », etc. aussi.

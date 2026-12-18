@@ -444,7 +444,7 @@
     /* une petite personne : la tête, les épaules, le corps */
     function figurine(c, X, Y, h, coul, al) { c.save(); c.globalAlpha *= al; c.fillStyle = coul; c.beginPath(); c.arc(X, Y - h * 0.8, h * 0.2, 0, 7); c.fill(); c.beginPath(); c.moveTo(X - h * 0.24, Y); c.lineTo(X - h * 0.22, Y - h * 0.45); c.quadraticCurveTo(X, Y - h * 0.62, X + h * 0.22, Y - h * 0.45); c.lineTo(X + h * 0.24, Y); c.closePath(); c.fill(); c.restore(); }
     const cit4 = { texte: '«\u00a0Si le Seigneur s’est attaché à vous et vous a choisis, ce n’est pas que vous soyez plus nombreux que tous les peuples, car vous êtes le plus petit de tous\u00a0; c’est parce que le Seigneur vous aime et qu’il tient le serment juré à vos pères.\u00a0»', ref: 'Deutéronome 7:7-8', debut: 'Si le Seigneur s’est attaché', apres: a, x: 1385, y: 692, taille: 38, largeur: 1000 };
-    F.scene({ id: 'm4-carte', t0: 868.5, t1: 888.4, fondu: 0.9, dessine(c, s) {
+    F.scene({ id: 'm4-carte', t0: 868.5, t1: 887.7, fondu: 0.9, dessine(c, s) {
       const t = s.t, kP = vient(t, I.petit, 0.6), kA = vient(t, I.aime, 1.2);
       const pc = sortie(ent(t, 868.5, 870.6));
       C.carte(c, t, { cam: CAM, prog: pc, lieux: { jerusalem: { alpha: 0.9 * kP, accent: true, dx: -12, align: 'right' } } });
@@ -470,13 +470,13 @@
       /* les noms des régions, sur leur halo */
       const reg = (nom, x, y, cr, al) => { const [X, Y] = ecran(x, y), o = { police: 'mono', taille: 24, espace: 6, couleur: cr ? CR : 'rgba(255,255,255,0.6)', alpha: al }; C.halo(c, nom, X, Y, o, 1); texte(c, nom, X, Y, Object.assign({}, o, { lueur: cr ? 8 : 0 })); };
       reg('ÉGYPTE', 640, 742, false, pc * (1 - 0.3 * kP)); reg('MÉSOPOTAMIE', 1290, 338, false, pc * (1 - 0.3 * kP)); reg('ISRAËL', 858, 548, true, pc);
-      voile(c, 1385, 700, 1130, 390, fenetre(t, I.cit4 - 0.6, 888.0, 0.6, 0.8), 24);
-      citer(c, t, cit4, I.cit4 - 0.3, 888.0);
+      voile(c, 1385, 700, 1130, 390, fenetre(t, I.cit4 - 0.6, 887.7, 0.6, 0.8), 24);
+      citer(c, t, cit4, I.cit4 - 0.3, 887.7);
     } });
 
     /* F · un père, un époux : les images que donnent les prophètes */
-    F.scene({ id: 'm4-liens', t0: 887.6, t1: I.isaie + 1.0, fondu: 0.8, dessine(c, s) {
-      const t = s.t, [sx, sy] = src(t), r = sortie(ent(t, 888.2, 889.6));
+    F.scene({ id: 'm4-liens', t0: 888.5, t1: I.isaie + 1.0, fondu: 0.8, dessine(c, s) {
+      const t = s.t, [sx, sy] = src(t), r = sortie(ent(t, 888.7, 889.9));
       nappe(c, sx, sy, 600, 760, 210, 0.05 * r); nappe(c, sx, sy, 1300, 760, 230, 0.05 * r);
       trace(c, [[340, 760], [880, 760]], r, { epaisseur: 1.2, alpha: 0.35, lueur: 0 });
       trace(c, [[1000, 760], [1640, 760]], r, { epaisseur: 1.2, alpha: 0.35, lueur: 0 });
