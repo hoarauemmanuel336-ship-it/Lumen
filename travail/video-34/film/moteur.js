@@ -104,7 +104,8 @@
   /* coupe un texte en lignes d'une largeur donnée */
   function lignes(c, s, max, o = {}) {
     c.save(); c.font = police(o.taille || 40, o.police || 'inter', o.poids || 400, o.italique);
-    const mots = String(s).split(/\s+/), L = []; let cur = '';
+    /* on coupe aux seules espaces ordinaires : l'espace insécable garde « : ; ! ? » et les guillemets avec leur mot */
+    const mots = String(s).split(/[ \t\n\r]+/), L = []; let cur = '';
     for (const m of mots) { const essai = cur ? cur + ' ' + m : m; if (c.measureText(essai).width > max && cur) { L.push(cur); cur = m; } else cur = essai; }
     if (cur) L.push(cur); c.restore(); return L;
   }
