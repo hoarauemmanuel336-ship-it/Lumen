@@ -1,0 +1,15 @@
+# Relecture 3 · « Jésus prie » (482 → 743,5 s, avec entrée et sortie)
+
+Rapport tenu au fil du regard (pellicule toutes les 1,5 s de 478 à 746, agrandissements). Classement final en fin de fichier.
+
+## Notes au fil du regard
+
+- 481–483 (sortie de la main 2) : Jésus à genoux orant sous le rouleau, puis une rangée de priants pour « l'Église les prie encore ». Noir à 484, titre 484,3 → 487. Passage propre.
+- 488–495, Nazareth : les priants « de son peuple » ont les pieds vers y ≈ 640 alors que le sol de la maison est à y ≈ 770 : ils flottent au-dessus du sol, à mi-hauteur des murs, à l'intérieur comme à l'extérieur de la maison (la rangée dépasse les murs des deux côtés).
+- 497–501 : Marie et l'enfant s'effacent mal : leur fantôme reste visible derrière Jésus adulte jusqu'à 500,5 (superposition de trois corps au même endroit).
+- 509,5–511 (Marc 1:35) : Jésus qui sort de la maison est aussi haut que la maison à étage, et deux fois la hauteur de la porte. Les lignes d'assises de la maison se voient à travers sa robe (il n'est pas plein).
+- 512,5 : pendant le passage debout → à genoux, les bras partent droit devant à l'horizontale, comme un somnambule.
+- 514–533, les moments décisifs : à 517 trois Jésus paraissent ensemble dans le grand plan avant que la voix ait nommé les stations (le novice voit trois hommes). Au baptême (518–520), l'étiquette « le baptême » est posée sur les pieds de Jésus et l'eau du Jourdain n'est qu'un pointillé ; les deux nuages se superposent en transparence (le contour de l'un se voit dans l'autre). Les Douze (521–530) sont des silhouettes transparentes qui se chevauchent : la ligne de la colline et les contours des voisins se voient à travers les robes.
+- 533–553, la Cène : quatre disciples seulement autour de la table (deux de chaque côté) ; leurs corps couchés se chevauchent en transparence, flottent à hauteur de la table, et les jambes du disciple de gauche sortent par le mur de la salle. À 548,5, l'étiquette crème « la prière sacerdotale » s'écrit par-dessus la citation de Jean 17:21 qui s'efface : deux textes l'un sur l'autre.
+- 553–575, Gethsémani : la lune est un anneau à fond noir avec trois disques gris (on lit un bouton ou une éclipse, pas la pleine lune de la Pâque). Les disciples endormis sont illisibles : corps horizontaux transparents qui flottent au-dessus de la pente, se croisent et traversent les troncs des oliviers. Dans la pose « peur » (557–565), les mains « posées sur le rocher » restent en l'air, à l'horizontale, loin au-dessus du rocher. À 566,5, passage vers l'abandon : bras raides à l'horizontale. La personne d'aujourd'hui (571–575) s'agenouille dans le jardin même, sur la pente, le pied en l'air (le tibia reste horizontal sur un sol en pente).
+- 605,9–609,4 (« Sur la croix, prier et se donner ne font plus qu'un ») : la caméra quitte la croix dès 606,5 ; à 607–607,5 la croix est hors du cadre (on voit la salle haute et Gethsémani), puis elle revient minuscule au bord droit à 608. Le recul sur la route entière dure à peine 1,5 s, la bande du paysage n'occupe qu'un dixième de la hauteur, et le noir tombe à 609,4.
