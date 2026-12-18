@@ -109,8 +109,9 @@ function tete(nom, dossier) {
   const adresse = (cours ? '/parcours/cours/' : video ? '/parcours/videos/' : '/parcours/diagrammes/') + encodeURIComponent(nom);
   const vers = (cours ? '/etude.html#c/' : video ? '/etude.html#vi/' : '/etude.html#d/') + encodeURIComponent(nom);
   /* le lien vers le site se pose en bas à gauche ; sur une vidéo, en haut,
-     pour laisser libre la barre de lecture du film */
-  const lien = `<style>#lv-lumen{position:fixed;left:18px;${video ? 'top' : 'bottom'}:18px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#e6d0a0;color:#000;font:500 16px/1 "EB Garamond",Georgia,serif;letter-spacing:.01em;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.55)}#lv-lumen:hover{background:#f6efdc}#lv-lumen svg{flex:none}@media print{#lv-lumen{display:none}}</style>`
+     pour laisser libre la barre de lecture du film, et il s'efface avec elle
+     pendant la lecture, et en plein écran, pour ne pas couvrir l'image */
+  const lien = `<style>#lv-lumen{position:fixed;left:18px;${video ? 'top' : 'bottom'}:18px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#e6d0a0;color:#000;font:500 16px/1 "EB Garamond",Georgia,serif;letter-spacing:.01em;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.55)}#lv-lumen:hover{background:#f6efdc}#lv-lumen svg{flex:none}@media print{#lv-lumen{display:none}}${video ? '#lv-lumen{transition:opacity .45s}body:has(#lecteur.lit:not(.actif)) #lv-lumen,html.plein #lv-lumen{opacity:0;pointer-events:none}' : ''}</style>`
     + `<script>addEventListener('DOMContentLoaded',function(){if(window.top!==window)return;var a=document.createElement('a');a.id='lv-lumen';a.href=${JSON.stringify(vers)};a.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>Lire sur Lumen Veritatis';document.body.appendChild(a);});</script>`;
   return {
     titre: fiche ? `<title>${esc(fiche.titre)}</title>` : '',

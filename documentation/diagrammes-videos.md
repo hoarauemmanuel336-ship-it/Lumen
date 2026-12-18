@@ -24,7 +24,22 @@ Sur le site, les paires se rangent dans l'onglet « Vues d'ensemble » du parcou
 
 Un diagramme fait se nomme d'après son thème (`94-la-priere.html` pour la paire unique du thème 94 ; pour un thème à plusieurs paires, le numéro du thème suivi du sujet de la paire). Il s'inscrit à sa paire dans le catalogue, puis s'envoie au coffre avec l'espèce « diagramme » (`documentation/donnees.md`), dans le même mouvement que le dépôt du catalogue.
 
-Une vidéo faite se nomme comme le diagramme de sa paire. Elle s'inscrit à sa paire dans le catalogue (`"video"`), puis s'envoie au coffre avec l'espèce « video », dans son propre sous-dossier de l'envoi, dans le même mouvement que le dépôt du catalogue. Sur le site, elle s'ouvre en plein écran depuis la page des vues de son thème (`#vi/fichier`), servie par le coffre à `/parcours/videos/`, avec son propre lecteur ; sa voix n'est pas intégrée à la page, contrairement à ce que prévoit la skill video-animee : elle reste un MP3 à côté, du même nom, tel qu'ElevenLabs l'a rendu, et la page la nomme simplement (`<audio id="voix" preload="auto" src="34-le-dieu-unique.mp3">`), pour que le lecteur réponde aussitôt (`documentation/donnees.md`, « Envoyer des vidéos ») ; le bandeau d'Étude (retour, Bible, IA) monte alors en haut de l'écran pour laisser libre la barre de lecture du film.
+Une vidéo faite se nomme comme le diagramme de sa paire. Elle s'inscrit à sa paire dans le catalogue (`"video"`), puis s'envoie au coffre avec l'espèce « video », dans son propre sous-dossier de l'envoi, dans le même mouvement que le dépôt du catalogue. Sur le site, elle s'ouvre en plein écran depuis la page des vues de son thème (`#vi/fichier`), servie par le coffre à `/parcours/videos/`, avec son propre lecteur ; sa voix n'est pas intégrée à la page, contrairement à ce que prévoit la skill video-animee : elle reste un MP3 à côté, du même nom, tel qu'ElevenLabs l'a rendu, et la page la nomme simplement (`<audio id="voix" preload="none" src="34-le-dieu-unique.mp3">`), pour que le lecteur réponde aussitôt (`documentation/donnees.md`, « Envoyer des vidéos ») ; le bandeau d'Étude (retour, Bible, IA) monte alors en haut de l'écran pour laisser libre la barre de lecture du film.
+
+### Le lecteur des vidéos du site
+
+Toute vidéo du site prend le lecteur de référence, rangé dans `documentation/video-lecteur/` : `lecteur.js` remplace le lecteur que la skill video-animee fait écrire, et `lecteur-ajout.css` s'ajoute à la fin de la feuille de style de la page. Ce lecteur pose lui-même ses pièces (grand bouton, signe d'attente, message d'erreur, avis de reprise) : la page n'a rien d'autre à prévoir. Il fait, en plus de ce que demande la skill :
+
+- **À l'ouverture**, une image du film et un grand bouton de lecture, au lieu du noir où le film commence. L'instant de cette image se règle par `F.AFFICHE` (en secondes), posé avec `F.DUREE` et `F.FIN` ; il montre le titre du film sans rien qui le recouvre. Sans lui, le lecteur prend le titre de la première partie.
+- **La voix ne se télécharge qu'à la lecture** (`preload="none"`), par morceaux ; on peut se déplacer dans le film avant que le son soit là.
+- **Un signe d'attente** quand la voix charge, et le message « La voix n'a pas pu se charger. Toucher pour réessayer » quand elle ne vient pas.
+- **Le plein écran sur iPhone** : Safari ne le donne qu'à ses propres vidéos, la page remplit alors elle-même l'écran.
+- **L'écran reste allumé** pendant la lecture, et l'écran verrouillé montre le titre et les commandes du film.
+- **Sur écran tactile**, toucher l'image quand la barre est cachée la fait revenir sans arrêter le film ; les boutons ont la taille du doigt, et la barre se tient hors de l'encoche et de la barre d'accueil de l'iPhone.
+- **Les sous-titres montent** au-dessus de la barre quand elle paraît.
+- **La reprise** : on retrouve le film là où on l'avait laissé sur cet appareil, avec « Revenir au début » pendant quelques secondes ; un film vu jusqu'au bout repart du début.
+
+Avant l'envoi, l'IA essaie la page sur un téléphone simulé à 8 Mbit/s : le lecteur répond en quelques secondes, la voix part peu après le premier toucher, chaque bouton agit, et la page n'écrit aucune erreur. Elle le fait aussi dans Étude (`/etude.html#vi/fichier`).
 
 ## Faire un diagramme
 
