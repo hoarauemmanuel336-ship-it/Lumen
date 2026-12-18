@@ -40,6 +40,40 @@
 5. Jésus en prière (Luc 11:1) : à genoux ou debout les mains levées ? Je voudrais la même attitude que la main 3 (Marc 1:35).
 6. Les priants d'« Une rencontre » (la personne au cœur, le mendiant, celle qui prie avec Marie) : habit moderne, comme je le pense ?
 
+## Composition (après l'harmonisation)
+
+Fichier : parties/10-intro-rencontre.js (deux blocs : introduction, puis « Une rencontre »). Tous les instants viennent de FILM.quand / FILM.finDe.
+
+**Introduction**
+- i1-gestes (0 → 9,8) : le sol naît du noir ; trois vignettes qui restent ensemble : merci (téléphone, tête relevée, main sur la poitrine, souffle crème), salle d'attente (rangée de sièges, horloge, buste penché, mains au front), signe de croix assis au pied d'un lit (lampe de chevet ; front, poitrine, épaules, par cinématique inverse).
+- i2-ville (10,1 → 21,4) : la nuit, une église (clocher, nef qui s'ouvre à « à l'église » : bancs, priants à genoux tournés vers l'autel) et un immeuble dont les fenêtres s'allument (« l'enfance » : un parent et un enfant à genoux au bord du lit ; « les leurs » : un adulte, mains ouvertes ; « chambre » : deux autres). À « dans la prière que la foi devient vivante », le cœur de chaque priant s'allume en crème.
+- i3-catechisme (21,3 → 39,6) : le livre posé à plat, la tranche en quatre blocs dans leurs vraies proportions (n° 26-1065, 1066-1690, 1691-2557, 2558-2865) ; IV « la prière » s'allume à « dernière partie » ; I, II, III paraissent à leur mot ; « prend vie » : la lumière remonte du IV au I ; « relation avec Dieu » : la source, son rayon atteint « la prière ».
+- i4-luc (38,7 → 53,1) : Jésus à genoux, mains levées, face à la source (décision 4) ; un disciple arrive, s'arrête ; Jésus a fini (bras baissés) ; le disciple ouvre les mains ; C.LUC111 (`{ ...C.LUC111, apres: 45 }`).
+- i5-chemin (50,6 → 79,8) : le sol de la scène précédente se relève et devient le chemin, qui se devine à peine en entier ; chaque station avance et prend son nom quand la voix l'annonce, en crème pendant qu'on en parle ; à « tenir », la station 1 passe en crème.
+
+**État final exact du chemin (pour la main 5)** : à 79,3 s, `C.chemin(c, { x0: 170, x1: 1750, y0: 600, y1: 330, prog: 1, noms: [1, 1, 1, 1, 1, 1, 1], allume: [1, 0, 0, 0, 0, 0, 0], alpha: 1 })`, sous lui le tracé du chemin repris en trait fin (épaisseur 2, alpha 0,16, sans lueur) ; puis tout s'éteint de 79,37 à 79,82 s. (Exporté aussi : `window.MAIN1.CH`.)
+
+**Une rencontre** (scènes dès 82,95 s)
+- r1-damascene : falaises du Cédron et monastère de Saint-Sabas ; le moine (robe, capuchon, barbe) écrit à son pupitre ; « Saint Jean Damascène », « VIIIᵉ SIÈCLE · PALESTINE » ; sa citation (source « Saint Jean Damascène »). r1b : une personne d'aujourd'hui ; ÉLÉVATION (un fil blanc de la tête vers la source), puis DEMANDE (mains ouvertes, la lumière crème y descend).
+- r2-therese : jardin du Carmel (marronnier), Thérèse dans son fauteuil d'infirme, écrivant au crayon ; « Sainte Thérèse de l'Enfant-Jésus », « CARMEL DE LISIEUX · 1897 » ; citation (source « Sainte Thérèse de Lisieux ») ; « élan du cœur » : son cœur s'allume, « regard » : la tête se lève ; « nuit de la foi » : le jardin s'éteint, le cœur aussi, un fil crème continue de monter (« sa prière tenait »).
+- r3-dieu : la source seule, un rayon qui descend (Dieu commence).
+- r4-puits : collines de Samarie, soleil de midi (petit disque sans rayons, blanc atténué), puits à l'échelle (la margelle à la hauteur du siège) ; Jésus arrive et s'assied sur la margelle ; la femme vient, la cruche sur la tête, puis la descend dans ses mains ; ondes crème « il parle le premier » ; Jean 4:7 puis Jean 4:10 ; l'eau vive (C.eau) coule de Jésus vers elle ; « SAINT AUGUSTIN » et la phrase posée « Dieu a soif (crème) que nous ayons soif de lui ».
+- r5-soifs-coeur : la soif de Dieu (crème, part la première) et celle de l'homme (blanc atténué) se rejoignent ; le cœur naît au point de rencontre et descend dans la poitrine ; la caméra s'approche ; le cœur s'allume (« décide », « vraie ») ; le rayon de la source l'atteint ; « sans rien ressentir » : les petites lueurs autour s'éteignent, le cœur reste ; C.esprit dans le cœur ; Romains 8:26 (à gauche, la personne à droite).
+- r6-main : une feuille vue de dessus ; la main d'un élève tient le crayon ; une main de lumière (crème, sans contour) et C.esprit la guident ; « maître intérieur » : la main de lumière entre dans celle de l'élève ; le crayon écrit « Père » (C.pere 150 px, prog) jusqu'à 211,8 s.
+- r7-pere : « Père » vient se poser sous la source (120 px) ; le baptême (coquille, eau versée) ; Jésus paraît (« uni au Christ »), « LE FILS » ; le rayon du Père va à Jésus, puis par lui à l'enfant adopté ; Galates 4:6 ; C.esprit dans le cœur ; ARAMÉEN · אבא · *abba* · « père », un enfant qui court vers son père ; Jésus s'agenouille (« employait pour prier ») ; puis la figure qui reste : la personne à genoux, Jésus, la source ; le trait monte (VERS LE PÈRE, PAR LE FILS, DANS L'ESPRIT SAINT) ; « Jésus » et HÉBREU · יֵשׁוּעַ · *Yeshoua* · « le Seigneur sauve » ; « Viens » ; Marie à genoux, un fil crème vers Jésus, « Je vous salue Marie ».
+- r8-humilite : un mur et une porte en arc ; le mendiant assis au sol, la main tendue ; à « l'humilité », la porte s'ouvre et la lumière sort ; elle vient dans la main ; « audacieux » : il se redresse à genoux, les mains levées ; « Saint Thomas d'Aquin », « XIIIᵉ SIÈCLE ».
+- r9-semailles : le champ labouré, le semeur qui jette le grain à la volée ; le blé lève derrière lui et mûrit en crème sous la source (« LA MOISSON · DIEU », « LES SEMAILLES · L'HOMME ») ; une personne à genoux, mains ouvertes ; son cœur se creuse et s'élargit, la lumière descend et le remplit ; tout s'éteint de 298,15 à 298,75 s.
+
+**Dernière image** : la personne à genoux devant le champ mûr, son cœur crème rempli de lumière, la source au-dessus ; éteinte vers le noir avant 298,8 s.
+
+**Changements au dessin commun, faits dans mon fichier**
+1. `rayon()` remplace l'option `cibles` de C.source : celle-ci coûte environ 19 ms par image (le trait à ombre floue en mode « lighter », et les impulsions) ; mon rayon : deux traits sans ombre et trois pulsations. À reporter peut-être dans C.source.
+2. Les poses construites ici (fonction `bras()`, cinématique inverse de la main) : signe de croix, téléphone, merci, salle d'attente, moine qui écrit, Thérèse au cahier, Jésus assis sur la margelle (assis sans tabouret), la femme et sa cruche, le mendiant assis au sol, le père à genou, l'enfant qui court.
+3. Objets dessinés ici : sièges, lit et lampe, téléphone, église et immeuble, livre du Catéchisme, Mar Saba, pupitre, fauteuil d'infirme, marronnier, cruche, coquille baptismale, main qui écrit et main de lumière, porte en arc, champ, blé, semeur et son sac.
+4. Les étiquettes en JetBrains Mono sont à 27 px (au lieu de 24) pour rester un peu plus lisibles sur téléphone.
+
+**Légèreté** : les images les plus lentes mesurent environ 20 à 29 ms (le puits vers 159 s).
+
 ## Où j'en suis
-- Fait : lecture complète (skill, plan, texte, instants, moteur, commun, cadre, cours, diagramme) ; essai du dessin commun regardé (poses, objets, chemin) puis retiré ; note d'intention écrite.
-- À faire : attendre le plan harmonisé, puis composer.
+- Fait : toute la partie composée, regardée en images (pas de 3 s, puis de près), transitions vérifiées, légèreté mesurée.
+- Reste : accorder ma partie aux changements des autres mains quand l'IA principale les transmettra.

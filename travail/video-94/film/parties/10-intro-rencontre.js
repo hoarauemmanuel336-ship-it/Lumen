@@ -28,7 +28,7 @@
 
   /* ── outils ── */
   /* une étiquette en petites capitales (JetBrains Mono) */
-  const etiquette = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'mono', taille: o.taille || 24, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: o.alpha == null ? 1 : o.alpha, align: o.align });
+  const etiquette = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'mono', taille: o.taille || 27, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: o.alpha == null ? 1 : o.alpha, align: o.align });
   /* un nom ou un mot clé (Inter) */
   const mot = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'inter', poids: o.poids || 500, taille: o.taille || 40, couleur: o.couleur || COUL.blanc, alpha: o.alpha == null ? 1 : o.alpha, align: o.align, lueur: o.lueur, prog: o.prog });
   /* une ligne de sol */
@@ -368,7 +368,7 @@
   const T_NOM = [Q('ce qu’est la prière', 52), Q('école d’Israël', 56), Q('Jésus lui-même', 62), Q('dit à Dieu', 66), Q('manières de prier', 68), Q('Notre Père', 72), Q('combat de la prière', 74)];
   const t_tenir = Q('permet de tenir', 76);
   const CH = { x0: 170, x1: 1750, y0: 600, y1: 330 };
-  F.scene({ id: 'i5-chemin', t0: t_chemin - 0.1, t1: FD('permet de tenir', 76) + 0.25, fonduEntree: 0.01, fonduFin: 0.45, dessine(c, s) {
+  F.scene({ id: 'i5-chemin', t0: t_chemin - 0.1, t1: FD('permet de tenir', 76) + 0.05, fonduEntree: 0.01, fonduFin: 0.45, dessine(c, s) {
     const t = s.t;
     /* le sol de la scène précédente se relève et devient le chemin */
     const m = lisse(entre(t, t_chemin + 0.2, T_ST[0] - 0.1));
@@ -411,7 +411,7 @@
   }
   const Q = (p, a) => F.quand(p, a), FD = (p, a) => F.finDe(p, a);
   const ATT = COUL.attenue, MOD = 'moderne';
-  const etiquette = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'mono', taille: o.taille || 24, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: o.alpha == null ? 1 : o.alpha, align: o.align });
+  const etiquette = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: 'mono', taille: o.taille || 27, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: o.alpha == null ? 1 : o.alpha, align: o.align });
   const mot = (c, s, x, y, o = {}) => (o.alpha != null && o.alpha <= 0.003) ? null : texte(c, s, x, y, { police: o.police || 'inter', poids: o.poids || 500, taille: o.taille || 40, couleur: o.couleur || COUL.blanc, alpha: o.alpha == null ? 1 : o.alpha, align: o.align, lueur: o.lueur, prog: o.prog, italique: o.italique });
   const TOILE0 = document.createElement('canvas'); TOILE0.width = TOILE0.height = 1; const C0 = TOILE0.getContext('2d');
   const geo = (x, y, h, pose, o = {}) => C.personne(C0, x, y, h, pose, { ...o, alpha: 1, jesus: false });
@@ -546,6 +546,7 @@
     const g = geo(X, Y, H, pose, { tetiere: 'voile' });
     fauteuil(c, g, H, ap(t, t_mille + 0.2, 1) * (1 - 0.55 * nuit));
     const p = C.personne(c, X, Y, H, pose, { tetiere: 'voile', alpha: ap(t, t_mille + 0.3, 1), prog: sortie(entre(t, t_mille + 0.2, t_carm + 0.8)) });
+    if (!p) { c.restore(); return; }
     /* le cahier sur ses genoux et le crayon */
     c.save(); c.globalAlpha *= ap(t, t_carm, 0.8) * (1 - 0.6 * nuit);
     const m = p.main; trace(c, [[m[0] - H * 0.1, m[1] + H * 0.03], [m[0] + H * 0.05, m[1] + H * 0.005]], 1, { epaisseur: 2.4, lueur: 3 });
@@ -660,7 +661,7 @@
     }
   } });
   const F4 = {};
-  citation('r4-cit-47', t_donne - 0.4, t_ajoute + 0.5, { texte: '«\u00a0Donne-moi à boire.\u00a0»', ref: 'Jean 4:7', debut: 'Donne-moi à boire', apres: 138.5, taille: 48, y: 150 });
+  citation('r4-cit-47', t_donne - 0.4, t_ajoute - 0.3, { texte: '«\u00a0Donne-moi à boire.\u00a0»', ref: 'Jean 4:7', debut: 'Donne-moi à boire', apres: 138.5, taille: 48, y: 150 });
   citation('r4-cit-410', t_ajoute + 0.6, t_vive + 2.2, { texte: '«\u00a0Si tu savais le don de Dieu, et qui est celui qui te dit\u00a0: “Donne-moi à boire”, c’est toi qui l’aurais prié, et il t’aurait donné de l’eau vive.\u00a0»', ref: 'Jean 4:10', debut: 'Si tu savais le don', apres: 141, taille: 42, largeur: 1500, y: 175 });
 
 
@@ -977,7 +978,7 @@
   const HZ = 520;                                     /* l'horizon du champ */
   const EPIS = (function () { const r = C.graine(2024), out = []; for (let i = 0; i < 120; i++) { const y = HZ + 20 + Math.pow(r(), 0.8) * 330, k = (y - HZ) / 350, x = 960 + (r() - 0.5) * (300 + 1500 * k); out.push([x, y, k, r()]); } return out.sort((a, b) => a[1] - b[1]); })();
   const semeurX = t => mix(260, 1500, entre(t, t_eter - 1.4, t_semailles + 0.8));
-  F.scene({ id: 'r9-semailles', t0: t_eter - 0.6, t1: t_donner + 0.1, fonduEntree: 0.9, fonduFin: 0.6, dessine(c, s) {
+  F.scene({ id: 'r9-semailles', t0: t_eter - 0.6, t1: t_donner - 0.45, fonduEntree: 0.9, fonduFin: 0.6, dessine(c, s) {
     const t = s.t, pa = ap(t, t_eter - 0.5, 1.2);
     const recul = lisse(entre(t, t_endem - 0.3, t_endem + 1.2));          /* le champ passe en retrait quand paraît la personne qui demande */
     c.save(); c.globalAlpha *= 1 - 0.55 * recul;
@@ -1031,7 +1032,7 @@
       C.coeur(c, hx, hy, r, 1, { allume: rem, t, battement: rem > 0.5, alpha: ap2 });
       const fl = sortie(entre(t, t_desir - 0.4, t_donner - 0.3));
       if (fl > 0) trace(c, [[P0[0], P0[1] + 30], [hx, hy - r * 0.6]], fl, { couleur: COUL.creme, epaisseur: 2.4, alpha: 0.8, lueur: 12 });
-      etiquette(c, 'LE DÉSIR DE RECEVOIR', hx, 852, { alpha: ap(t, t_desir, 0.6) });
+      etiquette(c, 'LE DÉSIR DE RECEVOIR', hx + 140, hy + 8, { alpha: ap(t, t_desir, 0.6), align: 'left' });
     }
   } });
 
