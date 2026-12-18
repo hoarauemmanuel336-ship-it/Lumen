@@ -125,5 +125,67 @@
 - vers la main 4, le calice à la même place ;
 - le rouleau de la main 2, quand il sera publié, à vérifier dans le cadre de Nazareth (posé en 960, 200, largeur 360).
 
+## Corrections d'après la relecture (notes/relecture-3.md)
+
+Tous les défauts 1 à 18 ont été traités dans parties/30-jesus-prie.js (sauvegarde de la version précédente : /tmp/main-3/sauvegarde-avant-relecture.js).
+
+1. **La croix jusqu'à « qu'un ».** Elle reste grande et au centre, passe en crème avec sa lueur. La caméra recule à peine (zoom 1,4 → 1,25) en la gardant au centre, et le chemin s'allume en crème derrière elle, vers la gauche. Le recul sur la route entière est supprimé.
+2. **Les dormeurs.**
+   - À Gethsémani : trois disciples couchés, pleins, posés sur le sol. Le corps suit la pente (outil surPente), dessiné devant les troncs.
+   - Chez l'ami de minuit : une natte au sol, les enfants serrés contre lui, et un relèvement couché → assis par terre (pose assisSol) → debout.
+3. **La Cène.** La salle haute est élargie (6330 → 7470). Jésus est au milieu, derrière la table basse, avec douze convives sur des nattes, sur deux plans de profondeur : six au fond, plus petits et pâles, en partie cachés ; six devant. Les corps sont pleins et tenus dans la salle.
+4. **La peur.** Les avant-bras sont baissés et les mains jointes posées sur le rocher : le rocher est placé et dimensionné d'après la main mesurée (outil points). Au passage vers l'abandon, les mains remontent avec le corps.
+5. **Capharnaüm.**
+   - Les maisons sont à la mesure d'un homme : Jésus a la taille d'une porte, environ la moitié de la hauteur d'une maison.
+   - Il sort par une porte, plein, sans fondu.
+   - Il s'agenouille les mains jointes, puis lève les mains.
+6. **Nazareth.**
+   - Le peuple qui prie est dehors, plus loin, sur son propre sol, sous le rouleau.
+   - Tout s'efface (de tUnique à +0,9 s) avant que paraisse Jésus adulte (+1,0 s).
+7. **Les formes pleines.** forme() remplit toujours son fond noir à pleine opacité. Les nuages, les collines et les Douze sont pleins, et les personnes atténuées passent par une couleur atténuée, plus par l'opacité.
+8. **La légèreté.**
+   - L'onde des croyants est allégée (30 figures, sans fondu par opacité, fil sans lueur) et s'éteint avant le retour de la caméra.
+   - Les stations invisibles ne se dessinent pas.
+   - Le Cénacle et les Actes ne se recouvrent plus.
+   - Médianes mesurées (9 rendus) : 541–548 → 17 à 28 ms ; 724–729 → 22 à 26 ms ; ailleurs moins de 20 ms.
+9. **Luc 11:13.** C.esprit (r 34) descend le long du rayon jusqu'au cœur de celui qui demande, au mot « l'Esprit Saint ».
+10. **Les Actes.**
+    - L'apôtre enseigne, le rouleau en main, une main tendue vers deux auditeurs assis.
+    - Le titre devient « la communion fraternelle », avec trois frères qui se donnent la main.
+    - La galette ronde est rompue en deux, la cassure en dents de scie visible.
+    - Ses moitiés se rejoignent en hostie au-dessus du calice : calice entier vers 737,8, « la messe » dès « noms de » (738,9).
+11. **La lune** est un disque plein en blanc atténué, avec un halo et des taches à peine marquées. Elle est placée hors des citations.
+12. **La personne d'aujourd'hui** est dans une chambre d'aujourd'hui (lit, fenêtre de nuit, étiquette AUJOURD'HUI), séparée du jardin par un voile noir. Elle reste à genoux sur un sol plat, les mains d'abord posées sur le lit (la peur), puis ouvertes. Le voile reste posé pendant que la caméra quitte le jardin.
+13. **L'Annonciation.** La lumière de l'ange s'éteint au « oui », avant que la source paraisse.
+14. **Le Temple d'Hérode** est refait :
+    - une façade carrée très haute, qui dépasse le cadre, plus large en haut ;
+    - une grande entrée rectangulaire sans arc ;
+    - un large escalier ;
+    - les deux hommes petits dans le parvis.
+15. **Les textes posés sur d'autres textes ou sur des traits.**
+    - « la prière sacerdotale » n'entre qu'une fois Jean 17:21 éteinte.
+    - Luc 11:13 et le panneau actif sont replacés (panneau : centre y 560, échelle 1,32).
+    - « oui » est au-dessus du mur.
+    - Les noms des trois moments sont en haut de l'image quand la caméra est proche, sous le sol quand elle est loin, à l'écart des pentes.
+16. **Les temps de lecture.**
+    - Le collecteur d'impôts s'allume dès « Mon Dieu, prends pitié ».
+    - Le Temple reste en grand jusqu'à 681,5, et le triptyque entier jusqu'à 683,5.
+    - L'Annonciation naît ensuite (683,75).
+    - « oui » au mot (697,14).
+17. **Les tailles.**
+    - Citations à 46 px.
+    - Textes de figure à 30 px au moins : PSAUME 22 (30), « la plainte » et « la confiance » (32), titres du triptyque (32), MARIE et ÉLISABETH (30), étiquettes des Actes (32), noms des moments (34), « le Fils » (36).
+18. **Les petits écarts.**
+    - Marie est au centre du Cénacle, voilée, un peu à part.
+    - La nuit sur la montagne, Jésus est seul. Au matin, des disciples viennent et douze s'allument.
+    - À la Transfiguration, la robe est d'une blancheur éclatante (outil enBlanc).
+    - En Matthieu 6:6, le Père est présent par C.source.
+    - Jésus ne paraît à chaque station qu'au moment où la voix la nomme.
+
+**Laissé tel quel :**
+- La pose « accoudé » des convives se lit encore un peu raide (corps presque à plat), mais les corps sont pleins, posés et tenus dans la salle.
+- Les citations très larges (Luc 1:46-47 en 1750 px) frôlent les bords de l'image, sans les dépasser.
+- Le court noir (environ 0,3 s) entre le Cénacle et les Actes est voulu : il évite de dessiner les deux ensemble.
+
 ## Où j'en suis
 Composition entière faite, regardée en pellicule (toutes les 1,5 s) et en détail aux instants clés ; légèreté mesurée. Enregistré.

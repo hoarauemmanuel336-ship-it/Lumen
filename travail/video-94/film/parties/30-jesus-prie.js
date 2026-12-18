@@ -448,7 +448,7 @@
       pain(c, 6820, yt - 9, 24, { ep: ep * 0.8, alpha: a }); pain(c, 7000, yt - 9, 20, { ep: ep * 0.8, alpha: a });
       forme(c, [[6928, yt], [6918, yt - 30], [6962, yt - 30], [6952, yt]], { ep: ep * 0.8, alpha: a });
       /* le plan de devant : six convives, accoudés, la tête vers la table */
-      [[6465, 1], [6580, 1], [6690, 1], [7345, -1], [7230, -1], [7120, -1]].forEach(([x, sg], i) => C.personne(c, x, y1, 180, P.accoude, { ...HOMME({ alpha: a, lueur: 2 }), tetiere: i % 3 === 2 ? 'cheveux' : 'voile', sens: sg }));
+      [[6465, 1], [6580, 1], [6690, 1], [7345, -1], [7230, -1], [7120, -1]].forEach(([x, sg], i) => C.personne(c, x, y1, 180, P.accoude, { ...HOMME({ alpha: a, lueur: z > 0.6 ? 2 : 0 }), tetiere: i % 3 === 2 ? 'cheveux' : 'voile', sens: sg }));
     }
     /* ─ « tous ceux qui croiront après eux » : une onde part de la salle haute ; à mesure qu'elle passe, ils paraissent ─ */
     if (t > M.tous - 0.2 && t < M.sacerdotale) {
@@ -456,17 +456,18 @@
       if (af > 0) {
         ligne(c, ell(6905, 140, R, R * 0.5, 0, Math.PI * 2, 90), { ep: 2 / z, couleur: COUL.creme, alpha: 0.35 * af * (1 - R / 4600) });
         const r = rnd0(303), pts = [];
-        for (let i = 0; i < 36; i++) { const x = 4600 + i * 128 + (r() - 0.5) * 60; if (x > SALLE[0] - 40 && x < SALLE[1] + 40) { r(); continue; } const d = Math.abs(x - 6905) / 1; const ap = clamp((R - d) / 250) * af; const y = solY(x);
-          if (ap > 0) { C.personne(c, x, y, 110 + r() * 20, ['jointes', 'orant', 'debout', 'genoux'][i % 4], { habit: i % 3 ? 'robe' : 'moderne', tetiere: ['voile', 'cheveux', 'longs'][i % 3], alpha: ap, couleur: 'rgba(255,255,255,0.8)', lueur: 0 }); pts.push([x, y - 70]); } else r(); }
+        for (let i = 0; i < 30; i++) { const x = 4600 + i * 154 + (r() - 0.5) * 60; if (x > SALLE[0] - 40 && x < SALLE[1] + 40) { r(); continue; } const d = Math.abs(x - 6905) / 1; const ap = clamp((R - d) / 250) * af; const y = solY(x);
+          if (ap > 0) { C.personne(c, x, y, 110 + r() * 20, ['jointes', 'orant', 'debout', 'genoux'][i % 4], { habit: i % 3 ? 'robe' : 'moderne', tetiere: ['voile', 'cheveux', 'longs'][i % 3], couleur: `rgba(255,255,255,${(0.8 * ap).toFixed(3)})`, lueur: 0 }); pts.push([x, y - 70]); } else r(); }
         /* un même fil de lumière, qui les tient ensemble */
         const gauche = pts.filter(p => p[0] < 6905).sort((p, q) => q[0] - p[0]), droite = pts.filter(p => p[0] > 6905).sort((p, q) => p[0] - q[0]);
-        for (const L of [gauche, droite]) if (L.length) ligne(c, [[6905, solY(6905) - 330 - 120]].concat(L), { ep: 1.8 / z, couleur: COUL.creme, alpha: 0.6 * af, lueur: 6 });
+        for (const L of [gauche, droite]) if (L.length) ligne(c, [[6905, solY(6905) - 330 - 120]].concat(L), { ep: 2.2 / z, couleur: COUL.creme, alpha: 0.75 * af, lueur: 0 });
       }
     }
     /* ─ Gethsémani, sur le mont des Oliviers, la nuit de la Pâque ─ */
     if (vis(4750, 6150) && montre(5600) > 0) {
       const a = montre(5600) * lisse((t - M.geth + 1.6) / 1), nuit = lisse((t - M.geth) / 1.5);
-      if (nuit > 0) { etoiles(c, 4900, 60, 1300, 420, 70, 41, t, 0.6 * nuit, 1 / z); lune(c, 5000, 230, 34, nuit * a); }
+      if (a > 0.001) {
+      if (nuit > 0) { etoiles(c, 4900, 60, 1300, 420, 70, 41, t, 0.6 * nuit, 1 / z); lune(c, 5100, 290, 34, nuit * a); }
       olivier(c, 4880, solY(4880) + 3, 320, 7, { ep, alpha: a }); olivier(c, 5330, solY(5330) + 3, 350, 8, { ep, alpha: a });
       olivier(c, 5930, solY(5930) + 3, 330, 9, { ep, alpha: a });
       /* trois disciples endormis, enveloppés dans leur manteau, posés sur le sol, devant les troncs */
@@ -479,10 +480,12 @@
       const pose = C.pose(P.peur, P.gethsemani, ab); pose.t += tr;
       const pj = C.personne(c, xj, yj, 200, pose, JESUS({ alpha: a, jesus: 0.5 + 0.5 * ab }));
       if (ab > 0) { C.source(c, 6090, 330, 40, t, { force: ab * 0.8, rayons: ab }); ligne(c, [[6090, 330], [mix(6090, pj.main[0], ab), mix(330, pj.main[1], ab)]], { ep: 2 / z, couleur: COUL.creme, alpha: 0.7 * ab, lueur: 8 }); }
+      }
     }
     /* ─ le Golgotha, hors des murs ─ */
     if (vis(7650, 8700) && montre(8150) > 0) {
       const a = montre(8150) * lisse((t - M.croix + 1.6) / 1), fin = lisse((t - M.unFin) / 1.5);
+      if (a > 0.001) {
       rocher(c, 8000, Math.max(solY(7940), solY(8060)) + 4, 120, 50, { ep, alpha: a * 0.8 }); rocher(c, 8320, Math.max(solY(8275), solY(8365)) + 4, 90, 40, { ep, alpha: a * 0.8 });
       const base = solY(8150) + 2;
       C.croix(c, 8150, base, 330, 1, { epaisseur: 2.2 / z * 1.2, lueur: 6, couleur: fin > 0.3 ? COUL.creme : COUL.blanc, alpha: a });
@@ -491,6 +494,7 @@
       const inc = lisse((t - M.esprit) / 1.4);
       o.tete = crucifie(c, 8150, base - 0.72 * 330 + 22, 200, { alpha: a, incline: inc, ep: 1.8 / z * 1.1 }).tete;
       if (fin > 0) lueur(c, 8150, base - 240, 300, CREME_RGB, 0.25 * fin);
+      }
     }
   }
 
@@ -536,8 +540,10 @@
     c.restore();
     const ecran = p => [960 + (p[0] - cam[0]) * cam[2], 440 + (p[1] - cam[1]) * cam[2]];
     /* « la prière de tout chrétien dans l'épreuve » : on passe du jardin à une chambre d'aujourd'hui */
-    const ch = fenetre(t, M.dire - 0.1, M.croix - 0.3, 0.6, 0.6);
-    if (ch > 0) { C.voile(c, ch); c.save(); c.globalAlpha *= ch; chambre(c, t); c.restore(); }
+    /* le voile noir reste posé pendant que la caméra quitte le jardin : on ne revoit pas Gethsémani */
+    const ch = fenetre(t, M.dire - 0.1, M.croix - 0.3, 0.6, 0.6), vo = fenetre(t, M.dire - 0.1, M.croix + 1.0, 0.6, 0.7);
+    if (vo > 0) C.voile(c, vo);
+    if (ch > 0) { c.save(); c.globalAlpha *= ch; chambre(c, t); c.restore(); }
     /* les noms des trois moments : crème quand la voix le nomme, puis blanc */
     const an = 1 - lisse((t - M.cene) / 0.6);
     if (an > 0) NOMS3.forEach(([nom, wx, t1, sous], i) => {
