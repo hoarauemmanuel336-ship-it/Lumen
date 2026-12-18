@@ -1,0 +1,36 @@
+# Main 1 · Introduction et « Un seul Dieu » (0 → 233,99 s)
+
+## Où j'en suis
+Étape : note d'intention (rien de composé). Fichier de scènes à venir : parties/10-intro-un-seul-dieu.js.
+Rappel technique : mes scènes se dessinent APRÈS les titres de cadre.js (ordre d'ajout) ; rien de moi ne doit donc paraître entre 69,77 et ~72,4 s (titre « Un seul Dieu ») ni après 234,07 s (titre « Un Nom donné »).
+
+## 1. Ma part, scène par scène
+
+**Introduction**
+- 0 → 15,5 · *Chaque dimanche… le croyant dit qui est Dieu.* Une nef d'église romane se dessine en perspective, trait par trait ; le regard avance vers l'abside. À 4,27 (« Je crois en un seul Dieu ») le Credo (C.credo) s'écrit dans l'abside. 9,8 → 15,5 : sous lui, en blanc atténué, trois mots qui en dépendent, « le Christ », « l'Église », « la vie éternelle », rattachés à la première phrase par de fins filets ; à « dit qui est Dieu », la première phrase passe en crème. La nef s'efface.
+- 16 → 25 · *Cette phrase vient de loin…* Le Credo recule et devient le bout d'une longue ligne qui s'enfonce dans la profondeur (les siècles) ; deux repères s'y allument, « délivrance » et « alliance », sous l'étiquette ISRAËL. À « plus qu'un nombre », le mot « un » du Credo s'isole, le chiffre ne suffit pas.
+- 25,4 → 38,1 · *c'est dire qui il est :* les quatre « celui qui… » se posent l'un sous l'autre, chacun à l'instant où la voix le dit (28,9 ; 30,8 ; 33,2 ; 35,5), et restent tous quatre jusqu'à ~40 s ; le dernier, « il est amour », en crème.
+- 38,6 → 69,6 · *six étapes.* Un chemin se trace de gauche à droite et monte ; six stations, numérotées 1 à 6 comme les titres (« PARTIE i SUR 6 »), reçoivent chacune le titre de sa partie quand la voix l'annonce (41,5 ; 45,6 ; 48,7 ; 53,2 ; 58,4→61,6 ; 64,0→66,8). La station qu'on nomme est crème, puis repasse en blanc. Figure entière de 67 à 69,5, puis noir.
+
+**Un seul Dieu**
+- 72,4 → 90,8 · La carte (C.carte), cadrée de l'Égypte à la Mésopotamie : ÉGYPTE et MÉSOPOTAMIE en régions, ISRAËL tout petit entre les deux (crème). 74,4 → 86,3 : une foule de signes divins éparpillés sur les nations, tirés de l'iconographie réelle de l'époque, en blanc atténué : l'éclair de Hadad (dieu de l'orage, Damas), l'étoile à huit branches d'Ishtar (fécondité), le disque solaire, le croissant lunaire… ; ils naissent, deux se heurtent, chacun étend une zone sur « son » domaine. 86,3 : ils pâlissent, Israël seul reste en crème.
+- 91,2 → 117,8 · *délivrance, Sinaï.* Trajet doux (indicatif, bords adoucis) du delta du Nil vers le Sinaï ; le lieu horeb s'allume, nommé « Sinaï ». Citation Exode 20:2-3 (98,9 → 110,2) sur la carte voilée, gardée jusqu'à ~113. 110,8 → 117,8 : deux mots liés par une flèche, « un don » (crème) → « un commandement ».
+- 118,1 → 149 · *Shema.* « Matin et soir » : un arc de soleil levant et couchant sur un horizon, très bref. Puis שמע ישראל s'écrit de droite à gauche (Frank Ruhl Libre), « Shema » et « écoute » sous שמע (126 → 130). Citation Deutéronome 6:4-5 (130,8 → 141,5) sous l'hébreu. 141,5 : une accolade réunit ses deux phrases, « ce qu'on croit » / « ce qu'on vit » ; 146,2 : « de tout ton cœur » en crème.
+- 149,4 → 174,4 · *exil.* Retour à la carte, étiquette VIᵉ SIÈCLE AV. J.-C. ; trajet de Jérusalem à Babylone par la vallée de l'Euphrate (route réelle des déportés, non la ligne droite à travers le désert). « Perdu sa terre et son Temple » : Jérusalem s'éteint en blanc atténué. Isaïe 45:5 (163,5 → ~167,5, gardée jusqu'à ~170). 170 → 174,4 : toutes les nations de la carte s'allument d'une même lumière.
+- 174,8 → 196 · *Créateur.* La carte se retire ; un ciel et une terre (soleil, lune, étoiles, mer, montagnes), en blanc atténué, sous un filet ; au-dessus, seul, le mot « le Créateur » en crème. Les astres que les nations adoraient (mêmes dessins qu'à 74 s) sont maintenant parmi les créatures. « Rien ne peut lui être égal » : rien ne monte au niveau du mot. Tertullien (190,6 → 193,1), gardée jusqu'à ~196,5.
+- 196,6 → 213,7 · שמע ישראל revient (même dessin), Marc 12:29 (203,4 → 208,8, gardée jusqu'à ~211,5). 208,8 → 213,7 : la carte s'ouvre jusqu'à la Grèce, Corinthe s'allume.
+- 214,2 → 230 · 1 Corinthiens 8:6, en deux blocs parallèles (« un seul Dieu, le Père… » / « un seul Seigneur, Jésus Christ… »), les deux « un seul » en crème, gardée jusqu'à ~229 ; à 230,5 « un seul » reste seul à l'écran.
+- 231,5 → 233,9 · Le Credo revient, à la place et à la taille de l'ouverture, puis s'éteint vers le noir avant le titre de la main 2.
+
+## 2. Ce que j'attends des autres
+- **Main 2** : je me referme sur le Credo, puis noir ; elle repart du titre. Mon Sinaï est le lieu « horeb » de la carte : accordons son nom (voir questions). Je ne dessine aucune montagne ni aucun buisson, pour lui laisser l'Horeb.
+- **Main 4** : la synthèse rallume « chaque étape du chemin » : il lui faut mon chemin à six stations tel quel (géométrie, libellés), et le Shema sous la même forme que le mien.
+- **Communs** : une position et une taille canoniques du Credo (je propose x 960, y 400, taille 84) ; un dessin commun du Shema (שמע ישראל + « Shema · écoute ») ; un dessin commun du chemin des six étapes ; dans la carte, des étiquettes de régions (ÉGYPTE, MÉSOPOTAMIE, ISRAËL, GRÈCE) arrêtées pour tous.
+
+## 3. Questions
+1. Le chemin des six étapes et le Shema : je les dessine dans mon fichier et tu les reportes dans commun.js (C.chemin, C.shema), ou tu les poses toi-même d'abord ?
+2. Le Dieu unique, dans ma part, ne peut pas être la source (elle naît dans « Celui qui est ») : je le dis donc seulement par les mots (Israël en crème, « le Créateur », les citations). D'accord ?
+3. Le lieu horeb : « Sinaï » chez moi, « Horeb » chez la main 2, ou « Sinaï (Horeb) » partout ?
+4. Référence de Tertullien (citation non biblique) : « Tertullien, Contre Marcion I, 3 · Catéchisme 228 » en mono crème, comme les références bibliques ?
+5. Les signes des dieux (éclair de Hadad, étoile d'Ishtar, disque solaire, croissant) : acceptable, ou préfères-tu des signes abstraits sans iconographie païenne ?
+6. Les trajets (sortie d'Égypte, route de l'exil) n'existent dans aucune donnée d'historien : je les trace moi-même, en traits doux et pointillés, comme indicatifs ?
