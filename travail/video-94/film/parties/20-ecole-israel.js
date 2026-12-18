@@ -76,19 +76,23 @@
     if (!e || e.k !== k) {
       const t = document.createElement('canvas'); t.width = W; t.height = H;
       const gx = t.getContext('2d'); gx.setTransform(k, 0, 0, k, 0, 0); dessine(gx);
-      e = COUCHES[cle] = { t, k };
+      /* la lueur se cuit une fois dans la couche : posée ensuite sans ombre, la
+         couche peut s'effacer en fondu sans que l'ombre des surfaces noires transparaisse */
+      let fin = t;
+      if (o.lueur) { fin = document.createElement('canvas'); fin.width = W; fin.height = H; const g2 = fin.getContext('2d'); g2.shadowColor = o.couleurLueur || '#fff'; g2.shadowBlur = o.lueur * k; g2.drawImage(t, 0, 0); }
+      e = COUCHES[cle] = { t: fin, k };
     }
-    c.save(); if (o.lueur) { c.shadowColor = o.couleurLueur || '#fff'; c.shadowBlur = o.lueur; }
-    if (o.alpha != null) c.globalAlpha *= o.alpha;
+    c.save(); if (o.alpha != null) c.globalAlpha *= o.alpha;
     c.drawImage(e.t, 0, 0, F.W, F.ZONE); c.restore();
   }
   /* un trait sans lueur (pour les couches) */
   const ligne = (c, pts, o = {}) => trace(c, pts, 1, { epaisseur: o.ep || 2, couleur: o.couleur || COUL.blanc, alpha: o.alpha == null ? 1 : o.alpha, lueur: 0, ferme: o.ferme, remplir: o.remplir });
-  /* une forme pleine : noire dedans, filet blanc */
+  /* une forme pleine : noire dedans, filet blanc (o.trait atténue le filet seul) */
   function plein(c, pts, o = {}) {
     c.save(); c.globalAlpha *= o.alpha == null ? 1 : o.alpha;
     c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.closePath();
     c.fillStyle = o.fond || '#000'; c.fill();
+    if (o.trait != null) c.globalAlpha *= o.trait;
     if (o.ep !== 0) { c.lineJoin = 'round'; c.lineWidth = o.ep || 2; c.strokeStyle = o.couleur || COUL.blanc; c.stroke(); }
     c.restore();
   }
@@ -106,6 +110,17 @@
     if (a <= 0) return;
     c.save(); c.fillStyle = '#fff';
     for (const [x, y, r, ph, f] of ETOILES) { if (y > yMax) continue; c.globalAlpha = a * f * (0.65 + 0.35 * Math.sin(t * 1.3 + ph)); c.beginPath(); c.arc(x, y, r, 0, 6.283); c.fill(); }
+    c.restore();
+  }
+  /* un rayon de la lumière de Dieu qui atteint quelqu'un, dans la manière de C.source (o.cibles) */
+  function rayon(c, de, a, prog, t, o = {}) {
+    if (prog <= 0) return;
+    const f = o.force == null ? 1 : o.force, ex = mix(de[0], a[0], clamp(prog)), ey = mix(de[1], a[1], clamp(prog));
+    c.save(); c.globalCompositeOperation = 'lighter';
+    const gr = c.createLinearGradient(de[0], de[1], a[0], a[1]); gr.addColorStop(0, `rgba(255,255,255,${0.55 * f})`); gr.addColorStop(1, `rgba(255,255,255,${0.18 * f})`);
+    c.strokeStyle = gr; c.lineWidth = 2.2; c.shadowColor = '#fff'; c.shadowBlur = 10;
+    c.beginPath(); c.moveTo(de[0], de[1]); c.lineTo(ex, ey); c.stroke(); c.shadowBlur = 0;
+    if (prog >= 1) for (let q = 0; q < 3; q++) { const u = (t * 0.45 + q / 3) % 1; lueur(c, mix(de[0], a[0], u), mix(de[1], a[1], u), 16, '255,255,255', 0.3 * f * Math.sin(u * Math.PI)); }
     c.restore();
   }
   /* un objet en 3D simple : projection en perspective (X à droite, Y en haut, Z vers le fond) */
@@ -432,12 +447,15 @@
      Dessiné dans une couche ; (x, y) le pied gauche, l la largeur, h la hauteur. */
   function horeb(gx, x, y, l, h, o = {}) {
     const E = ([u, v]) => [x + u * l, y - v * h];
-    const prof = [[0, 0.05], [0.08, 0.28], [0.14, 0.36], [0.2, 0.52], [0.25, 0.5], [0.3, 0.68], [0.34, 0.74], [0.37, 0.92], [0.4, 1.0], [0.43, 0.93], [0.47, 0.96], [0.5, 0.82], [0.55, 0.78], [0.6, 0.62], [0.64, 0.66], [0.7, 0.5], [0.76, 0.42], [0.82, 0.3], [0.9, 0.22], [1, 0.08]];
+    const prof = [[0, o.pied || 0.05], [0.08, 0.28], [0.14, 0.36], [0.2, 0.52], [0.25, 0.5], [0.3, 0.68], [0.34, 0.74], [0.37, 0.92], [0.4, 1.0], [0.43, 0.93], [0.47, 0.96], [0.5, 0.82], [0.55, 0.78], [0.6, 0.62], [0.64, 0.66], [0.7, 0.5], [0.76, 0.42], [0.82, 0.3], [0.9, 0.22], [1, o.pied == null ? 0.08 : o.pied]];
     const r = g(o.graine || 77), dent = [];
     for (let i = 0; i < prof.length - 1; i++) { const [a, b] = [prof[i], prof[i + 1]]; for (let k = 0; k < 4; k++) { const u = k / 4; dent.push([mix(a[0], b[0], u), mix(a[1], b[1], u) + (k ? (r() - 0.5) * 0.035 : 0)]); } }
     dent.push(prof[prof.length - 1]);
     const pts = dent.map(E);
-    plein(gx, relief(pts, 2400), { ep: 1.8 });
+    /* la montagne s'arrête au sol : rien ne passe dessous */
+    gx.save(); gx.beginPath(); gx.rect(-1e4, -1e4, 3e4, y + 1e4); gx.clip();
+    plein(gx, relief(pts, y + 400), { ep: 1.8 });
+    gx.restore();
     /* les ravines et les dalles du granite : des traits qui descendent des sommets */
     for (let i = 0; i < 16; i++) {
       const u = 0.1 + r() * 0.8, top = dent.reduce((m, p) => Math.abs(p[0] - u) < Math.abs(m[0] - u) ? p : m, dent[0])[1];
@@ -460,7 +478,7 @@
     const sl = lisse(entre(t, eg - 0.5, eg + 5));
     if (sl > 0) { c.save(); c.beginPath(); c.rect(0, 0, F.W, 541); c.clip(); c.globalAlpha *= sl; c.fillStyle = 'rgba(255,255,255,0.55)'; c.beginPath(); c.arc(1560, 560 - 38 * sl, 34, 0, 6.283); c.fill(); c.restore(); }
     couche(c, 'm2-yabboq', gx => {
-      plein(gx, relief(crete(-20, 1940, u => 540 - Math.sin(u * 4.5 + 1) * 40 - Math.sin(u * 13) * 10, 80, 5, 91), 880), { ep: 1.4, alpha: 1 });
+      plein(gx, relief(crete(-20, 1940, u => 540 - Math.sin(u * 4.5 + 1) * 40 - Math.sin(u * 13) * 10, 80, 5, 91), 2000), { ep: 1.4 });
       /* la rive où ils luttent, puis le ravin et le lit du torrent */
       ligne(gx, crete(-20, 1940, u => sol + 4 + Math.sin(u * 5) * 6, 60, 4, 92), { ep: 1.8 });
       ligne(gx, crete(-20, 1940, u => 735 + Math.sin(u * 6 + 1) * 8, 60, 5, 93), { ep: 1.3, alpha: 0.6 });
@@ -504,7 +522,7 @@
   F.scene({ id: 'm2-buisson', t0: 382.6, t1: 393.6, fonduEntree: 0.7, fonduFin: 0.6, dessine(c, s) {
     const t = s.t, sol = 790, bu = Q('Au buisson ardent', 385), vo = Q('Me voici', 391);
     couche(c, 'm2-horeb1', gx => {
-      horeb(gx, -60, 640, 2040, 520, { graine: 77 });
+      horeb(gx, -60, 790, 2040, 670, { graine: 77, pied: 0.22 });
       ligne(gx, crete(-20, 1940, u => sol + 3, 50, 3, 81), { ep: 1.6, alpha: 0.7 });
       const r = g(82); for (let i = 0; i < 30; i++) { const x = r() * 1920, y = sol + 14 + r() * 70; ligne(gx, [[x, y], [x + 10 + r() * 18, y]], { ep: 1, alpha: 0.25 }); }
     }, { lueur: 4 });
@@ -527,19 +545,18 @@
   /* 7. LE VEAU D'OR, PUIS MOÏSE ENTRE DIEU ET LES HOMMES (393,5 → 408,9 ; 419,9 → 424,6) :
      le même espace ; la montagne et sa lumière à gauche, le camp à droite */
   const cit3232 = { texte: '« Et maintenant, veuille pardonner leur péché ! Sinon, efface-moi du livre que tu as écrit. »', ref: 'Exode 32:32', apres: 402, x: 1240, y: 130, taille: 40, largeur: 1050 };
-  const SOMMET = [455, 165];
+  const SOMMET = [380, 160];
+  const MOISE_PENTE = [760, 505]; /* sur le flanc de la montagne, entre la lumière du sommet et le camp */
   function camp(c, t, o) {
     couche(c, 'm2-sinai', gx => {
-      horeb(gx, -80, 700, 1150, 540, { graine: 78 });
       ligne(gx, crete(980, 1940, u => 700 + Math.sin(u * 5) * 4, 40, 3, 83), { ep: 1.2, alpha: 0.45 });
+      horeb(gx, -80, 800, 1150, 640, { graine: 78, pied: 0 });
       ligne(gx, crete(-20, 1940, u => 800 + Math.sin(u * 3) * 5, 60, 3, 84), { ep: 1.6, alpha: 0.7 });
-      /* la pente où se tiendra Moïse, devant la montagne */
-      ligne(gx, bezier([[520, 560], [640, 600], [760, 660], [900, 800]], 16), { ep: 1.4, alpha: 0.6 });
       tenteBerger(gx, 1540, 712, 170, { alpha: 0.7 }); tenteBerger(gx, 1740, 716, 150, { alpha: 0.6 }); tenteBerger(gx, 1150, 708, 140, { alpha: 0.6 });
     }, { lueur: 4 });
     C.source(c, SOMMET[0], SOMMET[1], 30, t, { force: o.lumiere, cibles: o.cible ? [[o.cible[0], o.cible[1], o.rayon]] : null, impulsions: o.rayon >= 1 ? 0.5 : 0 });
   }
-  F.scene({ id: 'm2-veau', t0: 393.5, t1: 409.2, fonduEntree: 0.7, fonduFin: 0.7, dessine(c, s) {
+  F.scene({ id: 'm2-veau', t0: 393.5, t1: 408.9, fonduEntree: 0.7, fonduFin: 0.6, dessine(c, s) {
     const t = s.t, mo = Q('Moïse se tient alors', 398), sol = 800;
     let main = null;
     /* Moïse sur la pente, entre la lumière et le peuple */
@@ -550,29 +567,29 @@
     etiquette(c, 'LE VEAU D’OR', 1460, sol + 50, lisse(entre(t, 397.5, 398.1)) * (1 - lisse(entre(t, 402.5, 403.2))), { couleur: 'rgba(255,255,255,0.6)' });
     /* le peuple danse devant le veau, le dos tourné à la montagne */
     for (let i = 0; i < 7; i++) {
-      const x = 1000 + i * 56 + (i % 2) * 14, ph = t * 2.2 + i * 1.3, u = 0.5 + 0.5 * Math.sin(ph);
+      const x = 1020 + i * 62 + (i % 2) * 10, ph = t * 2.2 + i * 1.3, u = 0.5 + 0.5 * Math.sin(ph);
       C.personne(c, x, sol + 4 + (i % 3) * 6, 150 - (i % 3) * 6, pose('danseB', 'orant', u), { ...(i % 3 === 1 ? FEMME : HOMME), lueur: 2, alpha: 0.9 });
     }
-    if (am > 0) { const r = C.personne(c, 760, 664, 190, POSES.entre, { ...HOMME, sens: -1, alpha: am }); if (r) main = r.main; }
-    if (main) C.source(c, SOMMET[0], SOMMET[1], 30, t, { force: 0, rayons: 0, cibles: [[main[0], main[1], sortie(entre(t, mo + 0.4, mo + 1.6))]], impulsions: 0.5 });
-    etiquette(c, 'MOÏSE', 760, 712, am * (1 - lisse(entre(t, 402.4, 403))));
+    if (am > 0) { const r = C.personne(c, MOISE_PENTE[0], MOISE_PENTE[1], 170, POSES.entre, { ...HOMME, sens: -1, alpha: am }); if (r) main = r.main; }
+    if (main) rayon(c, SOMMET, main, sortie(entre(t, mo + 0.4, mo + 1.6)), t);
+    etiquette(c, 'MOÏSE', MOISE_PENTE[0] + 10, MOISE_PENTE[1] + 44, am * (1 - lisse(entre(t, 402.4, 403))));
     if (t > 402.5) F.citation(c, t, cit3232);
   } });
-  F.scene({ id: 'm2-mediateur', t0: 419.8, t1: 424.3, fonduEntree: 0.6, fonduFin: 0.4, dessine(c, s) {
+  F.scene({ id: 'm2-mediateur', t0: 420.0, t1: 424.3, fonduEntree: 0.5, fonduFin: 0.4, dessine(c, s) {
     const t = s.t, ch = Q('déjà le Christ', 422), sol = 800;
     camp(c, t, { lumiere: 1 });
     /* le même peuple, maintenant tourné vers la montagne, les mains jointes */
-    for (let i = 0; i < 7; i++) { const x = 1000 + i * 56 + (i % 2) * 14; C.personne(c, x, sol + 4 + (i % 3) * 6, 150 - (i % 3) * 6, P.jointes, { ...(i % 3 === 1 ? FEMME : HOMME), sens: -1, lueur: 2, alpha: 0.9 }); }
+    for (let i = 0; i < 7; i++) { const x = 1020 + i * 62 + (i % 2) * 10; C.personne(c, x, sol + 4 + (i % 3) * 6, 150 - (i % 3) * 6, P.jointes, { ...(i % 3 === 1 ? FEMME : HOMME), sens: -1, lueur: 2, alpha: 0.9 }); }
     /* la Croix, très douce, paraît derrière Moïse puis s'efface */
     const cx = fenetre(t, ch - 1.2, ch + 0.4, 1.0, 0.5);
-    if (cx > 0) C.croix(c, 765, 690, 470, 1, { couleur: CREME, alpha: 0.45 * cx, lueur: 12, remplir: 'rgba(0,0,0,0)' });
-    const r = C.personne(c, 760, 664, 190, POSES.entre, { ...HOMME, sens: -1 });
-    if (r) C.source(c, SOMMET[0], SOMMET[1], 30, t, { force: 0, rayons: 0, cibles: [[r.main[0], r.main[1], 1]], impulsions: 0.5 });
+    if (cx > 0) C.croix(c, MOISE_PENTE[0] + 8, MOISE_PENTE[1] + 60, 420, 1, { couleur: CREME, alpha: 0.45 * cx, lueur: 12, remplir: 'rgba(0,0,0,0)' });
+    const r = C.personne(c, MOISE_PENTE[0], MOISE_PENTE[1], 170, POSES.entre, { ...HOMME, sens: -1 });
+    if (r) rayon(c, SOMMET, r.main, 1, t);
   } });
 
   /* 8. LA TENTE DE LA RENCONTRE (408,7 → 420,4) : « face à face, comme un homme parle avec son ami » */
   const cit3311 = { texte: '« le Seigneur parlait avec Moïse face à face, comme un homme parle avec son ami. »', ref: 'Exode 33:11', apres: 414, x: 760, y: 130, taille: 40, largeur: 1100 };
-  F.scene({ id: 'm2-tente', t0: 408.7, t1: 420.3, fonduEntree: 0.8, fonduFin: 0.6, dessine(c, s) {
+  F.scene({ id: 'm2-tente', t0: 408.9, t1: 420.0, fonduEntree: 0.7, fonduFin: 0.4, dessine(c, s) {
     const t = s.t, sol = 790, te = Q('Sous la tente', 411);
     couche(c, 'm2-tente', gx => {
       ligne(gx, crete(-20, 1940, u => 612 + Math.sin(u * 4) * 6, 60, 3, 85), { ep: 1.2, alpha: 0.45 });
@@ -595,5 +612,251 @@
     C.personne(c, 760, sol + 4, 330, pose('debout', 'jointes', 0.25), { ...HOMME });
     etiquette(c, 'LA TENTE DE LA RENCONTRE', 1360, 850, lisse(entre(t, te + 0.2, te + 0.9)), { couleur: 'rgba(255,255,255,0.65)' });
     if (t > 414.3) F.citation(c, t, cit3311);
+  } });
+
+  /* 9. ISRAËL DANS SA TERRE, DAVID (424,6 → 441,9) */
+  F.scene({ id: 'm2-terre', t0: 424.6, t1: 429.5, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
+    const t = s.t;
+    couche(c, 'm2-judee', gx => {
+      /* les collines de Juda, en plans successifs, et Jérusalem sur sa colline */
+      plein(gx, relief(crete(-20, 1940, u => 430 - Math.sin(u * 3 + 0.5) * 50 - Math.sin(u * 9) * 12, 90, 5, 101), 2000), { ep: 1.2, trait: 0.5 });
+      plein(gx, relief(bezier([[-20, 610], [300, 560], [600, 600], [900, 560], [1100, 520], [1300, 470], [1420, 470], [1560, 470], [1700, 520], [1940, 560]], 20), 2000), { ep: 1.6 });
+      for (let i = 0; i < 6; i++) ligne(gx, bezier([[1150 + i * 10, 540 + i * 34], [1300, 520 + i * 36], [1500, 520 + i * 36], [1760, 560 + i * 34]], 16), { ep: 1, alpha: 0.28 });
+      plein(gx, relief(bezier([[-20, 770], [300, 720], [600, 740], [900, 760], [1200, 740], [1600, 790], [1940, 760]], 20), 2000), { ep: 1.6 });
+      ville(gx, 1330, 476, 290, { graine: 12 });
+      /* la route qui monte vers la ville */
+      ligne(gx, bezier([[200, 880], [420, 760], [700, 690], [900, 640], [1050, 600], [1200, 520], [1300, 480]], 20), { ep: 1.3, alpha: 0.55 });
+    }, { lueur: 4 });
+    etiquette(c, 'JÉRUSALEM', 1475, 520, lisse(entre(t, 425.4, 426.1)));
+    /* le peuple monte vers la ville, et prie en marchant */
+    const route = bezier([[200, 880], [420, 760], [700, 690], [900, 640], [1050, 600], [1200, 520], [1300, 480]], 20);
+    for (let i = 0; i < 14; i++) {
+      const u = clamp(0.18 + i * 0.045 + (t - 424.6) * 0.012), k = Math.min(route.length - 1, Math.floor(u * (route.length - 1))), [x, y] = route[k];
+      const h = mix(110, 40, u);
+      C.personne(c, x, y + 2, h, i % 4 === 1 ? P.orant : P.marche, { ...(i % 3 === 1 ? FEMME : HOMME), marche: i % 4 === 1 ? undefined : (t * 1.4 + i * 0.7) % 2, lueur: 2, alpha: lisse(entre(t, 424.8 + i * 0.08, 425.6 + i * 0.08)) });
+    }
+  } });
+  const cit5112 = { texte: '« Crée en moi un cœur pur, ô Dieu. »', ref: 'Psaumes 51:12', apres: 438, x: 960, y: 130, taille: 46, largeur: 1200 };
+  F.scene({ id: 'm2-david', t0: 429.1, t1: 441.8, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
+    const t = s.t, sol = 790, pe = Q('quand il a péché', 431), rv = Q('il revient vers', 433), cp = Q('cœur pur', 439);
+    couche(c, 'm2-sol-david', gx => {
+      ligne(gx, crete(-20, 1940, u => 560 - Math.sin(u * 3 + 0.5) * 40 - Math.sin(u * 9) * 10, 90, 4, 111), { ep: 1.2, alpha: 0.4 });
+      ligne(gx, crete(-20, 1940, u => sol + 3, 50, 3, 112), { ep: 1.6, alpha: 0.7 });
+    }, { lueur: 4 });
+    /* derrière lui, le cortège qui monte avec lui ; il s'efface quand vient la faute */
+    const cort = 1 - lisse(entre(t, pe - 0.3, pe + 0.5));
+    if (cort > 0) for (let i = 0; i < 5; i++) C.personne(c, 180 + i * 95 + ((t * 30) % 95), sol - 30 + (i % 2) * 8, 200, i % 2 ? P.orant : P.marche, { ...(i % 2 ? FEMME : HOMME), marche: (t * 1.4 + i) % 2, alpha: 0.5 * cort, lueur: 2 });
+    /* la lumière vers laquelle il revient */
+    const so = lisse(entre(t, pe, pe + 1.2));
+    C.source(c, 1460, 220, 30, t, { force: so, rayons: so });
+    /* David : il danse de tout son être, la lyre à la main ; puis, pécheur, il se prosterne, et revient vers Dieu à genoux, les mains ouvertes */
+    const ph = 0.5 + 0.5 * Math.sin(t * 3.4);
+    const danse = pose('danseA', 'danseB', ph);
+    let pz;
+    if (t < pe) pz = danse;
+    else if (t < rv) pz = pose(danse, 'prosterne', lisse(entre(t, pe, pe + 0.9)));
+    else pz = pose('prosterne', 'genouxOrant', lisse(entre(t, rv, rv + 1.1)));
+    const r = C.personne(c, 820, sol + 4, 330, pz, { ...HOMME });
+    if (r) {
+      couronne(c, r.tete, 330, 1);
+      const lyreA = 1 - lisse(entre(t, pe, pe + 0.4));
+      if (lyreA > 0) lyre(c, r.main[0] - 10, r.main[1] + 30, 70, -0.3, { alpha: lyreA });
+      /* la lyre posée au sol */
+      const posee = lisse(entre(t, pe + 0.2, pe + 0.6));
+      if (posee > 0) lyre(c, 560, sol - 2, 70, Math.PI / 2 - 0.05, { alpha: posee * 0.8 });
+      if (so > 0 && t > rv) rayon(c, [1460, 220], r.tete, sortie(entre(t, rv + 0.3, rv + 1.3)), t);
+      /* « un cœur pur » : le cœur se trace de nouveau dans sa poitrine, en crème */
+      const ce = entre(t, cp - 0.3, cp + 0.7);
+      if (ce > 0) C.coeur(c, r.coeur[0], r.coeur[1], 30, ce, { allume: lisse(entre(t, cp + 0.4, cp + 1.2)), t, battement: true });
+    }
+    etiquette(c, 'LE ROI DAVID', 820, sol + 52, lisse(entre(t, 429.6, 430.2)) * (1 - lisse(entre(t, 437.6, 438.2))));
+    if (t > 438.3) F.citation(c, t, cit5112);
+  } });
+
+  /* 10. LE TEMPLE DE SALOMON (441,7 → 449,6), d'après 1 Rois 6 et 7 : le porche
+     (dix coudées de profondeur, vingt de largeur), la maison (soixante sur
+     vingt, trente de haut) et ses trois étages de chambres latérales, les deux
+     colonnes de bronze, Yakin et Boaz, devant le porche ; dans le parvis,
+     l'autel de bronze et la Mer de bronze. Une coudée vaut environ 45 cm. */
+  const VUE_TEMPLE = { x: -52, y: 22, z: -128, lacet: 0.27, tangage: 0.05, f: 1800, cx: 930, cy: 440 };
+  function temple(gx) {
+    const V = vue(VUE_TEMPLE);
+    const face = (pts, o = {}) => plein(gx, pts.map(p => V(...p)), { ep: o.ep || 1.6, alpha: o.alpha });
+    const boite = (x0, x1, y0, y1, z0, z1, o = {}) => {
+      face([[x0, y0, z0], [x0, y1, z0], [x0, y1, z1], [x0, y0, z1]], o);
+      face([[x0, y1, z0], [x1, y1, z0], [x1, y1, z1], [x0, y1, z1]], o);
+      face([[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0]], o);
+    };
+    const tr = (pts, o = {}) => ligne(gx, pts.map(p => V(...p)), o);
+    /* le sol du parvis, devant la maison */
+    tr([[-60, 0, -20], [-60, 0, 40]], { ep: 1, alpha: 0 });
+    /* la maison : trente coudées de haut */
+    boite(-12, 12, 0, 30, 10, 80);
+    /* ses fenêtres hautes, au-dessus des chambres latérales */
+    for (let k = 0; k < 9; k++) { const z = 16 + k * 7; face([[-12, 21, z], [-12, 26, z], [-12, 26, z + 2.4], [-12, 21, z + 2.4]], { ep: 1, alpha: 0.7 }); }
+    /* les chambres latérales, trois étages, contre les côtés et le fond */
+    boite(-20, 20, 0, 17, 10, 88);
+    for (const y of [5.5, 11.2]) tr([[-20, y, 10], [-20, y, 88]], { ep: 1, alpha: 0.4 });
+    for (const y of [5.5, 11.2]) tr([[-20, y, 10], [-12, y, 10]], { ep: 1, alpha: 0.4 });
+    /* le porche, devant la maison, et sa grande baie */
+    boite(-12, 12, 0, 30, 0, 10);
+    face([[-6, 0, 0], [-6, 20, 0], [6, 20, 0], [6, 0, 0]], { ep: 1.4, alpha: 0.9 });
+    /* trois marches */
+    for (let k = 0; k < 3; k++) boite(-10 + k, 10 - k, k * 0.8, (k + 1) * 0.8, -6 + k * 2, 0, { ep: 1 });
+    /* Yakin et Boaz : dix-huit coudées de fût, cinq de chapiteau */
+    for (const x of [-8.5, 8.5]) {
+      const z = -3.5, r = 1.9, a = V(x - r, 0, z), b = V(x + r, 0, z), c2 = V(x + r, 18, z), d = V(x - r, 18, z);
+      plein(gx, [a, b, c2, d], { ep: 1.6 });
+      const ch = []; for (let i = 0; i <= 16; i++) { const q = i / 16 * Math.PI; ch.push(V(x - Math.cos(q) * r * 1.35, 18 + Math.sin(q) * 5.2, z)); }
+      plein(gx, ch.concat([V(x - r * 1.35, 18, z)]), { ep: 1.6 });
+      for (let i = 1; i < 4; i++) tr([[x - r * 1.25, 18 + i * 1.25, z], [x + r * 1.25, 18 + i * 1.25, z]], { ep: 1, alpha: 0.5 });
+    }
+    /* la Mer de bronze, au sud-est, sur ses bœufs */
+    { const cx = 28, cz = -10, R = 5, pts = [], pb = []; for (let i = 0; i <= 24; i++) { const q = i / 24 * Math.PI * 2; pts.push(V(cx + Math.cos(q) * R, 5, cz + Math.sin(q) * R)); pb.push(V(cx + Math.cos(q) * R * 0.9, 2.2, cz + Math.sin(q) * R * 0.9)); }
+      plein(gx, [V(cx - R, 5, cz), V(cx - R * 0.9, 2.2, cz), V(cx + R * 0.9, 2.2, cz), V(cx + R, 5, cz)], { ep: 1.4 }); plein(gx, pts, { ep: 1.4 });
+      for (let i = 0; i < 4; i++) { const q = i / 4 * Math.PI * 2 + 0.4; tr([[cx + Math.cos(q) * R * 0.7, 2.2, cz + Math.sin(q) * R * 0.7], [cx + Math.cos(q) * R * 0.75, 0, cz + Math.sin(q) * R * 0.75]], { ep: 1.4, alpha: 0.7 }); } }
+    /* l'autel de bronze, vingt coudées de côté, dix de haut, ses quatre cornes */
+    boite(-10, 10, 0, 10, -48, -28);
+    for (const [x, z] of [[-10, -48], [10, -48], [-10, -28]]) tr([[x, 10, z], [x, 11.6, z]], { ep: 2 });
+  }
+  F.scene({ id: 'm2-temple', t0: 441.6, t1: 449.4, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
+    const t = s.t, ma = Q('devient la maison', 444), sa = Q('Salomon devient', 443);
+    couche(c, 'm2-temple', gx => {
+      /* au loin, derrière la maison, le mont des Oliviers ; devant, le rebord de l'esplanade */
+      ligne(gx, crete(-20, 1940, u => 395 - Math.sin(u * 2.4 + 0.3) * 40 - Math.sin(u * 9) * 8, 80, 3, 121), { ep: 1.2, alpha: 0.4 });
+      const V = vue(VUE_TEMPLE), a = V(-70, 0, -90), b = V(70, 0, -90), c2 = V(70, 0, 130), d = V(-70, 0, 130);
+      temple(gx);
+      ligne(gx, [V(-90, 0, -80), V(90, 0, -80)], { ep: 1.2, alpha: 0.4 });
+    }, { lueur: 4 });
+    /* la nuée remplit la maison (1 Rois 8:10) : une lumière blanche qui sort du porche et enveloppe la maison */
+    const nu = lisse(entre(t, ma, ma + 1.6)), V = vue(VUE_TEMPLE);
+    if (nu > 0) { const p = V(0, 10, 0), q = V(0, 24, 45); lueur(c, p[0], p[1], 260, '255,255,255', 0.35 * nu); lueur(c, q[0], q[1], 520, '255,255,255', 0.16 * nu); }
+    /* le peuple, dans le parvis, se tient devant la maison de Dieu */
+    for (let i = 0; i < 11; i++) {
+      const X = -44 + (i % 6) * 4.6 + (i > 5 ? 2 : 0), Z = -14 + (i > 5 ? -7 : 0), a = V(X, 0, Z), b = V(X, 3.9, Z);
+      C.personne(c, a[0], a[1], a[1] - b[1], pose('debout', 'orant', lisse(entre(t, ma + 0.4 + i * 0.05, ma + 1.3 + i * 0.05))), { ...(i % 3 === 1 ? FEMME : HOMME), lueur: 2 });
+    }
+    etiquette(c, 'LE TEMPLE DE JÉRUSALEM', 960, 120, lisse(entre(t, 442.0, 442.7)));
+    etiquette(c, 'BÂTI PAR SALOMON', 960, 160, lisse(entre(t, sa - 0.2, sa + 0.5)), { couleur: 'rgba(255,255,255,0.5)', taille: 20 });
+  } });
+
+  /* 11. LES PROPHÈTES ; ÉLIE À L'HOREB (449,3 → 466,9) */
+  F.scene({ id: 'm2-prophetes', t0: 449.3, t1: 453.3, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
+    const t = s.t, sol = 790;
+    couche(c, 'm2-sol-proph', gx => { ligne(gx, crete(-20, 1940, u => sol + 3, 50, 3, 131), { ep: 1.6, alpha: 0.7 }); ligne(gx, crete(-20, 1940, u => 590 - Math.sin(u * 5) * 20, 80, 4, 132), { ep: 1.2, alpha: 0.35 }); }, { lueur: 4 });
+    /* au milieu de sa mission : il parle au peuple, et sa prière monte vers Dieu */
+    for (let i = 0; i < 6; i++) C.personne(c, 1120 + i * 85 + (i % 2) * 20, sol + 4 - (i % 2) * 14, 290 - (i % 2) * 20, i === 2 ? P.poitrine : P.debout, { ...(i % 3 === 1 ? FEMME : HOMME), sens: -1, alpha: 0.65, lueur: 2 });
+    const r = C.personne(c, 760, sol + 4, 330, POSES.parle, { ...HOMME });
+    if (r) C.source(c, 420, 190, 30, t, { force: lisse(entre(t, 449.4, 450.3)), cibles: [[r.tete[0], r.tete[1], sortie(entre(t, 450.6, 451.6))]], impulsions: 0.5 });
+    etiquette(c, 'LES PROPHÈTES', 960, 120, lisse(entre(t, 449.6, 450.2)));
+  } });
+  const cit1912 = { texte: '« le murmure d’une brise légère »', ref: '1 Rois 19:12', debut: 'le murmure', apres: 461, x: 1140, y: 150, taille: 48, largeur: 1100 };
+  F.scene({ id: 'm2-elie', t0: 452.9, t1: 466.0, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
+    const t = s.t, sol = 790;
+    const tv = Q('vent violent', 457), tt = Q('tremblement de terre', 458), tf = Q('le feu mais', 460), tb = Q('le murmure', 461);
+    /* le tremblement de terre : toute l'image tremble, puis s'apaise */
+    const sec = fenetre(t, tt, tt + 0.9, 0.1, 0.4);
+    c.save(); if (sec > 0) c.translate(Math.sin(t * 61) * 7 * sec, Math.cos(t * 47) * 5 * sec);
+    couche(c, 'm2-horeb1', gx => {
+      horeb(gx, -60, 790, 2040, 670, { graine: 77, pied: 0.22 });
+      ligne(gx, crete(-20, 1940, u => sol + 3, 50, 3, 81), { ep: 1.6, alpha: 0.7 });
+      const r = g(82); for (let i = 0; i < 30; i++) { const x = r() * 1920, y = sol + 14 + r() * 70; ligne(gx, [[x, y], [x + 10 + r() * 18, y]], { ep: 1, alpha: 0.25 }); }
+    }, { lueur: 4 });
+    /* la grotte : une grande bouche sombre au pied de la paroi (1 Rois 19:9) */
+    couche(c, 'm2-grotte', gx => {
+      /* la bouche de la grotte, creusée dans le pied de la paroi, et quelques blocs éboulés */
+      plein(gx, bezier([[420, 792], [418, 700], [440, 610], [500, 560], [540, 530], [600, 520], [650, 545], [700, 575], [720, 660], [735, 792]], 14), { ep: 1.8 });
+      ligne(gx, bezier([[380, 600], [430, 520], [520, 470], [610, 468], [680, 470], [750, 520], [790, 600]], 14), { ep: 1.2, alpha: 0.45 });
+      for (const [x, w] of [[330, 60], [800, 46], [860, 30]]) plein(gx, bezier([[x - w, 792], [x - w, 770], [x - w * 0.4, 752], [x, 754], [x + w * 0.5, 756], [x + w, 772], [x + w, 792]], 6), { ep: 1.4 });
+    }, { lueur: 4 });
+    /* la fente du sol qui s'ouvre */
+    const fe = entre(t, tt, tt + 0.6);
+    if (fe > 0) trace(c, [[1000, 795], [1060, 812], [1040, 830], [1120, 846], [1180, 840], [1240, 862], [1320, 870]], fe, { epaisseur: 2, couleur: ATT, lueur: 0, alpha: 1 - lisse(entre(t, tb, tb + 1.5)) });
+    /* le vent violent : des traînées qui balaient tout, et des rochers qui tombent */
+    const ve = fenetre(t, tv - 0.3, tv + 1.0, 0.2, 0.4);
+    if (ve > 0) {
+      const r = g(151); c.save(); c.strokeStyle = ATT; c.lineWidth = 2; c.lineCap = 'round';
+      for (let i = 0; i < 26; i++) { const y = 120 + r() * 640, v = 2600 + r() * 1200, x = ((t - tv + 2) * v + r() * 3000) % 3200 - 600, L = 160 + r() * 260; c.globalAlpha = ve * (0.4 + r() * 0.6); c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + L / 2, y - 8, x + L, y + 4); c.stroke(); }
+      c.restore();
+      for (let i = 0; i < 5; i++) { const u = clamp((t - tv - i * 0.08) / 0.9); if (u <= 0 || u >= 1) continue; const x = 1150 + i * 70 + u * 60, y = 380 + i * 30 + u * u * (400 - i * 30); plein(c, [[x - 14, y], [x - 4, y - 12], [x + 12, y - 8], [x + 14, y + 6], [x, y + 12]], { ep: 1.4, couleur: ATT, alpha: 1 - u * 0.3 }); }
+    }
+    /* le feu, en blanc atténué : le Seigneur n'y est pas */
+    const fu = fenetre(t, tf - 0.2, tf + 0.7, 0.2, 0.6);
+    if (fu > 0) {
+      const r = g(161); c.save(); c.globalCompositeOperation = 'lighter'; c.fillStyle = 'rgba(255,255,255,0.35)';
+      for (let i = 0; i < 26; i++) { const bx = 1080 + r() * 560, by = sol + 2, ph = r() * 10, k = (t * (1.8 + r()) + ph) % 1, hh = (60 + r() * 120) * (0.6 + 0.4 * Math.sin(k * Math.PI)), on = Math.sin(t * 6 + ph) * hh * 0.15;
+        c.globalAlpha = fu * (0.5 + 0.5 * Math.sin(k * Math.PI)); const fl = bezier([[bx - hh * 0.18, by], [bx - hh * 0.24, by - hh * 0.4], [bx + on * 0.6, by - hh * 0.7], [bx + on, by - hh], [bx + on * 0.4, by - hh * 0.6], [bx + hh * 0.22, by - hh * 0.35], [bx + hh * 0.16, by]], 8);
+        c.beginPath(); fl.forEach((p, j) => j ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.closePath(); c.fill(); }
+      c.restore();
+    }
+    c.restore();
+    /* la brise légère : quelques traits très fins, crème, qui passent lentement */
+    const br = lisse(entre(t, tb - 0.1, tb + 1.2));
+    if (br > 0) {
+      c.save(); c.strokeStyle = CREME; c.lineWidth = 2.2; c.lineCap = 'round'; c.shadowColor = CREME; c.shadowBlur = 6;
+      for (let i = 0; i < 5; i++) { const y = 470 + i * 52, ph = (t * 0.09 + i * 0.23) % 1, x = 1500 - ph * 1100; c.globalAlpha = br * 0.95 * Math.sin(ph * Math.PI); c.beginPath(); for (let k = 0; k <= 20; k++) { const u = k / 20, xx = x + u * 320, yy = y + Math.sin(u * 5 + t * 0.8 + i) * 7; k ? c.lineTo(xx, yy) : c.moveTo(xx, yy); } c.stroke(); }
+      c.restore();
+    }
+    /* Élie au seuil de la grotte ; à la brise, il se voile le visage (1 Rois 19:13) */
+    C.personne(c, 760, sol + 4, 320, pose('debout', 'voile', lisse(entre(t, tb + 0.2, tb + 1.2))), { ...HOMME });
+    etiquette(c, 'ÉLIE · L’HOREB', 760, sol + 52, lisse(entre(t, 453.5, 454.1)) * (1 - lisse(entre(t, tv - 0.6, tv))));
+    /* le vent, le tremblement de terre, le feu : nommés l'un après l'autre, en blanc atténué, ils restent en ligne */
+    const mots3 = [['le vent', tv, 520], ['le tremblement de terre', tt, 960], ['le feu', tf + 0.18, 1400]];
+    for (const [m, ti, x] of mots3) mot(c, m, x, 850, lisse(entre(t, ti - 0.1, ti + 0.3)) * (1 - lisse(entre(t, 465.6, 466.4))), { couleur: ATT, taille: 40, lueur: 0 });
+    if (t > tb - 0.4) F.citation(c, t, cit1912);
+  } });
+
+  /* 12. LES PSAUMES (465,3 → 484,0) : le rouleau revient ; les figures y
+     entrent et deviennent cent cinquante prières ; la Parole devient prière ;
+     Jésus les a priés, l'Église les prie chaque jour. Puis le noir. */
+  const TONS = [
+    { mot: 'la louange', cle: 'la louange', pose: 'orant' },
+    { mot: 'l’appel au secours', cle: 'l’appel au secours', pose: 'genouxOrant' },
+    { mot: 'la plainte', cle: 'la plainte', pose: { t: 0.35, tete: 0.75, bp: [0.35, 1.55, 1.75], ba: [0.25, 1.5, 1.7], jp: [1.45, -1.4, 0], ja: [1.4, -1.38, 0], siege: 1 } },
+    { mot: 'le merci', cle: 'le merci', pose: 'jointes' },
+  ];
+  F.scene({ id: 'm2-psaumes', t0: 465.7, t1: 483.45, fonduEntree: 0.6, fonduFin: 0.55, dessine(c, s) {
+    const t = s.t, ps = Q('les Psaumes Cent', 468), cent = Q('Cent cinquante', 469), pa = Q('la Parole de Dieu', 476), dv = Q('devient prière de', 477), je = Q('Jésus les a priés', 479), eg = Q('l’Église les prie', 480);
+    const monte = doux(entre(t, cent + 1.4, cent + 2.0));
+    const ry = mix(470, 250, monte), rl = mix(1100, 700, monte);
+    /* la lumière, d'où vient la Parole */
+    const sp = [1640, 170];
+    C.source(c, sp[0], sp[1], 28, t, { force: 0.9 * lisse(entre(t, 465.4, 466.4)) });
+    const lu = lisse(entre(t, pa, pa + 0.8));
+    const cadre = rouleau(c, 960, ry, rl, sortie(entre(t, 465.5, 467.2)), { colonnes: 10, lignes: 15, ecrit: entre(t, cent, cent + 1.2), lumiere: lu * (1 - lisse(entre(t, je, je + 1))) });
+    /* les figures de la frise entrent dans le rouleau */
+    const en = entre(t, 467.0, 469.0);
+    if (en < 1) FRISE.forEach((f, i) => {
+      const u = clamp(en * 1.4 - i * 0.06), x0 = 960 - 600 + i * 200, y0 = 250;
+      const x = mix(x0, 960 + (i - 3) * 40, doux(u)), y = mix(y0, ry + 40, doux(u)), h = mix(150, 30, doux(u));
+      const pz = typeof f.pose === 'string' ? (POSES[f.pose] || P[f.pose]) : f.pose;
+      C.personne(c, x, y, h, pz, { ...f.o, alpha: lisse(entre(t, 466.2 + i * 0.06, 466.8 + i * 0.06)) * (1 - lisse(u * 1.2 - 0.2)), lueur: 2 });
+    });
+    mot(c, 'Les Psaumes', 960, mix(140, 86, monte), lisse(entre(t, ps - 0.1, ps + 0.4)) * (1 - lisse(entre(t, je, je + 0.8)) * 0), { couleur: CREME, taille: mix(66, 54, monte), prog: sortie(entre(t, ps - 0.1, ps + 0.6)) });
+    etiquette(c, '150 PRIÈRES', 960, mix(ry + 250, 120 + 0, monte) + 0, lisse(entre(t, cent, cent + 0.5)) * (1 - lisse(entre(t, cent + 1.2, cent + 1.6))), { couleur: CREME });
+    /* les quatre tons des psaumes, chacun avec sa figure ; le mot dit est en crème */
+    const quitte = lisse(entre(t, je - 0.1, je + 0.6));
+    TONS.forEach((o, i) => {
+      const ti = Q(o.cle, 471), a = lisse(entre(t, ti - 0.15, ti + 0.35)) * (1 - quitte);
+      if (a <= 0) return;
+      const x = 420 + i * 360, pz = typeof o.pose === 'string' ? P[o.pose] : o.pose;
+      const nxt = i < 3 ? Q(TONS[i + 1].cle, 471) : dv;
+      const actif = t < nxt + (i === 3 ? 0 : 0) ? 1 : 0;
+      o._r = C.personne(c, x, 720, 210, pz, { ...(i % 2 ? FEMME : HOMME), alpha: a });
+      mot(c, o.mot, x, 800, a, { taille: 38, couleur: actif ? CREME : COUL.blanc, lueur: actif ? 10 : 0 });
+    });
+    /* la Parole de Dieu descend dans le rouleau ; elle devient la prière de l'homme */
+    if (cadre && lu > 0) {
+      trace(c, [sp, [cadre.d, ry - 20]], sortie(entre(t, pa, pa + 0.6)), { epaisseur: 2.4, couleur: CREME, lueur: 10, alpha: 0.9 * (1 - quitte) });
+      const de = entre(t, dv, dv + 0.8);
+      if (de > 0) TONS.forEach(o => { if (o._r) trace(c, [[960, cadre.b], [o._r.tete[0], o._r.tete[1] - 30]], sortie(de), { epaisseur: 1.8, couleur: CREME, lueur: 8, alpha: 0.75 * (1 - quitte) }); });
+    }
+    /* Jésus les a priés ; l'Église les prie encore chaque jour */
+    const ja = lisse(entre(t, je - 0.1, je + 0.6));
+    if (ja > 0) C.personne(c, 560, 760, 300, P.genouxOrant, { habit: 'robe', tetiere: 'longs', barbe: true, jesus: true, alpha: ja });
+    for (let i = 0; i < 5; i++) {
+      const a = lisse(entre(t, eg - 0.1 + i * 0.12, eg + 0.5 + i * 0.12));
+      if (a > 0) C.personne(c, 1120 + i * 120, 760 + (i % 2) * 8, 270 - (i % 2) * 14, i % 2 ? P.jointes : pose('jointes', 'debout', 0.3), { habit: 'moderne', tetiere: i % 2 ? 'longs' : 'cheveux', sens: -1, alpha: a });
+    }
   } });
 })();
