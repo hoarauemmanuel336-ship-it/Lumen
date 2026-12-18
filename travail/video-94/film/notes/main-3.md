@@ -54,6 +54,76 @@
 4. La référence des Actes : « Actes 2:42 », comme dans le plan, ou « Actes des Apôtres 2:42 », le nom complet du livre dans la Bible du site ?
 5. La forme du rouleau des Psaumes de la main 2, s'il existe.
 
+## Compte rendu de composition (après harmonisation)
+
+**Fichier** : parties/30-jesus-prie.js, sept scènes : j-nazareth, j-chemin, j-chambre, j-histoires, j-annonciation, j-visitation, j-cenacle, j-actes. Toutes les citations sont faites avec FILM.citation, dans le texte exact de la voix.
+
+1. **Nazareth (487 → 501).** Marie est à genoux, l'enfant Jésus près d'elle (o.enfant) ; la lampe brûle dans sa niche. Le rouleau des Psaumes s'ouvre au-dessus d'eux, et derrière se tient le peuple qui prie, en blanc atténué. Comme window.ECOLE n'était pas encore publié, c'est mon propre rouleau qui sert, et celui de la main 2 le remplacera dès qu'il existera. À « relation unique », Jésus adulte paraît en genouxOrant face à la source, un trait crème les relie, puis viennent « le Fils » et C.pere sous la source.
+2. **Le chemin (501 → 609)**, un seul paysage que la caméra parcourt :
+   - Capharnaüm la nuit, au bord du lac : Jésus sort, marche jusqu'au rocher et s'agenouille (Marc 1:35).
+   - La route se découvre. Au Jourdain, les nuages s'écartent, une nappe de lumière descend et la colombe avec elle.
+   - Sur la montagne des Douze, les étoiles tournent en arcs pour dire « toute la nuit », et les douze attendent au pied.
+   - Au Thabor, la Transfiguration : lumière et vêtement éclatants.
+   - Les trois noms passent en crème quand la voix les dit. À « Chaque fois », la caméra recule et trois rayons montent vers une seule source, avec « sa volonté remise au Père ».
+   - À Jérusalem, la salle haute est montrée en coupe : lampes, table basse, pain et coupe de terre, disciples accoudés, Jésus qui lève les yeux. Jean 17:21 se pose pendant qu'une onde part de la salle : ceux qui croiront paraissent tout le long du pays, tenus par un même fil crème. Puis « la prière sacerdotale », et Jésus passe en orant.
+   - Gethsémani, sur le mont des Oliviers, sous la pleine lune, parmi les oliviers : les disciples dorment. Jésus passe de la peur, ployé sur le rocher, à l'abandon, tête relevée, mains ouvertes, et la source paraît. Luc 22:42 se pose. Puis une personne d'aujourd'hui fait le même geste.
+   - Le Golgotha est hors des murs, avec Jérusalem au loin. Le Christ en croix est dessiné de face, sobre, sans traits. Les trois citations viennent à tour de rôle, et à gauche se forme une colonne qui reste : « il pardonne · il crie sa détresse · il remet sa vie ». En dessous, PSAUME 22 va de « la plainte » (atténué) à « la confiance » (crème). Le fil crème vers la source tient depuis « Toujours uni à son Père ». La tête s'incline à « esprit ».
+   - À « ne font plus qu'un », la croix passe en crème, la caméra recule sur la route entière et le chemin parcouru s'allume en crème, du rocher de Capharnaüm à la croix. Noir à 609,5.
+3. **L'enseignement (609,6 → 682,7).**
+   - Jésus enseigne assis sur une pente.
+   - Puis la maison galiléenne en coupe (Matthieu 6:6) : l'homme entre dans la petite pièce, la porte se ferme, il s'agenouille. La lumière est présente dans le secret, puis à « le Père sait » elle touche ses mains ouvertes avant la demande.
+   - Viennent trois panneaux. Chacun passe au centre en grand quand la voix le raconte, puis revient à sa place :
+     - l'ami à minuit, avec les enfants au lit, la lampe qui s'allume, les trois pains, puis la source et l'Esprit (C.esprit) qui vient dans celui qui demande (Luc 11:13) ;
+     - la veuve, qui revient en silhouettes atténuées devant le juge assis sur son estrade, à la porte de la ville, puis « sans se décourager » ;
+     - le Temple d'Hérode, avec le pharisien tête haute et le collecteur d'impôts au loin, la main sur la poitrine (Luc 18:13). La lumière va au second, en crème, et le premier passe en blanc atténué.
+
+     À la fin, le triptyque est entier.
+4. **Marie (683 → 714).**
+   - L'Annonciation : l'ange est une lumière blanche venue de la fenêtre. Luc 1:38, Marie à genoux, les mains croisées sur la poitrine.
+   - « oui » en crème. Un trait monte de son cœur vers la source, puis une nappe de lumière descend sur elle.
+   - La Visitation : Marie marche vers la maison d'Élisabeth, qui sort à sa rencontre, avec les étiquettes MARIE et ÉLISABETH. Marie passe en orant, en crème, pendant Luc 1:46-47.
+5. **L'Église (714,7 → 739,9).**
+   - Le Cénacle : Marie au milieu, onze apôtres, un seul cœur crème, « d'un même cœur ».
+   - La Pentecôte : un souffle de lumière et une petite flamme crème sur chaque tête.
+   - Actes 2:42 : quatre emblèmes s'allument à leur mot (le rouleau et l'apôtre, deux personnes qui se donnent la main, le pain rompu, les priants).
+   - À « La fraction du pain, c'est… », le pain rompu monte au centre et ses deux moitiés se rejoignent en hostie au-dessus de **C.calice(c, 960, 640, 260, …)**, qui se dessine. Puis « la messe » en crème.
+
+**Dernière image** : le calice seul au centre (pied à y 640, hauteur 260), avec l'hostie levée, crème et lumineuse (hostie 1, lumière 1), et « la messe » en crème dessous (y 728). Tout s'éteint vers le noir entre 739,4 et 739,95.
+
+**Publié** : `window.JESUS = { gethsemani, peur, rocher, olivier, crucifie, colombe, lampe, pain }`.
+- gethsemani : la pose de l'abandon, à genoux, buste redressé, tête relevée, mains ouvertes tendues.
+- peur : à genoux, ployé, mains jointes posées sur le rocher.
+- rocher(c, x, y, w, h, o), olivier(c, x, y, h, graine, o), crucifie(c, x, y, h, { incline }), colombe(c, x, y, s, t, a), lampe(c, x, y, s, t, allume, o), pain(c, x, y, r, o).
+
+**Changements au dessin commun, faits dans mon fichier** (commun.js n'a pas été touché) :
+- **Poses nouvelles** :
+  - peur et gethsemani (Gethsémani, voir ci-dessus) ;
+  - accoude (accoudé à table, couché sur le flanc, buste relevé sur le coude, comme on prenait le repas de fête : pour la Cène) ;
+  - frappe (bras levé vers la porte) ;
+  - fier (le pharisien, tête haute) ;
+  - fiat (mains croisées sur la poitrine, tête inclinée : le « oui » de Marie, aussi à genoux) ;
+  - tend (tendre le pain).
+- **Formes nouvelles** :
+  - le Christ en croix de face (sobre, sans traits, la tête qui s'incline) ;
+  - l'olivier (tronc court et noueux, couronne large aux feuilles argentées) ;
+  - la colombe ;
+  - le nuage (cumulus) ;
+  - la lune ;
+  - la lampe à huile de terre cuite ;
+  - les pains ronds ;
+  - la maison de Galilée à toit plat ;
+  - le rocher ;
+  - le Temple d'Hérode (au loin dans le paysage, et dans le panneau) ;
+  - la salle haute en coupe (reprise au Cénacle) ;
+  - un rouleau de secours, utilisé tant que window.ECOLE.rouleau n'existe pas.
+- Dans les scènes chargées, les personnes secondaires (HOMME, MARIE) ont une lueur de 3 au lieu de 5, pour la légèreté.
+
+**Légèreté** : la médiane du rendu est de 25 ms au plus à tous les instants chargés (mesure2 : 9 rendus, médiane). Le passage au mesure.py de 486 à 740 montre quelques pointes isolées au-dessus de 30 ms, qui ne se reproduisent pas à la mesure répétée (bruit de la machine). Les feuilles d'olivier sont tracées d'un seul trait, et les flammes de la Pentecôte se posent en un seul tracé avec une seule lueur.
+
+**Reste à voir par l'IA principale** :
+- le passage depuis la main 2, qui rend le noir avant 484,07, ma première image naissant à 487 ;
+- vers la main 4, le calice à la même place ;
+- le rouleau de la main 2, quand il sera publié, à vérifier dans le cadre de Nazareth (posé en 960, 200, largeur 360).
+
 ## Où j'en suis
-- Fait : lecture de la mission, des consignes, de la skill, du plan, du texte, du moteur, de commun.js, de cadre.js, des leçons du cours et du diagramme. Les références sont vérifiées avec verset.py. La scène d'essai a été capturée et regardée, puis retirée. La note est écrite.
-- À faire : attendre le plan harmonisé et les notes des autres mains avant de composer.
+Composition entière faite, regardée en pellicule (toutes les 1,5 s) et en détail aux instants clés ; légèreté mesurée. Enregistré.

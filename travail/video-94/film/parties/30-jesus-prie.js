@@ -33,7 +33,7 @@
     /* Gethsémani, l'abandon : à genoux, le buste redressé, la tête relevée, les mains ouvertes tendues vers le Père */
     gethsemani: { t: 0.06, tete: -0.22, bp: [1.05, 2.05, 2.3], ba: [0.95, 1.95, 2.2], jp: G.jp, ja: G.ja },
     /* accoudé à table, comme on mangeait le repas de fête : couché sur le flanc gauche, le buste relevé sur le coude */
-    accoude: { t: 1.05, tete: -0.8, bp: [0.55, 1.5, 1.6], ba: [0.15, 1.5, 1.57], jp: [-1.38, 0.3, 3.0], ja: [-1.48, 0.18, 3.0] },
+    accoude: { t: 1.05, tete: -0.85, bp: [-0.35, 0.9, 1.1], ba: [0.1, 1.5, 1.57], jp: [-1.45, -0.15, 3.1], ja: [-1.52, -0.08, 3.1] },
     /* l'homme qui frappe à la porte, le bras levé */
     frappe: { t: 0.04, tete: 0.0, bp: [1.95, 1.75, 1.55], ba: [-0.05, -0.02, -0.02], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
     /* le pharisien, debout, tête haute */
@@ -44,8 +44,8 @@
     tend: { t: 0.06, tete: 0.15, bp: [0.95, 1.6, 1.62], ba: [0.85, 1.55, 1.58], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
   };
   const JESUS = o => ({ habit: 'robe', tetiere: 'longs', barbe: true, jesus: true, ...o });
-  const MARIE = o => ({ habit: 'robe', tetiere: 'voile', ...o });
-  const HOMME = o => ({ habit: 'robe', tetiere: 'voile', barbe: true, ...o });
+  const MARIE = o => ({ habit: 'robe', tetiere: 'voile', lueur: 3, ...o });
+  const HOMME = o => ({ habit: 'robe', tetiere: 'voile', barbe: true, lueur: 3, ...o });
 
   /* ── PETITS OUTILS DE DESSIN ── */
   function forme(c, pts, o = {}) {
@@ -83,6 +83,7 @@
   }
   /* un rocher */
   function rocher(c, x, y, w, h, o = {}) {
+    y = Math.max(y, o.solG == null ? y : o.solG);
     const p = [[x - w / 2, y], [x - w * 0.46, y - h * 0.45], [x - w * 0.33, y - h * 0.8], [x - w * 0.12, y - h], [x + w * 0.08, y - h * 0.93], [x + w * 0.22, y - h * 0.97], [x + w * 0.4, y - h * 0.62], [x + w * 0.47, y - h * 0.3], [x + w / 2, y]];
     forme(c, p, { ep: o.ep || 2, alpha: o.alpha });
     ligne(c, [[x - w * 0.18, y - h * 0.75], [x - w * 0.05, y - h * 0.45], [x + w * 0.1, y - h * 0.4]], { ep: (o.ep || 2) * 0.5, alpha: 0.35 * (o.alpha == null ? 1 : o.alpha) });
@@ -102,7 +103,10 @@
     forme(c, couronne, { ep, alpha: a * 0.85 });
     /* l'intérieur : des touffes, et le scintillement des feuilles */
     for (let i = 0; i < 6; i++) { const q = r() * 6.28, d = r() * 0.55; const tx = cx + Math.cos(q) * rx * d, ty = cy + Math.sin(q) * ry * d * 0.8; ligne(c, ell(tx, ty, rx * 0.26, ry * 0.22, Math.PI * 1.05, Math.PI * 1.95, 10), { ep: ep * 0.6, alpha: a * 0.35 }); }
-    c.save(); c.fillStyle = '#fff'; c.globalAlpha *= a * 0.45; for (let k = 0; k < 60; k++) { const q = r() * 6.28, d = Math.sqrt(r()) * 0.88; c.save(); c.translate(cx + Math.cos(q) * rx * d, cy + Math.sin(q) * ry * d); c.rotate(r() * 3); c.fillRect(-h * 0.014, -ep * 0.35, h * 0.028, ep * 0.7); c.restore(); } c.restore();
+    /* les feuilles : de petits traits, tous en un seul tracé */
+    c.save(); c.strokeStyle = '#fff'; c.lineWidth = ep * 0.7; c.lineCap = 'round'; c.globalAlpha *= a * 0.45; c.beginPath();
+    for (let k = 0; k < 60; k++) { const q = r() * 6.28, d = Math.sqrt(r()) * 0.88, px = cx + Math.cos(q) * rx * d, py = cy + Math.sin(q) * ry * d, b = r() * 3, l = h * 0.014; c.moveTo(px - Math.cos(b) * l, py - Math.sin(b) * l); c.lineTo(px + Math.cos(b) * l, py + Math.sin(b) * l); }
+    c.stroke(); c.restore();
   }
   /* une lampe à huile de terre cuite, la flamme au bec */
   function lampe(c, x, y, s, t, allume = 1, o = {}) {
@@ -182,7 +186,7 @@
      ════════════════════════════════════════════════════════════════════ */
   {
     const tMere = Q('auprès de sa mère'), tPeuple = Q('dans la prière de son peuple'), tUnique = Q('mais sa prière jaillit'), tFils = Q('il est le Fils'), tPere = Q('à son Père', 495);
-    F.scene({ id: 'j-nazareth', t0: 486.7, t1: 500.75, fonduEntree: 0.8, fonduFin: 0.5, dessine(c, s) {
+    F.scene({ id: 'j-nazareth', t0: 487.0, t1: 500.75, fonduEntree: 0.8, fonduFin: 0.5, dessine(c, s) {
       const t = s.t, sol = 770;
       const maisonA = 1 - 0.85 * lisse((t - tUnique) / 1.2);
       /* la pièce : le sol de terre battue, le mur du fond, une niche où brûle la lampe */
@@ -408,7 +412,7 @@
       if (af > 0) {
         ligne(c, ell(6905, 140, R, R * 0.5, 0, Math.PI * 2, 90), { ep: 2 / z, couleur: COUL.creme, alpha: 0.35 * af * (1 - R / 4600) });
         const r = rnd0(303), pts = [];
-        for (let i = 0; i < 46; i++) { const x = 4600 + i * 100 + (r() - 0.5) * 60; if (x > 6380 && x < 7420) continue; const d = Math.abs(x - 6905) / 1; const ap = clamp((R - d) / 250) * af; const y = solY(x);
+        for (let i = 0; i < 36; i++) { const x = 4600 + i * 128 + (r() - 0.5) * 60; if (x > 6380 && x < 7420) continue; const d = Math.abs(x - 6905) / 1; const ap = clamp((R - d) / 250) * af; const y = solY(x);
           if (ap > 0) { C.personne(c, x, y, 110 + r() * 20, ['jointes', 'orant', 'debout', 'genoux'][i % 4], { habit: i % 3 ? 'robe' : 'moderne', tetiere: ['voile', 'cheveux', 'longs'][i % 3], alpha: ap * 0.8, lueur: 0 }); pts.push([x, y - 70]); } else r(); }
         /* un même fil de lumière, qui les tient ensemble */
         const gauche = pts.filter(p => p[0] < 6905).sort((p, q) => q[0] - p[0]), droite = pts.filter(p => p[0] > 6905).sort((p, q) => p[0] - q[0]);
@@ -437,7 +441,7 @@
     /* ─ le Golgotha, hors des murs ─ */
     if (vis(7650, 8700) && montre(8150) > 0) {
       const a = montre(8150) * lisse((t - M.croix + 1.6) / 1), fin = lisse((t - M.unFin) / 1.5);
-      rocher(c, 8000, solY(8000) + 4, 120, 50, { ep, alpha: a * 0.8 }); rocher(c, 8320, solY(8320) + 4, 90, 40, { ep, alpha: a * 0.8 });
+      rocher(c, 8000, Math.max(solY(7940), solY(8060)) + 4, 120, 50, { ep, alpha: a * 0.8 }); rocher(c, 8320, Math.max(solY(8275), solY(8365)) + 4, 90, 40, { ep, alpha: a * 0.8 });
       const base = solY(8150) + 2;
       C.croix(c, 8150, base, 330, 1, { epaisseur: 2.2 / z * 1.2, lueur: 6, couleur: fin > 0.3 ? COUL.creme : COUL.blanc, alpha: a });
       forme(c, [[8130, base - 330 + 8], [8170, base - 330 + 8], [8170, base - 330 + 32], [8130, base - 330 + 32]], { ep: ep * 0.7, alpha: a });
@@ -453,7 +457,7 @@
 
   const citMarc = CIT.marc;
   const TROIS = [['il pardonne', M.pardonne], ['il crie sa détresse', M.crie], ['il remet sa vie', M.remet]];
-  F.scene({ id: 'j-chemin', t0: M.ecart - 0.4, t1: M.finChemin + 0.15, fonduEntree: 0.7, fonduFin: 0.45, dessine(c, s) {
+  F.scene({ id: 'j-chemin', t0: M.ecart - 0.4, t1: M.finChemin, fonduEntree: 0.7, fonduFin: 0.4, dessine(c, s) {
     const t = s.t, cam = cameraA(CAM, t);
     const revele = t < M.avant ? 300 : t < M.cene ? mix(300, 4400, lisse((t - M.avant) / 3.6)) : mix(4400, 9400, lisse((t - M.cene) / 1.6));
     const sel = t > M.transfi ? 2 : t > M.douze ? 1 : t > M.bapteme ? 0 : -1;
@@ -628,9 +632,12 @@
   const PANNEAUX = [panneauAmi, panneauVeuve, panneauTemple];
   function panneau(c, i, cx, cy, sc, a, t, actif) {
     if (a <= 0) return;
-    c.save(); c.globalAlpha *= a; c.translate(cx - PW / 2 * sc, cy - PH / 2 * sc); c.scale(sc, sc);
     const cadre = [[0, 0], [PW - 30, 0], [PW, 30], [PW, PH], [0, PH]];
-    forme(c, cadre, { ep: 1.6 / sc, alpha: actif ? 0.8 : 0.5, remplir: '#000' });
+    c.save(); c.translate(cx - PW / 2 * sc, cy - PH / 2 * sc); c.scale(sc, sc);
+    /* le fond du panneau reste plein, même pâli : il cache ce qui est derrière lui */
+    forme(c, cadre, { trait: false, remplir: '#000' });
+    c.globalAlpha *= a;
+    forme(c, cadre, { ep: 1.6 / sc, alpha: actif ? 0.8 : 0.5, remplir: false });
     c.save(); c.beginPath(); c.moveTo(0, 0); cadre.forEach(p => c.lineTo(p[0], p[1])); c.closePath(); c.clip();
     PANNEAUX[i](c, t);
     c.restore(); c.restore();
@@ -667,7 +674,7 @@
     l138: { texte: '\u00ab\u00a0Voici la servante du Seigneur\u00a0; qu\u2019il m\u2019advienne selon ta parole.\u00a0\u00bb', ref: 'Luc 1:38', apres: 690, x: 960, y: 105, taille: 42, largeur: 1500 },
     l146: { texte: '\u00ab\u00a0Mon \u00e2me exalte le Seigneur, et mon esprit exulte en Dieu, mon Sauveur.\u00a0\u00bb', ref: 'Luc 1:46-47', apres: 706, x: 960, y: 105, taille: 42, largeur: 1600 },
   };
-  F.scene({ id: 'j-annonciation', t0: V.avant - 0.2, t1: V.visite + 0.3, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
+  F.scene({ id: 'j-annonciation', t0: V.avant - 0.2, t1: V.visite - 0.35, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
     const t = s.t, sol = 770;
     /* la maison de Nazareth : le mur du fond, une fenêtre à gauche, d'où vient la lumière */
     ligne(c, [[260, sol], [1660, sol]], { ep: 2, alpha: 0.6 });
@@ -695,7 +702,7 @@
     const ac = fenetre(t, V.cit - 0.3, V.donner - 0.4, 0.5, 0.6);
     if (ac > 0) cite(c, t, CIT3.l138, ac);
   } });
-  F.scene({ id: 'j-visitation', t0: V.visite - 0.1, t1: V.eglise - 0.3, fonduEntree: 0.7, fonduFin: 0.5, dessine(c, s) {
+  F.scene({ id: 'j-visitation', t0: V.visite + 0.05, t1: V.eglise - 0.3, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
     const t = s.t;
     /* le pays des collines de Judée ; la maison d'Élisabeth */
     const solv = x => 720 - 60 * Math.sin(x / 520) - 25 * Math.sin(x / 210 + 1);
@@ -725,7 +732,7 @@
   }
   const CIT4 = { a242: { texte: '\u00ab\u00a0\u00e9taient assidus \u00e0 l\u2019enseignement des Ap\u00f4tres et \u00e0 la communion fraternelle, \u00e0 la fraction du pain et aux pri\u00e8res.\u00a0\u00bb', ref: 'Actes 2:42', apres: 725, x: 960, y: 118, taille: 40, largeur: 1400 } };
   /* le Cénacle : onze apôtres et Marie, d'un même cœur ; puis la Pentecôte, « comme du feu » */
-  F.scene({ id: 'j-cenacle', t0: W.eglise - 0.15, t1: W.cit + 0.4, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
+  F.scene({ id: 'j-cenacle', t0: W.eglise - 0.15, t1: W.cit - 0.35, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
     const t = s.t, sol = 700;
     /* la salle haute, la même qu'au dernier repas */
     forme(c, [[240, sol + 40], [240, 260], [222, 260], [222, 236], [1698, 236], [1698, 260], [1680, 260], [1680, sol + 40]], { ep: 2, remplir: false });
@@ -736,7 +743,7 @@
     /* Marie au milieu ; cinq apôtres à sa gauche, six à sa droite, tournés vers elle */
     const pos = [960]; for (let k = 1; k <= 5; k++) pos.push(960 - 112 * k); for (let k = 1; k <= 6; k++) pos.push(960 + 106 * k);
     const tetes = [];
-    pos.forEach((x, i) => { const marie = i === 0; const r = C.personne(c, x, sol, marie ? 215 : 230 - (i % 2) * 6, marie ? 'jointes' : poses[i % 6], marie ? MARIE({}) : { ...HOMME({ alpha: 0.88 }), tetiere: i % 4 === 1 ? 'cheveux' : 'voile', sens: x < 960 ? 1 : -1 }); tetes.push(r.tete); });
+    pos.forEach((x, i) => { const marie = i === 0; const r = C.personne(c, x, sol, marie ? 215 : 230 - (i % 2) * 6, marie ? 'jointes' : poses[i % 6], marie ? MARIE({ lueur: 3 }) : { ...HOMME({ alpha: 0.88, lueur: 0 }), tetiere: i % 4 === 1 ? 'cheveux' : 'voile', sens: x < 960 ? 1 : -1 }); tetes.push(r.tete); });
     /* d'un même cœur */
     const co = lisse((t - W.coeur) / 1.1) * (1 - lisse((t - W.apresP) / 0.8));
     if (co > 0) C.coeur(c, 960, 360, 46, co, { allume: co, t, battement: true });
@@ -745,13 +752,16 @@
     const pe = lisse((t - W.apresP) / 0.9);
     if (pe > 0) {
       lueur(c, 960, 300, 900, CREME_RGB, 0.12 * pe * (1.4 - pe * 0.4));
+      /* toutes les flammes en un seul tracé, posé avec une seule lueur */
+      c.save(); c.fillStyle = COUL.creme; c.shadowColor = COUL.creme; c.shadowBlur = 10; c.beginPath();
       tetes.forEach(([x, y], i) => { const fl = 1 + 0.15 * Math.sin(t * 8 + i), fy = y - 46, h = 26 * fl * lisse((pe - i * 0.03) / 0.5);
-        if (h > 0) forme(c, bezier([[x - 8, fy], [x - 11, fy - h * 0.4], [x - 1, fy - h * 0.7], [x + 1, fy - h], [x + 4, fy - h * 0.6], [x + 10, fy - h * 0.3], [x + 7, fy]], 6), { remplir: COUL.creme, couleur: COUL.creme, ep: 1, lueur: 10 }); });
+        if (h > 0) { const f = bezier([[x - 8, fy], [x - 11, fy - h * 0.4], [x - 1, fy - h * 0.7], [x + 1, fy - h], [x + 4, fy - h * 0.6], [x + 10, fy - h * 0.3], [x + 7, fy]], 6); c.moveTo(f[0][0], f[0][1]); f.forEach(q => c.lineTo(q[0], q[1])); c.closePath(); } });
+      c.fill(); c.restore();
     }
   } });
   /* Actes 2:42 : quatre choses, chacune s'allume à son mot ; puis le pain rompu devient le calice */
   const EMB = [['l’enseignement', 0], ['la communion', 1], ['la fraction du pain', 2], ['les prières', 3]];
-  F.scene({ id: 'j-actes', t0: W.chretiens + 0.5, t1: W.fin - 0.25, fonduEntree: 0.8, fonduFin: 0.55, dessine(c, s) {
+  F.scene({ id: 'j-actes', t0: W.cit - 0.6, t1: W.fin - 0.25, fonduEntree: 0.8, fonduFin: 0.55, dessine(c, s) {
     const t = s.t, T4 = [W.ens, W.comm, W.frac, W.prieres], y = 560;
     const fin = lisse((t - W.frac2) / 1.2);
     const X = [330, 750, 1170, 1590];
