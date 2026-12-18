@@ -213,7 +213,7 @@ window.MOISE = (function () {
     }
   }
   /* une étiquette en mono */
-  const etiq = (c, s, x, y, a, o = {}) => texte(c, s, x, y, { police: 'mono', taille: o.taille || 17, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: a, align: o.align });
+  const etiq = (c, s, x, y, a, o = {}) => texte(c, s, x, y, { police: 'mono', taille: o.taille || 22, espace: o.espace == null ? 4 : o.espace, couleur: o.couleur || COUL.creme, alpha: a, align: o.align });
   /* la crème qui désigne ce que la voix dit, puis s'efface */
   const accent = (t, t0, duree = 2.2) => fenetre(t, t0, t0 + duree, 0.25, 0.9);
   function mele(c1, c2, u) { return u <= 0 ? c1 : u >= 1 ? c2 : null; }
@@ -389,7 +389,6 @@ window.MOISE = (function () {
   /* le troupeau : [x, y (pied), mouton ?, sens, broute, graine] */
   const TROUPEAU = [[330, 690, 1, 1, 1, 3], [470, 800, 1, 1, 0, 8], [160, 745, 0, 1, 1, 0], [800, 655, 1, -1, 1, 11], [250, 635, 1, 1, 0, 4], [920, 720, 0, -1, 1, 0]];
 
-  window.__main2 = { mouton, chevre };
   /* le paysage entier, à l'instant t */
   function paysage(c, t, a) {
     const pm = sortie(entre(t, tHoreb + 0.6, tHoreb + 2.2));
@@ -423,7 +422,7 @@ window.MOISE = (function () {
       const mx = kf(t, [[tMoise, 590], [tVoit + 0.3, 660]]), my = 760;
       const pts = bezier([[mx - 40, my + 8], [mx - 260, my - 10], [380, 600], [20, 566]], 40);
       trace(c, pts, sortie(entre(t, tEnvoie + 0.8, tEnvoie + 2.0)), { epaisseur: 1.6, alpha: a * ch * 0.75, pointille: [6, 9], lueur: 0 });
-      etiq(c, '← VERS L’ÉGYPTE', 190, 532, a * ch * lisse(entre(t, tEnvoie + 1.2, tEnvoie + 1.8)), { couleur: 'rgba(255,255,255,0.75)', taille: 18 });
+      etiq(c, '← VERS L’ÉGYPTE', 190, 532, a * ch * lisse(entre(t, tEnvoie + 1.2, tEnvoie + 1.8)), { couleur: 'rgba(255,255,255,0.75)', taille: 21 });
     }
     /* le troupeau, du plus loin au plus proche */
     const ord = TROUPEAU.slice().sort((p, q) => p[1] - q[1]);
@@ -468,7 +467,8 @@ window.MOISE = (function () {
   } });
 
   /* ═══════════════ C · EXODE 3:7 ═══════════════ */
-  const CIT7 = { texte: '« J’ai vu, oui, j’ai vu la misère de mon peuple en Égypte, et j’ai entendu le cri que lui arrachent ses oppresseurs ; oui, je connais ses souffrances. »', debut: 'J’ai vu oui j’ai vu', apres: 262, ref: 'Exode 3:7', x: 1330, y: 400, largeur: 840, taille: 40 };
+  const CIT7 = { texte: '« J’ai vu, oui, j’ai vu la misère de mon peuple en Égypte, et j’ai entendu le cri que lui arrachent ses oppresseurs ; oui, je connais ses souffrances. »', debut: 'J’ai vu oui j’ai vu', apres: 262, ref: 'Exode 3:7', x: 1330, y: 400, largeur: 900, taille: 40,
+    _lignes: ['« J’ai vu, oui, j’ai vu la misère', 'de mon peuple en Égypte, et j’ai entendu', 'le cri que lui arrachent ses oppresseurs ;', 'oui, je connais ses souffrances. »'] };
   const fin7 = FD('je connais ses souffrances', 262);
   F.scene({ id: 'n-ex37', t0: Q('il se montre proche', 259) - 0.2, t1: Math.min(fin7 + 2.6, tEnvoie + 0.5), fondu: 0.6, dessine(c, s) { CIT7.alpha = 1; F.citation(c, s.t, CIT7); } });
 
@@ -480,16 +480,19 @@ window.MOISE = (function () {
   F.scene({ id: 'n-ex312', t0: tPromet + 0.2, t1: tLivre + 0.6, fondu: 0.6, dessine(c, s) { serai(c, s.t, 430, 230, 276, 1); } });
 
   /* ═══════════════ E · EXODE 3:13-15, en trois volets ═══════════════ */
-  const V13 = { texte: '« Voici : je vais aller vers les fils d’Israël et je leur dirai : “Le Dieu de vos pères m’a envoyé vers vous.” S’ils me demandent : “Quel est son nom ?”, que leur répondrai-je ? »', debut: 'Voici je vais aller', apres: 284, ref: 'Exode 3:13', x: 1210, y: 400, largeur: 1080, taille: 40 };
-  const V14 = { texte: 'Dieu dit à Moïse : « Je suis celui qui suis. » Puis il ajouta : « Voici ce que tu diras aux fils d’Israël : “Je Suis” m’a envoyé vers vous. »', debut: 'Dieu dit à Moïse', apres: 296, ref: 'Exode 3:14', x: 1210, y: 400, largeur: 1080, taille: 40 };
-  const V15 = { texte: 'Dieu dit encore à Moïse : « Tu parleras ainsi aux fils d’Israël : “Le Seigneur, le Dieu de vos pères, le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob, m’a envoyé vers vous.” C’est là mon nom pour toujours, c’est par lui qu’on fera mémoire de moi d’âge en âge. »', debut: 'Dieu dit encore à Moïse', apres: 305, ref: 'Exode 3:15', x: 1210, y: 410, largeur: 1080, taille: 39 };
+  const V13 = { texte: '« Voici : je vais aller vers les fils d’Israël et je leur dirai : “Le Dieu de vos pères m’a envoyé vers vous.” S’ils me demandent : “Quel est son nom ?”, que leur répondrai-je ? »', debut: 'Voici je vais aller', apres: 284, ref: 'Exode 3:13', x: 1210, y: 400, largeur: 1080, taille: 40,
+    _lignes: ['« Voici : je vais aller vers les fils d’Israël', 'et je leur dirai : “Le Dieu de vos pères', 'm’a envoyé vers vous.” S’ils me demandent :', '“Quel est son nom ?”, que leur répondrai-je ? »'] };
+  const V14 = { texte: 'Dieu dit à Moïse : « Je suis celui qui suis. » Puis il ajouta : « Voici ce que tu diras aux fils d’Israël : “Je Suis” m’a envoyé vers vous. »', debut: 'Dieu dit à Moïse', apres: 296, ref: 'Exode 3:14', x: 1210, y: 400, largeur: 1080, taille: 40,
+    _lignes: ['Dieu dit à Moïse : « Je suis celui qui suis. »', 'Puis il ajouta : « Voici ce que tu diras', 'aux fils d’Israël : “Je Suis” m’a envoyé vers vous. »'] };
+  const V15 = { texte: 'Dieu dit encore à Moïse : « Tu parleras ainsi aux fils d’Israël : “Le Seigneur, le Dieu de vos pères, le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob, m’a envoyé vers vous.” C’est là mon nom pour toujours, c’est par lui qu’on fera mémoire de moi d’âge en âge. »', debut: 'Dieu dit encore à Moïse', apres: 305, ref: 'Exode 3:15', x: 1210, y: 410, largeur: 1080, taille: 39,
+    _lignes: ['Dieu dit encore à Moïse : « Tu parleras ainsi aux fils d’Israël :', '“Le Seigneur, le Dieu de vos pères, le Dieu d’Abraham,', 'le Dieu d’Isaac et le Dieu de Jacob, m’a envoyé vers vous.”', 'C’est là mon nom pour toujours,', 'c’est par lui qu’on fera mémoire de moi d’âge en âge. »'] };
   const t13 = Q('Voici je vais aller', 284), f13 = FD('que leur répondrai-je', 284), t14 = Q('Dieu dit à Moïse', 296), f14 = FD('m’a envoyé vers vous', 302), t15 = Q('Dieu dit encore', 305), f15 = FD('d’âge en âge', 318);
   F.scene({ id: 'n-ex313', t0: t13 - 0.5, t1: t14 - 0.15, fonduEntree: 0.5, fonduFin: 0.45, dessine(c, s) { F.citation(c, s.t, V13); } });
   F.scene({ id: 'n-ex314', t0: t14 - 0.05, t1: t15 - 0.15, fonduEntree: 0.45, fonduFin: 0.45, dessine(c, s) { F.citation(c, s.t, V14); } });
   F.scene({ id: 'n-ex315', t0: t15 - 0.05, t1: Math.min(f15 + 2.2, tReponse + 1.4), fonduEntree: 0.45, fonduFin: 0.7, dessine(c, s) { F.citation(c, s.t, V15); } });
 
   /* ═══════════════ F · LES TROIS PAROLES, LE NOM (324 → 365,9) ═══════════════ */
-  const tFormule = Q('Une formule mystérieuse'), tF1 = Q('Je suis celui qui suis', 327), tDevient = Q('Puis cette formule devient'), tF2 = Q('Je Suis', 331.5);
+  const tTrois = Q('trois paroles', 322), tFormule = Q('Une formule mystérieuse'), tF1 = Q('Je suis celui qui suis', 327), tDevient = Q('Puis cette formule devient'), tF2 = Q('Je Suis', 331.5);
   const tEnfin = Q('Enfin le nom propre'), tRelie = Q('relié aussitôt'), tPeres = Q('Dieu des pères', 335), tHebreu = Q('En hébreu'), tConsonnes = Q('quatre consonnes', 339);
   const tTranscrit = Q('qu’on transcrit'), tLettres = ['Y', 'H', 'W', 'H'].map((l, i) => F.MOTS[F.cherche('transcrit', 341) + 1 + i].t);
   const tTetra = Q('On l’appelle le tétragramme'), tGrec = Q('du grec', 345), tVerbe = Q('Il semble venir du verbe'), tEtre = Q('être', 349);
@@ -500,25 +503,28 @@ window.MOISE = (function () {
   /* LA CASE « FORMULE » : Literata italique 44 px, blanc ; étiquette mono 16 crème dessous.
      (La main 3 reprend la phrase à l'identique.) */
   const PAROLES = [
-    { txt: '« Je suis celui qui suis »', etq: '1 · UNE FORMULE', t: () => tF1, x: 420 },
-    { txt: '« Je Suis »', etq: '2 · UN NOM', t: () => tF2, x: 960 },
-    { txt: '« Le Seigneur »', etq: '3 · LE NOM PROPRE', t: () => tEnfin + 0.4, x: 1500 },
+    { txt: '« Je suis celui qui suis »', etq: '1 · UNE FORMULE', t: () => tF1, te: () => tFormule + 0.2, x: 420 },
+    { txt: '« Je Suis »', etq: '2 · UN NOM', t: () => tF2, te: () => Q('devient un nom', 330), x: 960 },
+    { txt: '« Le Seigneur »', etq: '3 · LE NOM PROPRE', t: () => tEnfin + 0.4, te: () => tEnfin + 0.4, x: 1500 },
   ];
   F.scene({ id: 'n-paroles', t0: tReponse + 0.4, t1: tEglise - 0.5, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
     const t = s.t;
     /* les cases montent en bandeau quand le Nom s'écrit en grand */
     const haut = doux(entre(t, tHebreu - 0.1, tHebreu + 1.2));
     const y = mix(380, 104, haut), k = mix(1, 0.72, haut);
-    texte(c, 'TROIS PAROLES', 960, mix(220, 0, haut), { police: 'mono', taille: 18, espace: 6, couleur: 'rgba(255,255,255,0.6)', alpha: lisse(entre(t, tReponse + 1.0, tReponse + 1.6)) * (1 - haut) });
+    texte(c, 'TROIS PAROLES', 960, mix(220, 0, haut), { police: 'mono', taille: 22, espace: 6, couleur: 'rgba(255,255,255,0.6)', alpha: lisse(entre(t, tReponse + 1.0, tReponse + 1.6)) * (1 - haut) });
     PAROLES.forEach((p, i) => {
       const t0 = p.t(), a = lisse(entre(t, t0 - 0.15, t0 + 0.5));
-      if (a <= 0) return;
+      /* « trois paroles » : trois places numérotées attendent chacune la sienne */
+      const an = lisse(entre(t, tTrois + i * 0.25, tTrois + i * 0.25 + 0.5)) * (1 - a), ae = lisse(entre(t, p.te(), p.te() + 0.5));
+      if (an > 0) texte(c, String(i + 1), p.x, y + 4, { police: 'inter', poids: 300, taille: 56, couleur: ATT, alpha: an * (1 - clamp(a * 4)) });
+      if (a <= 0) { if (ae > 0) etiq(c, p.etq, p.x, y + 48, ae, { taille: 21 }); return; }
       /* le nom propre (« Le Seigneur ») s'efface quand on montre ce qu'il traduit : יהוה */
       const a3 = i === 2 ? 1 - lisse(entre(t, tHebreu + 0.2, tHebreu + 1.0)) : 1;
       const cr = accent(t, t0, i === 0 ? 2.6 : 2.0);
       c.save(); c.translate(p.x, y); c.scale(k, k);
       texte(c, p.txt, 0, 0, { police: 'literata', italique: true, taille: 44, alpha: a * a3, couleur: versCreme(cr), lueur: 6 });
-      texte(c, p.etq, 0, 48, { police: 'mono', taille: 16, espace: 4, couleur: COUL.creme, alpha: a });
+      texte(c, p.etq, 0, 50, { police: 'mono', taille: 20, espace: 4, couleur: COUL.creme, alpha: Math.max(a, ae) });
       if (i === 2) {
         /* le Dieu des pères : trois noms reliés au nom propre */
         const r = sortie(entre(t, tRelie, tPeres + 0.6)) * (1 - haut);
@@ -527,7 +533,7 @@ window.MOISE = (function () {
           trace(c, [[0, 70], [xx, yy - 34]], clamp(r * 1.6 - j * 0.25), { epaisseur: 1.2, alpha: 0.6, lueur: 0 });
           texte(c, n, xx, yy, { police: 'inter', taille: 28, alpha: lisse(clamp(r * 1.6 - j * 0.25 - 0.3) / 0.7), couleur: 'rgba(255,255,255,0.8)' });
         });
-        texte(c, 'le Dieu des pères', 0, 196, { police: 'inter', taille: 22, alpha: lisse(entre(t, tPeres, tPeres + 0.5)) * (1 - haut), couleur: ATT });
+        texte(c, 'le Dieu des pères', 0, 200, { police: 'inter', taille: 26, alpha: lisse(entre(t, tPeres, tPeres + 0.5)) * (1 - haut), couleur: ATT });
       }
       c.restore();
     });
@@ -549,13 +555,21 @@ window.MOISE = (function () {
     const al = 1 - 0.55 * voile;
     /* « le mot même qui rendait le Nom » : le Nom s'allume en crème */
     const cr = fenetre(t, tMotMeme + 0.6, tJesusAvait - 0.2, 0.5, 0.6);
-    C.tetragramme(c, x, y, ta, sortie(entre(t, tConsonnes - 0.4, tConsonnes + 1.0)), {
-      alpha: al, couleur: cr > 0.5 ? COUL.creme : COUL.blanc, lueur: 18,
-      translit: tLettres.reduce((acc, tl) => acc + lisse((t - tl + 0.05) / 0.3) / 4, 0) * (1 - lisse(entre(t, tEglise - 0.5, tEglise + 0.1))),
-    });
+    C.tetragramme(c, x, y, ta, sortie(entre(t, tConsonnes - 0.4, tConsonnes + 1.0)), { alpha: al, couleur: cr > 0.5 ? COUL.creme : COUL.blanc, lueur: 18 });
+    /* Y, H, W, H : chaque lettre sous la sienne (comme o.translit de C.tetragramme), allumée quand la voix l'épelle,
+       et toutes quatre s'effacent ensemble */
+    const tr = 1 - lisse(entre(t, tEglise - 0.5, tEglise + 0.1));
+    if (tr > 0 && t > tLettres[0] - 0.2) {
+      c.save(); c.font = '500 ' + ta + 'px "Frank Ruhl Libre", serif';
+      const Lt = ['י', 'ה', 'ו', 'ה'].reduce((acc, l) => acc + c.measureText(l).width, 0) + ta * 0.12 * 3; c.restore();
+      ['Y', 'H', 'W', 'H'].forEach((l, i) => texte(c, l, x + Lt / 2 - Lt / 4 * (i + 0.5), y + ta * 0.62, { police: 'mono', taille: ta * 0.2, couleur: COUL.creme, espace: 2, alpha: tr * lisse((t - tLettres[i] + 0.05) / 0.3) }));
+    }
+    /* par respect pour sa sainteté, on cesse de le prononcer : il reste écrit, voilé */
+    etiq(c, 'PAR RESPECT POUR SA SAINTETÉ', x, y + 92, fenetre(t, Q('la sainteté de Dieu', 386), tCesse + 0.2, 0.5, 0.5), { taille: 21 });
+    etiq(c, 'ON CESSE DE LE PRONONCER', x, y + 92, fenetre(t, tCesse + 0.4, tOnLisait + 0.2, 0.5, 0.6), { taille: 21, couleur: 'rgba(255,255,255,0.65)' });
     /* le sens de lecture */
     const sensA = fenetre(t, tTranscrit, tTetra, 0.5, 0.6);
-    etiq(c, '← SE LIT DE DROITE À GAUCHE', x, y + ta * 0.62 + 58, sensA * 0.8, { couleur: 'rgba(255,255,255,0.6)', taille: 15 });
+    etiq(c, '← SE LIT DE DROITE À GAUCHE', x, y + ta * 0.62 + 58, sensA * 0.8, { couleur: 'rgba(255,255,255,0.6)', taille: 21 });
   } });
 
   F.scene({ id: 'n-mots-nom', t0: tTetra - 0.2, t1: tEglise - 0.2, fonduEntree: 0.4, fonduFin: 0.7, dessine(c, s) {
@@ -585,7 +599,7 @@ window.MOISE = (function () {
 
   /* près de 6 800 fois : 6 800 points, un par occurrence, qui se posent derrière le Nom */
   const POINTS = (function () { const g = C.graine(6800), P = []; for (let j = 0; j < 68; j++) for (let i = 0; i < 100; i++) P.push([170 + i * 15.8 + (g() - 0.5) * 3, 220 + j * 6.9 + (g() - 0.5) * 2, g()]); return P; })();
-  F.scene({ id: 'n-6800', t0: tFrequent - 0.1, t1: tEglise - 0.3, fonduEntree: 0.5, fonduFin: 0.8, dessine(c, s) {
+  F.scene({ id: 'n-6800', t0: tFrequent - 0.1, t1: tEglise + 0.5, fonduEntree: 0.5, fonduFin: 0.7, dessine(c, s) {
     const t = s.t;
     const pr = doux(entre(t, tFrequent + 0.4, f6800));
     const n = Math.floor(POINTS.length * pr);
@@ -594,7 +608,7 @@ window.MOISE = (function () {
     c.restore();
     const a = lisse(entre(t, t6800 - 0.1, t6800 + 0.5));
     ligneMixte(c, 960, 770, [{ t: 'près de  ', police: 'inter', taille: 34, couleur: ATT }, { t: '6\u202f800 fois', police: 'cormorant', poids: 600, taille: 88, couleur: COUL.creme, lueur: 10 }], a);
-    etiq(c, 'LE NOM LE PLUS FRÉQUENT DE L’ANCIEN TESTAMENT', 960, 830, lisse(entre(t, tFrequent + 0.6, tFrequent + 1.2)), { couleur: 'rgba(255,255,255,0.65)', taille: 16 });
+    etiq(c, 'LE NOM LE PLUS FRÉQUENT DE L’ANCIEN TESTAMENT', 960, 830, lisse(entre(t, tFrequent + 0.6, tFrequent + 1.2)), { couleur: 'rgba(255,255,255,0.65)', taille: 21 });
   } });
 
   /* ═══════════════ G · LES DEUX LECTURES : L'ÊTRE, LA PRÉSENCE (365,9 → 386) ═══════════════ */
@@ -656,13 +670,13 @@ window.MOISE = (function () {
       let cr = accent(t, m.t(), 1.8);
       if (i === 3) cr = Math.max(cr, fenetre(t, tLiturgie, tChemin, 0.4, 0.6));
       if (estK) cr = Math.max(cr, lisse(entre(t, tChemin + 0.4, tChemin + 1.2)));
-      etiq(c, m.langue, m.x, Y - 92, al * aa, { taille: 16 });
+      etiq(c, m.langue, m.x, Y - 92, al * aa, { taille: 21 });
       texte(c, m.mot, m.x, Y, { police: m.pol, taille: m.taille, italique: m.italique, lueur: 8, alpha: a * aa, couleur: versCreme(cr) });
       if (m.tr) texte(c, m.tr, m.x, Y + 50, { police: 'literata', italique: true, taille: 30, alpha: a * aa * 0.85 });
       if (m.fr) texte(c, m.fr, m.x, Y + 92, { police: 'inter', taille: 28, alpha: lisse(entre(t, m.tfr(), m.tfr() + 0.4)) * aa, couleur: ATT });
-      if (i > 0) { const p = MAILLONS[i - 1]; fleche(c, [p.x + 140, Y - 18], [m.x - 150, Y - 18], sortie(entre(t, m.tl(), m.t())), { alpha: 0.6 * (1 - 0.5 * recul) }); }
+      if (i > 0) { const p = MAILLONS[i - 1], lp = F.largeur(c, p.mot, { police: p.pol, taille: p.taille, italique: p.italique }) / 2, lm = F.largeur(c, m.mot, { police: m.pol, taille: m.taille, italique: m.italique }) / 2; fleche(c, [p.x + lp + 24, Y - 18], [m.x - lm - 24, Y - 18], sortie(entre(t, m.tl(), m.t())), { alpha: 0.6 * (1 - 0.5 * recul) }); }
     });
-    etiq(c, 'ET LA LITURGIE DE L’ÉGLISE', 1590, Y + 60, lisse(entre(t, tLiturgie + 0.3, tLiturgie + 0.9)) * (1 - 0.55 * recul), { taille: 15 });
+    etiq(c, 'ET LA LITURGIE DE L’ÉGLISE', 1590, Y + 60, lisse(entre(t, tLiturgie + 0.3, tLiturgie + 0.9)) * (1 - 0.55 * recul), { taille: 21 });
     /* Kyrios conduit à « Jésus est Seigneur » (1 Corinthiens 12:3) */
     const k = sortie(entre(t, tApotres, tJesusSeigneur));
     trace(c, [[760, Y + 66], [760, Y + 150]], k, { epaisseur: 2, couleur: COUL.creme, alpha: 0.9, lueur: 8 });
@@ -680,12 +694,13 @@ window.MOISE = (function () {
     const a = lisse(entre(t, fJean + 0.1, fJean + 0.7));
     trace(c, [[960, 520], [960, 590]], sortie(entre(t, fJean + 0.1, fJean + 0.8)), { epaisseur: 1.6, couleur: COUL.creme, alpha: 0.8, lueur: 6 });
     texte(c, '« Je Suis »', 960, 650, { police: 'literata', italique: true, taille: 44, alpha: a, couleur: COUL.creme, lueur: 8 });
-    etiq(c, 'LE NOM DONNÉ À MOÏSE · EXODE 3:14', 960, 698, a, { taille: 15 });
+    etiq(c, 'LE NOM DONNÉ À MOÏSE · EXODE 3:14', 960, 698, a, { taille: 21 });
   } });
 
   /* ═══════════════ PHILIPPIENS 2:9-11 ═══════════════ */
   const tPh = Q('C’est pourquoi Dieu l’a', 429), fPh = FD('à la gloire de Dieu le Père', 444), tLeNom = Q('Le Nom que le Dieu unique');
-  const CIT_PH = { texte: '« C’est pourquoi Dieu l’a souverainement élevé et lui a donné le Nom qui est au-dessus de tout nom, afin qu’au nom de Jésus tout genou fléchisse, au ciel, sur la terre et sous la terre, et que toute langue proclame : “Jésus Christ est Seigneur”, à la gloire de Dieu le Père. »', debut: 'C’est pourquoi Dieu l’a', apres: 429, ref: 'Philippiens 2:9-11', x: 960, y: 420, largeur: 1360, taille: 42 };
+  const CIT_PH = { texte: '« C’est pourquoi Dieu l’a souverainement élevé et lui a donné le Nom qui est au-dessus de tout nom, afin qu’au nom de Jésus tout genou fléchisse, au ciel, sur la terre et sous la terre, et que toute langue proclame : “Jésus Christ est Seigneur”, à la gloire de Dieu le Père. »', debut: 'C’est pourquoi Dieu l’a', apres: 429, ref: 'Philippiens 2:9-11', x: 960, y: 420, largeur: 1360, taille: 42,
+    _lignes: ['« C’est pourquoi Dieu l’a souverainement élevé', 'et lui a donné le Nom qui est au-dessus de tout nom,', 'afin qu’au nom de Jésus tout genou fléchisse,', 'au ciel, sur la terre et sous la terre,', 'et que toute langue proclame : “Jésus Christ est Seigneur”,', 'à la gloire de Dieu le Père. »'] };
   F.scene({ id: 'n-phil', t0: tPh - 0.9, t1: fPh + 1.5, fonduEntree: 0.6, fonduFin: 0.8, dessine(c, s) { F.citation(c, s.t, CIT_PH); } });
 
   /* ═══════════════ LA FIN : le Nom reconnu au Fils (447 → 456) ═══════════════
@@ -695,7 +710,7 @@ window.MOISE = (function () {
   F.scene({ id: 'n-fin', t0: fPh + 2.0, t1: 455.62, fonduEntree: 0.5, fonduFin: 0.55, dessine(c, s) {
     const t = s.t;
     C.tetragramme(c, 960, 270, 170, sortie(entre(t, fPh + 2.0, fPh + 2.9)), { lueur: 18 });
-    etiq(c, 'LE NOM QUE LE DIEU UNIQUE NE PARTAGE AVEC PERSONNE', 960, 362, lisse(entre(t, fPh + 2.4, fPh + 3.0)), { taille: 16 });
+    etiq(c, 'LE NOM QUE LE DIEU UNIQUE NE PARTAGE AVEC PERSONNE', 960, 362, lisse(entre(t, fPh + 2.4, fPh + 3.0)), { taille: 21 });
     /* le Nom descend jusqu'au Fils */
     trace(c, [[960, 392], [960, 480]], sortie(entre(t, tNT, tFils + 0.3)), { epaisseur: 2, couleur: COUL.creme, alpha: 0.9, lueur: 10 });
     texte(c, 'Jésus est Seigneur', 960, 560, { police: 'cormorant', poids: 600, taille: 84, couleur: COUL.creme, lueur: 12, prog: sortie(entre(t, tJS2 - 0.1, tJS2 + 0.7)) });

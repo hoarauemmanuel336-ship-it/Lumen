@@ -1,8 +1,17 @@
 # Main 2 · « Un Nom donné » (234,32 → 456,06 s) · carnet
 
 ## Où j'en suis
-Étape 2 : composition. Toutes les scènes A → fin sont écrites et regardées une première fois (images clés) ; corrigé : Moïse (jambes, pieds, voile, silhouette pleine), troupeau (moutons à queue grasse, chèvres, deux poses, silhouettes pleines), montagne de granit dentelée, chemin vers l'Égypte derrière le troupeau, bord droit du paysage fondu au noir, 6 800 (chiffre fixe, plus de compteur), arc « pour toujours », Jean 8:58 sur une ligne, Philippiens / fin sans chevauchement, Nom qui monte après le bandeau.
-Reste : la pellicule complète à 1 s (planches dans /tmp/main-2/pl), puis les passages fins ; retirer `window.__main2` (outil de test) avant de rendre ; le compte rendu.
+Partie terminée et regardée (pellicule entière à 1,5 s, 236,5 → 457, puis chaque correction revue ; deux images en téléphone tenu droit). Compte rendu rendu à l'IA principale. Rien ne reste, sauf ce que l'IA principale demandera.
+
+### Ce que j'ai composé (parties/20-un-nom-donne.js)
+- A (237,45 → 247,4) : une personne (C.homme), « un nom » relié à elle (QUI IL EST), « se laisser connaître » / « accepter d'être appelé », des ondes qui viennent l'appeler.
+- B (247,6 → 251) : la carte, Horeb en crème, plongée sur ce point.
+- Paysage de l'Horeb (250,7 → 324) : massif de granit dentelé, Moïse qui marche puis s'arrête, troupeau (moutons à queue grasse, chèvres), le buisson qui paraît (254,2) et prend feu (254,85), branches intactes ; ondes crème du feu vers Moïse (« Dieu l'appelle »). Le paysage recule à gauche pour Exode 3:7, revient, Moïse se tourne vers l'Égypte (chemin en pointillé derrière le troupeau), puis se retourne vers le buisson (« Alors Moïse lui demande son nom »), puis recule pour Exode 3:13-15.
+- Exode 3:12 « Je serai avec toi » (en haut à gauche), Exode 3:13, 3:14, 3:15 en trois volets ; coupes de lignes faites à la main (o._lignes).
+- F : trois places numérotées (« trois paroles »), puis FORMULE / NOM / NOM PROPRE (« Le Seigneur », relié à Abraham, Isaac, Jacob) ; à « En hébreu » le bandeau monte et יהוה s'écrit ; Y H W H un à un ; « ← SE LIT DE DROITE À GAUCHE » ; le tétragramme (grec τετραγράμματον, *tetragrammaton*) ; היה *hayah* « être » ; « Je suis » / « Il est » ; 6 800 points et « près de 6 800 fois ».
+- G : le Nom (960, 250, 160) ; son être (il est par lui-même ; tout le reste reçoit d'exister : de petites choses en pointillé qui deviennent pleines, reliées par un fil crème, sans source) ; sa présence (« Je serai avec toi », même forme qu'en D) ; l'arc crème « pour toujours ».
+- H : PAR RESPECT POUR SA SAINTETÉ, ON CESSE DE LE PRONONCER (le Nom se voile) ; la chaîne אדני → Κύριος → Dominus → le Seigneur (+ liturgie).
+- I : Κύριος en crème → « Jésus est Seigneur » (1 Corinthiens 12:3), le Nom en crème ; Jean 8:58 et le rappel « Je Suis » (Exode 3:14) ; Philippiens 2:9-11 ; fin : le Nom, « Jésus est Seigneur », « Dieu avec le Père », fondu au noir à 456,2.
 
 ## Figures partagées (pour les mains 3 et 4, et pour commun.js)
 
@@ -10,9 +19,9 @@ Reste : la pellicule complète à 1 s (planches dans /tmp/main-2/pl), puis les p
 - `MOISE.berger(c, x, y, h, prog = 1, o)` : berger de profil (voile tenu par un cordon, barbe, manteau sur tunique à mi-mollet, ceinture nouée, sandales, long bâton tenu au poing). Pieds en (x, y), hauteur h (canon de 8 têtes). `o.sens` 1 = regarde à droite, −1 = à gauche ; `o.marche` (phase, en pas) et `o.pas` (0 → 1) pour marcher ; `o.tete` inclinaison de la tête en radians (+ = vers le bas) ; `o.alpha`, `o.couleur`, `o.lueur`, `o.epaisseur`, `o.baton` (false pour l'ôter). Tourné vers l'Égypte : `sens: -1`.
 - `MOISE.fente(c, x, y, h, prog = 1, o)` : le rocher de granit fendu (plein, il cache ce qui est derrière), et Moïse tout petit dans la fente, tête inclinée (hauteur 0,1 h). (x, y) = pied de la fente, h = hauteur du rocher. `o.tete` (0,42 par défaut), `o.sens`, `o.alpha`.
 
-**La case FORMULE** (« Je suis celui qui suis ») : Literata italique, 44 px, blanc (crème le temps que la voix la dit), guillemets « » ; étiquette « 1 · UNE FORMULE » en JetBrains Mono 16 px, crème, espacement 4, 48 px sous la ligne de base. Place dans ma scène : x 420, y 380 (puis bandeau en haut à 72 %).
+**La case FORMULE** (« Je suis celui qui suis ») : Literata italique, 44 px, blanc (crème le temps que la voix la dit), guillemets « » ; étiquette « 1 · UNE FORMULE » en JetBrains Mono 20 px, crème, espacement 4, 50 px sous la ligne de base. Place dans ma scène : x 420, y 380 (puis bandeau en haut à 72 %).
 
-**Le Nom en I (fin de partie)** : C.tetragramme(c, 960, 270, 170) ; dessous « le Nom au-dessus de tout nom » (mono 16 crème, y 362) ; un trait crème vertical de y 392 à 480 ; « Jésus est Seigneur » en Cormorant Garamond 600, 84 px, crème, lueur 12, centré en (960, 560) ; « Dieu avec le Père » en Inter 36 blanc, (960, 630).
+**Le Nom en I (fin de partie)** : C.tetragramme(c, 960, 270, 170) ; dessous « LE NOM QUE LE DIEU UNIQUE NE PARTAGE AVEC PERSONNE » (mono 21 crème, y 362) ; un trait crème vertical de y 392 à 480 ; « Jésus est Seigneur » en Cormorant Garamond 600, 84 px, crème, lueur 12, centré en (960, 560) ; « Dieu avec le Père » en Inter 36 blanc, (960, 630).
 Ailleurs le Nom est en (960, 440) taille 210 (il s'écrit, « En hébreu »), puis (960, 250) taille 160 (les deux lectures, Adonaï → le Seigneur).
 
 ## Note d'intention
