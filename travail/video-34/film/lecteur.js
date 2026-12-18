@@ -11,6 +11,20 @@
   const $ = s => document.querySelector(s);
   const lect = $('#lecteur'), toile = $('#toile'), ctx = toile.getContext('2d');
   const voix = $('#voix'), st = $('#soustitres'), barre = $('#barre');
+  /* la voix intégrée : décodée par morceaux en un fichier en mémoire, que la balise
+     audio lit comme un vrai fichier (chargement rapide, déplacement immédiat) */
+  const donnees = document.getElementById('voix-donnees');
+  if (donnees) {
+    const b = donnees.textContent.replace(/\s+/g, ''), morceaux = [], pas = 1 << 20;
+    for (let i = 0; i < b.length; i += pas) {
+      const s = atob(b.slice(i, i + pas)), u = new Uint8Array(s.length);
+      for (let k = 0; k < s.length; k++) u[k] = s.charCodeAt(k);
+      morceaux.push(u);
+    }
+    donnees.remove();
+    voix.src = URL.createObjectURL(new Blob(morceaux, { type: 'audio/mpeg' }));
+    voix.load();
+  }
   const ligne = $('#ligne'), rempli = $('#rempli'), bulle = $('#bulle');
   const temps = $('#temps'), nomPartie = $('#partie');
 

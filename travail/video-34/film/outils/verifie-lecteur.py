@@ -47,7 +47,7 @@ async def main():
         for T in (10, 250, 705, 1100):
             await p.evaluate(f'FILM.montre({T})'); await p.wait_for_timeout(150)
             st = await p.evaluate('document.querySelector("#soustitres").textContent')
-            dit = [w['m'] for w in M if w['t'] <= T <= w['f'] + 0.05]
+            dit = [w['m'] for w in M if w['t'] <= T and re.search(r'\w', w['m'])]
             mot = re.sub(r'[^\w’\'-]', '', dit[-1]) if dit else ''
             ok(f'sous-titre à {T} s contient le mot dit', mot and mot in st.replace('\u00a0', ' '), f'« {mot} » dans « {st[:70]}… »')
         # 5. ligne de progression
