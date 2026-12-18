@@ -12,6 +12,10 @@ netlify/edge-functions/fichiers.js).
 · Les diagrammes des vues d'ensemble d'Étude (espèce « diagramme ») vont
   dans diagrammes/, une fois vérifiés contre le catalogue que porte la
   branche (parcours/diagrammes.json) : le fichier y est nommé.
+· Les vidéos des vues d'ensemble d'Étude (espèce « video ») vont dans
+  videos/, de la même façon : le fichier est nommé au catalogue, à sa
+  paire (« video »). Une vidéo porte souvent le nom du diagramme de sa
+  paire : chacun a alors son sous-dossier dans envoi/.
 · La méditation du jour écrite par la tâche programmée de Claude (espèce
   « meditation ») va dans meditations/, telle quelle : un fichier
   AAAA-MM-JJ.json, pour aujourd'hui ou demain à La Réunion, avec son titre,
@@ -107,6 +111,15 @@ def diagramme_verifie(nom, catalogue):
     noms = [p.get('diagramme') for b in catalogue.get('blocs', []) for t in b.get('themes', []) for p in t.get('paires', [])]
     if nom not in noms:
         sys.exit(f'« {nom} » n’est pas nommé au catalogue des vues d’ensemble (parcours/diagrammes.json).')
+
+
+def video_verifiee(nom, catalogue):
+    """une vidéo n'entre dans le coffre que si elle est nommée au catalogue des vues d'ensemble"""
+    if not re.fullmatch(NOM, nom):
+        sys.exit(f'« {nom} » : nom de fichier de vidéo refusé (lettres, chiffres, points, tirets).')
+    noms = [p.get('video') for b in catalogue.get('blocs', []) for t in b.get('themes', []) for p in t.get('paires', [])]
+    if nom not in noms:
+        sys.exit(f'« {nom} » n’est pas nommée au catalogue des vues d’ensemble (parcours/diagrammes.json).')
 
 
 def texte_corrige(f, nom):
@@ -221,10 +234,10 @@ def main():
         if not nom or not os.path.isfile(f):
             sys.exit(f'Fichier introuvable dans envoi/ : « {nom} »')
         # un fichier ne va qu'à une place : un diagramme porte souvent le nom
-        # du fichier de cours de son thème, et un seul fichier nommé deux fois
-        # (diagramme et cours) mettrait le cours à la place du diagramme
+        # du fichier de cours de son thème, une vidéo celui de son diagramme,
+        # et un seul fichier nommé deux fois mettrait l'un à la place de l'autre
         if os.path.normpath(f) in deja:
-            sys.exit(f'« {e.get("fichier")} » est nommé deux fois dans envoi.json : rangez le diagramme et le cours de même nom dans deux sous-dossiers (envoi/diagrammes/, envoi/cours/).')
+            sys.exit(f'« {e.get("fichier")} » est nommé deux fois dans envoi.json : rangez les fichiers de même nom dans des sous-dossiers (envoi/cours/, envoi/diagrammes/, envoi/videos/).')
         deja.add(os.path.normpath(f))
         espece = e.get('espece')
         if espece == 'cours':
@@ -236,6 +249,10 @@ def main():
             vues = vues or json.load(open('parcours/diagrammes.json', encoding='utf-8'))
             diagramme_verifie(nom, vues)
             places.append((f, f'diagrammes/{nom}'))
+        elif espece == 'video':
+            vues = vues or json.load(open('parcours/diagrammes.json', encoding='utf-8'))
+            video_verifiee(nom, vues)
+            places.append((f, f'videos/{nom}'))
         elif espece == 'saint':
             places += saint_verifie(f, nom)
         elif espece == 'meditation' and e.get('texte'):
@@ -248,7 +265,7 @@ def main():
             if e.get('prolonger'):
                 prolonge = (datetime.date.fromisoformat(nom[:10]) + datetime.timedelta(days=1)).isoformat()
         else:
-            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « diagramme », « meditation » ou « saint »)')
+            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « diagramme », « video », « meditation » ou « saint »)')
     for j in effaces:
         for cle in (f'meditations/{j}.json', f'meditations/{j}.mp3', f'meditations/essais/{j}.json'):
             if existe(cle):

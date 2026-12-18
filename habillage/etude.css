@@ -21,6 +21,9 @@ html:root body .res-plein-acts{
   left:max(16px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));
   background:var(--h-or-plein);border-radius:999px;box-shadow:0 6px 22px rgba(0,0,0,.6);
 }
+/* pendant une vidéo, le bandeau monte en haut : la barre de lecture du
+   film est en bas (pages/etude.js, LES VIDÉOS) */
+html:root body.et-video .res-plein-acts{bottom:auto;top:calc(12px + env(safe-area-inset-top,0px))}
 html:root body .res-plein-acts .res-plein-x{position:static;box-shadow:none;border-radius:0}
 html:root body .res-plein-acts .res-plein-x:first-child{padding:10px 14px 10px 20px}
 html:root body .res-plein-acts .res-plein-bible{padding:10px 16px;position:relative}

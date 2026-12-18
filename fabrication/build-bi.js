@@ -1003,7 +1003,7 @@ function divisionsDuParcours() {
 /* Les vues d'ensemble (onglet d'Étude, voir pages/etude.js) : les paires
    diagramme-vidéo de chaque thème, d'après parcours/diagrammes.json, qui
    suit le découpage de documentation/diagrammes-videos.md. Chaque fichier
-   de diagramme nommé se vérifie (nom sûr, un seul usage). */
+   de diagramme ou de vidéo nommé se vérifie (nom sûr, un seul usage). */
 function diagrammesDuParcours() {
   if (!fs.existsSync('parcours/diagrammes.json')) return { blocs: [] };
   const d = JSON.parse(fs.readFileSync('parcours/diagrammes.json', 'utf8'));
@@ -1025,6 +1025,13 @@ function diagrammesDuParcours() {
     if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(p.diagramme)) throw new Error('diagrammes : nom de fichier refusé, ' + p.diagramme);
     if (vus.has(p.diagramme)) throw new Error('diagrammes : fichier nommé deux fois, ' + p.diagramme);
     vus.add(p.diagramme);
+  }
+  const vuesV = new Set();
+  for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
+    if (!p.video) continue;
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(p.video)) throw new Error('vidéos : nom de fichier refusé, ' + p.video);
+    if (vuesV.has(p.video)) throw new Error('vidéos : fichier nommé deux fois, ' + p.video);
+    vuesV.add(p.video);
   }
   return d;
 }

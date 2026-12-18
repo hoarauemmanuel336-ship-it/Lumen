@@ -24,6 +24,8 @@ Sur le site, les paires se rangent dans l'onglet « Vues d'ensemble » du parcou
 
 Un diagramme fait se nomme d'après son thème (`94-la-priere.html` pour la paire unique du thème 94 ; pour un thème à plusieurs paires, le numéro du thème suivi du sujet de la paire). Il s'inscrit à sa paire dans le catalogue, puis s'envoie au coffre avec l'espèce « diagramme » (`documentation/donnees.md`), dans le même mouvement que le dépôt du catalogue.
 
+Une vidéo faite se nomme comme le diagramme de sa paire. Elle s'inscrit à sa paire dans le catalogue (`"video"`), puis s'envoie au coffre avec l'espèce « video », dans son propre sous-dossier de l'envoi, dans le même mouvement que le dépôt du catalogue. Sur le site, elle s'ouvre en plein écran depuis la page des vues de son thème (`#vi/fichier`), servie par le coffre à `/parcours/videos/`, avec son propre lecteur ; le bandeau d'Étude (retour, Bible, IA) monte alors en haut de l'écran pour laisser libre la barre de lecture du film.
+
 ## Faire un diagramme
 
 Un diagramme se fait avec la skill diagrammes-interactifs d'Emmanuel, à partir du cours de son thème : le cours se reprend dans le coffre par une branche `demande/…` (`documentation/donnees.md`), et le diagramme en donne la vue d'ensemble. Il suit les règles du contenu du site (`CLAUDE.md`) : doctrine catholique, versets cités depuis la Chérubin (`contenu/bible.json`), en italique entre guillemets, la référence en gras après, typographie française. Ses textes passent par la skill humaniser, puis un seul agent relit le fond, et l'IA corrige elle-même. Avant tout envoi, Emmanuel voit des captures, sur ordinateur et sur téléphone, et donne son « dépose-le ».
@@ -190,7 +192,7 @@ Environ 173 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre
 
 Les vidéos se font dans l'ordre ci-dessous, arrêté avec Emmanuel le 18 décembre 2026. Les 173 vidéos ont été rangées deux fois : une fois selon ce que le grand public appréciera le plus, une fois selon les sujets les plus difficiles à comprendre. La liste alterne entre les deux : une vidéo « grand public », puis une vidéo « difficile », et ainsi de suite jusqu'à la dernière. Quand une vidéo a besoin d'une autre pour être comprise (la grâce avant ses controverses, la Genèse avant l'Exode, l'Incarnation avant le dogme christologique…), la seconde vient d'abord, à la place que la première aurait prise. La synthèse de toute la foi ferme la liste.
 
-La vidéo suivante est toujours la première de la liste qui n'a pas encore son fichier dans le catalogue (`parcours/diagrammes.json`, champ `"video"`).
+Cet ordre vaut par défaut. Quand Emmanuel, ou l'ami qui l'aide, demande une vidéo sur un sujet précis, elle se fait aussitôt, hors de l'ordre ; une fois faite, elle compte comme faite dans la liste. La vidéo suivante est toujours la première de la liste qui n'a pas encore son fichier dans le catalogue (`parcours/diagrammes.json`, champ `"video"`).
 
 1. La Passion (thème 48, grand public)
 2. Ce qu’est la grâce et ses formes (La grâce, thème 52, difficile)

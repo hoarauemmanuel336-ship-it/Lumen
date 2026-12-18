@@ -861,10 +861,16 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     try{const n=decodeURIComponent(m[1]);return (typeof THEMES_COURS==='object'&&THEMES_COURS[n])?n:'';}catch(_){return '';}
   }
   /* « #v » : le parcours sur l'onglet des vues d'ensemble ; « #vt/NN » : la
-     page des vues du thème NN ; « #d/fichier » : un diagramme */
+     page des vues du thème NN ; « #d/fichier » : un diagramme ; « #vi/fichier » :
+     une vidéo */
   const vuesDuLien=()=>location.hash==='#v';
   function diagrammeDuLien(){
     const m=/^#d\/(.+)$/.exec(location.hash||'');
+    if(!m)return '';
+    try{const n=decodeURIComponent(m[1]);return /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(n)?n:'';}catch(_){return '';}
+  }
+  function videoDuLien(){
+    const m=/^#vi\/(.+)$/.exec(location.hash||'');
     if(!m)return '';
     try{const n=decodeURIComponent(m[1]);return /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(n)?n:'';}catch(_){return '';}
   }
@@ -884,7 +890,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      nouvel onglet (commun/cadre.js) */
   function liensDe(o){
     const base=location.origin+location.pathname;
-    return {cours:base+'#c/',sujet:base+'#s/',ici:o.genre==='cours'?base+'#c/'+encodeURIComponent(o.fichier):o.genre==='diagramme'?base+'#d/'+encodeURIComponent(o.fichier):base,ancres:o.genre==='cours'};
+    return {cours:base+'#c/',sujet:base+'#s/',ici:o.genre==='cours'?base+'#c/'+encodeURIComponent(o.fichier):o.genre==='diagramme'?base+'#d/'+encodeURIComponent(o.fichier):o.genre==='video'?base+'#vi/'+encodeURIComponent(o.fichier):base,ancres:o.genre==='cours'};
   }
   /* Un coffre qui ne répond pas ne laisse pas tourner le cercle sans fin :
      au bout de vingt-cinq secondes, le contenu dit qu'il n'a pas pu être
@@ -1053,6 +1059,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   }
   function ferme(){
     if(!OUVERT)return;
+    if(OUVERT.genre==='video')document.body.classList.remove('et-video');
     pousse();
     if(OUVERT.doux){try{OUVERT.doux.f.remove();}catch(_){} OUVERT.doux=null;}
     if(OUVERT.genre==='parcours'&&OUVERT.f&&OUVERT.rendu){PARC=OUVERT;PARC.f.style.visibility='hidden';PARC.f.setAttribute('aria-hidden','true');}
@@ -1140,6 +1147,11 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if(vt){
       if(OUVERT&&OUVERT.id==='vt_'+vt)return;
       ferme(); montreVueTheme(vt); return;
+    }
+    const vi=videoDuLien();
+    if(vi){
+      if(OUVERT&&OUVERT.id==='vi_'+vi)return;
+      ferme(); montreVideo(vi); return;
     }
     const th=themeDuLien();
     if(th){
@@ -1519,7 +1531,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if(d.lvOngletCours){ versParcours(); return; }
     if(typeof d.lvDiagramme==='string'){ ouvreDiagramme(d.lvDiagramme); return; }
     if(typeof d.lvVueTheme==='string'){ ouvreVueTheme(d.lvVueTheme); return; }
-    if('lvVideo' in d){ avis('Les vidéos arrivent bientôt.'); return; }
+    if('lvVideo' in d){ if(typeof d.lvVideo==='string'&&d.lvVideo)ouvreVideo(d.lvVideo); else avis('Les vidéos arrivent bientôt.'); return; }
     if(typeof d.lvComplet==='string'){ if(o.leger&&o.rendu)passeAuComplet(o,/^[A-Za-z0-9_-]{0,80}$/.test(d.lvComplet)?d.lvComplet:''); return; }
     if(typeof d.lvCours==='string'&&d.lvCoursPlace&&typeof d.lvCoursLettre==='string'){ ouvreALaPlace(d.lvCours,d.lvCoursLettre); return; }
     if(typeof d.lvCours==='string'){ ouvreCours(d.lvCours,typeof d.lvCoursAncre==='string'?d.lvCoursAncre:'',typeof d.lvCoursLettre==='string'?d.lvCoursLettre:'',Math.max(0,Math.round(+d.lvSom||0))); return; }
@@ -1737,6 +1749,41 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     history.pushState(pas('diagramme'),'','#d/'+encodeURIComponent(f));
     montre();
   }
+  /* ── LES VIDÉOS ──
+     Une vidéo est une page qui porte son film, sa voix et son propre
+     lecteur (skill video-animee) : elle s'ouvre en plein écran telle
+     quelle, servie par le coffre (/parcours/videos/), sans le zoom ni la
+     taille du texte des cours, que son lecteur règle lui-même. Elle peut
+     passer en plein écran et faire basculer le téléphone en largeur. Le
+     bandeau d'Étude (retour, Bible, IA) monte en haut de l'écran pendant
+     la vidéo, pour laisser libre la barre de lecture du film, en bas. */
+  function ouvreVideo(f){
+    if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(f))return;
+    history.pushState(pas('video'),'','#vi/'+encodeURIComponent(f));
+    montre();
+  }
+  function montreVideo(f){
+    let titre='Vidéo',theme=null;
+    for(const b of VUES_BLOCS())for(const t of b.themes)for(const p of t.paires)if(p.video===f){titre=p.titre;theme=t;}
+    const o={id:'vi_'+f.replace(/\.html$/,''),genre:'video',fichier:f,titre};
+    const v=document.createElement('iframe');
+    v.className='res-plein et-video-f';
+    v.setAttribute('sandbox','allow-scripts allow-same-origin allow-orientation-lock allow-popups allow-popups-to-escape-sandbox');
+    v.setAttribute('allow','fullscreen; autoplay; screen-wake-lock');
+    v.setAttribute('allowfullscreen','');
+    v.setAttribute('referrerpolicy','no-referrer');
+    v.setAttribute('title',titre);
+    v.src='/parcours/videos/'+encodeURIComponent(f);
+    o.code='<h1>'+esc(titre)+'</h1>'+(theme?'<p>Vidéo du thème « '+esc(theme.titre)+' » d’Étude.</p>':'');
+    o.f=v;
+    OUVERT=o;
+    document.body.classList.add('et-video');
+    acts.parentNode.insertBefore(v,attente||acts);
+    attend();
+    const fin=()=>{ if(OUVERT===o&&attente)attente.classList.add('fini'); };
+    v.addEventListener('load',fin,{once:true});
+    setTimeout(fin,25000);
+  }
   function versParcours(){
     if(dIci()&&history.state.etude==='vues'&&vuesDuLien()){history.back();return;}
     history.replaceState(surPlace(null),'',location.pathname+location.search);
@@ -1781,8 +1828,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       const a=ev.target.closest&&ev.target.closest('a.et-vp-b');
       if(!a)return;
       ev.preventDefault();
-      const f=a.getAttribute('data-d');
-      if(f)ouvreDiagramme(f); else avis('Les vidéos arrivent bientôt.');
+      const f=a.getAttribute('data-d'),v=a.getAttribute('data-v');
+      if(f)ouvreDiagramme(f); else if(v)ouvreVideo(v); else avis('Les vidéos arrivent bientôt.');
     });
     o.code='<h1>'+esc(t.titre)+'</h1>'+(t.d?'<p>'+esc(t.d)+'</p>':'')+'<ol>'+t.paires.map(p=>'<li>'+esc(p.titre)+(p.desc?' : '+esc(p.desc):'')+'</li>').join('')+'</ol>';
     o.f=d;
@@ -1843,12 +1890,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     const h=location.hash||'';
     if(/^#c\//.test(h)){const f=fichierDuLien();return f&&typeof THEMES_COURS==='object'&&THEMES_COURS[f]?{h:'#t/'+encodeURIComponent(f),g:'choix'}:{h:'',g:null};}
     if(/^#d\//.test(h)){const f=diagrammeDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.diagramme===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
+    if(/^#vi\//.test(h)){const f=videoDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.video===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
     if(/^#vt\//.test(h))return {h:'#v',g:'vues'};
     return {h:'',g:null};
   }
   function retour(){
     if(horsParcours()){
-      if(dIci()&&['cours','choix','vues','diagramme'].indexOf(history.state.etude)>=0){history.back();return;}
+      if(dIci()&&['cours','choix','vues','diagramme','video'].indexOf(history.state.etude)>=0){history.back();return;}
       const p=parentDuLien();
       history.replaceState(surPlace(p.g),'',location.pathname+location.search+p.h);
       montre();return;

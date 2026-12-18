@@ -10,6 +10,8 @@ recu/fiches.json qui dit lesquels ont été trouvés.
 · Diagrammes des vues d'ensemble (espèce « diagramme ») : « titres » nomme
   un fichier inscrit au catalogue parcours/diagrammes.json, pour corriger
   un diagramme en même temps que son cours (documentation/diagrammes-videos.md).
+· Vidéos des vues d'ensemble (espèce « video ») : de même, « titres » nomme
+  une vidéo inscrite au catalogue, pour la corriger.
 · Images d'un saint ou d'une fête (espèce « images-saint ») : « recherches »
   donne quelques recherches pour Wikimedia Commons ; le robot y prend les
   images candidates, en dépose une copie réduite dans recu/images/ et
@@ -32,11 +34,11 @@ if espece == 'cours':
     def cherche(tl):
         return [n for n in sommaire if n.casefold() == tl or n.casefold() == tl + '.html'] or \
                [n for n, s in sommaire.items() if any(tl in titre.casefold() for titre in s['cours'].values())]
-elif espece == 'diagramme':
+elif espece in ('diagramme', 'video'):
     catalogue = json.load(open('parcours/diagrammes.json', encoding='utf-8'))
-    faits = {pr['diagramme'] for b in catalogue['blocs'] for t in b.get('themes', [])
-             for pr in t.get('paires', []) if pr.get('diagramme')}
-    dossier = 'diagrammes'
+    faits = {pr[espece] for b in catalogue['blocs'] for t in b.get('themes', [])
+             for pr in t.get('paires', []) if pr.get(espece)}
+    dossier = 'diagrammes' if espece == 'diagramme' else 'videos'
 
     def cherche(tl):
         return [n for n in faits if n.casefold() == tl or n.casefold() == tl + '.html']
@@ -51,7 +53,7 @@ elif espece == 'meditation':
             return [n]
         return []
 else:
-    sys.exit(f'Espèce inconnue : {espece} (« cours », « diagramme » ou « meditation »)')
+    sys.exit(f'Espèce inconnue : {espece} (« cours », « diagramme », « video » ou « meditation »)')
 
 os.makedirs('recu', exist_ok=True)
 voulus, introuvables = [], []

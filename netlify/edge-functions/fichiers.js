@@ -13,7 +13,9 @@
    · /parcours/cours/<morceau>?lecon=<leçon> sert le morceau d'un cours
      avec sa seule leçon d'arrivée entière (voir sertLecon).
    · /parcours/diagrammes/<nom> sert les diagrammes des vues d'ensemble
-     d'Étude, rangés dans diagrammes/ du coffre.
+     d'Étude, rangés dans diagrammes/ du coffre, et /parcours/videos/<nom>
+     leurs vidéos, rangées dans videos/ : chaque vidéo est une page qui
+     porte son film et sa voix.
    · Un cours ouvert directement à son adresse (un lecteur
      venu d'un moteur de recherche, ou le moteur lui-même) reçoit en plus
      son titre, sa description et un lien vers le site (voir habille).
@@ -101,11 +103,13 @@ function ouvertSeul(req) {
 function tete(nom, dossier) {
   if (dossier === 'cours/') nom = themeDuMorceau(nom) || nom;
   const esc = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const cours = dossier === 'cours/', diagramme = dossier === 'diagrammes/';
-  const fiche = diagramme ? null : REFERENCEMENT.cours[nom];
-  const adresse = (cours ? '/parcours/cours/' : '/parcours/diagrammes/') + encodeURIComponent(nom);
-  const vers = (cours ? '/etude.html#c/' : '/etude.html#d/') + encodeURIComponent(nom);
-  const lien = `<style>#lv-lumen{position:fixed;left:18px;bottom:18px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#e6d0a0;color:#000;font:500 16px/1 "EB Garamond",Georgia,serif;letter-spacing:.01em;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.55)}#lv-lumen:hover{background:#f6efdc}#lv-lumen svg{flex:none}@media print{#lv-lumen{display:none}}</style>`
+  const cours = dossier === 'cours/', video = dossier === 'videos/';
+  const fiche = cours ? REFERENCEMENT.cours[nom] : null;
+  const adresse = (cours ? '/parcours/cours/' : video ? '/parcours/videos/' : '/parcours/diagrammes/') + encodeURIComponent(nom);
+  const vers = (cours ? '/etude.html#c/' : video ? '/etude.html#vi/' : '/etude.html#d/') + encodeURIComponent(nom);
+  /* le lien vers le site se pose en bas à gauche ; sur une vidéo, en haut,
+     pour laisser libre la barre de lecture du film */
+  const lien = `<style>#lv-lumen{position:fixed;left:18px;${video ? 'top' : 'bottom'}:18px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#e6d0a0;color:#000;font:500 16px/1 "EB Garamond",Georgia,serif;letter-spacing:.01em;text-decoration:none;box-shadow:0 6px 22px rgba(0,0,0,.55)}#lv-lumen:hover{background:#f6efdc}#lv-lumen svg{flex:none}@media print{#lv-lumen{display:none}}</style>`
     + `<script>addEventListener('DOMContentLoaded',function(){if(window.top!==window)return;var a=document.createElement('a');a.id='lv-lumen';a.href=${JSON.stringify(vers)};a.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg>Lire sur Lumen Veritatis';document.body.appendChild(a);});</script>`;
   return {
     titre: fiche ? `<title>${esc(fiche.titre)}</title>` : '',
@@ -277,14 +281,19 @@ export default async (req, context) => {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/diagrammes/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'diagrammes/');
   }
+  /* les vidéos des vues d'ensemble d'Étude (videos/ du coffre) */
+  if (url.pathname.startsWith('/parcours/videos/')) {
+    try { cle = decodeURIComponent(url.pathname.slice('/parcours/videos/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
+    return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'videos/');
+  }
   try { cle = decodeURIComponent(url.pathname.slice('/fichiers/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
   /* les anciens fichiers du coffre (pages, copies et médias des anciennes
      ressources et des anciens articles) sont à Emmanuel seul : la page les
-     demande avec son jeton de connexion, que Google vérifie ; les cours et
-     les diagrammes, eux, sont ouverts à tous. */
+     demande avec son jeton de connexion, que Google vérifie ; les cours,
+     les diagrammes et les vidéos, eux, sont ouverts à tous. */
   const u = await quiEst((req.headers.get('authorization') || '').replace(/^Bearer\s+/i, ''));
   if (!u || u.email !== PROPRIETAIRE || !u.verifie) return new Response('Accès réservé.', { status: 403, headers: { 'cache-control': 'no-store' } });
   return sert(req, cle);
 };
 
-export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*'] };
+export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*', '/parcours/videos/*'] };
