@@ -90,3 +90,8 @@ Deux figures sont composées par une main et reprises par une autre. La main qui
 - C.tetragramme prend `o.translitAlpha` : Y H W H s'éteignent ensemble.
 - window.MOISE (main 2) : `MOISE.berger(c, x, y, h, prog, o)` et `MOISE.fente(c, x, y, h, prog, o)` ; voir notes/main-2.md. Je le reporterai dans commun.js à la fin.
 - Mesures pour les autres mains (notes/main-2.md) : case FORMULE en Literata italique 44 px ; Nom final C.tetragramme(c, 960, 270, 170) ; « Jésus est Seigneur » en Cormorant 600, 84 px, crème, (960, 560).
+
+## À reprendre au tour de circulation (regard de l'IA principale)
+
+- Main 2, G (≈ 375 s) : la branche de gauche du Nom vient toucher « son être » juste au-dessus du « ê », qui semble porter un second accent. Arrêter la branche au-dessus du mot.
+- Main 2, B : la chèvre qui ressemble encore à un chien ou à un petit cheval (cornes recourbées vers l'arrière, barbiche, queue courte dressée, oreilles tombantes).
