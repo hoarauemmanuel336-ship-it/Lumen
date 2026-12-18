@@ -610,7 +610,7 @@
     const xm = mix(2010, 1760, arr), marche = arr < 1;
     const pm = suite(t, [[0, 'marche'], [U.eau + 2.6, { ...P.debout, tete: 0.4 }, 0.6], [U.jour + 0.6, 'marche', 0.5], [U.joies, 'genoux', 1.2]]);
     const xm2 = t > U.jour + 0.6 ? mix(1760, 1660, sortie(clamp((t - U.jour - 0.6) / 1.2))) : xm;
-    C.personne(c, xm2, SOL, 175, pm, { ...MOD, sens: -1, marche: (marche || (t > U.jour + 0.6 && t < U.joies + 0.6)) ? (t * 1.6) % 2 : undefined });
+    C.personne(c, xm2, SOL, 175, pm, { ...MOD, sens: -1, marche: (marche || (t > U.jour + 0.6 && t < U.joies + 0.6)) ? C.pas(2010 - xm2, 175) : undefined });
     /* le Christ, la source : l'eau jaillit à ses pieds et descend dans la terre */
     const vc = lisse((t - U.christ + 0.2) / 1.0);
     if (vc > 0) {
@@ -1353,9 +1353,13 @@
     maison(c, z, t);
     /* le pèlerin, sur le chemin du sanctuaire, son bâton à la main */
     const pk = clamp((t - U.sanctuaire + 0.4) / 5.5) * 0.4 + 0.42;
-    const ip = Math.floor(pk * (CHEMIN.length - 1)), pp = CHEMIN[ip];
-    const marche = t < U.arreter;
-    C.personne(c, pp[0], pp[1], 30 * mix(1, 0.75, pk), { ...P.berger }, { ...MOD, baton: true, lueur: 0, marche: marche ? (t * 1.4) % 2 : undefined });
+    /* sa place glisse le long du chemin, et son pas suit la distance faite depuis son départ */
+    const q = pk * (CHEMIN.length - 1), ip = Math.min(CHEMIN.length - 2, Math.floor(q)), e = q - ip;
+    const pp = [mix(CHEMIN[ip][0], CHEMIN[ip + 1][0], e), mix(CHEMIN[ip][1], CHEMIN[ip + 1][1], e)];
+    let fait = 0; for (let k = Math.floor(0.42 * (CHEMIN.length - 1)) + 1; k <= ip; k++) fait += Math.hypot(CHEMIN[k][0] - CHEMIN[k - 1][0], CHEMIN[k][1] - CHEMIN[k - 1][1]);
+    fait += e * Math.hypot(CHEMIN[ip + 1][0] - CHEMIN[ip][0], CHEMIN[ip + 1][1] - CHEMIN[ip][1]);
+    const marche = t < U.arreter, hp = 30 * mix(1, 0.75, pk);
+    C.personne(c, pp[0], pp[1], hp, { ...P.berger }, { ...MOD, baton: true, lueur: 0, marche: marche ? C.pas(fait, hp) : undefined });
     /* Dieu est partout : la lumière au-dessus de tout, qui atteint chaque lieu */
     const vd = lisse((t - U.partout) / 1.2);
     if (vd > 0) {

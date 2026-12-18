@@ -287,7 +287,7 @@
     return cles[cles.length - 1].slice(1, 4);
   }
   /* poser une marche le long du relief : de x0 à x1 entre t0 et t1 */
-  const marcheSur = (t, t0, t1, x0, x1) => { const u = clamp((t - t0) / (t1 - t0)); return { x: mix(x0, x1, u), en: u > 0 && u < 1, phase: (t - t0) * 1.7 }; };
+  const marcheSur = (t, t0, t1, x0, x1, h) => { const u = clamp((t - t0) / (t1 - t0)), x = mix(x0, x1, u); return { x, en: u > 0 && u < 1, phase: C.pas(Math.abs(x - x0), h, { total: Math.abs(x1 - x0) }) }; };
 
   window.JESUS = { gethsemani: P.gethsemani, peur: P.peur, rocher, olivier, crucifie, colombe, lampe, pain };
 
@@ -369,7 +369,7 @@
       /* des maisons d'un étage, à la mesure d'un homme : la porte un peu plus haute que lui */
       MAISONS_C.forEach(([x, w, h], i) => maison(c, x, Math.max(solY(x), solY(x + w)) + 4, w, h, { ep, alpha: montre(x), porte: true, portex: 0.18, fenetre: i !== 2 }));
       const [px0, pw0] = MAISONS_C[2], porteX = px0 + pw0 * 0.18 + 28;
-      const mJ = marcheSur(t, M.sortit - 0.2, M.prier - 0.6, porteX, -300), x = mJ.x;
+      const mJ = marcheSur(t, M.sortit - 0.2, M.prier - 0.6, porteX, -300, 190), x = mJ.x;
       if (t > M.sortit - 0.2) {
         /* il sort par la porte, marche, s'agenouille (les mains jointes), puis lève les mains */
         const k1 = clamp((t - (M.prier - 0.6)) / 0.6), k2 = clamp((t - (M.prier + 0.1)) / 0.8);
@@ -631,7 +631,7 @@
     /* la lumière du Père, présent dans le secret */
     const lp = lisse((t - E.present) / 1.5);
     /* la personne entre, ferme, s'agenouille ; puis ouvre les mains */
-    const mJ = marcheSur(t, E.entre - 0.6, E.ferme - 0.1, 600, 1330);
+    const mJ = marcheSur(t, E.entre - 0.6, E.ferme - 0.1, 600, 1330, 230);
     const ag = lisse((t - E.prie) / 1.0), mo = lisse((t - E.confiance) / 1.2);
     let pose = t < E.ferme - 0.1 ? 'marche' : C.pose('debout', 'genoux', ag);
     if (mo > 0) pose = C.pose(C.POSES.genoux, { ...C.POSES.genoux, tete: 0.05, bp: [0.75, 1.5, 1.6], ba: [0.68, 1.45, 1.55] }, mo);
@@ -796,7 +796,7 @@
     maison(c, 1380, solv(1500) + 4, 260, 210, { ep: 2, portex: 0.12 });
     olivier(c, 1780, solv(1780) + 3, 280, 12, { ep: 2, alpha: 0.8 });
     /* Marie marche vers elle ; Élisabeth sort à sa rencontre */
-    const mm = marcheSur(t, V.visite, V.chante + 0.6, 200, 1110), mg = lisse((t - V.magni) / 1.3);
+    const mm = marcheSur(t, V.visite, V.chante + 0.6, 200, 1110, 230), mg = lisse((t - V.magni) / 1.3);
     C.personne(c, mm.x, solv(mm.x), 230, mm.en ? 'marche' : C.pose('debout', 'orant', mg), MARIE({ marche: mm.en ? mm.phase : null, couleur: mg > 0.5 ? COUL.creme : COUL.blanc, lueur: 5 + mg * 6 }));
     const el = lisse((t - V.chante) / 1.2);
     C.personne(c, mix(1440, 1290, el), solv(mix(1440, 1290, el)), 220, C.pose({ ...C.POSES.debout, t: 0.14 }, { ...P.fiat, t: 0.16 }, mg), { habit: 'robe', tetiere: 'voile', sens: -1, alpha: el, marche: el > 0 && el < 1 ? t * 1.7 : null });

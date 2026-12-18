@@ -118,8 +118,8 @@
     genoux:      { t: 0.02, tete: 0.32, bp: [0.15, 2.45, 2.8], ba: [0.1, 2.4, 2.75], jp: [0.06, -1.63, 3.1], ja: [0.0, -1.57, 3.1] },
     /* à genoux, les mains levées et ouvertes */
     genouxOrant: { t: -0.04, tete: -0.2, bp: [2.2, 2.7, 2.85], ba: [2.0, 2.55, 2.7], jp: [0.06, -1.63, 3.1], ja: [0.0, -1.57, 3.1] },
-    /* prosterné, le front contre le sol, les mains posées devant la tête */
-    prosterne:   { t: 2.12, tete: 0.15, bp: [1.32, 1.57, 1.6], ba: [1.28, 1.55, 1.58], jp: [0.28, -1.86, 3.14], ja: [0.24, -1.84, 3.14] },
+    /* prosterné, le front contre le sol, les avant-bras posés à plat devant la tête */
+    prosterne:   { t: 2.12, tete: 0.15, bp: [0.95, 1.52, 1.57], ba: [0.9, 1.5, 1.55], jp: [0.28, -1.86, 3.14], ja: [0.24, -1.84, 3.14] },
     /* assis sur un siège bas, les mains sur les genoux : on écoute */
     assis:       { t: 0.06, tete: 0.12, bp: [0.25, 0.9, 1.2], ba: [0.2, 0.85, 1.15], jp: [1.45, -1.4, 0], ja: [1.4, -1.38, 0], siege: 1 },
     /* debout, tête basse, la main sur la poitrine (le collecteur d'impôts) */
@@ -149,6 +149,22 @@
     for (let k = 0; k <= 8; k++) { const q = ang - Math.PI * k / 8; pts.push([b[0] + Math.cos(q) * wb, b[1] + Math.sin(q) * wb]); }
     for (let k = 0; k <= 8; k++) { const q = ang - Math.PI - Math.PI * k / 8; pts.push([a[0] + Math.cos(q) * wa, a[1] + Math.sin(q) * wa]); }
     return pts;
+  }
+  /* lisser un contour (Chaikin) : chaque coin s'arrondit, sauf les points marqués « * »
+     (le bout du nez, la commissure, une pointe de cheveux) ; ouvert, il garde ses bouts */
+  function lisseForme(pts, n = 2, ferme = true) {
+    let P = pts.map(p => [p[0], p[1], p[2] === '*']);
+    for (let it = 0; it < n; it++) {
+      const R = [], N = P.length;
+      for (let i = 0; i < N; i++) {
+        const a = P[i], b = P[(i + 1) % N];
+        if (!ferme && i === N - 1) { R.push(a); break; }
+        if (a[2] || (!ferme && i === 0)) R.push(a); else R.push([a[0] * 0.75 + b[0] * 0.25, a[1] * 0.75 + b[1] * 0.25, false]);
+        if (!b[2] && !(!ferme && i === N - 2)) R.push([a[0] * 0.25 + b[0] * 0.75, a[1] * 0.25 + b[1] * 0.75, false]);
+      }
+      P = R;
+    }
+    return P.map(p => [p[0], p[1]]);
   }
   function ellipse(cx, cy, rx, ry, rot, n = 28) { const p = []; for (let k = 0; k < n; k++) { const q = k / n * Math.PI * 2; const x = Math.cos(q) * rx, y = Math.sin(q) * ry; p.push([cx + x * Math.cos(rot) - y * Math.sin(rot), cy + x * Math.sin(rot) + y * Math.cos(rot)]); } return p; }
   /* la géométrie d'une pose, en unités de taille, pied de référence sous la hanche */
@@ -220,7 +236,8 @@
       const pts = formes.map(f => f.map(E));
       c.save(); c.globalAlpha *= opt.alpha * lisse(pr);
       c.lineJoin = 'round'; c.strokeStyle = opt.couleur; c.lineWidth = opt.epaisseur * 2; c.shadowColor = opt.couleur; c.shadowBlur = opt.lueur;
-      for (const p of pts) { c.beginPath(); c.moveTo(p[0][0], p[0][1]); for (const q of p) c.lineTo(q[0], q[1]); c.closePath(); c.stroke(); }
+      /* tout le contour en un seul tracé : la lueur, qui coûte cher, ne se calcule qu'une fois */
+      c.beginPath(); for (const p of pts) { c.moveTo(p[0][0], p[0][1]); for (const q of p) c.lineTo(q[0], q[1]); c.closePath(); } c.stroke();
       c.shadowBlur = 0; c.fillStyle = '#000';
       for (const p of pts) { c.beginPath(); c.moveTo(p[0][0], p[0][1]); for (const q of p) c.lineTo(q[0], q[1]); c.closePath(); c.fill(); }
       c.restore();
@@ -275,21 +292,40 @@
     /* 3. la tête : un crâne ovale, le profil du front, du nez et du menton, sans traits */
     const tu2 = [Math.sin(S.ta), -Math.cos(S.ta)], tn2 = [-tu2[1], tu2[0]];
     const H = (s, w) => [S.tete[0] + tu2[0] * s * L.tete + tn2[0] * w * L.tete, S.tete[1] + tu2[1] * s * L.tete + tn2[1] * w * L.tete];
-    /* le crâne, puis de haut en bas le front, l'arcade, le nez, les lèvres, le menton */
-    const tete = [H(1.0, -0.1), H(0.92, 0.38), H(0.7, 0.7), H(0.42, 0.82), H(0.3, 0.8), H(0.16, 0.9), H(-0.04, 1.1), H(-0.12, 0.92), H(-0.26, 0.9), H(-0.36, 0.93), H(-0.44, 0.86), H(-0.6, 0.84), H(-0.78, 0.72), H(-0.88, 0.48), H(-0.92, 0.2), H(-0.98, -0.15), H(-0.82, -0.6), H(-0.3, -0.88), H(0.3, -0.86), H(0.78, -0.55)];
-    const cou = membre(S.epaule, S.cou, 0.032, 0.03);
-    const tetieres = [];
-    const barbe = o.barbe ? [H(-0.3, 0.9), H(-0.5, 0.92), H(-0.8, 0.86), H(-1.15, 0.62), H(-1.32, 0.3), H(-1.15, 0.0), H(-0.75, -0.15), H(-0.4, 0.2)] : null;
-    if (o.tetiere === 'voile') tetieres.push([H(1.12, -0.2), H(1.1, 0.4), H(0.75, 0.62), H(0.2, 0.55), H(-0.4, 0.5), H(-1.1, 0.35), H(-1.9, 0.05), H(-2.3, -0.5), H(-2.2, -1.05), H(-1.2, -1.1), H(-0.2, -1.05), H(0.65, -0.85)]);
-    if (o.tetiere === 'longs') tetieres.push([H(0.78, 0.62), H(1.06, 0.25), H(1.06, -0.3), H(0.75, -0.85), H(0.1, -1.08), H(-0.6, -1.12), H(-1.25, -1.0), H(-1.55, -0.72), H(-1.45, -0.45), H(-0.95, -0.42), H(-0.35, -0.3), H(0.25, 0.05), H(0.55, 0.45)]);
-    if (o.tetiere === 'cheveux') tetieres.push([H(1.08, -0.1), H(1.05, 0.5), H(0.72, 0.72), H(0.55, 0.3), H(0.4, -0.1), H(0.1, -0.5), H(-0.3, -0.75), H(-0.6, -0.86), H(-0.3, -1.02), H(0.4, -0.95), H(0.85, -0.65)]);
-    silhouette([cou], pr(0));
-    /* le voile ou les cheveux se posent derrière le profil, qui reste lisible */
-    if (tetieres.length) silhouette(tetieres, pr(0));
-    silhouette([tete], pr(0));
-    if (tetieres.length && o.tetiere === 'voile') { const bord = o.tetiere === 'voile' ? [H(1.12, -0.2), H(1.1, 0.4), H(0.75, 0.62), H(0.3, 0.62), H(-0.3, 0.55), H(-0.9, 0.4)] : [H(1.1, -0.1), H(1.0, 0.45), H(0.7, 0.62), H(0.4, 0.5)];
-      silhouette([bord.concat(tetieres[tetieres.length - 1].slice(6))], pr(0)); }
-    if (barbe) silhouette([barbe], pr(0.1));
+    /* La tête, le cou, les cheveux, la barbe et le voile forment UNE silhouette : un seul
+       contour extérieur, lissé, sans trait entre le crâne et ce qui le couvre (deux contours
+       superposés faisaient une crête sur le crâne et un masque sur le visage). Seule la
+       lisière des cheveux, de la barbe ou du voile se marque, d'un trait fin.
+       Repère (s, w) en demi-hauteurs de tête : s vers le haut, w vers l'avant ; l'oreille
+       est près de (0, 0), au-dessus du cou. Un point marqué « * » reste anguleux. */
+    const forme = (pts, n = 2) => lisseForme(pts, n).map(([s, w]) => H(s, w));
+    const TETE = [[1, 0.02], [0.95, 0.34], [0.82, 0.56], [0.64, 0.68], [0.47, 0.73, '*'], [0.36, 0.68], [0.24, 0.72], [0.1, 0.82], [0, 0.93, '*'], [-0.07, 0.86], [-0.1, 0.76, '*'],
+      [-0.17, 0.76], [-0.23, 0.8], [-0.29, 0.74, '*'], [-0.35, 0.77], [-0.43, 0.7, '*'], [-0.54, 0.74], [-0.66, 0.67], [-0.72, 0.5], [-0.66, 0.3], [-0.52, 0.06],
+      [-0.5, -0.14], [-0.48, -0.45], [-0.3, -0.7], [0, -0.82], [0.35, -0.78], [0.7, -0.55], [0.92, -0.24]];
+    const tete = forme(TETE), cou = membre(S.epaule, S.cou, 0.032, 0.03), formes = [cou, tete], lisieres = [];
+    if (o.tetiere === 'cheveux') {
+      const bord = [[-0.47, -0.4], [-0.12, -0.24], [0.12, 0.06], [0.4, 0.4], [0.66, 0.66]];
+      formes.push(forme([[0.66, 0.66, '*'], [0.85, 0.6], [1.0, 0.38], [1.08, 0.06], [1.04, -0.3], [0.87, -0.62], [0.55, -0.87], [0.12, -0.93], [-0.28, -0.82], [-0.5, -0.56], ...bord.slice(0, -1).map((p, i) => i ? p : [...p, '*'])]));
+      lisieres.push(bord);
+    }
+    if (o.tetiere === 'longs') {
+      const bord = [[-0.9, -0.22], [-0.45, -0.12], [-0.05, -0.1], [0.24, 0.14], [0.47, 0.42], [0.66, 0.64]];
+      formes.push(forme([[0.66, 0.64, '*'], [0.86, 0.57], [1.0, 0.36], [1.08, 0.04], [1.04, -0.32], [0.86, -0.66], [0.52, -0.9], [0.05, -0.98], [-0.45, -0.94], [-0.95, -0.92], [-1.38, -0.86], [-1.62, -0.7], [-1.64, -0.44, '*'], [-1.3, -0.3], ...bord.slice(0, -1)]));
+      lisieres.push(bord);
+    }
+    if (o.tetiere === 'voile') {
+      const bord = [[0.72, 0.68], [0.45, 0.62], [0.05, 0.57], [-0.35, 0.56], [-0.62, 0.52]];
+      formes.push(forme([[0.72, 0.68, '*'], [0.96, 0.52], [1.1, 0.2], [1.12, -0.2], [0.98, -0.6], [0.65, -0.92], [0.1, -1.1], [-0.6, -1.16], [-1.3, -1.13], [-1.95, -1.0], [-2.3, -0.75], [-2.34, -0.3], [-2.22, 0.1, '*'],
+        [-1.85, 0.16], [-1.3, 0.3], [-0.85, 0.45], ...bord.slice(1).reverse()]));
+      lisieres.push(bord);
+    }
+    if (o.barbe) {
+      const bord = [[-0.13, 0.82], [-0.25, 0.67], [-0.2, 0.46], [-0.04, 0.24], [0.12, 0.06]];
+      formes.push(forme([[0.12, 0.06, '*'], [-0.18, 0.0], [-0.5, 0.0], [-0.78, 0.16], [-0.95, 0.4], [-0.98, 0.6], [-0.86, 0.8], [-0.62, 0.88], [-0.4, 0.86], [-0.26, 0.84], [-0.13, 0.82, '*'], ...bord.slice(1, -1)]));
+      lisieres.push(bord);
+    }
+    silhouette(formes, pr(0));
+    for (const l of lisieres) trace(c, lisseForme(l, 2, false).map(([s, w]) => E(H(s, w))), pr(0.4), fin);
     /* 4. le bras proche, devant le corps, et sa main */
     silhouette([...brasFormes(S.bp), ...mainForme(S.bp)], pr(0.3));
     /* le bord de la manche, au poignet */
@@ -659,5 +695,27 @@
     } });
   };
 
+  /* LE PAS RÉGLÉ SUR LE CHEMIN : la phase de la marche se déduit de la distance parcourue
+     (en pixels, pour une personne de hauteur h), jamais du temps ; ainsi le pied d'appui reste
+     planté au sol pendant que le corps passe au-dessus de lui, et une personne arrêtée ne
+     marche pas sur place. Dans le cycle (0 → 2), chaque pied porte le corps pendant une unité
+     de phase et recule alors de FOULEE ; on inverse ce recul, tabulé, pour que le pied ne
+     glisse pas. dist est compté dans le sens où la personne regarde. */
+  const TABLE_PAS = (() => { const T = []; for (let k = 0; k <= 40; k++) { const f = 0.5 + k / 40; T.push([f, squelette(C.POSES.marche, f, C.L).jp.talon[0]]); } return T; })();
+  const FOULEE = TABLE_PAS[0][1] - TABLE_PAS[40][1];
+  /* à la phase 1, les deux pieds sont joints : la marche part de là */
+  const JOINTS = (TABLE_PAS[0][1] - TABLE_PAS[20][1]) / FOULEE;
+  /* un enfant a les jambes plus courtes : son pas aussi */
+  const PAS_ENFANT = (LE.cuisse + LE.tibia) / (C.L.cuisse + C.L.tibia);
+  /* o.total (la longueur du trajet) : la foulée s'ajuste un peu pour qu'il compte un nombre
+     entier de pas, et la personne s'arrête les pieds joints ; o.enfant : le pas d'un enfant */
+  C.pas = function (dist, h, o = {}) {
+    let f = FOULEE * h * (o.enfant ? PAS_ENFANT : 1);
+    if (o.total > 0) f = o.total / Math.max(1, Math.round(o.total / f));
+    const D = Math.max(0, dist) / f + JOINTS, n = Math.floor(D), r = D - n, cible = TABLE_PAS[0][1] - r * FOULEE;
+    let k = 0; while (k < 39 && TABLE_PAS[k + 1][1] > cible) k++;
+    const [f0, x0] = TABLE_PAS[k], [f1, x1] = TABLE_PAS[k + 1], ph = f0 + (f1 - f0) * (x0 === x1 ? 0 : (x0 - cible) / (x0 - x1));
+    return (((ph + n) % 2) + 2) % 2;
+  };
   window.C = C;
 })();

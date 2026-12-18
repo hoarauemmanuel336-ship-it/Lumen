@@ -346,7 +346,7 @@
       const u = entre(t, t_disc - 1.6, t_disc + 1.1), x = mix(120, DX1, sortie(u));
       const enMarche = u < 1, demande = lisse(entre(t, t_dem, t_dem + 0.7));
       const pd = enMarche ? 'marche' : C.pose('debout', 'mains', demande);
-      C.personne(c, x, solLuc(x), 300, pd, { tetiere: 'cheveux', barbe: true, alpha: ad, marche: enMarche ? (t * 1.6) % 2 : null });
+      C.personne(c, x, solLuc(x), 300, pd, { tetiere: 'cheveux', barbe: true, alpha: ad, marche: enMarche ? C.pas(x - 120, 300, { total: DX1 - 120 }) : null });
     }
     /* la demande du disciple, posée comme à la fin du film */
     const ac = lisse(entre(t, t_luc - 0.3, t_luc + 0.5)) * (1 - lisse(entre(t, t_sept - 0.2, t_sept + 0.8)));
@@ -612,16 +612,23 @@
     etiquette(c, 'EN SAMARIE · EN PLEIN MIDI', 300, 520, { alpha: ap(t, t_samarie, 0.6) * (1 - lisse(entre(t, t_donne - 1, t_donne))), couleur: ATT });
     /* le puits */
     C.puits(c, WX, WY, l, t, { prog: sortie(entre(t, t_jean, t_jean + 1.6)), alpha: 1 });
-    /* Jésus arrive en marchant, puis s'assied de côté sur le rebord de la margelle, le dos à l'ouverture, les jambes à l'extérieur */
-    const seatX = WX + l * 0.39;
-    const uM = entre(t, t_jean + 0.2, t_assied + 0.3), xj = mix(260, seatX, sortie(uM));
-    const assis = lisse(entre(t, t_assied + 0.2, t_assied + 1.1));
+    /* Jésus arrive par la droite, en marchant, et s'arrête à côté du puits sans le traverser ;
+       il se retourne, puis recule d'un pas pour s'asseoir sur le bout de la margelle, comme sur
+       un muret : les hanches sur la pierre, les jambes dehors, le long de la paroi, tourné vers
+       le chemin par où viendra la femme */
+    const seatX = WX + l * 0.47, standX = WX + l * 0.66, depart = 1990;
+    const uM = entre(t, t_jean + 0.2, t_assied + 0.1), xj = mix(depart, standX, sortie(uM));
+    const vire = lisse(entre(t, t_assied + 0.1, t_assied + 0.45));
+    const assis = lisse(entre(t, t_assied + 0.45, t_assied + 1.3));
     const tourne = lisse(entre(t, t_premier - 0.3, t_premier + 0.5));
-    let pj, opts = { tetiere: 'longs', barbe: true, jesus: true, alpha: ap(t, t_jean, 0.9) };
-    if (uM < 1) { pj = 'marche'; opts.marche = (t * 1.5) % 2; }
-    else pj = C.pose(C.pose('debout', ASSIS_P, assis), ASSIS_P2, tourne);
-    const jx = uM < 1 ? xj : seatX;
-    const J = C.personne(c, jx, PY, PH, pj, opts);
+    const opts = { tetiere: 'longs', barbe: true, jesus: true, alpha: ap(t, t_jean, 0.9) };
+    let J = null;
+    if (uM < 1) J = C.personne(c, xj, PY, PH, 'marche', { ...opts, sens: -1, marche: C.pas(depart - xj, PH, { total: depart - standX }) });
+    else {
+      const jx = mix(standX, seatX, assis), pj = C.pose(C.pose('debout', ASSIS_P, assis), ASSIS_P2, tourne);
+      if (vire < 1) J = C.personne(c, jx, PY, PH, 'debout', { ...opts, sens: -1, alpha: opts.alpha * (1 - vire) });
+      if (vire > 0) J = C.personne(c, jx, PY, PH, pj, { ...opts, alpha: opts.alpha * vire });
+    }
     /* il parle le premier : quelques ondes, en crème, vont vers la femme */
     const par = fenetre(t, t_premier + 0.3, t_ajoute + 0.2, 0.3, 0.6);
     if (par > 0 && J) for (let k = 0; k < 3; k++) { const u = ((t - t_premier) * 0.9 + k / 3) % 1, r = 20 + u * 60; c.save(); c.globalAlpha *= par * (1 - u); c.strokeStyle = COUL.creme; c.lineWidth = 2; c.beginPath(); c.arc(J.tete[0] + 10, J.tete[1] + 8, r, -0.5, 0.5); c.stroke(); c.restore(); }
@@ -630,7 +637,7 @@
     if (af > 0) {
       const u = entre(t, t_femme - 0.6, t_premier + 0.2), xf = mix(1880, WX + l * 1.62, sortie(u));
       const pose = u < 1 ? PORTE : C.pose({ ...C.POSES.debout, bp: PORTE.bp }, TIENT, lisse(entre(t, t_donne - 0.6, t_donne + 0.4)));
-      const p = C.personne(c, xf, PY, PH * 0.94, pose, { tetiere: 'voile', sens: -1, alpha: af, marche: u < 1 ? (t * 1.5 + 0.5) % 2 : null });
+      const p = C.personne(c, xf, PY, PH * 0.94, pose, { tetiere: 'voile', sens: -1, alpha: af, marche: u < 1 ? C.pas(1880 - xf, PH * 0.94, { total: 1880 - (WX + l * 1.62) }) : null });
       /* la cruche suit la main */
       const ch = PH * 0.2, desc = u < 1 ? 0 : lisse(entre(t, t_donne - 0.6, t_donne + 0.4));
       const surTete = [p.tete[0] + 4, p.tete[1] - PH * 0.06];
@@ -922,7 +929,7 @@
       if (ae > 0) {
         C.personne(c, 230, GY, 320, { ...C.POSES.genoux, t: 0.1, tete: 0.1, jp: [0.9, -0.9, 0], bp: bras(0.2, 0.05), ba: bras(0.19, 0.02) }, { habit: MOD, tetiere: 'cheveux', alpha: ae });
         const u = entre(t, t_unenf - 0.3, t_jesusemp), xe = mix(500, 330, sortie(u));
-        C.personne(c, xe, GY, 175, u < 1 ? { ...C.POSES.marche, bp: [1.2, 1.4, 1.5], ba: [1.0, 1.3, 1.4] } : { ...C.POSES.debout, tete: -0.2, bp: [1.6, 1.9, 2.0], ba: [1.5, 1.8, 1.9] }, { habit: MOD, tetiere: 'cheveux', enfant: true, sens: -1, alpha: ae, marche: u < 1 ? (t * 2.6) % 2 : null });
+        C.personne(c, xe, GY, 175, u < 1 ? { ...C.POSES.marche, bp: [1.2, 1.4, 1.5], ba: [1.0, 1.3, 1.4] } : { ...C.POSES.debout, tete: -0.2, bp: [1.6, 1.9, 2.0], ba: [1.5, 1.8, 1.9] }, { habit: MOD, tetiere: 'cheveux', enfant: true, sens: -1, alpha: ae, marche: u < 1 ? C.pas(500 - xe, 175, { total: 170, enfant: true }) : null });
       }
     }
     if (t > t_gal - 0.5 && t < t_abba + 1.2) { CIT_GAL.alpha = fenetre(t, t_gal + 0.6, t_abba + 0.3, 0.5, 0.7); if (CIT_GAL.alpha > 0) F.citation(c, t, CIT_GAL); }
@@ -1014,7 +1021,7 @@
     /* le semeur marche le long du champ ; sa main jette le grain à la volée */
     /* à sa juste taille dans la perspective du champ : un homme deux fois plus haut que les épis à la même distance */
     const sx = semeurX(t), Ys = 760, Hs = 200;
-    const ph = (t * 1.3) % 2, bal = Math.sin(t * Math.PI * 1.3);
+    const ph = C.pas(sx - 260, Hs), bal = Math.sin(ph * Math.PI);
     const pose = { ...C.POSES.marche, tete: 0.15, bp: [0.6 + 0.7 * bal, 0.9 + 0.6 * bal, 1.0 + 0.6 * bal], ba: [0.35, 1.5, 1.6] };
     const as = ap(t, t_eter - 0.4, 0.8) * (1 - recul);
     if (as > 0) {

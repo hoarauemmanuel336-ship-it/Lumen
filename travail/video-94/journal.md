@@ -76,3 +76,11 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 ## Déposé (18 décembre 2026, accord de l'utilisateur)
 - Branche envoi/video-94-la-priere (a23a11a, partie de main e34d4a9) : robot Coffre R2 réussi, videos/94-la-priere.html (compressé) et videos/94-la-priere.mp3 (tel quel) ; branche supprimée par le robot.
 - main 12015f7 : catalogue (thème 94, "video": "94-la-priere.html") et ligne datée dans « Nouveautés et projets ». Fabrication locale : 8 pages, aucun défaut.
+
+## Retouches après le dépôt (remarques de l'utilisateur)
+- Têtes : crâne, cheveux, barbe et voile forment une seule silhouette lissée (Chaikin, points anguleux marqués « * ») ; la lisière des cheveux, de la barbe ou du voile se marque d'un trait fin. Fini la « crête » (double contour des cheveux) et le « masque » de la barbe.
+- Marche : C.pas(distance, h, {total, enfant}) déduit la phase du pas de la distance parcourue (pied d'appui planté, départ et arrêt pieds joints). Toutes les marches du film y passent (disciple, Jésus et la Samaritaine, enfant, semeur, Abram et les siens, Jacob, Moïse, pèlerins de Jérusalem avec position interpolée, cortège de David sans retour en arrière, Jésus au désert, la chambre, Marie, celui qui a soif, le pèlerin, les deux de la fin).
+- Puits : Jésus arrive par la droite, s'arrête à côté du puits, se retourne, recule et s'assied sur le bout de la margelle, les jambes dehors.
+- Prosterné : avant-bras posés à plat devant la tête.
+- silhouette() trace tout le contour en un seul tracé (une seule lueur) : pire instant ≤ 28 ms en mesures répétées.
+- Page refaite, polices sorties (aucune nouvelle), MP3 identique ; mesures : premier affichage 0,44-0,47 s (téléphone), console vide.

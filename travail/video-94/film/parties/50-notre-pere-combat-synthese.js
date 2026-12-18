@@ -761,7 +761,7 @@
     else if (t < tA) pw = C.pose('debout', 'genoux', lisse((t - tR + 0.1) / 0.6));
     else if (t < tA + 0.6) pw = C.pose('genoux', 'debout', lisse((t - tA) / 0.6));
     else pw = C.pose(C.pose('debout', POSES5.penche, lisse((t - tAm + 0.1) / 0.8)), POSES5.tend, rel);
-    const W = C.personne(c, x, Y, h, pw, { habit: 'moderne', tetiere: 'cheveux', marche: marche ? (t * 1.1) % 2 : undefined });
+    const W = C.personne(c, x, Y, h, pw, { habit: 'moderne', tetiere: 'cheveux', marche: marche ? C.pas(x - 620, h) : undefined });
     C.coeur(c, W.coeur[0], W.coeur[1], 14, 1, { allume: Math.max(0.8, chemin), battement: true, t });
     /* le frère, assis à terre ; il tend la main, on le relève ; puis il marche aussi */
     const fb = lisse((t - tA - 0.4) / 0.8);
@@ -769,7 +769,7 @@
       const marcheB = t > tB + 0.2, tourne = fenetre(t, tB - 0.2, tB + 0.2, 0.2, 0.2);
       const pb = marcheB ? 'marche' : C.pose(C.pose(POSES5.affaisse, POSES5.tendAssis, lisse((t - tAm) / 0.7)), POSES5.tend, rel);
       const bx = etapes(t, [[0, BX], [tB + 0.2, BX], [1451, BX + 220]]);
-      const B = C.personne(c, bx, Y, 320, pb, { habit: 'moderne', tetiere: 'longs', sens: t > tB ? 1 : -1, alpha: fb * (1 - 0.85 * tourne), marche: marcheB ? (t * 1.1 + 0.5) % 2 : undefined });
+      const B = C.personne(c, bx, Y, 320, pb, { habit: 'moderne', tetiere: 'longs', sens: t > tB ? 1 : -1, alpha: fb * (1 - 0.85 * tourne), marche: marcheB ? C.pas(bx - BX, 320) : undefined });
       const am = lisse((t - tAm) / 1.0);
       if (B && am > 0) { if (!marcheB) fil(c, W.coeur, B.coeur, am, { dy: -40 }); C.coeur(c, B.coeur[0], B.coeur[1], 14, 1, { allume: am }); }
     }

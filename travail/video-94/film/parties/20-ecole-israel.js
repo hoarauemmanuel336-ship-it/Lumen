@@ -417,12 +417,12 @@
     [[700, 0.2], [790, 1.3], [610, 2.1]].forEach(([x, ph], i) => mouton(c, x + Math.max(0, m - 0.6 - i * 0.2) * 60, sol + 8 + i * 6, 72, 1, t, { broute: m <= 0, ph }));
     /* Saraï et Lot, d'abord près de la tente, puis en marche derrière lui */
     const marche = m > 0;
-    C.personne(c, 520 + Math.max(0, m - 0.5) * 60, sol + 4, 300, marche ? 'marche' : 'debout', { ...FEMME, lueur: 0, marche: marche ? (m * 1.7 + 0.6) % 2 : undefined, alpha: 0.85 });
-    C.personne(c, 430 + Math.max(0, m - 0.9) * 60, sol + 2, 318, marche && m > 0.9 ? 'marche' : 'debout', { ...HOMME, lueur: 0, marche: m > 0.9 ? (m * 1.7 + 1.2) % 2 : undefined, alpha: 0.7 });
+    C.personne(c, 520 + Math.max(0, m - 0.5) * 60, sol + 4, 300, marche ? 'marche' : 'debout', { ...FEMME, lueur: 0, marche: marche ? C.pas(Math.max(0, m - 0.5) * 60, 300) : undefined, alpha: 0.85 });
+    C.personne(c, 430 + Math.max(0, m - 0.9) * 60, sol + 2, 318, marche && m > 0.9 ? 'marche' : 'debout', { ...HOMME, lueur: 0, marche: m > 0.9 ? C.pas((m - 0.9) * 60, 318) : undefined, alpha: 0.7 });
     /* Abram : il écoute, la tête levée ; puis il part, le bâton à la main */
     const ax = 900 + dx;
     const pz = marche ? pose('berger', 'marche', 0.6) : 'ecoute';
-    const r = C.personne(c, ax, sol + 4, 330, typeof pz === 'string' ? POSES[pz] : pz, { ...HOMME, baton: true, marche: marche ? (m * 1.7) % 2 : undefined });
+    const r = C.personne(c, ax, sol + 4, 330, typeof pz === 'string' ? POSES[pz] : pz, { ...HOMME, baton: true, marche: marche ? C.pas(dx, 330) : undefined });
     c.restore();
     /* la lumière, en haut à droite : son rayon atteint Abram à « Le Seigneur dit à Abram » */
     const appel = Q('Seigneur dit à Abram', 310);
@@ -585,7 +585,7 @@
       if (fin > 0) lueur(c, hx - 20, sol - h * 0.55, 260, '255,255,255', 0.25 * Math.sin(fin * Math.PI));
     }
     /* Jacob : après la lutte, il marche vers le soleil levant ; il boite de la hanche */
-    const m = Math.max(0, t - eg - 0.2), pas = m > 0 ? (m * 1.3) % 2 : null, boite = pas == null ? 0 : Math.max(0, Math.sin(pas * Math.PI)) * 9;
+    const m = Math.max(0, t - eg - 0.2), pas = m > 0 ? C.pas(m * 36, h) : null, boite = pas == null ? 0 : Math.max(0, Math.sin(pas * Math.PI)) * 9;
     const r = C.personne(c, jx + m * 36, sol + 4 + boite, h, pas == null ? pJ : P.marche, { ...HOMME, marche: pas == null ? undefined : pas });
     /* la hanche touchée : un éclat crème */
     if (r) { const e = fenetre(t, bl + 0.4, bl + 1.6, 0.25, 1.4); if (e > 0) { lueur(c, r.hanche[0], r.hanche[1], 90, CREME_RGB, 0.6 * e); lueur(c, r.hanche[0], r.hanche[1], 26, CREME_RGB, 0.9 * e); } }
@@ -618,7 +618,7 @@
     const d = entre(t, bu + 0.5, bu + 3.0), m = d > 0 && d < 1;
     const mx = mix(560, 760, doux(d));
     const pz = t < vo ? (m ? P.marche : P.berger) : pose('berger', 'poitrine', lisse(entre(t, vo - 0.1, vo + 0.7)));
-    C.personne(c, mx, sol + 4, 330, pz, { ...HOMME, baton: t < vo + 0.3, marche: m ? (t * 1.6) % 2 : undefined });
+    C.personne(c, mx, sol + 4, 330, pz, { ...HOMME, baton: t < vo + 0.3, marche: m ? C.pas(mx - 560, 330, { total: 200 }) : undefined });
     etiquette(c, 'MOÏSE', 560, sol + 52, lisse(entre(t, 383.0, 383.6)) * (1 - lisse(entre(t, bu + 0.5, bu + 1))));
     etiquette(c, 'L’HOREB', 820, 96, lisse(entre(t, 383.4, 384.0)) * (1 - lisse(entre(t, bu + 2.5, bu + 3.2))), { couleur: 'rgba(255,255,255,0.55)', espace: 6 });
     etiquette(c, 'LE BUISSON ARDENT', 1250, sol + 52, lisse(entre(t, bu + 0.3, bu + 0.9)), { couleur: 'rgba(255,255,255,0.6)' });
@@ -713,10 +713,12 @@
     etiquette(c, 'JÉRUSALEM', 1475, 520, lisse(entre(t, 425.4, 426.1)));
     /* le peuple monte vers la ville, et prie en marchant */
     const route = bezier([[200, 880], [420, 760], [700, 690], [900, 640], [1050, 600], [1200, 520], [1300, 480]], 20);
+    let LONG_ROUTE = 0; for (let k = 1; k < route.length; k++) LONG_ROUTE += Math.hypot(route[k][0] - route[k - 1][0], route[k][1] - route[k - 1][1]);
     for (let i = 0; i < 14; i++) {
-      const u = clamp(0.18 + i * 0.045 + (t - 424.6) * 0.012), k = Math.min(route.length - 1, Math.floor(u * (route.length - 1))), [x, y] = route[k];
+      const u0 = 0.18 + i * 0.045, u = clamp(u0 + (t - 424.6) * 0.012), q = u * (route.length - 1), k = Math.min(route.length - 2, Math.floor(q)), e = q - k;
+      const x = mix(route[k][0], route[k + 1][0], e), y = mix(route[k][1], route[k + 1][1], e);
       const h = mix(110, 40, u);
-      C.personne(c, x, y + 2, h, i % 4 === 1 ? P.orant : P.marche, { ...(i % 3 === 1 ? FEMME : HOMME), marche: i % 4 === 1 ? undefined : (t * 1.4 + i * 0.7) % 2, lueur: 2, alpha: lisse(entre(t, 424.8 + i * 0.08, 425.6 + i * 0.08)), lueur: 0 });
+      C.personne(c, x, y + 2, h, i % 4 === 1 ? P.orant : P.marche, { ...(i % 3 === 1 ? FEMME : HOMME), marche: i % 4 === 1 ? undefined : C.pas(Math.max(0, u - u0) * LONG_ROUTE + i * 37, h), lueur: 2, alpha: lisse(entre(t, 424.8 + i * 0.08, 425.6 + i * 0.08)), lueur: 0 });
     }
   } });
   const cit5112 = { texte: '« Crée en moi un cœur pur, ô Dieu. »', ref: 'Psaumes 51:12', apres: 438, x: 960, y: 130, taille: 46, largeur: 1200 };
@@ -728,7 +730,7 @@
     }, { lueur: 4 });
     /* derrière lui, le cortège qui monte avec lui ; il s'efface quand vient la faute */
     const cort = 1 - lisse(entre(t, pe - 0.3, pe + 0.5));
-    if (cort > 0) for (let i = 0; i < 5; i++) C.personne(c, 180 + i * 95 + ((t * 30) % 95), sol - 30 + (i % 2) * 8, 200, i % 2 ? P.orant : P.marche, { ...(i % 2 ? FEMME : HOMME), marche: (t * 1.4 + i) % 2, alpha: 0.5 * cort, lueur: 0 });
+    if (cort > 0) for (let i = 0; i < 5; i++) C.personne(c, 180 + i * 95 + (t - 429.55) * 30, sol - 30 + (i % 2) * 8, 200, i % 2 ? P.orant : P.marche, { ...(i % 2 ? FEMME : HOMME), marche: i % 2 ? undefined : C.pas((t - 429.55) * 30 + i * 41, 200), alpha: 0.5 * cort, lueur: 0 });
     /* la lumière vers laquelle il revient */
     const so = lisse(entre(t, pe, pe + 1.2));
     C.source(c, 1460, 220, 30, t, { force: so, rayons: so });
