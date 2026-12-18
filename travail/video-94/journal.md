@@ -53,3 +53,13 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Cinq rapports (film/notes/relecture-1.md à -5.md) : 22, 12, 18, 18 et 20 défauts ; citations, faits et fond jugés justes partout. Chaque main corrige sa partie d'après le rapport qui la concerne, avec les décisions de l'IA principale (message à chaque main).
 - Corrigé par l'IA principale dans le commun : C.voile (atténuer une scène sous une citation sans que les figures transparaissent) ; l'épaule d'un bras levé descendue sous la mâchoire ; les mains jointes devant le sternum ; la robe à genoux faite de pans convexes (un polygone replié au genou laissait un petit triangle) ; la robe d'une seule pièce reconnue d'après la position réelle des jambes (genou, cheville).
 - Règle de lisibilité donnée aux mains : aucun texte de figure sous 30 px, citations à 46 px au moins.
+
+## Corrections faites ; essais avant livraison
+- Les cinq mains ont corrigé leur partie d'après les rapports (comptes rendus dans leurs carnets). Restes signalés : convives de la Cène un peu raides ; un instant accroupi d'une demi-seconde vers 1379,5 s ; le paysan et le curé d'Ars habillés par-dessus C.personne dans le fichier de la main 4 ; les textes du film restent petits sur un téléphone tenu droit (règle : 30 px au moins, citations 46 px).
+- Commun : noms de lieux de la carte à 30 px.
+- Regard de l'IA principale sur les neuf passages après corrections : le titre couvre de son noir ce qui naît ou s'éteint sous lui ; rien ne déborde.
+- Légèreté : au plus 28 ms par image en mesure répétée (726 s), 34,9 ms au premier passage sans répétition.
+- verifie-lecteur : tout passe (sa vérification de la fin lit maintenant la case du temps).
+- Page finale : outils/assemble.py --final → 94-la-priere.html (1,4 Mo) et 94-la-priere.mp3, identique octet pour octet à l'audio d'ElevenLabs.
+- Essais à 8 Mbit/s (essais/essai-reseau.py, serveur local qui sert par morceaux, essais/serveur.py) : téléphone et ordinateur, la page prête en 1,6 s, la voix part 0,7 s après le toucher, chaque bouton agit, aucune erreur (seul un favicon absent du serveur local). Dans Étude (site fabriqué localement, catalogue avec la vidéo) : prête en 3,1 s, voix 0,6 s après le toucher, aucune erreur.
+- En attente du « dépose-le » de l'utilisateur, captures envoyées.

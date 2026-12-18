@@ -621,11 +621,11 @@
       c.save(); c.globalAlpha *= a; c.fillStyle = coul; c.shadowColor = coul; c.shadowBlur = 10 / z;
       c.beginPath(); c.arc(p.x, p.y, 5.5 / z, 0, Math.PI * 2); c.fill(); c.restore();
       const dx = v.dx == null ? 12 : v.dx, dy = v.dy == null ? 7 : v.dy;
-      const oN = { police: 'inter', poids: 500, taille: 24 / z, couleur: coul, alpha: a, align: v.align || 'left' };
+      const oN = { police: 'inter', poids: 500, taille: 30 / z, couleur: coul, alpha: a, align: v.align || 'left' };
       halo(c, v.nom || C.NOMS[k], p.x + dx / z, p.y + dy / z, oN, z);
       texte(c, v.nom || C.NOMS[k], p.x + dx / z, p.y + dy / z, oN);
     }
-    if (o.regions) for (const r of o.regions) { const oR = { police: 'mono', taille: Math.max(24, r.taille || 24) / z, espace: 6 / z, couleur: r.accent ? COUL.creme : 'rgba(255,255,255,0.55)', alpha: (r.alpha == null ? 1 : r.alpha) * al }; halo(c, r.nom, r.x, r.y, oR, z); texte(c, r.nom, r.x, r.y, oR); }
+    if (o.regions) for (const r of o.regions) { const oR = { police: 'mono', taille: Math.max(30, r.taille || 30) / z, espace: 6 / z, couleur: r.accent ? COUL.creme : 'rgba(255,255,255,0.55)', alpha: (r.alpha == null ? 1 : r.alpha) * al }; halo(c, r.nom, r.x, r.y, oR, z); texte(c, r.nom, r.x, r.y, oR); }
     c.restore();
     /* le bas de la carte s'éteint doucement avant la bande des sous-titres */
     c.globalCompositeOperation = 'destination-out';

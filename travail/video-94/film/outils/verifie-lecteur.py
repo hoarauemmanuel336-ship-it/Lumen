@@ -60,9 +60,9 @@ async def main():
         await p.mouse.click(box['x'] + box['width'] * 0.5, box['y'] + box['height'] / 2); await p.wait_for_timeout(300)
         duree = await p.evaluate('FILM.FIN'); ok('clic au milieu de la ligne', abs(await cur() - duree * 0.5) < duree * 0.02, f'{await cur():.1f} / {duree}')
         # 6. fin : le temps continue après la voix, titre de fin et crédits
-        await p.evaluate('document.querySelector("#voix").currentTime=1150'); await clic('#b-lire'); await p.wait_for_timeout(9000)
+        await p.evaluate('FILM.montre(FILM.DUREE - 3)'); await clic('#b-lire'); await p.wait_for_timeout(9000)
         txt = await p.evaluate('document.querySelector("#temps").textContent')
-        await p.screenshot(path=f'{out}/fin.png'); ok('la fin se joue après la voix', '19:1' in txt or '19:2' in txt, txt)
+        await p.screenshot(path=f'{out}/fin.png'); dv = await p.evaluate('FILM.DUREE'); mm, ss = txt.split('/')[0].strip().split(':'); fin = int(mm) * 60 + int(ss); ok('la fin se joue après la voix', fin > dv + 3, f'{txt} (voix finie à {dv:.1f} s, le film continue : {fin} s)')
         await clic('#b-lire')
         # 7. fluidité : images par seconde pendant la lecture d'un passage chargé
         for T in (90, 520, 1070):
