@@ -28,7 +28,7 @@
   M1.CAM_NATIONS = [1090, 490, 1.33];
   M1.CAM_LARGE = [860, 420, 0.95];
   M1.CAM_SINAI = [800, 660, 2.3];
-  M1.REGIONS = { egypte: ['ÉGYPTE', 690, 742], mesopotamie: ['MÉSOPOTAMIE', 1290, 338], israel: ['ISRAËL', 858, 548], grece: ['GRÈCE', 300, 215] };
+  M1.REGIONS = { egypte: ['ÉGYPTE', 690, 742], mesopotamie: ['MÉSOPOTAMIE', 1290, 338], israel: ['ISRAËL', 858, 548], grece: ['GRÈCE', 255, 92] };
   /* la sortie d'Égypte, par le chemin que garde la tradition : Ramsès, Soukkoth,
      la mer, la côte ouest du Sinaï, le Djebel Moussa (indicatif) */
   M1.EXODE = bezier([[755, 644], [764, 652], [770, 658], [776, 662], [786, 676], [792, 688], [797, 698], [806, 716], [814, 732], [822, 744], [834, 760], [846, 774], [856, 780], [862, 784], [866, 787], [869, 789]], 8);
@@ -126,12 +126,13 @@
       /* la poignée : deux bords, trois liens */
       L.push([[x - s * 0.05, y - s * 0.2], [x - s * 0.05, y + s * 0.2]], [[x + s * 0.05, y - s * 0.2], [x + s * 0.05, y + s * 0.2]]);
       for (const v of [-0.2, 0, 0.2]) L.push([[x - s * 0.09, y + v * s], [x + s * 0.09, y + v * s]]);
-      /* trois éclairs en zigzag, éventés, à chaque bout */
-      for (const sens of [-1, 1]) for (const ang of [-0.6, 0, 0.6]) {
-        const ux = Math.sin(ang), uy = -Math.cos(ang) * sens, nx = -uy, ny = ux, o0 = [x, y + sens * s * 0.2];
+      /* trois éclairs en zigzag, serrés, au bout de la poignée, comme le foudre que brandit le dieu */
+      for (const ang of [-0.32, 0, 0.32]) {
+        const ux = Math.sin(ang), uy = -Math.cos(ang), nx = -uy, ny = ux, o0 = [x, y - s * 0.2];
         const P = (d, l) => [o0[0] + ux * d * s + nx * l * s, o0[1] + uy * d * s + ny * l * s];
-        L.push([P(0, 0), P(0.22, 0.1), P(0.3, -0.08), P(0.52, 0.08), P(0.6, -0.06), P(0.82, 0)]);
+        L.push([P(0, 0), P(0.3, 0.12), P(0.4, -0.1), P(0.72, 0.1), P(0.82, -0.08), P(1.1, 0)]);
       }
+      L.push([[x - s * 0.05, y + s * 0.2], [x - s * 0.05, y + s * 0.55], [x + s * 0.05, y + s * 0.55], [x + s * 0.05, y + s * 0.2]]);
       return L;
     },
     /* l'étoile à huit branches d'Ishtar, dans son disque */
@@ -399,7 +400,7 @@
   F.scene({ id: 'm1-exode', t0: tExo + 1.6, t1: tPrem + 0.4, fonduEntree: 0.6, fonduFin: 0.7, dessine(c, s) { F.citation(c, s.t, CIT_EXODE); } });
 
   /* U3 · le Shema */
-  const tPri = Q('Israël en a fait sa prière'), tMatin = Q('Matin et soir'), tSoir = Q('et soir', 120), tRec = Q('les Juifs récitent'), tShemaM = Q('le Shema, d’après') + 0.15, tVeut = Q('qui veut dire', 128);
+  const tPri = Q('Israël en a fait sa prière'), tMatin = Q('Matin et soir'), tSoir = Q('et soir', 120), tRec = Q('les Juifs récitent'), tShemaM = Q('les paroles du Deutéronome'), tVeut = Q('qui veut dire', 128);
   const tCit1 = Q('Écoute, Israël : le Seigneur notre', 130), tCit2 = Q('Tu aimeras le Seigneur', 134), tDeux = Q('Ces deux phrases'), tCroit = Q('ce qu’on croit'), tVit = Q('ce qu’on vit'), tCoeur = Q('Le Dieu unique demande'), tFinU3 = FD('sans partage', 145);
   const XC = 1040;
   const SH1 = { texte: '« Écoute, Israël : le Seigneur notre Dieu est l’unique Seigneur.', debut: 'Écoute, Israël : le Seigneur notre', apres: 130, taille: 40, largeur: 1300, x: XC, y: 470 };
@@ -441,7 +442,7 @@
   /* U4 · l'exil à Babylone, Isaïe 45:5, le Dieu de toutes les nations */
   const tExil = Q('Au temps de l’exil'), tBab = Q('à Babylone', 149), tSiec = Q('au sixième siècle'), tPerdu = Q('Le peuple a perdu'), tTemple = Q('et son Temple');
   const tIsa = Q('au livre d’Isaïe'), tIsaF = FD('pas de Dieu', 165), tMaitre = Q('Le Dieu d’Israël est le maître'), tNat = Q('le Dieu de toutes les nations'), tFinU4 = FD('toutes les nations', 171);
-  const CIT_ISAIE = { texte: '« Je suis le Seigneur, il n’y en a pas d’autre ; hors moi, pas de Dieu. »', debut: 'Je suis le Seigneur, il n’y en a', apres: 160, ref: 'Isaïe 45:5', y: 260, taille: 46, largeur: 1100 };
+  const CIT_ISAIE = { texte: '« Je suis le Seigneur, il n’y en a pas d’autre ; hors moi, pas de Dieu. »', debut: 'Je suis le Seigneur, il n’y en a', apres: 160, ref: 'Isaïe 45:5', y: 250, taille: 46, largeur: 1700 };
   F.scene({ id: 'm1-exil', t0: tExil - 0.2, t1: tFinU4 + 0.3, fonduEntree: 0.7, fonduFin: 0.5, dessine(c, s) {
     const t = s.t;
     const cam = camAu(t, [[tExil, M1.CAM_NATIONS], [tIsaF + 1.6, M1.CAM_NATIONS], [tNat + 0.2, M1.CAM_LARGE]]);
@@ -449,8 +450,8 @@
     const nat = lisse(entre(t, tNat, tNat + 1.2));
     const perdu = lisse(entre(t, tPerdu + 0.3, tTemple + 0.8));
     const arrive = entre(t, tExil + 0.3, tBab + 2.6);
-    C.carte(c, t, { cam, alpha: voile * (0.8 + 0.2 * nat), lieux: {
-      jerusalem: { alpha: 1 - 0.55 * perdu, accent: perdu < 0.5 && arrive < 0.3, align: 'right', dx: -12 },
+    C.carte(c, t, { cam, alpha: voile * (0.75 + 0.25 * nat), lieux: {
+      jerusalem: { alpha: (1 - 0.55 * perdu) * (1 - nat), accent: perdu < 0.5 && arrive < 0.3, align: 'right', dx: -12 },
       babylone: { alpha: lisse(entre(t, tBab, tBab + 0.6)), accent: arrive > 0.9 && nat < 0.5 },
     } });
     zoneIsrael(c, cam, voile * (1 - perdu) * (1 - nat) * 0.8, perdu > 0.5 ? '255,255,255' : CREME_RGB);
@@ -460,7 +461,6 @@
     texte(c, 'VIᵉ SIÈCLE AV. J.-C. · L’EXIL', 960, 96, { police: 'mono', taille: 21, espace: 6, couleur: COUL.creme, alpha: lisse(entre(t, tSiec, tSiec + 0.6)) * (1 - cit) * (1 - nat) });
     /* le Dieu de toutes les nations : toute la carte s'éclaire d'une même lumière */
     if (nat > 0) {
-      lueur(c, 960, 440, 900, '255,255,255', 0.09 * nat);
       for (const k of ['egypte', 'mesopotamie', 'israel', 'grece']) region(c, cam, k, { alpha: nat, taille: 22 });
       texte(c, 'TOUTES LES NATIONS', 960, 96, { police: 'mono', taille: 21, espace: 6, couleur: COUL.creme, alpha: nat });
     }
@@ -468,7 +468,7 @@
   F.scene({ id: 'm1-isaie', t0: tIsa + 0.3, t1: tIsaF + 2.3, fonduEntree: 0.6, fonduFin: 0.7, dessine(c, s) { F.citation(c, s.t, CIT_ISAIE); } });
 
   /* U5 · le Créateur : tout ce qui n'est pas lui est sa créature */
-  const tPq = Q('Pourquoi ne peut-il'), tCre = Q('le Créateur de tout'), tExiste = Q('tout ce qui existe', 177), tCrea = Q('tout ce qui n’est pas lui'), tEgal = Q('rien ne peut lui être égal');
+  const tPq = Q('Pourquoi ne peut-il'), tParce = Q('Parce que le Dieu de la Bible'), tCre = Q('le Créateur de tout'), tExiste = Q('tout ce qui existe', 177), tCrea = Q('tout ce qui n’est pas lui'), tEgal = Q('rien ne peut lui être égal');
   const tTert = Q('Au troisième siècle'), tTertN = Q('Tertullien le disait'), tTertF = FD('il n’est pas Dieu', 190), tJesus = Q('Jésus a gardé cette foi');
   const YF = 268; /* le filet : au-dessus, le Créateur seul ; dessous, la création */
   const CIEL = (function () { const r = C.graine(341), e = []; for (let i = 0; i < 46; i++) e.push([380 + r() * 1160, 330 + r() * 250, 0.6 + r() * 1.6, r()]); return e; })();
@@ -492,9 +492,6 @@
     const nuage = bezier([[880, 470], [850, 470], [845, 440], [875, 436], [870, 410], [910, 398], [925, 418], [940, 395], [985, 398], [990, 428], [1020, 425], [1030, 460], [1000, 470], [960, 470], [920, 470], [880, 470]], 10);
     trace(c, nuage, clamp(p * 2 - 0.4), { epaisseur: 1.8, alpha: 0.42 * a, lueur: 4 });
     trace(c, [[950, 474], [932, 516], [952, 516], [930, 566]], clamp(p * 2 - 0.9), { epaisseur: 2, alpha: 0.48 * a, lueur: 8 });
-    /* un arbre, un homme, des bêtes : la terre habitée, à peine esquissée */
-    trace(c, [[700, 700], [700, 668]], clamp(p * 2 - 1), { epaisseur: 1.6, alpha: 0.4 * a, lueur: 0 });
-    trace(c, cercle(700, 652, 18, 30), clamp(p * 2 - 1), { epaisseur: 1.6, alpha: 0.4 * a, lueur: 0 });
   }
   F.scene({ id: 'm1-createur', t0: tPq + 0.3, t1: tJesus - 0.3, fonduEntree: 0.8, fonduFin: 0.7, dessine(c, s) {
     const t = s.t;
@@ -502,7 +499,7 @@
     const aW = lisse(entre(t, tCre, tCre + 0.6)) * (1 - 0.85 * recul);
     texte(c, 'le Créateur', 960, 190, { police: 'inter', poids: 500, taille: 64, couleur: COUL.creme, lueur: 14, prog: sortie(entre(t, tCre, tCre + 0.9)), alpha: aW });
     const eg = fenetre(t, tEgal, tEgal + 1.6, 0.4, 0.8);
-    trace(c, [[300, YF], [1620, YF]], doux(entre(t, tCre + 0.3, tCre + 1.3)), { epaisseur: 1.8 + eg, alpha: (0.55 + 0.4 * eg) * (1 - 0.8 * recul), lueur: 6 + 10 * eg });
+    trace(c, [[300, YF], [1620, YF]], doux(entre(t, tParce, tCre + 0.6)), { epaisseur: 1.8 + eg, alpha: (0.55 + 0.4 * eg) * (1 - 0.8 * recul), lueur: 6 + 10 * eg });
     creation(c, t, 1 - 0.85 * recul);
     texte(c, 'SES CRÉATURES', 960, YF + 44, { police: 'mono', taille: 21, espace: 6, couleur: 'rgba(255,255,255,0.6)', alpha: lisse(entre(t, tCrea, tCrea + 0.6)) * (1 - 0.85 * recul) });
     /* les astres que les nations adoraient sont parmi les créatures : leurs signes viennent se poser sur eux et s'y fondent */
@@ -522,7 +519,7 @@
   /* U6 · Jésus garde le Shema ; Marc 12:29 ; Paul écrit à Corinthe */
   const tScribe = Q('Quand un scribe'), tMarc = Q('selon l’Évangile de Marc'), tEcM = Q('Écoute, Israël', 203), tMarcF = FD('l’unique Seigneur', 205);
   const tPaul = Q('Et saint Paul'), tCor = Q('de Corinthe', 208), tRelit = Q('relit le Shema'), tCit8 = Q('pour nous il n’y a', 213);
-  const CIT_MARC = { texte: '« Voici le premier : “Écoute, Israël : le Seigneur notre Dieu est l’unique Seigneur.” »', debut: 'Voici le premier', apres: 200, ref: 'Marc 12:29', y: 545, taille: 42, largeur: 1300 };
+  const CIT_MARC = { texte: '« Voici le premier : “Écoute, Israël : le Seigneur notre Dieu est l’unique Seigneur.” »', debut: 'Voici le premier', apres: 200, ref: 'Marc 12:29', y: 545, taille: 42, largeur: 1700 };
   const tFinMarc = tMarcF + 2.4;
   F.scene({ id: 'm1-jesus', t0: tJesus - 0.1, t1: tFinMarc, fonduEntree: 0.5, fonduFin: 0.6, dessine(c, s) {
     const t = s.t, k = lisse(entre(t, tEcM, tEcM + 0.5));
@@ -531,11 +528,13 @@
     CIT_MARC.alpha = lisse(entre(t, tMarc + 1.4, tMarc + 2.0));
     if (CIT_MARC.alpha > 0) F.citation(c, t, CIT_MARC);
   } });
-  F.scene({ id: 'm1-corinthe', t0: tFinMarc - 0.3, t1: tCit8 + 0.1, fonduEntree: 0.6, fonduFin: 0.6, dessine(c, s) {
-    const t = s.t, cam = M1.CAM_LARGE, aC = lisse(entre(t, tFinMarc, tFinMarc + 0.6));
-    C.carte(c, t, { cam, alpha: 0.85, lieux: { corinthe: { accent: true, alpha: aC, align: 'right', dx: -14 }, jerusalem: { alpha: 0.5 * aC } } });
-    region(c, cam, 'grece', { alpha: aC * 0.9 });
-    texte(c, 'SAINT PAUL · AUX CHRÉTIENS DE CORINTHE', 960, 96, { police: 'mono', taille: 21, espace: 6, couleur: COUL.creme, alpha: aC });
+  M1.CAM_CORINTHE = [620, 370, 1.15];
+  F.scene({ id: 'm1-corinthe', t0: tFinMarc - 0.3, t1: tCit8 - 0.5, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) {
+    const t = s.t, cam = M1.CAM_CORINTHE, aC = lisse(entre(t, tFinMarc, tFinMarc + 0.6));
+    C.carte(c, t, { cam, alpha: 0.85, lieux: { corinthe: { accent: true, alpha: aC }, jerusalem: { alpha: 0.5 * aC } } });
+    const [gx, gy] = scr(cam, [215, 178]);
+    texte(c, 'GRÈCE', gx, gy, { police: 'mono', taille: 21, espace: 6, couleur: 'rgba(255,255,255,0.6)', alpha: aC });
+    texte(c, 'SAINT PAUL · AUX CHRÉTIENS DE CORINTHE', 960, 452, { police: 'mono', taille: 21, espace: 6, couleur: COUL.creme, alpha: aC });
     const [cx, cy] = scr(cam, [306.6, 139.9]); lueur(c, cx, cy, 70, CREME_RGB, 0.3 * aC * (0.8 + 0.2 * Math.sin(t * 2)));
   } });
 
@@ -555,7 +554,7 @@
     c.save(); c.font = F.police(84, 'cormorant', 600); const L = c.measureText('Je crois en un seul Dieu').width, av = c.measureText('Je crois en ').width, w = c.measureText('un seul').width; c.restore();
     return 960 - L / 2 + av + w / 2;
   }
-  F.scene({ id: 'm1-paul', t0: tCit8 - 0.4, t1: TFIN, fonduEntree: 0.5, fonduFin: 0.3, dessine(c, s) {
+  F.scene({ id: 'm1-paul', t0: tCit8 - 0.1, t1: TFIN, fonduEntree: 0.5, fonduFin: 0.3, dessine(c, s) {
     const t = s.t;
     const part = lisse(entre(t, tCont, tCont + 0.9));                 /* la citation s'efface, « un seul » demeure */
     L8.forEach(o => { o.alpha = 1 - part; });
@@ -579,7 +578,7 @@
       const fond = 1 - lisse(entre(t, tConf + 0.5, tConf + 1.0));
       [[x1 + wUS / 2, y1], [x2 + wUS / 2, y2]].forEach(([x, y], i) => {
         const px = mix(x, xc, va), py = mix(y, yc, va);
-        c.save(); c.globalAlpha *= (i === 0 ? 1 : 1 - lisse(entre(t, tUnSeul, tUnSeul + 0.4))) * fond;
+        c.save(); c.globalAlpha *= (i === 0 ? 1 : 1 - lisse(entre(t, tCont + 0.5, tUnSeul))) * fond;
         c.font = monte > 0.5 ? F.police(taille, 'cormorant', 600) : F.police(taille, 'literata', 400, true); c.textAlign = 'center';
         c.fillStyle = COUL.creme; c.shadowColor = `rgba(${CREME_RGB},0.9)`; c.shadowBlur = 16; c.fillText('un seul', px, py); c.restore();
       });

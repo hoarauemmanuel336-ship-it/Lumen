@@ -5,9 +5,9 @@
 
 ## Cadrage de la carte « Israël parmi les nations » (repris par la main 4 en E)
 - C.carte(c, t, { cam: [1090, 490, 1.33] }) : de l'Égypte (Memphis, la vallée du Nil) à la Mésopotamie (Ninive, Babylone), Israël au tiers gauche.
-- Régions (étiquettes mono 21 px, espacement 6, posées en coordonnées d'écran par region()) : ÉGYPTE au point du monde (690, 742), MÉSOPOTAMIE (1290, 338), ISRAËL (858, 548) à gauche de sa zone (crème quand on le désigne), GRÈCE (300, 215) dans la vue large.
+- Régions (étiquettes mono 21 px, espacement 6, posées en coordonnées d'écran par region()) : ÉGYPTE au point du monde (690, 742), MÉSOPOTAMIE (1290, 338), ISRAËL (858, 548) à gauche de sa zone (crème quand on le désigne), GRÈCE (255, 92) dans la vue large.
 - Israël : une zone crème aux bords adoucis (flou 8 px), polygone du monde M1.ISRAEL (exposé en tête de mon fichier : window.M1.ISRAEL), de Dan à Beer-Sheva, de la côte au Jourdain.
-- Vue large (nations, Corinthe) : cam [860, 420, 0.95].
+- Vue large (toutes les nations) : cam [860, 420, 0.95] ; Corinthe : cam [620, 370, 1.15].
 - Sinaï : cam [800, 660, 2.3] ; route de la sortie d'Égypte M1.EXODE ; route de l'exil M1.EXIL (Jérusalem → Damas → Ribla → Thapsaque → l'Euphrate jusqu'à Babylone).
 Rappel technique : mes scènes se dessinent APRÈS les titres de cadre.js (ordre d'ajout) ; rien de moi ne doit donc paraître entre 69,77 et ~72,4 s (titre « Un seul Dieu ») ni après 234,07 s (titre « Un Nom donné »).
 
