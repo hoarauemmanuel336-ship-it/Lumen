@@ -63,3 +63,11 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Limite connue : sur téléphone tenu droit, les citations et petites étiquettes restent petites (l'image est réduite au cinquième) ; le plein écran en largeur les rend lisibles.
 - Fichier final : « Le Dieu unique.html », 38 Mo, audio intégré tel que fourni. À déposer au coffre (envoi/videos, espèce video) après accord.
 - À faire plus tard : reporter MOISE, ATTRIBUTS et la carte d'Israël dans le dessin commun du futur moteur.
+
+## Calage sur la voix : alignement forcé
+
+- L'utilisateur a constaté que le texte n'était pas aligné avec la voix. Cause : les instants étaient estimés (sous-titres ElevenLabs + silences), faute d'outil de reconnaissance joignable depuis l'espace de travail.
+- Recherche dans Claude et avec Claude : connecteur ElevenLabs (agents vocaux seulement, pas d'alignement), extensions de transcription (MegaScenes, VideoDB, AudioPod : transcription avec compte et crédits, moins précise qu'un alignement sur texte connu). En dehors : API d'alignement forcé d'ElevenLabs (clé nécessaire) et ctc-forced-aligner (libre, modèle MMS).
+- Retenu : robot « Alignement de la voix » dans relais-images (branche aligne/…, robot/aligne.py). 3 073 mots alignés en 634 s ; les 159 débuts de phrase tombent tous à moins de 0,15 s d'une fin de silence (contre 140 avec l'estimation). Écarts jusqu'à 3 s vers 923 s et 1107 s.
+- Le moteur lit les seuils « après N s » des parties sur les instants estimés (REPERES) et donne les instants mesurés : aucune scène à réécrire, aucune recherche manquée sur tout le film.
+- Film redéposé au coffre (envoi/video-34-recalee). Vérification du lecteur : 16 contrôles sur 17, le dernier tombant dans une pause entre deux phrases, où le sous-titre s'efface.
