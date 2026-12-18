@@ -78,3 +78,18 @@ Horizon (ligne de terre) à y 495, de x 120 à 1800 ; c'est aussi la hauteur des
 - Licorne redessinée : cheval de profil, encolure épaisse, ganache, épaule et hanche marquées, antérieurs (avant-bras, genou, canon, boulet, paturon, sabot), postérieurs (grasset, jambe, jarret saillant, canon droit), membres de l'autre côté plus pâles, corne torsadée.
 - `hebreu` part de l'opacité reçue (suit le fondu de la scène).
 - ATTRIBUTS et le paysage inchangés (signature et coordonnées figées pour la main 4).
+
+## Corrections après la relecture finale (faites, regardées)
+- **La source du paysage (forme retenue, pour la main 4)** : toujours en (960, 110), mais d'un autre ordre que l'étoile :
+  `lueur(c, 960, 110, 330, CREME_RGB, 0.16)` puis `C.source(c, 960, 110, 64, t, { force: 1.15, rayons: 1.1, nombre: 32 })` (à « plénitude » : r 74, force 1.45, rayons 1.7, halo 390 à 0.22). L'étoile reste `C.etoile(c, 1500, 170, 14, t)`. Rayons vers (480, 236), (1180, 562) (poitrine), (1500, 170).
+- Rayons de la source rangée en colonne : ils partent d'elle et traversent la colonne à 35 % (`rayonsScene`), puis éclat plein sur la scène.
+- « essence », « existence » (minuscules, comme dans les panneaux) puis « être » posés sous la source (y 212), et n'apparaissent qu'une fois la source descendue ; Thomas d'Aquin sous la source.
+- Panneaux éteints avant le retour du paysage ; NOTRE CONNAISSANCE fixe sous l'arc ; Augustin : la ligne et le chêne présent paraissent dès « être vraiment ».
+- Infini : la lumière de la source traverse toute la scène dès « infini » (étiquette SANS BORNES), puis le cadre. « ne peuvent te contenir » : la lumière passe les trois cieux. 1 Rois 8:27 gardée 1,7 s ; les lumières de « présent partout » attendent qu'elle soit partie pour paraître sur son emplacement.
+- « d'un seul regard » : une seule nappe de lumière, partie de la source, qui couvre toute la ligne du temps.
+- 2 Timothée 2:13 et Psaume 139:1-2 gardées 1,7 s (la colonne reste jusqu'à « Il se connaît »).
+- Jarre dans son propre cadre (plein), hors du paysage ; horizon du paysage à partir de x 900.
+- « Dieu veut » : les trois créatures d'abord seulement pensées (pointillé), puis créées à « créé ». « tout-puissant » posé avant le Credo.
+- Croissant de lune d'une seule forme ; tombeau taillé dans une paroi (encadrement, banquette, linges, suaire roulé à part, pierre dans sa rainure) ; mer ouverte en perspective (passage qui file vers l'horizon, murailles hautes près de nous, marcheurs de dos) ; séraphins avec robe, mains jointes, tête devinée derrière les ailes croisées, pieds sous les ailes ; Temple vu plus de côté (rapport 3:1) ; licorne : tête de cheval (chanfrein, bout du nez, bouche, ganache), corne au milieu du front, jarrets saillants, sabots.
+- LE SANCTUS écarté de la référence, en blanc atténué ; « sa sagesse / sa bonté » sous la source, hors des rayons ; la roue entière s'allume dès « cette impossibilité ».
+- Passe entière refaite toutes les 4 s (458 → 788) et arrêts sur chaque scène touchée.

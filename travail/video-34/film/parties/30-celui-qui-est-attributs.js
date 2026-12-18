@@ -170,26 +170,28 @@ window.ATTRIBUTS = (function () {
        bout du nez, la ganache ronde, la gorge, la pointe de l'épaule et le
        poitrail ; puis le ventre, entre les membres */
     const corps = adoucit([[-0.53, -0.62], [-0.54, -0.78], [-0.49, -0.92], [-0.4, -1.0], [-0.2, -0.97], [-0.05, -0.94], [0.1, -0.97], [0.2, -1.0],
-      [0.32, -1.08], [0.44, -1.22], [0.53, -1.36], [0.61, -1.45], [0.67, -1.45], [0.73, -1.34], [0.79, -1.23], [0.85, -1.13], [0.885, -1.085],
-      [0.875, -1.04], [0.83, -1.03], [0.79, -1.05], [0.74, -1.08], [0.67, -1.1], [0.62, -1.15], [0.59, -1.22], [0.555, -1.13], [0.535, -0.99],
+      [0.32, -1.08], [0.44, -1.22], [0.53, -1.36], [0.61, -1.45], [0.67, -1.45], [0.73, -1.35], [0.79, -1.24], [0.85, -1.14], [0.89, -1.08],
+      [0.91, -1.03], [0.895, -0.99], [0.86, -0.985], [0.835, -1.0], [0.81, -0.995], [0.775, -1.03], [0.72, -1.07], [0.66, -1.09], [0.615, -1.14], [0.6, -1.22], [0.555, -1.13], [0.535, -0.99],
       [0.56, -0.85], [0.555, -0.73], [0.5, -0.63]], 3);
     const ventre = adoucit([[0.37, -0.57], [0.2, -0.52], [0.0, -0.51], [-0.15, -0.54], [-0.22, -0.6]], 3);
     /* l'antérieur : avant-bras, genou, canon, boulet, paturon, sabot */
     const avant = dx => adoucit([[0.5 + dx, -0.63], [0.49 + dx, -0.46], [0.47 + dx, -0.34], [0.465 + dx, -0.3], [0.462 + dx, -0.13], [0.47 + dx, -0.08], [0.515 + dx, -0.015], [0.535 + dx, 0], [0.445 + dx, 0], [0.44 + dx, -0.04], [0.428 + dx, -0.09], [0.424 + dx, -0.28], [0.418 + dx, -0.34], [0.395 + dx, -0.47], [0.37 + dx, -0.57]], 1);
     /* le postérieur : cuisse, grasset, jambe, jarret saillant en arrière,
        canon droit, boulet, sabot */
-    const arriere = dx => adoucit([[-0.22 + dx, -0.6], [-0.26 + dx, -0.47], [-0.32 + dx, -0.35], [-0.35 + dx, -0.27], [-0.35 + dx, -0.12], [-0.343 + dx, -0.075], [-0.3 + dx, -0.015], [-0.285 + dx, 0], [-0.375 + dx, 0], [-0.385 + dx, -0.04], [-0.4 + dx, -0.09], [-0.405 + dx, -0.24], [-0.445 + dx, -0.31], [-0.47 + dx, -0.4], [-0.49 + dx, -0.5], [-0.53 + dx, -0.62]], 1);
+    const arriere = dx => adoucit([[-0.22 + dx, -0.6], [-0.26 + dx, -0.47], [-0.32 + dx, -0.35], [-0.35 + dx, -0.27], [-0.35 + dx, -0.12], [-0.343 + dx, -0.075], [-0.3 + dx, -0.015], [-0.285 + dx, 0], [-0.375 + dx, 0], [-0.385 + dx, -0.04], [-0.4 + dx, -0.09], [-0.405 + dx, -0.24], [-0.475 + dx, -0.315], [-0.482 + dx, -0.4], [-0.49 + dx, -0.5], [-0.53 + dx, -0.62]], 1);
     const queue = [B([[-0.49, -0.92], [-0.66, -0.92], [-0.7, -0.65], [-0.64, -0.36]], 14), B([[-0.5, -0.9], [-0.6, -0.82], [-0.62, -0.6], [-0.57, -0.42]], 14), B([[-0.48, -0.93], [-0.72, -0.98], [-0.78, -0.7], [-0.7, -0.44]], 14)];
     const criniere = []; for (let k = 0; k < 8; k++) { const u = k / 7, x = mix(0.58, 0.22, u), y = mix(-1.42, -1.02, u); criniere.push(B([[x, y], [x - 0.05, y + 0.02], [x - 0.08, y + 0.07], [x - 0.07, y + 0.14]], 8)); }
     const toupet = B([[0.645, -1.45], [0.69, -1.42], [0.7, -1.38], [0.69, -1.34]], 8);
-    const oreille = [[0.6, -1.46], [0.585, -1.6], [0.65, -1.48]];
-    const corne = [[0.655, -1.46], [0.84, -1.9], [0.7, -1.43]];
-    const spires = []; for (let k = 1; k < 7; k++) { const u = k / 7, bx = mix(0.677, 0.84, u), by = mix(-1.445, -1.9, u), w = 0.03 * (1 - u); spires.push([[bx - w, by + w * 0.5], [bx + w, by - w * 0.35]]); }
-    const naseau = B([[0.85, -1.1], [0.865, -1.115], [0.875, -1.1], [0.868, -1.085]], 6);
-    const ganache = B([[0.66, -1.17], [0.7, -1.22], [0.74, -1.2], [0.75, -1.13]], 10);
+    const oreille = [[0.6, -1.455], [0.575, -1.59], [0.635, -1.47]];
+    const corne = [[0.68, -1.42], [0.87, -1.87], [0.725, -1.39]];
+    const spires = []; for (let k = 1; k < 7; k++) { const u = k / 7, bx = mix(0.702, 0.87, u), by = mix(-1.405, -1.87, u), w = 0.03 * (1 - u); spires.push([[bx - w, by + w * 0.5], [bx + w, by - w * 0.35]]); }
+    const naseau = B([[0.865, -1.07], [0.88, -1.085], [0.893, -1.07], [0.885, -1.055]], 6);
+    const bouche = [[0.895, -1.0], [0.86, -1.005], [0.84, -1.0]];
+    const ganache = B([[0.64, -1.13], [0.68, -1.2], [0.73, -1.19], [0.75, -1.11]], 10);
     const epaule = B([[0.23, -0.97], [0.36, -0.86], [0.44, -0.72], [0.47, -0.62]], 10);
     const hanche = B([[-0.36, -0.98], [-0.3, -0.85], [-0.25, -0.72], [-0.22, -0.62]], 10);
-    return { corps, ventre, devant: [avant(-0.08), arriere(0.06)], derriere: [avant(0), arriere(0)], queue, criniere, toupet, oreille, corne, spires, naseau, ganache, epaule, hanche, oeil: [0.695, -1.35] };
+    const sabots = [0.44, 0.36, -0.39, -0.33].map(x0 => [[x0 - 0.005, -0.045], [x0 + 0.1, -0.045]]);
+    return { sabots, bouche, corps, ventre, devant: [avant(-0.08), arriere(0.06)], derriere: [avant(0), arriere(0)], queue, criniere, toupet, oreille, corne, spires, naseau, ganache, epaule, hanche, oeil: [0.725, -1.32] };
   })();
   function licorne(c, x, y, h, prog, a) {
     const P = pts => pts.map(([u, v]) => [x + (u - 0.15) * h, y + v * h]);
@@ -206,6 +208,8 @@ window.ATTRIBUTS = (function () {
     trace(c, P(LICORNE.toupet), pr(0.6), { ...op, epaisseur: 1.3 });
     trace(c, P(LICORNE.oreille), pr(0.5), op);
     trace(c, P(LICORNE.naseau), pr(0.5), { ...op, pointille: null, epaisseur: 1.3 });
+    trace(c, P(LICORNE.bouche), pr(0.5), { ...op, pointille: null, epaisseur: 1.1 });
+    LICORNE.sabots.forEach(q => trace(c, P(q), pr(0.6), { ...op, pointille: null, epaisseur: 1.3 }));
     trace(c, P(LICORNE.corne), pr(0.7), { ...op, alpha: 0.75 * a });
     LICORNE.spires.forEach(q => trace(c, P(q), pr(0.7), { ...op, pointille: null, epaisseur: 1.3, alpha: 0.7 * a }));
     const [ox, oy] = P([LICORNE.oeil])[0];
@@ -269,7 +273,7 @@ window.ATTRIBUTS = (function () {
     const t = s.t;
     /* le paysage s'efface pendant l'excursion des deux questions (vers les
        deux panneaux), puis revient */
-    const vis = 1 - vers(t, T.deux + 0.3, 0.8) * (1 - vers(t, T.existe + 0.6, 0.8));
+    const vis = 1 - vers(t, T.deux + 0.3, 0.8) * (1 - vers(t, T.existe + 1.0, 0.7));
     if (vis > 0.01) {
       c.save(); c.globalAlpha *= vis;
       const sourceY = mix(-90, PAYS.source[1], doux(clamp((t - T.enDieu) / 1.6)));
@@ -294,8 +298,11 @@ window.ATTRIBUTS = (function () {
         const fortRay = mix(0.55, 1, vers(t, T.toute, 1.0)) * (1 - 0.45 * vers(t, T.enDieu + 0.4, 0.6) * (1 - vers(t, T.toute - 0.3, 0.8)));
         rayons(c, [960, sourceY], CIBLES, t, ap * fortRay, vers(t, T.instant, 0.8), clamp((t - T.recu) / 1.0));
         const plein = vers(t, T.plenitude, T.plenFin - T.plenitude);
+        /* la source, d'un autre ordre que l'étoile : bien plus grande, avec
+           son halo crème et ses longs rayons (forme reprise par la main 4) */
         c.save(); c.globalAlpha *= ap;
-        C.source(c, PAYS.source[0], sourceY, 44 + 10 * plein, t, { force: 1 + 0.35 * plein, rayons: 0.6 + 0.8 * plein });
+        lueur(c, PAYS.source[0], sourceY, 330 + 60 * plein, CREME_RGB, 0.16 + 0.06 * plein);
+        C.source(c, PAYS.source[0], sourceY, 64 + 10 * plein, t, { force: 1.15 + 0.3 * plein, rayons: 1.1 + 0.6 * plein, nombre: 32 });
         c.restore();
       }
       /* les trois créatures */
@@ -306,23 +313,23 @@ window.ATTRIBUTS = (function () {
       creature(c, 'etoile', ex, ey, er, t, e, vers(t, T.etoile, 0.6));
       /* « en Dieu », ses deux faces ne font qu'un : être (sous la source,
          entre les rayons) */
-      const mf = vers(t, T.enDieu + 0.4, 0.6) * (1 - vers(t, T.thomas + 0.8, 0.6));
+      const mf = vers(t, T.enDieu + 1.4, 0.6) * (1 - vers(t, T.thomas + 0.8, 0.6));
       if (mf > 0) {
         const u = doux(clamp((t - T.fontUn) / (T.detre - T.fontUn)));
         const k1 = accent(t, T.ilEst, T.quilSoit), k2 = accent(t, T.quilSoit, T.fontUn + 0.4);
-        mot(c, 'ESSENCE', 880, mix(290, 322, u), mf * (1 - lisse(u * 2)), k1, { taille: 30, poids: 600 });
-        mot(c, 'EXISTENCE', 880, mix(354, 322, u), mf * (1 - lisse(u * 2)), k2, { taille: 30, poids: 600 });
-        mot(c, 'ÊTRE', 880, 334, mf * lisse(u * 2 - 1), 1, { taille: 48, poids: 600 });
+        mot(c, 'essence', mix(830, 960, u), 212, mf * (1 - lisse(u * 2)), k1, { taille: 36 });
+        mot(c, 'existence', mix(1095, 960, u), 212, mf * (1 - lisse(u * 2)), k2, { taille: 36 });
+        mot(c, 'être', 960, 214, mf * lisse(u * 2 - 1), 1, { taille: 50 });
       }
       const th = vers(t, T.thomas, 0.6) * (1 - vers(t, T.toute - 0.2, 0.8));
       if (th > 0) {
-        texte(c, '« l’Être même subsistant »', 880, 330, { police: 'literata', italique: true, taille: 38, alpha: vers(t, T.etreMeme, 0.5) * th, lueur: 10 });
-        etiq(c, 'SAINT THOMAS D’AQUIN', 880, 380, th);
+        texte(c, '« l’Être même subsistant »', 960, 222, { police: 'literata', italique: true, taille: 38, alpha: vers(t, T.etreMeme, 0.5) * th, lueur: 10 });
+        etiq(c, 'SAINT THOMAS D’AQUIN', 960, 268, th);
       }
       c.restore();
     }
     /* ── l'excursion : deux panneaux, ce qu'elle est / qu'elle soit ── */
-    const pan = vers(t, T.deux + 0.7, 0.8) * (1 - vers(t, T.existe + 0.5, 0.8));
+    const pan = vers(t, T.deux + 0.7, 0.8) * (1 - vers(t, T.existe + 0.4, 0.75));
     if (pan > 0.01) {
       c.save(); c.globalAlpha *= pan;
       trace(c, [[960, 150], [960, 760]], 1, { epaisseur: 1, alpha: 0.25, lueur: 0 });
@@ -391,8 +398,8 @@ window.ATTRIBUTS = (function () {
       c.restore();
     }
     ligneTemps(c, t, 220, 1700, 700, {
-      prog: entre(t, T.passent - 0.3, T.passent + 1.2),
-      present: vers(t, T.passent + 0.2, 0.8), passe: vers(t, T.etaient, 0.8), futur: vers(t, T.seront, 0.8), egal: eg,
+      prog: entre(t, T.vraiment, T.vraiment + 1.4),
+      present: vers(t, T.vraiment + 0.4, 0.8), passe: vers(t, T.etaient, 0.8), futur: vers(t, T.seront, 0.8), egal: eg,
     });
     mot(c, 'un éternel aujourd’hui', 960, 812, vers(t, T.eternel, 0.6), 1, { taille: 38 });
   } });
@@ -413,7 +420,7 @@ window.ATTRIBUTS = (function () {
       trace(c, pts, 1, { epaisseur: 2.4, couleur: COUL.creme, alpha: mix(0.95, 0.45, dep), lueur: 10 });
       lueur(c, 960, 400, R, '255,255,255', 0.08 * vers(t, T.connaissons + 0.4, 0.8));
       const a = -Math.PI / 2 + fin * Math.PI * 2;
-      etiq(c, 'NOTRE CONNAISSANCE', 960 + Math.cos(a) * (R + 40) - 10, 400 + Math.sin(a) * (R + 40) + 4, vers(t, T.connaissons + 0.6, 0.6), { align: 'right', couleur: 'rgba(255,255,255,0.7)', taille: 16, espace: 3 });
+      etiq(c, 'NOTRE CONNAISSANCE', 960, 400 + R + 60, vers(t, T.connaissons + 0.6, 0.6), { couleur: 'rgba(255,255,255,0.7)', espace: 3 });
     }
   } });
 
@@ -435,8 +442,10 @@ window.ATTRIBUTS = (function () {
      vestibule. Vue de trois quarts, sur son parvis. Pied au centre de la
      façade en (x, y), h = hauteur totale à l'image. */
   function temple(c, x, y, h, prog = 1, o = {}) {
-    const u = h / 46, a = o.alpha == null ? 1 : o.alpha;
-    const P = (cx, hy, d = 0) => [x + (cx - 6 + d * 0.3) * u, y - (hy + d * 0.175) * u];
+    /* vue de trois quarts assez tournée pour que la maison montre sa
+       longueur : trois fois plus longue que large (1 Rois 6:2) */
+    const u = h / 50, a = o.alpha == null ? 1 : o.alpha;
+    const P = (cx, hy, d = 0) => [x + (cx - 29 + d * 0.78) * u, y - (hy + d * 0.2) * u];
     c.save(); c.globalAlpha *= a;
     const pr = k => clamp(prog * 2.2 - k * 0.12);
     /* le parvis */
@@ -446,7 +455,7 @@ window.ATTRIBUTS = (function () {
     face(c, [P(-10, 32, 10), P(10, 32, 10), P(10, 32, 70), P(-10, 32, 70)], pr(1));
     face(c, [P(10, 2, 10), P(10, 2, 70), P(10, 32, 70), P(10, 32, 10)], pr(1));
     /* les fenêtres hautes, au-dessus des chambres */
-    for (let d = 16; d <= 64; d += 8) face(c, [P(10, 21, d), P(10, 21, d + 2.4), P(10, 28, d + 2.4), P(10, 28, d)], pr(3), { epaisseur: 1.1, alpha: 0.7, lueur: 0 });
+    for (let d = 14; d <= 64; d += 6) face(c, [P(10, 21, d), P(10, 21, d + 2.4), P(10, 28, d + 2.4), P(10, 28, d)], pr(3), { epaisseur: 1.1, alpha: 0.7, lueur: 0 });
     /* les chambres latérales, à gauche (de face) et à droite */
     face(c, [P(-17, 17, 10), P(-10, 17, 10), P(-10, 17, 70), P(-17, 17, 70)], pr(2), { alpha: 0.8 });
     face(c, [P(-17, 2, 10), P(-10, 2, 10), P(-10, 17, 10), P(-17, 17, 10)], pr(2), { alpha: 0.8 });
@@ -527,18 +536,29 @@ window.ATTRIBUTS = (function () {
     const bat = Math.sin(t * 1.7 + sens) * 0.03 * h;
     const X = v => x + v * h;
     /* les deux ailes qui volent, grandes, levées */
-    aile(c, [X(-0.06), y - 0.17 * h], [X(-0.34), y - 0.46 * h - bat * 0.5], [X(-0.7), y - 0.5 * h - bat], 0.32 * h, Math.PI / 2 + 0.35, a);
-    aile(c, [X(0.06), y - 0.17 * h], [X(0.34), y - 0.46 * h - bat * 0.5], [X(0.7), y - 0.5 * h - bat], 0.32 * h, Math.PI / 2 - 0.35, a);
-    /* le corps, vêtu d'une longue robe aux plis droits */
-    face(c, [[X(-0.07), y - 0.2 * h], [X(0.07), y - 0.2 * h], [X(0.1), y + 0.36 * h], [X(-0.1), y + 0.36 * h]], 1, { alpha: a * 0.85, lueur: 6 });
-    for (const v of [-0.04, 0, 0.04]) trace(c, [[X(v * 0.8), y - 0.1 * h], [X(v * 1.3), y + 0.34 * h]], 1, { epaisseur: 0.9, alpha: a * 0.4, lueur: 0 });
+    aile(c, [X(-0.08), y - 0.19 * h], [X(-0.36), y - 0.46 * h - bat * 0.5], [X(-0.72), y - 0.5 * h - bat], 0.32 * h, Math.PI / 2 + 0.35, a);
+    aile(c, [X(0.08), y - 0.19 * h], [X(0.36), y - 0.46 * h - bat * 0.5], [X(0.72), y - 0.5 * h - bat], 0.32 * h, Math.PI / 2 - 0.35, a);
+    /* le corps : une longue robe, des épaules à l'ourlet, les manches qui
+       descendent vers les mains jointes */
+    const robe = bezier([[X(-0.1), y - 0.2 * h], [X(-0.12), y - 0.05 * h], [X(-0.1), y + 0.2 * h], [X(-0.12), y + 0.4 * h], [X(-0.04), y + 0.42 * h], [X(0.04), y + 0.42 * h], [X(0.12), y + 0.4 * h], [X(0.1), y + 0.2 * h], [X(0.12), y - 0.05 * h], [X(0.1), y - 0.2 * h], [X(0.03), y - 0.235 * h], [X(-0.03), y - 0.235 * h], [X(-0.1), y - 0.2 * h]], 10);
+    face(c, robe, 1, { alpha: a * 0.9, lueur: 6 });
+    for (const sg of [-1, 1]) trace(c, bezier([[X(sg * 0.1), y - 0.19 * h], [X(sg * 0.11), y - 0.1 * h], [X(sg * 0.07), y - 0.03 * h], [X(sg * 0.025), y - 0.0 * h]], 12), 1, { epaisseur: 1.3, alpha: a * 0.8, lueur: 4 });
+    face(c, F.cercle(X(0), y - 0.005 * h, 0.03 * h, 20), 1, { epaisseur: 1.3, alpha: a, lueur: 6 });
+    for (const v of [-0.05, 0, 0.05]) trace(c, [[X(v * 0.9), y + 0.05 * h], [X(v * 1.4), y + 0.4 * h]], 1, { epaisseur: 0.9, alpha: a * 0.35, lueur: 0 });
+    /* la tête, qu'on devine derrière les ailes qui couvrent la face */
+    face(c, F.cercle(X(0), y - 0.31 * h, 0.065 * h, 30), 1, { epaisseur: 1.4, alpha: a * 0.8, lueur: 8 });
+    lueur(c, X(0), y - 0.33 * h, 0.12 * h, CREME_RGB, 0.25 * a);
     /* deux ailes qui couvrent les pieds */
-    aile(c, [X(-0.08), y + 0.06 * h], [X(-0.2), y + 0.24 * h], [X(0.04), y + 0.5 * h], 0.2 * h, 0.55, a, 11);
-    aile(c, [X(0.08), y + 0.06 * h], [X(0.2), y + 0.24 * h], [X(-0.04), y + 0.5 * h], 0.2 * h, Math.PI - 0.55, a, 11);
-    /* deux ailes qui couvrent la face */
-    aile(c, [X(-0.07), y - 0.18 * h], [X(-0.17), y - 0.5 * h], [X(0.06), y - 0.44 * h], 0.2 * h, Math.PI / 2 - 0.2, a, 11);
-    aile(c, [X(0.07), y - 0.18 * h], [X(0.17), y - 0.5 * h], [X(-0.06), y - 0.44 * h], 0.2 * h, Math.PI / 2 + 0.2, a, 11);
+    aile(c, [X(-0.09), y + 0.08 * h], [X(-0.2), y + 0.26 * h], [X(0.04), y + 0.46 * h], 0.17 * h, 0.55, a, 11);
+    aile(c, [X(0.09), y + 0.08 * h], [X(0.2), y + 0.26 * h], [X(-0.04), y + 0.46 * h], 0.17 * h, Math.PI - 0.55, a, 11);
+    /* les pieds, qui dépassent sous les ailes du bas, et les chevilles */
+    for (const sg of [-1, 1]) face(c, bezier([[X(sg * 0.012), y + 0.6 * h], [X(sg * 0.02), y + 0.66 * h], [X(sg * 0.05), y + 0.68 * h], [X(sg * 0.058), y + 0.655 * h], [X(sg * 0.06), y + 0.63 * h], [X(sg * 0.05), y + 0.6 * h], [X(sg * 0.012), y + 0.6 * h]], 6), 1, { epaisseur: 1.2, alpha: a, lueur: 5 });
+    for (const sg of [-1, 1]) trace(c, [[X(sg * 0.025), y + 0.5 * h], [X(sg * 0.03), y + 0.6 * h]], 1, { epaisseur: 1.2, alpha: a * 0.8, lueur: 4 });
+    /* deux ailes qui couvrent la face, croisées devant elle */
+    aile(c, [X(-0.08), y - 0.2 * h], [X(-0.2), y - 0.42 * h], [X(0.08), y - 0.31 * h], 0.15 * h, Math.PI / 2 - 0.25, a, 11);
+    aile(c, [X(0.08), y - 0.2 * h], [X(0.2), y - 0.42 * h], [X(-0.08), y - 0.31 * h], 0.15 * h, Math.PI / 2 + 0.25, a, 11);
   }
+
 
   /* ── LA JARRE ── une jarre à eau de terre cuite, comme en Israël
      ancien : fond plat, panse ovoïde, épaule, col court, lèvre, deux anses
@@ -582,56 +602,72 @@ window.ATTRIBUTS = (function () {
         c.restore();
         /* la lune en croissant et les étoiles */
         const lx = x - 0.3 * w, ly = y - 0.2 * w, lr = 0.05 * w;
-        c.save(); c.globalAlpha *= pa; c.fillStyle = '#fff'; c.shadowColor = '#fff'; c.shadowBlur = 8; c.beginPath(); c.arc(lx, ly, lr, 0, Math.PI * 2); c.fill(); c.globalCompositeOperation = 'destination-out'; c.shadowBlur = 0; c.beginPath(); c.arc(lx + lr * 0.45, ly - lr * 0.15, lr * 0.9, 0, Math.PI * 2); c.fill(); c.restore();
+        /* le croissant : une seule forme, bordée de deux arcs */
+        c.save(); c.globalAlpha *= pa; c.fillStyle = '#fff'; c.shadowColor = '#fff'; c.shadowBlur = 8; c.beginPath();
+        c.arc(lx, ly, lr, Math.PI * 0.32, Math.PI * 1.68, false); c.arc(lx + lr * 0.5, ly, lr * 0.86, Math.PI * 1.48, Math.PI * 0.52, true); c.closePath(); c.fill(); c.restore();
         const rnd = C.graine(33); for (let k = 0; k < 9; k++) { const sx = x - w * 0.45 + rnd() * w * 0.9, sy2 = y - w * 0.32 + rnd() * w * 0.3; if (Math.hypot(sx - lx, sy2 - ly) < 30) continue; c.save(); c.globalAlpha *= pa * 0.9; C.etoile(c, sx, sy2, 2 + rnd() * 2.5, t + k); c.restore(); }
       }
     }
     if (quoi === 'mer') {
-      const hz = y - 0.08 * w;
-      trace(c, [[x - w / 2, hz], [x + w / 2, hz]], prog, { ...op, alpha: 0.6, lueur: 0 });
-      /* le passage, qui file vers l'horizon */
-      trace(c, [[x - 0.13 * w, y + 0.33 * w], [x - 0.012 * w, hz]], prog, { ...op, alpha: 0.7 });
-      trace(c, [[x + 0.13 * w, y + 0.33 * w], [x + 0.012 * w, hz]], prog, { ...op, alpha: 0.7 });
-      /* les deux murailles d'eau, hautes près de nous, basses au loin ; leur
-         face intérieure ruisselle, leur crête écume */
+      /* vue du rivage : le passage à sec file vers l'horizon, entre deux
+         murailles d'eau qui montent de part et d'autre, hautes près de nous,
+         plus basses à mesure qu'elles s'éloignent (perspective à un point) */
+      const hz = y - 0.12 * w, yb = y + 0.33 * w, V = [x, hz];
+      trace(c, [[x - w / 2, hz], [x + w / 2, hz]], prog, { ...op, alpha: 0.5, lueur: 0 });
       for (const sg of [-1, 1]) {
-        const bas = [x + sg * 0.13 * w, y + 0.33 * w], loin = [x + sg * 0.012 * w, hz];
-        const crete = []; for (let k = 0; k <= 30; k++) { const v = k / 30, bx = mix(bas[0], loin[0], v), by = mix(bas[1], loin[1], v), hh = mix(0.62 * w, 0.05 * w, Math.pow(v, 0.6)); crete.push([bx + sg * 0.03 * w * (1 - v), by - hh + Math.sin(v * 26 + t * 2) * 3 * (1 - v)]); }
-        const dessus = []; for (let k = 0; k <= 20; k++) { const v = k / 20; dessus.push([mix(crete[0][0], x + sg * 0.5 * w, v), crete[0][1] + v * 0.04 * w + Math.sin(v * 14 + t * 1.5) * 3]); }
-        face(c, [bas, ...crete, [x + sg * 0.5 * w, hz], [x + sg * 0.5 * w, y + 0.33 * w]], prog, { epaisseur: 0.1, alpha: 0, lueur: 0 });
-        trace(c, crete, prog, op);
-        trace(c, [bas, crete[0]], prog, op);
-        trace(c, dessus, prog, { ...op, alpha: 0.75 });
-        /* les couches de l'eau sur la face intérieure, qui fuient vers le loin */
-        for (const f of [0.18, 0.36, 0.54, 0.72, 0.88]) { const ln = []; for (let k = 0; k <= 30; k++) { const v = k / 30, q = crete[k], bx = mix(bas[0], loin[0], v), by = mix(bas[1], loin[1], v); ln.push([mix(bx, q[0], f), mix(by, q[1], f) + Math.sin(v * 30 + f * 9 + t * 1.8) * 2.2 * (1 - v)]); } trace(c, ln, prog, { epaisseur: 0.9, alpha: 0.45, lueur: 0 }); }
-        /* la mer au-dehors, à sa hauteur, de part et d'autre */
-        for (let k = 0; k < 4; k++) { const yy = crete[0][1] + 0.08 * w + k * 0.06 * w, ln = []; for (let q = 0; q <= 16; q++) { const v = q / 16; ln.push([mix(crete[0][0] + sg * 0.02 * w, x + sg * 0.5 * w, v), yy + Math.sin(v * 12 + k + t * 1.4) * 2.5]); } trace(c, ln, prog, { epaisseur: 0.9, alpha: 0.35, lueur: 0 }); }
-        for (let k = 0; k < 6; k++) { const v = k / 6 + 0.04, q = crete[Math.round(v * 30)], r = 0.025 * w * (1 - v); trace(c, F.cercle(q[0] - sg * r * 0.5, q[1] + r * 0.3, r, 16, -Math.PI / 2).slice(0, 12), prog, { epaisseur: 1, alpha: 0.6, lueur: 0 }); }
+        const nb = [x + sg * 0.27 * w, yb], nt = [x + sg * 0.29 * w, yb - 0.58 * w], fb = [x + sg * 0.012 * w, hz], ft = [x + sg * 0.014 * w, hz - 0.04 * w];
+        const crete = []; for (let k = 0; k <= 30; k++) { const v = Math.pow(k / 30, 0.8); crete.push([mix(nt[0], ft[0], v), mix(nt[1], ft[1], v) + Math.sin(k * 0.9 + t * 2) * 2.5 * (1 - v)]); }
+        /* la muraille : sa face tournée vers le passage, et sa tranche près de nous */
+        face(c, [nb, ...crete, fb], prog, { epaisseur: 1.6, lueur: 6 });
+        face(c, [nb, nt, [x + sg * 0.5 * w, nt[1] - 0.02 * w], [x + sg * 0.5 * w, yb]], prog, { epaisseur: 1.2, alpha: 0.6, lueur: 0 });
+        /* les couches de l'eau qui fuient vers le loin */
+        for (const f of [0.15, 0.32, 0.5, 0.68, 0.85]) { const ln = []; for (let k = 0; k <= 30; k++) { const v = Math.pow(k / 30, 0.8), bx = mix(nb[0], fb[0], v), by = mix(nb[1], fb[1], v); ln.push([mix(bx, crete[k][0], f), mix(by, crete[k][1], f) + Math.sin(k * 0.8 + f * 9 + t * 1.8) * 2 * (1 - v)]); } trace(c, ln, prog, { epaisseur: 0.9, alpha: 0.42, lueur: 0 }); }
+        for (let k = 1; k < 6; k++) { const yy = mix(nt[1], yb, k / 6), ln = []; for (let q = 0; q <= 14; q++) { const v = q / 14; ln.push([mix(nb[0], x + sg * 0.5 * w, v), yy + Math.sin(v * 10 + k + t * 1.4) * 2]); } trace(c, ln, prog, { epaisseur: 0.9, alpha: 0.35, lueur: 0 }); }
+        /* l'écume de la crête */
+        for (let k = 0; k < 7; k++) { const q = crete[k * 3], r = 0.022 * w * (1 - k / 9); trace(c, F.cercle(q[0], q[1] + r * 0.4, r, 16, -Math.PI / 2).slice(0, 12), prog, { epaisseur: 1, alpha: 0.6, lueur: 0 }); }
       }
-      /* le peuple en marche, petit, sur le sol sec */
-      for (let k = 0; k < 6; k++) { const v = 0.15 + k * 0.12, px = x + Math.sin(k * 2.1) * 0.03 * w * (1 - v), py = mix(y + 0.3 * w, hz, v), hh = mix(0.07 * w, 0.015 * w, v); c.save(); c.globalAlpha *= clamp(prog * 2 - 1) * 0.9; c.fillStyle = '#fff'; c.beginPath(); c.arc(px, py - hh, hh * 0.18, 0, Math.PI * 2); c.fill(); c.fillRect(px - hh * 0.12, py - hh * 0.82, hh * 0.24, hh * 0.82); c.restore(); }
+      /* le sol sec du passage */
+      for (let k = 1; k < 5; k++) { const v = Math.pow(k / 5, 1.6), yy = mix(yb, hz, v); trace(c, [[mix(x - 0.27 * w, x - 0.012 * w, v), yy], [mix(x + 0.27 * w, x + 0.012 * w, v), yy]], prog, { epaisseur: 0.8, alpha: 0.3, lueur: 0 }); }
+      /* le peuple en marche, vu de dos, de plus en plus petit au loin */
+      for (let k = 0; k < 7; k++) {
+        const v = 0.08 + k * 0.12, sgx = (k % 2 ? 1 : -1) * 0.06 * w * (1 - v), px = x + sgx, py = mix(yb - 0.02 * w, hz, Math.pow(v, 0.8)), hh = mix(0.15 * w, 0.02 * w, Math.pow(v, 0.7));
+        c.save(); c.globalAlpha *= clamp(prog * 2 - 1); c.fillStyle = '#fff'; c.shadowColor = '#fff'; c.shadowBlur = 4;
+        c.beginPath(); c.arc(px, py - hh * 0.9, hh * 0.1, 0, Math.PI * 2); c.fill();
+        c.beginPath(); c.moveTo(px - hh * 0.13, py - hh * 0.78); c.lineTo(px + hh * 0.13, py - hh * 0.78); c.lineTo(px + hh * 0.17, py - hh * 0.15); c.lineTo(px - hh * 0.17, py - hh * 0.15); c.closePath(); c.fill();
+        c.fillRect(px - hh * 0.1, py - hh * 0.15, hh * 0.06, hh * 0.15); c.fillRect(px + hh * 0.04, py - hh * 0.15, hh * 0.06, hh * 0.15);
+        c.restore();
+      }
     }
     if (quoi === 'tombeau') {
+      /* un tombeau taillé dans une paroi de roc : la paroi, l'entrée
+         creusée dedans, la banquette où reposent les linges, la pierre ronde
+         roulée de côté dans sa rainure ; l'aube derrière */
       const sol = y + 0.3 * w;
-      /* l'aube derrière la colline */
-      lueur(c, x - 0.25 * w, y - 0.12 * w, 0.45 * w, CREME_RGB, 0.32 * clamp(prog * 2 - 0.8));
-      const roc = bezier([[x - w / 2, sol], [x - 0.45 * w, y + 0.05 * w], [x - 0.35 * w, y - 0.1 * w], [x - 0.18 * w, y - 0.14 * w], [x, y - 0.18 * w], [x + 0.2 * w, y - 0.12 * w], [x + 0.32 * w, y - 0.04 * w], [x + 0.44 * w, y + 0.06 * w], [x + 0.47 * w, y + 0.2 * w], [x + 0.5 * w, sol]], 14);
-      face(c, roc, prog, { epaisseur: 1.7 });
+      lueur(c, x - 0.3 * w, y - 0.22 * w, 0.42 * w, CREME_RGB, 0.32 * clamp(prog * 2 - 0.8));
+      const crete = [[x - w / 2, y - 0.14 * w], [x - 0.38 * w, y - 0.19 * w], [x - 0.3 * w, y - 0.16 * w], [x - 0.18 * w, y - 0.22 * w], [x - 0.05 * w, y - 0.18 * w], [x + 0.08 * w, y - 0.21 * w], [x + 0.22 * w, y - 0.16 * w], [x + 0.34 * w, y - 0.2 * w], [x + 0.5 * w, y - 0.15 * w]];
+      face(c, [[x - w / 2, sol], ...crete, [x + w / 2, sol]], prog, { epaisseur: 1.7 });
       trace(c, [[x - w / 2, sol], [x + w / 2, sol]], prog, { ...op, alpha: 0.6, lueur: 0 });
-      /* les veines et les fissures du roc */
-      for (const [a0, b0, a1, b1] of [[-0.38, 0.0, -0.22, -0.06], [-0.3, 0.14, -0.16, 0.1], [0.06, -0.1, 0.2, -0.05], [0.3, 0.02, 0.4, 0.1], [-0.2, -0.1, -0.1, -0.12]]) trace(c, [[x + a0 * w, y + b0 * w], [x + (a0 + a1) / 2 * w, y + ((b0 + b1) / 2 + 0.012) * w], [x + a1 * w, y + b1 * w]], clamp(prog * 2 - 1), { epaisseur: 0.9, alpha: 0.4, lueur: 0 });
-      /* l'entrée basse, taillée dans le roc, ouverte */
-      const e = 0.085 * w, top = sol - 0.2 * w;
-      const porte = [[x - e, sol], [x - e, top + e * 0.6], ...bezier([[x - e, top + e * 0.6], [x - e, top - e * 0.1], [x + e, top - e * 0.1], [x + e, top + e * 0.6]], 12), [x + e, sol]];
-      trace(c, porte, prog, { ...op, epaisseur: 2 });
-      /* les linges posés, au-dedans */
-      trace(c, [[x - e * 0.6, sol - 0.025 * w], [x + e * 0.5, sol - 0.03 * w]], clamp(prog * 2 - 1), { epaisseur: 1.3, alpha: 0.75, lueur: 3 });
-      trace(c, [[x - e * 0.4, sol - 0.05 * w], [x + e * 0.2, sol - 0.052 * w]], clamp(prog * 2 - 1), { epaisseur: 1.1, alpha: 0.6, lueur: 0 });
+      /* les lits de la roche et ses fissures */
+      for (const [a0, b0, a1, b1] of [[-0.46, -0.06, -0.3, -0.07], [-0.44, 0.1, -0.33, 0.12], [0.3, -0.08, 0.46, -0.05], [0.34, 0.06, 0.47, 0.08], [-0.12, -0.12, 0.02, -0.13], [0.1, -0.1, 0.2, -0.09]]) trace(c, [[x + a0 * w, y + b0 * w], [x + a1 * w, y + b1 * w]], clamp(prog * 2 - 1), { epaisseur: 0.9, alpha: 0.38, lueur: 0 });
+      /* quelques touffes sur le haut de la paroi */
+      for (const u of [-0.42, -0.12, 0.28]) { const q = [x + u * w, y - 0.18 * w]; for (let k = -2; k <= 2; k++) trace(c, [[q[0] + k * 3, q[1]], [q[0] + k * 6, q[1] - 10 - Math.abs(k) * -2]], clamp(prog * 2 - 1), { epaisseur: 1, alpha: 0.5, lueur: 0 }); }
+      /* l'entrée, ouverte : un encadrement taillé, l'ombre du dedans */
+      const ex = x - 0.08 * w, e = 0.1 * w, top = sol - 0.26 * w;
+      face(c, [[ex - e * 1.25, sol], [ex - e * 1.25, top - e * 0.25], [ex + e * 1.25, top - e * 0.25], [ex + e * 1.25, sol]], prog, { epaisseur: 1.1, alpha: 0.5, lueur: 0 });
+      face(c, [[ex - e, sol], [ex - e, top], [ex + e, top], [ex + e, sol]], prog, { epaisseur: 2, lueur: 6 });
+      /* au-dedans, la banquette et les linges posés, le suaire roulé à part */
+      const lp = clamp(prog * 2 - 1);
+      trace(c, [[ex - e * 0.85, sol - 0.07 * w], [ex + e * 0.85, sol - 0.07 * w]], lp, { epaisseur: 1.2, alpha: 0.55, lueur: 0 });
+      c.save(); c.globalAlpha *= lp; c.strokeStyle = '#fff'; c.shadowColor = '#fff'; c.shadowBlur = 6; c.lineWidth = 1.4;
+      c.beginPath(); c.moveTo(ex - e * 0.75, sol - 0.075 * w); c.bezierCurveTo(ex - e * 0.6, sol - 0.1 * w, ex + e * 0.1, sol - 0.1 * w, ex + e * 0.3, sol - 0.075 * w); c.stroke();
+      c.beginPath(); c.moveTo(ex - e * 0.6, sol - 0.085 * w); c.lineTo(ex + e * 0.15, sol - 0.088 * w); c.stroke();
+      c.beginPath(); c.ellipse(ex + e * 0.6, sol - 0.082 * w, e * 0.15, 0.012 * w, 0, 0, Math.PI * 2); c.stroke();
+      c.restore();
       /* la pierre ronde, roulée de côté dans sa rainure */
-      const pr = 0.13 * w, px = x + 0.26 * w, py = sol - pr;
-      trace(c, [[x + e, sol + 2], [x + 0.42 * w, sol + 2]], prog, { epaisseur: 1, alpha: 0.5, lueur: 0 });
+      const pr = 0.15 * w, px = x + 0.26 * w, py = sol - pr;
+      trace(c, [[ex + e * 1.25, sol + 3], [x + 0.45 * w, sol + 3]], prog, { epaisseur: 1.2, alpha: 0.55, lueur: 0 });
       face(c, F.cercle(px, py, pr, 60), prog, { epaisseur: 1.8 });
-      trace(c, F.cercle(px, py, pr * 0.78, 60), clamp(prog * 2 - 1), { epaisseur: 0.9, alpha: 0.4, lueur: 0 });
+      trace(c, F.cercle(px, py, pr * 0.8, 60), clamp(prog * 2 - 1), { epaisseur: 0.9, alpha: 0.4, lueur: 0 });
     }
     c.restore();
   }
@@ -639,11 +675,18 @@ window.ATTRIBUTS = (function () {
   /* les rayons d'une source rangée hors de la scène (la colonne, à
      gauche) : on ne les voit qu'à partir du bord de la scène, venant de sa
      direction */
+  /* les rayons de la source rangée en colonne : ils partent d'elle et
+     traversent la colonne plus pâles, puis prennent tout leur éclat sur la
+     scène */
   function rayonsScene(c, S, cibles, t, a = 1, imp = 0, prog = 1, x0 = 560, crem = CREME_RGB) {
+    c.save(); c.beginPath(); c.rect(0, 0, x0, F.H); c.clip();
+    rayons(c, S, cibles, t, a * 0.35, 0, prog, crem);
+    c.restore();
     c.save(); c.beginPath(); c.rect(x0, 0, F.W - x0, F.H); c.clip();
     rayons(c, S, cibles, t, a, imp, prog, crem);
     c.restore();
   }
+
 
   /* ════════════════════════════════════════════════════════════════
      CE QUE DIEU EST
@@ -681,7 +724,7 @@ window.ATTRIBUTS = (function () {
 
   /* la colonne : la figure se range à gauche pour laisser la scène libre */
   const colonne = t => {
-    const iv = [[U.perfections - 0.4, U.bible - 0.3], [U.isaie - 0.6, U.connait - 0.5], [U.toute - 0.4, U.sa - 0.1]];
+    const iv = [[U.perfections - 0.4, U.bible - 0.3], [U.isaie - 0.6, U.seConnait - 0.15], [U.toute - 0.4, U.sa - 0.1]];
     let v = 0; for (const [a, b] of iv) v = Math.max(v, vers(t, a, 1.1) * (1 - vers(t, b, 1.1))); return v;
   };
   const NAISSANCE = [U.simple, U.parfait, U.infini, U.partout, U.immuable, U.eternel, U.saint, U.vrai, U.fidele, U.connait + 0.3, U.veut + 0.3, U.tp + 0.3];
@@ -732,7 +775,7 @@ window.ATTRIBUTS = (function () {
     if (sca > 0) { const pts = []; for (let k = 0; k <= 80; k++) { const a = -Math.PI / 2 + sc * Math.PI * 2 * k / 80; pts.push([960 + Math.cos(a) * 82, 440 + Math.sin(a) * 82]); } trace(c, pts, 1, { epaisseur: 2.4, couleur: COUL.creme, alpha: sca, lueur: 14 }); }
     /* la figure */
     const mots = NAISSANCE.map(tt => clamp((t - tt + 0.1) / 1.1));
-    const fin = vers(t, U.perfection, 0.6);
+    const fin = vers(t, Q2('cette impossibilité'), 0.8);
     const allume = NAISSANCE.map((tt, i) => Math.max(accent(t, tt, FIN_ACCENT[i]), 0.55 * fin));
     /* à la fin, tout-puissant reste crème et se relie à ce que la voix nomme */
     allume[11] = Math.max(allume[11], vers(t, U.sa, 0.6));
@@ -749,7 +792,7 @@ window.ATTRIBUTS = (function () {
     ATTRIBUTS(c, 960, 440, 1, { t, colonne: col, mots, allume, liens: t > U.sagesse2 ? liens : null, sourceAlpha: sa, force: 1 + 0.4 * deborde + 0.25 * fin });
     /* « sa sagesse et sa bonté » : rappelées près de la source */
     const rb = vers(t, U.sagesse2, 0.5);
-    if (rb > 0 && col < 0.5) { mot(c, 'sa sagesse', 960, 372, rb * vers(t, U.sagesse2, 0.4), 1, { taille: 24 }); mot(c, 'sa bonté', 960, 528, rb * vers(t, U.bonte2 - 0.2, 0.4), 1, { taille: 24 }); }
+    if (rb > 0 && col < 0.5) { mot(c, 'sa sagesse', 952, 520, rb * vers(t, U.sagesse2, 0.4), 1, { taille: 24 }); mot(c, 'sa bonté', 952, 550, rb * vers(t, U.bonte2 - 0.2, 0.4), 1, { taille: 24 }); }
   } });
 
   /* ════════ LA SCÈNE LIBRE, à droite de la figure rangée en colonne ════════ */
@@ -774,7 +817,7 @@ window.ATTRIBUTS = (function () {
       if (ap <= 0) return;
       c.save(); c.globalAlpha *= ap;
       trace(c, [[x - 160, 250], [x + 160, 250], [x + 160, 610], [x - 160, 610], [x - 160, 250]], entre(t, U.perfections + 0.3 + k * 0.35, U.perfections + 1.5 + k * 0.35), { epaisseur: 1.2, alpha: 0.5, lueur: 0 });
-      if (quoi === 'chene') C.chene(c, x, 590, 300, entre(t, U.perfections + 0.5, U.perfections + 2));
+      if (quoi === 'chene') C.chene(c, x, 590, 255, entre(t, U.perfections + 0.5, U.perfections + 2));
       if (quoi === 'homme') C.homme(c, x, 590, 300, entre(t, U.perfections + 0.8, U.perfections + 2.2));
       if (quoi === 'etoile') C.etoile(c, x, 420, 22, t);
       c.restore();
@@ -793,8 +836,12 @@ window.ATTRIBUTS = (function () {
   } });
 
   /* ── infini : aucun lieu ne le contient ── */
-  F.scene({ id: 'm3-infini', t0: U.infini + 0.4, t1: U.salomon + 0.3, fondu: 0.6, dessine(c, s) {
+  F.scene({ id: 'm3-infini', t0: U.infini - 0.1, t1: U.salomon + 0.3, fondu: 0.6, dessine(c, s) {
     const t = s.t, pr = entre(t, U.aucun - 0.2, U.aucun + 0.9);
+    /* sans manque et sans bornes : la lumière de la source s'étend jusqu'aux
+       bords de l'image et au-delà */
+    const inf = vers(t, U.infini, 1.6);
+    if (inf > 0) { rayonsScene(c, SRC, [60, 200, 340, 480, 620, 760, 880].map(y => [2300, y * 1.4 - 180]), t, 0.55 * inf, 0, inf); etiq(c, 'SANS BORNES', 1240, 150, vers(t, Q2('sans bornes') - 0.3, 0.5) * (1 - vers(t, U.aucun, 0.6)), { couleur: 'rgba(255,255,255,0.7)' }); }
     const L = [[880, 270], [1600, 270], [1600, 630], [880, 630], [880, 270]];
     trace(c, L, pr, { epaisseur: 1.6, alpha: 0.75, lueur: 4 });
     /* la lumière de la source traverse le cadre et passe au-delà */
@@ -814,14 +861,17 @@ window.ATTRIBUTS = (function () {
       const pts = []; for (let q = 0; q <= 80; q++) { const an = Math.PI + q / 80 * Math.PI; pts.push([SX + Math.cos(an) * rx, 810 + Math.sin(an) * ry]); }
       trace(c, pts, entre(t, tc, tc + 0.8), { epaisseur: 1.4, couleur: creme(k2), alpha: 0.35 + 0.35 * k2, lueur: 4 + 6 * k2 });
     });
-    temple(c, SX, 810, 270, entre(t, U.salomon + 0.6, U.salomon + 2.6));
-    etiq(c, 'LE TEMPLE DE JÉRUSALEM', SX, 852, vers(t, U.salomon + 1.6, 0.6) * (1 - vers(t, U.pourtant, 0.6)), { couleur: 'rgba(255,255,255,0.7)', taille: 16 });
-    const ca = vers(t, U.maisQuoi - 0.4, 0.5) * (1 - vers(t, U.pourtant + 0.6, 0.6));
+    /* « ne peuvent te contenir » : la lumière de la source passe les trois cieux et déborde */
+    const cont = vers(t, Q2('te contenir'), 0.9);
+    if (cont > 0) rayonsScene(c, SRC, [380, 470, 560, 650, 740].map(y => [2200, y * 1.1 - 120]), t, 0.6 * cont, 0, cont);
+    temple(c, SX, 810, 210, entre(t, U.salomon + 0.6, U.salomon + 2.6));
+    etiq(c, 'LE TEMPLE DE JÉRUSALEM', SX, 852, vers(t, U.salomon + 1.6, 0.6) * (1 - vers(t, U.pourtant, 0.6)), { couleur: 'rgba(255,255,255,0.7)' });
+    const ca = vers(t, U.maisQuoi - 0.4, 0.5) * (1 - vers(t, U.finRois + 1.7, 0.5));
     if (ca > 0) cit(c, t, 'Mais quoi ! Dieu habiterait-il vraiment avec les hommes sur la terre ? Voici que les cieux et les cieux des cieux ne peuvent te contenir : combien moins cette maison que j’ai bâtie pour ton nom !', '1 Rois 8:27', 200, ca);
     /* et pourtant, présent partout : une lumière en chaque lieu, jusque dans le Temple */
-    const pp = vers(t, U.pourtant, 0.3);
-    if (pp > 0) PARTOUT.forEach(([x, y, r], k) => { const v = vers(t, U.pourtant + r * 1.4, 0.5); if (v > 0) { lueur(c, x, y, 26, CREME_RGB, 0.5 * v); c.save(); c.globalAlpha *= v; c.fillStyle = '#fff'; c.beginPath(); c.arc(x, y, 2.2, 0, Math.PI * 2); c.fill(); c.restore(); } });
-    if (pp > 0) { lueur(c, SX - 6 * 5, 760, 40, CREME_RGB, 0.6 * vers(t, U.pourtant + 0.8, 0.6)); }
+    const pp = vers(t, U.pourtant, 0.3), libre = U.finRois + 2.2;
+    if (pp > 0) PARTOUT.forEach(([x, y, r], k) => { const v = vers(t, Math.max(U.pourtant + r * 1.2, y < 340 ? libre : 0), 0.5); if (v > 0) { lueur(c, x, y, 26, CREME_RGB, 0.5 * v); c.save(); c.globalAlpha *= v; c.fillStyle = '#fff'; c.beginPath(); c.arc(x, y, 2.2, 0, Math.PI * 2); c.fill(); c.restore(); } });
+    if (pp > 0) { lueur(c, SX - 60, 770, 40, CREME_RGB, 0.6 * vers(t, U.pourtant + 0.8, 0.6)); }
   } });
 
   /* ── immuable, puis fidèle : sa ligne droite, la nôtre qui ondule ou se
@@ -845,7 +895,7 @@ window.ATTRIBUTS = (function () {
     cit(c, t, 'Car moi, le Seigneur, je ne change pas.', 'Malachie 3:6', 250, vers(t, U.malachie - 0.4, 0.5));
     deuxLignes(c, t, 1, true, false, U.immuable, U.cette, U.fidelite);
   } });
-  F.scene({ id: 'm3-fidele', t0: U.fidele - 0.2, t1: U.connait - 0.6, fondu: 0.6, dessine(c, s) {
+  F.scene({ id: 'm3-fidele', t0: U.fidele - 0.2, t1: U.finTim + 1.7, fondu: 0.5, dessine(c, s) {
     const t = s.t;
     cit(c, t, 'si nous sommes infidèles, lui reste fidèle, car il ne peut se renier lui-même.', '2 Timothée 2:13', 250, vers(t, U.tim - 0.5, 0.5));
     deuxLignes(c, t, 1, true, true, U.fidele + 0.2, U.tim, U.tim + 1.4);
@@ -856,14 +906,21 @@ window.ATTRIBUTS = (function () {
   F.scene({ id: 'm3-eternel', t0: U.eternel - 0.2, t1: U.bible - 0.3, fondu: 0.6, dessine(c, s) {
     const t = s.t, rg = vers(t, U.regard, 0.9);
     const px = ligneTemps(c, t, 660, 1820, 720, { prog: entre(t, U.eternel, U.eternel + 1.2), passe: vers(t, U.possede, 0.6), present: vers(t, U.eternel + 0.3, 0.6), futur: vers(t, U.possede + 0.4, 0.6), egal: rg, echelle: 0.85 });
-    if (rg > 0) rayonsScene(c, SRC, [[px[0], 640], [px[1], 560], [px[2], 520]], t, rg, 0, 1);
+    /* d'un seul regard : une seule nappe de lumière, partie de la source,
+       qui couvre la ligne entière (plus pâle à travers la colonne) */
+    if (rg > 0) for (const [x0, x1, k] of [[0, 560, 0.35], [560, F.W, 1]]) {
+      c.save(); c.beginPath(); c.rect(x0, 0, x1 - x0, F.H); c.clip();
+      const g = c.createLinearGradient(SRC[0], 0, 1820, 0); g.addColorStop(0, `rgba(${CREME_RGB},${0.3 * rg * k})`); g.addColorStop(1, `rgba(${CREME_RGB},${0.08 * rg * k})`);
+      c.fillStyle = g; c.beginPath(); c.moveTo(SRC[0], SRC[1] - 6); c.lineTo(1840, 290); c.lineTo(1840, 880); c.lineTo(930, 880); c.lineTo(SRC[0], SRC[1] + 6); c.closePath(); c.fill();
+      c.restore();
+    }
     etiq(c, 'SANS AVANT NI APRÈS', 1240, 150, vers(t, U.possede + 1.6, 0.6) * (1 - vers(t, U.regard, 0.6)), { couleur: 'rgba(255,255,255,0.7)' });
     /* nous : un petit morceau de la ligne qui avance par sauts */
     const m = vers(t, U.morceau, 0.5);
     if (m > 0) {
       const pas = Math.floor((t - U.morceau) / 0.55), u = clamp(0.12 + pas * 0.085, 0, 0.86), x = 660 + 1160 * u;
       trace(c, [[x, 720], [x + 70, 720]], 1, { epaisseur: 6, couleur: COUL.creme, alpha: m, lueur: 12 });
-      etiq(c, 'NOUS', x + 35, 790, m, { couleur: 'rgba(255,255,255,0.75)', taille: 16 });
+      etiq(c, 'NOUS', x + 35, 790, m, { couleur: 'rgba(255,255,255,0.75)' });
     }
   } });
 
@@ -881,7 +938,7 @@ window.ATTRIBUTS = (function () {
     seraphin(c, SX + 360, 540, 290, t, vers(t, U.seraphins + 0.2, 0.8), -1);
     const ca = vers(t, U.saint1 - 0.4, 0.5);
     cit(c, t, 'Saint, saint, saint, le Seigneur de l’univers ! Toute la terre est remplie de sa gloire.', 'Isaïe 6:3', 170, ca);
-    etiq(c, 'LE SANCTUS · À CHAQUE MESSE', SX, 300, vers(t, U.messe, 0.6));
+    etiq(c, 'LE SANCTUS · À CHAQUE MESSE', SX, 336, vers(t, U.messe, 0.6), { couleur: 'rgba(255,255,255,0.62)' });
   } });
 
   /* ── vrai : אמת, la vérité, et אמן, amen, d'une même racine ── */
@@ -911,29 +968,34 @@ window.ATTRIBUTS = (function () {
      et l'œuvre qu'il a conçue ── */
   F.scene({ id: 'm3-connait', t0: U.toute - 0.2, t1: U.psaume - 0.1, fondu: 0.6, dessine(c, s) {
     const t = s.t;
-    trace(c, [[620, 600], [1860, 600]], entre(t, U.toute, U.toute + 1.0), { epaisseur: 1.3, alpha: 0.45, lueur: 0 });
+    trace(c, [[900, 600], [1860, 600]], entre(t, U.toute, U.toute + 1.0), { epaisseur: 1.3, alpha: 0.45, lueur: 0 });
     const cr = entre(t, U.toute + 0.2, U.toute + 1.6);
     const regard = vers(t, U.rien, 0.6), pere = accent(t, U.pere - 0.2, U.psaume + 1);
-    rayonsScene(c, SRC, [[1100, 380], [1460, 600], [1720, 200]], t, vers(t, U.toute + 0.8, 0.8) * (0.7 + 0.3 * regard), regard, 1);
+    rayonsScene(c, SRC, [[1100, 400], [1460, 625], [1720, 200]], t, vers(t, U.toute + 0.8, 0.8) * (0.7 + 0.3 * regard), regard, 1);
     if (pere > 0) { lueur(c, 1100, 380, 160, CREME_RGB, 0.18 * pere); lueur(c, 1460, 600, 90, CREME_RGB, 0.25 * pere); lueur(c, 1720, 200, 60, CREME_RGB, 0.25 * pere); }
     C.chene(c, 1100, 610, 320, cr);
     C.homme(c, 1460, 790, 250, cr);
     c.save(); c.globalAlpha *= vers(t, U.toute + 0.6, 0.6); C.etoile(c, 1720, 200, 13, t); c.restore();
     /* la jarre : pensée par l'artisan, puis faite */
     const ja = vers(t, U.artisan - 0.3, 0.5) * (1 - vers(t, U.rien + 0.8, 1.0));
+    /* dans son propre cadre, hors du paysage : la jarre ne se compare pas à
+       l'homme ; le cadre, plein, cache les rayons qui passent derrière */
     if (ja > 0) {
       const fait = vers(t, U.oeuvre, 0.9);
-      if (fait < 1) jarre(c, 760, 790, 230, entre(t, U.artisan - 0.3, U.artisan + 1.2), { pointille: true, alpha: ja * (1 - fait) });
-      if (fait > 0) jarre(c, 760, 790, 230, fait, { alpha: ja });
-      etiq(c, 'CONÇUE', 760, 525, ja * vers(t, U.artisan + 0.5, 0.5) * (1 - fait), { couleur: 'rgba(255,255,255,0.6)', taille: 16 });
-      etiq(c, 'L’ŒUVRE', 760, 525, ja * fait, { taille: 16 });
+      c.save(); c.globalAlpha *= ja;
+      face(c, [[630, 330], [880, 330], [880, 640], [630, 640]], 1, { epaisseur: 1.2, alpha: 0.5, lueur: 0 });
+      c.restore();
+      if (fait < 1) jarre(c, 755, 610, 230, entre(t, U.artisan - 0.3, U.artisan + 1.2), { pointille: true, alpha: ja * (1 - fait) });
+      if (fait > 0) jarre(c, 755, 610, 230, fait, { alpha: ja });
+      etiq(c, 'CONÇUE', 755, 684, ja * vers(t, U.artisan + 0.5, 0.5) * (1 - fait), { couleur: 'rgba(255,255,255,0.6)' });
+      etiq(c, 'L’ŒUVRE', 755, 684, ja * fait);
     }
   } });
 
   /* ── Psaume 139 : l'homme, connu, dans la lumière ── */
-  F.scene({ id: 'm3-psaume', t0: U.psaume - 0.2, t1: U.veut - 0.4, fondu: 0.6, dessine(c, s) {
+  F.scene({ id: 'm3-psaume', t0: U.psaume - 0.2, t1: U.finPs + 1.7, fondu: 0.6, dessine(c, s) {
     const t = s.t, a = vers(t, U.psaume, 0.6);
-    rayonsScene(c, SRC, [[SX, 530]], t, a, a, 1);
+    rayonsScene(c, SRC, [[SX, 572]], t, a, a, 1);
     lueur(c, SX, 640, 220, CREME_RGB, 0.18 * a);
     C.homme(c, SX, 830, 380, entre(t, U.psaume, U.psaume + 1.4));
     cit(c, t, 'Seigneur, tu me sondes et tu me connais. Tu sais quand je m’assois, quand je me lève ; de loin, tu perces ma pensée.', 'Psaume 139:1-2', 230, vers(t, U.sondes - 0.5, 0.5));
@@ -942,22 +1004,25 @@ window.ATTRIBUTS = (function () {
   /* ── il veut : l'amour, et la création par pure générosité ── */
   F.scene({ id: 'm3-veut', t0: U.veut, t1: U.tp - 0.4, fondu: 0.6, dessine(c, s) {
     const t = s.t;
-    mot(c, 'l’amour', SX, 470, vers(t, U.amour, 0.5) * (1 - vers(t, U.cree - 0.2, 0.6)), 1, { taille: 54 });
+    mot(c, 'l’amour', SX, 400, vers(t, U.amour, 0.5) * (1 - vers(t, U.cree - 0.2, 0.6)), 1, { taille: 54 });
     const cr = entre(t, U.cree - 0.1, U.cree + 1.6), aime = vers(t, U.aimee - 0.3, 0.8);
     /* la lumière déborde de la source et vient sur la scène */
-    trace(c, [[640, 660], [1860, 660]], cr, { epaisseur: 1.3, alpha: 0.45, lueur: 0 });
-    if (cr > 0) rayonsScene(c, SRC, [[900, 520], [1330, 680], [1690, 420]], t, clamp(cr * 1.5), aime, 1, 560, CREME_RGB);
+    trace(c, [[640, 660], [1860, 660]], vers(t, U.finPs + 1.6, 0.8), { epaisseur: 1.3, alpha: 0.45, lueur: 0 });
+    if (cr > 0) rayonsScene(c, SRC, [[900, 530], [1330, 655], [1690, 420]], t, clamp(cr * 1.5), aime, 1, 560, CREME_RGB);
     if (aime > 0) { lueur(c, 900, 520, 150, CREME_RGB, 0.22 * aime); lueur(c, 1330, 680, 80, CREME_RGB, 0.3 * aime); lueur(c, 1690, 420, 60, CREME_RGB, 0.3 * aime); }
-    C.chene(c, 900, 670, 300, cr);
-    C.homme(c, 1330, 830, 250, cr);
-    c.save(); c.globalAlpha *= clamp(cr * 2 - 0.5); C.etoile(c, 1690, 420, 13, t); c.restore();
+    /* avant « créé » : seulement pensées (pointillé) ; puis elles sont */
+    const pen = vers(t, U.finPs + 1.6, 0.8);
+    creature(c, 'chene', 900, 670, 270, t, cr, pen, 1);
+    creature(c, 'homme', 1330, 830, 250, t, cr, pen, 1);
+    creature(c, 'etoile', 1690, 420, 13, t, cr, pen, 1);
     mot(c, 'voulue et aimée', SX, 400, vers(t, U.aimee - 0.3, 0.5) * (1 - vers(t, U.sag - 0.6, 0.6)), 1, { taille: 40 });
     cit(c, t, 'car tu aimes tout ce qui existe, tu n’as de dégoût pour rien de ce que tu as fait : si tu avais haï quelque chose, tu ne l’aurais pas formé.', 'Sagesse 11:24', 210, vers(t, U.sag - 0.5, 0.5));
   } });
 
   /* ── tout-puissant : le Credo, les œuvres de sa puissance, Luc 1:37 ── */
-  F.scene({ id: 'm3-credo', t0: U.credoN - 0.3, t1: U.ecriture + 0.3, fondu: 0.6, dessine(c, s) {
+  F.scene({ id: 'm3-credo', t0: U.tp - 0.3, t1: U.ecriture + 0.3, fondu: 0.6, dessine(c, s) {
     const t = s.t;
+    mot(c, 'tout-puissant', SX, 360, vers(t, U.tp - 0.1, 0.5) * (1 - vers(t, U.credo - 0.6, 0.5)), 1, { taille: 56 });
     C.credo(c, SX, 360, entre(t, U.credo - 0.1, U.credoPere - 0.1), { taille: 68, suite: entre(t, U.credoPere - 0.05, U.credoFin), couleurSuite: COUL.creme, etiquette: 'LE CREDO' });
     mot(c, 'la puissance d’un Père', SX, 640, vers(t, U.dunPere, 0.6), accent(t, U.dunPere, U.ecriture), { taille: 36 });
   } });
