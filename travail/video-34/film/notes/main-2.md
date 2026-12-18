@@ -13,6 +13,21 @@ Partie terminée et regardée (pellicule entière à 1,5 s, 236,5 → 457, puis 
 - H : PAR RESPECT POUR SA SAINTETÉ, ON CESSE DE LE PRONONCER (le Nom se voile) ; la chaîne אדני → Κύριος → Dominus → le Seigneur (+ liturgie).
 - I : Κύριος en crème → « Jésus est Seigneur » (1 Corinthiens 12:3), le Nom en crème ; Jean 8:58 et le rappel « Je Suis » (Exode 3:14) ; Philippiens 2:9-11 ; fin : le Nom, « Jésus est Seigneur », « Dieu avec le Père », fondu au noir à 456,2.
 
+## Corrections après la relecture finale (faites, regardées, enregistrées)
+- Moïse pivote (un seul dessin, échelle horizontale 1 → 0 → −1 en 0,35 s) ; plus jamais deux corps.
+- Silhouette pleine : la tête inclinée suit le remplissage ; jambes et pieds pleins. Le paysage se dessine sur une toile à part à pleine opacité, puis se pose atténué : rien ne transparaît à travers Moïse ni le troupeau, même voilé. MOISE.fente : signature inchangée.
+- Mots animés en Inter : « un nom », « son être », « sa présence », « 6 800 fois », « Jésus est Seigneur » (fin).
+- « ← SE LIT DE DROITE À GAUCHE : Y, H, W, H » reste tant que les quatre lettres sont là.
+- Plongée : le point Horeb glisse et grandit jusqu'à la place du sommet, la carte s'efface autour de lui, la crête se trace depuis ce point ; Moïse entre ensuite ; SINAÏ retiré.
+- Transitions : Exode 3:7 gardée 1,5 s puis partie avant le retour du paysage ; « LE NOM LE PLUS FRÉQUENT… » après l'extinction des deux flèches ; « ON CESSE DE LE PRONONCER » éteint avant la courbe vers אדני, courbe partie de la gauche du Nom ; chaîne → Jean 8:58 enchaînés sans noir ; Jean 8:58 → Philippiens resserré.
+- « VERS L'ÉGYPTE » dans le ciel, hors de la crête, 28 px.
+- Jean 8:58 : « Je suis » en crème à 425,5, trait et rappel au même instant, tenus jusqu'à Philippiens. Exode 3:14 : « Je suis celui qui suis » en crème quand la voix le dit.
+- Tenues : G jusqu'à 386,9 ; Exode 3:13 jusqu'à 296,8 ; « Dieu avec le Père » dès 454,0, image tenue jusqu'à 456,3.
+- Petits textes pâles à 28–30 px et plus opaques (0,72).
+- Troupeau : pattes articulées (épaule/cuisse, genou/jarret, boulet, sabot fendu), pleines ; moutons plus bas sur pattes.
+- Trois paroles : les étiquettes perdent leur chiffre (UNE FORMULE, UN NOM, LE NOM PROPRE).
+- « Donner son nom » : le nom s'écarte de la personne.
+
 ## Tour de circulation (fait)
 - `C.buisson` dans le paysage avec `sol: false` ; Y H W H par `C.tetragramme` (`translit` + `translitAlpha`), mon tracé à part retiré.
 - Petits textes à 24 px au moins (étiquettes, régions de la carte, étiquettes du bandeau compensées de son échelle).
@@ -28,9 +43,9 @@ Partie terminée et regardée (pellicule entière à 1,5 s, 236,5 → 457, puis 
 - `MOISE.berger(c, x, y, h, prog = 1, o)` : berger de profil (voile tenu par un cordon, barbe, manteau sur tunique à mi-mollet, ceinture nouée, sandales, long bâton tenu au poing). Pieds en (x, y), hauteur h (canon de 8 têtes). `o.sens` 1 = regarde à droite, −1 = à gauche ; `o.marche` (phase, en pas) et `o.pas` (0 → 1) pour marcher ; `o.tete` inclinaison de la tête en radians (+ = vers le bas) ; `o.alpha`, `o.couleur`, `o.lueur`, `o.epaisseur`, `o.baton` (false pour l'ôter). Tourné vers l'Égypte : `sens: -1`.
 - `MOISE.fente(c, x, y, h, prog = 1, o)` : le rocher de granit fendu (plein, il cache ce qui est derrière), et Moïse tout petit dans la fente, tête inclinée (hauteur 0,1 h). (x, y) = pied de la fente, h = hauteur du rocher. `o.tete` (0,42 par défaut), `o.sens`, `o.alpha`.
 
-**La case FORMULE** (« Je suis celui qui suis ») : Literata italique, 44 px, blanc (crème le temps que la voix la dit), guillemets « » ; étiquette « 1 · UNE FORMULE » en JetBrains Mono 20 px, crème, espacement 4, 50 px sous la ligne de base. Place dans ma scène : x 420, y 380 (puis bandeau en haut à 72 %).
+**La case FORMULE** (« Je suis celui qui suis ») : Literata italique, 44 px, blanc (crème le temps que la voix la dit), guillemets « » ; étiquette « UNE FORMULE » en JetBrains Mono 20 px, crème, espacement 4, 50 px sous la ligne de base. Place dans ma scène : x 420, y 380 (puis bandeau en haut à 72 %).
 
-**Le Nom en I (fin de partie)** : C.tetragramme(c, 960, 270, 170) ; dessous « LE NOM QUE LE DIEU UNIQUE NE PARTAGE AVEC PERSONNE » (mono 21 crème, y 362) ; un trait crème vertical de y 392 à 480 ; « Jésus est Seigneur » en Cormorant Garamond 600, 84 px, crème, lueur 12, centré en (960, 560) ; « Dieu avec le Père » en Inter 36 blanc, (960, 630).
+**Le Nom en I (fin de partie)** : C.tetragramme(c, 960, 270, 170) ; dessous « LE NOM QUE LE DIEU UNIQUE NE PARTAGE AVEC PERSONNE » (mono 21 crème, y 362) ; un trait crème vertical de y 392 à 480 ; « Jésus est Seigneur » en Inter 600, 72 px, crème, lueur 12, centré en (960, 560) (changé après la relecture : mots animés en Inter) ; « Dieu avec le Père » en Inter 36 blanc, (960, 630).
 Ailleurs le Nom est en (960, 440) taille 210 (il s'écrit, « En hébreu »), puis (960, 250) taille 160 (les deux lectures, Adonaï → le Seigneur).
 
 ## Note d'intention
