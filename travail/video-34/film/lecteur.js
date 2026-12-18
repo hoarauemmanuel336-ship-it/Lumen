@@ -126,6 +126,9 @@
   marques();
   /* l'IA regarde un instant précis : FILM.montre(t) */
   F.montre = t => { arrete(); va(t); };
-  document.fonts.ready.then(() => { lect.classList.add('pret'); dessine(); });
+  /* le canevas ne demande ses polices qu'en dessinant : on les charge toutes
+     d'avance, pour que la première image soit déjà dans les bonnes polices */
+  F.polices = Promise.all([...document.fonts].map(f => f.load().catch(() => null))).then(() => document.fonts.ready);
+  F.polices.then(() => { lect.classList.add('pret'); dessine(); });
   dessine(); reveille();
 })();

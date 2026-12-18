@@ -18,7 +18,7 @@ async def main():
         p=await b.new_page(viewport=vp,device_scale_factor=2 if portrait else 1.5)
         err=[]; p.on('pageerror',lambda e:err.append(str(e))); p.on('console',lambda m: err.append(m.text) if m.type=='error' else None)
         await p.goto('file://'+page); await p.wait_for_timeout(1200)
-        await p.evaluate('document.fonts.ready')
+        await p.evaluate('FILM.polices || document.fonts.ready')
         for t in T:
             await p.evaluate(f'FILM.montre({t})'); await p.wait_for_timeout(60)
             await p.screenshot(path=f'{out}/{t:08.2f}.png', full_page=False) if portrait else await p.locator('#lecteur').screenshot(path=f'{out}/{t:08.2f}.png')
