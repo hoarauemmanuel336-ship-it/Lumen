@@ -217,9 +217,10 @@ window.ATTRIBUTS = (function () {
     SOL.touffes.forEach(({ tf }, i) => tf.forEach(b => trace(c, b, clamp(prog * 2 - 0.9 - i * 0.02), { epaisseur: 1, alpha: 0.4 * a + 0.4 * eclat * a, lueur: eclat ? 6 : 0 })));
   }
 
-  /* la phrase de l'Exode, forme de la case FORMULE de la main 2 (à
-     accorder quand elle l'aura écrite) */
-  const FORMULE = { police: 'literata', italique: true, taille: 62 };
+  /* la phrase de l'Exode, dans la forme de la case FORMULE de la main 2 :
+     Literata italique 44 px, guillemets, étiquette mono 16 crème 48 px
+     sous la ligne de base */
+  const FORMULE = { police: 'literata', italique: true, taille: 44 };
 
   const T = {
     pere: Q('Les Pères de'), revel: Q('révélation sur'), ceQue: Q('ce que Dieu est'),
@@ -240,9 +241,9 @@ window.ATTRIBUTS = (function () {
      reste posée, déjà dite ; c'est d'elle que partent les Pères. */
   F.scene({ id: 'm3-formule', t0: 459.8, t1: T.prenez - 0.3, fondu: 0.6, dessine(c, s) {
     const g = vers(s.t, T.revel, 1.2);
-    texte(c, 'Je suis celui qui suis', 960, 400, { police: FORMULE.police, italique: FORMULE.italique, taille: FORMULE.taille, lueur: 10 + 14 * g });
-    etiq(c, 'Exode 3:14', 960, 460, 1, { espace: 3, taille: 22 });
-    mot(c, 'ce que Dieu est', 960, 560, vers(s.t, T.ceQue, 0.5), 1, { taille: 34 });
+    texte(c, '« Je suis celui qui suis »', 960, 400, { police: FORMULE.police, italique: FORMULE.italique, taille: FORMULE.taille, lueur: 10 + 14 * g });
+    etiq(c, 'Exode 3:14', 960, 448, 1, { espace: 4, taille: 16 });
+    mot(c, 'ce que Dieu est', 960, 540, vers(s.t, T.ceQue, 0.5), 1, { taille: 34 });
   } });
 
   /* ── 2. Le paysage : un chêne, un homme, une étoile ; puis ce qu'ils
@@ -706,5 +707,248 @@ window.ATTRIBUTS = (function () {
     /* « sa sagesse et sa bonté » : rappelées près de la source */
     const rb = vers(t, U.sagesse2, 0.5);
     if (rb > 0 && col < 0.5) { mot(c, 'sa sagesse', 960, 372, rb * vers(t, U.sagesse2, 0.4), 1, { taille: 24 }); mot(c, 'sa bonté', 960, 528, rb * vers(t, U.bonte2 - 0.2, 0.4), 1, { taille: 24 }); }
+  } });
+
+  /* ════════ LA SCÈNE LIBRE, à droite de la figure rangée en colonne ════════ */
+  const SRC = [150, 440];   /* la source, dans la colonne */
+  const cit = (c, t, texteCit, ref, y, a, o = {}) => F.citation(c, t, { texte: texteCit, ref, x: o.x || SX, y, largeur: o.largeur || 1120, taille: o.taille || 38, alpha: a, apres: o.apres || A2 });
+
+  /* ── parfait : la vie, l'intelligence, la beauté, chacune dans ses
+     limites (un cadre) ; en Dieu, d'une manière plus haute, sans limites ── */
+  F.scene({ id: 'm3-perfections', t0: U.perfections - 0.1, t1: U.infini - 0.4, fondu: 0.6, dessine(c, s) {
+    const t = s.t;
+    const P = [[840, 'la vie', U.vie, 'chene'], [1240, 'l’intelligence', U.intel, 'homme'], [1640, 'la beauté', U.beaute, 'etoile']];
+    P.forEach(([x, nom, tn, quoi], k) => {
+      const ap = vers(t, U.perfections + 0.3 + k * 0.35, 0.7);
+      if (ap <= 0) return;
+      c.save(); c.globalAlpha *= ap;
+      trace(c, [[x - 160, 250], [x + 160, 250], [x + 160, 610], [x - 160, 610], [x - 160, 250]], entre(t, U.perfections + 0.3 + k * 0.35, U.perfections + 1.5 + k * 0.35), { epaisseur: 1.2, alpha: 0.5, lueur: 0 });
+      if (quoi === 'chene') C.chene(c, x, 590, 300, entre(t, U.perfections + 0.5, U.perfections + 2));
+      if (quoi === 'homme') C.homme(c, x, 590, 300, entre(t, U.perfections + 0.8, U.perfections + 2.2));
+      if (quoi === 'etoile') C.etoile(c, x, 420, 22, t);
+      c.restore();
+      const kw = accent(t, tn, U.trouvent);
+      mot(c, nom, x, 662, vers(t, tn - 0.1, 0.4), kw, { taille: 34 });
+      /* le même mot, sans cadre, monte vers la source */
+      const u = doux(clamp((t - U.trouvent - k * 0.25) / 2.2));
+      if (u > 0) {
+        const pts = bezier([[x, 650], [x, 80], [300, 40], SRC], 40), i = Math.min(pts.length - 1, Math.round(u * (pts.length - 1)));
+        const a = lisse(clamp(u * 4)) * (1 - lisse(clamp((u - 0.8) / 0.2)));
+        mot(c, nom, pts[i][0], pts[i][1], a, 1, { taille: mix(34, 40, Math.sin(u * Math.PI)) });
+      }
+    });
+    const arrive = vers(t, U.trouvent + 2.0, 0.5) * (1 - vers(t, U.limites + 0.6, 1));
+    if (arrive > 0) lueur(c, SRC[0], SRC[1], 260, CREME_RGB, 0.35 * arrive);
+  } });
+
+  /* ── infini : aucun lieu ne le contient ── */
+  F.scene({ id: 'm3-infini', t0: U.infini + 0.4, t1: U.salomon + 0.3, fondu: 0.6, dessine(c, s) {
+    const t = s.t, pr = entre(t, U.aucun - 0.2, U.aucun + 0.9);
+    const L = [[880, 270], [1600, 270], [1600, 630], [880, 630], [880, 270]];
+    trace(c, L, pr, { epaisseur: 1.6, alpha: 0.75, lueur: 4 });
+    /* la lumière passe les bords du cadre */
+    const d = vers(t, U.aucun + 0.6, 1.2);
+    if (d > 0) for (let k = 0; k < 14; k++) { const a = (k / 14) * Math.PI * 2 + 0.2, x0 = 1240 + Math.cos(a) * 120, y0 = 450 + Math.sin(a) * 90, x1 = 1240 + Math.cos(a) * 760, y1 = 450 + Math.sin(a) * 520; const g = c.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, `rgba(${CREME_RGB},${0.3 * d})`); g.addColorStop(1, `rgba(${CREME_RGB},0)`); c.save(); c.strokeStyle = g; c.lineWidth = 2; c.beginPath(); c.moveTo(x0, y0); c.lineTo(mix(x0, x1, d), mix(y0, y1, d)); c.stroke(); c.restore(); }
+    lueur(c, 1240, 450, 380, CREME_RGB, 0.22 * d);
+    etiq(c, 'AUCUN LIEU NE LE CONTIENT', 1240, 690, vers(t, U.aucun + 0.3, 0.6), { couleur: 'rgba(255,255,255,0.7)' });
+  } });
+
+  /* ── 1 Rois 8:27 : le Temple sous les cieux et les cieux des cieux ── */
+  const PARTOUT = (function () { const rnd = C.graine(626), p = []; for (let i = 0; i < 46; i++) p.push([620 + rnd() * 1240, 60 + rnd() * 780, rnd()]); return p; })();
+  F.scene({ id: 'm3-temple', t0: U.salomon - 0.1, t1: U.immuable - 0.4, fondu: 0.7, dessine(c, s) {
+    const t = s.t;
+    const cieux = [[U.cieux1, 470, 290], [U.cieux2, 560, 350], [U.cieux3, 650, 410]];
+    cieux.forEach(([tc, rx, ry], k) => {
+      const a = vers(t, tc, 0.5), k2 = accent(t, tc, U.finRois);
+      if (a <= 0) return;
+      const pts = []; for (let q = 0; q <= 80; q++) { const an = Math.PI + q / 80 * Math.PI; pts.push([SX + Math.cos(an) * rx, 810 + Math.sin(an) * ry]); }
+      trace(c, pts, entre(t, tc, tc + 0.8), { epaisseur: 1.4, couleur: creme(k2), alpha: 0.35 + 0.35 * k2, lueur: 4 + 6 * k2 });
+    });
+    temple(c, SX, 810, 230, entre(t, U.salomon + 0.6, U.salomon + 2.6));
+    etiq(c, 'LE TEMPLE DE JÉRUSALEM', SX, 852, vers(t, U.salomon + 1.6, 0.6) * (1 - vers(t, U.pourtant, 0.6)), { couleur: 'rgba(255,255,255,0.7)', taille: 16 });
+    const ca = vers(t, U.maisQuoi - 0.4, 0.5) * (1 - vers(t, U.pourtant + 0.6, 0.6));
+    if (ca > 0) cit(c, t, 'Mais quoi ! Dieu habiterait-il vraiment avec les hommes sur la terre ? Voici que les cieux et les cieux des cieux ne peuvent te contenir : combien moins cette maison que j’ai bâtie pour ton nom !', '1 Rois 8:27', 200, ca);
+    /* et pourtant, présent partout : une lumière en chaque lieu, jusque dans le Temple */
+    const pp = vers(t, U.pourtant, 0.3);
+    if (pp > 0) PARTOUT.forEach(([x, y, r], k) => { const v = vers(t, U.pourtant + r * 1.4, 0.5); if (v > 0) { lueur(c, x, y, 26, CREME_RGB, 0.5 * v); c.save(); c.globalAlpha *= v; c.fillStyle = '#fff'; c.beginPath(); c.arc(x, y, 2.2, 0, Math.PI * 2); c.fill(); c.restore(); } });
+    if (pp > 0) { lueur(c, SX - 6 * 5, 760, 40, CREME_RGB, 0.6 * vers(t, U.pourtant + 0.8, 0.6)); }
+  } });
+
+  /* ── immuable, puis fidèle : sa ligne droite, la nôtre qui ondule ou se
+     brise ── */
+  function deuxLignes(c, t, a, nous, brisee, tLui, tNous, tSa) {
+    if (a <= 0) return;
+    c.save(); c.globalAlpha *= a;
+    trace(c, [[640, 520], [1840, 520]], entre(t, tLui, tLui + 1.2), { epaisseur: 3, couleur: COUL.creme, lueur: 14 });
+    const pn = entre(t, tNous, tNous + 1.6);
+    if (pn > 0) {
+      const pts = []; for (let k = 0; k <= 200; k++) { const x = 640 + k * 6; pts.push([x, 660 + Math.sin(k * 0.13 + t * 0.9) * 34 + Math.sin(k * 0.047) * 20]); }
+      if (!brisee) trace(c, pts, pn, { epaisseur: 2, couleur: COUL.attenue, lueur: 0 });
+      else for (let q = 0; q < 10; q++) { const seg = pts.slice(q * 20, q * 20 + 13); trace(c, seg, clamp(pn * 10 - q), { epaisseur: 2, couleur: COUL.attenue, lueur: 0 }); }
+      etiq(c, 'NOUS', 600, 666, vers(t, tNous + 0.6, 0.6), { align: 'right', couleur: 'rgba(255,255,255,0.6)' });
+    }
+    if (tSa) etiq(c, brisee ? 'LUI' : 'SA FIDÉLITÉ', 600, 526, vers(t, tSa, 0.6), { align: 'right' });
+    c.restore();
+  }
+  F.scene({ id: 'm3-immuable', t0: U.immuable - 0.2, t1: U.eternel - 0.4, fondu: 0.6, dessine(c, s) {
+    const t = s.t;
+    cit(c, t, 'Car moi, le Seigneur, je ne change pas.', 'Malachie 3:6', 250, vers(t, U.malachie - 0.4, 0.5));
+    deuxLignes(c, t, 1, true, false, U.immuable, U.cette, U.fidelite);
+  } });
+  F.scene({ id: 'm3-fidele', t0: U.fidele - 0.2, t1: U.connait - 0.6, fondu: 0.6, dessine(c, s) {
+    const t = s.t;
+    cit(c, t, 'si nous sommes infidèles, lui reste fidèle, car il ne peut se renier lui-même.', '2 Timothée 2:13', 250, vers(t, U.tim - 0.5, 0.5));
+    deuxLignes(c, t, 1, true, true, U.fidele + 0.2, U.tim, U.tim + 1.4);
+  } });
+
+  /* ── éternel : toute la ligne du temps d'un seul regard ; nous, morceau
+     par morceau ── */
+  F.scene({ id: 'm3-eternel', t0: U.eternel - 0.2, t1: U.bible - 0.3, fondu: 0.6, dessine(c, s) {
+    const t = s.t, rg = vers(t, U.regard, 0.9);
+    if (rg > 0) {
+      const g = c.createLinearGradient(0, 180, 0, 740); g.addColorStop(0, `rgba(${CREME_RGB},0)`); g.addColorStop(1, `rgba(${CREME_RGB},${0.12 * rg})`);
+      c.save(); c.fillStyle = g; c.fillRect(640, 180, 1180, 560); c.restore();
+    }
+    const px = ligneTemps(c, t, 660, 1820, 720, { prog: entre(t, U.eternel, U.eternel + 1.2), passe: vers(t, U.possede, 0.6), present: vers(t, U.eternel + 0.3, 0.6), futur: vers(t, U.possede + 0.4, 0.6), egal: rg, echelle: 0.85 });
+    if (rg > 0) rayonsScene(c, SRC, [[px[0], 640], [px[1], 560], [px[2], 520]], t, rg, 0, 1);
+    etiq(c, 'SANS AVANT NI APRÈS', 1240, 150, vers(t, U.possede + 1.6, 0.6) * (1 - vers(t, U.regard, 0.6)), { couleur: 'rgba(255,255,255,0.7)' });
+    /* nous : un petit morceau de la ligne qui avance par sauts */
+    const m = vers(t, U.morceau, 0.5);
+    if (m > 0) {
+      const pas = Math.floor((t - U.morceau) / 0.55), u = clamp(0.12 + pas * 0.085, 0, 0.86), x = 660 + 1160 * u;
+      trace(c, [[x, 720], [x + 70, 720]], 1, { epaisseur: 6, couleur: COUL.creme, alpha: m, lueur: 12 });
+      etiq(c, 'NOUS', x + 35, 790, m, { couleur: 'rgba(255,255,255,0.75)', taille: 16 });
+    }
+  } });
+
+  /* ── saint : Isaïe 6 ; la gloire en lumière, les séraphins, le Temple ── */
+  F.scene({ id: 'm3-isaie', t0: U.isaie - 0.4, t1: U.vrai - 0.4, fondu: 0.7, dessine(c, s) {
+    const t = s.t;
+    const gl = vers(t, U.isaie, 1.2);
+    /* la gloire : une nappe de lumière qui descend sur le Temple */
+    if (gl > 0) { const g = c.createLinearGradient(0, 300, 0, 820); g.addColorStop(0, `rgba(${CREME_RGB},${0.22 * gl})`); g.addColorStop(1, `rgba(${CREME_RGB},0.02)`); c.save(); c.fillStyle = g; c.beginPath(); c.moveTo(SX - 120, 300); c.lineTo(SX + 120, 300); c.lineTo(SX + 300, 820); c.lineTo(SX - 300, 820); c.closePath(); c.fill(); c.restore(); lueur(c, SX, 360, 220, CREME_RGB, 0.3 * gl); }
+    /* toute la terre remplie de sa gloire */
+    const tg = vers(t, U.gloire, 1.2);
+    if (tg > 0) { trace(c, [[SX - mix(0, 610, tg), 822], [SX + mix(0, 610, tg), 822]], 1, { epaisseur: 2.4, couleur: COUL.creme, lueur: 14 }); lueur(c, SX, 822, 620 * tg, CREME_RGB, 0.12 * tg); }
+    temple(c, SX, 820, 210, entre(t, U.isaie - 0.2, U.isaie + 1.6), { alpha: 0.85 });
+    seraphin(c, SX - 340, 470, 290, t, vers(t, U.seraphins, 0.8), 1);
+    seraphin(c, SX + 340, 470, 290, t, vers(t, U.seraphins + 0.2, 0.8), -1);
+    const ca = vers(t, U.saint1 - 0.4, 0.5);
+    cit(c, t, 'Saint, saint, saint, le Seigneur de l’univers ! Toute la terre est remplie de sa gloire.', 'Isaïe 6:3', 170, ca);
+    etiq(c, 'LE SANCTUS · À CHAQUE MESSE', SX, 292, vers(t, U.messe, 0.6));
+  } });
+
+  /* ── vrai : אמת, la vérité, et אמן, amen, d'une même racine ── */
+  function hebreu(c, lettres, xDroite, y, taille, cremes, a) {
+    c.save(); c.font = '500 ' + taille + 'px "Frank Ruhl Libre", serif'; c.textBaseline = 'alphabetic'; c.textAlign = 'right';
+    let x = xDroite; const pos = [];
+    lettres.forEach((l, i) => { const w = c.measureText(l).width, k = cremes[i] || 0; c.globalAlpha = a; c.fillStyle = creme(k); c.shadowColor = creme(k); c.shadowBlur = 10 + 10 * k; c.fillText(l, x, y); pos.push(x - w / 2); x -= w + taille * 0.04; });
+    c.restore(); return { pos, gauche: x };
+  }
+  F.scene({ id: 'm3-vrai', t0: U.vrai - 0.2, t1: U.fidele - 0.3, fondu: 0.5, dessine(c, s) {
+    const t = s.t, r = vers(t, U.racine, 0.5);
+    const a1 = vers(t, U.hebreu, 0.5), a2 = vers(t, U.racine - 0.2, 0.5);
+    const e1 = hebreu(c, ['א', 'מ', 'ת'], 1120, 470, 150, [r, r, 0], a1);
+    const e2 = hebreu(c, ['א', 'מ', 'ן'], 1680, 470, 150, [r, r, 0], a2);
+    texte(c, 'emet', (e1.gauche + 1120) / 2, 540, { police: 'inter', italique: true, taille: 30, alpha: a1 });
+    texte(c, '« vérité »', (e1.gauche + 1120) / 2, 584, { police: 'inter', taille: 26, couleur: 'rgba(255,255,255,0.75)', alpha: a1 });
+    texte(c, 'amen', (e2.gauche + 1680) / 2, 540, { police: 'inter', italique: true, taille: 30, alpha: a2 });
+    etiq(c, 'HÉBREU', 1240, 220, a1, { couleur: 'rgba(255,255,255,0.6)' });
+    if (r > 0) {
+      const y = 300, xa = (e1.pos[0] + e1.pos[1]) / 2, xb = (e2.pos[0] + e2.pos[1]) / 2;
+      trace(c, [[xa, 330], [xa, y], [xb, y], [xb, 330]], r, { epaisseur: 1.6, couleur: COUL.creme, lueur: 8 });
+      etiq(c, 'MÊME RACINE', (xa + xb) / 2, y - 16, r);
+    }
+  } });
+
+  /* ── il connaît : toute chose, parce qu'il la fait exister ; l'artisan
+     et l'œuvre qu'il a conçue ── */
+  F.scene({ id: 'm3-connait', t0: U.toute - 0.2, t1: U.psaume - 0.1, fondu: 0.6, dessine(c, s) {
+    const t = s.t;
+    trace(c, [[620, 600], [1860, 600]], entre(t, U.toute, U.toute + 1.0), { epaisseur: 1.3, alpha: 0.45, lueur: 0 });
+    const cr = entre(t, U.toute + 0.2, U.toute + 1.6);
+    const regard = vers(t, U.rien, 0.6), pere = accent(t, U.pere - 0.2, U.psaume + 1);
+    rayonsScene(c, SRC, [[1100, 380], [1460, 600], [1720, 200]], t, vers(t, U.toute + 0.8, 0.8) * (0.7 + 0.3 * regard), regard, 1);
+    if (pere > 0) { lueur(c, 1100, 380, 160, CREME_RGB, 0.18 * pere); lueur(c, 1460, 600, 90, CREME_RGB, 0.25 * pere); lueur(c, 1720, 200, 60, CREME_RGB, 0.25 * pere); }
+    C.chene(c, 1100, 610, 320, cr);
+    C.homme(c, 1460, 790, 250, cr);
+    c.save(); c.globalAlpha *= vers(t, U.toute + 0.6, 0.6); C.etoile(c, 1720, 200, 13, t); c.restore();
+    /* la jarre : pensée par l'artisan, puis faite */
+    const ja = vers(t, U.artisan - 0.3, 0.5) * (1 - vers(t, U.rien + 0.8, 1.0));
+    if (ja > 0) {
+      const fait = vers(t, U.oeuvre, 0.9);
+      if (fait < 1) jarre(c, 760, 790, 230, entre(t, U.artisan - 0.3, U.artisan + 1.2), { pointille: true, alpha: ja * (1 - fait) });
+      if (fait > 0) jarre(c, 760, 790, 230, fait, { alpha: ja });
+      etiq(c, 'CONÇUE', 760, 525, ja * vers(t, U.artisan + 0.5, 0.5) * (1 - fait), { couleur: 'rgba(255,255,255,0.6)', taille: 16 });
+      etiq(c, 'L’ŒUVRE', 760, 525, ja * fait, { taille: 16 });
+    }
+  } });
+
+  /* ── Psaume 139 : l'homme, connu, dans la lumière ── */
+  F.scene({ id: 'm3-psaume', t0: U.psaume - 0.2, t1: U.veut - 0.4, fondu: 0.6, dessine(c, s) {
+    const t = s.t, a = vers(t, U.psaume, 0.6);
+    const g = c.createLinearGradient(560, 0, SX, 0); g.addColorStop(0, `rgba(${CREME_RGB},0)`); g.addColorStop(1, `rgba(${CREME_RGB},${0.1 * a})`);
+    c.save(); c.fillStyle = g; c.beginPath(); c.moveTo(560, 360); c.lineTo(SX + 90, 430); c.lineTo(SX + 90, 830); c.lineTo(560, 560); c.closePath(); c.fill(); c.restore();
+    lueur(c, SX, 640, 220, CREME_RGB, 0.18 * a);
+    C.homme(c, SX, 830, 380, entre(t, U.psaume, U.psaume + 1.4));
+    cit(c, t, 'Seigneur, tu me sondes et tu me connais. Tu sais quand je m’assois, quand je me lève ; de loin, tu perces ma pensée.', 'Psaume 139:1-2', 230, vers(t, U.sondes - 0.5, 0.5));
+  } });
+
+  /* ── il veut : l'amour, et la création par pure générosité ── */
+  F.scene({ id: 'm3-veut', t0: U.veut, t1: U.tp - 0.4, fondu: 0.6, dessine(c, s) {
+    const t = s.t;
+    mot(c, 'l’amour', SX, 470, vers(t, U.amour, 0.5) * (1 - vers(t, U.cree - 0.2, 0.6)), 1, { taille: 54 });
+    const cr = entre(t, U.cree - 0.1, U.cree + 1.6), aime = vers(t, U.aimee - 0.3, 0.8);
+    /* la lumière déborde de la source et vient sur la scène */
+    const flot = vers(t, U.besoin, 1.0);
+    if (flot > 0) { const g = c.createLinearGradient(560, 0, 1860, 0); g.addColorStop(0, `rgba(${CREME_RGB},${0.12 * flot})`); g.addColorStop(1, `rgba(${CREME_RGB},${0.03 * flot})`); c.save(); c.fillStyle = g; c.fillRect(560, 330, 1300, 500); c.restore(); }
+    trace(c, [[640, 660], [1860, 660]], cr, { epaisseur: 1.3, alpha: 0.45, lueur: 0 });
+    if (cr > 0) rayonsScene(c, SRC, [[900, 520], [1330, 680], [1690, 420]], t, clamp(cr * 1.5), aime, 1, 560, CREME_RGB);
+    if (aime > 0) { lueur(c, 900, 520, 150, CREME_RGB, 0.22 * aime); lueur(c, 1330, 680, 80, CREME_RGB, 0.3 * aime); lueur(c, 1690, 420, 60, CREME_RGB, 0.3 * aime); }
+    C.chene(c, 900, 670, 300, cr);
+    C.homme(c, 1330, 830, 250, cr);
+    c.save(); c.globalAlpha *= clamp(cr * 2 - 0.5); C.etoile(c, 1690, 420, 13, t); c.restore();
+    mot(c, 'voulue et aimée', SX, 400, vers(t, U.aimee - 0.3, 0.5) * (1 - vers(t, U.sag - 0.6, 0.6)), 1, { taille: 40 });
+    cit(c, t, 'car tu aimes tout ce qui existe, tu n’as de dégoût pour rien de ce que tu as fait : si tu avais haï quelque chose, tu ne l’aurais pas formé.', 'Sagesse 11:24', 210, vers(t, U.sag - 0.5, 0.5));
+  } });
+
+  /* ── tout-puissant : le Credo, les œuvres de sa puissance, Luc 1:37 ── */
+  F.scene({ id: 'm3-credo', t0: U.credoN - 0.3, t1: U.ecriture + 0.3, fondu: 0.6, dessine(c, s) {
+    const t = s.t;
+    C.credo(c, SX, 360, entre(t, U.credo - 0.1, U.credoPere - 0.1), { taille: 68, suite: entre(t, U.credoPere - 0.05, U.credoFin), couleurSuite: COUL.creme, etiquette: 'LE CREDO' });
+    mot(c, 'la puissance d’un Père', SX, 640, vers(t, U.dunPere, 0.6), accent(t, U.dunPere, U.ecriture), { taille: 36 });
+  } });
+  F.scene({ id: 'm3-oeuvres', t0: U.ecriture - 0.1, t1: U.pardon - 0.6, fondu: 0.6, dessine(c, s) {
+    const t = s.t;
+    const O = [['creation', 820, U.creation, 'LA CRÉATION'], ['mer', 1240, U.liberation, 'LA LIBÉRATION D’ISRAËL'], ['tombeau', 1660, U.resurrection, 'LA RÉSURRECTION DU CHRIST']];
+    O.forEach(([q, x, tt, et]) => {
+      oeuvre(c, q, x, 560, 330, t, entre(t, tt - 0.4, tt + 1.2), 1);
+      etiq(c, et, x, 720, vers(t, tt, 0.5), { taille: 15, espace: 3, couleur: creme(accent(t, tt, tt + 1.6)) });
+    });
+    cit(c, t, 'Car rien n’est impossible à Dieu.', 'Luc 1:37', 230, vers(t, U.luc - 0.5, 0.5));
+  } });
+
+  /* ── le pardon : rendre juste un pécheur, plus grand que créer le ciel et
+     la terre ── */
+  F.scene({ id: 'm3-pardon', t0: U.pardon - 0.4, t1: U.croix - 0.2, fondu: 0.6, dessine(c, s) {
+    const t = s.t;
+    const juste = vers(t, U.rendre, 1.2), grand = vers(t, U.oeuvreG, 1.4);
+    /* le ciel et la terre */
+    c.save(); c.globalAlpha *= mix(1, 0.42, grand); oeuvre(c, 'creation', 1530, 470, 560, t, entre(t, U.pardon, U.pardon + 1.4), 1); c.restore();
+    etiq(c, 'CRÉER LE CIEL ET LA TERRE', 1530, 720, vers(t, U.cielTerre - 0.2, 0.6), { couleur: 'rgba(255,255,255,0.6)', taille: 15, espace: 3 });
+    /* le pécheur, rendu juste : la lumière en lui */
+    if (juste > 0) { lueur(c, 860, 560, mix(60, 300, grand), CREME_RGB, 0.25 * juste + 0.15 * grand); lueur(c, 860, 560, 40, '255,240,210', 0.5 * juste); }
+    C.homme(c, 860, 790, 300, entre(t, U.pardon, U.pardon + 1.2), { alpha: mix(0.45, 1, juste) });
+    etiq(c, 'RENDRE JUSTE UN PÉCHEUR', 860, 840, vers(t, U.rendre, 0.6), { taille: 15, espace: 3 });
+    etiq(c, 'SAINT AUGUSTIN · SAINT THOMAS D’AQUIN', SX, 150, vers(t, U.augustin, 0.6));
+    mot(c, 'une œuvre plus grande', SX, 220, vers(t, U.oeuvreG, 0.6), 1, { taille: 36 });
+  } });
+
+  /* ── la Croix : la faiblesse choisie pour vaincre le mal ── */
+  F.scene({ id: 'm3-croix', t0: U.croix - 0.3, t1: U.sa - 0.2, fondu: 0.7, dessine(c, s) {
+    const t = s.t, a = vers(t, U.croix, 1.0);
+    lueur(c, SX, 400, 420, CREME_RGB, 0.18 * a);
+    C.croix(c, SX, 830, 560, entre(t, U.croix - 0.1, U.croix + 1.6), {});
+    trace(c, [[SX - 300, 832], [SX + 300, 832]], entre(t, U.croix, U.croix + 1), { epaisseur: 1.3, alpha: 0.5, lueur: 0 });
   } });
 })();
