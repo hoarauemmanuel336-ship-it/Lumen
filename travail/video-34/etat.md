@@ -10,6 +10,6 @@ Fait :
 À faire :
 1. ~~humaniser~~ fait : texte-v2.md ;
 2. ~~relecture de fond~~ faite par deux agents (une moitié chacun) ; corrections appliquées (texte-v3.md), relecture d'ensemble → texte-final.md ; aucune erreur trouvée dans le cours ;
-3. texte livré pour ElevenLabs (« Le Dieu unique - texte pour ElevenLabs.txt ») : EN ATTENTE DE L'AUDIO ;
+3. ~~audio reçu~~ (18 décembre, 19 min 14 s) : audio/voix.mp3, audio/voix.srt (sous-titres d'ElevenLabs) ; audio/instants.json : l'instant de chaque mot (tiré des sous-titres, recalé sur les silences de la voix) ;
 4. film (skill video-animee), déposé ici partie par partie ;
 5. envoi au coffre (espèce « video ») et inscription au catalogue.
