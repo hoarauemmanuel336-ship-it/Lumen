@@ -147,7 +147,7 @@
   /* ── LE CREDO ── la première phrase, et sa petite étiquette */
   C.credo = function (c, x, y, prog = 1, o = {}) {
     const taille = o.taille || 84;
-    texte(c, o.suite ? 'Je crois en un seul Dieu,' : 'Je crois en un seul Dieu', x, y, { police: 'cormorant', poids: 600, taille, prog, lueur: 10, alpha: o.alpha });
+    texte(c, o.suite ? 'Je crois en un seul Dieu,' : 'Je crois en un seul Dieu', x, y, { police: 'cormorant', poids: 600, taille, prog, lueur: 10, alpha: o.alpha, couleur: o.couleur });
     /* o.suite (0→1) : la phrase continue à la ligne, « le Père tout-puissant » */
     const sl = o.suite ? taille * 1.02 : 0;
     if (o.suite) texte(c, 'le Père tout-puissant', x, y + sl, { police: 'cormorant', poids: 600, taille, prog: clamp(o.suite), lueur: 10, alpha: o.alpha, couleur: o.couleurSuite });
