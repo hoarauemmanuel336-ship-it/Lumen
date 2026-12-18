@@ -67,3 +67,22 @@ Le Credo seul, « Je crois en un seul Dieu », x 960, y 400, taille 84, blanc, a
 - Coupe des citations (plus de coupure à l'espace insécable) : Exode, Deutéronome, Isaïe, Tertullien, Marc et les quatre lignes de 1 Corinthiens 8:6 relues, coupes justes.
 - « un seul » : les deux mots ne partent vers le centre qu'une fois la citation éteinte (ils passaient sur le texte qui s'effaçait).
 - Noms et coordonnées de M1.CAM_NATIONS, M1.ISRAEL, M1.REGIONS et du chemin : inchangés.
+
+## Corrections après la relecture finale (notes/relecture-1.md)
+Fait et regardé de nouveau (planches et agrandissements) :
+- 1 Corinthiens 8:6 : `Q('qu’un seul Dieu, le Père', 213)` ; la ligne 1 retombait au gris parce que l'ombre douce de chaque ligne (quatre appels à FILM.citation) assombrissait la ligne d'au-dessus : les quatre lignes se dessinent en addition de lumière (fond noir), les deux « un seul » à leur mot.
+- Textes l'un sur l'autre : « VIᵉ SIÈCLE · L'EXIL » s'éteint à « au livre d'Isaïe » et ne revient plus ; « LE PREMIER DE TOUS LES COMMANDEMENTS ? » monté à y 455 et éteint avant Marc ; Marc 12:29 entière avant « Voici le premier ».
+- Étiquettes sur la carte : toutes sur le halo noir du commun (C.halo, fonction etiq) ; ÉGYPTE à l'ouest du Nil (640, 760) ; « LE PREMIER / COMMANDEMENT » sur deux lignes sous le Sinaï ; « UN DON · LA DÉLIVRANCE » au départ de la route ; Jérusalem s'éteint avant la vue des nations.
+- Voile sous Exode 20:2-3 et Isaïe 45:5 : carte à 12 %.
+- Nef : piliers carrés (face vers la nef, base, chapiteau), arcs en plein cintre d'un chapiteau au suivant, cordon au-dessus des arcs, fenêtres hautes au-dessus de l'arcade sous la corniche, doubleaux sur la face des piliers.
+- Tertullien gardé 2 s après son dernier mot (jusqu'à 195,1 s) ; le Shema de Jésus s'écrit ensuite.
+- « Shema » paraît à l'instant où la voix le dit (126,8 s), « ÉCOUTE » à « écoute » (130,0 s).
+- Écrans noirs : à « Israël en a fait sa prière », l'horizon se trace sous « LA PRIÈRE D'ISRAËL » ; à « Pourquoi ne peut-il y en avoir qu'un ? », « pourquoi un seul ? » se pose et devient « le Créateur ».
+- Carte après le titre : ouverture à 73,0 s (le titre finit son fondu à 73,1), tracée en 0,8 s, Israël et les empires là à 73,5 s.
+- « plus qu'un nombre » : le « 1 » paraît, se range à gauche, et les quatre « celui qui » naissent de lui par des filets.
+- Ligne des siècles : repères AUJOURD'HUI, JÉSUS-CHRIST, L'EXIL, DAVID (110 px par siècle), chacun s'éteint avant le bord ; la délivrance et l'alliance au temps de Moïse.
+- Retour du Credo : il naît autour de « un seul » dès 230,8 s, entier de 231,4 à 233,7 s.
+- Signes : combat net (les deux signes foncent, se heurtent, étincelle, rebond) ; bêche de Marduk à lame large et triangulaire, manche court ; signes du Créateur qui se fondent avant de recouvrir les astres, la foudre ne passe plus sur « SES CRÉATURES ».
+Laissé, avec la raison :
+- Foudre de Hadad à un seul bout : à deux bouts, à sa taille sur la carte, le signe se lit comme un insecte (regardé deux fois) ; le dieu de l'orage des stèles syriennes brandit d'ailleurs un foudre à trois éclairs au bout d'une poignée.
+- « un seul » qui passe de la citation au Credo garde la Literata puis la Cormorant : c'est le mot même de la citation qui devient celui du Credo.
