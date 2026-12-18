@@ -46,3 +46,10 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Décision de l'utilisateur : construire, pour les prochaines vidéos, un moteur réutilisable rangé dans la skill (lecteur, calage sur la voix, citations, fondus, polices chargées, captures, vérifications automatiques du lecteur). Une fois le moteur en place, retirer de la relecture ce qu'il garantit de lui-même.
 - Point de départ : le moteur de ce film (film/moteur.js, lecteur.js, gabarit.html, outils/assemble.py, capture.py, lisse-instants.py) et les défauts déjà corrigés en route (fondus ignorés, polices tardives, coupure à l'espace insécable, petits textes).
 - En attendant : la skill demande de faire fonctionner le lecteur et de le vérifier par mesures et captures avant livraison (carte envoyée).
+
+## Relecture finale : rapports et corrections
+
+- Quatre rapports (film/notes/relecture-1..4.md) : environ 65 défauts, aucun de fond (citations exactes, doctrine juste).
+- Corrigé par l'IA principale dans le commun : sous-titres (ponctuation fermante, coupures), carte refaite (îles, lacs, delta du Nil ; défaut de simplification des anneaux fermés dans outils/carte-proj.mjs), carte gardée au-dessus de la bande des sous-titres, halos sous les noms, Croix et homme pleins, chêne (houppier large et bas, tronc épais), chemin et crédits agrandis.
+- Décision de l'utilisateur : chaque main corrige les défauts de sa partie ; l'IA principale corrige le commun et les passages, puis regarde chaque correction. Proposition de modification des skills dans ce sens (carte envoyée).
+- Décisions de fond et de forme pour les corrections : film/notes/harmonisation.md, dernière section.
