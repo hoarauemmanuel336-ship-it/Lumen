@@ -34,3 +34,9 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Corrections du commun au fil des retours : polices chargées avant la première image ; petits textes à 24 px au moins ; lignes des citations qui ne coupent plus à l'espace insécable ; fondus respectés par le Shema, le Nom, le feu du buisson, le chemin et les citations (défaut relevé par la main 4).
 - Tour de circulation lancé : chaque main reprend sa partie avec les changements des autres.
 - À reporter dans commun.js à la fin : MOISE (main 2), ATTRIBUTS (main 3), la carte d'Israël et des régions (main 1).
+
+## Regard sur les raccords, puis relecture finale
+
+- Décision avec l'utilisateur : avant les relecteurs, l'IA principale ne regarde que les passages d'une partie à l'autre et ce qui reparaît d'une partie à l'autre ; après eux, seulement ce qu'elle a corrigé et les raccords touchés. Proposition de modification des deux skills vidéo dans ce sens, et rapports écrits obligatoires pour les agents relecteurs (cartes envoyées à l'utilisateur).
+- Raccords regardés (69, 233, 455, 555, 787, 968, 1081, 1155 s) : chaque partie s'éteint avant son titre, chaque titre se pose sur le noir, aucune scène ne recouvre un titre ; le Credo, la source et le Shema gardent leur forme d'une partie à l'autre.
+- Quatre relecteurs lancés (0-236, 232-460, 454-792, 785-1165 s), consignes dans film/CONSIGNES-RELECTURE.md, rapports dans film/notes/relecture-N.md enregistrés au fil du regard.
