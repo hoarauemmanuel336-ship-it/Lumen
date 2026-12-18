@@ -95,3 +95,7 @@ Deux figures sont composées par une main et reprises par une autre. La main qui
 
 - Main 2, G (≈ 375 s) : la branche de gauche du Nom vient toucher « son être » juste au-dessus du « ê », qui semble porter un second accent. Arrêter la branche au-dessus du mot.
 - Main 2, B : la chèvre qui ressemble encore à un chien ou à un petit cheval (cornes recourbées vers l'arrière, barbiche, queue courte dressée, oreilles tombantes).
+- Main 3 : les citations (1 Rois 8:27, Malachie 3:6, 2 Timothée 2:13, Psaume 139:1-2, Sagesse 11:24, Luc 1:37, Isaïe 6:3…) s'affichent sans guillemets ; les mains 1 et 2 les mettent. Toute citation s'ouvre sur « et se ferme sur », avec les espaces insécables, comme dans le texte final.
+- Main 3 : étiquettes à 24 px au moins (la règle commune est passée de 18 à 24), y compris CE QU'IL ÉTAIT / EST / SERA, LUI / NOUS, et les mots de la roue rangée en colonne.
+- Main 3 (≈ 483 s) : la licorne en pointillé, regardée de près : ses pattes arrière et l'encolure se lisent mal ; un cheval de profil, membres articulés (épaule, coude, genou, boulet, sabot), corne torsadée sur le front.
+- Tous : FILM.citation ne coupe plus les lignes à l'espace insécable (« : ; ! ? » restent avec leur mot). Les lignes passées à la main (_lignes) restent prioritaires.
