@@ -21,71 +21,76 @@
 window.MOISE = (function () {
   const F = window.FILM;
   const { clamp, mix, lisse, trace, bezier, COUL } = F;
-  const B = p => bezier(p, 10);
+  /* courbes de Bézier ; les points qui restent après le dernier segment complet se joignent en droite */
+  const B = p => { const out = bezier(p, 10), r = (p.length - 1) % 3; if (r) out.push(...p.slice(p.length - r)); return out; };
   /* la tête, dans son repère (pivot au cou, en (0.012, -0.86)) */
   const TETE = {
-    /* le voile : du front, par-dessus le crâne, sur la nuque, il tombe sur l'épaule */
-    voile: B([[0.044, -0.957], [0.035, -0.992], [0.0, -1.004], [-0.03, -0.998], [-0.062, -0.99], [-0.072, -0.95], [-0.074, -0.91], [-0.078, -0.87], [-0.088, -0.84], [-0.104, -0.80]]),
+    /* le voile : du front, par-dessus le crâne et la nuque, il tombe sur le dos jusqu'aux omoplates */
+    voile: B([[0.044, -0.957], [0.036, -0.99], [0.004, -1.006], [-0.028, -1.0], [-0.06, -0.994], [-0.074, -0.955], [-0.082, -0.915], [-0.09, -0.875], [-0.1, -0.83], [-0.112, -0.78], [-0.118, -0.74], [-0.12, -0.70]]),
+    /* le bas du voile, en travers du dos, jusqu'à l'épaule */
+    voileBas: B([[-0.12, -0.70], [-0.095, -0.71], [-0.065, -0.73], [-0.04, -0.765]]),
     /* le bord du voile qui encadre le visage et descend sur la poitrine */
     bord: B([[0.044, -0.957], [0.03, -0.935], [0.024, -0.9], [0.02, -0.872], [0.017, -0.85], [0.02, -0.83], [0.026, -0.806]]),
-    /* le cordon qui tient le voile */
-    cordon: B([[0.04, -0.962], [0.01, -0.97], [-0.035, -0.968], [-0.066, -0.955]]),
+    /* le cordon qui tient le voile, et un pli du voile derrière l'oreille */
+    cordon: B([[0.04, -0.962], [0.01, -0.972], [-0.035, -0.97], [-0.07, -0.958]]),
+    pli: B([[-0.02, -0.955], [-0.03, -0.92], [-0.045, -0.87], [-0.06, -0.82]]),
     /* le profil : front, arcade, nez, lèvres, barbe */
     profil: B([[0.044, -0.957], [0.049, -0.948], [0.052, -0.94], [0.051, -0.933], [0.056, -0.925], [0.064, -0.916], [0.067, -0.911], [0.063, -0.906], [0.057, -0.904], [0.055, -0.902], [0.057, -0.898], [0.056, -0.894], [0.053, -0.892], [0.055, -0.889], [0.06, -0.882], [0.061, -0.874], [0.06, -0.862], [0.056, -0.85], [0.047, -0.836], [0.038, -0.834], [0.03, -0.838], [0.024, -0.846]]),
-    /* l'œil, la narine, la moustache */
     oeil: [[0.036, -0.932], [0.044, -0.931]],
     sourcil: [[0.034, -0.94], [0.047, -0.941]],
     moustache: B([[0.056, -0.898], [0.05, -0.893], [0.042, -0.892], [0.037, -0.888]]),
-    /* une mèche de barbe */
     meche: B([[0.05, -0.878], [0.049, -0.866], [0.046, -0.856], [0.04, -0.846]]),
   };
   const PIVOT = [0.012, -0.86];
   /* le corps, debout, regardant vers +x */
   const CORPS = {
-    dos: B([[-0.104, -0.80], [-0.115, -0.76], [-0.118, -0.70], [-0.112, -0.63], [-0.106, -0.57], [-0.108, -0.5], [-0.112, -0.44], [-0.114, -0.38], [-0.118, -0.31], [-0.124, -0.255]]),
-    /* l'avant du manteau, de la poitrine à la ceinture (le bras le couvre au milieu) */
+    /* le dos, sous le voile : la taille se creuse un peu, le manteau s'évase vers le bas */
+    dos: B([[-0.12, -0.70], [-0.116, -0.64], [-0.108, -0.59], [-0.106, -0.55], [-0.11, -0.5], [-0.118, -0.44], [-0.122, -0.38], [-0.126, -0.33], [-0.132, -0.29], [-0.138, -0.262]]),
     poitrine: B([[0.026, -0.806], [0.046, -0.79], [0.058, -0.75], [0.062, -0.675]]),
     ventre: B([[0.06, -0.582], [0.058, -0.565], [0.055, -0.55], [0.056, -0.53]]),
-    /* sous la ceinture, le manteau tombe et s'ouvre sur la tunique */
-    avant: B([[0.056, -0.53], [0.06, -0.45], [0.066, -0.36], [0.072, -0.275]]),
-    ourletManteau: B([[-0.124, -0.255], [-0.07, -0.268], [0.01, -0.27], [0.072, -0.275]]),
-    tuniqueDos: [[-0.112, -0.258], [-0.114, -0.175]],
-    tuniqueAvant: [[0.064, -0.272], [0.078, -0.175]],
-    ourletTunique: B([[-0.114, -0.175], [-0.06, -0.168], [0.02, -0.168], [0.078, -0.175]]),
-    ceinture: B([[-0.108, -0.545], [-0.05, -0.552], [0.01, -0.552], [0.056, -0.545]]),
-    ceinture2: B([[-0.108, -0.528], [-0.05, -0.535], [0.01, -0.535], [0.056, -0.53]]),
+    avant: B([[0.056, -0.53], [0.062, -0.45], [0.07, -0.36], [0.078, -0.29]]),
+    /* l'ourlet du manteau, plus bas derrière, qui ondule */
+    ourletManteau: B([[-0.138, -0.262], [-0.1, -0.268], [-0.07, -0.255], [-0.04, -0.262], [-0.01, -0.27], [0.03, -0.272], [0.078, -0.29]]),
+    tuniqueDos: B([[-0.118, -0.262], [-0.12, -0.23], [-0.122, -0.2], [-0.124, -0.172]]),
+    tuniqueAvant: B([[0.07, -0.285], [0.076, -0.25], [0.082, -0.21], [0.088, -0.172]]),
+    ourletTunique: B([[-0.124, -0.172], [-0.06, -0.166], [0.02, -0.166], [0.088, -0.172]]),
+    ceinture: B([[-0.106, -0.548], [-0.05, -0.556], [0.01, -0.556], [0.056, -0.548]]),
+    ceinture2: B([[-0.106, -0.528], [-0.05, -0.536], [0.01, -0.536], [0.056, -0.53]]),
     noeud: B([[0.03, -0.53], [0.034, -0.5], [0.036, -0.48], [0.033, -0.455]]),
     noeud2: B([[0.04, -0.53], [0.046, -0.505], [0.05, -0.49], [0.049, -0.47]]),
-    /* les plis du manteau */
     plis: [
-      B([[-0.02, -0.79], [-0.04, -0.72], [-0.06, -0.64], [-0.07, -0.57]]),
-      B([[-0.06, -0.52], [-0.07, -0.44], [-0.08, -0.36], [-0.085, -0.28]]),
-      B([[-0.01, -0.52], [-0.012, -0.44], [-0.016, -0.36], [-0.02, -0.28]]),
-      B([[0.03, -0.45], [0.036, -0.4], [0.04, -0.34], [0.044, -0.285]]),
+      B([[-0.04, -0.69], [-0.055, -0.64], [-0.065, -0.6], [-0.072, -0.565]]),
+      B([[-0.07, -0.52], [-0.08, -0.44], [-0.09, -0.36], [-0.1, -0.272]]),
+      B([[-0.02, -0.52], [-0.024, -0.44], [-0.03, -0.36], [-0.036, -0.265]]),
+      B([[0.03, -0.45], [0.038, -0.4], [0.044, -0.34], [0.05, -0.282]]),
     ],
-    /* le bras avant : la manche, l'avant-bras tendu, le poing qui tient le bâton */
-    brasHaut: B([[-0.01, -0.79], [0.02, -0.74], [0.035, -0.69], [0.05, -0.656], [0.07, -0.648], [0.09, -0.645], [0.108, -0.643]]),
-    brasBas: B([[-0.035, -0.74], [-0.03, -0.68], [-0.02, -0.62], [0.0, -0.6], [0.03, -0.598], [0.07, -0.603], [0.108, -0.607]]),
+    brasHaut: B([[-0.03, -0.79], [0.01, -0.75], [0.03, -0.7], [0.045, -0.66], [0.07, -0.65], [0.09, -0.646], [0.108, -0.643]]),
+    brasBas: B([[-0.045, -0.74], [-0.04, -0.68], [-0.03, -0.62], [-0.005, -0.598], [0.03, -0.597], [0.07, -0.603], [0.108, -0.607]]),
     manchette: [[0.1, -0.646], [0.1, -0.606]],
     poing: B([[0.108, -0.645], [0.12, -0.652], [0.138, -0.65], [0.141, -0.636], [0.143, -0.622], [0.14, -0.606], [0.128, -0.602], [0.118, -0.6], [0.108, -0.607]]),
     doigts: [[[0.141, -0.636], [0.13, -0.634]], [[0.142, -0.622], [0.13, -0.62]]],
   };
+  /* la silhouette pleine (elle cache ce qui passe derrière lui) */
+  const SIL = [].concat(TETE.voile, CORPS.dos, CORPS.tuniqueDos, CORPS.ourletTunique, CORPS.tuniqueAvant.slice().reverse(), CORPS.avant.slice().reverse(), CORPS.ventre.slice().reverse(), [[0.06, -0.59], [0.108, -0.607]], CORPS.poing.slice().reverse(), [[0.07, -0.65], [0.062, -0.675]], CORPS.poitrine.slice().reverse(), [[0.024, -0.846]], TETE.profil.slice().reverse());
   /* le bâton : une branche droite, un peu noueuse, plus haute que l'homme */
   const BATON = { haut: [0.124, -1.085], bas: [0.152, 0], noeuds: [0.22, 0.55, 0.8] };
   function rot(p, a) { const c = Math.cos(a), s = Math.sin(a), dx = p[0] - PIVOT[0], dy = p[1] - PIVOT[1]; return [PIVOT[0] + dx * c - dy * s, PIVOT[1] + dx * s + dy * c]; }
 
-  /* une jambe sous la tunique : tibia, cheville, pied et sandale.
-     (hx : départ sous l'ourlet, ax : la cheville, lev : talon levé) */
+  /* une jambe sous la tunique : mollet, cheville, pied et sandale.
+     (hx : départ sous l'ourlet, ax : la cheville, lev : 0 pied à plat → 1 talon levé) */
   function jambe(hx, ax, lev) {
-    const hy = -0.175, ay = -0.03 - lev * 0.02;
-    const avant = B([[hx + 0.012, hy], [hx + 0.016, -0.12], [ax + 0.014, -0.07], [ax + 0.012, ay]]);
-    const arriere = B([[hx - 0.012, hy], [hx - 0.016, -0.12], [ax - 0.012, -0.08], [ax - 0.01, ay]]);
-    /* le pied, de profil, orteils vers l'avant ; le talon se lève quand la jambe est derrière */
-    const th = -lev * 0.028, tx = ax - 0.018;
-    const pied = B([[ax + 0.012, ay], [ax + 0.03, ay + 0.012], [ax + 0.055, -0.012 * (1 - lev)], [ax + 0.066, -0.002 * (1 - lev)], [ax + 0.06, 0.002], [ax + 0.03, th * 0.3 + 0.0], [tx + 0.01, th], [tx, th - 0.004], [tx - 0.004, th - 0.012], [ax - 0.01, ay - 0.002], [ax - 0.01, ay]]);
-    const semelle = [[tx - 0.002, th + 0.004], [ax + 0.064, 0.004 - 0.004 * lev]];
-    const lacet = [[ax - 0.012, ay + 0.006], [ax + 0.016, ay + 0.014]];
-    return [avant, arriere, pied, semelle, lacet];
+    const ay = -0.036;
+    const avant = B([[hx + 0.02, -0.17], [hx + 0.023, -0.13], [ax + 0.017, -0.075], [ax + 0.013, ay]]);
+    const arriere = B([[hx - 0.024, -0.17], [hx - 0.03, -0.12], [ax - 0.016, -0.07], [ax - 0.013, ay]]);
+    /* le pied, de profil (un peu moins d'un septième de la taille), orteils vers l'avant ;
+       quand la jambe est derrière, il pivote sur les orteils et le talon se lève */
+    let pied = [[ax - 0.013, ay], [ax - 0.028, -0.026], [ax - 0.031, -0.008], [ax - 0.02, 0], [ax + 0.05, 0], [ax + 0.1, 0], [ax + 0.113, -0.007], [ax + 0.095, -0.017], [ax + 0.05, -0.03], [ax + 0.013, ay]];
+    let semelle = [[ax - 0.03, 0.004], [ax + 0.112, 0.004]];
+    let lacet = [[ax - 0.014, -0.028], [ax + 0.03, -0.02]], lacet2 = [[ax + 0.03, -0.03], [ax + 0.06, -0.004]];
+    const piv = [ax + 0.1, 0], an = lev * 0.45;
+    const R = p => { const c = Math.cos(an), s = Math.sin(an), dx = p[0] - piv[0], dy = p[1] - piv[1]; return [piv[0] + dx * c - dy * s, piv[1] + dx * s + dy * c]; };
+    if (lev > 0) { pied = pied.map(R); semelle = semelle.map(R); lacet = lacet.map(R); lacet2 = lacet2.map(R); }
+    return [avant, arriere, B([pied[0], pied[1], pied[1], pied[2]]).concat(pied.slice(3)), semelle, lacet, lacet2];
   }
 
   function berger(c, x, y, h, prog = 1, o = {}) {
@@ -114,11 +119,14 @@ window.MOISE = (function () {
     }
     /* les jambes : l'une avance quand l'autre recule */
     const s1 = Math.sin(ph * Math.PI) * amp, s2 = -s1;
-    const leg = (hx, s) => jambe(hx, hx + s * 0.05, clamp(-s) * 0.9);
+    const leg = (hx, s) => jambe(hx, hx + s * 0.06, clamp(-s * 1.3));
     for (const [hx, s, al] of [[-0.035, s2, 0.75], [0.025, s1, 1]]) {
       const J = leg(hx, s);
       J.forEach((pts, i) => trace(c, Pj(pts), pr(0.9), i >= 3 ? { ...fin, alpha: fin.alpha * al } : { ...op, alpha: a * al, epaisseur: ep * 0.9 }));
     }
+    /* la silhouette pleine, en noir, cache ce qui passe derrière lui */
+    const ang0 = o.tete || 0;
+    { const pts = P(SIL.map(p => (p[1] < -0.8 && p[0] > -0.11) ? rot(p, ang0) : p)); c.save(); c.globalAlpha *= a; c.fillStyle = '#000'; c.beginPath(); c.moveTo(pts[0][0], pts[0][1]); for (const q of pts) c.lineTo(q[0], q[1]); c.closePath(); c.fill(); c.restore(); }
     /* le vêtement */
     const CO = CORPS;
     trace(c, P(CO.tuniqueDos), pr(0.7), op); trace(c, P(CO.tuniqueAvant), pr(0.7), op); trace(c, P(CO.ourletTunique), pr(0.8), op);
@@ -132,37 +140,40 @@ window.MOISE = (function () {
     trace(c, P(CO.poing), pr(0.7), op); for (const d of CO.doigts) trace(c, P(d), pr(0.9), fin);
     /* la tête, inclinée selon o.tete */
     const ang = o.tete || 0, T = pts => P(pts.map(p => rot(p, ang)));
-    trace(c, T(TETE.voile), pr(0), op); trace(c, T(TETE.bord), pr(0.1), op); trace(c, T(TETE.cordon), pr(0.3), { ...op, epaisseur: ep * 0.8 });
+    const Tc = pts => P(pts.map(p => p[1] < -0.8 ? rot(p, ang) : p));
+    trace(c, Tc(TETE.voile), pr(0), op); trace(c, P(TETE.voileBas), pr(0.3), op); trace(c, T(TETE.pli), pr(0.4), fin);
+    trace(c, T(TETE.bord), pr(0.1), op); trace(c, T(TETE.cordon), pr(0.3), { ...op, epaisseur: ep * 0.8 });
     trace(c, T(TETE.profil), pr(0.1), op);
     trace(c, T(TETE.oeil), pr(0.5), { ...op, epaisseur: ep * 0.9 }); trace(c, T(TETE.sourcil), pr(0.5), fin);
     trace(c, T(TETE.moustache), pr(0.5), fin); trace(c, T(TETE.meche), pr(0.6), fin);
   }
 
-  /* le rocher fendu de l'Horeb, et Moïse dans la fente */
-  const ROC = (function () {
-    const g = (window.C && C.graine) ? C.graine(1408) : (() => 0.5);
-    /* la masse de granit, à gauche et à droite de la fente (repère : pied de la fente en 0, hauteur 1) */
-    const gauche = B([[-0.9, 0], [-0.86, -0.3], [-0.8, -0.62], [-0.62, -0.86], [-0.48, -0.98], [-0.3, -1.0], [-0.16, -0.94], [-0.1, -0.86], [-0.07, -0.7], [-0.06, -0.5], [-0.055, -0.3], [-0.05, 0]]);
-    const droite = B([[0.05, 0], [0.056, -0.28], [0.06, -0.5], [0.07, -0.7], [0.1, -0.82], [0.2, -0.9], [0.36, -0.94], [0.52, -0.88], [0.7, -0.7], [0.82, -0.42], [0.88, -0.2], [0.92, 0]]);
-    const fissures = [];
-    for (let i = 0; i < 9; i++) { const sgn = i % 2 ? 1 : -1, x0 = sgn * (0.2 + g() * 0.55), y0 = -(0.15 + g() * 0.7); fissures.push(B([[x0, y0], [x0 + (g() - 0.5) * 0.1, y0 + 0.05 + g() * 0.06], [x0 + (g() - 0.5) * 0.12, y0 + 0.1 + g() * 0.08], [x0 + (g() - 0.5) * 0.08, y0 + 0.16 + g() * 0.1]])); }
-    const strates = [B([[-0.8, -0.55], [-0.6, -0.58], [-0.4, -0.54], [-0.12, -0.56]]), B([[0.12, -0.6], [0.3, -0.63], [0.5, -0.58], [0.74, -0.6]]), B([[-0.86, -0.25], [-0.6, -0.22], [-0.3, -0.26], [-0.08, -0.24]]), B([[0.08, -0.3], [0.35, -0.27], [0.6, -0.31], [0.86, -0.28]])];
-    return { gauche, droite, fissures, strates };
-  })();
+  /* le rocher fendu de l'Horeb : un bloc de granit aux arêtes vives, fendu depuis le sol
+     (repère : pied de la fente en 0, hauteur du rocher 1) */
+  const ROC = {
+    masse: [[-0.95, 0], [-0.93, -0.16], [-0.86, -0.28], [-0.88, -0.4], [-0.78, -0.54], [-0.72, -0.7], [-0.58, -0.78], [-0.47, -0.93], [-0.32, -0.97], [-0.19, -1.0], [-0.06, -0.93], [0.07, -0.96], [0.21, -0.9], [0.34, -0.93], [0.47, -0.81], [0.6, -0.75], [0.7, -0.6], [0.8, -0.51], [0.85, -0.34], [0.92, -0.2], [0.96, 0]],
+    /* la fente : une ouverture étroite, plus haute que l'homme, qui se resserre vers le haut */
+    fente: [[-0.035, 0], [-0.04, -0.12], [-0.03, -0.24], [-0.012, -0.36], [0.012, -0.47], [0.028, -0.53], [0.04, -0.44], [0.06, -0.3], [0.075, -0.16], [0.085, 0]],
+    /* les joints du granit, en blocs */
+    joints: [[[-0.72, -0.7], [-0.6, -0.52], [-0.62, -0.3]], [[-0.47, -0.93], [-0.4, -0.66], [-0.3, -0.5]], [[-0.06, -0.93], [-0.1, -0.7], [-0.05, -0.58]], [[0.21, -0.9], [0.24, -0.66], [0.36, -0.52], [0.34, -0.3]], [[0.6, -0.75], [0.52, -0.5], [0.58, -0.22]], [[-0.86, -0.28], [-0.66, -0.2], [-0.5, -0.12]], [[0.36, -0.52], [0.56, -0.44], [0.7, -0.6]], [[-0.3, -0.5], [-0.18, -0.36], [-0.2, -0.12]]],
+    /* le fond de la fente, dans l'ombre */
+    fond: [[[-0.015, -0.05], [-0.01, -0.3]], [[0.02, -0.04], [0.022, -0.4]], [[0.055, -0.05], [0.045, -0.3]]],
+  };
   function fente(c, x, y, h, prog = 1, o = {}) {
     const a = o.alpha == null ? 1 : o.alpha;
     const P = pts => pts.map(([u, v]) => [x + u * h, y + v * h]);
     const op = { alpha: a, lueur: 4, epaisseur: Math.max(1.2, h / 320), couleur: o.couleur || COUL.blanc };
-    /* le fond noir de la fente, puis la masse de granit, pleine (elle cache ce qui est derrière) */
-    c.save(); c.globalAlpha *= a; c.fillStyle = '#000';
-    for (const L of [ROC.gauche, ROC.droite]) { const p = P(L); c.beginPath(); c.moveTo(p[0][0], p[0][1]); for (const q of p) c.lineTo(q[0], q[1]); c.closePath(); c.fill(); }
-    c.restore();
-    trace(c, P(ROC.gauche), clamp(prog * 1.5), op); trace(c, P(ROC.droite), clamp(prog * 1.5), op);
-    for (const s of ROC.strates) trace(c, P(s), clamp(prog * 2 - 0.6), { ...op, alpha: a * 0.4, lueur: 0, epaisseur: op.epaisseur * 0.7 });
-    for (const s of ROC.fissures) trace(c, P(s), clamp(prog * 2 - 0.8), { ...op, alpha: a * 0.5, lueur: 0, epaisseur: op.epaisseur * 0.7 });
+    const plein = pts => { const p = P(pts); c.save(); c.globalAlpha *= a; c.fillStyle = '#000'; c.beginPath(); c.moveTo(p[0][0], p[0][1]); for (const q of p) c.lineTo(q[0], q[1]); c.closePath(); c.fill(); c.restore(); };
+    /* la masse est pleine : elle cache ce qui est derrière */
+    plein(ROC.masse);
+    trace(c, P(ROC.masse), clamp(prog * 1.5), op);
+    for (const j of ROC.joints) trace(c, P(j), clamp(prog * 2 - 0.6), { ...op, alpha: a * 0.4, lueur: 0, epaisseur: op.epaisseur * 0.7 });
+    plein(ROC.fente);
+    trace(c, P(ROC.fente), clamp(prog * 2 - 0.3), op);
+    for (const j of ROC.fond) trace(c, P(j), clamp(prog * 2 - 0.8), { ...op, alpha: a * 0.22, lueur: 0, epaisseur: op.epaisseur * 0.6 });
     trace(c, P([[-1.05, 0], [1.05, 0]]), clamp(prog * 1.5), { ...op, alpha: a * 0.5, lueur: 0 });
-    /* Moïse, tout petit (un homme dans un rocher haut de dix hommes), tête inclinée */
-    berger(c, x - 0.005 * h, y, h * 0.1, clamp(prog * 1.6 - 0.5), { sens: o.sens == null ? 1 : o.sens, tete: o.tete == null ? 0.42 : o.tete, alpha: a, epaisseur: Math.max(1, h / 420) });
+    /* Moïse, tout petit (un homme au pied d'un rocher haut de dix hommes), tête inclinée */
+    berger(c, x + 0.01 * h, y, h * 0.1, clamp(prog * 1.6 - 0.5), { sens: o.sens == null ? 1 : o.sens, tete: o.tete == null ? 0.42 : o.tete, alpha: a, epaisseur: Math.max(1, h / 420) });
   }
   return { berger, fente };
 })();
