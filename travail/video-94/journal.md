@@ -63,3 +63,12 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Page finale : outils/assemble.py --final → 94-la-priere.html (1,4 Mo) et 94-la-priere.mp3, identique octet pour octet à l'audio d'ElevenLabs.
 - Essais à 8 Mbit/s (essais/essai-reseau.py, serveur local qui sert par morceaux, essais/serveur.py) : téléphone et ordinateur, la page prête en 1,6 s, la voix part 0,7 s après le toucher, chaque bouton agit, aucune erreur (seul un favicon absent du serveur local). Dans Étude (site fabriqué localement, catalogue avec la vidéo) : prête en 3,1 s, voix 0,6 s après le toucher, aucune erreur.
 - En attente du « dépose-le » de l'utilisateur, captures envoyées.
+
+## Nouvelles règles de main (lecteur, polices, rapidité)
+- Lecteur de référence recopié (lecteur.js et lecteur-ajout.css) : le rond se règle sur la voix elle-même.
+- node fabrication/video-polices.js : 14 polices sorties, aucune nouvelle (toutes déjà dans racine/polices-cours/ sur main) ; la page passe de 1 413 à 768 Ko, aucune règle swap, 14 préchargements tous employés.
+- essais/mesure-video.py (4G à 9 Mbit/s, 150 ms, processeur ÷4 au téléphone) :
+  seule, téléphone : premier affichage 0,42 s, sauts 0, temps bloqué 90 ms, 16 requêtes / 1 264 Ko avant lecture, voix 0,9 s après le toucher, console vide ;
+  seule, ordinateur : 0,32 s, sauts 0, voix 0,7 s, console vide ;
+  dans Étude : la vidéo s'affiche en 0,47 s (téléphone) et 0,38 s (ordinateur) dans son cadre, sans saut ; la page Étude elle-même (0,61 / 0,68 s) avertit que deux polices du site préchargées (EB Garamond, Cormorant) ne servent pas quand on ouvre directement une vidéo : propre à Étude, pas à la vidéo ; Firebase est bloqué dans cet espace.
+  Le rond : jamais visible quand la voix avance (lecture, saut de partie, déplacement dans la ligne) ; voix retardée exprès de 3 s, il paraît après 0,45 s et s'efface quand elle repart.
