@@ -1,7 +1,14 @@
 # Main 1 · Introduction et « Un seul Dieu » (0 → 233,99 s)
 
 ## Où j'en suis
-Étape : note d'intention (rien de composé). Fichier de scènes à venir : parties/10-intro-un-seul-dieu.js.
+Étape 2 : composition commencée (plan harmonisé lu, notes des mains 2, 3, 4 lues, commun.js relu : C.shema, C.chemin, C.credo{suite}).
+
+## Cadrage de la carte « Israël parmi les nations » (repris par la main 4 en E)
+- C.carte(c, t, { cam: [1090, 490, 1.33] }) : de l'Égypte (Memphis, la vallée du Nil) à la Mésopotamie (Ninive, Babylone), Israël au tiers gauche.
+- Régions (étiquettes mono, taille 20/z, espacement 6/z, comme o.regions) : ÉGYPTE au point du monde (690, 745), MÉSOPOTAMIE (1400, 400), ISRAËL (858, 548) à gauche de sa zone (crème quand on le désigne), GRÈCE (300, 215) dans la vue large.
+- Israël : une zone crème aux bords adoucis (flou 8 px), polygone du monde M1.ISRAEL (exposé en tête de mon fichier : window.M1.ISRAEL), de Dan à Beer-Sheva, de la côte au Jourdain.
+- Vue large (nations, Corinthe) : cam [860, 420, 0.95].
+- Sinaï : cam [800, 660, 2.3] ; route de la sortie d'Égypte M1.EXODE ; route de l'exil M1.EXIL (Jérusalem → Damas → Ribla → Thapsaque → l'Euphrate jusqu'à Babylone).
 Rappel technique : mes scènes se dessinent APRÈS les titres de cadre.js (ordre d'ajout) ; rien de moi ne doit donc paraître entre 69,77 et ~72,4 s (titre « Un seul Dieu ») ni après 234,07 s (titre « Un Nom donné »).
 
 ## 1. Ma part, scène par scène
