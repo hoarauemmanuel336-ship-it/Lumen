@@ -2,7 +2,11 @@
 
 ## Où j'en suis (étape 2 : composition)
 - Partie 5 « Dieu est amour » (A → K) : composée et regardée image par image ; corrigée (rocher de Moïse = MOISE.fente de la main 2 ; carte = cadrage M1.CAM_NATIONS, régions et M1.ISRAEL de la main 1 ; citation Deutéronome dans le désert d'Arabie ; scènes qui ne se chevauchent plus : Sinaï/carte, vignettes/montagnes, montagnes/H ; montagnes à arêtes vives ; « miséricorde » qui se reforme sans dédoublement).
-- Reste : partie 6 (L → P, paysage de la main 3 : horizon y 495, chêne (480,522,430), homme (1180,800,330), étoile (1500,170,14), source (960,110,44)), puis synthèse (C.chemin, C.shema, ATTRIBUTS de la main 3, Nom de la main 2 en (960,270,170) + « Jésus est Seigneur »), puis pellicule complète et téléphone.
+- Partie 6 (L → P) : composée et regardée ; corrigée (mots en bas à gauche quand ils s'accordent, horizon qui s'efface sur Augustin, rayon vers la Croix au lieu d'une nappe qui traversait les bienheureux).
+- Synthèse : composée et regardée (ligne d'ouverture → Credo → chemin et images de chaque étape → « Dieu est amour » au sommet → Credo → Shema).
+- Banc d'essai retiré.
+- Reste : pellicule complète de 787 à 1158, passages entre parties, téléphone ; compte rendu.
+- (ancien) Reste : partie 6 (L → P, paysage de la main 3 : horizon y 495, chêne (480,522,430), homme (1180,800,330), étoile (1500,170,14), source (960,110,44)), puis synthèse (C.chemin, C.shema, ATTRIBUTS de la main 3, Nom de la main 2 en (960,270,170) + « Jésus est Seigneur »), puis pellicule complète et téléphone.
 - Décisions : personnages de profil nouveaux (père et enfant, époux et épouse, mère assise avec l'enfant) dans mon fichier (fonction `personne`, formes pleines qui cachent ce qui est derrière) ; la source de chaque partie est une seule piste (pisteSource) qui se déplace d'une scène à l'autre.
 - Banc d'essai provisoire (scène m4-essai à t 1-3) : À RETIRER avant de rendre.
 Lu : consignes, skill (second temps), plan, texte et instants de ma part, moteur, commun, cadre.

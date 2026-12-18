@@ -701,13 +701,122 @@
     } });
   })();
 
-  /* BANC D'ESSAI (provisoire) */
-  F.scene({ id: 'm4-essai', t0: 1, t1: 3, fondu: 0.01, dessine(c, s) {
-    c.fillStyle = '#000'; c.fillRect(0, 0, W, F.H);
-    trace(c, [[0, 700], [W, 700]], 1, { epaisseur: 1, alpha: 0.4, lueur: 0 });
-    pereEtEnfant(c, 560, 700, 420, 1);
-    epoux(c, 900, 700, 420, 1);
-    mere(c, 1560, 700, 420, 1);
-  } });
+  /* ═══════════════ SYNTHÈSE (1082,15 → 1156) ═══════════════
+     Pas de titre : une ligne de lumière s'ouvre sur le noir, le Credo s'y
+     pose ; puis le chemin des six étapes se rallume, chaque étape avec son
+     image, jusqu'au sommet, « Dieu est amour » ; le Shema referme le film. */
+  (function () {
+    const a = T7;
+    const I = {
+      credo: Q('Je crois en un seul Dieu', a), fin0: QF('Je crois en un seul Dieu', a),
+      elle: Q('Elle dit qu’il n’y a qu’un seul Dieu', a), createur: Q('le Créateur de tout', a), egal: Q('rien ne lui est égal', a),
+      nom: Q('Elle désigne un Dieu', a), jesuis: Q('« Je suis »', a), jesus: Q('ce Nom, le Nouveau Testament', a),
+      etre: Q('Ce Nom laisse entendre', a), exister: Q('qui donne d’exister', a),
+      perf: Q('De là viennent ses perfections', a),
+      sommet: Q('Et tout cela trouve son sommet', a), amour: Q('Dieu est amour', a),
+      dela: Q('Ce Dieu-là est au-delà de tout', a), intime: Q('il est au plus intime de tout', a), chacun: Q('au plus intime de chacun de nous', a), finR: QF('au plus intime de chacun de nous', a),
+      dire: Q('Dire « un seul Dieu »', a), estQ: Q('celui qui est', a), premier: Q('qui nous aime le premier', a),
+      appel: Q('C’est aussi entendre l’appel', a), cit: Q('Tu aimeras le Seigneur', a), fin: QF('de toute ta force', a),
+    };
+    /* les perfections, chacune à son mot (indices de la figure des attributs de la main 3) */
+    const PERF = [['simple', 0], ['infini', 2], ['présent partout', 3], ['immuable', 4], ['éternel', 5], ['saint et fidèle', 6], ['fidèle', 8], ['qui connaît tout', 9], ['aime tout ce qu’il a fait', 10], ['et tout-puissant', 11]].map(([p, i]) => [Q(p, I.perf), i]);
+    const ST = [I.elle, I.nom, I.etre, I.perf, I.sommet, I.dela];
+    const CH = { x0: 200, x1: 1720, y0: 790, y1: 600 };
+    const stations = C.cheminPoints(CH);
+    const SRC = [[1105.0, 960, 250, 36, 0], [I.etre + 0.9, 960, 250, 36, 1, 1.0], [I.perf + 0.2, 960, 250, 36, 1], [I.perf + 1.2, 960, 330, 36, 0, 1.0],
+      [I.dela, 960, 175, 32, 0], [I.dela + 1.2, 960, 175, 32, 1, 1.2], [I.appel + 1.6, 960, 128, 30, 1, 2.0]];
+    pisteSource('m4-source7', 1105.0, 1156.0, SRC);
+    const src = t => placeSource(SRC, t);
+
+    /* l'ouverture : une ligne de lumière s'étend sur le noir, puis s'ouvre au Credo */
+    F.scene({ id: 'm4-ouverture', t0: 1082.25, t1: I.fin0 + 0.4, fondu: 0.4, dessine(c, s) {
+      const t = s.t, o = sortie(ent(t, 1082.3, 1083.3)), f = lisse(ent(t, 1083.7, I.credo + 0.4));
+      const demi = mix(960 * o, 470, f), y = mix(440, 482, f);
+      if (demi > 1) trace(c, [[960 - demi, y], [960 + demi, y]], 1, { epaisseur: 2, couleur: CR, alpha: 1 - lisse(ent(t, I.credo + 0.4, I.fin0 + 0.3)), lueur: 16 });
+    } });
+    /* le Credo : au centre, puis en tête du chemin ; il revient au centre à la fin */
+    F.scene({ id: 'm4-credo', t0: I.credo - 0.15, t1: I.appel + 0.6, fondu: 0.6, dessine(c, s) {
+      const t = s.t, haut = lisse(ent(t, I.elle, I.elle + 1.4)) * (1 - lisse(ent(t, I.dire - 0.2, I.dire + 1.2)));
+      const y = mix(400, 70, haut), taille = mix(84, 44, haut);
+      C.credo(c, 960, y, sortie(ent(t, I.credo - 0.1, I.fin0 + 0.2)), { taille, etiquette: haut > 0.5 ? false : 'LE CREDO · PREMIÈRE PHRASE', alpha: 1 - 0.3 * haut });
+    } });
+
+    /* le chemin des six étapes, qui se rallume étape par étape */
+    F.scene({ id: 'm4-chemin', t0: I.elle, t1: I.dire + 1.0, fondu: 0.8, dessine(c, s) {
+      const t = s.t;
+      let actif = -1; ST.forEach((t0, i) => { if (t >= t0) actif = i; });
+      const allume = ST.map((t0, i) => (i < actif || t >= I.sommet) ? 1 : 0);
+      C.chemin(c, Object.assign({ prog: sortie(ent(t, I.elle, I.elle + 1.6)), noms: ST.map(() => vient(t, I.elle + 0.6, 1)), actif, allume }, CH));
+      /* le lien entre l'étape dite et son image */
+      if (actif >= 0 && t < I.sommet) {
+        const [x, y] = stations[actif], k = fenetre(t, ST[actif] + 0.3, (ST[actif + 1] || I.sommet) - 0.3, 0.6, 0.4);
+        trace(c, bezier([[960, 560], [960, 600], [x, y - 120], [x, y - (actif % 2 === 0 ? 70 : 22)]], 30), k, { epaisseur: 1.2, couleur: CR, alpha: 0.5 * k, lueur: 4 });
+      }
+      /* au sommet : tout converge vers « Dieu est amour » ; puis la lumière au plus intime de chaque étape */
+      const kc = sortie(ent(t, I.amour, I.amour + 1.6)), ki = vient(t, I.intime, 1.2), kn = fenetre(t, I.chacun, I.chacun + 1.4, 0.4, 1.4);
+      stations.forEach(([x, y], i) => {
+        trace(c, bezier([[x, y - (i % 2 === 0 ? 72 : 20)], [x, y - 200], [mix(x, 960, 0.7), 420], [960, 372]], 30), kc, { epaisseur: 1.2, alpha: 0.32, lueur: 4 });
+        if (ki > 0) lueur(c, x, y, 34 + 14 * kn, CREME_RGB, (0.45 + 0.35 * kn) * ki);
+      });
+    } });
+
+    /* l'image de chaque étape */
+    F.scene({ id: 'm4-images', t0: I.elle + 0.4, t1: I.dire + 1.0, fondu: 0.8, dessine(c, s) {
+      const t = s.t, al = i => fenetre(t, ST[i] + 0.4, ST[i + 1] - 0.4, 0.7, 0.6);
+      /* 1 · un seul Dieu, Créateur de tout : rien ne lui est égal */
+      let k = al(0);
+      if (k > 0) {
+        texte(c, 'le Créateur', 960, 250, { police: 'inter', poids: 500, taille: 58, couleur: CR, alpha: k * vient(t, I.createur - 0.4), lueur: 10 });
+        trace(c, [[650, 300], [1270, 300]], k * vient(t, I.createur), { epaisseur: 1.4, alpha: 0.6, lueur: 0 });
+        const kr = k * vient(t, I.createur + 0.4);
+        C.chene(c, 800, 500, 160, kr, { couleur: AT }); C.homme(c, 960, 500, 120, kr, { couleur: AT }); C.etoile(c, 1120, 380, 9, t, { alpha: kr * 0.6 });
+        etiquette(c, 'RIEN NE LUI EST ÉGAL', 960, 540, { taille: 15, espace: 3, couleur: AT, alpha: k * vient(t, I.egal) });
+      }
+      /* 2 · le Nom, « Je suis », donné à Jésus */
+      k = al(1);
+      if (k > 0) {
+        C.tetragramme(c, 960, 255, 120, sortie(ent(t, I.nom + 0.3, I.nom + 1.6)), { alpha: k });
+        texte(c, '« Je suis »', 960, 330, { police: 'literata', italique: true, taille: 40, alpha: k * vient(t, I.jesuis) });
+        const kj = k * vient(t, I.jesus, 0.8);
+        trace(c, [[960, 368], [960, 418]], kj, { epaisseur: 1.6, couleur: CR, alpha: 1, lueur: 6 });
+        texte(c, 'Jésus est Seigneur', 960, 480, { police: 'cormorant', poids: 600, taille: 60, couleur: CR, alpha: kj, lueur: 12 });
+      }
+      /* 3 · l'Être même, qui donne d'exister */
+      k = al(2);
+      if (k > 0) {
+        const [sx, sy] = src(t), pr = sortie(ent(t, I.exister, I.exister + 1.2));
+        C.chene(c, 760, 520, 190, k); C.homme(c, 1000, 520, 140, k); C.etoile(c, 1200, 340, 10, t, { alpha: k });
+        [[760, 410], [1000, 450], [1200, 340]].forEach(([x, y]) => rayon(c, sx, sy + 8, x, y, pr * k, { alpha: 0.85 * k, creme: true, impulsions: 1, t }));
+        etiquette(c, 'L’ÊTRE MÊME', 960, 170, { taille: 17, alpha: k * vient(t, I.etre + 0.6) });
+      }
+      /* 4 · ses perfections, chacune à son mot */
+      k = al(3);
+      if (k > 0 && window.ATTRIBUTS) {
+        const mots = [], allume = [];
+        for (let i = 0; i < 12; i++) { mots.push(vient(t, I.perf + 0.2 + i * 0.06, 0.8)); allume.push(0); }
+        PERF.forEach(([t0, i]) => { allume[i] = vient(t, t0, 0.4); });
+        ATTRIBUTS(c, 960, 330, 0.6, { mots, allume, alpha: k, t });
+      }
+      /* 5 · le sommet : Dieu est amour ; 6 · au-delà de tout, au plus intime de tout */
+      const ks = vient(t, I.amour - 0.2, 0.8);
+      if (ks > 0) {
+        texte(c, 'Dieu est amour', 960, 352, { police: 'cormorant', poids: 600, taille: 84, couleur: CR, prog: sortie(ent(t, I.amour - 0.2, I.amour + 1.0)), lueur: 16 });
+      }
+    } });
+
+    /* « Dire un seul Dieu » ; puis l'appel d'Israël : le Shema referme le film */
+    const cit = { texte: 'Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force.', ref: 'Deutéronome 6:5', debut: 'Tu aimeras le Seigneur', apres: a, y: 610, taille: 44, largeur: 1500 };
+    F.scene({ id: 'm4-shema', t0: I.appel + 0.2, t1: 1156.0, fondu: 0.8, fonduFin: 1.0, dessine(c, s) {
+      const t = s.t;
+      C.shema(c, 960, 360, 120, sortie(ent(t, I.appel + 0.3, I.appel + 1.9)), { sens: ent(t, I.appel + 1.6, I.appel + 3.0) });
+      citer(c, t, cit, I.cit - 0.3, 1156.0);
+    } });
+    /* la source, pendant « celui qui est, et qui nous aime le premier » */
+    F.scene({ id: 'm4-premier', t0: I.dire, t1: I.appel + 0.4, fondu: 0.6, dessine(c, s) {
+      const t = s.t, k = fenetre(t, I.premier, I.appel, 0.6, 0.8);
+      if (k > 0) { const [sx, sy] = src(t); nappe(c, sx, sy, 960, 520, 260, 0.05 * k, CREME_RGB); }
+    } });
+  })();
+
   window.MAIN4 = { personne, forme, membre, douce, tete };
 })();
