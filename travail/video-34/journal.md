@@ -53,3 +53,13 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Corrigé par l'IA principale dans le commun : sous-titres (ponctuation fermante, coupures), carte refaite (îles, lacs, delta du Nil ; défaut de simplification des anneaux fermés dans outils/carte-proj.mjs), carte gardée au-dessus de la bande des sous-titres, halos sous les noms, Croix et homme pleins, chêne (houppier large et bas, tronc épais), chemin et crédits agrandis.
 - Décision de l'utilisateur : chaque main corrige les défauts de sa partie ; l'IA principale corrige le commun et les passages, puis regarde chaque correction. Proposition de modification des skills dans ce sens (carte envoyée).
 - Décisions de fond et de forme pour les corrections : film/notes/harmonisation.md, dernière section.
+
+## Film terminé
+
+- Les quatre mains ont corrigé leurs parties d'après les rapports (comptes rendus dans leurs carnets). Points laissés, avec accord de l'IA principale : la foudre de Hadad à un seul bout (lisible à sa taille, conforme aux stèles), le « un seul » de 1 Corinthiens 8:6 qui garde la Literata avant de devenir le mot du Credo, une seconde de noir entre deux questions (474 s).
+- Regard de l'IA principale sur les scènes corrigées et sur les huit passages : rien à reprendre.
+- Sous-titres : un guillemet qui ouvre part avec la phrase qu'il ouvre.
+- Vérification du lecteur (outils/verifie-lecteur.py) : 17 contrôles réussis (lecture, image = instant de l'audio à trois endroits, parties suivante et précédente, sous-titres masqués et affichés, sous-titres qui disent le mot de la voix, clic sur la ligne de progression, fin jouée après la voix, 61 images par seconde, aucune erreur de script) ; captures sur téléphone tenu droit.
+- Limite connue : sur téléphone tenu droit, les citations et petites étiquettes restent petites (l'image est réduite au cinquième) ; le plein écran en largeur les rend lisibles.
+- Fichier final : « Le Dieu unique.html », 38 Mo, audio intégré tel que fourni. À déposer au coffre (envoi/videos, espèce video) après accord.
+- À faire plus tard : reporter MOISE, ATTRIBUTS et la carte d'Israël dans le dessin commun du futur moteur.
