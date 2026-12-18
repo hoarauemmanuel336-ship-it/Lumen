@@ -26,3 +26,11 @@ Chaque décision, avec sa raison, pour qu'une autre session reprenne le fil.
 - Décisions de fond : hébreu sans points-voyelles partout ; pas d'ehyeh ni d'ipsum esse subsistens (la voix ne les dit pas) ; « Jésus est Seigneur » = 1 Corinthiens 12:3 ; dans les degrés de présence, le Christ se tient hors de l'escalier, puisque la voix dit qu'en lui Dieu fait « bien plus qu'être présent ».
 - Figures partagées : Moïse (main 2, window.MOISE) et la figure des attributs (main 3, window.ATTRIBUTS), à reporter dans commun.js après la composition.
 - Les quatre mains composent.
+
+## Composition, premier passage
+
+- Les quatre parties sont composées et enregistrées (film/parties/), chaque main avec son carnet (film/notes/main-N.md).
+- Regard de l'IA principale sur chaque partie (planches d'images) ; remarques dans film/notes/harmonisation.md.
+- Corrections du commun au fil des retours : polices chargées avant la première image ; petits textes à 24 px au moins ; lignes des citations qui ne coupent plus à l'espace insécable ; fondus respectés par le Shema, le Nom, le feu du buisson, le chemin et les citations (défaut relevé par la main 4).
+- Tour de circulation lancé : chaque main reprend sa partie avec les changements des autres.
+- À reporter dans commun.js à la fin : MOISE (main 2), ATTRIBUTS (main 3), la carte d'Israël et des régions (main 1).
