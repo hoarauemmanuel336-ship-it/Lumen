@@ -84,9 +84,9 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-choix-n{font-family:var(--fs);font-size:19px;font-weight:700;line-height:1.35;letter-spacing:.03em;transition:text-shadow .25s}
 .et-choix-d{font-family:var(--fs);font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.55)}
 @media (hover:hover) and (pointer:fine){
-  .et-choix-l a:hover{background:rgba(230,208,160,.06);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
+  .et-choix-l a:hover{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
 }
-.et-choix-l a:active{background:rgba(230,208,160,.06);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25)}
+.et-choix-l a:active{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25)}
 .et-choix-l a:focus-visible{outline:1px solid var(--a);outline-offset:2px}
 @media (max-width:640px){
   .et-choix-in{padding:28px 16px 110px}
@@ -117,14 +117,14 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-sec-c{flex:none;font:700 11px/1 var(--fm);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45)}
 .et-sec-v{flex:none;font:400 22px/1 var(--fm);color:rgba(255,255,255,.6);transition:transform .35s cubic-bezier(.2,.7,.3,1),color .25s}
 .et-sec.on .et-sec-v{transform:rotate(90deg);color:var(--a)}
-.et-sec.on .et-sec-h{background:rgba(230,208,160,.06);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25)}
+.et-sec.on .et-sec-h{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25)}
 .et-sec-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s cubic-bezier(.4,0,1,1)}
 .et-sec.on .et-sec-b{grid-template-rows:1fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.3,1)}
 .et-sec-bi{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .3s}
 .et-sec.on .et-sec-bi{visibility:visible;transition:visibility 0s}
 .et-sec-bi .et-choix-l{margin:12px 0 4px 22px}
 @media (hover:hover) and (pointer:fine){
-  .et-sec-h:hover{background:rgba(230,208,160,.06);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
+  .et-sec-h:hover{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
   .et-glb:hover{color:#fff;text-shadow:0 0 12px rgba(255,255,255,.4)}
 }
 .et-sec-h:focus-visible,.et-glb:focus-visible{outline:1px solid var(--a);outline-offset:2px}

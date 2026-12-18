@@ -357,14 +357,20 @@
     var w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT), n;
     while ((n = w.nextNode())) n.nodeValue = n.nodeValue.replace(/[  ]+([:;!?»])/g, NB + '$1').replace(/«[  ]+/g, '«' + NB).replace(/'/g, '’');
   }
-  /* Le texte de l'AELF remis en forme de la Bible du site : un paragraphe
-     qui va à la ligne est en vers, chaque ligne qui commence par un numéro
-     ouvre un nouveau verset ; les autres paragraphes sont de la prose. */
-  function enBible(html) {
+  /* Le texte de l'AELF remis en forme de la Bible du site. Les lectures et
+     l'évangile sont de la prose : l'AELF les coupe en lignes courtes, faites
+     pour être proclamées, qui se lisent mal à l'écran (Emmanuel : « mise en
+     page désagréable à lire ») ; chaque paragraphe de l'AELF devient donc un
+     paragraphe suivi, justifié, et la conclusion (« Parole du Seigneur »,
+     « Acclamons la Parole de Dieu ») un paragraphe à part. Le psaume, le
+     cantique, le refrain et l'acclamation (vers = vrai) gardent leurs vers :
+     un paragraphe qui va à la ligne est en vers, chaque ligne qui commence
+     par un numéro ouvre un nouveau verset. */
+  function enBible(html, vers) {
     var t = document.createElement('template');
     t.innerHTML = html;
     var sortie = document.createElement('div');
-    sortie.className = 'lb-texte';
+    sortie.className = 'lb-texte' + (vers ? '' : ' lb-prose');
     [].slice.call(t.content.childNodes).forEach(function (p) {
       if (p.nodeType !== 1) return;
       var lignes = [[]];
@@ -375,6 +381,20 @@
       /* des vers : plusieurs lignes, toutes courtes ; sinon de la prose,
          une ligne de l'AELF par paragraphe */
       var longueurs = lignes.map(function (l) { return l.map(function (n) { return n.textContent; }).join('').trim().length; });
+      if (!vers) {
+        var par = null;
+        lignes.forEach(function (l, i) {
+          if (!longueurs[i]) return;
+          var fin = /^[–—-]\s*(Parole du Seigneur|Acclamons la Parole)/.test(l.map(function (n) { return n.textContent; }).join('').trim());
+          if (!par || fin) {
+            par = document.createElement('div');
+            par.className = 'lb-par' + (fin ? ' lb-fin' : '');
+            sortie.appendChild(par);
+          } else par.appendChild(document.createTextNode(' '));
+          l.forEach(function (n) { par.appendChild(n); });
+        });
+        return;
+      }
       if (lignes.length < 2 || Math.max.apply(null, longueurs) > 110) {
         lignes.forEach(function (l, i) {
           if (!longueurs[i]) return;
@@ -443,16 +463,18 @@
     f.querySelector('.lect-titre').textContent = m ? m[1] : ref;
     f.querySelector('.lect-vv').textContent = m ? 'versets ' + m[2] : '';
     c.innerHTML = (l.intro ? '<p class="lect-intro">' + esc(l.intro) + '</p>' : '')
-      + (l.titre ? '<p class="lect-sous">« ' + esc(l.titre) + ' »</p>' : '');
+      /* l'AELF met parfois déjà ses guillemets autour du titre : on les
+         retire avant de poser les nôtres, pour ne pas les doubler */
+      + (l.titre ? '<p class="lect-sous">« ' + esc(String(l.titre).replace(/^\s*[«"“]\s*|\s*[»"”]\s*$/g, '')) + ' »</p>' : '');
     [['Refrain', l.refrain, ''], ['Acclamation', l.verset, l.refVerset]].forEach(function (x) {
       if (!x[1]) return;
       var d = document.createElement('div');
       d.className = 'lect-refrain';
       d.innerHTML = '<p class="lect-mot">' + x[0] + (x[2] ? ' · ' + esc(x[2]) : '') + '</p>';
-      d.appendChild(enBible(x[1]));
+      d.appendChild(enBible(x[1], true));
       c.appendChild(d);
     });
-    c.appendChild(enBible(l.texte));
+    c.appendChild(enBible(l.texte, /^(psaume|cantique)/.test(l.type)));
     f.querySelector('.lect-source').textContent = 'Traduction liturgique officielle (AELF).';
     typoTexte(f);
     f.classList.add('on');

@@ -286,13 +286,20 @@
     const rgb=t=>t.replace(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/g,(x,r,g,b)=>{const cle='rgb('+(+r)+','+(+g)+','+(+b)+')';
       if(!vive(+r,+g,+b)||garde.has(cle))return x;const c=vers(cle);return x.replace(/\(\s*\d+\s*,\s*\d+\s*,\s*\d+/,'('+c.join(','));});
     doc=doc.replace(/var PAL=\[[^\]]*\]/,"var PAL=['#d3ae6a']");
-    doc=doc.replace('</head>','<style>.sct{color:#fff!important}</style></head>');
+    /* ce qui s'ouvre (une carte, un élément, une section) ne porte plus de
+       trait vertical à gauche : comme les notes de la Bible et la page d'une
+       note, il se pose sur une bande du gris à peine marqué des lignes de
+       titre des cadres de Mémoriser, le même partout sur le site (Emmanuel :
+       « cette vignette est aussi dans les diagrammes », « le gris doit être
+       le même partout ») */
+    doc=doc.replace('</head>','<style>.sct{color:#fff!important}html:root{--bar:0 0 0 transparent}html .crd.xo>.crd-b{background:linear-gradient(rgba(255,255,255,.045),rgba(255,255,255,.045)),#000}</style></head>');
     const a=doc.indexOf('<template id="contenu">'),b=a<0?-1:doc.indexOf('</template>',a);
     if(a<0||b<0)return doc;
     return doc.slice(0,a)+rgb(hex(doc.slice(a,b)))+doc.slice(b);
   }
   /* La question de départ d'une leçon (« Pour commencer ») se pose, avec
-     son étiquette et son texte, sur une bande au fond à peine teinté, sans
+     son étiquette et son texte, sur une bande du gris à peine marqué des
+     lignes de titre des cadres (le même partout sur le site), sans
      trait à gauche, comme une note de la Bible ; la question prend la
      police des titres du cours (piste A, choix d'Emmanuel). Voir CREME_COURS.
      La leçon où l'on est, dans le sommaire, se reconnaît à son fond éclairé,
@@ -331,7 +338,7 @@
     +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(H,{childList:true,subtree:true});}'
     +'})();</scr'+'ipt>';
   const BARRE_RANGEE=()=>{try{return localStorage.getItem('lv_barre_cours')==='1';}catch(_){return false;}};
-  const CREME_COURS='<style>*,*::before,*::after{--a:#d3ae6a!important;--r:211 174 106!important;--c:#d3ae6a!important;--arc:linear-gradient(90deg,#d3ae6a,#d3ae6a)!important;--arcx:linear-gradient(90deg,transparent,#d3ae6a,transparent)!important}.ph-t,.terme{color:#d3ae6a!important}.cmc{box-shadow:none!important;background:#141312!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#d3ae6a!important;box-shadow:inset 0 0 0 1px #d3ae6a!important}</style>';
+  const CREME_COURS='<style>*,*::before,*::after{--a:#d3ae6a!important;--r:211 174 106!important;--c:#d3ae6a!important;--arc:linear-gradient(90deg,#d3ae6a,#d3ae6a)!important;--arcx:linear-gradient(90deg,transparent,#d3ae6a,transparent)!important}.ph-t,.terme{color:#d3ae6a!important}.cmc{box-shadow:none!important;background:rgba(255,255,255,.045)!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#d3ae6a!important;box-shadow:inset 0 0 0 1px #d3ae6a!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
      blocs, et on déplie celui qu'on veut (Emmanuel : « c'est mieux pour la

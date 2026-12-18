@@ -678,7 +678,8 @@ html body .surl-item{padding-right:56px}
    Les onglets Notes et Surlignages comme ceux de Mémoriser ; l'intitulé
    en petites capitales crème avec les deux actions à sa droite ; la
    recherche et le classement dessous ; une section encadrée par catégorie
-   (ou par livre) ; une rangée par note : la référence, la date, le ⋯, et
+   (ou par livre) ; une rangée par note : la référence, la date, la croix
+   rouge qui la supprime, et
    le début du texte sur une ligne. Les surlignages prennent les mêmes
    sections, une par couleur. */
 html body .nzm-modes{display:flex;gap:28px;margin:0 0 40px;border-bottom:1px solid var(--h-l1)}
@@ -744,7 +745,7 @@ html body .nzm-row:hover{background:var(--h-s2)}
 html body .nzm-sec .notes-sgroupe .nzm-row{padding-left:32px}
 html body .nzm-ref{font-family:var(--h-titre);font-size:20px;font-weight:500;line-height:1.2;color:#fff;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 html body .nzm-date{font-family:var(--h-ui);font-size:12.5px;color:var(--h-t3);white-space:nowrap}
-html body .nzm-row .nt-menu{position:static;grid-column:3;grid-row:1}
+html body .nzm-row .nzm-x{grid-column:3;grid-row:1;width:32px;height:32px;margin:-6px 0}
 /* sur téléphone, la zone de toucher d'un ⋯ déborde le signe (48 × 48
    points), sans rien déplacer */
 @media(max-width:600px){
@@ -777,15 +778,21 @@ html body .nzm-modes{margin-top:56px}
 
 /* ── LA PAGE D'UNE NOTE ──
    En haut, « ← Les notes » à gauche, « Enregistrée » et les ⋯ à droite ;
-   la référence du passage en grand, son texte cité en italique, un filet
-   crème à sa gauche ; puis le titre et le texte, sans cadre. Ni bouton ni
+   la référence du passage en grand et son texte cité en italique, posés
+   ensemble sur une bande du gris à peine marqué des lignes de titre des
+   cadres (Emmanuel : « le gris doit être le même partout »), comme dans
+   les notes de la Bible,
+   sans trait à gauche ni filet dessous ; puis le titre et le texte, sans
+   cadre. Ni bouton ni
    catégorie : la note s'enregistre seule, la catégorie est dans la bulle
    des ⋯ (Emmanuel). La page elle-même (plein écran) est plus bas (« La note en
    pleine page »). */
 html body .nb2-barre{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;margin:0 0 22px}
-html body .nb2-retour{display:inline-flex;align-items:center;min-height:44px;font-family:var(--h-ui);font-size:15px;color:var(--h-t2);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s}
-html body .nb2-retour:focus-visible{outline:none;color:#fff}
-@media(hover:hover){html body .nb2-retour:hover{color:#fff}}
+/* « ← Les notes » (ou « ← Le chapitre ») en crème, comme « ← Accueil »
+   des pages fixes (Emmanuel : les flèches de retour avec leur nom en doré) */
+html body .nb2-retour{display:inline-flex;align-items:center;min-height:44px;font-family:var(--h-ui);font-size:15px;color:var(--h-or);opacity:.85;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:opacity .25s}
+html body .nb2-retour:focus-visible{outline:none;opacity:1}
+@media(hover:hover){html body .nb2-retour:hover{opacity:1}}
 html body .nb2-dr{display:flex;align-items:center;gap:14px}
 html body .nb2-etat{font-family:var(--h-ui);font-size:13px;color:var(--h-t3)}
 html body .nb2-barre .nb2-menu{position:relative}
@@ -793,11 +800,16 @@ html body .nb2 .nb-refs{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px
 html body .nb2-ref{font-family:var(--h-titre);font-size:30px;font-weight:500;line-height:1.15;color:#fff}
 html body .nb2 .nb-refs:empty{display:none}
 html body .nb2-sep{font-family:var(--h-titre);font-size:24px;color:var(--h-t4)}
+html body .nb2-bande{padding:20px 22px 22px;background:rgba(255,255,255,.045)}
+/* une note sans verset n'a pas de bande */
+html body .nb2-bande:not(:has(.nb2-ref)){display:none}
 html body .nb2-verset{
-  margin:14px 0 0;padding:2px 0 2px 16px;border-left:1px solid var(--h-or);
-  font-family:var(--h-texte);font-style:italic;font-size:17px;line-height:1.55;color:var(--h-t2);
+  margin:12px 0 0;
+  font-family:var(--h-texte);font-style:italic;font-size:17px;line-height:1.55;color:rgba(255,255,255,.86);
   max-height:7.8em;overflow:auto;
 }
+html body .nb2 .nb2-bande+.nb2-ti{margin-top:24px;padding-top:0;border-top:0}
+@media(max-width:720px){html body .nb2-bande{margin:0 -18px;padding:18px}}
 html body .nb2 .nb-zone,html body .nb2 .nb-zone:focus{
   display:block;width:100%;min-height:200px;margin:22px 0 0;padding:18px 0 0;resize:none;
   border:0;border-top:1px solid var(--h-l1);background:none;box-shadow:none;outline:none;
@@ -872,7 +884,7 @@ html body .nb2 .nb2-ti,html body .nb2 .nb2-ti:focus{
 html body .nb2 .nb2-ti::placeholder{color:var(--h-t4);font-style:italic}
 html body .nb2 .nb2-ti+.nb-zone,html body .nb2 .nb2-ti+.nb-zone:focus{margin-top:10px;padding-top:8px;border-top:0}
 @media(max-width:720px){html body .nb2 .nb2-ti{font-size:22px}}
-html body .nb2 .nb2-barre+.nb-refs:empty+.nb2-verset+.nb2-ti{margin-top:0;padding-top:0;border-top:0}
+html body .nb2 .nb2-bande:not(:has(.nb2-ref))+.nb2-ti{margin-top:0;padding-top:0;border-top:0}
 
 /* ── LA RANGÉE DES RÉFÉRENCES CHOISIES ──
    Sur ordinateur comme sur téléphone, les références tiennent sur une seule
@@ -1236,9 +1248,10 @@ html body .nd-x{
   font-family:var(--h-ui);font-size:26px;line-height:1;color:var(--h-t2);cursor:pointer;transition:color .25s;
 }
 html body .nd-x:is(:hover,:focus-visible){color:#fff;outline:none}
-/* la référence et le verset annoté sont posés ensemble sur une bande de fond
-   à peine teintée, sans trait ni cadre ; le commentaire suit sur le noir */
-html body .nd-bande{padding:20px 22px 22px;background:var(--h-s2)}
+/* la référence et le verset annoté sont posés ensemble sur une bande du
+   gris à peine marqué des lignes de titre des cadres (le même partout),
+   sans trait ni cadre ; le commentaire suit sur le noir */
+html body .nd-bande{padding:20px 22px 22px;background:rgba(255,255,255,.045)}
 html body .nd-ref{font-family:var(--h-titre);font-size:30px;font-weight:500;line-height:1.15;color:#fff}
 html body .nd-verset{
   margin:12px 0 0;

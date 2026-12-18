@@ -16,7 +16,8 @@
   Une page fixe, servie telle quelle, ouverte depuis le bloc « Prière des
   heures » de l'accueil. Elle donne le texte de chaque office du jour, un
   onglet par office, et s'ouvre sur l'office de l'heure qu'il est (les
-  mêmes heures que l'accueil). Le texte vient de l'AELF, traduction
+  mêmes heures que l'accueil). Sous le nom de chaque office, une ligne
+  dit d'où vient ce nom. Le texte vient de l'AELF, traduction
   officielle, par le passage /api/heures (netlify/edge-functions/heures.js),
   qui le remet en ordre et le nettoie ; le pied de la page cite la source.
   Les offices déjà lus du jour restent sur l'appareil, pour se rouvrir
@@ -63,6 +64,16 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
 .texte p:last-child{margin-bottom:0}
 .texte blockquote{margin:0 0 10px;padding-left:16px;border-left:1px solid var(--filet)}
 .texte .vn{font-family:'EB Garamond',Georgia,serif;font-size:.72em;color:var(--or);margin-right:3px}
+/* dans les lectures en prose, le numéro de verset est petit, en exposant,
+   comme dans la Bible du site */
+.texte sup.vn{line-height:0;margin-right:4px;letter-spacing:0}
+/* d'où vient le nom de l'office, sous son titre : le mot latin en
+   italique, puis un verset, en italique entre guillemets, sa référence en
+   gras */
+.origine{margin:16px 0 0;font-size:calc(16px*var(--lvz,1));line-height:1.6;color:var(--t2)}
+.origine i,.origine em{font-style:italic}
+.origine em{color:var(--t1)}
+.origine b{font-weight:600;color:var(--t1);white-space:nowrap}
 /* l'antienne : en retrait, en italique, avant son psaume */
 .partie.antienne .texte p{font-style:italic;color:var(--t2)}
 .partie.antienne{padding-left:16px;border-left:1px solid var(--filet)}
@@ -153,10 +164,60 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
     }
   }
 
+  /* D'où vient le nom de chaque office (Emmanuel : « mettre d'où viennent
+     les noms des offices ») : le mot latin, ce qu'il veut dire, et un
+     verset de la Bible du site (la Chérubin) qui rattache l'heure à
+     l'Écriture. Le texte est écrit ici, en HTML simple. */
+  var ORIGINES = {
+    lectures: 'Son ancien nom, les matines, vient du latin <i>matutinus</i>, « du matin » : on le priait la nuit, avant l’aube. Depuis la réforme qui a suivi le concile Vatican II, il porte le nom de ce qu’il contient, de longues lectures de la Bible, des Pères de l’Église et d’autres auteurs spirituels, et il peut se dire à toute heure.',
+    laudes: 'Du latin <i>laudes</i>, « louanges » : au lever du jour, l’Église loue Dieu pour la création et pour la Résurrection du Christ, ressuscité au matin. Le nom vient des psaumes de louange qui terminaient autrefois cet office : <em>« Que tout ce qui respire loue le Seigneur ! Alléluia ! »</em> <b>Psaume 150:6</b>',
+    tierce: 'Du latin <i>tertia</i>, « troisième » : la troisième heure du jour, vers 9 h, car on comptait les heures depuis le lever du soleil. C’est l’heure où l’Esprit Saint descendit sur les apôtres, à la Pentecôte : <em>« Non, ces gens ne sont pas ivres, comme vous le croyez : il n’est que la troisième heure du jour. »</em> <b>Actes 2:15</b>',
+    sexte: 'Du latin <i>sexta</i>, « sixième » : la sixième heure du jour, vers midi. Pierre priait déjà à cette heure-là : <em>« Le lendemain, comme ils étaient en route et approchaient de la ville, Pierre monta sur la terrasse, vers la sixième heure, pour prier. »</em> <b>Actes 10:9</b>',
+    none: 'Du latin <i>nona</i>, « neuvième » : la neuvième heure du jour, vers 15 h, l’heure où Jésus mourut sur la croix. Les apôtres la priaient au Temple : <em>« Pierre et Jean montaient au Temple pour la prière de la neuvième heure. »</em> <b>Actes 3:1</b>',
+    vepres: 'Du latin <i>vesperae</i>, de <i>vesper</i>, « le soir » : à l’heure où l’on allume les lampes, l’Église offre à Dieu la journée qui s’achève. <em>« Que ma prière monte devant toi comme l’encens, mes mains levées, comme l’offrande du soir ! »</em> <b>Psaume 141:2</b>',
+    complies: 'Du latin <i>completorium</i>, de <i>complere</i>, « achever » : la prière qui achève la journée, avant le sommeil, quand on remet sa nuit entre les mains de Dieu. <em>« En paix, je me couche et aussitôt je m’endors : toi seul, Seigneur, tu me fais reposer en sécurité. »</em> <b>Psaume 4:9</b>'
+  };
+
+  /* Les lectures (lecture biblique, lecture patristique, parole de Dieu)
+     sont de la prose : l'AELF met chaque verset sur sa ligne, son numéro
+     en chiffres pleins (« 01 »), et la justification étirait ces lignes
+     courtes (Emmanuel : « mise en page désagréable à lire »). Les versets
+     se suivent donc dans un même paragraphe, leur numéro petit et crème,
+     comme dans la Bible du site. Les psaumes, hymnes et cantiques gardent
+     leurs vers. */
+  var EN_PROSE = /^(Lecture|Lecture patristique|Parole de Dieu)$/;
+  function enProse(div) {
+    [].slice.call(div.querySelectorAll('span.vn')).forEach(function (x) {
+      var sup = document.createElement('sup');
+      sup.className = 'vn';
+      sup.textContent = String(+x.textContent.trim() || x.textContent.trim());
+      x.parentNode.replaceChild(sup, x);
+    });
+    /* un numéro écrit en clair n'est pris pour un numéro de verset qu'en
+       tête de ligne, et seulement si plusieurs lignes en ont un : « pendant
+       40 jours », au milieu d'une phrase, reste du texte */
+    var NUM = /^(\s*)0*(\d{1,3})\s+(?=\S)/;
+    [].slice.call(div.querySelectorAll('p')).forEach(function (p) {
+      var tetes = [], suivant = true;
+      [].slice.call(p.childNodes).forEach(function (n) {
+        if (n.nodeName === 'BR') { suivant = true; return; }
+        if (suivant && n.nodeType === 3 && !n.nodeValue.trim()) return;
+        if (suivant && n.nodeType === 3 && NUM.test(n.nodeValue)) tetes.push(n);
+        suivant = false;
+      });
+      if (tetes.length >= 2 || (tetes.length === 1 && /^\s*0\d/.test(tetes[0].nodeValue))) tetes.forEach(function (t) {
+        var m = NUM.exec(t.nodeValue);
+        var sup = document.createElement('sup'); sup.className = 'vn'; sup.textContent = m[2];
+        t.nodeValue = t.nodeValue.slice(m[0].length);
+        t.parentNode.insertBefore(sup, t);
+      });
+      [].slice.call(p.querySelectorAll('br')).forEach(function (b) { b.parentNode.replaceChild(document.createTextNode(' '), b); });
+    });
+  }
   function montre(d, o) {
-    var h = '<h2>' + esc(NOMS[o]) + '</h2>';
+    var h = '<h2>' + esc(NOMS[o]) + '</h2>' + '<p class="origine">' + ORIGINES[o] + '</p>';
     d.parties.forEach(function (p) {
-      h += '<div class="partie' + (p.sorte === 'antienne' ? ' antienne' : '') + '">'
+      h += '<div class="partie' + (p.sorte === 'antienne' ? ' antienne' : '') + (EN_PROSE.test(p.nom) ? ' prose' : '') + '">'
         + '<p class="nom">' + esc(p.nom) + (p.ref ? '<span class="ref">' + esc(p.ref) + '</span>' : '') + '</p>'
         + (p.sous ? '<p class="sous">' + esc(p.sous) + '</p>' : '')
         /* le texte a été nettoyé par le passage du site : seule la mise en
@@ -164,6 +225,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
         + '<div class="texte">' + p.texte + '</div></div>';
     });
     Z.innerHTML = h;
+    [].slice.call(Z.querySelectorAll('.partie.prose .texte')).forEach(enProse);
     typo(Z);
     if (d.info && d.info.fete) {
       document.getElementById('jour').innerHTML = esc(cap(fmtLong.format(dateDe(o)))) + ' · <b>' + esc(d.info.fete) + '</b>';
@@ -195,7 +257,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
       montre(x, o);
     }).catch(function () {
       if (n !== demande) return;
-      Z.innerHTML = '<h2>' + esc(NOMS[o]) + '</h2><p class="doux">Cet office n’a pas pu être chargé. Vous le trouverez aussi sur <a href="https://www.aelf.org" style="color:#e6d0a0">aelf.org</a>.</p>';
+      Z.innerHTML = '<h2>' + esc(NOMS[o]) + '</h2><p class="origine">' + ORIGINES[o] + '</p><p class="doux">Cet office n’a pas pu être chargé. Vous le trouverez aussi sur <a href="https://www.aelf.org" style="color:#e6d0a0">aelf.org</a>.</p>';
     });
   }
 
