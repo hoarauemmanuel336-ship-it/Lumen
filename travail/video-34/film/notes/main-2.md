@@ -1,7 +1,18 @@
 # Main 2 · « Un Nom donné » (234,32 → 456,06 s) · carnet
 
 ## Où j'en suis
-Étape 1 : note d'intention rendue. Rien de composé. Fichier de scènes à venir : parties/20-un-nom-donne.js.
+Étape 2 : composition. Premier jet de parties/20-un-nom-donne.js écrit (toutes les scènes A → fin) ; à regarder image par image et à corriger.
+
+## Figures partagées (pour les mains 3 et 4, et pour commun.js)
+
+**Moïse** — `window.MOISE`, défini en tête de parties/20-un-nom-donne.js :
+- `MOISE.berger(c, x, y, h, prog = 1, o)` : berger de profil (voile tenu par un cordon, barbe, manteau sur tunique à mi-mollet, ceinture nouée, sandales, long bâton tenu au poing). Pieds en (x, y), hauteur h (canon de 8 têtes). `o.sens` 1 = regarde à droite, −1 = à gauche ; `o.marche` (phase, en pas) et `o.pas` (0 → 1) pour marcher ; `o.tete` inclinaison de la tête en radians (+ = vers le bas) ; `o.alpha`, `o.couleur`, `o.lueur`, `o.epaisseur`, `o.baton` (false pour l'ôter). Tourné vers l'Égypte : `sens: -1`.
+- `MOISE.fente(c, x, y, h, prog = 1, o)` : le rocher de granit fendu (plein, il cache ce qui est derrière), et Moïse tout petit dans la fente, tête inclinée (hauteur 0,1 h). (x, y) = pied de la fente, h = hauteur du rocher. `o.tete` (0,42 par défaut), `o.sens`, `o.alpha`.
+
+**La case FORMULE** (« Je suis celui qui suis ») : Literata italique, 44 px, blanc (crème le temps que la voix la dit), guillemets « » ; étiquette « 1 · UNE FORMULE » en JetBrains Mono 16 px, crème, espacement 4, 48 px sous la ligne de base. Place dans ma scène : x 420, y 380 (puis bandeau en haut à 72 %).
+
+**Le Nom en I (fin de partie)** : C.tetragramme(c, 960, 270, 170) ; dessous « le Nom au-dessus de tout nom » (mono 16 crème, y 362) ; un trait crème vertical de y 392 à 480 ; « Jésus est Seigneur » en Cormorant Garamond 600, 84 px, crème, lueur 12, centré en (960, 560) ; « Dieu avec le Père » en Inter 36 blanc, (960, 630).
+Ailleurs le Nom est en (960, 440) taille 210 (il s'écrit, « En hébreu »), puis (960, 250) taille 160 (les deux lectures, Adonaï → le Seigneur).
 
 ## Note d'intention
 
