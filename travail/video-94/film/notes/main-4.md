@@ -31,5 +31,8 @@
 3. Les sources s'écrivent-elles « Psaume 150:6 » (la Bible dit « Psaumes »), « Sainte Thérèse d'Avila », « Un paysan d'Ars », « Guigues le Chartreux » ?
 4. La main 5 reprend le calice et « la personne en oraison » : je fixe pour tous la pose de l'oraison et les cinq cases autour du calice ?
 
-## Où j'en suis
-Tout lu, dessin commun regardé, scène d'essai retirée (le fichier de scènes n'a qu'un en-tête). J'attends le plan harmonisé pour composer.
+## Où j'en suis (composition)
+- Plan harmonisé lu (notes/harmonisation.md) : idoles d'aujourd'hui (pièces, trône vide, miroir) ; le Christ debout, la source à ses pieds ; sources des citations « Psaumes 150:6 », « Sainte Thérèse d'Avila », « Le paysan d'Ars », « Guigues II le Chartreux » ; la messe renaît sur C.calice(960, 640, 260) ; je publie window.PRIERE.oraison.
+- Composé, premier jet entier (742,75 → 1116,3) : les cinq formes (scène + cases, la messe autour du calice) ; les sources (coupe du sol, eau vive, quatre puits) ; les trois manières (cases, Ars, la boucle finale et « Notre Père ») ; la lectio divina (échelle) ; les temps (trois cercles) ; les lieux (paysage parcouru par la caméra).
+- Légèreté : le paysage était lourd (jusqu'à 170 ms) ; ombres floues ôtées des tracés du paysage, rayons de la lumière dessinés sans ombre : moins de 18 ms partout.
+- Reste : passe de regard image par image, téléphone tenu droit, compte rendu.
