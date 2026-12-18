@@ -7,6 +7,12 @@
 - Dernière image : le Shema et Deutéronome 6:5 sous la source, effacés à 1156,0 ; le titre de fin suit sur le noir.
 - Si une reprise est demandée : relire ce carnet, puis refaire assemble.py et capture.py dans essai-4.
 
+## Tour de circulation (fait)
+- Compensations `alpha: s.a` retirées (le commun suit maintenant le fondu) ; dernière scène regardée : le Shema s'efface avec sa citation avant 1156.
+- Guillemets « » avec espaces insécables sur toutes mes citations (Exode 34:6 garde ses “ ” intérieurs) ; « Je suis », « amour », « tendresse », etc. aussi.
+- Petits textes à 24 px au moins ; ATTRIBUTS à l'échelle 0,67 (mots à 24 px).
+- E : voile noir aux bords doux sous Deutéronome 7:7-8. F : père et époux agrandis (450), père repris (pieds sous le poids, genoux pliés, tunique d'aplomb). M : le monde recule à 0,8 quand paraît le cadre, qui contient tout le chêne ; la source reste au-dehors. Mots latins posés en haut à droite, hors du chêne. Synthèse : chaque trait part de son étape vers un socle crème, et ne paraît qu'avec l'image qu'il annonce.
+
 ## Note d'intention
 
 ### 1. Ma part, scène par scène (instants de la voix ; scènes calées par FILM.quand/finDe)
