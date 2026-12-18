@@ -12,10 +12,10 @@
          (prog 0 → 1 : les deux bâtons s'écartent) ; centre (x, y), largeur l
          ouverte ; o.ecrit (0 → 1) fait paraître les colonnes d'écriture,
          o.alpha, o.lumiere (0 → 1, la Parole qui luit) ; renvoie le cadre
-         du parchemin { g, d, h, b }.
+         du parchemin { g, d, h, b } ; o.encre règle l'intensité de l'écriture.
      ECOLE.lutte.jacob, ECOLE.lutte.homme  les deux poses de la lutte du
          Yabboq (pour C.personne ; Jacob vers +x, l'homme avec sens = -1,
-         face à face, les pieds à 0,42 h l'un de l'autre).
+         face à face, à 0,5 h l'un de l'autre).
    ════════════════════════════════════════════════════════════════════ */
 'use strict';
 (function () {
@@ -28,10 +28,10 @@
   /* ── les poses propres à cette partie (variantes faites ici ; voir le compte rendu) ── */
   const POSES = {
     /* la lutte : chacun penché vers l'autre, les bras qui saisissent les épaules, une jambe en appui derrière */
-    lutteJacob: { t: 0.42, tete: 0.25, bp: [1.25, 2.05, 2.2], ba: [1.05, 1.85, 2.0], jp: [0.42, -0.5, 0.15], ja: [-0.38, 0.08, 0.35] },
-    lutteHomme: { t: 0.38, tete: 0.3, bp: [1.0, 1.75, 1.9], ba: [1.2, 2.0, 2.1], jp: [0.4, -0.45, 0.1], ja: [-0.4, 0.1, 0.35] },
+    lutteJacob: { t: 0.62, tete: 0.1, bp: [1.55, 2.2, 2.35], ba: [1.0, 1.45, 1.6], jp: [0.55, -0.75, 0.2], ja: [-0.42, 0.12, 0.45] },
+    lutteHomme: { t: 0.55, tete: 0.15, bp: [1.2, 1.6, 1.75], ba: [1.6, 2.25, 2.4], jp: [0.5, -0.7, 0.2], ja: [-0.45, 0.12, 0.45] },
     /* Jacob blessé : la jambe proche fléchit, il tient encore */
-    lutteBlesse: { t: 0.5, tete: 0.3, bp: [1.3, 2.1, 2.25], ba: [1.1, 1.9, 2.05], jp: [0.65, -1.0, 0.4], ja: [-0.35, 0.05, 0.35] },
+    lutteBlesse: { t: 0.7, tete: 0.15, bp: [1.6, 2.25, 2.4], ba: [1.05, 1.5, 1.65], jp: [0.85, -1.35, 0.5], ja: [-0.35, 0.1, 0.45] },
     /* la tête levée, on écoute : Abram devant sa tente, le bâton en main */
     ecoute: { t: -0.02, tete: -0.22, bp: [0.2, 1.15, 1.3], ba: [-0.05, -0.02, -0.02], jp: [0.03, 0, 0], ja: [-0.03, -0.02, 0] },
     /* on plaide : les deux mains ouvertes, tendues vers la lumière */
@@ -142,7 +142,7 @@
         for (let k = 0; k < nc; k++) for (let i = 0; i < nl; i++) {
           const vis = clamp(ecr * (nc * nl) - (k * nl + i)); if (vis <= 0) continue;
           const yy = y - h / 2 + h * (0.12 + 0.76 * i / (nl - 1)), x0 = gx + k * lc + lc * 0.14, w = lc * (0.72 - r() * (i === nl - 1 ? 0.4 : 0.12));
-          c.globalAlpha = a0 * 0.4 * vis; c.beginPath(); c.moveTo(x0 + lc * 0.72 - w, yy); c.lineTo(x0 + lc * 0.72, yy); c.stroke();
+          c.globalAlpha = a0 * 0.4 * vis * (o.encre == null ? 1 : o.encre); c.beginPath(); c.moveTo(x0 + lc * 0.72 - w, yy); c.lineTo(x0 + lc * 0.72, yy); c.stroke();
         }
         c.restore();
       }
@@ -167,18 +167,23 @@
   /* un mouton, de profil (vers +x), pattes au sol en (x, y), hauteur au garrot s */
   function mouton(c, x, y, s, sens = 1, t = 0, o = {}) {
     const E = ([u, v]) => [x + sens * u * s, y - v * s];
-    const a = o.alpha == null ? 1 : o.alpha, ep = Math.max(1.2, s / 40);
-    const broute = o.broute ? 0.5 + 0.5 * Math.sin(t * 0.7 + (o.ph || 0)) : 0;
-    /* les pattes */
-    for (const [px, d] of [[-0.42, 0.04], [-0.3, -0.04], [0.32, 0.03], [0.44, -0.03]]) ligne(c, [E([px, 0.62]), E([px + d, 0.02])], { ep: ep * 1.2, alpha: a * (d < 0 ? 0.7 : 1) });
-    /* la toison : un ovale bosselé */
-    const corps = []; for (let i = 0; i <= 26; i++) { const q = i / 26 * Math.PI * 2; const b = 1 + 0.06 * Math.sin(q * 9); corps.push(E([Math.cos(q) * 0.58 * b, 0.86 + Math.sin(q) * 0.3 * b])); }
+    const a = o.alpha == null ? 1 : o.alpha, ep = Math.max(1.2, s / 45);
+    const broute = o.broute ? lisse(0.5 + 0.7 * Math.sin(t * 0.6 + (o.ph || 0))) : 0;
+    /* les pattes, fines, sous la toison (celles de l'autre côté plus pâles) */
+    for (const [px, d, al] of [[-0.4, 0.03, 0.6], [0.36, -0.02, 0.6], [-0.3, -0.03, 1], [0.44, 0.03, 1]]) {
+      ligne(c, [E([px, 0.5]), E([px + d * 0.5, 0.22]), E([px + d, 0.02])], { ep: ep * 1.5, alpha: a * al });
+      ligne(c, [E([px + d - 0.02, 0.01]), E([px + d + 0.04, 0.01])], { ep: ep * 1.6, alpha: a * al });
+    }
+    /* la toison : un corps rond et laineux, bordé de petites boucles */
+    const corps = []; for (let i = 0; i <= 60; i++) { const q = i / 60 * Math.PI * 2; const b = 1 + 0.045 * Math.abs(Math.sin(q * 11)); corps.push(E([-0.02 + Math.cos(q) * 0.56 * b, 0.74 + Math.sin(q) * 0.3 * b])); }
     plein(c, corps, { ep, alpha: a });
-    /* la tête, plus bas quand il broute */
-    const hy = mix(0.98, 0.55, broute), hx = mix(0.68, 0.7, broute);
-    const tete = []; for (let i = 0; i <= 14; i++) { const q = i / 14 * Math.PI * 2; tete.push(E([hx + Math.cos(q) * 0.15 + (Math.cos(q) > 0 ? 0.06 * Math.cos(q) : 0), hy + Math.sin(q) * 0.1])); }
-    plein(c, tete, { ep, alpha: a });
-    ligne(c, [E([hx - 0.06, hy + 0.06]), E([hx - 0.2, hy + 0.1])], { ep, alpha: a * 0.8 });
+    ligne(c, bezier([[-0.56, 0.78], [-0.66, 0.72], [-0.66, 0.6], [-0.6, 0.52]], 6).map(E), { ep: ep * 1.4, alpha: a });
+    /* la tête allongée, l'oreille tombante ; plus bas quand il broute */
+    const ang = mix(-0.35, 0.95, broute), hx = 0.5, hy = 0.86;
+    const R = ([u, v]) => { const cu = Math.cos(ang), su = Math.sin(ang); return [hx + u * cu + v * su, hy - u * su + v * cu]; };
+    const tete = bezier([[0, 0.1], [0.12, 0.12], [0.25, 0.08], [0.3, 0.0], [0.32, -0.05], [0.27, -0.09], [0.2, -0.08], [0.1, -0.07], [0.02, -0.09], [0, -0.06]], 6).map(R);
+    plein(c, tete.map(E), { ep, alpha: a });
+    ligne(c, [R([0.06, 0.06]), R([-0.02, -0.08]), R([0.02, -0.12])].map(E), { ep, alpha: a * 0.8 });
   }
 
   /* la tente de poil de chèvre des bergers : un long toit bas tendu sur des
@@ -302,7 +307,7 @@
     const u = doux(entre(t, 308.9, 310.3)), fx = 960 - 1500 / 2 + 1500 / 14;
     c.save(); F.camera(c, mix(960, fx + 60, u), mix(440, 470, u), mix(1, 1.9, u));
     C.source(c, 960, 110, 26, t, { force: 0.85 * lisse(entre(t, 301.3, 302.6)), rayons: lisse(entre(t, 301.6, 303.5)) });
-    const cadre = rouleau(c, 960, 470, 1500, ouvre, { hauteur: 480, ecrit: entre(t, 302.6, 306.4) * (1 - 0.7 * lisse(entre(t, 306.4, 307.4))), alpha: 1 });
+    const cadre = rouleau(c, 960, 470, 1500, ouvre, { hauteur: 480, ecrit: entre(t, 302.6, 306.4), encre: 1 - 0.7 * lisse(entre(t, 306.4, 307.4)) });
     /* la lumière descend sur le parchemin, et les figures s'y lèvent quand la voix dit « hommes et femmes » */
     if (cadre) lueur(c, 960, 360, 700, '255,255,255', 0.07 * ouvre);
     frise(c, t, 960, 450, 1500, entre(t, Q('montrant des hommes', T0) - 0.6, FD('qui prient', T0) + 0.2), { h: 300, noms: lisse(entre(t, 307.9, 308.8)) * (1 - lisse(entre(t, 309.2, 309.8))) });
@@ -421,5 +426,174 @@
     if (t > Q('osé parler', 346) - 0.5) { cit1827.alpha = 1 - lisse(entre(t, 355.2, 356.0)); F.citation(c, t, cit1827); }
     const ic = Q('l’intercession', 354);
     mot(c, 'l’intercession', 1390, 790, lisse(entre(t, ic - 0.2, ic + 0.4)), { couleur: CREME, taille: 60, prog: sortie(entre(t, ic - 0.2, ic + 0.6)) });
+  } });
+
+  /* ── l'Horeb : un massif de granite aux sommets déchiquetés, ses ravines.
+     Dessiné dans une couche ; (x, y) le pied gauche, l la largeur, h la hauteur. */
+  function horeb(gx, x, y, l, h, o = {}) {
+    const E = ([u, v]) => [x + u * l, y - v * h];
+    const prof = [[0, 0.05], [0.08, 0.28], [0.14, 0.36], [0.2, 0.52], [0.25, 0.5], [0.3, 0.68], [0.34, 0.74], [0.37, 0.92], [0.4, 1.0], [0.43, 0.93], [0.47, 0.96], [0.5, 0.82], [0.55, 0.78], [0.6, 0.62], [0.64, 0.66], [0.7, 0.5], [0.76, 0.42], [0.82, 0.3], [0.9, 0.22], [1, 0.08]];
+    const r = g(o.graine || 77), dent = [];
+    for (let i = 0; i < prof.length - 1; i++) { const [a, b] = [prof[i], prof[i + 1]]; for (let k = 0; k < 4; k++) { const u = k / 4; dent.push([mix(a[0], b[0], u), mix(a[1], b[1], u) + (k ? (r() - 0.5) * 0.035 : 0)]); } }
+    dent.push(prof[prof.length - 1]);
+    const pts = dent.map(E);
+    plein(gx, relief(pts, 2400), { ep: 1.8 });
+    /* les ravines et les dalles du granite : des traits qui descendent des sommets */
+    for (let i = 0; i < 16; i++) {
+      const u = 0.1 + r() * 0.8, top = dent.reduce((m, p) => Math.abs(p[0] - u) < Math.abs(m[0] - u) ? p : m, dent[0])[1];
+      const v0 = top - 0.04 - r() * 0.08, v1 = Math.max(0.02, v0 - 0.15 - r() * 0.3);
+      ligne(gx, bezier([[u, v0], [u + (r() - 0.5) * 0.03, mix(v0, v1, 0.33)], [u + (r() - 0.5) * 0.05, mix(v0, v1, 0.66)], [u + (r() - 0.5) * 0.04, v1]], 8).map(E), { ep: 1, alpha: 0.35 });
+    }
+    return E;
+  }
+
+  /* 5. JACOB AU YABBOQ (357,4 → 382,6) : la nuit, la lutte jusqu'à l'aurore */
+  const cit3227 = { texte: '« Je ne te laisserai pas partir avant que tu m’aies béni. »', ref: 'Genèse 32:27', apres: 366, x: 960, y: 118, taille: 42, largeur: 1300 };
+  F.scene({ id: 'm2-jacob', t0: 357.4, t1: 382.3, fonduEntree: 0.7, fonduFin: 0.6, dessine(c, s) {
+    const t = s.t, sol = 660, h = 340;
+    const lut = Q('Un homme lutte', 360), bl = Q('Blessé à la hanche', 362), isr = Q('Israël et il comprend', 370), eg = Q('L’Église a vu', 375);
+    const aube = lisse(entre(t, lut, eg + 4));
+    /* le ciel : les étoiles pâlissent, l'aube monte derrière les collines de l'est */
+    etoiles(c, t, 1 - 0.85 * aube, 520);
+    if (aube > 0) { lueur(c, 1560, 545, 560, '255,255,255', 0.16 * aube); lueur(c, 1560, 545, 260, '255,255,255', 0.2 * aube); }
+    /* le soleil se lève (Genèse 32:32) : un disque sans rayons, en blanc atténué */
+    const sl = lisse(entre(t, eg - 0.5, eg + 5));
+    if (sl > 0) { c.save(); c.beginPath(); c.rect(0, 0, F.W, 541); c.clip(); c.globalAlpha *= sl; c.fillStyle = 'rgba(255,255,255,0.55)'; c.beginPath(); c.arc(1560, 560 - 38 * sl, 34, 0, 6.283); c.fill(); c.restore(); }
+    couche(c, 'm2-yabboq', gx => {
+      plein(gx, relief(crete(-20, 1940, u => 540 - Math.sin(u * 4.5 + 1) * 40 - Math.sin(u * 13) * 10, 80, 5, 91), 880), { ep: 1.4, alpha: 1 });
+      /* la rive où ils luttent, puis le ravin et le lit du torrent */
+      ligne(gx, crete(-20, 1940, u => sol + 4 + Math.sin(u * 5) * 6, 60, 4, 92), { ep: 1.8 });
+      ligne(gx, crete(-20, 1940, u => 735 + Math.sin(u * 6 + 1) * 8, 60, 5, 93), { ep: 1.3, alpha: 0.6 });
+      ligne(gx, crete(-20, 1940, u => 800 + Math.sin(u * 4 + 2) * 8, 60, 5, 94), { ep: 1.3, alpha: 0.6 });
+      const r = g(95); for (let i = 0; i < 26; i++) { const x = r() * 1920, y = sol + 20 + r() * 60; ligne(gx, bezier([[x, y], [x + 4, y - 9], [x + 18, y - 9], [x + 24, y]], 6), { ep: 1, alpha: 0.4 }); }
+    }, { lueur: 3 });
+    /* l'eau qui court, en blanc atténué : ce torrent n'est pas l'eau vive */
+    c.save(); c.strokeStyle = ATT; c.lineWidth = 1.4;
+    for (let i = 0; i < 18; i++) { const ph = (t * 0.12 + i / 18) % 1, x = -200 + ph * 2300, y = 752 + (i % 5) * 9; c.globalAlpha = Math.sin(ph * Math.PI); c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + 40, y - 4, x + 90, y); c.stroke(); }
+    c.restore();
+    /* les deux lutteurs : Jacob vers la droite, l'homme face à lui, en blanc atténué, presque perdu dans la nuit */
+    const lu = lisse(entre(t, lut, lut + 0.9)), fin = lisse(entre(t, isr - 0.8, isr + 1.6));
+    const balance = Math.sin(t * 1.5) * 10 * lu * (1 - fin), jx = 840 + balance;
+    const pJ = t < bl ? pose('debout', 'lutteJacob', lu) : pose(pose('lutteJacob', 'lutteBlesse', lisse(entre(t, bl, bl + 0.7))), 'debout', fin);
+    const homA = lu * (1 - fin);
+    if (homA > 0) {
+      const hx = jx + 0.5 * h * lu + (1 - lu) * 160;
+      C.personne(c, hx, sol + 4, h * 1.02, pose('debout', 'lutteHomme', lu), { habit: 'robe', tetiere: 'nu', sens: -1, couleur: ATT, alpha: homA, lueur: 0 });
+      /* il se dissout dans la lumière de l'aurore */
+      if (fin > 0) lueur(c, hx - 20, sol - h * 0.55, 260, '255,255,255', 0.25 * Math.sin(fin * Math.PI));
+    }
+    /* Jacob : après la lutte, il marche vers le soleil levant ; il boite de la hanche */
+    const m = Math.max(0, t - eg - 0.2), pas = m > 0 ? (m * 1.3) % 2 : null, boite = pas == null ? 0 : Math.max(0, Math.sin(pas * Math.PI)) * 9;
+    const r = C.personne(c, jx + m * 36, sol + 4 + boite, h, pas == null ? pJ : P.marche, { ...HOMME, marche: pas == null ? undefined : pas });
+    /* la hanche touchée : un éclat crème */
+    if (r) { const e = fenetre(t, bl + 0.4, bl + 1.6, 0.25, 1.4); if (e > 0) { lueur(c, r.hanche[0], r.hanche[1], 90, CREME_RGB, 0.6 * e); lueur(c, r.hanche[0], r.hanche[1], 26, CREME_RGB, 0.9 * e); } }
+    etiquette(c, 'JACOB', 840, sol + 52, lisse(entre(t, 358.2, 358.8)) * (1 - lisse(entre(t, lut, lut + 0.6))));
+    etiquette(c, 'LE YABBOQ', 1500, 850, lisse(entre(t, 360.2, 360.9)) * (1 - lisse(entre(t, 366, 367))), { couleur: 'rgba(255,255,255,0.5)' });
+    if (t > Q('Je ne te laisserai', 366) - 0.5) { cit3227.alpha = 1 - lisse(entre(t, isr + 1.6, isr + 2.4)); F.citation(c, t, cit3227); }
+    /* le nom nouveau */
+    const ni = Q('Israël et il comprend', 370);
+    mot(c, 'Israël', 1200, 360, lisse(entre(t, ni - 0.1, ni + 0.4)) * (1 - lisse(entre(t, eg + 2.6, eg + 3.4))), { couleur: CREME, taille: 84, prog: sortie(entre(t, ni - 0.1, ni + 0.7)) });
+    const cb = Q('combat de la foi', 378), pe = Q('la persévérance', 380);
+    mot(c, 'un combat de la foi', 700, 200, lisse(entre(t, cb - 0.2, cb + 0.4)), { taille: 54 });
+    mot(c, 'la persévérance', 1270, 200, lisse(entre(t, pe - 0.1, pe + 0.4)), { couleur: CREME, taille: 54 });
+  } });
+
+  /* 6. MOÏSE AU BUISSON (382,6 → 393,7) : le berger au pied de l'Horeb ; le feu ; l'appel ; « Me voici » */
+  const citMoise = { texte: '« Moïse ! Moïse ! »', debut: 'Moïse Moïse', apres: 388, x: 1250, y: 300, taille: 46, largeur: 900 };
+  const citVoici = { texte: '« Me voici. »', ref: 'Exode 3:4', debut: 'Me voici', apres: 391, x: 700, y: 300, taille: 46, largeur: 600 };
+  F.scene({ id: 'm2-buisson', t0: 382.6, t1: 393.6, fonduEntree: 0.7, fonduFin: 0.6, dessine(c, s) {
+    const t = s.t, sol = 790, bu = Q('Au buisson ardent', 385), vo = Q('Me voici', 391);
+    couche(c, 'm2-horeb1', gx => {
+      horeb(gx, -60, 640, 2040, 520, { graine: 77 });
+      ligne(gx, crete(-20, 1940, u => sol + 3, 50, 3, 81), { ep: 1.6, alpha: 0.7 });
+      const r = g(82); for (let i = 0; i < 30; i++) { const x = r() * 1920, y = sol + 14 + r() * 70; ligne(gx, [[x, y], [x + 10 + r() * 18, y]], { ep: 1, alpha: 0.25 }); }
+    }, { lueur: 4 });
+    /* le troupeau de Jéthro */
+    [[230, 0.1], [330, 1.4], [150, 2.3], [420, 0.8]].forEach(([x, ph], i) => mouton(c, x, sol + 6 + (i % 2) * 10, 70, i % 2 ? -1 : 1, t, { broute: true, ph }));
+    const feu = lisse(entre(t, bu, bu + 1.1));
+    C.buisson(c, 1250, sol, 290, t, { feu, sol: false });
+    /* Moïse fait un détour pour voir, puis répond */
+    const d = entre(t, bu + 0.5, bu + 3.0), m = d > 0 && d < 1;
+    const mx = mix(560, 760, doux(d));
+    const pz = t < vo ? (m ? P.marche : P.berger) : pose('berger', 'poitrine', lisse(entre(t, vo - 0.1, vo + 0.7)));
+    C.personne(c, mx, sol + 4, 330, pz, { ...HOMME, baton: t < vo + 0.3, marche: m ? (t * 1.6) % 2 : undefined });
+    etiquette(c, 'MOÏSE', 560, sol + 52, lisse(entre(t, 383.0, 383.6)) * (1 - lisse(entre(t, bu + 0.5, bu + 1))));
+    etiquette(c, 'L’HOREB', 820, 96, lisse(entre(t, 383.4, 384.0)) * (1 - lisse(entre(t, bu + 2.5, bu + 3.2))), { couleur: 'rgba(255,255,255,0.55)', espace: 6 });
+    etiquette(c, 'LE BUISSON ARDENT', 1250, sol + 52, lisse(entre(t, bu + 0.3, bu + 0.9)), { couleur: 'rgba(255,255,255,0.6)' });
+    if (t > 388.6) F.citation(c, t, citMoise);
+    if (t > vo - 0.4) F.citation(c, t, citVoici);
+  } });
+
+  /* 7. LE VEAU D'OR, PUIS MOÏSE ENTRE DIEU ET LES HOMMES (393,5 → 408,9 ; 419,9 → 424,6) :
+     le même espace ; la montagne et sa lumière à gauche, le camp à droite */
+  const cit3232 = { texte: '« Et maintenant, veuille pardonner leur péché ! Sinon, efface-moi du livre que tu as écrit. »', ref: 'Exode 32:32', apres: 402, x: 1240, y: 130, taille: 40, largeur: 1050 };
+  const SOMMET = [455, 165];
+  function camp(c, t, o) {
+    couche(c, 'm2-sinai', gx => {
+      horeb(gx, -80, 700, 1150, 540, { graine: 78 });
+      ligne(gx, crete(980, 1940, u => 700 + Math.sin(u * 5) * 4, 40, 3, 83), { ep: 1.2, alpha: 0.45 });
+      ligne(gx, crete(-20, 1940, u => 800 + Math.sin(u * 3) * 5, 60, 3, 84), { ep: 1.6, alpha: 0.7 });
+      /* la pente où se tiendra Moïse, devant la montagne */
+      ligne(gx, bezier([[520, 560], [640, 600], [760, 660], [900, 800]], 16), { ep: 1.4, alpha: 0.6 });
+      tenteBerger(gx, 1540, 712, 170, { alpha: 0.7 }); tenteBerger(gx, 1740, 716, 150, { alpha: 0.6 }); tenteBerger(gx, 1150, 708, 140, { alpha: 0.6 });
+    }, { lueur: 4 });
+    C.source(c, SOMMET[0], SOMMET[1], 30, t, { force: o.lumiere, cibles: o.cible ? [[o.cible[0], o.cible[1], o.rayon]] : null, impulsions: o.rayon >= 1 ? 0.5 : 0 });
+  }
+  F.scene({ id: 'm2-veau', t0: 393.5, t1: 409.2, fonduEntree: 0.7, fonduFin: 0.7, dessine(c, s) {
+    const t = s.t, mo = Q('Moïse se tient alors', 398), sol = 800;
+    let main = null;
+    /* Moïse sur la pente, entre la lumière et le peuple */
+    const am = lisse(entre(t, mo - 0.2, mo + 0.8));
+    camp(c, t, { lumiere: 1, cible: null, rayon: 0 });
+    /* le veau sur son socle, en blanc atténué : Dieu n'est pas là */
+    veau(c, 1460, sol + 2, 110, { couleur: ATT, alpha: lisse(entre(t, 396.6, 397.6)) });
+    etiquette(c, 'LE VEAU D’OR', 1460, sol + 50, lisse(entre(t, 397.5, 398.1)) * (1 - lisse(entre(t, 402.5, 403.2))), { couleur: 'rgba(255,255,255,0.6)' });
+    /* le peuple danse devant le veau, le dos tourné à la montagne */
+    for (let i = 0; i < 7; i++) {
+      const x = 1000 + i * 56 + (i % 2) * 14, ph = t * 2.2 + i * 1.3, u = 0.5 + 0.5 * Math.sin(ph);
+      C.personne(c, x, sol + 4 + (i % 3) * 6, 150 - (i % 3) * 6, pose('danseB', 'orant', u), { ...(i % 3 === 1 ? FEMME : HOMME), lueur: 2, alpha: 0.9 });
+    }
+    if (am > 0) { const r = C.personne(c, 760, 664, 190, POSES.entre, { ...HOMME, sens: -1, alpha: am }); if (r) main = r.main; }
+    if (main) C.source(c, SOMMET[0], SOMMET[1], 30, t, { force: 0, rayons: 0, cibles: [[main[0], main[1], sortie(entre(t, mo + 0.4, mo + 1.6))]], impulsions: 0.5 });
+    etiquette(c, 'MOÏSE', 760, 712, am * (1 - lisse(entre(t, 402.4, 403))));
+    if (t > 402.5) F.citation(c, t, cit3232);
+  } });
+  F.scene({ id: 'm2-mediateur', t0: 419.8, t1: 424.3, fonduEntree: 0.6, fonduFin: 0.4, dessine(c, s) {
+    const t = s.t, ch = Q('déjà le Christ', 422), sol = 800;
+    camp(c, t, { lumiere: 1 });
+    /* le même peuple, maintenant tourné vers la montagne, les mains jointes */
+    for (let i = 0; i < 7; i++) { const x = 1000 + i * 56 + (i % 2) * 14; C.personne(c, x, sol + 4 + (i % 3) * 6, 150 - (i % 3) * 6, P.jointes, { ...(i % 3 === 1 ? FEMME : HOMME), sens: -1, lueur: 2, alpha: 0.9 }); }
+    /* la Croix, très douce, paraît derrière Moïse puis s'efface */
+    const cx = fenetre(t, ch - 1.2, ch + 0.4, 1.0, 0.5);
+    if (cx > 0) C.croix(c, 765, 690, 470, 1, { couleur: CREME, alpha: 0.45 * cx, lueur: 12, remplir: 'rgba(0,0,0,0)' });
+    const r = C.personne(c, 760, 664, 190, POSES.entre, { ...HOMME, sens: -1 });
+    if (r) C.source(c, SOMMET[0], SOMMET[1], 30, t, { force: 0, rayons: 0, cibles: [[r.main[0], r.main[1], 1]], impulsions: 0.5 });
+  } });
+
+  /* 8. LA TENTE DE LA RENCONTRE (408,7 → 420,4) : « face à face, comme un homme parle avec son ami » */
+  const cit3311 = { texte: '« le Seigneur parlait avec Moïse face à face, comme un homme parle avec son ami. »', ref: 'Exode 33:11', apres: 414, x: 760, y: 130, taille: 40, largeur: 1100 };
+  F.scene({ id: 'm2-tente', t0: 408.7, t1: 420.3, fonduEntree: 0.8, fonduFin: 0.6, dessine(c, s) {
+    const t = s.t, sol = 790, te = Q('Sous la tente', 411);
+    couche(c, 'm2-tente', gx => {
+      ligne(gx, crete(-20, 1940, u => 612 + Math.sin(u * 4) * 6, 60, 3, 85), { ep: 1.2, alpha: 0.45 });
+      ligne(gx, crete(-20, 1940, u => sol + 3, 50, 3, 86), { ep: 1.6, alpha: 0.7 });
+      /* le camp, au loin, hors duquel Moïse a dressé la tente */
+      [[90, 70], [210, 60], [330, 74], [460, 58]].forEach(([x, l]) => tenteBerger(gx, x, 614, l, { alpha: 0.5 }));
+      /* la tente de la rencontre, vue de trois quarts : le pignon et son entrée, le long pan de toile */
+      const A = [1060, 520], B = [1560, 500], fg = [950, 792], fd = [1170, 800], bd = [1660, 745];
+      plein(gx, [A, B, bd, fd], { ep: 2 });
+      plein(gx, [fg, A, fd], { ep: 2 });
+      plein(gx, [[1010, 795], [1060, 610], [1110, 797]], { ep: 1.4, alpha: 0.9 });
+      for (let k = 1; k < 5; k++) { const u = k / 5; ligne(gx, [[mix(A[0], B[0], u), mix(A[1], B[1], u)], [mix(fd[0], bd[0], u), mix(fd[1], bd[1], u)]], { ep: 1, alpha: 0.3 }); }
+      for (const [p, q] of [[A, [880, 800]], [B, [1760, 740]], [[mix(A[0], B[0], 0.5), mix(A[1], B[1], 0.5)], [1430, 815]]]) ligne(gx, [p, q], { ep: 1, alpha: 0.4 });
+      ligne(gx, [A, [A[0], A[1] - 26]], { ep: 2 }); ligne(gx, [B, [B[0], B[1] - 24]], { ep: 2 });
+    }, { lueur: 4 });
+    /* la colonne de nuée descend et se tient à l'entrée */
+    const cn = lisse(entre(t, te - 0.2, te + 1.6));
+    colonne(c, 960, sol + 4, 120, 820 * cn + 10, t, { force: cn });
+    /* Moïse, en face d'elle, à hauteur de visage */
+    C.personne(c, 760, sol + 4, 330, pose('debout', 'jointes', 0.25), { ...HOMME });
+    etiquette(c, 'LA TENTE DE LA RENCONTRE', 1360, 850, lisse(entre(t, te + 0.2, te + 0.9)), { couleur: 'rgba(255,255,255,0.65)' });
+    if (t > 414.3) F.citation(c, t, cit3311);
   } });
 })();
