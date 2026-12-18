@@ -1,11 +1,11 @@
 # Main 1 · Introduction et « Un seul Dieu » (0 → 233,99 s)
 
 ## Où j'en suis
-Étape 2 : composition commencée (plan harmonisé lu, notes des mains 2, 3, 4 lues, commun.js relu : C.shema, C.chemin, C.credo{suite}).
+Étape 3 : partie composée en entier et regardée (paysage et téléphone). Compte rendu rendu à l'IA principale. Reste : accorder ma partie aux changements des autres mains quand ils me seront transmis.
 
 ## Cadrage de la carte « Israël parmi les nations » (repris par la main 4 en E)
 - C.carte(c, t, { cam: [1090, 490, 1.33] }) : de l'Égypte (Memphis, la vallée du Nil) à la Mésopotamie (Ninive, Babylone), Israël au tiers gauche.
-- Régions (étiquettes mono 21 px, espacement 6, posées en coordonnées d'écran par region()) : ÉGYPTE au point du monde (690, 742), MÉSOPOTAMIE (1290, 338), ISRAËL (858, 548) à gauche de sa zone (crème quand on le désigne), GRÈCE (255, 92) dans la vue large.
+- Régions (étiquettes mono 24 px, espacement 6, posées en coordonnées d'écran par region()) : ÉGYPTE au point du monde (690, 742), MÉSOPOTAMIE (1290, 338), ISRAËL (858, 548) à gauche de sa zone (crème quand on le désigne), GRÈCE (255, 92) dans la vue large.
 - Israël : une zone crème aux bords adoucis (flou 8 px), polygone du monde M1.ISRAEL (exposé en tête de mon fichier : window.M1.ISRAEL), de Dan à Beer-Sheva, de la côte au Jourdain.
 - Vue large (toutes les nations) : cam [860, 420, 0.95] ; Corinthe : cam [620, 370, 1.15].
 - Sinaï : cam [800, 660, 2.3] ; route de la sortie d'Égypte M1.EXODE ; route de l'exil M1.EXIL (Jérusalem → Damas → Ribla → Thapsaque → l'Euphrate jusqu'à Babylone).
@@ -46,3 +46,16 @@ Rappel technique : mes scènes se dessinent APRÈS les titres de cadre.js (ordre
 - Fichier écrit en entier (I1 → U7). Regardé : nef et Credo (0 → 16), siècles et « celui qui » (16 → 40), chemin (38 → 69), carte des nations et Sinaï (73 → 118). Corrigé : le « 1 » (Inter, la Cormorant le faisait lire « I »), la ligne des siècles s'efface avant le « 1 », le chemin attend que les quatre lignes partent, la nef en perspective plus ouverte (f 760), le foudre de Hadad redessiné (poignée liée, trois zigzags éventés à chaque bout), signes déplacés hors des côtes, MÉSOPOTAMIE entre les fleuves.
 - Outil : /tmp/main-1/assemble1.py fabrique essai-1/seul.html avec ma seule partie (les autres fichiers ont des scènes d'essai à 1-3 s) ; /tmp/main-1/voir.sh fait les planches.
 - Reste à regarder : U3 Shema (118 → 149), U4 exil (149 → 174,6), U5 Créateur (174,8 → 196), U6 (194 → 214,6), U7 (214 → 234).
+- Regardé ensuite : Shema (118 → 149), exil et Isaïe (149 → 174,6), Créateur et Tertullien (174,8 → 196), Jésus et Marc, Corinthe (194 → 214), 1 Corinthiens 8:6 et le Credo (214 → 234), chaque passage entre scènes, les bornes des titres (69,7 / 73,1 / 234,07), le téléphone tenu droit. Corrigé : Isaïe et Marc sur une ligne, plus de voile gris sur la carte « toutes les nations » (le noir reste pur), Shema qui s'écrit dès « les paroles du Deutéronome », scènes qui ne se chevauchent plus (Shema / exil, Tertullien / Shema, Marc / Corinthe), étiquettes mono portées de 21 à 24 px pour le téléphone, « LE PREMIER COMMANDEMENT » posé à l'écart des côtes avec un trait de rappel.
+
+## Ma dernière image (233,95 s)
+Le Credo seul, « Je crois en un seul Dieu », x 960, y 400, taille 84, blanc, avec son étiquette, qui s'éteint vers le noir avant le titre « Un Nom donné ». « Un seul » y est arrivé en crème depuis 1 Corinthiens 8:6, puis s'est fondu dans le blanc du Credo.
+
+## Ce que j'expose (window.M1, en tête de mon fichier)
+- M1.ISRAEL (polygone de la terre d'Israël), M1.REGIONS (nom, x, y du monde), M1.CAM_NATIONS [1090, 490, 1.33], M1.CAM_LARGE [860, 420, 0.95], M1.CAM_SINAI [800, 660, 2.3], M1.CAM_CORINTHE [620, 370, 1.15], M1.EXODE, M1.EXIL (trajets, coordonnées du monde).
+- Zone d'Israël : remplissage crème 0,34, flou 5 × zoom px, contour pointillé crème 0,55. Étiquettes de région : mono 24, espacement 6, blanc 0,6 (crème + lueur 8 pour ISRAËL).
+
+## Changements proposés au dessin commun
+- C.credo : une option o.couleur (crème). Je l'ai faite en variante locale (credo() : le Credo blanc s'efface sous le même texte crème) pour « le croyant dit qui est Dieu ».
+- La carte : M1.ISRAEL et une fonction des régions (même style partout) mériteraient C.carte (o.israel, o.regions en coordonnées du monde avec taille fixe à l'écran).
+- Les signes des dieux des nations (SIGNES : foudre de Hadad, étoile d'Ishtar, disque ailé, œil de Horus, croissant, disque de Shamash, bêche de Marduk) restent dans mon fichier ; à reporter au commun seulement si une autre main les reprend.

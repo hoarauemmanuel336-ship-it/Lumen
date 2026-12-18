@@ -511,7 +511,7 @@
       signe(c, 'ishtar', 1170, mix(130, 360, desc), 24, 1, { alpha: 0.45 * g });
       signe(c, 'eclair', 960, mix(150, 520, desc), 46, 1, { alpha: 0.45 * g });
     }
-    texte(c, 'TERTULLIEN · IIIᵉ SIÈCLE', 960, 330, { police: 'mono', taille: 24, espace: 6, couleur: COUL.creme, alpha: lisse(entre(t, tTertN, tTertN + 0.6)) });
+    texte(c, 'TERTULLIEN · IIIᵉ SIÈCLE', 960, 372, { police: 'mono', taille: 24, espace: 6, couleur: COUL.creme, alpha: lisse(entre(t, tTertN, tTertN + 0.6)) });
   } });
   const CIT_TERT = { texte: '« Si Dieu n’est pas unique, il n’est pas Dieu. »', debut: 'Si Dieu n’est pas unique', apres: 189, ref: 'Tertullien, Contre Marcion I, 3 · Catéchisme 228', y: 470, taille: 50, largeur: 1400 };
   F.scene({ id: 'm1-tertullien', t0: tTertF - 3.2, t1: tJesus - 0.5, fonduEntree: 0.6, fonduFin: 0.5, dessine(c, s) { F.citation(c, s.t, CIT_TERT); } });
