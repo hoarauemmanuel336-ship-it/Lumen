@@ -18,7 +18,11 @@ recu/fiches.json qui dit lesquels ont été trouvés.
   images candidates, en dépose une copie réduite dans recu/images/ et
   leur fiche dans recu/images.json (titre Commons, auteur, licence,
   description, catégories), pour que la tâche du soir les regarde et
-  choisisse (documentation/saints.md)."""
+  choisisse (documentation/saints.md).
+· Notices du saint ou de la fête (espèce « saint ») : « titres » nomme des
+  jours (AAAA-MM-JJ) ; le robot dépose la notice de chaque jour qui en a
+  une, pour qu'une tâche du soir sache si le jour est déjà fait
+  (documentation/saints.md). Une notice absente est dite introuvable."""
 import gzip, json, os, sys
 from coffre import recoit
 
@@ -53,8 +57,18 @@ elif espece == 'meditation':
         if (tl in ('journal', 'reglages') or re.fullmatch(r'\d{4}-\d{2}-\d{2}', tl)) and existe(f'meditations/{n}'):
             return [n]
         return []
+elif espece == 'saint':
+    dossier = 'saints'
+    import re
+    from coffre import existe
+
+    def cherche(tl):
+        n = tl + '.json'
+        if re.fullmatch(r'\d{4}-\d{2}-\d{2}', tl) and existe(f'saints/{n}'):
+            return [n]
+        return []
 else:
-    sys.exit(f'Espèce inconnue : {espece} (« cours », « diagramme », « video » ou « meditation »)')
+    sys.exit(f'Espèce inconnue : {espece} (« cours », « diagramme », « video », « meditation » ou « saint »)')
 
 os.makedirs('recu', exist_ok=True)
 voulus, introuvables = [], []

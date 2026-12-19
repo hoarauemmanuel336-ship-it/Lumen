@@ -63,7 +63,7 @@ Avant l'envoi, l'IA essaie la page sur un téléphone simulé à 8 Mbit/s : le l
 
 ## Faire un diagramme
 
-Un diagramme se fait avec la skill diagrammes-interactifs d'Emmanuel, à partir du cours de son thème : le cours se reprend dans le coffre par une branche `demande/…` (`documentation/donnees.md`), et le diagramme en donne la vue d'ensemble. Il suit les règles du contenu du site (`CLAUDE.md`) : doctrine catholique, versets cités depuis la Chérubin (`contenu/bible.json`), en italique entre guillemets, la référence en gras après, typographie française. Ses textes passent par la skill humaniser, puis un seul agent relit le fond, et l'IA corrige elle-même. Avant tout envoi, Emmanuel voit des captures, sur ordinateur et sur téléphone, et donne son « dépose-le ».
+Un diagramme se fait avec la skill diagrammes-interactifs d'Emmanuel, à partir du cours de son thème : le cours se reprend dans le coffre par une branche `demande/…` (`documentation/donnees.md`), et le diagramme en donne la vue d'ensemble. Il suit les règles du contenu du site (`CLAUDE.md`) : doctrine catholique, versets cités depuis la Chérubin (`contenu/bible.json`), en italique entre guillemets, la référence en gras après, typographie française. Ses textes sont relus sur le fond par des agents (« Relire avant de déposer »), l'IA corrige elle-même, puis ils passent par la skill humaniser en tout dernier. Avant tout envoi, Emmanuel voit des captures, sur ordinateur et sur téléphone, et donne son « dépose-le ».
 
 ### Relire avant de déposer
 

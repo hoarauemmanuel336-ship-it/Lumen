@@ -11,7 +11,7 @@ Pour reprendre un cours déjà écrit (relecture d'un thème, ou accord après u
 - C'est Emmanuel qui choisit le bloc suivant ; les blocs s'écrivent donc dans le désordre.
 - Pour chaque sujet, la liste « ce que tu y apprends » du parcours est la commande : elle est définitive et complète, et le cours la traite tout entière.
 - Les cours vouvoient le lecteur, du début à la fin (consignes, exercices, autoévaluation, bilan compris). Les versets cités gardent le texte de la Bible tel qu'il est.
-- Le texte de chaque cours passe par la skill humaniser.
+- Le texte de chaque cours passe par la skill humaniser en tout dernier, après la relecture de fond et ses corrections.
 - Les cours ne parlent ni de copier ni d'enregistrer (le site n'a pas ces boutons), et leurs introductions ne disent pas qu'ils sont faits « pour les débutants et les avancés ».
 
 ## Les sujets du parcours : la règle du parcours complet

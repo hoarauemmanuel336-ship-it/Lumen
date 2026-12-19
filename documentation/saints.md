@@ -1,6 +1,6 @@
 # Le saint ou la fête du jour
 
-Sur l'accueil, sous le nom de la célébration, un bloc « Le saint du jour » (ou « La fête du jour », « Les saints du jour ») donne une courte notice, avec une image choisie sur Wikimedia Commons et créditée dessous. Quand plusieurs saints sont fêtés, chacun a sa notice et son image, et leurs noms se touchent en tête du bloc pour passer de l'un à l'autre. La tâche programmée du soir, sur l'abonnement d'Emmanuel, l'écrit pour le lendemain, après la méditation et indépendamment d'elle : une méditation en pause ou arrêtée n'empêche pas la notice. Emmanuel l'a autorisée à envoyer la notice au coffre sans attendre son accord.
+Sur l'accueil, sous le nom de la célébration, un bloc « Le saint du jour » (ou « La fête du jour », « Les saints du jour ») donne une courte notice, avec une image choisie sur Wikimedia Commons et créditée dessous. Quand plusieurs saints sont fêtés, chacun a sa notice et son image, et leurs noms se touchent en tête du bloc pour passer de l'un à l'autre. La tâche programmée du soir l'écrit pour le lendemain, après la méditation et indépendamment d'elle : une méditation en pause ou arrêtée n'empêche pas la notice. Comme la méditation (`documentation/meditation.md`), elle a trois plumes, chacune seulement quand la précédente ne l'a pas fait : la tâche sur l'abonnement d'Emmanuel (vers 20 h 35), la même tâche sur le compte d'un collaborateur en relais (20 h 53), puis l'API à partir de 22 h. Emmanuel les a autorisées à envoyer la notice au coffre sans attendre son accord. Le robot du coffre refuse une seconde notice pour le même jour : la première arrivée reste.
 
 ## Quels jours ont une notice
 
@@ -14,7 +14,7 @@ Le genre est « fete » quand la célébration principale est une fête du Seign
 
 ## Ce que fait la tâche
 
-1. **Le jour.** La date du lendemain à La Réunion (fuseau `Indian/Reunion`), et sa célébration dans le calendrier du site. Sans notice ce jour-là, la tâche s'arrête ici.
+1. **Le jour.** La date du lendemain à La Réunion (fuseau `Indian/Reunion`), et sa célébration dans le calendrier du site. Sans notice ce jour-là, la tâche s'arrête ici. Sinon, elle regarde si la notice est déjà dans le coffre : elle pousse une branche `demande/saint-verif-AAAA-MM-JJ` qui porte `demande/demande.json`, `{"espece": "saint", "titres": ["AAAA-MM-JJ"]}`, et attend que le robot dépose `recu/fiches.json`. Si la notice y est (le fichier est dans `recu/`), une autre plume l'a déjà écrite : la tâche s'arrête.
 
 2. **L'écriture.** Pour chaque célébration du jour, la principale en premier, une notice de cinq ou six phrases, lisible en une minute par quelqu'un qui découvre le saint ou la fête :
    - pour un saint : qui il était (époque, pays, état de vie), ce qui a marqué sa vie, sa mort s'il est martyr, pourquoi l'Église le propose en exemple, et ce qui le fait reconnaître sur les images (ses attributs) ;
@@ -33,7 +33,7 @@ Le genre est « fete » quand la célébration principale est une fête du Seign
    `{"date": "AAAA-MM-JJ", "genre": "saint", "notices": [{"nom": "…", "texte": "…", "image": "File:…"}]}`
    (la principale en premier ; `image` absent d'une notice sans image ; paragraphes séparés par une ligne vide, *italique* entre astérisques), et `envoi/envoi.json` : `{"entrees": [{"fichier": "AAAA-MM-JJ.json", "espece": "saint"}]}`. Elle pousse une branche `envoi/saint-AAAA-MM-JJ`. Le robot vérifie les notices, télécharge l'image de chacune chez Commons, y joint l'auteur, la licence et la page de l'image, range le tout dans `saints/` du coffre (`AAAA-MM-JJ.json`, `AAAA-MM-JJ-1.jpg`, `-2`…), puis supprime la branche. Une notice déjà rangée pour ce jour se remplace.
 
-7. **Le ménage.** La tâche supprime sa branche `demande/…`.
+7. **Le ménage.** La tâche laisse ses branches `demande/…` au robot du ménage (`documentation/donnees.md`, « Supprimer des branches ») : une session de Claude ne peut pas supprimer de branche.
 
 ## Quand la tâche ne l'a pas écrite
 

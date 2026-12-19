@@ -158,9 +158,12 @@ def texte_corrige(f, nom):
         sys.exit(f'« {nom} » : le moment de chaque mot ne suit pas le texte affiché.')
 
 
-def saint_verifie(f, nom):
+def saint_verifie(f, nom, remplacer=False):
     """la notice d'un jour : sa date, ses notices, et l'image choisie,
-    téléchargée et créditée par le robot"""
+    téléchargée et créditée par le robot. Elle n'entre que si le jour n'a
+    pas déjà la sienne : plusieurs plumes peuvent l'écrire le même soir
+    (documentation/saints.md), et la première arrivée reste ; « remplacer »
+    la refait quand Emmanuel le demande"""
     m = re.fullmatch(r'(\d{4}-\d{2}-\d{2})\.json', nom)
     if not m:
         sys.exit(f'« {nom} » : une notice se nomme AAAA-MM-JJ.json.')
@@ -168,6 +171,8 @@ def saint_verifie(f, nom):
     jour = datetime.date.fromisoformat(m.group(1))
     if not (reunion <= jour <= reunion + datetime.timedelta(days=7)):
         sys.exit(f'« {nom} » : la notice doit être d’aujourd’hui à sept jours plus tard (La Réunion).')
+    if existe(f'saints/{nom}') and not remplacer:
+        sys.exit(f'« {nom} » : ce jour a déjà sa notice ; « remplacer » la refait.')
     d = json.load(open(f, encoding='utf-8'))
     if d.get('date') != m.group(1):
         sys.exit(f'« {nom} » : la date du fichier et celle de son contenu diffèrent.')
@@ -277,7 +282,7 @@ def main():
                 video_verifiee(nom, vues)
             places.append((f, f'videos/{nom}'))
         elif espece == 'saint':
-            places += saint_verifie(f, nom)
+            places += saint_verifie(f, nom, bool(e.get('remplacer')))
         elif espece == 'meditation' and e.get('texte'):
             texte_corrige(f, nom)
             places.append((f, f'meditations/{nom}'))
