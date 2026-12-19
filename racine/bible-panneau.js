@@ -639,30 +639,45 @@
     return pend;
   }
   function montre(){ voile.classList.add('on'); pan.classList.add('on'); }
-  /* l'onglet ouvre toujours la liste des livres, comme la page Bible
-     elle-même (Emmanuel : « ça doit arriver sur la page où il y a tous les
-     livres ») ; « Reprendre », en tête de la liste, ramène au dernier
-     chapitre lu */
-  /* La liste des livres se pose pendant que le tiroir est fermé, une fois
-     son geste fini : à l'ouverture suivante, le tiroir arrive avec elle,
-     sans que le texte change sous les yeux pendant qu'il glisse. */
-  var aRemettre = false;
+  /* ── L'ONGLET SE ROUVRE LÀ OÙ ON L'A LAISSÉ ──
+     Même chapitre, même endroit dans la page, qu'on y soit venu par la
+     liste, par une référence touchée dans un texte ou par le champ « Aller
+     à » (Emmanuel). L'endroit se garde sur l'appareil en refermant l'onglet,
+     et sert aussi à la page suivante, quand le tiroir y est recréé. La liste
+     des livres reste à un toucher, par le fil en haut (« La Bible »). Ce
+     qu'on lit dans l'onglet ne touche pas au « Reprendre » de la page Bible
+     (pages/bible.html). */
+  var LIEU = 'lv_tiroir_lieu';
+  function lieuLu(){ try { var l = JSON.parse(localStorage.getItem(LIEU) || 'null'); return (l && typeof l.h === 'string' && /^#[^<>"]{0,200}$/.test(l.h)) ? l : null; } catch(e){ return null; } }
+  function garderLieu(){
+    if (!cadre || !cadrePret) return;
+    try {
+      var w = cadre.contentWindow;
+      localStorage.setItem(LIEU, JSON.stringify({ h: w.location.hash || '', y: Math.max(0, Math.round(w.scrollY || 0)) }));
+    } catch(e){}
+  }
   function ouvre(){
-    if (!cadre) faitCadre('');
-    else if (aRemettre) va('');
-    aRemettre = false;
+    if (!cadre) {
+      var l = lieuLu();
+      faitCadre(l ? l.h : '');
+      /* à la première ouverture, la page revient aussi à la hauteur où on
+         lisait, une fois son passage posé */
+      if (l && l.y) cadre.addEventListener('load', function(){
+        setTimeout(function(){ try { cadre.contentWindow.scrollTo(0, l.y); } catch(e){} }, 350);
+      }, { once: true });
+    }
     montre();
     assureIdx().catch(function(){});     // pour le champ de référence
   }
+  /* quitter la page tiroir ouvert garde aussi l'endroit */
+  window.addEventListener('pagehide', function(){ if (pan.classList.contains('on')) garderLieu(); });
   function ferme(){
+    garderLieu();
     voile.classList.remove('on');
     pan.classList.remove('on');
-    aRemettre = true;
-    setTimeout(function(){ if (aRemettre && !pan.classList.contains('on') && cadre && cadrePret) { va(''); aRemettre = false; } }, 320);
   }
   function ouvreSurRef(txt){
     var propre = String(txt || '').replace(/\u00a0/g, ' ').trim();
-    aRemettre = false;
     /* tiroir fermé et Bible prête : le passage se pose d'abord, puis le
        tiroir glisse avec lui ; sinon le tiroir s'ouvre aussitôt et la Bible
        paraît en fondu */
