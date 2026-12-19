@@ -25,70 +25,76 @@
      Les navigateurs de téléphone ne rangent leur barre que quand la page
      elle-même défile (Emmanuel : « ça marche quand je suis sur la Bible
      mais pas sur les cours et diagrammes »). Sur un écran tactile, le
-     cadre du parcours, d'un cours ou d'un diagramme reste à l'écran, mais
-     le geste passe à la page : elle porte une cale invisible aussi haute
-     que le contenu du cadre visible, défile, et dit au cadre où elle en
-     est (commun/cadre.js, « LE CADRE SUIT LA PAGE QUI DÉFILE »). Chaque
-     cadre garde sa hauteur de lecture : revenir d'un cours au parcours
-     ramène la page là où le parcours en était. Les pages du choix des
-     cours et des vues d'un thème, dessinées par la page, défilent avec
-     elle. L'ordinateur ne change pas. */
+     cadre visible (parcours, cours, diagramme) prend donc toute la hauteur
+     de son contenu, que le cadre lui dit (lvPageH), et la page défile : le
+     texte suit le doigt sans aucun calcul (un cadre resté à l'écran, qu'on
+     faisait suivre la page par messages, tremblait). La page dit au cadre
+     où elle en est (lvVue), pour sa place de lecture, son sommaire et ses
+     éléments collants ; le cadre lui demande les défilements qu'il veut
+     (lvAller) et de ne plus défiler tant que le sommaire d'un cours est
+     ouvert (lvFige) : commun/cadre.js, lvVueVirtuelle. Un cadre gardé
+     derrière un autre (le parcours derrière un cours) reprend la taille
+     de l'écran et garde sa hauteur de lecture, que la page retrouve quand
+     il revient. Les pages du choix des cours et des vues d'un thème,
+     dessinées par la page, défilent avec elle. L'ordinateur ne change pas :
+     le cadre y défile lui-même. */
   const DEFILE_PAGE=(()=>{try{return matchMedia('(pointer:coarse)').matches;}catch(_){return false;}})();
   window.LV_DEFILE_PAGE=DEFILE_PAGE;
-  const PAGES_CADRES=new Map();
-  let cale=null,actifPage=undefined,actifPret=false,taisY=-1,besoinY=-1,calePrevue=0;
+  const VUES=new Map();
+  let vueActive=null,vueCle,vuePrevue=0;
+  const vueDe=f=>f&&f.contentWindow?VUES.get(f.contentWindow):null;
   function choixOuvert(){ return [...document.querySelectorAll('.et-choix')].some(e=>e.isConnected&&getComputedStyle(e).display!=='none'); }
   function cadreVisible(){
-    const fs=[...document.querySelectorAll('iframe.res-plein')].filter(f=>{if(!f.isConnected)return false;const s=getComputedStyle(f);return s.visibility!=='hidden'&&s.display!=='none';});
+    const fs=[...document.querySelectorAll('iframe.res-plein')].filter(f=>{if(!f.isConnected||!vueDe(f))return false;const s=getComputedStyle(f);return s.visibility!=='hidden'&&s.display!=='none';});
     return fs.length?fs[fs.length-1]:null;
   }
-  /* La page se place sans le redire au cadre : taisY est la hauteur qu'elle
-     attend. Une place plus basse que la cale ne le permet encore (le cadre
-     vient de s'ouvrir sur la place gardée, sa hauteur n'est pas encore
-     arrivée) reste due (besoinY) : elle se reprend dès que la cale grandit,
-     tant que le doigt n'a pas pris la main. */
-  function placeSansDire(y){
+  const tailleVue=(f,e)=>{ f.style.height=Math.max(e.h,window.innerHeight)+'px'; };
+  /* d'un coup, sauf demande : la feuille de la page ne glisse pas (lv-dp) */
+  const placePage=(y,doux)=>{
     y=Math.max(0,Math.round(y));
-    const max=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
-    besoinY=y>max+1?y:-1;
-    taisY=Math.min(y,max);
-    /* d'un coup, jamais en glissant : un défilement doux de la page passerait
-       par des hauteurs intermédiaires, que le cadre recevrait et garderait
-       comme place de lecture */
-    if(Math.abs((window.scrollY||0)-taisY)>0.5)window.scrollTo({top:taisY,left:0,behavior:'instant'}); else taisY=-1;
+    if(doux){try{window.scrollTo({top:y,left:0,behavior:'smooth'});return;}catch(_){}}
+    window.scrollTo(0,y);
+  };
+  function ditVue(){
+    if(vuePrevue){cancelAnimationFrame(vuePrevue);vuePrevue=0;}
+    const e=vueDe(vueActive); if(!e)return;
+    e.y=Math.max(0,Math.round(window.scrollY||0));
+    try{vueActive.contentWindow.postMessage({lvVue:{haut:e.y,h:window.innerHeight,n:e.n}},'*');}catch(_){}
   }
-  function calePage(){
-    calePrevue=0;
+  const planVue=()=>{ if(DEFILE_PAGE&&vueActive&&!vuePrevue)vuePrevue=requestAnimationFrame(ditVue); };
+  /* le cadre visible devient celui que la page fait défiler */
+  function caleVue(){
     if(!DEFILE_PAGE)return;
-    if(!cale){cale=document.createElement('div');cale.id='lv-dp-cale';cale.setAttribute('aria-hidden','true');document.body.appendChild(cale);}
-    const choix=choixOuvert(), f=choix?null:cadreVisible(), d=f?PAGES_CADRES.get(f.contentWindow):null;
-    const cle=choix?'choix':(f||null);
-    cale.style.height=d?Math.max(0,Math.round(d.h-d.v+window.innerHeight))+'px':'0px';
-    /* La page ne se replace que quand le cadre visible change, ou pour une
-       place encore due : jamais au milieu d'un geste, où l'élan du doigt
-       serait cassé et la lecture ramenée en arrière (Emmanuel : « quand je
-       scrolle ça remonte toujours un peu en haut », « une résistance »). */
-    /* Un cadre qui vient de paraître ne s'est pas toujours encore fait
-       connaître (le cours entier qui prend la place de la leçon d'arrivée) :
-       la page se cale sur lui dès qu'il a dit sa hauteur et sa place. */
-    if(cle!==actifPage){actifPage=cle; actifPret=false;}
-    if(!actifPret&&(d||!f)){actifPret=true; placeSansDire(d?d.y:0);}
-    else if(d&&besoinY>=0)placeSansDire(besoinY);
+    const choix=choixOuvert(), f=choix?null:cadreVisible(), cle=choix?'choix':f;
+    if(cle===vueCle)return;
+    vueCle=cle;
+    if(vueActive&&vueActive.isConnected){vueActive.classList.remove('lv-dp-actif');vueActive.style.height='';}
+    document.documentElement.classList.remove('lv-dp-fige');
+    vueActive=f;
+    if(f){const e=vueDe(f);f.classList.add('lv-dp-actif');tailleVue(f,e);placePage(e.y);
+      try{f.contentWindow.postMessage({lvVue:{haut:Math.max(0,Math.round(window.scrollY||0)),h:window.innerHeight,n:e.n}},'*');}catch(_){}
+      if(e.fige)document.documentElement.classList.add('lv-dp-fige');}
+    else placePage(0);
   }
-  const planCale=()=>{ if(DEFILE_PAGE&&!calePrevue)calePrevue=requestAnimationFrame(calePage); };
   if(DEFILE_PAGE){
     document.documentElement.classList.add('lv-dp');
-    window.addEventListener('scroll',()=>{
-      const y=Math.round(window.scrollY||0);
-      if(taisY>=0){ if(Math.abs(y-taisY)<=1)return; taisY=-1; }
-      besoinY=-1;
-      const f=actifPage instanceof HTMLIFrameElement?actifPage:null, d=f?PAGES_CADRES.get(f.contentWindow):null;
-      if(!d)return;
-      d.y=y;
-      try{f.contentWindow.postMessage({lvDefile:y},'*');}catch(_){}
-    },{passive:true});
-    window.addEventListener('resize',planCale);
-    new MutationObserver(planCale).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['style','class','aria-hidden','hidden']});
+    try{history.scrollRestoration='manual';}catch(_){}
+    window.addEventListener('scroll',planVue,{passive:true});
+    window.addEventListener('resize',()=>{const e=vueDe(vueActive);if(e)tailleVue(vueActive,e);planVue();});
+    new MutationObserver(caleVue).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['style','class','aria-hidden','hidden']});
+  }
+  /* ce qu'un cadre dit de sa vue : sa hauteur, un défilement, le sommaire ouvert */
+  function messageVue(source,d){
+    const f=[...document.querySelectorAll('iframe.res-plein')].find(c=>c.contentWindow===source);
+    if(!f)return;
+    let e=VUES.get(source); if(!e){e={h:0,y:0,n:0,fige:false};VUES.set(source,e);}
+    if(typeof d.lvPageH==='number'){e.h=Math.max(0,d.lvPageH); if(f===vueActive)tailleVue(f,e); else caleVue(); return;}
+    if(typeof d.lvAller==='number'){
+      e.n=d.lvN|0; if(d.lvH>e.h)e.h=d.lvH;
+      if(f!==vueActive){e.y=Math.max(0,d.lvAller);return;}
+      tailleVue(f,e); placePage(d.lvAller,!!d.lvDoux); ditVue(); return;
+    }
+    if('lvFige' in d){e.fige=!!d.lvFige; if(f===vueActive)document.documentElement.classList.toggle('lv-dp-fige',e.fige);}
   }
   /* ── LE CERCLE DE CHARGEMENT ──
      Le cercle blanc du site tourne au milieu de l'écran noir tant que le
@@ -1707,16 +1713,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   window.addEventListener('message',ev=>{
     let o=OUVERT; const d=ev.data;
     if(!d||typeof d!=='object')return;
-    /* sur téléphone, la hauteur du contenu d'un cadre et la place où il
-       s'est mis de lui-même (voir « SUR TÉLÉPHONE, C'EST LA PAGE QUI DÉFILE ») */
-    if(DEFILE_PAGE&&('lvPageH' in d||'lvPageY' in d)){
-      const f=[...document.querySelectorAll('iframe')].find(c=>c.contentWindow===ev.source);
-      if(!f)return;
-      let e=PAGES_CADRES.get(ev.source); if(!e){e={h:0,v:0,y:0};PAGES_CADRES.set(ev.source,e);}
-      if(typeof d.lvPageH==='number'){e.h=d.lvPageH; if(typeof d.lvPageV==='number')e.v=d.lvPageV;}
-      if(typeof d.lvPageY==='number'){e.y=Math.max(0,d.lvPageY); calePage(); if(actifPage===f)placeSansDire(e.y); return;}
-      planCale(); return;
-    }
+    if(DEFILE_PAGE&&('lvPageH' in d||'lvAller' in d||'lvFige' in d)){ messageVue(ev.source,d); return; }
     /* la barre d'un cours rangée ou ressortie : gardée sur l'appareil et
        transmise aux autres cadres (voir BARRE_COURS) */
     if('lvBarreCours' in d){

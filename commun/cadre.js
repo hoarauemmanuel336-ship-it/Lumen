@@ -9,31 +9,124 @@
    (facultatif) donne les vraies adresses du site, pour qu'un lien du
    contenu ouvert dans un nouvel onglet mène au bon endroit.
    ════════════════════════════════════════════════════════════════════ */
-/* ── LE CADRE SUIT LA PAGE QUI DÉFILE (téléphone) ──
-   Le cadre dit à la page la hauteur de son contenu et celle de sa fenêtre
-   (lvPageH, lvPageV), pour qu'elle se donne la même course. La page lui
-   dit où elle en est (lvDefile) et il s'y place. Quand il défile de
-   lui-même (lien interne, place de lecture rendue, sommaire), il le dit à
-   la page (lvPageY), qui s'y place à son tour. Ce que l'un a demandé, il
-   ne le renvoie pas : chacun reconnaît la hauteur qu'il attend, même
-   ramenée à la fin du contenu. Le cadre suit la page d'un coup, jamais en
-   glissant : un défilement doux passerait par des hauteurs que la page
-   prendrait pour un geste, et chacun retiendrait l'autre (Emmanuel : « une
-   résistance », « ça remonte toujours un peu »). */
-const DEFILE_PAGE='<scr'+'ipt>(function(){var D=document.documentElement,attendu=-1,dH=-1,dV=-1;'
-  +'function dit(){var h=D.scrollHeight,v=window.innerHeight;if(h===dH&&v===dV)return;dH=h;dV=v;try{parent.postMessage({lvPageH:h,lvPageV:v},"*");}catch(e){}}'
-  +'window.addEventListener("message",function(e){if(e.source!==parent||!e.data||typeof e.data.lvDefile!=="number")return;'
-  +'attendu=Math.max(0,Math.round(e.data.lvDefile));if(Math.abs((window.pageYOffset||0)-attendu)>0.5)window.scrollTo({top:attendu,left:0,behavior:"instant"});});'
-  +'window.addEventListener("scroll",function(){var y=Math.round(window.pageYOffset||0),max=Math.max(0,D.scrollHeight-window.innerHeight);'
-  +'if(attendu>=0&&(Math.abs(y-attendu)<=1||(attendu>max&&Math.abs(y-max)<=1)))return;attendu=-1;'
-  +'try{parent.postMessage({lvPageY:y},"*");}catch(e){}},{passive:true});'
-  +'window.addEventListener("resize",dit);setInterval(dit,700);'
-  +'function suit(){var m=document.getElementById("lv-mesure");if(window.ResizeObserver&&m){new ResizeObserver(dit).observe(m);}dit();}'
-  +'if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",suit);else suit();'
-  +'})();</scr'+'ipt>';
+/* ── SUR TÉLÉPHONE, LA PAGE DÉFILE ET LE CADRE A LA HAUTEUR DE SON CONTENU ──
+   Les navigateurs de téléphone ne rangent leur barre que quand la page
+   elle-même défile (Emmanuel : « ça marche quand je suis sur la Bible mais
+   pas sur les cours »). Sur écran tactile (LV_DEFILE_PAGE, posé par
+   pages/etude.js), le cadre visible prend donc toute la hauteur de son
+   contenu et c'est la page qui défile : le texte suit le doigt sans aucun
+   calcul entre les deux (un cadre qu'on faisait suivre la page par
+   messages tremblait : « la page tremble sur téléphone »).
+   Le contenu, lui, continue de se croire dans un cadre qui défile : cette
+   fonction, écrite en tête du document du cadre, lui présente une « vue »
+   (la hauteur où en est la page, la hauteur de l'écran) que la page lui
+   dit (message lvVue). Place de lecture, innerHeight, rectangles des
+   éléments, point de l'écran : tout se lit dans cette vue ; un défilement
+   demandé (scrollTo, scrollIntoView) part à la page (lvAller), qui le
+   fait. Les moteurs des cours, des diagrammes et du parcours tournent
+   ainsi tels quels. Ce que la vue ne peut pas rendre, la page ou le cadre
+   le règlent à part : les éléments collants (voir colle, plus bas) et le
+   sommaire d'un cours, pendant lequel la page ne défile pas (lvFige).
+   La fonction est écrite seule, sans rien prendre autour d'elle : son
+   texte est recopié dans le document du cadre. */
+function lvVueVirtuelle(){
+  var W=window,D=document,VY=0,VH=W.innerHeight||0,LW=W.innerWidth||0,seq=0,prevu=0,dit=false;
+  function desc(o,k){while(o){var d=Object.getOwnPropertyDescriptor(o,k);if(d)return d;o=Object.getPrototypeOf(o);}return null;}
+  var dY=desc(W,'pageYOffset'),vraiVa=W.scrollTo.bind(W);
+  function vraiY(){try{return dY&&dY.get?(dY.get.call(W)||0):0;}catch(e){return 0;}}
+  /* la hauteur du contenu se lit sur sa boîte : celle du document compterait
+     aussi le sommaire refermé, resté posé plus bas */
+  function hauteur(){var m=D.querySelector('#lv-mesure'),e=D.documentElement;return m?m.scrollHeight:(e?e.scrollHeight:0);}
+  /* le défilement s'annonce au contenu comme le ferait le navigateur, une
+     fois par image ; un cadre caché, dont les images sont suspendues,
+     l'apprend quand même */
+  function annonce(){if(prevu)return;prevu=1;var fait=false,f=function(){if(fait)return;fait=true;prevu=0;D.dispatchEvent(new Event('scroll',{bubbles:true}));};
+    if(W.requestAnimationFrame)W.requestAnimationFrame(f);W.setTimeout(f,150);}
+  function va(y,doux){
+    y=Math.max(0,Math.min(Math.round(y),Math.max(0,hauteur()-VH)));
+    seq++;
+    if(!doux&&y!==VY){VY=y;annonce();}
+    try{parent.postMessage({lvAller:y,lvDoux:doux?1:0,lvH:hauteur(),lvN:seq},'*');}catch(e){}
+  }
+  function lu(a,b){if(a&&typeof a==='object')return {y:a.top,d:a.behavior==='smooth'};return {y:b,d:false};}
+  W.scrollTo=W.scroll=function(a,b){var o=lu(a,b);if(typeof o.y==='number'&&o.y===o.y)va(o.y,o.d);};
+  W.scrollBy=function(a,b){var o=lu(a,b);if(typeof o.y==='number'&&o.y===o.y)va(VY+o.y,o.d);};
+  function pose(o,k,g,s){try{Object.defineProperty(o,k,{configurable:true,enumerable:true,get:g,set:s||function(){}});}catch(e){}}
+  pose(W,'pageYOffset',function(){return VY;});
+  pose(W,'scrollY',function(){return VY;});
+  pose(W,'innerHeight',function(){return VH;});
+  if(D.documentElement)pose(D.documentElement,'scrollTop',function(){return VY;},function(v){v=+v;if(v===v)va(v,false);});
+  /* les rectangles des éléments se lisent depuis le haut de la vue */
+  var EP=Element.prototype,oR=EP.getBoundingClientRect;
+  EP.getBoundingClientRect=function(){var r=oR.call(this);if(!VY)return r;
+    try{return new DOMRect(r.left,r.top-VY,r.width,r.height);}
+    catch(e){return {left:r.left,right:r.right,top:r.top-VY,bottom:r.bottom-VY,x:r.left,y:r.top-VY,width:r.width,height:r.height};}};
+  var oE=D.elementFromPoint;
+  if(oE)D.elementFromPoint=function(x,y){return oE.call(D,x,y+VY);};
+  /* amener un élément à l'écran : ce qui défile dans le cadre (la liste du
+     sommaire) se règle d'abord sur place, puis la page fait le reste */
+  var oS=EP.scrollIntoView;
+  EP.scrollIntoView=function(a){
+    var e=this,bloc='start',doux=false;
+    if(a===false)bloc='end';else if(a&&typeof a==='object'){bloc=a.block||'start';doux=a.behavior==='smooth';}
+    for(var p=e.parentElement;p&&p!==D.body&&p!==D.documentElement;p=p.parentElement){
+      if(p.scrollHeight>p.clientHeight+1){var o=getComputedStyle(p).overflowY;
+        if(o==='auto'||o==='scroll'){var c=oR.call(p),x=oR.call(e);
+          if(bloc==='nearest'){if(x.top<c.top)p.scrollTop+=x.top-c.top;else if(x.bottom>c.bottom)p.scrollTop+=x.bottom-c.bottom;}
+          else if(bloc==='center')p.scrollTop+=x.top-c.top-(c.height-x.height)/2;
+          else if(bloc==='end')p.scrollTop+=x.bottom-c.bottom;
+          else p.scrollTop+=x.top-c.top;}}
+    }
+    var r=e.getBoundingClientRect(),y=null;
+    if(bloc==='nearest'){if(r.top<0)y=VY+r.top;else if(r.bottom>VH)y=VY+Math.min(r.top,r.bottom-VH);}
+    else if(bloc==='center')y=VY+r.top-(VH-r.height)/2;
+    else if(bloc==='end')y=VY+r.bottom-VH;
+    else y=VY+r.top;
+    if(y!==null)va(y,doux);
+  };
+  /* le cadre lui-même ne défile jamais : un défilement qui s'y glisse
+     (un champ qui prend le clavier, une sélection qu'on étire) est remis à
+     zéro, et ne parvient pas au contenu ; un changement de sa seule hauteur
+     (la page l'ajuste au contenu) n'est pas un changement d'écran */
+  W.addEventListener('scroll',function(e){
+    if(!e.isTrusted||(e.target!==D&&e.target!==W))return;
+    if(vraiY()!==0)vraiVa(0,0);
+    e.stopImmediatePropagation();
+  },true);
+  W.addEventListener('resize',function(e){
+    if(!e.isTrusted)return;
+    var w=W.innerWidth;if(w!==LW){LW=w;return;}
+    e.stopImmediatePropagation();
+  },true);
+  /* la page dit où elle en est ; une réponse partie avant le dernier
+     défilement demandé ici (lvN) ne ramène pas la vue en arrière */
+  W.addEventListener('message',function(e){
+    if(e.source!==parent||!e.data||typeof e.data!=='object')return;
+    var v=e.data.lvVue;if(!v||typeof v.haut!=='number')return;
+    var h=v.h>0?Math.round(v.h):VH,ch=h!==VH;VH=h;
+    if((v.n|0)>=seq){var y=Math.max(0,Math.round(v.haut));if(y!==VY){VY=y;annonce();}}
+    if(ch)W.dispatchEvent(new Event('resize'));
+  });
+  /* la hauteur du contenu, pour que la page donne la même au cadre */
+  function ditH(n){dit=true;try{parent.postMessage({lvPageH:Math.max(0,Math.ceil(n))},'*');}catch(e){}}
+  W.__lvVV={h:ditH};
+  W.setTimeout(function(){if(!dit)ditH(hauteur());},1500);
+  /* le sommaire d'un cours ouvert : la page ne défile pas dessous */
+  var fige=null,fin=Date.now()+15000;
+  function som(){var s=D.querySelector('aside#som');if(!s)return false;
+    var vu=function(){var o=s.classList.contains('on');if(o===fige)return;var avant=fige;fige=o;
+      try{parent.postMessage({lvFige:o?1:0},'*');}catch(e){}
+      /* refermé, le sommaire ne compte plus dans la hauteur du contenu : elle se remesure */
+      if(avant&&!o)W.setTimeout(function(){W.dispatchEvent(new Event('resize'));},450);};
+    new MutationObserver(vu).observe(s,{attributes:true,attributeFilter:['class']});vu();return true;}
+  function cherche(){if(som())return;var o=new MutationObserver(function(){if(som()||Date.now()>fin)o.disconnect();});o.observe(D.documentElement,{childList:true,subtree:true});}
+  if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',cherche);else cherche();
+}
 function pageCadre(code,liens){
+  const pageDefile=typeof LV_DEFILE_PAGE!=='undefined'&&LV_DEFILE_PAGE;
   return '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
     +'<meta name="viewport" content="width=device-width,initial-scale=1">'
+    +(pageDefile?'<scr'+'ipt>('+lvVueVirtuelle.toString()+')();</scr'+'ipt>':'')
     +'<style>html,body{margin:0;padding:0;background:#000;color:#fff;'
     +'font-family:Georgia,serif}*{box-sizing:border-box}'
     /* ── L'ASCENSEUR DU CADRE PORTE L'ACCENT DU SITE ──
@@ -56,22 +149,12 @@ function pageCadre(code,liens){
     +'html{overflow:hidden}'
     /* ── LE DÉFILEMENT RESTE DANS LE CADRE (ordinateur) ──
        Arrivé au bout du contenu, le geste ne passe pas à la page autour : la
-       page hôte ne bouge jamais sous la souris, et le geste suivant revient
-       toujours au cadre, qui peut remonter. Sur écran tactile, c'est au
-       contraire la page qui défile (ci-dessous). */
+       page hôte ne bouge jamais, et le geste suivant revient toujours au
+       cadre, qui peut remonter. Sur téléphone, c'est la page qui défile
+       (lvVueVirtuelle). */
     +'html{overscroll-behavior:none}'
-    /* ── SUR TÉLÉPHONE, C'EST LA PAGE QUI DÉFILE ──
-       Les navigateurs de téléphone (Brave, Chrome, Safari) ne rangent leur
-       barre que quand la page elle-même défile (Emmanuel : « ça marche
-       quand je suis sur la Bible mais pas sur les cours »). Sur un écran
-       tactile (LV_DEFILE_PAGE, posé par pages/etude.js), le cadre reste
-       donc à l'écran mais ne se fait plus défiler au doigt : le geste
-       passe à la page, qui porte une hauteur égale à celle du contenu et
-       dit au cadre où elle en est ; le cadre défile alors à la même
-       hauteur, par programme (DEFILE_PAGE, plus bas). Tout le reste du
-       cadre (barres collantes, sommaire, place de lecture, liens) défile
-       ainsi comme avant. */
-    +(typeof LV_DEFILE_PAGE!=='undefined'&&LV_DEFILE_PAGE?'html{overflow:hidden!important;overscroll-behavior:auto!important}':'')
+    /* sur téléphone, le cadre ne défile jamais et laisse le geste à la page */
+    +(pageDefile?'html{overflow:hidden!important;overscroll-behavior:auto!important}':'')
     /* Le contenu est enfermé dans une boîte mesurable. display:flow-root
        retient les marges de ses enfants : sans cela la boîte serait mesurée
        trop courte et le bas du contenu coupé. */
@@ -129,6 +212,8 @@ function pageCadre(code,liens){
        l'accroche des titres sans rien changer à la hauteur. */
     +'planRecense();'
     +'if(n===dernier)return;dernier=n;'
+    /* sur téléphone, la page donne cette hauteur au cadre (lvVueVirtuelle) */
+    +'if(window.__lvVV)window.__lvVV.h(n);'
     /* La boîte est taillée à cette hauteur : sans cela une marge basse rendrait
        la page du cadre défilable de quelques pixels, et le contenu glisserait
        sous le doigt sans raison visible. La mesure est prise à l'écran, déjà
@@ -141,7 +226,8 @@ function pageCadre(code,liens){
     /* ── QUI DÉFILE, ET QUAND ──
        Le cadre fait l'écran : quand le contenu le dépasse, c'est lui qui
        défile. Il le voit seul en comparant la hauteur mesurée à celle de sa
-       fenêtre. */
+       fenêtre. Sur téléphone, le cadre ne défile jamais (lvVueVirtuelle) :
+       sa feuille l'en empêche, quoi que dise cette ligne. */
     +'document.documentElement.style.overflow=(n>window.innerHeight+1)?"auto":"hidden";'
     /* ── LE CONTENU QUI RACCOURCIT RAMÈNE LA LECTURE ──
        Un thème replié tout en bas raccourcit la page pendant qu'on s'y trouve :
@@ -189,6 +275,19 @@ function pageCadre(code,liens){
     +'pr=p.getBoundingClientRect();d=vueHaut+s.t-nat;if(d<0)d=0;'
     +'max=pr.bottom-nat-r.height;if(max<0)max=0;if(d>max)d=max;'
     +'if(d!==s.d){s.d=d;e.style.transform=d?("translateY("+d+"px)"):"";}}}'
+    /* ── SUR TÉLÉPHONE, CE QUI COLLE S'EFFACE PENDANT LE DÉFILEMENT ──
+       Quand c'est la page qui défile (lvVueVirtuelle), un élément collant ne
+       peut suivre le haut de l'écran qu'avec un temps de retard, et
+       tremblerait. Il s'efface donc dès que la page bouge, puis reparaît à
+       sa place, en haut de l'écran, quand elle s'arrête : la barre du haut
+       d'un cours, le titre d'une section ouverte d'un diagramme. */
+    +'var dpT=0,dpEnCours=false;'
+    +'function dpMontre(e,o){try{if(e.animate)e.animate(o?[{opacity:0},{opacity:1}]:[{opacity:1},{opacity:0}],{duration:o?220:110,easing:"ease-out"});}catch(_){}e.style.opacity=o?"":"0";e.__lvCache=o?0:1;}'
+    +'function dpFin(){dpEnCours=false;var i,s,av;for(i=0;i<collants.length;i++)collants[i].av=collants[i].d;colle();'
+    +'for(i=0;i<collants.length;i++){s=collants[i];if(s.e.__lvCache||(s.d>0&&s.d!==s.av))dpMontre(s.e,true);}}'
+    +'function dpBouge(){var i;if(!dpEnCours){dpEnCours=true;for(i=0;i<collants.length;i++)if(collants[i].d>0&&!collants[i].e.__lvCache)dpMontre(collants[i].e,false);}'
+    +'clearTimeout(dpT);dpT=setTimeout(dpFin,170);}'
+    +'if(window.__lvVV)window.addEventListener("scroll",dpBouge,{passive:true});'
     /* ── LA PLACE OÙ L'ON EN ÉTAIT ──
        En plein écran, le cadre défile : lui seul sait où le lecteur s'est
        arrêté. Il le dit à la page, qui le garde et le lui rend à la
@@ -350,7 +449,6 @@ function pageCadre(code,liens){
     +'if(nat)return nat(v).catch(function(){return undefined;});return Promise.resolve();},'
     +'readText:function(){return Promise.reject(new Error("indisponible"));}}});}catch(e){}'
     +'})();</scr'+'ipt>'
-    +(typeof LV_DEFILE_PAGE!=='undefined'&&LV_DEFILE_PAGE?DEFILE_PAGE:'')
     +'<scr'+'ipt>(function(){var D=document,fait=false;'
     +'function reste(){try{D.fonts.forEach(function(f){if(f.status==="unloaded")f.load().catch(function(){});});}catch(e){}}'
     +'function montre(){if(fait)return;fait=true;var s=D.getElementById("lv-pol");if(s)s.parentNode.removeChild(s);'

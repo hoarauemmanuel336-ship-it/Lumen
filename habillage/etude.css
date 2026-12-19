@@ -14,11 +14,14 @@ html body.plein{overflow:hidden;overscroll-behavior:none}
 html:has(body.plein){overflow:hidden;overscroll-behavior:none}
 /* Sur écran tactile, c'est la page qui défile, pour que le navigateur du
    téléphone range sa barre (pages/etude.js, « SUR TÉLÉPHONE, C'EST LA PAGE
-   QUI DÉFILE ») : elle porte une cale invisible de la hauteur du contenu ;
-   le cadre reste à l'écran, et les pages du choix des cours et des vues
-   d'un thème défilent avec elle. Le rebond reste coupé. */
+   QUI DÉFILE ») : le cadre visible prend la hauteur de son contenu, que le
+   script lui écrit, et les pages du choix des cours et des vues d'un thème
+   défilent avec la page. Elle ne défile plus tant que le sommaire d'un
+   cours est ouvert. */
 html.lv-dp:has(body.plein),html.lv-dp body.plein{overflow:visible}
-html body #lv-dp-cale{position:absolute;top:0;left:0;width:1px;height:0;visibility:hidden;pointer-events:none}
+html.lv-dp:has(body.plein){scroll-behavior:auto}
+html.lv-dp.lv-dp-fige:has(body.plein){overflow:hidden}
+html.lv-dp body .res-plein.lv-dp-actif{position:absolute}
 html.lv-dp body .et-choix{position:absolute;top:0;right:0;bottom:auto;left:0;min-height:100%;overflow:visible}
 html body.plein::after{content:none;display:none}
 html body.plein .nav-bas,html body.plein #bp-tab{visibility:hidden}
