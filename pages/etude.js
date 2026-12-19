@@ -66,7 +66,7 @@
   function caleVue(){
     if(!DEFILE_PAGE)return;
     const choix=choixOuvert(), f=choix?null:cadreVisible(), cle=choix?'choix':f;
-    if(cle===vueCle)return;
+    if(cle===vueCle){caleBarres();return;}
     vueCle=cle;
     if(vueActive&&vueActive.isConnected){vueActive.classList.remove('lv-dp-actif');vueActive.style.height='';}
     document.documentElement.classList.remove('lv-dp-fige');
@@ -75,6 +75,7 @@
       try{f.contentWindow.postMessage({lvVue:{haut:Math.max(0,Math.round(window.scrollY||0)),h:window.innerHeight,n:e.n}},'*');}catch(_){}
       if(e.fige)document.documentElement.classList.add('lv-dp-fige');}
     else placePage(0);
+    caleBarres();
   }
   if(DEFILE_PAGE){
     document.documentElement.classList.add('lv-dp');
@@ -82,6 +83,91 @@
     window.addEventListener('scroll',planVue,{passive:true});
     window.addEventListener('resize',()=>{const e=vueDe(vueActive);if(e)tailleVue(vueActive,e);planVue();});
     new MutationObserver(caleVue).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['style','class','aria-hidden','hidden']});
+  }
+  /* ── SUR TÉLÉPHONE, LA BARRE DU HAUT D'UN COURS EST DESSINÉE HORS DU COURS ──
+     Dans un cadre que la page fait défiler, rien ne peut rester collé en
+     haut de l'écran sans retard. La barre du haut d'un cours vit donc dans
+     un petit cadre à elle, fixé en haut de la page (Emmanuel : « la laisser
+     toujours visible ») : il porte les mêmes styles que le cours, la même
+     barre et le même script du chevron (BARRE_COURS), si bien qu'elle a la
+     même allure et le même geste ; des polices du cours, il n'emporte que
+     celles de la barre, dans ses graisses (le libellé en EB Garamond 500,
+     le nom du cours et « Sommaire » en JetBrains Mono 400 et 700), pour
+     rester léger. Le cours garde la sienne, invisible, à sa
+     place en tête de leçon : elle tient la hauteur et le moteur continue
+     de s'y fier ; elle dit à la page ce qu'elle affiche (lvBarreEtat), que
+     la page redit au petit cadre. Elle garde sa hauteur même quand la
+     barre est rangée : ranger ou ressortir la barre ne déplace pas le
+     texte qu'on lit. « Sommaire » touché là-haut ouvre le sommaire du
+     cours (lvBarreSom), sous lequel la barre s'efface. Le petit cadre a
+     la hauteur de sa barre, qu'il dit à chaque pas du mouvement
+     (lvBarreH) : rangée, elle ne couvre pas le texte d'une bande qui ne
+     se toucherait pas, et le flou de son fond ne dépasse pas d'elle.
+     Pour ressortir, il prend d'abord toute sa hauteur, que la barre
+     vient remplir. */
+  const BARRE_DEHORS='<style id="lv-bd">#barre{position:relative!important;visibility:hidden!important}html[data-lv-rangee] #barre .bh{height:52px!important}</style>'
+    +'<scr'+'ipt>(function(){var D=document,prevu=0;'
+    +'function dit(){prevu=0;var b=D.querySelector("header#barre");if(!b)return;var c=b.querySelector(".bh-cours"),p=b.querySelector(".bh-page"),s=b.querySelector(".bh-som");'
+    +'try{parent.postMessage({lvBarreEtat:{c:c?c.textContent:"",p:p?p.innerHTML:"",ps:p?(p.getAttribute("style")||""):"",s:b.getAttribute("style")||"",sc:s?s.className:""}},"*");}catch(e){}}'
+    +'function plan(){if(!prevu)prevu=setTimeout(dit,0);}'
+    +'function pose(){var b=D.querySelector("header#barre .bh");if(!b)return false;new MutationObserver(plan).observe(b.parentNode,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["style","class"]});dit();return true;}'
+    +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(D.documentElement,{childList:true,subtree:true});}'
+    +'window.addEventListener("message",function(e){if(e.source!==parent||!e.data||!e.data.lvBarreSomOuvre)return;var b=D.querySelector("header#barre .bh-som");if(b)b.click();});'
+    +'})();</scr'+'ipt>';
+  const BARRE_DEHORS_JS='<scr'+'ipt>(function(){var D=document,H=D.documentElement,B=D.querySelector("header#barre"),plein=0,ouvre=false,t2=0;'
+    +'function haut(){return Math.ceil(B.getBoundingClientRect().height);}'
+    +'function dit(){var h=haut();if(!H.hasAttribute("data-lv-rangee")&&h>plein)plein=h;try{parent.postMessage({lvBarreH:h},"*");}catch(e){}}'
+    +'function grand(){if(!H.hasAttribute("data-lv-rangee"))return;var h=plein||(52+(parseFloat(getComputedStyle(B).paddingTop)||0));ouvre=true;try{parent.postMessage({lvBarreH:h},"*");}catch(e){}clearTimeout(t2);t2=setTimeout(function(){ouvre=false;dit();},700);}'
+    +'D.addEventListener("pointerdown",function(e){if(e.target.closest&&e.target.closest(".lv-pg"))grand();},true);'
+    +'D.addEventListener("click",function(e){var c=e.target.closest?e.target:null;if(!c)return;if(c.closest(".lv-pg")){grand();return;}'
+    +'if(c.closest(".bh-som")){try{parent.postMessage({lvBarreSom:1},"*");}catch(x){}}},true);'
+    +'window.addEventListener("message",function(e){if(e.source!==parent||!e.data)return;var s=e.data.lvBarreEtat;if(!s)return;'
+    +'var c=B.querySelector(".bh-cours"),p=B.querySelector(".bh-page"),m=B.querySelector(".bh-som");'
+    +'if(c)c.textContent=s.c||"";if(p){p.innerHTML=s.p||"";if(s.ps)p.setAttribute("style",s.ps);else p.removeAttribute("style");}'
+    +'if(s.s)B.setAttribute("style",s.s);else B.removeAttribute("style");if(m&&typeof s.sc==="string")m.className=s.sc;});'
+    +'if(window.ResizeObserver)new ResizeObserver(function(){if(!ouvre)dit();}).observe(B);'
+    +'window.addEventListener("resize",function(){plein=0;});'
+    +'dit();try{parent.postMessage({lvBarrePret:1},"*");}catch(e){}'
+    +'})();</scr'+'ipt>';
+  function poseBarreDehors(f,doc){
+    const styles=(doc.match(/<style\b[^>]*>[\s\S]*?<\/style>/gi)||[]).filter(s=>!/^<style[^>]*\bid="lv-(?:pol|bd)"/i.test(s)).join('')
+      .replace(/@font-face\s*\{[^}]*\}/g,m=>(/EB Garamond/i.test(m)&&/font-weight:\s*500\b/.test(m))||(/JetBrains Mono/i.test(m)&&/font-weight:\s*(?:400|700)\b/.test(m))?m:'');
+    const b=document.createElement('iframe');
+    b.className='lv-barre-f';
+    b.setAttribute('sandbox','allow-scripts');
+    b.setAttribute('referrerpolicy','no-referrer');
+    b.setAttribute('title','Barre du cours');
+    b.srcdoc='<!doctype html><html lang="fr"'+(BARRE_RANGEE()?' data-lv-rangee=""':'')+'><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+      +styles+'<style>html,body{margin:0!important;padding:0!important;background:transparent!important;overflow:hidden!important;height:auto!important;min-height:0!important}'
+      +'#barre{position:static!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}</style></head><body>'
+      +'<header id="barre"><div class="bh"><span class="bh-cours"></span><span class="bh-page"></span><button type="button" class="bh-som" aria-label="Ouvrir le sommaire">Sommaire<span class="pt"></span></button></div></header>'
+      +BARRE_COURS.slice(BARRE_COURS.indexOf('<scr'))+BARRE_DEHORS_JS+'</body></html>';
+    b._de=f; f._barre=b;
+    return b;
+  }
+  /* la barre du cours visible paraît, les autres se cachent ; celle d'un
+     cours refermé s'en va avec lui */
+  function caleBarres(){
+    document.querySelectorAll('iframe.lv-barre-f').forEach(b=>{
+      if(!b._de||!b._de.isConnected){b.remove();return;}
+      const e=vueDe(b._de);
+      b.classList.toggle('on',b._de===vueActive&&!!b._pret);
+      b.classList.toggle('sous',!!(e&&e.fige));
+    });
+  }
+  function messageBarre(source,d){
+    if('lvBarreEtat' in d){
+      const f=[...document.querySelectorAll('iframe.res-plein')].find(c=>c.contentWindow===source);
+      if(!f||!d.lvBarreEtat||typeof d.lvBarreEtat!=='object')return;
+      f._barreEtat=d.lvBarreEtat;
+      if(f._barre&&f._barre._charge){try{f._barre.contentWindow.postMessage({lvBarreEtat:f._barreEtat},'*');}catch(_){} if(!f._barre._pret){f._barre._pret=true;caleBarres();}}
+      return;
+    }
+    const b=[...document.querySelectorAll('iframe.lv-barre-f')].find(c=>c.contentWindow===source);
+    if(!b||!b._de)return;
+    if(d.lvBarrePret){b._charge=true; if(b._de._barreEtat){try{b.contentWindow.postMessage({lvBarreEtat:b._de._barreEtat},'*');}catch(_){} b._pret=true;caleBarres();} return;}
+    if(typeof d.lvBarreH==='number'){ if(d.lvBarreH>0)b.style.height=Math.round(d.lvBarreH)+'px'; return; }
+    if(d.lvBarreSom){try{b._de.contentWindow.postMessage({lvBarreSomOuvre:1},'*');}catch(_){} }
   }
   /* ce qu'un cadre dit de sa vue : sa hauteur, un défilement, le sommaire ouvert */
   function messageVue(source,d){
@@ -94,7 +180,7 @@
       if(f!==vueActive){e.y=Math.max(0,d.lvAller);return;}
       tailleVue(f,e); placePage(d.lvAller,!!d.lvDoux); ditVue(); return;
     }
-    if('lvFige' in d){e.fige=!!d.lvFige; if(f===vueActive)document.documentElement.classList.toggle('lv-dp-fige',e.fige);}
+    if('lvFige' in d){e.fige=!!d.lvFige; if(f===vueActive)document.documentElement.classList.toggle('lv-dp-fige',e.fige); caleBarres();}
   }
   /* ── LE CERCLE DE CHARGEMENT ──
      Le cercle blanc du site tourne au milieu de l'écran noir tant que le
@@ -1575,7 +1661,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       doc=doc.replace('<head>',()=>'<head>'+(BARRE_RANGEE()?'<scr'+'ipt>document.documentElement.setAttribute("data-lv-rangee","")</scr'+'ipt>':'')+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}#som,#voile{position:fixed!important;top:0!important;bottom:0!important;height:auto!important}</style>':'')+REPLI_LECONS);
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
-      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+doc.slice(k);
+      const dehors=DEFILE_PAGE?BARRE_DEHORS:'';
+      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+dehors:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+dehors+doc.slice(k);
     }else if(o.genre==='diagramme'){
       /* le texte de lecture d'un diagramme (ses explications) a la taille
          de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
@@ -1606,6 +1693,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     f.style.visibility='hidden';
     /* le cadre se glisse sous le cercle de chargement, qui le couvre jusqu'au bout */
     acts.parentNode.insertBefore(f,attente||acts);
+    if(DEFILE_PAGE&&o.genre==='cours')acts.parentNode.insertBefore(poseBarreDehors(f,doc),attente||acts);
   }
   /* ── L'ÉTAT DES SUJETS QUI ONT LEUR COURS ──
      Un sujet dont le cours existe prend son état de l'autoévaluation de ce
@@ -1714,6 +1802,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     let o=OUVERT; const d=ev.data;
     if(!d||typeof d!=='object')return;
     if(DEFILE_PAGE&&('lvPageH' in d||'lvAller' in d||'lvFige' in d)){ messageVue(ev.source,d); return; }
+    if(DEFILE_PAGE&&('lvBarreEtat' in d||'lvBarrePret' in d||'lvBarreH' in d||'lvBarreSom' in d)){ messageBarre(ev.source,d); return; }
     /* la barre d'un cours rangée ou ressortie : gardée sur l'appareil et
        transmise aux autres cadres (voir BARRE_COURS) */
     if('lvBarreCours' in d){

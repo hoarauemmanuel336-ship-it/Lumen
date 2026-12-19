@@ -279,8 +279,11 @@ function pageCadre(code,liens){
        Quand c'est la page qui défile (lvVueVirtuelle), un élément collant ne
        peut suivre le haut de l'écran qu'avec un temps de retard, et
        tremblerait. Il s'efface donc dès que la page bouge, puis reparaît à
-       sa place, en haut de l'écran, quand elle s'arrête : la barre du haut
-       d'un cours, le titre d'une section ouverte d'un diagramme. */
+       sa place, en haut de l'écran, quand elle s'arrête : ainsi le titre
+       d'une section ouverte d'un diagramme. La barre du haut d'un cours,
+       elle, reste toujours visible : Étude la dessine hors du cours
+       (pages/etude.js, « LA BARRE DU HAUT D'UN COURS EST DESSINÉE HORS DU
+       COURS »). */
     +'var dpT=0,dpEnCours=false;'
     +'function dpMontre(e,o){try{if(e.animate)e.animate(o?[{opacity:0},{opacity:1}]:[{opacity:1},{opacity:0}],{duration:o?220:110,easing:"ease-out"});}catch(_){}e.style.opacity=o?"":"0";e.__lvCache=o?0:1;}'
     +'function dpFin(){dpEnCours=false;var i,s,av;for(i=0;i<collants.length;i++)collants[i].av=collants[i].d;colle();'

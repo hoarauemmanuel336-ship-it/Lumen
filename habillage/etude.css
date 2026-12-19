@@ -22,6 +22,14 @@ html.lv-dp:has(body.plein),html.lv-dp body.plein{overflow:visible}
 html.lv-dp:has(body.plein){scroll-behavior:auto}
 html.lv-dp.lv-dp-fige:has(body.plein){overflow:hidden}
 html.lv-dp body .res-plein.lv-dp-actif{position:absolute}
+/* la barre du haut d'un cours, dessinée hors du cours : un petit cadre fixé
+   en haut, sous le bandeau crème et les fenêtres ; le flou de son fond se
+   pose ici, son document ne voyant pas la page ; elle s'efface en fondu
+   sous le sommaire ouvert */
+html body .lv-barre-f{position:fixed;top:0;left:0;width:100%;height:52px;border:0;z-index:200;display:block;background:transparent;
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);visibility:hidden;opacity:1;transition:opacity .2s}
+html body .lv-barre-f.on{visibility:visible}
+html body .lv-barre-f.on.sous{opacity:0;pointer-events:none}
 html.lv-dp body .et-choix{position:absolute;top:0;right:0;bottom:auto;left:0;min-height:100%;overflow:visible}
 html body.plein::after{content:none;display:none}
 html body.plein .nav-bas,html body.plein #bp-tab{visibility:hidden}
