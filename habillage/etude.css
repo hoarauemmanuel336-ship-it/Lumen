@@ -183,6 +183,64 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-vp-b em{font-style:normal;font-size:9px;letter-spacing:.12em;color:rgba(255,255,255,.3)}
 @media (hover:hover) and (pointer:fine){a.et-vp-b:hover{background:var(--a);color:#000}}
 a.et-vp-b:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+/* La page d'écoute d'un audio (pages/etude.js, LES AUDIOS) : le lecteur de la
+   méditation du jour, le rond crème qui lance la voix entre les deux sauts
+   de partie, la piste marquée à chaque partie et les minutes, avec le nom
+   de la partie en cours entre les deux ; dessous, la liste des parties,
+   dont celle qu'on écoute prend la crème. */
+.et-aup .et-choix-t{color:var(--a)}
+.et-au-l{margin:0 0 14px;font-family:var(--fm);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.et-aup .et-ban-d{font-size:calc(16px*var(--lvz,1))}
+.et-au-lect{display:flex;align-items:center;gap:12px;margin:30px 0 0}
+.et-au-jouer{flex:none;display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;padding:0 0 0 2px;border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf);color:#000;cursor:pointer;transition:background .25s,box-shadow .3s,transform .2s;-webkit-tap-highlight-color:transparent}
+.et-au-jouer svg{width:19px;height:19px}
+.et-aup.joue .et-au-jouer{padding:0}
+@media (hover:hover) and (pointer:fine){.et-au-jouer:hover{background:color-mix(in srgb,var(--a) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--a) 85%,transparent)}}
+.et-au-jouer:focus-visible{outline:1px solid var(--a);outline-offset:3px}
+.et-au-jouer:active{transform:scale(.96)}
+.et-au-ic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0;border:0;background:none;color:rgba(255,255,255,.8);cursor:pointer;text-decoration:none;transition:color .25s;-webkit-tap-highlight-color:transparent}
+.et-au-tele{border:1px solid rgba(255,255,255,.22);width:44px;height:44px;margin-left:4px}
+@media (hover:hover) and (pointer:fine){.et-au-ic:hover{color:var(--a)}.et-au-tele:hover{border-color:var(--a)}}
+.et-au-ic:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+.et-au-piste{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;margin-left:6px}
+.et-au-bw{position:relative}
+.et-au-mq{position:absolute;left:6px;right:6px;top:50%;height:9px;margin-top:-4.5px;pointer-events:none}
+.et-au-mq i{position:absolute;top:0;width:1px;height:9px;background:rgba(255,255,255,.4)}
+.et-au-barre{position:relative;display:block;width:100%;min-width:0;height:24px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;--au-p:0%}
+.et-au-barre::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,var(--h-or-plein,#efe6cf) var(--au-p),rgba(255,255,255,.18) var(--au-p))}
+.et-au-barre::-moz-range-track{height:3px;background:rgba(255,255,255,.18)}
+.et-au-barre::-moz-range-progress{height:3px;background:var(--h-or-plein,#efe6cf)}
+.et-au-barre::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:-5px;border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf)}
+.et-au-barre::-moz-range-thumb{width:13px;height:13px;border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf)}
+.et-au-barre:focus-visible{outline:none}
+.et-au-barre:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(255,255,255,.18)}
+.et-au-temps{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.et-au-t{font-family:var(--fm);font-size:12px;color:rgba(255,255,255,.5);font-variant-numeric:tabular-nums;white-space:nowrap}
+.et-au-nom{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;text-align:center;font-family:var(--fs);font-size:13.5px;color:var(--a)}
+.et-au-rep{margin:18px 0 0;font-family:var(--fs);font-size:calc(14.5px*var(--lvz,1));color:rgba(255,255,255,.6);text-align:center}
+.et-au-rep[hidden]{display:none}
+.et-au-debut{margin-left:6px;padding:0;border:0;background:none;font:inherit;color:var(--a);cursor:pointer}
+.et-au-debut::after{content:' ›'}
+.et-au-pl{list-style:none;margin:34px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.et-au-p{display:flex;align-items:baseline;gap:18px;width:100%;padding:14px 18px;border:0;background:#000;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04);color:#fff;text-align:left;cursor:pointer;transition:background .25s,box-shadow .25s;-webkit-tap-highlight-color:transparent}
+.et-au-pc{flex:none;min-width:3.6em;font-family:var(--fm);font-size:12.5px;font-weight:700;color:rgba(255,255,255,.45);font-variant-numeric:tabular-nums}
+.et-au-pn{flex:1;min-width:0;font-family:var(--fs);font-size:calc(17px*var(--lvz,1));font-weight:700;line-height:1.35;letter-spacing:.02em}
+.et-au-p.ici{box-shadow:inset 0 0 0 .5px var(--a)}
+.et-au-p.ici .et-au-pc,.et-au-p.ici .et-au-pn{color:var(--a)}
+@media (hover:hover) and (pointer:fine){.et-au-p:hover{background:rgba(255,255,255,.045)}}
+.et-au-p:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+/* sur ordinateur, la page d'écoute est à 110 %, la taille du lecteur de la
+   méditation sur l'accueil : une page de vie du site, non une longue lecture
+   (CLAUDE.md, « Taille du texte et zoom ») ; jamais sur téléphone */
+@media (min-width:721px) and (not (pointer:coarse)){.et-aup .et-choix-in{zoom:1.1}}
+@media (max-width:640px){
+  .et-au-lect{flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:24px}
+  .et-au-piste{order:5;flex:1 0 100%;margin:8px 0 0}
+  .et-au-jouer{width:62px;height:62px}
+  .et-au-ic{width:48px;height:48px}
+  .et-au-p{gap:12px;padding:13px 14px}
+  .et-au-pn{font-size:calc(16px*var(--lvz,1))}
+}
 @media (max-width:640px){
   .et-vp{flex-direction:column;align-items:stretch;gap:14px;padding:16px 14px}
   .et-vp-x{gap:12px}

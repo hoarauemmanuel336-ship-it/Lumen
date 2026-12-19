@@ -1103,9 +1103,10 @@ function divisionsDuParcours() {
   return { liste, couleurDe };
 }
 /* Les vues d'ensemble (onglet d'Étude, voir pages/etude.js) : les paires
-   diagramme-vidéo de chaque thème, d'après parcours/diagrammes.json, qui
-   suit le découpage de documentation/diagrammes-videos.md. Chaque fichier
-   de diagramme ou de vidéo nommé se vérifie (nom sûr, un seul usage). */
+   diagramme-vidéo de chaque thème, et l'audio d'une vue quand il est fait,
+   d'après parcours/diagrammes.json, qui suit le découpage de
+   documentation/diagrammes-videos.md. Chaque fichier de diagramme, de vidéo
+   ou d'audio nommé se vérifie (nom sûr, un seul usage). */
 function diagrammesDuParcours() {
   if (!fs.existsSync('parcours/diagrammes.json')) return { blocs: [] };
   const d = JSON.parse(fs.readFileSync('parcours/diagrammes.json', 'utf8'));
@@ -1134,6 +1135,21 @@ function diagrammesDuParcours() {
     if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(p.video)) throw new Error('vidéos : nom de fichier refusé, ' + p.video);
     if (vuesV.has(p.video)) throw new Error('vidéos : fichier nommé deux fois, ' + p.video);
     vuesV.add(p.video);
+  }
+  /* l'audio d'une vue : la voix seule, rangée dans videos/ du coffre (la même
+     que celle de la vidéo, quand elle existe), avec sa durée et ses parties,
+     chacune à son instant, dans l'ordre, la première au début */
+  const vuesA = new Set();
+  for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
+    if (!p.audio) continue;
+    const a = p.audio;
+    if (!a || !/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.mp3$/.test(a.fichier || '')) throw new Error('audios : nom de fichier refusé, ' + JSON.stringify(a));
+    if (vuesA.has(a.fichier)) throw new Error('audios : fichier nommé deux fois, ' + a.fichier);
+    vuesA.add(a.fichier);
+    if (!(a.duree > 0)) throw new Error('audios : durée manquante, ' + a.fichier);
+    const P = a.parties || [];
+    if (!Array.isArray(P) || P.some((x, i) => !Array.isArray(x) || typeof x[1] !== 'string' || !x[1] || !(x[0] >= 0) || x[0] >= a.duree || (i && x[0] <= P[i - 1][0])) || (P.length && P[0][0] !== 0))
+      throw new Error('audios : parties mal formées, ' + a.fichier);
   }
   return d;
 }

@@ -18,7 +18,10 @@ netlify/edge-functions/fichiers.js).
   paire : chacun a alors son sous-dossier dans envoi/. Sa voix
   (« 34-le-dieu-unique.mp3 », même nom que la page) l'accompagne, de la
   même espèce : elle se range à côté d'elle telle quelle, sans
-  compression, pour que le serveur la serve par morceaux.
+  compression, pour que le serveur la serve par morceaux. Une voix peut
+  aussi entrer seule, sans sa vidéo, quand le catalogue la nomme comme
+  l'audio d'une vue (« audio » : { « fichier » … }) : elle s'écoute alors
+  seule dans Étude, et une vidéo faite plus tard la reprend.
 · La méditation du jour écrite par la tâche programmée de Claude (espèce
   « meditation ») va dans meditations/, telle quelle : un fichier
   AAAA-MM-JJ.json, pour aujourd'hui ou demain à La Réunion, avec son titre,
@@ -126,11 +129,14 @@ def video_verifiee(nom, catalogue):
 
 
 def voix_verifiee(f, nom, catalogue):
-    """la voix d'une vidéo n'entre que si sa page (même nom, .html) est nommée
-    au catalogue, et que le fichier est bien un MP3"""
+    """une voix n'entre que si le catalogue la nomme comme l'audio d'une vue
+    (« audio » : { « fichier » … }), qui s'écoute seul dans Étude, ou si sa
+    vidéo (même nom, .html) y est nommée ; et que le fichier est bien un MP3"""
     if not re.fullmatch(NOM[:-len(r'\.html')] + r'\.mp3', nom):
         sys.exit(f'« {nom} » : nom de fichier de voix refusé (lettres, chiffres, points, tirets).')
-    video_verifiee(nom[:-4] + '.html', catalogue)
+    audios = [(p.get('audio') or {}).get('fichier') for b in catalogue.get('blocs', []) for t in b.get('themes', []) for p in t.get('paires', [])]
+    if nom not in audios:
+        video_verifiee(nom[:-4] + '.html', catalogue)
     tete = open(f, 'rb').read(3)
     if tete != b'ID3' and not (tete[0] == 0xFF and tete[1] & 0xE0 == 0xE0):
         sys.exit(f'« {nom} » n’est pas un fichier MP3.')

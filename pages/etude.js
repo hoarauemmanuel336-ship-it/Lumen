@@ -849,7 +849,7 @@ var cssV='html.lv-vues #w>.bh,html.lv-vues #w>.th,html.lv-vues #w>.xw,html.lv-vu
 var stV=document.createElement('style');stV.textContent=cssV;(document.head||document.documentElement).appendChild(stV);
 function escV(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function teinteV(c){var h=String(c||'#e6d0a0').replace('#',''),n=parseInt(h,16);return '--a:'+c+';--r:'+((n>>16)&255)+' '+((n>>8)&255)+' '+(n&255);}
-function faitesV(t){return t.p.filter(function(p){return p.dg||p.v;}).length;}
+function faitesV(t){return t.p.filter(function(p){return p.dg||p.v||p.a;}).length;}
 /* l'étiquette d'un bloc des vues : « Disponible » quand chaque paire a son
    diagramme et sa vidéo ; « Vidéos à venir » quand tous les diagrammes sont
    faits et pas toutes les vidéos (Emmanuel : « prévoir quand tous les
@@ -1205,12 +1205,18 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   }
   /* « #v » : le parcours sur l'onglet des vues d'ensemble ; « #vt/NN » : la
      page des vues du thème NN ; « #d/fichier » : un diagramme ; « #vi/fichier » :
-     une vidéo */
+     une vidéo ; « #au/fichier » : un audio */
   const vuesDuLien=()=>location.hash==='#v';
   function diagrammeDuLien(){
     const m=/^#d\/(.+)$/.exec(location.hash||'');
     if(!m)return '';
     try{const n=decodeURIComponent(m[1]);return /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(n)?n:'';}catch(_){return '';}
+  }
+  /* « #au/fichier » : l'audio d'une vue, seul (voir LES AUDIOS) */
+  function audioDuLien(){
+    const m=/^#au\/(.+)$/.exec(location.hash||'');
+    if(!m)return '';
+    try{const n=decodeURIComponent(m[1]);return /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.mp3$/.test(n)?n:'';}catch(_){return '';}
   }
   function videoDuLien(){
     const m=/^#vi\/(.+)$/.exec(location.hash||'');
@@ -1233,7 +1239,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      nouvel onglet (commun/cadre.js) */
   function liensDe(o){
     const base=location.origin+location.pathname;
-    return {cours:base+'#c/',sujet:base+'#s/',ici:o.genre==='cours'?base+'#c/'+encodeURIComponent(o.fichier):o.genre==='diagramme'?base+'#d/'+encodeURIComponent(o.fichier):o.genre==='video'?base+'#vi/'+encodeURIComponent(o.fichier):base,ancres:o.genre==='cours'};
+    return {cours:base+'#c/',sujet:base+'#s/',ici:o.genre==='cours'?base+'#c/'+encodeURIComponent(o.fichier):o.genre==='diagramme'?base+'#d/'+encodeURIComponent(o.fichier):o.genre==='video'?base+'#vi/'+encodeURIComponent(o.fichier):o.genre==='audio'?base+'#au/'+encodeURIComponent(o.fichier):base,ancres:o.genre==='cours'};
   }
   /* Un coffre qui ne répond pas ne laisse pas tourner le cercle sans fin :
      au bout de vingt-cinq secondes, le contenu dit qu'il n'a pas pu être
@@ -1403,6 +1409,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   function ferme(){
     if(!OUVERT)return;
     if(OUVERT.genre==='video')document.body.classList.remove('et-video');
+    if(OUVERT.genre==='audio'&&OUVERT.quitte)OUVERT.quitte();
     pousse();
     if(OUVERT.doux){try{OUVERT.doux.f.remove();}catch(_){} OUVERT.doux=null;}
     if(OUVERT.genre==='parcours'&&OUVERT.f&&OUVERT.rendu){PARC=OUVERT;PARC.f.style.visibility='hidden';PARC.f.setAttribute('aria-hidden','true');}
@@ -1495,6 +1502,11 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if(vi){
       if(OUVERT&&OUVERT.id==='vi_'+vi)return;
       ferme(); montreVideo(vi); return;
+    }
+    const au=audioDuLien();
+    if(au){
+      if(OUVERT&&OUVERT.id==='au_'+au)return;
+      ferme(); montreAudio(au); return;
     }
     const th=themeDuLien();
     if(th){
@@ -2142,6 +2154,131 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     v.addEventListener('load',fin,{once:true});
     setTimeout(fin,25000);
   }
+  /* ── LES AUDIOS ──
+     Une vue peut avoir son audio : la voix seule, que l'on écoute sans
+     écran (Emmanuel : « mettre uniquement les audio pour l'instant », et
+     garder la possibilité de ne faire que l'audio). C'est la voix même de
+     la vidéo, rangée dans videos/ du coffre et servie par morceaux à
+     /parcours/videos/ (fichiers.js, sertVoix) : une vidéo faite plus tard
+     reprend la même voix. Le catalogue (parcours/diagrammes.json) donne,
+     pour l'audio d'une vue, son fichier, sa durée et ses parties.
+     La page d'écoute reprend le lecteur de la méditation du jour : le rond
+     crème qui lance et arrête la voix, la piste et les minutes, le
+     téléchargement ; la piste porte la marque de chaque partie, et la liste
+     des parties mène à chacune. Chaque appareil garde l'endroit où l'on
+     s'est arrêté, et la page y reprend. Quitter la page arrête la voix. */
+  const IC_AU_JOUER='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>';
+  const IC_AU_PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z" fill="currentColor"/></svg>';
+  const IC_AU_PREC='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 5h2v14H6zM19 5v14L9 12z" fill="currentColor"/></svg>';
+  const IC_AU_SUIV='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M16 5h2v14h-2zM5 5v14l10-7z" fill="currentColor"/></svg>';
+  const IC_AU_TELE='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg>';
+  const minAu=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0');};
+  function ouvreAudio(f){
+    if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.mp3$/.test(f))return;
+    history.pushState(pas('audio'),'','#au/'+encodeURIComponent(f));
+    montre();
+  }
+  function montreAudio(f){
+    let p=null,theme=null;
+    for(const b of VUES_BLOCS())for(const t of b.themes)for(const q of t.paires)if(q.audio&&q.audio.fichier===f){p=q;theme=t;}
+    const A=(p&&p.audio)||{fichier:f,duree:0,parties:[]};
+    const titre=p?p.titre:'Audio', duree=+A.duree||0, P=Array.isArray(A.parties)?A.parties:[];
+    const o={id:'au_'+f,genre:'audio',fichier:f,titre};
+    const d=document.createElement('div');
+    d.className='et-choix et-aup';
+    const marques=duree?P.slice(1).map(x=>'<i style="left:'+(x[0]/duree*100).toFixed(3)+'%"></i>').join(''):'';
+    d.innerHTML='<div class="et-choix-in"><div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
+      +'<p class="et-au-l">Audio'+(theme?' · thème '+esc(theme.n):'')+'</p>'
+      +'<h2 class="et-choix-t">'+esc(titre)+'</h2>'+(p&&p.desc?'<p class="et-ban-d">'+esc(p.desc)+'</p>':'')+'</div>'
+      +'<div class="et-au-lect">'
+      +'<button type="button" class="et-au-ic et-au-prec" aria-label="Partie précédente" title="Partie précédente">'+IC_AU_PREC+'</button>'
+      +'<button type="button" class="et-au-jouer" aria-label="Écouter">'+IC_AU_JOUER+'</button>'
+      +'<button type="button" class="et-au-ic et-au-suiv" aria-label="Partie suivante" title="Partie suivante">'+IC_AU_SUIV+'</button>'
+      +'<div class="et-au-piste"><div class="et-au-bw"><span class="et-au-mq">'+marques+'</span><input type="range" class="et-au-barre" min="0" max="'+Math.round(duree)+'" step="1" value="0" aria-label="Avancer dans l’audio"></div>'
+      +'<span class="et-au-temps"><span class="et-au-t et-au-ici">0:00</span><span class="et-au-t et-au-nom"></span><span class="et-au-t et-au-tout">'+minAu(duree)+'</span></span></div>'
+      +'<a class="et-au-ic et-au-tele" href="/parcours/videos/'+encodeURIComponent(f)+'" download="'+esc(titre)+'.mp3" aria-label="Télécharger l’audio" title="Télécharger">'+IC_AU_TELE+'</a>'
+      +'</div>'
+      +'<p class="et-au-rep" hidden></p>'
+      +(P.length?'<ol class="et-au-pl">'+P.map((x,i)=>'<li><button type="button" class="et-au-p" data-t="'+(+x[0])+'"><span class="et-au-pc">'+minAu(x[0])+'</span><span class="et-au-pn">'+esc(x[1])+'</span></button></li>').join('')+'</ol>':'')
+      +'<audio class="et-au-a" preload="none" src="/parcours/videos/'+encodeURIComponent(f)+'"></audio>'
+      +'</div>';
+    const a=d.querySelector('.et-au-a'), bJ=d.querySelector('.et-au-jouer'), barre=d.querySelector('.et-au-barre');
+    const ici=d.querySelector('.et-au-ici'), tout=d.querySelector('.et-au-tout'), nom=d.querySelector('.et-au-nom'), rep=d.querySelector('.et-au-rep');
+    const lignes=[].slice.call(d.querySelectorAll('.et-au-p'));
+    const CLE='lv-au:'+f;
+    let glisse=false, attendu=null, garde=0;
+    const fin=()=>barre.max>0?+barre.max:duree;
+    const partieDe=s=>{let k=0;for(let i=0;i<P.length;i++)if(s>=P[i][0]-0.05)k=i;return k;};
+    function remplit(s){
+      barre.style.setProperty('--au-p',(fin()>0?s/fin()*100:0)+'%');
+      ici.textContent=minAu(s);
+      if(P.length){const k=partieDe(s);nom.textContent=P[k][1];lignes.forEach((l,i)=>l.classList.toggle('ici',i===k));}
+    }
+    function etat(){
+      const joue=!a.paused&&!a.ended;
+      bJ.innerHTML=joue?IC_AU_PAUSE:IC_AU_JOUER;
+      bJ.setAttribute('aria-label',joue?'Pause':'Écouter');
+      d.classList.toggle('joue',joue);
+    }
+    /* l'endroit où l'on s'est arrêté, gardé sur l'appareil */
+    function retient(){
+      const s=attendu!=null?attendu:a.currentTime;
+      try{ if(s>15&&s<fin()-20)localStorage.setItem(CLE,JSON.stringify({t:Math.round(s),q:Date.now()})); else localStorage.removeItem(CLE);}catch(_){}
+    }
+    function va(s){
+      s=Math.max(0,Math.min(fin()||s,s));
+      if(a.readyState>=1){try{a.currentTime=s;}catch(_){}} else attendu=s;
+      barre.value=Math.round(s); remplit(s);
+    }
+    function lance(){
+      if('mediaSession' in navigator&&window.MediaMetadata){
+        try{navigator.mediaSession.metadata=new MediaMetadata({title:titre,artist:'Lumen Veritatis · La foi catholique',album:theme?theme.titre:'Étude'});}catch(_){}
+      }
+      a.play().catch(()=>{});
+    }
+    bJ.addEventListener('click',()=>{ if(a.paused||a.ended)lance(); else a.pause(); });
+    const prec=()=>{const s=attendu!=null?attendu:a.currentTime,k=partieDe(s);va(s-P[k][0]>3||k===0?P[k][0]:P[k-1][0]);};
+    const suiv=()=>{const k=partieDe(attendu!=null?attendu:a.currentTime);if(k<P.length-1)va(P[k+1][0]);};
+    d.querySelector('.et-au-prec').addEventListener('click',()=>{if(P.length)prec();else va(a.currentTime-15);});
+    d.querySelector('.et-au-suiv').addEventListener('click',()=>{if(P.length)suiv();else va(a.currentTime+30);});
+    lignes.forEach(l=>l.addEventListener('click',()=>{va(+l.getAttribute('data-t'));if(a.paused)lance();}));
+    a.addEventListener('play',etat); a.addEventListener('pause',()=>{etat();retient();}); a.addEventListener('ended',etat);
+    a.addEventListener('loadedmetadata',()=>{
+      if(isFinite(a.duration)&&a.duration>0){barre.max=Math.round(a.duration);tout.textContent=minAu(a.duration);}
+      if(attendu!=null){try{a.currentTime=attendu;}catch(_){} attendu=null;}
+    });
+    a.addEventListener('timeupdate',()=>{
+      if(glisse)return;
+      barre.value=Math.round(a.currentTime); remplit(a.currentTime);
+      if(Date.now()-garde>5000){garde=Date.now();retient();}
+    });
+    /* l'écoute finie, l'audio revient au début, à l'arrêt, et l'appareil oublie la place */
+    a.addEventListener('ended',()=>{try{a.currentTime=0;}catch(_){} barre.value=0; remplit(0); try{localStorage.removeItem(CLE);}catch(_){}});
+    barre.addEventListener('input',()=>{glisse=true;remplit(+barre.value);});
+    barre.addEventListener('change',()=>{glisse=false;va(+barre.value);});
+    /* l'écran verrouillé et les écouteurs commandent aussi la voix */
+    if('mediaSession' in navigator){
+      const ms=navigator.mediaSession,ac=(n,fn)=>{try{ms.setActionHandler(n,fn);}catch(_){}};
+      ac('play',lance); ac('pause',()=>a.pause());
+      ac('seekbackward',()=>va(a.currentTime-15)); ac('seekforward',()=>va(a.currentTime+30));
+      ac('previoustrack',P.length?prec:null); ac('nexttrack',P.length?suiv:null);
+      ac('seekto',e=>{if(e&&isFinite(e.seekTime))va(e.seekTime);});
+    }
+    /* la reprise : la page s'ouvre là où l'on s'était arrêté, et le dit */
+    let r=null; try{r=JSON.parse(localStorage.getItem(CLE)||'null');}catch(_){}
+    if(r&&r.t>15&&(!duree||r.t<duree-20)){
+      va(r.t);
+      rep.innerHTML='L’écoute reprend à '+minAu(r.t)+'. <button type="button" class="et-au-debut">Reprendre au début</button>';
+      rep.hidden=false;
+      rep.querySelector('.et-au-debut').addEventListener('click',()=>{va(0);rep.hidden=true;try{localStorage.removeItem(CLE);}catch(_){}});
+    } else remplit(0);
+    o.quitte=()=>{ retient(); try{a.pause();}catch(_){} if('mediaSession' in navigator){try{navigator.mediaSession.metadata=null;}catch(_){}} };
+    o.code='<h1>'+esc(titre)+'</h1>'+(theme?'<p>Audio du thème « '+esc(theme.titre)+' » d’Étude.</p>':'')+(p&&p.desc?'<p>'+esc(p.desc)+'</p>':'')+(P.length?'<ol>'+P.map(x=>'<li>'+esc(x[1])+' ('+minAu(x[0])+')</li>').join('')+'</ol>':'');
+    o.f=d;
+    OUVERT=o;
+    acts.parentNode.insertBefore(d,attente||acts);
+    finQuandPolices(o);
+  }
   function versParcours(){
     if(dIci()&&history.state.etude==='vues'&&vuesDuLien()){history.back();return;}
     history.replaceState(surPlace(null),'',location.pathname+location.search);
@@ -2153,12 +2290,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     try{o.f.contentWindow.postMessage({lvMode:vuesDuLien()?'vues':'cours'},'*');}catch(_){}
   }
   /* la page des vues d'un thème : ses vues, et pour chacune le choix du
-     diagramme ou de la vidéo ; ce qui n'est pas encore fait reste éteint.
+     diagramme, de la vidéo ou de l'audio ; ce qui n'est pas encore fait reste éteint.
      Elle garde la couleur d'accent du site, la crème, et non la couleur du
      bloc (Emmanuel : « ne met pas de couleur mais la couleur d'accent du
      site »), comme le parcours lui-même. */
   const ICONE_CAMERA='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
   const ICONE_DIAGRAMME='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="7" height="5"/><rect x="14" y="3.5" width="7" height="5"/><rect x="8.5" y="15.5" width="7" height="5"/><path d="M6.5 8.5v3.5h11V8.5M12 12v3.5"/></svg>';
+  const ICONE_CASQUE='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6.5" rx="1.4"/><rect x="16.5" y="14" width="4" height="6.5" rx="1.4"/></svg>';
   const VUES_BLOCS=()=>(typeof DIAGRAMMES==='object'&&DIAGRAMMES&&DIAGRAMMES.blocs)||[];
   function trouveTheme(n){for(const b of VUES_BLOCS())for(const t of b.themes)if(t.n===n)return {b,t};return null;}
   function vueThemeDuLien(){
@@ -2179,15 +2317,15 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       :'<span class="et-vp-b off" aria-disabled="true">'+ic+'<span>'+lib+'</span><em>à venir</em></span>';
     d.innerHTML='<div class="et-choix-in"><div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
       +'<h2 class="et-choix-t">'+esc(t.titre)+'</h2>'+(t.d?'<p class="et-ban-d">'+esc(t.d)+'</p>':'')+'</div>'
-      +'<ol class="et-vpl">'+t.paires.map((p,i)=>'<li class="et-vp'+(p.diagramme||p.video?'':' avenir')+'"><div class="et-vp-x"><span class="et-vp-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-vp-tx"><span class="et-vp-n">'+esc(p.titre)+'</span>'+(p.desc?'<span class="et-vp-d">'+esc(p.desc)+'</span>':'')+'</span></div>'
-        +'<div class="et-vp-bs">'+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+'</div></li>').join('')
+      +'<ol class="et-vpl">'+t.paires.map((p,i)=>'<li class="et-vp'+(p.diagramme||p.video||p.audio?'':' avenir')+'"><div class="et-vp-x"><span class="et-vp-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-vp-tx"><span class="et-vp-n">'+esc(p.titre)+'</span>'+(p.desc?'<span class="et-vp-d">'+esc(p.desc)+'</span>':'')+'</span></div>'
+        +'<div class="et-vp-bs">'+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+(p.audio?bouton(p.audio.fichier,'Audio',ICONE_CASQUE,'data-a'):'')+'</div></li>').join('')
       +'</ol></div>';
     d.addEventListener('click',ev=>{
       const a=ev.target.closest&&ev.target.closest('a.et-vp-b');
       if(!a)return;
       ev.preventDefault();
-      const f=a.getAttribute('data-d'),v=a.getAttribute('data-v');
-      if(f)ouvreDiagramme(f); else if(v)ouvreVideo(v); else avis('Les vidéos arrivent bientôt.');
+      const f=a.getAttribute('data-d'),v=a.getAttribute('data-v'),au=a.getAttribute('data-a');
+      if(f)ouvreDiagramme(f); else if(v)ouvreVideo(v); else if(au)ouvreAudio(au); else avis('Les vidéos arrivent bientôt.');
     });
     o.code='<h1>'+esc(t.titre)+'</h1>'+(t.d?'<p>'+esc(t.d)+'</p>':'')+'<ol>'+t.paires.map(p=>'<li>'+esc(p.titre)+(p.desc?' : '+esc(p.desc):'')+'</li>').join('')+'</ol>';
     o.f=d;
@@ -2198,7 +2336,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   /* le catalogue des vues d'ensemble, tel que le parcours le dessine */
   function donneesVues(){
     const B=(typeof DIAGRAMMES==='object'&&DIAGRAMMES&&DIAGRAMMES.blocs)||[];
-    return JSON.stringify(B.map(b=>({nom:b.nom,c:b.couleur,th:b.themes.map(t=>({n:t.n,ti:t.titre,p:t.paires.map(p=>({ti:p.titre,d:p.desc||'',dg:p.diagramme||'',v:p.video||''}))}))}))).replace(/</g,'\\u003c');
+    return JSON.stringify(B.map(b=>({nom:b.nom,c:b.couleur,th:b.themes.map(t=>({n:t.n,ti:t.titre,p:t.paires.map(p=>({ti:p.titre,d:p.desc||'',dg:p.diagramme||'',v:p.video||'',a:p.audio?p.audio.fichier:''}))}))}))).replace(/</g,'\\u003c');
   }
   /* les grandes parties du parcours, telles que le parcours les dessine */
   function donneesDivisions(){
@@ -2249,12 +2387,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if(/^#c\//.test(h)){const f=fichierDuLien();return f&&typeof THEMES_COURS==='object'&&THEMES_COURS[f]?{h:'#t/'+encodeURIComponent(f),g:'choix'}:{h:'',g:null};}
     if(/^#d\//.test(h)){const f=diagrammeDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.diagramme===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
     if(/^#vi\//.test(h)){const f=videoDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.video===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
+    if(/^#au\//.test(h)){const f=audioDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.audio&&p.audio.fichier===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
     if(/^#vt\//.test(h))return {h:'#v',g:'vues'};
     return {h:'',g:null};
   }
   function retour(){
     if(horsParcours()){
-      if(dIci()&&['cours','choix','vues','diagramme','video'].indexOf(history.state.etude)>=0){history.back();return;}
+      if(dIci()&&['cours','choix','vues','diagramme','video','audio'].indexOf(history.state.etude)>=0){history.back();return;}
       const p=parentDuLien();
       history.replaceState(surPlace(p.g),'',location.pathname+location.search+p.h);
       montre();return;

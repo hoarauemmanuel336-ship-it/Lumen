@@ -740,7 +740,45 @@
        "titre": "Le Dieu unique",
        "diagramme": "34-le-dieu-unique.html",
        "video": null,
-       "desc": "Le Dieu unique, son Nom, ce qu’il est et ses attributs."
+       "desc": "Le Dieu unique, son Nom, ce qu’il est et ses attributs.",
+       "audio": {
+        "fichier": "34-le-dieu-unique.mp3",
+        "duree": 1151.5,
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          70.02,
+          "Un seul Dieu"
+         ],
+         [
+          234.32,
+          "Un Nom donné"
+         ],
+         [
+          454.22,
+          "Celui qui est"
+         ],
+         [
+          554.23,
+          "Ce que Dieu est"
+         ],
+         [
+          785.59,
+          "Dieu est amour"
+         ],
+         [
+          966.75,
+          "Au-delà de tout, au plus intime de tout"
+         ],
+         [
+          1079.77,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Il n’y a qu’un seul Dieu. La vue montre ce que l’Écriture révèle de lui : son Nom, ce qu’il est, et ses attributs, sa sainteté, sa science, sa toute-puissance et son amour."
@@ -1646,7 +1684,49 @@
        "titre": "La prière",
        "diagramme": "94-la-priere.html",
        "video": null,
-       "desc": "Ce qu’est la prière, la Bible, les façons de prier, le Notre Père et le combat."
+       "desc": "Ce qu’est la prière, la Bible, les façons de prier, le Notre Père et le combat.",
+       "audio": {
+        "fichier": "94-la-priere.mp3",
+        "duree": 1511.84,
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          80.18,
+          "Une rencontre"
+         ],
+         [
+          299.08,
+          "L’école d’Israël"
+         ],
+         [
+          484.32,
+          "Jésus prie"
+         ],
+         [
+          740.32,
+          "Ce que la prière dit à Dieu"
+         ],
+         [
+          863.64,
+          "Les manières de prier"
+         ],
+         [
+          1116.56,
+          "Le Notre Père"
+         ],
+         [
+          1309.34,
+          "Le combat de la prière"
+         ],
+         [
+          1451.08,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Prier, c’est entrer en relation avec Dieu. La vue montre ce qu’est la prière, comment la Bible la fait découvrir, les manières de prier, le Notre Père et le combat de la prière."
