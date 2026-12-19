@@ -713,6 +713,12 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
 +'#w .lv-ong a:not(.on):hover{color:#fff}'
 +'#w .lv-ong+.lv-rep{margin-top:24px}'
 +'#w .lv-be.ok{color:var(--a)}#w .lv-be.part{color:rgba(255,255,255,.7)}#w .lv-be.avenir{color:rgba(255,255,255,.35)}#w .lv-be:empty{display:none}'
++'#w .lv-bk{flex:none;display:inline-flex;align-items:center;gap:10px}'
++'#w .lv-bki{display:inline-flex;align-items:center;gap:4px;font:500 12px/1 "EB Garamond",Georgia,serif;font-variant-numeric:tabular-nums;letter-spacing:.02em}'
++'#w .lv-bki svg{flex:none;display:block}'
++'#w .lv-bki b{font-weight:600}'
++'#w .lv-bki.fait{color:#fff}#w .lv-bki.cours{color:rgba(255,255,255,.7)}#w .lv-bki.avenir{color:rgba(255,255,255,.25)}'
++'@media (max-width:640px){#w .lv-bk{gap:7px}#w .lv-bki{gap:3px;font-size:11px}#w .lv-bki svg{width:13px;height:13px}}'
 +'#w .lv-dv{display:flex;align-items:center;gap:14px;margin:64px 0 12px;padding:0 12px}'
 +'#w .lv-dv.lv-d1{margin-top:36px}'
 +'#w .lv-dv+.bh.lv-b.lv-premier{margin-top:0}'
@@ -850,14 +856,31 @@ var stV=document.createElement('style');stV.textContent=cssV;(document.head||doc
 function escV(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function teinteV(c){var h=String(c||'#e6d0a0').replace('#',''),n=parseInt(h,16);return '--a:'+c+';--r:'+((n>>16)&255)+' '+((n>>8)&255)+' '+(n&255);}
 function faitesV(t){return t.p.filter(function(p){return p.dg||p.v||p.a;}).length;}
-/* l'étiquette d'un bloc des vues : « Disponible » quand chaque paire a son
-   diagramme et sa vidéo ; « Vidéos à venir » quand tous les diagrammes sont
-   faits et pas toutes les vidéos (Emmanuel : « prévoir quand tous les
-   diagrammes seront faits et pas les vidéos ») ; sinon « En partie », avec
-   les thèmes dont tous les diagrammes sont faits, ou « À venir » */
-function etiquetteV(b){var L=b.th.length,n=b.th.filter(function(t){return t.p.every(function(p){return p.dg;});}).length,
-vid=b.th.every(function(t){return t.p.every(function(p){return p.v;});}),un=b.th.some(function(t){return faitesV(t);});
-return n===L?(vid?'<span class="lv-be ok">Disponible</span>':'<span class="lv-be part">Vidéos à venir</span>'):un?'<span class="lv-be part">En partie · '+n+'/'+L+'</span>':'<span class="lv-be avenir">À venir</span>';}
+/* ── L'ÉTIQUETTE D'UN BLOC DES VUES ──
+   Elle dit, pour tous les états possibles, où en sont les trois sortes de
+   vues du bloc : les diagrammes, les vidéos et les audios (Emmanuel :
+   « prévoir les choses qui peuvent se passer, en cours, à venir, vraiment
+   pour tous les états possibles, audio et vidéo »). Une sorte est faite
+   pour un thème quand chacune de ses paires l'a ; pour le bloc, elle est
+   « faite » quand tous ses thèmes l'ont, « à venir » quand aucune paire ne
+   l'a, « en cours » entre les deux, avec le nombre de thèmes qui l'ont.
+   « Disponible » quand les trois sont faites, « À venir » quand rien n'est
+   fait ; entre les deux, trois repères seuls (diagramme, casque, caméra),
+   sans mot (Emmanuel : « les icônes suffisent ») : un repère allumé avec sa
+   coche pour ce qui est fait, le nombre de thèmes pour ce qui est en cours,
+   un repère éteint pour ce qui est à venir. Les repères
+   sont blancs, non crème (Emmanuel : « blanc, pas couleur d'accent »). */
+var IC_DIA_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="7" height="5"/><rect x="14" y="3.5" width="7" height="5"/><rect x="8.5" y="15.5" width="7" height="5"/><path d="M6.5 8.5v3.5h11V8.5M12 12v3.5"/></svg>';
+var IC_CAM_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
+var IC_AUD_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6.5" rx="1.4"/><rect x="16.5" y="14" width="4" height="6.5" rx="1.4"/></svg>';
+function etatSorte(b,k){var L=b.th.length,pl=b.th.filter(function(t){return t.p.length&&t.p.every(function(p){return p[k];});}).length,
+un=b.th.some(function(t){return t.p.some(function(p){return p[k];});});return {e:pl===L?'fait':un?'cours':'avenir',n:pl,L:L};}
+function etiquetteV(b){var S=[['dg','Diagrammes',IC_DIA_P],['a','Audios',IC_AUD_P],['v','Vidéos',IC_CAM_P]].map(function(x){var e=etatSorte(b,x[0]);e.nom=x[1];e.ic=x[2];return e;});
+if(S.every(function(e){return e.e==='fait';}))return '<span class="lv-be ok">Disponible</span>';
+if(S.every(function(e){return e.e==='avenir';}))return '<span class="lv-be avenir">À venir</span>';
+var dit=S.map(function(e){return e.nom+(e.e==='fait'?' : faits':e.e==='avenir'?' : à venir':' : '+e.n+' thème'+(e.n>1?'s':'')+' sur '+e.L);}).join(', ');
+return '<span class="lv-bk" role="img" aria-label="'+escV(dit)+'" title="'+escV(dit)+'">'
++S.map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='fait'?'<b>✓</b>':e.e==='cours'?'<b>'+e.n+'/'+e.L+'</b>':'')+'</span>';}).join('')+'</span>';}
 function construitV(){if(VV)return VV;var W=document.querySelector('#w'),O=W&&W.querySelector('.lv-ong');if(!O)return null;
 var h='';VUES.forEach(function(b,i){var L=b.th.length,et=etiquetteV(b);
 DIVS.forEach(function(d,k){if(d.n===i)h+=enteteDiv(d,k);});
@@ -1744,6 +1767,26 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
          de la page du parcours ») : les titres des sections en blanc, leur
          numéro et son cadre à l'accent crème */
       { const k2=doc.lastIndexOf('</body>'),t2='<style>.sec.col .sct{color:#fff!important}</style>'; doc=k2<0?doc+t2:doc.slice(0,k2)+t2+doc.slice(k2); }
+      /* ── LE CADRE DU TITRE D'UN DIAGRAMME ──
+         La bannière en tête d'un diagramme est celle du choix des cours, de
+         la page des vues et de la page d'écoute (Emmanuel : « ce cadre doit
+         être constant avec diagramme et cours ») : le seul titre, en blanc,
+         dans la police, la taille et l'espacement de ces pages, sous les
+         mêmes coins d'équerre, à la même largeur et à la même hauteur dans la page ; ni sous-titre ni
+         explication qui se déplie (Emmanuel : « titre seul »). Le diagramme
+         est zoomé dans Étude (o.zoom) : chaque mesure se divise par ce zoom
+         pour que la bannière ait à l'écran la taille exacte des autres pages.
+         La flèche « tout ouvrir ou tout replier » se place dans la bannière,
+         comme sur le choix des cours. Le fichier du diagramme reste tel quel. */
+      { const iz=1/(o.zoom||1),px=n=>(n*iz).toFixed(2)+'px';
+        const t3='<style>@font-face{font-family:\'LV Inter\';font-weight:700;font-display:block;src:url(/polices-cours/6d64d0d5c48af00f7a8eb1fc.woff2) format(\'woff2\')}'
+          +'#w>.bnr{max-width:'+px(812)+';margin:'+px(29)+' auto 0;padding:'+px(40)+' '+px(28)+' '+px(34)+';pointer-events:none;background:none!important;box-shadow:none!important}'
+          +'#w>.bnr>.bnr-sst,#w>.bnr>.xw,#w>.bnr>.sgn{display:none!important}'
+          +'#w>.bnr>.bnr-tit{font-family:\'LV Inter\',\'Inter\',\'Helvetica Neue\',Arial,sans-serif;font-weight:700;font-size:'+px(30)+';line-height:1.25;letter-spacing:.16em;text-indent:0;padding:0 '+px(48)+';color:#fff;text-shadow:none!important}'
+          +'#w>.bnr>.bcn{width:'+px(16)+';height:'+px(16)+';border-color:rgba(255,255,255,.3)!important}'
+          +'#w>.glb{top:calc('+px(32)+' + '+px(29)+' + '+px(16)+');right:calc(50% - '+px(406)+' + '+px(16)+');width:'+px(40)+';height:'+px(40)+';font-size:'+px(60)+'}'
+          +'@media (max-width:639.98px){#w>.bnr{max-width:none;margin-top:8px;padding:34px 18px 28px}#w>.bnr>.bnr-tit{font-size:22px;padding:0 40px}#w>.bnr>.bcn{width:16px;height:16px}#w>.glb{top:40px;right:28px;width:44px;height:44px;font-size:40px}}</style>';
+        const k3=doc.lastIndexOf('</body>'); doc=k3<0?doc+t3:doc.slice(0,k3)+t3+doc.slice(k3); }
       doc=doc.replace('<head>',()=>'<head><style>'+(o.zoom!==1?'html{zoom:'+o.zoom+'}':'')+(surPC()?'':':root{--dz:'+(poseRang({},'cours',rangSite()).taille*TEXTE_DIAGRAMME_TEL*surplusTel()).toFixed(3)+'!important}')+'.xpl{font-size:calc(20.5px * var(--z))!important}'+'.xpl p,.xpl li,.crd-d{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}</style>');
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
@@ -2230,7 +2273,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     d.className='et-choix et-aup';
     const marques=duree?P.slice(1).map(x=>'<i style="left:'+(x[0]/duree*100).toFixed(3)+'%"></i>').join(''):'';
     d.innerHTML='<div class="et-choix-in"><div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
-      +'<h2 class="et-choix-t">'+esc(titre)+'</h2>'+(theme&&theme.d?'<p class="et-ban-d">'+esc(theme.d)+'</p>':'')+'</div>'
+      +'<h2 class="et-choix-t">'+esc(titre)+'</h2></div>'
       +'<div class="et-au-lect">'
       +'<button type="button" class="et-au-ic et-au-prec" aria-label="Partie précédente" title="Partie précédente">'+IC_AU_PREC+'</button>'
       +'<button type="button" class="et-au-jouer" aria-label="Écouter">'+IC_AU_JOUER+'</button>'
@@ -2485,10 +2528,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     try{o.f.contentWindow.postMessage({lvMode:vuesDuLien()?'vues':'cours'},'*');}catch(_){}
   }
   /* la page des vues d'un thème : ses vues, et pour chacune le choix du
-     diagramme, de la vidéo ou de l'audio ; ce qui n'est pas encore fait reste éteint.
-     Elle garde la couleur d'accent du site, la crème, et non la couleur du
-     bloc (Emmanuel : « ne met pas de couleur mais la couleur d'accent du
-     site »), comme le parcours lui-même. */
+     diagramme, de la vidéo ou de l'audio ; ce qui n'est pas encore fait reste
+     éteint, avec « à venir », l'audio comme le reste, pour que chaque vue
+     montre ses trois boutons quel que soit son état.
+     Elle garde la couleur d'accent du site, la crème, pour les numéros des
+     vues, et non la couleur du bloc (Emmanuel : « ne met pas de couleur mais
+     la couleur d'accent du site »), comme le parcours lui-même ; son titre et
+     ses boutons sont blancs (habillage/etude.css). */
   const ICONE_CAMERA='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
   const ICONE_DIAGRAMME='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="7" height="5"/><rect x="14" y="3.5" width="7" height="5"/><rect x="8.5" y="15.5" width="7" height="5"/><path d="M6.5 8.5v3.5h11V8.5M12 12v3.5"/></svg>';
   const ICONE_CASQUE='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6.5" rx="1.4"/><rect x="16.5" y="14" width="4" height="6.5" rx="1.4"/></svg>';
@@ -2513,7 +2559,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     d.innerHTML='<div class="et-choix-in"><div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
       +'<h2 class="et-choix-t">'+esc(t.titre)+'</h2>'+(t.d?'<p class="et-ban-d">'+esc(t.d)+'</p>':'')+'</div>'
       +'<ol class="et-vpl">'+t.paires.map((p,i)=>'<li class="et-vp'+(p.diagramme||p.video||p.audio?'':' avenir')+'"><div class="et-vp-x"><span class="et-vp-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-vp-tx"><span class="et-vp-n">'+esc(p.titre)+'</span>'+(p.desc?'<span class="et-vp-d">'+esc(p.desc)+'</span>':'')+'</span></div>'
-        +'<div class="et-vp-bs">'+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+(p.audio?bouton(p.audio.fichier,'Audio',ICONE_CASQUE,'data-a'):'')+'</div></li>').join('')
+        +'<div class="et-vp-bs">'+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+bouton(p.audio?p.audio.fichier:'','Audio',ICONE_CASQUE,'data-a')+'</div></li>').join('')
       +'</ol></div>';
     d.addEventListener('click',ev=>{
       const a=ev.target.closest&&ev.target.closest('a.et-vp-b');
