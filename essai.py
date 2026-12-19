@@ -1,0 +1,54 @@
+import sys, subprocess, time, traceback
+from playwright.sync_api import sync_playwright
+S=subprocess.Popen([sys.executable,'serveur.py','8784','site']); time.sleep(1.5)
+OUT=[]
+def dit(*a):
+    l=' '.join(str(x) for x in a); print(l, flush=True); OUT.append(l)
+FORCE="(function(){var m=window.matchMedia.bind(window);window.matchMedia=function(q){if(/pointer:\\s*coarse/.test(q)&&!/not/.test(q))return {matches:true,media:q,addListener:function(){},removeListener:function(){},addEventListener:function(){},removeEventListener:function(){}};return m(q);};})();"
+def etat(pg):
+    fr=[]
+    for f in pg.frames[1:]:
+        try: fr.append(f.evaluate("[Math.round(scrollY),Math.round(pageYOffset),innerHeight,document.documentElement.scrollTop]"))
+        except Exception as e: fr.append('x')
+    return pg.evaluate("[Math.round(scrollY),document.documentElement.scrollHeight,innerHeight,document.documentElement.className]"), fr
+def barre(fr): return fr.evaluate("()=>{const b=document.querySelector('#barre');if(!b)return null;const r=b.getBoundingClientRect();return [Math.round(r.top),getComputedStyle(b).opacity]}")
+def essai(p,nom):
+    dit('=====',nom)
+    b=getattr(p,nom).launch()
+    c=b.new_context(viewport={'width':390,'height':760},is_mobile=(nom!='firefox'),has_touch=True,device_scale_factor=2)
+    pg=c.new_page(); pg.add_init_script(FORCE)
+    pg.route('**/api/**',lambda r:r.fulfill(status=404))
+    pg.on('pageerror',lambda e: dit('ERREUR PAGE',str(e)[:300]))
+    pg.goto('http://localhost:8784/etude.html'); pg.wait_for_timeout(6000)
+    dit('ua',pg.evaluate('navigator.userAgent'))
+    dit('parcours',etat(pg))
+    fr=pg.frames[-1]
+    dit('proprietes', fr.evaluate("['innerHeight','pageYOffset','scrollY'].map(k=>{var d=Object.getOwnPropertyDescriptor(window,k);return k+':'+(d?(d.get?'get':'val')+(d.configurable?'/conf':'/fige'):'absent')}).join(' ')"), fr.evaluate("!!window.__lvVV"))
+    pg.mouse.move(200,500); pg.mouse.wheel(0,500); pg.wait_for_timeout(1200); dit('molette sur le cadre',etat(pg))
+    pg.evaluate("window.scrollTo(0,300)"); pg.wait_for_timeout(800); dit('page à 300',etat(pg))
+    pg.evaluate("location.hash='#c/01-la-revelation.html'"); pg.wait_for_timeout(9000); dit('cours',etat(pg))
+    fr=pg.frames[-1]
+    pg.evaluate("window.scrollTo(0,2500)"); pg.wait_for_timeout(1500); dit('cours à 2500',etat(pg),'barre',barre(fr))
+    dit('rect', fr.evaluate("()=>{const e=document.querySelector('#w')||document.body;const r=e.getBoundingClientRect();return [Math.round(r.top),Math.round(r.height)]}"), 'point', fr.evaluate("()=>{const e=document.elementFromPoint(195,300);return e&&e.tagName}"))
+    fr.evaluate("()=>document.querySelector('#barre .bh-som').click()"); pg.wait_for_timeout(900)
+    dit('sommaire', fr.evaluate("()=>{const s=document.querySelector('#som'),r=s.getBoundingClientRect();return [s.classList.contains('on'),Math.round(r.top),Math.round(r.height),innerHeight]}"), pg.evaluate("document.documentElement.className"))
+    pg.mouse.move(350,500); pg.mouse.wheel(0,300); pg.wait_for_timeout(700); dit('page figée (doit rester 2500)',pg.evaluate('Math.round(scrollY)'))
+    fr.evaluate("()=>{const a=[...document.querySelectorAll('#som .sl:not([hidden]) > .se.lv-l')][3];a.click();}"); pg.wait_for_timeout(2500)
+    dit('leçon 4',etat(pg),'barre',barre(fr),fr.evaluate("document.querySelector('.bh-page').textContent"))
+    pg.evaluate("window.scrollTo(0,3000)"); pg.wait_for_timeout(2500); dit('leçon 4 à 3000',etat(pg),'barre',barre(fr))
+    pg.set_viewport_size({'width':390,'height':830}); pg.wait_for_timeout(1500); dit('fenêtre 830',etat(pg),'barre',barre(fr))
+    pg.reload(); pg.wait_for_timeout(10000); dit('rechargé (place gardée ?)',etat(pg))
+    pg.go_back(); pg.wait_for_timeout(3000); dit('retour',etat(pg))
+    pg.goto('http://localhost:8784/etude.html#d/01-la-revelation.html'); pg.wait_for_timeout(8000); dit('diagramme',etat(pg))
+    fr=pg.frames[-1]
+    fr.evaluate("()=>{[...document.querySelectorAll('.sec .sch')].slice(0,3).forEach(x=>x.click());}"); pg.wait_for_timeout(1800); dit('sections ouvertes',etat(pg))
+    pg.evaluate("window.scrollTo(0,1100)"); pg.wait_for_timeout(1500)
+    dit('titres collants', fr.evaluate("()=>[...document.querySelectorAll('.sec.ouv>.sch')].map(e=>[Math.round(e.getBoundingClientRect().top),getComputedStyle(e).opacity])"))
+    b.close()
+try:
+    with sync_playwright() as p:
+        for nom in sys.argv[1:]:
+            try: essai(p,nom)
+            except Exception as e: dit('ECHEC',nom,traceback.format_exc()[-900:])
+finally:
+    S.terminate(); open('resultats.txt','w',encoding='utf8').write('\n'.join(OUT)+'\n')
