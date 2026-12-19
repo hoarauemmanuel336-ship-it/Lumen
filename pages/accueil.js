@@ -1010,23 +1010,25 @@
     function fermeF() { if (fen) { fen.parentNode.removeChild(fen); fen = null; document.documentElement.style.overflow = ''; } document.removeEventListener('keydown', echap); }
     function echap(ev) { if (ev.key === 'Escape') fermeF(); }
     /* la feuille des deux choix, la même que celle des audios d'Étude */
-    function ouvreF() {
-      fermeF();
+    function ouvreF(maj) {
       var enCours = MED_EN_COURS[j], taille = medMo(MED_TAILLE[j]), gardee = !!MED.gardees[j];
       function rang(cls, ic, lib, pr, act) {
         return '<button type="button" class="choix' + cls + '"' + (act ? ' data-act="' + act + '"' : '') + '><span class="cx-ic">' + ic + '</span><span>' + lib + '</span>' + (pr ? '<i' + (act === null ? ' class="med-av"' : '') + '>' + pr + '</i>' : '') + '</button>';
       }
+      var liste = rang('', IC_TELE, 'Télécharger le fichier', 'MP3' + (taille ? ' · ' + taille : ''), 'tele')
+        + (gardee ? rang(' off', IC_OK, 'Gardée sur cet appareil', 'se lit sans connexion', '') + rang(' del', IC_RETIRE, 'Retirer de cet appareil', taille, 'retire')
+          : enCours ? rang(' off', IC_GARDE, 'Mise de côté en cours', Math.round(enCours.p * 100) + ' %', null)
+          : rang('', IC_GARDE, 'Garder pour écouter hors ligne', taille || 'dans le site', 'garde'));
+      /* une feuille déjà ouverte change seulement ses choix : refaite, elle
+         rejouerait son apparition sous les yeux */
+      if (maj && fen) { var l = fen.querySelector('#choix-liste'); if (l) { l.innerHTML = liste; return; } }
+      fermeF();
       fen = document.createElement('div');
       fen.className = 'overlay feuille med-garde-fen on';
       fen.setAttribute('role', 'dialog'); fen.setAttribute('aria-modal', 'true'); fen.setAttribute('aria-labelledby', 'med-garde-t');
       fen.innerHTML = '<div class="modal"><h2 class="modal-titre" id="med-garde-t">' + esc(m.titre) + '</h2>'
         + '<button type="button" class="feuille-x" aria-label="Fermer">' + IC_X + '</button>'
-        + '<div id="choix-liste">'
-        + rang('', IC_TELE, 'Télécharger le fichier', 'MP3' + (taille ? ' · ' + taille : ''), 'tele')
-        + (gardee ? rang(' off', IC_OK, 'Gardée sur cet appareil', 'se lit sans connexion', '') + rang(' del', IC_RETIRE, 'Retirer de cet appareil', taille, 'retire')
-          : enCours ? rang(' off', IC_GARDE, 'Mise de côté en cours', Math.round(enCours.p * 100) + ' %', null)
-          : rang('', IC_GARDE, 'Garder pour écouter hors ligne', taille || 'dans le site', 'garde'))
-        + '</div></div>';
+        + '<div id="choix-liste">' + liste + '</div></div>';
       document.body.appendChild(fen);
       document.documentElement.style.overflow = 'hidden';
       fen.addEventListener('click', function (ev) {
@@ -1035,15 +1037,15 @@
         if (!r) return;
         var act = r.getAttribute('data-act');
         if (act === 'tele') { telecharge(); fermeF(); }
-        else if (act === 'garde') { suit(medMetDeCote(m)); ouvreF(); }
+        else if (act === 'garde') { suit(medMetDeCote(m)); ouvreF(true); }
         else if (act === 'retire') { retire(); fermeF(); }
       });
       document.addEventListener('keydown', echap);
       var x = fen.querySelector('.feuille-x'); if (x) x.focus();
-      /* la taille du fichier, demandée la première fois */
-      if (!MED_TAILLE[j] && !gardee) fetch(voixDe(m), { method: 'HEAD' }).then(function (r) { var n = +r.headers.get('content-length') || 0; if (n) { MED_TAILLE[j] = n; if (fen) ouvreF(); } }).catch(function () {});
+      /* la taille du fichier, demandée la première fois, s'écrit dans la feuille ouverte */
+      if (!MED_TAILLE[j] && !gardee) fetch(voixDe(m), { method: 'HEAD' }).then(function (r) { var n = +r.headers.get('content-length') || 0; if (n) { MED_TAILLE[j] = n; if (fen) ouvreF(true); } }).catch(function () {});
     }
-    bT.addEventListener('click', ouvreF);
+    bT.addEventListener('click', function () { ouvreF(); });
   }
 
   /* ── la fenêtre des méditations précédentes ── */

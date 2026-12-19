@@ -243,6 +243,23 @@ a.et-vp-b:focus-visible{outline:1px solid #fff;outline-offset:2px}
 .et-au-ligne .it{font-style:italic}
 .et-au-ligne .ref{font-weight:700}
 @media (max-width:640px){.et-au-ligne{margin-top:18px;font-size:calc(15.5px*var(--lvz,1))}}
+/* le plein écran : la phrase que dit la voix en gros plan sur le noir, sur
+   plusieurs lignes, le lecteur en bas ;
+   la bannière, la reprise et la liste des parties s'effacent */
+.et-au-plein[hidden]{display:none}
+.et-aup.plein{position:fixed;inset:0;z-index:2000;overflow:hidden;background:#0a0a0a}
+.et-aup.plein .et-choix-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;max-width:none;margin:0;padding:24px max(28px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left))}
+.et-aup.plein .et-ban,.et-aup.plein .et-au-rep,.et-aup.plein .et-au-pl,.et-aup.plein .et-au-tele{display:none!important}
+.et-au-phrase{display:none}
+.et-aup.plein .et-au-ligne{display:none}
+.et-aup.plein .et-au-phrase{display:block;position:absolute;left:50%;top:44%;width:min(88vw,22em);margin:0;transform:translate(-50%,-50%);text-align:center;font-family:var(--h-texte,'Literata',Georgia,serif);font-size:clamp(26px,3.5vw,54px);line-height:1.38;color:rgba(255,255,255,.34);-webkit-hyphens:none;hyphens:none}
+.et-aup.plein .et-au-phrase[hidden]{display:none}
+.et-aup.plein .et-au-phrase .mw{cursor:pointer;transition:color .25s ease}
+.et-aup.plein .et-au-phrase .mw.dit{color:#fff}
+.et-aup.plein .et-au-phrase .it{font-style:italic}
+.et-aup.plein .et-au-phrase .ref{font-weight:700}
+.et-aup.plein .et-au-lect{width:min(100%,900px);margin:0 auto;zoom:1}
+@media (max-width:640px){.et-aup.plein .et-au-phrase{top:42%;width:calc(100vw - 40px);font-size:clamp(21px,6vw,29px)}}
 /* le bouton du téléchargement : une coche crème quand l'audio est gardé sur
    l'appareil, un anneau qui se remplit pendant qu'il se met de côté ; la
    feuille des deux choix est celle du site (habillage/commun.css), posée ici

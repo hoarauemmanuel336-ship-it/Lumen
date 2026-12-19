@@ -870,9 +870,9 @@ function faitesV(t){return t.p.filter(function(p){return p.dg||p.v||p.a;}).lengt
    (Emmanuel : « les icônes suffisent ») : les diagrammes comptent pour
    « Disponible » et « À venir » mais n'ont pas de repère, puisqu'ils sont
    tous faits (Emmanuel : « supprime toutes les icônes de diagramme ») ;
-   un repère allumé avec sa
-   coche pour ce qui est fait, le nombre de thèmes pour ce qui est en cours,
-   un repère éteint pour ce qui est à venir. Les repères
+   un repère allumé pour ce qui est fait, sans coche, puisqu'il s'allume
+   déjà (Emmanuel : « pas besoin de mettre des coches »), allumé avec le
+   nombre de thèmes pour ce qui est en cours, éteint pour ce qui est à venir. Les repères
    sont blancs, non crème (Emmanuel : « blanc, pas couleur d'accent »). */
 var IC_CAM_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
 var IC_AUD_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6.5" rx="1.4"/><rect x="16.5" y="14" width="4" height="6.5" rx="1.4"/></svg>';
@@ -883,18 +883,18 @@ if(S.every(function(e){return e.e==='fait';}))return '<span class="lv-be ok">Dis
 if(S.every(function(e){return e.e==='avenir';}))return '<span class="lv-be avenir">À venir</span>';
 var dit=S.slice(1).map(function(e){return e.nom+(e.e==='fait'?' : faits':e.e==='avenir'?' : à venir':' : '+e.n+' thème'+(e.n>1?'s':'')+' sur '+e.L);}).join(', ');
 return '<span class="lv-bk" role="img" aria-label="'+escV(dit)+'" title="'+escV(dit)+'">'
-+S.slice(1).map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='fait'?'<b>✓</b>':e.e==='cours'?'<b>'+e.n+'/'+e.L+'</b>':'')+'</span>';}).join('')+'</span>';}
++S.slice(1).map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='cours'?'<b>'+e.n+'/'+e.L+'</b>':'')+'</span>';}).join('')+'</span>';}
 /* Chaque thème porte aussi ses repères, les mêmes que ceux du bloc
    (casque, caméra, sans diagramme), juste avant sa caméra : on voit
    d'un regard quel thème a déjà son audio ou sa vidéo, sans les ouvrir un
    à un (Emmanuel : « on est obligé d'essayer chaque thème pour savoir
-   lequel contient l'audio, la vidéo déjà faite »). Coche pour ce qui est
+   lequel contient l'audio, la vidéo déjà faite »). Allumé pour ce qui est
    fait, éteint pour ce qui est à venir ; un thème de plusieurs vues dont
    une partie seulement est faite montre le nombre de vues faites. */
 function reperesTheme(t){var P=t.p.length;if(!P)return '';
 var S=[['dg','Diagramme',''],['a','Audio',IC_AUD_P],['v','Vidéo',IC_CAM_P]].map(function(x){var n=t.p.filter(function(p){return p[x[0]];}).length;return {e:n===P?'fait':n?'cours':'avenir',n:n,P:P,nom:x[1],ic:x[2]};});
 var dit=S.slice(1).map(function(e){return e.nom+(e.e==='fait'?' : fait':e.e==='avenir'?' : à venir':' : '+e.n+' vue'+(e.n>1?'s':'')+' sur '+e.P);}).join(', ');
-return '<span class="lv-bk lv-bkt" role="img" aria-label="'+escV(dit)+'" title="'+escV(dit)+'">'+S.slice(1).map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='fait'?'<b>✓</b>':e.e==='cours'?'<b>'+e.n+'/'+e.P+'</b>':'')+'</span>';}).join('')+'</span>';}
+return '<span class="lv-bk lv-bkt" role="img" aria-label="'+escV(dit)+'" title="'+escV(dit)+'">'+S.slice(1).map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='cours'?'<b>'+e.n+'/'+e.P+'</b>':'')+'</span>';}).join('')+'</span>';}
 function construitV(){if(VV)return VV;var W=document.querySelector('#w'),O=W&&W.querySelector('.lv-ong');if(!O)return null;
 var h='';VUES.forEach(function(b,i){var L=b.th.length,et=etiquetteV(b);
 DIVS.forEach(function(d,k){if(d.n===i)h+=enteteDiv(d,k);});
@@ -2245,6 +2245,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   const IC_AU_GARDE='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2"/><path d="M12 7v7M9 11.2l3 3 3-3M10.5 18h3"/></svg>';
   const IC_AU_OK='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   const IC_AU_RETIRE='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.8h5V7M6.8 7l.9 12.6h8.6l.9-12.6"/></svg>';
+  const IC_AU_PLEIN='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>';
+  const IC_AU_SORT='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>';
   const IC_AU_X='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
   const AU_CACHE='lv-audios', AU_EN_COURS={}, AU_TAILLE={};
   const auAdresse=f=>'/parcours/videos/'+encodeURIComponent(f);
@@ -2302,8 +2304,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       +'<div class="et-au-piste"><div class="et-au-bw"><span class="et-au-mq">'+marques+'</span><input type="range" class="et-au-barre" min="0" max="'+Math.round(duree)+'" step="1" value="0" aria-label="Avancer dans l’audio"></div>'
       +'<span class="et-au-temps"><span class="et-au-t et-au-ici">0:00</span><span class="et-au-t et-au-nom"></span><span class="et-au-t et-au-tout">'+minAu(duree)+'</span></span></div>'
       +'<button type="button" class="et-au-ic et-au-tele" aria-label="Télécharger ou garder l’audio" title="Télécharger" aria-haspopup="dialog">'+IC_AU_TELE+'<span class="et-au-coche" aria-hidden="true">'+IC_AU_OK+'</span></button>'
+      +'<button type="button" class="et-au-ic et-au-plein" aria-label="Plein écran" title="Plein écran" hidden>'+IC_AU_PLEIN+'</button>'
       +'</div>'
       +'<p class="et-au-ligne" aria-live="off"></p>'
+      +'<p class="et-au-phrase" aria-live="off"></p>'
       +'<p class="et-au-rep" hidden></p>'
       +(P.length?'<ol class="et-au-pl">'+P.map((x,i)=>'<li><button type="button" class="et-au-p" data-t="'+(+x[0])+'"><span class="et-au-pc">'+minAu(x[0])+'</span><span class="et-au-pn">'+esc(x[1])+'</span></button></li>').join('')+'</ol>':'')
       +'<audio class="et-au-a" preload="none" src="/parcours/videos/'+encodeURIComponent(f)+'"></audio>'
@@ -2381,7 +2385,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        Les instants viennent de l'alignement mesuré sur la voix
        (contenu/audios/, fabrication/audio-texte.js) ; un audio gardé sur
        l'appareil garde aussi son texte. */
-    const boite=d.querySelector('.et-au-ligne');
+    const boite=d.querySelector('.et-au-ligne'), phrase=d.querySelector('.et-au-phrase');
     function rendTexte(x){
       const M=x.mots, D=new Set(x.paragraphes), NB='\u00a0';
       /* la ponctuation haute et les guillemets gardent l'espace insécable du
@@ -2395,16 +2399,26 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         L=[]; let l=null, w=0, coupure=-1;
         const ferme=()=>{if(l&&l.i.length)L.push(l);l=null;w=0;coupure=-1;};
         for(let i=0;i<M.length;i++){
-          const mw=cv.measureText(M[i][1]).width*(M[i][2]==='r'?1.12:1);
-          if(l&&!D.has(i)&&!colle(i)&&w+esp+mw>W){
+          const larg=k=>cv.measureText(M[k][1]).width*(M[k][2]==='r'?1.12:1);
+          const mw=larg(i);
+          if(l&&!D.has(i)&&w+esp+mw>W){
+            if(colle(i)||M[i][2]==='r'){
+              /* une ponctuation qui ferme, ou la référence d'une citation, ne
+                 commence jamais une ligne : le mot qui la précède passe avec
+                 elle à la ligne suivante */
+              if(l.i.length>1){const reste=l.i.splice(-1);ferme();l={i:reste};w=larg(reste[0]);}
+            }
             /* la ligne déborde : elle se coupe après la dernière ponctuation
                si elle en a une au-delà de la moitié, sinon ici */
-            if(coupure>0&&coupure<l.i.length){const reste=l.i.splice(coupure);ferme();l={i:reste};w=reste.reduce((s,k,n)=>s+cv.measureText(M[k][1]).width+(n?esp:0),0);}
+            else if(coupure>0&&coupure<l.i.length){const reste=l.i.splice(coupure);ferme();l={i:reste};w=reste.reduce((s,k,n)=>s+larg(k)+(n?esp:0),0);}
             else ferme();
           }
           if(!l||D.has(i)){ferme();l={i:[]};}
           w+=(l.i.length?esp:0)+mw; l.i.push(i);
-          if(/[,;:.!?»]$/.test(M[i][1])&&w>W*0.5)coupure=l.i.length;
+          /* une coupure possible après une ponctuation, ou après la référence
+             qui clôt une citation ; jamais juste avant une référence */
+          const suiv=M[i+1], avantRef=suiv&&(suiv[2]==='r'||colle(i+1));
+          if((/[,;:.!?»]$/.test(M[i][1])||M[i][2]==='r')&&!avantRef&&w>W*0.5)coupure=l.i.length;
         }
         ferme();
         L.forEach(x=>x.t=M[x.i[0]][0]);
@@ -2416,7 +2430,42 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         l.i.forEach((m,n)=>{h+=(n?(colle(m)?NB:' '):'')+'<span class="mw'+(M[m][2]==='i'?' it':M[m][2]==='r'?' ref':'')+'" data-t="'+M[m][0]+'">'+esc(M[m][1])+'</span>';});
         boite.innerHTML=h; spans=[].slice.call(boite.children);
       }
+      /* en plein écran, la phrase entière que dit la voix, sur autant de
+         lignes qu'il lui faut : elle reste immobile jusqu'à la phrase
+         suivante, et le mot dit s'allume. Une phrase très longue se partage
+         à une virgule ; la ponctuation qui ferme et la référence d'une
+         citation restent avec la phrase qu'elles closent. */
+      const PH=[];
+      (function(){
+        let cur=[];
+        const pousse=()=>{if(cur.length){PH.push({i:cur,t:M[cur[0]][0]});cur=[];}};
+        for(let i=0;i<M.length;i++){
+          if(D.has(i))pousse();
+          cur.push(i);
+          const m=M[i][1], n=cur.length, s=M[i+1];
+          const finPhrase=/[.!?…]["»”]?$/.test(m)||(/^»$/.test(m)&&/[.!?…]$/.test(M[i-1]?M[i-1][1]:''));
+          if(finPhrase||(n>=18&&/[,;:]$/.test(m))||n>=28){
+            while(M[i+1]&&!D.has(i+1)&&(M[i+1][2]==='r'||colle(i+1)))cur.push(++i);
+            pousse();
+          }
+        }
+        pousse();
+      })();
+      let curP=-1, ditsP=-1, spansP=[];
+      function suitPhrase(s){
+        let k=0; for(let n=0;n<PH.length;n++){if(PH[n].t<=s+0.02)k=n;else break;}
+        if(k!==curP){
+          curP=k; ditsP=-1; let h='';
+          PH[k].i.forEach((m,n)=>{h+=(n?(colle(m)?NB:' '):'')+'<span class="mw'+(M[m][2]==='i'?' it':M[m][2]==='r'?' ref':'')+'" data-t="'+M[m][0]+'">'+esc(M[m][1])+'</span>';});
+          phrase.innerHTML=h; spansP=[].slice.call(phrase.children);
+        }
+        const l=PH[k]; let n=-1; while(n+1<l.i.length&&M[l.i[n+1]][0]<=s+0.02)n++;
+        if(s<=0)n=-1;
+        if(n!==ditsP){spansP.forEach((x,m)=>x.classList.toggle('dit',m<=n));ditsP=n;}
+      }
       function suit(s){
+        if(d.classList.contains('plein')){cur=-1;suitPhrase(s);return;}
+        curP=-1;
         if(!L.length||boite.clientWidth!==larg)coupe();
         if(!L.length)return;
         let k=0; for(let n=0;n<L.length;n++){if(L[n].t<=s+0.02)k=n;else break;}
@@ -2433,10 +2482,11 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       /* à l'arrêt, un saut (une partie, la barre, la reprise) montre la ligne
          où la voix reprendra */
       suitTexte=s=>{if(a.paused)suit(s);};
-      boite.addEventListener('click',ev=>{
+      const allerAuMot=ev=>{
         const w=ev.target.closest&&ev.target.closest('.mw'); if(!w)return;
         va(+w.getAttribute('data-t')||0); if(a.paused)lance();
-      });
+      };
+      boite.addEventListener('click',allerAuMot); phrase.addEventListener('click',allerAuMot);
       window.addEventListener('resize',()=>{larg=-1;if(a.paused)suit(attendu!=null?attendu:a.currentTime||0);});
       const s0=attendu!=null?attendu:a.currentTime;
       (document.fonts&&document.fonts.ready||Promise.resolve()).then(()=>{if(OUVERT===o){larg=-1;suit(s0||0);}});
@@ -2449,9 +2499,38 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         if(!r)r=await fetch(auTexte(f));
         if(!r||!r.ok)throw 0;
         const x=await r.json();
-        if(OUVERT===o&&Array.isArray(x.mots))rendTexte(x);
-      }catch(_){ boite.hidden=true; }
+        if(OUVERT===o&&Array.isArray(x.mots)){rendTexte(x);bP.hidden=false;}
+      }catch(_){ boite.hidden=true; phrase.hidden=true; }
     })();
+    /* ── le plein écran : le texte en gros plan ──
+       Le bouton à côté du téléchargement met la page en plein écran
+       (Emmanuel : « un focus sur les sous-titres en gros plan ») : sur le
+       noir, la phrase que dit la voix, en grand au milieu de l'écran, sur
+       autant de lignes qu'il lui faut, le mot dit allumé ; le lecteur reste
+       en bas. Le même bouton, Échap ou la
+       sortie du plein écran du navigateur ramènent la page. Sur l'iPhone,
+       qui ne donne le plein écran qu'à ses vidéos, la page couvre elle-même
+       l'écran. Le bouton ne paraît que si l'audio a son texte. */
+    const bP=d.querySelector('.et-au-plein');
+    const enPlein=()=>d.classList.contains('plein');
+    function plein(on){
+      if(on===enPlein())return;
+      d.classList.toggle('plein',on);
+      bP.innerHTML=on?IC_AU_SORT:IC_AU_PLEIN;
+      const lib=on?'Quitter le plein écran':'Plein écran'; bP.setAttribute('aria-label',lib); bP.title=lib;
+      try{
+        if(on&&d.requestFullscreen&&!document.fullscreenElement)d.requestFullscreen().catch(()=>{});
+        if(!on&&document.fullscreenElement===d)document.exitFullscreen().catch(()=>{});
+      }catch(_){}
+      window.dispatchEvent(new Event('resize'));
+    }
+    bP.addEventListener('click',()=>plein(!enPlein()));
+    const surSortie=()=>{if(!document.fullscreenElement&&enPlein())plein(false);};
+    document.addEventListener('fullscreenchange',surSortie);
+    /* Échap ne fait que sortir du plein écran : il ne referme pas la page */
+    const surTouche=e=>{if(e.key==='Escape'&&enPlein()){e.preventDefault();e.stopImmediatePropagation();plein(false);}};
+    window.addEventListener('keydown',surTouche,true);
+    o.quittePlein=()=>{plein(false);document.removeEventListener('fullscreenchange',surSortie);window.removeEventListener('keydown',surTouche,true);};
     /* ── garder l'audio sur l'appareil ──
        Un audio gardé se lit depuis l'appareil (une adresse locale faite de
        la voix gardée), avec ou sans connexion ; la voix change de source
@@ -2493,36 +2572,42 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     let fen=null;
     function fermeFeuille(){ if(fen){fen.remove();fen=null;} document.removeEventListener('keydown',echap); }
     function echap(ev){ if(ev.key==='Escape')fermeFeuille(); }
-    function ouvreFeuille(){
-      fermeFeuille();
+    function ouvreFeuille(maj){
       const enCours=AU_EN_COURS[f], taille=auMo(AU_TAILLE[f]);
+      const rang=(cls,ic,lib,pr,act)=>'<button type="button" class="choix'+cls+'"'+(act?' data-act="'+act+'"':'')+'><span class="cx-ic">'+ic+'</span><span>'+lib+'</span>'+(pr?'<i'+(act===null?' class="et-au-av"':'')+'>'+pr+'</i>':'')+'</button>';
+      const liste=rang('',IC_AU_TELE,'Télécharger le fichier','MP3'+(taille?' · '+taille:''),'tele')
+        +(gardee?rang(' off',IC_AU_OK,'Gardé sur cet appareil','se lit sans connexion','')+rang(' del',IC_AU_RETIRE,'Retirer de cet appareil',taille,'retire')
+          :enCours?rang(' off',IC_AU_GARDE,'Mise de côté en cours',Math.round(enCours.p*100)+' %',null)
+          :rang('',IC_AU_GARDE,'Garder pour écouter hors ligne',taille||'dans le site','garde'));
+      /* une feuille déjà ouverte change seulement ses choix : refaite, elle
+         rejouerait son apparition sous les yeux */
+      if(maj&&fen){const l=fen.querySelector('#choix-liste');if(l){l.innerHTML=liste;return;}}
+      fermeFeuille();
       fen=document.createElement('div');
       fen.className='overlay feuille et-au-fen on';
       fen.setAttribute('role','dialog'); fen.setAttribute('aria-modal','true'); fen.setAttribute('aria-labelledby','et-au-fen-t');
-      const rang=(cls,ic,lib,pr,act)=>'<button type="button" class="choix'+cls+'"'+(act?' data-act="'+act+'"':'')+'><span class="cx-ic">'+ic+'</span><span>'+lib+'</span>'+(pr?'<i'+(act===null?' class="et-au-av"':'')+'>'+pr+'</i>':'')+'</button>';
       fen.innerHTML='<div class="modal"><h2 class="modal-titre" id="et-au-fen-t">'+esc(titre)+'</h2>'
         +'<button type="button" class="feuille-x" aria-label="Fermer">'+IC_AU_X+'</button>'
-        +'<div id="choix-liste">'
-        +rang('',IC_AU_TELE,'Télécharger le fichier','MP3'+(taille?' · '+taille:''),'tele')
-        +(gardee?rang(' off',IC_AU_OK,'Gardé sur cet appareil','se lit sans connexion','')+rang(' del',IC_AU_RETIRE,'Retirer de cet appareil',taille,'retire')
-          :enCours?rang(' off',IC_AU_GARDE,'Mise de côté en cours',Math.round(enCours.p*100)+' %',null)
-          :rang('',IC_AU_GARDE,'Garder pour écouter hors ligne',taille||'dans le site','garde'))
-        +'</div></div>';
+        +'<div id="choix-liste">'+liste+'</div></div>';
       document.body.appendChild(fen);
       fen.addEventListener('click',ev=>{
         if(ev.target===fen||(ev.target.closest&&ev.target.closest('.feuille-x'))){fermeFeuille();return;}
         const r=ev.target.closest&&ev.target.closest('.choix[data-act]'); if(!r)return;
         const act=r.getAttribute('data-act');
         if(act==='tele'){telecharge();fermeFeuille();}
-        else if(act==='garde'){suit(auMetDeCote(f));ouvreFeuille();}
+        else if(act==='garde'){suit(auMetDeCote(f));ouvreFeuille(true);}
         else if(act==='retire'){retire();fermeFeuille();}
       });
       document.addEventListener('keydown',echap);
       const x=fen.querySelector('.feuille-x'); if(x)x.focus();
       /* la taille du fichier, demandée au coffre la première fois */
-      if(!AU_TAILLE[f]&&!gardee)fetch(auAdresse(f),{method:'HEAD'}).then(r=>{const n=+r.headers.get('content-length')||0;if(n){AU_TAILLE[f]=n;if(fen&&OUVERT===o)ouvreFeuille();}}).catch(()=>{});
+      /* elle s'écrit dans la feuille déjà ouverte, sans la refaire : une
+         feuille refaite rejouerait son apparition sous les yeux */
+      if(!AU_TAILLE[f]&&!gardee)fetch(auAdresse(f),{method:'HEAD'}).then(r=>{const n=+r.headers.get('content-length')||0;if(!n)return;AU_TAILLE[f]=n;
+        if(!fen||OUVERT!==o)return;const mo=auMo(n),pose=(act,x)=>{const i=fen.querySelector('.choix[data-act="'+act+'"] i');if(i)i.textContent=x;};
+        pose('tele','MP3 · '+mo);pose('garde',mo);pose('retire',mo);}).catch(()=>{});
     }
-    bT.addEventListener('click',ouvreFeuille);
+    bT.addEventListener('click',()=>ouvreFeuille());
     /* la reprise : la page s'ouvre là où l'on s'était arrêté, et le dit */
     let r=null; try{r=JSON.parse(localStorage.getItem(CLE)||'null');}catch(_){}
     if(r&&r.t>15&&(!duree||r.t<duree-20)){
@@ -2531,7 +2616,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       rep.hidden=false;
       rep.querySelector('.et-au-debut').addEventListener('click',()=>{va(0);rep.hidden=true;try{localStorage.removeItem(CLE);}catch(_){}});
     } else remplit(0);
-    o.quitte=()=>{ retient(); try{a.pause();}catch(_){} fermeFeuille(); if(o.quitteTexte)o.quitteTexte(); if(local){try{a.removeAttribute('src');a.load();}catch(_){} URL.revokeObjectURL(local);local='';} if('mediaSession' in navigator){try{navigator.mediaSession.metadata=null;}catch(_){}} };
+    o.quitte=()=>{ retient(); try{a.pause();}catch(_){} fermeFeuille(); if(o.quitteTexte)o.quitteTexte(); if(o.quittePlein)o.quittePlein(); if(local){try{a.removeAttribute('src');a.load();}catch(_){} URL.revokeObjectURL(local);local='';} if('mediaSession' in navigator){try{navigator.mediaSession.metadata=null;}catch(_){}} };
     o.code='<h1>'+esc(titre)+'</h1>'+(theme?'<p>Audio du thème « '+esc(theme.titre)+' » d’Étude.</p>':'')+(p&&p.desc?'<p>'+esc(p.desc)+'</p>':'')+(P.length?'<ol>'+P.map(x=>'<li>'+esc(x[1])+' ('+minAu(x[0])+')</li>').join('')+'</ol>':'');
     o.f=d;
     OUVERT=o;
