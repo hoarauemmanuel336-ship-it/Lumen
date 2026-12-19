@@ -86,7 +86,7 @@ L'espace de travail de Claude ne joint pas Cloudflare : il passe par GitHub, et 
 Dans « Mon compte », sous « Déconnexion », « Supprimer mon compte » (`commun/compte.js`) efface pour de bon, après que la personne a confirmé son identité (son mot de passe, ou Google) :
 
 - tout `users/{son identifiant}/`, collection par collection (`bibleNotes`, `categories`, `meta`, `etude_lecture`, `questions` avec `msgs` et `tranches`, `qa_pieces`, `ia_textes`, et les anciennes `art_pages`, `ressources`, `articles`, `res_code`, `art_code`, `commentaires`, `medias`) ; la base est vidée deux fois, à une seconde et demie d'écart, car une page ouverte qui écoute la base pourrait y renvoyer ce qu'elle gardait ;
-- ce que l'appareil gardait pour ce compte (Étude, Bible), et l'endroit où l'on s'était arrêté dans les audios d'Étude ;
+- ce que l'appareil gardait pour ce compte (Étude, Bible), l'endroit où l'on s'était arrêté dans les audios d'Étude et les audios gardés pour l'écoute hors ligne ;
 - le compte lui-même, chez Firebase.
 
 Quand une nouvelle collection apparaît sous `users/{uid}/`, elle s'ajoute à la liste du fichier, et à la page de confidentialité si elle garde une donnée d'une autre sorte. Le compte d'Emmanuel ne voit pas ce lien : le serveur le reconnaît.

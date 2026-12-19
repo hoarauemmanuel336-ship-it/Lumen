@@ -587,6 +587,9 @@
   var IC_PAUSE = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 4.5h3.6v15H7zM13.4 4.5H17v15h-3.6z" fill="currentColor"/></svg>';
   var IC_TELE = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg>';
   var IC_HIST = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.3"/><path d="M3.5 3.8v4.5H8"/><path d="M12 7.5V12l3 2"/></svg>';
+  var IC_OK = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  var IC_GARDE = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2"/><path d="M12 7v7M9 11.2l3 3 3-3M10.5 18h3"/></svg>';
+  var IC_RETIRE = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.8h5V7M6.8 7l.9 12.6h8.6l.9-12.6"/></svg>';
   var IC_X = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
   var fmtJour = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   function dateDe(k) { var p = k.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
@@ -771,7 +774,13 @@
       quand('');
       proprio();
     }).catch(function () {
-      z.innerHTML = '<p class="lit-doux">La méditation n’a pas pu être chargée.</p>';
+      /* sans connexion, les méditations gardées sur l'appareil restent */
+      medPretes.then(function (l) {
+        if (!l.length) { z.innerHTML = '<p class="lit-doux">La méditation n’a pas pu être chargée.</p>'; return; }
+        MED.liste = l;
+        MED.aujourdhui = cle(new Date());
+        montreMed(l[0]);
+      });
     });
   }
 
@@ -790,13 +799,14 @@
        jour se fait entendre avec sa propre voix */
     var src = voixDe(m);
     /* le lecteur : le rond crème qui lance et arrête la voix, la piste et
-       les minutes, puis deux icônes, télécharger et les méditations
-       précédentes (Emmanuel a choisi qu'elles se tiennent dans le lecteur) */
+       les minutes, puis deux icônes, télécharger (ou garder sur l'appareil)
+       et les méditations précédentes (Emmanuel a choisi qu'elles se
+       tiennent dans le lecteur) */
     h += '<div class="med-lecteur">'
       + '<button type="button" class="med-jouer" aria-label="Écouter">' + IC_JOUER + '</button>'
       + '<div class="med-piste"><input type="range" class="med-barre" min="0" max="' + (m.duree || 0) + '" step="1" value="0" aria-label="Avancer dans la méditation">'
       + '<span class="med-temps"><span class="med-t med-ici">0:00</span><span class="med-t med-tout">' + minutes(m.duree) + '</span></span></div>'
-      + '<a class="med-ic med-tele" href="' + src + '&telecharger" download="meditation-' + m.date + '.mp3" aria-label="Télécharger l’audio" title="Télécharger">' + IC_TELE + '</a>'
+      + '<button type="button" class="med-ic med-tele" aria-label="Télécharger ou garder la méditation" title="Télécharger" aria-haspopup="dialog">' + IC_TELE + '<span class="med-coche" aria-hidden="true">' + IC_OK + '</span></button>'
       + '<button type="button" class="med-ic med-hist" aria-label="Les méditations précédentes" title="Les méditations précédentes" hidden>' + IC_HIST + '</button>'
       + '<audio class="med-audio" preload="none" src="' + src + '"></audio>'
       + '</div>';
@@ -804,6 +814,7 @@
     z.innerHTML = h;
     if (garde) { var vide = z.querySelector('.med-audio'); vide.parentNode.replaceChild(garde, vide); }
     branche(z, m);
+    gardeMed(z, m);
     suivi(z, z.querySelector('.med-audio'));
     if (garde && !garde.paused) garde.dispatchEvent(new Event('play'));
     lienAvant(MED.liste.length > 1 || !duJour);
@@ -891,6 +902,148 @@
       if (a.paused && a.preload === 'none') a.preload = 'metadata';
     });
     remplit();
+  }
+
+  /* ── garder une méditation sur l'appareil ──
+     Le bouton du téléchargement propose deux choix, comme celui des audios
+     d'Étude (Emmanuel : « la même fenêtre et la même possibilité de lire
+     hors ligne ») : télécharger le fichier, ou garder la méditation dans le
+     site, sur l'appareil (le cache « lv-meditations » : sa voix et son
+     texte). Une méditation gardée se lit toujours depuis l'appareil, avec
+     ou sans connexion ; la voix change de source seulement à l'arrêt, sans
+     perdre sa place. Sans connexion, l'accueil montre la plus récente des
+     méditations gardées, et « Les méditations précédentes » les autres. */
+  var MED_CACHE = 'lv-meditations', MED_EN_COURS = {}, MED_TAILLE = {};
+  MED.gardees = {};
+  function medVoix(j) { return '/api/meditation/' + j + '.mp3'; }
+  function medTexte(j) { return '/api/meditation/' + j; }
+  function medMo(n) { return n > 0 ? Math.max(1, Math.round(n / 1048576)) + ' Mo' : ''; }
+  /* les méditations gardées, lues une fois au chargement : leur voix est
+     alors prête sans attente, ce qui permet de la lancer dans le geste même
+     depuis « Les méditations précédentes » */
+  var medPretes = (function () {
+    if (!('caches' in window)) return Promise.resolve([]);
+    return caches.open(MED_CACHE).then(function (c) {
+      return c.keys().then(function (ks) {
+        var l = ks.map(function (r) { return new URL(r.url).pathname; }).filter(function (p) { return /^\/api\/meditation\/\d{4}-\d\d-\d\d$/.test(p); });
+        return Promise.all(l.map(function (p) {
+          var j = p.slice(-10);
+          return Promise.all([c.match(p).then(function (r) { return r && r.json(); }), c.match(medVoix(j)).then(function (r) { return r && r.blob(); })])
+            .then(function (x) { if (x[0] && x[1]) { MED.gardees[j] = { m: x[0], b: x[1] }; MED_TAILLE[j] = x[1].size; return x[0]; } return null; })
+            .catch(function () { return null; });
+        }));
+      });
+    }).then(function (l) { return l.filter(Boolean).sort(function (a, b) { return a.date < b.date ? 1 : -1; }); })
+      .catch(function () { return []; });
+  })();
+  function medMetDeCote(m) {
+    var j = m.date;
+    if (MED_EN_COURS[j]) return MED_EN_COURS[j];
+    var e = { p: 0, suivis: [] };
+    e.promesse = fetch(voixDe(m), { cache: 'no-store' }).then(function (r) {
+      if (!r.ok || !r.body) throw new Error('réseau');
+      var tot = +r.headers.get('content-length') || 0, rd = r.body.getReader(), morceaux = [], n = 0;
+      function lit() {
+        return rd.read().then(function (x) {
+          if (x.done) return new Blob(morceaux, { type: 'audio/mpeg' });
+          morceaux.push(x.value); n += x.value.length; e.p = tot ? n / tot : 0;
+          e.suivis.forEach(function (s) { s(e.p); });
+          return lit();
+        });
+      }
+      return lit();
+    }).then(function (b) {
+      return caches.open(MED_CACHE).then(function (c) {
+        return c.put(medVoix(j), new Response(b, { headers: { 'content-type': 'audio/mpeg', 'content-length': String(b.size) } }))
+          .then(function () { return c.put(medTexte(j), new Response(JSON.stringify(m), { headers: { 'content-type': 'application/json' } })); })
+          .then(function () { MED.gardees[j] = { m: m, b: b }; MED_TAILLE[j] = b.size; return b; });
+      });
+    });
+    e.promesse.then(function () { delete MED_EN_COURS[j]; }, function () { delete MED_EN_COURS[j]; });
+    MED_EN_COURS[j] = e;
+    return e;
+  }
+  function gardeMed(z, m) {
+    var j = m.date, a = z.querySelector('.med-audio'), bT = z.querySelector('.med-tele'), lect = z.querySelector('.med-lecteur');
+    var local = '', fen = null;
+    function vivant() { return z.isConnected && MED.jour === j && z.querySelector('.med-tele') === bT; }
+    function source(url) {
+      if (!a.paused) return false;
+      var s = a.currentTime || 0;
+      a.src = url;
+      if (s > 0) a.addEventListener('loadedmetadata', function f() { a.removeEventListener('loadedmetadata', f); try { a.currentTime = s; } catch (_) {} });
+      return true;
+    }
+    function utilise(b) {
+      if (!vivant()) return;
+      var u = URL.createObjectURL(b);
+      if (source(u)) { if (local) URL.revokeObjectURL(local); local = u; } else URL.revokeObjectURL(u);
+      lect.classList.add('garde');
+      bT.setAttribute('aria-label', 'Télécharger la méditation, ou la retirer de cet appareil');
+    }
+    if (MED.gardees[j]) utilise(MED.gardees[j].b);
+    else medPretes.then(function () { if (MED.gardees[j]) utilise(MED.gardees[j].b); });
+    function suit(e) {
+      function s(p) {
+        if (!vivant()) return;
+        lect.classList.add('charge'); bT.style.setProperty('--med-g', Math.round(p * 100) + '%');
+        var l = document.querySelector('.med-garde-fen .med-av'); if (l) l.textContent = p ? Math.round(p * 100) + ' %' : '…';
+      }
+      e.suivis.push(s); s(e.p);
+      e.promesse.then(function (b) { lect.classList.remove('charge'); utilise(b); fermeF(); },
+        function () { lect.classList.remove('charge'); fermeF(); });
+    }
+    if (MED_EN_COURS[j]) suit(MED_EN_COURS[j]);
+    function retire() {
+      caches.open(MED_CACHE).then(function (c) { return Promise.all([c.delete(medVoix(j)), c.delete(medTexte(j))]); }).catch(function () {});
+      delete MED.gardees[j];
+      lect.classList.remove('garde');
+      bT.setAttribute('aria-label', 'Télécharger ou garder la méditation');
+      if (local && source(voixDe(m))) { URL.revokeObjectURL(local); local = ''; }
+    }
+    function telecharge() {
+      var l = document.createElement('a');
+      l.href = local || voixDe(m) + '&telecharger';
+      l.download = 'Méditation du ' + j + '.mp3'; l.rel = 'noopener';
+      document.body.appendChild(l); l.click(); l.parentNode.removeChild(l);
+    }
+    function fermeF() { if (fen) { fen.parentNode.removeChild(fen); fen = null; document.documentElement.style.overflow = ''; } document.removeEventListener('keydown', echap); }
+    function echap(ev) { if (ev.key === 'Escape') fermeF(); }
+    /* la feuille des deux choix, la même que celle des audios d'Étude */
+    function ouvreF() {
+      fermeF();
+      var enCours = MED_EN_COURS[j], taille = medMo(MED_TAILLE[j]), gardee = !!MED.gardees[j];
+      function rang(cls, ic, lib, pr, act) {
+        return '<button type="button" class="choix' + cls + '"' + (act ? ' data-act="' + act + '"' : '') + '><span class="cx-ic">' + ic + '</span><span>' + lib + '</span>' + (pr ? '<i' + (act === null ? ' class="med-av"' : '') + '>' + pr + '</i>' : '') + '</button>';
+      }
+      fen = document.createElement('div');
+      fen.className = 'overlay feuille med-garde-fen on';
+      fen.setAttribute('role', 'dialog'); fen.setAttribute('aria-modal', 'true'); fen.setAttribute('aria-labelledby', 'med-garde-t');
+      fen.innerHTML = '<div class="modal"><h2 class="modal-titre" id="med-garde-t">' + esc(m.titre) + '</h2>'
+        + '<button type="button" class="feuille-x" aria-label="Fermer">' + IC_X + '</button>'
+        + '<div id="choix-liste">'
+        + rang('', IC_TELE, 'Télécharger le fichier', 'MP3' + (taille ? ' · ' + taille : ''), 'tele')
+        + (gardee ? rang(' off', IC_OK, 'Gardée sur cet appareil', 'se lit sans connexion', '') + rang(' del', IC_RETIRE, 'Retirer de cet appareil', taille, 'retire')
+          : enCours ? rang(' off', IC_GARDE, 'Mise de côté en cours', Math.round(enCours.p * 100) + ' %', null)
+          : rang('', IC_GARDE, 'Garder pour écouter hors ligne', taille || 'dans le site', 'garde'))
+        + '</div></div>';
+      document.body.appendChild(fen);
+      document.documentElement.style.overflow = 'hidden';
+      fen.addEventListener('click', function (ev) {
+        if (ev.target === fen || (ev.target.closest && ev.target.closest('.feuille-x'))) { fermeF(); return; }
+        var r = ev.target.closest ? ev.target.closest('.choix[data-act]') : null;
+        if (!r) return;
+        var act = r.getAttribute('data-act');
+        if (act === 'tele') { telecharge(); fermeF(); }
+        else if (act === 'garde') { suit(medMetDeCote(m)); ouvreF(); }
+        else if (act === 'retire') { retire(); fermeF(); }
+      });
+      document.addEventListener('keydown', echap);
+      var x = fen.querySelector('.feuille-x'); if (x) x.focus();
+      /* la taille du fichier, demandée la première fois */
+      if (!MED_TAILLE[j] && !gardee) fetch(voixDe(m), { method: 'HEAD' }).then(function (r) { var n = +r.headers.get('content-length') || 0; if (n) { MED_TAILLE[j] = n; if (fen) ouvreF(); } }).catch(function () {});
+    }
+    bT.addEventListener('click', ouvreF);
   }
 
   /* ── la fenêtre des méditations précédentes ── */
@@ -984,17 +1137,17 @@
       voix = new Audio();
       voix.className = 'med-audio';
       voix.preload = 'auto';
-      voix.src = voixDe(x);
+      voix.src = MED.gardees[jour] ? URL.createObjectURL(MED.gardees[jour].b) : voixDe(x);
       if ('mediaSession' in navigator && window.MediaMetadata) {
         try { navigator.mediaSession.metadata = new MediaMetadata({ title: x.titre, artist: 'Méditation du jour', album: 'Lumen' }); } catch (_) {}
       }
       voix.play().catch(function () {});
     }
     z.innerHTML = '<span class="lv-roue petite" role="status" aria-label="Chargement"></span>';
-    fetch('/api/meditation/' + jour, { cache: 'no-cache' }).then(function (r) {
+    (MED.gardees[jour] ? Promise.resolve(MED.gardees[jour].m) : fetch('/api/meditation/' + jour, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
-    }).then(function (m) { montreMed(m, voix); }).catch(function () {
+    })).then(function (m) { montreMed(m, voix); }).catch(function () {
       if (voix) voix.pause();
       z.innerHTML = '<p class="lit-doux">Cette méditation n’a pas pu être chargée.</p>';
     });

@@ -229,6 +229,28 @@ a.et-vp-b:focus-visible{outline:1px solid var(--a);outline-offset:2px}
 .et-au-p.ici .et-au-pc,.et-au-p.ici .et-au-pn{color:var(--a)}
 @media (hover:hover) and (pointer:fine){.et-au-p:hover{background:rgba(255,255,255,.045)}}
 .et-au-p:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+/* le texte qui suit la voix : une seule ligne sous le lecteur, comme un
+   sous-titre ; sa hauteur est tenue d'avance pour que rien ne saute */
+.et-au-ligne{margin:22px 0 0;height:1.55em;line-height:1.55;overflow:hidden;white-space:nowrap;text-align:center;
+  font-family:var(--h-texte,'Literata',Georgia,serif);font-size:calc(17px*var(--lvz,1));color:rgba(255,255,255,.46)}
+.et-au-ligne[hidden]{display:none}
+.et-au-ligne .mw{cursor:pointer;transition:color .25s ease}
+.et-au-ligne .mw.dit{color:rgba(255,255,255,.94)}
+.et-au-ligne .it{font-style:italic}
+.et-au-ligne .ref{font-weight:700}
+@media (max-width:640px){.et-au-ligne{margin-top:18px;font-size:calc(15.5px*var(--lvz,1))}}
+/* le bouton du téléchargement : une coche crème quand l'audio est gardé sur
+   l'appareil, un anneau qui se remplit pendant qu'il se met de côté ; la
+   feuille des deux choix est celle du site (habillage/commun.css), posée ici
+   au-dessus de la page d'écoute */
+.et-au-tele{position:relative}
+.et-au-coche{position:absolute;right:-7px;top:-7px;display:none;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--h-or-plein,#efe6cf);color:#000}
+.et-au-coche svg{width:11px;height:11px;stroke-width:2.6}
+.et-aup.garde .et-au-coche{display:inline-flex}
+.et-aup.charge .et-au-tele::after{content:'';position:absolute;inset:-4px;border-radius:2px;background:conic-gradient(var(--a) var(--au-g,0%),rgba(255,255,255,.12) 0);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);padding:2px;pointer-events:none}
+html body .et-au-fen{position:fixed;inset:0;z-index:400;display:none;align-items:center;justify-content:center}
+html body .et-au-fen.on{display:flex}
+@media (min-width:721px) and (not (pointer:coarse)){html body .et-au-fen>.modal{zoom:1.1}}
 /* sur ordinateur, la page d'écoute est à 110 %, la taille du lecteur de la
    méditation sur l'accueil : une page de vie du site, non une longue lecture
    (CLAUDE.md, « Taille du texte et zoom ») ; jamais sur téléphone */

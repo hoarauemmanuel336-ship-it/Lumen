@@ -219,12 +219,20 @@ async function lis(texte) {
 }
 
 /* ── LE TEXTE QUI SUIT LA VOIX ──
-   Pour chaque mot du texte affiché, le moment où la voix le dit. Le texte
-   lu et le texte affiché ont les mêmes paragraphes ; dans un paragraphe,
-   un mot affiché prend le moment du signe qui occupe la même place dans
-   le paragraphe lu. Les mots se séparent aux espaces ordinaires et aux
-   retours à la ligne, jamais aux espaces insécables : l'accueil découpe
-   le texte de la même façon (pages/accueil.js). */
+   Pour chaque mot du texte affiché, le moment où la voix le dit.
+   ElevenLabs rend le moment de chaque signe du texte lu : chaque mot lu
+   a donc son instant exact. Le texte affiché n'est pas tout à fait le
+   texte lu (références et nombres écrits autrement, indications de jeu
+   absentes, mise en forme) : chaque mot affiché est relié au mot lu qui
+   lui répond, dans l'ordre (la plus longue suite de mots communs aux deux
+   textes), et en prend l'instant ; un mot affiché que la voix ne dit pas
+   tel quel prend un instant entre ses deux voisins reliés, et un mot lu
+   qui n'est pas affiché ne sert à rien. Ainsi le texte suit la voix mot
+   pour mot, sans décalage au fil du paragraphe. Sans les moments
+   d'ElevenLabs, l'instant d'un mot s'estime d'après sa place dans le
+   texte. Les mots se séparent aux espaces ordinaires et aux retours à la
+   ligne, jamais aux espaces insécables : l'accueil découpe le texte de la
+   même façon (pages/accueil.js). */
 function paragraphes(t) {
   const out = [], re = /[^\n]+(?:\n(?![ \t]*\n)[^\n]*)*/g;
   let m;
@@ -234,19 +242,46 @@ function paragraphes(t) {
   }
   return out;
 }
+const lettresDe = w => w.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase();
 function tempsDesMots(texteLu, texteAffiche, alignement, duree) {
   const n = texteLu.length || 1;
   const al = alignement && Array.isArray(alignement.character_start_times_seconds) && alignement.character_start_times_seconds.length ? alignement.character_start_times_seconds : null;
-  const moment = i => al ? al[Math.max(0, Math.min(al.length - 1, Math.floor(i * al.length / n)))] : duree * i / n;
-  const lus = paragraphes(texteLu), vus = paragraphes(texteAffiche);
-  const total = texteAffiche.length || 1;
-  return vus.map((p, k) => {
-    const lu = lus.length === vus.length ? lus[k] : { a: Math.floor(p.a * n / total), b: Math.floor(p.b * n / total) };
-    const mots = [], re = /[^ \t\r\n]+/g;
-    let m;
-    while ((m = re.exec(p.texte))) mots.push(Math.round(moment(lu.a + Math.floor(m.index / p.texte.length * (lu.b - lu.a))) * 100) / 100);
-    return mots;
-  });
+  /* l'instant du signe i du texte lu ; si ElevenLabs a compté les signes
+     autrement, la place se ramène à proportion */
+  const moment = i => al ? al[Math.max(0, Math.min(al.length - 1, al.length === n ? i : Math.floor(i * al.length / n)))] : duree * i / n;
+  /* les mots lus, sans les indications de jeu entre crochets */
+  const lus = [];
+  { const re = /\[[^\]\n]*\]|[^\s]+/g; let m;
+    while ((m = re.exec(texteLu))) { if (m[0][0] === '[') continue; const l = lettresDe(m[0]); if (l) lus.push({ l, t: moment(m.index) }); } }
+  /* les mots affichés, paragraphe par paragraphe */
+  const vus = paragraphes(texteAffiche), tous = [];
+  vus.forEach((p, k) => { const re = /[^ \t\r\n]+/g; let m; while ((m = re.exec(p.texte))) tous.push({ k, l: lettresDe(m[0]), pos: (p.a + m.index) / (texteAffiche.length || 1), t: null }); });
+  if (al && lus.length && tous.length) {
+    /* la plus longue suite commune, mot à mot */
+    const A = tous.length, B = lus.length, L = new Uint16Array((A + 1) * (B + 1));
+    for (let x = A - 1; x >= 0; x--) for (let y = B - 1; y >= 0; y--) {
+      const c = x * (B + 1) + y;
+      L[c] = tous[x].l && tous[x].l === lus[y].l ? L[c + B + 2] + 1 : Math.max(L[c + B + 1], L[c + 1]);
+    }
+    let x = 0, y = 0;
+    while (x < A && y < B) {
+      const c = x * (B + 1) + y;
+      if (tous[x].l && tous[x].l === lus[y].l) { tous[x].t = lus[y].t; x++; y++; }
+      else if (L[c + B + 1] >= L[c + 1]) x++;
+      else y++;
+    }
+  }
+  /* les mots sans répondant : entre leurs deux voisins reliés, à
+     proportion de leur place ; sans aucun mot relié, d'après leur place */
+  for (let x = 0; x < tous.length; x++) {
+    if (tous[x].t != null) continue;
+    let a = x - 1; while (a >= 0 && tous[a].t == null) a--;
+    let b = x + 1; while (b < tous.length && tous[b].t == null) b++;
+    const ta = a >= 0 ? tous[a].t : 0, tb = b < tous.length ? tous[b].t : (al ? moment(n - 1) : duree);
+    const pa = a >= 0 ? tous[a].pos : 0, pb = b < tous.length ? tous[b].pos : 1;
+    tous[x].t = a < 0 && b >= tous.length ? duree * tous[x].pos : ta + (tb - ta) * Math.max(0, Math.min(1, (tous[x].pos - pa) / ((pb - pa) || 1)));
+  }
+  return vus.map((p, k) => tous.filter(w => w.k === k).map(w => Math.round(w.t * 100) / 100));
 }
 
 /* ── LA FABRIQUE ── */

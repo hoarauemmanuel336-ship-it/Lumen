@@ -153,6 +153,13 @@ html body .med-t{font-size:13.5px;color:var(--h-t3);font-variant-numeric:tabular
 html body .med-ic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--h-l2);background:none;color:var(--h-t1);cursor:pointer;text-decoration:none;transition:border-color .25s,color .25s}
 html body .med-ic:is(:hover,:focus-visible){border-color:var(--h-or);color:var(--h-or);outline:none}
 html body .med-ic[hidden]{display:none}
+/* une méditation gardée sur l'appareil porte une coche crème sur le bouton
+   du téléchargement ; pendant la mise de côté, un anneau dit l'avancement */
+html body .med-tele{position:relative}
+html body .med-coche{position:absolute;right:-7px;top:-7px;display:none;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--h-or-plein);color:#000}
+html body .med-coche svg{width:11px;height:11px;stroke-width:2.6}
+html body .med-lecteur.garde .med-coche{display:inline-flex}
+html body .med-lecteur.charge .med-tele::after{content:'';position:absolute;inset:-4px;border-radius:2px;background:conic-gradient(var(--h-or) var(--med-g,0%),rgba(255,255,255,.12) 0);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);padding:2px;pointer-events:none}
 html body .med-barre{width:100%;min-width:0;height:22px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;--med-p:0%}
 html body .med-barre::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,var(--h-or-plein) var(--med-p),var(--h-l2) var(--med-p))}
 html body .med-barre::-moz-range-track{height:3px;background:var(--h-l2)}
@@ -193,6 +200,8 @@ html body .overlay.on{display:flex}
    chaque rangée porte le titre, puis le jour et la durée dessous, pour que
    les titres longs se lisent en entier sur téléphone */
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen{z-index:1200}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-garde-fen{z-index:1200}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-garde-fen .choix{width:100%;text-align:left}
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .choix{width:100%;text-align:left}
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .choix .med-l{white-space:normal;overflow:visible;line-height:1.25;padding:2px 0}
 html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.med-fen .choix .med-l small{display:block;margin-top:3px;font-size:14.5px;font-weight:400;color:var(--h-t3)}

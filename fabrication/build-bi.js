@@ -1189,6 +1189,24 @@ if (fs.existsSync(CONTENU + 'liturgie')) {
   for (const f of fs.readdirSync(CONTENU + 'liturgie')) fs.copyFileSync(CONTENU + `liturgie/${f}`, `${OUT}/liturgie/${f}`);
 }
 
+// le texte de chaque audio d'Étude, qui suit la voix (fabrication/audio-texte.js,
+// pages/etude.js, LES AUDIOS) : servi à /audios/, il doit appartenir à un audio
+// du catalogue, et ses mots tenir dans la durée de la voix
+if (fs.existsSync(CONTENU + 'audios')) {
+  const audios = {};
+  for (const b of diagrammesDuParcours().blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) if (p.audio) audios[p.audio.fichier.replace(/\.mp3$/, '')] = p.audio;
+  fs.mkdirSync(`${OUT}/audios`, { recursive: true });
+  for (const f of fs.readdirSync(CONTENU + 'audios')) {
+    const nom = f.replace(/\.json$/, ''), a = audios[nom];
+    if (!a) throw new Error('audios : texte sans audio au catalogue, ' + f);
+    const d = JSON.parse(fs.readFileSync(CONTENU + `audios/${f}`, 'utf8'));
+    if (!Array.isArray(d.mots) || !d.mots.length || !Array.isArray(d.paragraphes) || d.paragraphes[0] !== 0) throw new Error('audios : texte mal formé, ' + f);
+    if (d.mots[d.mots.length - 1][0] > a.duree) throw new Error('audios : le texte dépasse la voix, ' + f);
+    if (d.mots.some(m => typeof m[0] !== 'number' || typeof m[1] !== 'string' || (m.length > 2 && !['i', 'r'].includes(m[2])))) throw new Error('audios : mot mal formé, ' + f);
+    fs.copyFileSync(CONTENU + `audios/${f}`, `${OUT}/audios/${f}`);
+  }
+}
+
 // robots.txt et en-têtes : l'interrupteur des moteurs de recherche (REF)
 ecrire('robots.txt', REF.ouvert
   ? `User-agent: *\nAllow: /\n\nSitemap: ${ADRESSE}/sitemap.xml\n`

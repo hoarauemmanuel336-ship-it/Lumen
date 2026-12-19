@@ -38,3 +38,7 @@ La tâche suit ces étapes, dans l'ordre. Elle travaille dans un clone du dépô
 ## Ce qui reste à la fabrique du site
 
 La voix, le moment où chaque mot est dit, l'entrée au journal, la parution à minuit, la pause et la reprise après pause, le ménage des méditations de plus d'un an : tout cela reste à la fabrique et à l'horloge (`netlify/functions/`), quelle que soit la plume.
+
+## Sur l'appareil du lecteur
+
+Le bouton du téléchargement, dans le lecteur de l'accueil, propose deux choix, comme celui des audios d'Étude : télécharger le fichier, ou garder la méditation dans le site pour l'écouter hors ligne (`pages/accueil.js`, « garder une méditation sur l'appareil »). Une méditation gardée (sa voix et son texte, dans le cache « lv-meditations » du navigateur) se lit toujours depuis l'appareil, même avec une connexion, et se retire du même bouton ; sans connexion, l'accueil montre la plus récente des méditations gardées. Elle reste sur l'appareil après que le coffre l'a effacée, et la suppression du compte la retire.

@@ -2166,12 +2166,54 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      crème qui lance et arrête la voix, la piste et les minutes, le
      téléchargement ; la piste porte la marque de chaque partie, et la liste
      des parties mène à chacune. Chaque appareil garde l'endroit où l'on
-     s'est arrêté, et la page y reprend. Quitter la page arrête la voix. */
+     s'est arrêté, et la page y reprend. Quitter la page arrête la voix.
+     Le bouton du téléchargement propose deux choix (Emmanuel : « pas deux
+     boutons mais un seul ») : télécharger le fichier, ou garder l'audio
+     dans le site, sur l'appareil (le cache « lv-audios »). Un audio gardé
+     se lit toujours depuis l'appareil, avec ou sans connexion (Emmanuel :
+     « l'audio doit se lire avec ce qu'elle a téléchargé même si on a une
+     connexion ») ; il se retire du même bouton. */
   const IC_AU_JOUER='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>';
   const IC_AU_PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z" fill="currentColor"/></svg>';
   const IC_AU_PREC='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 5h2v14H6zM19 5v14L9 12z" fill="currentColor"/></svg>';
   const IC_AU_SUIV='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M16 5h2v14h-2zM5 5v14l10-7z" fill="currentColor"/></svg>';
   const IC_AU_TELE='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg>';
+  const IC_AU_GARDE='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2"/><path d="M12 7v7M9 11.2l3 3 3-3M10.5 18h3"/></svg>';
+  const IC_AU_OK='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const IC_AU_RETIRE='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.8h5V7M6.8 7l.9 12.6h8.6l.9-12.6"/></svg>';
+  const IC_AU_X='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  const AU_CACHE='lv-audios', AU_EN_COURS={}, AU_TAILLE={};
+  const auAdresse=f=>'/parcours/videos/'+encodeURIComponent(f);
+  const auTexte=f=>'/audios/'+encodeURIComponent(f.replace(/\.mp3$/,''))+'.json';
+  const auMo=n=>n>0?Math.max(1,Math.round(n/1048576))+' Mo':'';
+  /* l'audio gardé sur l'appareil, s'il l'est */
+  async function auGarde(f){
+    try{ if(!('caches' in window))return null; const c=await caches.open(AU_CACHE); return (await c.match(auAdresse(f)))||null; }catch(_){return null;}
+  }
+  /* garder un audio : la voix entière, venue du coffre, rangée dans le cache
+     du site ; un seul téléchargement à la fois par audio, même si la page
+     est quittée et rouverte entre-temps (« suivis » reçoit l'avancement) */
+  function auMetDeCote(f){
+    if(AU_EN_COURS[f])return AU_EN_COURS[f];
+    const e={p:0,suivis:new Set()};
+    e.promesse=(async()=>{
+      const r=await fetch(auAdresse(f),{cache:'no-store'});
+      if(!r.ok||!r.body)throw new Error('réseau');
+      const tot=+r.headers.get('content-length')||0, rd=r.body.getReader(), morceaux=[];
+      let n=0;
+      for(;;){const {done,value}=await rd.read(); if(done)break; morceaux.push(value); n+=value.length; e.p=tot?n/tot:0; e.suivis.forEach(s=>s(e.p));}
+      const b=new Blob(morceaux,{type:'audio/mpeg'});
+      const c=await caches.open(AU_CACHE);
+      await c.put(auAdresse(f),new Response(b,{headers:{'content-type':'audio/mpeg','content-length':String(b.size)}}));
+      /* le texte qui suit la voix part avec elle */
+      try{const rt=await fetch(auTexte(f),{cache:'no-store'});if(rt.ok)await c.put(auTexte(f),rt);}catch(_){}
+      AU_TAILLE[f]=b.size;
+      return b;
+    })();
+    e.promesse.then(()=>{delete AU_EN_COURS[f];},()=>{delete AU_EN_COURS[f];});
+    AU_EN_COURS[f]=e;
+    return e;
+  }
   const minAu=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0');};
   function ouvreAudio(f){
     if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.mp3$/.test(f))return;
@@ -2196,8 +2238,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       +'<button type="button" class="et-au-ic et-au-suiv" aria-label="Partie suivante" title="Partie suivante">'+IC_AU_SUIV+'</button>'
       +'<div class="et-au-piste"><div class="et-au-bw"><span class="et-au-mq">'+marques+'</span><input type="range" class="et-au-barre" min="0" max="'+Math.round(duree)+'" step="1" value="0" aria-label="Avancer dans l’audio"></div>'
       +'<span class="et-au-temps"><span class="et-au-t et-au-ici">0:00</span><span class="et-au-t et-au-nom"></span><span class="et-au-t et-au-tout">'+minAu(duree)+'</span></span></div>'
-      +'<a class="et-au-ic et-au-tele" href="/parcours/videos/'+encodeURIComponent(f)+'" download="'+esc(titre)+'.mp3" aria-label="Télécharger l’audio" title="Télécharger">'+IC_AU_TELE+'</a>'
+      +'<button type="button" class="et-au-ic et-au-tele" aria-label="Télécharger ou garder l’audio" title="Télécharger" aria-haspopup="dialog">'+IC_AU_TELE+'<span class="et-au-coche" aria-hidden="true">'+IC_AU_OK+'</span></button>'
       +'</div>'
+      +'<p class="et-au-ligne" aria-live="off"></p>'
       +'<p class="et-au-rep" hidden></p>'
       +(P.length?'<ol class="et-au-pl">'+P.map((x,i)=>'<li><button type="button" class="et-au-p" data-t="'+(+x[0])+'"><span class="et-au-pc">'+minAu(x[0])+'</span><span class="et-au-pn">'+esc(x[1])+'</span></button></li>').join('')+'</ol>':'')
       +'<audio class="et-au-a" preload="none" src="/parcours/videos/'+encodeURIComponent(f)+'"></audio>'
@@ -2209,7 +2252,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     let glisse=false, attendu=null, garde=0;
     const fin=()=>barre.max>0?+barre.max:duree;
     const partieDe=s=>{let k=0;for(let i=0;i<P.length;i++)if(s>=P[i][0]-0.05)k=i;return k;};
+    let suitTexte=null;
     function remplit(s){
+      if(suitTexte)suitTexte(s);
       barre.style.setProperty('--au-p',(fin()>0?s/fin()*100:0)+'%');
       ici.textContent=minAu(s);
       if(P.length){const k=partieDe(s);nom.textContent=P[k][1];lignes.forEach((l,i)=>l.classList.toggle('ici',i===k));}
@@ -2264,6 +2309,157 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       ac('previoustrack',P.length?prec:null); ac('nexttrack',P.length?suiv:null);
       ac('seekto',e=>{if(e&&isFinite(e.seekTime))va(e.seekTime);});
     }
+    /* ── le texte qui suit la voix ──
+       Une seule ligne, sous le lecteur, comme un sous-titre : la phrase
+       que dit la voix, coupée en lignes qui tiennent dans la largeur du
+       lecteur, de préférence après une ponctuation ; le mot dit s'allume.
+       Comme partout sur le site, une citation de la Bible est en italique
+       et sa référence en gras après elle (« i » et « r » dans le texte).
+       Les instants viennent de l'alignement mesuré sur la voix
+       (contenu/audios/, fabrication/audio-texte.js) ; un audio gardé sur
+       l'appareil garde aussi son texte. */
+    const boite=d.querySelector('.et-au-ligne');
+    function rendTexte(x){
+      const M=x.mots, D=new Set(x.paragraphes), NB='\u00a0';
+      /* la ponctuation haute et les guillemets gardent l'espace insécable du
+         français : ils restent collés au mot qui les précède ou les suit */
+      const colle=i=>i>0&&(/^[:;!?»]/.test(M[i][1])||/«$/.test(M[i-1][1]));
+      let L=[], larg=0, cur=-1, dits=-1, spans=[];
+      function coupe(){
+        const st=getComputedStyle(boite), cv=coupe.cv||(coupe.cv=document.createElement('canvas').getContext('2d'));
+        cv.font=st.fontStyle+' '+st.fontWeight+' '+st.fontSize+' '+st.fontFamily;
+        const W=boite.clientWidth-2, esp=cv.measureText(' ').width;
+        L=[]; let l=null, w=0, coupure=-1;
+        const ferme=()=>{if(l&&l.i.length)L.push(l);l=null;w=0;coupure=-1;};
+        for(let i=0;i<M.length;i++){
+          const mw=cv.measureText(M[i][1]).width*(M[i][2]==='r'?1.12:1);
+          if(l&&!D.has(i)&&!colle(i)&&w+esp+mw>W){
+            /* la ligne déborde : elle se coupe après la dernière ponctuation
+               si elle en a une au-delà de la moitié, sinon ici */
+            if(coupure>0&&coupure<l.i.length){const reste=l.i.splice(coupure);ferme();l={i:reste};w=reste.reduce((s,k,n)=>s+cv.measureText(M[k][1]).width+(n?esp:0),0);}
+            else ferme();
+          }
+          if(!l||D.has(i)){ferme();l={i:[]};}
+          w+=(l.i.length?esp:0)+mw; l.i.push(i);
+          if(/[,;:.!?»]$/.test(M[i][1])&&w>W*0.5)coupure=l.i.length;
+        }
+        ferme();
+        L.forEach(x=>x.t=M[x.i[0]][0]);
+        larg=boite.clientWidth; cur=-1;
+      }
+      function montre(k){
+        cur=k; dits=-1;
+        const l=L[k]; let h='';
+        l.i.forEach((m,n)=>{h+=(n?(colle(m)?NB:' '):'')+'<span class="mw'+(M[m][2]==='i'?' it':M[m][2]==='r'?' ref':'')+'" data-t="'+M[m][0]+'">'+esc(M[m][1])+'</span>';});
+        boite.innerHTML=h; spans=[].slice.call(boite.children);
+      }
+      function suit(s){
+        if(!L.length||boite.clientWidth!==larg)coupe();
+        if(!L.length)return;
+        let k=0; for(let n=0;n<L.length;n++){if(L[n].t<=s+0.02)k=n;else break;}
+        if(k!==cur)montre(k);
+        const l=L[k]; let n=-1; while(n+1<l.i.length&&M[l.i[n+1]][0]<=s+0.02)n++;
+        if(s<=0)n=-1;
+        if(n!==dits){spans.forEach((x,m)=>x.classList.toggle('dit',m<=n));dits=n;}
+      }
+      let image=0;
+      const tourne=()=>{suit(a.currentTime||0);image=requestAnimationFrame(tourne);};
+      a.addEventListener('play',()=>{cancelAnimationFrame(image);image=requestAnimationFrame(tourne);});
+      const stop=()=>cancelAnimationFrame(image);
+      a.addEventListener('pause',stop); a.addEventListener('ended',stop);
+      /* à l'arrêt, un saut (une partie, la barre, la reprise) montre la ligne
+         où la voix reprendra */
+      suitTexte=s=>{if(a.paused)suit(s);};
+      boite.addEventListener('click',ev=>{
+        const w=ev.target.closest&&ev.target.closest('.mw'); if(!w)return;
+        va(+w.getAttribute('data-t')||0); if(a.paused)lance();
+      });
+      window.addEventListener('resize',()=>{larg=-1;if(a.paused)suit(attendu!=null?attendu:a.currentTime||0);});
+      const s0=attendu!=null?attendu:a.currentTime;
+      (document.fonts&&document.fonts.ready||Promise.resolve()).then(()=>{if(OUVERT===o){larg=-1;suit(s0||0);}});
+      o.quitteTexte=stop;
+    }
+    (async()=>{
+      try{
+        let r=null;
+        try{ if('caches' in window){const c=await caches.open(AU_CACHE); r=await c.match(auTexte(f));} }catch(_){}
+        if(!r)r=await fetch(auTexte(f));
+        if(!r||!r.ok)throw 0;
+        const x=await r.json();
+        if(OUVERT===o&&Array.isArray(x.mots))rendTexte(x);
+      }catch(_){ boite.hidden=true; }
+    })();
+    /* ── garder l'audio sur l'appareil ──
+       Un audio gardé se lit depuis l'appareil (une adresse locale faite de
+       la voix gardée), avec ou sans connexion ; la voix change de source
+       seulement à l'arrêt, sans perdre la place. */
+    const bT=d.querySelector('.et-au-tele');
+    let local='', gardee=null;
+    const placeIci=()=>attendu!=null?attendu:a.currentTime;
+    function source(url){
+      if(!a.paused)return false;
+      const s=placeIci(); a.src=url; attendu=s>0?s:null; return true;
+    }
+    function utilise(b){
+      if(OUVERT!==o)return;
+      gardee=b; AU_TAILLE[f]=b.size;
+      const u=URL.createObjectURL(b);
+      if(source(u)){ if(local)URL.revokeObjectURL(local); local=u; } else URL.revokeObjectURL(u);
+      d.classList.add('garde'); bT.setAttribute('aria-label','Télécharger l’audio, ou le retirer de cet appareil');
+    }
+    auGarde(f).then(r=>r?r.blob():null).then(b=>{if(b)utilise(b);}).catch(()=>{});
+    function suit(e){
+      const s=p=>{ if(OUVERT!==o)return; d.classList.add('charge'); bT.style.setProperty('--au-g',Math.round(p*100)+'%'); const l=document.querySelector('.et-au-fen .et-au-av'); if(l)l.textContent=p?Math.round(p*100)+' %':'…'; };
+      e.suivis.add(s); s(e.p);
+      e.promesse.then(b=>{ e.suivis.delete(s); if(OUVERT!==o)return; d.classList.remove('charge'); utilise(b); avis('« '+titre+' » est gardé sur cet appareil.'); fermeFeuille(); },
+        er=>{ e.suivis.delete(s); if(OUVERT!==o)return; d.classList.remove('charge'); avis(er&&er.name==='QuotaExceededError'?'Il n’y a plus assez de place sur cet appareil.':'L’audio n’a pas pu être gardé. Réessayez avec une connexion.'); fermeFeuille(); });
+    }
+    if(AU_EN_COURS[f])suit(AU_EN_COURS[f]);
+    async function retire(){
+      try{ const c=await caches.open(AU_CACHE); await c.delete(auAdresse(f)); await c.delete(auTexte(f)); }catch(_){}
+      gardee=null; d.classList.remove('garde'); bT.setAttribute('aria-label','Télécharger ou garder l’audio');
+      if(local&&source(auAdresse(f))){URL.revokeObjectURL(local);local='';}
+      avis('« '+titre+' » est retiré de cet appareil.');
+    }
+    function telecharge(){
+      const l=document.createElement('a');
+      l.href=local||auAdresse(f); l.download=titre+'.mp3'; l.rel='noopener';
+      document.body.appendChild(l); l.click(); l.remove();
+    }
+    /* la feuille des deux choix, sur le modèle des feuilles d'actions du site */
+    let fen=null;
+    function fermeFeuille(){ if(fen){fen.remove();fen=null;} document.removeEventListener('keydown',echap); }
+    function echap(ev){ if(ev.key==='Escape')fermeFeuille(); }
+    function ouvreFeuille(){
+      fermeFeuille();
+      const enCours=AU_EN_COURS[f], taille=auMo(AU_TAILLE[f]);
+      fen=document.createElement('div');
+      fen.className='overlay feuille et-au-fen on';
+      fen.setAttribute('role','dialog'); fen.setAttribute('aria-modal','true'); fen.setAttribute('aria-labelledby','et-au-fen-t');
+      const rang=(cls,ic,lib,pr,act)=>'<button type="button" class="choix'+cls+'"'+(act?' data-act="'+act+'"':'')+'><span class="cx-ic">'+ic+'</span><span>'+lib+'</span>'+(pr?'<i'+(act===null?' class="et-au-av"':'')+'>'+pr+'</i>':'')+'</button>';
+      fen.innerHTML='<div class="modal"><h2 class="modal-titre" id="et-au-fen-t">'+esc(titre)+'</h2>'
+        +'<button type="button" class="feuille-x" aria-label="Fermer">'+IC_AU_X+'</button>'
+        +'<div id="choix-liste">'
+        +rang('',IC_AU_TELE,'Télécharger le fichier','MP3'+(taille?' · '+taille:''),'tele')
+        +(gardee?rang(' off',IC_AU_OK,'Gardé sur cet appareil','se lit sans connexion','')+rang(' del',IC_AU_RETIRE,'Retirer de cet appareil',taille,'retire')
+          :enCours?rang(' off',IC_AU_GARDE,'Mise de côté en cours',Math.round(enCours.p*100)+' %',null)
+          :rang('',IC_AU_GARDE,'Garder pour écouter hors ligne',taille||'dans le site','garde'))
+        +'</div></div>';
+      document.body.appendChild(fen);
+      fen.addEventListener('click',ev=>{
+        if(ev.target===fen||(ev.target.closest&&ev.target.closest('.feuille-x'))){fermeFeuille();return;}
+        const r=ev.target.closest&&ev.target.closest('.choix[data-act]'); if(!r)return;
+        const act=r.getAttribute('data-act');
+        if(act==='tele'){telecharge();fermeFeuille();}
+        else if(act==='garde'){suit(auMetDeCote(f));ouvreFeuille();}
+        else if(act==='retire'){retire();fermeFeuille();}
+      });
+      document.addEventListener('keydown',echap);
+      const x=fen.querySelector('.feuille-x'); if(x)x.focus();
+      /* la taille du fichier, demandée au coffre la première fois */
+      if(!AU_TAILLE[f]&&!gardee)fetch(auAdresse(f),{method:'HEAD'}).then(r=>{const n=+r.headers.get('content-length')||0;if(n){AU_TAILLE[f]=n;if(fen&&OUVERT===o)ouvreFeuille();}}).catch(()=>{});
+    }
+    bT.addEventListener('click',ouvreFeuille);
     /* la reprise : la page s'ouvre là où l'on s'était arrêté, et le dit */
     let r=null; try{r=JSON.parse(localStorage.getItem(CLE)||'null');}catch(_){}
     if(r&&r.t>15&&(!duree||r.t<duree-20)){
@@ -2272,7 +2468,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       rep.hidden=false;
       rep.querySelector('.et-au-debut').addEventListener('click',()=>{va(0);rep.hidden=true;try{localStorage.removeItem(CLE);}catch(_){}});
     } else remplit(0);
-    o.quitte=()=>{ retient(); try{a.pause();}catch(_){} if('mediaSession' in navigator){try{navigator.mediaSession.metadata=null;}catch(_){}} };
+    o.quitte=()=>{ retient(); try{a.pause();}catch(_){} fermeFeuille(); if(o.quitteTexte)o.quitteTexte(); if(local){try{a.removeAttribute('src');a.load();}catch(_){} URL.revokeObjectURL(local);local='';} if('mediaSession' in navigator){try{navigator.mediaSession.metadata=null;}catch(_){}} };
     o.code='<h1>'+esc(titre)+'</h1>'+(theme?'<p>Audio du thème « '+esc(theme.titre)+' » d’Étude.</p>':'')+(p&&p.desc?'<p>'+esc(p.desc)+'</p>':'')+(P.length?'<ol>'+P.map(x=>'<li>'+esc(x[1])+' ('+minAu(x[0])+')</li>').join('')+'</ol>':'');
     o.f=d;
     OUVERT=o;

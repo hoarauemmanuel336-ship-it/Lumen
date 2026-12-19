@@ -129,6 +129,9 @@
       }
       k.forEach(function(c){localStorage.removeItem(c);});
       sessionStorage.removeItem('lv_proprio_'+uid);
+      /* les audios d'Étude et les méditations gardés pour l'écoute hors ligne
+         (pages/etude.js, pages/accueil.js) */
+      if(window.caches){caches.delete('lv-audios').catch(function(){});caches.delete('lv-meditations').catch(function(){});}
     }catch(_){}
   }
   function reconnecte(u){
