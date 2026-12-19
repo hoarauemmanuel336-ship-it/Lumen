@@ -1485,7 +1485,53 @@
        "titre": "La conscience",
        "diagramme": "81-la-conscience.html",
        "video": null,
-       "desc": "La conscience, sa formation et ses erreurs."
+       "desc": "La conscience, sa formation et ses erreurs.",
+       "audio": {
+        "fichier": "81-la-conscience.mp3",
+        "duree": 1506.77,
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          69.04,
+          "Du cœur à la conscience"
+         ],
+         [
+          214.47,
+          "Un jugement de la raison"
+         ],
+         [
+          490.14,
+          "La voix de Dieu"
+         ],
+         [
+          659.69,
+          "Les états de la conscience"
+         ],
+         [
+          874.23,
+          "Agir sans se trahir"
+         ],
+         [
+          1017.9,
+          "La conscience qui se trompe"
+         ],
+         [
+          1149.89,
+          "Former sa conscience"
+         ],
+         [
+          1320.41,
+          "Conscience et vérité"
+         ],
+         [
+          1443.62,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "La conscience est la voix intérieure qui juge nos actes. On y voit comment elle fonctionne, comment on la forme et ce qu’on lui doit."
