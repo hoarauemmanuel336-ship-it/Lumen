@@ -1,27 +1,28 @@
 ===== webkit
-CONSOLE ERR@cadre-cours Script error. :0
-ERREUR PAGE ResizeObserver loop completed with undelivered notifications.
 ua Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15
-parcours ([0, 1700, 760, 'lv-dp'], [[0, 0, 1, 0], [0, 0, 760, 0]])
+parcours ([0, 1701, 760, 'lv-dp'], [[0, 0, 1, 0], [0, 0, 760, 0]])
 cadres ['http://localhost:8784/etude.html', 'https://lumen-veritatis.firebaseapp.com/__/auth/iframe?apiKe', 'about:srcdoc']
 proprietes innerHeight:get/conf pageYOffset:get/conf scrollY:get/conf True
 molette impossible ici
-page à 300 ([300, 1700, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300]])
-cours ([0, 6440, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [0, 0, 760, 0], [0, 0, 52, 0]])
-cours à 2500 ([2500, 6440, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [2500, 2500, 760, 2500], [0, 0, 52, 0]]) barre [-2500, '1']
+page à 300 ([300, 1701, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300]])
+cours ([0, 6440, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [0, 0, 760, 0]])
+cours à 2500 ([2500, 6440, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [2500, 2500, 760, 2500]]) barre [-2500, '1']
 rect [-2448, 6387] point A
 sommaire [True, 0, 760, 760] lv-dp lv-dp-fige
 page figée (doit rester 2500) 2500 hidden
-leçon 4 ([0, 14016, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [0, 0, 760, 0], [0, 0, 52, 0]]) barre [0, '1'] Leçon 04 · Comme à des amis
-leçon 4 à 3000 ([3000, 14016, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [3000, 3000, 760, 3000], [0, 0, 52, 0]]) barre [-3000, '1']
-fenêtre 830 ([3000, 14016, 830, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [3000, 3000, 830, 3000], [0, 0, 52, 0]]) barre [-3000, '1']
-rechargé (place gardée ?) ([3000, 14016, 830, 'lv-dp'], [[0, 0, 1, 0], [3000, 3000, 830, 3000], [0, 0, 52, 0]])
-BARRE au repos [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', 'EB Garamond, G', True, True, 'rgba(0, 0, 0, 0)', False, True, 285], ['hidden', 'relative', 52]]
-BARRE après défilement [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', 'EB Garamond, G', True, True, 'rgba(0, 0, 0, 0)', False, True, 285], ['hidden', 'relative', 52]] 1800
-BARRE sommaire ouvert par la barre True ['lv-barre-f on sous', 0, 52, 'visible', '0', 'fixed'] lv-dp lv-dp-fige
-BARRE leçon 2 [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', 'EB Garamond, G', True, True, 'rgba(0, 0, 0, 0)', False, True, 285], ['hidden', 'relative', 52]]
-BARRE rangée [['lv-barre-f on', 0, 24, 'visible', '1', 'fixed'], [24, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', 'EB Garamond, G', True, True, 'rgba(0, 0, 0, 0)', True, True, 0], ['hidden', 'relative', 52]] 1500 1
-BARRE ressortie [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', 'EB Garamond, G', True, True, 'rgba(0, 0, 0, 0)', False, True, 285], ['hidden', 'relative', 52]] 1500
+leçon 4 ([0, 14016, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [0, 0, 760, 0]]) barre [0, '1'] Leçon 04 · Comme à des amis
+leçon 4 à 3000 ([3000, 14016, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [3000, 3000, 760, 3000]]) barre [-3000, '1']
+fenêtre 830 ([3000, 14016, 830, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [3000, 3000, 830, 3000]]) barre [-3000, '1']
+rechargé (place gardée ?) ([3000, 14016, 830, 'lv-dp'], [[0, 0, 1, 0], [3000, 3000, 830, 3000], [0, 0, 830, 0]])
+BARRE au repos ['lv-barre-p on', False, 0, 52, 'visible', '1', 'fixed', 52, 'rgb(10, 10, 10)', 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', 'LV Barre Garamond, E', '12px', 'LV Barre Mono, ', '11px', 285, 44, 26, True, True, 3000, 2]
+BARRE du cours (invisible) ['hidden', 52, '12px', 'rgb(211, 174, 106)', '11px', 285, 44]
+BARRE après défilement ['lv-barre-p on', False, 0, 52, 'visible', '1', 'fixed', 52, 'rgb(10, 10, 10)', 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', 'LV Barre Garamond, E', '12px', 'LV Barre Mono, ', '11px', 285, 44, 26, True, True, 1800, 2]
+BARRE sommaire ouvert par la barre True ['lv-barre-p on sous', False, 0, 52, 'visible', '0'] lv-dp lv-dp-fige
+BARRE leçon 2 ['lv-barre-p on', False, 0, 52, 'visible', '1', 'fixed', 52, 'rgb(10, 10, 10)', 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', 'LV Barre Garamond, E', '12px', 'LV Barre Mono, ', '11px', 285, 44, 26, True, True, 0, 1]
+BARRE ranger {'y': [25.9, 12, 12, 25.9], 'angle': [2, 180, 2, 180], 'fondu': ['0.81', '0.05', '0', '1', '1', '1', '1', '1', '1'], 'haut': [52, 41, 28, 24, 24, 24, 24, 24], 'images': 40}
+BARRE rangée ['lv-barre-p on', True, 0, 24, 'visible', '1', 'fixed', 24, 'rgb(10, 10, 10)', 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', 'LV Barre Garamond, E', '12px', 'LV Barre Mono, ', '11px', 0, 0, 195, True, True, 1500, 1] 1 [True, 52]
+BARRE sortir {'y': [12, 26, 12, 26], 'angle': [180, 0, 0, 180], 'fondu': ['0', '0.02', '0.29', '0.57', '0.72', '0.88', '0.98', '1', '1'], 'haut': [24, 41, 48, 51, 52, 52, 52, 52], 'images': 43}
+BARRE ressortie ['lv-barre-p on', False, 0, 52, 'visible', '1', 'fixed', 52, 'rgb(10, 10, 10)', 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', 'LV Barre Garamond, E', '12px', 'LV Barre Mono, ', '11px', 285, 44, 26, True, True, 1500, 1]
 --- avant le retour
 CONSOLE ERR@cadre-cours Script error. :0
 ERREUR PAGE ResizeObserver loop completed with undelivered notifications.
@@ -37,21 +38,24 @@ cadres ['http://localhost:8784/etude.html', 'about:srcdoc']
 proprietes innerHeight:get/conf pageYOffset:get/conf scrollY:get/conf True
 molette sur le cadre ([500, 1701, 760, 'lv-dp'], [[500, 500, 760, 500]])
 page à 300 ([300, 1701, 760, 'lv-dp'], [[300, 300, 760, 300]])
-cours ([0, 6354, 760, 'lv-dp'], [[300, 300, 760, 300], [0, 0, 760, 0], [0, 0, 52, 0]])
-cours à 2500 ([2500, 6354, 760, 'lv-dp'], [[300, 300, 760, 300], [2500, 2500, 760, 2500], [0, 0, 52, 0]]) barre [-2500, '1']
+cours ([0, 6354, 760, 'lv-dp'], [[300, 300, 760, 300], [0, 0, 760, 0]])
+cours à 2500 ([2500, 6354, 760, 'lv-dp'], [[300, 300, 760, 300], [2500, 2500, 760, 2500]]) barre [-2500, '1']
 rect [-2448, 6301] point A
 sommaire [True, 0, 760, 760] lv-dp lv-dp-fige
 page figée (doit rester 2500) 2500 hidden
-leçon 4 ([0, 13930, 760, 'lv-dp'], [[300, 300, 760, 300], [0, 0, 760, 0], [0, 0, 52, 0]]) barre [0, '1'] Leçon 04 · Comme à des amis
-leçon 4 à 3000 ([3000, 13930, 760, 'lv-dp'], [[300, 300, 760, 300], [3000, 3000, 760, 3000], [0, 0, 52, 0]]) barre [-3000, '1']
-fenêtre 830 ([3000, 13930, 830, 'lv-dp'], [[300, 300, 760, 300], [3000, 3000, 830, 3000], [0, 0, 52, 0]]) barre [-3000, '1']
-rechargé (place gardée ?) ([3000, 13930, 830, 'lv-dp'], [[3000, 3000, 830, 3000], [0, 0, 52, 0]])
-BARRE au repos [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', False, True, 282], ['hidden', 'relative', 52]]
-BARRE après défilement [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', False, True, 282], ['hidden', 'relative', 52]] 1800
-BARRE sommaire ouvert par la barre True ['lv-barre-f on sous', 0, 52, 'visible', '0', 'fixed'] lv-dp lv-dp-fige
-BARRE leçon 2 [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', False, True, 282], ['hidden', 'relative', 52]]
-BARRE rangée [['lv-barre-f on', 0, 24, 'visible', '1', 'fixed'], [24, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', True, True, 0], ['hidden', 'relative', 52]] 1500 1
-BARRE ressortie [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', False, True, 282], ['hidden', 'relative', 52]] 1500
+leçon 4 ([0, 13930, 760, 'lv-dp'], [[300, 300, 760, 300], [0, 0, 760, 0]]) barre [0, '1'] Leçon 04 · Comme à des amis
+leçon 4 à 3000 ([3000, 13930, 760, 'lv-dp'], [[300, 300, 760, 300], [3000, 3000, 760, 3000]]) barre [-3000, '1']
+fenêtre 830 ([3000, 13930, 830, 'lv-dp'], [[300, 300, 760, 300], [3000, 3000, 830, 3000]]) barre [-3000, '1']
+rechargé (place gardée ?) ([3000, 13930, 830, 'lv-dp'], [[3000, 3000, 830, 3000], [0, 0, 830, 0]])
+BARRE au repos ['lv-barre-p on', False, 0, 52, 'visible', '1', 'fixed', 52, 'rgb(10, 10, 10)', 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', '"LV Barre Garamond",', '12px', '"LV Barre Mono"', '11px', 282, 44, 26, True, True, 3000, 2]
+BARRE du cours (invisible) ['hidden', 52, '12px', 'rgb(211, 174, 106)', '11px', 282, 44]
+BARRE après défilement ['lv-barre-p on', False, 0, 52, 'visible', '1', 'fixed', 52, 'rgb(10, 10, 10)', 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', '"LV Barre Garamond",', '12px', '"LV Barre Mono"', '11px', 282, 44, 26, True, True, 1800, 2]
+BARRE sommaire ouvert par la barre True ['lv-barre-p on sous', False, 0, 52, 'visible', '0'] lv-dp lv-dp-fige
+BARRE leçon 2 ['lv-barre-p on', False, 0, 52, 'visible', '1', 'fixed', 52, 'rgb(10, 10, 10)', 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"LV Barre Garamond",', '12px', '"LV Barre Mono"', '11px', 282, 44, 26, True, True, 0, 1]
+BARRE ranger {'y': [26, 12, 12, 26], 'angle': [0, 180, 0, 180], 'fondu': ['1', '0.64', '0.13', '0', '0', '1', '1', '1', '1'], 'haut': [52, 50, 41, 28, 24, 24, 24, 24], 'images': 44}
+BARRE rangée ['lv-barre-p on', True, 0, 24, 'visible', '1', 'fixed', 24, 'rgb(10, 10, 10)', 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"LV Barre Garamond",', '12px', '"LV Barre Mono"', '11px', 0, 0, 195, True, True, 1500, 1] 1 [True, 52]
+BARRE sortir {'y': [12, 26, 12, 26], 'angle': [180, 0, 0, 180], 'fondu': ['1', '0', '0.23', '0.47', '0.68', '0.85', '0.96', '1', '1'], 'haut': [24, 39, 48, 51, 52, 52, 52, 52], 'images': 43}
+BARRE ressortie ['lv-barre-p on', False, 0, 52, 'visible', '1', 'fixed', 52, 'rgb(10, 10, 10)', 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"LV Barre Garamond",', '12px', '"LV Barre Mono"', '11px', 282, 44, 26, True, True, 1500, 1]
 --- avant le retour
 CONSOLE ERR@cadre-cours ResizeObserver loop completed with undelivered notifications. about:srcdoc:0
 retour ([0, 1773, 830, 'lv-dp'], [[0, 0, 830, 0]])
