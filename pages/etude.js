@@ -718,6 +718,7 @@ var css='#w .bh.lv-b{display:flex;align-items:center;gap:16px;margin:0;padding:2
 +'#w .lv-bki svg{flex:none;display:block}'
 +'#w .lv-bki b{font-weight:600}'
 +'#w .lv-bki.fait{color:#fff}#w .lv-bki.cours{color:rgba(255,255,255,.7)}#w .lv-bki.avenir{color:rgba(255,255,255,.25)}'
++'#w .lv-vv .th-h .lv-bkt{margin-left:auto;margin-right:18px}#w .lv-vv .th-h .lv-bkt+.lv-cam{margin-left:0}'
 +'@media (max-width:640px){#w .lv-bk{gap:7px}#w .lv-bki{gap:3px;font-size:11px}#w .lv-bki svg{width:13px;height:13px}}'
 +'#w .lv-dv{display:flex;align-items:center;gap:14px;margin:64px 0 12px;padding:0 12px}'
 +'#w .lv-dv.lv-d1{margin-top:36px}'
@@ -865,22 +866,35 @@ function faitesV(t){return t.p.filter(function(p){return p.dg||p.v||p.a;}).lengt
    « faite » quand tous ses thèmes l'ont, « à venir » quand aucune paire ne
    l'a, « en cours » entre les deux, avec le nombre de thèmes qui l'ont.
    « Disponible » quand les trois sont faites, « À venir » quand rien n'est
-   fait ; entre les deux, trois repères seuls (diagramme, casque, caméra),
-   sans mot (Emmanuel : « les icônes suffisent ») : un repère allumé avec sa
+   fait ; entre les deux, deux repères seuls (casque, caméra), sans mot
+   (Emmanuel : « les icônes suffisent ») : les diagrammes comptent pour
+   « Disponible » et « À venir » mais n'ont pas de repère, puisqu'ils sont
+   tous faits (Emmanuel : « supprime toutes les icônes de diagramme ») ;
+   un repère allumé avec sa
    coche pour ce qui est fait, le nombre de thèmes pour ce qui est en cours,
    un repère éteint pour ce qui est à venir. Les repères
    sont blancs, non crème (Emmanuel : « blanc, pas couleur d'accent »). */
-var IC_DIA_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="7" height="5"/><rect x="14" y="3.5" width="7" height="5"/><rect x="8.5" y="15.5" width="7" height="5"/><path d="M6.5 8.5v3.5h11V8.5M12 12v3.5"/></svg>';
 var IC_CAM_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
 var IC_AUD_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6.5" rx="1.4"/><rect x="16.5" y="14" width="4" height="6.5" rx="1.4"/></svg>';
 function etatSorte(b,k){var L=b.th.length,pl=b.th.filter(function(t){return t.p.length&&t.p.every(function(p){return p[k];});}).length,
 un=b.th.some(function(t){return t.p.some(function(p){return p[k];});});return {e:pl===L?'fait':un?'cours':'avenir',n:pl,L:L};}
-function etiquetteV(b){var S=[['dg','Diagrammes',IC_DIA_P],['a','Audios',IC_AUD_P],['v','Vidéos',IC_CAM_P]].map(function(x){var e=etatSorte(b,x[0]);e.nom=x[1];e.ic=x[2];return e;});
+function etiquetteV(b){var S=[['dg','Diagrammes',''],['a','Audios',IC_AUD_P],['v','Vidéos',IC_CAM_P]].map(function(x){var e=etatSorte(b,x[0]);e.nom=x[1];e.ic=x[2];return e;});
 if(S.every(function(e){return e.e==='fait';}))return '<span class="lv-be ok">Disponible</span>';
 if(S.every(function(e){return e.e==='avenir';}))return '<span class="lv-be avenir">À venir</span>';
-var dit=S.map(function(e){return e.nom+(e.e==='fait'?' : faits':e.e==='avenir'?' : à venir':' : '+e.n+' thème'+(e.n>1?'s':'')+' sur '+e.L);}).join(', ');
+var dit=S.slice(1).map(function(e){return e.nom+(e.e==='fait'?' : faits':e.e==='avenir'?' : à venir':' : '+e.n+' thème'+(e.n>1?'s':'')+' sur '+e.L);}).join(', ');
 return '<span class="lv-bk" role="img" aria-label="'+escV(dit)+'" title="'+escV(dit)+'">'
-+S.map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='fait'?'<b>✓</b>':e.e==='cours'?'<b>'+e.n+'/'+e.L+'</b>':'')+'</span>';}).join('')+'</span>';}
++S.slice(1).map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='fait'?'<b>✓</b>':e.e==='cours'?'<b>'+e.n+'/'+e.L+'</b>':'')+'</span>';}).join('')+'</span>';}
+/* Chaque thème porte aussi ses repères, les mêmes que ceux du bloc
+   (casque, caméra, sans diagramme), juste avant sa caméra : on voit
+   d'un regard quel thème a déjà son audio ou sa vidéo, sans les ouvrir un
+   à un (Emmanuel : « on est obligé d'essayer chaque thème pour savoir
+   lequel contient l'audio, la vidéo déjà faite »). Coche pour ce qui est
+   fait, éteint pour ce qui est à venir ; un thème de plusieurs vues dont
+   une partie seulement est faite montre le nombre de vues faites. */
+function reperesTheme(t){var P=t.p.length;if(!P)return '';
+var S=[['dg','Diagramme',''],['a','Audio',IC_AUD_P],['v','Vidéo',IC_CAM_P]].map(function(x){var n=t.p.filter(function(p){return p[x[0]];}).length;return {e:n===P?'fait':n?'cours':'avenir',n:n,P:P,nom:x[1],ic:x[2]};});
+var dit=S.slice(1).map(function(e){return e.nom+(e.e==='fait'?' : fait':e.e==='avenir'?' : à venir':' : '+e.n+' vue'+(e.n>1?'s':'')+' sur '+e.P);}).join(', ');
+return '<span class="lv-bk lv-bkt" role="img" aria-label="'+escV(dit)+'" title="'+escV(dit)+'">'+S.slice(1).map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='fait'?'<b>✓</b>':e.e==='cours'?'<b>'+e.n+'/'+e.P+'</b>':'')+'</span>';}).join('')+'</span>';}
 function construitV(){if(VV)return VV;var W=document.querySelector('#w'),O=W&&W.querySelector('.lv-ong');if(!O)return null;
 var h='';VUES.forEach(function(b,i){var L=b.th.length,et=etiquetteV(b);
 DIVS.forEach(function(d,k){if(d.n===i)h+=enteteDiv(d,k);});
@@ -888,7 +902,7 @@ var seul=DIVS.some(function(d,k){return d.n===i&&seulBloc(k);});
 h+='<div class="bh mul lv-b'+(i===0?' lv-premier':'')+(seul?' lv-seul':'')+'" role="button" tabindex="0" aria-expanded="false" data-vb="'+i+'" style="'+teinteV(b.c)+'"><span class="lv-bn">'+(i<9?'0':'')+(i+1)+'</span><span class="lv-bt"><span class="bh-n">'+escV(b.nom)+'</span></span>'+et+'<span class="lv-bc">'+L+(L>1?' thèmes':' thème')+'</span><span class="lv-bv">›</span></div>';
 b.th.forEach(function(t,k){var f=faitesV(t);
 h+='<div class="th lv-dans lv-cache" data-vi="'+i+'" data-vt="'+escV(t.n)+'" style="'+teinteV(b.c)+'"><div class="th-h"><span class="tag">'+escV(t.n)+'</span><div class="th-t">'+escV(t.ti)+'</div>'
-+(f?'<span class="lv-cours lv-cam" role="button" tabindex="0" aria-label="Les vues du thème" title="Les vues du thème">'+IC_CAM+'</span>':'')+'</div>'
++reperesTheme(t)+(f?'<span class="lv-cours lv-cam" role="button" tabindex="0" aria-label="Les vues du thème" title="Les vues du thème">'+IC_CAM+'</span>':'')+'</div>'
 +'</div>';});});
 h+='<div class="lv-fin"></div>';
 VV=document.createElement('div');VV.className='lv-vv';VV.innerHTML=h;
