@@ -359,6 +359,14 @@
     +'window.addEventListener("message",function(e){if(e.source===parent&&e.data&&"lvBarre" in e.data)regle(!!e.data.lvBarre);});'
     +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(H,{childList:true,subtree:true});}'
     +'})();</scr'+'ipt>';
+  /* ── LE SOMMAIRE D'UN COURS ARRIVE D'UN SEUL TENANT ──
+     Le moteur des cours fait arriver les lignes du sommaire l'une après
+     l'autre, en cascade ; dans Étude, elles arrivent d'un seul tenant avec
+     le volet, comme l'onglet Bible (Emmanuel : « retire-la »). Les fichiers
+     de cours restent tels quels, et le moteur, fermé sur lui-même, ne se
+     règle pas de l'extérieur : l'entrée de chaque ligne du sommaire (un
+     glissement depuis la gauche) est jouée sans durée, donc aussitôt. */
+  const SANS_CASCADE='<scr'+'ipt>(function(){var A=Element.prototype.animate;if(!A)return;Element.prototype.animate=function(k,o){try{if(o&&typeof o==="object"&&this.matches&&this.matches("#som .se")&&k&&k[0]&&/translateX/.test(k[0].transform||"")){o.duration=0;o.delay=0;}}catch(e){}return A.call(this,k,o);};})();</scr'+'ipt>';
   const BARRE_RANGEE=()=>{try{return localStorage.getItem('lv_barre_cours')==='1';}catch(_){return false;}};
   /* ── LES RÉFÉRENCES SEULES SE TOUCHENT ──
      Dans un cours ou un diagramme, une référence biblique écrite seule
@@ -1472,7 +1480,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       doc=doc.replace('<head>',()=>'<head>'+(BARRE_RANGEE()?'<scr'+'ipt>document.documentElement.setAttribute("data-lv-rangee","")</scr'+'ipt>':'')+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}#som,#voile{position:fixed!important;top:0!important;bottom:0!important;height:auto!important}</style>':'')+REPLI_LECONS);
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
-      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+doc.slice(k);
+      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+doc.slice(k);
     }else if(o.genre==='diagramme'){
       /* le texte de lecture d'un diagramme (ses explications) a la taille
          de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
