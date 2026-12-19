@@ -160,16 +160,18 @@
   + 'padding:16px 7px;cursor:pointer;user-select:none;transition:color .3s,border-color .35s,box-shadow .4s}'
   + '#bp-tab:hover{color:var(--or-pale,#f8f3e6);border-color:var(--or,#e6d0a0)}'
   + '#bp-tab.bp-tab-masque{display:none!important}'
-  /* le voile paraît et s'efface en fondu, au rythme du tiroir qui glisse ;
-     effacé, il reste en place mais invisible et ne retient aucun geste */
-  + '#bp-voile{position:fixed;inset:0;z-index:108;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,visibility 0s linear .35s}'
-  + '#bp-voile.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .35s ease,visibility 0s}'
+  /* Le tiroir a le rythme du sommaire des cours (Emmanuel) : il s'ouvre en
+     0,38 s en se posant doucement, et se referme plus vite, en 0,26 s, en
+     accélérant, pour rendre aussitôt la page. Le voile suit le même rythme ;
+     effacé, il reste en place mais invisible et ne retient aucun geste. */
+  + '#bp-voile{position:fixed;inset:0;z-index:108;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .26s cubic-bezier(.4,0,1,1),visibility 0s linear .26s}'
+  + '#bp-voile.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .38s cubic-bezier(.2,.7,.3,1),visibility 0s}'
   /* Le tiroir est large : il porte la vraie page, avec sa barre de sélection
      et ses menus, qui ont besoin de place pour respirer. */
   + '#bp-pan{position:fixed;left:0;top:0;bottom:0;width:min(640px,100vw);z-index:110;background:#000;'
   + 'border-right:1px solid var(--filet,rgba(231,224,207,.14));display:flex;flex-direction:column;'
-  + 'transform:translateX(-103%);transition:transform .35s cubic-bezier(.25,.7,.3,1)}'
-  + '#bp-pan.on{transform:none}'
+  + 'transform:translateX(-103%);transition:transform .26s cubic-bezier(.4,0,1,1)}'
+  + '#bp-pan.on{transform:none;transition:transform .38s cubic-bezier(.2,.7,.3,1)}'
   + '.bp-tete{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid var(--filet,rgba(231,224,207,.14))}'
   + '.bp-titre{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--or,#e6d0a0)}'
   + '.bp-icone{display:inline-flex;align-items:center;color:var(--pa,rgba(255,255,255,.6));cursor:pointer;padding:2px;transition:color .3s}'
