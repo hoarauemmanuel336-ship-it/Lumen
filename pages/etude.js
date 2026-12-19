@@ -21,6 +21,57 @@
   ['cormorant-garamond-latin-normal','eb-garamond-latin-normal'].forEach(f=>{const l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/polices-cours/site-'+f+'.woff2';document.head.appendChild(l);});
   const acts=document.getElementById('et-acts');
   if(!acts)return;
+  /* ── SUR TÉLÉPHONE, C'EST LA PAGE QUI DÉFILE ──
+     Les navigateurs de téléphone ne rangent leur barre que quand la page
+     elle-même défile (Emmanuel : « ça marche quand je suis sur la Bible
+     mais pas sur les cours et diagrammes »). Sur un écran tactile, le
+     cadre du parcours, d'un cours ou d'un diagramme reste à l'écran, mais
+     le geste passe à la page : elle porte une cale invisible aussi haute
+     que le contenu du cadre visible, défile, et dit au cadre où elle en
+     est (commun/cadre.js, « LE CADRE SUIT LA PAGE QUI DÉFILE »). Chaque
+     cadre garde sa hauteur de lecture : revenir d'un cours au parcours
+     ramène la page là où le parcours en était. Les pages du choix des
+     cours et des vues d'un thème, dessinées par la page, défilent avec
+     elle. L'ordinateur ne change pas. */
+  const DEFILE_PAGE=(()=>{try{return matchMedia('(pointer:coarse)').matches;}catch(_){return false;}})();
+  window.LV_DEFILE_PAGE=DEFILE_PAGE;
+  const PAGES_CADRES=new Map();
+  let cale=null,actifPage=undefined,taisY=-1,calePrevue=0;
+  function choixOuvert(){ return [...document.querySelectorAll('.et-choix')].some(e=>e.isConnected&&getComputedStyle(e).display!=='none'); }
+  function cadreVisible(){
+    const fs=[...document.querySelectorAll('iframe.res-plein')].filter(f=>{if(!f.isConnected)return false;const s=getComputedStyle(f);return s.visibility!=='hidden'&&s.display!=='none';});
+    return fs.length?fs[fs.length-1]:null;
+  }
+  /* la page se place sans le redire au cadre : taisY est la hauteur qu'elle attend */
+  function placeSansDire(y){
+    const max=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    taisY=Math.min(Math.max(0,Math.round(y)),max);
+    if(Math.abs((window.scrollY||0)-taisY)>0.5)window.scrollTo(0,taisY); else taisY=-1;
+  }
+  function calePage(){
+    calePrevue=0;
+    if(!DEFILE_PAGE)return;
+    if(!cale){cale=document.createElement('div');cale.id='lv-dp-cale';cale.setAttribute('aria-hidden','true');document.body.appendChild(cale);}
+    const choix=choixOuvert(), f=choix?null:cadreVisible(), d=f?PAGES_CADRES.get(f.contentWindow):null;
+    const cle=choix?'choix':(f||null);
+    cale.style.height=d?Math.max(0,Math.round(d.h-d.v+window.innerHeight))+'px':'0px';
+    if(cle!==actifPage){actifPage=cle; placeSansDire(d?d.y:0);}
+    else if(d&&Math.abs((window.scrollY||0)-d.y)>1)placeSansDire(d.y);
+  }
+  const planCale=()=>{ if(DEFILE_PAGE&&!calePrevue)calePrevue=requestAnimationFrame(calePage); };
+  if(DEFILE_PAGE){
+    document.documentElement.classList.add('lv-dp');
+    window.addEventListener('scroll',()=>{
+      const y=Math.round(window.scrollY||0);
+      if(taisY>=0){ if(Math.abs(y-taisY)<=1)return; taisY=-1; }
+      const f=actifPage instanceof HTMLIFrameElement?actifPage:null, d=f?PAGES_CADRES.get(f.contentWindow):null;
+      if(!d)return;
+      d.y=y;
+      try{f.contentWindow.postMessage({lvDefile:y},'*');}catch(_){}
+    },{passive:true});
+    window.addEventListener('resize',planCale);
+    new MutationObserver(planCale).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['style','class','aria-hidden','hidden']});
+  }
   /* ── LE CERCLE DE CHARGEMENT ──
      Le cercle blanc du site tourne au milieu de l'écran noir tant que le
      parcours ou le cours n'est pas dessiné : à l'arrivée sur la page, et à
@@ -719,7 +770,11 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      d'Emmanuel : « toutes les leçons repliées de base »). Toucher une leçon
      ouvre la leçon et ferme le sommaire, comme une partie ou l'ouverture
      (Emmanuel : qu'on n'ait pas à toucher « dans le vide » pour le fermer) ;
-     seul le chevron, à droite, déplie ou replie ses parties. Au-dessus des leçons de chaque cours, sous l'ouverture, une
+     seul le chevron, à droite, déplie ou replie ses parties. Sous ses
+     parties, une leçon dépliée montre aussi ses blocs de clôture
+     (L'essentiel, Mots clés, Exercices, Autoévaluation), qui mènent chacun
+     à son bloc, comme le bilan et les fiches en bas du sommaire
+     (Emmanuel : « les autres choses qu'elle contient »). Au-dessus des leçons de chaque cours, sous l'ouverture, une
      ligne « Leçons » porte le bouton « Tout déplier / Tout replier », qui
      vaut pour les leçons de ce cours : il se tient avec elles, et non à
      côté des onglets des cours. Les parties se déroulent comme une section
@@ -770,7 +825,18 @@ var an=p.animate(o?[{height:'0px'},{height:H+'px'}]:[{height:H+'px'},{height:'0p
 p._an=an;an.onfinish=function(){if(p._an!==an)return;p._an=null;p.style.overflow='';p.hidden=!o;};}
 function majBouton(sl){var b=sl&&sl.querySelector('.lv-tb');if(!b)return;var L=lecons(sl);
 var tout=!!(L.length&&L.every(ouverte)),t=tout?'Tout replier':'Tout déplier';b.classList.toggle('up',tout);if(b.firstChild.textContent!==t){b.firstChild.textContent=t;b.setAttribute('aria-label',tout?'Replier toutes les leçons':'Déplier toutes les leçons');}}
+var CLOTURE={'l’essentiel':'essentiel','mots clés':'mots','exercices':'exercices','autoévaluation':'autoevaluation'};
+function clotures(sl){if(sl._lvCl)return;sl._lvCl=true;
+[].slice.call(sl.children).forEach(function(e){if(!e.classList||!e.classList.contains('se')||e.classList.contains('sp')||e.classList.contains('sx')||!e.querySelector('.tag'))return;
+var id=decodeURIComponent((e.getAttribute('href')||'').slice(1)),pg=id&&document.getElementById(id);if(!pg)return;
+var der=e;while(der.nextElementSibling&&der.nextElementSibling.classList.contains('sp'))der=der.nextElementSibling;
+[].forEach.call(pg.querySelectorAll('.it'),function(it){var k=CLOTURE[(it.textContent||'').trim().toLowerCase().replace(/'/g,'’')];if(!k)return;
+if(!it.id)it.id=id+'-'+k;var a=document.createElement('a');a.className='se sp lv-cl';a.href='#'+it.id;
+a.innerHTML='<span class="rn"></span><span class="se-t"></span>';a.lastChild.textContent=it.textContent.trim();
+if(der!==e&&der.getAttribute('style'))a.setAttribute('style',der.getAttribute('style'));else if(e.getAttribute('style'))a.setAttribute('style',e.getAttribute('style'));
+der.parentNode.insertBefore(a,der.nextSibling);der=a;});});}
 function prepare(){SO=document.querySelector('#som');if(!SO)return false;var sls=SO.querySelectorAll('.sl');if(!sls.length)return false;
+[].forEach.call(sls,clotures);
 [].forEach.call(sls,function(sl){var cur=null;[].slice.call(sl.children).forEach(function(e){
 if(!e.classList||!e.classList.contains('se'))return;
 if(e.classList.contains('sp')){if(cur){if(!cur._lvP){var p=document.createElement('div');p.className='lv-pl';p.hidden=true;e.parentNode.insertBefore(p,e);cur._lvP=p;}cur._lvP.appendChild(e);}return;}
@@ -1618,6 +1684,16 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   window.addEventListener('message',ev=>{
     let o=OUVERT; const d=ev.data;
     if(!d||typeof d!=='object')return;
+    /* sur téléphone, la hauteur du contenu d'un cadre et la place où il
+       s'est mis de lui-même (voir « SUR TÉLÉPHONE, C'EST LA PAGE QUI DÉFILE ») */
+    if(DEFILE_PAGE&&('lvPageH' in d||'lvPageY' in d)){
+      const f=[...document.querySelectorAll('iframe')].find(c=>c.contentWindow===ev.source);
+      if(!f)return;
+      let e=PAGES_CADRES.get(ev.source); if(!e){e={h:0,v:0,y:0};PAGES_CADRES.set(ev.source,e);}
+      if(typeof d.lvPageH==='number'){e.h=d.lvPageH; if(typeof d.lvPageV==='number')e.v=d.lvPageV;}
+      if(typeof d.lvPageY==='number'){e.y=Math.max(0,d.lvPageY); calePage(); if(actifPage===f)placeSansDire(e.y); return;}
+      planCale(); return;
+    }
     /* la barre d'un cours rangée ou ressortie : gardée sur l'appareil et
        transmise aux autres cadres (voir BARRE_COURS) */
     if('lvBarreCours' in d){

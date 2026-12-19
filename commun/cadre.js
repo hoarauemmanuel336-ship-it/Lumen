@@ -9,6 +9,25 @@
    (facultatif) donne les vraies adresses du site, pour qu'un lien du
    contenu ouvert dans un nouvel onglet mène au bon endroit.
    ════════════════════════════════════════════════════════════════════ */
+/* ── LE CADRE SUIT LA PAGE QUI DÉFILE (téléphone) ──
+   Le cadre dit à la page la hauteur de son contenu et celle de sa fenêtre
+   (lvPageH, lvPageV), pour qu'elle se donne la même course. La page lui
+   dit où elle en est (lvDefile) et il s'y place. Quand il défile de
+   lui-même (lien interne, place de lecture rendue, sommaire), il le dit à
+   la page (lvPageY), qui s'y place à son tour. Ce que l'un a demandé, il
+   ne le renvoie pas : chacun reconnaît la hauteur qu'il attend, même
+   ramenée à la fin du contenu. */
+const DEFILE_PAGE='<scr'+'ipt>(function(){var D=document.documentElement,attendu=-1,dH=-1,dV=-1;'
+  +'function dit(){var h=D.scrollHeight,v=window.innerHeight;if(h===dH&&v===dV)return;dH=h;dV=v;try{parent.postMessage({lvPageH:h,lvPageV:v},"*");}catch(e){}}'
+  +'window.addEventListener("message",function(e){if(e.source!==parent||!e.data||typeof e.data.lvDefile!=="number")return;'
+  +'attendu=Math.max(0,Math.round(e.data.lvDefile));if(Math.abs((window.pageYOffset||0)-attendu)>0.5)window.scrollTo(0,attendu);});'
+  +'window.addEventListener("scroll",function(){var y=Math.round(window.pageYOffset||0),max=Math.max(0,D.scrollHeight-window.innerHeight);'
+  +'if(attendu>=0&&(Math.abs(y-attendu)<=1||(attendu>max&&Math.abs(y-max)<=1)))return;attendu=-1;'
+  +'try{parent.postMessage({lvPageY:y},"*");}catch(e){}},{passive:true});'
+  +'window.addEventListener("resize",dit);setInterval(dit,700);'
+  +'function suit(){var m=document.getElementById("lv-mesure");if(window.ResizeObserver&&m){new ResizeObserver(dit).observe(m);}dit();}'
+  +'if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",suit);else suit();'
+  +'})();</scr'+'ipt>';
 function pageCadre(code,liens){
   return '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
     +'<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -32,11 +51,24 @@ function pageCadre(code,liens){
        dépasse l'écran (voir plus bas). Ouvert pour un écart de quelques
        pixels, il volerait sous Windows quinze pixels de largeur. */
     +'html{overflow:hidden}'
-    /* ── LE DÉFILEMENT RESTE DANS LE CADRE ──
+    /* ── LE DÉFILEMENT RESTE DANS LE CADRE (ordinateur) ──
        Arrivé au bout du contenu, le geste ne passe pas à la page autour : la
-       page hôte ne bouge jamais sous le doigt, et le geste suivant revient
-       toujours au cadre, qui peut remonter. */
+       page hôte ne bouge jamais sous la souris, et le geste suivant revient
+       toujours au cadre, qui peut remonter. Sur écran tactile, c'est au
+       contraire la page qui défile (ci-dessous). */
     +'html{overscroll-behavior:none}'
+    /* ── SUR TÉLÉPHONE, C'EST LA PAGE QUI DÉFILE ──
+       Les navigateurs de téléphone (Brave, Chrome, Safari) ne rangent leur
+       barre que quand la page elle-même défile (Emmanuel : « ça marche
+       quand je suis sur la Bible mais pas sur les cours »). Sur un écran
+       tactile (LV_DEFILE_PAGE, posé par pages/etude.js), le cadre reste
+       donc à l'écran mais ne se fait plus défiler au doigt : le geste
+       passe à la page, qui porte une hauteur égale à celle du contenu et
+       dit au cadre où elle en est ; le cadre défile alors à la même
+       hauteur, par programme (DEFILE_PAGE, plus bas). Tout le reste du
+       cadre (barres collantes, sommaire, place de lecture, liens) défile
+       ainsi comme avant. */
+    +(typeof LV_DEFILE_PAGE!=='undefined'&&LV_DEFILE_PAGE?'html{overflow:hidden!important;overscroll-behavior:auto!important}':'')
     /* Le contenu est enfermé dans une boîte mesurable. display:flow-root
        retient les marges de ses enfants : sans cela la boîte serait mesurée
        trop courte et le bas du contenu coupé. */
@@ -315,6 +347,7 @@ function pageCadre(code,liens){
     +'if(nat)return nat(v).catch(function(){return undefined;});return Promise.resolve();},'
     +'readText:function(){return Promise.reject(new Error("indisponible"));}}});}catch(e){}'
     +'})();</scr'+'ipt>'
+    +(typeof LV_DEFILE_PAGE!=='undefined'&&LV_DEFILE_PAGE?DEFILE_PAGE:'')
     +'<scr'+'ipt>(function(){var D=document,fait=false;'
     +'function reste(){try{D.fonts.forEach(function(f){if(f.status==="unloaded")f.load().catch(function(){});});}catch(e){}}'
     +'function montre(){if(fait)return;fait=true;var s=D.getElementById("lv-pol");if(s)s.parentNode.removeChild(s);'
