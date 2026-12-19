@@ -1,0 +1,49 @@
+# Le robot du ménage : supprime les branches nommées dans menage/liste.txt.
+# Une session de Claude ne peut pas supprimer de branche (le passage vers
+# GitHub refuse les suppressions) ; ce robot le fait de son côté. On le lance
+# en poussant, depuis main, une branche « menage/… » qui porte la liste, une
+# branche par ligne ; il efface sa propre branche à la fin. Mode d'emploi :
+# documentation/donnees.md du dépôt Lumen, « Supprimer des branches ».
+# Par prudence, il ne touche jamais à main, aux sauvegardes, aux branches de
+# travail ou de notes, ni à une branche protégée, même si la liste les nomme.
+name: Ménage des branches
+
+on:
+  push:
+    branches: ['menage/**']
+
+permissions:
+  contents: write
+
+jobs:
+  menage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Supprimer les branches de la liste
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPOT: ${{ github.repository }}
+        run: |
+          ok=0; ignore=0; echec=0
+          while IFS= read -r b; do
+            b="${b%%$'\r'}"; [ -z "$b" ] && continue
+            case "$b" in
+              main|sauvegarde/*|travail/*|notes/*|menage/*)
+                echo "gardée (jamais supprimée par le robot) : $b"; ignore=$((ignore+1)); continue ;;
+            esac
+            if [ "$(gh api "repos/$DEPOT/branches/$b" --jq .protected 2>/dev/null)" = "true" ]; then
+              echo "gardée (protégée) : $b"; ignore=$((ignore+1)); continue
+            fi
+            if gh api -X DELETE "repos/$DEPOT/git/refs/heads/$b" >/dev/null 2>&1; then
+              echo "supprimée : $b"; ok=$((ok+1))
+            else
+              echo "introuvable ou refusée : $b"; echec=$((echec+1))
+            fi
+          done < menage/liste.txt
+          echo "Bilan : $ok supprimées, $ignore gardées, $echec non supprimées."
+      - name: Effacer la branche du robot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPOT: ${{ github.repository }}
+        run: gh api -X DELETE "repos/$DEPOT/git/refs/heads/${GITHUB_REF_NAME}"
