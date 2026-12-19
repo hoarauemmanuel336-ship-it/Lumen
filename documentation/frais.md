@@ -14,6 +14,8 @@ Le site s'appuie sur cinq services. Chacun a une offre gratuite ; certains peuve
 
 Netlify compte l'usage en crédits (visites, données envoyées, fonctions). Sur l'offre gratuite (300 crédits par mois), c'est une limite ferme : une fois les crédits épuisés, le site se met en pause jusqu'au mois suivant, sans aucune facture. Sur une offre payante, la « recharge automatique » achète des crédits à mesure ; elle est éteinte par défaut.
 
+Chaque mise en ligne du site (un dépôt sur `main`) coûte 15 crédits : l'offre gratuite n'en permet qu'une vingtaine par mois, sans compter les visites. Le site s'en garde de deux façons : les dépôts se groupent, et un dépôt qui ne touche que la documentation, le guide du projet ou les robots ne reconstruit pas le site (`fabrication/sans-reconstruire.js`). Les branches d'envoi et de demande vers le coffre, de mesure, et le dépôt relais-images ne déclenchent aucune mise en ligne.
+
 À vérifier : dans Netlify, « Team settings » puis « Billing » (ou « Usage & billing ») : soit l'offre est **Free**, soit la **recharge automatique (Auto recharge) est éteinte**.
 
 ### Firebase (les comptes et la base de données)

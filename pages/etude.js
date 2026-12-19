@@ -1746,6 +1746,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
          restent fixés au bord de l'écran. Le téléphone, sans zoom, garde
          la pose du moteur. */
       doc=doc.replace('<head>',()=>'<head>'+(BARRE_RANGEE()?'<scr'+'ipt>document.documentElement.setAttribute("data-lv-rangee","")</scr'+'ipt>':'')+(o.zoom>1?'<style>html{zoom:'+o.zoom+'}#som,#voile{position:fixed!important;top:0!important;bottom:0!important;height:auto!important}</style>':'')+REPLI_LECONS);
+      /* deux textes du moteur des cours suivent le site, les fichiers de
+         cours restant tels quels : les cours vouvoient le lecteur, si bien
+         que l'encadré « Vérifie » s'appelle « Vérifiez », dans les leçons
+         comme dans le code du cours ; et le code du cours ne parle plus de
+         la couleur de chaque leçon, puisque les cours sont en crème (voir
+         LES COURS EN NOIR ET CRÈME) */
+      doc=doc.replace("etiquette('Vérifie','○')","etiquette('Vérifiez','○')").replace('du cours, dans la couleur de sa leçon. Le cadre','du cours. Le cadre');
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
       const dehors=DEFILE_PAGE?BARRE_DEHORS:'';

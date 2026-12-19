@@ -1,6 +1,9 @@
 [build]
   command   = "node fabrication/build-bi.js"
   publish   = "site"
+  # un dépôt qui ne touche que la documentation, le guide ou les robots ne
+  # reconstruit pas le site (fabrication/sans-reconstruire.js)
+  ignore    = "node fabrication/sans-reconstruire.js"
 
 # Les fonctions Node (la méditation du jour et la notice du saint du jour,
 # dans netlify/functions/) sont assemblées par esbuild : les fabriques
