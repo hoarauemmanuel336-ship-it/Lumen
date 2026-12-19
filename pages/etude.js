@@ -776,8 +776,9 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      à son bloc, comme le bilan et les fiches en bas du sommaire
      (Emmanuel : « les autres choses qu'elle contient »). Sans chiffre
      romain, ils s'alignent à gauche sur le numéro des leçons (Emmanuel :
-     « aligné avec le numéro des leçons ») : le script règle leur retrait
-     d'après la place du numéro. Au-dessus des leçons de chaque cours, sous l'ouverture, une
+     « ça doit commencer à s'écrire à partir du numéro ») : leur retrait
+     (16 px) est celui de la leçon (10 px) plus la marge intérieure de son
+     numéro (6 px). Au-dessus des leçons de chaque cours, sous l'ouverture, une
      ligne « Leçons » porte le bouton « Tout déplier / Tout replier », qui
      vaut pour les leçons de ce cours : il se tient avec elles, et non à
      côté des onglets des cours. Les parties se déroulent comme une section
@@ -806,7 +807,7 @@ var css='#som .ongs,#som .som-h,#som .rgl,#som .som-c{display:none}'
 +'#som .lv-pl{display:flex;flex-direction:column;gap:1px}'
 +'#som .lv-pl[hidden]{display:none}'
 +'#som .se.lv-l{padding-right:4px}'
-+'#som .se.sp.lv-cl .rn{display:none}'
++'#som .se.sp.lv-cl{padding-left:16px}#som .se.sp.lv-cl .rn{display:none}'
 +'#som .lv-lv{flex:none;width:32px;height:32px;margin:-8px 0 -8px 2px;display:flex;align-items:center;justify-content:center;font:400 17px/1 var(--fm,monospace);color:rgba(255,255,255,.5);cursor:pointer;transition:transform .35s cubic-bezier(.2,.7,.3,1),color .25s}'
 +'#som .se.lv-l.lv-o .lv-lv{transform:rotate(90deg);color:#fff}'
 +'#som .lv-tt{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 4px;padding:0 0 0 10px}'
@@ -821,10 +822,7 @@ var RM=false;try{RM=matchMedia('(prefers-reduced-motion: reduce)').matches;}catc
 var SO=null;
 function lecons(sl){return [].slice.call(sl.querySelectorAll('.se.lv-l'));}
 function ouverte(a){return a.classList.contains('lv-o');}
-function aligne(a){var p=a._lvP,t=a.querySelector('.tag');if(!p||!t)return;var c=p.querySelectorAll('.lv-cl');if(!c.length)return;
-var was=p.hidden;p.hidden=false;var x=t.getBoundingClientRect().left;
-[].forEach.call(c,function(e){e.style.paddingLeft='';var r=e.getBoundingClientRect().left,pl=parseFloat(getComputedStyle(e).paddingLeft)||0;var z=e.offsetWidth?e.getBoundingClientRect().width/e.offsetWidth:1;e.style.paddingLeft=Math.max(0,(x-r)/(z||1))+'px';});p.hidden=was;}
-function pose(a,o,anime){var p=a._lvP;if(!p)return;if(o)aligne(a);a.classList.toggle('lv-o',o);a.setAttribute('aria-expanded',o?'true':'false');
+function pose(a,o,anime){var p=a._lvP;if(!p)return;a.classList.toggle('lv-o',o);a.setAttribute('aria-expanded',o?'true':'false');
 if(p._an){try{p._an.cancel();}catch(_){}p._an=null;}
 if(!anime||RM||!p.animate){p.hidden=!o;p.style.overflow='';return;}
 p.hidden=false;p.style.overflow='hidden';var H=p.scrollHeight;
