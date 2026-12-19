@@ -1440,3 +1440,62 @@ html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr .modal-titre{padding-ri
   .bib-reprendre .br-l,.ch-vulg,.notes-btn,.notes-cat-nom,.notes-cat-n,.notes-scat-nom,.surl-scat-nom,.surl-scat-n,.surl-plus,.surl-oter,.b-r span,
   .sgm-sec-nom,.sgm-date,.nzm-date,.med-proprio-l,.ttx-lab,.tog-lab,.reessayer,.ab-principal,.q-lien){font-size:13px}
 }
+
+/* ── LES FENÊTRES COMMUNES, LA MÊME TAILLE PARTOUT ──
+   « Mon compte », la connexion, la recherche et la conversation avec l'IA se
+   montrent à l'écran au même niveau sur toutes les pages, 110 % sur
+   ordinateur (Emmanuel : « cette page n'est pas pareille en fonction de où
+   on se trouve »). Une page sans zoom les agrandit d'autant ; l'accueil
+   (déjà à 110 %), la Bible (133 %) et Mémoriser règlent les leurs dans
+   leur propre feuille. */
+@media(min-width:721px) and (not (pointer:coarse)){html body :is(.auth-modal,.rech-boite,.qa-panneau){zoom:1.1}}
+
+/* « Mon compte » est écrit trois fois (l'accueil et Étude, la Bible, Mémoriser) ;
+   ces règles le rendent identique partout, sur le modèle de celui de
+   l'accueil : mêmes marges, mêmes interlignes, même interrupteur, même
+   « Déconnexion ». */
+html:root body:not(#_):not(#_) :is(.auth-modal,#bacct-voile .bacct,#auth-overlay .auth-box){padding:32px 30px}
+html:root body:not(#_):not(#_) #bacct-voile{padding:24px}
+@media(max-width:720px){html:root body:not(#_):not(#_) :is(.auth-modal,#bacct-voile .bacct,#auth-overlay .auth-box){padding:26px 22px}}
+html:root body:not(#_):not(#_) :is(#auth-in .auth-m-title,#auth-in .bacct-t,#macct-t){line-height:1.75;margin:0 0 6px}
+html:root body:not(#_):not(#_) :is(#auth-in-email,#bacct-mail,#macct-mail){line-height:1.75;margin:0 0 24px}
+html:root body:not(#_):not(#_) #auth-in .ttx-row{margin:12px 0 4px}
+html:root body:not(#_):not(#_) #auth-in .tog-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:12px 0 4px;padding:14px 2px 0}
+html:root body:not(#_):not(#_) #auth-in .tog-sw{position:relative;flex:none;cursor:pointer}
+html:root body:not(#_):not(#_) #auth-in .tog-sw::after{content:'';position:absolute;top:50%;transform:translateY(-50%);transition:left .25s,background .25s}
+html:root body:not(#_):not(#_) #auth-in #auth-logout{display:block;width:100%;margin:14px 0 0;padding:0;border:0;background:none;font-family:var(--h-ui);font-size:13.5px;font-weight:400;letter-spacing:0;line-height:normal;text-align:center}
+html:root body:not(#_):not(#_) #auth-in a[href*="confidentialite"]{line-height:1.75}
+
+/* La fenêtre de connexion de la Bible suit celle des autres pages : même
+   place au centre de l'écran, mêmes marges, même « ou », mêmes liens. */
+html:root body:not(#_):not(#_) #auth-voile{align-items:center;padding:24px}
+html:root body:not(#_):not(#_) #auth-voile .ab-boite{position:relative;padding:32px 30px}
+html:root body:not(#_):not(#_) #auth-voile .ab-titre{line-height:1.75;margin:0 0 26px}
+html:root body:not(#_):not(#_) #auth-voile .ab-ou{margin:16px 0;text-transform:none;line-height:21px}
+html:root body:not(#_):not(#_) #auth-voile .ab-oubli{display:block;width:100%;margin:14px 0 0;padding:0;line-height:normal;text-align:center}
+html:root body:not(#_):not(#_) #auth-voile a[href*="confidentialite"]{line-height:1.75}
+@media(max-width:720px){html:root body:not(#_):not(#_) #auth-voile .ab-boite{padding:26px 22px}}
+
+/* La connexion de Mémoriser (la page demande d'être connecté) prend la même
+   fenêtre que la connexion des autres pages : même largeur, mêmes tailles,
+   mêmes espacements, 110 % sur ordinateur. */
+html:root body:not(#_):not(#_) #auth-screen .auth-panel{width:100%;max-width:400px;padding:32px 30px;background-image:none}
+html:root body:not(#_):not(#_) #auth-screen .auth-paneltitle{font-size:28px;line-height:1.75;margin:0 0 26px}
+html:root body:not(#_):not(#_) #auth-screen .auth-fieldrow{margin:0 0 10px}
+html:root body:not(#_):not(#_) #auth-screen .auth-fieldrow .field{height:auto}
+html:root body:not(#_):not(#_) #auth-screen .auth-primary{margin:6px 0 0;padding:11px 22px;font-size:14px;letter-spacing:.01em;line-height:1.15;height:auto;min-height:44px}
+html:root body:not(#_):not(#_) #auth-screen .auth-or{margin:16px 0;font-weight:400;line-height:21px}
+html:root body:not(#_):not(#_) #auth-screen .auth-google{padding:11px 22px;font-size:14px;line-height:1.15;height:auto;min-height:44px}
+html:root body:not(#_):not(#_) #auth-screen .auth-link{margin:14px 0 0;padding:0;line-height:normal}
+html:root body:not(#_):not(#_) #auth-screen a[href*="confidentialite"]{line-height:1.75}
+@media(min-width:721px) and (not (pointer:coarse)){html:root body:not(#_):not(#_) #auth-screen .auth-panel{zoom:1.1}}
+@media(max-width:720px){html:root body:not(#_):not(#_) #auth-screen .auth-panel{padding:26px 22px}}
+
+/* L'onglet Bible et son tiroir ont à l'écran la taille qu'ils ont sur
+   l'accueil (110 %) : sur une page sans zoom, l'onglet s'agrandit d'autant
+   et le tiroir prend 704 px (640 px à 110 %). L'accueil et la Bible règlent
+   les leurs dans leur propre feuille. */
+@media(min-width:721px) and (not (pointer:coarse)){
+  html body #bp-tab{zoom:1.1}
+  html body #bp-pan{width:min(704px,100vw)}
+}

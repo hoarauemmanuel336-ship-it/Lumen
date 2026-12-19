@@ -1283,7 +1283,12 @@ html body .nd-texte em{font-style:italic}
    d'autant et le tiroir reprend la largeur qu'il a à l'écran là-bas
    (640 px à 110 %). La Bible du tiroir, elle, règle son zoom d'après celui
    de la page (pages/bible.html). */
+/* « Mon compte », la connexion, la recherche et l'IA se montrent à 110 %
+   comme sur les autres pages (habillage/commun.css) : sous le zoom de la
+   page, ils se réduisent d'autant ; la Bible du tiroir garde les siens,
+   réglés sur le tiroir. */
 @media(min-width:721px) and (not (pointer:coarse)){
+  html:not(.panneau) body :is(#bacct-voile .bacct,#auth-voile .ab-boite,#brech-voile .b-boite,.qa-panneau){zoom:.827}
   html body #bp-tab{zoom:.827}
   html body #bp-pan{width:min(529px,100vw)}
 }

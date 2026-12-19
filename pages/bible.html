@@ -640,11 +640,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       <span class="bacct-btn" id="bacct-notes" role="button" tabindex="0">Mes notes</span>
       <span class="bacct-btn" id="bacct-signets" role="button" tabindex="0">Mes signets</span>
       </div>
-      <div class="ttx-row"><span class="ttx-lab">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
-      <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
-      <!-- Pas de bascule « Onglet Bible » ici : l'onglet n'existe pas sur la
-           page Bible elle-même, on y est déjà. Un interrupteur qui ne commande
-           rien là où on le montre est pire que pas d'interrupteur. -->
+      <!--LV_COMPTE_REGLAGES-->
       <span class="bacct-deco" id="auth-logout" role="button" tabindex="0">Déconnexion</span>
       </div>
     </div>
@@ -693,8 +689,9 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
   </div>
 
   <div id="auth-voile">
-    <div class="ab-boite" role="dialog" aria-modal="true" aria-label="Compte">
-      <div class="ab-titre">Compte</div>
+    <div class="ab-boite" role="dialog" aria-modal="true" aria-label="Connexion">
+      <span class="auth-fermer" id="ab-fermer" role="button" tabindex="0" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+      <div class="ab-titre">Connexion</div>
       <div class="ab-msg" id="ab-msg"></div>
       <input type="email" class="ab-champ" id="ab-email" placeholder="Adresse e-mail" autocomplete="email">
       <input type="password" class="ab-champ" id="ab-pw" placeholder="Mot de passe" autocomplete="current-password">
@@ -1159,6 +1156,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     document.getElementById('auth-voile').addEventListener('click', function(e){
       if (e.target === this) fermeAuth();
     });
+    /* la croix, comme dans la fenêtre de connexion des autres pages */
+    var abX = document.getElementById('ab-fermer');
+    abX.addEventListener('click', fermeAuth);
+    abX.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fermeAuth(); } });
   }
 
   /* — Barre du haut : recherche, compte (mêmes organes que le site) — */

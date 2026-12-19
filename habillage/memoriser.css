@@ -884,3 +884,7 @@ html body .q-pq .vnote-pq{display:block}
 html:root body:not(#_):not(#_):not(#_) .srch-v:is(:hover,.kact) .vref,html:root body:not(#_):not(#_):not(#_) .srch-v:is(:hover,.kact) .srch-th-c{color:#fff!important}
 html:root body:not(#_):not(#_):not(#_) .srch-v:is(:hover,.kact) .vtext{color:var(--h-t2)!important}
 html:root body:not(#_):not(#_):not(#_) .srch-v:is(:hover,.kact) .srch-th{color:var(--h-or)!important}
+
+/* « Mon compte » se montre à 110 % sur ordinateur, comme sur les autres pages
+   (habillage/commun.css) */
+@media(min-width:721px) and (not (pointer:coarse)){html body #auth-overlay .auth-box{zoom:1.1}}

@@ -98,8 +98,10 @@ function controlePage(nom, html, attendu, defauts) {
    quand le code garde ses guillemets d'origine. Quelques absences sont
    voulues. */
 const ABSENCES_VOULUES = {
-  /* la Bible n'a pas d'onglet Bible : le script commun le cherche et passe */
-  'bible.html': ['tog-bible'],
+  /* les réglages de « Mon compte » ne demandent l'état de la méditation
+     d'eux-mêmes qu'à l'accueil, qui seul porte #lit */
+  'bible.html': ['lit'],
+  'memoriser.html': ['lit'],
 };
 function controleIds(nom, html, alertes) {
   let m;

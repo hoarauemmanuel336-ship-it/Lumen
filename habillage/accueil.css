@@ -591,6 +591,8 @@ html body :is(.an-plus,.saint-plus) u{text-decoration:none;color:var(--h-or)}
    Toute la page est agrandie de 10 %, comme le zoom du navigateur à 110 %
    (Emmanuel : « l'accueil du site à 110 »). Le téléphone n'est pas concerné. */
 @media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.1}}
+/* « Mon compte », la recherche, l'IA et l'onglet Bible sont déjà à 110 % avec la page (habillage/commun.css) */
+@media(min-width:721px) and (not (pointer:coarse)){html body :is(.auth-modal,.rech-boite,.qa-panneau,#bp-tab){zoom:1}html body #bp-pan{width:min(640px,100vw)}}
 
 /* ── SUR ORDINATEUR, CE QUI S'OUVRE SE LIT À LA TAILLE VOULUE POUR CHAQUE CHOIX ──
    La base est 110 % (la page). Les lectures de la messe, l'office du moment et

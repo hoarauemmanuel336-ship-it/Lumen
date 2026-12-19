@@ -204,6 +204,20 @@ footer .copy{margin-top:22px;font-size:13px;letter-spacing:.08em;color:rgba(255,
    Sur l'accueil, la barre s'ouvre toujours dépliée (choix d'Emmanuel) : la
    préférence « rangée » vaut pour les autres pages, et l'accueil la laisse
    intacte. */
+/* ── LES RÉGLAGES DE « MON COMPTE », UNE SEULE SOURCE ──
+   « Mon compte » existe en trois fenêtres (celle des pages assemblées ici,
+   celle de la Bible, celle de Mémoriser). Leurs réglages ne s'écrivent
+   qu'ici : la taille du texte, l'onglet Bible à gauche et la pause de la
+   méditation, réservée au compte d'Emmanuel. La Bible et Mémoriser portent
+   à leur place la marque <!--LV_COMPTE_REGLAGES-->, que la fabrication
+   remplace, avec le fonctionnement des interrupteurs (COMPTE_JS). Un réglage
+   ajouté ici paraît donc partout, et la fabrication s'arrête si une fenêtre
+   en manque un (Emmanuel : « que ce genre d'erreur ne se reproduise plus »). */
+const COMPTE_REGLAGES = `<div class="ttx-row"><span class="ttx-lab">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
+      <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
+      <div class="tog-row" id="tog-bible-row"><span class="tog-lab">Onglet Bible à gauche</span><span class="tog-sw" id="tog-bible" role="button" tabindex="0" aria-label="Afficher ou masquer l’onglet Bible"></span></div>
+      <!-- réservé au compte d'Emmanuel : la page ne l'affiche que si le serveur le reconnaît -->
+      <div class="tog-row" id="tog-med-row" style="display:none"><span class="tog-lab">Méditation du jour</span><span class="tog-sw" id="tog-med" role="button" tabindex="0" aria-label="Mettre en pause ou reprendre la méditation du jour"></span></div>`;
 const BARRE_TETE = `<script>try{var ac=/^\\/(index\\.html)?$/.test(location.pathname);if(!ac&&localStorage.getItem('lv_barre')==='1')document.documentElement.classList.add('barre-rangee');}catch(e){}</scr`+`ipt>`;
 const SVG_LOUPE = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="6.5"/><line x1="15" y1="15" x2="21" y2="21" stroke-linecap="round"/></svg>';
 const SVG_IA = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>';
@@ -493,21 +507,80 @@ function header(lang) {
       <a class="auth-m-btn" href="/bible.html#notes">Mes notes</a>
       <a class="auth-m-btn" href="/bible.html#signets">Mes signets</a>
       </div>
-      <div class="ttx-row"><span class="ttx-lab">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
-      <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
-      <div class="tog-row"><span class="tog-lab">Onglet Bible à gauche</span><span class="tog-sw" id="tog-bible" role="button" tabindex="0" aria-label="Afficher ou masquer l’onglet Bible"></span></div>
-      <!-- réservé au compte d'Emmanuel : la page ne l'affiche que si le serveur le reconnaît -->
-      <div class="tog-row" id="tog-med-row" style="display:none"><span class="tog-lab">Méditation du jour</span><span class="tog-sw" id="tog-med" role="button" tabindex="0" aria-label="Mettre en pause ou reprendre la méditation du jour"></span></div>
+      ${COMPTE_REGLAGES}
       <button class="auth-m-link" id="auth-logout">Déconnexion</button>
     </div>
   </div>
 </div>`;
 }
 
+/* pose les réglages de « Mon compte » à la place de la marque, et leur
+   fonctionnement en bas de page */
+function compteCanon(html, nom) {
+  if (html.indexOf('<!--LV_COMPTE_REGLAGES-->') < 0) throw new Error(nom + ' : la marque <!--LV_COMPTE_REGLAGES--> manque dans « Mon compte »');
+  html = html.replace('<!--LV_COMPTE_REGLAGES-->', () => COMPTE_REGLAGES);
+  return injecteAvant(html, '</body>', '<script>' + COMPTE_JS + '</scr' + 'ipt>');
+}
 function footer(plus) {
   return piedCanon(plus);
 }
 
+/* le fonctionnement des deux interrupteurs de « Mon compte » (voir COMPTE_REGLAGES) */
+const COMPTE_JS = `(function(){
+  /* onglet Bible à gauche : préférence enregistrée par appareil (pc / mobile),
+     appliquée par bible-panneau.js ; le resize déclenche l'application immédiate */
+  function obCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_onglet_bible_mobile':'lv_onglet_bible_pc';}catch(e){return 'lv_onglet_bible_pc';}}
+  function obMasque(){try{return localStorage.getItem(obCle())==='0';}catch(e){return false;}}
+  /* la Bible ouverte dans le tiroir ne montre pas l'interrupteur : il
+     commande l'onglet de la page qui porte le tiroir */
+  if(document.documentElement.classList.contains('panneau')){var rw=document.getElementById('tog-bible-row');if(rw)rw.style.display='none';return;}
+  var sw=document.getElementById('tog-bible');
+  function etat(){if(sw)sw.classList.toggle('on',!obMasque());}
+  etat();
+  window.addEventListener('resize',etat);
+  if(sw){
+    var bascule=function(){var m=obMasque();try{localStorage.setItem(obCle(),m?'1':'0');}catch(e){}etat();try{window.dispatchEvent(new Event('resize'));}catch(e2){}};
+    sw.addEventListener('click',bascule);
+    sw.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();bascule();}});
+  }
+})();
+(function lvMedBoot(){
+  /* La pause de la méditation du jour, réservée au compte d'Emmanuel
+     (« un truc que seul moi peut voir », sous « Onglet Bible à gauche »,
+     même interrupteur). Le serveur reconnaît le compte (/api/meditation) :
+     la page n'en sait rien d'avance. Allumé, la méditation paraît chaque
+     nuit ; éteint, elle est en pause. Ce que le serveur répond (pause,
+     état de la fabrique) passe aussi à l'accueil, qui le montre à
+     Emmanuel seul. La demande part sur l'accueil et à l'ouverture de
+     « Mon compte ». */
+  if(typeof firebase==='undefined'||!firebase.auth){document.addEventListener('lv-fb-ready',lvMedBoot,{once:true});return;}
+  /* la Bible et Mémoriser initialisent Firebase elles-mêmes, un peu plus tard */
+  if(!firebase.apps||!firebase.apps.length){lvMedBoot.n=(lvMedBoot.n||0)+1;if(lvMedBoot.n<60)setTimeout(lvMedBoot,300);return;}
+  var row=document.getElementById('tog-med-row'),sw=document.getElementById('tog-med'),icone=document.getElementById('auth-ouvrir');
+  var auth=firebase.auth(),pause=false,attente=false;
+  function publie(d){window.LV_MED_PROPRIO=d;try{window.dispatchEvent(new CustomEvent('lv-med-proprio',{detail:d}));}catch(e){}}
+  function montre(d){
+    if(!d||!d.proprio){if(row)row.style.display='none';publie(null);return;}
+    pause=!!d.pause;
+    if(row)row.style.display='';
+    if(sw){sw.classList.toggle('on',!pause);sw.setAttribute('aria-checked',pause?'false':'true');}
+    publie(d);
+  }
+  function demande(corps){
+    var u=auth.currentUser;
+    if(!u||!u.emailVerified){montre(null);return Promise.resolve();}
+    return u.getIdToken().then(function(j){
+      return fetch('/api/meditation',{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+j},body:JSON.stringify(corps)});
+    }).then(function(r){return r.ok?r.json():null;}).then(montre).catch(function(){});
+  }
+  auth.onAuthStateChanged(function(u){if(!u){montre(null);return;}if(document.getElementById('lit'))demande({action:'etat'});});
+  if(icone)icone.addEventListener('click',function(){if(auth.currentUser)demande({action:'etat'});});
+  if(sw){
+    var bascule=function(){if(attente)return;attente=true;sw.classList.toggle('on',pause);demande({action:'pause',pause:!pause}).then(function(){attente=false;});};
+    sw.addEventListener('click',bascule);
+    sw.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();bascule();}});
+  }
+})();`;
 const AUTH_JS = `(function(){
   /* taille de lecture : appliquée au chargement, réglée depuis « Mon compte »
      (connecté ou non), sans dépendance ; de 85 % à 150 %, pour les petits
@@ -535,21 +608,6 @@ const AUTH_JS = `(function(){
     tzApplique(v);
     [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});if(!window.lvApercuVeille){window.lvApercuVeille=new MutationObserver(function(){var ps=document.querySelectorAll('.ttx-apercu.vu'),ouvert=false;[].forEach.call(ps,function(x){if(x.getClientRects().length)ouvert=true;});if(!ouvert){[].forEach.call(ps,function(x){x.classList.remove('vu');});window.lvApercuVeille.disconnect();window.lvApercuVeille=null;}});window.lvApercuVeille.observe(document.body,{subtree:true,attributes:true,attributeFilter:['class','style']});}
   });
-})();
-(function(){
-  /* onglet Bible à gauche : préférence enregistrée par appareil (pc / mobile),
-     appliquée par bible-panneau.js ; le resize déclenche l'application immédiate */
-  function obCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_onglet_bible_mobile':'lv_onglet_bible_pc';}catch(e){return 'lv_onglet_bible_pc';}}
-  function obMasque(){try{return localStorage.getItem(obCle())==='0';}catch(e){return false;}}
-  var sw=document.getElementById('tog-bible');
-  function etat(){if(sw)sw.classList.toggle('on',!obMasque());}
-  etat();
-  window.addEventListener('resize',etat);
-  if(sw){
-    var bascule=function(){var m=obMasque();try{localStorage.setItem(obCle(),m?'1':'0');}catch(e){}etat();try{window.dispatchEvent(new Event('resize'));}catch(e2){}};
-    sw.addEventListener('click',bascule);
-    sw.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();bascule();}});
-  }
 })();
 (function lvAuthBoot(){
   var cfg={apiKey:"AIzaSyC19lFNWUd-KYhCP4o7gpp0IcyfRTyHOyA",authDomain:"lumen-veritatis.firebaseapp.com",projectId:"lumen-veritatis",storageBucket:"lumen-veritatis.firebasestorage.app",messagingSenderId:"195902823875",appId:"1:195902823875:web:a8be1f216a5ae1d945f176"};
@@ -631,42 +689,7 @@ const AUTH_JS = `(function(){
   el('auth-logout').addEventListener('click',function(){auth.signOut().then(close);});
   auth.onAuthStateChanged(function(u){icone.classList.toggle('connecte',!!u);if(ov.classList.contains('ouvert'))open();});
 })();
-(function lvMedBoot(){
-  /* La pause de la méditation du jour, réservée au compte d'Emmanuel
-     (« un truc que seul moi peut voir », sous « Onglet Bible à gauche »,
-     même interrupteur). Le serveur reconnaît le compte (/api/meditation) :
-     la page n'en sait rien d'avance. Allumé, la méditation paraît chaque
-     nuit ; éteint, elle est en pause. Ce que le serveur répond (pause,
-     état de la fabrique) passe aussi à l'accueil, qui le montre à
-     Emmanuel seul. La demande part sur l'accueil et à l'ouverture de
-     « Mon compte ». */
-  if(typeof firebase==='undefined'||!firebase.auth){document.addEventListener('lv-fb-ready',lvMedBoot,{once:true});return;}
-  if(!firebase.apps||!firebase.apps.length)return;
-  var row=document.getElementById('tog-med-row'),sw=document.getElementById('tog-med'),icone=document.getElementById('auth-ouvrir');
-  var auth=firebase.auth(),pause=false,attente=false;
-  function publie(d){window.LV_MED_PROPRIO=d;try{window.dispatchEvent(new CustomEvent('lv-med-proprio',{detail:d}));}catch(e){}}
-  function montre(d){
-    if(!d||!d.proprio){if(row)row.style.display='none';publie(null);return;}
-    pause=!!d.pause;
-    if(row)row.style.display='';
-    if(sw){sw.classList.toggle('on',!pause);sw.setAttribute('aria-checked',pause?'false':'true');}
-    publie(d);
-  }
-  function demande(corps){
-    var u=auth.currentUser;
-    if(!u||!u.emailVerified){montre(null);return Promise.resolve();}
-    return u.getIdToken().then(function(j){
-      return fetch('/api/meditation',{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+j},body:JSON.stringify(corps)});
-    }).then(function(r){return r.ok?r.json():null;}).then(montre).catch(function(){});
-  }
-  auth.onAuthStateChanged(function(u){if(!u){montre(null);return;}if(document.getElementById('lit'))demande({action:'etat'});});
-  if(icone)icone.addEventListener('click',function(){if(auth.currentUser)demande({action:'etat'});});
-  if(sw){
-    var bascule=function(){if(attente)return;attente=true;sw.classList.toggle('on',pause);demande({action:'pause',pause:!pause}).then(function(){attente=false;});};
-    sw.addEventListener('click',bascule);
-    sw.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();bascule();}});
-  }
-})();`;
+${COMPTE_JS}`;
 
 const RECH_JS = `(function(){
   var ouvrir=document.getElementById('rech-ouvrir'),overlay=document.getElementById('rech-overlay'),
@@ -1213,6 +1236,7 @@ if (fs.existsSync(PAGES + 'memoriser.html')) {
     mh = injecteAvant(mh, '</body>', '<script>' + BARRE_JS + '</scr' + 'ipt>');
     console.log('Mémoriser : barre et pied canoniques injectés');
   }
+  mh = compteCanon(mh, 'memoriser.html');
   mh = injecteAvant(mh, '</body>', '<script src="/bible-panneau.js?v=' + PAN_V + '" defer><' + '/script>');
   mh = polices(injecteAvant(mh, '</head>', habillage('memoriser')), 'memoriser');
   fs.writeFileSync(`${OUT}/memoriser.html`, mh);
@@ -1430,6 +1454,7 @@ if (fs.existsSync(PAGES + 'bible.html')) {
     bh = injecteAvant(bh, '</body>', '<script>' + BARRE_JS + '</scr' + 'ipt>');
     console.log('Bible : barre et pied canoniques injectés');
   }
+  bh = compteCanon(bh, 'bible.html');
   /* l'onglet Bible au bord gauche, sur la page Bible aussi (Emmanuel) */
   bh = injecteAvant(bh, '</body>', '<script src="/bible-panneau.js?v=' + PAN_V + '" defer><' + '/script>');
   bh = polices(injecteAvant(bh, '</head>', habillage('bible')), 'bible');
@@ -2031,6 +2056,19 @@ function poseVersSeraphin(livre) {
     if (ref.h === null) { ref.h = h; ref.f = pied; ref.nom = f; continue; }
     if (h !== ref.h) throw new Error('Barre du haut différente entre ' + ref.nom + ' et ' + f);
     if (pied !== ref.f) throw new Error('Barre du bas différente entre ' + ref.nom + ' et ' + f);
+  }
+  /* « Mon compte » porte les mêmes réglages sur chaque page (COMPTE_REGLAGES) :
+     une fenêtre à laquelle il en manque un arrête la fabrication */
+  for (const f of surfaces) {
+    const p = `${OUT}/${f}`;
+    if (!fs.existsSync(p)) continue;
+    const t = fs.readFileSync(p, 'utf8');
+    if (t.indexOf('id="auth-in"') < 0) continue;
+    for (const marque of ['class="ttx-row"', 'id="tog-bible-row"', 'id="tog-med-row"', 'id="auth-logout"', '>Mes notes<', '>Mes signets<']) {
+      const n = t.split(marque).length - 1;
+      if (n < 1) throw new Error('« Mon compte » de ' + f + ' : il manque ' + marque);
+    }
+    if (t.indexOf('<!--LV_COMPTE_REGLAGES-->') >= 0) throw new Error('« Mon compte » de ' + f + ' : la marque des réglages n\'a pas été remplacée');
   }
   /* on annonce le nombre de surfaces RÉELLEMENT comparées : une page absente
      passerait sinon le garde-fou en silence */

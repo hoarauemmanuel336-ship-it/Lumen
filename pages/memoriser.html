@@ -652,6 +652,9 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
     </button>
     <button class="auth-link" id="b-forgot">Mot de passe oublié ?</button>
     <button class="auth-link" id="b-creer">Créer un compte</button>
+    <!-- la taille du texte, comme dans la connexion des autres pages -->
+    <div class="ttx-row"><span class="ttx-lab">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
+    <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
   </div>
 </div>
 
@@ -1603,8 +1606,6 @@ function applyLang(){
   $('b-forgot').textContent=authMode==='forgot'?tl.back:tl.forgot;
   $('b-submit').textContent=authMode==='si'?tl.b_si:(authMode==='up'?tl.b_up:tl.b_reset);
   $('b-creer').textContent=authMode==='up'?tl.deja:tl.creer;
-  if($('macct-ttx'))$('macct-ttx').textContent='Taille du texte';
-  if($('macct-tog'))$('macct-tog').textContent='Onglet Bible \u00e0 gauche';
   $('lbl-cats').textContent=tl.cats; $('lbl-newcat').textContent=tl.newcat; $('lbl-newsec').textContent=tl.sec_new;
   $('start-btn').textContent=tl.start;
   $('sum-back').textContent=tl.backbtn;
@@ -3120,9 +3121,7 @@ auth.onAuthStateChanged(async u=>{
       <a class="macct-btn" id="macct-notes" href="/bible.html#notes">Mes notes</a>
       <a class="macct-btn" id="macct-signets" href="/bible.html#signets">Mes signets</a>
       </div>
-      <div class="ttx-row"><span class="ttx-lab" id="macct-ttx">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
-      <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
-      <div class="tog-row"><span class="tog-lab" id="macct-tog">Onglet Bible à gauche</span><span class="tog-sw" id="tog-bible" role="button" tabindex="0" aria-label="Afficher ou masquer l’onglet Bible"></span></div>
+      <!--LV_COMPTE_REGLAGES-->
       <button type="button" class="auth-out" id="auth-logout">Déconnexion</button>
     </div>
   </div>
@@ -3146,19 +3145,6 @@ auth.onAuthStateChanged(async u=>{
     tzApplique(v);
     [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});if(!window.lvApercuVeille){window.lvApercuVeille=new MutationObserver(function(){var ps=document.querySelectorAll('.ttx-apercu.vu'),ouvert=false;[].forEach.call(ps,function(x){if(x.getClientRects().length)ouvert=true;});if(!ouvert){[].forEach.call(ps,function(x){x.classList.remove('vu');});window.lvApercuVeille.disconnect();window.lvApercuVeille=null;}});window.lvApercuVeille.observe(document.body,{subtree:true,attributes:true,attributeFilter:['class','style']});}
   });
-})();
-(function(){
-  function obCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_onglet_bible_mobile':'lv_onglet_bible_pc';}catch(e){return 'lv_onglet_bible_pc';}}
-  function obMasque(){try{return localStorage.getItem(obCle())==='0';}catch(e){return false;}}
-  var sw=document.getElementById('tog-bible');
-  function etat(){if(sw)sw.classList.toggle('on',!obMasque());}
-  etat();
-  window.addEventListener('resize',etat);
-  if(sw){
-    var bascule=function(){var m=obMasque();try{localStorage.setItem(obCle(),m?'1':'0');}catch(e){}etat();try{window.dispatchEvent(new Event('resize'));}catch(e2){}};
-    sw.addEventListener('click',bascule);
-    sw.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();bascule();}});
-  }
 })();
 </script>
 </body>
