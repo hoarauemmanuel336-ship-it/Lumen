@@ -43,11 +43,26 @@
   const reprise = piece('reprise', '<span></span><button type="button">Revenir au début</button>');
 
   /* ── les sous-titres : la phrase que la voix est en train de dire,
-     coupée aux virgules quand elle est longue ── */
-  const PHR = [];
-  (function () {
-    const M = F.MOTS; let cur = [];
-    const pousse = () => { if (cur.length) { PHR.push({ t: M[cur[0]].t, f: M[cur[cur.length - 1]].f, x: cur.map(i => M[i].m).join(' ') }); cur = []; } };
+     coupée aux virgules quand elle est longue. Ils se font sur le texte
+     affiché de l'audio de la vue (contenu/audios/<nom>.json, servi à
+     /audios/<nom>.json), quand la page le nomme par F.TEXTE_URL ou le porte
+     dans F.TEXTE : chaque citation de la Bible y est en italique et sa
+     référence en gras après elle, comme sous le lecteur des audios. La voix
+     ne dit pas la référence : elle prend l'instant du dernier mot de la
+     citation, si bien que rien ne se décale. Sans ce texte, les sous-titres
+     prennent les mots de la voix (F.MOTS), sans style. Les instants du texte
+     affiché sont ceux de la voix : ils passent par versVoix quand la voix a
+     été recalée (F.VOIX_T). ── */
+  let PHR = [], ST_VOIX = false;
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  function phrases(M) {
+    const R = []; let cur = [];
+    const pousse = () => {
+      if (!cur.length) return;
+      const x = cur.map(i => { const w = esc(M[i].m); return M[i].s === 'r' ? '<b>' + w + '</b>' : M[i].s === 'i' ? '<i>' + w + '</i>' : w; })
+        .join(' ').replace(/<\/i> <i>/g, ' ');
+      R.push({ t: M[cur[0]].t, f: M[cur[cur.length - 1]].f, x, n: cur.map(i => M[i].m).join(' ').length }); cur = [];
+    };
     for (let i = 0; i < M.length; i++) {
       cur.push(i);
       const m = M[i].m, n = cur.length, suivant = M[i + 1];
@@ -56,8 +71,9 @@
       /* on ne coupe pas après un trait d'union ni après un petit mot qui appelle la suite */
       const coupable = !/-$/.test(m) && !/^(le|la|les|l’|de|du|des|d’|un|une|et|à|au|aux|en|que|qui|ne|ce|se|son|sa|ses|sur|par|pour|dans)$/i.test(m);
       if (coupable && ((finPhrase && n >= 3) || (n >= 16 && /[,;:]$/.test(m)) || n >= 22 || (pause && n >= 6))) {
-        /* un guillemet ou une ponctuation qui ferme reste avec la phrase qu'il ferme */
-        while (M[i + 1] && !/[\p{L}\p{N}]/u.test(M[i + 1].m) && !/^[«“]/.test(M[i + 1].m)) cur.push(++i);
+        /* un guillemet ou une ponctuation qui ferme, et la référence d'une
+           citation, restent avec la phrase qu'ils ferment */
+        while (M[i + 1] && (M[i + 1].s === 'r' || !/[\p{L}\p{N}]/u.test(M[i + 1].m) && !/^[«“]/.test(M[i + 1].m))) cur.push(++i);
         /* un guillemet qui ouvre part avec la phrase qu'il ouvre */
         const ouvre = []; while (cur.length > 1 && /^[«“]$/.test(M[cur[cur.length - 1]].m)) ouvre.unshift(cur.pop());
         pousse(); cur = ouvre;
@@ -65,14 +81,27 @@
     }
     pousse();
     /* un sous-titre reste au moins le temps d'être lu */
-    for (let k = 0; k < PHR.length; k++) { const p = PHR[k]; const min = 1.2 + p.x.length * 0.045; const lim = PHR[k + 1] ? PHR[k + 1].t : p.f + 2; p.fin = Math.min(Math.max(p.f + 0.25, p.t + min), lim); }
-  })();
+    for (let k = 0; k < R.length; k++) { const p = R[k]; const min = 1.2 + p.n * 0.045; const lim = R[k + 1] ? R[k + 1].t : p.f + 2; p.fin = Math.min(Math.max(p.f + 0.25, p.t + min), lim); }
+    return R;
+  }
+  /* le texte affiché : [instant, mot, style] par mot ; un mot finit où commence le suivant */
+  function depuisTexte(L) {
+    const M = (L || []).filter(w => Array.isArray(w) && w.length >= 2).map((w, i, a) => ({ t: +w[0], m: String(w[1]), s: w[2] || '', f: a[i + 1] ? +a[i + 1][0] : +w[0] + 0.6 }));
+    if (!M.length) return false;
+    PHR = phrases(M); ST_VOIX = true; stVu = null; return true;
+  }
   let stVu = '';
+  PHR = phrases(F.MOTS || []);
+  if (!(F.TEXTE && depuisTexte(F.TEXTE)) && F.TEXTE_URL) {
+    fetch(F.TEXTE_URL).then(r => r.ok ? r.json() : null).then(d => { if (d) depuisTexte(d.mots || d); }).catch(() => {});
+  }
   function sousTitre(t) {
     let x = '';
-    if (!affiche) for (const p of PHR) { if (t >= p.t - 0.05 && t <= p.fin) { x = p.x; break; } if (p.t > t) break; }
+    const tt = ST_VOIX ? versVoix(t) : t;
+    if (!affiche) for (const p of PHR) { if (tt >= p.t - 0.05 && tt <= p.fin) { x = p.x; break; } if (p.t > tt) break; }
     x = x.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
-    if (x !== stVu) { st.textContent = x; stVu = x; }
+    /* une seule pièce dans la bande des sous-titres, qui est une boîte flexible : l'italique et le gras restent dans la ligne */
+    if (x !== stVu) { st.innerHTML = x ? '<span>' + x + '</span>' : ''; stVu = x; }
   }
 
   /* ── l'horloge ── */

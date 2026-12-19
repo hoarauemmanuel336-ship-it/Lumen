@@ -55,6 +55,7 @@ Toute vidéo du site prend le lecteur de référence, rangé dans `documentation
 - **L'écran reste allumé** pendant la lecture, et l'écran verrouillé montre le titre et les commandes du film.
 - **Sur écran tactile**, toucher l'image quand la barre est cachée la fait revenir sans arrêter le film ; les boutons ont la taille du doigt, et la barre se tient hors de l'encoche et de la barre d'accueil de l'iPhone.
 - **Les sous-titres montent** au-dessus de la barre quand elle paraît.
+- **Les sous-titres écrivent les citations comme le reste du site** : chaque citation de la Bible en italique, sa référence en gras après elle. Ils se font sur le texte affiché de l'audio de la vue, que la page nomme par `F.TEXTE_URL = '/audios/<nom>.json'` (posé avec `F.DUREE`) : le texte affiché se fait donc avant la vidéo, comme pour l'audio (« L'audio d'une vue »). La voix ne dit pas la référence : elle prend l'instant du dernier mot de la citation, et rien ne se décale. Sans ce texte, les sous-titres prennent les mots de la voix, sans style.
 - **La reprise** : on retrouve le film là où on l'avait laissé sur cet appareil, avec « Revenir au début » pendant quelques secondes ; un film vu jusqu'au bout repart du début.
 
 Les polices de la page n'y restent pas intégrées : `node fabrication/video-polices.js` les range avec celles des cours (`racine/polices-cours/`, déposées avec le reste), et la page n'en garde que l'adresse ; elle s'allège des deux tiers et l'appareil garde les polices pour toutes les vidéos. La page est la même à l'image près.
