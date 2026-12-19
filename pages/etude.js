@@ -100,10 +100,12 @@
      barre est rangée : ranger ou ressortir la barre ne déplace pas le
      texte qu'on lit. « Sommaire » touché là-haut ouvre le sommaire du
      cours (lvBarreSom), sous lequel la barre s'efface. Le petit cadre a
-     la hauteur de sa barre, qu'il dit à chaque pas du mouvement
-     (lvBarreH) : rangée, elle ne couvre pas le texte d'une bande qui ne
-     se toucherait pas. Pour ressortir, il prend d'abord toute sa hauteur, que la barre
-     vient remplir. */
+     la hauteur de sa barre, qu'il dit (lvBarreH) : rangée, elle ne couvre
+     pas le texte d'une bande qui ne se toucherait pas. Il ne la dit
+     qu'une fois le mouvement fini : un cadre qu'on redimensionne à chaque
+     image dérange, sur téléphone, le retournement du chevron, qui semble
+     alors faire un tour entier. Pour ressortir, il prend d'abord toute sa
+     hauteur, que la barre vient remplir. */
   const BARRE_DEHORS='<style id="lv-bd">#barre{position:relative!important;visibility:hidden!important}html[data-lv-rangee] #barre .bh{height:52px!important}</style>'
     +'<scr'+'ipt>(function(){var D=document,prevu=0;'
     +'function dit(){prevu=0;var b=D.querySelector("header#barre");if(!b)return;var c=b.querySelector(".bh-cours"),p=b.querySelector(".bh-page"),s=b.querySelector(".bh-som");'
@@ -113,7 +115,7 @@
     +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(D.documentElement,{childList:true,subtree:true});}'
     +'window.addEventListener("message",function(e){if(e.source!==parent||!e.data||!e.data.lvBarreSomOuvre)return;var b=D.querySelector("header#barre .bh-som");if(b)b.click();});'
     +'})();</scr'+'ipt>';
-  const BARRE_DEHORS_JS='<scr'+'ipt>(function(){var D=document,H=D.documentElement,B=D.querySelector("header#barre"),plein=0,ouvre=false,t2=0;'
+  const BARRE_DEHORS_JS='<scr'+'ipt>(function(){var D=document,H=D.documentElement,B=D.querySelector("header#barre"),plein=0,ouvre=false,t=0,t2=0;'
     +'function haut(){return Math.ceil(B.getBoundingClientRect().height);}'
     +'function dit(){var h=haut();if(!H.hasAttribute("data-lv-rangee")&&h>plein)plein=h;try{parent.postMessage({lvBarreH:h},"*");}catch(e){}}'
     +'function grand(){if(!H.hasAttribute("data-lv-rangee"))return;var h=plein||(52+(parseFloat(getComputedStyle(B).paddingTop)||0));ouvre=true;try{parent.postMessage({lvBarreH:h},"*");}catch(e){}clearTimeout(t2);t2=setTimeout(function(){ouvre=false;dit();},700);}'
@@ -124,7 +126,7 @@
     +'var c=B.querySelector(".bh-cours"),p=B.querySelector(".bh-page"),m=B.querySelector(".bh-som");'
     +'if(c)c.textContent=s.c||"";if(p){p.innerHTML=s.p||"";if(s.ps)p.setAttribute("style",s.ps);else p.removeAttribute("style");}'
     +'if(s.s)B.setAttribute("style",s.s);else B.removeAttribute("style");if(m&&typeof s.sc==="string")m.className=s.sc;});'
-    +'if(window.ResizeObserver)new ResizeObserver(function(){if(!ouvre)dit();}).observe(B);'
+    +'if(window.ResizeObserver)new ResizeObserver(function(){if(ouvre)return;clearTimeout(t);t=setTimeout(dit,280);}).observe(B);'
     +'window.addEventListener("resize",function(){plein=0;});'
     +'dit();try{parent.postMessage({lvBarrePret:1},"*");}catch(e){}'
     +'})();</scr'+'ipt>';
@@ -994,6 +996,37 @@ function veille(){if(VU||!SO)return;VU=true;new MutationObserver(rend).observe(S
 var st2=document.createElement('style');st2.textContent='body:focus{outline:none}';(document.head||document.documentElement).appendChild(st2);
 if(prepare())veille();else{var o=new MutationObserver(function(){if(prepare()){o.disconnect();veille();}});o.observe(document.documentElement,{childList:true,subtree:true});}
 })();`+'</scr'+'ipt>';
+  /* ── ARRIVER SUR UN BLOC DU SOMMAIRE S'ANIME COMME ARRIVER SUR UNE LEÇON ──
+     Le moteur du cours anime l'arrivée sur une leçon : la page qu'on quitte
+     s'efface, la nouvelle paraît, et ses trois premiers éléments montent
+     l'un après l'autre. Pour une partie ou un bloc de clôture (L'essentiel,
+     Mots clés, Exercices, Autoévaluation) choisi dans le sommaire, ces
+     éléments sont loin au-dessus de l'écran, et dans la leçon où l'on est
+     déjà le moteur saute sans aucun mouvement. Ici, le bloc visé et les
+     deux éléments qui le suivent montent de la même façon (mêmes durées,
+     mêmes courbes) ; dans la leçon où l'on est, la page s'efface et
+     reparaît d'abord, comme pour une autre leçon (Emmanuel : « il n'y a
+     pas d'animations comme quand on va sur une leçon »). Il en va de même
+     d'un endroit demandé par la page (lien lv-va, voir commun/cadre.js).
+     Rien ne bouge si l'appareil demande moins de mouvement. */
+  const ARRIVEE_COURS='<scr'+'ipt>'+String.raw`(function(){
+var RM=false;try{RM=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(_){}
+if(RM||!Element.prototype.animate)return;
+var K=[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],EI='cubic-bezier(.2,.7,.3,1)',EO='cubic-bezier(.4,0,1,1)';
+function cible(a){var h=a.getAttribute('href')||'',id,e;if(h.charAt(0)!=='#')return null;try{id=decodeURIComponent(h.slice(1));}catch(_){return null;}
+e=id&&document.getElementById(id);if(!e||e.classList.contains('pg'))return null;var p=e.parentElement;return p&&p.classList.contains('pg')&&p.parentElement&&p.parentElement.id==='w'?e:null;}
+function leve(e){for(var j=0,x=e;j<3&&x;j++,x=x.nextElementSibling)x.animate(K,{duration:380,delay:50*(j+1),easing:EI,fill:'backwards'});}
+var occupe=false;
+window.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest||ev.defaultPrevented||ev.button||ev.metaKey||ev.ctrlKey||ev.shiftKey)return;
+var a=t.closest('#som a.se, #w > a.lv-va');if(!a)return;var e=cible(a);if(!e)return;var p=e.parentElement;
+if(!p.classList.contains('on')){var o=new MutationObserver(function(){if(p.classList.contains('on')){o.disconnect();leve(e);}});
+o.observe(p,{attributes:true,attributeFilter:['class']});setTimeout(function(){o.disconnect();},2000);return;}
+/* dans la leçon où l'on est : la page s'efface, le saut se fait, puis elle reparaît */
+ev.preventDefault();ev.stopImmediatePropagation();if(occupe)return;occupe=true;
+var f=p.animate([{opacity:1},{opacity:0}],{duration:150,easing:EO,fill:'forwards'});
+var fini=false;f.onfinish=f.oncancel=function(){if(fini)return;fini=true;var s=document.createElement('a');s.href=a.getAttribute('href');s.style.display='none';p.parentElement.appendChild(s);s.click();s.remove();
+p.animate(K,{duration:380,easing:EI});f.cancel();leve(e);occupe=false;};},true);
+})();`+'</scr'+'ipt>';
   /* ── PAS DE PROGRESSION AFFICHÉE DANS LES COURS ──
      Les cours ne montrent aucun compte de progression (Emmanuel les a
      retirés) : ni « Progression … acquis » ni le compte de chaque cours et
@@ -1681,7 +1714,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
       const dehors=DEFILE_PAGE?BARRE_DEHORS:'';
-      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+dehors:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+dehors+doc.slice(k);
+      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+ARRIVEE_COURS+dehors:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+ARRIVEE_COURS+dehors+doc.slice(k);
     }else if(o.genre==='diagramme'){
       /* le texte de lecture d'un diagramme (ses explications) a la taille
          de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :

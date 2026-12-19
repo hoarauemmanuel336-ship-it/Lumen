@@ -338,10 +338,11 @@ function pageCadre(code,liens){
     +'setTimeout(reposeToi,150);setTimeout(reposeToi,500);setTimeout(reposeToi,1200);}'
     /* la page demande d'aller à un endroit précis (un lien venu d'un autre
        cours) : la place gardée cède, et un lien interne passe par le même
-       chemin qu'un toucher, si bien que le moteur du cours change de page */
+       chemin qu'un toucher, si bien que le moteur du cours change de page ;
+       il porte la marque lv-va, pour qu'Étude anime l'arrivée (ARRIVEE_COURS) */
     +'if(typeof d.lvVa==="string"&&d.lvVa){posGeste=1;'
     +'if(!document.getElementById(d.lvVa))return;'
-    +'var va=document.createElement("a");va.href="#"+d.lvVa;va.style.display="none";w.appendChild(va);va.click();va.remove();}'
+    +'var va=document.createElement("a");va.href="#"+d.lvVa;va.className="lv-va";va.style.display="none";w.appendChild(va);va.click();va.remove();}'
     +'});'
     /* ── LES LIENS INTERNES DU CONTENU RESTENT CHEZ LUI ──
        Le cadre est écrit par srcdoc : son adresse de base est celle de la
