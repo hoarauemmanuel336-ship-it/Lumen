@@ -49,36 +49,30 @@ def essai(p,nom):
     pg.evaluate("window.scrollTo(0,3000)"); pg.wait_for_timeout(2500); dit('leçon 4 à 3000',etat(pg),'barre',barre(fr))
     pg.set_viewport_size({'width':390,'height':830}); pg.wait_for_timeout(1500); dit('fenêtre 830',etat(pg),'barre',barre(fr))
     pg.reload(); pg.wait_for_timeout(10000); dit('rechargé (place gardée ?)',etat(pg))
-    # la barre du haut dessinée hors du cours
+    # la barre du haut dessinée dans la page
     try:
-        def fb():
-            for f in pg.frames[1:]:
-                try:
-                    if f.evaluate("!!document.querySelector('header#barre')&&!document.querySelector('#w')"): return f
-                except Exception: pass
         def fcours():
-            r=None
-            for f in pg.frames[1:]:
-                try:
-                    if f.evaluate("!!document.querySelector('#w')&&!!document.querySelector('#som')"): r=f
-                except Exception: pass
-            return r
-        def eb():
-            B=fb(); C=fcours()
-            return [pg.evaluate("(()=>{const b=document.querySelector('.lv-barre-f');if(!b)return null;const r=b.getBoundingClientRect(),s=getComputedStyle(b);return [b.className,Math.round(r.top),Math.round(r.height),s.visibility,s.opacity,s.position]})()"),
-                    B and B.evaluate("(()=>{const b=document.querySelector('header#barre'),p=b.querySelector('.bh-page'),s=b.querySelector('.bh-som');return [Math.round(b.getBoundingClientRect().height),p.textContent,getComputedStyle(p).color,getComputedStyle(p).fontFamily.slice(0,14),document.fonts.check('500 12px \"EB Garamond\"'),document.fonts.check('700 11px \"JetBrains Mono\"'),getComputedStyle(document.body).backgroundColor,document.documentElement.hasAttribute('data-lv-rangee'),!!b.querySelector('.lv-pg'),Math.round(s.getBoundingClientRect().left)]})()"),
-                    C and C.evaluate("(()=>{const b=document.querySelector('#barre');return [getComputedStyle(b).visibility,getComputedStyle(b).position,b.offsetHeight]})()")]
-        dit('BARRE au repos',eb())
-        pg.evaluate("window.scrollTo(0,1800)"); pg.wait_for_timeout(1200); dit('BARRE après défilement',eb(),pg.evaluate('Math.round(scrollY)'))
+            e=pg.query_selector('iframe.res-plein.lv-dp-actif'); return e.content_frame() if e else None
+        EB="""()=>{const b=[...document.querySelectorAll('.lv-barre-p')].find(x=>x.classList.contains('on'))||document.querySelector('.lv-barre-p');if(!b)return null;const R=b.shadowRoot,q=s=>R.querySelector(s),B=q('#barre'),r=b.getBoundingClientRect(),cs=getComputedStyle(b),p=q('.bh-page'),sm=q('.bh-som'),pg=q('.lv-pg');
+        return [b.className,b.hasAttribute('data-lv-rangee'),Math.round(r.top),Math.round(r.height),cs.visibility,cs.opacity,cs.position,Math.round(B.getBoundingClientRect().height),getComputedStyle(B).backgroundColor,p.textContent,getComputedStyle(p).color,getComputedStyle(p).fontFamily.slice(0,20),getComputedStyle(p).fontSize,getComputedStyle(sm).fontFamily.slice(0,15),getComputedStyle(sm).fontSize,Math.round(sm.getBoundingClientRect().left),Math.round(sm.getBoundingClientRect().height),pg?Math.round(pg.getBoundingClientRect().left+pg.getBoundingClientRect().width/2):null,document.fonts.check('500 12px "LV Barre Garamond"'),document.fonts.check('700 11px "LV Barre Mono"'),Math.round(scrollY),document.querySelectorAll('.lv-barre-p').length]}"""
+        REC="""()=>{window.__s=[];const b=[...document.querySelectorAll('.lv-barre-p')].find(x=>x.classList.contains('on')),R=b.shadowRoot,p=R.querySelector('.lv-pg'),sv=p.querySelector('svg'),tx=R.querySelector('.bh-page'),t0=performance.now();
+        function ang(){const m=getComputedStyle(sv).transform;if(m==='none')return 0;const v=m.match(/-?[\\d.e-]+/g).map(Number);return Math.round(Math.atan2(v[1],v[0])*180/Math.PI);}
+        function f(){const r=p.getBoundingClientRect();window.__s.push([Math.round(performance.now()-t0),Math.round((r.top+r.height/2)*10)/10,ang(),getComputedStyle(tx).opacity.slice(0,4),Math.round(b.getBoundingClientRect().height)]);if(performance.now()-t0<700)requestAnimationFrame(f);}requestAnimationFrame(f);}"""
+        def trace():
+            s=pg.evaluate('window.__s'); ys=[x[1] for x in s]; an=[x[2] for x in s]
+            return {'y':[ys[0],ys[-1],min(ys),max(ys)],'angle':[an[0],an[-1],min(an),max(an)],'fondu':[x[3] for x in s][::4][:9],'haut':[x[4] for x in s][::5][:8],'images':len(s)}
+        dit('BARRE au repos',pg.evaluate(EB))
+        C=fcours(); dit('BARRE du cours (invisible)',C.evaluate("(()=>{const b=document.querySelector('#barre'),p=b.querySelector('.bh-page'),s=b.querySelector('.bh-som');return [getComputedStyle(b).visibility,b.offsetHeight,getComputedStyle(p).fontSize,getComputedStyle(p).color,getComputedStyle(s).fontSize,Math.round(s.getBoundingClientRect().left),Math.round(s.getBoundingClientRect().height)]})()"))
+        pg.evaluate("window.scrollTo(0,1800)"); pg.wait_for_timeout(1200); dit('BARRE après défilement',pg.evaluate(EB))
         pg.screenshot(path='barre-'+nom+'.png',clip={'x':0,'y':0,'width':390,'height':160})
         pg.touchscreen.tap(330,26); pg.wait_for_timeout(1200)
-        C=fcours(); dit('BARRE sommaire ouvert par la barre', C.evaluate("document.querySelector('#som').classList.contains('on')"), eb()[0], pg.evaluate("document.documentElement.className"))
+        dit('BARRE sommaire ouvert par la barre', C.evaluate("document.querySelector('#som').classList.contains('on')"), pg.evaluate(EB)[:6], pg.evaluate("document.documentElement.className"))
         C.evaluate("()=>{const a=[...document.querySelectorAll('#som .sl:not([hidden]) > .se.lv-l')][1];a.click();}"); pg.wait_for_timeout(2500)
-        dit('BARRE leçon 2',eb())
+        dit('BARRE leçon 2',pg.evaluate(EB))
         pg.evaluate("window.scrollTo(0,1500)"); pg.wait_for_timeout(1000)
-        pg.touchscreen.tap(26,26); pg.wait_for_timeout(1500); dit('BARRE rangée',eb(),pg.evaluate('Math.round(scrollY)'),pg.evaluate("localStorage.getItem('lv_barre_cours')"))
+        pg.evaluate(REC); pg.touchscreen.tap(26,26); pg.wait_for_timeout(1500); dit('BARRE ranger',trace()); dit('BARRE rangée',pg.evaluate(EB),pg.evaluate("localStorage.getItem('lv_barre_cours')"),fcours().evaluate("[document.documentElement.hasAttribute('data-lv-rangee'),document.querySelector('#barre').offsetHeight]"))
         pg.screenshot(path='barre-rangee-'+nom+'.png',clip={'x':0,'y':0,'width':390,'height':160})
-        pg.touchscreen.tap(195,12); pg.wait_for_timeout(1500); dit('BARRE ressortie',eb(),pg.evaluate('Math.round(scrollY)'))
+        pg.evaluate(REC); pg.touchscreen.tap(195,12); pg.wait_for_timeout(1500); dit('BARRE sortir',trace()); dit('BARRE ressortie',pg.evaluate(EB))
     except Exception as e: dit('BARRE échec',traceback.format_exc()[-700:])
     dit('--- avant le retour')
     pg.go_back(); pg.wait_for_timeout(3000); dit('retour',etat(pg))
