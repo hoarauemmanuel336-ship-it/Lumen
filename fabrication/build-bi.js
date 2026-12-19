@@ -356,12 +356,16 @@ const BARRE_JS = `(function(){
       var E='cubic-bezier(.2,.8,.2,1)',D=420;
       var autres=Array.prototype.filter.call(b.children,function(e){return e!==pg;});
       var nbVu=!!(nb&&getComputedStyle(nb).display!=='none');
+      /* les hauteurs se lisent dans le style calculé : il suit la façon dont
+         la barre compte sa largeur et sa hauteur, et ignore le zoom de page,
+         si bien que la barre garde exactement sa largeur pendant le geste */
+      var haut=function(){return parseFloat(getComputedStyle(b).height)||0;};
       var glisse=function(){
-        var h0=b.getBoundingClientRect().height,r0=pg.getBoundingClientRect();
+        var h0=haut(),r0=pg.getBoundingClientRect();
         bascule(rangee);
-        var h1=b.getBoundingClientRect().height,r1=pg.getBoundingClientRect();
-        b.animate([{height:h0+'px',overflow:'hidden',boxSizing:'border-box'},{height:h1+'px',overflow:'hidden',boxSizing:'border-box'}],{duration:D,easing:E});
-        var dx=(r0.left+r0.width/2)-(r1.left+r1.width/2),dy=(r0.top+r0.height/2)-(r1.top+r1.height/2);
+        var h1=haut(),r1=pg.getBoundingClientRect(),k=(pg.offsetWidth&&r1.width/pg.offsetWidth)||1;
+        b.animate([{height:h0+'px',overflow:'hidden'},{height:h1+'px',overflow:'hidden'}],{duration:D,easing:E});
+        var dx=((r0.left+r0.width/2)-(r1.left+r1.width/2))/k,dy=((r0.top+r0.height/2)-(r1.top+r1.height/2))/k;
         var a=pg.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'none'}],{duration:D,easing:E});
         if(!rangee){
           autres.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:320,delay:160,easing:'ease',fill:'backwards'});});
