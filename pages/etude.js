@@ -36,17 +36,26 @@
   const DEFILE_PAGE=(()=>{try{return matchMedia('(pointer:coarse)').matches;}catch(_){return false;}})();
   window.LV_DEFILE_PAGE=DEFILE_PAGE;
   const PAGES_CADRES=new Map();
-  let cale=null,actifPage=undefined,taisY=-1,calePrevue=0;
+  let cale=null,actifPage=undefined,actifPret=false,taisY=-1,besoinY=-1,calePrevue=0;
   function choixOuvert(){ return [...document.querySelectorAll('.et-choix')].some(e=>e.isConnected&&getComputedStyle(e).display!=='none'); }
   function cadreVisible(){
     const fs=[...document.querySelectorAll('iframe.res-plein')].filter(f=>{if(!f.isConnected)return false;const s=getComputedStyle(f);return s.visibility!=='hidden'&&s.display!=='none';});
     return fs.length?fs[fs.length-1]:null;
   }
-  /* la page se place sans le redire au cadre : taisY est la hauteur qu'elle attend */
+  /* La page se place sans le redire au cadre : taisY est la hauteur qu'elle
+     attend. Une place plus basse que la cale ne le permet encore (le cadre
+     vient de s'ouvrir sur la place gardée, sa hauteur n'est pas encore
+     arrivée) reste due (besoinY) : elle se reprend dès que la cale grandit,
+     tant que le doigt n'a pas pris la main. */
   function placeSansDire(y){
+    y=Math.max(0,Math.round(y));
     const max=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
-    taisY=Math.min(Math.max(0,Math.round(y)),max);
-    if(Math.abs((window.scrollY||0)-taisY)>0.5)window.scrollTo(0,taisY); else taisY=-1;
+    besoinY=y>max+1?y:-1;
+    taisY=Math.min(y,max);
+    /* d'un coup, jamais en glissant : un défilement doux de la page passerait
+       par des hauteurs intermédiaires, que le cadre recevrait et garderait
+       comme place de lecture */
+    if(Math.abs((window.scrollY||0)-taisY)>0.5)window.scrollTo({top:taisY,left:0,behavior:'instant'}); else taisY=-1;
   }
   function calePage(){
     calePrevue=0;
@@ -55,8 +64,16 @@
     const choix=choixOuvert(), f=choix?null:cadreVisible(), d=f?PAGES_CADRES.get(f.contentWindow):null;
     const cle=choix?'choix':(f||null);
     cale.style.height=d?Math.max(0,Math.round(d.h-d.v+window.innerHeight))+'px':'0px';
-    if(cle!==actifPage){actifPage=cle; placeSansDire(d?d.y:0);}
-    else if(d&&Math.abs((window.scrollY||0)-d.y)>1)placeSansDire(d.y);
+    /* La page ne se replace que quand le cadre visible change, ou pour une
+       place encore due : jamais au milieu d'un geste, où l'élan du doigt
+       serait cassé et la lecture ramenée en arrière (Emmanuel : « quand je
+       scrolle ça remonte toujours un peu en haut », « une résistance »). */
+    /* Un cadre qui vient de paraître ne s'est pas toujours encore fait
+       connaître (le cours entier qui prend la place de la leçon d'arrivée) :
+       la page se cale sur lui dès qu'il a dit sa hauteur et sa place. */
+    if(cle!==actifPage){actifPage=cle; actifPret=false;}
+    if(!actifPret&&(d||!f)){actifPret=true; placeSansDire(d?d.y:0);}
+    else if(d&&besoinY>=0)placeSansDire(besoinY);
   }
   const planCale=()=>{ if(DEFILE_PAGE&&!calePrevue)calePrevue=requestAnimationFrame(calePage); };
   if(DEFILE_PAGE){
@@ -64,6 +81,7 @@
     window.addEventListener('scroll',()=>{
       const y=Math.round(window.scrollY||0);
       if(taisY>=0){ if(Math.abs(y-taisY)<=1)return; taisY=-1; }
+      besoinY=-1;
       const f=actifPage instanceof HTMLIFrameElement?actifPage:null, d=f?PAGES_CADRES.get(f.contentWindow):null;
       if(!d)return;
       d.y=y;

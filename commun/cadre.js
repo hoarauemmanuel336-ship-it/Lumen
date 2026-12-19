@@ -16,11 +16,14 @@
    lui-même (lien interne, place de lecture rendue, sommaire), il le dit à
    la page (lvPageY), qui s'y place à son tour. Ce que l'un a demandé, il
    ne le renvoie pas : chacun reconnaît la hauteur qu'il attend, même
-   ramenée à la fin du contenu. */
+   ramenée à la fin du contenu. Le cadre suit la page d'un coup, jamais en
+   glissant : un défilement doux passerait par des hauteurs que la page
+   prendrait pour un geste, et chacun retiendrait l'autre (Emmanuel : « une
+   résistance », « ça remonte toujours un peu »). */
 const DEFILE_PAGE='<scr'+'ipt>(function(){var D=document.documentElement,attendu=-1,dH=-1,dV=-1;'
   +'function dit(){var h=D.scrollHeight,v=window.innerHeight;if(h===dH&&v===dV)return;dH=h;dV=v;try{parent.postMessage({lvPageH:h,lvPageV:v},"*");}catch(e){}}'
   +'window.addEventListener("message",function(e){if(e.source!==parent||!e.data||typeof e.data.lvDefile!=="number")return;'
-  +'attendu=Math.max(0,Math.round(e.data.lvDefile));if(Math.abs((window.pageYOffset||0)-attendu)>0.5)window.scrollTo(0,attendu);});'
+  +'attendu=Math.max(0,Math.round(e.data.lvDefile));if(Math.abs((window.pageYOffset||0)-attendu)>0.5)window.scrollTo({top:attendu,left:0,behavior:"instant"});});'
   +'window.addEventListener("scroll",function(){var y=Math.round(window.pageYOffset||0),max=Math.max(0,D.scrollHeight-window.innerHeight);'
   +'if(attendu>=0&&(Math.abs(y-attendu)<=1||(attendu>max&&Math.abs(y-max)<=1)))return;attendu=-1;'
   +'try{parent.postMessage({lvPageY:y},"*");}catch(e){}},{passive:true});'
