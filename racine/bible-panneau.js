@@ -19,7 +19,7 @@
    au signe d'écart de « Mémoriser », qui se comparent à la Bible du site. */
 /* ── LES RÉFÉRENCES SEULES SE TOUCHENT, PARTOUT SUR LE SITE ──
    Une référence biblique écrite seule dans un texte de lecture (« Romains
-   1:5 », « Genèse 15:5-6 », « Jean 3:16, 18 », « le Psaume 8 ») ouvre le
+   1:5 », « Genèse 15:5-6 », « Jean 3:16, 18 », « le Psaume 8 », « Genèse 1-11 ») ouvre le
    passage dans le tiroir de la Bible (Emmanuel : « partout où il faut sur le
    site »). Le verset cité en entier, texte entre guillemets puis référence en
    gras, garde sa référence telle quelle. Rien n'est souligné : la référence
@@ -50,7 +50,7 @@
     (idx.livres || []).forEach(function(l){ noms.push(l.nom); NCH[l.nom] = l.nch || 1; if (l.slug === 'psaumes') { noms.push('Psaume'); NCH.Psaume = l.nch || 150; } });
     noms.sort(function(a, b){ return b.length - a.length; });
     var motif = noms.map(function(n){ return n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, BL); }).join('|');
-    RE = new RegExp('(?<![\\p{L}\\d])(' + motif + ')' + BL + '(\\d{1,3})(?:[:.](\\d{1,3})(?:[\\-\\u2010-\\u2013]\\d{1,3})?((?:,[\\s\\u00a0]?\\d{1,3}(?:[\\-\\u2010-\\u2013]\\d{1,3})?(?![\\s\\u00a0]+(?:' + motif + ')))*))?(?![\\d\\p{L}]|[:.]\\d)', 'gu');
+    RE = new RegExp('(?<![\\p{L}\\d])(' + motif + ')' + BL + '(\\d{1,3})(?:[:.](\\d{1,3})(?:[\\-\\u2010-\\u2013]\\d{1,3})?((?:,[\\s\\u00a0]?\\d{1,3}(?:[\\-\\u2010-\\u2013]\\d{1,3})?(?![\\s\\u00a0]+(?:' + motif + ')))*)|[\\-\\u2010-\\u2013]\\d{1,3}(?:[:.]\\d{1,3})?)?(?![\\d\\p{L}]|[:.]\\d|[\\-\\u2010-\\u2013]\\d)', 'gu');
   }
   function citation(t){
     var b = t.parentElement && t.parentElement.closest('b,strong'); if (!b) return false;
@@ -493,11 +493,13 @@
     roue.className = 'lv-attente bp-roue';
     roue.innerHTML = '<span class="lv-roue" role="status" aria-label="Chargement"></span>';
     corps.appendChild(roue);
-    cadre.style.visibility = 'hidden';
+    /* la Bible paraît en fondu une fois chargée, sans surgir d'un coup */
+    cadre.style.opacity = '0';
+    cadre.style.transition = 'opacity .3s ease';
     corps.appendChild(cadre);
     cadre.addEventListener('load', function(){
       cadrePret = true;
-      cadre.style.visibility = '';
+      cadre.style.opacity = '1';
       if (roue.parentNode) roue.parentNode.removeChild(roue);
       if (adresseAttendue !== null) { var h = adresseAttendue; adresseAttendue = null; va(h); }
       var l = aActionner; aActionner = [];
@@ -641,21 +643,38 @@
      elle-même (Emmanuel : « ça doit arriver sur la page où il y a tous les
      livres ») ; « Reprendre », en tête de la liste, ramène au dernier
      chapitre lu */
+  /* La liste des livres se pose pendant que le tiroir est fermé, une fois
+     son geste fini : à l'ouverture suivante, le tiroir arrive avec elle,
+     sans que le texte change sous les yeux pendant qu'il glisse. */
+  var aRemettre = false;
   function ouvre(){
+    if (!cadre) faitCadre('');
+    else if (aRemettre) va('');
+    aRemettre = false;
     montre();
-    if (cadre) va(''); else faitCadre('');
     assureIdx().catch(function(){});     // pour le champ de référence
   }
   function ferme(){
     voile.classList.remove('on');
     pan.classList.remove('on');
+    aRemettre = true;
+    setTimeout(function(){ if (aRemettre && !pan.classList.contains('on') && cadre && cadrePret) { va(''); aRemettre = false; } }, 320);
   }
   function ouvreSurRef(txt){
     var propre = String(txt || '').replace(/\u00a0/g, ' ').trim();
-    montre();
+    aRemettre = false;
+    /* tiroir fermé et Bible prête : le passage se pose d'abord, puis le
+       tiroir glisse avec lui ; sinon le tiroir s'ouvre aussitôt et la Bible
+       paraît en fondu */
+    var attendre = !pan.classList.contains('on') && cadre && cadrePret;
+    if (!attendre) montre();
     assureIdx().then(function(){
-      var refs = decoupeRefs(propre).map(parseRef).filter(Boolean);
-      if (!refs.length) { faitCadre(''); return; }
+      var refs = decoupeRefs(propre).map(function(m){
+        /* une suite de chapitres (« Genèse 1-11 », « Genèse 1-2:4 ») s'ouvre
+           sur son premier chapitre */
+        return parseRef(m) || parseRef(m.replace(/^(.*\d)[\-\u2010-\u2013]\d+(?::\d+)?$/, '$1'));
+      }).filter(Boolean);
+      if (!refs.length) { faitCadre(''); if (attendre) montre(); return; }
       if (refs.length > 1) {
         refs.forEach(function(r){
           var deja = MULTI.some(function(m){ return m.slug === r.slug && m.ch === r.ch && m.v1 === r.v1 && m.v2 === r.v2; });
@@ -664,7 +683,10 @@
         majChips();
       }
       va(hashDe(refs[0]));
+      /* deux images pour que la page du cadre ait peint le passage */
+      if (attendre) requestAnimationFrame(function(){ requestAnimationFrame(montre); });
     }).catch(function(){
+      if (attendre) montre();
       if (!cadre) corps.innerHTML = '<div class="bp-charge">' + BP_T.errBible + '</div>';
     });
   }

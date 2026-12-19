@@ -334,28 +334,35 @@
     +'p.innerHTML=\'<svg viewBox="0 0 30 9" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 6.2 15 2.4l8 3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>\';'
     +'var c=b.querySelector(".bh-cours");if(c)c.insertAdjacentElement("afterend",p);else b.insertBefore(p,b.firstChild);'
     +'p.addEventListener("click",function(e){e.stopPropagation();var r=!H.hasAttribute("data-lv-rangee");anime(b,p,r);try{parent.postMessage({lvBarreCours:r?1:0},"*");}catch(e2){}});dit();return true;}'
-    /* le geste est animé comme celui de la barre du site : en se rangeant, le
-       contenu s'efface, puis la barre glisse vite jusqu'au mince bandeau et le
-       chevron glisse au centre en se retournant ; en ressortant, plus
-       doucement, le mouvement inverse et le contenu revient en fondu. Aucun mouvement si l'appareil
+    /* le geste est animé comme celui de la barre du site : le texte s'efface
+       en fondu pendant que la barre se resserre vite jusqu'au mince bandeau,
+       le chevron glissant au centre en se retournant ; en ressortant, plus
+       doucement, le mouvement inverse et le texte revient en fondu. Aucun mouvement si l'appareil
        demande d'en réduire. Un changement venu d'un autre cadre se pose sans
        mouvement : ce cadre-là n'est pas à l'écran. */
     +'var enc=false;function anime(b,p,r){if(enc)return;var calme=!b.animate;try{calme=calme||matchMedia("(prefers-reduced-motion:reduce)").matches;}catch(e){}if(calme){regle(r);return;}enc=true;'
-    +'var E=r?"cubic-bezier(.4,0,1,1)":"cubic-bezier(.2,.7,.3,1)",T=r?240:380,au=Array.prototype.filter.call(b.children,function(e){return e!==p;});'
-    +'function ht(){return parseFloat(getComputedStyle(b).height)||0;}'
-    +'function gl(){var h0=ht(),r0=p.getBoundingClientRect();regle(r);var h1=ht(),r1=p.getBoundingClientRect(),k=(p.offsetWidth&&r1.width/p.offsetWidth)||1;'
-    +'b.animate([{height:h0+"px",overflow:"hidden"},{height:h1+"px",overflow:"hidden"}],{duration:T,easing:E});'
-    +'var dx=((r0.left+r0.width/2)-(r1.left+r1.width/2))/k,dy=((r0.top+r0.height/2)-(r1.top+r1.height/2))/k;var a=p.animate([{transform:"translate("+dx+"px,"+dy+"px)"},{transform:"none"}],{duration:T,easing:E});'
-    +'if(!r)au.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:320,delay:160,easing:"ease",fill:"backwards"});});a.finished.then(function(){enc=false;},function(){enc=false;});}'
-    +'if(!r){gl();return;}var f=au.map(function(e){return e.animate([{opacity:1},{opacity:0}],{duration:90,easing:"ease",fill:"forwards"});});'
-    +'Promise.all(f.map(function(a){return a.finished;})).then(function(){gl();f.forEach(function(a){a.cancel();});},function(){regle(r);enc=false;});}'
+    +'var E=r?"cubic-bezier(.4,0,1,1)":"cubic-bezier(.2,.7,.3,1)",T=r?240:380,H=document.documentElement,sv=p.querySelector("svg"),au=Array.prototype.filter.call(b.children,function(e){return e!==p;});'
+    +'function ht(){return parseFloat(getComputedStyle(b).height)||0;}function fin(){enc=false;}'
+    +'var h0=ht(),r0=p.getBoundingClientRect();if(r)H.setAttribute("data-lv-rangee","");else H.removeAttribute("data-lv-rangee");'
+    +'var h1=ht(),r1=p.getBoundingClientRect(),k=(p.offsetWidth&&r1.width/p.offsetWidth)||1,dx=((r1.left+r1.width/2)-(r0.left+r0.width/2))/k,dy=((r1.top+r1.height/2)-(r0.top+r0.height/2))/k;'
+    /* se ranger : la barre garde son contenu pendant qu'elle se resserre, et
+       ne prend sa forme rangée qu'à la fin ; ressortir : la barre ouverte se
+       pose et s'agrandit, son contenu revient en fondu */
+    +'if(r){H.removeAttribute("data-lv-rangee");if(sv)sv.style.transition="none";'
+    +'var an=[b.animate([{height:h0+"px",overflow:"hidden"},{height:h1+"px",overflow:"hidden"}],{duration:T,easing:E,fill:"forwards"}),p.animate([{transform:"none"},{transform:"translate("+dx+"px,"+dy+"px)"}],{duration:T,easing:E,fill:"forwards"})];'
+    +'if(sv)an.push(sv.animate([{transform:"none"},{transform:"rotate(180deg)"}],{duration:T,easing:E,fill:"forwards"}));'
+    +'au.forEach(function(e){an.push(e.animate([{opacity:1},{opacity:0}],{duration:Math.round(T*.6),easing:"ease-out",fill:"forwards"}));});'
+    +'an[0].finished.then(function(){regle(true);an.forEach(function(x){x.cancel();});if(sv)requestAnimationFrame(function(){sv.style.transition="";});fin();},function(){regle(true);if(sv)sv.style.transition="";fin();});return;}'
+    +'regle(false);b.animate([{height:h0+"px",overflow:"hidden"},{height:h1+"px",overflow:"hidden"}],{duration:T,easing:E});'
+    +'var a=p.animate([{transform:"translate("+(-dx)+"px,"+(-dy)+"px)"},{transform:"none"}],{duration:T,easing:E});'
+    +'au.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:T,delay:60,easing:"ease-out",fill:"backwards"});});a.finished.then(fin,fin);}'
     +'window.addEventListener("message",function(e){if(e.source===parent&&e.data&&"lvBarre" in e.data)regle(!!e.data.lvBarre);});'
     +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(H,{childList:true,subtree:true});}'
     +'})();</scr'+'ipt>';
   const BARRE_RANGEE=()=>{try{return localStorage.getItem('lv_barre_cours')==='1';}catch(_){return false;}};
   /* ── LES RÉFÉRENCES SEULES SE TOUCHENT ──
      Dans un cours ou un diagramme, une référence biblique écrite seule
-     (« Romains 1:5 », « Genèse 15:5-6 », « Jean 3:16, 18 », « le Psaume 8 »)
+     (« Romains 1:5 », « Genèse 15:5-6 », « Jean 3:16, 18 », « le Psaume 8 », « Genèse 1-11 »)
      ouvre le passage dans le tiroir de la Bible, sans le copier pour le
      chercher (Emmanuel). Le verset cité en entier, texte entre guillemets
      puis référence en gras, n'en a pas besoin : sa référence reste telle
@@ -371,7 +378,7 @@
   function refsCliquables(livres){
     var D=document,BL='[\\s\\u00a0\\u202f]+',noms=livres.map(function(l){return l[0];}).sort(function(a,b){return b.length-a.length;});
     var motif=noms.map(function(n){return n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/ /g,BL);}).join('|');
-    var re=new RegExp('(?<![\\p{L}\\d])('+motif+')'+BL+'(\\d{1,3})(?:[:.](\\d{1,3})(?:[\\-\\u2010-\\u2013]\\d{1,3})?((?:,[\\s\\u00a0]?\\d{1,3}(?:[\\-\\u2010-\\u2013]\\d{1,3})?(?![\\s\\u00a0]+(?:'+motif+')))*))?(?![\\d\\p{L}]|[:.]\\d)','gu');
+    var re=new RegExp('(?<![\\p{L}\\d])('+motif+')'+BL+'(\\d{1,3})(?:[:.](\\d{1,3})(?:[\\-\\u2010-\\u2013]\\d{1,3})?((?:,[\\s\\u00a0]?\\d{1,3}(?:[\\-\\u2010-\\u2013]\\d{1,3})?(?![\\s\\u00a0]+(?:'+motif+')))*)|[\\-\\u2010-\\u2013]\\d{1,3}(?:[:.]\\d{1,3})?)?(?![\\d\\p{L}]|[:.]\\d|[\\-\\u2010-\\u2013]\\d)','gu');
     var nch={};livres.forEach(function(l){nch[l[0].replace(/\s+/g,' ')]=l[1];});
     var st=D.createElement('style');
     st.textContent='.lv-ref{color:#d3ae6a;cursor:pointer;text-decoration:none;transition:color .25s;-webkit-tap-highlight-color:transparent}.lv-ref:hover,.lv-ref:focus-visible{color:#efe6cf;outline:none}';

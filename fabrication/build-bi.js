@@ -352,23 +352,25 @@ const BARRE_JS = `(function(){
          dessous (titres de catégories, barre d'outils, cadres) remesurent */
       try{window.dispatchEvent(new Event('resize'));}catch(e){}
     };
-    /* Le geste est animé : en se rangeant, ce que porte la barre s'efface,
-       puis la barre glisse jusqu'au mince bandeau pendant que le chevron
-       glisse de sa place au centre en se retournant ; en ressortant, le
-       mouvement inverse, et le contenu revient en fondu. Sur téléphone, la
-       barre d'onglets du bas descend et remonte avec elle. Aucun mouvement
-       si l'appareil demande d'en réduire. */
+    /* Le geste est animé, et le texte ne saute jamais : il s'efface en
+       fondu pendant que la barre se resserre, et revient en fondu pendant
+       qu'elle s'ouvre. Le chevron glisse de sa place au centre en se
+       retournant. Comme partout, la barre ressort en se posant doucement
+       (0,38 s) et se range plus vite, en accélérant (0,24 s), pour rendre
+       aussitôt la page (Emmanuel : on veut voir arriver ce qu'on ouvre, et
+       retrouver aussitôt ce qu'on lisait). Pour se ranger, la barre garde son
+       contenu pendant le geste et ne prend sa forme rangée qu'à la fin. Sur
+       téléphone, la barre d'onglets du bas descend et remonte avec elle.
+       Aucun mouvement si l'appareil demande d'en réduire. */
     var enCours=false;
     pg.addEventListener('click',function(){
       if(enCours)return;
-      var rangee=!document.documentElement.classList.contains('barre-rangee');
-      var b=tete.querySelector('.barre')||tete,nb=document.querySelector('.nav-bas');
+      var H=document.documentElement,rangee=!H.classList.contains('barre-rangee');
+      var b=tete.querySelector('.barre')||tete,nb=document.querySelector('.nav-bas'),sv=pg.querySelector('svg');
       var calme=!b.animate;
       try{calme=calme||matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
       if(calme){bascule(rangee);return;}
       enCours=true;
-      /* comme partout, la barre ressort en se posant doucement et se range
-         plus vite, en accélérant, pour rendre aussitôt la page */
       var E=rangee?'cubic-bezier(.4,0,1,1)':'cubic-bezier(.2,.7,.3,1)',D=rangee?240:380;
       var autres=Array.prototype.filter.call(b.children,function(e){return e!==pg;});
       var nbVu=!!(nb&&getComputedStyle(nb).display!=='none');
@@ -376,25 +378,37 @@ const BARRE_JS = `(function(){
          la barre compte sa largeur et sa hauteur, et ignore le zoom de page,
          si bien que la barre garde exactement sa largeur pendant le geste */
       var haut=function(){return parseFloat(getComputedStyle(b).height)||0;};
-      var glisse=function(){
-        var h0=haut(),r0=pg.getBoundingClientRect();
-        bascule(rangee);
-        var h1=haut(),r1=pg.getBoundingClientRect(),k=(pg.offsetWidth&&r1.width/pg.offsetWidth)||1;
-        b.animate([{height:h0+'px',overflow:'hidden'},{height:h1+'px',overflow:'hidden'}],{duration:D,easing:E});
-        var dx=((r0.left+r0.width/2)-(r1.left+r1.width/2))/k,dy=((r0.top+r0.height/2)-(r1.top+r1.height/2))/k;
-        var a=pg.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'none'}],{duration:D,easing:E});
-        if(!rangee){
-          autres.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:320,delay:160,easing:'ease',fill:'backwards'});});
-          if(nb&&getComputedStyle(nb).display!=='none')nb.animate([{transform:'translateY(100%)'},{transform:'none'}],{duration:380,easing:E});
-        }
-        a.finished.then(function(){enCours=false;},function(){enCours=false;});
-      };
-      if(!rangee){glisse();return;}
-      var f=autres.map(function(e){return e.animate([{opacity:1},{opacity:0}],{duration:90,easing:'ease',fill:'forwards'});});
-      if(nbVu)f.push(nb.animate([{transform:'none'},{transform:'translateY(100%)'}],{duration:200,easing:'cubic-bezier(.4,0,1,1)',fill:'forwards'}));
-      Promise.all(f.map(function(a){return a.finished;})).then(function(){
-        glisse(); f.forEach(function(a){a.cancel();});
-      },function(){bascule(rangee);enCours=false;});
+      var h0=haut(),r0=pg.getBoundingClientRect();
+      H.classList.toggle('barre-rangee',rangee);
+      var h1=haut(),r1=pg.getBoundingClientRect(),k=(pg.offsetWidth&&r1.width/pg.offsetWidth)||1;
+      var dx=((r1.left+r1.width/2)-(r0.left+r0.width/2))/k,dy=((r1.top+r1.height/2)-(r0.top+r0.height/2))/k;
+      var fin=function(){enCours=false;};
+      if(rangee){
+        /* la barre reste ouverte pendant qu'elle se resserre : le contenu
+           s'efface, le chevron va vers sa place ; la forme rangée se pose à la fin */
+        H.classList.remove('barre-rangee');
+        if(sv)sv.style.transition='none';
+        var an=[b.animate([{height:h0+'px',overflow:'hidden'},{height:h1+'px',overflow:'hidden'}],{duration:D,easing:E,fill:'forwards'}),
+          pg.animate([{transform:'none'},{transform:'translate('+dx+'px,'+dy+'px)'}],{duration:D,easing:E,fill:'forwards'})];
+        if(sv)an.push(sv.animate([{transform:'none'},{transform:'rotate(180deg)'}],{duration:D,easing:E,fill:'forwards'}));
+        autres.forEach(function(e){an.push(e.animate([{opacity:1},{opacity:0}],{duration:Math.round(D*.6),easing:'ease-out',fill:'forwards'}));});
+        if(nbVu)an.push(nb.animate([{transform:'none'},{transform:'translateY(100%)'}],{duration:D,easing:E,fill:'forwards'}));
+        an[0].finished.then(function(){
+          bascule(true);
+          an.forEach(function(x){x.cancel();});
+          if(sv)requestAnimationFrame(function(){sv.style.transition='';});
+          fin();
+        },function(){bascule(true);if(sv)sv.style.transition='';fin();});
+        return;
+      }
+      /* ressortir : la barre ouverte se pose aussitôt, puis s'agrandit depuis
+         le mince bandeau pendant que son contenu revient en fondu */
+      bascule(false);
+      b.animate([{height:h0+'px',overflow:'hidden'},{height:h1+'px',overflow:'hidden'}],{duration:D,easing:E});
+      var a=pg.animate([{transform:'translate('+(-dx)+'px,'+(-dy)+'px)'},{transform:'none'}],{duration:D,easing:E});
+      autres.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:D,delay:60,easing:'ease-out',fill:'backwards'});});
+      if(nb&&getComputedStyle(nb).display!=='none')nb.animate([{transform:'translateY(100%)'},{transform:'none'}],{duration:D,easing:E});
+      a.finished.then(fin,fin);
     });
   }
   var p=location.pathname.replace(/index\\.html$/,'')||'/';
