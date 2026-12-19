@@ -23,7 +23,7 @@
    passage dans le tiroir de la Bible (Emmanuel : « partout où il faut sur le
    site »). Le verset cité en entier, texte entre guillemets puis référence en
    gras, garde sa référence telle quelle. Rien n'est souligné : la référence
-   prend la crème. Les textes concernés : les notes de la Bible, les
+   prend la crème, avec la parenthèse qui l'entoure. Les textes concernés : les notes de la Bible, les
    introductions et présentations, les notes « Pourquoi l'apprendre » de
    Mémoriser, la notice du saint du jour et les réponses de l'IA. La
    méditation du jour n'y est pas : son texte suit la voix mot à mot. Les cours
@@ -38,6 +38,7 @@
   var ZONES = '#nd-texte,.intro-texte,.vnote-pq,#q-pq,.saint-t,.qa-r';
   var EXCLU = 'script,style,textarea,input,select,button,a,svg,code,.lv-ref';
   var D = document, RE = null, NCH = {};
+  var SUITE = /^([\s\u00a0\u202f]*;[\s\u00a0\u202f]*)(\d{1,3}:\d{1,3}(?:[\-\u2010-\u2013]\d{1,3})?(?:,[\s\u00a0]?\d{1,3})*)(?![\d\p{L}:])/u;
   function ouvre(ref){
     try {
       if (typeof window.LVOuvreRef === 'function') return window.LVOuvreRef(ref);
@@ -59,14 +60,37 @@
   function traite(t){
     var v = t.nodeValue; if (!v || !/\d/.test(v)) return;
     var e = t.parentElement; if (!e || !e.closest(ZONES) || e.closest(EXCLU) || citation(t)) return;
+    /* les parenthèses qui n'enferment que des références (« (Jean 3:16) »,
+       « (Genèse 15:5-6 ; Romains 4:18-22) ») prennent la crème avec elles */
+    var PAR = {}, o = -1;
+    while ((o = v.indexOf('(', o + 1)) >= 0) {
+      var c = v.indexOf(')', o); if (c < 0) break;
+      RE.lastIndex = 0;
+      if (!v.slice(o + 1, c).replace(RE, '').replace(/\d{1,3}:\d{1,3}(?:[\-\u2010-\u2013]\d{1,3})?/g, '').replace(/[\s\u00a0\u202f;,]|\bet\b|\bcf\./g, '') && RE.test(v.slice(o + 1, c))) { PAR[o] = 1; PAR[c] = 1; }
+    }
     RE.lastIndex = 0; var m, de = 0, frag = null;
     while ((m = RE.exec(v))) {
       var livre = m[1].replace(/[\s\u00a0\u202f]+/g, ' ');
       if (!+m[2] || +m[2] > (NCH[livre] || 0)) continue;
+      /* la parenthèse prend la crème avec la référence qui la touche
+         (Emmanuel) ; le passage ouvert reste celui de la référence seule */
+      var a = m.index, z = m.index + m[0].length;
+      if (a > de && PAR[a - 1]) a--;
+      if (PAR[z]) z++;
       frag = frag || D.createDocumentFragment();
-      frag.appendChild(D.createTextNode(v.slice(de, m.index)));
+      frag.appendChild(D.createTextNode(v.slice(de, a)));
       var sp = D.createElement('span'); sp.className = 'lv-ref'; sp.setAttribute('role', 'link'); sp.tabIndex = 0;
-      sp.title = 'Ouvrir dans la Bible'; sp.textContent = m[0]; frag.appendChild(sp); de = m.index + m[0].length;
+      sp.title = 'Ouvrir dans la Bible'; sp.setAttribute('data-ref', m[0]); sp.textContent = v.slice(a, z); frag.appendChild(sp); de = z;
+      /* la suite du même livre après un point-virgule (« Romains 1:5 ; 16:26 ») */
+      var n;
+      while (!PAR[z - 1] && (n = SUITE.exec(v.slice(de)))) {
+        var ch2 = +n[2].split(':')[0]; if (!ch2 || ch2 > (NCH[livre] || 0)) break;
+        frag.appendChild(D.createTextNode(n[1]));
+        var s2 = D.createElement('span'); s2.className = 'lv-ref'; s2.setAttribute('role', 'link'); s2.tabIndex = 0; s2.title = 'Ouvrir dans la Bible';
+        s2.setAttribute('data-ref', livre + ' ' + n[2]); z = de + n[0].length; if (PAR[z]) z++;
+        s2.textContent = v.slice(de + n[1].length, z); frag.appendChild(s2); de = z;
+      }
+      RE.lastIndex = de;
     }
     if (!frag) return; frag.appendChild(D.createTextNode(v.slice(de))); t.parentNode.replaceChild(frag, t);
   }
@@ -106,7 +130,7 @@
     var r = e.target.closest ? e.target.closest('.lv-ref') : null; if (!r) return;
     if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
     e.preventDefault(); e.stopPropagation();
-    ouvre(r.textContent.replace(/[\u00a0\u202f]/g, ' '));
+    ouvre((r.getAttribute('data-ref') || r.textContent).replace(/[\u00a0\u202f]/g, ' '));
   }
   D.addEventListener('click', geste, true);
   D.addEventListener('keydown', geste, true);

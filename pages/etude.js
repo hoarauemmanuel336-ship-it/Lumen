@@ -360,7 +360,7 @@
      chercher (Emmanuel). Le verset cité en entier, texte entre guillemets
      puis référence en gras, n'en a pas besoin : sa référence reste telle
      quelle. Comme ailleurs sur le site, ce qui se touche ne se souligne
-     pas : la référence prend la crème. Le cadre, sans accès à la Bible,
+     pas : la référence prend la crème, avec la parenthèse qui l'entoure. Le cadre, sans accès à la Bible,
      reçoit les noms des livres (et leur nombre de chapitres, pour qu'un
      « Jean 23 » ne passe pas pour une référence) et demande l'ouverture à
      la page par un message ; il ne parcourt que ce qui s'ajoute à la page,
@@ -383,14 +383,27 @@
     function traite(t){
       var v=t.nodeValue;if(!v||!/\d/.test(v))return;
       var e=t.parentElement;if(!e||e.closest(EXCLU)||citation(t))return;
+      /* les parenthèses qui n'enferment que des références prennent la crème avec elles */
+      var PAR={},o=-1;
+      while((o=v.indexOf('(',o+1))>=0){var c=v.indexOf(')',o);if(c<0)break;re.lastIndex=0;
+        if(!v.slice(o+1,c).replace(re,'').replace(/\d{1,3}:\d{1,3}(?:[\-\u2010-\u2013]\d{1,3})?/g,'').replace(/[\s\u00a0\u202f;,]|\bet\b|\bcf\./g,'')&&re.test(v.slice(o+1,c))){PAR[o]=1;PAR[c]=1;}}
       re.lastIndex=0;var m,de=0,frag=null;
       while((m=re.exec(v))){
         var livre=m[1].replace(/[\s\u00a0\u202f]+/g,' '),ch=+m[2];
         if(!ch||ch>(nch[livre]||0))continue;
+        var a=m.index,z=m.index+m[0].length;
+        if(a>de&&PAR[a-1])a--;
+        if(PAR[z])z++;
         frag=frag||D.createDocumentFragment();
-        frag.appendChild(D.createTextNode(v.slice(de,m.index)));
+        frag.appendChild(D.createTextNode(v.slice(de,a)));
         var sp=D.createElement('span');sp.className='lv-ref';sp.setAttribute('role','link');sp.tabIndex=0;
-        sp.textContent=m[0];sp.title='Ouvrir dans la Bible';frag.appendChild(sp);de=m.index+m[0].length;
+        sp.setAttribute('data-ref',m[0]);sp.textContent=v.slice(a,z);sp.title='Ouvrir dans la Bible';frag.appendChild(sp);de=z;
+        /* la suite du même livre après un point-virgule (« Romains 1:5 ; 16:26 ») */
+        var n,SUITE=/^([\s\u00a0\u202f]*;[\s\u00a0\u202f]*)(\d{1,3}:\d{1,3}(?:[\-\u2010-\u2013]\d{1,3})?(?:,[\s\u00a0]?\d{1,3})*)(?![\d\p{L}:])/u;
+        while(!PAR[z-1]&&(n=SUITE.exec(v.slice(de)))){var c2=+n[2].split(':')[0];if(!c2||c2>(nch[livre]||0))break;
+          frag.appendChild(D.createTextNode(n[1]));var s2=D.createElement('span');s2.className='lv-ref';s2.setAttribute('role','link');s2.tabIndex=0;s2.title='Ouvrir dans la Bible';
+          s2.setAttribute('data-ref',livre+' '+n[2]);z=de+n[0].length;if(PAR[z])z++;s2.textContent=v.slice(de+n[1].length,z);frag.appendChild(s2);de=z;}
+        re.lastIndex=de;
       }
       if(!frag)return;frag.appendChild(D.createTextNode(v.slice(de)));t.parentNode.replaceChild(frag,t);
     }
@@ -409,7 +422,7 @@
     function ouvre(e){var r=e.target.closest&&e.target.closest('.lv-ref');if(!r)return;
       if(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' ')return;
       e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
-      try{parent.postMessage({lvRef:r.textContent.replace(/[\u00a0\u202f]/g,' ')},'*');}catch(_){}}
+      try{parent.postMessage({lvRef:(r.getAttribute('data-ref')||r.textContent).replace(/[\u00a0\u202f]/g,' ')},'*');}catch(_){}}
     window.addEventListener('click',ouvre,true);window.addEventListener('keydown',ouvre,true);
   }
   /* les noms des livres, lus une fois dans l'index de la Bible */
