@@ -19,6 +19,8 @@ def essai(p,nom):
     pg=c.new_page(); pg.add_init_script(FORCE)
     pg.route('**/api/**',lambda r:r.fulfill(status=404))
     pg.on('pageerror',lambda e: dit('ERREUR PAGE',str(e)[:300]))
+    pg.add_init_script("window.addEventListener('error',function(e){try{var q=function(x){return !!document.querySelector(x)};console.log('ERR@'+(q('header#barre')&&!q('#w')?'cadre-barre':q('#w')?'cadre-cours':q('.sec')?'cadre-diagramme':(window.top===window?'page':'cadre-autre'))+' '+e.message+' '+(e.filename||'').slice(-40)+':'+e.lineno);}catch(_){}});")
+    pg.on('console',lambda m: dit('CONSOLE',m.text[:300]) if m.text.startswith('ERR@') else None)
     pg.goto('http://localhost:8784/etude.html'); pg.wait_for_timeout(6000)
     dit('ua',pg.evaluate('navigator.userAgent'))
     dit('parcours',etat(pg)); dit('cadres',[f.url[:60] for f in pg.frames])
@@ -78,6 +80,7 @@ def essai(p,nom):
         pg.screenshot(path='barre-rangee-'+nom+'.png',clip={'x':0,'y':0,'width':390,'height':160})
         pg.touchscreen.tap(195,12); pg.wait_for_timeout(1500); dit('BARRE ressortie',eb(),pg.evaluate('Math.round(scrollY)'))
     except Exception as e: dit('BARRE échec',traceback.format_exc()[-700:])
+    dit('--- avant le retour')
     pg.go_back(); pg.wait_for_timeout(3000); dit('retour',etat(pg))
     pg.goto('http://localhost:8784/etude.html#d/01-la-revelation.html'); pg.wait_for_timeout(8000); dit('diagramme',etat(pg))
     fr=pg.frames[-1]
