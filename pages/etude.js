@@ -102,8 +102,7 @@
      cours (lvBarreSom), sous lequel la barre s'efface. Le petit cadre a
      la hauteur de sa barre, qu'il dit à chaque pas du mouvement
      (lvBarreH) : rangée, elle ne couvre pas le texte d'une bande qui ne
-     se toucherait pas, et le flou de son fond ne dépasse pas d'elle.
-     Pour ressortir, il prend d'abord toute sa hauteur, que la barre
+     se toucherait pas. Pour ressortir, il prend d'abord toute sa hauteur, que la barre
      vient remplir. */
   const BARRE_DEHORS='<style id="lv-bd">#barre{position:relative!important;visibility:hidden!important}html[data-lv-rangee] #barre .bh{height:52px!important}</style>'
     +'<scr'+'ipt>(function(){var D=document,prevu=0;'
@@ -139,7 +138,7 @@
     b.setAttribute('title','Barre du cours');
     b.srcdoc='<!doctype html><html lang="fr"'+(BARRE_RANGEE()?' data-lv-rangee=""':'')+'><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
       +styles+'<style>html,body{margin:0!important;padding:0!important;background:transparent!important;overflow:hidden!important;height:auto!important;min-height:0!important}'
-      +'#barre{position:static!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}</style></head><body>'
+      +'#barre{position:static!important}</style></head><body>'
       +'<header id="barre"><div class="bh"><span class="bh-cours"></span><span class="bh-page"></span><button type="button" class="bh-som" aria-label="Ouvrir le sommaire">Sommaire<span class="pt"></span></button></div></header>'
       +BARRE_COURS.slice(BARRE_COURS.indexOf('<scr'))+BARRE_DEHORS_JS+'</body></html>';
     b._de=f; f._barre=b;
@@ -473,8 +472,11 @@
      et les objectifs suivent à la distance ordinaire. Le texte suivi
      d'une leçon s'étend sur toute la largeur de la leçon, jusqu'au bord
      droit des encadrés : il ne laisse plus de marge à droite, et la page
-     paraît centrée (Emmanuel : « texte à la largeur des encadrés ») */
-  const RETOUCHES_COURS='<style>.col{max-width:none!important}.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
+     paraît centrée (Emmanuel : « texte à la largeur des encadrés »). La
+     barre du haut a un fond plein, de la couleur de la page : le texte ne
+     se devine pas dessous (Emmanuel : « la barre ne doit pas être
+     transparente, ni floue ou quoi que ce soit ») */
+  const RETOUCHES_COURS='<style>.col{max-width:none!important}#barre{background:#0a0a0a!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
   /* ── LA BARRE DU HAUT D'UN COURS SE RANGE ──
      Comme la barre du site, la barre du haut d'un cours porte, juste après
      le nom du cours, un chevron qui la range en un mince bandeau, le
@@ -884,7 +886,8 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      parties, une leçon dépliée montre aussi ses blocs de clôture
      (L'essentiel, Mots clés, Exercices, Autoévaluation), qui mènent chacun
      à son bloc, comme le bilan et les fiches en bas du sommaire
-     (Emmanuel : « les autres choses qu'elle contient »). Sans chiffre
+     (Emmanuel : « les autres choses qu'elle contient »), les quatre pour
+     chaque leçon, y compris celles où l'on n'est pas encore entré. Sans chiffre
      romain, ils s'alignent à gauche sur le numéro des leçons (Emmanuel :
      « ça doit commencer à s'écrire à partir du numéro ») : leur retrait
      (16 px) est celui de la leçon (10 px) plus la marge intérieure de son
@@ -941,13 +944,17 @@ p._an=an;an.onfinish=function(){if(p._an!==an)return;p._an=null;p.style.overflow
 function majBouton(sl){var b=sl&&sl.querySelector('.lv-tb');if(!b)return;var L=lecons(sl);
 var tout=!!(L.length&&L.every(ouverte)),t=tout?'Tout replier':'Tout déplier';b.classList.toggle('up',tout);if(b.firstChild.textContent!==t){b.firstChild.textContent=t;b.setAttribute('aria-label',tout?'Replier toutes les leçons':'Déplier toutes les leçons');}}
 var CLOTURE={'l’essentiel':'essentiel','mots clés':'mots','exercices':'exercices','autoévaluation':'autoevaluation'};
+/* une leçon dont le cadre n'a que le squelette (LA LEÇON D'ARRIVÉE D'ABORD : ni « L'essentiel » ni « Exercices ») annonce quand même ses quatre blocs, que toute leçon porte dans cet ordre, sous les noms et les ancres qu'ils ont dans le cours entier */
+var QUATRE=[['essentiel','L’essentiel'],['mots','Mots clés'],['exercices','Exercices'],['autoevaluation','Autoévaluation']];
 function clotures(sl){if(sl._lvCl)return;sl._lvCl=true;
 [].slice.call(sl.children).forEach(function(e){if(!e.classList||!e.classList.contains('se')||e.classList.contains('sp')||e.classList.contains('sx')||!e.querySelector('.tag'))return;
 var id=decodeURIComponent((e.getAttribute('href')||'').slice(1)),pg=id&&document.getElementById(id);if(!pg)return;
 var der=e;while(der.nextElementSibling&&der.nextElementSibling.classList.contains('sp'))der=der.nextElementSibling;
-[].forEach.call(pg.querySelectorAll('.it'),function(it){var k=CLOTURE[(it.textContent||'').trim().toLowerCase().replace(/'/g,'’')];if(!k)return;
-if(!it.id)it.id=id+'-'+k;var a=document.createElement('a');a.className='se sp lv-cl';a.href='#'+it.id;
-a.innerHTML='<span class="rn"></span><span class="se-t"></span>';a.lastChild.textContent=it.textContent.trim();
+var vus={},liste=[];[].forEach.call(pg.querySelectorAll('.it'),function(it){var k=CLOTURE[(it.textContent||'').trim().toLowerCase().replace(/'/g,'’')];if(!k||vus[k])return;
+if(!it.id)it.id=id+'-'+k;vus[k]=[it.id,it.textContent.trim()];liste.push(vus[k]);});
+if(!vus.essentiel)liste=QUATRE.map(function(q){return vus[q[0]]||[id+'-'+q[0],q[1]];});
+liste.forEach(function(c){var a=document.createElement('a');a.className='se sp lv-cl';a.href='#'+c[0];
+a.innerHTML='<span class="rn"></span><span class="se-t"></span>';a.lastChild.textContent=c[1];
 if(der!==e&&der.getAttribute('style'))a.setAttribute('style',der.getAttribute('style'));else if(e.getAttribute('style'))a.setAttribute('style',e.getAttribute('style'));
 der.parentNode.insertBefore(a,der.nextSibling);der=a;});});}
 function prepare(){SO=document.querySelector('#som');if(!SO)return false;var sls=SO.querySelectorAll('.sl');if(!sls.length)return false;
@@ -1120,8 +1127,11 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
      n'est pas une leçon (ouverture, bilan, fiches) ouvre le morceau
      entier. Le script qui suit vit dans le cadre allégé : ce qui mène à
      une autre page du même cours demande à la page le morceau entier
-     (message lvComplet) au lieu d'afficher le squelette ; les autres
-     cours du thème restent l'affaire du script du morceau. */
+     (message lvComplet) au lieu d'afficher le squelette, y compris un
+     lien vers un bloc que le squelette n'a pas (« L'essentiel » ou les
+     exercices d'une autre leçon, depuis le sommaire), reconnu à sa
+     leçon ; les autres cours du thème restent l'affaire du script du
+     morceau. */
   const leconDe=a=>{const m=/^([a-z]+\d+)(?:-|$)/.exec(String(a||''));return m?m[1]:'';};
   const LEGER=(l,cible)=>'<scr'+'ipt>'+String.raw`(function(){
 var ICI=${JSON.stringify(l)},CIBLE=${JSON.stringify(cible)},PARTI=false;
@@ -1131,7 +1141,8 @@ function ailleurs(p){return !!(p&&p.getAttribute('data-cours')===ICI&&p.id!==CIB
 document.addEventListener('click',function(ev){var t=ev.target;if(!t||!t.closest)return;
 var a=t.closest('a[href^="#"]');if(!a||ev.button||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
 var id;try{id=decodeURIComponent(a.getAttribute('href').slice(1));}catch(_){return;}
-if(!ailleurs(pg(document.getElementById(id))))return;
+var el=document.getElementById(id),m;if(!el&&(m=/^([a-z]+\d+)-/.exec(id)))el=document.getElementById(m[1]);
+if(!ailleurs(pg(el)))return;
 ev.preventDefault();ev.stopImmediatePropagation();part(id);},true);
 document.addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'))return;
 var S=document.querySelector('#som'),t=e.target;if((S&&S.classList.contains('on'))||(t&&/^(input|textarea|select)$/i.test(t.tagName||'')))return;
