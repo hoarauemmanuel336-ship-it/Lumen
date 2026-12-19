@@ -21,10 +21,12 @@ def essai(p,nom):
     pg.on('pageerror',lambda e: dit('ERREUR PAGE',str(e)[:300]))
     pg.goto('http://localhost:8784/etude.html'); pg.wait_for_timeout(6000)
     dit('ua',pg.evaluate('navigator.userAgent'))
-    dit('parcours',etat(pg))
+    dit('parcours',etat(pg)); dit('cadres',[f.url[:60] for f in pg.frames])
     fr=pg.frames[-1]
     dit('proprietes', fr.evaluate("['innerHeight','pageYOffset','scrollY'].map(k=>{var d=Object.getOwnPropertyDescriptor(window,k);return k+':'+(d?(d.get?'get':'val')+(d.configurable?'/conf':'/fige'):'absent')}).join(' ')"), fr.evaluate("!!window.__lvVV"))
-    pg.mouse.move(200,500); pg.mouse.wheel(0,500); pg.wait_for_timeout(1200); dit('molette sur le cadre',etat(pg))
+    try:
+        pg.mouse.move(200,500); pg.mouse.wheel(0,500); pg.wait_for_timeout(1200); dit('molette sur le cadre',etat(pg))
+    except Exception as e: dit('molette impossible ici')
     pg.evaluate("window.scrollTo(0,300)"); pg.wait_for_timeout(800); dit('page à 300',etat(pg))
     pg.evaluate("location.hash='#c/01-la-revelation.html'"); pg.wait_for_timeout(9000); dit('cours',etat(pg))
     fr=pg.frames[-1]
@@ -32,7 +34,10 @@ def essai(p,nom):
     dit('rect', fr.evaluate("()=>{const e=document.querySelector('#w')||document.body;const r=e.getBoundingClientRect();return [Math.round(r.top),Math.round(r.height)]}"), 'point', fr.evaluate("()=>{const e=document.elementFromPoint(195,300);return e&&e.tagName}"))
     fr.evaluate("()=>document.querySelector('#barre .bh-som').click()"); pg.wait_for_timeout(900)
     dit('sommaire', fr.evaluate("()=>{const s=document.querySelector('#som'),r=s.getBoundingClientRect();return [s.classList.contains('on'),Math.round(r.top),Math.round(r.height),innerHeight]}"), pg.evaluate("document.documentElement.className"))
-    pg.mouse.move(350,500); pg.mouse.wheel(0,300); pg.wait_for_timeout(700); dit('page figée (doit rester 2500)',pg.evaluate('Math.round(scrollY)'))
+    try:
+        pg.mouse.move(350,500); pg.mouse.wheel(0,300); pg.wait_for_timeout(700)
+    except Exception as e: pass
+    dit('page figée (doit rester 2500)',pg.evaluate('Math.round(scrollY)'),pg.evaluate("getComputedStyle(document.documentElement).overflowY"))
     fr.evaluate("()=>{const a=[...document.querySelectorAll('#som .sl:not([hidden]) > .se.lv-l')][3];a.click();}"); pg.wait_for_timeout(2500)
     dit('leçon 4',etat(pg),'barre',barre(fr),fr.evaluate("document.querySelector('.bh-page').textContent"))
     pg.evaluate("window.scrollTo(0,3000)"); pg.wait_for_timeout(2500); dit('leçon 4 à 3000',etat(pg),'barre',barre(fr))
