@@ -367,7 +367,9 @@ const BARRE_JS = `(function(){
       try{calme=calme||matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
       if(calme){bascule(rangee);return;}
       enCours=true;
-      var E='cubic-bezier(.2,.8,.2,1)',D=420;
+      /* comme partout, la barre ressort en se posant doucement et se range
+         plus vite, en accélérant, pour rendre aussitôt la page */
+      var E=rangee?'cubic-bezier(.4,0,1,1)':'cubic-bezier(.2,.7,.3,1)',D=rangee?240:380;
       var autres=Array.prototype.filter.call(b.children,function(e){return e!==pg;});
       var nbVu=!!(nb&&getComputedStyle(nb).display!=='none');
       /* les hauteurs se lisent dans le style calculé : il suit la façon dont
@@ -388,8 +390,8 @@ const BARRE_JS = `(function(){
         a.finished.then(function(){enCours=false;},function(){enCours=false;});
       };
       if(!rangee){glisse();return;}
-      var f=autres.map(function(e){return e.animate([{opacity:1},{opacity:0}],{duration:160,easing:'ease',fill:'forwards'});});
-      if(nbVu)f.push(nb.animate([{transform:'none'},{transform:'translateY(100%)'}],{duration:240,easing:'cubic-bezier(.4,0,1,1)',fill:'forwards'}));
+      var f=autres.map(function(e){return e.animate([{opacity:1},{opacity:0}],{duration:90,easing:'ease',fill:'forwards'});});
+      if(nbVu)f.push(nb.animate([{transform:'none'},{transform:'translateY(100%)'}],{duration:200,easing:'cubic-bezier(.4,0,1,1)',fill:'forwards'}));
       Promise.all(f.map(function(a){return a.finished;})).then(function(){
         glisse(); f.forEach(function(a){a.cancel();});
       },function(){bascule(rangee);enCours=false;});
