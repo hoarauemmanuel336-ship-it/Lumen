@@ -333,11 +333,92 @@
     +'function pose(){var b=D.querySelector("#barre .bh");if(!b)return false;if(b.querySelector(".lv-pg"))return true;var p=D.createElement("button");p.type="button";p.className="lv-pg";'
     +'p.innerHTML=\'<svg viewBox="0 0 30 9" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 6.2 15 2.4l8 3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>\';'
     +'var c=b.querySelector(".bh-cours");if(c)c.insertAdjacentElement("afterend",p);else b.insertBefore(p,b.firstChild);'
-    +'p.addEventListener("click",function(e){e.stopPropagation();var r=!H.hasAttribute("data-lv-rangee");regle(r);try{parent.postMessage({lvBarreCours:r?1:0},"*");}catch(e2){}});dit();return true;}'
+    +'p.addEventListener("click",function(e){e.stopPropagation();var r=!H.hasAttribute("data-lv-rangee");anime(b,p,r);try{parent.postMessage({lvBarreCours:r?1:0},"*");}catch(e2){}});dit();return true;}'
+    /* le geste est animé comme celui de la barre du site : en se rangeant, le
+       contenu s'efface, puis la barre glisse jusqu'au mince bandeau et le
+       chevron glisse au centre en se retournant ; en ressortant, le mouvement
+       inverse et le contenu revient en fondu. Aucun mouvement si l'appareil
+       demande d'en réduire. Un changement venu d'un autre cadre se pose sans
+       mouvement : ce cadre-là n'est pas à l'écran. */
+    +'var enc=false;function anime(b,p,r){if(enc)return;var calme=!b.animate;try{calme=calme||matchMedia("(prefers-reduced-motion:reduce)").matches;}catch(e){}if(calme){regle(r);return;}enc=true;'
+    +'var E="cubic-bezier(.2,.8,.2,1)",T=420,au=Array.prototype.filter.call(b.children,function(e){return e!==p;});'
+    +'function gl(){var h0=b.getBoundingClientRect().height,r0=p.getBoundingClientRect();regle(r);var h1=b.getBoundingClientRect().height,r1=p.getBoundingClientRect();'
+    +'b.animate([{height:h0+"px",overflow:"hidden",boxSizing:"border-box"},{height:h1+"px",overflow:"hidden",boxSizing:"border-box"}],{duration:T,easing:E});'
+    +'var dx=(r0.left+r0.width/2)-(r1.left+r1.width/2),dy=(r0.top+r0.height/2)-(r1.top+r1.height/2);var a=p.animate([{transform:"translate("+dx+"px,"+dy+"px)"},{transform:"none"}],{duration:T,easing:E});'
+    +'if(!r)au.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:320,delay:160,easing:"ease",fill:"backwards"});});a.finished.then(function(){enc=false;},function(){enc=false;});}'
+    +'if(!r){gl();return;}var f=au.map(function(e){return e.animate([{opacity:1},{opacity:0}],{duration:160,easing:"ease",fill:"forwards"});});'
+    +'Promise.all(f.map(function(a){return a.finished;})).then(function(){gl();f.forEach(function(a){a.cancel();});},function(){regle(r);enc=false;});}'
     +'window.addEventListener("message",function(e){if(e.source===parent&&e.data&&"lvBarre" in e.data)regle(!!e.data.lvBarre);});'
     +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(H,{childList:true,subtree:true});}'
     +'})();</scr'+'ipt>';
   const BARRE_RANGEE=()=>{try{return localStorage.getItem('lv_barre_cours')==='1';}catch(_){return false;}};
+  /* ── LES RÉFÉRENCES SEULES SE TOUCHENT ──
+     Dans un cours ou un diagramme, une référence biblique écrite seule
+     (« Romains 1:5 », « Genèse 15:5-6 », « Jean 3:16, 18 », « le Psaume 8 »)
+     ouvre le passage dans le tiroir de la Bible, sans le copier pour le
+     chercher (Emmanuel). Le verset cité en entier, texte entre guillemets
+     puis référence en gras, n'en a pas besoin : sa référence reste telle
+     quelle. Comme ailleurs sur le site, ce qui se touche ne se souligne
+     pas : la référence prend la crème. Le cadre, sans accès à la Bible,
+     reçoit les noms des livres (et leur nombre de chapitres, pour qu'un
+     « Jean 23 » ne passe pas pour une référence) et demande l'ouverture à
+     la page par un message ; il ne parcourt que ce qui s'ajoute à la page,
+     une fois (les leçons se construisent au fil de la lecture). Le
+     sommaire et la barre du haut ne sont pas touchés : on y choisit une
+     leçon. Le geste passe avant le moteur du contenu (une carte de
+     diagramme ne se déplie pas pour autant). */
+  function refsCliquables(livres){
+    var D=document,BL='[\\s\\u00a0\\u202f]+',noms=livres.map(function(l){return l[0];}).sort(function(a,b){return b.length-a.length;});
+    var motif=noms.map(function(n){return n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/ /g,BL);}).join('|');
+    var re=new RegExp('(?<![\\p{L}\\d])('+motif+')'+BL+'(\\d{1,3})(?:[:.](\\d{1,3})(?:[\\-\\u2010-\\u2013]\\d{1,3})?((?:,[\\s\\u00a0]?\\d{1,3}(?:[\\-\\u2010-\\u2013]\\d{1,3})?(?![\\s\\u00a0]+(?:'+motif+')))*))?(?![\\d\\p{L}]|[:.]\\d)','gu');
+    var nch={};livres.forEach(function(l){nch[l[0].replace(/\s+/g,' ')]=l[1];});
+    var st=D.createElement('style');
+    st.textContent='.lv-ref{color:#d3ae6a;cursor:pointer;text-decoration:none;transition:color .25s;-webkit-tap-highlight-color:transparent}.lv-ref:hover,.lv-ref:focus-visible{color:#efe6cf;outline:none}';
+    D.head.appendChild(st);
+    var EXCLU='script,style,textarea,input,select,button,a,svg,code,#som,#barre,.lv-ref';
+    function citation(t){var b=t.parentElement&&t.parentElement.closest('b,strong');if(!b)return false;
+      var p=b.previousSibling;while(p&&p.nodeType===3&&!/\S/.test(p.nodeValue))p=p.previousSibling;
+      return !!(p&&(/»\s*$/.test(p.textContent)||(p.nodeType===1&&/^(I|EM)$/.test(p.tagName))));}
+    function traite(t){
+      var v=t.nodeValue;if(!v||!/\d/.test(v))return;
+      var e=t.parentElement;if(!e||e.closest(EXCLU)||citation(t))return;
+      re.lastIndex=0;var m,de=0,frag=null;
+      while((m=re.exec(v))){
+        var livre=m[1].replace(/[\s\u00a0\u202f]+/g,' '),ch=+m[2];
+        if(!ch||ch>(nch[livre]||0))continue;
+        frag=frag||D.createDocumentFragment();
+        frag.appendChild(D.createTextNode(v.slice(de,m.index)));
+        var sp=D.createElement('span');sp.className='lv-ref';sp.setAttribute('role','link');sp.tabIndex=0;
+        sp.textContent=m[0];sp.title='Ouvrir dans la Bible';frag.appendChild(sp);de=m.index+m[0].length;
+      }
+      if(!frag)return;frag.appendChild(D.createTextNode(v.slice(de)));t.parentNode.replaceChild(frag,t);
+    }
+    function parcourt(n){
+      if(n.nodeType===3){traite(n);return;}
+      if(n.nodeType!==1||n.closest(EXCLU))return;
+      var w=D.createTreeWalker(n,NodeFilter.SHOW_TEXT),l=[],x;while((x=w.nextNode()))if(/\d/.test(x.nodeValue))l.push(x);
+      l.forEach(traite);
+    }
+    var file=[],prevu=false;
+    function vide(){prevu=false;var l=file;file=[];l.forEach(function(n){if(n.isConnected)parcourt(n);});}
+    new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1&&n.classList&&n.classList.contains('lv-ref'))return;file.push(n);});});
+      if(file.length&&!prevu){prevu=true;requestAnimationFrame(vide);}}).observe(D.documentElement,{childList:true,subtree:true});
+    function pret(){if(D.body)parcourt(D.body);}
+    if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',pret);else pret();
+    function ouvre(e){var r=e.target.closest&&e.target.closest('.lv-ref');if(!r)return;
+      if(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' ')return;
+      e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+      try{parent.postMessage({lvRef:r.textContent.replace(/[\u00a0\u202f]/g,' ')},'*');}catch(_){}}
+    window.addEventListener('click',ouvre,true);window.addEventListener('keydown',ouvre,true);
+  }
+  /* les noms des livres, lus une fois dans l'index de la Bible */
+  let LIVRES_P=null;
+  const livresBible=()=>LIVRES_P||(LIVRES_P=fetch('/bible-data/index.json').then(r=>r.ok?r.json():null).then(i=>{
+    const l=((i&&i.livres)||[]).map(x=>[x.nom,x.nch||1]);
+    const ps=l.find(x=>x[0]==='Psaumes');if(ps)l.push(['Psaume',ps[1]]);
+    return l;
+  }).catch(()=>[]));
+  const REFS=async()=>{const l=await livresBible();return l.length?'<scr'+'ipt>('+refsCliquables.toString()+')('+JSON.stringify(l)+')</scr'+'ipt>':'';};
   const CREME_COURS='<style>*,*::before,*::after{--a:#d3ae6a!important;--r:211 174 106!important;--c:#d3ae6a!important;--arc:linear-gradient(90deg,#d3ae6a,#d3ae6a)!important;--arcx:linear-gradient(90deg,transparent,#d3ae6a,transparent)!important}.ph-t,.terme{color:#d3ae6a!important}.cmc{box-shadow:none!important;background:rgba(255,255,255,.045)!important;padding:24px 26px 22px!important}.cmc .cmc-q{font-family:var(--fc)!important;font-weight:600!important;font-size:calc(26px * var(--z,1.25))!important;margin:10px 0 14px!important}@media (max-width:640px){.cmc{padding:20px 18px 18px!important}.cmc .cmc-q{font-size:calc(22px * var(--z,1.25))!important}}.cmc .lab{color:#d3ae6a!important;box-shadow:inset 0 0 0 1px #d3ae6a!important}</style>';
   /* ── LES BLOCS DU PARCOURS SE REPLIENT ──
      Le parcours s'ouvre blocs repliés : on voit d'un coup d'œil les dix-huit
@@ -1392,6 +1473,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_TAILLE_DIAGRAMME:doc.slice(0,k)+SANS_TAILLE_DIAGRAMME+doc.slice(k);
     }
+    if(o.genre==='cours'||o.genre==='diagramme'){
+      const r=await REFS();
+      if(r){const k=doc.lastIndexOf('</body>');doc=k<0?doc+r:doc.slice(0,k)+r+doc.slice(k);}
+    }
     doc=await policesDedans(doc);
     f.srcdoc=doc;
     f.style.visibility='hidden';
@@ -1511,6 +1596,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       if(!cadres.some(c=>c.contentWindow===ev.source))return;
       try{localStorage.setItem('lv_barre_cours',d.lvBarreCours?'1':'0');}catch(_){}
       cadres.forEach(c=>{ if(c.contentWindow!==ev.source){try{c.contentWindow.postMessage({lvBarre:d.lvBarreCours?1:0},'*');}catch(_){}} });
+      return;
+    }
+    /* une référence touchée dans un cours ou un diagramme : le passage
+       s'ouvre dans le tiroir de la Bible (voir refsCliquables) */
+    if(typeof d.lvRef==='string'){
+      if(![...document.querySelectorAll('iframe')].some(c=>c.contentWindow===ev.source))return;
+      if(window.LVBible&&typeof window.LVBible.ouvre==='function')window.LVBible.ouvre(d.lvRef.slice(0,80));
       return;
     }
     /* un cours entier se construit derrière la leçon d'arrivée : la leçon

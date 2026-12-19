@@ -330,13 +330,51 @@ const BARRE_JS = `(function(){
       pg.setAttribute('aria-label',mot); pg.title=mot;
     };
     dit();
-    pg.addEventListener('click',function(){
-      var rangee=document.documentElement.classList.toggle('barre-rangee');
+    var bascule=function(rangee){
+      document.documentElement.classList.toggle('barre-rangee',rangee);
       try{localStorage.setItem('lv_barre',rangee?'1':'0');}catch(e){}
       dit();
       /* la barre change de hauteur : les pages qui calent quelque chose
          dessous (titres de catégories, barre d'outils, cadres) remesurent */
       try{window.dispatchEvent(new Event('resize'));}catch(e){}
+    };
+    /* Le geste est animé : en se rangeant, ce que porte la barre s'efface,
+       puis la barre glisse jusqu'au mince bandeau pendant que le chevron
+       glisse de sa place au centre en se retournant ; en ressortant, le
+       mouvement inverse, et le contenu revient en fondu. Sur téléphone, la
+       barre d'onglets du bas descend et remonte avec elle. Aucun mouvement
+       si l'appareil demande d'en réduire. */
+    var enCours=false;
+    pg.addEventListener('click',function(){
+      if(enCours)return;
+      var rangee=!document.documentElement.classList.contains('barre-rangee');
+      var b=tete.querySelector('.barre')||tete,nb=document.querySelector('.nav-bas');
+      var calme=!b.animate;
+      try{calme=calme||matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
+      if(calme){bascule(rangee);return;}
+      enCours=true;
+      var E='cubic-bezier(.2,.8,.2,1)',D=420;
+      var autres=Array.prototype.filter.call(b.children,function(e){return e!==pg;});
+      var nbVu=!!(nb&&getComputedStyle(nb).display!=='none');
+      var glisse=function(){
+        var h0=b.getBoundingClientRect().height,r0=pg.getBoundingClientRect();
+        bascule(rangee);
+        var h1=b.getBoundingClientRect().height,r1=pg.getBoundingClientRect();
+        b.animate([{height:h0+'px',overflow:'hidden',boxSizing:'border-box'},{height:h1+'px',overflow:'hidden',boxSizing:'border-box'}],{duration:D,easing:E});
+        var dx=(r0.left+r0.width/2)-(r1.left+r1.width/2),dy=(r0.top+r0.height/2)-(r1.top+r1.height/2);
+        var a=pg.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'none'}],{duration:D,easing:E});
+        if(!rangee){
+          autres.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:320,delay:160,easing:'ease',fill:'backwards'});});
+          if(nb&&getComputedStyle(nb).display!=='none')nb.animate([{transform:'translateY(100%)'},{transform:'none'}],{duration:380,easing:E});
+        }
+        a.finished.then(function(){enCours=false;},function(){enCours=false;});
+      };
+      if(!rangee){glisse();return;}
+      var f=autres.map(function(e){return e.animate([{opacity:1},{opacity:0}],{duration:160,easing:'ease',fill:'forwards'});});
+      if(nbVu)f.push(nb.animate([{transform:'none'},{transform:'translateY(100%)'}],{duration:240,easing:'cubic-bezier(.4,0,1,1)',fill:'forwards'}));
+      Promise.all(f.map(function(a){return a.finished;})).then(function(){
+        glisse(); f.forEach(function(a){a.cancel();});
+      },function(){bascule(rangee);enCours=false;});
     });
   }
   var p=location.pathname.replace(/index\\.html$/,'')||'/';
@@ -1388,6 +1426,8 @@ if (fs.existsSync(PAGES + 'bible.html')) {
     bh = injecteAvant(bh, '</body>', '<script>' + BARRE_JS + '</scr' + 'ipt>');
     console.log('Bible : barre et pied canoniques injectés');
   }
+  /* l'onglet Bible au bord gauche, sur la page Bible aussi (Emmanuel) */
+  bh = injecteAvant(bh, '</body>', '<script src="/bible-panneau.js?v=' + PAN_V + '" defer><' + '/script>');
   bh = polices(injecteAvant(bh, '</head>', habillage('bible')), 'bible');
   fs.writeFileSync(`${OUT}/bible.html`, bh);
   console.log('Copié : bible.html');

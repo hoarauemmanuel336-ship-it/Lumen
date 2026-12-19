@@ -1278,6 +1278,15 @@ html body .nd-texte em{font-style:italic}
    règle ne vaut que pour une page assez large et un pointeur précis, comme le
    réglage de la taille du texte. */
 @media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.33}}
+/* L'onglet Bible et son tiroir gardent sur cette page la taille qu'ils ont
+   sur l'accueil (110 %) : sous le zoom de la page, l'onglet se réduit
+   d'autant et le tiroir reprend la largeur qu'il a à l'écran là-bas
+   (640 px à 110 %). La Bible du tiroir, elle, règle son zoom d'après celui
+   de la page (pages/bible.html). */
+@media(min-width:721px) and (not (pointer:coarse)){
+  html body #bp-tab{zoom:.827}
+  html body #bp-pan{width:min(529px,100vw)}
+}
 
 /* ── LA FEUILLE DES ⋯, COMME LES MÉDITATIONS PRÉCÉDENTES ──
    La feuille des ⋯ (notes et catégories de « Mes notes ») prend l'allure de la

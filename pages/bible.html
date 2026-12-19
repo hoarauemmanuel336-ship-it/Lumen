@@ -3591,8 +3591,10 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
          parenthèses quand il diffère (ch.grec, posé dans les données), plus petit,
          d'un seul tenant. */
       var nomCh = ps ? 'Psaume\u00a0' + n + (ch.grec ? '<span class="ps-grec">(' + esc(ch.grec).replace('-', '\u2011') + ')</span>' : '') : esc(inf.nom) + (inf.nch > 1 ? '\u00a0' + n : '');
-      /* le dernier chapitre ouvert, pour « Reprendre » en tête de la liste */
-      try { localStorage.setItem('lv_bible_lu', JSON.stringify({ s: slug, n: n, t: ps ? 'Psaume ' + n : inf.nom + (inf.nch > 1 ? ' ' + n : '') })); } catch(e){}
+      /* le dernier chapitre ouvert, pour « Reprendre » en tête de la liste.
+         Seule la page l'écrit : ce qu'on lit dans le tiroir ne déplace pas
+         l'endroit où l'on reprend (Emmanuel : « la priorité est à la page ») */
+      if (!document.documentElement.classList.contains('panneau')) try { localStorage.setItem('lv_bible_lu', JSON.stringify({ s: slug, n: n, t: ps ? 'Psaume ' + n : inf.nom + (inf.nch > 1 ? ' ' + n : '') })); } catch(e){}
       document.title = nomCh.replace(/<[^>]+>/g, function(t){ return t.charAt(1) === '/' ? '' : ' '; }) + ' · La Sainte Bible · Lumen Veritatis';
       var h = '<div class="lecture-col">' +
               '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">' + nomCh + '</h2>' + icTrad() + '</span>' +

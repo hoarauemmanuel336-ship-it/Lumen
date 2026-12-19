@@ -17,10 +17,109 @@
    BP_DATA, lui, reste sur la Chérubin : il ne sert pas à lire, il sert à
    window.LVBible, c'est-à-dire aux sélecteurs de verset des autres pages et
    au signe d'écart de « Mémoriser », qui se comparent à la Bible du site. */
+/* ── LES RÉFÉRENCES SEULES SE TOUCHENT, PARTOUT SUR LE SITE ──
+   Une référence biblique écrite seule dans un texte de lecture (« Romains
+   1:5 », « Genèse 15:5-6 », « Jean 3:16, 18 », « le Psaume 8 ») ouvre le
+   passage dans le tiroir de la Bible (Emmanuel : « partout où il faut sur le
+   site »). Le verset cité en entier, texte entre guillemets puis référence en
+   gras, garde sa référence telle quelle. Rien n'est souligné : la référence
+   prend la crème. Les textes concernés : les notes de la Bible, les
+   introductions et présentations, les notes « Pourquoi l'apprendre » de
+   Mémoriser, la notice du saint du jour et les réponses de l'IA. La
+   méditation du jour n'y est pas : son texte suit la voix mot à mot. Les cours
+   et les diagrammes d'Étude ont la même règle, posée dans leur cadre
+   (pages/etude.js, refsCliquables). Dans la Bible ouverte dans le tiroir,
+   la référence touchée ouvre son passage dans ce même tiroir. Un nombre qui
+   dépasse les chapitres du livre (« Jean 23 ») n'est pas une référence.
+   Seul ce qui s'ajoute à la page est parcouru, une fois. */
+(function(){
+  'use strict';
+  if (window.__lvRefs) return; window.__lvRefs = true;
+  var ZONES = '#nd-texte,.intro-texte,.vnote-pq,#q-pq,.saint-t,.qa-r';
+  var EXCLU = 'script,style,textarea,input,select,button,a,svg,code,.lv-ref';
+  var D = document, RE = null, NCH = {};
+  function ouvre(ref){
+    try {
+      if (typeof window.LVOuvreRef === 'function') return window.LVOuvreRef(ref);
+      if (window.parent !== window && typeof window.parent.LVOuvreRef === 'function') return window.parent.LVOuvreRef(ref);
+    } catch(e){}
+  }
+  function prepare(idx){
+    var BL = '[\\s\\u00a0\\u202f]+', noms = [];
+    (idx.livres || []).forEach(function(l){ noms.push(l.nom); NCH[l.nom] = l.nch || 1; if (l.slug === 'psaumes') { noms.push('Psaume'); NCH.Psaume = l.nch || 150; } });
+    noms.sort(function(a, b){ return b.length - a.length; });
+    var motif = noms.map(function(n){ return n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, BL); }).join('|');
+    RE = new RegExp('(?<![\\p{L}\\d])(' + motif + ')' + BL + '(\\d{1,3})(?:[:.](\\d{1,3})(?:[\\-\\u2010-\\u2013]\\d{1,3})?((?:,[\\s\\u00a0]?\\d{1,3}(?:[\\-\\u2010-\\u2013]\\d{1,3})?(?![\\s\\u00a0]+(?:' + motif + ')))*))?(?![\\d\\p{L}]|[:.]\\d)', 'gu');
+  }
+  function citation(t){
+    var b = t.parentElement && t.parentElement.closest('b,strong'); if (!b) return false;
+    var p = b.previousSibling; while (p && p.nodeType === 3 && !/\S/.test(p.nodeValue)) p = p.previousSibling;
+    return !!(p && (/»\s*$/.test(p.textContent) || (p.nodeType === 1 && /^(I|EM)$/.test(p.tagName))));
+  }
+  function traite(t){
+    var v = t.nodeValue; if (!v || !/\d/.test(v)) return;
+    var e = t.parentElement; if (!e || !e.closest(ZONES) || e.closest(EXCLU) || citation(t)) return;
+    RE.lastIndex = 0; var m, de = 0, frag = null;
+    while ((m = RE.exec(v))) {
+      var livre = m[1].replace(/[\s\u00a0\u202f]+/g, ' ');
+      if (!+m[2] || +m[2] > (NCH[livre] || 0)) continue;
+      frag = frag || D.createDocumentFragment();
+      frag.appendChild(D.createTextNode(v.slice(de, m.index)));
+      var sp = D.createElement('span'); sp.className = 'lv-ref'; sp.setAttribute('role', 'link'); sp.tabIndex = 0;
+      sp.title = 'Ouvrir dans la Bible'; sp.textContent = m[0]; frag.appendChild(sp); de = m.index + m[0].length;
+    }
+    if (!frag) return; frag.appendChild(D.createTextNode(v.slice(de))); t.parentNode.replaceChild(frag, t);
+  }
+  function parcourt(n){
+    if (n.nodeType === 3) { traite(n); return; }
+    if (n.nodeType !== 1) return;
+    var zs = n.matches(ZONES) || n.closest(ZONES) ? [n] : n.querySelectorAll(ZONES);
+    Array.prototype.forEach.call(zs, function(z){
+      var w = D.createTreeWalker(z, NodeFilter.SHOW_TEXT), l = [], x;
+      while ((x = w.nextNode())) if (/\d/.test(x.nodeValue)) l.push(x);
+      l.forEach(traite);
+    });
+  }
+  var file = [], prevu = false;
+  function vide(){ prevu = false; var l = file; file = []; l.forEach(function(n){ if (n.isConnected) parcourt(n); }); }
+  function demarre(){
+    var st = D.createElement('style');
+    st.textContent = '.lv-ref{color:var(--or,#e6d0a0);cursor:pointer;text-decoration:none;transition:color .25s;-webkit-tap-highlight-color:transparent}.lv-ref:hover,.lv-ref:focus-visible{color:#efe6cf;outline:none}';
+    D.head.appendChild(st);
+    new MutationObserver(function(ms){
+      ms.forEach(function(m){
+        if (m.type === 'characterData') { file.push(m.target); return; }
+        m.addedNodes.forEach(function(n){ if (!(n.nodeType === 1 && n.classList.contains('lv-ref'))) file.push(n); });
+      });
+      if (file.length && !prevu) { prevu = true; requestAnimationFrame(vide); }
+    }).observe(D.body, { childList: true, subtree: true, characterData: true });
+    parcourt(D.body);
+  }
+  /* l'index de la Bible, redemandé deux fois s'il ne vient pas */
+  (function lit(n){
+    fetch('/bible-data/index.json').then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(idx){
+      prepare(idx);
+      if (D.body) demarre(); else D.addEventListener('DOMContentLoaded', demarre);
+    }).catch(function(){ if (n > 0) setTimeout(function(){ lit(n - 1); }, 1200); });
+  })(2);
+  function geste(e){
+    var r = e.target.closest ? e.target.closest('.lv-ref') : null; if (!r) return;
+    if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+    e.preventDefault(); e.stopPropagation();
+    ouvre(r.textContent.replace(/[\u00a0\u202f]/g, ' '));
+  }
+  D.addEventListener('click', geste, true);
+  D.addEventListener('keydown', geste, true);
+})();
+
 (function(){
   'use strict';
   if (document.getElementById('bp-tab')) return;
-  if (location.pathname === '/bible.html') return;
+  /* La page Bible a l'onglet elle aussi, pour garder un passage à côté de
+     celui qu'on lit ; seule la Bible ouverte dans le tiroir (mode panneau)
+     n'en porte pas, sans quoi le tiroir s'ouvrirait dans le tiroir. */
+  var SUR_BIBLE = /^\/bible(\.html)?$/.test(location.pathname);
+  if (SUR_BIBLE && (/[?&]p=1(&|$)/.test(location.search) || document.documentElement.classList.contains('panneau') || window.self !== window.top)) return;
   var BP_DATA = '/bible-data/';
   var BP_PAGE = '/bible.html';
   var BP_T = {
@@ -37,8 +136,10 @@
   + 'padding:16px 7px;cursor:pointer;user-select:none;transition:color .3s,border-color .35s,box-shadow .4s}'
   + '#bp-tab:hover{color:var(--or-pale,#f8f3e6);border-color:var(--or,#e6d0a0)}'
   + '#bp-tab.bp-tab-masque{display:none!important}'
-  + '#bp-voile{position:fixed;inset:0;z-index:108;background:rgba(0,0,0,.55);display:none}'
-  + '#bp-voile.on{display:block}'
+  /* le voile paraît et s'efface en fondu, au rythme du tiroir qui glisse ;
+     effacé, il reste en place mais invisible et ne retient aucun geste */
+  + '#bp-voile{position:fixed;inset:0;z-index:108;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,visibility 0s linear .35s}'
+  + '#bp-voile.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .35s ease,visibility 0s}'
   /* Le tiroir est large : il porte la vraie page, avec sa barre de sélection
      et ses menus, qui ont besoin de place pour respirer. */
   + '#bp-pan{position:fixed;left:0;top:0;bottom:0;width:min(640px,100vw);z-index:110;background:#000;'
@@ -569,7 +670,12 @@
      Les sélecteurs de verset des autres pages ont besoin de lire les livres
      et d'analyser une référence : le panneau expose ce qu'il sait déjà
      faire, plutôt qu'une copie de parseRef et des alias. */
-  window.LVBible = {
+  /* une référence touchée n'importe où sur la page, ou dans la Bible du
+     tiroir, ouvre son passage ici (voir plus haut) */
+  window.LVOuvreRef = ouvreSurRef;
+  /* la page Bible a ses propres outils de référence : la porte ne sert
+     qu'aux autres pages */
+  if (!SUR_BIBLE) window.LVBible = {
     pret: assureIdx,
     index: function(){ return IDX; },
     livre: livreData,
