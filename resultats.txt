@@ -1,39 +1,25 @@
-===== webkit
-ua Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15
-parcours ([0, 1701, 760, 'lv-dp'], [[0, 0, 1, 0], [0, 0, 760, 0]])
-cadres ['http://localhost:8784/etude.html', 'https://lumen-veritatis.firebaseapp.com/__/auth/iframe?apiKe', 'about:srcdoc']
-proprietes innerHeight:get/conf pageYOffset:get/conf scrollY:get/conf True
-molette impossible ici
-page à 300 ([300, 1701, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300]])
-cours ([0, 6440, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [0, 0, 760, 0]])
-cours à 2500 ([2500, 6440, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [2500, 2500, 760, 2500]]) barre [0, '1']
-rect [-2448, 6387] point A
-sommaire [True, 0, 760, 760] lv-dp lv-dp-fige
-page figée (doit rester 2500) 2500 hidden
-leçon 4 ([0, 14016, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [0, 0, 760, 0]]) barre [0, '1'] Leçon 04 · Comme à des amis
-leçon 4 à 3000 ([3000, 14016, 760, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [3000, 3000, 760, 3000]]) barre [0, '1']
-fenêtre 830 ([3000, 14016, 830, 'lv-dp'], [[0, 0, 1, 0], [300, 300, 760, 300], [3000, 3000, 830, 3000]]) barre [0, '1']
-rechargé (place gardée ?) ([3000, 14016, 830, 'lv-dp'], [[0, 0, 1, 0], [3000, 3000, 830, 3000]])
-retour ([0, 830, 830, 'lv-dp'], [[0, 0, 1, 0], [0, 0, 830, 0]])
-diagramme ([0, 830, 830, 'lv-dp'], [[0, 0, 1, 0], [0, 0, 830, 0], [0, 0, 830, 0]])
-sections ouvertes ([0, 1954, 830, 'lv-dp'], [[0, 0, 1, 0], [0, 0, 830, 0], [0, 0, 830, 0]])
-titres collants [[-458, '1'], [0, '1'], [146, '1']]
 ===== chromium
-ua Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+ua Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.107 Safari/537.36
 parcours ([0, 1701, 760, 'lv-dp'], [[0, 0, 760, 0]])
 cadres ['http://localhost:8784/etude.html', 'about:srcdoc']
 proprietes innerHeight:get/conf pageYOffset:get/conf scrollY:get/conf True
 molette sur le cadre ([500, 1701, 760, 'lv-dp'], [[500, 500, 760, 500]])
 page à 300 ([300, 1701, 760, 'lv-dp'], [[300, 300, 760, 300]])
-cours ([0, 6354, 760, 'lv-dp'], [[300, 300, 760, 300], [0, 0, 760, 0]])
-cours à 2500 ([2500, 6354, 760, 'lv-dp'], [[300, 300, 760, 300], [2500, 2500, 760, 2500]]) barre [0, '1']
-rect [-2448, 6301] point A
+cours ([0, 6347, 760, 'lv-dp'], [[300, 300, 760, 300], [0, 0, 760, 0], [0, 0, 52, 0]])
+cours à 2500 ([2500, 6347, 760, 'lv-dp'], [[300, 300, 760, 300], [2500, 2500, 760, 2500], [0, 0, 52, 0]]) barre [-2500, '1']
+rect [-2448, 6295] point A
 sommaire [True, 0, 760, 760] lv-dp lv-dp-fige
 page figée (doit rester 2500) 2500 hidden
-leçon 4 ([0, 13930, 760, 'lv-dp'], [[300, 300, 760, 300], [0, 0, 760, 0]]) barre [0, '1'] Leçon 04 · Comme à des amis
-leçon 4 à 3000 ([3000, 13930, 760, 'lv-dp'], [[300, 300, 760, 300], [3000, 3000, 760, 3000]]) barre [0, '1']
-fenêtre 830 ([3000, 13930, 830, 'lv-dp'], [[300, 300, 760, 300], [3000, 3000, 830, 3000]]) barre [0, '1']
-rechargé (place gardée ?) ([3000, 13930, 830, 'lv-dp'], [[3000, 3000, 830, 3000]])
+leçon 4 ([0, 13801, 760, 'lv-dp'], [[300, 300, 760, 300], [0, 0, 760, 0], [0, 0, 52, 0]]) barre [0, '1'] Leçon 04 · Comme à des amis
+leçon 4 à 3000 ([3000, 13801, 760, 'lv-dp'], [[300, 300, 760, 300], [3000, 3000, 760, 3000], [0, 0, 52, 0]]) barre [-3000, '1']
+fenêtre 830 ([3000, 13801, 830, 'lv-dp'], [[300, 300, 760, 300], [3000, 3000, 830, 3000], [0, 0, 52, 0]]) barre [-3000, '1']
+rechargé (place gardée ?) ([3000, 13801, 830, 'lv-dp'], [[3000, 3000, 830, 3000], [0, 0, 52, 0]])
+BARRE au repos [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', False, True, 285], ['hidden', 'relative', 52]]
+BARRE après défilement [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 04 · Comme à des amis', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', False, True, 285], ['hidden', 'relative', 52]] 1800
+BARRE sommaire ouvert par la barre True ['lv-barre-f on sous', 0, 52, 'visible', '0', 'fixed'] lv-dp lv-dp-fige
+BARRE leçon 2 [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', False, True, 285], ['hidden', 'relative', 52]]
+BARRE rangée [['lv-barre-f on', 0, 24, 'visible', '1', 'fixed'], [24, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', True, True, 0], ['hidden', 'relative', 52]] 1500 1
+BARRE ressortie [['lv-barre-f on', 0, 52, 'visible', '1', 'fixed'], [52, 'Leçon 02 · Un don que Dieu fait librement', 'rgb(211, 174, 106)', '"EB Garamond",', True, True, 'rgba(0, 0, 0, 0)', False, True, 285], ['hidden', 'relative', 52]] 1500
 retour ([0, 1773, 830, 'lv-dp'], [[0, 0, 830, 0]])
 diagramme ([0, 830, 830, 'lv-dp'], [[0, 0, 830, 0], [0, 0, 830, 0]])
 sections ouvertes ([0, 1954, 830, 'lv-dp'], [[0, 0, 830, 0], [0, 0, 830, 0]])

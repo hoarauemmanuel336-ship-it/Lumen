@@ -30,6 +30,10 @@ def essai(p,nom):
     pg.evaluate("window.scrollTo(0,300)"); pg.wait_for_timeout(800); dit('page à 300',etat(pg))
     pg.evaluate("location.hash='#c/01-la-revelation.html'"); pg.wait_for_timeout(9000); dit('cours',etat(pg))
     fr=pg.frames[-1]
+    for f in pg.frames[1:]:
+        try:
+            if f.evaluate("!!document.querySelector('#w')&&!!document.querySelector('#som')"): fr=f
+        except Exception: pass
     pg.evaluate("window.scrollTo(0,2500)"); pg.wait_for_timeout(1500); dit('cours à 2500',etat(pg),'barre',barre(fr))
     dit('rect', fr.evaluate("()=>{const e=document.querySelector('#w')||document.body;const r=e.getBoundingClientRect();return [Math.round(r.top),Math.round(r.height)]}"), 'point', fr.evaluate("()=>{const e=document.elementFromPoint(195,300);return e&&e.tagName}"))
     fr.evaluate("()=>document.querySelector('#barre .bh-som').click()"); pg.wait_for_timeout(900)
@@ -43,6 +47,37 @@ def essai(p,nom):
     pg.evaluate("window.scrollTo(0,3000)"); pg.wait_for_timeout(2500); dit('leçon 4 à 3000',etat(pg),'barre',barre(fr))
     pg.set_viewport_size({'width':390,'height':830}); pg.wait_for_timeout(1500); dit('fenêtre 830',etat(pg),'barre',barre(fr))
     pg.reload(); pg.wait_for_timeout(10000); dit('rechargé (place gardée ?)',etat(pg))
+    # la barre du haut dessinée hors du cours
+    try:
+        def fb():
+            for f in pg.frames[1:]:
+                try:
+                    if f.evaluate("!!document.querySelector('header#barre')&&!document.querySelector('#w')"): return f
+                except Exception: pass
+        def fcours():
+            r=None
+            for f in pg.frames[1:]:
+                try:
+                    if f.evaluate("!!document.querySelector('#w')&&!!document.querySelector('#som')"): r=f
+                except Exception: pass
+            return r
+        def eb():
+            B=fb(); C=fcours()
+            return [pg.evaluate("(()=>{const b=document.querySelector('.lv-barre-f');if(!b)return null;const r=b.getBoundingClientRect(),s=getComputedStyle(b);return [b.className,Math.round(r.top),Math.round(r.height),s.visibility,s.opacity,s.position]})()"),
+                    B and B.evaluate("(()=>{const b=document.querySelector('header#barre'),p=b.querySelector('.bh-page'),s=b.querySelector('.bh-som');return [Math.round(b.getBoundingClientRect().height),p.textContent,getComputedStyle(p).color,getComputedStyle(p).fontFamily.slice(0,14),document.fonts.check('500 12px \"EB Garamond\"'),document.fonts.check('700 11px \"JetBrains Mono\"'),getComputedStyle(document.body).backgroundColor,document.documentElement.hasAttribute('data-lv-rangee'),!!b.querySelector('.lv-pg'),Math.round(s.getBoundingClientRect().left)]})()"),
+                    C and C.evaluate("(()=>{const b=document.querySelector('#barre');return [getComputedStyle(b).visibility,getComputedStyle(b).position,b.offsetHeight]})()")]
+        dit('BARRE au repos',eb())
+        pg.evaluate("window.scrollTo(0,1800)"); pg.wait_for_timeout(1200); dit('BARRE après défilement',eb(),pg.evaluate('Math.round(scrollY)'))
+        pg.screenshot(path='barre-'+nom+'.png',clip={'x':0,'y':0,'width':390,'height':160})
+        pg.touchscreen.tap(330,26); pg.wait_for_timeout(1200)
+        C=fcours(); dit('BARRE sommaire ouvert par la barre', C.evaluate("document.querySelector('#som').classList.contains('on')"), eb()[0], pg.evaluate("document.documentElement.className"))
+        C.evaluate("()=>{const a=[...document.querySelectorAll('#som .sl:not([hidden]) > .se.lv-l')][1];a.click();}"); pg.wait_for_timeout(2500)
+        dit('BARRE leçon 2',eb())
+        pg.evaluate("window.scrollTo(0,1500)"); pg.wait_for_timeout(1000)
+        pg.touchscreen.tap(26,26); pg.wait_for_timeout(1500); dit('BARRE rangée',eb(),pg.evaluate('Math.round(scrollY)'),pg.evaluate("localStorage.getItem('lv_barre_cours')"))
+        pg.screenshot(path='barre-rangee-'+nom+'.png',clip={'x':0,'y':0,'width':390,'height':160})
+        pg.touchscreen.tap(195,12); pg.wait_for_timeout(1500); dit('BARRE ressortie',eb(),pg.evaluate('Math.round(scrollY)'))
+    except Exception as e: dit('BARRE échec',traceback.format_exc()[-700:])
     pg.go_back(); pg.wait_for_timeout(3000); dit('retour',etat(pg))
     pg.goto('http://localhost:8784/etude.html#d/01-la-revelation.html'); pg.wait_for_timeout(8000); dit('diagramme',etat(pg))
     fr=pg.frames[-1]
