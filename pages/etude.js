@@ -507,7 +507,15 @@
     +'var E=r?"cubic-bezier(.4,0,1,1)":"cubic-bezier(.2,.7,.3,1)",T=r?240:380,H=document.documentElement,sv=p.querySelector("svg"),au=Array.prototype.filter.call(b.children,function(e){return e!==p;});'
     +'function ht(){return parseFloat(getComputedStyle(b).height)||0;}function fin(){enc=false;}'
     +'var h0=ht(),r0=p.getBoundingClientRect();if(r)H.setAttribute("data-lv-rangee","");else H.removeAttribute("data-lv-rangee");'
-    +'var h1=ht(),r1=p.getBoundingClientRect(),k=(p.offsetWidth&&r1.width/p.offsetWidth)||1,dx=((r1.left+r1.width/2)-(r0.left+r0.width/2))/k,dy=((r1.top+r1.height/2)-(r0.top+r0.height/2))/k;'
+    +'var h1=ht(),r1=p.getBoundingClientRect(),k=(p.offsetWidth&&r1.width/p.offsetWidth)||1;'
+    /* le chemin du chevron : de sa place dans la barre ouverte à sa place
+       dans la barre rangée. La barre qui se resserre le remonte déjà (il
+       reste à mi-hauteur) : le glissement ne compte donc que ce qui manque,
+       mesuré dans la barre ouverte tenue à la hauteur de la barre rangée.
+       Compté depuis la barre à pleine hauteur, il s'ajouterait à cette
+       montée et le chevron dépasserait le haut avant de revenir. */
+    +'var rr=r?r1:r0;H.removeAttribute("data-lv-rangee");b.style.height=(r?h1:h0)+"px";var rm=p.getBoundingClientRect();b.style.height="";'
+    +'var dx=((rr.left+rr.width/2)-(rm.left+rm.width/2))/k,dy=((rr.top+rr.height/2)-(rm.top+rm.height/2))/k;'
     /* se ranger : la barre garde son contenu pendant qu'elle se resserre, et
        ne prend sa forme rangée qu'à la fin ; ressortir : la barre ouverte se
        pose et s'agrandit, son contenu revient en fondu */
@@ -517,7 +525,7 @@
     +'au.forEach(function(e){an.push(e.animate([{opacity:1},{opacity:0}],{duration:Math.round(T*.6),easing:"ease-out",fill:"forwards"}));});'
     +'an[0].finished.then(function(){regle(true);an.forEach(function(x){x.cancel();});if(sv)requestAnimationFrame(function(){sv.style.transition="";});fin();},function(){regle(true);if(sv)sv.style.transition="";fin();});return;}'
     +'regle(false);b.animate([{height:h0+"px",overflow:"hidden"},{height:h1+"px",overflow:"hidden"}],{duration:T,easing:E});'
-    +'var a=p.animate([{transform:"translate("+(-dx)+"px,"+(-dy)+"px)"},{transform:"none"}],{duration:T,easing:E});'
+    +'var a=p.animate([{transform:"translate("+dx+"px,"+dy+"px)"},{transform:"none"}],{duration:T,easing:E});'
     +'au.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:T,delay:60,easing:"ease-out",fill:"backwards"});});a.finished.then(fin,fin);}'
     +'window.addEventListener("message",function(e){if(e.source===parent&&e.data&&"lvBarre" in e.data)regle(!!e.data.lvBarre);});'
     +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(H,{childList:true,subtree:true});}'

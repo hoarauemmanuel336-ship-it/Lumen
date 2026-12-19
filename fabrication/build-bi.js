@@ -381,7 +381,17 @@ const BARRE_JS = `(function(){
       var h0=haut(),r0=pg.getBoundingClientRect();
       H.classList.toggle('barre-rangee',rangee);
       var h1=haut(),r1=pg.getBoundingClientRect(),k=(pg.offsetWidth&&r1.width/pg.offsetWidth)||1;
-      var dx=((r1.left+r1.width/2)-(r0.left+r0.width/2))/k,dy=((r1.top+r1.height/2)-(r0.top+r0.height/2))/k;
+      /* le chemin du chevron : de sa place dans la barre ouverte à sa place
+         dans la barre rangée. La barre qui se resserre le remonte déjà (il
+         reste à mi-hauteur) : le glissement ne compte donc que ce qui
+         manque, mesuré dans la barre ouverte tenue à la hauteur de la barre
+         rangée. Compté depuis la barre à pleine hauteur, il s'ajouterait à
+         cette montée et le chevron dépasserait le haut avant de revenir. */
+      var rr=rangee?r1:r0;
+      H.classList.remove('barre-rangee'); b.style.height=(rangee?h1:h0)+'px';
+      var rm=pg.getBoundingClientRect(); b.style.height='';
+      H.classList.toggle('barre-rangee',rangee);
+      var dx=((rr.left+rr.width/2)-(rm.left+rm.width/2))/k,dy=((rr.top+rr.height/2)-(rm.top+rm.height/2))/k;
       var fin=function(){enCours=false;};
       if(rangee){
         /* la barre reste ouverte pendant qu'elle se resserre : le contenu
@@ -405,7 +415,7 @@ const BARRE_JS = `(function(){
          le mince bandeau pendant que son contenu revient en fondu */
       bascule(false);
       b.animate([{height:h0+'px',overflow:'hidden'},{height:h1+'px',overflow:'hidden'}],{duration:D,easing:E});
-      var a=pg.animate([{transform:'translate('+(-dx)+'px,'+(-dy)+'px)'},{transform:'none'}],{duration:D,easing:E});
+      var a=pg.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'none'}],{duration:D,easing:E});
       autres.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:D,delay:60,easing:'ease-out',fill:'backwards'});});
       if(nb&&getComputedStyle(nb).display!=='none')nb.animate([{transform:'translateY(100%)'},{transform:'none'}],{duration:D,easing:E});
       a.finished.then(fin,fin);
