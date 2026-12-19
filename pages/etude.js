@@ -2097,7 +2097,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      « que ça soit constant avec l'accueil du parcours ») : elle pointe vers
      le bas, ouvre toutes les sections, et pointe vers le haut dès qu'une
      section est ouverte, pour toutes les replier. Les cours gardent leur numéro dans le thème. Un thème sans
-     section garde sa simple liste de cartes. Sous le titre, la bannière
+     section garde sa simple liste de cartes ; dans un thème rangé en
+     sections, un cours sans section reste une carte toujours visible (voir
+     corpsChoix). Sous le titre, la bannière
      porte la description du thème (parcours/themes-descriptions.json) :
      Emmanuel voulait savoir ce qu'est « la rédemption » et la page ne le
      disait pas. */
@@ -2112,8 +2114,16 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   function corpsChoix(t){
     const G=sectionsDe(t);
     if(!G.some(g=>g.nom))return '<ol class="et-choix-l">'+t.c.map((c,i)=>carteChoix(t,c,i)).join('')+'</ol>';
-    return G.map((g,k)=>'<section class="et-sec"><button type="button" class="et-sec-h" aria-expanded="false"><span class="et-sec-n">'+(k<9?'0':'')+(k+1)+'</span><span class="et-sec-t">'+esc(g.nom||t.t)+'</span><span class="et-sec-c">'+g.c.length+(g.c.length>1?' cours':' cours')+'</span><span class="et-sec-v">›</span></button>'
-        +'<div class="et-sec-b"><div class="et-sec-bi"><ol class="et-choix-l">'+g.c.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol></div></div></section>').join('');
+    /* un cours sans section (le cours qui présente le thème, en tête, ou sa
+       synthèse, à la fin) reste une simple carte, toujours visible, entre
+       les sections ; seules les sections sont numérotées */
+    let k=0;
+    return G.map(g=>{
+      if(!g.nom)return '<ol class="et-choix-l">'+g.c.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol>';
+      k++;
+      return '<section class="et-sec"><button type="button" class="et-sec-h" aria-expanded="false"><span class="et-sec-n">'+(k<10?'0':'')+k+'</span><span class="et-sec-t">'+esc(g.nom)+'</span><span class="et-sec-c">'+g.c.length+' cours</span><span class="et-sec-v">›</span></button>'
+        +'<div class="et-sec-b"><div class="et-sec-bi"><ol class="et-choix-l">'+g.c.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol></div></div></section>';
+    }).join('');
   }
   function poseSection(x,on){
     x.classList.toggle('on',on);
@@ -2368,6 +2378,26 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     a.addEventListener('ended',()=>{try{a.currentTime=0;}catch(_){} barre.value=0; remplit(0); try{localStorage.removeItem(CLE);}catch(_){}});
     barre.addEventListener('input',()=>{glisse=true;remplit(+barre.value);});
     barre.addEventListener('change',()=>{glisse=false;va(+barre.value);});
+    /* le point de la piste se saisit et se glisse, à la souris comme au doigt
+       (Emmanuel : « saisir le point et le faire glisser, que ce soit sur pc
+       ou téléphone ») ; toucher la piste ailleurs y mène aussi. Le geste est
+       suivi ici plutôt que par la piste du navigateur : sur téléphone, la
+       page qui défile le prenait pour elle, et le point était trop petit pour
+       le doigt. La voix ne saute qu'au lâcher ; le clavier garde la piste
+       du navigateur. Les mesures lues sont en pixels d'écran, si bien que
+       le zoom de la page ne fausse rien. */
+    const bw=d.querySelector('.et-au-bw');
+    let tient=null;
+    const valeurA=x=>{const r=barre.getBoundingClientRect(),demi=(parseFloat(getComputedStyle(barre).getPropertyValue('--au-pouce'))||13)/2*(r.width/(barre.offsetWidth||r.width));
+      const q=Math.min(1,Math.max(0,(x-r.left-demi)/Math.max(1,r.width-2*demi)));return q*fin();};
+    bw.addEventListener('pointerdown',e=>{
+      if(e.button>0)return; e.preventDefault(); tient=e.pointerId; glisse=true;
+      try{bw.setPointerCapture(e.pointerId);}catch(_){}
+      bw.classList.add('tient'); const s=valeurA(e.clientX); barre.value=Math.round(s); remplit(s);
+    });
+    bw.addEventListener('pointermove',e=>{if(tient!==e.pointerId)return;const s=valeurA(e.clientX);barre.value=Math.round(s);remplit(s);});
+    bw.addEventListener('pointerup',e=>{if(tient!==e.pointerId)return;tient=null;bw.classList.remove('tient');glisse=false;va(valeurA(e.clientX));});
+    bw.addEventListener('pointercancel',e=>{if(tient!==e.pointerId)return;tient=null;bw.classList.remove('tient');glisse=false;});
     /* l'écran verrouillé et les écouteurs commandent aussi la voix */
     if('mediaSession' in navigator){
       const ms=navigator.mediaSession,ac=(n,fn)=>{try{ms.setActionHandler(n,fn);}catch(_){}};

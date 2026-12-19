@@ -132,6 +132,8 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-glb.up{transform:rotate(-90deg)}
 .et-glb~.et-choix-t{padding:0 48px}
 .et-ban+.et-sec{margin-top:28px}
+.et-choix-l+.et-sec{margin-top:20px}
+.et-sec+.et-choix-l{margin-top:20px}
 .et-sec{margin:12px 0 0}
 .et-sec-h{display:flex;align-items:center;gap:16px;width:100%;padding:20px 18px 20px 20px;background:#000;border:0;color:#fff;text-align:left;cursor:pointer;
   box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04);transition:box-shadow .25s,background .25s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -207,15 +209,18 @@ a.et-vp-b:focus-visible{outline:1px solid #fff;outline-offset:2px}
 @media (hover:hover) and (pointer:fine){.et-au-ic:hover{color:var(--a)}.et-au-tele:hover{border-color:var(--a)}}
 .et-au-ic:focus-visible{outline:1px solid var(--a);outline-offset:2px}
 .et-au-piste{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;margin-left:6px}
-.et-au-bw{position:relative}
-.et-au-mq{position:absolute;left:6px;right:6px;top:50%;height:9px;margin-top:-4.5px;pointer-events:none}
+.et-au-bw{position:relative;padding:8px 0;margin:-8px 0;touch-action:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.et-au-mq{position:absolute;left:calc(var(--au-pouce,13px)/2);right:calc(var(--au-pouce,13px)/2);top:50%;height:9px;margin-top:-4.5px;pointer-events:none}
 .et-au-mq i{position:absolute;top:0;width:1px;height:9px;background:rgba(255,255,255,.4)}
-.et-au-barre{position:relative;display:block;width:100%;min-width:0;height:24px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;--au-p:0%}
+.et-au-barre{position:relative;display:block;width:100%;min-width:0;height:24px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;pointer-events:none;--au-p:0%;--au-pouce:13px}
 .et-au-barre::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,var(--h-or-plein,#efe6cf) var(--au-p),rgba(255,255,255,.18) var(--au-p))}
 .et-au-barre::-moz-range-track{height:3px;background:rgba(255,255,255,.18)}
 .et-au-barre::-moz-range-progress{height:3px;background:var(--h-or-plein,#efe6cf)}
-.et-au-barre::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:-5px;border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf)}
-.et-au-barre::-moz-range-thumb{width:13px;height:13px;border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf)}
+.et-au-barre::-webkit-slider-thumb{-webkit-appearance:none;width:var(--au-pouce);height:var(--au-pouce);margin-top:calc((3px - var(--au-pouce))/2);border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf);transition:transform .15s}
+.et-au-barre::-moz-range-thumb{width:var(--au-pouce);height:var(--au-pouce);border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf);transition:transform .15s}
+.et-au-bw.tient .et-au-barre::-webkit-slider-thumb{transform:scale(1.25)}
+.et-au-bw.tient .et-au-barre::-moz-range-thumb{transform:scale(1.25)}
+@media (pointer:coarse){.et-au-barre{--au-pouce:18px}.et-au-bw{padding:12px 0;margin:-12px 0}}
 .et-au-barre:focus-visible{outline:none}
 .et-au-barre:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(255,255,255,.18)}
 .et-au-temps{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
@@ -260,6 +265,8 @@ a.et-vp-b:focus-visible{outline:1px solid #fff;outline-offset:2px}
 .et-aup.plein .et-au-phrase .ref{font-weight:700}
 .et-aup.plein .et-au-lect{width:min(100%,900px);margin:0 auto;zoom:1}
 @media (max-width:640px){.et-aup.plein .et-au-phrase{top:42%;width:calc(100vw - 40px);font-size:clamp(21px,6vw,29px)}}
+/* un téléphone tenu à l'horizontale : peu de hauteur, la phrase se fait un peu plus petite et monte, pour ne jamais toucher le lecteur */
+@media (orientation:landscape) and (max-height:500px){.et-aup.plein .et-au-phrase{top:40%;width:min(82vw,26em);font-size:clamp(20px,3.3vw,28px)}}
 /* le bouton du téléchargement : une coche crème quand l'audio est gardé sur
    l'appareil, un anneau qui se remplit pendant qu'il se met de côté ; la
    feuille des deux choix est celle du site (habillage/commun.css), posée ici

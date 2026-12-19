@@ -7,7 +7,7 @@ Pour reprendre un cours déjà écrit (relecture d'un thème, ou accord après u
 ## La commande
 
 - Le parcours compte dix-huit blocs, cent six thèmes et neuf cent cinquante-deux sujets. **Un fichier de cours par thème**, qui réunit **un cours par sujet**, dans l'ordre du parcours.
-- Un thème aux cours nombreux peut les ranger en sections : chaque sujet porte alors, dans le parcours, `section="…"`, et la page du choix des cours montre ces sections repliées, chacune avec son nom et le nombre de ses cours (c'est le cas de « La controverse », rangée par interlocuteur).
+- Un thème aux cours nombreux peut les ranger en sections : chaque sujet porte alors, dans le parcours, `section="…"`, et la page du choix des cours montre ces sections repliées, chacune avec son nom et le nombre de ses cours (c'est le cas de « La controverse », rangée par interlocuteur, et des thèmes les plus longs : les prophètes, les livres historiques, le ministère public, les Actes et saint Paul, les premiers témoins, les philosophes, les maîtres spirituels, les vertus). Un cours qui présente tout le thème, en tête, ou qui en fait la synthèse, à la fin, reste sans section : il s'affiche comme une simple carte, toujours visible, entre les sections. Les sections ne changent ni l'ordre ni le numéro des cours, et une section ne réunit que des cours qui se suivent.
 - C'est Emmanuel qui choisit le bloc suivant ; les blocs s'écrivent donc dans le désordre.
 - Pour chaque sujet, la liste « ce que tu y apprends » du parcours est la commande : elle est définitive et complète, et le cours la traite tout entière.
 - Les cours vouvoient le lecteur, du début à la fin (consignes, exercices, autoévaluation, bilan compris). Les versets cités gardent le texte de la Bible tel qu'il est.
