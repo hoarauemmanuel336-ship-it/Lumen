@@ -990,7 +990,49 @@
        "titre": "La Passion",
        "diagramme": "48-la-passion.html",
        "video": null,
-       "desc": "Du dernier repas à la croix."
+       "desc": "Du dernier repas à la croix.",
+       "audio": {
+        "fichier": "48-la-passion.mp3",
+        "duree": 2381.84,
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          130.77,
+          "Le complot"
+         ],
+         [
+          429.51,
+          "La Cène"
+         ],
+         [
+          825.43,
+          "Gethsémani"
+         ],
+         [
+          1153.97,
+          "Le procès"
+         ],
+         [
+          1487.65,
+          "La croix"
+         ],
+         [
+          1838.47,
+          "Les sept paroles"
+         ],
+         [
+          2102.09,
+          "Qui l’a fait mourir ?"
+         ],
+         [
+          2290.95,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "La Passion est le cœur des Évangiles. La vue suit les derniers jours de Jésus, du dernier repas à la croix, et ce qu’ils signifient."
