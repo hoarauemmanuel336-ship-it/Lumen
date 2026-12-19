@@ -102,8 +102,9 @@ function communJS(page) {
   }).join('');
 }
 /* ── LE SAVOIR DE L'IA DU SITE ──
-   Les règles d'écriture du site (ia/instructions.md, les instructions
-   personnalisées d'Emmanuel, les mêmes que dans Claude) valent pour tous :
+   Les règles d'écriture du site (ia/instructions.md, la partie générale des
+   instructions personnalisées d'Emmanuel, sans ce qui ne vaut que pour son
+   IA : voir CLAUDE.md, « Les mêmes règles pour tous ») valent pour tous :
    la conversation avec l'IA les reçoit. La
    fabrication les écrit dans un module que lit le serveur de l'IA
    (netlify/edge-functions/ia.js) ; Netlify assemble ce serveur après la

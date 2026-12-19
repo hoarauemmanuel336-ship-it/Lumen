@@ -42,7 +42,7 @@ Dans Étude, la page tourne dans un cadre isolé : le cadre dit seulement ce qui
 
 ## Les règles d'écriture du site
 
-La conversation lit les règles d'écriture du site (`ia/instructions.md`, les instructions personnalisées d'Emmanuel, les mêmes que dans Claude). La fabrication les écrit dans `netlify/savoir/savoir.js`, que lit le serveur. Le site ne garde aucune skill : les pages se font dans Claude. Quand Emmanuel change ses instructions, la copie de `ia/` suit (voir CLAUDE.md) ; la mémoire de Claude n'en fait pas partie.
+La conversation lit les règles d'écriture du site (`ia/instructions.md`, la partie générale des instructions personnalisées d'Emmanuel, sans ce qui ne vaut que pour son IA). La fabrication les écrit dans `netlify/savoir/savoir.js`, que lit le serveur. Le site ne garde aucune skill : les pages se font dans Claude. Quand Emmanuel change ses instructions, la copie de `ia/` suit (voir CLAUDE.md) ; la mémoire de Claude n'en fait pas partie.
 
 ## Choisir le modèle
 
