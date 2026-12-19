@@ -2230,8 +2230,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     d.className='et-choix et-aup';
     const marques=duree?P.slice(1).map(x=>'<i style="left:'+(x[0]/duree*100).toFixed(3)+'%"></i>').join(''):'';
     d.innerHTML='<div class="et-choix-in"><div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
-      +'<p class="et-au-l">Audio'+(theme?' · thème '+esc(theme.n):'')+'</p>'
-      +'<h2 class="et-choix-t">'+esc(titre)+'</h2>'+(p&&p.desc?'<p class="et-ban-d">'+esc(p.desc)+'</p>':'')+'</div>'
+      +'<h2 class="et-choix-t">'+esc(titre)+'</h2>'+(theme&&theme.d?'<p class="et-ban-d">'+esc(theme.d)+'</p>':'')+'</div>'
       +'<div class="et-au-lect">'
       +'<button type="button" class="et-au-ic et-au-prec" aria-label="Partie précédente" title="Partie précédente">'+IC_AU_PREC+'</button>'
       +'<button type="button" class="et-au-jouer" aria-label="Écouter">'+IC_AU_JOUER+'</button>'
