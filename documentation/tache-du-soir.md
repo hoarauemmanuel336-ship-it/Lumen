@@ -32,7 +32,7 @@ Deux travaux, la méditation de demain puis la notice du saint ou de la fête de
    `{"entrees": [{"espece": "bilan", "jour": "AAAA-MM-JJ", "qui": "emmanuel", "meditation": "…", "saint": "…"}]}`
    « meditation » et « saint » disent chacun en une phrase ce qui s'est passé : envoyée ou remplacée avec son titre, notice envoyée avec son nom, ou la raison de l'arrêt. Le robot y joint l'heure et le range dans `meditations/bilans/AAAA-MM-JJ-qui.json`.
 
-6. **La fin.** La tâche termine par les deux mêmes phrases, en français.
+6. **La fin.** La tâche termine sa réponse par les deux phrases de son bilan, en français : celle de la méditation, puis celle du saint ou de la fête.
 
 ## Les bilans : qui a fait quoi, chaque soir
 
