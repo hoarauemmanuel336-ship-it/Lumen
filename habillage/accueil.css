@@ -62,13 +62,15 @@ html body .off-prier{display:flex;align-items:center;justify-content:center;min-
 html body .off-prier:is(:hover,:focus-visible){background:color-mix(in srgb,var(--h-or) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);outline:none}
 html body .off-tous{display:flex;align-items:center;justify-content:space-between;min-height:42px;padding-top:8px;border-top:1px solid var(--h-l1);font-size:15.5px;color:var(--h-t1);text-decoration:none}
 /* la frise de la journée : un trait, la part écoulée en crème, puis les
-   offices et les Angélus en colonnes ; ce qui est passé s'éteint, l'office
-   du moment est à l'accent */
+   lectures, le chapelet, les offices et les Angélus en colonnes, chacune
+   à la largeur de son texte (le point du trait se pose par le script,
+   placeTrait) ; ce qui est passé s'éteint, l'office du moment est à
+   l'accent */
 html body .lit-jour{margin:48px 0 0}
 html body .jr-trait{position:relative;height:2px;background:var(--h-l2)}
 html body .jr-fait{position:absolute;left:0;top:0;bottom:0;background:var(--h-or)}
 html body .jr-pt{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--h-or)}
-html body .jr-l{position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0 10px;margin:12px 0 0;padding:0;list-style:none}
+html body .jr-l{position:relative;display:grid;grid-template-columns:repeat(9,auto);gap:0 10px;margin:12px 0 0;padding:0;list-style:none}
 html body .jr-o{display:flex;flex-direction:column;gap:1px;width:100%;padding:4px 0;border:0;background:none;font-family:var(--h-ui);text-align:left;text-decoration:none;color:var(--h-t1);cursor:pointer;transition:color .25s}
 html body .jr-n{font-size:15px;line-height:1.25}
 html body .jr-q{font-size:13.5px;line-height:1.3;color:var(--h-t3)}
@@ -562,6 +564,119 @@ html body .pr-l{margin:0 0 6px;font-family:var(--h-texte);font-size:19px;line-he
 html body .pr-m{display:inline-block;width:1.6em;text-indent:0;color:var(--h-or)}
 html body .pr-ave{margin:14px 0 22px;font-family:var(--h-texte);font-style:italic;font-size:17px;line-height:1.6;color:var(--h-t2)}
 html body .pr-or{margin:22px 0 0;font-family:var(--h-texte);font-size:18px;line-height:1.6;color:var(--h-t1)}
+/* le chapelet en pleine page : le chapelet en grand, en blanc, au milieu
+   (Emmanuel : « le chapelet doit être en gros blanc », « des choses plus
+   subtiles »), les séries en quatre mots discrets au-dessus, et dessous,
+   entre ‹ et ›, où l'on est et la prière à dire ; toucher son nom en
+   montre le texte. L'explication (ouverte par le « i » du bloc de
+   l'accueil, classe « aide ») garde le titre de la fenêtre. Le titre de la fenêtre reste lu par les lecteurs d'écran, sans
+   paraître. « Comment prier le chapelet » ouvre, à la place, chaque
+   mystère de la série, son numéro dans la marge, son nom, son verset et
+   le passage à ouvrir dans l'onglet Bible, puis la façon de le dire et
+   les prières. */
+html body .lect-vue.chapelet:not(.aide) :is(.lect-sur,.lect-vv,.lect-sep){display:none}
+html body .lect-vue.chapelet .lect-col>.lect-source{display:none}
+html body .lect-vue.chapelet:not(.aide) .lect-titre{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html body .lect-vue.chapelet:not(.aide) .lect-col{padding-top:44px}
+html body .chv{text-align:center}
+html body .chv[hidden],html body .chv-aide-page[hidden]{display:none}
+html body .ch-ongs{display:flex;justify-content:center;gap:26px;margin:0 0 18px}
+html body .ch-ong{padding:6px 0;border:0;background:none;font-family:var(--h-ui);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--h-t3);cursor:pointer;transition:color .25s}
+html body .ch-ong:is(:hover,:focus-visible){color:var(--h-t1);outline:none}
+html body .ch-ong.on{color:#fff}
+html body .ch-dessin{display:block;width:100%;height:auto;overflow:visible}
+html body .ch-fil{fill:none;stroke:#9a8259;stroke-opacity:.75;stroke-width:.7}
+html body .ch-anneau{fill:none;stroke:#a88f62;stroke-opacity:.85;stroke-width:.75}
+html body .ch-anneau2{fill:none;stroke:#a88f62;stroke-width:1}
+html body :is(.ch-perle,.ch-lobe){stroke:#2a1606;stroke-opacity:.55;stroke-width:.5}
+html body .ch-bois{stroke:#24130a;stroke-opacity:.6;stroke-width:.5}
+html body .ch-veine{fill:none;stroke:#3a1d08;stroke-opacity:.32;stroke-width:.45;stroke-linecap:round}
+html body .ch-rebord{fill:none;stroke:#2e1a08;stroke-opacity:.55;stroke-width:.8}
+html body .ch-relief{fill:none;stroke:#2a1606;stroke-opacity:.8;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+html body .ch-ecriteau{fill:#c79a62;stroke:#3a210a;stroke-opacity:.6;stroke-width:.4}
+html body .ch-christ{stroke:#4a2d10;stroke-opacity:.6;stroke-width:.45;stroke-linejoin:round}
+/* les grains qui restent à prier sont dans la pénombre ; ceux qu'on a
+   priés retrouvent leur bois ; le grain où l'on prie a, en plus, la lueur
+   crème qui glisse le long du fil */
+html body .ch-g{opacity:.42;transition:opacity .5s ease}
+html body .ch-g:is(.vu,.ici){opacity:1}
+html body .ch-lum{fill:#e6c98f;opacity:.75}
+html body .ch-chap{display:block;width:min(370px,80vw);margin:0 auto;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+html body .ch-chap:focus-visible{outline:none}
+html body .chv-bas{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:start;gap:8px;margin:26px auto 0;max-width:560px}
+html body :is(.ch-prec,.ch-suiv){display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-top:8px;padding:0;border:0;background:none;color:var(--h-t3);cursor:pointer;transition:color .25s}
+html body :is(.ch-prec,.ch-suiv):is(:hover,:focus-visible){color:#fff;outline:none}
+html body .ch-sur{margin:0 0 6px;font-family:var(--h-ui);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--h-t3)}
+html body .ch-gt{margin:0;font-family:var(--h-titre);font-weight:400;font-size:30px;line-height:1.2;color:#fff}
+html body .ch-txt .ch-v{margin:14px 0 0;color:var(--h-t2)}
+html body .ch-txt .ch-v strong{color:var(--h-t2)}
+html body .ch-txt .ch-pr{margin:14px 0 0;color:var(--h-t2);text-align:left}
+html body .ch-txt .ch-pr+.ch-pr{margin-top:10px}
+html body .ch-puis{margin:12px 0 0;font-family:var(--h-ui);font-size:14.5px;line-height:1.4;color:var(--h-t3)}
+html body .ch-nomb{display:inline;padding:0;border:0;background:none;font:inherit;color:inherit;text-wrap:balance;cursor:pointer}
+html body .ch-chevb{margin-left:6px;vertical-align:middle;color:var(--h-t3);transition:transform .3s,color .25s}
+html body .ch-nomb.ouvert .ch-chevb{transform:rotate(180deg)}
+html body .ch-nomb:is(:hover,:focus-visible){outline:none}
+html body .ch-nomb:is(:hover,:focus-visible) .ch-chevb{color:#fff}
+html body .chv-prier{margin:-8px 0 8px;text-align:center}
+html body .chv-retour{display:inline-flex;align-items:center;gap:4px;padding:4px 0;border:0;background:none;font-family:var(--h-ui);font-size:16.5px;font-weight:500;color:var(--h-or);cursor:pointer;transition:color .25s}
+html body .chv-retour .ic-chev{width:15px;height:15px;color:var(--h-or);transition:color .25s}
+html body :is(.chv-retour,.chv-retour .ic-chev):is(:hover,:focus-visible){color:#fff;outline:none}
+/* le « i » du chapelet, à côté du titre de son bloc sur l'accueil */
+html body .chap-i{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;margin:-6px 0 -6px 4px;padding:0;border:0;background:none;color:var(--h-t2);vertical-align:middle;cursor:pointer;transition:color .25s}
+html body .chap-i .ic-info{width:14px;height:14px}
+html body .chap-i:is(:hover,:focus-visible){color:#fff;outline:none}
+html body .chv-retour{margin:0 0 26px}
+@media(prefers-reduced-motion:reduce){html body .ch-g{transition:none}}
+@media(max-width:720px){
+  html body .lect-vue.chapelet:not(.aide) .lect-col{padding-top:72px}
+  html body .ch-ongs{gap:16px}
+  html body .ch-ong{font-size:11.5px;letter-spacing:.1em}
+  html body .ch-chap{width:min(300px,78vw)}
+  html body .chv-bas{margin-top:18px;gap:2px}
+  html body .ch-gt{font-size:26px}
+}
+html body .ch-jours{margin:0 0 6px;font-family:var(--h-texte);font-size:17px;line-height:1.6;color:var(--h-t2);text-align:center}
+html body .ch-quand{color:var(--h-or)}
+html body .ch-l{margin:0;padding:0;list-style:none}
+html body .ch-m{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 14px;padding:22px 0;border-bottom:1px solid var(--h-l1)}
+html body .ch-m:last-child{border-bottom:0}
+html body .ch-num{font-family:var(--h-titre);font-size:34px;line-height:1;font-variant-numeric:lining-nums;color:var(--h-or-fort)}
+html body .ch-nom{margin:2px 0 10px;font-family:var(--h-titre);font-weight:500;font-size:25px;line-height:1.2;color:#fff}
+html body .ch-note{margin:0 0 10px;font-family:var(--h-texte);font-size:16px;line-height:1.6;color:var(--h-t2)}
+html body .ch-v{margin:0 0 8px;font-family:var(--h-texte);font-size:17px;line-height:1.6;color:var(--h-t1)}
+html body .ch-v strong{font-weight:600;white-space:nowrap}
+html body .ch-lire{display:inline-flex;align-items:center;gap:2px;padding:4px 0;border:0;background:none;font-family:var(--h-ui);font-size:15px;color:var(--h-t3);text-align:left;cursor:pointer;transition:color .25s}
+html body .ch-lire .ic-chev{color:var(--h-t3);transition:color .25s}
+html body .ch-lire:is(:hover,:focus-visible),html body .ch-lire:is(:hover,:focus-visible) .ic-chev{color:var(--h-or);outline:none}
+html body .ch-etapes{margin:0;padding-left:1.3em;font-family:var(--h-texte);font-size:17px;line-height:1.6;color:var(--h-t1)}
+html body .ch-etapes li{margin:0 0 10px;padding-left:6px}
+html body .ch-etapes li::marker{color:var(--h-or);font-family:var(--h-ui)}
+html body .ch-doux{margin:8px 0 0;font-family:var(--h-texte);font-style:italic;font-size:16px;line-height:1.6;color:var(--h-t2)}
+html body .ch-pt{margin:24px 0 6px;font-family:var(--h-ui);font-weight:500;font-size:16px;color:var(--h-or)}
+html body .ch-pt:first-of-type{margin-top:4px}
+html body .ch-pr{margin:0;font-family:var(--h-texte);font-size:17px;line-height:1.6;color:var(--h-t1)}
+@media(max-width:600px){
+  html body .ch-m{grid-template-columns:28px minmax(0,1fr);gap:0 10px}
+  html body .ch-num{font-size:28px}
+  html body .ch-nom{font-size:22px}
+}
+/* le chapelet sur l'accueil : un petit bloc sous « Aujourd'hui dans
+   l'Église », le dessin en petit (grains pleins, traits fins qui gardent
+   leur épaisseur), les mystères du jour et « Prier le chapelet › » en
+   crème, qui s'allume en blanc au survol */
+html body .chap{display:grid;grid-template-columns:62px minmax(0,1fr);gap:18px;align-items:center;width:100%;padding:0;border:0;background:none;font:inherit;text-align:left;color:inherit;cursor:pointer}
+html body .chap .ch-dessin{width:58px}
+html body .chap .ch-lum{display:none}
+html body .chap :is(.ch-fil,.ch-g,.ch-croix){vector-effect:non-scaling-stroke}
+html body .chap .ch-g{opacity:1}
+html body .chap :is(.ch-fil,.ch-anneau,.ch-anneau2){vector-effect:non-scaling-stroke}
+html body .chap .ch-dessin{width:62px}
+html body .chap-jour{display:block;margin:0 0 6px;font-family:var(--h-titre);font-size:23px;line-height:1.2;color:#fff}
+html body .chap-prier{display:inline-flex;align-items:center;gap:4px;margin-top:2px;font-family:var(--h-ui);font-size:16.5px;font-weight:500;color:var(--h-or);transition:color .25s}
+html body .chap-prier .ic-chev{width:15px;height:15px;color:var(--h-or);transition:color .25s}
+html body .chap:is(:hover,:focus-visible){outline:none}
+html body .chap:is(:hover,:focus-visible) :is(.chap-prier,.chap-prier .ic-chev){color:#fff}
 html body .lit-bloc[hidden]{display:none!important}
 
 /* la taille du texte choisie dans « Mon compte » vaut aussi pour les pages
@@ -586,6 +701,8 @@ html body .saint-t,html body .pr-intro{font-size:calc(16.5px*var(--lvz,1))}
 html body .pr-l{font-size:calc(19px*var(--lvz,1))}
 html body .pr-ave{font-size:calc(17px*var(--lvz,1))}
 html body .pr-or{font-size:calc(18px*var(--lvz,1))}
+html body .ch-jours,html body .ch-v,html body .ch-etapes,html body .ch-pr{font-size:calc(17px*var(--lvz,1))}
+html body .ch-note,html body .ch-doux{font-size:calc(16px*var(--lvz,1))}
 @media(max-width:720px){
   html body .lit-saint-c.replie .saint-nom{font-size:calc(21px*var(--lvz,1))}
 }
@@ -604,8 +721,8 @@ html body :is(.an-plus,.saint-plus) u{text-decoration:none;color:var(--h-or)}
 @media(min-width:721px) and (not (pointer:coarse)){html body :is(.auth-modal,.rech-boite,.qa-panneau,#bp-tab){zoom:1}html body #bp-pan{width:min(640px,100vw)}}
 
 /* ── SUR ORDINATEUR, CE QUI S'OUVRE SE LIT À LA TAILLE VOULUE POUR CHAQUE CHOIX ──
-   La base est 110 % (la page). Les lectures de la messe, l'office du moment et
-   l'année liturgique restent à 110 %. Ce qui s'ouvre depuis « Aujourd'hui dans
+   La base est 110 % (la page). Les lectures de la messe, l'office du moment,
+   l'Angélus, le chapelet et l'année liturgique restent à 110 %. Ce qui s'ouvre depuis « Aujourd'hui dans
    l'Église » et le psautier passent à
    133 % (110 × 1,209), et la page « Liturgie des Heures » est à 133 %
    (Emmanuel : « 133 aujourd'hui dans l'Église, 133 prière des heures sauf

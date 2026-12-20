@@ -158,6 +158,22 @@
       + '<a class="off-prier" href="/heures.html#' + ANCRE[o] + '">Prier ' + (o === 'Vêpres' || o === 'Laudes' || o === 'Complies' ? 'les ' + o.toLowerCase() : o) + '</a>'
       + '<a class="off-tous" href="/heures.html">Tous les offices du jour' + IC_CHEVD + '</a>';
   }
+  /* les colonnes de la frise prennent la largeur de leur texte (« Vêpres ·
+     Angélus » ne passe pas à la ligne) : le point et la part écoulée du trait
+     se posent donc au milieu de la colonne où l'on en est, mesurée une fois
+     la frise dessinée, puis quand la fenêtre change de taille ou que les
+     polices arrivent */
+  function placeTrait() {
+    var l = Z.querySelector('.jr-l'), fait = Z.querySelector('.jr-fait'), pt = Z.querySelector('.jr-pt');
+    if (!l || !fait || !pt || !l.clientWidth) return;
+    var li = l.children[+l.getAttribute('data-ici')];
+    if (!li) return;
+    var x = (li.offsetLeft + li.offsetWidth / 2) / l.clientWidth * 100;
+    fait.style.width = x + '%';
+    pt.style.left = x + '%';
+  }
+  window.addEventListener('resize', placeTrait);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeTrait);
   /* sur téléphone, la frise de la journée défile de côté : elle s'ouvre sur
      l'office du moment */
   function centreJour() {
@@ -167,11 +183,14 @@
   /* la frise de la journée : chaque office et chaque Angélus à son heure ;
      ce qui est passé s'éteint, l'office du moment est à l'accent, le point
      sur le trait marque où l'on en est. Les offices ouvrent leur texte, les
-     Angélus leur prière. */
+     Angélus leur prière. Le chapelet, qui se dit à toute heure, suit l'office
+     des lectures et donne sous son nom les mystères du jour ; il ne s'éteint
+     jamais, pas plus que les lectures. */
   function friseJour(j) {
     var pr = j && j.s === 'PA' ? 'Reine du ciel' : 'Angélus', o = officeDuMoment(), h = new Date().getHours();
     var L = [
       { n: 'Lectures', q: 'à toute heure', a: 'lectures' },
+      { n: 'Chapelet', q: 'mystères ' + serieDuJour(), c: 1 },
       { n: 'Laudes', q: '5' + NB + 'h', a: 'laudes', h: 5 },
       { n: pr, q: '6' + NB + 'h', p: 1, h: 6 },
       { n: 'Tierce', q: '9' + NB + 'h', a: 'tierce', h: 9 },
@@ -183,20 +202,21 @@
     var ici = 0;
     L.forEach(function (x, i) { if (x.h != null && h >= x.h) ici = i; });
     if (h < 5) ici = L.length - 1;
-    var cur = { Laudes: 1, Tierce: 3, Sexte: 5, None: 5, 'Vêpres': 6, Complies: 7 }[o];
-    var r = '<div class="jr-trait" aria-hidden="true"><span class="jr-fait" style="width:' + ((ici + .5) / L.length * 100) + '%"></span><span class="jr-pt" style="left:' + ((ici + .5) / L.length * 100) + '%"></span></div><ol class="jr-l">';
+    var cur = { Laudes: 2, Tierce: 4, Sexte: 6, None: 6, 'Vêpres': 7, Complies: 8 }[o];
+    var r = '<div class="jr-trait" aria-hidden="true"><span class="jr-fait" style="width:' + ((ici + .5) / L.length * 100) + '%"></span><span class="jr-pt" style="left:' + ((ici + .5) / L.length * 100) + '%"></span></div><ol class="jr-l" data-ici="' + ici + '">';
     /* l'Angélus (ou la Reine du ciel) s'ouvre d'un toucher et porte le
        chevron de ce qui ouvre un texte ; le soir, il partage sa case avec
        les Vêpres : chacun des deux noms y mène à son propre texte */
     L.forEach(function (x, i) {
-      var cls = 'jr-o' + (i === cur ? ' jr-ici' : i < ici && i ? ' jr-passe' : '');
+      var cls = 'jr-o' + (i === cur ? ' jr-ici' : i < ici && x.h != null ? ' jr-passe' : '');
       var q = i === cur ? 'maintenant' : x.q;
       if (x.p2) {
         r += '<li><div class="' + cls + ' jr-deux"><span class="jr-n"><a href="/heures.html#' + x.a + '">' + esc(x.n) + '</a> · <button type="button" class="lit-priere">' + esc(x.p2) + IC_CHEVD + '</button></span><span class="jr-q">' + q + '</span></div></li>';
         return;
       }
-      r += '<li>' + (x.p ? '<button type="button" class="' + cls + ' lit-priere">' : '<a class="' + cls + '" href="/heures.html#' + x.a + '">')
-        + '<span class="jr-n">' + esc(x.n) + (x.p ? IC_CHEVD : '') + '</span><span class="jr-q">' + q + '</span>' + (x.p ? '</button>' : '</a>') + '</li>';
+      var bouton = x.p || x.c;
+      r += '<li>' + (bouton ? '<button type="button" class="' + cls + (x.c ? ' lit-chapelet' : ' lit-priere') + '">' : '<a class="' + cls + '" href="/heures.html#' + x.a + '">')
+        + '<span class="jr-n">' + esc(x.n) + (bouton ? IC_CHEVD : '') + '</span><span class="jr-q">' + q + '</span>' + (bouton ? '</button>' : '</a>') + '</li>';
     });
     return r + '</ol>';
   }
@@ -484,7 +504,7 @@
   }
   function ouvreLecture(l) {
     var f = fenLecture(), r = convRef(l.type, l.ref), c = f.querySelector('.lect-corps');
-    f.classList.remove('grand');
+    f.classList.remove('grand', 'chapelet', 'aide');
     f.querySelector('.lect-sur').textContent = nomLecture(l.type);
     /* en titre, le livre et le chapitre, comme dans la Bible du site ; les
        versets lus dessous, en petit */
@@ -537,7 +557,7 @@
   };
   function ouvrePriere(pascal) {
     var p = PRIERES[pascal ? 'regina' : 'angelus'], f = fenLecture(), c = f.querySelector('.lect-corps');
-    f.classList.remove('grand');
+    f.classList.remove('grand', 'chapelet', 'aide');
     f.querySelector('.lect-sur').textContent = 'Prière';
     f.querySelector('.lect-titre').textContent = p.titre;
     f.querySelector('.lect-vv').textContent = 'matin, midi et soir';
@@ -557,6 +577,433 @@
     f.scrollTop = 0;
     document.documentElement.style.overflow = 'hidden';
     f.querySelector('.lect-x').focus();
+  }
+  /* ── le chapelet ──
+     « Chapelet », sur la frise de la journée, porte sous son nom les mystères
+     du jour et ouvre en pleine page, comme l'Angélus : ce qu'est le chapelet,
+     les quatre séries de mystères en onglets (celle du jour ouverte), puis la
+     façon de le dire et le texte de chaque prière, celui en usage dans
+     l'Église de France. Chaque mystère a son verset, cité mot pour mot depuis
+     la Chérubin, et son passage, qu'un toucher ouvre dans l'onglet Bible.
+     La répartition des séries dans la semaine est celle que propose saint
+     Jean-Paul II (Rosarium Virginis Mariae, 38). */
+  var CHAPELET = {
+    joyeux: {
+      jours: 'Le lundi et le samedi', dit: 'L’enfance de Jésus, de l’annonce de l’ange à Marie jusqu’au jour où ses parents le retrouvent au Temple.',
+      m: [['L’Annonciation', 'Luc 1:26-38', 'Marie dit alors : “Voici la servante du Seigneur ; qu’il m’advienne selon ta parole.” Et l’ange la quitta.', 'Luc 1:38'],
+        ['La Visitation', 'Luc 1:39-56', 'Comment m’est-il donné que la mère de mon Seigneur vienne jusqu’à moi ?', 'Luc 1:43'],
+        ['La Nativité', 'Luc 2:1-20', 'Or, pendant qu’ils étaient là, arriva le jour où elle devait enfanter, et elle mit au monde son fils premier-né. Elle l’enveloppa de langes et le coucha dans une mangeoire, car il n’y avait pas de place pour eux dans la salle des hôtes.', 'Luc 2:6-7'],
+        ['La Présentation de Jésus au Temple', 'Luc 2:22-40', '“Maintenant, ô Maître souverain, tu laisses ton serviteur s’en aller en paix, selon ta parole, car mes yeux ont vu ton salut, que tu as préparé à la face de tous les peuples : lumière pour éclairer les nations, et gloire d’Israël, ton peuple.”', 'Luc 2:29-32'],
+        ['Le Recouvrement de Jésus au Temple', 'Luc 2:41-52', 'Il leur répondit : “Pourquoi me cherchiez-vous ? Ne saviez-vous pas qu’il me faut être chez mon Père ?”', 'Luc 2:49']]
+    },
+    lumineux: {
+      jours: 'Le jeudi', dit: 'La vie publique de Jésus, de son baptême au dernier repas avec ses disciples. Saint Jean-Paul II a ajouté ces mystères en 2002.',
+      m: [['Le Baptême de Jésus au Jourdain', 'Matthieu 3:13-17', 'Et voici qu’une voix venue des cieux disait : “Celui-ci est mon Fils bien-aimé, en qui je me complais.”', 'Matthieu 3:17'],
+        ['Les noces de Cana', 'Jean 2:1-12', 'Sa mère dit aux serviteurs : “Faites tout ce qu’il vous dira.”', 'Jean 2:5'],
+        ['L’annonce du Royaume de Dieu', 'Marc 1:14-15', 'Il disait : “Le temps est accompli, et le règne de Dieu s’est approché. Convertissez-vous et croyez à l’Évangile.”', 'Marc 1:15'],
+        ['La Transfiguration', 'Luc 9:28-36', 'De la nuée vint une voix : “Celui-ci est mon Fils, l’Élu : écoutez-le !”', 'Luc 9:35'],
+        ['L’institution de l’Eucharistie', 'Luc 22:14-20', 'Puis il prit du pain, rendit grâce, le rompit et le leur donna, en disant : “Ceci est mon corps, donné pour vous. Faites cela en mémoire de moi.”', 'Luc 22:19']]
+    },
+    douloureux: {
+      jours: 'Le mardi et le vendredi', dit: 'La Passion de Jésus, de son agonie au jardin des Oliviers à sa mort sur la croix.',
+      m: [['L’agonie de Jésus au jardin des Oliviers', 'Luc 22:39-46', '“Père, si tu le veux, éloigne de moi cette coupe. Pourtant, que ce ne soit pas ma volonté qui se fasse, mais la tienne.”', 'Luc 22:42'],
+        ['La flagellation', 'Marc 15:6-15', 'Alors Pilate fit prendre Jésus et le fit flageller.', 'Jean 19:1'],
+        ['Le couronnement d’épines', 'Matthieu 27:27-31', 'Ils tressèrent une couronne d’épines, la posèrent sur sa tête et lui mirent un roseau dans la main droite. Puis, s’agenouillant devant lui, ils se moquaient : “Salut, roi des Juifs !”', 'Matthieu 27:29'],
+        ['Le portement de la croix', 'Luc 23:26-32', 'Portant lui-même sa croix, il sortit vers le lieu dit du Crâne, appelé en hébreu Golgotha.', 'Jean 19:17'],
+        ['La crucifixion et la mort de Jésus', 'Luc 23:33-46', 'Alors Jésus s’écria d’une voix forte : “Père, en tes mains je remets mon esprit.” Et sur ces mots, il rendit le dernier souffle.', 'Luc 23:46']]
+    },
+    glorieux: {
+      jours: 'Le mercredi et le dimanche', dit: 'La Résurrection de Jésus, le don de l’Esprit Saint et la gloire de sa Mère.',
+      m: [['La Résurrection', 'Matthieu 28:1-10', 'Il n’est pas ici, car il est ressuscité, comme il l’avait dit. Venez voir l’endroit où il reposait.', 'Matthieu 28:6'],
+        ['L’Ascension', 'Actes des Apôtres 1:6-11', 'À ces mots, sous leurs yeux, il fut élevé, et une nuée vint le soustraire à leurs regards.', 'Actes des Apôtres 1:9'],
+        ['La Pentecôte', 'Actes des Apôtres 2:1-4', 'Ils furent tous remplis de l’Esprit Saint et se mirent à parler en d’autres langues, selon que l’Esprit leur donnait de s’exprimer.', 'Actes des Apôtres 2:4'],
+        ['L’Assomption de la Vierge Marie', 'Luc 1:39-56', 'Lève-toi, Seigneur, viens au lieu de ton repos, toi et l’arche de ta force !', 'Psaumes 132:8',
+          'L’Écriture ne raconte pas l’Assomption : l’Église la tient de la Tradition, et le pape Pie XII l’a proclamée dogme de foi en 1950. La messe du 15 août lit l’Évangile de la Visitation, et la Tradition voit en Marie l’arche de la nouvelle Alliance.'],
+        ['Le couronnement de la Vierge Marie', 'Apocalypse 12:1-6', 'Un grand signe apparut dans le ciel : une Femme, revêtue du soleil, la lune sous ses pieds, et sur la tête une couronne de douze étoiles.', 'Apocalypse 12:1']]
+    }
+  };
+  var SERIES = ['joyeux', 'lumineux', 'douloureux', 'glorieux'];
+  /* la série de chaque jour, du dimanche au samedi */
+  var SERIE_JOUR = ['glorieux', 'joyeux', 'douloureux', 'glorieux', 'lumineux', 'douloureux', 'joyeux'];
+  function serieDuJour() { return SERIE_JOUR[(VU || new Date()).getDay()]; }
+  var CH_INTRO = 'Le chapelet est une prière à Marie : avec elle, on contemple la vie de son Fils. Ses grains aident à compter cinq dizaines de Je vous salue Marie, et chaque dizaine médite un mystère, c’est-à-dire un moment de la vie de Jésus et de sa Mère. Les vingt mystères se répartissent en quatre séries. Saint Jean-Paul II a proposé d’en prier une chaque jour, selon le jour de la semaine, en laissant chacun libre d’en choisir une autre. Les quatre séries ensemble forment le rosaire.';
+  var CH_ETAPES = [
+    'Sur la croix, on fait le signe de croix et l’on dit le Credo.',
+    'Sur le gros grain qui suit, un Notre Père.',
+    'Sur les trois petits grains, trois Je vous salue Marie, pour demander la foi, l’espérance et la charité, puis un Gloire au Père.',
+    'Viennent les cinq dizaines. Pour chacune, on annonce le mystère et l’on s’y arrête un moment, puis on dit un Notre Père sur le gros grain, dix Je vous salue Marie sur les petits grains et un Gloire au Père. Beaucoup ajoutent ensuite la prière de Fatima.',
+    'Après la cinquième dizaine, on termine par le Salut, ô Reine.'
+  ];
+  /* les prières du chapelet, dans leurs textes officiels : le Notre Père
+     et le Credo (Symbole des Apôtres) du Missel romain de 2021, le Salut,
+     ô Reine du site du Saint-Siège ; le Je vous salue Marie est celui de
+     l'Angélus, plus haut. L'ordre de PR_LISTE est celui de la section
+     « Les prières » */
+  var PR = {
+    croix: 'Au nom du Père, et du Fils, et du Saint-Esprit. Amen.',
+    credo: 'Je crois en Dieu, le Père tout-puissant, créateur du ciel et de la terre ; et en Jésus-Christ, son Fils unique, notre Seigneur, qui a été conçu du Saint-Esprit, est né de la Vierge Marie, a souffert sous Ponce Pilate, a été crucifié, est mort et a été enseveli, est descendu aux enfers, le troisième jour est ressuscité des morts, est monté aux cieux, est assis à la droite de Dieu le Père tout-puissant, d’où il viendra juger les vivants et les morts. Je crois en l’Esprit-Saint, à la sainte Église catholique, à la communion des saints, à la rémission des péchés, à la résurrection de la chair, à la vie éternelle. Amen.',
+    np: 'Notre Père, qui es aux cieux, que ton nom soit sanctifié, que ton règne vienne, que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd’hui notre pain de ce jour. Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés. Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal. Amen.',
+    ave: AVE,
+    gloire: 'Gloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Amen.',
+    fatima: 'Ô mon Jésus, pardonnez-nous nos péchés, préservez-nous du feu de l’enfer ; conduisez au ciel toutes les âmes, surtout celles qui ont le plus besoin de votre miséricorde.',
+    salve: 'Salut, ô Reine, mère de miséricorde : notre vie, notre douceur et notre espérance, salut ! Enfants d’Ève, exilés, nous crions vers toi ; vers toi, nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô toi, notre avocate, tourne vers nous ton regard miséricordieux. Et après cet exil, montre-nous Jésus, le fruit béni de tes entrailles, ô clémente, ô miséricordieuse, ô douce Vierge Marie !'
+  };
+  var PR_NOM = { croix: 'Le signe de croix', credo: 'Le Credo', np: 'Notre Père', ave: 'Je vous salue Marie', gloire: 'Gloire au Père', fatima: 'La prière de Fatima', salve: 'Salut, ô Reine' };
+  var PR_LISTE = ['croix', 'credo', 'np', 'ave', 'gloire', 'fatima', 'salve'];
+  var ORD = ['Premier', 'Deuxième', 'Troisième', 'Quatrième', 'Cinquième'];
+  var ORDF = ['première', 'deuxième', 'troisième', 'quatrième', 'cinquième'];
+  function mysteres(k) {
+    var s = CHAPELET[k], h = '<p class="ch-jours"><span class="ch-quand">' + esc(s.jours) + '.</span> ' + esc(s.dit) + '</p><ol class="ch-l">';
+    s.m.forEach(function (x, i) {
+      h += '<li class="ch-m"><span class="ch-num" aria-hidden="true">' + (i + 1) + '</span><div class="ch-c"><h3 class="ch-nom">' + esc(x[0]) + '</h3>' + versetMystere(x) + '</div></li>';
+    });
+    return h + '</ol>';
+  }
+  function versetMystere(x) {
+    return (x[4] ? '<p class="ch-note">' + esc(x[4]) + '</p>' : '')
+      + '<p class="ch-v"><em>«' + NB + esc(x[2]) + NB + '»</em> <strong>' + esc(x[3]) + '</strong></p>'
+      + '<button type="button" class="ch-lire" data-ref="' + esc(x[1]) + '">Lire ' + esc(x[1]) + IC_CHEVD + '</button>';
+  }
+
+  /* ── le chapelet dessiné ──
+     Un seul dessin, d'après un vrai chapelet de bois (Emmanuel : « fais un
+     chapelet fait en bois »), sert sur l'accueil, en petit, et dans la page
+     où l'on prie. C'est la seule chose du site qui porte d'autres couleurs
+     que le noir et la crème : celles du bois. La boucle pend en goutte :
+     arrondie en haut, ses deux côtés se rejoignent sur la médaille. Elle
+     porte cinq dizaines de dix petits grains, séparées par quatre gros
+     grains un peu plus sombres ; chaque grain est une perle de bois mat,
+     éclairée d'en haut à gauche, d'un ton qui varie un peu d'un grain à
+     l'autre comme dans le vrai bois, avec son veinage dans le sens du fil ;
+     de petits maillons de laiton vieilli les relient. La médaille ovale, en
+     bois, a son rebord, son relief creusé (la croix sur le M, comme au
+     revers de la médaille miraculeuse) et trois anneaux, deux pour la
+     boucle et un pour la chaîne qui descend : le gros grain du premier
+     mystère, les trois petits grains, le premier gros grain, puis la croix
+     de noyer aux bras fleuronnés, avec son écriteau et le Christ sculpté
+     dans un bois clair. Les gros grains ont près d'une fois et demie la
+     taille des petits, comme sur un chapelet ordinaire. */
+  var CH_GEO = null, CH_ID = 0;
+  function geoChapelet() {
+    if (CH_GEO) return CH_GEO;
+    var cx = 200, yM = 332, H = 300, W = 176, N = 1600, pts = [], lg = [0], i, P = {};
+    /* la boucle en goutte : x = sin t · sin(t/2), y = cos t, la pointe sur
+       la médaille ; on la parcourt en montant par la gauche */
+    for (i = 0; i <= N; i++) {
+      var t = 2 * Math.PI * i / N;
+      pts.push([cx - W * Math.sin(t) * Math.sin(t / 2), yM - H * (1 - Math.cos(t)) / 2]);
+      if (i) lg.push(lg[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+    }
+    var tot = lg[N];
+    function surBoucle(s) {
+      var a = 0, b = N;
+      while (b - a > 1) { var m = (a + b) >> 1; if (lg[m] < s) a = m; else b = m; }
+      var u = (s - lg[a]) / ((lg[b] - lg[a]) || 1);
+      return [pts[a][0] + (pts[b][0] - pts[a][0]) * u, pts[a][1] + (pts[b][1] - pts[a][1]) * u];
+    }
+    var RA = 5.2, RP = 7.5, seq = [], d, k, somme = 0, garde = 13;
+    for (d = 0; d < 5; d++) { for (k = 0; k < 10; k++) seq.push(['d' + d + '-' + k, RA]); if (d < 4) seq.push(['g' + d, RP]); }
+    seq.forEach(function (x) { somme += 2 * x[1]; });
+    var vide = (tot - 2 * garde - somme) / (seq.length - 1), s = garde, boucle = [];
+    seq.forEach(function (x) {
+      s += x[1];
+      var p = surBoucle(s);
+      var av = surBoucle(Math.max(0, s - 2)), ap = surBoucle(Math.min(tot, s + 2));
+      P[x[0]] = { x: p[0], y: p[1], r: x[1], s: s, ang: Math.atan2(ap[1] - av[1], ap[0] - av[0]) * 180 / Math.PI };
+      boucle.push(x[0]);
+      s += x[1] + vide;
+    });
+    var yMed = yM + 17;
+    P.med = { x: cx, y: yMed, r: 16, rx: 12.5, ry: 16 };
+    var y = yMed + 16 + 4.5 + 4;
+    P.p1 = { x: cx, y: y + RP, r: RP }; y += 2 * RP + 4.8;
+    P.a1 = { x: cx, y: y + RA, r: RA }; y += 2 * RA + 4.8;
+    P.a2 = { x: cx, y: y + RA, r: RA }; y += 2 * RA + 4.8;
+    P.a3 = { x: cx, y: y + RA, r: RA }; y += 2 * RA + 4.8;
+    P.p0 = { x: cx, y: y + RP, r: RP }; y += 2 * RP + 4;
+    P.croix = { x: cx, y: y + 40, r: 22, haut: y + 4 };
+    /* le chemin de la lumière, dans l'ordre de la prière : de la croix, elle
+       remonte la chaîne jusqu'à la médaille, fait le tour de la boucle en
+       suivant sa courbe, et revient sur la médaille */
+    var route = [[cx, P.croix.y]], dist = { croix: 0 };
+    function ajoute(p) { var q = route[route.length - 1]; route.push(p); route.lg = (route.lg || 0) + Math.hypot(p[0] - q[0], p[1] - q[1]); return route.lg; }
+    ['p0', 'a3', 'a2', 'a1', 'p1'].forEach(function (b) { dist[b] = ajoute([cx, P[b].y]); });
+    ajoute([cx, yMed]);
+    ajoute(surBoucle(0));
+    var debut = route.lg;
+    for (var u = 3; u < tot; u += 3) ajoute(surBoucle(u));
+    ajoute(surBoucle(tot));
+    boucle.forEach(function (b) { dist[b] = debut + P[b].s * (route.lg - debut) / tot; });
+    dist.med = ajoute([cx, yMed]);
+    var cumul = [0];
+    for (i = 1; i < route.length; i++) cumul.push(cumul[i - 1] + Math.hypot(route[i][0] - route[i - 1][0], route[i][1] - route[i - 1][1]));
+    CH_GEO = { P: P, boucle: boucle, route: route, cumul: cumul, dist: dist, cx: cx, yM: yM };
+    return CH_GEO;
+  }
+  /* un point du chemin de la lumière, à la distance l */
+  function surRoute(l) {
+    var G = geoChapelet(), c = G.cumul, a = 0, b = c.length - 1;
+    l = Math.max(0, Math.min(c[b], l));
+    while (b - a > 1) { var m = (a + b) >> 1; if (c[m] < l) a = m; else b = m; }
+    var u = (l - c[a]) / ((c[b] - c[a]) || 1), p = G.route[a], q = G.route[b];
+    return [p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u];
+  }
+  function n1(v) { return Math.round(v * 10) / 10; }
+  /* un maillon entre deux perles : le fil, et un petit anneau ovale au
+     milieu, dans le sens du fil */
+  function maillon(x1, y1, r1, x2, y2, r2) {
+    var dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
+    var ax = x1 + ux * r1, ay = y1 + uy * r1, bx = x2 - ux * r2, by = y2 - uy * r2, l = Math.hypot(bx - ax, by - ay);
+    var ang = Math.atan2(dy, dx) * 180 / Math.PI;
+    return '<path class="ch-fil" d="M' + n1(ax) + ' ' + n1(ay) + 'L' + n1(bx) + ' ' + n1(by) + '"/>'
+      + '<ellipse class="ch-anneau" cx="' + n1((ax + bx) / 2) + '" cy="' + n1((ay + by) / 2) + '" rx="' + n1(Math.max(1.3, Math.min(2.6, l / 2 - .4))) + '" ry="1.25" transform="rotate(' + n1(ang) + ' ' + n1((ax + bx) / 2) + ' ' + n1((ay + by) / 2) + ')"/>';
+  }
+  /* une perle de bois : le dégradé de son ton (un des quatre tons du
+     bois, ou le ton plus sombre des gros grains) et deux veines courbes,
+     couchées dans le sens du fil */
+  var CH_BOIS = [['#dcab6e', '#a96f3b', '#5a3215'], ['#d19c60', '#9b6332', '#51300f'], ['#e0b47a', '#b27a45', '#663b19'], ['#cb9459', '#8f5a2c', '#4a2a0e']];
+  function perle(id, p, k, gid) {
+    var a = p.ang == null ? 90 : p.ang, r = p.r, x = n1(p.x), y = n1(p.y), j = (k * 37) % 23 - 11;
+    var veine = function (o, c) { return '<path class="ch-veine" d="M' + n1(p.x - r * .72) + ' ' + n1(p.y + r * o) + 'Q' + x + ' ' + n1(p.y + r * (o + c)) + ' ' + n1(p.x + r * .72) + ' ' + n1(p.y + r * o) + '"/>'; };
+    return '<g class="ch-g" data-b="' + id + '"><circle cx="' + x + '" cy="' + y + '" r="' + r + '" class="ch-perle" fill="url(#' + gid + ')"/>'
+      + '<g transform="rotate(' + n1(a + j) + ' ' + x + ' ' + y + ')">' + veine(-.28, .22) + veine(.18, .2) + '</g></g>';
+  }
+  function degrade(id, c, cx, cy) {
+    return '<radialGradient id="' + id + '" cx="' + (cx || '.38') + '" cy="' + (cy || '.32') + '" r=".78"><stop offset="0" stop-color="' + c[0] + '"/><stop offset=".55" stop-color="' + c[1] + '"/><stop offset="1" stop-color="' + c[2] + '"/></radialGradient>';
+  }
+  function dessinChapelet() {
+    var G = geoChapelet(), P = G.P, cx = G.cx, n = ++CH_ID, fl = 'chL' + n, gp = 'chGP' + n, gm = 'chGM' + n, gv = 'chGV' + n, gh = 'chGH' + n, gc = 'chGC' + n, h = '';
+    h += '<svg class="ch-dessin" viewBox="0 0 400 600" aria-hidden="true" focusable="false"><defs>'
+      + '<filter id="' + fl + '" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="5"/></filter>'
+      + CH_BOIS.map(function (c, i) { return degrade('chG' + i + '-' + n, c); }).join('')
+      + degrade(gp, ['#bf8752', '#7e4e25', '#3e220b']) + degrade(gm, ['#b07c45', '#76491f', '#3a210a'], '.42', '.36')
+      + '<linearGradient id="' + gv + '" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#946136"/><stop offset=".45" stop-color="#714522"/><stop offset="1" stop-color="#3f240e"/></linearGradient>'
+      + '<linearGradient id="' + gh + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#946136"/><stop offset=".45" stop-color="#714522"/><stop offset="1" stop-color="#3f240e"/></linearGradient>'
+      + '<linearGradient id="' + gc + '" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2ddb2"/><stop offset=".5" stop-color="#d8b582"/><stop offset="1" stop-color="#a7814b"/></linearGradient></defs>';
+    var ton = function (b, i) { return /^g|^p/.test(b) ? gp : 'chG' + (i % 4) + '-' + n; };
+    /* la lueur, sous le grain où l'on prie ; elle suit le fil d'un grain à l'autre */
+    h += '<circle class="ch-lum" cx="0" cy="0" r="12" filter="url(#' + fl + ')"/>';
+    /* les maillons de la boucle, d'une perle à l'autre, et jusqu'aux anneaux de la médaille */
+    var B = G.boucle, i, ann = [[cx - 7.5, G.yM + 4.5], [cx + 7.5, G.yM + 4.5], [cx, P.med.y + 16 + 2.6]];
+    h += maillon(ann[0][0], ann[0][1], 2.2, P[B[0]].x, P[B[0]].y, P[B[0]].r);
+    for (i = 1; i < B.length; i++) h += maillon(P[B[i - 1]].x, P[B[i - 1]].y, P[B[i - 1]].r, P[B[i]].x, P[B[i]].y, P[B[i]].r);
+    h += maillon(P[B[B.length - 1]].x, P[B[B.length - 1]].y, P[B[B.length - 1]].r, ann[1][0], ann[1][1], 2.2);
+    /* la chaîne qui descend */
+    h += maillon(cx, ann[2][1], 2.2, cx, P.p1.y, P.p1.r);
+    ['p1', 'a1', 'a2', 'a3', 'p0'].forEach(function (b, j, l) { if (j) h += maillon(cx, P[l[j - 1]].y, P[l[j - 1]].r, cx, P[b].y, P[b].r); });
+    h += maillon(cx, P.p0.y, P.p0.r, cx, P.croix.haut - 2.4, 2.2);
+    B.forEach(function (b, i) { h += perle(b, P[b], i, ton(b, (i * 7) % 11)); });
+    ['p1', 'a1', 'a2', 'a3', 'p0'].forEach(function (b, i) { h += perle(b, P[b], i + 60, ton(b, i)); });
+    /* la médaille : trois anneaux, le rebord, le champ, la croix sur le M */
+    var m = P.med, my = m.y;
+    h += '<g class="ch-g ch-med" data-b="med">'
+      + ann.map(function (a) { return '<circle class="ch-anneau2" cx="' + n1(a[0]) + '" cy="' + n1(a[1]) + '" r="2.2"/>'; }).join('')
+      + '<ellipse cx="' + cx + '" cy="' + my + '" rx="' + m.rx + '" ry="' + m.ry + '" class="ch-perle" fill="url(#' + gm + ')"/>'
+      + '<ellipse class="ch-rebord" cx="' + cx + '" cy="' + my + '" rx="' + (m.rx - 2.4) + '" ry="' + (m.ry - 2.4) + '"/>'
+      + '<path class="ch-relief" d="M' + cx + ' ' + (my - 10) + 'V' + (my - 1) + 'M' + (cx - 3) + ' ' + (my - 7) + 'H' + (cx + 3) + 'M' + (cx - 5) + ' ' + (my + 7) + 'V' + (my + 1) + 'L' + cx + ' ' + (my + 5) + 'L' + (cx + 5) + ' ' + (my + 1) + 'V' + (my + 7) + '"/></g>';
+    /* le crucifix : un anneau, la croix latine aux bras fleuronnés (le
+       croisillon au tiers de la hauteur), l'écriteau, le Christ */
+    var c = P.croix, ty = c.haut, by = ty + 6, cy2 = by + 31, fy = cy2 + 74, ex = 34;
+    h += '<g class="ch-g ch-croix" data-b="croix">'
+      + '<circle class="ch-anneau2" cx="' + cx + '" cy="' + n1(ty - .2) + '" r="2.2"/>'
+      + '<rect class="ch-bois" x="' + (cx - 4) + '" y="' + by + '" width="8" height="' + (fy - by) + '" rx="1" fill="url(#' + gv + ')"/>'
+      + '<rect class="ch-bois" x="' + (cx - ex) + '" y="' + (cy2 - 4) + '" width="' + (2 * ex) + '" height="8" rx="1" fill="url(#' + gh + ')"/>'
+      + [[cx, by], [cx - ex, cy2], [cx + ex, cy2], [cx, fy]].map(function (q) {
+        /* chaque fleuron : trois lobes au bout du bras */
+        var dx = q[0] === cx ? 0 : (q[0] < cx ? -1 : 1), dy = dx ? 0 : (q[1] < cy2 ? -1 : 1), o = '';
+        [[0, 3.2], [-3.4, .2], [3.4, .2]].forEach(function (l) {
+          var px = q[0] + dx * l[1] + (dx ? 0 : l[0]), py = q[1] + dy * l[1] + (dy ? 0 : l[0]);
+          o += '<circle class="ch-lobe" cx="' + n1(px) + '" cy="' + n1(py) + '" r="2.9" fill="url(#' + gm + ')"/>';
+        });
+        return o;
+      }).join('')
+      + '<rect class="ch-ecriteau" x="' + (cx - 6) + '" y="' + (by + 8) + '" width="12" height="5" rx=".6"/>'
+      + '<path class="ch-christ" fill="url(#' + gc + ')" d="' + christ(cx, cy2) + '"/><circle class="ch-christ" fill="url(#' + gc + ')" cx="' + n1(cx + 1) + '" cy="' + n1(cy2 - 5.4) + '" r="3.6"/></g>';
+    return h + '</svg>';
+  }
+  /* le Christ en croix, centré sur le croisillon : la tête inclinée sur
+     l'épaule droite, les épaules un peu sous le bois, comme un corps qui
+     pend, les bras montant vers les mains clouées au bout du croisillon,
+     la poitrine qui s'affine vers la taille, le pagne, les jambes jointes
+     et les pieds posés l'un sur l'autre, près du pied de la croix ; la
+     taille du corps répond à l'envergure des bras */
+  function christ(cx, cy) {
+    var dte = [[1.4, -1.5], [4.8, .6], [16, -.6], [28, -1.6], [30.5, -1.4], [31, .2], [29.5, 1.2], [27.5, .8], [16, 1.9], [6.3, 4.4], [5.7, 9], [4.5, 15], [4.1, 19], [5.7, 20.2], [5.1, 27.5], [3.5, 28.6], [3.2, 38], [2.3, 48], [1.7, 56], [1.3, 60.5], [0, 61]];
+    var pts = dte.map(function (p) { return [cx + p[0], cy + p[1]]; });
+    for (var i = dte.length - 2; i >= 0; i--) pts.push([cx - dte[i][0], cy + dte[i][1]]);
+    return 'M' + pts.map(function (p) { return n1(p[0]) + ' ' + n1(p[1]); }).join('L') + 'Z';
+  }
+  /* chaque étape de la prière, grain par grain, d'après l'usage de France :
+     sur la croix le signe de croix et le Credo, un Notre Père, trois Je vous
+     salue Marie et un Gloire au Père, puis les cinq dizaines, et le Salut,
+     ô Reine sur la médaille */
+  function etapesChapelet() {
+    var L = [{ b: 'croix', t: 'croix' }, { b: 'p0', t: 'np' }, { b: 'a3', t: 'ave', n: 'Pour la foi' }, { b: 'a2', t: 'ave', n: 'Pour l’espérance' }, { b: 'a1', t: 'ave', n: 'Pour la charité' }, { b: 'a1', t: 'gloire' }];
+    for (var d = 0; d < 5; d++) {
+      L.push({ b: d ? 'g' + (d - 1) : 'p1', t: 'mys', d: d });
+      for (var k = 0; k < 10; k++) L.push({ b: 'd' + d + '-' + k, t: 'ave', d: d, n: k + 1 });
+      L.push({ b: 'd' + d + '-9', t: 'gloire', d: d });
+    }
+    L.push({ b: 'med', t: 'salve' });
+    return L;
+  }
+  /* où l'on en est : la série et l'étape se gardent sur l'appareil pour la
+     journée, pour reprendre où l'on s'était arrêté ; un autre jour, on
+     repart du début, avec les mystères de ce jour */
+  var CHP = { serie: 'glorieux', i: 0, texte: false };
+  function chargeCHP() {
+    var k = serieDuJour(), s = null;
+    try { s = JSON.parse(localStorage.getItem('lv_chapelet') || 'null'); } catch (_) {}
+    var o = s && s.j === cle(new Date()) && CHAPELET[s.s] ? { serie: s.s, i: Math.max(0, +s.i || 0) } : { serie: k, i: 0 };
+    CHP.serie = o.serie;
+    CHP.i = o.i;
+  }
+  function gardeCHP() {
+    try { localStorage.setItem('lv_chapelet', JSON.stringify({ j: cle(new Date()), s: CHP.serie, i: CHP.i })); } catch (_) {}
+  }
+  function prTexte(k) { return '<p class="ch-pr">' + esc(PR[k]) + '</p>'; }
+  /* la prière à dire, sous le chapelet : où l'on est, en petit, et le nom
+     de la prière ; son texte entier ne paraît que si l'on touche ce nom,
+     suivi d'un petit chevron qui se retourne (le choix se garde sur
+     l'appareil), pour que la page reste sobre (Emmanuel : « trop de
+     choses », « des choses plus subtiles ») ; à chaque mystère, son verset */
+  function guideChapelet(z) {
+    var L = etapesChapelet(), s = CHAPELET[CHP.serie];
+    if (CHP.i >= L.length) CHP.i = 0;
+    var e = L[CHP.i], vus = {}, j, sur = '', nom = '', txt = '', plus = '';
+    for (j = 0; j < CHP.i; j++) vus[L[j].b] = 1;
+    /* le grain où l'on prie prend la crème de l'accent, comme dans les
+       vidéos ce que la voix met en avant, puis rend la main au blanc une
+       fois passé (habillage/accueil.css) */
+    [].forEach.call(z.querySelectorAll('[data-b]'), function (n) {
+      var b = n.getAttribute('data-b'), ici = b === e.b;
+      n.classList.toggle('ici', ici);
+      n.classList.toggle('vu', !!vus[b] && !ici);
+    });
+    lumiere(z, e.b);
+    if (e.t === 'croix') { sur = 'Sur la croix'; nom = 'Le signe de croix, puis le Credo'; txt = prTexte('croix') + prTexte('credo'); }
+    else if (e.t === 'np') { sur = 'Premier gros grain'; nom = 'Notre Père'; txt = prTexte('np'); }
+    else if (e.t === 'ave') { sur = e.d == null ? e.n : cap(ORDF[e.d]) + ' dizaine · ' + e.n + ' sur 10'; nom = 'Je vous salue Marie'; txt = prTexte('ave'); }
+    else if (e.t === 'gloire') { sur = e.d == null ? 'Avant la première dizaine' : 'Fin de la ' + ORDF[e.d] + ' dizaine'; nom = 'Gloire au Père'; txt = prTexte('gloire') + (e.d == null ? '' : '<p class="ch-puis">Puis, si l’on veut, la prière de Fatima</p>' + prTexte('fatima')); }
+    else if (e.t === 'mys') {
+      var x = s.m[e.d];
+      sur = ORD[e.d] + ' mystère ' + CHP.serie; nom = x[0];
+      plus = '<p class="ch-v"><em>«' + NB + esc(x[2]) + NB + '»</em> <strong>' + esc(x[3]) + '</strong></p><p class="ch-puis">puis le Notre Père</p>';
+      txt = prTexte('np');
+    }
+    else { sur = 'Sur la médaille'; nom = 'Salut, ô Reine'; txt = prTexte('salve'); }
+    var t = z.querySelector('.ch-txt');
+    t.innerHTML = '<p class="ch-sur">' + esc(sur) + '</p><h3 class="ch-gt"><button type="button" class="ch-nomb' + (CHP.texte ? ' ouvert' : '') + '" aria-expanded="' + CHP.texte + '" title="' + (CHP.texte ? 'Masquer la prière' : 'Afficher la prière') + '">' + esc(nom) + IC_CHEVB + '</button></h3>' + plus + (CHP.texte ? txt : '');
+    typoTexte(t);
+    z.querySelector('.ch-prec').style.visibility = CHP.i ? '' : 'hidden';
+    gardeCHP();
+  }
+  /* la lueur glisse le long du fil, du grain quitté au grain suivant, en
+     suivant la courbe de la boucle ; elle part avec élan et se pose en
+     douceur, d'autant plus longuement que le chemin est long ; un retour
+     au début, ou le mouvement réduit, la pose d'un coup */
+  var CH_LUM = { l: null, raf: 0 };
+  function lumiere(z, b) {
+    var G = geoChapelet(), el = z.querySelector('.ch-lum'), cible = G.dist[b], r = b === 'croix' ? 24 : G.P[b].r + 7;
+    if (!el) return;
+    el.setAttribute('r', r);
+    function pose(l) { var p = b === 'croix' && l === cible ? [G.cx, G.P.croix.y] : surRoute(l); el.setAttribute('cx', n1(p[0])); el.setAttribute('cy', n1(p[1])); }
+    cancelAnimationFrame(CH_LUM.raf);
+    var de = CH_LUM.l, ecart = de == null ? 0 : Math.abs(cible - de);
+    CH_LUM.l = cible;
+    if (de == null || !ecart || ecart > 400 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { pose(cible); return; }
+    var duree = Math.min(900, 380 + ecart * 6), t0 = performance.now();
+    (function pas(now) {
+      var u = Math.min(1, (now - t0) / duree), e = u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+      pose(de + (cible - de) * e);
+      if (u < 1) CH_LUM.raf = requestAnimationFrame(pas);
+    })(t0);
+  }
+  function pasChapelet(z, n) {
+    var L = etapesChapelet().length;
+    CHP.i = n > 0 && CHP.i === L - 1 ? 0 : Math.max(0, Math.min(L - 1, CHP.i + n));
+    guideChapelet(z);
+  }
+  function serieChapelet(f, k) {
+    if (!CHAPELET[k]) return;
+    if (k !== CHP.serie) { CHP.serie = k; CHP.i = 0; }
+    [].forEach.call(f.querySelectorAll('.ch-ong'), function (b) { var on = b.getAttribute('data-serie') === k; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+    var m = f.querySelector('.ch-mys');
+    m.innerHTML = mysteres(k);
+    f.querySelector('.ch-mys-t').textContent = 'Les mystères ' + k;
+    typoTexte(m);
+    guideChapelet(f.querySelector('.chv'));
+  }
+  /* l'explication du chapelet, qui s'ouvre avant de prier, depuis le « i »
+     du bloc de l'accueil (Emmanuel : « avant de commencer le chapelet ») :
+     ce qu'il est, les mystères de la série, la façon de le dire et les
+     prières, avec le titre de la fenêtre ; « Prier le chapelet › » passe
+     au chapelet sur la même page */
+  function aideChapelet(f, ouvre) {
+    f.querySelector('.chv').hidden = !!ouvre;
+    f.querySelector('.chv-aide-page').hidden = !ouvre;
+    f.classList.toggle('aide', !!ouvre);
+    f.scrollTop = 0;
+    if (!ouvre) guideChapelet(f.querySelector('.chv'));
+  }
+  /* la page du chapelet : le chapelet en grand, en blanc, au milieu
+     (Emmanuel : « le chapelet doit être en gros blanc »), les séries en
+     quatre mots discrets au-dessus, et dessous la prière à dire ; un
+     toucher sur le chapelet ou sur › fait avancer d'un grain. Avec aide,
+     la page s'ouvre sur l'explication (aideChapelet). */
+  var IC_CHEVG = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>';
+  var IC_CHEVB = '<svg class="ch-chevb" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  var IC_CHEVD2 = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+  function ouvreChapelet(aide) {
+    var f = fenLecture(), c = f.querySelector('.lect-corps');
+    chargeCHP();
+    CH_LUM.l = null;
+    try { CHP.texte = localStorage.getItem('lv_chapelet_texte') === '1'; } catch (_) { CHP.texte = false; }
+    var k = CHP.serie;
+    f.classList.remove('grand');
+    f.classList.add('chapelet');
+    f.querySelector('.lect-sur').textContent = 'En quelques mots';
+    f.querySelector('.lect-titre').textContent = 'Le chapelet';
+    f.querySelector('.lect-vv').textContent = 'aujourd’hui, les mystères ' + serieDuJour();
+    var h = '<div class="chv"><div class="ch-ongs" role="tablist" aria-label="Les mystères">';
+    SERIES.forEach(function (s) { h += '<button type="button" class="ch-ong' + (s === k ? ' on' : '') + '" role="tab" aria-selected="' + (s === k) + '" data-serie="' + s + '">' + cap(s) + '</button>'; });
+    h += '</div><button type="button" class="ch-chap" aria-label="Grain suivant">' + dessinChapelet() + '</button>'
+      + '<div class="chv-bas"><button type="button" class="ch-prec" aria-label="Grain précédent">' + IC_CHEVG + '</button><div class="ch-txt" aria-live="polite"></div><button type="button" class="ch-suiv" aria-label="Grain suivant">' + IC_CHEVD2 + '</button></div>'
+      + '</div>';
+    h += '<div class="chv-aide-page" hidden><p class="pr-intro">' + esc(CH_INTRO) + '</p><p class="chv-prier"><button type="button" class="chv-retour">Prier le chapelet' + IC_CHEVD + '</button></p>'
+      + '<section class="ps-jour ch-sec"><h3 class="ps-j ch-mys-t">Les mystères ' + k + '</h3><div class="ch-mys">' + mysteres(k) + '</div></section>'
+      + '<section class="ps-jour ch-sec"><h3 class="ps-j">Comment le prier</h3><ol class="ch-etapes">' + CH_ETAPES.map(function (e) { return '<li>' + esc(e) + '</li>'; }).join('') + '</ol>'
+      + '<p class="ch-doux">' + esc('Sans chapelet sous la main, on compte les Je vous salue Marie sur ses doigts. Le Saint-Siège présente aussi une autre ouverture, celle de l’usage romain : après le signe de croix, « Dieu, viens à mon aide. Seigneur, à notre secours », puis le Gloire au Père ; à la fin, on peut ajouter les litanies de Lorette.') + '</p></section>'
+      + '<section class="ps-jour ch-sec"><h3 class="ps-j">Les prières</h3>' + PR_LISTE.map(function (p) { return '<h4 class="ch-pt">' + esc(PR_NOM[p]) + '</h4>' + prTexte(p); }).join('') + '</section>'
+      + '<p class="lect-source ch-source">Notre Père et Credo du Missel romain (2021) ; Salut, ô Reine du site du Saint-Siège ; versets de la Bible du site, traduction Chérubin.</p></div>';
+    c.innerHTML = h;
+    ecouteZones(f);
+    if (!f.getAttribute('data-ch')) {
+      f.setAttribute('data-ch', '1');
+      /* au clavier, les flèches font avancer ou reculer d'un grain */
+      f.addEventListener('keydown', function (e) {
+        var g = f.querySelector('.chv');
+        if (!g || g.hidden || !f.classList.contains('on') || !f.classList.contains('chapelet')) return;
+        if (e.key === 'ArrowRight') { e.preventDefault(); pasChapelet(g, 1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); pasChapelet(g, -1); }
+      });
+    }
+    typoTexte(f);
+    aideChapelet(f, aide);
+    f.classList.add('on');
+    f.scrollTop = 0;
+    document.documentElement.style.overflow = 'hidden';
+    f.querySelector('.lect-x').focus();
+  }
+  /* le chapelet sur l'accueil : un petit bloc dans la colonne de droite, son
+     « i » à côté du titre pour l'explication (affiche),
+     sous « Aujourd'hui dans l'Église », pour ne pas prendre de place
+     (Emmanuel : « il prend trop d'espace ») ; le petit dessin, les mystères
+     du jour et « Prier le chapelet › » écrit en crème (Emmanuel l'a
+     préféré à un bouton) ; tout le bloc se touche */
+  function blocChapelet() {
+    return '<button type="button" class="chap lit-chapelet">' + dessinChapelet() + '<span class="chap-t"><span class="chap-jour">Aujourd’hui, les mystères ' + serieDuJour() + '</span>'
+      + '<span class="chap-prier">Prier le chapelet' + IC_CHEVD + '</span></span></button>';
   }
   function fermeLecture() {
     var f = document.querySelector('.lect-vue');
@@ -1382,6 +1829,7 @@
        normale ailleurs, l'office du moment compris (l'Angélus, lui, reste
        à 110 %) */
     f.classList.toggle('grand', !!b.closest('.lit-vie') || k === 'psautier');
+    f.classList.remove('chapelet', 'aide');
     f.querySelector('.lect-sur').textContent = 'En quelques mots';
     f.querySelector('.lect-titre').textContent = typo(k.indexOf('rang:') === 0 ? k.slice(5) : (TITRES_MOTS[k] || b.textContent));
     f.querySelector('.lect-vv').textContent = '';
@@ -1441,8 +1889,8 @@
     ROM_PS.forEach(function (r, i) { h += '<button type="button" class="an-ong ps-ong' + (i === sem ? ' on' : '') + '" role="tab" aria-selected="' + (i === sem) + '" data-sem="' + i + '" aria-label="Semaine ' + r + '"><span class="ps-sm">Semaine </span>' + r + '</button>'; });
     z.innerHTML = h + '</div><div class="ps-sem">' + psSemaine(sem) + '</div>';
   }
-  /* les onglets du psautier, les mois des dimanches et les références à
-     ouvrir dans la Bible */
+  /* les onglets du psautier et du chapelet, les mois des dimanches et les
+     références à ouvrir dans la Bible */
   function ecouteZones(f) {
     if (!f.getAttribute('data-ps')) {
       f.setAttribute('data-ps', '1');
@@ -1456,6 +1904,19 @@
           zz.querySelector('.ps-sem').innerHTML = psSemaine(i);
           return;
         }
+        var co = t.closest('.ch-ong');
+        if (co) { serieChapelet(f, co.getAttribute('data-serie')); return; }
+        var cg = t.closest('.ch-suiv,.ch-chap,.ch-prec');
+        if (cg) { pasChapelet(f.querySelector('.chv'), cg.classList.contains('ch-prec') ? -1 : 1); return; }
+        if (t.closest('.ch-nomb')) {
+          CHP.texte = !CHP.texte;
+          try { localStorage.setItem('lv_chapelet_texte', CHP.texte ? '1' : '0'); } catch (_) {}
+          guideChapelet(f.querySelector('.chv'));
+          return;
+        }
+        if (t.closest('.chv-retour')) { aideChapelet(f, false); return; }
+        var cl = t.closest('.ch-lire');
+        if (cl && window.LVBible && window.LVBible.ouvre) { window.LVBible.ouvre(cl.getAttribute('data-ref')); return; }
         var rl = t.closest('.rg-lien');
         if (rl) { montreExpl(rl); return; }
         var dm = t.closest('.dim-mois');
@@ -1509,8 +1970,8 @@
     if (auj) h += '<nav class="lit-jour" aria-label="Les offices de la journée">' + friseJour(j) + '</nav>';
     h += '<section class="lit-bloc lit-saint" hidden></section>';
 
-    /* au milieu : la méditation, et à côté les lectures de la messe et la
-       vie de l'Église */
+    /* au milieu : la méditation, et à côté les lectures de la messe, la
+       vie de l'Église et le chapelet */
     h += '<div class="lit-milieu">';
     h += MEDSEC ? '<div class="lit-med-place"></div>'
       : '<section class="lit-bloc lit-bloc-med"><h2 class="lit-titre med-quand">Méditation du jour</h2>'
@@ -1520,7 +1981,7 @@
       + bloc(auj ? 'Aujourd’hui dans l’Église' : 'Ce jour-là dans l’Église', viePratique(d, j, auj).map(function (x) {
         var k = cleVie(x);
         return k ? '<p class="lit-pt">' + exBtn(esc(typo(x)), k) + '</p>' : '<p class="lit-pt">' + esc(typo(x)) + '</p>';
-      }).join('') + (intent ? ligneIntention(intent, d) : ''), 'lit-vie') + '</div>';
+      }).join('') + (intent ? ligneIntention(intent, d) : ''), 'lit-vie') + (auj ? bloc('Le chapelet<button type="button" class="chap-i" aria-haspopup="dialog" aria-label="Ce qu’est le chapelet et comment le prier">' + IC_INFO + '</button>', blocChapelet(), 'lit-chap') : '') + '</div>';
     h += '</div>';
 
     /* en bas : vers quoi marche le temps présent, et les trois grandes
@@ -1532,6 +1993,7 @@
     Z.setAttribute('data-jour', cle(t));
     Z.setAttribute('data-vu', cle(d));
     centreJour();
+    placeTrait();
     lectures(d);
     saint(d, auj);
     if (MEDSEC) { var pl = Z.querySelector('.lit-med-place'); if (pl) pl.parentNode.replaceChild(MEDSEC, pl); }
@@ -1635,6 +2097,8 @@
     if (!t) return;
     if (t.closest('.lit-an')) { ouvreAn('temps', 'ici'); return; }
     if (t.closest('.lit-priere')) { ouvrePriere(jour(VU) && jour(VU).s === 'PA'); return; }
+    if (t.closest('.chap-i')) { ouvreChapelet(true); return; }
+    if (t.closest('.lit-chapelet')) { ouvreChapelet(); return; }
     var eb = t.closest('[data-ex]');
     if (eb) { montreExpl(eb); return; }
     var so = t.closest('.saint-ong');
