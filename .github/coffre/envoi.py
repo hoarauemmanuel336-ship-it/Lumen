@@ -46,6 +46,12 @@ netlify/edge-functions/fichiers.js).
   méditations des jours qu'elle nomme (« jours »), leur voix et leurs
   essais compris, et les retire du journal : elle sert quand Emmanuel
   demande de supprimer des méditations parues.
+· Une entrée « bilan », sans fichier, garde ce qu'une tâche du soir a
+  fait (documentation/tache-du-soir.md) : « jour » (le jour visé),
+  « qui » (« emmanuel » ou « relais »), « meditation » et « saint », une
+  phrase chacun. Le robot y joint l'heure et le range dans
+  meditations/bilans/AAAA-MM-JJ-qui.json, que la demande d'espèce
+  « bilan » relit depuis n'importe quel compte.
 · Une entrée « meditation-reglages », sans fichier, remet les méditations
   en route (« pause » : false) ou les met en pause, comme l'interrupteur de
   « Mon compte ».
@@ -247,6 +253,18 @@ def main():
                     sys.exit(f'« {j} » : un jour s’écrit AAAA-MM-JJ.')
                 effaces.append(j)
             continue
+        if e.get('espece') == 'bilan':
+            j, qui = str(e.get('jour', '')), str(e.get('qui', ''))
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', j):
+                sys.exit(f'« {j} » : un jour s’écrit AAAA-MM-JJ.')
+            if qui not in ('emmanuel', 'relais'):
+                sys.exit(f'« {qui} » : un bilan vient de « emmanuel » ou de « relais ».')
+            b = os.path.join(tempfile.mkdtemp(), 'bilan.json')
+            json.dump({'jour': j, 'qui': qui, 'quand': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
+                       'meditation': str(e.get('meditation', ''))[:500], 'saint': str(e.get('saint', ''))[:500]},
+                      open(b, 'w', encoding='utf-8'), ensure_ascii=False)
+            places.append((b, f'meditations/bilans/{j}-{qui}.json'))
+            continue
         if e.get('espece') == 'meditation-reglages':
             pause = bool(e.get('pause'))
             continue
@@ -293,7 +311,7 @@ def main():
             if e.get('prolonger'):
                 prolonge = (datetime.date.fromisoformat(nom[:10]) + datetime.timedelta(days=1)).isoformat()
         else:
-            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « diagramme », « video », « meditation » ou « saint »)')
+            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « diagramme », « video », « meditation », « saint » ou « bilan »)')
     for j in effaces:
         for cle in (f'meditations/{j}.json', f'meditations/{j}.mp3', f'meditations/essais/{j}.json'):
             if existe(cle):

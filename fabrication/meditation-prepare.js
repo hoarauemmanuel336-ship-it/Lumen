@@ -8,7 +8,9 @@
    contre la Chérubin, vérifie que le texte affiché dit mot pour mot ce que
    dit la voix, et écrit le fichier que le robot range dans le
    coffre : envoi/AAAA-MM-JJ.json et envoi/envoi.json.
-   Usage : node fabrication/meditation-prepare.js brouillon.json
+   Usage : node fabrication/meditation-prepare.js brouillon.json [relais]
+   (« relais » quand la tâche tourne sur le compte du collaborateur : la
+   méditation dit alors quelle plume l'a écrite)
    Le brouillon : { "date", "titre", "sujet", "resume", "texte_lu", "texte_ecrit" }.
    ============================================================ */
 const fs = require('fs');
@@ -97,7 +99,7 @@ const m = {
   texteLu: brouillon.texte_lu.trim(),
   audio: false,
   duree: 0,
-  modele: 'Claude, abonnement d’Emmanuel',
+  modele: process.argv[3] === 'relais' ? 'Claude, relais du collaborateur' : 'Claude, abonnement d’Emmanuel',
 };
 fs.mkdirSync('envoi', { recursive: true });
 fs.writeFileSync(path.join('envoi', m.date + '.json'), JSON.stringify(m));

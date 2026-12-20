@@ -14,6 +14,8 @@ Le genre est « fete » quand la célébration principale est une fête du Seign
 
 ## Ce que fait la tâche
 
+La tâche suit la consigne commune aux deux comptes, `documentation/tache-du-soir.md`, qui envoie ici pour la notice.
+
 1. **Le jour.** La date du lendemain à La Réunion (fuseau `Indian/Reunion`), et sa célébration dans le calendrier du site. Sans notice ce jour-là, la tâche s'arrête ici. Sinon, elle regarde si la notice est déjà dans le coffre : elle pousse une branche `demande/saint-verif-AAAA-MM-JJ` qui porte `demande/demande.json`, `{"espece": "saint", "titres": ["AAAA-MM-JJ"]}`, et attend que le robot dépose `recu/fiches.json`. Si la notice y est (le fichier est dans `recu/`), une autre plume l'a déjà écrite : la tâche s'arrête.
 
 2. **L'écriture.** Pour chaque célébration du jour, la principale en premier, une notice de cinq ou six phrases, lisible en une minute par quelqu'un qui découvre le saint ou la fête :

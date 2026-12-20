@@ -249,6 +249,8 @@ export default async (req, context) => {
   try { await fabrique(jour, base); }
   catch (e) { raison = (e instanceof Arret ? e.raison : 'erreur') + (e && e.message && e.message !== e.raison ? ' (' + String(e.message).slice(0, 200) + ')' : ''); }
   console.log('Saint du ' + jour + ' : ' + raison);
+  /* le bilan de l'API, à côté de ceux des tâches du soir (documentation/tache-du-soir.md) */
+  await ecrit('meditations/bilans/' + jour + '-api-saint.json', JSON.stringify({ jour, qui: 'api', quand: new Date().toISOString(), saint: raison === 'ok' ? 'notice écrite par l’API' : 'arrêt : ' + raison })).catch(() => {});
 };
 
 export const config = { background: true, path: '/api/saint-fabrique' };

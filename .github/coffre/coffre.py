@@ -30,6 +30,15 @@ def efface(cle):
     aws('s3', 'rm', f's3://{COFFRE}/{cle}', '--only-show-errors')
 
 
+def liste(prefixe):
+    """les clés du coffre qui commencent par ce préfixe"""
+    point = os.environ.get('R2_ENDPOINT', '')
+    r = subprocess.run(['aws', '--endpoint-url', point, 's3', 'ls', f's3://{COFFRE}/{prefixe}'], capture_output=True, text=True)
+    sortie = r.stdout if r.returncode == 0 else ''
+    dossier = prefixe.rsplit('/', 1)[0] + '/' if '/' in prefixe else ''
+    return [dossier + l.split()[-1] for l in sortie.splitlines() if l.strip() and not l.strip().startswith('PRE')]
+
+
 def existe(cle):
     """vrai si le coffre a déjà un fichier à cette clé"""
     point = os.environ.get('R2_ENDPOINT', '')

@@ -324,6 +324,7 @@ async function fabrique(jour, etat) {
       modele: MODELE,
     };
     await ecritJson(jour + '.json', m);
+    etat.ecrite = true;
   }
 
   if (c && c.reste < m.texteLu.length) throw new Arret('credits-eleven');
@@ -368,6 +369,14 @@ export default async (req) => {
   }
   console.log('Méditation du ' + jour + ' : ' + etat.raison + (etat.detail ? ' (' + etat.detail + ')' : ''));
   await ecritJson('etat.json', etat).catch(() => {});
+  /* le bilan de l'API, à côté de ceux des tâches du soir
+     (documentation/tache-du-soir.md) : quand elle a écrit la méditation
+     elle-même, ou quand elle s'est arrêtée ; lire seulement la voix d'une
+     méditation préparée par une tâche ne change pas de plume */
+  if (etat.ecrite || etat.raison !== 'ok') {
+    const phrase = etat.raison === 'ok' ? 'écrite par l’API' : 'arrêt : ' + etat.raison + (etat.detail ? ' (' + etat.detail + ')' : '');
+    await ecritJson('bilans/' + jour + '-api-meditation.json', { jour, qui: 'api', quand: etat.quand, meditation: phrase }).catch(() => {});
+  }
 };
 
 export const config = { background: true, path: '/api/meditation-fabrique' };

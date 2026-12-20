@@ -22,7 +22,12 @@ recu/fiches.json qui dit lesquels ont été trouvés.
 · Notices du saint ou de la fête (espèce « saint ») : « titres » nomme des
   jours (AAAA-MM-JJ) ; le robot dépose la notice de chaque jour qui en a
   une, pour qu'une tâche du soir sache si le jour est déjà fait
-  (documentation/saints.md). Une notice absente est dite introuvable."""
+  (documentation/saints.md). Une notice absente est dite introuvable.
+· Bilans de la tâche du soir (espèce « bilan ») : « titres » nomme des
+  jours (AAAA-MM-JJ) ; le robot dépose tous les bilans de chaque jour,
+  ceux de la tâche d'Emmanuel, du relais et de l'API, pour que n'importe
+  quel compte voie qui a écrit la méditation et la notice du saint, ou
+  pourquoi une plume s'est arrêtée (documentation/tache-du-soir.md)."""
 import gzip, json, os, sys
 from coffre import recoit
 
@@ -67,15 +72,24 @@ elif espece == 'saint':
         if re.fullmatch(r'\d{4}-\d{2}-\d{2}', tl) and existe(f'saints/{n}'):
             return [n]
         return []
+elif espece == 'bilan':
+    dossier = 'meditations/bilans'
+    import re
+    from coffre import liste
+
+    def cherche(tl):
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', tl):
+            return []
+        return [c.rsplit('/', 1)[1] for c in liste(f'meditations/bilans/{tl}-') if c.endswith('.json')]
 else:
-    sys.exit(f'Espèce inconnue : {espece} (« cours », « diagramme », « video », « meditation » ou « saint »)')
+    sys.exit(f'Espèce inconnue : {espece} (« cours », « diagramme », « video », « meditation », « saint » ou « bilan »)')
 
 os.makedirs('recu', exist_ok=True)
 voulus, introuvables = [], []
 for t in demande.get('titres') or []:
     noms = cherche(t.casefold().strip())
-    if len(noms) == 1:
-        voulus.append(noms[0])
+    if len(noms) == 1 or (noms and espece == 'bilan'):
+        voulus += noms
     elif noms:
         introuvables.append(t + ' (plusieurs fichiers : ' + ' ; '.join(noms) + ')')
     else:

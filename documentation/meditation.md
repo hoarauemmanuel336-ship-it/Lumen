@@ -12,6 +12,8 @@ Le robot du coffre refuse une seconde méditation pour le même jour : deux plum
 
 ## Ce que fait la tâche programmée
 
+La consigne de la tâche, la même sur les deux comptes, est `documentation/tache-du-soir.md` : elle envoie ici pour la méditation, et chaque soir, chaque plume y laisse son bilan.
+
 La tâche suit ces étapes, dans l'ordre, qu'elle tourne sur le compte d'Emmanuel ou en relais. Elle travaille dans un clone du dépôt, sans rien changer à `main`, et agit seule : Emmanuel l'a autorisée à envoyer sa méditation au coffre sans attendre son accord, et le relais de même.
 
 1. **Le jour.** Elle calcule la date du lendemain à La Réunion (fuseau `Indian/Reunion`), au format AAAA-MM-JJ.
@@ -32,7 +34,7 @@ La tâche suit ces étapes, dans l'ordre, qu'elle tourne sur le compte d'Emmanue
 
 6. **Humaniser, en tout dernier.** La tâche relit le brouillon avec la skill humaniser (`ia/humaniser.md`, la copie que garde le dépôt), en suivant la fonction `consigneRelecture()` de la fabrique : les deux textes restent le même texte, les versets restent mot pour mot.
 
-7. **La mise en forme.** `node fabrication/meditation-prepare.js brouillon.json` donne au texte la typographie du site, vérifie la longueur, chaque citation contre la Chérubin et que le texte affiché dit mot pour mot ce que dit la voix, et écrit `envoi/AAAA-MM-JJ.json` et `envoi/envoi.json`. Une faute signalée se corrige dans le brouillon, puis la commande se relance.
+7. **La mise en forme.** `node fabrication/meditation-prepare.js brouillon.json` (suivi de `relais` sur le compte du collaborateur, pour que la méditation dise quelle plume l'a écrite) donne au texte la typographie du site, vérifie la longueur, chaque citation contre la Chérubin et que le texte affiché dit mot pour mot ce que dit la voix, et écrit `envoi/AAAA-MM-JJ.json` et `envoi/envoi.json`. Une faute signalée se corrige dans le brouillon, puis la commande se relance.
 
 8. **L'envoi.** La tâche pousse une branche `envoi/meditation-AAAA-MM-JJ` qui porte le dossier `envoi/`. Le robot range la méditation dans `meditations/` du coffre, puis supprime la branche. Il la refuse si le jour a déjà sa méditation : celle de l'API n'est jamais remplacée.
 

@@ -39,6 +39,11 @@ async function nettoie() {
     const d = (f.cle.match(/(\d{4}-\d{2}-\d{2})\.(json|mp3)$/) || [])[1];
     if (d && d < premier) await efface(f.cle);
   }
+  /* les bilans des plumes (documentation/tache-du-soir.md) suivent le même an */
+  for (const f of await liste(DOSSIER + 'bilans/')) {
+    const d = (f.cle.match(/bilans\/(\d{4}-\d{2}-\d{2})-/) || [])[1];
+    if (d && d < premier) await efface(f.cle);
+  }
   /* les notices du saint ou de la fête du jour suivent le même an */
   for (const f of await liste('saints/')) {
     const d = (f.cle.match(/(\d{4}-\d{2}-\d{2})(?:-\d+)?\.(json|jpg|png)$/) || [])[1];
