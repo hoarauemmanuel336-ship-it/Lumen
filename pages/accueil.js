@@ -579,47 +579,50 @@
     f.querySelector('.lect-x').focus();
   }
   /* ── le chapelet ──
-     « Chapelet », sur la frise de la journée, porte sous son nom les mystères
-     du jour et ouvre en pleine page, comme l'Angélus : ce qu'est le chapelet,
-     les quatre séries de mystères en onglets (celle du jour ouverte), puis la
-     façon de le dire et le texte de chaque prière, celui en usage dans
-     l'Église de France. Chaque mystère a son verset, cité mot pour mot depuis
-     la Chérubin, et son passage, qu'un toucher ouvre dans l'onglet Bible.
-     La répartition des séries dans la semaine est celle que propose saint
-     Jean-Paul II (Rosarium Virginis Mariae, 38). */
+     Les quatre séries de mystères, chacune avec les jours où on la prie, ce
+     qu'elle contemple, et ses cinq mystères : leur nom, le passage de
+     l'Évangile qui les raconte (qu'un toucher ouvre dans l'onglet Bible) et
+     plusieurs versets pris dans ce récit, cités mot pour mot depuis la
+     Chérubin ; le site en montre un par jour, à tour de rôle (Emmanuel :
+     « il faudra changer de temps en temps »), le même toute la journée
+     (versetDuJour). La répartition des séries dans la semaine est celle que
+     propose saint Jean-Paul II (Rosarium Virginis Mariae, 38). */
   var CHAPELET = {
     joyeux: {
-      jours: 'Le lundi et le samedi', dit: 'L’enfance de Jésus, de l’annonce de l’ange à Marie jusqu’au jour où ses parents le retrouvent au Temple.',
-      m: [['L’Annonciation', 'Luc 1:26-38', 'Marie dit alors : “Voici la servante du Seigneur ; qu’il m’advienne selon ta parole.” Et l’ange la quitta.', 'Luc 1:38'],
-        ['La Visitation', 'Luc 1:39-56', 'Comment m’est-il donné que la mère de mon Seigneur vienne jusqu’à moi ?', 'Luc 1:43'],
-        ['La Nativité', 'Luc 2:1-20', 'Or, pendant qu’ils étaient là, arriva le jour où elle devait enfanter, et elle mit au monde son fils premier-né. Elle l’enveloppa de langes et le coucha dans une mangeoire, car il n’y avait pas de place pour eux dans la salle des hôtes.', 'Luc 2:6-7'],
-        ['La Présentation de Jésus au Temple', 'Luc 2:22-40', '“Maintenant, ô Maître souverain, tu laisses ton serviteur s’en aller en paix, selon ta parole, car mes yeux ont vu ton salut, que tu as préparé à la face de tous les peuples : lumière pour éclairer les nations, et gloire d’Israël, ton peuple.”', 'Luc 2:29-32'],
-        ['Le Recouvrement de Jésus au Temple', 'Luc 2:41-52', 'Il leur répondit : “Pourquoi me cherchiez-vous ? Ne saviez-vous pas qu’il me faut être chez mon Père ?”', 'Luc 2:49']]
+      jours: "Le lundi et le samedi", dit: "L’enfance de Jésus, de l’annonce de l’ange à Marie jusqu’au jour où ses parents le retrouvent au Temple.",
+      m: [
+        ["L’Annonciation", "Luc 1:26-38", [["Marie dit alors : “Voici la servante du Seigneur ; qu’il m’advienne selon ta parole.” Et l’ange la quitta.", "Luc 1:38"], ["L’ange entra chez elle et lui dit : “Réjouis-toi, comblée de grâce : le Seigneur est avec toi.”", "Luc 1:28"], ["Voici que tu concevras dans ton sein et enfanteras un fils, et tu lui donneras le nom de Jésus.", "Luc 1:31"], ["Le sixième mois, l’ange Gabriel fut envoyé par Dieu dans une ville de Galilée appelée Nazareth, auprès d’une vierge accordée en mariage à un homme de la maison de David, nommé Joseph ; et le nom de la vierge était Marie.", "Luc 1:26-27"]]],
+        ["La Visitation", "Luc 1:39-56", [["Comment m’est-il donné que la mère de mon Seigneur vienne jusqu’à moi ?", "Luc 1:43"], ["Or, quand Élisabeth entendit la salutation de Marie, l’enfant tressaillit dans son sein, et Élisabeth fut remplie de l’Esprit Saint.", "Luc 1:41"], ["En ces jours-là, Marie partit et se rendit en hâte vers la région montagneuse, dans une ville de Juda. Elle entra chez Zacharie et salua Élisabeth.", "Luc 1:39-40"]]],
+        ["La Nativité", "Luc 2:1-20", [["Or, pendant qu’ils étaient là, arriva le jour où elle devait enfanter, et elle mit au monde son fils premier-né. Elle l’enveloppa de langes et le coucha dans une mangeoire, car il n’y avait pas de place pour eux dans la salle des hôtes.", "Luc 2:6-7"], ["“Gloire à Dieu au plus haut des cieux, et paix sur la terre aux hommes qu’il aime !”", "Luc 2:14"], ["Et le Verbe s’est fait chair, il a dressé sa tente parmi nous, et nous avons contemplé sa gloire, la gloire qu’il tient du Père comme Fils unique, plein de grâce et de vérité.", "Jean 1:14"], ["Quant à Marie, elle gardait tous ces événements et les méditait dans son cœur.", "Luc 2:19"]]],
+        ["La Présentation de Jésus au Temple", "Luc 2:22-40", [["“Maintenant, ô Maître souverain, tu laisses ton serviteur s’en aller en paix, selon ta parole, car mes yeux ont vu ton salut, que tu as préparé à la face de tous les peuples : lumière pour éclairer les nations, et gloire d’Israël, ton peuple.”", "Luc 2:29-32"], ["Siméon les bénit et dit à Marie, sa mère : “Voici que cet enfant est établi pour la chute et le relèvement de beaucoup en Israël, et pour être un signe de contradiction, et toi-même, une épée te transpercera l’âme, afin que soient dévoilées les pensées de bien des cœurs.”", "Luc 2:34-35"], ["Or il y avait à Jérusalem un homme du nom de Siméon. C’était un homme juste et pieux, qui attendait la consolation d’Israël, et l’Esprit Saint était sur lui.", "Luc 2:25"], ["Puis, quand arriva le temps de leur purification, selon la Loi de Moïse, ils portèrent l’enfant à Jérusalem pour le présenter au Seigneur, comme il est écrit dans la Loi du Seigneur : “Tout garçon, premier fruit du sein maternel, sera consacré au Seigneur.”", "Luc 2:22-23"]]],
+        ["Le Recouvrement de Jésus au Temple", "Luc 2:41-52", [["Il leur répondit : “Pourquoi me cherchiez-vous ? Ne saviez-vous pas qu’il me faut être chez mon Père ?”", "Luc 2:49"], ["C’est au bout de trois jours qu’ils le trouvèrent dans le Temple, assis au milieu des maîtres, à les écouter et à les interroger.", "Luc 2:46"], ["Il descendit alors avec eux et revint à Nazareth, et il leur était soumis. Sa mère gardait tous ces événements dans son cœur.", "Luc 2:51"], ["Et Jésus grandissait en sagesse, en taille et en grâce, devant Dieu et devant les hommes.", "Luc 2:52"]]]]
     },
     lumineux: {
-      jours: 'Le jeudi', dit: 'La vie publique de Jésus, de son baptême au dernier repas avec ses disciples. Saint Jean-Paul II a ajouté ces mystères en 2002.',
-      m: [['Le Baptême de Jésus au Jourdain', 'Matthieu 3:13-17', 'Et voici qu’une voix venue des cieux disait : “Celui-ci est mon Fils bien-aimé, en qui je me complais.”', 'Matthieu 3:17'],
-        ['Les noces de Cana', 'Jean 2:1-12', 'Sa mère dit aux serviteurs : “Faites tout ce qu’il vous dira.”', 'Jean 2:5'],
-        ['L’annonce du Royaume de Dieu', 'Marc 1:14-15', 'Il disait : “Le temps est accompli, et le règne de Dieu s’est approché. Convertissez-vous et croyez à l’Évangile.”', 'Marc 1:15'],
-        ['La Transfiguration', 'Luc 9:28-36', 'De la nuée vint une voix : “Celui-ci est mon Fils, l’Élu : écoutez-le !”', 'Luc 9:35'],
-        ['L’institution de l’Eucharistie', 'Luc 22:14-20', 'Puis il prit du pain, rendit grâce, le rompit et le leur donna, en disant : “Ceci est mon corps, donné pour vous. Faites cela en mémoire de moi.”', 'Luc 22:19']]
+      jours: "Le jeudi", dit: "La vie publique de Jésus, de son baptême au dernier repas avec ses disciples. Saint Jean-Paul II a ajouté ces mystères en 2002.",
+      m: [
+        ["Le Baptême de Jésus au Jourdain", "Matthieu 3:13-17", [["Et voici qu’une voix venue des cieux disait : “Celui-ci est mon Fils bien-aimé, en qui je me complais.”", "Matthieu 3:17"], ["Une fois baptisé, Jésus remonta aussitôt de l’eau ; et voici que les cieux s’ouvrirent pour lui : il vit l’Esprit de Dieu descendre comme une colombe et venir sur lui.", "Matthieu 3:16"], ["Mais Jésus lui répondit : “Laisse faire pour l’instant, car il convient que nous accomplissions ainsi toute justice.” Alors Jean le laisse faire.", "Matthieu 3:15"], ["Alors, de la Galilée, Jésus vient au Jourdain, vers Jean, pour se faire baptiser par lui.", "Matthieu 3:13"]]],
+        ["Les noces de Cana", "Jean 2:1-12", [["Sa mère dit aux serviteurs : “Faites tout ce qu’il vous dira.”", "Jean 2:5"], ["Or, le vin vint à manquer. La mère de Jésus lui dit : “Ils n’ont plus de vin.”", "Jean 2:3"], ["Tel fut, à Cana de Galilée, le premier des signes accomplis par Jésus. Il manifesta ainsi sa gloire, et ses disciples crurent en lui.", "Jean 2:11"], ["Jésus dit aux serviteurs : “Remplissez d’eau ces jarres.” Et ils les remplirent jusqu’au bord.", "Jean 2:7"]]],
+        ["L’annonce du Royaume de Dieu", "Marc 1:14-15", [["Il disait : “Le temps est accompli, et le règne de Dieu s’est approché. Convertissez-vous et croyez à l’Évangile.”", "Marc 1:15"], ["À partir de ce moment, Jésus se mit à proclamer : “Convertissez-vous, car le royaume des Cieux s’est approché.”", "Matthieu 4:17"], ["Après que Jean eut été livré, Jésus vint en Galilée proclamer la Bonne Nouvelle de Dieu.", "Marc 1:14"]]],
+        ["La Transfiguration", "Luc 9:28-36", [["De la nuée vint une voix : “Celui-ci est mon Fils, l’Élu : écoutez-le !”", "Luc 9:35"], ["Pendant qu’il priait, l’aspect de son visage devint autre, et son vêtement devint d’une blancheur étincelante.", "Luc 9:29"], ["Environ huit jours après ces paroles, Jésus prit avec lui Pierre, Jean et Jacques, et il gravit la montagne pour prier.", "Luc 9:28"], ["Il fut transfiguré devant eux : son visage resplendit comme le soleil, et ses vêtements devinrent blancs comme la lumière.", "Matthieu 17:2"]]],
+        ["L’institution de l’Eucharistie", "Luc 22:14-20", [["Puis il prit du pain, rendit grâce, le rompit et le leur donna, en disant : “Ceci est mon corps, donné pour vous. Faites cela en mémoire de moi.”", "Luc 22:19"], ["Il leur dit : “J’ai désiré d’un grand désir manger cette Pâque avec vous avant de souffrir. Car, je vous le dis, je ne la mangerai pas avant qu’elle soit accomplie dans le règne de Dieu.”", "Luc 22:15-16"], ["Quand l’heure fut venue, Jésus se mit à table, et les Apôtres avec lui.", "Luc 22:14"]]]]
     },
     douloureux: {
-      jours: 'Le mardi et le vendredi', dit: 'La Passion de Jésus, de son agonie au jardin des Oliviers à sa mort sur la croix.',
-      m: [['L’agonie de Jésus au jardin des Oliviers', 'Luc 22:39-46', '“Père, si tu le veux, éloigne de moi cette coupe. Pourtant, que ce ne soit pas ma volonté qui se fasse, mais la tienne.”', 'Luc 22:42'],
-        ['La flagellation', 'Marc 15:6-15', 'Alors Pilate fit prendre Jésus et le fit flageller.', 'Jean 19:1'],
-        ['Le couronnement d’épines', 'Matthieu 27:27-31', 'Ils tressèrent une couronne d’épines, la posèrent sur sa tête et lui mirent un roseau dans la main droite. Puis, s’agenouillant devant lui, ils se moquaient : “Salut, roi des Juifs !”', 'Matthieu 27:29'],
-        ['Le portement de la croix', 'Luc 23:26-32', 'Portant lui-même sa croix, il sortit vers le lieu dit du Crâne, appelé en hébreu Golgotha.', 'Jean 19:17'],
-        ['La crucifixion et la mort de Jésus', 'Luc 23:33-46', 'Alors Jésus s’écria d’une voix forte : “Père, en tes mains je remets mon esprit.” Et sur ces mots, il rendit le dernier souffle.', 'Luc 23:46']]
+      jours: "Le mardi et le vendredi", dit: "La Passion de Jésus, de son agonie au jardin des Oliviers à sa mort sur la croix.",
+      m: [
+        ["L’agonie de Jésus au jardin des Oliviers", "Luc 22:39-46", [["“Père, si tu le veux, éloigne de moi cette coupe. Pourtant, que ce ne soit pas ma volonté qui se fasse, mais la tienne.”", "Luc 22:42"], ["Saisi d’angoisse, il priait avec plus d’insistance, et sa sueur devint comme des gouttes de sang qui tombaient à terre.", "Luc 22:44"], ["Alors, du ciel, lui apparut un ange qui le fortifiait.", "Luc 22:43"], ["Il leur dit alors : “Mon âme est triste à en mourir. Restez ici et veillez avec moi.”", "Matthieu 26:38"]]],
+        ["La flagellation", "Marc 15:6-15", [["Alors Pilate fit prendre Jésus et le fit flageller.", "Jean 19:1"], ["Pilate, voulant contenter la foule, leur relâcha Barabbas ; et, après avoir fait flageller Jésus, il le livra pour qu’il soit crucifié.", "Marc 15:15"], ["Mais lui, il a été transpercé à cause de nos révoltes, broyé à cause de nos fautes ; le châtiment qui nous rend la paix est tombé sur lui, et c’est par ses blessures que nous sommes guéris.", "Isaïe 53:5"]]],
+        ["Le couronnement d’épines", "Matthieu 27:27-31", [["Ils tressèrent une couronne d’épines, la posèrent sur sa tête et lui mirent un roseau dans la main droite. Puis, s’agenouillant devant lui, ils se moquaient : “Salut, roi des Juifs !”", "Matthieu 27:29"], ["Jésus sortit donc, portant la couronne d’épines et le manteau de pourpre. Et Pilate leur dit : “Voici l’homme.”", "Jean 19:5"], ["Ils le revêtirent d’un manteau de pourpre, tressèrent une couronne d’épines et la lui mirent.", "Marc 15:17"]]],
+        ["Le portement de la croix", "Luc 23:26-32", [["Portant lui-même sa croix, il sortit vers le lieu dit du Crâne, appelé en hébreu Golgotha.", "Jean 19:17"], ["Comme ils l’emmenaient, ils se saisirent d’un certain Simon de Cyrène, qui revenait des champs, et le chargèrent de la croix pour qu’il la porte derrière Jésus.", "Luc 23:26"], ["Une grande foule du peuple le suivait, et des femmes qui se frappaient la poitrine et se lamentaient sur lui.", "Luc 23:27"]]],
+        ["La crucifixion et la mort de Jésus", "Luc 23:33-46", [["Alors Jésus s’écria d’une voix forte : “Père, en tes mains je remets mon esprit.” Et sur ces mots, il rendit le dernier souffle.", "Luc 23:46"], ["Jésus disait : “Père, pardonne-leur, car ils ne savent pas ce qu’ils font.” Puis ils se partagèrent ses vêtements en les tirant au sort.", "Luc 23:34"], ["Quand il eut pris le vinaigre, Jésus dit : “Tout est accompli.” Puis, inclinant la tête, il remit l’esprit.", "Jean 19:30"], ["Voyant sa mère, et près d’elle le disciple qu’il aimait, Jésus dit à sa mère : “Femme, voici ton fils.” Puis il dit au disciple : “Voici ta mère.” Et à partir de cette heure-là, le disciple la prit chez lui.", "Jean 19:26-27"], ["Et il disait : “Jésus, souviens-toi de moi quand tu viendras dans ton royaume.” Jésus lui répondit : “Amen, je te le dis : aujourd’hui, avec moi, tu seras dans le paradis.”", "Luc 23:42-43"]]]]
     },
     glorieux: {
-      jours: 'Le mercredi et le dimanche', dit: 'La Résurrection de Jésus, le don de l’Esprit Saint et la gloire de sa Mère.',
-      m: [['La Résurrection', 'Matthieu 28:1-10', 'Il n’est pas ici, car il est ressuscité, comme il l’avait dit. Venez voir l’endroit où il reposait.', 'Matthieu 28:6'],
-        ['L’Ascension', 'Actes des Apôtres 1:6-11', 'À ces mots, sous leurs yeux, il fut élevé, et une nuée vint le soustraire à leurs regards.', 'Actes des Apôtres 1:9'],
-        ['La Pentecôte', 'Actes des Apôtres 2:1-4', 'Ils furent tous remplis de l’Esprit Saint et se mirent à parler en d’autres langues, selon que l’Esprit leur donnait de s’exprimer.', 'Actes des Apôtres 2:4'],
-        ['L’Assomption de la Vierge Marie', 'Luc 1:39-56', 'Lève-toi, Seigneur, viens au lieu de ton repos, toi et l’arche de ta force !', 'Psaumes 132:8',
-          'L’Écriture ne raconte pas l’Assomption : l’Église la tient de la Tradition, et le pape Pie XII l’a proclamée dogme de foi en 1950. La messe du 15 août lit l’Évangile de la Visitation, et la Tradition voit en Marie l’arche de la nouvelle Alliance.'],
-        ['Le couronnement de la Vierge Marie', 'Apocalypse 12:1-6', 'Un grand signe apparut dans le ciel : une Femme, revêtue du soleil, la lune sous ses pieds, et sur la tête une couronne de douze étoiles.', 'Apocalypse 12:1']]
+      jours: "Le mercredi et le dimanche", dit: "La Résurrection de Jésus, le don de l’Esprit Saint et la gloire de sa Mère.",
+      m: [
+        ["La Résurrection", "Matthieu 28:1-10", [["Il n’est pas ici, car il est ressuscité, comme il l’avait dit. Venez voir l’endroit où il reposait.", "Matthieu 28:6"], ["Vite, elles quittèrent le tombeau, remplies à la fois de crainte et d’une grande joie, et elles coururent porter la nouvelle à ses disciples.", "Matthieu 28:8"], ["Et voici que Jésus vint à leur rencontre et leur dit : “Je vous salue.” Elles s’approchèrent, lui saisirent les pieds et l’adorèrent.", "Matthieu 28:9"], ["Elles trouvèrent la pierre roulée de devant le tombeau. Étant entrées, elles ne trouvèrent pas le corps du Seigneur Jésus.", "Luc 24:2-3"]]],
+        ["L’Ascension", "Actes des Apôtres 1:6-11", [["À ces mots, sous leurs yeux, il fut élevé, et une nuée vint le soustraire à leurs regards.", "Actes des Apôtres 1:9"], ["Or, tandis qu’il les bénissait, il se sépara d’eux et fut emporté au ciel.", "Luc 24:51"], ["Ils l’adorèrent, puis retournèrent à Jérusalem, remplis d’une grande joie ; et ils étaient sans cesse dans le Temple à bénir Dieu.", "Luc 24:52-53"]]],
+        ["La Pentecôte", "Actes des Apôtres 2:1-4", [["Ils furent tous remplis de l’Esprit Saint et se mirent à parler en d’autres langues, selon que l’Esprit leur donnait de s’exprimer.", "Actes des Apôtres 2:4"], ["Soudain, il vint du ciel un bruit pareil à celui d’un violent coup de vent : il remplit toute la maison où ils se tenaient.", "Actes des Apôtres 2:2"], ["Alors leur apparurent des langues qu’on aurait dites de feu ; elles se partageaient, et il s’en posa une sur chacun d’eux.", "Actes des Apôtres 2:3"], ["Quand arriva le jour de la Pentecôte, ils se trouvaient tous ensemble au même endroit.", "Actes des Apôtres 2:1"]]],
+        ["L’Assomption de la Vierge Marie", "Luc 1:39-56", [["Lève-toi, Seigneur, viens au lieu de ton repos, toi et l’arche de ta force !", "Psaumes 132:8"], ["Des filles de rois sont parmi tes dames d’honneur ; à ta droite se tient la reine, parée de l’or d’Ophir.", "Psaumes 45:10"], ["La fille du roi, au-dedans, est toute resplendissante : sa robe est tissée d’or.", "Psaumes 45:14"]], "L’Écriture ne raconte pas l’Assomption : l’Église la tient de la Tradition, et le pape Pie XII l’a proclamée dogme de foi en 1950. La liturgie du 15 août lit l’Évangile de la Visitation et chante le Psaume 45, où la reine se tient à la droite du roi ; la Tradition voit aussi en Marie l’arche de la nouvelle Alliance."],
+        ["Le couronnement de la Vierge Marie", "Apocalypse 12:1-6", [["Un grand signe apparut dans le ciel : une Femme, revêtue du soleil, la lune sous ses pieds, et sur la tête une couronne de douze étoiles.", "Apocalypse 12:1"], ["“Qui est celle-ci, qui se lève comme l’aurore, belle comme la lune, éclatante comme le soleil, redoutable comme des troupes rangées ?”", "Cantique des cantiques 6:10"]]]]
     }
   };
   var SERIES = ['joyeux', 'lumineux', 'douloureux', 'glorieux'];
@@ -655,13 +658,20 @@
   function mysteres(k) {
     var s = CHAPELET[k], h = '<p class="ch-jours"><span class="ch-quand">' + esc(s.jours) + '.</span> ' + esc(s.dit) + '</p><ol class="ch-l">';
     s.m.forEach(function (x, i) {
-      h += '<li class="ch-m"><span class="ch-num" aria-hidden="true">' + (i + 1) + '</span><div class="ch-c"><h3 class="ch-nom">' + esc(x[0]) + '</h3>' + versetMystere(x) + '</div></li>';
+      h += '<li class="ch-m"><span class="ch-num" aria-hidden="true">' + (i + 1) + '</span><div class="ch-c"><h3 class="ch-nom">' + esc(x[0]) + '</h3>' + versetMystere(x, i) + '</div></li>';
     });
     return h + '</ol>';
   }
-  function versetMystere(x) {
-    return (x[4] ? '<p class="ch-note">' + esc(x[4]) + '</p>' : '')
-      + '<p class="ch-v"><em>«' + NB + esc(x[2]) + NB + '»</em> <strong>' + esc(x[3]) + '</strong></p>'
+  /* le verset du jour d'un mystère : chaque jour le suivant de sa liste,
+     décalé d'un mystère à l'autre pour que tous ne changent pas ensemble */
+  function versetDuJour(x, i) {
+    var d = new Date(), n = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+    return x[2][(n + (i || 0)) % x[2].length];
+  }
+  function versetCite(v) { return '<p class="ch-v"><em>«' + NB + esc(v[0]) + NB + '»</em> <strong>' + esc(v[1]) + '</strong></p>'; }
+  function versetMystere(x, i) {
+    return (x[3] ? '<p class="ch-note">' + esc(x[3]) + '</p>' : '')
+      + versetCite(versetDuJour(x, i))
       + '<button type="button" class="ch-lire" data-ref="' + esc(x[1]) + '">Lire ' + esc(x[1]) + IC_CHEVD + '</button>';
   }
 
@@ -893,7 +903,7 @@
     else if (e.t === 'mys') {
       var x = s.m[e.d];
       sur = 'À annoncer'; rang = ORD[e.d] + ' mystère ' + CHP.serie + ' :'; nom = x[0];
-      plus = '<p class="ch-amed">À méditer</p><p class="ch-v"><em>«' + NB + esc(x[2]) + NB + '»</em> <strong>' + esc(x[3]) + '</strong></p><p class="ch-puis">Un instant de silence, puis le Notre Père</p>';
+      plus = '<p class="ch-amed">À méditer</p>' + versetCite(versetDuJour(x, e.d)) + '<p class="ch-puis">Un instant de silence, puis le Notre Père</p>';
       txt = prTexte('np');
     }
     else { sur = 'Sur la médaille'; nom = 'Salut, ô Reine'; txt = prTexte('salve'); }
