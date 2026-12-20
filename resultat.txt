@@ -1,0 +1,9 @@
+== 48-la-passion
+HTTP/2 200 
+content-length: 57816394
+mots 6887 dernier 2408.5 Nostra 
+== 81-la-conscience
+HTTP/2 200 
+content-length: 36938085
+mots 4319 dernier 1537.8  laxisme
+[[124.64, 'Deutéronome'], [141.5, 'Deutéronome\xa06:4-5', 'r'], [868.64, 'Deutéronome'], [882.82, 'Deutéronome\xa07:7-8', 'r']]
