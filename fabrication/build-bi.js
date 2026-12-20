@@ -1151,6 +1151,9 @@ function diagrammesDuParcours() {
     const P = a.parties || [];
     if (!Array.isArray(P) || P.some((x, i) => !Array.isArray(x) || typeof x[1] !== 'string' || !x[1] || !(x[0] >= 0) || x[0] >= a.duree || (i && x[0] <= P[i - 1][0])) || (P.length && P[0][0] !== 0))
       throw new Error('audios : parties mal formées, ' + a.fichier);
+    /* l'audio qui a son texte (contenu/audios/) le dit à la page, qui montre
+       ainsi le bouton du plein écran dès l'ouverture, sans attendre le texte */
+    if (fs.existsSync(CONTENU + 'audios/' + a.fichier.replace(/\.mp3$/, '.json'))) a.texte = true;
   }
   return d;
 }

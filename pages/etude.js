@@ -2314,7 +2314,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       +'<div class="et-au-piste"><div class="et-au-bw"><span class="et-au-mq">'+marques+'</span><input type="range" class="et-au-barre" min="0" max="'+Math.round(duree)+'" step="1" value="0" aria-label="Avancer dans l’audio"></div>'
       +'<span class="et-au-temps"><span class="et-au-t et-au-ici">0:00</span><span class="et-au-t et-au-nom"></span><span class="et-au-t et-au-tout">'+minAu(duree)+'</span></span></div>'
       +'<button type="button" class="et-au-ic et-au-tele" aria-label="Télécharger ou garder l’audio" title="Télécharger" aria-haspopup="dialog">'+IC_AU_TELE+'<span class="et-au-coche" aria-hidden="true">'+IC_AU_OK+'</span></button>'
-      +'<button type="button" class="et-au-ic et-au-plein" aria-label="Plein écran" title="Plein écran" hidden>'+IC_AU_PLEIN+'</button>'
+      +'<button type="button" class="et-au-ic et-au-plein" aria-label="Plein écran" title="Plein écran"'+(A.texte?'':' hidden')+'>'+IC_AU_PLEIN+'</button>'
       +'</div>'
       +'<p class="et-au-ligne" aria-live="off"></p>'
       +'<p class="et-au-phrase" aria-live="off"></p>'
@@ -2530,7 +2530,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         if(!r||!r.ok)throw 0;
         const x=await r.json();
         if(OUVERT===o&&Array.isArray(x.mots)){rendTexte(x);bP.hidden=false;}
-      }catch(_){ boite.hidden=true; phrase.hidden=true; }
+      }catch(_){ boite.hidden=true; phrase.hidden=true; bP.hidden=true; }
     })();
     /* ── le plein écran : le texte en gros plan ──
        Le bouton à côté du téléchargement met la page en plein écran
@@ -2540,27 +2540,46 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        en bas. Le même bouton, Échap ou la
        sortie du plein écran du navigateur ramènent la page. Sur l'iPhone,
        qui ne donne le plein écran qu'à ses vidéos, la page couvre elle-même
-       l'écran. Le bouton ne paraît que si l'audio a son texte. */
+       l'écran, et la barre du navigateur se range d'un glissement du doigt
+       vers le haut : la page prend une longueur de plus, invisible, que le
+       geste fait défiler sous le texte et le lecteur, restés fixes ; seul
+       le doigt peut la ranger, l'iPhone refusant ce défilement au code
+       (Emmanuel : le petit glissement, une fois après le plein écran). La
+       longueur s'en va avec le plein écran, et la page retrouve sa hauteur.
+       Le bouton ne paraît que si l'audio a son texte : le catalogue
+       le dit (« texte », posé par la fabrication), si bien que le bouton est
+       là dès l'ouverture de la page, sans apparaître après coup. */
     const bP=d.querySelector('.et-au-plein');
     const enPlein=()=>d.classList.contains('plein');
+    /* l'iPad n'a parfois que le plein écran à préfixe : les deux se demandent */
+    const pleinEl=()=>document.fullscreenElement||document.webkitFullscreenElement||null;
+    const vraiPlein=!!(d.requestFullscreen||d.webkitRequestFullscreen);
+    let longueur=null, hautAvant=0;
     function plein(on){
       if(on===enPlein())return;
+      if(on)hautAvant=window.scrollY||0;
       d.classList.toggle('plein',on);
       bP.innerHTML=on?IC_AU_SORT:IC_AU_PLEIN;
       const lib=on?'Quitter le plein écran':'Plein écran'; bP.setAttribute('aria-label',lib); bP.title=lib;
       try{
-        if(on&&d.requestFullscreen&&!document.fullscreenElement)d.requestFullscreen().catch(()=>{});
-        if(!on&&document.fullscreenElement===d)document.exitFullscreen().catch(()=>{});
+        if(on&&vraiPlein&&!pleinEl()){const q=d.requestFullscreen?d.requestFullscreen():d.webkitRequestFullscreen();if(q&&q.catch)q.catch(()=>{});}
+        if(!on&&pleinEl()===d){const q=document.exitFullscreen?document.exitFullscreen():document.webkitExitFullscreen();if(q&&q.catch)q.catch(()=>{});}
       }catch(_){}
+      if(on&&!vraiPlein&&DEFILE_PAGE&&!longueur){
+        longueur=document.createElement('div'); longueur.className='et-au-glisse'; longueur.setAttribute('aria-hidden','true');
+        document.body.appendChild(longueur); window.scrollTo(0,0);
+      }
+      if(!on&&longueur){longueur.remove();longueur=null;const y=hautAvant;window.scrollTo(0,y);requestAnimationFrame(()=>window.scrollTo(0,y));}
       window.dispatchEvent(new Event('resize'));
     }
     bP.addEventListener('click',()=>plein(!enPlein()));
-    const surSortie=()=>{if(!document.fullscreenElement&&enPlein())plein(false);};
+    const surSortie=()=>{if(!pleinEl()&&enPlein())plein(false);};
     document.addEventListener('fullscreenchange',surSortie);
+    document.addEventListener('webkitfullscreenchange',surSortie);
     /* Échap ne fait que sortir du plein écran : il ne referme pas la page */
     const surTouche=e=>{if(e.key==='Escape'&&enPlein()){e.preventDefault();e.stopImmediatePropagation();plein(false);}};
     window.addEventListener('keydown',surTouche,true);
-    o.quittePlein=()=>{plein(false);document.removeEventListener('fullscreenchange',surSortie);window.removeEventListener('keydown',surTouche,true);};
+    o.quittePlein=()=>{plein(false);document.removeEventListener('fullscreenchange',surSortie);document.removeEventListener('webkitfullscreenchange',surSortie);window.removeEventListener('keydown',surTouche,true);};
     /* ── garder l'audio sur l'appareil ──
        Un audio gardé se lit depuis l'appareil (une adresse locale faite de
        la voix gardée), avec ou sans connexion ; la voix change de source
@@ -2638,13 +2657,15 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         pose('tele','MP3 · '+mo);pose('garde',mo);pose('retire',mo);}).catch(()=>{});
     }
     bT.addEventListener('click',()=>ouvreFeuille());
-    /* la reprise : la page s'ouvre là où l'on s'était arrêté, et le dit */
+    /* la reprise : la page s'ouvre là où l'on s'était arrêté, et le dit ;
+       la phrase s'efface dès que l'écoute repart, le choix étant fait */
     let r=null; try{r=JSON.parse(localStorage.getItem(CLE)||'null');}catch(_){}
     if(r&&r.t>15&&(!duree||r.t<duree-20)){
       va(r.t);
       rep.innerHTML='L’écoute reprend à '+minAu(r.t)+'. <button type="button" class="et-au-debut">Reprendre au début</button>';
       rep.hidden=false;
       rep.querySelector('.et-au-debut').addEventListener('click',()=>{va(0);rep.hidden=true;try{localStorage.removeItem(CLE);}catch(_){}});
+      a.addEventListener('play',()=>{rep.hidden=true;},{once:true});
     } else remplit(0);
     o.quitte=()=>{ retient(); try{a.pause();}catch(_){} fermeFeuille(); if(o.quitteTexte)o.quitteTexte(); if(o.quittePlein)o.quittePlein(); if(local){try{a.removeAttribute('src');a.load();}catch(_){} URL.revokeObjectURL(local);local='';} if('mediaSession' in navigator){try{navigator.mediaSession.metadata=null;}catch(_){}} };
     o.code='<h1>'+esc(titre)+'</h1>'+(theme?'<p>Audio du thème « '+esc(theme.titre)+' » d’Étude.</p>':'')+(p&&p.desc?'<p>'+esc(p.desc)+'</p>':'')+(P.length?'<ol>'+P.map(x=>'<li>'+esc(x[1])+' ('+minAu(x[0])+')</li>').join('')+'</ol>':'');

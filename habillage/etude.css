@@ -252,7 +252,10 @@ a.et-vp-b:focus-visible{outline:1px solid #fff;outline-offset:2px}
    plusieurs lignes, le lecteur en bas ;
    la bannière, la reprise et la liste des parties s'effacent */
 .et-au-plein[hidden]{display:none}
-.et-aup.plein{position:fixed;inset:0;z-index:2000;overflow:hidden;background:#0a0a0a}
+.et-aup.plein,html.lv-dp body .et-aup.plein{position:fixed;inset:0;bottom:0;min-height:0;z-index:2000;overflow:hidden;background:#0a0a0a}
+/* sur l'iPhone, la longueur de plus que le doigt fait défiler pour ranger
+   la barre du navigateur ; le plein écran reste fixe par-dessus */
+.et-au-glisse{display:block;height:calc(100lvh + 240px);pointer-events:none}
 .et-aup.plein .et-choix-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;max-width:none;margin:0;padding:24px max(28px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left))}
 .et-aup.plein .et-ban,.et-aup.plein .et-au-rep,.et-aup.plein .et-au-pl,.et-aup.plein .et-au-tele{display:none!important}
 .et-au-phrase{display:none}
