@@ -1,0 +1,25 @@
+name: Vérifier les voix en ligne
+on:
+  push:
+    branches: ['mesure/voix-en-ligne']
+permissions:
+  contents: write
+jobs:
+  verif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sleep 150
+          S=https://lumenveritatis.net
+          {
+            for n in 48-la-passion 81-la-conscience; do
+              echo "== $n"
+              curl -sI "$S/parcours/videos/$n.mp3" | grep -i -E "^(HTTP|content-length)"
+              curl -s "$S/audios/$n.json" | python3 -c "import json,sys;d=json.load(sys.stdin);print('mots',len(d['mots']),'dernier',d['mots'][-1][0],'Nostra' if any('Nostra' in m[1] for m in d['mots']) else '', 'laxisme' if any('laxisme' in m[1] for m in d['mots']) else '')"
+            done
+            curl -s "$S/audios/34-le-dieu-unique.json" | python3 -c "import json,sys;M=json.load(sys.stdin)['mots'];print([m for m in M if 'Deutéronome' in m[1]])"
+          } > resultat.txt 2>&1
+          cat resultat.txt
+          git config user.name robot; git config user.email robot@users.noreply.github.com
+          git add resultat.txt; git commit -m "Résultat"; git push
