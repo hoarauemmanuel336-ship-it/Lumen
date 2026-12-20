@@ -28,7 +28,7 @@ Une vidéo faite se nomme comme le diagramme de sa paire. Elle s'inscrit à sa p
 
 ### L'audio d'une vue
 
-Une vue peut avoir son audio : la voix seule, celle que lirait la vidéo, que l'on écoute sans écran (Emmanuel : « mettre uniquement les audio pour l'instant », en attendant que les vidéos soient assez bonnes, et garder la possibilité de ne faire que l'audio). Il se fait avec la première partie de la skill video-animee, le texte et sa voix : le texte se comprend en entier sans l'image. L'audio s'inscrit à sa paire dans le catalogue, à côté du diagramme et de la vidéo :
+Une vue peut avoir son audio : la voix seule, celle que lirait la vidéo, que l'on écoute sans écran (Emmanuel : « mettre uniquement les audio pour l'instant », en attendant que les vidéos soient assez bonnes, et garder la possibilité de ne faire que l'audio). Il se fait avec la première partie de la skill video-animee, le texte et sa voix : le texte se comprend en entier sans l'image. Chaque audio est aussi la voix de la vidéo qui viendra plus tard sur la même vue (Emmanuel : « les audios serviront pour les futures vidéos ») : son texte s'écrit comme celui d'un film, en pensant déjà aux images que chaque idée appellera, avec des parties qui seront celles du film, et sa voix se garde telle qu'ElevenLabs l'a rendue, pour que la vidéo la reprenne sans rien refaire. L'audio s'inscrit à sa paire dans le catalogue, à côté du diagramme et de la vidéo :
 
 `"audio": { "fichier": "94-la-priere.mp3", "duree": 1511.84, "empreinte": "1a2b3c4d5e6f", "parties": [[0, "Introduction"], [80.18, "Une rencontre"], …] }`
 
