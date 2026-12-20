@@ -311,7 +311,11 @@
   ligne.addEventListener('pointerdown', ev => { ligne.setPointerCapture(ev.pointerId); apercu = positionLigne(ev); dessine(); });
   ligne.addEventListener('pointermove', ev => {
     const t = positionLigne(ev); const r = ligne.getBoundingClientRect();
-    bulle.textContent = P[partieA(t)].nom + ' · ' + mmss(t); bulle.style.left = ((t / DUREE) * r.width) + 'px'; bulle.classList.add('vu');
+    /* sur l'un des traits des parties, la bulle dit le nom de la partie ;
+       ailleurs, le temps de l'endroit visé (Emmanuel : le nom du chapitre
+       sur ses traits, sinon le temps) */
+    let k = -1, m = 7; P.forEach((p, i) => { if (i === 0) return; const e = Math.abs(t - p.t) / DUREE * r.width; if (e <= m) { m = e; k = i; } });
+    bulle.textContent = k > 0 ? P[k].nom : mmss(t); bulle.style.left = (((k > 0 ? P[k].t : t) / DUREE) * r.width) + 'px'; bulle.classList.add('vu');
     if (enGlisse()) { apercu = t; dessine(); }
   });
   ligne.addEventListener('pointerup', ev => { if (enGlisse()) { apercu = null; va(positionLigne(ev)); } bulle.classList.remove('vu'); });

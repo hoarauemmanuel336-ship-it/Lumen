@@ -2374,7 +2374,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       +'<button type="button" class="et-au-ic et-au-prec" aria-label="Partie précédente" title="Partie précédente">'+IC_AU_PREC+'</button>'
       +'<button type="button" class="et-au-jouer" aria-label="Écouter">'+IC_AU_JOUER+'</button>'
       +'<button type="button" class="et-au-ic et-au-suiv" aria-label="Partie suivante" title="Partie suivante">'+IC_AU_SUIV+'</button>'
-      +'<div class="et-au-piste"><div class="et-au-bw"><span class="et-au-mq">'+marques+'</span><input type="range" class="et-au-barre" min="0" max="'+Math.round(duree)+'" step="1" value="0" aria-label="Avancer dans l’audio"></div>'
+      +'<div class="et-au-piste"><div class="et-au-bw"><span class="et-au-mq">'+marques+'<span class="et-au-bul" aria-hidden="true"></span></span><input type="range" class="et-au-barre" min="0" max="'+Math.round(duree)+'" step="1" value="0" aria-label="Avancer dans l’audio"></div>'
       +'<span class="et-au-temps"><span class="et-au-t et-au-ici">0:00</span><span class="et-au-t et-au-nom"></span><span class="et-au-t et-au-tout">'+minAu(duree)+'</span></span></div>'
       +'<button type="button" class="et-au-ic et-au-tele" aria-label="Télécharger ou garder l’audio" title="Télécharger" aria-haspopup="dialog">'+IC_AU_TELE+'<span class="et-au-coche" aria-hidden="true">'+IC_AU_OK+'</span></button>'
       +'<button type="button" class="et-au-ic et-au-plein" aria-label="Plein écran" title="Plein écran"'+(A.texte?'':' hidden')+'>'+IC_AU_PLEIN+'</button>'
@@ -2507,6 +2507,26 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     bw.addEventListener('pointermove',e=>{if(tient!==e.pointerId)return;const s=valeurA(e.clientX);barre.value=Math.round(s);remplit(s);});
     bw.addEventListener('pointerup',e=>{if(tient!==e.pointerId)return;tient=null;bw.classList.remove('tient');glisse=false;va(valeurA(e.clientX));});
     bw.addEventListener('pointercancel',e=>{if(tient!==e.pointerId)return;tient=null;bw.classList.remove('tient');glisse=false;});
+    /* La bulle de la piste : au survol, ou pendant qu'on glisse, elle dit
+       le nom de la partie quand le pointeur est sur l'un des traits qui
+       marquent les parties, et ailleurs le temps de l'endroit visé
+       (Emmanuel : le nom du chapitre sur ses traits, sinon le temps). Elle
+       se place dans les marques, en pixels de la page, et ne déborde pas
+       de la piste. */
+    const mq=d.querySelector('.et-au-mq'), bul=d.querySelector('.et-au-bul');
+    function bulle(x){
+      const r=mq.getBoundingClientRect(); if(!r.width)return;
+      const q=Math.min(1,Math.max(0,(x-r.left)/r.width));
+      let n=-1,m=7;
+      if(duree)P.forEach((p,i)=>{if(i<1)return;const e=Math.abs(q-p[0]/duree)*r.width;if(e<=m){m=e;n=i;}});
+      bul.textContent=n>0?P[n][1]:minAu(q*fin()); bul.classList.toggle('nom',n>0);
+      const w=mq.offsetWidth, bw2=bul.offsetWidth/2, qx=n>0?P[n][0]/duree:q;
+      bul.style.left=Math.min(Math.max(qx*w,bw2-8),w-bw2+8)+'px'; bul.classList.add('vu');
+    }
+    bw.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||tient===e.pointerId)bulle(e.clientX);});
+    bw.addEventListener('pointerdown',e=>bulle(e.clientX));
+    const cacheBulle=e=>{if(e.pointerType!=='mouse'||e.type==='pointerleave')bul.classList.remove('vu');};
+    ['pointerup','pointercancel','pointerleave'].forEach(t=>bw.addEventListener(t,cacheBulle));
     /* l'écran verrouillé et les écouteurs commandent aussi la voix */
     /* Quitter la page retire chacune de ces commandes (o.quitte) : sans
        quoi l'écran verrouillé garderait un lecteur qui ne mène plus à rien. */
