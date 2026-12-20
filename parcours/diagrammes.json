@@ -266,7 +266,58 @@
        "titre": "Les Psaumes",
        "diagramme": "16-les-psaumes.html",
        "video": null,
-       "desc": "Les cent cinquante psaumes, prière d’Israël et de l’Église."
+       "desc": "Les cent cinquante psaumes, prière d’Israël et de l’Église.",
+       "audio": {
+        "fichier": "16-les-psaumes.mp3",
+        "duree": 2402.85,
+        "empreinte": "d93eec9a3f2a",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          104.96,
+          "Un livre né de l’histoire"
+         ],
+         [
+          441.32,
+          "Une poésie qui se traduit"
+         ],
+         [
+          595.48,
+          "Demander et louer"
+         ],
+         [
+          901.46,
+          "Le roi, Sion et la sagesse"
+         ],
+         [
+          1163.66,
+          "Les chants des pèlerins et des fêtes"
+         ],
+         [
+          1375.2,
+          "Les sommets du livre"
+         ],
+         [
+          1754.98,
+          "Le Christ prie les psaumes"
+         ],
+         [
+          1980.86,
+          "La voix du Christ total"
+         ],
+         [
+          2117.5,
+          "La prière de l’Église"
+         ],
+         [
+          2316.26,
+          "Synthèse"
+         ]
+        ]
+       }
       },
       {
        "titre": "Les livres de sagesse",
