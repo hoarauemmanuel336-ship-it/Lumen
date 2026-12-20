@@ -631,7 +631,7 @@
     'Sur la croix, on fait le signe de croix et l’on dit le Credo.',
     'Sur le gros grain qui suit, un Notre Père.',
     'Sur les trois petits grains, trois Je vous salue Marie, pour demander la foi, l’espérance et la charité, puis un Gloire au Père.',
-    'Viennent les cinq dizaines. Pour chacune, on annonce le mystère et l’on s’y arrête un moment, puis on dit un Notre Père sur le gros grain, dix Je vous salue Marie sur les petits grains et un Gloire au Père. Beaucoup ajoutent ensuite la prière de Fatima.',
+    'Viennent les cinq dizaines. Pour chacune, on annonce le mystère ; on peut lire le passage de la Bible qui lui correspond, sans en dire la référence, puis on garde un court silence. On dit ensuite un Notre Père sur le gros grain, dix Je vous salue Marie sur les petits grains et un Gloire au Père. Beaucoup ajoutent la prière de Fatima.',
     'Après la cinquième dizaine, on termine par le Salut, ô Reine.'
   ];
   /* les prières du chapelet, dans leurs textes officiels : le Notre Père
@@ -866,7 +866,10 @@
      de la prière ; son texte entier ne paraît que si l'on touche ce nom,
      suivi d'un petit chevron qui se retourne (le choix se garde sur
      l'appareil), pour que la page reste sobre (Emmanuel : « trop de
-     choses », « des choses plus subtiles ») ; à chaque mystère, son verset */
+     choses », « des choses plus subtiles ») ; à chaque mystère, ce qu'on
+     annonce (son nom, en grand), puis son verset « à méditer », plus pâle,
+     sa référence plus petite parce qu'elle ne se dit pas, et l'ordre de la
+     suite : un instant de silence, puis le Notre Père */
   function guideChapelet(z) {
     var L = etapesChapelet(), s = CHAPELET[CHP.serie];
     if (CHP.i >= L.length) CHP.i = 0;
@@ -887,12 +890,14 @@
     else if (e.t === 'gloire') { sur = e.d == null ? 'Avant la première dizaine' : 'Fin de la ' + ORDF[e.d] + ' dizaine'; nom = 'Gloire au Père'; txt = prTexte('gloire') + (e.d == null ? '' : '<p class="ch-puis">Puis, si l’on veut, la prière de Fatima</p>' + prTexte('fatima')); }
     else if (e.t === 'mys') {
       var x = s.m[e.d];
-      sur = ORD[e.d] + ' mystère ' + CHP.serie; nom = x[0];
-      plus = '<p class="ch-v"><em>«' + NB + esc(x[2]) + NB + '»</em> <strong>' + esc(x[3]) + '</strong></p><p class="ch-puis">puis le Notre Père</p>';
+      sur = 'On annonce le ' + ORD[e.d].toLowerCase() + ' mystère ' + CHP.serie; nom = x[0];
+      plus = '<p class="ch-amed">À méditer</p><p class="ch-v"><em>«' + NB + esc(x[2]) + NB + '»</em> <strong>' + esc(x[3]) + '</strong></p><p class="ch-puis">Un instant de silence, puis le Notre Père</p>';
       txt = prTexte('np');
     }
     else { sur = 'Sur la médaille'; nom = 'Salut, ô Reine'; txt = prTexte('salve'); }
     var t = z.querySelector('.ch-txt');
+    z.classList.toggle('texte', !!CHP.texte);
+    t.scrollTop = 0;
     t.innerHTML = '<p class="ch-sur">' + esc(sur) + '</p><h3 class="ch-gt"><button type="button" class="ch-nomb' + (CHP.texte ? ' ouvert' : '') + '" aria-expanded="' + CHP.texte + '" title="' + (CHP.texte ? 'Masquer la prière' : 'Afficher la prière') + '">' + esc(nom) + IC_CHEVB + '</button></h3>' + plus + (CHP.texte ? txt : '');
     typoTexte(t);
     z.querySelector('.ch-prec').style.visibility = CHP.i ? '' : 'hidden';
@@ -975,7 +980,7 @@
       + '<section class="ps-jour ch-sec"><h3 class="ps-j">Comment le prier</h3><ol class="ch-etapes">' + CH_ETAPES.map(function (e) { return '<li>' + esc(e) + '</li>'; }).join('') + '</ol>'
       + '<p class="ch-doux">' + esc('Sans chapelet sous la main, on compte les Je vous salue Marie sur ses doigts. Le Saint-Siège présente aussi une autre ouverture, celle de l’usage romain : après le signe de croix, « Dieu, viens à mon aide. Seigneur, à notre secours », puis le Gloire au Père ; à la fin, on peut ajouter les litanies de Lorette.') + '</p></section>'
       + '<section class="ps-jour ch-sec"><h3 class="ps-j">Les prières</h3>' + PR_LISTE.map(function (p) { return '<h4 class="ch-pt">' + esc(PR_NOM[p]) + '</h4>' + prTexte(p); }).join('') + '</section>'
-      + '<p class="lect-source ch-source">Notre Père et Credo du Missel romain (2021) ; Salut, ô Reine du site du Saint-Siège ; versets de la Bible du site, traduction Chérubin.</p></div>';
+      + '<p class="lect-source ch-source">Notre Père et Credo du Missel romain (2021) ; Salut, ô Reine du site du Saint-Siège ; mystères et façon de les méditer d’après la lettre de saint Jean-Paul II sur le rosaire (Rosarium Virginis Mariae, 2002) ; versets de la Bible du site, traduction Chérubin.</p></div>';
     c.innerHTML = h;
     ecouteZones(f);
     if (!f.getAttribute('data-ch')) {
