@@ -21,7 +21,11 @@ netlify/edge-functions/fichiers.js).
   compression, pour que le serveur la serve par morceaux. Une voix peut
   aussi entrer seule, sans sa vidéo, quand le catalogue la nomme comme
   l'audio d'une vue (« audio » : { « fichier » … }) : elle s'écoute alors
-  seule dans Étude, et une vidéo faite plus tard la reprend.
+  seule dans Étude, et une vidéo faite plus tard la reprend. Chaque voix
+  se lit trame par trame avant d'entrer (trames_mp3 : aucune balise ni
+  octet étranger au milieu, ni débit qui change) ; l'audio d'une vue doit
+  avoir la durée du catalogue, à 0,1 s près, et, quand le catalogue la
+  donne, son empreinte (« empreinte »).
 · La méditation du jour écrite par la tâche programmée de Claude (espèce
   « meditation ») va dans meditations/, telle quelle : un fichier
   AAAA-MM-JJ.json, pour aujourd'hui ou demain à La Réunion, avec son titre,
@@ -134,18 +138,98 @@ def video_verifiee(nom, catalogue):
         sys.exit(f'« {nom} » n’est pas nommée au catalogue des vues d’ensemble (parcours/diagrammes.json).')
 
 
+# Les débits (kbit/s) et fréquences (Hz) des trames MPEG audio, couche III :
+# MPEG-1, puis MPEG-2 et 2.5 ; l'index 0 (débit libre) et 15 sont refusés.
+DEBITS = {1: [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320],
+          2: [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160]}
+FREQUENCES = {3: [44100, 48000, 32000], 2: [22050, 24000, 16000], 0: [11025, 12000, 8000]}
+
+
+def trames_mp3(octets, nom):
+    """Parcourt un MP3 trame par trame et rend sa durée en secondes.
+    La balise ID3v2 de tête se saute ; seule une balise « TAG » (ID3v1) est
+    admise dans les 128 derniers octets. Une balise ID3 ou des octets
+    étrangers au milieu, une trame coupée, ou un débit, une fréquence ou un
+    nombre de canaux qui change en cours de fichier refusent le lot, avec
+    l'instant où cela arrive : un navigateur lit mal un tel fichier (la voix
+    saute, s'arrête, ou sa durée est fausse et le texte se décale). Une
+    première trame Xing, Info ou VBRI (l'en-tête qui décrit le fichier) se
+    compte sans entrer dans la durée, et peut avoir son propre débit."""
+    n = len(octets)
+    i = 0
+    if octets[:3] == b'ID3' and n >= 10:
+        taille = (octets[6] & 0x7F) << 21 | (octets[7] & 0x7F) << 14 | (octets[8] & 0x7F) << 7 | (octets[9] & 0x7F)
+        i = 10 + taille + (10 if octets[5] & 0x10 else 0)
+    fin = n - 128 if n - i >= 128 and octets[n - 128:n - 125] == b'TAG' else n
+    trames, echantillons, freq, reglage, premiere = 0, 0, 0, None, True
+    instant = lambda: f'{echantillons / freq:.2f} s' if freq else '0 s'
+    while i < fin:
+        if fin - i < 4:
+            sys.exit(f'« {nom} » : octets étrangers à la fin de la voix (vers {instant()}).')
+        h = octets[i:i + 4]
+        if h[:3] == b'ID3':
+            sys.exit(f'« {nom} » : une balise ID3 au milieu de la voix, vers {instant()} : le fichier est fait de morceaux collés. Refaites-le d’une seule pièce.')
+        version, couche = (h[1] >> 3) & 3, (h[1] >> 1) & 3
+        idx_debit, idx_freq = h[2] >> 4, (h[2] >> 2) & 3
+        if h[0] != 0xFF or h[1] & 0xE0 != 0xE0 or version == 1 or couche != 1 or idx_debit in (0, 15) or idx_freq == 3:
+            sys.exit(f'« {nom} » : des octets étrangers au milieu de la voix, vers {instant()} (ce n’est pas une trame MP3).')
+        mpeg1 = version == 3
+        debit = DEBITS[1 if mpeg1 else 2][idx_debit] * 1000
+        fq = FREQUENCES[version][idx_freq]
+        canaux = 1 if h[3] >> 6 == 3 else 2
+        longueur = (144 if mpeg1 else 72) * debit // fq + ((h[2] >> 1) & 1)
+        if i + longueur > fin:
+            sys.exit(f'« {nom} » : la dernière trame est coupée, vers {instant()} : le fichier est incomplet.')
+        par_trame = 1152 if mpeg1 else 576
+        if premiere:
+            premiere = False
+            cote = 4 + (2 if not h[1] & 1 else 0) + ((32 if canaux == 2 else 17) if mpeg1 else (17 if canaux == 2 else 9))
+            if octets[i + cote:i + cote + 4] in (b'Xing', b'Info') or octets[i + 36:i + 40] == b'VBRI':
+                freq = fq
+                trames += 1
+                i += longueur
+                continue
+        if reglage is None:
+            reglage, freq = (debit, fq, canaux), fq
+        elif (debit, fq, canaux) != reglage:
+            sys.exit(f'« {nom} » : le débit, la fréquence ou le nombre de canaux change vers {instant()} '
+                     f'({reglage[0] // 1000} kbit/s, {reglage[1]} Hz, {reglage[2]} canal(aux) → {debit // 1000} kbit/s, {fq} Hz, {canaux}) : '
+                     'le fichier est fait de morceaux collés. Refaites-le d’une seule pièce.')
+        trames += 1
+        echantillons += par_trame
+        i += longueur
+    if not freq or not echantillons:
+        sys.exit(f'« {nom} » n’est pas un fichier MP3 (aucune trame audio).')
+    return echantillons / freq, trames
+
+
 def voix_verifiee(f, nom, catalogue):
     """une voix n'entre que si le catalogue la nomme comme l'audio d'une vue
     (« audio » : { « fichier » … }), qui s'écoute seul dans Étude, ou si sa
-    vidéo (même nom, .html) y est nommée ; et que le fichier est bien un MP3"""
+    vidéo (même nom, .html) y est nommée ; que le fichier est un MP3 sain,
+    trame par trame (trames_mp3) ; et, pour l'audio d'une vue, que sa durée
+    est celle du catalogue (à 0,1 s près) et, quand le catalogue la donne,
+    que son empreinte (« empreinte » : les 12 premiers caractères du SHA-256
+    du MP3) est la sienne : la page d'écoute s'y fie pour savoir si la voix
+    gardée sur un appareil est à jour"""
     if not re.fullmatch(NOM[:-len(r'\.html')] + r'\.mp3', nom):
         sys.exit(f'« {nom} » : nom de fichier de voix refusé (lettres, chiffres, points, tirets).')
-    audios = [(p.get('audio') or {}).get('fichier') for b in catalogue.get('blocs', []) for t in b.get('themes', []) for p in t.get('paires', [])]
+    audios = {(p.get('audio') or {}).get('fichier'): p.get('audio') for b in catalogue.get('blocs', []) for t in b.get('themes', []) for p in t.get('paires', []) if p.get('audio')}
     if nom not in audios:
         video_verifiee(nom[:-4] + '.html', catalogue)
-    tete = open(f, 'rb').read(3)
-    if tete != b'ID3' and not (tete[0] == 0xFF and tete[1] & 0xE0 == 0xE0):
-        sys.exit(f'« {nom} » n’est pas un fichier MP3.')
+    octets = open(f, 'rb').read()
+    duree, trames = trames_mp3(octets, nom)
+    print(f'{nom} : {trames} trames, {duree:.3f} s')
+    a = audios.get(nom)
+    if not a:
+        return
+    if abs(duree - float(a.get('duree') or 0)) > 0.1:
+        sys.exit(f'« {nom} » dure {duree:.3f} s, et le catalogue dit {a.get("duree")} s : mettez la durée du catalogue à jour, ou envoyez le bon fichier.')
+    if a.get('empreinte'):
+        calcul = hashlib.sha256(octets).hexdigest()[:12]
+        if calcul != a['empreinte']:
+            sys.exit(f'« {nom} » : son empreinte est {calcul}, et le catalogue dit {a["empreinte"]} : '
+                     'recalculez l’empreinte sur ce fichier, ou envoyez le bon fichier.')
 
 
 def texte_corrige(f, nom):

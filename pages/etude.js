@@ -2260,8 +2260,22 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   const IC_AU_X='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
   const AU_CACHE='lv-audios', AU_EN_COURS={}, AU_TAILLE={};
   const auAdresse=f=>'/parcours/videos/'+encodeURIComponent(f);
+  /* L'empreinte d'une voix (« empreinte » au catalogue : les 12 premiers
+     caractères du SHA-256 du MP3, vérifiés par le robot d'envoi) : la voix
+     se lit alors à une adresse qui la porte (« ?v= », que le serveur
+     ignore), si bien qu'une voix refaite n'est jamais servie depuis une
+     copie ancienne, et la voix gardée sur l'appareil se juge à jour par
+     simple comparaison, sans la décoder. La clé du cache reste l'adresse
+     sans empreinte : la voix gardée y porte la sienne dans l'en-tête
+     « x-lv-empreinte », son texte aussi. */
+  const auEmpreinte=A=>/^[0-9a-f]{12}$/.test(A&&A.empreinte||'')?A.empreinte:'';
+  const auSource=(f,emp)=>auAdresse(f)+(emp?'?v='+emp:'');
   const auTexte=f=>'/audios/'+encodeURIComponent(f.replace(/\.mp3$/,''))+'.json';
   const auMo=n=>n>0?Math.max(1,Math.round(n/1048576))+' Mo':'';
+  /* l'empreinte calculée sur la voix elle-même ('' si l'appareil ne sait pas) */
+  async function auEmpreinteDe(b){
+    try{ const h=await crypto.subtle.digest('SHA-256',await b.arrayBuffer()); return [...new Uint8Array(h).slice(0,6)].map(x=>x.toString(16).padStart(2,'0')).join(''); }catch(_){return '';}
+  }
   /* l'audio gardé sur l'appareil, s'il l'est */
   async function auGarde(f){
     try{ if(!('caches' in window))return null; const c=await caches.open(AU_CACHE); return (await c.match(auAdresse(f)))||null; }catch(_){return null;}
@@ -2273,35 +2287,65 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     x.preload='metadata'; x.onloadedmetadata=()=>fin(isFinite(x.duration)?x.duration:0); x.onerror=()=>fin(0);
     setTimeout(()=>fin(0),8000); x.src=u;
   });
-  /* Une voix refaite garde son nom (un passage régénéré dans ElevenLabs) :
-     la voix gardée sur l'appareil se reconnaît alors à sa durée, qui n'est
-     plus celle du catalogue. Avec une connexion, elle est « périmée » : la
-     page lit la voix et le texte du coffre, et les garde de nouveau. Sans
-     connexion, l'ancienne voix et son ancien texte, gardés ensemble, se
-     lisent encore l'un avec l'autre. */
-  async function auGardeAJour(f,duree){
+  /* Une voix refaite garde son nom (un passage régénéré dans ElevenLabs).
+     Avec l'empreinte au catalogue, la voix gardée est « périmée » quand la
+     sienne diffère ; une voix gardée avant que le catalogue ait l'empreinte
+     n'en porte pas : la page la calcule une fois, et l'inscrit si elle est
+     la bonne. Sans empreinte au catalogue, la voix gardée se reconnaît à sa
+     durée, qui n'est plus celle du catalogue (un petit passage régénéré
+     peut alors passer inaperçu). Périmée et avec une connexion, la page lit
+     la voix et le texte du coffre, et les garde de nouveau. Sans connexion,
+     l'ancienne voix et son ancien texte, gardés ensemble, se lisent encore
+     l'un avec l'autre. */
+  async function auGardeAJour(f,duree,emp){
     const r=await auGarde(f); if(!r)return {b:null,perime:false};
-    const b=await r.blob();
-    if(duree>0&&navigator.onLine!==false){ const s=await auDureeDe(b); if(s>0&&Math.abs(s-duree)>1.5)return {b,perime:true}; }
+    const b=await r.blob(), enLigne=navigator.onLine!==false;
+    if(emp){
+      let e=r.headers.get('x-lv-empreinte')||'';
+      if(!e&&enLigne&&(e=await auEmpreinteDe(b))===emp){
+        try{ const c=await caches.open(AU_CACHE); await c.put(auAdresse(f),new Response(b,{headers:{'content-type':'audio/mpeg','content-length':String(b.size),'x-lv-empreinte':emp}})); }catch(_){}
+      }
+      return {b,perime:enLigne&&e!==emp};
+    }
+    if(duree>0&&enLigne){ const s=await auDureeDe(b); if(s>0&&Math.abs(s-duree)>1.5)return {b,perime:true}; }
     return {b,perime:false};
+  }
+  /* au premier « Garder », le site demande que ce qu'il garde ne soit pas
+     effacé par le navigateur quand la place vient à manquer */
+  let auPersiste=false;
+  function auDemandePersistance(){
+    if(auPersiste)return; auPersiste=true;
+    try{ const s=navigator.storage; if(s&&s.persist)s.persisted().then(p=>p||s.persist()).catch(()=>{}); }catch(_){}
   }
   /* garder un audio : la voix entière, venue du coffre, rangée dans le cache
      du site ; un seul téléchargement à la fois par audio, même si la page
-     est quittée et rouverte entre-temps (« suivis » reçoit l'avancement) */
-  function auMetDeCote(f){
+     est quittée et rouverte entre-temps (« suivis » reçoit l'avancement).
+     La place se vérifie avant de lire la voix (« deja » : la taille de la
+     voix gardée qu'elle remplace), et une voix arrivée incomplète ne se
+     range pas. La voix gardée porte l'empreinte calculée sur elle-même :
+     si le coffre servait encore une voix plus ancienne que le catalogue,
+     elle serait vue périmée à la prochaine ouverture. */
+  function auMetDeCote(f,emp,deja){
     if(AU_EN_COURS[f])return AU_EN_COURS[f];
     const e={p:0,suivis:new Set()};
     e.promesse=(async()=>{
-      const r=await fetch(auAdresse(f),{cache:'no-store'});
+      const r=await fetch(auSource(f,emp),{cache:'no-store'});
       if(!r.ok||!r.body)throw new Error('réseau');
-      const tot=+r.headers.get('content-length')||0, rd=r.body.getReader(), morceaux=[];
+      const code=(r.headers.get('content-encoding')||'identity').toLowerCase();
+      const tot=code==='identity'?+r.headers.get('content-length')||0:0;
+      let libre=Infinity;
+      try{ if(navigator.storage&&navigator.storage.estimate){const s=await navigator.storage.estimate();if(s.quota)libre=s.quota-(s.usage||0)+(deja||0);} }catch(_){}
+      if(tot&&libre<tot*1.05){ try{r.body.cancel();}catch(_){} const er=new Error('place'); er.name='QuotaExceededError'; throw er; }
+      const rd=r.body.getReader(), morceaux=[];
       let n=0;
       for(;;){const {done,value}=await rd.read(); if(done)break; morceaux.push(value); n+=value.length; e.p=tot?n/tot:0; e.suivis.forEach(s=>s(e.p));}
+      if(tot&&n!==tot)throw new Error('incomplet');
       const b=new Blob(morceaux,{type:'audio/mpeg'});
-      const c=await caches.open(AU_CACHE);
-      await c.put(auAdresse(f),new Response(b,{headers:{'content-type':'audio/mpeg','content-length':String(b.size)}}));
+      const marque=emp?(await auEmpreinteDe(b))||emp:'';
+      const c=await caches.open(AU_CACHE), en=(type,taille)=>Object.assign({'content-type':type},taille?{'content-length':String(taille)}:{},marque?{'x-lv-empreinte':marque}:{});
+      await c.put(auAdresse(f),new Response(b,{headers:en('audio/mpeg',b.size)}));
       /* le texte qui suit la voix part avec elle */
-      try{const rt=await fetch(auTexte(f),{cache:'no-store'});if(rt.ok)await c.put(auTexte(f),rt);}catch(_){}
+      try{const rt=await fetch(auTexte(f),{cache:'no-store'});if(rt.ok)await c.put(auTexte(f),new Response(await rt.blob(),{headers:en('application/json')}));}catch(_){}
       AU_TAILLE[f]=b.size;
       return b;
     })();
@@ -2319,7 +2363,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     let p=null,theme=null;
     for(const b of VUES_BLOCS())for(const t of b.themes)for(const q of t.paires)if(q.audio&&q.audio.fichier===f){p=q;theme=t;}
     const A=(p&&p.audio)||{fichier:f,duree:0,parties:[]};
-    const titre=p?p.titre:'Audio', duree=+A.duree||0, P=Array.isArray(A.parties)?A.parties:[];
+    const titre=p?p.titre:'Audio', duree=+A.duree||0, P=Array.isArray(A.parties)?A.parties:[], emp=auEmpreinte(A);
     const o={id:'au_'+f,genre:'audio',fichier:f,titre};
     const d=document.createElement('div');
     d.className='et-choix et-aup';
@@ -2335,18 +2379,22 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       +'<button type="button" class="et-au-ic et-au-tele" aria-label="Télécharger ou garder l’audio" title="Télécharger" aria-haspopup="dialog">'+IC_AU_TELE+'<span class="et-au-coche" aria-hidden="true">'+IC_AU_OK+'</span></button>'
       +'<button type="button" class="et-au-ic et-au-plein" aria-label="Plein écran" title="Plein écran"'+(A.texte?'':' hidden')+'>'+IC_AU_PLEIN+'</button>'
       +'</div>'
+      +'<p class="et-au-err" hidden><button type="button">La voix n’a pas pu se charger. Toucher pour réessayer.</button></p>'
       +'<p class="et-au-ligne" aria-live="off"></p>'
       +'<p class="et-au-phrase" aria-live="off"></p>'
       +'<p class="et-au-rep" hidden></p>'
       +(P.length?'<ol class="et-au-pl">'+P.map((x,i)=>'<li><button type="button" class="et-au-p" data-t="'+(+x[0])+'"><span class="et-au-pc">'+minAu(x[0])+'</span><span class="et-au-pn">'+esc(x[1])+'</span></button></li>').join('')+'</ol>':'')
-      +'<audio class="et-au-a" preload="none" src="/parcours/videos/'+encodeURIComponent(f)+'"></audio>'
+      +'<audio class="et-au-a" preload="none" src="'+esc(auSource(f,emp))+'"></audio>'
       +'</div>';
     const a=d.querySelector('.et-au-a'), bJ=d.querySelector('.et-au-jouer'), barre=d.querySelector('.et-au-barre');
     const ici=d.querySelector('.et-au-ici'), tout=d.querySelector('.et-au-tout'), nom=d.querySelector('.et-au-nom'), rep=d.querySelector('.et-au-rep');
     const lignes=[].slice.call(d.querySelectorAll('.et-au-p'));
     const CLE='lv-au:'+f;
-    const gardeVerif=auGardeAJour(f,duree).catch(()=>({b:null,perime:false}));
-    let glisse=false, attendu=null, garde=0;
+    const gardeVerif=auGardeAJour(f,duree,emp).catch(()=>({b:null,perime:false}));
+    /* attendu : la place à prendre dès que la voix connaîtra sa durée ;
+       voulu : cette place, revérifiée au premier « playing » (l'iPhone
+       ignore parfois une place posée trop tôt et repart de 0) */
+    let glisse=false, attendu=null, voulu=null, garde=0;
     const fin=()=>barre.max>0?+barre.max:duree;
     const partieDe=s=>{let k=0;for(let i=0;i<P.length;i++)if(s>=P[i][0]-0.05)k=i;return k;};
     let suitTexte=null;
@@ -2362,14 +2410,16 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       bJ.setAttribute('aria-label',joue?'Pause':'Écouter');
       d.classList.toggle('joue',joue);
     }
-    /* l'endroit où l'on s'est arrêté, gardé sur l'appareil */
+    /* l'endroit où l'on s'est arrêté, gardé sur l'appareil ; la page
+       quittée ne le touche plus (sa voix, vidée, reviendrait à 0) */
     function retient(){
+      if(OUVERT!==o)return;
       const s=attendu!=null?attendu:a.currentTime;
       try{ if(s>15&&s<fin()-20)localStorage.setItem(CLE,JSON.stringify({t:Math.round(s),q:Date.now()})); else localStorage.removeItem(CLE);}catch(_){}
     }
     function va(s){
       s=Math.max(0,Math.min(fin()||s,s));
-      if(a.readyState>=1){try{a.currentTime=s;}catch(_){}} else attendu=s;
+      if(a.readyState>=1){voulu=null;try{a.currentTime=s;}catch(_){}} else attendu=s;
       barre.value=Math.round(s); remplit(s);
     }
     function lance(){
@@ -2385,9 +2435,48 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     d.querySelector('.et-au-suiv').addEventListener('click',()=>{if(P.length)suiv();else va(a.currentTime+30);});
     lignes.forEach(l=>l.addEventListener('click',()=>{va(+l.getAttribute('data-t'));if(a.paused)lance();}));
     a.addEventListener('play',etat); a.addEventListener('pause',()=>{etat();retient();}); a.addEventListener('ended',etat);
-    a.addEventListener('loadedmetadata',()=>{
+    /* la durée vraie de la voix, dès qu'elle se connaît ou qu'elle change
+       (un fichier lu par morceaux l'affine parfois en cours de route) */
+    const surDuree=()=>{
       if(isFinite(a.duration)&&a.duration>0){barre.max=Math.round(a.duration);tout.textContent=minAu(a.duration);}
-      if(attendu!=null){try{a.currentTime=attendu;}catch(_){} attendu=null;}
+      if(attendu!=null&&a.readyState>=1){voulu=attendu;try{a.currentTime=attendu;}catch(_){} attendu=null;}
+    };
+    a.addEventListener('loadedmetadata',surDuree); a.addEventListener('durationchange',surDuree);
+    a.addEventListener('playing',()=>{
+      if(voulu==null)return; const v=voulu; voulu=null;
+      if(Math.abs(a.currentTime-v)>1){try{a.currentTime=v;}catch(_){}}
+    });
+    /* ── l'attente et l'erreur ──
+       Le signe d'attente (un anneau autour du rond de lecture) se règle sur
+       la voix elle-même, comme dans le lecteur des vidéos : il paraît quand
+       elle devrait avancer et n'avance plus depuis un instant, et s'efface
+       dès qu'elle repart. Quand la voix ne vient pas, un message propose de
+       réessayer, à la même place ; s'il y a une voix gardée sur l'appareil,
+       la page la prend aussitôt à la place de celle du réseau. */
+    const err=d.querySelector('.et-au-err');
+    let enErreur=false, dernierSon=-1, sonBouge=0, veilleur=0;
+    function etatAttente(){
+      const now=performance.now(), ct=a.currentTime;
+      if(ct!==dernierSon){dernierSon=ct;sonBouge=now;}
+      d.classList.toggle('attend',!a.paused&&!a.ended&&!enErreur&&now-sonBouge>450);
+    }
+    a.addEventListener('play',()=>{sonBouge=performance.now();clearInterval(veilleur);veilleur=setInterval(etatAttente,150);etatAttente();});
+    ['pause','ended'].forEach(n=>a.addEventListener(n,()=>{clearInterval(veilleur);veilleur=0;etatAttente();}));
+    ['waiting','seeking','seeked','playing','timeupdate'].forEach(n=>a.addEventListener(n,etatAttente));
+    function montreErreur(oui){enErreur=oui;err.hidden=!oui;d.classList.toggle('erreur',oui);etatAttente();}
+    a.addEventListener('playing',()=>montreErreur(false));
+    a.addEventListener('error',()=>{
+      if(OUVERT!==o||!a.getAttribute('src'))return;
+      const jouait=!a.paused;
+      /* la voix gardée prend le relais, même ancienne : mieux vaut elle que
+         le silence */
+      if(!local&&(gardee||vieille)){utilise(gardee||vieille,true);if(jouait)lance();return;}
+      try{a.pause();}catch(_){}
+      montreErreur(true);
+    });
+    err.querySelector('button').addEventListener('click',()=>{
+      const s=placeIci(); montreErreur(false);
+      try{a.load();}catch(_){} attendu=s>0?s:null; lance();
     });
     a.addEventListener('timeupdate',()=>{
       if(glisse)return;
@@ -2419,6 +2508,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     bw.addEventListener('pointerup',e=>{if(tient!==e.pointerId)return;tient=null;bw.classList.remove('tient');glisse=false;va(valeurA(e.clientX));});
     bw.addEventListener('pointercancel',e=>{if(tient!==e.pointerId)return;tient=null;bw.classList.remove('tient');glisse=false;});
     /* l'écran verrouillé et les écouteurs commandent aussi la voix */
+    /* Quitter la page retire chacune de ces commandes (o.quitte) : sans
+       quoi l'écran verrouillé garderait un lecteur qui ne mène plus à rien. */
+    const COMMANDES=['play','pause','seekbackward','seekforward','previoustrack','nexttrack','seekto'];
     if('mediaSession' in navigator){
       const ms=navigator.mediaSession,ac=(n,fn)=>{try{ms.setActionHandler(n,fn);}catch(_){}};
       ac('play',lance); ac('pause',()=>a.pause());
@@ -2537,16 +2629,28 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         va(+w.getAttribute('data-t')||0); if(a.paused)lance();
       };
       boite.addEventListener('click',allerAuMot); phrase.addEventListener('click',allerAuMot);
-      window.addEventListener('resize',()=>{larg=-1;if(a.paused)suit(attendu!=null?attendu:a.currentTime||0);});
+      const surTaille=()=>{larg=-1;if(a.paused)suit(attendu!=null?attendu:a.currentTime||0);};
+      window.addEventListener('resize',surTaille);
       const s0=attendu!=null?attendu:a.currentTime;
       (document.fonts&&document.fonts.ready||Promise.resolve()).then(()=>{if(OUVERT===o){larg=-1;suit(s0||0);}});
-      o.quitteTexte=stop;
+      o.quitteTexte=()=>{stop();window.removeEventListener('resize',surTaille);};
     }
+    /* Le texte : avec l'empreinte au catalogue, une voix gardée à jour et
+       une connexion, celui du site, qui suit la même voix et peut avoir été
+       corrigé depuis (sa copie gardée se renouvelle) ; sans connexion, ou
+       sans empreinte, celui gardé avec la voix ; une voix périmée prend
+       celui du site. */
     (async()=>{
       try{
         let r=null;
         const v=await gardeVerif;
-        try{ if(!v.perime&&'caches' in window){const c=await caches.open(AU_CACHE); r=await c.match(auTexte(f));} }catch(_){}
+        if(emp&&v.b&&!v.perime&&navigator.onLine!==false){
+          try{
+            const n=await fetch(auTexte(f),{cache:'no-store'});
+            if(n.ok){r=n; const c=await caches.open(AU_CACHE); await c.put(auTexte(f),new Response(await n.clone().blob(),{headers:{'content-type':'application/json','x-lv-empreinte':emp}}));}
+          }catch(_){}
+        }
+        try{ if(!r&&!v.perime&&'caches' in window){const c=await caches.open(AU_CACHE); r=await c.match(auTexte(f));} }catch(_){}
         if(!r)r=await fetch(auTexte(f),v.perime?{cache:'no-store'}:undefined);
         if(!r||!r.ok)throw 0;
         const x=await r.json();
@@ -2604,19 +2708,21 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     /* ── garder l'audio sur l'appareil ──
        Un audio gardé se lit depuis l'appareil (une adresse locale faite de
        la voix gardée), avec ou sans connexion ; la voix change de source
-       seulement à l'arrêt, sans perdre la place. */
+       seulement à l'arrêt, ou quand celle du réseau ne vient pas, sans
+       perdre la place. */
     const bT=d.querySelector('.et-au-tele');
-    let local='', gardee=null;
+    let local='', gardee=null, vieille=null;
     const placeIci=()=>attendu!=null?attendu:a.currentTime;
-    function source(url){
-      if(!a.paused)return false;
+    /* « force » : la voix a échoué, elle change de source même en lecture */
+    function source(url,force){
+      if(!a.paused&&!force)return false;
       const s=placeIci(); a.src=url; attendu=s>0?s:null; return true;
     }
-    function utilise(b){
+    function utilise(b,force){
       if(OUVERT!==o)return;
       gardee=b; AU_TAILLE[f]=b.size;
       const u=URL.createObjectURL(b);
-      if(source(u)){ if(local)URL.revokeObjectURL(local); local=u; } else URL.revokeObjectURL(u);
+      if(source(u,force)){ if(local)URL.revokeObjectURL(local); local=u; } else URL.revokeObjectURL(u);
       d.classList.add('garde'); bT.setAttribute('aria-label','Télécharger l’audio, ou le retirer de cet appareil');
     }
     /* une voix gardée périmée se garde de nouveau, avec son texte ; la page
@@ -2624,7 +2730,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     gardeVerif.then(v=>{
       if(!v.b)return;
       if(!v.perime){utilise(v.b);return;}
-      suit(auMetDeCote(f),'La voix de « '+titre+' » a été refaite : sa nouvelle version est gardée sur cet appareil.');
+      vieille=v.b;
+      suit(auMetDeCote(f,emp,v.b.size),'La voix de « '+titre+' » a été refaite : sa nouvelle version est gardée sur cet appareil.');
     });
     function suit(e,dit){
       const s=p=>{ if(OUVERT!==o)return; d.classList.add('charge'); bT.style.setProperty('--au-g',Math.round(p*100)+'%'); const l=document.querySelector('.et-au-fen .et-au-av'); if(l)l.textContent=p?Math.round(p*100)+' %':'…'; };
@@ -2636,12 +2743,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     async function retire(){
       try{ const c=await caches.open(AU_CACHE); await c.delete(auAdresse(f)); await c.delete(auTexte(f)); }catch(_){}
       gardee=null; d.classList.remove('garde'); bT.setAttribute('aria-label','Télécharger ou garder l’audio');
-      if(local&&source(auAdresse(f))){URL.revokeObjectURL(local);local='';}
+      vieille=null;
+      if(local&&source(auSource(f,emp))){URL.revokeObjectURL(local);local='';}
       avis('« '+titre+' » est retiré de cet appareil.');
     }
     function telecharge(){
       const l=document.createElement('a');
-      l.href=local||auAdresse(f); l.download=titre+'.mp3'; l.rel='noopener';
+      l.href=local||auSource(f,emp); l.download=titre+'.mp3'; l.rel='noopener';
       document.body.appendChild(l); l.click(); l.remove();
     }
     /* la feuille des deux choix, sur le modèle des feuilles d'actions du site */
@@ -2671,7 +2779,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         const r=ev.target.closest&&ev.target.closest('.choix[data-act]'); if(!r)return;
         const act=r.getAttribute('data-act');
         if(act==='tele'){telecharge();fermeFeuille();}
-        else if(act==='garde'){suit(auMetDeCote(f));ouvreFeuille(true);}
+        else if(act==='garde'){auDemandePersistance();suit(auMetDeCote(f,emp));ouvreFeuille(true);}
         else if(act==='retire'){retire();fermeFeuille();}
       });
       document.addEventListener('keydown',echap);
@@ -2679,7 +2787,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       /* la taille du fichier, demandée au coffre la première fois */
       /* elle s'écrit dans la feuille déjà ouverte, sans la refaire : une
          feuille refaite rejouerait son apparition sous les yeux */
-      if(!AU_TAILLE[f]&&!gardee)fetch(auAdresse(f),{method:'HEAD'}).then(r=>{const n=+r.headers.get('content-length')||0;if(!n)return;AU_TAILLE[f]=n;
+      if(!AU_TAILLE[f]&&!gardee)fetch(auSource(f,emp),{method:'HEAD'}).then(r=>{const n=+r.headers.get('content-length')||0;if(!n)return;AU_TAILLE[f]=n;
         if(!fen||OUVERT!==o)return;const mo=auMo(n),pose=(act,x)=>{const i=fen.querySelector('.choix[data-act="'+act+'"] i');if(i)i.textContent=x;};
         pose('tele','MP3 · '+mo);pose('garde',mo);pose('retire',mo);}).catch(()=>{});
     }
@@ -2694,7 +2802,27 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       rep.querySelector('.et-au-debut').addEventListener('click',()=>{va(0);rep.hidden=true;try{localStorage.removeItem(CLE);}catch(_){}});
       a.addEventListener('play',()=>{rep.hidden=true;},{once:true});
     } else remplit(0);
-    o.quitte=()=>{ retient(); try{a.pause();}catch(_){} fermeFeuille(); if(o.quitteTexte)o.quitteTexte(); if(o.quittePlein)o.quittePlein(); if(local){try{a.removeAttribute('src');a.load();}catch(_){} URL.revokeObjectURL(local);local='';} if('mediaSession' in navigator){try{navigator.mediaSession.metadata=null;}catch(_){}} };
+    /* la place se retient aussi quand la page passe en arrière-plan ou se
+       ferme : un téléphone peut alors arrêter la page sans autre signal */
+    const surCache=()=>{if(document.visibilityState==='hidden')retient();};
+    window.addEventListener('pagehide',retient);
+    document.addEventListener('visibilitychange',surCache);
+    /* Quitter la page arrête tout : la voix (sa source retirée, qu'elle
+       vienne du réseau ou de l'appareil, pour que le navigateur cesse de la
+       télécharger), les commandes de l'écran verrouillé, les écouteurs posés
+       sur la fenêtre. */
+    o.quitte=()=>{
+      retient(); fermeFeuille(); clearInterval(veilleur);
+      if(o.quitteTexte)o.quitteTexte(); if(o.quittePlein)o.quittePlein();
+      window.removeEventListener('pagehide',retient); document.removeEventListener('visibilitychange',surCache);
+      try{a.pause();a.removeAttribute('src');a.load();}catch(_){}
+      if(local){URL.revokeObjectURL(local);local='';}
+      if('mediaSession' in navigator){
+        const ms=navigator.mediaSession;
+        COMMANDES.forEach(n=>{try{ms.setActionHandler(n,null);}catch(_){}});
+        try{ms.metadata=null;}catch(_){} try{ms.playbackState='none';}catch(_){}
+      }
+    };
     o.code='<h1>'+esc(titre)+'</h1>'+(theme?'<p>Audio du thème « '+esc(theme.titre)+' » d’Étude.</p>':'')+(p&&p.desc?'<p>'+esc(p.desc)+'</p>':'')+(P.length?'<ol>'+P.map(x=>'<li>'+esc(x[1])+' ('+minAu(x[0])+')</li>').join('')+'</ol>':'');
     o.f=d;
     OUVERT=o;

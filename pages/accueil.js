@@ -1400,16 +1400,40 @@
     }).then(function (l) { return l.filter(Boolean).sort(function (a, b) { return a.date < b.date ? 1 : -1; }); })
       .catch(function () { return []; });
   })();
+  /* Garder une méditation : la voix entière, rangée dans le cache du site.
+     Au premier « Garder », le site demande que ce qu'il garde ne soit pas
+     effacé par le navigateur quand la place vient à manquer ; la place se
+     vérifie avant de lire la voix (erreur « QuotaExceededError », que la
+     feuille dit), et une voix arrivée incomplète ne se range pas. */
+  var medPersiste = false;
+  function medDemandePersistance() {
+    if (medPersiste) return; medPersiste = true;
+    try { var s = navigator.storage; if (s && s.persist) s.persisted().then(function (p) { return p || s.persist(); }).catch(function () {}); } catch (_) {}
+  }
+  function medPlace() {
+    try { if (navigator.storage && navigator.storage.estimate) return navigator.storage.estimate().then(function (s) { return s.quota ? s.quota - (s.usage || 0) : Infinity; }, function () { return Infinity; }); } catch (_) {}
+    return Promise.resolve(Infinity);
+  }
   function medMetDeCote(m) {
     var j = m.date;
     if (MED_EN_COURS[j]) return MED_EN_COURS[j];
     var e = { p: 0, suivis: [] };
     e.promesse = fetch(voixDe(m), { cache: 'no-store' }).then(function (r) {
       if (!r.ok || !r.body) throw new Error('réseau');
-      var tot = +r.headers.get('content-length') || 0, rd = r.body.getReader(), morceaux = [], n = 0;
+      var code = (r.headers.get('content-encoding') || 'identity').toLowerCase();
+      var tot = code === 'identity' ? +r.headers.get('content-length') || 0 : 0;
+      return medPlace().then(function (libre) {
+        if (tot && libre < tot * 1.05) { try { r.body.cancel(); } catch (_) {} var er = new Error('place'); er.name = 'QuotaExceededError'; throw er; }
+        return [r, tot];
+      });
+    }).then(function (x) {
+      var r = x[0], tot = x[1], rd = r.body.getReader(), morceaux = [], n = 0;
       function lit() {
         return rd.read().then(function (x) {
-          if (x.done) return new Blob(morceaux, { type: 'audio/mpeg' });
+          if (x.done) {
+            if (tot && n !== tot) throw new Error('incomplet');
+            return new Blob(morceaux, { type: 'audio/mpeg' });
+          }
           morceaux.push(x.value); n += x.value.length; e.p = tot ? n / tot : 0;
           e.suivis.forEach(function (s) { s(e.p); });
           return lit();
@@ -1454,8 +1478,17 @@
         var l = document.querySelector('.med-garde-fen .med-av'); if (l) l.textContent = p ? Math.round(p * 100) + ' %' : '…';
       }
       e.suivis.push(s); s(e.p);
+      /* la place qui manque se dit dans la feuille encore ouverte */
       e.promesse.then(function (b) { lect.classList.remove('charge'); utilise(b); fermeF(); },
-        function () { lect.classList.remove('charge'); fermeF(); });
+        function (er) {
+          lect.classList.remove('charge');
+          if (er && er.name === 'QuotaExceededError' && fen && vivant()) {
+            ouvreF(true);
+            var i = fen.querySelector('.choix[data-act="garde"] i'); if (i) i.textContent = 'Il n’y a plus assez de place sur cet appareil.';
+            return;
+          }
+          fermeF();
+        });
     }
     if (MED_EN_COURS[j]) suit(MED_EN_COURS[j]);
     function retire() {
@@ -1501,7 +1534,7 @@
         if (!r) return;
         var act = r.getAttribute('data-act');
         if (act === 'tele') { telecharge(); fermeF(); }
-        else if (act === 'garde') { suit(medMetDeCote(m)); ouvreF(true); }
+        else if (act === 'garde') { medDemandePersistance(); suit(medMetDeCote(m)); ouvreF(true); }
         else if (act === 'retire') { retire(); fermeF(); }
       });
       document.addEventListener('keydown', echap);

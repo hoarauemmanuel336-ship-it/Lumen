@@ -1138,8 +1138,9 @@ function diagrammesDuParcours() {
     vuesV.add(p.video);
   }
   /* l'audio d'une vue : la voix seule, rangée dans videos/ du coffre (la même
-     que celle de la vidéo, quand elle existe), avec sa durée et ses parties,
-     chacune à son instant, dans l'ordre, la première au début */
+     que celle de la vidéo, quand elle existe), avec sa durée, son empreinte
+     quand elle est donnée, et ses parties, chacune à son instant, dans
+     l'ordre, la première au début */
   const vuesA = new Set();
   for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
     if (!p.audio) continue;
@@ -1148,6 +1149,10 @@ function diagrammesDuParcours() {
     if (vuesA.has(a.fichier)) throw new Error('audios : fichier nommé deux fois, ' + a.fichier);
     vuesA.add(a.fichier);
     if (!(a.duree > 0)) throw new Error('audios : durée manquante, ' + a.fichier);
+    /* l'empreinte, facultative : les 12 premiers caractères hexadécimaux du
+       SHA-256 du MP3 (pages/etude.js, LES AUDIOS ; le robot d'envoi la
+       vérifie sur le fichier) */
+    if ('empreinte' in a && !/^[0-9a-f]{12}$/.test(a.empreinte)) throw new Error('audios : empreinte mal formée (12 caractères hexadécimaux en minuscules), ' + a.fichier);
     const P = a.parties || [];
     if (!Array.isArray(P) || P.some((x, i) => !Array.isArray(x) || typeof x[1] !== 'string' || !x[1] || !(x[0] >= 0) || x[0] >= a.duree || (i && x[0] <= P[i - 1][0])) || (P.length && P[0][0] !== 0))
       throw new Error('audios : parties mal formées, ' + a.fichier);

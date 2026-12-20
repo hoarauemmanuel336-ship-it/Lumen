@@ -199,7 +199,13 @@ async function sertCours(req, nom, suite, dossier = 'cours/') {
    sert par morceaux (Range, 206) : la lecture part aussitôt et l'on peut
    avancer dans le film sans tout charger, sur l'iPhone aussi, qui ne lit
    un son qu'ainsi. Ouverte à tous, comme la page. Le navigateur la
-   revalide (une voix refaite garde son nom). */
+   revalide (une voix refaite garde son nom). L'adresse peut porter
+   l'empreinte de la voix (« ?v=… », pages/etude.js) : seul le chemin
+   compte ici, la chaîne ne va pas au coffre.
+   Une réponse qui n'est pas la voix (ni 200, ni 206, ni 304) part en
+   texte simple et ne se garde nulle part : un navigateur ou le réseau qui
+   la garderait la resservirait à la place de la voix. Une plage hors du
+   fichier (416) dit la taille vraie, pour que le lecteur se reprenne. */
 async function sertVoix(req, nom) {
   if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.mp3$/.test(nom)) return new Response('Introuvable.', { status: 404 });
   const entetes = {};
@@ -210,7 +216,15 @@ async function sertVoix(req, nom) {
   let r;
   try { r = await demande(req.method === 'HEAD' ? 'HEAD' : 'GET', 'videos/' + nom, { entetes }); }
   catch (e) { return new Response('Le coffre ne répond pas.', { status: 503, headers: { 'cache-control': 'no-store' } }); }
-  if (r.status === 404 || r.status >= 500) return new Response('Introuvable.', { status: r.status === 404 ? 404 : 502, headers: { 'cache-control': 'no-store' } });
+  if (r.status === 404 || r.status >= 500) return new Response('Introuvable.', { status: r.status === 404 ? 404 : 502, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
+  if (r.status !== 200 && r.status !== 206 && r.status !== 304) {
+    const h = new Headers({ 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' });
+    if (r.status === 416) {
+      try { const t = await demande('HEAD', 'videos/' + nom); const n = t.ok && t.headers.get('content-length'); if (n) h.set('content-range', 'bytes */' + n); } catch (_) {}
+    }
+    try { await r.body?.cancel(); } catch (_) {}
+    return new Response(r.status === 416 ? 'Plage hors de la voix.' : 'La voix n’a pas pu être servie.', { status: r.status, headers: h });
+  }
   const h = new Headers();
   for (const k of ['content-length', 'content-range', 'etag', 'last-modified']) {
     const v = r.headers.get(k);

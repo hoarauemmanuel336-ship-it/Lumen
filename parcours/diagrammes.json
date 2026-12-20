@@ -438,7 +438,58 @@
        "titre": "L’Apocalypse",
        "diagramme": "20-l-apocalypse.html",
        "video": null,
-       "desc": "Le combat et la victoire de l’Agneau."
+       "desc": "Le combat et la victoire de l’Agneau.",
+       "audio": {
+        "fichier": "20-l-apocalypse.mp3",
+        "duree": 2786.9,
+        "empreinte": "e7eed9b178c3",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          112.8,
+          "Un livre reçu à Patmos"
+         ],
+         [
+          445.0,
+          "La langue des images"
+         ],
+         [
+          721.06,
+          "Le Christ et ses Églises"
+         ],
+         [
+          969.74,
+          "Le trône et l’Agneau"
+         ],
+         [
+          1212.06,
+          "Sceaux, trompettes et coupes"
+         ],
+         [
+          1647.56,
+          "Le grand combat"
+         ],
+         [
+          1906.94,
+          "La chute et la victoire"
+         ],
+         [
+          2229.24,
+          "La Jérusalem nouvelle"
+         ],
+         [
+          2429.66,
+          "Lire et prier l’Apocalypse"
+         ],
+         [
+          2649.26,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "La fin du Nouveau Testament réunit des écrits très différents. Les trois vues montrent l’épître aux Hébreux, les lettres de Jacques, Pierre, Jean et Jude, puis l’Apocalypse."

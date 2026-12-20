@@ -127,7 +127,11 @@
   /* la position voulue tant que la voix n'a pas encore son fichier : on peut
      se déplacer dans le film avant que le son soit là */
   let cible = null;
+  /* la place que montre la piste pendant qu'on la glisse (voir « la barre ») */
+  let apercu = null;
+  const enGlisse = () => apercu !== null;
   function maintenant() {
+    if (apercu !== null) return apercu;
     if (virtuel) return Math.min(DUREE, virtuel.t0 + (enLecture() ? (performance.now() - virtuel.depart) / 1000 : 0));
     if (cible !== null) return cible;
     return versFilm(voix.currentTime || 0);
@@ -145,7 +149,11 @@
     if (voix.readyState >= 1) { voix.currentTime = v; cible = null; }
     else cible = t;
   }
-  voix.addEventListener('loadedmetadata', () => { if (cible !== null) { const t = cible; cible = null; voix.currentTime = Math.max(0, versVoix(t)); } });
+  /* la place voulue se pose dès que la voix connaît sa durée ; une durée
+     qui change en cours de route (fichier lu par morceaux) redessine */
+  const surDuree = () => { if (cible !== null && voix.readyState >= 1) { const t = cible; cible = null; voix.currentTime = Math.max(0, versVoix(t)); } if (!enGlisse()) dessine(); };
+  voix.addEventListener('loadedmetadata', surDuree);
+  voix.addEventListener('durationchange', surDuree);
 
   let pause = true, affiche = true;
   const enLecture = () => !pause;
@@ -174,6 +182,22 @@
   }
   function arrete() { const t = maintenant(); pause = true; lect.classList.remove('lit'); if (virtuel) virtuel = { depart: performance.now(), t0: t }; voix.pause(); veille(false); etatAttente(); reveille(); dessine(); garde(); session(); }
   voix.addEventListener('ended', () => { if (!pause) virtuel = { depart: performance.now(), t0: DUREE_VOIX }; });
+  /* La voix peut s'arrêter ou repartir sans le lecteur : un appel, des
+     écouteurs retirés, les commandes du téléphone qui vont droit à la voix.
+     Le lecteur suit alors son état, sauf pour une pause qu'il a lui-même
+     demandée (il est déjà à l'arrêt, ou passé sur son horloge de fin) et à
+     la fin de la voix, où le film continue sur son générique. Un événement
+     en retard sur un état déjà changé ne compte pas. */
+  voix.addEventListener('pause', () => {
+    if (pause || virtuel || voix.ended || !voix.paused) return;
+    arrete();
+  });
+  voix.addEventListener('play', () => {
+    if (!pause || voix.paused) return;
+    virtuel = null; cible = null;
+    pause = false; affiche = false; montreReprise(false); lect.classList.add('lit', 'parti');
+    veille(true); etatAttente(); reveille(); boucle(); session();
+  });
 
   /* ── l'attente et l'erreur : le spectateur voit que la voix arrive, ou
      qu'elle n'a pas pu venir, au lieu d'un film figé ── */
@@ -234,7 +258,7 @@
     const k = partieA(t); if (nomPartie.textContent !== P[k].nom) nomPartie.textContent = P[k].nom;
     lect.classList.toggle('affiche', affiche);
     etatAttente();
-    if (!pause && t >= DUREE - 0.01) { arrete(); oublie(); }
+    if (!pause && !enGlisse() && t >= DUREE - 0.01) { arrete(); oublie(); }
   }
   let enBoucle = false;
   function boucle() { if (enBoucle) return; enBoucle = true; const pas = () => { dessine(); if (!pause) requestAnimationFrame(pas); else enBoucle = false; }; requestAnimationFrame(pas); }
@@ -280,15 +304,18 @@
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(e => document.addEventListener(e, () => { $('#b-plein').setAttribute('aria-label', pleinNatif() ? 'Quitter le plein écran' : 'Plein écran'); setTimeout(dessine, 60); }));
   window.addEventListener('resize', () => setTimeout(dessine, 30));
   function positionLigne(ev) { const r = ligne.getBoundingClientRect(); return F.clamp(((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) / r.width) * DUREE; }
-  let glisse = false;
-  ligne.addEventListener('pointerdown', ev => { glisse = true; ligne.setPointerCapture(ev.pointerId); va(positionLigne(ev)); });
+  /* En glissant sur la piste, l'image et le temps suivent le doigt
+     (« apercu ») ; la voix ne se déplace qu'au lâcher, comme sur la page
+     des audios : un saut de voix à chaque mouvement la ferait recharger
+     sans fin. */
+  ligne.addEventListener('pointerdown', ev => { ligne.setPointerCapture(ev.pointerId); apercu = positionLigne(ev); dessine(); });
   ligne.addEventListener('pointermove', ev => {
     const t = positionLigne(ev); const r = ligne.getBoundingClientRect();
     bulle.textContent = P[partieA(t)].nom + ' · ' + mmss(t); bulle.style.left = ((t / DUREE) * r.width) + 'px'; bulle.classList.add('vu');
-    if (glisse) va(t);
+    if (enGlisse()) { apercu = t; dessine(); }
   });
-  ligne.addEventListener('pointerup', () => { glisse = false; bulle.classList.remove('vu'); });
-  ligne.addEventListener('pointercancel', () => { glisse = false; bulle.classList.remove('vu'); });
+  ligne.addEventListener('pointerup', ev => { if (enGlisse()) { apercu = null; va(positionLigne(ev)); } bulle.classList.remove('vu'); });
+  ligne.addEventListener('pointercancel', () => { if (enGlisse()) { apercu = null; dessine(); } bulle.classList.remove('vu'); });
   ligne.addEventListener('pointerleave', () => bulle.classList.remove('vu'));
   document.addEventListener('keydown', ev => {
     if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
