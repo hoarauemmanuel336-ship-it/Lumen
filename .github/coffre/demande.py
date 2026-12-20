@@ -46,12 +46,17 @@ if espece == 'cours':
                [n for n, s in sommaire.items() if any(tl in titre.casefold() for titre in s['cours'].values())]
 elif espece in ('diagramme', 'video'):
     catalogue = json.load(open('parcours/diagrammes.json', encoding='utf-8'))
-    faits = {pr[espece] for b in catalogue['blocs'] for t in b.get('themes', [])
-             for pr in t.get('paires', []) if pr.get(espece)}
+    paires = [pr for b in catalogue['blocs'] for t in b.get('themes', []) for pr in t.get('paires', [])]
+    faits = {pr[espece] for pr in paires if pr.get(espece)}
+    # La voix d'une vue qui n'a que son audio se reprend elle aussi, par son
+    # nom en .mp3, pour qu'on puisse en remplacer un passage régénéré.
+    audios = {pr['audio']['fichier'] for pr in paires
+              if espece == 'video' and isinstance(pr.get('audio'), dict) and pr['audio'].get('fichier')}
     dossier = 'diagrammes' if espece == 'diagramme' else 'videos'
 
     def cherche(tl):
-        return [n for n in faits if n.casefold() == tl or n.casefold() == tl + '.html']
+        return [n for n in faits if n.casefold() == tl or n.casefold() == tl + '.html'] or \
+               [n for n in audios if n.casefold() == tl]
 elif espece == 'meditation':
     dossier = 'meditations'
     import re
@@ -101,7 +106,7 @@ for n in dict.fromkeys(voulus):
     if b[:2] == b'\x1f\x8b':  # un fichier rangé compressé redevient lisible
         open(p, 'wb').write(gzip.decompress(b))
     print(f'Reçu : recu/{n}')
-    if espece == 'video':
+    if espece == 'video' and n.endswith('.html'):
         from coffre import existe
         v = n[:-5] + '.mp3'
         if existe(f'{dossier}/{v}'):

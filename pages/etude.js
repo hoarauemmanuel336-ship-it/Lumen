@@ -2266,6 +2266,25 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   async function auGarde(f){
     try{ if(!('caches' in window))return null; const c=await caches.open(AU_CACHE); return (await c.match(auAdresse(f)))||null; }catch(_){return null;}
   }
+  /* la durée d'une voix, lue sur la voix elle-même (0 si elle ne se lit pas) */
+  const auDureeDe=b=>new Promise(ok=>{
+    const u=URL.createObjectURL(b), x=new Audio(); let fait=false;
+    const fin=s=>{ if(fait)return; fait=true; URL.revokeObjectURL(u); x.removeAttribute('src'); ok(s); };
+    x.preload='metadata'; x.onloadedmetadata=()=>fin(isFinite(x.duration)?x.duration:0); x.onerror=()=>fin(0);
+    setTimeout(()=>fin(0),8000); x.src=u;
+  });
+  /* Une voix refaite garde son nom (un passage régénéré dans ElevenLabs) :
+     la voix gardée sur l'appareil se reconnaît alors à sa durée, qui n'est
+     plus celle du catalogue. Avec une connexion, elle est « périmée » : la
+     page lit la voix et le texte du coffre, et les garde de nouveau. Sans
+     connexion, l'ancienne voix et son ancien texte, gardés ensemble, se
+     lisent encore l'un avec l'autre. */
+  async function auGardeAJour(f,duree){
+    const r=await auGarde(f); if(!r)return {b:null,perime:false};
+    const b=await r.blob();
+    if(duree>0&&navigator.onLine!==false){ const s=await auDureeDe(b); if(s>0&&Math.abs(s-duree)>1.5)return {b,perime:true}; }
+    return {b,perime:false};
+  }
   /* garder un audio : la voix entière, venue du coffre, rangée dans le cache
      du site ; un seul téléchargement à la fois par audio, même si la page
      est quittée et rouverte entre-temps (« suivis » reçoit l'avancement) */
@@ -2326,6 +2345,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     const ici=d.querySelector('.et-au-ici'), tout=d.querySelector('.et-au-tout'), nom=d.querySelector('.et-au-nom'), rep=d.querySelector('.et-au-rep');
     const lignes=[].slice.call(d.querySelectorAll('.et-au-p'));
     const CLE='lv-au:'+f;
+    const gardeVerif=auGardeAJour(f,duree).catch(()=>({b:null,perime:false}));
     let glisse=false, attendu=null, garde=0;
     const fin=()=>barre.max>0?+barre.max:duree;
     const partieDe=s=>{let k=0;for(let i=0;i<P.length;i++)if(s>=P[i][0]-0.05)k=i;return k;};
@@ -2525,8 +2545,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     (async()=>{
       try{
         let r=null;
-        try{ if('caches' in window){const c=await caches.open(AU_CACHE); r=await c.match(auTexte(f));} }catch(_){}
-        if(!r)r=await fetch(auTexte(f));
+        const v=await gardeVerif;
+        try{ if(!v.perime&&'caches' in window){const c=await caches.open(AU_CACHE); r=await c.match(auTexte(f));} }catch(_){}
+        if(!r)r=await fetch(auTexte(f),v.perime?{cache:'no-store'}:undefined);
         if(!r||!r.ok)throw 0;
         const x=await r.json();
         if(OUVERT===o&&Array.isArray(x.mots)){rendTexte(x);bP.hidden=false;}
@@ -2598,11 +2619,17 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       if(source(u)){ if(local)URL.revokeObjectURL(local); local=u; } else URL.revokeObjectURL(u);
       d.classList.add('garde'); bT.setAttribute('aria-label','Télécharger l’audio, ou le retirer de cet appareil');
     }
-    auGarde(f).then(r=>r?r.blob():null).then(b=>{if(b)utilise(b);}).catch(()=>{});
-    function suit(e){
+    /* une voix gardée périmée se garde de nouveau, avec son texte ; la page
+       lit celle du coffre en attendant */
+    gardeVerif.then(v=>{
+      if(!v.b)return;
+      if(!v.perime){utilise(v.b);return;}
+      suit(auMetDeCote(f),'La voix de « '+titre+' » a été refaite : sa nouvelle version est gardée sur cet appareil.');
+    });
+    function suit(e,dit){
       const s=p=>{ if(OUVERT!==o)return; d.classList.add('charge'); bT.style.setProperty('--au-g',Math.round(p*100)+'%'); const l=document.querySelector('.et-au-fen .et-au-av'); if(l)l.textContent=p?Math.round(p*100)+' %':'…'; };
       e.suivis.add(s); s(e.p);
-      e.promesse.then(b=>{ e.suivis.delete(s); if(OUVERT!==o)return; d.classList.remove('charge'); utilise(b); avis('« '+titre+' » est gardé sur cet appareil.'); fermeFeuille(); },
+      e.promesse.then(b=>{ e.suivis.delete(s); if(OUVERT!==o)return; d.classList.remove('charge'); utilise(b); avis(dit||'« '+titre+' » est gardé sur cet appareil.'); fermeFeuille(); },
         er=>{ e.suivis.delete(s); if(OUVERT!==o)return; d.classList.remove('charge'); avis(er&&er.name==='QuotaExceededError'?'Il n’y a plus assez de place sur cet appareil.':'L’audio n’a pas pu être gardé. Réessayez avec une connexion.'); fermeFeuille(); });
     }
     if(AU_EN_COURS[f])suit(AU_EN_COURS[f]);
