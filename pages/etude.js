@@ -2684,6 +2684,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       if(on===enPlein())return;
       if(on)hautAvant=window.scrollY||0;
       d.classList.toggle('plein',on);
+      reveille();
       bP.innerHTML=on?IC_AU_SORT:IC_AU_PLEIN;
       const lib=on?'Quitter le plein écran':'Plein écran'; bP.setAttribute('aria-label',lib); bP.title=lib;
       try{
@@ -2698,13 +2699,30 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       window.dispatchEvent(new Event('resize'));
     }
     bP.addEventListener('click',()=>plein(!enPlein()));
+    /* En plein écran, pendant la lecture, le lecteur s'efface après trois
+       secondes sans geste et revient au moindre mouvement de la souris, au
+       toucher ou à une touche du clavier, comme dans un lecteur vidéo
+       (Emmanuel : « le hud doit s'effacer quand on ne touche rien »). Effacé,
+       il ne se touche pas : le premier toucher le fait seulement revenir. À
+       l'arrêt, il reste visible. */
+    let tCalme=0;
+    function reveille(){
+      clearTimeout(tCalme); d.classList.remove('calme');
+      if(enPlein()&&!a.paused)tCalme=setTimeout(()=>{if(enPlein()&&!a.paused)d.classList.add('calme');},3000);
+    }
+    /* un mouvement de souris compte s'il déplace vraiment le pointeur : le
+       navigateur en signale parfois un quand le texte change sous lui */
+    let px=-1,py=-1;
+    d.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&Math.abs(e.clientX-px)+Math.abs(e.clientY-py)<3)return;px=e.clientX;py=e.clientY;reveille();},{passive:true});
+    ['pointerdown','keydown','wheel'].forEach(t=>d.addEventListener(t,reveille,{passive:true}));
+    a.addEventListener('play',reveille); a.addEventListener('pause',reveille);
     const surSortie=()=>{if(!pleinEl()&&enPlein())plein(false);};
     document.addEventListener('fullscreenchange',surSortie);
     document.addEventListener('webkitfullscreenchange',surSortie);
     /* Échap ne fait que sortir du plein écran : il ne referme pas la page */
     const surTouche=e=>{if(e.key==='Escape'&&enPlein()){e.preventDefault();e.stopImmediatePropagation();plein(false);}};
     window.addEventListener('keydown',surTouche,true);
-    o.quittePlein=()=>{plein(false);document.removeEventListener('fullscreenchange',surSortie);document.removeEventListener('webkitfullscreenchange',surSortie);window.removeEventListener('keydown',surTouche,true);};
+    o.quittePlein=()=>{plein(false);clearTimeout(tCalme);document.removeEventListener('fullscreenchange',surSortie);document.removeEventListener('webkitfullscreenchange',surSortie);window.removeEventListener('keydown',surTouche,true);};
     /* ── garder l'audio sur l'appareil ──
        Un audio gardé se lit depuis l'appareil (une adresse locale faite de
        la voix gardée), avec ou sans connexion ; la voix change de source

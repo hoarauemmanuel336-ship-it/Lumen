@@ -280,6 +280,9 @@ a.et-vp-b:focus-visible{outline:1px solid #fff;outline-offset:2px}
 .et-aup.plein .et-au-phrase .it{font-style:italic}
 .et-aup.plein .et-au-phrase .ref{font-weight:700}
 .et-aup.plein .et-au-lect{width:min(100%,900px);margin:0 auto;zoom:1}
+.et-aup.plein .et-au-lect,.et-aup.plein .et-au-err{transition:opacity .5s ease}
+.et-aup.plein.calme .et-au-lect,.et-aup.plein.calme .et-au-err{opacity:0;pointer-events:none}
+.et-aup.plein.calme{cursor:none}
 @media (max-width:640px){.et-aup.plein .et-au-phrase{top:42%;width:calc(100vw - 40px);font-size:clamp(21px,6vw,29px)}}
 /* un téléphone tenu à l'horizontale : peu de hauteur, la phrase se fait un peu plus petite et monte, pour ne jamais toucher le lecteur */
 @media (orientation:landscape) and (max-height:500px){.et-aup.plein .et-au-phrase{top:40%;width:min(82vw,26em);font-size:clamp(20px,3.3vw,28px)}}
