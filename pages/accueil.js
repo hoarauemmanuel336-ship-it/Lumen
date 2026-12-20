@@ -867,13 +867,15 @@
      suivi d'un petit chevron qui se retourne (le choix se garde sur
      l'appareil), pour que la page reste sobre (Emmanuel : « trop de
      choses », « des choses plus subtiles ») ; à chaque mystère, ce qu'on
-     annonce (son nom, en grand), puis son verset « à méditer », plus pâle,
+     annonce, tel qu'on le dit (« À annoncer », puis « Deuxième mystère
+     douloureux : » et le nom en grand, d'un seul tenant), puis son verset
+     « à méditer », plus pâle,
      sa référence plus petite parce qu'elle ne se dit pas, et l'ordre de la
      suite : un instant de silence, puis le Notre Père */
   function guideChapelet(z) {
     var L = etapesChapelet(), s = CHAPELET[CHP.serie];
     if (CHP.i >= L.length) CHP.i = 0;
-    var e = L[CHP.i], vus = {}, j, sur = '', nom = '', txt = '', plus = '';
+    var e = L[CHP.i], vus = {}, j, sur = '', rang = '', nom = '', txt = '', plus = '';
     for (j = 0; j < CHP.i; j++) vus[L[j].b] = 1;
     /* le grain où l'on prie prend la crème de l'accent, comme dans les
        vidéos ce que la voix met en avant, puis rend la main au blanc une
@@ -890,7 +892,7 @@
     else if (e.t === 'gloire') { sur = e.d == null ? 'Avant la première dizaine' : 'Fin de la ' + ORDF[e.d] + ' dizaine'; nom = 'Gloire au Père'; txt = prTexte('gloire') + (e.d == null ? '' : '<p class="ch-puis">Puis, si l’on veut, la prière de Fatima</p>' + prTexte('fatima')); }
     else if (e.t === 'mys') {
       var x = s.m[e.d];
-      sur = 'On annonce le ' + ORD[e.d].toLowerCase() + ' mystère ' + CHP.serie; nom = x[0];
+      sur = 'À annoncer'; rang = ORD[e.d] + ' mystère ' + CHP.serie + ' :'; nom = x[0];
       plus = '<p class="ch-amed">À méditer</p><p class="ch-v"><em>«' + NB + esc(x[2]) + NB + '»</em> <strong>' + esc(x[3]) + '</strong></p><p class="ch-puis">Un instant de silence, puis le Notre Père</p>';
       txt = prTexte('np');
     }
@@ -898,7 +900,7 @@
     var t = z.querySelector('.ch-txt');
     z.classList.toggle('texte', !!CHP.texte);
     t.scrollTop = 0;
-    t.innerHTML = '<p class="ch-sur">' + esc(sur) + '</p><h3 class="ch-gt"><button type="button" class="ch-nomb' + (CHP.texte ? ' ouvert' : '') + '" aria-expanded="' + CHP.texte + '" title="' + (CHP.texte ? 'Masquer la prière' : 'Afficher la prière') + '">' + esc(nom) + IC_CHEVB + '</button></h3>' + plus + (CHP.texte ? txt : '');
+    t.innerHTML = '<p class="ch-sur">' + esc(sur) + '</p>' + (rang ? '<p class="ch-rang">' + esc(rang) + '</p>' : '') + '<h3 class="ch-gt"><button type="button" class="ch-nomb' + (CHP.texte ? ' ouvert' : '') + '" aria-expanded="' + CHP.texte + '" title="' + (CHP.texte ? 'Masquer la prière' : 'Afficher la prière') + '">' + esc(nom) + IC_CHEVB + '</button></h3>' + plus + (CHP.texte ? txt : '');
     typoTexte(t);
     z.querySelector('.ch-prec').style.visibility = CHP.i ? '' : 'hidden';
     gardeCHP();
