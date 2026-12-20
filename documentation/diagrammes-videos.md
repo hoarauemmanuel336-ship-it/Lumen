@@ -48,6 +48,8 @@ La voix s'envoie au coffre avec l'espèce « video », dans videos/, telle qu'El
 
 **Les références ne se disent pas.** La voix lit les citations de la Bible sans leur référence (Emmanuel : « je ne veux plus que l'IA lise les références ») ; la référence paraît seulement à l'écran, en gras après la citation, dans le texte affiché.
 
+**Les positions erronées qui font partie du sujet.** La skill video-animee laisse entrer une erreur dans le texte quand le sujet ne se comprend pas sans elle. Dans les vues du parcours, c'est le cas d'une hérésie à laquelle un concile a répondu, d'une théorie dont une découverte est partie, d'un débat qui a donné sa forme à une doctrine. Elle s'y présente comme un fait de l'histoire, avec ceux qui l'ont tenue, ce qu'elle affirmait et ce qui l'a fait écarter, et la vérité qui lui répond garde la plus grande place.
+
 ### Le lecteur des vidéos du site
 
 Toute vidéo du site prend le lecteur de référence, rangé dans `documentation/video-lecteur/` : `lecteur.js` remplace le lecteur que la skill video-animee fait écrire, et `lecteur-ajout.css` s'ajoute à la fin de la feuille de style de la page. Ce lecteur pose lui-même ses pièces (grand bouton, signe d'attente, message d'erreur, avis de reprise) : la page n'a rien d'autre à prévoir. Il fait, en plus de ce que demande la skill :
