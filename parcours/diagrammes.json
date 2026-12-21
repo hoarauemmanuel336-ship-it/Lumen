@@ -501,7 +501,86 @@
        "titre": "Les épîtres aux Corinthiens",
        "diagramme": "19-les-epitres-aux-corinthiens.html",
        "video": null,
-       "desc": "Une communauté et ses problèmes, la charité et la résurrection."
+       "desc": "Une communauté et ses problèmes, la charité et la résurrection.",
+       "audio": {
+        "fichier": "19-les-epitres-aux-corinthiens.mp3",
+        "duree": 3858.31,
+        "empreinte": "1d6ce4237a6f",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          100.22,
+          "Corinthe"
+         ],
+         [
+          261.94,
+          "Une correspondance mouvementée"
+         ],
+         [
+          449.2,
+          "La folie de la Croix"
+         ],
+         [
+          778.16,
+          "Le corps, temple de l’Esprit"
+         ],
+         [
+          1005.92,
+          "Le mariage et la virginité"
+         ],
+         [
+          1172.82,
+          "La liberté et l’amour du frère"
+         ],
+         [
+          1374.98,
+          "Le repas du Seigneur"
+         ],
+         [
+          1610.08,
+          "Un seul corps, des dons nombreux"
+         ],
+         [
+          1863.06,
+          "La charité"
+         ],
+         [
+          2077.94,
+          "La résurrection"
+         ],
+         [
+          2548.36,
+          "La lettre la plus personnelle"
+         ],
+         [
+          2676.3,
+          "La Nouvelle Alliance"
+         ],
+         [
+          2830.62,
+          "Un trésor dans des vases d’argile"
+         ],
+         [
+          3056.82,
+          "La réconciliation"
+         ],
+         [
+          3214.58,
+          "La collecte"
+         ],
+         [
+          3353.78,
+          "La force dans la faiblesse"
+         ],
+         [
+          3732.3,
+          "Synthèse"
+         ]
+        ]
+       }
       },
       {
        "titre": "Les lettres de captivité",
