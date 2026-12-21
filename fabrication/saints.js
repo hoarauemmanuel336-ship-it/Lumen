@@ -99,7 +99,7 @@ module.exports = function saints(OUT, bible) {
         const [n, leg, aut, lic, src] = g[1].split(' | ');
         if (!src) throw new Error('saints : image mal écrite, ' + f + ' (' + n + ')');
         const im = pose(`${DOS}images/${n}`);
-        return `<figure class="vs-image"><img src="${im.src}" alt="" width="${im.taille[0]}" height="${im.taille[1]}" loading="lazy"><figcaption>${credit(leg, aut, lic, src)}</figcaption></figure>`;
+        return `<figure class="vs-image"><img src="${im.src}" alt="" width="${im.taille[0]}" height="${im.taille[1]}" style="--r:${(im.taille[0] / im.taille[1]).toFixed(4)}" loading="lazy"><figcaption>${credit(leg, aut, lic, src)}</figcaption></figure>`;
       }
       return '<p>' + enHTML(p) + '</p>';
     }).join('\n');
@@ -142,7 +142,7 @@ module.exports = function saints(OUT, bible) {
     <p class="vs-q">${enHTML(v.qualite)}</p>
     <p class="vs-d">${enHTML(v.dates[0].toUpperCase() + v.dates.slice(1))}. Fête le ${exposants(v.feteDite)}.</p>
     <div class="vs-corps">
-      <aside class="vs-img"><figure><img src="${v.img.src}" alt="${esc(typo(v.nom))}" width="${l}" height="${h}" fetchpriority="high"><figcaption>${credit(v.legende, v.image_auteur, v.image_licence, v.image_source)}</figcaption></figure>${v.fiche.length ? `<dl>${v.fiche.map(([c, t]) => `<div><dt>${enHTML(c)}</dt><dd>${enHTML(t)}</dd></div>`).join('')}</dl>` : ''}</aside>
+      <aside class="vs-img"><figure><img src="${v.img.src}" alt="${esc(typo(v.nom))}" width="${l}" height="${h}" style="--r:${(l / h).toFixed(4)}" fetchpriority="high"><figcaption>${credit(v.legende, v.image_auteur, v.image_licence, v.image_source)}</figcaption></figure>${v.fiche.length ? `<dl>${v.fiche.map(([c, t]) => `<div><dt>${enHTML(c)}</dt><dd>${enHTML(t)}</dd></div>`).join('')}</dl>` : ''}</aside>
       <div class="vs-texte">
 ${v.html}
       </div>

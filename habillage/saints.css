@@ -132,11 +132,32 @@ html body .vs-suite .vs-apres{margin-left:auto;text-align:right}
   html body .vs-longue .vs-suite{order:3}
   html body .vs-som ul ul{display:none}
 }
+
+/* la ligne qui dit où l'on est, sur page étroite et téléphone (pages/saint-vie.js) */
+html body .vs-lieu{display:none}
+@media(max-width:1180px){
+  html body .vs-lieu:not([hidden]){display:block;position:absolute;top:100%;left:0;right:0;background:#000;border-bottom:1px solid var(--h-l1);font-family:var(--h-ui)}
+  html body .vs-lieu button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:42px;padding:6px 32px;border:0;background:none;color:var(--h-or);font:inherit;font-size:16px;line-height:1.25;text-align:left;cursor:pointer}
+  html body .vs-lieu button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  html body .vs-lieu button svg{flex:none;transition:transform .25s}
+  html body .vs-lieu button[aria-expanded=true] svg{transform:rotate(180deg)}
+  html body .vs-lieu nav{position:relative;max-height:52vh;overflow-y:auto;overscroll-behavior:contain;padding:4px 0 14px;border-top:1px solid var(--h-l1)}
+  html body .vs-lieu ul{margin:0;padding:0;list-style:none}
+  html body .vs-lieu nav a{position:relative;display:block;padding:9px 32px;font-size:17px;line-height:1.25;color:var(--h-t1);text-decoration:none}
+  html body .vs-lieu ul ul a{padding-left:50px;color:var(--h-t3)}
+  html body .vs-lieu nav a.ici{color:var(--h-or)}
+  html body .vs-lieu nav a.ici::before{content:'';position:absolute;left:0;top:8px;bottom:8px;width:2px;background:var(--h-or)}
+  /* l'onglet Bible laisse la place au sommaire ouvert */
+  html.vs-lieu-ouvert body #bp-tab{visibility:hidden}
+  html body .vs-longue .vs-texte :is(h2,h3){scroll-margin-top:122px}
+}
 @media(max-width:720px){
   html body .vs{padding-top:14px}
   html body .vs h1{font-size:34px;margin-top:20px}
   html body .vs :is(.vs-img,.vs .vs-image,.vs-image){float:none;width:auto;margin:0 0 26px}
-  html body .vs figure img{width:auto;max-width:100%;max-height:46vh;margin:0 auto}
+  /* la largeur se calcule des proportions de l'image (--r) : sa place est
+     tenue avant qu'elle arrive, et une section touchée s'ouvre au bon endroit */
+  html body .vs figure img{width:min(100%,calc(46vh*var(--r,1)));margin:0 auto}
   html body .vs figcaption{text-align:center}
   html body .vs-img dl{font-size:16px}
   html body .vs-img dl div{grid-template-columns:118px minmax(0,1fr)}
@@ -144,6 +165,9 @@ html body .vs-suite .vs-apres{margin-left:auto;text-align:right}
   html body .vs-texte h3{font-size:25px;margin-top:48px}
   html body .vs-texte h2+h3{margin-top:28px}
   html body .vs-texte p{font-size:calc(18px*var(--lvz,1))}
+  html body .vs-lieu button,html body .vs-lieu nav a{padding-left:20px;padding-right:20px}
+  html body .vs-lieu ul ul a{padding-left:38px}
+  html body .vs-lieu nav{max-height:62vh}
 }
 
 /* ── SUR ORDINATEUR, L'AGRANDISSEMENT ──
