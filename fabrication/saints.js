@@ -133,7 +133,7 @@ module.exports = function saints(OUT, bible) {
       slug: v.slug, chemin: `/saints/${v.slug}.html`,
       titre: esc(typo(v.nom)) + ' : sa vie · Lumen Veritatis', description: esc(typo(v.resume)),
       main: `<article class="vue vs${v.sommaire.length ? ' vs-longue' : ''}">
-    ${v.sommaire.length ? `<nav class="vs-som" id="vs-som" aria-label="Sommaire"><p>Sommaire</p><ul>${v.sommaire.map(x =>
+    ${v.sommaire.length ? `<nav class="vs-som" id="vs-som" aria-label="Sommaire"><ul>${v.sommaire.map(x =>
       `<li><a href="#${x.id}">${x.titre}</a>${x.sections.length ? `<ul>${x.sections.map(y => `<li><a href="#${y.id}">${y.titre}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ul></nav>` : ''}
     <div class="vs-page">
     <a class="vs-retour" href="/saints.html">← Les saints</a>
