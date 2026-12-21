@@ -17,6 +17,12 @@
      leurs vidéos, rangées dans videos/ : chaque vidéo est une page qui
      porte son film, avec sa voix à côté (même nom, .mp3), servie par
      morceaux (voir sertVoix).
+   · /donnees-etude.json (le catalogue des vues d'ensemble et le sommaire
+     des cours, lus par Étude), /audios/<nom>.json (le texte qui suit la
+     voix d'un audio) et /nouveautes.html viennent du coffre, où le robot
+     du site les range à chaque dépôt : un dépôt qui ne change qu'eux ne
+     reconstruit pas le site. Sans eux dans le coffre, le site sert sa
+     propre copie (voir sertDepot).
    · Un cours ouvert directement à son adresse (un lecteur
      venu d'un moteur de recherche, ou le moteur lui-même) reçoit en plus
      son titre, sa description et un lien vers le site (voir habille).
@@ -238,6 +244,52 @@ async function sertVoix(req, nom) {
   return new Response(req.method === 'HEAD' ? null : r.body, { status: r.status, headers: h });
 }
 
+/* ── CE QUE LE ROBOT DU SITE RANGE À CHAQUE DÉPÔT ──
+   Le robot du site (.github/workflows/site.yml) fabrique le site à chaque
+   dépôt et range dans le coffre ce qui change sans demander de
+   reconstruction : les données d'Étude (etude/donnees.json), le texte de
+   chaque audio (audios/) et la page des nouveautés (pages/nouveautes.html),
+   compressés (gzip). Ils gardent leur adresse sur le site ; le navigateur
+   les revalide à chaque fois, sans les retélécharger s'ils n'ont pas
+   changé. Le coffre qui ne les a pas, ou qui ne répond pas, laisse la main
+   au site, qui sert la copie de sa dernière fabrication. */
+const DU_DEPOT = {
+  '/donnees-etude.json': ['etude/donnees.json', 'application/json; charset=utf-8'],
+  '/nouveautes.html': ['pages/nouveautes.html', 'text/html; charset=utf-8'],
+};
+async function sertDepot(req, cle, type, suite) {
+  const entetes = {};
+  for (const h of ['if-none-match', 'if-modified-since']) {
+    const v = req.headers.get(h);
+    if (v) entetes[h] = v;
+  }
+  let r;
+  try { r = await demande(req.method === 'HEAD' ? 'HEAD' : 'GET', cle, { entetes }); }
+  catch (e) { return suite(); }
+  if (r.status !== 200 && r.status !== 304) { try { await r.body?.cancel(); } catch (_) {} return suite(); }
+  const h = new Headers();
+  for (const k of ['content-length', 'etag', 'last-modified']) {
+    const v = r.headers.get(k);
+    if (v) h.set(k, v);
+  }
+  let corps = req.method === 'HEAD' || r.status === 304 ? null : r.body;
+  if (/gzip/i.test(r.headers.get('content-type') || '')) {
+    if (/\bgzip\b/i.test(req.headers.get('accept-encoding') || '')) h.set('content-encoding', 'gzip');
+    else { h.delete('content-length'); if (corps) corps = corps.pipeThrough(new DecompressionStream('gzip')); }
+  }
+  h.set('vary', 'accept-encoding');
+  h.set('content-type', type);
+  /* les en-têtes de netlify.toml ne s'appliquent pas à ce que sert une
+     fonction : ceux du site se posent ici */
+  h.set('x-content-type-options', 'nosniff');
+  h.set('x-frame-options', 'SAMEORIGIN');
+  h.set('referrer-policy', 'strict-origin-when-cross-origin');
+  h.set('permissions-policy', 'camera=(), microphone=(), geolocation=()');
+  h.set('cache-control', 'public, no-cache');
+  if (type.startsWith('application/json') || !REFERENCEMENT.ouvert) h.set('x-robots-tag', 'noindex, nofollow');
+  return new Response(corps, { status: r.status, headers: h });
+}
+
 /* ── UN COURS AVEC SA SEULE LEÇON D'ARRIVÉE ──
    « 17-les-prophetes.m.html?lecon=m3 » : le morceau du cours, où seule la
    leçon d'arrivée reste entière (netlify/serveur/lecon.js). Étude le
@@ -320,6 +372,13 @@ export default async (req, context) => {
   if (url.pathname === '/api/fichiers') return api(req);
   if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('Méthode non permise.', { status: 405 });
   let cle = '';
+  const suite = () => (context && context.next ? context.next() : new Response('Introuvable.', { status: 404 }));
+  if (DU_DEPOT[url.pathname]) return sertDepot(req, DU_DEPOT[url.pathname][0], DU_DEPOT[url.pathname][1], suite);
+  if (url.pathname.startsWith('/audios/')) {
+    try { cle = decodeURIComponent(url.pathname.slice('/audios/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.json$/.test(cle)) return new Response('Introuvable.', { status: 404 });
+    return sertDepot(req, 'audios/' + cle, 'application/json; charset=utf-8', suite);
+  }
   if (url.pathname.startsWith('/parcours/cours/')) {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/cours/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     if (url.searchParams.has('lecon') && req.method === 'GET') return sertLecon(req, cle, url.searchParams.get('lecon') || '');
@@ -347,4 +406,4 @@ export default async (req, context) => {
   return sert(req, cle);
 };
 
-export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*', '/parcours/videos/*'] };
+export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*', '/parcours/videos/*', '/donnees-etude.json', '/audios/*', '/nouveautes.html'] };

@@ -177,9 +177,12 @@ module.exports = async function publication(OUT, attendu) {
   /* 3. LE SERVICE WORKER DU SITE reçoit les empreintes du site et de la
      Bible : un changement de l'un ou de l'autre renouvelle le bon cache */
   if (fs.existsSync('racine/site-sw.js')) {
+    /* l'heure du dépôt qu'Étude porte avec ses données (DONNEES_T, voir la
+       fabrication) n'entre pas dans l'empreinte : sans autre changement, elle
+       ne doit ni renouveler le cache des visiteurs ni recharger leurs pages */
     const empreinte = (fichiers) => {
       const h = crypto.createHash('sha1');
-      for (const f of fichiers) if (fs.existsSync(f)) h.update(f).update(fs.readFileSync(f));
+      for (const f of fichiers) if (fs.existsSync(f)) h.update(f).update(fs.readFileSync(f, 'utf8').replace(/DONNEES_T=\d+/g, 'DONNEES_T=0'));
       return h.digest('hex').slice(0, 12);
     };
     /* tous les fichiers d'un dossier, sous-dossiers compris (les

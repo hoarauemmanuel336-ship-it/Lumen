@@ -1162,7 +1162,36 @@ function diagrammesDuParcours() {
   }
   return d;
 }
+/* ── LES DONNÉES D'ÉTUDE, DANS LA PAGE ET DANS LE COFFRE ──
+   Le catalogue des vues d'ensemble et ce qu'Étude sait des fichiers de
+   cours (empreinte, lettres de ses cours, comptes d'acquis) changent à
+   chaque audio, diagramme ou cours refait. Ils entrent dans la page, pour
+   qu'Étude s'ouvre aussitôt, et s'écrivent aussi à part
+   (donnees-etude.json) : le robot du site (.github/workflows/site.yml) les
+   range dans le coffre à chaque dépôt, et Étude y prend la version la plus
+   récente, si bien qu'un dépôt qui ne change que ces données ne
+   reconstruit pas le site (fabrication/sans-reconstruire.js). « t » est
+   l'heure du dépôt d'où elles viennent : entre la page, la copie gardée
+   sur l'appareil et le coffre, Étude prend la plus récente
+   (pages/etude.js, « LES DONNÉES D'ÉTUDE »). */
+function heureDuDepot() {
+  try { return Number(require('child_process').execSync('git log -1 --format=%ct', { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim()) || 0; }
+  catch (e) { return 0; }
+}
+function donneesEtude() {
+  const sommaire = JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'));
+  const par = f => Object.fromEntries(Object.entries(sommaire).map(([n, d]) => [n, f(d)]));
+  return {
+    t: heureDuDepot(),
+    diagrammes: diagrammesDuParcours(),
+    sais: par(d => d.sais || {}),
+    empreintes: par(d => String(d.empreinte || '').slice(0, 16)),
+    lettres: par(d => Object.keys(d.cours || {})),
+  };
+}
 if (fs.existsSync('parcours/la-foi-catholique.html')) {
+  const DONNEES = donneesEtude();
+  ecrire('donnees-etude.json', JSON.stringify(DONNEES));
   const svg = (d, w = 1.6) => `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   ecrire('etude.html', page({
     lang: 'fr', title: 'Étude · La foi catholique, cours par cours · Lumen Veritatis',
@@ -1178,11 +1207,12 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   </div>
   <script>document.body.classList.add('plein');</script>
   <script>const LIENS_COURS=${JSON.stringify(JSON.parse(fs.readFileSync('parcours/cours.json', 'utf8'))).replace(/</g, '\\u003c')};
-  const SAIS_COURS=${JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'))).map(([f, d]) => [f, d.sais || {}])))};
-  const EMPREINTES_COURS=${JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'))).map(([f, d]) => [f, String(d.empreinte || '').slice(0, 16)])))};
-  const LETTRES_COURS=${JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'))).map(([f, d]) => [f, Object.keys(d.cours || {})])))};
+  const SAIS_COURS=${JSON.stringify(DONNEES.sais)};
+  const EMPREINTES_COURS=${JSON.stringify(DONNEES.empreintes)};
+  const LETTRES_COURS=${JSON.stringify(DONNEES.lettres)};
   const THEMES_COURS=${JSON.stringify(themesDesCours()).replace(/</g, '\\u003c')};
-  const DIAGRAMMES=${JSON.stringify(diagrammesDuParcours()).replace(/</g, '\\u003c')};
+  const DIAGRAMMES=${JSON.stringify(DONNEES.diagrammes).replace(/</g, '\\u003c')};
+  const DONNEES_T=${DONNEES.t};
   const COULEURS_DIAG=${JSON.stringify(fs.existsSync('parcours/couleurs-diagrammes.json') ? JSON.parse(fs.readFileSync('parcours/couleurs-diagrammes.json', 'utf8')).diagrammes || {} : {})};
   const DIVISIONS=${JSON.stringify(divisionsDuParcours().liste).replace(/</g, '\\u003c')};
   const EMPREINTE_PARCOURS='__EMPREINTE_PARCOURS__';
@@ -1199,8 +1229,9 @@ if (fs.existsSync(CONTENU + 'liturgie')) {
 }
 
 // le texte de chaque audio d'Étude, qui suit la voix (fabrication/audio-texte.js,
-// pages/etude.js, LES AUDIOS) : servi à /audios/, il doit appartenir à un audio
-// du catalogue, et ses mots tenir dans la durée de la voix
+// pages/etude.js, LES AUDIOS) : servi à /audios/ par le coffre, où le robot du
+// site le range depuis cette copie, et sinon par le site ; il doit appartenir à
+// un audio du catalogue, et ses mots tenir dans la durée de la voix
 if (fs.existsSync(CONTENU + 'audios')) {
   const audios = {};
   for (const b of diagrammesDuParcours().blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) if (p.audio) audios[p.audio.fichier.replace(/\.mp3$/, '')] = p.audio;

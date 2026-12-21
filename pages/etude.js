@@ -21,6 +21,58 @@
   ['cormorant-garamond-latin-normal','eb-garamond-latin-normal'].forEach(f=>{const l=document.createElement('link');l.rel='preload';l.as='font';l.type='font/woff2';l.crossOrigin='anonymous';l.href='/polices-cours/site-'+f+'.woff2';document.head.appendChild(l);});
   const acts=document.getElementById('et-acts');
   if(!acts)return;
+  /* ── LES DONNÉES D'ÉTUDE ──
+     Le catalogue des vues d'ensemble (DIAGRAMMES) et ce qu'Étude sait des
+     fichiers de cours (EMPREINTES_COURS, LETTRES_COURS, SAIS_COURS) viennent
+     du coffre, où le robot du site les range à chaque dépôt
+     (/donnees-etude.json, servi par fichiers.js) : un audio, un diagramme ou
+     un cours refait paraît ainsi sans que le site soit reconstruit
+     (Emmanuel : « on ne peut pas mettre tout ça sur R2 ? »). Le coffre fait
+     foi quand il répond ; seule une page plus récente que lui (« t », l'heure
+     du dépôt d'où viennent les données : le robot n'a pas encore fini) garde
+     les siennes. En attendant sa réponse, ou sans connexion, Étude prend la
+     copie que l'appareil a gardée du coffre, si elle n'est pas plus ancienne
+     que la page, sinon celle de la page. Ce qui change se redessine (voir
+     « lv-donnees ») ; un contenu identique ne redessine rien. Ce qui s'ouvre
+     à son adresse (un cours, un audio, un diagramme, une vidéo) attend cette
+     réponse un court instant, une seule fois, pour ne pas prendre une copie
+     que le coffre a remplacée. */
+  const DONNEES_PAGE=typeof DONNEES_T==='number'?DONNEES_T:0;
+  let DONNEES_CLE='', DONNEES_N=0, DONNEES_FINI=false, DONNEES_ATTENDU=false;
+  const cleDonnees=x=>JSON.stringify([x.diagrammes,x.empreintes,x.lettres,x.sais]);
+  try{ DONNEES_CLE=cleDonnees({diagrammes:DIAGRAMMES,empreintes:EMPREINTES_COURS,lettres:LETTRES_COURS,sais:SAIS_COURS}); }catch(_){}
+  /* prend les données si elles sont bien formées et pas plus anciennes que
+     la page ; vrai si quelque chose a changé */
+  function prendDonnees(x){
+    if(!x||typeof x!=='object'||!(x.t>=DONNEES_PAGE)||!x.diagrammes||!Array.isArray(x.diagrammes.blocs)||!x.empreintes||!x.lettres||!x.sais)return false;
+    const cle=cleDonnees(x);
+    if(cle===DONNEES_CLE)return false;
+    const remplace=(o,n)=>{if(!o||typeof o!=='object')return;for(const k of Object.keys(o))delete o[k];Object.assign(o,n);};
+    if(typeof DIAGRAMMES==='object')remplace(DIAGRAMMES,x.diagrammes);
+    if(typeof EMPREINTES_COURS==='object')remplace(EMPREINTES_COURS,x.empreintes);
+    if(typeof LETTRES_COURS==='object')remplace(LETTRES_COURS,x.lettres);
+    if(typeof SAIS_COURS==='object')remplace(SAIS_COURS,x.sais);
+    DONNEES_CLE=cle; DONNEES_N++;
+    return true;
+  }
+  try{ prendDonnees(JSON.parse(localStorage.getItem('lv_etude_donnees')||'null')); }catch(_){}
+  const DONNEES_PRETES=(async()=>{
+    const fin=new AbortController(), minuterie=setTimeout(()=>fin.abort(),8000);
+    try{
+      const r=await fetch('/donnees-etude.json',{cache:'no-cache',signal:fin.signal});
+      const x=r.ok?await r.json():null;
+      if(!x||!(x.t>=DONNEES_PAGE))return;
+      try{localStorage.setItem('lv_etude_donnees',JSON.stringify(x));}catch(_){}
+      if(prendDonnees(x))window.dispatchEvent(new Event('lv-donnees'));
+    }catch(_){}
+    finally{clearTimeout(minuterie);DONNEES_FINI=true;}
+  })();
+  /* une seule attente, d'au plus 1,2 s : la suite s'ouvre sans attendre */
+  const donneesPretes=()=>{
+    if(DONNEES_FINI||DONNEES_ATTENDU)return Promise.resolve();
+    DONNEES_ATTENDU=true;
+    return Promise.race([DONNEES_PRETES,new Promise(r=>setTimeout(r,1200))]);
+  };
   /* ── SUR TÉLÉPHONE, C'EST LA PAGE QUI DÉFILE ──
      Les navigateurs de téléphone ne rangent leur barre que quand la page
      elle-même défile (Emmanuel : « ça marche quand je suis sur la Bible
@@ -844,9 +896,10 @@ window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==pare
 if(Array.isArray(d.lvBlocsOuverts)){OUV={};d.lvBlocsOuverts.forEach(function(i){if(typeof i==='number')OUV[i]=true;});if(PRET)applique();}
 if(typeof d.lvVa==='string'){ouvreVers(document.getElementById(d.lvVa));}
 if(typeof d.lvMode==='string'){MODE=d.lvMode==='vues'?'vues':'cours';if(PRET)poseMode();}
-if('lvReprise' in d){var x=d.lvReprise;REP=x&&typeof x.f==='string'&&typeof x.t==='string'?{f:x.f,t:x.t}:null;montreReprise();}});
+if('lvReprise' in d){var x=d.lvReprise;REP=x&&typeof x.f==='string'&&typeof x.t==='string'?{f:x.f,t:x.t}:null;montreReprise();}
+if(Array.isArray(d.lvVuesDonnees))nouvellesVues(d.lvVuesDonnees);});
 /* ── LES VUES D'ENSEMBLE, DANS LE PARCOURS MÊME ──
-   L'onglet « Vues d'ensemble » est le même parcours avec d'autres contenus (Emmanuel : « c'est censé être le même genre de parcours sauf que le contenu et la nature change ») : mêmes blocs, mêmes thèmes, dessinés avec les classes du moteur, donc à la même taille et à la même place, sans « + » ni explication qui se déplie, comme dans l'onglet « Cours ». Les thèmes ne se déplient pas (Emmanuel : « supprime le fait de déplier les thèmes ») : un thème dont une vue est faite porte une caméra, et toucher la caméra ouvre la page de ses vues (lvVueTheme), comme le mortier ouvre le choix des cours. Le catalogue (parcours/diagrammes.json) arrive avec le script. Les clics des vues s'arrêtent à elles : le moteur du parcours ne les voit pas. */
+   L'onglet « Vues d'ensemble » est le même parcours avec d'autres contenus (Emmanuel : « c'est censé être le même genre de parcours sauf que le contenu et la nature change ») : mêmes blocs, mêmes thèmes, dessinés avec les classes du moteur, donc à la même taille et à la même place, sans « + » ni explication qui se déplie, comme dans l'onglet « Cours ». Les thèmes ne se déplient pas (Emmanuel : « supprime le fait de déplier les thèmes ») : un thème dont une vue est faite porte une caméra, et toucher la caméra ouvre la page de ses vues (lvVueTheme), comme le mortier ouvre le choix des cours. Le catalogue (parcours/diagrammes.json) arrive avec le script, et le catalogue plus récent du coffre le remplace quand il arrive (lvVuesDonnees, voir LES DONNÉES D'ÉTUDE). Les clics des vues s'arrêtent à elles : le moteur du parcours ne les voit pas. */
 var VUES=__LV_VUES__,MODE='cours',VV=null,OUVV={},SOUS0=null;
 var IC_CAM='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
 var cssV='html.lv-vues #w>.bh,html.lv-vues #w>.th,html.lv-vues #w>.xw,html.lv-vues #w>.lv-env,html.lv-vues #w>.lv-fin,html.lv-vues #w>.lv-rep,html.lv-vues #w>.lv-dv{display:none!important}'
@@ -909,6 +962,8 @@ VV=document.createElement('div');VV.className='lv-vv';VV.innerHTML=h;
 var R=W.querySelector('.lv-rep');W.insertBefore(VV,R&&R.parentNode===W?R.nextSibling:O.nextSibling);
 VV.addEventListener('click',clicV);VV.addEventListener('keydown',function(ev){if((ev.key==='Enter'||ev.key===' ')&&ev.target.getAttribute&&ev.target.getAttribute('role')==='button'){ev.preventDefault();ev.stopPropagation();ev.target.click();}});
 return VV;}
+/* le catalogue a changé (LES DONNÉES D'ÉTUDE, dans la page) : les vues se refont, les blocs ouverts le restent */
+function nouvellesVues(v){if(JSON.stringify(v)===JSON.stringify(VUES))return;if(v.length!==VUES.length)OUVV={};VUES=v;if(!VV)return;VV.remove();VV=null;if(MODE==='vues'&&construitV()){appliqueV();ajusteDivsBientot();}}
 function blocsV(){if(!VV)return [];return [].map.call(VV.querySelectorAll('.bh.lv-b'),function(hh){var i=hh.getAttribute('data-vb');return {h:hh,c:[].slice.call(VV.querySelectorAll('[data-vi="'+i+'"]'))};});}
 function appliqueV(){blocsV().forEach(function(b,i){var o=!!OUVV[i];b.h.classList.toggle('lv-o',o);b.h.setAttribute('aria-expanded',o?'true':'false');b.c.forEach(function(e,k){e.classList.toggle('lv-cache',!o);e.classList.toggle('lv-dt',k===b.c.length-1);});});fleche();}
 function clicV(ev){var t=ev.target;if(t&&t.nodeType!==1)t=t.parentElement;if(!t)return;ev.stopPropagation();var x;
@@ -1530,6 +1585,14 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     return true;
   }
   async function montre(ancre,lettre,som,doux,attendre){
+    /* ce qui s'ouvre à son adresse prend ce que donne le coffre (LES DONNÉES
+       D'ÉTUDE) ; si l'adresse change pendant l'attente, l'appel qui l'a
+       changée s'en charge */
+    if(!DONNEES_FINI&&!DONNEES_ATTENDU&&location.hash&&location.hash!=='#v'){
+      const h0=location.hash;
+      await donneesPretes();
+      if(location.hash!==h0)return;
+    }
     const vt=vueThemeDuLien();
     if(vt){
       if(OUVERT&&OUVERT.id==='vt_'+vt)return;
@@ -1717,10 +1780,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        contenu (ouverture du cours, sections fermées) écraserait la reprise.
        Un contenu qui ne se déclare pas (une page sans moteur) suit le
        chargement. */
-    o.rends=()=>{rends();setTimeout(rends,300);setTimeout(rends,1000);};
+    o.rends=()=>{rends();setTimeout(rends,300);setTimeout(rends,1000);if(o.genre==='parcours'){envoieVues(o);setTimeout(()=>envoieVues(o),1000);}};
     /* le cercle s'efface quand le cadre a ses polices (message lvPolices,
        voir commun/cadre.js) ; le chargement du cadre n'en est que le filet */
-    f.addEventListener('load',()=>{setTimeout(()=>{o.polices=true;o.douxPret=true;finAttente(o);reveleDoux(o);},3000);if(code.indexOf('lvEtatVoulu')<0)o.rends();});
+    f.addEventListener('load',()=>{if(o.genre==='parcours')envoieVues(o);setTimeout(()=>{o.polices=true;o.douxPret=true;finAttente(o);reveleDoux(o);},3000);if(code.indexOf('lvEtatVoulu')<0)o.rends();});
     /* le document du cadre est écrit avant que le cadre entre dans la page :
        un cadre posé vide se charge d'abord à blanc, et ce premier
        chargement passerait pour le sien. L'état gardé serait alors tenu pour
@@ -2170,8 +2233,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      onglet à part dans Étude ») range les diagrammes et les vidéos qui
      donnent la vue d'ensemble de chaque thème, par paires (un diagramme et
      sa vidéo), bloc par bloc et thème par thème, selon le découpage de
-     documentation/diagrammes-videos.md. La liste vient de la fabrication
-     (DIAGRAMMES, d'après parcours/diagrammes.json) ; une paire qui n'est pas
+     documentation/diagrammes-videos.md. La liste est le catalogue
+     (DIAGRAMMES, d'après parcours/diagrammes.json, pris dans la page ou
+     dans le coffre, voir LES DONNÉES D'ÉTUDE) ; une paire qui n'est pas
      encore faite s'annonce « à venir ». C'est un onglet du parcours
      lui-même (« #v », voir LES VUES D'ENSEMBLE, DANS LE PARCOURS MÊME) :
      le même parcours, avec d'autres contenus. Un diagramme
@@ -2545,8 +2609,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        Comme partout sur le site, une citation de la Bible est en italique
        et sa référence en gras après elle (« i » et « r » dans le texte).
        Les instants viennent de l'alignement mesuré sur la voix
-       (contenu/audios/, fabrication/audio-texte.js) ; un audio gardé sur
-       l'appareil garde aussi son texte. */
+       (contenu/audios/, fabrication/audio-texte.js), servis à /audios/ par
+       le coffre, où le robot du site les range à chaque dépôt (fichiers.js),
+       et sinon par le site ; un audio gardé sur l'appareil garde aussi son
+       texte. */
     const boite=d.querySelector('.et-au-ligne'), phrase=d.querySelector('.et-au-phrase');
     function rendTexte(x){
       const M=x.mots, D=new Set(x.paragraphes), NB='\u00a0';
@@ -2925,10 +2991,27 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     finQuandPolices(o);
   }
   /* le catalogue des vues d'ensemble, tel que le parcours le dessine */
-  function donneesVues(){
+  function vuesDuCatalogue(){
     const B=(typeof DIAGRAMMES==='object'&&DIAGRAMMES&&DIAGRAMMES.blocs)||[];
-    return JSON.stringify(B.map(b=>({nom:b.nom,c:b.couleur,th:b.themes.map(t=>({n:t.n,ti:t.titre,p:t.paires.map(p=>({ti:p.titre,d:p.desc||'',dg:p.diagramme||'',v:p.video||'',a:p.audio?p.audio.fichier:''}))}))}))).replace(/</g,'\\u003c');
+    return B.map(b=>({nom:b.nom,c:b.couleur,th:b.themes.map(t=>({n:t.n,ti:t.titre,p:t.paires.map(p=>({ti:p.titre,d:p.desc||'',dg:p.diagramme||'',v:p.video||'',a:p.audio?p.audio.fichier:''}))}))}));
   }
+  function donneesVues(){
+    return JSON.stringify(vuesDuCatalogue()).replace(/</g,'\\u003c');
+  }
+  /* le catalogue du coffre a changé (LES DONNÉES D'ÉTUDE) : le parcours,
+     affiché ou gardé derrière un cours, redessine ses vues d'ensemble, et la
+     page des vues d'un thème, ouverte, se refait. Un parcours dont le
+     document n'avait pas fini de se charger le reçoit encore à son
+     chargement et quand il se déclare prêt (son écoute n'était pas posée) ;
+     il ignore un catalogue qu'il a déjà. */
+  function envoieVues(p){
+    if(!DONNEES_N||!p||!p.f)return;
+    try{p.f.contentWindow.postMessage({lvVuesDonnees:vuesDuCatalogue()},'*');}catch(_){}
+  }
+  window.addEventListener('lv-donnees',()=>{
+    envoieVues((OUVERT&&OUVERT.genre==='parcours')?OUVERT:PARC);
+    if(OUVERT&&OUVERT.genre==='vues'&&OUVERT.id==='vt_'+vueThemeDuLien()){ferme();montre();}
+  });
   /* les grandes parties du parcours, telles que le parcours les dessine */
   function donneesDivisions(){
     const D=(typeof DIVISIONS==='object'&&Array.isArray(DIVISIONS))?DIVISIONS:[];
