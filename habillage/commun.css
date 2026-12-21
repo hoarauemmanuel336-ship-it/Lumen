@@ -1509,6 +1509,8 @@ html:root body:not(#_):not(#_) #auth-screen a[href*="confidentialite"]{line-heig
    de séparation s'efface, pour que rien ne sorte de l'écran. */
 @media(min-width:721px) and (max-width:930px) and (not (pointer:coarse)){
   html body header .barre{padding-left:16px;padding-right:16px}
-  html body header .menu{gap:10px}
-  html body header .menu-sep{display:none}
+  html body header #menu{gap:6px}
+  html body header #menu .menu-sep{display:none}
+  /* les icônes gardent leur écart : leur marge négative suit celui du menu */
+  html body header #menu :is(#ia-ouvrir,#auth-ouvrir){margin-left:-13px}
 }
