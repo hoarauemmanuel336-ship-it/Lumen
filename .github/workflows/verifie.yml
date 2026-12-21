@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sleep 150
+      - run: sleep 20
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - run: python verifie.py
