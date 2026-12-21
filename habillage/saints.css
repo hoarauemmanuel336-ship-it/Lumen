@@ -119,30 +119,37 @@ html body .vs-img dd{margin:0;text-wrap:balance;color:var(--h-t1)}
 html body .vs-texte :is(h2,h3){font-family:var(--h-titre);font-weight:500;color:#fff;text-align:left;text-wrap:balance;scroll-margin-top:92px}
 /* La coupure entre deux sections se voit d'un coup d'œil (Emmanuel : « le
    titre n'a pas l'air de bien séparer les sections, c'est juste une police
-   plus grosse ») : une partie s'annonce en grand et en crème, sur un filet
-   plein ; une section prend du champ et le séparateur des fenêtres du site,
+   plus grosse ») : une partie s'annonce, sous un filet
+   plein de la même crème que celui des sections, par un grand chiffre
+   romain crème, comme les grandes parties d'Étude, le titre et ses années à
+   côté (Emmanuel l'a choisi parmi quatre formes) ; une section prend du champ et le séparateur des fenêtres du site,
    qui s'éteint vers la droite. overflow:hidden arrête les filets au bord
    d'une image flottante. */
-html body .vs-texte h2{overflow:hidden;margin:84px 0 0;padding-bottom:14px;font-size:38px;line-height:1.12;color:var(--h-or);border-bottom:1px solid var(--h-l3)}
+html body .vs-texte{counter-reset:partie}
+html body .vs-texte h2{counter-increment:partie;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:22px;overflow:hidden;margin:84px 0 0;padding:26px 0 0;font-size:36px;font-weight:400;line-height:1.1;background:linear-gradient(var(--h-or),var(--h-or)) left top/100% 1px no-repeat}
+html body .vs-texte h2::before{content:counter(partie,upper-roman);grid-row:1/span 2;align-self:center;font-size:66px;line-height:.9;color:var(--h-or-fort)}
+html body .vs-texte h2 span{align-self:end}
+html body .vs-texte h2 span:last-child{grid-row:1/span 2;align-self:center}
+html body .vs-texte h2 small{margin-top:5px;font-family:var(--h-ui);font-size:16px;line-height:1.3;color:var(--h-t3)}
 html body .vs-texte h3{overflow:hidden;margin:58px 0 20px;padding-bottom:12px;font-size:27px;line-height:1.2;background:linear-gradient(90deg,var(--h-or),transparent 72%) left bottom/100% 1px no-repeat}
 html body .vs-texte h2+h3{margin-top:34px}
+html body .vs-texte h2+:is(p,figure){margin-top:28px}
 html body .vs-texte :is(h2,h3){font-variant-numeric:lining-nums}
 html body .vs-texte p{margin:0 0 1.1em;font-family:var(--h-texte);font-size:calc(19px*var(--lvz,1));line-height:1.3;color:var(--h-t1);
   text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
 html body .vs-texte strong{font-weight:600;color:#fff;white-space:nowrap}
 
-/* le sommaire : un filet à gauche, un trait crème devant l'endroit où l'on
-   lit. Il ne montre que les parties (Emmanuel : « les sections sont en trop,
+/* le sommaire : la partie où l'on lit est dans un cadre gris, le même que
+   celui des lignes survolées du site, sans filet ni trait à gauche
+   (Emmanuel). Il ne montre que les parties (Emmanuel : « les sections sont en trop,
    que ce soit PC ou téléphone ») */
 html body .vs-som{position:sticky;top:92px;max-height:calc(100vh/1.33 - 116px);overflow-y:auto;scrollbar-width:none;margin-top:52px;font-family:var(--h-ui);font-size:15px;line-height:1.3}
 html body .vs-som::-webkit-scrollbar{display:none}
 html body .vs-som ul{margin:0;padding:0;list-style:none}
-html body .vs-som>ul{border-left:1px solid var(--h-l1)}
-html body .vs-som a{position:relative;display:block;padding:5px 0 5px 16px;color:var(--h-t3);text-decoration:none;transition:color .25s}
+html body .vs-som a{display:block;padding:7px 12px;color:var(--h-t3);text-decoration:none;transition:color .25s,background .25s}
 html body .vs-som a:focus-visible{color:var(--h-t1);outline:none}
-@media(hover:hover){html body .vs-som a:hover{color:var(--h-t1)}}
-html body .vs-som a.ici{color:var(--h-or)}
-html body .vs-som a.ici::before{content:'';position:absolute;left:-1px;top:5px;bottom:5px;width:2px;background:var(--h-or)}
+@media(hover:hover){html body .vs-som a:not(.ici):hover{color:var(--h-t1);background:rgba(255,255,255,.06)}}
+html body .vs-som a.ici{color:var(--h-or);background:rgba(255,255,255,.12)}
 
 html body .vs-suite{display:flex;justify-content:space-between;gap:24px;margin:40px 0 0;padding-top:18px;border-top:1px solid var(--h-l1);font-family:var(--h-ui);font-size:16px;line-height:1.35}
 html body .vs-suite a{color:var(--h-t2);text-decoration:none;transition:color .25s}
@@ -176,9 +183,8 @@ html body .vs-lieu{display:none}
   html body .vs-lieu button[aria-expanded=true] svg{transform:rotate(180deg)}
   html body .vs-lieu nav{position:relative;max-height:52vh;overflow-y:auto;overscroll-behavior:contain;padding:4px 0 14px;border-top:1px solid var(--h-l1)}
   html body .vs-lieu ul{margin:0;padding:0;list-style:none}
-  html body .vs-lieu nav a{position:relative;display:block;padding:9px 32px;font-size:17px;line-height:1.25;color:var(--h-t1);text-decoration:none}
-  html body .vs-lieu nav a.ici{color:var(--h-or)}
-  html body .vs-lieu nav a.ici::before{content:'';position:absolute;left:0;top:8px;bottom:8px;width:2px;background:var(--h-or)}
+  html body .vs-lieu nav a{display:block;padding:9px 32px;font-size:17px;line-height:1.25;color:var(--h-t1);text-decoration:none}
+  html body .vs-lieu nav a.ici{color:var(--h-or);background:rgba(255,255,255,.12)}
   /* l'onglet Bible laisse la place au sommaire ouvert */
   html.vs-lieu-ouvert body #bp-tab{visibility:hidden}
   html body .vs-longue .vs-texte :is(h2,h3){scroll-margin-top:122px}
@@ -194,7 +200,8 @@ html body .vs-lieu{display:none}
   html body .vs figcaption{text-align:center}
   html body .vs-img dl{font-size:calc(16px*var(--lvz,1))}
   html body .vs-img dl div{grid-template-columns:118px minmax(0,1fr)}
-  html body .vs-texte h2{font-size:33px;margin-top:64px}
+  html body .vs-texte h2{font-size:30px;margin-top:64px;column-gap:16px}
+  html body .vs-texte h2::before{font-size:52px}
   html body .vs-texte h3{font-size:25px;margin-top:48px}
   html body .vs-texte h2+h3{margin-top:28px}
   html body .vs-texte p{font-size:calc(18px*var(--lvz,1))}

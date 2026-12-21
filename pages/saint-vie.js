@@ -38,7 +38,7 @@
     N.addEventListener('click', function (e) { if (e.target.closest('a')) ouvre(false); });
     document.addEventListener('click', function (e) { if (!N.hidden && !L.contains(e.target)) ouvre(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !N.hidden) { ouvre(false); B.focus(); } });
-    lieu = function (t) { nom.textContent = t ? t.textContent : 'Sommaire'; };
+    lieu = function (t) { nom.textContent = t && liens[t.id] ? liens[t.id].textContent : 'Sommaire'; };
   })();
   function marque() {
     /* le dernier titre passé sous le haut de l'écran ; avant le premier,

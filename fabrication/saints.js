@@ -93,7 +93,11 @@ module.exports = function saints(bible) {
         const id = t[2].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
         if (partie) v.sommaire.push({ id, titre });
         else if (!v.sommaire.length) throw new Error('saints : section sans partie, ' + f);
-        return partie ? `<h2 id="${id}">${titre}</h2>` : `<h3 id="${id}">${titre}</h3>`;
+        /* les années entre parenthèses, au bout du titre d'une partie, vont
+           sous lui, sans parenthèses ; son chiffre romain vient de la feuille
+           (habillage/saints.css) */
+        const an = partie && titre.match(/^(.+?)\s*\(([^()]*\d[^()]*)\)$/);
+        return partie ? `<h2 id="${id}"><span>${an ? an[1] : titre}</span>${an ? ` <small>${an[2]}</small>` : ''}</h2>` : `<h3 id="${id}">${titre}</h3>`;
       }
       if (g) {
         const [n, leg, aut, lic, src] = g[1].split(' | ');
