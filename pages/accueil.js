@@ -954,8 +954,8 @@
   /* l'explication du chapelet, qui s'ouvre avant de prier, depuis le « i »
      du bloc de l'accueil (Emmanuel : « avant de commencer le chapelet ») :
      ce qu'il est, les mystères de la série, la façon de le dire et les
-     prières, avec le titre de la fenêtre ; « Prier le chapelet › » passe
-     au chapelet sur la même page */
+     prières, avec le titre de la fenêtre. On prie depuis le bloc de
+     l'accueil : « Prier le chapelet › » n'est pas répété ici (Emmanuel) */
   function aideChapelet(f, ouvre) {
     f.querySelector('.chv').hidden = !!ouvre;
     f.querySelector('.chv-aide-page').hidden = !ouvre;
@@ -987,7 +987,7 @@
     h += '</div><button type="button" class="ch-chap" aria-label="Grain suivant">' + dessinChapelet() + '</button>'
       + '<div class="chv-bas"><button type="button" class="ch-prec" aria-label="Grain précédent">' + IC_CHEVG + '</button><div class="ch-txt" aria-live="polite"></div><button type="button" class="ch-suiv" aria-label="Grain suivant">' + IC_CHEVD2 + '</button></div>'
       + '</div>';
-    h += '<div class="chv-aide-page" hidden><p class="pr-intro">' + esc(CH_INTRO) + '</p><p class="chv-prier"><button type="button" class="chv-retour">Prier le chapelet' + IC_CHEVD + '</button></p>'
+    h += '<div class="chv-aide-page" hidden><p class="pr-intro">' + esc(CH_INTRO) + '</p>'
       + '<section class="ps-jour ch-sec"><h3 class="ps-j ch-mys-t">Les mystères ' + k + '</h3><div class="ch-mys">' + mysteres(k) + '</div></section>'
       + '<section class="ps-jour ch-sec"><h3 class="ps-j">Comment le prier</h3><ol class="ch-etapes">' + CH_ETAPES.map(function (e) { return '<li>' + esc(e) + '</li>'; }).join('') + '</ol>'
       + '<p class="ch-doux">' + esc('Sans chapelet sous la main, on compte les Je vous salue Marie sur ses doigts. Le Saint-Siège présente aussi une autre ouverture, celle de l’usage romain : après le signe de croix, « Dieu, viens à mon aide. Seigneur, à notre secours », puis le Gloire au Père ; à la fin, on peut ajouter les litanies de Lorette.') + '</p></section>'
@@ -1964,7 +1964,6 @@
           guideChapelet(f.querySelector('.chv'));
           return;
         }
-        if (t.closest('.chv-retour')) { aideChapelet(f, false); return; }
         var cl = t.closest('.ch-lire');
         if (cl && window.LVBible && window.LVBible.ouvre) { window.LVBible.ouvre(cl.getAttribute('data-ref')); return; }
         var rl = t.closest('.rg-lien');

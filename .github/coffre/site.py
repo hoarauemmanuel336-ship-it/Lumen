@@ -4,12 +4,15 @@ il range dans le coffre ce que le site y lit à chaque visite, compressé
 · site/audios/<nom>.json → audios/<nom>.json, le texte de chaque audio
   (un texte que le site n'a plus s'efface du coffre) ;
 · site/nouveautes.html → pages/nouveautes.html ;
+· site/vies/ → vies/ : la liste des saints, une vie par fichier et leur plan
+  pour les moteurs (une vie que le site n'a plus s'efface du coffre ; les
+  images, elles, entrent par le robot d'envoi, dans vies/images/) ;
 · site/donnees-etude.json → etude/donnees.json, en dernier, pour qu'Étude
   ne voie un audio nouveau qu'une fois son texte rangé.
 fichiers.js les sert à leur adresse habituelle."""
 import gzip, os, sys, tempfile
 sys.path.insert(0, os.path.dirname(__file__))
-from coffre import envoie, liste, efface
+from coffre import aws, envoie, liste, efface, COFFRE
 
 
 def range_gz(chemin, cle):
@@ -20,6 +23,26 @@ def range_gz(chemin, cle):
     envoie(t.name, cle, 'application/gzip')
     os.unlink(t.name)
     print(f'{chemin} → {cle} ({len(brut)} octets)')
+
+
+def range_vies():
+    """toutes les vies en un seul envoi : elles seront des centaines"""
+    if not os.path.exists('site/vies/liste.json'):
+        return
+    noms = sorted(os.listdir('site/vies'))
+    with tempfile.TemporaryDirectory() as d:
+        # la liste part après les vies qu'elle nomme
+        for lot in ([n for n in noms if n.startswith('v-')], [n for n in noms if not n.startswith('v-')]):
+            dossier = tempfile.mkdtemp(dir=d)
+            for n in lot:
+                with open(f'site/vies/{n}', 'rb') as f, open(os.path.join(dossier, n), 'wb') as t:
+                    t.write(gzip.compress(f.read(), 9, mtime=0))
+            aws('s3', 'cp', dossier, f's3://{COFFRE}/vies/', '--recursive', '--content-type', 'application/gzip', '--only-show-errors')
+    print(f'{len(noms)} fichiers des saints → vies/')
+    for cle in liste('vies/'):
+        if cle.split('/', 1)[1] not in noms:
+            efface(cle)
+            print(f'{cle} retiré')
 
 
 def main():
@@ -33,6 +56,7 @@ def main():
         if cle.split('/', 1)[1] not in textes:
             efface(cle)
             print(f'{cle} retiré')
+    range_vies()
     if os.path.exists('site/nouveautes.html'):
         range_gz('site/nouveautes.html', 'pages/nouveautes.html')
     range_gz('site/donnees-etude.json', 'etude/donnees.json')

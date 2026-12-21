@@ -620,15 +620,13 @@ html body .ch-chevb{margin-left:6px;vertical-align:middle;color:var(--h-t3);tran
 html body .ch-nomb.ouvert .ch-chevb{transform:rotate(180deg)}
 html body .ch-nomb:is(:hover,:focus-visible){outline:none}
 html body .ch-nomb:is(:hover,:focus-visible) .ch-chevb{color:#fff}
-html body .chv-prier{margin:-8px 0 8px;text-align:center}
-html body .chv-retour{display:inline-flex;align-items:center;gap:4px;padding:4px 0;border:0;background:none;font-family:var(--h-ui);font-size:16.5px;font-weight:500;color:var(--h-or);cursor:pointer;transition:color .25s}
-html body .chv-retour .ic-chev{width:15px;height:15px;color:var(--h-or);transition:color .25s}
-html body :is(.chv-retour,.chv-retour .ic-chev):is(:hover,:focus-visible){color:#fff;outline:none}
+/* l'explication du chapelet : le texte d'ouverture est aussi loin du filet
+   qui le précède que des mystères qui le suivent */
+html body .chv-aide-page .pr-intro{margin-bottom:12px}
 /* le « i » du chapelet, à côté du titre de son bloc sur l'accueil */
 html body .chap-i{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;margin:-6px 0 -6px 4px;padding:0;border:0;background:none;color:var(--h-t2);vertical-align:middle;cursor:pointer;transition:color .25s}
 html body .chap-i .ic-info{width:14px;height:14px}
 html body .chap-i:is(:hover,:focus-visible){color:#fff;outline:none}
-html body .chv-retour{margin:0 0 26px}
 @media(prefers-reduced-motion:reduce){html body .ch-g{transition:none}}
 /* la page du chapelet tient tout entière dans l'écran, sans jamais défiler
    (Emmanuel : que « tout le chapelet et le texte » restent visibles et que

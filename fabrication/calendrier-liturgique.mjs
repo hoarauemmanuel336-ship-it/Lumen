@@ -36,7 +36,9 @@ const COUL_TEMPS = { AV: 'P', NO: 'B', TO: 'V', CA: 'P', TR: 'P', PA: 'B' };
 
 /* Le calendrier français de romcal laisse passer quelques mots anglais
    dans ses noms ; on les remet en français. */
-const FRANCAIS = [[/ and /g, ' et ']];
+/* la dernière corrige une date fausse de romcal : saint Charles Lwanga est
+   mort en 1886 */
+const FRANCAIS = [[/ and /g, ' et '], [/(Lwanga.*)\(† 618\)/, '$1(† 1886)']];
 const nom = t => FRANCAIS.reduce((s, [a, b]) => s.replace(a, b), t.normalize('NFC'));
 
 const romcal = new Romcal({ localizedCalendar: France_Fr, scope: 'gregorian' });

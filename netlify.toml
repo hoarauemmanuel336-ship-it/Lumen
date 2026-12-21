@@ -32,6 +32,18 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# Les gabarits et les contenus des pages des saints ne sont pas des pages :
+# le serveur les assemble (netlify/edge-functions/vies.js).
+[[headers]]
+  for = "/gabarits/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/vies/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 [[headers]]
   for = "/polices/*"
   [headers.values]
