@@ -4,9 +4,9 @@
    saints.js) : elle se lit sans attendre le serveur. Ici, trois choses :
    · le saint du jour : sa vie, si le site l'a et que sa fête tombe
      aujourd'hui ; sinon la notice du jour de l'accueil (/api/saint/) ;
-     sinon, un jour sans saint, la prochaine fête parmi les vies du site.
-     À la souris, passer sur un nom de la liste montre ce saint à sa place,
-     le temps du survol ;
+     sinon, un jour sans saint, la prochaine fête parmi les vies du site. Il
+     reste en place quand la souris passe sur la liste (Emmanuel a refusé
+     qu'un nom survolé le remplace) ;
    · l'époque affichée : au départ, celle du saint fêté aujourd'hui ou de la
      prochaine fête ; ensuite celle qu'on a choisie, gardée le temps de la
      visite pour la retrouver au retour d'une vie ;
@@ -22,15 +22,12 @@
   function deux(n) { return (n < 10 ? '0' : '') + n; }
   function typo(s) { return s.replace(/ ([:;!?»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/'/g, '’'); }
   function mis(s) { return esc(typo(s)).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>'); }
-  function quand(f) { var p = f.split('-'), j = +p[1]; return (j === 1 ? '1er' : j) + ' ' + MOIS[+p[0] - 1]; }
+  function quand(f) { var p = f.split('-'), j = +p[1]; return (j === 1 ? '1<sup>er</sup>' : j) + ' ' + MOIS[+p[0] - 1]; }
 
   /* ── LE SAINT DU JOUR ── */
   var d = new Date(), md = deux(d.getMonth() + 1) + '-' + deux(d.getDate());
   var tri = V.slice().sort(function (a, b) { return a.f < b.f ? -1 : 1; });
   var duJour = V.filter(function (x) { return x.f === md; })[0], suivante = tri.filter(function (x) { return x.f > md; })[0] || tri[0];
-  /* ce que le bloc montre hors survol */
-  var base = '';
-  function pose(h) { base = h; J.innerHTML = h; }
 
   function vie(v, titre) {
     return '<p class="st-etiq">' + titre + '</p><a class="st-j" href="/saints/' + v.s + '.html">'
@@ -38,12 +35,12 @@
       + '<h2 class="st-j-nom">' + esc(v.n) + '</h2>' + (v.q ? '<p class="st-j-q">' + v.q + '</p>' : '')
       + '<p class="st-j-txt">' + esc(v.r) + '</p><span class="st-suite">Lire sa vie ›</span></a>';
   }
-  function prochaine() { if (suivante) pose(vie(suivante, 'Prochaine fête : le ' + quand(suivante.f))); else J.hidden = true; }
+  function prochaine() { if (suivante) J.innerHTML = vie(suivante, 'Prochaine fête : le ' + quand(suivante.f)); else J.hidden = true; }
 
   var N = null;
   function notices(i) {
     var x = N.notices[i], im = x.image && x.image.fichier, plus = N.notices.length > 1;
-    pose('<p class="st-etiq">' + (N.genre === 'fete' ? 'La fête du jour' : plus ? 'Les saints du jour' : 'Le saint du jour') + '</p>'
+    J.innerHTML = '<p class="st-etiq">' + (N.genre === 'fete' ? 'La fête du jour' : plus ? 'Les saints du jour' : 'Le saint du jour') + '</p>'
       + (plus ? '<div class="st-noms">' + N.notices.map(function (y, k) { return '<button type="button" data-n="' + k + '" aria-pressed="' + (k === i) + '">' + esc(typo(y.nom)) + '</button>'; }).join('') + '</div>' : '')
       + '<div class="st-j replie">' + (im ? '<picture><img class="st-j-img" src="/api/saint/' + esc(im) + '" alt=""></picture>' : '')
       + '<h2 class="st-j-nom">' + esc(typo(x.nom)) + '</h2>'
@@ -51,7 +48,7 @@
       + '<button type="button" class="st-suite" aria-expanded="false">Lire la suite ›</button>'
       + (im ? '<p class="st-credit">Image : ' + esc([x.image.auteur, x.image.licence].filter(Boolean).join(', '))
         + (/^https:\/\//.test(x.image.source || '') ? ', <a href="' + esc(x.image.source) + '" rel="noopener">Wikimedia Commons</a>' : '') + '</p>' : '')
-      + '</div>');
+      + '</div>';
   }
   J.addEventListener('click', function (e) {
     var n = e.target.closest('.st-noms button'), b = e.target.closest('button.st-suite');
@@ -61,27 +58,10 @@
     b.setAttribute('aria-expanded', o ? 'true' : 'false');
     b.textContent = o ? 'Replier' : 'Lire la suite ›';
   });
-  if (duJour) pose(vie(duJour, 'Le saint du jour'));
+  if (duJour) J.innerHTML = vie(duJour, 'Le saint du jour');
   else fetch('/api/saint/' + d.getFullYear() + '-' + md).then(function (r) { return r.ok ? r.json() : null; }).then(function (n) {
     if (n && n.notices && n.notices.length) { N = n; notices(0); } else prochaine();
   }).catch(prochaine);
-
-  /* Le survol d'un nom, sur ordinateur seulement. Une notice qu'on a dépliée
-     reste sous les yeux : le survol ne la remplace pas. Le court délai évite
-     que le bloc change à chaque nom traversé. */
-  if (window.matchMedia && matchMedia('(min-width:901px) and (hover:hover) and (pointer:fine)').matches) {
-    var att = 0, vu = '';
-    var montre = function (s) {
-      clearTimeout(att);
-      att = setTimeout(function () {
-        if (s === vu || J.querySelector('.st-j:not(.replie):not(a)')) return;
-        var v = V.filter(function (x) { return x.s === s; })[0];
-        vu = s; J.innerHTML = v ? vie(v, v === duJour ? 'Le saint du jour' : 'Fête le ' + quand(v.f)) : base;
-      }, s ? 90 : 260);
-    };
-    LISTE.addEventListener('mouseover', function (e) { var a = e.target.closest('.st-l'); if (a) montre(a.getAttribute('data-s')); });
-    LISTE.addEventListener('mouseleave', function () { montre(''); });
-  }
 
   /* ── LES ÉPOQUES ── */
   var E = [].slice.call(document.querySelectorAll('.st-epoque')), B = [].slice.call(document.querySelectorAll('.st-epoques button')), T = document.querySelector('.st-tour-nom');

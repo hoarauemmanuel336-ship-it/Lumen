@@ -31,7 +31,7 @@ html body .st-epoques{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;ju
 html body .st-epoques button{min-height:48px;margin:0 0 -1px;padding:0;border:0;border-bottom:1px solid transparent;border-radius:0;background:none;font-family:var(--h-ui);font-size:19px;color:var(--h-t2);cursor:pointer;transition:color .25s}
 html body .st-epoques button:is(:hover,:focus-visible){color:#fff;outline:none}
 html body .st-epoques button[aria-pressed=true]{color:var(--h-or);border-bottom-color:var(--h-or)}
-html body .st :is(h2,button,.st-tour-nom) sup{font-size:.62em;line-height:0}
+html body .st :is(h2,button,.st-tour-nom,.st-etiq) sup{font-size:.62em;line-height:0}
 html body .st-tour{display:none}
 
 /* le saint du jour garde dès le départ la place de sa notice repliée :

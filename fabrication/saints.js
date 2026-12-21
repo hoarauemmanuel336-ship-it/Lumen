@@ -128,7 +128,7 @@ module.exports = function saints(bible) {
       <div class="st-liste">
         <p class="st-rien" id="st-rien" hidden>Aucun saint de ce nom ici pour l’instant.</p>
         ${epoques.map(e => `<section class="st-epoque" data-e="${e.cle}"><h2>${e.titre}</h2><ul>${e.vies.map(v =>
-        `<li><a class="st-l" href="/saints/${v.slug}.html" data-s="${v.slug}"><span><span class="st-l-nom">${esc(typo(v.nom))}${CHEV}</span>`
+        `<li><a class="st-l" href="/saints/${v.slug}.html"><span><span class="st-l-nom">${esc(typo(v.nom))}${CHEV}</span>`
         + `<span class="st-l-q">${enHTML(v.qualite[0].toUpperCase() + v.qualite.slice(1))}, ${exposants(v.feteDite.replace(' ', NB))}</span></span>`
         + `<img src="${v.vignette.src}" alt="" width="60" height="74" loading="lazy"></a></li>`).join('')}</ul></section>`).join('')}
       </div>
