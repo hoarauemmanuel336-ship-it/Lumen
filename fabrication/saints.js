@@ -112,20 +112,32 @@ module.exports = function saints(bible) {
   vies.sort((a, b) => a.annee - b.annee || a.nom.localeCompare(b.nom, 'fr'));
 
   const CHEV = '<span class="ic-chev" aria-hidden="true">›</span>';
+  /* La liste, époque par époque (Emmanuel a choisi cette présentation parmi
+     trois maquettes) : le saint du jour d'un côté, de l'autre les saints de
+     l'époque choisie, sans l'année devant leur nom (« supprime les numéros »).
+     Toutes les époques sont écrites dans la page, pour les moteurs de
+     recherche ; pages/saints.js n'en montre qu'une. */
+  const epoques = EPOQUES.map(([cle, titre]) => ({ cle, titre: exposants(titre), vies: vies.filter(v => v.periode === cle) })).filter(e => e.vies.length);
   const liste = `<div class="vue st">
-    <h1>Les saints</h1>
-    <section class="st-jour" id="st-jour" aria-live="polite"></section>
-    <input class="st-cherche" id="st-cherche" type="search" placeholder="Chercher un saint" aria-label="Chercher un saint par son nom" autocomplete="off" spellcheck="false">
-    <p class="st-rien" id="st-rien" hidden>Aucun saint de ce nom ici pour l’instant.</p>
-    ${EPOQUES.map(([cle, titre]) => {
-      const x = vies.filter(v => v.periode === cle);
-      return x.length ? `<section class="st-epoque"><h2>${exposants(titre)}</h2><ul>${x.map(v =>
-        `<li><a class="st-l" href="/saints/${v.slug}.html"><img src="${v.vignette.src}" alt="" width="76" height="94" loading="lazy">`
-        + `<span><span class="st-l-nom">${esc(typo(v.nom))}${CHEV}</span><span class="st-l-q">${enHTML(v.qualite[0].toUpperCase() + v.qualite.slice(1))}, ${enHTML(v.dates)}</span>`
-        + `<span class="st-l-r">${enHTML(v.resume)}</span></span></a></li>`).join('')}</ul></section>` : '';
-    }).join('')}
+    <div class="st-tete"><h1>Les saints</h1>
+      <input class="st-cherche" id="st-cherche" type="search" placeholder="Chercher un saint" aria-label="Chercher un saint par son nom" autocomplete="off" spellcheck="false"></div>
+    <div class="st-corps">
+      <section class="st-jour" id="st-jour"></section>
+      <div class="st-epoques" role="group" aria-label="Choisir une époque">${epoques.map(e => `<button type="button" data-e="${e.cle}">${e.titre}</button>`).join('')}</div>
+      <div class="st-tour"><button type="button" data-pas="-1" aria-label="Époque précédente">‹</button><span class="st-tour-nom" aria-live="polite"></span><button type="button" data-pas="1" aria-label="Époque suivante">›</button></div>
+      <div class="st-liste">
+        <p class="st-rien" id="st-rien" hidden>Aucun saint de ce nom ici pour l’instant.</p>
+        ${epoques.map(e => `<section class="st-epoque" data-e="${e.cle}"><h2>${e.titre}</h2><ul>${e.vies.map(v =>
+        `<li><a class="st-l" href="/saints/${v.slug}.html" data-s="${v.slug}"><span><span class="st-l-nom">${esc(typo(v.nom))}${CHEV}</span>`
+        + `<span class="st-l-q">${enHTML(v.qualite[0].toUpperCase() + v.qualite.slice(1))}, ${exposants(v.feteDite.replace(' ', NB))}</span></span>`
+        + `<img src="${v.vignette.src}" alt="" width="60" height="74" loading="lazy"></a></li>`).join('')}</ul></section>`).join('')}
+      </div>
+    </div>
   </div>
-  <script>window.LV_VIES=${JSON.stringify(vies.map(v => ({ s: v.slug, n: typo(v.nom), f: v.fete, r: typo(v.resume), v: v.vignette.src }))).replace(/</g, '\\u003c')};</script>`;
+  <script>window.LV_VIES=${JSON.stringify(vies.map(v => ({
+    s: v.slug, n: typo(v.nom), f: v.fete, r: typo(v.resume), v: v.vignette.src, g: v.img.src, e: v.periode,
+    q: enHTML(v.qualite[0].toUpperCase() + v.qualite.slice(1)) + ', ' + enHTML(v.dates)
+  }))).replace(/</g, '\\u003c')};</script>`;
 
   const pages = vies.map((v, i) => {
     const av = vies[i - 1], ap = vies[i + 1], [l, h] = v.img.taille;

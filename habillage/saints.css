@@ -8,53 +8,102 @@
 
 html body :is(.st,.vs) sup{font-size:.62em;line-height:0}
 
-/* ── LA LISTE ── */
-html body .st{max-width:860px;margin:0 auto;padding:52px 0 24px;font-family:var(--h-ui)}
-html body .st h1{margin:0 0 30px;font-family:var(--h-titre);font-weight:400;font-size:46px;line-height:1.1;color:var(--h-t1)}
+/* ── LA LISTE ──
+   Sur ordinateur, le saint du jour à gauche, qui reste en vue, et à droite
+   les saints de l'époque choisie. Sur page étroite et téléphone, le saint du
+   jour en haut, puis la recherche, puis l'époque entre ‹ et ›. */
+html body .st{max-width:1136px;margin:0 auto;padding:52px 0 24px;font-family:var(--h-ui)}
+html body .st-tete{display:flex;align-items:center;justify-content:space-between;gap:60px;margin:0 0 30px}
+html body .st h1{margin:0;font-family:var(--h-titre);font-weight:400;font-size:54px;line-height:1.1;color:var(--h-t1)}
+/* la même barre que « Aller à… » sur la page Bible (Emmanuel : la recherche
+   doit être constante avec le reste du site) ; sans bouton, la liste se
+   réduisant pendant qu'on écrit */
+html:root body .st-cherche{flex:0 1 440px;min-width:0;height:56px;box-sizing:border-box;margin:0;padding:0 20px 0 50px;border:1px solid var(--h-l2);border-radius:17px;outline:none;-webkit-appearance:none;appearance:none;
+  background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-opacity='.42' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") no-repeat left 20px center/17px 17px;
+  font-family:var(--h-ui);font-size:18px;color:#fff;transition:border-color .25s}
+html:root body .st-cherche:hover{border-color:var(--h-l3)}
+html:root body .st-cherche:focus{border-color:var(--h-or)}
+html body .st-cherche::placeholder{color:var(--h-t3);opacity:1}
+html body .st-cherche::-webkit-search-cancel-button{-webkit-appearance:none}
+
+html body .st-corps{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:72px;align-items:start}
+html body .st-epoques{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin:0 0 46px;border-bottom:1px solid var(--h-l2)}
+html body .st-epoques button{min-height:48px;margin:0 0 -1px;padding:0;border:0;border-bottom:1px solid transparent;border-radius:0;background:none;font-family:var(--h-ui);font-size:19px;color:var(--h-t2);cursor:pointer;transition:color .25s}
+html body .st-epoques button:is(:hover,:focus-visible){color:#fff;outline:none}
+html body .st-epoques button[aria-pressed=true]{color:var(--h-or);border-bottom-color:var(--h-or)}
+html body .st :is(h2,button,.st-tour-nom) sup{font-size:.62em;line-height:0}
+html body .st-tour{display:none}
+
 /* le saint du jour garde dès le départ la place de sa notice repliée :
    rien ne saute quand elle arrive du serveur */
-html body .st-jour{min-height:168px;margin:0 0 44px}
-html body .st-etiq{margin:0 0 14px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--h-or)}
-html body .st-j{display:flow-root;color:inherit;text-decoration:none}
-html body .st-j+.st-j{margin-top:26px}
-html body .st-j-img{float:left;width:104px;height:128px;margin:3px 22px 8px 0;object-fit:cover;object-position:center 15%;display:block}
-html body .st-j-nom{margin:0 0 6px;font-family:var(--h-titre);font-weight:500;font-size:27px;line-height:1.15;color:#fff}
-html body .st-j-txt{margin:0 0 8px;font-family:var(--h-texte);font-size:calc(16.5px*var(--lvz,1));line-height:1.55;color:var(--h-t2);text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
-html body .st-j.replie .st-j-txt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+html body .st-jour{grid-column:1;grid-row:2;position:sticky;top:92px;min-height:740px}
+/* une notice dépliée, plus haute que l'écran, défile avec la page */
+html body .st-jour:has(.st-j:not(.replie)){position:static}
+html body .st-etiq{margin:0 0 16px;font-size:15px;line-height:1.2;letter-spacing:.16em;text-transform:uppercase;color:var(--h-or)}
+/* plusieurs saints le même jour : leurs noms, pour passer de l'un à l'autre */
+html body .st-noms{display:flex;flex-wrap:wrap;gap:0 22px;margin:-8px 0 8px}
+html body .st-noms button{min-height:40px;padding:0;border:0;background:none;font-family:var(--h-ui);font-size:16px;line-height:1.25;text-align:left;color:var(--h-t3);cursor:pointer;transition:color .25s}
+html body .st-noms button:is(:hover,:focus-visible){color:#fff;outline:none}
+html body .st-noms button[aria-pressed=true]{color:var(--h-or)}
+html body .st-j{display:block;color:inherit;text-decoration:none}
+html body .st-j-img{display:block;width:100%;height:460px;margin:0 0 24px;object-fit:cover;object-position:center 25%}
+html body .st-j-nom{margin:0;font-family:var(--h-titre);font-weight:400;font-size:42px;line-height:1.08;color:#fff;text-wrap:balance}
+html body .st-j-q{margin:10px 0 0;font-size:calc(18px*var(--lvz,1));line-height:1.35;color:var(--h-t3)}
+html body .st-j-txt{margin:16px 0 0;font-family:var(--h-texte);font-size:calc(17px*var(--lvz,1));line-height:1.5;color:var(--h-t2)}
+html body .st-j.replie .st-j-txt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 html body .st-j.replie .st-j-txt~.st-j-txt{display:none}
-html body .st-suite{padding:0;border:0;background:none;font-family:var(--h-ui);font-size:16px;color:var(--h-or);cursor:pointer;transition:color .25s}
-html body :is(.st-suite:is(:hover,:focus-visible),.st-j:hover .st-suite){color:#fff;outline:none}
-html body .st-credit{clear:both;margin:8px 0 0;font-size:12.5px;line-height:1.35;color:var(--h-t4)}
+html body .st-suite{display:inline-block;margin-top:10px;padding:8px 0;border:0;background:none;font-family:var(--h-ui);font-size:19px;color:var(--h-or);cursor:pointer;transition:color .25s}
+html body :is(.st-suite:is(:hover,:focus-visible),.st-j:hover a.st-suite){color:#fff;outline:none}
+html body .st-credit{margin:8px 0 0;font-size:13px;line-height:1.35;color:var(--h-t4)}
 html body .st-j.replie .st-credit{display:none}
 html body .st-credit a{color:inherit;text-decoration:none}
 html body .st-credit a:hover{color:var(--h-t2)}
 
-html body .st-cherche{display:block;width:100%;box-sizing:border-box;height:46px;padding:0 2px;border:0;border-bottom:1px solid var(--h-l2);border-radius:0;background:none;outline:none;
-  font-family:var(--h-ui);font-size:18px;color:var(--h-t1);transition:border-color .25s}
-html body .st-cherche:focus{border-color:var(--h-or)}
-html body .st-cherche::placeholder{color:var(--h-t3)}
-html body .st-rien{margin:28px 0;font-size:17px;color:var(--h-t3)}
-html body .st-epoque{margin:44px 0 0}
-html body .st-epoque h2{position:relative;margin:0;padding:0 0 11px;font-family:var(--h-titre);font-weight:500;font-size:26px;line-height:1.2;color:#fff}
-html body .st-epoque h2::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,var(--h-l3),transparent)}
+html body .st-liste{grid-column:2;grid-row:2;min-width:0}
+html body .st-rien{margin:0;font-size:19px;color:var(--h-t3)}
+/* l'époque affichée se lit déjà dans les choix du dessus : son titre ne se
+   montre que pendant une recherche, qui réunit plusieurs époques */
+html body .st-epoque h2{margin:34px 0 0;padding:0 0 11px;font-family:var(--h-titre);font-weight:500;font-size:26px;line-height:1.2;color:#fff;background:linear-gradient(90deg,var(--h-l3),transparent) left bottom/100% 1px no-repeat}
+html body .st-epoque:first-of-type h2{margin-top:0}
+html body .st:not(.cherche) .st-epoque h2{position:absolute;width:1px;height:1px;margin:0;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 html body .st-epoque ul{margin:0;padding:0;list-style:none}
-html body .st-epoque li+li{border-top:1px solid var(--h-l1)}
-html body .st-l{display:grid;grid-template-columns:76px minmax(0,1fr);gap:20px;align-items:start;padding:18px 0;color:inherit;text-decoration:none}
-html body .st-l img{display:block;width:76px;height:94px;object-fit:cover;object-position:center 15%}
-html body .st-l-nom{display:block;font-family:var(--h-titre);font-weight:500;font-size:24px;line-height:1.2;color:#fff;transition:color .25s}
+html body .st-l{display:grid;grid-template-columns:minmax(0,1fr) 60px;gap:18px;align-items:center;min-height:94px;box-sizing:border-box;padding:9px 0;border-bottom:1px solid var(--h-l1);color:inherit;text-decoration:none}
+html body .st-l img{display:block;width:60px;height:74px;object-fit:cover}
+html body .st-l-nom{display:block;font-family:var(--h-titre);font-weight:500;font-size:26px;line-height:1.15;color:#fff;transition:color .25s}
 html body .st-l-nom .ic-chev{margin-left:8px;color:var(--h-or)}
 html body .st-l:is(:hover,:focus-visible) .st-l-nom{color:var(--h-or)}
-html body .st-l-q{display:block;margin:2px 0 6px;font-size:15.5px;line-height:1.35;color:var(--h-t3)}
-html body .st-l-r{display:block;font-family:var(--h-texte);font-size:calc(15.5px*var(--lvz,1));line-height:1.5;color:var(--h-t2)}
-@media(max-width:720px){
+html body .st-l:focus-visible{outline:none}
+html body .st-l-q{display:block;margin-top:3px;font-size:calc(16px*var(--lvz,1));line-height:1.3;color:var(--h-t3)}
+
+@media(max-width:900px){
   html body .st{padding:26px 0 8px}
-  html body .st h1{font-size:36px;margin-bottom:22px}
-  html body .st-jour{min-height:206px;margin-bottom:34px}
-  html body .st-j-img{width:88px;height:108px;margin-right:16px}
-  html body .st-j-nom{font-size:24px}
-  html body .st-l{grid-template-columns:66px minmax(0,1fr);gap:15px}
-  html body .st-l img{width:66px;height:84px}
+  /* la recherche passe sous le saint du jour : l'en-tête et le corps
+     s'effacent, leurs morceaux se rangent ensemble */
+  html body .st{display:flex;flex-direction:column}
+  html body :is(.st-tete,.st-corps){display:contents}
+  html body .st h1{order:1;font-size:38px;margin:0 0 24px}
+  html body .st-jour{order:2;position:static;min-height:222px}
+  html:root body .st-cherche{order:3;flex:none;width:100%;margin:28px 0 10px}
+  html body .st-epoques{display:none}
+  html body .st-tour{order:4;display:flex;align-items:center;margin:0 0 4px}
+  html body .st-liste{order:5}
+  html body .st-tour button{flex:none;width:44px;height:58px;padding:0;border:0;background:none;font-family:var(--h-ui);font-size:26px;color:var(--h-or);text-align:left;cursor:pointer}
+  html body .st-tour button:last-child{text-align:right}
+  html body .st-tour-nom{flex:1;min-width:0;text-align:center;text-wrap:balance;font-family:var(--h-titre);font-weight:500;font-size:25px;line-height:1.12;color:#fff}
+  html body .st-etiq{margin-bottom:12px;font-size:14px;letter-spacing:.14em}
+  html body .st-j{display:flow-root}
+  html body .st-j picture{float:left;margin:0 18px 8px 0}
+  html body .st-j-img{width:138px;height:184px;margin:0}
+  html body .st-j-nom{font-weight:500;font-size:29px}
+  html body .st-j-q{margin-top:9px;font-size:calc(16px*var(--lvz,1));line-height:1.3}
+  /* à côté de la petite image, le texte attend qu'on le demande */
+  html body .st-j.replie .st-j-txt{-webkit-line-clamp:3;margin-top:9px;font-size:calc(16px*var(--lvz,1));line-height:1.4}
+  html body a.st-j .st-j-txt{display:none}
+  html body .st-suite{margin-top:6px;font-size:18px}
+  html body .st-l{grid-template-columns:minmax(0,1fr) 50px;gap:14px;min-height:80px}
+  html body .st-l img{width:50px;height:62px}
   html body .st-l-nom{font-size:22px}
+  html body .st-l-q{font-size:calc(15px*var(--lvz,1))}
 }
 
 /* ── LA VIE D'UN SAINT ──
