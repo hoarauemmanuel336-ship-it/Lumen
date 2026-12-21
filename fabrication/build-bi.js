@@ -432,9 +432,10 @@ const BARRE_JS = `(function(){
      onglets ; le tiroir s'ouvre par l'onglet Bible du bord. */
   Array.prototype.forEach.call(document.querySelectorAll('nav.menu a, .nav-bas a'),function(a){
     var h=(a.getAttribute('href')||'').replace(/index\\.html$/,'');
-    /* la page ouverte est soulignée, et annoncée aux lecteurs d'écran */
+    /* la page ouverte est soulignée, et annoncée aux lecteurs d'écran ;
+       le site répond aussi sans « .html » (/saints, /bible) */
     /* la vie d'un saint (/saints/…) se lit sous la rubrique « Saints » */
-    if(h===p||(h==='/saints.html'&&p.indexOf('/saints/')===0)){a.classList.add('actif');a.setAttribute('aria-current','page');}
+    if(h===p||h===p+'.html'||(h==='/saints.html'&&p.indexOf('/saints/')===0)){a.classList.add('actif');a.setAttribute('aria-current','page');}
   });
   /* La loupe, le compte et la croix du panneau de compte sont des « boutons »
      pour le lecteur d'écran (role=button) : Entrée et Espace les activent,

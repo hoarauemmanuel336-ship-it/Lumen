@@ -53,9 +53,11 @@
     if (a) { a.classList.add('ici'); a.setAttribute('aria-current', 'location'); }
     if (lieu) lieu(vu);
   }
-  /* les titres disent eux-mêmes quand ils entrent ou sortent du tiers haut
-     de l'écran : rien ne se mesure pendant le défilement */
-  var o = new IntersectionObserver(marque, { rootMargin: '0px 0px -70% 0px' });
+  /* les titres disent eux-mêmes quand ils passent au-dessus ou au-dessous du
+     tiers haut de l'écran : rien ne se mesure pendant le défilement. La zone
+     observée n'a pas de fin vers le haut, pour qu'un titre sauté d'un coup
+     (barre de défilement, touche Fin) compte aussi comme passé. */
+  var o = new IntersectionObserver(marque, { rootMargin: '1000000px 0px -70% 0px' });
   titres.forEach(function (t) { o.observe(t); });
   marque();
 })();

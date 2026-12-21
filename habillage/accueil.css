@@ -620,9 +620,16 @@ html body .ch-chevb{margin-left:6px;vertical-align:middle;color:var(--h-t3);tran
 html body .ch-nomb.ouvert .ch-chevb{transform:rotate(180deg)}
 html body .ch-nomb:is(:hover,:focus-visible){outline:none}
 html body .ch-nomb:is(:hover,:focus-visible) .ch-chevb{color:#fff}
-/* l'explication du chapelet : le texte d'ouverture est aussi loin du filet
-   qui le précède que des mystères qui le suivent */
-html body .chv-aide-page .pr-intro{margin-bottom:12px}
+/* l'explication du chapelet : du champ entre chaque titre et le texte qu'il
+   annonce (Emmanuel : « un plus grand espace entre les titres et le texte en
+   dessous »), et toujours davantage au-dessus du titre, pour qu'il reste
+   attaché à son texte */
+html body .chv-aide-page .pr-intro{margin-bottom:0}
+html body .chv-aide-page .ch-sec{padding-top:36px}
+html body .chv-aide-page .ps-j{margin-bottom:24px}
+html body .chv-aide-page .ch-nom{margin-bottom:14px}
+html body .chv-aide-page .ch-pt{margin:34px 0 14px}
+html body .chv-aide-page .ch-pt:first-of-type{margin-top:4px}
 /* le « i » du chapelet, à côté du titre de son bloc sur l'accueil */
 html body .chap-i{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;margin:-6px 0 -6px 4px;padding:0;border:0;background:none;color:var(--h-t2);vertical-align:middle;cursor:pointer;transition:color .25s}
 html body .chap-i .ic-info{width:14px;height:14px}
