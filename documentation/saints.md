@@ -44,3 +44,40 @@ L'API prend le relais tout seul. Chaque heure, l'horloge des méditations (`netl
 ## Ce que fait le site
 
 `netlify/edge-functions/saint.js` sert la notice et son image à l'accueil (`/api/saint/AAAA-MM-JJ`, `/api/saint/AAAA-MM-JJ-1.jpg`…), un an en arrière et sept jours en avant. L'horloge des méditations efface les notices de plus d'un an, avec leurs images.
+
+## Les vies des saints (la page « Saints »)
+
+**Où en est la page.** Elle est construite et essayée, avec ses premières vies, sur la branche `travail/saints` de ce dépôt, pas encore en ligne. Le travail continue sur cette branche, qui porte tous les fichiers nommés ici ; quand les premières vies sont prêtes, elle rejoint `main`, et ce paragraphe disparaît.
+
+La page « Saints » (`/saints.html`) donne le saint du jour, puis la liste des vies, avec une recherche par nom ; chaque vie a sa propre page (`/saints/<nom>.html`). Emmanuel la veut « simplement faite pour être lue » : un texte d'un seul tenant et une image, sans vidéo, sans carte, sans rubriques à ouvrir. La notice du soir, plus haut dans cette fiche, reste ce qu'elle est : un texte court, pour un jour.
+
+**En tête de page**, la vie du saint quand sa fête tombe ce jour-là ; sinon la notice du jour (`/api/saint/`) ; sinon la prochaine fête parmi les vies du site (`pages/saints.js`).
+
+**Un fichier par vie**, `contenu/saints/<nom>.md` : un en-tête, puis le texte en paragraphes, *italique* entre astérisques, versets sous la forme `*« … »* **Livre c:v**`. L'en-tête porte `nom`, `qualite`, `dates`, `fete` (MM-JJ), `periode` (la clé de l'époque où la vie se range, dans `fabrication/saints.js`), `annee` (celle de la mort, qui donne l'ordre), `resume` (une ou deux phrases pour la liste et les moteurs de recherche), `legende`, `image_auteur` (« - » quand la légende nomme déjà l'auteur), `image_licence`, `image_source`. Deux images dans `contenu/saints/images/` : `<nom>.jpg` (720 points de large au plus) et `<nom>-vignette.jpg` (208 × 256, cadrée sur le visage). La fabrication pose la typographie française, et s'arrête si un champ ou une image manque, ou si un verset n'est pas mot pour mot celui de la Chérubin.
+
+**La méthode.** Emmanuel a refusé un premier essai, des vies de six minutes où les faits s'enchaînaient (« c'est un gros résumé »), puis validé la vie de sainte Thérèse de l'Enfant-Jésus (« c'est le bon résultat »). `contenu/saints/therese-de-l-enfant-jesus.md` est donc le modèle : on la lit en entier avant d'en écrire une autre, pour en prendre la façon de raconter, et l'on compose la nouvelle vie d'après ce que son saint a de propre.
+
+1. **Réunir les sources.** On part des textes eux-mêmes, en entier : ce que le saint a écrit ou dicté, puis ce qu'ont rapporté ceux qui l'ont connu et ses premiers biographes. Le robot du dépôt relais-images les rapporte (son `README.md`, « adresses » : le PDF ou le texte d'une édition libre, sur n'importe quel site), et l'on y cherche les scènes, les détails et les paroles. L'espace de travail de l'IA ne joint pas ces sites lui-même.
+
+2. **Raconter.** Une vie se lit comme un récit, du début à la fin, en un seul texte sans intertitres.
+   - Les moments qui ont compté deviennent des scènes : le lieu, les gens, ce qui se dit, ce que le saint a ressenti ou compris. Entre deux scènes, quelques phrases font avancer le temps.
+   - Le saint parle avec ses propres mots, cités exactement, et le récit les amène.
+   - Ce qu'il a compris de Dieu et apporté à l'Église s'explique dans le récit, à l'endroit où il le découvre, avec le temps qu'il faut pour qu'un novice le saisisse.
+   - Le texte part de ce que le novice connaît et explique chaque mot de la foi, chaque usage et chaque époque au moment où ils paraissent.
+   - Les faiblesses, les échecs et les épreuves y ont leur place, dits avec justesse.
+   - La fin raconte ce qui a suivi la mort, puis la fête du saint et ce qui le fait reconnaître sur les images.
+   - Le ton est sobre, au présent, en phrases simples. L'émotion vient des faits.
+
+3. **Trouver la longueur.** Elle vient de ce que l'on sait. Une vie bien connue prend le temps d'être racontée : celle de sainte Thérèse se lit en vingt-cinq minutes environ. Un saint dont il reste peu de choses a une vie courte, où l'on dit franchement ce que l'on ignore.
+
+4. **Dire d'où vient ce que l'on raconte.** Ce que l'histoire établit se raconte comme un fait ; ce qui vient de la tradition ou d'un récit tardif se présente comme tel. Les paroles d'une autre langue sont traduites pour le site depuis l'original. Une parole ou une prière qu'on attribue au saint à tort se signale.
+
+5. **Faire relire le fond.** Un agent par vie, qui ne l'a pas écrite, reçoit les sources sur place. Il compare chaque citation mot à mot à l'original, contrôle les faits, les dates, l'ordre des événements et la doctrine, et relève ce qu'un novice comprendrait de travers. L'IA principale corrige ensuite elle-même, puis relit l'ensemble.
+
+6. **Humaniser**, en tout dernier, avec la skill d'Emmanuel, ouverte et appliquée.
+
+7. **L'image.** L'art sacré d'abord ; une vraie photographie du saint quand elle existe. Les recherches d'images se font en deux ou trois mots, en anglais ou en français : les longues ne trouvent rien.
+
+8. **Fabriquer et déposer.** La fabrication vérifie la vie, la nouveauté s'annonce dans `racine/nouveautes.html`, et les dépôts se groupent. Une vie est un contenu : elle se dépose sans captures.
+
+**L'avancement.** Les vies faites sont celles du dossier. Sont au niveau du modèle : sainte Thérèse de l'Enfant-Jésus. Restent à réécrire de cette façon, à partir de leur version courte : Étienne, Perpétue et Félicité, Augustin, François d'Assise, Jeanne d'Arc. Viennent ensuite les autres saints du calendrier du site (`contenu/liturgie/`), les plus connus d'abord, puis ceux qui n'y sont pas et que les lecteurs cherchent. Cette ligne se met à jour à chaque dépôt.
