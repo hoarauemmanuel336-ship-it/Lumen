@@ -55,7 +55,7 @@ La page « Saints » (`/saints.html`) donne le saint du jour, puis la liste des 
 
 **La structure de la page** s'inspire des pages de Grokipedia, qu'Emmanuel a données en exemple, avec les couleurs et les polices du site. Le sommaire est à gauche et suit la lecture : la partie en cours y ouvre ses sections, l'endroit lu est en crème, texte et trait ; aucun titre au-dessus (choix d'Emmanuel). La fiche du saint est à droite, sous son image. Les images des sections se posent au bord droit du texte, chacune avec sa légende et son crédit. Sur une page étroite et sur téléphone, le sommaire passe sous le nom et les images prennent la largeur. Dans le fichier de la vie :
 
-- `## Titre` ouvre une partie, `### Titre` une section. Les premiers paragraphes, avant la première partie, servent d'introduction et n'ont pas de titre. Un titre nomme ce que la section raconte, en quelques mots ; les dates d'une période se mettent entre parenthèses.
+- `## Titre` ouvre une partie, `### Titre` une section. À l'écran, la coupure entre deux sections se voit d'un coup d'œil (Emmanuel : « c'est juste une police plus grosse » ne suffit pas) : du champ, et un filet sous le titre. Les premiers paragraphes, avant la première partie, servent d'introduction et n'ont pas de titre. Un titre nomme ce que la section raconte, en quelques mots ; les dates d'une période se mettent entre parenthèses.
 - `fiche: Libellé | valeur`, dans l'en-tête, une ligne par renseignement (naissance, mort, œuvre, canonisation, fête, ce qui le fait reconnaître sur les images…).
 - `![fichier.jpg | légende | auteur | licence | page Commons]`, seul sur sa ligne, juste sous le titre de la section, pose une image (dans `contenu/saints/images/`, 640 points de large au plus, nommée `<nom>-<sujet>.jpg` ; auteur « - » quand la légende le nomme déjà ou qu'il est inconnu).
 
@@ -80,7 +80,7 @@ La fabrication pose la typographie française, et s'arrête si un champ ou une i
 
 4. **Dire d'où vient ce que l'on raconte.** Ce que l'histoire établit se raconte comme un fait ; ce qui vient de la tradition ou d'un récit tardif se présente comme tel. Les paroles d'une autre langue sont traduites pour le site depuis l'original. Une parole ou une prière qu'on attribue au saint à tort se signale.
 
-5. **Faire relire le fond.** Un agent par vie, qui ne l'a pas écrite, reçoit les sources sur place. Il compare chaque citation mot à mot à l'original, contrôle les faits, les dates, l'ordre des événements et la doctrine, et relève ce qu'un novice comprendrait de travers. L'IA principale corrige ensuite elle-même, puis relit l'ensemble.
+5. **Faire relire le fond.** Un agent par vie, qui ne l'a pas écrite, reçoit les sources sur place. Il compare chaque citation mot à mot à l'original, contrôle les faits, les dates, l'ordre des événements et la doctrine, et relève ce qu'un novice comprendrait de travers. Les titres, la fiche, les images et leurs légendes se relisent avec le récit : ils doivent donc être posés avant. L'IA principale corrige ensuite elle-même, puis relit l'ensemble.
 
 6. **Humaniser**, en tout dernier, avec la skill d'Emmanuel, ouverte et appliquée.
 

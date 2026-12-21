@@ -86,11 +86,18 @@ html body .vs-img dl{margin:16px 0 0;font-family:var(--h-ui);font-size:14.5px;li
 html body .vs-img dl div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--h-l1)}
 html body .vs-img dl div:last-child{border-bottom:1px solid var(--h-l1)}
 html body .vs-img dt{color:var(--h-or)}
-html body .vs-img dd{margin:0;color:var(--h-t1)}
+html body .vs-img dd{margin:0;text-wrap:balance;color:var(--h-t1)}
 html body .vs-texte :is(h2,h3){font-family:var(--h-titre);font-weight:500;color:#fff;text-align:left;text-wrap:balance;scroll-margin-top:92px}
-html body .vs-texte h2{overflow:hidden;margin:48px 0 0;padding-bottom:10px;font-size:32px;line-height:1.15;border-bottom:1px solid var(--h-l2)}
-html body .vs-texte h3{margin:30px 0 12px;font-size:24px;line-height:1.2}
-html body .vs-texte h2+h3{margin-top:24px}
+/* La coupure entre deux sections se voit d'un coup d'œil (Emmanuel : « le
+   titre n'a pas l'air de bien séparer les sections, c'est juste une police
+   plus grosse ») : une partie s'annonce en grand et en crème, sur un filet
+   plein ; une section prend du champ et le séparateur des fenêtres du site,
+   qui s'éteint vers la droite. overflow:hidden arrête les filets au bord
+   d'une image flottante. */
+html body .vs-texte h2{overflow:hidden;margin:84px 0 0;padding-bottom:14px;font-size:38px;line-height:1.12;color:var(--h-or);border-bottom:1px solid var(--h-l3)}
+html body .vs-texte h3{overflow:hidden;margin:58px 0 20px;padding-bottom:12px;font-size:27px;line-height:1.2;background:linear-gradient(90deg,var(--h-or),transparent 72%) left bottom/100% 1px no-repeat}
+html body .vs-texte h2+h3{margin-top:34px}
+html body .vs-texte :is(h2,h3){font-variant-numeric:lining-nums}
 html body .vs-texte p{margin:0 0 1.1em;font-family:var(--h-texte);font-size:calc(19px*var(--lvz,1));line-height:1.3;color:var(--h-t1);
   text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
 html body .vs-texte strong{font-weight:600;color:#fff;white-space:nowrap}
@@ -103,7 +110,8 @@ html body .vs-som ul{margin:0;padding:0;list-style:none}
 html body .vs-som>ul{border-left:1px solid var(--h-l1)}
 html body .vs-som a{position:relative;display:block;padding:5px 0 5px 16px;color:var(--h-t3);text-decoration:none;transition:color .25s}
 html body .vs-som ul ul a{padding-left:30px}
-html body .vs-som a:is(:hover,:focus-visible){color:var(--h-t1);outline:none}
+html body .vs-som a:focus-visible{color:var(--h-t1);outline:none}
+@media(hover:hover){html body .vs-som a:hover{color:var(--h-t1)}}
 html body .vs-som a.ici{color:var(--h-or)}
 html body .vs-som a.ici::before{content:'';position:absolute;left:-1px;top:5px;bottom:5px;width:2px;background:var(--h-or)}
 html body .vs-som.suit li:not(.ouverte)>ul{display:none}
@@ -132,8 +140,9 @@ html body .vs-suite .vs-apres{margin-left:auto;text-align:right}
   html body .vs figcaption{text-align:center}
   html body .vs-img dl{font-size:16px}
   html body .vs-img dl div{grid-template-columns:118px minmax(0,1fr)}
-  html body .vs-texte h2{font-size:29px;margin-top:40px}
-  html body .vs-texte h3{font-size:23px}
+  html body .vs-texte h2{font-size:33px;margin-top:64px}
+  html body .vs-texte h3{font-size:25px;margin-top:48px}
+  html body .vs-texte h2+h3{margin-top:28px}
   html body .vs-texte p{font-size:calc(18px*var(--lvz,1))}
 }
 

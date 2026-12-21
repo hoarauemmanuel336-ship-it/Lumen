@@ -17,7 +17,7 @@ fiche: Vie religieuse | Carmélite à Lisieux, à partir du 9 avril 1888
 fiche: Œuvre | *Histoire d'une âme*
 fiche: Canonisation | 17 mai 1925, par Pie XI
 fiche: Docteur de l'Église | 19 octobre 1997, par saint Jean-Paul II
-fiche: Patronne | Des missions ; de la France, avec sainte Jeanne d'Arc
+fiche: Patronne | Des missions ; patronne secondaire de la France, avec sainte Jeanne d'Arc
 fiche: Fête | 1er octobre
 fiche: Sur les images | Un crucifix et des roses dans les bras
 ---
@@ -45,7 +45,7 @@ De ce jour, son caractère change. L'enfant si vive devient timide et craintive.
 
 ![therese-de-l-enfant-jesus-buissonnets.jpg | Les Buissonnets, la maison de Lisieux, aujourd'hui | Nono vlf | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Les_Buissonnets_(Lisieux).JPG]
 
-Le père vend ce qu'il a à Alençon et emmène ses filles à Lisieux, près du frère de Zélie, qui est pharmacien. Ils habitent une jolie maison entourée d'un jardin, les Buissonnets. Pauline a seize ans, et Thérèse l'a choisie pour maman. C'est Pauline qui l'habille le matin, lui apprend à lire, l'écoute réciter et lui fait faire sa prière. L'après-midi, la petite sort avec son père. Il l'appelle sa petite reine, elle l'appelle son roi. Ils entrent dans une église, puis ils vont à la pêche. Elle s'assoit dans l'herbe avec sa ligne, s'ennuie assez vite, et pense à Dieu sans savoir que c'est prier.
+Le père quitte Alençon et emmène ses filles à Lisieux, près du frère de Zélie, qui est pharmacien. Ils habitent une jolie maison entourée d'un jardin, les Buissonnets. Pauline a seize ans, et Thérèse l'a choisie pour maman. C'est Pauline qui l'habille le matin, lui apprend à lire, l'écoute réciter et lui fait faire sa prière. L'après-midi, la petite sort avec son père. Il l'appelle sa petite reine, elle l'appelle son roi. Ils entrent dans une église, puis ils vont à la pêche. Elle s'assoit dans l'herbe avec sa ligne, s'ennuie assez vite, et pense à Dieu sans savoir que c'est prier.
 
 À huit ans et demi, elle va à l'école chez les bénédictines. Elle qui n'a connu que ses sœurs se trouve jetée au milieu de filles plus grandes. Elle est première de sa classe, et une élève de quatorze ans, jalouse, le lui fait payer. Thérèse ne sait pas se défendre. Elle pleure en silence et ne se plaint pas. Ces cinq années, dira-t-elle, « furent les plus tristes de ma vie ».
 
@@ -53,7 +53,7 @@ Le père vend ce qu'il a à Alençon et emmène ses filles à Lisieux, près du 
 
 Elle avait dit un jour à Pauline qu'elle voudrait s'en aller vivre avec elle dans un désert, loin du monde. Pauline avait répondu, pour lui faire plaisir, qu'elle attendrait que sa petite sœur soit assez grande. Thérèse l'avait crue. À l'été 1882, elle surprend une conversation entre Pauline et Marie : Pauline va entrer au Carmel. Thérèse ne sait pas ce que c'est. Elle comprend seulement que Pauline ne l'attendra pas. « Ce fut comme si un glaive s'était enfoncé dans mon cœur. »
 
-Pauline la console et lui explique. Le Carmel est un ordre où des religieuses vivent cachées, presque toujours en silence, et prient pour le monde entier. Elles ne sortent plus. Leurs familles les voient au parloir, de l'autre côté d'une grille. En l'écoutant, Thérèse, qui a neuf ans, sent que c'est là le désert où Dieu veut qu'elle aille, elle aussi. Elle est sûre que ce n'est pas pour suivre Pauline. La supérieure, à qui elle le confie, la croit, mais on ne prend pas de postulantes de neuf ans.
+Pauline la console et lui explique. Le Carmel est un ordre où des religieuses vivent cachées, presque toujours en silence, et prient pour le monde entier. Elles ne sortent plus. Leurs familles les voient au parloir, de l'autre côté d'une grille. En l'écoutant, Thérèse, qui a neuf ans, sent que c'est là le désert où Dieu veut qu'elle aille, elle aussi. Elle est sûre que ce n'est pas pour suivre Pauline. La supérieure, à qui elle le confie, la croit, mais on n'accepte pas de candidates de neuf ans.
 
 ### Le sourire de la Vierge
 
@@ -91,17 +91,17 @@ Son père interdit les journaux. Au lendemain de l'exécution, elle ouvre *La Cr
 
 ![therese-de-l-enfant-jesus-quinze-ans.jpg | Thérèse à quinze ans, peu avant son entrée au Carmel | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_de_Lisieux_in_1885.jpg]
 
-Maintenant, elle veut entrer au Carmel, et tout de suite. Le jour de la Pentecôte, elle avait attendu toute la journée le bon moment pour le dire à son père. Le soir, il est assis au bord de la citerne, les mains jointes, et regarde le soleil descendre sur les arbres. Elle s'assoit près de lui, les yeux déjà mouillés. « Qu'as-tu, ma petite reine ? Confie-moi cela. » Il se lève et marche lentement en tenant la tête de sa fille contre son cœur. Elle lui dit tout. Il pleure lui aussi. Il a déjà donné deux filles à Dieu, et celle-ci n'a que quatorze ans. Il lui fait seulement remarquer qu'elle est bien jeune, puis il dit que Dieu lui fait un grand honneur en lui demandant ses enfants. Il s'approche d'un petit mur, y cueille une fleur blanche et la lui donne, en lui montrant avec quel soin Dieu l'a fait pousser. En la prenant, elle voit qu'il l'a arrachée avec toutes ses racines, sans les briser, comme si elle devait revivre ailleurs. Elle l'a gardée toute sa vie dans un livre.
+Maintenant, elle veut entrer au Carmel, et tout de suite. Le jour de la Pentecôte, elle avait attendu toute la journée le bon moment pour le dire à son père. En fin d'après-midi, il est assis au bord de la citerne, les mains jointes, et regarde le soleil descendre sur les arbres. Elle s'assoit près de lui, les yeux déjà mouillés. « Qu'as-tu, ma petite reine ? Confie-moi cela. » Il se lève et marche lentement en tenant la tête de sa fille contre son cœur. Elle lui dit tout. Il pleure lui aussi. Il a déjà donné deux filles à Dieu, et celle-ci n'a que quatorze ans. Il lui fait seulement remarquer qu'elle est bien jeune, puis il dit que Dieu lui fait un grand honneur en lui demandant ses enfants. Il s'approche d'un petit mur, y cueille une fleur blanche et la lui donne, en lui montrant avec quel soin Dieu l'a fait pousser. En la prenant, elle voit qu'il l'a arrachée avec toutes ses racines, sans les briser, comme si elle devait revivre ailleurs. Elle l'a gardée toute sa vie dans un livre.
 
-Son père est d'accord, mais lui seul. Le prêtre responsable du couvent ne veut pas d'elle avant vingt et un ans. Ils vont voir l'évêque, à Bayeux, un jour de pluie battante. Pour paraître plus âgée, Thérèse a relevé ses cheveux en chignon, pour la première fois. L'évêque est bon et l'écoute, mais il doit réfléchir. Le vicaire général, son adjoint, avait recommandé à Thérèse de ne pas pleurer devant lui, et elle pleure à chaudes larmes.
+Son père est d'accord, mais lui seul. Le prêtre responsable du couvent ne veut pas d'elle avant vingt et un ans. Ils vont voir l'évêque, à Bayeux, un jour de pluie battante. Pour paraître plus âgée, Thérèse a fait relever ses cheveux. L'évêque est bon et l'écoute, mais il doit réfléchir. Le vicaire général, son adjoint, avait recommandé à Thérèse de ne pas pleurer devant lui, et elle pleure à chaudes larmes.
 
 ### Aux pieds du pape
 
 ![therese-de-l-enfant-jesus-leon-xiii.jpg | Le pape Léon XIII en 1887, l'année où Thérèse lui a parlé | attribué à Enrico Canè | domaine public | https://commons.wikimedia.org/wiki/File:Leo_XIII,_1887.jpg]
 
-Il reste le pape. Son père avait inscrit ses deux dernières filles à un pèlerinage à Rome, et ils partent en novembre 1887. Thérèse voit Paris, la Suisse, Venise, le Colisée, où elle passe sous une barrière avec Céline pour baiser la terre où sont morts les martyrs. Elle regarde aussi les prêtres du voyage. Ce sont des hommes bons, mais des hommes, avec leurs faiblesses. Jusque-là, elle comprenait qu'on prie pour les criminels, et pas pour les prêtres, qu'elle croyait plus purs que le cristal. Elle comprend désormais à quoi sert une carmélite.
+Il reste le pape. Son père avait inscrit ses deux dernières filles à un pèlerinage à Rome, et ils partent en novembre 1887. Thérèse voit Paris, la Suisse, Venise, le Colisée, où elle franchit une barrière avec Céline et escalade les ruines pour baiser la terre où sont morts les martyrs. Elle regarde aussi les prêtres du voyage. Ce sont des hommes bons, mais des hommes, avec leurs faiblesses. Jusque-là, elle comprenait qu'on prie pour les criminels, et pas pour les prêtres, qu'elle croyait plus purs que le cristal. Elle comprend désormais à quoi sert une carmélite.
 
-Le 20 novembre, les pèlerins passent un à un devant Léon XIII. Ils s'agenouillent, il les bénit, deux gardes leur font signe de se relever. À côté du pape se tient le vicaire général de Bayeux, qui sait très bien ce que Thérèse veut. Il fait savoir qu'il est défendu de parler au Saint-Père. Elle se tourne vers Céline. « Parle ! » dit Céline.
+Le 20 novembre, les pèlerins passent un à un devant Léon XIII, qui va fêter ses cinquante ans de prêtrise. Ils s'agenouillent, il les bénit, deux gardes leur font signe de se relever. À côté du pape se tient le vicaire général de Bayeux, qui sait très bien ce que Thérèse veut. Il fait savoir qu'il est défendu de parler au Saint-Père. Elle se tourne vers Céline. « Parle ! » dit Céline.
 
 Elle s'agenouille, joint les mains et lève vers lui un visage plein de larmes. « Très Saint-Père, j'ai une grande grâce à vous demander. » Il se penche, si près que leurs visages se touchent presque. « En l'honneur de votre jubilé, permettez-moi d'entrer au Carmel à quinze ans ! » Le vicaire général intervient, mécontent : c'est une enfant, les supérieurs examinent la question. « Eh bien, mon enfant, dit le pape, faites ce que les supérieurs vous diront. » Elle pose les mains sur ses genoux. « Oh ! Très Saint-Père, si vous disiez oui, tout le monde voudrait bien ! » Il la regarde fixement et répond, en appuyant sur chaque syllabe : « Allons, allons, vous entrerez si le bon Dieu le veut. » Elle voudrait parler encore. Les gardes la prennent par les bras, le vicaire général les aide, et on l'emporte en pleurs jusqu'à la porte.
 
@@ -121,15 +121,17 @@ Elle retrouve ses deux sœurs, et l'on pourrait croire que c'est pour cela qu'el
 
 ### La maladie de son père
 
-![therese-de-l-enfant-jesus-novice.jpg | Thérèse novice, à seize ans, en janvier 1889 | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Martin-Histoire_d%27une_%C3%A2me-A14.jpg]
+![therese-de-l-enfant-jesus-novice.jpg | Thérèse novice, à seize ans, d'après une photographie de janvier 1889 | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Martin-Histoire_d%27une_%C3%A2me-A14.jpg]
 
-Le 10 janvier 1889, elle prend l'habit. Pour la cérémonie, elle ressort du couvent quelques heures. Son père l'attend à la porte et la conduit à la chapelle à son bras. C'est sa dernière fête. Elle avait toujours souhaité de la neige pour ce jour-là, et l'hiver était si doux qu'elle n'y comptait plus. Elle embrasse son père, rentre dans la clôture, et trouve la cour toute blanche.
+Le 10 janvier 1889, elle prend l'habit : elle reçoit le vêtement des carmélites et devient novice. Pour la cérémonie, elle ressort du couvent quelques heures. Son père l'attend à la porte et la conduit à la chapelle à son bras. C'est sa dernière fête. Elle avait toujours souhaité de la neige pour ce jour-là, et l'hiver était si doux qu'elle n'y comptait plus. Elle embrasse son père, rentre dans la partie du couvent d'où l'on ne sort plus, et trouve la cour toute blanche.
 
 Louis Martin perdait la mémoire depuis quelques mois. Il avait déjà disparu plusieurs jours, et on l'avait retrouvé au Havre. Un mois après la prise d'habit, il a des hallucinations, croit voir des batailles et s'arme d'un revolver pour défendre ses filles. On l'interne à Caen, dans un hôpital pour malades mentaux. Il y restera trois ans. En ville, on murmure que c'est la faute de ses filles, entrées l'une après l'autre au couvent, surtout de la dernière, qu'il aimait tant. Thérèse l'entend. Elle avait dit un jour qu'elle pouvait souffrir encore davantage, et elle écrit que ce jour-là, elle ne l'a plus dit. Quelques années plus tard, elle mettra pourtant ces trois ans parmi les plus précieux de la vie des siens.
 
 ### Une prière sans consolation
 
 Sa prière, pendant tout ce temps, est un désert. Elle ne sent rien. Elle s'endort souvent pendant l'oraison, l'heure de prière silencieuse, et cela dure des années. Une autre s'en désolerait. « Je pense que les petits enfants plaisent autant à leurs parents lorsqu'ils dorment que lorsqu'ils sont éveillés. » Les livres savants la fatiguent. Elle finit par ne plus guère lire que l'Évangile, qu'elle porte sur elle.
+
+Le 8 septembre 1890, elle prononce ses vœux et se donne à Dieu pour toute sa vie. La veille au soir, elle a cru tout à coup qu'elle se trompait et qu'elle n'était pas faite pour le Carmel. Elle est allée le dire à la maîtresse des novices, la religieuse qui les forme, et le doute est parti dès qu'elle a eu fini de parler. Le matin, elle se sent « inondée d'un fleuve de paix ».
 
 ## La petite voie
 
@@ -139,7 +141,7 @@ Sa prière, pendant tout ce temps, est un désert. Elle ne sent rien. Elle s'end
 
 On lui avait appris un Dieu à qui il fallait offrir beaucoup d'efforts, et dont la justice faisait peur. Beaucoup de bonnes chrétiennes de son temps vivaient ainsi. Elle voulait être une sainte, elle aussi, et une grande. Or, plus elle avançait, plus elle se voyait faible. Entre les saints et elle, dit-elle, il y avait la même différence qu'entre une montagne dont le sommet se perd dans les cieux et le grain de sable qu'on foule aux pieds. Elle aurait pu renoncer. Elle raisonne autrement : Dieu ne donne pas de désirs impossibles. Si elle veut être sainte et qu'elle est petite, c'est qu'il y a un chemin pour les petits.
 
-À Rome, dans les beaux hôtels, elle avait vu des ascenseurs. C'était une nouveauté, et cela l'avait amusée. « Moi, je voudrais aussi trouver un ascenseur pour m'élever jusqu'à Jésus, car je suis trop petite pour monter le rude escalier de la perfection. » Elle cherche dans la Bible. Dans un petit carnet où Céline avait recopié des passages de l'Ancien Testament, elle lit une parole de la Sagesse : « Si quelqu'un est tout petit, qu'il vienne à moi. » Et que fera Dieu de ce tout petit ? Elle trouve la réponse chez le prophète Isaïe : « Comme une mère caresse son enfant, ainsi je vous consolerai, je vous porterai sur mon sein et je vous balancerai sur mes genoux. »
+On commence alors à installer des ascenseurs chez les riches, pour leur éviter l'escalier. « Moi, je voudrais aussi trouver un ascenseur pour m'élever jusqu'à Jésus, car je suis trop petite pour monter le rude escalier de la perfection. » Elle cherche dans la Bible. Dans un petit carnet où Céline avait recopié des passages de l'Ancien Testament, elle lit une parole de la Sagesse : « Si quelqu'un est tout petit, qu'il vienne à moi. » Et que fera Dieu de ce tout petit ? Elle trouve la réponse chez le prophète Isaïe : « Comme une mère caresse son enfant, ainsi je vous consolerai, je vous porterai sur mon sein et je vous balancerai sur mes genoux. »
 
 Elle a trouvé. « L'ascenseur qui doit m'élever jusqu'au Ciel, ce sont vos bras, ô Jésus ! Pour cela, je n'ai pas besoin de grandir, au contraire il faut que je reste petite, que je le devienne de plus en plus. »
 
@@ -181,7 +183,7 @@ Elle comprend aussi ce qu'elle partage. Il y a donc vraiment des hommes pour qui
 
 ### « Ma vocation, c'est l'amour »
 
-![therese-de-l-enfant-jesus-sacristine.jpg | Thérèse prépare les vases de la messe, en juin 1896 | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Martin-Histoire_d%27une_%C3%A2me-A16.jpg]
+![therese-de-l-enfant-jesus-sacristine.jpg | Thérèse sacristine, avec les vases de la messe : un dessin d'après une photographie de 1896 | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Martin-Histoire_d%27une_%C3%A2me-A16.jpg]
 
 C'est pendant cette épreuve qu'elle écrit ses pages les plus connues. En septembre 1896, Marie, sa sœur aînée, lui demande de mettre par écrit sa petite doctrine. Thérèse lui avoue d'abord ses désirs, qui sont fous. Être carmélite ne lui suffit pas. Elle voudrait être prêtre, et elle ajoute aussitôt qu'elle admire saint François d'Assise, qui par humilité n'a pas voulu l'être. Elle voudrait être docteur, missionnaire, martyre, annoncer l'Évangile sur les cinq continents à la fois, et depuis la création du monde jusqu'à la fin. Elle en souffre.
 
@@ -213,13 +215,13 @@ Sa tête retombe. Puis elle rouvre les yeux et les fixe un peu au-dessus de la s
 
 ### *Histoire d'une âme*
 
-![therese-de-l-enfant-jesus-livre.jpg | *Histoire d'une âme*, dans une édition de 1940 | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Martin-Histoire_d%27une_%C3%A2me-A00.jpg]
+![therese-de-l-enfant-jesus-livre.jpg | La couverture d'*Histoire d'une âme*, dans une édition de 1940 | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Martin-Histoire_d%27une_%C3%A2me-A00.jpg]
 
 Une trentaine de personnes suivent l'enterrement. Une sœur s'était demandé ce que la supérieure pourrait bien écrire sur elle dans la notice qu'on envoie aux autres couvents, puisqu'elle n'avait rien fait qui vaille d'être raconté. Pauline avait une idée. Elle rassemble les cahiers, les corrige beaucoup, comme Thérèse l'y avait autorisée, et le livre est imprimé un an après, jour pour jour, sous le titre *Histoire d'une âme*. On en tire deux mille exemplaires, en se demandant ce qu'on fera des invendus.
 
 ### Sainte et docteur de l'Église
 
-![therese-de-l-enfant-jesus-canonisation.jpg | À Saint-Pierre de Rome, le jour de sa canonisation, le 17 mai 1925 | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Martin-Histoire_d%27une_%C3%A2me-A32.jpg]
+![therese-de-l-enfant-jesus-canonisation.jpg | L'entrée de sa bannière à Saint-Pierre de Rome, le jour de sa canonisation, le 17 mai 1925 | - | domaine public | https://commons.wikimedia.org/wiki/File:Th%C3%A9r%C3%A8se_Martin-Histoire_d%27une_%C3%A2me-A32.jpg]
 
 Il faut bientôt réimprimer, puis traduire. Des gens écrivent de partout pour raconter une guérison, une conversion ou une paix retrouvée. Pendant la guerre de 1914, les lettres arrivent au carmel par centaines, et des soldats portent son image dans les tranchées. Rome abrège les délais habituels, et Pie XI la déclare sainte le 17 mai 1925, vingt-sept ans après sa mort. En 1927, il la fait patronne des missions, à égalité avec saint François Xavier, qui avait parcouru l'Asie, elle qui a passé toute sa vie religieuse dans son couvent. En 1944, elle devient patronne secondaire de la France, comme sainte Jeanne d'Arc, qu'elle aimait et dont elle avait joué le rôle au Carmel. En 1997, saint Jean-Paul II la proclame docteur de l'Église, titre réservé à ceux dont l'enseignement éclaire tous les chrétiens. Ses parents ont été canonisés à leur tour en 2015, le premier couple à l'être ensemble. Les cahiers, tels qu'elle les avait écrits, ont été publiés en 1956.
 

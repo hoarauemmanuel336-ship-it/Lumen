@@ -22,7 +22,8 @@ const EPOQUES = [
 ];
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const NB = '\u00a0';
-const typo = t => String(t).replace(/'/g, '’').replace(/ ([:;!?»])/g, NB + '$1').replace(/« /g, '«' + NB);
+const typo = t => String(t).replace(/'/g, '’').replace(/ ([:;!?»])/g, NB + '$1').replace(/« /g, '«' + NB)
+  .replace(/(\d) (?=ans\b|(?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b)/g, '$1' + NB).replace(/\b([A-ZÉ][\wéèïç-]+) (?=(?:I{1,3}|IV|VI{0,3}|IX|XI{0,3}|XIV|XVI?|XXIII)\b)/g, '$1' + NB);
 const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 /* « XIXe », « 1er » : l'exposant à la française */
 const exposants = h => h.replace(/(\d)-(\d)/g, '$1\u2011$2').replace(/\b([IVX]+)e\b/g, '$1<sup>e</sup>').replace(/\b1er\b/g, '1<sup>er</sup>');
