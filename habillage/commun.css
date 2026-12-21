@@ -1512,5 +1512,5 @@ html:root body:not(#_):not(#_) #auth-screen a[href*="confidentialite"]{line-heig
   html body header #menu{gap:6px}
   html body header #menu .menu-sep{display:none}
   /* les icônes gardent leur écart : leur marge négative suit celui du menu */
-  html body header #menu :is(#ia-ouvrir,#auth-ouvrir){margin-left:-13px}
+  html body header #menu :is(#ia-ouvrir,#auth-ouvrir){margin-left:-13px!important}
 }
