@@ -3,7 +3,7 @@
    ════════════════════════════════════════════════════════════════════
    Deux pages : la liste (/saints.html) et la vie de chaque saint
    (/saints/<nom>.html). Emmanuel veut que ce soit « simplement fait pour
-   être lu » : ni cadres, ni rubriques à ouvrir, un texte d'un seul tenant.
+   être lu » : ni cadres, ni rubriques à ouvrir, un texte qui se lit de haut en bas.
    ════════════════════════════════════════════════════════════════════ */
 
 html body :is(.st,.vs) sup{font-size:.62em;line-height:0}
@@ -59,35 +59,82 @@ html body .st-l-r{display:block;font-family:var(--h-texte);font-size:calc(15.5px
 
 /* ── LA VIE D'UN SAINT ──
    Le texte se présente comme celui de la Bible et de ses introductions :
-   Literata, justifié aux deux bords, l'interligne serré voulu. Sur
-   ordinateur, l'image est à gauche et le texte passe autour ; sur
-   téléphone, elle vient au-dessus. */
+   Literata, justifié aux deux bords, l'interligne serré voulu. Une vie
+   longue a la mise en page d'une encyclopédie (Emmanuel : « inspire-toi des
+   pages Grokipedia ») : le sommaire à gauche, qui reste en vue et suit la
+   lecture, l'image et la fiche en haut à droite, les titres soulignés d'un
+   filet, les autres images au bord droit du texte, qui passe autour. Les
+   filets seuls séparent, sans cadre. */
 html body .vs{max-width:720px;margin:0 auto;padding:30px 0 10px}
+html body .vs-longue{max-width:1180px;display:grid;grid-template-columns:minmax(150px,208px) minmax(0,1fr);gap:46px;align-items:start}
+html body .vs-page{min-width:0}
 html body .vs-retour{display:inline-block;font-family:var(--h-ui);font-size:16px;color:var(--h-or);text-decoration:none;transition:color .25s}
 html body .vs-retour:hover{color:#fff}
 html body .vs h1{margin:26px 0 8px;font-family:var(--h-titre);font-weight:500;font-size:42px;line-height:1.08;color:#fff}
 html body .vs-q{margin:0;font-family:var(--h-ui);font-size:17px;line-height:1.45;color:var(--h-t2)}
 html body .vs-q::first-letter{text-transform:uppercase}
 html body .vs-d{margin:2px 0 0;font-family:var(--h-ui);font-size:15.5px;line-height:1.45;color:var(--h-t3)}
-html body .vs-corps{display:flow-root;margin-top:30px}
-html body .vs-img{float:left;width:236px;margin:5px 28px 14px 0}
-html body .vs-img img{display:block;width:100%;height:auto}
-html body .vs-img figcaption{margin-top:8px;font-family:var(--h-ui);font-size:12.5px;line-height:1.35;color:var(--h-t3)}
-html body .vs-img figcaption a{color:inherit;text-decoration:none}
-html body .vs-img figcaption a:hover{color:var(--h-t1)}
+html body .vs-corps{display:flow-root;margin-top:24px;padding-top:24px;border-top:1px solid var(--h-l1)}
+html body .vs :is(.vs-img,.vs-image){float:right;clear:right;width:248px;margin:5px 0 22px 30px}
+html body .vs figure{margin:0}
+html body .vs .vs-image{margin:5px 0 22px 30px}
+html body .vs figure img{display:block;width:100%;height:auto}
+html body .vs figcaption{margin-top:8px;font-family:var(--h-ui);font-size:13px;line-height:1.35;color:var(--h-t3);text-align:left}
+html body .vs figcaption a{color:inherit;text-decoration:none}
+html body .vs figcaption a:hover{color:var(--h-t1)}
+html body .vs-img dl{margin:16px 0 0;font-family:var(--h-ui);font-size:14.5px;line-height:1.35}
+html body .vs-img dl div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--h-l1)}
+html body .vs-img dl div:last-child{border-bottom:1px solid var(--h-l1)}
+html body .vs-img dt{color:var(--h-or)}
+html body .vs-img dd{margin:0;color:var(--h-t1)}
+html body .vs-texte :is(h2,h3){font-family:var(--h-titre);font-weight:500;color:#fff;text-align:left;text-wrap:balance;scroll-margin-top:92px}
+html body .vs-texte h2{overflow:hidden;margin:48px 0 0;padding-bottom:10px;font-size:32px;line-height:1.15;border-bottom:1px solid var(--h-l2)}
+html body .vs-texte h3{margin:30px 0 12px;font-size:24px;line-height:1.2}
+html body .vs-texte h2+h3{margin-top:24px}
 html body .vs-texte p{margin:0 0 1.1em;font-family:var(--h-texte);font-size:calc(19px*var(--lvz,1));line-height:1.3;color:var(--h-t1);
   text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
 html body .vs-texte strong{font-weight:600;color:#fff;white-space:nowrap}
+
+/* le sommaire : un filet à gauche, un trait crème devant l'endroit où l'on
+   lit ; seules les sections de la partie en cours sont ouvertes */
+html body .vs-som{position:sticky;top:92px;max-height:calc(100vh/1.33 - 116px);overflow-y:auto;scrollbar-width:none;margin-top:52px;font-family:var(--h-ui);font-size:15px;line-height:1.3}
+html body .vs-som::-webkit-scrollbar{display:none}
+html body .vs-som p{margin:0 0 10px;padding-left:16px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--h-or)}
+html body .vs-som ul{margin:0;padding:0;list-style:none}
+html body .vs-som>ul{border-left:1px solid var(--h-l1)}
+html body .vs-som a{position:relative;display:block;padding:5px 0 5px 16px;color:var(--h-t3);text-decoration:none;transition:color .25s}
+html body .vs-som ul ul a{padding-left:30px}
+html body .vs-som a:is(:hover,:focus-visible){color:var(--h-t1);outline:none}
+html body .vs-som a.ici{color:#fff}
+html body .vs-som a.ici::before{content:'';position:absolute;left:-1px;top:5px;bottom:5px;width:2px;background:var(--h-or)}
+html body .vs-som.suit li:not(.ouverte)>ul{display:none}
+
 html body .vs-suite{display:flex;justify-content:space-between;gap:24px;margin:40px 0 0;padding-top:18px;border-top:1px solid var(--h-l1);font-family:var(--h-ui);font-size:16px;line-height:1.35}
 html body .vs-suite a{color:var(--h-t2);text-decoration:none;transition:color .25s}
 html body .vs-suite a:hover{color:var(--h-or)}
 html body .vs-suite .vs-apres{margin-left:auto;text-align:right}
+
+/* page étroite (téléphone, tablette, petite fenêtre) : le sommaire vient sous
+   le nom, avec ses seules parties, et l'on descend dans le texte */
+@media(max-width:1180px){
+  html body .vs-longue{display:flex;flex-direction:column;align-items:stretch;gap:0;max-width:820px}
+  html body .vs-longue .vs-page{display:contents}
+  html body .vs-longue .vs-retour{align-self:flex-start}
+  html body .vs-som{order:1;position:static;max-height:none;margin:26px 0 4px}
+  html body .vs-longue .vs-corps{order:2}
+  html body .vs-longue .vs-suite{order:3}
+  html body .vs-som ul ul{display:none}
+}
 @media(max-width:720px){
   html body .vs{padding-top:14px}
   html body .vs h1{font-size:34px;margin-top:20px}
-  html body .vs-img{float:none;width:auto;margin:0 0 24px}
-  html body .vs-img img{width:auto;max-width:100%;max-height:46vh;margin:0 auto}
-  html body .vs-img figcaption{text-align:center}
+  html body .vs :is(.vs-img,.vs .vs-image,.vs-image){float:none;width:auto;margin:0 0 26px}
+  html body .vs figure img{width:auto;max-width:100%;max-height:46vh;margin:0 auto}
+  html body .vs figcaption{text-align:center}
+  html body .vs-img dl{font-size:16px}
+  html body .vs-img dl div{grid-template-columns:118px minmax(0,1fr)}
+  html body .vs-texte h2{font-size:29px;margin-top:40px}
+  html body .vs-texte h3{font-size:23px}
   html body .vs-texte p{font-size:calc(18px*var(--lvz,1))}
 }
 

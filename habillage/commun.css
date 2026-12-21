@@ -1502,3 +1502,13 @@ html:root body:not(#_):not(#_) #auth-screen a[href*="confidentialite"]{line-heig
   html body #bp-tab{zoom:1.1}
   html body #bp-pan{width:min(704px,100vw)}
 }
+
+/* LA BARRE DU HAUT DANS UNE FENÊTRE D'ORDINATEUR ÉTROITE.
+   Les pages agrandies à 133 % (Bible, vie d'un saint) n'y ont pas la place des
+   cinq onglets et des trois icônes : les écarts se resserrent et le petit trait
+   de séparation s'efface, pour que rien ne sorte de l'écran. */
+@media(min-width:721px) and (max-width:930px) and (not (pointer:coarse)){
+  html body header .barre{padding-left:16px;padding-right:16px}
+  html body header .menu{gap:10px}
+  html body header .menu-sep{display:none}
+}

@@ -52,6 +52,9 @@ function controleVersets(texte, f, bible) {
   }
 }
 
+/* la légende d'une image, puis son crédit, qui mène à sa page */
+const credit = (legende, auteur, licence, source) => `${enHTML(legende.replace(/\.$/, ''))} (<a href="${esc(source)}" rel="noopener">${enHTML([auteur, licence, 'Wikimedia Commons'].filter(x => x !== '-').join(', '))}</a>)`;
+
 module.exports = function saints(OUT, bible) {
   if (!fs.existsSync(DOS)) return null;
   const vies = [];
@@ -66,15 +69,39 @@ module.exports = function saints(OUT, bible) {
   for (const f of fs.readdirSync(DOS).filter(x => x.endsWith('.md')).sort()) {
     const m = fs.readFileSync(DOS + f, 'utf8').match(/^---\n([\s\S]*?)\n---\n([\s\S]+)$/);
     if (!m) throw new Error('saints : en-tête absent, ' + f);
-    const v = { slug: f.replace(/\.md$/, '') };
-    for (const l of m[1].split('\n')) { const i = l.indexOf(':'); v[l.slice(0, i).trim()] = l.slice(i + 1).trim(); }
+    const v = { slug: f.replace(/\.md$/, ''), fiche: [] };
+    for (const l of m[1].split('\n')) {
+      const i = l.indexOf(':'), c = l.slice(0, i).trim(), t = l.slice(i + 1).trim();
+      if (c === 'fiche') { const k = t.indexOf(' | '); if (k < 0) throw new Error('saints : ligne de fiche mal écrite, ' + f); v.fiche.push([t.slice(0, k), t.slice(k + 3)]); } else v[c] = t;
+    }
     for (const c of ['nom', 'qualite', 'dates', 'fete', 'periode', 'annee', 'resume', 'legende', 'image_auteur', 'image_licence', 'image_source']) {
       if (!v[c]) throw new Error(`saints : « ${c} » manque dans ${f}`);
     }
     if (!/^\d\d-\d\d$/.test(v.fete)) throw new Error('saints : fête mal écrite (MM-JJ), ' + f);
     if (!EPOQUES.some(e => e[0] === v.periode)) throw new Error('saints : époque inconnue, ' + f);
     controleVersets(m[2], f, bible);
-    v.html = m[2].trim().split(/\n\s*\n/).map(p => '<p>' + enHTML(p.replace(/\s*\n\s*/g, ' ')) + '</p>').join('\n');
+    /* « ## » ouvre une partie, « ### » une section dedans, « ![image] » pose
+       une image au bord du texte :
+       ![fichier.jpg | légende | auteur (« - » sans) | licence | page Commons] */
+    v.sommaire = [];
+    v.html = m[2].trim().split(/\n\s*\n/).map(p => {
+      p = p.replace(/\s*\n\s*/g, ' ').trim();
+      const t = p.match(/^(##|###) (.+)$/), g = p.match(/^!\[(.+)\]$/);
+      if (t) {
+        const partie = t[1] === '##', titre = enHTML(t[2]);
+        const id = t[2].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        if (partie) v.sommaire.push({ id, titre, sections: [] });
+        else { if (!v.sommaire.length) throw new Error('saints : section sans partie, ' + f); v.sommaire[v.sommaire.length - 1].sections.push({ id, titre }); }
+        return partie ? `<h2 id="${id}">${titre}</h2>` : `<h3 id="${id}">${titre}</h3>`;
+      }
+      if (g) {
+        const [n, leg, aut, lic, src] = g[1].split(' | ');
+        if (!src) throw new Error('saints : image mal écrite, ' + f + ' (' + n + ')');
+        const im = pose(`${DOS}images/${n}`);
+        return `<figure class="vs-image"><img src="${im.src}" alt="" width="${im.taille[0]}" height="${im.taille[1]}" loading="lazy"><figcaption>${credit(leg, aut, lic, src)}</figcaption></figure>`;
+      }
+      return '<p>' + enHTML(p) + '</p>';
+    }).join('\n');
     v.img = pose(`${DOS}images/${v.slug}.jpg`);
     v.vignette = pose(`${DOS}images/${v.slug}-vignette.jpg`);
     const [mo, j] = v.fete.split('-').map(Number);
@@ -105,19 +132,24 @@ module.exports = function saints(OUT, bible) {
     return {
       slug: v.slug, chemin: `/saints/${v.slug}.html`,
       titre: esc(typo(v.nom)) + ' : sa vie · Lumen Veritatis', description: esc(typo(v.resume)),
-      main: `<article class="vue vs">
+      main: `<article class="vue vs${v.sommaire.length ? ' vs-longue' : ''}">
+    ${v.sommaire.length ? `<nav class="vs-som" id="vs-som" aria-label="Sommaire"><p>Sommaire</p><ul>${v.sommaire.map(x =>
+      `<li><a href="#${x.id}">${x.titre}</a>${x.sections.length ? `<ul>${x.sections.map(y => `<li><a href="#${y.id}">${y.titre}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ul></nav>` : ''}
+    <div class="vs-page">
     <a class="vs-retour" href="/saints.html">← Les saints</a>
     <h1>${esc(typo(v.nom))}</h1>
     <p class="vs-q">${enHTML(v.qualite)}</p>
     <p class="vs-d">${enHTML(v.dates[0].toUpperCase() + v.dates.slice(1))}. Fête le ${exposants(v.feteDite)}.</p>
     <div class="vs-corps">
-      <figure class="vs-img"><img src="${v.img.src}" alt="${esc(typo(v.nom))}" width="${l}" height="${h}" fetchpriority="high"><figcaption>${enHTML(v.legende.replace(/\.$/, ""))} (<a href="${esc(v.image_source)}" rel="noopener">${enHTML([v.image_auteur, v.image_licence, 'Wikimedia Commons'].filter(x => x !== '-').join(', '))}</a>)</figcaption></figure>
+      <aside class="vs-img"><figure><img src="${v.img.src}" alt="${esc(typo(v.nom))}" width="${l}" height="${h}" fetchpriority="high"><figcaption>${credit(v.legende, v.image_auteur, v.image_licence, v.image_source)}</figcaption></figure>${v.fiche.length ? `<dl>${v.fiche.map(([c, t]) => `<div><dt>${enHTML(c)}</dt><dd>${enHTML(t)}</dd></div>`).join('')}</dl>` : ''}</aside>
       <div class="vs-texte">
 ${v.html}
       </div>
     </div>
     <nav class="vs-suite" aria-label="Autres vies">${av ? `<a href="/saints/${av.slug}.html">‹ ${esc(typo(av.nom))}</a>` : ''}${ap ? `<a class="vs-apres" href="/saints/${ap.slug}.html">${esc(typo(ap.nom))} ›</a>` : ''}</nav>
-  </article>`,
+    </div>
+  </article>${v.sommaire.length ? `
+  <script>${fs.readFileSync('pages/saint-vie.js', 'utf8')}</script>` : ''}`,
     };
   });
   return { liste, pages };

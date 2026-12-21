@@ -47,17 +47,27 @@ L'API prend le relais tout seul. Chaque heure, l'horloge des méditations (`netl
 
 ## Les vies des saints (la page « Saints »)
 
-La page « Saints » (`/saints.html`) donne le saint du jour, puis la liste des vies, avec une recherche par nom ; chaque vie a sa propre page (`/saints/<nom>.html`). Emmanuel la veut « simplement faite pour être lue » : un texte d'un seul tenant et une image, sans vidéo, sans carte, sans rubriques à ouvrir. La notice du soir, plus haut dans cette fiche, reste ce qu'elle est : un texte court, pour un jour.
+La page « Saints » (`/saints.html`) donne le saint du jour, puis la liste des vies, avec une recherche par nom ; chaque vie a sa propre page (`/saints/<nom>.html`). Emmanuel la veut « simplement faite pour être lue » : un texte qui se lit de haut en bas, rangé en parties, avec un sommaire et des images, sans vidéo, sans carte, sans rubriques à ouvrir. La notice du soir, plus haut dans cette fiche, reste ce qu'elle est : un texte court, pour un jour.
 
 **En tête de page**, la vie du saint quand sa fête tombe ce jour-là ; sinon la notice du jour (`/api/saint/`) ; sinon la prochaine fête parmi les vies du site (`pages/saints.js`).
 
-**Un fichier par vie**, `contenu/saints/<nom>.md` : un en-tête, puis le texte en paragraphes, *italique* entre astérisques, versets sous la forme `*« … »* **Livre c:v**`. L'en-tête porte `nom`, `qualite`, `dates`, `fete` (MM-JJ), `periode` (la clé de l'époque où la vie se range, dans `fabrication/saints.js`), `annee` (celle de la mort, qui donne l'ordre), `resume` (une ou deux phrases pour la liste et les moteurs de recherche), `legende`, `image_auteur` (« - » quand la légende nomme déjà l'auteur), `image_licence`, `image_source`. Deux images dans `contenu/saints/images/` : `<nom>.jpg` (720 points de large au plus) et `<nom>-vignette.jpg` (208 × 256, cadrée sur le visage). La fabrication pose la typographie française, et s'arrête si un champ ou une image manque, ou si un verset n'est pas mot pour mot celui de la Chérubin.
+**Un fichier par vie**, `contenu/saints/<nom>.md` : un en-tête, puis le texte en paragraphes, *italique* entre astérisques, versets sous la forme `*« … »* **Livre c:v**`. L'en-tête porte `nom`, `qualite`, `dates`, `fete` (MM-JJ), `periode` (la clé de l'époque où la vie se range, dans `fabrication/saints.js`), `annee` (celle de la mort, qui donne l'ordre), `resume` (une ou deux phrases pour la liste et les moteurs de recherche), `legende`, `image_auteur` (« - » quand la légende nomme déjà l'auteur), `image_licence`, `image_source`. Deux images dans `contenu/saints/images/` : `<nom>.jpg` (720 points de large au plus) et `<nom>-vignette.jpg` (208 × 256, cadrée sur le visage).
+
+**La structure de la page** s'inspire des pages de Grokipedia, qu'Emmanuel a données en exemple, avec les couleurs et les polices du site. Le sommaire est à gauche et suit la lecture : la partie en cours y ouvre ses sections, un trait crème marque l'endroit lu. La fiche du saint est à droite, sous son image. Les images des sections se posent au bord droit du texte, chacune avec sa légende et son crédit. Sur une page étroite et sur téléphone, le sommaire passe sous le nom et les images prennent la largeur. Dans le fichier de la vie :
+
+- `## Titre` ouvre une partie, `### Titre` une section. Les premiers paragraphes, avant la première partie, servent d'introduction et n'ont pas de titre. Un titre nomme ce que la section raconte, en quelques mots ; les dates d'une période se mettent entre parenthèses.
+- `fiche: Libellé | valeur`, dans l'en-tête, une ligne par renseignement (naissance, mort, œuvre, canonisation, fête, ce qui le fait reconnaître sur les images…).
+- `![fichier.jpg | légende | auteur | licence | page Commons]`, seul sur sa ligne, juste sous le titre de la section, pose une image (dans `contenu/saints/images/`, 640 points de large au plus, nommée `<nom>-<sujet>.jpg` ; auteur « - » quand la légende le nomme déjà ou qu'il est inconnu).
+
+Une vie courte peut n'avoir ni parties ni fiche : la page se compose alors sans sommaire.
+
+La fabrication pose la typographie française, et s'arrête si un champ ou une image manque, ou si un verset n'est pas mot pour mot celui de la Chérubin.
 
 **La méthode.** Emmanuel a refusé un premier essai, des vies de six minutes où les faits s'enchaînaient (« c'est un gros résumé »), puis validé la vie de sainte Thérèse de l'Enfant-Jésus (« c'est le bon résultat »). `contenu/saints/therese-de-l-enfant-jesus.md` est donc le modèle : on la lit en entier avant d'en écrire une autre, pour en prendre la façon de raconter, et l'on compose la nouvelle vie d'après ce que son saint a de propre.
 
 1. **Réunir les sources.** On part des textes eux-mêmes, en entier : ce que le saint a écrit ou dicté, puis ce qu'ont rapporté ceux qui l'ont connu et ses premiers biographes. Le robot du dépôt relais-images les rapporte (son `README.md`, « adresses » : le PDF ou le texte d'une édition libre, sur n'importe quel site), et l'on y cherche les scènes, les détails et les paroles. L'espace de travail de l'IA ne joint pas ces sites lui-même.
 
-2. **Raconter.** Une vie se lit comme un récit, du début à la fin, en un seul texte sans intertitres.
+2. **Raconter.** Une vie se lit comme un récit, du début à la fin. Le texte s'écrit d'abord d'un trait ; les titres se posent ensuite, là où le récit change de lieu, d'époque ou de sujet, et le texte se lit aussi bien sans eux.
    - Les moments qui ont compté deviennent des scènes : le lieu, les gens, ce qui se dit, ce que le saint a ressenti ou compris. Entre deux scènes, quelques phrases font avancer le temps.
    - Le saint parle avec ses propres mots, cités exactement, et le récit les amène.
    - Ce qu'il a compris de Dieu et apporté à l'Église s'explique dans le récit, à l'endroit où il le découvre, avec le temps qu'il faut pour qu'un novice le saisisse.
@@ -74,7 +84,7 @@ La page « Saints » (`/saints.html`) donne le saint du jour, puis la liste des 
 
 6. **Humaniser**, en tout dernier, avec la skill d'Emmanuel, ouverte et appliquée.
 
-7. **L'image.** L'art sacré d'abord ; une vraie photographie du saint quand elle existe. Les recherches d'images se font en deux ou trois mots, en anglais ou en français : les longues ne trouvent rien.
+7. **Les images.** L'image de tête, puis d'autres au fil des sections : le saint à différents âges, les gens et les lieux du récit, les objets, les œuvres qui montrent une scène. Une vraie photographie du saint quand elle existe, l'art sacré sinon. Chaque légende dit exactement ce que l'on voit et sa date quand elle est connue ; une marge ou une légende imprimée dans l'image se rogne. Les recherches d'images se font en deux ou trois mots, en anglais ou en français : les longues ne trouvent rien.
 
 8. **Fabriquer et déposer.** La fabrication vérifie la vie, la nouveauté s'annonce dans `racine/nouveautes.html`, et les dépôts se groupent. Une vie est un contenu : elle se dépose sans captures.
 
