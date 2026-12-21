@@ -72,6 +72,8 @@ const PRECHARGE_PAGE = {
   bible: ['literata-latin-italic', 'cormorant-garamond-latin-italic'],
   etude: ['literata-latin-italic'],
   memoriser: [],
+  saints: [],
+  'saints vie': ['literata-latin-italic'],
 };
 const prechargePour = nom => [...PRECHARGE_BASE, ...(PRECHARGE_PAGE[nom] || [])]
   .map(f => `<link rel="preload" href="/polices/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n');
@@ -93,6 +95,7 @@ const COMMUN_JS_PAGES = {
   'bible.html': [...CONVERSATION, ...COMPTE],
   'memoriser.html': ['choix-verset', ...CONVERSATION, ...COMPTE],
   'index.html': [...CONVERSATION, ...COMPTE],
+  'saints.html': [...CONVERSATION, ...COMPTE],
 };
 function communJS(page) {
   return (COMMUN_JS_PAGES[page] || []).map(nom => {
@@ -224,14 +227,16 @@ const SVG_LOUPE = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" s
 const SVG_IA = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>';
 const SVG_COMPTE = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0" stroke-linecap="round"/></svg>';
 const NAV_LIENS = [['/', 'Accueil'], ['/bible.html', 'Bible'], ['/memoriser.html', 'Mémoriser'],
-                   ['/etude.html', 'Étude']];
+                   ['/etude.html', 'Étude'], ['/saints.html', 'Saints']];
 /* Les icônes de la barre du bas : un trait fin, comme la loupe et le compte. */
 const SVGB = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
 const NAV_BAS = [
   ['/', 'Accueil', SVGB('<path d="M12 3v18M7.5 8.5h9"/>')],
   ['/bible.html', 'Bible', SVGB('<path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5 2-1.5 5-1.9 8-1.5V5c-3-.4-6 0-8 1.5z"/><path d="M12 6.5V19"/>')],
   ['/memoriser.html', 'Mémoriser', SVGB('<rect x="4.5" y="7.5" width="11.5" height="13" rx=".5"/><path d="M8 4.5h11.5v13"/>')],
-  ['/etude.html', 'Étude', SVGB('<circle cx="5" cy="18.8" r="2.1"/><path d="M7.1 18.8h7.4a3.2 3.2 0 0 0 0-6.4h-5a3.2 3.2 0 0 1 0-6.4h6"/><path d="M16.5 3.2v5.6M16.5 3.2h4.3l-1.2 1.4 1.2 1.4h-4.3"/>')]
+  ['/etude.html', 'Étude', SVGB('<circle cx="5" cy="18.8" r="2.1"/><path d="M7.1 18.8h7.4a3.2 3.2 0 0 0 0-6.4h-5a3.2 3.2 0 0 1 0-6.4h6"/><path d="M16.5 3.2v5.6M16.5 3.2h4.3l-1.2 1.4 1.2 1.4h-4.3"/>')],
+  /* un visage et son auréole */
+  ['/saints.html', 'Saints', SVGB('<ellipse cx="12" cy="4.6" rx="4.8" ry="1.7"/><circle cx="12" cy="11" r="3.2"/><path d="M5.5 20.5a6.5 5.6 0 0 1 13 0"/>')]
 ];
 /* le verset en version courte, sur toutes les pages (choix d'Emmanuel) */
 const VERSET_PIED = '« Le peuple qui marchait dans les ténèbres a vu une grande lumière » <span class="ref-pied">Isaïe 9:1</span>';
@@ -428,7 +433,8 @@ const BARRE_JS = `(function(){
   Array.prototype.forEach.call(document.querySelectorAll('nav.menu a, .nav-bas a'),function(a){
     var h=(a.getAttribute('href')||'').replace(/index\\.html$/,'');
     /* la page ouverte est soulignée, et annoncée aux lecteurs d'écran */
-    if(h===p){a.classList.add('actif');a.setAttribute('aria-current','page');}
+    /* la vie d'un saint (/saints/…) se lit sous la rubrique « Saints » */
+    if(h===p||(h==='/saints.html'&&p.indexOf('/saints/')===0)){a.classList.add('actif');a.setAttribute('aria-current','page');}
   });
   /* La loupe, le compte et la croix du panneau de compte sont des « boutons »
      pour le lecteur d'écran (role=button) : Entrée et Espace les activent,
@@ -1220,6 +1226,25 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   <script>const LECON_SEULE=(function(){${fs.readFileSync('netlify/serveur/lecon.js', 'utf8').replace(/^export\s+/m, '')}return seuleLecon;})();</script>
   <script>${fs.readFileSync(PAGES + 'etude.js', 'utf8')}</script>`
   }));
+}
+
+/* Les saints : la liste et une page par vie (fabrication/saints.js) */
+const VIES = require('./saints.js')(OUT, (() => {
+  const b = JSON.parse(fs.readFileSync(CONTENU + 'bible.json', 'utf8')), textes = {};
+  for (const l of b.data) { const t = textes[l.slug] = {}; for (const c of l.chapitres) { t[c.n] = {}; for (const v of c.versets) t[c.n][v.v] = v.t; } }
+  return { livres: b.livres, textes };
+})());
+if (VIES) {
+  ecrire('saints.html', page({
+    lang: 'fr', title: 'Les saints : leurs vies · Lumen Veritatis',
+    description: 'La vie des saints racontée simplement, des Apôtres à aujourd’hui, avec le saint du jour.',
+    chemin: '/saints.html', base: '/', hab: 'saints', familles: 'saints.html', main: VIES.liste
+  }));
+  for (const v of VIES.pages) ecrire(`saints/${v.slug}.html`, page({
+    lang: 'fr', title: v.titre, description: v.description, chemin: v.chemin,
+    base: '/', hab: 'saints vie', familles: 'saints.html', main: v.main
+  }));
+  console.log('Saints : ' + VIES.pages.length + ' vies');
 }
 
 // le calendrier liturgique de France, une année par fichier, lu par l'accueil
@@ -2128,6 +2153,7 @@ function poseVersSeraphin(livre) {
     '/* Fichier écrit par la fabrication (fabrication/build-bi.js) : ne pas le modifier à la main. */\n'
     + 'export const REFERENCEMENT = ' + JSON.stringify(ref) + ';\n');
   const adresses = ['/', '/bible.html', '/memoriser.html', '/etude.html', '/confidentialite.html', '/nouveautes.html', '/heures.html',
+    ...(VIES ? ['/saints.html', ...VIES.pages.map(v => v.chemin)] : []),
     ...Object.keys(ref.cours).map(f => '/parcours/cours/' + encodeURIComponent(f))];
   ecrire('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + adresses.map(a => `  <url><loc>${ADRESSE}${a}</loc></url>`).join('\n') + '\n</urlset>\n');
@@ -2138,7 +2164,7 @@ function poseVersSeraphin(livre) {
    fabrication échoue si l'un d'eux dérive. La mention de la version bêta,
    que l'accueil seul ajoute au pied, est retirée avant la comparaison. */
 {
-  const surfaces = ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html'];
+  const surfaces = ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html', ...(VIES ? ['saints.html', ...VIES.pages.map(v => `saints/${v.slug}.html`)] : [])];
   const ref = { h: null, f: null };
   let vues = 0;
   for (const f of surfaces) {

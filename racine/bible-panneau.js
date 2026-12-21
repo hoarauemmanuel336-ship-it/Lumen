@@ -25,7 +25,7 @@
    gras, garde sa référence telle quelle. Rien n'est souligné : la référence
    prend la crème, avec la parenthèse qui l'entoure. Les textes concernés : les notes de la Bible, les
    introductions et présentations, les notes « Pourquoi l'apprendre » de
-   Mémoriser, la notice du saint du jour et les réponses de l'IA. La
+   Mémoriser, la notice du saint du jour, les vies des saints et les réponses de l'IA. La
    méditation du jour n'y est pas : son texte suit la voix mot à mot. Les cours
    et les diagrammes d'Étude ont la même règle, posée dans leur cadre
    (pages/etude.js, refsCliquables). Dans la Bible ouverte dans le tiroir,
@@ -35,7 +35,7 @@
 (function(){
   'use strict';
   if (window.__lvRefs) return; window.__lvRefs = true;
-  var ZONES = '#nd-texte,.intro-texte,.vnote-pq,#q-pq,.saint-t,.qa-r';
+  var ZONES = '#nd-texte,.intro-texte,.vnote-pq,#q-pq,.saint-t,.vs-texte,.qa-r';
   var EXCLU = 'script,style,textarea,input,select,button,a,svg,code,.lv-ref';
   var D = document, RE = null, NCH = {};
   var SUITE = /^([\s\u00a0\u202f]*;[\s\u00a0\u202f]*)(\d{1,3}:\d{1,3}(?:[\-\u2010-\u2013]\d{1,3})?(?:,[\s\u00a0]?\d{1,3})*)(?![\d\p{L}:])/u;

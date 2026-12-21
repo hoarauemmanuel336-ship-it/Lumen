@@ -1,0 +1,106 @@
+/* ════════════════════════════════════════════════════════════════════
+   LUMEN — HABILLAGE DES SAINTS
+   ════════════════════════════════════════════════════════════════════
+   Deux pages : la liste (/saints.html) et la vie de chaque saint
+   (/saints/<nom>.html). Emmanuel veut que ce soit « simplement fait pour
+   être lu » : ni cadres, ni rubriques à ouvrir, un texte d'un seul tenant.
+   ════════════════════════════════════════════════════════════════════ */
+
+html body :is(.st,.vs) sup{font-size:.62em;line-height:0}
+
+/* ── LA LISTE ── */
+html body .st{max-width:860px;margin:0 auto;padding:52px 0 24px;font-family:var(--h-ui)}
+html body .st h1{margin:0 0 30px;font-family:var(--h-titre);font-weight:400;font-size:46px;line-height:1.1;color:var(--h-t1)}
+/* le saint du jour garde dès le départ la place de sa notice repliée :
+   rien ne saute quand elle arrive du serveur */
+html body .st-jour{min-height:168px;margin:0 0 44px}
+html body .st-etiq{margin:0 0 14px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--h-or)}
+html body .st-j{display:flow-root;color:inherit;text-decoration:none}
+html body .st-j+.st-j{margin-top:26px}
+html body .st-j-img{float:left;width:104px;height:128px;margin:3px 22px 8px 0;object-fit:cover;object-position:center 15%;display:block}
+html body .st-j-nom{margin:0 0 6px;font-family:var(--h-titre);font-weight:500;font-size:27px;line-height:1.15;color:#fff}
+html body .st-j-txt{margin:0 0 8px;font-family:var(--h-texte);font-size:calc(16.5px*var(--lvz,1));line-height:1.55;color:var(--h-t2);text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
+html body .st-j.replie .st-j-txt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+html body .st-j.replie .st-j-txt~.st-j-txt{display:none}
+html body .st-suite{padding:0;border:0;background:none;font-family:var(--h-ui);font-size:16px;color:var(--h-or);cursor:pointer;transition:color .25s}
+html body :is(.st-suite:is(:hover,:focus-visible),.st-j:hover .st-suite){color:#fff;outline:none}
+html body .st-credit{clear:both;margin:8px 0 0;font-size:12.5px;line-height:1.35;color:var(--h-t4)}
+html body .st-j.replie .st-credit{display:none}
+html body .st-credit a{color:inherit;text-decoration:none}
+html body .st-credit a:hover{color:var(--h-t2)}
+
+html body .st-cherche{display:block;width:100%;box-sizing:border-box;height:46px;padding:0 2px;border:0;border-bottom:1px solid var(--h-l2);border-radius:0;background:none;outline:none;
+  font-family:var(--h-ui);font-size:18px;color:var(--h-t1);transition:border-color .25s}
+html body .st-cherche:focus{border-color:var(--h-or)}
+html body .st-cherche::placeholder{color:var(--h-t3)}
+html body .st-rien{margin:28px 0;font-size:17px;color:var(--h-t3)}
+html body .st-epoque{margin:44px 0 0}
+html body .st-epoque h2{position:relative;margin:0;padding:0 0 11px;font-family:var(--h-titre);font-weight:500;font-size:26px;line-height:1.2;color:#fff}
+html body .st-epoque h2::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,var(--h-l3),transparent)}
+html body .st-epoque ul{margin:0;padding:0;list-style:none}
+html body .st-epoque li+li{border-top:1px solid var(--h-l1)}
+html body .st-l{display:grid;grid-template-columns:76px minmax(0,1fr);gap:20px;align-items:start;padding:18px 0;color:inherit;text-decoration:none}
+html body .st-l img{display:block;width:76px;height:94px;object-fit:cover;object-position:center 15%}
+html body .st-l-nom{display:block;font-family:var(--h-titre);font-weight:500;font-size:24px;line-height:1.2;color:#fff;transition:color .25s}
+html body .st-l-nom .ic-chev{margin-left:8px;color:var(--h-or)}
+html body .st-l:is(:hover,:focus-visible) .st-l-nom{color:var(--h-or)}
+html body .st-l-q{display:block;margin:2px 0 6px;font-size:15.5px;line-height:1.35;color:var(--h-t3)}
+html body .st-l-r{display:block;font-family:var(--h-texte);font-size:calc(15.5px*var(--lvz,1));line-height:1.5;color:var(--h-t2)}
+@media(max-width:720px){
+  html body .st{padding:26px 0 8px}
+  html body .st h1{font-size:36px;margin-bottom:22px}
+  html body .st-jour{min-height:206px;margin-bottom:34px}
+  html body .st-j-img{width:88px;height:108px;margin-right:16px}
+  html body .st-j-nom{font-size:24px}
+  html body .st-l{grid-template-columns:66px minmax(0,1fr);gap:15px}
+  html body .st-l img{width:66px;height:84px}
+  html body .st-l-nom{font-size:22px}
+}
+
+/* ── LA VIE D'UN SAINT ──
+   Le texte se présente comme celui de la Bible et de ses introductions :
+   Literata, justifié aux deux bords, l'interligne serré voulu. Sur
+   ordinateur, l'image est à gauche et le texte passe autour ; sur
+   téléphone, elle vient au-dessus. */
+html body .vs{max-width:720px;margin:0 auto;padding:30px 0 10px}
+html body .vs-retour{display:inline-block;font-family:var(--h-ui);font-size:16px;color:var(--h-or);text-decoration:none;transition:color .25s}
+html body .vs-retour:hover{color:#fff}
+html body .vs h1{margin:26px 0 8px;font-family:var(--h-titre);font-weight:500;font-size:42px;line-height:1.08;color:#fff}
+html body .vs-q{margin:0;font-family:var(--h-ui);font-size:17px;line-height:1.45;color:var(--h-t2)}
+html body .vs-q::first-letter{text-transform:uppercase}
+html body .vs-d{margin:2px 0 0;font-family:var(--h-ui);font-size:15.5px;line-height:1.45;color:var(--h-t3)}
+html body .vs-corps{display:flow-root;margin-top:30px}
+html body .vs-img{float:left;width:236px;margin:5px 28px 14px 0}
+html body .vs-img img{display:block;width:100%;height:auto}
+html body .vs-img figcaption{margin-top:8px;font-family:var(--h-ui);font-size:12.5px;line-height:1.35;color:var(--h-t3)}
+html body .vs-img figcaption a{color:inherit;text-decoration:none}
+html body .vs-img figcaption a:hover{color:var(--h-t1)}
+html body .vs-texte p{margin:0 0 1.1em;font-family:var(--h-texte);font-size:calc(19px*var(--lvz,1));line-height:1.3;color:var(--h-t1);
+  text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
+html body .vs-texte strong{font-weight:600;color:#fff;white-space:nowrap}
+html body .vs-suite{display:flex;justify-content:space-between;gap:24px;margin:40px 0 0;padding-top:18px;border-top:1px solid var(--h-l1);font-family:var(--h-ui);font-size:16px;line-height:1.35}
+html body .vs-suite a{color:var(--h-t2);text-decoration:none;transition:color .25s}
+html body .vs-suite a:hover{color:var(--h-or)}
+html body .vs-suite .vs-apres{margin-left:auto;text-align:right}
+@media(max-width:720px){
+  html body .vs{padding-top:14px}
+  html body .vs h1{font-size:34px;margin-top:20px}
+  html body .vs-img{float:none;width:auto;margin:0 0 24px}
+  html body .vs-img img{width:auto;max-width:100%;max-height:46vh;margin:0 auto}
+  html body .vs-img figcaption{text-align:center}
+  html body .vs-texte p{font-size:calc(18px*var(--lvz,1))}
+}
+
+/* ── SUR ORDINATEUR, L'AGRANDISSEMENT ──
+   La liste, page de vie du site, est à 110 % comme l'accueil ; la vie d'un
+   saint, page de lecture longue, à 133 % comme la Bible et les cours. Les
+   fenêtres communes, l'onglet Bible et son tiroir gardent partout leur
+   taille de l'accueil (habillage/commun.css). */
+@media(min-width:721px) and (not (pointer:coarse)){
+  html:has(.st){zoom:1.1}
+  html:has(.st) body :is(.auth-modal,.rech-boite,.qa-panneau,#bp-tab){zoom:1}
+  html:has(.st) body #bp-pan{width:min(640px,100vw)}
+  html:has(.vs){zoom:1.33}
+  html:has(.vs) body :is(.auth-modal,.rech-boite,.qa-panneau,#bp-tab){zoom:.827}
+  html:has(.vs) body #bp-pan{width:min(529px,100vw)}
+}

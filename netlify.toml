@@ -32,6 +32,12 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# Les images des vies de saints portent leur empreinte dans leur nom.
+[[headers]]
+  for = "/saints/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
 [[headers]]
   for = "/polices/*"
   [headers.values]

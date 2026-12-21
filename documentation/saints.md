@@ -44,3 +44,21 @@ L'API prend le relais tout seul. Chaque heure, l'horloge des méditations (`netl
 ## Ce que fait le site
 
 `netlify/edge-functions/saint.js` sert la notice et son image à l'accueil (`/api/saint/AAAA-MM-JJ`, `/api/saint/AAAA-MM-JJ-1.jpg`…), un an en arrière et sept jours en avant. L'horloge des méditations efface les notices de plus d'un an, avec leurs images.
+
+## Les vies des saints (la page « Saints »)
+
+La page « Saints » (`/saints.html`) donne le saint du jour, puis la liste des vies, avec une recherche par nom ; chaque vie a sa propre page (`/saints/<nom>.html`). Emmanuel la veut « simplement faite pour être lue » : un texte d'un seul tenant et une image, sans vidéo, sans carte, sans rubriques à ouvrir. La notice du soir, plus haut dans cette fiche, reste ce qu'elle est : un texte court, pour un jour.
+
+**En tête de page**, la vie du saint quand sa fête tombe ce jour-là ; sinon la notice du jour (`/api/saint/`) ; sinon la prochaine fête parmi les vies du site (`pages/saints.js`).
+
+**Un fichier par vie**, `contenu/saints/<nom>.md` : un en-tête, puis le texte en paragraphes, *italique* entre astérisques, versets sous la forme `*« … »* **Livre c:v**`. L'en-tête porte `nom`, `qualite`, `dates`, `fete` (MM-JJ), `periode` (la clé de l'époque où la vie se range, dans `fabrication/saints.js`), `annee` (celle de la mort, qui donne l'ordre), `resume` (une ou deux phrases pour la liste et les moteurs de recherche), `legende`, `image_auteur` (« - » quand la légende nomme déjà l'auteur), `image_licence`, `image_source`. Deux images dans `contenu/saints/images/` : `<nom>.jpg` (720 points de large au plus) et `<nom>-vignette.jpg` (208 × 256, cadrée sur le visage). La fabrication pose la typographie française, et s'arrête si un champ ou une image manque, ou si un verset n'est pas mot pour mot celui de la Chérubin.
+
+**L'écriture.**
+- Une vraie vie, lue en cinq à dix minutes, plus courte quand on sait peu de choses du saint, plus longue quand sa vie le demande.
+- Elle part de ce que le novice connaît et explique chaque terme quand il paraît. Ce que le saint a apporté à l'Église et ses propres paroles viennent dans le récit, à leur place ; la fin dit sa fête et ce qui le fait reconnaître sur les images.
+- Ses paroles viennent de ses écrits ou de témoins, prises dans la source et traduites pour le site quand elles sont dans une autre langue ; une parole ou une prière qu'on lui attribue à tort se dit comme telle.
+- Ce qui vient de la tradition se distingue de ce que l'histoire établit.
+
+**Le travail, dans l'ordre** : lire les sources, écrire, faire relire le fond par des agents qui n'ont pas écrit (trois vies par agent convient), corriger, passer par la skill humaniser en tout dernier, choisir l'image (art sacré d'abord ; une vraie photographie du saint quand elle existe), fabriquer, déposer, annoncer dans les nouveautés. Les images se demandent au robot du dépôt relais-images (son `README.md`), avec des recherches de deux ou trois mots en anglais ou en français : les recherches longues ne trouvent rien.
+
+**L'avancement** : les vies faites sont celles du dossier. Les autres saints du calendrier du site (`contenu/liturgie/`) suivent, puis ceux qui n'y sont pas et que les lecteurs cherchent.

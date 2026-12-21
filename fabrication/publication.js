@@ -119,7 +119,9 @@ function controleIds(nom, html, alertes) {
 }
 
 module.exports = async function publication(OUT, attendu) {
-  const pages = fs.readdirSync(OUT).filter(f => f.endsWith('.html'));
+  /* les pages de la racine, et la vie de chaque saint, rangée dans saints/ */
+  const pages = fs.readdirSync(OUT).concat(fs.existsSync(path.join(OUT, 'saints')) ? fs.readdirSync(path.join(OUT, 'saints')).map(f => 'saints/' + f) : [])
+    .filter(f => f.endsWith('.html'));
 
   const defauts = [], alertes = [];
   for (const f of pages) controleIds(f, fs.readFileSync(path.join(OUT, f), 'utf8'), alertes);
@@ -159,7 +161,7 @@ module.exports = async function publication(OUT, attendu) {
 
   /* 2. CONTRÔLER */
   controlePage.OUT = OUT;
-  for (const f of ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html']) {
+  for (const f of ['index.html', 'bible.html', 'memoriser.html', 'etude.html', 'saints.html', '404.html']) {
     if (!fs.existsSync(path.join(OUT, f))) defauts.push(f + ' : page absente');
   }
   for (const f of pages) controlePage(f, fs.readFileSync(path.join(OUT, f), 'utf8'), attendu || {}, defauts);
