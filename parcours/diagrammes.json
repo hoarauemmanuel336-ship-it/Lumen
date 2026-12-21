@@ -101,7 +101,62 @@
        "titre": "L’être et ses principes",
        "diagramme": "07-l-etre-et-ses-principes.html",
        "video": null,
-       "desc": "L’être, l’essence, la substance, l’acte et la puissance, la cause."
+       "desc": "L’être, l’essence, la substance, l’acte et la puissance, la cause.",
+       "audio": {
+        "fichier": "07-l-etre-et-ses-principes.mp3",
+        "duree": 2774.44,
+        "empreinte": "34fcd9a39da3",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          116.24,
+          "L’énigme du changement"
+         ],
+         [
+          284.6,
+          "La science de l’être"
+         ],
+         [
+          478.14,
+          "L’acte et la puissance"
+         ],
+         [
+          799.44,
+          "La matière et la forme"
+         ],
+         [
+          1054.2,
+          "La substance et ses accidents"
+         ],
+         [
+          1331.48,
+          "L’essence et l’acte d’être"
+         ],
+         [
+          1600.78,
+          "Les causes"
+         ],
+         [
+          1888.76,
+          "Les premiers principes"
+         ],
+         [
+          2159.16,
+          "Ce que tout être a en commun"
+         ],
+         [
+          2443.96,
+          "La nature et la personne"
+         ],
+         [
+          2667.56,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "L’être, l’essence, la substance, la cause : ces notions servent partout en théologie. La vue les met en place et montre comment elles s’articulent."
