@@ -137,7 +137,7 @@ Quand le roi revient et interroge ses amis, ils lui disent qu'il n'y a pas de pa
 
 Le roi le jette en prison avec le marchand et cherche de quelle mort le faire mourir. Cette nuit-là, son frère Gad, malade de chagrin et de colère, meurt. Des anges emportent son âme au ciel et lui font voir des demeures. Il demande à habiter la plus belle. Impossible, disent les anges : ce palais est à ton frère, c'est celui que le chrétien lui a bâti. Gad obtient de revenir. Il rouvre les yeux, fait appeler le roi et veut lui acheter son palais du ciel. Le roi comprend enfin. Celui-là, il ne peut pas le vendre, mais l'homme qui sait les construire est vivant, et il en bâtira un autre pour Gad. Il fait ouvrir la prison. Les deux frères demandent le baptême et se mettent à leur tour à nourrir les pauvres.
 
-L'Église ne tient pas cette histoire pour un fait. Elle prend au mot une parole de Jésus : *« Amassez-vous plutôt des trésors dans le ciel, où ni les mites ni la rouille ne dévorent, où les voleurs ne percent pas le mur et ne dérobent pas. »* **Matthieu 6:20** Thomas lui doit d'être le patron des architectes et de porter une équerre sur les images.
+L'Église ne tient pas cette histoire pour un fait. Elle prend au mot une parole de Jésus : *« Amassez-vous plutôt des trésors dans le ciel, où ni les mites ni la rouille ne dévorent, où les voleurs ne percent pas le mur et ne dérobent pas. »* **Matthieu 6:20** Thomas doit à ce palais d'être le patron des architectes et de porter une équerre sur les images.
 
 ### Un roi retrouvé
 

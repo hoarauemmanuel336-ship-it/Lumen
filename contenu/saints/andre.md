@@ -107,9 +107,7 @@ D'autres récits le conduisent en Asie Mineure, puis en Macédoine et en Achaïe
 
 Vers la fin du deuxième siècle ou au troisième paraît un livre plein d'aventures, les *Actes d'André*. L'Apôtre y calme des tempêtes et relève des morts. Eusèbe le range parmi les écrits que des hérétiques, des gens séparés de la foi de l'Église, faisaient circuler sous le nom des Apôtres, et il conseille de les rejeter. Le livre ne survit que par morceaux et par un résumé latin que l'on attribue à Grégoire de Tours, un évêque du sixième siècle.
 
-Son défaut se voit bien dans l'histoire principale. À Patras, André guérit et convertit Maximilla, la femme du gouverneur romain, que les textes appellent Égée ou Égéate. Elle refuse alors de vivre avec son mari, et c'est pour cela qu'il fait arrêter l'Apôtre. Le livre l'approuve, car il se méfie du mariage. L'Église, elle, tient le mariage pour un don de Dieu, et elle n'a jamais reçu ce livre dans la Bible.
-
-Elle a retenu la fin.
+Son défaut se voit bien dans l'histoire principale. À Patras, André guérit et convertit Maximilla, la femme du gouverneur romain, que les textes appellent Égée ou Égéate. Elle refuse alors de vivre avec son mari, et c'est pour cela qu'il fait arrêter l'Apôtre. Le livre l'approuve, car il se méfie du mariage. L'Église, elle, tient le mariage pour un don de Dieu, et elle n'a jamais reçu ce livre dans la Bible. Elle en a retenu le récit de la mort.
 
 ## La croix de Patras
 

@@ -143,9 +143,9 @@ Au milieu du livre, Jésus parle d'un *« scribe devenu disciple du royaume des 
 
 ### Les comptes du Royaume
 
-L'argent revient souvent dans ces pages, avec des détails que les autres n'ont pas. Un seul Évangile raconte comment Jésus envoie Pierre payer la taxe du Temple avec une pièce, un statère, qu'il trouvera dans la bouche d'un poisson. Un seul donne la somme touchée par Judas pour livrer Jésus, trente pièces d'argent, et ce que les prêtres ont acheté ensuite avec. Cela ne prouve rien sur l'auteur, mais les lecteurs l'ont remarqué.
+L'argent revient souvent dans ces pages, avec des détails que les autres n'ont pas. Un seul Évangile raconte comment Jésus envoie Pierre payer la taxe du Temple avec une pièce, un statère, qu'il trouvera dans la bouche d'un poisson. Le même est seul à donner la somme touchée par Judas pour livrer Jésus, trente pièces d'argent, et ce que les prêtres ont acheté ensuite avec. Cela ne prouve rien sur l'auteur, mais les lecteurs l'ont remarqué.
 
-Un seul raconte aussi cette histoire. Pierre vient de demander combien de fois il doit pardonner. Un roi, répond Jésus, veut régler ses comptes. On lui amène un serviteur qui lui doit dix mille talents. Un talent vaut environ six mille deniers, et un denier est le salaire d'une journée. La dette représente des millions de journées de travail, une somme que personne ne pourra jamais rendre. L'homme se jette à genoux et promet de tout rembourser. *« Saisi de compassion, le maître de ce serviteur le laissa partir et lui remit sa dette. »* **Matthieu 18:27**
+Cette histoire aussi ne se lit que chez lui. Pierre vient de demander combien de fois il doit pardonner. Un roi, répond Jésus, veut régler ses comptes. On lui amène un serviteur qui lui doit dix mille talents. Un talent vaut environ six mille deniers, et un denier est le salaire d'une journée. La dette représente des millions de journées de travail, une somme que personne ne pourra jamais rendre. L'homme se jette à genoux et promet de tout rembourser. *« Saisi de compassion, le maître de ce serviteur le laissa partir et lui remit sa dette. »* **Matthieu 18:27**
 
 Dehors, le serviteur rencontre un compagnon qui lui doit cent deniers. Il le prend à la gorge et le fait jeter en prison. Le roi le rappelle : *« Ne devais-tu pas, toi aussi, avoir pitié de ton compagnon, comme moi-même j'ai eu pitié de toi ? »* **Matthieu 18:33**
 
@@ -158,8 +158,6 @@ Matthieu est le seul des quatre à écrire le mot « Église ». Il l'écrit qua
 Au début du livre, un enfant est annoncé, et on lui donne un nom hébreu, Emmanuel, *« ce qui se traduit : “Dieu avec nous.” »* **Matthieu 1:23** À la fin, les Onze sont sur une montagne de Galilée. Certains ont encore des doutes. Jésus s'approche et leur parle :
 
 *« Allez donc ! De toutes les nations faites des disciples : baptisez-les au nom du Père, et du Fils, et du Saint-Esprit ; apprenez-leur à garder tout ce que je vous ai commandé. Et voici que je suis avec vous tous les jours, jusqu'à la fin du monde. »* **Matthieu 28:19-20**
-
-L'Évangile écrit pour des Juifs s'achève par un envoi vers tous les peuples.
 
 ## Ce que l'on raconte ensuite
 
