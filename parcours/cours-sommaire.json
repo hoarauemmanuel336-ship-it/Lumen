@@ -1,0 +1,2754 @@
+{
+ "01-la-revelation.html": {
+  "taille": 3277391,
+  "empreinte": "8dcd1efefa0c226055bc17f69855f9c8ffdca83b09e4825eee5f62036aadd4b8",
+  "cours": {
+   "l": "Qu’est-ce que la Révélation",
+   "c": "La connaissance naturelle de Dieu et ses limites",
+   "n": "La nécessité de la Révélation surnaturelle",
+   "e": "Les étapes de la Révélation dans l’Ancien Testament",
+   "p": "Le Christ, plénitude de la Révélation",
+   "r": "La clôture de la Révélation publique",
+   "b": "Les révélations privées",
+   "d": "La constitution Dei Verbum"
+  },
+  "sais": {
+   "l": 32,
+   "c": 36,
+   "n": 32,
+   "e": 40,
+   "p": 27,
+   "r": 28,
+   "b": 32,
+   "d": 40
+  }
+ },
+ "02-la-transmission-de-la-revelation.html": {
+  "taille": 3375188,
+  "empreinte": "cd566773a0fc552ceaa10d19398502ba4c293f3319c3e316dd64963e84607183",
+  "cours": {
+   "l": "Le dépôt de la foi et la Tradition apostolique",
+   "t": "La Tradition et les traditions",
+   "e": "L’Écriture et la Tradition",
+   "m": "Le Magistère serviteur de la Parole",
+   "v": "La Tradition vivante et le développement du dogme",
+   "n": "Newman et les sept notes du vrai développement",
+   "s": "Le sens de la foi des fidèles",
+   "r": "La réponse à sola scriptura"
+  },
+  "sais": {
+   "l": 52,
+   "t": 28,
+   "e": 40,
+   "m": 32,
+   "v": 35,
+   "n": 32,
+   "s": 36,
+   "r": 31
+  }
+ },
+ "03-l-autorite-de-l-enseignement.html": {
+  "taille": 3807574,
+  "empreinte": "6b3079649f4c9ff0492f101820f6b91fe51ef911a26e6994222a9310a3ff7031",
+  "cours": {
+   "l": "Qui enseigne avec autorité",
+   "d": "Le dogme et l’hérésie",
+   "m": "Le magistère extraordinaire",
+   "o": "Le magistère ordinaire et universel",
+   "i": "L’infaillibilité",
+   "a": "Les degrés d’assentiment",
+   "n": "Le magistère authentique non définitif",
+   "t": "Les lieux théologiques",
+   "b": "Les notes théologiques",
+   "c": "Les censures doctrinales",
+   "v": "La vocation du théologien"
+  },
+  "sais": {
+   "l": 33,
+   "d": 25,
+   "m": 29,
+   "o": 28,
+   "i": 44,
+   "a": 32,
+   "n": 31,
+   "t": 51,
+   "b": 44,
+   "c": 37,
+   "v": 44
+  }
+ },
+ "04-la-foi.html": {
+  "taille": 3749036,
+  "empreinte": "2d2e2a95bac55c19667ab7df4c9be0320f798cec7d204140010752a933c2ab73",
+  "cours": {
+   "l": "L’acte de foi",
+   "v": "La vertu de foi et ses propriétés",
+   "f": "Foi personnelle et foi de l’Église",
+   "m": "Les motifs de crédibilité",
+   "r": "Foi et raison selon Dei Filius",
+   "e": "L’encyclique Fides et ratio",
+   "s": "Les erreurs sur la foi et la raison",
+   "b": "Foi et sciences"
+  },
+  "sais": {
+   "l": 53,
+   "v": 45,
+   "f": 36,
+   "m": 47,
+   "r": 42,
+   "e": 54,
+   "s": 48,
+   "b": 40
+  }
+ },
+ "05-les-symboles-de-foi.html": {
+  "taille": 3171054,
+  "empreinte": "fc484d2ab7afe8b9acf90c90e0d7554e59e1d9e7775830d49ba45084cdc268a1",
+  "cours": {
+   "l": "Nature et origine des Symboles",
+   "s": "Le Symbole des Apôtres",
+   "n": "Le Symbole de Nicée-Constantinople",
+   "d": "Le Symbole dit d’Athanase",
+   "p": "Les professions de foi ultérieures",
+   "c": "Le Credo comme plan de la dogmatique"
+  },
+  "sais": {
+   "l": 48,
+   "s": 44,
+   "n": 48,
+   "d": 41,
+   "p": 48,
+   "c": 40
+  }
+ },
+ "06-la-connaissance-et-la-logique.html": {
+  "taille": 4616703,
+  "empreinte": "303960f4685efe6bd97b09cb7daa8da10548565c530a5c01fbaf8d23191e9685",
+  "cours": {
+   "l": "La philosophie servante de la foi",
+   "v": "La vérité",
+   "c": "La connaissance sensible",
+   "i": "L’intelligence et l’abstraction",
+   "t": "Les trois opérations de l’intelligence",
+   "o": "Le concept et le terme",
+   "p": "Les prédicables et la définition",
+   "j": "Le jugement et la proposition",
+   "r": "Le raisonnement et le syllogisme",
+   "d": "La démonstration et la science",
+   "s": "Les sophismes",
+   "a": "Le réalisme et ses adversaires"
+  },
+  "sais": {
+   "l": 49,
+   "v": 44,
+   "c": 44,
+   "i": 55,
+   "t": 44,
+   "o": 54,
+   "p": 49,
+   "j": 46,
+   "r": 48,
+   "d": 48,
+   "s": 53,
+   "a": 48
+  }
+ },
+ "07-l-etre-et-ses-principes.html": {
+  "taille": 4536468,
+  "empreinte": "05e13482c989ac9e2d655a292b500a9960153be6944001cc9b11eeb9d863448d",
+  "cours": {
+   "l": "La métaphysique, science de l’être",
+   "a": "Acte et puissance",
+   "m": "Matière et forme",
+   "s": "Substance et accidents",
+   "d": "Les dix catégories",
+   "e": "Essence et existence",
+   "q": "Les quatre causes",
+   "p": "Les premiers principes",
+   "t": "Les transcendantaux",
+   "n": "Nature, suppôt et personne",
+   "o": "L’analogie de l’être"
+  },
+  "sais": {
+   "l": 43,
+   "a": 59,
+   "m": 47,
+   "s": 44,
+   "d": 49,
+   "e": 44,
+   "q": 57,
+   "p": 55,
+   "t": 55,
+   "n": 48,
+   "o": 53
+  }
+ },
+ "08-la-personne-humaine.html": {
+  "taille": 3980538,
+  "empreinte": "c3c7d8c9f767570e1408784f95027445202acd1c975d18200590ebd3e8c831cf",
+  "cours": {
+   "l": "L’âme et les degrés de vie",
+   "a": "L’âme, forme du corps",
+   "i": "L’intelligence",
+   "v": "La volonté",
+   "b": "Le libre arbitre",
+   "o": "Les onze passions",
+   "h": "L’habitus",
+   "s": "La spiritualité et l’immortalité de l’âme",
+   "d": "La dignité de la personne"
+  },
+  "sais": {
+   "l": 55,
+   "a": 45,
+   "i": 44,
+   "v": 48,
+   "b": 59,
+   "o": 48,
+   "h": 44,
+   "s": 48,
+   "d": 48
+  }
+ },
+ "09-dieu-connu-par-la-raison.html": {
+  "taille": 4044835,
+  "empreinte": "67e2de261f7c3d429b3e4bb30a84782823bc6d4c6ce989bace887414b16ab563",
+  "cours": {
+   "l": "La théologie naturelle",
+   "c": "Les cinq voies de saint Thomas",
+   "a": "L’argument de saint Anselme",
+   "v": "Les autres chemins vers Dieu",
+   "t": "Les trois voies pour parler de Dieu",
+   "d": "L’analogie dans le langage sur Dieu",
+   "p": "La définition du premier concile du Vatican",
+   "m": "L’athéisme et ses maîtres",
+   "g": "L’agnosticisme et la critique de la connaissance de Dieu"
+  },
+  "sais": {
+   "l": 40,
+   "c": 48,
+   "a": 48,
+   "v": 48,
+   "t": 50,
+   "d": 40,
+   "p": 40,
+   "m": 56,
+   "g": 48
+  }
+ },
+ "10-les-philosophes-et-la-foi.html": {
+  "taille": 6202142,
+  "empreinte": "6c4cb07b5a09c2828ae4f2b18df59d071ad62be43b220a2f52719bc6b17b600a",
+  "cours": {
+   "l": "Les premiers philosophes et Socrate",
+   "p": "Platon et le platonisme",
+   "a": "Aristote",
+   "n": "Plotin et le néoplatonisme",
+   "c": "La philosophie chrétienne des Pères",
+   "m": "La pensée médiévale avant saint Thomas",
+   "s": "Saint Thomas d’Aquin et la synthèse scolastique",
+   "b": "Saint Bonaventure et Duns Scot",
+   "g": "Le nominalisme et Guillaume d’Ockham",
+   "e": "La seconde scolastique",
+   "d": "Descartes et le rationalisme moderne",
+   "i": "L’empirisme et le déisme",
+   "k": "Kant et la critique de la métaphysique",
+   "x": "Les philosophies du XIXe siècle face à la foi",
+   "o": "Le néothomisme",
+   "r": "Personnalisme et phénoménologie"
+  },
+  "sais": {
+   "l": 57,
+   "p": 56,
+   "a": 58,
+   "n": 48,
+   "c": 48,
+   "m": 48,
+   "s": 60,
+   "b": 62,
+   "g": 36,
+   "e": 48,
+   "d": 59,
+   "i": 60,
+   "k": 53,
+   "x": 60,
+   "o": 48,
+   "r": 58
+  }
+ },
+ "100-la-theologie-pastorale.html": {
+  "taille": 4177212,
+  "empreinte": "23b6b841c7d1c066f6c5d726da1318a044629eb554d97845f3cb44dde3ab1058",
+  "cours": {
+   "l": "Ce qu’est la théologie pastorale",
+   "b": "Le Christ, Bon Pasteur",
+   "p": "La vie pastorale de la paroisse",
+   "h": "L’homilétique",
+   "m": "L’accompagnement des malades et des mourants",
+   "f": "L’accompagnement des familles",
+   "a": "L’accompagnement pastoral des personnes",
+   "c": "Les autres champs de la pastorale"
+  },
+  "sais": {
+   "l": 46,
+   "b": 40,
+   "p": 39,
+   "h": 48,
+   "m": 40,
+   "f": 48,
+   "a": 44,
+   "c": 44
+  }
+ },
+ "101-la-mission.html": {
+  "taille": 4767441,
+  "empreinte": "cab36fc525a9f7db7d8453f4fb39a770d53d7a4c65e6ce78b7b2fe8ea6b4b9b5",
+  "cours": {
+   "l": "L’envoi en mission",
+   "t": "Le fondement trinitaire de la mission",
+   "g": "Le décret Ad gentes",
+   "d": "Les grands textes missionnaires avant le concile",
+   "n": "Evangelii nuntiandi",
+   "r": "Redemptoris missio",
+   "i": "L’inculturation",
+   "v": "La nouvelle évangélisation",
+   "e": "Evangelii gaudium",
+   "m": "Les grands missionnaires"
+  },
+  "sais": {
+   "l": 48,
+   "t": 24,
+   "g": 36,
+   "d": 53,
+   "n": 47,
+   "r": 36,
+   "i": 44,
+   "v": 43,
+   "e": 44,
+   "m": 64
+  }
+ },
+ "102-l-apologetique.html": {
+  "taille": 3509823,
+  "empreinte": "ca611653ecb700a5a67971f3befe0cc15d1cb0f1e9cfc14cd8da3097a4a628b9",
+  "cours": {
+   "l": "Ce qu’est l’apologétique",
+   "d": "Les trois démonstrations",
+   "o": "Les objections sur Dieu",
+   "c": "Les objections sur le Christ",
+   "e": "Les objections sur l’Église",
+   "a": "Les grands apologistes"
+  },
+  "sais": {
+   "l": 48,
+   "d": 55,
+   "o": 55,
+   "c": 55,
+   "e": 48,
+   "a": 60
+  }
+ },
+ "103-l-oecumenisme.html": {
+  "taille": 4291559,
+  "empreinte": "59a5f1dddee2ab17a6eced5067dfb73458941b8b0847dd6f84172d2e2945d892",
+  "cours": {
+   "l": "Ce qu’est l’œcuménisme",
+   "o": "Les Églises orthodoxes",
+   "r": "Les Églises orientales anciennes",
+   "u": "Les luthériens",
+   "f": "Les réformés",
+   "a": "Les anglicans",
+   "e": "Les évangéliques et les pentecôtistes",
+   "v": "Les vieux-catholiques et les autres communautés",
+   "t": "Les textes de l’œcuménisme catholique",
+   "p": "Les principes de l’œcuménisme"
+  },
+  "sais": {
+   "l": 41,
+   "o": 48,
+   "r": 48,
+   "u": 50,
+   "f": 40,
+   "a": 49,
+   "e": 44,
+   "v": 36,
+   "t": 54,
+   "p": 44
+  }
+ },
+ "104-le-dialogue-interreligieux.html": {
+  "taille": 4690752,
+  "empreinte": "e018383ba7f572d29a942352e2b503df4a561fd572b609a1b28f759951b02906",
+  "cours": {
+   "l": "La déclaration Nostra aetate",
+   "j": "Le judaïsme",
+   "i": "L’islam",
+   "h": "L’hindouisme",
+   "r": "L’hindouisme réunionnais",
+   "b": "Le bouddhisme",
+   "n": "Les autres religions et les nouveaux mouvements religieux",
+   "t": "Les Témoins de Jéhovah",
+   "s": "Les semences du Verbe",
+   "d": "Dialogue et annonce"
+  },
+  "sais": {
+   "l": 44,
+   "j": 60,
+   "i": 61,
+   "h": 54,
+   "r": 60,
+   "b": 48,
+   "n": 44,
+   "t": 60,
+   "s": 40,
+   "d": 40
+  }
+ },
+ "105-la-controverse.html": {
+  "taille": 9596071,
+  "empreinte": "0526b45c630043ed0acf0c77be34f913c1b3c1e45f80ae191a1eaf7e025c1316",
+  "cours": {
+   "l": "Ce qu’est la controverse",
+   "m": "La méthode de la controverse",
+   "g": "Les grands controversistes",
+   "h": "Les objections orthodoxes",
+   "q": "L’ecclésiologie orthodoxe examinée",
+   "e": "Les objections protestantes",
+   "b": "L’Écriture seule examinée",
+   "f": "La foi seule examinée",
+   "v": "Les évangéliques et les pentecôtistes examinés",
+   "i": "Les objections musulmanes",
+   "c": "Le Coran examiné",
+   "p": "Mahomet et la tradition examinés",
+   "o": "Les objections hindoues",
+   "d": "Les doctrines de l’hindouisme examinées",
+   "s": "Le Shaiva Siddhânta examiné",
+   "r": "L’hindouisme à La Réunion",
+   "t": "La Société Watch Tower examinée",
+   "n": "La Traduction du monde nouveau examinée",
+   "a": "L’athéisme examiné",
+   "u": "Les nouveaux athées examinés"
+  },
+  "sais": {
+   "l": 74,
+   "m": 104,
+   "g": 65,
+   "h": 64,
+   "q": 44,
+   "e": 100,
+   "b": 52,
+   "f": 56,
+   "v": 69,
+   "i": 65,
+   "c": 52,
+   "p": 60,
+   "o": 40,
+   "d": 97,
+   "s": 84,
+   "r": 32,
+   "t": 66,
+   "n": 44,
+   "a": 60,
+   "u": 52
+  }
+ },
+ "105-la-synthese.html": {
+  "taille": 3311127,
+  "empreinte": "05a0b361605650b111ac8b122e23b1e51a83ca175993609bbcf70fcb31cc1525",
+  "cours": {
+   "l": "La foi dans sa nature et dans ses causes",
+   "h": "La hiérarchie des vérités et le centre de la foi",
+   "i": "L’histoire du salut, fil conducteur de la foi",
+   "u": "L’unité du dogme, de la liturgie, de la morale et de la prière",
+   "c": "Relire le Credo",
+   "t": "Transmettre la foi"
+  },
+  "sais": {
+   "l": 44,
+   "h": 39,
+   "i": 48,
+   "u": 48,
+   "c": 60,
+   "t": 48
+  }
+ },
+ "11-inspiration-verite-et-canon.html": {
+  "taille": 4017960,
+  "empreinte": "de012dbca47d9084df7aa5656cc321f81dcd6c93d160b783fd488898c7ad7c6a",
+  "cours": {
+   "l": "L’inspiration de l’Écriture",
+   "v": "La vérité de l’Écriture",
+   "c": "Le canon de l’Ancien Testament",
+   "n": "Le canon du Nouveau Testament",
+   "d": "Les livres deutérocanoniques",
+   "a": "Les apocryphes",
+   "t": "Le texte de la Bible",
+   "e": "Les versions anciennes",
+   "b": "Les langues bibliques",
+   "i": "La Bible en langue courante"
+  },
+  "sais": {
+   "l": 30,
+   "v": 48,
+   "c": 40,
+   "n": 48,
+   "d": 49,
+   "a": 46,
+   "t": 36,
+   "e": 40,
+   "b": 44,
+   "i": 36
+  }
+ },
+ "12-interpreter-l-ecriture.html": {
+  "taille": 4264411,
+  "empreinte": "a161cea01c759286871776dee17dbca349698fcaf4e31197c2a744877d56f9f4",
+  "cours": {
+   "l": "Le sens littéral",
+   "s": "Les sens spirituels",
+   "t": "La typologie",
+   "g": "Les genres littéraires",
+   "m": "La méthode historico-critique",
+   "a": "Les autres approches de la Bible",
+   "c": "Les critères de Dei Verbum 12",
+   "e": "L’exégèse des Pères",
+   "d": "Les documents du Magistère sur l’Écriture",
+   "v": "L’Écriture dans la vie de l’Église"
+  },
+  "sais": {
+   "l": 44,
+   "s": 49,
+   "t": 52,
+   "g": 52,
+   "m": 53,
+   "a": 40,
+   "c": 36,
+   "e": 60,
+   "d": 52,
+   "v": 48
+  }
+ },
+ "13-l-histoire-d-israel.html": {
+  "taille": 5320474,
+  "empreinte": "903392ea90a7e5ad71a29157c672da532d9eacfa439a72a37875989a0291aedb",
+  "cours": {
+   "l": "Les sources de l’histoire d’Israël",
+   "p": "Les patriarches",
+   "e": "L’Égypte et l’Exode",
+   "i": "L’installation en Canaan et les Juges",
+   "m": "La monarchie unie",
+   "d": "Les deux royaumes",
+   "b": "L’exil à Babylone",
+   "r": "Le retour et l’époque perse",
+   "g": "L’époque grecque et les Maccabées",
+   "c": "Les courants juifs au temps de Jésus",
+   "j": "Les institutions juives au temps de Jésus"
+  },
+  "sais": {
+   "l": 36,
+   "p": 40,
+   "e": 48,
+   "i": 65,
+   "m": 52,
+   "d": 64,
+   "b": 48,
+   "r": 44,
+   "g": 47,
+   "c": 70,
+   "j": 50
+  }
+ },
+ "14-le-pentateuque.html": {
+  "taille": 4765434,
+  "empreinte": "d12a85e394873d8dfa15a5c79f1530c8464b388a0457ef96f9808222550c89c7",
+  "cours": {
+   "l": "Le Pentateuque, un ensemble",
+   "g": "Genèse 1-11 : les origines",
+   "p": "Genèse 12-50 : les patriarches",
+   "e": "Le livre de l’Exode",
+   "i": "Le livre du Lévitique",
+   "n": "Le livre des Nombres",
+   "d": "Le livre du Deutéronome",
+   "f": "La formation du Pentateuque"
+  },
+  "sais": {
+   "l": 44,
+   "g": 68,
+   "p": 89,
+   "e": 90,
+   "i": 60,
+   "n": 61,
+   "d": 64,
+   "f": 69
+  }
+ },
+ "15-les-livres-historiques.html": {
+  "taille": 6401468,
+  "empreinte": "87c3ac35ad14acbaef5c40e6a6c9432f8948aa2ac8deecd7112c89239dd0916b",
+  "cours": {
+   "l": "Les livres historiques, un ensemble",
+   "j": "Le livre de Josué",
+   "i": "Le livre des Juges",
+   "r": "Le livre de Ruth",
+   "s": "Les livres de Samuel",
+   "v": "Les livres des Rois",
+   "c": "Les livres des Chroniques",
+   "e": "Les livres d’Esdras et de Néhémie",
+   "t": "Le livre de Tobie",
+   "u": "Le livre de Judith",
+   "h": "Le livre d’Esther",
+   "p": "Le premier livre des Maccabées",
+   "m": "Le second livre des Maccabées"
+  },
+  "sais": {
+   "l": 44,
+   "j": 64,
+   "i": 68,
+   "r": 56,
+   "s": 111,
+   "v": 80,
+   "c": 76,
+   "e": 65,
+   "t": 64,
+   "u": 60,
+   "h": 61,
+   "p": 74,
+   "m": 65
+  }
+ },
+ "16-les-livres-sapientiaux-et-poetiques.html": {
+  "taille": 4903345,
+  "empreinte": "c57fea4066ef51666879c97cc21f7b4eacc218ff8608c20c2bc219d4962331d3",
+  "cours": {
+   "l": "La sagesse biblique",
+   "j": "Le livre de Job",
+   "p": "Le livre des Psaumes",
+   "f": "Les familles de psaumes",
+   "i": "Le livre des Proverbes",
+   "q": "Le livre de Qohélet",
+   "c": "Le Cantique des cantiques",
+   "s": "Le livre de la Sagesse",
+   "v": "Le livre du Siracide"
+  },
+  "sais": {
+   "l": 44,
+   "j": 80,
+   "p": 80,
+   "f": 75,
+   "i": 60,
+   "q": 54,
+   "c": 72,
+   "s": 68,
+   "v": 72
+  }
+ },
+ "17-les-prophetes.html": {
+  "taille": 8455347,
+  "empreinte": "c84ea0bd3df3e4a61cdf0eeb13a249b09046865432b3a89834c983fcc4eab828",
+  "cours": {
+   "l": "Le prophétisme biblique",
+   "i": "Isaïe 1-39 : le prophète de Jérusalem",
+   "c": "Isaïe 40-55 : le livre de la Consolation",
+   "a": "Isaïe 56-66 : après le retour",
+   "j": "Jérémie",
+   "m": "Les Lamentations",
+   "b": "Baruch et la Lettre de Jérémie",
+   "e": "Ézéchiel",
+   "d": "Daniel",
+   "p": "Les douze petits prophètes",
+   "o": "Amos",
+   "s": "Osée",
+   "h": "Michée",
+   "n": "Sophonie",
+   "u": "Nahum",
+   "f": "Habacuc",
+   "g": "Abdias",
+   "k": "Joël",
+   "q": "Jonas",
+   "r": "Aggée",
+   "z": "Zacharie",
+   "t": "Malachie"
+  },
+  "sais": {
+   "l": 69,
+   "i": 84,
+   "c": 84,
+   "a": 58,
+   "j": 88,
+   "m": 59,
+   "b": 40,
+   "e": 84,
+   "d": 92,
+   "p": 38,
+   "o": 66,
+   "s": 44,
+   "h": 52,
+   "n": 48,
+   "u": 40,
+   "f": 40,
+   "g": 48,
+   "k": 45,
+   "q": 36,
+   "r": 32,
+   "z": 65,
+   "t": 45
+  }
+ },
+ "18-les-evangiles.html": {
+  "taille": 4887494,
+  "empreinte": "eecfc7b0aab6f48d90e15af3fb1e9e5a7a35f3c42a492f7ea8a0e4c179b4e4e5",
+  "cours": {
+   "l": "La formation des Évangiles",
+   "q": "La question synoptique",
+   "e": "L’Évangile selon saint Matthieu",
+   "s": "L’Évangile selon saint Marc",
+   "v": "L’Évangile selon saint Luc",
+   "j": "L’Évangile selon saint Jean",
+   "h": "L’historicité des Évangiles"
+  },
+  "sais": {
+   "l": 60,
+   "q": 45,
+   "e": 113,
+   "s": 72,
+   "v": 116,
+   "j": 116,
+   "h": 58
+  }
+ },
+ "19-les-actes-et-saint-paul.html": {
+  "taille": 6719174,
+  "empreinte": "7a294f9d651e7d85c3217b97aa76dfa19643e811efa6aec4f36d974d335c540f",
+  "cours": {
+   "l": "Les Actes des Apôtres",
+   "v": "La vie et les voyages de saint Paul",
+   "e": "L’épître aux Romains",
+   "p": "La première épître aux Corinthiens",
+   "d": "La deuxième épître aux Corinthiens",
+   "g": "L’épître aux Galates",
+   "i": "L’épître aux Éphésiens",
+   "t": "L’épître aux Philippiens",
+   "c": "L’épître aux Colossiens",
+   "r": "L’épître à Philémon",
+   "s": "Les épîtres aux Thessaloniciens",
+   "a": "Les épîtres pastorales",
+   "h": "La théologie de saint Paul"
+  },
+  "sais": {
+   "l": 80,
+   "v": 100,
+   "e": 105,
+   "p": 116,
+   "d": 62,
+   "g": 79,
+   "i": 69,
+   "t": 58,
+   "c": 55,
+   "r": 36,
+   "s": 64,
+   "a": 95,
+   "h": 84
+  }
+ },
+ "20-hebreux-les-epitres-catholiques-et-l-apocalypse.html": {
+  "taille": 4342174,
+  "empreinte": "2fc9bb565a4690c1f2818e146e6936eb2c9ca9dc1db845617a72f779ea17f112",
+  "cours": {
+   "l": "L’épître aux Hébreux",
+   "e": "L’épître de Jacques",
+   "p": "Les épîtres de Pierre",
+   "j": "Les épîtres de Jean",
+   "i": "L’épître de Jude",
+   "a": "L’Apocalypse : auteur, genre et lecture",
+   "v": "L’Apocalypse : les visions"
+  },
+  "sais": {
+   "l": 76,
+   "e": 64,
+   "p": 86,
+   "j": 90,
+   "i": 46,
+   "a": 76,
+   "v": 89
+  }
+ },
+ "21-les-grands-themes-de-l-ecriture.html": {
+  "taille": 4567748,
+  "empreinte": "5ed6dc5ae9e59cf50a095c244280dda9f064e7ae74beb500bfb8af37d2873e9b",
+  "cours": {
+   "l": "Les alliances",
+   "a": "Les annonces messianiques",
+   "r": "Le Royaume de Dieu dans l’Écriture",
+   "t": "Le Temple et la présence de Dieu",
+   "e": "L’Exode et la Pâque à travers l’Écriture",
+   "s": "Le sacrifice et l’expiation dans l’Écriture",
+   "p": "Le peuple de Dieu et l’élection",
+   "d": "La Parole de Dieu à travers l’Écriture",
+   "u": "L’unité des deux Testaments"
+  },
+  "sais": {
+   "l": 68,
+   "a": 68,
+   "r": 58,
+   "t": 73,
+   "e": 44,
+   "s": 36,
+   "p": 45,
+   "d": 50,
+   "u": 48
+  }
+ },
+ "22-la-patristique.html": {
+  "taille": 3631753,
+  "empreinte": "b2bdc24a4973718e8be48cbe7612661cf662c0ec3e23c2583b56895d0cce3049",
+  "cours": {
+   "l": "Qu’est-ce qu’un Père de l’Église",
+   "p": "Pères, docteurs et écrivains ecclésiastiques",
+   "a": "L’autorité du consensus des Pères",
+   "e": "L’école d’Alexandrie",
+   "c": "L’école d’Antioche",
+   "f": "Les autres foyers de la patristique",
+   "g": "Les genres de la littérature patristique",
+   "r": "Les grandes collections et éditions des Pères"
+  },
+  "sais": {
+   "l": 44,
+   "p": 38,
+   "a": 44,
+   "e": 47,
+   "c": 40,
+   "f": 42,
+   "g": 57,
+   "r": 57
+  }
+ },
+ "23-les-premiers-temoins.html": {
+  "taille": 6765527,
+  "empreinte": "cc06917157663c4999857a3a51303544dd15c36a8be211e30b8c7a77ab6480a3",
+  "cours": {
+   "l": "La Didachè",
+   "c": "Clément de Rome",
+   "i": "Ignace d’Antioche",
+   "p": "Polycarpe de Smyrne",
+   "h": "Papias de Hiérapolis",
+   "a": "Le Pasteur d’Hermas",
+   "e": "L’Épître de Barnabé",
+   "d": "La Lettre à Diognète",
+   "g": "Les apologistes grecs du IIe siècle",
+   "j": "Justin martyr",
+   "n": "Le gnosticisme",
+   "r": "Irénée de Lyon",
+   "t": "Tertullien",
+   "y": "Cyprien de Carthage",
+   "o": "Les apologistes latins avant Nicée",
+   "m": "Clément d’Alexandrie",
+   "v": "Origène : vie et œuvres",
+   "s": "Origène : doctrine et controverses",
+   "b": "Hippolyte de Rome"
+  },
+  "sais": {
+   "l": 54,
+   "c": 44,
+   "i": 48,
+   "p": 44,
+   "h": 50,
+   "a": 44,
+   "e": 40,
+   "d": 44,
+   "g": 44,
+   "j": 60,
+   "n": 44,
+   "r": 44,
+   "t": 48,
+   "y": 48,
+   "o": 45,
+   "m": 48,
+   "v": 49,
+   "s": 48,
+   "b": 51
+  }
+ },
+ "24-les-peres-d-orient.html": {
+  "taille": 4724743,
+  "empreinte": "605d46a709c3b167e50413b4c2aa9c2b2f8688fa999cc8fef2a1266be047f104",
+  "cours": {
+   "l": "Athanase d’Alexandrie",
+   "e": "Eusèbe de Césarée",
+   "b": "Basile de Césarée",
+   "g": "Grégoire de Nazianze",
+   "n": "Grégoire de Nysse",
+   "c": "Cyrille de Jérusalem",
+   "s": "Éphrem le Syrien",
+   "j": "Jean Chrysostome",
+   "a": "Cyrille d’Alexandrie",
+   "p": "Le Pseudo-Denys l’Aréopagite",
+   "m": "Maxime le Confesseur",
+   "d": "Jean Damascène"
+  },
+  "sais": {
+   "l": 51,
+   "e": 48,
+   "b": 50,
+   "g": 44,
+   "n": 48,
+   "c": 60,
+   "s": 48,
+   "j": 53,
+   "a": 48,
+   "p": 48,
+   "m": 45,
+   "d": 48
+  }
+ },
+ "25-les-peres-d-occident.html": {
+  "taille": 4194413,
+  "empreinte": "2639070c4f9b20da3bf3780d1b54a629b8ffc56ba900dfad406acc8b49f83666",
+  "cours": {
+   "l": "Hilaire de Poitiers",
+   "a": "Ambroise de Milan",
+   "j": "Jérôme",
+   "g": "Léon le Grand",
+   "p": "Pierre Chrysologue",
+   "b": "Boèce",
+   "c": "Cassiodore",
+   "r": "Grégoire le Grand",
+   "i": "Isidore de Séville",
+   "v": "Bède le Vénérable"
+  },
+  "sais": {
+   "l": 48,
+   "a": 48,
+   "j": 49,
+   "g": 48,
+   "p": 44,
+   "b": 59,
+   "c": 44,
+   "r": 45,
+   "i": 46,
+   "v": 55
+  }
+ },
+ "26-saint-augustin.html": {
+  "taille": 4634714,
+  "empreinte": "e184d15b40e04a8b8d49d8a4e657326411213d01109c3a00753f6501e1c0a684",
+  "cours": {
+   "l": "La jeunesse et la conversion d’Augustin",
+   "a": "Augustin, prêtre et évêque d’Hippone",
+   "c": "Les Confessions",
+   "p": "Augustin philosophe",
+   "m": "Augustin contre les manichéens",
+   "d": "Augustin contre les donatistes",
+   "u": "Augustin contre Pélage",
+   "t": "Le De Trinitate",
+   "i": "La Cité de Dieu",
+   "e": "Augustin exégète et prédicateur",
+   "r": "La règle et l’héritage d’Augustin"
+  },
+  "sais": {
+   "l": 48,
+   "a": 54,
+   "c": 56,
+   "p": 48,
+   "m": 48,
+   "d": 48,
+   "u": 54,
+   "t": 48,
+   "i": 48,
+   "e": 49,
+   "r": 48
+  }
+ },
+ "27-l-eglise-des-premiers-siecles.html": {
+  "taille": 4136600,
+  "empreinte": "86bd31833f4ef897a4d315763c43bfe2735ea70e6644c3cd58385c9e9d3f4deb",
+  "cours": {
+   "l": "La communauté de Jérusalem",
+   "a": "L’assemblée de Jérusalem",
+   "m": "La mission et l’expansion",
+   "p": "Les persécutions",
+   "r": "Les martyrs",
+   "o": "L’organisation des communautés",
+   "c": "Constantin et l’édit de Milan",
+   "t": "Théodose et l’Empire chrétien",
+   "n": "La naissance du monachisme"
+  },
+  "sais": {
+   "l": 48,
+   "a": 48,
+   "m": 48,
+   "p": 58,
+   "r": 48,
+   "o": 48,
+   "c": 48,
+   "t": 48,
+   "n": 44
+  }
+ },
+ "28-les-conciles-de-l-eglise-indivise.html": {
+  "taille": 3682229,
+  "empreinte": "744e3eb2e33864e72ba52b859fd4a99da3402b48e413167792b2de5d625bede3",
+  "cours": {
+   "l": "Qu’est-ce qu’un concile œcuménique",
+   "c": "Le concile de Nicée I (325)",
+   "i": "Le concile de Constantinople I (381)",
+   "e": "Le concile d’Éphèse (431)",
+   "o": "Le concile de Chalcédoine (451)",
+   "n": "Le concile de Constantinople II (553)",
+   "s": "Le concile de Constantinople III (680-681)",
+   "a": "Le concile de Nicée II (787)"
+  },
+  "sais": {
+   "l": 40,
+   "c": 54,
+   "i": 48,
+   "e": 48,
+   "o": 48,
+   "n": 49,
+   "s": 41,
+   "a": 44
+  }
+ },
+ "29-le-haut-moyen-age.html": {
+  "taille": 3783489,
+  "empreinte": "687ce01dff2e8b2c97ad1fc9df7f79e00b3717f2b969fcc107c8ab44c77f7f1c",
+  "cours": {
+   "l": "La fin de l’Empire d’Occident",
+   "c": "La conversion des peuples d’Occident",
+   "s": "La conversion des Slaves et des peuples du Nord",
+   "i": "L’islam et la chrétienté",
+   "p": "La papauté et les Francs",
+   "e": "Charlemagne et l’empire carolingien",
+   "m": "Le monachisme bénédictin et Cluny",
+   "h": "Le schisme de 1054"
+  },
+  "sais": {
+   "l": 48,
+   "c": 50,
+   "s": 51,
+   "i": 48,
+   "p": 44,
+   "e": 48,
+   "m": 60,
+   "h": 53
+  }
+ },
+ "30-le-moyen-age-central-et-tardif.html": {
+  "taille": 5945894,
+  "empreinte": "e66ffebd08c897c2683c30e1298fea1c97c73af7ea47960022c8bfac91e47407",
+  "cours": {
+   "l": "La réforme grégorienne",
+   "p": "La papauté à son sommet : d’Innocent III à Boniface VIII",
+   "c": "Les croisades",
+   "s": "Cîteaux et saint Bernard",
+   "o": "Les ordres mendiants",
+   "u": "Les universités et la scolastique",
+   "h": "Les hérésies médiévales",
+   "m": "La mystique rhénane et flamande",
+   "i": "L’Inquisition médiévale",
+   "n": "Les conciles du Latran",
+   "v": "Les conciles de Lyon et de Vienne",
+   "a": "La papauté d’Avignon",
+   "g": "Le grand schisme d’Occident",
+   "e": "Le concile de Constance (1414-1418)",
+   "b": "Le concile de Bâle-Ferrare-Florence"
+  },
+  "sais": {
+   "l": 48,
+   "p": 56,
+   "c": 51,
+   "s": 48,
+   "o": 60,
+   "u": 60,
+   "h": 56,
+   "m": 53,
+   "i": 48,
+   "n": 48,
+   "v": 48,
+   "a": 53,
+   "g": 60,
+   "e": 59,
+   "b": 52
+  }
+ },
+ "31-la-reforme-et-le-concile-de-trente.html": {
+  "taille": 5135876,
+  "empreinte": "aec73244ec4cf8894ce29b2ce78c4755e4716a738ed0be8820892974ff12923e",
+  "cours": {
+   "l": "Les causes de la Réforme",
+   "u": "Luther",
+   "z": "Zwingli",
+   "r": "La Réforme radicale",
+   "c": "Calvin",
+   "a": "L’anglicanisme",
+   "g": "Les guerres de religion",
+   "t": "Le concile de Trente : son déroulement",
+   "d": "Les décrets doctrinaux de Trente",
+   "e": "Les décrets de réforme de Trente et leur application",
+   "f": "La Réforme catholique",
+   "s": "Les saints de la Réforme catholique"
+  },
+  "sais": {
+   "l": 49,
+   "u": 58,
+   "z": 44,
+   "r": 47,
+   "c": 57,
+   "a": 52,
+   "g": 58,
+   "t": 59,
+   "d": 53,
+   "e": 55,
+   "f": 56,
+   "s": 60
+  }
+ },
+ "32-l-eglise-a-l-epoque-moderne.html": {
+  "taille": 4513049,
+  "empreinte": "242bd53e49dce5e344a98908f0e995fce9dc90f56515f44eb638975e4447890f",
+  "cours": {
+   "l": "L’élan missionnaire",
+   "q": "La querelle des rites",
+   "j": "Le jansénisme",
+   "g": "Le gallicanisme et le joséphisme",
+   "u": "Les Lumières",
+   "r": "La Révolution française",
+   "x": "Le renouveau du XIXe siècle",
+   "p": "L’ultramontanisme et Pie IX",
+   "f": "La fin des États pontificaux",
+   "c": "Le concile Vatican I (1869-1870)"
+  },
+  "sais": {
+   "l": 50,
+   "q": 49,
+   "j": 56,
+   "g": 54,
+   "u": 60,
+   "r": 48,
+   "x": 60,
+   "p": 48,
+   "f": 40,
+   "c": 52
+  }
+ },
+ "33-l-eglise-contemporaine.html": {
+  "taille": 4630056,
+  "empreinte": "ba6106ed548a90c920e568f9729b7bd6000aa378172055c5e3e6850d865e328c",
+  "cours": {
+   "l": "Léon XIII",
+   "s": "Saint Pie X",
+   "c": "La crise moderniste",
+   "b": "Benoît XV et Pie XI",
+   "p": "Pie XII",
+   "t": "Les théologiens du XXe siècle",
+   "v": "Le concile Vatican II : son déroulement",
+   "d": "Les seize documents de Vatican II",
+   "r": "La réception de Vatican II",
+   "a": "Les papes depuis le concile",
+   "e": "Le Catéchisme de l’Église catholique"
+  },
+  "sais": {
+   "l": 45,
+   "s": 48,
+   "c": 48,
+   "b": 48,
+   "p": 48,
+   "t": 59,
+   "v": 51,
+   "d": 47,
+   "r": 48,
+   "a": 48,
+   "e": 48
+  }
+ },
+ "34-le-dieu-unique.html": {
+  "taille": 5509010,
+  "empreinte": "9e17c8db599681969dc029d8475e6292dffc5bc669bd14ff12c6c36cdea9649a",
+  "cours": {
+   "l": "Le monothéisme biblique",
+   "n": "Le Nom révélé",
+   "e": "Dieu, l’Être même",
+   "a": "Les attributs de l’être divin",
+   "s": "La sainteté, la justice et la fidélité de Dieu",
+   "c": "La science de Dieu",
+   "v": "La volonté de Dieu",
+   "p": "La toute-puissance",
+   "m": "Dieu Amour, bonté et miséricorde",
+   "t": "Transcendance et immanence"
+  },
+  "sais": {
+   "l": 95,
+   "n": 62,
+   "e": 48,
+   "a": 64,
+   "s": 60,
+   "c": 52,
+   "v": 48,
+   "p": 44,
+   "m": 90,
+   "t": 56
+  }
+ },
+ "35-la-trinite-revelee.html": {
+  "taille": 3674654,
+  "empreinte": "3e830b1a47233a43e5fb629202c13604271fb1c3c3584a964283bf32f2e36850",
+  "cours": {
+   "l": "Un mystère connu par la seule Révélation",
+   "a": "Les annonces de la Trinité dans l’Ancien Testament",
+   "p": "Dieu le Père",
+   "f": "Le Fils dans le Nouveau Testament",
+   "e": "L’Esprit Saint dans le Nouveau Testament",
+   "r": "Les formules trinitaires du Nouveau Testament"
+  },
+  "sais": {
+   "l": 52,
+   "a": 52,
+   "p": 52,
+   "f": 60,
+   "e": 52,
+   "r": 44
+  }
+ },
+ "36-le-dogme-trinitaire.html": {
+  "taille": 5517662,
+  "empreinte": "0c73185942231624757455fe9e1a55bff8c3128b2977db422065c03b3a7750d8",
+  "cours": {
+   "l": "La formulation historique du dogme",
+   "v": "Le vocabulaire trinitaire",
+   "p": "Les processions divines",
+   "r": "Les relations divines",
+   "n": "Les Personnes et les notions",
+   "c": "La périchorèse",
+   "f": "Le Filioque",
+   "e": "Les erreurs trinitaires",
+   "a": "Les analogies trinitaires",
+   "i": "Le Père, principe sans principe",
+   "g": "Le Fils, Verbe et Image",
+   "d": "L’Esprit Saint, Amour et Don"
+  },
+  "sais": {
+   "l": 64,
+   "v": 60,
+   "p": 44,
+   "r": 48,
+   "n": 48,
+   "c": 57,
+   "f": 56,
+   "e": 64,
+   "a": 48,
+   "i": 39,
+   "g": 44,
+   "d": 40
+  }
+ },
+ "37-la-trinite-a-l-oeuvre.html": {
+  "taille": 3067593,
+  "empreinte": "6b6138ec2671ab4a9a44e89bfe81ab006d00db54775cbff3d6c1e529d904c7f8",
+  "cours": {
+   "l": "Trinité immanente et Trinité économique",
+   "m": "Les missions divines",
+   "a": "L’unité d’opération et les appropriations",
+   "i": "L’inhabitation de la Trinité",
+   "c": "La vie chrétienne, communion trinitaire"
+  },
+  "sais": {
+   "l": 40,
+   "m": 44,
+   "a": 40,
+   "i": 40,
+   "c": 55
+  }
+ },
+ "38-la-creation.html": {
+  "taille": 4352178,
+  "empreinte": "a4254de9fbb0c4e1049510021c73881bfc8dd0abe359f3ce3e524215737d34bd",
+  "cours": {
+   "l": "La création ex nihilo",
+   "t": "La création, œuvre de la Trinité",
+   "f": "La liberté de Dieu et la fin de la création",
+   "b": "La bonté de la création",
+   "c": "La conservation et le concours divin",
+   "p": "La providence",
+   "g": "Les récits de la création dans la Genèse",
+   "s": "Création, évolution et sciences"
+  },
+  "sais": {
+   "l": 52,
+   "t": 40,
+   "f": 54,
+   "b": 44,
+   "c": 52,
+   "p": 52,
+   "g": 44,
+   "s": 70
+  }
+ },
+ "39-les-anges-et-les-demons.html": {
+  "taille": 4210798,
+  "empreinte": "9ac68dd03d2ae3fc39d5b2f856f644341e09ecb4c7023c98582e1f2a1b3509a7",
+  "cours": {
+   "l": "L’existence et la nature des anges",
+   "h": "Les hiérarchies angéliques",
+   "s": "Les anges dans l’histoire du salut",
+   "g": "Les anges gardiens",
+   "c": "La chute des anges",
+   "d": "Le démon et son action",
+   "e": "Possession et exorcisme"
+  },
+  "sais": {
+   "l": 48,
+   "h": 60,
+   "s": 64,
+   "g": 50,
+   "c": 52,
+   "d": 52,
+   "e": 56
+  }
+ },
+ "40-l-homme-image-de-dieu.html": {
+  "taille": 3592559,
+  "empreinte": "818bc899433745d60e3b371b2c798c12408e120b6366673af0ee64e5e5492059",
+  "cours": {
+   "l": "Image et ressemblance de Dieu",
+   "a": "L’unité de l’âme et du corps",
+   "h": "Homme et femme",
+   "j": "L’état de justice originelle",
+   "d": "Les dons préternaturels",
+   "v": "La vocation de l’homme"
+  },
+  "sais": {
+   "l": 51,
+   "a": 70,
+   "h": 56,
+   "j": 48,
+   "d": 40,
+   "v": 40
+  }
+ },
+ "41-le-peche-originel.html": {
+  "taille": 4254733,
+  "empreinte": "60b9648ec46c16477935ec43b37558240e4a5382ac4e857d06b2e97b48daaabd",
+  "cours": {
+   "l": "Le récit de la chute",
+   "n": "La nature du premier péché",
+   "c": "Les conséquences du péché originel",
+   "t": "La transmission du péché originel",
+   "b": "La nature blessée",
+   "s": "La concupiscence",
+   "h": "L’histoire de la doctrine du péché originel",
+   "p": "Le Protévangile"
+  },
+  "sais": {
+   "l": 52,
+   "n": 40,
+   "c": 56,
+   "t": 44,
+   "b": 48,
+   "s": 48,
+   "h": 69,
+   "p": 55
+  }
+ },
+ "42-le-mystere-du-mal.html": {
+  "taille": 3417808,
+  "empreinte": "03ca5024d1cccc587962aefd4ab11c2125b7b5cfb1a80207614089e85d9fb29d",
+  "cours": {
+   "l": "L’objection du mal",
+   "p": "Le mal comme privation",
+   "m": "Mal physique et mal moral",
+   "r": "La liberté et la permission du mal",
+   "b": "Le bien tiré du mal",
+   "s": "La souffrance rédemptrice"
+  },
+  "sais": {
+   "l": 48,
+   "p": 40,
+   "m": 36,
+   "r": 55,
+   "b": 43,
+   "s": 44
+  }
+ },
+ "43-jesus-dans-l-histoire-et-ses-titres.html": {
+  "taille": 3390511,
+  "empreinte": "b5acf413394c45b1e81ea589f126448404b927753cd9767552ef8c1a28caf118",
+  "cours": {
+   "l": "Jésus dans les sources non chrétiennes",
+   "c": "Jésus dans les sources chrétiennes",
+   "h": "La chronologie de la vie de Jésus",
+   "r": "La recherche du Jésus historique",
+   "k": "Les critères d’historicité",
+   "t": "Les grands titres de Jésus",
+   "a": "Les autres titres du Christ",
+   "m": "La conscience messianique de Jésus"
+  },
+  "sais": {
+   "l": 41,
+   "c": 48,
+   "h": 32,
+   "r": 45,
+   "k": 32,
+   "t": 44,
+   "a": 65,
+   "m": 40
+  }
+ },
+ "44-l-incarnation.html": {
+  "taille": 2779089,
+  "empreinte": "e3db00bd1f9843bfca95e77d2d2f55eebd549d28124c4655bb871fcef4285543",
+  "cours": {
+   "l": "Le prologue de Jean",
+   "r": "Les raisons de l’Incarnation",
+   "m": "Le motif de l’Incarnation",
+   "v": "La conception virginale",
+   "k": "La kénose"
+  },
+  "sais": {
+   "l": 52,
+   "r": 46,
+   "m": 36,
+   "v": 37,
+   "k": 36
+  }
+ },
+ "45-le-dogme-christologique.html": {
+  "taille": 3643610,
+  "empreinte": "800c2764251ad6c05b5ea7f4897a926c0503d94ca950346753dc9c876ba17fbb",
+  "cours": {
+   "l": "Les hérésies christologiques",
+   "c": "La définition de Chalcédoine",
+   "u": "L’union hypostatique",
+   "v": "Les deux volontés et les deux opérations",
+   "i": "La communication des idiomes",
+   "s": "L’âme et la science du Christ",
+   "t": "La sainteté du Christ",
+   "h": "Le Sacré-Cœur",
+   "a": "L’adoration de l’humanité du Christ"
+  },
+  "sais": {
+   "l": 56,
+   "c": 44,
+   "u": 40,
+   "v": 53,
+   "i": 32,
+   "s": 44,
+   "t": 43,
+   "h": 44,
+   "a": 36
+  }
+ },
+ "46-les-mysteres-de-l-enfance-et-de-la-vie-cachee.html": {
+  "taille": 3641137,
+  "empreinte": "eba5bdcd4fe63ff57289d727779569e4ebc4e376bc2772b09ccf6ef27aeefd7a",
+  "cours": {
+   "l": "Pourquoi toute la vie du Christ est mystère",
+   "p": "Jean-Baptiste, le Précurseur",
+   "n": "La naissance de Jésus",
+   "c": "La circoncision de Jésus",
+   "e": "L’Épiphanie",
+   "t": "La présentation au Temple",
+   "f": "La fuite en Égypte et le retour à Nazareth",
+   "v": "La vie cachée à Nazareth",
+   "r": "Le recouvrement au Temple"
+  },
+  "sais": {
+   "l": 50,
+   "p": 51,
+   "n": 45,
+   "c": 36,
+   "e": 48,
+   "t": 42,
+   "f": 40,
+   "v": 40,
+   "r": 32
+  }
+ },
+ "47-le-ministere-public.html": {
+  "taille": 6439751,
+  "empreinte": "9d0c5b80594b61ee8a1c6969751cd0642e051794845b1813e5cbd22f4955769a",
+  "cours": {
+   "l": "Le baptême de Jésus",
+   "t": "Les tentations au désert",
+   "r": "L’annonce du Royaume",
+   "j": "Le Sermon sur la montagne : la justice nouvelle",
+   "d": "Le Sermon sur la montagne : la vie du disciple",
+   "p": "Les paraboles : nature et interprétation",
+   "k": "Les paraboles du Royaume",
+   "m": "Les paraboles de la miséricorde",
+   "v": "Les paraboles de la vigilance et du jugement",
+   "n": "Les miracles : nature et sens",
+   "s": "Les miracles dans les Évangiles synoptiques",
+   "e": "Les sept signes de l’Évangile de Jean",
+   "c": "Les controverses et les rencontres de Jésus",
+   "o": "L’appel des Douze",
+   "a": "Les Douze, un à un",
+   "u": "Pierre dans les Évangiles",
+   "f": "La Transfiguration",
+   "h": "L’entrée à Jérusalem"
+  },
+  "sais": {
+   "l": 44,
+   "t": 40,
+   "r": 52,
+   "j": 56,
+   "d": 69,
+   "p": 40,
+   "k": 43,
+   "m": 50,
+   "v": 44,
+   "n": 48,
+   "s": 68,
+   "e": 40,
+   "c": 68,
+   "o": 55,
+   "a": 48,
+   "u": 50,
+   "f": 46,
+   "h": 40
+  }
+ },
+ "48-la-passion.html": {
+  "taille": 3524780,
+  "empreinte": "831938fc16fd8a26a65545108ea7afa584fc7c46fe4affa4916d0c7591592632",
+  "cours": {
+   "l": "Le complot et la trahison",
+   "c": "La Dernière Cène",
+   "g": "L’agonie et l’arrestation",
+   "p": "Le procès de Jésus",
+   "x": "La crucifixion",
+   "s": "Les sept paroles du Christ en croix",
+   "r": "La responsabilité de la mort de Jésus"
+  },
+  "sais": {
+   "l": 50,
+   "c": 52,
+   "g": 48,
+   "p": 64,
+   "x": 52,
+   "s": 43,
+   "r": 44
+  }
+ },
+ "49-la-redemption.html": {
+  "taille": 3912277,
+  "empreinte": "6c29bdbaad377a0c7fefcaa2629ae8ba3ccc365949fac35f32bfbd6e0301aaee",
+  "cours": {
+   "l": "Le sacrifice de la Croix",
+   "v": "Les mots du salut",
+   "s": "La satisfaction",
+   "m": "Le mérite du Christ",
+   "u": "L’universalité du salut",
+   "t": "Le triple office du Christ",
+   "p": "Le Christ prêtre",
+   "h": "Le Christ prophète",
+   "r": "Le Christ roi",
+   "c": "Notre participation à la Croix"
+  },
+  "sais": {
+   "l": 52,
+   "v": 40,
+   "s": 48,
+   "m": 37,
+   "u": 36,
+   "t": 31,
+   "p": 32,
+   "h": 41,
+   "r": 38,
+   "c": 44
+  }
+ },
+ "50-la-resurrection-et-la-gloire.html": {
+  "taille": 3650769,
+  "empreinte": "0c1fac135dcbc1c6bb9a0cbcbe217ee7968266b5990ac553e0417a3822f7b31c",
+  "cours": {
+   "l": "La mise au tombeau",
+   "d": "La descente aux enfers",
+   "r": "La Résurrection, fait historique",
+   "a": "Les apparitions du Ressuscité",
+   "c": "Le corps ressuscité du Christ",
+   "s": "Le sens salvifique de la Résurrection",
+   "e": "L’Ascension",
+   "p": "Le Christ assis à la droite du Père"
+  },
+  "sais": {
+   "l": 52,
+   "d": 44,
+   "r": 52,
+   "a": 48,
+   "c": 38,
+   "s": 48,
+   "e": 42,
+   "p": 36
+  }
+ },
+ "51-l-esprit-saint.html": {
+  "taille": 3909017,
+  "empreinte": "727e00fa13ee7a67892530f8407b4bc3a44411ead6d4e445af118df0e974e12b",
+  "cours": {
+   "l": "Les noms de l’Esprit Saint",
+   "s": "Les symboles de l’Esprit Saint",
+   "a": "L’Esprit dans l’Ancien Testament",
+   "v": "L’Esprit dans la vie du Christ",
+   "p": "La Pentecôte",
+   "d": "Les sept dons de l’Esprit Saint",
+   "f": "Les fruits de l’Esprit Saint",
+   "c": "Les charismes : nature et discernement",
+   "k": "Les charismes de 1 Corinthiens 12",
+   "e": "L’Esprit, âme de l’Église"
+  },
+  "sais": {
+   "l": 40,
+   "s": 36,
+   "a": 40,
+   "v": 48,
+   "p": 40,
+   "d": 40,
+   "f": 35,
+   "c": 51,
+   "k": 39,
+   "e": 36
+  }
+ },
+ "52-la-grace.html": {
+  "taille": 3870778,
+  "empreinte": "2f40554c638a9091410417949173b8df0dbdec1170c3d81d75245e36756af57e",
+  "cours": {
+   "l": "La notion de grâce et l’ordre surnaturel",
+   "n": "Nature et grâce",
+   "s": "La grâce sanctifiante",
+   "a": "La grâce actuelle",
+   "e": "Grâce suffisante et grâce efficace",
+   "d": "La controverse De auxiliis",
+   "p": "Pélagianisme et semi-pélagianisme",
+   "j": "Baïus et le jansénisme",
+   "r": "La prédestination",
+   "c": "La certitude de l’état de grâce"
+  },
+  "sais": {
+   "l": 54,
+   "n": 40,
+   "s": 44,
+   "a": 35,
+   "e": 27,
+   "d": 28,
+   "p": 48,
+   "j": 35,
+   "r": 48,
+   "c": 40
+  }
+ },
+ "53-la-justification-et-le-merite.html": {
+  "taille": 3238279,
+  "empreinte": "d7b297453bb98782b85c90e83a98a44051340d65030cb16581ceb5f6a800986d",
+  "cours": {
+   "l": "La justification selon le concile de Trente",
+   "p": "La préparation à la justification",
+   "i": "La justice infuse",
+   "f": "La foi et les œuvres",
+   "c": "La croissance et la perte de la justification",
+   "m": "Le mérite",
+   "d": "La Déclaration commune de 1999"
+  },
+  "sais": {
+   "l": 48,
+   "p": 32,
+   "i": 34,
+   "f": 36,
+   "c": 36,
+   "m": 48,
+   "d": 44
+  }
+ },
+ "54-le-mystere-de-l-eglise.html": {
+  "taille": 3551331,
+  "empreinte": "207a7280d0fd6bbd9e0120c52e312bd111b226d315681bfec457cf01212e3448",
+  "cours": {
+   "l": "Le mot Église et le dessein de Dieu",
+   "i": "Les images bibliques de l’Église",
+   "e": "L’Église visible et spirituelle",
+   "s": "L’Église, sacrement et communion",
+   "p": "L’Église particulière et l’Église universelle",
+   "h": "L’ecclésiologie dans l’histoire",
+   "c": "La constitution Lumen gentium"
+  },
+  "sais": {
+   "l": 44,
+   "i": 56,
+   "e": 40,
+   "s": 40,
+   "p": 44,
+   "h": 48,
+   "c": 48
+  }
+ },
+ "55-les-notes-de-l-eglise.html": {
+  "taille": 3172118,
+  "empreinte": "3c8c86c84b2b0112d6daaa115c7ed074b801d8925a218091705a75221790d877",
+  "cours": {
+   "l": "Les notes de l’Église",
+   "u": "L’unité de l’Église",
+   "s": "La sainteté de l’Église",
+   "c": "La catholicité de l’Église",
+   "a": "L’apostolicité de l’Église",
+   "e": "« Subsiste dans » et les éléments hors de l’Église"
+  },
+  "sais": {
+   "l": 45,
+   "u": 48,
+   "s": 55,
+   "c": 44,
+   "a": 40,
+   "e": 40
+  }
+ },
+ "56-la-constitution-hierarchique-de-l-eglise.html": {
+  "taille": 3847732,
+  "empreinte": "f52547f8d22a3c4d85e1c9ea9adec449d8a12e16d308e4ffa4fda952269a1820",
+  "cours": {
+   "l": "Les Douze et la succession apostolique",
+   "p": "La primauté de Pierre",
+   "j": "Le pape et sa juridiction",
+   "c": "Le collège des évêques et la collégialité",
+   "e": "L’évêque",
+   "r": "Les prêtres",
+   "d": "Les diacres",
+   "t": "Les trois charges"
+  },
+  "sais": {
+   "l": 51,
+   "p": 56,
+   "j": 57,
+   "c": 52,
+   "e": 55,
+   "r": 50,
+   "d": 40,
+   "t": 40
+  }
+ },
+ "57-laics-et-vie-consacree.html": {
+  "taille": 3275475,
+  "empreinte": "ad966150804b9d8632c0f0ea7c4f62994cc52cc2c78adecb74cba76b91c30be6",
+  "cours": {
+   "l": "Les fidèles du Christ et leurs états de vie",
+   "s": "Sacerdoce commun et sacerdoce ministériel",
+   "v": "La vocation des laïcs",
+   "c": "Les conseils évangéliques",
+   "f": "Les formes de vie consacrée",
+   "g": "Les grands ordres religieux"
+  },
+  "sais": {
+   "l": 40,
+   "s": 49,
+   "v": 44,
+   "c": 59,
+   "f": 44,
+   "g": 48
+  }
+ },
+ "58-l-eglise-et-le-salut.html": {
+  "taille": 3521344,
+  "empreinte": "fae921676ad85eab96e659099affa2962ee66a3a3f60fe1c41156288e148c766",
+  "cours": {
+   "l": "« Hors de l’Église, point de salut »",
+   "a": "L’appartenance à l’Église",
+   "e": "L’Église, sacrement universel du salut",
+   "d": "La déclaration Dominus Iesus",
+   "s": "Le salut de ceux qui ignorent l’Évangile",
+   "f": "La lettre de 1949 et l’affaire Feeney",
+   "n": "La nécessité de la mission"
+  },
+  "sais": {
+   "l": 59,
+   "a": 44,
+   "e": 40,
+   "d": 48,
+   "s": 40,
+   "f": 40,
+   "n": 47
+  }
+ },
+ "59-la-communion-des-saints-et-le-culte-des-saints.html": {
+  "taille": 3501038,
+  "empreinte": "be20f9af3c942ade9e55dcd35a4741871a08bacf7a6cf2a37f68648b7247cb24",
+  "cours": {
+   "l": "La communion des saints",
+   "d": "Latrie, dulie, hyperdulie",
+   "i": "L’intercession des saints",
+   "c": "La canonisation",
+   "s": "Les images saintes",
+   "r": "Les reliques",
+   "o": "Les objections protestantes sur les saints"
+  },
+  "sais": {
+   "l": 60,
+   "d": 48,
+   "i": 44,
+   "c": 44,
+   "s": 48,
+   "r": 43,
+   "o": 50
+  }
+ },
+ "60-marie-mere-de-dieu.html": {
+  "taille": 2982203,
+  "empreinte": "ca002288fa39cd37f040f01b7fa44cce2c55807aa45c0f5bc7c62a66f0f14e47",
+  "cours": {
+   "l": "Marie dans l’Écriture",
+   "a": "L’Annonciation",
+   "t": "La Théotokos, Mère de Dieu",
+   "v": "La virginité perpétuelle",
+   "f": "Les « frères de Jésus »"
+  },
+  "sais": {
+   "l": 48,
+   "a": 58,
+   "t": 48,
+   "v": 48,
+   "f": 44
+  }
+ },
+ "61-immaculee-conception-et-assomption.html": {
+  "taille": 3216712,
+  "empreinte": "c19626623bf9b6675b8db68463f72ed7132c635a636f29b0977ff5a37c595b5d",
+  "cours": {
+   "l": "Marie, nouvelle Ève",
+   "i": "L’Immaculée Conception",
+   "h": "L’histoire du dogme de l’Immaculée Conception",
+   "s": "La sainteté de Marie",
+   "a": "L’Assomption",
+   "d": "La Dormition"
+  },
+  "sais": {
+   "l": 40,
+   "i": 48,
+   "h": 44,
+   "s": 59,
+   "a": 55,
+   "d": 49
+  }
+ },
+ "62-marie-dans-l-eglise.html": {
+  "taille": 3989243,
+  "empreinte": "b87f529e493d1d941cf0ab10ddfbf47304c56d7761abe5123da839eda83d4de5",
+  "cours": {
+   "l": "Marie, Mère et figure de l’Église",
+   "c": "Coopération au salut et médiation maternelle",
+   "i": "L’intercession et la royauté de Marie",
+   "m": "Le culte marial",
+   "r": "Le Rosaire",
+   "y": "Les mystères du Rosaire",
+   "g": "Les grandes prières mariales",
+   "a": "Les apparitions mariales reconnues",
+   "v": "Le chapitre VIII de Lumen gentium"
+  },
+  "sais": {
+   "l": 40,
+   "c": 52,
+   "i": 50,
+   "m": 48,
+   "r": 44,
+   "y": 40,
+   "g": 48,
+   "a": 48,
+   "v": 48
+  }
+ },
+ "63-qu-est-ce-que-la-liturgie.html": {
+  "taille": 5072665,
+  "empreinte": "07d7e1b3f9a0e38a840e94f009d568a358903dd2c46d44e2cfa57dbbbf3905eb",
+  "cours": {
+   "l": "Le mot et la notion de liturgie",
+   "u": "La liturgie, œuvre du Christ et de l’Église",
+   "m": "Le mystère pascal dans la liturgie",
+   "t": "La liturgie terrestre et la liturgie céleste",
+   "s": "Les signes et les symboles liturgiques",
+   "p": "Les postures et les gestes liturgiques",
+   "c": "Le chant et la musique sacrée",
+   "i": "Les lieux de la célébration",
+   "a": "L’architecture des églises et l’art sacré",
+   "o": "Les objets liturgiques",
+   "v": "Les vêtements liturgiques et les insignes",
+   "e": "Lex orandi, lex credendi",
+   "r": "Sacrosanctum concilium et la réforme liturgique",
+   "g": "Les livres liturgiques"
+  },
+  "sais": {
+   "l": 41,
+   "u": 50,
+   "m": 40,
+   "t": 44,
+   "s": 48,
+   "p": 44,
+   "c": 48,
+   "i": 50,
+   "a": 59,
+   "o": 41,
+   "v": 40,
+   "e": 40,
+   "r": 59,
+   "g": 43
+  }
+ },
+ "64-la-messe.html": {
+  "taille": 4140746,
+  "empreinte": "63e77eb0824db929a7c1aef3669024cba6f6b10d1678fcef3dee13aa6f02342c",
+  "cours": {
+   "l": "L’histoire de la messe",
+   "r": "Les rites d’ouverture",
+   "p": "La liturgie de la Parole",
+   "d": "La préparation des dons",
+   "e": "La prière eucharistique",
+   "m": "Les prières eucharistiques du Missel romain",
+   "c": "Les rites de communion",
+   "i": "Les rites de conclusion",
+   "a": "Les acteurs de la célébration",
+   "v": "Le Missel de Paul VI et l’usage du missel de 1962"
+  },
+  "sais": {
+   "l": 52,
+   "r": 49,
+   "p": 48,
+   "d": 44,
+   "e": 48,
+   "m": 48,
+   "c": 44,
+   "i": 44,
+   "a": 48,
+   "v": 48
+  }
+ },
+ "65-le-temps-liturgique.html": {
+  "taille": 4851955,
+  "empreinte": "679052d2ebb4d074de1e1f2e5a02a07bb5ada875aec78c8eb6bb308a6ae13cc4",
+  "cours": {
+   "l": "Le dimanche",
+   "a": "L’Avent",
+   "t": "Le temps de Noël",
+   "c": "Le Carême",
+   "s": "La Semaine sainte",
+   "p": "Le Triduum pascal",
+   "v": "La Vigile pascale",
+   "e": "Le temps pascal",
+   "o": "Le temps ordinaire",
+   "d": "Les degrés des célébrations et le sanctoral",
+   "u": "Les couleurs liturgiques",
+   "h": "La Liturgie des Heures",
+   "m": "Les éléments d’un office"
+  },
+  "sais": {
+   "l": 48,
+   "a": 48,
+   "t": 40,
+   "c": 60,
+   "s": 48,
+   "p": 52,
+   "v": 48,
+   "e": 45,
+   "o": 40,
+   "d": 48,
+   "u": 44,
+   "h": 54,
+   "m": 60
+  }
+ },
+ "66-les-rites-les-sacramentaux-et-la-piete.html": {
+  "taille": 3315914,
+  "empreinte": "b2b207d54d016d3a810c17ed23a2ee6103e5cca5d773ecc5dd914c9dc1058e67",
+  "cours": {
+   "l": "Unité de la foi et diversité des rites",
+   "r": "Les rites latins",
+   "e": "Les Églises orientales catholiques",
+   "s": "Les sacramentaux",
+   "f": "Les funérailles chrétiennes",
+   "p": "La piété populaire"
+  },
+  "sais": {
+   "l": 40,
+   "r": 50,
+   "e": 48,
+   "s": 49,
+   "f": 48,
+   "p": 54
+  }
+ },
+ "67-les-sacrements-en-general.html": {
+  "taille": 3579687,
+  "empreinte": "0542a71ca1229f8ed2240c71290882fb52ddf12ec6d4981c91a03740bda18099",
+  "cours": {
+   "l": "Le mot et la définition du sacrement",
+   "s": "Le signe efficace de la grâce",
+   "e": "Le septénaire sacramentel",
+   "m": "Matière et forme",
+   "i": "Le ministre et l’intention",
+   "o": "L’efficacité ex opere operato et les dispositions",
+   "c": "Le caractère sacramentel",
+   "n": "La nécessité des sacrements"
+  },
+  "sais": {
+   "l": 44,
+   "s": 44,
+   "e": 48,
+   "m": 44,
+   "i": 42,
+   "o": 44,
+   "c": 44,
+   "n": 43
+  }
+ },
+ "68-le-bapteme.html": {
+  "taille": 3745619,
+  "empreinte": "e036a071d772c5ad26a2f4dffbd354db99631062db7b10eb94c21a28f660ac1f",
+  "cours": {
+   "l": "Préfigurations et institution du baptême",
+   "m": "Matière, forme et ministre du baptême",
+   "c": "La célébration du baptême",
+   "e": "Les effets du baptême",
+   "v": "La validité du baptême et la question du rebaptême",
+   "n": "La nécessité du baptême, baptême de désir et de sang",
+   "b": "Le baptême des enfants",
+   "s": "Le sort des enfants morts sans baptême"
+  },
+  "sais": {
+   "l": 48,
+   "m": 41,
+   "c": 49,
+   "e": 60,
+   "v": 44,
+   "n": 44,
+   "b": 48,
+   "s": 45
+  }
+ },
+ "69-la-confirmation.html": {
+  "taille": 2875484,
+  "empreinte": "05fabb4ba434f717714547d90212e4d2839b154e4644f761891f8f216158a6a6",
+  "cours": {
+   "l": "L’institution de la confirmation",
+   "r": "Le rite de la confirmation et le saint chrême",
+   "e": "Les effets de la confirmation",
+   "m": "Le ministre et le sujet de la confirmation",
+   "i": "L’initiation chrétienne en Orient et en Occident"
+  },
+  "sais": {
+   "l": 51,
+   "r": 45,
+   "e": 44,
+   "m": 40,
+   "i": 49
+  }
+ },
+ "70-l-eucharistie.html": {
+  "taille": 4387807,
+  "empreinte": "109c37bf571bf90fd59b619139589ba5303d88da0a218d368a01bdb03ddbec7b",
+  "cours": {
+   "l": "Les noms de l’eucharistie",
+   "f": "Les figures de l’eucharistie",
+   "d": "Le discours du pain de vie et l’institution",
+   "s": "Le sacrifice de la messe",
+   "p": "La présence réelle",
+   "t": "La transsubstantiation",
+   "c": "La communion eucharistique",
+   "e": "Le culte de l’eucharistie hors de la messe",
+   "u": "L’eucharistie fait l’Église",
+   "r": "Les erreurs sur l’eucharistie"
+  },
+  "sais": {
+   "l": 48,
+   "f": 48,
+   "d": 44,
+   "s": 53,
+   "p": 58,
+   "t": 40,
+   "c": 56,
+   "e": 60,
+   "u": 48,
+   "r": 56
+  }
+ },
+ "71-la-penitence.html": {
+  "taille": 3771698,
+  "empreinte": "2b1231387ba33952a78b43304e6e34a68fc523b1291faec55b054e4535cd399c",
+  "cours": {
+   "l": "Le pouvoir de remettre les péchés",
+   "h": "L’histoire de la pénitence",
+   "c": "La contrition",
+   "p": "La confession des péchés",
+   "s": "La satisfaction",
+   "a": "L’absolution et le ministre",
+   "e": "Les effets de la pénitence",
+   "i": "Les indulgences"
+  },
+  "sais": {
+   "l": 55,
+   "h": 48,
+   "c": 51,
+   "p": 49,
+   "s": 48,
+   "a": 48,
+   "e": 44,
+   "i": 60
+  }
+ },
+ "72-l-onction-des-malades.html": {
+  "taille": 2649925,
+  "empreinte": "140bbfd8f7a273b0ac93a6375dd8dc3e3629718ed9dd6bd063de9928c77f075b",
+  "cours": {
+   "l": "Le fondement et l’histoire de l’onction des malades",
+   "s": "Le sujet, le ministre et le rite de l’onction",
+   "e": "Les effets de l’onction des malades",
+   "v": "Le viatique et les derniers sacrements"
+  },
+  "sais": {
+   "l": 50,
+   "s": 44,
+   "e": 40,
+   "v": 40
+  }
+ },
+ "73-l-ordre.html": {
+  "taille": 3798358,
+  "empreinte": "ba29c977d7b6bf56b5c60581d66dcf61ac7b8982b8f77f7f3c61327d8ec10165",
+  "cours": {
+   "l": "Le sacerdoce dans l’Ancien Testament et le sacerdoce du Christ",
+   "e": "L’épiscopat, plénitude du sacrement de l’ordre",
+   "p": "Le presbytérat",
+   "d": "Le diaconat",
+   "r": "Le rite et les effets de l’ordination",
+   "s": "Le sujet de l’ordination",
+   "c": "Le célibat sacerdotal",
+   "o": "La réservation de l’ordination aux hommes"
+  },
+  "sais": {
+   "l": 48,
+   "e": 44,
+   "p": 52,
+   "d": 44,
+   "r": 49,
+   "s": 48,
+   "c": 48,
+   "o": 44
+  }
+ },
+ "74-le-mariage.html": {
+  "taille": 3548353,
+  "empreinte": "fead3ef66e865c4678c570d2d0c67a36f2f67c56fac4f5f2d31e5bbb1df6cb58",
+  "cours": {
+   "l": "Le mariage dans le dessein du Créateur",
+   "m": "Le mariage, sacrement",
+   "c": "Le consentement matrimonial",
+   "u": "L’unité du mariage",
+   "i": "L’indissolubilité du mariage",
+   "f": "Les fins du mariage",
+   "e": "La famille, Église domestique"
+  },
+  "sais": {
+   "l": 55,
+   "m": 48,
+   "c": 48,
+   "u": 36,
+   "i": 53,
+   "f": 50,
+   "e": 49
+  }
+ },
+ "75-la-mort-et-le-jugement-particulier.html": {
+  "taille": 2906039,
+  "empreinte": "1f27a2551b1699140fe6deb9d57bf75845a41fd4bf1dcab320a3f7c2473d02a7",
+  "cours": {
+   "l": "L’eschatologie, science des fins dernières",
+   "m": "La mort",
+   "a": "L’âme séparée et l’état intermédiaire",
+   "j": "Le jugement particulier",
+   "p": "Se préparer à la mort"
+  },
+  "sais": {
+   "l": 48,
+   "m": 48,
+   "a": 40,
+   "j": 40,
+   "p": 36
+  }
+ },
+ "76-le-ciel-le-purgatoire-et-l-enfer.html": {
+  "taille": 2657821,
+  "empreinte": "76715f15c85cea834f005430eb3ccb68f509644a5657783f6a63eb850006b0c4",
+  "cours": {
+   "l": "Le ciel",
+   "p": "Le purgatoire",
+   "e": "L’enfer",
+   "i": "Les limbes"
+  },
+  "sais": {
+   "l": 56,
+   "p": 53,
+   "e": 36,
+   "i": 40
+  }
+ },
+ "77-la-fin-des-temps.html": {
+  "taille": 3681911,
+  "empreinte": "c3557ff50a3c38d3dfcb182c422a2d1b2a7025529db30b367224ade0e13eb563",
+  "cours": {
+   "l": "Les signes de la fin des temps",
+   "m": "Le millénarisme",
+   "p": "La parousie",
+   "r": "La résurrection de la chair",
+   "c": "Les corps glorieux",
+   "j": "Le jugement dernier",
+   "t": "Les cieux nouveaux et la terre nouvelle",
+   "e": "L’espérance chrétienne"
+  },
+  "sais": {
+   "l": 56,
+   "m": 52,
+   "p": 48,
+   "r": 35,
+   "c": 50,
+   "j": 40,
+   "t": 40,
+   "e": 44
+  }
+ },
+ "78-la-fin-de-l-homme.html": {
+  "taille": 3082952,
+  "empreinte": "2e5460760de6fa6c17d9d47c1616430e03b0955d57776dac2263922451c1070c",
+  "cours": {
+   "l": "La morale chrétienne, réponse à un appel",
+   "b": "La fin ultime et la béatitude",
+   "f": "Les faux biens",
+   "e": "Les Béatitudes",
+   "s": "Suivre le Christ"
+  },
+  "sais": {
+   "l": 48,
+   "b": 44,
+   "f": 52,
+   "e": 44,
+   "s": 40
+  }
+ },
+ "79-l-acte-moral.html": {
+  "taille": 3823600,
+  "empreinte": "a2d2daf7fb4c470f1dd36e6be9fbe988bee8d2a179f843583533f9e089c2cbba",
+  "cours": {
+   "l": "L’acte humain",
+   "e": "Les étapes de l’acte volontaire",
+   "o": "Les obstacles à l’acte volontaire",
+   "s": "Les sources de la moralité",
+   "i": "La fin et les moyens, les actes intrinsèquement mauvais",
+   "d": "Le principe du double effet",
+   "c": "La coopération au mal",
+   "r": "Les erreurs de morale"
+  },
+  "sais": {
+   "l": 40,
+   "e": 43,
+   "o": 40,
+   "s": 40,
+   "i": 44,
+   "d": 48,
+   "c": 49,
+   "r": 60
+  }
+ },
+ "80-la-loi.html": {
+  "taille": 4379697,
+  "empreinte": "9f5dcce9ef8314f9c63d2c458e48d7676cbbfccb8a2f99c1313517e381f61986",
+  "cours": {
+   "l": "La loi selon saint Thomas",
+   "e": "La loi éternelle",
+   "n": "La loi naturelle",
+   "p": "Les préceptes de la loi naturelle",
+   "a": "La loi ancienne",
+   "o": "La loi nouvelle",
+   "g": "Les préceptes de l’Église",
+   "c": "La loi civile",
+   "j": "L’objection de conscience"
+  },
+  "sais": {
+   "l": 48,
+   "e": 44,
+   "n": 48,
+   "p": 49,
+   "a": 58,
+   "o": 44,
+   "g": 53,
+   "c": 49,
+   "j": 47
+  }
+ },
+ "81-la-conscience.html": {
+  "taille": 3489284,
+  "empreinte": "e6270fe767c9f4374bfa72989d7a8c823b6386e1b95ea8b53abc8a9041becd9d",
+  "cours": {
+   "l": "La nature de la conscience",
+   "e": "Les états de la conscience",
+   "r": "La conscience erronée",
+   "d": "Le doute et les systèmes de morale",
+   "f": "La formation de la conscience",
+   "v": "Conscience, liberté et vérité"
+  },
+  "sais": {
+   "l": 44,
+   "e": 48,
+   "r": 44,
+   "d": 48,
+   "f": 59,
+   "v": 40
+  }
+ },
+ "82-les-vertus.html": {
+  "taille": 6225776,
+  "empreinte": "466bfd9ce26f600fbe60e4f0cdc6db6f09a813ffdc0fb76d41805dc75b0d5a98",
+  "cours": {
+   "l": "La vertu",
+   "i": "Vertus acquises et vertus infuses",
+   "c": "Les vertus cardinales",
+   "p": "La prudence",
+   "j": "La justice",
+   "a": "Les vertus annexes de la justice",
+   "f": "La force",
+   "n": "Les vertus annexes de la force",
+   "t": "La tempérance",
+   "m": "Les vertus annexes de la tempérance",
+   "h": "Les vertus théologales",
+   "o": "La foi, vertu théologale",
+   "e": "L’espérance, vertu théologale",
+   "r": "La charité",
+   "v": "La charité, forme des vertus"
+  },
+  "sais": {
+   "l": 48,
+   "i": 44,
+   "c": 48,
+   "p": 48,
+   "j": 48,
+   "a": 63,
+   "f": 55,
+   "n": 52,
+   "t": 48,
+   "m": 49,
+   "h": 46,
+   "o": 48,
+   "e": 48,
+   "r": 60,
+   "v": 44
+  }
+ },
+ "83-le-peche.html": {
+  "taille": 3952750,
+  "empreinte": "996f79b3149ff3c1b64190d5361d77736f1806fba28ccc24bad4e1f3549e4f04",
+  "cours": {
+   "l": "Qu’est-ce que le péché",
+   "d": "Les distinctions entre les péchés",
+   "m": "Péché mortel et péché véniel",
+   "c": "Les péchés capitaux",
+   "e": "Le péché contre l’Esprit Saint",
+   "s": "Les structures de péché",
+   "v": "La miséricorde et la conversion"
+  },
+  "sais": {
+   "l": 48,
+   "d": 52,
+   "m": 48,
+   "c": 65,
+   "e": 44,
+   "s": 58,
+   "v": 48
+  }
+ },
+ "84-le-decalogue-et-les-commandements-envers-dieu.html": {
+  "taille": 3605186,
+  "empreinte": "a9fdf4dfc0694a8404b23c2b8ec84147b2fe7a525b544d89ad0938e96300273a",
+  "cours": {
+   "l": "Le Décalogue",
+   "x": "Le double commandement de l’amour",
+   "p": "Le premier commandement",
+   "c": "Les péchés contre le premier commandement",
+   "d": "Le deuxième commandement",
+   "t": "Le troisième commandement"
+  },
+  "sais": {
+   "l": 48,
+   "x": 44,
+   "p": 62,
+   "c": 66,
+   "d": 48,
+   "t": 59
+  }
+ },
+ "85-le-quatrieme-commandement.html": {
+  "taille": 3209138,
+  "empreinte": "09da022ebb169da3cea6f3ba5706e76123f07d2d0314f1518eeeb3c196fb46a6",
+  "cours": {
+   "l": "Le quatrième commandement et la famille",
+   "e": "Les devoirs des enfants",
+   "p": "Les devoirs des parents",
+   "s": "La famille et la société",
+   "a": "Les autorités et les citoyens"
+  },
+  "sais": {
+   "l": 52,
+   "e": 44,
+   "p": 48,
+   "s": 50,
+   "a": 59
+  }
+ },
+ "86-le-cinquieme-commandement-la-vie-humaine.html": {
+  "taille": 4448914,
+  "empreinte": "1d483dae05210aaa9780c2f4859c52d718aa0c8b2fad86a5e08599f9bf2c75ad",
+  "cours": {
+   "l": "Le caractère sacré de la vie humaine",
+   "h": "L’homicide et la légitime défense",
+   "a": "L’avortement",
+   "e": "L’euthanasie et la fin de vie",
+   "s": "Le suicide",
+   "i": "La santé et l’intégrité de la personne",
+   "t": "Le scandale",
+   "p": "La peine de mort",
+   "g": "La paix et la guerre juste"
+  },
+  "sais": {
+   "l": 44,
+   "h": 40,
+   "a": 48,
+   "e": 48,
+   "s": 50,
+   "i": 52,
+   "t": 40,
+   "p": 52,
+   "g": 75
+  }
+ },
+ "87-la-bioethique.html": {
+  "taille": 3715387,
+  "empreinte": "862d32da5ed5d8ed9f88600e9f850901347059ee6f74824decf35fa142aff61f",
+  "cours": {
+   "l": "Le statut de l’embryon",
+   "p": "La procréation artificielle",
+   "r": "La recherche sur l’embryon",
+   "d": "Le diagnostic prénatal",
+   "g": "Le clonage et la génétique",
+   "o": "Les dons d’organes",
+   "x": "Les documents de bioéthique"
+  },
+  "sais": {
+   "l": 45,
+   "p": 55,
+   "r": 44,
+   "d": 40,
+   "g": 40,
+   "o": 52,
+   "x": 39
+  }
+ },
+ "88-les-sixieme-et-neuvieme-commandements.html": {
+  "taille": 4435698,
+  "empreinte": "5c60062f04ff5200331a0800f2e2d57eac9013040ee5358ed6b2e8c2e1d30046",
+  "cours": {
+   "l": "La sexualité dans le dessein de Dieu",
+   "c": "La chasteté",
+   "p": "Les péchés contre la chasteté",
+   "h": "L’homosexualité dans l’enseignement de l’Église",
+   "t": "La théologie du corps",
+   "a": "L’amour conjugal",
+   "m": "Humanae vitae et la régulation des naissances",
+   "u": "Les atteintes à la dignité du mariage",
+   "q": "La pureté du cœur"
+  },
+  "sais": {
+   "l": 44,
+   "c": 48,
+   "p": 60,
+   "h": 60,
+   "t": 52,
+   "a": 48,
+   "m": 56,
+   "u": 58,
+   "q": 52
+  }
+ },
+ "89-les-septieme-et-dixieme-commandements.html": {
+  "taille": 3463268,
+  "empreinte": "8bf19e1f08bafbfdc25e91d9b6446127c206a881d2a9e425c73c2fd935179ed5",
+  "cours": {
+   "l": "La propriété et la destination universelle des biens",
+   "v": "Le vol, la fraude et la réparation",
+   "j": "La justice dans l’usage des biens",
+   "c": "Le respect de la création",
+   "m": "L’amour des pauvres et les œuvres de miséricorde",
+   "p": "La convoitise et la pauvreté de cœur"
+  },
+  "sais": {
+   "l": 48,
+   "v": 56,
+   "j": 50,
+   "c": 40,
+   "m": 48,
+   "p": 40
+  }
+ },
+ "90-le-huitieme-commandement.html": {
+  "taille": 3368215,
+  "empreinte": "552038f390ea130e48c14568b91f4bb950bef836930eae78e87cc0855a6f2627",
+  "cours": {
+   "l": "Vivre dans la vérité",
+   "m": "Le mensonge",
+   "r": "Les atteintes à la réputation",
+   "s": "Le secret et la vie privée",
+   "c": "Les médias et la communication",
+   "a": "L’art et la beauté"
+  },
+  "sais": {
+   "l": 44,
+   "m": 65,
+   "r": 44,
+   "s": 44,
+   "c": 50,
+   "a": 54
+  }
+ },
+ "91-les-principes-de-la-doctrine-sociale.html": {
+  "taille": 3829641,
+  "empreinte": "8ed7042c04320a951af7f375dea9d896ebe5c305dc68d53217b677dd6e9952da",
+  "cours": {
+   "l": "La nature de la doctrine sociale",
+   "d": "La dignité de la personne humaine",
+   "b": "Le bien commun",
+   "u": "La destination universelle des biens",
+   "o": "L’option préférentielle pour les pauvres",
+   "s": "La subsidiarité",
+   "a": "La solidarité",
+   "p": "La participation",
+   "v": "Les valeurs fondamentales de la vie sociale"
+  },
+  "sais": {
+   "l": 45,
+   "d": 48,
+   "b": 54,
+   "u": 50,
+   "o": 44,
+   "s": 40,
+   "a": 46,
+   "p": 36,
+   "v": 38
+  }
+ },
+ "92-les-grands-textes-de-la-doctrine-sociale.html": {
+  "taille": 4231383,
+  "empreinte": "9736f4bac6d87a4ec4e7e27b3ff5bf38b58abc10711f2bcfdb929dc26293c9ad",
+  "cours": {
+   "l": "Le corpus des textes sociaux",
+   "r": "Léon XIII et Rerum novarum",
+   "q": "Pie XI : Quadragesimo anno et les totalitarismes",
+   "p": "Pie XII et ses radiomessages",
+   "j": "Jean XXIII : Mater et magistra et Pacem in terris",
+   "v": "Vatican II et Paul VI",
+   "t": "Jean-Paul II : les trois encycliques sociales",
+   "b": "Benoît XVI : Deus caritas est et Caritas in veritate",
+   "f": "François : Laudato si' et Fratelli tutti",
+   "c": "Le Compendium de la doctrine sociale"
+  },
+  "sais": {
+   "l": 44,
+   "r": 48,
+   "q": 40,
+   "p": 39,
+   "j": 48,
+   "v": 46,
+   "t": 48,
+   "b": 55,
+   "f": 44,
+   "c": 40
+  }
+ },
+ "93-les-domaines-de-la-vie-sociale.html": {
+  "taille": 4748367,
+  "empreinte": "6d074dee9518fda1fc4e136493439e401f5938923cc653478651b48358904711",
+  "cours": {
+   "l": "La famille dans la société",
+   "t": "Le travail",
+   "e": "L’économie",
+   "i": "Les idéologies face à la doctrine sociale",
+   "p": "La communauté politique",
+   "r": "La liberté religieuse",
+   "c": "La culture et l’éducation",
+   "n": "La communauté internationale",
+   "m": "Les migrations",
+   "o": "L’écologie intégrale",
+   "a": "La construction de la paix"
+  },
+  "sais": {
+   "l": 48,
+   "t": 45,
+   "e": 47,
+   "i": 55,
+   "p": 48,
+   "r": 45,
+   "c": 49,
+   "n": 40,
+   "m": 55,
+   "o": 48,
+   "a": 49
+  }
+ },
+ "94-la-priere.html": {
+  "taille": 5146834,
+  "empreinte": "4c64cd37b82fea00ec12d8a9e304e068a80699bde338724334577004003d0034",
+  "cours": {
+   "l": "Ce qu’est la prière",
+   "e": "La prière dans l’Écriture",
+   "f": "Les formes de la prière",
+   "x": "Les expressions de la prière",
+   "d": "La lectio divina",
+   "n": "Le Notre Père",
+   "c": "Les difficultés de la prière"
+  },
+  "sais": {
+   "l": 112,
+   "e": 112,
+   "f": 37,
+   "x": 69,
+   "d": 48,
+   "n": 86,
+   "c": 57
+  }
+ },
+ "95-l-ascese-et-le-combat-spirituel.html": {
+  "taille": 4127671,
+  "empreinte": "6f81efbc96512abd058db4d39eea44ad8289076e263d5e72b181c6a1298b5102",
+  "cours": {
+   "l": "Le sens de l’ascèse",
+   "p": "Les pratiques de l’ascèse",
+   "v": "La lutte contre les vices",
+   "n": "Les ennemis de la vie spirituelle",
+   "d": "Le discernement des esprits",
+   "r": "La direction spirituelle"
+  },
+  "sais": {
+   "l": 48,
+   "p": 58,
+   "v": 44,
+   "n": 84,
+   "d": 69,
+   "r": 40
+  }
+ },
+ "96-les-etapes-de-la-vie-spirituelle.html": {
+  "taille": 4094531,
+  "empreinte": "171c9f7ebb722011ee65498d3f4565a1c517cc53247c8d7836f5b8f05ba56ec7",
+  "cours": {
+   "l": "L’appel universel à la sainteté",
+   "t": "Les trois voies",
+   "c": "La contemplation",
+   "n": "Les nuits selon saint Jean de la Croix",
+   "d": "Les sept demeures de sainte Thérèse d’Avila",
+   "p": "Les phénomènes extraordinaires"
+  },
+  "sais": {
+   "l": 51,
+   "t": 51,
+   "c": 48,
+   "n": 64,
+   "d": 65,
+   "p": 68
+  }
+ },
+ "97-les-grands-maitres-spirituels.html": {
+  "taille": 7527920,
+  "empreinte": "f98740ac80b9cc5eaa4af39caa21a09cbf543a1afe24cb427adc7a6985020c7e",
+  "cours": {
+   "l": "Les écoles de spiritualité",
+   "d": "Les Pères du désert et Jean Cassien",
+   "e": "Évagre le Pontique et les huit pensées",
+   "o": "Les maîtres de la spiritualité orientale",
+   "b": "Saint Benoît et la Règle",
+   "c": "Saint Bernard de Clairvaux",
+   "f": "Saint François d’Assise",
+   "m": "Les mystiques du Moyen Âge",
+   "i": "L’Imitation de Jésus-Christ",
+   "g": "Saint Ignace de Loyola et les Exercices",
+   "a": "Sainte Thérèse d’Avila",
+   "j": "Saint Jean de la Croix",
+   "s": "Saint François de Sales",
+   "r": "L’école française de spiritualité",
+   "t": "Sainte Thérèse de Lisieux",
+   "x": "Les maîtres spirituels du XXe siècle"
+  },
+  "sais": {
+   "l": 52,
+   "d": 81,
+   "e": 72,
+   "o": 40,
+   "b": 83,
+   "c": 60,
+   "f": 60,
+   "m": 32,
+   "i": 36,
+   "g": 77,
+   "a": 69,
+   "j": 44,
+   "s": 60,
+   "r": 44,
+   "t": 44,
+   "x": 32
+  }
+ },
+ "98-le-droit-canonique.html": {
+  "taille": 7881652,
+  "empreinte": "cfd701eedb3ec7c0b2c8b9d27906c6b63b38c0dcee79efc0128482380539b526",
+  "cours": {
+   "l": "Le droit dans l’Église",
+   "h": "L’histoire du droit canonique",
+   "c": "Le Code de droit canonique de 1983",
+   "o": "Le Code des canons des Églises orientales",
+   "f": "Droits et devoirs des fidèles",
+   "s": "La structure hiérarchique en droit",
+   "p": "La paroisse en droit",
+   "v": "La vie consacrée en droit",
+   "a": "Le droit des sacrements",
+   "m": "Le mariage en droit",
+   "e": "Les empêchements de mariage",
+   "i": "Les sanctions pénales",
+   "d": "Les délits les plus graves",
+   "t": "Les procès et les tribunaux de l’Église"
+  },
+  "sais": {
+   "l": 56,
+   "h": 72,
+   "c": 75,
+   "o": 56,
+   "f": 53,
+   "s": 103,
+   "p": 51,
+   "v": 81,
+   "a": 56,
+   "m": 91,
+   "e": 75,
+   "i": 63,
+   "d": 70,
+   "t": 65
+  }
+ },
+ "99-la-catechese.html": {
+  "taille": 4338358,
+  "empreinte": "8ffef9e53d3362779faad33dd3ad2a7863782bc21e21f9fd2f1d27f49d6c8cf8",
+  "cours": {
+   "l": "Ce qu’est la catéchèse",
+   "c": "Le catéchuménat ancien",
+   "g": "Les grands catéchismes",
+   "e": "Le Catéchisme de l’Église catholique dans la catéchèse",
+   "a": "L’initiation chrétienne des adultes",
+   "f": "La catéchèse des enfants et des familles",
+   "d": "Les directoires de la catéchèse"
+  },
+  "sais": {
+   "l": 68,
+   "c": 56,
+   "g": 64,
+   "e": 56,
+   "a": 52,
+   "f": 48,
+   "d": 36
+  }
+ }
+}

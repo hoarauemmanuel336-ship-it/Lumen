@@ -1,0 +1,10 @@
+name: Vérifier le coffre du site
+on: { push: { branches: ['mesure/coffre-site'] } }
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sleep 150
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python verifie.py

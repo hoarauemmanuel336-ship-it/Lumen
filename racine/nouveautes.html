@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock"><style>html{color-scheme:dark}@media (prefers-color-scheme:dark){html{color-scheme:dark}}@media (prefers-color-scheme:light){html{color-scheme:dark}}</style>
+<title>Nouveautés et projets · Lumen Veritatis</title>
+<script>/* la taille du texte choisie dans « Mon compte », la même que sur les autres pages */try{var k=(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches)?'lv_taille_mobile':'lv_taille_pc';var v=parseFloat(localStorage.getItem(k)||localStorage.getItem('lv_taille'))||1;document.documentElement.style.setProperty('--lvz',v);}catch(e){}</script>
+<meta name="description" content="Ce qui est nouveau sur Lumen Veritatis, et ce qui se prépare.">
+<link rel="canonical" href="https://lumenveritatis.net/nouveautes.html">
+<link rel="icon" href="/icones/lumen-192.png">
+<!--
+  NOUVEAUTÉS ET PROJETS
+  Une page fixe, servie telle quelle, ouverte depuis la mention « Version
+  bêta » de l'accueil (Emmanuel : les nouveautés et les choses à venir,
+  reliées à la bêta plutôt qu'à une cloche dans la barre). Quand une
+  nouveauté visible paraît sur le site, l'IA l'ajoute en tête, datée, en
+  quelques mots pour le lecteur ; quand un projet aboutit, il passe de « À
+  venir » aux nouveautés.
+-->
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:block;src:url(/polices/cormorant-garamond-latin-normal.woff2) format('woff2')}
+@font-face{font-family:'Literata';font-style:normal;font-weight:300 700;font-display:block;src:url(/polices/literata-latin-normal.woff2) format('woff2')}
+@font-face{font-family:'Literata';font-style:italic;font-weight:300 700;font-display:block;src:url(/polices/literata-latin-italic.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 700;font-display:block;src:url(/polices/eb-garamond-latin-normal.woff2) format('woff2')}
+:root{--or:#e6d0a0;--t1:rgba(255,255,255,.92);--t2:rgba(255,255,255,.78);--t3:rgba(255,255,255,.58);--filet:color-mix(in srgb,#e6d0a0 14%,transparent)}
+*{box-sizing:border-box}
+html{background:#000;color-scheme:dark;color:var(--t2);-webkit-text-size-adjust:100%}
+body{margin:0;background:#000;font-family:'Literata',Georgia,serif;font-size:calc(16.5px*var(--lvz,1));line-height:1.6}
+main{max-width:720px;margin:0 auto;padding:28px 22px 80px}
+.retour{display:inline-block;font-family:'EB Garamond',Georgia,serif;font-size:16px;color:var(--or);text-decoration:none;opacity:.85}
+.retour:hover{opacity:1}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px;line-height:1.1;color:#fff;margin:34px 0 8px}
+.maj{font-family:'EB Garamond',Georgia,serif;font-size:calc(15px*var(--lvz,1));color:var(--t3);margin:0 0 30px}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:26px;line-height:1.2;color:#fff;margin:40px 0 12px;padding-bottom:8px;
+  border-bottom:1px solid transparent;border-image:linear-gradient(90deg,color-mix(in srgb,#e6d0a0 38%,transparent),transparent) 1}
+p,li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin:0 0 6px}
+li::marker{color:var(--or)}
+strong{color:var(--t1);font-weight:600}
+a{color:var(--or)}
+.bloc{border-left:1px solid var(--filet);padding:2px 0 2px 16px;margin:0 0 12px}
+.bloc p{margin:0}
+@media (max-width:600px){h1{font-size:33px}h2{font-size:23px}body{font-size:calc(16px*var(--lvz,1))}}
+/* deux onglets, comme « Versets de base / Mes versets » dans Mémoriser :
+   un filet crème sous celui où l'on est */
+.modes{display:flex;flex-wrap:wrap;gap:30px;margin:30px 0 8px;border-bottom:1px solid var(--filet)}
+.mode{background:none;border:0;padding:0 0 13px;font-family:'EB Garamond',Georgia,serif;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--t3);cursor:pointer;position:relative;transition:color .3s}
+.mode:hover{color:var(--t1)}
+.mode.on{color:var(--or)}
+.mode.on::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--or)}
+.volet[hidden]{display:none}
+.volet>ul:first-child{margin-top:24px}
+.date{font-family:'EB Garamond',Georgia,serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin:26px 0 8px}
+/* La page « Nouveautés et projets » s'affiche à 110 % (Emmanuel : « 110 pour nouveautés et projets »), sur ordinateur seulement. */
+@media(min-width:721px) and (not (pointer:coarse)){html{zoom:1.1}}
+</style>
+<!-- les polices du premier écran, demandées dès la tête : elles attendent leur vraie police (font-display:block), sans changer sous les yeux -->
+<link rel="preload" href="/polices/literata-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/eb-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<main>
+<a class="retour" href="/">← Accueil</a>
+<h1>Nouveautés et projets</h1>
+<p class="maj">Lumen est en version bêta : le site grandit au fil des semaines.</p>
+
+<div class="modes" role="tablist">
+<button type="button" class="mode on" role="tab" aria-selected="true" data-v="nouveautes">Nouveautés</button>
+<button type="button" class="mode" role="tab" aria-selected="false" data-v="a-venir">À venir</button>
+</div>
+
+<section class="volet" id="nouveautes">
+<p class="date">21 décembre 2026</p>
+<ul>
+<li>Étude, Vues d’ensemble : <strong>un nouvel audio, « L’être et ses principes »</strong>, en dix étapes : l’énigme du changement, la science de l’être, l’acte et la puissance, la matière et la forme, la substance et ses accidents, l’essence et l’acte d’être, les causes, les premiers principes, ce que tout être a en commun, puis la nature et la personne, qui servent à dire la Trinité et le Christ.</li>
+</ul>
+<p class="date">20 décembre 2026</p>
+<ul>
+<li>Étude, Vues d’ensemble : <strong>un nouvel audio, « Les Psaumes »</strong>, en neuf étapes : le livre et son histoire, sa poésie, ses familles de prières, ses grands psaumes, puis le Christ qui les prie et l’Église qui en fait sa prière de chaque jour.</li>
+<li>Étude, Vues d’ensemble : <strong>un nouvel audio, « L’ascèse et le combat spirituel »</strong>, en six étapes : le sens de l’effort, les œuvres de la pénitence, la tentation et les défauts, les ennemis et les armes, le discernement des esprits et la direction spirituelle.</li>
+<li>Étude, audios : <strong>la barre de lecture, survolée,</strong> donne le nom d’une partie sur son trait, et ailleurs le minutage de l’endroit visé.</li>
+<li>Étude, audios : <strong>en plein écran, le lecteur s’efface</strong> quand on ne touche à rien pendant la lecture, pour ne laisser que le texte, et revient dès qu’on bouge la souris ou qu’on touche l’écran.</li>
+<li>Étude, Vues d’ensemble : <strong>un nouvel audio, « L’Apocalypse »</strong>, en onze parties : d’où vient le livre et comment se lit sa langue d’images, puis ses visions, du Christ au milieu de ses Églises jusqu’à la Jérusalem nouvelle, et enfin la façon dont l’Église le lit et le prie.</li>
+<li>Accueil : <strong>le chapelet</strong>, dessiné en bois, pour prier grain par grain. Son bloc, sous « Aujourd’hui dans l’Église », donne les mystères du jour ; touché, il s’ouvre en grand : chaque grain s’allume à son tour, avec la prière à dire et, à chaque dizaine, le mystère et son verset. Son « i » dit ce qu’est le chapelet et comment le prier, avec toutes les prières.</li>
+<li>Étude, Vues d’ensemble : <strong>un nouvel audio, « La Passion »</strong>, du complot à la croix, en neuf parties : la Cène, Gethsémani, le procès, la crucifixion, les sept paroles et la question de savoir qui a fait mourir Jésus.</li>
+<li>Étude : <strong>les thèmes les plus longs se rangent en sections</strong> qui se déplient (les prophètes, les livres historiques, le ministère public, les Actes et saint Paul, les premiers témoins, les philosophes, les maîtres spirituels, les vertus) ; le cours qui présente le thème, ou qui en fait la synthèse, reste toujours visible.</li>
+<li>Étude, audios : <strong>le point de la barre de lecture se saisit et se fait glisser</strong>, sur ordinateur comme sur téléphone, et le plein écran se lit bien le téléphone tenu en largeur.</li>
+</ul>
+<p class="date">19 décembre 2026</p>
+<ul>
+<li>Étude, Vues d’ensemble : <strong>des audios à écouter</strong>, en attendant les vidéos. « Le Dieu unique », « La prière » et « La conscience » s’écoutent partie par partie, se téléchargent ou se gardent dans le site pour une écoute hors ligne, et reprennent là où l’on s’était arrêté ; leur texte suit la voix, une ligne sous le lecteur, et se met en plein écran, en gros plan.</li>
+<li>Accueil : <strong>la méditation du jour se garde dans le site</strong> pour l’écouter hors ligne, depuis le bouton du téléchargement.</li>
+<li>Partout : <strong>une référence biblique se touche</strong> et ouvre son passage dans l’onglet Bible (cours, diagrammes, notes de la Bible, « Pourquoi l’apprendre », saint du jour, réponses de l’IA).</li>
+<li>Bible : <strong>l’onglet Bible</strong> s’ouvre aussi depuis la page Bible, pour garder un passage à côté de celui qu’on lit.</li>
+<li>La barre du haut du site et celle des cours <strong>se rangent et ressortent en douceur</strong>.</li>
+<li>Étude, sur téléphone : <strong>la barre du haut d’un cours reste toujours visible</strong> pendant la lecture.</li>
+</ul>
+<p class="date">18 décembre 2026</p>
+<ul>
+<li>Partout : <strong>les polices ne changent plus sous les yeux</strong> au chargement, et l’accueil comme la page des offices ne sautent plus pendant qu’ils se remplissent.</li>
+<li>Liturgie des Heures : sous le nom de chaque office, <strong>d’où vient ce nom</strong> (laudes, tierce, sexte, none, vêpres, complies…), avec un verset.</li>
+<li>Lectures de la messe et office des lectures : les textes se lisent en <strong>paragraphes suivis</strong>, plus agréables à l’écran ; les psaumes gardent leurs vers.</li>
+<li>Bible : un livre d’un seul chapitre (Abdias, Philémon, 2 et 3 Jean, Jude) propose son introduction et son chapitre 1 ; dans « Mes notes », une croix supprime une note, après confirmation ; les notes passent plus sûrement d’un appareil à l’autre.</li>
+</ul>
+<p class="date">17 décembre 2026</p>
+<ul>
+<li>Bible : une note s’écrit sur sa propre page et <strong>s’enregistre toute seule</strong> pendant qu’on écrit ; ses ⋯ ouvrent une petite bulle pour la ranger dans une catégorie, copier son texte ou la supprimer.</li>
+<li>Liturgie des Heures : le titre de chaque hymne se distingue maintenant du texte.</li>
+<li>Accueil : toucher le rang du jour (Solennité, Fête, Mémoire, Férie…) ouvre <strong>la page de ce rang</strong> : ce qu’il change à la messe et à l’office, des exemples, ce qui se passe quand deux célébrations tombent le même jour ; chaque rang a sa page, et l’on passe de l’une à l’autre.</li>
+<li>Accueil : dans le calendrier de « L’année liturgique », aujourd’hui se reconnaît à sa pastille crème et s’affiche d’emblée sous la grille.</li>
+<li>Bible : dans « Mes notes », les boutons pour écrire une note ou créer une catégorie viennent après les notes.</li>
+</ul>
+<p class="date">16 décembre 2026</p>
+<ul>
+<li>Étude, Vues d’ensemble : <strong>tous les thèmes ont leur diagramme</strong>. Quatre blocs sont complets : « L’histoire de l’Église » (des premiers siècles à l’Église contemporaine), « Dieu un et trine » (le Dieu unique, la Trinité révélée, le dogme trinitaire, la Trinité à l’œuvre), « La création et l’homme » (la création, les anges et les démons, l’homme image de Dieu, le péché originel, le mystère du mal) et « Jésus-Christ » (de Jésus dans l’histoire à la Résurrection et la gloire). Leurs cours sont relus et corrigés.</li>
+<li>Accueil : une <strong>nouvelle présentation</strong>, qui suit le rythme du jour : l’office du moment en tête, avec « Prier », la frise des offices de la journée, la méditation avec les lectures à côté, et « Vers Noël » (ou Pâques, ou la Pentecôte) pour savoir où l’on en est de l’année. Plus rien n’est souligné : un chevron › ouvre un texte, un petit « i » une explication.</li>
+<li>Méditation : les méditations précédentes s’ouvrent depuis le lecteur et se parcourent mois par mois ; une méditation plus ancienne dit de quel jour elle est.</li>
+<li>Étude : le parcours se lit comme une <strong>table des matières</strong>, chaque partie avec son chiffre romain, et Étude passe en noir et crème, comme le reste du site, cours et diagrammes compris (un diagramme ne garde une couleur que si elle a un sens, comme les couleurs liturgiques).</li>
+<li>Accueil : dans « L’année liturgique », les temps se choisissent à gauche et leur explication se lit à droite.</li>
+</ul>
+<p class="date">15 décembre 2026</p>
+<ul>
+<li>Étude : un cours s’ouvre <strong>plus vite</strong> : la leçon où l’on arrive s’affiche d’abord, et le reste du cours se télécharge pendant qu’on lit.</li>
+</ul>
+<p class="date">14 décembre 2026</p>
+<ul>
+<li>Bible : les <strong>notes</strong> reviennent sous les versets, toutes réécrites : chacune donne une seule idée de foi, propre à son verset, vérifiée aux sources. Les mêmes dans la Chérubin et dans la Séraphin.</li>
+</ul>
+<p class="date">13 décembre 2026</p>
+<ul>
+<li>Bible : dans la <strong>Chérubin</strong>, les vers (psaumes, prophètes, sagesse) passent à la ligne aux bons endroits, entre deux membres d’une phrase, sans mot isolé ni ligne trop longue.</li>
+<li>Bible : les paragraphes de la prose suivent maintenant le <strong>sens du texte</strong> (une scène, un discours, une parole avec son introduction), et la Chérubin et la Séraphin sont coupées aux mêmes endroits, avec les mêmes vers.</li>
+<li>Étude : « La controverse » a ses sept vues d’ensemble : ce qu’est la controverse, puis l’examen des orthodoxes, des protestants, de l’islam, de l’hindouisme, des Témoins de Jéhovah et de l’athéisme. Les vues sur les Témoins de Jéhovah et sur l’hindouisme réunionnais se trouvent maintenant au thème du dialogue interreligieux, avec leurs cours.</li>
+<li>Sur ordinateur, la <strong>Bible</strong> (lecture, notes, « Mes notes », signets) s’affiche un tiers plus grande, et l’accueil, le parcours d’Étude et ses diagrammes un dixième plus grands. Le téléphone ne change pas.</li>
+<li>Bible : chaque <strong>note de la Bible</strong> a un bouton « Demander à l’IA », qui envoie la note et son verset au panneau de question.</li>
+<li>Bible : « Mes signets » n’a plus de bouton de lecture.</li>
+<li>Bible : la <strong>Chérubin</strong> et la <strong>Séraphin</strong> ont chacune leur présentation, qui s’ouvre avec le « ? » du menu de la traduction : comment elle traduit, sur quels textes elle repose, et ce qui la distingue de l’autre.</li>
+<li>Bible : au clavier, la flèche gauche ouvre le chapitre d’avant et la flèche droite le chapitre d’après.</li>
+<li>Étude : un cours laissé plus de quatorze jours se rouvre sur sa <strong>leçon 1</strong>, au lieu de la place où l’on s’était arrêté ; en dessous de quatorze jours, la lecture reprend toujours là où on l’a quittée.</li>
+<li>Bible : la <strong>Séraphin</strong> est reprise en entier, verset par verset, sur l’hébreu, l’araméen et le grec. Elle suit désormais le même texte que la Chérubin (les mêmes versets, les mêmes manuscrits, les mêmes noms propres, les mêmes titres de section), et garde sa manière littérale de le dire.</li>
+<li>Étude : « La controverse » s’agrandit de huit cours en trois nouvelles sections, <strong>Face aux orthodoxes</strong> (les objections orthodoxes, l’ecclésiologie orthodoxe), <strong>Face aux protestants</strong> (les objections protestantes, l’Écriture seule, la foi seule, les évangéliques et les pentecôtistes) et <strong>Face aux athées</strong> (l’athéisme, les nouveaux athées). Les sections vont désormais des plus proches aux plus lointains.</li>
+<li>Étude : le cours « Les Témoins de Jéhovah » passe de l’apologétique au dialogue interreligieux, après les nouveaux mouvements religieux.</li>
+</ul>
+<p class="date">12 décembre 2026</p>
+<ul>
+<li>Étude : « La controverse » redevient un thème de « Dialogue et synthèse », et sa page de cours range ses douze cours en quatre sections qui se déplient : <strong>Ce qu’est la controverse</strong>, <strong>Face à l’islam</strong>, <strong>Face à l’hindouisme</strong> et <strong>Face aux Témoins de Jéhovah</strong>.</li>
+<li>Étude : cinq nouveaux cours dans le thème « La controverse » : sur l’islam, <strong>Les objections musulmanes</strong>, <strong>Le Coran examiné</strong> et <strong>Mahomet et la tradition examinés</strong> ; sur les Témoins de Jéhovah, <strong>La Société Watch Tower examinée</strong> et <strong>La Traduction du monde nouveau examinée</strong>.</li>
+<li>Étude : un septième cours dans le thème « La controverse », <strong>Le Shaiva Siddhânta examiné</strong>, la doctrine tamoule du culte de Shiva, la plus proche de l’hindouisme réunionnais : ses sources, son enseignement, puis son examen au regard de la raison et de la foi.</li>
+</ul>
+
+<p class="date">11 décembre 2026</p>
+<ul>
+<li>Étude : un nouveau thème, <strong>La controverse</strong>, à la fin du bloc « Dialogue et synthèse », qui apprend à examiner les doctrines adverses à partir de leurs propres sources et à en montrer les failles, avec fermeté contre l’erreur et respect de la personne. Ses six premiers cours : ce qu’est la controverse, sa méthode (les sophismes compris), les grands controversistes d’Irénée à Bossuet, puis l’hindouisme (ses objections, ses doctrines examinées, ses pratiques à La Réunion).</li>
+<li>Étude : le cours <strong>L’hindouisme réunionnais</strong> passe dans le thème « Le dialogue interreligieux », juste après « L’hindouisme ».</li>
+</ul>
+
+<p class="date">9 décembre 2026</p>
+<ul>
+<li>Étude, Vues d’ensemble : le bloc « L’Esprit Saint et la grâce » est complet (l’Esprit dans l’histoire du salut, ses dons, ses fruits et ses charismes, ce qu’est la grâce et ses formes, les grandes controverses sur la grâce, la justification et le mérite) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « L’Église et la Vierge Marie » est complet (le mystère de l’Église, ses quatre notes, la constitution hiérarchique, les laïcs et la vie consacrée, l’Église et le salut, la communion des saints, puis Marie, Mère de Dieu, l’Immaculée Conception et l’Assomption, Marie dans l’Église) ; ses cours sont relus et corrigés.</li>
+<li>Bible : les poèmes alphabétiques de l’hébreu (le Psaume 119, les Lamentations, la femme vaillante des Proverbes et plusieurs psaumes) montrent leurs <strong>lettres hébraïques</strong>, Aleph, Beth, Guimel…, devant chaque strophe ; la Chérubin est aussi relue une seconde fois pour que chaque phrase se lise sans buter.</li>
+</ul>
+
+<p class="date">7 décembre 2026</p>
+<ul>
+<li>Bible : la <strong>Chérubin</strong> est reprise en entier, verset par verset, sur l’hébreu, l’araméen et le grec, avec les mêmes mots pour les mêmes réalités d’un livre à l’autre ; le texte suit les manuscrits les plus sûrs, y compris ceux de Qumrân quand ils s’accordent avec la Bible grecque.</li>
+<li>Bible : Esther retrouve à leur place les passages de la Bible grecque, le Siracide s’ouvre sur le prologue de son traducteur, et les psaumes portent aussi entre parenthèses le numéro de la Bible grecque, que la liturgie emploie souvent.</li>
+<li>Étude : les cours et les vues d’ensemble citent la nouvelle Chérubin, et leurs explications suivent ses mots (les noms propres compris), comme les introductions des livres et les versets de Mémoriser.</li>
+</ul>
+
+<p class="date">6 décembre 2026</p>
+<ul>
+<li>Recherche : elle comprend les fautes de frappe (« mathieu », « apocalipse »), les façons courantes de dire (« saint Jean 3 », « lettre aux Romains 8:28 ») et plusieurs versets d’un coup (« Jean 3:16, 18 », « Jean 3:16 ; Romains 8:28 ») ; une aide montre comment écrire une référence, et la recherche de la barre du haut fonctionne désormais exactement comme celle de la Bible.</li>
+<li>Bible : chaque livre s’ouvre sur son <strong>introduction</strong>, comme dans une Bible d’étude (le nom du livre, l’auteur, la date et le lieu, le contexte, le genre, le plan, les grands thèmes, la place dans la Bible), lue avant le chapitre 1 ; l’Ancien et le Nouveau Testament, ainsi que les grands ensembles (le Pentateuque, les livres historiques, les livres poétiques et sapientiaux, les prophètes, les Évangiles, les lettres de Paul, les épîtres catholiques) ont aussi la leur, qu’on ouvre en touchant leur nom dans la liste des livres.</li>
+<li>Étude : le parcours se range en six grandes parties titrées, chacune à sa couleur (les fondements, les sources et l’histoire, ce que l’Église croit, ce que l’Église célèbre, la vie chrétienne, l’Église dans le monde) ; « Les fins dernières » closent désormais ce que l’Église croit, avant la liturgie et les sacrements, comme dans le Catéchisme.</li>
+<li>Étude : deux nouveaux cours dans le thème « L’apologétique », <strong>Les Témoins de Jéhovah</strong> et <strong>L’hindouisme réunionnais</strong> (la religion tamoule, dite aussi religion malbar), avec leurs versets de base dans Mémoriser et leur vue d’ensemble dans l’onglet « Vues d’ensemble ».</li>
+<li>L’IA : elle cherche dans tout le parcours « La foi catholique », depuis n’importe quelle page, et dit où un sujet est traité ; elle lit le chapitre entier autour d’un passage de la Bible, même long ; une conversation reprise depuis « Mes questions » retrouve le cours d’où elle partait.</li>
+<li>Mémoriser : pendant une série, le numéro d’une proposition déplie « Pourquoi l’apprendre » dans son cadre ; un verset présent dans plusieurs thèmes montre leurs notes à tour de rôle, et l’on peut choisir celle d’un autre thème ; une erreur ne fait plus baisser la couleur d’un verset.</li>
+</ul>
+<p class="date">5 décembre 2026</p>
+<ul>
+<li>Étude, Vues d’ensemble : le bloc « La liturgie et les sacrements » est complet (le mystère célébré et les signes de la célébration, la messe, l’année liturgique, la Semaine sainte, la Liturgie des Heures, les rites et la piété, les sacrements en général puis chacun des sept) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « La morale appliquée » est complet (le Décalogue et les commandements envers Dieu, puis chaque commandement, la vie humaine, la bioéthique, la chasteté, les biens, la vérité) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « La morale fondamentale » est complet (la fin de l’homme, l’acte moral, la loi, la conscience, les vertus théologales, les vertus cardinales et leurs annexes, le péché) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « Les fins dernières » est complet (la mort et le jugement particulier, le ciel, le purgatoire et l’enfer, la fin des temps) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « La vie de l’Église » est complet (le droit canonique en deux vues, la catéchèse, la théologie pastorale, la mission) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « La vie spirituelle » est complet (l’ascèse et le combat spirituel, les étapes de la vie spirituelle, et les grands maîtres spirituels en trois vues : le désert, l’Orient et saint Benoît, le Moyen Âge, de saint Ignace au XXe siècle) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « La doctrine sociale de l’Église » est complet (les principes, les grands textes, la famille, le travail et l’économie, la communauté politique et la paix) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « Dialogue et synthèse » est complet (l’apologétique, l’œcuménisme, le dialogue interreligieux, la synthèse de la foi) ; ses cours sont relus et corrigés.</li>
+</ul>
+<p class="date">4 décembre 2026</p>
+<ul>
+<li>Étude : le parcours « La foi catholique » est entièrement écrit. Dernier bloc de cours, <strong>Dialogue et synthèse</strong> (l’apologétique, l’œcuménisme, le dialogue interreligieux et la synthèse de la foi), avec ses versets de base dans Mémoriser.</li>
+</ul>
+<p class="date">3 décembre 2026</p>
+<ul>
+<li>Étude : nouveau bloc de cours, <strong>L’Église et la Vierge Marie</strong> (le mystère de l’Église et ses notes, sa constitution hiérarchique, les laïcs et la vie consacrée, l’Église et le salut, la communion des saints, Marie Mère de Dieu, l’Immaculée Conception et l’Assomption, Marie dans l’Église), avec ses versets de base dans Mémoriser.</li>
+</ul>
+<p class="date">29 novembre 2026</p>
+<ul>
+<li>Étude, Vues d’ensemble : le bloc « Les Pères de l’Église » est complet (la patristique, les premiers témoins, les Pères d’Orient et d’Occident, saint Augustin) ; ses cours sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : le bloc « L’Écriture sainte » est complet, avec les vues des livres historiques, des Psaumes et des livres de sagesse, des prophètes, des Évangiles, des Actes et de saint Paul, d’Hébreux, des épîtres catholiques et de l’Apocalypse, et des grands thèmes de l’Écriture ; les cours des blocs 1 à 3 sont relus et corrigés.</li>
+<li>Étude, Vues d’ensemble : nouveaux diagrammes, « La Révélation », « La connaissance », « La foi », « L’autorité de l’enseignement », « La transmission de la Révélation », « Les Symboles de foi », « La personne humaine », « Dieu connu par la raison », « La logique », « L’être et ses principes », « L’Antiquité, de Socrate à Plotin », « Le Moyen Âge, des Pères à Ockham », « Les Temps modernes, de la seconde scolastique au personnalisme », « Interpréter l’Écriture », « L’inspiration, la vérité et le canon », « Le texte, les langues et les versions », « La Genèse », « De l’Exode au Deutéronome, avec la formation du Pentateuque », « Des patriarches à la monarchie unie », « Des deux royaumes au temps de Jésus ».</li>
+<li>Étude : nouveau bloc de cours, <strong>La morale appliquée</strong> (le Décalogue et les commandements un à un, la vie humaine, la bioéthique, la chasteté, les biens, la vérité), avec ses versets de base dans Mémoriser.</li>
+<li>Étude : nouvel onglet <strong>Vues d’ensemble</strong>, à côté des cours : pour chaque thème, un diagramme et une vidéo qui en donnent la vue d’ensemble. Le premier diagramme, sur la prière, est en ligne.</li>
+<li>Étude : un cours rechargé (touche F5) se rouvre bien là où vous l’aviez laissé.</li>
+<li>Étude : nouveau bloc de cours, <strong>La morale fondamentale</strong> (la fin de l’homme, l’acte moral, la loi, la conscience, les vertus et le péché), avec ses versets de base dans Mémoriser.</li>
+</ul>
+<p class="date">28 novembre 2026</p>
+<ul>
+<li>Taille du texte : elle va maintenant jusqu’à 150 %, se règle aussi sans compte (« Connexion »), et vaut pour tout le site, Étude compris : un seul réglage partout.</li>
+<li>Accueil : les mots de la liturgie (le rang et la couleur du jour, les années A, B, C, paires et impaires, le psautier, l’Angélus, le jeûne et l’abstinence) s’expliquent d’un appui, le psautier se consulte en entier, ses quatre semaines office par office, les années A, B, C, paires et impaires se voient d’Avent en Avent, avec les dimanches et solennités de l’année et leur Évangile, et les livres que parcourt la première lecture en semaine, et l’intention de prière du pape pour le mois s’affiche avec le reste de la journée.</li>
+<li>Accueil : <strong>le saint ou la fête du jour</strong>, une courte notice avec une œuvre d’art qui le représente, à partir du lundi 30 novembre (saint André).</li>
+<li>Accueil : toucher la frise de l’année ouvre <strong>L’année liturgique</strong> : chaque temps expliqué, et un calendrier où chaque jour porte sa couleur et dit, d’un appui, à quoi il correspond.</li>
+<li>Accueil : les méditations précédentes se réécoutent pendant un an, rangées par mois avec leur date.</li>
+<li>Mémoriser : les blocs et leurs catégories s’affichent repliés ; on déplie ceux qu’on veut.</li>
+<li>Étude : le bouton du cours, sur un thème, ouvre la liste de ses cours ; chaque cours s’y rouvre là où on l’avait quitté, ou sur sa première leçon la première fois ; « Reprendre » donne le nom du dernier cours lu. Dans le sommaire, toucher une leçon y mène et referme le sommaire, et le chevron déplie ses parties. Les comptes de progression ne s’affichent plus, ni dans les cours ni dans le parcours.</li>
+<li>Nouvelle page <strong>Liturgie des Heures</strong> : chaque office du jour à prier (office des lectures, laudes, tierce, sexte, none, vêpres et complies), ouverte depuis l’accueil sur l’office du moment.</li>
+<li>Accueil : les lectures de la messe s’ouvrent dans leur traduction liturgique officielle, avec le refrain du psaume et l’acclamation de l’évangile.</li>
+</ul>
+<p class="date">27 novembre 2026</p>
+<ul>
+<li>Étude : dans le sommaire d’un cours, les leçons s’affichent repliées ; on les déplie une à une, ou toutes d’un coup.</li>
+<li>Étude : nouveau bloc de cours, <strong>La philosophie au service de la foi</strong> (la connaissance et la logique, l’être et ses principes, la personne humaine, Dieu connu par la raison, les philosophes et la foi), avec ses versets de base dans Mémoriser.</li>
+</ul>
+<p class="date">26 novembre 2026</p>
+<ul>
+<li>Étude : nouveau bloc de cours, <strong>Les Pères de l’Église</strong> (la patristique, les premiers témoins, les Pères d’Orient, les Pères d’Occident et saint Augustin), avec ses versets de base dans Mémoriser.</li>
+</ul>
+<p class="date">25 novembre 2026</p>
+<ul>
+<li>Étude : le parcours et les cours s’ouvrent plus vite ; ouvrir un cours ne télécharge plus que ce cours, et non tout son thème.</li>
+</ul>
+<p class="date">22 novembre 2026</p>
+<ul>
+<li>Étude : nouveau bloc de cours, <strong>La création et l’homme</strong> (la création, les anges et les démons, l’homme image de Dieu, le péché originel et le mystère du mal), avec ses versets de base dans Mémoriser.</li>
+<li>Étude : nouveau bloc de cours, <strong>Dieu un et trine</strong> (le Dieu unique, la Trinité révélée, le dogme trinitaire et la Trinité à l’œuvre), avec ses versets de base dans Mémoriser.</li>
+<li>Étude : nouveau bloc de cours, <strong>La vie spirituelle</strong> (la prière, l’ascèse et le combat spirituel, les étapes de la vie spirituelle et les grands maîtres spirituels), avec ses versets de base dans Mémoriser.</li>
+<li>Étude : nouveau bloc de cours, <strong>La vie de l’Église</strong> (le droit canonique, la catéchèse, la théologie pastorale et la mission), avec ses versets de base dans Mémoriser.</li>
+</ul>
+<p class="date">18 novembre 2026</p>
+<ul>
+<li>Lumen s’ouvre à tous, en version bêta.</li>
+<li>Étude : deux nouveaux blocs de cours, <strong>La liturgie et les sacrements</strong> et <strong>L’histoire de l’Église</strong>.</li>
+<li>Étude : chaque bloc du parcours dit si ses cours sont disponibles, en partie écrits ou à venir.</li>
+</ul>
+<p class="date">17 novembre 2026</p>
+<ul>
+<li>Étude : nouveau bloc de cours, <strong>La doctrine sociale de l’Église</strong>, avec ses versets de base dans Mémoriser.</li>
+<li>Étude : le parcours s’ouvre blocs repliés ; un clic sur un bloc le déroule.</li>
+<li>Étude : « Reprendre », en tête du parcours, rouvre le dernier cours là où vous l’aviez laissé.</li>
+<li>Étude : les cours s’ouvrent bien plus vite, et presque aussitôt la deuxième fois.</li>
+</ul>
+<p class="date">16 novembre 2026</p>
+<ul>
+<li>Accueil : une méditation chaque jour, à écouter ou à lire, et à réécouter pendant un mois.</li>
+<li>Étude : nouveau bloc de cours, <strong>Jésus-Christ</strong>.</li>
+<li>Chacun peut créer son compte, avec ses notes, son Mémoriser et sa progression, et le supprimer quand il le veut.</li>
+</ul>
+<p class="date">15 novembre 2026</p>
+<ul>
+<li>Étude : nouveaux blocs de cours, <strong>L’Esprit Saint et la grâce</strong> et <strong>Les fins dernières</strong>.</li>
+<li>Mémoriser : des versets de base à savoir par cœur, choisis pour chaque grand thème de la foi.</li>
+</ul>
+<p class="date">14 novembre 2026</p>
+<ul>
+<li>Nouvelle page Étude : le parcours « La foi catholique », avec les cours de ses premiers blocs, <strong>La Révélation et sa transmission</strong> et <strong>L’Écriture sainte</strong>.</li>
+</ul>
+
+</section>
+
+<section class="volet" id="a-venir" hidden>
+<ul>
+<li>Les vues d’ensemble en vidéo et en audio : pour chaque thème, une vidéo et un audio, à côté de son diagramme.</li>
+</ul>
+</section>
+</main>
+<script>
+/* l'onglet ouvert se lit dans l'adresse (#a-venir), pour qu'un lien puisse y mener */
+(function(){
+  var b=[].slice.call(document.querySelectorAll('.mode'));
+  function va(v){b.forEach(function(x){var on=x.getAttribute('data-v')===v;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false');document.getElementById(x.getAttribute('data-v')).hidden=!on;});}
+  b.forEach(function(x){x.addEventListener('click',function(){var v=x.getAttribute('data-v');va(v);history.replaceState(null,'',v==='nouveautes'?location.pathname:'#'+v);});});
+  if(location.hash==='#a-venir')va('a-venir');
+})();
+</script>
+</body>
+</html>

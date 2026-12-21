@@ -1,0 +1,35 @@
+# Les intentions de prière du pape, pour l'accueil : chaque semaine, le
+# robot regarde si la liste française de l'année en cours ou de la
+# suivante est parue sur le site du Réseau mondial de prière du pape, et la
+# range dans le coffre R2 (intentions/AAAA.json) quand il ne l'a pas
+# encore. Il tourne aussi quand son script change.
+name: Intentions du pape
+
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/intentions.yml', '.github/coffre/intentions.py']
+
+permissions:
+  contents: read
+
+env:
+  AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+  AWS_DEFAULT_REGION: auto
+  AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+  AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+
+jobs:
+  intentions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outil de lecture des PDF
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - name: Chercher les listes qui manquent
+        run: python3 .github/coffre/intentions.py

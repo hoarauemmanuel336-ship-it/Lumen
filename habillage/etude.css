@@ -1,0 +1,327 @@
+/* ════════════════════════════════════════════════════════════════════
+   LUMEN — HABILLAGE DE LA PAGE ÉTUDE
+   ════════════════════════════════════════════════════════════════════
+   Le parcours prend l'écran entier, sans barre (le bouton crème lui-même
+   vient de commun.css). Le bandeau du retour, de
+   la Bible et de l'IA flotte en bas à gauche, replié derrière trois points
+   (commun.css) ; le panneau de la Bible passe
+   au-dessus du plein écran.
+   ════════════════════════════════════════════════════════════════════ */
+html body.plein{overflow:hidden;overscroll-behavior:none}
+/* Sur ordinateur, la page autour du plein écran ne défile pas et ne
+   rebondit pas : le geste qui arrive au bout du parcours ou d'un cours
+   reste au cadre. */
+html:has(body.plein){overflow:hidden;overscroll-behavior:none}
+/* Sur écran tactile, c'est la page qui défile, pour que le navigateur du
+   téléphone range sa barre (pages/etude.js, « SUR TÉLÉPHONE, C'EST LA PAGE
+   QUI DÉFILE ») : le cadre visible prend la hauteur de son contenu, que le
+   script lui écrit, et les pages du choix des cours et des vues d'un thème
+   défilent avec la page. Elle ne défile plus tant que le sommaire d'un
+   cours est ouvert. */
+html.lv-dp:has(body.plein),html.lv-dp body.plein{overflow:visible}
+html.lv-dp:has(body.plein){scroll-behavior:auto}
+html.lv-dp.lv-dp-fige:has(body.plein){overflow:hidden}
+html.lv-dp body .res-plein.lv-dp-actif{position:absolute}
+/* la barre du haut d'un cours, dessinée hors du cours : un petit cadre fixé
+   en haut, sous le bandeau crème et les fenêtres ; son fond plein est celui
+   de la barre elle-même, dans son document ; elle s'efface en fondu sous le
+   sommaire ouvert */
+html body .lv-barre-f{position:fixed;top:0;left:0;width:100%;height:52px;border:0;z-index:200;display:block;background:transparent;
+  visibility:hidden;opacity:1;transition:opacity .2s}
+html body .lv-barre-f.on{visibility:visible}
+html body .lv-barre-f.on.sous{opacity:0;pointer-events:none}
+html.lv-dp body .et-choix{position:absolute;top:0;right:0;bottom:auto;left:0;min-height:100%;overflow:visible}
+html body.plein::after{content:none;display:none}
+html body.plein .nav-bas,html body.plein #bp-tab{visibility:hidden}
+html body .res-plein{position:fixed;top:0;left:0;width:100%;height:100%;height:100dvh;border:0;z-index:200;background:#000;display:block}
+html:root body .res-plein-x{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;cursor:pointer}
+html:root body .res-plein-x svg{display:block}
+html:root body .res-plein-acts{
+  position:fixed;z-index:201;display:flex;align-items:stretch;
+  left:max(16px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));
+  background:var(--h-or-plein);border-radius:999px;box-shadow:0 6px 22px rgba(0,0,0,.6);
+}
+/* pendant une vidéo, le bandeau monte en haut : la barre de lecture du
+   film est en bas (pages/etude.js, LES VIDÉOS) */
+html:root body.et-video .res-plein-acts{bottom:auto;top:calc(12px + env(safe-area-inset-top,0px))}
+html:root body .res-plein-acts .res-plein-x{position:static;box-shadow:none;border-radius:0}
+html:root body .res-plein-acts .res-plein-x:first-child{padding:10px 14px 10px 20px}
+html:root body .res-plein-acts .res-plein-bible{padding:10px 16px;position:relative}
+html:root body .res-plein-acts .res-plein-bible::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:rgba(0,0,0,.28)}
+/* le cercle de chargement couvre le cadre tant qu'il se construit, sous le
+   bandeau, qui reste à portée (pages/etude.js) */
+html body .et-charge{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;background:#000;opacity:1;visibility:visible;transition:opacity .35s ease,visibility 0s}
+html body .et-charge.fini{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .45s ease,visibility 0s .45s}
+html body .et-charge .lv-roue{width:28px;height:28px;animation:qcTourne .8s linear infinite,hVoile .4s ease .15s both}
+html body.plein #bp-voile{z-index:300}
+html body.plein #bp-pan{z-index:310}
+/* seule la moitié survolée s'éclaire */
+html:root body:not(#_):not(#_) .res-plein-acts>:first-child{border-radius:999px 0 0 999px}
+html:root body:not(#_):not(#_) .res-plein-acts>:last-child{border-radius:0 999px 999px 0}
+html:root body:not(#_):not(#_) .res-plein-acts>:is(.res-plein-x,.res-plein-bible){position:relative;transition:background .25s,box-shadow .3s}
+html:root body:not(#_):not(#_) .res-plein-acts>:is(.res-plein-x,.res-plein-bible):is(:hover,:focus-visible){z-index:1;background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
+html:root body:not(#_):not(#_) .res-plein-acts>:is(.res-plein-x:hover+.res-plein-bible,.res-plein-bible:hover)::before{opacity:0}
+html:root body:not(#_):not(#_) .res-plein-acts>.res-plein-bible:hover+.res-plein-bible::before{opacity:0}
+
+/* Le mot bref d'Étude (un lien vers un cours pas encore écrit) : une
+   fenêtre du site en petit, posée en bas de l'écran, qui s'efface seule. */
+.et-avis{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));z-index:300;
+  transform:translate(-50%,8px);opacity:0;visibility:hidden;pointer-events:none;
+  width:max-content;max-width:calc(100vw - 40px);padding:12px 20px;background:#000;color:rgba(255,255,255,.88);
+  box-shadow:inset 0 0 0 .5px rgba(230,208,160,.45);
+  clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%);
+  font-family:'EB Garamond',Georgia,serif;font-size:17px;letter-spacing:.01em;text-align:center;
+  transition:opacity .25s,transform .25s,visibility 0s .25s}
+.et-avis.vu{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .25s,transform .25s}
+@media (prefers-reduced-motion:reduce){.et-avis,.et-avis.vu{transition:none;transform:translate(-50%,0)}}
+
+/* ── LE CHOIX DES COURS D'UN THÈME, À L'ALLURE DU PARCOURS ──
+   Polices et formes du parcours : Inter pour les titres, JetBrains Mono
+   pour les numéros, une bannière à coins d'équerre, des cartes au filet
+   très fin. Comme dans les diagrammes, seul un cadre posé à côté d'un
+   autre sur la même ligne a le coin coupé : ces cartes, chacune seule sur
+   sa ligne, ont des angles droits. Les couleurs restent celles du site :
+   le noir, et la crème (--a) pour les numéros et les accents (Emmanuel :
+   « ne change pas les couleurs »). La carte n'a pas de chevron : elle se
+   touche en entier. Au survol, son fond s'éclaire à peine, sans trait à gauche
+   (Emmanuel : pas de trait de sélection). */
+@font-face{font-family:'LV Inter';font-weight:400;font-display:block;src:url(/polices-cours/f011d7daa4fc8148dd4cb766.woff2) format('woff2')}
+@font-face{font-family:'LV Inter';font-weight:700;font-display:block;src:url(/polices-cours/6d64d0d5c48af00f7a8eb1fc.woff2) format('woff2')}
+@font-face{font-family:'LV Mono';font-weight:700;font-display:block;src:url(/polices-cours/6b93881df161823846e2be90.woff2) format('woff2')}
+html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(--h-or,#e6d0a0);overflow-y:auto;-webkit-overflow-scrolling:touch;color:#fff;
+  --fs:'LV Inter','Inter','Helvetica Neue',Arial,sans-serif;--fm:'LV Mono','JetBrains Mono',ui-monospace,Menlo,monospace}
+.et-choix-in{max-width:860px;margin:0 auto;padding:clamp(32px,7vh,72px) 24px 120px;font-family:var(--fs)}
+.et-ban{position:relative;padding:40px 28px 34px;text-align:center}
+.et-bc{position:absolute;width:16px;height:16px;border:0 solid rgba(255,255,255,.3);pointer-events:none}
+.et-bc.tl{top:0;left:0;border-top-width:1px;border-left-width:1px}
+.et-bc.tr{top:0;right:0;border-top-width:1px;border-right-width:1px}
+.et-bc.bl{bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}
+.et-bc.br{bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
+.et-choix-t{margin:0;font-family:var(--fs);font-weight:700;font-size:clamp(22px,4.2vw,30px);line-height:1.25;text-transform:uppercase;letter-spacing:.16em;color:#fff}
+.et-ban-d{max-width:620px;margin:18px auto 0;text-align:justify;hyphens:auto;-webkit-hyphens:auto;font-family:var(--fs);font-size:16px;line-height:1.6;color:rgba(255,255,255,.7)}
+.et-choix-l{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.et-choix-l a{display:flex;align-items:center;gap:18px;padding:18px 20px;text-decoration:none;color:#fff;background:#000;
+  box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04);transition:box-shadow .25s,background .25s;-webkit-tap-highlight-color:transparent}
+.et-choix-c{flex:none;min-width:3.4em;font-family:var(--fm);font-size:13px;font-weight:700;color:var(--a)}
+.et-choix-x{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.et-choix-n{font-family:var(--fs);font-size:19px;font-weight:700;line-height:1.35;letter-spacing:.03em;transition:text-shadow .25s}
+.et-choix-d{font-family:var(--fs);font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.55)}
+@media (hover:hover) and (pointer:fine){
+  .et-choix-l a:hover{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
+}
+.et-choix-l a:active{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25)}
+.et-choix-l a:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+@media (max-width:640px){
+  .et-choix-in{padding:28px 16px 110px}
+  .et-ban{padding:34px 18px 28px}
+  .et-ban-d{margin-top:14px;font-size:15px}
+  .et-choix-l a{gap:12px;padding:16px 14px}
+  .et-choix-c{min-width:3em;font-size:12px}
+  .et-choix-n{font-size:17px}
+  .et-choix-d{font-size:14.5px}
+}
+
+/* ── LES SECTIONS DU CHOIX ──
+   Les cours d'un thème qui en a beaucoup se rangent en sections repliables
+   (voir LES SECTIONS DU CHOIX dans pages/etude.js). Chaque section, seule
+   sur sa ligne, a des angles droits ; son numéro et son chevron ouvert
+   prennent la crème. Elle se déroule en 0,4 s et se replie en 0,3 s. La
+   flèche « tout ouvrir ou tout replier » reprend, dans la bannière du
+   titre, la place, la taille et le mouvement de celle du parcours. */
+.et-glb{position:absolute;top:16px;right:16px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;font-family:var(--fm);font-size:60px;line-height:1;color:rgba(255,255,255,.45);cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transform:rotate(90deg);transition:transform .3s,color .25s,text-shadow .25s}
+.et-glb.up{transform:rotate(-90deg)}
+.et-glb~.et-choix-t{padding:0 48px}
+.et-ban+.et-sec{margin-top:28px}
+.et-choix-l+.et-sec{margin-top:20px}
+.et-sec+.et-choix-l{margin-top:20px}
+.et-sec{margin:12px 0 0}
+.et-sec-h{display:flex;align-items:center;gap:16px;width:100%;padding:20px 18px 20px 20px;background:#000;border:0;color:#fff;text-align:left;cursor:pointer;
+  box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04);transition:box-shadow .25s,background .25s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.et-sec-n{flex:none;font-family:var(--fm);font-size:12px;font-weight:700;line-height:1.4;padding:3px 8px;color:var(--a);box-shadow:inset 0 0 0 1px var(--a)}
+.et-sec-t{flex:1;min-width:0;font-family:var(--fs);font-size:18px;font-weight:700;line-height:1.3;text-transform:uppercase;letter-spacing:.1em}
+.et-sec-c{flex:none;font:700 11px/1 var(--fm);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.et-sec-v{flex:none;font:400 22px/1 var(--fm);color:rgba(255,255,255,.6);transition:transform .35s cubic-bezier(.2,.7,.3,1),color .25s}
+.et-sec.on .et-sec-v{transform:rotate(90deg);color:var(--a)}
+.et-sec.on .et-sec-h{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25)}
+.et-sec-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s cubic-bezier(.4,0,1,1)}
+.et-sec.on .et-sec-b{grid-template-rows:1fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.3,1)}
+.et-sec-bi{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .3s}
+.et-sec.on .et-sec-bi{visibility:visible;transition:visibility 0s}
+.et-sec-bi .et-choix-l{margin:12px 0 4px 22px}
+@media (hover:hover) and (pointer:fine){
+  .et-sec-h:hover{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
+  .et-glb:hover{color:#fff;text-shadow:0 0 12px rgba(255,255,255,.4)}
+}
+.et-sec-h:focus-visible,.et-glb:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+@media (max-width:640px){
+  .et-glb{width:44px;height:44px;top:12px;right:12px;font-size:40px}
+  .et-glb~.et-choix-t{padding:0 52px}
+  .et-sec-h{gap:12px;padding:18px 12px 18px 14px}
+  .et-sec-t{font-size:15.5px;letter-spacing:.06em}
+  .et-sec-c{display:none}
+  .et-sec-bi .et-choix-l{margin-left:12px}
+}
+
+/* ── LA PAGE DES VUES D'UN THÈME ──
+   Dans l'onglet « Vues d'ensemble » du parcours, la caméra d'un thème
+   ouvre cette page, comme le mortier des cours ouvre le choix des cours :
+   chaque vue du thème, avec son diagramme, sa vidéo et son audio (Emmanuel :
+   « une fois sur le thème on peut choisir diagramme ou vidéo ») ; ce qui
+   n'est pas encore fait reste éteint, avec « à venir ». Chaque vue, seule sur sa ligne, a des
+   angles droits, comme les cartes du choix des cours. Sa bannière est
+   celle du choix des cours, titre blanc compris. Les boutons « Diagramme »,
+   « Vidéo » et « Audio » sont blancs, non crème (Emmanuel : « ça doit être
+   blanc, pas couleur d'accent ») ; au survol, ils se remplissent de blanc. */
+.et-vpl{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.et-vp{display:flex;align-items:center;gap:18px;padding:18px 20px;background:#000;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04)}
+.et-vp-x{flex:1;min-width:0;display:flex;align-items:baseline;gap:16px}
+.et-vp-c{flex:none;min-width:3.4em;font-family:var(--fm);font-size:13px;font-weight:700;color:var(--a)}
+.et-vp-tx{min-width:0;display:flex;flex-direction:column;gap:5px}
+.et-vp-n{font-family:var(--fs);font-size:19px;font-weight:700;line-height:1.35;letter-spacing:.03em}
+.et-vp-d{font-family:var(--fs);font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.55)}
+.et-vp.avenir .et-vp-n{color:rgba(255,255,255,.55)}
+.et-vp-bs{flex:none;display:flex;gap:8px}
+.et-vp-b{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;font-family:var(--fm);font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#fff;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.6);transition:background .25s,color .25s;-webkit-tap-highlight-color:transparent}
+.et-vp-b svg{flex:none}
+.et-vp-b.off{color:rgba(255,255,255,.3);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.18);cursor:default}
+.et-vp-b em{font-style:normal;font-size:9px;letter-spacing:.12em;color:rgba(255,255,255,.3)}
+@media (hover:hover) and (pointer:fine){a.et-vp-b:hover{background:#fff;color:#000}}
+a.et-vp-b:focus-visible{outline:1px solid #fff;outline-offset:2px}
+/* La page d'écoute d'un audio (pages/etude.js, LES AUDIOS) : le lecteur de la
+   méditation du jour, le rond crème qui lance la voix entre les deux sauts
+   de partie, la piste marquée à chaque partie et les minutes, avec le nom
+   de la partie en cours entre les deux ; dessous, la liste des parties,
+   dont celle qu'on écoute prend la crème. La bannière est celle du choix
+   des cours et de la page des vues (Emmanuel : « ce cadre doit être
+   constant avec diagramme et cours »), avec le seul titre, en blanc : la
+   description du thème reste à la page des vues, où l'on choisit
+   diagramme, vidéo ou audio (Emmanuel : « là où il y a l'audio on est
+   juste censé avoir le titre »). */
+.et-au-lect{display:flex;align-items:center;gap:12px;margin:30px 0 0}
+.et-au-jouer{flex:none;display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;padding:0 0 0 2px;border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf);color:#000;cursor:pointer;transition:background .25s,box-shadow .3s,transform .2s;-webkit-tap-highlight-color:transparent}
+.et-au-jouer svg{width:19px;height:19px}
+.et-aup.joue .et-au-jouer{padding:0}
+@media (hover:hover) and (pointer:fine){.et-au-jouer:hover{background:color-mix(in srgb,var(--a) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--a) 85%,transparent)}}
+.et-au-jouer:focus-visible{outline:1px solid var(--a);outline-offset:3px}
+.et-au-jouer:active{transform:scale(.96)}
+.et-au-ic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0;border:0;background:none;color:rgba(255,255,255,.8);cursor:pointer;text-decoration:none;transition:color .25s;-webkit-tap-highlight-color:transparent}
+.et-au-tele{border:1px solid rgba(255,255,255,.22);width:44px;height:44px;margin-left:4px}
+@media (hover:hover) and (pointer:fine){.et-au-ic:hover{color:var(--a)}.et-au-tele:hover{border-color:var(--a)}}
+.et-au-ic:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+.et-au-piste{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;margin-left:6px}
+.et-au-bw{position:relative;padding:8px 0;margin:-8px 0;touch-action:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.et-au-mq{position:absolute;left:calc(var(--au-pouce,13px)/2);right:calc(var(--au-pouce,13px)/2);top:50%;height:9px;margin-top:-4.5px;pointer-events:none}
+.et-au-mq i{position:absolute;top:0;width:1px;height:9px;background:rgba(255,255,255,.4)}
+.et-au-bul{position:absolute;bottom:calc(100% + 12px);left:0;transform:translateX(-50%);padding:4px 9px;background:#000;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.88);font-family:var(--fm);font-size:12px;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap;opacity:0;transition:opacity .15s;pointer-events:none;z-index:3}
+.et-au-bul.nom{font-family:var(--fs);font-size:13.5px;color:var(--a)}
+.et-au-bul.vu{opacity:1}
+.et-au-barre{position:relative;display:block;width:100%;min-width:0;height:24px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;pointer-events:none;--au-p:0%;--au-pouce:13px}
+.et-au-barre::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,var(--h-or-plein,#efe6cf) var(--au-p),rgba(255,255,255,.18) var(--au-p))}
+.et-au-barre::-moz-range-track{height:3px;background:rgba(255,255,255,.18)}
+.et-au-barre::-moz-range-progress{height:3px;background:var(--h-or-plein,#efe6cf)}
+.et-au-barre::-webkit-slider-thumb{-webkit-appearance:none;width:var(--au-pouce);height:var(--au-pouce);margin-top:calc((3px - var(--au-pouce))/2);border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf);transition:transform .15s}
+.et-au-barre::-moz-range-thumb{width:var(--au-pouce);height:var(--au-pouce);border:0;border-radius:50%;background:var(--h-or-plein,#efe6cf);transition:transform .15s}
+.et-au-bw.tient .et-au-barre::-webkit-slider-thumb{transform:scale(1.25)}
+.et-au-bw.tient .et-au-barre::-moz-range-thumb{transform:scale(1.25)}
+@media (pointer:coarse){.et-au-barre{--au-pouce:18px}.et-au-bw{padding:12px 0;margin:-12px 0}}
+.et-au-barre:focus-visible{outline:none}
+.et-au-barre:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(255,255,255,.18)}
+.et-au-temps{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.et-au-t{font-family:var(--fm);font-size:12px;color:rgba(255,255,255,.5);font-variant-numeric:tabular-nums;white-space:nowrap}
+.et-au-nom{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;text-align:center;font-family:var(--fs);font-size:13.5px;color:var(--a)}
+.et-au-rep{margin:18px 0 0;font-family:var(--fs);font-size:calc(14.5px*var(--lvz,1));color:rgba(255,255,255,.6);text-align:center}
+.et-au-rep[hidden]{display:none}
+/* l'attente : un anneau fin qui tourne autour du rond de lecture quand la
+   voix devrait avancer et n'avance plus (pages/etude.js, « l'attente et
+   l'erreur ») ; l'erreur : le message qui propose de réessayer */
+.et-au-jouer{position:relative}
+.et-au-jouer::after{content:'';position:absolute;inset:-6px;border-radius:50%;border:1.5px solid rgba(255,255,255,.14);border-top-color:var(--a);opacity:0;transition:opacity .15s;pointer-events:none}
+.et-aup.attend .et-au-jouer::after{opacity:1;transition:opacity .25s;animation:etAuTourne .8s linear infinite}
+@media (prefers-reduced-motion:reduce){.et-aup.attend .et-au-jouer::after{animation-duration:2.4s}}
+@keyframes etAuTourne{to{transform:rotate(360deg)}}
+.et-au-err{margin:18px 0 0;text-align:center}
+.et-au-err[hidden]{display:none}
+.et-au-err button{padding:10px 18px;border:1px solid rgba(255,255,255,.3);background:#000;color:rgba(255,255,255,.88);font-family:var(--fs);font-size:calc(14.5px*var(--lvz,1));line-height:1.45;cursor:pointer;transition:color .25s,border-color .25s;-webkit-tap-highlight-color:transparent}
+@media (hover:hover) and (pointer:fine){.et-au-err button:hover{color:var(--a);border-color:var(--a)}}
+.et-au-err button:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+.et-au-debut{margin-left:6px;padding:0;border:0;background:none;font:inherit;color:var(--a);cursor:pointer}
+.et-au-debut::after{content:' ›'}
+.et-au-pl{list-style:none;margin:34px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.et-au-p{display:flex;align-items:baseline;gap:18px;width:100%;padding:14px 18px;border:0;background:#000;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04);color:#fff;text-align:left;cursor:pointer;transition:background .25s,box-shadow .25s;-webkit-tap-highlight-color:transparent}
+.et-au-pc{flex:none;min-width:3.6em;font-family:var(--fm);font-size:12.5px;font-weight:700;color:rgba(255,255,255,.45);font-variant-numeric:tabular-nums}
+.et-au-pn{flex:1;min-width:0;font-family:var(--fs);font-size:calc(17px*var(--lvz,1));font-weight:700;line-height:1.35;letter-spacing:.02em}
+.et-au-p.ici{box-shadow:inset 0 0 0 .5px var(--a)}
+.et-au-p.ici .et-au-pc,.et-au-p.ici .et-au-pn{color:var(--a)}
+@media (hover:hover) and (pointer:fine){.et-au-p:hover{background:rgba(255,255,255,.045)}}
+.et-au-p:focus-visible{outline:1px solid var(--a);outline-offset:2px}
+/* le texte qui suit la voix : une seule ligne sous le lecteur, comme un
+   sous-titre ; sa hauteur est tenue d'avance pour que rien ne saute */
+.et-au-ligne{margin:22px 0 0;height:1.55em;line-height:1.55;overflow:hidden;white-space:nowrap;text-align:center;
+  font-family:var(--h-texte,'Literata',Georgia,serif);font-size:calc(17px*var(--lvz,1));color:rgba(255,255,255,.46)}
+.et-au-ligne[hidden]{display:none}
+.et-au-ligne .mw{cursor:pointer;transition:color .25s ease}
+.et-au-ligne .mw.dit{color:rgba(255,255,255,.94)}
+.et-au-ligne .it{font-style:italic}
+.et-au-ligne .ref{font-weight:700}
+@media (max-width:640px){.et-au-ligne{margin-top:18px;font-size:calc(15.5px*var(--lvz,1))}}
+/* le plein écran : la phrase que dit la voix en gros plan sur le noir, sur
+   plusieurs lignes, le lecteur en bas ;
+   la bannière, la reprise et la liste des parties s'effacent */
+.et-au-plein[hidden]{display:none}
+.et-aup.plein,html.lv-dp body .et-aup.plein{position:fixed;inset:0;bottom:0;min-height:0;z-index:2000;overflow:hidden;background:#0a0a0a}
+/* sur l'iPhone, la longueur de plus que le doigt fait défiler pour ranger
+   la barre du navigateur ; le plein écran reste fixe par-dessus */
+.et-au-glisse{display:block;height:calc(100lvh + 240px);pointer-events:none}
+.et-aup.plein .et-choix-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;max-width:none;margin:0;padding:24px max(28px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left))}
+.et-aup.plein .et-ban,.et-aup.plein .et-au-rep,.et-aup.plein .et-au-pl,.et-aup.plein .et-au-tele{display:none!important}
+.et-au-phrase{display:none}
+.et-aup.plein .et-au-ligne{display:none}
+.et-aup.plein .et-au-phrase{display:block;position:absolute;left:50%;top:44%;width:min(88vw,22em);margin:0;transform:translate(-50%,-50%);text-align:center;font-family:var(--h-texte,'Literata',Georgia,serif);font-size:clamp(26px,3.5vw,54px);line-height:1.38;color:rgba(255,255,255,.34);-webkit-hyphens:none;hyphens:none}
+.et-aup.plein .et-au-phrase[hidden]{display:none}
+.et-aup.plein .et-au-phrase .mw{cursor:pointer;transition:color .25s ease}
+.et-aup.plein .et-au-phrase .mw.dit{color:#fff}
+.et-aup.plein .et-au-phrase .it{font-style:italic}
+.et-aup.plein .et-au-phrase .ref{font-weight:700}
+.et-aup.plein .et-au-lect{width:min(100%,900px);margin:0 auto;zoom:1}
+.et-aup.plein .et-au-lect,.et-aup.plein .et-au-err{transition:opacity .5s ease}
+.et-aup.plein.calme .et-au-lect,.et-aup.plein.calme .et-au-err{opacity:0;pointer-events:none}
+.et-aup.plein.calme{cursor:none}
+@media (max-width:640px){.et-aup.plein .et-au-phrase{top:42%;width:calc(100vw - 40px);font-size:clamp(21px,6vw,29px)}}
+/* un téléphone tenu à l'horizontale : peu de hauteur, la phrase se fait un peu plus petite et monte, pour ne jamais toucher le lecteur */
+@media (orientation:landscape) and (max-height:500px){.et-aup.plein .et-au-phrase{top:40%;width:min(82vw,26em);font-size:clamp(20px,3.3vw,28px)}}
+/* le bouton du téléchargement : une coche crème quand l'audio est gardé sur
+   l'appareil, un anneau qui se remplit pendant qu'il se met de côté ; la
+   feuille des deux choix est celle du site (habillage/commun.css), posée ici
+   au-dessus de la page d'écoute */
+.et-au-tele{position:relative}
+.et-au-coche{position:absolute;right:-7px;top:-7px;display:none;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--h-or-plein,#efe6cf);color:#000}
+.et-au-coche svg{width:11px;height:11px;stroke-width:2.6}
+.et-aup.garde .et-au-coche{display:inline-flex}
+.et-aup.charge .et-au-tele::after{content:'';position:absolute;inset:-4px;border-radius:2px;background:conic-gradient(var(--a) var(--au-g,0%),rgba(255,255,255,.12) 0);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);padding:2px;pointer-events:none}
+html body .et-au-fen{position:fixed;inset:0;z-index:400;display:none;align-items:center;justify-content:center}
+html body .et-au-fen.on{display:flex}
+@media (min-width:721px) and (not (pointer:coarse)){html body .et-au-fen>.modal{zoom:1.1}}
+/* sur ordinateur, le lecteur et la liste des parties sont à 110 %, la taille
+   du lecteur de la méditation sur l'accueil : une page de vie du site, non
+   une longue lecture (CLAUDE.md, « Taille du texte et zoom ») ; jamais sur
+   téléphone. La bannière n'est pas zoomée, pour garder la taille et la place
+   de celle du choix des cours et de la page des vues ; le reste, en largeur
+   automatique, garde la même largeur à l'écran que la bannière. */
+@media (min-width:721px) and (not (pointer:coarse)){.et-aup .et-ban~*{zoom:1.1}}
+@media (max-width:640px){
+  .et-au-lect{flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:24px}
+  .et-au-piste{order:5;flex:1 0 100%;margin:8px 0 0}
+  .et-au-jouer{width:62px;height:62px}
+  .et-au-ic{width:48px;height:48px}
+  .et-au-p{gap:12px;padding:13px 14px}
+  .et-au-pn{font-size:calc(16px*var(--lvz,1))}
+}
+@media (max-width:640px){
+  .et-vp{flex-direction:column;align-items:stretch;gap:14px;padding:16px 14px}
+  .et-vp-x{gap:12px}
+  .et-vp-c{min-width:3em;font-size:12px}
+  .et-vp-n{font-size:17px}
+  .et-vp-d{font-size:14.5px}
+  .et-vp-bs{flex-wrap:wrap}
+  .et-vp-b{flex:1;justify-content:center;padding:12px}
+}

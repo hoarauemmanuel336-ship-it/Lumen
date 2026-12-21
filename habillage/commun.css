@@ -1,0 +1,1504 @@
+/* ════════════════════════════════════════════════════════════════════
+   LUMEN — HABILLAGE COMMUN
+   ════════════════════════════════════════════════════════════════════
+   L'apparence du site. Deux couleurs seulement : le noir, couleur
+   principale, et la crème de l'accent (--or), qui joue le rôle de la
+   lumière. Toutes les nuances (surfaces, filets, lueurs) se tirent de ces
+   deux-là : changer l'accent dans contenu/settings.json fait suivre tout
+   le site.
+
+   Les polices : une police par rôle, les mêmes que dans les skills
+   d'Emmanuel :
+   · Literata pour le texte qu'on lit longtemps (la Bible, les cours,
+     les notes, les versets cités) ;
+   · EB Garamond pour ce qui se touche et ce qui informe (boutons,
+     navigation, états, dates, libellés, sous-titres de section) ;
+   · Cormorant Garamond pour les titres ;
+   · L'accent ne sert qu'à ce qui compte : l'action principale, l'endroit
+     où l'on se trouve, ce qui est choisi.
+
+   Formes : surfaces et fenêtres à angles droits, boutons crème aux coins
+   arrondis (12 px seuls, 14 px en bandeau), filets très fins teintés de
+   crème. La profondeur vient de la lumière (une lueur crème très douce),
+   jamais d'ombres grises.
+
+   Ce fichier est posé en dernier dans chaque page : il a le dernier mot.
+   Chaque page reçoit ensuite sa propre feuille (habillage/<page>.css).
+   ════════════════════════════════════════════════════════════════════ */
+
+/* ── 0. LES POLICES ──
+   Les trois polices sont servies par le site lui-même (dossier polices/) :
+   rien ne vient de Google, et tout reste lisible hors connexion. Chacune
+   est « variable » : un seul fichier porte toutes ses graisses. Chaque
+   police n'est téléchargée que pour les alphabets que la page contient
+   vraiment (latin, latin étendu, grec). Toutes sont en « block » : le
+   texte attend, invisible, sa vraie police au lieu de paraître dans une
+   police de secours puis de changer sous les yeux (Emmanuel : « on voit
+   les polices se mettre à jour ») ; la fabrication fait précharger, dans
+   la tête de chaque page, celles de son premier écran, pour que l'attente
+   soit courte.
+   · Literata, la lecture, avec ses tailles optiques (elle affine son dessin
+     en grand et l'épaissit en petit). Elle est ramenée à 92,7 % : à taille
+     écrite égale, elle occupe la place d'EB Garamond, si bien que les
+     tailles du site valent pour les deux.
+   · EB Garamond, l'interface.
+   · Cormorant Garamond, les titres ; ses graisses commencent à 400, pour
+     qu'un titre demandé plus fin garde son dessin habituel. */
+@font-face{font-family:'Literata';font-style:normal;font-weight:200 900;font-display:block;size-adjust:92.7%;src:url(/polices/literata-latin-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Literata';font-style:italic;font-weight:200 900;font-display:block;size-adjust:92.7%;src:url(/polices/literata-latin-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Literata';font-style:normal;font-weight:200 900;font-display:block;size-adjust:92.7%;src:url(/polices/literata-latin-ext-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Literata';font-style:italic;font-weight:200 900;font-display:block;size-adjust:92.7%;src:url(/polices/literata-latin-ext-italic.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Literata';font-style:normal;font-weight:200 900;font-display:block;size-adjust:92.7%;src:url(/polices/literata-greek-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Literata';font-style:italic;font-weight:200 900;font-display:block;size-adjust:92.7%;src:url(/polices/literata-greek-italic.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Literata';font-style:normal;font-weight:200 900;font-display:block;size-adjust:92.7%;src:url(/polices/literata-greek-ext-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Literata';font-style:italic;font-weight:200 900;font-display:block;size-adjust:92.7%;src:url(/polices/literata-greek-ext-italic.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 800;font-display:block;src:url(/polices/eb-garamond-latin-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400 800;font-display:block;src:url(/polices/eb-garamond-latin-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 800;font-display:block;src:url(/polices/eb-garamond-latin-ext-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400 800;font-display:block;src:url(/polices/eb-garamond-latin-ext-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 800;font-display:block;src:url(/polices/eb-garamond-greek-normal.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400 800;font-display:block;src:url(/polices/eb-garamond-greek-italic.woff2) format('woff2');unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 800;font-display:block;src:url(/polices/eb-garamond-greek-ext-normal.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400 800;font-display:block;src:url(/polices/eb-garamond-greek-ext-italic.woff2) format('woff2');unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:block;src:url(/polices/cormorant-garamond-latin-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400 700;font-display:block;src:url(/polices/cormorant-garamond-latin-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:block;src:url(/polices/cormorant-garamond-latin-ext-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400 700;font-display:block;src:url(/polices/cormorant-garamond-latin-ext-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+/* ── 1. LES JETONS ── */
+:root{
+  /* les deux couleurs */
+  --h-or:var(--or,#e6d0a0);
+  /* la crème des surfaces pleines (boutons, bandeaux, bouton de lecture,
+     case de la semaine…) reste la crème claire d'origine : sur une grande
+     surface remplie, la crème soutenue tirerait sur le beige (Emmanuel :
+     « pour ce genre de choses, il faut les garder tels quels ») ; textes,
+     traits et petits repères prennent la crème soutenue (--h-or) */
+  --h-or-plein:#efe6cf;
+  /* la crème forte des éléments crème moyens et grands (étiquettes
+     encadrées, titres et chiffres d'Étude) : la crème d'accent y paraîtrait
+     presque blanche (Emmanuel : « il faut augmenter un peu la couleur ») ;
+     les petits éléments gardent --h-or */
+  --h-or-fort:#d3ae6a;
+
+  /* surfaces : du noir, teinté d'une pointe de crème à mesure qu'elles
+     s'élèvent */
+  --h-s1:color-mix(in srgb,var(--h-or) 4%,#000);
+  --h-s2:color-mix(in srgb,var(--h-or) 7%,#030303);
+  --h-s3:color-mix(in srgb,var(--h-or) 11%,#050505);
+  --h-s4:color-mix(in srgb,var(--h-or) 16%,#070707);
+
+  /* filets */
+  --h-l1:color-mix(in srgb,var(--h-or) 10%,transparent);
+  --h-l2:color-mix(in srgb,var(--h-or) 18%,transparent);
+  --h-l3:color-mix(in srgb,var(--h-or) 32%,transparent);
+
+  /* texte */
+  --h-t1:#fff;
+  --h-t2:rgba(255,255,255,.78);
+  --h-t3:rgba(255,255,255,.58);
+  --h-t4:rgba(255,255,255,.4);
+
+  /* lumière */
+  /* les fonds éclairés partent de la crème claire, comme les surfaces
+     pleines : tirés de la crème soutenue, ils prendraient une teinte dorée */
+  --h-voile:color-mix(in srgb,var(--h-or-plein) 8%,transparent);
+  --h-voile-fort:color-mix(in srgb,var(--h-or-plein) 14%,transparent);
+  --h-lueur:0 0 0 1px var(--h-l2),0 22px 60px -30px color-mix(in srgb,var(--h-or) 38%,transparent);
+  --h-ombre:0 30px 80px -20px rgba(0,0,0,.85),0 0 0 1px var(--h-l2);
+
+  /* polices */
+  --h-ui:'EB Garamond',Georgia,serif;
+  --h-titre:'Cormorant Garamond',Georgia,serif;
+  --h-texte:'Literata',Georgia,serif;
+
+  /* rayons */
+  --h-r2:0;
+
+  /* mouvement */
+  --h-doux:cubic-bezier(.22,.8,.26,1);
+
+  /* les noms de couleurs employés dans les pages suivent ces jetons :
+     toutes les règles des pages prennent les mêmes nuances */
+  --encre:#000;
+  --encre-2:var(--h-s1);
+  --filet:var(--h-l1);
+  --filet-f:var(--h-l1);
+  --filet-fort:var(--h-l2);
+  --surv:var(--h-voile);
+  --pa:var(--h-t2);
+  --pa2:var(--h-t3);
+  --parchemin:#fff;
+  --parchemin-att:var(--h-t2);
+  --display:var(--h-titre);
+  --serif:var(--h-ui);   /* le fond de page reste en Garamond : seule la lecture passe en Literata */
+  --or-pale:color-mix(in srgb,var(--h-or) 55%,#fff);
+}
+
+/* ── 2. LE FOND ET LE TEXTE ── */
+html{background:#000;color-scheme:dark}
+html body{overflow-x:clip;background:#000;color:#fff;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+::selection{background:var(--sel,color-mix(in srgb,var(--h-or) 50%,transparent));color:#000}
+
+/* focus clavier : un anneau de lumière, net */
+html body :is(a,button,[role="button"],[tabindex],summary):focus-visible{outline:2px solid color-mix(in srgb,var(--h-or) 70%,transparent);outline-offset:3px}
+
+/* barres de défilement : fines, crème discrète */
+html{scrollbar-color:color-mix(in srgb,var(--h-or) 28%,transparent) #000}
+*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--h-or) 28%,transparent) transparent}
+::-webkit-scrollbar{width:10px;height:10px;background:transparent}
+::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--h-or) 28%,transparent);background-clip:content-box;border:3px solid transparent;border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb,var(--h-or) 50%,transparent);background-clip:content-box}
+
+/* ════════════════════════════════════════════════════════════════════
+   3. LA BARRE DU HAUT
+   La seule description de la barre : la fabrication n'en écrit aucune
+   autre. Un fond noir plein, pour que le texte qui défile dessous ne se
+   lise pas à travers ; la barre a la largeur des pages. À gauche, la croix
+   et le nom ; à droite, les cinq lieux du site, la recherche, l'IA et le
+   compte. Rien n'y est encadré
+   (choix d'Emmanuel) : ni fond ni cadre autour des lieux ou des icônes ;
+   l'endroit où l'on se trouve est souligné d'un trait crème.
+   La poignée qui range la barre se tient juste après le nom.
+   ════════════════════════════════════════════════════════════════════ */
+html body header{
+  position:sticky;top:0;z-index:50;
+  background:#000;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+  border-bottom:1px solid var(--h-l1);
+}
+html body header .barre{
+  max-width:1080px;margin:0 auto;padding:10px 32px;
+  display:flex;align-items:center;gap:10px;line-height:1.2;height:auto;
+}
+html body header .barre .logo{
+  display:inline-flex;align-items:center;gap:13px;text-decoration:none;border:0;
+  font-family:var(--h-titre);font-weight:500;font-size:23px;line-height:1;
+  letter-spacing:.32em;text-transform:uppercase;color:#fff;padding:6px 0 6px 2px;
+  transition:color .3s;
+}
+/* la croix devant le nom : un petit trait de lumière */
+html body header .barre .logo::before{
+  content:'';flex:none;width:13px;height:22px;
+  background:var(--h-or);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 132'%3E%3Cpolygon points='34.5,40 37.5,40 41,2 31,2'/%3E%3Cpolygon points='34.5,40 37.5,40 41,130 31,130'/%3E%3Cpolygon points='36,38.5 36,41.5 2,45 2,35'/%3E%3Cpolygon points='36,38.5 36,41.5 70,45 70,35'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 132'%3E%3Cpolygon points='34.5,40 37.5,40 41,2 31,2'/%3E%3Cpolygon points='34.5,40 37.5,40 41,130 31,130'/%3E%3Cpolygon points='36,38.5 36,41.5 2,45 2,35'/%3E%3Cpolygon points='36,38.5 36,41.5 70,45 70,35'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 0 6px color-mix(in srgb,var(--h-or) 60%,transparent));
+}
+html body header .barre .logo:hover{color:var(--h-or)}
+
+/* la poignée : discrète, sans cadre */
+html body .barre-poignee{
+  display:flex;align-items:center;justify-content:center;
+  padding:0;border:0;line-height:0;cursor:pointer;
+  -webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;
+  width:40px;height:40px;margin:0 auto 0 2px;border-radius:0;
+  color:var(--h-t2);background:none;transition:color .3s,background .3s;
+}
+html body .barre-poignee:hover,html body .barre-poignee:focus-visible{color:var(--h-or);background:none}
+html body .barre-poignee svg{display:block;margin:0 auto;width:22px;height:8px;transition:transform .3s}
+
+/* les lieux */
+html body header nav.menu{
+  display:flex;align-items:center;gap:22px;margin:0 0 0 auto;justify-self:auto;
+  grid-column:auto;grid-row:auto;
+}
+html body header nav.menu a{
+  position:relative;white-space:nowrap;text-decoration:none;
+  font-family:var(--h-ui);font-size:14.5px;font-weight:500;letter-spacing:.01em;text-transform:none;
+  color:var(--h-t2);padding:9px 0 7px;border:0;border-bottom:1px solid transparent;border-radius:0;background:none;
+  transition:color .25s,border-color .25s;
+}
+/* au survol, la rubrique s'éclaire sans trait dessous, comme les onglets
+   Notes et Surlignages ; seule la rubrique où l'on est garde son trait crème */
+html body header nav.menu a:hover{color:#fff;background:none;border-color:transparent}
+html body header nav.menu a.actif:hover{border-color:var(--h-or)}
+html body header nav.menu a.actif{color:#fff;background:none;border-color:var(--h-or)}
+/* la loupe et le compte : deux icônes nues */
+html body header nav.menu .rech-loupe{
+  display:inline-flex;align-items:center;cursor:pointer;padding:0;border:0;outline:none;
+  width:30px;height:40px;justify-content:center;border-radius:0;
+  color:var(--h-t2);transition:color .25s,background .25s;
+}
+/* la loupe, l'IA et le compte, dans cet ordre (choix d'Emmanuel), vont
+   ensemble : un petit écart entre eux, pas celui qui sépare les rubriques
+   (Emmanuel : « c'est quoi cet espace entre le bonhomme et la loupe ? ») */
+html body header nav.menu #rech-ouvrir{margin-left:6px;position:relative}
+/* un petit trait vertical sépare les rubriques des icônes, sur toutes les
+   pages (choix d'Emmanuel) ; le téléphone, qui n'a que les icônes, ne le
+   montre pas */
+html body header nav.menu .menu-sep{width:1px;height:18px;margin:0 -2px 0 2px;background:var(--h-l2)}
+html body header nav.menu :is(#rech-ouvrir+#ia-ouvrir,#ia-ouvrir+#auth-ouvrir){margin-left:-20px}
+@media(max-width:720px){html body header nav.menu :is(#rech-ouvrir+#ia-ouvrir,#ia-ouvrir+#auth-ouvrir){margin-left:-22px}}
+html body header nav.menu .rech-loupe:hover,html body header nav.menu .rech-loupe:focus-visible{color:var(--h-or);background:none}
+html body header nav.menu .rech-loupe svg{display:block;width:18px;height:18px}
+/* les mots sous les icônes ne servent qu'aux lecteurs d'écran */
+html body header nav.menu .rech-loupe .ll-mob{display:none}
+
+/* barre rangée : un mince bandeau, la poignée seule au centre */
+html.barre-rangee body header{background:#000}
+html.barre-rangee body header .barre{display:block;padding:0;max-width:none}
+html.barre-rangee body .barre-poignee{width:100%;height:auto;margin:0;padding:6px 0 7px;border-radius:0}
+html.barre-rangee body header .barre>*:not(.barre-poignee){display:none!important}
+html.barre-rangee body .barre-poignee svg{transform:rotate(180deg)}
+
+/* ── LE TÉLÉPHONE : barre fine en haut, barre d'onglets en bas ── */
+@media(max-width:720px){
+  html body header .barre{padding:6px 8px 6px 18px;gap:4px}
+  html body header .barre .logo{font-size:20px;gap:11px;letter-spacing:.3em}
+  html body header .barre .logo::before{width:11px;height:19px}
+  html body .barre-poignee{width:40px;height:40px;margin:0 auto 0 0}
+  html body header nav.menu a,html body header nav.menu .menu-sep{display:none}
+  html body header nav.menu #rech-ouvrir{margin-left:0}
+  html body header nav.menu #rech-ouvrir::before{content:none}
+  html body header nav.menu .rech-loupe{width:44px;height:44px}
+  html body .barre-poignee{width:44px;height:44px}
+
+  /* la barre d'onglets : noire sur toute la largeur, collée au bas de
+     l'écran, sans cadre ; l'onglet ouvert s'allume en crème et porte un
+     trait crème au-dessus. Son fond est plein, sans flou, et elle a sa
+     propre couche d'affichage : sur iPhone, un fond flouté fait parfois
+     traîner la barre au milieu de l'écran pendant qu'on fait défiler
+     (Emmanuel : « la barre flotte ») */
+  :root{--lv-bas:calc(62px + env(safe-area-inset-bottom,0px))}
+  html.barre-rangee,html.panneau{--lv-bas:0px}
+  html body .nav-bas{
+    left:0;right:0;bottom:0;
+    height:var(--lv-bas);padding:0 0 env(safe-area-inset-bottom,0px);border-radius:0;
+    background:#000;
+    -webkit-backdrop-filter:none;backdrop-filter:none;
+    border:0;border-top:1px solid var(--h-l1);
+    box-shadow:none;
+    -webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0);will-change:transform;
+  }
+  html body .nav-bas a{
+    gap:4px;border-radius:0;color:var(--h-t3);
+    font-family:var(--h-ui);font-size:11px;font-weight:500;letter-spacing:.01em;
+    transition:color .25s,background .25s;
+  }
+  html body .nav-bas a svg{width:22px;height:22px;stroke-width:1.5}
+  html body .nav-bas a.actif{color:var(--h-or);background:none}
+  html body .nav-bas a.actif::before{content:'';position:absolute;top:-1px;left:24%;right:24%;height:1px;background:var(--h-or)}
+  html body .nav-bas a:active{background:none}
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   4. LE PIED DE PAGE
+   Le verset d'Isaïe en version courte, centré, en blanc, avec sa lueur,
+   sur toutes les pages ; l'accueil seul ajoute dessous « Version bêta ·
+   Nouveautés ». Un court trait de lumière le sépare du contenu.
+   ════════════════════════════════════════════════════════════════════ */
+html body footer{
+  position:relative;border-top:0;margin-top:72px;padding:56px 28px 64px;text-align:center;background:none;
+}
+html body footer::before{
+  content:'';position:absolute;top:0;left:50%;width:min(420px,70%);height:1px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--h-l3),transparent);
+}
+/* sur ordinateur, le verset tient sur une seule ligne (choix d'Emmanuel) :
+   sa taille ne dépasse jamais la largeur de l'écran */
+html body footer .verset-pied{
+  margin:0 auto;font-family:var(--h-texte);font-style:italic;white-space:nowrap;
+  font-size:min(calc(17px*var(--lvz,1)),calc((100vw - 64px)/34));line-height:1.65;color:#fff;
+  text-shadow:0 0 18px rgba(255,255,255,.28);
+}
+html body footer .verset-pied .ref-pied{
+  font-style:normal;font-family:var(--h-ui);font-weight:700;font-size:.91em;letter-spacing:.04em;
+  color:#fff;white-space:nowrap;margin-left:4px;
+}
+@media(max-width:720px){
+  html body footer{margin-top:48px;padding:44px 18px 40px}
+  /* sur téléphone, une seule ligne rendrait le verset trop petit (Emmanuel :
+     « trop petit sur téléphone ») : il passe sur deux lignes équilibrées, à
+     une taille de lecture, la référence restant d'un seul tenant */
+  html body footer .verset-pied{white-space:normal;text-wrap:balance;max-width:none;font-size:calc(14px*var(--lvz,1));line-height:1.55}
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   5. LA RECHERCHE
+   Une palette de commande : un grand champ dans une carte flottante, les
+   résultats dessous, chacun dans une rangée qui s'allume au survol.
+   ════════════════════════════════════════════════════════════════════ */
+html body .rech-overlay{
+  background:color-mix(in srgb,#000 78%,transparent);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+}
+/* la fenêtre de recherche : noire, sa barre du haut (la loupe et le champ)
+   d'un gris à peine marqué, les résultats dessous sur le noir (Emmanuel) */
+html body .rech-overlay .rech-boite{
+  max-width:720px;height:auto;max-height:calc(100% - 14vh);margin:10vh auto 0;padding:0;
+  background:#000;border:1px solid var(--h-l1);border-radius:0;box-shadow:var(--h-ombre);overflow:hidden;
+}
+html body .rech-overlay .rech-haut{gap:14px;padding:18px 18px 18px 22px;border-bottom:1px solid var(--h-l1);background:rgba(255,255,255,.045)}
+html body .rech-overlay .rech-haut svg{color:var(--h-or);width:20px;height:20px}
+html body #rech-champ{font-family:var(--h-titre);font-size:28px;line-height:1.2;color:#fff;padding:2px 0}
+html body #rech-champ::placeholder{color:var(--h-t4);font-style:italic;opacity:1}
+html body .rech-overlay .rech-fermer{
+  display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border-radius:0;
+  font-size:15px;color:var(--h-t2);background:var(--h-s3);transition:background .25s,color .25s;
+}
+html body .rech-overlay .rech-fermer:hover{color:#fff;background:var(--h-s4)}
+html body .rech-overlay .rech-res{margin:0;padding:8px;overflow-y:auto}
+html body .rech-overlay .rech-res:empty{display:none}
+html body .rech-msg{padding:22px 16px;font-family:var(--h-ui);font-size:17px;color:var(--h-t3)}
+html body .rech-aide{font-style:normal;line-height:1.6}
+html body .rech-aide b{font-weight:400;color:var(--h-t1);white-space:nowrap}
+html body .ra-l{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.08)}
+html body .ra-l:first-child{border-top:0;padding-top:0}
+html body .ra-l:last-child{padding-bottom:0}
+html body .rech-item{padding:14px 16px;border:0;border-radius:0;transition:background .2s}
+/* un filet fin entre deux résultats, comme dans la recherche de Mémoriser */
+html:root body:not(#_) :is(.rech-item+.rech-item,#brech-res .b-r+.b-r){border-top:1px solid var(--h-l1)}
+html body .rech-item:hover,html body .rech-item.kact{padding-left:16px;background:var(--h-s3)}
+html body .rech-titre{font-family:var(--h-titre);font-size:22px}
+@media(max-width:720px){
+  html body .rech-overlay .rech-boite{margin:12px 10px 0;max-height:calc(100% - 24px - var(--lv-bas,0px))}
+  html body #rech-champ{font-size:23px}
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   6. LES FENÊTRES DU COMPTE ET DE LA CONNEXION
+   Une carte flottante à angles droits, sur un voile noir flouté, titre en
+   Cormorant. Les autres fenêtres des pages sont réglées en fin de
+   fichier.
+   ════════════════════════════════════════════════════════════════════ */
+html body :is(.auth-overlay,.auth-ov){
+  background:color-mix(in srgb,#000 74%,transparent);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+}
+html body :is(.auth-modal,.auth-box){
+  background:var(--h-s1);border:0;border-radius:0;box-shadow:var(--h-ombre);
+  padding:34px 30px 26px;max-width:400px;
+}
+html body :is(.auth-fermer,.auth-x){
+  position:absolute;top:14px;right:14px;display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:0;font-size:14px;line-height:1;color:var(--h-t2);background:var(--h-s3);
+  transition:background .25s,color .25s;
+}
+html body :is(.auth-fermer,.auth-x):hover{color:#fff;background:var(--h-s4)}
+html body :is(.auth-m-title,.auth-t){font-family:var(--h-titre);font-weight:500;font-size:28px;letter-spacing:0;text-transform:none;color:#fff;text-align:center;margin-bottom:6px}
+/* sans onglets, le titre de la connexion laisse de l'air avant les champs */
+html body #auth-out .auth-m-title{margin-bottom:26px}
+html body :is(.auth-m-email,.auth-mail){font-family:var(--h-ui);font-size:13.5px;color:var(--h-t3);text-align:center;margin-bottom:24px}
+html body .auth-modal input,html body .auth-box input{
+  border-radius:0;background:#000;border:1px solid var(--h-l2);padding:12px 14px;margin-bottom:10px;
+  font-family:var(--h-ui);font-size:15px;color:#fff;
+}
+html body .auth-modal input:focus,html body .auth-box input:focus{border-color:var(--h-or);box-shadow:none}
+html body .auth-m-or{font-family:var(--h-ui);font-size:12px;letter-spacing:.08em;color:var(--h-t4)}
+html body :is(.auth-m-link){font-family:var(--h-ui);font-size:13.5px;color:var(--h-t3);margin-top:14px}
+html body :is(.auth-m-link):hover{color:var(--h-or)}
+html body .auth-m-msg{border-radius:0;font-family:var(--h-ui);font-size:13.5px}
+
+/* rangées de réglages dans le compte */
+html body :is(.ttx-row,.tog-row){margin:12px 0 4px;padding:14px 2px 0;border-top:1px solid var(--h-l1)}
+html body :is(.ttx-lab,.tog-lab){font-family:var(--h-ui);font-size:13.5px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--h-t2)}
+html body .ttx-val{margin-left:6px;color:var(--h-or);font-variant-numeric:tabular-nums}
+/* l'aperçu ne paraît qu'une fois la taille touchée */
+html body .ttx-apercu:not(.vu){display:none}
+html body .ttx-apercu{margin:10px 2px 2px;font-family:var(--h-texte);font-size:calc(17px*var(--lvz,1));line-height:1.5;color:var(--h-t1);text-align:left}
+html:root body .ttx-b{
+  min-width:40px;height:32px;padding:0 10px;border:0;border-radius:0;
+  font-family:var(--h-ui);font-size:13px;font-weight:600;
+  background:none;color:var(--h-t2);
+}
+/* l'interrupteur (sa forme ronde est réglée plus bas) */
+html body .tog-sw{width:46px;height:28px;border-radius:0;border:0;background:var(--h-s4);transition:background .25s}
+html body .tog-sw::after{left:3px;width:22px;height:22px;border-radius:0;background:rgba(255,255,255,.7);box-shadow:0 2px 6px rgba(0,0,0,.5)}
+html body .tog-sw.on{background:var(--h-or-plein)}
+html body .tog-sw.on::after{left:21px;background:#000}
+
+/* ════════════════════════════════════════════════════════════════════
+   7. LES BOUTONS
+   Tous les boutons sont pleins, fond crème et texte noir, en police
+   d'interface, sans majuscules espacées ; le survol les éclaircit et les
+   soulève d'une lueur. Leurs coins arrondis sont réglés plus bas.
+   ════════════════════════════════════════════════════════════════════ */
+html:root body :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-plein-x){
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;padding:11px 22px;border:0;border-radius:0;
+  background:var(--h-or-plein);color:#000;
+  font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.01em;text-transform:none;line-height:1.15;text-shadow:none;
+  box-shadow:0 0 0 0 transparent;
+  transition:background .25s,box-shadow .3s,transform .2s,color .25s;
+}
+html:root body :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-plein-x):is(:hover,:focus-visible){
+  background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;border-color:transparent;
+  box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);
+}
+html:root body :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.ghost-btn,.finish):active{transform:scale(.98)}
+html:root body :is(.acts .act,.ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn)::before{content:none}
+/* les boutons de liste dans les fenêtres (Mes notes, Mes signets…) */
+html:root body :is(.macct-btn,.auth-m-btn,.bacct-btn){display:flex;width:100%;margin-bottom:8px}
+/* le bouton Google garde son logo en couleur */
+html:root body :is(.auth-google,.auth-m-google,.ab-google) svg{flex:none}
+
+/* rangées d'actions */
+html body .acts{gap:10px}
+
+/* ════════════════════════════════════════════════════════════════════
+   8. LES « ⋯ » : blancs, bien allumés, partout. Un fond sombre paraît
+   derrière eux au survol.
+   ════════════════════════════════════════════════════════════════════ */
+html body :is(.nt-menu,.sec-menu){
+  color:#fff;opacity:1;border-radius:0;
+  text-shadow:0 0 10px rgba(255,255,255,.7),0 0 20px rgba(255,255,255,.3);
+  transition:background .2s,text-shadow .2s;
+}
+html body :is(.nt-menu,.sec-menu):is(:hover,:focus-visible){
+  background:var(--h-s3);color:#fff;text-shadow:0 0 12px rgba(255,255,255,.95),0 0 26px rgba(255,255,255,.45);
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   9. LES CHAMPS
+   ════════════════════════════════════════════════════════════════════ */
+html body input::placeholder,html body textarea::placeholder{color:var(--h-t4)}
+
+
+/* ════════════════════════════════════════════════════════════════════
+   11. L'ONGLET ET LE TIROIR DE LA BIBLE
+   L'onglet garde son fond noir (choix d'Emmanuel), une languette à angles
+   droits, filet crème. Le tiroir est un panneau noir à angles droits.
+   ════════════════════════════════════════════════════════════════════ */
+html body #bp-tab{
+  background:#000;border:1px solid var(--h-l2);border-left:0;border-radius:0;
+  padding:18px 9px;font-family:var(--h-ui);font-size:10.5px;font-weight:600;letter-spacing:.22em;color:var(--h-t2);
+  box-shadow:none;
+  transition:color .25s,border-color .25s,padding .25s;
+}
+/* au survol, seul le contour s'éclaire, de la couleur d'accent, sans lueur ;
+   le texte ne change pas (choix d'Emmanuel) */
+html body #bp-tab:hover{background:#000;color:var(--h-t2);border-color:var(--h-or);padding-left:12px;box-shadow:none;text-shadow:none}
+/* Le tiroir passe au-dessus de ce d'où l'on touche une référence (une note
+   de la Bible en pleine page, la conversation avec l'IA, qui monte du bas sur
+   téléphone) : sinon le passage s'ouvrirait caché derrière. L'accueil et le
+   plein écran d'Étude ont leurs propres couches, plus hautes. */
+html body #bp-voile{z-index:290;background:color-mix(in srgb,#000 60%,transparent);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+html body #bp-pan{z-index:295}
+html body #bp-pan{
+  background:#000;border-right:1px solid var(--h-l2);border-radius:0;overflow:hidden;
+  box-shadow:none;
+}
+/* l'ombre n'existe que tiroir ouvert : fermé, il n'assombrit rien au bord
+   gauche de la page */
+html body #bp-pan.on{box-shadow:30px 0 80px -30px rgba(0,0,0,.9)}
+html body #bp-pan .bp-tete{gap:10px;padding:12px 14px 12px 20px;border-bottom:1px solid var(--h-l1)}
+html body #bp-pan .bp-titre{font-family:var(--h-titre);font-size:20px;font-weight:500;letter-spacing:.02em;text-transform:none;color:#fff;margin-right:auto}
+html body #bp-pan .bp-icone{width:36px;height:36px;justify-content:center;border-radius:0;color:var(--h-t2);padding:0}
+html body #bp-pan .bp-icone:first-of-type{margin-left:0}
+html body #bp-pan .bp-icone:hover{color:#fff;background:var(--h-s3)}
+html body #bp-pan .bp-page{font-family:var(--h-ui);font-size:12.5px;font-weight:600;letter-spacing:.01em;text-transform:none;color:#000;background:var(--h-or-plein);padding:8px 14px;border-radius:0}
+html body #bp-pan .bp-fermer{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border-radius:0;font-size:14px;color:var(--h-t2);background:var(--h-s3)}
+html body #bp-pan .bp-fermer:hover{color:#fff;background:var(--h-s4)}
+html body #bp-pan .bp-refrow{gap:8px;padding:12px 14px 12px 20px;border-bottom:1px solid var(--h-l1)}
+html body #bp-pan .bp-chip{border-radius:0;border-color:var(--h-l2);padding:5px 12px;font-family:var(--h-ui);font-size:13px;background:var(--h-s1)}
+
+/* ════════════════════════════════════════════════════════════════════
+   12. LES PETITES FENÊTRES D'INFORMATION ET LES MENUS FLOTTANTS
+   Les menus (⋯) et les fenêtres de confirmation des pages prennent la
+   même carte flottante, sans rien changer à leur fonctionnement. Leur
+   forme complète est réglée en fin de fichier.
+   ════════════════════════════════════════════════════════════════════ */
+html body :is(.overlay){background:color-mix(in srgb,#000 74%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+html body :is(.overlay)>.modal{background:var(--h-s1);border:0;border-radius:0;box-shadow:var(--h-ombre)}
+
+/* ── 13. MOUVEMENT ── */
+@keyframes hMonte{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:none}}
+@keyframes hVoile{from{opacity:0}to{opacity:1}}
+html body .rech-overlay.ouvert .rech-boite,html body :is(.auth-overlay,.auth-ov).ouvert :is(.auth-modal,.auth-box){animation:hMonte .38s var(--h-doux) both}
+html body .rech-overlay.ouvert,html body :is(.auth-overlay,.auth-ov).ouvert{animation:hVoile .25s ease both}
+@media (prefers-reduced-motion:reduce){
+  html body *,html body *::before,html body *::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+/* ── 14. IMPRESSION ── */
+@media print{
+  html body header,html body .nav-bas,html body footer::before,html body #bp-tab{display:none!important}
+}
+
+/* ── 15. LA DÉCONNEXION ──
+   Un lien discret en police d'interface, au bas de chaque fenêtre de
+   compte, quelle que soit la page qui la porte. */
+html body .auth-out{font-family:var(--h-ui);font-size:13.5px;letter-spacing:0;color:var(--h-t3);margin-top:16px;transition:color .25s}
+html body .auth-out:hover{color:var(--h-or)}
+
+/* ── LA BARRE REPLIÉE ──
+   Repliée, la poignée est un chevron large et fin, crème atténuée, qui
+   s'allume au survol (le dessin d'origine, voulu par Emmanuel). */
+html.barre-rangee body .barre-poignee{padding:7px 0 8px;color:rgba(231,224,207,.42)}
+html.barre-rangee body .barre-poignee:hover,html.barre-rangee body .barre-poignee:focus-visible{color:var(--or,#e6d0a0);background:none}
+html.barre-rangee body .barre-poignee svg{display:block;width:30px;height:9px;margin:0 auto;transform:rotate(180deg)}
+
+/* ════════════════════════════════════════════════════════════════════
+   LES BANDEAUX D'ACTIONS
+   Partout où plusieurs boutons crème se suivent, ils se collent en un seul
+   bandeau, comme la barre qui paraît sous un verset choisi dans la Bible :
+   un fond crème, chaque action une case, un mince trait sombre entre deux
+   cases ; le survol éclaircit la case seule.
+   Sur téléphone, le bandeau prend toute la largeur et ses cases se
+   partagent les lignes, séparées par le même trait.
+   Un bouton seul reste un bouton seul.
+   ════════════════════════════════════════════════════════════════════ */
+html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts){
+  display:flex;flex-wrap:nowrap;align-items:stretch;justify-content:center;gap:0;width:fit-content;max-width:100%;
+  margin-left:auto;margin-right:auto;padding:3px;background:var(--h-or-plein);border:0;border-radius:0;
+  box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent);
+  -webkit-backdrop-filter:none;backdrop-filter:none;position:static;transform:none;left:auto;
+}
+html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){
+  position:relative;flex:1 1 auto;min-width:0;min-height:40px;height:auto;margin:0;padding:9px 18px;border:0;border-radius:0;
+  background:transparent;box-shadow:none;transform:none;white-space:nowrap;
+  font-family:var(--h-ui);font-size:13.5px;font-weight:600;letter-spacing:.01em;text-transform:none;line-height:1.2;color:#000;
+}
+html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)+:is(.act,.ghost-btn,.notes-btn)::before{
+  content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:rgba(0,0,0,.16);inset-inline-end:auto;
+}
+@media(max-width:600px){
+  html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts){width:100%;flex-wrap:wrap}
+  html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){flex:1 1 30%;background:var(--h-or-plein)}
+  html:root body:not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){min-height:44px;padding:8px 8px;font-size:13px;white-space:normal}
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   LES BOUTONS ARRONDIS
+   Tous les boutons crème du site ont des coins arrondis : 12 px pour un
+   bouton seul, 14 px pour un bandeau. Dans un bandeau, chaque case se
+   comporte comme un bouton seul : au survol elle s'éclaircit et se
+   soulève d'une lueur. Les coins des cases sont repris plus bas (« LES
+   CASES DES BANDEAUX »).
+   ════════════════════════════════════════════════════════════════════ */
+html:root body:not(#_) :is(.acts .act,.cat-acts .ghost-btn,.macct-btn,.auth-m-btn,.bacct-btn,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.auth-m-primary,.reessayer,.bib-reprendre,.finish,.ghost-btn,.mini-act,.trash-act,.mv-bible,.mbib-tout,.notes-btn){border-radius:12px}
+
+/* les bandeaux : le contour arrondi, chaque case arrondie à l'intérieur */
+html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts){border-radius:14px;overflow:visible}
+html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){
+  border-radius:11px;transition:background .25s,box-shadow .3s,transform .2s}
+/* le trait de séparation s'efface autour de la case survolée */
+html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::before,
+html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:0}
+/* Mémoriser : le bandeau des créations et « Commencer » forment un seul bloc
+   arrondi ; « Commencer » est la case du bas */
+html:root body:not(#_):not(#_) #app .cat-acts{border-radius:14px 14px 0 0}
+html:root body:not(#_) #app .start,html:root body:not(#_) #app .start:is(:hover,:focus-visible){border-radius:0 0 14px 14px}
+@media(max-width:600px){
+  /* Sur téléphone, les cases se rangent par trois sur chaque ligne ; une
+     dernière ligne de deux ou d'une case s'élargit pour la remplir. Entre deux
+     cases, le même petit trait que sur ordinateur, vertical dans une ligne,
+     et un trait sur toute la largeur d'une ligne à l'autre ; la case survolée s'arrondit et se
+     soulève comme un bouton seul. */
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:3px;background:var(--h-or-plein);border:0;border-radius:14px;overflow:visible}
+  html:root body:not(#_):not(#_) #app .cat-acts{padding-bottom:0;border-radius:14px 14px 0 0}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn){grid-column:span 2;order:0;background:transparent;box-shadow:none;border-radius:11px}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])),
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"]))~:is(.act,.ghost-btn,.notes-btn):not([style*="none"]){grid-column:span 3}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])){grid-column:span 6}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)::before,html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn)::after{content:none}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):not(:nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"])))::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):not([style*="none"]):nth-child(n+4 of :is(.act,.ghost-btn,.notes-btn):not([style*="none"]))::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
+  html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::before,html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)::after,html:root body:not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:0}
+}
+
+/* ── LES BOUTONS EMPILÉS DU COMPTE ──
+   « Mes notes », « Mes signets »… forment un bandeau vertical : un fond
+   crème arrondi, un mince trait entre deux boutons, et le bouton survolé
+   se comporte comme un bouton seul. */
+html:root body:not(#_) .pile-btn{display:flex;flex-direction:column;gap:0;margin:0 0 12px;padding:3px;border-radius:14px;background:var(--h-or-plein);
+  box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent)}
+html:root body:not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn){
+  position:relative;display:flex;width:100%;margin:0;border:0;border-radius:11px;background:transparent;box-shadow:none;transform:none;color:#000;
+  transition:background .25s,box-shadow .3s,transform .2s}
+html:root body:not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)+:is(.bacct-btn,.macct-btn,.auth-m-btn)::before{
+  content:'';position:absolute;top:0;left:16px;right:16px;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
+
+/* la barre de la Bible, modèle des bandeaux, s'arrondit de même */
+html:root body:not(#_) .sb-act{border-radius:14px}
+html:root body:not(#_) .sb-btn{border-radius:11px;transition:background .25s,box-shadow .3s,transform .2s}
+/* ════════════════════════════════════════════════════════════════════
+   LES AUTRES BOUTONS CRÈME
+   Les autres boutons crème du site sont arrondis eux aussi et se
+   comportent au survol comme tous les autres : ils s'éclaircissent et se
+   soulèvent d'une lueur. Les onglets choisis et les petites poignées sont
+   arrondis aussi. Les boutons d'une fenêtre (Annuler, Valider…) se
+   collent en bandeau, comme ailleurs.
+   ════════════════════════════════════════════════════════════════════ */
+html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,.surl-item .surl-oter,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.m-annul,.m-ok,.m-cancel,.m-reset,.ttx-b){
+  border-radius:12px;transition:background .25s,box-shadow .3s,transform .2s,color .25s}
+html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.m-annul,.m-ok,.m-cancel,.m-reset):is(:hover,:focus-visible){
+  background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
+html:root body:not(#_):not(#_) :is(.q-lien,.bib-aller button,.sb-oter,#lv-frag-pop .lvp-oter,.sync-act,.surl-plus,#bp-pan .bp-page,#bp-pan .bp-aller,.auth-primary,.m-annul,.m-ok,.m-cancel,.m-reset):active{transform:scale(.97)}
+html:root body:not(#_) .fil span.cible{border-radius:8px}
+html:root body:not(#_) #sel-barre{border-radius:16px}
+html:root body:not(#_) .sb-chip{border-radius:10px}
+
+/* les boutons d'une fenêtre, collés en bandeau */
+html:root body:not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset)~:is(.m-annul,.m-ok,.m-cancel,.m-reset)){
+  display:flex;flex-wrap:nowrap;gap:0;width:fit-content;max-width:100%;margin-left:auto;padding:3px;border-radius:14px;background:var(--h-or-plein);
+  box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent)}
+html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset){position:relative;margin:0;border-radius:11px;background:transparent;box-shadow:none}
+html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset)+:is(.m-annul,.m-ok,.m-cancel,.m-reset)::before{
+  content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
+/* une fenêtre à un seul bouton garde son bouton seul, arrondi */
+html:root body:not(#_):not(#_) .modal-btns:not(:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset)~:is(.m-annul,.m-ok,.m-cancel,.m-reset)))>:is(.m-annul,.m-ok,.m-cancel,.m-reset){background:var(--h-or-plein)}
+@media(max-width:600px){
+  html:root body:not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset)~:is(.m-annul,.m-ok,.m-cancel,.m-reset)){width:100%;display:flex}
+  html:root body:not(#_):not(#_) .modal-btns>:is(.m-annul,.m-ok,.m-cancel,.m-reset){flex:1 1 0;min-width:0;width:auto;padding-left:8px;padding-right:8px}
+  /* la fenêtre du choix d'un passage empile ses trois boutons */
+  html:root body:not(#_):not(#_) #m-bib .modal-btns{flex-direction:column!important}
+  /* ordre affiché : Valider, le verset entier, Annuler ; un trait au-dessus
+     de chaque bouton sauf le premier affiché */
+  html:root body:not(#_):not(#_) #m-bib .modal-btns>:is(.m-annul,.m-ok)::before{content:'';position:absolute;left:16px;right:16px;top:0;bottom:auto;width:auto;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
+  html:root body:not(#_):not(#_) #m-bib .modal-btns>.m-ok::before{content:none}
+}
+/* l'interrupteur « Onglet Bible » : une pilule et une pastille rondes */
+html:root body:not(#_) .tog-sw{border-radius:999px}
+html:root body:not(#_) .tog-sw::after{border-radius:50%}
+
+/* ── LA CASE SURVOLÉE VA JUSQU'AU BORD ──
+   Le bandeau n'a pas de rembourrage : la case survolée s'éclaire jusqu'à
+   son bord. */
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.pile-btn,.sb-act){padding:0}
+html:root body:not(#_):not(#_):not(#_) .modal-btns:has(>:is(.m-annul,.m-ok,.m-cancel,.m-reset)~:is(.m-annul,.m-ok,.m-cancel,.m-reset)){padding:0}
+
+
+/* ════════════════════════════════════════════════════════════════════
+   LES CASES DES BANDEAUX
+   Une case survolée s'éclaire exactement sur sa surface : jusqu'aux traits
+   qui la séparent de ses voisines, et jusqu'au bord du bandeau. Ses coins
+   restent droits à l'intérieur du bandeau et ne s'arrondissent que là où
+   elle touche un coin du bandeau, si bien que rien ne déborde ni ne laisse
+   de vide. La lueur rayonne autour d'elle, sans liseré.
+   Les actions d'une catégorie de Mémoriser et celles de sa corbeille
+   forment elles aussi un bandeau.
+   ════════════════════════════════════════════════════════════════════ */
+/* les bandeaux de Mémoriser */
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(.bandeau-mini,.trash-acts){display:inline-flex;flex-wrap:nowrap;align-items:stretch;gap:0;padding:0;border-radius:14px;background:var(--h-or-plein);
+  box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent)}
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(.bandeau-mini,.trash-acts)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn){position:relative;margin:0;background:transparent;box-shadow:none;transition:background .25s,box-shadow .3s,transform .2s}
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(.bandeau-mini,.trash-acts)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)::before{content:'';position:absolute;left:0;top:11px;bottom:11px;right:auto;width:1px;height:auto;inset-inline-start:0;background:color-mix(in srgb,var(--h-or) 84%,#000);transition:opacity .2s}
+html:root body:not(#_):not(#_):not(#_):not(#_) .cat-custom-acts{display:block}
+
+/* toutes les cases : coins droits, puis arrondies seulement dans les coins du bandeau */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn){border-radius:0}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-top-left-radius:14px;border-bottom-left-radius:14px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-top-right-radius:14px;border-bottom-right-radius:14px}
+html:root body:not(#_):not(#_):not(#_):not(#_) #app .cat-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){border-bottom-left-radius:0;border-bottom-right-radius:0}
+html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn):not([style*="none"]):nth-child(1 of :is(.bacct-btn,.macct-btn,.auth-m-btn):not([style*="none"])){border-top-left-radius:14px;border-top-right-radius:14px}
+html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn):not([style*="none"]):nth-last-child(1 of :is(.bacct-btn,.macct-btn,.auth-m-btn):not([style*="none"])){border-bottom-left-radius:14px;border-bottom-right-radius:14px}
+
+/* le survol : l'éclat sur toute la case, une lueur autour, sans liseré */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible){z-index:1;background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);transform:none}
+/* au survol, la case éclairée s'arrondit de tous côtés, même au milieu
+   d'un bandeau (Emmanuel : l'arrondi ne doit pas être d'un seul côté) */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible){border-radius:11px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible)::before,
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):is(:hover,:focus-visible)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)::before,
+html:root body:not(#_):not(#_):not(#_):not(#_) .pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn):is(:hover,:focus-visible)+:is(.bacct-btn,.macct-btn,.auth-m-btn)::before{opacity:0}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(:is(.cat-acts,.nzm-acts,.bandeau-mini,.trash-acts,.sb-act,.modal-btns)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn),.pile-btn>:is(.bacct-btn,.macct-btn,.auth-m-btn)):active{transform:none}
+@media(max-width:600px){
+  /* trois cases par ligne : seules les cases des coins s'arrondissent */
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){border-radius:0}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-top-left-radius:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])),
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(-n+2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-top-right-radius:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(-n+3 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-bottom-left-radius:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.nzm-acts,.bandeau-mini)>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-bottom-right-radius:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:100%}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn){grid-column:span 2;min-height:40px;padding:8px 6px;white-space:normal;text-align:center}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])),html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(2 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]))~:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){grid-column:span 3}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){grid-column:span 6}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)::before{content:none}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):not(:nth-child(3n+1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])))::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .bandeau-mini>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(n+4 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]))::after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
+  /* la corbeille de Mémoriser empile ses deux actions */
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts{display:flex;flex-direction:column}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){border-radius:0}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-radius:14px 14px 0 0}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]):nth-last-child(1 of :is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"])){border-radius:0 0 14px 14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_) .trash-acts>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)+:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn)::before{left:14px;right:14px;top:0;bottom:auto;width:auto;height:1px}
+  /* la fenêtre du choix d'un passage empile ses trois boutons */
+  html:root body:not(#_):not(#_):not(#_):not(#_) #m-bib .modal-btns>:is(.act,.ghost-btn,.notes-btn,.mini-act,.trash-act,.m-annul,.m-ok,.m-cancel,.m-reset,.sb-btn):not([style*="none"]){border-radius:0}
+  html:root body:not(#_):not(#_):not(#_):not(#_) #m-bib .modal-btns>.m-ok{border-radius:14px 14px 0 0}
+  html:root body:not(#_):not(#_):not(#_):not(#_) #m-bib .modal-btns>.m-annul{border-radius:0 0 14px 14px}
+}
+
+/* ── LA BARRE DE SÉLECTION SUR TÉLÉPHONE, LÉGÈRE ──
+   Les actions tiennent sur une seule ligne, collées en bandeau comme sur
+   ordinateur : la barre n'occupe que le bas de l'écran et laisse voir le
+   texte. */
+@media(max-width:720px){
+  html:root body:not(#_):not(#_):not(#_):not(#_) #sel-barre .sb-int{padding:8px;gap:8px}
+  html:root body:not(#_):not(#_):not(#_):not(#_) #sel-barre .sb-chip{min-height:30px;font-size:13px;padding:0 4px 0 12px}
+  html:root body:not(#_):not(#_):not(#_):not(#_) #sel-barre .sb-act{display:flex;flex-wrap:nowrap;width:100%;gap:0;padding:0;border-radius:14px;background:var(--h-or-plein);
+    box-shadow:0 10px 30px -14px color-mix(in srgb,var(--h-or) 70%,transparent)}
+  html:root body:not(#_):not(#_):not(#_):not(#_) #sel-barre .sb-act>.sb-btn{flex:1 1 0;min-width:0;height:auto;min-height:44px;padding:6px 6px;background:transparent;
+    font-size:12.5px;line-height:1.15;white-space:normal;text-align:center}
+  html:root body:not(#_):not(#_):not(#_):not(#_) #sel-barre .sb-act>.sb-btn+.sb-btn::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:color-mix(in srgb,var(--h-or) 84%,#000)}
+  html:root body:not(#_):not(#_):not(#_):not(#_) #sel-barre .sb-act>.sb-btn:is(:hover,:focus-visible,:active){background:color-mix(in srgb,var(--h-or) 70%,#fff)}
+}
+
+/* ── LES MENUS ET LES ÉTIQUETTES S'ÉCLAIRENT EN COULEUR D'ACCENT ──
+   Dans un menu, la ligne survolée prend le crème d'accent, texte foncé et
+   lueur ; les lignes qui jettent et celles qui ne se peuvent pas en sont
+   exclues. Dans les feuilles d'actions, la fin du fichier règle un survol
+   plus discret. Une petite étiquette (référence, numéro de chapitre)
+   n'allume que son contour, comme l'onglet Bible. */
+html:root body:not(#_):not(#_) :is(#menu-flot .mf-act,.choix:not(.del):not(.off),.move-row:not(.del)):is(:hover,:focus-visible){background:var(--h-or-plein);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);position:relative;z-index:1}
+html:root body:not(#_):not(#_) :is(.choix:not(.del):not(.off),.move-row:not(.del)):is(:hover,:focus-visible) :is(i,b,span){color:#000}
+html:root body:not(#_):not(#_) #bp-pan .bp-chip:hover{background:var(--h-s1);border-color:var(--h-or);color:inherit}
+html:root body:not(#_):not(#_) .mbib-chap:hover{background:rgba(255,255,255,.045);border-color:var(--h-or);color:var(--h-t2)}
+
+/* ── D'AUTRES ÉLÉMENTS DU MÊME GENRE ──
+   Les numéros de chapitre de la Bible n'allument que leur contour ; la liste des livres de « Choisir un verset »
+   prend le crème d'accent, comme les menus. Les résultats de toutes les
+   recherches du site (loupe de la barre du haut, Bible, Mémoriser)
+   s'éclairent d'un simple voile, sans crème (Emmanuel). */
+html:root body:not(#_):not(#_) a.chap:hover{background:rgba(255,255,255,.045);border-color:var(--h-or);color:var(--h-t2);box-shadow:none}
+html:root body:not(#_):not(#_) .mbib-livre:is(:hover,.kact){background:var(--h-or-plein);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);position:relative;z-index:1}
+html:root body:not(#_):not(#_) .mbib-livre:is(:hover,.kact) *{color:#000!important}
+html:root body:not(#_):not(#_) :is(.rech-item,.b-r,.srch-v):is(:hover,.kact){background:rgba(255,255,255,.06);box-shadow:none}
+
+/* ── LES CROIX ROUGES S'ALLUMENT AU SURVOL ──
+   Au survol, une croix rouge devient d'un rouge vif et s'entoure d'une
+   lueur rouge, sans cadre ni fond (Emmanuel : pas de cadre blanc au
+   survol). */
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(#sel-barre .sb-oter,.surl-item .surl-oter,.sgm-x,.sb-x,.del-v):is(:hover,:focus-visible){color:#ff5446;text-shadow:0 0 12px rgba(255,84,70,.7)}
+
+/* ── UN BOUTON SEUL S'ÉCLAIRE COMME UN BOUTON DE BANDEAU ──
+   Les boutons crème posés seuls prennent au survol exactement l'effet des
+   cases d'un bandeau : un crème plus clair et la même lueur tout autour. */
+html:root body:not(#_):not(#_):not(#_):not(#_) :is(#bp-pan .bp-page,#bp-pan .bp-aller,#auth-submit,#cat-enr,#ab-valider,#ab-google,#b-google,#auth-google,#mbib-go,#lvp-oter,#b-submit,#conf-ok,#start-btn,#finish-btn,#sum-back):is(:hover,:focus-visible){
+  background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;
+  box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);transform:none}
+
+/* ── LE SURVOL DES LIGNES, BIEN VISIBLE ──
+   Une ligne de liste survolée s'éclaircit nettement. */
+html:root body:not(#_):not(#_) :is(.sec-head,.cat-row,.vrow,.mbib-v,.note-item,.surl-item,.sgm-row,.nzm-row,.rayon):hover{background:rgba(255,255,255,.12);box-shadow:none}
+
+/* ── AU SURVOL D'UNE LIGNE, LES NOMS RESTENT BLANCS ── */
+html:root body:not(#_):not(#_) .sec-head:hover .sec-nom{color:#fff}
+
+/* ── LES MÊMES MESURES PARTOUT ──
+   Toutes les fenêtres ont les mêmes marges ; toutes les croix qui ferment
+   ont la même taille ; les champs ont les mêmes marges intérieures ; les
+   titres de chapitre de la Bible gardent leur taille. */
+html:root body:not(#_):not(#_) :is(.overlay .modal,.auth-modal,.auth-box,.ab-boite,.note-boite):not(#m-search .modal){padding:32px 30px}
+@media(max-width:600px){html:root body:not(#_):not(#_) :is(.overlay .modal,.auth-modal,.auth-box,.ab-boite,.note-boite):not(#m-search .modal){padding:26px 22px}}
+html:root body:not(#_):not(#_) :is(.rech-fermer,.msrch-fermer,.b-fermer,.auth-fermer,.auth-x,.bacct-x,#bp-pan .bp-fermer){width:36px;height:36px;font-size:15px}
+html:root body:not(#_):not(#_) :is(#i-email,#i-pw,#i-mbib){padding:12px 14px}
+html:root body:not(#_):not(#_):not(#_) h2.ch-titre{font-size:52px}
+@media(max-width:600px){html:root body:not(#_):not(#_):not(#_) h2.ch-titre{font-size:38px}}
+html:root body:not(#_):not(#_) .note-boite{background:var(--h-s1);border-color:transparent}
+
+/* ── « ALLER », PARTOUT COMME SUR LA PAGE BIBLE ──
+   Dans l'onglet Bible et dans « Choisir un verset », le champ et son
+   bouton forment la même barre arrondie que sur la page Bible : sans fond,
+   la loupe devant, le bouton crème logé dedans. */
+html:root body:not(#_):not(#_) :is(.mbib-rech,#bp-pan .bp-barre){
+  display:flex;align-items:center;gap:8px;width:100%;padding:5px 5px 5px 46px;box-sizing:border-box;
+  background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-opacity='.42' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") no-repeat left 19px center/17px 17px;
+  border:1px solid var(--h-l2);border-radius:17px;transition:border-color .25s}
+html:root body:not(#_):not(#_) :is(.mbib-rech,#bp-pan .bp-barre):hover{border-color:var(--h-l3)}
+html:root body:not(#_):not(#_) :is(.mbib-rech,#bp-pan .bp-barre):focus-within{border-color:var(--h-or)}
+html:root body:not(#_):not(#_) :is(.mbib-rech #i-mbib,#bp-pan .bp-ref){
+  flex:1 1 auto;min-width:0;min-height:0;margin:0;padding:12px 4px;border:0;border-radius:0;background:transparent;box-shadow:none;
+  font-family:var(--h-ui);font-size:16px;line-height:1.3;color:#fff}
+html:root body:not(#_):not(#_) :is(.mbib-rech #i-mbib,#bp-pan .bp-ref)::placeholder{font-style:normal;color:var(--h-t4)}
+html:root body:not(#_):not(#_) :is(.mbib-rech .mbib-go,#bp-pan .bp-aller){
+  flex:none;align-self:stretch;display:inline-flex;align-items:center;justify-content:center;min-width:0;min-height:44px;padding:0 24px;margin:0;border:0;border-radius:12px;
+  font-family:var(--h-ui);font-size:14px;font-weight:600;letter-spacing:.01em;text-transform:none;background:var(--h-or-plein);color:#000}
+html:root body:not(#_):not(#_) #bp-pan .bp-err:empty{display:none}
+
+/* ── LE TIROIR DE LA BIBLE, SANS DOUBLON ──
+   L'en-tête du tiroir ne répète pas « La Sainte Bible », que la page dit
+   déjà en grand. Au bout du compte, l'en-tête entier est masqué et le
+   tiroir tient en une rangée (règles suivantes). */
+html:root body:not(#_):not(#_) #bp-pan .bp-titre{display:none}
+html:root body:not(#_):not(#_) #bp-pan .bp-tete{justify-content:flex-end}
+html:root body:not(#_):not(#_) #bp-pan .bp-tete #bp-rech{margin-left:auto}
+html:root body:not(#_):not(#_) #bp-pan .bp-page{white-space:nowrap}
+/* le tiroir tient en une rangée : barre « Aller à », pleine page, croix */
+html:root body:not(#_):not(#_):not(#_) #bp-pan .bp-tete{display:none}
+html:root body:not(#_):not(#_):not(#_) #bp-pan .bp-refrow{flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px}
+html:root body:not(#_):not(#_):not(#_) #bp-pan .bp-refrow .bp-barre{flex:1 1 0;min-width:0}
+html:root body:not(#_):not(#_):not(#_) #bp-pan .bp-refrow .bp-plein{flex:none;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;background:none;box-shadow:none;border-radius:0;color:var(--h-t3);transition:color .25s}
+html:root body:not(#_):not(#_):not(#_):not(#_) #bp-pan .bp-refrow .bp-plein:is(:hover,:focus-visible){background:none;box-shadow:none;color:var(--h-or)}
+html:root body:not(#_):not(#_):not(#_) #bp-pan .bp-refrow .bp-fermer{flex:none}
+html:root body:not(#_):not(#_):not(#_) #bp-pan .bp-refrow .bp-err{flex:1 1 100%}
+
+/* ════════════════════════════════════════════════════════════════════
+   TAILLE DU TEXTE : un bandeau carré, le crème remplit sa case
+   jusqu'aux bords, et seul le bouton survolé s'éclaire.
+   ════════════════════════════════════════════════════════════════════ */
+html:root body:not(#_):not(#_):not(#_):not(#_) .ttx-btns{display:inline-flex;gap:0;padding:0;border-radius:0;overflow:visible;background:var(--h-s3);box-shadow:none}
+html:root body:not(#_):not(#_):not(#_):not(#_) .ttx-btns>.ttx-b{position:relative;margin:0;height:36px;min-width:46px;border-radius:0;box-shadow:none}
+html:root body:not(#_):not(#_):not(#_):not(#_) .ttx-btns>.ttx-b+.ttx-b::before{content:'';position:absolute;left:0;top:10px;bottom:10px;width:1px;background:var(--h-l1);transition:opacity .2s}
+html:root body:not(#_):not(#_):not(#_):not(#_) .ttx-btns>.ttx-b:is(:hover,:focus-visible){z-index:1;background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
+html:root body:not(#_):not(#_):not(#_):not(#_) .ttx-btns>.ttx-b:is(:hover,:focus-visible)::before,html:root body:not(#_):not(#_):not(#_):not(#_) .ttx-btns>.ttx-b:is(:hover,:focus-visible)+.ttx-b::before{opacity:0}
+
+/* ════════════════════════════════════════════════════════════════════
+   LES BANDEAUX CRÈME AU REPOS : aucun halo sous le bandeau, qui ferait
+   paraître la dernière case allumée seule. Au repos, aucune case ne
+   brille ; seule la case survolée s'éclaire.
+   ════════════════════════════════════════════════════════════════════ */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) :is(.pile-btn,.cat-acts,.nzm-acts,.modal-btns,.bandeau-mini,.trash-acts,.sb-act){box-shadow:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app .start{box-shadow:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) #app .start:is(:hover,:focus-visible){box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
+
+
+/* ════════════════════════════════════════════════════════════════════
+   LES FENÊTRES DU SITE
+   Une seule famille pour toutes les fenêtres (menus d'actions,
+   confirmations, informations, saisies, formulaires de Mémoriser) :
+   - un panneau noir à peine teinté de crème, filet fin, coin supérieur
+     droit tranché en biais, un trait de
+     lumière qui court sous le bord haut ;
+   - le titre en Cormorant, souligné d'un séparateur qui s'éteint vers la
+     droite ; le texte en Literata ;
+   - les menus d'actions deviennent des FEUILLES : une croix pour fermer,
+     des rangées légères précédées d'un pictogramme dans un petit cadre à
+     coin coupé, la précision rangée à droite, l'action qui jette mise à
+     part, en bas, en blanc comme les autres ;
+   - sur téléphone, menus, confirmations et informations montent du bas de
+     l'écran, sous le pouce, avec une poignée et un « Annuler » plein
+     large.
+   Les boutons gardent leur bandeau crème.
+   ════════════════════════════════════════════════════════════════════ */
+:root{
+  --fx-coin:18px;
+}
+@keyframes fxMonte{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes fxFeuille{from{transform:translateY(100%)}to{transform:none}}
+@keyframes fxVoile{from{opacity:0}to{opacity:1}}
+
+/* ── le voile ── */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search){
+  background:color-mix(in srgb,#000 68%,transparent);
+  -webkit-backdrop-filter:blur(10px) saturate(.8);backdrop-filter:blur(10px) saturate(.8);
+  padding:24px;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.on:not(#m-search){animation:fxVoile .22s ease both}
+
+/* ── le panneau ── */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search)>.modal{
+  position:relative;width:100%;max-width:460px;
+  padding:30px 30px 26px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--h-or) 5%,#0a0a0a),#060606 62%);
+  border:0;border-radius:0;
+  box-shadow:inset 0 0 0 1px var(--h-l2);
+  clip-path:polygon(0 0,calc(100% - var(--fx-coin)) 0,100% var(--fx-coin),100% 100%,0 100%);
+  max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);overflow-y:auto;overscroll-behavior:contain;
+  animation:fxMonte .32s var(--h-doux) both;
+}
+/* le biais du coin, tracé d'un filet */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search)>.modal::after{
+  content:'';position:absolute;top:0;right:0;width:var(--fx-coin);height:var(--fx-coin);pointer-events:none;
+  background:linear-gradient(225deg,transparent calc(50% - .7px),var(--h-l3) calc(50% - .7px) calc(50% + .5px),transparent calc(50% + .5px));
+}
+/* le trait de lumière sous le bord haut */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search)>.modal::before{
+  content:'';position:absolute;top:0;left:0;right:var(--fx-coin);height:1px;pointer-events:none;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--h-or) 55%,transparent),color-mix(in srgb,var(--h-or) 14%,transparent) 55%,transparent);
+}
+
+/* ── le titre et le texte ── */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) :is(.modal-titre,.modal-title){
+  position:relative;margin:0 0 18px;padding:0 0 16px;
+  font-family:var(--h-titre);font-weight:500;font-size:27px;line-height:1.14;letter-spacing:0;text-transform:none;
+  color:#fff;text-wrap:pretty;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) :is(.modal-titre,.modal-title)::after{
+  content:'';position:absolute;left:0;bottom:0;width:100%;height:1px;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--h-or) 45%,transparent),color-mix(in srgb,var(--h-or) 12%,transparent) 45%,transparent);
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) .modal-txt{
+  font-family:var(--h-texte);font-size:16.5px;line-height:1.6;color:var(--h-t2);margin:0 0 4px;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) .modal-flbl{
+  display:block;margin:16px 0 8px;font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--h-t3);
+}
+
+/* ── les champs ── */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) .modal :is(input.champ,textarea.champ,input.field,textarea.field){
+  width:100%;margin-top:4px;padding:13px 15px;
+  background:#0c0c0c;border:1px solid var(--h-l2);border-radius:0;
+  font-family:var(--h-ui);font-size:18px;line-height:1.4;color:#fff;
+  transition:border-color .25s,box-shadow .25s,background .25s;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) .modal :is(textarea.champ.code){font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) .modal :is(input.champ,textarea.champ,input.field,textarea.field)::placeholder{color:var(--h-t4)}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) .modal :is(input.champ,textarea.champ,input.field,textarea.field):focus{
+  outline:none;border-color:var(--h-or);background:#0e0e0d;box-shadow:0 0 0 3px var(--h-voile),0 0 24px -6px color-mix(in srgb,var(--h-or) 40%,transparent);
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:not(#m-search) .modal-btns{margin-top:26px}
+
+/* ════ LA FEUILLE D'ACTIONS ════ */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search)>.modal{padding:24px 14px 14px;max-width:440px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.modal-titre,.modal-title){margin:0 58px 10px 16px;padding:0 0 15px;font-size:26px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.modal-titre,.modal-title)::after{width:calc(100% + 42px)}
+/* la croix */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .feuille-x{
+  position:absolute;top:18px;right:24px;z-index:2;display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--h-t3);cursor:pointer;
+  transition:color .25s,background .25s;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .feuille-x:is(:hover,:focus-visible){color:#fff;background:var(--h-voile-fort);outline:none}
+/* la liste : elle défile seule quand elle est longue */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(#choix-liste,#pick-list,#move-list){
+  max-height:min(62vh,560px);overflow-y:auto;overscroll-behavior:contain;padding:2px 0;margin:0;
+  background:none;border:0;border-radius:0;box-shadow:none;
+}
+/* une rangée */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix,.move-row){
+  position:relative;display:flex;align-items:center;gap:14px;min-height:54px;margin:0;
+  padding:8px 16px 8px calc(16px + var(--niv,0) * 20px);
+  border:0;border-radius:12px;background:transparent;box-shadow:none;
+  font-family:var(--h-ui);font-size:18.5px;font-weight:500;letter-spacing:0;line-height:1.25;color:rgba(255,255,255,.92);
+  cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix,.move-row):is(:hover,:focus-visible){background:var(--h-voile);color:#fff;outline:none;box-shadow:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix,.move-row) span{color:inherit}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix.fort:is(:hover,:focus-visible){color:var(--h-or)}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix:is(:hover,:focus-visible) i{color:var(--h-t2)}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix,.move-row):active{background:var(--h-voile-fort)}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* le pictogramme, dans son petit cadre à coin coupé */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix .cx-ic{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;
+  color:var(--h-or);background:color-mix(in srgb,var(--h-or) 4%,transparent);
+  box-shadow:inset 0 0 0 1px var(--h-l2);
+  clip-path:polygon(0 0,calc(100% - 7px) 0,100% 7px,100% 100%,0 100%);
+  transition:box-shadow .2s,background .2s,color .2s;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix .cx-ic:empty{box-shadow:none;background:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix:is(:hover,:focus-visible) .cx-ic:not(:empty){box-shadow:inset 0 0 0 1px var(--h-or);background:color-mix(in srgb,var(--h-or) 9%,transparent)}
+/* la précision, à droite */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix i{
+  flex:0 1 auto;max-width:48%;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-family:var(--h-ui);font-style:normal;font-weight:400;font-size:14.5px;letter-spacing:.01em;text-transform:none;color:var(--h-t3);
+}
+/* ce qui crée : à l'accent */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix.fort{color:var(--h-or)}
+/* ce qui ne se peut pas : visible, éteint */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix.off{opacity:.36;cursor:default}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix.off:hover{background:transparent}
+/* l'élément où l'on se trouve déjà (Mémoriser) */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .move-row.on{color:var(--h-or);background:var(--h-voile)}
+/* ce qui jette garde la couleur des autres actions, en blanc (choix
+   d'Emmanuel) ; seule sa place, en bas, sous un filet, le distingue */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix.del,.move-row.del){color:rgba(255,255,255,.92);margin-top:13px}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix.del,.move-row.del)::before{
+  content:'';position:absolute;left:16px;right:16px;top:-7px;height:1px;background:var(--h-l1);
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix.del,.move-row.del):first-child{margin-top:0}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix.del,.move-row.del):first-child::before{content:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix.del,.move-row.del):is(:hover,:focus-visible){background:var(--h-voile);color:#fff}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix.del .cx-ic{color:var(--h-or);box-shadow:inset 0 0 0 1px var(--h-l2);background:color-mix(in srgb,var(--h-or) 4%,transparent)}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix.del:is(:hover,:focus-visible) .cx-ic{box-shadow:inset 0 0 0 1px var(--h-or);background:color-mix(in srgb,var(--h-or) 9%,transparent)}
+/* deux « jeter » qui se suivent (Les laisser / Les mettre aussi…) ne
+   s'écartent qu'une fois */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix.del+.choix.del{margin-top:0}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix.del+.choix.del::before{content:none}
+/* sur ordinateur, la croix, Échap et le clic au-dehors suffisent */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .modal-btns{display:none}
+
+/* ════ SUR TÉLÉPHONE : DU BAS DE L'ÉCRAN ════ */
+@media (max-width:600px){
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:is(.feuille,#m-conf,#m-info){align-items:flex-end;justify-content:stretch;padding:0;overflow:hidden}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:is(.feuille,#m-conf,#m-info)>.modal{
+    max-width:none;width:100%;margin:0;max-height:88vh;max-height:88dvh;overflow-y:auto;
+    padding:30px 18px calc(16px + env(safe-area-inset-bottom,0px));
+    clip-path:none;border-radius:22px 22px 0 0;
+    box-shadow:inset 0 1px 0 var(--h-l2),0 -20px 60px -10px rgba(0,0,0,.9);
+    animation:fxFeuille .34s var(--h-doux) both;
+  }
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:is(.feuille,#m-conf,#m-info)>.modal::after{content:none}
+  /* la poignée */
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay:is(.feuille,#m-conf,#m-info)>.modal::before{
+    top:10px;left:50%;right:auto;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:rgba(255,255,255,.22);
+  }
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search)>.modal{padding:28px 8px calc(10px + env(safe-area-inset-bottom,0px))}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.modal-titre,.modal-title){margin:0 14px 8px;font-size:24px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.modal-titre,.modal-title)::after{width:100%}
+  /* la croix, en haut à droite, comme sur ordinateur ; le bouton seul
+     « Annuler » ou « Fermer » s'efface (Emmanuel : « garde plutôt la
+     petite croix ») */
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .feuille-x{top:22px;right:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.modal-titre,.modal-title){margin-right:58px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(#choix-liste,#pick-list,#move-list){max-height:none}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) :is(.choix,.move-row){min-height:56px;padding-left:calc(14px + var(--niv,0) * 16px);padding-right:14px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .choix i{max-width:42%}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay.feuille:not(#m-search) .modal-btns:not(:has(>:nth-child(2))){display:none!important}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(#m-conf,#m-info) :is(.modal-titre,.modal-title){font-size:25px}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(#m-conf,#m-info) .modal-btns{display:flex;width:100%}
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(#m-conf,#m-info) .modal-btns>*{flex:1 1 0;min-height:52px}
+}
+@media (prefers-reduced-motion:reduce){
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) .overlay>.modal{animation:none!important}
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   LA QUESTION À L'IA (toutes les pages)
+   Le bouton « Demander à l'IA », crème, au bord de la sélection. Le
+   panneau : un tiroir noir à droite (en bas sur téléphone), le passage en
+   tête sous un filet crème, la conversation en Literata, la question en
+   bas dans un champ sans arrondi, envoyée par un bouton crème.
+   ════════════════════════════════════════════════════════════════════ */
+html body .qa-bouton{
+  position:fixed;z-index:261;display:none;align-items:stretch;border-radius:14px;overflow:hidden;background:var(--h-or-plein);
+  box-shadow:0 10px 30px -10px rgba(0,0,0,.9),0 0 24px -6px color-mix(in srgb,var(--h-or) 70%,transparent);
+}
+html body .qa-bouton.on{display:inline-flex;animation:hMonte .22s var(--h-doux) both}
+html body .qa-b{position:relative;display:inline-flex;align-items:center;justify-content:center;width:46px;height:40px;padding:0;border:0;background:transparent;color:#000;cursor:pointer;transition:background .2s}
+html body .qa-b+.qa-b::before{content:'';position:absolute;left:0;top:10px;bottom:10px;width:1px;background:color-mix(in srgb,var(--h-or) 70%,#000)}
+html body .qa-b:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff)}
+html body .qa-panneau{
+  position:fixed;top:0;right:0;bottom:0;z-index:260;display:flex;flex-direction:column;width:min(460px,100vw);
+  background:#000;border-left:1px solid var(--h-l2);box-shadow:-30px 0 60px -30px rgba(0,0,0,.9);
+  transform:translateX(102%);transition:transform .32s var(--h-doux);
+}
+html body .qa-panneau.on{transform:none}
+html body .qa-tete{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 14px 24px;border-bottom:1px solid var(--h-l1)}
+html body .qa-label{display:inline-flex;align-items:center;gap:9px;font-family:var(--h-ui);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--h-t2)}
+html body .qa-label svg{color:var(--h-or)}
+html body .qa-outils{display:inline-flex;align-items:center;gap:4px}
+html body .qa-panneau.liste #qa-saisie{display:none}
+html body .qa-vide{margin:0;font-family:var(--h-ui);font-size:15.5px;color:var(--h-t3)}
+html body .qa-ligne{display:flex;align-items:flex-start;gap:10px;padding:16px 0;border-bottom:1px solid var(--h-l1)}
+html body .qa-ligne:first-child{padding-top:0}
+html body .qa-l-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;cursor:pointer}
+html body .qa-l-q{font-family:var(--h-ui);font-size:16px;font-weight:600;line-height:1.4;color:#fff}
+html body .qa-l-p{font-family:'Literata',Georgia,serif;font-style:italic;font-size:14.5px;line-height:1.5;color:var(--h-t2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html body .qa-l-d{font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--h-t3)}
+html body .qa-l-txt:hover .qa-l-q{text-decoration:underline;text-decoration-color:var(--h-l3);text-underline-offset:4px}
+html body .qa-l-jeter{flex:0 0 auto;margin-top:-4px}
+html body .qa-l-barre{display:flex;justify-content:space-between;align-items:center;margin:-6px 0 8px}
+html body .qa-l-lien{display:inline-flex;align-items:center;gap:7px;padding:4px 0;border:0;background:none;font-family:var(--h-ui);font-size:14.5px;font-weight:500;color:var(--h-t2);cursor:pointer;transition:color .2s}
+html body .qa-l-lien:hover{color:#fff}
+/* « ← Mes questions » : une flèche de retour avec son nom, en crème comme
+   « ← Accueil » des pages fixes (Emmanuel) */
+html body .qa-l-lien:is(#qa-vers-liste,#qa-mem-retour,#qa-cle-retour){color:var(--h-or);opacity:.85;transition:opacity .2s}
+html body .qa-l-lien:is(#qa-vers-liste,#qa-mem-retour,#qa-cle-retour):is(:hover,:focus-visible){color:var(--h-or);opacity:1}
+html body .qa-l-lien svg{width:16px;height:16px}
+html body .qa-l-n{font-size:12.5px;color:var(--h-t3)}
+html body .qa-ligne.qa-jetee:not(.qa-en-choix) .qa-l-txt{cursor:default}
+html body .qa-ligne.qa-jetee:not(.qa-en-choix) .qa-l-txt:hover .qa-l-q{text-decoration:none}
+html body .qa-l-remet{flex:0 0 auto;margin-top:-4px}
+html body #qa-ch-remet:disabled{opacity:.45;cursor:default}
+html body .qa-l-choisir{padding:4px 0;border:0;background:none;font-family:var(--h-ui);font-size:14.5px;font-weight:600;color:var(--h-or);cursor:pointer}
+html body .qa-l-choisir:hover{color:#fff}
+html body .qa-ligne.qa-en-choix .qa-l-txt:hover .qa-l-q{text-decoration:none}
+html body .qa-l-coche{flex:0 0 auto;padding:0 4px;font-family:var(--h-ui);font-size:20px;line-height:1.2;color:var(--h-t4);transition:color .2s}
+html body .qa-ligne.qa-pris .qa-l-coche{color:var(--h-or)}
+html body .qa-ligne.qa-en-choix:not(.qa-pris) .qa-l-txt{opacity:.62}
+html body .qa-choix{display:none;justify-content:center;padding:14px 18px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--h-l1);background:#000}
+html body .qa-choix.on{display:flex}
+html body .qa-panneau:has(.qa-conf.on) .qa-choix{display:none}
+html body #qa-ch-jeter{display:inline-flex;align-items:center;gap:6px}
+html body #qa-ch-jeter:disabled{opacity:.45;cursor:default}
+/* la confirmation, en bas du panneau, à la place de la question */
+html body .qa-conf{display:none;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px calc(16px + env(safe-area-inset-bottom)) 24px;border-top:1px solid var(--h-l1);background:#000}
+html body .qa-conf.on{display:flex}
+html body .qa-panneau:has(.qa-conf.on) #qa-saisie{display:none}
+html body .qa-conf p{margin:0;font-family:var(--h-ui);font-size:15px;line-height:1.4;color:var(--h-t1)}
+html body .qa-conf-b{flex:0 0 auto;display:inline-flex;border-radius:14px;overflow:hidden;background:var(--h-or-plein)}
+html body .qa-conf-b button{position:relative;min-height:42px;padding:0 16px;border:0;background:transparent;font-family:var(--h-ui);font-size:14.5px;font-weight:600;color:#000;cursor:pointer;transition:background .2s}
+html body .qa-conf-b button+button::before{content:'';position:absolute;left:0;top:10px;bottom:10px;width:1px;background:color-mix(in srgb,var(--h-or) 70%,#000)}
+html body #qa-conf-oui{display:inline-flex;align-items:center;justify-content:center;min-width:48px}
+html body .qa-conf-b button:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff)}
+html body .qa-x{display:inline-flex;padding:6px;border:0;background:none;color:var(--h-t2);cursor:pointer;transition:color .2s}
+html body .qa-x:hover{color:#fff}
+html body .qa-fil{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:22px 24px 10px}
+/* le salon de discussion : les messages d'Emmanuel en bulles rondes à
+   droite (« les bulles doivent être rondes ») ; ceux de l'IA à gauche,
+   sans cadre */
+html body .qa-q{
+  width:fit-content;max-width:86%;margin:22px 0 16px auto;padding:10px 16px 11px;
+  background:var(--h-s2);border:1px solid var(--h-l2);
+  border-radius:18px;
+  font-family:'Literata',Georgia,serif;font-size:15.5px;line-height:1.5;color:#fff;white-space:pre-wrap;overflow-wrap:break-word;
+}
+/* le passage surligné n'est pas un message : il se pose en tête de la
+   discussion comme une note du salon, centré, sans cadre ni bulle,
+   l'origine entre deux filets, le texte en italique estompé, coupé à
+   trois lignes */
+html body .qa-cite{
+  display:block;width:100%;margin:0 0 26px;padding:0;border:0;background:none;
+  text-align:center;cursor:pointer;color:inherit;font:inherit;
+}
+html body .qa-cite-src{
+  display:flex;align-items:center;gap:12px;margin-bottom:8px;
+  font-family:var(--h-ui);font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--h-t3);
+}
+html body .qa-cite-src::before,html body .qa-cite-src::after{content:'';flex:1;height:1px;background:var(--h-l1)}
+html body .qa-cite-corps{position:relative;display:block}
+html body .qa-cite-txt{display:block;max-height:calc(1.55em * 3);overflow:hidden;padding:0 6px;font-family:'Literata',Georgia,serif;font-style:italic;font-size:14.5px;line-height:1.55;color:var(--h-t3);transition:color .2s}
+html body .qa-cite:hover .qa-cite-txt{color:var(--h-t2)}
+html body .qa-cite.ouvert .qa-cite-txt{max-height:none;overflow:visible}
+/* les « … » du passage coupé : posés au bout de la troisième ligne sur un
+   fondu noir ; survolés, ils grossissent et passent en crème (« quand on
+   survole les … ça doit faire grossir ces points ») */
+html body .qa-cite-plus{
+  display:none;position:absolute;right:0;bottom:0;padding:0 16px 0 34px;
+  background:linear-gradient(to right,transparent,#000 30px);
+  font-family:'Literata',Georgia,serif;font-size:14.5px;line-height:1.55;color:var(--h-t2);
+}
+html body .qa-cite.coupe:not(.ouvert) .qa-cite-plus{display:block}
+/* le zoom part du bord gauche des points et grandit sur le fond noir, sans
+   toucher le texte */
+html body .qa-cite-plus i{display:inline-block;font-style:normal;transform-origin:0 75%;transition:transform .22s var(--h-doux,ease),color .2s}
+html body .qa-cite-plus:hover i{transform:scale(1.7);color:var(--h-or)}
+html body .qa-copie-r{display:inline-flex;margin:0 0 6px -6px;padding:6px;border:0;background:none;color:var(--h-t3);cursor:pointer;transition:color .2s}
+html body .qa-copie-r:hover{color:#fff}
+html body .qa-r{font-family:'Literata',Georgia,serif;font-size:16px;line-height:1.65;color:var(--h-t1)}
+html body .qa-r p{margin:0 0 12px}
+html body .qa-r>:last-child{margin-bottom:4px}
+html body .qa-r ul{margin:0 0 12px;padding-left:20px}
+html body .qa-r li{margin-bottom:6px}
+html body .qa-r strong{color:#fff;font-weight:600}
+/* une réponse qui n'a pas abouti se distingue d'une réponse : un filet crème
+   à gauche, un léger fond, et « Pas de réponse » en tête, sans couleur vive */
+html body .qa-r.erreur{color:var(--h-t2);padding:12px 16px 12px 18px;border-left:2px solid var(--h-or);background:var(--h-voile)}
+html body .qa-r.erreur::before{content:'Pas de réponse';display:block;margin-bottom:4px;font-family:var(--h-ui);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--h-or)}
+html body .qa-roue{display:inline-block;width:15px;height:15px;vertical-align:-2px;border:1.5px solid rgba(255,255,255,.18);border-top-color:#fff;border-radius:50%;animation:qcTourne .8s linear infinite}
+html body .qa-saisie{display:flex;flex-direction:column;gap:10px;padding:14px 18px calc(16px + env(safe-area-inset-bottom)) 24px;border-top:1px solid var(--h-l1);background:#000}
+html body .qa-saisie-l{display:flex;align-items:flex-end;gap:10px}
+html body .qa-saisie textarea{
+  flex:1;min-height:46px;max-height:160px;resize:none;padding:12px 14px;border:1px solid var(--h-l2);border-radius:0;background:var(--h-s1);
+  font-family:var(--h-ui);font-size:16px;line-height:1.4;color:#fff;outline:none;transition:border-color .2s;
+}
+html body .qa-saisie textarea:focus{border-color:var(--h-or)}
+html body .qa-saisie textarea::placeholder{color:var(--h-t4)}
+html body .qa-envoi{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border:0;border-radius:14px;background:var(--h-or-plein);color:#000;cursor:pointer;transition:background .2s,opacity .2s}
+html body .qa-envoi:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff)}
+html body .qa-envoi:disabled{opacity:.45;cursor:default}
+/* ── LA CONVERSATION COMPLÈTE ──
+   Emmanuel : « quelque chose d'aussi abouti que Claude ». La question
+   porte ses pièces jointes au-dessus de la bulle et un petit crayon pour
+   la modifier ; la réponse, repliés en tête, la réflexion et ce que l'IA
+   a fait, puis son texte (titres, listes, tableaux, citations), ses
+   sources et les pages qu'elle a créées ; dessous, copier et relancer.
+   En bas, le trombone, les pièces à joindre, le champ, et le bouton
+   d'envoi qui devient un carré d'arrêt pendant la réponse. */
+html body .qa-accueil{margin:30px 6px;font-family:'Literata',Georgia,serif;font-style:italic;font-size:15px;line-height:1.6;color:var(--h-t3);text-align:center}
+html body .qa-q-bloc{display:flex;flex-direction:column;align-items:flex-end;margin:22px 0 16px}
+html body .qa-q-bloc .qa-q{margin:0}
+html body .qa-modif{display:inline-flex;margin:4px -4px 0 0;padding:5px;border:0;background:none;color:var(--h-t4);cursor:pointer;opacity:0;transition:opacity .2s,color .2s}
+html body .qa-q-bloc:hover .qa-modif,html body .qa-modif:focus-visible{opacity:1}
+html body .qa-modif:hover{color:#fff}
+@media (pointer:coarse){html body .qa-modif{opacity:.8}}
+html body .qa-q-bloc.en-cours .qa-modif{display:none}
+html body .qa-pieces-m{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;margin-bottom:6px;max-width:86%}
+html body .qa-piece-m{display:inline-flex;align-items:center;gap:7px;overflow:hidden;border:1px solid var(--h-l2);border-radius:12px;background:var(--h-s1)}
+html body .qa-piece-m img{display:block;max-width:180px;max-height:140px;object-fit:cover}
+html body .qa-piece-m img:not([src]){width:120px;height:90px}
+html body .qa-piece-doc{padding:8px 12px;font-family:var(--h-ui);font-size:13.5px;color:var(--h-t2)}
+html body .qa-r-acts{display:flex;align-items:center;gap:2px;margin:0 0 6px -6px}
+html body .qa-r-acts .qa-copie-r{margin:0}
+html body .qa-relance{display:inline-flex;padding:6px;border:0;background:none;color:var(--h-t3);cursor:pointer;transition:color .2s}
+html body .qa-relance:hover{color:#fff}
+html body .qa-r h2,html body .qa-r h3,html body .qa-r h4,html body .qa-r h5{margin:20px 0 10px;font-family:var(--h-ui);font-weight:600;line-height:1.3;color:#fff}
+html body .qa-r h2{font-size:19px}html body .qa-r h3{font-size:17px}html body .qa-r h4,html body .qa-r h5{font-size:15.5px}
+html body .qa-r>h2:first-child,html body .qa-r>h3:first-child{margin-top:4px}
+html body .qa-r ol{margin:0 0 12px;padding-left:22px}
+html body .qa-r li>ul{margin:6px 0 0}
+html body .qa-r em{font-style:italic}
+html body .qa-r a{color:var(--h-or);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--h-or) 40%,transparent);text-underline-offset:3px}
+html body .qa-r a:hover{text-decoration-color:var(--h-or)}
+html body .qa-r blockquote{margin:0 0 12px;padding:2px 0 2px 16px;border-left:2px solid var(--h-or);color:var(--h-t2)}
+html body .qa-r blockquote p:last-child{margin-bottom:0}
+html body .qa-r hr{margin:18px 0;border:0;height:1px;background:var(--h-l1)}
+html body .qa-r code{padding:1px 5px;background:var(--h-s2);font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.86em}
+html body .qa-r pre{margin:0 0 12px;padding:12px 14px;overflow-x:auto;background:var(--h-s1);border:1px solid var(--h-l1)}
+html body .qa-r pre code{padding:0;background:none}
+html body .qa-table{margin:0 0 14px;overflow-x:auto}
+html body .qa-r table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5}
+html body .qa-r th,html body .qa-r td{padding:8px 10px;border-bottom:1px solid var(--h-l1);text-align:left;vertical-align:top}
+html body .qa-r th{font-family:var(--h-ui);font-weight:600;color:#fff;border-bottom-color:var(--h-l2)}
+/* la réflexion et les étapes, repliées */
+html body .qa-det{margin:0 0 12px}
+html body .qa-det summary{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:3px 0;list-style:none;cursor:pointer;font-family:var(--h-ui);font-size:13.5px;color:var(--h-t3);transition:color .2s}
+html body .qa-det summary::-webkit-details-marker{display:none}
+html body .qa-det summary>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body .qa-det summary::after{content:'';flex:0 0 auto;width:6px;height:6px;margin-left:2px;border-right:1.4px solid currentColor;border-bottom:1.4px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+html body .qa-det[open] summary::after{transform:rotate(45deg)}
+html body .qa-det summary:hover{color:var(--h-t1)}
+html body .qa-det-corps{margin:8px 0 4px;padding:2px 0 2px 14px;border-left:1px solid var(--h-l2)}
+html body .qa-pensee{font-size:14px;line-height:1.6;color:var(--h-t3)}
+html body .qa-pensee p{margin:0 0 8px}
+html body .qa-etapes{margin:6px 0 0;padding:0;list-style:none;font-family:var(--h-ui);font-size:13.5px;line-height:1.5;color:var(--h-t3)}
+html body .qa-etapes li{margin:0 0 4px;padding-left:14px;position:relative}
+html body .qa-etapes li::before{content:'';position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--h-l3)}
+/* les sources prises sur internet, et les pages créées */
+html body .qa-sources{display:flex;flex-direction:column;gap:6px;margin:14px 0 6px;padding-top:12px;border-top:1px solid var(--h-l1)}
+html body .qa-sources-t{font-family:var(--h-ui);font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--h-t3)}
+html body .qa-r .qa-sources a{display:flex;align-items:baseline;gap:9px;font-family:var(--h-ui);font-size:14px;line-height:1.4;color:var(--h-t2);text-decoration:none;overflow-wrap:anywhere}
+html body .qa-r .qa-sources a span{flex:0 0 auto;min-width:18px;font-size:11.5px;color:var(--h-t4)}
+html body .qa-r .qa-sources a:hover{color:#fff}
+html body .qa-pages-crees{display:flex;flex-direction:column;gap:8px;margin:14px 0 6px}
+html body .qa-r a.qa-page-cree{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--h-l2);background:var(--h-s1);text-decoration:none;color:var(--h-t1);transition:border-color .2s}
+html body .qa-r a.qa-page-cree:hover{border-color:var(--h-or)}
+html body .qa-page-cree svg{flex:0 0 auto;color:var(--h-or)}
+html body .qa-page-cree span{display:flex;flex-direction:column;gap:2px;min-width:0}
+html body .qa-page-cree b{font-family:var(--h-ui);font-size:15px;font-weight:600;color:#fff}
+html body .qa-page-cree i{font-family:var(--h-ui);font-style:normal;font-size:12.5px;color:var(--h-t3)}
+/* la saisie : trombone, pièces, bandeau de modification, envoi ou arrêt */
+html body .qa-joindre{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:40px;height:46px;padding:0;border:0;background:none;color:var(--h-t2);cursor:pointer;transition:color .2s}
+html body .qa-joindre:hover{color:#fff}
+html body .qa-pieces{display:none;flex-wrap:wrap;gap:8px}
+html body .qa-pieces:not(:empty){display:flex}
+html body .qa-piece{position:relative;display:inline-flex;align-items:center;gap:8px;max-width:220px;padding:5px 30px 5px 5px;border:1px solid var(--h-l2);border-radius:12px;background:var(--h-s1);color:var(--h-t2)}
+html body .qa-piece img{width:38px;height:38px;object-fit:cover;border-radius:8px}
+html body .qa-piece>svg{margin:0 2px 0 6px}
+html body .qa-piece-nom{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--h-ui);font-size:13px}
+html body .qa-piece-x{position:absolute;top:50%;right:6px;transform:translateY(-50%);width:20px;height:20px;padding:0;border:0;border-radius:50%;background:none;color:var(--h-t3);font-size:17px;line-height:1;cursor:pointer}
+html body .qa-piece-x:hover{color:#fff}
+html body .qa-alerte{flex-basis:100%;font-family:var(--h-ui);font-size:13.5px;color:var(--h-t2)}
+html body .qa-modif-bandeau{display:none;align-items:center;justify-content:space-between;gap:10px;font-family:var(--h-ui);font-size:13.5px;color:var(--h-t2)}
+html body .qa-modif-bandeau.on{display:flex}
+html body .qa-modif-bandeau .qa-x{padding:2px}
+html body .qa-envoi.arret{background:var(--h-or-plein)}
+html body .qa-panneau.survol{box-shadow:inset 0 0 0 1px var(--h-or),-30px 0 60px -30px rgba(0,0,0,.9)}
+/* Mes questions : la recherche et la mémoire */
+html body .qa-l-gauche{display:inline-flex;align-items:center;gap:18px}
+html body .qa-l-cherche{width:100%;margin:2px 0 14px;padding:10px 12px;border:1px solid var(--h-l2);border-radius:0;background:var(--h-s1);font-family:var(--h-ui);font-size:15px;color:#fff;outline:none;transition:border-color .2s;-webkit-appearance:none;appearance:none}
+html body .qa-l-cherche:focus{border-color:var(--h-or)}
+html body .qa-l-cherche::placeholder{color:var(--h-t4)}
+html body .qa-mem-aide{margin:0 0 14px;font-family:var(--h-ui);font-size:14.5px;line-height:1.5;color:var(--h-t3)}
+html body .qa-mem{display:block;width:100%;min-height:220px;resize:none;padding:12px 14px;border:1px solid var(--h-l2);border-radius:0;background:var(--h-s1);font-family:var(--h-ui);font-size:15px;line-height:1.6;color:#fff;outline:none}
+html body .qa-mem:focus{border-color:var(--h-or)}
+/* le champ de la clé de l'API : une seule ligne, masquée */
+html body .qa-cle{display:block;width:100%;min-height:46px;padding:0 14px;border:1px solid var(--h-l2);border-radius:0;background:var(--h-s1);font-family:var(--h-ui);font-size:15px;color:#fff;outline:none}
+html body .qa-cle:focus{border-color:var(--h-or)}
+html body .qa-mem-acts{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:14px 0 20px}
+html body .qa-mem-etat{font-family:var(--h-ui);font-size:13.5px;color:var(--h-t3)}
+html body .qa-mem-b{min-height:42px;padding:0 20px;border:0;border-radius:12px;background:var(--h-or-plein);font-family:var(--h-ui);font-size:14.5px;font-weight:600;color:#000;cursor:pointer;transition:background .2s}
+html body .qa-mem-b:hover{background:color-mix(in srgb,var(--h-or) 70%,#fff)}
+@media(max-width:600px){
+  html body .qa-panneau{top:auto;left:0;width:100%;height:min(86dvh,760px);border-left:0;border-top:1px solid var(--h-l2);transform:translateY(102%)}
+  html body .qa-fil{padding:18px 16px 8px}
+  html body .qa-tete{padding:14px 12px 12px 16px}
+  html body .qa-saisie{padding:12px 12px calc(12px + env(safe-area-inset-bottom)) 10px}
+}
+@keyframes qcTourne{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){html body .qa-panneau{transition:none}html body .qa-roue{animation-duration:2.4s}}
+
+/* ════════════════════════════════════════════════════════════════════
+   L'ATTENTE ET LA PORTE (toutes les pages)
+   Emmanuel : « quand une page n'est pas encore chargée, corrige l'UI/UX,
+   et regarde ce qui s'affiche quand je ne suis pas connecté ».
+   L'attente : le cercle de chargement blanc (Emmanuel : « en blanc au lieu de la
+   couleur d'accent, partout sur le site »), seul, au milieu de la place
+   que le contenu va prendre, sans phrase. La porte : quand le compte
+   n'est pas connecté, un mot et le bouton « Se connecter », centrés, à la
+   place du contenu, et rien d'autre (ni actions, ni cadre vide).
+   ════════════════════════════════════════════════════════════════════ */
+html body .lv-roue{display:inline-block;width:22px;height:22px;border:1.5px solid rgba(255,255,255,.18);border-top-color:#fff;border-radius:50%;animation:qcTourne .8s linear infinite}
+html body .lv-attente{display:flex;align-items:center;justify-content:center;min-height:180px;padding:40px 0;border:0;background:none;animation:hVoile .4s ease .15s both}
+@keyframes qcTourne{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){html body .lv-roue{animation-duration:2.4s}}
+
+/* la croix qui termine le choix des questions à l'IA (« Choisir ») */
+html:root body #qa-ch-fin{display:inline-flex;align-items:center;justify-content:center;min-width:48px}
+
+/* ── LE MESSAGE D'UNE PAGE VIDE ──
+   Un cadre pointillé (Mémoriser) : le texte respire à l'intérieur, sans toucher le filet, et
+   prend l'interligne de la Bible (« met pareil que la bible »). La
+   première phrase forme sa propre ligne ; le reste suit la largeur. */
+html:root body:not(#_) :is(#cat-list>.sec-vide){
+  display:block;align-self:stretch;width:100%;box-sizing:border-box;margin:0 0 26px;
+  padding:22px 24px;border:1px dashed var(--h-l2);border-radius:0;background:none;
+  font-family:var(--h-texte);font-style:normal;font-size:17.5px;line-height:1.08;
+  color:rgba(255,255,255,.78);text-align:left;text-wrap:pretty;
+}
+@media(max-width:600px){html:root body:not(#_) :is(#cat-list>.sec-vide){padding:18px 18px;font-size:16.5px}}
+
+/* ── SUR ÉCRAN TACTILE, PAS DE SURVOL QUI RESTE ──
+   Un doigt laisse le « survol » sur la case qu'il vient de toucher : quand
+   le bandeau change sous lui, une autre case resterait
+   allumée. Sans souris, les cases gardent leur teinte et leurs traits. */
+@media(hover:none){
+  html:root body:not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible){background:var(--h-or-plein);box-shadow:none}
+  html:root body:not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible)::before,
+  html:root body:not(#_):not(#_):not(#_):not(#_) :is(.cat-acts,.nzm-acts)>:is(.act,.ghost-btn,.notes-btn):hover:not(:focus-visible)+:is(.act,.ghost-btn,.notes-btn)::before{opacity:1}
+}
+
+/* ── LE CERCLE QUI TOURNE, PARTOUT OÙ QUELQUE CHOSE SE FAIT ──
+   Il remplace les messages « … en cours » : petit dans un bouton ou une
+   ligne, noir sur le crème d'un bouton ; plus court en hauteur quand il
+   attend au-dessus d'une liste ou dans une fenêtre. */
+html body .lv-roue.petite{width:15px;height:15px;vertical-align:-3px;margin:0 2px}
+html:root body:not(#_) :is(.act,button.act) .lv-roue{border-color:rgba(0,0,0,.18);border-top-color:#000}
+html body .lv-attente.lv-attente-courte{min-height:0;padding:22px 0}
+html:root body:not(#_) .resume:has(>.lv-attente){border:0;background:none;padding:0;box-shadow:none;clip-path:none}
+
+
+/* ════════════════════════════════════════════════════════════════════
+   LA CROIX QUI FERME : UN SEUL DESSIN
+   Fenêtres, recherches, compte, tiroir de la Bible et feuilles d'actions
+   se ferment par la même croix : tracée fin, sans fond au repos ; au
+   survol, elle passe au blanc sur un disque sombre.
+   ════════════════════════════════════════════════════════════════════ */
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.rech-fermer,.msrch-fermer,.b-fermer,.auth-fermer,.auth-x,.bacct-x,#bp-pan .bp-fermer,.feuille-x){
+  display:inline-flex;align-items:center;justify-content:center;flex:none;width:38px;height:38px;padding:0;border:0;border-radius:50%;
+  background:transparent;box-shadow:none;color:var(--h-t3);font-size:0;line-height:1;cursor:pointer;transition:color .25s,background .25s;
+}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.rech-fermer,.msrch-fermer,.b-fermer,.auth-fermer,.auth-x,.bacct-x,#bp-pan .bp-fermer,.feuille-x):is(:hover,:focus-visible){color:#fff;background:var(--h-voile-fort);outline:none}
+html:root body:not(#_):not(#_):not(#_):not(#_):not(#_) :is(.rech-fermer,.msrch-fermer,.b-fermer,.auth-fermer,.auth-x,.bacct-x,#bp-pan .bp-fermer,.feuille-x) svg{display:block}
+
+/* ── LES FENÊTRES PASSENT AU-DESSUS DE LA CONVERSATION AVEC L'IA ──
+   Une fenêtre, une feuille d'actions ou une recherche ouverte pendant que
+   la conversation est affichée se pose par-dessus elle, voile compris. */
+html:root body:not(#_):not(#_) :is(.overlay,.rech-overlay){z-index:270}
+
+/* ── LE BANDEAU REPLIÉ (Étude, plein écran) ──
+   Trois petits points crème ; à leur toucher ils s'effacent et la bande
+   s'allonge en découvrant les boutons, puis elle se referme sur eux dans
+   le mouvement inverse et les points reviennent (commun/cadre.js, lvRepliBandeau).
+   Comme partout, elle s'ouvre en se posant doucement et se referme plus
+   vite, en accélérant (Emmanuel : on veut voir arriver ce qu'on ouvre, et
+   retrouver aussitôt ce qu'on lisait quand on le ferme). */
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli{overflow:hidden;align-items:stretch}
+/* déroulé, le bandeau ne garde que ses boutons : les trois points
+   s'effacent, et reviennent quand il se replie */
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli>.lv-repli-pts{
+  padding:10px 16px 10px 18px;border-radius:999px;position:relative;z-index:2;-webkit-tap-highlight-color:transparent;
+  max-width:60px;overflow:hidden;opacity:1;
+  transition:max-width .2s cubic-bezier(.4,0,1,1) .08s,padding .2s cubic-bezier(.4,0,1,1) .08s,opacity .14s ease .14s,background .25s,box-shadow .3s;
+}
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli.ouvert>.lv-repli-pts{
+  max-width:0;padding-left:0;padding-right:0;opacity:0;pointer-events:none;
+  transition:opacity .1s ease,max-width .2s cubic-bezier(.4,0,.2,1),padding .2s cubic-bezier(.4,0,.2,1);
+}
+/* La bande s'ouvre comme un rideau : sa largeur suit celle des boutons
+   (posée au pixel par commun/cadre.js), qui restent pleins et se
+   découvrent à mesure, sans jamais laisser de crème vide. */
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli>.lv-repli-corps{
+  display:flex;align-items:stretch;max-width:0;overflow:hidden;
+  transition:max-width .24s cubic-bezier(.4,0,1,1);
+}
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli.ouvert>.lv-repli-corps{transition:max-width .42s cubic-bezier(.2,.8,.2,1) .06s}
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli .lv-repli-corps>.res-plein-x{
+  position:relative;flex:0 0 auto;padding:10px 16px;border-radius:0;
+  transition:background .25s,box-shadow .3s;
+}
+/* un mince trait sépare chaque bouton, les trois points compris */
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli .lv-repli-corps>.res-plein-x::before{content:'';position:absolute;left:0;top:11px;bottom:11px;width:1px;background:rgba(0,0,0,.28);transition:opacity .25s}
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli .lv-repli-corps>.res-plein-x:last-child{border-radius:0 999px 999px 0;padding-right:18px}
+/* les trois points effacés, le retour ouvre la bande, sans trait devant lui */
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli .lv-repli-corps>.res-plein-x:first-child{border-radius:999px 0 0 999px;padding-left:20px}
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli .lv-repli-corps>.res-plein-x:first-child::before{opacity:0}
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli .lv-repli-corps>.res-plein-x:is(:hover,:focus-visible){z-index:1;background:color-mix(in srgb,var(--h-or) 70%,#fff);color:#000;box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent)}
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli .lv-repli-corps>.res-plein-x:is(:hover,:focus-visible)::before,
+html:root body:not(#_):not(#_) .res-plein-acts.lv-repli .lv-repli-corps>.res-plein-x:is(:hover,:focus-visible)+.res-plein-x::before{opacity:0}
+@media (prefers-reduced-motion:reduce){
+  html:root body:not(#_):not(#_) .res-plein-acts.lv-repli :is(.lv-repli-corps,.lv-repli-pts){transition:none!important}
+}
+
+/* ── LA TAILLE DU TEXTE DANS LA CONVERSATION AVEC L'IA ──
+   Les questions, les réponses, le passage cité et la réflexion de l'IA
+   suivent le réglage A− / A / A+ de « Mon compte » ; les boutons et les
+   étiquettes du panneau gardent leur taille. */
+html body .qa-q{font-size:calc(15.5px*var(--lvz,1))}
+html body .qa-r{font-size:calc(16px*var(--lvz,1))}
+html body .qa-r h2{font-size:calc(19px*var(--lvz,1))}
+html body .qa-r h3{font-size:calc(17px*var(--lvz,1))}
+html body .qa-r h4,html body .qa-r h5{font-size:calc(15.5px*var(--lvz,1))}
+html body .qa-r table{font-size:calc(14.5px*var(--lvz,1))}
+html body .qa-cite-txt{font-size:calc(14.5px*var(--lvz,1))}
+html body .qa-pensee{font-size:calc(14px*var(--lvz,1))}
+
+/* ═══════════════════════════════════════
+   SUPPRIMER SON COMPTE (toutes les pages)
+   « Supprimer mon compte » se tient sous « Déconnexion », plus effacé
+   qu'elle : on ne le touche pas par mégarde. Le lien de la confidentialité
+   vient dessous, et sous « Créer un compte ». La fenêtre reprend le panneau
+   commun ; elle passe au-dessus de « Mon compte », d'où on l'ouvre. */
+html:root body:not(#_):not(#_):not(#_) .lv-suppr-lien{display:block;margin-top:10px;font-family:var(--h-ui);font-size:13px;color:var(--h-t4);background:none;border:0;padding:0;cursor:pointer;text-align:center;width:100%}
+html:root body:not(#_):not(#_):not(#_) .lv-suppr-lien:is(:hover,:focus-visible){color:var(--h-t2);outline:none}
+html:root body:not(#_):not(#_):not(#_) .lv-suppr-lien[hidden]{display:none}
+html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr{position:fixed;inset:0;z-index:5000;display:none;align-items:center;justify-content:center}
+html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr.on{display:flex}
+html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr .lv-suppr-x{position:absolute;top:18px;right:14px}
+html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr .lv-suppr-mdp{width:100%;margin-top:4px}
+html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr .lv-suppr-msg{min-height:1.2em;margin:10px 0 0;font-family:var(--h-ui);font-size:14px;color:var(--h-t2)}
+html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr.attente .modal-btns{opacity:.45;pointer-events:none}
+html:root body:not(#_):not(#_):not(#_) .lv-confid{display:block;margin-top:14px;font-family:var(--h-ui);font-size:12.5px;color:var(--h-t4);text-align:center;text-decoration:none}
+html:root body:not(#_):not(#_):not(#_) .lv-confid:is(:hover,:focus-visible){color:var(--h-t2);outline:none}
+html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr .modal-btns>button{font-family:var(--h-ui);font-size:15px;font-weight:600;letter-spacing:0;text-transform:none;color:#0a0a0a;min-height:44px;padding:11px 22px;border:0;cursor:pointer}
+html:root body:not(#_):not(#_):not(#_) .overlay.lv-suppr .modal-titre{padding-right:30px}
+
+
+/* ═══════════════════════════════════════
+   SUR TÉLÉPHONE, RIEN SOUS 13 PX (toutes les pages)
+   EB Garamond paraît plus petite que les autres polices : sur téléphone,
+   les étiquettes, les noms de la barre du bas, les petits boutons et les
+   dates montent à 13 px, pour qu'aucun texte de l'interface ne passe sous
+   cette taille. Les numéros de versets, les exposants et l'onglet Bible à
+   gauche (en capitales espacées, il grandirait sur ce qu'on lit) gardent
+   la leur. */
+@media(max-width:720px){
+  html:root body:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_) :is(.nav-bas a,.auth-m-or,.auth-or,.ab-ou,.lit-d,.lv-confid,.lvp-oter,.sb-btn,.sb-oter,.sb-x,.testament,
+  .lbl,.modal-flbl,.mv-ecart-lab,.mv-bible,.sec-nom,.sec-n,.sec-go,.cat-go,.cat-pct,.mini-act,#sel-all,.trash-vcat,.q-label,.move-sec,.srch-th,.sum-t,.vnote-titre,
+  .mbib-fil,.mbib-test,.mbib-grp,.mbib-vn,.mbib-tout,.mbib-go,.bp-page,.qa-l-d,.qa-l-n,.qa-sources-t,.qa-sources a span,.qa-page-cree i,
+  .bib-reprendre .br-l,.ch-vulg,.notes-btn,.notes-cat-nom,.notes-cat-n,.notes-scat-nom,.surl-scat-nom,.surl-scat-n,.surl-plus,.surl-oter,.b-r span,
+  .sgm-sec-nom,.sgm-date,.nzm-date,.med-proprio-l,.ttx-lab,.tog-lab,.reessayer,.ab-principal,.q-lien){font-size:13px}
+}
+
+/* ── LES FENÊTRES COMMUNES, LA MÊME TAILLE PARTOUT ──
+   « Mon compte », la connexion, la recherche et la conversation avec l'IA se
+   montrent à l'écran au même niveau sur toutes les pages, 110 % sur
+   ordinateur (Emmanuel : « cette page n'est pas pareille en fonction de où
+   on se trouve »). Une page sans zoom les agrandit d'autant ; l'accueil
+   (déjà à 110 %), la Bible (133 %) et Mémoriser règlent les leurs dans
+   leur propre feuille. */
+@media(min-width:721px) and (not (pointer:coarse)){html body :is(.auth-modal,.rech-boite,.qa-panneau){zoom:1.1}}
+
+/* « Mon compte » est écrit trois fois (l'accueil et Étude, la Bible, Mémoriser) ;
+   ces règles le rendent identique partout, sur le modèle de celui de
+   l'accueil : mêmes marges, mêmes interlignes, même interrupteur, même
+   « Déconnexion ». */
+html:root body:not(#_):not(#_) :is(.auth-modal,#bacct-voile .bacct,#auth-overlay .auth-box){padding:32px 30px}
+html:root body:not(#_):not(#_) #bacct-voile{padding:24px}
+@media(max-width:720px){html:root body:not(#_):not(#_) :is(.auth-modal,#bacct-voile .bacct,#auth-overlay .auth-box){padding:26px 22px}}
+html:root body:not(#_):not(#_) :is(#auth-in .auth-m-title,#auth-in .bacct-t,#macct-t){line-height:1.75;margin:0 0 6px}
+html:root body:not(#_):not(#_) :is(#auth-in-email,#bacct-mail,#macct-mail){line-height:1.75;margin:0 0 24px}
+html:root body:not(#_):not(#_) #auth-in .ttx-row{margin:12px 0 4px}
+html:root body:not(#_):not(#_) #auth-in .tog-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:12px 0 4px;padding:14px 2px 0}
+html:root body:not(#_):not(#_) #auth-in .tog-sw{position:relative;flex:none;cursor:pointer}
+html:root body:not(#_):not(#_) #auth-in .tog-sw::after{content:'';position:absolute;top:50%;transform:translateY(-50%);transition:left .25s,background .25s}
+html:root body:not(#_):not(#_) #auth-in #auth-logout{display:block;width:100%;margin:14px 0 0;padding:0;border:0;background:none;font-family:var(--h-ui);font-size:13.5px;font-weight:400;letter-spacing:0;line-height:normal;text-align:center}
+html:root body:not(#_):not(#_) #auth-in a[href*="confidentialite"]{line-height:1.75}
+
+/* La fenêtre de connexion de la Bible suit celle des autres pages : même
+   place au centre de l'écran, mêmes marges, même « ou », mêmes liens. */
+html:root body:not(#_):not(#_) #auth-voile{align-items:center;padding:24px}
+html:root body:not(#_):not(#_) #auth-voile .ab-boite{position:relative;padding:32px 30px}
+html:root body:not(#_):not(#_) #auth-voile .ab-titre{line-height:1.75;margin:0 0 26px}
+html:root body:not(#_):not(#_) #auth-voile .ab-ou{margin:16px 0;text-transform:none;line-height:21px}
+html:root body:not(#_):not(#_) #auth-voile .ab-oubli{display:block;width:100%;margin:14px 0 0;padding:0;line-height:normal;text-align:center}
+html:root body:not(#_):not(#_) #auth-voile a[href*="confidentialite"]{line-height:1.75}
+@media(max-width:720px){html:root body:not(#_):not(#_) #auth-voile .ab-boite{padding:26px 22px}}
+
+/* La connexion de Mémoriser (la page demande d'être connecté) prend la même
+   fenêtre que la connexion des autres pages : même largeur, mêmes tailles,
+   mêmes espacements, 110 % sur ordinateur. */
+html:root body:not(#_):not(#_) #auth-screen .auth-panel{width:100%;max-width:400px;padding:32px 30px;background-image:none}
+html:root body:not(#_):not(#_) #auth-screen .auth-paneltitle{font-size:28px;line-height:1.75;margin:0 0 26px}
+html:root body:not(#_):not(#_) #auth-screen .auth-fieldrow{margin:0 0 10px}
+html:root body:not(#_):not(#_) #auth-screen .auth-fieldrow .field{height:auto}
+html:root body:not(#_):not(#_) #auth-screen .auth-primary{margin:6px 0 0;padding:11px 22px;font-size:14px;letter-spacing:.01em;line-height:1.15;height:auto;min-height:44px}
+html:root body:not(#_):not(#_) #auth-screen .auth-or{margin:16px 0;font-weight:400;line-height:21px}
+html:root body:not(#_):not(#_) #auth-screen .auth-google{padding:11px 22px;font-size:14px;line-height:1.15;height:auto;min-height:44px}
+html:root body:not(#_):not(#_) #auth-screen .auth-link{margin:14px 0 0;padding:0;line-height:normal}
+html:root body:not(#_):not(#_) #auth-screen a[href*="confidentialite"]{line-height:1.75}
+@media(min-width:721px) and (not (pointer:coarse)){html:root body:not(#_):not(#_) #auth-screen .auth-panel{zoom:1.1}}
+@media(max-width:720px){html:root body:not(#_):not(#_) #auth-screen .auth-panel{padding:26px 22px}}
+
+/* L'onglet Bible et son tiroir ont à l'écran la taille qu'ils ont sur
+   l'accueil (110 %) : sur une page sans zoom, l'onglet s'agrandit d'autant
+   et le tiroir prend 704 px (640 px à 110 %). L'accueil et la Bible règlent
+   les leurs dans leur propre feuille. */
+@media(min-width:721px) and (not (pointer:coarse)){
+  html body #bp-tab{zoom:1.1}
+  html body #bp-pan{width:min(704px,100vw)}
+}

@@ -1,0 +1,34 @@
+# Les dimanches et solennités de l'année liturgique, avec leur Évangile,
+# pour l'accueil : chaque semaine, le robot complète, d'après l'AELF, la
+# liste de l'année en cours et de la suivante, et la range dans le coffre
+# R2 (dimanches/AAAA.json). L'AELF publie quelques mois à l'avance : la
+# liste se remplit au fil des semaines. Il tourne aussi quand son script
+# change.
+name: Dimanches de l'année
+
+on:
+  schedule:
+    - cron: '41 4 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/dimanches.yml', '.github/coffre/dimanches.py']
+
+permissions:
+  contents: read
+
+env:
+  AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+  AWS_DEFAULT_REGION: auto
+  AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+  AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+
+jobs:
+  dimanches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compléter les dimanches de l'année
+        run: python3 .github/coffre/dimanches.py

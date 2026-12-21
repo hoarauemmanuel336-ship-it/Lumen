@@ -1,0 +1,3151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock"><style>html{color-scheme:dark}@media (prefers-color-scheme:dark){html{color-scheme:dark}}@media (prefers-color-scheme:light){html{color-scheme:dark}}</style>
+<title>Apprendre les versets de la Bible par cœur · Lumen Veritatis</title>
+<meta name="description" content="Apprenez des versets de la Bible par cœur, à votre rythme, par séries de questions à choix multiple, avec des versets de base choisis pour chaque grand thème de la foi.">
+<link rel="canonical" href="https://lumenveritatis.net/memoriser.html">
+<link rel="manifest" href="/memoriser-manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icones/memoriser-180.png">
+<meta name="theme-color" content="#000000">
+<!-- Firebase se télécharge dès l'ouverture, en parallèle, mais ne s'exécute
+     qu'après le haut de la page (voir « FIREBASE » plus bas) : la barre et
+     l'écran s'affichent sans l'attendre. -->
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js">
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js">
+<link rel="preload" as="script" href="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js">
+<style>
+:root{
+  --encre:#000000;--encre-2:#0b0b0b;
+  --or:#e6d0a0;--or-pale:#f8f3e6;
+  /* fond de survol : la couleur d'accent, une seule intensité pour tout
+     le site. La seconde ligne suit l'accent quand il change ; un vieux
+     navigateur l'ignore et garde la première. */
+  --surv:rgba(230,208,160,.06);
+  --surv:color-mix(in srgb, var(--or) 6%, transparent);
+  /* texte sélectionné : la même couleur, franche cette fois, avec le
+     texte en noir pour rester lisible. */
+  --sel:rgba(230,208,160,.5);
+  --sel:color-mix(in srgb, var(--or) 50%, transparent);
+  --parchemin:#ffffff;--pa:rgba(255,255,255,.6);--pa2:rgba(255,255,255,.5);
+  --filet:rgba(231,224,207,.14);--filet-f:rgba(231,224,207,.28);
+  --parchemin-att:rgba(255,255,255,.52);--filet-fort:rgba(231,224,207,.34);
+  --rouge:#c75d52;--ambre:#cfa24f;--vert:#7ba37e;--pourpre:#8e3a36;
+  --serif:'EB Garamond',Georgia,serif;--display:'Cormorant Garamond',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{height:100%}
+body{background:var(--encre);color:var(--parchemin);font-family:var(--serif);font-size:20px;line-height:1.6;min-height:100%;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+:focus{outline:none}
+html{scrollbar-color:rgba(230,208,160,.35) var(--encre)}
+
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* champ de saisie : fond sombre, filet fin, accent au focus */
+.field{width:100%;background:#161616;border:1px solid var(--filet-f);color:var(--parchemin);font-family:var(--serif);font-size:16px;padding:10px 13px;outline:none;border-radius:0;transition:border-color .3s}
+.field:focus{border-color:var(--or)}
+.field::placeholder{color:var(--pa2)}
+.field:focus{border-bottom-color:var(--or)}
+textarea.field{resize:vertical;min-height:92px;line-height:1.45;display:block}
+
+/* ═══ RECHERCHE, DÉPLACEMENT, CONNEXION ═══ */
+.mov-v{flex-shrink:0;color:var(--pa2);font-size:14px;line-height:1;cursor:pointer;opacity:.6;transition:color .3s,opacity .3s;padding:0 4px}
+.mov-v:hover{opacity:1;color:var(--or)}
+.srch-v{padding:9px 11px;border:1px solid var(--filet);margin-bottom:7px;cursor:pointer;transition:border-color .2s}
+.srch-v:hover,.srch-v.kact{border-color:var(--or);background:var(--surv)}
+.srch-v .vref{color:var(--or);margin-right:8px}
+.srch-v .vtext{color:var(--pa);font-size:14px}
+.srch-vide{color:var(--pa);font-size:14px;padding:8px 0}
+.move-row{padding:10px 12px;border:1px solid var(--filet);margin-bottom:8px;cursor:pointer;transition:border-color .2s,color .2s}
+.move-row:hover{border-color:var(--or);color:var(--or)}
+#m-search .modal,#m-move .modal{max-height:82vh;overflow:auto}
+#auth-screen{display:none;align-items:center;justify-content:center;min-height:calc(100vh - 86px);background:transparent;padding:32px 24px}
+.auth-panel{position:relative;width:100%;max-width:400px;border:1px solid var(--filet-f);background:var(--encre);padding:40px 34px;animation:fade .35s ease both}
+.auth-paneltitle{font-family:var(--display);font-size:24px;text-align:center;margin-bottom:24px;color:var(--parchemin)}
+.auth-fieldrow{margin-bottom:20px}
+.auth-primary{display:block;width:100%;text-align:center;padding:13px;margin-top:10px;background:var(--or-plein,#efe6cf);color:var(--encre);font-family:var(--display);font-size:15px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;transition:background .3s}
+.auth-primary:hover{background:var(--or-pale)}
+.auth-or{display:flex;align-items:center;gap:14px;color:var(--pa2);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:22px 0}
+.auth-or::before,.auth-or::after{content:'';flex:1;height:1px;background:var(--filet)}
+.auth-google{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:11px;border:1px solid var(--filet-f);font-family:var(--serif);font-size:15px;color:var(--parchemin);transition:border-color .3s,background .3s}
+.auth-google:hover{border-color:var(--or);background:var(--surv)}
+.auth-link{display:block;width:100%;text-align:center;color:var(--pa);font-size:14px;margin-top:22px;transition:color .3s}
+.auth-link:hover{color:var(--or)}
+.auth-msg{font-size:14px;line-height:1.5;padding:9px 13px;margin-bottom:18px;display:none}
+.auth-msg.err{display:block;background:rgba(154,59,59,.16);border:1px solid var(--pourpre);color:#eba5a5}
+.auth-msg.ok{display:block;background:rgba(123,163,126,.14);border:1px solid var(--vert);color:#a9cdab}
+
+/* ═══ APP ═══ */
+#app{display:none;min-height:calc(100vh - 86px);flex-direction:column}
+#app.on{display:flex}
+.wrap{flex:1;width:100%;max-width:680px;margin:0 auto;padding:46px 26px 80px}
+
+.lbl{font-family:var(--display);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--pa)}
+
+/* bascule Versets de base / Mes versets : des onglets sobres, un filet
+   d'accent sous celui où l'on est, comme un intercalaire dans un classeur */
+.modes{display:flex;flex-wrap:wrap;gap:30px;margin:0 0 34px;border-bottom:1px solid var(--filet)}
+.mode{background:none;border:0;padding:0 0 13px;font-family:var(--display);font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--pa2);cursor:pointer;position:relative;transition:color .3s}
+.mode:hover{color:var(--pa)}
+.mode.on{color:var(--or)}
+.mode.on::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--or)}
+.block{margin-bottom:42px}
+.block-head{margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--filet)}
+
+/* catégories + mémoire */
+.cat{border-bottom:1px solid var(--filet)}
+.cat-row{display:flex;align-items:center;gap:14px;padding:15px 2px;cursor:pointer}
+.cat-check{flex-shrink:0;width:16px;height:16px;border:1px solid var(--filet-f);position:relative;transition:border-color .3s}
+.cat-check::after{content:'';position:absolute;inset:3px;background:var(--or-plein,#efe6cf);opacity:0;transition:opacity .2s}
+/* Le cadre est le signe d'une catégorie, la coche celui d'un verset compté
+   dans les révisions : deux formes pour deux niveaux. Coche pâle : le verset
+   est mis de côté. */
+.v-check{flex-shrink:0;width:14px;height:14px;margin-top:2px;position:relative;cursor:pointer;color:var(--or)}
+.v-check::after{content:'\2713';position:absolute;inset:0;font-family:var(--serif);font-size:14px;line-height:14px;text-align:center;opacity:.16;transition:opacity .2s}
+.v-check.on::after{opacity:1}
+/* Bloc « Bible du site » dans la fenêtre du verset : le texte de référence,
+   pour voir l'écart, et l'interrupteur qui le déclare voulu. */
+.mv-ecart{margin:-6px 0 18px;padding:14px 16px 4px;border:1px solid var(--filet);background:var(--encre-2)}
+.mv-ecart-lab{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ambre);margin-bottom:7px}
+.mv-ecart-txt{font-family:var(--serif);font-size:15px;line-height:1.5;color:var(--pa)}
+.mv-ecart .tog-row{margin:12px 0 8px;padding-top:12px}
+.cat.sel .cat-check{border-color:var(--or)}
+.cat.sel .cat-check::after{opacity:1}
+.cat.part .cat-check{border-color:var(--or)}
+.cat.part .cat-check::after{opacity:1;inset:7px 3px}
+.cat-name{flex:1;font-family:var(--display);font-size:20px;color:var(--parchemin);transition:color .3s}
+.cat-row:hover .cat-name{color:var(--or-pale)}
+.cat-dist{display:flex;width:64px;height:3px;flex-shrink:0;overflow:hidden}
+.cat-dist i{display:block;height:100%}
+.cat-dist .r{background:var(--rouge)}.cat-dist .a{background:var(--ambre)}.cat-dist .v{background:var(--vert)}
+.cat-dist .e{background:var(--filet)}
+.cat-chev{flex-shrink:0;font-family:var(--display);font-size:20px;color:var(--pa2);transition:transform .3s,color .3s;line-height:1}
+.cat.open .cat-chev{transform:rotate(90deg);color:var(--or)}
+.cat-body{display:none;padding:4px 0 20px 30px}
+.cat.open .cat-body{display:block;animation:fade .35s ease both}
+.vrow{display:flex;align-items:center;gap:14px;padding:11px 0;border-top:1px solid var(--filet)}
+.vline{display:flex;align-items:center;gap:14px;flex:1;min-width:0;cursor:pointer}
+.vline:hover .vref{color:var(--or-pale)}
+.vline:hover .vtext{color:var(--pa)}
+.vref{flex-shrink:0;font-family:var(--display);font-size:15px;color:var(--or);width:124px}
+.vtext{flex:1;font-size:15px;color:var(--pa);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .25s}
+.lvl{display:flex;gap:8px;flex-shrink:0}
+/* ── MARQUES SUR LA LIGNE D'UN VERSET ──
+   Un petit signe entre le texte et les pastilles, le ≠ : le texte
+   s'écarte de la Bible du site ; il se tait dès que l'écart est déclaré
+   voulu (dans la fenêtre du verset). Un verset présent dans plusieurs
+   catégories n'a pas de signe (Emmanuel : « supprime l'icône ») ; sa
+   progression y reste partagée. */
+.vmq{display:inline-flex;align-items:center;gap:9px;flex-shrink:0}
+.mq{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;color:var(--pa2);font-family:var(--display);font-size:15px;line-height:1;transition:color .3s;position:relative}
+.mq::before{content:'';position:absolute;inset:-8px}
+.mq svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round}
+.mq-ecart{display:none;color:var(--ambre);cursor:pointer}
+.mq-ecart.on{display:inline-flex}
+.mq-ecart:hover{color:var(--or-pale)}
+.mq-ecart::before{content:'';position:absolute;inset:-12px -6px}   /* zone tactile */
+/* le signe d'écart paraît aussi sur la catégorie et sur la question */
+.cat-name{display:flex;align-items:baseline;gap:10px;min-width:0}
+.cat-nom-t{min-width:0}
+.cat-ecart{display:none;flex-shrink:0;color:var(--ambre);font-family:var(--display);font-size:16px;line-height:1}
+.cat-ecart.on{display:inline}
+.qbox{position:relative}
+.q-ecart{display:none;position:absolute;top:-6px;right:0;padding:6px 8px;color:var(--ambre);font-family:var(--display);font-size:17px;line-height:1;cursor:pointer;background:none;border:0}
+.q-ecart::before{content:'';position:absolute;inset:-8px}
+.q-ecart.on{display:block}
+.q-ecart:hover{color:var(--or-pale)}
+/* sur la catégorie et la section, le même signe ; un toucher mène au
+   verset concerné, ou à leur liste s'il y en a plusieurs */
+.cat-ecart{cursor:pointer}
+.sec-mq{display:inline-flex;align-items:center;gap:10px;margin-right:6px}
+.sec-mq-ecart{display:none;color:var(--ambre);cursor:pointer}
+.sec-mq-ecart.on{display:inline}
+/* le verset que l'on vient de rejoindre s'éclaire un instant */
+.vrow.vu-trace{animation:vuTrace 1.8s ease both}
+@keyframes vuTrace{0%,35%{background:rgba(230,208,160,.14)}100%{background:transparent}}
+.vrow.vu-clin{animation:vuClin .9s ease 2}
+@keyframes vuClin{0%,100%{filter:none}35%{filter:drop-shadow(0 0 12px #fff) drop-shadow(0 0 4px #fff)}}
+/* sur les propositions : les signes, discrets, dans le coin haut droit ;
+   ils ne se touchent pas (toucher la proposition, c'est répondre) */
+.omq{position:absolute;top:9px;right:14px;display:inline-flex;align-items:center;gap:7px;pointer-events:none}
+.omq-e{color:var(--ambre);font-family:var(--display);font-size:14px;line-height:1}
+.omq-j{display:inline-flex;color:var(--pa2)}
+.omq-j svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round}
+.dot{width:13px;height:13px;border-radius:50%;cursor:pointer;opacity:.22;transition:opacity .25s,box-shadow .25s;position:relative}
+.dot::before{content:'';position:absolute;inset:-9px -4px}   /* zone tactile, invisible */
+.dot:not(.act):hover{opacity:.6}
+.dot.r{background:var(--rouge)}.dot.a{background:var(--ambre)}.dot.v{background:var(--vert)}
+.dot.act{opacity:1;box-shadow:0 0 0 1px var(--encre),0 0 0 2px currentColor}
+.dot.r.act{color:var(--rouge)}.dot.a.act{color:var(--ambre)}.dot.v.act{color:var(--vert)}
+.cat-custom-acts{display:flex;gap:18px;padding:14px 0 4px;border-top:1px solid var(--filet);margin-top:6px}
+.mini-act{font-family:var(--display);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--pa);transition:color .3s}
+.mini-act:hover{color:var(--or)}
+.mini-act.del:hover{color:var(--pourpre)}
+.del-v{flex-shrink:0;color:var(--pa2);font-size:16px;line-height:1;transition:color .3s}
+.del-v:hover{color:var(--pourpre)}
+
+.ghost-btn{margin-top:18px;font-family:var(--display);font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--pa);border:1px solid var(--filet-f);padding:9px 18px;transition:all .3s}
+.ghost-btn:hover{border-color:var(--or);color:var(--or);background:var(--surv)}
+
+.start{display:block;width:100%;text-align:center;padding:17px;margin-top:10px;background:var(--or-plein,#efe6cf);color:var(--encre);font-family:var(--display);font-size:16px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;transition:background .3s}
+.start:hover{background:var(--or-pale)}
+.start:disabled{opacity:.35;cursor:default}
+.start.pas-pret{opacity:.6}
+.reset-link{display:block;margin:36px auto 0;font-size:13px;letter-spacing:.06em;color:var(--pa2);transition:color .3s}
+.reset-link:hover{color:var(--pourpre)}
+
+/* ═══ STUDY ═══ */
+#study{display:none}
+.study-top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:38px;margin-bottom:48px;padding-bottom:14px;border-bottom:1px solid var(--filet)}
+.finish{font-family:var(--display);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--pa);border:1px solid var(--filet-f);padding:8px 18px;transition:all .3s}
+.finish:hover{border-color:var(--or);color:var(--or);background:var(--surv)}
+.qbox{text-align:center;margin-bottom:28px;animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
+.q-label{font-family:var(--display);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--or);margin-bottom:24px}
+.rule{width:38px;height:1px;background:var(--or);opacity:.5;margin:24px auto}
+.q-prompt{font-family:var(--serif);font-size:calc(27px*var(--lvz,1));line-height:1.62;color:var(--parchemin);max-width:30em;margin:0 auto}
+.q-prompt.ref{font-family:var(--display);font-style:normal;font-size:calc(38px*var(--lvz,1));letter-spacing:.03em;color:var(--or)}
+.opts{display:grid;gap:11px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{text-align:left;padding:16px 20px;border:1px solid var(--filet);background:var(--encre-2);font-family:var(--serif);font-size:calc(17px*var(--lvz,1));line-height:1.5;color:rgba(255,255,255,.9);transition:border-color .25s,color .25s,background .25s;animation:rise .45s cubic-bezier(.2,.7,.3,1) both}
+.opt .num{font-family:var(--display);font-size:13px;color:var(--pa2);margin-right:10px}
+/* le texte d'un verset se compose comme dans la Bible : justifié, avec la
+   coupure des mots (Emmanuel) */
+.opt{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
+/* les références, elles, tiennent sur une ligne : au fer à gauche */
+.opts.two .opt{text-align:left;-webkit-hyphens:none;hyphens:none}
+.opt.refopt{font-family:var(--display);font-size:calc(19px*var(--lvz,1));letter-spacing:.03em}
+/* ── LE SURVOL N'EXISTE QU'AVEC UNE SOURIS ──
+   Sur un écran tactile, le navigateur garde l'état « survolé » à l'endroit
+   du dernier toucher : la proposition suivante, née sous le doigt, le
+   prendrait aussitôt. Les effets de survol du quiz ne valent donc que pour
+   un vrai pointeur. Le voile se pose sur le fond de la proposition, il ne
+   le remplace pas. */
+@media (hover:hover) and (pointer:fine){
+  .opt:hover:not(:disabled){border-color:var(--or);color:var(--parchemin);background:linear-gradient(var(--surv),var(--surv)),var(--encre-2)}
+}
+.opt.ok{border-color:var(--vert);color:#bcdcbe;background:rgba(123,163,126,.1)}
+.opt.ok .num{color:var(--vert)}
+.opt.bad{border-color:var(--pourpre);color:#e0a8a8;background:rgba(154,59,59,.12)}
+.opt.reveal{border-color:var(--vert);color:#bcdcbe}
+.opt:disabled{cursor:default}
+
+/* ═══ AUTO-ÉVALUATION ═══
+   Trois points de couleur sous le texte à retrouver, pour dire ce dont on
+   s'est souvenu. Les propositions restent visibles : ne pas les lire
+   d'abord est la discipline du lecteur. Rien n'est écrit sous les points,
+   le mot paraît au survol. */
+.rappel{display:flex;justify-content:center;align-items:center;gap:38px;margin-top:28px}
+/* ── UN VERSET JAMAIS FAIT EST ROUGE ──
+   Emmanuel : « mets directement du rouge pour ceux qu'on a jamais fait ».
+   Sa pastille rouge est allumée d'office et rien n'est exigé avant de
+   répondre ; toucher une autre couleur fixe son point de départ (voir
+   answer). Les propositions restent pleinement lisibles. La classe
+   « attend » et le tremblement ne servent plus qu'en réserve. */
+.rappel.secoue{animation:secoue .45s}
+@keyframes secoue{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+.opts.attend .opt{opacity:.3}
+.rap{position:relative;display:inline-flex;padding:2px}
+.rap::before{content:'';position:absolute;inset:-16px}   /* zone tactile confortable, invisible */
+.rap .pastille{width:11px;height:11px;border-radius:50%;display:block;opacity:.42;transition:opacity .3s,transform .3s}
+.rap[data-r="r"] .pastille{background:var(--rouge)}
+.rap[data-r="a"] .pastille{background:var(--ambre)}
+.rap[data-r="v"] .pastille{background:var(--vert)}
+@media (hover:hover) and (pointer:fine){.rap:hover:not(:disabled) .pastille{opacity:1;transform:scale(1.3)}}
+.rap.choisi .pastille{opacity:1;transform:scale(1.15)}
+.rap:disabled{cursor:default}
+.rap:disabled:not(.choisi) .pastille{opacity:.1;transform:none}
+.opts{margin-top:26px}
+@media(max-width:600px){.rappel{gap:34px}}
+/* ── LES PASTILLES DES PROPOSITIONS ──
+   Emmanuel révise aussi les propositions : « je regarde toutes les
+   références dans les options et j'essaie de me souvenir du verset, et
+   inversement ». Chaque proposition porte donc ses trois pastilles, qui
+   paraissent au survol, la couleur de son verset allumée ; les toucher pose
+   cette couleur sans répondre. La bonne réponse n'en porte pas : sa couleur
+   se pose en haut. Qu'elle se distingue ainsi est voulu, puisqu'on survole
+   au moment où l'on choisit.
+   SUR TÉLÉPHONE, rien ne se survole : un petit bouton sous les propositions
+   fait paraître leurs pastilles, cachées de nouveau à chaque question (« si
+   ça s'affiche direct, en voyant les niveaux, on devine la réponse »).
+   Les pastilles se rangent À LA VERTICALE, contre le bord droit, à
+   mi-hauteur, sans cadre. Leur colonne prend 20px de plus que la marge
+   gauche, la même qu'elles soient visibles ou non : le texte ne bouge
+   jamais. */
+.opt{position:relative;padding-right:40px}
+.odots{position:absolute;right:15px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:7px;opacity:0;pointer-events:none;transition:opacity .25s}
+.opt:focus-visible .odots{opacity:1;pointer-events:auto}
+@media (hover:hover) and (pointer:fine){.opt:hover:not(:disabled) .odots{opacity:1;pointer-events:auto}}
+.odots-tog{display:none}
+@media(hover:none){
+  .opts.odots-on .opt:not(:disabled) .odots{opacity:1;pointer-events:auto}
+  .odots-tog{display:flex;align-items:center;justify-content:center;gap:7px;margin:18px auto 0;padding:12px 18px;border:1px solid var(--filet);border-radius:999px;background:transparent;transition:border-color .25s}
+  .odots-tog span{width:6px;height:6px;border-radius:50%;background:var(--pa2);opacity:.6;transition:background .25s,opacity .25s}
+  .odots-tog[aria-pressed="true"]{border-color:var(--or)}
+  .odots-tog[aria-pressed="true"] span:nth-child(1){background:var(--rouge);opacity:1}
+  .odots-tog[aria-pressed="true"] span:nth-child(2){background:var(--ambre);opacity:1}
+  .odots-tog[aria-pressed="true"] span:nth-child(3){background:var(--vert);opacity:1}
+  .odots-tog:disabled{opacity:.25}
+}
+.opt:disabled .odots{opacity:0}
+.odot{position:relative;display:block;width:8px;height:8px;border-radius:50%;opacity:.3;transition:opacity .25s,transform .25s;cursor:pointer}
+/* la cible du doigt s'élargit sur les côtés et s'arrête à mi-chemin de la
+   pastille voisine : la colonne reste plus basse qu'une proposition d'une
+   ligne */
+.odot::before{content:'';position:absolute;inset:-3px -10px}
+.odot[data-r="r"]{background:var(--rouge)}
+.odot[data-r="a"]{background:var(--ambre)}
+.odot[data-r="v"]{background:var(--vert)}
+@media (hover:hover) and (pointer:fine){.odot:hover{opacity:1;transform:scale(1.3)}}
+.odot.choisi{opacity:1;transform:scale(1.15)}
+
+/* ═══ SUMMARY ═══ */
+#summary{display:none;text-align:center;padding-top:48px;animation:fade .5s ease both}
+.sum-num{font-family:var(--display);font-size:72px;line-height:1;color:var(--or)}
+.sum-sub{font-size:15px;letter-spacing:.04em;color:var(--pa);margin:14px 0 8px}
+.sum-detail{font-size:14px;color:var(--pa2);margin-bottom:8px}
+.sum-rap{font-size:13px;letter-spacing:.03em;color:var(--pa2);margin-bottom:32px}
+/* le bilan : la répartition en couleurs, puis les versets manqués */
+.sum-detail{display:flex;justify-content:center;gap:22px}
+.sum-c{display:inline-flex;align-items:center;gap:8px;font-size:17px;color:var(--parchemin)}
+.sum-c b{font-weight:500}
+.sum-dot{display:inline-block;flex:none;width:10px;height:10px;border-radius:50%}
+.sum-t{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--pa);margin:26px 0 10px}
+.sum-liste{list-style:none;margin:0 auto;padding:0;max-width:420px;text-align:left}
+.sum-liste li{display:flex;align-items:center;gap:12px;padding:9px 2px;border-top:1px solid var(--filet);font-size:17px;letter-spacing:0;color:var(--parchemin)}
+.sum-liste li:last-child{border-bottom:1px solid var(--filet)}
+#sum-back{max-width:260px;margin:0 auto}
+
+/* ═══ MODAL ═══ */
+.overlay{position:fixed;inset:0;z-index:120;background:rgba(4,4,4,.9);display:none;align-items:center;justify-content:center;padding:24px}
+.overlay.on{display:flex}
+.modal{width:100%;max-width:460px;background:var(--encre);border:1px solid var(--filet-f);padding:38px 34px;animation:rise .35s ease both}
+.modal-title{font-family:var(--display);font-size:23px;margin-bottom:26px}
+.modal .auth-fieldrow{margin-bottom:18px}
+.modal-flbl{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pa2);margin-bottom:5px}
+.modal-btns{display:flex;justify-content:flex-end;gap:14px;margin-top:28px}
+.mdlg-txt{font-size:15px;line-height:1.65;color:var(--pa);white-space:pre-line}
+#m-conf .modal,#m-info .modal{max-width:420px}
+#m-conf .modal-title,#m-info .modal-title{margin-bottom:16px}
+/* la rangée d'actions passe à la ligne au lieu de sortir de l'écran, et
+   chaque action reçoit une zone tactile confortable */
+.cat-custom-acts{flex-wrap:wrap;row-gap:12px}
+.mini-act{position:relative;display:inline-block}
+.cat-custom-acts .mini-act::before{content:'';position:absolute;inset:-13px -8px}
+.m-cancel{font-family:var(--display);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--pa);padding:9px 16px;transition:color .3s}
+.m-cancel:hover{color:var(--or)}
+.m-ok{font-family:var(--display);font-size:14px;letter-spacing:.1em;text-transform:uppercase;background:var(--or-plein,#efe6cf);color:var(--encre);padding:10px 22px;transition:background .3s}
+.m-ok:hover{background:var(--or-pale)}
+
+@media(max-width:600px){
+  .auth-panel{padding:40px 26px}
+  .wrap{padding:32px 16px 60px}
+  .opts.two{grid-template-columns:1fr}
+  .q-prompt{font-size:calc(23px*var(--lvz,1))}
+  .q-prompt.ref{font-size:calc(30px*var(--lvz,1))}
+  .vref{width:96px;font-size:14px}
+  .vtext{display:none}
+}
+/* corbeille */
+.trash-body{animation:fade .35s ease both;padding-top:6px}
+.trash-item{display:flex;align-items:center;gap:14px;padding:11px 0;border-top:1px solid var(--filet)}
+.trash-vmeta{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.trash-vref{font-family:var(--display);font-size:15px;color:var(--or)}
+.trash-vcat{font-size:12px;color:var(--pa2);letter-spacing:.04em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trash-acts{display:flex;gap:16px;flex-shrink:0}
+.trash-act{font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--pa);transition:color .3s}
+.trash-act:hover{color:var(--or)}
+.trash-act.del:hover{color:var(--pourpre)}
+.cat-pct{flex-shrink:0;font-family:var(--display);font-size:13px;color:var(--pa2);min-width:42px;text-align:right;letter-spacing:.02em}
+.cat-row:hover .cat-pct{color:var(--pa)}
+.cat-go{flex-shrink:0;cursor:pointer;color:var(--pa2);font-size:13px;line-height:1;padding:0 4px;transition:color .3s}
+.cat-go:hover{color:var(--or)}
+#sel-all{cursor:pointer}
+.mini-act{cursor:pointer}
+@media(max-width:600px){.cat-pct{min-width:38px;font-size:12px}}
+.m-reset{margin-right:auto;font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--pa);transition:color .3s}
+.m-reset:hover{color:var(--or)}
+
+
+/* ═══ EN-TÊTE : RECHERCHE ET COMPTE, ALIGNÉS SUR L'ACCUEIL ═══ */
+.ll-mob{display:none}
+.rech-loupe{display:inline-flex;align-items:center;cursor:pointer;color:var(--parchemin-att);transition:color .3s;background:none;border:none;padding:0;outline:none}
+.rech-loupe:hover,.rech-loupe:focus{color:var(--or)}
+.rech-loupe svg{display:block}
+.rech-overlay{position:fixed;inset:0;z-index:200;background:rgba(8,8,8,.98);display:none}
+.rech-overlay.ouvert{display:block}
+.rech-boite{max-width:760px;margin:0 auto;padding:8vh 24px 40px;height:100%;display:flex;flex-direction:column;box-sizing:border-box}
+.rech-haut{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--filet-fort);padding-bottom:18px}
+.rech-haut svg{color:var(--or);flex:none}
+.rech-fermer{cursor:pointer;color:var(--parchemin-att);font-size:24px;line-height:1;transition:color .3s;flex:none;outline:none}
+.rech-fermer:hover,.rech-fermer:focus{color:var(--parchemin)}
+/* — réglages du menu compte (identiques aux autres pages) — */
+.ttx-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:18px 0 6px;padding-top:18px;border-top:1px solid var(--filet)}
+.ttx-lab{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.ttx-btns{display:flex;gap:8px}
+.ttx-b{background:none;border:1px solid var(--filet);color:var(--parchemin);font-family:var(--display);font-size:14px;min-width:38px;padding:7px 8px;cursor:pointer;transition:border-color .25s,color .25s}
+.ttx-b:hover{border-color:var(--or);color:#fff}
+.ttx-b:focus,.ttx-b:focus-visible{outline:none}
+.tog-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:14px 0 6px;padding-top:16px;border-top:1px solid var(--filet)}
+.tog-lab{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.tog-sw{position:relative;width:46px;height:24px;border:1px solid var(--filet-f);background:none;cursor:pointer;flex:none;transition:border-color .25s}
+.tog-sw:hover{border-color:var(--or)}
+.tog-sw:focus,.tog-sw:focus-visible{outline:none}
+.tog-sw::after{content:'';position:absolute;top:50%;left:3px;width:16px;height:16px;background:rgba(255,255,255,.55);transform:translateY(-50%);transition:left .25s,background .25s}
+.tog-sw.on{border-color:var(--or)}
+.tog-sw.on::after{left:25px;background:var(--or-plein,#efe6cf)}
+@media(max-width:720px){
+  nav.menu .rech-loupe{width:100%;justify-content:flex-start;gap:14px;padding:12px 0;border-bottom:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#ffffff}
+  nav.menu .rech-loupe .ll-mob{display:inline}
+}
+
+/* ═══ LISTE DES VERSETS : AFFICHAGE MOBILE PLUS PROPRE ═══ */
+@media(max-width:720px){
+  .wrap{padding:32px 20px 60px}
+  .cat-name{min-width:0;font-size:20px}
+  .cat-nom-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cat-body{padding:2px 0 18px 0}
+  .vline{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+  .vref{width:auto;max-width:100%;min-width:0;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--parchemin)}
+  .lvl{gap:9px;flex:0 0 auto;padding-top:4px}
+  .dot{width:15px;height:15px}
+  .del-v{font-size:19px;padding-left:3px;color:var(--pa2)}
+}
+@media(max-width:430px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .cat-name{font-size:19px}
+  .vref{font-size:16px}
+  .lvl{gap:8px}
+  .dot{width:14px;height:14px}
+}
+
+/* ═══ MODALES : éviter les débordements sur mobile ═══ */
+.modal{max-height:calc(100vh - 48px);overflow-y:auto}
+.modal-btns{flex-wrap:wrap}
+.m-reset{white-space:normal;line-height:1.35;text-align:left}
+@media(max-width:600px){
+  .overlay{padding:18px 14px;align-items:flex-start;overflow:auto}
+  .modal-title{font-size:22px;margin-bottom:22px}
+  .modal-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+}
+
+
+/* ═══ MOBILE : CATÉGORIES, VERSETS, MODALES ═══ */
+@media(max-width:720px){
+  /* Ligne de catégorie sur deux rangées : nom + actions, puis barre de progression + pourcentage */
+  .cat-row{display:grid;grid-template-columns:18px minmax(0,1fr) auto auto;grid-template-areas:"chk nom go chev" ". dist pct pct";align-items:center;column-gap:10px;row-gap:9px;padding:17px 2px}
+  .cat-check{grid-area:chk}
+  .cat-name{grid-area:nom}
+  .cat-go{grid-area:go}
+  .cat-chev{grid-area:chev;justify-self:end}
+  .cat-dist{grid-area:dist;display:flex!important;width:auto;height:3px;align-self:center}
+  .cat-pct{grid-area:pct;display:block!important;min-width:0;font-size:12px;text-align:right;line-height:1;color:var(--pa)}
+  .cat-check::before,.v-check::before{content:'';position:absolute;inset:-12px}
+  /* En-tête du bloc : le libellé garde sa ligne, l'action passe dessous à droite si la place manque */
+  .bh-cats{flex-wrap:wrap;row-gap:6px}
+  .bh-cats .lbl{white-space:nowrap}
+  .bh-cats #sel-all{margin-left:auto;white-space:nowrap;font-size:12px}
+  .cat-go{font-size:14px;padding:0 2px}
+  .cat-chev{font-size:22px}
+  .cat-body{padding-left:0!important;padding-right:0!important}
+  .vrow{display:grid;grid-template-columns:18px minmax(0,1fr) auto auto 18px;align-items:center;gap:10px;padding:13px 0}
+  .vrow .v-check{margin-top:0}
+  .vline{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"ref mq" "txt txt";align-items:center;column-gap:8px;row-gap:4px;min-width:0}
+  .vref{grid-area:ref}.vtext{grid-area:txt}.vmq{grid-area:mq}
+  .vref{display:block;width:auto!important;max-width:100%;font-size:17px;color:var(--parchemin);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vtext{display:-webkit-box!important;font-size:14px;line-height:1.35;color:var(--pa);white-space:normal;overflow:hidden;text-overflow:ellipsis;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .lvl{display:flex;align-items:center;gap:9px;flex-shrink:0}
+  .lvl .dot{width:15px;height:15px}
+  .del-v{font-size:20px;text-align:right;padding-left:0}
+}
+@media(max-width:420px){
+  .wrap{padding-left:16px!important;padding-right:16px!important}
+  .cat-row{grid-template-columns:18px minmax(0,1fr) auto auto;column-gap:8px}
+  .cat-name{font-size:19px}
+  .vrow{grid-template-columns:16px minmax(0,1fr) auto auto 16px;gap:8px}
+  .lvl{gap:7px}
+  .lvl .dot{width:14px;height:14px}
+}
+@media(max-width:600px){
+  .overlay{padding:14px!important;align-items:flex-start!important;overflow-y:auto!important}
+  .modal{box-sizing:border-box;width:100%!important;max-width:100%!important;max-height:none!important;margin:24px 0!important;padding:30px 22px!important;overflow:visible!important}
+  .modal-btns{display:grid!important;grid-template-columns:1fr 1fr;gap:12px!important;align-items:stretch!important;justify-content:stretch!important}
+  .modal-btns .m-reset{grid-column:1 / -1;width:100%;margin:0!important;white-space:normal;text-align:center;line-height:1.35;padding:0 0 4px!important}
+  .modal-btns .m-cancel,.modal-btns .m-ok{width:100%;text-align:center;min-width:0;padding:12px 8px!important}
+}
+@media(max-width:380px){.modal-btns{grid-template-columns:1fr!important}}
+
+
+.macct-btn{display:block;width:100%;box-sizing:border-box;text-align:center;padding:13px 10px;margin-bottom:10px;border:1px solid var(--filet-fort);color:var(--parchemin);font-family:var(--display);font-size:14px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:border-color .3s,color .3s}
+.macct-btn:hover{border-color:var(--or);color:var(--or-pale);background:var(--surv)}
+
+/* — Choisir un verset dans la Bible — */
+.mv-src{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:2px 0 20px}
+.mv-bible{font-family:var(--display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--pa);border:none;border-bottom:1px solid rgba(231,224,207,.18);padding:11px 2px 5px;cursor:pointer;background:none;transition:color .3s,border-color .3s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.mv-bible:hover,.mv-bible:active{color:var(--or-pale);border-color:var(--filet-f)}
+#m-bib{z-index:4200;background:rgba(4,4,4,.94)}
+#m-bib .modal{max-width:660px;display:flex;flex-direction:column;height:min(760px,calc(100vh - 48px));max-height:calc(100vh - 48px);overflow:hidden}
+#m-bib .modal-title,#m-bib .modal-btns,.mbib-fil,.mbib-rech{flex:0 0 auto}
+#m-bib .modal-btns{margin-top:18px}
+.mbib-fil{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pa2);margin-bottom:14px;min-height:15px}
+.mbib-fil span{cursor:pointer;transition:color .3s}
+.mbib-fil span:hover{color:var(--or-pale)}
+.mbib-rech{display:flex;gap:10px;margin-bottom:16px}
+.mbib-rech .field{flex:1;min-width:0}
+.mbib-go{font-family:var(--display);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pa);border:1px solid var(--filet-f);background:none;padding:0 15px;cursor:pointer;white-space:nowrap;transition:border-color .3s,color .3s}
+.mbib-go:hover{border-color:var(--or);color:var(--or-pale);background:var(--surv)}
+.mbib-corps{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--filet-f);padding-top:14px}
+.mbib-charge{text-align:center;font-style:italic;color:var(--pa2);padding:40px 0}
+.mbib-test{font-family:var(--display);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--or);margin:16px 0 8px}
+.mbib-test:first-child{margin-top:0}
+.mbib-grp{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--pa2);margin:12px 0 5px}
+.mbib-livre,.mbib-chap{cursor:pointer;transition:color .25s,border-color .3s}
+.mbib-livre{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px solid rgba(231,224,207,.07);font-size:15.5px;color:var(--parchemin)}
+.mbib-livre:hover{color:var(--or-pale)}
+.mbib-chaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:7px}
+.mbib-chap{border:1px solid var(--filet-f);padding:9px 0;text-align:center;font-size:14px;color:var(--pa)}
+.mbib-chap:hover{border-color:var(--or);color:var(--or-pale);background:var(--surv)}
+.mbib-v{display:flex;gap:10px;padding:9px 8px;cursor:pointer;line-height:1.55;font-size:15.5px;border-bottom:1px solid rgba(231,224,207,.06);transition:background .25s;-webkit-tap-highlight-color:transparent}
+.mbib-v:hover{background:var(--surv)}
+.mbib-v.on{background:rgba(231,224,207,.15)}
+.mbib-vn{flex:0 0 auto;font-size:12px;color:var(--or);padding-top:3px;min-width:20px}
+.mbib-apercu{border-top:1px solid var(--filet-f);margin-top:14px;padding-top:14px;flex:0 1 auto;min-height:152px;display:flex;flex-direction:column;overflow:hidden}
+.mbib-tete{flex:0 0 auto}
+.mbib-apercu.vide{min-height:0;margin-top:0;padding-top:0;border-top:none}
+.mbib-tete{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:9px}
+.mbib-ref{font-family:var(--display);font-size:15px;color:var(--or)}
+.mbib-tout{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--pa2);cursor:pointer;transition:color .3s}
+.mbib-tout:hover{color:var(--or-pale)}
+.mbib-texte{flex:1 1 auto;min-height:52px;max-height:26vh;overflow-y:auto;line-height:1.85;font-size:15.5px;color:var(--pa2);-webkit-user-select:text;user-select:text;cursor:text}
+.mbib-texte.tout{color:var(--parchemin)}
+.mbib-texte .mbib-sel{color:var(--parchemin);background:rgba(231,224,207,.16);box-shadow:inset 0 -1.5px 0 var(--or)}
+@media(max-width:720px){
+  #m-bib{padding:0!important;align-items:stretch!important;overflow:hidden!important}
+  #m-bib .modal{box-sizing:border-box;width:100%!important;max-width:none!important;margin:0!important;border:none;height:100vh!important;max-height:100vh!important;padding:20px 16px 16px!important;overflow:hidden!important}
+  #m-bib .modal-title{font-size:20px;margin-bottom:12px}
+  #m-bib .modal-btns{margin-top:14px;grid-template-columns:1fr 1fr!important}
+  #m-bib .modal-btns .m-cancel,#m-bib .modal-btns .m-ok{padding:11px 6px!important}
+  .mbib-v{font-size:16px;padding:11px 6px}
+}
+@supports(height:100dvh){@media(max-width:720px){#m-bib .modal{height:100dvh!important;max-height:100dvh!important}}}
+
+/* ═══ SECTIONS : un rang au-dessus des catégories ═══ */
+/* Une section est une rubrique, pas une boîte : un libellé en petites
+   capitales, un filet, rien d'autre. Elle se replie d'une touche. */
+.sec{margin-bottom:2px}
+.sec-head{display:flex;align-items:center;gap:12px;padding:20px 2px 10px;cursor:pointer;border-bottom:1px solid var(--filet)}
+.sec:first-child .sec-head{padding-top:4px}
+.sec-nom{flex:1;min-width:0;font-family:var(--display);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--pa);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .3s}
+.sec-head:hover .sec-nom{color:var(--or-pale)}
+.sec-n{flex-shrink:0;font-size:12px;color:var(--pa2)}
+.sec-go,.sec-menu{position:relative;flex-shrink:0;color:var(--pa2);line-height:1;padding:0 4px;transition:color .3s}
+.sec-go{font-size:12px}
+.sec-menu{font-size:15px;letter-spacing:.08em}
+.sec-go:hover,.sec-menu:hover{color:var(--or)}
+.sec-go::before,.sec-menu::before{content:'';position:absolute;inset:-14px -7px}
+.sec-chev{flex-shrink:0;font-family:var(--display);font-size:18px;color:var(--pa2);line-height:1;transition:transform .3s,color .3s}
+.sec.open .sec-chev{transform:rotate(90deg);color:var(--or)}
+.sec-corps{display:none}
+.sec.open .sec-corps{display:block;animation:fade .3s ease both}
+.sec-vide{font-size:14px;color:var(--pa2);padding:14px 2px}
+.cat-acts{display:flex;align-items:center;justify-content:center;gap:30px;flex-wrap:wrap;margin-top:28px}
+/* le premier élément de la corbeille n'a pas de filet : celui de l'en-tête
+   suffit */
+.trash-body .trash-item:first-child{border-top:none}
+/* Les actions de cette zone sont du texte, jamais des boîtes : sous une liste
+   déjà faite de filets, un cadre pèse. La zone tactile reste entière,
+   posée en ::before. */
+#cat-more,.cat-acts .ghost-btn{position:relative;margin:0;padding:0;border:none;background:none;font-family:var(--display);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--pa2);transition:color .3s}
+#cat-more::before,.cat-acts .ghost-btn::before{content:'';position:absolute;inset:-15px -10px}
+#cat-more:hover{color:var(--or)}
+/* « Nouvelle catégorie » et « Nouvelle section » sont allumées d'emblée, à
+   la couleur d'accent, sans attendre la souris (Emmanuel). Le survol les
+   éclaircit d'un cran. */
+.cat-acts .ghost-btn{color:var(--or)}
+.cat-acts .ghost-btn:hover{color:var(--or-pale)}
+#cat-more{display:block;width:100%;text-align:center;margin-top:26px}
+/* rangées de choix (ranger une catégorie, agir sur une section) */
+.move-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 10px;border:none;margin-bottom:0;box-shadow:inset 0 -1px 0 var(--filet);transition:color .25s,background .25s}
+.move-row:hover{color:var(--or-pale);background:var(--surv)}
+.move-row.on{color:var(--or);box-shadow:inset 2px 0 0 var(--or),inset 0 -1px 0 var(--filet)}
+.move-row.del:hover{color:var(--pourpre)}
+.trace-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.trace-ref{color:var(--parchemin)}
+.trace-ext{font-size:13.5px;color:var(--pa2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.move-sec{flex-shrink:0;font-family:var(--display);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--pa2)}
+#m-pick .modal{max-height:82vh;overflow:auto}
+@media(max-width:720px){
+  .cat-acts{gap:24px;margin-top:26px}
+  .sec-head{padding:22px 2px 14px}
+  .sec:first-child .sec-head{padding-top:10px}
+  .sec-chev{font-size:20px}
+  .move-row{padding:15px 10px}
+}
+body.memo-vide .cat-acts{flex-direction:column;align-items:stretch;gap:22px}
+body.memo-vide .cat-acts #add-cat{display:block;width:100%;padding:17px;background:var(--or-plein,#efe6cf);color:var(--encre);font-size:16px;letter-spacing:.18em;margin-top:10px;transition:background .3s}
+body.memo-vide .cat-acts #add-cat:hover{background:var(--or-pale)}
+.auth-link{padding:12px 0;margin-top:10px}
+</style>
+<style>
+.auth-ov{position:fixed;inset:0;z-index:4000;background:rgba(8,8,8,.98);display:none;align-items:center;justify-content:center;padding:24px}
+#auth-overlay.ouvert{display:flex}
+.auth-box{position:relative;width:100%;max-width:400px;background:var(--encre);border:1px solid var(--filet);padding:40px 34px}
+.auth-x{position:absolute;top:16px;right:18px;cursor:pointer;color:var(--pa);font-size:22px;line-height:1;transition:color .3s}
+.auth-x:hover{color:var(--parchemin)}
+.auth-t{font-family:var(--display);font-size:24px;text-align:center;margin-bottom:24px;color:var(--parchemin)}
+.auth-mail{text-align:center;color:var(--pa);font-size:15px;margin-bottom:22px;word-break:break-all}
+.auth-out{display:block;width:100%;text-align:center;background:none;border:none;color:rgba(255,255,255,.55);font-family:var(--display);font-size:14px;letter-spacing:.04em;margin-top:16px;padding:0;cursor:pointer;transition:color .25s}
+.auth-out:hover{color:var(--or)}
+html{scroll-behavior:smooth}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--sel);color:var(--encre)}
+*{scrollbar-width:thin;scrollbar-color:rgba(230,208,160,.35) transparent}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:rgba(230,208,160,.35);background-clip:content-box;border:3px solid transparent;border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:rgba(230,208,160,.6);background-clip:content-box;border:3px solid transparent}
+:focus-visible{outline:1px solid rgba(231,224,207,.14);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="barre">
+      <a href="/" class="logo">Lumen</a>
+      <nav class="menu" id="menu">
+        <a href="/">Accueil</a>
+        <a href="/bible.html">Bible</a>
+        <a href="/memoriser.html">Mémoriser</a>
+        <span class="rech-loupe" id="rech-ouvrir" role="button" tabindex="0" aria-label="Rechercher"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="6.5"/><line x1="15" y1="15" x2="21" y2="21" stroke-linecap="round"/></svg><span class="ll-mob">Rechercher</span></span>
+        <span class="rech-loupe auth-icone" id="auth-ouvrir" role="button" tabindex="0" aria-label="Compte"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0" stroke-linecap="round"/></svg><span class="ll-mob">Compte</span></span>
+      </nav>
+    </div>
+  </header>
+<script>/* Repli : si Firebase ne répond pas, on montre quand même l'écran de connexion. */
+(function(){
+setTimeout(function(){var app=document.getElementById('app'),sc=document.getElementById('auth-screen');
+if(app&&sc&&!app.classList.contains('on')&&getComputedStyle(sc).display==='none'){sc.style.display='flex';}
+/* et si Firebase n'est jamais arrivé (bloqueur, réseau), on le dit au lieu
+   de laisser un formulaire muet */
+if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m){m.textContent='Le service de connexion n\u2019a pas pu \u00eatre charg\u00e9. V\u00e9rifiez la connexion ou un bloqueur, puis rechargez la page.';m.className='auth-msg err';}}},2500);
+})();</script>
+
+
+<!-- ════ AUTH ════ -->
+<div id="auth-screen">
+  <div class="auth-panel">
+    <div class="auth-paneltitle" id="auth-paneltitle">Connexion</div>
+    <div class="auth-msg" id="auth-msg"></div>
+    <div class="auth-fieldrow"><input type="email" class="field" id="i-email" placeholder="Adresse e-mail" autocomplete="email"></div>
+    <div class="auth-fieldrow" id="row-pw"><input type="password" class="field" id="i-pw" placeholder="Mot de passe" autocomplete="current-password"></div>
+    <button class="auth-primary" id="b-submit">Se connecter</button>
+    <div class="auth-or" id="auth-or">ou</div>
+    <button class="auth-google" id="b-google">
+      <svg width="17" height="17" viewBox="0 0 18 18"><path fill="#EA4335" d="M9 3.48c1.69 0 2.83.73 3.48 1.34l2.54-2.54C13.46.89 11.43 0 9 0 5.48 0 2.44 2.02.96 4.96l2.91 2.26C4.6 5.05 6.62 3.48 9 3.48z"/><path fill="#FBBC05" d="M17.64 9.2c0-.74-.06-1.28-.19-1.84H9v3.34h4.96c-.1.83-.64 2.08-1.84 2.92l2.84 2.2c1.7-1.57 2.68-3.88 2.68-6.62z"/><path fill="#34A853" d="M3.88 10.78A5.54 5.54 0 0 1 3.58 9c0-.62.11-1.22.29-1.78L.96 4.96A9 9 0 0 0 0 9c0 1.45.35 2.82.96 4.04l2.92-2.26z"/><path fill="#4A90D9" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.84-2.2c-.76.53-1.78.9-3.12.9-2.38 0-4.4-1.57-5.12-3.74L.96 13.04C2.44 15.98 5.48 18 9 18z"/></svg>
+      <span id="lbl-google">Continuer avec Google</span>
+    </button>
+    <button class="auth-link" id="b-forgot">Mot de passe oublié ?</button>
+    <button class="auth-link" id="b-creer">Créer un compte</button>
+    <!-- la taille du texte, comme dans la connexion des autres pages -->
+    <div class="ttx-row"><span class="ttx-lab">Taille du texte <span class="ttx-val">100 %</span></span><span class="ttx-btns"><button type="button" class="ttx-b" data-ttx="-1">A−</button><button type="button" class="ttx-b" data-ttx="0">A</button><button type="button" class="ttx-b" data-ttx="1">A+</button></span></div>
+    <p class="ttx-apercu">Voici la taille des textes à lire sur le site.</p>
+  </div>
+</div>
+
+<!-- ════ APP ════ -->
+<div id="app">
+
+  <main class="wrap">
+    <section id="setup">
+      <!-- Deux onglets, deux séries : les versets de base, puis ceux
+           d'Emmanuel. Rien ne se mélange, ni à l'écran ni dans les questions. -->
+      <div class="modes" id="modes">
+        <button type="button" class="mode on" id="mode-b">Versets de base</button>
+        <button type="button" class="mode" id="mode-v">Mes versets</button>
+      </div>
+      <div class="block">
+        <div class="block-head bh-cats" style="display:flex;align-items:center;justify-content:space-between;gap:14px"><span class="lbl" id="lbl-cats">Catégories &amp; mémoire</span><span class="bh-droite"><button type="button" class="trash-ic" id="trash-btn" style="display:none"></button><span class="mini-act" id="sel-all"></span></span></div>
+        <div id="trash-block" style="display:none"></div>
+        <div id="cat-list"></div>
+        <button class="ghost-btn" id="cat-more" style="display:none"></button>
+        <div class="cat-acts">
+          <button class="ghost-btn" id="add-cat">+ <span id="lbl-newcat">Nouvelle catégorie</span></button>
+          <button class="ghost-btn" id="add-sec">+ <span id="lbl-newsec">Nouvelle section</span></button>
+          <button class="ghost-btn" id="restore-base" style="display:none">Restaurer les catégories de base</button>
+        </div>
+      </div>
+      <button class="start" id="start-btn">Commencer</button>
+    </section>
+
+    <section id="study">
+      <div class="study-top">
+        <button class="finish finish-x" id="finish-btn" aria-label="Terminer la série" title="Terminer la série"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="qbox" id="qbox">
+        <button type="button" class="q-ecart" id="q-ecart" title="Ce verset s’écarte de la Bible du site. Toucher si c’est voulu, pour ne plus le signaler." aria-label="Ce verset s’écarte de la Bible du site">≠</button>
+        <button type="button" class="q-pq-b" id="q-pq-b" aria-expanded="false" title="Pourquoi l’apprendre" aria-label="Pourquoi l’apprendre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg></button>
+        <div class="q-label" id="q-label"></div>
+        <div class="rule"></div>
+        <div class="q-prompt" id="q-prompt"></div>
+        <!-- Les pastilles sont DANS le cadre de la question : elles portent sur
+             la référence ou le verset à retrouver, pas sur les propositions. -->
+        <div class="rappel" id="rappel">
+          <button class="rap" data-r="r"><span class="pastille"></span></button>
+          <button class="rap" data-r="a"><span class="pastille"></span></button>
+          <button class="rap" data-r="v"><span class="pastille"></span></button>
+        </div>
+        <!-- pourquoi apprendre ce verset (versets de base) : caché, il se
+             déplie par le bouton du coin -->
+        <div class="q-pq" id="q-pq" hidden></div>
+        <div class="rule"></div>
+      </div>
+      <div class="opts" id="opts"></div>
+      <button class="odots-tog" id="odots-tog" aria-pressed="false"><span></span><span></span><span></span></button>
+    </section>
+
+    <section id="summary">
+      <div class="sum-num" id="sum-num"></div>
+      <div class="sum-sub" id="sum-sub"></div>
+      <div class="sum-detail" id="sum-detail"></div>
+      <div class="sum-rap" id="sum-rap"></div>
+      <button class="start" id="sum-back">Retour</button>
+    </section>
+  </main>
+  <footer>
+    <div class="verset-pied">« Le peuple qui marchait dans les ténèbres a vu une grande lumière ; sur ceux qui habitaient au pays de l’ombre de la mort, une lumière a resplendi » <span class="ref-pied">Isaïe 9:1</span></div>
+  </footer>
+</div>
+
+<!-- modals -->
+<div class="overlay" id="m-search">
+  <div class="modal">
+    <div class="auth-fieldrow msrch-haut"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="6.5"/><line x1="15" y1="15" x2="21" y2="21" stroke-linecap="round"/></svg><textarea class="field champ-ligne" id="i-srch" rows="1" placeholder="Rechercher…" autocomplete="off" spellcheck="false"></textarea><span class="msrch-fermer" id="msrch-close" role="button" tabindex="0" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span></div>
+    <div id="srch-results"></div>
+  </div>
+</div>
+<div class="overlay feuille" id="m-move">
+  <div class="modal">
+    <button type="button" class="feuille-x" id="mmove-x" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-title" id="mmove-title">Déplacer le verset dans…</div>
+    <div id="move-list"></div>
+    <div class="modal-btns"><button class="m-cancel" id="mmove-cancel">Annuler</button></div>
+  </div>
+</div>
+<div class="overlay" id="m-conf">
+  <div class="modal">
+    <div class="modal-title" id="mconf-title">Confirmer</div>
+    <div class="mdlg-txt" id="mconf-txt"></div>
+    <div class="modal-btns"><button class="m-cancel" id="mconf-no">Annuler</button><button class="m-ok" id="mconf-yes">Confirmer</button></div>
+  </div>
+</div>
+<div class="overlay" id="m-info">
+  <div class="modal">
+    <div class="modal-title" id="minfo-title">Information</div>
+    <div class="mdlg-txt" id="minfo-txt"></div>
+    <div class="modal-btns"><button class="m-ok" id="minfo-ok">OK</button></div>
+  </div>
+</div>
+<div class="overlay" id="m-cat">
+  <div class="modal">
+    <div class="modal-title" id="mcat-title">Nouvelle catégorie</div>
+    <div class="auth-fieldrow" id="row-cfr"><label class="modal-flbl" id="mcat-lfr">Nom</label><input type="text" class="field" id="i-cfr"></div>
+    <div class="modal-btns"><button class="m-cancel" id="mcat-cancel">Annuler</button><button class="m-ok" id="mcat-ok">Enregistrer</button></div>
+  </div>
+</div>
+<div class="overlay" id="m-verse">
+  <div class="modal">
+    <div class="modal-title" id="mv-title">Ajouter un verset</div>
+    <div class="auth-fieldrow" id="row-vfr"><label class="modal-flbl" id="lbl-vfr">Texte</label><textarea class="field" id="i-vfr" rows="3"></textarea></div>
+    <div class="auth-fieldrow" id="row-rfr"><label class="modal-flbl" id="lbl-rfr">Référence (ex : Jean 3:16)</label><input type="text" class="field" id="i-rfr"></div>
+    <div class="mv-src" id="row-vsrc"><button type="button" class="mv-bible" id="mv-bible">Choisir dans la Bible</button></div>
+    <div class="mv-ecart" id="mv-ecart" style="display:none">
+      <div class="mv-ecart-lab" id="mv-ecart-lab">Ce texte s’écarte de la Bible du site</div>
+      <div class="mv-ecart-txt" id="mv-ecart-txt"></div>
+      <div class="tog-row"><span class="tog-lab" id="mv-ecart-tog-lab">Écart voulu, ne plus le signaler</span><span class="tog-sw" id="tog-libre" role="button" tabindex="0" aria-label="Écart voulu"></span></div>
+    </div>
+    <div class="modal-btns"><button class="m-reset" id="mv-reset" style="display:none"></button><button class="m-cancel" id="mv-cancel">Annuler</button><button class="m-ok" id="mv-ok">Enregistrer</button></div>
+  </div>
+</div>
+
+<div class="overlay" id="m-bib">
+  <div class="modal">
+    <div class="modal-title">Choisir un verset</div>
+    <div class="mbib-fil" id="mbib-fil"></div>
+    <div class="mbib-rech"><textarea class="field champ-ligne" id="i-mbib" rows="1" placeholder="Aller à…" autocomplete="off"></textarea><button type="button" class="mbib-go" id="mbib-go">Aller</button></div>
+    <div class="mbib-corps" id="mbib-corps"></div>
+    <div class="mbib-apercu" id="mbib-apercu"></div>
+    <div class="modal-btns"><button class="m-cancel" id="mbib-cancel">Annuler</button><button class="m-ok" id="mbib-ok">Utiliser</button></div>
+  </div>
+</div>
+
+<div class="overlay feuille" id="m-pick">
+  <div class="modal">
+    <button type="button" class="feuille-x" id="mpick-x" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-title" id="mpick-title"></div>
+    <div id="pick-list"></div>
+    <div class="modal-btns"><button class="m-cancel" id="mpick-cancel">Annuler</button></div>
+  </div>
+</div>
+<div class="overlay" id="m-sec">
+  <div class="modal">
+    <div class="modal-title" id="msec-title">Nouvelle section</div>
+    <div class="auth-fieldrow"><label class="modal-flbl" id="msec-lbl">Nom</label><input type="text" class="field" id="i-sec"></div>
+    <div class="modal-btns"><button class="m-cancel" id="msec-cancel">Annuler</button><button class="m-ok" id="msec-ok">Enregistrer</button></div>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+<script>
+// ════════ FIREBASE ════════
+const firebaseConfig = {
+  apiKey:"AIzaSyC19lFNWUd-KYhCP4o7gpp0IcyfRTyHOyA",
+  authDomain:"lumen-veritatis.firebaseapp.com",
+  projectId:"lumen-veritatis",
+  storageBucket:"lumen-veritatis.firebasestorage.app",
+  messagingSenderId:"195902823875",
+  appId:"1:195902823875:web:a8be1f216a5ae1d945f176"
+};
+firebase.initializeApp(firebaseConfig);
+const auth=firebase.auth();
+const db=firebase.firestore();
+try{db.enablePersistence({synchronizeTabs:true}).catch(function(){});}catch(_){}
+
+// ════════ i18n ════════
+const T={
+  fr:{
+    hdr:'Mémoriser',
+    ph_email:'Adresse e-mail', ph_pw:'Mot de passe',
+    b_si:'Se connecter', b_reset:'Envoyer le lien', b_up:'Créer mon compte', creer:'Créer un compte', deja:'← J’ai déjà un compte',
+    google:'Continuer avec Google', forgot:'Mot de passe oublié ?', back:'← Retour',
+    reset_sent:'Lien envoyé. Vérifiez votre boîte mail.',
+    cats:'Catégories & mémoire', newcat:'Nouvelle catégorie',
+    start:'Commencer',
+    reset_verse:'Réinitialiser ce verset',
+    find_ref:'Quelle est la référence ?', find_verse:'Quel est le verset ?',
+        rap_r:'Pas du tout', rap_a:'À peu près', rap_v:'Parfaitement',
+    seen:'versets vus', seen1:'verset vu', missed:'À reprendre',
+    backbtn:'Retour',
+    addverse:'Verset', rename:'Renommer', del:'Supprimer',
+    mcat:'Nouvelle catégorie', mcat_edit:'Renommer la catégorie', mv_edit:'Modifier le verset',
+    f_text:'Texte', f_ref:'Référence (ex : Jean 3:16)', f_name:'Nom',
+    mv:'Ajouter un verset', cancel:'Annuler',
+    no_cats:'Aucune catégorie pour l’instant. Créez-en une, puis ajoutez-y vos versets.',
+    empty_sel:'Aucun verset coché. Touchez « Tout sélectionner » en haut de la liste, ou cochez au moins deux versets.',
+    not_enough:'Il faut au moins deux versets pour commencer. Cochez-en un second, ou ajoutez un verset.',
+    del_cat_q:'Supprimer cette catégorie et ses versets ?',
+    select_all:'Tout sélectionner', deselect_all:'Tout désélectionner', show_all:'Afficher tout', show_less:'Afficher moins',
+    trash:'Corbeille', trash_restore:'Restaurer', trash_delperm:'Supprimer',
+    trash_empty_btn:'Vider la corbeille', trash_empty_q:'Vider définitivement la corbeille ? Action irréversible.',
+    trash_cat_gone:'La catégorie de ce verset n\u2019existe plus.',
+    trash_del_q:'Supprimer définitivement ce verset de la corbeille ? Action irréversible.',
+    cat_restore:'Restaurer', cat_restore_q:'Restaurer cette catégorie de base ? Tes modifications de ses versets seront perdues.',
+    base_restore:'Restaurer les catégories de base', base_restore_q:'Remettre en place les catégories de base supprimées ?',
+    sec_new:'Nouvelle section', sec_rename:'Renommer la section', sec_range:'Ranger',
+    sec_move:'Ranger la catégorie dans…', sec_none:'Hors section', sec_libres:'Hors section',
+    sec_up:'Monter', sec_down:'Descendre', sec_start:'Lancer cette section',
+    sec_empty:'Aucune catégorie dans cette section.',
+    sec_del_q:'Supprimer cette section ? Ses catégories et leurs versets sont conservés : ils reviennent hors section.',
+    sec_name:'Nom de la section',
+    mode_b:'Versets de base', mode_v:'Mes versets'
+
+  }
+};
+
+// ════════ VERSETS PRÉDÉFINIS ════════
+/*PRE_START*/const PRE=[];/*PRE_END*/
+
+// ════════ ÉTAT ════════
+const S={
+  /* 'b' pour l'onglet « Versets de base », 'v' pour « Mes versets ». Les
+     deux séries ne se mélangent pas : l'onglet décide quelles catégories
+     s'affichent et lesquelles entrent dans le tirage. Il vit sur l'appareil,
+     pas dans le nuage : c'est un endroit où l'on est, pas une donnée. */
+  mode:'b',
+  uid:null,
+  selCats:[], offV:{}, offC:{}, progress:{}, step:0, customCats:[], baseEdits:{}, hidCats:[], trash:[], trashOpen:false, showAllCats:false,
+  noteV:{},         // vId -> true quand la note d'un verset de base est ouverte (le temps de la visite)
+  open:{},          // catId -> bool (déplié)
+  sections:[],      // [{id,name}] dans l'ordre d'affichage
+  catSec:{},        // catId -> sectionId
+  secOpen:{},       // sectionId -> true quand la section est dépliée (le temps de la visite)
+  soloSec:null,
+  cur:null, lastId:null, rap:{r:0,a:0,v:0}, tour:0,
+  grp:{},           // idVerset -> 'j' | 'r' | 'v', arrêté au départ de la séance
+  pendingCat:null, editCat:null, editVerse:null, editSec:null, pendingCatSec:null,
+  charge:false,     // vrai une fois les données du compte lues : avant, on n'écrit rien dans le nuage
+  chargeErr:false   // vrai si cette lecture a échoué : l'écran le dit au lieu de rester sur le cercle de chargement
+};
+/* Remise à zéro de l'état propre à un compte : à la déconnexion et avant de
+   lire un autre compte. Sans elle, ce qui reste en mémoire du compte
+   précédent (ou un état vide, si la lecture a échoué) partirait dans le
+   nuage du compte suivant à la première action. */
+function razEtat(){
+  S.selCats=[]; S.offV={}; S.offC={}; S.progress={}; S.step=0; S.customCats=[]; S.baseEdits={}; S.hidCats=[]; S.trash=[];
+  S.sections=[]; S.catSec={}; S.soloCat=null; S.soloSec=null; S.charge=false; S.chargeErr=false; S.grp={}; SALES={};
+}
+
+// ════════ OUTILS ════════
+const $=id=>document.getElementById(id);
+const t=k=>T.fr[k]||k;
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=0|Math.random()*(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const trunc=(s,n)=>{const a=Array.from(String(s));return a.length>n?a.slice(0,n).join('')+'…':String(s);};
+function effectiveCats(){
+  /* ── LES VERSETS DE BASE ──
+     Ils viennent du site (contenu/memoriser.json), avec leur note « pourquoi
+     l'apprendre », et se présentent tels quels : ni modifiés, ni déplacés,
+     ni supprimés (Emmanuel : « pas de modification des versets de base ni de
+     suppression »). On les coche, on leur donne sa couleur, c'est tout. */
+  const base=PRE.map(c=>({id:c.id,name:c.name,verses:c.verses,base:true,bloc:c.bloc||''}));
+  return [...base,...S.customCats.map(c=>({...c,base:false}))];
+}
+/* L'onglet où se range une catégorie : les versets de base dans le premier,
+   celles d'Emmanuel dans « Mes versets ». */
+const ongletDe=c=>c.base?'b':'v';
+/* Les catégories de l'onglet où l'on se trouve, et elles seules. */
+function catsMode(){return effectiveCats().filter(c=>ongletDe(c)===S.mode);}
+function modeLit(){try{const m=localStorage.getItem('lv_memo_onglet');if(m==='b'||m==='v')S.mode=m;}catch(e){}}
+function modeEcrit(){try{localStorage.setItem('lv_memo_onglet',S.mode);}catch(e){}}
+/* ── SECTIONS ──
+   Une section range des catégories, elle ne contient aucun verset et ne
+   touche à aucun identifiant de progression : c'est un pur classement.
+   La vérité est S.sections (l'ordre) + S.catSec (catId -> sectionId) ;
+   une catégorie sans entrée, ou rangée dans une section disparue, tombe
+   d'elle-même dans « Hors section ». */
+const secDe=catId=>{const b=blocDe(catId);if(b)return b;const s=S.catSec[catId];return s&&S.sections.some(x=>x.id===s)?s:null;};
+/* Une catégorie de base appartient à la section de son bloc du parcours
+   (« base:<bloc> »), que le site fixe : elle n'entre pas dans les sections
+   d'Emmanuel, qui restent celles de « Mes versets ». */
+function blocDe(catId){const c=PRE.find(x=>x.id===catId);return c?'base:'+(c.bloc||''):null;}
+function groupesBase(){
+  const g=[];
+  catsMode().filter(c=>c.base).forEach(c=>{
+    const id='base:'+(c.bloc||'');let x=g.find(y=>y.sec.id===id);
+    if(!x){x={sec:{id:id,name:c.bloc||'Versets de base',base:true},cats:[]};g.push(x);}
+    x.cats.push(c);
+  });
+  return g;
+}
+/* Sections et catégories arrivent repliées (Emmanuel : « replié de base ») :
+   ce qu'on déplie le reste le temps de la visite, et rien n'est gardé sur
+   l'appareil. L'ancienne mémoire des sections dépliées est effacée. */
+const secOuverte=id=>S.secOpen[id]===true;
+function secOpenLit(){try{localStorage.removeItem('lv_memo_sec');}catch(e){}}
+function groupesCats(){
+  const all=effectiveCats().filter(c=>!c.base), g=[];
+  /* une section vide reste visible : celle qu'on vient de créer ne doit
+     pas disparaître aussitôt */
+  S.sections.forEach(s=>g.push({sec:s,cats:all.filter(c=>secDe(c.id)===s.id)}));
+  const libres=all.filter(c=>!secDe(c.id));
+  if(libres.length)g.push({sec:null,cats:libres});
+  return g;
+}
+/* Le tirage ne voit que l'onglet courant : c'est là qu'est la séparation
+   des deux séries. Les propositions fausses sont tirées du même vivier.
+   Un verset présent dans plusieurs catégories choisies n'entre qu'une fois
+   dans le tirage : c'est le même verset, sa progression est partagée. */
+function allItems(){const out=[],vus={};catsMode().filter(c=>S.soloCat?c.id===S.soloCat:(S.soloSec?secDe(c.id)===S.soloSec:true)).forEach(c=>{c.verses.forEach(v=>{if(!vActif(c,v,S.soloCat===c.id))return;const k=cleVerset(v);if(vus[k])return;vus[k]=1;out.push({...v,catId:c.id});});});return out;}
+function syncSelCats(){S.selCats=effectiveCats().filter(c=>c.verses.length&&c.verses.every(v=>vActif(c,v))).map(c=>c.id);}
+/* ── DEUX NIVEAUX DE COCHE ──
+   (Emmanuel : cocher une catégorie « désactive ceux qu'on a cochés sans
+   décocher les versets », avec de quoi tout cocher ou tout décocher à
+   part.) Un verset entre dans les séries s'il est coché (offV) et si sa
+   catégorie est active (offC). La coche de la catégorie fait tout cocher
+   ou tout décocher ; tant qu'elle est éteinte, ses versets ne paraissent
+   pas cochés, et en cocher un l'allume avec ce seul verset. Lancer
+   une catégorie seule (▷) passe outre son interrupteur, pas les coches. */
+/* la coche d'un verset se garde thème par thème : un même verset présent
+   dans plusieurs thèmes (même identifiant, progression partagée) se coche
+   dans l'un sans se cocher dans les autres (Emmanuel) */
+function kv(c,v){return c.id+'|'+v.id;}
+/* les coches enregistrées avant, verset par verset, valent pour chacun de
+   ses thèmes */
+function offVParTheme(){
+  const anc=Object.keys(S.offV).filter(k=>k.indexOf('|')<0); if(!anc.length)return;
+  anc.forEach(k=>delete S.offV[k]);
+  effectiveCats().forEach(c=>c.verses.forEach(v=>{if(anc.indexOf(v.id)>=0)S.offV[kv(c,v)]=1;}));
+}
+function vActif(c,v,sansCat){
+  if(S.offV[kv(c,v)])return false;
+  return !!sansCat||!S.offC[c.id];
+}
+// clone profond de la version effective d'une catégorie de base, pour la rendre éditable
+function baseClone(catId){const e=effectiveCats().find(c=>c.id===catId);return{name:JSON.parse(JSON.stringify(e.name)),verses:JSON.parse(JSON.stringify(e.verses))};}
+function editBase(catId,fn){const c=S.baseEdits[catId]||baseClone(catId);fn(c);S.baseEdits[catId]=c;saveBaseEdits();}
+function isBase(catId){return PRE.some(c=>c.id===catId);}
+
+// ════════ ALGORITHME (trois couleurs, série infinie) ════════
+/* ── TROIS COULEURS, SANS ÉCHÉANCE ──
+   Rouge (à apprendre), jaune (à peu près su), vert (su). Aucune échéance ni
+   délai : l'exercice est une série infinie. Chaque verset porte :
+     p.k   sa couleur : 'r', 'a' (ambre, le jaune) ou 'v'
+     p.t   la dernière fois qu'il a été vu
+     p.v   le compteur d'expositions (départage)
+     p.s   la mise à l'écart courte, dans la séance seule
+   Un profil plus ancien (champs box, n, c, j, d) est lu par sa boîte : 0-1
+   rouge, 2-3 jaune, 4 et plus vert ; ces champs s'effacent à la première
+   écriture.
+
+   LA COULEUR N'APPARTIENT QU'À EMMANUEL. « Ça c'est à moi de
+   sélectionner, pas à l'algo » (Emmanuel). Un choix multiple mesure la
+   reconnaissance, pas le souvenir (« je peux très bien choisir la bonne
+   réponse tout en étant sur rouge ou jaune ») : une bonne réponse ne change
+   donc rien, et une erreur ne fait pas non plus baisser la couleur. Seule la
+   pastille la change ; aucun frein ni pâlissement automatique ne juge à sa
+   place.
+
+   LA PASTILLE ALLUMÉE EST LA COULEUR DU VERSET, la même dans les deux sens
+   de question. La toucher pose cette couleur, et le verset change de groupe
+   sur-le-champ. Ne pas la toucher laisse la couleur, erreur comprise. Une
+   erreur ou un rouge posé font revenir le verset trois questions plus loin.
+
+   LE TIRAGE est automatique : la cadence jaune, jaune, rouge, jaune, rouge,
+   vert ; les groupes arrêtés au départ de la séance ; chacun son tour dans
+   un groupe. Le vert revient toutes les six questions, et un verset neuf ne
+   bloque jamais un ancien. Un verset répondu attend quatre autres questions
+   avant de revenir ; s'il manque de quoi remplir une place, elle va au vert. */
+/* ── L'HEURE VIENT DU SERVEUR ──
+   La date d'un passage (p.t) se prend sur l'heure du serveur qui sert la
+   page (en-tête « Date » d'une requête HEAD), pour qu'une horloge d'appareil
+   fausse ne dérègle pas l'ordre des versets. Hors ligne, l'horloge de
+   l'appareil sert. */
+let DECALAGE=0;
+const maintenant=()=>Date.now()+DECALAGE;
+async function caleHorloge(){
+  try{
+    const r=await fetch(location.pathname,{method:'HEAD',cache:'no-store'});
+    const d=r&&r.headers&&r.headers.get('date'); if(!d)return;
+    const t=Date.parse(d); if(isNaN(t))return;
+    const ecart=t-Date.now();
+    DECALAGE=Math.abs(ecart)>60000?ecart:0;
+  }catch(_){}
+}
+const couleurValide=k=>k==='r'||k==='a'||k==='v';
+/* la couleur écrite d'un verset, ancien profil compris */
+function couleurBrute(p){
+  if(!p)return null;
+  if(couleurValide(p.k))return p.k;
+  if(p.box!=null){ const b=Math.floor(+p.box)||0; return b<=1?'r':b<=3?'a':'v'; }
+  return null;
+}
+/* la pastille à allumer pour un verset : sa couleur, rouge pour un verset
+   encore jamais fait (Emmanuel : « mets directement du rouge ») */
+const rapDe=id=>levelOf(id);
+const vuLe=id=>{const p=S.progress[id];if(!p||!p.t)return 0;const t=Date.parse(p.t);return isNaN(t)?0:Math.min(t,maintenant());};
+function retenu(id){const p=S.progress[id];return !!(p&&p.s&&S.step<p.s);}
+/* la couleur d'un verset : celle qu'Emmanuel lui a donnée, rouge à défaut */
+function levelOf(id){ return couleurBrute(S.progress[id])||'r'; }
+/* le poids d'une couleur pour le pourcentage d'une catégorie : rouge 0, jaune 1, vert 2 */
+const POIDS={r:0,a:1,v:2};
+const NIVEAU_ACQUIS=2;
+const niveauEffectif=id=>POIDS[levelOf(id)];
+/* un verset « EN JEU » a déjà été répondu au moins une fois */
+const enJeu=id=>{const p=S.progress[id];return !!(p&&p.t);};
+const vuesOf=id=>(S.progress[id]||{}).v||0;
+
+function answer(id,ok,rap){
+  const p=S.progress[id]||{};
+  const ms=maintenant();
+  p.v=(p.v||0)+1;
+  const premiereFois=!p.t;
+  let k=premiereFois?null:(couleurBrute(p)||'r');
+  /* rap : la couleur TOUCHÉE à cette question, ou rien si la pastille
+     allumée n'a pas été touchée (voir pick) */
+  const declare=couleurValide(rap)?rap:null;
+  if(premiereFois){
+    /* la première couleur est le point de départ ; sans couleur (repli), le
+       verset part rouge et repasse une fois dans la séance */
+    k=declare||'r';
+    if(!declare||declare==='r')p.s=S.step+5; else delete p.s;
+  } else if(declare){
+    /* une pastille touchée pose la couleur ; le rouge revient trois
+       questions plus loin */
+    k=declare;
+    if(declare==='r')p.s=S.step+3; else delete p.s;
+  } else if(!ok){
+    /* une erreur garde la couleur ; le verset revient seulement trois
+       questions plus loin */
+    p.s=S.step+3;
+  } else {
+    /* une bonne réponse ne prouve rien : la couleur reste */
+    delete p.s;
+  }
+  p.k=k;
+  delete p.box; delete p.n; delete p.c; delete p.due; delete p.r; delete p.j; delete p.d;   // les champs d'un profil ancien
+  /* ta parole déplace le verset dans son groupe sur-le-champ, sans attendre
+     la séance suivante */
+  if(S.grp&&declare){
+    S.grp[id]=(k==='a')?'j':k;
+    /* retombé au rouge : il entre dans la fenêtre des rouges tout de suite */
+    if(k==='r'){ S.fenR=S.fenR||[]; if(!S.fenR.includes(id))S.fenR.push(id); }
+  }
+  p.t=new Date(ms).toISOString();
+  S.vuAu=S.vuAu||{}; S.vuAu[id]=S.step;
+  S.progress[id]=p; S.step++; marqueSale(id);
+  propageProg(id);
+}
+/* ── L'ORDRE DES PRIORITÉS ──
+   « C'est très simple : priorité à ce qu'on connaît moyennement, puis à ce
+   qu'on ne maîtrise pas, et ensuite à ce qu'on maîtrise. » Et : « répéter,
+   c'est comme ça qu'on apprend. » (Emmanuel)
+   Trois groupes, réglés sur la couleur affichée : le JAUNE (ce qu'on connaît
+   moyennement), le ROUGE et le NEUF (ce qu'on ne maîtrise pas), le VERT (ce
+   qu'on maîtrise). Ils passent selon une cadence fixe de SIX tirages : trois
+   jaunes, deux rouges, un vert (« mets un vert tous les six »). Un groupe
+   vide cède sa place (voir nextItem) ; s'il ne reste que du vert, tout lui
+   revient.
+   À l'intérieur d'un groupe : ce que la séance n'a pas encore montré, du
+   plus faible au plus solide ; puis le plus anciennement vu. Rien n'est
+   limité à un passage par séance : un jaune revient autant que son tour le
+   ramène, à quatre questions d'écart au moins (voir ECART_MIN), et une bonne réponse n'abaisse rien (voir answer).
+   Un verset neuf, jamais vu, appartient au rouge : c'est ce qu'on ne
+   maîtrise pas, par définition. */
+const TOUR=['j','j','r','j','r','v'];
+/* dérivé de la couleur affichée, pour que les deux ne divergent jamais */
+const GROUPE_DE=id=>{const l=levelOf(id);return l==='a'?'j':l;};
+/* ── LES ROUGES PAR PETITE FENÊTRE (Emmanuel) ──
+   « Quand on coche beaucoup de trucs nouveaux d'un coup, que tout est rouge,
+   tous sont à égalité dans le nombre de fois qu'ils passent. On apprend par
+   la répétition : il faudrait que l'algorithme se concentre sur des rouges
+   et mette d'autres rouges en attente. »
+   Le rouge ne tourne donc pas sur TOUS ses versets, mais sur une fenêtre de
+   FENETRE_ROUGE versets. Les autres attendent. Une place se libère quand un
+   verset de la fenêtre quitte le rouge (pastille jaune ou verte) : le rouge
+   suivant entre aussitôt. Pour entrer, les rouges déjà travaillés passent
+   avant les neufs, le plus récemment vu d'abord, pour reprendre d'une séance
+   à l'autre ceux qu'on était en train d'apprendre ; les neufs entrent dans
+   l'ordre de la liste. Un verset posé rouge pendant la séance rejoint la
+   fenêtre sur-le-champ, même pleine : il doit revenir. */
+const FENETRE_ROUGE=5;
+function fenetreRouge(items,grpDe){
+  const rouges={}; items.forEach(i=>{if(grpDe(i)==='r')rouges[i.id]=1;});
+  S.fenR=(S.fenR||[]).filter(id=>rouges[id]);
+  if(S.fenR.length<FENETRE_ROUGE){
+    const dedans={}; S.fenR.forEach(id=>dedans[id]=1);
+    const vus=[], neufs=[];
+    items.forEach(i=>{ if(!rouges[i.id]||dedans[i.id])return; (enJeu(i.id)?vus:neufs).push(i.id); });
+    vus.sort((a,b)=>(vuLe(b)-vuLe(a))||(vuesOf(b)-vuesOf(a)));
+    vus.concat(neufs).slice(0,FENETRE_ROUGE-S.fenR.length).forEach(id=>S.fenR.push(id));
+  }
+  const fen={}; S.fenR.forEach(id=>fen[id]=1);
+  return fen;
+}
+/* ── UN ÉCART ENTRE DEUX PASSAGES ──
+   « On apprend par la répétition », mais pas coup sur coup : un verset
+   répondu revient au plus tôt après ECART_MIN autres questions. Avec peu
+   de jaunes et de rouges, leurs places en trop vont donc au vert au lieu
+   de les faire tourner en boucle ; avec beaucoup, rien ne change. Un
+   verset manqué ou posé rouge garde son retour plus rapide (voir answer). */
+const ECART_MIN=4;
+function tropRecent(id){
+  const n=S.vuAu&&S.vuAu[id];
+  if(n==null||(S.progress[id]||{}).s!=null)return false;
+  return S.step-n<=ECART_MIN;
+}
+function nextItem(){
+  const items=allItems(); if(!items.length)return null;
+  let pool=items.filter(i=>i.id!==S.lastId); if(!pool.length)pool=items;
+  const espaces=pool.filter(i=>!tropRecent(i.id)); if(espaces.length)pool=espaces;
+  let libres=pool.filter(i=>!retenu(i.id)); if(!libres.length)libres=pool;
+  const debut=S.debut||0;
+  /* le vrai besoin, dans un groupe, est ce que la séance n'a pas encore
+     montré */
+  const inedit=i=>vuLe(i.id)<debut;
+  const g={j:[],r:[],v:[]};
+  const grpDe=i=>(S.grp&&S.grp[i.id])||(enJeu(i.id)?GROUPE_DE(i.id):'r');
+  const fen=fenetreRouge(items,grpDe);
+  const range=(dest,i)=>{const x=grpDe(i); if(x==='r'&&!fen[i.id])return; dest[x].push(i);};
+  libres.forEach(i=>range(g,i));
+  /* Les mêmes groupes SANS la mise à l'écart courte : un verset qu'on vient
+     de poser en est écarté trois questions, et cette réserve ne doit pas
+     faire passer sa place au vert (voir plus bas). */
+  const gp={j:[],r:[],v:[]};
+  pool.forEach(i=>range(gp,i));
+  /* le tour : la lettre du moment, puis la suivante dans l'ordre des
+     priorités si le groupe est vide */
+  const k=(S.tour||0)%TOUR.length; S.tour=k+1;
+  const ordre=['j','r','v'];
+  let choix=TOUR[k], src=g;
+  if(!g[choix].length){
+    /* ── LA PLACE DE L'APPRENTISSAGE RESTE À L'APPRENTISSAGE ──
+       Un verset qu'on vient de poser est écarté trois questions : avec peu
+       de jaunes et de rouges, tous peuvent être « en réserve » à leur propre
+       tour, et la place tomberait au vert. Une place de jaune ou de rouge
+       cherche donc l'autre groupe d'apprentissage, PUIS ces mêmes groupes en
+       réserve, et ne va au vert qu'en dernier, quand il n'y a vraiment plus
+       rien à apprendre. La réserve est un confort de lecture, pas une règle. */
+    const prio=(choix==='v')?['v','j','r']:[choix,choix==='j'?'r':'j'];
+    let t=prio.find(x=>g[x].length);
+    if(!t){ t=prio.find(x=>gp[x].length); if(t)src=gp; }
+    if(!t){ t=ordre.find(x=>g[x].length); }
+    if(!t){ t=ordre.find(x=>gp[x].length); if(t)src=gp; }
+    choix=t;
+  }
+  /* ── UNE RÉPÉTITION NE PASSE PAS DEVANT UN VRAI BESOIN ──
+     Quand le jaune n'a plus rien d'inédit à offrir (seulement des
+     répétitions de la séance) et que le rouge a des versets pas encore
+     montrés, la place va au rouge ; et l'inverse. Le vert n'est pas
+     concerné. Sans cela, le tirage peut tourner en répétitions pendant que
+     des versets neufs ne sont jamais posés. Ce que la séance n'a pas encore
+     montré passe avant ce qu'on vient de revoir. */
+  const besoin=x=>src[x].some(inedit);
+  if(choix!=='v'&&!besoin(choix)){ const autre=choix==='j'?'r':'j'; if(src[autre].length&&besoin(autre))choix=autre; }
+  const vivier=src[choix];
+  /* ── DANS UN GROUPE, CHACUN SON TOUR ──
+     D'abord ce que la séance n'a pas encore montré, du plus faible au plus
+     solide ; puis, parmi ce qui a déjà été montré, LE PLUS ANCIENNEMENT VU,
+     le niveau ne départageant que les égaux. Ainsi le verset le plus faible
+     ne reprend pas chaque place du groupe : le groupe tourne, et chacun de
+     ses versets repasse plusieurs fois par séance. */
+  const tri=vivier.slice().sort((a,b)=>{
+    const sa=inedit(a)?0:1,sb=inedit(b)?0:1;if(sa!==sb)return sa-sb;
+    const na=niveauEffectif(a.id),nb=niveauEffectif(b.id);
+    if(sa===0){ if(na!==nb)return na-nb; return vuLe(a.id)-vuLe(b.id); }
+    const va=vuLe(a.id),vb=vuLe(b.id);if(va!==vb)return va-vb;
+    return na-nb;
+  });
+  const t0=vuLe(tri[0].id), l0=niveauEffectif(tri[0].id);
+  const memeAge=tri.filter(i=>vuLe(i.id)===t0&&niveauEffectif(i.id)===l0);
+  return memeAge[0|Math.random()*memeAge.length];
+}
+/* Les propositions doivent être DISCERNABLES. Un même verset peut vivre dans
+   deux catégories sous deux identifiants, et deux versets peuvent partager
+   une référence : trier sur l'identifiant seul laisserait passer deux
+   boutons identiques dont un seul compte juste. On écarte donc sur le
+   LIBELLÉ RÉELLEMENT AFFICHÉ, qui dépend du sens de la question. */
+function libelleOpt(o,qMode){const d=o.fr||{};return((qMode==='vr'?d.ref:d.text)||'').trim().toLowerCase();}
+/* ── DEUX VERSETS AU MÊME LIBELLÉ ──
+   Deux versets peuvent porter la même référence, ou le même texte : posé en
+   question, ce libellé rendrait justes plusieurs propositions. Une option
+   n'est donc retenue que si elle ne partage pas ce qui est affiché en
+   question : sa réponse doit être la seule juste. */
+function libelleQuestion(o,qMode){return libelleOpt(o,qMode==='vr'?'rv':'vr');}
+function getOptions(item,qMode){
+  const pris={}; pris[libelleOpt(item,qMode)]=1;
+  const q0=libelleQuestion(item,qMode);
+  const others=[];
+  const prend=o=>{
+    if(others.length>=3||o.id===item.id)return;
+    if(libelleQuestion(o,qMode)===q0)return;
+    const l=libelleOpt(o,qMode); if(pris[l])return;
+    pris[l]=1; others.push(o);
+  };
+  shuffle(allItems()).forEach(prend);
+  /* Quand on joue une seule catégorie (ou une petite sélection), les fausses
+     réponses peuvent manquer. On complète alors avec le reste de l'onglet,
+     même non coché : ce ne sont que des leurres, pas des questions. */
+  if(others.length<3){
+    const tous=[];
+    catsMode().forEach(c=>c.verses.forEach(v=>tous.push({...v,catId:c.id})));
+    shuffle(tous).forEach(prend);
+  }
+  return shuffle([item,...others]);
+}
+
+
+// ════════ FIRESTORE ════════
+const udoc=p=>db.doc('users/'+S.uid+'/'+p);
+const ucol=p=>db.collection('users/'+S.uid+'/'+p);
+async function loadUser(){
+  try{
+    const [prog,prefs,snap,base,trash,sect]=await Promise.all([udoc('meta/progress').get(),udoc('meta/prefs').get(),ucol('categories').get(),udoc('meta/baseEdits').get(),udoc('meta/trash').get(),udoc('meta/sections').get()]);
+    if(prog.exists){S.progress=prog.data().items||{};S.step=prog.data().step||0;}else{S.progress={};S.step=0;}
+    S.sections=sect.exists?(sect.data().list||[]):[];
+    S.catSec=sect.exists?(sect.data().of||{}):{};
+    secOpenLit();
+    const lues=snap.docs.map(d=>({id:d.id,...d.data()}));
+    const anciens=lues.filter(c=>!enVersets(c));
+    S.customCats=lues.filter(enVersets);
+    S.baseEdits=base.exists?(base.data().cats||{}):{};
+    const corbLue=trash.exists?(trash.data().items||[]):[];
+    S.trash=corbLue.filter(enVersets);
+    const anglais={cats:S.customCats.filter(aDeLAnglais),base:aDeLAnglais(S.baseEdits),trash:aDeLAnglais(S.trash)};
+    S.customCats=S.customCats.map(catFr);
+    Object.keys(S.baseEdits).forEach(k=>{S.baseEdits[k]=catFr(S.baseEdits[k]);});
+    S.trash=S.trash.map(corbeilleFr);
+    S.hidCats=prefs.exists?(prefs.data().hidCats||[]):[];
+    /* une catégorie qui n'était pas encore là (un thème de versets de base
+       qui arrive) commence décochée, pour ne pas entrer d'elle-même dans
+       les séries en cours ; ce choix est enregistré aussitôt, sinon l'écoute
+       en direct rendrait les anciennes préférences et la cocherait */
+    let nouvelles=false;
+    if(prefs.exists){const p=prefs.data();S.selCats=p.selCats||[];S.offV={};(p.offV||[]).forEach(id=>S.offV[id]=1);
+      S.offC={};
+      if(p.v>=2){
+        (p.offC||[]).forEach(id=>S.offC[id]=1);
+        const connues=p.connues||[];
+        effectiveCats().forEach(c=>{if(c.verses.length&&connues.indexOf(c.id)<0&&!S.offC[c.id]){S.offC[c.id]=1;nouvelles=true;}});
+      }else{
+        if(S.selCats.length||Object.keys(S.offV).length){
+          effectiveCats().forEach(c=>{if(c.verses.length&&!S.selCats.includes(c.id)&&c.verses.every(v=>!S.offV[v.id])){c.verses.forEach(v=>S.offV[v.id]=1);nouvelles=true;}});
+        }
+        /* les préférences d'avant les trois niveaux : une catégorie
+           décochée l'était verset par verset ; elle devient une catégorie
+           éteinte dont les versets restent cochés, ce qui revient au même
+           pour les séries */
+        effectiveCats().forEach(c=>{if(c.verses.length&&c.verses.every(v=>S.offV[v.id])){S.offC[c.id]=1;c.verses.forEach(v=>delete S.offV[v.id]);}});
+        nouvelles=true;
+      }
+      offVParTheme();
+      syncSelCats();}
+    else{S.selCats=PRE.map(c=>c.id);S.offV={};}
+    S.charge=true;
+    if(nouvelles)savePrefs();
+    /* le nettoyage de la base : ce qui porte encore une copie anglaise est
+       réécrit sans elle */
+    try{
+      for(const c of anglais.cats){const x=S.customCats.find(y=>y.id===c.id);if(x)saveCat(x).catch(e=>console.warn('nettoyage',e));}
+      if(anglais.base)saveBaseEdits();
+      if(anglais.trash)saveTrash();
+    }catch(e){console.warn('nettoyage',e);}
+    purgeTrash();
+    retireAnciens(anciens,S.trash.length!==corbLue.length);
+  }catch(e){
+    /* lecture impossible (réseau, Firestore) : on le dit, et surtout on
+       n'écrit RIEN tant que l'on n'a pas lu, sinon un état vide remplacerait
+       la progression réelle dans le nuage */
+    console.error(e); S.charge=false; S.chargeErr=true;
+    try{lvInfo('Vos données n\u2019ont pas pu \u00eatre lues. V\u00e9rifiez la connexion, puis rechargez la page.');}catch(_){}
+  }
+}
+/* ── PASSAGES ET FICHES RETIRÉS ──
+   Mémoriser ne garde que des versets (Emmanuel, des passages et des
+   fiches : « supprime les »). Une catégorie, ou un élément de la corbeille,
+   marqué passage ('p') ou fiche ('c') ne se lit plus, et s'efface de la base
+   à la première lecture, avec sa progression, ses coches et son rangement ;
+   une section qui ne rangeait que de telles catégories part avec elles. */
+function enVersets(x){const k=x&&x.kind;return k!=='p'&&k!=='c';}
+async function retireAnciens(anciens,corbeille){
+  if(!anciens.length&&!corbeille)return;
+  const ids=anciens.map(c=>c.id), restent=effectiveCats();
+  const vids=[]; anciens.forEach(c=>(c.verses||[]).forEach(v=>{if(v&&v.id&&!restent.some(r=>r.verses.some(w=>w.id===v.id)))vids.push(v.id);}));
+  const secs=S.sections.filter(x=>ids.some(id=>S.catSec[id]===x.id)&&!S.customCats.some(c=>S.catSec[c.id]===x.id)).map(x=>x.id);
+  ids.forEach(id=>{delete S.catSec[id];delete S.offC[id];delete S.open[id];});
+  S.selCats=S.selCats.filter(id=>!ids.includes(id));
+  S.sections=S.sections.filter(x=>!secs.includes(x.id));
+  vids.forEach(id=>{if(S.progress[id]){delete S.progress[id];marqueSale(id);}Object.keys(S.offV).forEach(k=>{if(k.endsWith('|'+id))delete S.offV[k];});});
+  if(ids.length){savePrefs();saveSections();saveProgress();}
+  if(corbeille)saveTrash();
+  for(const id of ids){try{await ucol('categories').doc(id).delete();}catch(e){console.warn('retrait',e);}}
+}
+/* ── ÉCRITURE PAR VERSET, FUSIONNÉE ──
+   Pour que deux appareils (ou un appareil resté hors ligne) ne s'écrasent
+   pas l'un l'autre, on n'envoie que les versets modifiés depuis le dernier
+   envoi, fusionnés dans le document (merge) ; un verset retiré est effacé
+   champ par champ. */
+let SALES={};
+function marqueSale(id){SALES[id]=1;}
+function peutEcrire(){return !!(S.uid&&S.charge);}
+function saveProgress(){
+  if(!peutEcrire()){return Promise.resolve();}
+  const ids=Object.keys(SALES); SALES={};
+  const items={};
+  ids.forEach(id=>{items[id]=S.progress[id]?S.progress[id]:firebase.firestore.FieldValue.delete();});
+  return udoc('meta/progress').set({items:items,step:S.step},{merge:true}).catch(e=>console.warn('sync progress',e));
+}
+/* ── ENREGISTREMENT GROUPÉ ──
+   Les réponses rapprochées partent ensemble, une fois toutes les quatre
+   secondes au plus, pour ménager la connexion du téléphone. Rien n'est
+   perdu : l'attente est vidée à la fin de la séance et dès que la page passe
+   en arrière-plan. */
+let ATTENTE=null;
+function saveProgressGroupe(){ if(ATTENTE)return; ATTENTE=setTimeout(()=>{ATTENTE=null;saveProgress();},4000); }
+function videAttente(){ if(ATTENTE){clearTimeout(ATTENTE);ATTENTE=null;saveProgress();} }
+document.addEventListener('visibilitychange',()=>{if(document.hidden)videAttente();});
+window.addEventListener('pagehide',videAttente);
+function savePrefs(){syncSelCats();if(!peutEcrire())return;udoc('meta/prefs').set({v:2,selCats:S.selCats,offV:Object.keys(S.offV),offC:Object.keys(S.offC),connues:effectiveCats().map(c=>c.id),hidCats:S.hidCats}).catch(e=>console.warn('sync prefs',e));}
+function saveCat(c){if(!peutEcrire())return Promise.resolve();return ucol('categories').doc(c.id).set({name:c.name,verses:c.verses});}
+function saveBaseEdits(){if(!peutEcrire())return;udoc('meta/baseEdits').set({cats:S.baseEdits}).catch(e=>console.warn('sync baseEdits',e));}
+function saveTrash(){if(!peutEcrire())return;udoc('meta/trash').set({items:S.trash}).catch(e=>console.warn('sync trash',e));}
+function saveSections(){if(!peutEcrire())return;udoc('meta/sections').set({list:S.sections,of:S.catSec}).catch(e=>console.warn('sync sections',e));}
+
+/* ── Écoute en direct ──
+   Chaque source est suivie séparément. On ignore l'écho de nos propres
+   écritures, on ignore un état identique à celui déjà appliqué, et une
+   session en cours reste maîtresse de sa progression jusqu'à sa fin. */
+let LIVE_OFF=[], LIVE_SIG={};
+function couperLive(){LIVE_OFF.forEach(f=>{try{f();}catch(e){}});LIVE_OFF=[];LIVE_SIG={};}
+function enSession(){const e=$('study');return !!e&&e.style.display==='block';}
+function veille(cle,ref,applique){
+  if(!ref||typeof ref.onSnapshot!=='function')return;
+  LIVE_OFF.push(ref.onSnapshot(sn=>{
+    if(sn.metadata&&sn.metadata.hasPendingWrites)return;
+    const d=sn.docs?sn.docs.map(x=>Object.assign({id:x.id},x.data())):(sn.exists?sn.data():null);
+    const emp=JSON.stringify(d);
+    if(LIVE_SIG[cle]===emp)return;
+    LIVE_SIG[cle]=emp;
+    if(applique(d,sn)===false){delete LIVE_SIG[cle];return;}
+    if(!enSession())renderCats();
+  },e=>console.warn('sync '+cle,e)));
+}
+function ecouteLive(){
+  couperLive(); if(!S.uid)return;
+  veille('progress',udoc('meta/progress'),d=>{
+    if(enSession())return false;
+    /* ── LES COULEURS NE SE PERDENT JAMAIS EN ROUTE ──
+       Une copie absente (appareil hors ligne, mémoire de l'appareil vidée)
+       ne remplace pas les couleurs déjà connues : le document des couleurs
+       n'est jamais supprimé, son absence ne dit donc rien. Et chaque verset
+       garde la couleur la plus récente des deux côtés, appareil ou nuage :
+       une copie ancienne, lue hors ligne au chargement, ne l'emporte pas
+       sur ce qui a été fait depuis ailleurs, et ce qui a été fait ici
+       depuis ne se perd pas. */
+    const srv=(d&&d.items)||null;
+    if(!srv){ if(Object.keys(S.progress).length)return false; S.progress={}; S.step=(d&&d.step)||0; return; }
+    const quand=p=>Date.parse((p&&p.t)||0)||0;
+    const fusion=Object.assign({},srv); let aEnvoyer=false;
+    Object.keys(S.progress).forEach(id=>{
+      const l=S.progress[id], r=srv[id];
+      if(!r){ if(SALES[id])fusion[id]=l; return; }
+      if(quand(l)>quand(r)){ fusion[id]=l; marqueSale(id); aEnvoyer=true; }
+    });
+    /* un verset retiré ici et pas encore envoyé reste retiré */
+    Object.keys(SALES).forEach(id=>{ if(!S.progress[id])delete fusion[id]; });
+    S.progress=fusion; S.step=Math.max(S.step||0,(d&&d.step)||0);
+    if(aEnvoyer)saveProgressGroupe();
+  });
+  veille('prefs',udoc('meta/prefs'),d=>{
+    if(!d)return false;
+    S.selCats=d.selCats||[];
+    S.offV={}; (d.offV||[]).forEach(id=>S.offV[id]=1); offVParTheme();
+    if(d.v>=2){S.offC={};(d.offC||[]).forEach(id=>S.offC[id]=1);}
+    S.hidCats=d.hidCats||[];
+  });
+  veille('baseEdits',udoc('meta/baseEdits'),d=>{S.baseEdits=(d&&d.cats)||{};Object.keys(S.baseEdits).forEach(k=>{S.baseEdits[k]=catFr(S.baseEdits[k]);});});
+  veille('trash',udoc('meta/trash'),d=>{S.trash=((d&&d.items)||[]).filter(enVersets).map(corbeilleFr);});
+  veille('categories',ucol('categories'),d=>{S.customCats=(d||[]).filter(enVersets).map(catFr);});
+  veille('sections',udoc('meta/sections'),d=>{S.sections=(d&&d.list)||[];S.catSec=(d&&d.of)||{};});
+}
+
+// ════════ UI : CATÉGORIES & MÉMOIRE ════════
+function elementCat(cat){
+    /* la coche de la catégorie dit si elle est active ; la barre et le
+       pourcentage comptent tous ses versets, cochés ou non : ils restent
+       toujours allumés et disent où l'on en est (Emmanuel) */
+    const allumee=!S.offC[cat.id];
+    const actifs=cat.verses.filter(vv=>vActif(cat,vv,true));
+    const sel=allumee&&cat.verses.length&&actifs.length===cat.verses.length;
+    const part=allumee&&!sel;
+    const open=!!S.open[cat.id];
+    let r=0,a=0,v=0;
+    const tousV=cat.verses;
+    tousV.forEach(vv=>{const l=levelOf(vv.id);if(l==='r')r++;else if(l==='a')a++;else v++;});
+    const tot=tousV.length||1;
+    const dist='<i class="r" style="width:'+(r/tot*100)+'%"></i><i class="a" style="width:'+(a/tot*100)+'%"></i><i class="v" style="width:'+(v/tot*100)+'%"></i>'+(tousV.length?'':'<i class="e" style="width:100%"></i>');
+    /* le pourcentage : un rouge compte zéro, un jaune la moitié, un vert tout */
+    let acquis=0; tousV.forEach(vv=>acquis+=Math.min(NIVEAU_ACQUIS,niveauEffectif(vv.id)));
+    const pct=tousV.length?Math.round(acquis/(NIVEAU_ACQUIS*tousV.length)*100):0;
+    const pctTxt=pct+'\u00a0%';
+    const div=document.createElement('div');
+    div.className='cat'+(sel?' sel':part?' part':'')+(allumee?'':' coff')+(open?' open':'');
+    div.dataset.id=cat.id;
+    let body='<div class="cat-body">';
+    cat.verses.forEach(vv=>{
+      const l=levelOf(vv.id);
+      /* la coche montre si le verset entre dans les séries : dans une
+         catégorie éteinte, aucun verset ne paraît coché */
+      const voff=!!S.offV[kv(cat,vv)]||!allumee;
+      /* la marque « s'écarte de la Bible ». Un verset présent dans plusieurs
+         catégories n'a pas de signe (Emmanuel : « supprime l'icône ») : sa
+         progression reste partagée. */
+      let mq='';
+      if(!vv.libre&&!cat.base){
+        mq+='<span class="mq mq-ecart'+(ecartConnu(vv)?' on':'')+'" data-ecart="'+vv.id+'" role="button" title="'+('Le texte s\u2019\u00e9carte de la Bible du site. Toucher si c\u2019est voulu, pour ne plus le signaler.')+'">\u2260</span>';
+      }
+      body+='<div class="vrow'+(voff?' voff':'')+(cat.base?' vbase'+(S.noteV[vv.id]?' note-on':''):'')+'"><span class="v-check'+(voff?'':' on')+'" data-togv="'+vv.id+'" title="Inclure ou exclure des révisions"></span><span class="vline" '+(cat.base?'data-notev':'data-editv')+'="'+vv.id+'"><span class="vref">'+besc(vv.fr.ref)+'</span><span class="vtext">'+besc(trunc(vv.fr.text,58))+'</span>'+(mq?'<span class="vmq">'+mq+'</span>':'')+'</span>'/* le compteur d'expositions compte toujours, il ne s'affiche pas
+             (Emmanuel : « retire l'affichage, pas le système ») */+'<span class="lvl">'
+        /* les trois points se touchent : on pose la couleur d'ici, sans attendre
+           que le verset passe en séance (Emmanuel) */
+        +['r','a','v'].map(k=>'<span class="dot '+k+(l===k?' act':'')+'" data-niv="'+k+'" data-nivid="'+vv.id+'" role="button" title="'+besc(t('rap_'+k))+'" aria-label="'+besc(t('rap_'+k))+'"></span>').join('')+'</span>'
+        +(cat.base
+          /* le verset de base se lit en entier, puis sa note : pourquoi l'apprendre */
+          ?'<div class="vnote"><p class="vnote-texte">'+besc(vv.fr.text)+'</p>'+(vv.note?'<p class="vnote-titre">Pourquoi l’apprendre</p><p class="vnote-pq">'+besc(vv.note).replace(/\*([^*]+)\*/g,'<i>$1</i>')+'</p>':'')/* *mot* : une translittération, en italique */+'</div></div>'
+          :'<span class="mov-v" data-movev="'+vv.id+'" title="'+('Déplacer dans…')+'">\u21C4</span>'
+          +'<span class="del-v" data-delv="'+vv.id+'">×</span></div>');
+    });
+    if(!cat.base)body+='<div class="cat-custom-acts"><span class="bandeau-mini"><span class="mini-act" data-addv="1">+ '+t('addverse')+'</span><span class="mini-act" data-editc="1">'+t('rename')+'</span><span class="mini-act" data-secc="1">'+t('sec_range')+'</span>'+(cat.base?'<span class="mini-act" data-restorec="1">'+t('cat_restore')+'</span>':'')+'<span class="mini-act del" data-delc="1">'+t('del')+'</span></span></div>';
+    body+='</div>';
+    div.innerHTML='<div class="cat-row"><span class="cat-check" data-act="sel"></span><span class="cat-name" data-act="exp"><span class="cat-nom-t">'+besc(cat.name.fr||'')+'</span><span class="cat-ecart'+(catEcart(cat)?' on':'')+'" data-catecart="'+cat.id+'" role="button" title="Des versets de cette catégorie s’écartent de la Bible du site. Toucher pour les voir.">≠</span></span><span class="cat-dist" data-act="exp">'+dist+'</span><span class="cat-pct" data-act="exp">'+pctTxt+'</span><span class="cat-go" data-act="solo" title="'+('Lancer cette catégorie')+'" aria-label="'+('Lancer cette catégorie')+'">\u25b7</span><span class="cat-chev" data-act="exp">\u203A</span></div>'+body;
+    return div;
+}
+/* Sans aucune section, la liste montre les six premières catégories, puis
+   « Afficher tout ». Dès qu'une section existe, les catégories se rangent
+   par section, et chaque section se replie. */
+function elementSection(sec,cats){
+  const id=sec?sec.id:'__libres', ouverte=secOuverte(id);
+  const w=document.createElement('div');
+  w.className='sec'+(ouverte?' open':'');
+  w.dataset.sid=id;
+  const tete=document.createElement('div');
+  tete.className='sec-head'; tete.dataset.sectog=id;
+  tete.setAttribute('role','button'); tete.setAttribute('tabindex','0');
+  const sEc=cats.some(catEcart);
+  let h='<span class="sec-nom">'+besc(sec?sec.name:t('sec_libres'))+'</span>'
+    +'<span class="sec-mq"><span class="sec-mq-ecart'+(sEc?' on':'')+'" data-sececart="'+id+'" role="button" title="Des versets de cette section s’écartent de la Bible du site. Toucher pour les voir.">≠</span>'
+    +'</span>'
+    +'<span class="sec-n">'+cats.length+'</span>';
+  if(sec){
+    if(cats.length)h+='<span class="sec-go" data-secgo="'+id+'" role="button" tabindex="0" title="'+t('sec_start')+'" aria-label="'+t('sec_start')+'">▷</span>';
+    if(!sec.base)h+='<span class="sec-menu" data-secact="'+id+'" role="button" tabindex="0" aria-label="'+t('sec_rename')+'">⋯</span>';
+  }
+  h+='<span class="sec-chev">›</span>';
+  tete.innerHTML=h;
+  w.appendChild(tete);
+  const corps=document.createElement('div'); corps.className='sec-corps';
+  if(!cats.length)corps.innerHTML='<div class="sec-vide">'+t('sec_empty')+'</div>';
+  else cats.forEach(c=>corps.appendChild(elementCat(c)));
+  w.appendChild(corps);
+  return w;
+}
+let IDX_JUM=null;
+function renderCats(){
+  majMode();
+  IDX_JUM=null;
+  partageProgression();
+  const host=$('cat-list'); host.innerHTML='';
+  /* ── TANT QUE LES DONNÉES NE SONT PAS LÀ, ON LE DIT ──
+     Pendant la lecture, la page montre le cercle de chargement plutôt qu'une liste vide
+     sous un « Commencer » qui répondrait à tort « Aucune catégorie ». Si la
+     lecture échoue, elle le dit aussi. */
+  if(!S.charge){
+    host.innerHTML=S.chargeErr
+      ?'<div class="sec-vide">Vos données n’ont pas pu être lues. Vérifiez la connexion, puis rechargez la page.</div>'
+      :'<div class="lv-attente"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
+    $('cat-more').style.display='none'; $('sel-all').textContent='';
+    const rb0=$('restore-base'); if(rb0)rb0.style.display='none';
+    renderTrash(); updateStart();
+    return;
+  }
+  const CATLIM=6;
+  const _more=$('cat-more');
+  /* ── DEUX ONGLETS ──
+     « Versets de base » : une section par bloc du parcours, une catégorie
+     par thème. « Mes versets » : les catégories d'Emmanuel, rangées comme il
+     les range. Créer une catégorie ou une section n'a de sens que dans le
+     second. */
+  if(S.mode==='b'){
+    groupesBase().forEach(g=>host.appendChild(elementSection(g.sec,g.cats)));
+    _more.style.display='none';
+  }else{
+    const _allc=catsMode();
+    if(S.sections.length){
+      groupesCats().forEach(g=>host.appendChild(elementSection(g.sec,g.cats)));
+      _more.style.display='none';
+    }else{
+      (S.showAllCats?_allc:_allc.slice(0,CATLIM)).forEach(cat=>host.appendChild(elementCat(cat)));
+      if(_allc.length>CATLIM){_more.style.display='';_more.textContent=S.showAllCats?t('show_less'):t('show_all')+' ('+_allc.length+')';}else{_more.style.display='none';}
+    }
+    /* un onglet vide n'est pas une page blanche : il dit ce qu'il attend */
+    if(!_allc.length&&!S.sections.length){const vide=document.createElement('div');vide.className='sec-vide';vide.textContent=t('no_cats');host.appendChild(vide);}
+  }
+  $('add-cat').style.display=S.mode==='b'?'none':'';
+  $('add-sec').style.display=S.mode==='b'?'none':'';
+  const _cs=catsMode(),_all=toutCoche(_cs);$('sel-all').textContent=_cs.length?(_all?t('deselect_all'):t('select_all')):'';
+  try{verifieEcarts();}catch(_){}
+  /* une catégorie de base supprimée peut revenir : c'est le geste que promet
+     le message « restaurez les catégories de base » */
+  const rb=$('restore-base'); if(rb){rb.style.display=S.mode==='b'&&(S.hidCats||[]).some(isBase)?'':'none';rb.textContent=t('base_restore');}
+  renderTrash();
+  updateStart();
+}
+/* ── SANS CATÉGORIE, PAS DE « COMMENCER » ──
+   Tant que l'onglet n'a aucune catégorie, le bouton s'efface (il ne
+   promettrait rien qu'il puisse tenir), et « Nouvelle catégorie » devient le
+   geste principal de la page. On attend que les données soient lues :
+   pendant le chargement, la liste est vide sans l'être vraiment. */
+function updateStart(){const b=$('start-btn');b.disabled=false;b.classList.toggle('pas-pret',allItems().length<2);
+  const vide=!!S.charge&&!catsMode().length; b.style.display=vide?'none':''; document.body.classList.toggle('memo-vide',vide);
+  /* tant que les données ne sont pas lues, ni actions ni « Commencer » :
+     le cercle seul */
+  document.body.classList.toggle('memo-charge',!S.charge);}
+/* ── LA BASCULE ──
+   Changer d'onglet, c'est changer d'endroit : la portée d'une catégorie ou
+   d'une section lancée ne suit pas, et la liste repart repliée. Rien n'est
+   écrit dans le nuage, seulement sur l'appareil. */
+function majMode(){
+  const bb=$('mode-b'), bv=$('mode-v');
+  if(!bb||!bv)return;
+  bb.textContent=t('mode_b'); bv.textContent=t('mode_v');
+  bb.classList.toggle('on',S.mode==='b'); bv.classList.toggle('on',S.mode==='v');
+}
+function vaMode(m){
+  if(S.mode===m)return;
+  S.mode=m; modeEcrit();
+  S.soloCat=null; S.soloSec=null; S.showAllCats=false; S.open={};
+  renderCats();
+}
+/* ── TOUT SÉLECTIONNER / TOUT DÉSÉLECTIONNER ──
+   Le bouton agit sur les deux niveaux de coche à la fois (Emmanuel : « ça
+   doit tout cocher/décocher, pas juste les catégories et thèmes mais les
+   versets eux-mêmes ») : l'interrupteur de chaque catégorie de l'onglet
+   courant et la coche de chacun de ses versets. Tout est sélectionné quand
+   chaque catégorie est allumée et chaque verset coché. */
+function toutCoche(cs){return cs.length>0&&cs.every(c=>!S.offC[c.id]&&c.verses.every(v=>!S.offV[kv(c,v)]));}
+function toggleSelectAll(){const cs=catsMode();const allSel=toutCoche(cs);
+  cs.forEach(c=>{
+    if(allSel){S.offC[c.id]=1;c.verses.forEach(v=>S.offV[kv(c,v)]=1);}
+    else{delete S.offC[c.id];c.verses.forEach(v=>delete S.offV[kv(c,v)]);}
+  });
+  savePrefs();renderCats();}
+
+// ════════ UI : STUDY ════════
+function applyLang(){
+  const tl=T.fr;
+  document.documentElement.lang='fr'; document.title=tl.hdr+' · Lumen Veritatis';
+  if($('auth-paneltitle'))$('auth-paneltitle').textContent=('Connexion');
+  $('i-email').placeholder=tl.ph_email; $('i-pw').placeholder=tl.ph_pw;
+  $('lbl-google').textContent=tl.google;
+  $('auth-or').textContent='ou';
+  $('b-forgot').textContent=authMode==='forgot'?tl.back:tl.forgot;
+  $('b-submit').textContent=authMode==='si'?tl.b_si:(authMode==='up'?tl.b_up:tl.b_reset);
+  $('b-creer').textContent=authMode==='up'?tl.deja:tl.creer;
+  $('lbl-cats').textContent=tl.cats; $('lbl-newcat').textContent=tl.newcat; $('lbl-newsec').textContent=tl.sec_new;
+  $('start-btn').textContent=tl.start;
+  $('sum-back').textContent=tl.backbtn;
+  majMode();
+}
+function showView(v){
+  $('setup').style.display=v==='setup'?'block':'none';
+  $('study').style.display=v==='study'?'block':'none';
+  $('summary').style.display=v==='summary'?'block':'none';
+}
+/* La pause qui laisse lire la bonne réponse appartient à la séance en cours.
+   Sans ce garde-fou, elle survivrait à la croix qui clôt la série et poserait une carte
+   toute seule, par-dessus la question de la séance suivante. */
+let TIC=null;
+function coupeTic(){if(TIC){clearTimeout(TIC);TIC=null;}}
+function startSession(){
+  coupeTic();
+  if(!S.charge){lvInfo(S.chargeErr?'Vos données n’ont pas pu être lues. Rechargez la page.':'Vos versets sont en cours de chargement. Un instant.');return;}
+  const dispo=allItems().length;
+  if(dispo<2){
+    /* sans cette remise à zéro, la portée d'une section ou d'une catégorie
+       resterait armée et le tableau croirait la mémoire vide */
+    S.soloCat=null; S.soloSec=null;
+    if(!catsMode().length)lvInfo(t('no_cats'));
+    else if(!dispo)lvInfo(t('empty_sel'));
+    else lvInfo(t('not_enough'));
+    updateStart();
+    return;
+  }
+  S.lastId=null; S.rap={r:0,a:0,v:0}; S.tour=0; S.fenR=[]; S.vuAu={};
+  /* le bilan de la série : ce qui a été vu, et ce qui a été manqué */
+  S.vus={}; S.rates={};
+  /* l'heure de départ de la séance : ce qui a été vu avant elle compte comme
+     « pas encore vu dans cette séance » */
+  S.debut=maintenant();
+  /* la mise à l'écart courte d'un verset manqué ne vaut que dans la séance où
+     il a été manqué : on repart d'une ardoise nette */
+  Object.keys(S.progress).forEach(id=>{const p=S.progress[id];if(p&&p.s!==undefined)delete p.s;});
+  /* ── LES GROUPES SONT ARRÊTÉS AU DÉPART DE LA SÉANCE ──
+     Le groupe de chaque verset est fixé au moment où la séance commence, pour
+     que les places de la cadence ne se vident pas toutes vers le vert en
+     cours de route (Emmanuel : « j'avais au moins cinq ou six verts
+     d'affilée »). Seule une pastille touchée déplace un
+     verset pendant la séance (voir answer et poseDepuisOption) ; le reste du
+     travail se lit dans la liste et dans la prochaine séance. */
+  S.grp={}; allItems().forEach(i=>{S.grp[i.id]=enJeu(i.id)?GROUPE_DE(i.id):'r';});
+  showView('study'); nextQuestion();
+}
+function nextQuestion(){
+  const item=nextItem(); if(!item){endSession();return;}
+  S.lastId=item.id;
+  let qMode=Math.random()<.5?'vr':'rv';   // mixte, et rien d'autre
+  let options=getOptions(item,qMode);
+  /* un sens qui n'offre qu'un choix n'est pas une question : on prend l'autre */
+  if(options.length<2){const autre=qMode==='vr'?'rv':'vr', o2=getOptions(item,autre); if(o2.length>options.length){qMode=autre;options=o2;}}
+  S.cur={item,qMode,options,done:false};
+  renderQuestion();
+}
+function renderQuestion(){
+  const q=S.cur,l='fr';
+  $('q-label').textContent=t(q.qMode==='vr'?'find_ref':'find_verse');
+  const pr=$('q-prompt');
+  pr.textContent=q.qMode==='vr'?q.item[l].text:q.item[l].ref;
+  pr.className='q-prompt'+(q.qMode==='rv'?' ref':'');
+  // relancer l\u2019animation d\u2019entrée
+  const qb=$('qbox'); qb.style.animation='none'; void qb.offsetHeight; qb.style.animation='rise .5s cubic-bezier(.2,.7,.3,1) both';
+  const opts=$('opts'); opts.className='opts'+(q.qMode==='vr'?' two':''); opts.innerHTML='';
+  q.options.forEach((opt,i)=>{
+    const b=document.createElement('button');
+    b.className='opt'+(q.qMode==='rv'?' refopt':'');
+    b.style.animationDelay=(60+i*55)+'ms';
+    b.dataset.oid=opt.id;
+    const noms={r:t('rap_r'),a:t('rap_a'),v:t('rap_v')};
+    const oNotes=notesDe(opt), oI=rangPq(opt,oNotes,false);
+    /* pas de pastilles sur la bonne réponse : on la note déjà en haut
+       (Emmanuel : « on survole quand on veut, et on appuie sur le bouton
+       quand on veut »). */
+    b.innerHTML=(opt.id===q.item.id?'':'<span class="odots">'+['r','a','v'].map(k=>'<span class="odot" data-r="'+k+'" title="'+besc(noms[k]||'')+'"></span>').join('')+'</span>')
+      /* le numéro d'un verset de base ouvre sa note « pourquoi l'apprendre »
+         (voir basculePqOption) ; la bonne réponse l'a aussi, sinon un numéro
+         inerte la trahirait */
+      +(opt.note
+        ?'<span class="num a-pq" title="Pourquoi l’apprendre" aria-label="Pourquoi l’apprendre" aria-expanded="false"><span class="num-n">'+(i+1)+'</span>'+ICONE_PQ+'</span>'
+        :'<span class="num">'+(i+1)+'</span>')
+      +besc(q.qMode==='vr'?opt[l].ref:opt[l].text)
+      +(opt.note?'<span class="opt-pqw"><span class="opt-pqr"><span class="opt-pq">'+htmlPq(oNotes,oI)+'</span></span></span>':'');
+    b.addEventListener('click',e=>{
+      const d=e.target.closest&&e.target.closest('.odot');
+      if(d){ e.preventDefault(); poseDepuisOption(opt.id,d.dataset.r); return; }
+      if(e.target.closest&&e.target.closest('.a-pq')){ e.preventDefault(); basculePqOption(b); return; }
+      /* le nom du thème déroule les autres thèmes du verset ; en choisir un
+         montre sa note */
+      {const z=b.querySelector('.opt-pq');
+       if(z&&gestePq(e,z,opt,oNotes,j=>{z.innerHTML=htmlPq(oNotes,j);})){e.preventDefault();return;}}
+      /* la note dépliée se referme d'un toucher sur son texte, sans répondre
+         (une sélection de texte en cours ne la ferme pas) */
+      if(e.target.closest&&e.target.closest('.opt-pqw.on')){ e.preventDefault(); if(!(window.getSelection&&String(window.getSelection())))basculePqOption(b); return; }
+      pick(opt,b);
+    });
+    opts.appendChild(b);
+  });
+  /* LA NOTE REPART DE LA COULEUR DU VERSET. Un verset n'a qu'une mémoire :
+     la couleur posée quand la référence s'affichait ressort telle quelle
+     quand c'est le verset qui s'affiche, et l'inverse. */
+  majEcartQuestion();
+  majMarquesSerie();
+  q.rappel=rapDe(q.item.id);   // allumée : la couleur du verset aujourd'hui
+  q.touche=false;              // ne sera envoyée que si on la touche
+  /* première apparition : le verset est rouge d'office, rien n'est exigé */
+  q.exige=false;
+  majExigence();
+  majPourquoi();
+  /* Le mot n'est pas écrit sous le point : il reste au survol et pour les
+     lecteurs d'écran, sans encombrer la page. */
+  {const m={r:t('rap_r'),a:t('rap_a'),v:t('rap_v')};
+   document.querySelectorAll('#rappel .rap').forEach(b=>{const x=m[b.dataset.r]||'';b.title=x;b.setAttribute('aria-label',x);});}
+  document.querySelectorAll('#rappel .rap').forEach(b=>{b.classList.toggle('choisi',b.dataset.r===q.rappel);b.disabled=false;});
+  majPastillesOptions();
+  /* sur téléphone, les pastilles des propositions repartent cachées */
+  {const tg=$('odots-tog'); if(tg){tg.setAttribute('aria-pressed','false');tg.disabled=false;}}
+}
+function basculePastillesOptions(){
+  const q=S.cur, tg=$('odots-tog'); if(!q||q.done||!tg)return;
+  const on=!$('opts').classList.contains('odots-on');
+  $('opts').classList.toggle('odots-on',on);
+  tg.setAttribute('aria-pressed',on?'true':'false');
+}
+/* allume, sur chaque proposition, la couleur de son verset ; pour la bonne
+   réponse, c'est la couleur choisie en haut, puisque c'est le même verset */
+function majPastillesOptions(){
+  const q=S.cur; if(!q)return;
+  $('opts').querySelectorAll('.opt').forEach(b=>{
+    const id=b.dataset.oid, k=(id===q.item.id)?q.rappel:rapDe(id);
+    b.querySelectorAll('.odot').forEach(d=>d.classList.toggle('choisi',d.dataset.r===k));
+  });
+}
+/* une pastille touchée sur une proposition : la bonne réponse passe par la
+   note du haut (c'est le même verset) ; une autre proposition reçoit sa
+   couleur tout de suite, comme depuis la liste, et change de groupe dans la
+   séance en cours (un rouge rejoint la fenêtre des rouges) */
+function poseDepuisOption(id,k){
+  const q=S.cur; if(!q||q.done||!couleurValide(k))return;
+  if(id===q.item.id){ noteRappel(k); majPastillesOptions(); return; }
+  poseNiveau(id,k);
+  if(S.grp){
+    S.grp[id]=(k==='a')?'j':k;
+    if(k==='r'){ S.fenR=S.fenR||[]; if(!S.fenR.includes(id))S.fenR.push(id); }
+  }
+  majPastillesOptions();
+}
+/* La note reste modifiable tant qu'on n'a pas répondu : toucher un autre
+   point change d'avis. Elle se fige au moment de la réponse. */
+function noteRappel(r){
+  if(!S.cur||S.cur.done)return;
+  /* la pastille allumée est la couleur du verset : la toucher, c'est la
+     poser ; on ne peut la retirer qu'à la première apparition, où rien
+     n'est encore posé */
+  if(S.cur.rappel===r&&S.cur.exige){S.cur.rappel=null;S.cur.touche=false;}
+  else {S.cur.rappel=r;S.cur.touche=true;}
+  document.querySelectorAll('#rappel .rap').forEach(b=>b.classList.toggle('choisi',b.dataset.r===S.cur.rappel));
+  majExigence();
+  majPastillesOptions();
+}
+function majExigence(){
+  const q=S.cur; const on=!!(q&&q.exige&&!q.rappel&&!q.done);
+  const o=$('opts'); if(o)o.classList.toggle('attend',on);
+}
+function pick(opt,btn){
+  if(S.cur.done)return;
+  if(S.cur.exige&&!S.cur.rappel){
+    const e=$('rappel'); if(e){e.classList.remove('secoue');void e.offsetWidth;e.classList.add('secoue');}
+    return;
+  }
+  S.cur.done=true;
+  const q=S.cur, ok=opt.id===q.item.id;
+  (S.vus=S.vus||{})[q.item.id]=q.item; if(!ok)(S.rates=S.rates||{})[q.item.id]=q.item;
+  const dit=q.touche?q.rappel:null;
+  if(dit)S.rap[dit]=(S.rap[dit]||0)+1;
+  answer(q.item.id,ok,dit); saveProgressGroupe();
+  document.querySelectorAll('#rappel .rap').forEach(b=>b.disabled=true);
+  {const tg=$('odots-tog'); if(tg)tg.disabled=true;}
+  $('opts').querySelectorAll('.opt').forEach(b=>{
+    b.disabled=true;
+    if(b.dataset.oid===q.item.id)b.classList.add(ok?'ok':'reveal');
+    else if(b.dataset.oid===opt.id&&!ok)b.classList.add('bad');
+  });
+  coupeTic(); TIC=setTimeout(()=>{TIC=null;nextQuestion();}, ok?750:4000);
+}
+function endSession(){
+  coupeTic();
+  videAttente();      // la séance se termine : rien ne reste en attente
+  showView('summary');
+  /* ── LE BILAN DE LA SÉRIE (Emmanuel) ──
+     La couleur d'un verset est ton jugement à toi ; une bonne réponse ne
+     prouve rien. Le bilan ne donne donc pas de pourcentage de bonnes
+     réponses : il dit combien de versets ont été vus, où ils en sont dans
+     tes trois couleurs, et lesquels ont été manqués, avec leur couleur
+     d'à présent. */
+  const vus=Object.keys(S.vus||{}), n=vus.length;
+  $('sum-num').textContent=n;
+  $('sum-sub').textContent=t(n===1?'seen1':'seen');
+  const coul={r:0,a:0,v:0}; vus.forEach(id=>{coul[levelOf(id)]=(coul[levelOf(id)]||0)+1;});
+  const pastille=k=>'<span class="sum-dot" style="background:var(--'+({r:'rouge',a:'ambre',v:'vert'})[k]+')"></span>';
+  $('sum-detail').innerHTML=n?['r','a','v'].map(k=>'<span class="sum-c">'+pastille(k)+'<b>'+coul[k]+'</b></span>').join(''):'';
+  const libelle=it=>{const d=it.fr||{};return d.ref||d.text||'';};
+  const rates=Object.keys(S.rates||{});
+  $('sum-rap').innerHTML=!n?'':(rates.length
+    ?'<div class="sum-t">'+besc(t('missed'))+'</div><ul class="sum-liste">'+rates.map(id=>'<li>'+pastille(levelOf(id))+'<span>'+besc(libelle(S.rates[id]))+'</span></li>').join('')+'</ul>'
+    :'');
+  S.soloCat=null; S.soloSec=null;
+  renderCats();
+}
+
+// ════════ CRUD CATÉGORIES ════════
+function moveVerse(srcId,vId,dstId){
+  const src=effectiveCats().find(c=>c.id===srcId); if(!src)return;
+  const v=src.verses.find(x=>x.id===vId); if(!v)return;
+  const vc=JSON.parse(JSON.stringify(v));
+  if(isBase(srcId)) editBase(srcId,c=>{c.verses=c.verses.filter(x=>x.id!==vId);c.moved=(c.moved||[]).concat(vId);});
+  else { const c=S.customCats.find(x=>x.id===srcId); if(c){c.verses=c.verses.filter(x=>x.id!==vId); saveCat(c);} }
+  if(isBase(dstId)) editBase(dstId,c=>{if(!c.verses.some(x=>x.id===vId))c.verses.push(vc);c.moved=(c.moved||[]).filter(x=>x!==vId);});
+  else { const c=S.customCats.find(x=>x.id===dstId); if(c&&!c.verses.some(x=>x.id===vId)){c.verses.push(vc); saveCat(c);} }
+  S.open[dstId]=true; renderCats();
+}
+function openMoveVerse(srcId,vId){
+  const host=$('move-list'); host.innerHTML='';
+  $('mmove-title').textContent='Déplacer le verset dans…';
+  $('mmove-cancel').textContent='Annuler';
+  // les catégories sont proposées dans l'ordre des sections, chacune portant
+  // le nom de la sienne : on sait où l'on envoie le verset
+  groupesCats().forEach(g=>{
+    g.cats.filter(c=>c.id!==srcId).forEach(c=>{
+      const r=document.createElement('div'); r.className='move-row';
+      r.innerHTML='<span>'+besc(c.name.fr||'')+'</span>'+(g.sec?'<span class="move-sec">'+besc(g.sec.name)+'</span>':'');
+      r.onclick=()=>{closeModal('m-move');moveVerse(srcId,vId,c.id);};
+      host.appendChild(r);
+    });
+  });
+  if(!host.children.length){const e=document.createElement('div');e.className='srch-vide';e.textContent='Aucune autre catégorie.';host.appendChild(e);}
+  openModal('m-move');
+}
+let SKIDX=-1;
+function skItems(){return Array.from(document.querySelectorAll('#srch-results .srch-v'));}
+function skMaj(){const its=skItems();its.forEach((x,j)=>x.classList.toggle('kact',j===SKIDX));if(SKIDX>=0&&its[SKIDX]&&its[SKIDX].scrollIntoView)its[SKIDX].scrollIntoView({block:'nearest'});}
+/* ── LA RECHERCHE DE MÉMORISER RECONNAÎT CE QUE RECONNAÎT CELLE DU SITE ──
+   Une référence se lit avec l'analyse du panneau biblique (abréviations,
+   fautes d'une ou deux lettres, « saint Jean », écriture française ;
+   plusieurs références séparées par un point-virgule) et retrouve les
+   versets qu'elle recouvre. Le texte se cherche sans tenir compte des
+   accents ni de la ponctuation, et un mot assez long admet une petite faute
+   (Emmanuel : les fautes et les variantes sont prises en compte, pour les
+   références aussi). */
+const srchNorm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+function srchDist(a,b,max){
+  if(Math.abs(a.length-b.length)>max)return max+1;
+  let prev=[];for(let j=0;j<=b.length;j++)prev[j]=j;
+  for(let i=1;i<=a.length;i++){const cur=[i];let mn=i;
+    for(let j=1;j<=b.length;j++){cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));if(cur[j]<mn)mn=cur[j];}
+    if(mn>max)return max+1;prev=cur;}
+  return prev[b.length];
+}
+const SRCH_REF={};
+function srchRefVerset(api,v){const r=(v.fr||{}).ref||'';if(!(r in SRCH_REF))SRCH_REF[r]=api.ref(r);return SRCH_REF[r];}
+function srchFiltre(qBrut){
+  const api=bibApi(), pret=!!(api&&api.index&&api.index()&&api.index().livres);
+  if(api&&!pret&&api.pret){const avant=qBrut;api.pret().then(()=>{if(($('i-srch').value||'').toLowerCase().trim()===avant)renderSearch();}).catch(()=>{});}
+  const refs=pret?(api.decoupe?api.decoupe(qBrut):qBrut.split(/\s*;\s*/)).map(x=>x&&api.ref(x)).filter(Boolean):[];
+  const nq=srchNorm(qBrut), mots=nq.split(' ').filter(Boolean);
+  const motOk=(m,ws)=>ws.some(w=>w.indexOf(m)===0||(m.length>=4&&w.length>=4&&srchDist(m,w.slice(0,Math.max(m.length,Math.min(w.length,m.length+1))),m.length>=8?2:1)<=(m.length>=8?2:1)));
+  return v=>{
+    const d=v.fr||{};
+    /* une saisie lue comme une référence avec chapitre ne cherche que des
+       références ; un nom de livre seul (« Sagesse », « Juges ») cherche
+       aussi le mot dans le texte */
+    if(refs.length){const r=srchRefVerset(api,v);
+      const ok=!!(r&&refs.some(q=>q.slug===r.slug&&(!q.ch||q.ch===r.ch)&&(!q.v1||!r.v1||(q.v1<=r.v2&&r.v1<=q.v2))));
+      if(ok||refs.some(q=>q.ch))return ok;}
+    const tout=srchNorm((d.ref||'')+' '+(d.text||''));
+    if(nq&&tout.indexOf(nq)>=0)return true;
+    if(!mots.length)return false;
+    const ws=tout.split(' ');
+    return mots.every(m=>motOk(m,ws));
+  };
+}
+function renderSearch(){
+  SKIDX=-1;
+  const q=($('i-srch').value||'').toLowerCase().trim();
+  const host=$('srch-results'); host.innerHTML='';
+  if(!q)return;
+  /* Un verset présent dans plusieurs catégories ne paraît qu'une fois
+     (Emmanuel), avec, sous son texte, le nombre de ses catégories (de ses
+     thèmes, dans les mots d'Emmanuel), sans leurs noms, pour rester court.
+     Le toucher mène à sa catégorie de l'onglet ouvert, sinon à la première. */
+  let total=0;const vus={},liste=[];
+  const trouve=srchFiltre(q);
+  effectiveCats().forEach(c=>{
+    c.verses.forEach(v=>{
+      if(!trouve(v))return;
+      const k=cleVerset(v);
+      if(!vus[k]){vus[k]={v:v,cats:[]};liste.push(vus[k]);}
+      vus[k].cats.push(c);
+    });
+  });
+  liste.forEach(x=>{
+    total++;
+    const v=x.v, dv=v.fr||{};
+    const ici=x.cats.find(c=>ongletDe(c)===S.mode)||x.cats[0];
+    const cible=ici.verses.find(w=>cleVerset(w)===cleVerset(v))||v;
+    const r=document.createElement('div'); r.className='srch-v';
+    /* le nombre de thèmes se lit sous la référence ; la liste de leurs noms
+       se déplie sous la ligne entière (Emmanuel) */
+    r.innerHTML='<span class="srch-g"><span class="vref"></span><span class="srch-th"></span></span><span class="vtext"></span>';
+    r.querySelector('.vref').textContent=dv.ref||'';
+    r.querySelector('.vtext').textContent=trunc(dv.text||'',90);
+    const th=r.querySelector('.srch-th');
+    th.textContent=x.cats.length+(x.cats.length>1?' thèmes':' thème');
+    /* plusieurs thèmes : toucher leur nombre déplie leurs noms, et toucher
+       un nom mène au verset dans ce thème (Emmanuel) */
+    if(x.cats.length>1){
+      th.classList.add('srch-th-n');th.setAttribute('role','button');th.tabIndex=0;
+      const ls=document.createElement('span');ls.className='srch-ths';ls.hidden=true;
+      x.cats.forEach(c=>{const a=document.createElement('span');a.className='srch-th-c';a.setAttribute('role','button');a.tabIndex=0;a.textContent=c.name.fr||'';
+        const w=c.verses.find(w=>cleVerset(w)===cleVerset(v))||v;
+        a.onclick=e=>{e.stopPropagation();closeModal('m-search');vaVerset(c.id,w.id,true);};ls.appendChild(a);});
+      th.onclick=e=>{e.stopPropagation();ls.hidden=!ls.hidden;th.classList.toggle('ouvert',!ls.hidden);};
+      r.appendChild(ls);
+    }
+    /* La recherche fouille les deux onglets : si le résultat vit dans
+       l'autre, on y va, sinon le clic n'ouvrirait rien de visible. */
+    r.onclick=()=>{closeModal('m-search');vaVerset(ici.id,cible.id,true);};
+    host.appendChild(r);
+  });
+  if(!total){const e=document.createElement('div');e.className='srch-vide';e.textContent='Aucun verset trouvé pour « '+$('i-srch').value.trim()+' ».';host.appendChild(e);}
+}
+function openSearch(){
+  /* La recherche couvre toutes les séries : elle s'appelle « Rechercher… »,
+     pas « rechercher un verset ». */
+  $('i-srch').placeholder='Rechercher…';
+  $('msrch-close').setAttribute('aria-label','Fermer');
+  $('i-srch').value=''; $('srch-results').innerHTML='';
+  openModal('m-search'); setTimeout(()=>$('i-srch').focus(),60);
+}
+// ════════ CHOISIR UN VERSET DANS LA BIBLE CHÉRUBIN ════════
+// Le panneau biblique (bible-panneau.js) sait déjà lire les livres et
+// analyser une référence : on lui emprunte tout par window.LVBible.
+const B={slug:null,ch:0,v1:0,v2:0,versets:[],mots:[],wa:null,wb:null};
+const besc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+/* (fonctions communes : voir commun/choix-verset.js, posé par le build) */
+function bibOuvre(){
+  const api=bibApi();
+  if(!api){lvInfo('La Bible n’est pas encore prête. Réessayez dans un instant.');return;}
+  openModal('m-bib');
+  $('mbib-corps').innerHTML='<div class="lv-attente lv-attente-courte"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>';
+  $('mbib-apercu').innerHTML='';
+  api.pret().then(()=>{ if(B.slug&&B.ch) bibVersets(B.slug,B.ch); else bibLivres(); })
+    .catch(()=>{$('mbib-corps').innerHTML='<div class="mbib-charge">La Bible n’a pas pu être chargée. Fermez et réessayez.</div>';});
+}
+function bibFil(){
+  const api=bibApi(); let h='<span data-b="livres">La Sainte Bible</span>';
+  if(B.slug){const i=api.info(B.slug); if(i){h+=' · <span data-b="livre" data-slug="'+B.slug+'">'+besc(i.nom)+'</span>'; if(B.ch)h+=' · <span>'+(B.slug==='psaumes'?'Psaume ':'Ch. ')+B.ch+'</span>';}}
+  $('mbib-fil').innerHTML=h;
+}
+function bibLivres(){
+  const IDX=bibApi().index(); B.slug=null;B.ch=0;B.versets=[];bibRaz();
+  let h='',tc='';
+  IDX.groupes.forEach(g=>{
+    if(g.test!==tc){tc=g.test;h+='<div class="mbib-test">'+(g.test==='AT'?'Ancien Testament':'Nouveau Testament')+'</div>';}
+    h+='<div class="mbib-grp">'+besc(g.nom)+'</div>';
+    IDX.livres.forEach(l=>{if(l.groupe!==g.nom)return;
+      h+='<div class="mbib-livre" data-b="livre" data-slug="'+l.slug+'"><span>'+besc(l.nom)+'</span></div>';});
+  });
+  $('mbib-corps').innerHTML=h; $('mbib-corps').scrollTop=0; bibFil(); bibApercu();
+}
+function bibChaps(slug){
+  const api=bibApi(), inf=api.info(slug); if(!inf)return bibLivres();
+  if(inf.nch===1)return bibVersets(slug,1);
+  B.slug=slug;B.ch=0;B.versets=[];bibRaz();
+  let h='<div class="mbib-chaps">';
+  for(let i=1;i<=inf.nch;i++)h+='<div class="mbib-chap" data-b="chap" data-slug="'+slug+'" data-n="'+i+'">'+i+'</div>';
+  $('mbib-corps').innerHTML=h+'</div>'; $('mbib-corps').scrollTop=0; bibFil(); bibApercu();
+}
+function bibVersets(slug,ch,v1,v2){
+  const api=bibApi(); B.slug=slug;B.ch=ch;bibRaz();
+  $('mbib-corps').innerHTML='<div class="lv-attente lv-attente-courte"><span class="lv-roue" role="status" aria-label="Chargement"></span></div>'; bibFil();
+  api.livre(slug).then(d=>{
+    let c=null; for(let i=0;i<d.chapitres.length;i++)if(d.chapitres[i].n===ch){c=d.chapitres[i];break;}
+    if(!c)return bibChaps(slug);
+    B.versets=c.versets;
+    if(v1){B.v1=v1;B.v2=v2||v1;}
+    let h='';
+    c.versets.forEach(v=>{h+='<div class="mbib-v" data-b="v" data-v="'+v.v+'"><span class="mbib-vn">'+v.v+'</span><span>'+besc(v.t)+'</span></div>';});
+    $('mbib-corps').innerHTML=h; bibMarque();
+    bibAmene(B.v1);
+    bibApercu();
+  }).catch(()=>{$('mbib-corps').innerHTML='<div class="mbib-charge">Le texte n’a pas pu être chargé.</div>';});
+}
+/* ── UN EXTRAIT, D'UNE LETTRE À UNE AUTRE ──
+   Emmanuel : « pour l'instant ce n'est que des mots qu'on peut choisir, il
+   faut que ce soit d'une lettre à une autre ». Le texte des versets choisis
+   s'affiche d'un seul tenant ; on y sélectionne l'extrait comme n'importe
+   quel texte, à la souris ou au doigt, d'une lettre à une autre. Le
+   passage choisi reste éclairé ; « Tout le passage » le défait. */
+function bibTexte(){
+  const segs=[]; let txt='';
+  if(!B.v1)return {txt,segs};
+  B.versets.forEach(v=>{
+    if(v.v<B.v1||v.v>B.v2)return;
+    if(txt)txt+=' ';
+    const d=txt.length; txt+=String(v.t); segs.push({v:v.v,d,f:txt.length});
+  });
+  return {txt,segs};
+}
+function bibResultat(){
+  const {txt,segs}=bibTexte();
+  if(!txt)return null;
+  let a=0,b=txt.length;
+  const partiel=B.cT===txt&&B.ca!=null&&B.cb>B.ca;
+  if(partiel){a=B.ca;b=B.cb;}
+  /* les blancs du bord ne comptent pas */
+  while(a<b&&/\s/.test(txt[a]))a++;
+  while(b>a&&/\s/.test(txt[b-1]))b--;
+  if(b<=a)return null;
+  const touches=segs.filter(s=>s.f>a&&s.d<b);
+  const api=bibApi(), inf=api.info(B.slug);
+  let nom=inf?inf.nom:B.slug;
+  if(B.slug==='psaumes')nom='Psaume';
+  const va=touches[0].v, vb=touches[touches.length-1].v;
+  return {texte:txt.slice(a,b),ref:nom+' '+B.ch+':'+va+(vb>va?'-'+vb:''),a,b,partiel,txt};
+}
+function bibApercu(){
+  const z=$('mbib-apercu'), r=bibResultat();
+  if(!r){z.innerHTML='';z.classList.add('vide');return;}
+  z.classList.remove('vide');
+  let h='<div class="mbib-tete"><span class="mbib-ref" id="mbib-ref">'+besc(r.ref)+'</span>';
+  if(r.partiel)h+='<span class="mbib-tout" id="mbib-tout">Tout le passage</span>';
+  h+='</div><div class="mbib-texte'+(r.partiel?'':' tout')+'" id="mbib-texte">';
+  h+=r.partiel?besc(r.txt.slice(0,r.a))+'<mark class="mbib-sel">'+besc(r.txt.slice(r.a,r.b))+'</mark>'+besc(r.txt.slice(r.b)):besc(r.txt);
+  h+='</div>';
+  z.innerHTML=h;
+}
+/* la sélection faite dans le texte devient l'extrait ; la référence suit
+   à mesure, et l'extrait s'éclaire une fois la sélection lâchée */
+function bibLitSelection(){
+  const z=$('mbib-texte'); if(!z)return false;
+  const s=window.getSelection(); if(!s||!s.rangeCount||s.isCollapsed)return false;
+  const rg=s.getRangeAt(0);
+  if(!z.contains(rg.startContainer)||!z.contains(rg.endContainer))return false;
+  const pos=(n,o)=>{const r=document.createRange();r.setStart(z,0);r.setEnd(n,o);return r.toString().length;};
+  const a=pos(rg.startContainer,rg.startOffset), b=pos(rg.endContainer,rg.endOffset);
+  if(b<=a)return false;
+  B.cT=bibTexte().txt; B.ca=a; B.cb=b;
+  const r=bibResultat(), ref=$('mbib-ref'); if(r&&ref)ref.textContent=r.ref;
+  return true;
+}
+let BIB_SEL_T=0;
+document.addEventListener('selectionchange',()=>{
+  clearTimeout(BIB_SEL_T);
+  BIB_SEL_T=setTimeout(bibLitSelection,120);
+});
+['mouseup','touchend'].forEach(ev=>document.addEventListener(ev,e=>{
+  if(!e.target.closest||!e.target.closest('#mbib-texte'))return;
+  setTimeout(()=>{if(bibLitSelection())bibApercu();},ev==='touchend'?450:0);
+}));
+function bibVaRef(){
+  const api=bibApi(), champ=$('i-mbib'), v=champ.value.trim();
+  if(!v)return;
+  const r=api.ref(v);
+  if(!r){champ.value='';champ.placeholder='Référence non reconnue';return;}
+  champ.value='';champ.placeholder='Aller à…';
+  if(!r.ch)return bibChaps(r.slug);
+  bibVersets(r.slug,r.ch,r.v1,r.v2);
+}
+function bibUtilise(){
+  const r=bibResultat();
+  if(!r)return;
+  $('i-vfr').value=r.texte;
+  $('i-rfr').value=r.ref;
+  closeModal('m-bib');
+  majBlocEcart();
+}
+function openModal(id){$(id).classList.add('on')}
+function closeModal(id){$(id).classList.remove('on')}
+/* Confirmation et information maison : sur iOS, confirm() et alert() sont
+   ignorés dès que la page tourne en application installée. */
+let _confRes=null;
+function lvConfirm(msg,danger){
+  $('mconf-title').textContent='Confirmer';
+  $('mconf-txt').textContent=msg;
+  $('mconf-no').textContent='Annuler';
+  $('mconf-yes').textContent=danger?'Supprimer':'Confirmer';
+  /* une confirmation encore ouverte est tenue pour refusée : sinon sa
+     promesse ne se résoudrait jamais */
+  if(_confRes){const anc=_confRes;_confRes=null;anc(false);}
+  openModal('m-conf');
+  return new Promise(res=>{_confRes=res;});
+}
+function confFin(v){closeModal('m-conf');const f=_confRes;_confRes=null;if(f)f(v);}
+function lvInfo(msg){
+  $('minfo-title').textContent='Information';
+  $('minfo-txt').textContent=msg; $('minfo-ok').textContent='OK';
+  openModal('m-info');
+}
+/* Une catégorie naît dans le mode où l'on se trouve : on ne le lui demande
+   pas, l'onglet l'a déjà dit. */
+function openNewCat(){S.editCat=null;$('mcat-title').textContent=t('mcat');$('i-cfr').value='';modalCatLang();openModal('m-cat');}
+function openRenameCat(id){const c=effectiveCats().find(x=>x.id===id);if(!c)return;S.editCat=id;$('mcat-title').textContent=t('mcat_edit');$('i-cfr').value=c.name.fr||'';modalCatLang();openModal('m-cat');}
+async function saveCatModal(){
+  const name=$('i-cfr').value.trim(); if(!name)return;
+  if(S.editCat){
+    const setn=c=>{c.name={fr:name};};
+    if(isBase(S.editCat)) editBase(S.editCat,setn);
+    else{const c=S.customCats.find(x=>x.id===S.editCat);setn(c);await saveCat(c);}
+  } else {
+    const c={id:'c'+Date.now(),name:{fr:name},verses:[]};S.customCats.push(c);S.selCats.push(c.id);await saveCat(c);savePrefs();
+  }
+  closeModal('m-cat'); renderCats();
+}
+async function delCatById(id){
+  if(!await lvConfirm(t('del_cat_q'),1))return;
+  const base=isBase(id);
+  /* l'écran répond d'abord : sur mobile, une écriture Firestore lente ou
+     refusée donnerait l'impression que le bouton ne marche pas */
+  /* une catégorie de base est MASQUÉE, pas vidée : ses retouches restent,
+     pour qu'elle revienne telle qu'on l'avait laissée si on la restaure.
+     Effacer ses retouches ferait revenir, à la restauration, les versets
+     supprimés pour de bon et, en double, ceux déplacés ailleurs. */
+  if(base){ if(!S.hidCats.includes(id))S.hidCats.push(id); }
+  else S.customCats=S.customCats.filter(c=>c.id!==id);
+  S.selCats=S.selCats.filter(x=>x!==id);
+  S.trash=S.trash.filter(x=>x.catId!==id);
+  const rangee=!!S.catSec[id]; if(rangee)delete S.catSec[id];
+  renderCats();
+  try{
+    savePrefs(); saveTrash(); if(rangee)saveSections();
+    if(!base) await ucol('categories').doc(id).delete();
+  }catch(e){console.warn('suppression',e);}
+}
+function modalVerseLang(){
+  $('lbl-vfr').textContent=t('f_text');
+  $('lbl-rfr').textContent=t('f_ref');
+  $('i-vfr').placeholder='';
+  $('i-vfr').rows=3;
+}
+function modalCatLang(){
+  $('mcat-lfr').textContent=t('f_name');
+}
+function openAddVerse(catId){
+  const c0=effectiveCats().find(x=>x.id===catId);
+  S.pendingCat=catId;S.editVerse=null;$('mv-title').textContent=t('mv');['i-vfr','i-rfr'].forEach(x=>$(x).value='');$('mv-reset').style.display='none';$('tog-libre').classList.remove('on');$('mv-ecart').style.display='none';bibRaz();modalVerseLang();openModal('m-verse');}
+function openEditVerse(catId,vId){
+  const c=effectiveCats().find(x=>x.id===catId); if(!c)return;
+  const v=c.verses.find(x=>x.id===vId); if(!v)return;
+  S.pendingCat=catId; S.editVerse=vId; $('mv-title').textContent=t('mv_edit');
+  $('i-vfr').value=v.fr.text; $('i-rfr').value=v.fr.ref;
+  $('mv-reset').style.display=verseOrigin(vId)==='base'?'':'none'; $('mv-reset').textContent=t('reset_verse');
+  $('tog-libre').classList.toggle('on',!!v.libre); $('mv-ecart').style.display='none';
+  modalVerseLang();
+  openModal('m-verse');
+  majBlocEcart();
+}
+async function saveVerseModal(){
+  const txt=$('i-vfr').value.trim();
+  const ref=$('i-rfr').value.trim();
+  if(!txt||!ref)return;
+  const catId=S.pendingCat, base=isBase(catId);
+  /* l'écart voulu se garde avec le verset ; sans écart déclaré, rien n'est écrit */
+  const libre=$('tog-libre').classList.contains('on');
+  if(S.editVerse){
+    const apply=c=>{const v=c.verses.find(x=>x.id===S.editVerse);if(v){v.fr={text:txt,ref:ref}; delete v.en; if(libre)v.libre=true; else delete v.libre;}};
+    if(base) editBase(catId,apply); else{const c=S.customCats.find(x=>x.id===catId);apply(c);await saveCat(c);}
+  } else {
+    const nv={id:'v'+Date.now(),fr:{text:txt,ref:ref}};
+    if(libre)nv.libre=true;
+    if(base) editBase(catId,c=>c.verses.push(nv)); else{const c=S.customCats.find(x=>x.id===catId);c.verses.push(nv);await saveCat(c);}
+  }
+  closeModal('m-verse'); renderCats();
+}
+const clone=o=>JSON.parse(JSON.stringify(o));
+// ════════ VERSETS JUMEAUX, ÉCART AVEC LA BIBLE ════════
+/* Emmanuel : « je vais probablement mettre le même verset dans plusieurs
+   catégories différentes ; quand le verset est exactement pareil, je veux
+   que leur progression soit partagée ».
+   Deux versets sont JUMEAUX quand ils portent la même référence et le même
+   texte, à la casse, à la ponctuation et aux espaces près : un point final
+   en plus ne fait pas un autre verset. */
+function normTexte(x){
+  return String(x||'').normalize('NFC').toLowerCase().replace(/[\u2019\u02bc\u2018]/g,"'")
+    .replace(/[^\p{L}\p{N}']+/gu,' ').replace(/\s+/g,' ').trim();
+}
+/* le « v| » de tête est gardé : les écarts déjà vérifiés, retenus sur
+   l'appareil, portent leur clé sous cette forme */
+function cleVerset(v){
+  const d=(v&&v.fr)||{};
+  return 'v|'+normTexte(d.ref)+'|'+normTexte(d.text);
+}
+/* clé → [{cat, v}] sur toutes les catégories, des deux onglets */
+function indexJumeaux(){
+  const m={};
+  effectiveCats().forEach(c=>{c.verses.forEach(v=>{const k=cleVerset(v);(m[k]=m[k]||[]).push({cat:c,v:v});});});
+  return m;
+}
+/* La progression la plus avancée d'un groupe : la couleur la plus haute,
+   puis la réponse la plus récente. */
+function meilleureProg(ids){
+  let best=null;
+  ids.forEach(id=>{const p=S.progress[id]; if(!p)return;
+    const b=POIDS[couleurBrute(p)||'r'], bb=best?POIDS[couleurBrute(best)||'r']:-1, t=Date.parse(p.t||0)||0, tb=best?(Date.parse(best.t||0)||0):0;
+    if(!best||b>bb||(b===bb&&t>tb))best=p;});
+  return best;
+}
+/* Met tous les jumeaux au même niveau. Appelé à chaque rendu de la liste :
+   à la lecture du compte (des copies divergentes se rejoignent, la plus
+   avancée l'emporte), après un ajout, une retouche, un rangement. Ne touche
+   à rien tant que le compte n'est pas lu, ni pendant une séance. */
+function partageProgression(){
+  if(!S.charge||enSession())return;
+  const idx=indexJumeaux(); let touche=false;
+  Object.keys(idx).forEach(k=>{
+    const g=idx[k]; if(g.length<2)return;
+    const ids=[...new Set(g.map(x=>x.v.id))]; if(ids.length<2)return;
+    const best=meilleureProg(ids); if(!best)return;
+    const sig=JSON.stringify(best);
+    ids.forEach(id=>{ if(JSON.stringify(S.progress[id]||null)!==sig){S.progress[id]=clone(best);marqueSale(id);touche=true;} });
+  });
+  if(touche)saveProgressGroupe();
+}
+/* Après une réponse : la même progression part chez les jumeaux tout de
+   suite, sans attendre la fin de la séance. */
+function propageProg(id){
+  const p=S.progress[id]; if(!p)return;
+  let cle=null;
+  effectiveCats().forEach(c=>c.verses.forEach(v=>{ if(v.id===id&&cle===null)cle=cleVerset(v); }));
+  if(cle===null)return;
+  const g=indexJumeaux()[cle]||[];
+  g.forEach(x=>{ if(x.v.id!==id){S.progress[x.v.id]=clone(p);marqueSale(x.v.id);} });
+}
+/* ── POSER LA COULEUR DEPUIS LA LISTE ──
+   « Ça permettra de ne pas attendre que le truc passe pour choisir la
+   couleur si on sait qu'on a régressé ou progressé » (Emmanuel). Toucher un
+   des trois points d'une ligne pose cette couleur, comme la pastille en
+   séance : le verset change de groupe pour la prochaine séance, et ses
+   jumeaux des autres catégories suivent. Un verset noté ainsi compte comme
+   déjà vu : sa couleur n'est pas redemandée à sa première apparition. */
+function poseNiveau(id,k){
+  if(!id||!couleurValide(k))return;
+  const p=S.progress[id]||{};
+  if(p.t&&couleurBrute(p)===k)return;
+  p.k=k;
+  delete p.s; delete p.box; delete p.n; delete p.c; delete p.due; delete p.r; delete p.j; delete p.d;
+  if(!p.t)p.t=new Date(maintenant()).toISOString();
+  S.progress[id]=p; marqueSale(id);
+  propageProg(id);
+  saveProgress();
+  renderCats();
+}
+/* ── L'ÉCART AVEC LA BIBLE DU SITE ──
+   « Un autre [signe], qui indique si le verset dérive de la Bible du site,
+   et une option pour désactiver cet indicateur sur le verset en question,
+   car parfois ce sera volontaire. »
+   On lit le passage visé par la référence dans la Bible du site et l'on
+   regarde si les mots du verset s'y trouvent tels quels, d'un seul tenant.
+   Un extrait (une moitié de verset prise mot à mot) n'est donc pas un
+   écart : ce sont les mots de la Bible. Un mot changé, une référence qui ne
+   correspond pas au texte, un verset tapé de mémoire : écart. La casse, la
+   ponctuation et les espaces ne comptent pas. */
+const ECART={}, LIVRES_P={};
+function livreP(slug){ const api=bibApi(); if(!api)return Promise.resolve(null); return LIVRES_P[slug]||(LIVRES_P[slug]=api.livre(slug).catch(()=>null)); }
+/* ── LES DEUX TRADUCTIONS DU SITE ──
+   Un verset recopié de la Séraphin n'est pas un écart : le site a deux Bibles.
+   On compare donc aux deux, et le signe ne s'allume que si le texte ne se
+   trouve ni dans la Chérubin ni dans la Séraphin. */
+const LIVRES_S={};
+function livreS(slug){
+  if(LIVRES_S[slug])return LIVRES_S[slug];
+  return LIVRES_S[slug]=fetch('/bible-data-seraphin/'+slug+'.json').then(r=>r.ok?r.json():null).catch(()=>null);
+}
+function texteBible(d,r){
+  const c=((d&&d.chapitres)||[]).find(x=>x.n===r.ch); if(!c)return null;
+  const v2=r.v2||r.v1;
+  const parts=c.versets.filter(v=>v.v>=r.v1&&v.v<=v2).map(v=>v.t);
+  return parts.length?parts.join(' '):null;
+}
+/* vrai : s'écarte ; faux : fidèle ; null : rien à dire (référence illisible,
+   texte introuvable, Bible indisponible) */
+async function ecartTexte(ref,texte){
+  const api=bibApi(); if(!api)return null;
+  const a=normTexte(texte); if(!a)return null;
+  try{ await api.pret(); }catch(_){ return null; }
+  const r=api.ref(ref); if(!r||!r.ch||!r.v1)return null;
+  const [d,ds]=await Promise.all([livreP(r.slug),livreS(r.slug)]); if(!d&&!ds)return null;
+  const tb=d?texteBible(d,r):null, ts=ds?texteBible(ds,r):null;
+  if(tb===null&&ts===null)return null;
+  const dedans=t=>t!==null&&(' '+normTexte(t)+' ').indexOf(' '+a+' ')>=0;
+  return !(dedans(tb)||dedans(ts));
+}
+function poseMarqueEcart(id,on){ document.querySelectorAll('[data-ecart="'+id+'"]').forEach(el=>el.classList.toggle('on',!!on)); majEcartsCats(); }
+/* une catégorie porte le signe dès qu'un de ses versets s'écarte sans que ce soit voulu */
+function catEcart(c){ return c.verses.some(v=>!v.libre&&ecartConnu(v)); }
+/* ── LE ≠, À SUIVRE À LA TRACE ──
+   Emmanuel : « est-ce que c'est visible depuis la section, la catégorie,
+   et qu'on peut ensuite le suivre à la trace ? ». Une catégorie et une
+   section portent le signe de leurs versets qui s'écartent de la Bible du
+   site. Toucher le signe mène au verset concerné ; s'il y en a plusieurs,
+   il ouvre leur liste, d'où l'on choisit. */
+/* les versets concernés, dans l'ordre de la liste */
+function versetsSignes(cats){
+  const out=[];
+  cats.forEach(c=>c.verses.forEach(v=>{ if(!v.libre&&ecartConnu(v))out.push({c,v}); }));
+  return out;
+}
+/* un seul verset concerné : on y va ; plusieurs : la liste, d'où l'on
+   choisit (Emmanuel : toucher plusieurs fois à l'aveugle « n'est pas le
+   plus top ») */
+function suitTrace(cats){
+  const l=versetsSignes(cats); if(!l.length)return;
+  if(l.length===1){vaVerset(l[0].c.id,l[0].v.id);return;}
+  const host=$('move-list'); host.innerHTML='';
+  $('mmove-title').textContent=l.length+' versets s’écartent de la Bible';
+  $('mmove-cancel').textContent='Fermer';
+  l.forEach(x=>{
+    const d=x.v.fr||{};
+    const r=document.createElement('div'); r.className='move-row trace-row';
+    r.innerHTML='<span class="trace-txt"><span class="trace-ref">'+besc(d.ref||'')+'</span>'
+      +'<span class="trace-ext">'+besc(trunc(d.text||'',70))+'</span></span>'
+      +'<span class="move-sec">'+besc(x.c.name.fr||'')+'</span>';
+    r.onclick=()=>{closeModal('m-move');vaVerset(x.c.id,x.v.id);};
+    host.appendChild(r);
+  });
+  openModal('m-move');
+}
+/* ouvre la section et la catégorie, amène le verset au milieu de l'écran
+   et l'éclaire un instant. Venu de la recherche, le verset clignote deux
+   fois d'une lueur blanche, comme l'élément qu'on referme dans les
+   diagrammes, une fois arrivé à l'écran (Emmanuel) */
+function vaVerset(catId,vId,clin){
+  const c=effectiveCats().find(x=>x.id===catId); if(!c)return;
+  if(S.mode!==ongletDe(c)){S.mode=ongletDe(c);modeEcrit();majMode();}
+  S.showAllCats=true; S.open[c.id]=true;
+  const s=secDe(c.id); if(s){S.secOpen[s]=true;}
+  renderCats();
+  const cel=document.querySelector('.cat[data-id="'+c.id+'"]'); if(!cel)return;
+  const lv=cel.querySelector('[data-togv="'+vId+'"]'), row=lv&&lv.closest('.vrow');
+  const cible=row||cel;
+  cible.scrollIntoView({behavior:'smooth',block:'center'});
+  if(row&&clin){setTimeout(()=>{row.classList.remove('vu-clin');void row.offsetWidth;row.classList.add('vu-clin');setTimeout(()=>row.classList.remove('vu-clin'),1900);},450);}
+  else if(row){row.classList.remove('vu-trace');void row.offsetWidth;row.classList.add('vu-trace');}
+}
+function majEcartsCats(){
+  document.querySelectorAll('[data-catecart]').forEach(el=>{
+    const c=effectiveCats().find(x=>x.id===el.dataset.catecart);
+    el.classList.toggle('on',!!(c&&catEcart(c)));
+  });
+  /* la section s'allume dès qu'une de ses catégories s'allume */
+  document.querySelectorAll('[data-sececart]').forEach(el=>{
+    const w=el.closest('.sec');
+    el.classList.toggle('on',!!(w&&w.querySelector('.cat-ecart.on')));
+  });
+}
+/* ── ÉTEINDRE LE SIGNE D'UN TOUCHER ──
+   « Si c'est fait exprès, on peut déjà appuyer dessus pour éteindre le
+   bouton, non ? » Toucher le signe, dans la liste ou pendant la série,
+   demande si l'écart est voulu ; oui, et il ne s'affiche plus pour ce verset
+   ni pour ses jumeaux. On le rallume en modifiant le verset (interrupteur
+   « Écart voulu »). */
+async function accepteEcart(catId,vId){
+  const c=effectiveCats().find(x=>x.id===catId); if(!c)return;
+  const v=c.verses.find(x=>x.id===vId); if(!v)return;
+  const ok=await lvConfirm('Ce verset ne suit pas mot pour mot la Bible du site (ni la Chérubin, ni la Séraphin).\n\nSi c’est voulu, le signe ≠ ne s’affichera plus pour ce verset. Vous pourrez le rallumer en modifiant le verset.');
+  if(!ok)return;
+  const cibles=indexJumeaux()[cleVerset(v)]||[{cat:c,v:v}];
+  const aSauver={};
+  for(const x of cibles){
+    const cid=x.cat.id, id=x.v.id;
+    const pose=cc=>{const w=cc.verses.find(y=>y.id===id); if(w)w.libre=true;};
+    if(isBase(cid)) editBase(cid,pose);
+    else{ const cc=S.customCats.find(y=>y.id===cid); if(cc){pose(cc); aSauver[cid]=cc;} }
+    poseMarqueEcart(id,false);
+  }
+  for(const cid in aSauver){ try{await saveCat(aSauver[cid]);}catch(e){console.warn('ecart',e);} }
+  if(S.cur&&S.cur.item&&cibles.some(x=>x.v.id===S.cur.item.id)){ S.cur.item.libre=true; majEcartQuestion(); }
+  if(!enSession())renderCats(); else majEcartsCats();
+}
+/* ── POURQUOI L'APPRENDRE, PENDANT UNE SÉRIE ──
+   Un verset de base porte sa note : un bouton, dans le coin de la question,
+   la déplie sous les pastilles, et la replie. Elle repart cachée à chaque
+   question, pour ne rien souffler avant qu'on la demande.
+   Les propositions aussi, puisqu'Emmanuel les révise comme la question :
+   toucher le numéro d'une proposition le remplace par l'icône du coin et
+   déplie la note dans le cadre de la proposition elle-même, sans répondre.
+   Le cadre se comporte comme une carte de ses diagrammes (Emmanuel : « prends
+   exemple sur la skill de diagramme ») : la note glisse en s'ouvrant et son
+   texte monte en fondu ; dans la grille à deux colonnes, le cadre déplié
+   prend toute la largeur, un cadre resté seul sur sa ligne s'élargit, et les
+   autres glissent à leur nouvelle place ; refermé, le cadre garde sa largeur
+   le temps que la note se replie, puis la grille se range de nouveau. */
+const ICONE_PQ='<svg class="num-pq" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg>';
+const MOUV_REDUIT=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const E_ENTREE='cubic-bezier(.2,.7,.3,1)', E_SORTIE='cubic-bezier(.4,0,1,1)';
+function basculePqOption(b){
+  const w=b.querySelector('.opt-pqw'), n=b.querySelector('.a-pq'); if(!w||!n)return;
+  const on=!w.classList.contains('on'), grille=$('opts'), avant=relevePropositions(grille);
+  clearTimeout(b._rangeT);
+  if(!on)b.classList.add('pq-replie');
+  w.classList.toggle('on',on); b.classList.toggle('pq-on',on); n.setAttribute('aria-expanded',on?'true':'false');
+  const t=w.querySelector('.opt-pq');
+  if(b._pqA){b._pqA.cancel();b._pqA=null;}
+  if(!MOUV_REDUIT&&t.animate)b._pqA=on?t.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:350,easing:E_ENTREE})
+                                     :t.animate([{opacity:1},{opacity:0}],{duration:200,easing:E_SORTIE,fill:'forwards'});
+  if(on){rangePropositions(grille,avant,b);}
+  else b._rangeT=setTimeout(()=>{const av=relevePropositions(grille);b.classList.remove('pq-replie');rangePropositions(grille,av,b);},MOUV_REDUIT?0:260);
+}
+function relevePropositions(g){
+  const m=new Map();
+  g.querySelectorAll('.opt').forEach(c=>{const r=c.getBoundingClientRect();m.set(c,{x:r.left,y:r.top,w:r.width,h:r.height});});
+  (g._fl||[]).forEach(a=>a.cancel()); g._fl=[];
+  return m;
+}
+/* Le cadre déplié occupe sa ligne entière ; les autres vont par deux, et
+   celui qui reste seul sur sa ligne la remplit. Puis chaque cadre glisse de
+   son ancienne place à la nouvelle. */
+function rangePropositions(g,avant,focus){
+  const C=[...g.querySelectorAll('.opt')]; if(!C.length)return;
+  C.forEach(c=>{c.style.gridColumn='';});
+  const cs=getComputedStyle(g).gridTemplateColumns, n=(cs&&cs!=='none')?cs.split(' ').filter(Boolean).length:1;
+  if(n>1){
+    const plein=c=>c.classList.contains('pq-on')||c.classList.contains('pq-replie');
+    let ligne=[];
+    const vide=()=>{if(ligne.length===1)ligne[0].style.gridColumn='1/-1';ligne=[];};
+    C.forEach(c=>{if(plein(c)){vide();c.style.gridColumn='1/-1';}else{ligne.push(c);if(ligne.length===n)ligne=[];}});
+    vide();
+  }
+  if(!avant||MOUV_REDUIT)return;
+  g._fl=g._fl||[];
+  C.forEach(c=>{
+    const o=avant.get(c); if(!o||!c.animate)return;
+    const r=c.getBoundingClientRect(), dx=o.x-r.left, dy=o.y-r.top;
+    if(Math.abs(dx)>.5||Math.abs(dy)>.5)g._fl.push(c.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'none'}],{duration:340,easing:E_ENTREE,composite:'add'}));
+    const dw=Math.abs(o.w-r.width)>.5, dh=c!==focus&&Math.abs(o.h-r.height)>.5;
+    if(dw||dh){const k0={},k1={};if(dw){k0.width=o.w+'px';k1.width=r.width+'px';}if(dh){k0.height=o.h+'px';k1.height=r.height+'px';}
+      g._fl.push(c.animate([k0,k1],{duration:340,easing:E_ENTREE}));}
+  });
+}
+/* ── UNE NOTE PAR THÈME, À TOUR DE RÔLE ──
+   Un même verset de base revient dans plusieurs thèmes, chacun avec sa
+   note. Pendant une série, chaque passage du verset montre la note du
+   thème suivant (Emmanuel : « faire tourner les notes »), en partant de
+   celle du thème où il a été tiré. Le nom du thème se lit entre
+   parenthèses après « Pourquoi l'apprendre » ; quand le verset a d'autres
+   notes, le toucher déroule la liste de ses thèmes, sans cadre, et en
+   choisir un montre sa note, qui devient le point de départ du tour
+   suivant. Le tour se garde sur l'appareil, verset par verset. */
+const ICONE_CHEV='<svg class="pq-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>';
+const fmtNote=n=>besc(n).replace(/\*([^*]+)\*/g,'<i>$1</i>');
+function notesDe(it){
+  if(!it||!it.note)return [];
+  /* seules tournent les notes des thèmes où le verset est coché ; coché
+     dans un seul thème, il garde la note de ce thème (Emmanuel) */
+  const tousJ=(IDX_JUM||(IDX_JUM=indexJumeaux()))[cleVerset(it)]||[], vus={}, out=[];
+  let g=tousJ.filter(x=>x.cat&&vActif(x.cat,x.v,S.soloCat===x.cat.id)&&(!S.soloCat||S.soloCat===x.cat.id));
+  if(!g.length)g=tousJ.filter(x=>x.cat&&x.cat.id===it.catId);
+  g.forEach(x=>{const n=x.v.note;if(!n||vus[n])return;vus[n]=1;out.push({theme:(x.cat.name&&x.cat.name.fr)||'',note:n});});
+  if(!out.length)out.push({theme:'',note:it.note});
+  return out;
+}
+const clePq=()=>'lv_memo_pq_'+(S.uid||'v');
+function tourLit(){try{return JSON.parse(localStorage.getItem(clePq())||'{}')||{};}catch(_){return {};}}
+function tourPose(k,i){const t=tourLit();t[k]=i;try{localStorage.setItem(clePq(),JSON.stringify(t));}catch(_){}}
+/* la note à montrer : avancer d'un cran pour la question, rester où le
+   tour en est pour une proposition */
+function rangPq(it,notes,avance){
+  if(notes.length<2)return 0;
+  const k=cleVerset(it), t=tourLit()[k];
+  const propre=Math.max(0,notes.findIndex(x=>x.note===it.note));
+  if(typeof t!=='number'||t<0||t>=notes.length){if(avance)tourPose(k,propre);return propre;}
+  if(!avance)return t;
+  const i=(t+1)%notes.length; tourPose(k,i); return i;
+}
+function htmlPq(notes,i){
+  const n=notes[i], plus=notes.length>1;
+  return '<span class="vnote-titre pq-tete"><span class="pq-lab">Pourquoi l’apprendre</span>'
+    +(n.theme?' <span class="pq-th'+(plus?' pq-choix" role="button" tabindex="0" aria-expanded="false" title="Choisir la note d’un autre thème':'')+'">('+besc(n.theme)+(plus?ICONE_CHEV:'')+')</span>':'')+'</span>'
+    +(plus?'<span class="pq-liste" hidden>'+notes.map((x,j)=>'<span class="pq-l'+(j===i?' on':'')+'" data-pqi="'+j+'" role="button" tabindex="0">'+besc(x.theme)+'</span>').join('')+'</span>':'')
+    +'<span class="vnote-pq">'+fmtNote(n.note)+'</span>';
+}
+/* un geste dans une note : dérouler la liste des thèmes, ou en choisir un ;
+   rend vrai quand le geste lui revenait */
+function gestePq(e,z,it,notes,pose){
+  const ch=e.target.closest&&e.target.closest('.pq-choix');
+  if(ch&&z.contains(ch)){const l=z.querySelector('.pq-liste');if(l){l.hidden=!l.hidden;ch.setAttribute('aria-expanded',l.hidden?'false':'true');}return true;}
+  const li=e.target.closest&&e.target.closest('.pq-l');
+  if(li&&z.contains(li)){const j=+li.dataset.pqi;if(notes[j]){tourPose(cleVerset(it),j);pose(j);}return true;}
+  return false;
+}
+function majPourquoi(){
+  const q=S.cur, b=$('q-pq-b'), z=$('q-pq'); if(!b||!z)return;
+  const it=q&&q.item, notes=notesDe(it);
+  b.classList.toggle('on',!!notes.length); b.setAttribute('aria-expanded','false'); z.hidden=true;
+  if(!q)return;
+  q.pqNotes=notes; q.pqI=rangPq(it,notes,true);
+  z.innerHTML=notes.length?htmlPq(notes,q.pqI):'';
+}
+function clicPourquoi(e){
+  const q=S.cur, z=$('q-pq'); if(!q||!z||!q.pqNotes)return;
+  gestePq(e,z,q.item,q.pqNotes,j=>{q.pqI=j;z.innerHTML=htmlPq(q.pqNotes,j);});
+}
+function basculePourquoi(){
+  const b=$('q-pq-b'), z=$('q-pq'); if(!b||!z||!b.classList.contains('on'))return;
+  z.hidden=!z.hidden; b.setAttribute('aria-expanded',z.hidden?'false':'true');
+}
+function majMarquesSerie(){
+  const q=S.cur, it=q&&q.item; if(!it)return;
+  $('opts').querySelectorAll('.opt').forEach(b=>{
+    const o=q.options.find(x=>x.id===b.dataset.oid); if(!o)return;
+    const pose=on=>{
+      let m=b.querySelector('.omq');
+      if(!on){if(m)m.remove();return;}
+      if(!m){m=document.createElement('span');m.className='omq';b.appendChild(m);}
+      m.innerHTML='<span class="omq-e" title="Ce verset s’écarte de la Bible du site">≠</span>';
+    };
+    const ecartPossible=!o.libre;
+    const e=ECART[o.id];
+    if(!ecartPossible){pose(false);return;}
+    if(e&&e.res!==undefined&&e.cle===cleVerset(o)){pose(e.res===true);return;}
+    pose(false);
+    ecartTexte(o.fr&&o.fr.ref,o.fr&&o.fr.text).then(res=>{if(S.cur===q)pose(res===true&&!o.libre);});
+  });
+}
+/* pendant la série : le même signe, en haut du cadre de la question */
+function majEcartQuestion(){
+  const b=$('q-ecart'); if(!b)return;
+  const q=S.cur, it=q&&q.item;
+  const vis=it&&!it.libre;
+  if(!vis){b.classList.remove('on');return;}
+  const e=ECART[it.id];
+  if(e&&e.res!==undefined&&e.cle===cleVerset(it)){b.classList.toggle('on',e.res===true);return;}
+  b.classList.remove('on');
+  ecartTexte(it.fr&&it.fr.ref,it.fr&&it.fr.text).then(res=>{ if(S.cur&&S.cur.item&&S.cur.item.id===it.id)b.classList.toggle('on',res===true&&!S.cur.item.libre); });
+}
+/* Après un rendu : on compare ce qui ne l'a pas encore été (ou dont le
+   texte a changé), puis on allume les signes en place, sans re-rendre. */
+function verifieEcarts(){
+  catsMode().forEach(c=>{
+    c.verses.forEach(v=>{
+      if(v.libre)return;
+      const k=cleVerset(v), e=ECART[v.id];
+      if(e&&e.cle===k)return;
+      ECART[v.id]={cle:k,res:undefined};
+      ecartTexte(v.fr&&v.fr.ref,v.fr&&v.fr.text).then(res=>{
+        /* rien à dire parce que la Bible n'est pas encore chargée (le tiroir
+           arrive après la page) : on ne le retient pas, on reviendra voir.
+           Sinon le signe ne s'allumerait jamais de toute la visite. */
+        if(res===null&&!bibPrete()){ delete ECART[v.id]; relanceEcarts(); return; }
+        ECART[v.id]={cle:k,res:res}; poseMarqueEcart(v.id,res===true);
+      });
+    });
+  });
+}
+let ECART_RELANCE=null, ECART_ESSAIS=0;
+function bibPrete(){ const api=bibApi(); return !!(api&&api.index&&api.index()); }
+function relanceEcarts(){
+  if(ECART_RELANCE||ECART_ESSAIS>20)return;
+  ECART_ESSAIS++;
+  ECART_RELANCE=setTimeout(()=>{ ECART_RELANCE=null; try{verifieEcarts();}catch(_){} majEcartQuestion(); },1500);
+}
+const ecartConnu=(v)=>{const e=ECART[v.id];return !!(e&&e.cle===cleVerset(v)&&e.res===true);};
+/* Dans la fenêtre du verset : le bloc « Bible du site » se montre quand le
+   texte saisi s'écarte, ou quand l'écart est déjà déclaré voulu. */
+let MV_ECART_T=null;
+function majBlocEcart(){
+  const z=$('mv-ecart'); if(!z)return;
+  const ref=$('i-rfr').value.trim(), txt=$('i-vfr').value.trim();
+  const libre=$('tog-libre').classList.contains('on');
+  ecartTexte(ref,txt).then(async res=>{
+    if(res!==true&&!libre){z.style.display='none';return;}
+    let tb='';
+    if(res!==null){ const api=bibApi(); const r=api&&api.ref(ref); const d=r?await livreP(r.slug):null; tb=(d&&texteBible(d,r))||''; }
+    $('mv-ecart-lab').textContent=res===true?'Ce texte s\u2019\u00e9carte de la Bible du site':'Le texte suit la Bible du site';
+    $('mv-ecart-txt').textContent=tb?'\u00ab\u00a0'+tb+'\u00a0\u00bb':'';
+    $('mv-ecart-txt').style.display=tb?'':'none';
+    z.style.display='';
+  });
+}
+function majBlocEcartPlusTard(){ clearTimeout(MV_ECART_T); MV_ECART_T=setTimeout(majBlocEcart,450); }
+function verseOrigin(vId){return PRE.some(c=>c.verses.some(v=>v.id===vId))?'base':'perso';}
+function resetVerseOrig(){
+  const catId=S.pendingCat, vId=S.editVerse; if(!catId||!vId)return;
+  let orig=null; PRE.forEach(c=>{const v=c.verses.find(x=>x.id===vId); if(v)orig=v;});
+  if(!orig){closeModal('m-verse');return;}
+  const remet=c=>{const v=c.verses.find(x=>x.id===vId); if(v){v.fr=JSON.parse(JSON.stringify(orig.fr)); delete v.en;}};
+  if(isBase(catId)) editBase(catId,remet);
+  else{const c=S.customCats.find(x=>x.id===catId); if(c){remet(c); saveCat(c);}}
+  closeModal('m-verse'); renderCats();
+}
+// suppression d'un verset = envoi en corbeille (récupérable)
+async function trashVerse(catId,vId){
+  const c=effectiveCats().find(x=>x.id===catId); if(!c)return;
+  const v=c.verses.find(x=>x.id===vId); if(!v)return;
+  const rec={vId, catId, catName:clone(c.name), verse:clone(v), origin:verseOrigin(vId), prog:S.progress[vId]?clone(S.progress[vId]):null, ts:Date.now()};
+  if(isBase(catId)) editBase(catId,cc=>{cc.verses=cc.verses.filter(x=>x.id!==vId);});
+  else{const cu=S.customCats.find(x=>x.id===catId);if(!cu)return;cu.verses=cu.verses.filter(x=>x.id!==vId);await saveCat(cu);}
+  delete S.progress[vId]; marqueSale(vId); saveProgress();
+  S.trash.push(rec); saveTrash(); renderCats();
+}
+async function restoreTrash(vId){
+  const idx=S.trash.findIndex(x=>x.vId===vId); if(idx<0)return;
+  const rec=S.trash[idx];
+  if(!effectiveCats().some(c=>c.id===rec.catId)){lvInfo(t('trash_cat_gone'));return;}
+  if(isBase(rec.catId)){ editBase(rec.catId,cc=>{if(!cc.verses.some(x=>x.id===rec.vId))cc.verses.push(rec.verse);cc.moved=(cc.moved||[]).filter(x=>x!==rec.vId);}); }
+  else{const cu=S.customCats.find(x=>x.id===rec.catId);if(cu&&!cu.verses.some(x=>x.id===rec.vId)){cu.verses.push(rec.verse);await saveCat(cu);}}
+  /* la minuterie de séance ne survit pas à la corbeille : réinjectée telle
+     quelle, elle tiendrait le verset à l'écart pendant des centaines de tours */
+  if(rec.prog){delete rec.prog.s; S.progress[rec.vId]=rec.prog; marqueSale(rec.vId); saveProgress();}
+  S.trash.splice(idx,1); saveTrash(); renderCats();
+}
+async function deleteTrashPerm(vId){
+  /* Un verset de base vient du fichier : rien ne l'efface. Tant qu'il était en
+     corbeille, la corbeille le retenait ; une fois effacé pour de bon, il faut
+     l'inscrire dans « moved », sinon effectiveCats le fait ressusciter. */
+  const rec=S.trash.find(x=>x.vId===vId); if(!rec)return;
+  /* suppression définitive : on demande, comme pour vider la corbeille */
+  if(!await lvConfirm(t('trash_del_q'),1))return;
+  if(rec.origin==='base'&&isBase(rec.catId))
+    editBase(rec.catId,c=>{c.moved=(c.moved||[]).concat(vId);});
+  S.trash=S.trash.filter(x=>x.vId!==vId); delete S.progress[vId]; marqueSale(vId);
+  saveProgress(); saveTrash(); renderTrash();
+}
+/* ── LA CORBEILLE SE VIDE D'ELLE-MÊME ──
+   Emmanuel : « pour les corbeilles du site, mets un délai avant une
+   suppression automatique ». Un verset à la corbeille depuis plus de
+   trente jours part pour de bon, comme par « Supprimer », sans question.
+   Le même délai vaut pour la corbeille des questions à l'IA. */
+const CORBEILLE_JOURS=30;
+function purgeTrash(){
+  const limite=Date.now()-CORBEILLE_JOURS*864e5;
+  const vieux=S.trash.filter(x=>typeof x.ts==='number'&&x.ts<limite);
+  if(!vieux.length||!peutEcrire())return;
+  vieux.forEach(x=>{
+    if(x.origin==='base'&&isBase(x.catId))editBase(x.catId,c=>{c.moved=(c.moved||[]).concat(x.vId);});
+    delete S.progress[x.vId]; marqueSale(x.vId);
+  });
+  const ids=new Set(vieux.map(x=>x.vId));
+  S.trash=S.trash.filter(x=>!ids.has(x.vId));
+  saveProgress(); saveTrash();
+}
+async function emptyTrash(){
+  if(!S.trash.length)return; if(!await lvConfirm(t('trash_empty_q'),1))return;
+  S.trash.forEach(x=>{
+    if(x.origin==='base'&&isBase(x.catId))editBase(x.catId,c=>{c.moved=(c.moved||[]).concat(x.vId);});
+    delete S.progress[x.vId]; marqueSale(x.vId);
+  });
+  S.trash=[]; saveProgress(); saveTrash(); renderTrash();
+}
+// restaurer UNE catégorie de base à son état d'origine
+async function restoreCatBase(catId){
+  if(!isBase(catId))return; if(!await lvConfirm(t('cat_restore_q')))return;
+  /* les versets qui avaient été DÉPLACÉS dans cette catégorie (venus d'une
+     autre, ou ajoutés à la main) n'appartiennent pas au modèle : sans ce
+     passage par la corbeille, ils disparaîtraient sans retour */
+  const ov=S.baseEdits[catId];
+  const modele=PRE.find(c=>c.id===catId);
+  if(ov&&modele){
+    const duModele=new Set(modele.verses.map(v=>v.id));
+    (ov.verses||[]).forEach(v=>{
+      if(duModele.has(v.id))return;
+      if(S.trash.some(x=>x.vId===v.id))return;
+      S.trash.push({vId:v.id,catId:catId,catName:clone(ov.name||modele.name),verse:clone(v),origin:verseOrigin(v.id),prog:S.progress[v.id]?clone(S.progress[v.id]):null,ts:Date.now()});
+    });
+  }
+  delete S.baseEdits[catId]; saveBaseEdits();
+  S.trash=S.trash.filter(x=>!(x.origin==='base'&&x.catId===catId&&modele&&modele.verses.some(v=>v.id===x.vId))); saveTrash();
+  renderCats();
+}
+// ════════ CRUD SECTIONS ════════
+// Ranger une catégorie ne touche ni ses versets ni sa progression : on écrit
+// une seule ligne dans meta/sections.
+function rangeCat(catId,secId){
+  if(secId){S.catSec[catId]=secId;S.secOpen[secId]=true;}
+  else delete S.catSec[catId];
+  saveSections(); renderCats();
+}
+function pickLigne(txt,fn,cls){
+  const r=document.createElement('div'); r.className='move-row'+(cls?' '+cls:'');
+  r.textContent=txt; r.onclick=fn; $('pick-list').appendChild(r); return r;
+}
+function openSecPick(catId){
+  const host=$('pick-list'); host.innerHTML='';
+  $('mpick-title').textContent=t('sec_move');
+  $('mpick-cancel').textContent=t('cancel');
+  const cur=secDe(catId);
+  S.sections.forEach(s=>pickLigne(s.name,()=>{closeModal('m-pick');rangeCat(catId,s.id);},cur===s.id?'on':''));
+  pickLigne(t('sec_none'),()=>{closeModal('m-pick');rangeCat(catId,null);},cur?'':'on');
+  pickLigne('+ '+t('sec_new'),()=>{closeModal('m-pick');openNewSec(catId);});
+  openModal('m-pick');
+}
+function openSecActs(secId){
+  const s=S.sections.find(x=>x.id===secId); if(!s)return;
+  const host=$('pick-list'); host.innerHTML='';
+  $('mpick-title').textContent=s.name;
+  $('mpick-cancel').textContent=t('cancel');
+  const i=S.sections.findIndex(x=>x.id===secId);
+  pickLigne(t('rename'),()=>{closeModal('m-pick');openRenameSec(secId);});
+  if(i>0)pickLigne(t('sec_up'),()=>{closeModal('m-pick');bougeSec(secId,-1);});
+  if(i<S.sections.length-1)pickLigne(t('sec_down'),()=>{closeModal('m-pick');bougeSec(secId,1);});
+  pickLigne(t('del'),()=>{closeModal('m-pick');supprimeSec(secId);},'del');
+  openModal('m-pick');
+}
+function bougeSec(id,d){
+  const i=S.sections.findIndex(x=>x.id===id), j=i+d;
+  if(i<0||j<0||j>=S.sections.length)return;
+  const a=S.sections[i]; S.sections[i]=S.sections[j]; S.sections[j]=a;
+  saveSections(); renderCats();
+}
+async function supprimeSec(id){
+  if(!await lvConfirm(t('sec_del_q'),1))return;
+  S.sections=S.sections.filter(x=>x.id!==id);
+  Object.keys(S.catSec).forEach(k=>{if(S.catSec[k]===id)delete S.catSec[k];});
+  if(S.soloSec===id)S.soloSec=null;
+  saveSections(); renderCats();
+}
+function openNewSec(catId){
+  S.editSec=null; S.pendingCatSec=catId||null;
+  $('msec-title').textContent=t('sec_new'); $('msec-lbl').textContent=t('sec_name');
+  $('i-sec').value=''; openModal('m-sec'); setTimeout(()=>$('i-sec').focus(),60);
+}
+function openRenameSec(id){
+  const s=S.sections.find(x=>x.id===id); if(!s)return;
+  S.editSec=id; S.pendingCatSec=null;
+  $('msec-title').textContent=t('sec_rename'); $('msec-lbl').textContent=t('sec_name');
+  $('i-sec').value=s.name; openModal('m-sec'); setTimeout(()=>$('i-sec').focus(),60);
+}
+function saveSecModal(){
+  const nom=$('i-sec').value.trim(); if(!nom)return;
+  if(S.editSec){const s=S.sections.find(x=>x.id===S.editSec); if(s)s.name=nom;}
+  else{
+    const s={id:'s'+Date.now(),name:nom};
+    S.sections.push(s);
+    if(S.pendingCatSec)S.catSec[S.pendingCatSec]=s.id;
+  }
+  S.editSec=null; S.pendingCatSec=null;
+  saveSections(); closeModal('m-sec'); renderCats();
+}
+
+// ════════ UI : CORBEILLE ════════
+function trashListe(items){
+  let h='';
+  items.forEach(it=>{
+    const d=(it.verse&&it.verse.fr)||{};
+    h+='<div class="trash-item"><span class="trash-vmeta"><span class="trash-vref">'+besc(d.ref||'')
+      +'</span><span class="trash-vcat">'+besc(it.catName?(it.catName.fr||''):'')+'</span></span>'
+      +'<span class="trash-acts"><span class="trash-act" data-trestore="'+it.vId+'">'+t('trash_restore')
+      +'</span><span class="trash-act del" data-tdel="'+it.vId+'">'+t('trash_delperm')+'</span></span></div>';
+  });
+  return h;
+}
+function renderTrash(){
+  /* La corbeille tient dans une petite poubelle, à droite de l'en-tête des
+     catégories (Emmanuel) ; son contenu s'ouvre juste dessous. */
+  const host=$('trash-block'), btn=$('trash-btn'); if(!host||!btn)return;
+  if(!S.trash.length){S.trashOpen=false;btn.style.display='none';host.style.display='none';host.innerHTML='';return;}
+  btn.style.display='';
+  btn.classList.toggle('on',!!S.trashOpen);
+  btn.setAttribute('aria-label',t('trash')+' ('+S.trash.length+')');
+  btn.title=t('trash')+' ('+S.trash.length+')';
+  btn.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V5.2c0-.4.3-.7.7-.7h3.6c.4 0 .7.3.7.7V7M6.5 7l.9 11.6c.1.8.7 1.4 1.5 1.4h6.2c.8 0 1.4-.6 1.5-1.4L17.5 7M10.2 10.5v6M13.8 10.5v6"/></svg><span class="trash-n">'+S.trash.length+'</span>';
+  if(!S.trashOpen){host.style.display='none';host.innerHTML='';return;}
+  host.style.display='';
+  host.innerHTML='<div class="trash-body">'+trashListe(S.trash)
+    +'<button class="reset-link" id="trash-empty" style="margin:20px 0 0">'+t('trash_empty_btn')+'</button></div>';
+}
+
+// ════════ AUTH UI ════════
+let authMode='si';
+/* trois temps : se connecter (si), retrouver son mot de passe (forgot),
+   créer un compte avec une adresse e-mail (up) */
+function setAuth(m){
+  authMode=m; clrMsg();
+  $('row-pw').style.display=m==='forgot'?'none':'block';
+  $('i-pw').setAttribute('autocomplete',m==='up'?'new-password':'current-password');
+  $('b-forgot').style.display=m==='up'?'none':'';
+  $('b-creer').style.display=m==='forgot'?'none':'';
+  $('auth-or').style.display=m==='forgot'?'none':'flex';
+  $('b-google').style.display=m==='forgot'?'none':'flex';
+  applyLang();
+}
+function showMsg(txt,kind){const m=$('auth-msg');m.textContent=txt;m.className='auth-msg '+kind;}
+function clrMsg(){const m=$('auth-msg');m.className='auth-msg';m.textContent='';}
+
+// ════════ ÉVÉNEMENTS ════════
+document.addEventListener('DOMContentLoaded',()=>{
+  /* on cale l'horloge sur le serveur, et on la recale dès que la connexion
+     revient */
+  caleHorloge();
+  window.addEventListener('online',caleHorloge);
+  modeLit();
+  $('b-forgot').onclick=()=>setAuth(authMode==='forgot'?'si':'forgot');
+  $('b-creer').onclick=()=>setAuth(authMode==='up'?'si':'up');
+  /* ── L'ADRESSE CONFIRMÉE ──
+     La base n'ouvre son espace qu'à une adresse confirmée. Un compte créé
+     par e-mail reçoit le lien de confirmation, puis se déconnecte : la
+     connexion suivante, une fois le lien ouvert, porte la confirmation.
+     Une connexion par e-mail encore sans confirmation renvoie le lien et se
+     défait de même ; la page ne la charge pas. Google confirme l'adresse
+     de lui-même. */
+  const pasConfirme=async u=>{try{auth.languageCode='fr';}catch(_){} try{await u.sendEmailVerification();}catch(_){} await auth.signOut();};
+  const erreurAuth=e=>{const c=(e&&e.code)||'';
+    return c==='auth/invalid-credential'||c==='auth/wrong-password'||c==='auth/user-not-found'?'Identifiants incorrects.'
+      :c==='auth/invalid-email'?'Adresse e-mail invalide.'
+      :c==='auth/email-already-in-use'?'Un compte existe déjà avec cette adresse.'
+      :c==='auth/weak-password'?'Le mot de passe doit compter au moins six caractères.'
+      :c==='auth/operation-not-allowed'?'L’inscription par e-mail n’est pas encore ouverte.'
+      :'Échec de la connexion.';};
+  $('b-submit').onclick=async()=>{
+    const em=$('i-email').value.trim(),pw=$('i-pw').value; clrMsg();
+    try{
+      if(authMode==='forgot'){await auth.sendPasswordResetEmail(em);showMsg(t('reset_sent'),'ok');}
+      else if(authMode==='up'){
+        if(pw.length<6){showMsg('Le mot de passe doit compter au moins six caractères.','err');return;}
+        const c=await auth.createUserWithEmailAndPassword(em,pw); await pasConfirme(c.user);
+        setAuth('si'); showMsg('Compte créé. Ouvrez le lien de confirmation reçu par e-mail, puis connectez-vous.','ok');
+      }
+      else{
+        const c=await auth.signInWithEmailAndPassword(em,pw);
+        if(c&&c.user&&!c.user.emailVerified){await pasConfirme(c.user);showMsg('Votre adresse n’est pas encore confirmée. Un nouvel e-mail de confirmation vient de vous être envoyé : ouvrez son lien, puis reconnectez-vous.','err');}
+      }
+    }catch(e){showMsg(erreurAuth(e),'err');}
+  };
+  ['i-email','i-pw'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter')$('b-submit').click();}));
+  $('b-google').onclick=async()=>{try{await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider());}catch(e){showMsg(e.message,'err');}};
+  $('auth-ouvrir').onclick=(e)=>{e.stopPropagation();
+    if(!(auth.currentUser)) return;
+    document.getElementById('macct-t').textContent='Mon compte';
+    document.getElementById('macct-mail').textContent=(auth.currentUser&&auth.currentUser.email)||'';
+    document.getElementById('macct-notes').textContent='Mes notes';
+    document.getElementById('auth-logout').textContent='Déconnexion';
+    document.getElementById('auth-overlay').classList.add('ouvert');
+  };
+  document.getElementById('macct-x').onclick=()=>document.getElementById('auth-overlay').classList.remove('ouvert');
+  document.getElementById('auth-overlay').addEventListener('click',(ev)=>{if(ev.target===ev.currentTarget)ev.currentTarget.classList.remove('ouvert');});
+  document.getElementById('auth-logout').onclick=()=>{auth.signOut();document.getElementById('auth-overlay').classList.remove('ouvert');};
+  document.addEventListener('keydown',(ev)=>{if(ev.key==='Escape'){var o=document.getElementById('auth-overlay');if(o)o.classList.remove('ouvert');if($('m-conf').classList.contains('on'))confFin(false);closeModal('m-info');closeModal('m-pick');closeModal('m-sec');}});
+  $('start-btn').onclick=()=>{S.soloCat=null;S.soloSec=null;startSession();};
+  $('finish-btn').onclick=endSession;
+  $('sum-back').onclick=()=>{showView('setup');ecouteLive();};
+  $('mode-b').onclick=()=>vaMode('b');
+  $('mode-v').onclick=()=>vaMode('v');
+  $('add-cat').onclick=openNewCat;
+  $('restore-base').onclick=async()=>{if(!(S.hidCats||[]).length)return;if(!await lvConfirm(t('base_restore_q')))return;S.hidCats=[];savePrefs();renderCats();};
+  $('add-sec').onclick=()=>openNewSec(null);
+  $('mpick-cancel').onclick=()=>closeModal('m-pick');
+  $('mpick-x').onclick=()=>closeModal('m-pick');
+  $('mmove-x').onclick=()=>closeModal('m-move');
+  $('msec-cancel').onclick=()=>closeModal('m-sec');
+  $('msec-ok').onclick=saveSecModal;
+  $('i-sec').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveSecModal();}});
+  $('sel-all').onclick=toggleSelectAll;
+  $('cat-more').onclick=()=>{S.showAllCats=!S.showAllCats;renderCats();};
+  $('trash-btn').onclick=()=>{S.trashOpen=!S.trashOpen;renderTrash();};
+  $('trash-block').addEventListener('click',e=>{
+    const rst=e.target.closest('[data-trestore]'); if(rst){restoreTrash(rst.dataset.trestore);return;}
+    const tdl=e.target.closest('[data-tdel]'); if(tdl){deleteTrashPerm(tdl.dataset.tdel);return;}
+    if(e.target.closest('#trash-empty')){emptyTrash();return;}
+  });
+  // les pastilles
+  $('q-ecart').addEventListener('click',()=>{ const it=S.cur&&S.cur.item; if(it)accepteEcart(it.catId,it.id); });
+  $('odots-tog').addEventListener('click',basculePastillesOptions);
+  $('q-pq-b').addEventListener('click',basculePourquoi);
+  $('q-pq').addEventListener('click',clicPourquoi);
+  $('q-pq').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.getAttribute&&e.target.getAttribute('role')==='button'){e.preventDefault();e.target.click();}});
+  $('rappel').addEventListener('click',e=>{
+    const b=e.target.closest?e.target.closest('.rap'):null;
+    if(b&&!b.disabled)noteRappel(b.dataset.r);
+  });
+  /* Clavier pendant l'étude : les chiffres 1 à 4 répondent, et les initiales
+     des trois couleurs posent la note (r comme rouge, j comme jaune, v comme
+     vert) sans quitter le clavier. */
+  document.addEventListener('keydown',e=>{
+    if($('study').style.display!=='block'||!S.cur||S.cur.done)return;
+    /* pas pendant une saisie (recherche, onglet Bible…) ni avec Ctrl/Alt/Cmd,
+       sinon taper « Jean 3:16 » répondait à la question en cours */
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    if(e.target&&e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]'))return;
+    if(document.querySelector('.overlay.on,#auth-overlay.ouvert'))return;
+    const c={r:'r',j:'a',v:'v'}[String(e.key).toLowerCase()];
+    if(c){noteRappel(c);return;}
+    const n=parseInt(e.key);
+    if(n>=1&&n<=S.cur.options.length){const btns=$('opts').querySelectorAll('.opt');if(btns[n-1])btns[n-1].click();}
+  });
+  // sections au clavier : entrée et espace valent une touche
+  $('cat-list').addEventListener('keydown',e=>{
+    if(e.key!=='Enter'&&e.key!==' ')return;
+    const el=e.target.closest?e.target.closest('[data-secgo],[data-secact],[data-sectog]'):null;
+    if(!el)return;
+    e.preventDefault(); el.click();
+  });
+  // délégation catégories
+  $('cat-list').addEventListener('click',async e=>{
+    // en-têtes de section : traités avant les catégories, car ils vivent hors
+    // de tout élément .cat
+    const sme=e.target.closest('[data-sececart]');
+    if(sme){
+      const sid=sme.dataset.sececart;
+      const g=groupesCats().find(x=>(x.sec?x.sec.id:'__libres')===sid);
+      if(g)suitTrace(g.cats);
+      return;
+    }
+    const cme=e.target.closest('[data-catecart]');
+    if(cme){
+      const c=effectiveCats().find(x=>x.id===cme.dataset.catecart);
+      if(c)suitTrace([c]);
+      return;
+    }
+    const sgo=e.target.closest('[data-secgo]');
+    if(sgo){S.soloCat=null;S.soloSec=sgo.dataset.secgo;startSession();return;}
+    const sact=e.target.closest('[data-secact]');
+    if(sact){openSecActs(sact.dataset.secact);return;}
+    const stog=e.target.closest('[data-sectog]');
+    if(stog){
+      const sid=stog.dataset.sectog;
+      S.secOpen[sid]=!secOuverte(sid);
+      const w=stog.closest('.sec'); if(w)w.classList.toggle('open',secOuverte(sid));
+      return;
+    }
+    const catEl=e.target.closest('.cat'); if(!catEl)return; const id=catEl.dataset.id;
+    const togv=e.target.closest('[data-togv]');
+    /* cocher un verset suffit à le faire entrer dans les séries (Emmanuel) :
+       dans une catégorie éteinte, où aucun verset ne paraît coché, cocher un
+       verset allume la catégorie avec ce seul verset coché */
+    /* une catégorie allumée dont on décoche le dernier verset s'éteint
+       d'elle-même ; ses versets reprennent leur coche, qui ne se voit pas
+       tant qu'elle est éteinte (Emmanuel) */
+    const eteintSiVide=()=>{const c=effectiveCats().find(x=>x.id===id);
+      if(c&&!S.offC[id]&&c.verses.length&&c.verses.every(v=>S.offV[kv(c,v)])){S.offC[id]=1;c.verses.forEach(v=>delete S.offV[kv(c,v)]);}};
+    if(togv){const vid=togv.dataset.togv, k=id+'|'+vid;
+      if(S.offC[id]){const c=effectiveCats().find(x=>x.id===id);if(c)c.verses.forEach(v=>{if(v.id!==vid)S.offV[kv(c,v)]=1;});delete S.offV[k];delete S.offC[id];}
+      else if(S.offV[k])delete S.offV[k];else{S.offV[k]=1;eteintSiVide();}
+      savePrefs();renderCats();return;}
+    const ecv=e.target.closest('[data-ecart]');
+    if(ecv){accepteEcart(id,ecv.dataset.ecart);return;}
+    const niv=e.target.closest('[data-niv]');
+    if(niv){poseNiveau(niv.dataset.nivid,niv.dataset.niv);return;}
+    const notev=e.target.closest('[data-notev]');
+    if(notev){const vid=notev.dataset.notev;S.noteV[vid]=!S.noteV[vid];const r=notev.closest('.vrow');if(r)r.classList.toggle('note-on',!!S.noteV[vid]);return;}
+    const editv=e.target.closest('[data-editv]');
+    const movv=e.target.closest('[data-movev]');
+    const delv=e.target.closest('[data-delv]');
+    const addv=e.target.closest('[data-addv]');
+    const editc=e.target.closest('[data-editc]');
+    const delc=e.target.closest('[data-delc]');
+    const secc=e.target.closest('[data-secc]');
+    const restorec=e.target.closest('[data-restorec]');
+    const act=e.target.closest('[data-act]');
+    if(movv){openMoveVerse(id,movv.dataset.movev);return;}
+    if(delv){await trashVerse(id,delv.dataset.delv);return;}
+    if(editv){openEditVerse(id,editv.dataset.editv);return;}
+    if(addv){openAddVerse(id);return;}
+    if(editc){openRenameCat(id);return;}
+    if(secc){openSecPick(id);return;}
+    if(delc){await delCatById(id);return;}
+    if(restorec){await restoreCatBase(id);return;}
+    if(act&&act.dataset.act==='solo'){S.soloCat=id;S.soloSec=null;startSession();return;}
+    /* la coche d'une catégorie fait « tout cocher, tout décocher »
+       (Emmanuel) : décochée ou à moitié cochée, elle coche tous ses versets ;
+       entièrement cochée, elle se décoche */
+    if(act&&act.dataset.act==='sel'){
+      const c=effectiveCats().find(x=>x.id===id); if(!c)return;
+      const pleine=!S.offC[id]&&c.verses.every(v=>!S.offV[kv(c,v)]);
+      if(pleine)S.offC[id]=1;
+      else{delete S.offC[id];c.verses.forEach(v=>delete S.offV[kv(c,v)]);}
+      savePrefs();renderCats();return;}
+    if(act){S.open[id]=!S.open[id];catEl.classList.toggle('open');return;}
+  });
+  $('mconf-yes').onclick=()=>confFin(true); $('mconf-no').onclick=()=>confFin(false);
+  $('m-conf').addEventListener('click',e=>{if(e.target===$('m-conf'))confFin(false);});
+  $('minfo-ok').onclick=()=>closeModal('m-info');
+  $('m-info').addEventListener('click',e=>{if(e.target===$('m-info'))closeModal('m-info');});
+  $('mcat-cancel').onclick=()=>closeModal('m-cat'); $('mcat-ok').onclick=saveCatModal;
+  $('rech-ouvrir').addEventListener('click',openSearch);
+  $('rech-ouvrir').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openSearch();}});
+  $('i-srch').addEventListener('input',renderSearch);
+  $('i-srch').addEventListener('keydown',e=>{
+    const its=skItems();
+    if(e.key==='ArrowDown'){e.preventDefault();if(!its.length)return;SKIDX=Math.min(its.length-1,SKIDX+1);skMaj();}
+    else if(e.key==='ArrowUp'){e.preventDefault();if(!its.length)return;SKIDX=Math.max(-1,SKIDX-1);skMaj();}
+    else if(e.key==='Enter'){const c=its[SKIDX>=0?SKIDX:0];if(c){e.preventDefault();c.click();}}
+  });
+  $('msrch-close').onclick=()=>closeModal('m-search');
+  $('msrch-close').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();closeModal('m-search');}});
+  $('mmove-cancel').onclick=()=>closeModal('m-move');
+  $('mv-cancel').onclick=()=>closeModal('m-verse'); $('mv-ok').onclick=saveVerseModal; $('mv-reset').onclick=resetVerseOrig;
+  /* le bloc « Bible du site » suit la saisie ; l'interrupteur déclare l'écart voulu */
+  $('i-vfr').addEventListener('input',majBlocEcartPlusTard); $('i-rfr').addEventListener('input',majBlocEcartPlusTard);
+  const togL=$('tog-libre'); const basculeL=()=>{togL.classList.toggle('on');majBlocEcart();};
+  togL.onclick=basculeL; togL.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();basculeL();}};
+  $('mv-bible').onclick=bibOuvre;
+  $('mbib-cancel').onclick=()=>closeModal('m-bib');
+  $('mbib-ok').onclick=bibUtilise;
+  $('mbib-go').onclick=bibVaRef;
+  $('i-mbib').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();bibVaRef();}});
+  $('mbib-fil').addEventListener('click',e=>{
+    const el=e.target.closest('[data-b]'); if(!el)return;
+    if(el.dataset.b==='livres')bibLivres(); else if(el.dataset.b==='livre')bibChaps(el.dataset.slug);
+  });
+  $('mbib-corps').addEventListener('click',e=>{
+    const el=e.target.closest('[data-b]'); if(!el)return;
+    if(el.dataset.b==='livre')bibChaps(el.dataset.slug);
+    else if(el.dataset.b==='chap')bibVersets(el.dataset.slug,+el.dataset.n);
+    else if(el.dataset.b==='v')bibTapVerset(+el.dataset.v);
+  });
+  $('mbib-apercu').addEventListener('click',e=>{
+    if(e.target.id==='mbib-tout'){B.ca=null;B.cb=null;bibApercu();return;}
+  });
+  ['m-cat','m-verse','m-search','m-move','m-bib','m-pick','m-sec'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeModal(id);}));
+});
+
+// ════════ OBSERVATEUR AUTH ════════
+function demarrerAuto(){try{if(/[?&]demarrer=1/.test(location.search)){try{sessionStorage.setItem('lm_dem','1')}catch(_){}history.replaceState(null,'','/memoriser.html');}var go=false;try{go=sessionStorage.getItem('lm_dem')==='1';if(go)sessionStorage.removeItem('lm_dem');}catch(_){}if(!go)return;if(!allItems().length){S.offV={};S.selCats=PRE.map(function(c){return c.id;});}if(allItems().length>=2){S.soloCat=null;S.soloSec=null;startSession();return true;}}catch(e){}return false;}
+/* ── FRANÇAIS SEUL ──
+   Le site est en français seulement (Emmanuel : « retire tout ça, trad
+   anglaise »). Une ancienne copie « anglaise » d'un nom de catégorie ou d'un
+   verset est retirée à la lecture, et la base en est nettoyée au chargement
+   (voir loadUser). */
+function versetFr(v){
+  if(!v||typeof v!=='object')return v;
+  if(!v.fr||typeof v.fr!=='object'||(!v.fr.text&&!v.fr.ref))v.fr=(v.en&&typeof v.en==='object')?v.en:(v.fr||{ref:'',text:''});
+  delete v.en;
+  return v;
+}
+function catFr(c){
+  if(!c||typeof c!=='object')return c;
+  const n=c.name;
+  c.name={fr:(n&&typeof n==='object')?String(n.fr||n.en||''):String(n||'')};
+  if(Array.isArray(c.verses))c.verses=c.verses.map(versetFr);
+  return c;
+}
+function corbeilleFr(it){
+  if(!it||typeof it!=='object')return it;
+  if(it.verse)it.verse=versetFr(it.verse);
+  if(it.catName&&typeof it.catName==='object')it.catName={fr:String(it.catName.fr||it.catName.en||'')};
+  return it;
+}
+const aDeLAnglais=x=>/"en":/.test(JSON.stringify(x||null));
+/* Les catégories de base lues en ligne reçoivent les mêmes identifiants que
+   ceux que le site leur donne à la construction : sinon une catégorie ou un
+   verset sans « id » recevrait la clé « undefined », partagée par tous. */
+function normaliseBase(cats){
+  const slug=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+  const vusC=new Set();
+  return (cats||[]).filter(c=>c&&typeof c==='object').map(c0=>{
+    const c=Object.assign({},c0);
+    if(!c.id){let b=slug(c.name&&c.name.fr)||'cat',id=b,k=2;while(vusC.has(id))id=b+'-'+(k++);c.id=id;}
+    vusC.add(c.id);
+    const vusV=new Set();
+    c.verses=(Array.isArray(c.verses)?c.verses:[]).filter(v=>v&&typeof v==='object').map(v0=>{
+      const v=Object.assign({},v0);
+      if(!v.id){let b=slug(v.fr&&v.fr.ref)||'v',id=b,k=2;while(vusV.has(id))id=b+'-'+(k++);v.id=id;}
+      vusV.add(v.id);
+      return versetFr(v);
+    });
+    return catFr(c);
+  });
+}
+/* La bibliothèque de départ embarquée (contenu/memoriser.json, où vivent les
+   versets de base) fait foi ; la copie en ligne ne sert que si elle est vide. */
+async function chargerBaseLV(){if(PRE.length)return;try{const s=await db.doc('config/memoriser').get();if(s.exists){const c=s.data().categories;if(Array.isArray(c)&&c.length){const n=normaliseBase(c);PRE.length=0;n.forEach(x=>PRE.push(x));}}}catch(e){}}
+/* Le service worker ne couvre que Mémoriser (portée « /memoriser ») : posé sur
+   « / », il s'installerait sur tout le site, et l'application installée
+   revendiquerait la Bible et Étude comme siennes. Une ancienne
+   installation à la racine est retirée au passage. */
+if('serviceWorker' in navigator){
+  try{
+    navigator.serviceWorker.getRegistrations().then(function(rs){
+      rs.forEach(function(r){
+        var src=(r.active||r.waiting||r.installing||{}).scriptURL||'';
+        if(/\/memoriser-sw\.js$/.test(src)&&!/\/memoriser$/.test(r.scope))r.unregister().catch(function(){});
+      });
+    }).catch(function(){});
+    navigator.serviceWorker.register('/memoriser-sw.js',{scope:'/memoriser',updateViaCache:'none'}).catch(function(){});
+  }catch(_){}
+}
+/* Même compte qui se représente : on ne relit rien et on ne change pas
+   d'écran. Sans ce garde, un réveil de l'onglet en pleine séance ramènerait
+   à l'accueil et rechargerait la progression par-dessus les réponses encore
+   en attente d'envoi. */
+let COMPTE_CONNU='∅';
+auth.onAuthStateChanged(async u=>{
+  if(u&&!u.emailVerified)return;
+  const cle=u?u.uid:null;
+  if(cle===COMPTE_CONNU)return;
+  COMPTE_CONNU=cle;
+  if(u){
+    if(S.uid!==u.uid)razEtat();
+    S.uid=u.uid;
+    $('auth-screen').style.display='none'; $('app').classList.add('on');
+    S.chargeErr=false; applyLang(); renderCats();
+    await chargerBaseLV(); await loadUser(); applyLang(); renderCats();
+    if(!demarrerAuto()) showView('setup');
+    ecouteLive();
+  }else{
+    couperLive();
+    S.uid=null; razEtat(); $('app').classList.remove('on'); $('auth-screen').style.display='flex';
+    applyLang(); setAuth('si');
+  }
+});
+</script>
+
+<div class="auth-ov" id="auth-overlay">
+  <div class="auth-box">
+    <span class="auth-x" id="macct-x" role="button" tabindex="0" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+    <div id="auth-in">
+      <div class="auth-t" id="macct-t">Mon compte</div>
+      <div class="auth-mail" id="macct-mail"></div>
+      <div class="pile-btn">
+      <a class="macct-btn" id="macct-notes" href="/bible.html#notes">Mes notes</a>
+      <a class="macct-btn" id="macct-signets" href="/bible.html#signets">Mes signets</a>
+      </div>
+      <!--LV_COMPTE_REGLAGES-->
+      <button type="button" class="auth-out" id="auth-logout">Déconnexion</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var TZ=[0.85,0.925,1,1.08,1.16,1.25,1.35,1.5];
+  function tzCle(){try{return (window.matchMedia&&(matchMedia('(pointer:coarse)').matches||matchMedia('(max-width:720px)').matches))?'lv_taille_mobile':'lv_taille_pc';}catch(e){return 'lv_taille_pc';}}
+  function tzLit(){var v=1;try{v=parseFloat(localStorage.getItem(tzCle())||localStorage.getItem('lv_taille'))||1;}catch(e){}return v;}
+  function tzApplique(v){document.documentElement.style.setProperty('--lvz',v);var t=Math.round(v*100)+'\u00a0%';[].forEach.call(document.querySelectorAll('.ttx-val'),function(x){x.textContent=t;});}
+  /* application au chargement : sans elle, la taille choisie resterait sans
+     effet sur cette page tant qu'on ne retouche pas A+ ou A−. */
+  tzApplique(tzLit());
+  document.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('.ttx-b'):null;
+    if(!b)return;
+    var d=b.getAttribute('data-ttx'),v=tzLit();
+    if(d==='0')v=1;
+    else{var i=TZ.indexOf(v);if(i<0){i=2;}i+=(d==='1'?1:-1);i=Math.max(0,Math.min(TZ.length-1,i));v=TZ[i];}
+    try{localStorage.setItem(tzCle(),String(v));}catch(e2){}
+    tzApplique(v);
+    [].forEach.call(document.querySelectorAll('.ttx-apercu'),function(x){x.classList.add('vu');});if(!window.lvApercuVeille){window.lvApercuVeille=new MutationObserver(function(){var ps=document.querySelectorAll('.ttx-apercu.vu'),ouvert=false;[].forEach.call(ps,function(x){if(x.getClientRects().length)ouvert=true;});if(!ouvert){[].forEach.call(ps,function(x){x.classList.remove('vu');});window.lvApercuVeille.disconnect();window.lvApercuVeille=null;}});window.lvApercuVeille.observe(document.body,{subtree:true,attributes:true,attributeFilter:['class','style']});}
+  });
+})();
+</script>
+</body>
+</html>

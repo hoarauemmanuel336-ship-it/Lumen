@@ -1,0 +1,84 @@
+/* ════════════════════════════════════════════════════════════════════
+   LUMEN — FEUILLE COMMUNE À TOUTES LES PAGES
+   ════════════════════════════════════════════════════════════════════
+   La fabrication pose cette feuille dans CHAQUE page, juste après la
+   feuille propre de la page : ce qu'elle dit l'emporte sur les pages.
+   L'habillage (commun.css, puis une feuille par page) vient ensuite, en
+   dernier, et a le dernier mot : c'est là que se règle l'apparence.
+   Cette feuille-ci garde les réglages communs que l'habillage reprend ou
+   dépasse.
+
+   Elle ne touche jamais à la couleur d'accent (--or) : celle-ci vient de
+   contenu/settings.json, posée après elle par la fabrication.
+
+   Le site parle de trois voix :
+   · CE QUI SE LIT (titres, textes, extraits) : en blanc, grandes et
+     petites lettres ;
+   · CE QUI SE TOUCHE (actions) : un bouton plein, à la couleur d'accent,
+     texte noir ;
+   · CE QUI INFORME (états, dates, nombres, libellés) : sans cadre, à
+     l'accent quand l'information compte.
+   ════════════════════════════════════════════════════════════════════ */
+
+/* ── CE QUI SE TOUCHE : LES ACTIONS SONT DES BOUTONS ──
+   Dans toutes les rangées d'actions, chacune est un bouton de même taille
+   et de même couleur, suppression comprise (choix d'Emmanuel). Les boutons
+   sont pleins, comme « Commencer » : fond à l'accent, texte noir, fond
+   éclairci au survol. Un simple cadre crème d'un pixel, dans le noir, se
+   lirait presque blanc. */
+/* Mémoriser : les deux actions sous la liste des catégories, même forme */
+.cat-acts .ghost-btn{display:inline-block;text-align:center;line-height:1.2;min-height:42px;padding:12px 20px;font-size:12.5px;color:var(--encre);text-shadow:none;border:1px solid var(--or);background:var(--or-plein,#efe6cf);transition:color .25s,border-color .3s,background .3s}
+/* Nouvelle catégorie et Nouvelle section vont par deux, côte à côte et de
+   même taille, que Mémoriser soit vide ou non */
+.cat-acts,body.memo-vide .cat-acts{flex-direction:row;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:12px;width:100%;max-width:520px;margin-left:auto;margin-right:auto}
+.cat-acts #add-cat,.cat-acts #add-sec,body.memo-vide .cat-acts #add-cat{flex:1 1 0;min-width:0;width:auto;margin:0;padding:12px 14px;font-size:12.5px;letter-spacing:.14em;background:var(--or-plein,#efe6cf);color:var(--encre);border:1px solid var(--or);text-shadow:none}
+.cat-acts #restore-base{flex-basis:100%}
+
+/* ── CE QUI SE LIT EN SECOND : DATES, EXTRAITS, AIDES ── */
+.resume,.vide,.sec-vide{color:var(--pa)}
+.aide{color:var(--pa);font-size:14.5px;line-height:1.6}
+@media(max-width:600px){
+  .resume,.aide{font-size:15px}
+}
+
+/* ── TOUS LES BOUTONS SONT PLEINS, PARTOUT ──
+   Comme les rangées d'actions plus haut, chaque bouton est rempli comme
+   « Commencer » : fond à l'accent, texte noir, fond éclairci au survol
+   (Emmanuel : « il faut vérifier partout »).
+   Restent à part, parce que ce ne sont pas des boutons : les cartes, les
+   champs, les onglets, les interrupteurs, les grilles de livres et de
+   chapitres, les options de réponse. L'onglet Bible, à gauche, garde son
+   fond noir. */
+html:root :is(.macct-btn,.auth-m-btn,.bacct-btn,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-plein-x,.ttx-b){
+  background:var(--or-plein,#efe6cf);border-color:var(--or);color:var(--encre);text-shadow:none;box-shadow:none;
+  -webkit-backdrop-filter:none;backdrop-filter:none;transition:background .3s,border-color .3s,color .3s,opacity .3s}
+html:root :is(.macct-btn,.auth-m-btn,.bacct-btn,.mbib-go,.ab-principal,.ab-google,.auth-google,.auth-m-google,.reessayer,.bib-reprendre,.finish,.ghost-btn,.res-plein-x,.ttx-b) *{color:inherit}
+html:root .ttx-b:is(:hover,:focus-visible){
+  background:var(--or-pale);border-color:var(--or-pale);color:var(--encre);box-shadow:none}
+/* le « voir plus » de Mémoriser est un mot, pas un bouton */
+html:root #cat-more{background:none;border:none;color:var(--pa2)}
+html:root #cat-more:hover{color:var(--or)}
+
+/* ── LES CHAMPS DE RECHERCHE PASSENT À LA LIGNE ──
+   Ce sont des zones de texte d'une ligne qui s'agrandissent vers le bas :
+   tout ce qu'on tape reste visible, sans défilement de côté. */
+html body textarea.champ-ligne{resize:none;overflow:hidden;display:block;min-height:0;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.3;field-sizing:content;box-sizing:border-box;vertical-align:top}
+html body #brech-champ{line-height:1.2}
+/* un seul contour autour d'un champ : son propre cadre, qui s'allume à
+   l'écriture, sans le second trait du réglage général du focus */
+html body :is(input,textarea,select):focus-visible{outline:none}
+/* les résultats et messages des recherches restent dans l'écran */
+html body :is(#brech-res,#rech-res,.b-res,.rech-res,#srch-results){overflow-x:hidden;overflow-wrap:anywhere}
+
+/* « Aller » de la Bible : bouton plein, comme les autres */
+html:root .bib-aller button{background:var(--or-plein,#efe6cf);color:var(--encre);border:0;transition:background .3s}
+
+/* ── BARRES DE DÉFILEMENT ──
+   Leur rail et leur coin restent transparents : jamais la barre claire du
+   système. La barre elle-même est réglée dans l'habillage commun. */
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:transparent}
+
+/* ── LES « ⋯ » EN BLANC, BIEN ALLUMÉS, PARTOUT ──
+   Les trois points de toutes les pages sont en blanc plein, avec un halo
+   blanc. */
+html body :is(.nt-menu,.sec-menu):is(:hover,:active,:focus-visible){color:#fff;text-shadow:0 0 12px rgba(255,255,255,.95),0 0 26px rgba(255,255,255,.45)}
