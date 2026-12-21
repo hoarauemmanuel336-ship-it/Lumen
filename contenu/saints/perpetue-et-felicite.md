@@ -84,7 +84,7 @@ La nuit même, elle le voit sortir d'un lieu sombre, brûlant de soif, sale et p
 
 On les transfère à la prison militaire, car c'est aux jeux de l'armée qu'ils combattront. Un jour qu'on les y tient aux fers, elle revoit le même endroit, en pleine lumière. Dinocrate est propre, bien habillé. À la place de la plaie, il n'y a plus qu'une cicatrice. Le bord du bassin s'est abaissé jusqu'à sa taille, une coupe d'or est posée dessus, et elle ne se vide pas. Il boit tant qu'il veut, puis il court jouer dans l'eau comme font les enfants. « Je me suis réveillée. J'ai compris alors qu'il avait été délivré de sa peine. »
 
-Ces pages comptent parmi les plus anciens témoignages de la prière des chrétiens pour leurs morts. L'Église croit que ceux qui meurent dans l'amitié de Dieu, sans être encore prêts à le voir, sont purifiés après leur mort, et que nos prières les aident : elle appelle cela le purgatoire. Perpétue ne connaît pas le mot. Elle a vu son petit frère avoir soif, et elle a prié jusqu'à ce qu'il boive.
+Ces pages comptent parmi les plus anciens témoignages de la prière des chrétiens pour leurs morts. L'Église croit que ceux qui meurent dans l'amitié de Dieu, sans être encore prêts à le voir, sont purifiés après leur mort, et que nos prières les aident : elle appelle cela le purgatoire.
 
 ### L'Égyptien
 
@@ -104,7 +104,7 @@ Félicité est enceinte de huit mois. La loi romaine interdisait d'exécuter une
 
 L'avant-veille des jeux, ils prient tous ensemble, et les douleurs la prennent aussitôt. À huit mois, l'accouchement est difficile. Elle gémit. Un gardien se moque : « Toi qui te plains tant maintenant, que feras-tu devant les bêtes, que tu as méprisées en refusant de sacrifier ? » Elle lui répond : « Maintenant, c'est moi qui souffre ce que je souffre. Là-bas, un autre sera en moi, qui souffrira pour moi, parce que moi aussi, je vais souffrir pour lui. »
 
-L'autre, c'est le Christ. En une phrase, une esclave en train d'accoucher dit ce que l'Église croit des martyrs : ils ne tiennent pas par leur propre courage, c'est lui qui souffre et qui vainc en eux.
+L'autre, c'est le Christ. L'Église croit la même chose de tous les martyrs : c'est lui qui souffre et qui vainc en eux.
 
 Elle met au monde une petite fille, qu'une chrétienne élèvera comme son enfant.
 

@@ -23,7 +23,7 @@ image_source: https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philipp
 ---
 « Tu nous as faits pour toi, et notre cœur est sans repos jusqu'à ce qu'il repose en toi. » La phrase est à la première page des *Confessions*. Augustin a passé quarante ans quand il l'écrit. Il est évêque d'une ville d'Afrique, il a des procès à juger et des pauvres à nourrir, et il se met à raconter à Dieu toute sa vie depuis le berceau, comme on parle à quelqu'un qui connaît déjà l'histoire.
 
-Avant lui, presque personne n'avait écrit un livre pareil. On sait par lui ce qu'il a volé à quinze ans, comment il a menti à sa mère, qui il a aimé et comment il a pleuré. Il ne le raconte pas pour se montrer. En latin, *confessio* veut dire à la fois l'aveu et la louange : il avoue ses fautes, et il loue celui qui l'en a tiré.
+Avant lui, presque personne n'avait écrit un livre pareil. On sait par lui ce qu'il a volé à quinze ans, comment il a menti à sa mère, qui il a aimé et comment il a pleuré. En latin, *confessio* veut dire à la fois l'aveu et la louange : il avoue ses fautes, et il loue celui qui l'en a tiré.
 
 ## Une jeunesse africaine (354-373)
 
@@ -43,7 +43,7 @@ On ne le baptise pourtant pas. Un jour, enfant, il manque de mourir d'un mal de 
 
 Près de la vigne familiale, il y a un poirier chargé de fruits qui ne sont ni beaux ni bons. Une nuit, avec une bande de garçons, il le secoue et en emporte d'énormes charges. Ils en mangent un peu et jettent le reste aux cochons. L'histoire est minuscule, et il y revient pendant des pages, vingt-cinq ans après. Il n'avait pas faim, il avait de meilleures poires chez lui. Il a volé pour voler, pour le plaisir de faire ce qui était défendu. Et seul, dit-il, il ne l'aurait pas fait.
 
-Il ne se croit pas le plus grand criminel du monde pour quelques poires. Il cherche ce qui se passe dans un homme qui fait le mal sans même y gagner. Il y voit une manière ratée d'imiter Dieu, d'être libre sans personne au-dessus de soi.
+Il cherche ce qui se passe dans un homme qui fait le mal sans même y gagner. Il y voit une manière ratée d'imiter Dieu, d'être libre sans personne au-dessus de soi.
 
 ### Carthage
 

@@ -21,7 +21,7 @@ image_auteur: -
 image_licence: domaine public
 image_source: https://commons.wikimedia.org/wiki/File:Saint_Fran%C3%A7ois_d%27Assise_recevant_les_stigmates_-_Giotto_-_Mus%C3%A9e_du_Louvre_Peintures_INV_309_;_MR_253_-_detoure.jpg
 ---
-Peu avant sa mort, François dicte un texte pour ses frères. Il est presque aveugle, il a quarante-quatre ans environ, et il se demande par où tout a commencé. Il ne parle ni d'un songe ni d'une voix. Il parle des lépreux.
+Peu avant sa mort, François dicte un texte pour ses frères. Il est presque aveugle, il a quarante-quatre ans environ, et il se demande par où tout a commencé. Il commence par les lépreux.
 
 « Quand j'étais dans les péchés, il me semblait trop amer de voir des lépreux. Et le Seigneur lui-même m'a conduit parmi eux, et je leur ai fait miséricorde. Et quand je les ai quittés, ce qui m'avait semblé amer s'était changé pour moi en douceur de l'âme et du corps. »
 
@@ -37,7 +37,7 @@ Il apprend un peu de latin et travaille à la boutique. Il vend bien et dépense
 
 ### La prison de Pérouse
 
-Assise est en guerre avec sa voisine, Pérouse. François y va à cheval, vers vingt ans. Les gens d'Assise sont battus, et il passe environ un an en prison avec les chevaliers. Les autres dépriment, lui plaisante. On le croit fou. Un des prisonniers est si insupportable que tout le monde lui tourne le dos. François est le seul à rester avec lui, et il finit par le réconcilier avec les autres.
+Assise est en guerre avec sa voisine, Pérouse. François y va à cheval, vers vingt ans. Les gens d'Assise sont battus, et il passe environ un an en prison avec les chevaliers. Les autres se laissent abattre, lui plaisante. On le croit fou. Un des prisonniers est si insupportable que tout le monde lui tourne le dos. François est le seul à rester avec lui, et il finit par le réconcilier avec les autres.
 
 Il rentre malade, et la maladie dure. Quand il peut enfin sortir, appuyé sur un bâton, il regarde la campagne qu'il aimait tant, les vignes, les champs, et cela ne lui dit plus rien.
 
@@ -113,7 +113,7 @@ Sa sœur la rejoint quelques jours plus tard. François les installe bientôt à
 
 Il parcourt l'Italie, jusqu'à quatre ou cinq villages par jour. Dans la plaine de Spolète, près de Bevagna, il voit une foule d'oiseaux dans un champ. Il laisse ses compagnons sur la route et court vers eux. Ils ne s'envolent pas. Il les salue comme il salue tout le monde et leur dit : « Mes frères les oiseaux, vous devez beaucoup louer votre Créateur et l'aimer toujours. Il vous a donné des plumes pour vous vêtir et des ailes pour voler. Vous ne semez ni ne moissonnez, et lui-même vous protège et vous gouverne sans que vous ayez à vous en soucier. » Ils allongent le cou, ouvrent les ailes et le regardent, racontaient les frères qui étaient là. Il va et vient au milieu d'eux, les bénit, et ils s'en vont. Il se reproche de ne pas leur avoir parlé plus tôt.
 
-On sourit de cette scène, et elle dit l'essentiel de sa manière de voir. Il ramasse les vers sur le chemin pour qu'on ne les écrase pas, il rachète des agneaux qu'on mène au marché. Il n'adore pas la nature. Il y voit des créatures sorties de la même main que lui, et donc de sa famille.
+Il ramasse aussi les vers sur le chemin pour qu'on ne les écrase pas et rachète des agneaux qu'on mène au marché. Il voit dans les bêtes des créatures sorties de la même main que lui, et donc de sa famille.
 
 ### Le sultan
 
@@ -145,7 +145,7 @@ Le soir venu, les gens montent avec des torches et des cierges, et les bois renv
 
 Pendant qu'il cherche ce que cela veut dire, les marques apparaissent sur lui : dans les mains et les pieds, comme des clous de chair, et au côté, une blessure qui saigne souvent. On les appelle les stigmates, d'un mot grec, *stigma*, « marque ». C'est le premier cas connu avec certitude dans l'histoire. Il les cache autant qu'il peut sous ses manches et des bandes. Quelques frères les voient ou les touchent par surprise de son vivant, beaucoup après sa mort.
 
-L'Église a cru ces témoins. Elle n'y voit pas une récompense qu'il faudrait chercher. François avait voulu toute sa vie ressembler au Christ pauvre, et cette ressemblance a fini par s'écrire dans son corps.
+L'Église a cru ces témoins. François avait voulu toute sa vie ressembler au Christ pauvre, et cette ressemblance a fini par s'écrire dans son corps.
 
 Sur la montagne, frère Léon, son confident, traverse une tentation et voudrait un mot de sa main. François lui écrit sur un petit morceau de parchemin des louanges de Dieu et une bénédiction. Léon l'a gardé plié sur lui toute sa vie. On le voit encore à Assise.
 
@@ -177,7 +177,7 @@ Le lendemain, on porte son corps à la ville en passant par Saint-Damien. On ouv
 
 ![francois-d-assise-basilique.jpg | La basilique construite sur son tombeau, à Assise | Berthold Werner | domaine public | https://commons.wikimedia.org/wiki/File:Assisi_San_Francesco_BW_4.JPG]
 
-Le pape Grégoire IX, qui l'avait bien connu, le déclare saint le 16 juillet 1228, moins de deux ans après. On bâtit aussitôt une grande basilique sur son tombeau, et Giotto et d'autres peintres y raconteront sa vie. Le petit pauvre aurait sans doute trouvé l'édifice bien grand. Les frères ont discuté pendant des siècles de ce qu'il avait voulu, et se sont partagés en plusieurs familles. Elles existent toujours.
+Le pape Grégoire IX, qui l'avait bien connu, le déclare saint le 16 juillet 1228, moins de deux ans après. On bâtit aussitôt une grande basilique sur son tombeau, et Giotto et d'autres peintres y raconteront sa vie. Les frères ont discuté pendant des siècles de ce qu'il avait voulu, et se sont partagés en plusieurs familles. Elles existent toujours.
 
 Il est le patron de l'Italie avec sainte Catherine de Sienne. En 1979, saint Jean-Paul II l'a donné comme patron à ceux qui travaillent à protéger la nature. En 2013, un pape a pris pour la première fois son nom, et il a donné pour titre à sa lettre sur la création le refrain du *Cantique* : *Laudato si'*, « Loué sois-tu ».
 

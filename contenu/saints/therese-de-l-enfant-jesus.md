@@ -117,7 +117,7 @@ Le lundi 9 avril 1888, toute la famille communie avec elle à la chapelle du cou
 
 À l'intérieur, elles sont vingt-six. L'été, la journée commence avant cinq heures. Plus de six heures passent en prière, à la chapelle ou seule, et le reste surtout au travail. On se tait presque tout le temps, sauf aux récréations. On mange peu, jamais de viande à moins d'être malade, et une seule pièce est chauffée. Dans la cellule de Thérèse, il y a un lit de planches, un petit banc, une cruche. Elle dira, tout à la fin, combien elle a souffert du froid.
 
-Elle retrouve ses deux sœurs, et l'on pourrait croire que c'est pour cela qu'elle est venue. Elle se surveille au contraire. Aux récréations, elle va s'asseoir auprès de celles qui l'attirent le moins. La supérieure, mère Marie de Gonzague, a jugé qu'il ne fallait pas la traiter en enfant, et ne la rencontre guère sans lui faire un reproche. Un jour, pour une toile d'araignée oubliée dans le cloître, elle lui dit devant toutes qu'on voit bien que les cloîtres sont balayés par une enfant de quinze ans.
+Elle retrouve ses deux sœurs, et elle se surveille, car elle n'est pas venue pour vivre avec elles. Aux récréations, elle va s'asseoir auprès de celles qui l'attirent le moins. La supérieure, mère Marie de Gonzague, a jugé qu'il ne fallait pas la traiter en enfant, et ne la rencontre guère sans lui faire un reproche. Un jour, pour une toile d'araignée oubliée dans le cloître, elle lui dit devant toutes qu'on voit bien que les cloîtres sont balayés par une enfant de quinze ans.
 
 ### La maladie de son père
 
@@ -139,7 +139,7 @@ Le 8 septembre 1890, elle prononce ses vœux et se donne à Dieu pour toute sa v
 
 ![therese-de-l-enfant-jesus-visage.jpg | Thérèse en 1895, photographiée par Céline | - | domaine public | https://commons.wikimedia.org/wiki/File:Teresa-de-Lisieux.jpg]
 
-On lui avait appris un Dieu à qui il fallait offrir beaucoup d'efforts, et dont la justice faisait peur. Beaucoup de bonnes chrétiennes de son temps vivaient ainsi. Elle voulait être une sainte, elle aussi, et une grande. Or, plus elle avançait, plus elle se voyait faible. Entre les saints et elle, dit-elle, il y avait la même différence qu'entre une montagne dont le sommet se perd dans les cieux et le grain de sable qu'on foule aux pieds. Elle aurait pu renoncer. Elle raisonne autrement : Dieu ne donne pas de désirs impossibles. Si elle veut être sainte et qu'elle est petite, c'est qu'il y a un chemin pour les petits.
+On lui avait appris un Dieu à qui il fallait offrir beaucoup d'efforts, et dont la justice faisait peur. Beaucoup de bonnes chrétiennes de son temps vivaient ainsi. Elle voulait être une sainte, elle aussi, et une grande. Or, plus elle avançait, plus elle se voyait faible. Entre les saints et elle, dit-elle, il y avait la même différence qu'entre une montagne dont le sommet se perd dans les cieux et le grain de sable qu'on foule aux pieds. Elle ne renonce pas, car elle se dit que Dieu ne donne pas de désirs impossibles. Si elle veut être sainte et qu'elle est petite, c'est qu'il y a un chemin pour les petits.
 
 On commence alors à installer des ascenseurs chez les riches, pour leur éviter l'escalier. « Moi, je voudrais aussi trouver un ascenseur pour m'élever jusqu'à Jésus, car je suis trop petite pour monter le rude escalier de la perfection. » Elle cherche dans la Bible. Dans un petit carnet où Céline avait recopié des passages de l'Ancien Testament, elle lit une parole de la Sagesse : « Si quelqu'un est tout petit, qu'il vienne à moi. » Et que fera Dieu de ce tout petit ? Elle trouve la réponse chez le prophète Isaïe : « Comme une mère caresse son enfant, ainsi je vous consolerai, je vous porterai sur mon sein et je vous balancerai sur mes genoux. »
 
@@ -179,7 +179,7 @@ Quelques jours après, dans le temps de Pâques, la nuit tombe d'un coup. Le cie
 
 Elle s'arrête là. Elle craint de blasphémer et d'en avoir trop dit. Cette nuit a duré dix-huit mois, jusqu'à sa mort. Elle n'a pas cessé de croire, mais elle croyait sans rien sentir. Elle dit avoir fait plus d'actes de foi en un an que dans toute sa vie. Elle a copié le Credo et le porte sur son cœur.
 
-Elle comprend aussi ce qu'elle partage. Il y a donc vraiment des hommes pour qui le ciel est vide, et elle est assise avec eux. Elle les appelle ses frères. Elle accepte de manger avec eux le pain de la douleur et de ne pas se lever de cette « table remplie d'amertume où mangent les pauvres pécheurs », tant que Dieu le voudra, pourvu qu'ils voient un jour la lumière.
+Il y a donc vraiment des hommes pour qui le ciel est vide, et elle est assise avec eux. Elle les appelle ses frères. Elle accepte de manger avec eux le pain de la douleur et de ne pas se lever de cette « table remplie d'amertume où mangent les pauvres pécheurs », tant que Dieu le voudra, pourvu qu'ils voient un jour la lumière.
 
 ### « Ma vocation, c'est l'amour »
 

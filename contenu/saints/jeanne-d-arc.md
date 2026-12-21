@@ -49,7 +49,7 @@ Elle nommera plus tard saint Michel, puis sainte Catherine et sainte Marguerite,
 
 Puis la voix lui raconte « la grande pitié qui était au royaume de France », et lui répète deux ou trois fois par semaine qu'elle doit partir. Elle répond qu'elle est une pauvre fille, qui ne sait ni monter à cheval ni faire la guerre. À l'automne 1428, les Anglais mettent le siège devant Orléans, la clef de la Loire. Si la ville tombe, le sud est ouvert. La voix lui dit alors qu'elle fera lever le siège.
 
-L'Église, en la déclarant sainte, n'a obligé personne à expliquer ces voix d'une certaine façon. Elle a reconnu que Jeanne avait suivi Dieu de tout son cœur. Jeanne, elle, n'a jamais varié : elles venaient de Dieu.
+L'Église, en la déclarant sainte, n'a obligé personne à expliquer ces voix d'une certaine façon. Elle a reconnu que Jeanne avait suivi Dieu de tout son cœur. Jeanne, elle, a dit jusqu'au bout qu'elles venaient de Dieu.
 
 ## Le chemin du roi (1428-1429)
 
@@ -125,7 +125,7 @@ Les Anglais l'achètent dix mille livres. Le roi à qui elle avait donné sa cou
 
 Les Anglais pourraient la tuer. Ils veulent davantage. Si un tribunal d'Église déclare que ses voix viennent du diable, Charles aura été sacré par une sorcière.
 
-Le juge est Pierre Cauchon, évêque de Beauvais, ancien recteur de l'université de Paris et conseiller du roi d'Angleterre. Il ne veut pas d'un assassinat, mais d'un beau procès, avec des dizaines de savants théologiens. Il est faussé dès le départ. Jugée par l'Église, Jeanne devrait être dans une prison d'Église, gardée par des femmes. On la laisse au château, les fers aux pieds, sous la garde de soldats anglais qui couchent dans sa cellule et la tourmentent. L'enquête faite à Domrémy est en sa faveur, et on ne la verse pas au dossier. Elle n'a pas de vrai défenseur. Un greffier refusera d'écrire ce qu'on lui demande de falsifier.
+Le juge est Pierre Cauchon, évêque de Beauvais, ancien recteur de l'université de Paris et conseiller du roi d'Angleterre. Il veut un beau procès, avec des dizaines de savants théologiens. Mais ce procès est faussé dès le départ. Jugée par l'Église, Jeanne devrait être dans une prison d'Église, gardée par des femmes. On la laisse au château, les fers aux pieds, sous la garde de soldats anglais qui couchent dans sa cellule et la tourmentent. L'enquête faite à Domrémy est en sa faveur, et on ne la verse pas au dossier. Elle n'a pas de vrai défenseur. Un greffier refusera d'écrire ce qu'on lui demande de falsifier.
 
 ### Seule devant quarante savants
 
@@ -181,7 +181,7 @@ On interroge partout ceux qui l'ont connue. Les paysans de Domrémy racontent Je
 
 Pendant quatre siècles, elle reste surtout un souvenir d'Orléans et un sujet de querelle. Puis on publie les deux procès en entier, et l'on découvre sa voix. L'Église la déclare bienheureuse en 1909, puis sainte le 16 mai 1920. Elle la fête comme vierge et non comme martyre, et ce n'est pas pour ses victoires. Elle honore une jeune fille restée fidèle à Dieu et à l'Église elle-même quand des hommes d'Église se servaient de son nom contre elle. Deux ans après, Pie XI l'a donnée pour patronne secondaire à la France, dont la Vierge Marie est la patronne principale. Sainte Thérèse, qui l'aimait et jouait son rôle au carmel, partage ce titre avec elle depuis 1944.
 
-Chaque camp a voulu la prendre pour lui. À ceux qui lui demandaient si Dieu haïssait les Anglais, elle avait répondu qu'elle ne savait rien de l'amour ou de la haine que Dieu avait pour eux, mais qu'elle savait bien qu'ils seraient mis hors de France, sauf ceux qui y mourraient.
+Chaque camp a voulu la prendre pour lui. À ses juges, qui lui demandaient si Dieu haïssait les Anglais, elle avait répondu qu'elle ne savait rien de l'amour ou de la haine que Dieu avait pour eux, mais qu'elle savait bien qu'ils seraient mis hors de France, sauf ceux qui y mourraient.
 
 ### Sa fête et ses images
 

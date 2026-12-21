@@ -94,4 +94,4 @@ La fabrication pose la typographie française, et s'arrête si un champ ou une i
 
 8. **Fabriquer et déposer.** La fabrication vérifie la vie, la nouveauté s'annonce dans `racine/nouveautes.html`, et les dépôts se groupent. Une vie est un contenu : elle se dépose sans captures.
 
-**L'avancement.** Les vies faites sont celles du dossier. Sont au niveau du modèle : sainte Thérèse de l'Enfant-Jésus. Restent à réécrire de cette façon, à partir de leur version courte : Étienne, Perpétue et Félicité, Augustin, François d'Assise, Jeanne d'Arc. Viennent ensuite les autres saints du calendrier du site (`contenu/liturgie/`), les plus connus d'abord, puis ceux qui n'y sont pas et que les lecteurs cherchent. Cette ligne se met à jour à chaque dépôt.
+**L'avancement.** Les vies faites sont celles du dossier `contenu/saints/`, toutes au niveau du modèle. Le plan accepté par Emmanuel en compte environ deux cent trente : viennent maintenant les autres saints du calendrier du site (`contenu/liturgie/`), les plus connus d'abord, puis ceux qui n'y sont pas et que les lecteurs cherchent. Cette ligne se met à jour à chaque dépôt.
