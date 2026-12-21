@@ -81,7 +81,7 @@ module.exports = function saints(bible) {
     if (!/^\d\d-\d\d$/.test(v.fete)) throw new Error('saints : fête mal écrite (MM-JJ), ' + f);
     if (!EPOQUES.some(e => e[0] === v.periode)) throw new Error('saints : époque inconnue, ' + f);
     controleVersets(m[2], f, bible);
-    /* « ## » ouvre une partie, « ### » une section dedans, « ![image] » pose
+    /* « ## » ouvre une partie, au sommaire, « ### » une section dedans, « ![image] » pose
        une image au bord du texte :
        ![fichier.jpg | légende | auteur (« - » sans) | licence | page Commons] */
     v.sommaire = [];
@@ -91,8 +91,8 @@ module.exports = function saints(bible) {
       if (t) {
         const partie = t[1] === '##', titre = enHTML(t[2]);
         const id = t[2].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-        if (partie) v.sommaire.push({ id, titre, sections: [] });
-        else { if (!v.sommaire.length) throw new Error('saints : section sans partie, ' + f); v.sommaire[v.sommaire.length - 1].sections.push({ id, titre }); }
+        if (partie) v.sommaire.push({ id, titre });
+        else if (!v.sommaire.length) throw new Error('saints : section sans partie, ' + f);
         return partie ? `<h2 id="${id}">${titre}</h2>` : `<h3 id="${id}">${titre}</h3>`;
       }
       if (g) {
@@ -133,8 +133,7 @@ module.exports = function saints(bible) {
       slug: v.slug, chemin: `/saints/${v.slug}.html`,
       titre: esc(typo(v.nom)) + ' : sa vie · Lumen Veritatis', description: esc(typo(v.resume)),
       main: `<article class="vue vs${v.sommaire.length ? ' vs-longue' : ''}">
-    ${v.sommaire.length ? `<nav class="vs-som" id="vs-som" aria-label="Sommaire"><ul>${v.sommaire.map(x =>
-      `<li><a href="#${x.id}">${x.titre}</a>${x.sections.length ? `<ul>${x.sections.map(y => `<li><a href="#${y.id}">${y.titre}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ul></nav>` : ''}
+    ${v.sommaire.length ? `<nav class="vs-som" id="vs-som" aria-label="Sommaire"><ul>${v.sommaire.map(x => `<li><a href="#${x.id}">${x.titre}</a></li>`).join('')}</ul></nav>` : ''}
     <div class="vs-page">
     <a class="vs-retour" href="/saints.html">← Les saints</a>
     <h1>${esc(typo(v.nom))}</h1>

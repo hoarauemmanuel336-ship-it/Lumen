@@ -103,18 +103,17 @@ html body .vs-texte p{margin:0 0 1.1em;font-family:var(--h-texte);font-size:calc
 html body .vs-texte strong{font-weight:600;color:#fff;white-space:nowrap}
 
 /* le sommaire : un filet à gauche, un trait crème devant l'endroit où l'on
-   lit ; seules les sections de la partie en cours sont ouvertes */
+   lit. Il ne montre que les parties (Emmanuel : « les sections sont en trop,
+   que ce soit PC ou téléphone ») */
 html body .vs-som{position:sticky;top:92px;max-height:calc(100vh/1.33 - 116px);overflow-y:auto;scrollbar-width:none;margin-top:52px;font-family:var(--h-ui);font-size:15px;line-height:1.3}
 html body .vs-som::-webkit-scrollbar{display:none}
 html body .vs-som ul{margin:0;padding:0;list-style:none}
 html body .vs-som>ul{border-left:1px solid var(--h-l1)}
 html body .vs-som a{position:relative;display:block;padding:5px 0 5px 16px;color:var(--h-t3);text-decoration:none;transition:color .25s}
-html body .vs-som ul ul a{padding-left:30px}
 html body .vs-som a:focus-visible{color:var(--h-t1);outline:none}
 @media(hover:hover){html body .vs-som a:hover{color:var(--h-t1)}}
 html body .vs-som a.ici{color:var(--h-or)}
 html body .vs-som a.ici::before{content:'';position:absolute;left:-1px;top:5px;bottom:5px;width:2px;background:var(--h-or)}
-html body .vs-som.suit li:not(.ouverte)>ul{display:none}
 
 html body .vs-suite{display:flex;justify-content:space-between;gap:24px;margin:40px 0 0;padding-top:18px;border-top:1px solid var(--h-l1);font-family:var(--h-ui);font-size:16px;line-height:1.35}
 html body .vs-suite a{color:var(--h-t2);text-decoration:none;transition:color .25s}
@@ -130,7 +129,6 @@ html body .vs-suite .vs-apres{margin-left:auto;text-align:right}
   html body .vs-som{order:1;position:static;max-height:none;margin:26px 0 4px}
   html body .vs-longue .vs-corps{order:2}
   html body .vs-longue .vs-suite{order:3}
-  html body .vs-som ul ul{display:none}
 }
 
 /* la ligne qui dit où l'on est, sur page étroite et téléphone (pages/saint-vie.js) */
@@ -144,7 +142,6 @@ html body .vs-lieu{display:none}
   html body .vs-lieu nav{position:relative;max-height:52vh;overflow-y:auto;overscroll-behavior:contain;padding:4px 0 14px;border-top:1px solid var(--h-l1)}
   html body .vs-lieu ul{margin:0;padding:0;list-style:none}
   html body .vs-lieu nav a{position:relative;display:block;padding:9px 32px;font-size:17px;line-height:1.25;color:var(--h-t1);text-decoration:none}
-  html body .vs-lieu ul ul a{padding-left:50px;color:var(--h-t3)}
   html body .vs-lieu nav a.ici{color:var(--h-or)}
   html body .vs-lieu nav a.ici::before{content:'';position:absolute;left:0;top:8px;bottom:8px;width:2px;background:var(--h-or)}
   /* l'onglet Bible laisse la place au sommaire ouvert */
@@ -166,7 +163,6 @@ html body .vs-lieu{display:none}
   html body .vs-texte h2+h3{margin-top:28px}
   html body .vs-texte p{font-size:calc(18px*var(--lvz,1))}
   html body .vs-lieu button,html body .vs-lieu nav a{padding-left:20px;padding-right:20px}
-  html body .vs-lieu ul ul a{padding-left:38px}
   html body .vs-lieu nav{max-height:62vh}
 }
 
