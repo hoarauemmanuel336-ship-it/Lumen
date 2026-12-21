@@ -2166,8 +2166,10 @@
      droite, ce qu'est le temps touché, le temps présent à l'ouverture. Sur
      téléphone, les temps passent en rangée au-dessus du texte.
      « Calendrier » : la grille d'un mois,
-     chaque jour de sa couleur liturgique, solennités et fêtes marquées et
-     nommées sous la grille ; toucher un jour l'affiche sur l'accueil.
+     chaque jour de sa couleur liturgique, solennités et fêtes marquées ;
+     toucher un jour dit à quoi il correspond, à droite de la grille sur
+     ordinateur, où tout tient dans l'écran sans défiler (Emmanuel), dessous
+     sur téléphone.
      Rien n'y est encadré (« arrête avec ces cadres ») : le temps touché a
      son nom en crème, le jour affiché un point au-dessus de son numéro. */
   var EXPL = {
@@ -2278,6 +2280,7 @@
       var on = o.getAttribute('data-o') === AN.onglet;
       o.classList.toggle('on', on); o.setAttribute('aria-selected', on ? 'true' : 'false');
     });
+    f.classList.toggle('cal', AN.onglet === 'cal');
     c.innerHTML = AN.onglet === 'cal' ? calendrier(AN.mois) : lesTemps();
     f.scrollTop = 0;
     if (AN.onglet !== 'cal') montreTps(f);
@@ -2312,8 +2315,8 @@
       + '<p class="an-t-x">' + esc(typo(EXPL[t.k] || EXPL[t.s] || '')) + '</p></section></div>';
   }
   var fmtMoisAn = new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric' });
-  /* le calendrier montre sa grille ; le jour touché dit, sous la
-     grille, à quoi il correspond : sa célébration, son rang, sa couleur,
+  /* le calendrier montre sa grille ; le jour touché dit, à côté
+     de la grille ou dessous, à quoi il correspond : sa célébration, son rang, sa couleur,
      son temps et les autres saints du jour (Emmanuel : « juste le truc sur
      lequel on clique, ça dit c'est quoi ») */
   function jourChoisi(k) {
@@ -2327,7 +2330,7 @@
     return h;
   }
   /* à l'arrivée sur le calendrier, le jour affiché sur l'accueil est déjà
-     touché, et ce qu'il est s'affiche sous la grille (choix d'Emmanuel) ;
+     touché, et ce qu'il est s'affiche (choix d'Emmanuel) ;
      revenir à son mois avec les flèches le touche de nouveau, les autres
      mois s'ouvrent sans jour touché */
   function choisiDuMois(m) {

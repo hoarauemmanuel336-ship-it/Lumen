@@ -1174,7 +1174,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     var h = '';
     /* champ vide : comment écrire une ou plusieurs références */
     if (!String(q).trim()) {
-      z.innerHTML = '<div class="b-vide b-aide"><div class="ra-l"><span>Un verset</span><b>Jean 3:16</b></div><div class="ra-l"><span>Une suite de versets</span><b>Jean 3:16-18</b></div><div class="ra-l"><span>Des versets du même chapitre</span><b>Jean 3:16, 18</b></div><div class="ra-l"><span>Plusieurs références</span><b>Jean 3:16 ; Romains 8:28</b></div></div>';
+      z.innerHTML = '<div class="b-vide b-aide"><div class="ra-l"><span>Un verset</span><b>Jean 3:16</b></div><div class="ra-l"><span>Une suite de versets</span><b>Jean 3:16-18</b></div><div class="ra-l"><span>Des versets du même chapitre</span><b>Jean 3:16, 18</b></div><div class="ra-l"><span>Plusieurs références</span><b>Jean 3:16 ; Romains 8:28</b></div><div class="ra-l"><span>Un saint</span><b>Jeanne d’Arc</b></div></div>';
       return;
     }
     if (String(q).trim()) {
@@ -1184,7 +1184,9 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
         h += '<span class="b-r b-ref" id="brech-go" role="button" tabindex="0"><b>' + esc(an.refs.map(etiquetteRef).join(', ')) + '</b></span>';
       }
     }
-    z.innerHTML = h || (nq ? '<div class="b-vide">Aucune référence reconnue dans « ' + esc(q) + ' ».</div>' : '');
+    /* puis les vies des saints (commun/saints.js) */
+    h += lvSaintsCherche(q).map(function(x){ return '<a class="b-r" href="' + x.href + '"><b>' + x.nom + '</b><span class="rech-qui">' + x.qui + '</span></a>'; }).join('');
+    z.innerHTML = h || (nq ? '<div class="b-vide">Rien trouvé pour « ' + esc(q) + ' ».</div>' : '');
   }
   function brechVa(){
     if (!DERNIERES_REFS) return;
@@ -1196,6 +1198,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     ouvreOv('brech-voile');
     var c = document.getElementById('brech-champ');
     c.value = ''; rendRecherche(''); c.focus();
+    lvSaintsCharge(function(){ if (c.value) rendRecherche(c.value); });
   });
   document.getElementById('brech-fermer').addEventListener('click', function(){ fermeOv('brech-voile'); });
   document.getElementById('brech-champ').addEventListener('input', function(){ rendRecherche(this.value); });

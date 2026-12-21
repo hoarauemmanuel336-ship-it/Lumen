@@ -1,7 +1,7 @@
 /* ════════════════════════════════════════════════════════════════════
-   LUMEN — LES SAINTS : le saint du jour, les époques et la recherche
+   LUMEN — LES SAINTS : le saint du jour et les époques
    La liste est écrite dans la page par la fabrication (fabrication/
-   saints.js) : elle se lit sans attendre le serveur. Ici, trois choses :
+   saints.js) : elle se lit sans attendre le serveur. Ici, deux choses :
    · le saint du jour : sa vie, si le site l'a et que sa fête tombe
      aujourd'hui ; sinon la notice du jour de l'accueil (/api/saint/) ;
      sinon, un jour sans saint, la prochaine fête parmi les vies du site. Il
@@ -9,14 +9,13 @@
      qu'un nom survolé le remplace) ;
    · l'époque affichée : au départ, celle du saint fêté aujourd'hui ou de la
      prochaine fête ; ensuite celle qu'on a choisie, gardée le temps de la
-     visite pour la retrouver au retour d'une vie ;
-   · le champ, qui cherche dans toutes les époques, sans tenir compte des
-     accents.
+     visite pour la retrouver au retour d'une vie.
+   Un saint se cherche par la loupe de la barre du haut (commun/saints.js).
    ════════════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
-  var J = document.getElementById('st-jour'), V = window.LV_VIES || [], S = document.querySelector('.st'), LISTE = document.querySelector('.st-liste');
-  if (!J || !LISTE) return;
+  var J = document.getElementById('st-jour'), V = window.LV_VIES || [];
+  if (!J) return;
   var MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function deux(n) { return (n < 10 ? '0' : '') + n; }
@@ -65,37 +64,21 @@
 
   /* ── LES ÉPOQUES ── */
   var E = [].slice.call(document.querySelectorAll('.st-epoque')), B = [].slice.call(document.querySelectorAll('.st-epoques button')), T = document.querySelector('.st-tour-nom');
-  var C = document.getElementById('st-cherche'), R = document.getElementById('st-rien');
   function cle(s) { return s.getAttribute('data-e'); }
   function garde(e) { try { sessionStorage.setItem('lv_saints_epoque', e); } catch (x) {} }
   var ici = '';
   try { ici = sessionStorage.getItem('lv_saints_epoque') || ''; } catch (x) {}
   if (!E.some(function (s) { return cle(s) === ici; })) ici = ((duJour || suivante) && (duJour || suivante).e) || (E[0] && cle(E[0]));
 
-  /* « francois » trouve « François », « st » vaut « saint » */
-  function plat(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\bste\b/g, 'sainte').replace(/\bst\b/g, 'saint').trim(); }
-  var L = [].map.call(document.querySelectorAll('.st-epoque li'), function (li) { return { li: li, t: plat(li.querySelector('.st-l-nom').textContent) }; });
-
   function montreListe() {
-    var mots = plat(C.value).split(' ').filter(Boolean), q = mots.length > 0, vus = 0;
-    S.classList.toggle('cherche', q);
-    L.forEach(function (x) { var ok = mots.every(function (m) { return x.t.indexOf(m) >= 0; }); x.li.hidden = !ok; if (ok) vus++; });
-    E.forEach(function (s) { s.hidden = q ? !s.querySelector('li:not([hidden])') : cle(s) !== ici; });
-    B.forEach(function (b) { b.setAttribute('aria-pressed', !q && cle(b) === ici ? 'true' : 'false'); });
-    var b = B.filter(function (x) { return cle(x) === ici; })[0];
-    T.innerHTML = q ? 'Toutes les époques' : b ? b.innerHTML : '';
-    R.hidden = vus > 0;
+    E.forEach(function (s) { s.hidden = cle(s) !== ici; if (!s.hidden && T) T.innerHTML = s.querySelector('h2').innerHTML; });
+    B.forEach(function (b) { b.setAttribute('aria-pressed', cle(b) === ici ? 'true' : 'false'); });
   }
-  function va(e) { ici = e; garde(e); C.value = ''; montreListe(); }
+  function va(e) { ici = e; garde(e); montreListe(); }
   B.forEach(function (b) { b.addEventListener('click', function () { va(cle(b)); }); });
   document.querySelector('.st-tour').addEventListener('click', function (e) {
     var b = e.target.closest('button'), n = B.length, i = B.map(cle).indexOf(ici);
     if (b) va(cle(B[(i + (+b.getAttribute('data-pas')) + n) % n]));
   });
-  /* une vie ouverte depuis une recherche : on retrouvera son époque */
-  LISTE.addEventListener('click', function (e) { var a = e.target.closest('.st-l'); if (a) garde(cle(a.closest('.st-epoque'))); });
-  C.addEventListener('input', montreListe);
   montreListe();
-  /* une page rouverte par le navigateur retrouve parfois le mot écrit */
-  window.addEventListener('pageshow', montreListe);
 })();

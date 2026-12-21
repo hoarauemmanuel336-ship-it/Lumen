@@ -11,6 +11,7 @@ const fs = require('fs');
   const lis = f => fs.readFileSync('site/' + f, 'utf8');
   fs.mkdirSync('site/saints/images', { recursive: true });
   fs.writeFileSync('site/saints.html', assemble(lis('gabarits/saints.html'), JSON.parse(lis('vies/liste.json'))));
+  fs.copyFileSync('site/vies/noms.json', 'site/saints/noms.json');
   let n = 0;
   for (const f of fs.readdirSync('site/vies').filter(x => /^v-.*\.json$/.test(x))) {
     fs.writeFileSync('site/saints/' + f.slice(2, -5) + '.html', assemble(lis('gabarits/saint.html'), JSON.parse(lis('vies/' + f)))); n++;

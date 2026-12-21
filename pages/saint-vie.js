@@ -2,8 +2,8 @@
    LUMEN — LA VIE D'UN SAINT : le sommaire qui suit la lecture
    Le sommaire est écrit dans la page (fabrication/saints.js) et mène à
    chaque partie sans ce script. Ici, il marque la partie où l'on lit
-   (Emmanuel : « inspire-toi des pages Grokipedia »). Sur une page étroite,
-   il vient au-dessus du texte, et une ligne sous la barre prend le relais.
+   (Emmanuel : « inspire-toi des pages Grokipedia »). Sur ordinateur, il est
+   à gauche du texte ; sur téléphone, une ligne sous la barre du haut l'ouvre.
    ════════════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
@@ -12,15 +12,15 @@
   var liens = {}, titres = [].slice.call(document.querySelectorAll('.vs-texte h2[id]')), ici = null;
   [].forEach.call(S.querySelectorAll('a'), function (a) { liens[decodeURIComponent(a.hash.slice(1))] = a; });
 
-  /* PAGE ÉTROITE ET TÉLÉPHONE : LA LIGNE QUI DIT OÙ L'ON EST
-     Le sommaire y est en haut de la page, et se perd de vue dès qu'on lit.
-     Une ligne sous la barre du haut porte le nom de la partie en cours ; la
-     toucher ouvre le sommaire. Elle est posée dans la barre elle-même, si
+  /* TÉLÉPHONE, TABLETTE ET TOUTE PETITE FENÊTRE : LA LIGNE DU SOMMAIRE
+     La page n'y montre pas le sommaire (Emmanuel n'en veut pas sous le nom
+     du saint). Une ligne sous la barre du haut porte « Sommaire », puis le
+     nom de la partie en cours ; la toucher l'ouvre. Elle est posée dans la barre elle-même, si
      bien qu'elle la suit quand la barre se range. */
   var lieu = null, tete = document.querySelector('header');
   if (tete) (function () {
-    var L = document.createElement('div'); L.className = 'vs-lieu'; L.hidden = true;
-    L.innerHTML = '<button type="button" aria-expanded="false" aria-controls="vs-lieu-som"><span></span>'
+    var L = document.createElement('div'); L.className = 'vs-lieu';
+    L.innerHTML = '<button type="button" aria-expanded="false" aria-controls="vs-lieu-som"><span>Sommaire</span>'
       + '<svg viewBox="0 0 12 8" width="12" height="8" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button>'
       + '<nav id="vs-lieu-som" aria-label="Sommaire" hidden></nav>';
     var B = L.firstChild, N = L.lastChild, nom = B.firstChild;
@@ -38,7 +38,7 @@
     N.addEventListener('click', function (e) { if (e.target.closest('a')) ouvre(false); });
     document.addEventListener('click', function (e) { if (!N.hidden && !L.contains(e.target)) ouvre(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !N.hidden) { ouvre(false); B.focus(); } });
-    lieu = function (t) { L.hidden = !t; if (t) nom.textContent = t.textContent; else ouvre(false); };
+    lieu = function (t) { nom.textContent = t ? t.textContent : 'Sommaire'; };
   })();
   function marque() {
     /* le dernier titre passé sous le haut de l'écran ; avant le premier,

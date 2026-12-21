@@ -9,6 +9,8 @@
      autre version du site.
    · /saints/images/<image> : les images, rangées dans vies/images/ ; leur
      nom porte leur empreinte, elles se gardent un an.
+   · /saints/noms.json : les noms, pour la loupe de toutes les pages
+     (commun/saints.js).
    · /plan-saints.xml : les adresses des vies, pour les moteurs de recherche.
    Quand le coffre n'a pas un contenu ou ne répond pas, la copie de la
    dernière fabrication (/vies/) prend le relais. Le réseau de Netlify garde
@@ -80,6 +82,10 @@ export default async (req, context) => {
   if (p === '/plan-saints.xml') {
     const t = await duCoffre('vies/plan.xml') || await duSite(req, '/vies/plan.xml');
     return t ? rend(req, t, 'application/xml; charset=utf-8') : context.next();
+  }
+  if (p === '/saints/noms.json') {
+    const t = await duCoffre('vies/noms.json') || await duSite(req, '/vies/noms.json');
+    return rend(req, t || '[]', 'application/json; charset=utf-8');
   }
   const liste = p === '/saints.html' || p === '/saints', m = new RegExp('^/saints/(' + NOM + ')(?:\\.html)?$').exec(p);
   if (!liste && !m) return context.next();

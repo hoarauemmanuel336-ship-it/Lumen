@@ -90,12 +90,14 @@ const CONVERSATION = ['stockage', 'versets', 'ia-outils', 'question'];
 /* La suppression du compte (commun/compte.js) se pose sur chaque page,
    sous « Déconnexion » de « Mon compte ». */
 const COMPTE = ['compte'];
+/* Les saints dans la loupe de la barre du haut, sur toutes les pages. */
+const LOUPE = ['saints'];
 const COMMUN_JS_PAGES = {
-  'etude.html': [...CONVERSATION, ...COMPTE, 'cadre'],
-  'bible.html': [...CONVERSATION, ...COMPTE],
-  'memoriser.html': ['choix-verset', ...CONVERSATION, ...COMPTE],
-  'index.html': [...CONVERSATION, ...COMPTE],
-  'saints.html': [...CONVERSATION, ...COMPTE],
+  'etude.html': [...CONVERSATION, ...COMPTE, ...LOUPE, 'cadre'],
+  'bible.html': [...CONVERSATION, ...COMPTE, ...LOUPE],
+  'memoriser.html': ['choix-verset', ...CONVERSATION, ...COMPTE, ...LOUPE],
+  'index.html': [...CONVERSATION, ...COMPTE, ...LOUPE],
+  'saints.html': [...CONVERSATION, ...COMPTE, ...LOUPE],
 };
 function communJS(page) {
   return (COMMUN_JS_PAGES[page] || []).map(nom => {
@@ -147,7 +149,7 @@ const UI = {
     notfound_text: "Cette page n'existe pas.",
     site_desc_home: "La Bible en deux traductions françaises, un parcours de cours pour découvrir la foi catholique, une méditation chaque jour et un outil pour apprendre les versets par cœur.",
     t_home: 'Lumen Veritatis · La foi catholique, la Bible et la méditation du jour', t_404: 'Page introuvable · Lumen Veritatis',
-    search_placeholder: 'Rechercher…', search_empty: 'Aucune référence reconnue dans',
+    search_placeholder: 'Rechercher…', search_empty: 'Rien trouvé pour',
   }
 };
 
@@ -878,11 +880,13 @@ const RECH_JS = `(function(){
   function chercher(q){
     kidx=-1;
     /* champ vide : comment écrire une ou plusieurs références */
-    if(!String(q||'').trim()){res.innerHTML='<div class="rech-msg rech-aide"><div class="ra-l"><span>Un verset</span><b>Jean 3:16</b></div><div class="ra-l"><span>Une suite de versets</span><b>Jean 3:16-18</b></div><div class="ra-l"><span>Des versets du même chapitre</span><b>Jean 3:16, 18</b></div><div class="ra-l"><span>Plusieurs références</span><b>Jean 3:16 ; Romains 8:28</b></div></div>';return;}
+    if(!String(q||'').trim()){res.innerHTML='<div class="rech-msg rech-aide"><div class="ra-l"><span>Un verset</span><b>Jean 3:16</b></div><div class="ra-l"><span>Une suite de versets</span><b>Jean 3:16-18</b></div><div class="ra-l"><span>Des versets du même chapitre</span><b>Jean 3:16, 18</b></div><div class="ra-l"><span>Plusieurs références</span><b>Jean 3:16 ; Romains 8:28</b></div><div class="ra-l"><span>Un saint</span><b>Jeanne d’Arc</b></div></div>';return;}
     var bib=brefItem(q);
     /* le texte tapé est échappé avant d'entrer dans la page */
     var qe=String(q).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});
-    res.innerHTML=bib||('<div class="rech-msg">'+L.empty+' « '+qe+' ».</div>');
+    /* puis les vies des saints (commun/saints.js) */
+    var saints=lvSaintsCherche(q).map(function(x){return '<a class="rech-item" href="'+x.href+'"><div class="rech-titre">'+x.nom+'</div><div class="rech-qui">'+x.qui+'</div></a>';}).join('');
+    res.innerHTML=(bib+saints)||('<div class="rech-msg">'+L.empty+' « '+qe+' ».</div>');
   }
   function prep(){charge=!!window.LUMEN_BIBLE;}
   var attentes=[];
@@ -895,7 +899,7 @@ const RECH_JS = `(function(){
     sc.onerror=function(){enCours=false;attentes.length=0;res.innerHTML='<div class="rech-msg">La recherche est momentanément indisponible.</div>';};
     document.body.appendChild(sc);
   }
-  function ouvre(){overlay.classList.add('ouvert');document.body.style.overflow='hidden';if(!charge)res.innerHTML='';setTimeout(function(){champ.focus();},40);chargerPuis(function(){chercher(champ.value);});}
+  function ouvre(){overlay.classList.add('ouvert');document.body.style.overflow='hidden';if(!charge)res.innerHTML='';setTimeout(function(){champ.focus();},40);lvSaintsCharge(function(){if(charge&&champ.value)chercher(champ.value);});chargerPuis(function(){chercher(champ.value);});}
   function ferme(){overlay.classList.remove('ouvert');document.body.style.overflow='';}
   ouvrir.addEventListener('click',ouvre);
   ouvrir.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();ouvre();}});
@@ -1254,6 +1258,8 @@ if (VIES) {
     chemin: '/saints.html', main: VIES.liste
   }));
   for (const v of VIES.pages) ecrire(`vies/v-${v.slug}.json`, JSON.stringify({ titre: v.titre, description: v.description, chemin: v.chemin, main: v.main }));
+  /* les noms, pour la loupe de toutes les pages (commun/saints.js) */
+  ecrire('vies/noms.json', JSON.stringify(VIES.noms));
   ecrire('vies/plan.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + ['/saints.html', ...VIES.pages.map(v => v.chemin)].map(a => `  <url><loc>${ADRESSE}${a}</loc></url>`).join('\n') + '\n</urlset>\n');
   console.log('Saints : ' + VIES.pages.length + ' vies');

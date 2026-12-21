@@ -1,5 +1,6 @@
 ---
 nom: Saint Augustin
+aussi: Augustin d'Hippone
 qualite: évêque d'Hippone et docteur de l'Église
 dates: 354-430
 fete: 08-28

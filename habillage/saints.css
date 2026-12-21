@@ -9,29 +9,19 @@
 html body :is(.st,.vs) sup{font-size:.62em;line-height:0}
 
 /* ── LA LISTE ──
-   Sur ordinateur, le saint du jour à gauche, qui reste en vue, et à droite
-   les saints de l'époque choisie. Sur page étroite et téléphone, le saint du
-   jour en haut, puis la recherche, puis l'époque entre ‹ et ›. */
-html body .st{max-width:1136px;margin:0 auto;padding:52px 0 24px;font-family:var(--h-ui)}
-html body .st-tete{display:flex;align-items:center;justify-content:space-between;gap:60px;margin:0 0 30px}
-html body .st h1{margin:0;font-family:var(--h-titre);font-weight:400;font-size:54px;line-height:1.1;color:var(--h-t1)}
-/* la même barre que « Aller à… » sur la page Bible (Emmanuel : la recherche
-   doit être constante avec le reste du site) ; sans bouton, la liste se
-   réduisant pendant qu'on écrit */
-html:root body .st-cherche{flex:0 1 440px;min-width:0;height:56px;box-sizing:border-box;margin:0;padding:0 20px 0 50px;border:1px solid var(--h-l2);border-radius:17px;outline:none;-webkit-appearance:none;appearance:none;
-  background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-opacity='.42' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") no-repeat left 20px center/17px 17px;
-  font-family:var(--h-ui);font-size:18px;color:#fff;transition:border-color .25s}
-html:root body .st-cherche:hover{border-color:var(--h-l3)}
-html:root body .st-cherche:focus{border-color:var(--h-or)}
-html body .st-cherche::placeholder{color:var(--h-t3);opacity:1}
-html body .st-cherche::-webkit-search-cancel-button{-webkit-appearance:none}
-
-html body .st-corps{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:72px;align-items:start}
-html body .st-epoques{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin:0 0 46px;border-bottom:1px solid var(--h-l2)}
+   Sur ordinateur, les époques en tête, puis le saint du jour à gauche, qui
+   reste en vue, et à droite les saints de l'époque choisie. Sur page étroite
+   et téléphone, le saint du jour, puis l'époque entre ‹ et ›. La page
+   commence sans titre à l'écran, la barre du haut disant déjà « Saints »
+   (Emmanuel) : le titre reste pour les lecteurs d'écran et les moteurs.
+   Pas de champ de recherche non plus : la loupe de la barre du haut trouve
+   les saints (Emmanuel). */
+html body .st{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:72px;align-items:start;max-width:1136px;margin:0 auto;padding:30px 0 24px;font-family:var(--h-ui)}
+html body .st-epoques{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin:0 0 40px;border-bottom:1px solid var(--h-l2)}
 html body .st-epoques button{min-height:48px;margin:0 0 -1px;padding:0;border:0;border-bottom:1px solid transparent;border-radius:0;background:none;font-family:var(--h-ui);font-size:19px;color:var(--h-t2);cursor:pointer;transition:color .25s}
 html body .st-epoques button:is(:hover,:focus-visible){color:#fff;outline:none}
 html body .st-epoques button[aria-pressed=true]{color:var(--h-or);border-bottom-color:var(--h-or)}
-html body .st :is(h2,button,.st-tour-nom,.st-etiq) sup{font-size:.62em;line-height:0}
+html body .st :is(button,.st-tour-nom,.st-etiq) sup{font-size:.62em;line-height:0}
 html body .st-tour{display:none}
 
 /* le saint du jour garde dès le départ la place de sa notice repliée :
@@ -60,12 +50,9 @@ html body .st-credit a{color:inherit;text-decoration:none}
 html body .st-credit a:hover{color:var(--h-t2)}
 
 html body .st-liste{grid-column:2;grid-row:2;min-width:0}
-html body .st-rien{margin:0;font-size:19px;color:var(--h-t3)}
-/* l'époque affichée se lit déjà dans les choix du dessus : son titre ne se
-   montre que pendant une recherche, qui réunit plusieurs époques */
-html body .st-epoque h2{margin:34px 0 0;padding:0 0 11px;font-family:var(--h-titre);font-weight:500;font-size:26px;line-height:1.2;color:#fff;background:linear-gradient(90deg,var(--h-l3),transparent) left bottom/100% 1px no-repeat}
-html body .st-epoque:first-of-type h2{margin-top:0}
-html body .st:not(.cherche) .st-epoque h2{position:absolute;width:1px;height:1px;margin:0;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* l'époque affichée se lit déjà dans les choix : son titre reste pour les
+   lecteurs d'écran et les moteurs */
+html body .st-epoque h2{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 html body .st-epoque ul{margin:0;padding:0;list-style:none}
 html body .st-l{display:grid;grid-template-columns:minmax(0,1fr) 60px;gap:18px;align-items:center;min-height:94px;box-sizing:border-box;padding:9px 0;border-bottom:1px solid var(--h-l1);color:inherit;text-decoration:none}
 html body .st-l img{display:block;width:60px;height:74px;object-fit:cover}
@@ -76,17 +63,10 @@ html body .st-l:focus-visible{outline:none}
 html body .st-l-q{display:block;margin-top:3px;font-size:calc(16px*var(--lvz,1));line-height:1.3;color:var(--h-t3)}
 
 @media(max-width:900px){
-  html body .st{padding:26px 0 8px}
-  /* la recherche passe sous le saint du jour : l'en-tête et le corps
-     s'effacent, leurs morceaux se rangent ensemble */
-  html body .st{display:flex;flex-direction:column}
-  html body :is(.st-tete,.st-corps){display:contents}
-  html body .st h1{order:1;font-size:38px;margin:0 0 24px}
-  html body .st-jour{order:2;position:static;min-height:222px}
-  html:root body .st-cherche{order:3;flex:none;width:100%;margin:28px 0 10px}
+  html body .st{display:block;padding:20px 0 8px}
   html body .st-epoques{display:none}
-  html body .st-tour{order:4;display:flex;align-items:center;margin:0 0 4px}
-  html body .st-liste{order:5}
+  html body .st-jour{position:static;min-height:222px}
+  html body .st-tour{display:flex;align-items:center;margin:20px 0 4px}
   html body .st-tour button{flex:none;width:44px;height:58px;padding:0;border:0;background:none;font-family:var(--h-ui);font-size:26px;color:var(--h-or);text-align:left;cursor:pointer}
   html body .st-tour button:last-child{text-align:right}
   html body .st-tour-nom{flex:1;min-width:0;text-align:center;text-wrap:balance;font-family:var(--h-titre);font-weight:500;font-size:25px;line-height:1.12;color:#fff}
@@ -169,21 +149,27 @@ html body .vs-suite a{color:var(--h-t2);text-decoration:none;transition:color .2
 html body .vs-suite a:hover{color:var(--h-or)}
 html body .vs-suite .vs-apres{margin-left:auto;text-align:right}
 
-/* page étroite (téléphone, tablette, petite fenêtre) : le sommaire vient sous
-   le nom, avec ses seules parties, et l'on descend dans le texte */
-@media(max-width:1180px){
-  html body .vs-longue{display:flex;flex-direction:column;align-items:stretch;gap:0;max-width:820px}
-  html body .vs-longue .vs-page{display:contents}
-  html body .vs-longue .vs-retour{align-self:flex-start}
-  html body .vs-som{order:1;position:static;max-height:none;margin:26px 0 4px}
-  html body .vs-longue .vs-corps{order:2}
-  html body .vs-longue .vs-suite{order:3}
+/* Sur ordinateur, le sommaire est toujours à gauche, même quand la fenêtre
+   ou l'agrandissement du navigateur laisse moins de place (Emmanuel : « sur
+   pc c'est censé être comme Grokipedia ») : ses marges et les images se
+   resserrent alors. */
+@media(max-width:1300px) and (not (pointer:coarse)){
+  html body .vs-longue{grid-template-columns:minmax(136px,176px) minmax(0,1fr);gap:28px}
+  html body .vs-longue :is(.vs-img,.vs-image){width:210px;margin-left:24px}
+  html body .vs-longue .vs-som{font-size:14px}
+}
+/* Téléphone, tablette et toute petite fenêtre : pas de sommaire dans la page,
+   ni sous le nom du saint (Emmanuel) ; la ligne sous la barre du haut l'ouvre
+   (pages/saint-vie.js), et le haut de la page lui garde sa place. */
+@media(max-width:899px),(max-width:1180px) and (pointer:coarse){
+  html body .vs-longue{display:block;max-width:820px;padding-top:62px}
+  html body .vs-som{display:none}
 }
 
-/* la ligne qui dit où l'on est, sur page étroite et téléphone (pages/saint-vie.js) */
+/* la ligne qui dit où l'on est, sur téléphone, tablette et toute petite fenêtre (pages/saint-vie.js) */
 html body .vs-lieu{display:none}
-@media(max-width:1180px){
-  html body .vs-lieu:not([hidden]){display:block;position:absolute;top:100%;left:0;right:0;background:#000;border-bottom:1px solid var(--h-l1);font-family:var(--h-ui)}
+@media(max-width:899px),(max-width:1180px) and (pointer:coarse){
+  html body .vs-lieu{display:block;position:absolute;top:100%;left:0;right:0;background:#000;border-bottom:1px solid var(--h-l1);font-family:var(--h-ui)}
   html body .vs-lieu button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:42px;padding:6px 32px;border:0;background:none;color:var(--h-or);font:inherit;font-size:16px;line-height:1.25;text-align:left;cursor:pointer}
   html body .vs-lieu button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   html body .vs-lieu button svg{flex:none;transition:transform .25s}
@@ -199,6 +185,7 @@ html body .vs-lieu{display:none}
 }
 @media(max-width:720px){
   html body .vs{padding-top:14px}
+  html body .vs-longue{padding-top:54px}
   html body .vs h1{font-size:34px;margin-top:20px}
   html body .vs :is(.vs-img,.vs .vs-image,.vs-image){float:none;width:auto;margin:0 0 26px}
   /* la largeur se calcule des proportions de l'image (--r) : sa place est

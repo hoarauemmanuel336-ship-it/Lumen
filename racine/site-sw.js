@@ -58,7 +58,7 @@ function genre(url, req) {
        version envoyée au coffre, et hors ligne celle déjà ouverte. */
     if (p.indexOf('/parcours/') === 0 && p.indexOf('/parcours/cours/') !== 0) return 'page';
     if (p.indexOf('/bible-data/') === 0 || p.indexOf('/bible-data-seraphin/') === 0) return 'bible';
-    if (p === '/recherche-fr.js' || p.indexOf('/liturgie/') === 0 || p === '/manifest.webmanifest' ||
+    if (p === '/recherche-fr.js' || p === '/saints/noms.json' || p.indexOf('/liturgie/') === 0 || p === '/manifest.webmanifest' ||
         ((p === '/lumen-app.js' || p === '/bible-panneau.js') && !url.search)) return 'frais';
     if (p.indexOf('/js/') === 0 || p === '/lumen-app.js' || p === '/bible-panneau.js' ||
         p.indexOf('/icones/') === 0 || p.indexOf('/saints/images/') === 0 || p.indexOf('/polices/') === 0 || p.indexOf('/polices-cours/') === 0) return 'fixe';

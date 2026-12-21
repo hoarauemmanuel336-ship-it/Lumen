@@ -469,7 +469,7 @@ html body .an-j:focus-visible{outline:none;color:var(--h-or)}
 @media(hover:hover){html body .an-j:hover{color:var(--h-or)}}
 html body .an-j.an-f span{color:var(--h-or);font-weight:600}
 /* le jour choisi dans le calendrier : sa case légèrement éclairée de crème,
-   sans cadre, et ce qu'il est, sous la grille */
+   sans cadre, et ce qu'il est, à côté de la grille (dessous sur téléphone) */
 html body .an-j.an-choisi{background:rgba(230,208,160,.12);border-radius:6px}
 html body .an-j.an-choisi span{color:var(--h-or)}
 /* le jour affiché sur l'accueil (aujourd'hui) : son numéro en noir sur une
@@ -487,6 +487,26 @@ html body .an-jour-m .lit-coul{margin-right:7px}
 @media(max-width:720px){
   html body .an-col{padding:64px 18px 64px}
 }
+/* Sur ordinateur, le calendrier se voit d'un coup, sans barre de défilement
+   (Emmanuel) : la grille à gauche, le jour touché à droite, sur la même
+   largeur et au même agrandissement que « Les temps ». La grille prend la hauteur qui reste dans l'écran et garde six
+   rangées tous les mois : elle ne change pas de taille d'un mois à l'autre.
+   Un jour aux saints nombreux défile dans sa colonne, jamais la page. */
+@media(min-width:721px){
+  html body .an-col{padding-bottom:24px}
+  html body .an-vue.cal .an-col{display:flex;flex-direction:column;height:100%;min-height:400px;box-sizing:border-box}
+  html body .an-vue.cal .an-corps{flex:1;min-height:0}
+  html body .an-cal{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);column-gap:44px;max-width:none;height:100%;margin:0}
+  html body .an-mois{grid-column:1;margin:0 0 8px}
+  html body .an-grille{grid-column:1;grid-row:2;grid-template-rows:auto repeat(6,minmax(0,1fr));height:100%;max-height:440px;margin:0}
+  html body :is(.an-j,.an-vide){aspect-ratio:auto;min-height:0}
+  html body .an-jour{grid-column:2;grid-row:1/-1;min-height:0;max-height:100%;overflow-y:auto;scrollbar-width:none;margin:0;padding:12px 0 0;border:0}
+  html body .an-jour::-webkit-scrollbar{display:none}
+  html body .an-jour:empty{display:block}
+  html body .an-jour:empty::before{content:'Touchez un jour pour voir ce que l’Église y célèbre.';font-family:var(--h-ui);font-size:16px;color:var(--h-t3)}
+}
+/* « Les temps » tient aussi d'un coup dans un écran bas */
+@media(min-width:721px) and (max-height:860px){html body .an-col{padding-top:40px}html body .an-tps{margin-top:12px}html body .an-tb{padding-top:4px;padding-bottom:4px}}
 
 /* ── le saint ou la fête du jour : l'image à gauche, la notice à côté ;
    sur téléphone, l'image au-dessus. Le crédit de l'image, en petit,
@@ -753,13 +773,15 @@ html body :is(.an-plus,.saint-plus) u{text-decoration:none;color:var(--h-or)}
 
 /* ── SUR ORDINATEUR, CE QUI S'OUVRE SE LIT À LA TAILLE VOULUE POUR CHAQUE CHOIX ──
    La base est 110 % (la page). Les lectures de la messe, l'office du moment,
-   l'Angélus, le chapelet et l'année liturgique restent à 110 %. Ce qui s'ouvre depuis « Aujourd'hui dans
-   l'Église » et le psautier passent à
+   l'Angélus et le chapelet restent à 110 %. Ce qui s'ouvre depuis « Aujourd'hui dans
+   l'Église », le psautier et l'année liturgique, ses deux onglets ensemble
+   (Emmanuel : « augmente 20 pour cent », « la page d'accueil c'est
+   l'accueil, chacun a sa nature »), passent à
    133 % (110 × 1,209), et la page « Liturgie des Heures » est à 133 %
    (Emmanuel : « 133 aujourd'hui dans l'Église, 133 prière des heures sauf
    office du moment qui est à 110 », dit de ce qui s'ouvre quand on clique). */
 @media(min-width:721px) and (not (pointer:coarse)){
-  html body .lect-vue.grand{zoom:1.209}
+  html body :is(.lect-vue.grand,.an-vue){zoom:1.209}
 }
 
 /* sur téléphone, les temps passent en rangée qui glisse, au-dessus du texte */

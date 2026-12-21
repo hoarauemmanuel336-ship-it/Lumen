@@ -104,7 +104,7 @@ const ABSENCES_VOULUES = {
   'memoriser.html': ['lit'],
   /* les gabarits des saints reçoivent leur contenu du serveur */
   'gabarits/saint.html': ['vs-som'],
-  'gabarits/saints.html': ['st-jour', 'st-cherche', 'st-rien'],
+  'gabarits/saints.html': ['st-jour'],
 };
 function controleIds(nom, html, alertes) {
   let m;

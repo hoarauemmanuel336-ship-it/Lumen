@@ -1,5 +1,6 @@
 ---
 nom: Saint Jean
+aussi: Jean l'évangéliste, saint Jean l'apôtre
 qualite: apôtre et évangéliste
 dates: mort vers l'an 100, à Éphèse, selon la tradition
 fete: 12-27

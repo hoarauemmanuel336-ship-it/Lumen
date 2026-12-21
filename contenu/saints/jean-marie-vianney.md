@@ -1,5 +1,6 @@
 ---
 nom: Saint Jean-Marie Vianney
+aussi: le curé d'Ars, Jean-Marie Vianney
 qualite: curé d'Ars
 dates: 1786-1859
 fete: 08-04

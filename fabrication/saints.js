@@ -1,7 +1,7 @@
 /* ── LES SAINTS ──
    Lit les vies écrites dans contenu/saints/ (un fichier par saint, voir
    documentation/saints.md, « Les vies des saints ») et rend de quoi faire la
-   liste (/saints.html) et la page de chaque saint (/saints/<nom>.html) :
+   liste (/saints.html) et la page de chaque saint (/saints/<nom>.html), et les noms que cherche la loupe :
    build-bi.js en écrit le contenu dans site/vies/, que le robot du site
    range dans le coffre, et le serveur le pose dans le gabarit de la page
    (netlify/edge-functions/vies.js). Chaque vie est ainsi une vraie page,
@@ -119,20 +119,16 @@ module.exports = function saints(bible) {
      recherche ; pages/saints.js n'en montre qu'une. */
   const epoques = EPOQUES.map(([cle, titre]) => ({ cle, titre: exposants(titre), vies: vies.filter(v => v.periode === cle) })).filter(e => e.vies.length);
   const liste = `<div class="vue st">
-    <div class="st-tete"><h1>Les saints</h1>
-      <input class="st-cherche" id="st-cherche" type="search" placeholder="Chercher un saint" aria-label="Chercher un saint par son nom" autocomplete="off" spellcheck="false"></div>
-    <div class="st-corps">
-      <section class="st-jour" id="st-jour"></section>
+      <h1 class="titre-cache">Les saints</h1>
       <div class="st-epoques" role="group" aria-label="Choisir une époque">${epoques.map(e => `<button type="button" data-e="${e.cle}">${e.titre}</button>`).join('')}</div>
+      <section class="st-jour" id="st-jour"></section>
       <div class="st-tour"><button type="button" data-pas="-1" aria-label="Époque précédente">‹</button><span class="st-tour-nom" aria-live="polite"></span><button type="button" data-pas="1" aria-label="Époque suivante">›</button></div>
       <div class="st-liste">
-        <p class="st-rien" id="st-rien" hidden>Aucun saint de ce nom ici pour l’instant.</p>
         ${epoques.map(e => `<section class="st-epoque" data-e="${e.cle}"><h2>${e.titre}</h2><ul>${e.vies.map(v =>
         `<li><a class="st-l" href="/saints/${v.slug}.html"><span><span class="st-l-nom">${esc(typo(v.nom))}${CHEV}</span>`
         + `<span class="st-l-q">${enHTML(v.qualite[0].toUpperCase() + v.qualite.slice(1))}, ${exposants(v.feteDite.replace(' ', NB))}</span></span>`
         + `<img src="${v.vignette.src}" alt="" width="60" height="74" loading="lazy"></a></li>`).join('')}</ul></section>`).join('')}
       </div>
-    </div>
   </div>
   <script>window.LV_VIES=${JSON.stringify(vies.map(v => ({
     s: v.slug, n: typo(v.nom), f: v.fete, r: typo(v.resume), v: v.vignette.src, g: v.img.src, e: v.periode,
@@ -162,7 +158,9 @@ ${v.html}
   </article>`,
     };
   });
-  return { liste, pages };
+  /* slug, nom, qui il était, autres noms sous lesquels on le cherche */
+  const noms = vies.map(v => [v.slug, esc(typo(v.nom)), enHTML(v.qualite[0].toUpperCase() + v.qualite.slice(1)) + ', ' + enHTML(v.dates), v.aussi || '']);
+  return { liste, pages, noms };
 };
 
 module.exports.mesureJPEG = mesureJPEG;

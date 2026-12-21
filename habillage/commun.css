@@ -351,6 +351,10 @@ html body .rech-item{padding:14px 16px;border:0;border-radius:0;transition:backg
 html:root body:not(#_) :is(.rech-item+.rech-item,#brech-res .b-r+.b-r){border-top:1px solid var(--h-l1)}
 html body .rech-item:hover,html body .rech-item.kact{padding-left:16px;background:var(--h-s3)}
 html body .rech-titre{font-family:var(--h-titre);font-size:22px}
+/* un saint trouvé par la loupe (commun/saints.js) : qui il était, sous son
+   nom, la même ligne dans la barre commune, la Bible et Mémoriser */
+html:root body:not(#_) .rech-qui{display:block;flex-basis:100%;margin-top:3px;font-family:var(--h-ui);font-size:15px;line-height:1.3;letter-spacing:0;color:var(--h-t3)}
+html body .rech-qui sup{font-size:.62em;line-height:0}
 @media(max-width:720px){
   html body .rech-overlay .rech-boite{margin:12px 10px 0;max-height:calc(100% - 24px - var(--lv-bas,0px))}
   html body #rech-champ{font-size:23px}

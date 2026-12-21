@@ -1,5 +1,6 @@
 ---
 nom: Saint Martin
+aussi: Martin de Tours
 qualite: évêque de Tours
 dates: vers 316-397
 fete: 11-11

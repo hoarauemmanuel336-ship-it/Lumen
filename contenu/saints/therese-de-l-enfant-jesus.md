@@ -1,5 +1,6 @@
 ---
 nom: Sainte Thérèse de l'Enfant-Jésus
+aussi: Thérèse de Lisieux, la petite Thérèse
 qualite: carmélite et docteur de l'Église
 dates: 1873-1897
 fete: 10-01
