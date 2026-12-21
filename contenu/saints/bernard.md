@@ -18,7 +18,7 @@ fiche: Vie religieuse | Moine à Cîteaux, puis abbé de Clairvaux à partir de 
 fiche: Œuvres | *De l'amour de Dieu*, les *Sermons sur le Cantique*, *De la considération*, des homélies sur la Vierge, des centaines de lettres
 fiche: Canonisation | 18 janvier 1174, par Alexandre III
 fiche: Docteur de l'Église | 1830, par Pie VIII
-fiche: Reliques | À la cathédrale de Troyes
+fiche: Reliques | Son crâne à la cathédrale de Troyes, d'autres restes dispersés
 fiche: Fête | 20 août
 fiche: Sur les images | L'habit blanc et la crosse d'abbé, une mitre posée à terre ou à côté de lui, un chien blanc, un démon enchaîné, les instruments de la Passion, la Vierge qui lui apparaît
 ---
@@ -108,7 +108,7 @@ Il part de très bas, de ce que chacun trouve en soi. L'homme s'aime d'abord lui
 
 ### Le Cantique des Cantiques
 
-En 1135, il commence à commenter à ses moines le Cantique des Cantiques. C'est un poème d'amour, le plus brûlant de la Bible, où un homme et une femme se cherchent, se perdent et se retrouvent. Il s'ouvre ainsi : *« Qu'il m'embrasse des baisers de sa bouche ! »* **Cantique des cantiques 1:2** Les Juifs y lisaient l'amour de Dieu pour son peuple, et les chrétiens celui du Christ pour l'Église. Bernard y lit aussi l'histoire de chaque âme. Dieu l'aime comme un époux, et attend d'elle un amour libre. « J'aime parce que j'aime, dit-il ; j'aime pour aimer. » L'amour n'a pas besoin d'autre raison.
+Vers 1135, il commence à commenter à ses moines le Cantique des Cantiques. C'est un poème d'amour, le plus brûlant de la Bible, où un homme et une femme se cherchent, se perdent et se retrouvent. Il s'ouvre ainsi : *« Qu'il m'embrasse des baisers de sa bouche ! »* **Cantique des cantiques 1:2** Les Juifs y lisaient l'amour de Dieu pour son peuple, et les chrétiens celui du Christ pour l'Église. Bernard y lit aussi l'histoire de chaque âme. Dieu l'aime comme un époux, et attend d'elle un amour libre. « J'aime parce que j'aime, dit-il ; j'aime pour aimer. » L'amour n'a pas besoin d'autre raison.
 
 Le serviteur craint les coups et l'ouvrier attend son salaire. L'épouse ne demande que celui qu'elle aime.
 
@@ -120,7 +120,7 @@ Il ramène toujours ses moines à Jésus, à l'enfant de la crèche et à l'homm
 
 ![bernard-lippi.jpg | Bernard écrit, et la Vierge vient à lui. Tableau de Filippino Lippi, vers 1486, église de la Badia, à Florence | - | domaine public | https://commons.wikimedia.org/wiki/File:Bernardo_claraval_filippino_lippi.jpg]
 
-Dès ses premières années d'abbé, pendant une maladie qui l'empêchait de suivre la vie commune, il avait écrit quatre homélies sur l'Annonciation, le moment où l'ange Gabriel demande à Marie d'être la mère de Jésus. Il s'arrête entre la question et la réponse. L'ange attend. Bernard le montre qui attend, et avec lui Adam, Abraham, David et tous les morts, puis tous les vivants, à genoux devant une jeune fille de Nazareth. Dieu a voulu avoir besoin de son accord. Il la supplie de répondre vite. Elle dit enfin : *« Voici la servante du Seigneur ; qu'il m'advienne selon ta parole. »* **Luc 1:38**
+Bernard a écrit quatre homélies sur l'Annonciation, le moment où l'ange Gabriel demande à Marie d'être la mère de Jésus. Il s'arrête entre la question et la réponse. L'ange attend. Bernard le montre qui attend, et avec lui Adam, Abraham, David et tous les morts, puis tous les vivants, à genoux devant une jeune fille de Nazareth. Dieu a voulu avoir besoin de son accord. Il la supplie de répondre vite. Elle dit enfin : *« Voici la servante du Seigneur ; qu'il m'advienne selon ta parole. »* **Luc 1:38**
 
 Dans la même suite d'homélies, il la compare à l'étoile qui guide les marins. Quand monte la tempête, l'orgueil, la colère ou le désespoir, « regarde l'étoile, appelle Marie ». Elle ne prend pas la place de son Fils : elle y conduit. Quand les chanoines de Lyon se mettent à fêter la conception de Marie, il leur écrit pourtant que c'est une nouveauté sans fondement. Il la croit sainte avant sa naissance, mais non dès sa conception. L'Église en a jugé autrement après lui : elle enseigne, par un dogme de 1854, que Marie a été préservée du péché originel dès le premier instant. Dans sa lettre, Bernard s'en remettait au jugement de Rome.
 
@@ -184,7 +184,7 @@ En février 1145, les cardinaux élisent pape un ancien moine de Clairvaux, qui 
 
 Bernard avait déjà soutenu les Templiers, des moines soldats, et croyait qu'un chevalier pouvait servir Dieu par les armes si la cause était juste et le cœur droit. Il voit aussi dans la croisade une occasion offerte aux pécheurs de changer de vie : le pape accorde une grande indulgence à ceux qui se confessent et partent. Elle ne remplace pas le pardon : elle remet la peine qui reste due pour des péchés déjà pardonnés.
 
-Le 31 mars 1146, jour de Pâques, il y a tant de monde à Vézelay que l'église ne suffit pas. On dresse une tribune de bois dans un champ, au pied de la colline. Le roi est auprès de Bernard et porte déjà la croix. Un témoin, le moine Eudes de Deuil, se souvient d'un esprit robuste dans un corps fragile, presque mourant. Quand il a parlé, la foule réclame des croix d'étoffe à coudre sur l'épaule. Il en avait préparé un paquet, et il les sème plus qu'il ne les distribue. Quand il n'y en a plus, il taille des croix dans ses propres vêtements. Aucun mot du discours n'a été conservé.
+Le 31 mars 1146, jour de Pâques, il y a tant de monde à Vézelay que l'église ne suffit pas. On dresse une tribune de bois dans un champ, au pied de la colline. Le roi est auprès de Bernard et porte déjà la croix. Un témoin, le moine Eudes de Deuil, se souvient d'un esprit robuste dans un corps fragile, presque mourant. Quand il a parlé, la foule réclame des croix d'étoffe à coudre sur l'épaule. Il en avait préparé un paquet, et il les sème plus qu'il ne les distribue. Quand il n'y en a plus, il taille des croix dans ses propres vêtements. De ce qu'il a dit, Eudes ne rapporte pas un mot.
 
 ### Les Juifs du Rhin
 
@@ -202,7 +202,7 @@ Bernard passe de ville en ville, le long du Rhin. Il prêche en latin ou en fran
 
 Les deux armées partent en 1147. Celle de Conrad est taillée en pièces en Asie Mineure, la Turquie d'aujourd'hui. Celle de Louis arrive très diminuée. En juillet 1148, au lieu de marcher vers Édesse, les rois mettent le siège devant Damas, et l'abandonnent au bout de quelques jours. Ils rentrent sans avoir rien gagné, avec des milliers de morts derrière eux.
 
-On s'en prend à celui qui avait promis la victoire et fait des miracles pour l'annoncer. Il répond dans le second livre qu'il envoie au pape. Il ne nie pas le désastre. On avait parlé de succès, écrit-il, et l'on n'a vu que des déroutes. Il avait obéi au pape. Les croisés s'étaient mal conduits. Mais les explications ne lui suffisent pas, et il s'arrête devant les jugements de Dieu, qu'il ne comprend pas. Il choisit finalement la place où il veut se tenir : « J'aime mieux que les hommes murmurent contre moi que contre Dieu. » Les reproches qu'on fait à Dieu, il les prendra sur lui, comme un bouclier.
+On s'en prend à celui qui avait promis la victoire et fait des miracles pour l'annoncer. Il répond dans le second livre qu'il envoie au pape. Il ne nie pas le désastre. On avait parlé de succès, écrit-il, et l'on n'a vu que des déroutes. Il avait obéi au pape. Les croisés s'étaient mal conduits. Mais les explications ne lui suffisent pas, et il s'arrête devant les jugements de Dieu, qu'il ne comprend pas. Il choisit finalement la place où il veut se tenir : « J'aime mieux que les hommes murmurent contre nous que contre Dieu. » Les reproches qu'on fait à Dieu, il les prendra sur lui, comme un bouclier.
 
 ## La fin (1150-1153)
 
@@ -220,7 +220,7 @@ Il rentre à Clairvaux pour mourir. En juillet, il apprend la mort d'Eugène. En
 
 Il meurt le 20 août 1153, vers neuf heures du matin. Il a soixante-trois ans environ, et il est abbé depuis trente-huit ans. Les moines l'enterrent devant l'autel de la Vierge. Un recueil cistercien raconte que l'abbé de Cîteaux, craignant que les foules ne troublent le monastère, défendit au mort, au nom de l'obéissance, de faire encore des miracles.
 
-Il n'avait pas fini le Cantique. En dix-huit ans et quatre-vingt-six sermons, il était arrivé au début du troisième chapitre, là où l'épouse, la nuit, cherche celui que son cœur aime.
+Il n'avait pas fini le Cantique. En dix-huit ans environ et quatre-vingt-six sermons, il était arrivé au début du troisième chapitre, là où l'épouse, la nuit, cherche celui que son cœur aime.
 
 ## Après sa mort
 
@@ -230,7 +230,7 @@ Il n'avait pas fini le Cantique. En dix-huit ans et quatre-vingt-six sermons, il
 
 Clairvaux avait alors plus de soixante abbayes filles, fondées ou adoptées de son vivant, jusqu'en Irlande et en Suède. Le pape Alexandre III déclare Bernard saint en 1174. En 1830, Pie VIII lui donne le titre de docteur de l'Église, réservé à ceux dont l'enseignement éclaire tous les chrétiens. Dante, au bout de sa *Divine Comédie*, fait de lui le dernier guide : au sommet du paradis, c'est le vieil abbé qui se tourne vers Marie et la prie pour le poète.
 
-La Révolution a chassé les moines de Clairvaux. L'abbaye est devenue une prison au dix-neuvième siècle, et les reliques de Bernard sont à la cathédrale de Troyes.
+La Révolution a chassé les moines de Clairvaux. L'abbaye est devenue une prison au dix-neuvième siècle, et le crâne de Bernard est gardé à la cathédrale de Troyes.
 
 On lui prête des prières qui ne sont pas de lui. Le « Souvenez-vous, ô très miséricordieuse Vierge Marie » vient d'un texte du quinzième siècle. Un prêtre du dix-septième l'a répandu, et il s'appelait Claude Bernard, d'où sans doute la confusion.
 

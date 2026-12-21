@@ -132,7 +132,7 @@ Son fils a quinze ans. Augustin est effrayé, dit-il, par son intelligence. Il n
 
 ### La fenêtre d'Ostie
 
-![augustin-ostie.jpg | Augustin et Monique, par Ary Scheffer, 1854 | - | domaine public | https://commons.wikimedia.org/wiki/File:Saint_Augustine_and_Saint_Monica.jpg]
+![augustin-ostie.jpg | Saint Augustin et sainte Monique, par Ary Scheffer, 1854, à la National Gallery de Londres | - | domaine public | https://commons.wikimedia.org/wiki/File:Saint_Augustine_and_Saint_Monica.jpg]
 
 Ils veulent rentrer en Afrique et attendent un bateau à Ostie, le port de Rome. Un jour, Monique et Augustin sont seuls, accoudés à une fenêtre qui donne sur un jardin. Ils se demandent ce que peut être la vie éternelle des saints. Ils passent en revue tout ce qui existe, les choses de la terre, le ciel, le soleil et les étoiles, puis leurs propres âmes, et ils continuent de monter. Et pendant qu'ils parlent de cette vie-là et la désirent, ils la touchent un peu, « d'un élan entier du cœur ». Puis ils soupirent et reviennent au bruit de leurs paroles, qui commencent et qui finissent.
 
@@ -158,9 +158,9 @@ Il demande quelques mois pour étudier la Bible. Valérius, un Grec qui parle ma
 
 ### La maison de l'évêque
 
-Il vit avec ses prêtres dans une seule maison, et personne n'y possède rien. On mange des légumes, de la viande pour les malades et les invités, et l'on boit un peu de vin. Les cuillères sont en argent, la vaisselle est en terre, en bois ou en marbre. Il a fait écrire sur la table deux vers : celui qui aime déchirer la vie des absents doit savoir que cette table n'est pas pour lui. Possidius a vu un jour des évêques l'oublier. Augustin leur dit qu'il fallait effacer les vers, ou qu'il se lèverait au milieu du repas pour aller dans sa chambre.
+Il vit avec ses prêtres dans une seule maison, et personne n'y possède rien. On y boit un peu de vin. Les cuillères sont en argent, la vaisselle est en terre, en bois ou en marbre, par choix et non par pauvreté. Il a fait écrire sur la table deux vers : celui qui aime déchirer la vie des absents doit savoir que cette table n'est pas pour lui. Possidius a vu un jour des évêques l'oublier. Augustin leur dit qu'il fallait effacer les vers, ou qu'il se lèverait au milieu du repas pour aller dans sa chambre.
 
-Le matin, et parfois toute la journée, il juge les procès, car les gens préféraient l'arbitrage de l'évêque à celui des tribunaux. Il visite les orphelins et les veuves, écrit aux puissants pour les prisonniers. Quand l'argent manque, il fait fondre des vases sacrés pour racheter des captifs. Il prêche plusieurs fois par semaine, souvent sans notes, à des pêcheurs et des dockers qui applaudissent, discutent et parfois s'ennuient. Des secrétaires prennent ses paroles au vol. À l'anniversaire de son ordination, il leur dit : « Pour vous je suis évêque, avec vous je suis chrétien. » Le premier mot lui fait peur, ajoute-t-il, et le second le console.
+Des chrétiens et des gens de toute croyance lui demandent de juger leurs procès, et il écoute chaque affaire avec soin, parfois toute la journée, sans manger. Il aimait le mot d'un homme qui préférait juger des inconnus plutôt que des amis : parmi des inconnus, on pouvait se faire un ami de celui à qui l'on donnait raison. Il visite les orphelins et les veuves, écrit aux puissants pour les prisonniers. Quand l'argent manque, il fait fondre des vases sacrés pour racheter des captifs. Il prêche plusieurs fois par semaine, souvent sans notes, à des pêcheurs et des dockers qui applaudissent, discutent et parfois s'ennuient. Des secrétaires prennent ses paroles au vol. Il leur dit dans un sermon : « Pour vous je suis évêque, avec vous je suis chrétien. » Le premier mot lui fait peur, ajoute-t-il, et le second le console.
 
 La nuit, il dicte. On a gardé de lui des centaines de sermons et de lettres, et une centaine d'ouvrages.
 
@@ -172,7 +172,7 @@ C'est là, vers 397, qu'il commence *Les Confessions*. Arrivé à la mort de sa 
 
 ### Les donatistes
 
-En Afrique, une grande partie des chrétiens vivent séparés de l'Église depuis près d'un siècle. Pendant une persécution, des évêques avaient livré les livres saints pour sauver leur vie. Les donatistes, du nom de Donat, un de leurs chefs, estiment que les sacrements donnés par ces hommes et par leurs successeurs ne valent rien, et ils rebaptisent ceux qui viennent à eux. À Hippone, ils sont les plus nombreux.
+En Afrique, une grande partie des chrétiens vivent séparés de l'Église depuis près d'un siècle. Pendant une persécution, des évêques avaient livré les livres saints pour sauver leur vie. Les donatistes, du nom de Donat, un de leurs chefs, estiment que les sacrements donnés par ces hommes et par leurs successeurs ne valent rien, et ils rebaptisent ceux qui viennent à eux. À Hippone, les catholiques avaient été si peu nombreux qu'un chef donatiste avait pu défendre qu'on cuise leur pain.
 
 Augustin leur répond pendant vingt ans. Quand Pierre baptise, c'est le Christ qui baptise ; quand Judas baptise, c'est encore le Christ. L'Église est un champ où le blé et la mauvaise herbe poussent ensemble jusqu'à la moisson, et personne n'a le droit de la quitter pour rester entre purs. L'Église catholique enseigne toujours cela : un sacrement ne dépend pas de la sainteté du prêtre qui le donne.
 
@@ -182,7 +182,7 @@ Des bandes armées, proches des donatistes, battent des prêtres et leur jettent
 
 Vers 410 arrive en Afrique un moine venu de Bretagne, l'actuelle Grande-Bretagne, Pélage, homme austère et respecté. Il enseigne que l'homme peut éviter le péché par ses propres forces s'il le veut vraiment. Dieu lui a donné la liberté, la Loi et de bons exemples : à lui de s'en servir.
 
-Augustin se souvient du jardin de Milan. Il voulait changer de vie, et il n'arrivait pas à le vouloir tout entier. L'homme naît blessé par le péché du premier homme, répond-il, et il a besoin que Dieu le guérisse, l'aide, et lui donne même de vouloir le bien. Il cite souvent une question de saint Paul : *« Qu'as-tu que tu n'aies reçu ? »* **1 Corinthiens 4:7** C'est ce que l'Église appelle la grâce, l'aide que Dieu donne gratuitement. Elle ne force pas l'homme, elle rend sa volonté libre d'aimer. L'Église a fait sienne cette conviction, sans reprendre toutes ses explications, en particulier les plus dures sur le petit nombre des sauvés. On l'appelle depuis le docteur de la grâce.
+Augustin se souvient du jardin de Milan. Il voulait changer de vie, et il n'arrivait pas à le vouloir tout entier. L'homme naît blessé par le péché du premier homme, répond-il, et il a besoin que Dieu le guérisse, l'aide, et lui donne même de vouloir le bien. Il cite souvent une question de saint Paul : *« Qu'as-tu que tu n'aies reçu ? »* **1 Corinthiens 4:7** C'est ce que l'Église appelle la grâce, l'aide que Dieu donne gratuitement. Elle ne force pas l'homme, elle rend sa volonté libre d'aimer. L'Église a fait sienne cette conviction, sans reprendre toutes ses explications, en particulier sa sévérité sur le sort des enfants morts sans baptême. On l'appelle depuis le docteur de la grâce.
 
 ### *La Cité de Dieu*
 
@@ -204,10 +204,10 @@ Il n'a pas fait de testament. « Pauvre de Dieu, il n'avait rien à léguer », 
 
 ### Ses livres
 
-L'année suivante, les habitants abandonnent la ville, et elle est incendiée. Ses livres ont été sauvés, on ne sait pas bien comment. Aucun auteur de l'Antiquité chrétienne n'a autant marqué l'Église d'Occident. Pendant des siècles, on a appris chez lui à parler de la Trinité, du péché, de la grâce, du temps et de l'amour. Beaucoup de communautés religieuses vivent encore selon la règle qu'on tient de lui. Possidius écrit pourtant qu'on gagnait encore plus à le voir et à l'entendre qu'à le lire.
+Le siège dure en tout près de quatorze mois. Après la mort d'Augustin, les habitants quittent la ville, et les ennemis l'incendient. Malgré la guerre, ses livres nous sont parvenus. Aucun auteur de l'Antiquité chrétienne n'a autant marqué l'Église d'Occident. Pendant des siècles, on a appris chez lui à parler de la Trinité, du péché, de la grâce, du temps et de l'amour. Beaucoup de communautés religieuses vivent encore selon la règle qu'on tient de lui. Possidius écrit pourtant qu'on gagnait encore plus à le voir et à l'entendre qu'à le lire.
 
 ### Sa fête et ses images
 
 Selon une tradition ancienne, son corps a été emporté en Sardaigne, puis à Pavie, dans le nord de l'Italie, où l'on vénère son tombeau. L'Église le fête le 28 août, au lendemain de sainte Monique.
 
-Sur les images, il est en évêque, avec la crosse et la mitre, un livre à la main. Il tient souvent un cœur en flammes, à cause de ce que *Les Confessions* disent du cœur sans repos et du cœur blessé par l'amour de Dieu. Il a mis près de vingt ans à écrire *La Trinité*, où il cherche comment Dieu peut être un seul Dieu en trois personnes, le Père, le Fils et le Saint-Esprit. On le montre donc aussi sur une plage, avec un enfant qui veut vider la mer dans un trou : il aurait compris ainsi qu'il ne ferait pas entrer la Trinité dans sa tête. Cette histoire est une légende du Moyen Âge.
+Sur les images, il est en évêque, avec la crosse et la mitre, un livre à la main. Il tient souvent un cœur en flammes, à cause de ce que *Les Confessions* disent du cœur sans repos et du cœur blessé par l'amour de Dieu. Il a mis au moins quinze ans à écrire *La Trinité*, où il cherche comment Dieu peut être un seul Dieu en trois personnes, le Père, le Fils et le Saint-Esprit. On le montre donc aussi sur une plage, avec un enfant qui veut vider la mer dans un trou : il aurait compris ainsi qu'il ne ferait pas entrer la Trinité dans sa tête. Cette histoire est une légende du Moyen Âge.

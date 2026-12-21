@@ -67,7 +67,7 @@ Jacopo répond le premier : « Que Dieu nous garde, ma très douce fille, de nou
 
 ### La robe blanche et le manteau noir
 
-![catherine-de-sienne-habit.jpg | Saint Dominique et d'autres fondateurs d'ordres apparaissent à Catherine et lui tendent leur habit, par Giovanni di Paolo, peintre de Sienne, vers 1460, au musée de Cleveland | - | CC0 | https://commons.wikimedia.org/wiki/File:Clevelandart_1966.2.jpg]
+![catherine-de-sienne-habit.jpg | Saint Dominique et d'autres fondateurs d'ordres apparaissent à Catherine et lui tendent leur habit, par Giovanni di Paolo, peintre de Sienne, dans les années 1460, au musée de Cleveland | - | CC0 | https://commons.wikimedia.org/wiki/File:Clevelandart_1966.2.jpg]
 
 Il existe à Sienne des femmes qu'on appelle les mantellate, à cause de leur manteau. Elles portent l'habit des dominicains et suivent une règle de prière, mais elles vivent chez elles et sortent librement. On dirait aujourd'hui des laïques consacrées, ou des membres du tiers ordre. Ce sont presque toutes des veuves. Catherine veut être des leurs. Elle a vu en rêve, dit-elle, saint Dominique venir à elle avec cet habit dans les mains.
 
@@ -121,7 +121,7 @@ Alors elle descend. Elle balaie et lave la vaisselle. Un jour, elle tourne la br
 
 ### Le mendiant de San Domenico
 
-![catherine-de-sienne-mendiant.jpg | À droite, Catherine donne un vêtement au mendiant ; à gauche, le Christ le lui montre la nuit suivante. Par Giovanni di Paolo, vers 1460, au musée de Cleveland | - | CC0 | https://commons.wikimedia.org/wiki/File:Clevelandart_1966.3.jpg]
+![catherine-de-sienne-mendiant.jpg | À droite, Catherine donne un vêtement au mendiant ; à gauche, le Christ le lui montre la nuit suivante. Par Giovanni di Paolo, dans les années 1460, au musée de Cleveland | - | CC0 | https://commons.wikimedia.org/wiki/File:Clevelandart_1966.3.jpg]
 
 Son père lui permet de donner aux pauvres tout ce qu'elle veut, et les autres ferment leurs coffres à clé.
 

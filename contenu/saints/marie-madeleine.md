@@ -144,7 +144,7 @@ De nos jours circule une autre histoire, qui fait de Marie Madeleine l'épouse d
 
 ![marie-madeleine-marseille.jpg | L'arrivée de Marie-Madeleine à Marseille, fresque de Giotto et de son atelier à Assise, début du quatorzième siècle | - | domaine public | https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Scenes_from_the_Life_of_Mary_Magdalene_-_Mary_Magdalene%27s_Voyage_to_Marseilles_-_WGA09109.jpg]
 
-Le Moyen Âge a voulu connaître la suite. La version la plus lue est celle de Jacques de Voragine, un religieux dominicain d'Italie qui rassemble, vers 1260, les vies des saints dans un livre appelé la Légende dorée. Il y met ce que l'on racontait de son temps.
+Le Moyen Âge a voulu connaître la suite. La version la plus lue est celle de Jacques de Voragine, un religieux dominicain d'Italie qui rassemble, dans les années 1260, les vies des saints dans un livre appelé la Légende dorée. Il y met ce que l'on racontait de son temps.
 
 Chez lui, Marie est une riche héritière, sœur de Marthe et de Lazare. Quatorze ans après la mort de Jésus, on la jette avec eux et avec un disciple nommé Maximin dans un bateau sans gouvernail, pour qu'ils se noient. Le bateau arrive à Marseille. Quand le peuple vient sacrifier aux idoles, Marie se lève, le visage calme, et se met à parler du Christ. « Il n'est pas surprenant, écrit Jacques, que la bouche qui avait posé de si tendres et si beaux baisers sur les pieds du Sauveur répande plus que d'autres le parfum de la parole de Dieu. »
 

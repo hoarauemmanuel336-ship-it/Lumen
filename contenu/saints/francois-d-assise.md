@@ -67,7 +67,7 @@ Il prend l'ordre au mot. Il charge des étoffes de son père sur un cheval, vend
 
 Son père le cherche. François se cache un mois dans un trou, puis en a honte et remonte en ville. Il est si maigre et si sale que les enfants lui jettent de la boue et des pierres en criant au fou. Pierre de Bernardone entend le vacarme et reconnaît son fils. Il le traîne à la maison et l'enferme, attaché, dans un réduit sombre. Quand il repart en voyage, la mère le libère.
 
-À son retour, le père veut au moins son argent, et que son fils renonce à l'héritage. L'affaire vient devant l'évêque, Guido, au printemps 1206. François rend la bourse. Puis il passe dans une pièce, enlève tous ses vêtements, revient nu et les pose devant l'évêque avec l'argent. « Écoutez tous et comprenez. Jusqu'ici, j'ai appelé Pierre de Bernardone mon père. Mais je veux servir le Seigneur, et je lui rends son argent et tous les habits que j'ai eus de lui. Je dirai désormais : “Notre Père qui es aux cieux”, et non plus “mon père Pierre de Bernardone”. » Le père ramasse les habits et s'en va, fou de colère et de chagrin. L'évêque ouvre son manteau et en couvre François.
+À son retour, le père veut au moins son argent, et que son fils renonce à l'héritage. L'affaire vient devant l'évêque, Guido, vers 1206. François rend la bourse. Puis il passe dans une pièce, enlève tous ses vêtements, revient nu et les pose devant l'évêque avec l'argent. « Écoutez tous et comprenez. Jusqu'ici, j'ai appelé Pierre de Bernardone mon père. Mais je veux servir le Seigneur, et je lui rends son argent et tous les habits que j'ai eus de lui. Je dirai désormais : “Notre Père qui es aux cieux”, et non plus “mon père Pierre de Bernardone”. » Le père ramasse les habits et s'en va, fou de colère et de chagrin. L'évêque ouvre son manteau et en couvre François.
 
 Il a environ vingt-quatre ans. Il part dans les bois en chantant en français.
 
@@ -121,7 +121,7 @@ Il ramasse aussi les vers sur le chemin pour qu'on ne les écrase pas et rachèt
 
 Les croisades opposent chrétiens et musulmans depuis plus d'un siècle. En 1219, une armée venue d'Occident assiège Damiette, en Égypte. François s'y rend avec un frère, Illuminé. Il voit les croisés de près et ne les admire pas tous. Puis, pendant une trêve ou entre deux combats, il traverse les lignes sans armes pour aller parler du Christ au sultan.
 
-Les soldats le prennent et le frappent. On le conduit pourtant devant al-Kamil, un homme cultivé, qui l'écoute avec attention plusieurs jours de suite. Il lui offre des cadeaux, et François les refuse, ce qui l'étonne plus que tout. Le sultan ne se convertit pas et le fait raccompagner sain et sauf. François était parti en espérant le martyre. Il revient vivant et écrit, dans une première version de sa règle, une consigne pour les frères qui iraient chez les musulmans : qu'ils ne fassent ni disputes ni querelles, qu'ils se soumettent à tous pour l'amour de Dieu et qu'ils disent simplement qu'ils sont chrétiens. Quand ils verront que cela plaît à Dieu, qu'ils annoncent sa parole.
+Les soldats le prennent et le frappent. On le conduit pourtant devant al-Kamil, qui l'écoute avec attention plusieurs jours de suite. Il lui offre des cadeaux, et François les refuse, ce qui l'étonne plus que tout. Le sultan ne se convertit pas et le fait raccompagner sain et sauf. François était parti en espérant le martyre. Il revient vivant et écrit, dans une première version de sa règle, une consigne pour les frères qui iraient chez les musulmans : qu'ils ne fassent ni disputes ni querelles, qu'ils se soumettent à tous pour l'amour de Dieu et qu'ils disent simplement qu'ils sont chrétiens. Quand ils verront que cela plaît à Dieu, qu'ils annoncent sa parole.
 
 ### Un ordre trop grand
 
@@ -135,7 +135,7 @@ Il est malade, il n'est pas fait pour gouverner, et il le sait. Il réunit les f
 
 Trois ans avant sa mort, au village de Greccio, il appelle un ami, Jean, une quinzaine de jours avant Noël. « Si tu veux que nous fêtions Noël à Greccio, va vite et prépare ce que je te dis. Je veux faire mémoire de l'enfant qui est né à Bethléem, et voir de mes yeux, d'une certaine façon, ce qui lui a manqué, comment il était couché dans une mangeoire, sur le foin, entre le bœuf et l'âne. »
 
-Le soir venu, les gens montent avec des torches et des cierges, et les bois renvoient leurs chants. On a mis du foin dans une mangeoire, on a amené un bœuf et un âne. Un prêtre célèbre la messe au-dessus de la crèche. François, qui est diacre et n'a jamais voulu être prêtre, chante l'Évangile puis prêche. Il dit « Bethléem » en traînant sur le mot comme un agneau qui bêle. Un homme croit voir un petit enfant endormi dans la mangeoire, et François qui le réveille. Et ce n'était pas si faux, dit Thomas de Celano, car dans bien des cœurs l'enfant Jésus était endormi et oublié. Nos crèches viennent en grande partie de cette nuit-là.
+Le soir venu, les gens montent avec des torches et des cierges, et les bois renvoient leurs chants. On a mis du foin dans une mangeoire, on a amené un bœuf et un âne. Un prêtre célèbre la messe au-dessus de la crèche. François, qui est diacre et ne sera jamais prêtre, chante l'Évangile puis prêche. Il dit « Bethléem » en traînant sur le mot comme un agneau qui bêle. Un homme croit voir un petit enfant endormi dans la mangeoire, et François qui le réveille. Et ce n'était pas si faux, dit Thomas de Celano, car dans bien des cœurs l'enfant Jésus était endormi et oublié. Nos crèches viennent en grande partie de cette nuit-là.
 
 ## Les plaies (1224-1226)
 
@@ -147,11 +147,11 @@ Pendant qu'il cherche ce que cela veut dire, les marques apparaissent sur lui : 
 
 L'Église a cru ces témoins. François avait voulu toute sa vie ressembler au Christ pauvre, et cette ressemblance a fini par s'écrire dans son corps.
 
-Sur la montagne, frère Léon, son confident, traverse une tentation et voudrait un mot de sa main. François lui écrit sur un petit morceau de parchemin des louanges de Dieu et une bénédiction. Léon l'a gardé plié sur lui toute sa vie. On le voit encore à Assise.
+Sur la montagne, frère Léon, son confident, traverse une tentation et voudrait un mot de sa main. François lui écrit sur un petit morceau de parchemin des louanges de Dieu et une bénédiction. « Garde-le avec soin jusqu'au jour de ta mort », lui dit-il. On le voit encore à Assise.
 
 ### Le *Cantique des créatures*
 
-Il lui reste deux ans, très durs. Il a rapporté d'Orient une maladie des yeux qui le rend presque aveugle, et l'estomac et le foie sont atteints. Au printemps 1225, il est couché dans une cabane de nattes près de Saint-Damien, chez Claire. Il ne supporte plus la lumière, et les souris courent sur lui la nuit et l'empêchent de dormir. Un soir, à bout, il a pitié de lui-même et prie. Il reçoit l'assurance que ses souffrances valent un trésor. Au matin, il compose un chant.
+Il lui reste deux ans, très durs. Il a rapporté d'Orient une maladie des yeux qui le rend presque aveugle, et l'estomac et le foie sont atteints. En 1225, il est couché dans une cabane de nattes près de Saint-Damien, chez Claire. Il ne supporte plus la lumière, et les souris courent sur lui la nuit et l'empêchent de dormir. Un soir, à bout, il a pitié de lui-même et prie. Il reçoit l'assurance que ses souffrances valent un trésor. Au matin, il compose un chant.
 
 Il l'écrit dans la langue de tout le monde, et c'est l'un des premiers poèmes de la littérature italienne. Cet homme qui ne voit plus le soleil loue Dieu d'abord pour lui. Puis viennent la lune et les étoiles, le vent, l'eau « humble et précieuse », le feu « joyeux et fort ». Il les appelle ses frères et ses sœurs, parce qu'ils ont le même Père : « Loué sois-tu, mon Seigneur, pour sœur notre mère la Terre, qui nous soutient et nous gouverne. »
 
@@ -163,7 +163,7 @@ Les médecins du pape veulent lui brûler la tempe au fer rouge, de l'oreille au
 
 ### « Ma sœur la mort »
 
-En 1226, il se fait ramener à Assise. Un médecin lui avoue qu'il ne passera pas l'automne. « Bienvenue, ma sœur la mort », répond-il, et il ajoute à son chant une dernière strophe pour « notre sœur la mort corporelle ». Il fait chanter le *Cantique* jour et nuit autour de lui. Un frère trouve que cela fait peu sérieux pour un saint qui meurt. Il répond qu'il est trop uni à son Seigneur pour ne pas être joyeux.
+En 1226, il se fait ramener à Assise. Un médecin lui avoue qu'il mourra à la fin de septembre ou au début d'octobre. « Bienvenue, ma sœur la mort », répond-il, et il ajoute à son chant une dernière strophe pour « notre sœur la mort corporelle ». Il fait chanter le *Cantique* jour et nuit autour de lui. Un frère trouve que cela fait peu sérieux pour un saint qui meurt. Il répond qu'il est trop uni à son Seigneur pour ne pas être joyeux.
 
 Il veut mourir à la Portioncule. On le porte sur une civière. À mi-chemin, il demande qu'on le tourne vers Assise, qu'il ne voit plus, et il la bénit. Il fait écrire à une amie de Rome, Jacqueline, de venir vite et d'apporter de quoi l'ensevelir, et aussi un gâteau aux amandes qu'elle lui faisait autrefois. Elle arrive avant le départ de la lettre, avec tout ce qu'il demandait.
 

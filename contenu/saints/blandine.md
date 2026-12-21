@@ -21,7 +21,7 @@ image_source: https://commons.wikimedia.org/wiki/File:Basilique_Saint-Martin_d%2
 ---
 En 177, à Lyon, on a arrêté des chrétiens, et ceux qui sont encore libres ont peur. Ils ont peur que l'un des prisonniers renie sa foi sous la torture. Il y en a une surtout pour qui ils tremblent. Elle s'appelle Blandine, elle est esclave, et son corps est faible. Sa propre maîtresse, arrêtée elle aussi, est dans l'angoisse : cette petite servante ne pourra même pas dire qu'elle est chrétienne.
 
-Nous le savons par une lettre. Quand tout a été fini, les chrétiens de Lyon et ceux de Vienne, la ville voisine, ont écrit à leurs frères d'Asie et de Phrygie, dans l'actuelle Turquie, pour leur raconter ce qui s'était passé. Ils avaient vu mourir ceux dont ils parlent. C'est le plus ancien écrit chrétien qui nous vienne de Gaule, et tout ce que l'on sait de Blandine s'y trouve. On n'a pas son âge, ni le nom de ses parents. Elle n'y prononce qu'une phrase.
+Nous le savons par une lettre. Quand tout a été fini, les chrétiens de Lyon et ceux de Vienne, la ville voisine, ont écrit à leurs frères d'Asie et de Phrygie, dans l'actuelle Turquie, pour leur raconter ce qui s'était passé. Ils avaient vu mourir ceux dont ils parlent. Ce sont les premiers chrétiens que l'on connaisse en Gaule, et tout ce que l'on sait de Blandine se trouve dans cette lettre. On n'a pas son âge, ni le nom de ses parents. Elle n'y prononce qu'une phrase.
 
 ## La persécution
 
@@ -105,7 +105,7 @@ Attale et ses compagnons, eux, ne méprisent pas ceux qui sont tombés. « Ils a
 
 ![blandine-amphitheatre.jpg | L'arène et ce qui reste des gradins de l'amphithéâtre des Trois Gaules, à Lyon, en 2022 | John Samuel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Amphith%C3%A9%C3%A2tre_des_Trois_Gaules_(Lyon)_04.jpg]
 
-L'endroit existe encore, au pied de la colline de la Croix-Rousse. On l'a longtemps cherché ailleurs, et en 1933 encore, une photographie de presse montrait les ruines de la colline de Fourvière, en face, comme le lieu du martyre. Des fouilles commencées en 1956 ont tranché. On a trouvé sur place l'inscription de dédicace : l'amphithéâtre a été offert sous l'empereur Tibère, vers l'an 19, par Caius Julius Rufus, un Gaulois de Saintes, prêtre de Rome et d'Auguste. Des pierres des gradins portent encore les noms de peuples gaulois, dont les délégués avaient là leurs places.
+L'endroit existe encore, au pied de la colline de la Croix-Rousse. On l'a longtemps cherché ailleurs, et en 1933 encore, une photographie de presse montrait les ruines de la colline de Fourvière, en face, comme le lieu du martyre. Des fouilles commencées en 1956 ont tranché. On a trouvé sur place l'inscription de dédicace : l'amphithéâtre a été offert sous l'empereur Tibère, vers l'an 19, par Caius Julius Rufus, un Gaulois de Saintes, prêtre de Rome et d'Auguste. D'autres pierres portent les noms de peuples gaulois, comme les Arvernes, et c'est d'abord pour leurs délégués que l'amphithéâtre avait été bâti.
 
 Ils venaient chaque année, de tout le pays, rendre un culte à Rome et à l'empereur dans un grand sanctuaire tout proche. On croit que cette assemblée se tenait au début d'août. Il y avait des fêtes, des combats, des chasses. Agrandi depuis, l'amphithéâtre pouvait contenir environ vingt mille personnes au moment où l'on y fit entrer Blandine. En janvier 2026, les archéologues de la ville ont encore sorti de terre, juste à côté, des os d'ours, sans doute un reste de ces chasses.
 
@@ -187,7 +187,7 @@ Ce récit entier est perdu. Il en reste ce qu'Eusèbe, évêque de Césarée, en
 
 ![blandine-tympan.jpg | Sainte Blandine dans l'arène, sculpture de Jules Comparat au-dessus de la porte de l'église Sainte-Blandine de Lyon, 1886 | Delfin Le Dauphin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jules_Comparat,_Le_martye_de_sainte_Blandine._1886._Lyon,_%C3%89glise_Saint-Blandine_de_Lyon,_tympan._(Photo)_Jamie_Mulherron.jpg]
 
-Lyon ne les a pas oubliés. La basilique d'Ainay a une chapelle Sainte-Blandine, bâtie sur une crypte très ancienne. Au XVIIe siècle, à la suite du rêve d'une religieuse, on s'est mis à prier dans une cave de l'Antiquaille, sur la colline de Fourvière, comme dans le cachot de saint Pothin. Rien n'indique que ce soit le vrai, mais les lampes y portent les noms des martyrs. Au XIXe siècle, on a construit pour Blandine une grande église dans un quartier nouveau, et les servantes l'ont prise pour patronne.
+Lyon ne les a pas oubliés. La basilique d'Ainay a une chapelle Sainte-Blandine, bâtie sur une crypte très ancienne. Au XVIIe siècle, à la suite du rêve d'une religieuse, on s'est mis à prier dans une cave de l'Antiquaille, sur la colline de Fourvière, comme dans le cachot de saint Pothin. Rien n'indique que ce soit le vrai, mais les lampes y portent les noms des martyrs. Au XIXe siècle, on a construit pour Blandine une grande église au sud de la gare de Perrache, et les servantes l'ont prise pour patronne.
 
 Dans l'arène de la Croix-Rousse, un simple poteau de bois rappelle ceux de 177. Jean-Paul II y est venu le 4 octobre 1986, au premier jour de son voyage à Lyon, et il y a prié avec des chrétiens d'autres Églises. Il leur a rappelé la réponse de Sanctus, pour qui « chrétien » remplaçait tous les noms, et cette paix que les martyrs avaient laissée à leurs frères.
 

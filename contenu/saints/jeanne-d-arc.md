@@ -21,7 +21,7 @@ image_auteur: -
 image_licence: domaine public
 image_source: https://commons.wikimedia.org/wiki/File:Ingres_coronation_charles_vii.jpg
 ---
-Le 21 février 1431, à Rouen, on fait entrer une jeune fille enchaînée dans une salle du château. Une quarantaine d'hommes d'Église l'attendent. On lui demande son nom. « Dans mon pays, on m'appelait Jeannette, et Jeanne depuis que je suis venue en France. » Son âge ? Dix-neuf ans environ, à ce qu'il lui semble. Qui lui a appris sa foi ? « J'ai appris de ma mère mon *Pater*, mon *Ave Maria* et mon *Credo*. Tout ce que je crois, je l'ai appris de ma mère. »
+Le 21 février 1431, à Rouen, on fait entrer dans la chapelle du château une jeune fille que l'on tient aux fers dans sa prison. Une quarantaine d'hommes d'Église l'attendent. On lui demande son nom. « Dans mon pays, on m'appelait Jeannette, et Jeanne depuis que je suis venue en France. » Son âge ? Dix-neuf ans environ, à ce qu'il lui semble. Qui lui a appris sa foi ? « J'ai appris de ma mère mon *Pater*, mon *Ave Maria* et mon *Credo*. Tout ce que je crois, je l'ai appris de ma mère. »
 
 Des greffiers écrivent. Vingt-cinq ans plus tard, d'autres noteront les souvenirs de plus de cent témoins, des laboureurs de son village aux capitaines du roi. Grâce à ces deux procès, celui qui l'a condamnée et celui qui lui a rendu justice, on connaît mieux cette paysanne qui ne savait pas lire que la plupart des reines de son temps.
 
@@ -33,13 +33,13 @@ Des greffiers écrivent. Vingt-cinq ans plus tard, d'autres noteront les souveni
 
 Elle naît vers 1412 à Domrémy, un village au bord de la Meuse, aux confins de la Champagne et de la Lorraine. Ses parents, Jacques d'Arc et Isabelle Romée, sont des paysans assez aisés. Elle coud et file avec sa mère, et elle en est fière : « Pour coudre et filer, je ne crains aucune femme de Rouen. » Elle aide aux champs et garde parfois les bêtes.
 
-Les gens du village se souviendront d'une fille comme les autres, bonne travailleuse, un peu trop pieuse au goût de ses amies. Elle laissait la charrue ou le fuseau quand la cloche sonnait et elle grondait le sonneur quand il oubliait. Elle donnait son lit aux pauvres de passage et dormait près du foyer. Il y avait près de là un grand hêtre qu'on appelait l'arbre des Dames ou des Fées, où les enfants accrochaient des guirlandes au printemps. Elle y a dansé petite. Ses juges en feront toute une affaire.
+Les gens du village se souviendront d'une fille comme les autres, bonne travailleuse, un peu trop pieuse au goût de ses amies. Quand la cloche de la messe sonnait, elle quittait les champs pour l'église. Elle grondait le sonneur quand il oubliait, et lui promit même de la laine pour qu'il soit exact. Elle donnait son lit aux pauvres de passage et dormait près du foyer. Il y avait près de là un grand hêtre qu'on appelait l'arbre des Dames ou des Fées, où les enfants accrochaient des guirlandes au printemps. Elle y a dansé petite. Ses juges en feront toute une affaire.
 
 ### Un royaume coupé en deux
 
 Depuis près d'un siècle, la France et l'Angleterre se font la guerre. Le roi de France Charles VI est devenu fou, et les princes se battent autour de lui. En 1420, par un traité signé à Troyes, il déshérite son fils et donne sa succession au roi d'Angleterre. Les Bourguignons, ennemis du parti du fils, s'allient aux Anglais. Quand Charles VI meurt, en 1422, chaque camp a son roi. Les Anglais et les Bourguignons tiennent Paris et le nord. Le fils, Charles, se replie au sud de la Loire. Il n'a pas été sacré, on doute même qu'il soit le fils de son père, et il en doute peut-être aussi. On l'appelle le dauphin, le titre de l'héritier qui n'est pas encore roi.
 
-Domrémy est resté fidèle à Charles, au milieu de terres ennemies. Les enfants s'y battent à coups de pierres avec ceux du village d'en face, qui sont bourguignons, et reviennent en sang. Un jour, toute la famille s'enfuit à Neufchâteau avec les bêtes devant une troupe de soldats. Au retour, le village a brûlé.
+Domrémy est resté fidèle à Charles, au milieu de terres ennemies. Les enfants s'y battent à coups de pierres avec ceux du village d'en face, qui sont bourguignons, et reviennent en sang. Un jour, par peur des Bourguignons, tout le village s'enfuit à Neufchâteau, et la famille avec ses bêtes. Domrémy fut brûlé.
 
 ### La voix
 
@@ -77,7 +77,7 @@ Il se méfie quand même, et il a raison, car il ne peut pas remettre son royaum
 
 On lui fait une armure à sa taille. Elle indique où trouver une vieille épée enterrée, dans la chapelle de Sainte-Catherine-de-Fierbois, et on l'y trouve. Mais ce qu'elle aime, c'est son étendard, une toile blanche semée de lis, avec le Christ tenant le monde entre deux anges, et les noms de Jésus et de Marie. Préférait-elle son étendard ou son épée, lui demandera-t-on ? « Beaucoup, quarante fois mieux, mon étendard que mon épée. » Elle le portait elle-même au combat pour éviter de tuer : « Je n'ai jamais tué personne. »
 
-Dans l'armée, elle interdit les jurons et le pillage, chasse les prostituées et veut que les soldats se confessent. De rudes capitaines se mettent à communier.
+Dans l'armée, elle reprend ceux qui jurent, refuse de manger ce qui a été pillé, chasse les prostituées et veut que les soldats se confessent. La Hire, l'un des capitaines, y va lui aussi.
 
 Avant d'attaquer, elle fait écrire aux Anglais. Elle leur demande, au nom du Roi du ciel, de rendre les villes prises et de rentrer chez eux, et leur offre la paix. Ils gardent son messager prisonnier et la couvrent d'injures.
 
@@ -87,13 +87,13 @@ Avant d'attaquer, elle fait écrire aux Anglais. Elle leur demande, au nom du Ro
 
 ![jeanne-d-arc-orleans.jpg | Le siège d'Orléans, dans un manuscrit de 1484 environ | - | domaine public | https://commons.wikimedia.org/wiki/File:Siege_orleans.jpg]
 
-Elle entre dans la ville le soir du 29 avril 1429, à cheval, son étendard devant elle. La foule se presse avec des torches et veut la toucher. Le siège dure depuis plus de six mois.
+Elle entre dans la ville le soir du 29 avril 1429, sur un cheval blanc. Les habitants, petits et grands, la reçoivent comme si elle était un ange de Dieu. Le siège dure depuis plus de six mois.
 
-Elle ne commande pas l'armée. Le chef est le Bâtard d'Orléans, le futur comte de Dunois, avec des capitaines de métier, qui oublient parfois de la prévenir. Le 4 mai, elle se réveille en sursaut : « Ah ! méchant garçon, dit-elle à son page, vous ne me disiez pas que le sang de France était répandu ! » Elle saute à cheval, on lui passe l'étendard par la fenêtre, et elle arrive au moment où les Français reculent. Ils retournent à l'assaut et prennent le fort. Le soir, elle pleure sur les morts anglais, parce qu'ils sont morts sans confession.
+Elle ne commande pas l'armée. Le chef est le Bâtard d'Orléans, le futur comte de Dunois, avec des capitaines de métier, qui oublient parfois de la prévenir. Le 4 mai, elle se réveille en sursaut : « Ah ! méchant garçon, dit-elle à son page, vous ne me disiez pas que le sang de France était répandu ! » Elle saute à cheval, on lui passe l'étendard par la fenêtre, et elle arrive au moment où les Français reculent. Ils retournent à l'assaut et prennent le fort. Elle s'afflige beaucoup sur les morts anglais, parce qu'ils ont été tués sans confession.
 
 Le 6 mai, les capitaines décident d'attendre des renforts. « Vous avez été à votre conseil, leur dit-elle, et moi au mien. Croyez que le conseil de mon Seigneur s'accomplira et tiendra, et que le vôtre périra. » Elle dit à son aumônier, frère Jean Pasquerel, de se lever tôt le lendemain et de ne pas la quitter : « Demain, le sang sortira de mon corps au-dessus de mon sein. »
 
-Le 7 mai, on attaque les Tourelles, le fort qui commande le pont. Vers midi, une flèche la traverse entre le cou et l'épaule. Elle a peur et elle pleure. Des soldats proposent de soigner la plaie par une formule magique. « J'aimerais mieux mourir que de faire une chose que je saurais être un péché. » On lui met de l'huile et du lard, elle se confesse et retourne au combat. Au soir, le Bâtard veut arrêter. Elle demande un moment, va prier seule dans une vigne, revient et prend son étendard. Les hommes la voient au bord du fossé et montent d'un seul élan. Le fort est pris. Son chef, Glasdale, qui l'avait insultée du haut des murs, tombe dans la Loire avec son armure et se noie. Elle avait essayé de le sauver en l'appelant : « Rends-toi, rends-toi au Roi du ciel ! Tu m'as traitée de putain, et moi j'ai grande pitié de ton âme. » Elle pleure sur lui.
+Le 7 mai, on attaque les Tourelles, le fort qui commande le pont. Une flèche la blesse profondément entre le cou et l'épaule. Elle a peur et elle pleure. Des soldats proposent de soigner la plaie par une formule magique. « J'aimerais mieux mourir que de faire une chose que je saurais être un péché. » On lui met de l'huile et du lard, elle se confesse et retourne au combat. Au soir, le Bâtard veut arrêter. Elle demande un moment, va prier seule dans une vigne, revient et prend son étendard. Les hommes la voient au bord du fossé et montent d'un seul élan. Le fort est pris. Son chef, Glasdale, qui l'avait insultée du haut des murs, tombe dans la Loire avec son armure et se noie. Elle avait essayé de le sauver en l'appelant : « Rends-toi, rends-toi au Roi du ciel ! Tu m'as traitée de putain, et moi j'ai grande pitié de ton âme. » Elle pleure sur lui.
 
 Le lendemain, un dimanche, les Anglais se rangent en bataille devant la ville. Elle interdit de les attaquer ce jour-là, fait dire deux messes en plein champ, et ils s'en vont. Orléans fête encore le 8 mai.
 
@@ -101,7 +101,7 @@ Le lendemain, un dimanche, les Anglais se rangent en bataille devant la ville. E
 
 Elle presse le dauphin : « Je durerai un an, guère plus. Qu'on pense à bien travailler cette année. » On reprend les villes de la Loire, et le 18 juin, à Patay, l'armée anglaise est écrasée. Jeanne voit un soldat frapper à la tête un prisonnier anglais. Elle descend de cheval, tient la tête du mourant, le console et le fait confesser.
 
-Des capitaines voudraient maintenant marcher sur la Normandie. Elle ne veut que Reims, à travers deux cents kilomètres de pays bourguignon. C'est là que l'on sacrait les rois depuis des siècles, avec une huile qu'on disait venue du ciel. Tant que Charles n'a pas reçu cette onction, il n'est pour elle que le dauphin. Presque toutes les villes laissent passer le roi. Troyes résiste, et ouvre ses portes quand Jeanne fait mine de donner l'assaut.
+Des capitaines voudraient maintenant marcher sur la Normandie. Elle ne veut que Reims, à travers un pays que tiennent les Bourguignons. C'est là que l'on sacrait les rois depuis des siècles, avec une huile qu'on disait venue du ciel. Tant que Charles n'a pas reçu cette onction, il n'est pour elle que le dauphin. Presque toutes les villes laissent passer le roi. Troyes résiste, et ouvre ses portes quand Jeanne fait mine de donner l'assaut.
 
 Le dimanche 17 juillet 1429, il est sacré dans la cathédrale. Elle se tient près de l'autel, son étendard à la main. Puis elle se met à genoux, lui embrasse les jambes et pleure : maintenant est accompli ce que Dieu voulait. Son père est venu de Domrémy et loge à l'auberge aux frais de la ville. À son procès, on lui demandera pourquoi son étendard, plutôt qu'un autre, avait été porté ce jour-là. « Il avait été à la peine, c'était bien raison qu'il fût à l'honneur. »
 
@@ -109,9 +109,9 @@ Le dimanche 17 juillet 1429, il est sacré dans la cathédrale. Elle se tient pr
 
 ![jeanne-d-arc-paris.jpg | Jeanne devant Paris, dans un manuscrit de 1484 environ | - | domaine public | https://commons.wikimedia.org/wiki/File:Vigiles_du_roi_Charles_VII_05.jpeg]
 
-Après Reims, ses voix lui parlent encore, mais ne lui commandent plus rien de si précis. Le roi préfère négocier. Le 8 septembre, elle attaque Paris et reçoit un trait dans la cuisse. Elle crie au pied du fossé qu'il faut continuer, et on l'emporte de force. Charles dissout l'armée. À l'automne, on envoie Jeanne combattre sur la haute Loire. Elle prend Saint-Pierre-le-Moûtier et échoue devant La Charité. À la fin de décembre, le roi l'anoblit avec sa famille, mais il ne lui confie plus d'armée.
+Après Reims, ses voix lui parlent encore, mais ne lui commandent plus rien de si précis. Le roi préfère négocier. Le 8 septembre, elle attaque Paris et elle est blessée dans les fossés de la ville. Ses voix lui disent de rester à Saint-Denis, tout près de là, mais les seigneurs l'emmènent malgré elle. Charles dissout l'armée. À l'automne, on envoie Jeanne combattre sur la haute Loire. Elle prend Saint-Pierre-le-Moûtier et échoue devant La Charité. À la fin de décembre, le roi l'anoblit avec sa famille, mais il ne lui confie plus d'armée.
 
-Au printemps 1430, elle repart avec une petite troupe. Devant Melun, ses voix lui annoncent qu'elle sera prise avant la Saint-Jean, qu'il ne faut pas s'en étonner et que Dieu l'aidera. Elle continue. Le 23 mai, dans une sortie devant Compiègne, elle couvre la retraite, trouve la porte refermée et est tirée à bas de son cheval par un archer.
+Au printemps 1430, elle repart avec une petite troupe. Devant Melun, ses voix lui annoncent qu'elle sera prise avant la Saint-Jean, qu'il ne faut pas s'en étonner et que Dieu l'aidera. Elle continue. Le 23 mai, dans une sortie devant Compiègne, elle repousse deux fois les Bourguignons, puis les Anglais lui coupent le chemin de la ville. Un archer la tire à bas de son cheval.
 
 Elle appartient au seigneur bourguignon Jean de Luxembourg, qui l'enferme dans une première prison, puis au château de Beaurevoir. Elle y apprend qu'on va la vendre aux Anglais et que les gens de Compiègne seront massacrés. Ses voix lui défendent de sauter. Elle saute quand même du haut de la tour, d'une vingtaine de mètres peut-être, et on la ramasse à demi morte. Elle avait voulu s'échapper et non se tuer, dira-t-elle, et elle en a demandé pardon à Dieu.
 
@@ -133,7 +133,7 @@ Les séances durent des heures. On lui pose plusieurs questions à la fois, et o
 
 On veut savoir si saint Michel lui est apparu nu. « Pensez-vous que Dieu n'ait pas de quoi le vêtir ? » Avait-il des cheveux ? « Pourquoi les lui aurait-on coupés ? » Sainte Marguerite parle-t-elle anglais ? « Comment parlerait-elle anglais, puisqu'elle n'est pas du parti des Anglais ? »
 
-Le 24 février, on lui demande si elle sait être en état de grâce, c'est-à-dire en amitié avec Dieu, sans péché grave. C'est un piège. L'Église enseigne que nul ne peut en être certain sans une révélation de Dieu : dire oui serait de l'orgueil, dire non serait un aveu. Un des assesseurs murmure qu'elle n'est pas tenue de répondre. Elle répond : « Si je n'y suis, Dieu m'y mette ; et si j'y suis, Dieu m'y garde. Je serais la plus malheureuse du monde si je savais que je ne suis pas en la grâce de Dieu. » Ceux qui l'interrogeaient en furent stupéfaits, racontera un greffier.
+Le 24 février, on lui demande si elle sait être en état de grâce, c'est-à-dire en amitié avec Dieu, sans péché grave. C'est un piège. L'Église enseigne que la grâce échappe à notre expérience et ne se connaît que par la foi : dire oui serait de l'orgueil, dire non serait un aveu. Un des assesseurs murmure qu'elle n'est pas tenue de répondre. Elle répond : « Si je n'y suis, Dieu m'y mette ; et si j'y suis, Dieu m'y garde. Je serais la plus malheureuse du monde si je savais que je ne suis pas en la grâce de Dieu. » Ceux qui l'interrogeaient en furent stupéfaits, racontera un greffier. Le *Catéchisme de l'Église catholique* cite aujourd'hui sa réponse.
 
 Jésus avait promis à ses disciples : *« Quand on vous livrera, ne vous inquiétez pas de savoir comment parler ni que dire : ce que vous aurez à dire vous sera donné à ce moment-là. »* **Matthieu 10:19**
 
@@ -141,13 +141,13 @@ Jésus avait promis à ses disciples : *« Quand on vous livrera, ne vous inqui�
 
 ![jeanne-d-arc-tour.jpg | La tour du château de Rouen où on lui montra les instruments de torture | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Tour_Jeanne_d%27Arc,_Rouen_(South_side)_2025-03-23.jpg]
 
-On cherche surtout à l'opposer à l'Église. Se soumet-elle à l'Église de la terre, c'est-à-dire, dans l'esprit des juges, à eux ? Elle répond que Jésus Christ et l'Église, il lui semble que c'est tout un, et qu'il ne faut pas en faire difficulté. « Pourquoi en faites-vous difficulté, vous autres ? » Plus de cinq siècles après, le *Catéchisme de l'Église catholique* cite sa réponse sur Jésus Christ et l'Église.
+On cherche surtout à l'opposer à l'Église. Se soumet-elle à l'Église de la terre, c'est-à-dire, dans l'esprit des juges, à eux ? Elle répond que Jésus Christ et l'Église, il lui semble que c'est tout un, et qu'il ne faut pas en faire difficulté. « Pourquoi en faites-vous difficulté, vous autres ? »
 
 Elle demande qu'on la mène au pape. Elle ne refuse pas l'Église, mais elle ne peut pas dire que ses voix l'ont trompée. « Je m'y crois soumise, mais Dieu premier servi. » Le 9 mai, on lui montre les instruments de torture. « Vraiment, si vous deviez me faire arracher les membres et partir l'âme du corps, je ne vous dirais pas autre chose. Et si je vous disais autre chose, je dirais toujours ensuite que vous me l'auriez fait dire par force. » On renonce à la torture, jugée inutile.
 
 ### Le cimetière de Saint-Ouen
 
-Le 24 mai, on la conduit dans un cimetière, sur une estrade, devant la foule et le bourreau. Un prédicateur l'accable et insulte le roi. Elle l'interrompt pour le défendre, lui qui ne l'a pas défendue. Elle en appelle encore au pape. On ne peut pas aller le chercher si loin, lui répond-on. Cauchon commence à lire la condamnation. On la presse de tous côtés de signer, on lui dit qu'elle échappera au feu et ira dans une prison d'Église. Elle cède, avec, dit un témoin, un sourire étrange, et trace une croix ou un rond au bas d'un papier qu'elle ne peut pas lire. Elle promet de ne plus porter l'habit d'homme.
+Le 24 mai, on la conduit dans un cimetière, sur une estrade, devant la foule et le bourreau. Un prédicateur l'accable et insulte le roi. Elle l'interrompt pour le défendre, lui qui ne l'a pas défendue. Elle en appelle encore au pape. On ne peut pas aller le chercher si loin, lui répond-on. Cauchon commence à lire la condamnation. On la presse de tous côtés de signer, on lui dit qu'elle échappera au feu et ira dans une prison d'Église. Elle cède, en souriant, dit un témoin, et trace une croix ou un rond au bas d'un papier qu'elle ne peut pas lire. Elle promet de ne plus porter l'habit d'homme.
 
 On la condamne à la prison à vie. « Menez-moi donc en vos prisons, que je ne sois plus entre les mains de ces Anglais. » Cauchon la renvoie d'où elle vient.
 
@@ -163,9 +163,9 @@ Au matin, un jeune dominicain, Martin Ladvenu, vient lui annoncer comment elle v
 
 On la mène en charrette sur la place du Vieux-Marché, entre des centaines de soldats. Elle a dix-neuf ans environ. Elle s'agenouille, pardonne à tous, demande pardon à tous et prie les prêtres présents de dire chacun une messe pour elle. Elle prie si longtemps et si simplement que des juges pleurent, et même des Anglais. D'autres s'impatientent : « Eh bien, prêtre, nous ferez-vous dîner ici ? »
 
-Elle demande une croix. Un soldat anglais en fait une avec deux bouts de bois. Elle la baise et la glisse contre elle, sous sa robe. Elle supplie frère Isambart de la Pierre d'aller chercher celle de l'église voisine et de la tenir levée devant ses yeux jusqu'à la fin. Quand le feu prend, elle lui dit de descendre pour ne pas se brûler, et de la tenir bien haut.
+Elle demande une croix. Un soldat anglais en fait une avec deux bouts de bois. Elle la baise et la glisse contre elle, sous sa robe. Elle supplie frère Isambart de la Pierre d'aller chercher celle de l'église voisine et de la tenir levée devant ses yeux jusqu'à la fin. Quand le feu prend, il descend, comme elle l'en a prié, et la lui montre toujours.
 
-Dans les flammes, elle crie que ses voix étaient de Dieu et qu'elles ne l'ont pas trompée. Elle appelle les saints. Elle répète le nom de Jésus, encore et encore, et c'est son dernier mot, dans un grand cri, la tête penchée. Le bourreau vint trouver les dominicains le jour même, épouvanté, disant qu'il ne serait jamais pardonné, car il avait brûlé une sainte. On fit jeter ses cendres dans la Seine, pour que personne n'en garde des reliques.
+Jusqu'à la fin, elle affirme que ses voix étaient de Dieu et qu'elles ne l'ont pas trompée. Dans les flammes, elle appelle les saints. Elle répète le nom de Jésus, encore et encore, et c'est son dernier mot, dans un grand cri, la tête penchée. Le bourreau vint trouver les dominicains le jour même, épouvanté, disant qu'il ne serait jamais pardonné, car il avait brûlé une sainte. On fit jeter ses cendres dans la Seine. Les Anglais avaient peur, dit un témoin, que certains la croient échappée.
 
 ## Justice
 
@@ -187,4 +187,4 @@ Chaque camp a voulu la prendre pour lui. À ses juges, qui lui demandaient si Di
 
 ![jeanne-d-arc-signature.jpg | Sa signature, au bas d'une lettre aux habitants de Reims, 28 mars 1430 | - | domaine public | https://commons.wikimedia.org/wiki/File:Jeanne_d%27arc_signature_28_mars_1430.jpg]
 
-On la fête le 30 mai. Aucun portrait fait de son vivant ne nous est parvenu, sinon un petit croquis tracé dans la marge d'un registre par un greffier de Paris qui ne l'avait jamais vue. Sur les images, elle est en armure, avec son étendard, ou en prière devant ses voix, ou bien sur le bûcher. Il reste d'elle quelques lettres qu'elle avait dictées, et, au bas de trois d'entre elles, son nom, d'une écriture appliquée de débutante : *Jehanne*.
+On la fête le 30 mai. Aucun portrait fait de son vivant ne nous est parvenu, sinon un petit croquis tracé dans la marge d'un registre par un greffier de Paris qui ne l'avait jamais vue. Sur les images, elle est en armure, avec son étendard, ou en prière devant ses voix, ou bien sur le bûcher. Il reste d'elle quelques lettres qu'elle avait dictées, et, au bas de quelques-unes, son nom, qu'elle avait peut-être appris à tracer : *Jehanne*.

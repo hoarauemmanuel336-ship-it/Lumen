@@ -41,7 +41,7 @@ Polycarpe avait aussi ses colères. Quand on enseignait devant lui des choses co
 
 ### Le vieil évêque et le feu
 
-![irenee-martyre-polycarpe.jpg | Polycarpe conduit au bûcher, dans un livre peint à Constantinople vers 985 pour l'empereur Basile II | - | domaine public | https://commons.wikimedia.org/wiki/File:Polycarp_of_Smyrna,_Menologion_of_Basil_II.png]
+![irenee-martyre-polycarpe.jpg | Polycarpe conduit au bûcher, dans un livre peint à Constantinople vers l'an 1000 pour l'empereur Basile II | - | domaine public | https://commons.wikimedia.org/wiki/File:Polycarp_of_Smyrna,_Menologion_of_Basil_II.png]
 
 Au milieu du siècle, Polycarpe est brûlé à Smyrne parce qu'il refuse de renier le Christ. La date reste discutée ; beaucoup d'historiens retiennent l'année 155 ou 156. C'est un martyr. Le mot grec, *martys*, veut dire « témoin ». Irénée écrira qu'il quitta cette vie très âgé, par un témoignage plein de gloire.
 

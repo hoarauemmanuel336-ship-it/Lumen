@@ -241,7 +241,7 @@ On prie saint Antoine quand on a perdu ses clés. L'habitude est très ancienne.
 
 Prier un saint, pour les catholiques, c'est demander à un ami qui est auprès de Dieu de prier avec nous. C'est Dieu qui donne.
 
-À Toulon, en 1890, une commerçante, Louise Bouffier, ne parvient plus à ouvrir sa boutique. Elle promet du pain aux pauvres si saint Antoine l'aide, et la serrure cède. D'autres font la même promesse après elle. De là viennent les troncs du « pain de saint Antoine » que l'on voit encore dans des églises, et dont l'argent va à ceux qui ont faim.
+À Toulon, à la fin du XIXe siècle, une demoiselle Bouffier a l'idée de promettre à saint Antoine du pain pour les pauvres en retour d'une grâce. D'autres font la même promesse après elle. De là viennent les troncs du « pain de saint Antoine » que l'on voit encore dans des églises, et dont l'argent va à ceux qui ont faim.
 
 ### La basilique et le docteur
 

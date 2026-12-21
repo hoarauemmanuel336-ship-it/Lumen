@@ -11,7 +11,7 @@ fiche: Mort | 11 août 1253, à Saint-Damien, vers 60 ans
 fiche: Parents | Favarone, chevalier, et Ortolana
 fiche: A fondé | Avec saint François, les Pauvres Dames, ou clarisses
 fiche: Écrits | Sa règle, son *Testament*, quatre lettres à sainte Agnès de Prague
-fiche: Canonisation | Août 1255, par Alexandre IV
+fiche: Canonisation | 1255, par Alexandre IV
 fiche: Patronne | De la télévision
 fiche: Fête | 11 août
 fiche: Sur les images | Un ostensoir ou un lis dans la main, l'habit brun à la corde
@@ -112,7 +112,7 @@ Quand elle revient de la prière, les autres sont heureuses comme si elle arriva
 
 Vers 1224, elle tombe malade. Elle a un peu plus de trente ans, et elle ne guérira plus. Elle passera une grande partie des vingt-neuf années qui lui restent dans son lit, sans qu'on l'entende se plaindre. Comme elle ne peut rester sans rien faire, elle se fait asseoir, un appui derrière le dos, et elle file. De ce fil très fin, on tisse des corporaux, les linges carrés qu'on étend sur l'autel pendant la messe et sur lesquels repose le corps du Christ. On en envoie, dans des étuis doublés de soie, à toutes les églises de la plaine et de la montagne.
 
-Au printemps 1225, François, presque aveugle, reste des semaines dans une cabane tout près des sœurs. C'est là qu'il compose le *Cantique des créatures*. Il leur fait aussi un chant, où il les prie d'user des aumônes avec mesure et pense à celles qui sont malades comme à celles qui se fatiguent à les soigner : « Supportez-le toutes en paix. » Chacune, leur dit-il, sera « couronnée reine dans le ciel, avec la Vierge Marie ».
+En 1225, François, presque aveugle, reste des semaines dans une cabane tout près des sœurs. C'est là qu'il compose le *Cantique des créatures*. Il leur fait aussi un chant, où il les prie d'user des aumônes avec mesure et pense à celles qui sont malades comme à celles qui se fatiguent à les soigner : « Supportez-le toutes en paix. » Chacune, leur dit-il, sera « couronnée reine dans le ciel, avec la Vierge Marie ».
 
 L'année suivante, il est mourant à la Portioncule, et Claire est si mal qu'elle croit partir avant lui. Elle pleure de ne plus le revoir. Il l'apprend, lui fait écrire une bénédiction et charge un frère de lui dire de ne plus s'attrister : avant sa mort à elle, ses sœurs et elle le reverront. Il meurt le soir du 3 octobre 1226. Au matin, la foule qui porte son corps à Assise fait un détour par Saint-Damien. On enlève la grille par où les sœurs reçoivent la communion, et les frères tiennent le corps dans leurs bras devant l'ouverture, longtemps. « Père, père, qu'allons-nous faire ? » crient les sœurs. Elles baisent ses mains, où l'on voit les plaies.
 
@@ -232,7 +232,7 @@ Elle meurt le lundi 11 août 1253. Le dernier mot qu'Agnès, la fille d'Oportulo
 
 La nouvelle vide la ville d'un coup. Le maire envoie des chevaliers garder le corps toute la nuit. Le lendemain, le pape arrive avec les cardinaux. Il voudrait qu'on chante l'office des saintes, comme si elle en était déjà une, mais le cardinal Rainaldo lui conseille d'attendre.
 
-On la porte dans Assise, au son des trompettes, jusqu'à l'église Saint-Georges, où François avait d'abord été enterré. Agnès la suit de peu, comme elle le lui avait promis. Deux ans après sa mort, en août 1255, dans la cathédrale d'Anagni, elle est déclarée sainte par Alexandre IV. C'était le nouveau nom du cardinal Rainaldo.
+On la porte dans Assise, au son des trompettes, jusqu'à l'église Saint-Georges, où François avait d'abord été enterré. Agnès la suit de peu, comme elle le lui avait promis. Deux ans après sa mort, en 1255, dans la cathédrale d'Anagni, elle est déclarée sainte par Alexandre IV. C'était le nouveau nom du cardinal Rainaldo.
 
 ### Le parchemin retrouvé
 
@@ -242,7 +242,7 @@ On bâtit une basilique autour de Saint-Georges, et son corps y est placé en 12
 
 La règle, elle, n'a pas tout gagné. Dix ans après sa mort, un pape en donne une autre, plus souple, que la plupart des couvents adoptent. D'autres ont gardé celle de Claire ou y sont revenus. Le parchemin approuvé par Innocent IV passait pour perdu. En 1893, on l'a découvert à Assise, caché dans une manche de son habit, que les sœurs gardaient comme une relique.
 
-Il y a aujourd'hui plus de cinq mille clarisses, dans plusieurs centaines de couvents à travers le monde.
+Il y a aujourd'hui des milliers de clarisses, dans plusieurs centaines de couvents à travers le monde.
 
 ### Sa fête et ses images
 

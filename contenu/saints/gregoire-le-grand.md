@@ -114,7 +114,7 @@ Le monde de Grégoire a des esclaves, et l'Église de Rome en possède comme les
 
 À Rome, les pauvres sont inscrits. Près de trois siècles après, le diacre Jean, qui a écrit sa vie, dit que les archives gardent encore le gros registre où figurent leurs noms, leur âge et ce que chacun recevait. D'après lui, on distribue le premier du mois du blé, du vin, du fromage, des légumes ou du poisson, et des messagers portent chaque jour des plats cuisinés aux malades.
 
-Un jour, raconte Jean, on trouve un mendiant mort dans un coin reculé de la ville. Grégoire en est si affligé qu'il s'abstient quelques jours de célébrer la messe, comme s'il l'avait tué de ses mains.
+Un jour, raconte Jean, on trouve un mendiant mort dans l'arrière-pièce d'un logis de pauvres. Grégoire en est si affligé qu'il s'abstient quelques jours de célébrer la messe, comme s'il l'avait tué de ses mains.
 
 La tradition a brodé sur cette table. Douze pauvres y mangent chaque jour, et Grégoire, une fois, en compte treize. Le treizième est un ange. Il était venu autrefois au monastère, sous l'aspect d'un naufragé, et Grégoire, n'ayant plus rien, lui avait donné l'écuelle d'argent dans laquelle sa mère lui envoyait des légumes.
 

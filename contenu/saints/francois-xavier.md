@@ -68,7 +68,7 @@ Il s'embarque le 7 avril 1541, le jour de ses trente-cinq ans. Le voyage prend d
 
 ### La clochette de Goa
 
-![francois-xavier-goa.jpg | François Xavier prêchant à Goa, par André Reinoso, 1610 (Lisbonne, musée de Saint-Roch) | - | domaine public | https://commons.wikimedia.org/wiki/File:S%C3%A3o_Francisco_Xavier_pregando_em_Goa_(1610)_-_Andr%C3%A9_Reinoso_(Museu_de_S%C3%A3o_Roque).png]
+![francois-xavier-goa.jpg | François Xavier prêchant à Goa, par André Reinoso, vers 1619 (Lisbonne, musée de Saint-Roch) | - | domaine public | https://commons.wikimedia.org/wiki/File:S%C3%A3o_Francisco_Xavier_pregando_em_Goa_(1610)_-_Andr%C3%A9_Reinoso_(Museu_de_S%C3%A3o_Roque).png]
 
 Il débarque le 6 mai 1542 à Goa, la capitale portugaise de l'Inde, et va loger à l'hôpital. La nuit, il couche au pied du lit du plus malade. Comme sa soutane est usée, on lui en offre une neuve en soie. Il demande plutôt du coton noir, comme en portent les prêtres pauvres du pays, et n'aura pas d'autre habit en Inde.
 
@@ -238,4 +238,4 @@ En 1927, Pie XI l'a donné pour patron aux missions, avec Thérèse de Lisieux, 
 
 L'Église le fête le 3 décembre, le jour de sa mort (d'anciens récits disaient le 2). On le montre en noir, ou avec le surplis blanc du prêtre qui baptise, un crucifix à la main. Souvent il ouvre son habit sur une poitrine en feu. Parfois un crabe est près de lui. On racontait aux Moluques qu'il avait perdu son crucifix en mer dans une tempête, et qu'un crabe le lui avait rapporté sur la plage entre ses pinces.
 
-Le portrait le plus connu vient du Japon. Des chrétiens l'avaient caché au temps des persécutions, et on ne l'a retrouvé qu'au XXe siècle, dans un village de montagne. François y tient un cœur enflammé, les yeux levés vers le crucifix. Près de sa bouche, le peintre a écrit en latin la prière qu'on lui prêtait lorsque la joie devenait trop forte, *Satis est, Domine, satis est* : « C'est assez, Seigneur, c'est assez. »
+Le portrait le plus connu vient du Japon, où il a été peint dans la première moitié du XVIIe siècle. François y tient un cœur enflammé, les yeux levés vers le crucifix. Près de sa bouche, le peintre a écrit en latin la prière qu'on lui prêtait lorsque la joie devenait trop forte, *Satis est, Domine, satis est* : « C'est assez, Seigneur, c'est assez. »

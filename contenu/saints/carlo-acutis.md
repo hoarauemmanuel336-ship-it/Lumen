@@ -88,7 +88,7 @@ Vers neuf ans, il découvre les ordinateurs. Il fait acheter à sa mère des man
 
 C'est à cet âge aussi, selon sa mère, qu'il visite Lanciano, une ville proche de l'Adriatique. On y raconte qu'au 8e siècle, un moine qui doutait de la présence du Christ dans l'Eucharistie vit entre ses mains, pendant la messe, le pain se changer en chair et le vin en sang. Les plus anciens documents connus ne datent que du 16e siècle. En 1971, un médecin italien a reconnu dans la relique du tissu de cœur humain, et ses travaux sont encore discutés. Carlo est bouleversé. Il veut faire quelque chose qui réveille les gens.
 
-Il va en faire une exposition. Pendant plus de deux ans, il entraîne ses parents en Italie, en France, en Espagne, en Belgique, aux Pays-Bas, pour photographier les lieux où de tels événements sont rapportés. Il rassemble les histoires, les classe et les met sur internet. L'exposition en compte aujourd'hui près de cent quarante.
+Il va en faire une exposition. Il y passe deux ans, entre les recherches et les voyages, et ses parents l'accompagnent. Il rassemble les histoires, les classe et les met sur internet. L'exposition en compte aujourd'hui près de cent quarante, venues d'Italie, de France, d'Espagne, des Pays-Bas et d'ailleurs.
 
 Même quand l'Église reconnaît un miracle de ce genre, elle laisse chacun libre d'y croire ou non. La foi repose sur la parole du Christ. Pour Carlo, un miracle est un signe, qui renvoie à ce qui se passe à chaque messe, sans que l'on voie rien.
 
@@ -100,7 +100,7 @@ Même quand l'Église reconnaît un miracle de ce genre, elle laisse chacun libr
 
 Un de ses camarades, handicapé, est maltraité par d'autres. Carlo prend sa défense. Le garçon s'attache à lui au point de ne plus le lâcher, et une maîtresse demande à Carlo si cela ne lui pèse pas. « C'est un grand ami à moi, et je veux l'aider », répond-il.
 
-Il aime le football, les chiens, la pizza, et il joue du saxophone. Il tourne de petits films policiers dont les acteurs sont des animaux. Il a aussi une console de jeux. Un après-midi, d'après une biographie, il voit ses amis s'énerver pour une partie et en venir aux larmes. Il en conclut que l'on peut devenir l'esclave d'un jeu, et il s'en tient à une heure par semaine. L'ordinateur, lui, le garde plus longtemps, et l'été, sa mère le trouve parfois devant l'écran à trois heures du matin.
+Il aime le football, la nature et les chiens. Il tourne de petits films policiers dont les acteurs sont des animaux. Il a aussi une console de jeux. Un après-midi, d'après une biographie, il voit ses amis s'énerver pour une partie et en venir aux larmes. Il en conclut que l'on peut devenir l'esclave d'un jeu, et il s'en tient à une heure par semaine. L'ordinateur, lui, le garde plus longtemps, et l'été, sa mère le trouve parfois devant l'écran à trois heures du matin.
 
 Il connaît ses défauts, et sa mère parle de son caractère emporté. Il note ses progrès et ses reculs dans un cahier. Elle dit aussi qu'il se sentait fragile, et qu'il lui avouait souvent avoir du mal à parler avec ses amis.
 
@@ -114,9 +114,9 @@ Un matin, devant l'église, il voit un homme de la rue, qui s'appelle Matteo. Il
 
 ![carlo-acutis-assise.jpg | Assise, sur sa colline d'Ombrie, en 2008 | Adrian Michael, retouche Ikar.us | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Assisi-Ansicht.jpg]
 
-Un après-midi, il montre à Federico le site où il range ses miracles. Mais il n'insiste pas. « Avec nous, ses camarades de classe, il ne faisait pas de prosélytisme. Il préférait agir avec discrétion », raconte Federico, qui se dit lui-même peu croyant. En 2025, un journal anglais, The Economist, a interrogé d'anciens camarades. Ils se souvenaient d'un garçon gentil, et pas d'un garçon spécialement pieux. Sa mère a protesté. Rajesh, la paroisse, l'aumônier du lycée l'ont vu prier. Il est possible qu'il n'en ait pas parlé à tout le monde.
+Un après-midi, il montre à Federico le site où il range ses miracles. Mais il n'insiste pas. « Avec nous, ses camarades de classe, il ne faisait pas de prosélytisme. Il préférait agir avec discrétion », raconte Federico, qui se dit lui-même peu croyant. En 2025, un journal anglais, The Economist, a interrogé d'anciens camarades. Ils se souvenaient d'un garçon gentil, et pas d'un garçon spécialement pieux. Sa mère a protesté. Rajesh et la paroisse l'ont vu prier, et l'aumônier du lycée assure qu'il n'a jamais caché sa foi. Il est possible qu'il n'en ait pas parlé à tout le monde.
 
-En septembre 2005, il entre au lycée classique des jésuites, l'Institut Léon-XIII. L'aumônier, le père Gazzaniga, remarque qu'il passe à la chapelle avant les cours et pendant les pauses. Personne d'autre ne le fait. Il remarque aussi qu'il salue le portier chaque matin, et qu'il aide ceux qui peinent. Dans les discussions de classe, il dit ce qu'il croit sans se fâcher. Il défend la vie de l'enfant à naître quand les autres pensent autrement.
+En septembre 2005, il entre au lycée classique des jésuites, l'Institut Léon-XIII. L'aumônier, le père Gazzaniga, est vite frappé par sa façon d'être présent aux autres. Tout le monde voit que Carlo est doué, écrit-il, et personne ne le jalouse. Dans les discussions de classe, il dit ce qu'il croit sans se fâcher. Il défend aussi la vie de l'enfant à naître, avec une ardeur que l'on remarque.
 
 Il passe la plus grande partie de ses vacances à Assise, où sa famille a une maison. C'est la ville de saint François, qui a tout donné pour suivre le Christ pauvre.
 
@@ -146,7 +146,7 @@ Il y restera à peine trois jours. L'infirmière Claudia Negri est chargée de l
 
 Quand on lui demande s'il souffre, il répond qu'il y a des gens qui souffrent plus que lui. À sa mère, il dit qu'il ne sortira pas vivant de là, et qu'il lui enverra des signes. Il lui dit aussi, d'après elle, qu'il meurt heureux, parce qu'il n'a pas perdu une minute à des choses qui ne plaisent pas à Dieu.
 
-Le mardi 10, il demande la communion et l'onction des malades, le sacrement par lequel l'Église confie au Christ ceux qui sont gravement atteints. Le mercredi, une infirmière lui demande comment il se sent. « Bien ! » Une demi-heure plus tard, une hémorragie cérébrale le plonge dans le coma. À cinq heures du soir, les médecins constatent que son cerveau est mort. Ses parents voudraient donner ses organes, et la maladie les a trop abîmés. Son cœur s'arrête à l'aube du jeudi 12 octobre 2006.
+Le mardi 10, il demande la communion et l'onction des malades, le sacrement par lequel l'Église confie au Christ ceux qui sont gravement atteints. Le mercredi, vers deux heures de l'après-midi, une hémorragie cérébrale le plonge dans le coma. Il a le sourire aux lèvres, et ses parents croient qu'il s'est endormi. À cinq heures du soir, les médecins constatent que son cerveau est mort. Ses parents voudraient donner ses organes, et la maladie les a trop abîmés. Son cœur s'arrête à l'aube du jeudi 12 octobre 2006.
 
 On ramène son corps à la maison, et on y défile pendant deux jours. Le samedi, l'église est trop petite, et beaucoup suivent la messe dehors.
 
@@ -158,7 +158,7 @@ On ramène son corps à la maison, et on y défile pendant deux jours. Le samedi
 
 On l'enterre d'abord dans le caveau de famille, dans un village du Piémont. Il avait dit qu'il voulait reposer à Assise. Au début de 2007, on l'y conduit, et on le met en terre dans le cimetière de la ville.
 
-Sa mère raconte qu'elle a trouvé alors, dans son ordinateur, une petite vidéo où il se filme trois mois avant sa mort et annonce, en donnant son poids, qu'il va mourir. Elle parle aussi de rêves, dont l'un lui promettait d'autres enfants. Ces récits n'engagent qu'elle. Ce qui est sûr, c'est qu'elle met au monde des jumeaux, Francesca et Michele, le 12 octobre 2010, quatre ans jour pour jour après la mort de Carlo.
+Sa mère raconte qu'elle a trouvé alors, dans son ordinateur, une petite vidéo qu'il avait tournée seul, deux ou trois mois avant sa mort. Il y dit que, lorsqu'il pèsera soixante-dix kilos, il sera destiné à mourir. Elle parle aussi de rêves, dont l'un lui promettait d'autres enfants. Ces récits n'engagent qu'elle. Ce qui est sûr, c'est qu'elle met au monde des jumeaux, Francesca et Michele, le 12 octobre 2010, quatre ans jour pour jour après la mort de Carlo.
 
 L'exposition continue sans lui. On l'imprime sur des panneaux, on la traduit, et des milliers de paroisses la reçoivent sur les cinq continents.
 

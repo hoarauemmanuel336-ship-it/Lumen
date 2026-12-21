@@ -63,7 +63,7 @@ L'Église croit que leur mariage a été un vrai mariage, et qu'ils ont vécu en
 
 ![joseph-enfant.jpg | Saint Joseph et l'Enfant Jésus, par Bartolomé Esteban Murillo, vers 1670-1675. Le peintre l'a voulu jeune | - | domaine public | https://commons.wikimedia.org/wiki/File:Murillo_-_Saint_Joseph_and_the_Christ_Child,_ca._1670-75.jpg]
 
-L'empereur Auguste ordonne un recensement, et chacun doit se faire inscrire dans la ville de sa famille. Joseph prend la route avec Marie, qui est près d'accoucher. Il y a environ cent cinquante kilomètres jusqu'à Bethléem, la ville de David.
+L'empereur Auguste, écrit Luc, ordonne un recensement, et chacun doit se faire inscrire dans la ville de sa famille. Joseph prend la route avec Marie, qui est près d'accoucher. Il y a environ cent cinquante kilomètres jusqu'à Bethléem, la ville de David.
 
 À Bethléem, il n'y a pas de place pour eux dans la salle où l'on reçoit les hôtes. L'enfant naît là où l'on abrite les bêtes, et Marie le couche dans une mangeoire. Des bergers arrivent dans la nuit, envoyés par un ange, et ils trouvent *« Marie, Joseph, et le nouveau-né couché dans la mangeoire »* **Luc 2:16**. Le huitième jour, l'enfant est circoncis, comme tous les garçons d'Israël, et reçoit le nom que l'ange avait dit.
 

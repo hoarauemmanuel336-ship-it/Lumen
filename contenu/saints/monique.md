@@ -65,7 +65,7 @@ Le nouveau-né est marqué du signe de la croix et reçoit un peu de sel sur la 
 
 ![monique-ecole.jpg | Monique conduit Augustin à l'école, par Nicolò di Pietro, vers 1413-1415, à la Pinacothèque du Vatican | - | domaine public | https://commons.wikimedia.org/wiki/File:7_Nicolo_di_Pietro._1413-15._The_Saint_Augustine_Taken_to_School_by_Saint_Monica._Pinacoteca,_Vatican..jpg]
 
-Il est très doué, et son père dépense au-dessus de ses moyens pour ses études. L'année de ses seize ans, faute d'argent, il doit rester à la maison. Un jour, aux bains publics, Patrice s'aperçoit que son fils devient un homme. Il rentre tout joyeux l'annoncer à sa femme, car il se voit déjà grand-père. Il vient de s'inscrire lui aussi parmi les catéchumènes. Monique, elle, tremble. Elle prend Augustin à part et l'avertit avec une grande inquiétude de ne pas courir les filles, et surtout de ne pas toucher à la femme d'un autre. « Cela me paraissait des conseils de bonne femme, écrit-il, et j'aurais rougi d'y obéir. »
+Il est très doué, et son père dépense au-dessus de ses moyens pour ses études. L'année de ses quinze ans, faute d'argent, il doit rester à la maison. Un jour, aux bains publics, Patrice s'aperçoit que son fils devient un homme. Il rentre tout joyeux l'annoncer à sa femme, car il se voit déjà grand-père. Il vient de s'inscrire lui aussi parmi les catéchumènes. Monique, elle, tremble. Elle prend Augustin à part et l'avertit avec une grande inquiétude de ne pas courir les filles, et surtout de ne pas toucher à la femme d'un autre. « Cela me paraissait des conseils de bonne femme, écrit-il, et j'aurais rougi d'y obéir. »
 
 Elle aurait pu chercher à le marier. Elle y pense et ne le fait pas, de peur qu'une épouse ne lui coupe la carrière. Ses deux parents tenaient trop à sa réussite, dit Augustin, son père parce qu'il ne pensait presque pas à Dieu, sa mère parce qu'elle croyait que l'étude y conduirait leur fils. Elle avait fui le centre de Babylone, la ville qui dans la Bible a oublié Dieu, mais elle traînait encore, ajoute-t-il, dans les faubourgs.
 
@@ -147,7 +147,7 @@ Ils rentrent ensuite à Milan. Ambroise baptise Augustin, Adéodat et Alypius pe
 
 ### Le jardin intérieur
 
-![monique-ostie.jpg | Saint Augustin et sainte Monique, par Ary Scheffer, 1854 | - | domaine public | https://commons.wikimedia.org/wiki/File:Saint_Augustine_and_Saint_Monica.jpg]
+![monique-ostie.jpg | Saint Augustin et sainte Monique, par Ary Scheffer, 1854, à la National Gallery de Londres | - | domaine public | https://commons.wikimedia.org/wiki/File:Saint_Augustine_and_Saint_Monica.jpg]
 
 Ils ont décidé de rentrer vivre ensemble en Afrique, au service de Dieu. À Ostie, le port de Rome, ils se remettent de la longue route avant la traversée. La maison a un jardin intérieur. La mère et le fils sont seuls à une fenêtre, et ils parlent « avec une grande douceur ».
 
@@ -189,7 +189,7 @@ Vieil évêque, Augustin disait encore qu'il devait sa conversion aux larmes de 
 
 À Ostie, une inscription en vers marquait sa tombe. On l'attribue d'ordinaire à un consul romain du début du Ve siècle, Anicius Auchenius Bassus, mais un historien la croit bien plus récente. On n'en connaissait le texte que par des manuscrits, quand, en 1945, des enfants creusent un trou dans la cour de l'église Sainte-Aurée, à Ostie, pour y planter un poteau de jeu. Ils trouvent un morceau de la pierre. Elle dit : « Ici ta mère très pure a déposé ses cendres, Augustin, autre lumière jointe à tes mérites. » Et elle finit en la nommant « mère des vertus, plus heureuse encore par son enfant ».
 
-Longtemps, on parle peu d'elle. Au Moyen Âge, les religieux qui suivent la règle d'Augustin se mettent à l'honorer comme leur mère à tous. En avril 1430, avec la permission du pape Martin V, ils vont chercher ses restes à Ostie et les rapportent à Rome. On les dépose ensuite dans l'église Saint-Augustin, où un lettré, Maffeo Vegio, lui offre un tombeau sculpté.
+Longtemps, on parle peu d'elle. Au Moyen Âge, les religieux qui suivent la règle d'Augustin se mettent à l'honorer comme leur mère à tous. En avril 1430, sur l'ordre du pape Martin V, ils vont chercher ses restes à Ostie et les rapportent à Rome. On les dépose ensuite dans l'église Saint-Augustin, où un lettré, Maffeo Vegio, lui offre un tombeau sculpté.
 
 ### Sa fête et ses images
 

@@ -35,7 +35,7 @@ Rita vient de Roccaporena, un hameau serré entre des parois de roche, à une he
 
 Un contrat de 1446 nomme Rita « fille d'Antonio Lotti ». La tradition donne à sa mère le nom d'Amata. Son propre nom est sans doute le diminutif de Margherita, Marguerite. On place sa naissance vers 1381, sans en avoir la preuve. Cavallucci, qui n'est pas à l'aise avec les dates, fait déjà vivre ses parents en 1309.
 
-Il raconte aussi que, dès qu'ils apprenaient une dispute, ils allaient trouver les ennemis et cherchaient à les réunir, tantôt avec des mots aimables, tantôt avec des menaces, en leur rappelant ce que le Christ a souffert pour eux. Ils ne repartaient pas avant que la paix soit faite. On les appelait, dans les environs, « les faiseurs de paix de Jésus Christ ». Cette charge a existé dans la région : des hommes et des femmes respectés amenaient deux familles à se pardonner devant témoins, et l'on mettait l'accord par écrit.
+Il raconte aussi que, dès qu'ils apprenaient une dispute, ils allaient trouver les ennemis et cherchaient à les réunir, tantôt avec des mots aimables, tantôt avec des menaces, en leur rappelant ce que le Christ a souffert pour eux. Ils ne repartaient pas avant que la paix soit faite. On les appelait, dans les environs, « les faiseurs de paix de Jésus Christ ». Cette charge a existé dans la région : des personnes respectées amenaient deux familles à se pardonner devant témoins, et l'on mettait l'accord par écrit.
 
 Le reste de l'enfance est fait de merveilles. Les parents sont vieux et n'espèrent plus d'enfant ; un ange annonce à la mère qu'elle aura une fille. Quelques jours après la naissance, des abeilles blanches entrent dans la bouche du bébé endormi et en ressortent sans le piquer. On racontait la même chose de saint Ambroise, l'évêque de Milan, et l'image annonçait d'ordinaire un enfant aux paroles de miel. Les abeilles de Rita étaient déjà peintes sur une vieille toile du couvent, aujourd'hui perdue, que les enquêteurs de 1626 ont eue entre les mains.
 
@@ -119,7 +119,7 @@ Rita rentre au couvent et se jette aux pieds d'un crucifix. Elle pleure. Elle pe
 
 ### « Quinze ans, tu as souffert l'épine »
 
-![rita-de-cascia-epine.jpg | Rita reçoit l'épine, tableau du monastère de Cascia, de date inconnue | - | domaine public | https://commons.wikimedia.org/wiki/File:S.Rita_da_Cascia.jpg]
+![rita-de-cascia-epine.jpg | Rita reçoit l'épine, image de dévotion de date inconnue | - | domaine public | https://commons.wikimedia.org/wiki/File:S.Rita_da_Cascia.jpg]
 
 De toute la vie de Rita, c'est l'événement le mieux attesté. Les vers peints sur son cercueil, par des gens qui l'avaient connue, s'adressent à elle : « Tu as reçu une des épines du Christ », et un peu plus bas : « Quinze ans, tu as souffert l'épine. » Le peintre l'a représentée l'épine entre les doigts, la marque au front. Quand on a examiné ses restes, en 1972, on a trouvé sur l'os du front une petite zone abîmée. La médecine peut y voir la trace d'une infection. Elle ne dit pas d'où venait la plaie ni ce que Rita a vécu ce soir-là.
 

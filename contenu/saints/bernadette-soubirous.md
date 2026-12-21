@@ -203,7 +203,7 @@ L'inaction lui coûte. Elle aurait aimé soigner les malades, s'occuper des enfa
 
 La nuit, quand elle ne dort pas, elle pense que la terre est ronde et qu'il fait jour quelque part. Il y a donc toujours, à cette heure, une église où l'on célèbre la messe, et elle s'y unit de son lit. Des images de la messe sont collées au mur, et elle les suit à la lueur de la veilleuse. « Il n'y a que ce vilain petit enfant de chœur qui reste toujours immobile et qui n'agite jamais sa sonnette, dit-elle. J'en ai des impatiences. Il y a des moments où il me prend envie de le secouer. »
 
-Lourdes, pendant ce temps, est devenue immense. En 1876, trente-cinq évêques viennent y couronner la statue de la Vierge, devant une foule énorme. Un prêtre de Nevers le lui raconte et la plaint de n'avoir pas été là. « Moi ? Et qu'aurais-je fait au milieu de tout ce monde ? Oh ! que j'étais bien mieux dans mon petit coin d'infirmerie ! »
+Lourdes, pendant ce temps, est devenue immense. En 1876, trente-cinq évêques et prélats viennent y couronner la statue de la Vierge, devant une foule énorme. Un prêtre de Nevers le lui raconte et la plaint de n'avoir pas été là. « Moi ? Et qu'aurais-je fait au milieu de tout ce monde ? Oh ! que j'étais bien mieux dans mon petit coin d'infirmerie ! »
 
 Le 8 septembre 1877, elle apprend à la chapelle que l'abbé Peyramale est mort. Elle s'affaisse à genoux avec un cri : « Oh ! Monsieur le Curé ! » Elle dit que ce sera bientôt son tour.
 

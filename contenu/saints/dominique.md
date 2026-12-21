@@ -60,7 +60,7 @@ Ceux que nous appelons les cathares, et qu'on appelait alors les albigeois ou si
 
 ### Le mariage manqué
 
-L'ambassade réussit, le roi est content, et il renvoie Diègue chercher la fiancée avec une escorte plus belle encore. Quand ils arrivent, la jeune fille est morte. Certains historiens pensent plutôt qu'elle était entrée au couvent.
+L'ambassade réussit, le roi est content, et il renvoie Diègue chercher la fiancée avec une escorte plus belle encore. Quand ils arrivent, la jeune fille est morte. On a dit aussi qu'elle était entrée au monastère.
 
 Diègue renvoie un messager au roi et part pour Rome avec Dominique. Là, il demande au pape Innocent III la permission de quitter son évêché pour aller annoncer le Christ aux Coumans, un peuple païen des plaines au nord de la mer Noire. Le pape refuse et le renvoie chez lui. Dominique, lui, n'oubliera pas les Coumans. Il en parlera jusqu'à sa mort.
 

@@ -118,7 +118,7 @@ Le dimanche, il monte en chaire, une tribune d'où l'on parle à toute l'église
 
 Ces premiers sermons sont durs, comme les recueils dont les curés se servaient alors. La danse est « la corde par laquelle le démon traîne le plus d'âmes en enfer ». Il attaque les cabarets, où les pères laissent l'argent du pain, et quand un cabaretier vient se plaindre d'être ruiné, il lui donne de quoi changer de métier. À ceux qui dansent, il refuse l'absolution, c'est-à-dire le pardon donné au nom de Dieu à la fin de la confession, tant qu'ils n'y renoncent pas. Entre 1835 et 1841 encore, une jeune fille d'Ars qui ne dansait qu'un jour par an, à la fête du village de ses parents, est restée six ans sans communier. Même Catherine Lassagne, qui l'admirera plus que personne, l'a craint pendant près de dix ans, et elle est allée jusqu'à demander à Dieu de l'éloigner d'Ars.
 
-Il tenait cette sévérité du séminaire et de son époque. Elle s'est adoucie peu à peu, surtout après 1840. Il avait écouté beaucoup de gens, des confrères plus indulgents l'avaient conseillé, et il étudiait la morale de saint Alphonse de Liguori, pour qui le confesseur est un père avant d'être un médecin, un maître et un juge. Dès le début, pourtant, il avait aussi d'autres moyens. Un dimanche de fête, il invite les jeunes filles à manger les fruits de son jardin pendant qu'on danse sur la place. « N'êtes-vous pas plus heureuses que celles qui dansent ? » Une autre fois, il en réunit quelques-unes pour dire le chapelet, et la plus portée à s'amuser dira que ce jour-là il lui a changé le cœur.
+Il tenait cette sévérité du séminaire et de son époque. Elle s'est adoucie peu à peu, surtout après 1840. Il avait écouté beaucoup de gens, des confrères plus indulgents l'avaient conseillé, et il étudiait la morale de saint Alphonse de Liguori, pour qui le confesseur est à la fois un père, un médecin, un maître et un juge. Dès le début, pourtant, il avait aussi d'autres moyens. Un dimanche de fête, il invite les jeunes filles à manger les fruits de son jardin pendant qu'on danse sur la place. « N'êtes-vous pas plus heureuses que celles qui dansent ? » Une autre fois, il en réunit quelques-unes pour dire le chapelet, et la plus portée à s'amuser dira que ce jour-là il lui a changé le cœur.
 
 ### Les chansons sous la fenêtre
 
@@ -150,7 +150,7 @@ L'Église enseigne que le démon existe et qu'il ne peut rien contre la liberté
 
 En 1827, une vingtaine d'étrangers arrivent chaque jour. La dernière année de sa vie, l'homme qui les conduit en voiture les estimera à plus de cent mille. Les auberges ne suffisent pas, et des gens dorment dans les prés. On vend son portrait, et il n'accepte jamais de poser.
 
-Certains confrères s'irritent de voir leurs paroissiens courir chez un prêtre qui sait si peu de latin. Une lettre qui le dénonce lui tombe entre les mains. Il la signe et l'envoie lui-même à l'évêque. Mgr Devie lui demandera de soumettre à son conseil les cas de conscience difficiles. Il en envoie plus de deux cents, et ses solutions sont trouvées justes.
+Certains confrères s'irritent de voir leurs paroissiens courir chez un prêtre qui sait si peu de latin. Une lettre qui le dénonce lui tombe entre les mains. Il la signe et l'envoie lui-même à l'évêque. Mgr Devie lui demandera de soumettre à son conseil les cas de conscience difficiles. Il en envoie plus de deux cents, et l'évêque, sauf dans deux cas, trouve ses solutions justes.
 
 Catherine Lassagne lui disait que les autres missionnaires courent après les pécheurs, et que les pécheurs, eux, couraient après lui. « C'est bien quasi vrai ! »
 
@@ -192,7 +192,7 @@ Depuis longtemps, il rêve d'un coin tranquille où, dit-il, pleurer sa pauvre v
 
 Dans la nuit du 11 au 12 septembre 1843, il se glisse à travers la haie de son jardin, son bréviaire sous le bras, le livre des prières que les prêtres disent chaque jour. L'instituteur le rattrape dans les champs, où il s'est égaré, et l'accompagne. Ils marchent sept heures jusqu'à Dardilly, en disant le chapelet. Ars se vide en deux jours. Même un cabaretier lui écrit pour le supplier de revenir. Bientôt, les pèlerins le retrouvent chez son frère, qui proteste : « Je ne suis plus le maître chez moi ! »
 
-Son évêque souhaite qu'il reste à Ars. Il lui propose tout de même une petite chapelle de pèlerinage, au milieu des étangs. Le curé y dit la messe avec l'abbé Raymond, un confrère venu le chercher, puis se décide. « Le bon Dieu ne me veut pas ici. » Où veut-il donc aller ? « Retournons à Ars ! » Le 19 septembre, on sonne les cloches, et les batteurs de blé accourent en habits de travail. Il arrive à pied, appuyé sur un bâton. « Tout était donc perdu ? Eh bien, tout est retrouvé ! Je ne vous quitterai plus, mes enfants. »
+Son évêque souhaite qu'il reste à Ars. Il lui propose tout de même une petite chapelle de pèlerinage, au milieu des marais. Le curé y dit la messe avec l'abbé Raymond, un confrère venu le chercher, puis se décide. « Le bon Dieu ne me veut pas ici. » Où veut-il donc aller ? « Retournons à Ars ! » Le 19 septembre, on sonne les cloches, et les batteurs de blé accourent en habits de travail. Il arrive à pied, appuyé sur un bâton. « Tout était donc perdu ? Eh bien, tout est retrouvé ! Je ne vous quitterai plus, mes enfants. »
 
 ### Ce qu'on lui enlève
 
@@ -246,6 +246,6 @@ L'Église a retenu deux guérisons pour le déclarer bienheureux. L'une est cell
 
 ![jean-marie-vianney-basilique.jpg | La basilique d'Ars en 2022 : au premier plan, l'ancienne église ; derrière, les coupoles ajoutées après sa mort | - | CC0 | https://commons.wikimedia.org/wiki/File:Basilique_d%27Ars_en_avril_2022.JPG]
 
-On le fête le 4 août, jour de sa mort. Son corps repose à Ars, dans une châsse de verre et de métal, dans la grande église construite contre l'ancienne. On y voit toujours sa chaire et son confessionnal, et au presbytère, tout près, sa chambre.
+On le fête le 4 août, jour de sa mort. Son corps repose à Ars, dans la grande église construite contre l'ancienne, où il est exposé dans une châsse, un coffre fait pour les reliques. On y voit toujours sa chaire et son confessionnal, et au presbytère, tout près, sa chambre.
 
 Sur les images, on le reconnaît à son visage creusé, à ses cheveux blancs, au surplis et à l'étole, la longue bande d'étoffe que le prêtre porte autour du cou pour confesser. Près du village, un monument rappelle sa rencontre avec le petit berger de 1818. Antoine Givre avait vieilli à Ars. Il suivit son curé de peu, avant tous les autres paroissiens.

@@ -36,7 +36,7 @@ Catalina quitte Fontiveros avec ses fils et s'installe à Medina del Campo, la v
 
 ### L'hôpital de Medina
 
-![jean-de-la-croix-hopital.jpg | Le jeune Jean, à droite, au service des malades de l'hôpital de Medina, gravure de Francesco Zucchi, Venise, 1748 | - | domaine public | https://commons.wikimedia.org/wiki/File:Album_sw._Jana_od_Krzyza_1929_(105934824).jpg]
+![jean-de-la-croix-hopital.jpg | Le jeune Jean, à droite, au service des malades de l'hôpital de Medina, gravure de Francesco Zucchi, XVIIIe siècle | - | domaine public | https://commons.wikimedia.org/wiki/File:Album_sw._Jana_od_Krzyza_1929_(105934824).jpg]
 
 Un gentilhomme, Alonso Álvarez, qui a tout quitté pour s'occuper des pauvres dans un hôpital de la ville, remarque l'enfant et le prend avec lui. On y soigne la syphilis. Jean sert les malades et va quêter pour eux dans les rues. On lui permet de suivre les cours des jésuites, qui viennent d'ouvrir un collège. Son frère Francisco racontait qu'on le cherchait parfois la nuit dans tout l'hôpital, et qu'on finissait par le trouver au milieu des fagots, en train d'étudier.
 
@@ -56,7 +56,7 @@ Le soir, elle arrive toute joyeuse auprès de ses filles. Elle a « un frère et
 
 ### Duruelo
 
-![jean-de-la-croix-duruelo.jpg | Jean devant la masure de Duruelo, que l'on répare, gravure de Francesco Zucchi, Venise, 1748 | - | domaine public | https://commons.wikimedia.org/wiki/File:Album_sw._Jana_od_Krzyza_1929_(105934889).jpg]
+![jean-de-la-croix-duruelo.jpg | Jean devant la masure de Duruelo, que l'on répare, gravure de Francesco Zucchi, XVIIIe siècle | - | domaine public | https://commons.wikimedia.org/wiki/File:Album_sw._Jana_od_Krzyza_1929_(105934889).jpg]
 
 On a donné à Thérèse une bicoque dans un hameau perdu entre Avila et Salamanque, Duruelo. Il y a un porche, une chambre, un grenier et une petite cuisine, le tout si sale qu'à sa première visite elle n'a pas osé y dormir. À l'automne 1568, Jean y arrive le premier avec un ouvrier. Il porte un habit de grosse laine cousu par les carmélites, et ses pieds sont nus. De là vient le nom de carmes déchaux, ou déchaussés, que l'on donnera aux frères réformés. Il balaie, monte des cloisons, fait du porche une chapelle et du grenier un chœur.
 
@@ -100,7 +100,7 @@ Il raconta à une carmélite qu'en chantant ces vers il avait eu un jour l'impre
 
 ### L'évasion
 
-![jean-de-la-croix-evasion.jpg | L'évasion de Tolède. À gauche, Jean descend le long du mur ; à droite, une lumière le guide. Gravure de Francesco Zucchi, Venise, 1748 | - | domaine public | https://commons.wikimedia.org/wiki/File:Album_sw._Jana_od_Krzyza_1929_(105935007).jpg]
+![jean-de-la-croix-evasion.jpg | L'évasion de Tolède. À gauche, Jean descend le long du mur ; à droite, une lumière le guide. Gravure de Francesco Zucchi, XVIIIe siècle | - | domaine public | https://commons.wikimedia.org/wiki/File:Album_sw._Jana_od_Krzyza_1929_(105935007).jpg]
 
 Au printemps, le geôlier change. Le nouveau est un jeune frère, Jean de Sainte-Marie, qui vient de Valladolid et ne connaît pas l'affaire. Il voit un homme en loques qui le remercie pour chaque chose. Il lui donne une tunique propre, du fil et des ciseaux pour se recoudre. À l'heure de la sieste, quand le couvent dort, il lui ouvre et le laisse prendre l'air dans la salle voisine. Jean regarde par les fenêtres et observe.
 
@@ -162,7 +162,7 @@ Thérèse est morte en 1582, et les déchaux se gouvernent maintenant eux-mêmes
 
 À une femme de Grenade qui se croit abandonnée de Dieu, il écrit une lettre pleine de tendresse et d'impatience. Elle n'a jamais été mieux qu'à présent, lui dit-il, puisqu'elle n'a jamais été si humble. « Celui qui ne veut rien d'autre que Dieu ne marche pas dans les ténèbres, si obscur et si pauvre qu'il se voie. »
 
-D'après la tradition du couvent, il priait un soir devant un tableau du Christ portant sa croix, quand il entendit : « Que veux-tu que je t'accorde pour ce que tu as fait pour moi ? » « Seigneur, répondit-il, que je sois méprisé et que je souffre pour toi. » L'image est encore à Ségovie. Des compagnons savaient aussi qu'il demandait à Dieu de mourir sans charge, en un lieu où personne ne le connaîtrait.
+D'après la tradition du couvent, il priait un soir devant un tableau du Christ portant sa croix, quand il entendit : « Que veux-tu que je t'accorde pour ce que tu as fait pour moi ? » « Seigneur, répondit-il, que je sois méprisé et que je souffre pour toi. » Les frères de Ségovie vénéraient ensuite ce tableau dans le chœur de leur couvent. Des compagnons savaient aussi qu'il demandait à Dieu de mourir sans charge, en un lieu où personne ne le connaîtrait.
 
 ### Le chapitre de Madrid
 
@@ -174,7 +174,7 @@ On parle de l'envoyer au Mexique. En attendant, il se retire à La Peñuela, un 
 
 ### Les plaies
 
-![jean-de-la-croix-ubeda.jpg | La mort de Jean, au milieu de ses frères, gravure de Francesco Zucchi, Venise, 1748 | - | domaine public | https://commons.wikimedia.org/wiki/File:Album_sw._Jana_od_Krzyza_1929_(105935184).jpg]
+![jean-de-la-croix-ubeda.jpg | La mort de Jean, au milieu de ses frères, gravure de Francesco Zucchi, XVIIIe siècle | - | domaine public | https://commons.wikimedia.org/wiki/File:Album_sw._Jana_od_Krzyza_1929_(105935184).jpg]
 
 En septembre, la fièvre le prend et ne le lâche plus. Il faut un médecin. On lui propose Baeza, où tout le monde l'aime. Il choisit Úbeda, parce qu'on ne l'y connaît pas. Il y arrive le 28 septembre. Le prieur, Francisco Crisóstomo, lui garde rancune d'une vieille réprimande. Il le reçoit mal et lui mesure la nourriture. Un jour où Jean fait demander la permission de ne pas descendre au réfectoire, il exige qu'il y vienne, et Jean se traîne jusque-là.
 

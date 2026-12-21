@@ -97,7 +97,7 @@ Irénée écrit : « Luc, le compagnon de Paul, a mis dans un livre l'Évangile 
 
 ### Ce que Marie gardait dans son cœur
 
-![luc-annonciation.jpg | L'Annonciation, que Luc est seul à raconter. Fresque de Fra Angelico, vers 1440-1445, couvent San Marco, à Florence | - | domaine public | https://commons.wikimedia.org/wiki/File:Angelico_-_Annunciation_-_San_Marco_north_corridor.jpg]
+![luc-annonciation.jpg | L'Annonciation, que Luc est seul à raconter. Fresque de Fra Angelico, milieu du quinzième siècle, couvent San Marco, à Florence | - | domaine public | https://commons.wikimedia.org/wiki/File:Angelico_-_Annunciation_-_San_Marco_north_corridor.jpg]
 
 Après la dédicace, le style change d'un coup. On croirait lire un vieux livre de la Bible. Un prêtre âgé, Zacharie, entre dans le Temple pour brûler l'encens, et un ange lui annonce un fils. Six mois plus tard, le même ange est envoyé à Nazareth, chez une jeune fille. Luc est le seul à raconter cette visite. Dieu veut se faire homme, et il attend la réponse de Marie. Troublée, elle demande comment cela se fera, puisqu'elle est vierge. L'ange lui répond que l'enfant sera l'œuvre de l'Esprit Saint, *« car rien n'est impossible à Dieu »* **Luc 1:37**. Et elle consent : *« Voici la servante du Seigneur ; qu'il m'advienne selon ta parole. »* **Luc 1:38**
 
@@ -149,13 +149,13 @@ Le livre s'arrête à Rome, sur Paul prisonnier qui reçoit ses visiteurs *« av
 
 ### Une mort que l'on connaît mal
 
-Après la mort de Paul, on perd la trace de Luc. La notice ancienne le fait écrire en Achaïe, dans le sud de la Grèce, et mourir en Béotie, très âgé. À Thèbes, la principale ville de cette région, on montre encore, dans une église qui porte son nom, le sarcophage de pierre où il aurait d'abord été déposé. Des récits plus tardifs en font un martyr.
+Après la mort de Paul, on perd la trace de Luc. La notice ancienne le fait écrire en Achaïe, dans le sud de la Grèce, et mourir en Béotie, très âgé. À Thèbes, la principale ville de cette région, on montre encore, dans l'église d'un cimetière, le sarcophage de pierre où il aurait d'abord été déposé. Des récits plus tardifs en font un martyr.
 
 En 357, l'empereur Constance fait venir ses ossements à Constantinople, l'actuelle Istanbul, avec ceux de l'apôtre André. Saint Jérôme, le traducteur de la Bible en latin, le rapporte trente-cinq ans après.
 
 ### Le cercueil de Padoue
 
-![luc-cage.jpg | La cage de fer du Moyen Âge où l'on gardait le corps de Luc, dans l'abbaye Sainte-Justine, à Padoue | Didier Descouens | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Santa_Giustina_(Padua)_-_Corridor_of_the_Martyrs_-_The_old_cage_of_St_Luc.jpg]
+![luc-cage.jpg | L'ancienne cage de fer dite de saint Luc, dans l'abbaye Sainte-Justine, à Padoue | Didier Descouens | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Santa_Giustina_(Padua)_-_Corridor_of_the_Martyrs_-_The_old_cage_of_St_Luc.jpg]
 
 Au douzième siècle, les bénédictins de Sainte-Justine, à Padoue, dans le nord de l'Italie, annoncent avoir retrouvé le corps de Luc. Selon la légende, un prêtre l'avait apporté de Constantinople des siècles plus tôt pour le mettre à l'abri. En 1354, l'empereur Charles IV emporte le crâne à Prague.
 
@@ -167,11 +167,11 @@ L'évêque orthodoxe de Thèbes avait demandé un fragment de ces reliques, les 
 
 ### Le peintre de la Vierge
 
-![luc-vierge.jpg | Saint Luc dessinant la Vierge, par Rogier van der Weyden, vers 1435, musée des Beaux-Arts de Boston | - | domaine public | https://commons.wikimedia.org/wiki/File:Saint_Luke_Drawing_the_Virgin_MFA_Boston.jpg]
+![luc-vierge.jpg | Saint Luc dessinant la Vierge, par Rogier van der Weyden, entre 1435 et 1440, musée des Beaux-Arts de Boston | - | domaine public | https://commons.wikimedia.org/wiki/File:Saint_Luke_Drawing_the_Virgin_MFA_Boston.jpg]
 
-Dans beaucoup de tableaux, Luc tient un pinceau. Une tradition raconte qu'il fit le portrait de Marie. On la trouve pour la première fois dans un texte attribué à un historien de Constantinople du sixième siècle, Théodore le Lecteur : une impératrice aurait envoyé de Jérusalem une image de la Mère de Dieu peinte par l'apôtre Luc. À Constantinople, à Rome et ailleurs, beaucoup d'icônes de la Vierge ont passé pour l'œuvre de sa main. La plus célèbre à Rome est celle de Sainte-Marie-Majeure. Celles que l'on a pu étudier sont plus récentes de plusieurs siècles.
+Dans beaucoup de tableaux, Luc tient un pinceau. Une tradition raconte qu'il fit le portrait de Marie. On la trouve pour la première fois dans un texte attribué à un historien de Constantinople du sixième siècle, Théodore le Lecteur : une impératrice aurait envoyé de Jérusalem une image de la Mère de Dieu peinte par l'apôtre Luc. À Constantinople, à Rome et ailleurs, beaucoup d'icônes de la Vierge ont passé pour l'œuvre de sa main. La plus célèbre à Rome est celle de Sainte-Marie-Majeure. Les historiens de l'art en ont daté plusieurs, et elles sont bien plus récentes que lui : la Vierge de Vladimir, en Russie, est du douzième siècle.
 
-Aucun auteur des premiers temps ne parle d'un Luc peintre. Vers l'an 400, saint Augustin écrit même que nous ne connaissons pas le visage de la Vierge Marie. En 2000, le pape Jean-Paul II parlait d'une « pieuse tradition », et trouvait plus important le portrait que Luc a tracé d'elle dans son livre, où on la voit troublée devant l'ange, puis chantant chez sa parente Élisabeth. Les peintres l'ont pris pour patron. Vers 1435, le Flamand Rogier van der Weyden l'a peint à genoux devant la Vierge qui allaite, un petit papier à la main, en train de la dessiner.
+Aucun auteur des premiers temps ne parle d'un Luc peintre. Au début du cinquième siècle, saint Augustin écrit même que nous ne connaissons pas le visage de la Vierge Marie. En 2000, le pape Jean-Paul II parlait d'une « pieuse tradition », et trouvait plus important le portrait que Luc a tracé d'elle dans son livre, où on la voit troublée devant l'ange, puis chantant chez sa parente Élisabeth. Les peintres l'ont pris pour patron. Entre 1435 et 1440, le Flamand Rogier van der Weyden l'a peint à genoux devant la Vierge qui allaite, un petit papier à la main, en train de la dessiner.
 
 ### Le bœuf et la fête
 

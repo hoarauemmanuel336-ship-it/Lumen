@@ -120,7 +120,7 @@ Chacun y meurt selon sa religion. On lit le Coran aux musulmans, on donne aux hi
 
 ### Les enfants et les lépreux
 
-En 1955, les sœurs ouvrent une maison pour les enfants abandonnés, trouvés aux portes ou sur les tas d'ordures. En 1957, elles vont soigner les lépreux dans leurs quartiers avec un dispensaire mobile. La maladie mutile les mains et les visages, et ceux qui en sont atteints sont chassés de partout. Ils auront plus tard leur propre village.
+En 1955, les sœurs ouvrent une maison pour les enfants abandonnés, trouvés aux portes ou sur les tas d'ordures. Elles vont aussi soigner les lépreux dans les quartiers de Calcutta, avec des remèdes, des pansements et de la nourriture. La maladie mutile les mains et les visages, et ceux qui en sont atteints sont chassés de partout. Ils auront plus tard leur propre village.
 
 Mère Teresa dit de plus en plus souvent ce que ces gens lui ont appris. La pire maladie qu'elle ait rencontrée est de se savoir de trop, sans personne qui vous attende.
 
@@ -180,7 +180,7 @@ En août 1982, l'armée israélienne assiège l'ouest de Beyrouth, où sont retr
 
 ### L'Albanie
 
-Dans les années 1980, elle ouvre des maisons dans presque tous les pays communistes, là où l'Église est à peine tolérée, et jusqu'en Union soviétique. Celui qui lui reste fermé le plus longtemps est l'Albanie. Sa mère et sa sœur s'y étaient installées avant la guerre. Le régime d'Enver Hoxha avait interdit toute religion et tenait Mère Teresa pour un agent du Vatican. Pendant des années, elle avait demandé à les revoir. La vieille Drane ne désirait plus que cela. On avait refusé. On l'a vue sortir en pleurs d'une ambassade ; pour elle-même, disait-elle à Dieu, elle pouvait accepter, mais elle ne comprenait pas que sa mère ait à souffrir. Drane et Aga sont mortes à Tirana sans elle. Elle n'y entre qu'en août 1989, le régime encore en place. Elle va sur leurs tombes, puis elle porte des fleurs sur celle d'Enver Hoxha et y prie. On le lui a reproché ; la veuve du dictateur a raconté que Mère Teresa priait sans rancune. Des sœurs s'installent dans le pays en mars 1991.
+Dans les années 1980, elle ouvre des maisons dans presque tous les pays communistes, là où l'Église est à peine tolérée, et jusqu'en Union soviétique. Celui qui lui reste fermé le plus longtemps est l'Albanie. Sa mère et sa sœur s'y étaient installées avant la guerre. Le régime d'Enver Hoxha avait interdit toute religion et tenait Mère Teresa pour un agent du Vatican. Pendant des années, elle avait demandé à les revoir. La vieille Drane ne désirait plus que cela. On avait refusé. On l'a vue sortir en pleurs d'une ambassade ; pour elle-même, disait-elle à Dieu, elle pouvait accepter, mais elle ne comprenait pas que sa mère ait à souffrir. Drane et Aga sont mortes à Tirana sans elle. Elle n'y entre qu'en août 1989, le régime encore en place. Elle va sur leurs tombes, puis elle porte des fleurs sur celle d'Enver Hoxha et y prie. On le lui a reproché. Des sœurs s'installent dans le pays en mars 1991.
 
 ## Les critiques
 
@@ -188,7 +188,7 @@ Dans les années 1980, elle ouvre des maisons dans presque tous les pays communi
 
 De son vivant, on lui a fait des reproches graves, et certains sont fondés. En 1994, Robin Fox, le rédacteur en chef de *The Lancet*, une grande revue médicale anglaise, passe à Kalighat. Il y voit de la propreté, des plaies bien soignées et beaucoup de bonté. Il voit aussi que des médecins passent de temps en temps, mais que les sœurs et les volontaires décident le plus souvent seuls des traitements, sans méthode pour repérer ceux qui pourraient guérir. Un jeune homme fiévreux n'a pas reçu d'emblée le remède du paludisme. Les calmants puissants manquent. D'autres visiteurs ont vu des seringues rincées à l'eau froide et réutilisées, et des cancéreux soulagés avec de l'aspirine. Le journaliste Christopher Hitchens, qui lui a consacré un film et un livre très durs, a écrit qu'elle était l'amie de la pauvreté, et non celle des pauvres.
 
-On a répondu que Kalighat n'est pas un hôpital. Mère Teresa l'avait ouvert pour ceux dont les hôpitaux ne voulaient pas, qui sans cela seraient morts dehors, et environ la moitié en ressortaient vivants, selon elle ; Fox parle même de plus des deux tiers. Quant à la morphine, une loi de 1985 la rendait presque introuvable en Inde, même pour les hôpitaux. En douze ans, son usage médical y a baissé de plus de neuf dixièmes. Des soignants l'ont rappelé à Fox dans sa propre revue. Son avocat, Jim Towey, qui l'a bien connue, assure qu'elle employait les calmants quand elle en avait.
+On a répondu que Kalighat n'est pas un hôpital. Mère Teresa l'avait ouvert pour ceux dont les hôpitaux ne voulaient pas, qui sans cela seraient morts dehors, et environ la moitié en ressortaient vivants, selon elle ; Fox parle même de plus des deux tiers. Quant à la morphine, une loi de 1985 la rendait presque introuvable en Inde, même pour les hôpitaux. En douze ans, son usage médical y a baissé de plus de neuf dixièmes. Des lecteurs l'ont rappelé à Fox dans sa propre revue. Son avocat, Jim Towey, qui l'a bien connue, assure qu'elle employait les calmants quand elle en avait.
 
 Cela n'explique pas tout. Une aiguille se stérilise, et un malade qui peut guérir doit être conduit à l'hôpital. La congrégation dit le faire. Les soins se sont améliorés depuis, comme le reconnaît l'un de ses adversaires les plus tenaces, le médecin Aroup Chatterjee.
 
@@ -200,7 +200,7 @@ Les dons venaient du monde entier, par millions. En 1998, le magazine allemand *
 
 Il n'y a pas trace d'un enrichissement. Mère Teresa dormait dans une petite chambre au-dessus de la cuisine, la plus chaude de la maison, sans ventilateur. On a fait remarquer que cet argent devait faire vivre des centaines de maisons dans plus de cent pays. Il reste que les donateurs n'ont pas su comment leur argent était employé, et une œuvre de cette taille leur devait des comptes.
 
-On lui a reproché aussi ses donateurs. En 1981, en Haïti, elle s'est laissé filmer avec Michèle Duvalier, la femme du dictateur, et a dit n'avoir jamais vu des pauvres aussi familiers avec un chef d'État. Elle a aussi accepté une décoration du régime. Un banquier américain, Charles Keating, lui avait donné plus d'un million de dollars ; en 1992, avant qu'il soit condamné à la prison pour avoir trompé des milliers d'épargnants, elle écrit au juge en sa faveur. L'un des procureurs lui répond que cet argent a été volé et lui demande de le rendre. Il dit n'avoir jamais reçu de réponse. Les défenseurs de Mère Teresa font valoir que l'argent était dépensé avant que la fraude soit connue.
+On lui a reproché aussi ses donateurs. En 1981, en Haïti, elle s'est laissé filmer avec Michèle Duvalier, la femme du dictateur, et a dit n'avoir jamais vu des pauvres aussi familiers avec un chef d'État. Elle a aussi accepté une décoration du régime. Un banquier américain, Charles Keating, lui avait donné plus d'un million de dollars ; en 1992, avant qu'il soit condamné à la prison pour avoir trompé des milliers d'épargnants, elle écrit au juge en sa faveur. D'après Hitchens, l'un des procureurs lui a répondu que cet argent avait été volé et lui a demandé de le rendre, sans recevoir de réponse. Les défenseurs de Mère Teresa font valoir que l'argent était dépensé avant que la fraude soit connue.
 
 ### La justice et les conversions
 
@@ -226,9 +226,9 @@ Peu avant sa mort, une sœur la surprend, seule devant une image du Christ, en t
 
 ![mere-teresa-tombe.jpg | Sa tombe, dans la maison mère, à Calcutta. Les fleurs y écrivent en anglais « Tout pour Jésus » | Steve Browne & John Verkleir from Chicago, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mother_Teresa_tomb.jpg]
 
-Le vendredi 5 septembre, elle prépare une lettre à ses sœurs, où elle parle une dernière fois d'apaiser la soif de Jésus. Elle a mal au dos et à la poitrine. Le soir, dans sa chambre, elle dit qu'elle ne peut plus respirer. On appelle un médecin et un prêtre. Le courant est coupé dans le quartier, on tient des lampes autour du lit, et l'appareil à oxygène ne marche pas. Elle meurt vers neuf heures et demie. La lettre n'est pas signée.
+Le vendredi 5 septembre, elle prépare une lettre à ses sœurs, où elle parle une dernière fois d'apaiser la soif de Jésus. Elle a mal au dos et à la poitrine. Le soir, dans sa chambre, elle dit qu'elle ne peut plus respirer. On appelle un médecin et un prêtre. Le courant est coupé dans le quartier. Elle meurt vers neuf heures et demie. La lettre n'est pas signée.
 
-L'Inde lui fait des funérailles d'État, le 13 septembre. L'affût de canon qui la porte à travers Calcutta avait servi pour Gandhi et pour Nehru. Dans un stade couvert, après la messe, un hindou, un musulman, un sikh, un bouddhiste et un parsi viennent prier l'un après l'autre. Puis on la ramène à la maison mère, où on l'enterre au rez-de-chaussée, dans l'ancien réfectoire. Sur la tombe sont gravés des mots de Jésus à ses disciples.
+L'Inde lui fait des funérailles d'État, le 13 septembre. Dans un stade couvert, après la messe, un hindou, un musulman, un sikh, un bouddhiste et un parsi viennent prier l'un après l'autre. Puis on la ramène à la maison mère, où on l'enterre au rez-de-chaussée, dans l'ancien réfectoire. Sur la tombe sont gravés des mots de Jésus à ses disciples.
 
 *« Je vous donne un commandement nouveau : aimez-vous les uns les autres. Comme je vous ai aimés, aimez-vous, vous aussi, les uns les autres. »* **Jean 13:34**
 

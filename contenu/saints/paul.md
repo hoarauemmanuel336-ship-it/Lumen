@@ -29,7 +29,7 @@ On connaît sa vie mieux que celle de tous les autres apôtres, par deux chemins
 
 ### Un pharisien de Tarse
 
-Saul naît dans les premières années de notre ère à Tarse, un grand port de commerce du sud de la Turquie actuelle. On y parle grec. Sa famille est juive et descend de la tribu de Benjamin, celle de Saül, le premier roi d'Israël, dont l'enfant porte le nom. Mais son père a aussi un privilège assez rare pour un homme de province, le titre de citoyen romain, et il le lui transmet. Comme beaucoup de Juifs vivant parmi les Grecs, Saul a donc deux noms, l'un pour la maison, l'autre, Paul, pour le monde romain. On croit souvent, à tort, qu'il a changé de nom en changeant de vie.
+Saul naît dans les premières années de notre ère à Tarse, une grande ville de commerce du sud de la Turquie actuelle. On y parle grec. Sa famille est juive et descend de la tribu de Benjamin, celle de Saül, le premier roi d'Israël, dont l'enfant porte le nom. Mais son père a aussi un privilège, le titre de citoyen romain, et il le lui transmet. Comme beaucoup de Juifs vivant parmi les Grecs, Saul a donc deux noms, l'un pour la maison, l'autre, Paul, pour le monde romain. On croit souvent, à tort, qu'il a changé de nom en changeant de vie.
 
 Il apprend un métier, la fabrication des tentes, et il l'exercera toute sa vie. Puis on l'envoie étudier à Jérusalem auprès de Gamaliel, l'un des maîtres les plus respectés du temps. Il devient pharisien. Les pharisiens étaient des croyants fervents, qui voulaient obéir à la Loi donnée par Dieu à Moïse jusque dans les gestes de tous les jours.
 

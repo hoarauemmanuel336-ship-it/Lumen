@@ -19,7 +19,7 @@ fiche: Écrits | *Souvenirs de l'Oratoire* ; *Le système préventif dans l'édu
 fiche: Béatification | 2 juin 1929, par Pie XI
 fiche: Canonisation | 1er avril 1934, par Pie XI
 fiche: Titre | Père et maître de la jeunesse, donné par saint Jean-Paul II en 1989
-fiche: Patron | Des jeunes apprentis et des éditeurs catholiques d'Italie
+fiche: Patron | Des éducateurs, des écoliers, des jeunes et des éditeurs
 fiche: Fête | 31 janvier
 fiche: Sur les images | En soutane noire, entouré de garçons
 ---
@@ -171,7 +171,7 @@ La raison, parce qu'on explique ce qu'on demande. L'affection, *amorevolezza* en
 
 Tout repose, écrit-il, sur ce que saint Paul dit de la charité : *« Elle excuse tout, elle croit tout, elle espère tout, elle endure tout. »* **1 Corinthiens 13:7**
 
-Ses premiers biographes racontent qu'en 1855 il obtient du ministre Rattazzi d'emmener en promenade, sans un seul gardien, les trois cents détenus de la maison de correction de Turin. « Vous n'en ramènerez pas un seul », lui a dit le ministre. Le soir, il n'en manque pas un. Des historiens en ont douté depuis.
+Ses premiers biographes racontent qu'en 1855 il obtient du ministre Rattazzi d'emmener en promenade, sans un seul gardien, les trois cents détenus de la maison de correction de Turin. « Vous n'en ramènerez pas un seul », lui a dit le ministre. Le soir, il n'en manque pas un. L'un de ces biographes reconnaît pourtant qu'on n'en trouve aucune trace, ni dans les journaux du temps ni dans les archives de la maison.
 
 ## Une famille pour continuer (1859-1884)
 
@@ -233,8 +233,8 @@ Le 30, on laisse entrer tout le monde. Salésiens, écoliers et apprentis défil
 
 ![jean-bosco-tombeau.jpg | L'autel de Don Bosco dans la basilique Marie-Auxiliatrice de Turin ; son corps repose dans l'urne, au-dessus de la table d'autel | TorinoDoc | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Tomba_di_San_Giovanni_Bosco.jpg]
 
-Il avait demandé un enterrement modeste. Le 2 février, on estime à deux cent mille les personnes massées dans les rues de Turin. Il laissait plus de mille religieux et religieuses dans une centaine de maisons, en Europe et en Amérique du Sud. Deux jours avant sa mort, six garçons avaient offert à Dieu leur propre vie en échange de la sienne, sur un papier posé sur l'autel pendant une messe. L'un d'eux, Louis Orione, a fondé à son tour une famille religieuse au service des pauvres, et l'Église l'a déclaré saint.
+Il avait demandé un enterrement modeste. Le 2 février, on estime à deux cent mille les personnes massées dans les rues de Turin. Il laissait plus de neuf cents religieux et religieuses engagés pour toujours, dans cent sept maisons, en Europe et en Amérique du Sud. Deux jours avant sa mort, six garçons avaient offert à Dieu leur propre vie en échange de la sienne, sur un papier posé sur l'autel pendant une messe. L'un d'eux, Louis Orione, a fondé à son tour une famille religieuse au service des pauvres, et l'Église l'a déclaré saint.
 
-À l'automne 1883, un jeune prêtre de Milan, Achille Ratti, était venu voir le Valdocco. Devenu le pape Pie XI, il le béatifie en 1929 et le canonise le 1er avril 1934, jour de Pâques. En 1989, saint Jean-Paul II lui a donné le titre de « père et maître de la jeunesse ». Les salésiens et les Filles de Marie-Auxiliatrice comptent aujourd'hui parmi les plus grandes congrégations de l'Église.
+À l'automne 1883, un jeune prêtre de Milan, Achille Ratti, était venu voir le Valdocco. Devenu le pape Pie XI, il le béatifie en 1929 et le canonise le 1er avril 1934, jour de Pâques. En 1989, saint Jean-Paul II lui a donné le titre de « père et maître de la jeunesse ». Les salésiens étaient plus de quatorze mille en 2021, et on les trouve aujourd'hui dans plus de cent trente pays.
 
 On le fête le 31 janvier, jour de sa mort.

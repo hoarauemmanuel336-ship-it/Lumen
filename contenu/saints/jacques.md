@@ -111,7 +111,7 @@ On ne peut pas vérifier ce récit, qui a déjà cent cinquante ans quand il est
 
 ![jacques-jerusalem.jpg | Le portail de la cathédrale arménienne Saint-Jacques, à Jérusalem | Beko | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Portal_of_Saint_James_Cathedral_in_Jerusalem.jpg]
 
-Dans le quartier arménien de Jérusalem, une cathédrale du douzième siècle porte le nom de saint Jacques. À gauche en entrant, une petite chapelle marque l'endroit où il aurait été décapité, et un morceau de marbre rouge, devant l'autel, celui où les Arméniens disent que sa tête est enterrée. L'église garde des parties beaucoup plus anciennes, du cinquième siècle.
+Dans le quartier arménien de Jérusalem, une cathédrale du douzième siècle porte le nom de saint Jacques. À gauche, une petite chapelle marque l'endroit où, selon les Arméniens, sa tête est enterrée. Un premier oratoire s'élevait là dès le cinquième siècle.
 
 Le corps, selon la tradition d'Occident, est parti vers l'ouest.
 

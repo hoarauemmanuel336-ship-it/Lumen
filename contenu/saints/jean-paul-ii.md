@@ -92,11 +92,11 @@ En juillet 1958, on le convoque à Varsovie en pleines vacances. Il range son sa
 
 ![jean-paul-ii-archeveque.jpg | Mgr Wojtyła, archevêque de Cracovie, en visite chez les carmes de la ville, juin 1967 | - | domaine public | https://commons.wikimedia.org/wiki/File:Karol_Wojty%C5%82a_-_wizytacja_zakonu_oo._Karmelit%C3%B3w_na_Piasku_w_Krakowie_1967.jpg]
 
-Aux portes de Cracovie, le régime a bâti une ville modèle autour d'une aciérie, Nowa Huta, et il l'a voulue sans église. Les ouvriers ont dressé une croix de bois sur le terrain où ils en espéraient une. En avril 1960, on envoie des hommes l'arracher. Les femmes la défendent, et la journée tourne à l'émeute. Depuis Noël 1959, Mgr Wojtyła vient y célébrer la messe de minuit en plein champ, dans le froid. Il demande, il négocie, il revient. L'autorisation finit par arriver, et les habitants bâtissent en grande partie de leurs mains. Il consacre l'église le 15 mai 1977. Il avait fallu près de vingt ans.
+Aux portes de Cracovie, le régime a bâti une ville modèle autour d'une aciérie, Nowa Huta, et il l'a voulue sans église. Les ouvriers ont dressé une croix de bois sur le terrain où ils en espéraient une. En avril 1960, on envoie des hommes l'arracher. Les habitants la défendent, et la journée tourne à l'émeute. Depuis Noël 1959, Mgr Wojtyła vient y célébrer la messe de minuit en plein champ, dans le froid. Il demande, il négocie, il revient. L'autorisation finit par arriver, et les habitants bâtissent en grande partie de leurs mains. Il consacre l'église le 15 mai 1977. Il avait fallu près de vingt ans.
 
 Entre-temps, il est devenu archevêque de Cracovie, en 1964, puis cardinal, l'un de ceux qui élisent le pape. De 1962 à 1965, il a pris part à Rome au concile Vatican II, où les évêques du monde entier ont cherché comment annoncer l'Évangile à leur temps. Il y a travaillé au texte sur l'Église dans le monde d'aujourd'hui. Une phrase de ce texte le suivra toute sa vie : l'homme ne se trouve lui-même que « par le don désintéressé de lui-même ».
 
-En 1965, il est aussi l'un des artisans d'une lettre des évêques polonais aux évêques allemands, vingt ans après la guerre. Elle contient ces mots : « Nous pardonnons et nous demandons pardon. » En Pologne, le gouvernement crie à la trahison.
+En 1965, il est aussi l'un des artisans d'une lettre des évêques polonais aux évêques allemands, vingt ans après la guerre. Elle contient ces mots : « Nous pardonnons et nous demandons pardon. » En Pologne, le pouvoir communiste lance contre ces évêques une violente campagne de presse.
 
 ## Le pape venu de loin (1978-1981)
 
@@ -136,9 +136,9 @@ En neuf jours, des millions de Polonais se déplacent pour le voir, huit à dix 
 
 ![jean-paul-ii-voiture.jpg | La voiture découverte dans laquelle il a été blessé, conservée au Vatican | Jebulon | CC0 | https://commons.wikimedia.org/wiki/File:Papamobile-Fiat-1107-Nuova-Campagnola-Musee-Vatican-01.jpg]
 
-Le mercredi, le pape reçoit les pèlerins sur la place Saint-Pierre. Le 13 mai 1981, il fait le tour de la foule debout dans une voiture découverte. À 17 h 17, on tire. Un Turc de vingt-trois ans, Mehmet Ali Ağca, l'a touché au ventre et à un doigt. Deux femmes sont blessées. Son secrétaire, le père Stanisław Dziwisz, le soutient. « Où ? » « Au ventre. » « Vous avez mal ? » « Oui. »
+Le mercredi, le pape reçoit les pèlerins sur la place Saint-Pierre. Le 13 mai 1981, il fait le tour de la foule debout dans une voiture découverte. À 17 h 17, on tire. Un Turc de vingt-trois ans, Mehmet Ali Ağca, l'a touché au ventre et à un doigt. Deux femmes sont blessées. Son secrétaire, le père Stanisław Dziwisz, le soutient.
 
-Dans l'ambulance, il prie à voix basse tant qu'il est conscient. À l'hôpital Gemelli, la tension s'effondre, et le père Dziwisz lui donne en hâte l'onction des malades, le sacrement par lequel le Christ fortifie ceux qui sont en danger. L'opération dure plus de cinq heures. Il avait perdu une très grande partie de son sang. En se réveillant, le lendemain, il demande : « Avons-nous dit complies ? » C'est la dernière prière du jour, celle qu'un prêtre récite avant de dormir.
+Dans l'ambulance, il prie à voix basse tant qu'il est conscient. À l'hôpital Gemelli, la tension s'effondre, et le père Dziwisz lui donne en hâte l'onction des malades, le sacrement par lequel le Christ fortifie ceux qui sont en danger. L'opération dure plus de cinq heures. Il avait perdu une très grande partie de son sang.
 
 Quatre jours plus tard, on diffuse sur la place un message enregistré sur son lit d'hôpital. La voix est faible. « Je prie pour le frère qui m'a frappé, à qui j'ai sincèrement pardonné. »
 
@@ -146,7 +146,7 @@ On n'a jamais établi avec certitude qui avait armé Ağca. Lui a donné des ver
 
 ### Dans la cellule
 
-Le 27 décembre 1983, il va célébrer la messe avec les détenus de la prison de Rebibbia, à Rome. Il entre dans la cellule d'Ağca et s'assoit près de lui. Ils parlent une vingtaine de minutes, presque tête contre tête. Des caméras filment de loin, sans le son. Le pape lui tient les mains, et lui laisse un chapelet. « Ce que nous nous sommes dit restera un secret entre lui et moi. Je lui ai parlé comme à un frère à qui j'ai pardonné. » D'après le père Dziwisz, qui était présent, Ağca n'a pas demandé pardon.
+Le 27 décembre 1983, il va célébrer la messe avec les détenus de la prison de Rebibbia, à Rome. Il entre dans la cellule d'Ağca et s'assoit près de lui. Ils parlent une vingtaine de minutes, presque tête contre tête. Des caméras filment de loin, sans le son. Le pape lui tient les mains, et lui laisse un chapelet. « Ce que nous nous sommes dit restera un secret entre lui et moi. Je lui ai parlé comme à un frère à qui j'ai pardonné. » Le pape confiera plus tard à un prêtre de son secrétariat qu'Ağca n'avait pas prononcé le mot pardon.
 
 Ağca retourne à sa peine : le pardon chrétien laisse la justice faire son travail. Il refuse la vengeance, et il continue de vouloir le bien du coupable. En 2000, l'Italie gracie Ağca, à la demande du pape.
 
@@ -222,7 +222,7 @@ Le samedi, il demande qu'on lui lise l'évangile de Jean. Un ami prêtre en lit 
 
 Des foules immenses attendent des heures pour passer une seconde devant son corps. Dans son testament, il ne laisse aucun bien. Il demande pardon à tous, et la terre nue plutôt qu'un sarcophage. À la fin, il remonte vers ses parents, son frère, la sœur qu'il n'a pas connue, ses camarades d'école et le temps où il était ouvrier.
 
-Le 8 avril, on pose son cercueil de bois à même le sol de la place, un évangile ouvert dessus, dont le vent tourne les pages. Le cardinal Ratzinger, qui deviendra Benoît XVI onze jours plus tard, dit la messe et lève les yeux vers la fenêtre : « Nous pouvons être sûrs que notre Pape bien-aimé est maintenant à la fenêtre de la maison du Père. » Dans la foule, des banderoles et des voix réclament : *Santo subito*, « saint tout de suite ».
+Le 8 avril, on pose son cercueil de bois à même le sol de la place, un évangile posé dessus. Le cardinal Ratzinger, qui deviendra Benoît XVI onze jours plus tard, dit la messe et lève les yeux vers la fenêtre : « Nous pouvons être sûrs que notre Pape bien-aimé est maintenant à la fenêtre de la maison du Père. » Dans la foule, des banderoles et des voix réclament : *Santo subito*, « saint tout de suite ».
 
 ### Sa fête et ses images
 

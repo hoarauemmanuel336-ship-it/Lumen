@@ -215,7 +215,7 @@ Irénée est net : « Ensuite Jean, le disciple du Seigneur, celui qui s'était 
 
 La plupart des historiens pensent donc que l'Évangile a pris forme par étapes, dans une communauté réunie autour de ce témoin, et qu'il a été achevé vers la fin du premier siècle. L'Église enseigne que les quatre Évangiles viennent des Apôtres, de ce qu'ils ont prêché, puis mis par écrit, eux-mêmes ou des hommes de leur entourage, sous l'inspiration de l'Esprit Saint. Un vieil homme qui parle et des disciples qui écrivent n'ont rien qui la gêne.
 
-Au dix-neuvième siècle, des savants plaçaient ce livre vers le milieu du deuxième siècle, ou plus tard encore. Puis on a reconnu, parmi des papyrus achetés en Égypte, un morceau de page grand comme une carte à jouer. Il porte au recto et au verso quelques mots du procès de Jésus chez saint Jean. Beaucoup de spécialistes le datent de la première moitié du deuxième siècle, d'autres jugent qu'il peut descendre jusqu'au début du troisième. C'est l'un des plus anciens fragments connus du Nouveau Testament.
+Au dix-neuvième siècle, des savants plaçaient ce livre dans la seconde moitié du deuxième siècle. Puis on a reconnu, parmi des papyrus achetés en Égypte, un morceau de page grand comme une carte à jouer. Il porte au recto et au verso quelques mots du procès de Jésus chez saint Jean. Beaucoup de spécialistes le datent de la première moitié du deuxième siècle, d'autres jugent qu'il peut descendre jusqu'au début du troisième. C'est l'un des plus anciens fragments connus du Nouveau Testament.
 
 ### « Dieu est amour »
 
@@ -229,7 +229,7 @@ Des gens viennent de quitter la communauté. Ils disent connaître Dieu et n'aim
 
 ### « Mes petits enfants »
 
-Saint Jérôme, qui a traduit la Bible en latin, raconte la suite vers 386. Jean est à présent si vieux que ses disciples le portent à l'église à bout de bras. Il n'a plus assez de voix pour suivre un discours. À chaque réunion, il ne dit qu'une chose : « Mes petits enfants, aimez-vous les uns les autres. » À la longue, les frères se lassent d'entendre toujours la même phrase. « Maître, pourquoi dis-tu toujours cela ? » Il répond : « Parce que c'est le commandement du Seigneur, et que si on ne fait que celui-là, il suffit. »
+Saint Jérôme, qui a traduit la Bible en latin, raconte la suite vers 387. Jean est à présent si vieux que ses disciples le portent à l'église à bout de bras. Il n'a plus assez de voix pour suivre un discours. À chaque réunion, il ne dit qu'une chose : « Mes petits enfants, aimez-vous les uns les autres. » À la longue, les frères se lassent d'entendre toujours la même phrase. « Maître, pourquoi dis-tu toujours cela ? » Il répond : « Parce que c'est le commandement du Seigneur, et que si on ne fait que celui-là, il suffit. »
 
 Jérôme écrit trois siècles après, et il ne nomme pas sa source. Les mots, eux, sont bien ceux de la lettre et du dernier repas.
 

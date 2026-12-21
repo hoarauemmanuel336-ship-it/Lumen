@@ -89,7 +89,7 @@ Il va voir M. Leschassier, son ancien directeur, dans la maison de campagne du s
 
 Montfort loge alors rue du Pot-de-Fer, dans « un petit réduit, sous un escalier, que le soleil avait peine à éclairer ». Blain y voit un pot de terre et un mauvais lit. Il y prie presque tout le jour. Il écrit à Marie-Louise, restée à Poitiers, de demander pour lui la Sagesse.
 
-En 1704, les pauvres de Poitiers le réclament, l'évêque aussi. Il y retourne. Les querelles recommencent, et la petite communauté de la Sagesse est dispersée. Marie-Louise garde sa robe grise et reste auprès des malades. Elle attendra dix ans.
+En 1704, les pauvres de Poitiers le réclament, l'évêque aussi. Il y retourne. Les querelles recommencent, et l'opposition est si forte que la petite communauté de la Sagesse semble perdue. Marie-Louise garde sa robe grise et reste auprès des malades. Elle attendra dix ans.
 
 ### À Rome
 
@@ -119,7 +119,7 @@ Montfort y ajoute tout ce qui peut entrer par les yeux et par les oreilles. Il o
 
 Vers la fin, chacun est appelé à s'avancer pour redire les promesses de son baptême. D'autres les avaient faites en son nom quand il était nourrisson : renoncer à Satan et s'attacher à Jésus Christ. Montfort y tient beaucoup : il pense que le malheur des chrétiens vient de ce qu'ils ont oublié ce jour-là.
 
-Ses façons brusques lui font aussi des ennemis. Il a contre lui une partie du clergé marquée par le jansénisme, un courant sévère qui insistait sur le petit nombre des sauvés, éloignait les fidèles de la communion et se méfiait de la dévotion populaire à Marie.
+Ses façons brusques lui font aussi des ennemis. Il a contre lui une partie du clergé marquée par le jansénisme, un courant sévère qui éloignait les fidèles de la communion et se méfiait de la dévotion populaire à Marie. Rome y avait condamné, entre autres, l'idée que le Christ ne serait mort que pour les élus.
 
 ### Le calvaire de Pontchâteau
 
@@ -185,7 +185,7 @@ Il repart par le bateau de Rouen, plein de marchands et de gens qui plaisantent 
 
 ![louis-marie-de-montfort-mervent.jpg | La grotte du Père de Montfort, dans la forêt de Mervent | Jujubier | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Grotte_du_P%C3%A8re_de_Monfort.jpg]
 
-Il a quarante-deux ans, il se sait usé, et il est presque seul. Il a écrit une règle pour une société de prêtres qui n'existe pas encore, la Compagnie de Marie. À sa sœur religieuse, il décrivait ainsi sa vie : « je suis comme une balle dans un jeu de paume », cet ancêtre du tennis. Et il ajoutait : « je suis content et joyeux au milieu de toutes ces souffrances ».
+Il a quarante-deux ans, il se sait usé, et il est presque seul. Il a écrit une règle pour une société de prêtres qui n'existe pas encore, la Compagnie de Marie. À sa sœur religieuse, il décrivait ainsi sa vie : « je suis comme une balle dans un jeu de paume », cet ancêtre du tennis. Et il ajoutait : « je suis content et joyeux au milieu de toutes mes souffrances ».
 
 En 1715, tout arrive d'un coup. L'évêque de La Rochelle veut des écoles gratuites pour les enfants pauvres. Montfort écrit à Marie-Louise que le jour est venu. Elle prend la route avec une compagne, Catherine Brunet. Il les retrouve près de La Rochelle et nomme Marie-Louise supérieure. Puis il lui montre une poule dans la cour. « Voyez, ma fille, voyez cette poule qui a sous ses ailes ses petits poussins. » C'est ainsi qu'elle devra commander. En août, elle prononce ses vœux avec les premières compagnes, et les Filles de la Sagesse commencent leur travail auprès des enfants et des malades.
 
@@ -217,13 +217,13 @@ Il s'assoupit. Puis il se réveille en tremblant et dit tout haut : « C'est en 
 
 On l'enterre le lendemain dans l'église du bourg, près de l'autel de la Vierge, et il faut garder le cercueil, parce que les gens découpent ses vêtements pour en emporter un morceau. Il laisse deux prêtres, quelques frères et quatre religieuses.
 
-Marie-Louise vient s'installer à Saint-Laurent vers 1720, y conduit les Filles de la Sagesse pendant près de quarante ans et meurt un 28 avril elle aussi, en 1759. Sa tombe est à côté de la sienne. Jean-Paul II l'a déclarée bienheureuse en 1993. Le calvaire de Pontchâteau a été relevé, et l'on y vient encore en pèlerinage.
+Marie-Louise vient s'installer à Saint-Laurent vers 1720, y conduit les Filles de la Sagesse pendant près de quarante ans et meurt un 28 avril elle aussi, en 1759. Sa tombe est à côté de la sienne. Jean-Paul II l'a déclarée bienheureuse en 1993. Le calvaire de Pontchâteau a été relevé, et les pèlerins y sont revenus.
 
 Léon XIII a béatifié Montfort en 1888, et Pie XII l'a déclaré saint le 20 juillet 1947. Dans son homélie, le pape résume l'homme en quatre mots latins : *Deus ei omnia erat*, « Dieu était tout pour lui ». La devise de Montfort tenait en deux mots, « Dieu seul ». Il l'écrivait en tête ou au bas de ses lettres.
 
 ### Totus tuus
 
-Vers 1940, dans la Pologne occupée, Karol Wojtyla travaille comme ouvrier et se prépare à devenir prêtre. Il se demande s'il n'accorde pas trop à Marie, au détriment du Christ. Il lit alors le *Traité*. Le style peut dérouter, et il le dira plus tard « un peu emphatique et baroque ». Mais il y trouve la réponse à ses doutes : Marie approche du Christ, à condition que l'on vive son mystère en lui. Quand il devient évêque, puis pape sous le nom de Jean-Paul II, il prend pour devise *Totus tuus*, « tout à toi », d'après une prière que Montfort cite dans son livre : *Tuus totus ego sum, et omnia mea tua sunt*, « Je suis tout à toi, et tout ce qui est à moi est à toi ». Le 19 septembre 1996, il vient prier à Saint-Laurent-sur-Sèvre, devant les deux tombes.
+Vers 1940, dans la Pologne occupée, Karol Wojtyla travaille comme ouvrier et se prépare à devenir prêtre. Il se demande s'il n'accorde pas trop à Marie, au détriment du Christ. Il lit alors le *Traité*. Le style peut dérouter, et il le dira plus tard « un peu emphatique et baroque ». Mais il y trouve la réponse à ses doutes : Marie approche du Christ, à condition que l'on vive son mystère en lui. Quand il devient évêque, puis pape sous le nom de Jean-Paul II, il prend pour devise *Totus tuus*, « tout à toi », d'après une prière que Montfort cite dans son livre : *Tuus totus ego sum, et omnia mea tua sunt*, « Je suis tout à toi, et tout ce qui est à moi est à toi ». Le 19 septembre 1996, il vient prier à Saint-Laurent-sur-Sèvre, sur la tombe de Montfort.
 
 ### Sa fête et ses images
 

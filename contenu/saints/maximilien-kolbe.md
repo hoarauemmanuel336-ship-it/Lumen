@@ -83,7 +83,7 @@ L'autre moitié du secret, il l'écrit en 1919 à son frère Józef, devenu le f
 
 Il est ordonné prêtre le 28 avril 1918. Il choisit pour sa première messe l'église Sant'Andrea delle Fratte. En 1842, un jeune banquier juif de Strasbourg, Alphonse Ratisbonne, y était entré par curiosité, une médaille miraculeuse au cou, qu'un ami lui avait fait porter par défi. Il en était ressorti croyant, en disant qu'il avait vu la Vierge.
 
-À l'automne, Maximilien promet à sa mère de lui en raconter davantage de vive voix, et glisse entre parenthèses : « si je vis jusque-là ». Ses poumons vont mal. Il rentre en Pologne l'été suivant, après cinq jours dans un train de la Croix-Rouge. Sa mère croit rêver en le voyant.
+À l'automne, Maximilien promet à sa mère de lui en raconter davantage de vive voix, et glisse entre parenthèses : « si je vis jusque-là ». Ses poumons vont mal. Il rentre en Pologne l'été suivant.
 
 ## L'imprimerie de l'Immaculée (1919-1930)
 
@@ -125,7 +125,7 @@ En décembre, un autre télégramme lui apprend la mort de son frère Alfons, so
 
 En 1931, il achète un terrain pour y bâtir un couvent. On lui conseille Urakami, le quartier catholique. Il choisit l'autre bout de la ville, une pente raide sur le flanc d'une montagne. Il l'appelle *Mugenzai no Sono*, « le jardin de l'Immaculée » en japonais.
 
-Le 9 août 1945, la bombe atomique tombera au-dessus d'Urakami et rasera le quartier. Le couvent, abrité par la montagne, n'aura guère que des vitres cassées, et les frères soigneront des blessés.
+Le 9 août 1945, la bombe atomique tombera au-dessus d'Urakami et rasera le quartier. Le couvent, abrité par la montagne, n'aura que peu de dégâts, et l'un des frères polonais, Zeno Żebrowski, portera secours à des victimes de la bombe.
 
 La revue s'adresse à ceux qui ne sont pas chrétiens. Beaucoup lui écrivent. Il va voir les bonzes, les moines bouddhistes, et discute avec eux. Un frère qui a vécu là-bas se souvenait qu'il leur apprenait à aimer ce pays, sans jamais le critiquer, en leur répétant qu'ils étaient venus s'instruire autant qu'enseigner.
 
@@ -141,7 +141,7 @@ La Pologne d'avant-guerre compte environ trois millions de Juifs, et l'hostilit�
 
 L'article de janvier demande pourtant de prier pour la conversion des Juifs et rappelle que Jésus est mort pour chacun, sans distinction de nation. Celui de septembre finit en pressant leurs chefs, comme les francs-maçons, de reconnaître le Christ avant qu'il soit trop tard. Maximilien ne raisonnait pas en termes de race. Il voulait convertir, et n'appelait pas à la violence. Mais ces images entretenaient chez ses lecteurs une peur et un mépris qui étaient dangereux.
 
-En 1935, pendant qu'il est au Japon, Niepokalanów lance aussi un quotidien bon marché, *Le Petit Journal*. Des historiens y ont relevé des articles franchement hostiles aux Juifs, qui voulaient réduire leur place dans le pays. Maximilien n'en écrit pas les pages, mais il est responsable de la maison à partir de 1936, et le journal garde ce ton. En 1937, *Le Chevalier* lui-même écarte les méthodes radicales, mais juge nécessaire que les Juifs quittent peu à peu la Pologne.
+En 1935, pendant qu'il est au Japon, Niepokalanów lance aussi un quotidien bon marché, *Le Petit Journal*. Des historiens y ont relevé des articles franchement hostiles aux Juifs, qui voulaient réduire leur place dans le pays. Maximilien n'en dirige pas la rédaction, mais il est responsable de la maison à partir de 1936, et le journal garde ce ton. En 1937, *Le Chevalier* lui-même écarte les méthodes radicales, mais juge nécessaire que les Juifs quittent peu à peu la Pologne.
 
 ### Ce qu'il a tenté de corriger
 
@@ -239,4 +239,4 @@ Le 10 octobre 1982, sur la place Saint-Pierre, Jean-Paul II, le pape polonais, t
 
 On le fête le 14 août, jour de sa mort, à la veille de l'Assomption. On le représente en franciscain, avec sa barbe et ses lunettes rondes, ou dans la tenue rayée du camp avec son numéro. Il porte souvent les deux couronnes que sa mère avait révélées.
 
-À Auschwitz, on peut voir la cellule, avec son soupirail et le cierge qu'on y a posé. Trois papes sont venus y prier, Jean-Paul II, Benoît XVI et François.
+À Auschwitz, on peut voir la cellule, avec son soupirail et le cierge qu'on y a posé. Trois papes y sont venus, Jean-Paul II en 1979, Benoît XVI en 2006 et François en 2016.

@@ -76,7 +76,7 @@ Il se réfugie avec un prêtre sur une petite île sauvage de la côte italienne
 
 ![martin-de-tours-liguge.jpg | L'abbaye Saint-Martin de Ligugé, près de Poitiers | Mairie de Ligugé | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Abbaye_Saint-Martin_%C3%A0_Ligug%C3%A9.jpg]
 
-Quand Hilaire rentre d'exil, en 360, Martin le rejoint et s'installe à quelques kilomètres de Poitiers, à l'endroit qu'on appelle Ligugé. Des hommes viennent vivre près de lui. C'est l'un des tout premiers monastères de Gaule, et des moines y prient encore aujourd'hui.
+Quand Hilaire rentre d'exil, vers 360, Martin le rejoint et s'installe à quelques kilomètres de Poitiers, à l'endroit qu'on appelle Ligugé. Des hommes viennent vivre près de lui. C'est l'un des tout premiers monastères de Gaule, et des moines y prient encore aujourd'hui.
 
 Un catéchumène s'était joint à eux pour se former. Pendant une absence de Martin, une fièvre l'emporte en quelques jours, si vite qu'on n'a pas eu le temps de le baptiser. Martin revient et trouve les frères autour du corps. Il pleure, fait sortir tout le monde, ferme la porte et s'étend sur le mort, comme l'avait fait le prophète Élisée. Il prie près de deux heures. Alors le corps bouge un peu, et les yeux s'ouvrent. Ceux qui attendaient dehors entendent Martin crier merci à Dieu et se précipitent. L'homme fut baptisé et vécut encore des années. À partir de ce jour, tout le pays parla de Martin.
 
@@ -100,7 +100,7 @@ Martin prie toujours, dit Sulpice, même quand il semble faire autre chose. Un f
 
 ### Le pin
 
-À cette époque, les villes de Gaule ont des églises, et les campagnes sont encore païennes. Martin les parcourt à pied, à dos d'âne ou en barque. Il prêche, il renverse les temples et, à leur place, bâtit des églises ou des ermitages. Les premières paroisses rurales de Touraine viennent de là.
+À cette époque, les villes de Gaule ont des églises, et les campagnes sont encore païennes. Martin les parcourt à pied, à dos d'âne ou en barque. Il prêche, il renverse les temples et, à leur place, bâtit des églises ou des ermitages. Grégoire de Tours nomme six bourgs de Touraine qui lui doivent leur église, dont Langeais, Amboise et Candes.
 
 Dans un village, on le laisse abattre le temple, mais on défend un pin sacré qui pousse à côté. Une souche n'a rien de divin, explique-t-il. Un homme plus hardi que les autres lui propose un marché : si tu as confiance en ton Dieu, nous couperons l'arbre nous-mêmes, et toi, tu te tiendras dessous. Martin accepte. On l'attache du côté où l'arbre penche déjà. Les paysans coupent avec entrain. Les moines, au loin, pâlissent. Le pin craque et tombe droit sur lui. Il lève la main et fait le signe de la croix. L'arbre se rejette de l'autre côté et manque d'écraser les paysans. Ce jour-là, presque toute cette foule demanda à devenir chrétienne.
 

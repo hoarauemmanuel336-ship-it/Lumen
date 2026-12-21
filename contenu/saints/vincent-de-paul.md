@@ -28,7 +28,7 @@ Ce prêtre s'appelle Vincent de Paul, et tout Paris dit Monsieur Vincent. La rei
 
 ### Le petit porcher
 
-![vincent-de-paul-ranquines.jpg | La maison de Ranquines, où il est né. Elle a été déplacée et remontée au XIXe siècle | Peter Potrowl | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Saint-Vincent-de-Paul_-_Maison_Ranquines_-_1.jpg]
+![vincent-de-paul-ranquines.jpg | À Ranquines, où il est né, une maison landaise très proche de celle de sa famille | Peter Potrowl | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Saint-Vincent-de-Paul_-_Maison_Ranquines_-_1.jpg]
 
 Il naît en avril 1581 à Pouy, un village près de Dax, dans une maison de bois et de torchis. Ses parents, Jean de Paul et Bertrande de Moras, cultivent leur terre. Il est le troisième de six enfants. Le « de » de son nom n'a rien de noble, beaucoup de paysans du pays en portent un, et lui signe Depaul en un seul mot. Il garde les bêtes de son père. Toute sa vie, il le rappellera à ceux qui lui font trop de politesses : il n'est qu'un porcher.
 
@@ -64,7 +64,7 @@ Vers la fin de 1608, il s'installe à Paris. Il partage une chambre, faubourg Sa
 
 Plus tard, à Bordeaux, le garçon est arrêté pour autre chose et avoue. Le juge écrit à Vincent pour lui demander pardon. Vincent a raconté l'affaire à ses prêtres en faisant semblant de parler d'un autre. Cet homme, dit-il, s'était tourné vers Dieu : « Que ferai-je ? mon Dieu, vous savez la vérité ! » Puis il avait décidé de se taire.
 
-En février 1610, il écrit à sa mère. Il espère que Dieu lui « donnera bientôt le moyen de faire une honnête retraite, pour employer le reste de mes jours auprès de vous ». Il n'a pas vingt-neuf ans. Au mois de mai, il obtient enfin son bénéfice, une abbaye en mauvais état, près de La Rochelle, qui lui apportera surtout des ennuis.
+En février 1610, il écrit à sa mère. Il espère que Dieu lui « donnera bientôt le moyen de faire une honnête retraite, pour employer le reste de mes jours auprès de vous ». Il n'a pas vingt-neuf ans. Au mois de mai, il obtient enfin son bénéfice, une abbaye près de La Rochelle, qui lui apportera surtout des charges et des procès.
 
 ### La nuit de la foi
 
@@ -112,7 +112,7 @@ Le règlement est de sa plume. Celle qui est de service préparera le dîner, ab
 
 ![vincent-de-paul-galeriens.jpg | Saint Vincent de Paul et les galériens, dessin d'Adolphe Crauk d'après le tableau de Léon Bonnat, 1865 : la légende du forçat dont il prend les fers | - | CC0 | https://commons.wikimedia.org/wiki/File:Saint_Vincent_de_Paul_rach%C3%A8te_les_gal%C3%A9riens_d%27apr%C3%A8s_L%C3%A9on_Bonnat,_PPD4444.jpg]
 
-Les galères du général avancent à la force des bras. Les rameurs sont des condamnés, enchaînés à leur banc. En attendant le départ pour Marseille, on les entasse à Paris dans des cachots où ils pourrissent dans la vermine. Vincent va les voir. Il dit à Gondi que ces gens lui appartiennent et qu'il en répond, puis il loue une maison près de l'église Saint-Roch pour les loger proprement. En février 1619, le roi le nomme aumônier général des galères.
+Les galères du général avancent à la force des bras. Les rameurs sont des condamnés, enchaînés à leur banc. En attendant le départ pour Marseille, on les entasse à Paris dans des cachots où ils pourrissent dans la vermine. Vincent va les voir. En février 1619, le roi le nomme aumônier général des galères. Il dit à Gondi que ces gens lui appartiennent et qu'il en répond, et en 1622 il loue une maison près de l'église Saint-Roch pour les loger proprement.
 
 À Marseille, il trouve ce qu'Abelly appelle « une vraie image de l'enfer ». Il écoute les plaintes, il embrasse les hommes, il baise leurs chaînes. Plus tard, il dira à l'un de ses prêtres ce qu'il a appris là. Les forçats ne se gagnent pas autrement que par la douceur : « Lorsque je les ai plaints en leurs souffrances, c'est alors qu'ils m'ont écouté. »
 
@@ -232,11 +232,11 @@ Un prêtre a noté les heures. On lui demande de bénir ses enfants. Il commence
 
 ![vincent-de-paul-chasse.jpg | La châsse de saint Vincent de Paul, dans la chapelle des lazaristes, rue de Sèvres, à Paris | Antoine Rex | CC0 | https://commons.wikimedia.org/wiki/File:Ch%C3%A2sse_de_saint_Vincent_de_Paul_(1581%E2%80%931660)_3.jpg]
 
-Le pape Benoît XIII le déclare bienheureux en août 1729, et Clément XII le proclame saint le 16 juin 1737. Depuis 1830, ses restes reposent à Paris, rue de Sèvres, dans une châsse d'argent, au-dessus de l'autel de la chapelle des lazaristes. Le corps que l'on y voit est une figure de cire, qui renferme ses os.
+Le pape Benoît XIII le déclare bienheureux en août 1729, et Clément XII le proclame saint le 16 juin 1737. Depuis 1830, ses restes reposent à Paris, rue de Sèvres, dans une châsse d'argent, au-dessus de l'autel de la chapelle des lazaristes. On y voit son squelette, revêtu d'habits de prêtre ; le visage et les mains ont été refaits et couverts de cire.
 
 Ses filles sont devenues l'une des plus grandes familles religieuses du monde, et c'est à l'une d'elles, sainte Catherine Labouré, que la Vierge est apparue en 1830, rue du Bac, à Paris. Louise de Marillac a été canonisée en 1934. En 1833, des étudiants parisiens, avec Frédéric Ozanam, se sont mis à visiter des familles pauvres et l'ont pris pour patron. C'est l'origine de la Société de Saint-Vincent-de-Paul. En 1885, Léon XIII a fait de lui le patron de toutes les œuvres de charité.
 
-On cite souvent de lui une phrase magnifique, où il dit à une jeune sœur que les pauvres ne lui pardonneront le pain qu'elle leur donne qu'à cause de son amour. Elle vient du film *Monsieur Vincent*, tourné en 1947. Il ne l'a pas écrite. Il avait dit la chose à sa manière, trois siècles plus tôt, dans le règlement de Châtillon : saluer le malade gaiement, lui couper sa viande et finir par ceux qui sont seuls.
+On cite souvent de lui une phrase magnifique, où il dit à une jeune sœur que les pauvres ne lui pardonneront le pain qu'elle leur donne qu'à cause de son amour. On l'attribue au film *Monsieur Vincent*, tourné en 1947, et on ne la trouve pas dans ses écrits. Il avait dit la chose à sa manière, trois siècles plus tôt, dans le règlement de Châtillon : saluer le malade gaiement, lui couper sa viande et finir par ceux qui sont seuls.
 
 ### Sa fête et ses images
 

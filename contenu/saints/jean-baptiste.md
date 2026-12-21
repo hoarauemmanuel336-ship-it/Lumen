@@ -82,7 +82,7 @@ Des disciples s'attachent à lui. Ils jeûnent souvent, et il leur apprend à pr
 
 ### Le baptême de Jésus
 
-![jean-baptiste-bapteme.jpg | Le baptême du Christ, par Piero della Francesca, dans les années 1450. National Gallery, à Londres | - | domaine public | https://commons.wikimedia.org/wiki/File:Piero,_battesimo_di_cristo_04.jpg]
+![jean-baptiste-bapteme.jpg | Le baptême du Christ, par Piero della Francesca, vers le milieu du quinzième siècle. National Gallery, à Londres | - | domaine public | https://commons.wikimedia.org/wiki/File:Piero,_battesimo_di_cristo_04.jpg]
 
 Jésus a environ trente ans. Il a quitté Nazareth, et il est là, parmi les pécheurs qui attendent leur tour. Jean l'arrête. *« C'est moi qui ai besoin d'être baptisé par toi, et c'est toi qui viens à moi ! »* **Matthieu 3:14** Jésus n'a rien à avouer et n'a pas à se convertir. Il répond : *« Laisse faire pour l'instant, car il convient que nous accomplissions ainsi toute justice. »* **Matthieu 3:15** Jean le laisse faire. Il avait annoncé un juge avec la hache et le feu, et il voit un homme sans péché descendre dans l'eau avec les coupables.
 
@@ -116,7 +116,7 @@ Le jour suivant, il est avec deux de ses disciples. Jésus passe, et Jean répè
 
 Pendant un temps, les deux groupes baptisent chacun de leur côté. Jean s'est installé à Aïnon, près de Salim, le lieu que cherchera Égérie. Ses disciples viennent se plaindre, et ils n'arrivent même pas à dire le nom du rival : *« Rabbi, celui qui était avec toi de l'autre côté du Jourdain, celui à qui tu as rendu témoignage, le voilà qui baptise, et tous vont à lui. »* **Jean 3:26**
 
-Il leur parle d'un mariage. Chez les Juifs, l'ami de l'époux préparait la noce et conduisait la mariée jusqu'à lui. Après quoi, son travail était fait. *« Celui à qui appartient l'épouse, c'est l'époux ; mais l'ami de l'époux, qui se tient là et l'écoute, est rempli de joie à la voix de l'époux. Telle est ma joie, et elle est complète. Il faut qu'il grandisse, et que moi, je diminue. »* **Jean 3:29-30**
+Il leur parle d'un mariage. Chez les Juifs, l'ami de l'époux négociait l'union et veillait au bon déroulement de la noce. Après quoi, son travail était fait. *« Celui à qui appartient l'épouse, c'est l'époux ; mais l'ami de l'époux, qui se tient là et l'écoute, est rempli de joie à la voix de l'époux. Telle est ma joie, et elle est complète. Il faut qu'il grandisse, et que moi, je diminue. »* **Jean 3:29-30**
 
 Dans la Bible, l'époux est Dieu et l'épouse est son peuple. Les foules appartiennent donc à Jésus, et Jean est heureux de les voir s'en aller vers lui. Après cette réponse, cet Évangile ne le montre plus.
 
@@ -182,7 +182,7 @@ Aujourd'hui encore, une petite communauté religieuse née en Orient, les mandé
 
 ![jean-baptiste-amiens.jpg | Le meuble-reliquaire de la tête de Jean, dans la cathédrale d'Amiens | Pierre André Leclercq | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Amiens_Cathedrale_N.Dame_Reliquaire_Saint_Jean-Baptiste.jpg]
 
-Au quatrième siècle, on vénère son tombeau à Sébaste, l'ancienne Samarie, au nord de Jérusalem. Vers 362, sous l'empereur Julien, qui veut rétablir les dieux païens, des habitants ouvrent le cercueil, brûlent les ossements et dispersent les cendres. L'écrivain Rufin d'Aquilée raconte que des moines venus prier se mêlèrent à eux, ramassèrent en cachette ce qu'ils purent et le portèrent à Jérusalem. On continua de venir prier à Sébaste. Saint Jérôme raconte la visite qu'y fit une vingtaine d'années plus tard une Romaine, sainte Paule, et les malheureux qu'elle vit se tordre et hurler devant les tombes, comme des possédés.
+Au quatrième siècle, on vénère son tombeau à Sébaste, l'ancienne Samarie, au nord de Jérusalem. Vers 362, sous l'empereur Julien, qui veut rétablir les dieux païens, des habitants ouvrent le cercueil, brûlent les ossements et dispersent les cendres. L'écrivain Rufin d'Aquilée raconte que des moines venus prier ramassèrent en cachette ce qu'ils purent et le portèrent à Jérusalem. On continua de venir prier à Sébaste. Saint Jérôme raconte la visite qu'y fit une vingtaine d'années plus tard une Romaine, sainte Paule, et les malheureux qu'elle vit se tordre et hurler devant les tombes, comme des possédés.
 
 La tête a une histoire à part, et si embrouillée que personne ne peut la démêler. À la fin de ce même siècle, l'empereur Théodose en emporta une lui-même, enveloppée dans son manteau de pourpre, aux portes de Constantinople. En 1206, un chanoine picard, Wallon de Sarton, rapporta à Amiens l'os d'un visage, pris à Constantinople après le pillage de la ville par les croisés. La foule des pèlerins fut immense, et l'on commença quelques années plus tard la cathédrale actuelle. Rome a aussi une tête de saint Jean, et la grande mosquée de Damas garde un tombeau où elle reposerait. L'Église n'oblige personne à tenir ces reliques pour vraies. Les restes d'un saint se vénèrent parce que son corps a servi Dieu et qu'il ressuscitera, et la prière s'adresse à Dieu, qui l'a fait saint.
 

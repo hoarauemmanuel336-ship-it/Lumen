@@ -129,7 +129,7 @@ En 1957, Luigi Martino reprend ses mesures avant qu'on referme la tombe. L'homme
 
 D'après ses clichés, une spécialiste britannique, Caroline Wilkinson, a reconstitué le visage par ordinateur, en 2004 puis en 2014 : une tête ronde, une mâchoire carrée, un nez cassé, mal ressoudé. En 2017, des chercheurs d'Oxford ont daté un morceau de bassin conservé aux États-Unis et venu d'une église de Lyon, qu'on attribuait à saint Nicolas. Il est du IVe siècle, et cette partie du bassin manque justement à Bari. Cela ne prouve pas que ce soit lui, mais écarte l'idée d'un faux du Moyen Âge.
 
-Cette même année, le pape François prête à l'Église orthodoxe russe un fragment de côte. C'était la première fois qu'on prêtait à l'étranger une relique de ce tombeau. À Moscou et à Saint-Pétersbourg, environ deux millions de personnes sont venues prier devant lui, après des heures de file.
+Cette même année, le pape François prête à l'Église orthodoxe russe un fragment de côte. C'était la première fois qu'on prêtait à l'étranger une relique de ce tombeau. À Moscou et à Saint-Pétersbourg, plus de deux millions de personnes sont venues prier devant lui, après des heures de file.
 
 ## Le patron de la Lorraine
 

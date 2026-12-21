@@ -134,7 +134,7 @@ Le changement est venu bien plus tard. L'édition en vigueur aujourd'hui, celle 
 
 ![expedit-plaines.jpg | Un oratoire de saint Expédit sur la route des Plaines, à La Réunion | David Monniaux | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Saint_Exp%C3%A9dit_route_des_plaines_dsc02353.jpg]
 
-Saint Expédit serait arrivé à La Réunion dans les années 1920. À Saint-Denis, au-delà de la rivière, l'église Notre-Dame-de-la-Délivrance lui garde un petit autel, avec sa statue en soldat romain et le corbeau. De là ou d'ailleurs, il gagne l'île entière, et il sort des églises. Il s'installe au bord des routes et des ravines. Aux Avirons, il a sa chapelle.
+Saint Expédit serait arrivé à La Réunion dans les années 1920 ou 1930. À Saint-Denis, au-delà de la rivière, l'église Notre-Dame-de-la-Délivrance lui garde un petit autel, avec sa statue en soldat romain et le corbeau. De là ou d'ailleurs, il gagne l'île entière, et il sort des églises. Il s'installe au bord des routes et des ravines. Aux Avirons, il a sa chapelle.
 
 Ses oratoires sont souvent peints en rouge vif. Pour un catholique, c'est la couleur des martyrs, celle du sang versé, et le prêtre la porte à la messe le jour de leur fête.
 

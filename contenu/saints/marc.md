@@ -31,11 +31,11 @@ Le Nouveau Testament nomme Marc une dizaine de fois et ne garde de lui aucune pa
 
 ### Une maison de Jérusalem
 
-Il porte deux noms, comme beaucoup de Juifs de son temps. Jean est le nom hébreu, celui de la famille et de la synagogue. Marc est un nom latin, très courant dans tout l'Empire romain. Sa mère porte le même nom que la mère de Jésus, très répandu chez les Juives de ce temps. Elle paraît à l'aise : sa maison a un portail sur la rue, une servante, et assez de place pour une assemblée. Les chrétiens n'ont alors aucune église de pierre. Ils se retrouvent chez ceux qui peuvent les recevoir, et Marie prend un risque en ouvrant sa porte.
+Il porte deux noms, comme beaucoup de Juifs de son temps. Jean est le nom hébreu, celui de la famille et de la synagogue. Marc est un nom latin, très courant dans tout l'Empire romain. Certains se demandent donc si tous les Marc du Nouveau Testament sont le même homme. La tradition la plus répandue n'en voit qu'un, et ce récit la suit. Sa mère porte le même nom que la mère de Jésus, très répandu chez les Juives de ce temps. Elle paraît à l'aise : sa maison a un portail sur la rue, une servante, et assez de place pour une assemblée. Les chrétiens n'ont alors aucune église de pierre. Ils se retrouvent chez ceux qui peuvent les recevoir, et Marie prend un risque en ouvrant sa porte.
 
 La famille a un autre lien avec les Apôtres. Marc est le cousin de Barnabé, un Juif de Chypre qui avait vendu son champ et donné l'argent aux Douze pour les pauvres. Les Apôtres l'aimaient assez pour lui avoir trouvé ce surnom, que les Actes traduisent par *« fils de la consolation »* **Actes 4:36**.
 
-Une tradition place chez la mère de Marc la grande salle où Jésus prit son dernier repas. Rien ne permet d'en décider : l'Évangile de Marc parle bien d'une salle à l'étage, mais il ne nomme pas le propriétaire.
+Est-ce chez la mère de Marc que Jésus avait pris son dernier repas ? Rien ne permet de le dire : l'Évangile de Marc parle bien d'une salle à l'étage, mais il ne nomme pas le propriétaire.
 
 ### Le jeune homme au drap
 
@@ -195,7 +195,7 @@ Les reliques sont les restes d'un saint. Les catholiques ne les adorent pas. Ils
 
 La plupart des Coptes sont séparés de Rome depuis le cinquième siècle. En 1968, ils fêtent les mille neuf cents ans de la mort de saint Marc, et leur patriarche, Cyrille VI, demande qu'on leur rende quelque chose de lui. Le 22 juin, à Rome, Paul VI remet à leurs évêques un fragment d'os venu de Venise. Deux jours plus tard, à l'aéroport du Caire, Cyrille VI porte lui-même le reliquaire jusqu'à la voiture. Le 26, on le dépose sous l'autel de la nouvelle cathédrale Saint-Marc.
 
-Leur patriarche porte, comme l'évêque de Rome, le titre de pape. L'actuel, Tawadros II, est dans leur compte le cent dix-huitième, l'évangéliste étant le premier. Le 9 avril 2017, dimanche des Rameaux, il venait de quitter la cathédrale Saint-Marc d'Alexandrie quand un homme de l'État islamique s'est fait exploser à l'entrée. Il y eut dix-sept morts.
+Leur patriarche porte, comme l'évêque de Rome, le titre de pape. L'actuel, Tawadros II, est dans leur compte le cent dix-huitième, l'évangéliste étant le premier. Le 9 avril 2017, dimanche des Rameaux, il venait de quitter la cathédrale Saint-Marc d'Alexandrie quand un homme de l'État islamique s'est fait exploser à l'entrée. Une bombe avait déjà frappé, le même jour, une église de Tanta, dans le nord du pays. Les deux attentats firent au moins quarante-trois morts.
 
 ### Le lion
 

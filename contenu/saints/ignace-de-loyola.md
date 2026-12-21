@@ -6,7 +6,7 @@ fete: 07-31
 periode: temps-modernes
 annee: 1556
 resume: Soldat blessé, puis pèlerin et mendiant, il a appris à reconnaître en lui ce qui vient de Dieu, et il a fondé les jésuites.
-legende: Portrait d'Ignace par Jacopino del Conte, un peintre romain qui se confessait à lui, vers 1556.
+legende: Portrait d'Ignace par Jacopino del Conte, un peintre florentin installé à Rome, qui se confessait à lui, vers 1556.
 image_auteur: -
 image_licence: domaine public
 image_source: https://commons.wikimedia.org/wiki/File:St._Ignatius_by_del_Conte.jpg
@@ -17,7 +17,7 @@ fiche: Conversion | 1521, à Loyola, après sa blessure de Pampelune
 fiche: Prêtre | En juin 1537, à Venise
 fiche: A fondé | La Compagnie de Jésus (les jésuites), approuvée en 1540
 fiche: Œuvres | Les *Exercices spirituels*, le récit de sa vie, les *Constitutions*, des lettres
-fiche: Béatification | 3 décembre 1609, par Paul V
+fiche: Béatification | 27 juillet 1609, par Paul V
 fiche: Canonisation | 12 mars 1622, par Grégoire XV, avec saint François Xavier et sainte Thérèse d'Avila
 fiche: Patron | Des retraites et des exercices spirituels
 fiche: Fête | 31 juillet
@@ -171,7 +171,7 @@ Au printemps 1539, le pape commence à les envoyer dans différentes villes. Von
 
 Leur projet est nouveau. Les religieux d'alors vivent dans un couvent et chantent ensemble les prières des heures. Ceux-là n'auront ni couvent où rester, ni habit particulier, ni chant en commun. Aux trois vœux de pauvreté, de chasteté et d'obéissance, ils en ajoutent un quatrième, celui d'aller partout où le pape les enverra. Un cardinal influent, Guidiccioni, est très hostile, car il trouve qu'il y a déjà trop d'ordres. Les compagnons offrent des messes à cette intention, et il change d'avis. Le 27 septembre 1540, Paul III approuve la Compagnie de Jésus.
 
-Le roi du Portugal avait déjà demandé six d'entre eux pour les Indes. Ils n'étaient que dix. « Jésus, seigneur ambassadeur ! répond Ignace. Si de dix il en va six aux Indes, que restera-t-il pour le reste du monde ? » Le pape décide d'en envoyer deux, et laisse Ignace les choisir. L'un d'eux, Bobadilla, tombe malade au moment du départ. Ignace, cloué au lit lui aussi, fait appeler François Xavier. Il n'a personne d'autre, et l'ambassadeur ne peut pas attendre. « Me voici, Père, je suis prêt », dit Xavier. Il a quelques heures pour embrasser ses amis et raccommoder ses habits. Il part en mars 1540. Il ira jusqu'au Japon et mourra aux portes de la Chine. Les deux amis ne se reverront pas. De là-bas, Xavier lui écrit parfois à genoux.
+Le roi du Portugal avait déjà demandé six d'entre eux pour les Indes. Ils n'étaient que dix. « Jésus, seigneur ambassadeur ! répond Ignace. Si de dix il en va six aux Indes, que restera-t-il pour le reste du monde ? » Le pape décide d'en envoyer deux, et laisse Ignace les choisir. L'un d'eux, Bobadilla, tombe malade au moment du départ. Ignace, cloué au lit lui aussi, fait appeler François Xavier. Il n'a personne d'autre, et l'ambassadeur ne peut pas attendre. « Me voici, Père, je suis prêt », dit Xavier. Il a quelques heures pour embrasser ses amis et raccommoder ses habits. Il part en mars 1540. Il ira jusqu'au Japon et mourra aux portes de la Chine. Les deux amis ne se reverront pas. De là-bas, Xavier lui écrit un jour à genoux.
 
 En avril 1541, il faut élire un supérieur. Toutes les voix se portent sur Ignace, sauf la sienne. Il refuse. Il ne sait pas se gouverner lui-même, dit-il. Qu'on prie et qu'on vote encore. Quatre jours plus tard, le résultat est le même. Il va passer trois jours chez un confesseur franciscain, lui raconte tous ses péchés depuis sa jeunesse et s'en remet à lui. Le prêtre lui répond qu'en refusant il résiste au Saint-Esprit. Il accepte. Le 22 avril, dans la basilique Saint-Paul-hors-les-Murs, il prononce ses vœux, l'hostie dans une main et le texte dans l'autre.
 
@@ -179,7 +179,7 @@ En avril 1541, il faut élire un supérieur. Toutes les voix se portent sur Igna
 
 ### La chambre et le monde
 
-L'homme qui voulait courir les routes ne quittera presque plus Rome. Il habite quelques petites pièces basses, près de l'église Sainte-Marie-de-la-Route, et c'est de là qu'il gouverne. Des lettres partent vers le Portugal, l'Allemagne, l'Inde, le Brésil, l'Éthiopie. On en conserve près de sept mille. La Compagnie ouvre des collèges, ce qu'il n'avait pas prévu : les villes en demandent, et il a compris à ses dépens ce que vaut une bonne école. À Rome, celui de 1551 est gratuit.
+L'homme qui voulait courir les routes ne quittera presque plus Rome. Il habite quelques petites pièces basses, près de l'église Sainte-Marie-de-la-Route, et c'est de là qu'il gouverne. Des lettres partent vers le Portugal, l'Allemagne, l'Inde, le Brésil, l'Éthiopie. Leur édition remplit douze volumes. La Compagnie ouvre des collèges, ce qu'il n'avait pas prévu : les villes en demandent, et il a compris à ses dépens ce que vaut une bonne école. À Rome, celui de 1551 est gratuit.
 
 Il écrit aussi, lentement, les *Constitutions*, la règle de l'ordre. Il apporte chaque point à la messe et prie avec beaucoup de larmes. Pour savoir si leurs églises pourront avoir des revenus fixes, il y passe quarante jours. Dans son journal, dont une partie est restée, il note chaque matin s'il a pleuré. Sa santé en souffre, et un médecin finit par lui défendre de pleurer. Il obéit. Il s'aperçoit alors qu'il est plus consolé sans larmes qu'avec.
 
@@ -231,6 +231,6 @@ Les *Exercices* sont toujours donnés, à des prêtres, à des religieuses, à d
 
 ![ignace-de-loyola-rubens.jpg | Ignace en ornements de messe, la main sur un livre ouvert, par Rubens, vers 1616 (Pasadena, musée Norton Simon) | - | domaine public | https://commons.wikimedia.org/wiki/File:St_Ignatius_of_Loyola_(1491-1556)_Founder_of_the_Jesuits.jpg]
 
-On le reconnaît à son grand front dégarni, à son habit noir ou à ses ornements de prêtre. Il tient souvent un livre, celui des *Exercices* ou celui des *Constitutions*. Près de lui brillent les lettres IHS, le début du nom de Jésus en grec, dont il avait fait son sceau.
+On le reconnaît à son grand front dégarni, à son habit noir ou à ses ornements de prêtre. Il tient souvent un livre, celui des *Exercices* ou celui des *Constitutions*. Près de lui brillent les lettres IHS, le début du nom de Jésus en grec, dont il fit, selon la tradition, l'emblème de la Compagnie.
 
 Le livre porte parfois quatre mots latins, *Ad majorem Dei gloriam*, « Pour la plus grande gloire de Dieu ». Il les écrivait sous toutes les formes, dans ses lettres et dans ses règles, chaque fois qu'il fallait choisir. Saint Paul les avait dits à sa manière : *« Ainsi, que vous mangiez, que vous buviez, ou quoi que vous fassiez, faites tout pour la gloire de Dieu. »* **1 Corinthiens 10:31**

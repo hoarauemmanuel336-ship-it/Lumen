@@ -29,7 +29,7 @@ On ne sait pas comment il s'appelle. Il écrit en latin, vers 520 ou un peu plus
 
 ### Deux évêques en voyage
 
-![genevieve-nanterre.jpg | L'enfance de Geneviève : au milieu de la foule, les deux évêques et la petite fille. Pierre Puvis de Chavannes, 1875 | - | domaine public | https://commons.wikimedia.org/wiki/File:Pierre_Puvis_de_Chavannes_-_The_Childhood_of_Saint_Genevi%C3%A8ve.jpg]
+![genevieve-nanterre.jpg | L'enfance de Geneviève : au milieu de la foule, les deux évêques et la petite fille. Pierre Puvis de Chavannes, vers 1875 | - | domaine public | https://commons.wikimedia.org/wiki/File:Pierre_Puvis_de_Chavannes_-_The_Childhood_of_Saint_Genevi%C3%A8ve.jpg]
 
 En 429, deux évêques traversent la Gaule, le pays qui deviendra la France. Germain, évêque d'Auxerre, a été un haut magistrat avant d'être un homme de Dieu, et on vient de loin pour le voir. Loup est évêque de Troyes. Ils vont en Bretagne, l'île que nous appelons la Grande-Bretagne, où les disciples d'un moine nommé Pélage enseignent que l'homme peut faire le bien et se sauver par ses seules forces. L'Église répond que nous avons tous besoin de la grâce, l'aide que Dieu donne gratuitement, et que même les enfants ont besoin du baptême. Germain et Loup vont le prêcher là-bas.
 
@@ -63,7 +63,7 @@ Elle reste aveugle près de deux ans. Un jour, elle repense à ce que l'évêque
 
 ### Consacrée par l'évêque
 
-![genevieve-veille.jpg | Geneviève veillant sur Paris, la nuit. Pierre Puvis de Chavannes, 1897 | - | domaine public | https://commons.wikimedia.org/wiki/File:Puvis_de_Chavannes_-_Sainte_Genevi%C3%A8ve_veillant_sur_Paris.jpg]
+![genevieve-veille.jpg | Geneviève veillant sur Paris, la nuit. Pierre Puvis de Chavannes, vers 1897 | - | domaine public | https://commons.wikimedia.org/wiki/File:Puvis_de_Chavannes_-_Sainte_Genevi%C3%A8ve_veillant_sur_Paris.jpg]
 
 Il n'y a pas encore de couvents de femmes dans la région. Une fille qui veut se donner à Dieu promet devant l'évêque de ne pas se marier et reçoit le voile. Elle continue d'habiter chez elle ou avec quelques compagnes, et elle partage son temps entre la prière et les pauvres. On l'appelle une vierge consacrée. L'Église voit dans ce célibat un signe : il annonce la vie du ciel, où Dieu suffira à chacun.
 
@@ -119,7 +119,7 @@ Ils y vont et attendent, assez perplexes. Deux gardiens de porcs bavardent non l
 
 Geneviève pleure de joie. Elle les laisse partir, se met à genoux et prie toute la nuit. À l'aube, sans avoir dormi, elle court chez un prêtre nommé Genesius et lui demande de prendre le chantier en main. Tous les habitants donnent ce qu'ils peuvent, et l'église monte jusqu'au toit.
 
-Pendant les travaux, tandis que les charpentiers abattent les arbres, la boisson vient à manquer. Genesius veut courir en chercher en ville et demande à Geneviève de faire patienter les ouvriers. Elle se fait apporter le tonneau vide, renvoie tout le monde, prie à genoux, puis trace une croix dessus. Il est plein, et les hommes en boivent jusqu'à la fin du chantier. Les archéologues ont retrouvé, sous la basilique actuelle de Saint-Denis, les murs d'une petite église de ces temps anciens. C'est là que l'on enterrera plus tard les rois de France.
+Pendant les travaux, tandis que les charpentiers abattent les arbres, la boisson vient à manquer. Genesius veut courir en chercher en ville et demande à Geneviève de faire patienter les ouvriers. Elle se fait apporter le tonneau vide, renvoie tout le monde, prie à genoux, puis trace une croix dessus. Il est plein, et les hommes en boivent jusqu'à la fin du chantier. Les archéologues ont étudié, sous la basilique actuelle de Saint-Denis, les restes d'une petite église de ces temps anciens. Elle a été agrandie du vivant de Geneviève selon l'un d'eux, un siècle plus tard selon un autre. C'est là que l'on enterrera plus tard les rois de France.
 
 ### Le cierge
 
@@ -203,7 +203,7 @@ On construit d'abord sur sa tombe un petit oratoire de bois, puis elle repose da
 
 ![genevieve-ardents.jpg | *Le Miracle des ardents* : du ciel, Geneviève prie pour les malades. Gabriel-François Doyen, 1767 | - | domaine public | https://commons.wikimedia.org/wiki/File:Doyen_-_Le_Miracle_des_Ardents.JPG]
 
-Peu à peu, les gens oublient le nom des Apôtres et appellent l'église Sainte-Geneviève. La colline aussi prend son nom. Au neuvième siècle, quand les Normands remontent la Seine, les prêtres de l'abbaye tirent ses ossements du tombeau et les emportent de village en village dans un coffre. En 886, pendant le siège de la ville, les Parisiens portent ses reliques sur le rempart, à la pointe de l'île, et les assaillants sont repoussés. Les reliques sont ce qui reste du corps des saints. Les catholiques les vénèrent parce que ces corps ont été la demeure de l'Esprit Saint et qu'ils ressusciteront. Ils n'adorent que Dieu, et demandent aux saints de le prier avec eux.
+Peu à peu, les gens oublient le nom des Apôtres et appellent l'église Sainte-Geneviève. La colline aussi prend son nom. Au neuvième siècle, quand les Normands remontent la Seine, les prêtres de l'abbaye tirent ses ossements du tombeau et les emportent de village en village dans un coffre. En 886, pendant le siège de la ville, les Parisiens portent ses reliques à la pointe de l'île, et les assaillants sont repoussés. Les reliques sont ce qui reste du corps des saints. Les catholiques les vénèrent parce que ces corps ont été la demeure de l'Esprit Saint et qu'ils ressusciteront. Ils n'adorent que Dieu, et demandent aux saints de le prier avec eux.
 
 Vers 1130, un mal étrange court la France. Les malades se sentent brûler de l'intérieur, et leurs membres noircissent. On l'appelle le mal des ardents. Il venait du seigle, gâté par un champignon, et personne ne le savait. À Paris, on couche les malades sur la paille, à l'entrée de la cathédrale. L'évêque fait descendre de la colline la châsse de Geneviève, le coffre précieux qui contient ses reliques. Quand elle passe au milieu d'eux, ceux qui la touchent sont guéris ; le récit en compte cent, et trois qui ne le furent pas. Le pape Innocent II, venu l'année suivante, demande qu'on en fasse mémoire chaque 26 novembre.
 

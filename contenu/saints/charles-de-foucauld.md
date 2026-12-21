@@ -167,7 +167,7 @@ Un jeune médecin militaire protestant, Robert Hérisson, vient lui demander com
 
 Sur la foi, il dit peu. Il est sûr que Jésus est venu pour tous, et il souhaite de tout son cœur que ses voisins le connaissent. Il juge que l'islam se trompe et l'écrit sans détour, tout en disant son admiration pour la foi et la droiture de bien des musulmans. Mais prêcher à un peuple que l'on vient de soumettre ne ferait que l'éloigner. La conversion viendra « peut-être dans des siècles », dit-il, et elle est l'affaire de Dieu. « Je suis moine et non missionnaire, fait pour le silence, non pour la parole. » Il veut que l'on devine Jésus à sa façon de vivre. « Mon apostolat doit être l'apostolat de la bonté », note-t-il en 1909, après avoir revu l'abbé Huvelin. « Je voudrais être assez bon pour qu'on dise : “Si tel est le serviteur, comment donc est le maître ?” »
 
-En onze ans, il ne baptise à Tamanrasset aucun Touareg.
+Après dix ans de messe dans son ermitage de Tamanrasset, il écrit : « Et pas un seul converti ! Il faut prier, travailler et patienter. »
 
 ### L'Asekrem
 

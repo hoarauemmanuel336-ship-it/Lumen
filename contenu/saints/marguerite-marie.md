@@ -196,7 +196,7 @@ Au réfectoire, les sœurs mangent en silence pendant que l'une d'elles lit à v
 
 La veille de ce vendredi, le premier après l'octave de la Fête-Dieu, sœur des Escures vient trouver Marguerite-Marie. Elle lui demande si elle peut lui prêter la petite image du Sacré-Cœur que mère Greyfié, partie diriger un autre couvent, a envoyée aux novices. Celle qui avait dit non un an plus tôt voudrait la poser au chœur.
 
-Au matin, les religieuses trouvent devant la grille une chaise couverte d'un tapis, et dessus l'image, dans un cadre doré, au milieu des fleurs. Un billet de la main de sœur des Escures invite toutes les religieuses à venir honorer le Cœur du Christ. Les sœurs viennent. On décide le jour même de bâtir une chapelle au fond du jardin, et les petites élèves du couvent apportent leurs sous. Le soir, on chante le *Te Deum*, le grand chant de merci de l'Église.
+Au matin, les religieuses trouvent devant la grille une chaise couverte d'un tapis, et dessus l'image, dans un cadre doré, au milieu des fleurs. Les sœurs s'approchent, d'abord étonnées, puis pleines d'admiration. On décide le jour même de bâtir une chapelle au fond du jardin, et les petites élèves du couvent apportent leurs sous. Le soir, on chante le *Te Deum*, le grand chant de merci de l'Église.
 
 « Je n'ai plus rien à souhaiter », dit Marguerite-Marie à ses novices. Elle écrit à mère Greyfié qu'elle peut maintenant mourir contente, puisque ce Cœur commence à être connu. Onze ans ont passé depuis la demande. Elle écrit désormais de tous côtés, se démène pour faire graver des images, encourage ceux qui préparent des livres. La chapelle du jardin est bénie le 7 septembre 1688. On vient de toute la ville. Pendant la cérémonie, Marguerite-Marie est dans un coin, perdue en Dieu.
 
@@ -214,7 +214,7 @@ En 1690, elle dit autour d'elle qu'elle mourra cette année, puisqu'elle ne souf
 
 La crainte la prend. Elle tremble devant le jugement de Dieu et implore sa miséricorde. Puis elle s'apaise, et on l'entend dire en latin un verset de psaume, *Misericordias Domini in aeternum cantabo* : *« L'amour fidèle du Seigneur, je le chanterai à jamais »* **Psaumes 89:2**.
 
-Le mardi 17, vers le soir, elle faiblit. La supérieure veut rappeler le médecin. Marguerite-Marie répond qu'elle n'a plus besoin que de Dieu. Le prêtre commence l'onction des malades, le sacrement où l'on marque d'huile sainte ceux qui sont en danger. Deux sœurs se précipitent pour la soutenir, l'une de chaque côté. Ce sont ses anciennes novices, sœur Verchère et sœur de Farges. Elle avait dit à chacune, séparément, qu'elle mourrait dans ses bras. À la quatrième onction, elle prononce le nom de Jésus et meurt. Il est entre sept et huit heures du soir.
+Le mardi 17, vers le soir, elle faiblit. La supérieure veut rappeler le médecin. Marguerite-Marie répond qu'elle n'a plus besoin que de Dieu. Le prêtre commence l'onction des malades, le sacrement où l'on marque d'huile sainte ceux qui sont en danger. Deux sœurs la soutiennent, l'une de chaque côté. Ce sont ses anciennes novices, sœur Verchère et sœur de Farges. Elle avait dit à chacune, séparément, qu'elle mourrait dans ses bras. À la quatrième onction, elle prononce le nom de Jésus et meurt.
 
 ## Après elle
 

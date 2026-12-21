@@ -19,7 +19,7 @@ fiche: Mort | Date et lieu inconnus ; en Éthiopie, selon la tradition
 fiche: Tombeau | Ses reliques sont vénérées à Salerne, en Italie
 fiche: Fêtes | 21 septembre ; 16 novembre dans les Églises de tradition byzantine
 fiche: Patron | Des comptables, des banquiers et des agents des impôts
-fiche: Sur les images | Un homme ailé ou un ange près de lui, un livre, une plume, une bourse
+fiche: Sur les images | Un homme ailé ou un ange près de lui, un livre, une plume, une épée ou une balance
 ---
 Le Nouveau Testament donne quatre fois la liste des douze Apôtres, les compagnons que Jésus a choisis. On y lit des noms, parfois celui d'un père ou d'un frère. Un seul des quatre textes ajoute au nom de Matthieu un métier : *« Matthieu le collecteur d'impôts »* **Matthieu 10:3**. C'est l'Évangile qui porte son nom.
 
@@ -33,7 +33,7 @@ De sa vie, on connaît une journée. Un homme est assis à son travail, quelqu'u
 
 ![matthieu-capharnaum.jpg | À Capharnaüm, les restes de l'église ancienne bâtie sur la maison que l'on vénère comme celle de Pierre | Fallaner | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0456_Capernaum_ruins_of_Saint_Peters_House_under_Saint_Peter_Church.jpg]
 
-Capharnaüm est un bourg de pêcheurs au nord du lac de Galilée. On estime qu'un millier de personnes y vivent, dans des maisons basses en pierre noire. Un peu plus à l'est commence un autre territoire. À la mort du roi Hérode, on a partagé son royaume entre ses fils : la Galilée est à Hérode Antipas, l'autre rive à son frère Philippe. Tous deux gouvernent sous la surveillance de Rome.
+Capharnaüm est un bourg de pêcheurs au nord du lac de Galilée. On estime qu'entre mille et quinze cents personnes y vivent, dans des maisons basses en pierre noire. Un peu plus à l'est commence un autre territoire. À la mort du roi Hérode, on a partagé son royaume entre ses fils : la Galilée est à Hérode Antipas, l'autre rive à son frère Philippe. Tous deux gouvernent sous la surveillance de Rome.
 
 Là où il y a une frontière, on paie pour passer. Un homme se tient donc à une table, avec ses registres et sa caisse, près de la route ou du rivage. L'Évangile appelle cet endroit *telonion*, d'un mot grec qui désigne le bureau où l'on perçoit les taxes. On n'en a pas retrouvé la trace dans les ruines, et l'on ne sait pas exactement ce que l'homme taxait : des marchandises, sans doute, et peut-être le poisson.
 
@@ -131,7 +131,7 @@ La foi de l'Église ne dépend pas de la réponse. Elle tient que les quatre Év
 
 ### Du neuf et de l'ancien
 
-![matthieu-lindisfarne.jpg | Les premiers mots de l'Évangile de Matthieu dans les Évangiles de Lindisfarne, vers 700, British Library, à Londres | - | domaine public | https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg]
+![matthieu-lindisfarne.jpg | Les premiers mots de l'Évangile de Matthieu dans les Évangiles de Lindisfarne, vers 715, British Library, à Londres | - | domaine public | https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg]
 
 Celui qui écrit s'adresse à des lecteurs qui connaissent la Bible d'Israël, ce que les chrétiens appellent l'Ancien Testament. Il commence par une liste d'ancêtres : *« Généalogie de Jésus Christ, fils de David, fils d'Abraham. »* **Matthieu 1:1** Pour un lecteur juif, ces noms disent beaucoup : Dieu avait promis à Abraham une bénédiction pour tous les peuples, à David un roi parmi ses descendants, et l'on arrive à celui en qui la promesse est tenue.
 
@@ -165,7 +165,7 @@ Au début du livre, un enfant est annoncé, et on lui donne un nom hébreu, Emma
 
 Eusèbe dit que Matthieu quitta la Palestine, sans dire pour où. Vers l'an 200, Clément d'Alexandrie glisse un détail sur sa vie : il se nourrissait de graines, de fruits secs et de légumes. Le même Clément cite un auteur plus ancien, Héracléon, étranger à la foi de l'Église, pour qui Matthieu était mort sans avoir eu à confesser sa foi devant des juges.
 
-Au cinquième siècle, l'historien Socrate de Constantinople écrit que les Apôtres se sont partagé les nations par tirage au sort, et que l'Éthiopie revint à Matthieu. On appelait ainsi les pays au sud de l'Égypte. D'autres traditions l'envoient ailleurs.
+Au cinquième siècle, l'historien Socrate de Constantinople écrit que les Apôtres se sont partagé les nations par tirage au sort, et que l'Éthiopie revint à Matthieu. On appelait ainsi les pays au sud de l'Égypte, mais des auteurs anciens semblent parler d'une autre Éthiopie, au sud de la mer Caspienne. D'autres traditions l'envoient ailleurs.
 
 ### La légende d'Éthiopie
 
@@ -189,7 +189,7 @@ La crypte, l'église souterraine où se trouve le tombeau, a été décorée au 
 
 ### L'homme et l'ange
 
-![matthieu-homme.jpg | L'homme, symbole de Matthieu, ici sans ailes, dans les Évangiles d'Echternach, vers 700, Bibliothèque nationale de France, à Paris | - | domaine public | https://commons.wikimedia.org/wiki/File:Echternach_Gospels_-_The_Man,_symbol_of_St_Matthew.jpg]
+![matthieu-homme.jpg | L'homme, symbole de Matthieu, ici sans ailes, dans les Évangiles d'Echternach, vers 690, Bibliothèque nationale de France, à Paris | - | domaine public | https://commons.wikimedia.org/wiki/File:Echternach_Gospels_-_The_Man,_symbol_of_St_Matthew.jpg]
 
 Le prophète Ézéchiel, puis l'Apocalypse, le dernier livre de la Bible, décrivent quatre Vivants autour du trône de Dieu. Dans l'Apocalypse, l'un ressemble à un lion, un autre à un jeune taureau, un autre à un aigle, et le troisième *« a comme un visage d'homme »* **Apocalypse 4:7**. Saint Irénée a rapproché ces figures des quatre Évangiles. À Matthieu, il donne l'homme, parce que son livre commence par la naissance humaine de Jésus et le montre doux et humble jusqu'au bout. L'homme a des ailes, comme les autres Vivants. Les peintres en ont fait un ange, qui se penche sur l'épaule du vieil écrivain et lui souffle les mots.
 

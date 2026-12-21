@@ -22,7 +22,7 @@ fiche: Sur les images | Une plume et un livre, une colombe, un ange qui tient un
 ---
 Quand elle a près de cinquante ans, les prêtres qui la conseillent demandent à Thérèse d'écrire comment elle prie et ce que Dieu fait en elle. C'est un ordre. Elle vit dans un petit couvent pauvre de Castille, où elle file la laine comme les autres, et elle prend sur le temps du travail les heures qu'il faut pour écrire. Elle aurait préféré raconter ses péchés. Elle a lu bien des vies de saints qui s'étaient convertis, et elle n'y a pas trouvé de quoi se consoler : une fois que Dieu les avait appelés, ils ne retombaient plus. Elle, elle est retombée pendant près de vingt ans.
 
-Elle écrit comme elle parle, vite, sans se relire, en s'interrompant pour s'adresser à Dieu au milieu d'une phrase. Ce livre, ceux qui l'ont suivi et quelque quatre cent cinquante lettres permettent d'entendre encore sa voix. Le reste vient de celles qui ont vécu à ses côtés, et du jésuite Francisco de Ribera, qui l'avait connue et qui publia sa vie en 1590.
+Elle écrit comme elle parle, vite, sans se relire, en s'interrompant pour s'adresser à Dieu au milieu d'une phrase. Ce livre, ceux qui l'ont suivi et plus de quatre cents lettres permettent d'entendre encore sa voix. Le reste vient de celles qui ont vécu à ses côtés, et du jésuite Francisco de Ribera, qui l'avait connue et qui publia sa vie en 1590.
 
 ## L'enfance et la jeunesse (1515-1535)
 

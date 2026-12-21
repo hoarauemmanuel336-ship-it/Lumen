@@ -17,7 +17,7 @@ fiche: Où on le rencontre | Dans l'Évangile de Jean surtout, aux chapitres 11,
 fiche: Mission | Selon la tradition, chez les Parthes et en Inde
 fiche: Mort | Martyr en Inde, selon la tradition ; vers 72, disent les chrétiens du pays
 fiche: Tombeaux | Vénéré à Mylapore, en Inde, et autrefois à Édesse ; on vénère aujourd'hui ses reliques à Ortona, en Italie
-fiche: Patron | De l'Inde et des architectes
+fiche: Patron | De l'Inde
 fiche: Fête | 3 juillet ; autrefois 21 décembre
 fiche: Sur les images | Le doigt tendu vers la plaie du Christ, une équerre de bâtisseur, une lance
 ---
@@ -137,7 +137,7 @@ Quand le roi revient et interroge ses amis, ils lui disent qu'il n'y a pas de pa
 
 Le roi le jette en prison avec le marchand et cherche de quelle mort le faire mourir. Cette nuit-là, son frère Gad, malade de chagrin et de colère, meurt. Des anges emportent son âme au ciel et lui font voir des demeures. Il demande à habiter la plus belle. Impossible, disent les anges : ce palais est à ton frère, c'est celui que le chrétien lui a bâti. Gad obtient de revenir. Il rouvre les yeux, fait appeler le roi et veut lui acheter son palais du ciel. Le roi comprend enfin. Celui-là, il ne peut pas le vendre, mais l'homme qui sait les construire est vivant, et il en bâtira un autre pour Gad. Il fait ouvrir la prison. Les deux frères demandent le baptême et se mettent à leur tour à nourrir les pauvres.
 
-L'Église ne tient pas cette histoire pour un fait. Elle prend au mot une parole de Jésus : *« Amassez-vous plutôt des trésors dans le ciel, où ni les mites ni la rouille ne dévorent, où les voleurs ne percent pas le mur et ne dérobent pas. »* **Matthieu 6:20** Thomas doit à ce palais d'être le patron des architectes et de porter une équerre sur les images.
+L'Église ne tient pas cette histoire pour un fait. Elle prend au mot une parole de Jésus : *« Amassez-vous plutôt des trésors dans le ciel, où ni les mites ni la rouille ne dévorent, où les voleurs ne percent pas le mur et ne dérobent pas. »* **Matthieu 6:20** Thomas doit à ce palais l'équerre d'architecte qu'il porte sur des images.
 
 ### Un roi retrouvé
 
@@ -149,7 +149,7 @@ Cela ne prouve pas que Thomas l'a rencontré. L'auteur des *Actes* connaissait d
 
 ### Quatre lances
 
-![thomas-apotre-velazquez.jpg | Saint Thomas, un livre et une lance à la main, par Diego Vélasquez, vers 1619-1620, musée des Beaux-Arts d'Orléans | - | domaine public | https://commons.wikimedia.org/wiki/File:Santo_Tom%C3%A1s,_by_Diego_Vel%C3%A1zquez.jpg]
+![thomas-apotre-velazquez.jpg | Saint Thomas, un livre et une lance à la main, par Diego Vélasquez, entre 1618 et 1620, musée des Beaux-Arts d'Orléans | - | domaine public | https://commons.wikimedia.org/wiki/File:Santo_Tom%C3%A1s,_by_Diego_Vel%C3%A1zquez.jpg]
 
 Le livre le conduit ensuite dans le royaume d'un autre roi, Misdaï. Des femmes de la cour l'écoutent et se convertissent, puis la reine, puis le fils du roi. On l'accuse de sorcellerie et on l'enferme.
 

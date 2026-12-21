@@ -26,9 +26,9 @@ Quelqu'un l'a fait. On a gardé les pages de Perpétue, un rêve écrit par l'un
 
 ### Cinq catéchumènes
 
-On les arrête à cinq, à Carthage ou dans une petite ville voisine, Thuburbo, selon certains manuscrits : Félicité et Révocat, tous deux esclaves, Saturnin, Secundulus, et Perpétue. Ils sont catéchumènes, c'est-à-dire qu'ils apprennent la foi avant d'être baptisés. Saturus, qui les instruisait, était absent ce jour-là. Quand il apprend la nouvelle, il se livre de lui-même pour ne pas les laisser seuls.
+On les arrête à cinq : Félicité et Révocat, tous deux esclaves, Saturnin, Secundulus, et Perpétue. C'est peut-être à Thuburbo, une autre ville d'Afrique, car on les appelle aussi les martyrs de Thuburbo. Ils sont catéchumènes, c'est-à-dire qu'ils apprennent la foi avant d'être baptisés. Saturus, qui les instruisait, était absent ce jour-là. Quand il apprend la nouvelle, il se livre de lui-même pour ne pas les laisser seuls.
 
-Être chrétien était alors puni de mort par la loi romaine. On ne recherchait pas toujours les chrétiens, mais il suffisait qu'une ville ou un gouverneur le veuille. À celui qu'on arrêtait, on demandait de brûler un peu d'encens ou de sacrifier pour l'empereur. S'il acceptait, il rentrait chez lui.
+Être chrétien était alors puni de mort par la loi romaine. On ne recherchait pas toujours les chrétiens, mais il suffisait qu'on les dénonce au gouverneur. À celui qu'on arrêtait, on demandait de brûler un peu d'encens ou de sacrifier pour l'empereur. S'il acceptait, il rentrait chez lui.
 
 Perpétue parle de ses parents, de deux frères, dont l'un se prépare lui aussi au baptême, et de son enfant. Elle était mariée, mais elle ne dit pas un mot de son mari, et l'on ne sait pas pourquoi.
 
@@ -84,7 +84,7 @@ La nuit même, elle le voit sortir d'un lieu sombre, brûlant de soif, sale et p
 
 On les transfère à la prison militaire, car c'est aux jeux de l'armée qu'ils combattront. Un jour qu'on les y tient aux fers, elle revoit le même endroit, en pleine lumière. Dinocrate est propre, bien habillé. À la place de la plaie, il n'y a plus qu'une cicatrice. Le bord du bassin s'est abaissé jusqu'à sa taille, une coupe d'or est posée dessus, et elle ne se vide pas. Il boit tant qu'il veut, puis il court jouer dans l'eau comme font les enfants. « Je me suis réveillée. J'ai compris alors qu'il avait été délivré de sa peine. »
 
-Ces pages comptent parmi les plus anciens témoignages de la prière des chrétiens pour leurs morts. L'Église croit que ceux qui meurent dans l'amitié de Dieu, sans être encore prêts à le voir, sont purifiés après leur mort, et que nos prières les aident : elle appelle cela le purgatoire.
+On voit donc, dès l'an 203, une chrétienne prier pour un mort. L'Église croit que ceux qui meurent dans l'amitié de Dieu, sans être encore prêts à le voir, sont purifiés après leur mort, et que nos prières les aident : elle appelle cela le purgatoire.
 
 ### L'Égyptien
 
@@ -142,9 +142,9 @@ Saturus avait toujours eu horreur des ours et disait qu'un léopard le tuerait d
 
 ![perpetue-et-felicite-martyrs.jpg | Les martyrs de Carthage, dans un livre de la cour de Constantinople, vers l'an 1000 | - | domaine public | https://commons.wikimedia.org/wiki/File:Perpetua,_Felicitas,_Revocatus,_Saturninus_and_Secundulus_(Menologion_of_Basil_II).jpg]
 
-On les étend dans un coin pour les achever, mais la foule réclame de tout voir. Ils se donnent le baiser de paix, comme à la messe, se lèvent d'eux-mêmes et vont au milieu. Les autres reçoivent le coup sans bouger et sans un mot. Saturus meurt le premier, comme il était monté le premier à l'échelle.
+On les étend à l'endroit habituel pour les achever, mais la foule réclame de tout voir. Ils se donnent le baiser de paix, comme à la messe, se lèvent d'eux-mêmes et vont au milieu. Les autres reçoivent le coup sans bouger et sans un mot. Saturus meurt le premier, comme il était monté le premier à l'échelle.
 
-Le gladiateur chargé de Perpétue est un débutant. Il frappe mal, entre les os, et elle crie. Alors elle prend elle-même sa main tremblante et guide l'épée vers sa gorge. Elle ne se donne pas la mort : condamnée, elle accepte librement la sienne. « Peut-être, écrit le témoin, une telle femme, que l'esprit impur redoutait, n'aurait-elle pas pu être tuée si elle ne l'avait elle-même voulu. »
+Le gladiateur chargé de Perpétue est un débutant. Il frappe mal, entre les os, et elle crie. Alors elle prend elle-même sa main hésitante et guide l'épée vers sa gorge. Elle ne se donne pas la mort : condamnée, elle accepte librement la sienne. « Peut-être, écrit le témoin, une telle femme, que l'esprit impur redoutait, n'aurait-elle pas pu être tuée si elle ne l'avait elle-même voulu. »
 
 ## Leur souvenir
 

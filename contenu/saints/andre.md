@@ -149,7 +149,7 @@ Au quatrième siècle, l'Empire a une nouvelle capitale, Constantinople, l'ancie
 
 Au début du cinquième siècle, un prêtre nommé Vigilance s'indigne que l'on honore des restes humains. Jérôme lui répond avec colère, et il lui oppose l'exemple de Constance. Les reliques sont ce qui reste du corps d'un saint. L'Église les honore parce que ce corps a été la demeure de l'Esprit Saint et qu'il ressuscitera. L'adoration, elle, va à Dieu seul.
 
-Deux siècles après, l'empereur Justinien rebâtit l'église, qui menace ruine. Les ouvriers, en creusant, trouvent trois cercueils de bois abandonnés. D'après l'historien Procope, qui écrit à la même époque, des inscriptions portaient les noms d'André, de Luc et de Timothée, le compagnon de Paul. On les remet en terre au milieu d'une grande fête.
+Au sixième siècle, l'empereur Justinien rebâtit l'église, qui menace ruine. Les ouvriers, en creusant, trouvent trois cercueils de bois abandonnés. D'après l'historien Procope, qui écrit à la même époque, des inscriptions portaient les noms d'André, de Luc et de Timothée, le compagnon de Paul. On les remet en terre au milieu d'une grande fête.
 
 L'Église de Constantinople a pris André pour patron. Une tradition plus tardive en fait même son fondateur : il serait passé à Byzance et y aurait établi le premier évêque, Stachys. Les historiens n'en trouvent pas la preuve.
 
