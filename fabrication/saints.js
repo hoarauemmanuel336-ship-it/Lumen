@@ -2,13 +2,13 @@
    Lit les vies écrites dans contenu/saints/ (un fichier par saint, voir
    documentation/saints.md, « Les vies des saints ») et rend de quoi faire la
    liste (/saints.html) et la page de chaque saint (/saints/<nom>.html) :
-   build-bi.js les habille comme les autres pages. Chaque vie est une vraie
-   page, écrite en entier dans son HTML : elle s'ouvre aussitôt et les
-   moteurs de recherche la lisent. Une vie mal remplie (champ, image, verset
+   build-bi.js en écrit le contenu dans site/vies/, que le robot du site
+   range dans le coffre, et le serveur le pose dans le gabarit de la page
+   (netlify/edge-functions/vies.js). Chaque vie est ainsi une vraie page,
+   écrite en entier dans son HTML : elle s'ouvre aussitôt et les moteurs de
+   recherche la lisent. Une vie mal remplie (champ, image, verset
    qui n'est pas celui de la Chérubin) arrête la fabrication. */
 const fs = require('fs');
-const path = require('path');
-const crypto = require('crypto');
 
 const DOS = 'contenu/saints/';
 /* les époques de la liste, dans l'ordre du temps ; une époque sans vie
@@ -56,16 +56,16 @@ function controleVersets(texte, f, bible) {
 /* la légende d'une image, puis son crédit, qui mène à sa page */
 const credit = (legende, auteur, licence, source) => `${enHTML(legende.replace(/\.$/, ''))} (<a href="${esc(source)}" rel="noopener">${enHTML([auteur, licence, 'Wikimedia Commons'].filter(x => x !== '-').join(', '))}</a>)`;
 
-module.exports = function saints(OUT, bible) {
+module.exports = function saints(bible) {
   if (!fs.existsSync(DOS)) return null;
   const vies = [];
-  fs.mkdirSync(path.join(OUT, 'saints', 'images'), { recursive: true });
-  /* l'image porte son empreinte dans son nom : gardée un an par
-     l'appareil, elle change d'adresse quand elle change */
+  /* les images vivent dans le coffre ; l'inventaire dit leur taille et
+     l'empreinte que porte leur nom (fabrication/images-saints.js) */
+  const inv = JSON.parse(fs.readFileSync(DOS + 'images.json', 'utf8'));
   const pose = f => {
-    const b = fs.readFileSync(f), n = path.basename(f, '.jpg') + '-' + crypto.createHash('sha1').update(b).digest('hex').slice(0, 8) + '.jpg';
-    fs.writeFileSync(path.join(OUT, 'saints', 'images', n), b);
-    return { src: '/saints/images/' + n, taille: mesureJPEG(b, f) };
+    const i = inv[f];
+    if (!i) throw new Error('saints : image absente de l’inventaire, ' + f + ' (lancez fabrication/images-saints.js)');
+    return { src: '/saints/images/' + f.replace(/\.jpg$/, `-${i.e}.jpg`), taille: [i.l, i.h] };
   };
   for (const f of fs.readdirSync(DOS).filter(x => x.endsWith('.md')).sort()) {
     const m = fs.readFileSync(DOS + f, 'utf8').match(/^---\n([\s\S]*?)\n---\n([\s\S]+)$/);
@@ -98,13 +98,13 @@ module.exports = function saints(OUT, bible) {
       if (g) {
         const [n, leg, aut, lic, src] = g[1].split(' | ');
         if (!src) throw new Error('saints : image mal écrite, ' + f + ' (' + n + ')');
-        const im = pose(`${DOS}images/${n}`);
+        const im = pose(n);
         return `<figure class="vs-image"><img src="${im.src}" alt="" width="${im.taille[0]}" height="${im.taille[1]}" style="--r:${(im.taille[0] / im.taille[1]).toFixed(4)}" loading="lazy"><figcaption>${credit(leg, aut, lic, src)}</figcaption></figure>`;
       }
       return '<p>' + enHTML(p) + '</p>';
     }).join('\n');
-    v.img = pose(`${DOS}images/${v.slug}.jpg`);
-    v.vignette = pose(`${DOS}images/${v.slug}-vignette.jpg`);
+    v.img = pose(`${v.slug}.jpg`);
+    v.vignette = pose(`${v.slug}-vignette.jpg`);
     const [mo, j] = v.fete.split('-').map(Number);
     v.feteDite = (j === 1 ? '1er' : j) + ' ' + MOIS[mo - 1];
     vies.push(v);
@@ -125,8 +125,7 @@ module.exports = function saints(OUT, bible) {
         + `<span class="st-l-r">${enHTML(v.resume)}</span></span></a></li>`).join('')}</ul></section>` : '';
     }).join('')}
   </div>
-  <script>window.LV_VIES=${JSON.stringify(vies.map(v => ({ s: v.slug, n: typo(v.nom), f: v.fete, r: typo(v.resume), v: v.vignette.src }))).replace(/</g, '\\u003c')};</script>
-  <script>${fs.readFileSync('pages/saints.js', 'utf8')}</script>`;
+  <script>window.LV_VIES=${JSON.stringify(vies.map(v => ({ s: v.slug, n: typo(v.nom), f: v.fete, r: typo(v.resume), v: v.vignette.src }))).replace(/</g, '\\u003c')};</script>`;
 
   const pages = vies.map((v, i) => {
     const av = vies[i - 1], ap = vies[i + 1], [l, h] = v.img.taille;
@@ -149,9 +148,10 @@ ${v.html}
     </div>
     <nav class="vs-suite" aria-label="Autres vies">${av ? `<a href="/saints/${av.slug}.html">‹ ${esc(typo(av.nom))}</a>` : ''}${ap ? `<a class="vs-apres" href="/saints/${ap.slug}.html">${esc(typo(ap.nom))} ›</a>` : ''}</nav>
     </div>
-  </article>${v.sommaire.length ? `
-  <script>${fs.readFileSync('pages/saint-vie.js', 'utf8')}</script>` : ''}`,
+  </article>`,
     };
   });
   return { liste, pages };
 };
+
+module.exports.mesureJPEG = mesureJPEG;

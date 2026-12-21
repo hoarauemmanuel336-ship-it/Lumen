@@ -46,6 +46,9 @@ netlify/edge-functions/fichiers.js).
   -2 pour la deuxième…), et inscrit dans la notice l'auteur, la licence
   et la page de l'image lus chez Commons. Une notice déjà rangée se
   remplace.
+· L'image d'une vie de saint (espèce « image-vie ») va dans vies/images/,
+  telle quelle, une fois son empreinte vérifiée ; son nom est écrit par
+  fabrication/images-saints.js (documentation/saints.md).
 · Une entrée « meditation-efface », sans fichier, efface du coffre les
   méditations des jours qu'elle nomme (« jours »), leur voix et leurs
   essais compris, et les retire du journal : elle sert quand Emmanuel
@@ -383,6 +386,13 @@ def main():
             else:
                 video_verifiee(nom, vues)
             places.append((f, f'videos/{nom}'))
+        elif espece == 'image-vie':
+            # l'image d'une vie de saint : son nom porte son empreinte
+            m = re.fullmatch(r'[a-z0-9][a-z0-9-]{0,130}-([0-9a-f]{8})\.jpg', nom)
+            octets = open(f, 'rb').read()
+            if not m or octets[:2] != b'\xff\xd8' or hashlib.sha1(octets).hexdigest()[:8] != m.group(1):
+                sys.exit(f'« {nom} » : image de vie refusée (JPEG nommé avec son empreinte par fabrication/images-saints.js).')
+            places.append((f, f'vies/images/{nom}'))
         elif espece == 'saint':
             places += saint_verifie(f, nom, bool(e.get('remplacer')))
         elif espece == 'meditation' and e.get('texte'):
@@ -395,7 +405,7 @@ def main():
             if e.get('prolonger'):
                 prolonge = (datetime.date.fromisoformat(nom[:10]) + datetime.timedelta(days=1)).isoformat()
         else:
-            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « diagramme », « video », « meditation », « saint » ou « bilan »)')
+            sys.exit(f'Espèce inconnue pour « {nom} » : {espece} (« cours », « decoupe », « diagramme », « video », « meditation », « saint », « image-vie » ou « bilan »)')
     for j in effaces:
         for cle in (f'meditations/{j}.json', f'meditations/{j}.mp3', f'meditations/essais/{j}.json'):
             if existe(cle):
@@ -434,7 +444,7 @@ def main():
             envoie(f, cle, 'audio/mpeg')
             print(f'{os.path.basename(f)} → {cle}')
             continue
-        if cle.startswith('saints/'):
+        if cle.startswith(('saints/', 'vies/images/')):
             envoie(f, cle, 'application/json' if cle.endswith('.json') else 'image/png' if cle.endswith('.png') else 'image/jpeg')
             print(f'{os.path.basename(f)} → {cle}')
             continue

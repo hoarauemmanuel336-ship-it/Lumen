@@ -1228,22 +1228,33 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   }));
 }
 
-/* Les saints : la liste et une page par vie (fabrication/saints.js) */
-const VIES = require('./saints.js')(OUT, (() => {
+/* Les saints : la liste et une page par vie (fabrication/saints.js). Leur
+   contenu s'écrit dans vies/, que le robot du site range dans le coffre ; le
+   site ne garde que les deux gabarits où le serveur le pose
+   (netlify/edge-functions/vies.js) : une vie nouvelle paraît sans
+   reconstruction. Pour essayer les pages : fabrication/essai-saints.js. */
+const VIES = require('./saints.js')((() => {
   const b = JSON.parse(fs.readFileSync(CONTENU + 'bible.json', 'utf8')), textes = {};
   for (const l of b.data) { const t = textes[l.slug] = {}; for (const c of l.chapitres) { t[c.n] = {}; for (const v of c.versets) t[c.n][v.v] = v.t; } }
   return { livres: b.livres, textes };
 })());
 if (VIES) {
-  ecrire('saints.html', page({
-    lang: 'fr', title: 'Les saints : leurs vies · Lumen Veritatis',
+  fs.mkdirSync(`${OUT}/gabarits`, { recursive: true });
+  fs.mkdirSync(`${OUT}/vies`, { recursive: true });
+  const gabarit = (hab, script) => page({
+    lang: 'fr', title: '@@LV_TITRE@@', description: '@@LV_DESCRIPTION@@', chemin: '/@@LV_CHEMIN@@', base: '/', hab, familles: 'saints.html',
+    main: `@@LV_CONTENU@@\n<script>${fs.readFileSync(PAGES + script, 'utf8')}</script>`
+  });
+  ecrire('gabarits/saints.html', gabarit('saints', 'saints.js'));
+  ecrire('gabarits/saint.html', gabarit('saints vie', 'saint-vie.js'));
+  ecrire('vies/liste.json', JSON.stringify({
+    titre: 'Les saints : leurs vies · Lumen Veritatis',
     description: 'La vie des saints racontée simplement, des Apôtres à aujourd’hui, avec le saint du jour.',
-    chemin: '/saints.html', base: '/', hab: 'saints', familles: 'saints.html', main: VIES.liste
+    chemin: '/saints.html', main: VIES.liste
   }));
-  for (const v of VIES.pages) ecrire(`saints/${v.slug}.html`, page({
-    lang: 'fr', title: v.titre, description: v.description, chemin: v.chemin,
-    base: '/', hab: 'saints vie', familles: 'saints.html', main: v.main
-  }));
+  for (const v of VIES.pages) ecrire(`vies/v-${v.slug}.json`, JSON.stringify({ titre: v.titre, description: v.description, chemin: v.chemin, main: v.main }));
+  ecrire('vies/plan.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + ['/saints.html', ...VIES.pages.map(v => v.chemin)].map(a => `  <url><loc>${ADRESSE}${a}</loc></url>`).join('\n') + '\n</urlset>\n');
   console.log('Saints : ' + VIES.pages.length + ' vies');
 }
 
@@ -1274,7 +1285,7 @@ if (fs.existsSync(CONTENU + 'audios')) {
 
 // robots.txt et en-têtes : l'interrupteur des moteurs de recherche (REF)
 ecrire('robots.txt', REF.ouvert
-  ? `User-agent: *\nAllow: /\n\nSitemap: ${ADRESSE}/sitemap.xml\n`
+  ? `User-agent: *\nAllow: /\n\nSitemap: ${ADRESSE}/sitemap.xml\n${fs.existsSync(CONTENU + 'saints') ? `Sitemap: ${ADRESSE}/plan-saints.xml\n` : ''}`
   : `User-agent: *\nDisallow: /\n`);
 if (!REF.ouvert) ecrire('_headers', '/*\n  X-Robots-Tag: noindex, nofollow\n');
 
@@ -2153,7 +2164,6 @@ function poseVersSeraphin(livre) {
     '/* Fichier écrit par la fabrication (fabrication/build-bi.js) : ne pas le modifier à la main. */\n'
     + 'export const REFERENCEMENT = ' + JSON.stringify(ref) + ';\n');
   const adresses = ['/', '/bible.html', '/memoriser.html', '/etude.html', '/confidentialite.html', '/nouveautes.html', '/heures.html',
-    ...(VIES ? ['/saints.html', ...VIES.pages.map(v => v.chemin)] : []),
     ...Object.keys(ref.cours).map(f => '/parcours/cours/' + encodeURIComponent(f))];
   ecrire('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + adresses.map(a => `  <url><loc>${ADRESSE}${a}</loc></url>`).join('\n') + '\n</urlset>\n');
@@ -2164,7 +2174,7 @@ function poseVersSeraphin(livre) {
    fabrication échoue si l'un d'eux dérive. La mention de la version bêta,
    que l'accueil seul ajoute au pied, est retirée avant la comparaison. */
 {
-  const surfaces = ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html', ...(VIES ? ['saints.html', ...VIES.pages.map(v => `saints/${v.slug}.html`)] : [])];
+  const surfaces = ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html', ...(VIES ? ['gabarits/saints.html', 'gabarits/saint.html'] : [])];
   const ref = { h: null, f: null };
   let vues = 0;
   for (const f of surfaces) {

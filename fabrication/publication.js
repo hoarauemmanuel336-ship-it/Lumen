@@ -102,6 +102,9 @@ const ABSENCES_VOULUES = {
      d'eux-mêmes qu'à l'accueil, qui seul porte #lit */
   'bible.html': ['lit'],
   'memoriser.html': ['lit'],
+  /* les gabarits des saints reçoivent leur contenu du serveur */
+  'gabarits/saint.html': ['vs-som'],
+  'gabarits/saints.html': ['st-jour', 'st-cherche', 'st-rien'],
 };
 function controleIds(nom, html, alertes) {
   let m;
@@ -119,8 +122,8 @@ function controleIds(nom, html, alertes) {
 }
 
 module.exports = async function publication(OUT, attendu) {
-  /* les pages de la racine, et la vie de chaque saint, rangée dans saints/ */
-  const pages = fs.readdirSync(OUT).concat(fs.existsSync(path.join(OUT, 'saints')) ? fs.readdirSync(path.join(OUT, 'saints')).map(f => 'saints/' + f) : [])
+  /* les pages de la racine, et les gabarits des pages des saints */
+  const pages = fs.readdirSync(OUT).concat(fs.existsSync(path.join(OUT, 'gabarits')) ? fs.readdirSync(path.join(OUT, 'gabarits')).map(f => 'gabarits/' + f) : [])
     .filter(f => f.endsWith('.html'));
 
   const defauts = [], alertes = [];
@@ -161,7 +164,7 @@ module.exports = async function publication(OUT, attendu) {
 
   /* 2. CONTRÔLER */
   controlePage.OUT = OUT;
-  for (const f of ['index.html', 'bible.html', 'memoriser.html', 'etude.html', 'saints.html', '404.html']) {
+  for (const f of ['index.html', 'bible.html', 'memoriser.html', 'etude.html', 'gabarits/saints.html', 'gabarits/saint.html', '404.html']) {
     if (!fs.existsSync(path.join(OUT, f))) defauts.push(f + ' : page absente');
   }
   for (const f of pages) controlePage(f, fs.readFileSync(path.join(OUT, f), 'utf8'), attendu || {}, defauts);
