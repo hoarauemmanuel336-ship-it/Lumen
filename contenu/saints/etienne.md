@@ -49,6 +49,8 @@ Ne pouvant le faire taire, ses adversaires paient des hommes pour témoigner con
 
 ### L'accusation
 
+![etienne-temple.jpg | Le Temple de Jérusalem au temps d'Étienne, sur une maquette de la ville | Berthold Werner | domaine public | https://commons.wikimedia.org/wiki/File:Jerusalem_Modell_BW_2.JPG]
+
 De faux témoins déposent. *« Cet homme ne cesse de parler contre ce lieu saint et contre la Loi. Nous l'avons entendu dire que ce Jésus de Nazareth détruira ce lieu et changera les coutumes que Moïse nous a transmises. »* **Actes 6:13-14** Le « lieu saint », c'est le Temple, l'immense sanctuaire où Israël offre ses sacrifices, le cœur de sa vie. On avait accusé Jésus de la même chose.
 
 Tous le regardent. Le récit s'arrête sur ce qu'ils voient : son visage leur apparaît comme celui d'un ange. Le grand prêtre lui demande si tout cela est vrai.
@@ -73,6 +75,8 @@ Les juges crient, se bouchent les oreilles et se jettent sur lui tous ensemble.
 
 ### Les deux prières
 
+![etienne-lapidation.jpg | La lapidation d'Étienne, attribuée à Paolo Uccello, vers 1435, cathédrale de Prato | - | domaine public | https://commons.wikimedia.org/wiki/File:Paolo_Uccello_-_Stoning_of_St_Stephen_-_WGA23196.jpg]
+
 On le traîne hors de la ville pour le lapider, c'est-à-dire le tuer à coups de pierres. La Loi voulait que les témoins de l'accusation jettent les premières. Ils enlèvent leurs manteaux pour être plus libres de leurs gestes et les confient à un jeune homme qui reste là à les garder. C'est Saul.
 
 *« Pendant qu'on le lapidait, Étienne priait ainsi : “Seigneur Jésus, reçois mon esprit.” Puis il tomba à genoux et cria d'une voix forte : “Seigneur, ne leur compte pas ce péché.” À ces mots, il s'endormit. »* **Actes 7:59-60**
@@ -85,6 +89,8 @@ Le récit ne dit pas qu'il mourut, mais qu'il s'endormit. Les chrétiens ont pri
 
 ### Le jeune homme aux manteaux
 
+![etienne-saul.jpg | La conversion de saint Paul, par Murillo, vers 1675-1682 | - | domaine public | https://commons.wikimedia.org/wiki/File:La_conversi%C3%B3n_de_san_Pablo_(Murillo).jpg]
+
 *« Saul, lui, approuvait ce meurtre. »* **Actes 8:1** Il se met à chercher les chrétiens de maison en maison, en arrache hommes et femmes et les fait jeter en prison. Puis il part en chercher d'autres à Damas. Sur la route, une lumière le jette à terre, et une voix l'appelle : *« Saul, Saul, pourquoi me persécutes-tu ? »* **Actes 9:4** Il devient saint Paul, l'apôtre qui portera l'Évangile dans une grande partie du monde romain.
 
 Il n'a jamais oublié. Des années après, arrêté à son tour à Jérusalem, il raconte à la foule une prière qu'il avait faite au Temple, où il disait au Seigneur : *« et quand fut versé le sang d'Étienne, ton témoin, j'étais là, moi aussi : j'approuvais et je gardais les vêtements de ceux qui le tuaient. »* **Actes 22:20** L'Église ancienne a vu dans sa conversion une prière exaucée. Si Étienne n'avait pas prié ainsi, dit un sermon transmis sous le nom de saint Augustin, l'Église n'aurait pas Paul.
@@ -94,6 +100,8 @@ Il n'a jamais oublié. Des années après, arrêté à son tour à Jérusalem, i
 Des hommes pieux enterrent Étienne et le pleurent. Le même jour, une persécution éclate contre l'Église de Jérusalem, et tous s'enfuient, sauf les Apôtres. On croyait en finir avec eux. Mais ceux qui fuient parlent du Christ là où ils passent, en Judée, en Samarie, puis en Phénicie, à Chypre et jusqu'à Antioche, la grande ville de Syrie. Là, pour la première fois, on annonce l'Évangile à des gens qui ne sont pas juifs, et ils croient en grand nombre. C'est à Antioche qu'on donnera aux disciples le nom de chrétiens.
 
 ### Les reliques
+
+![etienne-hippone.jpg | Les ruines d'Hippone, où saint Augustin gardait des reliques d'Étienne | Dan Sloan | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Hippo_Regius_Algeria.jpg]
 
 Pendant près de quatre siècles, personne ne sait où est son tombeau. En 415, un prêtre nommé Lucien, qui sert l'église d'un village près de Jérusalem, Caphargamala, raconte qu'un vieillard lui est apparu en songe trois vendredis de suite. C'était Gamaliel, le maître de saint Paul, qui lui montrait l'endroit où il avait fait porter le corps d'Étienne. On creuse, et l'on trouve. Voilà du moins ce que Lucien a écrit, et l'Église d'alors l'a cru. L'histoire ne peut pas le vérifier.
 
