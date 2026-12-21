@@ -96,4 +96,4 @@ La fabrication pose la typographie française, et s'arrête si un champ ou une i
 
 8. **Fabriquer et déposer.** La fabrication vérifie la vie, la nouveauté s'annonce dans `racine/nouveautes.html`, et les dépôts se groupent. Une vie est un contenu : elle se dépose sans captures.
 
-**L'avancement.** Les vies faites sont celles du dossier `contenu/saints/`, toutes au niveau du modèle. Le plan accepté par Emmanuel en compte environ deux cent trente (quatre-vingt-deux sont faites) : viennent maintenant les autres saints du calendrier du site (`contenu/liturgie/`), les plus connus d'abord, puis ceux qui n'y sont pas et que les lecteurs cherchent. Cette ligne se met à jour à chaque dépôt.
+**L'avancement.** Les vies faites sont celles du dossier `contenu/saints/`, toutes au niveau du modèle. Le plan accepté par Emmanuel en compte environ deux cent trente (quatre-vingt-douze sont faites) : viennent maintenant les autres saints du calendrier du site (`contenu/liturgie/`), les plus connus d'abord, puis ceux qui n'y sont pas et que les lecteurs cherchent. Cette ligne se met à jour à chaque dépôt.
