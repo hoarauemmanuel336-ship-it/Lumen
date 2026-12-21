@@ -2244,7 +2244,62 @@
        "titre": "La synthèse",
        "diagramme": "105-la-synthese.html",
        "video": null,
-       "desc": "Toute la foi d’un seul regard."
+       "desc": "Toute la foi d’un seul regard.",
+       "audio": {
+        "fichier": "106-la-synthese.mp3",
+        "duree": 2985.87,
+        "empreinte": "4d51d128f085",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          85.24,
+          "Ce que croire veut dire"
+         ],
+         [
+          245.38,
+          "D’où vient la foi"
+         ],
+         [
+          612.4,
+          "Le Credo, la foi en résumé"
+         ],
+         [
+          1005.34,
+          "L’histoire du salut"
+         ],
+         [
+          1469.8,
+          "Le centre de la foi"
+         ],
+         [
+          1836.02,
+          "Croire, célébrer, vivre, prier"
+         ],
+         [
+          2095.28,
+          "Ce qui relie les quatre"
+         ],
+         [
+          2284.94,
+          "La chaîne de la transmission"
+         ],
+         [
+          2483.6,
+          "Les chemins de la transmission"
+         ],
+         [
+          2642.0,
+          "La même foi pour chacun"
+         ],
+         [
+          2854.14,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Pour finir, toute la foi d’un seul regard. La vue montre comment chaque partie du parcours se rattache aux autres et au Christ."
