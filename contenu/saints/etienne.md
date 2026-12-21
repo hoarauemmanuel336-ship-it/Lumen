@@ -43,7 +43,7 @@ Les sept noms sont grecs. On a donc sans doute confié la charge à des hommes d
 
 Étienne ne reste pas longtemps aux tables. Il fait des guérisons et des signes parmi le peuple, disent les Actes, et surtout il parle. Il va dans les synagogues, les maisons où les Juifs se réunissent pour lire l'Écriture et prier. À Jérusalem, plusieurs rassemblent des gens venus de loin et de langue grecque, comme lui. Des hommes de Cyrène, d'Alexandrie, de Cilicie et d'Asie discutent avec lui, et ils n'arrivent pas à lui répondre.
 
-La Cilicie est la région de Tarse. Un étudiant de Tarse, très doué et très attaché à la Loi, vit alors à Jérusalem. Il s'appelle Saul. Rien ne dit qu'il a pris part à ces discussions, mais on le retrouvera à la fin de l'histoire.
+La Cilicie est la région de Tarse. Un jeune homme né à Tarse, très attaché à la Loi, a été formé à Jérusalem par un maître célèbre, Gamaliel. Il s'appelle Saul. Rien ne dit qu'il a pris part à ces discussions, mais on le retrouvera à la fin de l'histoire.
 
 Ne pouvant le faire taire, ses adversaires paient des hommes pour témoigner contre lui. Le peuple s'agite. On se jette sur Étienne et on l'emmène devant le Sanhédrin, le grand conseil des prêtres, des anciens et des scribes, qui jugeait les affaires religieuses. C'est le tribunal qui avait condamné Jésus.
 
@@ -69,13 +69,13 @@ Alors il cesse de raconter et le leur dit en face. *« Lequel des prophètes vos
 
 Dans la salle, on grince des dents. Étienne regarde ailleurs. *« Mais Étienne, rempli de l'Esprit Saint, fixa le ciel : il vit la gloire de Dieu, et Jésus debout à la droite de Dieu. Il dit : “Voici que je vois les cieux ouverts, et le Fils de l'homme debout à la droite de Dieu.” »* **Actes 7:55-56**
 
-« Fils de l'homme » est le nom que Jésus se donnait. Devant ce même tribunal, il avait annoncé qu'on verrait le Fils de l'homme siéger à la droite de Dieu, et cette parole avait servi à le condamner. Étienne dit qu'il le voit. Il le voit debout. Des Pères de l'Église, les grands auteurs chrétiens des premiers siècles, se sont demandé pourquoi, puisque le Credo dit qu'il est assis. Il s'est levé, ont-ils répondu, pour soutenir son témoin.
+« Fils de l'homme » est le nom que Jésus se donnait. Il vient du livre de Daniel, où un fils d'homme reçoit de Dieu un règne qui ne finira pas. Devant ce même tribunal, il avait annoncé qu'on verrait le Fils de l'homme siéger à la droite de Dieu, et cette parole avait servi à le condamner. Étienne dit qu'il le voit. Il le voit debout. Des Pères de l'Église, les grands auteurs chrétiens des premiers siècles, se sont demandé pourquoi, puisque le Credo dit qu'il est assis. Il s'est levé, ont-ils répondu, pour soutenir son témoin.
 
-Les juges crient, se bouchent les oreilles et se jettent sur lui tous ensemble.
+Les juges crient, se bouchent les oreilles et se jettent sur lui tous ensemble. Les Actes ne rapportent aucune sentence.
 
 ### Les deux prières
 
-![etienne-lapidation.jpg | La lapidation d'Étienne, attribuée à Paolo Uccello, vers 1435, cathédrale de Prato | - | domaine public | https://commons.wikimedia.org/wiki/File:Paolo_Uccello_-_Stoning_of_St_Stephen_-_WGA23196.jpg]
+![etienne-lapidation.jpg | La lapidation d'Étienne, fresque commencée par Paolo Uccello et achevée par Andrea di Giusto, vers 1435, à Prato | - | domaine public | https://commons.wikimedia.org/wiki/File:Paolo_Uccello_-_Stoning_of_St_Stephen_-_WGA23196.jpg]
 
 On le traîne hors de la ville pour le lapider, c'est-à-dire le tuer à coups de pierres. La Loi voulait que les témoins de l'accusation jettent les premières. Ils enlèvent leurs manteaux pour être plus libres de leurs gestes et les confient à un jeune homme qui reste là à les garder. C'est Saul.
 
@@ -97,7 +97,7 @@ Il n'a jamais oublié. Des années après, arrêté à son tour à Jérusalem, i
 
 ### L'Évangile sort de Jérusalem
 
-Des hommes pieux enterrent Étienne et le pleurent. Le même jour, une persécution éclate contre l'Église de Jérusalem, et tous s'enfuient, sauf les Apôtres. On croyait en finir avec eux. Mais ceux qui fuient parlent du Christ là où ils passent, en Judée, en Samarie, puis en Phénicie, à Chypre et jusqu'à Antioche, la grande ville de Syrie. Là, pour la première fois, on annonce l'Évangile à des gens qui ne sont pas juifs, et ils croient en grand nombre. C'est à Antioche qu'on donnera aux disciples le nom de chrétiens.
+Des hommes pieux enterrent Étienne et le pleurent. Le même jour, une persécution éclate contre l'Église de Jérusalem, et tous s'enfuient, sauf les Apôtres. On croyait en finir avec eux. Mais ceux qui fuient parlent du Christ là où ils passent, en Judée, en Samarie, puis en Phénicie, à Chypre et jusqu'à Antioche, la grande ville de Syrie. La plupart ne s'adressent qu'aux Juifs. À Antioche, quelques-uns parlent aussi aux gens de langue grecque, qui ne sont pas juifs, et beaucoup croient. C'est à Antioche qu'on donnera aux disciples le nom de chrétiens.
 
 ### Les reliques
 
@@ -105,14 +105,14 @@ Des hommes pieux enterrent Étienne et le pleurent. Le même jour, une persécut
 
 Pendant près de quatre siècles, personne ne sait où est son tombeau. En 415, un prêtre nommé Lucien, qui sert l'église d'un village près de Jérusalem, Caphargamala, raconte qu'un vieillard lui est apparu en songe trois vendredis de suite. C'était Gamaliel, le maître de saint Paul, qui lui montrait l'endroit où il avait fait porter le corps d'Étienne. On creuse, et l'on trouve. Voilà du moins ce que Lucien a écrit, et l'Église d'alors l'a cru. L'histoire ne peut pas le vérifier.
 
-Des parcelles de ces reliques voyagent, portées par des évêques et des moines. Quelques-unes arrivent en Afrique, à Hippone, chez saint Augustin. Il dit dans *La Cité de Dieu* que plusieurs livres ne suffiraient pas à raconter les guérisons qu'on y attribue au martyr, et il en rapporte plusieurs, dont une que toute la ville a vue. Un frère et une sœur, Paul et Palladia, tremblaient de tous leurs membres sans pouvoir s'arrêter, et ils erraient de ville en ville pour cacher leur honte. Le matin de Pâques, le frère prie, accroché à la grille qui protège les reliques. Il tombe soudain comme endormi, et ceux qui l'entourent ont peur. Il se relève : il ne tremble plus. L'église se met à crier.
+On porte les reliques à Jérusalem, dans l'église de Sion, le 26 décembre. Des parcelles voyagent ensuite, confiées à des prêtres et à des évêques. Quelques-unes arrivent en Afrique, à Hippone, chez saint Augustin. Il dit dans *La Cité de Dieu* qu'il faudrait de nombreux livres pour raconter les guérisons attribuées au martyr à Hippone et à Calama, une ville voisine, et il en rapporte plusieurs, dont une que tout Hippone a vue. Un frère et une sœur, Paul et Palladia, tremblaient de tous leurs membres sans pouvoir s'arrêter, et ils erraient de ville en ville pour cacher leur honte. Le matin de Pâques, le frère prie, accroché à la grille qui protège les reliques. Il tombe soudain comme endormi, et ceux qui l'entourent ont peur. Il se relève : il ne tremble plus. L'église se met à crier. Deux jours plus tard, pendant qu'Augustin prêche, Palladia va prier au même endroit. Elle touche la grille, tombe comme endormie et se relève guérie, elle aussi.
 
-Augustin raconte aussi la mort d'un vieux notable païen, Martial, converti à la fin de sa vie après que son gendre eut prié Étienne pour lui. Il répétait sans cesse : « Christ, reçois mon esprit. » Il ne savait pas que c'étaient les derniers mots d'Étienne.
+Augustin raconte aussi la mort d'un vieux notable païen de Calama, Martial, converti à la fin de sa vie après que son gendre eut prié Étienne pour lui. Il répétait sans cesse : « Christ, reçois mon esprit. » Il ne savait pas, dit Augustin, qu'Étienne avait prié ainsi sous les pierres.
 
 ### Sa fête et ses images
 
 L'Église le fête le 26 décembre, au lendemain de Noël. La date surprend : on passe en une nuit de la crèche au premier martyr. « Martyr » vient du grec *martys*, « témoin ». Étienne a témoigné que l'enfant né à Bethléem était bien le Seigneur, vivant auprès de Dieu, et il l'a dit à l'heure où cela lui coûtait la vie.
 
-De nombreuses cathédrales de France ont porté son nom. Celles de Bourges, de Sens et de Metz le portent encore.
+De nombreuses cathédrales de France ont porté son nom. Celles de Bourges, de Sens et de Metz, entre autres, le portent encore.
 
 Sur les images, c'est un homme jeune, sans barbe, habillé en diacre : une longue tunique à manches larges, la dalmatique. Il tient une palme, signe de la victoire des martyrs, et des pierres, posées parfois sur ses épaules ou sur sa tête.

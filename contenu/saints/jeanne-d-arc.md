@@ -1,6 +1,6 @@
 ---
 nom: Sainte Jeanne d'Arc
-qualite: vierge, co-patronne de la France
+qualite: vierge, patronne secondaire de la France
 dates: vers 1412-1431
 fete: 05-30
 periode: moyen-age
@@ -51,15 +51,15 @@ Puis la voix lui raconte « la grande pitié qui était au royaume de France »,
 
 L'Église, en la déclarant sainte, n'a obligé personne à expliquer ces voix d'une certaine façon. Elle a reconnu que Jeanne avait suivi Dieu de tout son cœur. Jeanne, elle, n'a jamais varié : elles venaient de Dieu.
 
-## Le chemin du roi (1429)
+## Le chemin du roi (1428-1429)
 
 ### Vaucouleurs
 
 ![jeanne-d-arc-route.jpg | Jeanne conduite à Chinon, dans un manuscrit de 1484 environ | - | domaine public | https://commons.wikimedia.org/wiki/File:Vigiles_du_roi_Charles_VII_08.jpg]
 
-La place fidèle la plus proche est Vaucouleurs. Un cousin plus âgé qu'elle appelle son oncle, Durand Laxart, accepte de l'y conduire. Le capitaine, Robert de Baudricourt, écoute cette fille en robe rouge rapiécée et conseille de la ramener à son père avec une paire de gifles.
+Elle a déjà essayé une fois, au printemps 1428, avant même que les Anglais n'assiègent Orléans. Un cousin plus âgé qu'elle appelle son oncle, Durand Laxart, l'a conduite à Vaucouleurs, la place fidèle la plus proche. Le capitaine, Robert de Baudricourt, a conseillé de la ramener à son père avec une paire de gifles.
 
-Elle revient pendant l'hiver et s'installe chez l'habitant. Elle file avec la femme qui la loge, et la ville commence à parler d'elle. Un homme d'armes, Jean de Metz, lui demande en plaisantant ce qu'elle fait là : faut-il que le roi soit chassé et que nous devenions anglais ? Il a rapporté sa réponse : « Je suis venue ici, dans une ville du roi, pour que Robert de Baudricourt me fasse conduire au roi, et il ne se soucie ni de moi ni de mes paroles. Pourtant, avant la mi-carême, il faut que je sois auprès du roi, quand je devrais y user mes jambes jusqu'aux genoux. Personne au monde, ni rois, ni ducs, ne peut reprendre le royaume de France, et il n'a de secours que de moi. J'aimerais bien mieux filer près de ma pauvre mère, car ce n'est pas mon état. Mais il faut que j'aille et que je le fasse, parce que mon Seigneur veut que je le fasse. » Il lui demande qui est son Seigneur. C'est Dieu. Alors il met sa main dans la sienne et lui promet de la conduire. Quand veut-elle partir ? « Plutôt aujourd'hui que demain, et demain qu'après. »
+Elle revient pendant l'hiver et s'installe chez l'habitant. Elle file avec la femme qui la loge, et la ville commence à parler d'elle. Un homme d'armes, Jean de Metz, voit cette fille aux pauvres habits rouges et lui demande ce qu'elle fait là : faut-il que le roi soit chassé et que nous devenions anglais ? Il a rapporté sa réponse : « Je suis venue ici, dans une ville du roi, pour que Robert de Baudricourt me fasse conduire au roi, et il ne se soucie ni de moi ni de mes paroles. Pourtant, avant la mi-carême, il faut que je sois auprès du roi, quand je devrais y user mes jambes jusqu'aux genoux. Personne au monde, ni rois, ni ducs, ni fille du roi d'Écosse, ne peut reprendre le royaume de France, et il n'a de secours que de moi. J'aimerais bien mieux filer près de ma pauvre mère, car ce n'est pas mon état. Mais il faut que j'aille et que je le fasse, parce que mon Seigneur veut que je le fasse. » Il lui demande qui est son Seigneur. C'est Dieu. Alors il met sa main dans la sienne et lui promet de la conduire. Quand veut-elle partir ? « Plutôt aujourd'hui que demain, et demain qu'après. »
 
 Baudricourt finit par céder. Les gens de Vaucouleurs lui paient un cheval et des habits d'homme. En février 1429, avec six compagnons, elle traverse en onze jours des terres ennemies, le plus souvent la nuit. Les hommes dorment près d'elle tout habillés, et ils diront qu'elle leur inspirait un tel respect qu'aucun n'aurait osé un geste.
 
@@ -69,7 +69,7 @@ Baudricourt finit par céder. Les gens de Vaucouleurs lui paient un cheval et de
 
 Charles est à Chinon, au bord de la Vienne. Il hésite deux jours, puis la reçoit le soir, dans une salle pleine de monde. Il s'est mêlé aux autres, moins bien habillé que d'autres seigneurs. Elle va droit à lui. « Quand j'entrai dans la chambre où il était, je le reconnus parmi beaucoup d'autres, par le conseil de ma voix. » Elle lui dit que le Roi du ciel l'envoie, et qu'il sera sacré à Reims.
 
-Il lui parle à l'écart, et les témoins le voient changer de visage. On n'a jamais su ce qu'elle lui avait dit. À ses juges, elle a toujours refusé de le répéter.
+Il lui parle à l'écart, et les témoins le voient changer de visage. On n'a jamais su avec certitude ce qu'elle lui avait dit. À ses juges, elle refuse longtemps de le répéter. Pressée de questions, elle finit par parler d'un ange apportant une couronne au roi, et l'on discute encore de ce qu'elle voulait dire.
 
 Il se méfie quand même, et il a raison, car il ne peut pas remettre son royaume à une inconnue. Il la fait interroger à Poitiers, trois semaines durant, par des théologiens. L'un d'eux, qui a l'accent limousin, lui demande quelle langue parle sa voix. « Meilleure que la vôtre », dit-elle. Croit-elle en Dieu ? « Oui, mieux que vous. » Il faut un signe, disent-ils, pour qu'on lui confie des soldats. « Je ne suis pas venue à Poitiers pour faire des signes. Conduisez-moi à Orléans, et je vous montrerai les signes pour lesquels je suis envoyée. » Ils ne trouvent en elle « que bien, humilité, virginité, dévotion, honnêteté, simplicité », et conseillent au roi de la mettre à l'épreuve.
 
@@ -79,7 +79,7 @@ On lui fait une armure à sa taille. Elle indique où trouver une vieille épée
 
 Dans l'armée, elle interdit les jurons et le pillage, chasse les prostituées et veut que les soldats se confessent. De rudes capitaines se mettent à communier.
 
-Avant d'attaquer, elle fait écrire aux Anglais. Elle leur demande, au nom du Roi du ciel, de rendre les villes prises et de rentrer chez eux, et leur offre la paix. Ils gardent son messager prisonnier et la traitent de vachère.
+Avant d'attaquer, elle fait écrire aux Anglais. Elle leur demande, au nom du Roi du ciel, de rendre les villes prises et de rentrer chez eux, et leur offre la paix. Ils gardent son messager prisonnier et la couvrent d'injures.
 
 ## La victoire (1429)
 
@@ -101,7 +101,7 @@ Le lendemain, un dimanche, les Anglais se rangent en bataille devant la ville. E
 
 Elle presse le dauphin : « Je durerai un an, guère plus. Qu'on pense à bien travailler cette année. » On reprend les villes de la Loire, et le 18 juin, à Patay, l'armée anglaise est écrasée. Jeanne voit un soldat frapper à la tête un prisonnier anglais. Elle descend de cheval, tient la tête du mourant, le console et le fait confesser.
 
-La cour voudrait maintenant marcher sur Paris ou sur la Normandie. Elle ne veut que Reims, à travers deux cents kilomètres de pays bourguignon. C'est là que l'on sacrait les rois depuis des siècles, avec une huile qu'on disait venue du ciel. Tant que Charles n'a pas reçu cette onction, il n'est pour elle que le dauphin. Les villes ouvrent leurs portes l'une après l'autre, sauf Troyes, qui les ouvre quand elle fait mine de donner l'assaut.
+Des capitaines voudraient maintenant marcher sur la Normandie. Elle ne veut que Reims, à travers deux cents kilomètres de pays bourguignon. C'est là que l'on sacrait les rois depuis des siècles, avec une huile qu'on disait venue du ciel. Tant que Charles n'a pas reçu cette onction, il n'est pour elle que le dauphin. Presque toutes les villes laissent passer le roi. Troyes résiste, et ouvre ses portes quand Jeanne fait mine de donner l'assaut.
 
 Le dimanche 17 juillet 1429, il est sacré dans la cathédrale. Elle se tient près de l'autel, son étendard à la main. Puis elle se met à genoux, lui embrasse les jambes et pleure : maintenant est accompli ce que Dieu voulait. Son père est venu de Domrémy et loge à l'auberge aux frais de la ville. À son procès, on lui demandera pourquoi son étendard, plutôt qu'un autre, avait été porté ce jour-là. « Il avait été à la peine, c'était bien raison qu'il fût à l'honneur. »
 
@@ -109,11 +109,11 @@ Le dimanche 17 juillet 1429, il est sacré dans la cathédrale. Elle se tient pr
 
 ![jeanne-d-arc-paris.jpg | Jeanne devant Paris, dans un manuscrit de 1484 environ | - | domaine public | https://commons.wikimedia.org/wiki/File:Vigiles_du_roi_Charles_VII_05.jpeg]
 
-Après Reims, ses voix lui parlent encore, mais ne lui commandent plus rien de si précis. Le roi préfère négocier. Le 8 septembre, elle attaque Paris et reçoit un trait dans la cuisse. Elle crie au pied du fossé qu'il faut continuer, et on l'emporte de force. Charles dissout l'armée. L'hiver, il l'anoblit avec sa famille et la laisse sans emploi.
+Après Reims, ses voix lui parlent encore, mais ne lui commandent plus rien de si précis. Le roi préfère négocier. Le 8 septembre, elle attaque Paris et reçoit un trait dans la cuisse. Elle crie au pied du fossé qu'il faut continuer, et on l'emporte de force. Charles dissout l'armée. À l'automne, on envoie Jeanne combattre sur la haute Loire. Elle prend Saint-Pierre-le-Moûtier et échoue devant La Charité. À la fin de décembre, le roi l'anoblit avec sa famille, mais il ne lui confie plus d'armée.
 
 Au printemps 1430, elle repart avec une petite troupe. Devant Melun, ses voix lui annoncent qu'elle sera prise avant la Saint-Jean, qu'il ne faut pas s'en étonner et que Dieu l'aidera. Elle continue. Le 23 mai, dans une sortie devant Compiègne, elle couvre la retraite, trouve la porte refermée et est tirée à bas de son cheval par un archer.
 
-Elle appartient au seigneur bourguignon Jean de Luxembourg, qui l'enferme au château de Beaurevoir. Elle y apprend qu'on va la vendre aux Anglais et que les gens de Compiègne seront massacrés. Ses voix lui défendent de sauter. Elle saute quand même du haut de la tour, d'une vingtaine de mètres peut-être, et on la ramasse à demi morte. Elle avait voulu s'échapper et non se tuer, dira-t-elle, et elle en a demandé pardon à Dieu.
+Elle appartient au seigneur bourguignon Jean de Luxembourg, qui l'enferme dans une première prison, puis au château de Beaurevoir. Elle y apprend qu'on va la vendre aux Anglais et que les gens de Compiègne seront massacrés. Ses voix lui défendent de sauter. Elle saute quand même du haut de la tour, d'une vingtaine de mètres peut-être, et on la ramasse à demi morte. Elle avait voulu s'échapper et non se tuer, dira-t-elle, et elle en a demandé pardon à Dieu.
 
 Les Anglais l'achètent dix mille livres. Le roi à qui elle avait donné sa couronne n'a rien tenté de connu pour la racheter.
 
@@ -125,7 +125,7 @@ Les Anglais l'achètent dix mille livres. Le roi à qui elle avait donné sa cou
 
 Les Anglais pourraient la tuer. Ils veulent davantage. Si un tribunal d'Église déclare que ses voix viennent du diable, Charles aura été sacré par une sorcière.
 
-Le juge est Pierre Cauchon, évêque de Beauvais, ancien recteur de l'université de Paris et conseiller du roi d'Angleterre. Il ne veut pas d'un assassinat, mais d'un beau procès, avec des dizaines de savants théologiens. Il est faussé dès le départ. Jugée par l'Église, Jeanne devrait être dans une prison d'Église, gardée par des femmes. On la laisse au château, les fers aux pieds, sous la garde de soldats anglais qui couchent dans sa cellule et la tourmentent. L'enquête faite à Domrémy est en sa faveur, et on ne la verse pas au dossier. Elle n'a pas d'avocat. Un greffier refusera d'écrire ce qu'on lui demande de falsifier.
+Le juge est Pierre Cauchon, évêque de Beauvais, ancien recteur de l'université de Paris et conseiller du roi d'Angleterre. Il ne veut pas d'un assassinat, mais d'un beau procès, avec des dizaines de savants théologiens. Il est faussé dès le départ. Jugée par l'Église, Jeanne devrait être dans une prison d'Église, gardée par des femmes. On la laisse au château, les fers aux pieds, sous la garde de soldats anglais qui couchent dans sa cellule et la tourmentent. L'enquête faite à Domrémy est en sa faveur, et on ne la verse pas au dossier. Elle n'a pas de vrai défenseur. Un greffier refusera d'écrire ce qu'on lui demande de falsifier.
 
 ### Seule devant quarante savants
 
@@ -133,7 +133,7 @@ Les séances durent des heures. On lui pose plusieurs questions à la fois, et o
 
 On veut savoir si saint Michel lui est apparu nu. « Pensez-vous que Dieu n'ait pas de quoi le vêtir ? » Avait-il des cheveux ? « Pourquoi les lui aurait-on coupés ? » Sainte Marguerite parle-t-elle anglais ? « Comment parlerait-elle anglais, puisqu'elle n'est pas du parti des Anglais ? »
 
-Le 24 février, on lui demande si elle sait être en état de grâce, c'est-à-dire en amitié avec Dieu, sans péché grave. C'est un piège. L'Église enseigne que nul ne peut en être certain sans une révélation de Dieu : dire oui serait de l'orgueil, dire non serait un aveu. Un des assesseurs murmure qu'elle n'est pas tenue de répondre. Elle répond : « Si je n'y suis, Dieu m'y mette ; et si j'y suis, Dieu m'y garde. Je serais la plus malheureuse du monde si je savais que je ne suis pas en la grâce de Dieu. » Ceux qui l'interrogeaient en furent stupéfaits, raconte un greffier, et l'on arrêta là pour ce jour-là.
+Le 24 février, on lui demande si elle sait être en état de grâce, c'est-à-dire en amitié avec Dieu, sans péché grave. C'est un piège. L'Église enseigne que nul ne peut en être certain sans une révélation de Dieu : dire oui serait de l'orgueil, dire non serait un aveu. Un des assesseurs murmure qu'elle n'est pas tenue de répondre. Elle répond : « Si je n'y suis, Dieu m'y mette ; et si j'y suis, Dieu m'y garde. Je serais la plus malheureuse du monde si je savais que je ne suis pas en la grâce de Dieu. » Ceux qui l'interrogeaient en furent stupéfaits, racontera un greffier.
 
 Jésus avait promis à ses disciples : *« Quand on vous livrera, ne vous inquiétez pas de savoir comment parler ni que dire : ce que vous aurez à dire vous sera donné à ce moment-là. »* **Matthieu 10:19**
 
@@ -141,17 +141,17 @@ Jésus avait promis à ses disciples : *« Quand on vous livrera, ne vous inqui�
 
 ![jeanne-d-arc-tour.jpg | La tour du château de Rouen où on lui montra les instruments de torture | Andy Li | CC0 | https://commons.wikimedia.org/wiki/File:Tour_Jeanne_d%27Arc,_Rouen_(South_side)_2025-03-23.jpg]
 
-On cherche surtout à l'opposer à l'Église. Se soumet-elle à l'Église de la terre, c'est-à-dire, dans l'esprit des juges, à eux ? Elle répond que Jésus Christ et l'Église, il lui semble que c'est tout un, et qu'il ne faut pas en faire difficulté. « Pourquoi en faites-vous difficulté, vous autres ? » Plus de cinq siècles après, le *Catéchisme de l'Église catholique* cite cette parole.
+On cherche surtout à l'opposer à l'Église. Se soumet-elle à l'Église de la terre, c'est-à-dire, dans l'esprit des juges, à eux ? Elle répond que Jésus Christ et l'Église, il lui semble que c'est tout un, et qu'il ne faut pas en faire difficulté. « Pourquoi en faites-vous difficulté, vous autres ? » Plus de cinq siècles après, le *Catéchisme de l'Église catholique* cite sa réponse sur Jésus Christ et l'Église.
 
-Elle demande qu'on la mène au pape. On lui dit qu'il est trop loin. Elle ne refuse pas l'Église, mais elle ne peut pas dire que ses voix l'ont trompée. « Je m'y crois soumise, mais Dieu premier servi. » Le 9 mai, on lui montre les instruments de torture. « Vraiment, si vous deviez me faire arracher les membres et partir l'âme du corps, je ne vous dirais pas autre chose. Et si je vous disais autre chose, je dirais toujours ensuite que vous me l'auriez fait dire par force. » On renonce à la torture, jugée inutile.
+Elle demande qu'on la mène au pape. Elle ne refuse pas l'Église, mais elle ne peut pas dire que ses voix l'ont trompée. « Je m'y crois soumise, mais Dieu premier servi. » Le 9 mai, on lui montre les instruments de torture. « Vraiment, si vous deviez me faire arracher les membres et partir l'âme du corps, je ne vous dirais pas autre chose. Et si je vous disais autre chose, je dirais toujours ensuite que vous me l'auriez fait dire par force. » On renonce à la torture, jugée inutile.
 
 ### Le cimetière de Saint-Ouen
 
-Le 24 mai, on la conduit dans un cimetière, sur une estrade, devant la foule et le bourreau. Un prédicateur l'accable et insulte le roi. Elle l'interrompt pour le défendre, lui qui ne l'a pas défendue. Elle en appelle encore au pape. Cauchon commence à lire la condamnation. On la presse de tous côtés de signer, on lui dit qu'elle échappera au feu et ira dans une prison d'Église. Elle cède, avec, dit un témoin, un sourire étrange, et trace une croix ou un rond au bas d'un papier qu'elle ne peut pas lire. Elle promet de ne plus porter l'habit d'homme.
+Le 24 mai, on la conduit dans un cimetière, sur une estrade, devant la foule et le bourreau. Un prédicateur l'accable et insulte le roi. Elle l'interrompt pour le défendre, lui qui ne l'a pas défendue. Elle en appelle encore au pape. On ne peut pas aller le chercher si loin, lui répond-on. Cauchon commence à lire la condamnation. On la presse de tous côtés de signer, on lui dit qu'elle échappera au feu et ira dans une prison d'Église. Elle cède, avec, dit un témoin, un sourire étrange, et trace une croix ou un rond au bas d'un papier qu'elle ne peut pas lire. Elle promet de ne plus porter l'habit d'homme.
 
 On la condamne à la prison à vie. « Menez-moi donc en vos prisons, que je ne sois plus entre les mains de ces Anglais. » Cauchon la renvoie d'où elle vient.
 
-Quatre jours après, les juges la trouvent habillée en homme. Au procès de 1456, des témoins expliqueront qu'elle se protégeait ainsi des gardes, qui avaient essayé de lui faire violence, ou qu'on lui avait pris sa robe. Elle dit d'abord que cet habit convient mieux au milieu d'hommes et qu'on n'a pas tenu les promesses : « J'aime mieux mourir que d'être aux fers. Mais si on veut me laisser aller à la messe et me mettre en prison gracieuse, je serai bonne et ferai ce que l'Église voudra. » Puis on lui demande si elle a entendu ses voix. Oui. Elles lui ont dit la grande pitié de cette trahison : elle s'était damnée pour sauver sa vie. « Tout ce que j'ai dit, je l'ai dit par peur du feu. »
+Quatre jours après, les juges la trouvent habillée en homme. Des témoins expliqueront plus tard qu'elle se protégeait ainsi des gardes, qui avaient essayé de lui faire violence, ou qu'on lui avait pris sa robe. Elle dit d'abord que cet habit convient mieux au milieu d'hommes et qu'on n'a pas tenu les promesses : « J'aime mieux mourir que d'être aux fers. Mais si on veut me laisser aller à la messe et me mettre en prison gracieuse, je serai bonne et ferai ce que l'Église voudra. » Puis on lui demande si elle a entendu ses voix. Oui. Elles lui ont dit la grande pitié de cette trahison : elle s'était damnée pour sauver sa vie. « Tout ce que j'ai dit et révoqué, je l'ai dit par peur du feu. » Elle parle de sa promesse du cimetière.
 
 En marge, le greffier a écrit : *responsio mortifera*, « réponse mortelle ». Aux yeux du tribunal, elle est retombée dans son erreur, et une hérétique qui retombe est livrée au feu.
 
@@ -179,7 +179,7 @@ On interroge partout ceux qui l'ont connue. Les paysans de Domrémy racontent Je
 
 ![jeanne-d-arc-canonisation.jpg | Benoît XV célèbre la messe à Saint-Pierre de Rome, aux fêtes de la canonisation, en mai 1920 | - | domaine public | https://commons.wikimedia.org/wiki/File:La_canonisation_de_Jeanne_d%27Arc_%C3%A0_Rome_-_Benoit_XV_disant_la_messe_%C3%A0_Saint_Pierre_de_Rome_-_btv1b90337667.jpg]
 
-Pendant quatre siècles, elle reste surtout un souvenir d'Orléans et un sujet de querelle. Puis on publie les deux procès en entier, et l'on découvre sa voix. L'Église la déclare bienheureuse en 1909, puis sainte le 16 mai 1920. Elle ne la fête pas comme martyre, puisqu'un tribunal qui parlait au nom de l'Église l'a condamnée, ni pour ses victoires. Elle honore une jeune fille restée fidèle à Dieu et à l'Église elle-même quand des hommes d'Église se servaient de son nom contre elle. Deux ans après, Pie XI l'a donnée pour patronne secondaire à la France, dont la Vierge Marie est la patronne principale. Sainte Thérèse, qui l'aimait et jouait son rôle au carmel, partage ce titre avec elle depuis 1944.
+Pendant quatre siècles, elle reste surtout un souvenir d'Orléans et un sujet de querelle. Puis on publie les deux procès en entier, et l'on découvre sa voix. L'Église la déclare bienheureuse en 1909, puis sainte le 16 mai 1920. Elle la fête comme vierge et non comme martyre, et ce n'est pas pour ses victoires. Elle honore une jeune fille restée fidèle à Dieu et à l'Église elle-même quand des hommes d'Église se servaient de son nom contre elle. Deux ans après, Pie XI l'a donnée pour patronne secondaire à la France, dont la Vierge Marie est la patronne principale. Sainte Thérèse, qui l'aimait et jouait son rôle au carmel, partage ce titre avec elle depuis 1944.
 
 Chaque camp a voulu la prendre pour lui. À ceux qui lui demandaient si Dieu haïssait les Anglais, elle avait répondu qu'elle ne savait rien de l'amour ou de la haine que Dieu avait pour eux, mais qu'elle savait bien qu'ils seraient mis hors de France, sauf ceux qui y mourraient.
 

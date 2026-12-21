@@ -79,10 +79,10 @@ html body .vs :is(.vs-img,.vs-image){float:right;clear:right;width:248px;margin:
 html body .vs figure{margin:0}
 html body .vs .vs-image{margin:5px 0 22px 30px}
 html body .vs figure img{display:block;width:100%;height:auto}
-html body .vs figcaption{margin-top:8px;font-family:var(--h-ui);font-size:13px;line-height:1.35;color:var(--h-t3);text-align:left}
+html body .vs figcaption{margin-top:8px;font-family:var(--h-ui);font-size:calc(13px*var(--lvz,1));line-height:1.35;color:var(--h-t3);text-align:left}
 html body .vs figcaption a{color:inherit;text-decoration:none}
 html body .vs figcaption a:hover{color:var(--h-t1)}
-html body .vs-img dl{margin:16px 0 0;font-family:var(--h-ui);font-size:14.5px;line-height:1.35}
+html body .vs-img dl{margin:16px 0 0;font-family:var(--h-ui);font-size:calc(14.5px*var(--lvz,1));line-height:1.35}
 html body .vs-img dl div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--h-l1)}
 html body .vs-img dl div:last-child{border-bottom:1px solid var(--h-l1)}
 html body .vs-img dt{color:var(--h-or)}
@@ -156,7 +156,7 @@ html body .vs-lieu{display:none}
      tenue avant qu'elle arrive, et une section touchée s'ouvre au bon endroit */
   html body .vs figure img{width:min(100%,calc(46vh*var(--r,1)));margin:0 auto}
   html body .vs figcaption{text-align:center}
-  html body .vs-img dl{font-size:16px}
+  html body .vs-img dl{font-size:calc(16px*var(--lvz,1))}
   html body .vs-img dl div{grid-template-columns:118px minmax(0,1fr)}
   html body .vs-texte h2{font-size:33px;margin-top:64px}
   html body .vs-texte h3{font-size:25px;margin-top:48px}

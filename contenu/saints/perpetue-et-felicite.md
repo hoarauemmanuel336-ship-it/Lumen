@@ -6,8 +6,8 @@ fete: 03-07
 periode: martyrs-peres
 annee: 203
 resume: Une jeune mère et une esclave qui venait d'accoucher, mortes ensemble dans l'arène. Perpétue a écrit elle-même le récit de sa prison.
-fiche: Mort | 7 mars 203, dans l'amphithéâtre de Carthage
-fiche: Perpétue | Vingt-deux ans, d'une bonne famille, mère d'un petit garçon
+fiche: Mort | 7 mars 203, à Carthage, dans l'arène
+fiche: Perpétue | Environ vingt-deux ans, d'une bonne famille, mère d'un petit garçon
 fiche: Félicité | Esclave, mère d'une petite fille née en prison
 fiche: Leurs compagnons | Saturus, Saturnin, Révocat et Secundulus
 fiche: Le récit | Écrit en prison par Perpétue et Saturus, achevé par un témoin
@@ -18,7 +18,7 @@ image_auteur: photographie : Sailko
 image_licence: domaine public
 image_source: https://commons.wikimedia.org/wiki/File:Sanctae_Perpetua_Felicitas.jpg
 ---
-Au début de l'année 203, à Carthage, dans l'actuelle Tunisie, une jeune femme en prison écrit ce qui lui arrive. Elle s'appelle Vibia Perpetua, elle a vingt-deux ans, elle est d'une bonne famille et elle allaite un petit garçon. Elle sait qu'elle va sans doute mourir. Son récit s'arrête la veille des jeux où on la jettera aux bêtes. « Pour ce qui se passera aux jeux, dit-elle, l'écrive qui voudra. »
+Au début de l'année 203 sans doute, à Carthage, dans l'actuelle Tunisie, une jeune femme en prison écrit ce qui lui arrive. Elle s'appelle Vibia Perpetua, elle a environ vingt-deux ans, elle est d'une bonne famille et elle allaite un petit garçon. Elle sait qu'elle va sans doute mourir. Son récit s'arrête la veille des jeux où on la jettera aux bêtes. « Pour ce qui se passera aux jeux, dit-elle, l'écrive qui voudra. »
 
 Quelqu'un l'a fait. On a gardé les pages de Perpétue, un rêve écrit par l'un de ses compagnons et la fin racontée par ce témoin. C'est l'un des plus anciens textes que l'on ait d'une femme chrétienne, et presque tout ce qui suit vient de là.
 
@@ -26,7 +26,7 @@ Quelqu'un l'a fait. On a gardé les pages de Perpétue, un rêve écrit par l'un
 
 ### Cinq catéchumènes
 
-On les arrête à cinq : Félicité et Révocat, tous deux esclaves, Saturnin, Secundulus, et Perpétue. Ils sont catéchumènes, c'est-à-dire qu'ils apprennent la foi avant d'être baptisés. Saturus, qui les instruisait, était absent ce jour-là. Quand il apprend la nouvelle, il se livre de lui-même pour ne pas les laisser seuls.
+On les arrête à cinq, à Carthage ou dans une petite ville voisine, Thuburbo, selon certains manuscrits : Félicité et Révocat, tous deux esclaves, Saturnin, Secundulus, et Perpétue. Ils sont catéchumènes, c'est-à-dire qu'ils apprennent la foi avant d'être baptisés. Saturus, qui les instruisait, était absent ce jour-là. Quand il apprend la nouvelle, il se livre de lui-même pour ne pas les laisser seuls.
 
 Être chrétien était alors puni de mort par la loi romaine. On ne recherchait pas toujours les chrétiens, mais il suffisait qu'une ville ou un gouverneur le veuille. À celui qu'on arrêtait, on demandait de brûler un peu d'encens ou de sacrifier pour l'empereur. S'il acceptait, il rentrait chez lui.
 
@@ -48,7 +48,7 @@ On les enferme ensuite dans la prison. « J'ai eu très peur, écrit-elle, parce
 
 Deux diacres, Tertius et Pomponius, paient les gardiens pour que les prisonniers passent quelques heures par jour dans un meilleur endroit. On lui apporte son fils, déjà affaibli, et elle l'allaite. Elle console sa mère, encourage son frère, leur recommande le petit. Elle souffre surtout de les voir souffrir à cause d'elle. Au bout de plusieurs jours, elle obtient de garder l'enfant dans la prison. « Aussitôt j'ai repris des forces, j'étais délivrée de ma peine et de mon inquiétude pour lui, et la prison est devenue tout à coup pour moi un palais, si bien que je préférais être là plutôt que n'importe où ailleurs. »
 
-## Les rêves
+## Les rêves et le jugement
 
 ### L'échelle de bronze
 
@@ -78,11 +78,11 @@ Elle fait aussitôt redemander son fils. Son père refuse de le rendre. Mais l'e
 
 ### Dinocrate
 
-Quelques jours plus tard, ils prient tous ensemble, et un nom lui vient aux lèvres sans qu'elle y ait pensé : Dinocrate. C'était son petit frère, mort à sept ans d'un cancer qui lui rongeait le visage. Elle comprend qu'elle doit demander quelque chose pour lui, et elle se met à prier en pleurant.
+Quelques jours plus tard, ils prient tous ensemble, et un nom lui vient aux lèvres sans qu'elle y ait pensé : Dinocrate. C'était son petit frère, mort à sept ans d'un mal qui lui rongeait le visage. Elle comprend qu'elle doit demander quelque chose pour lui, et elle se met à prier en pleurant.
 
-La nuit suivante, elle le voit sortir d'un lieu sombre, brûlant de soif, sale et pâle, avec sa plaie au visage. Il y a un bassin plein d'eau près de lui, mais le bord est plus haut que l'enfant. Il se hisse, il s'étire, et il n'arrive pas à boire. Elle se réveille en sachant que son frère souffre. Elle prie pour lui tous les jours, puis nuit et jour.
+La nuit même, elle le voit sortir d'un lieu sombre, brûlant de soif, sale et pâle, avec sa plaie au visage. Il y a un bassin plein d'eau près de lui, mais le bord est plus haut que l'enfant. Il se hisse, il s'étire, et il n'arrive pas à boire. Elle se réveille en sachant que son frère souffre. Elle prie pour lui tous les jours, puis nuit et jour.
 
-Un autre soir, elle revoit le même endroit, en pleine lumière. Dinocrate est propre, bien habillé. À la place de la plaie, il n'y a plus qu'une cicatrice. Le bord du bassin s'est abaissé jusqu'à sa taille, une coupe d'or est posée dessus, et elle ne se vide pas. Il boit tant qu'il veut, puis il court jouer dans l'eau comme font les enfants. « Je me suis réveillée. J'ai compris alors qu'il avait été délivré de sa peine. »
+On les transfère à la prison militaire, car c'est aux jeux de l'armée qu'ils combattront. Un jour qu'on les y tient aux fers, elle revoit le même endroit, en pleine lumière. Dinocrate est propre, bien habillé. À la place de la plaie, il n'y a plus qu'une cicatrice. Le bord du bassin s'est abaissé jusqu'à sa taille, une coupe d'or est posée dessus, et elle ne se vide pas. Il boit tant qu'il veut, puis il court jouer dans l'eau comme font les enfants. « Je me suis réveillée. J'ai compris alors qu'il avait été délivré de sa peine. »
 
 Ces pages comptent parmi les plus anciens témoignages de la prière des chrétiens pour leurs morts. L'Église croit que ceux qui meurent dans l'amitié de Dieu, sans être encore prêts à le voir, sont purifiés après leur mort, et que nos prières les aident : elle appelle cela le purgatoire. Perpétue ne connaît pas le mot. Elle a vu son petit frère avoir soif, et elle a prié jusqu'à ce qu'il boive.
 
@@ -93,6 +93,10 @@ Le surveillant de la prison, un soldat nommé Pudens, a remarqué qu'il y avait 
 La veille des jeux, elle fait un dernier rêve. Le diacre Pomponius la conduit par la main jusqu'à l'amphithéâtre et la laisse au milieu de l'arène : « N'aie pas peur. Je suis ici avec toi, et je peine avec toi. » Aucune bête ne vient. C'est un Égyptien affreux qui s'avance pour la combattre. On la prépare comme un lutteur, on la frotte d'huile, et elle se voit devenir homme. Ils se battent à coups de poing et de pied. Elle finit par lui saisir la tête, il tombe sur le visage, et elle marche dessus. Elle reçoit la branche du vainqueur, chargée de pommes d'or, et un baiser : « Ma fille, la paix soit avec toi. »
 
 « J'ai compris que ce n'était pas contre les bêtes que j'allais combattre, mais contre le diable. Et je savais que la victoire était pour moi. » Là s'arrête ce qu'elle a écrit.
+
+### Le jardin de Saturus
+
+Saturus a écrit lui aussi un rêve. Ils sont morts, et quatre anges les portent vers l'orient, sans les toucher, jusqu'à un jardin plein de rosiers. Ils y retrouvent des martyrs qui ont été brûlés vifs dans la même persécution. Dans un lieu dont les murs semblent faits de lumière, des voix répètent sans fin, en grec : « Saint, saint, saint. » « Tu as ce que tu veux », dit Saturus à Perpétue. Elle répond : « Grâce à Dieu ! J'ai été joyeuse dans la chair, et je le suis encore plus ici maintenant. »
 
 ## L'enfant de Félicité
 
@@ -108,7 +112,7 @@ Elle met au monde une petite fille, qu'une chrétienne élèvera comme son enfan
 
 ### La veille
 
-Secundulus est mort en prison. Il reste cinq condamnés. Un officier les traite durement, parce qu'on lui a raconté qu'ils s'échapperaient par magie. Perpétue lui dit en face que des condamnés aussi distingués, qui combattront pour l'anniversaire de César, devraient avoir de quoi manger : ne serait-ce pas à son honneur qu'ils arrivent un peu plus gras ? L'homme rougit et les fait mieux traiter. César, c'est Géta, le fils cadet de l'empereur Septime Sévère : les jeux sont donnés pour lui.
+Secundulus est mort en prison. Il reste cinq condamnés. Un officier les traite durement, parce qu'on lui a raconté qu'ils s'échapperaient par magie. Perpétue lui dit en face que des condamnés aussi distingués, qui combattront pour l'anniversaire de César, devraient avoir de quoi manger : ne serait-ce pas à son honneur qu'ils arrivent un peu plus gras ? L'homme rougit et les fait mieux traiter. Pudens, le surveillant de la prison, est déjà devenu croyant. César, c'est Géta, le fils cadet de l'empereur Septime Sévère : les jeux sont donnés pour lui.
 
 La coutume offrait aux condamnés un dernier repas en public, et les curieux venaient regarder. Ils en font une agape, le repas fraternel des premiers chrétiens. Saturus dit aux badauds : « Demain ne vous suffit donc pas ? Pourquoi regardez-vous avec plaisir ce que vous détestez ? Amis aujourd'hui, ennemis demain. Remarquez bien nos visages, pour nous reconnaître au dernier jour. » Ils partent troublés, et beaucoup devinrent croyants, dit le témoin.
 
@@ -122,29 +126,29 @@ Le 7 mars, ils marchent de la prison à l'amphithéâtre « comme s'ils allaient
 
 ### Les deux femmes
 
-![perpetue-et-felicite-plat.jpg | Une femme livrée à une bête, sur un plat fabriqué en Afrique, IVe siècle | Carole Raddato | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:North_African_Terra_Sigillata_plate_with_depiction_of_a_Damnatio_ad_Bestias,_late_4th_century_AD,_found_in_Lanuvium,_Crypta_Balbi,_Rome_(31771034861).jpg]
+![perpetue-et-felicite-plat.jpg | Une femme livrée à une bête, sur un plat fabriqué en Afrique, fin du IVe siècle | Carole Raddato | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:North_African_Terra_Sigillata_plate_with_depiction_of_a_Damnatio_ad_Bestias,_late_4th_century_AD,_found_in_Lanuvium,_Crypta_Balbi,_Rome_(31771034861).jpg]
 
 On lâche contre les hommes un léopard, un ours et un sanglier. Pour les deux femmes, on a choisi une vache furieuse. On les amène déshabillées, prises dans un filet. La foule a un mouvement de recul en voyant que l'une est une toute jeune femme et que l'autre vient d'accoucher, le lait lui coulant encore des seins. On les fait revenir et on leur donne des tuniques.
 
 La vache jette Perpétue en l'air, et elle retombe sur les reins. Elle s'assied, et ramène sur sa cuisse sa tunique déchirée, « plus attentive à sa pudeur qu'à sa douleur ». Elle demande une épingle et rattache ses cheveux : on les défaisait pour le deuil, et elle ne veut pas avoir l'air en deuil à l'heure de sa gloire. Puis elle voit Félicité à terre. Elle va vers elle, lui tend la main et la relève. La dame et l'esclave se tiennent debout côte à côte. La foule est vaincue, et on les ramène à la porte.
 
-Là, Perpétue semble sortir d'un sommeil. « Quand nous mènera-t-on à cette vache ? » demande-t-elle. On lui dit que c'est fait. Elle ne le croit qu'en voyant les traces sur son corps et sur sa robe. Alors elle fait appeler son frère et un catéchumène, Rusticus, et leur dit : « Tenez bon dans la foi, aimez-vous tous les uns les autres, et que nos souffrances ne vous fassent pas tomber. »
+Là, Perpétue semble sortir d'un sommeil, tant elle était en extase, tout entière en Dieu. « Quand nous mènera-t-on à cette vache ? » demande-t-elle. On lui dit que c'est fait. Elle ne le croit qu'en voyant les traces sur son corps et sur sa robe. Alors elle fait appeler son frère et un catéchumène, Rusticus, et leur dit : « Tenez bon dans la foi, aimez-vous tous les uns les autres, et que nos souffrances ne vous fassent pas tomber. »
 
 ### L'anneau de Saturus
 
-Saturus avait toujours eu horreur des ours et disait qu'un léopard le tuerait d'un seul coup de dents. Le sanglier s'est retourné contre celui qui le menait, et l'ours a refusé de sortir de sa cage. À une autre porte, il parle au soldat Pudens : « Je te l'avais dit, aucune bête ne m'a touché jusqu'ici. Crois maintenant de tout ton cœur. » À la fin du spectacle, on le livre au léopard, et une seule morsure le couvre de sang. La foule crie, par moquerie, le souhait qu'on lançait aux bains : « Bien lavé ! Bien lavé ! » Il demande à Pudens l'anneau qu'il porte au doigt, le trempe dans sa blessure et le lui rend. « Adieu. Souviens-toi de la foi et de moi. Que tout cela ne te trouble pas, mais te rende fort. »
+Saturus avait toujours eu horreur des ours et disait qu'un léopard le tuerait d'un seul coup de dents. Le sanglier s'est retourné contre celui qui le menait, et l'ours a refusé de sortir de sa cage. À une autre porte, il parle au soldat Pudens : « Je te l'avais dit, aucune bête ne m'a touché jusqu'ici. Crois maintenant de tout ton cœur. » À la fin du spectacle, on le livre au léopard, et une seule morsure le couvre de sang. La foule crie, par moquerie, le souhait qu'on lançait aux bains : « Bien lavé ! Bien lavé ! » Le témoin prend le mot au sérieux et y voit un second baptême, celui du sang. L'Église croit en effet que mourir pour le Christ unit à lui comme le baptême. Saturus demande à Pudens l'anneau qu'il porte au doigt, le trempe dans sa blessure et le lui rend. « Adieu. Souviens-toi de la foi et de moi. Que tout cela ne te trouble pas, mais te rende fort. »
 
 ### Le baiser de paix
 
 ![perpetue-et-felicite-martyrs.jpg | Les martyrs de Carthage, dans un livre de la cour de Constantinople, vers l'an 1000 | - | domaine public | https://commons.wikimedia.org/wiki/File:Perpetua,_Felicitas,_Revocatus,_Saturninus_and_Secundulus_(Menologion_of_Basil_II).jpg]
 
-On les étend dans un coin pour les achever, mais la foule réclame de tout voir. Ils se lèvent d'eux-mêmes, vont au milieu et se donnent le baiser de paix, comme à la messe. Les autres reçoivent le coup sans bouger et sans un mot. Saturus meurt le premier, comme il était monté le premier à l'échelle.
+On les étend dans un coin pour les achever, mais la foule réclame de tout voir. Ils se donnent le baiser de paix, comme à la messe, se lèvent d'eux-mêmes et vont au milieu. Les autres reçoivent le coup sans bouger et sans un mot. Saturus meurt le premier, comme il était monté le premier à l'échelle.
 
 Le gladiateur chargé de Perpétue est un débutant. Il frappe mal, entre les os, et elle crie. Alors elle prend elle-même sa main tremblante et guide l'épée vers sa gorge. Elle ne se donne pas la mort : condamnée, elle accepte librement la sienne. « Peut-être, écrit le témoin, une telle femme, que l'esprit impur redoutait, n'aurait-elle pas pu être tuée si elle ne l'avait elle-même voulu. »
 
 ## Leur souvenir
 
-Leur récit était lu dans les églises d'Afrique chaque année, au jour de leur mort. Deux siècles plus tard, saint Augustin prêchait encore sur elles et rappelait à ses fidèles que ces pages, si belles soient-elles, ne sont pas la Bible. Il jouait aussi sur leurs noms : ensemble, « perpétuelle » et « félicité » disent le bonheur sans fin que les martyrs reçoivent.
+Leur récit était lu dans les églises d'Afrique chaque année, au jour de leur mort. Deux siècles plus tard, saint Augustin prêchait encore sur elles le jour de leur fête. Dans un livre, il rappelle que ce récit, si beau soit-il, ne fait pas partie de la Bible. Il aimait jouer sur leurs noms : ensemble, « perpétuelle » et « félicité » disent le bonheur sans fin que les martyrs reçoivent.
 
 L'Église les nomme encore à la messe, dans la première prière eucharistique, l'ancienne prière de l'Église de Rome. On les fête le 7 mars.
 

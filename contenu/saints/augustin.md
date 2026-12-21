@@ -23,7 +23,7 @@ image_source: https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philipp
 ---
 « Tu nous as faits pour toi, et notre cœur est sans repos jusqu'à ce qu'il repose en toi. » La phrase est à la première page des *Confessions*. Augustin a passé quarante ans quand il l'écrit. Il est évêque d'une ville d'Afrique, il a des procès à juger et des pauvres à nourrir, et il se met à raconter à Dieu toute sa vie depuis le berceau, comme on parle à quelqu'un qui connaît déjà l'histoire.
 
-Avant lui, presque personne n'avait écrit un livre pareil. On sait par lui ce qu'il a volé à seize ans, comment il a menti à sa mère, qui il a aimé et comment il a pleuré. Il ne le raconte pas pour se montrer. En latin, *confessio* veut dire à la fois l'aveu et la louange : il avoue ses fautes, et il loue celui qui l'en a tiré.
+Avant lui, presque personne n'avait écrit un livre pareil. On sait par lui ce qu'il a volé à quinze ans, comment il a menti à sa mère, qui il a aimé et comment il a pleuré. Il ne le raconte pas pour se montrer. En latin, *confessio* veut dire à la fois l'aveu et la louange : il avoue ses fautes, et il loue celui qui l'en a tiré.
 
 ## Une jeunesse africaine (354-373)
 
@@ -39,9 +39,9 @@ On ne le baptise pourtant pas. Un jour, enfant, il manque de mourir d'un mal de 
 
 ### Les poires
 
-À seize ans, l'argent manque, et il passe une année à la maison sans rien faire. Son père est fier de le voir devenir un homme. Sa mère s'inquiète.
+À quinze ans, l'argent manque, et il passe une année à la maison sans rien faire. Son père est fier de le voir devenir un homme. Sa mère s'inquiète.
 
-Près de la vigne familiale, il y a un poirier chargé de fruits qui ne sont ni beaux ni bons. Une nuit, avec une bande de garçons, il le secoue et emporte tout. Ils en mangent un peu et jettent le reste aux cochons. L'histoire est minuscule, et il y revient pendant des pages, vingt-cinq ans après. Il n'avait pas faim, il avait de meilleures poires chez lui. Il a volé pour voler, pour le plaisir de faire ce qui était défendu. Et seul, dit-il, il ne l'aurait pas fait.
+Près de la vigne familiale, il y a un poirier chargé de fruits qui ne sont ni beaux ni bons. Une nuit, avec une bande de garçons, il le secoue et en emporte d'énormes charges. Ils en mangent un peu et jettent le reste aux cochons. L'histoire est minuscule, et il y revient pendant des pages, vingt-cinq ans après. Il n'avait pas faim, il avait de meilleures poires chez lui. Il a volé pour voler, pour le plaisir de faire ce qui était défendu. Et seul, dit-il, il ne l'aurait pas fait.
 
 Il ne se croit pas le plus grand criminel du monde pour quelques poires. Il cherche ce qui se passe dans un homme qui fait le mal sans même y gagner. Il y voit une manière ratée d'imiter Dieu, d'être libre sans personne au-dessus de soi.
 
@@ -51,7 +51,7 @@ Il ne se croit pas le plus grand criminel du monde pour quelques poires. Il cher
 
 « Je vins à Carthage, et partout autour de moi bouillait la chaudière des amours honteuses. Je n'aimais pas encore, et j'aimais aimer. » La grande ville a ses théâtres, ses bandes d'étudiants chahuteurs et ses églises, où il va aussi pour regarder les filles. Il apprend la rhétorique, l'art de bien parler, qui menait aux belles carrières. Il est le premier de sa classe et il s'en gonfle d'orgueil.
 
-Il se met à vivre avec une femme. On ignore son nom, car il ne le dit pas. Elle n'était pas d'un rang qui permettait le mariage, et la loi admettait ce genre d'union. Il lui reste fidèle une quinzaine d'années. Ils ont un fils qu'ils n'attendaient pas, et qu'ils ne purent s'empêcher d'aimer dès qu'il fut là. Ils l'appellent Adéodat, « donné par Dieu ».
+Il se met à vivre avec une femme. On ignore son nom, car il ne le dit pas. Elle n'était sans doute pas d'un rang qui permettait le mariage, et la loi admettait ce genre d'union. Il lui reste fidèle treize ou quatorze ans. Ils ont un fils qu'ils n'attendaient pas, et qu'ils ne purent s'empêcher d'aimer dès qu'il fut là. Ils l'appellent Adéodat, « donné par Dieu ».
 
 ## La recherche (373-386)
 
@@ -67,7 +67,7 @@ Il se tourne vers les manichéens, une religion fondée en Perse au siècle pré
 
 Il y reste neuf ans et y entraîne ses amis. Sa mère refuse d'abord de manger à la même table que lui. Puis elle fait un rêve. Elle est debout sur une règle de bois, elle pleure la perte de son fils, et un jeune homme lumineux lui dit de regarder : là où elle est, il est aussi. Elle se retourne et voit Augustin à côté d'elle, sur la même règle. Quand elle le lui raconte, il lui explique que le rêve annonce qu'elle deviendra manichéenne. « Non, répond-elle aussitôt. On ne m'a pas dit : là où il est, tu seras. On m'a dit : là où tu es, il sera. » Il a été plus frappé, dit-il, par cette réponse que par le rêve.
 
-Elle va supplier un évêque de parler à son fils. L'évêque a lui-même été manichéen, et il sait que c'est inutile : ce garçon est encore trop fier de sa découverte, qu'on le laisse et qu'on prie. Elle insiste en pleurant. Il perd un peu patience : « Va-t'en, et vis ainsi ! Il n'est pas possible que le fils de telles larmes se perde. » Elle a reçu ces mots comme une parole venue du ciel.
+Elle va supplier un évêque de parler à son fils. L'évêque a lui-même été manichéen, et il sait que c'est inutile : ce garçon est encore trop fier de sa découverte, qu'on le laisse et qu'on prie. Elle insiste en pleurant. Il perd un peu patience : « Va-t'en ! Aussi vrai que tu vis, il n'est pas possible que le fils de telles larmes se perde. » Elle a reçu ces mots comme une parole venue du ciel.
 
 ### La mort d'un ami
 
@@ -89,7 +89,7 @@ Il relit la scène des années après. Que demandait-elle ? Qu'il ne s'embarque 
 
 À Rome, les étudiants sont calmes, mais ils changent de professeur au moment de payer. En 384, il obtient un poste brillant à Milan, où réside l'empereur : professeur officiel de rhétorique. Sa mère l'y rejoint.
 
-L'évêque de la ville est saint Ambroise, un ancien gouverneur, grand orateur. Augustin va l'écouter en connaisseur, pour juger de son talent. Peu à peu, en même temps que les mots, les choses entrent. Ambroise montre que l'Ancien Testament cache souvent, sous l'histoire, un sens qui concerne le Christ et l'âme, et les moqueries des manichéens tombent l'une après l'autre. Augustin voudrait lui parler, mais l'évêque est toujours entouré. Quand il a un moment, il lit, et il lit en silence, ce qui surprend tout le monde, car on lisait alors à voix haute. Les visiteurs s'asseyent, regardent, puis s'en vont sans oser le déranger.
+L'évêque de la ville est saint Ambroise, un ancien gouverneur, grand orateur. Augustin va l'écouter en connaisseur, pour juger de son talent. Peu à peu, en même temps que les mots, les choses entrent. Ambroise montre que l'Ancien Testament cache souvent, sous l'histoire, un sens qui concerne le Christ et l'âme, et les moqueries des manichéens tombent l'une après l'autre. Augustin voudrait lui parler, mais l'évêque est toujours entouré. Quand il a un moment, il lit, et il lit en silence, ce qui intrigue ses visiteurs, car on lisait souvent à voix haute. Ils s'asseyent, regardent, puis s'en vont sans oser le déranger.
 
 Un jour, il traverse la ville en préparant un discours à la gloire de l'empereur, plein de mensonges que tout le monde applaudira en le sachant. Il croise un mendiant un peu ivre, qui rit et plaisante. Avec quelques pièces, cet homme a obtenu ce qu'Augustin cherche par tant de détours, un moment de joie sans souci. « Lui, il était gai ; moi, j'étais inquiet. »
 
@@ -105,9 +105,9 @@ Déjà, tout jeune, il avait demandé à Dieu la pureté, et il avait prié ains
 
 ### La visite de Ponticien
 
-Un jour d'août 386, un compatriote, Ponticien, passe le voir et aperçoit un livre sur une table de jeu : ce sont les lettres de saint Paul. Il est chrétien, et il se met à raconter. Il parle d'Antoine, un paysan d'Égypte qui a tout quitté pour Dieu après avoir entendu un verset à l'église, et de deux officiers de l'empereur qui, en lisant sa vie au cours d'une promenade, ont renoncé à leur carrière sur-le-champ.
+Un jour d'août 386, un compatriote, Ponticien, passe le voir et aperçoit un livre sur une table de jeu : ce sont les lettres de saint Paul. Il est chrétien, et il se met à raconter. Il parle d'Antoine, un jeune Égyptien riche en terres qui a tout quitté pour Dieu après avoir entendu un verset à l'église, et de deux officiers de l'empereur qui, en lisant sa vie au cours d'une promenade, ont renoncé à leur carrière sur-le-champ.
 
-Pendant qu'il parle, Augustin a l'impression que Dieu le retourne vers lui-même et le force à se regarder. Il a presque trente-deux ans, et il y a plus de dix ans qu'il a lu Cicéron. Ponticien parti, il se jette sur son ami Alypius, le visage bouleversé : « Qu'est-ce que nous attendons ? Des ignorants se lèvent et prennent le ciel de force, et nous, avec toute notre science sans cœur, nous nous roulons dans la chair et le sang ! »
+Pendant qu'il parle, Augustin a l'impression que Dieu le retourne vers lui-même et le force à se regarder. Il a presque trente-deux ans, et il y a plus de dix ans qu'il a lu Cicéron. Ponticien parti, il se jette sur son ami Alypius, le visage bouleversé : « Que nous arrive-t-il ? Qu'est-ce que tu viens d'entendre ? Des ignorants se lèvent et prennent le ciel de force, et nous, avec toute notre science sans cœur, nous nous roulons dans la chair et le sang ! »
 
 ### Le figuier
 
@@ -123,7 +123,7 @@ Alors, d'une maison voisine, lui vient une voix d'enfant, garçon ou fille, il n
 
 ![augustin-bapteme.jpg | Ambroise baptise Augustin, dans les *Très Riches Heures du duc de Berry*, XVe siècle | - | domaine public | https://commons.wikimedia.org/wiki/File:Folio_37v_-_The_Baptism_of_Saint_Augustine.jpg]
 
-Il finit son trimestre sans bruit, puis démissionne. L'hiver, un ami lui prête une maison à la campagne, et il y lit les Psaumes avec sa mère, son fils et quelques amis. Dans la nuit de Pâques 387, Ambroise le baptise, avec Alypius et Adéodat. « Nous fûmes baptisés, et l'inquiétude de notre vie passée s'enfuit loin de nous. » En écoutant chanter l'assemblée, il pleure, et ces larmes lui font du bien.
+Il finit sans bruit les quelques jours de cours qui restent avant les vacances des vendanges, puis démissionne. À l'automne, un ami lui prête une maison à la campagne, et il y lit les Psaumes avec sa mère, son fils et quelques amis. Dans la nuit de Pâques 387, Ambroise le baptise, avec Alypius et Adéodat. « Nous fûmes baptisés, et l'inquiétude de notre vie passée s'enfuit loin de nous. » En écoutant chanter l'assemblée, il pleure, et ces larmes lui font du bien.
 
 Son fils a quinze ans. Augustin est effrayé, dit-il, par son intelligence. Il ne lui reste que peu de temps à vivre.
 
@@ -133,7 +133,7 @@ Son fils a quinze ans. Augustin est effrayé, dit-il, par son intelligence. Il n
 
 ![augustin-ostie.jpg | Augustin et Monique, par Ary Scheffer, 1854 | - | domaine public | https://commons.wikimedia.org/wiki/File:Saint_Augustine_and_Saint_Monica.jpg]
 
-Ils veulent rentrer en Afrique et attendent un bateau à Ostie, le port de Rome. Un soir, Monique et Augustin sont seuls, accoudés à une fenêtre qui donne sur un jardin. Ils se demandent ce que peut être la vie éternelle des saints. Ils passent en revue tout ce qui existe, les choses de la terre, le ciel, le soleil et les étoiles, puis leurs propres âmes, et ils continuent de monter. Et pendant qu'ils parlent de cette vie-là et la désirent, ils la touchent un peu, « d'un élan entier du cœur ». Puis ils soupirent et reviennent au bruit de leurs paroles, qui commencent et qui finissent.
+Ils veulent rentrer en Afrique et attendent un bateau à Ostie, le port de Rome. Un jour, Monique et Augustin sont seuls, accoudés à une fenêtre qui donne sur un jardin. Ils se demandent ce que peut être la vie éternelle des saints. Ils passent en revue tout ce qui existe, les choses de la terre, le ciel, le soleil et les étoiles, puis leurs propres âmes, et ils continuent de monter. Et pendant qu'ils parlent de cette vie-là et la désirent, ils la touchent un peu, « d'un élan entier du cœur ». Puis ils soupirent et reviennent au bruit de leurs paroles, qui commencent et qui finissent.
 
 Monique lui dit alors que rien ne lui plaît plus dans cette vie. Elle n'avait qu'une raison de vouloir y rester, le voir chrétien, et Dieu lui a donné bien plus. « Que fais-je encore ici ? »
 
@@ -151,15 +151,15 @@ Elle meurt le neuvième jour, à cinquante-cinq ans. Augustin lui ferme les yeux
 
 De retour à Thagaste, il se défait des terres héritées de son père et vit avec quelques amis dans la prière et l'étude. Adéodat meurt, à seize ou dix-sept ans. Augustin en parle en peu de mots : il n'a rien à craindre pour lui.
 
-Il évite les villes dont l'évêque est mort, car on prenait alors les prêtres et les évêques là où on les trouvait. En 391, il vient sans méfiance à Hippone, l'actuelle Annaba, au bord de la mer : elle a un évêque, le vieux Valérius. Pendant la messe, Valérius dit au peuple qu'il a besoin d'un prêtre. La foule reconnaît Augustin, met la main sur lui et le pousse en avant en criant. Il pleure. Certains croient le consoler en lui disant qu'il méritait mieux, et qu'il sera bientôt évêque. Il pleurait, raconte son ami Possidius, parce qu'il voyait venir les dangers de cette charge.
+Il évite les villes dont l'évêque est mort, car on prenait alors les prêtres et les évêques là où on les trouvait. En 391, il vient sans méfiance à Hippone, l'actuelle Annaba, au bord de la mer : elle a un évêque, le vieux Valérius. Pendant la messe, Valérius dit au peuple qu'il a besoin d'un prêtre. La foule reconnaît Augustin, met la main sur lui et le pousse en avant en criant. Il pleure. Certains croient qu'il pleure d'orgueil et le consolent : il méritait mieux, mais un prêtre n'est pas loin d'un évêque. Il pleurait, raconte son ami Possidius, parce qu'il voyait venir les dangers de cette charge.
 
-Il demande quelques mois pour étudier la Bible. Valérius, un Grec qui parle mal le latin, le fait prêcher à sa place, puis, vers 395, le fait ordonner évêque à ses côtés, de peur qu'une autre ville ne le lui enlève. Il meurt peu après, et Augustin reste évêque d'Hippone jusqu'à sa propre mort.
+Il demande quelques mois pour étudier la Bible. Valérius, un Grec qui parle mal le latin, le fait prêcher à sa place, puis, vers 395, le fait ordonner évêque à ses côtés, de peur qu'une autre ville ne le lui enlève. Valérius meurt peu après, et Augustin reste évêque d'Hippone jusqu'à sa propre mort.
 
 ### La maison de l'évêque
 
 Il vit avec ses prêtres dans une seule maison, et personne n'y possède rien. On mange des légumes, de la viande pour les malades et les invités, et l'on boit un peu de vin. Les cuillères sont en argent, la vaisselle est en terre, en bois ou en marbre. Il a fait écrire sur la table deux vers : celui qui aime déchirer la vie des absents doit savoir que cette table n'est pas pour lui. Possidius a vu un jour des évêques l'oublier. Augustin leur dit qu'il fallait effacer les vers, ou qu'il se lèverait au milieu du repas pour aller dans sa chambre.
 
-Le matin, il juge les procès, car les gens préféraient l'arbitrage de l'évêque à celui des tribunaux. Il visite les orphelins et les veuves, écrit aux puissants pour les prisonniers. Quand l'argent manque, il fait fondre des vases sacrés pour racheter des captifs. Il prêche plusieurs fois par semaine, souvent sans notes, à des pêcheurs et des dockers qui applaudissent, discutent et parfois s'ennuient. Des secrétaires prennent ses paroles au vol. À l'anniversaire de son ordination, il leur dit : « Pour vous je suis évêque, avec vous je suis chrétien. » Le premier mot lui fait peur, ajoute-t-il, et le second le console.
+Le matin, et parfois toute la journée, il juge les procès, car les gens préféraient l'arbitrage de l'évêque à celui des tribunaux. Il visite les orphelins et les veuves, écrit aux puissants pour les prisonniers. Quand l'argent manque, il fait fondre des vases sacrés pour racheter des captifs. Il prêche plusieurs fois par semaine, souvent sans notes, à des pêcheurs et des dockers qui applaudissent, discutent et parfois s'ennuient. Des secrétaires prennent ses paroles au vol. À l'anniversaire de son ordination, il leur dit : « Pour vous je suis évêque, avec vous je suis chrétien. » Le premier mot lui fait peur, ajoute-t-il, et le second le console.
 
 La nuit, il dicte. On a gardé de lui des centaines de sermons et de lettres, et une centaine d'ouvrages.
 
@@ -175,13 +175,13 @@ En Afrique, une grande partie des chrétiens vivent séparés de l'Église depui
 
 Augustin leur répond pendant vingt ans. Quand Pierre baptise, c'est le Christ qui baptise ; quand Judas baptise, c'est encore le Christ. L'Église est un champ où le blé et la mauvaise herbe poussent ensemble jusqu'à la moisson, et personne n'a le droit de la quitter pour rester entre purs. L'Église catholique enseigne toujours cela : un sacrement ne dépend pas de la sainteté du prêtre qui le donne.
 
-Des bandes armées, proches des donatistes, battent des prêtres et leur jettent de la chaux et du vinaigre dans les yeux. Un jour, Augustin échappe à leur embuscade parce que son guide s'est trompé de route. Il avait longtemps voulu qu'on ne se serve que de la parole. Il finit par accepter que l'État contraigne les donatistes par des amendes et des lois, tout en demandant qu'on ne tue personne. On a invoqué ses arguments, dans les siècles suivants, pour justifier de vraies persécutions. L'Église enseigne aujourd'hui que personne ne doit être forcé en matière de foi.
+Des bandes armées, proches des donatistes, battent des prêtres et leur jettent de la chaux et du vinaigre dans les yeux. Un jour, Augustin échappe à leur embuscade parce que son guide s'est trompé de route. En 411, près de six cents évêques des deux camps s'affrontent à Carthage devant un envoyé de l'empereur, qui donne raison aux catholiques. Augustin avait longtemps voulu qu'on ne se serve que de la parole. Il finit par accepter que l'État contraigne les donatistes par des amendes et des lois, tout en demandant qu'on ne tue personne. On a invoqué ses arguments, dans les siècles suivants, pour justifier de vraies persécutions. Le concile Vatican II l'a redit avec force : personne ne doit être forcé en matière de foi.
 
 ### La grâce
 
 Vers 410 arrive en Afrique un moine venu de Bretagne, l'actuelle Grande-Bretagne, Pélage, homme austère et respecté. Il enseigne que l'homme peut éviter le péché par ses propres forces s'il le veut vraiment. Dieu lui a donné la liberté, la Loi et de bons exemples : à lui de s'en servir.
 
-Augustin se souvient du jardin de Milan. Il avait voulu de toutes ses forces, et il n'avait pas pu. L'homme naît blessé par le péché du premier homme, répond-il, et il a besoin que Dieu le guérisse, l'aide, et lui donne même de vouloir le bien. Il cite souvent une question de saint Paul : *« Qu'as-tu que tu n'aies reçu ? »* **1 Corinthiens 4:7** C'est ce que l'Église appelle la grâce, l'aide que Dieu donne gratuitement. Elle ne force pas l'homme, elle rend sa volonté libre d'aimer. L'Église a fait sienne cette conviction, sans reprendre toutes ses explications, en particulier les plus dures sur le petit nombre des sauvés. On l'appelle depuis le docteur de la grâce.
+Augustin se souvient du jardin de Milan. Il voulait changer de vie, et il n'arrivait pas à le vouloir tout entier. L'homme naît blessé par le péché du premier homme, répond-il, et il a besoin que Dieu le guérisse, l'aide, et lui donne même de vouloir le bien. Il cite souvent une question de saint Paul : *« Qu'as-tu que tu n'aies reçu ? »* **1 Corinthiens 4:7** C'est ce que l'Église appelle la grâce, l'aide que Dieu donne gratuitement. Elle ne force pas l'homme, elle rend sa volonté libre d'aimer. L'Église a fait sienne cette conviction, sans reprendre toutes ses explications, en particulier les plus dures sur le petit nombre des sauvés. On l'appelle depuis le docteur de la grâce.
 
 ### *La Cité de Dieu*
 
@@ -197,16 +197,16 @@ En 429, les Vandales passent d'Espagne en Afrique et ravagent le pays. Des évê
 
 Au troisième mois du siège, il prend la fièvre. Un homme lui amène un malade pour qu'il lui impose les mains. Si j'avais ce pouvoir, répond-il, je m'en servirais d'abord pour moi. L'homme insiste, il a été envoyé par un rêve. Augustin pose les mains sur le malade, et il guérit.
 
-Il disait souvent que même un bon chrétien ne doit pas quitter cette vie sans demander pardon. Il fait copier en grandes feuilles les psaumes de David où l'on demande pardon à Dieu, et les fait accrocher au mur, face à son lit. Il les lit et pleure. Pendant ses dix derniers jours, il prie seul, et l'on n'entre que pour les médecins et les repas. Il meurt le 28 août 430, à soixante-quinze ans.
+Il disait souvent que même un bon chrétien ne doit pas quitter cette vie sans demander pardon. Il fait copier les quelques psaumes de David où l'on demande pardon à Dieu, sur des feuilles qu'on accroche au mur, près de son lit. Il les lit et pleure. Pendant ses dix derniers jours, il prie seul, et l'on n'entre que pour les médecins et les repas. Il meurt le 28 août 430, à soixante-quinze ans.
 
 Il n'a pas fait de testament. « Pauvre de Dieu, il n'avait rien à léguer », dit Possidius. Il a seulement demandé qu'on prenne soin de la bibliothèque de l'église.
 
 ### Ses livres
 
-La ville tombe l'année suivante et elle est en partie incendiée. Ses livres ont été sauvés, on ne sait pas bien comment. Aucun auteur de l'Antiquité chrétienne n'a autant marqué l'Église d'Occident. Pendant des siècles, on a appris chez lui à parler de la Trinité, du péché, de la grâce, du temps et de l'amour. Beaucoup de communautés religieuses vivent encore selon la règle qu'on tient de lui. Possidius écrit pourtant qu'on gagnait encore plus à le voir et à l'entendre qu'à le lire.
+L'année suivante, les habitants abandonnent la ville, et elle est incendiée. Ses livres ont été sauvés, on ne sait pas bien comment. Aucun auteur de l'Antiquité chrétienne n'a autant marqué l'Église d'Occident. Pendant des siècles, on a appris chez lui à parler de la Trinité, du péché, de la grâce, du temps et de l'amour. Beaucoup de communautés religieuses vivent encore selon la règle qu'on tient de lui. Possidius écrit pourtant qu'on gagnait encore plus à le voir et à l'entendre qu'à le lire.
 
 ### Sa fête et ses images
 
 Selon une tradition ancienne, son corps a été emporté en Sardaigne, puis à Pavie, dans le nord de l'Italie, où l'on vénère son tombeau. L'Église le fête le 28 août, au lendemain de sainte Monique.
 
-Sur les images, il est en évêque, avec la crosse et la mitre, un livre à la main. Il tient souvent un cœur en flammes, à cause de ce que *Les Confessions* disent du cœur sans repos et du cœur blessé par l'amour de Dieu. On le montre aussi sur une plage, avec un enfant qui veut vider la mer dans un trou : il aurait compris ainsi qu'il ne ferait pas entrer la Trinité dans sa tête. Cette histoire est une légende du Moyen Âge.
+Sur les images, il est en évêque, avec la crosse et la mitre, un livre à la main. Il tient souvent un cœur en flammes, à cause de ce que *Les Confessions* disent du cœur sans repos et du cœur blessé par l'amour de Dieu. Il a mis près de vingt ans à écrire *La Trinité*, où il cherche comment Dieu peut être un seul Dieu en trois personnes, le Père, le Fils et le Saint-Esprit. On le montre donc aussi sur une plage, avec un enfant qui veut vider la mer dans un trou : il aurait compris ainsi qu'il ne ferait pas entrer la Trinité dans sa tête. Cette histoire est une légende du Moyen Âge.

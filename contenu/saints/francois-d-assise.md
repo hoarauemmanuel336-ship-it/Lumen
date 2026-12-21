@@ -21,7 +21,7 @@ image_auteur: -
 image_licence: domaine public
 image_source: https://commons.wikimedia.org/wiki/File:Saint_Fran%C3%A7ois_d%27Assise_recevant_les_stigmates_-_Giotto_-_Mus%C3%A9e_du_Louvre_Peintures_INV_309_;_MR_253_-_detoure.jpg
 ---
-Quelques mois avant sa mort, François dicte un texte pour ses frères. Il est presque aveugle, il a quarante-quatre ans environ, et il se demande par où tout a commencé. Il ne parle ni d'un songe ni d'une voix. Il parle des lépreux.
+Peu avant sa mort, François dicte un texte pour ses frères. Il est presque aveugle, il a quarante-quatre ans environ, et il se demande par où tout a commencé. Il ne parle ni d'un songe ni d'une voix. Il parle des lépreux.
 
 « Quand j'étais dans les péchés, il me semblait trop amer de voir des lépreux. Et le Seigneur lui-même m'a conduit parmi eux, et je leur ai fait miséricorde. Et quand je les ai quittés, ce qui m'avait semblé amer s'était changé pour moi en douceur de l'âme et du corps. »
 
@@ -45,7 +45,7 @@ Il rentre malade, et la maladie dure. Quand il peut enfin sortir, appuyé sur un
 
 Il lui reste un rêve, devenir chevalier. Un seigneur part se battre dans le sud de l'Italie, et il s'équipe magnifiquement pour le suivre. À Spolète, à une journée de chez lui, il entend dans un demi-sommeil quelqu'un lui demander qui peut lui faire le plus de bien, le maître ou le serviteur. « Le maître », répond-il. « Pourquoi donc quittes-tu le maître pour le serviteur ? » Il demande ce qu'il doit faire. On lui dit de rentrer chez lui.
 
-Il rentre. Il cherche des endroits à l'écart, une grotte près de la ville, et il y prie sans savoir ce qu'on veut de lui. À ses amis qui lui demandent s'il est amoureux, il répond qu'il va épouser la femme la plus noble et la plus belle qu'ils aient jamais vue. Il pensait, dira-t-on plus tard, à la Pauvreté.
+Il rentre. Il cherche des endroits à l'écart, une grotte près de la ville, et il y prie sans savoir ce qu'on veut de lui. À ses amis qui lui demandent s'il est amoureux, il répond qu'il va épouser la femme la plus noble et la plus belle qu'ils aient jamais vue. Il pensait, dira-t-on plus tard, à la vie religieuse, belle de sa pauvreté.
 
 ### Le lépreux
 
@@ -75,7 +75,7 @@ Il a environ vingt-quatre ans. Il part dans les bois en chantant en français.
 
 ### Le maçon
 
-Pendant deux ans, il soigne les lépreux et rebâtit de ses mains de petites églises. Il mendie des pierres dans les rues d'Assise : qui m'en donne une aura une récompense, qui m'en donne deux en aura deux. Il mendie aussi sa nourriture. La première fois qu'il regarde ce qu'on a mêlé dans son écuelle, il a un haut-le-cœur, puis il mange. Quand son père le croise, il le maudit. François a demandé à un vieux pauvre de l'accompagner et de le bénir à chaque malédiction.
+Pendant deux ans, il soigne les lépreux et rebâtit de ses mains de petites églises. Il mendie des pierres dans les rues d'Assise : qui m'en donne une aura une récompense, qui m'en donne deux en aura deux. Il mendie aussi sa nourriture. La première fois qu'il regarde ce qu'on a mêlé dans son écuelle, il a un haut-le-cœur, puis il mange. Quand son père le croise, il le maudit. François a demandé à un pauvre homme de l'accompagner et de le bénir à chaque malédiction.
 
 ### « Voilà ce que je veux »
 
@@ -91,19 +91,19 @@ Un autre le suit, puis un autre, un prêtre, un paysan, un chevalier. « Quand l
 
 ### Chez le pape
 
-![francois-d-assise-pape.jpg | Innocent III approuve la règle, par Giotto, vers 1295-1300, musée du Louvre | - | domaine public | https://commons.wikimedia.org/wiki/File:Giotto._Predella_2.jpg]
+![francois-d-assise-pape.jpg | Innocent III approuve la règle, par Giotto, vers 1300, musée du Louvre | - | domaine public | https://commons.wikimedia.org/wiki/File:Giotto._Predella_2.jpg]
 
 Quand ils sont douze, en 1209 ou 1210, ils partent à pied pour Rome demander au pape la permission de vivre ainsi. Innocent III est l'un des papes les plus puissants de l'histoire, un juriste habitué à recevoir des rois. Devant lui se tiennent douze hommes en haillons, qui lui apportent quelques phrases de l'Évangile en guise de règle.
 
-Beaucoup de prédicateurs pauvres couraient alors les routes. Plusieurs s'étaient révoltés contre les prêtres, trop riches ou indignes, et avaient quitté l'Église. Des cardinaux jugent que cette pauvreté dépasse les forces humaines. L'un d'eux répond qu'en la refusant, on dirait que l'Évangile est impossible à vivre. Le pape accepte. On a raconté plus tard qu'il avait vu en songe un petit homme soutenir de son épaule la basilique du Latran, qui s'écroulait.
+Beaucoup de prédicateurs pauvres couraient alors les routes. Plusieurs s'étaient révoltés contre les prêtres, trop riches ou indignes, et avaient quitté l'Église. Des cardinaux jugent que cette pauvreté dépasse les forces humaines. L'un d'eux répond qu'en la refusant, on dirait que l'Évangile est impossible à vivre. Le pape accepte, de vive voix. On a raconté plus tard qu'il avait vu en songe un petit homme soutenir de son épaule la basilique du Latran, qui s'écroulait.
 
 François ne se mettra jamais contre l'Église. Il dit pourquoi dans le *Testament*. Même les plus misérables des prêtres, il veut les honorer et ne pas regarder leur péché, parce que du Fils de Dieu il ne voit rien de ses yeux en ce monde, si ce n'est son corps et son sang, qu'ils reçoivent et qu'eux seuls donnent aux autres. Il appelle ses compagnons les « frères mineurs », les plus petits.
 
 ### Claire
 
-À Assise, une jeune fille noble de dix-huit ans, Claire, l'a entendu prêcher et lui a parlé en secret. La nuit du dimanche des Rameaux, en 1211 ou 1212, elle quitte la maison de ses parents et court à la Portioncule, où les frères l'attendent avec des torches. François lui coupe les cheveux et lui donne une tunique de bure. Sa famille vient la reprendre de force. Elle s'accroche à l'autel et découvre sa tête rasée.
+À Assise, une jeune fille noble de dix-huit ans, Claire, l'a entendu prêcher et lui a parlé en secret. La nuit du dimanche des Rameaux, en 1211 ou 1212, elle quitte la maison de ses parents et court à la Portioncule, où les frères l'attendent avec des torches. François lui coupe les cheveux, lui donne une tunique de bure et la conduit chez des bénédictines, près d'Assise. Sa famille vient l'y reprendre de force. Elle s'accroche à l'autel et découvre sa tête rasée.
 
-Il l'installe à Saint-Damien, la chapelle qu'il avait réparée. Sa sœur, d'autres femmes, puis sa propre mère la rejoignent. C'est le début des clarisses. Claire tiendra à la pauvreté plus fermement que beaucoup de frères, et François, dans ses doutes, lui fera demander conseil.
+Sa sœur la rejoint quelques jours plus tard. François les installe bientôt à Saint-Damien, la chapelle qu'il avait réparée, où viennent d'autres femmes, puis leur propre mère. C'est le début des clarisses. Claire tiendra à la pauvreté plus fermement que beaucoup de frères, et François, dans ses doutes, lui fera demander conseil. D'autres, mariés ou au travail, veulent le suivre sans quitter leur maison. Ce sera le tiers-ordre, qui existe toujours.
 
 ## Le petit frère de tous (1212-1223)
 
@@ -121,13 +121,13 @@ On sourit de cette scène, et elle dit l'essentiel de sa manière de voir. Il ra
 
 Les croisades opposent chrétiens et musulmans depuis plus d'un siècle. En 1219, une armée venue d'Occident assiège Damiette, en Égypte. François s'y rend avec un frère, Illuminé. Il voit les croisés de près et ne les admire pas tous. Puis, pendant une trêve ou entre deux combats, il traverse les lignes sans armes pour aller parler du Christ au sultan.
 
-Les soldats le prennent et le frappent. On le conduit pourtant devant al-Kamil, un homme cultivé, qui l'écoute avec attention plusieurs jours de suite. Il lui offre des cadeaux, et François les refuse, ce qui l'étonne plus que tout. Le sultan ne se convertit pas et le fait raccompagner sain et sauf. François était parti en espérant le martyre. Il revient vivant et écrit dans sa règle une consigne pour les frères qui iraient chez les musulmans : qu'ils ne fassent ni disputes ni querelles, qu'ils se soumettent à tous pour l'amour de Dieu et qu'ils disent simplement qu'ils sont chrétiens. Quand ils verront que cela plaît à Dieu, qu'ils annoncent sa parole.
+Les soldats le prennent et le frappent. On le conduit pourtant devant al-Kamil, un homme cultivé, qui l'écoute avec attention plusieurs jours de suite. Il lui offre des cadeaux, et François les refuse, ce qui l'étonne plus que tout. Le sultan ne se convertit pas et le fait raccompagner sain et sauf. François était parti en espérant le martyre. Il revient vivant et écrit, dans une première version de sa règle, une consigne pour les frères qui iraient chez les musulmans : qu'ils ne fassent ni disputes ni querelles, qu'ils se soumettent à tous pour l'amour de Dieu et qu'ils disent simplement qu'ils sont chrétiens. Quand ils verront que cela plaît à Dieu, qu'ils annoncent sa parole.
 
 ### Un ordre trop grand
 
 ![francois-d-assise-subiaco.jpg | « Frère François », peint au monastère de Subiaco, vers 1224-1228, sans auréole et sans les plaies | - | domaine public | https://commons.wikimedia.org/wiki/File:St._Francis._Sacro_Speco_at_Subiaco._Fresco._1224_or_1228..jpg]
 
-À son retour, il ne reconnaît plus tout à fait sa famille. Les frères sont des milliers, en Italie, en France, en Allemagne, en Espagne. Il y a des savants, qui voudraient des livres et des maisons solides. On discute de ce qu'il faut garder de la pauvreté. À un frère qui demande la permission d'avoir un psautier, il répond qu'après le psautier il voudra un gros livre de prières, et qu'ensuite il s'assiéra dans un fauteuil et dira à son frère : apporte-moi mon livre.
+À son retour, il ne reconnaît plus tout à fait sa famille. Les frères sont des milliers, en Italie, en France, en Espagne, bientôt en Allemagne. Il y a des savants, qui voudraient des livres et des maisons solides. On discute de ce qu'il faut garder de la pauvreté. À un frère qui demande la permission d'avoir un psautier, il répond qu'après le psautier il voudra un gros livre de prières, et qu'ensuite il s'assiéra dans un fauteuil et dira à son frère : apporte-moi mon livre.
 
 Il est malade, il n'est pas fait pour gouverner, et il le sait. Il réunit les frères et laisse la direction à l'un d'eux, Pierre de Catane : « Désormais, je suis mort pour vous. Voici frère Pierre, à qui nous obéirons tous, vous et moi. » Il s'incline devant lui, et tous pleurent. Il ne cesse pas d'en souffrir. Il écrit la règle, la récrit, et le pape Honorius III l'approuve le 29 novembre 1223. Elle est toujours en vigueur.
 
@@ -179,7 +179,7 @@ Le lendemain, on porte son corps à la ville en passant par Saint-Damien. On ouv
 
 Le pape Grégoire IX, qui l'avait bien connu, le déclare saint le 16 juillet 1228, moins de deux ans après. On bâtit aussitôt une grande basilique sur son tombeau, et Giotto et d'autres peintres y raconteront sa vie. Le petit pauvre aurait sans doute trouvé l'édifice bien grand. Les frères ont discuté pendant des siècles de ce qu'il avait voulu, et se sont partagés en plusieurs familles. Elles existent toujours.
 
-Il est le patron de l'Italie avec sainte Catherine de Sienne. En 1979, saint Jean-Paul II l'a donné comme patron à ceux qui travaillent à protéger la nature. En 2013, un pape a pris pour la première fois son nom, et il a intitulé sa lettre sur la création avec les premiers mots du *Cantique* : *Laudato si'*, « Loué sois-tu ».
+Il est le patron de l'Italie avec sainte Catherine de Sienne. En 1979, saint Jean-Paul II l'a donné comme patron à ceux qui travaillent à protéger la nature. En 2013, un pape a pris pour la première fois son nom, et il a donné pour titre à sa lettre sur la création le refrain du *Cantique* : *Laudato si'*, « Loué sois-tu ».
 
 ### Une prière qui n'est pas de lui
 
@@ -187,4 +187,4 @@ On lui attribue souvent la prière « Seigneur, fais de moi un instrument de ta 
 
 ### Sa fête et ses images
 
-L'Église le fête le 4 octobre. Sur les images, il porte la robe de bure, brune ou grise, serrée par une corde à trois nœuds pour la pauvreté, la chasteté et l'obéissance. On voit les plaies de ses mains, et souvent des oiseaux autour de lui, ou le loup de Gubbio, qu'il aurait apprivoisé en lui faisant promettre de ne plus attaquer personne. Le loup vient des *Fioretti*, les « petites fleurs », un recueil de récits écrit plus d'un siècle après lui.
+L'Église le fête le 4 octobre : il est mort après le coucher du soleil, et l'on comptait alors le jour suivant à partir du soir. Sur les images, il porte la robe de bure, brune ou grise, serrée par une corde à trois nœuds pour la pauvreté, la chasteté et l'obéissance. On voit les plaies de ses mains, et souvent des oiseaux autour de lui, ou le loup de Gubbio, qu'il aurait apprivoisé en lui faisant promettre de ne plus attaquer personne. Le loup vient des *Fioretti*, les « petites fleurs », un recueil de récits écrit plus d'un siècle après lui.
