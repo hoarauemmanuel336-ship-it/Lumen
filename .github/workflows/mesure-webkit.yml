@@ -1,0 +1,16 @@
+# Mesure passagère : la fenêtre de connexion Google sous la protection du navigateur.
+name: Mesure connexion (temporaire)
+on:
+  push:
+    branches: ['mesure/technique-webkit']
+permissions:
+  contents: read
+jobs:
+  mesure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund && node fabrication/build-bi.js && npm i --no-save playwright@1.63.0 && npx playwright install --with-deps chromium webkit
+      - run: node mesure/g.mjs
