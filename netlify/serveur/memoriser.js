@@ -17,9 +17,10 @@ const PROJET = 'lumen-veritatis';
 const CLE_FIREBASE = 'AIzaSyC19lFNWUd-KYhCP4o7gpp0IcyfRTyHOyA';
 const DOCS = `projects/${PROJET}/databases/(default)/documents`;
 
+/* sans les espaces qu'un copier-coller laisse autour d'une valeur */
 export function env(nom) {
-  return (typeof Netlify !== 'undefined' && Netlify.env && Netlify.env.get(nom))
-    || (typeof process !== 'undefined' && process.env && process.env[nom]) || '';
+  return String((typeof Netlify !== 'undefined' && Netlify.env && Netlify.env.get(nom))
+    || (typeof process !== 'undefined' && process.env && process.env[nom]) || '').trim();
 }
 
 /* Un refus porte une phrase que l'IA peut redire telle quelle. */
@@ -34,7 +35,7 @@ async function appel(url, corps, jeton) {
   if (r.status === 404) return null;
   if (r.status === 403) throw new Refus('La base refuse l’accès au compte du mentor : les règles de Firestore ne sont pas à jour (documentation/regles-firestore.txt).');
   if (!r.ok) {
-    const e = new Refus('La base n’a pas répondu comme prévu (' + r.status + ' ' + ((j && j.error && (j.error.status || j.error.message)) || '') + ').');
+    const e = new Refus('La base n’a pas répondu comme prévu (' + r.status + ' ' + ((j && j.error && [j.error.status, j.error.message].filter(Boolean).join(" ")) || '') + ').');
     e.conflit = r.status === 409 || (j && j.error && j.error.status === 'FAILED_PRECONDITION');
     throw e;
   }
@@ -49,7 +50,14 @@ async function entrer() {
   let j;
   try {
     j = await appel('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=' + CLE_FIREBASE, { email, password, returnSecureToken: true });
-  } catch (e) { throw new Refus('Le compte du mentor n’a pas pu entrer : vérifier son adresse et son mot de passe dans Netlify.'); }
+  } catch (e) {
+    /* Google ne dit pas lequel, de l'adresse ou du mot de passe, est faux ;
+       l'adresse se montre, le mot de passe jamais */
+    const m = String(e.message), quoi = /INVALID_LOGIN|INVALID_PASSWORD|EMAIL_NOT_FOUND/.test(m) ? `Firebase ne reconnaît pas l’adresse ${email}, ou le mot de passe ne lui correspond pas`
+      : /INVALID_EMAIL/.test(m) ? `« ${email} » n’est pas une adresse valable` : /USER_DISABLED/.test(m) ? 'son compte est désactivé dans Firebase'
+      : /TOO_MANY/.test(m) ? 'trop d’essais, attendre quelques minutes' : /OPERATION_NOT_ALLOWED|PASSWORD_LOGIN_DISABLED/.test(m) ? 'la connexion par adresse et mot de passe est fermée dans Firebase' : m;
+    throw new Refus('Le compte du mentor n’a pas pu entrer : ' + quoi + '. Les réglages sont dans Netlify, lus à la mise en ligne.');
+  }
   session = { jeton: j.idToken, fin: Date.now() + 50 * 60000 };
   return session.jeton;
 }
