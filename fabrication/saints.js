@@ -56,6 +56,17 @@ function controleVersets(texte, f, bible) {
 /* la légende d'une image, puis son crédit, qui mène à sa page */
 const credit = (legende, auteur, licence, source) => `${enHTML(legende.replace(/\.$/, ''))} (<a href="${esc(source)}" rel="noopener">${enHTML([auteur, licence, 'Wikimedia Commons'].filter(x => x !== '-').join(', '))}</a>)`;
 
+/* la fiche : la naissance et la mort en tête, côte à côte (« duo ») quand
+   toutes deux sont assez courtes pour tenir dans une demi-largeur ; le reste
+   dans l'ordre du fichier. « à » ne reste jamais seul au bout d'une ligne. */
+function ficheHTML(fiche) {
+  if (!fiche.length) return '';
+  const tete = ['Naissance', 'Mort'].map(c => fiche.find(l => l[0] === c));
+  const duo = tete.every(l => l && l[1].length <= 40);
+  const lignes = duo ? [...tete, ...fiche.filter(l => !tete.includes(l))] : fiche;
+  return `<dl>${lignes.map(l => `<div${duo && tete.includes(l) ? ' class="duo"' : ''}><dt>${enHTML(l[0])}</dt><dd>${enHTML(l[1].replace(/(^|[ (])([àÀ]) /g, '$1$2' + NB))}</dd></div>`).join('')}</dl>`;
+}
+
 module.exports = function saints(bible) {
   if (!fs.existsSync(DOS)) return null;
   const vies = [];
@@ -152,7 +163,7 @@ module.exports = function saints(bible) {
     <p class="vs-q">${enHTML(v.qualite)}</p>
     <p class="vs-d">${enHTML(v.dates[0].toUpperCase() + v.dates.slice(1))}. Fête le ${exposants(v.feteDite)}.</p>
     <div class="vs-corps">
-      <aside class="vs-img"><figure><img src="${v.img.src}" alt="${esc(typo(v.nom))}" width="${l}" height="${h}" style="--r:${(l / h).toFixed(4)}" fetchpriority="high"><figcaption>${credit(v.legende, v.image_auteur, v.image_licence, v.image_source)}</figcaption></figure>${v.fiche.length ? `<dl>${v.fiche.map(([c, t]) => `<div><dt>${enHTML(c)}</dt><dd>${enHTML(t)}</dd></div>`).join('')}</dl>` : ''}</aside>
+      <aside class="vs-img"><figure><img src="${v.img.src}" alt="${esc(typo(v.nom))}" width="${l}" height="${h}" style="--r:${(l / h).toFixed(4)}" fetchpriority="high"><figcaption>${credit(v.legende, v.image_auteur, v.image_licence, v.image_source)}</figcaption></figure>${ficheHTML(v.fiche)}</aside>
       <div class="vs-texte">
 ${v.html}
       </div>

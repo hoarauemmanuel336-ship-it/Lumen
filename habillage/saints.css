@@ -91,9 +91,9 @@ html body .st-l-q{display:block;margin-top:3px;font-size:calc(16px*var(--lvz,1))
    Literata, justifié aux deux bords, l'interligne serré voulu. Une vie
    longue a la mise en page d'une encyclopédie (Emmanuel : « inspire-toi des
    pages Grokipedia ») : le sommaire à gauche, qui reste en vue et suit la
-   lecture, l'image et la fiche en haut à droite, les titres soulignés d'un
-   filet, les autres images au bord droit du texte, qui passe autour. Les
-   filets seuls séparent, sans cadre. */
+   lecture, l'image et la fiche en haut à droite, les titres centrés comme
+   dans un livre, les autres images au bord droit du texte, qui passe autour.
+   Le blanc seul sépare, sans cadre ni filet. */
 html body .vs{max-width:720px;margin:0 auto;padding:30px 0 10px}
 html body .vs-longue{max-width:1180px;display:grid;grid-template-columns:minmax(150px,208px) minmax(0,1fr);gap:46px;align-items:start}
 html body .vs-page{min-width:0}
@@ -111,28 +111,32 @@ html body .vs figure img{display:block;width:100%;height:auto}
 html body .vs figcaption{margin-top:8px;font-family:var(--h-ui);font-size:calc(13px*var(--lvz,1));line-height:1.35;color:var(--h-t3);text-align:left}
 html body .vs figcaption a{color:inherit;text-decoration:none}
 html body .vs figcaption a:hover{color:var(--h-t1)}
-html body .vs-img dl{margin:16px 0 0;font-family:var(--h-ui);font-size:calc(14.5px*var(--lvz,1));line-height:1.35}
-html body .vs-img dl div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--h-l1)}
-html body .vs-img dl div:last-child{border-bottom:1px solid var(--h-l1)}
-html body .vs-img dt{color:var(--h-or)}
-html body .vs-img dd{margin:0;text-wrap:balance;color:var(--h-t1)}
-html body .vs-texte :is(h2,h3){font-family:var(--h-titre);font-weight:500;color:#fff;text-align:left;text-wrap:balance;scroll-margin-top:92px}
+/* la fiche : l'étiquette au-dessus de son renseignement, qui prend ainsi
+   toute la largeur ; la naissance et la mort côte à côte quand elles sont
+   courtes (« duo », fabrication/saints.js). Ni filets ni colonnes de tableau. */
+html body .vs-img dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 20px;margin:22px 0 0;font-family:var(--h-ui)}
+html body .vs-img dl div{grid-column:1/-1}
+html body .vs-img dl .duo{grid-column:auto}
+html body .vs-img dt{font-size:13.5px;line-height:1.3;color:var(--h-or)}
+html body .vs-img dd{margin:1px 0 0;font-size:calc(16.5px*var(--lvz,1));line-height:1.3;text-wrap:pretty;color:var(--h-t1)}
+html body .vs-texte :is(h2,h3){font-family:var(--h-titre);font-weight:500;color:#fff;text-wrap:balance;scroll-margin-top:92px}
 /* La coupure entre deux sections se voit d'un coup d'œil (Emmanuel : « le
    titre n'a pas l'air de bien séparer les sections, c'est juste une police
-   plus grosse ») : une partie s'annonce, sous un filet
-   plein de la même crème que celui des sections, par un grand chiffre
-   romain crème, comme les grandes parties d'Étude, le titre et ses années à
-   côté (Emmanuel l'a choisi parmi quatre formes) ; une section prend du champ et le séparateur des fenêtres du site,
-   qui s'éteint vers la droite. overflow:hidden arrête les filets au bord
-   d'une image flottante. */
+   plus grosse ») : les titres sont centrés au milieu d'un texte justifié
+   (Emmanuel a choisi cette forme, « le chapitre », parmi trois maquettes).
+   Une partie s'ouvre comme un chapitre de livre, dans un grand blanc : son
+   chiffre romain, son titre, ses années ; une section a son titre en italique
+   crème. overflow:hidden centre un titre dans la place que lui laisse une
+   image flottante. */
 html body .vs-texte{counter-reset:partie}
-html body .vs-texte h2{counter-increment:partie;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:22px;overflow:hidden;margin:84px 0 0;padding:26px 0 0;font-size:36px;font-weight:400;line-height:1.1;background:linear-gradient(var(--h-or),var(--h-or)) left top/100% 1px no-repeat}
-html body .vs-texte h2::before{content:counter(partie,upper-roman);grid-row:1/span 2;align-self:center;font-size:66px;line-height:.9;color:var(--h-or-fort)}
-html body .vs-texte h2 span{align-self:end}
-html body .vs-texte h2 span:last-child{grid-row:1/span 2;align-self:center}
-html body .vs-texte h2 small{margin-top:5px;font-family:var(--h-ui);font-size:16px;line-height:1.3;color:var(--h-t3)}
-html body .vs-texte h3{overflow:hidden;margin:58px 0 20px;padding-bottom:12px;font-size:27px;line-height:1.2;background:linear-gradient(90deg,var(--h-or),transparent 72%) left bottom/100% 1px no-repeat}
-html body .vs-texte h2+h3{margin-top:34px}
+html body .vs-texte h2{counter-increment:partie;overflow:hidden;margin:104px 0 0;font-size:46px;font-weight:400;line-height:1.05;text-align:center}
+html body .vs-texte h2::before{content:counter(partie,upper-roman);display:block;margin:0 0 14px;font-size:58px;line-height:1;color:var(--h-or-fort)}
+html body .vs-texte h2 span{display:block}
+html body .vs-texte h2 small{display:block;margin-top:10px;font-family:var(--h-ui);font-size:18px;line-height:1.3;color:var(--h-t3)}
+html body .vs-texte h3{overflow:hidden;margin:64px 0 22px;font-size:30px;font-style:italic;line-height:1.2;text-align:center;color:var(--h-or)}
+/* un titre d'œuvre, en italique ailleurs, se redresse dans un titre italique */
+html body .vs-texte h3 em{font-style:normal}
+html body .vs-texte h2+h3{margin-top:44px}
 html body .vs-texte h2+:is(p,figure){margin-top:28px}
 html body .vs-texte :is(h2,h3){font-variant-numeric:lining-nums}
 html body .vs-texte p{margin:0 0 1.1em;font-family:var(--h-texte);font-size:calc(19px*var(--lvz,1));line-height:1.3;color:var(--h-t1);
@@ -198,12 +202,12 @@ html body .vs-lieu{display:none}
      tenue avant qu'elle arrive, et une section touchée s'ouvre au bon endroit */
   html body .vs figure img{width:min(100%,calc(46vh*var(--r,1)));margin:0 auto}
   html body .vs figcaption{text-align:center}
-  html body .vs-img dl{font-size:calc(16px*var(--lvz,1))}
-  html body .vs-img dl div{grid-template-columns:118px minmax(0,1fr)}
-  html body .vs-texte h2{font-size:30px;margin-top:64px;column-gap:16px}
-  html body .vs-texte h2::before{font-size:52px}
-  html body .vs-texte h3{font-size:25px;margin-top:48px}
-  html body .vs-texte h2+h3{margin-top:28px}
+  html body .vs-img dt{font-size:15px}
+  html body .vs-img dd{font-size:calc(18px*var(--lvz,1))}
+  html body .vs-texte h2{font-size:38px;margin-top:84px}
+  html body .vs-texte h2::before{font-size:50px}
+  html body .vs-texte h3{font-size:27px;margin-top:52px}
+  html body .vs-texte h2+h3{margin-top:36px}
   html body .vs-texte p{font-size:calc(18px*var(--lvz,1))}
   html body .vs-lieu button,html body .vs-lieu nav a{padding-left:20px;padding-right:20px}
   html body .vs-lieu nav{max-height:62vh}
