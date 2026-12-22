@@ -679,24 +679,25 @@
      Un seul dessin, d'après un vrai chapelet de bois (Emmanuel : « fais un
      chapelet fait en bois »), sert sur l'accueil, en petit, et dans la page
      où l'on prie. C'est la seule chose du site qui porte d'autres couleurs
-     que le noir et la crème : celles du bois. La boucle pend en goutte :
-     arrondie en haut, ses deux côtés se rejoignent sur la médaille. Elle
-     porte cinq dizaines de dix petits grains, séparées par quatre gros
-     grains un peu plus sombres ; chaque grain est une perle de bois mat,
-     éclairée d'en haut à gauche, d'un ton qui varie un peu d'un grain à
-     l'autre comme dans le vrai bois, avec son veinage dans le sens du fil ;
-     de petits maillons de laiton vieilli les relient. La médaille ovale, en
-     bois, a son rebord, son relief creusé (la croix sur le M, comme au
-     revers de la médaille miraculeuse) et trois anneaux, deux pour la
-     boucle et un pour la chaîne qui descend : le gros grain du premier
-     mystère, les trois petits grains, le premier gros grain, puis la croix
-     de noyer aux bras fleuronnés, avec son écriteau et le Christ sculpté
-     dans un bois clair. Les gros grains ont près d'une fois et demie la
-     taille des petits, comme sur un chapelet ordinaire. */
-  var CH_GEO = null, CH_ID = 0;
+     que le noir et la crème : celles du bois. Il est sculpté en volume et
+     éclairé par le code (fabrication/chapelet/rendu.c), avec la rigueur des
+     vidéos (Emmanuel) : perles d'olivier veinées, gros grains de noyer près
+     d'une fois et demie plus gros, chaîne de laiton faite d'œillets et de
+     maillons, médaille au revers de la médaille miraculeuse (la croix sur
+     le M, les deux cœurs, les douze étoiles), croix de noyer fleuronnée et
+     Christ de buis. Il en sort deux images (racine/images/), que ce script
+     anime. La géométrie ci-dessous place chaque grain, pour l'image comme
+     pour la lumière qui le suit : la changer demande de refaire les images
+     (fabrication/chapelet/fabrique.sh).
+     La boucle pend en goutte, arrondie en haut, ses deux côtés rejoints sur
+     la médaille : cinq dizaines de dix petits grains, séparées par quatre
+     gros grains ; de la médaille descend la chaîne : le gros grain du
+     premier mystère, les trois petits grains, le premier gros grain, puis
+     la croix. */
+  var CH_GEO = null;
   function geoChapelet() {
     if (CH_GEO) return CH_GEO;
-    var cx = 200, yM = 332, H = 300, W = 176, N = 1600, pts = [], lg = [0], i, P = {};
+    var cx = 200, yM = 342, H = 326, W = 200, N = 1600, pts = [], lg = [0], i, P = {};
     /* la boucle en goutte : x = sin t · sin(t/2), y = cos t, la pointe sur
        la médaille ; on la parcourt en montant par la gauche */
     for (i = 0; i <= N; i++) {
@@ -711,7 +712,7 @@
       var u = (s - lg[a]) / ((lg[b] - lg[a]) || 1);
       return [pts[a][0] + (pts[b][0] - pts[a][0]) * u, pts[a][1] + (pts[b][1] - pts[a][1]) * u];
     }
-    var RA = 5.2, RP = 7.5, seq = [], d, k, somme = 0, garde = 13;
+    var RA = 5.8, RP = 8.2, seq = [], d, k, somme = 0, garde = 18;
     for (d = 0; d < 5; d++) { for (k = 0; k < 10; k++) seq.push(['d' + d + '-' + k, RA]); if (d < 4) seq.push(['g' + d, RP]); }
     seq.forEach(function (x) { somme += 2 * x[1]; });
     var vide = (tot - 2 * garde - somme) / (seq.length - 1), s = garde, boucle = [];
@@ -723,15 +724,15 @@
       boucle.push(x[0]);
       s += x[1] + vide;
     });
-    var yMed = yM + 17;
-    P.med = { x: cx, y: yMed, r: 16, rx: 12.5, ry: 16 };
-    var y = yMed + 16 + 4.5 + 4;
-    P.p1 = { x: cx, y: y + RP, r: RP }; y += 2 * RP + 4.8;
-    P.a1 = { x: cx, y: y + RA, r: RA }; y += 2 * RA + 4.8;
-    P.a2 = { x: cx, y: y + RA, r: RA }; y += 2 * RA + 4.8;
-    P.a3 = { x: cx, y: y + RA, r: RA }; y += 2 * RA + 4.8;
-    P.p0 = { x: cx, y: y + RP, r: RP }; y += 2 * RP + 4;
-    P.croix = { x: cx, y: y + 40, r: 22, haut: y + 4 };
+    /* la médaille, puis la chaîne qui descend ; anses : les anneaux de la
+       médaille (gauche, droite, bas) et celui du haut de la croix */
+    var yMed = yM + 6.7, y = yMed + 17.4 + 2.2, e = 6;
+    P.med = { x: cx, y: yMed, r: 17.4, rx: 13.4 };
+    var anses = [{ x: cx - 9.6, y: yMed - 14.2, ang: -2.2 }, { x: cx + 9.6, y: yMed - 14.2, ang: -.95 }, { x: cx, y: yMed + 18.3, ang: 1.57 }];
+    y += 4;
+    ['p1', 'a1', 'a2', 'a3', 'p0'].forEach(function (b) { var r = b.charAt(0) === 'p' ? RP : RA; P[b] = { x: cx, y: y + r, r: r }; y += 2 * r + e; });
+    P.croix = { x: cx, y: y + 32.2, r: 22, bras: 32, montant: 24, pied: 66 };
+    anses.push({ x: cx, y: P.croix.y - 24 - 7.1, ang: 1.57 });
     /* le chemin de la lumière, dans l'ordre de la prière : de la croix, elle
        remonte la chaîne jusqu'à la médaille, fait le tour de la boucle en
        suivant sa courbe, et revient sur la médaille */
@@ -747,9 +748,10 @@
     dist.med = ajoute([cx, yMed]);
     var cumul = [0];
     for (i = 1; i < route.length; i++) cumul.push(cumul[i - 1] + Math.hypot(route[i][0] - route[i - 1][0], route[i][1] - route[i - 1][1]));
-    CH_GEO = { P: P, boucle: boucle, route: route, cumul: cumul, dist: dist, cx: cx, yM: yM };
+    CH_GEO = { P: P, boucle: boucle, route: route, cumul: cumul, dist: dist, cx: cx, anses: anses, long: tot, vide: vide };
     return CH_GEO;
   }
+  /* fin de la géométrie */
   /* un point du chemin de la lumière, à la distance l */
   function surRoute(l) {
     var G = geoChapelet(), c = G.cumul, a = 0, b = c.length - 1;
@@ -758,90 +760,15 @@
     var u = (l - c[a]) / ((c[b] - c[a]) || 1), p = G.route[a], q = G.route[b];
     return [p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u];
   }
-  function n1(v) { return Math.round(v * 10) / 10; }
-  /* un maillon entre deux perles : le fil, et un petit anneau ovale au
-     milieu, dans le sens du fil */
-  function maillon(x1, y1, r1, x2, y2, r2) {
-    var dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
-    var ax = x1 + ux * r1, ay = y1 + uy * r1, bx = x2 - ux * r2, by = y2 - uy * r2, l = Math.hypot(bx - ax, by - ay);
-    var ang = Math.atan2(dy, dx) * 180 / Math.PI;
-    return '<path class="ch-fil" d="M' + n1(ax) + ' ' + n1(ay) + 'L' + n1(bx) + ' ' + n1(by) + '"/>'
-      + '<ellipse class="ch-anneau" cx="' + n1((ax + bx) / 2) + '" cy="' + n1((ay + by) / 2) + '" rx="' + n1(Math.max(1.3, Math.min(2.6, l / 2 - .4))) + '" ry="1.25" transform="rotate(' + n1(ang) + ' ' + n1((ax + bx) / 2) + ' ' + n1((ay + by) / 2) + ')"/>';
-  }
-  /* une perle de bois : le dégradé de son ton (un des quatre tons du
-     bois, ou le ton plus sombre des gros grains) et deux veines courbes,
-     couchées dans le sens du fil */
-  var CH_BOIS = [['#dcab6e', '#a96f3b', '#5a3215'], ['#d19c60', '#9b6332', '#51300f'], ['#e0b47a', '#b27a45', '#663b19'], ['#cb9459', '#8f5a2c', '#4a2a0e']];
-  function perle(id, p, k, gid) {
-    var a = p.ang == null ? 90 : p.ang, r = p.r, x = n1(p.x), y = n1(p.y), j = (k * 37) % 23 - 11;
-    var veine = function (o, c) { return '<path class="ch-veine" d="M' + n1(p.x - r * .72) + ' ' + n1(p.y + r * o) + 'Q' + x + ' ' + n1(p.y + r * (o + c)) + ' ' + n1(p.x + r * .72) + ' ' + n1(p.y + r * o) + '"/>'; };
-    return '<g class="ch-g" data-b="' + id + '"><circle cx="' + x + '" cy="' + y + '" r="' + r + '" class="ch-perle" fill="url(#' + gid + ')"/>'
-      + '<g transform="rotate(' + n1(a + j) + ' ' + x + ' ' + y + ')">' + veine(-.28, .22) + veine(.18, .2) + '</g></g>';
-  }
-  function degrade(id, c, cx, cy) {
-    return '<radialGradient id="' + id + '" cx="' + (cx || '.38') + '" cy="' + (cy || '.32') + '" r=".78"><stop offset="0" stop-color="' + c[0] + '"/><stop offset=".55" stop-color="' + c[1] + '"/><stop offset="1" stop-color="' + c[2] + '"/></radialGradient>';
-  }
-  function dessinChapelet() {
-    var G = geoChapelet(), P = G.P, cx = G.cx, n = ++CH_ID, fl = 'chL' + n, gp = 'chGP' + n, gm = 'chGM' + n, gv = 'chGV' + n, gh = 'chGH' + n, gc = 'chGC' + n, h = '';
-    h += '<svg class="ch-dessin" viewBox="0 0 400 600" aria-hidden="true" focusable="false"><defs>'
-      + '<filter id="' + fl + '" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="5"/></filter>'
-      + CH_BOIS.map(function (c, i) { return degrade('chG' + i + '-' + n, c); }).join('')
-      + degrade(gp, ['#bf8752', '#7e4e25', '#3e220b']) + degrade(gm, ['#b07c45', '#76491f', '#3a210a'], '.42', '.36')
-      + '<linearGradient id="' + gv + '" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#946136"/><stop offset=".45" stop-color="#714522"/><stop offset="1" stop-color="#3f240e"/></linearGradient>'
-      + '<linearGradient id="' + gh + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#946136"/><stop offset=".45" stop-color="#714522"/><stop offset="1" stop-color="#3f240e"/></linearGradient>'
-      + '<linearGradient id="' + gc + '" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2ddb2"/><stop offset=".5" stop-color="#d8b582"/><stop offset="1" stop-color="#a7814b"/></linearGradient></defs>';
-    var ton = function (b, i) { return /^g|^p/.test(b) ? gp : 'chG' + (i % 4) + '-' + n; };
-    /* la lueur, sous le grain où l'on prie ; elle suit le fil d'un grain à l'autre */
-    h += '<circle class="ch-lum" cx="0" cy="0" r="12" filter="url(#' + fl + ')"/>';
-    /* les maillons de la boucle, d'une perle à l'autre, et jusqu'aux anneaux de la médaille */
-    var B = G.boucle, i, ann = [[cx - 7.5, G.yM + 4.5], [cx + 7.5, G.yM + 4.5], [cx, P.med.y + 16 + 2.6]];
-    h += maillon(ann[0][0], ann[0][1], 2.2, P[B[0]].x, P[B[0]].y, P[B[0]].r);
-    for (i = 1; i < B.length; i++) h += maillon(P[B[i - 1]].x, P[B[i - 1]].y, P[B[i - 1]].r, P[B[i]].x, P[B[i]].y, P[B[i]].r);
-    h += maillon(P[B[B.length - 1]].x, P[B[B.length - 1]].y, P[B[B.length - 1]].r, ann[1][0], ann[1][1], 2.2);
-    /* la chaîne qui descend */
-    h += maillon(cx, ann[2][1], 2.2, cx, P.p1.y, P.p1.r);
-    ['p1', 'a1', 'a2', 'a3', 'p0'].forEach(function (b, j, l) { if (j) h += maillon(cx, P[l[j - 1]].y, P[l[j - 1]].r, cx, P[b].y, P[b].r); });
-    h += maillon(cx, P.p0.y, P.p0.r, cx, P.croix.haut - 2.4, 2.2);
-    B.forEach(function (b, i) { h += perle(b, P[b], i, ton(b, (i * 7) % 11)); });
-    ['p1', 'a1', 'a2', 'a3', 'p0'].forEach(function (b, i) { h += perle(b, P[b], i + 60, ton(b, i)); });
-    /* la médaille : trois anneaux, le rebord, le champ, la croix sur le M */
-    var m = P.med, my = m.y;
-    h += '<g class="ch-g ch-med" data-b="med">'
-      + ann.map(function (a) { return '<circle class="ch-anneau2" cx="' + n1(a[0]) + '" cy="' + n1(a[1]) + '" r="2.2"/>'; }).join('')
-      + '<ellipse cx="' + cx + '" cy="' + my + '" rx="' + m.rx + '" ry="' + m.ry + '" class="ch-perle" fill="url(#' + gm + ')"/>'
-      + '<ellipse class="ch-rebord" cx="' + cx + '" cy="' + my + '" rx="' + (m.rx - 2.4) + '" ry="' + (m.ry - 2.4) + '"/>'
-      + '<path class="ch-relief" d="M' + cx + ' ' + (my - 10) + 'V' + (my - 1) + 'M' + (cx - 3) + ' ' + (my - 7) + 'H' + (cx + 3) + 'M' + (cx - 5) + ' ' + (my + 7) + 'V' + (my + 1) + 'L' + cx + ' ' + (my + 5) + 'L' + (cx + 5) + ' ' + (my + 1) + 'V' + (my + 7) + '"/></g>';
-    /* le crucifix : un anneau, la croix latine aux bras fleuronnés (le
-       croisillon au tiers de la hauteur), l'écriteau, le Christ */
-    var c = P.croix, ty = c.haut, by = ty + 6, cy2 = by + 31, fy = cy2 + 74, ex = 34;
-    h += '<g class="ch-g ch-croix" data-b="croix">'
-      + '<circle class="ch-anneau2" cx="' + cx + '" cy="' + n1(ty - .2) + '" r="2.2"/>'
-      + '<rect class="ch-bois" x="' + (cx - 4) + '" y="' + by + '" width="8" height="' + (fy - by) + '" rx="1" fill="url(#' + gv + ')"/>'
-      + '<rect class="ch-bois" x="' + (cx - ex) + '" y="' + (cy2 - 4) + '" width="' + (2 * ex) + '" height="8" rx="1" fill="url(#' + gh + ')"/>'
-      + [[cx, by], [cx - ex, cy2], [cx + ex, cy2], [cx, fy]].map(function (q) {
-        /* chaque fleuron : trois lobes au bout du bras */
-        var dx = q[0] === cx ? 0 : (q[0] < cx ? -1 : 1), dy = dx ? 0 : (q[1] < cy2 ? -1 : 1), o = '';
-        [[0, 3.2], [-3.4, .2], [3.4, .2]].forEach(function (l) {
-          var px = q[0] + dx * l[1] + (dx ? 0 : l[0]), py = q[1] + dy * l[1] + (dy ? 0 : l[0]);
-          o += '<circle class="ch-lobe" cx="' + n1(px) + '" cy="' + n1(py) + '" r="2.9" fill="url(#' + gm + ')"/>';
-        });
-        return o;
-      }).join('')
-      + '<rect class="ch-ecriteau" x="' + (cx - 6) + '" y="' + (by + 8) + '" width="12" height="5" rx=".6"/>'
-      + '<path class="ch-christ" fill="url(#' + gc + ')" d="' + christ(cx, cy2) + '"/><circle class="ch-christ" fill="url(#' + gc + ')" cx="' + n1(cx + 1) + '" cy="' + n1(cy2 - 5.4) + '" r="3.6"/></g>';
-    return h + '</svg>';
-  }
-  /* le Christ en croix, centré sur le croisillon : la tête inclinée sur
-     l'épaule droite, les épaules un peu sous le bois, comme un corps qui
-     pend, les bras montant vers les mains clouées au bout du croisillon,
-     la poitrine qui s'affine vers la taille, le pagne, les jambes jointes
-     et les pieds posés l'un sur l'autre, près du pied de la croix ; la
-     taille du corps répond à l'envergure des bras */
-  function christ(cx, cy) {
-    var dte = [[1.4, -1.5], [4.8, .6], [16, -.6], [28, -1.6], [30.5, -1.4], [31, .2], [29.5, 1.2], [27.5, .8], [16, 1.9], [6.3, 4.4], [5.7, 9], [4.5, 15], [4.1, 19], [5.7, 20.2], [5.1, 27.5], [3.5, 28.6], [3.2, 38], [2.3, 48], [1.7, 56], [1.3, 60.5], [0, 61]];
-    var pts = dte.map(function (p) { return [cx + p[0], cy + p[1]]; });
-    for (var i = dte.length - 2; i >= 0; i--) pts.push([cx - dte[i][0], cy + dte[i][1]]);
-    return 'M' + pts.map(function (p) { return n1(p[0]) + ' ' + n1(p[1]); }).join('L') + 'Z';
+  /* le rectangle de la géométrie que couvrent les images, et leurs adresses,
+     posées par la fabrication (leur nom porte leur empreinte) */
+  var CH_VUE = { x: 40, y: 8, l: 320, h: 576 }, CH_PETIT = '/images/__CHAPELET_PETIT__', CH_GRAND = '/images/__CHAPELET_GRAND__';
+  var CH_IMG = null;
+  /* la grande image se demande dès que le doigt ou la souris approche du
+     bloc : elle est souvent là quand la page s'ouvre */
+  function imageChapelet() {
+    if (!CH_IMG) { CH_IMG = new Image(); CH_IMG.decoding = 'async'; CH_IMG.onerror = function () { CH_IMG = null; }; CH_IMG.src = CH_GRAND; }
+    return CH_IMG;
   }
   /* chaque étape de la prière, grain par grain, d'après l'usage de France :
      sur la croix le signe de croix et le Credo, un Notre Père, trois Je vous
@@ -887,15 +814,8 @@
     if (CHP.i >= L.length) CHP.i = 0;
     var e = L[CHP.i], vus = {}, j, sur = '', rang = '', nom = '', txt = '', plus = '';
     for (j = 0; j < CHP.i; j++) vus[L[j].b] = 1;
-    /* le grain où l'on prie prend la crème de l'accent, comme dans les
-       vidéos ce que la voix met en avant, puis rend la main au blanc une
-       fois passé (habillage/accueil.css) */
-    [].forEach.call(z.querySelectorAll('[data-b]'), function (n) {
-      var b = n.getAttribute('data-b'), ici = b === e.b;
-      n.classList.toggle('ici', ici);
-      n.classList.toggle('vu', !!vus[b] && !ici);
-    });
-    lumiere(z, e.b);
+    vus[e.b] = 1;
+    allume(z, e.b, vus);
     if (e.t === 'croix') { sur = 'Sur la croix'; nom = 'Le signe de croix, puis le Credo'; txt = prTexte('croix') + prTexte('credo'); }
     else if (e.t === 'np') { sur = 'Premier gros grain'; nom = 'Notre Père'; txt = prTexte('np'); }
     else if (e.t === 'ave') { sur = e.d == null ? e.n : cap(ORDF[e.d]) + ' dizaine · ' + e.n + ' sur 10'; nom = 'Je vous salue Marie'; txt = prTexte('ave'); }
@@ -915,25 +835,120 @@
     z.querySelector('.ch-prec').style.visibility = CHP.i ? '' : 'hidden';
     gardeCHP();
   }
-  /* la lueur glisse le long du fil, du grain quitté au grain suivant, en
-     suivant la courbe de la boucle ; elle part avec élan et se pose en
-     douceur, d'autant plus longuement que le chemin est long ; un retour
-     au début, ou le mouvement réduit, la pose d'un coup */
-  var CH_LUM = { l: null, raf: 0 };
-  function lumiere(z, b) {
-    var G = geoChapelet(), el = z.querySelector('.ch-lum'), cible = G.dist[b], r = b === 'croix' ? 24 : G.P[b].r + 7;
-    if (!el) return;
-    el.setAttribute('r', r);
-    function pose(l) { var p = b === 'croix' && l === cible ? [G.cx, G.P.croix.y] : surRoute(l); el.setAttribute('cx', n1(p[0])); el.setAttribute('cy', n1(p[1])); }
-    cancelAnimationFrame(CH_LUM.raf);
-    var de = CH_LUM.l, ecart = de == null ? 0 : Math.abs(cible - de);
-    CH_LUM.l = cible;
-    if (de == null || !ecart || ecart > 400 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { pose(cible); return; }
-    var duree = Math.min(900, 380 + ecart * 6), t0 = performance.now();
+  /* ── le chapelet s'éclaire ──
+     Les grains qui restent à prier sont dans la pénombre ; ceux qu'on a
+     priés gardent leur lumière. Une lueur se tient au grain où l'on prie :
+     elle éclaire le bois autour d'elle et respire lentement ; au pas
+     suivant, elle part avec élan, suit la courbe du fil et se pose en
+     douceur, d'autant plus longuement que le chemin est long, et le grain
+     s'allume quand elle l'atteint. Un retour au début, une autre série ou
+     le mouvement réduit la posent d'un coup.
+     Le halo est un calque à part, sous le dessin, que le navigateur fait
+     respirer seul (habillage/accueil.css). Le dessin se peint sur une toile
+     à la taille de l'écran : ce qui ne change pas est peint une fois
+     (fond), et chaque image du mouvement n'y ajoute que le grain qui change
+     et la lumière ; à l'arrêt, plus rien ne se calcule. */
+  var CH_SC = null;
+  function toile(l, h) { var c = document.createElement('canvas'); c.width = l; c.height = h; return c; }
+  /* la part de l'image qui revient à chaque pièce : la perle et la moitié
+     des maillons qui la relient aux voisines, dans le sens du fil */
+  function pieces() {
+    var G = geoChapelet(), P = G.P, L = {}, B = G.boucle, c = ['p1', 'a1', 'a2', 'a3', 'p0'];
+    function perle(b, a, d) { L[b] = { x: P[b].x, y: P[b].y, a: (P[b].ang == null ? 90 : P[b].ang) * Math.PI / 180, g: -a, d: d, e: P[b].r + 1.5 }; }
+    B.forEach(function (b, i) { var m = P[b].r + G.vide / 2; perle(b, i ? m : P[b].r + 4.4, i < B.length - 1 ? m : P[b].r + 4.4); });
+    c.forEach(function (b) { perle(b, P[b].r + 3, P[b].r + 3); });
+    L.med = { x: P.med.x, y: P.med.y, a: 0, g: -14.5, d: 14.5, e: 21 };
+    L.croix = { x: P.croix.x, y: P.croix.y + 19, a: 0, g: -41, d: 41, e: 54 };
+    return L;
+  }
+  function scene(z) {
+    if (CH_SC && CH_SC.z === z) return CH_SC;
+    if (CH_SC) { cancelAnimationFrame(CH_SC.raf); if (CH_SC.ro) CH_SC.ro.disconnect(); }
+    var S = CH_SC = { z: z, el: z.querySelector('.ch-scene'), c: z.querySelector('.ch-toile'), halo: z.querySelector('.ch-halo'), P: pieces(), niv: {}, l: null, raf: 0, pret: false };
+    var im = imageChapelet(), pret = function () { if (CH_SC === S) { S.im = im; taille(S); } }, att = 0;
+    if (im.complete && im.naturalWidth) pret(); else im.addEventListener('load', pret);
+    /* la toile suit la taille de sa place ; elle ne se refait qu'une fois
+       le mouvement de la page fini */
+    if (window.ResizeObserver) { S.ro = new ResizeObserver(function () { clearTimeout(att); att = setTimeout(function () { if (CH_SC === S && S.im) taille(S); }, S.pret ? 140 : 0); }); S.ro.observe(S.el); }
+    return S;
+  }
+  /* prépare le dessin à la taille de l'écran : clair, tel qu'on le verra
+     allumé, et sombre, pour la pénombre */
+  function taille(S) {
+    var r = S.el.getBoundingClientRect(), l = Math.min(S.im.naturalWidth, Math.round(r.width * (window.devicePixelRatio || 1))), h = Math.round(l * CH_VUE.h / CH_VUE.l);
+    if (l < 8 || (S.pret && S.c.width === l)) return;
+    S.k = l / CH_VUE.l;
+    var src = S.im, w = S.im.naturalWidth, t, x;
+    /* réduite de moitié en moitié, l'image garde ses veines nettes */
+    while (w > 2 * l) { w = Math.round(w / 2); t = toile(w, Math.round(w * CH_VUE.h / CH_VUE.l)); x = t.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(src, 0, 0, t.width, t.height); src = t; }
+    S.clair = toile(l, h); x = S.clair.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(src, 0, 0, l, h);
+    S.sombre = toile(l, h); x = S.sombre.getContext('2d'); x.drawImage(S.clair, 0, 0); x.globalCompositeOperation = 'source-atop'; x.fillStyle = 'rgba(0,0,0,.6)'; x.fillRect(0, 0, l, h);
+    S.fond = toile(l, h); S.tache = toile(8, 8);
+    S.c.width = l; S.c.height = h; S.pret = true;
+    fond(S); peint(S);
+    S.el.classList.add('prete');
+  }
+  function piece(S, x, b, a) {
+    var p = S.P[b], k = S.k;
+    if (!p || a <= 0) return;
+    x.save();
+    x.setTransform(k, 0, 0, k, -CH_VUE.x * k, -CH_VUE.y * k); x.translate(p.x, p.y); x.rotate(p.a);
+    x.beginPath(); x.rect(p.g, -p.e, p.d - p.g, 2 * p.e); x.clip();
+    x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = Math.min(1, a); x.drawImage(S.clair, 0, 0);
+    x.restore();
+  }
+  /* ce qui ne bouge pas : la pénombre et les pièces déjà posées */
+  function fond(S) {
+    var x = S.fond.getContext('2d'), b;
+    x.clearRect(0, 0, S.fond.width, S.fond.height); x.drawImage(S.sombre, 0, 0);
+    for (b in S.niv) if (!S.niv[b].t0) piece(S, x, b, S.niv[b].v);
+  }
+  function lieu(S, l) { var G = geoChapelet(); return l <= 0 ? [G.cx, G.P.croix.y + 16] : surRoute(l); }
+  /* la lumière va du rayon du grain quitté à celui du grain atteint : large
+     sur la croix, serrée sur une perle */
+  function rayon(b) { return b === 'croix' ? 62 : geoChapelet().P[b].r + (b === 'med' ? 22 : 17); }
+  /* la force de cette lumière : discrète sur la croix, pour que le buis
+     clair du Christ garde son modelé, et mesurée sur les gros grains, dont
+     le noyer tirerait sur l'orange */
+  function force(b) { return b === 'croix' ? .13 : /^[gp]/.test(b) ? .27 : .36; }
+  function peint(S) {
+    var p = lieu(S, S.l || 0), R = S.R || 30, k = S.k, b;
+    S.halo.style.transform = 'translate(' + ((p[0] - CH_VUE.x) / CH_VUE.l * S.el.clientWidth).toFixed(2) + 'px,' + ((p[1] - CH_VUE.y) / CH_VUE.h * S.el.clientHeight).toFixed(2) + 'px) scale(' + (R * S.el.clientWidth / CH_VUE.l / 50).toFixed(4) + ')';
+    if (!S.pret) return;
+    var x = S.c.getContext('2d');
+    x.clearRect(0, 0, S.c.width, S.c.height); x.drawImage(S.fond, 0, 0);
+    for (b in S.niv) if (S.niv[b].t0) piece(S, x, b, S.niv[b].v);
+    /* le bois pris dans la lumière : il s'éclaire et se réchauffe, de moins
+       en moins à mesure qu'on s'en éloigne */
+    var q = R * 1.25 * k, n = Math.ceil(2 * q), X = Math.round((p[0] - CH_VUE.x) * k - q), Y = Math.round((p[1] - CH_VUE.y) * k - q), t = S.tache, y;
+    if (t.width !== n) { t.width = n; t.height = n; }
+    y = t.getContext('2d'); y.globalCompositeOperation = 'source-over'; y.clearRect(0, 0, n, n); y.drawImage(S.clair, -X, -Y);
+    var g = y.createRadialGradient(q, q, 0, q, q, q); g.addColorStop(0, 'rgba(0,0,0,1)'); g.addColorStop(.35, 'rgba(0,0,0,.72)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    y.globalCompositeOperation = 'destination-in'; y.fillStyle = g; y.fillRect(0, 0, n, n);
+    y.globalCompositeOperation = 'source-atop'; y.fillStyle = 'rgba(240,214,150,.2)'; y.fillRect(0, 0, n, n);
+    x.save(); x.globalCompositeOperation = 'lighter'; x.globalAlpha = S.G; x.drawImage(t, X, Y); x.restore();
+  }
+  function allume(z, b, vus) {
+    var S = scene(z), cible = geoChapelet().dist[b], de = S.l, ecart = de == null ? 0 : Math.abs(cible - de), R1 = rayon(b), R0 = S.R || R1, G1 = force(b), G0 = S.R ? S.G : G1, k, n;
+    var net = de == null || ecart > 400 || window.matchMedia('(prefers-reduced-motion: reduce)').matches, duree = Math.min(1000, 420 + ecart * 7), t0 = performance.now();
+    cancelAnimationFrame(S.raf);
+    for (k in S.P) {
+      n = S.niv[k] || (S.niv[k] = { v: 0, t0: 0 }); n.t0 = 0;
+      /* la médaille, traversée par la lumière au début de la première
+         dizaine, en garde une part jusqu'au Salut, ô Reine */
+      var but = vus[k] ? 1 : k === 'med' && vus['d0-0'] ? .42 : 0;
+      if (net) n.v = but;
+      else if (n.v !== but) { n.de = n.v; n.but = but; n.t0 = t0 + (but ? duree * .45 : 0); }
+    }
+    if (S.pret) fond(S);
+    if (net || (!ecart && !S.R)) { S.l = cible; S.R = R1; S.G = G1; peint(S); return; }
     (function pas(now) {
-      var u = Math.min(1, (now - t0) / duree), e = u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
-      pose(de + (cible - de) * e);
-      if (u < 1) CH_LUM.raf = requestAnimationFrame(pas);
+      var u = Math.max(0, Math.min(1, (now - t0) / duree)), e = u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2, reste = u < 1, j, w;
+      S.l = de + (cible - de) * e; S.R = R0 + (R1 - R0) * e; S.G = G0 + (G1 - G0) * e;
+      for (j in S.niv) if (S.niv[j].t0) { w = Math.max(0, Math.min(1, (now - S.niv[j].t0) / 480)); w = w * w * (3 - 2 * w); S.niv[j].v = S.niv[j].de + (S.niv[j].but - S.niv[j].de) * w; if (w < 1) reste = true; }
+      peint(S);
+      if (reste) S.raf = requestAnimationFrame(pas);
+      else { for (j in S.niv) S.niv[j].t0 = 0; if (S.pret) fond(S); }
     })(t0);
   }
   function pasChapelet(z, n) {
@@ -963,8 +978,8 @@
     f.scrollTop = 0;
     if (!ouvre) guideChapelet(f.querySelector('.chv'));
   }
-  /* la page du chapelet : le chapelet en grand, en blanc, au milieu
-     (Emmanuel : « le chapelet doit être en gros blanc »), les séries en
+  /* la page du chapelet : le chapelet en grand, au milieu
+     (Emmanuel : « le chapelet doit être en gros »), les séries en
      quatre mots discrets au-dessus, et dessous la prière à dire ; un
      toucher sur le chapelet ou sur › fait avancer d'un grain. Avec aide,
      la page s'ouvre sur l'explication (aideChapelet). */
@@ -974,7 +989,6 @@
   function ouvreChapelet(aide) {
     var f = fenLecture(), c = f.querySelector('.lect-corps');
     chargeCHP();
-    CH_LUM.l = null;
     try { CHP.texte = localStorage.getItem('lv_chapelet_texte') === '1'; } catch (_) { CHP.texte = false; }
     var k = CHP.serie;
     f.classList.remove('grand');
@@ -984,7 +998,7 @@
     f.querySelector('.lect-vv').textContent = 'aujourd’hui, les mystères ' + serieDuJour();
     var h = '<div class="chv"><div class="ch-ongs" role="tablist" aria-label="Les mystères">';
     SERIES.forEach(function (s) { h += '<button type="button" class="ch-ong' + (s === k ? ' on' : '') + '" role="tab" aria-selected="' + (s === k) + '" data-serie="' + s + '">' + cap(s) + '</button>'; });
-    h += '</div><button type="button" class="ch-chap" aria-label="Grain suivant">' + dessinChapelet() + '</button>'
+    h += '</div><button type="button" class="ch-chap" aria-label="Grain suivant"><span class="ch-scene" style="background-image:url(' + CH_PETIT + ')"><i class="ch-halo" aria-hidden="true"></i><canvas class="ch-toile" aria-hidden="true"></canvas></span></button>'
       + '<div class="chv-bas"><button type="button" class="ch-prec" aria-label="Grain précédent">' + IC_CHEVG + '</button><div class="ch-txt" aria-live="polite"></div><button type="button" class="ch-suiv" aria-label="Grain suivant">' + IC_CHEVD2 + '</button></div>'
       + '</div>';
     h += '<div class="chv-aide-page" hidden><p class="pr-intro">' + esc(CH_INTRO) + '</p>'
@@ -1019,9 +1033,12 @@
      du jour et « Prier le chapelet › » écrit en crème (Emmanuel l'a
      préféré à un bouton) ; tout le bloc se touche */
   function blocChapelet() {
-    return '<button type="button" class="chap lit-chapelet">' + dessinChapelet() + '<span class="chap-t"><span class="chap-jour">Aujourd’hui, les mystères ' + serieDuJour() + '</span>'
+    return '<button type="button" class="chap lit-chapelet"><img class="chap-im" src="' + CH_PETIT + '" width="52" height="94" alt="" decoding="async"><span class="chap-t"><span class="chap-jour">Aujourd’hui, les mystères ' + serieDuJour() + '</span>'
       + '<span class="chap-prier">Prier le chapelet' + IC_CHEVD + '</span></span></button>';
   }
+  ['pointerover', 'touchstart'].forEach(function (n) {
+    Z.addEventListener(n, function (e) { if (!CH_IMG && e.target.closest && e.target.closest('.lit-chapelet')) imageChapelet(); }, { passive: true });
+  });
   function fermeLecture() {
     var f = document.querySelector('.lect-vue');
     if (f) f.classList.remove('on');

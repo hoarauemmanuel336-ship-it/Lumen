@@ -972,7 +972,10 @@ function mainAccueil() {
      Emmanuel) et son lien vers « Nouveautés et projets »
      (racine/nouveautes.html) se tiennent dans le pied, sous le verset :
      voir BETA_PIED. */
-  const js = fs.readFileSync(PAGES + 'accueil.js', 'utf8');
+  /* les deux images du chapelet, faites par fabrication/chapelet/ : leur nom
+     porte leur empreinte, que le script reçoit ici */
+  const image = nom => { const f = fs.readdirSync(RACINE + 'images').filter(x => x.startsWith(nom)); if (f.length !== 1) throw new Error(`racine/images : une seule image « ${nom}… » attendue, ${f.length} trouvée(s)`); return f[0]; };
+  const js = fs.readFileSync(PAGES + 'accueil.js', 'utf8').replace('__CHAPELET_PETIT__', image('chapelet-petit-')).replace('__CHAPELET_GRAND__', image('chapelet-grand-'));
   return `<div class="vue">
     <h1 class="titre-cache">Lumen Veritatis</h1>
     <div class="lit" id="lit" aria-live="polite"></div>
@@ -1407,6 +1410,9 @@ if (fs.existsSync(RACINE + 'memoriser-sw.js')) {
   if (!/__VERSION__/.test(swSrc) || !/__PAN_V__/.test(swSrc)) throw new Error('memoriser-sw.js : marqueurs __VERSION__ / __PAN_V__ absents');
   fs.writeFileSync(`${OUT}/memoriser-sw.js`, swSrc.replace(/__VERSION__/g, SW_V).replace(/__PAN_V__/g, PAN_V)   /* toutes les occurrences : la première est dans un commentaire */);
 }
+/* les images dessinées pour le site (le chapelet), servies telles quelles */
+fs.mkdirSync(`${OUT}/images`, { recursive: true });
+for (const f of fs.readdirSync(RACINE + 'images')) fs.copyFileSync(RACINE + `images/${f}`, `${OUT}/images/${f}`);
 /* les polices, servies par le site lui-même */
 if (fs.existsSync(RACINE + 'polices')) {
   fs.mkdirSync(`${OUT}/polices`, { recursive: true });

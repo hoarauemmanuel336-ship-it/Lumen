@@ -17,7 +17,7 @@
      cache de la Bible porte l'empreinte de son texte : quand une mise en
      ligne change la traduction, l'empreinte change et l'ancien cache part.
    · LE RESTE (scripts dont l'adresse porte la version, outil de connexion,
-     polices, icônes) : l'appareil d'abord, avec une mise à jour discrète
+     polices, icônes, images du site) : l'appareil d'abord, avec une mise à jour discrète
      en arrière-plan ; une nouvelle version change l'adresse, donc rien de
      périmé n'est servi.
 
@@ -61,7 +61,7 @@ function genre(url, req) {
     if (p === '/recherche-fr.js' || p === '/saints/noms.json' || p.indexOf('/liturgie/') === 0 || p === '/manifest.webmanifest' ||
         ((p === '/lumen-app.js' || p === '/bible-panneau.js') && !url.search)) return 'frais';
     if (p.indexOf('/js/') === 0 || p === '/lumen-app.js' || p === '/bible-panneau.js' ||
-        p.indexOf('/icones/') === 0 || p.indexOf('/saints/images/') === 0 || p.indexOf('/polices/') === 0 || p.indexOf('/polices-cours/') === 0) return 'fixe';
+        p.indexOf('/icones/') === 0 || p.indexOf('/images/') === 0 || p.indexOf('/saints/images/') === 0 || p.indexOf('/polices/') === 0 || p.indexOf('/polices-cours/') === 0) return 'fixe';
     return '';
   }
   if (url.host === 'www.gstatic.com' && url.pathname.indexOf('/firebasejs/') === 0) return 'fixe';

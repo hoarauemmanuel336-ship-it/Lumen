@@ -584,8 +584,8 @@ html body .pr-l{margin:0 0 6px;font-family:var(--h-texte);font-size:19px;line-he
 html body .pr-m{display:inline-block;width:1.6em;text-indent:0;color:var(--h-or)}
 html body .pr-ave{margin:14px 0 22px;font-family:var(--h-texte);font-style:italic;font-size:17px;line-height:1.6;color:var(--h-t2)}
 html body .pr-or{margin:22px 0 0;font-family:var(--h-texte);font-size:18px;line-height:1.6;color:var(--h-t1)}
-/* le chapelet en pleine page : le chapelet en grand, en blanc, au milieu
-   (Emmanuel : « le chapelet doit être en gros blanc », « des choses plus
+/* le chapelet en pleine page : le chapelet en grand, au milieu
+   (Emmanuel : « le chapelet doit être en gros », « des choses plus
    subtiles »), les séries en quatre mots discrets au-dessus, et dessous,
    entre ‹ et ›, où l'on est et la prière à dire ; toucher son nom en
    montre le texte. L'explication (ouverte par le « i » du bloc de
@@ -604,23 +604,21 @@ html body .ch-ongs{display:flex;justify-content:center;gap:26px;margin:0 0 18px}
 html body .ch-ong{padding:6px 0;border:0;background:none;font-family:var(--h-ui);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--h-t3);cursor:pointer;transition:color .25s}
 html body .ch-ong:is(:hover,:focus-visible){color:var(--h-t1);outline:none}
 html body .ch-ong.on{color:#fff}
-html body .ch-dessin{display:block;width:100%;height:auto;overflow:visible}
-html body .ch-fil{fill:none;stroke:#9a8259;stroke-opacity:.75;stroke-width:.7}
-html body .ch-anneau{fill:none;stroke:#a88f62;stroke-opacity:.85;stroke-width:.75}
-html body .ch-anneau2{fill:none;stroke:#a88f62;stroke-width:1}
-html body :is(.ch-perle,.ch-lobe){stroke:#2a1606;stroke-opacity:.55;stroke-width:.5}
-html body .ch-bois{stroke:#24130a;stroke-opacity:.6;stroke-width:.5}
-html body .ch-veine{fill:none;stroke:#3a1d08;stroke-opacity:.32;stroke-width:.45;stroke-linecap:round}
-html body .ch-rebord{fill:none;stroke:#2e1a08;stroke-opacity:.55;stroke-width:.8}
-html body .ch-relief{fill:none;stroke:#2a1606;stroke-opacity:.8;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
-html body .ch-ecriteau{fill:#c79a62;stroke:#3a210a;stroke-opacity:.6;stroke-width:.4}
-html body .ch-christ{stroke:#4a2d10;stroke-opacity:.6;stroke-width:.45;stroke-linejoin:round}
-/* les grains qui restent à prier sont dans la pénombre ; ceux qu'on a
-   priés retrouvent leur bois ; le grain où l'on prie a, en plus, la lueur
-   crème qui glisse le long du fil */
-html body .ch-g{opacity:.42;transition:opacity .5s ease}
-html body .ch-g:is(.vu,.ici){opacity:1}
-html body .ch-lum{fill:#e6c98f;opacity:.75}
+/* le dessin garde les proportions de son image (CH_VUE, pages/accueil.js).
+   Tant que la grande image n'est pas là, la petite tient sa place, dans la
+   pénombre ; la toile paraît ensuite d'un fondu */
+html body .ch-scene{position:relative;display:block;aspect-ratio:320/576;background:center/100% 100% no-repeat}
+html body .ch-scene::before{content:"";position:absolute;inset:0;background:#000;opacity:.6}
+html body .ch-scene.prete{background-image:none!important}
+html body .ch-scene.prete::before{display:none}
+html body .ch-toile{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+html body .ch-scene.prete .ch-toile{opacity:1;animation:ch-parait .7s ease}
+@keyframes ch-parait{from{opacity:.25}}
+/* le halo de la lumière, sous le dessin : pages/accueil.js le place et lui
+   donne son rayon ; il respire lentement, comme une veilleuse */
+html body .ch-halo{position:absolute;left:-50px;top:-50px;width:100px;height:100px;transform-origin:50px 50px;pointer-events:none}
+html body .ch-halo::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle closest-side,rgba(255,214,150,.8),rgba(240,190,118,.42) 34%,rgba(214,160,90,.14) 64%,rgba(200,145,75,0));animation:ch-souffle 5.5s ease-in-out infinite}
+@keyframes ch-souffle{50%{opacity:.62;transform:scale(1.07)}}
 html body .ch-chap{display:block;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 html body .ch-chap:focus-visible{outline:none}
 html body .chv-bas{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:start;gap:8px;margin:26px auto 0;max-width:560px}
@@ -654,7 +652,7 @@ html body .chv-aide-page .ch-pt:first-of-type{margin-top:4px}
 html body .chap-i{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;margin:-6px 0 -6px 4px;padding:0;border:0;background:none;color:var(--h-t2);vertical-align:middle;cursor:pointer;transition:color .25s}
 html body .chap-i .ic-info{width:14px;height:14px}
 html body .chap-i:is(:hover,:focus-visible){color:#fff;outline:none}
-@media(prefers-reduced-motion:reduce){html body .ch-g{transition:none}}
+@media(prefers-reduced-motion:reduce){html body .ch-halo::before,html body .ch-scene.prete .ch-toile{animation:none}}
 /* la page du chapelet tient tout entière dans l'écran, sans jamais défiler
    (Emmanuel : que « tout le chapelet et le texte » restent visibles et que
    « ça ne fasse pas monter et descendre la page ») : le chapelet prend la
@@ -668,7 +666,7 @@ html body .lect-vue.chapelet:not(.aide) .lect-corps{flex:1;min-height:0;display:
 html body .lect-vue.chapelet:not(.aide) .chv:not([hidden]){flex:1;min-height:0;display:flex;flex-direction:column}
 html body .chv .ch-ongs{flex:none}
 html body .chv .ch-chap{flex:1 1 0;min-height:110px;width:100%;display:flex;justify-content:center;align-items:center}
-html body .chv .ch-chap .ch-dessin{width:auto;height:100%;max-width:100%;aspect-ratio:400/600}
+html body .chv .ch-scene{height:100%;max-width:100%}
 html body .chv .chv-bas{flex:0 0 clamp(200px,40%,310px);min-height:0;margin-top:14px;width:100%;transition:flex-basis .35s ease}
 html body .chv.texte .chv-bas{flex-basis:60%}
 @media(min-width:721px) and (max-height:780px){html body .chv .chv-bas{flex-basis:51%}}
@@ -713,16 +711,10 @@ html body .ch-pr{margin:0;font-family:var(--h-texte);font-size:17px;line-height:
   html body .ch-nom{font-size:22px}
 }
 /* le chapelet sur l'accueil : un petit bloc sous « Aujourd'hui dans
-   l'Église », le dessin en petit (grains pleins, traits fins qui gardent
-   leur épaisseur), les mystères du jour et « Prier le chapelet › » en
+   l'Église », le dessin en petit, les mystères du jour et « Prier le chapelet › » en
    crème, qui s'allume en blanc au survol */
 html body .chap{display:grid;grid-template-columns:62px minmax(0,1fr);gap:18px;align-items:center;width:100%;padding:0;border:0;background:none;font:inherit;text-align:left;color:inherit;cursor:pointer}
-html body .chap .ch-dessin{width:58px}
-html body .chap .ch-lum{display:none}
-html body .chap :is(.ch-fil,.ch-g,.ch-croix){vector-effect:non-scaling-stroke}
-html body .chap .ch-g{opacity:1}
-html body .chap :is(.ch-fil,.ch-anneau,.ch-anneau2){vector-effect:non-scaling-stroke}
-html body .chap .ch-dessin{width:62px}
+html body .chap-im{display:block;width:52px;height:94px;margin:0 auto}
 html body .chap-jour{display:block;margin:0 0 6px;font-family:var(--h-titre);font-size:23px;line-height:1.2;color:#fff}
 html body .chap-prier{display:inline-flex;align-items:center;gap:4px;margin-top:2px;font-family:var(--h-ui);font-size:16.5px;font-weight:500;color:var(--h-or);transition:color .25s}
 html body .chap-prier .ic-chev{width:15px;height:15px;color:var(--h-or);transition:color .25s}
