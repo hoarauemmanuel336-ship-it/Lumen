@@ -9,15 +9,20 @@
 html body :is(.st,.vs) sup{font-size:.62em;line-height:0}
 
 /* ── LA LISTE ──
-   Sur ordinateur, les époques en tête, puis le saint du jour à gauche, qui
-   reste en vue, et à droite les saints de l'époque choisie. Sur page étroite
+   Sur ordinateur, les époques en tête, puis le saint du jour à gauche et, à
+   sa droite, les saints de l'époque choisie ; passé le saint du jour, la
+   liste prend toute la largeur, sur deux colonnes, sans laisser de vide à
+   gauche (Emmanuel : « ça fait une grande liste décalée à droite avec des
+   espaces vides »). Le saint du jour est un flottant de la largeur d'une
+   colonne : les lignes se rangent d'elles-mêmes à côté, puis dessous, quelle
+   que soit la longueur de la notice. Sur page étroite
    et téléphone, le saint du jour, puis l'époque entre ‹ et ›. La page
    commence sans titre à l'écran, la barre du haut disant déjà « Saints »
    (Emmanuel) : le titre reste pour les lecteurs d'écran et les moteurs.
    Pas de champ de recherche non plus : la loupe de la barre du haut trouve
    les saints (Emmanuel). */
-html body .st{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:72px;align-items:start;max-width:1136px;margin:0 auto;padding:30px 0 24px;font-family:var(--h-ui)}
-html body .st-epoques{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin:0 0 40px;border-bottom:1px solid var(--h-l2)}
+html body .st{--ec:64px;display:flow-root;overflow-x:clip;max-width:1136px;margin:0 auto;padding:30px 0 24px;font-family:var(--h-ui)}
+html body .st-epoques{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin:0 0 40px;border-bottom:1px solid var(--h-l2)}
 html body .st-epoques button{min-height:48px;margin:0 0 -1px;padding:0;border:0;border-bottom:1px solid transparent;border-radius:0;background:none;font-family:var(--h-ui);font-size:19px;color:var(--h-t2);cursor:pointer;transition:color .25s}
 html body .st-epoques button:is(:hover,:focus-visible){color:#fff;outline:none}
 html body .st-epoques button[aria-pressed=true]{color:var(--h-or);border-bottom-color:var(--h-or)}
@@ -26,9 +31,7 @@ html body .st-tour{display:none}
 
 /* le saint du jour garde dès le départ la place de sa notice repliée :
    rien ne saute quand elle arrive du serveur */
-html body .st-jour{grid-column:1;grid-row:2;position:sticky;top:92px;min-height:740px}
-/* une notice dépliée, plus haute que l'écran, défile avec la page */
-html body .st-jour:has(.st-j:not(.replie)){position:static}
+html body .st-jour{float:left;width:calc(50% - var(--ec)/2);margin:0 var(--ec) 8px 0;min-height:740px}
 html body .st-etiq{margin:0 0 16px;font-size:15px;line-height:1.2;letter-spacing:.16em;text-transform:uppercase;color:var(--h-or)}
 /* plusieurs saints le même jour : leurs noms, pour passer de l'un à l'autre */
 html body .st-noms{display:flex;flex-wrap:wrap;gap:0 22px;margin:-8px 0 8px}
@@ -49,11 +52,11 @@ html body .st-j.replie .st-credit{display:none}
 html body .st-credit a{color:inherit;text-decoration:none}
 html body .st-credit a:hover{color:var(--h-t2)}
 
-html body .st-liste{grid-column:2;grid-row:2;min-width:0}
 /* l'époque affichée se lit déjà dans les choix : son titre reste pour les
    lecteurs d'écran et les moteurs */
 html body .st-epoque h2{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-html body .st-epoque ul{margin:0;padding:0;list-style:none}
+html body .st-epoque ul{margin:0 calc(-1*var(--ec)) 0 0;padding:0;list-style:none}
+html body .st-epoque li{display:inline-block;vertical-align:top;box-sizing:border-box;width:calc(50% - var(--ec));margin-right:calc(var(--ec) - .5px)}
 html body .st-l{display:grid;grid-template-columns:minmax(0,1fr) 60px;gap:18px;align-items:center;min-height:94px;box-sizing:border-box;padding:9px 0;border-bottom:1px solid var(--h-l1);color:inherit;text-decoration:none}
 html body .st-l img{display:block;width:60px;height:74px;object-fit:cover}
 html body .st-l-nom{display:block;font-family:var(--h-titre);font-weight:500;font-size:26px;line-height:1.15;color:#fff;transition:color .25s}
@@ -65,7 +68,9 @@ html body .st-l-q{display:block;margin-top:3px;font-size:calc(16px*var(--lvz,1))
 @media(max-width:900px){
   html body .st{display:block;padding:20px 0 8px}
   html body .st-epoques{display:none}
-  html body .st-jour{position:static;min-height:222px}
+  html body .st-jour{float:none;width:auto;margin:0;min-height:222px}
+  html body .st-epoque ul{margin:0}
+  html body .st-epoque li{display:block;width:auto;margin:0}
   html body .st-tour{display:flex;align-items:center;margin:20px 0 4px}
   html body .st-tour button{flex:none;width:44px;height:58px;padding:0;border:0;background:none;font-family:var(--h-ui);font-size:26px;color:var(--h-or);text-align:left;cursor:pointer}
   html body .st-tour button:last-child{text-align:right}
