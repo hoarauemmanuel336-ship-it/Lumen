@@ -472,8 +472,8 @@
   }
  },
  "11-inspiration-verite-et-canon.html": {
-  "taille": 4018697,
-  "empreinte": "a21698947473c20d0b2d97a060e0782449a442bdcdfae3ae5236c0318b1244aa",
+  "taille": 4018476,
+  "empreinte": "23ae56be51296cf3b9e02ebc5d1aed7698d0ae736cfc8b71e4ee0743745fc683",
   "cours": {
    "l": "L’inspiration de l’Écriture",
    "v": "La vérité de l’Écriture",
@@ -500,8 +500,8 @@
   }
  },
  "12-interpreter-l-ecriture.html": {
-  "taille": 4265889,
-  "empreinte": "ecd322747618e89e268b2ec0f9f7bbe8b1bc3c60ef69a642485d3b42b6b1ab60",
+  "taille": 4265831,
+  "empreinte": "000f9df35221abdbfe2c18cb65119b04feade85a52c78bf19dc2badf866b3013",
   "cours": {
    "l": "Le sens littéral",
    "s": "Les sens spirituels",
@@ -528,8 +528,8 @@
   }
  },
  "13-l-histoire-d-israel.html": {
-  "taille": 5322206,
-  "empreinte": "3c5b303373aa83a9941e23d03b3c2e71e05bb0a02dcbce087180ef1e24241a57",
+  "taille": 5322213,
+  "empreinte": "ba9ee763307d0ad1df2d4e7510c2b49379086ab215104643f0eaef8129b8b869",
   "cours": {
    "l": "Les sources de l’histoire d’Israël",
    "p": "Les patriarches",
@@ -558,8 +558,8 @@
   }
  },
  "14-le-pentateuque.html": {
-  "taille": 4767048,
-  "empreinte": "3f09f4d57b32da303c329eee28385734f024abf8c63512cc247de0e731f32698",
+  "taille": 4767293,
+  "empreinte": "8745b9105983f74b3e564189357fc625ace6525d9cac0ae62c1ae360423cf2c7",
   "cours": {
    "l": "Le Pentateuque, un ensemble",
    "g": "Genèse 1-11 : les origines",
@@ -582,8 +582,8 @@
   }
  },
  "15-les-livres-historiques.html": {
-  "taille": 6403833,
-  "empreinte": "7b666ea10b43d6744126779adc963decfc0f18c7d8113c6b414c4175bceafa30",
+  "taille": 6403889,
+  "empreinte": "c22b06e6463a5248df7de8b0581474ab58bc64ce1664fb78368ab8cc5ed984ba",
   "cours": {
    "l": "Les livres historiques, un ensemble",
    "j": "Le livre de Josué",
@@ -616,8 +616,8 @@
   }
  },
  "16-les-livres-sapientiaux-et-poetiques.html": {
-  "taille": 4904941,
-  "empreinte": "be1009c3ba71a903f765ad649534483e3cf309d315e114e4129258a63125862a",
+  "taille": 4904408,
+  "empreinte": "e3762143f66e2a3b377b361fc6ab833cba7fe2327e5e53a27b0d2f6025a68f31",
   "cours": {
    "l": "La sagesse biblique",
    "j": "Le livre de Job",
@@ -642,8 +642,8 @@
   }
  },
  "17-les-prophetes.html": {
-  "taille": 8458567,
-  "empreinte": "334335626f7b4f4d4c602bb56d64498a61c5a60e6985dbc3514522177a735b33",
+  "taille": 8458017,
+  "empreinte": "5bd6b1dd16cbc6d67d93f18ed8040c7509898dfdcbe962c9828107097d2faa1f",
   "cours": {
    "l": "Le prophétisme biblique",
    "i": "Isaïe 1-39 : le prophète de Jérusalem",
@@ -694,8 +694,8 @@
   }
  },
  "18-les-evangiles.html": {
-  "taille": 4888948,
-  "empreinte": "8cacb33cde937ec526b17f002011ddbc679c4eebe3338a6e424e16a9505627fc",
+  "taille": 4889085,
+  "empreinte": "b3e768515935de70d8368486bcfd3cf0f458f8b11805b8636dd76a4ae850348e",
   "cours": {
    "l": "La formation des Évangiles",
    "q": "La question synoptique",
@@ -716,8 +716,8 @@
   }
  },
  "19-les-actes-et-saint-paul.html": {
-  "taille": 6721777,
-  "empreinte": "301c9287d5a848f1750183fddef174497c11a2e5f06010ff9db9e44e961be107",
+  "taille": 6721179,
+  "empreinte": "ef09cd90af9d3f569a3cec4ab4ac2d9bf3de84e9d599569ef058b098dacd595f",
   "cours": {
    "l": "Les Actes des Apôtres",
    "v": "La vie et les voyages de saint Paul",
@@ -750,8 +750,8 @@
   }
  },
  "20-hebreux-les-epitres-catholiques-et-l-apocalypse.html": {
-  "taille": 4343536,
-  "empreinte": "6c3e2038c9754c6a57841e73a15a76a918d3d2043d4525657cc55c652bdda150",
+  "taille": 4343222,
+  "empreinte": "d595718c1d23d559e39b0ef312c228f97eb142a650d533689c4e5948350010b6",
   "cours": {
    "l": "L’épître aux Hébreux",
    "e": "L’épître de Jacques",
