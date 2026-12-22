@@ -138,89 +138,143 @@
   }
   /* ── SUR TÉLÉPHONE, LA BARRE DU HAUT D'UN COURS EST DESSINÉE HORS DU COURS ──
      Dans un cadre que la page fait défiler, rien ne peut rester collé en
-     haut de l'écran sans retard. La barre du haut d'un cours vit donc dans
-     un petit cadre à elle, fixé en haut de la page (Emmanuel : « la laisser
-     toujours visible ») : il porte les mêmes styles que le cours, la même
-     barre et le même script du chevron (BARRE_COURS), si bien qu'elle a la
-     même allure et le même geste ; des polices du cours, il n'emporte que
-     celles de la barre, dans ses graisses (le libellé en EB Garamond 500,
-     le nom du cours et « Sommaire » en JetBrains Mono 400 et 700), pour
-     rester léger. Le cours garde la sienne, invisible, à sa
-     place en tête de leçon : elle tient la hauteur et le moteur continue
-     de s'y fier ; elle dit à la page ce qu'elle affiche (lvBarreEtat), que
-     la page redit au petit cadre. Elle garde sa hauteur même quand la
-     barre est rangée : ranger ou ressortir la barre ne déplace pas le
-     texte qu'on lit. « Sommaire » touché là-haut ouvre le sommaire du
-     cours (lvBarreSom), sous lequel la barre s'efface. Le petit cadre a
-     la hauteur de sa barre, qu'il dit (lvBarreH) : rangée, elle ne couvre
-     pas le texte d'une bande qui ne se toucherait pas. Il ne la dit
-     qu'une fois le mouvement fini : un cadre qu'on redimensionne à chaque
-     image dérange, sur téléphone, le retournement du chevron, qui semble
-     alors faire un tour entier. Pour ressortir, il prend d'abord toute sa
-     hauteur, que la barre vient remplir. */
+     haut de l'écran sans retard. La barre du haut d'un cours est donc
+     dessinée dans la page elle-même, fixée en haut (Emmanuel : « la laisser
+     toujours visible »), comme la barre du haut du site : c'est là que le
+     téléphone l'anime sans à-coup (dans un petit cadre à part, il ne lui
+     donnait que quelques images par seconde : le fondu du texte ne se
+     voyait plus et le chevron semblait faire un tour entier).
+     Elle vit dans un arbre à part de la page (shadow DOM), qui reçoit les
+     styles mêmes du cours : elle a donc l'allure de la barre du cours sans
+     que ces styles touchent la page ni que ceux de la page la touchent.
+     Trois ajustements les font valoir là : ce qui visait la racine du
+     document (« :root », « html ») vise l'hôte, ce qui visait « body » vise
+     l'enveloppe .lv-b, et les polices de la barre (EB Garamond 500,
+     JetBrains Mono 400 et 700), qu'un arbre à part ne peut pas déclarer,
+     sont déclarées dans la page sous un nom à elles, pour ne pas se mêler
+     à celles du site. Le geste du chevron est celui de lvBarreGeste.
+     Le cours garde sa propre barre, invisible, à sa place en tête de
+     leçon : elle tient la hauteur et le moteur continue de s'y fier ; elle
+     garde cette hauteur même quand la barre est rangée, si bien que ranger
+     ou ressortir la barre ne déplace pas le texte qu'on lit. Elle dit à la
+     page ce qu'elle affiche (lvBarreEtat) en texte seul, que la page
+     recompose elle-même : rien de ce que dit le cadre isolé n'entre tel
+     quel dans la page. « Sommaire » touché là-haut ouvre le sommaire du
+     cours (lvBarreSomOuvre), sous lequel la barre s'efface. */
   const BARRE_DEHORS='<style id="lv-bd">#barre{position:relative!important;visibility:hidden!important}html[data-lv-rangee] #barre .bh{height:52px!important}</style>'
     +'<scr'+'ipt>(function(){var D=document,prevu=0;'
-    +'function dit(){prevu=0;var b=D.querySelector("header#barre");if(!b)return;var c=b.querySelector(".bh-cours"),p=b.querySelector(".bh-page"),s=b.querySelector(".bh-som");'
-    +'try{parent.postMessage({lvBarreEtat:{c:c?c.textContent:"",p:p?p.innerHTML:"",ps:p?(p.getAttribute("style")||""):"",s:b.getAttribute("style")||"",sc:s?s.className:""}},"*");}catch(e){}}'
+    +'function dit(){prevu=0;var b=D.querySelector("header#barre");if(!b)return;var c=b.querySelector(".bh-cours"),p=b.querySelector(".bh-page"),l=p&&p.querySelector("span:not(.carre)"),m=[];'
+    +'if(l)[].forEach.call(l.childNodes,function(n){if(n.nodeType===3)m.push(["",n.nodeValue]);else if(n.nodeType===1)m.push([n.tagName.toLowerCase(),n.textContent]);});'
+    +'try{parent.postMessage({lvBarreEtat:{c:c?c.textContent:"",p:m,carre:!!(p&&p.querySelector(".carre")),sale:!!D.querySelector(".sale #barre")}},"*");}catch(e){}}'
     +'function plan(){if(!prevu)prevu=setTimeout(dit,0);}'
-    +'function pose(){var b=D.querySelector("header#barre .bh");if(!b)return false;new MutationObserver(plan).observe(b.parentNode,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["style","class"]});dit();return true;}'
+    +'function pose(){var b=D.querySelector("header#barre .bh");if(!b)return false;new MutationObserver(plan).observe(b.parentNode,{childList:true,subtree:true,characterData:true});'
+    +'var o=new MutationObserver(plan);o.observe(D.documentElement,{attributes:true,attributeFilter:["class"]});if(D.body)o.observe(D.body,{attributes:true,attributeFilter:["class"]});dit();return true;}'
     +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(D.documentElement,{childList:true,subtree:true});}'
     +'window.addEventListener("message",function(e){if(e.source!==parent||!e.data||!e.data.lvBarreSomOuvre)return;var b=D.querySelector("header#barre .bh-som");if(b)b.click();});'
     +'})();</scr'+'ipt>';
-  const BARRE_DEHORS_JS='<scr'+'ipt>(function(){var D=document,H=D.documentElement,B=D.querySelector("header#barre"),plein=0,ouvre=false,t=0,t2=0;'
-    +'function haut(){return Math.ceil(B.getBoundingClientRect().height);}'
-    +'function dit(){var h=haut();if(!H.hasAttribute("data-lv-rangee")&&h>plein)plein=h;try{parent.postMessage({lvBarreH:h},"*");}catch(e){}}'
-    +'function grand(){if(!H.hasAttribute("data-lv-rangee"))return;var h=plein||(52+(parseFloat(getComputedStyle(B).paddingTop)||0));ouvre=true;try{parent.postMessage({lvBarreH:h},"*");}catch(e){}clearTimeout(t2);t2=setTimeout(function(){ouvre=false;dit();},700);}'
-    +'D.addEventListener("pointerdown",function(e){if(e.target.closest&&e.target.closest(".lv-pg"))grand();},true);'
-    +'D.addEventListener("click",function(e){var c=e.target.closest?e.target:null;if(!c)return;if(c.closest(".lv-pg")){grand();return;}'
-    +'if(c.closest(".bh-som")){try{parent.postMessage({lvBarreSom:1},"*");}catch(x){}}},true);'
-    +'window.addEventListener("message",function(e){if(e.source!==parent||!e.data)return;var s=e.data.lvBarreEtat;if(!s)return;'
-    +'var c=B.querySelector(".bh-cours"),p=B.querySelector(".bh-page"),m=B.querySelector(".bh-som");'
-    +'if(c)c.textContent=s.c||"";if(p){p.innerHTML=s.p||"";if(s.ps)p.setAttribute("style",s.ps);else p.removeAttribute("style");}'
-    +'if(s.s)B.setAttribute("style",s.s);else B.removeAttribute("style");if(m&&typeof s.sc==="string")m.className=s.sc;});'
-    +'if(window.ResizeObserver)new ResizeObserver(function(){if(ouvre)return;clearTimeout(t);t=setTimeout(dit,280);}).observe(B);'
-    +'window.addEventListener("resize",function(){plein=0;});'
-    +'dit();try{parent.postMessage({lvBarrePret:1},"*");}catch(e){}'
-    +'})();</scr'+'ipt>';
-  function poseBarreDehors(f,doc){
-    const styles=(doc.match(/<style\b[^>]*>[\s\S]*?<\/style>/gi)||[]).filter(s=>!/^<style[^>]*\bid="lv-(?:pol|bd)"/i.test(s)).join('')
-      .replace(/@font-face\s*\{[^}]*\}/g,m=>(/EB Garamond/i.test(m)&&/font-weight:\s*500\b/.test(m))||(/JetBrains Mono/i.test(m)&&/font-weight:\s*(?:400|700)\b/.test(m))?m:'');
-    const b=document.createElement('iframe');
-    b.className='lv-barre-f';
-    b.setAttribute('sandbox','allow-scripts');
-    b.setAttribute('referrerpolicy','no-referrer');
-    b.setAttribute('title','Barre du cours');
-    b.srcdoc='<!doctype html><html lang="fr"'+(BARRE_RANGEE()?' data-lv-rangee=""':'')+'><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-      +styles+'<style>html,body{margin:0!important;padding:0!important;background:transparent!important;overflow:hidden!important;height:auto!important;min-height:0!important}'
-      +'#barre{position:static!important}</style></head><body>'
-      +'<header id="barre"><div class="bh"><span class="bh-cours"></span><span class="bh-page"></span><button type="button" class="bh-som" aria-label="Ouvrir le sommaire">Sommaire<span class="pt"></span></button></div></header>'
-      +BARRE_COURS.slice(BARRE_COURS.indexOf('<scr'))+BARRE_DEHORS_JS+'</body></html>';
-    b._de=f; f._barre=b;
+  /* les polices de la barre, déclarées dans la page sous leur propre nom,
+     une fois par fichier de police */
+  const POLICES_BARRE={feuille:null,vues:new Set()};
+  function policesBarre(doc){
+    let neuf='';
+    (doc.match(/@font-face\s*\{[^}]*\}/g)||[]).forEach(m=>{
+      const g=/EB Garamond/i.test(m)&&/font-weight:\s*500\b/.test(m), mo=/JetBrains Mono/i.test(m)&&/font-weight:\s*(?:400|700)\b/.test(m);
+      if(!g&&!mo)return;
+      let r=m.replace(/font-family:\s*(?:"[^"]*"|'[^']*'|[^;}]+)/i,'font-family:"'+(g?'LV Barre Garamond':'LV Barre Mono')+'"');
+      r=/font-display:/i.test(r)?r.replace(/font-display:\s*[a-z]+/i,'font-display:block'):r.replace(/\}\s*$/,';font-display:block}');
+      if(!POLICES_BARRE.vues.has(r)){POLICES_BARRE.vues.add(r);neuf+=r;}
+    });
+    if(!neuf)return;
+    if(!POLICES_BARRE.feuille){POLICES_BARRE.feuille=document.createElement('style');document.head.appendChild(POLICES_BARRE.feuille);}
+    POLICES_BARRE.feuille.appendChild(document.createTextNode(neuf));
+  }
+  /* les styles du cours, tournés vers l'arbre de la barre */
+  function versHote(regles){
+    for(const r of regles){
+      if(r.cssRules&&r.cssRules.length&&r.type!==1){versHote(r.cssRules);continue;}
+      if(r.type!==1||!r.selectorText)continue;
+      const t=r.selectorText, n=t.replace(/:root\b/g,':host')
+        .replace(/(^|[\s,>+~])html\[data-lv-rangee\]/g,'$1:host([data-lv-rangee])')
+        .replace(/(^|[\s,>+~])html(?![\w-])/g,'$1:host')
+        .replace(/(^|[\s,>+~])body(?![\w-])/g,'$1.lv-b');
+      if(n!==t){try{r.selectorText=n;}catch(_){}}
+    }
+  }
+  /* doc : le document du cours, d'où viennent les styles ; docPolices : le
+     même avant que ses polices y soient écrites, où elles ont leur adresse */
+  function poseBarreDehors(f,doc,docPolices){
+    policesBarre(docPolices||doc);
+    const b=document.createElement('div');
+    b.className='lv-barre-p';
+    if(BARRE_RANGEE())b.setAttribute('data-lv-rangee','');
+    const R=b.attachShadow({mode:'open'});
+    const feuille=t=>{const st=document.createElement('style');st.textContent=t;R.appendChild(st);return st;};
+    /* l'enveloppe repart de zéro (rien de la page ne s'y hérite, sauf d'être
+       cachée ou insensible au toucher avec son hôte), puis reçoit ce que le
+       cours donne à « body » */
+    feuille('.lv-b{all:initial;display:block;visibility:inherit;pointer-events:inherit}');
+    b._feuilles=(doc.match(/<style\b[^>]*>[\s\S]*?<\/style>/gi)||[]).filter(t=>!/^<style[^>]*\bid="lv-(?:pol|bd)"/i.test(t))
+      .map(t=>feuille(t.replace(/^<style\b[^>]*>/i,'').replace(/<\/style>$/i,'').replace(/@font-face\s*\{[^}]*\}/g,'')));
+    feuille(':host{--fi:"LV Barre Garamond","EB Garamond",Georgia,serif!important;--fm:"LV Barre Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace!important;'
+      +'position:fixed!important;top:0!important;left:0!important;right:0!important;bottom:auto!important;width:auto!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;'
+      +'background:transparent!important;overflow:visible!important;transform:none!important;zoom:1!important;z-index:200!important;display:block!important}'
+      +'.lv-b{margin:0!important;padding:0!important;height:auto!important;min-height:0!important;background:transparent!important;overflow:visible!important;position:static!important}'
+      +'#barre{position:static!important}');
+    const corps=document.createElement('div'); corps.className='lv-b';
+    corps.innerHTML='<header id="barre"><div class="bh"><span class="bh-cours"></span><span class="bh-page"></span><button type="button" class="bh-som" aria-label="Ouvrir le sommaire">Sommaire<span class="pt"></span></button></div></header>';
+    R.appendChild(corps);
+    b._de=f; b._R=R; f._barre=b;
     return b;
+  }
+  /* une fois la barre dans la page : ses styles se tournent vers elle, son
+     chevron et son bouton prennent vie, ses polices se chargent */
+  function animeBarreDehors(b){
+    b._feuilles.forEach(st=>{try{if(st.sheet)versHote(st.sheet.cssRules);}catch(_){}});
+    b._regle=lvBarreGeste(b._R,b,r=>{
+      try{localStorage.setItem('lv_barre_cours',r?'1':'0');}catch(_){}
+      document.querySelectorAll('iframe').forEach(c=>{try{c.contentWindow.postMessage({lvBarre:r?1:0},'*');}catch(_){}});
+      document.querySelectorAll('.lv-barre-p').forEach(x=>{if(x!==b&&x._regle)x._regle(r);});
+    },null);
+    b._R.querySelector('.bh-som').addEventListener('click',()=>{try{b._de.contentWindow.postMessage({lvBarreSomOuvre:1},'*');}catch(_){}});
+    const pretes=()=>{if(b._polices)return;b._polices=true;caleBarres();};
+    try{Promise.all([document.fonts.load('500 12px "LV Barre Garamond"','Leçon é'),document.fonts.load('700 11px "LV Barre Mono"','SOMMAIRE')]).then(pretes,pretes);}catch(_){pretes();}
+    setTimeout(pretes,3000);
+    if(b._de._barreEtat)poseEtatBarre(b,b._de._barreEtat);
+  }
+  /* ce que la barre affiche, recomposé ici à partir de texte seul */
+  const BALISES_BARRE={i:1,em:1,b:1,strong:1,sup:1,sub:1};
+  function poseEtatBarre(b,s){
+    const R=b._R, c=R.querySelector('.bh-cours'), p=R.querySelector('.bh-page');
+    if(c)c.textContent=String(s.c||'').slice(0,300);
+    if(p){
+      p.textContent='';
+      if(s.carre){const k=document.createElement('span');k.className='carre';p.appendChild(k);}
+      const l=document.createElement('span');
+      (Array.isArray(s.p)?s.p:[]).slice(0,40).forEach(m=>{
+        if(!Array.isArray(m)||m[0]==='script'||m[0]==='style')return;
+        const t=String(m[1]||'').slice(0,300), n=BALISES_BARRE[m[0]]?document.createElement(m[0]):null;
+        if(n){n.textContent=t;l.appendChild(n);}else l.appendChild(document.createTextNode(t));
+      });
+      p.appendChild(l);
+    }
+    R.querySelector('.lv-b').classList.toggle('sale',!!s.sale);
+    b._etat=true;
   }
   /* la barre du cours visible paraît, les autres se cachent ; celle d'un
      cours refermé s'en va avec lui */
   function caleBarres(){
-    document.querySelectorAll('iframe.lv-barre-f').forEach(b=>{
+    document.querySelectorAll('.lv-barre-p').forEach(b=>{
       if(!b._de||!b._de.isConnected){b.remove();return;}
       const e=vueDe(b._de);
-      b.classList.toggle('on',b._de===vueActive&&!!b._pret);
+      b.classList.toggle('on',b._de===vueActive&&!!b._etat&&!!b._polices);
       b.classList.toggle('sous',!!(e&&e.fige));
     });
   }
   function messageBarre(source,d){
-    if('lvBarreEtat' in d){
-      const f=[...document.querySelectorAll('iframe.res-plein')].find(c=>c.contentWindow===source);
-      if(!f||!d.lvBarreEtat||typeof d.lvBarreEtat!=='object')return;
-      f._barreEtat=d.lvBarreEtat;
-      if(f._barre&&f._barre._charge){try{f._barre.contentWindow.postMessage({lvBarreEtat:f._barreEtat},'*');}catch(_){} if(!f._barre._pret){f._barre._pret=true;caleBarres();}}
-      return;
-    }
-    const b=[...document.querySelectorAll('iframe.lv-barre-f')].find(c=>c.contentWindow===source);
-    if(!b||!b._de)return;
-    if(d.lvBarrePret){b._charge=true; if(b._de._barreEtat){try{b.contentWindow.postMessage({lvBarreEtat:b._de._barreEtat},'*');}catch(_){} b._pret=true;caleBarres();} return;}
-    if(typeof d.lvBarreH==='number'){ if(d.lvBarreH>0)b.style.height=Math.round(d.lvBarreH)+'px'; return; }
-    if(d.lvBarreSom){try{b._de.contentWindow.postMessage({lvBarreSomOuvre:1},'*');}catch(_){} }
+    const f=[...document.querySelectorAll('iframe.res-plein')].find(c=>c.contentWindow===source);
+    if(!f||!d.lvBarreEtat||typeof d.lvBarreEtat!=='object')return;
+    f._barreEtat=d.lvBarreEtat;
+    if(f._barre&&f._barre._regle){poseEtatBarre(f._barre,f._barreEtat);caleBarres();}
   }
   /* ce qu'un cadre dit de sa vue : sa hauteur, un défilement, le sommaire ouvert */
   function messageVue(source,d){
@@ -531,6 +585,56 @@
      se devine pas dessous (Emmanuel : « la barre ne doit pas être
      transparente, ni floue ou quoi que ce soit ») */
   const RETOUCHES_COURS='<style>.col{max-width:none!important}#barre{background:#0a0a0a!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
+  /* ── LE GESTE DU CHEVRON D'UNE BARRE DE COURS ──
+     Une seule écriture pour les deux endroits où vit la barre d'un cours :
+     dans le cadre du cours (son texte y est posé tel quel, voir
+     BARRE_COURS) et, sur téléphone, dans la page (poseBarreDehors). R est
+     l'arbre où chercher la barre, H l'élément qui porte la marque
+     « data-lv-rangee », envoie(r) prévient du choix fait par un toucher,
+     apres() suit chaque changement de forme. Elle rend de quoi poser la
+     forme sans mouvement (un choix venu d'ailleurs). Elle ne s'appuie sur
+     rien d'extérieur à elle-même.
+     Le geste est animé comme celui de la barre du site : le texte s'efface
+     en fondu pendant que la barre se resserre vite jusqu'au mince bandeau,
+     le chevron glissant au centre en se retournant ; en ressortant, plus
+     doucement, le mouvement inverse et le texte revient en fondu. Aucun
+     mouvement si l'appareil demande d'en réduire. */
+  function lvBarreGeste(R,H,envoie,apres){
+    var D=document,enc=false;
+    function dit(){var p=R.querySelector("#barre .lv-pg");if(!p)return;var r=H.hasAttribute("data-lv-rangee");p.setAttribute("aria-expanded",r?"false":"true");var m=r?"Afficher la barre":"Ranger la barre";p.setAttribute("aria-label",m);p.title=m;}
+    function regle(r){if(r)H.setAttribute("data-lv-rangee","");else H.removeAttribute("data-lv-rangee");dit();if(apres)apres();}
+    function pose(){var b=R.querySelector("#barre .bh");if(!b)return false;if(b.querySelector(".lv-pg"))return true;var p=D.createElement("button");p.type="button";p.className="lv-pg";
+      p.innerHTML='<svg viewBox="0 0 30 9" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 6.2 15 2.4l8 3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      var c=b.querySelector(".bh-cours");if(c)c.insertAdjacentElement("afterend",p);else b.insertBefore(p,b.firstChild);
+      /* un toucher pendant le geste ne compte pas : le choix gardé sur l'appareil dirait autre chose que la barre */
+      p.addEventListener("click",function(e){e.stopPropagation();if(enc)return;var r=!H.hasAttribute("data-lv-rangee");anime(b,p,r);if(envoie)envoie(r);});dit();return true;}
+    function anime(b,p,r){var calme=!b.animate;try{calme=calme||matchMedia("(prefers-reduced-motion:reduce)").matches;}catch(e){}if(calme){regle(r);return;}enc=true;
+      var E=r?"cubic-bezier(.4,0,1,1)":"cubic-bezier(.2,.7,.3,1)",T=r?240:380,sv=p.querySelector("svg"),au=Array.prototype.filter.call(b.children,function(e){return e!==p;});
+      function ht(){return parseFloat(getComputedStyle(b).height)||0;}function fin(){enc=false;}
+      var h0=ht(),r0=p.getBoundingClientRect();if(r)H.setAttribute("data-lv-rangee","");else H.removeAttribute("data-lv-rangee");
+      var h1=ht(),r1=p.getBoundingClientRect(),k=(p.offsetWidth&&r1.width/p.offsetWidth)||1;
+      /* le chemin du chevron : de sa place dans la barre ouverte à sa place
+         dans la barre rangée. La barre qui se resserre le remonte déjà (il
+         reste à mi-hauteur) : le glissement ne compte donc que ce qui manque,
+         mesuré dans la barre ouverte tenue à la hauteur de la barre rangée.
+         Compté depuis la barre à pleine hauteur, il s'ajouterait à cette
+         montée et le chevron dépasserait le haut avant de revenir. */
+      var rr=r?r1:r0;H.removeAttribute("data-lv-rangee");b.style.height=(r?h1:h0)+"px";var rm=p.getBoundingClientRect();b.style.height="";
+      var dx=((rr.left+rr.width/2)-(rm.left+rm.width/2))/k,dy=((rr.top+rr.height/2)-(rm.top+rm.height/2))/k;
+      /* se ranger : la barre garde son contenu pendant qu'elle se resserre, et
+         ne prend sa forme rangée qu'à la fin ; ressortir : la barre ouverte se
+         pose et s'agrandit, son contenu revient en fondu */
+      if(r){if(sv)sv.style.transition="none";
+        var an=[b.animate([{height:h0+"px",overflow:"hidden"},{height:h1+"px",overflow:"hidden"}],{duration:T,easing:E,fill:"forwards"}),p.animate([{transform:"none"},{transform:"translate("+dx+"px,"+dy+"px)"}],{duration:T,easing:E,fill:"forwards"})];
+        if(sv)an.push(sv.animate([{transform:"none"},{transform:"rotate(180deg)"}],{duration:T,easing:E,fill:"forwards"}));
+        au.forEach(function(e){an.push(e.animate([{opacity:1},{opacity:0}],{duration:Math.round(T*.6),easing:"ease-out",fill:"forwards"}));});
+        an[0].finished.then(function(){regle(true);an.forEach(function(x){x.cancel();});if(sv)requestAnimationFrame(function(){sv.style.transition="";});fin();},function(){regle(true);if(sv)sv.style.transition="";fin();});return;}
+      regle(false);b.animate([{height:h0+"px",overflow:"hidden"},{height:h1+"px",overflow:"hidden"}],{duration:T,easing:E});
+      var a=p.animate([{transform:"translate("+dx+"px,"+dy+"px)"},{transform:"none"}],{duration:T,easing:E});
+      au.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:T,delay:60,easing:"ease-out",fill:"backwards"});});a.finished.then(fin,fin);}
+    if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(R===D?D.documentElement:R,{childList:true,subtree:true});}
+    return regle;
+  }
   /* ── LA BARRE DU HAUT D'UN COURS SE RANGE ──
      Comme la barre du site, la barre du haut d'un cours porte, juste après
      le nom du cours, un chevron qui la range en un mince bandeau, le
@@ -538,51 +642,17 @@
      du haut du site »). Le cadre n'a pas de stockage à lui : la page garde
      le choix sur l'appareil (lv_barre_cours) et le pose sur le document
      du cadre à sa construction (BARRE_RANGEE) ; un changement est aussitôt
-     transmis aux autres cadres ouverts. */
+     transmis aux autres cadres ouverts, où il se pose sans mouvement : ces
+     cadres-là ne sont pas à l'écran. Le geste lui-même est celui de
+     lvBarreGeste, dont le texte est posé dans le cadre. */
   const BARRE_COURS='<style>#barre .lv-pg{flex:none;display:flex;align-items:center;justify-content:center;width:36px;height:36px;margin:0 0 0 -8px;padding:0;border:0;background:none;color:rgba(255,255,255,.6);cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:color .3s}'
     +'#barre .lv-pg:hover,#barre .lv-pg:focus-visible{color:#e6d0a0;outline:none}#barre .lv-pg svg{display:block;width:22px;height:8px;transition:transform .3s}'
     +'html[data-lv-rangee] #barre .bh{display:block;height:auto;padding:0}html[data-lv-rangee] #barre .bh>*:not(.lv-pg){display:none!important}'
     +'html[data-lv-rangee] #barre .lv-pg{width:100%;height:auto;margin:0;padding:7px 0 8px;color:rgba(231,224,207,.42)}html[data-lv-rangee] #barre .lv-pg:hover,html[data-lv-rangee] #barre .lv-pg:focus-visible{color:#e6d0a0}'
     +'html[data-lv-rangee] #barre .lv-pg svg{width:30px;height:9px;transform:rotate(180deg)}</style>'
-    +'<scr'+'ipt>(function(){var D=document,H=D.documentElement;'
-    +'function dit(){var p=D.querySelector("#barre .lv-pg");if(!p)return;var r=H.hasAttribute("data-lv-rangee");p.setAttribute("aria-expanded",r?"false":"true");var m=r?"Afficher la barre":"Ranger la barre";p.setAttribute("aria-label",m);p.title=m;}'
-    +'function regle(r){if(r)H.setAttribute("data-lv-rangee","");else H.removeAttribute("data-lv-rangee");dit();try{window.dispatchEvent(new Event("resize"));}catch(e){}}'
-    +'function pose(){var b=D.querySelector("#barre .bh");if(!b)return false;if(b.querySelector(".lv-pg"))return true;var p=D.createElement("button");p.type="button";p.className="lv-pg";'
-    +'p.innerHTML=\'<svg viewBox="0 0 30 9" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 6.2 15 2.4l8 3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>\';'
-    +'var c=b.querySelector(".bh-cours");if(c)c.insertAdjacentElement("afterend",p);else b.insertBefore(p,b.firstChild);'
-    +'p.addEventListener("click",function(e){e.stopPropagation();var r=!H.hasAttribute("data-lv-rangee");anime(b,p,r);try{parent.postMessage({lvBarreCours:r?1:0},"*");}catch(e2){}});dit();return true;}'
-    /* le geste est animé comme celui de la barre du site : le texte s'efface
-       en fondu pendant que la barre se resserre vite jusqu'au mince bandeau,
-       le chevron glissant au centre en se retournant ; en ressortant, plus
-       doucement, le mouvement inverse et le texte revient en fondu. Aucun mouvement si l'appareil
-       demande d'en réduire. Un changement venu d'un autre cadre se pose sans
-       mouvement : ce cadre-là n'est pas à l'écran. */
-    +'var enc=false;function anime(b,p,r){if(enc)return;var calme=!b.animate;try{calme=calme||matchMedia("(prefers-reduced-motion:reduce)").matches;}catch(e){}if(calme){regle(r);return;}enc=true;'
-    +'var E=r?"cubic-bezier(.4,0,1,1)":"cubic-bezier(.2,.7,.3,1)",T=r?240:380,H=document.documentElement,sv=p.querySelector("svg"),au=Array.prototype.filter.call(b.children,function(e){return e!==p;});'
-    +'function ht(){return parseFloat(getComputedStyle(b).height)||0;}function fin(){enc=false;}'
-    +'var h0=ht(),r0=p.getBoundingClientRect();if(r)H.setAttribute("data-lv-rangee","");else H.removeAttribute("data-lv-rangee");'
-    +'var h1=ht(),r1=p.getBoundingClientRect(),k=(p.offsetWidth&&r1.width/p.offsetWidth)||1;'
-    /* le chemin du chevron : de sa place dans la barre ouverte à sa place
-       dans la barre rangée. La barre qui se resserre le remonte déjà (il
-       reste à mi-hauteur) : le glissement ne compte donc que ce qui manque,
-       mesuré dans la barre ouverte tenue à la hauteur de la barre rangée.
-       Compté depuis la barre à pleine hauteur, il s'ajouterait à cette
-       montée et le chevron dépasserait le haut avant de revenir. */
-    +'var rr=r?r1:r0;H.removeAttribute("data-lv-rangee");b.style.height=(r?h1:h0)+"px";var rm=p.getBoundingClientRect();b.style.height="";'
-    +'var dx=((rr.left+rr.width/2)-(rm.left+rm.width/2))/k,dy=((rr.top+rr.height/2)-(rm.top+rm.height/2))/k;'
-    /* se ranger : la barre garde son contenu pendant qu'elle se resserre, et
-       ne prend sa forme rangée qu'à la fin ; ressortir : la barre ouverte se
-       pose et s'agrandit, son contenu revient en fondu */
-    +'if(r){H.removeAttribute("data-lv-rangee");if(sv)sv.style.transition="none";'
-    +'var an=[b.animate([{height:h0+"px",overflow:"hidden"},{height:h1+"px",overflow:"hidden"}],{duration:T,easing:E,fill:"forwards"}),p.animate([{transform:"none"},{transform:"translate("+dx+"px,"+dy+"px)"}],{duration:T,easing:E,fill:"forwards"})];'
-    +'if(sv)an.push(sv.animate([{transform:"none"},{transform:"rotate(180deg)"}],{duration:T,easing:E,fill:"forwards"}));'
-    +'au.forEach(function(e){an.push(e.animate([{opacity:1},{opacity:0}],{duration:Math.round(T*.6),easing:"ease-out",fill:"forwards"}));});'
-    +'an[0].finished.then(function(){regle(true);an.forEach(function(x){x.cancel();});if(sv)requestAnimationFrame(function(){sv.style.transition="";});fin();},function(){regle(true);if(sv)sv.style.transition="";fin();});return;}'
-    +'regle(false);b.animate([{height:h0+"px",overflow:"hidden"},{height:h1+"px",overflow:"hidden"}],{duration:T,easing:E});'
-    +'var a=p.animate([{transform:"translate("+dx+"px,"+dy+"px)"},{transform:"none"}],{duration:T,easing:E});'
-    +'au.forEach(function(e){e.animate([{opacity:0},{opacity:1}],{duration:T,delay:60,easing:"ease-out",fill:"backwards"});});a.finished.then(fin,fin);}'
+    +'<scr'+'ipt>(function(){var regle=('+lvBarreGeste.toString()+')(document,document.documentElement,'
+    +'function(r){try{parent.postMessage({lvBarreCours:r?1:0},"*");}catch(e){}},function(){try{window.dispatchEvent(new Event("resize"));}catch(e){}});'
     +'window.addEventListener("message",function(e){if(e.source===parent&&e.data&&"lvBarre" in e.data)regle(!!e.data.lvBarre);});'
-    +'if(!pose()){var o=new MutationObserver(function(){if(pose())o.disconnect();});o.observe(H,{childList:true,subtree:true});}'
     +'})();</scr'+'ipt>';
   /* ── LE SOMMAIRE D'UN COURS ARRIVE D'UN SEUL TENANT ──
      Le moteur des cours fait arriver les lignes du sommaire l'une après
@@ -1879,12 +1949,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       const r=await REFS();
       if(r){const k=doc.lastIndexOf('</body>');doc=k<0?doc+r:doc.slice(0,k)+r+doc.slice(k);}
     }
+    const docPolices=doc;
     doc=await policesDedans(doc);
     f.srcdoc=doc;
     f.style.visibility='hidden';
     /* le cadre se glisse sous le cercle de chargement, qui le couvre jusqu'au bout */
     acts.parentNode.insertBefore(f,attente||acts);
-    if(DEFILE_PAGE&&o.genre==='cours')acts.parentNode.insertBefore(poseBarreDehors(f,doc),attente||acts);
+    if(DEFILE_PAGE&&o.genre==='cours'){const b=poseBarreDehors(f,doc,docPolices);acts.parentNode.insertBefore(b,attente||acts);animeBarreDehors(b);}
   }
   /* ── L'ÉTAT DES SUJETS QUI ONT LEUR COURS ──
      Un sujet dont le cours existe prend son état de l'autoévaluation de ce
@@ -1993,7 +2064,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     let o=OUVERT; const d=ev.data;
     if(!d||typeof d!=='object')return;
     if(DEFILE_PAGE&&('lvPageH' in d||'lvAller' in d||'lvFige' in d)){ messageVue(ev.source,d); return; }
-    if(DEFILE_PAGE&&('lvBarreEtat' in d||'lvBarrePret' in d||'lvBarreH' in d||'lvBarreSom' in d)){ messageBarre(ev.source,d); return; }
+    if(DEFILE_PAGE&&'lvBarreEtat' in d){ messageBarre(ev.source,d); return; }
     /* la barre d'un cours rangée ou ressortie : gardée sur l'appareil et
        transmise aux autres cadres (voir BARRE_COURS) */
     if('lvBarreCours' in d){
@@ -2001,6 +2072,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       if(!cadres.some(c=>c.contentWindow===ev.source))return;
       try{localStorage.setItem('lv_barre_cours',d.lvBarreCours?'1':'0');}catch(_){}
       cadres.forEach(c=>{ if(c.contentWindow!==ev.source){try{c.contentWindow.postMessage({lvBarre:d.lvBarreCours?1:0},'*');}catch(_){}} });
+      document.querySelectorAll('.lv-barre-p').forEach(b=>{if(b._regle)b._regle(!!d.lvBarreCours);});
       return;
     }
     /* une référence touchée dans un cours ou un diagramme : le passage
