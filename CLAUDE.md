@@ -68,6 +68,19 @@ Le dossier `site/` est le site fabriqué. Il ne vit pas dans le dépôt : Netlif
 - Un outil ou des données libres dont le site, ses robots ou ses skills dépendent se copient sur le GitHub d'Emmanuel, avec leur provenance et leur licence, pour qu'on puisse les corriger au fur et à mesure et qu'ils ne disparaissent pas avec leur source (ainsi l'aligneur de la voix des vidéos, dans le dépôt relais-images, `outils/aligneur/PROVENANCE.md`).
 - Ses données (versets, progression, notes, anciens articles et ressources) passent avant tout. Une modification qui touche à la forme des données lit l'ancien format, le convertit sans rien perdre, et garde la progression intacte.
 
+## Concevoir une page (à suivre dès la première version)
+
+Emmanuel trouve que l'IA commence par du basique (« il empile des lignes de texte comme un fichier word ») et ne fait des choses « vraiment propres » qu'une fois qu'il demande des alternatives. Cette méthode vaut donc d'emblée, sans qu'il la demande, pour toute page nouvelle, pour toute page à retravailler, et quand un nouveau modèle reprend le site. Une petite retouche se fait directement.
+
+1. **Comprendre.** L'IA regarde le site en captures, sur ordinateur et sur téléphone. Les pages les plus abouties, l'accueil en premier, fixent le niveau minimum : elle vise plus haut. Elle dit en quelques phrases ce que le visiteur vient faire sur la page, ce qu'il doit voir en premier et ce qui peut attendre qu'il le demande.
+2. **Faire la part des choses**, si la page existe déjà. Les choix d'Emmanuel (ce guide, la documentation, les commentaires, l'historique du dépôt), le contenu et tout ce que la page permet de faire restent en place ; ce qu'un modèle précédent a décidé par défaut est ouvert. L'IA dit franchement ce qui est réussi, ce qui est banal et ce qu'elle ferait autrement. Si un choix d'Emmanuel lui paraît freiner la page, elle le signale et le laisse décider.
+3. **Chercher.** Repartir du contenu et du visiteur, comme si la page restait à inventer, et imaginer plusieurs directions réellement différentes, chacune avec sa façon d'organiser l'espace, de guider le regard et de faire naviguer. La forme propre du contenu décide de la mise en page. La première idée venue et la page actuelle sont des points de départ à dépasser.
+4. **Montrer.** Une maquette de chaque direction avec le vrai contenu, sur ordinateur et sur téléphone, à côté de la page actuelle si elle existe. La direction recommandée vient en premier, bien en évidence, avec sa raison (Emmanuel : « mets toujours celle que tu recommandes en évidence ») ; chaque image porte écrit ce qu'elle montre et si c'est la recommandation. Pour chacune, l'IA dit en langage courant son idée, sa force et sa limite ; si la page actuelle reste la meilleure, elle le dit. Elle attend son choix avant de coder ; une page dont il refuse les maquettes reste comme elle est.
+5. **Réaliser** la direction choisie jusqu'au bout : hiérarchie nette entre l'essentiel et le secondaire, largeur de l'écran bien employée, espaces réguliers, survols, ouvertures, chargement, page vide. L'identité du site (« Le langage visuel du site ») demeure ; l'invention porte sur la composition.
+6. **Juger** le résultat en captures, du haut jusqu'en bas de la page, à côté des meilleures pages du site. Si elle se lit comme un document où les blocs de texte se suivent, sa composition se reprend. L'IA vérifie que tout ce qui fonctionnait fonctionne encore, puis la montre.
+
+Quand le travail couvre plusieurs pages, l'IA les regarde toutes, propose un ordre, de celle qui a le plus à gagner à celle qui a le moins à gagner, puis les mène une par une.
+
 ## Rapidité et fluidité (à surveiller à chaque travail)
 
 Emmanuel veut un site qui « se lise bien », vite et sans à-coups, sur téléphone d'abord. Toute modification qui touche une page, un script, une police ou le serveur se vérifie sur ces points, dans le même travail, sans qu'il ait à le demander :
