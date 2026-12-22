@@ -16,7 +16,7 @@ export async function quiEst(jeton) {
   if (!r || !r.ok) return null;
   const j = await r.json().catch(() => null);
   const u = j && j.users && j.users[0];
-  return u ? { email: String(u.email || '').toLowerCase(), verifie: !!u.emailVerified } : null;
+  return u ? { email: String(u.email || '').toLowerCase(), verifie: !!u.emailVerified, uid: String(u.localId || '') } : null;
 }
 
 export async function estProprietaire(req) {

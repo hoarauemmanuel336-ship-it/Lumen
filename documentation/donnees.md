@@ -26,6 +26,15 @@ Le texte des deux Bibles ne vient pas de la base : il est découpé par livre à
 
 La progression est rangée par identifiant de verset : un verset garde sa progression quand il change de catégorie, et un même verset présent dans plusieurs catégories partage la sienne.
 
+### Le mentor et Mémoriser
+
+Le mentor est une skill d'Emmanuel (`ia/skills/mentor` du dépôt relais-images). Il lit et complète Mémoriser par un connecteur MCP, à l'adresse `https://lumenveritatis.net/mcp`, qu'Emmanuel ajoute dans Claude (Réglages, Connecteurs). Trois outils : lire, cocher ou décocher, ajouter et ranger dans « Mes versets ». Rien ne reconstruit le site : tout s'écrit dans la base.
+
+- **Le code** : `netlify/edge-functions/mcp.js` (la connexion et les outils), `netlify/serveur/memoriser.js` (la lecture et l'écriture). Les coches y suivent les règles de la page (`pages/memoriser.html`, « DEUX NIVEAUX DE COCHE ») : un changement de la page ou de la forme des données se fait aux deux endroits. La fabrication écrit `/gabarits/memoriser-base.json`, les versets de base sans leur texte, avec les identifiants de la page.
+- **La connexion** : Claude envoie Emmanuel sur `/mcp/autoriser`, où il accepte avec son compte Google. Seul son compte le peut, et l'accord ne repart que vers claude.ai ou claude.com. Le serveur ne garde aucun jeton : ils sont signés.
+- **Le compte du mentor** : un compte Firebase à lui (`MENTOR_COURRIEL` et `MENTOR_MOT_DE_PASSE`, vingt caractères au moins, dans les variables de Netlify, lues à la mise en ligne suivante). Les règles de la base lui ouvrent seulement les catégories, les coches et les sections d'Emmanuel, sans suppression, et ses couleurs en lecture.
+- **Couper l'accès** : changer le mot de passe du mentor dans Firebase et dans Netlify, puis remettre le site en ligne ; ou, aussitôt, désactiver son compte dans Firebase.
+
 ## Anciens articles
 
 La page Articles n'existe plus. Les anciennes données de la page d'avant restent dans le compte, sans page pour les afficher : `art_pages`, `art_code`, `art_medias`, `art_lecture`, `art_qc`, `art_avant`, `meta/art_rubriques` et `meta/art_rubriques_ia_avant`. L'IA du site lit encore ces anciens articles.

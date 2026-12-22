@@ -48,7 +48,7 @@ function genre(url, req) {
     /* les fichiers du coffre R2 passent tout droit : ils sont lourds, se
        lisent par morceaux (vidéo, PDF) et le navigateur les garde déjà ;
        les vidéos d'Étude (/parcours/videos/) aussi, pour la même raison */
-    if (p.indexOf('/memoriser') === 0 || p.indexOf('/__') === 0 || p.indexOf('/fichiers/') === 0 || p.indexOf('/api/') === 0 || p.indexOf('/parcours/videos/') === 0) return '';
+    if (p.indexOf('/memoriser') === 0 || p.indexOf('/mcp') === 0 || p.indexOf('/__') === 0 || p.indexOf('/fichiers/') === 0 || p.indexOf('/api/') === 0 || p.indexOf('/parcours/videos/') === 0) return '';
     if (req.mode === 'navigate' || PAGES.indexOf(p) >= 0) return 'page';
     /* le parcours d'Étude se garde comme une page : hors ligne, il se
        rouvre, et avec lui les cours déjà gardés sur l'appareil (les cours
