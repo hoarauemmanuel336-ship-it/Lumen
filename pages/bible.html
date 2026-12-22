@@ -3762,7 +3762,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       var ps = (slug === 'psaumes');
       var h = '<div class="lecture-col intro-col">' +
               '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">' + esc(inf.nom) + '</h2></span></div>' +
-              '<div class="intro-sur">Introduction</div><div class="ch-sep"></div>';
+              '<div class="intro-sur">Introduction</div>';
       /* le HTML est fabriqué par le site lui-même depuis ses propres fichiers */
       h += '<div class="intro-texte">' + d.html + '</div>';
       h += '<div class="ch-nav"><a class="vide">\u00b7</a>';
@@ -3802,7 +3802,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       document.title = d.nom + ' \u00b7 La Sainte Bible \u00b7 Lumen Veritatis';
       vue.innerHTML = '<div class="lecture-col intro-col">' +
         '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">' + esc(d.nom) + '</h2></span></div>' +
-        '<div class="intro-sur">Introduction</div><div class="ch-sep"></div>' +
+        '<div class="intro-sur">Introduction</div>' +
         '<div class="intro-texte">' + d.html + '</div>' +
         '<div class="ch-nav"><a href="#">\u2190 La Bible</a><a class="vide">\u00b7</a>' +
         (prem ? '<a href="#' + d.premier + '/intro">' + esc(prem.nom) + ' \u2192</a>' : '<a class="vide">\u00b7</a>') +
@@ -3832,7 +3832,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       document.title = d.nom + ' \u00b7 La Sainte Bible \u00b7 Lumen Veritatis';
       vue.innerHTML = '<div class="lecture-col intro-col">' +
         '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">' + esc(d.nom) + '</h2></span></div>' +
-        '<div class="intro-sur">Introduction</div><div class="ch-sep"></div>' +
+        '<div class="intro-sur">Introduction</div>' +
         '<div class="intro-texte">' + d.html + '</div>' +
         '<div class="ch-nav"><a href="#">\u2190 La Bible</a><a class="vide">\u00b7</a>' +
         (d.suite ? '<a href="#ensemble/' + d.suite.adresse + '">' + esc(d.suite.nom) + ' \u2192</a>' : '<a class="vide">\u00b7</a>') +
@@ -3867,7 +3867,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
       PRES[k] = d;
       vue.innerHTML = '<div class="lecture-col intro-col">' +
         '<div class="ch-tete"><span class="titre-ligne"><h2 class="ch-titre">La ' + esc(TRADS[k].nom) + '</h2></span></div>' +
-        '<div class="intro-sur">Pr\u00e9sentation</div><div class="ch-sep"></div>' +
+        '<div class="intro-sur">Pr\u00e9sentation</div>' +
         '<div class="intro-texte">' + d.html + '</div>' +
         '<div class="ch-nav"><a href="#">\u2190 La Bible</a><a class="vide">\u00b7</a>' +
         (TRADS[autre] ? '<a href="#presentation/' + autre + '">La ' + esc(TRADS[autre].nom) + ' \u2192</a>' : '<a class="vide">\u00b7</a>') +

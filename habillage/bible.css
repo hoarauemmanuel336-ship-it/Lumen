@@ -134,6 +134,9 @@ html body a.chap:hover{border-color:var(--h-l3);color:#fff;background:rgba(255,2
 html body .lecture-col{padding:72px 0 48px;animation:hMonte .5s var(--h-doux) both}
 html body .ch-tete{padding:0 56px}
 html body h2.ch-titre{font-family:var(--h-titre);font-weight:400;font-size:50px;line-height:1.06;color:#fff;text-wrap:balance}
+/* dans les titres, les chiffres ont la hauteur des capitales : « Genèse 1 »
+   ne se lit pas « Genèse I » */
+html body :is(h2.ch-titre,.nd-ref,.ch-texte .ch-sect){font-variant-numeric:lining-nums}
 
 /* le signet : le ruban seul, sans cadre, comme le veut Emmanuel */
 
@@ -146,11 +149,13 @@ html body .ch-psaume-titre{margin-top:16px;font-family:var(--h-titre);font-size:
 html body .ch-sep{width:120px;height:1px;margin:36px auto 40px;background:linear-gradient(90deg,transparent,var(--h-l3),transparent)}
 html body .lecture-col>.ch-titre+.ch-sep{margin-top:28px}
 
-/* SOUS-TITRES DE SECTION : un sur-titre, à l'accent */
+/* TITRES DE SECTION : centrés, en italique crème, comme les sections des
+   vies des saints et du missel (« le chapitre », choix d'Emmanuel) */
 html body .ch-texte .ch-sect{
-  margin:40px 0 14px;font-family:var(--h-ui);font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1.45;color:var(--h-or);
+  margin:52px 0 20px;font-family:var(--h-titre);font-style:italic;font-size:26px;font-weight:500;letter-spacing:0;text-transform:none;line-height:1.2;color:var(--h-or);
+  text-align:center;text-wrap:balance;-webkit-hyphens:none;hyphens:none;
 }
-html body .ch-texte .ch-sect:first-child{margin-top:2px}
+html body .ch-texte .ch-sect:first-child{margin-top:0}
 
 /* LETTRES DES POÈMES ALPHABÉTIQUES : plus discrètes qu'un titre de section,
    elles marquent la strophe sans couper la lecture */
@@ -1094,7 +1099,8 @@ html:root body:not(#_):not(#_) #conf-voile{z-index:284}
    ligne ne tenait qu'une trentaine de lettres et la justification creusait
    de grands blancs entre les mots */
 @media(max-width:720px){html body .ch-texte{font-size:calc(18px*var(--lvz,1))}}
-html body .ch-texte .ch-sect{font-size:calc(11.5px*var(--lvz,1))}
+html body .ch-texte .ch-sect{font-size:calc(26px*var(--lvz,1))}
+@media(max-width:720px){html body .ch-texte .ch-sect{font-size:calc(23.5px*var(--lvz,1));margin-top:42px}}
 html body .ch-texte .ch-lettre{font-size:calc(12px*var(--lvz,1))}
 html body .ch-texte sup.vn{font-size:calc(10.5px*var(--lvz,1))}
 html body .ch-texte sup.vsub{font-size:calc(9.5px*var(--lvz,1))}
@@ -1143,8 +1149,9 @@ html body .nzm-row.nzm-sans-tete .nzm-txt{grid-column:1;grid-row:1;padding-right
    Bible : même police de lecture, même taille réglable, texte justifié,
    interligne serré voulu. Les parties ont leur propre titre, distinct des
    sections de la Bible (Emmanuel : « ce n'est pas censé être comme la
-   Bible ») : numérotées en chiffres romains à l'accent, en police
-   d'interface, soulignées d'un filet qui s'éteint vers la droite. Les
+   Bible ») : chacune s'ouvre comme un chapitre de livre, comme les parties
+   des vies des saints, un chiffre romain crème, puis son titre blanc,
+   centrés, sans filet. Les
    versets cités sont en italique, leur référence en gras.
    Sur la page des chapitres, l'introduction tient la première ligne de la
    grille, au même dessin que les cases. */
@@ -1156,7 +1163,7 @@ html body a.intro-lien{
 }
 html body a.intro-lien:hover{border-color:var(--h-l3);color:#fff;background:rgba(255,255,255,.045);box-shadow:var(--h-lueur)}
 html body .intro-sur{
-  margin-top:14px;text-align:center;font-family:var(--h-ui);font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--h-or);
+  margin:12px 0 48px;text-align:center;font-family:var(--h-ui);font-size:18px;line-height:1.3;color:var(--h-t3);
 }
 html body .intro-texte{
   font-family:var(--h-texte);font-size:calc(20.5px*var(--lvz,1));line-height:1.08;
@@ -1164,17 +1171,12 @@ html body .intro-texte{
 }
 html body .intro-texte{counter-reset:partie}
 html body .intro-texte .intro-part{
-  position:relative;display:flex;align-items:baseline;gap:6px;margin:56px 0 20px;padding-bottom:12px;
-  font-family:var(--h-ui);font-size:calc(23px*var(--lvz,1));font-weight:500;letter-spacing:.005em;text-transform:none;line-height:1.25;color:#fff;text-align:left;
+  counter-increment:partie;margin:76px 0 24px;
+  font-family:var(--h-titre);font-size:calc(36px*var(--lvz,1));font-weight:400;letter-spacing:0;text-transform:none;line-height:1.08;color:#fff;
+  text-align:center;text-wrap:balance;-webkit-hyphens:none;hyphens:none;
 }
-html body .intro-texte .intro-part::before{
-  counter-increment:partie;content:counter(partie, upper-roman);flex:none;min-width:1.6em;
-  font-family:var(--h-titre);font-size:.95em;font-weight:500;color:var(--h-or);
-}
-html body .intro-texte .intro-part::after{
-  content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,var(--h-l3),transparent);
-}
-html body .intro-texte .intro-part:first-child{margin-top:4px}
+html body .intro-texte .intro-part::before{content:counter(partie, upper-roman);display:block;margin:0 0 10px;font-size:1.22em;line-height:1;color:var(--h-or-fort)}
+html body .intro-texte .intro-part:first-child{margin-top:0}
 html body .intro-texte .intro-par{margin:1.25em 0}
 html body .intro-texte .intro-part+.intro-par{margin-top:0}
 html body .intro-texte .intro-plan{margin:1em 0;padding:0;list-style:none}
@@ -1183,7 +1185,8 @@ html body .intro-texte .intro-plan li::before{content:'';position:absolute;left:
 html body .intro-texte strong{font-weight:600;color:#fff;white-space:nowrap}
 @media(max-width:720px){
   html body .intro-texte{font-size:calc(18px*var(--lvz,1))}
-  html body .intro-texte .intro-part{font-size:calc(20px*var(--lvz,1));margin-top:44px;gap:4px}
+  html body .intro-sur{margin-bottom:46px}
+  html body .intro-texte .intro-part{font-size:calc(30px*var(--lvz,1));margin:60px 0 20px}
   html body a.intro-lien{height:50px;font-size:14.5px}
 }
 
@@ -1212,22 +1215,20 @@ html body .trad-menu .tm-o .tm-aide:is(:hover,:focus-visible){outline:none;opaci
    deux traductions. Leur marque est une petite étoile crème collée à la fin du
    verset : le filet sous le chiffre appartient aux notes personnelles (« Mes
    notes »), les deux marques ne se confondent donc jamais. L'étoile est
-   dessinée par le pseudo-élément ::before ; l'élément lui-même est vide (ni
-   copie ni surlignage ne l'emportent) et sa zone de toucher déborde pour le
-   doigt. La note s'ouvre en pleine page, sur fond noir, sans fenêtre ni cadre
+   dessinée par le pseudo-élément ::after ; ::before est un caractère invisible
+   qui interdit d'aller à la ligne avant elle : l'étoile reste toujours collée à
+   la fin de son verset. L'élément lui-même est vide (ni copie ni surlignage ne
+   l'emportent) et sa zone de toucher déborde pour le doigt. La note s'ouvre en pleine page, sur fond noir, sans fenêtre ni cadre
    (Emmanuel : « plus de cadre ou de fenêtre »), dans la colonne de lecture du
    site, sans étiquette : la croix en haut à droite suffit. */
-html body .ch-texte .nd{
-  position:relative;display:inline-block;width:.56em;height:.56em;min-width:9px;min-height:9px;
-  margin:0 .28em 0 .14em;vertical-align:.14em;cursor:pointer;
+html body .ch-texte .nd{position:relative;padding:8px 9px;margin:0 calc(.28em - 9px) 0 calc(.14em - 9px);white-space:nowrap;cursor:pointer;outline:none}
+html body .ch-texte .nd::before{content:'\2060'}
+html body .ch-texte .nd::after{
+  content:'';display:inline-block;width:.56em;height:.56em;min-width:9px;min-height:9px;vertical-align:.14em;background:var(--h-or);
+  clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
   opacity:.85;transition:opacity .25s,transform .25s;
 }
-html body .ch-texte .nd::before{
-  content:'';position:absolute;inset:0;background:var(--h-or);
-  clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
-}
-html body .ch-texte .nd::after{content:'';position:absolute;inset:-8px -9px}
-html body .ch-texte .nd:is(:hover,:focus-visible){opacity:1;transform:scale(1.25);outline:none}
+html body .ch-texte .nd:is(:hover,:focus-visible)::after{opacity:1;transform:scale(1.25)}
 html body #nd-voile{position:fixed;inset:0;z-index:280;display:none;overflow-y:auto;background:#000;-webkit-overflow-scrolling:touch}
 html body #nd-voile.ouvert{display:block}
 html body .nd-boite{
