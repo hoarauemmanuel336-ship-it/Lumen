@@ -96,4 +96,11 @@ La fabrication pose la typographie française, et s'arrête si un champ ou une i
 
 8. **Fabriquer et déposer.** La fabrication vérifie la vie, la nouveauté s'annonce dans `racine/nouveautes.html`, et les dépôts se groupent. Une vie est un contenu : elle se dépose sans captures.
 
-**L'avancement.** Les vies faites sont celles du dossier `contenu/saints/`, toutes au niveau du modèle. Le plan accepté par Emmanuel en compte environ deux cent trente (cent douze sont faites) : viennent maintenant les autres saints du calendrier du site (`contenu/liturgie/`), les plus connus d'abord, puis ceux qui n'y sont pas et que les lecteurs cherchent. Cette ligne se met à jour à chaque dépôt.
+**Écrire beaucoup de vies à la suite.** Les cent dix-huit dernières ont été faites par lots de dix, plusieurs agents travaillant en même temps, chacun sur une seule tâche :
+- un repérage dit où sont les textes d'origine et les images ; un robot GitHub, sur une branche temporaire de ce dépôt qui ne touche pas au site, rapporte les textes en entier (archive.org, Wikisource, Commons), et une seconde liste complète la première d'après ce qui est arrivé ;
+- un agent écrit la vie, uniquement d'après les passages reçus, et tient à côté une feuille de preuves, un renvoi par paragraphe ;
+- un autre agent, qui ne l'a pas écrite, la compare à ces passages, choisit les images et propose ses corrections, « avant » puis « après », que l'on applique ensuite ;
+- une dernière passe répare les raccords, puis ouvre la skill humaniser.
+Les images ne viennent que de Commons, avec une licence libre et des droits clairs : une œuvre récente dont l'auteur est inconnu s'écarte. Leurs crédits se nettoient de tout texte parasite (adresses, messages des photographes). Les dépôts se groupent en un seul, et les branches temporaires s'effacent ensuite (le robot du ménage).
+
+**L'avancement.** Les vies faites sont celles du dossier `contenu/saints/`, toutes au niveau du modèle. Le plan accepté par Emmanuel, environ deux cent trente vies, est achevé (deux cent trente sont faites). Une vie de plus s'ajoute quand Emmanuel la demande.

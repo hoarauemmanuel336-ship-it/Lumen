@@ -149,7 +149,7 @@ Ils rebâtissent sur la tombe une grande cathédrale. Saladin, le sultan qui a r
 
 ### Le patron de l'Angleterre
 
-![georges-windsor.jpg | La chapelle Saint-Georges, au château de Windsor | Aurelien Guichard from London, United Kingdom (changes by Rabanus Flavus ) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:St._Georges_Chapel,_Windsor_Castle_(2).jpg]
+![georges-windsor.jpg | La chapelle Saint-Georges, au château de Windsor | Aurelien Guichard, retouche de Rabanus Flavus | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:St._Georges_Chapel,_Windsor_Castle_(2).jpg]
 
 Les Anglais connaissaient Georges bien avant les croisades, par le livre d'Adomnan et par leurs moines. Au XIVe siècle, le roi Édouard III place sous son nom l'ordre de la Jarretière, une compagnie de chevaliers qui existe toujours et dont la chapelle, au château de Windsor, est dédiée à saint Georges.
 

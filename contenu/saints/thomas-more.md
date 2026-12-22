@@ -94,7 +94,7 @@ En 1529, More revient de Cambrai, où il a aidé à conclure la paix entre l'emp
 
 ### Le mariage du roi
 
-La reine Catherine d'Aragon avait d'abord épousé Arthur, le frère aîné d'Henri, mort jeune. L'Église interdit d'épouser la veuve de son frère, et Henri n'avait pu se marier avec elle que grâce à une dispense du pape. Le roi veut un fils, et il s'est épris d'une dame de la cour, Anne Boleyn. Il se met à dire que son mariage n'a jamais été valable.
+La reine Catherine d'Aragon avait d'abord épousé Arthur, le frère aîné d'Henri, mort jeune. L'Église interdisait alors d'épouser la veuve de son frère, et Henri n'avait pu se marier avec elle que grâce à une dispense du pape. Le roi veut un fils, et il s'est épris d'une dame de la cour, Anne Boleyn. Il se met à dire que son mariage n'a jamais été valable.
 
 Il en parle d'abord à More, avec des passages de la Bible qui semblent lui donner raison. More les étudie avec les commentaires des Pères de l'Église, et revient lui dire franchement que ni les évêques du conseil ni lui-même ne sont de bons conseillers en cette affaire, puisqu'ils sont tous ses serviteurs. Il lui en nomme d'autres, qui ne craignent ni ne flattent personne : saint Jérôme, saint Augustin et les docteurs anciens.
 
@@ -208,4 +208,4 @@ En apprenant la nouvelle, l'empereur Charles Quint dit à l'ambassadeur d'Anglet
 
 ![thomas-more-statue.jpg | La statue de Thomas More devant la vieille église de Chelsea, à Londres, en 2006. | Tarquin Binary | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Chelsea_thomas_more_statue_1.jpg]
 
-En 1886, le pape Léon XIII le déclare bienheureux, avec John Fisher et cinquante-trois autres martyrs anglais. Pie XI les canonise tous deux en 1935, quatre cents ans après leur mort. En 2000, saint Jean-Paul II fait de Thomas More le patron des hommes d'État et des responsables politiques. L'Église le fête le 22 juin, avec saint Jean Fisher. On le reconnaît au portrait qu'en a fait Holbein : un homme rasé, vêtu d'un manteau doublé de fourrure, qui porte au cou un collier d'or.
+En 1886, le pape Léon XIII le déclare bienheureux, avec Jean Fisher et cinquante-deux autres martyrs anglais. Pie XI les canonise tous deux en 1935, quatre cents ans après leur mort. En 2000, saint Jean-Paul II fait de Thomas More le patron des hommes d'État et des responsables politiques. L'Église le fête le 22 juin, avec saint Jean Fisher. On le reconnaît au portrait qu'en a fait Holbein : un homme rasé, vêtu d'un manteau doublé de fourrure, qui porte au cou un collier d'or.

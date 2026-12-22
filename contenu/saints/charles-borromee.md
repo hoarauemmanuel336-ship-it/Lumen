@@ -117,7 +117,7 @@ On le supplie de se mettre à l'abri. Le pape Grégoire XIII lui-même lui écri
 
 ### Le lazaret de San Gregorio
 
-![charles-borromee-peste.jpg | Saint Charles donne la communion aux malades de la peste, peinture de Pierre Mignard, photographiée en noir et blanc (collection Wellcome). |  | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Saint_Carlo_Borromeo_ministering_to_the_plague_victims._Oil_Wellcome_L0010215.jpg]
+![charles-borromee-peste.jpg | Saint Charles donne la communion aux malades de la peste, peinture de Pierre Mignard, photographiée en noir et blanc (collection Wellcome). | Wellcome Collection | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Saint_Carlo_Borromeo_ministering_to_the_plague_victims._Oil_Wellcome_L0010215.jpg]
 
 Hors des murs, il y a un lazaret, San Gregorio, un grand enclos carré entouré d'un fossé, où l'on enferme les malades et les suspects. On les entasse dans des cellules nues, sans soins ni secours. Quand Charles s'en approche, les malades se pressent aux fenêtres, lui tendent les mains, l'appellent leur père, lui crient de ne pas les abandonner. Il pleure.
 

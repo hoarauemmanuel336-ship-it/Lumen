@@ -82,7 +82,7 @@ Des gens qui ne le croient pas fou le conduisent chez Jean d'Avila. Seul avec le
 
 ### À l'hôpital royal
 
-![jean-de-dieu-hopital-royal.jpg | L'hôpital royal de Grenade, où Jean fut enfermé avec les fous : le patio des Marbres | https://granadapedia.wikanda.es/wiki/Usuario:Carlosrs | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Patio_M%C3%A1rmoles_Hospital_Real_Granada.jpg]
+![jean-de-dieu-hopital-royal.jpg | L'hôpital royal de Grenade, où Jean fut enfermé avec les fous : le patio des Marbres | Carlosrs | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Patio_M%C3%A1rmoles_Hospital_Real_Granada.jpg]
 
 Ce que Jean fait ensuite, Castro le présente comme une folie voulue : il veut être méprisé de tous, pour payer ses péchés. Sur la place de Bibarrambla, il se roule dans la boue et crie devant la foule les fautes de sa vie. Pendant des jours, les voyous le suivent et lui jettent des pierres. Si un enfant lui dit de baiser la terre pour l'amour de Jésus, il le fait. Deux gentilshommes finissent par avoir pitié de lui et le conduisent à l'hôpital royal, où la ville enferme ses fous.
 

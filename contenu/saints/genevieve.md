@@ -51,7 +51,7 @@ Ils entrent tous à l'église pour la prière du soir. Tant que durent les psaum
 
 Au matin, il la salue et lui demande si elle se rappelle sa promesse de la veille. « Je me rappelle ce que j'ai promis, à Dieu et à toi, père saint. » Germain voit alors par terre une pièce de bronze marquée d'une croix ; les empereurs chrétiens en avaient fait frapper. Il la ramasse et la lui donne : « Fais-la percer, et porte-la toujours à ton cou en souvenir de moi. Ne mets ni or, ni argent, ni perles à ton cou et à tes doigts. Si la moindre parure de ce monde prend ton cœur, tu perdras celles du ciel. » Il lui demande de penser à lui dans ses prières, la recommande à son père, et les deux évêques reprennent la route.
 
-La vie de Germain, écrite par un prêtre de Lyon une cinquantaine d'années après ce voyage, raconte longuement l'expédition en Bretagne et ne dit rien de cette halte. C'est à Nanterre et à Paris qu'on s'en est souvenu.
+La vie de Germain, écrite à Lyon une cinquantaine d'années après ce voyage, raconte longuement l'expédition en Bretagne et ne dit rien de cette halte. C'est à Nanterre et à Paris qu'on s'en est souvenu.
 
 ### L'eau du puits
 

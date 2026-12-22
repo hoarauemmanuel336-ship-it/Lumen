@@ -108,7 +108,7 @@ Un an plus tard, sa belle-sœur perd un petit enfant. Zélie lui écrit ce qu'el
 
 ### Thérèse
 
-![louis-et-zelie-martin-semalle.jpg | À Semallé, la maison de campagne où Thérèse a vécu sa première année chez sa nourrice, Rose Taillé, en 2015. | This illustration was made by Peter Potrowl . Please credit this with : © Peter Potrowl in the immediate vicinity of the image. A link to my website sitemai.eu would be much appreciated but isn't mand | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Semall%C3%A9_-_Maison_d%27enfance_de_Sainte-Th%C3%A9r%C3%A8se_-_1.jpg]
+![louis-et-zelie-martin-semalle.jpg | À Semallé, la maison de campagne où Thérèse a vécu sa première année chez sa nourrice, Rose Taillé, en 2015. | © Peter Potrowl (sitemai.eu) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Semall%C3%A9_-_Maison_d%27enfance_de_Sainte-Th%C3%A9r%C3%A8se_-_1.jpg]
 
 Le 2 janvier 1873, à onze heures et demie du soir, naît une neuvième enfant. Zélie s'attendait à un garçon. « Je suis très contente. » Le surlendemain, l'enfant est baptisée à Notre-Dame et reçoit le nom de Marie-Françoise-Thérèse. Le baptême, par lequel on devient chrétien, se donne alors dans les premiers jours. Marie, qui a douze ans, est sa marraine.
 

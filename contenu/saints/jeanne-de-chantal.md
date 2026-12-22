@@ -219,7 +219,7 @@ Le 13 décembre 1641, entre six et sept heures du soir, le jésuite qui l'assist
 
 ### Annecy
 
-![jeanne-de-chantal-basilique.jpg | La basilique de la Visitation, à Annecy, où reposent aujourd'hui son corps et celui de saint François de Sales, en 2015. | Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Basilique_de_la_Visitation_-_207.jpg]
+![jeanne-de-chantal-basilique.jpg | La basilique de la Visitation, à Annecy, où reposent aujourd'hui son corps et celui de saint François de Sales, en 2015. | Medium69 (William Crochot) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Basilique_de_la_Visitation_-_207.jpg]
 
 Son corps arrive à Annecy le 30 décembre 1641 et repose près de celui de François. Dans sa déposition, Vincent de Paul rapporte ce qu'a vu une « personne digne de foi », en qui les visitandines ont reconnu Vincent lui-même. Apprenant qu'elle était à l'extrémité, cette personne s'est mise à genoux pour prier pour elle. Elle a vu un petit globe, comme de feu, s'élever et s'unir à un autre plus lumineux, puis les deux entrer dans un troisième, infiniment plus grand. Il lui a été dit que le premier était l'âme de la mère de Chantal, le second celle de François, et le troisième l'essence divine.
 

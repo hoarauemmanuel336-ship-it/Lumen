@@ -183,7 +183,7 @@ Sur le pont Saint-Ange, il porte un jour dans ses bras un pauvre ramassé par te
 
 ### La peste et la guerre
 
-![camille-de-lellis-tibre.jpg | Saint Camille met les malades à l'abri pendant la crue du Tibre, gravure de Catharina Klauber. |  | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:St._Camillus_de_Lellis_rescuing_lives_and_offering_shelter_f_Wellcome_V0015208.jpg]
+![camille-de-lellis-tibre.jpg | Saint Camille met les malades à l'abri pendant la crue du Tibre, gravure de Catharina Klauber. | Wellcome Collection | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:St._Camillus_de_Lellis_rescuing_lives_and_offering_shelter_f_Wellcome_V0015208.jpg]
 
 L'ordre grandit vite, de Milan à Palerme. En 1595, le pape Clément VIII envoie des troupes en Hongrie, contre les Turcs, et demande à Camille huit religieux pour soigner les soldats malades et assister les mourants. C'est la première mission que le pape confie à son ordre. Ils suivent l'armée jusque sous les murs d'Esztergom, dans le froid et la pluie. En 1600, à Nola, près de Naples, une épidémie tue tant de gens que les prêtres de la ville sont morts ou en fuite. Sept pères y vont, confessent, portent la communion dans les rues vides, enterrent les morts. Cinq d'entre eux meurent.
 

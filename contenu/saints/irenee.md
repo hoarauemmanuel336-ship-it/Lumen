@@ -37,7 +37,7 @@ Il vient de loin. Il a grandi en Asie Mineure, l'ouest de la Turquie actuelle, s
 
 Polycarpe avait connu l'apôtre Jean. Il racontait ce que Jean et d'autres témoins lui avaient dit de Jésus, de ses miracles et de son enseignement, et l'enfant retrouvait dans les Écritures ce qu'il venait d'entendre. Bien plus tard, Irénée revoit encore l'endroit où le vieil homme s'asseyait, sa démarche, ses entrées et ses sorties. Il se rappelle mieux cette époque, dit-il, que les événements récents, car « ce que l'on apprend enfant grandit avec l'âme et ne fait plus qu'un avec elle ». Ces paroles, il les rumine depuis ce temps-là.
 
-Polycarpe avait aussi ses colères. Quand on enseignait devant lui des choses contraires à ce qu'il avait reçu, il se bouchait les oreilles et criait : « Ô bon Dieu, pour quels temps m'as-tu gardé, que je doive supporter cela ? » Puis il quittait les lieux.
+Polycarpe avait aussi ses colères. Irénée le connaissait assez pour écrire que, devant une doctrine contraire à ce qu'il avait reçu, le vieil homme se serait bouché les oreilles, se serait écrié, comme à son habitude, « Ô bon Dieu, pour quels temps m'as-tu gardé, que je doive supporter cela ? » et aurait quitté les lieux.
 
 ### Le vieil évêque et le feu
 
