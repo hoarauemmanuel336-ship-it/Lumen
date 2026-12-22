@@ -12,7 +12,10 @@
 <link rel="canonical" href="https://lumenveritatis.net/heures.html">
 <link rel="icon" href="/icones/lumen-192.png">
 <!--
-  LITURGIE DES HEURES
+  LITURGIE DES HEURES, une page du « missel » (CLAUDE.md, « Le missel ») :
+  elle a le même dessin que les pages qui s'ouvrent sur l'accueil
+  (habillage/accueil.css, « LE MISSEL »), titres centrés, sections en
+  italique crème, sans filet.
   Une page fixe, servie telle quelle, ouverte depuis le bloc « Prière des
   heures » de l'accueil. Elle donne le texte de chaque office du jour, un
   onglet par office, et s'ouvre sur l'office de l'heure qu'il est (les
@@ -25,10 +28,11 @@
 -->
 <style>
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:block;src:url(/polices/cormorant-garamond-latin-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400 700;font-display:block;src:url(/polices/cormorant-garamond-latin-italic.woff2) format('woff2')}
 @font-face{font-family:'Literata';font-style:normal;font-weight:300 700;font-display:block;src:url(/polices/literata-latin-normal.woff2) format('woff2')}
 @font-face{font-family:'Literata';font-style:italic;font-weight:300 700;font-display:block;src:url(/polices/literata-latin-italic.woff2) format('woff2')}
 @font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 700;font-display:block;src:url(/polices/eb-garamond-latin-normal.woff2) format('woff2')}
-:root{--or:#e6d0a0;--t1:rgba(255,255,255,.92);--t2:rgba(255,255,255,.78);--t3:rgba(255,255,255,.58);--filet:color-mix(in srgb,#e6d0a0 14%,transparent)}
+:root{--or:#e6d0a0;--t1:rgba(255,255,255,.92);--t2:rgba(255,255,255,.78);--t3:rgba(255,255,255,.58)}
 *{box-sizing:border-box}
 html{background:#000;color-scheme:dark;color:var(--t2);-webkit-text-size-adjust:100%}
 body{margin:0;background:#000;font-family:'Literata',Georgia,serif;font-size:calc(17px*var(--lvz,1));line-height:1.55}
@@ -36,33 +40,31 @@ body{margin:0;background:#000;font-family:'Literata',Georgia,serif;font-size:cal
 main{max-width:720px;margin:0 auto;padding:28px 22px 80px}
 .retour{display:inline-block;font-family:'EB Garamond',Georgia,serif;font-size:16px;color:var(--or);text-decoration:none;opacity:.85}
 .retour:hover{opacity:1}
-h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px;line-height:1.1;color:#fff;margin:34px 0 8px}
-.jour{font-family:'EB Garamond',Georgia,serif;font-size:16px;color:var(--t3);margin:0}
-.jour b{font-weight:500;color:var(--t1)}
-/* un onglet par office, comme les onglets de Mémoriser : un filet crème
-   sous celui où l'on est */
-.modes{display:flex;flex-wrap:wrap;gap:6px 26px;margin:30px 0 0;border-bottom:1px solid var(--filet)}
-.mode{background:none;border:0;padding:0 0 13px;font-family:'EB Garamond',Georgia,serif;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--t3);cursor:pointer;position:relative;transition:color .3s}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:46px;line-height:1.05;color:#fff;text-align:center;text-wrap:balance;margin:30px 0 12px}
+.jour{font-family:'EB Garamond',Georgia,serif;font-size:16.5px;line-height:1.4;color:var(--t3);text-align:center;text-wrap:balance;margin:0;min-height:2.8em} /* la place de la date et de la fête, tenue avant qu'elle arrive */
+.jour b{display:block;font-weight:500;color:var(--t1)}
+/* un onglet par office, comme tous les onglets du missel ; sur téléphone,
+   la rangée glisse sous le doigt */
+.modes{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px;margin:34px 0 0}
+.mode{flex:none;min-height:40px;padding:6px 0 8px;border:0;border-bottom:1px solid transparent;background:none;font-family:'EB Garamond',Georgia,serif;font-size:17px;line-height:1.3;color:var(--t3);cursor:pointer;transition:color .3s}
 .mode:hover{color:var(--t1)}
-.mode.on{color:var(--or)}
-.mode.on::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--or)}
+.mode.on{color:var(--or);border-bottom-color:var(--or)}
 .mode:focus{outline:none}
 .mode:focus-visible{color:var(--t1)}
-.office h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;line-height:1.15;color:#fff;margin:34px 0 0;padding-bottom:10px;
-  border-bottom:1px solid transparent;border-image:linear-gradient(90deg,color-mix(in srgb,#e6d0a0 38%,transparent),transparent) 1}
-/* chaque partie : son nom en étiquette crème, sa référence à côté */
-.partie{margin:26px 0 0}
-.nom{font-family:'EB Garamond',Georgia,serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin:0 0 8px;line-height:1.5}
-.nom .ref{letter-spacing:.04em;text-transform:none;font-size:15px;color:var(--t3);margin-left:10px}
+.office h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:38px;line-height:1.1;color:#fff;text-align:center;margin:44px 0 0}
+/* chaque partie : son nom en italique crème, sa référence dessous */
+.partie{margin:52px 0 0}
+.nom{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:27px;line-height:1.2;color:var(--or);text-align:center;text-wrap:balance;font-variant-numeric:lining-nums;margin:0 0 18px}
+.nom .ref{display:block;margin-top:4px;font-family:'EB Garamond',Georgia,serif;font-style:normal;font-weight:400;font-size:15.5px;line-height:1.35;color:var(--t3)}
 /* le titre d'une hymne, d'une lecture ou d'un texte des Pères : un titre
    droit, dans la police des titres, en crème forte (la crème des éléments
    moyens), au-dessus du texte blanc, pour qu'il ne se confonde pas avec la
    première ligne (Emmanuel) */
-.sous{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;font-weight:500;line-height:1.15;color:#d3ae6a;margin:0 0 14px}
+.sous{font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;font-weight:500;line-height:1.15;color:#d3ae6a;text-align:center;text-wrap:balance;margin:-6px 0 18px}
 /* le texte de l'office, justifié aux deux bords comme la Bible du site */
 .texte p{margin:0 0 10px;text-align:justify;hyphens:auto;-webkit-hyphens:auto;color:var(--t1)}
 .texte p:last-child{margin-bottom:0}
-.texte blockquote{margin:0 0 10px;padding-left:16px;border-left:1px solid var(--filet)}
+.texte blockquote{margin:0 0 10px;padding-left:16px}
 .texte .vn{font-family:'EB Garamond',Georgia,serif;font-size:.72em;color:var(--or);margin-right:3px}
 /* dans les lectures en prose, le numéro de verset est petit, en exposant,
    comme dans la Bible du site */
@@ -70,16 +72,19 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
 /* d'où vient le nom de l'office, sous son titre : le mot latin en
    italique, puis un verset, en italique entre guillemets, sa référence en
    gras */
-.origine{margin:16px 0 0;font-size:calc(16px*var(--lvz,1));line-height:1.6;color:var(--t2)}
+.origine{margin:20px 0 0;font-size:calc(16px*var(--lvz,1));line-height:1.6;color:var(--t2)}
 .origine i,.origine em{font-style:italic}
 .origine em{color:var(--t1)}
 .origine b{font-weight:600;color:var(--t1);white-space:nowrap}
-/* l'antienne : en retrait, en italique, avant son psaume */
-.partie.antienne .texte p{font-style:italic;color:var(--t2)}
-.partie.antienne{padding-left:16px;border-left:1px solid var(--filet)}
-.source{margin:46px 0 0;padding-top:16px;border-top:1px solid var(--filet);font-family:'EB Garamond',Georgia,serif;font-size:14px;color:var(--t3)}
-.source a{color:var(--or);text-decoration:none;border-bottom:1px solid color-mix(in srgb,#e6d0a0 40%,transparent)}
-.source a:hover{border-bottom-color:var(--or)}
+/* l'antienne, dite avant et après son psaume : centrée, en italique, sous
+   un nom discret, pour rester attachée au psaume qu'elle encadre */
+.partie.antienne{margin-top:40px}
+.partie.antienne .nom{margin-bottom:6px;font-family:'EB Garamond',Georgia,serif;font-style:normal;font-weight:400;font-size:15px;color:var(--t3)}
+.partie.antienne .texte p{font-style:italic;color:var(--t2);text-align:center;text-wrap:balance;hyphens:none;-webkit-hyphens:none}
+.partie.antienne+.partie:not(.antienne){margin-top:34px}
+.source{margin:64px 0 0;text-align:center;text-wrap:balance;line-height:1.4;font-family:'EB Garamond',Georgia,serif;font-size:14px;color:var(--t3)}
+.source a{color:var(--or);text-decoration:none}
+.source a:hover{color:#fff}
 .doux{margin:30px 0 0;font-family:'EB Garamond',Georgia,serif;font-size:calc(17px*var(--lvz,1));font-style:italic;color:var(--t3)}
 /* l'attente tient la place d'un office : quand le texte arrive, rien ne
    saute (la source, au pied de la page, reste hors de l'écran) */
@@ -88,11 +93,10 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
 @keyframes tourne{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.roue{animation-duration:2.4s}}
 @media (max-width:600px){
-  h1{font-size:33px}
-  .office h2{font-size:26px}
-  .sous{font-size:25px}
-  .modes{gap:4px 20px}
-  .mode{font-size:13px;letter-spacing:.14em;padding-bottom:11px}
+  h1{font-size:40px}
+  .office h2{font-size:34px}
+  .modes{flex-wrap:nowrap;justify-content:safe center;gap:22px;margin:28px -22px 0;padding:0 22px;overflow-x:auto;scrollbar-width:none}
+  .modes::-webkit-scrollbar{display:none}
   /* la Bible du site passe à 18 px sur téléphone : l'office aussi */
   body{font-size:calc(18px*var(--lvz,1))}
 }
@@ -104,6 +108,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
 <link rel="preload" href="/polices/eb-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/polices/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/polices/literata-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/cormorant-garamond-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <main>
@@ -235,7 +240,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
     [].slice.call(Z.querySelectorAll('.partie.prose .texte')).forEach(enProse);
     typo(Z);
     if (d.info && d.info.fete) {
-      document.getElementById('jour').innerHTML = esc(cap(fmtLong.format(dateDe(o)))) + ' · <b>' + esc(d.info.fete) + '</b>';
+      document.getElementById('jour').innerHTML = esc(cap(fmtLong.format(dateDe(o)))) + '<b>' + esc(d.info.fete) + '</b>';
       typo(document.getElementById('jour'));
     }
   }
@@ -274,6 +279,9 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:40px
       b.classList.toggle('on', on);
       b.setAttribute('aria-selected', on ? 'true' : 'false');
     });
+    /* sur téléphone, l'onglet ouvert vient au milieu de sa rangée */
+    var rangee = document.getElementById('modes'), ici = rangee.querySelector('.on');
+    if (ici && rangee.scrollWidth > rangee.clientWidth) rangee.scrollLeft = ici.offsetLeft - rangee.offsetLeft - (rangee.clientWidth - ici.offsetWidth) / 2;
     if (garde) history.replaceState(null, '', '#' + o);
     charge(o);
   }
