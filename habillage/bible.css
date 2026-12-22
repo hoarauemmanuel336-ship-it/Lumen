@@ -134,9 +134,10 @@ html body a.chap:hover{border-color:var(--h-l3);color:#fff;background:rgba(255,2
 html body .lecture-col{padding:72px 0 48px;animation:hMonte .5s var(--h-doux) both}
 html body .ch-tete{padding:0 56px}
 html body h2.ch-titre{font-family:var(--h-titre);font-weight:400;font-size:50px;line-height:1.06;color:#fff;text-wrap:balance}
-/* dans les titres, les chiffres ont la hauteur des capitales : « Genèse 1 »
-   ne se lit pas « Genèse I » */
-html body :is(h2.ch-titre,.nd-ref,.ch-texte .ch-sect){font-variant-numeric:lining-nums}
+/* dans les titres et les références des notes, des surlignages et des
+   signets, les chiffres ont la hauteur des capitales : « Genèse 1 » ne se lit
+   pas « Genèse I » */
+html body :is(h2.ch-titre,.nd-ref,.ch-texte .ch-sect,.nzm-ref,.nb2-ref,.surl-ref,.sgm-ref){font-variant-numeric:lining-nums}
 
 /* le signet : le ruban seul, sans cadre, comme le veut Emmanuel */
 

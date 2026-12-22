@@ -624,7 +624,7 @@ function qaMontreConv(vider){
   if(!P.libre)h+='<button type="button" class="qa-cite" aria-expanded="false" title="Voir tout le passage">'
     +'<span class="qa-cite-src">'+qaEsc(P.etiquette||'Passage')+'</span>'
     +'<span class="qa-cite-corps"><span class="qa-cite-txt">'+qaEsc(P.texte||'Toute la page')+'</span><span class="qa-cite-plus" aria-hidden="true"><i>…</i></span></span></button>';
-  else if(!QA_VU.length)h+='<p class="qa-accueil">Posez une question, demandez un livre, un diagramme ou un cours, ou cherchez dans votre bibliothèque.</p>';
+  else if(!QA_VU.length)h+='<p class="qa-accueil">Posez une question, ou cherchez dans votre bibliothèque.</p>';
   QA_VU.forEach((x,i)=>{h+=qaQuestionHtml(x,i)+qaMsgIA(x,i===QA_VU.length-1);});
   $qa('qa-fil').innerHTML=h;
   if(QA_ATTENTE&&QA_EN_COURS){const a=$qa('qa-fil').querySelector('.qa-accueil');if(a)a.remove();$qa('qa-fil').append(QA_EN_COURS.qd,QA_EN_COURS.rd);}
