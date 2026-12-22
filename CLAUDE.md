@@ -176,7 +176,7 @@ Pour les modèles de langage (LLM), le site n'utilise qu'Anthropic, par l'API Cl
 | `contenu/bible.json`, `contenu/bible-seraphin.json` (qui font référence) | `skills/bible/`, refaite à partir d'eux après toute correction |
 | `documentation/diagrammes-videos.md`, `fabrication/audio-texte.js` | `skills/video-animee/`, `skills/video-documentaire/` : ce qui vaut pour les vidéos du site s'écrit ici, ce qui vaut pour toute vidéo dans la skill |
 | ce qu'Étude ajoute en ouvrant le parcours, un cours ou un diagramme (`pages/etude.js`), `documentation/cours.md`, `documentation/diagrammes-videos.md` (les couleurs) | `skills/parcours-etude/`, `skills/cours-html/`, `skills/diagrammes-interactifs/`, chacune indépendante : une amélioration qui vaut pour tout parcours, cours ou diagramme passe de l'un à l'autre |
-| le langage visuel, les polices et la façon de relire (ce fichier) | `ecrire-une-skill.md` |
+| le langage visuel, les polices, la façon de relire et la méthode « Concevoir une page » (ce fichier) | `ecrire-une-skill.md` |
 | la règle « chercher le chemin » (« Façon de travailler avec Emmanuel ») | la même règle dans `instructions.md` |
 
 ## Le coffre R2
