@@ -154,14 +154,17 @@ function habille(octets, nom, dossier) {
    « sandbox » : il garde sa progression dans le navigateur et parle à
    la page qui l'accueille. Il change quand un cours est refait : le
    navigateur le revalide à chaque ouverture (sans le retélécharger s'il
-   n'a pas changé). Un cours que le coffre n'a pas, ou un coffre qui ne
-   répond pas, laisse la main au site : il sert sa propre copie s'il en
-   a une (parcours/cours/ dans le dépôt).
+   n'a pas changé). Un cours que le coffre n'a pas est introuvable (404) ;
+   un coffre qui ne répond pas est une panne passagère (503) : Étude refait
+   la demande puis propose « Réessayer », et les moteurs de recherche
+   gardent la page au lieu de l'oublier. Le site n'a pas de copie à lui :
+   périmée, elle passerait pour le vrai cours.
    Le robot range les cours compressés (gzip, type application/gzip) :
    ils voyagent ainsi deux à trois fois moins lourds, et le navigateur les
    décompresse lui-même. Le rare navigateur qui ne lit pas le gzip reçoit
    le cours décompressé ici. Un cours rangé sans compression part tel
    quel. */
+const enPanne = () => new Response('Le coffre ne répond pas. Réessayez dans un instant.', { status: 503, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '60' } });
 async function sertCours(req, nom, suite, dossier = 'cours/') {
   if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(nom)) return new Response('Introuvable.', { status: 404 });
   const entetes = {};
@@ -171,8 +174,8 @@ async function sertCours(req, nom, suite, dossier = 'cours/') {
   }
   let r;
   try { r = await demande(req.method === 'HEAD' ? 'HEAD' : 'GET', dossier + nom, { entetes }); }
-  catch (e) { return suite(); }
-  if (r.status !== 200 && r.status !== 304) return suite();
+  catch (e) { return enPanne(); }
+  if (r.status !== 200 && r.status !== 304) { try { await r.body?.cancel(); } catch (_) {} return r.status === 404 ? suite() : enPanne(); }
   const h = new Headers();
   for (const k of ['content-length', 'etag', 'last-modified']) {
     const v = r.headers.get(k);

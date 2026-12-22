@@ -36,8 +36,10 @@ const vaut = (motif, p) => motif.endsWith('*') ? p.startsWith(motif.slice(0, -1)
 
 /* le faux coffre : une clé est un fichier d'essais/coffre/, compressé (.gz)
    comme le robot range les siens, ou tel quel */
+const panne = { oui: false };
 function coffre() {
   return http.createServer((q, r) => {
+    if (panne.oui) { r.writeHead(500); return r.end(); }
     const cle = decodeURIComponent(new URL(q.url, 'http://x').pathname).replace(/^\/[^/]+\//, '');
     const f = path.join(COFFRE, cle);
     if (q.method !== 'GET' && q.method !== 'HEAD') { r.writeHead(405); return r.end(); }
@@ -67,8 +69,8 @@ export async function sert(port = 0) {
   }
   const regles = entetesDuSite();
   /* ce que les essais changent en cours de route : une page remplacée (une
-     mise en ligne simulée), un retard du réseau */
-  const reglages = { remplace: {}, retard: 0 };
+     mise en ligne simulée), un retard du réseau, un coffre en panne */
+  const reglages = { remplace: {}, retard: 0, get coffreEnPanne() { return panne.oui; }, set coffreEnPanne(v) { panne.oui = v; } };
 
   function fichier(p) {
     if (reglages.remplace[p] !== undefined) return { b: Buffer.from(reglages.remplace[p]), ext: path.extname(p) || '.html' };

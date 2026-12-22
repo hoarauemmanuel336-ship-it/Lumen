@@ -1405,12 +1405,9 @@ console.log('Copié : memoriser-sw.js + manifests + icônes');
    fichier. */
 if (fs.existsSync('parcours/la-foi-catholique.html')) {
   fs.mkdirSync(`${OUT}/parcours`, { recursive: true });
-  /* une copie de cours gardée dans le dépôt est servie quand le coffre
-     ne l'a pas (voir fichiers.js) */
-  if (fs.existsSync('parcours/cours')) {
-    fs.mkdirSync(`${OUT}/parcours/cours`, { recursive: true });
-    for (const f of fs.readdirSync('parcours/cours')) fs.copyFileSync(`parcours/cours/${f}`, `${OUT}/parcours/cours/${f}`);
-  }
+  /* le dépôt ne garde aucune copie des cours : elle vieillirait à côté du
+     coffre, et le site la servirait un jour à la place du vrai cours */
+  if (fs.existsSync('parcours/cours')) throw new Error('parcours : les cours vivent dans le coffre, pas dans parcours/cours/');
   const liens = JSON.parse(fs.readFileSync('parcours/cours.json', 'utf8'));
   const sommaire = JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'));
   let ph = fs.readFileSync('parcours/la-foi-catholique.html', 'utf8');

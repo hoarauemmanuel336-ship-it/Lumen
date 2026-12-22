@@ -28,7 +28,7 @@ Avec Spark, si un jour il y a beaucoup de lecteurs, la base peut s'arrêter jusq
 
 ### Cloudflare R2 (le coffre)
 
-Gratuit jusqu'à 10 Go gardés, 1 million d'écritures et 10 millions de lectures par mois ; l'envoi des fichiers aux lecteurs est toujours gratuit. Au-delà, la facture est petite (36 centimes de dollar par million de lectures) mais sans plafond, et R2 demande une carte enregistrée.
+Le coffre occupe environ 1,2 Go en décembre 2026, et ses sauvegardes à peu près autant : le robot de la sauvegarde s'arrête de lui-même avant 9,5 Go. Gratuit jusqu'à 10 Go gardés, 1 million d'écritures et 10 millions de lectures par mois ; l'envoi des fichiers aux lecteurs est toujours gratuit. Au-delà, la facture est petite (36 centimes de dollar par million de lectures) mais sans plafond, et R2 demande une carte enregistrée.
 
 À faire : dans Cloudflare, « Manage Account » puis « Billing » puis « Billable Usage », « Create budget alert » : une **alerte de budget** à 1 dollar, pour recevoir un courriel dès le premier dollar dépensé. Elle prévient, elle n'arrête rien ; mais à ce prix, le temps de réagir ne coûte que quelques centimes.
 

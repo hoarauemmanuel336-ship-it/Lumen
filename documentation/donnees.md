@@ -69,6 +69,8 @@ Le coffre est le bucket `lumen-ressources` de Cloudflare R2, sans accès public.
 | `etude/donnees.json`, `audios/{nom}.json`, `pages/nouveautes.html` | Ce que le robot du site range à chaque dépôt sur `main`, compressé (gzip) : les données d'Étude (le catalogue des vues d'ensemble et ce qu'Étude sait des fichiers de cours, tirés de `parcours/diagrammes.json` et `parcours/cours-sommaire.json`), le texte qui suit la voix de chaque audio (`contenu/audios/`) et la page des nouveautés. Ils se servent à `/donnees-etude.json`, `/audios/{nom}.json` et `/nouveautes.html` ; sans eux, le site sert la copie de sa dernière fabrication. |
 | `res_code/…`, `art_code/…`, `res_avant/…`, `art_avant/…`, `res_medias/…`, `art_medias/…`, `arrivees/…`, `a-ranger/…`, `index/…` | Les anciennes pages, copies et fichiers joints des ressources et des articles de la page d'avant, sans page pour les afficher. L'IA du site lit encore leurs pages. |
 
+| `sauvegardes/…` | Les sauvegardes du coffre et de la base de données (plus bas, « Les sauvegardes »). Le site ne les sert à personne. |
+
 Le navigateur lit le coffre par `/fichiers/{clé}`, `/parcours/cours/{fichier}`, `/parcours/diagrammes/{fichier}`, `/parcours/videos/{fichier}`, `/donnees-etude.json`, `/audios/{nom}.json` et `/nouveautes.html` : c'est `netlify/edge-functions/fichiers.js`. `/fichiers/` ne répond qu'au compte d'Emmanuel, d'après le jeton de connexion joint à la demande (ce sont ses anciennes ressources, qui ne deviendront pas publiques) ; les cours et les articles sont ouverts à tous. `/api/fichiers` (adresse d'envoi signée, copie, effacement, liste, écriture d'une petite liste) ne répond qu'au compte d'Emmanuel.
 
 ### Le robot du coffre
@@ -94,6 +96,27 @@ Une session de Claude peut pousser des branches, mais pas en supprimer : le pass
 3. Pousser, depuis `main`, une branche `menage/{nom}` qui ajoute `menage/liste.txt`, une branche par ligne.
 
 Le robot supprime chaque branche de la liste, écrit un bilan (supprimées, gardées, non supprimées) et efface sa propre branche. Il ne touche jamais à `main`, aux branches `sauvegarde/…`, `travail/…` et `notes/…`, ni à une branche protégée, même si la liste les nomme. Le bilan se lit dans l'onglet Actions du dépôt.
+
+## Les sauvegardes
+
+Chaque nuit, le robot de la sauvegarde (`.github/workflows/sauvegarde.yml`) garde deux choses dans le rangement `sauvegardes/` du coffre :
+
+- **Le coffre** (`.github/coffre/sauvegarde.py`). `sauvegardes/fichiers/` porte chaque contenu une seule fois, et `sauvegardes/listes/{AAAA-MM-JJ}.json` dit quel contenu portait chaque clé ce jour-là : un fichier qui ne change pas n'occupe qu'une copie. Les trente derniers jours restent, puis le premier de chaque mois pendant un an.
+- **La base de données** (`.github/coffre/base.py`). Tous les documents, dans `sauvegardes/base/{AAAA-MM-JJ}.json.gz`, pendant trente jours. La page de confidentialité le dit : un compte supprimé disparaît des sauvegardes trente jours plus tard, et une restauration ne se fait jamais que pour un compte nommé.
+
+Le robot s'arrête sans rien effacer, et GitHub prévient par courriel, quand le coffre a perdu plus d'un cinquième de ses fichiers, quand la place approche les 10 Go gratuits, ou quand la base demanderait plus de 25 000 lectures (l'offre gratuite en donne 50 000 par jour, partagées avec les lecteurs).
+
+**Rendre un fichier du coffre.** Une restauration change ce que voient les lecteurs : elle demande l'accord d'Emmanuel. L'IA pousse, depuis `main`, une branche `restaure/{nom}` qui porte `restaure/demande.json`, de la forme `{"jour": "AAAA-MM-JJ", "cles": ["cours/64-la-messe.html", "diagrammes/"], "faire": false}` (une clé qui finit par « / » vaut tout le rangement). Le robot garde d'abord l'état présent, puis dit ce qui changerait ; la même demande avec `"faire": true` le fait. Il n'efface rien de ce qui est apparu depuis. Un cours rendu doit rester celui que décrit `parcours/cours-sommaire.json`.
+
+**Rendre les données d'un compte.** `python3 .github/coffre/base.py rend AAAA-MM-JJ {identifiant du compte} [bibleNotes/]`, lancé par un robot écrit pour l'occasion, avec `ESSAI=oui` d'abord, qui compte sans rien changer. Jamais sans la demande du titulaire du compte ou d'Emmanuel.
+
+**La clé de la base.** Le robot ouvre la base avec le secret `FIREBASE_COMPTE` du dépôt. Tant qu'il manque, il ne garde que le coffre et le signale. Emmanuel le pose lui-même, une fois, sans que la clé passe par une conversation :
+
+1. Console Firebase, projet « lumen-veritatis », roue dentée, « Paramètres du projet », onglet « Comptes de service », « Générer une nouvelle clé privée » : un fichier se télécharge.
+2. GitHub, dépôt Lumen, « Settings », « Secrets and variables », « Actions », « New repository secret » : nom `FIREBASE_COMPTE`, valeur : tout le contenu du fichier.
+3. Supprimer le fichier de l'ordinateur : il ouvre toute la base à qui le possède.
+
+**Ce que ces sauvegardes ne couvrent pas.** Elles vivent dans le même compte Cloudflare que le coffre : elles protègent d'une erreur ou d'un écrasement, pas de la perte de ce compte.
 
 ## Supprimer un compte
 

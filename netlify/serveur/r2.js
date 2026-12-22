@@ -37,13 +37,18 @@ export function etatSecrets() {
   };
 }
 
-let CLIENT = null;
-function client() {
-  if (CLIENT) return CLIENT;
+/* Un coffre qui trébuche est redemandé. Une lecture l'est trois fois, en
+   moins d'une seconde : au-delà, mieux vaut dire la panne que faire attendre
+   le lecteur. Une écriture insiste davantage (dix fois), pour ne pas perdre
+   ce qui vient d'être fait (la voix d'une méditation, par exemple). */
+const CLIENTS = {};
+function client(lecture) {
+  const n = lecture ? 3 : 10;
+  if (CLIENTS[n]) return CLIENTS[n];
   const id = env('R2_ACCESS_KEY_ID'), secret = env('R2_SECRET_ACCESS_KEY');
   if (!id || !secret || !env('R2_ENDPOINT')) return null;
-  CLIENT = new AwsClient({ accessKeyId: id, secretAccessKey: secret, service: 's3', region: 'auto' });
-  return CLIENT;
+  CLIENTS[n] = new AwsClient({ accessKeyId: id, secretAccessKey: secret, service: 's3', region: 'auto', retries: n });
+  return CLIENTS[n];
 }
 
 export function cleValide(cle) {
@@ -61,7 +66,7 @@ function adresse(cle, requete) {
 
 /* une demande signée vers le coffre */
 export async function demande(methode, cle, { requete = '', entetes = {}, corps } = {}) {
-  const c = client();
+  const c = client(methode === 'GET' || methode === 'HEAD');
   if (!c) throw new Error('secrets');
   return c.fetch(adresse(cle, requete), { method: methode, headers: entetes, body: corps });
 }

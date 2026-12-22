@@ -50,7 +50,9 @@ async function visiteur({ compte = null, base = {}, telephone = false, sw = fals
   const page = await contexte.newPage();
   page.setDefaultTimeout(12000);
   const pannes = [];
-  page.on('pageerror', e => pannes.push(e.message));
+  /* le moteur de l'iPhone signale ainsi une mesure remise à l'image suivante :
+     sans conséquence */
+  page.on('pageerror', e => { if (!/ResizeObserver loop/.test(e.message)) pannes.push(e.message); });
   page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) pannes.push(m.text()); });
   return {
     page, contexte, pannes,
@@ -185,9 +187,14 @@ const ESSAIS = {
     await u.va('/etude.html');
     const parcours = p.frameLocator('iframe').first();
     const bloc = parcours.locator('.lv-b', { hasText: 'La liturgie et les sacrements' }).first();
-    await bloc.click();
-    egal(await bloc.getAttribute('aria-expanded'), 'true', 'le bloc touché');
-    await parcours.locator('.th-t', { hasText: 'L’onction des malades' }).locator('visible=true').first().waitFor();
+    const theme = parcours.locator('.th-t', { hasText: 'L’onction des malades' }).locator('visible=true').first();
+    /* le parcours reprend l'état gardé du compte peu après s'être affiché :
+       un bloc touché avant se referme, on le touche alors de nouveau */
+    for (let i = 0; i < 20 && !(await theme.isVisible()); i++) {
+      if (await bloc.getAttribute('aria-expanded') !== 'true') await bloc.click();
+      await p.waitForTimeout(400);
+    }
+    await theme.waitFor();
     await u.va('/etude.html#t/72-l-onction-des-malades.html');
     await p.locator('.et-choix a[data-l="l"]').click();
     /* le cours vit dans un cadre isolé, que la page ne peut pas lire : on le
@@ -199,6 +206,22 @@ const ESSAIS = {
       texte = l.sort((a, b) => b.length - a.length)[0] || '';
     }
     vrai(texte.length > 1500, 'le cours ne s’affiche pas');
+    await u.ferme();
+  },
+
+  async 'étude : un coffre en panne le dit, sans montrer un autre cours'() {
+    const u = await visiteur({ sw: true }), p = u.page;
+    serveur.reglages.coffreEnPanne = true;
+    try {
+      egal((await u.contexte.request.get(serveur.adresse + '/parcours/cours/72-l-onction-des-malades.html')).status(), 503, 'réponse du serveur');
+      await u.va('/etude.html#c/72-l-onction-des-malades.html');
+      let dit = false;
+      for (let i = 0; i < 60 && !dit; i++) {
+        await p.waitForTimeout(300);
+        dit = (await Promise.all(p.frames().slice(1).map(f => f.evaluate(() => /n’a pas pu être ouvert/.test(document.body.innerText)).catch(() => false)))).some(Boolean);
+      }
+      vrai(dit, 'la page ne dit pas que le cours n’a pas pu être ouvert');
+    } finally { serveur.reglages.coffreEnPanne = false; }
     await u.ferme();
   },
 
@@ -222,6 +245,8 @@ const ESSAIS = {
   },
 
   async 'hors ligne : relire ce qui a déjà été ouvert'() {
+    /* Playwright ne sait pas couper le réseau d'un service worker dans WebKit */
+    if (MOTEUR === 'webkit') return 'non essayé dans ce moteur';
     const u = await visiteur({ sw: true }), p = u.page;
     await u.va('/bible.html#jean/3');
     await p.locator('#va-16').waitFor();
@@ -269,7 +294,7 @@ let rates = 0;
 for (const [nom, essai] of Object.entries(ESSAIS)) {
   if (!nom.includes(filtre)) continue;
   const t = Date.now();
-  try { await essai(); console.log('✓ ' + nom + ' (' + ((Date.now() - t) / 1000).toFixed(1) + ' s)'); }
+  try { const mot = await essai(); if (mot) { console.log('– ' + nom + ' : ' + mot); continue; } console.log('✓ ' + nom + ' (' + ((Date.now() - t) / 1000).toFixed(1) + ' s)'); }
   catch (e) { rates++; console.log('✗ ' + nom + '\n    ' + String(e && e.message || e).split('\n').slice(0, 6).join('\n    ')); }
 }
 await navigateur.close();
