@@ -2054,6 +2054,14 @@
      sans s'interrompre si elle se fait entendre. */
   var VU = null, MEDSEC = null;
   var fmtAv = new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' });
+  /* LE TITRE DU JOUR NE RÉPÈTE PAS LA DATE : aux féries que le calendrier ne
+     nomme que par leur date (« 22 décembre », « 3 janvier »), déjà écrite
+     au-dessus, il dit leur place dans l'année liturgique. */
+  function nomFete(j, d) {
+    if (!/^\d+(er)? (décembre|janvier)$/.test(j.n)) return j.n;
+    var s = cap(new Intl.DateTimeFormat('fr-FR', { weekday: 'long' }).format(d));
+    return j.s === 'AV' && ORDF[j.w - 1] ? s + ' de la ' + ORDF[j.w - 1] + ' semaine de l’Avent' : j.s === 'NO' ? s + ' du Temps de Noël' : j.n;
+  }
   function affiche(d) {
     var t = new Date(); t = new Date(t.getFullYear(), t.getMonth(), t.getDate());
     d = d && jour(d) ? d : t;
@@ -2065,7 +2073,7 @@
        psautier) ; à côté, l'encadré de l'office du moment */
     var h = '<div class="lit-haut"><div class="lit-tete">';
     h += '<p class="lit-date">' + esc(cap(fmtLong.format(d))) + (auj ? '<span class="lit-heure-ici"> · ' + heureIci() + '</span>' : '') + '</p>';
-    h += '<h2 class="lit-fete">' + esc(typo(j.n)) + '</h2>';
+    h += '<h2 class="lit-fete">' + esc(typo(nomFete(j, d))) + '</h2>';
     var rg = rangDe(j.n, j.r, 0);
     h += '<p class="lit-etiqs">' + (rg ? etiq(rg, 'rang:' + rg) : '') + etiq(pastille(j.c) + COUL[j.c], 'couleur') + (j.p ? etiq('<span>Psautier, ' + ord(j.p) + ' semaine</span>', 'psautier', 1) : '') + '</p>';
     (j.x || []).forEach(function (x) {

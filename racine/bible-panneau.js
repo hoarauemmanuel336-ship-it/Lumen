@@ -160,6 +160,10 @@
   + 'padding:16px 7px;cursor:pointer;user-select:none;transition:color .3s,border-color .35s,box-shadow .4s}'
   + '#bp-tab:hover{color:var(--or-pale,#f8f3e6);border-color:var(--or,#e6d0a0)}'
   + '#bp-tab.bp-tab-masque{display:none!important}'
+  /* sur téléphone, l'onglet se range dans le bord pendant qu'on descend */
+  + '@media(pointer:coarse),(max-width:720px){html body #bp-tab{transition:transform .28s ease,visibility 0s}'
+  + 'html body #bp-tab.bp-tab-range{transform:translate(-105%,-50%);visibility:hidden;transition:transform .28s ease,visibility 0s .28s}}'
+  + '@media(prefers-reduced-motion:reduce){html body #bp-tab,html body #bp-tab.bp-tab-range{transition:none}}'
   /* Le tiroir a le rythme du sommaire des cours (Emmanuel) : il s'ouvre en
      0,38 s en se posant doucement, et se referme plus vite, en 0,26 s, en
      accélérant, pour rendre aussitôt la page. Le voile suit le même rythme ;
@@ -255,6 +259,21 @@
   obApplique();
   window.addEventListener('storage',obApplique);
   window.addEventListener('resize',obApplique);
+  /* SUR TÉLÉPHONE, L'ONGLET LAISSE LIRE : posé sur le bord, il couvrait le
+     début des lignes. Il se range quand on descend, revient dès qu'on remonte,
+     et reste là en haut et tout en bas de la page. Les petits à-coups du doigt
+     (moins de 12 px) et le rebond de l'iPhone aux deux bouts ne comptent pas. */
+  (function(){
+    var y0=Math.max(0,window.scrollY||0),prevu=false;
+    function suit(){
+      prevu=false;
+      var fin=document.documentElement.scrollHeight-window.innerHeight,y=Math.max(0,Math.min(window.scrollY||0,fin));
+      if(y<40||y>fin-24){tab.classList.remove('bp-tab-range');y0=y;return;}
+      if(Math.abs(y-y0)<12)return;
+      tab.classList.toggle('bp-tab-range',y>y0);y0=y;
+    }
+    window.addEventListener('scroll',function(){if(!prevu){prevu=true;requestAnimationFrame(suit);}},{passive:true});
+  })();
   var corps = document.getElementById('bp-corps');
 
   /* ───────── Données ───────── */
