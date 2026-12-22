@@ -156,6 +156,7 @@ html body .ch-texte .ch-sect{
   text-align:center;text-wrap:balance;-webkit-hyphens:none;hyphens:none;
 }
 html body .ch-texte .ch-sect:first-child{margin-top:0}
+html body .ch-texte .ch-sect .cs-p{display:inline-block;max-width:100%;text-wrap:balance}
 
 /* LETTRES DES POÈMES ALPHABÉTIQUES : plus discrètes qu'un titre de section,
    elles marquent la strophe sans couper la lecture */

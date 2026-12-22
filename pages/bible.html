@@ -2155,6 +2155,14 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
      premier repeint. Les coupures sont des POSITIONS : l'espace qui termine
      une ligne reste dans cette ligne, donc la suite des caractères affichés
      est exactement celle du verset et aucune position ne se décale. */
+  /* UN TITRE DE SECTION TROP LONG POUR SA LIGNE passe à la suivante après ses
+     deux-points (« Confiance et détresse : / « En tes mains… » ») : chaque
+     moitié est un bloc, qui ne se coupe que s'il dépasse à lui seul la ligne. */
+  function titreCoupe(t){
+    var i = t.indexOf(': ');
+    if (i < 0) return esc(t);
+    return '<span class="cs-p">' + esc(t.slice(0, i + 1)) + '</span> <span class="cs-p">' + esc(t.slice(i + 2)) + '</span>';
+  }
   function corpsVerset(v, text, frags, coupes, vers){
     /* le chiffre a sa propre boîte (.vnn) : c'est elle qui porte le filet
        d'une note */
@@ -3628,7 +3636,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
            + '<p class="par prologue">' + esc(ch.prologue.t).replace(/\u2060(\d+[a-z]*)\u2060/g, '<sup class="vsub">\u2060$1\u2060</sup>') + '</p>';
       }
       ch.versets.forEach(function(v){
-        if (secT[v.v]) { ferme(); h += '<div class="ch-sect">' + esc(secT[v.v]) + '</div>'; }
+        if (secT[v.v]) { ferme(); h += '<div class="ch-sect">' + titreCoupe(secT[v.v]) + '</div>'; }
         if (letT[v.v]) { ferme(); h += '<div class="ch-lettre">' + esc(letT[v.v]) + '</div>'; }
         if (v.p) {
           ferme();
