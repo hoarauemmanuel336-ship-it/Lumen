@@ -1,0 +1,49 @@
+# Le robot de la sauvegarde. Chaque nuit, il garde l'état du coffre R2 et de
+# la base de données dans le rangement sauvegardes/ du coffre, que le site ne
+# sert pas (.github/coffre/sauvegarde.py et base.py). Une branche
+# « restaure/… » qui porte restaure/demande.json rend au coffre ce qu'une
+# sauvegarde a gardé (.github/coffre/restaure.py), après avoir gardé l'état
+# présent ; elle change ce que voient les lecteurs, et demande donc l'accord
+# d'Emmanuel. Le mode d'emploi est dans documentation/donnees.md, « Les
+# sauvegardes ».
+name: Sauvegarde
+
+on:
+  schedule:
+    - cron: '37 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, 'restaure/**']
+    paths: ['.github/workflows/sauvegarde.yml', '.github/coffre/sauvegarde.py', '.github/coffre/base.py', 'restaure/**']
+
+permissions:
+  contents: read
+
+# une sauvegarde à la fois : le ménage de l'une ne doit pas croiser l'autre
+concurrency:
+  group: sauvegarde
+  cancel-in-progress: false
+
+env:
+  AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+  AWS_DEFAULT_REGION: auto
+  AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+  AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+
+jobs:
+  sauvegarde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Garder le coffre
+        run: python3 .github/coffre/sauvegarde.py
+      - name: Garder la base de données
+        if: ${{ !cancelled() }}
+        env:
+          FIREBASE_COMPTE: ${{ secrets.FIREBASE_COMPTE }}
+        run: python3 .github/coffre/base.py
+      - name: Rendre ce qui est demandé
+        if: startsWith(github.ref_name, 'restaure/')
+        run: python3 .github/coffre/restaure.py

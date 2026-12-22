@@ -5,7 +5,7 @@
    le site en ligne ne se sert pas tels que Netlify les publie, Netlify s'en
    passe. Ce sont ceux de l'IA et des robots, dont le site ne se sert
    jamais : la documentation, le guide du projet, le README et les robots
-   GitHub ; et ceux que le site lit dans le coffre, où le robot du site les range à
+   GitHub, et les essais ; et ceux que le site lit dans le coffre, où le robot du site les range à
    chaque dépôt (.github/workflows/site.yml, netlify/edge-functions/
    fichiers.js) : le catalogue des vues d'ensemble, le sommaire des cours,
    le texte des audios, la page des nouveautés et les vies des saints. Un
@@ -17,6 +17,7 @@
 const { execSync } = require('child_process');
 
 const HORS_SITE = [/^documentation\//, /^CLAUDE\.md$/, /^README\.md$/, /^\.github\//,
+  /^essais\/(?!references\.js$)/,
   /^parcours\/diagrammes\.json$/, /^parcours\/cours-sommaire\.json$/, /^contenu\/audios\//, /^contenu\/audios-textes\//,
   /^racine\/nouveautes\.html$/, /^contenu\/saints\//];
 

@@ -93,7 +93,7 @@ Après chaque assemblage, l'IA regarde chaque figure sur capture, comme quelqu'u
 
 ## Le découpage
 
-Environ 173 paires pour les 105 thèmes. Chaque ligne donne le thème, le nombre de paires, puis l'ensemble couvert par chacune (séparées par « · »).
+Environ 173 paires pour les 106 thèmes. Chaque ligne donne le thème, le nombre de paires, puis l'ensemble couvert par chacune (séparées par « · »).
 
 ### La Révélation et sa transmission (5)
 - La Révélation (1)

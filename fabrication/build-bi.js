@@ -8,6 +8,9 @@
    ============================================================ */
 const fs = require('fs');
 const path = require('path');
+/* les longues pages se rangent en morceaux (pages/etude/, pages/bible/…) :
+   lit() rend la page entière */
+const { lit: litPage } = require('./morceaux.js');
 
 /* ── LES DOSSIERS DU DÉPÔT ──
    Ce fichier vit dans fabrication/ et travaille depuis la racine du dépôt,
@@ -121,10 +124,18 @@ function communJS(page) {
   const savoir = { instructions: '', humaniser: '' };
   try { savoir.instructions = fs.readFileSync('ia/instructions.md', 'utf8'); } catch (e) { console.warn('⚠ ia/instructions.md absent'); }
   try { savoir.humaniser = fs.readFileSync('ia/humaniser.md', 'utf8'); } catch (e) { console.warn('⚠ ia/humaniser.md absent'); }
+  const lit = n => JSON.parse(fs.readFileSync('parcours/' + n + '.json', 'utf8'));
+  const taille = {
+    blocs: lit('divisions').divisions.reduce((n, d) => n + d.blocs.length, 0),
+    themes: Object.keys(lit('cours-sommaire')).length,
+    sujets: Object.keys(lit('cours')).length,
+  };
   fs.mkdirSync('netlify/savoir', { recursive: true });
   fs.writeFileSync('netlify/savoir/savoir.js',
     '/* Fichier écrit par la fabrication (fabrication/build-bi.js) à partir de ia/ : ne pas le modifier à la main. */\n'
-    + 'export const SAVOIR = ' + JSON.stringify(savoir) + ';\n');
+    + 'export const SAVOIR = ' + JSON.stringify(savoir) + ';\n'
+    + "/* la taille du parcours, que l'IA du site annonce (netlify/edge-functions/ia.js) */\n"
+    + 'export const PARCOURS = ' + JSON.stringify(taille) + ';\n');
   console.log("Savoir de l'IA : règles d'écriture du site");
 }
 
@@ -140,6 +151,19 @@ if (fs.existsSync(CONTENU + 'settings.json')) {
       console.log('Apparence : couleur d\'accent personnalisée', a);
     }
   } catch (e) { console.warn('settings.json illisible, accent par défaut'); }
+}
+
+/* ── L'ANALYSE DES RÉFÉRENCES, UNE SEULE SOURCE ──
+   commun/references.js entre, à la place de la marque LV_REFERENCES, dans la
+   page Bible, l'onglet Bible et la barre du haut. Ses exemples
+   (essais/references.js) se relisent d'abord : une recherche cassée arrête
+   la fabrication, donc la mise en ligne. */
+const REFERENCES_JS = fs.readFileSync('commun/references.js', 'utf8');
+require('../essais/references.js').verifie(REFERENCES_JS);
+function poseReferences(texte, nom) {
+  const morceaux = texte.split('/*LV_REFERENCES*/');
+  if (morceaux.length !== 2) throw new Error('recherche : la marque LV_REFERENCES doit paraître une fois dans ' + nom);
+  return morceaux.join(REFERENCES_JS);
 }
 
 /* ---- textes de l'interface ---- */
@@ -308,9 +332,12 @@ const BARRE_JS = `(function(){
      serveur, sans cache, et fait vérifier les service workers. Une nouvelle
      version : la page se recharge, mais jamais au milieu d'un geste (champ
      en cours d'écriture, note ouverte, série de Mémoriser, conversation
-     avec l'IA, fenêtre ouverte) ; elle attend alors le retour suivant. */
+     avec l'IA, fenêtre ouverte) ; elle attend alors le retour suivant.
+     Sur un réseau lent, le service worker affiche d'abord la page gardée ;
+     si le serveur en a une plus récente, il le dit (lvPagePerimee) et la
+     même règle s'applique. */
   (function(){
-    var vue=null,vu=0;
+    var vue=null,vu=0,perimee=false;
     function occupee(){
       var a=document.activeElement;
       if(a&&(a.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))return true;
@@ -320,7 +347,12 @@ const BARRE_JS = `(function(){
       var st=document.querySelector('section#study');
       return !!(st&&st.style.display==='block');
     }
+    try{if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('message',function(e){
+      if(!e.data||!e.data.lvPagePerimee)return;
+      perimee=true;if(!occupee())location.reload();
+    });}catch(e){}
     function verifie(){
+      if(perimee&&!occupee()){location.reload();return;}
       var t=Date.now();if(t-vu<15000)return;vu=t;
       try{if('serviceWorker' in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.update().catch(function(){});});}).catch(function(){});}catch(e){}
       fetch('/version.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
@@ -734,134 +766,17 @@ const RECH_JS = `(function(){
   var L=window.LUMEN||{base:'',lang:'fr',empty:''};
   var charge=false,enCours=false;
   /* références bibliques : « Jean 3:16 » ouvre la Bible depuis n'importe où,
-     sur la table LUMEN_BIBLE injectée dans recherche-<lang>.js.
-     LA RECHERCHE EST UNE SEULE ET MÊME CHOSE PARTOUT : cette barre, la loupe
-     de la page Bible (pages/bible.html) et l'onglet Bible
-     (racine/bible-panneau.js) ont la même analyse, la même ligne d'aide et le
-     même résultat, et changent toujours ensemble (Emmanuel : « c'est censé
-     être la même chose, le même fonctionnement »). */
-  var BALIAS={'genese':['gn','gen'],'exode':['ex','exo'],'levitique':['lv','lev'],'nombres':['nb','nbr','num'],'deuteronome':['dt','deut'],'josue':['jos'],'juges':['jg','jug'],'ruth':['rt'],'1-samuel':['1s','1sam','1sm'],'2-samuel':['2s','2sam','2sm'],'1-rois':['1r','1roi'],'2-rois':['2r','2roi'],'1-chroniques':['1ch','1chr','1par'],'2-chroniques':['2ch','2chr','2par'],'esdras':['esd'],'nehemie':['ne','neh'],'tobie':['tb','tob'],'judith':['jdt'],'esther':['est'],'1-maccabees':['1m','1ma','1mac','1macc'],'2-maccabees':['2m','2ma','2mac','2macc'],'job':['jb'],'psaumes':['ps','psaume'],'proverbes':['pr','prv','prov'],'ecclesiaste':['qo','eccl','qohelet'],'cantique-des-cantiques':['ct','cant','cantique','cantiques'],'sagesse':['sg','sag'],'ecclesiastique':['si','sir','siracide','eccli','ecclesiastique'],'isaie':['is','isa','esaie'],'jeremie':['jr','jer'],'lamentations':['lm','lam'],'baruch':['ba','bar'],'ezechiel':['ez','eze'],'daniel':['dn','dan'],'osee':['os'],'joel':['jl'],'amos':['am'],'abdias':['ab','abd'],'jonas':['jon'],'michee':['mi','mich'],'nahum':['na','nah'],'habacuc':['ha','hab'],'sophonie':['so','soph'],'aggee':['ag','agg'],'zacharie':['za','zac'],'malachie':['ml','mal'],'matthieu':['mt','mat','matt'],'marc':['mc'],'luc':['lc'],'jean':['jn'],'actes':['ac','act'],'romains':['rm','rom'],'1-corinthiens':['1co','1cor'],'2-corinthiens':['2co','2cor'],'galates':['ga','gal'],'ephesiens':['ep','eph'],'philippiens':['ph','phil','php'],'colossiens':['col'],'1-thessaloniciens':['1th','1thes','1thess'],'2-thessaloniciens':['2th','2thes','2thess'],'1-timothee':['1tm','1tim'],'2-timothee':['2tm','2tim'],'tite':['tt','tit'],'philemon':['phm','phlm'],'hebreux':['he','heb'],'jacques':['jc','jac'],'1-pierre':['1p','1pi'],'2-pierre':['2p','2pi'],'1-jean':['1jn'],'2-jean':['2jn'],'3-jean':['3jn'],'jude':['jud'],'apocalypse':['ap','apc','apoc']};
-  /* mêmes noms additifs que le tiroir Bible (bible-panneau.js), pour que la
-     recherche du site reconnaisse les mêmes références */
-  (function(){var X={       'josue':['joshua','josh'],'juges':['judg','jdg'],       '1-samuel':['1samuel'],'2-samuel':['2samuel'],       '1-rois':['3rois','3r','3kings'],'2-rois':['4rois','4r','4kings'],       '1-chroniques':['1chronicles','1chron','1paralipomenes'],'2-chroniques':['2chronicles','2chron','2paralipomenes'],       'esdras':['ezra','1esdras'],'nehemie':['nehemiah','nehemias','2esdras','neemie'],'tobie':['tobit'],       'psaumes':['psalm','pss'],       'ecclesiaste':['qoheleth','coheleth','eccles'],       'cantique-des-cantiques':['songofsongs','songofsolomon','canticles','canticleofcanticles'],       'ecclesiastique':['sirach','bensira','sirac','ecclus'],       'sagesse':['wisdom','wis','sagessedesalomon','wisdomofsolomon'],       'isaie':['isaiah'],'jeremie':['jeremiah'],       'lamentations':['threnes','lamentationsdejeremie'],       'ezechiel':['ezekiel','ezek'],       'osee':['hosea','hos'],'abdias':['obadiah','obad'],'jonas':['jonah'],'michee':['micah','mic'],       'habacuc':['habakkuk'],'sophonie':['zephaniah','zeph'],'aggee':['haggai','hag'],       'zacharie':['zechariah','zech'],'malachie':['malachi'],       '1-maccabees':['1maccabees'],'2-maccabees':['2maccabees'],       'matthieu':['matthew'],'marc':['mk'],'luc':['lk'],'actes':['actsoftheapostles','actesdesapotres'],       '1-thessaloniciens':['1thessalonians'],'2-thessaloniciens':['2thessalonians'],       '1-timothee':['1timothy'],'2-timothee':['2timothy'],       'jacques':['jas'],'1-pierre':['1peter','1pet'],'2-pierre':['2peter','2pet'],       '1-jean':['1john'],'2-jean':['2john'],'3-jean':['3john'],       'apocalypse':['revelation','rev','revelations','apocalypsedejean']     };Object.keys(X).forEach(function(k){BALIAS[k]=(BALIAS[k]||[]).concat(X[k]);});})();
-  /* ── Fautes de frappe et façons de dire ──
-     Avant d'analyser une référence, on ramène les façons courantes de la
-     dire à la forme attendue : « saint », « évangile de », « lettre aux »,
-     « livre des » s'effacent ; « première », « deuxième », « I », « II »
-     deviennent 1, 2, 3 ; un chiffre collé au nom (« jean3:16 ») en est
-     détaché. Puis, quand un nom n'est reconnu ni tel quel ni par son début,
-     on cherche le livre le plus proche à une ou quelques lettres près
-     (« mathieu », « apocalipse », « marcs »), seulement s'il est seul à
-     être aussi proche : dans le doute, on ne devine pas. */
-  function refPrepare(s){
-    s = ' ' + String(s).replace(/[\\u2019\\u0060]/g, "'") + ' ';
-    s = s.replace(/\\s(?:evangiles?|livres?|lettres?|epitres?)\\s+(?:selon\\s|de\\s|des\\s|du\\s|aux\\s|a\\s|d')?/g, ' ');
-    s = s.replace(/\\s(?:selon\\s+)?(?:saint|sainte|st|ste)\\s/g, ' ');
-    s = s.replace(/^\\s*(?:premiere|premier|1ere|1re|1er|i)\\s+/, ' 1 ')
-         .replace(/^\\s*(?:deuxieme|seconde|second|2eme|2e|ii)\\s+/, ' 2 ')
-         .replace(/^\\s*(?:troisieme|3eme|3e|iii)\\s+/, ' 3 ');
-    s = s.replace(/([a-z])(\\d)/g, '$1 $2');
-    return s.replace(/\\s+/g, ' ').trim();
-  }
-  function refDistance(a, b){
-    var d = [], i, j;
-    for (i = 0; i <= a.length; i++) { d[i] = [i]; }
-    for (j = 0; j <= b.length; j++) d[0][j] = j;
-    for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) {
-      var c = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
-      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
-      if (i > 1 && j > 1 && a.charAt(i - 1) === b.charAt(j - 2) && a.charAt(i - 2) === b.charAt(j - 1)) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
-    }
-    return d[a.length][b.length];
-  }
-  function refChiffre(x){ return /^\\d/.test(x) ? x.charAt(0) : ''; }
-  /* cles : [nom ou abréviation, livre] ; noms : [nom complet, livre] */
-  function refApproche(t, cles, noms){
-    var seuil = t.length < 4 ? 0 : t.length < 7 ? 1 : t.length < 9 ? 2 : 3;
-    if (!seuil) return null;
-    var c0 = refChiffre(t), meil = [], min = 99;
-    function essaie(k, val){
-      if (k.length < 3 || refChiffre(k) !== c0) return;
-      var d = refDistance(t, k);
-      if (d < min) { min = d; meil = [val]; }
-      else if (d === min && meil.indexOf(val) < 0) meil.push(val);
-    }
-    cles.forEach(function(p){ essaie(p[0], p[1]); });
-    if (t.length >= 5) noms.forEach(function(p){ if (p[0].length > t.length) essaie(p[0].slice(0, t.length), p[1]); });
-    return (meil.length === 1 && min <= seuil) ? meil[0] : null;
-  }
-  /* ── Plusieurs références dans une seule saisie ──
-     Le point-virgule sépare les chapitres, la virgule les versets, comme
-     dans l'usage : « Jean 3:16 ; Romains 8:28 », « Jean 3:16 ; 4:2 » (le
-     livre reste le même), « Jean 3:16, 18, 20-22 » (le chapitre aussi).
-     Une virgule suivie d'un nom de livre ouvre une autre référence ; une
-     virgule entre un chapitre et un verset (« Proverbes 3,5 ») reste la
-     référence d'un verset. L'écriture française des références est lue aussi :
-     la virgule entre chapitre et versets, puis le point entre les versets
-     (« Jn 3, 16-18.21 », « Jn 3,16, 18 ; 4,1 »). Chaque morceau est rendu
-     complet, livre compris. */
-  function refDecoupe(txt){
-    var gros = String(txt || '').split(/\\s*;\\s*|,(?=\\s*[1-4]?\\s*[a-zA-ZÀ-ɏ])/);
-    var out = [], livre = '', chap = '';
-    var nu = /^\\d{1,3}(?:\\s*[:.,]\\s*\\d{1,3})?(?:\\s*[-–]\\s*\\d{1,3})?$/;
-    function retient(p){
-      if (/[a-zA-ZÀ-ɏ]/.test(p)) livre = p.replace(/\\s*\\d{1,3}(?:(?:\\s*[:.,]\\s*|\\s+)\\d{1,3})?(?:\\s*[-–]\\s*\\d{1,3})?\\s*$/, '');
-      var m = p.match(/(\\d{1,3})(?:(?:\\s*[:.,]\\s*|\\s+)\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)?\\s*$/);
-      chap = m ? m[1] : '';
-      out.push(p);
-    }
-    gros.forEach(function(g, gi){
-      g = g.trim(); if (!g) return;
-      g = g.replace(/(\\d\\s*,\\s*\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)((?:\\s*\\.\\s*\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)+)\\s*$/, function(_, a, b){ return a + b.replace(/\\s*\\.\\s*/g, ', '); });
-      var reste = [];
-      var m = g.match(/^(.*?\\d(?:\\s*[:.,]\\s*|\\s+)\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)\\s*,\\s*(\\d.*)$/);
-      if (m) { g = m[1]; reste = m[2].split(/\\s*,\\s*/); }
-      retient((gi > 0 && livre && nu.test(g)) ? livre + ' ' + g : g);
-      reste.forEach(function(r){
-        r = r.trim(); if (!r || !livre) return;
-        retient(/[:.]/.test(r) ? livre + ' ' + r : livre + ' ' + chap + ':' + r);
-      });
-    });
-    return out;
-  }
-  var BDICO=null;
-  function bnorm(s){return String(s).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,'');}
-  function bdico(){
-    var B=window.LUMEN_BIBLE;
-    if(BDICO||!B)return BDICO;
-    BDICO={};
-    var parSlug={};
-    B.livres.forEach(function(l){BDICO[bnorm(l[0])]=l;BDICO[bnorm(l[1])]=l;parSlug[l[1]]=l;});
-    Object.keys(BALIAS).forEach(function(sl){var l=parSlug[sl];if(l)BALIAS[sl].forEach(function(a){BDICO[bnorm(a)]=l;});});
-    return BDICO;
-  }
-  function btrouve(tok){
-    var D=bdico(); if(!D)return null;
-    var t=bnorm(tok); if(!t)return null;
-    if(D[t])return D[t];
-    var arts=['les','le','la','l','the'];
-    for(var i=0;i<arts.length;i++){if(t.indexOf(arts[i])===0){var t2=t.slice(arts[i].length);if(t2.length>=2&&D[t2])return D[t2];}}
-    var c=[];window.LUMEN_BIBLE.livres.forEach(function(l){if(bnorm(l[0]).indexOf(t)===0)c.push(l);});
-    if(c.length)return (c.length===1&&t.length>=2)?c[0]:null;
-    return refApproche(t,Object.keys(D).map(function(k){return [k,D[k]];}),window.LUMEN_BIBLE.livres.map(function(l){return [bnorm(l[0]),l];}));
-  }
+     sur la table LUMEN_BIBLE injectée dans recherche-<lang>.js. L'analyse vit
+     dans commun/references.js, la même que sur la page Bible et dans l'onglet
+     Bible. */
+  /*LV_REFERENCES*/
+  var REFS=null;
   function brefParse(q){
     var B=window.LUMEN_BIBLE; if(!B)return null;
-    var s=String(q||'').trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/\\s+/g,' ').trim();
-    s=refPrepare(s);
-    var m=s.match(/^([1-4]?\\s*[a-z']+(?:[ -][a-z']+)*)(?:\\s+(\\d{1,3})(?:(?:\\s*[:,.]\\s*|\\s+)(\\d{1,3})(?:\\s*[-\\u2013a]\\s*(\\d{1,3}))?)?)?$/);
-    if(!m)return null;
-    var l=btrouve(m[1]); if(!l)return null;
-    var nch=l[2],ch=m[2]?parseInt(m[2],10):0,v1=m[3]?parseInt(m[3],10):0,v2=m[4]?parseInt(m[4],10):v1;
-    /* un chapitre ou un verset 0 n'existe pas */
-    if((m[2]&&!ch)||(m[3]&&!v1)||(m[4]&&!v2))return null;
-    if(ch&&nch===1&&!v1){v1=ch;v2=ch;ch=1;}
-    if(ch&&ch>nch)return null;
-    if(v2<v1){var tv=v1;v1=v2;v2=tv;}
-    var lab=(l[1]==='psaumes'&&ch?'Psaume':l[0])+(ch?' '+ch+(v1?':'+v1+(v2>v1?'-'+v2:''):''):'');
-    var hch=ch,hv=v1;
-    var hash=l[1]+(hch?'/'+hch+(hv?'/'+hv:''):'');
-    return {lab:lab,href:B.base+'#'+hash};
+    if(!REFS)REFS=lvReferences(B.livres.map(function(l){return {nom:l[0],slug:l[1],nch:l[2]};}));
+    var r=REFS.analyse(q); if(!r)return null;
+    var nom=B.livres.filter(function(l){return l[1]===r.slug;})[0][0];
+    return {lab:(r.slug==='psaumes'&&r.ch?'Psaume':nom)+(r.ch?' '+r.ch+(r.v1?':'+r.v1+(r.v2>r.v1?'-'+r.v2:''):''):'')};
   }
   /* Comme la loupe de la page Bible : un seul résultat pour toute la saisie,
      et seulement si chaque référence est reconnue ; il ouvre la Bible avec
@@ -975,7 +890,7 @@ function mainAccueil() {
   /* les deux images du chapelet, faites par fabrication/chapelet/ : leur nom
      porte leur empreinte, que le script reçoit ici */
   const image = nom => { const f = fs.readdirSync(RACINE + 'images').filter(x => x.startsWith(nom)); if (f.length !== 1) throw new Error(`racine/images : une seule image « ${nom}… » attendue, ${f.length} trouvée(s)`); return f[0]; };
-  const js = fs.readFileSync(PAGES + 'accueil.js', 'utf8').replace('__CHAPELET_PETIT__', image('chapelet-petit-')).replace('__CHAPELET_GRAND__', image('chapelet-grand-'));
+  const js = litPage(PAGES + 'accueil.js').replace('__CHAPELET_PETIT__', image('chapelet-petit-')).replace('__CHAPELET_GRAND__', image('chapelet-grand-'));
   return `<div class="vue">
     <h1 class="titre-cache">Lumen Veritatis</h1>
     <div class="lit" id="lit" aria-live="polite"></div>
@@ -1018,9 +933,10 @@ const pairs = [];
 const crypto = require('crypto');
 
 
-const APP_JS = [BARRE_JS, RECH_JS, AUTH_JS].join('\n');
+const APP_JS = [BARRE_JS, poseReferences(RECH_JS, 'la barre du haut'), AUTH_JS].join('\n');
 const APP_V = crypto.createHash('md5').update(APP_JS).digest('hex').slice(0, 8);
-const PAN_V = fs.existsSync(RACINE + 'bible-panneau.js') ? crypto.createHash('md5').update(fs.readFileSync(RACINE + 'bible-panneau.js')).digest('hex').slice(0, 8) : '1';
+const PANNEAU_JS = poseReferences(fs.readFileSync(RACINE + 'bible-panneau.js', 'utf8'), 'bible-panneau.js');
+const PAN_V = crypto.createHash('md5').update(PANNEAU_JS).digest('hex').slice(0, 8);
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(`${OUT}/lumen-app.js`, APP_JS);
 console.log(`Communs : lumen-app.js (${Math.round(APP_JS.length / 1024)} Ko, v=${APP_V})`);
@@ -1232,7 +1148,7 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const EMPREINTE_PARCOURS='__EMPREINTE_PARCOURS__';
   const POLICES_COURS=${JSON.stringify(fs.existsSync(RACINE + 'polices-cours') ? fs.readdirSync(RACINE + 'polices-cours').map(f => f.replace(/\.woff2$/, '')) : [])};</script>
   <script>const LECON_SEULE=(function(){${fs.readFileSync('netlify/serveur/lecon.js', 'utf8').replace(/^export\s+/m, '')}return seuleLecon;})();</script>
-  <script>${fs.readFileSync(PAGES + 'etude.js', 'utf8')}</script>`
+  <script>${litPage(PAGES + 'etude.js')}</script>`
   }));
 }
 
@@ -1251,7 +1167,7 @@ if (VIES) {
   fs.mkdirSync(`${OUT}/vies`, { recursive: true });
   const gabarit = (hab, script) => page({
     lang: 'fr', title: '@@LV_TITRE@@', description: '@@LV_DESCRIPTION@@', chemin: '/@@LV_CHEMIN@@', base: '/', hab, familles: 'saints.html',
-    main: `@@LV_CONTENU@@\n<script>${fs.readFileSync(PAGES + script, 'utf8')}</script>`
+    main: `@@LV_CONTENU@@\n<script>${litPage(PAGES + script)}</script>`
   });
   ecrire('gabarits/saints.html', gabarit('saints', 'saints.js'));
   ecrire('gabarits/saint.html', gabarit('saints vie', 'saint-vie.js'));
@@ -1297,7 +1213,38 @@ if (fs.existsSync(CONTENU + 'audios')) {
 ecrire('robots.txt', REF.ouvert
   ? `User-agent: *\nAllow: /\n\nSitemap: ${ADRESSE}/sitemap.xml\n${fs.existsSync(CONTENU + 'saints') ? `Sitemap: ${ADRESSE}/plan-saints.xml\n` : ''}`
   : `User-agent: *\nDisallow: /\n`);
-if (!REF.ouvert) ecrire('_headers', '/*\n  X-Robots-Tag: noindex, nofollow\n');
+/* ── CE QUE LE NAVIGATEUR A LE DROIT DE CHARGER ──
+   Une règle (Content-Security-Policy) dit au navigateur à qui les pages
+   parlent : au site lui-même, et à Google pour la connexion et la base
+   (Firebase). Tout le reste est refusé, si bien qu'un script glissé dans une
+   page ne pourrait envoyer ailleurs ni les notes, ni la clé de l'API qu'un
+   compte garde sur son appareil. Les scripts et les styles écrits dans les
+   pages restent admis ('unsafe-inline') : le site est fait ainsi. Un cadre
+   isolé d'Étude (srcdoc) hérite de la règle de sa page.
+   Un service nouveau (une police, une image, une adresse appelée par une
+   page) s'ajoute ici ; sinon le navigateur le bloque, et les essais
+   (essais/essais.mjs) le signalent. La règle part dans _headers pour les
+   fichiers du site, et dans netlify/savoir/protection.js pour les pages que
+   servent les passages du serveur, que _headers n'atteint pas. */
+const PROTECTION = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self' data:",
+  "img-src 'self' data: blob:",
+  "media-src 'self' data: blob:",
+  "connect-src 'self' data: blob: https://*.googleapis.com https://www.gstatic.com https://apis.google.com",
+  "frame-src 'self' https://lumen-veritatis.firebaseapp.com https://accounts.google.com",
+  "worker-src 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'self'",
+].join('; ');
+fs.writeFileSync('netlify/savoir/protection.js',
+  '/* Fichier écrit par la fabrication (fabrication/build-bi.js, « CE QUE LE NAVIGATEUR A LE DROIT DE CHARGER ») : ne pas le modifier à la main. */\n'
+  + 'export const PROTECTION = ' + JSON.stringify(PROTECTION) + ';\n');
+ecrire('_headers', '/*\n  Content-Security-Policy: ' + PROTECTION + '\n' + (REF.ouvert ? '' : '  X-Robots-Tag: noindex, nofollow\n'));
 
 // les anciennes adresses (bibliothèque, article, à propos, /en/, Ressources, Articles) retombent sur l'accueil, en 301
 ecrire('_redirects', ['/bibliotheque/*  /  301', '/article/*  /  301', '/a-propos/*  /  301', '/en/*  /  301', '/ressources.html  /  301', '/articles.html  /  301', '/articles/*  /  301'].join('\n') + '\n');
@@ -1335,7 +1282,7 @@ function injecteAvant(s, balise, ajout){
   return s.slice(0, i) + ajout + s.slice(i);
 }
 if (fs.existsSync(PAGES + 'memoriser.html')) {
-  let mh = fs.readFileSync(PAGES + 'memoriser.html', 'utf8');
+  let mh = litPage(PAGES + 'memoriser.html');
   /* La bibliothèque de départ vient de contenu/memoriser.json. Une liste
      vide ne remplace pas ce que la page embarque. */
   {
@@ -1391,10 +1338,8 @@ if (fs.existsSync(PAGES + 'memoriser.html')) {
 
 // ── Fichiers communs à toutes les pages : panneau Bible, service worker, manifestes, icônes ──
 // (hors de toute condition : chaque page les référence, ils doivent toujours être copiés)
-if (fs.existsSync(RACINE + 'bible-panneau.js')) {
-  fs.copyFileSync(RACINE + 'bible-panneau.js', `${OUT}/bible-panneau.js`);
-  console.log('Copié : bible-panneau.js');
-}
+fs.writeFileSync(`${OUT}/bible-panneau.js`, PANNEAU_JS);
+console.log('Copié : bible-panneau.js');
 /* les pages fixes, servies telles quelles, sans la barre du site : la
    confidentialité et les mentions légales (un lien y mène depuis « Mon
    compte », commun/compte.js), les nouveautés et la Liturgie des Heures
@@ -1582,7 +1527,7 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
 
 // ── La Sainte Bible : page de lecture, puis données par livre des deux traductions ──
 if (fs.existsSync(PAGES + 'bible.html')) {
-  let bh = fs.readFileSync(PAGES + 'bible.html', 'utf8');
+  let bh = poseReferences(litPage(PAGES + 'bible.html'), 'bible.html');
   bh = injecteAvant(bh, '</head>', COMMUN_TAG);
   bh = injecteAvant(bh, '</head>', communJS('bible.html'));
   if (APPEARANCE_CSS && bh.indexOf('</head>') >= 0) {

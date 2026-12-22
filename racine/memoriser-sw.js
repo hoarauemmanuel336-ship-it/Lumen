@@ -66,6 +66,31 @@ function concerne(url) {
   return false;
 }
 
+/* Un réseau lent ne fait pas attendre une page déjà gardée : le serveur a
+   une demi-seconde pour répondre, puis la page gardée s'affiche ; si celle
+   du serveur se révèle différente, la page se recharge, sauf au milieu d'un
+   geste. La même règle que pour le reste du site (site-sw.js, « UN RÉSEAU
+   LENT ») : les deux changent ensemble. */
+var PATIENCE = 500;
+function auPlusTot(e, c, cle, enCache, reseau) {
+  var temoin = enCache.clone(), tard = false;
+  var gardee = new Promise(function (ok) { setTimeout(function () { tard = true; ok(enCache); }, PATIENCE); });
+  function previent(essais) {
+    return self.clients.get(e.resultingClientId || e.clientId).then(function (p) {
+      if (p) { p.postMessage({ lvPagePerimee: true }); return; }
+      if (essais) return new Promise(function (ok) { setTimeout(ok, 500); }).then(function () { return previent(essais - 1); });
+    });
+  }
+  var suite = reseau.then(function (r) {
+    if (!tard || !r || !r.ok) return;
+    return c.match(cle).then(function (neuve) {
+      if (!neuve) return;
+      return Promise.all([temoin.text(), neuve.text()]).then(function (t) { if (t[0] !== t[1]) return previent(6); });
+    });
+  });
+  return { fin: Promise.race([reseau, gardee]), fond: suite };
+}
+
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET') return;
   var url;
@@ -101,6 +126,7 @@ self.addEventListener('fetch', function (e) {
       var stable = url.origin !== self.location.origin || !!url.search
         || url.pathname.indexOf('/icones/') === 0 || url.pathname.indexOf('/polices/') === 0;
       var fin = !stable ? reseau.then(function (r) { return (r && r.status < 500) ? r : (enCache || r); }) : Promise.resolve(enCache || reseau);
+      if (page && enCache && e.request.mode === 'navigate') { var t = auPlusTot(e, c, cle, enCache.clone(), fin); fin = t.fin; reseau = t.fond; }
       /* jamais « undefined » : le navigateur exige une vraie réponse */
       return { fin: fin.then(function (r) { return r || Response.error(); }), reseau: reseau };
     });

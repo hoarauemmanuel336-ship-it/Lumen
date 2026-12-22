@@ -12,7 +12,10 @@
      change pas quand leur contenu change (calendrier liturgique, recherche
      dans la Bible, manifeste, script commun appelé sans sa version) : le
      réseau d'abord, pour être toujours à jour ; hors ligne, la dernière
-     version gardée.
+     version gardée. Une page qu'on ouvre n'attend pourtant pas un réseau
+     lent : au bout d'une demi-seconde (PATIENCE), la page gardée s'affiche,
+     et si celle du serveur se révèle différente, elle prend sa place (voir
+     auPlusTot).
    · LA BIBLE : l'appareil d'abord, sans rien redemander au serveur. Le
      cache de la Bible porte l'empreinte de son texte : quand une mise en
      ligne change la traduction, l'empreinte change et l'ancien cache part.
@@ -80,6 +83,35 @@ function bonne(r, g) {
   return !/text\/html/.test(t);
 }
 
+/* ── UN RÉSEAU LENT NE FAIT PAS ATTENDRE UNE PAGE DÉJÀ GARDÉE ──
+   Le serveur garde une demi-seconde pour répondre : assez pour qu'une
+   connexion ordinaire donne toujours la dernière version. Passé ce temps, la
+   page gardée s'affiche. Quand la réponse arrive enfin, on la compare à ce
+   qui est affiché ; si une mise en ligne a eu lieu entre-temps, la page
+   reçoit « lvPagePerimee » et se recharge, sauf au milieu d'un geste
+   (fabrication/build-bi.js, « LA BONNE VERSION DU SITE »). L'heure du dépôt
+   que porte Étude (DONNEES_T) ne compte pas comme un changement. */
+var PATIENCE = 500;
+function auPlusTot(e, c, cle, enCache, reseau) {
+  var temoin = enCache.clone(), tard = false;
+  var gardee = new Promise(function (ok) { setTimeout(function () { tard = true; ok(enCache); }, PATIENCE); });
+  var texte = function (r) { return r.text().then(function (t) { return t.replace(/DONNEES_T=\d+/g, ''); }); };
+  function previent(essais) {
+    return self.clients.get(e.resultingClientId || e.clientId).then(function (p) {
+      if (p) { p.postMessage({ lvPagePerimee: true }); return; }
+      if (essais) return new Promise(function (ok) { setTimeout(ok, 500); }).then(function () { return previent(essais - 1); });
+    });
+  }
+  var suite = reseau.then(function (r) {
+    if (!tard || !r || !r.ok) return;
+    return c.match(cle).then(function (neuve) {
+      if (!neuve) return;
+      return Promise.all([texte(temoin), texte(neuve)]).then(function (t) { if (t[0] !== t[1]) return previent(6); });
+    });
+  });
+  return { fin: Promise.race([reseau, gardee]), fond: suite };
+}
+
 self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
@@ -106,6 +138,7 @@ self.addEventListener('fetch', function (e) {
            gardée) */
         fond = aller();
         fin = fond.then(function (r) { return (!r || r.status >= 500) ? (enCache || r) : r; });
+        if (enCache && req.mode === 'navigate') { var t = auPlusTot(e, c, cle, enCache.clone(), fin); fin = t.fin; fond = t.fond; }
       } else if (enCache) {
         fin = Promise.resolve(enCache);
         /* la Bible gardée ne se redemande pas : seule une nouvelle empreinte

@@ -1,0 +1,572 @@
+:root{
+  --encre:#000000;--encre-2:#0b0b0b;
+  --or:#e6d0a0;--or-pale:#f8f3e6;
+  /* fond de survol : la couleur d'accent, une seule intensité pour tout
+     le site. La seconde ligne suit l'accent quand il change ; un vieux
+     navigateur l'ignore et garde la première. */
+  --surv:rgba(230,208,160,.06);
+  --surv:color-mix(in srgb, var(--or) 6%, transparent);
+  /* texte sélectionné : la même couleur, franche cette fois, avec le
+     texte en noir pour rester lisible. */
+  --sel:rgba(230,208,160,.5);
+  --sel:color-mix(in srgb, var(--or) 50%, transparent);
+  --parchemin:#ffffff;--pa:rgba(255,255,255,.6);--pa2:rgba(255,255,255,.5);
+  --filet:rgba(231,224,207,.14);--filet-f:rgba(231,224,207,.28);
+  --parchemin-att:rgba(255,255,255,.52);--filet-fort:rgba(231,224,207,.34);
+  --rouge:#c75d52;--ambre:#cfa24f;--vert:#7ba37e;--pourpre:#8e3a36;
+  --serif:'EB Garamond',Georgia,serif;--display:'Cormorant Garamond',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{height:100%}
+body{background:var(--encre);color:var(--parchemin);font-family:var(--serif);font-size:20px;line-height:1.6;min-height:100%;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+:focus{outline:none}
+html{scrollbar-color:rgba(230,208,160,.35) var(--encre)}
+
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* champ de saisie : fond sombre, filet fin, accent au focus */
+.field{width:100%;background:#161616;border:1px solid var(--filet-f);color:var(--parchemin);font-family:var(--serif);font-size:16px;padding:10px 13px;outline:none;border-radius:0;transition:border-color .3s}
+.field:focus{border-color:var(--or)}
+.field::placeholder{color:var(--pa2)}
+.field:focus{border-bottom-color:var(--or)}
+textarea.field{resize:vertical;min-height:92px;line-height:1.45;display:block}
+
+/* ═══ RECHERCHE, DÉPLACEMENT, CONNEXION ═══ */
+.mov-v{flex-shrink:0;color:var(--pa2);font-size:14px;line-height:1;cursor:pointer;opacity:.6;transition:color .3s,opacity .3s;padding:0 4px}
+.mov-v:hover{opacity:1;color:var(--or)}
+.srch-v{padding:9px 11px;border:1px solid var(--filet);margin-bottom:7px;cursor:pointer;transition:border-color .2s}
+.srch-v:hover,.srch-v.kact{border-color:var(--or);background:var(--surv)}
+.srch-v .vref{color:var(--or);margin-right:8px}
+.srch-v .vtext{color:var(--pa);font-size:14px}
+.srch-vide{color:var(--pa);font-size:14px;padding:8px 0}
+.move-row{padding:10px 12px;border:1px solid var(--filet);margin-bottom:8px;cursor:pointer;transition:border-color .2s,color .2s}
+.move-row:hover{border-color:var(--or);color:var(--or)}
+#m-search .modal,#m-move .modal{max-height:82vh;overflow:auto}
+#auth-screen{display:none;align-items:center;justify-content:center;min-height:calc(100vh - 86px);background:transparent;padding:32px 24px}
+.auth-panel{position:relative;width:100%;max-width:400px;border:1px solid var(--filet-f);background:var(--encre);padding:40px 34px;animation:fade .35s ease both}
+.auth-paneltitle{font-family:var(--display);font-size:24px;text-align:center;margin-bottom:24px;color:var(--parchemin)}
+.auth-fieldrow{margin-bottom:20px}
+.auth-primary{display:block;width:100%;text-align:center;padding:13px;margin-top:10px;background:var(--or-plein,#efe6cf);color:var(--encre);font-family:var(--display);font-size:15px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;transition:background .3s}
+.auth-primary:hover{background:var(--or-pale)}
+.auth-or{display:flex;align-items:center;gap:14px;color:var(--pa2);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:22px 0}
+.auth-or::before,.auth-or::after{content:'';flex:1;height:1px;background:var(--filet)}
+.auth-google{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:11px;border:1px solid var(--filet-f);font-family:var(--serif);font-size:15px;color:var(--parchemin);transition:border-color .3s,background .3s}
+.auth-google:hover{border-color:var(--or);background:var(--surv)}
+.auth-link{display:block;width:100%;text-align:center;color:var(--pa);font-size:14px;margin-top:22px;transition:color .3s}
+.auth-link:hover{color:var(--or)}
+.auth-msg{font-size:14px;line-height:1.5;padding:9px 13px;margin-bottom:18px;display:none}
+.auth-msg.err{display:block;background:rgba(154,59,59,.16);border:1px solid var(--pourpre);color:#eba5a5}
+.auth-msg.ok{display:block;background:rgba(123,163,126,.14);border:1px solid var(--vert);color:#a9cdab}
+
+/* ═══ APP ═══ */
+#app{display:none;min-height:calc(100vh - 86px);flex-direction:column}
+#app.on{display:flex}
+.wrap{flex:1;width:100%;max-width:680px;margin:0 auto;padding:46px 26px 80px}
+
+.lbl{font-family:var(--display);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--pa)}
+
+/* bascule Versets de base / Mes versets : des onglets sobres, un filet
+   d'accent sous celui où l'on est, comme un intercalaire dans un classeur */
+.modes{display:flex;flex-wrap:wrap;gap:30px;margin:0 0 34px;border-bottom:1px solid var(--filet)}
+.mode{background:none;border:0;padding:0 0 13px;font-family:var(--display);font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--pa2);cursor:pointer;position:relative;transition:color .3s}
+.mode:hover{color:var(--pa)}
+.mode.on{color:var(--or)}
+.mode.on::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--or)}
+.block{margin-bottom:42px}
+.block-head{margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--filet)}
+
+/* catégories + mémoire */
+.cat{border-bottom:1px solid var(--filet)}
+.cat-row{display:flex;align-items:center;gap:14px;padding:15px 2px;cursor:pointer}
+.cat-check{flex-shrink:0;width:16px;height:16px;border:1px solid var(--filet-f);position:relative;transition:border-color .3s}
+.cat-check::after{content:'';position:absolute;inset:3px;background:var(--or-plein,#efe6cf);opacity:0;transition:opacity .2s}
+/* Le cadre est le signe d'une catégorie, la coche celui d'un verset compté
+   dans les révisions : deux formes pour deux niveaux. Coche pâle : le verset
+   est mis de côté. */
+.v-check{flex-shrink:0;width:14px;height:14px;margin-top:2px;position:relative;cursor:pointer;color:var(--or)}
+.v-check::after{content:'\2713';position:absolute;inset:0;font-family:var(--serif);font-size:14px;line-height:14px;text-align:center;opacity:.16;transition:opacity .2s}
+.v-check.on::after{opacity:1}
+/* Bloc « Bible du site » dans la fenêtre du verset : le texte de référence,
+   pour voir l'écart, et l'interrupteur qui le déclare voulu. */
+.mv-ecart{margin:-6px 0 18px;padding:14px 16px 4px;border:1px solid var(--filet);background:var(--encre-2)}
+.mv-ecart-lab{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ambre);margin-bottom:7px}
+.mv-ecart-txt{font-family:var(--serif);font-size:15px;line-height:1.5;color:var(--pa)}
+.mv-ecart .tog-row{margin:12px 0 8px;padding-top:12px}
+.cat.sel .cat-check{border-color:var(--or)}
+.cat.sel .cat-check::after{opacity:1}
+.cat.part .cat-check{border-color:var(--or)}
+.cat.part .cat-check::after{opacity:1;inset:7px 3px}
+.cat-name{flex:1;font-family:var(--display);font-size:20px;color:var(--parchemin);transition:color .3s}
+.cat-row:hover .cat-name{color:var(--or-pale)}
+.cat-dist{display:flex;width:64px;height:3px;flex-shrink:0;overflow:hidden}
+.cat-dist i{display:block;height:100%}
+.cat-dist .r{background:var(--rouge)}.cat-dist .a{background:var(--ambre)}.cat-dist .v{background:var(--vert)}
+.cat-dist .e{background:var(--filet)}
+.cat-chev{flex-shrink:0;font-family:var(--display);font-size:20px;color:var(--pa2);transition:transform .3s,color .3s;line-height:1}
+.cat.open .cat-chev{transform:rotate(90deg);color:var(--or)}
+.cat-body{display:none;padding:4px 0 20px 30px}
+.cat.open .cat-body{display:block;animation:fade .35s ease both}
+.vrow{display:flex;align-items:center;gap:14px;padding:11px 0;border-top:1px solid var(--filet)}
+.vline{display:flex;align-items:center;gap:14px;flex:1;min-width:0;cursor:pointer}
+.vline:hover .vref{color:var(--or-pale)}
+.vline:hover .vtext{color:var(--pa)}
+.vref{flex-shrink:0;font-family:var(--display);font-size:15px;color:var(--or);width:124px}
+.vtext{flex:1;font-size:15px;color:var(--pa);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .25s}
+.lvl{display:flex;gap:8px;flex-shrink:0}
+/* ── MARQUES SUR LA LIGNE D'UN VERSET ──
+   Un petit signe entre le texte et les pastilles, le ≠ : le texte
+   s'écarte de la Bible du site ; il se tait dès que l'écart est déclaré
+   voulu (dans la fenêtre du verset). Un verset présent dans plusieurs
+   catégories n'a pas de signe (Emmanuel : « supprime l'icône ») ; sa
+   progression y reste partagée. */
+.vmq{display:inline-flex;align-items:center;gap:9px;flex-shrink:0}
+.mq{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;color:var(--pa2);font-family:var(--display);font-size:15px;line-height:1;transition:color .3s;position:relative}
+.mq::before{content:'';position:absolute;inset:-8px}
+.mq svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round}
+.mq-ecart{display:none;color:var(--ambre);cursor:pointer}
+.mq-ecart.on{display:inline-flex}
+.mq-ecart:hover{color:var(--or-pale)}
+.mq-ecart::before{content:'';position:absolute;inset:-12px -6px}   /* zone tactile */
+/* le signe d'écart paraît aussi sur la catégorie et sur la question */
+.cat-name{display:flex;align-items:baseline;gap:10px;min-width:0}
+.cat-nom-t{min-width:0}
+.cat-ecart{display:none;flex-shrink:0;color:var(--ambre);font-family:var(--display);font-size:16px;line-height:1}
+.cat-ecart.on{display:inline}
+.qbox{position:relative}
+.q-ecart{display:none;position:absolute;top:-6px;right:0;padding:6px 8px;color:var(--ambre);font-family:var(--display);font-size:17px;line-height:1;cursor:pointer;background:none;border:0}
+.q-ecart::before{content:'';position:absolute;inset:-8px}
+.q-ecart.on{display:block}
+.q-ecart:hover{color:var(--or-pale)}
+/* sur la catégorie et la section, le même signe ; un toucher mène au
+   verset concerné, ou à leur liste s'il y en a plusieurs */
+.cat-ecart{cursor:pointer}
+.sec-mq{display:inline-flex;align-items:center;gap:10px;margin-right:6px}
+.sec-mq-ecart{display:none;color:var(--ambre);cursor:pointer}
+.sec-mq-ecart.on{display:inline}
+/* le verset que l'on vient de rejoindre s'éclaire un instant */
+.vrow.vu-trace{animation:vuTrace 1.8s ease both}
+@keyframes vuTrace{0%,35%{background:rgba(230,208,160,.14)}100%{background:transparent}}
+.vrow.vu-clin{animation:vuClin .9s ease 2}
+@keyframes vuClin{0%,100%{filter:none}35%{filter:drop-shadow(0 0 12px #fff) drop-shadow(0 0 4px #fff)}}
+/* sur les propositions : les signes, discrets, dans le coin haut droit ;
+   ils ne se touchent pas (toucher la proposition, c'est répondre) */
+.omq{position:absolute;top:9px;right:14px;display:inline-flex;align-items:center;gap:7px;pointer-events:none}
+.omq-e{color:var(--ambre);font-family:var(--display);font-size:14px;line-height:1}
+.omq-j{display:inline-flex;color:var(--pa2)}
+.omq-j svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round}
+.dot{width:13px;height:13px;border-radius:50%;cursor:pointer;opacity:.22;transition:opacity .25s,box-shadow .25s;position:relative}
+.dot::before{content:'';position:absolute;inset:-9px -4px}   /* zone tactile, invisible */
+.dot:not(.act):hover{opacity:.6}
+.dot.r{background:var(--rouge)}.dot.a{background:var(--ambre)}.dot.v{background:var(--vert)}
+.dot.act{opacity:1;box-shadow:0 0 0 1px var(--encre),0 0 0 2px currentColor}
+.dot.r.act{color:var(--rouge)}.dot.a.act{color:var(--ambre)}.dot.v.act{color:var(--vert)}
+.cat-custom-acts{display:flex;gap:18px;padding:14px 0 4px;border-top:1px solid var(--filet);margin-top:6px}
+.mini-act{font-family:var(--display);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--pa);transition:color .3s}
+.mini-act:hover{color:var(--or)}
+.mini-act.del:hover{color:var(--pourpre)}
+.del-v{flex-shrink:0;color:var(--pa2);font-size:16px;line-height:1;transition:color .3s}
+.del-v:hover{color:var(--pourpre)}
+
+.ghost-btn{margin-top:18px;font-family:var(--display);font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--pa);border:1px solid var(--filet-f);padding:9px 18px;transition:all .3s}
+.ghost-btn:hover{border-color:var(--or);color:var(--or);background:var(--surv)}
+
+.start{display:block;width:100%;text-align:center;padding:17px;margin-top:10px;background:var(--or-plein,#efe6cf);color:var(--encre);font-family:var(--display);font-size:16px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;transition:background .3s}
+.start:hover{background:var(--or-pale)}
+.start:disabled{opacity:.35;cursor:default}
+.start.pas-pret{opacity:.6}
+.reset-link{display:block;margin:36px auto 0;font-size:13px;letter-spacing:.06em;color:var(--pa2);transition:color .3s}
+.reset-link:hover{color:var(--pourpre)}
+
+/* ═══ STUDY ═══ */
+#study{display:none}
+.study-top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:38px;margin-bottom:48px;padding-bottom:14px;border-bottom:1px solid var(--filet)}
+.finish{font-family:var(--display);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--pa);border:1px solid var(--filet-f);padding:8px 18px;transition:all .3s}
+.finish:hover{border-color:var(--or);color:var(--or);background:var(--surv)}
+.qbox{text-align:center;margin-bottom:28px;animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
+.q-label{font-family:var(--display);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--or);margin-bottom:24px}
+.rule{width:38px;height:1px;background:var(--or);opacity:.5;margin:24px auto}
+.q-prompt{font-family:var(--serif);font-size:calc(27px*var(--lvz,1));line-height:1.62;color:var(--parchemin);max-width:30em;margin:0 auto}
+.q-prompt.ref{font-family:var(--display);font-style:normal;font-size:calc(38px*var(--lvz,1));letter-spacing:.03em;color:var(--or)}
+.opts{display:grid;gap:11px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{text-align:left;padding:16px 20px;border:1px solid var(--filet);background:var(--encre-2);font-family:var(--serif);font-size:calc(17px*var(--lvz,1));line-height:1.5;color:rgba(255,255,255,.9);transition:border-color .25s,color .25s,background .25s;animation:rise .45s cubic-bezier(.2,.7,.3,1) both}
+.opt .num{font-family:var(--display);font-size:13px;color:var(--pa2);margin-right:10px}
+/* le texte d'un verset se compose comme dans la Bible : justifié, avec la
+   coupure des mots (Emmanuel) */
+.opt{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2}
+/* les références, elles, tiennent sur une ligne : au fer à gauche */
+.opts.two .opt{text-align:left;-webkit-hyphens:none;hyphens:none}
+.opt.refopt{font-family:var(--display);font-size:calc(19px*var(--lvz,1));letter-spacing:.03em}
+/* ── LE SURVOL N'EXISTE QU'AVEC UNE SOURIS ──
+   Sur un écran tactile, le navigateur garde l'état « survolé » à l'endroit
+   du dernier toucher : la proposition suivante, née sous le doigt, le
+   prendrait aussitôt. Les effets de survol du quiz ne valent donc que pour
+   un vrai pointeur. Le voile se pose sur le fond de la proposition, il ne
+   le remplace pas. */
+@media (hover:hover) and (pointer:fine){
+  .opt:hover:not(:disabled){border-color:var(--or);color:var(--parchemin);background:linear-gradient(var(--surv),var(--surv)),var(--encre-2)}
+}
+.opt.ok{border-color:var(--vert);color:#bcdcbe;background:rgba(123,163,126,.1)}
+.opt.ok .num{color:var(--vert)}
+.opt.bad{border-color:var(--pourpre);color:#e0a8a8;background:rgba(154,59,59,.12)}
+.opt.reveal{border-color:var(--vert);color:#bcdcbe}
+.opt:disabled{cursor:default}
+
+/* ═══ AUTO-ÉVALUATION ═══
+   Trois points de couleur sous le texte à retrouver, pour dire ce dont on
+   s'est souvenu. Les propositions restent visibles : ne pas les lire
+   d'abord est la discipline du lecteur. Rien n'est écrit sous les points,
+   le mot paraît au survol. */
+.rappel{display:flex;justify-content:center;align-items:center;gap:38px;margin-top:28px}
+/* ── UN VERSET JAMAIS FAIT EST ROUGE ──
+   Emmanuel : « mets directement du rouge pour ceux qu'on a jamais fait ».
+   Sa pastille rouge est allumée d'office et rien n'est exigé avant de
+   répondre ; toucher une autre couleur fixe son point de départ (voir
+   answer). Les propositions restent pleinement lisibles. La classe
+   « attend » et le tremblement ne servent plus qu'en réserve. */
+.rappel.secoue{animation:secoue .45s}
+@keyframes secoue{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+.opts.attend .opt{opacity:.3}
+.rap{position:relative;display:inline-flex;padding:2px}
+.rap::before{content:'';position:absolute;inset:-16px}   /* zone tactile confortable, invisible */
+.rap .pastille{width:11px;height:11px;border-radius:50%;display:block;opacity:.42;transition:opacity .3s,transform .3s}
+.rap[data-r="r"] .pastille{background:var(--rouge)}
+.rap[data-r="a"] .pastille{background:var(--ambre)}
+.rap[data-r="v"] .pastille{background:var(--vert)}
+@media (hover:hover) and (pointer:fine){.rap:hover:not(:disabled) .pastille{opacity:1;transform:scale(1.3)}}
+.rap.choisi .pastille{opacity:1;transform:scale(1.15)}
+.rap:disabled{cursor:default}
+.rap:disabled:not(.choisi) .pastille{opacity:.1;transform:none}
+.opts{margin-top:26px}
+@media(max-width:600px){.rappel{gap:34px}}
+/* ── LES PASTILLES DES PROPOSITIONS ──
+   Emmanuel révise aussi les propositions : « je regarde toutes les
+   références dans les options et j'essaie de me souvenir du verset, et
+   inversement ». Chaque proposition porte donc ses trois pastilles, qui
+   paraissent au survol, la couleur de son verset allumée ; les toucher pose
+   cette couleur sans répondre. La bonne réponse n'en porte pas : sa couleur
+   se pose en haut. Qu'elle se distingue ainsi est voulu, puisqu'on survole
+   au moment où l'on choisit.
+   SUR TÉLÉPHONE, rien ne se survole : un petit bouton sous les propositions
+   fait paraître leurs pastilles, cachées de nouveau à chaque question (« si
+   ça s'affiche direct, en voyant les niveaux, on devine la réponse »).
+   Les pastilles se rangent À LA VERTICALE, contre le bord droit, à
+   mi-hauteur, sans cadre. Leur colonne prend 20px de plus que la marge
+   gauche, la même qu'elles soient visibles ou non : le texte ne bouge
+   jamais. */
+.opt{position:relative;padding-right:40px}
+.odots{position:absolute;right:15px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:7px;opacity:0;pointer-events:none;transition:opacity .25s}
+.opt:focus-visible .odots{opacity:1;pointer-events:auto}
+@media (hover:hover) and (pointer:fine){.opt:hover:not(:disabled) .odots{opacity:1;pointer-events:auto}}
+.odots-tog{display:none}
+@media(hover:none){
+  .opts.odots-on .opt:not(:disabled) .odots{opacity:1;pointer-events:auto}
+  .odots-tog{display:flex;align-items:center;justify-content:center;gap:7px;margin:18px auto 0;padding:12px 18px;border:1px solid var(--filet);border-radius:999px;background:transparent;transition:border-color .25s}
+  .odots-tog span{width:6px;height:6px;border-radius:50%;background:var(--pa2);opacity:.6;transition:background .25s,opacity .25s}
+  .odots-tog[aria-pressed="true"]{border-color:var(--or)}
+  .odots-tog[aria-pressed="true"] span:nth-child(1){background:var(--rouge);opacity:1}
+  .odots-tog[aria-pressed="true"] span:nth-child(2){background:var(--ambre);opacity:1}
+  .odots-tog[aria-pressed="true"] span:nth-child(3){background:var(--vert);opacity:1}
+  .odots-tog:disabled{opacity:.25}
+}
+.opt:disabled .odots{opacity:0}
+.odot{position:relative;display:block;width:8px;height:8px;border-radius:50%;opacity:.3;transition:opacity .25s,transform .25s;cursor:pointer}
+/* la cible du doigt s'élargit sur les côtés et s'arrête à mi-chemin de la
+   pastille voisine : la colonne reste plus basse qu'une proposition d'une
+   ligne */
+.odot::before{content:'';position:absolute;inset:-3px -10px}
+.odot[data-r="r"]{background:var(--rouge)}
+.odot[data-r="a"]{background:var(--ambre)}
+.odot[data-r="v"]{background:var(--vert)}
+@media (hover:hover) and (pointer:fine){.odot:hover{opacity:1;transform:scale(1.3)}}
+.odot.choisi{opacity:1;transform:scale(1.15)}
+
+/* ═══ SUMMARY ═══ */
+#summary{display:none;text-align:center;padding-top:48px;animation:fade .5s ease both}
+.sum-num{font-family:var(--display);font-size:72px;line-height:1;color:var(--or)}
+.sum-sub{font-size:15px;letter-spacing:.04em;color:var(--pa);margin:14px 0 8px}
+.sum-detail{font-size:14px;color:var(--pa2);margin-bottom:8px}
+.sum-rap{font-size:13px;letter-spacing:.03em;color:var(--pa2);margin-bottom:32px}
+/* le bilan : la répartition en couleurs, puis les versets manqués */
+.sum-detail{display:flex;justify-content:center;gap:22px}
+.sum-c{display:inline-flex;align-items:center;gap:8px;font-size:17px;color:var(--parchemin)}
+.sum-c b{font-weight:500}
+.sum-dot{display:inline-block;flex:none;width:10px;height:10px;border-radius:50%}
+.sum-t{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--pa);margin:26px 0 10px}
+.sum-liste{list-style:none;margin:0 auto;padding:0;max-width:420px;text-align:left}
+.sum-liste li{display:flex;align-items:center;gap:12px;padding:9px 2px;border-top:1px solid var(--filet);font-size:17px;letter-spacing:0;color:var(--parchemin)}
+.sum-liste li:last-child{border-bottom:1px solid var(--filet)}
+#sum-back{max-width:260px;margin:0 auto}
+
+/* ═══ MODAL ═══ */
+.overlay{position:fixed;inset:0;z-index:120;background:rgba(4,4,4,.9);display:none;align-items:center;justify-content:center;padding:24px}
+.overlay.on{display:flex}
+.modal{width:100%;max-width:460px;background:var(--encre);border:1px solid var(--filet-f);padding:38px 34px;animation:rise .35s ease both}
+.modal-title{font-family:var(--display);font-size:23px;margin-bottom:26px}
+.modal .auth-fieldrow{margin-bottom:18px}
+.modal-flbl{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pa2);margin-bottom:5px}
+.modal-btns{display:flex;justify-content:flex-end;gap:14px;margin-top:28px}
+.mdlg-txt{font-size:15px;line-height:1.65;color:var(--pa);white-space:pre-line}
+#m-conf .modal,#m-info .modal{max-width:420px}
+#m-conf .modal-title,#m-info .modal-title{margin-bottom:16px}
+/* la rangée d'actions passe à la ligne au lieu de sortir de l'écran, et
+   chaque action reçoit une zone tactile confortable */
+.cat-custom-acts{flex-wrap:wrap;row-gap:12px}
+.mini-act{position:relative;display:inline-block}
+.cat-custom-acts .mini-act::before{content:'';position:absolute;inset:-13px -8px}
+.m-cancel{font-family:var(--display);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--pa);padding:9px 16px;transition:color .3s}
+.m-cancel:hover{color:var(--or)}
+.m-ok{font-family:var(--display);font-size:14px;letter-spacing:.1em;text-transform:uppercase;background:var(--or-plein,#efe6cf);color:var(--encre);padding:10px 22px;transition:background .3s}
+.m-ok:hover{background:var(--or-pale)}
+
+@media(max-width:600px){
+  .auth-panel{padding:40px 26px}
+  .wrap{padding:32px 16px 60px}
+  .opts.two{grid-template-columns:1fr}
+  .q-prompt{font-size:calc(23px*var(--lvz,1))}
+  .q-prompt.ref{font-size:calc(30px*var(--lvz,1))}
+  .vref{width:96px;font-size:14px}
+  .vtext{display:none}
+}
+/* corbeille */
+.trash-body{animation:fade .35s ease both;padding-top:6px}
+.trash-item{display:flex;align-items:center;gap:14px;padding:11px 0;border-top:1px solid var(--filet)}
+.trash-vmeta{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.trash-vref{font-family:var(--display);font-size:15px;color:var(--or)}
+.trash-vcat{font-size:12px;color:var(--pa2);letter-spacing:.04em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trash-acts{display:flex;gap:16px;flex-shrink:0}
+.trash-act{font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--pa);transition:color .3s}
+.trash-act:hover{color:var(--or)}
+.trash-act.del:hover{color:var(--pourpre)}
+.cat-pct{flex-shrink:0;font-family:var(--display);font-size:13px;color:var(--pa2);min-width:42px;text-align:right;letter-spacing:.02em}
+.cat-row:hover .cat-pct{color:var(--pa)}
+.cat-go{flex-shrink:0;cursor:pointer;color:var(--pa2);font-size:13px;line-height:1;padding:0 4px;transition:color .3s}
+.cat-go:hover{color:var(--or)}
+#sel-all{cursor:pointer}
+.mini-act{cursor:pointer}
+@media(max-width:600px){.cat-pct{min-width:38px;font-size:12px}}
+.m-reset{margin-right:auto;font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--pa);transition:color .3s}
+.m-reset:hover{color:var(--or)}
+
+
+/* ═══ EN-TÊTE : RECHERCHE ET COMPTE, ALIGNÉS SUR L'ACCUEIL ═══ */
+.ll-mob{display:none}
+.rech-loupe{display:inline-flex;align-items:center;cursor:pointer;color:var(--parchemin-att);transition:color .3s;background:none;border:none;padding:0;outline:none}
+.rech-loupe:hover,.rech-loupe:focus{color:var(--or)}
+.rech-loupe svg{display:block}
+.rech-overlay{position:fixed;inset:0;z-index:200;background:rgba(8,8,8,.98);display:none}
+.rech-overlay.ouvert{display:block}
+.rech-boite{max-width:760px;margin:0 auto;padding:8vh 24px 40px;height:100%;display:flex;flex-direction:column;box-sizing:border-box}
+.rech-haut{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--filet-fort);padding-bottom:18px}
+.rech-haut svg{color:var(--or);flex:none}
+.rech-fermer{cursor:pointer;color:var(--parchemin-att);font-size:24px;line-height:1;transition:color .3s;flex:none;outline:none}
+.rech-fermer:hover,.rech-fermer:focus{color:var(--parchemin)}
+/* — réglages du menu compte (identiques aux autres pages) — */
+.ttx-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:18px 0 6px;padding-top:18px;border-top:1px solid var(--filet)}
+.ttx-lab{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.ttx-btns{display:flex;gap:8px}
+.ttx-b{background:none;border:1px solid var(--filet);color:var(--parchemin);font-family:var(--display);font-size:14px;min-width:38px;padding:7px 8px;cursor:pointer;transition:border-color .25s,color .25s}
+.ttx-b:hover{border-color:var(--or);color:#fff}
+.ttx-b:focus,.ttx-b:focus-visible{outline:none}
+.tog-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:14px 0 6px;padding-top:16px;border-top:1px solid var(--filet)}
+.tog-lab{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.tog-sw{position:relative;width:46px;height:24px;border:1px solid var(--filet-f);background:none;cursor:pointer;flex:none;transition:border-color .25s}
+.tog-sw:hover{border-color:var(--or)}
+.tog-sw:focus,.tog-sw:focus-visible{outline:none}
+.tog-sw::after{content:'';position:absolute;top:50%;left:3px;width:16px;height:16px;background:rgba(255,255,255,.55);transform:translateY(-50%);transition:left .25s,background .25s}
+.tog-sw.on{border-color:var(--or)}
+.tog-sw.on::after{left:25px;background:var(--or-plein,#efe6cf)}
+@media(max-width:720px){
+  nav.menu .rech-loupe{width:100%;justify-content:flex-start;gap:14px;padding:12px 0;border-bottom:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#ffffff}
+  nav.menu .rech-loupe .ll-mob{display:inline}
+}
+
+/* ═══ LISTE DES VERSETS : AFFICHAGE MOBILE PLUS PROPRE ═══ */
+@media(max-width:720px){
+  .wrap{padding:32px 20px 60px}
+  .cat-name{min-width:0;font-size:20px}
+  .cat-nom-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cat-body{padding:2px 0 18px 0}
+  .vline{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+  .vref{width:auto;max-width:100%;min-width:0;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--parchemin)}
+  .lvl{gap:9px;flex:0 0 auto;padding-top:4px}
+  .dot{width:15px;height:15px}
+  .del-v{font-size:19px;padding-left:3px;color:var(--pa2)}
+}
+@media(max-width:430px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .cat-name{font-size:19px}
+  .vref{font-size:16px}
+  .lvl{gap:8px}
+  .dot{width:14px;height:14px}
+}
+
+/* ═══ MODALES : éviter les débordements sur mobile ═══ */
+.modal{max-height:calc(100vh - 48px);overflow-y:auto}
+.modal-btns{flex-wrap:wrap}
+.m-reset{white-space:normal;line-height:1.35;text-align:left}
+@media(max-width:600px){
+  .overlay{padding:18px 14px;align-items:flex-start;overflow:auto}
+  .modal-title{font-size:22px;margin-bottom:22px}
+  .modal-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+}
+
+
+/* ═══ MOBILE : CATÉGORIES, VERSETS, MODALES ═══ */
+@media(max-width:720px){
+  /* Ligne de catégorie sur deux rangées : nom + actions, puis barre de progression + pourcentage */
+  .cat-row{display:grid;grid-template-columns:18px minmax(0,1fr) auto auto;grid-template-areas:"chk nom go chev" ". dist pct pct";align-items:center;column-gap:10px;row-gap:9px;padding:17px 2px}
+  .cat-check{grid-area:chk}
+  .cat-name{grid-area:nom}
+  .cat-go{grid-area:go}
+  .cat-chev{grid-area:chev;justify-self:end}
+  .cat-dist{grid-area:dist;display:flex!important;width:auto;height:3px;align-self:center}
+  .cat-pct{grid-area:pct;display:block!important;min-width:0;font-size:12px;text-align:right;line-height:1;color:var(--pa)}
+  .cat-check::before,.v-check::before{content:'';position:absolute;inset:-12px}
+  /* En-tête du bloc : le libellé garde sa ligne, l'action passe dessous à droite si la place manque */
+  .bh-cats{flex-wrap:wrap;row-gap:6px}
+  .bh-cats .lbl{white-space:nowrap}
+  .bh-cats #sel-all{margin-left:auto;white-space:nowrap;font-size:12px}
+  .cat-go{font-size:14px;padding:0 2px}
+  .cat-chev{font-size:22px}
+  .cat-body{padding-left:0!important;padding-right:0!important}
+  .vrow{display:grid;grid-template-columns:18px minmax(0,1fr) auto auto 18px;align-items:center;gap:10px;padding:13px 0}
+  .vrow .v-check{margin-top:0}
+  .vline{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"ref mq" "txt txt";align-items:center;column-gap:8px;row-gap:4px;min-width:0}
+  .vref{grid-area:ref}.vtext{grid-area:txt}.vmq{grid-area:mq}
+  .vref{display:block;width:auto!important;max-width:100%;font-size:17px;color:var(--parchemin);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vtext{display:-webkit-box!important;font-size:14px;line-height:1.35;color:var(--pa);white-space:normal;overflow:hidden;text-overflow:ellipsis;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .lvl{display:flex;align-items:center;gap:9px;flex-shrink:0}
+  .lvl .dot{width:15px;height:15px}
+  .del-v{font-size:20px;text-align:right;padding-left:0}
+}
+@media(max-width:420px){
+  .wrap{padding-left:16px!important;padding-right:16px!important}
+  .cat-row{grid-template-columns:18px minmax(0,1fr) auto auto;column-gap:8px}
+  .cat-name{font-size:19px}
+  .vrow{grid-template-columns:16px minmax(0,1fr) auto auto 16px;gap:8px}
+  .lvl{gap:7px}
+  .lvl .dot{width:14px;height:14px}
+}
+@media(max-width:600px){
+  .overlay{padding:14px!important;align-items:flex-start!important;overflow-y:auto!important}
+  .modal{box-sizing:border-box;width:100%!important;max-width:100%!important;max-height:none!important;margin:24px 0!important;padding:30px 22px!important;overflow:visible!important}
+  .modal-btns{display:grid!important;grid-template-columns:1fr 1fr;gap:12px!important;align-items:stretch!important;justify-content:stretch!important}
+  .modal-btns .m-reset{grid-column:1 / -1;width:100%;margin:0!important;white-space:normal;text-align:center;line-height:1.35;padding:0 0 4px!important}
+  .modal-btns .m-cancel,.modal-btns .m-ok{width:100%;text-align:center;min-width:0;padding:12px 8px!important}
+}
+@media(max-width:380px){.modal-btns{grid-template-columns:1fr!important}}
+
+
+.macct-btn{display:block;width:100%;box-sizing:border-box;text-align:center;padding:13px 10px;margin-bottom:10px;border:1px solid var(--filet-fort);color:var(--parchemin);font-family:var(--display);font-size:14px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:border-color .3s,color .3s}
+.macct-btn:hover{border-color:var(--or);color:var(--or-pale);background:var(--surv)}
+
+/* — Choisir un verset dans la Bible — */
+.mv-src{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:2px 0 20px}
+.mv-bible{font-family:var(--display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--pa);border:none;border-bottom:1px solid rgba(231,224,207,.18);padding:11px 2px 5px;cursor:pointer;background:none;transition:color .3s,border-color .3s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.mv-bible:hover,.mv-bible:active{color:var(--or-pale);border-color:var(--filet-f)}
+#m-bib{z-index:4200;background:rgba(4,4,4,.94)}
+#m-bib .modal{max-width:660px;display:flex;flex-direction:column;height:min(760px,calc(100vh - 48px));max-height:calc(100vh - 48px);overflow:hidden}
+#m-bib .modal-title,#m-bib .modal-btns,.mbib-fil,.mbib-rech{flex:0 0 auto}
+#m-bib .modal-btns{margin-top:18px}
+.mbib-fil{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pa2);margin-bottom:14px;min-height:15px}
+.mbib-fil span{cursor:pointer;transition:color .3s}
+.mbib-fil span:hover{color:var(--or-pale)}
+.mbib-rech{display:flex;gap:10px;margin-bottom:16px}
+.mbib-rech .field{flex:1;min-width:0}
+.mbib-go{font-family:var(--display);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pa);border:1px solid var(--filet-f);background:none;padding:0 15px;cursor:pointer;white-space:nowrap;transition:border-color .3s,color .3s}
+.mbib-go:hover{border-color:var(--or);color:var(--or-pale);background:var(--surv)}
+.mbib-corps{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--filet-f);padding-top:14px}
+.mbib-charge{text-align:center;font-style:italic;color:var(--pa2);padding:40px 0}
+.mbib-test{font-family:var(--display);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--or);margin:16px 0 8px}
+.mbib-test:first-child{margin-top:0}
+.mbib-grp{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--pa2);margin:12px 0 5px}
+.mbib-livre,.mbib-chap{cursor:pointer;transition:color .25s,border-color .3s}
+.mbib-livre{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px solid rgba(231,224,207,.07);font-size:15.5px;color:var(--parchemin)}
+.mbib-livre:hover{color:var(--or-pale)}
+.mbib-chaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:7px}
+.mbib-chap{border:1px solid var(--filet-f);padding:9px 0;text-align:center;font-size:14px;color:var(--pa)}
+.mbib-chap:hover{border-color:var(--or);color:var(--or-pale);background:var(--surv)}
+.mbib-v{display:flex;gap:10px;padding:9px 8px;cursor:pointer;line-height:1.55;font-size:15.5px;border-bottom:1px solid rgba(231,224,207,.06);transition:background .25s;-webkit-tap-highlight-color:transparent}
+.mbib-v:hover{background:var(--surv)}
+.mbib-v.on{background:rgba(231,224,207,.15)}
+.mbib-vn{flex:0 0 auto;font-size:12px;color:var(--or);padding-top:3px;min-width:20px}
+.mbib-apercu{border-top:1px solid var(--filet-f);margin-top:14px;padding-top:14px;flex:0 1 auto;min-height:152px;display:flex;flex-direction:column;overflow:hidden}
+.mbib-tete{flex:0 0 auto}
+.mbib-apercu.vide{min-height:0;margin-top:0;padding-top:0;border-top:none}
+.mbib-tete{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:9px}
+.mbib-ref{font-family:var(--display);font-size:15px;color:var(--or)}
+.mbib-tout{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--pa2);cursor:pointer;transition:color .3s}
+.mbib-tout:hover{color:var(--or-pale)}
+.mbib-texte{flex:1 1 auto;min-height:52px;max-height:26vh;overflow-y:auto;line-height:1.85;font-size:15.5px;color:var(--pa2);-webkit-user-select:text;user-select:text;cursor:text}
+.mbib-texte.tout{color:var(--parchemin)}
+.mbib-texte .mbib-sel{color:var(--parchemin);background:rgba(231,224,207,.16);box-shadow:inset 0 -1.5px 0 var(--or)}
+@media(max-width:720px){
+  #m-bib{padding:0!important;align-items:stretch!important;overflow:hidden!important}
+  #m-bib .modal{box-sizing:border-box;width:100%!important;max-width:none!important;margin:0!important;border:none;height:100vh!important;max-height:100vh!important;padding:20px 16px 16px!important;overflow:hidden!important}
+  #m-bib .modal-title{font-size:20px;margin-bottom:12px}
+  #m-bib .modal-btns{margin-top:14px;grid-template-columns:1fr 1fr!important}
+  #m-bib .modal-btns .m-cancel,#m-bib .modal-btns .m-ok{padding:11px 6px!important}
+  .mbib-v{font-size:16px;padding:11px 6px}
+}
+@supports(height:100dvh){@media(max-width:720px){#m-bib .modal{height:100dvh!important;max-height:100dvh!important}}}
+
+/* ═══ SECTIONS : un rang au-dessus des catégories ═══ */
+/* Une section est une rubrique, pas une boîte : un libellé en petites
+   capitales, un filet, rien d'autre. Elle se replie d'une touche. */
+.sec{margin-bottom:2px}
+.sec-head{display:flex;align-items:center;gap:12px;padding:20px 2px 10px;cursor:pointer;border-bottom:1px solid var(--filet)}
+.sec:first-child .sec-head{padding-top:4px}
+.sec-nom{flex:1;min-width:0;font-family:var(--display);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--pa);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .3s}
+.sec-head:hover .sec-nom{color:var(--or-pale)}
+.sec-n{flex-shrink:0;font-size:12px;color:var(--pa2)}
+.sec-go,.sec-menu{position:relative;flex-shrink:0;color:var(--pa2);line-height:1;padding:0 4px;transition:color .3s}
+.sec-go{font-size:12px}
+.sec-menu{font-size:15px;letter-spacing:.08em}
+.sec-go:hover,.sec-menu:hover{color:var(--or)}
+.sec-go::before,.sec-menu::before{content:'';position:absolute;inset:-14px -7px}
+.sec-chev{flex-shrink:0;font-family:var(--display);font-size:18px;color:var(--pa2);line-height:1;transition:transform .3s,color .3s}
+.sec.open .sec-chev{transform:rotate(90deg);color:var(--or)}
+.sec-corps{display:none}
+.sec.open .sec-corps{display:block;animation:fade .3s ease both}
+.sec-vide{font-size:14px;color:var(--pa2);padding:14px 2px}
+.cat-acts{display:flex;align-items:center;justify-content:center;gap:30px;flex-wrap:wrap;margin-top:28px}
+/* le premier élément de la corbeille n'a pas de filet : celui de l'en-tête
+   suffit */
+.trash-body .trash-item:first-child{border-top:none}
+/* Les actions de cette zone sont du texte, jamais des boîtes : sous une liste
+   déjà faite de filets, un cadre pèse. La zone tactile reste entière,
+   posée en ::before. */
+#cat-more,.cat-acts .ghost-btn{position:relative;margin:0;padding:0;border:none;background:none;font-family:var(--display);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--pa2);transition:color .3s}
+#cat-more::before,.cat-acts .ghost-btn::before{content:'';position:absolute;inset:-15px -10px}
+#cat-more:hover{color:var(--or)}
+/* « Nouvelle catégorie » et « Nouvelle section » sont allumées d'emblée, à
+   la couleur d'accent, sans attendre la souris (Emmanuel). Le survol les
+   éclaircit d'un cran. */
+.cat-acts .ghost-btn{color:var(--or)}
+.cat-acts .ghost-btn:hover{color:var(--or-pale)}
+#cat-more{display:block;width:100%;text-align:center;margin-top:26px}
+/* rangées de choix (ranger une catégorie, agir sur une section) */
+.move-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 10px;border:none;margin-bottom:0;box-shadow:inset 0 -1px 0 var(--filet);transition:color .25s,background .25s}
+.move-row:hover{color:var(--or-pale);background:var(--surv)}
+.move-row.on{color:var(--or);box-shadow:inset 2px 0 0 var(--or),inset 0 -1px 0 var(--filet)}
+.move-row.del:hover{color:var(--pourpre)}
+.trace-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.trace-ref{color:var(--parchemin)}
+.trace-ext{font-size:13.5px;color:var(--pa2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.move-sec{flex-shrink:0;font-family:var(--display);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--pa2)}
+#m-pick .modal{max-height:82vh;overflow:auto}
+@media(max-width:720px){
+  .cat-acts{gap:24px;margin-top:26px}
+  .sec-head{padding:22px 2px 14px}
+  .sec:first-child .sec-head{padding-top:10px}
+  .sec-chev{font-size:20px}
+  .move-row{padding:15px 10px}
+}
+body.memo-vide .cat-acts{flex-direction:column;align-items:stretch;gap:22px}
+body.memo-vide .cat-acts #add-cat{display:block;width:100%;padding:17px;background:var(--or-plein,#efe6cf);color:var(--encre);font-size:16px;letter-spacing:.18em;margin-top:10px;transition:background .3s}
+body.memo-vide .cat-acts #add-cat:hover{background:var(--or-pale)}
+.auth-link{padding:12px 0;margin-top:10px}

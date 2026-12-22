@@ -1,0 +1,47 @@
+# Le robot des essais. À chaque dépôt qui touche le site, il le fabrique et
+# refait ce qu'un visiteur fait chaque jour (essais/essais.mjs), dans le
+# moteur de Chrome et dans celui de l'iPhone (WebKit). Un essai qui échoue se
+# voit dans l'onglet Actions, et GitHub prévient par courriel : la mise en
+# ligne, elle, est déjà partie, et se corrige ou se défait aussitôt. Pour
+# savoir avant, on pousse le travail sur une branche « travail/… » : le robot
+# l'essaie de la même façon, sans rien mettre en ligne.
+name: Essais du site
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, 'travail/**']
+    paths-ignore: ['documentation/**', '*.md', '.github/coffre/**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: essais-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  essais:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        moteur: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fabriquer le site
+        run: |
+          npm install --no-audit --no-fund
+          node fabrication/build-bi.js
+      - name: Installer le navigateur
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps ${{ matrix.moteur }}
+      - name: Essayer le site
+        env:
+          MOTEUR: ${{ matrix.moteur }}
+        run: node essais/essais.mjs

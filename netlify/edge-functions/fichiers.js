@@ -30,6 +30,7 @@
    ============================================================ */
 import { cleValide, demande, adresseSignee, liste, efface, copie, ecrit, etatSecrets } from '../serveur/r2.js';
 import { REFERENCEMENT } from '../savoir/referencement.js';
+import { PROTECTION } from '../savoir/protection.js';
 import { seuleLecon } from '../serveur/lecon.js';
 
 const PROPRIETAIRE = 'hoarauemmanuel336@gmail.com';
@@ -192,6 +193,8 @@ async function sertCours(req, nom, suite, dossier = 'cours/') {
   h.set('content-type', 'text/html; charset=utf-8');
   h.set('x-content-type-options', 'nosniff');
   h.set('cache-control', 'private, no-cache');
+  /* ouvert à son adresse, le contenu est une page du site comme une autre */
+  h.set('content-security-policy', PROTECTION);
   /* moteurs de recherche : l'interrupteur est contenu/referencement.json */
   if (!REFERENCEMENT.ouvert || (dossier === 'cours/' && themeDuMorceau(nom))) h.set('x-robots-tag', 'noindex, nofollow');
   return new Response(corps, { status: r.status, headers: h });
@@ -286,6 +289,7 @@ async function sertDepot(req, cle, type, suite) {
   h.set('referrer-policy', 'strict-origin-when-cross-origin');
   h.set('permissions-policy', 'camera=(), microphone=(), geolocation=()');
   h.set('cache-control', 'public, no-cache');
+  if (type.startsWith('text/html')) h.set('content-security-policy', PROTECTION);
   if (type.startsWith('application/json') || !REFERENCEMENT.ouvert) h.set('x-robots-tag', 'noindex, nofollow');
   return new Response(corps, { status: r.status, headers: h });
 }

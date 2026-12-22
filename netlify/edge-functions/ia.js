@@ -26,7 +26,7 @@
    arrive, et une longue attente ne bute sur aucun délai de Netlify.
    ============================================================ */
 
-import { SAVOIR } from '../savoir/savoir.js';
+import { SAVOIR, PARCOURS } from '../savoir/savoir.js';
 
 const PROPRIETAIRE = 'hoarauemmanuel336@gmail.com';
 /* la clé PUBLIQUE de Firebase, celle qui figure déjà dans les pages :
@@ -121,7 +121,7 @@ const OUTILS_SITE = [
   },
   {
     name: 'chercher_parcours',
-    description: 'Cherche dans tout le parcours d’étude « La foi catholique » du site (18 blocs, 105 thèmes, 932 sujets) : le titre, la description et la liste complète de ce que traite chaque sujet, et la présentation de chaque thème. Rend les sujets les plus pertinents, avec leur bloc, leur thème (et sa clé) et les points de leur liste où les mots apparaissent. Un début de mot suffit (« désesp » trouve désespoir et désespérer) ; plusieurs mots voisins dans une même requête élargissent la recherche.',
+    description: 'Cherche dans tout le parcours d’étude « La foi catholique » du site (' + PARCOURS.blocs + ' blocs, ' + PARCOURS.themes + ' thèmes, ' + PARCOURS.sujets + ' sujets) : le titre, la description et la liste complète de ce que traite chaque sujet, et la présentation de chaque thème. Rend les sujets les plus pertinents, avec leur bloc, leur thème (et sa clé) et les points de leur liste où les mots apparaissent. Un début de mot suffit (« désesp » trouve désespoir et désespérer) ; plusieurs mots voisins dans une même requête élargissent la recherche.',
     input_schema: {
       type: 'object',
       properties: { requete: { type: 'string', description: 'Les mots cherchés, en français.' } },

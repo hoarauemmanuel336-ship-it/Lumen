@@ -2,7 +2,7 @@
    pages/accueil.js) : chaque perle, chaque œillet et chaque maillon à sa
    place, pour rendu.c. Écrit la scène sur la sortie. */
 const fs = require('fs'), path = require('path');
-const src = fs.readFileSync(path.join(__dirname, '../../pages/accueil.js'), 'utf8');
+const src = require('../morceaux.js').lit(path.join(__dirname, '../../pages/accueil.js'));
 const i = src.indexOf('var CH_GEO'), j = src.indexOf('/* fin de la géométrie */');
 const G = new Function(src.slice(i, j) + ';return geoChapelet()')(), P = G.P, L = [], n = v => v.toFixed(3);
 const alea = k => { const x = Math.sin(k * 127.1 + 3.7) * 43758.5; return x - Math.floor(x); };

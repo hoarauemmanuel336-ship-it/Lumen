@@ -21,6 +21,7 @@
 import { demande } from '../serveur/r2.js';
 import { assemble } from '../serveur/vies.js';
 import { REFERENCEMENT } from '../savoir/referencement.js';
+import { PROTECTION } from '../savoir/protection.js';
 
 const NOM = '[a-z0-9][a-z0-9-]{0,100}';
 
@@ -49,6 +50,7 @@ function entetes(type) {
     'netlify-cdn-cache-control': 'public, s-maxage=60, stale-while-revalidate=300',
     'netlify-vary': 'header=accept-encoding', vary: 'accept-encoding',
   });
+  if (/html/.test(type)) h.set('content-security-policy', PROTECTION);
   if (!REFERENCEMENT.ouvert) h.set('x-robots-tag', 'noindex, nofollow');
   return h;
 }
