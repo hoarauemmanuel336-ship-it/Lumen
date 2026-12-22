@@ -75,6 +75,15 @@ Les polices de la page n'y restent pas intégrées : `node fabrication/video-pol
 
 Avant l'envoi, l'IA essaie la page sur un téléphone simulé à 8 Mbit/s : le lecteur répond en quelques secondes, la voix part peu après le premier toucher, chaque bouton agit, et la page n'écrit aucune erreur. Elle le fait aussi dans Étude (`/etude.html#vi/fichier`).
 
+### Les vidéos en trois dimensions
+
+Depuis « La prière » (thème 94), une vidéo peut se composer de figures en volume : des sculptures de lumière sur fond noir, blanches et crème, que le navigateur dessine lui-même et que la caméra contourne. Elles se fabriquent avec l'atelier 3D rangé dans relais-images (`outils/atelier-3d/`, son README dit comment préparer la machine, fabriquer une figure, composer et regarder le film). Les figures et les lieux déjà faits s'y gardent : une vidéo nouvelle commence par choisir parmi eux, et ne fabrique que ce qui lui manque.
+
+- **Le Christ a un seul visage**, le même dans toutes les vidéos : traits du Proche-Orient, yeux bien ouverts, digne et beau (Emmanuel). Les autres figures de la Bible ont aussi les traits de leur terre. Avant de composer avec une figure du Christ nouvelle, l'IA la regarde seule, de près et de loin, et la montre à Emmanuel.
+- **Dieu ne se montre que par la lumière** : elle paraît, grandit, descend, rejoint.
+- **La page reste légère** : chaque forme pèse d'une centaine à trois centaines de kilo-octets et se range à la fin de la page, dans l'ordre où le film l'emploie ; la page se lit pendant que la suite arrive.
+- **Travailler à plusieurs** : une seule main tient le moteur, le cadre, la lumière et le visage du Christ ; des agents peuvent composer chacun une partie du film ou préparer un lot d'objets, dans un fichier qui n'est qu'à eux, avec le plan commun. Chaque partie rendue se regarde aussitôt dans le film entier. La relecture se confie toujours à des agents qui n'ont pas composé ce qu'ils relisent. La méthode est dans la skill video-animee (« Écriture à plusieurs mains ») et dans le README de l'atelier.
+
 ## Faire un diagramme
 
 Un diagramme se fait avec la skill diagrammes-interactifs d'Emmanuel, à partir du cours de son thème : le cours se reprend dans le coffre par une branche `demande/…` (`documentation/donnees.md`), et le diagramme en donne la vue d'ensemble. Il suit les règles du contenu du site (`CLAUDE.md`) : doctrine catholique, versets cités depuis la Chérubin (`contenu/bible.json`), en italique entre guillemets, la référence en gras après, typographie française. Ses textes sont relus sur le fond par des agents (« Relire avant de déposer »), l'IA corrige elle-même, puis ils passent par la skill humaniser en tout dernier. Avant tout envoi, Emmanuel voit des captures, sur ordinateur et sur téléphone, et donne son « dépose-le ».
