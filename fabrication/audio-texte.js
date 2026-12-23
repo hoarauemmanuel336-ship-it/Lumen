@@ -65,7 +65,12 @@ if (fs.existsSync(afficheF)) {
       if (!seg) continue;
       if (seg.startsWith('**')) { D.push({ w: seg.slice(2, -2).trim().replace(/\s+/g, '\u00a0'), s: 'r' }); continue; }
       const it = seg.startsWith('*');
-      for (const w of (it ? seg.slice(1, -1) : seg).split(/[\s\u00a0\u202f]+/)) if (w) D.push({ w, s: it ? 'i' : '' });
+      /* une virgule ou un point qui suit un mot en italique ou une référence
+         se colle à lui : l'espace qui sépare deux mots n'y a pas sa place */
+      let brut = it ? seg.slice(1, -1) : seg;
+      const colle = !it && D.length > dParas[dParas.length - 1] && brut.match(/^[,.…)]+/);
+      if (colle) { D[D.length - 1].w += colle[0]; brut = brut.slice(colle[0].length); }
+      for (const w of brut.split(/[\s\u00a0\u202f]+/)) if (w) D.push({ w, s: it ? 'i' : '' });
     }
   }
   /* chaque mot affiché qui a des lettres cherche son mot lu ; les mots lus
