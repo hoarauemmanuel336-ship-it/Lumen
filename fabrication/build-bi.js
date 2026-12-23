@@ -1363,10 +1363,10 @@ if (fs.existsSync(PAGES + 'memoriser.html')) {
         const preSrc = '/*PRE_START*/const PRE=' + JSON.stringify(cats).replace(/</g, '\\u003c') + ';/*PRE_END*/';
         mh = mh.replace(reMarq, () => preSrc);
         console.log('Mémoriser : versets de base injectés (' + cats.length + ' catégories)');
-        /* les mêmes, sans leurs textes, pour le connecteur du mentor
+        /* les mêmes, sans leurs notes, pour le connecteur du mentor
            (netlify/serveur/memoriser.js) : mêmes identifiants que la page */
         fs.mkdirSync(`${OUT}/gabarits`, { recursive: true });
-        ecrire('gabarits/memoriser-base.json', JSON.stringify({ categories: cats.map(c => ({ id: c.id, nom: c.name.fr, bloc: c.bloc || '', versets: (c.verses || []).map(v => ({ id: v.id, ref: v.fr.ref })) })) }));
+        ecrire('gabarits/memoriser-base.json', JSON.stringify({ categories: cats.map(c => ({ id: c.id, nom: c.name.fr, bloc: c.bloc || '', versets: (c.verses || []).map(v => ({ id: v.id, ref: v.fr.ref, texte: v.fr.text })) })) }));
       }
     }
   }

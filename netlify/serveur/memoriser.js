@@ -73,6 +73,7 @@ function ecrit(x) {
   if (Array.isArray(x)) return { arrayValue: { values: x.map(ecrit) } };
   if (typeof x === 'string') return { stringValue: x };
   if (typeof x === 'number') return { integerValue: String(x) };
+  if (typeof x === 'boolean') return { booleanValue: x };
   return { mapValue: { fields: Object.fromEntries(Object.entries(x).map(([k, y]) => [k, ecrit(y)])) } };
 }
 
@@ -99,6 +100,26 @@ async function verset(ref, duSite) {
   return { ref: `${norme(l.nom)} ${m[2]}:${a}${z > a ? '-' + z : ''}`, texte: t.join(' ') };
 }
 
+/* Un verset se dit seul, à voix haute : son texte peut n'être qu'une partie
+   du passage (documentation/cours.md, « Où commence et où finit un verset à
+   apprendre »). L'IA propose cet extrait ; ses mots doivent être ceux de la
+   Chérubin, d'un seul tenant. La ponctuation, la majuscule et une élision
+   défaite au début (« qu'il » devenu « Il ») lui sont laissées ; dans ce
+   dernier cas, `libre` éteint le signe ≠ de la page. */
+const suite = (t, motif) => ' ' + String(t).normalize('NFC').toLowerCase().replace(/[\u2019\u02bc\u2018]/g, "'").replace(motif, ' ').trim() + ' ';
+const MOTS = /[^\p{L}\p{N}]+/gu, MOTS_PAGE = /[^\p{L}\p{N}']+/gu;   /* la page garde l'apostrophe dans le mot (normTexte) */
+function extrait(ref, passage, voulu) {
+  const t = String(voulu || '').replace(/\s+/g, ' ').trim();
+  if (!t) return { texte: passage, libre: false };
+  if (!suite(t, MOTS).trim() || !suite(passage, MOTS).includes(suite(t, MOTS))) throw new Refus(`${ref} : l’extrait proposé n’est pas, mot pour mot et d’un seul tenant, dans la Chérubin, qui dit : « ${passage} »`);
+  return { texte: typo(t), libre: !suite(passage, MOTS_PAGE).includes(suite(t, MOTS_PAGE)) };
+}
+/* apostrophe courbe et espaces insécables, comme dans la Chérubin */
+const typo = t => t.replace(/'/g, '’').replace(/« ?/g, '«\u00a0').replace(/ ?»/g, '\u00a0»').replace(/ ?([:;!?])/g, '\u00a0$1');
+/* « Luc 1:3-4 » contient « Luc 1:4 » */
+const bornes = r => { const m = /^(.+?) (\d+):(\d+)(?:-(\d+))?$/.exec(norme(r)); return m && [plat(m[1]) + ' ' + m[2], Number(m[3]), Number(m[4] || m[3])]; };
+const contient = (grand, petit) => { const g = bornes(grand), p = bornes(petit); return !!g && !!p && g[0] === p[0] && g[1] <= p[1] && g[2] >= p[2]; };
+
 /* ── L'état de Mémoriser, et ce qu'on y fait ── */
 export class Memoriser {
   static async ouvre(uid, duSite) {
@@ -124,7 +145,7 @@ export class Memoriser {
         if (c.kind === 'p' || c.kind === 'c') continue;
         const id = d.name.split('/').pop();
         m.maj['categories/' + id] = d.updateTime; m.bruts[id] = (d.fields.verses && d.fields.verses.arrayValue && d.fields.verses.arrayValue.values) || [];
-        m.miennes.push({ id, nom: (c.name && c.name.fr) || '', base: false, versets: (c.verses || []).map(v => ({ id: v.id, ref: (v.fr && v.fr.ref) || '' })) });
+        m.miennes.push({ id, nom: (c.name && c.name.fr) || '', base: false, versets: (c.verses || []).map(v => ({ id: v.id, ref: (v.fr && v.fr.ref) || '', texte: (v.fr && v.fr.text) || '' })) });
       }
       page = r.nextPageToken; if (!page) break;
     }
@@ -144,10 +165,12 @@ export class Memoriser {
     return { r: 'rouge', a: 'jaune', v: 'vert' }[k];
   }
   lieu(c) { return `« ${c.nom} » (${c.base ? 'versets de base' : 'Mes versets'})`; }
+  /* la même référence d'abord ; à défaut, un verset qui la contient, car un
+     verset coupé pour l'oreille porte parfois une référence plus longue */
   trouve(ref, categorie) {
-    const l = [];
-    for (const c of this.toutes()) if (!categorie || plat(c.nom) === plat(categorie)) for (const v of c.versets) if (memeRef(v.ref, ref)) l.push([c, v]);
-    return l;
+    const l = (meme) => { const r = []; for (const c of this.toutes()) if (!categorie || plat(c.nom) === plat(categorie)) for (const v of c.versets) if (meme(v.ref, ref)) r.push([c, v]); return r; };
+    const pareils = l(memeRef);
+    return pareils.length ? pareils : l(contient);
   }
   /* cocher un verset d'une catégorie éteinte l'allume avec lui seul */
   pose(c, v) {
@@ -164,19 +187,20 @@ export class Memoriser {
   async cocher({ reference, categorie }) {
     const { ref } = await verset(reference, this.duSite), la = this.trouve(ref, categorie);
     if (!la.length) throw new Refus(`${ref} n’est pas dans Mémoriser${categorie ? ` sous « ${categorie} »` : ''} : l’ajouter avec ajouter_versets.`);
-    const deja = la.find(x => this.coche(...x));
-    if (deja) return `${ref} : déjà coché dans ${this.lieu(deja[0])}`;
+    const deja = la.find(x => this.coche(...x)), dit = v => (memeRef(v.ref, ref) ? ref : `${ref}, dans ${v.ref}`) + (v.texte ? ` (« ${v.texte} »)` : '');
+    if (deja) return `${dit(deja[1])} : déjà coché dans ${this.lieu(deja[0])}`;
     this.pose(...la[0]);
-    return `${ref} : coché dans ${this.lieu(la[0][0])}`;
+    return `${dit(la[0][1])} : coché dans ${this.lieu(la[0][0])}`;
   }
   async decocher({ reference, categorie }) {
     const { ref } = await verset(reference, this.duSite), la = this.trouve(ref, categorie).filter(x => this.coche(...x));
     la.forEach(x => this.retire(...x));
     return la.length ? `${ref} : décoché dans ${la.map(x => this.lieu(x[0])).join(', ')}` : `${ref} : n’était pas coché`;
   }
-  async ajouter({ reference, categorie, section }) {
-    const { ref, texte } = await verset(reference, this.duSite);
+  async ajouter({ reference, categorie, section, texte: voulu }) {
+    const { ref, texte: passage } = await verset(reference, this.duSite);
     if (this.trouve(ref).length) return this.cocher({ reference: ref });
+    const { texte, libre } = extrait(ref, passage, voulu);
     const nom = String(categorie || '').trim();
     if (!nom) throw new Refus(`${ref} : il faut une catégorie où le ranger.`);
     let c = this.miennes.find(x => plat(x.nom) === plat(nom));
@@ -190,12 +214,12 @@ export class Memoriser {
         this.range[c.id] = s.id; this.changes.add('meta/sections');
       }
     }
-    const v = { id: 'v' + (++this.serie), ref };
-    this.bruts[c.id].push(ecrit({ id: v.id, fr: { text: texte, ref } }));
+    const v = { id: 'v' + (++this.serie), ref, texte };
+    this.bruts[c.id].push(ecrit({ id: v.id, fr: { text: texte, ref }, ...(libre ? { libre } : {}) }));
     c.versets.push(v);
     this.changes.add('categories/' + c.id);
     this.pose(c, v);
-    return `${ref} : ajouté et coché dans ${this.lieu(c)}`;
+    return `${ref} : ajouté et coché dans ${this.lieu(c)}, avec ce texte : « ${texte} »`;
   }
 
   /* Tout part ensemble ou rien, et seulement si rien n'a bougé depuis la lecture. */
@@ -219,7 +243,8 @@ export class Memoriser {
     await appel(`${this.base}/${DOCS}:commit`, { writes }, this.jeton);
   }
 
-  /* Ce que l'IA lit : par défaut, les versets cochés et « Mes versets ». */
+  /* Ce que l'IA lit : par défaut, les versets cochés et « Mes versets ». Un
+     verset coché donne son texte, celui qu'Emmanuel apprend et récite. */
   resume({ categorie, tout } = {}) {
     const rang = Object.fromEntries(this.sections.map(s => [s.id, s.name])), l = [];
     let n = 0; const cochés = new Set();
@@ -228,7 +253,7 @@ export class Memoriser {
       const voulus = categorie ? (plat(c.nom) === plat(categorie) ? c.versets : []) : tout || !c.base ? c.versets : c.versets.filter(v => this.coche(c, v));
       if (!voulus.length && !(categorie && plat(c.nom) === plat(categorie)) && (c.base || categorie)) continue;
       const ou = c.base ? c.section : rang[this.range[c.id]];
-      l.push(`${c.nom} [${c.base ? 'versets de base' : 'Mes versets'}${ou ? ', ' + ou : ''}] : ` + (voulus.map(v => `${v.ref} (${this.coche(c, v) ? 'coché' : 'non coché'}, ${this.couleur(v.id)})`).join(' ; ') || 'vide'));
+      l.push(`${c.nom} [${c.base ? 'versets de base' : 'Mes versets'}${ou ? ', ' + ou : ''}] : ` + (voulus.map(v => `${v.ref} (${this.coche(c, v) ? 'coché' : 'non coché'}, ${this.couleur(v.id)}${this.coche(c, v) && v.texte ? `, texte : « ${v.texte} »` : ''})`).join(' ; ') || 'vide'));
     }
     if (categorie && !l.length) throw new Refus(`Aucune catégorie « ${categorie} » dans Mémoriser.`);
     return `Versets cochés : ${cochés.size}. Couleurs : rouge, à apprendre ; jaune, à peu près su ; vert, su.\n\n` + (l.join('\n') || 'Rien de coché, et « Mes versets » est vide.');

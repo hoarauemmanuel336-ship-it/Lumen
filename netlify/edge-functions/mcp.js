@@ -100,7 +100,7 @@ const REF = { type: 'string', description: 'Une référence au format « Jean 3:
 const CAT = { type: 'string', description: 'Le nom d’une catégorie de Mémoriser. Facultatif.' };
 const OUTILS = [
   { name: 'lire_memoriser', title: 'Lire Mémoriser',
-    description: 'Lit les versets à mémoriser d’Emmanuel sur Lumen, avec leur coche et leur couleur (rouge, jaune ou vert : son propre jugement sur ce qu’il sait). Sans précision, rend les versets de base cochés et tout « Mes versets ». À appeler avant d’ajouter, pour choisir une catégorie qui existe déjà.',
+    description: 'Lit les versets à mémoriser d’Emmanuel sur Lumen, avec leur coche et leur couleur (rouge, jaune ou vert : son propre jugement sur ce qu’il sait). Un verset coché donne le texte qu’Emmanuel apprend, parfois une partie seulement du verset de la Bible. Sans précision, rend les versets de base cochés et tout « Mes versets ». À appeler avant d’ajouter, pour choisir une catégorie qui existe déjà.',
     inputSchema: { type: 'object', properties: { categorie: CAT, tout: { type: 'boolean', description: 'Rendre aussi les versets de base non cochés.' } } },
     annotations: { readOnlyHint: true, openWorldHint: false } },
   { name: 'cocher_versets', title: 'Cocher ou décocher des versets',
@@ -108,8 +108,8 @@ const OUTILS = [
     inputSchema: { type: 'object', properties: { references: { type: 'array', items: REF, minItems: 1, maxItems: 20 }, cocher: { type: 'boolean', description: 'true pour cocher (par défaut), false pour décocher.' }, categorie: CAT }, required: ['references'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
   { name: 'ajouter_versets', title: 'Ajouter des versets',
-    description: 'Ajoute des versets dans « Mes versets », rangés et cochés, avec le texte de la Chérubin. Un verset déjà présent, dans les versets de base ou dans « Mes versets », est coché au lieu d’être copié. La catégorie se crée si elle n’existe pas ; la section ne sert qu’à ranger une catégorie nouvelle.',
-    inputSchema: { type: 'object', properties: { versets: { type: 'array', minItems: 1, maxItems: 20, items: { type: 'object', properties: { reference: REF, categorie: { type: 'string', description: 'La catégorie de « Mes versets » où le ranger.' }, section: { type: 'string', description: 'La section d’une catégorie nouvelle. Facultatif.' } }, required: ['reference', 'categorie'] } } }, required: ['versets'] },
+    description: 'Ajoute des versets dans « Mes versets », rangés et cochés, avec les mots de la Chérubin. Emmanuel les dit à voix haute, seuls : « texte » reçoit l’extrait qui commence et finit là où la phrase se comprend sans ses voisines. Un verset déjà présent, dans les versets de base ou dans « Mes versets », est coché au lieu d’être copié. La catégorie se crée si elle n’existe pas ; la section ne sert qu’à ranger une catégorie nouvelle.',
+    inputSchema: { type: 'object', properties: { versets: { type: 'array', minItems: 1, maxItems: 20, items: { type: 'object', properties: { reference: REF, texte: { type: 'string', description: 'L’extrait à apprendre : les mots de la Chérubin à cette référence, sans en changer aucun, d’un seul tenant, avec sa majuscule, son point final et ses guillemets complets. Sans lui, le passage entier est pris.' }, categorie: { type: 'string', description: 'La catégorie de « Mes versets » où le ranger.' }, section: { type: 'string', description: 'La section d’une catégorie nouvelle. Facultatif.' } }, required: ['reference', 'categorie'] } } }, required: ['versets'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
 ];
 
