@@ -39,6 +39,20 @@ Le texte des leçons, les introductions, les tableaux et les cartes ne portent n
 
 Chaque bloc écrit reçoit sa section dans `contenu/memoriser.json` : une catégorie par thème, avec seulement les versets qui valent d'être sus par cœur, chacun avec sa note « pourquoi l'apprendre », passée par la skill humaniser. Pas de nombre fixe par thème ; ce qui sert surtout à comprendre reste dans les cours. Un même verset peut revenir dans plusieurs blocs.
 
+### Où commence et où finit un verset à apprendre
+
+Un verset de Mémoriser se dit à voix haute, seul, sans ce qui l'entoure dans la Bible. Il commence et finit donc là où la parole tient debout à l'oreille, ce qui ne coïncide pas toujours avec les numéros de la Bible (Emmanuel : « ils sont faits pour être dits à voix haute »). Le verset entier est le point de départ ; il se recoupe quand l'écoute le demande.
+
+- **La phrase se comprend seule.** Quand son début, son sujet ou sa fin est dans le verset voisin, on l'étend jusqu'à lui, en entier ou en partie. Quand elle s'ouvre sur un mot qui répond à un verset absent, elle commence après ce mot, sauf si ce mot porte la force du verset.
+- **Une parole à retenir.** Quand un verset réunit plusieurs paroles, ou une parole et un morceau de récit, on garde celle qui vaut d'être sue. La note « pourquoi l'apprendre » aide à la reconnaître : ce qu'elle explique reste dans le verset. Celui qui parle reste nommé quand son nom sert à la compréhension.
+- **Les mots sont ceux de la Chérubin**, d'un seul tenant. Le sens, doctrine comprise, demeure celui du passage entier. L'extrait reçoit une majuscule au début, un point quand la phrase s'arrêtait sur une ponctuation d'attente, et des guillemets ouverts et refermés.
+- **La référence dit les versets d'où viennent les mots** (« Matthieu 10:9-10 »), avec un seul nom par livre, celui qu'emploie déjà le fichier : deux versets de même référence et de même texte partagent leur couleur. Le même verset se coupe de la même façon dans tous ses thèmes, sauf quand leurs notes en expliquent des parties différentes.
+- **L'identifiant du verset ne change jamais**, même quand sa référence change : la couleur et les coches des lecteurs y sont attachées.
+- **La note suit la coupe.** Si elle cite un mot qui n'est plus dans l'extrait, elle dit où il se trouve ; si l'extrait s'est étendu, elle éclaire ce qui s'est ajouté.
+- **`"libre": true`** sur un verset dit que son texte s'écarte à dessein de la lettre de la Bible (une élision défaite au début de l'extrait, par exemple) ; le signe ≠ reste alors éteint.
+
+La coupe se juge en lisant chaque verset à voix haute avec sa note, puis se fait relire par un agent qui ne l'a pas décidée. Emmanuel reçoit un avant et un après en texte entier. Quand la Chérubin change, l'extrait reprend le nouveau texte en gardant sa coupe.
+
 ## Mettre un cours en ligne
 
 Avant la mise en ligne, le cours est relu sur le fond. La relecture de fond se confie à des agents qui n'ont pas écrit le texte, découpée selon l'ampleur du travail : un agent par cours, par groupe de cours, par thème ou pour l'ensemble, selon ce qui est le plus juste ; l'IA principale corrige ensuite elle-même d'après leurs rapports (voir CLAUDE.md, « Façon de travailler avec Emmanuel »).
