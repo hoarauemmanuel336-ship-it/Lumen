@@ -1207,7 +1207,50 @@
        "titre": "Les paraboles et les miracles",
        "diagramme": "47-les-paraboles-et-les-miracles.html",
        "video": null,
-       "desc": "Les paraboles et les miracles."
+       "desc": "Les paraboles et les miracles.",
+       "audio": {
+        "fichier": "47-les-paraboles-et-les-miracles.mp3",
+        "duree": 1959.52,
+        "empreinte": "3a6eab40538f",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          95.66,
+          "Ce qu’est une parabole"
+         ],
+         [
+          262.04,
+          "Le Royaume"
+         ],
+         [
+          566.25,
+          "La miséricorde"
+         ],
+         [
+          883.61,
+          "La vigilance"
+         ],
+         [
+          1141.93,
+          "Ce qu’est un miracle"
+         ],
+         [
+          1341.84,
+          "Les miracles de Matthieu, Marc et Luc"
+         ],
+         [
+          1640.85,
+          "Les sept signes de Jean"
+         ],
+         [
+          1868.74,
+          "La synthèse"
+         ]
+        ]
+       }
       },
       {
        "titre": "Les disciples et la montée vers Jérusalem",
