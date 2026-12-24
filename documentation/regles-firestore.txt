@@ -66,13 +66,17 @@ service cloud.firestore {
     }
 
     // Le mentor (documentation/donnees.md, « Le mentor et Mémoriser ») :
-    // tes versets, sans suppression ; tes couleurs, en lecture seule.
+    // tes versets, tes recueils et ta corbeille ; tes couleurs, en lecture
+    // seule.
     // Remplacer UID_DU_MENTOR et UID_D_EMMANUEL par les « User UID » de
     // Firebase (Authentication → Users).
     function mentor() {
       return request.auth != null && request.auth.uid == "UID_DU_MENTOR";
     }
     match /users/UID_D_EMMANUEL/categories/{id} {
+      allow read, write: if mentor();
+    }
+    match /users/UID_D_EMMANUEL/meta/trash {
       allow read, create, update: if mentor();
     }
     match /users/UID_D_EMMANUEL/meta/prefs {

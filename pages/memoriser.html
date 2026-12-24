@@ -663,20 +663,15 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
 
   <main class="wrap">
     <section id="setup">
-      <!-- Les recueils (« LES RECUEILS », plus bas) : au-dessus des onglets,
-           parce qu'un recueil puise dans les deux. La rangée vide tient la
-           place de la première pendant la lecture des données. -->
-      <div class="recs" id="recs">
-        <div class="block-head bh-recs"><span class="lbl" id="lbl-recs">Recueils</span><button type="button" class="mini-act" id="add-rec">+ Nouveau recueil</button></div>
-        <div class="rec-liste" id="rec-liste"><div class="rec-row"></div></div>
-      </div>
       <!-- Deux onglets : les versets de base, puis ceux d'Emmanuel. -->
       <div class="modes" id="modes">
         <button type="button" class="mode on" id="mode-b">Versets de base</button>
         <button type="button" class="mode" id="mode-v">Mes versets</button>
       </div>
       <div class="block">
-        <div class="block-head bh-cats" style="display:flex;align-items:center;justify-content:space-between;gap:14px"><span class="lbl" id="lbl-cats">Catégories &amp; mémoire</span><span class="bh-droite"><button type="button" class="trash-ic" id="trash-btn" style="display:none"></button><span class="mini-act" id="sel-all"></span></span></div>
+        <!-- à la suite du titre, le nom du recueil choisi, qui ouvre la fenêtre
+             des recueils (Emmanuel : « un emplacement plus subtil », en blanc) -->
+        <div class="block-head bh-cats" style="display:flex;align-items:center;justify-content:space-between;gap:14px"><span class="bh-gauche"><span class="lbl" id="lbl-cats">Catégories &amp; mémoire</span><button type="button" class="rec-puce" id="rec-puce" aria-haspopup="dialog"><span id="rec-puce-t"></span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></button></span><span class="bh-droite"><button type="button" class="trash-ic" id="trash-btn" style="display:none"></button><span class="mini-act" id="sel-all"></span></span></div>
         <div id="trash-block" style="display:none"></div>
         <div id="cat-list"></div>
         <button class="ghost-btn" id="cat-more" style="display:none"></button>
@@ -729,6 +724,15 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
 </div>
 
 <!-- modals -->
+<!-- les recueils : avant les autres fenêtres, qui s'ouvrent par-dessus -->
+<div class="overlay feuille" id="m-recs">
+  <div class="modal">
+    <button type="button" class="feuille-x" id="mrecs-x" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="modal-title">Recueils</div>
+    <div class="rec-liste" id="rec-liste"></div>
+    <button type="button" class="rec-plus" id="add-rec">+ Nouveau recueil</button>
+  </div>
+</div>
 <div class="overlay" id="m-search">
   <div class="modal">
     <div class="auth-fieldrow msrch-haut"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="6.5"/><line x1="15" y1="15" x2="21" y2="21" stroke-linecap="round"/></svg><textarea class="field champ-ligne" id="i-srch" rows="1" placeholder="Rechercher…" autocomplete="off" spellcheck="false"></textarea><span class="msrch-fermer" id="msrch-close" role="button" tabindex="0" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span></div>
@@ -1559,10 +1563,14 @@ function elementSection(sec,cats){
   return w;
 }
 /* ── LA LISTE DES RECUEILS ──
-   Toucher un recueil le choisit, seul ; sa case l'ajoute à ceux qui sont déjà
-   choisis, ou l'en retire. */
+   Toucher un recueil le choisit, seul, et referme la fenêtre ; sa case
+   l'ajoute à ceux qui sont déjà choisis, ou l'en retire. À la suite
+   de « Catégories & mémoire », le nom du recueil choisi, ou leur nombre quand il y en a plusieurs. */
 function renderRecs(){
   const host=$('rec-liste'); if(!host||!S.charge)return;
+  const ch=recListe().filter(x=>S.recOn.includes(x.id));
+  $('rec-puce-t').textContent=ch.length>1?ch.length+'\u00a0recueils':ch.length?ch[0].nom:'';
+  $('rec-puce').title=ch.map(x=>x.nom).join(' + ');
   const cles=new Set(); effectiveCats().forEach(c=>c.verses.forEach(v=>cles.add(kv(c,v))));
   host.innerHTML=recListe().map(x=>{
     const on=S.recOn.includes(x.id), n=[...x.v].filter(k=>cles.has(k)).length, nom=besc(x.nom||'');
@@ -1578,9 +1586,9 @@ function clicRec(e){
   const row=e.target.closest('[data-rec]'); if(!row||!S.charge)return;
   const id=row.dataset.rec, a=q=>e.target.closest(q);
   if(a('[data-recact]')){openRecActs(id);return;}
-  if(a('[data-recgo]')){finSolo();S.soloRec=id;startSession();return;}
+  if(a('[data-recgo]')){closeModal('m-recs');finSolo();S.soloRec=id;startSession();return;}
   const on=S.recOn.includes(id);
-  if(!a('[data-reccase]'))S.recOn=[id];
+  if(!a('[data-reccase]')){S.recOn=[id];closeModal('m-recs');}
   else if(!on)S.recOn=S.recOn.concat(id);
   else if(S.recOn.length>1)S.recOn=S.recOn.filter(x=>x!==id);
   savePrefs(); renderCats();
@@ -1608,7 +1616,7 @@ function openNomRec(id){
 }
 function saveNomRec(nom){
   let id=S.nomRec; S.nomRec=null;
-  if(id==='+'){const o=Date.now();id='r'+o;S.recueils[id]={nom,v:new Set(),o};S.recOn=[id];}
+  if(id==='+'){const o=Date.now();id='r'+o;S.recueils[id]={nom,v:new Set(),o};S.recOn=[id];closeModal('m-recs');}
   else if(S.recueils[id])S.recueils[id].nom=nom; else return;
   SALES_REC[id]=1;
   savePrefs(); renderCats();
@@ -2972,8 +2980,12 @@ document.addEventListener('DOMContentLoaded',()=>{
   document.getElementById('macct-x').onclick=()=>document.getElementById('auth-overlay').classList.remove('ouvert');
   document.getElementById('auth-overlay').addEventListener('click',(ev)=>{if(ev.target===ev.currentTarget)ev.currentTarget.classList.remove('ouvert');});
   document.getElementById('auth-logout').onclick=()=>{auth.signOut();document.getElementById('auth-overlay').classList.remove('ouvert');};
-  document.addEventListener('keydown',(ev)=>{if(ev.key==='Escape'){var o=document.getElementById('auth-overlay');if(o)o.classList.remove('ouvert');if($('m-conf').classList.contains('on'))confFin(false);closeModal('m-info');closeModal('m-pick');closeModal('m-sec');}});
+  document.addEventListener('keydown',(ev)=>{if(ev.key==='Escape'){var o=document.getElementById('auth-overlay');if(o)o.classList.remove('ouvert');if($('m-conf').classList.contains('on'))confFin(false);/* la fenêtre des recueils reste, quand Échap en referme une ouverte par-dessus */
+    if(!document.querySelector('.overlay.on:not(#m-recs)'))closeModal('m-recs');
+    closeModal('m-info');closeModal('m-pick');closeModal('m-sec');}});
   $('start-btn').onclick=()=>{finSolo();startSession();};
+  $('rec-puce').onclick=()=>{if(S.charge)openModal('m-recs');};
+  $('mrecs-x').onclick=()=>closeModal('m-recs');
   $('add-rec').onclick=()=>{if(S.charge)openNomRec();};
   $('rec-liste').addEventListener('click',clicRec);
   $('rec-liste').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('[tabindex]')){e.preventDefault();e.target.click();}});

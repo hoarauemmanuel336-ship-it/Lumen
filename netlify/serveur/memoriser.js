@@ -5,9 +5,11 @@
 
    Le mentor entre avec un compte Firebase à lui (MENTOR_COURRIEL et
    MENTOR_MOT_DE_PASSE, dans les variables de Netlify). Les règles de la
-   base (documentation/regles-firestore.txt) ne lui ouvrent que les
-   catégories, les coches et les sections d'Emmanuel, sans suppression, et
-   ses couleurs en lecture : la couleur n'appartient qu'à lui.
+   base (documentation/regles-firestore.txt) lui ouvrent les catégories, les
+   recueils, les sections et la corbeille d'Emmanuel, qui veut qu'il puisse
+   « tout faire » dans Mémoriser, et ses couleurs en lecture : la couleur
+   n'appartient qu'à lui. Les versets de base restent tels que le site les
+   donne.
 
    Les recueils (des choix de versets, chacun avec son nom) sont ceux de la
    page (pages/memoriser.html, « LES RECUEILS ») : si l'une change, l'autre
@@ -74,7 +76,8 @@ function lit(v) {
 function ecrit(x) {
   if (Array.isArray(x)) return { arrayValue: { values: x.map(ecrit) } };
   if (typeof x === 'string') return { stringValue: x };
-  if (typeof x === 'number') return { integerValue: String(x) };
+  if (x === null || x === undefined) return { nullValue: null };
+  if (typeof x === 'number') return Number.isInteger(x) ? { integerValue: String(x) } : { doubleValue: x };
   if (typeof x === 'boolean') return { booleanValue: x };
   return { mapValue: { fields: Object.fromEntries(Object.entries(x).map(([k, y]) => [k, ecrit(y)])) } };
 }
@@ -131,12 +134,8 @@ export class Memoriser {
     const m = new Memoriser();
     m.duSite = duSite; m.racine = `${DOCS}/users/${uid}`; m.base = 'https://firestore.googleapis.com/v1';
     m.jeton = await entrer();
-    m.maj = {}; m.bruts = {}; m.changes = new Set(); m.serie = Date.now();
-    const doc = async chemin => {
-      const d = await appel(`${m.base}/${m.racine}/${chemin}`, null, m.jeton);
-      m.maj[chemin] = d ? d.updateTime : null;
-      return d ? Object.fromEntries(Object.entries(d.fields || {}).map(([k, v]) => [k, lit(v)])) : {};
-    };
+    m.maj = {}; m.bruts = {}; m.changes = new Set(); m.effaces = new Set(); m.serie = Date.now();
+    const doc = chemin => m.lis(chemin);
     const [biblio, prefs, sections, progres] = await Promise.all([duSite('/gabarits/memoriser-base.json'), doc('meta/prefs'), doc('meta/sections'), doc('meta/progress')]);
     m.deBase = biblio.categories.map(c => ({ id: c.id, nom: c.nom, section: c.bloc, base: true, versets: c.versets }));
     if (m.maj['meta/prefs'] && !(prefs.v >= 2)) throw new Refus('Les coches datent d’avant la version actuelle de Mémoriser : ouvrir la page Mémoriser une fois, puis redemander.');
@@ -168,6 +167,14 @@ export class Memoriser {
     return m;
   }
 
+  async lis(chemin) {
+    const d = await appel(`${this.base}/${this.racine}/${chemin}`, null, this.jeton);
+    this.maj[chemin] = d ? d.updateTime : null;
+    return d ? Object.fromEntries(Object.entries(d.fields || {}).map(([k, v]) => [k, lit(v)])) : {};
+  }
+  /* la corbeille ne se lit que quand on en a besoin */
+  async laCorbeille() { return this.corbeille || (this.corbeille = (await this.lis('meta/trash')).items || []); }
+
   toutes() { return [...this.deBase, ...this.miennes]; }
   /* les recueils où ce verset est coché */
   ou(c, v) { return this.recueils.filter(r => r.v.has(cle(c, v))); }
@@ -195,6 +202,39 @@ export class Memoriser {
     return pareils.length ? pareils : l(contient);
   }
 
+  /* ── Les recueils eux-mêmes ── */
+  existant(nom) { const r = this.recueil(nom); if (!r) throw new Refus(`Aucun recueil « ${nom || 'Mentor'} » dans Mémoriser.`); return r; }
+  async creer({ nom }) {
+    const n = String(nom || '').trim();
+    if (!n) throw new Refus('Il faut un nom pour créer un recueil.');
+    if (this.recueil(n)) return `Le recueil « ${this.recueil(n).nom} » existe déjà`;
+    this.recueil(n, true); this.changes.add('meta/prefs');
+    return `Recueil « ${n} » créé, vide`;
+  }
+  async renommer({ recueil, nom }) {
+    const r = this.existant(recueil), n = String(nom || '').trim(), avant = r.nom;
+    if (!n) throw new Refus('Il faut le nouveau nom du recueil.');
+    if (this.recueils.some(x => x !== r && plat(x.nom) === plat(n))) throw new Refus(`Un autre recueil s’appelle déjà « ${n} ».`);
+    r.nom = n; this.changes.add('meta/prefs');
+    return `Recueil « ${avant} » renommé « ${n} »`;
+  }
+  /* il en reste toujours un, comme dans la page */
+  async supprimer({ recueil }) {
+    if (!recueil) throw new Refus('Il faut le nom du recueil à supprimer.');
+    const r = this.existant(recueil);
+    if (this.recueils.length < 2) throw new Refus('C’est le seul recueil : il en faut toujours un.');
+    this.recueils = this.recueils.filter(x => x !== r);
+    this.choisis = this.choisis.filter(id => id !== r.id); if (!this.choisis.length) this.choisis = [this.recueils[0].id];
+    this.changes.add('meta/prefs');
+    return `Recueil « ${r.nom} » supprimé ; ses versets restent dans Mémoriser, avec leur couleur`;
+  }
+  async choisir({ recueils }) {
+    if (!Array.isArray(recueils) || !recueils.length) throw new Refus('Il faut le nom d’un recueil au moins.');
+    const l = recueils.map(n => this.existant(n));
+    this.choisis = [...new Set(l.map(r => r.id))]; this.voulu = true; this.changes.add('meta/prefs');
+    return (this.choisis.length > 1 ? 'Recueils réunis en une seule série : ' : 'Recueil choisi : ') + [...new Set(l.map(r => `« ${r.nom} »`))].join(', ');
+  }
+
   async cocher({ reference, categorie, recueil }) {
     const { ref } = await verset(reference, this.duSite), la = this.trouve(ref, categorie);
     if (!la.length) throw new Refus(`${ref} n’est pas dans Mémoriser${categorie ? ` sous « ${categorie} »` : ''} : l’ajouter avec ajouter_versets.`);
@@ -204,8 +244,7 @@ export class Memoriser {
     return `${dit(la[0][1])} : coché dans le recueil « ${r.nom} », sous ${this.lieu(la[0][0])}`;
   }
   async decocher({ reference, categorie, recueil }) {
-    const { ref } = await verset(reference, this.duSite), r = this.recueil(recueil);
-    if (!r) throw new Refus(`Aucun recueil « ${recueil || 'Mentor'} » dans Mémoriser.`);
+    const { ref } = await verset(reference, this.duSite), r = this.existant(recueil);
     const la = this.trouve(ref, categorie).filter(([c, v]) => r.v.delete(cle(c, v)));
     if (la.length) this.changes.add('meta/prefs');
     return `${ref} : ` + (la.length ? `décoché du recueil « ${r.nom} », sous ${la.map(x => this.lieu(x[0])).join(', ')}` : `n’était pas coché dans le recueil « ${r.nom} »`);
@@ -214,19 +253,8 @@ export class Memoriser {
     const { ref, texte: passage } = await verset(reference, this.duSite);
     if (this.trouve(ref).length) return this.cocher({ reference: ref, recueil });
     const { texte, libre } = extrait(ref, passage, voulu);
-    const nom = String(categorie || '').trim();
-    if (!nom) throw new Refus(`${ref} : il faut une catégorie où le ranger.`);
-    let c = this.miennes.find(x => plat(x.nom) === plat(nom));
-    if (!c) {
-      c = { id: 'c' + (++this.serie), nom, base: false, versets: [] };
-      this.miennes.push(c); this.maj['categories/' + c.id] = null; this.bruts[c.id] = [];
-      const sec = String(section || '').trim();
-      if (sec) {
-        let s = this.sections.find(x => plat(x.name) === plat(sec));
-        if (!s) this.sections.push(s = { id: 's' + (++this.serie), name: sec });
-        this.range[c.id] = s.id; this.changes.add('meta/sections');
-      }
-    }
+    if (!String(categorie || '').trim()) throw new Refus(`${ref} : il faut une catégorie où le ranger.`);
+    const c = this.mienne(categorie) || this.nouvelle(categorie, section);
     const v = { id: 'v' + (++this.serie), ref, texte };
     this.bruts[c.id].push(ecrit({ id: v.id, fr: { text: texte, ref }, ...(libre ? { libre } : {}) }));
     c.versets.push(v);
@@ -236,17 +264,135 @@ export class Memoriser {
     return `${ref} : ajouté dans ${this.lieu(c)} et coché dans le recueil « ${r.nom} », avec ce texte : « ${texte} »`;
   }
 
+  /* ── Les catégories et les sections de « Mes versets » ── */
+  mienne(nom) { return this.miennes.find(x => plat(x.nom) === plat(nom)); }
+  exige(nom) {
+    const c = this.mienne(nom); if (c) return c;
+    throw new Refus(this.deBase.some(x => plat(x.nom) === plat(nom)) ? `« ${nom} » est une catégorie des versets de base : elle ne se modifie pas.` : `Aucune catégorie « ${nom || ''} » dans « Mes versets ».`);
+  }
+  touche(c) { this.changes.add('categories/' + c.id); }
+  classe(c, section) {
+    const sec = String(section || '').trim();
+    if (!sec) delete this.range[c.id];
+    else {
+      let s = this.sections.find(x => plat(x.name) === plat(sec));
+      if (!s) this.sections.push(s = { id: 's' + (++this.serie), name: sec });
+      this.range[c.id] = s.id;
+    }
+    this.changes.add('meta/sections');
+  }
+  nouvelle(nom, section) {
+    const c = { id: 'c' + (++this.serie), nom: String(nom).trim(), base: false, versets: [] };
+    this.miennes.push(c); this.maj['categories/' + c.id] = null; this.bruts[c.id] = []; this.touche(c);
+    if (String(section || '').trim()) this.classe(c, section);
+    return c;
+  }
+  async creerCategorie({ nom, section }) {
+    if (!String(nom || '').trim()) throw new Refus('Il faut un nom pour créer une catégorie.');
+    if (this.mienne(nom)) return `La catégorie « ${this.mienne(nom).nom} » existe déjà`;
+    return `Catégorie « ${this.nouvelle(nom, section).nom} » créée`;
+  }
+  async renommerCategorie({ categorie, nom }) {
+    const c = this.exige(categorie), n = String(nom || '').trim(), avant = c.nom;
+    if (!n) throw new Refus('Il faut le nouveau nom de la catégorie.');
+    if (this.mienne(n) && this.mienne(n) !== c) throw new Refus(`Une autre catégorie s’appelle déjà « ${n} ».`);
+    c.nom = n; c.renommee = true; this.touche(c);
+    return `Catégorie « ${avant} » renommée « ${n} »`;
+  }
+  async rangerCategorie({ categorie, section }) {
+    const c = this.exige(categorie); this.classe(c, section);
+    return `Catégorie « ${c.nom} » rangée ${section ? `dans la section « ${section} »` : 'hors section'}`;
+  }
+  /* comme dans la page : la catégorie part avec ses versets, sans corbeille */
+  async supprimerCategorie({ categorie }) {
+    const c = this.exige(categorie), chemin = 'categories/' + c.id;
+    this.miennes = this.miennes.filter(x => x !== c);
+    this.changes.delete(chemin); if (this.maj[chemin]) this.effaces.add(chemin);
+    if (this.range[c.id]) { delete this.range[c.id]; this.changes.add('meta/sections'); }
+    for (const r of this.recueils) for (const v of c.versets) r.v.delete(cle(c, v));
+    this.changes.add('meta/prefs');
+    return `Catégorie « ${c.nom} » supprimée, avec ${c.versets.length ? 'ses versets : ' + c.versets.map(v => v.ref).join(', ') : 'aucun verset dedans'}`;
+  }
+  laSection(nom) { const s = this.sections.find(x => plat(x.name) === plat(nom)); if (!s) throw new Refus(`Aucune section « ${nom || ''} » dans « Mes versets ».`); return s; }
+  async renommerSection({ section, nom }) {
+    const s = this.laSection(section), n = String(nom || '').trim(), avant = s.name;
+    if (!n) throw new Refus('Il faut le nouveau nom de la section.');
+    s.name = n; this.changes.add('meta/sections');
+    return `Section « ${avant} » renommée « ${n} »`;
+  }
+  async supprimerSection({ section }) {
+    const s = this.laSection(section);
+    this.sections = this.sections.filter(x => x !== s);
+    for (const k of Object.keys(this.range)) if (this.range[k] === s.id) delete this.range[k];
+    this.changes.add('meta/sections');
+    return `Section « ${s.name} » supprimée ; ses catégories restent, hors section`;
+  }
+
+  /* ── Les versets de « Mes versets » ──
+     La référence exacte, et un seul verset : dans le doute, on demande la
+     catégorie. */
+  async mien(reference, categorie) {
+    if (categorie) this.exige(categorie);
+    const refs = [reference]; try { refs.push((await verset(reference, this.duSite)).ref); } catch (e) { if (!(e instanceof Refus)) throw e; }
+    const la = l => l.flatMap(c => c.versets.filter(v => refs.some(r => memeRef(v.ref, r))).map(v => [c, v]));
+    const l = la(categorie ? [this.exige(categorie)] : this.miennes);
+    if (l.length === 1) return l[0];
+    if (l.length) throw new Refus(`${reference} est dans plusieurs catégories (${l.map(x => `« ${x[0].nom} »`).join(', ')}) : dire laquelle.`);
+    throw new Refus(la(this.deBase).length ? `${reference} est un verset de base : il se coche ou se décoche, et ne se modifie pas.` : `${reference} n’est pas dans « Mes versets »${categorie ? ` sous « ${categorie} »` : ''}.`);
+  }
+  brut(c, v) { return this.bruts[c.id].findIndex(x => lit(x).id === v.id); }
+  sort(c, v) { const b = this.bruts[c.id].splice(this.brut(c, v), 1)[0]; c.versets = c.versets.filter(x => x !== v); this.touche(c); return b; }
+  async modifier({ reference, categorie, nouvelle, texte: voulu }) {
+    const [c, v] = await this.mien(reference, categorie);
+    if (!nouvelle && !String(voulu || '').trim()) throw new Refus(`${reference} : il faut un nouveau texte, ou une nouvelle référence.`);
+    const { ref, texte: passage } = await verset(nouvelle || v.ref, this.duSite), { texte, libre } = extrait(ref, passage, voulu);
+    const i = this.brut(c, v), x = lit(this.bruts[c.id][i]);
+    x.fr = { text: texte, ref }; if (libre) x.libre = true; else delete x.libre;
+    this.bruts[c.id][i] = ecrit(x); v.ref = ref; v.texte = texte; this.touche(c);
+    return `${ref} : modifié dans ${this.lieu(c)}, avec ce texte : « ${texte} »`;
+  }
+  /* sa couleur et ses coches le suivent, comme dans la page (moveVerse) */
+  async deplacer({ reference, categorie, vers, section }) {
+    const [c, v] = await this.mien(reference, categorie);
+    if (!String(vers || '').trim()) throw new Refus(`${reference} : il faut la catégorie où le mettre.`);
+    const d = this.mienne(vers) || this.nouvelle(vers, section);
+    if (d === c) return `${v.ref} : déjà dans ${this.lieu(c)}`;
+    const ici = this.recueils.filter(r => r.v.delete(cle(c, v)));
+    this.bruts[d.id].push(this.sort(c, v)); d.versets.push(v); this.touche(d);
+    for (const r of ici) r.v.add(cle(d, v));
+    this.changes.add('meta/prefs');
+    return `${v.ref} : déplacé de « ${c.nom} » à « ${d.nom} »`;
+  }
+  /* à la corbeille, où la page le garde trente jours (trashVerse) ; sa coche
+     attend dans les recueils, pour revenir avec lui */
+  async jeter({ reference, categorie }) {
+    const [c, v] = await this.mien(reference, categorie), l = await this.laCorbeille();
+    l.push({ vId: v.id, catId: c.id, catName: { fr: c.nom }, verse: lit(this.sort(c, v)), origin: 'perso', prog: this.couleurs[v.id] || null, ts: Date.now() });
+    this.changes.add('meta/trash'); this.changes.add('meta/prefs');
+    return `${v.ref} : mis à la corbeille (il était dans ${this.lieu(c)}), où il reste trente jours`;
+  }
+  async restaurer({ reference }) {
+    const l = await this.laCorbeille(), i = l.findLastIndex(x => x.verse && x.verse.fr && memeRef(x.verse.fr.ref, reference));
+    if (i < 0) throw new Refus(`${reference} n’est pas dans la corbeille.${l.length ? ' Elle contient : ' + l.map(x => x.verse && x.verse.fr && x.verse.fr.ref).filter(Boolean).join(', ') + '.' : ' Elle est vide.'}`);
+    const x = l[i], c = this.miennes.find(y => y.id === x.catId);
+    if (!c) throw new Refus(`${reference} : sa catégorie n’existe plus.`);
+    if (!c.versets.some(v => v.id === x.vId)) { this.bruts[c.id].push(ecrit(x.verse)); c.versets.push({ id: x.vId, ref: x.verse.fr.ref, texte: x.verse.fr.text }); this.touche(c); }
+    l.splice(i, 1); this.changes.add('meta/trash'); this.changes.add('meta/prefs');
+    return `${x.verse.fr.ref} : remis dans ${this.lieu(c)}` + (x.prog && !this.couleurs[x.vId] ? ' ; sa couleur est à reposer par Emmanuel' : '');
+  }
+
   /* Tout part ensemble ou rien, et seulement si rien n'a bougé depuis la lecture. */
   async enregistre() {
-    if (!this.changes.size) return;
+    if (!this.changes.size && !this.effaces.size) return;
     const champs = chemin => {
       if (chemin === 'meta/sections') return { list: ecrit(this.sections), of: ecrit(this.range) };
+      if (chemin === 'meta/trash') return { items: ecrit(this.corbeille) };
       if (chemin === 'meta/prefs') {
         const t = this.toutes();
         /* le choix d'Emmanuel reste le sien ; s'il ne montre plus aucun verset,
-           il passe à un recueil qui en a */
+           il passe à un recueil qui en a, sauf si on vient de le demander ainsi */
         const plein = r => t.some(c => c.versets.some(v => r.v.has(cle(c, v))));
-        if (!this.recueils.some(r => this.choisis.includes(r.id) && plein(r))) { const r = this.recueils.find(plein); if (r) this.choisis = [r.id]; }
+        if (!this.voulu && !this.recueils.some(r => this.choisis.includes(r.id) && plein(r))) { const r = this.recueils.find(plein); if (r) this.choisis = [r.id]; }
         /* offV, offC, connues, selCats : la forme d'avant, comme dans la page (savePrefs) */
         const offV = [], offC = [];
         for (const c of t) { const non = c.versets.filter(v => !this.coche(c, v)); if (non.length && non.length === c.versets.length) offC.push(c.id); else offV.push(...non.map(v => cle(c, v))); }
@@ -255,13 +401,14 @@ export class Memoriser {
           selCats: ecrit(t.filter(c => c.versets.length && c.versets.every(v => this.coche(c, v))).map(c => c.id)) };
       }
       const c = this.miennes.find(x => 'categories/' + x.id === chemin);
-      return { verses: { arrayValue: { values: this.bruts[c.id] } }, ...(this.maj[chemin] ? {} : { name: ecrit({ fr: c.nom }) }) };
+      return { verses: { arrayValue: { values: this.bruts[c.id] } }, ...(this.maj[chemin] && !c.renommee ? {} : { name: ecrit({ fr: c.nom }) }) };
     };
     const writes = [...this.changes].map(chemin => {
       const fields = champs(chemin);
       return { update: { name: `${this.racine}/${chemin}`, fields }, updateMask: { fieldPaths: Object.keys(fields) },
         currentDocument: this.maj[chemin] ? { updateTime: this.maj[chemin] } : { exists: false } };
     });
+    for (const chemin of this.effaces) writes.push({ delete: `${this.racine}/${chemin}`, currentDocument: { updateTime: this.maj[chemin] } });
     await appel(`${this.base}/${DOCS}:commit`, { writes }, this.jeton);
   }
 
