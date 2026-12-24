@@ -882,7 +882,7 @@ const S={
      pas dans le nuage : c'est un endroit où l'on est, pas une donnée. */
   mode:'b',
   uid:null,
-  recueils:{},      // id -> {nom, v:Set des coches, o:rang, m:true pour celui du mentor}
+  recueils:{},      // id -> {nom, v:Set des coches, o:rang, m:la marque de ceux du mentor (true, « Le chemin » ; 'cote', « À côté »)}
   recOn:[],         // les recueils choisis, un ou plusieurs
   progress:{}, step:0, customCats:[], baseEdits:{}, hidCats:[], trash:[], trashOpen:false, showAllCats:false,
   noteV:{},         // vId -> true quand la note d'un verset de base est ouverte (le temps de la visite)
@@ -984,7 +984,7 @@ function finSolo(){S.soloCat=null;S.soloSec=null;S.soloRec=null;}
    Une coche se garde thème par thème (« catégorie|verset ») : un même verset
    présent dans plusieurs thèmes (même identifiant, progression partagée) se
    coche dans l'un sans se cocher dans les autres (Emmanuel).
-   Le mentor écrit dans le sien (netlify/serveur/memoriser.js) : si la forme
+   Le mentor écrit dans les siens (netlify/serveur/memoriser.js) : si la forme
    des recueils change ici, elle change là-bas. */
 function kv(c,v){return c.id+'|'+v.id;}
 function recListe(){return Object.keys(S.recueils).map(id=>({id,...S.recueils[id]})).sort((a,b)=>(a.o||0)-(b.o||0));}

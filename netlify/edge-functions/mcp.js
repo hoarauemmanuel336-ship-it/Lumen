@@ -98,14 +98,14 @@ async function jeton(req) {
 /* ── Les outils ── */
 const REF = { type: 'string', description: 'Une référence au format « Jean 3:16 » ou « 1 Corinthiens 13:4-7 ».' };
 const CAT = { type: 'string', description: 'Le nom d’une catégorie de Mémoriser. Facultatif.' };
-const REC = { type: 'string', description: 'Le nom du recueil où agir. Sans lui, celui du mentor. Les autres sont ceux d’Emmanuel : l’IA peut y toucher, et lui dit ce qu’elle y a changé.' };
+const REC = { type: 'string', description: 'Le nom du recueil où agir. Le mentor en a deux : « Le chemin », pour le sujet principal, pris quand aucun n’est nommé, et « À côté », pour le sujet qu’Emmanuel étudie de lui-même. Les autres sont ceux d’Emmanuel : l’IA peut y toucher, et lui dit ce qu’elle y a changé.' };
 const OUTILS = [
   { name: 'lire_memoriser', title: 'Lire Mémoriser',
-    description: 'Lit les versets à mémoriser d’Emmanuel sur Lumen, avec les recueils où ils sont cochés et leur couleur (rouge, jaune ou vert : son propre jugement sur ce qu’il sait). Un verset coché donne le texte qu’Emmanuel apprend, parfois une partie seulement du verset de la Bible. Un recueil est un choix de versets qui porte un nom : le mentor a le sien, à part de ceux d’Emmanuel. Sans précision, rend les versets de base cochés et tout « Mes versets ». À appeler avant d’ajouter, pour choisir une catégorie qui existe déjà.',
+    description: 'Lit les versets à mémoriser d’Emmanuel sur Lumen, avec les recueils où ils sont cochés et leur couleur (rouge, jaune ou vert : son propre jugement sur ce qu’il sait). Un verset coché donne le texte qu’Emmanuel apprend, parfois une partie seulement du verset de la Bible. Un recueil est un choix de versets qui porte un nom : le mentor en a deux, « Le chemin » et « À côté », à part de ceux d’Emmanuel. Sans précision, rend les versets de base cochés et tout « Mes versets ». À appeler avant d’ajouter, pour choisir une catégorie qui existe déjà.',
     inputSchema: { type: 'object', properties: { categorie: CAT, tout: { type: 'boolean', description: 'Rendre aussi les versets de base non cochés.' } } },
     annotations: { readOnlyHint: true, openWorldHint: false } },
   { name: 'cocher_versets', title: 'Cocher ou décocher des versets',
-    description: 'Coche des versets de Mémoriser dans un recueil, ou les en décoche. Sans autre précision, c’est le recueil du mentor, qu’Emmanuel révise seul ou avec les siens. Le verset doit déjà s’y trouver ; sinon, utiliser ajouter_versets. Ne change jamais une couleur.',
+    description: 'Coche des versets de Mémoriser dans un recueil, ou les en décoche. Sans autre précision, il coche dans « Le chemin », et décoche des deux recueils du mentor. Un verset passe de l’un à l’autre en le cochant dans le second et en le décochant du premier, chacun par son nom. Le verset doit déjà s’y trouver ; sinon, utiliser ajouter_versets. Ne change jamais une couleur.',
     inputSchema: { type: 'object', properties: { references: { type: 'array', items: REF, minItems: 1, maxItems: 20 }, cocher: { type: 'boolean', description: 'true pour cocher (par défaut), false pour décocher.' }, categorie: CAT, recueil: REC }, required: ['references'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
   { name: 'gerer_recueils', title: 'Gérer les recueils',
@@ -126,7 +126,7 @@ const OUTILS = [
       categorie: { type: 'string', description: 'La catégorie à renommer, à ranger ou à supprimer.' }, section: { type: 'string', description: 'La section où créer ou ranger la catégorie (créée si elle manque, vide pour « hors section »), ou la section à renommer ou à supprimer.' }, nom: { type: 'string', description: 'Le nom à donner.' } }, required: ['action'] },
     annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false, openWorldHint: false } },
   { name: 'ajouter_versets', title: 'Ajouter des versets',
-    description: 'Ajoute des versets dans « Mes versets », rangés, et cochés dans le recueil du mentor, avec les mots de la Chérubin. Emmanuel les dit à voix haute, seuls : « texte » reçoit l’extrait qui commence et finit là où la phrase se comprend sans ses voisines. Un verset déjà présent, dans les versets de base ou dans « Mes versets », est coché au lieu d’être copié. La catégorie se crée si elle n’existe pas ; la section ne sert qu’à ranger une catégorie nouvelle.',
+    description: 'Ajoute des versets dans « Mes versets », rangés, et cochés dans « Le chemin » ou dans le recueil nommé, avec les mots de la Chérubin. Emmanuel les dit à voix haute, seuls : « texte » reçoit l’extrait qui commence et finit là où la phrase se comprend sans ses voisines. Un verset déjà présent, dans les versets de base ou dans « Mes versets », est coché au lieu d’être copié. La catégorie se crée si elle n’existe pas ; la section ne sert qu’à ranger une catégorie nouvelle.',
     inputSchema: { type: 'object', properties: { versets: { type: 'array', minItems: 1, maxItems: 20, items: { type: 'object', properties: { reference: REF, texte: { type: 'string', description: 'L’extrait à apprendre : les mots de la Chérubin à cette référence, sans en changer aucun, d’un seul tenant, avec sa majuscule, son point final et ses guillemets complets. Sans lui, le passage entier est pris.' }, categorie: { type: 'string', description: 'La catégorie de « Mes versets » où le ranger.' }, section: { type: 'string', description: 'La section d’une catégorie nouvelle. Facultatif.' } }, required: ['reference', 'categorie'] } }, recueil: REC }, required: ['versets'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
 ];
@@ -219,8 +219,8 @@ button:hover{background:#fff}button:disabled{opacity:.5;cursor:default}:focus-vi
 @media(max-width:480px){main{padding:28px 22px 24px}h1{font-size:32px}}
 </style></head><body><main>
 ${valable ? `<h1>Relier le mentor à Mémoriser</h1>
-<dl><dt>Il pourra</dt><dd>lire vos versets et leurs couleurs, les cocher ou les décocher, en ajouter dans « Mes versets ».</dd>
-<dt>Il ne pourra pas</dt><dd>changer vos couleurs, supprimer un verset, ni voir le reste de votre compte.</dd></dl>
+<dl><dt>Il pourra</dt><dd>lire vos versets et leurs couleurs, les cocher ou les décocher, et gérer « Mes versets » : en ajouter, les modifier, les ranger, et en supprimer quand vous le demandez. Il gérera aussi vos recueils.</dd>
+<dt>Il ne pourra pas</dt><dd>changer vos couleurs, toucher au texte des versets de base, ni voir le reste de votre compte.</dd></dl>
 <button id="b" disabled>Autoriser avec Google</button><p id="dit" role="status"></p><p class="vers">L’accord part vers claude.ai.</p>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
