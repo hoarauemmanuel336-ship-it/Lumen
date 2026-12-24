@@ -1078,10 +1078,10 @@ function isBase(catId){return PRE.some(c=>c.id===catId);}
    sur-le-champ. Ne pas la toucher laisse la couleur, erreur comprise. Une
    erreur ou un rouge posé font revenir le verset trois questions plus loin.
 
-   LE TIRAGE est automatique : la cadence jaune, jaune, rouge, jaune, rouge,
-   vert ; les groupes arrêtés au départ de la séance ; chacun son tour dans
-   un groupe. Le vert revient toutes les six questions, et un verset neuf ne
-   bloque jamais un ancien. Un verset répondu attend quatre autres questions
+   LE TIRAGE est automatique : les places se partagent entre jaune, rouge et
+   vert d'après le nombre de versets de chacun ; les groupes arrêtés au départ
+   de la séance ; chacun son tour dans un groupe. Le vert prend au plus une
+   question sur six, et un verset neuf ne bloque jamais un ancien. Un verset répondu attend quatre autres questions
    avant de revenir ; s'il manque de quoi remplir une place, elle va au vert. */
 /* ── L'HEURE VIENT DU SERVEUR ──
    La date d'un passage (p.t) se prend sur l'heure du serveur qui sert la
@@ -1169,9 +1169,9 @@ function answer(id,ok,rap){
    c'est comme ça qu'on apprend. » (Emmanuel)
    Trois groupes, réglés sur la couleur affichée : le JAUNE (ce qu'on connaît
    moyennement), le ROUGE et le NEUF (ce qu'on ne maîtrise pas), le VERT (ce
-   qu'on maîtrise). Ils passent selon une cadence fixe de SIX tirages : trois
-   jaunes, deux rouges, un vert (« mets un vert tous les six »). Un groupe
-   vide cède sa place (voir nextItem) ; s'il ne reste que du vert, tout lui
+   qu'on maîtrise). Leurs parts se règlent sur le nombre de versets de chacun
+   (voir tireGroupe), avec un vert tous les six au plus (« mets un vert tous
+   les six »). Un groupe vide cède sa place (voir nextItem) ; s'il ne reste que du vert, tout lui
    revient.
    À l'intérieur d'un groupe : ce que la séance n'a pas encore montré, du
    plus faible au plus solide ; puis le plus anciennement vu. Rien n'est
@@ -1179,7 +1179,26 @@ function answer(id,ok,rap){
    ramène, à quatre questions d'écart au moins (voir ECART_MIN), et une bonne réponse n'abaisse rien (voir answer).
    Un verset neuf, jamais vu, appartient au rouge : c'est ce qu'on ne
    maîtrise pas, par définition. */
-const TOUR=['j','j','r','j','r','v'];
+/* ── CHAQUE JAUNE PLUS SOUVENT QUE CHAQUE ROUGE, CHAQUE ROUGE QUE CHAQUE VERT ──
+   La priorité vaut verset par verset, pas seulement pour la couleur entière :
+   avec des parts fixes, cinq rouges reviendraient chacun plus souvent que vingt
+   jaunes, et deux verts plus souvent que dix jaunes (Emmanuel : « il faut
+   corriger ça »). Un verset pèse donc selon sa couleur, et les places se
+   partagent selon ces poids, sous deux plafonds : le vert ne prend pas plus
+   d'une place sur six, le rouge pas plus de deux sur cinq des places qui
+   restent. Aux plafonds, l'ordre est jaune, jaune, rouge, jaune, rouge, vert. */
+const POIDS_TIRAGE={j:3,r:2,v:1.5}, PART_V_MAX=1/6, PART_R_MAX=2/5;
+/* le groupe du tirage ; nj, nr, nv : le nombre de versets de chacun (pour le
+   rouge, ceux de la fenêtre). La part d'une couleur s'accumule de tirage en
+   tirage ; une place entière atteinte, c'est à elle. */
+function tireGroupe(nj,nr,nv){
+  const j=POIDS_TIRAGE.j*nj, r=POIDS_TIRAGE.r*nr, v=POIDS_TIRAGE.v*nv;
+  S.cumulV=(S.cumulV||0)+(nv?Math.min(PART_V_MAX,v/(j+r+v)):0);
+  if(S.cumulV>=1-1e-9){ S.cumulV-=1; return 'v'; }
+  S.cumulR=(S.cumulR||0)+(nr?Math.min(PART_R_MAX,r/(j+r)):0);
+  if(S.cumulR>=1-1e-9){ S.cumulR-=1; return 'r'; }
+  return 'j';
+}
 /* dérivé de la couleur affichée, pour que les deux ne divergent jamais */
 const GROUPE_DE=id=>{const l=levelOf(id);return l==='a'?'j':l;};
 /* ── LES ROUGES PAR PETITE FENÊTRE (Emmanuel) ──
@@ -1240,11 +1259,11 @@ function nextItem(){
      faire passer sa place au vert (voir plus bas). */
   const gp={j:[],r:[],v:[]};
   pool.forEach(i=>range(gp,i));
-  /* le tour : la lettre du moment, puis la suivante dans l'ordre des
-     priorités si le groupe est vide */
-  const k=(S.tour||0)%TOUR.length; S.tour=k+1;
+  /* le groupe du moment, puis le suivant dans l'ordre des priorités s'il est
+     vide */
   const ordre=['j','r','v'];
-  let choix=TOUR[k], src=g;
+  const nb={j:0,r:0,v:0}; items.forEach(i=>{const x=grpDe(i); if(x!=='r'||fen[i.id])nb[x]++;});
+  let choix=tireGroupe(nb.j,nb.r,nb.v), src=g;
   if(!g[choix].length){
     /* ── LA PLACE DE L'APPRENTISSAGE RESTE À L'APPRENTISSAGE ──
        Un verset qu'on vient de poser est écarté trois questions : avec peu
@@ -1754,7 +1773,7 @@ function startSession(){
     updateStart();
     return;
   }
-  S.lastId=null; S.rap={r:0,a:0,v:0}; S.tour=0; S.fenR=[]; S.vuAu={};
+  S.lastId=null; S.rap={r:0,a:0,v:0}; S.cumulV=0; S.cumulR=0; S.fenR=[]; S.vuAu={};
   /* le bilan de la série : ce qui a été vu, et ce qui a été manqué */
   S.vus={}; S.rates={};
   /* l'heure de départ de la séance : ce qui a été vu avant elle compte comme
