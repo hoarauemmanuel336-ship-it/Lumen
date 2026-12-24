@@ -6,9 +6,9 @@
    Le mentor entre avec un compte Firebase à lui (MENTOR_COURRIEL et
    MENTOR_MOT_DE_PASSE, dans les variables de Netlify). Les règles de la
    base (documentation/regles-firestore.txt) lui ouvrent les catégories, les
-   recueils, les sections et la corbeille d'Emmanuel, qui veut qu'il puisse
-   « tout faire » dans Mémoriser, et ses couleurs en lecture : la couleur
-   n'appartient qu'à lui. Les versets de base restent tels que le site les
+   recueils, les sections, la corbeille et les couleurs d'Emmanuel, qui veut
+   qu'il puisse « tout faire » dans Mémoriser. Une couleur reste son jugement
+   à lui : elle ne se pose que quand il le demande. Les versets de base restent tels que le site les
    donne.
 
    Les recueils (des choix de versets, chacun avec son nom) sont ceux de la
@@ -138,6 +138,10 @@ const propre = t => typo(String(t || '').replace(/\s+/g, ' ').trim()).replace(/(
 const aDire = (r, k) => (r.m && !(r.pq && r.pq[k]) ? ' ; sa question et sa raison restent à donner avec expliquer_versets' : '');
 const ote = (r, k) => { if (r.pq) delete r.pq[k]; return r.v.delete(k); };
 
+/* deux versets de même référence et de même texte partagent leur couleur
+   (cleVerset, dans la page) */
+const jumeau = v => suite(v.ref, MOTS_PAGE) + '|' + suite(v.texte, MOTS_PAGE);
+
 /* une coche se garde thème par thème */
 const cle = (c, v) => c.id + '|' + v.id;
 
@@ -147,7 +151,7 @@ export class Memoriser {
     const m = new Memoriser();
     m.duSite = duSite; m.racine = `${DOCS}/users/${uid}`; m.base = 'https://firestore.googleapis.com/v1';
     m.jeton = await entrer();
-    m.maj = {}; m.bruts = {}; m.changes = new Set(); m.effaces = new Set(); m.serie = Date.now();
+    m.maj = {}; m.bruts = {}; m.teints = new Set(); m.changes = new Set(); m.effaces = new Set(); m.serie = Date.now();
     const doc = chemin => m.lis(chemin);
     const [biblio, prefs, sections, progres] = await Promise.all([duSite('/gabarits/memoriser-base.json'), doc('meta/prefs'), doc('meta/sections'), doc('meta/progress')]);
     m.deBase = biblio.categories.map(c => ({ id: c.id, nom: c.nom, section: c.bloc, base: true, versets: c.versets }));
@@ -210,6 +214,32 @@ export class Memoriser {
     const p = this.couleurs[id]; if (!p) return 'jamais vu';
     const k = 'rav'.includes(p.k || '-') ? p.k : (p.box || 0) < 2 ? 'r' : p.box < 4 ? 'a' : 'v';
     return { r: 'rouge', a: 'jaune', v: 'vert' }[k];
+  }
+  /* Pose une couleur comme les pastilles de la page (poseNiveau) : l'ancien
+     profil s'efface, la date du dernier passage reste. Les jumeaux (même
+     référence, même texte) la reçoivent tous ensemble : la page aligne un
+     groupe divergent sur sa couleur la plus haute (partageProgression), et un
+     seul resté vert reverdirait les autres. */
+  pose(v, prog) {
+    const k = jumeau(v);
+    for (const c of this.toutes()) for (const x of c.versets) if (jumeau(x) === k) { this.couleurs[x.id] = { ...prog }; this.teints.add(x.id); }
+    this.changes.add('meta/progress');
+  }
+  async colorer({ reference, categorie, couleur }) {
+    const k = { rouge: 'r', jaune: 'a', vert: 'v' }[couleur];
+    if (!k) throw new Refus('La couleur est rouge, jaune ou vert.');
+    const { ref } = await verset(reference, this.duSite), la = this.trouve(ref, categorie).map(x => x[1]);
+    if (!la.length) throw new Refus(`${ref} n’est pas dans Mémoriser${categorie ? ` sous « ${categorie} »` : ''}.`);
+    const noms = [...new Set(la.map(v => norme(v.ref)))];
+    if (noms.length > 1) throw new Refus(`${ref} se trouve dans plusieurs versets (${noms.join(', ')}) : dire lequel.`);
+    const avant = [...new Set(la.map(v => this.couleur(v.id)))].join(' et ');
+    if (avant === couleur) return `${noms[0]} : déjà ${couleur}`;
+    for (const v of la) {
+      if (this.couleur(v.id) === couleur) continue;
+      const { s, box, n, c, due, r, j, d, ...p } = this.couleurs[v.id] || {};
+      this.pose(v, { ...p, k, t: p.t || new Date().toISOString() });
+    }
+    return `${noms[0]} : ${avant} → ${couleur}`;
   }
   lieu(c) { return `« ${c.nom} » (${c.base ? 'versets de base' : 'Mes versets'})`; }
   /* la même référence d'abord ; à défaut, un verset qui la contient, car un
@@ -409,8 +439,10 @@ export class Memoriser {
     const x = l[i], c = this.miennes.find(y => y.id === x.catId);
     if (!c) throw new Refus(`${reference} : sa catégorie n’existe plus.`);
     if (!c.versets.some(v => v.id === x.vId)) { this.bruts[c.id].push(ecrit(x.verse)); c.versets.push({ id: x.vId, ref: x.verse.fr.ref, texte: x.verse.fr.text }); this.touche(c); }
+    /* sa couleur revient avec lui, comme dans la page */
+    if (x.prog) { const { s, ...p } = x.prog; this.couleurs[x.vId] = p; this.teints.add(x.vId); this.changes.add('meta/progress'); }
     l.splice(i, 1); this.changes.add('meta/trash'); this.changes.add('meta/prefs');
-    return `${x.verse.fr.ref} : remis dans ${this.lieu(c)}` + (x.prog && !this.couleurs[x.vId] ? ' ; sa couleur est à reposer par Emmanuel' : '');
+    return `${x.verse.fr.ref} : remis dans ${this.lieu(c)}`;
   }
 
   /* Tout part ensemble ou rien, et seulement si rien n'a bougé depuis la lecture. */
@@ -437,6 +469,9 @@ export class Memoriser {
       return { verses: { arrayValue: { values: this.bruts[c.id] } }, ...(this.maj[chemin] && !c.renommee ? {} : { name: ecrit({ fr: c.nom }) }) };
     };
     const writes = [...this.changes].map(chemin => {
+      /* verset par verset, comme la page : les autres couleurs ne bougent pas */
+      if (chemin === 'meta/progress') return { update: { name: `${this.racine}/${chemin}`, fields: { items: ecrit(Object.fromEntries([...this.teints].map(id => [id, this.couleurs[id]]))) } },
+        updateMask: { fieldPaths: [...this.teints].map(id => 'items.`' + id.replace(/[\\`]/g, '\\$&') + '`') }, currentDocument: this.maj[chemin] ? { updateTime: this.maj[chemin] } : { exists: false } };
       const fields = champs(chemin);
       return { update: { name: `${this.racine}/${chemin}`, fields }, updateMask: { fieldPaths: Object.keys(fields) },
         currentDocument: this.maj[chemin] ? { updateTime: this.maj[chemin] } : { exists: false } };

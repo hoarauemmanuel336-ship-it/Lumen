@@ -2,7 +2,8 @@
    LUMEN — le connecteur de Claude vers Mémoriser (MCP)
    Emmanuel ajoute l'adresse https://lumenveritatis.net/mcp comme connecteur
    dans Claude. Le mentor (la skill de son dépôt relais-images) lit alors ses
-   versets, les coche et en ajoute. Rien ici ne reconstruit le site : les
+   versets, les coche, en ajoute, et change une couleur quand Emmanuel le
+   demande. Rien ici ne reconstruit le site : les
    versets vivent dans Firebase (netlify/serveur/memoriser.js).
 
    LA PORTE. Claude impose la connexion OAuth 2.1 : il s'inscrit, envoie
@@ -108,6 +109,10 @@ const OUTILS = [
     description: 'Coche des versets de Mémoriser dans un recueil, ou les en décoche. Sans autre précision, il coche dans « Le chemin », et décoche des deux recueils du mentor. Un verset passe de l’un à l’autre en le cochant dans le second et en le décochant du premier, chacun par son nom. Le verset doit déjà s’y trouver ; sinon, utiliser ajouter_versets. Ne change jamais une couleur.',
     inputSchema: { type: 'object', properties: { references: { type: 'array', items: REF, minItems: 1, maxItems: 20 }, cocher: { type: 'boolean', description: 'true pour cocher (par défaut), false pour décocher.' }, categorie: CAT, recueil: REC }, required: ['references'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
+  { name: 'colorer_versets', title: 'Changer la couleur de versets',
+    description: 'Pose une couleur sur des versets de Mémoriser : rouge (à apprendre), jaune (à peu près su) ou vert (su). La couleur est le jugement d’Emmanuel sur ce qu’il sait : seulement quand il le demande, pour les versets et la couleur qu’il a dits, jamais d’après une séance ou une récitation. Un verset présent dans plusieurs catégories change partout. Un verset jamais vu compte déjà comme rouge : inutile de l’y mettre. Pour plus de vingt versets, appeler plusieurs fois.',
+    inputSchema: { type: 'object', properties: { references: { type: 'array', items: REF, minItems: 1, maxItems: 20 }, couleur: { type: 'string', enum: ['rouge', 'jaune', 'vert'] }, categorie: CAT }, required: ['references', 'couleur'] },
+    annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: true, openWorldHint: false } },
   { name: 'expliquer_versets', title: 'Dire pourquoi apprendre un verset',
     description: 'Donne à des versets cochés dans « Le chemin » ou « À côté » la question à laquelle ils répondent et la raison pour laquelle le mentor les fait apprendre. Mémoriser les montre à la place de la note habituelle « Pourquoi l’apprendre ». À appeler après avoir coché ou ajouté un verset dans ces recueils, et quand le tableau de bord change, avec les mêmes mots que lui. Remplace la raison précédente.',
     inputSchema: { type: 'object', properties: { versets: { type: 'array', minItems: 1, maxItems: 20, items: { type: 'object', properties: { reference: REF, question: { type: 'string', description: 'La question à laquelle le verset répond, 90 caractères environ.' }, pourquoi: { type: 'string', description: 'Ce que le verset montre et devant qui il sert, 200 caractères environ.' } }, required: ['reference', 'question', 'pourquoi'] } }, recueil: { type: 'string', description: '« Le chemin » ou « À côté ». Facultatif : sans lui, celui des deux où le verset est coché.' } }, required: ['versets'] },
@@ -139,6 +144,7 @@ async function outil(nom, a, uid, duSite) {
   const liste = x => { if (!Array.isArray(x) || !x.length || x.length > 20) throw new Refus('Il faut de un à vingt versets.'); return x; };
   if (nom === 'lire_memoriser') return (await Memoriser.ouvre(uid, duSite)).resume(a);
   if (nom === 'cocher_versets') return (await agir(uid, duSite, liste(a.references).map(reference => [a.cocher === false ? 'decocher' : 'cocher', { reference, categorie: a.categorie, recueil: a.recueil }]))).join('\n');
+  if (nom === 'colorer_versets') return (await agir(uid, duSite, liste(a.references).map(reference => ['colorer', { reference, categorie: a.categorie, couleur: a.couleur }]))).join('\n');
   if (nom === 'expliquer_versets') return (await agir(uid, duSite, liste(a.versets).map(v => ['expliquer', { ...v, recueil: a.recueil }]))).join('\n');
   if (nom === 'gerer_recueils') {
     if (!['creer', 'renommer', 'supprimer', 'choisir'].includes(a.action)) throw new Refus('Action inconnue : creer, renommer, supprimer ou choisir.');
@@ -169,7 +175,7 @@ async function mcp(req, url) {
   if (m.id === undefined || m.id === null) return new Response(null, { status: 202 });
   const p = m.params || {};
   if (m.method === 'initialize') return rend({ result: { protocolVersion: VERSIONS.includes(p.protocolVersion) ? p.protocolVersion : VERSIONS[0], capabilities: { tools: {} },
-    serverInfo: { name: 'lumen-memoriser', title: 'Lumen, Mémoriser', version: '1.0.0' }, instructions: 'Les versets à mémoriser d’Emmanuel, sur son site Lumen. Les couleurs n’appartiennent qu’à lui : elles se lisent et ne se changent pas.' } });
+    serverInfo: { name: 'lumen-memoriser', title: 'Lumen, Mémoriser', version: '1.0.0' }, instructions: 'Les versets à mémoriser d’Emmanuel, sur son site Lumen. Les couleurs sont son jugement sur ce qu’il sait : elles ne se changent que quand il le demande.' } });
   if (m.method === 'ping') return rend({ result: {} });
   if (m.method === 'tools/list') return rend({ result: { tools: OUTILS } });
   if (m.method !== 'tools/call') return rend({ error: { code: -32601, message: 'Méthode inconnue : ' + m.method } });
@@ -224,8 +230,8 @@ button:hover{background:#fff}button:disabled{opacity:.5;cursor:default}:focus-vi
 @media(max-width:480px){main{padding:28px 22px 24px}h1{font-size:32px}}
 </style></head><body><main>
 ${valable ? `<h1>Relier le mentor à Mémoriser</h1>
-<dl><dt>Il pourra</dt><dd>lire vos versets et leurs couleurs, les cocher ou les décocher, et gérer « Mes versets » : en ajouter, les modifier, les ranger, et en supprimer quand vous le demandez. Il gérera aussi vos recueils.</dd>
-<dt>Il ne pourra pas</dt><dd>changer vos couleurs, toucher au texte des versets de base, ni voir le reste de votre compte.</dd></dl>
+<dl><dt>Il pourra</dt><dd>lire vos versets et leurs couleurs, les cocher ou les décocher, et gérer « Mes versets » : en ajouter, les modifier, les ranger, et en supprimer quand vous le demandez. Il gérera aussi vos recueils, et changera la couleur d’un verset quand vous le demandez.</dd>
+<dt>Il ne pourra pas</dt><dd>toucher au texte des versets de base, ni voir le reste de votre compte.</dd></dl>
 <button id="b" disabled>Autoriser avec Google</button><p id="dit" role="status"></p><p class="vers">L’accord part vers claude.ai.</p>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>

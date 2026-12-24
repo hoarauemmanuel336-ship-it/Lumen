@@ -69,8 +69,8 @@ service cloud.firestore {
     }
 
     // Le mentor (documentation/donnees.md, « Le mentor et Mémoriser ») :
-    // tes versets, tes recueils et ta corbeille ; tes couleurs, en lecture
-    // seule. Les deux identifiants à remplacer sont les « User UID » de
+    // tes versets, tes recueils, ta corbeille et tes couleurs.
+    // Les deux identifiants à remplacer sont les « User UID » de
     // Firebase (Authentication → Users).
     function mentorChez(uid) {
       return request.auth != null
@@ -84,7 +84,7 @@ service cloud.firestore {
       allow read: if mentorChez(uid)
         && nom in ["prefs", "sections", "trash", "progress"];
       allow create, update: if mentorChez(uid)
-        && nom in ["prefs", "sections", "trash"];
+        && nom in ["prefs", "sections", "trash", "progress"];
     }
 
     // Chacun : son propre espace, et rien d'autre.
