@@ -1387,13 +1387,139 @@
        "titre": "Le sacrifice de la Croix et le salut",
        "diagramme": "49-le-sacrifice-de-la-croix-et-le-salut.html",
        "video": null,
-       "desc": "Le sacrifice de la Croix et le salut."
+       "desc": "Le sacrifice de la Croix et le salut.",
+       "audio": {
+        "fichier": "49-le-sacrifice-de-la-croix-et-le-salut.mp3",
+        "duree": 2234.1,
+        "empreinte": "052fbd0e9c8e",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          108.46,
+          "Ce qu’est un sacrifice"
+         ],
+         [
+          253.14,
+          "Les sacrifices d’Israël"
+         ],
+         [
+          448.48,
+          "L’Agneau de Dieu"
+         ],
+         [
+          638.67,
+          "Le prêtre et la victime"
+         ],
+         [
+          787.92,
+          "L’amour qui donne sa valeur à la croix"
+         ],
+         [
+          926.52,
+          "La croix et la messe"
+         ],
+         [
+          1049.12,
+          "Le rachat"
+         ],
+         [
+          1214.54,
+          "La réconciliation"
+         ],
+         [
+          1373.52,
+          "La victoire et l’échange"
+         ],
+         [
+          1579.64,
+          "La satisfaction"
+         ],
+         [
+          1809.27,
+          "Le mérite du Christ"
+         ],
+         [
+          1989.24,
+          "Pour tous les hommes"
+         ],
+         [
+          2152.6,
+          "Synthèse"
+         ]
+        ]
+       }
       },
       {
        "titre": "Le triple office du Christ et notre participation à la Croix",
        "diagramme": "49-le-triple-office-du-christ-et-notre-participation-a-la-croix.html",
        "video": null,
-       "desc": "Le Christ prêtre, prophète et roi, et notre part à son œuvre."
+       "desc": "Le Christ prêtre, prophète et roi, et notre part à son œuvre.",
+       "audio": {
+        "fichier": "49-le-triple-office-du-christ-et-notre-participation-a-la-croix.mp3",
+        "duree": 1976.82,
+        "empreinte": "c4c5cdfafe7c",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          91.17,
+          "Trois onctions"
+         ],
+         [
+          274.91,
+          "Une idée qui a fait son chemin"
+         ],
+         [
+          379.12,
+          "Le prêtre"
+         ],
+         [
+          572.17,
+          "Le prophète"
+         ],
+         [
+          754.34,
+          "Le roi"
+         ],
+         [
+          987.01,
+          "Le Christ roi et la cité"
+         ],
+         [
+          1086.04,
+          "L’autel, la chaire et le trône"
+         ],
+         [
+          1226.15,
+          "Un peuple de prêtres, de prophètes et de rois"
+         ],
+         [
+          1395.44,
+          "Prendre sa croix"
+         ],
+         [
+          1535.85,
+          "Ce qui manque aux détresses du Christ"
+         ],
+         [
+          1641.96,
+          "La souffrance offerte"
+         ],
+         [
+          1750.1,
+          "La folie de la croix"
+         ],
+         [
+          1898.27,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Par sa mort sur la croix, le Christ nous rachète. Une vue montre le sacrifice de la Croix et le salut qu’il apporte, l’autre la mission du Christ prêtre, prophète et roi, et notre part à son œuvre."
@@ -1406,7 +1532,62 @@
        "titre": "La Résurrection et la gloire",
        "diagramme": "50-la-resurrection-et-la-gloire.html",
        "video": null,
-       "desc": "Le tombeau, la Résurrection, les apparitions et l’Ascension."
+       "desc": "Le tombeau, la Résurrection, les apparitions et l’Ascension.",
+       "audio": {
+        "fichier": "50-la-resurrection-et-la-gloire.mp3",
+        "duree": 1721.97,
+        "empreinte": "03abd69a6cde",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          88.29,
+          "Le tombeau"
+         ],
+         [
+          236.63,
+          "Chez les morts"
+         ],
+         [
+          357.64,
+          "Le matin du premier jour"
+         ],
+         [
+          474.66,
+          "Sur la parole des témoins"
+         ],
+         [
+          665.16,
+          "Ceux qui l’ont vu"
+         ],
+         [
+          901.9,
+          "Le même corps, une vie nouvelle"
+         ],
+         [
+          1059.71,
+          "Comme il l’avait dit"
+         ],
+         [
+          1173.36,
+          "Ressuscités avec lui"
+         ],
+         [
+          1322.17,
+          "L’Ascension"
+         ],
+         [
+          1469.01,
+          "Assis à la droite du Père"
+         ],
+         [
+          1655.97,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Le Christ est ressuscité, puis il est monté au ciel. La vue suit le chemin qui va du tombeau à l’Ascension, et montre pourquoi toute la foi repose sur la Résurrection."

@@ -70,7 +70,14 @@ if (fs.existsSync(afficheF)) {
       let brut = it ? seg.slice(1, -1) : seg;
       const colle = !it && D.length > dParas[dParas.length - 1] && brut.match(/^[,.…)]+/);
       if (colle) { D[D.length - 1].w += colle[0]; brut = brut.slice(colle[0].length); }
-      for (const w of brut.split(/[\s\u00a0\u202f]+/)) if (w) D.push({ w, s: it ? 'i' : '' });
+      const suite = brut.split(/[\s\u00a0\u202f]+/).filter(Boolean);
+      /* une élision juste avant l'italique (l'*Iliade*, qu'*« inclinant*)
+         reste collée à ce qui la suit, sans espace entre les deux */
+      if (it && D.length > dParas[dParas.length - 1] && /[’']$/.test(D[D.length - 1].w)) {
+        const d = D[D.length - 1]; d.w += suite.shift();
+        if (!/«$/.test(d.w)) d.s = 'i';
+      }
+      for (const w of suite) D.push({ w, s: it ? 'i' : '' });
     }
   }
   /* chaque mot affiché qui a des lettres cherche son mot lu ; les mots lus
@@ -78,10 +85,12 @@ if (fs.existsSync(afficheF)) {
      voix reste sans instant et prendra celui de son voisin */
   const L = mots.map(m => lettres(m.m));
   let i = 0, sautes = 0, manques = 0;
-  for (const d of D) {
-    const l = d.s === 'r' ? '' : lettres(d.w);
-    if (!l) continue;
+  for (let x = 0; x < D.length; x++) {
+    const d = D[x], l = d.s === 'r' ? '' : lettres(d.w);
+    if (!l || d.t != null) continue;
     let k = -1;
+    /* la voix a lu d'un seul mot ce qui s'affiche en deux (qu'« inclinant) */
+    if (/[’']«$/.test(d.w) && D[x + 1] && L[i] === l + lettres(D[x + 1].w)) { d.t = D[x + 1].t = mots[i].t; i++; continue; }
     for (let n = i; n < Math.min(L.length, i + 25); n++) if (L[n] === l) { k = n; break; }
     if (k < 0) { manques++; continue; }
     sautes += k - i; d.t = mots[k].t; i = k + 1;
