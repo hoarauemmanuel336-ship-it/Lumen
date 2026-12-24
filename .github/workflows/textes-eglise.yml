@@ -1,0 +1,45 @@
+# Copie les textes officiels de l'Église depuis le site du Vatican, pour que
+# l'IA vérifie les citations des cours sans dépendre de ses recherches sur
+# internet. Ce dépôt est public : les textes y sont déposés chiffrés, avec la
+# clé publique textes-eglise/publique.pem ; seule l'IA qui a fait la demande
+# peut les ouvrir, puis elle les range dans le dépôt privé relais-images.
+# Cette branche ne porte rien du site et ne touche jamais main.
+name: Textes de l'Église
+
+on:
+  push:
+    branches: ['textes-eglise']
+    paths: ['textes-eglise/demande.json', 'robot/textes_eglise.py', '.github/workflows/textes-eglise.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: textes-eglise
+  cancel-in-progress: false
+
+jobs:
+  copie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outils
+        run: pip install -q beautifulsoup4 lxml
+      - name: Copier les textes
+        run: python3 robot/textes_eglise.py
+      - name: Chiffrer
+        run: |
+          cd textes-eglise
+          openssl rand -hex 48 > /tmp/cle
+          tar czf - textes index.json | openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:/tmp/cle -out lot.enc
+          openssl pkeyutl -encrypt -pubin -inkey publique.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/cle -out cle.enc
+          rm -rf textes index.json lot.enc.* && split -b 45m lot.enc lot.enc. && rm lot.enc
+          ls -la
+      - name: Déposer sur la branche
+        run: |
+          git config user.name "Robot de Lumen"
+          git config user.email "robot-lumen@users.noreply.github.com"
+          git add -A textes-eglise
+          git commit -m "Textes de l'Église, chiffrés" || echo "Rien à déposer"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
