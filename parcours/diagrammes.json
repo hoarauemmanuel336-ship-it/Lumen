@@ -1746,7 +1746,62 @@
        "titre": "La confirmation",
        "diagramme": "69-la-confirmation.html",
        "video": null,
-       "desc": "Le rite de la confirmation et l’effusion de l’Esprit."
+       "desc": "Le rite de la confirmation et l’effusion de l’Esprit.",
+       "audio": {
+        "fichier": "69-la-confirmation.mp3",
+        "duree": 1598.17,
+        "empreinte": "e8d7e93d44a7",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          81.89,
+          "Deux noms, un sacrement"
+         ],
+         [
+          147.87,
+          "L’huile et la promesse"
+         ],
+         [
+          291.09,
+          "L’Oint de l’Esprit"
+         ],
+         [
+          424.73,
+          "Des mains des Apôtres"
+         ],
+         [
+          589.81,
+          "Le saint chrême"
+         ],
+         [
+          734.41,
+          "La célébration"
+         ],
+         [
+          871.57,
+          "Ce que donne l’Esprit"
+         ],
+         [
+          1144.59,
+          "L’achèvement du baptême"
+         ],
+         [
+          1261.21,
+          "Donner et recevoir"
+         ],
+         [
+          1386.29,
+          "Orient et Occident"
+         ],
+         [
+          1540.81,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "La confirmation achève le baptême par une effusion particulière de l’Esprit Saint. La vue montre son rite et ce qu’elle donne."
@@ -1811,7 +1866,58 @@
        "titre": "Le mariage",
        "diagramme": "74-le-mariage.html",
        "video": null,
-       "desc": "Le sacrement du mariage, son unité et son indissolubilité."
+       "desc": "Le sacrement du mariage, son unité et son indissolubilité.",
+       "audio": {
+        "fichier": "74-le-mariage.mp3",
+        "duree": 2051.58,
+        "empreinte": "a0095c684688",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          79.09,
+          "Au commencement"
+         ],
+         [
+          279.25,
+          "Une longue éducation"
+         ],
+         [
+          538.99,
+          "Le grand mystère"
+         ],
+         [
+          764.71,
+          "Le oui des époux"
+         ],
+         [
+          1030.39,
+          "Ce que Dieu scelle"
+         ],
+         [
+          1151.87,
+          "Un seul et une seule"
+         ],
+         [
+          1295.05,
+          "Jusqu’à la mort"
+         ],
+         [
+          1672.51,
+          "Les biens du mariage"
+         ],
+         [
+          1850.85,
+          "L’Église à la maison"
+         ],
+         [
+          1985.87,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Le mariage unit un homme et une femme devant Dieu. La vue montre ce qu’est ce sacrement, son unité et son indissolubilité, et ce qu’il engage."
