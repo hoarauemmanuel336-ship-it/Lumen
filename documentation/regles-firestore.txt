@@ -67,26 +67,21 @@ service cloud.firestore {
 
     // Le mentor (documentation/donnees.md, « Le mentor et Mémoriser ») :
     // tes versets, tes recueils et ta corbeille ; tes couleurs, en lecture
-    // seule.
-    // Remplacer UID_DU_MENTOR et UID_D_EMMANUEL par les « User UID » de
+    // seule. Les deux identifiants à remplacer sont les « User UID » de
     // Firebase (Authentication → Users).
-    function mentor() {
-      return request.auth != null && request.auth.uid == "UID_DU_MENTOR";
+    function mentorChez(uid) {
+      return request.auth != null
+        && request.auth.uid == "UID_DU_MENTOR"
+        && uid == "UID_D_EMMANUEL";
     }
-    match /users/UID_D_EMMANUEL/categories/{id} {
-      allow read, write: if mentor();
+    match /users/{uid}/categories/{id} {
+      allow read, write: if mentorChez(uid);
     }
-    match /users/UID_D_EMMANUEL/meta/trash {
-      allow read, create, update: if mentor();
-    }
-    match /users/UID_D_EMMANUEL/meta/prefs {
-      allow read, create, update: if mentor();
-    }
-    match /users/UID_D_EMMANUEL/meta/sections {
-      allow read, create, update: if mentor();
-    }
-    match /users/UID_D_EMMANUEL/meta/progress {
-      allow read: if mentor();
+    match /users/{uid}/meta/{nom} {
+      allow read: if mentorChez(uid)
+        && nom in ["prefs", "sections", "trash", "progress"];
+      allow create, update: if mentorChez(uid)
+        && nom in ["prefs", "sections", "trash"];
     }
 
     // Chacun : son propre espace, et rien d'autre.
