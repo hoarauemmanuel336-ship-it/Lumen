@@ -125,7 +125,7 @@
       var k=[],i;
       for(i=0;i<localStorage.length;i++){
         var c=localStorage.key(i);
-        if(c.indexOf('lv_etu_'+uid+'_')===0||c.indexOf('lv-au:')===0||(c.indexOf('lv_bible_')===0&&localStorage.getItem('lv_bible_uid')===uid))k.push(c);
+        if(c.indexOf('lv_etu_'+uid+'_')===0||c.indexOf('lv-au:')===0||c==='lv_memo_rec_'+uid||(c.indexOf('lv_bible_')===0&&localStorage.getItem('lv_bible_uid')===uid))k.push(c);
       }
       k.forEach(function(c){localStorage.removeItem(c);});
       sessionStorage.removeItem('lv_proprio_'+uid);

@@ -98,26 +98,27 @@ async function jeton(req) {
 /* ── Les outils ── */
 const REF = { type: 'string', description: 'Une référence au format « Jean 3:16 » ou « 1 Corinthiens 13:4-7 ».' };
 const CAT = { type: 'string', description: 'Le nom d’une catégorie de Mémoriser. Facultatif.' };
+const REC = { type: 'string', description: 'Le nom du recueil où agir. Sans lui, celui du mentor, le seul où l’IA coche et décoche d’elle-même ; les autres sont à Emmanuel, et ne se touchent que s’il le demande.' };
 const OUTILS = [
   { name: 'lire_memoriser', title: 'Lire Mémoriser',
-    description: 'Lit les versets à mémoriser d’Emmanuel sur Lumen, avec leur coche et leur couleur (rouge, jaune ou vert : son propre jugement sur ce qu’il sait). Un verset coché donne le texte qu’Emmanuel apprend, parfois une partie seulement du verset de la Bible. Sans précision, rend les versets de base cochés et tout « Mes versets ». À appeler avant d’ajouter, pour choisir une catégorie qui existe déjà.',
+    description: 'Lit les versets à mémoriser d’Emmanuel sur Lumen, avec les recueils où ils sont cochés et leur couleur (rouge, jaune ou vert : son propre jugement sur ce qu’il sait). Un verset coché donne le texte qu’Emmanuel apprend, parfois une partie seulement du verset de la Bible. Un recueil est un choix de versets qui porte un nom : le mentor a le sien, à part de ceux d’Emmanuel. Sans précision, rend les versets de base cochés et tout « Mes versets ». À appeler avant d’ajouter, pour choisir une catégorie qui existe déjà.',
     inputSchema: { type: 'object', properties: { categorie: CAT, tout: { type: 'boolean', description: 'Rendre aussi les versets de base non cochés.' } } },
     annotations: { readOnlyHint: true, openWorldHint: false } },
   { name: 'cocher_versets', title: 'Cocher ou décocher des versets',
-    description: 'Coche des versets de Mémoriser, pour qu’ils entrent dans les séries d’Emmanuel, ou les décoche. Le verset doit déjà s’y trouver ; sinon, utiliser ajouter_versets. Ne change jamais une couleur.',
-    inputSchema: { type: 'object', properties: { references: { type: 'array', items: REF, minItems: 1, maxItems: 20 }, cocher: { type: 'boolean', description: 'true pour cocher (par défaut), false pour décocher.' }, categorie: CAT }, required: ['references'] },
+    description: 'Coche des versets de Mémoriser dans un recueil, ou les en décoche. Sans autre précision, c’est le recueil du mentor, qu’Emmanuel révise seul ou avec les siens. Le verset doit déjà s’y trouver ; sinon, utiliser ajouter_versets. Ne change jamais une couleur.',
+    inputSchema: { type: 'object', properties: { references: { type: 'array', items: REF, minItems: 1, maxItems: 20 }, cocher: { type: 'boolean', description: 'true pour cocher (par défaut), false pour décocher.' }, categorie: CAT, recueil: REC }, required: ['references'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
   { name: 'ajouter_versets', title: 'Ajouter des versets',
-    description: 'Ajoute des versets dans « Mes versets », rangés et cochés, avec les mots de la Chérubin. Emmanuel les dit à voix haute, seuls : « texte » reçoit l’extrait qui commence et finit là où la phrase se comprend sans ses voisines. Un verset déjà présent, dans les versets de base ou dans « Mes versets », est coché au lieu d’être copié. La catégorie se crée si elle n’existe pas ; la section ne sert qu’à ranger une catégorie nouvelle.',
-    inputSchema: { type: 'object', properties: { versets: { type: 'array', minItems: 1, maxItems: 20, items: { type: 'object', properties: { reference: REF, texte: { type: 'string', description: 'L’extrait à apprendre : les mots de la Chérubin à cette référence, sans en changer aucun, d’un seul tenant, avec sa majuscule, son point final et ses guillemets complets. Sans lui, le passage entier est pris.' }, categorie: { type: 'string', description: 'La catégorie de « Mes versets » où le ranger.' }, section: { type: 'string', description: 'La section d’une catégorie nouvelle. Facultatif.' } }, required: ['reference', 'categorie'] } } }, required: ['versets'] },
+    description: 'Ajoute des versets dans « Mes versets », rangés, et cochés dans le recueil du mentor, avec les mots de la Chérubin. Emmanuel les dit à voix haute, seuls : « texte » reçoit l’extrait qui commence et finit là où la phrase se comprend sans ses voisines. Un verset déjà présent, dans les versets de base ou dans « Mes versets », est coché au lieu d’être copié. La catégorie se crée si elle n’existe pas ; la section ne sert qu’à ranger une catégorie nouvelle.',
+    inputSchema: { type: 'object', properties: { versets: { type: 'array', minItems: 1, maxItems: 20, items: { type: 'object', properties: { reference: REF, texte: { type: 'string', description: 'L’extrait à apprendre : les mots de la Chérubin à cette référence, sans en changer aucun, d’un seul tenant, avec sa majuscule, son point final et ses guillemets complets. Sans lui, le passage entier est pris.' }, categorie: { type: 'string', description: 'La catégorie de « Mes versets » où le ranger.' }, section: { type: 'string', description: 'La section d’une catégorie nouvelle. Facultatif.' } }, required: ['reference', 'categorie'] } }, recueil: REC }, required: ['versets'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
 ];
 
 async function outil(nom, a, uid, duSite) {
   const liste = x => { if (!Array.isArray(x) || !x.length || x.length > 20) throw new Refus('Il faut de un à vingt versets.'); return x; };
   if (nom === 'lire_memoriser') return (await Memoriser.ouvre(uid, duSite)).resume(a);
-  if (nom === 'cocher_versets') return (await agir(uid, duSite, liste(a.references).map(reference => [a.cocher === false ? 'decocher' : 'cocher', { reference, categorie: a.categorie }]))).join('\n');
-  if (nom === 'ajouter_versets') return (await agir(uid, duSite, liste(a.versets).map(v => ['ajouter', v || {}]))).join('\n');
+  if (nom === 'cocher_versets') return (await agir(uid, duSite, liste(a.references).map(reference => [a.cocher === false ? 'decocher' : 'cocher', { reference, categorie: a.categorie, recueil: a.recueil }]))).join('\n');
+  if (nom === 'ajouter_versets') return (await agir(uid, duSite, liste(a.versets).map(v => ['ajouter', { ...v, recueil: a.recueil }]))).join('\n');
   return null;
 }
 

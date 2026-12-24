@@ -57,6 +57,31 @@ html:root body :is(.mini-act,.trash-act,.mv-bible,.mbib-tout):is(:hover,:focus-v
 html:root body :is(.mini-act,.trash-act):active{transform:scale(.97)}
 html body #sel-all:empty{display:none}
 
+/* ── LES RECUEILS ──
+   Au-dessus des onglets, un seul cadre de rangées, avec la case et le nom des
+   catégories. Un recueil choisi se reconnaît à sa case pleine ; les autres
+   restent bien lisibles. */
+html body .recs{margin-bottom:38px}
+html body .bh-recs{display:flex;align-items:center;justify-content:space-between;gap:14px}
+html body #app #lbl-recs{color:#fff}
+html body .rec-liste{border:1px solid var(--h-l1)}
+html body .rec-row{display:flex;align-items:center;gap:14px;min-height:58px;padding:9px 8px 9px 20px;cursor:pointer;transition:background .2s}
+html body .rec-row+.rec-row{border-top:1px solid var(--h-l1)}
+html body .rec-row:hover{background:var(--h-s2)}
+html body .rec-nom{flex:1;min-width:0;font-family:var(--h-titre);font-size:21px;font-weight:500;line-height:1.25;color:#fff;overflow-wrap:anywhere}
+html body .rec-n{flex:none;font-family:var(--h-ui);font-size:13.5px;color:var(--h-t3);font-variant-numeric:tabular-nums}
+html body .rec-row .sec-go{margin-right:-10px}
+html body .rec-row .cat-check::before{content:'';position:absolute;inset:-12px}
+html body .rec-row:hover .cat-check{border-color:var(--h-or)}
+html body .rec-row.on .cat-check{background:var(--h-or-plein);border-color:var(--h-or-plein)}
+html body .rec-row.on .cat-check::after{opacity:1}
+html body.memo-charge .recs{visibility:hidden}
+@media(max-width:720px){
+  html body .recs{margin-bottom:28px}
+  html body .rec-row{gap:12px;padding:8px 8px 8px 18px}
+  html body .rec-nom{font-size:20px}
+}
+
 /* ── 4. LES SECTIONS ──
    Chaque section est un cadre : son nom en sur-titre dans l'en-tête, le
    nombre de catégories dans une petite case, puis ses catégories en
@@ -114,9 +139,9 @@ html body .cat-name{font-family:var(--h-titre);font-size:21px;font-weight:500;li
 html body .cat-row:hover .cat-name{color:#fff}
 html body .cat-ecart{font-family:var(--h-ui);font-size:14px;font-weight:600;color:var(--ambre)}
 
-/* la case d'une catégorie : un carré ; vide quand la catégorie est
-   éteinte, plein et coché quand elle est active avec tous ses versets,
-   un trait quand elle est active avec une partie d'entre eux */
+/* la case d'une catégorie : un carré ; vide quand aucun de ses versets n'est
+   coché, plein et coché quand tous le sont, un trait quand il y en a une
+   partie */
 html body .cat-check{
   width:20px;height:20px;border:1.5px solid var(--h-l3);border-radius:0;background:#000;
   transition:background .2s,border-color .2s;

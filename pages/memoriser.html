@@ -663,8 +663,14 @@ if(typeof firebase==='undefined'){var m=document.getElementById('auth-msg');if(m
 
   <main class="wrap">
     <section id="setup">
-      <!-- Deux onglets, deux séries : les versets de base, puis ceux
-           d'Emmanuel. Rien ne se mélange, ni à l'écran ni dans les questions. -->
+      <!-- Les recueils (« LES RECUEILS », plus bas) : au-dessus des onglets,
+           parce qu'un recueil puise dans les deux. La rangée vide tient la
+           place de la première pendant la lecture des données. -->
+      <div class="recs" id="recs">
+        <div class="block-head bh-recs"><span class="lbl" id="lbl-recs">Recueils</span><button type="button" class="mini-act" id="add-rec">+ Nouveau recueil</button></div>
+        <div class="rec-liste" id="rec-liste"><div class="rec-row"></div></div>
+      </div>
+      <!-- Deux onglets : les versets de base, puis ceux d'Emmanuel. -->
       <div class="modes" id="modes">
         <button type="button" class="mode on" id="mode-b">Versets de base</button>
         <button type="button" class="mode" id="mode-v">Mes versets</button>
@@ -854,7 +860,10 @@ const T={
     sec_empty:'Aucune catégorie dans cette section.',
     sec_del_q:'Supprimer cette section ? Ses catégories et leurs versets sont conservés : ils reviennent hors section.',
     sec_name:'Nom de la section',
-    mode_b:'Versets de base', mode_v:'Mes versets'
+    mode_b:'Versets de base', mode_v:'Mes versets',
+    rec_new:'Nouveau recueil', rec_rename:'Renommer le recueil', rec_name:'Nom du recueil', rec_un:'Mon recueil',
+    rec_quel:'Ajouter à quel recueil ?',
+    rec_del_q:'Supprimer ce recueil ? Ses versets restent dans Mémoriser, avec leur couleur.'
 
   }
 };
@@ -864,19 +873,21 @@ const T={
 
 // ════════ ÉTAT ════════
 const S={
-  /* 'b' pour l'onglet « Versets de base », 'v' pour « Mes versets ». Les
-     deux séries ne se mélangent pas : l'onglet décide quelles catégories
-     s'affichent et lesquelles entrent dans le tirage. Il vit sur l'appareil,
+  /* 'b' pour l'onglet « Versets de base », 'v' pour « Mes versets » :
+     l'onglet décide quelles catégories s'affichent. Il vit sur l'appareil,
      pas dans le nuage : c'est un endroit où l'on est, pas une donnée. */
   mode:'b',
   uid:null,
-  selCats:[], offV:{}, offC:{}, progress:{}, step:0, customCats:[], baseEdits:{}, hidCats:[], trash:[], trashOpen:false, showAllCats:false,
+  recueils:{},      // id -> {nom, v:Set des coches, o:rang, m:true pour celui du mentor}
+  recOn:[],         // les recueils choisis, un ou plusieurs
+  progress:{}, step:0, customCats:[], baseEdits:{}, hidCats:[], trash:[], trashOpen:false, showAllCats:false,
   noteV:{},         // vId -> true quand la note d'un verset de base est ouverte (le temps de la visite)
   open:{},          // catId -> bool (déplié)
   sections:[],      // [{id,name}] dans l'ordre d'affichage
   catSec:{},        // catId -> sectionId
   secOpen:{},       // sectionId -> true quand la section est dépliée (le temps de la visite)
-  soloSec:null,
+  soloSec:null, soloRec:null,
+  nomRec:null,      // la fenêtre du nom sert un recueil : '+' pour un nouveau, ou son identifiant
   cur:null, lastId:null, rap:{r:0,a:0,v:0}, tour:0,
   grp:{},           // idVerset -> 'j' | 'r' | 'v', arrêté au départ de la séance
   pendingCat:null, editCat:null, editVerse:null, editSec:null, pendingCatSec:null,
@@ -888,8 +899,8 @@ const S={
    précédent (ou un état vide, si la lecture a échoué) partirait dans le
    nuage du compte suivant à la première action. */
 function razEtat(){
-  S.selCats=[]; S.offV={}; S.offC={}; S.progress={}; S.step=0; S.customCats=[]; S.baseEdits={}; S.hidCats=[]; S.trash=[];
-  S.sections=[]; S.catSec={}; S.soloCat=null; S.soloSec=null; S.charge=false; S.chargeErr=false; S.grp={}; SALES={};
+  S.recueils={}; S.recOn=[]; SALES_REC={}; S.progress={}; S.step=0; S.customCats=[]; S.baseEdits={}; S.hidCats=[]; S.trash=[];
+  S.sections=[]; S.catSec={}; finSolo(); S.charge=false; S.chargeErr=false; S.grp={}; SALES={};
 }
 
 // ════════ OUTILS ════════
@@ -947,34 +958,91 @@ function groupesCats(){
   if(libres.length)g.push({sec:null,cats:libres});
   return g;
 }
-/* Le tirage ne voit que l'onglet courant : c'est là qu'est la séparation
-   des deux séries. Les propositions fausses sont tirées du même vivier.
+/* Le tirage prend les versets des recueils choisis, dans les deux onglets.
+   ▷ le restreint à un recueil, à une section ou à une catégorie.
    Un verset présent dans plusieurs catégories choisies n'entre qu'une fois
    dans le tirage : c'est le même verset, sa progression est partagée. */
-function allItems(){const out=[],vus={};catsMode().filter(c=>S.soloCat?c.id===S.soloCat:(S.soloSec?secDe(c.id)===S.soloSec:true)).forEach(c=>{c.verses.forEach(v=>{if(!vActif(c,v,S.soloCat===c.id))return;const k=cleVerset(v);if(vus[k])return;vus[k]=1;out.push({...v,catId:c.id});});});return out;}
-function syncSelCats(){S.selCats=effectiveCats().filter(c=>c.verses.length&&c.verses.every(v=>vActif(c,v))).map(c=>c.id);}
-/* ── DEUX NIVEAUX DE COCHE ──
-   (Emmanuel : cocher une catégorie « désactive ceux qu'on a cochés sans
-   décocher les versets », avec de quoi tout cocher ou tout décocher à
-   part.) Un verset entre dans les séries s'il est coché (offV) et si sa
-   catégorie est active (offC). La coche de la catégorie fait tout cocher
-   ou tout décocher ; tant qu'elle est éteinte, ses versets ne paraissent
-   pas cochés, et en cocher un l'allume avec ce seul verset. Lancer
-   une catégorie seule (▷) passe outre son interrupteur, pas les coches. */
-/* la coche d'un verset se garde thème par thème : un même verset présent
-   dans plusieurs thèmes (même identifiant, progression partagée) se coche
-   dans l'un sans se cocher dans les autres (Emmanuel) */
+function allItems(){const out=[],vus={};effectiveCats().filter(c=>S.soloCat?c.id===S.soloCat:(S.soloSec?secDe(c.id)===S.soloSec:true)).forEach(c=>{c.verses.forEach(v=>{if(!vActif(c,v))return;const k=cleVerset(v);if(vus[k])return;vus[k]=1;out.push({...v,catId:c.id});});});return out;}
+/* ce que ▷ avait restreint se relâche */
+function finSolo(){S.soloCat=null;S.soloSec=null;S.soloRec=null;}
+
+/* ── LES RECUEILS ──
+   (Emmanuel : garder ses propres versets, « et faire également les tiens à
+   part » : ceux que coche le mentor ; prendre plusieurs recueils ensemble,
+   « que ça ne fasse plus qu'une série » ; les renommer.) Un recueil est un
+   choix de versets qui porte un nom. « Série » reste le mot de la séance de
+   questions.
+   La liste des catégories montre les coches des recueils choisis. Avec un
+   seul recueil choisi, cocher ou décocher le change aussitôt. Avec
+   plusieurs, la liste montre leur réunion : cocher demande dans lequel, et
+   décocher retire le verset de chacun d'eux, puisqu'il doit quitter la série.
+   Un recueil au moins reste toujours choisi.
+   Une coche se garde thème par thème (« catégorie|verset ») : un même verset
+   présent dans plusieurs thèmes (même identifiant, progression partagée) se
+   coche dans l'un sans se cocher dans les autres (Emmanuel).
+   Le mentor écrit dans le sien (netlify/serveur/memoriser.js) : si la forme
+   des recueils change ici, elle change là-bas. */
 function kv(c,v){return c.id+'|'+v.id;}
-/* les coches enregistrées avant, verset par verset, valent pour chacun de
-   ses thèmes */
-function offVParTheme(){
-  const anc=Object.keys(S.offV).filter(k=>k.indexOf('|')<0); if(!anc.length)return;
-  anc.forEach(k=>delete S.offV[k]);
-  effectiveCats().forEach(c=>c.verses.forEach(v=>{if(anc.indexOf(v.id)>=0)S.offV[kv(c,v)]=1;}));
+function recListe(){return Object.keys(S.recueils).map(id=>({id,...S.recueils[id]})).sort((a,b)=>(a.o||0)-(b.o||0));}
+function coche(c,v){const k=kv(c,v);return S.recOn.some(id=>S.recueils[id]&&S.recueils[id].v.has(k));}
+/* un verset entre-t-il dans la série qu'on lance ? Une catégorie lancée seule
+   (▷) sans rien de coché se joue tout entière. */
+function vActif(c,v){
+  if(S.soloRec)return !!S.recueils[S.soloRec]&&S.recueils[S.soloRec].v.has(kv(c,v));
+  return coche(c,v)||(S.soloCat===c.id&&!c.verses.some(w=>coche(c,w)));
 }
-function vActif(c,v,sansCat){
-  if(S.offV[kv(c,v)])return false;
-  return !!sansCat||!S.offC[c.id];
+/* les recueils modifiés depuis le dernier envoi : eux seuls partent, pour
+   qu'un appareil n'écrase pas ce que le mentor vient d'ajouter au sien */
+let SALES_REC={};
+async function cocheVersets(cles){
+  const id=S.recOn.length===1?S.recOn[0]:await quelRecueil();
+  if(!id||!S.recueils[id])return;
+  cles.forEach(k=>S.recueils[id].v.add(k)); SALES_REC[id]=1;
+  savePrefs(); renderCats();
+}
+function decocheVersets(cles){
+  S.recOn.forEach(id=>{const x=S.recueils[id];cles.forEach(k=>{if(x.v.delete(k))SALES_REC[id]=1;});});
+  savePrefs(); renderCats();
+}
+/* tout cocher, ou tout décocher si tout l'est déjà */
+function basculeCats(cs){
+  const l=[]; cs.forEach(c=>c.verses.forEach(v=>l.push([c,v]))); if(!l.length)return;
+  const manque=l.filter(x=>!coche(...x));
+  if(manque.length)return cocheVersets(manque.map(x=>kv(...x)));
+  decocheVersets(l.map(x=>kv(...x)));
+}
+/* ── LIRE LES RECUEILS ──
+   Un compte d'avant les recueils avait un seul jeu de coches : il devient son
+   premier recueil. Une page restée ouverte dans sa version d'avant réécrit
+   les préférences sans les recueils : la copie de l'appareil les rend alors,
+   avec les coches que cette page a changées. Rend vrai s'il faut enregistrer. */
+const cleRec=()=>'lv_memo_rec_'+S.uid;
+function recGarde(){try{localStorage.setItem(cleRec(),JSON.stringify({on:S.recOn,r:Object.fromEntries(Object.entries(S.recueils).map(([id,x])=>[id,{...x,v:[...x.v]}]))}));}catch(e){}}
+function recLit(d){
+  const pose=(r,on)=>{
+    S.recueils=Object.fromEntries(Object.entries(r).map(([id,x])=>[id,{...x,v:new Set(x.v||[])}]));
+    S.recOn=(on||[]).filter(id=>S.recueils[id]); if(!S.recOn.length)S.recOn=[recListe()[0].id];
+  };
+  if(d&&d.recueils&&Object.keys(d.recueils).length){pose(d.recueils,d.recOn);recGarde();return false;}
+  const avant=cochesAvant(d); let g=null;
+  try{g=JSON.parse(localStorage.getItem(cleRec())||'null');}catch(e){}
+  if(g&&g.r&&Object.keys(g.r).length){pose(g.r,g.on);if(S.recOn.length===1)S.recueils[S.recOn[0]].v=avant;}
+  else pose({r1:{nom:t('rec_un'),v:[...avant],o:1}},['r1']);
+  Object.keys(S.recueils).forEach(id=>SALES_REC[id]=1);
+  return true;
+}
+/* Les coches telles que les écrivait la page d'avant : versets décochés
+   (offV, par thème ou, plus anciennement, pour tous les thèmes) et, depuis
+   « v: 2 », catégories éteintes (offC) et catégories connues, une catégorie
+   inconnue étant éteinte. Un compte neuf a tout de coché. */
+function cochesAvant(p){
+  const off=new Set((p&&p.offV)||[]), eteintes=new Set((p&&p.offC)||[]), out=new Set();
+  effectiveCats().forEach(c=>{
+    if(p&&(p.v>=2?(eteintes.has(c.id)||!(p.connues||[]).includes(c.id))
+      :(((p.selCats||[]).length||off.size)&&!(p.selCats||[]).includes(c.id)&&c.verses.every(v=>!off.has(v.id)))))return;
+    c.verses.forEach(v=>{if(!off.has(kv(c,v))&&!off.has(v.id))out.add(kv(c,v));});
+  });
+  return out;
 }
 // clone profond de la version effective d'une catégorie de base, pour la rendre éditable
 function baseClone(catId){const e=effectiveCats().find(c=>c.id===catId);return{name:JSON.parse(JSON.stringify(e.name)),verses:JSON.parse(JSON.stringify(e.verses))};}
@@ -1239,12 +1307,13 @@ function getOptions(item,qMode){
   };
   shuffle(allItems()).forEach(prend);
   /* Quand on joue une seule catégorie (ou une petite sélection), les fausses
-     réponses peuvent manquer. On complète alors avec le reste de l'onglet,
-     même non coché : ce ne sont que des leurres, pas des questions. */
+     réponses peuvent manquer. On complète alors avec les autres
+     versets du même onglet, puis de l'autre, même non cochés : ce ne sont que
+     des leurres, pas des questions. */
   if(others.length<3){
-    const tous=[];
-    catsMode().forEach(c=>c.verses.forEach(v=>tous.push({...v,catId:c.id})));
-    shuffle(tous).forEach(prend);
+    const base=isBase(item.catId), memes=[], autres=[];
+    effectiveCats().forEach(c=>c.verses.forEach(v=>(c.base===base?memes:autres).push({...v,catId:c.id})));
+    shuffle(memes).forEach(prend); shuffle(autres).forEach(prend);
   }
   return shuffle([item,...others]);
 }
@@ -1271,33 +1340,9 @@ async function loadUser(){
     Object.keys(S.baseEdits).forEach(k=>{S.baseEdits[k]=catFr(S.baseEdits[k]);});
     S.trash=S.trash.map(corbeilleFr);
     S.hidCats=prefs.exists?(prefs.data().hidCats||[]):[];
-    /* une catégorie qui n'était pas encore là (un thème de versets de base
-       qui arrive) commence décochée, pour ne pas entrer d'elle-même dans
-       les séries en cours ; ce choix est enregistré aussitôt, sinon l'écoute
-       en direct rendrait les anciennes préférences et la cocherait */
-    let nouvelles=false;
-    if(prefs.exists){const p=prefs.data();S.selCats=p.selCats||[];S.offV={};(p.offV||[]).forEach(id=>S.offV[id]=1);
-      S.offC={};
-      if(p.v>=2){
-        (p.offC||[]).forEach(id=>S.offC[id]=1);
-        const connues=p.connues||[];
-        effectiveCats().forEach(c=>{if(c.verses.length&&connues.indexOf(c.id)<0&&!S.offC[c.id]){S.offC[c.id]=1;nouvelles=true;}});
-      }else{
-        if(S.selCats.length||Object.keys(S.offV).length){
-          effectiveCats().forEach(c=>{if(c.verses.length&&!S.selCats.includes(c.id)&&c.verses.every(v=>!S.offV[v.id])){c.verses.forEach(v=>S.offV[v.id]=1);nouvelles=true;}});
-        }
-        /* les préférences d'avant les trois niveaux : une catégorie
-           décochée l'était verset par verset ; elle devient une catégorie
-           éteinte dont les versets restent cochés, ce qui revient au même
-           pour les séries */
-        effectiveCats().forEach(c=>{if(c.verses.length&&c.verses.every(v=>S.offV[v.id])){S.offC[c.id]=1;c.verses.forEach(v=>delete S.offV[v.id]);}});
-        nouvelles=true;
-      }
-      offVParTheme();
-      syncSelCats();}
-    else{S.selCats=PRE.map(c=>c.id);S.offV={};}
+    const aEcrire=recLit(prefs.exists?prefs.data():null);
     S.charge=true;
-    if(nouvelles)savePrefs();
+    if(aEcrire)savePrefs();
     /* le nettoyage de la base : ce qui porte encore une copie anglaise est
        réécrit sans elle */
     try{
@@ -1327,10 +1372,9 @@ async function retireAnciens(anciens,corbeille){
   const ids=anciens.map(c=>c.id), restent=effectiveCats();
   const vids=[]; anciens.forEach(c=>(c.verses||[]).forEach(v=>{if(v&&v.id&&!restent.some(r=>r.verses.some(w=>w.id===v.id)))vids.push(v.id);}));
   const secs=S.sections.filter(x=>ids.some(id=>S.catSec[id]===x.id)&&!S.customCats.some(c=>S.catSec[c.id]===x.id)).map(x=>x.id);
-  ids.forEach(id=>{delete S.catSec[id];delete S.offC[id];delete S.open[id];});
-  S.selCats=S.selCats.filter(id=>!ids.includes(id));
+  ids.forEach(id=>{delete S.catSec[id];delete S.open[id];});
   S.sections=S.sections.filter(x=>!secs.includes(x.id));
-  vids.forEach(id=>{if(S.progress[id]){delete S.progress[id];marqueSale(id);}Object.keys(S.offV).forEach(k=>{if(k.endsWith('|'+id))delete S.offV[k];});});
+  vids.forEach(id=>{if(S.progress[id]){delete S.progress[id];marqueSale(id);}});
   if(ids.length){savePrefs();saveSections();saveProgress();}
   if(corbeille)saveTrash();
   for(const id of ids){try{await ucol('categories').doc(id).delete();}catch(e){console.warn('retrait',e);}}
@@ -1360,7 +1404,22 @@ function saveProgressGroupe(){ if(ATTENTE)return; ATTENTE=setTimeout(()=>{ATTENT
 function videAttente(){ if(ATTENTE){clearTimeout(ATTENTE);ATTENTE=null;saveProgress();} }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)videAttente();});
 window.addEventListener('pagehide',videAttente);
-function savePrefs(){syncSelCats();if(!peutEcrire())return;udoc('meta/prefs').set({v:2,selCats:S.selCats,offV:Object.keys(S.offV),offC:Object.keys(S.offC),connues:effectiveCats().map(c=>c.id),hidCats:S.hidCats}).catch(e=>console.warn('sync prefs',e));}
+/* offV, offC, connues et selCats redisent les coches des recueils choisis dans
+   la forme d'avant : une page restée ouverte dans son ancienne version les lit
+   encore. */
+function savePrefs(){
+  if(!peutEcrire())return;
+  recGarde();
+  const cs=effectiveCats(), offV=[], offC=[], selCats=[], recueils={}, ids=Object.keys(SALES_REC); SALES_REC={};
+  cs.forEach(c=>{
+    if(!c.verses.length)return;
+    const m=c.verses.filter(v=>!coche(c,v));
+    if(!m.length)selCats.push(c.id); else if(m.length===c.verses.length)offC.push(c.id); else m.forEach(v=>offV.push(kv(c,v)));
+  });
+  ids.forEach(id=>{const x=S.recueils[id];recueils[id]=x?{...x,v:[...x.v]}:firebase.firestore.FieldValue.delete();});
+  udoc('meta/prefs').set({v:3,selCats,offV,offC,connues:cs.map(c=>c.id),hidCats:S.hidCats,recOn:S.recOn,...(ids.length?{recueils}:{})},{merge:true})
+    .catch(e=>{ids.forEach(id=>SALES_REC[id]=1);console.warn('sync prefs',e);});
+}
 function saveCat(c){if(!peutEcrire())return Promise.resolve();return ucol('categories').doc(c.id).set({name:c.name,verses:c.verses});}
 function saveBaseEdits(){if(!peutEcrire())return;udoc('meta/baseEdits').set({cats:S.baseEdits}).catch(e=>console.warn('sync baseEdits',e));}
 function saveTrash(){if(!peutEcrire())return;udoc('meta/trash').set({items:S.trash}).catch(e=>console.warn('sync trash',e));}
@@ -1413,10 +1472,8 @@ function ecouteLive(){
   });
   veille('prefs',udoc('meta/prefs'),d=>{
     if(!d)return false;
-    S.selCats=d.selCats||[];
-    S.offV={}; (d.offV||[]).forEach(id=>S.offV[id]=1); offVParTheme();
-    if(d.v>=2){S.offC={};(d.offC||[]).forEach(id=>S.offC[id]=1);}
     S.hidCats=d.hidCats||[];
+    if(recLit(d))savePrefs();
   });
   veille('baseEdits',udoc('meta/baseEdits'),d=>{S.baseEdits=(d&&d.cats)||{};Object.keys(S.baseEdits).forEach(k=>{S.baseEdits[k]=catFr(S.baseEdits[k]);});});
   veille('trash',udoc('meta/trash'),d=>{S.trash=((d&&d.items)||[]).filter(enVersets).map(corbeilleFr);});
@@ -1426,13 +1483,12 @@ function ecouteLive(){
 
 // ════════ UI : CATÉGORIES & MÉMOIRE ════════
 function elementCat(cat){
-    /* la coche de la catégorie dit si elle est active ; la barre et le
-       pourcentage comptent tous ses versets, cochés ou non : ils restent
+    /* la case de la catégorie : pleine quand tous ses versets sont cochés, un
+       trait quand il y en a une partie ; la barre et le pourcentage comptent tous ses versets, cochés ou non : ils restent
        toujours allumés et disent où l'on en est (Emmanuel) */
-    const allumee=!S.offC[cat.id];
-    const actifs=cat.verses.filter(vv=>vActif(cat,vv,true));
-    const sel=allumee&&cat.verses.length&&actifs.length===cat.verses.length;
-    const part=allumee&&!sel;
+    const nCoches=cat.verses.filter(vv=>coche(cat,vv)).length;
+    const sel=nCoches>0&&nCoches===cat.verses.length;
+    const part=nCoches>0&&!sel;
     const open=!!S.open[cat.id];
     let r=0,a=0,v=0;
     const tousV=cat.verses;
@@ -1444,14 +1500,12 @@ function elementCat(cat){
     const pct=tousV.length?Math.round(acquis/(NIVEAU_ACQUIS*tousV.length)*100):0;
     const pctTxt=pct+'\u00a0%';
     const div=document.createElement('div');
-    div.className='cat'+(sel?' sel':part?' part':'')+(allumee?'':' coff')+(open?' open':'');
+    div.className='cat'+(sel?' sel':part?' part':'')+(nCoches?'':' coff')+(open?' open':'');
     div.dataset.id=cat.id;
     let body='<div class="cat-body">';
     cat.verses.forEach(vv=>{
       const l=levelOf(vv.id);
-      /* la coche montre si le verset entre dans les séries : dans une
-         catégorie éteinte, aucun verset ne paraît coché */
-      const voff=!!S.offV[kv(cat,vv)]||!allumee;
+      const voff=!coche(cat,vv);
       /* la marque « s'écarte de la Bible ». Un verset présent dans plusieurs
          catégories n'a pas de signe (Emmanuel : « supprime l'icône ») : sa
          progression reste partagée. */
@@ -1504,9 +1558,72 @@ function elementSection(sec,cats){
   w.appendChild(corps);
   return w;
 }
+/* ── LA LISTE DES RECUEILS ──
+   Toucher un recueil le choisit, seul ; sa case l'ajoute à ceux qui sont déjà
+   choisis, ou l'en retire. */
+function renderRecs(){
+  const host=$('rec-liste'); if(!host||!S.charge)return;
+  const cles=new Set(); effectiveCats().forEach(c=>c.verses.forEach(v=>cles.add(kv(c,v))));
+  host.innerHTML=recListe().map(x=>{
+    const on=S.recOn.includes(x.id), n=[...x.v].filter(k=>cles.has(k)).length, nom=besc(x.nom||'');
+    return '<div class="rec-row'+(on?' on':'')+'" data-rec="'+x.id+'">'
+      +'<span class="cat-check" data-reccase role="checkbox" tabindex="0" aria-checked="'+on+'" aria-label="'+nom+'" title="'+(on?'Retirer de la série':'Ajouter à la série')+'"></span>'
+      +'<span class="rec-nom" role="button" tabindex="0" title="N’ouvrir que ce recueil">'+nom+'</span>'
+      +'<span class="rec-n">'+n+'\u00a0'+(n>1?'versets':'verset')+'</span>'
+      +'<span class="sec-go" data-recgo role="button" tabindex="0" title="Lancer ce recueil" aria-label="Lancer ce recueil">▷</span>'
+      +'<span class="sec-menu" data-recact role="button" tabindex="0" aria-label="Renommer ou supprimer ce recueil">⋯</span></div>';
+  }).join('');
+}
+function clicRec(e){
+  const row=e.target.closest('[data-rec]'); if(!row||!S.charge)return;
+  const id=row.dataset.rec, a=q=>e.target.closest(q);
+  if(a('[data-recact]')){openRecActs(id);return;}
+  if(a('[data-recgo]')){finSolo();S.soloRec=id;startSession();return;}
+  const on=S.recOn.includes(id);
+  if(!a('[data-reccase]'))S.recOn=[id];
+  else if(!on)S.recOn=S.recOn.concat(id);
+  else if(S.recOn.length>1)S.recOn=S.recOn.filter(x=>x!==id);
+  savePrefs(); renderCats();
+}
+function openRecActs(id){
+  const x=S.recueils[id]; if(!x)return;
+  $('pick-list').innerHTML=''; $('mpick-title').textContent=x.nom; $('mpick-cancel').textContent=t('cancel');
+  pickLigne(t('rename'),()=>{closeModal('m-pick');openNomRec(id);});
+  /* il en reste toujours un, pour que cocher ait où aller */
+  if(Object.keys(S.recueils).length>1)pickLigne(t('del'),()=>{closeModal('m-pick');supprimeRec(id);},'del');
+  openModal('m-pick');
+}
+/* plusieurs recueils choisis : dans lequel cocher ? */
+let _recRes=null;
+function quelRecueil(){
+  $('pick-list').innerHTML=''; $('mpick-title').textContent=t('rec_quel'); $('mpick-cancel').textContent=t('cancel');
+  recListe().filter(x=>S.recOn.includes(x.id)).forEach(x=>pickLigne(x.nom,()=>{const f=_recRes;_recRes=null;closeModal('m-pick');if(f)f(x.id);}));
+  openModal('m-pick');
+  return new Promise(res=>{_recRes=res;});
+}
+function openNomRec(id){
+  S.nomRec=id||'+';
+  $('msec-title').textContent=t(id?'rec_rename':'rec_new'); $('msec-lbl').textContent=t('rec_name');
+  $('i-sec').value=id?S.recueils[id].nom:''; openModal('m-sec'); setTimeout(()=>$('i-sec').focus(),60);
+}
+function saveNomRec(nom){
+  let id=S.nomRec; S.nomRec=null;
+  if(id==='+'){const o=Date.now();id='r'+o;S.recueils[id]={nom,v:new Set(),o};S.recOn=[id];}
+  else if(S.recueils[id])S.recueils[id].nom=nom; else return;
+  SALES_REC[id]=1;
+  savePrefs(); renderCats();
+}
+async function supprimeRec(id){
+  if(!await lvConfirm(t('rec_del_q'),1))return;
+  if(!S.recueils[id]||Object.keys(S.recueils).length<2)return;
+  delete S.recueils[id]; SALES_REC[id]=1;
+  S.recOn=S.recOn.filter(x=>x!==id); if(!S.recOn.length)S.recOn=[recListe()[0].id];
+  savePrefs(); renderCats();
+}
 let IDX_JUM=null;
 function renderCats(){
   majMode();
+  renderRecs();
   IDX_JUM=null;
   partageProgression();
   const host=$('cat-list'); host.innerHTML='';
@@ -1556,12 +1673,13 @@ function renderCats(){
   updateStart();
 }
 /* ── SANS CATÉGORIE, PAS DE « COMMENCER » ──
-   Tant que l'onglet n'a aucune catégorie, le bouton s'efface (il ne
-   promettrait rien qu'il puisse tenir), et « Nouvelle catégorie » devient le
+   Tant que l'onglet n'a aucune catégorie et que les recueils choisis n'ont
+   rien à réciter, le bouton s'efface (il ne promettrait rien qu'il puisse
+   tenir), et « Nouvelle catégorie » devient le
    geste principal de la page. On attend que les données soient lues :
    pendant le chargement, la liste est vide sans l'être vraiment. */
-function updateStart(){const b=$('start-btn');b.disabled=false;b.classList.toggle('pas-pret',allItems().length<2);
-  const vide=!!S.charge&&!catsMode().length; b.style.display=vide?'none':''; document.body.classList.toggle('memo-vide',vide);
+function updateStart(){const b=$('start-btn'),peu=allItems().length<2;b.disabled=false;b.classList.toggle('pas-pret',peu);
+  const vide=!!S.charge&&peu&&!catsMode().length; b.style.display=vide?'none':''; document.body.classList.toggle('memo-vide',vide);
   /* tant que les données ne sont pas lues, ni actions ni « Commencer » :
      le cercle seul */
   document.body.classList.toggle('memo-charge',!S.charge);}
@@ -1578,22 +1696,15 @@ function majMode(){
 function vaMode(m){
   if(S.mode===m)return;
   S.mode=m; modeEcrit();
-  S.soloCat=null; S.soloSec=null; S.showAllCats=false; S.open={};
+  finSolo(); S.showAllCats=false; S.open={};
   renderCats();
 }
 /* ── TOUT SÉLECTIONNER / TOUT DÉSÉLECTIONNER ──
-   Le bouton agit sur les deux niveaux de coche à la fois (Emmanuel : « ça
+   Le bouton agit sur tous les versets de l'onglet courant (Emmanuel : « ça
    doit tout cocher/décocher, pas juste les catégories et thèmes mais les
-   versets eux-mêmes ») : l'interrupteur de chaque catégorie de l'onglet
-   courant et la coche de chacun de ses versets. Tout est sélectionné quand
-   chaque catégorie est allumée et chaque verset coché. */
-function toutCoche(cs){return cs.length>0&&cs.every(c=>!S.offC[c.id]&&c.verses.every(v=>!S.offV[kv(c,v)]));}
-function toggleSelectAll(){const cs=catsMode();const allSel=toutCoche(cs);
-  cs.forEach(c=>{
-    if(allSel){S.offC[c.id]=1;c.verses.forEach(v=>S.offV[kv(c,v)]=1);}
-    else{delete S.offC[c.id];c.verses.forEach(v=>delete S.offV[kv(c,v)]);}
-  });
-  savePrefs();renderCats();}
+   versets eux-mêmes »). */
+function toutCoche(cs){const l=cs.filter(c=>c.verses.length);return l.length>0&&l.every(c=>c.verses.every(v=>coche(c,v)));}
+function toggleSelectAll(){basculeCats(catsMode());}
 
 // ════════ UI : STUDY ════════
 function applyLang(){
@@ -1628,8 +1739,8 @@ function startSession(){
   if(dispo<2){
     /* sans cette remise à zéro, la portée d'une section ou d'une catégorie
        resterait armée et le tableau croirait la mémoire vide */
-    S.soloCat=null; S.soloSec=null;
-    if(!catsMode().length)lvInfo(t('no_cats'));
+    finSolo();
+    if(!effectiveCats().some(c=>c.verses.length))lvInfo(t('no_cats'));
     else if(!dispo)lvInfo(t('empty_sel'));
     else lvInfo(t('not_enough'));
     updateStart();
@@ -1815,7 +1926,7 @@ function endSession(){
   $('sum-rap').innerHTML=!n?'':(rates.length
     ?'<div class="sum-t">'+besc(t('missed'))+'</div><ul class="sum-liste">'+rates.map(id=>'<li>'+pastille(levelOf(id))+'<span>'+besc(libelle(S.rates[id]))+'</span></li>').join('')+'</ul>'
     :'');
-  S.soloCat=null; S.soloSec=null;
+  finSolo();
   renderCats();
 }
 
@@ -1828,6 +1939,9 @@ function moveVerse(srcId,vId,dstId){
   else { const c=S.customCats.find(x=>x.id===srcId); if(c){c.verses=c.verses.filter(x=>x.id!==vId); saveCat(c);} }
   if(isBase(dstId)) editBase(dstId,c=>{if(!c.verses.some(x=>x.id===vId))c.verses.push(vc);c.moved=(c.moved||[]).filter(x=>x!==vId);});
   else { const c=S.customCats.find(x=>x.id===dstId); if(c&&!c.verses.some(x=>x.id===vId)){c.verses.push(vc); saveCat(c);} }
+  /* sa coche le suit, dans chaque recueil */
+  Object.keys(S.recueils).forEach(id=>{const x=S.recueils[id];if(x.v.delete(srcId+'|'+vId)){x.v.add(dstId+'|'+vId);SALES_REC[id]=1;}});
+  savePrefs();
   S.open[dstId]=true; renderCats();
 }
 function openMoveVerse(srcId,vId){
@@ -2096,7 +2210,9 @@ function bibUtilise(){
   majBlocEcart();
 }
 function openModal(id){$(id).classList.add('on')}
-function closeModal(id){$(id).classList.remove('on')}
+function closeModal(id){$(id).classList.remove('on');
+  /* « quel recueil ? » refermé sans réponse : rien n'est coché */
+  if(id==='m-pick'&&_recRes){const f=_recRes;_recRes=null;f(null);}}
 /* Confirmation et information maison : sur iOS, confirm() et alert() sont
    ignorés dès que la page tourne en application installée. */
 let _confRes=null;
@@ -2128,7 +2244,7 @@ async function saveCatModal(){
     if(isBase(S.editCat)) editBase(S.editCat,setn);
     else{const c=S.customCats.find(x=>x.id===S.editCat);setn(c);await saveCat(c);}
   } else {
-    const c={id:'c'+Date.now(),name:{fr:name},verses:[]};S.customCats.push(c);S.selCats.push(c.id);await saveCat(c);savePrefs();
+    const c={id:'c'+Date.now(),name:{fr:name},verses:[]};S.customCats.push(c);await saveCat(c);savePrefs();
   }
   closeModal('m-cat'); renderCats();
 }
@@ -2143,7 +2259,6 @@ async function delCatById(id){
      supprimés pour de bon et, en double, ceux déplacés ailleurs. */
   if(base){ if(!S.hidCats.includes(id))S.hidCats.push(id); }
   else S.customCats=S.customCats.filter(c=>c.id!==id);
-  S.selCats=S.selCats.filter(x=>x!==id);
   S.trash=S.trash.filter(x=>x.catId!==id);
   const rangee=!!S.catSec[id]; if(rangee)delete S.catSec[id];
   renderCats();
@@ -2189,6 +2304,8 @@ async function saveVerseModal(){
     const nv={id:'v'+Date.now(),fr:{text:txt,ref:ref}};
     if(libre)nv.libre=true;
     if(base) editBase(catId,c=>c.verses.push(nv)); else{const c=S.customCats.find(x=>x.id===catId);c.verses.push(nv);await saveCat(c);}
+    /* un verset ajouté est coché d'office */
+    closeModal('m-verse'); renderCats(); await cocheVersets([catId+'|'+nv.id]); return;
   }
   closeModal('m-verse'); renderCats();
 }
@@ -2473,7 +2590,7 @@ function notesDe(it){
   /* seules tournent les notes des thèmes où le verset est coché ; coché
      dans un seul thème, il garde la note de ce thème (Emmanuel) */
   const tousJ=(IDX_JUM||(IDX_JUM=indexJumeaux()))[cleVerset(it)]||[], vus={}, out=[];
-  let g=tousJ.filter(x=>x.cat&&vActif(x.cat,x.v,S.soloCat===x.cat.id)&&(!S.soloCat||S.soloCat===x.cat.id));
+  let g=tousJ.filter(x=>x.cat&&vActif(x.cat,x.v)&&(!S.soloCat||S.soloCat===x.cat.id));
   if(!g.length)g=tousJ.filter(x=>x.cat&&x.cat.id===it.catId);
   g.forEach(x=>{const n=x.v.note;if(!n||vus[n])return;vus[n]=1;out.push({theme:(x.cat.name&&x.cat.name.fr)||'',note:n});});
   if(!out.length)out.push({theme:'',note:it.note});
@@ -2735,18 +2852,19 @@ async function supprimeSec(id){
   saveSections(); renderCats();
 }
 function openNewSec(catId){
-  S.editSec=null; S.pendingCatSec=catId||null;
+  S.nomRec=null; S.editSec=null; S.pendingCatSec=catId||null;
   $('msec-title').textContent=t('sec_new'); $('msec-lbl').textContent=t('sec_name');
   $('i-sec').value=''; openModal('m-sec'); setTimeout(()=>$('i-sec').focus(),60);
 }
 function openRenameSec(id){
   const s=S.sections.find(x=>x.id===id); if(!s)return;
-  S.editSec=id; S.pendingCatSec=null;
+  S.nomRec=null; S.editSec=id; S.pendingCatSec=null;
   $('msec-title').textContent=t('sec_rename'); $('msec-lbl').textContent=t('sec_name');
   $('i-sec').value=s.name; openModal('m-sec'); setTimeout(()=>$('i-sec').focus(),60);
 }
 function saveSecModal(){
   const nom=$('i-sec').value.trim(); if(!nom)return;
+  if(S.nomRec){closeModal('m-sec');saveNomRec(nom);return;}
   if(S.editSec){const s=S.sections.find(x=>x.id===S.editSec); if(s)s.name=nom;}
   else{
     const s={id:'s'+Date.now(),name:nom};
@@ -2855,7 +2973,10 @@ document.addEventListener('DOMContentLoaded',()=>{
   document.getElementById('auth-overlay').addEventListener('click',(ev)=>{if(ev.target===ev.currentTarget)ev.currentTarget.classList.remove('ouvert');});
   document.getElementById('auth-logout').onclick=()=>{auth.signOut();document.getElementById('auth-overlay').classList.remove('ouvert');};
   document.addEventListener('keydown',(ev)=>{if(ev.key==='Escape'){var o=document.getElementById('auth-overlay');if(o)o.classList.remove('ouvert');if($('m-conf').classList.contains('on'))confFin(false);closeModal('m-info');closeModal('m-pick');closeModal('m-sec');}});
-  $('start-btn').onclick=()=>{S.soloCat=null;S.soloSec=null;startSession();};
+  $('start-btn').onclick=()=>{finSolo();startSession();};
+  $('add-rec').onclick=()=>{if(S.charge)openNomRec();};
+  $('rec-liste').addEventListener('click',clicRec);
+  $('rec-liste').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('[tabindex]')){e.preventDefault();e.target.click();}});
   $('finish-btn').onclick=endSession;
   $('sum-back').onclick=()=>{showView('setup');ecouteLive();};
   $('mode-b').onclick=()=>vaMode('b');
@@ -2927,7 +3048,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       return;
     }
     const sgo=e.target.closest('[data-secgo]');
-    if(sgo){S.soloCat=null;S.soloSec=sgo.dataset.secgo;startSession();return;}
+    if(sgo){finSolo();S.soloSec=sgo.dataset.secgo;startSession();return;}
     const sact=e.target.closest('[data-secact]');
     if(sact){openSecActs(sact.dataset.secact);return;}
     const stog=e.target.closest('[data-sectog]');
@@ -2939,18 +3060,10 @@ document.addEventListener('DOMContentLoaded',()=>{
     }
     const catEl=e.target.closest('.cat'); if(!catEl)return; const id=catEl.dataset.id;
     const togv=e.target.closest('[data-togv]');
-    /* cocher un verset suffit à le faire entrer dans les séries (Emmanuel) :
-       dans une catégorie éteinte, où aucun verset ne paraît coché, cocher un
-       verset allume la catégorie avec ce seul verset coché */
-    /* une catégorie allumée dont on décoche le dernier verset s'éteint
-       d'elle-même ; ses versets reprennent leur coche, qui ne se voit pas
-       tant qu'elle est éteinte (Emmanuel) */
-    const eteintSiVide=()=>{const c=effectiveCats().find(x=>x.id===id);
-      if(c&&!S.offC[id]&&c.verses.length&&c.verses.every(v=>S.offV[kv(c,v)])){S.offC[id]=1;c.verses.forEach(v=>delete S.offV[kv(c,v)]);}};
-    if(togv){const vid=togv.dataset.togv, k=id+'|'+vid;
-      if(S.offC[id]){const c=effectiveCats().find(x=>x.id===id);if(c)c.verses.forEach(v=>{if(v.id!==vid)S.offV[kv(c,v)]=1;});delete S.offV[k];delete S.offC[id];}
-      else if(S.offV[k])delete S.offV[k];else{S.offV[k]=1;eteintSiVide();}
-      savePrefs();renderCats();return;}
+    /* cocher un verset suffit à le faire entrer dans les séries ; la case de
+       sa catégorie suit d'elle-même (Emmanuel) */
+    if(togv){const c=effectiveCats().find(x=>x.id===id), v=c&&c.verses.find(x=>x.id===togv.dataset.togv); if(!v)return;
+      if(coche(c,v))decocheVersets([kv(c,v)]);else await cocheVersets([kv(c,v)]);return;}
     const ecv=e.target.closest('[data-ecart]');
     if(ecv){accepteEcart(id,ecv.dataset.ecart);return;}
     const niv=e.target.closest('[data-niv]');
@@ -2974,16 +3087,12 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(secc){openSecPick(id);return;}
     if(delc){await delCatById(id);return;}
     if(restorec){await restoreCatBase(id);return;}
-    if(act&&act.dataset.act==='solo'){S.soloCat=id;S.soloSec=null;startSession();return;}
+    if(act&&act.dataset.act==='solo'){finSolo();S.soloCat=id;startSession();return;}
     /* la coche d'une catégorie fait « tout cocher, tout décocher »
        (Emmanuel) : décochée ou à moitié cochée, elle coche tous ses versets ;
        entièrement cochée, elle se décoche */
     if(act&&act.dataset.act==='sel'){
-      const c=effectiveCats().find(x=>x.id===id); if(!c)return;
-      const pleine=!S.offC[id]&&c.verses.every(v=>!S.offV[kv(c,v)]);
-      if(pleine)S.offC[id]=1;
-      else{delete S.offC[id];c.verses.forEach(v=>delete S.offV[kv(c,v)]);}
-      savePrefs();renderCats();return;}
+      const c=effectiveCats().find(x=>x.id===id); if(c)await basculeCats([c]);return;}
     if(act){S.open[id]=!S.open[id];catEl.classList.toggle('open');return;}
   });
   $('mconf-yes').onclick=()=>confFin(true); $('mconf-no').onclick=()=>confFin(false);
@@ -3030,7 +3139,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 });
 
 // ════════ OBSERVATEUR AUTH ════════
-function demarrerAuto(){try{if(/[?&]demarrer=1/.test(location.search)){try{sessionStorage.setItem('lm_dem','1')}catch(_){}history.replaceState(null,'','/memoriser.html');}var go=false;try{go=sessionStorage.getItem('lm_dem')==='1';if(go)sessionStorage.removeItem('lm_dem');}catch(_){}if(!go)return;if(!allItems().length){S.offV={};S.selCats=PRE.map(function(c){return c.id;});}if(allItems().length>=2){S.soloCat=null;S.soloSec=null;startSession();return true;}}catch(e){}return false;}
+function demarrerAuto(){try{if(/[?&]demarrer=1/.test(location.search)){try{sessionStorage.setItem('lm_dem','1')}catch(_){}history.replaceState(null,'','/memoriser.html');}var go=false;try{go=sessionStorage.getItem('lm_dem')==='1';if(go)sessionStorage.removeItem('lm_dem');}catch(_){}if(!go)return;if(allItems().length>=2){finSolo();startSession();return true;}}catch(e){}return false;}
 /* ── FRANÇAIS SEUL ──
    Le site est en français seulement (Emmanuel : « retire tout ça, trad
    anglaise »). Une ancienne copie « anglaise » d'un nom de catégorie ou d'un
