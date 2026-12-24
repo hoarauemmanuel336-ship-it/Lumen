@@ -40,6 +40,9 @@ LE PAS À PAS
 
 
 LE TEXTE À COLLER
+Le même texte, avec les deux identifiants déjà en place, est dans le dépôt
+privé relais-images (outils/mentor/regles-firestore.txt) : les deux
+changent ensemble.
 ────────────────────────────────────────────────────────────────────
 rules_version = '2';
 service cloud.firestore {
