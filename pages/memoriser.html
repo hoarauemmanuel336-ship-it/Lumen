@@ -882,7 +882,7 @@ const S={
      pas dans le nuage : c'est un endroit où l'on est, pas une donnée. */
   mode:'b',
   uid:null,
-  recueils:{},      // id -> {nom, v:Set des coches, o:rang, m:la marque de ceux du mentor (true, « Le chemin » ; 'cote', « À côté »)}
+  recueils:{},      // id -> {nom, v:Set des coches, o:rang, m:la marque de ceux du mentor (true, « Le chemin » ; 'cote', « À côté »), pq:ses raisons (voir raisonDe)}
   recOn:[],         // les recueils choisis, un ou plusieurs
   progress:{}, step:0, customCats:[], baseEdits:{}, hidCats:[], trash:[], trashOpen:false, showAllCats:false,
   noteV:{},         // vId -> true quand la note d'un verset de base est ouverte (le temps de la visite)
@@ -1524,7 +1524,7 @@ function elementCat(cat){
         +['r','a','v'].map(k=>'<span class="dot '+k+(l===k?' act':'')+'" data-niv="'+k+'" data-nivid="'+vv.id+'" role="button" title="'+besc(t('rap_'+k))+'" aria-label="'+besc(t('rap_'+k))+'"></span>').join('')+'</span>'
         +(cat.base
           /* le verset de base se lit en entier, puis sa note : pourquoi l'apprendre */
-          ?'<div class="vnote"><p class="vnote-texte">'+besc(vv.fr.text)+'</p>'+(vv.note?'<p class="vnote-titre">Pourquoi l’apprendre</p><p class="vnote-pq">'+besc(vv.note).replace(/\*([^*]+)\*/g,'<i>$1</i>')+'</p>':'')/* *mot* : une translittération, en italique */+'</div></div>'
+          ?'<div class="vnote"><p class="vnote-texte">'+besc(vv.fr.text)+'</p>'+(n=>n?'<p class="vnote-titre">Pourquoi l’apprendre</p>'+(n.q?'<p class="pq-q">'+besc(n.q)+'</p>':'')+'<p class="vnote-pq">'+fmtNote(n.note)+'</p>':'')(raisonDe(vv)||(vv.note?{note:vv.note}:null))+'</div></div>'
           :'<span class="mov-v" data-movev="'+vv.id+'" title="'+('Déplacer dans…')+'">\u21C4</span>'
           +'<span class="del-v" data-delv="'+vv.id+'">×</span></div>');
     });
@@ -1798,7 +1798,7 @@ function renderQuestion(){
     b.style.animationDelay=(60+i*55)+'ms';
     b.dataset.oid=opt.id;
     const noms={r:t('rap_r'),a:t('rap_a'),v:t('rap_v')};
-    const oNotes=notesDe(opt), oI=rangPq(opt,oNotes,false);
+    const oNotes=notesDe(opt), oI=rangPq(opt,oNotes,false), aPq=oNotes.length>0;
     /* pas de pastilles sur la bonne réponse : on la note déjà en haut
        (Emmanuel : « on survole quand on veut, et on appuie sur le bouton
        quand on veut »). */
@@ -1806,11 +1806,11 @@ function renderQuestion(){
       /* le numéro d'un verset de base ouvre sa note « pourquoi l'apprendre »
          (voir basculePqOption) ; la bonne réponse l'a aussi, sinon un numéro
          inerte la trahirait */
-      +(opt.note
+      +(aPq
         ?'<span class="num a-pq" title="Pourquoi l’apprendre" aria-label="Pourquoi l’apprendre" aria-expanded="false"><span class="num-n">'+(i+1)+'</span>'+ICONE_PQ+'</span>'
         :'<span class="num">'+(i+1)+'</span>')
       +besc(q.qMode==='vr'?opt[l].ref:opt[l].text)
-      +(opt.note?'<span class="opt-pqw"><span class="opt-pqr"><span class="opt-pq">'+htmlPq(oNotes,oI)+'</span></span></span>':'');
+      +(aPq?'<span class="opt-pqw"><span class="opt-pqr"><span class="opt-pq">'+htmlPq(oNotes,oI)+'</span></span></span>':'');
     b.addEventListener('click',e=>{
       const d=e.target.closest&&e.target.closest('.odot');
       if(d){ e.preventDefault(); poseDepuisOption(opt.id,d.dataset.r); return; }
@@ -2592,8 +2592,23 @@ function rangePropositions(g,avant,focus){
    choisir un montre sa note, qui devient le point de départ du tour
    suivant. Le tour se garde sur l'appareil, verset par verset. */
 const ICONE_CHEV='<svg class="pq-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>';
+/* *mot* : une translittération, en italique */
 const fmtNote=n=>besc(n).replace(/\*([^*]+)\*/g,'<i>$1</i>');
+/* LA RAISON DU MENTOR. Quand un de ses recueils est choisi, ses versets
+   montrent, à la place de leur note, la question à laquelle ils répondent et
+   la raison pour laquelle il les fait apprendre (Emmanuel : « remplacer le
+   pourquoi apprendre par la raison pour laquelle tu me demandes
+   d'apprendre »). Elle vaut aussi pour un verset de « Mes versets », qui n'a
+   pas de note. Le mentor l'écrit dans le recueil, coche par coche (`pq`,
+   netlify/serveur/memoriser.js) ; sans elle, la note habituelle reste. */
+function raisonDe(it){
+  const on=S.soloRec?[S.soloRec]:S.recOn, rs=recListe().filter(r=>r.m&&r.pq&&on.includes(r.id)); if(!it||!rs.length)return null;
+  const l=(IDX_JUM||(IDX_JUM=indexJumeaux()))[cleVerset(it)]||[];
+  for(const r of rs)for(const x of l){const k=kv(x.cat,x.v),p=r.v.has(k)&&r.pq[k];if(p&&p.r)return {theme:'',note:p.r,q:p.q||''};}
+  return null;
+}
 function notesDe(it){
+  const du=raisonDe(it); if(du)return [du];
   if(!it||!it.note)return [];
   /* seules tournent les notes des thèmes où le verset est coché ; coché
      dans un seul thème, il garde la note de ce thème (Emmanuel) */
@@ -2622,7 +2637,7 @@ function htmlPq(notes,i){
   return '<span class="vnote-titre pq-tete"><span class="pq-lab">Pourquoi l’apprendre</span>'
     +(n.theme?' <span class="pq-th'+(plus?' pq-choix" role="button" tabindex="0" aria-expanded="false" title="Choisir la note d’un autre thème':'')+'">('+besc(n.theme)+(plus?ICONE_CHEV:'')+')</span>':'')+'</span>'
     +(plus?'<span class="pq-liste" hidden>'+notes.map((x,j)=>'<span class="pq-l'+(j===i?' on':'')+'" data-pqi="'+j+'" role="button" tabindex="0">'+besc(x.theme)+'</span>').join('')+'</span>':'')
-    +'<span class="vnote-pq">'+fmtNote(n.note)+'</span>';
+    +(n.q?'<span class="pq-q">'+besc(n.q)+'</span>':'')+'<span class="vnote-pq">'+fmtNote(n.note)+'</span>';
 }
 /* un geste dans une note : dérouler la liste des thèmes, ou en choisir un ;
    rend vrai quand le geste lui revenait */

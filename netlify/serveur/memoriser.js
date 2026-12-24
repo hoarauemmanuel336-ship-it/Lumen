@@ -130,6 +130,14 @@ const contient = (grand, petit) => { const g = bornes(grand), p = bornes(petit);
    « avec les deux cochés de base ») */
 const CHEMIN = { nom: 'Le chemin', m: true }, COTE = { nom: 'À côté', m: 'cote' };
 
+/* La raison du mentor : la question à laquelle un verset répond et pourquoi il
+   le fait apprendre. Elle se range dans son recueil, sous la clé de la coche
+   (`pq`), et la page la montre à la place de « Pourquoi l'apprendre »
+   (raisonDe). Elle part avec la coche. */
+const propre = t => typo(String(t || '').replace(/\s+/g, ' ').trim()).replace(/(\d)\u00a0:(?=\d)/g, '$1:');   /* « Marc 12:29 » reste collé */
+const aDire = (r, k) => (r.m && !(r.pq && r.pq[k]) ? ' ; sa question et sa raison restent à donner avec expliquer_versets' : '');
+const ote = (r, k) => { if (r.pq) delete r.pq[k]; return r.v.delete(k); };
+
 /* une coche se garde thème par thème */
 const cle = (c, v) => c.id + '|' + v.id;
 
@@ -249,18 +257,29 @@ export class Memoriser {
     const { ref } = await verset(reference, this.duSite), la = this.trouve(ref, categorie);
     if (!la.length) throw new Refus(`${ref} n’est pas dans Mémoriser${categorie ? ` sous « ${categorie} »` : ''} : l’ajouter avec ajouter_versets.`);
     const r = this.recueil(recueil, true), deja = la.find(([c, v]) => r.v.has(cle(c, v))), dit = v => (memeRef(v.ref, ref) ? ref : `${ref}, dans ${v.ref}`) + (v.texte ? ` (« ${v.texte} »)` : '');
-    if (deja) return `${dit(deja[1])} : déjà coché dans le recueil « ${r.nom} », sous ${this.lieu(deja[0])}`;
+    if (deja) return `${dit(deja[1])} : déjà coché dans le recueil « ${r.nom} », sous ${this.lieu(deja[0])}${aDire(r, cle(...deja))}`;
     r.v.add(cle(...la[0])); this.changes.add('meta/prefs');
-    return `${dit(la[0][1])} : coché dans le recueil « ${r.nom} », sous ${this.lieu(la[0][0])}`;
+    return `${dit(la[0][1])} : coché dans le recueil « ${r.nom} », sous ${this.lieu(la[0][0])}${aDire(r, cle(...la[0]))}`;
   }
   async decocher({ reference, categorie, recueil }) {
     /* sans nom, il quitte les deux recueils du mentor */
     const { ref } = await verset(reference, this.duSite), rs = recueil ? [this.existant(recueil)] : this.recueils.filter(x => x.m);
     if (!rs.length) this.existant();
     const noms = l => (l.length > 1 ? 'des recueils ' : 'du recueil ') + l.map(r => `« ${r.nom} »`).join(' et ');
-    const la = this.trouve(ref, categorie), de = rs.filter(r => la.filter(([c, v]) => r.v.delete(cle(c, v))).length);
+    const la = this.trouve(ref, categorie), de = rs.filter(r => la.filter(([c, v]) => ote(r, cle(c, v))).length);
     if (de.length) this.changes.add('meta/prefs');
     return `${ref} : ` + (de.length ? `décoché ${noms(de)}` : `n’était pas coché dans ${rs.map(r => `« ${r.nom} »`).join(' ni dans ')}`);
+  }
+  async expliquer({ reference, question, pourquoi, recueil }) {
+    const { ref } = await verset(reference, this.duSite), rs = recueil ? [this.existant(recueil)] : this.recueils.filter(x => x.m);
+    if (rs.some(r => !r.m)) throw new Refus(`« ${rs[0].nom} » est un recueil d’Emmanuel : la raison du mentor ne s’écrit que dans les siens.`);
+    const q = propre(question), t = propre(pourquoi);
+    if (!q || !t) throw new Refus(`${ref} : il faut la question à laquelle il répond et la raison de l’apprendre.`);
+    if (q.length > 120 || t.length > 300) throw new Refus(`${ref} : 120 caractères au plus pour la question, 300 pour la raison.`);
+    const la = this.trouve(ref), dans = rs.filter(r => la.filter(([c, v]) => r.v.has(cle(c, v)) && ((r.pq = r.pq || {})[cle(c, v)] = { q, r: t })).length);
+    if (!dans.length) throw new Refus(`${ref} n’est coché dans aucun recueil du mentor : le cocher d’abord.`);
+    this.changes.add('meta/prefs');
+    return `${ref} : dans ${dans.map(r => `« ${r.nom} »`).join(' et ')}, « ${q} » ${t}`;
   }
   async ajouter({ reference, categorie, section, texte: voulu, recueil }) {
     const { ref, texte: passage } = await verset(reference, this.duSite);
@@ -274,7 +293,7 @@ export class Memoriser {
     this.changes.add('categories/' + c.id);
     const r = this.recueil(recueil, true);
     r.v.add(cle(c, v)); this.changes.add('meta/prefs');
-    return `${ref} : ajouté dans ${this.lieu(c)} et coché dans le recueil « ${r.nom} », avec ce texte : « ${texte} »`;
+    return `${ref} : ajouté dans ${this.lieu(c)} et coché dans le recueil « ${r.nom} », avec ce texte : « ${texte} »${aDire(r, cle(c, v))}`;
   }
 
   /* ── Les catégories et les sections de « Mes versets » ── */
@@ -322,7 +341,7 @@ export class Memoriser {
     this.miennes = this.miennes.filter(x => x !== c);
     this.changes.delete(chemin); if (this.maj[chemin]) this.effaces.add(chemin);
     if (this.range[c.id]) { delete this.range[c.id]; this.changes.add('meta/sections'); }
-    for (const r of this.recueils) for (const v of c.versets) r.v.delete(cle(c, v));
+    for (const r of this.recueils) for (const v of c.versets) ote(r, cle(c, v));
     this.changes.add('meta/prefs');
     return `Catégorie « ${c.nom} » supprimée, avec ${c.versets.length ? 'ses versets : ' + c.versets.map(v => v.ref).join(', ') : 'aucun verset dedans'}`;
   }
@@ -372,7 +391,7 @@ export class Memoriser {
     if (d === c) return `${v.ref} : déjà dans ${this.lieu(c)}`;
     const ici = this.recueils.filter(r => r.v.delete(cle(c, v)));
     this.bruts[d.id].push(this.sort(c, v)); d.versets.push(v); this.touche(d);
-    for (const r of ici) r.v.add(cle(d, v));
+    for (const r of ici) { r.v.add(cle(d, v)); if (r.pq && r.pq[cle(c, v)]) { r.pq[cle(d, v)] = r.pq[cle(c, v)]; delete r.pq[cle(c, v)]; } }
     this.changes.add('meta/prefs');
     return `${v.ref} : déplacé de « ${c.nom} » à « ${d.nom} »`;
   }
@@ -428,14 +447,15 @@ export class Memoriser {
 
   /* Ce que l'IA lit : par défaut, les versets cochés dans un recueil, choisi ou
      non, et « Mes versets », avec le nom de leurs recueils. Un
-     verset coché donne son texte, celui qu'Emmanuel apprend et récite. */
+     verset coché donne son texte, celui qu'Emmanuel apprend et récite, et ceux
+     du mentor la raison qu'il en a donnée. */
   resume({ categorie, tout } = {}) {
     const rang = Object.fromEntries(this.sections.map(s => [s.id, s.name])), l = [];
         for (const c of this.toutes()) {
       const voulus = categorie ? (plat(c.nom) === plat(categorie) ? c.versets : []) : tout || !c.base ? c.versets : c.versets.filter(v => this.ou(c, v).length);
       if (!voulus.length && !(categorie && plat(c.nom) === plat(categorie)) && (c.base || categorie)) continue;
       const ou = c.base ? c.section : rang[this.range[c.id]];
-      l.push(`${c.nom} [${c.base ? 'versets de base' : 'Mes versets'}${ou ? ', ' + ou : ''}] : ` + (voulus.map(v => `${v.ref} (${this.ou(c, v).length ? 'coché dans ' + this.ou(c, v).map(r => `« ${r.nom} »`).join(' et ') : 'non coché'}, ${this.couleur(v.id)}${this.ou(c, v).length && v.texte ? `, texte : « ${v.texte} »` : ''})`).join(' ; ') || 'vide'));
+      l.push(`${c.nom} [${c.base ? 'versets de base' : 'Mes versets'}${ou ? ', ' + ou : ''}] : ` + (voulus.map(v => `${v.ref} (${this.ou(c, v).length ? 'coché dans ' + this.ou(c, v).map(r => `« ${r.nom} »`).join(' et ') : 'non coché'}, ${this.couleur(v.id)}${this.ou(c, v).length && v.texte ? `, texte : « ${v.texte} »` : ''}${this.ou(c, v).filter(r => r.m).map(r => { const p = r.pq && r.pq[cle(c, v)]; return p ? `, question : « ${p.q} », raison : ${p.r}` : ', sans raison du mentor'; }).join('')})`).join(' ; ') || 'vide'));
     }
     if (categorie && !l.length) throw new Refus(`Aucune catégorie « ${categorie} » dans Mémoriser.`);
     const recs = this.recueils.map(r => `« ${r.nom} » (${this.toutes().reduce((n, c) => n + c.versets.filter(v => r.v.has(cle(c, v))).length, 0)} versets${r.m === COTE.m ? ', du mentor, pour le sujet d’à côté' : r.m ? ', du mentor, pour le sujet principal' : ''}${this.choisis.includes(r.id) ? ', choisi en ce moment' : ''})`);

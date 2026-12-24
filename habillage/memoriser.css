@@ -935,6 +935,8 @@ html body .pq-l::before{content:'';position:absolute;inset:-5px -8px}
 html body .pq-l.on{color:var(--h-or)}
 @media (hover:hover) and (pointer:fine){html body .pq-l:hover{color:var(--h-or)}}
 html body .q-pq .vnote-pq{display:block}
+/* la question à laquelle répond un verset du mentor, au-dessus de sa raison */
+html body .pq-q{display:block;margin:0 0 6px;font-family:var(--h-ui);font-size:calc(17px*var(--lvz,1));font-weight:500;line-height:1.4;letter-spacing:normal;color:#fff}
 /* le voile de survol des résultats de recherche vient de commun.css ; ici,
    les couleurs restent les mêmes, la liste des thèmes ouverte ou non, et
    un nom de thème survolé se souligne */

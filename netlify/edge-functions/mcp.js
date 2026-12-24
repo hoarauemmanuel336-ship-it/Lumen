@@ -108,6 +108,10 @@ const OUTILS = [
     description: 'Coche des versets de Mémoriser dans un recueil, ou les en décoche. Sans autre précision, il coche dans « Le chemin », et décoche des deux recueils du mentor. Un verset passe de l’un à l’autre en le cochant dans le second et en le décochant du premier, chacun par son nom. Le verset doit déjà s’y trouver ; sinon, utiliser ajouter_versets. Ne change jamais une couleur.',
     inputSchema: { type: 'object', properties: { references: { type: 'array', items: REF, minItems: 1, maxItems: 20 }, cocher: { type: 'boolean', description: 'true pour cocher (par défaut), false pour décocher.' }, categorie: CAT, recueil: REC }, required: ['references'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
+  { name: 'expliquer_versets', title: 'Dire pourquoi apprendre un verset',
+    description: 'Donne à des versets cochés dans « Le chemin » ou « À côté » la question à laquelle ils répondent et la raison pour laquelle le mentor les fait apprendre. Mémoriser les montre à la place de la note habituelle « Pourquoi l’apprendre ». À appeler après avoir coché ou ajouté un verset dans ces recueils, et quand le tableau de bord change, avec les mêmes mots que lui. Remplace la raison précédente.',
+    inputSchema: { type: 'object', properties: { versets: { type: 'array', minItems: 1, maxItems: 20, items: { type: 'object', properties: { reference: REF, question: { type: 'string', description: 'La question à laquelle le verset répond, 90 caractères environ.' }, pourquoi: { type: 'string', description: 'Ce que le verset montre et devant qui il sert, 200 caractères environ.' } }, required: ['reference', 'question', 'pourquoi'] } }, recueil: { type: 'string', description: '« Le chemin » ou « À côté ». Facultatif : sans lui, celui des deux où le verset est coché.' } }, required: ['versets'] },
+    annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
   { name: 'gerer_recueils', title: 'Gérer les recueils',
     description: 'Crée, renomme, supprime ou choisit des recueils de Mémoriser. Choisir plusieurs recueils les réunit en une seule série. Supprimer un recueil garde ses versets et leurs couleurs, mais son choix de versets ne revient pas : seulement quand Emmanuel le demande.',
     inputSchema: { type: 'object', properties: { action: { type: 'string', enum: ['creer', 'renommer', 'supprimer', 'choisir'] },
@@ -135,6 +139,7 @@ async function outil(nom, a, uid, duSite) {
   const liste = x => { if (!Array.isArray(x) || !x.length || x.length > 20) throw new Refus('Il faut de un à vingt versets.'); return x; };
   if (nom === 'lire_memoriser') return (await Memoriser.ouvre(uid, duSite)).resume(a);
   if (nom === 'cocher_versets') return (await agir(uid, duSite, liste(a.references).map(reference => [a.cocher === false ? 'decocher' : 'cocher', { reference, categorie: a.categorie, recueil: a.recueil }]))).join('\n');
+  if (nom === 'expliquer_versets') return (await agir(uid, duSite, liste(a.versets).map(v => ['expliquer', { ...v, recueil: a.recueil }]))).join('\n');
   if (nom === 'gerer_recueils') {
     if (!['creer', 'renommer', 'supprimer', 'choisir'].includes(a.action)) throw new Refus('Action inconnue : creer, renommer, supprimer ou choisir.');
     if (a.action === 'renommer' && !a.recueil) throw new Refus('Il faut le nom du recueil à renommer.');
