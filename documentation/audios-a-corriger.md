@@ -1,12 +1,24 @@
 # Corrections des audios d'Étude à faire
 
-La relecture des cours, terminée le 26 décembre 2026, a relevé 52 phrases à reprendre dans les audios des vues d'ensemble. Elles attendent qu'Emmanuel décide de s'occuper des voix : rien ne se génère dans ElevenLabs avant son accord.
+La relecture des cours, terminée le 26 décembre 2026, a relevé 52 phrases à reprendre dans les audios des vues d'ensemble ; deux autres viennent des audios des thèmes 11 et 12, comparés le même jour aux cours corrigés. Elles attendent qu'Emmanuel décide de s'occuper des voix : rien ne se génère dans ElevenLabs avant son accord.
 
 Chaque phrase « Aujourd'hui » se trouve telle quelle dans `contenu/audios-textes/`. Une phrase de la première liste se corrige dans le texte **et** dans la voix (`documentation/diagrammes-videos.md`, « Un passage régénéré ») ; une phrase de la seconde se dit pareil et ne se corrige que dans le texte affiché. Une ligne se coche quand le texte et, s'il le faut, la voix sont en ligne ; le fichier disparaît quand tout est coché.
 
 Au même moment, les textes des audios s'accordent à la règle de `documentation/cours.md`, « Les mots écrits comme dans la Chérubin » (l'Alliance, la Loi, les Apôtres) : la voix n'y change rien.
 
-## À corriger dans le texte et dans la voix (41)
+## À corriger dans le texte et dans la voix (43)
+
+### `11-le-texte-les-langues-et-les-versions.txt`
+
+- [ ] Aujourd'hui : En 1943, le pape Pie XII a demandé aux savants catholiques de travailler sur eux, et il a encouragé les traductions qui en partent.
+  - Corrigé : En 1943, le pape Pie XII a demandé aux savants catholiques de travailler sur eux, et il a rappelé qu’on peut traduire directement à partir d’eux.
+  - Raison : L’encyclique recommande l’étude des textes originaux et dit que rien n’empêche de traduire sur eux ; le cours a été corrigé dans ce sens.
+
+### `12-interpreter-l-ecriture.txt`
+
+- [ ] Aujourd'hui : Au dernier moment, un ange arrête la main de son père, et l’enfant est sauvé.
+  - Corrigé : Au dernier moment, l’Ange du Seigneur arrête la main de son père, et l’enfant est sauvé.
+  - Raison : La Chérubin dit « l’Ange du Seigneur » (Genèse 22:11), et le cours aussi.
 
 ### `16-les-psaumes.txt`
 

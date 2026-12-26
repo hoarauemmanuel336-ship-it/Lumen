@@ -226,13 +226,155 @@
        "titre": "L’inspiration, la vérité et le canon",
        "diagramme": "11-l-inspiration-la-verite-et-le-canon.html",
        "video": null,
-       "desc": "Ce que veut dire « inspirée », la vérité de la Bible et la liste de ses livres."
+       "desc": "Ce que veut dire « inspirée », la vérité de la Bible et la liste de ses livres.",
+       "audio": {
+        "fichier": "11-l-inspiration-la-verite-et-le-canon.mp3",
+        "duree": 1819.17,
+        "empreinte": "4a80f466eb2e",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          69.57,
+          "Dieu parle par des hommes"
+         ],
+         [
+          175.45,
+          "Le souffle de Dieu"
+         ],
+         [
+          304.09,
+          "De vrais auteurs"
+         ],
+         [
+          452.09,
+          "Comme le Verbe fait chair"
+         ],
+         [
+          561.99,
+          "Jusqu’où va l’inspiration"
+         ],
+         [
+          660.07,
+          "Ce que la Bible affirme"
+         ],
+         [
+          773.21,
+          "La vérité pour notre salut"
+         ],
+         [
+          890.15,
+          "Quand une page résiste"
+         ],
+         [
+          1028.01,
+          "Toute la Bible mène au Christ"
+         ],
+         [
+          1108.13,
+          "Une bibliothèque de soixante-treize livres"
+         ],
+         [
+          1237.49,
+          "La liste de l’Ancien Testament"
+         ],
+         [
+          1316.01,
+          "La liste du Nouveau Testament"
+         ],
+         [
+          1451.65,
+          "Les livres deutérocanoniques"
+         ],
+         [
+          1632.37,
+          "Les apocryphes"
+         ],
+         [
+          1741.49,
+          "Synthèse"
+         ]
+        ]
+       }
       },
       {
        "titre": "Le texte, les langues et les versions",
        "diagramme": "11-le-texte-les-langues-et-les-versions.html",
        "video": null,
-       "desc": "Les langues de la Bible, ses manuscrits et ses traductions."
+       "desc": "Les langues de la Bible, ses manuscrits et ses traductions.",
+       "audio": {
+        "fichier": "11-le-texte-les-langues-et-les-versions.mp3",
+        "duree": 1701.69,
+        "empreinte": "3fa9958de6d8",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          69.45,
+          "Trois langues"
+         ],
+         [
+          129.33,
+          "L’hébreu"
+         ],
+         [
+          261.05,
+          "Le Nom de Dieu"
+         ],
+         [
+          353.63,
+          "L’araméen et le grec"
+         ],
+         [
+          481.27,
+          "De copie en copie"
+         ],
+         [
+          579.31,
+          "Des massorètes à la mer Morte"
+         ],
+         [
+          691.07,
+          "Les manuscrits du Nouveau Testament"
+         ],
+         [
+          794.95,
+          "Retrouver le texte"
+         ],
+         [
+          975.31,
+          "Peut-on s’y fier ?"
+         ],
+         [
+          1064.49,
+          "La Septante"
+         ],
+         [
+          1165.35,
+          "Des lettres pour chaque peuple"
+         ],
+         [
+          1251.81,
+          "Saint Jérôme et la Vulgate"
+         ],
+         [
+          1388.55,
+          "La Bible en français"
+         ],
+         [
+          1536.23,
+          "Lire une traduction"
+         ],
+         [
+          1631.21,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Pourquoi dit-on que la Bible est la Parole de Dieu ? Les deux vues montrent ce que sont l’inspiration, la vérité de l’Écriture et la liste de ses livres, puis le chemin du texte, de ses langues d’origine jusqu’à nos traductions."
@@ -245,7 +387,62 @@
        "titre": "Interpréter l’Écriture",
        "diagramme": "12-interpreter-l-ecriture.html",
        "video": null,
-       "desc": "Les sens de l’Écriture et les règles pour la lire juste."
+       "desc": "Les sens de l’Écriture et les règles pour la lire juste.",
+       "audio": {
+        "fichier": "12-interpreter-l-ecriture.mp3",
+        "duree": 1534.9,
+        "empreinte": "87974efe7dea",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          84.89,
+          "Une règle en deux mouvements"
+         ],
+         [
+          173.77,
+          "Ce que disent les mots"
+         ],
+         [
+          330.91,
+          "Les genres littéraires"
+         ],
+         [
+          515.03,
+          "Le métier des exégètes"
+         ],
+         [
+          644.49,
+          "Ce que disent les choses"
+         ],
+         [
+          792.23,
+          "Les figures du Christ"
+         ],
+         [
+          1009.97,
+          "La leçon d’Emmaüs"
+         ],
+         [
+          1098.93,
+          "Les Pères de l’Église"
+         ],
+         [
+          1234.19,
+          "Lire dans l’Église"
+         ],
+         [
+          1334.63,
+          "De l’autel à la prière"
+         ],
+         [
+          1463.81,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Lire la Bible demande une méthode. La vue fait voir les sens de l’Écriture et les règles que l’Église donne pour l’interpréter avec justesse."
