@@ -1,7 +1,7 @@
 {
  "01-la-revelation.html": {
-  "taille": 3283048,
-  "empreinte": "f4f2ce3fe64d87947c3859b5e73ec2243cda11e259d2cf4a164cf63ff8deafb5",
+  "taille": 3283054,
+  "empreinte": "7058cdd4dd33c313a711e5883a74d0fb5688c07f254ef4b99dd281040fbe380a",
   "cours": {
    "l": "Qu’est-ce que la Révélation",
    "c": "La connaissance naturelle de Dieu et ses limites",
@@ -25,7 +25,7 @@
  },
  "02-la-transmission-de-la-revelation.html": {
   "taille": 3380879,
-  "empreinte": "e17f6d0c7d6606342ba44d310ad1e60ed63b61e341fe69815b4e8c0ed3e46670",
+  "empreinte": "fe67178dd4f6c145b4f997f22d3c8564611100a0347435adda894de0fd33e5c5",
   "cours": {
    "l": "Le dépôt de la foi et la Tradition apostolique",
    "t": "La Tradition et les traditions",
@@ -49,7 +49,7 @@
  },
  "03-l-autorite-de-l-enseignement.html": {
   "taille": 3815796,
-  "empreinte": "f783f3e92dc471a81025c1fdfc04ab37dcb65089fae1210e90eaefef5f08d4af",
+  "empreinte": "a39110c6061d0c419e44b68b5a331d752bbf9e6155eff34bd816d7da84386aae",
   "cours": {
    "l": "Qui enseigne avec autorité",
    "d": "Le dogme et l’hérésie",
@@ -79,7 +79,7 @@
  },
  "04-la-foi.html": {
   "taille": 3756163,
-  "empreinte": "461f31a993ac612c6804b4e49342843a18fffdb014ded5e2c53f7772af87790b",
+  "empreinte": "0c3693314975fdaa40bf09107be051a3639dd49e185d63790e512cef9c35bcf5",
   "cours": {
    "l": "L’acte de foi",
    "v": "La vertu de foi et ses propriétés",
@@ -103,7 +103,7 @@
  },
  "05-les-symboles-de-foi.html": {
   "taille": 3178141,
-  "empreinte": "f3245f97aef4e894de906a1e84139232bce256fe2614986463b5aae90a01a2ce",
+  "empreinte": "d0bbaa74a03196708f476dd384e82e41950ff279b30526e0ec24a1fd6cbe2992",
   "cours": {
    "l": "Nature et origine des Symboles",
    "s": "Le Symbole des Apôtres",
@@ -123,7 +123,7 @@
  },
  "06-la-connaissance-et-la-logique.html": {
   "taille": 4627950,
-  "empreinte": "3e58e6f1a5a5c0c34706aa8e560bc31ddb314425f8493d851c0dd404927a740c",
+  "empreinte": "22cdf290c9a34faa5eb76d529e3d39b75d8333a397b88e0935084e3075494c51",
   "cours": {
    "l": "La philosophie servante de la foi",
    "v": "La vérité",
@@ -155,7 +155,7 @@
  },
  "07-l-etre-et-ses-principes.html": {
   "taille": 4542848,
-  "empreinte": "7dd7804c7c0548f09897a7e18f6a72223988186679e7f6595d00a942bd571d08",
+  "empreinte": "b158059de711efb790ea547389043693b2684eb18da71bd9bf57e80cc78ae5be",
   "cours": {
    "l": "La métaphysique, science de l’être",
    "a": "Acte et puissance",
@@ -185,7 +185,7 @@
  },
  "08-la-personne-humaine.html": {
   "taille": 3988092,
-  "empreinte": "cbdf7e628e6d386b57d0c9677432f2f0bcd9593f151e7d8001fd655c16ecbc95",
+  "empreinte": "7b8bd400963b2d7ab3d8fea459df20cefdbaf77563332123a0b39905b1eaf0bb",
   "cours": {
    "l": "L’âme et les degrés de vie",
    "a": "L’âme, forme du corps",
@@ -211,7 +211,7 @@
  },
  "09-dieu-connu-par-la-raison.html": {
   "taille": 4054445,
-  "empreinte": "82993e061d24a878b38424666a3cd3a37adf984311bddac2b5b582e8bce8a924",
+  "empreinte": "f6965b00398e39befbce60f8d1ca3abe1fb575c82b4f9c08ad4884e0972f1a83",
   "cours": {
    "l": "La théologie naturelle",
    "c": "Les cinq voies de saint Thomas",
@@ -237,7 +237,7 @@
  },
  "10-les-philosophes-et-la-foi.html": {
   "taille": 6219246,
-  "empreinte": "3680273b466c6f50459c5205f4bef214ab4c1736f20d544d080618f25423b8f2",
+  "empreinte": "2752bbead78b8e923e0d79819223805d05dd7f7f4031b18d9e1cf79fadacf0a7",
   "cours": {
    "l": "Les premiers philosophes et Socrate",
    "p": "Platon et le platonisme",
@@ -277,7 +277,7 @@
  },
  "100-la-theologie-pastorale.html": {
   "taille": 4186984,
-  "empreinte": "50c0376fbf681e60baf325858e025c2e8e2d4d2f73e77d04519ea203c5349a5d",
+  "empreinte": "167a52a47b7c8c52e463d43800342e999493639ea7d50dae40153822de6e5217",
   "cours": {
    "l": "Ce qu’est la théologie pastorale",
    "b": "Le Christ, Bon Pasteur",
@@ -301,7 +301,7 @@
  },
  "101-la-mission.html": {
   "taille": 4780496,
-  "empreinte": "d4a8fd9a2298a0e7decc1d305f6c86e62d296ba8fb429a0bf11ff480f497a3a7",
+  "empreinte": "a90ce3cb19b05b456a596e6901306970b0c63d823ac40ece5dbe59efe2095d3b",
   "cours": {
    "l": "L’envoi en mission",
    "t": "Le fondement trinitaire de la mission",
@@ -329,7 +329,7 @@
  },
  "102-l-apologetique.html": {
   "taille": 3516915,
-  "empreinte": "8792c08d975b686f01ebe04c30f29b49da9df3f54d346e9c65d9860dcc84f571",
+  "empreinte": "58ac9cf4b1e51c2abc1866f050130053e31e8267eff480178cdb032e58c5c268",
   "cours": {
    "l": "Ce qu’est l’apologétique",
    "d": "Les trois démonstrations",
@@ -348,8 +348,8 @@
   }
  },
  "103-l-oecumenisme.html": {
-  "taille": 4305688,
-  "empreinte": "076ac968e76672632fa0a62703e2b3a09b55818fcaec648c4695344e06a4fb15",
+  "taille": 4305697,
+  "empreinte": "83a39c885a0215d34a16d1023121975411c57f5073f38265c0c97a6d1688ee95",
   "cours": {
    "l": "Ce qu’est l’œcuménisme",
    "o": "Les Églises orthodoxes",
@@ -377,7 +377,7 @@
  },
  "104-le-dialogue-interreligieux.html": {
   "taille": 4705909,
-  "empreinte": "1f302adfda9ff69cbc409ebb6facfb54d1d41dd5697c2cc1661027a2e8a89167",
+  "empreinte": "50ad42cf23aa8cb246c689e881a74b302a19d7ba6ec7e87736d3ea2760be9063",
   "cours": {
    "l": "La déclaration Nostra aetate",
    "j": "Le judaïsme",
@@ -404,8 +404,8 @@
   }
  },
  "105-la-controverse.html": {
-  "taille": 9635469,
-  "empreinte": "3e386c7df72d132a442de869190db43da9f55d281d938f5d9f9bf5a8cedc574b",
+  "taille": 9635472,
+  "empreinte": "2a13843efc8aae3d8d37b0c145b1226d6b0104ba7d38b2096ecc3edf1068b234",
   "cours": {
    "l": "Ce qu’est la controverse",
    "m": "La méthode de la controverse",
@@ -453,7 +453,7 @@
  },
  "105-la-synthese.html": {
   "taille": 3315710,
-  "empreinte": "d1e2957981afc5a79a47ede608e4839a13af3e799ae0e86a59f1cb944919e3e6",
+  "empreinte": "6e73a7d3e60521e23cd9d6e86e78288f7af819493b191dde221794f7e10a2f7f",
   "cours": {
    "l": "La foi dans sa nature et dans ses causes",
    "h": "La hiérarchie des vérités et le centre de la foi",
@@ -473,7 +473,7 @@
  },
  "11-inspiration-verite-et-canon.html": {
   "taille": 4030169,
-  "empreinte": "d9e2b61015947bf0a1deda5d6efe61bb18d6075a933e9f5600fa507aaa6de331",
+  "empreinte": "2003c9efe984b28625a7c1363845068964bffcb19811f6380db5ff9e647c59db",
   "cours": {
    "l": "L’inspiration de l’Écriture",
    "v": "La vérité de l’Écriture",
@@ -500,8 +500,8 @@
   }
  },
  "12-interpreter-l-ecriture.html": {
-  "taille": 4275229,
-  "empreinte": "3dd0a11952b92096fc60697e10065eff746cfbe51f7e8a1cd8df1ab75dc00b6f",
+  "taille": 4275274,
+  "empreinte": "5cce210cc03c88e88c55fd8766eddebb0a25f87f0938f83a74d2ed7d59d27b86",
   "cours": {
    "l": "Le sens littéral",
    "s": "Les sens spirituels",
@@ -528,8 +528,8 @@
   }
  },
  "13-l-histoire-d-israel.html": {
-  "taille": 5339514,
-  "empreinte": "16bd91a9bcdff59d19257628cdd55dc7ec44b0e29dc7f858dd02d59975bd780b",
+  "taille": 5339612,
+  "empreinte": "4a2266bb60a3a861d0b3900c81774d3c646b9594dfe53742a285ae0cb7aac74c",
   "cours": {
    "l": "Les sources de l’histoire d’Israël",
    "p": "Les patriarches",
@@ -558,8 +558,8 @@
   }
  },
  "14-le-pentateuque.html": {
-  "taille": 4779847,
-  "empreinte": "478f8122c2e7fde1e594ca651a73bd27dbf3450cf62b0b3582423315fd36afbf",
+  "taille": 4779856,
+  "empreinte": "2f3b3445e97c3d4d14189f8af4e522a359b9fb294e5751d194a2c87ce4ff01eb",
   "cours": {
    "l": "Le Pentateuque, un ensemble",
    "g": "Genèse 1-11 : les origines",
@@ -582,8 +582,8 @@
   }
  },
  "15-les-livres-historiques.html": {
-  "taille": 6423167,
-  "empreinte": "367f13565387188b0a749bc794a1c7c71013ddcf11aa913264ec9c09293e9024",
+  "taille": 6423179,
+  "empreinte": "fa2afe29e4d08271f2c2e669aaa4b7dab8b86d33eb29ec936237c4a6997f5e73",
   "cours": {
    "l": "Les livres historiques, un ensemble",
    "j": "Le livre de Josué",
@@ -616,8 +616,8 @@
   }
  },
  "16-les-livres-sapientiaux-et-poetiques.html": {
-  "taille": 4913365,
-  "empreinte": "8f0627bd8baa7d9bcfb87fa2693e781775b36aad83ef7b0829492616268b9786",
+  "taille": 4913368,
+  "empreinte": "4cf9b6ab00f0a2311e89e40678ee17d3a5212dde98731632e0929dc2a66e9553",
   "cours": {
    "l": "La sagesse biblique",
    "j": "Le livre de Job",
@@ -643,7 +643,7 @@
  },
  "17-les-prophetes.html": {
   "taille": 8479374,
-  "empreinte": "acefa1357358a419d41503410d3b650434b4ea77dd619ac6374098759c9fb9ef",
+  "empreinte": "62b90604abbd4653fc4a7d60545b79fa0acc29081bd6aa09128c95c15a05285d",
   "cours": {
    "l": "Le prophétisme biblique",
    "i": "Isaïe 1-39 : le prophète de Jérusalem",
@@ -695,7 +695,7 @@
  },
  "18-les-evangiles.html": {
   "taille": 4900673,
-  "empreinte": "85d7c6f53cbef2d618cdd78786007e63d48604831e60bd105d844171cdc7296e",
+  "empreinte": "ae882dee3fb85b3d85083c959b7c7e745dff064649bbe01f2a2b3a13a2b66d34",
   "cours": {
    "l": "La formation des Évangiles",
    "q": "La question synoptique",
@@ -717,7 +717,7 @@
  },
  "19-les-actes-et-saint-paul.html": {
   "taille": 6737029,
-  "empreinte": "9212eb21fbb4ba021811006a59fc594d193a7139cba8362890c7664e99feea82",
+  "empreinte": "82b1a565ac8a32b2a2ab9f371f26c7181f16ccd880bb8cedc3c9855e8ed71574",
   "cours": {
    "l": "Les Actes des Apôtres",
    "v": "La vie et les voyages de saint Paul",
@@ -751,7 +751,7 @@
  },
  "20-hebreux-les-epitres-catholiques-et-l-apocalypse.html": {
   "taille": 4350801,
-  "empreinte": "1a5164bc777a24a4982eddf656ed2c1d93dffdf3715a967898dcd3ee56cc4104",
+  "empreinte": "0da053800f2a73adc0824a4ca2d9a0d566612d40439adf8640a8e7bd3ae748ab",
   "cours": {
    "l": "L’épître aux Hébreux",
    "e": "L’épître de Jacques",
@@ -772,10 +772,10 @@
   }
  },
  "21-les-grands-themes-de-l-ecriture.html": {
-  "taille": 4578298,
-  "empreinte": "94699d0e2e49ccb2feb0259e5a0b5e8d729bed0424fcd82daca4faa0dd10161a",
+  "taille": 4578376,
+  "empreinte": "811f0fa386682a54e335a250aed1beb170fc1e801221b68fe78156ac909363ff",
   "cours": {
-   "l": "Les alliances",
+   "l": "Les Alliances",
    "a": "Les annonces messianiques",
    "r": "Le Royaume de Dieu dans l’Écriture",
    "t": "Le Temple et la présence de Dieu",
@@ -799,7 +799,7 @@
  },
  "22-la-patristique.html": {
   "taille": 3638017,
-  "empreinte": "7ac21e62e47566208f8a094c65c2c8f44d2c2f4a878d8c1734f418cff0dc7bf9",
+  "empreinte": "adea45af29bfc5e2f251d727b3bde0f32e2311640f90bc394667d2629f5d23e8",
   "cours": {
    "l": "Qu’est-ce qu’un Père de l’Église",
    "p": "Pères, docteurs et écrivains ecclésiastiques",
@@ -823,7 +823,7 @@
  },
  "23-les-premiers-temoins.html": {
   "taille": 6779850,
-  "empreinte": "bc94efad493ad6585f576e0e09210268a8bf28ba57b00611e6049fe6abd5470a",
+  "empreinte": "329d2354454fe85cc532fa9589eb51265864a9ceae9ef10bcd557bf88dcdfa1d",
   "cours": {
    "l": "La Didachè",
    "c": "Clément de Rome",
@@ -869,7 +869,7 @@
  },
  "24-les-peres-d-orient.html": {
   "taille": 4733348,
-  "empreinte": "0a78dd88581b8ed35bcacf305c519f4de5b03c96cef6ae60a54df00ed3b3d65a",
+  "empreinte": "f9294391243011cd621986fc142a690fe1e95a9b235ea4458a8380b2e8a48e81",
   "cours": {
    "l": "Athanase d’Alexandrie",
    "e": "Eusèbe de Césarée",
@@ -901,7 +901,7 @@
  },
  "25-les-peres-d-occident.html": {
   "taille": 4202589,
-  "empreinte": "80ca588f025906fa1f34f54dfc62de9bf7b80c383d08e5eb85a55ba013008f7f",
+  "empreinte": "1693bed8f3066f9c2d112a986dfc0ee80c1611e19bf24faac7d5466693a410e1",
   "cours": {
    "l": "Hilaire de Poitiers",
    "a": "Ambroise de Milan",
@@ -929,7 +929,7 @@
  },
  "26-saint-augustin.html": {
   "taille": 4644647,
-  "empreinte": "902587a2baac09170a79bcefffc9e9f4fb0c4591a1b09773788929472947015d",
+  "empreinte": "8b66bf5c6869d89a2d539ae96457f1254a04958135ff9d70c4a1793a240eac2b",
   "cours": {
    "l": "La jeunesse et la conversion d’Augustin",
    "a": "Augustin, prêtre et évêque d’Hippone",
@@ -959,7 +959,7 @@
  },
  "27-l-eglise-des-premiers-siecles.html": {
   "taille": 4144598,
-  "empreinte": "f63aca3f24b024d049fd4ec5c95a5a6b10182b92035715758c10d6f08f83d3ca",
+  "empreinte": "ff39b76fb92a0b9d77051055608d04480863bba4fd0330e3ba5ee4601da4fe48",
   "cours": {
    "l": "La communauté de Jérusalem",
    "a": "L’assemblée de Jérusalem",
@@ -985,7 +985,7 @@
  },
  "28-les-conciles-de-l-eglise-indivise.html": {
   "taille": 3688409,
-  "empreinte": "37b2cb5395010df87eb353b7708511d5ad9565a92f1e9189dda8ba6f17db105c",
+  "empreinte": "545a8729e66544cf5019278cf7d88822f0d55db1178b6866b1486b7900d86ef5",
   "cours": {
    "l": "Qu’est-ce qu’un concile œcuménique",
    "c": "Le concile de Nicée I (325)",
@@ -1009,7 +1009,7 @@
  },
  "29-le-haut-moyen-age.html": {
   "taille": 3790980,
-  "empreinte": "e3ad9e97d8986b9c7635673b9f6a61d5c9bcab8c06ad2bbd2c865aaf0a47f95e",
+  "empreinte": "27a4d1c899c72dddb329f6c1eb9ff771b602bc8acaadf5264a3b3a625ec4a38f",
   "cours": {
    "l": "La fin de l’Empire d’Occident",
    "c": "La conversion des peuples d’Occident",
@@ -1033,7 +1033,7 @@
  },
  "30-le-moyen-age-central-et-tardif.html": {
   "taille": 5959876,
-  "empreinte": "6a4d08edbc86bace1a27f780b06c6b038b2c48d16887bf92dd0fa45408886860",
+  "empreinte": "781a784c6553ac789da587af231a9ef3b8c563a0b88659c666e21c43c6f2df80",
   "cours": {
    "l": "La réforme grégorienne",
    "p": "La papauté à son sommet : d’Innocent III à Boniface VIII",
@@ -1071,7 +1071,7 @@
  },
  "31-la-reforme-et-le-concile-de-trente.html": {
   "taille": 5149938,
-  "empreinte": "ccb14928f7713c66a3e4d543443d53f233e734ab19b77a71517734b5dbf8476c",
+  "empreinte": "0b80357eb2903e1ddb3079d7cb469f9b3fe3b7f1e4f3e27fa77b982fa27acb8a",
   "cours": {
    "l": "Les causes de la Réforme",
    "u": "Luther",
@@ -1103,7 +1103,7 @@
  },
  "32-l-eglise-a-l-epoque-moderne.html": {
   "taille": 4523043,
-  "empreinte": "d66e430ea659485704b7ac63d24114b0409179ed224fd1eedaca08d7e39d3951",
+  "empreinte": "72ec1567604361b60ab1263038ae7fe4e75136659c8f24c3cd372f9eb0a808c9",
   "cours": {
    "l": "L’élan missionnaire",
    "q": "La querelle des rites",
@@ -1131,7 +1131,7 @@
  },
  "33-l-eglise-contemporaine.html": {
   "taille": 4641510,
-  "empreinte": "efb3f5c9bb171ecb931c1d8c7ea1a2e11ee1f42998ce47095d250ad1ae6076c2",
+  "empreinte": "1632d82af08c830fb5df103444b4896f51c379da61d20c05364e8204d5e4e15d",
   "cours": {
    "l": "Léon XIII",
    "s": "Saint Pie X",
@@ -1160,8 +1160,8 @@
   }
  },
  "34-le-dieu-unique.html": {
-  "taille": 5517342,
-  "empreinte": "dedd84598cfe7cc4d83dc226f18656376d29f6b35a37b4e9d86fea2b62455798",
+  "taille": 5517351,
+  "empreinte": "d16725124480cf585c4a8489e8e349df744e2885df5e88bc44472e2b1d1bdc67",
   "cours": {
    "l": "Le monothéisme biblique",
    "n": "Le Nom révélé",
@@ -1189,7 +1189,7 @@
  },
  "35-la-trinite-revelee.html": {
   "taille": 3680405,
-  "empreinte": "9863d0c34e821f70eff6b50fe662279924b8da2f7053aff19a4743c6409616ac",
+  "empreinte": "2f8396b6edf6bc9f1f32fcc59f1fc05252323b844629764c11a6eb4f88a0b9d4",
   "cours": {
    "l": "Un mystère connu par la seule Révélation",
    "a": "Les annonces de la Trinité dans l’Ancien Testament",
@@ -1209,7 +1209,7 @@
  },
  "36-le-dogme-trinitaire.html": {
   "taille": 5529017,
-  "empreinte": "cddae48b107cc2b7bf5488d450d6091c72ffeb00888ec4e90a49ca5006ed4f99",
+  "empreinte": "26fbc66fa4762f29bc4b15c0f273679e787fe722d55be35c13542f2f7e6d1c60",
   "cours": {
    "l": "La formulation historique du dogme",
    "v": "Le vocabulaire trinitaire",
@@ -1241,7 +1241,7 @@
  },
  "37-la-trinite-a-l-oeuvre.html": {
   "taille": 3074659,
-  "empreinte": "50ae0e646ab5481aa0b1a344f94559b3c21ab08a58a42f748d33ac45fd60ba2e",
+  "empreinte": "165c85f620c82bf6cd90f183aa4e69d79cb70436e5ef6d23b1323d612d55f7b5",
   "cours": {
    "l": "Trinité immanente et Trinité économique",
    "m": "Les missions divines",
@@ -1259,7 +1259,7 @@
  },
  "38-la-creation.html": {
   "taille": 4363326,
-  "empreinte": "e1a6eb51526b5902afa6426e8a3c050a42590d880ac39ef97cda90d0372d9724",
+  "empreinte": "225747f31914b5afdcb191373cec792141ac0b77f496001f74859ebe1fefac03",
   "cours": {
    "l": "La création ex nihilo",
    "t": "La création, œuvre de la Trinité",
@@ -1282,8 +1282,8 @@
   }
  },
  "39-les-anges-et-les-demons.html": {
-  "taille": 4223314,
-  "empreinte": "fe4f42af4b867ffc5e62fa84574fed31ac290bb673fd0ec43c03237138926037",
+  "taille": 4223341,
+  "empreinte": "02773dc6b84eedca031e7a54d43def27e55627a2c12f35eb3e0c5f1575fba763",
   "cours": {
    "l": "L’existence et la nature des anges",
    "h": "Les hiérarchies angéliques",
@@ -1305,7 +1305,7 @@
  },
  "40-l-homme-image-de-dieu.html": {
   "taille": 3599694,
-  "empreinte": "907453ddc81013d80a0663ad0c9d356c9179deed1cd023b21a7d7fd385c875dd",
+  "empreinte": "57fcf8439142c972ea9f1aa123768c0720c6ff7aa994b1e57f7cc238ad9673cd",
   "cours": {
    "l": "Image et ressemblance de Dieu",
    "a": "L’unité de l’âme et du corps",
@@ -1325,7 +1325,7 @@
  },
  "41-le-peche-originel.html": {
   "taille": 4261427,
-  "empreinte": "c01be38defe870404333273377b036a899e7afe7fe2f81e969fdef492bfcfa18",
+  "empreinte": "3415ac4fb5f85659ed50536edc6a4b535401b93e90760c75019639a36e890754",
   "cours": {
    "l": "Le récit de la chute",
    "n": "La nature du premier péché",
@@ -1349,7 +1349,7 @@
  },
  "42-le-mystere-du-mal.html": {
   "taille": 3423691,
-  "empreinte": "837610d33246ac1016b28787a63c4dd7d420ea8ebf2fa978734bafa0f47e331c",
+  "empreinte": "1bbf587da2e55eed7fff54bc08c525d8e634743c12571be3daa9d329b9778819",
   "cours": {
    "l": "L’objection du mal",
    "p": "Le mal comme privation",
@@ -1369,7 +1369,7 @@
  },
  "43-jesus-dans-l-histoire-et-ses-titres.html": {
   "taille": 3399967,
-  "empreinte": "d948fbbf8b411537637ca3883038a69f4a5d1363d2115df4f3ebe70bdaf06ef7",
+  "empreinte": "5389c8c27052e38f48cee00a0ea426cfd51f329c0720b74235b6f6a3d807c79c",
   "cours": {
    "l": "Jésus dans les sources non chrétiennes",
    "c": "Jésus dans les sources chrétiennes",
@@ -1393,7 +1393,7 @@
  },
  "44-l-incarnation.html": {
   "taille": 2783325,
-  "empreinte": "ee49e5c824003ef0872053def04c4c824f566225e26f8bde2e6d5e23b2ed768e",
+  "empreinte": "8efdc69f9596cb1f9fab8fce336d5ce3c2caa98797a25b6b52d7ef3d763f7076",
   "cours": {
    "l": "Le prologue de Jean",
    "r": "Les raisons de l’Incarnation",
@@ -1411,7 +1411,7 @@
  },
  "45-le-dogme-christologique.html": {
   "taille": 3652947,
-  "empreinte": "36a71466e0abbfaf80fa311c12c451cdd4cab1e15193128396ba99c0037e8ccd",
+  "empreinte": "7f9555736b43b256827fd5fe8e20e4791b951ea19e0f0df13a63889220317f39",
   "cours": {
    "l": "Les hérésies christologiques",
    "c": "La définition de Chalcédoine",
@@ -1436,8 +1436,8 @@
   }
  },
  "46-les-mysteres-de-l-enfance-et-de-la-vie-cachee.html": {
-  "taille": 3651108,
-  "empreinte": "da7f09b41d54918c87374579175c03c1188367dfd171bf60b8ea4ee8694f73bf",
+  "taille": 3651129,
+  "empreinte": "9a412a250c7c8eefa9bc428daa3b1519016156fe506976be13ec1ddb320956f0",
   "cours": {
    "l": "Pourquoi toute la vie du Christ est mystère",
    "p": "Jean-Baptiste, le Précurseur",
@@ -1463,7 +1463,7 @@
  },
  "47-le-ministere-public.html": {
   "taille": 6461529,
-  "empreinte": "f89ec766247153424eef8837aebeb5b913426c688cdce020a813c04b4c879abd",
+  "empreinte": "1fd04e95ec71cf8c58e2544f84bcc28ee1e207cb37626c4c39c5f25043198b90",
   "cours": {
    "l": "Le baptême de Jésus",
    "t": "Les tentations au désert",
@@ -1507,7 +1507,7 @@
  },
  "48-la-passion.html": {
   "taille": 3534967,
-  "empreinte": "702e9eb43fadb7742976e604d4ed53cf743325a2320cf1807e3f122a4addff83",
+  "empreinte": "b5e0a585bd551092c0e3a061f19c2154cbb10a83abb3743ccc922600abf385df",
   "cours": {
    "l": "Le complot et la trahison",
    "c": "La Dernière Cène",
@@ -1529,7 +1529,7 @@
  },
  "49-la-redemption.html": {
   "taille": 3922476,
-  "empreinte": "82dec9e6d8dfcd035f206e375a0af44fbae44d1b9c401cf8bca4a60bcb09f10d",
+  "empreinte": "1538b992aa9fe1b9da3c6e371cf9e718825710dd20ff61fa529192de397c82ba",
   "cours": {
    "l": "Le sacrifice de la Croix",
    "v": "Les mots du salut",
@@ -1557,7 +1557,7 @@
  },
  "50-la-resurrection-et-la-gloire.html": {
   "taille": 3662010,
-  "empreinte": "e591b8d6575bd190de903f91659239cabf8edfca80cdc61da0848f85fbc8828f",
+  "empreinte": "a490351ac3f69d9745ad001dc58015ee835cd8b767eac7742046e8a569faeb21",
   "cours": {
    "l": "La mise au tombeau",
    "d": "La descente aux enfers",
@@ -1581,7 +1581,7 @@
  },
  "51-l-esprit-saint.html": {
   "taille": 3919687,
-  "empreinte": "50edaa01ad4aea63fd9b989b602b2e92f4dcc46a520d0317082d263e480af035",
+  "empreinte": "a0f37ee9430b1db77e6147ba4c042443b3624eec7fc7ad336d889abf5cdd3e29",
   "cours": {
    "l": "Les noms de l’Esprit Saint",
    "s": "Les symboles de l’Esprit Saint",
@@ -1609,7 +1609,7 @@
  },
  "52-la-grace.html": {
   "taille": 3881366,
-  "empreinte": "667356a25631fea5998ee2b05f1ae90aadfda0fb9815512777157f0c043ec833",
+  "empreinte": "bbfeef5dfbe0f28aabf62c89cd2b3aae1fa6e90b9770dcde14d6b23ac4dc047a",
   "cours": {
    "l": "La notion de grâce et l’ordre surnaturel",
    "n": "Nature et grâce",
@@ -1636,8 +1636,8 @@
   }
  },
  "53-la-justification-et-le-merite.html": {
-  "taille": 3248961,
-  "empreinte": "8a2c764a30f21dc443151a8c1fd959d200e042b3536c4c4c7d34cf7e9003fd96",
+  "taille": 3248964,
+  "empreinte": "2affee697b64c528cf5d7e186d3e6982bd95f2b1e2efe8cc4ac49dae2f25443d",
   "cours": {
    "l": "La justification selon le concile de Trente",
    "p": "La préparation à la justification",
@@ -1659,7 +1659,7 @@
  },
  "54-le-mystere-de-l-eglise.html": {
   "taille": 3560334,
-  "empreinte": "8d1cef2da28e6db321425ea9fe64833a08112420ac7e05834a275a260a386c42",
+  "empreinte": "0dddf5b0110b0bf560ea72e7dc747d5566d836af3e00622a48ec4f33dc700bed",
   "cours": {
    "l": "Le mot Église et le dessein de Dieu",
    "i": "Les images bibliques de l’Église",
@@ -1681,7 +1681,7 @@
  },
  "55-les-notes-de-l-eglise.html": {
   "taille": 3177977,
-  "empreinte": "b78c00f84a440f009e40ab45d668b70a28eb66ce13a30c0de442f571ada24807",
+  "empreinte": "f1e34aacb152f4d79818995eedbf5523561167653018ac690f22c0dec60d4743",
   "cours": {
    "l": "Les notes de l’Église",
    "u": "L’unité de l’Église",
@@ -1701,7 +1701,7 @@
  },
  "56-la-constitution-hierarchique-de-l-eglise.html": {
   "taille": 3859903,
-  "empreinte": "e2e024e7bb45701d4da2afa60aff77b21bdc8eb1fbb0420ee4e3271c47740440",
+  "empreinte": "416781fa49419461dc520890864e8bbd9353182b589e717632600188456a9b70",
   "cours": {
    "l": "Les Douze et la succession apostolique",
    "p": "La primauté de Pierre",
@@ -1725,7 +1725,7 @@
  },
  "57-laics-et-vie-consacree.html": {
   "taille": 3282948,
-  "empreinte": "7440f758dea01631cca4aa33fed25680d01e80f674e2b1db9b8a46666ca19ad4",
+  "empreinte": "bea78fc884645301efa50b9212249a52ef6bd7ab31fbb2e12ffcab645b6a330c",
   "cours": {
    "l": "Les fidèles du Christ et leurs états de vie",
    "s": "Sacerdoce commun et sacerdoce ministériel",
@@ -1745,7 +1745,7 @@
  },
  "58-l-eglise-et-le-salut.html": {
   "taille": 3530668,
-  "empreinte": "a32bbe1b0a82ef68626cbe380205e4bdbb82a577c72a873e5bc2f96e0accf369",
+  "empreinte": "66ebd06024b09d6171ce94d47609f93eb2170cf66427997fb499746839cfa79f",
   "cours": {
    "l": "« Hors de l’Église, point de salut »",
    "a": "L’appartenance à l’Église",
@@ -1766,8 +1766,8 @@
   }
  },
  "59-la-communion-des-saints-et-le-culte-des-saints.html": {
-  "taille": 3510487,
-  "empreinte": "cb0bab7f067b0a8a7d5e78162903aedace334244840d9ff1b866be2d36ee8011",
+  "taille": 3510505,
+  "empreinte": "4f0fad38aa7f3f9446536c79ecec5f9870c34c11d7f3bcd152450c6e22d1e7c4",
   "cours": {
    "l": "La communion des saints",
    "d": "Latrie, dulie, hyperdulie",
@@ -1788,8 +1788,8 @@
   }
  },
  "60-marie-mere-de-dieu.html": {
-  "taille": 2989030,
-  "empreinte": "de53428ed4c68e616afdd2dfe65a97cdcd3fbede704310ffba9f8022591cb315",
+  "taille": 2989099,
+  "empreinte": "d6d9559ede61b1e9d0f2f16f63a4105468ccfa2a1a0281c49488bb135746388e",
   "cours": {
    "l": "Marie dans l’Écriture",
    "a": "L’Annonciation",
@@ -1806,8 +1806,8 @@
   }
  },
  "61-immaculee-conception-et-assomption.html": {
-  "taille": 3224041,
-  "empreinte": "f264ff180b3ead29f0bd246f0827a241caba998d7be325355de54cbca9adb826",
+  "taille": 3224053,
+  "empreinte": "c891dffe3017041f458d9b51c36c733134b111864d9f0af59301d9abb53b71ee",
   "cours": {
    "l": "Marie, nouvelle Ève",
    "i": "L’Immaculée Conception",
@@ -1826,8 +1826,8 @@
   }
  },
  "62-marie-dans-l-eglise.html": {
-  "taille": 3999223,
-  "empreinte": "a9854d8272dd5851888fe83d9645fdd60663df1c70cce9da07255b4ef1f6caec",
+  "taille": 3999280,
+  "empreinte": "de9c729777b04c8890d5ed62b0f589dfe6cc63ce7e677193ea170acbe0de6132",
   "cours": {
    "l": "Marie, Mère et figure de l’Église",
    "c": "Coopération au salut et médiation maternelle",
@@ -1853,7 +1853,7 @@
  },
  "63-qu-est-ce-que-la-liturgie.html": {
   "taille": 5085863,
-  "empreinte": "8365e18a1c240555151cc729a9525674c0067aaa9f7b16a6809bd77375e14c09",
+  "empreinte": "e0cbe1d6708505f92fb00dc1d9bce036a081a35d1e4e5aff7743122874e620b6",
   "cours": {
    "l": "Le mot et la notion de liturgie",
    "u": "La liturgie, œuvre du Christ et de l’Église",
@@ -1889,7 +1889,7 @@
  },
  "64-la-messe.html": {
   "taille": 4153240,
-  "empreinte": "e84d727b6293008aea0673384a0bc91d158611f688492e89eb08ab2650c88c6c",
+  "empreinte": "6c770f8a50c99bcee82ed3fe8cba49e15dd7c09a80e6babe8212688ac3ca3ac7",
   "cours": {
    "l": "L’histoire de la messe",
    "r": "Les rites d’ouverture",
@@ -1917,7 +1917,7 @@
  },
  "65-le-temps-liturgique.html": {
   "taille": 4868611,
-  "empreinte": "8bf95cabc5dcc23de4ec7961d50ef57088eb157be766f74e4cb8dac628f743de",
+  "empreinte": "c34073539bd07cea6a5426ae5a10826ccde85cf9bc85c77a00929732296eadee",
   "cours": {
    "l": "Le dimanche",
    "a": "L’Avent",
@@ -1951,7 +1951,7 @@
  },
  "66-les-rites-les-sacramentaux-et-la-piete.html": {
   "taille": 3324792,
-  "empreinte": "8da53966d7e90ae5c07b840a2c8466e8c786925042b1d47d2cacc851d9294739",
+  "empreinte": "18594452d66b30ce5ae45de6eaf200d35dae042d415716621bc3c4da18ac7031",
   "cours": {
    "l": "Unité de la foi et diversité des rites",
    "r": "Les rites latins",
@@ -1971,7 +1971,7 @@
  },
  "67-les-sacrements-en-general.html": {
   "taille": 3594898,
-  "empreinte": "b74d02e87f196dd920509ab4c1a15172a3cd8c433b446012bcff6a405514c747",
+  "empreinte": "2838ba38464a32fe4c3fa68eed4dc37d90cbc428fc79fc02549512b1573c5f26",
   "cours": {
    "l": "Le mot et la définition du sacrement",
    "s": "Le signe efficace de la grâce",
@@ -1995,7 +1995,7 @@
  },
  "68-le-bapteme.html": {
   "taille": 3756989,
-  "empreinte": "1415effaf12f58b10262fbae41d83ccfb02cddff3f79e6c14c32d8dfa642e65a",
+  "empreinte": "d886c1419ad3da1a767478c6646080857eb0ea1f9b08d0085232774a3d321471",
   "cours": {
    "l": "Préfigurations et institution du baptême",
    "m": "Matière, forme et ministre du baptême",
@@ -2019,7 +2019,7 @@
  },
  "69-la-confirmation.html": {
   "taille": 2880031,
-  "empreinte": "8f1a72023669c116582e068d14320a4fedf88299078dca8596cf41301738abdb",
+  "empreinte": "f436d004d81de0b5146d96e19e891bd729aef490574d39079f69b70039322b70",
   "cours": {
    "l": "L’institution de la confirmation",
    "r": "Le rite de la confirmation et le saint chrême",
@@ -2037,7 +2037,7 @@
  },
  "70-l-eucharistie.html": {
   "taille": 4401385,
-  "empreinte": "cb8d2a10abc26c4e92352022f32eaecd39536bbe1f7f2014a9d2bc14d4cf733c",
+  "empreinte": "851046fddba3ea8360387a9ee80fb1538ce0ed43b256a2f7c744506ee521caa5",
   "cours": {
    "l": "Les noms de l’eucharistie",
    "f": "Les figures de l’eucharistie",
@@ -2065,7 +2065,7 @@
  },
  "71-la-penitence.html": {
   "taille": 3782142,
-  "empreinte": "17c8c2f1ec9a8c5890e6a8a5970ef9df2d13cf056faccc28bfd606c3fa5accd6",
+  "empreinte": "0bbca15912fae6bcd40daae7c06f7a035a8da3dfda3959712ecb4a7492049263",
   "cours": {
    "l": "Le pouvoir de remettre les péchés",
    "h": "L’histoire de la pénitence",
@@ -2089,7 +2089,7 @@
  },
  "72-l-onction-des-malades.html": {
   "taille": 2655194,
-  "empreinte": "c45085b404d5e60f356872f45f7109964bd48c8280f93beabca44f5e7e90913d",
+  "empreinte": "ddf5743b63a53dada20aca509d1437368ad215fc6a28bd564853eeb5836f859b",
   "cours": {
    "l": "Le fondement et l’histoire de l’onction des malades",
    "s": "Le sujet, le ministre et le rite de l’onction",
@@ -2105,7 +2105,7 @@
  },
  "73-l-ordre.html": {
   "taille": 3809688,
-  "empreinte": "d10b6085c976b4f0ff385f66d0073ce3d288ed72e6fac28a8521f9111a1ca211",
+  "empreinte": "49fe8c411d633167fa9234db1228efd8096e1ccb1d90cccea6f36311c3eb73bf",
   "cours": {
    "l": "Le sacerdoce dans l’Ancien Testament et le sacerdoce du Christ",
    "e": "L’épiscopat, plénitude du sacrement de l’ordre",
@@ -2129,7 +2129,7 @@
  },
  "74-le-mariage.html": {
   "taille": 3556172,
-  "empreinte": "95baaa3662e28e9ce94b6731b5d56d3fb621ccd193074a1ac056f72b6af74815",
+  "empreinte": "151a294332710980cd9e3b38bc00fe9e35eb353454bd3178301befb850f8dec1",
   "cours": {
    "l": "Le mariage dans le dessein du Créateur",
    "m": "Le mariage, sacrement",
@@ -2151,7 +2151,7 @@
  },
  "75-la-mort-et-le-jugement-particulier.html": {
   "taille": 2912329,
-  "empreinte": "dd592d183d282a58b757fc72abda1d16b727b60aa1d2286cd4de22a2dde802f5",
+  "empreinte": "174147941d4b3bdc55408c4efefe6823d6d0f336c6217f3fb12e79043e788d9d",
   "cours": {
    "l": "L’eschatologie, science des fins dernières",
    "m": "La mort",
@@ -2169,7 +2169,7 @@
  },
  "76-le-ciel-le-purgatoire-et-l-enfer.html": {
   "taille": 2662339,
-  "empreinte": "f7db6c51c34a8671ad7e99c43a45c16f111356e373c32ae4740940ce8875c217",
+  "empreinte": "65c984a88e33f6e3d693972db057902875eab27e42cae3918d03d0a173ecaa16",
   "cours": {
    "l": "Le ciel",
    "p": "Le purgatoire",
@@ -2185,7 +2185,7 @@
  },
  "77-la-fin-des-temps.html": {
   "taille": 3690991,
-  "empreinte": "0c1d251b7a7c0b795d13836e35ae2b965db0dab986042d2c0d9af14716616e4a",
+  "empreinte": "cb554726a4fa9dafc9cca273c1a873d8bf11defcd8e527aecfc9a79c81a4fb0a",
   "cours": {
    "l": "Les signes de la fin des temps",
    "m": "Le millénarisme",
@@ -2209,7 +2209,7 @@
  },
  "78-la-fin-de-l-homme.html": {
   "taille": 3087087,
-  "empreinte": "f5afe1304fec7efd35fa34e0f91cd04e836b0041936441e608275bc1c1d7a2b5",
+  "empreinte": "2490717b6692bca2672f753eb50fae5c15760018cd966591911185af802ca732",
   "cours": {
    "l": "La morale chrétienne, réponse à un appel",
    "b": "La fin ultime et la béatitude",
@@ -2227,7 +2227,7 @@
  },
  "79-l-acte-moral.html": {
   "taille": 3830940,
-  "empreinte": "e4d1a68059900486b3abcf7a34c87591bbd9656ae47d12d62d8967039a7f7ba2",
+  "empreinte": "164d4240ba3577d2e85c94350ca654fa93d35a8acd25b58ababaeed3158781f2",
   "cours": {
    "l": "L’acte humain",
    "e": "Les étapes de l’acte volontaire",
@@ -2251,14 +2251,14 @@
  },
  "80-la-loi.html": {
   "taille": 4388561,
-  "empreinte": "dc11634591af2a5eb4dfc8e494c28a53b9a8f8e4ebe0a527ca0494203fb0d2e8",
+  "empreinte": "691b006ce05cca20bf26b7eb3de5a714fdb562384b4e657c120f37e90c33e1bb",
   "cours": {
    "l": "La loi selon saint Thomas",
    "e": "La loi éternelle",
    "n": "La loi naturelle",
    "p": "Les préceptes de la loi naturelle",
-   "a": "La loi ancienne",
-   "o": "La loi nouvelle",
+   "a": "La Loi ancienne",
+   "o": "La Loi nouvelle",
    "g": "Les préceptes de l’Église",
    "c": "La loi civile",
    "j": "L’objection de conscience"
@@ -2276,8 +2276,8 @@
   }
  },
  "81-la-conscience.html": {
-  "taille": 3496932,
-  "empreinte": "f099937c4509a964c1cb5efba9ed64a0a36923feff8ea029239db207518806db",
+  "taille": 3496935,
+  "empreinte": "7272ac73b0468523d66229849725b5873d485ea3a22989e7dc34265c0ce4021c",
   "cours": {
    "l": "La nature de la conscience",
    "e": "Les états de la conscience",
@@ -2297,7 +2297,7 @@
  },
  "82-les-vertus.html": {
   "taille": 6237830,
-  "empreinte": "843022992dc23a544849cc9f54cdad335ec6ac93688e7a346dea3c29fa4bdde9",
+  "empreinte": "71bf63556d2d0bd76332e4868dd85039ffeef5ed3b7fc65496c36dc46dba7ed5",
   "cours": {
    "l": "La vertu",
    "i": "Vertus acquises et vertus infuses",
@@ -2335,7 +2335,7 @@
  },
  "83-le-peche.html": {
   "taille": 3957851,
-  "empreinte": "deb3ad684a9d2102e7006b6acbee4133b254a7cd96a034d6fd9be3847f4c523b",
+  "empreinte": "2d78efb69bbf42f2a348dc3a065f268b90d6800f1ec7307d51ca13724cadc204",
   "cours": {
    "l": "Qu’est-ce que le péché",
    "d": "Les distinctions entre les péchés",
@@ -2356,8 +2356,8 @@
   }
  },
  "84-le-decalogue-et-les-commandements-envers-dieu.html": {
-  "taille": 3610841,
-  "empreinte": "64aa583d0831ad3b354ce3d74a52ecf457f2bd9648cd1029d6c5d783e4f132b6",
+  "taille": 3610856,
+  "empreinte": "df36e982a10d8bb89d44b2eb623bd0ef389ebdf2e43d658eacda3a0ffc48eee8",
   "cours": {
    "l": "Le Décalogue",
    "x": "Le double commandement de l’amour",
@@ -2377,7 +2377,7 @@
  },
  "85-le-quatrieme-commandement.html": {
   "taille": 3214789,
-  "empreinte": "e94e0ae4c58d96a8605486559d41623eb55e28c12bb2484e52f3d8972d9f7597",
+  "empreinte": "1e253238f46320dda4c867c4eb1ac8e20bdbebb1479ed2fb59554d3fe85597a3",
   "cours": {
    "l": "Le quatrième commandement et la famille",
    "e": "Les devoirs des enfants",
@@ -2395,7 +2395,7 @@
  },
  "86-le-cinquieme-commandement-la-vie-humaine.html": {
   "taille": 4460271,
-  "empreinte": "30a53f3a34928fd937e9bf123bc0b5a261437b28a00e95da3a5a581d6d73374e",
+  "empreinte": "9c8a27645eccd5d9649cc6c855b24a2150c5ac83844dc59392973ec916402f32",
   "cours": {
    "l": "Le caractère sacré de la vie humaine",
    "h": "L’homicide et la légitime défense",
@@ -2421,7 +2421,7 @@
  },
  "87-la-bioethique.html": {
   "taille": 3723778,
-  "empreinte": "9f00b5d7a13c2ce528d987847878de50e1552437887588ec94639a470f10b9bc",
+  "empreinte": "7c68a8c86b4c7b8d33b6b0754848aa9f67da547f16dce485471d84a6ce170576",
   "cours": {
    "l": "Le statut de l’embryon",
    "p": "La procréation artificielle",
@@ -2443,7 +2443,7 @@
  },
  "88-les-sixieme-et-neuvieme-commandements.html": {
   "taille": 4445668,
-  "empreinte": "b2a4bfd2d583f9c2241a198e7315de16c39a66473ec5daed4cf9df68b53b48ea",
+  "empreinte": "89c0fd4c6e5950a27de2a7c4127dbb5b7f46695eabbebe8a9349531864b13cc7",
   "cours": {
    "l": "La sexualité dans le dessein de Dieu",
    "c": "La chasteté",
@@ -2469,7 +2469,7 @@
  },
  "89-les-septieme-et-dixieme-commandements.html": {
   "taille": 3467819,
-  "empreinte": "a2a2d421446cdade00a795b97f59c0f205bf57ee19255a347e590f99cc207332",
+  "empreinte": "eb408f58cfcabc7b901f68a331f712c45b72880c348486a74c25ee4500dd5866",
   "cours": {
    "l": "La propriété et la destination universelle des biens",
    "v": "Le vol, la fraude et la réparation",
@@ -2489,7 +2489,7 @@
  },
  "90-le-huitieme-commandement.html": {
   "taille": 3374387,
-  "empreinte": "0ea82430b4e0c5a3e0e78351f879d757968cd365aea63912617f1833e1208cfa",
+  "empreinte": "0f8f95460f0450b04e38419660db69e85f1ecaa7ce812b8d5f6b97a3a975ed63",
   "cours": {
    "l": "Vivre dans la vérité",
    "m": "Le mensonge",
@@ -2509,7 +2509,7 @@
  },
  "91-les-principes-de-la-doctrine-sociale.html": {
   "taille": 3838571,
-  "empreinte": "7f00ba8d969c2da0a12224a4261c44f63b5a7a4b85fdb7b83b13dbcbcd4ac583",
+  "empreinte": "a299426759f95adc334e8e0a89b6e6f6f463a224f591ef2e13b07d981c579b1c",
   "cours": {
    "l": "La nature de la doctrine sociale",
    "d": "La dignité de la personne humaine",
@@ -2535,7 +2535,7 @@
  },
  "92-les-grands-textes-de-la-doctrine-sociale.html": {
   "taille": 4245092,
-  "empreinte": "293c2d102557f7aafb2534ee760f487c1f602ede5f0b999ccd81128576ef5649",
+  "empreinte": "a8bb623540d0febae49d764b665c2a9ddd9c361e148c0bd29834143dde7276af",
   "cours": {
    "l": "Le corpus des textes sociaux",
    "r": "Léon XIII et Rerum novarum",
@@ -2563,7 +2563,7 @@
  },
  "93-les-domaines-de-la-vie-sociale.html": {
   "taille": 4767169,
-  "empreinte": "070774df9e4bd6a0a1e9bb140995fbc792e0118cd9e3d65daf1f47beabfee312",
+  "empreinte": "805dccdd03bef790581d7bdc18800cc6e99c2c15983f0a8f940b8d36664c06d2",
   "cours": {
    "l": "La famille dans la société",
    "t": "Le travail",
@@ -2592,8 +2592,8 @@
   }
  },
  "94-la-priere.html": {
-  "taille": 5159954,
-  "empreinte": "08fad5944b76900423c5dbcc84982b61b161f252a78c486ed530a33b6f7000d8",
+  "taille": 5159981,
+  "empreinte": "afb37bc2255250e0f86ca708e017c785502104afad8cd78205942ca8f7f489b4",
   "cours": {
    "l": "Ce qu’est la prière",
    "e": "La prière dans l’Écriture",
@@ -2615,7 +2615,7 @@
  },
  "95-l-ascese-et-le-combat-spirituel.html": {
   "taille": 4135704,
-  "empreinte": "f7896cc289cf3bd16d8b3609f8abb19b29823fa6695bec7eb9d5152fa2aa7a8b",
+  "empreinte": "70d1f1e1e683426b10aa6b46c107e81846e75890d63d0f2d71c69d61778709c7",
   "cours": {
    "l": "Le sens de l’ascèse",
    "p": "Les pratiques de l’ascèse",
@@ -2635,7 +2635,7 @@
  },
  "96-les-etapes-de-la-vie-spirituelle.html": {
   "taille": 4103209,
-  "empreinte": "c54f8d4889ec4453036d3efd3b2962d269b93eacb7b660f420e795196ee158e7",
+  "empreinte": "976fd20539cc21b30426eb875af270b470a952c10f07ebe49567e8ccd3152c87",
   "cours": {
    "l": "L’appel universel à la sainteté",
    "t": "Les trois voies",
@@ -2655,7 +2655,7 @@
  },
  "97-les-grands-maitres-spirituels.html": {
   "taille": 7551449,
-  "empreinte": "439896611dde9e1024006b05f361f620dd1990b9ed467b737e8f8dd3a93c815d",
+  "empreinte": "caa7450575fd4d78db4d9893c73ea08f23c12733cd522f49cf1641fd00e6bdab",
   "cours": {
    "l": "Les écoles de spiritualité",
    "d": "Les Pères du désert et Jean Cassien",
@@ -2695,7 +2695,7 @@
  },
  "98-le-droit-canonique.html": {
   "taille": 7922856,
-  "empreinte": "fb96ffd35fbf95d59e836ab53c47b8ab46d915898ee0d9553c612b6e0895e6f6",
+  "empreinte": "3997a8296b93a669f1f6b515725f2f4b95393f9852c4c2787af4a849f335a6f8",
   "cours": {
    "l": "Le droit dans l’Église",
    "h": "L’histoire du droit canonique",
@@ -2731,7 +2731,7 @@
  },
  "99-la-catechese.html": {
   "taille": 4350293,
-  "empreinte": "22e055efcf61a2853655db992d95c640d611e85290f0907a2340b4a7069c46ea",
+  "empreinte": "ccca01424dd982c49c82d47953251f9863e66bba11119136ba1b17582ee21e5f",
   "cours": {
    "l": "Ce qu’est la catéchèse",
    "c": "Le catéchuménat ancien",

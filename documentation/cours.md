@@ -35,6 +35,17 @@ Chaque passage d'un cours se lit par lui-même : une notion qu'il emploie s'y d�
 
 Le texte des leçons, les introductions, les tableaux et les cartes ne portent ni lien ni renvoi vers un autre cours ou une autre leçon, et l'introduction d'un cours le présente par lui-même, sans le situer parmi les autres. Les exercices et leurs corrigés restent tels qu'ils ont été écrits. Quand un nouveau cours s'écrit, seuls ses propres prérequis pointent vers les cours déjà faits : les cours existants ne sont pas rouverts pour y poser des liens.
 
+## Les mots écrits comme dans la Chérubin
+
+Les cours, les diagrammes et le parcours écrivent ces mots comme la Chérubin (Emmanuel, le 26 décembre) :
+
+- « l’Alliance » pour celle que Dieu conclut, « la nouvelle Alliance », « l’ancienne Alliance », « l’arche de l’Alliance » ; « alliance » entre des hommes, pour le mariage, l’anneau et la politique, dans « faire alliance » et « d’alliance », et quand on définit le mot.
+- « la Loi » pour celle de Moïse, « la Loi ancienne », « la Loi nouvelle » ; « loi » pour une règle particulière, la loi naturelle ou la loi civile.
+- « les Apôtres » pour les Douze ; « apôtres » avec un nom qui suit (« les apôtres Pierre et Paul »), au sens large, et dans « les apôtres et les prophètes ».
+- « Antiochus », « Séleucus », « Cadès » (« Qadesh » pour la ville de la bataille de Ramsès II).
+
+Une citation entre guillemets (Bible, Catéchisme, concile, Père) garde l’écriture de sa source.
+
 ## Les versets de base de Mémoriser
 
 Chaque bloc écrit reçoit sa section dans `contenu/memoriser.json` : une catégorie par thème, avec seulement les versets qui valent d'être sus par cœur, chacun avec sa note « pourquoi l'apprendre », passée par la skill humaniser. Pas de nombre fixe par thème ; ce qui sert surtout à comprendre reste dans les cours. Un même verset peut revenir dans plusieurs blocs.
