@@ -262,7 +262,7 @@ Les retours à la ligne de 2 128 versets en vers de la Chérubin sont décidés 
 - [x] Introductions des livres, présentations, notes de la Bible, Mémoriser : aucun de ces versets n’y est cité (notes voisines seulement : Siracide 30:15, 51:13, Cantique 7:7 et 7:11).
 - [x] Cours d’Étude (coffre R2) : 106 fichiers relus par 14 relecteurs, aucune citation à corriger (le cours 35 cite le début de Siracide 51:10, resté juste).
 - [x] Diagrammes des vues d’ensemble (coffre R2) : 130 fichiers relus par 15 relecteurs, aucune citation à corriger. Aucune vidéo n’existe encore.
-- [ ] Skill « bible » d’Emmanuel : livrer la Chérubin et la Séraphin à jour (Siracide, Cantique).
+- [x] Skill « bible » d’Emmanuel : livrée avec la Chérubin et la Séraphin à jour (Siracide, Cantique).
 - [ ] Notes, surlignages et signets des lecteurs : les numéros de versets ne changent pas, sauf la limite 20:16-17 et 51:10-12 du Siracide dans la Chérubin ; une marque posée là couvre désormais la même portion de texte que dans la Séraphin.
 
 ## Huit points relevés en relisant les cours (26 décembre)
@@ -272,4 +272,4 @@ Chaque point est revu avec l’hébreu de Leningrad et la Septante de Rahlfs. Ch
 - [x] Notes de la Bible, introductions, présentations, Mémoriser, vies des saints : aucun de ces mots n’y est cité. La note d’Ézéchiel 16:8 dit maintenant « Boaz », comme le livre de Ruth.
 - [x] Cours d’Étude des thèmes 01, 04, 34, 35, 39, 40, 43, 46 à 49, 54, 55, 58, 60, 63, 65, 70, 94, 95, et diagramme 46 : 48 citations accordées, avec l’explication de l’huile du sanctuaire au thème 48. Renvoyés au coffre le 26 décembre avec les autres corrections de ces thèmes.
 - [ ] Cours d’Étude des thèmes 13, 14, 15, 17, 18, 19, 21, 84, 101, 105, et diagrammes 21 et 101 : à accorder. Deux cours commentent « l’Alliance du peuple » d’Isaïe 49:6 : le thème 17 (la mission du Serviteur) et le thème 101 (la « double charge », et l’exercice qui reprend chaque expression du verset) ; leur explication est à réécrire, l’expression restant vraie en Isaïe 42:6 et 49:8.
-- [ ] Skill « bible » d’Emmanuel : livrer les deux Bibles à jour.
+- [x] Skill « bible » d’Emmanuel : refaite à partir des deux Bibles, rangée dans relais-images et livrée en paquet complet.
