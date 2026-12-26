@@ -912,6 +912,8 @@ css+='@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800
 +'#w .bh.lv-b,#w .lv-dans{margin-left:200px}'
 +'#w .lv-dans{margin-left:242px}'
 +'#w .bh.lv-b.lv-seul{min-height:118px}'
+// sans « Reprendre », le trait de la première partie suivrait aussitôt celui des onglets (Emmanuel : « ça a laissé deux traits, c'est moche ») : il s'efface, et la partie remonte sous les onglets.
++'@media (min-width:640.02px){html.lv-sansrep #w .lv-dv.lv-d1{border-top-color:transparent;margin-top:0}}'
 +'@media (max-width:640px){'
 +'#w .bnr-t{font-size:32px}'
 +'#w .lv-dv{height:auto;border-top:0;margin:40px 0 4px;padding:0 6px;display:flex;gap:8px;align-items:baseline}'
@@ -961,7 +963,7 @@ if(!document.querySelector('#w>.lv-dv'))DIVS.forEach(function(d,k){var b=L[d.n];
 ajusteDivsBientot();
 [].forEach.call(document.querySelectorAll('#w .th-h,#w>.bnr'),function(e){e.removeAttribute('role');e.removeAttribute('tabindex');});
 PRET=true;applique();montreReprise();poseMode();return true;}
-function montreReprise(){var R=document.querySelector('#w .lv-rep');if(!R)return;var x=MODE==='vues'?REPV:REP;R.hidden=!x;if(x)R.querySelector('.lv-rep-t').textContent=x.t;}
+function montreReprise(){var R=document.querySelector('#w .lv-rep');if(!R)return;var x=MODE==='vues'?REPV:REP;R.hidden=!x;document.documentElement.classList.toggle('lv-sansrep',!x);if(x)R.querySelector('.lv-rep-t').textContent=x.t;}
 function ouvreVers(el){if(!el)return;var L=blocs(),ch=false;L.forEach(function(b,i){if(b.h===el||b.c.some(function(c){return c===el||c.contains(el);})){if(!OUV[i]){OUV[i]=true;ch=true;}}});if(ch){applique();envoie();}}
 /* un clic sur l'en-tête d'un bloc l'ouvre ou le ferme */
 document.addEventListener('click',function(ev){var h=ev.target.closest&&ev.target.closest('#w .bh.lv-b');if(!h||h.closest('.lv-vv'))return;
