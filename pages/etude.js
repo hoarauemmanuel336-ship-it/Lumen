@@ -400,6 +400,7 @@
           reprendAnciennes(u.uid); LECT.uid=u.uid; compte=Promise.resolve(u); pousse();
           if(typeof PARC!=='undefined'&&PARC&&PARC!==OUVERT){try{PARC.f.remove();}catch(_){} PARC=null;}
           const o=OUVERT;
+          if(o&&o.quandCompte)o.quandCompte();
           if(!o||['cours','parcours','diagramme'].indexOf(o.genre)<0)return;
           if(o.genre==='parcours'&&PARC===o)PARC=null;
           jette(o); OUVERT=null;
@@ -2375,8 +2376,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      La page d'écoute reprend le lecteur de la méditation du jour : le rond
      crème qui lance et arrête la voix, la piste et les minutes, le
      téléchargement ; la piste porte la marque de chaque partie, et la liste
-     des parties mène à chacune. Chaque appareil garde l'endroit où l'on
-     s'est arrêté, et la page y reprend. Quitter la page arrête la voix.
+     des parties mène à chacune. L'endroit où l'on s'est arrêté se garde sur
+     l'appareil et dans le compte, et la page y reprend sur tous les
+     appareils (voir LA PLACE DE L'ÉCOUTE). Quitter la page arrête la voix.
      Le bouton du téléchargement propose deux choix (Emmanuel : « pas deux
      boutons mais un seul ») : télécharger le fichier, ou garder l'audio
      dans le site, sur l'appareil (le cache « lv-audios »). Un audio gardé
@@ -2432,7 +2434,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      peut alors passer inaperçu). Périmée et avec une connexion, la page lit
      la voix et le texte du coffre, et les garde de nouveau. Sans connexion,
      l'ancienne voix et son ancien texte, gardés ensemble, se lisent encore
-     l'un avec l'autre. */
+     l'un avec l'autre. « sure » : la voix gardée est bien celle du
+     catalogue, le texte du site la suit donc mot pour mot. */
   async function auGardeAJour(f,duree,emp){
     const r=await auGarde(f); if(!r)return {b:null,perime:false};
     const b=await r.blob(), enLigne=navigator.onLine!==false;
@@ -2441,7 +2444,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       if(!e&&enLigne&&(e=await auEmpreinteDe(b))===emp){
         try{ const c=await caches.open(AU_CACHE); await c.put(auAdresse(f),new Response(b,{headers:{'content-type':'audio/mpeg','content-length':String(b.size),'x-lv-empreinte':emp}})); }catch(_){}
       }
-      return {b,perime:enLigne&&e!==emp};
+      return {b,perime:enLigne&&e!==emp,sure:e===emp};
     }
     if(duree>0&&enLigne){ const s=await auDureeDe(b); if(s>0&&Math.abs(s-duree)>1.5)return {b,perime:true}; }
     return {b,perime:false};
@@ -2489,6 +2492,26 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     AU_EN_COURS[f]=e;
     return e;
   }
+  /* Le texte d'un audio, demandé au site une seule fois par visite et par
+     voix (« emp ») : la page des vues d'un thème le demande d'avance, pour
+     qu'il soit là quand on lance la voix. Une connexion qui flanche se
+     retente toute seule ; null : cet audio n'a pas de texte. */
+  const AU_TEXTES={};
+  function auChercheTexte(f,emp){
+    const cle=f+'?'+emp;
+    return AU_TEXTES[cle]||(AU_TEXTES[cle]=(async()=>{
+      for(const pause of [500,1000,2000,4000,8000,0]){
+        const c=new AbortController(), t=setTimeout(()=>c.abort(),12000);
+        try{
+          const r=await fetch(auTexte(f),{signal:c.signal});
+          if(r.status===404)return null;
+          if(r.ok){const x=await r.json(); return Array.isArray(x.mots)&&x.mots.length?x:null;}
+        }catch(_){} finally{clearTimeout(t);}
+        if(pause)await new Promise(ok=>setTimeout(ok,pause));
+      }
+      throw new Error('réseau');
+    })().catch(er=>{delete AU_TEXTES[cle];throw er;}));
+  }
   const minAu=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0');};
   function ouvreAudio(f){
     if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.mp3$/.test(f))return;
@@ -2533,6 +2556,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     let glisse=false, attendu=null, voulu=null, garde=0;
     const fin=()=>barre.max>0?+barre.max:duree;
     const partieDe=s=>{let k=0;for(let i=0;i<P.length;i++)if(s>=P[i][0]-0.05)k=i;return k;};
+    const placeIci=()=>attendu!=null?attendu:a.currentTime;
     let suitTexte=null;
     function remplit(s){
       if(suitTexte)suitTexte(s);
@@ -2546,18 +2570,82 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       bJ.setAttribute('aria-label',joue?'Pause':'Écouter');
       d.classList.toggle('joue',joue);
     }
-    /* l'endroit où l'on s'est arrêté, gardé sur l'appareil ; la page
-       quittée ne le touche plus (sa voix, vidée, reviendrait à 0) */
-    function retient(){
-      if(OUVERT!==o)return;
-      const s=attendu!=null?attendu:a.currentTime;
-      try{ if(s>15&&s<fin()-20)localStorage.setItem(CLE,JSON.stringify({t:Math.round(s),q:Date.now()})); else localStorage.removeItem(CLE);}catch(_){}
+    /* ── LA PLACE DE L'ÉCOUTE ──
+       L'endroit où l'on s'est arrêté se garde sur l'appareil (toutes les
+       cinq secondes) et dans le compte (etude_lecture/au_<fichier> : toutes
+       les trente secondes, et aussitôt à la pause, quand la page se cache ou
+       se quitte), chaque fois avec son heure : la plus récente l'emporte. La
+       page suit le compte en direct : une écoute arrêtée sur le téléphone se
+       reprend sur l'ordinateur, même si la page y était déjà ouverte. Une
+       place à 0 veut dire « au début », et compte comme une autre : un audio
+       fini sur un appareil repart du début sur tous.
+       Une page seulement ouverte n'écrit rien : la place ne s'écrit que si
+       elle a changé, et, tant que le compte n'a pas répondu, seulement si
+       le lecteur l'a choisie lui-même ou écoute depuis dix secondes. Sans
+       cela, une vieille place passerait pour la plus récente. */
+    let tIci=0, majIci=0, uIci='', bouge=false, entendu=0, dernierT=-1, compteVu=false, aEnvoyer=false, envoi=0, arretSuivi=null;
+    try{const g=JSON.parse(localStorage.getItem(CLE)||'null');if(g&&g.t>=0){tIci=+g.t;majIci=+g.q||0;uIci=g.u||'';}}catch(_){}
+    function gardeIci(){uIci=LECT.uid;try{localStorage.setItem(CLE,JSON.stringify({t:tIci,q:majIci,u:uIci}));}catch(_){}}
+    function envoie(){
+      if(!aEnvoyer||!LECT.uid)return;
+      aEnvoyer=false; envoi=Date.now();
+      LECT.att[o.id]={pos:String(tIci),posMaj:majIci}; pousse();
     }
-    function va(s){
+    /* « tout » : la place part aussitôt vers le compte. La page quittée ne
+       touche plus à la place (sa voix, vidée, reviendrait à 0). */
+    function retient(tout){
+      if(OUVERT!==o||voulu!=null)return;
+      if(!bouge&&!(entendu>0&&compteVu)&&entendu<10)return;
+      const s=placeIci(), t=s>15&&s<fin()-20?Math.round(s):0;
+      if(t!==tIci){tIci=t;majIci=Math.max(Date.now(),majIci+1);aEnvoyer=true;gardeIci();}
+      if(tout||Date.now()-envoi>30000)envoie();
+    }
+    const placeBonne=t=>t>15&&(!duree||t<duree-20);
+    /* la place venue du compte ; plus récente que celle d'ici, elle la
+       remplace, sauf si l'on écoute déjà ici, la réponse du compte une fois
+       venue : l'écoute en cours fait foi */
+    function duCompte(d){
+      if(OUVERT!==o)return;
+      const premiere=!compteVu, m=+d.posMaj||0, t=Math.max(0,+d.pos||0); compteVu=true;
+      if(m<=majIci){if(m<majIci&&premiere){aEnvoyer=true;envoie();}return;}
+      if(!a.paused&&!premiere)return;
+      tIci=t; majIci=m; aEnvoyer=false; gardeIci();
+      const but=placeBonne(t)?t:0;
+      if(Math.abs(but-placeIci())<2)return;
+      pose(but);
+      /* la phrase de reprise ne paraît pas après coup, elle pousserait la
+         liste des parties : un avis la remplace */
+      if(!rep.hidden){if(but)ditReprise(but);else rep.hidden=true;}
+      else avis(but?'L’écoute reprend à '+minAu(but)+', là où vous l’aviez laissée.':'L’écoute repart du début, comme sur votre autre appareil.');
+    }
+    /* Le compte peut arriver après la page (« quandCompte », rappelé par
+       compteTardif). La place laissée sur cet appareil par un autre compte
+       n'est pas la sienne. */
+    o.quandCompte=()=>{
+      if(OUVERT!==o||arretSuivi)return;
+      if(!LECT.uid){compteVu=true;return;}
+      compteVu=false;
+      if(uIci&&uIci!==LECT.uid&&!bouge&&entendu<10){tIci=0;majIci=0;rep.hidden=true;pose(0);}
+      arretSuivi=lecDoc(o.id).onSnapshot(sn=>{
+        if(sn.metadata.hasPendingWrites||(!sn.exists&&sn.metadata.fromCache))return;
+        duCompte(sn.exists&&sn.data()||{});
+      },()=>{compteVu=true;});
+    };
+    /* La page revenue à l'écran redemande la place au compte : un téléphone
+       coupe le suivi en direct pendant qu'elle est cachée. À l'arrêt, elle
+       attend de nouveau cette réponse avant d'écrire la sienne. */
+    function revient(){
+      if(!LECT.uid||!a.paused)return;
+      compteVu=false; bouge=false; entendu=0;
+      lecDoc(o.id).get().then(sn=>duCompte(sn.exists&&sn.data()||{})).catch(()=>{compteVu=true;});
+    }
+    /* « pose » met la voix à une place ; « va » le fait au choix du lecteur */
+    function pose(s){
       s=Math.max(0,Math.min(fin()||s,s));
       if(a.readyState>=1){voulu=null;try{a.currentTime=s;}catch(_){}} else attendu=s;
-      barre.value=Math.round(s); remplit(s);
+      barre.value=Math.round(s); dernierT=-1; remplit(s);
     }
+    function va(s){pose(s);bouge=true;retient();}
     function lance(){
       if('mediaSession' in navigator&&window.MediaMetadata){
         try{navigator.mediaSession.metadata=new MediaMetadata({title:titre,artist:'Lumen Veritatis · La foi catholique',album:theme?theme.titre:'Étude'});}catch(_){}
@@ -2565,12 +2653,12 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       a.play().catch(()=>{});
     }
     bJ.addEventListener('click',()=>{ if(a.paused||a.ended)lance(); else a.pause(); });
-    const prec=()=>{const s=attendu!=null?attendu:a.currentTime,k=partieDe(s);va(s-P[k][0]>3||k===0?P[k][0]:P[k-1][0]);};
-    const suiv=()=>{const k=partieDe(attendu!=null?attendu:a.currentTime);if(k<P.length-1)va(P[k+1][0]);};
-    d.querySelector('.et-au-prec').addEventListener('click',()=>{if(P.length)prec();else va(a.currentTime-15);});
-    d.querySelector('.et-au-suiv').addEventListener('click',()=>{if(P.length)suiv();else va(a.currentTime+30);});
+    const prec=()=>{const s=placeIci(),k=partieDe(s);va(s-P[k][0]>3||k===0?P[k][0]:P[k-1][0]);};
+    const suiv=()=>{const k=partieDe(placeIci());if(k<P.length-1)va(P[k+1][0]);};
+    d.querySelector('.et-au-prec').addEventListener('click',()=>{if(P.length)prec();else va(placeIci()-15);});
+    d.querySelector('.et-au-suiv').addEventListener('click',()=>{if(P.length)suiv();else va(placeIci()+30);});
     lignes.forEach(l=>l.addEventListener('click',()=>{va(+l.getAttribute('data-t'));if(a.paused)lance();}));
-    a.addEventListener('play',etat); a.addEventListener('pause',()=>{etat();retient();}); a.addEventListener('ended',etat);
+    a.addEventListener('play',etat); a.addEventListener('pause',()=>{etat();retient(true);}); a.addEventListener('ended',etat);
     /* la durée vraie de la voix, dès qu'elle se connaît ou qu'elle change
        (un fichier lu par morceaux l'affine parfois en cours de route) */
     const surDuree=()=>{
@@ -2615,12 +2703,14 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       try{a.load();}catch(_){} attendu=s>0?s:null; lance();
     });
     a.addEventListener('timeupdate',()=>{
+      const s=placeIci();
+      if(!a.paused){if(dernierT>=0&&s>dernierT&&s-dernierT<3)entendu+=s-dernierT;dernierT=s;}
       if(glisse)return;
-      barre.value=Math.round(a.currentTime); remplit(a.currentTime);
+      barre.value=Math.round(s); remplit(s);
       if(Date.now()-garde>5000){garde=Date.now();retient();}
     });
-    /* l'écoute finie, l'audio revient au début, à l'arrêt, et l'appareil oublie la place */
-    a.addEventListener('ended',()=>{try{a.currentTime=0;}catch(_){} barre.value=0; remplit(0); try{localStorage.removeItem(CLE);}catch(_){}});
+    /* l'écoute finie, l'audio revient au début, à l'arrêt, sur tous les appareils */
+    a.addEventListener('ended',()=>{try{a.currentTime=0;}catch(_){} va(0); retient(true);});
     barre.addEventListener('input',()=>{glisse=true;remplit(+barre.value);});
     barre.addEventListener('change',()=>{glisse=false;va(+barre.value);});
     /* le point de la piste se saisit et se glisse, à la souris comme au doigt
@@ -2670,7 +2760,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if('mediaSession' in navigator){
       const ms=navigator.mediaSession,ac=(n,fn)=>{try{ms.setActionHandler(n,fn);}catch(_){}};
       ac('play',lance); ac('pause',()=>a.pause());
-      ac('seekbackward',()=>va(a.currentTime-15)); ac('seekforward',()=>va(a.currentTime+30));
+      ac('seekbackward',()=>va(placeIci()-15)); ac('seekforward',()=>va(placeIci()+30));
       ac('previoustrack',P.length?prec:null); ac('nexttrack',P.length?suiv:null);
       ac('seekto',e=>{if(e&&isFinite(e.seekTime))va(e.seekTime);});
     }
@@ -2684,8 +2774,12 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        (contenu/audios/, fabrication/audio-texte.js), servis à /audios/ par
        le coffre, où le robot du site les range à chaque dépôt (fichiers.js),
        et sinon par le site ; un audio gardé sur l'appareil garde aussi son
-       texte. */
+       texte. Il peut arriver après le début de l'écoute : la boucle qui
+       suit la voix ne dépend donc pas de lui, et il se met en marche dès
+       qu'il est là, à l'endroit où en est la voix. */
     const boite=d.querySelector('.et-au-ligne'), phrase=d.querySelector('.et-au-phrase');
+    /* prépare un texte ; « suit » montre et allume la ligne d'un instant,
+       « refait » recoupe les lignes (largeur ou police changées) */
     function rendTexte(x){
       const M=x.mots, D=new Set(x.paragraphes), NB='\u00a0';
       /* la ponctuation haute et les guillemets gardent l'espace insécable du
@@ -2774,47 +2868,62 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         if(s<=0)n=-1;
         if(n!==dits){spans.forEach((x,m)=>x.classList.toggle('dit',m<=n));dits=n;}
       }
-      let image=0;
-      const tourne=()=>{suit(a.currentTime||0);image=requestAnimationFrame(tourne);};
-      a.addEventListener('play',()=>{cancelAnimationFrame(image);image=requestAnimationFrame(tourne);});
-      const stop=()=>cancelAnimationFrame(image);
-      a.addEventListener('pause',stop); a.addEventListener('ended',stop);
-      /* à l'arrêt, un saut (une partie, la barre, la reprise) montre la ligne
-         où la voix reprendra */
-      suitTexte=s=>{if(a.paused)suit(s);};
-      const allerAuMot=ev=>{
-        const w=ev.target.closest&&ev.target.closest('.mw'); if(!w)return;
-        va(+w.getAttribute('data-t')||0); if(a.paused)lance();
-      };
-      boite.addEventListener('click',allerAuMot); phrase.addEventListener('click',allerAuMot);
-      const surTaille=()=>{larg=-1;if(a.paused)suit(attendu!=null?attendu:a.currentTime||0);};
-      window.addEventListener('resize',surTaille);
-      const s0=attendu!=null?attendu:a.currentTime;
-      (document.fonts&&document.fonts.ready||Promise.resolve()).then(()=>{if(OUVERT===o){larg=-1;suit(s0||0);}});
-      o.quitteTexte=()=>{stop();window.removeEventListener('resize',surTaille);};
+      return {suit,refait(){larg=-1;cur=-1;curP=-1;}};
     }
-    /* Le texte : avec l'empreinte au catalogue, une voix gardée à jour et
-       une connexion, celui du site, qui suit la même voix et peut avoir été
-       corrigé depuis (sa copie gardée se renouvelle) ; sans connexion, ou
-       sans empreinte, celui gardé avec la voix ; une voix périmée prend
-       celui du site. */
-    (async()=>{
+    let texte=null, image=0;
+    const tourne=()=>{if(texte)texte.suit(placeIci()||0);image=requestAnimationFrame(tourne);};
+    const demarre=()=>{cancelAnimationFrame(image);image=requestAnimationFrame(tourne);};
+    const stop=()=>{cancelAnimationFrame(image);image=0;};
+    a.addEventListener('play',demarre); a.addEventListener('playing',demarre);
+    a.addEventListener('pause',stop); a.addEventListener('ended',stop);
+    /* à l'arrêt, un saut (une partie, la barre, la reprise) montre la ligne
+       où la voix reprendra */
+    suitTexte=s=>{if(texte&&a.paused)texte.suit(s);};
+    const allerAuMot=ev=>{
+      const w=ev.target.closest&&ev.target.closest('.mw'); if(!w)return;
+      va(+w.getAttribute('data-t')||0); if(a.paused)lance();
+    };
+    boite.addEventListener('click',allerAuMot); phrase.addEventListener('click',allerAuMot);
+    const surTaille=()=>{if(!texte)return;texte.refait();if(a.paused)texte.suit(placeIci()||0);};
+    window.addEventListener('resize',surTaille);
+    /* à l'arrêt, la ligne attend ses polices pour paraître ; pendant
+       l'écoute, elle suit la voix sans attendre et se recoupe ensuite */
+    function montreTexte(x){
+      if(OUVERT!==o)return;
+      texte=rendTexte(x); bP.hidden=false;
+      (document.fonts&&document.fonts.ready||Promise.resolve()).then(()=>{if(OUVERT===o)surTaille();});
+    }
+    /* D'où vient le texte. Une voix gardée et à jour montre aussitôt le
+       texte gardé avec elle ; celui du site, qui peut avoir été corrigé
+       depuis, le remplace quand il arrive s'il suit bien cette voix, et sa
+       copie gardée se renouvelle. Toute autre voix prend celui du site. Si
+       le site ne répond pas, la page le redemande quand la connexion
+       revient ou qu'on relance la voix. */
+    let texteFini=false, texteEnRoute=false;
+    async function chargeTexte(){
+      if(texteFini||texteEnRoute||OUVERT!==o)return;
+      texteEnRoute=true;
+      const duSite=auChercheTexte(f,emp); duSite.catch(()=>{});
       try{
-        let r=null;
-        const v=await gardeVerif;
-        if(emp&&v.b&&!v.perime&&navigator.onLine!==false){
-          try{
-            const n=await fetch(auTexte(f),{cache:'no-store'});
-            if(n.ok){r=n; const c=await caches.open(AU_CACHE); await c.put(auTexte(f),new Response(await n.clone().blob(),{headers:{'content-type':'application/json','x-lv-empreinte':emp}}));}
-          }catch(_){}
+        const v=await gardeVerif, garde=v.b&&!v.perime;
+        let ancien='';
+        if(garde&&!texte){
+          try{const c=await caches.open(AU_CACHE), r=await c.match(auTexte(f)); if(r){ancien=await r.text();montreTexte(JSON.parse(ancien));}}catch(_){}
         }
-        try{ if(!r&&!v.perime&&'caches' in window){const c=await caches.open(AU_CACHE); r=await c.match(auTexte(f));} }catch(_){}
-        if(!r)r=await fetch(auTexte(f),v.perime?{cache:'no-store'}:undefined);
-        if(!r||!r.ok)throw 0;
-        const x=await r.json();
-        if(OUVERT===o&&Array.isArray(x.mots)){rendTexte(x);bP.hidden=false;}
-      }catch(_){ boite.hidden=true; phrase.hidden=true; bP.hidden=true; }
-    })();
+        if(garde&&texte&&!v.sure)texteFini=true;
+        else{
+          const x=await duSite, neuf=x?JSON.stringify(x):''; texteFini=true;
+          if(x&&neuf!==ancien){
+            montreTexte(x);
+            if(garde&&v.sure)try{const c=await caches.open(AU_CACHE); await c.put(auTexte(f),new Response(neuf,{headers:{'content-type':'application/json','x-lv-empreinte':emp}}));}catch(_){}
+          }
+          if(!x&&!texte&&OUVERT===o){boite.hidden=true;phrase.hidden=true;bP.hidden=true;}
+        }
+      }catch(_){}
+      texteEnRoute=false;
+    }
+    window.addEventListener('online',chargeTexte); a.addEventListener('play',chargeTexte);
+    o.quitteTexte=()=>{stop();window.removeEventListener('resize',surTaille);window.removeEventListener('online',chargeTexte);};
     /* ── le plein écran : le texte en gros plan ──
        Le bouton à côté du téléchargement met la page en plein écran
        (Emmanuel : « un focus sur les sous-titres en gros plan ») : sur le
@@ -2888,7 +2997,6 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        perdre la place. */
     const bT=d.querySelector('.et-au-tele');
     let local='', gardee=null, vieille=null;
-    const placeIci=()=>attendu!=null?attendu:a.currentTime;
     /* « force » : la voix a échoué, elle change de source même en lecture */
     function source(url,force){
       if(!a.paused&&!force)return false;
@@ -2970,27 +3078,27 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     bT.addEventListener('click',()=>ouvreFeuille());
     /* la reprise : la page s'ouvre là où l'on s'était arrêté, et le dit ;
        la phrase s'efface dès que l'écoute repart, le choix étant fait */
-    let r=null; try{r=JSON.parse(localStorage.getItem(CLE)||'null');}catch(_){}
-    if(r&&r.t>15&&(!duree||r.t<duree-20)){
-      va(r.t);
-      rep.innerHTML='L’écoute reprend à '+minAu(r.t)+'. <button type="button" class="et-au-debut">Reprendre au début</button>';
+    function ditReprise(t){
+      rep.innerHTML='L’écoute reprend à '+minAu(t)+'. <button type="button" class="et-au-debut">Reprendre au début</button>';
       rep.hidden=false;
-      rep.querySelector('.et-au-debut').addEventListener('click',()=>{va(0);rep.hidden=true;try{localStorage.removeItem(CLE);}catch(_){}});
-      a.addEventListener('play',()=>{rep.hidden=true;},{once:true});
-    } else remplit(0);
+      rep.querySelector('.et-au-debut').addEventListener('click',()=>{va(0);rep.hidden=true;});
+    }
+    a.addEventListener('play',()=>{rep.hidden=true;});
+    if(placeBonne(tIci)){pose(tIci);ditReprise(tIci);} else remplit(0);
     /* la place se retient aussi quand la page passe en arrière-plan ou se
        ferme : un téléphone peut alors arrêter la page sans autre signal */
-    const surCache=()=>{if(document.visibilityState==='hidden')retient();};
-    window.addEventListener('pagehide',retient);
+    const surDepart=()=>retient(true);
+    const surCache=()=>{if(document.visibilityState==='hidden')retient(true);else revient();};
+    window.addEventListener('pagehide',surDepart);
     document.addEventListener('visibilitychange',surCache);
     /* Quitter la page arrête tout : la voix (sa source retirée, qu'elle
        vienne du réseau ou de l'appareil, pour que le navigateur cesse de la
        télécharger), les commandes de l'écran verrouillé, les écouteurs posés
        sur la fenêtre. */
     o.quitte=()=>{
-      retient(); fermeFeuille(); clearInterval(veilleur);
+      retient(true); if(arretSuivi)arretSuivi(); fermeFeuille(); clearInterval(veilleur);
       if(o.quitteTexte)o.quitteTexte(); if(o.quittePlein)o.quittePlein();
-      window.removeEventListener('pagehide',retient); document.removeEventListener('visibilitychange',surCache);
+      window.removeEventListener('pagehide',surDepart); document.removeEventListener('visibilitychange',surCache);
       try{a.pause();a.removeAttribute('src');a.load();}catch(_){}
       if(local){URL.revokeObjectURL(local);local='';}
       if('mediaSession' in navigator){
@@ -3004,6 +3112,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     OUVERT=o;
     acts.parentNode.insertBefore(d,attente||acts);
     finQuandPolices(o);
+    chargeTexte();
+    compte.then(o.quandCompte);
   }
   function versParcours(){
     if(dIci()&&history.state.etude==='vues'&&vuesDuLien()){history.back();return;}
@@ -3049,6 +3159,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       +'<ol class="et-vpl">'+t.paires.map((p,i)=>'<li class="et-vp'+(p.diagramme||p.video||p.audio?'':' avenir')+'"><div class="et-vp-x"><span class="et-vp-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-vp-tx"><span class="et-vp-n">'+esc(p.titre)+'</span>'+(p.desc?'<span class="et-vp-d">'+esc(p.desc)+'</span>':'')+'</span></div>'
         +'<div class="et-vp-bs">'+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+bouton(p.audio?p.audio.fichier:'','Audio',ICONE_CASQUE,'data-a')+'</div></li>').join('')
       +'</ol></div>';
+    /* le texte de ses audios se demande d'avance (environ 40 Ko chacun), sauf
+       pour qui économise ses données */
+    if(!(navigator.connection&&navigator.connection.saveData))setTimeout(()=>{if(OUVERT===o)t.paires.forEach(p=>{if(p.audio&&p.audio.texte)auChercheTexte(p.audio.fichier,auEmpreinte(p.audio)).catch(()=>{});});},400);
     d.addEventListener('click',ev=>{
       const a=ev.target.closest&&ev.target.closest('a.et-vp-b');
       if(!a)return;
