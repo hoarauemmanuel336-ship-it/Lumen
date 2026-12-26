@@ -487,7 +487,21 @@
      parcours, --dz pour les diagrammes), pour qu'un seul réglage vaille
      partout (Emmanuel : « ça fait bien sur 1 avec tout le site ? »). */
   const surplusTel=()=>surPC()?1:Math.max(1,tailleSite()/1.25);
-  const texteTel=genre=>{const f=surplusTel();if(f===1||(genre!=='cours'&&genre!=='parcours'))return '';const e=poseRang({},genre,rangSite());return '<style>:root{--z:'+((genre==='parcours'?e.z:e.taille)*f).toFixed(3)+'!important}</style>';};
+  /* Un cours, sur téléphone, se lit à 18 px comme la Bible et les vies des
+     saints : à 20,5 px, la taille de son moteur, le texte grossissait
+     d'une page à l'autre et ses lignes étaient trop courtes. Ses petits
+     textes (descriptions, fiches) se réduisent moins, pour rester lisibles.
+     Même seuil de largeur que le texte de la Bible (habillage/bible.css) :
+     une tablette, ou un téléphone tenu à l'horizontale, garde 20,5 px. */
+  const COURS_TEL=18/20.5, COURS_TEL_PETITS=.93;
+  const texteTel=genre=>{
+    if(surPC()||(genre!=='cours'&&genre!=='parcours'))return '';
+    const f=surplusTel(), e=poseRang({},genre,rangSite()), z=(genre==='parcours'?e.z:e.taille)*f;
+    const large=f===1?'':':root{--z:'+z.toFixed(3)+'!important}';
+    if(genre==='parcours')return large&&'<style>'+large+'</style>';
+    const petits=[['.bnr-note',14],['.pc-d',15],['.pc-t',16],['.it-n,.cl-d,.fiche-t,.fiche li',17]].map(([q,n])=>q+'{font-size:'+(n*z*COURS_TEL_PETITS).toFixed(2)+'px!important}').join('');
+    return '<style>'+large+'@media(max-width:720px){:root{--z:'+(z*COURS_TEL).toFixed(3)+'!important}'+petits+'}</style>';
+  };
   const DECALAGE_PARCOURS=3, ZOOM_PARCOURS=1.1725, ZOOM_COURS_PC=1.331;
   /* un diagramme se montre plus petit qu'un cours : à taille égale, ses
      titres en capitales espacées et sa police paraissent plus gros.
@@ -2040,7 +2054,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
 
   /* la taille du texte changée depuis « Mon compte » pendant qu'un contenu
      est ouvert : il la reçoit, et se refait si l'agrandissement du site
-     change (au-delà de 125 %) */
+     change (au-delà de 125 %, ou pour un cours sur téléphone) */
   document.addEventListener('click',e=>{
     if(!(e.target.closest&&e.target.closest('.ttx-b')))return;
     setTimeout(()=>{
