@@ -271,7 +271,7 @@ Chaque point est revu avec l’hébreu de Leningrad et la Septante de Rahlfs. Ch
 
 - [x] Notes de la Bible, introductions, présentations, Mémoriser, vies des saints : aucun de ces mots n’y est cité. La note d’Ézéchiel 16:8 dit maintenant « Boaz », comme le livre de Ruth.
 - [x] Cours d’Étude des thèmes 01, 04, 34, 35, 39, 40, 43, 46 à 49, 54, 55, 58, 60, 63, 65, 70, 94, 95, et diagramme 46 : 48 citations accordées, avec l’explication de l’huile du sanctuaire au thème 48. Renvoyés au coffre le 26 décembre avec les autres corrections de ces thèmes.
-- [ ] Cours d’Étude des thèmes 13, 14, 15, 17, 18, 19, 21, 84, 101, 105, et diagrammes 21 et 101 : citations accordées, et explication d’Isaïe 49:6 réécrite dans les thèmes 17 et 101. À envoyer au coffre avec les autres corrections de ces thèmes.
+- [x] Cours d’Étude des thèmes 13, 14, 15, 17, 18, 19, 21, 84, 101, 105, et diagrammes 21 et 101 : citations accordées, et explication d’Isaïe 49:6 réécrite dans les thèmes 17 et 101 ; renvoyés au coffre.
 - [x] Skill « bible » d’Emmanuel : refaite à partir des deux Bibles, rangée dans relais-images et livrée en paquet complet.
 
 ## Aquila et Lystre (26 décembre)
@@ -279,6 +279,6 @@ Chaque point est revu avec l’hébreu de Leningrad et la Septante de Rahlfs. Ch
 Le même nom grec s’écrivait de deux façons. Les deux Bibles disent maintenant « Aquila » en Romains 16:3 et 1 Corinthiens 16:19, comme dans les Actes et en 2 Timothée 4:19, et « Lystre » en 2 Timothée 3:11, comme dans les Actes.
 
 - [x] Notes de la Bible (Romains) et vie de saint Timothée.
-- [ ] Cours des thèmes 04, 19, 22, 27, 42, 54, 55, 59, 63, 74, 85, 88, 94, 98, 100, 101, 105, et diagrammes 54, 74 et 85 : accordés, à envoyer au coffre.
+- [x] Cours des thèmes 04, 19, 22, 27, 42, 54, 55, 59, 63, 74, 85, 88, 94, 98, 100, 101, 105, et diagrammes 54, 74 et 85 : accordés et renvoyés au coffre.
 - [ ] Texte de l’audio 74 : « Aquilas » se lit dans le texte et s’entend dans la voix ; à reprendre avec les autres phrases des audios.
-- [ ] Skill « bible » : à refaire et à livrer.
+- [x] Skill « bible » : refaite, rangée dans relais-images et livrée.

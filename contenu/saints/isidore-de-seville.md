@@ -46,7 +46,7 @@ Isidore rapporte que son frère est lui aussi exilé, sans dire où. C'est à Co
 
 ### La conversion des Goths
 
-![isidore-de-seville-recarede.jpg | La conversion du roi Récarède au concile de Tolède, en 589, vue par Antonio Muñoz Degrain, 1888, Sénat de Madrid. | - | domaine public | https://commons.wikimedia.org/wiki/File:Reccared_I_Conversi%C3%B3n,_by_Mu%C3%B1oz_Degrain,_Senate_Palace,_Madrid.jpg]
+![isidore-de-seville-recarede.jpg | La conversion du roi Récarède au concile de Tolède, en 589, vue par Antonio Muñoz Degrain, 1888, Sénat de Madrid. | - | domaine public | https://commons.wikimedia.org/wiki/File:Récarède_I_Conversi%C3%B3n,_by_Mu%C3%B1oz_Degrain,_Senate_Palace,_Madrid.jpg]
 
 Léovigild meurt en 586. Son autre fils, Récarède, lui succède et, dès le début de son règne, se fait catholique. En 589, il réunit les évêques à Tolède, sa capitale. Présent en personne, il rejette l'arianisme et professe la foi en la Trinité, et les grands de son peuple le suivent. On attribue à Léandre le discours de clôture, un éloge de l'Église après la conversion des Goths.
 
