@@ -63,6 +63,7 @@ La règle de fond : un même mot de l'original se rend de la même façon partou
 - Dans les formules de la Loi : *ḥuqqîm*, *ḥuqqôt* « lois » ; *mišpāṭîm* « règles » ; *miṣwôt* « commandements ».
 - Quand l'original énumère *ʿāwōn*, *pešaʿ* et *ḥaṭṭāʾt* : « fautes », « révoltes », « péchés ». *tôʿēbâ* : « abomination ».
 - La lèpre : *ṣāraʿat* « lèpre » ; *negaʿ* « plaie » ; *pāraḥ* « se déclarer » ; *hisgîr* « isoler ».
+- *kātît*, dit de l'huile (Exode 27:20, 29:40, Lévitique 24:2, Nombres 28:5, 1 Rois 5:25) : « vierge ». C'est la première huile, celle des olives broyées avant qu'on les presse ; ne pas écrire « pressée ». La Séraphin dit « broyée ».
 
 ## Récits et formules
 
