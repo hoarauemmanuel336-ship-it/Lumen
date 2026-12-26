@@ -2495,7 +2495,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   /* Le texte d'un audio, demandé au site une seule fois par visite et par
      voix (« emp ») : la page des vues d'un thème le demande d'avance, pour
      qu'il soit là quand on lance la voix. Une connexion qui flanche se
-     retente toute seule ; null : cet audio n'a pas de texte. */
+     retente toute seule, aussitôt que la connexion revient ; null : cet audio n'a pas de texte. */
   const AU_TEXTES={};
   function auChercheTexte(f,emp){
     const cle=f+'?'+emp;
@@ -2507,7 +2507,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
           if(r.status===404)return null;
           if(r.ok){const x=await r.json(); return Array.isArray(x.mots)&&x.mots.length?x:null;}
         }catch(_){} finally{clearTimeout(t);}
-        if(pause)await new Promise(ok=>setTimeout(ok,pause));
+        if(pause)await new Promise(ok=>{setTimeout(ok,pause);window.addEventListener('online',ok,{once:true});});
       }
       throw new Error('réseau');
     })().catch(er=>{delete AU_TEXTES[cle];throw er;}));
@@ -2554,7 +2554,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        voulu : cette place, revérifiée au premier « playing » (l'iPhone
        ignore parfois une place posée trop tôt et repart de 0) */
     let glisse=false, attendu=null, voulu=null, garde=0;
-    const fin=()=>barre.max>0?+barre.max:duree;
+    const fin=()=>isFinite(a.duration)&&a.duration>0?a.duration:duree||+barre.max;
     const partieDe=s=>{let k=0;for(let i=0;i<P.length;i++)if(s>=P[i][0]-0.05)k=i;return k;};
     const placeIci=()=>attendu!=null?attendu:a.currentTime;
     let suitTexte=null;
@@ -2720,19 +2720,42 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        page qui défile le prenait pour elle, et le point était trop petit pour
        le doigt. La voix ne saute qu'au lâcher ; le clavier garde la piste
        du navigateur. Les mesures lues sont en pixels d'écran, si bien que
-       le zoom de la page ne fausse rien. */
+       le zoom de la page ne fausse rien.
+       La voix tombe là où l'écran le dit : le temps, la bulle et le lâcher
+       viennent tous de « vise », et le lâcher prend la dernière place
+       montrée, le doigt bougeant souvent un peu en se levant. Sur le trait
+       d'une partie, la place est le début de cette partie, que la bulle
+       nomme. Le point saisi un peu de côté ne saute pas sous le doigt (un
+       pixel vaut plusieurs secondes sur téléphone), et le saisir sans le
+       déplacer ne change rien. Un geste que le téléphone interrompt rend
+       l'affichage à la place de la voix. */
     const bw=d.querySelector('.et-au-bw');
-    let tient=null;
-    const valeurA=x=>{const r=barre.getBoundingClientRect(),demi=(parseFloat(getComputedStyle(barre).getPropertyValue('--au-pouce'))||13)/2*(r.width/(barre.offsetWidth||r.width));
-      const q=Math.min(1,Math.max(0,(x-r.left-demi)/Math.max(1,r.width-2*demi)));return q*fin();};
+    let tient=null, decale=0, departX=0, visee=null;
+    const demiPoint=r=>(parseFloat(getComputedStyle(barre).getPropertyValue('--au-pouce'))||13)/2*(r.width/(barre.offsetWidth||r.width));
+    function vise(x){
+      const r=barre.getBoundingClientRect(), demi=demiPoint(r), l=Math.max(1,r.width-2*demi);
+      const s=Math.min(1,Math.max(0,(x-r.left-demi)/l))*fin();
+      let n=-1, m=7;
+      P.forEach((p,i)=>{if(i<1)return;const e=Math.abs(p[0]-s)/(fin()||1)*l;if(e<=m){m=e;n=i;}});
+      return {s:n>0?P[n][0]:s,n};
+    }
+    const montreVisee=x=>{visee=vise(x+decale).s;barre.value=Math.round(visee);remplit(visee);};
     bw.addEventListener('pointerdown',e=>{
-      if(e.button>0)return; e.preventDefault(); tient=e.pointerId; glisse=true;
+      if(e.button>0||tient!==null)return; e.preventDefault(); tient=e.pointerId; glisse=true;
       try{bw.setPointerCapture(e.pointerId);}catch(_){}
-      bw.classList.add('tient'); const s=valeurA(e.clientX); barre.value=Math.round(s); remplit(s);
+      bw.classList.add('tient');
+      const r=barre.getBoundingClientRect(), demi=demiPoint(r), point=r.left+demi+(r.width-2*demi)*Math.min(1,placeIci()/(fin()||1));
+      departX=e.clientX; visee=null;
+      decale=Math.abs(point-e.clientX)<=(e.pointerType==='mouse'?demi:Math.max(14,demi))?point-e.clientX:0;
+      if(!decale)montreVisee(e.clientX);
     });
-    bw.addEventListener('pointermove',e=>{if(tient!==e.pointerId)return;const s=valeurA(e.clientX);barre.value=Math.round(s);remplit(s);});
-    bw.addEventListener('pointerup',e=>{if(tient!==e.pointerId)return;tient=null;bw.classList.remove('tient');glisse=false;va(valeurA(e.clientX));});
-    bw.addEventListener('pointercancel',e=>{if(tient!==e.pointerId)return;tient=null;bw.classList.remove('tient');glisse=false;});
+    bw.addEventListener('pointermove',e=>{if(tient!==e.pointerId||(visee===null&&Math.abs(e.clientX-departX)<3))return;montreVisee(e.clientX);});
+    const lache=e=>{
+      if(tient!==e.pointerId)return;
+      const s=e.type==='pointerup'?visee:null; tient=null; decale=0; visee=null; glisse=false; bw.classList.remove('tient');
+      if(s!==null)va(s); else {const p=placeIci();barre.value=Math.round(p);remplit(p);}
+    };
+    bw.addEventListener('pointerup',lache); bw.addEventListener('pointercancel',lache);
     /* La bulle de la piste : au survol, ou pendant qu'on glisse, elle dit
        le nom de la partie quand le pointeur est sur l'un des traits qui
        marquent les parties, et ailleurs le temps de l'endroit visé
@@ -2741,12 +2764,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        de la piste. */
     const mq=d.querySelector('.et-au-mq'), bul=d.querySelector('.et-au-bul');
     function bulle(x){
-      const r=mq.getBoundingClientRect(); if(!r.width)return;
-      const q=Math.min(1,Math.max(0,(x-r.left)/r.width));
-      let n=-1,m=7;
-      if(duree)P.forEach((p,i)=>{if(i<1)return;const e=Math.abs(q-p[0]/duree)*r.width;if(e<=m){m=e;n=i;}});
-      bul.textContent=n>0?P[n][1]:minAu(q*fin()); bul.classList.toggle('nom',n>0);
-      const w=mq.offsetWidth, bw2=bul.offsetWidth/2, qx=n>0?P[n][0]/duree:q;
+      const w=mq.offsetWidth; if(!w)return;
+      const tenu=tient!==null, v=tenu&&visee===null?{s:placeIci(),n:-1}:vise(x+(tenu?decale:0));
+      bul.textContent=v.n>0?P[v.n][1]:minAu(v.s); bul.classList.toggle('nom',v.n>0);
+      const bw2=bul.offsetWidth/2, qx=Math.min(1,v.s/(fin()||1));
       bul.style.left=Math.min(Math.max(qx*w,bw2-8),w-bw2+8)+'px'; bul.classList.add('vu');
     }
     bw.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||tient===e.pointerId)bulle(e.clientX);});
@@ -2898,7 +2919,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        depuis, le remplace quand il arrive s'il suit bien cette voix, et sa
        copie gardée se renouvelle. Toute autre voix prend celui du site. Si
        le site ne répond pas, la page le redemande quand la connexion
-       revient ou qu'on relance la voix. */
+       revient, qu'on relance la voix, et de temps en temps pendant
+       l'écoute. */
     let texteFini=false, texteEnRoute=false;
     async function chargeTexte(){
       if(texteFini||texteEnRoute||OUVERT!==o)return;
@@ -2921,6 +2943,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
         }
       }catch(_){}
       texteEnRoute=false;
+      if(!texteFini&&!a.paused)setTimeout(chargeTexte,5000);
     }
     window.addEventListener('online',chargeTexte); a.addEventListener('play',chargeTexte);
     o.quitteTexte=()=>{stop();window.removeEventListener('resize',surTaille);window.removeEventListener('online',chargeTexte);};
