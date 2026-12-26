@@ -51,7 +51,7 @@ Sur la place, un homme est assis, infirme depuis sa naissance. Il écoute Paul. 
 
 Quelques jours plus tard, des juifs venus d'Antioche de Pisidie et d'Iconium, hostiles à Paul, retournent la foule. On lapide Paul, c'est-à-dire qu'on lui jette des pierres pour le tuer, et on le traîne hors de la ville, le croyant mort. Les disciples se rassemblent autour de lui. Il se relève et rentre dans la ville. Le lendemain, il part pour Derbé.
 
-Le livre des Actes ne nomme pas Timothée dans ce récit. Mais quand Paul lui écrira, il lui rappellera *« mes persécutions, mes souffrances, comme il m'en est arrivé à Antioche, à Iconium, à Lystres »* **2 Timothée 3:11**, des choses que Timothée a suivies de près. Il appelle aussi Timothée *« mon véritable enfant dans la foi »* **1 Timothée 1:2** : Paul parle ainsi de ceux qu'il a lui-même amenés au Christ. Il est donc probable que Timothée, sa mère et sa grand-mère sont devenus chrétiens lors de ce premier passage, et que le jeune homme a vu ce qu'il en coûtait d'annoncer l'Évangile.
+Le livre des Actes ne nomme pas Timothée dans ce récit. Mais quand Paul lui écrira, il lui rappellera *« mes persécutions, mes souffrances, comme il m'en est arrivé à Antioche, à Iconium, à Lystre »* **2 Timothée 3:11**, des choses que Timothée a suivies de près. Il appelle aussi Timothée *« mon véritable enfant dans la foi »* **1 Timothée 1:2** : Paul parle ainsi de ceux qu'il a lui-même amenés au Christ. Il est donc probable que Timothée, sa mère et sa grand-mère sont devenus chrétiens lors de ce premier passage, et que le jeune homme a vu ce qu'il en coûtait d'annoncer l'Évangile.
 
 ## Avec Paul (vers 50-52)
 
