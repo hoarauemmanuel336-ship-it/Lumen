@@ -68,7 +68,7 @@ Une édition retouchée du *Livre des papes* écrira que Nicée s'était réuni 
 
 Pendant ce temps, Constantin fait bâtir à Rome de grandes églises, les basiliques, dont celle du Latran, la cathédrale du pape, et celle de Saint-Pierre, au-dessus de la tombe de l'apôtre. Le *Livre des papes* a recopié, au milieu de la vie de Sylvestre, de longues listes de cadeaux.
 
-D'après ces listes, le Latran a un Christ d'argent assis au milieu des douze apôtres, chacun haut de cinq pieds. À côté se trouve le baptistère, le lieu où l'on baptise. La cuve est en porphyre, une pierre rouge sombre. Sur le bord, un agneau d'or verse l'eau, entre une statue du Sauveur et une statue de Jean-Baptiste. Jean tient les mots qu'il a dits en voyant Jésus : *« Voici l'Agneau de Dieu, celui qui enlève le péché du monde. »* **Jean 1:29** Tout autour, l'eau coule aussi de sept cerfs d'argent. Au milieu, dans une coupe d'or portée par une colonne, on brûle du baume aux jours de Pâques. Sur la tombe de Pierre, Constantin et sa mère Hélène ont mis une croix d'or gravée à leurs noms.
+D'après ces listes, le Latran a un Christ d'argent assis au milieu des douze Apôtres, chacun haut de cinq pieds. À côté se trouve le baptistère, le lieu où l'on baptise. La cuve est en porphyre, une pierre rouge sombre. Sur le bord, un agneau d'or verse l'eau, entre une statue du Sauveur et une statue de Jean-Baptiste. Jean tient les mots qu'il a dits en voyant Jésus : *« Voici l'Agneau de Dieu, celui qui enlève le péché du monde. »* **Jean 1:29** Tout autour, l'eau coule aussi de sept cerfs d'argent. Au milieu, dans une coupe d'or portée par une colonne, on brûle du baume aux jours de Pâques. Sur la tombe de Pierre, Constantin et sa mère Hélène ont mis une croix d'or gravée à leurs noms.
 
 De la part que Sylvestre a prise à ces travaux, les listes disent seulement que l'empereur a bâti la basilique de Saint-Paul sur son conseil. Le *Livre des papes* lui attribue aussi une fondation plus simple, une église de quartier sur le terrain d'un de ses prêtres, Équitius. À sa place est aujourd'hui Saint-Martin-aux-Monts, près du jardin de la lampe.
 
@@ -136,7 +136,7 @@ Le dragon n'est pas tué, mais enfermé jusqu'au Jugement. L'auteur conclut que 
 
 ### Les derniers mots
 
-Une main plus récente a ajouté la mort du saint. Affaibli, Sylvestre réunit son clergé et embrasse chacun. « Avant tout, je vous recommande à tous la plus grande charité, car en elle tiennent toutes les vertus. » Il leur confie l'Église, fondée sur l'enseignement des apôtres, et leur demande de veiller, pour que le loup n'entre pas dans le troupeau et que l'ennemi ne sème pas l'ivraie, la mauvaise herbe, au milieu du blé. Il meurt pendant qu'ils chantent des psaumes en pleurant. Ces paroles sont de l'écrivain, et personne n'a noté celles du saint.
+Une main plus récente a ajouté la mort du saint. Affaibli, Sylvestre réunit son clergé et embrasse chacun. « Avant tout, je vous recommande à tous la plus grande charité, car en elle tiennent toutes les vertus. » Il leur confie l'Église, fondée sur l'enseignement des Apôtres, et leur demande de veiller, pour que le loup n'entre pas dans le troupeau et que l'ennemi ne sème pas l'ivraie, la mauvaise herbe, au milieu du blé. Il meurt pendant qu'ils chantent des psaumes en pleurant. Ces paroles sont de l'écrivain, et personne n'a noté celles du saint.
 
 ## La fausse Donation
 

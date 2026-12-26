@@ -83,7 +83,7 @@ Les Apôtres sont envoyés au monde entier, et Jérusalem a besoin de quelqu'un 
 
 L'évêque, du grec *episkopos*, « celui qui veille », est le pasteur d'une Église : il l'enseigne, il préside sa prière, il en répond. Pierre garde la charge que Jésus lui a confiée pour tous. Jacques a celle d'une ville, et cette ville est celle où Jésus est mort et ressuscité.
 
-Paul, qui avait d'abord persécuté les chrétiens, monte à Jérusalem trois ans après sa conversion pour rencontrer Pierre. Beaucoup se méfient encore de lui. Il passe quinze jours chez Pierre et, des autres apôtres, ne voit que Jacques.
+Paul, qui avait d'abord persécuté les chrétiens, monte à Jérusalem trois ans après sa conversion pour rencontrer Pierre. Beaucoup se méfient encore de lui. Il passe quinze jours chez Pierre et, des autres Apôtres, ne voit que Jacques.
 
 Vers l'an 44, le roi Hérode Agrippa fait décapiter Jacques, le frère de Jean, et jette Pierre en prison. Une nuit, un ange l'en fait sortir. Pierre frappe à la porte d'une maison où l'on prie pour lui, fait signe à tous de se taire et raconte sa délivrance. Avant de repartir, il leur dit : *« Annoncez-le à Jacques et aux frères. »* **Actes 12:17** Le livre des Actes des Apôtres, qui raconte les débuts de l'Église, ne présente pas ce Jacques. Il le nomme comme quelqu'un que tout le monde connaît.
 

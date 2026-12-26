@@ -97,7 +97,7 @@ Un religieux dominicain, qui veut le connaître, se présente au couvent. On l'e
 
 « Père, s'il y a là une faute, c'est la faute de l'Évangile de Jésus-Christ, qui nous commande de n'avoir qu'une seule tunique. Je viens de laver mon habit. Vous pouvez le voir là-bas, étendu sur cette pierre. Comme je n'en ai pas d'autre, j'attends qu'il sèche un peu pour le remettre. »
 
-En envoyant ses apôtres, Jésus leur avait dit de ne rien emporter, *« ni sac pour la route, ni deux tuniques, ni sandales, ni bâton »* **Matthieu 10:10**. On demanda un jour à Pierre comment s'unir à Dieu. « La pauvreté, la pauvreté, la pauvreté », dit-il.
+En envoyant ses Apôtres, Jésus leur avait dit de ne rien emporter, *« ni sac pour la route, ni deux tuniques, ni sandales, ni bâton »* **Matthieu 10:10**. On demanda un jour à Pierre comment s'unir à Dieu. « La pauvreté, la pauvreté, la pauvreté », dit-il.
 
 Ses frères ne seront pas propriétaires des murs où ils dorment. Le règlement qu'il fait adopter le prévoit : chaque année, le gardien ira porter les clés au maître de la maison, le remerciera de les avoir laissés y vivre, et le priera de les y laisser encore, pour l'amour de Dieu. S'il veut la reprendre, ils s'en iront.
 

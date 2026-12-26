@@ -59,7 +59,7 @@ Cet époux, c'est le Christ. L'image vient de la Bible, où Dieu aime son peuple
 
 Dès les premiers siècles, des chrétiennes ont voulu vivre cette parole jusqu'au bout. Elles ne se mariaient pas, afin d'appartenir au Christ sans partage. On les appelait les vierges, et l'Église en faisait grand cas, tout en tenant le mariage pour un don de Dieu et un sacrement. Marcelline avait reçu le voile à Rome, des mains du pape. Ambroise lui donne Agnès pour grande sœur.
 
-Agnès dit que le Christ l'a choisie le premier. Tout est parti de lui, et elle tient la parole qu'elle lui a donnée. *« Ce n'est pas vous qui m'avez choisi ; c'est moi qui vous ai choisis »* **Jean 15:16**, disait Jésus à ses apôtres, la veille de sa mort. Ambroise compte donc, « dans une seule victime, deux martyres, celui de la pudeur et celui de la religion ». La religion, ici, c'est sa foi. La pudeur, dans la langue d'Ambroise, est le respect de soi-même et de ce que l'on a promis à Dieu.
+Agnès dit que le Christ l'a choisie le premier. Tout est parti de lui, et elle tient la parole qu'elle lui a donnée. *« Ce n'est pas vous qui m'avez choisi ; c'est moi qui vous ai choisis »* **Jean 15:16**, disait Jésus à ses Apôtres, la veille de sa mort. Ambroise compte donc, « dans une seule victime, deux martyres, celui de la pudeur et celui de la religion ». La religion, ici, c'est sa foi. La pudeur, dans la langue d'Ambroise, est le respect de soi-même et de ce que l'on a promis à Dieu.
 
 ### Damase et la peur
 
@@ -153,4 +153,4 @@ Chaque année, le 21 janvier, on apporte deux agneaux vivants à la basilique de
 
 L'usage est ancien. Pendant longtemps, les moines de Sainte-Agnès devaient chaque année deux agneaux à la cathédrale de Rome, en guise de loyer.
 
-Agnès est nommée aussi à la messe, dans la première prière eucharistique, la plus ancienne de Rome. Au milieu des papes et des apôtres, le prêtre peut y dire sept noms de femmes martyres, et le sien en est un. Prudence avait terminé son poème en lui parlant. Il se savait pécheur, et il lui demandait seulement de tourner vers lui son visage.
+Agnès est nommée aussi à la messe, dans la première prière eucharistique, la plus ancienne de Rome. Au milieu des papes et des Apôtres, le prêtre peut y dire sept noms de femmes martyres, et le sien en est un. Prudence avait terminé son poème en lui parlant. Il se savait pécheur, et il lui demandait seulement de tourner vers lui son visage.

@@ -32,7 +32,7 @@ Elle a vu cette lumière depuis l'âge de trois ans. Pendant près de quarante a
 
 ### La dixième enfant
 
-Hildegarde naît en 1098, dans le diocèse de Mayence, en Allemagne. Son père s'appelle Hildebert, sa mère Mathilde. Ce sont des nobles, riches en terres, et des chrétiens fervents. Le lieu exact de sa naissance n'est pas sûr : la famille avait des biens à Bermersheim, près d'Alzey, et les historiens hésitent entre ce village et Niederhosenbach, où la famille vivait alors. Guibert, qui recueillera plus tard ses souvenirs, rapporte un détail. Hildegarde est la dixième enfant de ses parents. Dans la Bible, la loi de Moïse demande de donner à Dieu le dixième des récoltes, qu'on appelle la dîme. Les parents décident d'un commun accord de lui donner leur dixième enfant.
+Hildegarde naît en 1098, dans le diocèse de Mayence, en Allemagne. Son père s'appelle Hildebert, sa mère Mathilde. Ce sont des nobles, riches en terres, et des chrétiens fervents. Le lieu exact de sa naissance n'est pas sûr : la famille avait des biens à Bermersheim, près d'Alzey, et les historiens hésitent entre ce village et Niederhosenbach, où la famille vivait alors. Guibert, qui recueillera plus tard ses souvenirs, rapporte un détail. Hildegarde est la dixième enfant de ses parents. Dans la Bible, la Loi de Moïse demande de donner à Dieu le dixième des récoltes, qu'on appelle la dîme. Les parents décident d'un commun accord de lui donner leur dixième enfant.
 
 À cette époque, on peut offrir un enfant à un monastère. On l'appelle un oblat, du latin *oblatus*, « offert ». La règle de saint Benoît, que suivent la plupart des moines d'Occident, prévoit ce geste. Hildegarde a huit ans quand ses parents l'offrent.
 

@@ -108,7 +108,7 @@ Hubert s'éveille. Il réfléchit à ce qu'il a vu, retient le jour et l'heure, 
 
 Au printemps 727, il sent que le moment approche. Il va dans l'église de Lambert et reste très longtemps en prière près du tombeau. En pleurant, il baise l'autel et demande à tous les frères de prier pour lui.
 
-De là, il passe dans une autre église de Liège, qu'il a fait bâtir en l'honneur des apôtres. Il s'agenouille devant l'autel de saint Albin et dit un verset : *« le juste laissera un souvenir éternel »* **Psaumes 112:6**. Puis il se lève, va au mur et y étend les deux bras, les mains à plat sur les pierres. « Faites creuser ici, juste de cette longueur. C'est là que je voudrais reposer, misérable et indigne. Et priez le Christ pour moi, je vous en supplie, à cause de Dieu, car mon temps est proche, et bientôt viendra le jour où je devrai me présenter devant mon juge. »
+De là, il passe dans une autre église de Liège, qu'il a fait bâtir en l'honneur des Apôtres. Il s'agenouille devant l'autel de saint Albin et dit un verset : *« le juste laissera un souvenir éternel »* **Psaumes 112:6**. Puis il se lève, va au mur et y étend les deux bras, les mains à plat sur les pierres. « Faites creuser ici, juste de cette longueur. C'est là que je voudrais reposer, misérable et indigne. Et priez le Christ pour moi, je vous en supplie, à cause de Dieu, car mon temps est proche, et bientôt viendra le jour où je devrai me présenter devant mon juge. »
 
 Le clerc ajoute seulement : « Comme il l'avait dit, au trentième jour, nous avons rapporté là son saint corps. »
 
@@ -158,13 +158,13 @@ Il récite le Credo, la profession de foi des chrétiens : « Je crois en Dieu, 
 
 Il y a trente milles de Fura à Liège, et on porte le corps à pied. Sur le chemin, les villages se vident. Des bergers et des laboureurs voient passer le cortège de loin et accourent à travers champs en se frappant la poitrine. « Qu'allons-nous faire maintenant ? Que va-t-il advenir de nous ? C'était notre défenseur, notre aide dans le danger, le consolateur de ceux qui souffrent. » Beaucoup se joignent à la marche.
 
-À l'approche de Liège, les prêtres et les moines viennent à leur rencontre avec des croix et des chandeliers. Ils voudraient chanter, et ils pleurent. « Ô notre doux médecin, toi qui soignais nos maladies, malheur à nous, puisque nous restons au monde sans toi ! » On le veille toute la nuit dans l'église des apôtres. Le lendemain, on lui met l'aube et la chasuble, les vêtements qu'il portait pour dire la messe, et on le descend dans la tombe qu'il avait mesurée de ses bras.
+À l'approche de Liège, les prêtres et les moines viennent à leur rencontre avec des croix et des chandeliers. Ils voudraient chanter, et ils pleurent. « Ô notre doux médecin, toi qui soignais nos maladies, malheur à nous, puisque nous restons au monde sans toi ! » On le veille toute la nuit dans l'église des Apôtres. Le lendemain, on lui met l'aube et la chasuble, les vêtements qu'il portait pour dire la messe, et on le descend dans la tombe qu'il avait mesurée de ses bras.
 
 ## Du tombeau à la forêt (743-825)
 
 ### Seize ans après
 
-En 743, les gardiens de l'église des apôtres disent avoir des visions : il faut relever le corps de l'évêque. Ils ont peur de se tromper. Après deux jours de jeûne, ils posent sur l'autel le livre des Évangiles et celui des prières de la messe, et les ouvrent pour y chercher une réponse. Dans le premier, ils tombent sur les paroles de l'ange : *« Ne crains pas, Marie, car tu as trouvé grâce auprès de Dieu. »* **Luc 1:30**. Dans l'autre, sur une prière pour les voyageurs : « Dirige le chemin de ton serviteur. »
+En 743, les gardiens de l'église des Apôtres disent avoir des visions : il faut relever le corps de l'évêque. Ils ont peur de se tromper. Après deux jours de jeûne, ils posent sur l'autel le livre des Évangiles et celui des prières de la messe, et les ouvrent pour y chercher une réponse. Dans le premier, ils tombent sur les paroles de l'ange : *« Ne crains pas, Marie, car tu as trouvé grâce auprès de Dieu. »* **Luc 1:30**. Dans l'autre, sur une prière pour les voyageurs : « Dirige le chemin de ton serviteur. »
 
 Le dimanche 3 novembre, au petit matin, ils soulèvent la dalle, lentement, et n'osent pas regarder. Resterait-il seulement un peu de poussière ? Enfin ils s'approchent et regardent à l'intérieur. Le corps est entier, les vêtements aussi, et les cheveux du vieil évêque ne sont plus blancs. Son visage est mouillé comme par la rosée. Le clerc est parmi eux, et il avoue leur surprise : « Aucun de nous n'y pensait, aucun de nous n'y croyait. Et maintenant, qu'allons-nous faire ? » Ils ont vécu et mangé avec cet homme. Ils se reprochent d'avoir eu le cœur dur, et ils lui demandent de leur pardonner.
 

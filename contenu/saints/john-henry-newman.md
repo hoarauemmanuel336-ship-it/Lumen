@@ -6,7 +6,7 @@ dates: 1801-1890
 fete: 10-09
 periode: depuis-1800
 annee: 1890
-resume: Prédicateur écouté de tout Oxford, il a quitté l'Église d'Angleterre à quarante-quatre ans pour devenir catholique, parce qu'il avait reconnu dans l'Église de Rome celle des apôtres.
+resume: Prédicateur écouté de tout Oxford, il a quitté l'Église d'Angleterre à quarante-quatre ans pour devenir catholique, parce qu'il avait reconnu dans l'Église de Rome celle des Apôtres.
 legende: Le cardinal Newman, photographié par Herbert Rose Barraud en 1887.
 image_auteur: -
 image_licence: domaine public
@@ -57,7 +57,7 @@ On attend de lui des merveilles. En 1820, épuisé de travail, il échoue presqu
 
 ### Les années d'Oriel
 
-Les premières années, il est très seul. Un jour qu'il fait sa promenade sans personne, le directeur du collège le croise et lui dit en s'inclinant une phrase latine : *Nunquam minus solus quam cum solus*, « jamais moins seul que lorsqu'on est seul ». Ses aînés l'instruisent. Ils lui apprennent à peser ses mots, à croire que le baptême fait vraiment naître à une vie nouvelle, et que les évêques tiennent leur charge des apôtres, de main en main, depuis les origines.
+Les premières années, il est très seul. Un jour qu'il fait sa promenade sans personne, le directeur du collège le croise et lui dit en s'inclinant une phrase latine : *Nunquam minus solus quam cum solus*, « jamais moins seul que lorsqu'on est seul ». Ses aînés l'instruisent. Ils lui apprennent à peser ses mots, à croire que le baptême fait vraiment naître à une vie nouvelle, et que les évêques tiennent leur charge des Apôtres, de main en main, depuis les origines.
 
 En 1824, il est ordonné diacre dans l'Église d'Angleterre et devient vicaire d'une paroisse d'Oxford, Saint-Clément. En 1826, il devient l'un des tuteurs d'Oriel, chargé des étudiants, et il sort, dit-il, de sa coquille. En 1828, on lui confie l'église de l'université, Sainte-Marie-la-Vierge, au milieu de la ville.
 
@@ -83,7 +83,7 @@ Après quelques jours de maladie à Lyon, il rentre sans s'arrêter, ni de jour 
 
 ### Les *Tracts*
 
-Newman et ses amis s'inquiètent de ce qu'il appelle le libéralisme en religion : l'idée qu'il n'y a pas de vérité en religion, et que l'Église n'est qu'un service de l'État. Il veut rappeler à l'Église d'Angleterre qu'elle est une part de l'Église une, sainte, catholique et apostolique, fondée par le Christ sur les apôtres, avec des évêques qui leur succèdent et des sacrements qui donnent la grâce.
+Newman et ses amis s'inquiètent de ce qu'il appelle le libéralisme en religion : l'idée qu'il n'y a pas de vérité en religion, et que l'Église n'est qu'un service de l'État. Il veut rappeler à l'Église d'Angleterre qu'elle est une part de l'Église une, sainte, catholique et apostolique, fondée par le Christ sur les Apôtres, avec des évêques qui leur succèdent et des sacrements qui donnent la grâce.
 
 Il commence seul, « de ma propre tête », dit-il, une série de petites brochures, les *Tracts pour notre temps*. Keble et Edward Pusey le rejoignent. Newman cherche une voie moyenne, la *via media*, entre le protestantisme et ce qu'il croit encore être les erreurs de Rome, contre lesquelles il écrit avec force.
 
@@ -119,13 +119,13 @@ En février 1841, il publie le *Tract 90*. Il y montre que les trente-neuf artic
 
 Le 19 avril 1842, il s'installe pour de bon dans une petite maison de Littlemore. Des jeunes gens le rejoignent, et ils mènent ensemble une vie presque monastique, de prière et d'étude.
 
-En 1843, il écrit à un ami qu'il croit l'Église catholique romaine l'Église des apôtres, et il retire publiquement ce qu'il a écrit de dur contre elle. Le 18 septembre, il renonce à Sainte-Marie, et le 25, à Littlemore, il prêche son dernier sermon anglican, *La séparation des amis*. Selon la tradition, sa voix se brise, et ses auditeurs sanglotent. Quand Oxford comprend qu'elle n'entendra plus cette voix, Shairp compare le vide qui s'installe au silence qui tombe, pour quelqu'un qui prie la nuit dans une immense cathédrale, quand la grande cloche se tait d'un coup.
+En 1843, il écrit à un ami qu'il croit l'Église catholique romaine l'Église des Apôtres, et il retire publiquement ce qu'il a écrit de dur contre elle. Le 18 septembre, il renonce à Sainte-Marie, et le 25, à Littlemore, il prêche son dernier sermon anglican, *La séparation des amis*. Selon la tradition, sa voix se brise, et ses auditeurs sanglotent. Quand Oxford comprend qu'elle n'entendra plus cette voix, Shairp compare le vide qui s'installe au silence qui tombe, pour quelqu'un qui prie la nuit dans une immense cathédrale, quand la grande cloche se tait d'un coup.
 
 ### Le développement de la doctrine
 
-Pendant deux ans, il attend, de peur d'agir sous le coup d'un sentiment qui passerait. Il travaille à un livre, l'*Essai sur le développement de la doctrine chrétienne*, pour régler la dernière question qui le retient. L'Église catholique enseigne des choses que l'on ne trouve pas telles quelles dans les premiers siècles. Est-ce qu'elle a ajouté à la foi des apôtres, ou bien est-ce la même foi qui a grandi ?
+Pendant deux ans, il attend, de peur d'agir sous le coup d'un sentiment qui passerait. Il travaille à un livre, l'*Essai sur le développement de la doctrine chrétienne*, pour régler la dernière question qui le retient. L'Église catholique enseigne des choses que l'on ne trouve pas telles quelles dans les premiers siècles. Est-ce qu'elle a ajouté à la foi des Apôtres, ou bien est-ce la même foi qui a grandi ?
 
-Il répond qu'une idée vivante grandit en restant elle-même. Au fil des siècles, des questions nouvelles se posent, et l'Église découvre ce que contenait la foi reçue des apôtres, sans rien y ajouter d'étranger : elle change pour rester la même. « Dans un monde plus haut, il en va autrement ; mais ici-bas, vivre, c'est changer, et être parfait, c'est avoir changé souvent. » Il reconnaît dans l'Église de Rome, avec ses faiblesses, l'Église de saint Athanase et des Pères.
+Il répond qu'une idée vivante grandit en restant elle-même. Au fil des siècles, des questions nouvelles se posent, et l'Église découvre ce que contenait la foi reçue des Apôtres, sans rien y ajouter d'étranger : elle change pour rester la même. « Dans un monde plus haut, il en va autrement ; mais ici-bas, vivre, c'est changer, et être parfait, c'est avoir changé souvent. » Il reconnaît dans l'Église de Rome, avec ses faiblesses, l'Église de saint Athanase et des Pères.
 
 Autour de lui, ses jeunes compagnons n'attendent plus. Ambrose St John et John Dalgairns sont reçus dans l'Église catholique. Le 3 octobre 1845, Newman renonce à sa place de *fellow* d'Oriel. Il écrit à Pusey : « Il peut maintenant m'arriver n'importe quoi, n'importe quel jour. »
 

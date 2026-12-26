@@ -65,7 +65,7 @@ L'auteur a rassemblé autour de Sébastien plusieurs martyrs que l'on honorait �
 
 Sébastien, dans ce récit, vient de Narbonne, en Gaule, et il est citoyen de Milan. Les empereurs Dioclétien et Maximien l'aiment tant qu'ils lui confient la première cohorte, une troupe de leur garde, et veulent toujours l'avoir auprès d'eux. Ils ignorent qu'il est chrétien. S'il porte le manteau militaire, c'est « seulement pour affermir les âmes des chrétiens qu'il voyait faiblir dans les tourments ». L'uniforme lui ouvre les prisons.
 
-Il se cache donc, et le récit ne le lui reproche pas. L'Église n'a jamais demandé à ses enfants de courir au-devant de la mort. Jésus avait même dit à ses apôtres : *« Quand on vous persécutera dans une ville, fuyez dans une autre. »* **Matthieu 10:23** On pouvait se taire, partir, attendre. On ne pouvait pas renier.
+Il se cache donc, et le récit ne le lui reproche pas. L'Église n'a jamais demandé à ses enfants de courir au-devant de la mort. Jésus avait même dit à ses Apôtres : *« Quand on vous persécutera dans une ville, fuyez dans une autre. »* **Matthieu 10:23** On pouvait se taire, partir, attendre. On ne pouvait pas renier.
 
 ### Les deux frères
 

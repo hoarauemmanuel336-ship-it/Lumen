@@ -120,7 +120,7 @@ Paolo Consiglieri, un ami de Carafa, est le quatrième. Les autres membres de la
 
 Les conditions tiennent en deux points. La communauté n'aura ni terres, ni rentes, ni revenus fixes. Elle ne mendiera pas non plus, comme le font les franciscains. Elle attendra ce qu'on voudra bien lui donner. Gaétan a lu dans les Actes des Apôtres comment vivaient les premiers chrétiens : *« La multitude des croyants n'avait qu'un cœur et qu'une âme ; personne ne disait sien ce qui lui appartenait, mais ils avaient tout en commun. »* **Actes 4:32**
 
-À la cour du pape, on trouve cela impossible. Les temps sont trop durs, dit-on, et la charité trop refroidie. Les quatre répondent que les apôtres ont vécu dans un temps pire encore, et qu'aucun n'est mort de faim. Clément VII hésite de mai à juin 1524, puis il signe.
+À la cour du pape, on trouve cela impossible. Les temps sont trop durs, dit-on, et la charité trop refroidie. Les quatre répondent que les Apôtres ont vécu dans un temps pire encore, et qu'aucun n'est mort de faim. Clément VII hésite de mai à juin 1524, puis il signe.
 
 Gaétan se défait de tout. Il vend sa charge à la cour et donne l'argent aux pauvres. Les églises dont il touchait les revenus, il les rend au pape, sans chercher à les faire passer à ses parents. Le 22 août, il cède ses dernières terres à deux cousins de Vicence, et leur explique pourquoi : « Je vois le Christ pauvre, et moi riche ; lui méprisé, et moi honoré ; lui dans les peines, et moi dans les délices. Je désire faire quelque pas vers lui. » Il leur demande une seule chose, par charité, cinquante ducats, pour payer une dette qu'il a faite en donnant des aumônes.
 

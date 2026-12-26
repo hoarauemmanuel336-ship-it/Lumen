@@ -153,7 +153,7 @@ L'évêque dépose les martyrs sous l'autel. Il s'était réservé cette place, 
 
 À l'automne, une lettre d'Augustin arrive de la campagne. Il avoue ses erreurs passées, demande le baptême et veut savoir quoi lire pour s'y préparer. Ambroise conseille le prophète Isaïe. Augustin n'en comprend pas la première page et remet la suite à plus tard. Au début du printemps, il s'inscrit avec son fils Adéodat et son ami Alypius.
 
-Pendant le Carême, l'évêque instruit chaque jour les candidats. La nuit de Pâques, ils descendent dans la cuve du baptistère, sont plongés dans l'eau et reçoivent un vêtement blanc. À Milan, l'évêque se penche ensuite pour leur laver les pieds, comme le Christ l'a fait à ses apôtres. Rome n'a pas cet usage, et Ambroise le sait. Il veut suivre Rome en tout, dit-il, mais les Milanais aussi ont leur bon sens. Ce n'est qu'après cette nuit qu'il explique aux baptisés ce qu'ils ont vécu.
+Pendant le Carême, l'évêque instruit chaque jour les candidats. La nuit de Pâques, ils descendent dans la cuve du baptistère, sont plongés dans l'eau et reçoivent un vêtement blanc. À Milan, l'évêque se penche ensuite pour leur laver les pieds, comme le Christ l'a fait à ses Apôtres. Rome n'a pas cet usage, et Ambroise le sait. Il veut suivre Rome en tout, dit-il, mais les Milanais aussi ont leur bon sens. Ce n'est qu'après cette nuit qu'il explique aux baptisés ce qu'ils ont vécu.
 
 Quelques mois plus tard, Maxime passe les Alpes, comme il l'avait prédit. Justine s'enfuit avec son fils chez Théodose, l'empereur d'Orient, qui bat Maxime en 388 et s'installe à Milan. C'est un général espagnol, catholique convaincu, généreux et coléreux.
 

@@ -82,7 +82,7 @@ Une maladie effraie les îles plus que toutes les autres : la lèpre. Elle s'att
 
 En 1865, le royaume vote une loi pour l'arrêter : tout malade sera séparé des siens. On choisit pour eux, au nord de Molokaï, une langue de terre que la mer entoure de trois côtés et que ferme, du quatrième, une falaise de plus de quatre cents mètres. On y trouve deux villages, Kalawao et Kalaupapa. Les malades y sont débarqués et n'en reviennent pas. Le soir où il partira d'Honolulu pour Molokaï, Clifford entendra encore, sur un petit quai à la sortie de la ville, une plainte continue coupée de sanglots, et une femme qui crie : « Ô mon mari ! »
 
-La loi de Moïse demandait déjà la même chose : *« Il est impur : il habitera à l'écart, sa demeure sera hors du camp. »* **Lévitique 13:46** Dans l'Évangile, Jésus a fait le geste que personne n'osait : *« Saisi de compassion, Jésus étendit la main, le toucha et lui dit : “Je le veux, sois purifié.” »* **Marc 1:41**
+La Loi de Moïse demandait déjà la même chose : *« Il est impur : il habitera à l'écart, sa demeure sera hors du camp. »* **Lévitique 13:46** Dans l'Évangile, Jésus a fait le geste que personne n'osait : *« Saisi de compassion, Jésus étendit la main, le toucha et lui dit : “Je le veux, sois purifié.” »* **Marc 1:41**
 
 ## Kalawao (1873-1884)
 

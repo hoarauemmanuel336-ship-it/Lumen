@@ -116,7 +116,7 @@ En revenant de chez le roi, elle trouve à Alvastra son fils Benoît, un enfant,
 
 ### Un monastère à Vadstena
 
-Dans ces années, elle reçoit la règle d'un ordre nouveau, l'ordre du Très-Saint-Sauveur. Une règle est le texte qui fixe la vie d'une communauté religieuse. Celle de Brigitte prévoit des monastères doubles : des religieuses et des moines y forment une seule communauté, mais vivent dans deux clôtures séparées, et le dimanche les moines prêchent au peuple. À la tête de tous, une abbesse, en l'honneur de la Vierge Marie, tandis que les treize prêtres rappellent les apôtres.
+Dans ces années, elle reçoit la règle d'un ordre nouveau, l'ordre du Très-Saint-Sauveur. Une règle est le texte qui fixe la vie d'une communauté religieuse. Celle de Brigitte prévoit des monastères doubles : des religieuses et des moines y forment une seule communauté, mais vivent dans deux clôtures séparées, et le dimanche les moines prêchent au peuple. À la tête de tous, une abbesse, en l'honneur de la Vierge Marie, tandis que les treize prêtres rappellent les Apôtres.
 
 Le roi Magnus et la reine Blanche lèguent en 1346 leur domaine de Vadstena, au bord du lac Vättern, pour que le monastère y soit bâti. En chevauchant vers Vadstena, racontent ses confesseurs, Brigitte reçoit en une heure, presque d'un seul tenant, tout un livre de questions et de réponses. Mais pour fonder un ordre, il faut l'accord du pape.
 

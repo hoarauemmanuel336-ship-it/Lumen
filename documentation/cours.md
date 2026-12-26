@@ -37,7 +37,7 @@ Le texte des leçons, les introductions, les tableaux et les cartes ne portent n
 
 ## Les mots écrits comme dans la Chérubin
 
-Les cours, les diagrammes et le parcours écrivent ces mots comme la Chérubin (Emmanuel, le 26 décembre) :
+Les cours, les diagrammes, le parcours, les notes de la Bible, les vies des saints, les introductions et les notes de Mémoriser écrivent ces mots comme la Chérubin (Emmanuel, le 26 décembre) :
 
 - « l’Alliance » pour celle que Dieu conclut, « la nouvelle Alliance », « l’ancienne Alliance », « l’arche de l’Alliance » ; « alliance » entre des hommes, pour le mariage, l’anneau et la politique, dans « faire alliance » et « d’alliance », et quand on définit le mot.
 - « la Loi » pour celle de Moïse, « la Loi ancienne », « la Loi nouvelle » ; « loi » pour une règle particulière, la loi naturelle ou la loi civile.

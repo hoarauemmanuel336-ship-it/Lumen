@@ -37,7 +37,7 @@ La tradition place cette naissance en 1416, ce qui lui donne quatre-vingt-onze a
 
 À treize ans, ses parents le conduisent au couvent franciscain de San Marco, dans la même région, pour accomplir la promesse. Il y sert à la sacristie, où l'on prépare la messe, il va demander l'aumône pour les frères, et la nuit il prie longuement devant le crucifix. Au bout d'un an, les frères le supplient de rester. Il répond que ce n'est pas la volonté de Dieu.
 
-Il part alors en pèlerinage avec ses parents. Ils vont à Assise, puis à Rome. Là, l'adolescent voit passer un cardinal en grand équipage et lui dit en face que ni le Christ ni ses apôtres n'ont recherché une telle pompe. Le cardinal ne se fâche pas. « Ne te scandalise pas, mon fils. Si nous faisions autrement, les gens du monde nous mépriseraient, et l'ordre des apôtres ne vaudrait plus grand-chose à leurs yeux. »
+Il part alors en pèlerinage avec ses parents. Ils vont à Assise, puis à Rome. Là, l'adolescent voit passer un cardinal en grand équipage et lui dit en face que ni le Christ ni ses Apôtres n'ont recherché une telle pompe. Le cardinal ne se fâche pas. « Ne te scandalise pas, mon fils. Si nous faisions autrement, les gens du monde nous mépriseraient, et l'ordre des apôtres ne vaudrait plus grand-chose à leurs yeux. »
 
 ### La pioche
 
@@ -179,7 +179,7 @@ Il retouche sa règle trois fois. À partir de 1501, elle est accompagnée d'une
 
 Le dimanche des Rameaux de 1507, une semaine avant Pâques, François tombe malade. Pendant trois jours, le mal augmente, et il ne veut pas qu'on l'aide. Le Jeudi saint, on se souvient du dernier repas de Jésus, quand il donna son corps et son sang à ses disciples. François se fait conduire à l'église. Il s'agenouille en larmes et passe à son cou la corde qui lui sert de ceinture, selon l'usage de ses frères. Il reçoit la communion et reste ensuite pour l'office, jusqu'à ce que les frères, le voyant si faible, le ramènent.
 
-Chez les Minimes, ce jour-là, on lave les pieds des frères, comme Jésus les lava aux apôtres. L'un d'eux lui demande s'il veut qu'on lave les siens. Pas aujourd'hui, répond-il. Demain, ils feront de lui ce qu'ils voudront.
+Chez les Minimes, ce jour-là, on lave les pieds des frères, comme Jésus les lava aux Apôtres. L'un d'eux lui demande s'il veut qu'on lave les siens. Pas aujourd'hui, répond-il. Demain, ils feront de lui ce qu'ils voudront.
 
 Le lendemain matin, 2 avril, il les fait tous venir dans sa cellule. Il leur demande avec douceur de garder leur règle et de s'aimer entre eux. Puis il désigne frère Bernardin pour le remplacer, en attendant que l'ordre se réunisse et choisisse un chef. Bernardin proteste : il est indigne, et d'autres sont plus savants. Raison de plus pour accepter, dit François, et il cite saint Paul : *« Car la sagesse de ce monde est folie devant Dieu. »* **1 Corinthiens 3:19**
 

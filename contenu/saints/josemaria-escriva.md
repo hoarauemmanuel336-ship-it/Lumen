@@ -114,7 +114,7 @@ Au début d'avril 1931, il fait le compte de ceux qui récitent avec lui les pri
 
 Quelques jours plus tard, le roi quitte le pays et la République est proclamée. Le nouveau régime veut un État sans religion et retirera l'enseignement aux congrégations religieuses. La colère contre l'Église devient parfois violente. Un jour, trois hommes croisent Escriva dans la rue. L'un lève le bras pour le frapper. Un autre l'arrête, se penche vers le prêtre et l'appelle « petit âne » pour se moquer. Il passe son chemin en tremblant à l'intérieur. Le mot l'a saisi. C'est celui qu'il se donne à lui-même devant Dieu dans ses carnets, un âne, et un âne galeux.
 
-En août 1931, le jour de la Transfiguration, la fête de Jésus apparu en pleine lumière à trois de ses apôtres, il célèbre la messe au Patronato. Il élève l'hostie quand une phrase de l'Évangile s'impose à lui, sans bruit de voix : *« Et moi, quand j'aurai été élevé de terre, j'attirerai à moi tous les hommes. »* **Jean 12:32** Jésus parlait de sa croix. Escriva entend en plus une demande qui le concerne : que des chrétiens mettent le Christ au sommet de tous les métiers, en vivant comme lui là où ils travaillent.
+En août 1931, le jour de la Transfiguration, la fête de Jésus apparu en pleine lumière à trois de ses Apôtres, il célèbre la messe au Patronato. Il élève l'hostie quand une phrase de l'Évangile s'impose à lui, sans bruit de voix : *« Et moi, quand j'aurai été élevé de terre, j'attirerai à moi tous les hommes. »* **Jean 12:32** Jésus parlait de sa croix. Escriva entend en plus une demande qui le concerne : que des chrétiens mettent le Christ au sommet de tous les métiers, en vivant comme lui là où ils travaillent.
 
 ### À l'hôpital
 

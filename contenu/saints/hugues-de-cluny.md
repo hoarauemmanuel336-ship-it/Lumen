@@ -151,7 +151,7 @@ L'Église honore comme des saints ce pape et cet abbé, qui sur ce point n'étai
 
 La guerre a repris entre le pape et le roi. En 1083, Henri campe avec son armée autour de la basilique Saint-Pierre, et Grégoire, enfermé dans la ville, appelle Hugues pour tenter encore une réconciliation. L'abbé approche des soixante ans. Il fait le voyage et va droit chez le pape.
 
-Le roi lui fait porter un reproche habile : il est donc passé devant le tombeau des apôtres sans s'y arrêter, pour aller voir un simple mortel ? Les apôtres, répond Hugues, lui pardonneront plus vite que ne l'aurait fait ce pape sévère, s'il était allé voir le roi en premier.
+Le roi lui fait porter un reproche habile : il est donc passé devant le tombeau des Apôtres sans s'y arrêter, pour aller voir un simple mortel ? Les Apôtres, répond Hugues, lui pardonneront plus vite que ne l'aurait fait ce pape sévère, s'il était allé voir le roi en premier.
 
 Henri se radoucit et vient le trouver à Sutri, au nord de Rome. L'un de ses évêques avait fait arrêter l'abbé : le roi en demande pardon à genoux. La réconciliation échoue, et Grégoire mourra en exil en 1085.
 

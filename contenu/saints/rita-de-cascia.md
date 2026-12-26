@@ -129,7 +129,7 @@ La plaie s'infecte et sent mauvais. Ses compagnes ont du mal à rester près d'e
 
 ### L'argent dans la rivière
 
-Arrive une Année sainte. Tous les vingt-cinq ou cinquante ans, l'Église invite les fidèles à venir en pèlerinage à Rome, sur les tombes des apôtres et des martyrs, pour demander pardon et repartir à neuf. Plusieurs sœurs vont faire le voyage. Rita demande la permission. L'abbesse regarde son front et répond qu'elle doit d'abord guérir. Rita se fait apporter un onguent tout simple, en met sur la plaie, et la plaie se ferme. Au retour, elle se rouvrira.
+Arrive une Année sainte. Tous les vingt-cinq ou cinquante ans, l'Église invite les fidèles à venir en pèlerinage à Rome, sur les tombes des Apôtres et des martyrs, pour demander pardon et repartir à neuf. Plusieurs sœurs vont faire le voyage. Rita demande la permission. L'abbesse regarde son front et répond qu'elle doit d'abord guérir. Rita se fait apporter un onguent tout simple, en met sur la plaie, et la plaie se ferme. Au retour, elle se rouvrira.
 
 En chemin, il faut passer une rivière. Rita a emporté un peu d'argent. Elle le jette dans l'eau. Ses compagnes la grondent. Elle répond en souriant qu'il lui pesait, et que le Seigneur y pourvoirait.
 

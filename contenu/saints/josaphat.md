@@ -109,7 +109,7 @@ La cathédrale Sainte-Sophie est si abîmée que des planches protègent les fid
 
 Beaucoup de prêtres du diocèse savent peu de chose, et certains font payer les sacrements. Josaphat les réunit chaque année et écrit pour eux des règles, que l'on connaît par leur traduction latine. « La bonne vie du prêtre est un sermon efficace pour les gens simples », leur dit-il. Ils ne peuvent rien exiger pour un baptême, une confession ou un enterrement, et si une famille n'a rien à donner, ils n'en diront pas un mot. Ils ne frapperont personne. Ils n'iront pas boire à la taverne, ne prêteront pas à intérêt, et visiteront chaque année les villages perdus.
 
-Il leur donne aussi un catéchisme par questions et réponses, qu'ils doivent apprendre et enseigner. Que veut dire « je crois » ? Que je tiens pour certain tout ce que Dieu a enseigné aux apôtres, et les apôtres à l'Église. « Et comme il est impossible que Dieu mente, je juge tout cela plus certain que ce que je vois de mes yeux et touche de mes mains. »
+Il leur donne aussi un catéchisme par questions et réponses, qu'ils doivent apprendre et enseigner. Que veut dire « je crois » ? Que je tiens pour certain tout ce que Dieu a enseigné aux Apôtres, et les Apôtres à l'Église. « Et comme il est impossible que Dieu mente, je juge tout cela plus certain que ce que je vois de mes yeux et touche de mes mains. »
 
 Les mêmes règles sont sévères sur un autre point. Le prêtre qui refuse de lui obéir et ne le nomme pas dans les prières perd sa paroisse. Quant aux paysans des villages voisins, s'ils ne viennent pas d'eux-mêmes se confesser au grand Carême, le temps de pénitence qui précède Pâques, le magistrat les y forcera.
 

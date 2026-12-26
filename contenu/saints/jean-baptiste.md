@@ -46,7 +46,7 @@ Jean n'est pas né, et il a déjà reconnu celui qu'il doit annoncer. L'ange ava
 
 ![jean-baptiste-nom.jpg | Zacharie écrit le nom de l'enfant, fresque de Domenico Ghirlandaio, entre 1486 et 1490, à Santa Maria Novella, à Florence | - | domaine public | https://commons.wikimedia.org/wiki/File:Cappella_tornabuoni,_13,_imposizione_del_nome_al_battista.jpg]
 
-L'enfant naît. Le huitième jour, voisins et parents viennent pour la circoncision, le signe de l'alliance de Dieu avec Israël, et l'on s'apprête à l'appeler Zacharie, comme son père. Élisabeth s'y oppose : il s'appellera Jean. On lui fait remarquer que personne ne porte ce nom dans la famille, et l'on se tourne vers le père, avec des gestes. Il demande une tablette. *« Son nom est Jean. »* **Luc 1:63** À l'instant, il retrouve la parole, et ses premiers mots sont pour bénir Dieu.
+L'enfant naît. Le huitième jour, voisins et parents viennent pour la circoncision, le signe de l'Alliance de Dieu avec Israël, et l'on s'apprête à l'appeler Zacharie, comme son père. Élisabeth s'y oppose : il s'appellera Jean. On lui fait remarquer que personne ne porte ce nom dans la famille, et l'on se tourne vers le père, avec des gestes. Il demande une tablette. *« Son nom est Jean. »* **Luc 1:63** À l'instant, il retrouve la parole, et ses premiers mots sont pour bénir Dieu.
 
 Il chante alors une prière que l'Église reprend chaque matin, le *Benedictus*, « béni soit », d'après son premier mot en latin. Au milieu, le vieil homme se penche vers le nouveau-né : *« Et toi, petit enfant, tu seras appelé prophète du Très-Haut, car tu marcheras devant le Seigneur pour préparer ses chemins »* **Luc 1:76**.
 
@@ -66,7 +66,7 @@ On a voulu combler le vide. Un livre du deuxième siècle, le Protévangile de J
 
 Luc date la suite avec soin : la quinzième année de l'empereur Tibère, donc vers l'an 28. Hérode le Grand est mort depuis longtemps, un gouverneur romain, Ponce Pilate, tient Jérusalem, et les fils du roi se partagent le reste. On n'a pas entendu de prophète depuis des siècles.
 
-Le bruit court qu'il y en a un au bord du Jourdain. Le fleuve descend là entre des collines nues et chaudes, vers la mer Morte. L'homme porte un vêtement de poils de chameau et une ceinture de cuir, l'habit que la Bible donne à Élie. Il se nourrit de sauterelles, que la loi de Moïse permet et que les pauvres du désert font griller, et de miel sauvage. Il crie : *« Convertissez-vous, car le royaume des Cieux s'est approché. »* **Matthieu 3:2** Se convertir, dans sa langue, c'est faire demi-tour et revenir vers Dieu.
+Le bruit court qu'il y en a un au bord du Jourdain. Le fleuve descend là entre des collines nues et chaudes, vers la mer Morte. L'homme porte un vêtement de poils de chameau et une ceinture de cuir, l'habit que la Bible donne à Élie. Il se nourrit de sauterelles, que la Loi de Moïse permet et que les pauvres du désert font griller, et de miel sauvage. Il crie : *« Convertissez-vous, car le royaume des Cieux s'est approché. »* **Matthieu 3:2** Se convertir, dans sa langue, c'est faire demi-tour et revenir vers Dieu.
 
 On accourt de Jérusalem et de toute la Judée. Les gens avouent leurs péchés, et il les plonge dans le fleuve. Les Juifs avaient l'habitude des bains de purification, que chacun prend soi-même et recommence souvent. Ici, un autre vous plonge, et cela veut dire que l'on change de vie pour se préparer à la venue de Dieu. Ce baptême n'est pas encore celui des chrétiens. Jean le sait et le dit : *« Moi, je vous baptise dans l'eau, pour la conversion ; mais celui qui vient après moi est plus fort que moi, et je ne suis pas digne de porter ses sandales. Lui vous baptisera dans l'Esprit Saint et le feu. »* **Matthieu 3:11**
 
@@ -126,7 +126,7 @@ Dans la Bible, l'époux est Dieu et l'épouse est son peuple. Les foules apparti
 
 Hérode Antipas, fils d'Hérode le Grand, gouverne la Galilée et, de l'autre côté du Jourdain, le pays où Jean a baptisé. Josèphe raconte son mariage. Il avait épousé la fille d'Arétas, le roi arabe de Pétra. En route pour Rome, il loge chez un demi-frère, s'éprend de sa femme, Hérodiade, qui est aussi leur nièce à tous deux, et ose lui parler de mariage. Elle accepte, à condition qu'il renvoie l'autre. La fille d'Arétas l'apprend. Sans rien montrer, elle demande à aller à la forteresse de Machéronte, près de la frontière. De là, on la conduit de poste en poste jusque chez son père.
 
-La loi de Moïse interdit de prendre la femme de son frère, et celui-ci est bien vivant. Tout le monde le sait. Jean le dit au prince : *« Il ne t'est pas permis d'avoir la femme de ton frère. »* **Marc 6:18** Hérode le fait arrêter et enchaîner.
+La Loi de Moïse interdit de prendre la femme de son frère, et celui-ci est bien vivant. Tout le monde le sait. Jean le dit au prince : *« Il ne t'est pas permis d'avoir la femme de ton frère. »* **Marc 6:18** Hérode le fait arrêter et enchaîner.
 
 Josèphe donne un autre motif. Les foules étaient transportées par les discours de Jean et semblaient prêtes à tout faire sur son conseil. Hérode craignit une révolte et jugea préférable « de prendre les devants et de le supprimer », avant d'avoir à s'en repentir. Les deux raisons vont bien ensemble. Un prince qui vient de fâcher un roi voisin par son mariage n'aime pas qu'un prophète en parle devant le peuple.
 

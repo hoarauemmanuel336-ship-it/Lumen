@@ -162,7 +162,7 @@ Ensuite il confesse les hommes dans la sacristie, la pièce où l'on range les o
 
 ### « Je pleure parce que vous ne pleurez pas assez »
 
-Le Christ ressuscité a dit à ses apôtres : *« Ceux à qui vous remettrez les péchés, ils leur seront remis »* **Jean 20:23**. L'Église croit qu'il leur a donné là un pouvoir que les prêtres reçoivent à leur tour, et que c'est Dieu lui-même qui pardonne par leur voix. L'abbé Vianney le croit si fort qu'il ne supporte pas de faire attendre quelqu'un.
+Le Christ ressuscité a dit à ses Apôtres : *« Ceux à qui vous remettrez les péchés, ils leur seront remis »* **Jean 20:23**. L'Église croit qu'il leur a donné là un pouvoir que les prêtres reçoivent à leur tour, et que c'est Dieu lui-même qui pardonne par leur voix. L'abbé Vianney le croit si fort qu'il ne supporte pas de faire attendre quelqu'un.
 
 Un groupe de Lyonnais arrive un jour. Le plus vieux est venu pour faire plaisir aux jeunes, et il les suit à l'église de mauvaise grâce. Le curé sort de la sacristie et lui fait signe. « Il y a longtemps que vous ne vous êtes pas confessé ? » « Mon brave Curé, il y a quelque chose comme trente ans, je crois. » « Trente ans, mon ami ? Réfléchissez bien. Il y a trente-trois ans ; vous étiez à tel endroit. » « Vous avez raison, Monsieur le Curé. » Vingt minutes plus tard, l'homme ressort changé. Beaucoup de pèlerins ont rapporté des choses semblables. L'Église admet que Dieu donne quelquefois à un confesseur de lire dans les cœurs, pour le bien de celui qui se confesse.
 
@@ -174,7 +174,7 @@ Vers la fin, il n'a plus le temps de préparer ses catéchismes. Il parle avec c
 
 Dieu n'attend pas que l'homme soit devenu bon pour l'aimer. Il le cherche, et se convertir consiste d'abord à se laisser trouver. Le Christ l'avait dit : *« il y aura plus de joie dans le ciel pour un seul pécheur qui se convertit que pour quatre-vingt-dix-neuf justes qui n'ont pas besoin de conversion. »* **Luc 15:7** Le curé d'Ars a voulu qu'il y ait toujours, dans un village, quelqu'un d'assis pour les attendre.
 
-Il parle aussi de la prière, « tout le bonheur de l'homme sur la terre ». Un dimanche de carême, en racontant comment les apôtres ont vu le visage du Christ briller sur une montagne, il s'arrête : « Nous le verrons ! Nous le verrons ! Ô mes frères, y avez-vous jamais pensé ? Nous verrons Dieu ! » Il ne peut plus dire autre chose.
+Il parle aussi de la prière, « tout le bonheur de l'homme sur la terre ». Un dimanche de carême, en racontant comment les Apôtres ont vu le visage du Christ briller sur une montagne, il s'arrête : « Nous le verrons ! Nous le verrons ! Ô mes frères, y avez-vous jamais pensé ? Nous verrons Dieu ! » Il ne peut plus dire autre chose.
 
 ### Philomène
 

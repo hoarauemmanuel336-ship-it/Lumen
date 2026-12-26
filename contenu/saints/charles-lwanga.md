@@ -60,7 +60,7 @@ Muteesa meurt en octobre 1884. Son fils Mwanga lui succède. Il a seize ans. Il 
 
 Charles entre alors à la cour. Il est aussitôt placé à la tête des pages de la grande salle d'audience et il gagne vite leur confiance et leur affection. Il excelle à la lutte, le sport favori du palais. On lui confie aussi la direction des travaux d'un lac que le roi fait creuser au pied d'une colline de la capitale. Il a pour supérieur Joseph Mukasa, qui compte de plus en plus sur lui pour instruire les pages et les protéger.
 
-Mwanga voit aussi que ses pages changent. Ceux qui prient reconnaissent un maître au-dessus du roi. Le roi exige de certains d'entre eux des actes sexuels, et les chrétiens se refusent à lui. Ils servent fidèlement, mais il y a désormais des choses qu'ils ne feront pas. Les apôtres avaient répondu ainsi à ceux qui leur défendaient de parler de Jésus : *« Il faut obéir à Dieu plutôt qu'aux hommes. »* **Actes 5:29**
+Mwanga voit aussi que ses pages changent. Ceux qui prient reconnaissent un maître au-dessus du roi. Le roi exige de certains d'entre eux des actes sexuels, et les chrétiens se refusent à lui. Ils servent fidèlement, mais il y a désormais des choses qu'ils ne feront pas. Les Apôtres avaient répondu ainsi à ceux qui leur défendaient de parler de Jésus : *« Il faut obéir à Dieu plutôt qu'aux hommes. »* **Actes 5:29**
 
 Le père Lourdel, qui a vécu ces années, donnera plus tard les deux raisons de la colère du roi. La première, selon lui, est que Mwanga se sent méprisé par ces chrétiens qui savent lire et disent mieux connaître que lui les choses de la religion. La seconde est le refus des pages.
 

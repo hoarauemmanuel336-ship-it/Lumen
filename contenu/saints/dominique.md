@@ -134,7 +134,7 @@ Le 25 avril 1215, à Toulouse, deux frères partagent l'héritage de leur père 
 
 Pour la première fois, ils vivent ensemble sous un toit. L'évêque de Toulouse, Foulques, un ancien troubadour devenu moine, aime beaucoup Dominique. Il fait d'eux les prédicateurs de son diocèse et leur donne une part de la dîme, l'impôt de l'Église.
 
-C'était nouveau. Prêcher était alors la charge des évêques. Beaucoup le faisaient peu ou mal, et les curés savaient souvent tout juste dire la messe. Les moines, eux, restaient dans leurs monastères. Dominique veut des hommes qui vivent et prient comme des moines, qui étudient, et qui sortent annoncer l'Évangile, pauvres comme les apôtres. Saint Paul l'avait demandé avant lui : *« Mais comment l'invoquer sans avoir cru en lui ? Comment croire en lui sans l'avoir entendu ? Comment l'entendre sans prédicateur ? »* **Romains 10:14**
+C'était nouveau. Prêcher était alors la charge des évêques. Beaucoup le faisaient peu ou mal, et les curés savaient souvent tout juste dire la messe. Les moines, eux, restaient dans leurs monastères. Dominique veut des hommes qui vivent et prient comme des moines, qui étudient, et qui sortent annoncer l'Évangile, pauvres comme les Apôtres. Saint Paul l'avait demandé avant lui : *« Mais comment l'invoquer sans avoir cru en lui ? Comment croire en lui sans l'avoir entendu ? Comment l'entendre sans prédicateur ? »* **Romains 10:14**
 
 ### Le nom de Prêcheurs
 

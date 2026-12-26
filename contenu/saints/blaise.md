@@ -29,7 +29,7 @@ C'est la plus ancienne trace que l'on connaisse de saint Blaise. Deux cents ans 
 
 ![blaise-eveque.jpg | Saint Blaise en évêque, avec la mitre et la crosse, par Francisco de Zurbarán, XVIIe siècle. | Sailko | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Francisco_de_zurbaran,_s._biagio.JPG]
 
-Sébaste est une ville de la Petite Arménie, à l'est de l'Asie Mineure, dans l'Empire romain. C'est aujourd'hui Sivas, au centre de la Turquie. Les chrétiens de la ville ont à leur tête un évêque, c'est-à-dire le successeur des apôtres chargé d'une Église locale : il enseigne, baptise, célèbre l'eucharistie et veille sur les fidèles. Blaise est cet évêque. On ignore la date de sa naissance, le nom de ses parents, la durée de sa charge.
+Sébaste est une ville de la Petite Arménie, à l'est de l'Asie Mineure, dans l'Empire romain. C'est aujourd'hui Sivas, au centre de la Turquie. Les chrétiens de la ville ont à leur tête un évêque, c'est-à-dire le successeur des Apôtres chargé d'une Église locale : il enseigne, baptise, célèbre l'eucharistie et veille sur les fidèles. Blaise est cet évêque. On ignore la date de sa naissance, le nom de ses parents, la durée de sa charge.
 
 La tradition ajoute qu'il a d'abord été médecin, et que les chrétiens l'ont choisi pour évêque à cause de sa douceur et de sa sainteté. On ne peut pas le vérifier.
 

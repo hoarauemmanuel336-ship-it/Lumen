@@ -104,7 +104,7 @@ Le service est confié à des prêtres venus d'une église du Trastevere, et ils
 
 ### Le vengeur des parjures
 
-On va aussi chez Pancrace pour une autre raison, que Grégoire de Tours rapporte d'après ce qu'on lui a dit. À Rome, quand on veut savoir si quelqu'un dit vrai, on l'emmène jurer à Saint-Pancrace. Même ceux qui habitent à côté des basiliques des apôtres font tout ce chemin, car Pancrace est « un terrible vengeur des parjures ». Celui qui vient là pour mentir n'arrive même pas jusqu'à la tombe. Avant la grille où se tiennent les clercs, les hommes d'Église qui chantent les psaumes, le démon le saisit, ou bien il tombe mort sur le pavé.
+On va aussi chez Pancrace pour une autre raison, que Grégoire de Tours rapporte d'après ce qu'on lui a dit. À Rome, quand on veut savoir si quelqu'un dit vrai, on l'emmène jurer à Saint-Pancrace. Même ceux qui habitent à côté des basiliques des Apôtres font tout ce chemin, car Pancrace est « un terrible vengeur des parjures ». Celui qui vient là pour mentir n'arrive même pas jusqu'à la tombe. Avant la grille où se tiennent les clercs, les hommes d'Église qui chantent les psaumes, le démon le saisit, ou bien il tombe mort sur le pavé.
 
 Jurer, c'est prendre Dieu à témoin de ce que l'on dit. Un faux serment appelle donc Dieu au secours d'un mensonge, et la Loi l'interdit : *« Tu n'invoqueras pas en vain le nom du Seigneur, ton Dieu, car le Seigneur ne laisse pas impuni celui qui invoque son nom en vain. »* **Exode 20:7** On ne sait pas pourquoi les Romains avaient choisi ce garçon-là pour faire peur aux menteurs.
 

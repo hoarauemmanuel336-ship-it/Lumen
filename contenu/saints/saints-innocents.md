@@ -78,7 +78,7 @@ Parmi les enfants qu'elle lui avait donnés, il y avait deux fils, Alexandre et 
 
 ![saints-innocents-herodion.jpg | L'Hérodion vu du ciel : la colline et les ruines de la forteresse où Hérode fut porté après sa mort. | זאב שטיין | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_67388_herodiun_national_park.jpg]
 
-À près de soixante-dix ans, le roi tombe malade. Il souffre beaucoup, et il devine que le pays se réjouit. Des jeunes gens, le croyant mort, montent en plein midi sur le toit du Temple pour abattre l'aigle d'or qu'il y avait fait placer malgré la loi juive, qui interdit les images. Il a encore la force de les faire arrêter et mourir.
+À près de soixante-dix ans, le roi tombe malade. Il souffre beaucoup, et il devine que le pays se réjouit. Des jeunes gens, le croyant mort, montent en plein midi sur le toit du Temple pour abattre l'aigle d'or qu'il y avait fait placer malgré la Loi juive, qui interdit les images. Il a encore la force de les faire arrêter et mourir.
 
 Quand il n'a plus aucun espoir de guérir, il gagne Jéricho. Il y convoque les hommes les plus considérés de toute la nation, et les fait enfermer dans l'hippodrome, le champ de courses. Il appelle sa sœur Salomé et le mari de celle-ci. Il va mourir, leur dit-il, et cela, il peut le supporter. Ce qui le tourmente, c'est de partir sans être pleuré. Dès qu'il aura rendu l'âme, avant que la nouvelle se répande, les soldats devront donc tuer tous les prisonniers, un homme par famille. Ainsi le pays entier prendra le deuil, et du fond du cœur. Il les en supplie en pleurant, et ils promettent.
 

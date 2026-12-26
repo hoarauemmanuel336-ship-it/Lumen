@@ -159,7 +159,7 @@ Il va à pied d'une paroisse à l'autre, souvent à jeun. Certains jours, parti 
 
 L'évêque lui envoie un cheval. Yves le garde, pour ne pas fâcher son évêque. Il y fait monter son clerc et marche à côté, en parlant tout le long de la route à ceux qu'il croise.
 
-Plusieurs changent de vie après l'avoir écouté. Un gentilhomme, Thomas de Kerimel, l'accompagne en pèlerinage à Quintin, où l'on vénère une ceinture tenue pour celle de la Vierge Marie. Touché par sa conversation, il se fait moine à l'abbaye de Bégard. Un autre, Geffroy de Cabanac, s'entend reprocher ses désordres par son curé jusqu'à ce qu'il change. Auffret du Rumen, un clerc qui menait une vie peu digne de son état, part à pied jusqu'à Rome pleurer ses fautes sur le tombeau des apôtres. À son retour, sur la recommandation d'Yves, il est ordonné prêtre.
+Plusieurs changent de vie après l'avoir écouté. Un gentilhomme, Thomas de Kerimel, l'accompagne en pèlerinage à Quintin, où l'on vénère une ceinture tenue pour celle de la Vierge Marie. Touché par sa conversation, il se fait moine à l'abbaye de Bégard. Un autre, Geffroy de Cabanac, s'entend reprocher ses désordres par son curé jusqu'à ce qu'il change. Auffret du Rumen, un clerc qui menait une vie peu digne de son état, part à pied jusqu'à Rome pleurer ses fautes sur le tombeau des Apôtres. À son retour, sur la recommandation d'Yves, il est ordonné prêtre.
 
 On vient aussi à lui pour se confesser, c'est-à-dire reconnaître ses fautes devant un prêtre et en recevoir le pardon au nom de Dieu. Et il étudie toujours. Il aime les vies des saints, en tire des exemples pour ses sermons et en compose de sa main un abrégé, aujourd'hui perdu. Saint Martin, qui partagea son manteau avec un pauvre, lui est particulièrement cher.
 

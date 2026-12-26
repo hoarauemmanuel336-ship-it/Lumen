@@ -67,7 +67,7 @@ Mais la dernière question a porté. Il a encore une maison, des revenus, une pr
 
 ### Pieds nus vers Saint-Gilles
 
-Le pape Gélase II, chassé de Rome par les partisans de l'empereur, se trouve alors dans le midi de la France. Norbert part le rejoindre à Saint-Gilles, près du Rhône, en novembre 1118. Il fait la route en plein hiver, avec deux compagnons, et marche nu-pieds. C'est ainsi que Jésus avait envoyé ses apôtres : *« ni sac pour la route, ni deux tuniques, ni sandales, ni bâton »* **Matthieu 10:10**.
+Le pape Gélase II, chassé de Rome par les partisans de l'empereur, se trouve alors dans le midi de la France. Norbert part le rejoindre à Saint-Gilles, près du Rhône, en novembre 1118. Il fait la route en plein hiver, avec deux compagnons, et marche nu-pieds. C'est ainsi que Jésus avait envoyé ses Apôtres : *« ni sac pour la route, ni deux tuniques, ni sandales, ni bâton »* **Matthieu 10:10**.
 
 Le pape le reçoit, voudrait le garder à sa suite, puis lui accorde, par une lettre scellée, la permission de prêcher partout. Norbert a désormais de quoi répondre à ceux qui lui demandent qui l'envoie. Il repart vers le nord, dans une neige qui lui monte parfois aux genoux. À Orléans, un sous-diacre se joint à eux.
 

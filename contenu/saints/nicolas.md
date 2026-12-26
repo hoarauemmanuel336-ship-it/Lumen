@@ -27,7 +27,7 @@ L'Église de Bari garde ces os comme ceux de saint Nicolas. On lui a donné des 
 
 ### Un évêque de Lycie
 
-Il a été évêque de Myre au IVe siècle. Myre était la grande ville de la Lycie, une région de montagnes et de petits ports au sud de l'actuelle Turquie, où l'on parlait grec. Les évêques sont les successeurs des apôtres. Chacun, dans sa ville, enseigne la foi, célèbre les sacrements et prend soin des pauvres.
+Il a été évêque de Myre au IVe siècle. Myre était la grande ville de la Lycie, une région de montagnes et de petits ports au sud de l'actuelle Turquie, où l'on parlait grec. Les évêques sont les successeurs des Apôtres. Chacun, dans sa ville, enseigne la foi, célèbre les sacrements et prend soin des pauvres.
 
 Nicolas n'a laissé aucun écrit. Aucun auteur de son temps ne parle de lui. Les dates que l'on donne, une mort un 6 décembre vers 343, viennent d'une tradition plus tardive. On sait en revanche qu'on l'honorait très tôt dans sa ville. Au VIe siècle, un moine du pays, qui s'appelait lui aussi Nicolas, descendait à Myre prier dans l'église de « saint Nicolas », et une fête annuelle portait déjà ce nom. Plus tard, on a mélangé les deux hommes, et des épisodes de la vie du moine sont passés dans celle de l'évêque.
 

@@ -103,7 +103,7 @@ Dès le lendemain, raconte-t-on, elle achète un catéchisme et un missel, le li
 
 Reste sa mère. Édith fait le voyage de Breslau, s'agenouille devant elle et lui dit : « Mère, je suis catholique. » Toutes deux pleurent. En pensant à elles, Hedwig a repris une parole de Jésus : *« Voici vraiment un Israélite en qui il n'y a pas de ruse. »* **Jean 1:47**
 
-Édith reste six mois auprès de sa mère. Elle l'accompagne encore à la synagogue, jeûne avec elle le jour du Grand Pardon et prie les psaumes à ses côtés. Ce sont les mêmes dans les deux religions, l'Église les a reçus d'Israël. Elle avait abandonné la religion de ses pères à l'adolescence, et la foi au Christ la lui fait retrouver : elle ne s'est sentie juive de nouveau, dit-elle, qu'après son retour à Dieu. Elle gardera toujours conscience d'appartenir au Christ par l'esprit et aussi par le sang. Jésus était juif, sa mère était juive, les apôtres l'étaient.
+Édith reste six mois auprès de sa mère. Elle l'accompagne encore à la synagogue, jeûne avec elle le jour du Grand Pardon et prie les psaumes à ses côtés. Ce sont les mêmes dans les deux religions, l'Église les a reçus d'Israël. Elle avait abandonné la religion de ses pères à l'adolescence, et la foi au Christ la lui fait retrouver : elle ne s'est sentie juive de nouveau, dit-elle, qu'après son retour à Dieu. Elle gardera toujours conscience d'appartenir au Christ par l'esprit et aussi par le sang. Jésus était juif, sa mère était juive, les Apôtres l'étaient.
 
 ### Mademoiselle le docteur
 

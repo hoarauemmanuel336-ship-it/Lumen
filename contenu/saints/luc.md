@@ -65,7 +65,7 @@ Six ou sept ans plus tard, Paul repasse par Philippes, et le « nous » revient.
 
 Ils vont vers Jérusalem, et partout on prévient Paul qu'il court au malheur. À Césarée, un prophète, un homme qui parle au nom de Dieu, prend la ceinture de Paul, s'en attache les pieds et les mains et annonce que son propriétaire sera lié de la même façon. Luc raconte qu'il a fait comme les autres : *« À ces mots, nous-mêmes et les gens de l'endroit, nous suppliions Paul de ne pas monter à Jérusalem. »* **Actes 21:12** Paul leur répond : *« Que faites-vous à pleurer ainsi et à me briser le cœur ? »* **Actes 21:13** Ils cessent d'insister et partent avec lui.
 
-À Jérusalem, une émeute éclate au Temple, et Paul est arrêté. On l'enferme à Césarée, au bord de la mer, et il y reste deux ans. Le gouverneur permet à ses amis de le servir. Le livre ne dit pas ce que fait Luc pendant ce temps. Il se trouve dans le pays de Jésus, moins de trente ans après sa mort, et bien des gens qui l'ont connu vivent encore. À Césarée, il a déjà logé chez Philippe, l'un des sept hommes à qui les apôtres avaient confié le service des pauvres. C'est sans doute l'un des moments où il a pu écouter des témoins.
+À Jérusalem, une émeute éclate au Temple, et Paul est arrêté. On l'enferme à Césarée, au bord de la mer, et il y reste deux ans. Le gouverneur permet à ses amis de le servir. Le livre ne dit pas ce que fait Luc pendant ce temps. Il se trouve dans le pays de Jésus, moins de trente ans après sa mort, et bien des gens qui l'ont connu vivent encore. À Césarée, il a déjà logé chez Philippe, l'un des sept hommes à qui les Apôtres avaient confié le service des pauvres. C'est sans doute l'un des moments où il a pu écouter des témoins.
 
 ### La tempête
 

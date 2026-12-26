@@ -12,7 +12,7 @@ Paul l’a écrite en Macédoine, vers 55 à 57, quelques mois après la premiè
 
 ## Le contexte historique
 
-Les relations entre Paul et les Corinthiens se sont dégradées. Il leur a fait une visite douloureuse, puis leur a écrit une lettre douloureuse : « *C’est dans une grande détresse, le cœur serré, et avec bien des larmes que je vous ai écrit, non pour vous attrister, mais pour vous faire connaître l’amour débordant que j’ai pour vous.* » **2 Corinthiens 2:4** Des prédicateurs venus d’ailleurs, que Paul appelle avec ironie des apôtres extraordinaires, contestent son autorité. Puis Tite rapporte à Paul que la communauté est revenue à lui, et Paul écrit, soulagé.
+Les relations entre Paul et les Corinthiens se sont dégradées. Il leur a fait une visite douloureuse, puis leur a écrit une lettre douloureuse : « *C’est dans une grande détresse, le cœur serré, et avec bien des larmes que je vous ai écrit, non pour vous attrister, mais pour vous faire connaître l’amour débordant que j’ai pour vous.* » **2 Corinthiens 2:4** Des prédicateurs venus d’ailleurs, que Paul appelle avec ironie des Apôtres extraordinaires, contestent son autorité. Puis Tite rapporte à Paul que la communauté est revenue à lui, et Paul écrit, soulagé.
 
 ## Le genre littéraire
 

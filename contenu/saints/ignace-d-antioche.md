@@ -51,7 +51,7 @@ Le voyage se fait par terre et par mer. Les soldats sont durs, et Ignace le raco
 
 Ses chaînes, pourtant, il les porte avec une sorte de fierté. Aux chrétiens de Magnésie, il écrira que dans les fers qu'il traîne partout, il chante les Églises.
 
-Eusèbe raconte que, dans les villes où l'escorte s'arrête, il encourage les communautés. Il les met en garde contre les fausses doctrines qui commencent à circuler et les presse de tenir à ce que les apôtres ont transmis.
+Eusèbe raconte que, dans les villes où l'escorte s'arrête, il encourage les communautés. Il les met en garde contre les fausses doctrines qui commencent à circuler et les presse de tenir à ce que les Apôtres ont transmis.
 
 ### À Smyrne, chez Polycarpe
 
@@ -83,7 +83,7 @@ Une communauté d'alors est petite, elle se réunit dans des maisons, elle vit a
 
 L'évêque de Magnésie est jeune. Ignace demande qu'on n'en profite pas pour le traiter à la légère. Les anciens eux-mêmes lui obéissent, dit-il, et à travers lui c'est à Dieu qu'ils obéissent, le Père, « l'évêque de tous ». Il les reprend aussi sur une habitude : certains appellent bien leur évêque par son titre, puis font tout sans lui. « Il convient donc de ne pas seulement être appelés chrétiens, mais de l'être. »
 
-Il met aussi les Magnésiens en garde contre ceux qui voudraient que les chrétiens vivent comme les Juifs, et il leur répond par le calendrier. Le sabbat, le samedi, est le jour de repos de la loi de Moïse. Or ceux qui ont reçu l'espérance nouvelle vivent selon « le jour du Seigneur », le dimanche, « où notre vie s'est levée » par le Christ et par sa mort. Il garde pourtant une grande place aux prophètes d'Israël : ils ont attendu Jésus comme leur maître.
+Il met aussi les Magnésiens en garde contre ceux qui voudraient que les chrétiens vivent comme les Juifs, et il leur répond par le calendrier. Le sabbat, le samedi, est le jour de repos de la Loi de Moïse. Or ceux qui ont reçu l'espérance nouvelle vivent selon « le jour du Seigneur », le dimanche, « où notre vie s'est levée » par le Christ et par sa mort. Il garde pourtant une grande place aux prophètes d'Israël : ils ont attendu Jésus comme leur maître.
 
 Pour les Magnésiens, il trouve aussi une comparaison de marché. Il y a deux monnaies, celle de Dieu et celle du monde, et chacune porte la marque qu'on a frappée sur elle. Les croyants qui ont la charité portent l'effigie de Dieu le Père, reçue par Jésus Christ.
 
@@ -191,6 +191,6 @@ Quelques dizaines d'années plus tard, saint Irénée, évêque de Lyon, cite la
 
 Saint Jérôme, à la fin du quatrième siècle, raconte qu'Ignace prononce ces mots en entendant rugir les lions. La lettre montre pourtant qu'il les écrit à Smyrne, encore loin de Rome. Jérôme sait aussi que les restes d'Ignace reposent à Antioche, dans un cimetière hors de la porte qui mène à Daphné. Selon la tradition, ses compagnons les avaient rapportés de Rome, et des siècles plus tard on les aurait ramenés à Rome, à la basilique Saint-Clément.
 
-Au fil des siècles, on a allongé les lettres et on en a fabriqué d'autres sous son nom. Les savants ont dû démêler le vrai du faux, et les sept lettres, sans les ajouts, sont aujourd'hui reçues par la plupart d'entre eux, même si le débat n'est pas tout à fait clos. On y trouve, très peu de temps après les apôtres, une Église qui a ses évêques, ses prêtres et ses diacres, qui célèbre l'eucharistie comme la chair du Christ et qui se dit déjà catholique.
+Au fil des siècles, on a allongé les lettres et on en a fabriqué d'autres sous son nom. Les savants ont dû démêler le vrai du faux, et les sept lettres, sans les ajouts, sont aujourd'hui reçues par la plupart d'entre eux, même si le débat n'est pas tout à fait clos. On y trouve, très peu de temps après les Apôtres, une Église qui a ses évêques, ses prêtres et ses diacres, qui célèbre l'eucharistie comme la chair du Christ et qui se dit déjà catholique.
 
 L'Église fête saint Ignace d'Antioche le 17 octobre, comme évêque et martyr.

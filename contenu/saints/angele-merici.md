@@ -88,7 +88,7 @@ Le 25 novembre 1524, elle est de retour à Brescia. À Venise, des nobles lui av
 
 ![angele-merici-pape.jpg | Le pape Clément VII, par Sebastiano del Piombo, vers 1531. | - | domaine public | https://commons.wikimedia.org/wiki/File:Sebastiano_del_Piombo_(Italian)_-_Pope_Clement_VII_-_Google_Art_Project.jpg]
 
-L'année suivante est une année sainte, un de ces jubilés où les pèlerins viennent par milliers prier sur les tombeaux des apôtres et recevoir l'indulgence, la remise des peines que laissent les péchés déjà pardonnés. Angèle y va avec deux prêtres et quelques personnes pieuses.
+L'année suivante est une année sainte, un de ces jubilés où les pèlerins viennent par milliers prier sur les tombeaux des Apôtres et recevoir l'indulgence, la remise des peines que laissent les péchés déjà pardonnés. Angèle y va avec deux prêtres et quelques personnes pieuses.
 
 Pendant qu'elle fait le tour des basiliques, un camérier du pape, Pietro della Puglia, c'est-à-dire un officier attaché à la personne du pontife, la rencontre. Elle est reçue par Clément VII, qui a entendu parler d'elle et voudrait la garder à Rome. Il lui offre un logement, de quoi vivre et sa protection. Elle préfère rentrer à Brescia, où l'attend l'œuvre qu'elle a en tête.
 

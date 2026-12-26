@@ -113,7 +113,7 @@ Ces traits peuvent paraître excessifs. Charbel cherche par là à être tout à
 
 Le milieu de sa journée est la messe. Il s'y prépare pendant des heures, et après l'avoir célébrée il reste encore au moins deux heures à remercier.
 
-La veille de sa mort, Jésus a pris du pain et a dit à ses apôtres : *« Ceci est mon corps, donné pour vous. Faites cela en mémoire de moi. »* **Luc 22:19** Pour l'Église catholique, quand le prêtre redit ces paroles, le pain et le vin deviennent réellement le corps et le sang du Christ, et le sacrifice de la croix, offert une fois pour toutes, est rendu présent. Le prêtre présente au Père son propre Fils, mort pour les hommes, et s'offre lui-même avec ce Fils. À l'autel, Charbel porte devant Dieu ceux qui se sont recommandés à lui et implore sa miséricorde pour tous.
+La veille de sa mort, Jésus a pris du pain et a dit à ses Apôtres : *« Ceci est mon corps, donné pour vous. Faites cela en mémoire de moi. »* **Luc 22:19** Pour l'Église catholique, quand le prêtre redit ces paroles, le pain et le vin deviennent réellement le corps et le sang du Christ, et le sacrifice de la croix, offert une fois pour toutes, est rendu présent. Le prêtre présente au Père son propre Fils, mort pour les hommes, et s'offre lui-même avec ce Fils. À l'autel, Charbel porte devant Dieu ceux qui se sont recommandés à lui et implore sa miséricorde pour tous.
 
 Le reste du temps prolonge cette messe. Il revient à la chapelle, de jour et de nuit, devant le Saint-Sacrement, et il dit de nombreux chapelets devant une image de la Vierge. Il se nourrit de l'*Imitation de Jésus-Christ*, un petit livre qui apprend à suivre le Christ dans l'humilité.
 

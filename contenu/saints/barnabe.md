@@ -57,7 +57,7 @@ Saul reste peu de temps. Il discute avec tant d'ardeur que des gens cherchent à
 
 Antioche, en Syrie, est alors l'une des plus grandes villes de l'Empire. On y croise des Syriens, des Grecs et une importante communauté juive. Des disciples chassés de Jérusalem y arrivent. Certains d'entre eux, venus de Chypre et d'Afrique du Nord, se mettent, chose inhabituelle, à parler de Jésus à des Grecs qui ne sont pas juifs. On appelle ces gens des païens, parce qu'ils ne connaissent pas le Dieu d'Israël et honorent d'autres dieux. Beaucoup croient.
 
-La nouvelle arrive à Jérusalem. Jusque-là, les disciples de Jésus sont presque tous juifs. Ils vont au Temple, respectent la Loi de Moïse, ne mangent pas certaines viandes, et leurs garçons sont circoncis, portant dans leur chair le signe de l'alliance de Dieu avec Abraham. Que faire de ces nouveaux venus qui n'ont rien de tout cela ? L'Église de Jérusalem envoie quelqu'un voir sur place. Elle choisit Barnabé, un homme à elle, qui vient lui-même d'un pays grec.
+La nouvelle arrive à Jérusalem. Jusque-là, les disciples de Jésus sont presque tous juifs. Ils vont au Temple, respectent la Loi de Moïse, ne mangent pas certaines viandes, et leurs garçons sont circoncis, portant dans leur chair le signe de l'Alliance de Dieu avec Abraham. Que faire de ces nouveaux venus qui n'ont rien de tout cela ? L'Église de Jérusalem envoie quelqu'un voir sur place. Elle choisit Barnabé, un homme à elle, qui vient lui-même d'un pays grec.
 
 *« À son arrivée, voyant la grâce de Dieu, il se réjouit et les encouragea tous à rester d'un cœur ferme attachés au Seigneur ; car c'était un homme de bien, rempli de l'Esprit Saint et de foi. »* **Actes 11:23-24**
 

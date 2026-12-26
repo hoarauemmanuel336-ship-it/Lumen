@@ -57,7 +57,7 @@ Lapa arrache le voile. « Ah ! ma fille, qu'as-tu fait ? » Le père et les frè
 
 On lui enlève sa chambre, pour qu'elle ne soit plus jamais seule. On renvoie la servante de la cuisine et on met Catherine à sa place. Puisqu'on lui a pris sa chambre, elle s'en bâtit une au fond d'elle-même, où Dieu habite et d'où personne ne peut la faire sortir. Plus tard, quand elle verra Raymond accablé d'affaires, elle lui répétera : « Faites-vous une cellule dans l'esprit, et n'en sortez jamais. »
 
-En servant à table, elle s'imagine que son père est Jésus, sa mère la Vierge Marie, ses frères les apôtres. Elle est gaie, et elle sert tout le monde avec tant de soin qu'on n'y comprend rien. « Nous sommes vaincus », se disent les frères entre eux.
+En servant à table, elle s'imagine que son père est Jésus, sa mère la Vierge Marie, ses frères les Apôtres. Elle est gaie, et elle sert tout le monde avec tant de soin qu'on n'y comprend rien. « Nous sommes vaincus », se disent les frères entre eux.
 
 ### Devant toute la famille
 
@@ -107,7 +107,7 @@ Elle demande au Christ une foi si solide que rien ne puisse l'ébranler. Il lui 
 
 Ce sont les derniers jours avant le carême, les quarante jours de jeûne qui préparent Pâques. Pendant que la ville et la maison festoient, elle prie, seule dans sa chambre. Le Christ lui dit que, puisqu'elle a tout laissé pour lui, il célébrera avec elle la fête de ses noces. Elle voit la Vierge Marie, des saints, et le roi David qui joue de la harpe. Marie lui prend la main, et le Christ lui passe un anneau d'or. « Voici, je t'épouse dans la foi, moi ton Créateur et ton Sauveur. » Et il ajoute : « Agis désormais avec courage, ma fille, et sans hésiter, dans tout ce que ma providence mettra entre tes mains. »
 
-Elle a confié à Raymond qu'elle voyait toujours cet anneau à son doigt, et qu'elle était la seule à le voir. Les premiers chrétiens parlaient déjà de l'âme comme d'une épouse du Christ, parce que l'alliance de Dieu avec les hommes ressemble à un mariage : un don entier, pour toujours. Tout baptisé y a part.
+Elle a confié à Raymond qu'elle voyait toujours cet anneau à son doigt, et qu'elle était la seule à le voir. Les premiers chrétiens parlaient déjà de l'âme comme d'une épouse du Christ, parce que l'Alliance de Dieu avec les hommes ressemble à un mariage : un don entier, pour toujours. Tout baptisé y a part.
 
 ## La porte ouverte (vers 1367-1374)
 
@@ -245,7 +245,7 @@ Le pape envoie Raymond auprès du roi de France. Avant le départ, elle parle av
 
 Au début de 1380, Rome gronde contre Urbain. Le corps de Catherine n'en peut plus. Le 29 janvier, une douleur au cœur la saisit, si forte que sa robe se déchire dans ses mains. Le lendemain soir, elle s'effondre, et les siens la pleurent comme morte. Mais elle revient.
 
-Tout le carême, elle offre sa vie pour l'unité des chrétiens. « Quand vient la troisième heure, je me lève de la messe, et vous verriez aller une morte à Saint-Pierre. J'entre de nouveau travailler dans la barque de la sainte Église. Et je reste là jusqu'à l'heure de vêpres. » Au-dessus de l'entrée de la cour, devant la basilique, une grande mosaïque de Giotto montrait la barque des apôtres dans la tempête. Dans cette lettre, la dernière que l'on ait d'elle à Raymond, elle lui recommande sa famille et son livre, et lui demande pardon.
+Tout le carême, elle offre sa vie pour l'unité des chrétiens. « Quand vient la troisième heure, je me lève de la messe, et vous verriez aller une morte à Saint-Pierre. J'entre de nouveau travailler dans la barque de la sainte Église. Et je reste là jusqu'à l'heure de vêpres. » Au-dessus de l'entrée de la cour, devant la basilique, une grande mosaïque de Giotto montrait la barque des Apôtres dans la tempête. Dans cette lettre, la dernière que l'on ait d'elle à Raymond, elle lui recommande sa famille et son livre, et lui demande pardon.
 
 Après le troisième dimanche de carême, elle ne se lève plus.
 

@@ -23,7 +23,7 @@ Une nuit, à Damas, des hommes font passer une corbeille par une ouverture de la
 
 Il s'appelle Saul, et aussi Paul. Il racontera cette fuite bien plus tard, dans une lettre, le jour où il faudra dire de quoi il peut être fier : il choisira la corbeille.
 
-On connaît sa vie mieux que celle de tous les autres apôtres, par deux chemins. Le premier, ce sont ses propres lettres, écrites en voyage ou en prison. Le second est le livre des Actes des Apôtres, que la tradition attribue à saint Luc, un médecin qui l'a accompagné : à certains moments, le récit se met tout à coup à dire « nous ».
+On connaît sa vie mieux que celle de tous les autres Apôtres, par deux chemins. Le premier, ce sont ses propres lettres, écrites en voyage ou en prison. Le second est le livre des Actes des Apôtres, que la tradition attribue à saint Luc, un médecin qui l'a accompagné : à certains moments, le récit se met tout à coup à dire « nous ».
 
 ## Le persécuteur
 
@@ -65,7 +65,7 @@ On parle de sa conversion. Il n'a pourtant pas quitté le Dieu de ses pères. Il
 
 Il se met à prêcher dans les synagogues de Damas, les maisons de prière des Juifs. Il part ensuite pour l'Arabie, la région désertique qui s'étend au sud de la ville, et n'en a rien raconté. Il revient à Damas, où l'on veut bientôt le tuer. C'est alors que ses amis préparent la corbeille.
 
-À Jérusalem, les disciples s'écartent de lui, persuadés que c'est une ruse. Un seul prend le risque de lui tendre la main, Barnabé, un Juif de Chypre, qui l'amène aux apôtres. Paul loge quinze jours chez Pierre, que Jésus avait chargé de conduire ses disciples. Puis il discute avec tant de feu que sa vie est de nouveau menacée, et les frères le mettent sur un bateau pour Tarse.
+À Jérusalem, les disciples s'écartent de lui, persuadés que c'est une ruse. Un seul prend le risque de lui tendre la main, Barnabé, un Juif de Chypre, qui l'amène aux Apôtres. Paul loge quinze jours chez Pierre, que Jésus avait chargé de conduire ses disciples. Puis il discute avec tant de feu que sa vie est de nouveau menacée, et les frères le mettent sur un bateau pour Tarse.
 
 Il reste au loin plusieurs années, dont on ne sait presque rien. Puis Barnabé, envoyé auprès des chrétiens d'Antioche, en Syrie, va le chercher à Tarse et le ramène. À Antioche, on s'est mis à parler de Jésus à des gens qui n'étaient pas juifs, et beaucoup ont cru. C'est dans cette ville qu'on appelle pour la première fois les disciples des chrétiens.
 
@@ -85,7 +85,7 @@ Peu après, des adversaires venus des villes voisines retournent cette même fou
 
 Au retour, une question menace de couper l'Église en deux. Des chrétiens venus de Judée enseignent que les païens doivent d'abord devenir juifs pour être sauvés : se faire circoncire, selon le signe que Dieu avait donné à Abraham, et observer toute la Loi de Moïse. Paul s'y oppose de toutes ses forces. Si la Loi est nécessaire au salut, dit-il, alors le Christ est mort pour rien.
 
-On porte l'affaire à Jérusalem, vers l'an 49, devant les apôtres et les anciens. Pierre se lève et parle dans le même sens : *« C'est par la grâce du Seigneur Jésus que nous croyons être sauvés, exactement comme eux. »* **Actes 15:11** On n'imposera pas la circoncision aux païens. On leur demandera seulement d'éviter quelques pratiques, comme la viande offerte aux idoles, pour que tous puissent vivre ensemble. L'Église regarde cette réunion comme le modèle de ses conciles, où les évêques du monde entier décident avec le pape.
+On porte l'affaire à Jérusalem, vers l'an 49, devant les Apôtres et les anciens. Pierre se lève et parle dans le même sens : *« C'est par la grâce du Seigneur Jésus que nous croyons être sauvés, exactement comme eux. »* **Actes 15:11** On n'imposera pas la circoncision aux païens. On leur demandera seulement d'éviter quelques pratiques, comme la viande offerte aux idoles, pour que tous puissent vivre ensemble. L'Église regarde cette réunion comme le modèle de ses conciles, où les évêques du monde entier décident avec le pape.
 
 Paul raconte lui-même une scène pénible, à Antioche. Pierre y mangeait à la table des chrétiens d'origine païenne, ce que les Juifs les plus stricts évitaient. Des gens de Jérusalem arrivent, il prend peur de leur jugement et se met à manger à part. Les autres Juifs font comme lui, et même Barnabé. *« Mais quand Céphas vint à Antioche, je lui résistai en face, car il était dans son tort. »* **Galates 2:11** Céphas est le nom de Pierre dans la langue de Jésus. Paul lui parle devant tout le monde. Il ne met en cause ni sa charge ni son enseignement : il lui reproche d'agir contre ce qu'il croit.
 

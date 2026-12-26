@@ -23,7 +23,7 @@ fiche: Fête | 26 janvier, avec saint Tite
 ---
 Une lettre arrive à Philippes, une ville de Macédoine, dans le nord de la Grèce. Elle vient de Paul, l'apôtre qui a fondé la communauté chrétienne de la ville. Il est en prison, et il ne sait pas s'il en sortira vivant. Il promet aux Philippiens de leur envoyer bientôt quelqu'un, et il leur dit pourquoi celui-là : *« Car je n'ai personne d'aussi uni à moi de sentiments, qui se soucie sincèrement de vous ; tous, en effet, cherchent leurs propres intérêts, et non ceux de Jésus Christ. »* **Philippiens 2:20-21**
 
-L'homme dont il parle s'appelle Timothée. Il ne fait pas partie des Douze, les apôtres que Jésus a choisis pendant sa vie, et il n'a pas connu Jésus. Il a grandi loin de la Palestine, dans une petite ville des hauts plateaux d'Asie Mineure, et il a passé sa vie à suivre Paul, à porter ses lettres et ses nouvelles, à le remplacer là où il ne pouvait pas aller.
+L'homme dont il parle s'appelle Timothée. Il ne fait pas partie des Douze, les Apôtres que Jésus a choisis pendant sa vie, et il n'a pas connu Jésus. Il a grandi loin de la Palestine, dans une petite ville des hauts plateaux d'Asie Mineure, et il a passé sa vie à suivre Paul, à porter ses lettres et ses nouvelles, à le remplacer là où il ne pouvait pas aller.
 
 On ne connaît de lui que ce qu'en disent le livre des Actes des Apôtres, qui raconte les débuts de l'Église, et les lettres de Paul. Timothée n'a rien laissé de sa main. On l'entend seulement à travers ce que Paul lui écrit et ce qu'il écrit de lui. Après la mort de Paul viennent quelques lignes d'historiens anciens, puis des récits plus tardifs.
 
@@ -39,7 +39,7 @@ Timothée y grandit dans une maison où se rencontrent deux mondes. Sa mère, Eu
 
 De sa mère et de sa grand-mère, il a reçu l'Écriture. Paul le lui rappellera bien plus tard : *« depuis ta petite enfance, tu connais les saintes Écritures, qui ont le pouvoir de te donner la sagesse en vue du salut »* **2 Timothée 3:15**. Ces Écritures sont ce que les chrétiens appellent aujourd'hui l'Ancien Testament : la Loi de Moïse, les prophètes, les psaumes, que les juifs dispersés dans le monde grec lisaient dans une traduction grecque.
 
-Mais il n'a pas été circoncis. Chez les juifs, la circoncision, une petite incision faite au garçon huit jours après sa naissance, est le signe de l'alliance entre Dieu et son peuple. Le livre des Actes en laisse deviner la raison en une ligne : tout le monde savait que son père était grec.
+Mais il n'a pas été circoncis. Chez les juifs, la circoncision, une petite incision faite au garçon huit jours après sa naissance, est le signe de l'Alliance entre Dieu et son peuple. Le livre des Actes en laisse deviner la raison en une ligne : tout le monde savait que son père était grec.
 
 ### Les apôtres chez les païens
 

@@ -152,7 +152,7 @@ La dévotion grandit pendant tout le XVIIe et le XVIIIe siècle, chez les Indien
 
 Jean-Paul II le déclare bienheureux le 6 mai 1990, dans la basilique de Guadalupe. Il y revient le 31 juillet 2002 pour le canoniser, c'est-à-dire l'inscrire au nombre des saints que toute l'Église peut honorer et prier. C'est le premier Indien d'Amérique à recevoir ce titre.
 
-Par cet acte, l'Église reconnaît que cet homme a vécu et qu'il est auprès de Dieu. Pour les apparitions, son jugement est d'un autre ordre. Elle les a accueillies, elle en célèbre le souvenir et encourage le pèlerinage. Elles restent pourtant des révélations que l'on appelle privées : données après le temps des apôtres, elles n'ajoutent rien à l'Évangile. Le Catéchisme dit de ces révélations qu'elles « n'appartiennent cependant pas au dépôt de la foi », c'est-à-dire à ce que tout catholique doit croire. Elles peuvent aider à en vivre.
+Par cet acte, l'Église reconnaît que cet homme a vécu et qu'il est auprès de Dieu. Pour les apparitions, son jugement est d'un autre ordre. Elle les a accueillies, elle en célèbre le souvenir et encourage le pèlerinage. Elles restent pourtant des révélations que l'on appelle privées : données après le temps des Apôtres, elles n'ajoutent rien à l'Évangile. Le Catéchisme dit de ces révélations qu'elles « n'appartiennent cependant pas au dépôt de la foi », c'est-à-dire à ce que tout catholique doit croire. Elles peuvent aider à en vivre.
 
 ### Sa fête et ses images
 

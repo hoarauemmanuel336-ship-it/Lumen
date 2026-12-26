@@ -21,7 +21,7 @@ fiche: Patronne | De la France
 fiche: Fêtes | 1er janvier, sainte Marie, Mère de Dieu ; 25 mars, l'Annonciation ; 15 août, l'Assomption ; 8 septembre, sa naissance ; 8 décembre, l'Immaculée Conception
 fiche: Sur les images | L'Enfant dans les bras ; devant l'ange ; debout au pied de la croix ; couronnée de douze étoiles
 ---
-Quarante jours après Pâques, Jésus est monté au ciel, et ses disciples sont redescendus du mont des Oliviers à Jérusalem. Ils se tiennent à l'étage d'une maison, dans la pièce où ils ont leurs habitudes. Luc nomme les onze apôtres et ajoute : *« Tous, d'un même cœur, étaient assidus à la prière, avec quelques femmes, avec Marie, la mère de Jésus, et avec ses frères. »* **Actes 1:14**
+Quarante jours après Pâques, Jésus est monté au ciel, et ses disciples sont redescendus du mont des Oliviers à Jérusalem. Ils se tiennent à l'étage d'une maison, dans la pièce où ils ont leurs habitudes. Luc nomme les onze Apôtres et ajoute : *« Tous, d'un même cœur, étaient assidus à la prière, avec quelques femmes, avec Marie, la mère de Jésus, et avec ses frères. »* **Actes 1:14**
 
 Les hommes qui sont là ont suivi Jésus quelques années. Sa mère l'a porté et nourri, elle l'a cherché trois jours quand il avait douze ans, et elle l'a vu mourir. Luc ne lui prête aucune parole ce jour-là, et la Bible ne raconte plus rien d'elle ensuite.
 
@@ -107,7 +107,7 @@ L'Église croit qu'elle est restée vierge en mettant Jésus au monde. La naissa
 
 ![marie-simeon.jpg | Marie et le vieux Siméon, qui tient l'Enfant dans ses bras, peinture murale de l'église de la Panagia Amasgou, à Monagri, dans l'île de Chypre. | - | CC0 | https://commons.wikimedia.org/wiki/File:Church_of_Panagia_Amasgou,_Monagri,_Cyprus,_nave,_center_bay,_wall_paintings_-_Vault,_south_side,_Presentation_of_Christ_in_the_Temple,_detail_of_Virgin_Mary_and_Simeon_holding_Christ_Child_-_MSBZ004_BF_S_1991_5928_-_Dumbarton_Oaks.jpg]
 
-Selon la loi de Moïse, une femme qui a eu un garçon n'approche pas du sanctuaire pendant quarante jours. Ensuite, elle apporte un agneau en sacrifice, ou deux oiseaux si elle est trop pauvre. Marie apporte deux oiseaux. Elle et Joseph présentent aussi l'enfant à Dieu dans le Temple de Jérusalem, comme on le fait pour un premier-né.
+Selon la Loi de Moïse, une femme qui a eu un garçon n'approche pas du sanctuaire pendant quarante jours. Ensuite, elle apporte un agneau en sacrifice, ou deux oiseaux si elle est trop pauvre. Marie apporte deux oiseaux. Elle et Joseph présentent aussi l'enfant à Dieu dans le Temple de Jérusalem, comme on le fait pour un premier-né.
 
 Un vieil homme, Siméon, le prend dans ses bras. Dieu lui avait promis qu'il verrait le Messie avant de mourir. Il bénit Dieu, il bénit les parents, puis c'est à la mère qu'il parle : *« Voici que cet enfant est établi pour la chute et le relèvement de beaucoup en Israël, et pour être un signe de contradiction, et toi-même, une épée te transpercera l'âme, afin que soient dévoilées les pensées de bien des cœurs. »* **Luc 2:34-35**
 
@@ -131,7 +131,7 @@ Viennent les années de Nazareth, près de vingt ans dont on ne sait presque rie
 
 Ces frères ont fait croire à certains qu'elle avait eu d'autres enfants. L'Église ne l'admet pas. Elle tient pour une vérité de foi que Marie est restée vierge toute sa vie : avant la naissance de Jésus, à sa naissance et après. Dans la Bible, « frère » se dit aussi d'un parent, et deux de ces hommes ont pour mère une autre Marie, que l'Évangile nomme parmi les femmes du Calvaire.
 
-Vers 383, un certain Helvidius s'appuie sur le mot de Luc : si Jésus est le « premier-né », c'est que d'autres enfants sont venus après lui. Saint Jérôme lui répond par la loi de Moïse. On devait offrir à Dieu le premier-né sans attendre, et les prêtres n'allaient pas patienter jusqu'à la naissance d'un second.
+Vers 383, un certain Helvidius s'appuie sur le mot de Luc : si Jésus est le « premier-né », c'est que d'autres enfants sont venus après lui. Saint Jérôme lui répond par la Loi de Moïse. On devait offrir à Dieu le premier-né sans attendre, et les prêtres n'allaient pas patienter jusqu'à la naissance d'un second.
 
 Pourquoi l'Église y tient-elle ? Le mariage est une chose sainte, et elle n'y voit aucune souillure. Mais Marie s'est donnée à Dieu tout entière le jour où elle a dit oui, et sa virginité en est le signe. Tout son amour de mère va à cet enfant unique et, par lui, à ceux qu'il appellera ses frères. En 553, un concile réuni à Constantinople la nomme, dans ses définitions de foi, *aeipárthenos*, un mot grec qui veut dire « toujours vierge ». La liturgie, la prière publique de l'Église, le chante encore.
 
@@ -173,7 +173,7 @@ Les sculpteurs la montrent souvent ensuite, son fils mort sur les genoux. On app
 
 ### La pièce du haut
 
-On retrouve Marie à l'étage de la maison, en prière avec les apôtres. Jésus leur avait dit d'attendre l'Esprit Saint. L'Esprit était venu sur elle le jour de l'Annonciation, et elle le demande maintenant pour tous.
+On retrouve Marie à l'étage de la maison, en prière avec les Apôtres. Jésus leur avait dit d'attendre l'Esprit Saint. L'Esprit était venu sur elle le jour de l'Annonciation, et elle le demande maintenant pour tous.
 
 *« Quand arriva le jour de la Pentecôte, ils se trouvaient tous ensemble au même endroit. »* **Actes 2:1** Un bruit de vent remplit la maison, des langues de feu se posent sur chacun, et tous parlent en d'autres langues.
 
@@ -191,9 +191,9 @@ Deux villes pensent l'avoir gardée jusqu'à la fin. À Jérusalem, une église 
 
 Au temps d'Épiphane ou peu après, des récits se mettent à circuler, en grec, en latin, en syriaque, la langue des chrétiens de Syrie. On les appelle les récits de la Dormition, c'est-à-dire de l'endormissement de Marie. Ils ne s'accordent pas entre eux, et l'Église ne les a jamais tenus pour de l'histoire. On y lit pourtant ce que des chrétiens croyaient d'elle.
 
-L'un des plus lus se présente comme l'œuvre de saint Jean. Marie va chaque jour brûler de l'encens au tombeau de son fils et le prie de revenir la chercher. Un vendredi, Gabriel lui annonce qu'elle est exaucée. Elle demande à revoir les apôtres, et des nuées les lui amènent de partout. Jean allait monter à l'autel à Éphèse, Pierre était à Rome, Thomas dans un palais des Indes, Matthieu dans un bateau, en pleine tempête.
+L'un des plus lus se présente comme l'œuvre de saint Jean. Marie va chaque jour brûler de l'encens au tombeau de son fils et le prie de revenir la chercher. Un vendredi, Gabriel lui annonce qu'elle est exaucée. Elle demande à revoir les Apôtres, et des nuées les lui amènent de partout. Jean allait monter à l'autel à Éphèse, Pierre était à Rome, Thomas dans un palais des Indes, Matthieu dans un bateau, en pleine tempête.
 
-Le dimanche, son fils descend avec ses anges. Elle lui prend la main et l'embrasse. « Mère du Seigneur, disent les apôtres, laisse au monde une bénédiction, puisque tu t'en vas. » Elle prie pour tous ceux qui invoqueront son nom, puis son fils reçoit son âme. Les apôtres la portent à Gethsémani, dans un tombeau neuf. Pendant trois jours, on y entend chanter des anges qu'on ne voit pas. Puis les voix se taisent, et tous comprennent que le corps a été emporté au paradis.
+Le dimanche, son fils descend avec ses anges. Elle lui prend la main et l'embrasse. « Mère du Seigneur, disent les apôtres, laisse au monde une bénédiction, puisque tu t'en vas. » Elle prie pour tous ceux qui invoqueront son nom, puis son fils reçoit son âme. Les Apôtres la portent à Gethsémani, dans un tombeau neuf. Pendant trois jours, on y entend chanter des anges qu'on ne voit pas. Puis les voix se taisent, et tous comprennent que le corps a été emporté au paradis.
 
 ### Corps et âme
 

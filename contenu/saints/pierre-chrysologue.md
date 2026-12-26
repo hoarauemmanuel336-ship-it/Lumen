@@ -32,7 +32,7 @@ Cet homme que la voix abandonne, la tradition l'a appelé Chrysologue, d'un mot 
 
 ### « Il fut pour moi un père »
 
-Un jour, Pierre ordonne un nouvel évêque pour Imola. Ordonner un évêque, c'est lui donner, en posant les mains sur sa tête, la charge que les apôtres ont reçue. Imola porte alors le nom de Forum Cornelii, le forum de Cornelius. Ce nom le touche. « À toutes les Églises, dit-il, je reconnais que je dois le respect et un service très fidèle ; mais l'Église de Cornelius, c'est l'amour de son nom même qui me pousse à la servir plus particulièrement. »
+Un jour, Pierre ordonne un nouvel évêque pour Imola. Ordonner un évêque, c'est lui donner, en posant les mains sur sa tête, la charge que les Apôtres ont reçue. Imola porte alors le nom de Forum Cornelii, le forum de Cornelius. Ce nom le touche. « À toutes les Églises, dit-il, je reconnais que je dois le respect et un service très fidèle ; mais l'Église de Cornelius, c'est l'amour de son nom même qui me pousse à la servir plus particulièrement. »
 
 Un autre Cornelius, en effet, avait été évêque de cette ville. Il est mort, et Pierre dit ce qu'il lui doit : « Il fut pour moi un père. C'est lui qui m'a engendré par l'Évangile, lui, si bon, qui m'a nourri avec tant de bonté, lui, saint, qui m'a formé à un saint service, lui, évêque, qui m'a offert et consacré aux autels sacrés. » Engendrer par l'Évangile est un mot de saint Paul, qui disait aux chrétiens de Corinthe : *« Auriez-vous des milliers de guides dans le Christ, vous n'avez pas plusieurs pères : c'est moi qui, par l'Évangile, vous ai engendrés dans le Christ Jésus. »* **1 Corinthiens 4:15**
 
@@ -106,7 +106,7 @@ Au milieu de ce récit, Pierre interroge toute l'église : « Je vous le demande
 
 ### Dire « Père » avant de naître
 
-![pierre-chrysologue-baptistere.jpg | Le baptême du Christ, entouré des apôtres, à la voûte du baptistère de Ravenne que l'évêque Neon, successeur de Pierre, fit orner de mosaïques. | Petar Milošević | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Baptistry_of_Neon_ceiling_mosaic_(Ravenna).jpg]
+![pierre-chrysologue-baptistere.jpg | Le baptême du Christ, entouré des Apôtres, à la voûte du baptistère de Ravenne que l'évêque Neon, successeur de Pierre, fit orner de mosaïques. | Petar Milošević | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Baptistry_of_Neon_ceiling_mosaic_(Ravenna).jpg]
 
 Dans les semaines qui précèdent Pâques, des adultes se préparent à recevoir le baptême. Pierre leur apprend deux textes, le Credo, qui résume la foi, et le Notre Père. Le Credo doit être su par cœur, et il leur défend de l'écrire. « Préparez vos cœurs, et non une feuille ; aiguisez votre esprit, et non votre plume. » Sur une feuille, un malveillant pourrait le trouver et le mettre en pièces.
 
