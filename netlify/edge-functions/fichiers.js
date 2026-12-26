@@ -153,9 +153,9 @@ function habille(octets, nom, dossier) {
    « sandbox » : il garde sa progression dans le navigateur et parle à
    la page qui l'accueille. Il change quand un cours est refait : le
    navigateur le revalide à chaque ouverture (sans le retélécharger s'il
-   n'a pas changé). Un cours que le coffre n'a pas, ou un coffre qui ne
-   répond pas, laisse la main au site : il sert sa propre copie s'il en
-   a une (parcours/cours/ dans le dépôt).
+   n'a pas changé). Le coffre garde seul les cours : quand il ne répond
+   pas, le cours est introuvable, plutôt que servi dans une copie
+   ancienne qui n'aurait pas reçu les corrections.
    Le robot range les cours compressés (gzip, type application/gzip) :
    ils voyagent ainsi deux à trois fois moins lourds, et le navigateur les
    décompresse lui-même. Le rare navigateur qui ne lit pas le gzip reçoit
@@ -382,7 +382,7 @@ export default async (req, context) => {
   if (url.pathname.startsWith('/parcours/cours/')) {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/cours/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     if (url.searchParams.has('lecon') && req.method === 'GET') return sertLecon(req, cle, url.searchParams.get('lecon') || '');
-    return sertCours(req, cle, () => (context && context.next ? context.next() : new Response('Introuvable.', { status: 404 })));
+    return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }));
   }
   /* les diagrammes des vues d'ensemble d'Étude (diagrammes/ du coffre) */
   if (url.pathname.startsWith('/parcours/diagrammes/')) {
