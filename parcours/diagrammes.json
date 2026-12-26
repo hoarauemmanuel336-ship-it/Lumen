@@ -493,7 +493,58 @@
        "titre": "La conquête et les Juges",
        "desc": "Josué, les Juges et Ruth.",
        "diagramme": "15-la-conquete-et-les-juges.html",
-       "video": null
+       "video": null,
+       "audio": {
+        "fichier": "15-la-conquete-et-les-juges.mp3",
+        "duree": 1647.41,
+        "empreinte": "05ab408a2f07",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          97.94,
+          "Le passage du Jourdain"
+         ],
+         [
+          280.38,
+          "La terre donnée"
+         ],
+         [
+          434.2,
+          "Des pages qui heurtent"
+         ],
+         [
+          592.12,
+          "Choisir"
+         ],
+         [
+          660.2,
+          "Une génération qui a oublié"
+         ],
+         [
+          779.8,
+          "Des sauveurs inattendus"
+         ],
+         [
+          974.8,
+          "La descente"
+         ],
+         [
+          1219.04,
+          "Ruth"
+         ],
+         [
+          1413.16,
+          "Dans la lumière du Christ"
+         ],
+         [
+          1557.48,
+          "Synthèse"
+         ]
+        ]
+       }
       },
       {
        "titre": "La royauté",
@@ -724,7 +775,58 @@
        "titre": "Luc",
        "diagramme": "18-luc.html",
        "video": null,
-       "desc": "L’Évangile de la miséricorde."
+       "desc": "L’Évangile de la miséricorde.",
+       "audio": {
+        "fichier": "18-luc.mp3",
+        "duree": 1624.95,
+        "empreinte": "c0409e758d8c",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          68.02,
+          "Un médecin qui enquête"
+         ],
+         [
+          206.98,
+          "Deux enfants"
+         ],
+         [
+          432.18,
+          "Aujourd’hui, à Nazareth"
+         ],
+         [
+          615.74,
+          "La route de Jérusalem"
+         ],
+         [
+          796.62,
+          "Ce qui était perdu"
+         ],
+         [
+          955.08,
+          "Une porte et un arbre"
+         ],
+         [
+          1077.66,
+          "Ceux que Luc nous fait voir"
+         ],
+         [
+          1219.18,
+          "La croix"
+         ],
+         [
+          1384.82,
+          "Le soir d’Emmaüs"
+         ],
+         [
+          1522.34,
+          "Synthèse"
+         ]
+        ]
+       }
       },
       {
        "titre": "Jean",
@@ -1300,13 +1402,119 @@
        "titre": "L’histoire du dogme, son vocabulaire, le Filioque et les erreurs",
        "diagramme": "36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs.html",
        "video": null,
-       "desc": "L’histoire du dogme, ses mots, le Filioque et les erreurs."
+       "desc": "L’histoire du dogme, ses mots, le Filioque et les erreurs.",
+       "audio": {
+        "fichier": "36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs.mp3",
+        "duree": 2007.14,
+        "empreinte": "5c9047a7e10d",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          103.72,
+          "Une foi vécue avant d’être formulée"
+         ],
+         [
+          236.98,
+          "Les premiers mots"
+         ],
+         [
+          416.42,
+          "Nicée"
+         ],
+         [
+          594.0,
+          "De Nicée à Constantinople"
+         ],
+         [
+          830.46,
+          "Un vocabulaire à deux langues"
+         ],
+         [
+          1118.34,
+          "Les siècles qui approfondissent"
+         ],
+         [
+          1290.1,
+          "Et du Fils"
+         ],
+         [
+          1452.82,
+          "Une querelle et un dialogue"
+         ],
+         [
+          1706.88,
+          "Reconnaître une erreur à sa famille"
+         ],
+         [
+          1918.36,
+          "Synthèse"
+         ]
+        ]
+       }
       },
       {
        "titre": "Les processions, les relations et les Personnes",
        "diagramme": "36-les-processions-les-relations-et-les-personnes.html",
        "video": null,
-       "desc": "Comment le Fils et l’Esprit procèdent du Père, et ce qui distingue les trois Personnes."
+       "desc": "Comment le Fils et l’Esprit procèdent du Père, et ce qui distingue les trois Personnes.",
+       "audio": {
+        "fichier": "36-les-processions-les-relations-et-les-personnes.mp3",
+        "duree": 2171.22,
+        "empreinte": "bdbca3af1e81",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          112.58,
+          "Venir d’un autre"
+         ],
+         [
+          315.06,
+          "Le Verbe et l’Amour"
+         ],
+         [
+          569.08,
+          "Ni avant, ni au-dessous"
+         ],
+         [
+          757.1,
+          "Les relations"
+         ],
+         [
+          1004.9,
+          "Compter en Dieu"
+         ],
+         [
+          1128.52,
+          "Le Père, source sans source"
+         ],
+         [
+          1324.64,
+          "Le Fils, Verbe et Image"
+         ],
+         [
+          1523.32,
+          "L’Esprit Saint, Amour et Don"
+         ],
+         [
+          1702.74,
+          "L’un dans l’autre"
+         ],
+         [
+          1896.56,
+          "Des images pour approcher"
+         ],
+         [
+          2058.82,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Au fil des siècles, l’Église a trouvé les mots précis pour dire la Trinité. Une vue suit l’histoire du dogme et ses mots, l’autre montre comment les trois Personnes se distinguent par leur origine tout en étant un seul Dieu."
