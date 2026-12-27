@@ -13,9 +13,8 @@
 
    Les recueils (des choix de versets, chacun avec son nom) sont ceux de la
    page (pages/memoriser.html, « LES RECUEILS ») : si l'une change, l'autre
-   change avec elle. Le mentor en a deux, à part de ceux d'Emmanuel : « Le
-   chemin », pour le sujet principal, et « À côté », pour celui qu'Emmanuel
-   étudie de lui-même. Il les reconnaît à leur marque (`m`), même renommés.
+   change avec elle. Le mentor a le sien, « Mentor », à part de
+   ceux d'Emmanuel ; il le reconnaît à sa marque (`m`), même renommé.
    ============================================================ */
 const PROJET = 'lumen-veritatis';
 /* clé publique par nature (la même que dans les pages) */
@@ -126,9 +125,8 @@ const typo = t => t.replace(/'/g, '’').replace(/« ?/g, '«\u00a0').replace(/ 
 const bornes = r => { const m = /^(.+?) (\d+):(\d+)(?:-(\d+))?$/.exec(norme(r)); return m && [plat(m[1]) + ' ' + m[2], Number(m[3]), Number(m[4] || m[3])]; };
 const contient = (grand, petit) => { const g = bornes(grand), p = bornes(petit); return !!g && !!p && g[0] === p[0] && g[1] <= p[1] && g[2] >= p[2]; };
 
-/* les deux recueils du mentor, choisis ensemble à leur naissance (Emmanuel :
-   « avec les deux cochés de base ») */
-const CHEMIN = { nom: 'Le chemin', m: true }, COTE = { nom: 'À côté', m: 'cote' };
+/* le recueil du mentor */
+const MENTOR = { nom: 'Mentor', m: true };
 
 /* La raison du mentor : la question à laquelle un verset répond et pourquoi il
    le fait apprendre. Elle se range dans son recueil, sous la clé de la coche
@@ -178,8 +176,8 @@ export class Memoriser {
       for (const c of m.toutes()) if (!m.maj['meta/prefs'] || (!offC.has(c.id) && (prefs.connues || []).includes(c.id))) for (const x of c.versets) if (!offV.has(cle(c, x)) && !offV.has(x.id)) v.add(cle(c, x));
       m.recueils = [{ id: 'r1', nom: 'Mon recueil', o: 1, v }];
     }
-    /* « Mentor » est le nom que « Le chemin » portait quand il était seul */
-    for (const r of m.recueils) if (r.m === CHEMIN.m && plat(r.nom) === 'mentor') r.nom = CHEMIN.nom;
+    /* « Le chemin » est un ancien nom de ce recueil : un compte peut encore le porter */
+    for (const r of m.recueils) if (r.m && plat(r.nom) === 'le chemin') r.nom = MENTOR.nom;
     m.recueils.sort((a, b) => (a.o || 0) - (b.o || 0));
     m.choisis = (prefs.recOn || []).filter(id => m.recueils.some(r => r.id === id));
     if (!m.choisis.length) m.choisis = [m.recueils[0].id];
@@ -198,15 +196,13 @@ export class Memoriser {
   /* les recueils où ce verset est coché */
   ou(c, v) { return this.recueils.filter(r => r.v.has(cle(c, v))); }
   coche(c, v) { return this.ou(c, v).some(r => this.choisis.includes(r.id)); }
-  /* le recueil nommé ; sans nom, « Le chemin ». Ceux du mentor naissent au
-     premier verset qu'on y coche ; le second rejoint le premier dans la
-     série quand Emmanuel a celui-ci choisi. */
+  /* le recueil nommé ; sans nom, celui du mentor, qui naît au premier verset
+     qu'on y coche */
   recueil(nom, creer) {
-    const p = plat(nom || CHEMIN.nom), mien = [CHEMIN, COTE].find(x => plat(x.nom) === p) || (p === 'mentor' ? CHEMIN : null);
+    const p = plat(nom || MENTOR.nom), mien = p === plat(MENTOR.nom) || p === 'le chemin' ? MENTOR : null;
     const r = (mien && this.recueils.find(x => x.m === mien.m)) || this.recueils.find(x => plat(x.nom) === p);
     if (r || !creer) return r;
     const n = { id: 'r' + (++this.serie), o: this.serie, v: new Set(), ...(mien || { nom: String(nom).trim() }) };
-    if (mien && this.recueils.some(x => x.m && this.choisis.includes(x.id))) this.choisis.push(n.id);
     this.recueils.push(n);
     return n;
   }
@@ -251,7 +247,7 @@ export class Memoriser {
   }
 
   /* ── Les recueils eux-mêmes ── */
-  existant(nom) { const r = this.recueil(nom); if (!r) throw new Refus(`Aucun recueil « ${nom || CHEMIN.nom} » dans Mémoriser.`); return r; }
+  existant(nom) { const r = this.recueil(nom); if (!r) throw new Refus(`Aucun recueil « ${nom || MENTOR.nom} » dans Mémoriser.`); return r; }
   async creer({ nom }) {
     const n = String(nom || '').trim();
     if (!n) throw new Refus('Il faut un nom pour créer un recueil.');
@@ -292,7 +288,7 @@ export class Memoriser {
     return `${dit(la[0][1])} : coché dans le recueil « ${r.nom} », sous ${this.lieu(la[0][0])}${aDire(r, cle(...la[0]))}`;
   }
   async decocher({ reference, categorie, recueil }) {
-    /* sans nom, il quitte les deux recueils du mentor */
+    /* sans nom, il quitte le recueil du mentor */
     const { ref } = await verset(reference, this.duSite), rs = recueil ? [this.existant(recueil)] : this.recueils.filter(x => x.m);
     if (!rs.length) this.existant();
     const noms = l => (l.length > 1 ? 'des recueils ' : 'du recueil ') + l.map(r => `« ${r.nom} »`).join(' et ');
@@ -302,7 +298,7 @@ export class Memoriser {
   }
   async expliquer({ reference, question, pourquoi, recueil }) {
     const { ref } = await verset(reference, this.duSite), rs = recueil ? [this.existant(recueil)] : this.recueils.filter(x => x.m);
-    if (rs.some(r => !r.m)) throw new Refus(`« ${rs[0].nom} » est un recueil d’Emmanuel : la raison du mentor ne s’écrit que dans les siens.`);
+    if (rs.some(r => !r.m)) throw new Refus(`« ${rs[0].nom} » est un recueil d’Emmanuel : la raison du mentor ne s’écrit que dans le sien.`);
     const q = propre(question), t = propre(pourquoi);
     if (!q || !t) throw new Refus(`${ref} : il faut la question à laquelle il répond et la raison de l’apprendre.`);
     if (q.length > 120 || t.length > 300) throw new Refus(`${ref} : 120 caractères au plus pour la question, 300 pour la raison.`);
@@ -493,7 +489,7 @@ export class Memoriser {
       l.push(`${c.nom} [${c.base ? 'versets de base' : 'Mes versets'}${ou ? ', ' + ou : ''}] : ` + (voulus.map(v => `${v.ref} (${this.ou(c, v).length ? 'coché dans ' + this.ou(c, v).map(r => `« ${r.nom} »`).join(' et ') : 'non coché'}, ${this.couleur(v.id)}${this.ou(c, v).length && v.texte ? `, texte : « ${v.texte} »` : ''}${this.ou(c, v).filter(r => r.m).map(r => { const p = r.pq && r.pq[cle(c, v)]; return p ? `, question : « ${p.q} », raison : ${p.r}` : ', sans raison du mentor'; }).join('')})`).join(' ; ') || 'vide'));
     }
     if (categorie && !l.length) throw new Refus(`Aucune catégorie « ${categorie} » dans Mémoriser.`);
-    const recs = this.recueils.map(r => `« ${r.nom} » (${this.toutes().reduce((n, c) => n + c.versets.filter(v => r.v.has(cle(c, v))).length, 0)} versets${r.m === COTE.m ? ', du mentor, pour le sujet d’à côté' : r.m ? ', du mentor, pour le sujet principal' : ''}${this.choisis.includes(r.id) ? ', choisi en ce moment' : ''})`);
+    const recs = this.recueils.map(r => `« ${r.nom} » (${this.toutes().reduce((n, c) => n + c.versets.filter(v => r.v.has(cle(c, v))).length, 0)} versets${r.m ? ', du mentor' : ''}${this.choisis.includes(r.id) ? ', choisi en ce moment' : ''})`);
     return `Recueils : ${recs.join(' ; ')}. Couleurs : rouge, à apprendre ; jaune, à peu près su ; vert, su.\n\n` + (l.join('\n') || 'Rien de coché, et « Mes versets » est vide.');
   }
 }
