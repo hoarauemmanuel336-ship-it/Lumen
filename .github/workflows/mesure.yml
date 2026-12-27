@@ -1,7 +1,7 @@
 name: Mesure en ligne
 on:
   push:
-    branches: ['mesure/audio-exode-deuteronome']
+    branches: ['mesure/audio-44']
 permissions:
   contents: read
 jobs:
