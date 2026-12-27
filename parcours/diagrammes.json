@@ -480,7 +480,66 @@
        "titre": "De l’Exode au Deutéronome, avec la formation du Pentateuque",
        "diagramme": "14-de-l-exode-au-deuteronome.html",
        "video": null,
-       "desc": "La sortie d’Égypte, l’Alliance, la Loi, et la formation du Pentateuque."
+       "desc": "La sortie d’Égypte, l’Alliance, la Loi, et la formation du Pentateuque.",
+       "audio": {
+        "fichier": "14-de-l-exode-au-deuteronome.mp3",
+        "duree": 2193.74,
+        "empreinte": "a315cce79505",
+        "parties": [
+         [
+          0,
+          "Introduction"
+         ],
+         [
+          90.14,
+          "Le cri"
+         ],
+         [
+          274.36,
+          "La nuit de la Pâque"
+         ],
+         [
+          489.44,
+          "Sur des ailes d’aigle"
+         ],
+         [
+          655.76,
+          "Des lois pour un peuple libre"
+         ],
+         [
+          783.82,
+          "Le veau d’or"
+         ],
+         [
+          968.08,
+          "Vivre près du Dieu saint"
+         ],
+         [
+          1154.18,
+          "Soyez saints"
+         ],
+         [
+          1296.5,
+          "Quarante ans"
+         ],
+         [
+          1527.66,
+          "Les dernières paroles de Moïse"
+         ],
+         [
+          1732.54,
+          "Comment ces livres sont nés"
+         ],
+         [
+          1855.8,
+          "La Loi accomplie"
+         ],
+         [
+          2096.38,
+          "Synthèse"
+         ]
+        ]
+       }
       }
      ],
      "texte": "Les cinq premiers livres de la Bible fondent tout le reste. Une vue est consacrée à la Genèse, l’autre aux livres de l’Exode au Deutéronome et à la manière dont cet ensemble s’est formé."
