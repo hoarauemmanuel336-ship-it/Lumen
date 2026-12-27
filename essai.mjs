@@ -14,7 +14,7 @@ for(const [nom,o] of []){
   await cx.close();
 }
 await b.close();
-for(const [u,m] of [['/nouveautes.html','quatre nouveaux audios'],['/parcours/diagrammes/18-luc.html','Élie, Élisée et les étrangers'],['/parcours/diagrammes/15-la-conquete-et-les-juges.html','il vient, et peut se retirer'],['/parcours/cours/15-les-livres-historiques.html','Élisée']]){
+for(const [u,m] of [['/bible-data/notes/matthieu.json','un officier païen'],['/nouveautes.html','quatre nouveaux audios'],['/parcours/diagrammes/18-luc.html','Élie, Élisée et les étrangers'],['/parcours/diagrammes/15-la-conquete-et-les-juges.html','il vient, et peut se retirer'],['/parcours/cours/15-les-livres-historiques.html','Élisée']]){
   const x=await fetch(S+u); const t=await x.text(); const ok=x.ok&&t.includes(m); if(!ok) ko++; console.log('RES',ok?'ok':'KO',u,x.status,t.length);
 }
 process.exit(ko?1:0);
