@@ -87,7 +87,7 @@ const plat = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u030
 const norme = r => String(r || '').replace(/\s+/g, ' ').replace(/[–—]/g, '-').trim().replace(/\s*([:,-])\s*/g, '$1').replace(/^Actes des Ap[oô]tres/i, 'Actes');
 const memeRef = (a, b) => plat(norme(a)) === plat(norme(b));
 
-async function verset(ref, duSite) {
+export async function verset(ref, duSite) {
   const m = /^(.+?) (\d+):(\d+)(?:-(\d+))?$/.exec(norme(ref));
   const { livres } = await duSite('/bible-data/index.json');
   const nom = m && plat(m[1]);

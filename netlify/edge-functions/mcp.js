@@ -1,10 +1,12 @@
 /* ============================================================
-   LUMEN — le connecteur de Claude vers Mémoriser (MCP)
+   LUMEN — le connecteur de Claude vers Mémoriser et Étude (MCP)
    Emmanuel ajoute l'adresse https://lumenveritatis.net/mcp comme connecteur
    dans Claude. Le mentor (la skill de son dépôt relais-images) lit alors ses
    versets, les coche, en ajoute, et change une couleur quand Emmanuel le
    demande. Rien ici ne reconstruit le site : les
-   versets vivent dans Firebase (netlify/serveur/memoriser.js).
+   versets vivent dans Firebase (netlify/serveur/memoriser.js). Il lit aussi
+   les cours d'Étude et la Chérubin (netlify/serveur/etude.js), d'où le
+   tableau du mentor tire ses réponses.
 
    LA PORTE. Claude impose la connexion OAuth 2.1 : il s'inscrit, envoie
    Emmanuel sur /mcp/autoriser, où celui-ci se connecte avec son compte du
@@ -17,6 +19,7 @@
    ============================================================ */
 import { PROPRIETAIRE, quiEst } from '../serveur/compte.js';
 import { Memoriser, Refus, agir, env } from '../serveur/memoriser.js';
+import { listerCours, planCours, lireLecons, lireBible } from '../serveur/etude.js';
 
 const RETOURS = ['https://claude.ai/api/mcp/auth_callback', 'https://claude.com/api/mcp/auth_callback'];
 const VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26'];
@@ -138,9 +141,25 @@ const OUTILS = [
     description: 'Ajoute des versets dans « Mes versets », rangés, et cochés dans « Mentor » ou dans le recueil nommé, avec les mots de la Chérubin. Emmanuel les dit à voix haute, seuls : « texte » reçoit l’extrait qui commence et finit là où la phrase se comprend sans ses voisines. Un verset déjà présent, dans les versets de base ou dans « Mes versets », est coché au lieu d’être copié. La catégorie se crée si elle n’existe pas ; la section ne sert qu’à ranger une catégorie nouvelle.',
     inputSchema: { type: 'object', properties: { versets: { type: 'array', minItems: 1, maxItems: 20, items: { type: 'object', properties: { reference: REF, texte: { type: 'string', description: 'L’extrait à apprendre : les mots de la Chérubin à cette référence, sans en changer aucun, d’un seul tenant, avec sa majuscule, son point final et ses guillemets complets. Sans lui, le passage entier est pris.' }, categorie: { type: 'string', description: 'La catégorie de « Mes versets » où le ranger.' }, section: { type: 'string', description: 'La section d’une catégorie nouvelle. Facultatif.' } }, required: ['reference', 'categorie'] } }, recueil: REC }, required: ['versets'] },
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false } },
+  { name: 'lister_cours', title: 'Lister les cours d’Étude',
+    description: 'Donne tous les cours d’Étude, rangés par thème, en JSON : [{theme, bloc, fichier, cours: [[clé, titre, lettre]]}]. La clé sert à plan_cours et à lire_lecons.',
+    inputSchema: { type: 'object', properties: {} }, annotations: { readOnlyHint: true, openWorldHint: false } },
+  { name: 'plan_cours', title: 'Lire le plan de cours d’Étude',
+    description: 'Donne les leçons d’un à trois cours d’Étude, chacune avec son titre et l’essentiel de ce qu’elle enseigne, en JSON.',
+    inputSchema: { type: 'object', properties: { cours: { type: 'array', items: { type: 'string', description: 'La clé d’un cours, telle que la donne lister_cours.' }, minItems: 1, maxItems: 3 } }, required: ['cours'] }, annotations: { readOnlyHint: true, openWorldHint: false } },
+  { name: 'lire_lecons', title: 'Lire des leçons d’Étude',
+    description: 'Donne le texte entier d’une à huit leçons d’Étude, sans leurs exercices, avec leur adresse sur le site, en JSON. Une leçon s’écrit « clé-du-cours/numéro », par exemple « trin.unique/9 ».',
+    inputSchema: { type: 'object', properties: { lecons: { type: 'array', items: { type: 'string' }, minItems: 1, maxItems: 8 } }, required: ['lecons'] }, annotations: { readOnlyHint: true, openWorldHint: false } },
+  { name: 'lire_bible', title: 'Lire la Bible Chérubin',
+    description: 'Donne mot pour mot des passages de la Bible Chérubin, douze versets au plus chacun, en JSON. À appeler avant de citer un verset.',
+    inputSchema: { type: 'object', properties: { references: { type: 'array', items: REF, minItems: 1, maxItems: 30 } }, required: ['references'] }, annotations: { readOnlyHint: true, openWorldHint: false } },
 ];
 
-async function outil(nom, a, uid, duSite) {
+async function outil(nom, a, uid, duSite, origine) {
+  if (nom === 'lister_cours') return JSON.stringify(await listerCours(duSite));
+  if (nom === 'plan_cours') return JSON.stringify(await planCours(a.cours, duSite));
+  if (nom === 'lire_lecons') return JSON.stringify(await lireLecons(a.lecons, duSite, origine));
+  if (nom === 'lire_bible') return JSON.stringify(await lireBible(a.references, duSite));
   const liste = x => { if (!Array.isArray(x) || !x.length || x.length > 20) throw new Refus('Il faut de un à vingt versets.'); return x; };
   if (nom === 'lire_memoriser') return (await Memoriser.ouvre(uid, duSite)).resume(a);
   if (nom === 'cocher_versets') return (await agir(uid, duSite, liste(a.references).map(reference => [a.cocher === false ? 'decocher' : 'cocher', { reference, categorie: a.categorie, recueil: a.recueil }]))).join('\n');
@@ -175,7 +194,7 @@ async function mcp(req, url) {
   if (m.id === undefined || m.id === null) return new Response(null, { status: 202 });
   const p = m.params || {};
   if (m.method === 'initialize') return rend({ result: { protocolVersion: VERSIONS.includes(p.protocolVersion) ? p.protocolVersion : VERSIONS[0], capabilities: { tools: {} },
-    serverInfo: { name: 'lumen-memoriser', title: 'Lumen, Mémoriser', version: '1.0.0' }, instructions: 'Les versets à mémoriser d’Emmanuel, sur son site Lumen. Les couleurs sont son jugement sur ce qu’il sait : elles ne se changent que quand il le demande.' } });
+    serverInfo: { name: 'lumen-memoriser', title: 'Lumen, Mémoriser', version: '1.0.0' }, instructions: 'Les cours d’Étude, la Bible Chérubin et les versets à mémoriser d’Emmanuel, sur son site Lumen. Les couleurs sont son jugement sur ce qu’il sait : elles ne se changent que quand il le demande.' } });
   if (m.method === 'ping') return rend({ result: {} });
   if (m.method === 'tools/list') return rend({ result: { tools: OUTILS } });
   if (m.method !== 'tools/call') return rend({ error: { code: -32601, message: 'Méthode inconnue : ' + m.method } });
@@ -184,12 +203,12 @@ async function mcp(req, url) {
     return lus.get(chemin);
   };
   try {
-    const t = await outil(p.name, p.arguments || {}, acces.uid, duSite);
+    const t = await outil(p.name, p.arguments || {}, acces.uid, duSite, url.origin);
     if (t === null) return rend({ error: { code: -32602, message: 'Outil inconnu : ' + p.name } });
     return rend({ result: { content: [{ type: 'text', text: t }] } });
   } catch (e) {
     if (!(e instanceof Refus)) console.error('mcp', e);
-    return rend({ result: { isError: true, content: [{ type: 'text', text: e instanceof Refus ? e.message : 'Mémoriser n’a pas répondu. Réessayer dans un instant.' }] } });
+    return rend({ result: { isError: true, content: [{ type: 'text', text: e instanceof Refus ? e.message : 'Lumen n’a pas répondu. Réessayer dans un instant.' }] } });
   }
 }
 
@@ -230,7 +249,7 @@ button:hover{background:#fff}button:disabled{opacity:.5;cursor:default}:focus-vi
 @media(max-width:480px){main{padding:28px 22px 24px}h1{font-size:32px}}
 </style></head><body><main>
 ${valable ? `<h1>Relier le mentor à Mémoriser</h1>
-<dl><dt>Il pourra</dt><dd>lire vos versets et leurs couleurs, les cocher ou les décocher, et gérer « Mes versets » : en ajouter, les modifier, les ranger, et en supprimer quand vous le demandez. Il gérera aussi vos recueils, et changera la couleur d’un verset quand vous le demandez.</dd>
+<dl><dt>Il pourra</dt><dd>lire les cours et la Bible du site, lire vos versets et leurs couleurs, les cocher ou les décocher, et gérer « Mes versets » : en ajouter, les modifier, les ranger, et en supprimer quand vous le demandez. Il gérera aussi vos recueils, et changera la couleur d’un verset quand vous le demandez.</dd>
 <dt>Il ne pourra pas</dt><dd>toucher au texte des versets de base, ni voir le reste de votre compte.</dd></dl>
 <button id="b" disabled>Autoriser avec Google</button><p id="dit" role="status"></p><p class="vers">L’accord part vers claude.ai.</p>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>

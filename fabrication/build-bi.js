@@ -1491,6 +1491,23 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
     if (fichiers.size > 1) throw new Error(`parcours : le thème ${num} renvoie à plusieurs fichiers de cours (${[...fichiers].join(', ')})`);
     if (fichiers.size) parTheme[String(num).padStart(2, '0')] = [...fichiers][0];
   }
+  /* la liste des cours, pour le mentor (netlify/serveur/etude.js) : chaque
+     thème, son bloc, son fichier, et ses cours [clé, titre, lettre] */
+  {
+    const clair = t => String(t || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&nbsp;/g, '\u00a0');
+    const themes = [];
+    for (const b of ph.match(/<bloc\b[\s\S]*?<\/bloc>/g) || []) for (const th of b.match(/<theme\b[\s\S]*?<\/theme>/g) || []) {
+      const cours = [];
+      for (const s of th.match(/<sujet\b(?:[^>"]|"[^"]*")*>/g) || []) {
+        const cle = (s.match(/\bcle="([^"]+)"/) || [])[1], u = liens[cle];
+        if (u) cours.push([cle, clair((s.match(/\btitre="([^"]*)"/) || [])[1]), u.split('#')[1].replace(/^ouverture-/, ''), u.split('#')[0]]);
+      }
+      if (cours.length) themes.push({ theme: clair((th.match(/\btitre="([^"]*)"/) || [])[1]), bloc: clair((b.match(/\bnom="([^"]*)"/) || [])[1]), fichier: cours[0][3], cours: cours.map(c => c.slice(0, 3)) });
+    }
+    if (themes.reduce((n, t) => n + t.cours.length, 0) !== trouves) throw new Error('parcours : la liste des cours pour le mentor est incomplète');
+    fs.mkdirSync(`${OUT}/gabarits`, { recursive: true });
+    fs.writeFileSync(`${OUT}/gabarits/etude-cours.json`, JSON.stringify(themes), 'utf8');
+  }
   const absents = Object.keys(liens).length - trouves;
   if (absents) throw new Error(`parcours : ${absents} sujet(s) de cours.json introuvable(s) dans le parcours`);
   /* le bouton est une icône seule (Emmanuel : « au lieu de “ouvrir le
