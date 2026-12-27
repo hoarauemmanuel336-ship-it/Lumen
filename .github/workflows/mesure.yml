@@ -1,0 +1,14 @@
+name: Mesure en ligne
+on:
+  push:
+    branches: ['mesure/audios-quatre-vues']
+permissions:
+  contents: read
+jobs:
+  mesure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm init -y >/dev/null && npm i playwright >/dev/null 2>&1 && npx playwright install --with-deps chrome >/dev/null 2>&1 || true
+      - run: node essai.mjs
