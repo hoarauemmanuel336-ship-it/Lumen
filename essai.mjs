@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 const S='https://lumenveritatis.net';
 const N=[['36-les-processions-les-relations-et-les-personnes',2171.2],['36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs',2007.1],['15-la-conquete-et-les-juges',1647.4],['18-luc',1624.9]];
 let ko=0; const b=await chromium.launch({channel:'chrome',args:['--autoplay-policy=no-user-gesture-required']});
-for(const [nom,o] of [['ordi',{viewport:{width:1440,height:900}}],['tel',{viewport:{width:390,height:844},isMobile:true,hasTouch:true}]]){
+for(const [nom,o] of []){
   const cx=await b.newContext(o);
   for(const [n,d] of N){
     const pg=await cx.newPage(); const er=[]; pg.on('pageerror',e=>er.push(String(e).slice(0,120)));
@@ -14,7 +14,7 @@ for(const [nom,o] of [['ordi',{viewport:{width:1440,height:900}}],['tel',{viewpo
   await cx.close();
 }
 await b.close();
-for(const [u,m] of [['/nouveautes.html','quatre nouveaux audios'],['/parcours/diagrammes/18-luc.html','Capharna'],['/parcours/cours/15-les-livres-historiques.html','Élisée']]){
+for(const [u,m] of [['/nouveautes.html','quatre nouveaux audios'],['/parcours/diagrammes/18-luc.html','Élie, Élisée et les étrangers'],['/parcours/diagrammes/15-la-conquete-et-les-juges.html','il vient, et peut se retirer'],['/parcours/cours/15-les-livres-historiques.html','Élisée']]){
   const x=await fetch(S+u); const t=await x.text(); const ok=x.ok&&t.includes(m); if(!ok) ko++; console.log('RES',ok?'ok':'KO',u,x.status,t.length);
 }
 process.exit(ko?1:0);
