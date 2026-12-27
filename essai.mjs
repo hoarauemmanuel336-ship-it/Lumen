@@ -1,6 +1,6 @@
 import { chromium } from 'playwright';
 const S='https://lumenveritatis.net';
-const N=[['14-de-l-exode-au-deuteronome',2193.7]];
+const N=[['44-l-incarnation',1779.3]];
 let ko=0; const b=await chromium.launch({channel:'chrome',args:['--autoplay-policy=no-user-gesture-required']});
 for(const [nom,o] of [['ordi',{viewport:{width:1440,height:900}}],['tel',{viewport:{width:390,height:844},isMobile:true,hasTouch:true}]]){
   const cx=await b.newContext(o);
@@ -14,7 +14,10 @@ for(const [nom,o] of [['ordi',{viewport:{width:1440,height:900}}],['tel',{viewpo
   await cx.close();
 }
 await b.close();
-for(const [u,m] of [['/nouveautes.html','un audio sur la Loi de Moïse']]){
+for(const [u,m] of [['/nouveautes.html','un nouvel audio, « L’Incarnation »']]){
+  const x=await fetch(S+u); const t=await x.text(); const ok=x.ok&&t.includes(m); if(!ok) ko++; console.log('RES',ok?'ok':'KO',u,x.status,t.length);
+}
+for(const [u,m] of [['/parcours/diagrammes/44-l-incarnation.html','il le nomme Jésus'],['/parcours/cours/44-l-incarnation.html','Le nom de Jésus, sa maison']]){
   const x=await fetch(S+u); const t=await x.text(); const ok=x.ok&&t.includes(m); if(!ok) ko++; console.log('RES',ok?'ok':'KO',u,x.status,t.length);
 }
 process.exit(ko?1:0);
