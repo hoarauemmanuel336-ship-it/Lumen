@@ -21,3 +21,9 @@
 - La biographie de Gamaliel, de Gallion, de Félix ; l'histoire des basiliques ; le détail du trajet en mer : histoire détaillée.
 - Les quatre mots grecs de la collecte, l'organisation des délégués : approfondissement.
 - Le ravissement au troisième ciel, les disciples de Jean à Éphèse, les fils de Scéva, Eutyque, la vipère de Malte : épisodes secondaires.
+
+## Relecture
+Relu en entier contre le cours 19/02 (et 19/01 pour Athènes), le diagramme et les corrections du thème 19 : aucune des erreurs corrigées n'est revenue.
+- Nuances rétablies : la majorité des savants pense aussi à un disciple pour Éphésiens ; dates de Colossiens et d'Éphésiens si elles viennent de disciples ; les Actes ne disent pas que Paul ait, ou non, rappelé sa citoyenneté la veille à Philippes ; « nous savons » est maintenant dans la citation de Galates 2:16 que le texte commente.
+- Ajouté : Corneille (leçon 3), ce que visent les « unions illégitimes », ce que l'on sait de la remise de la collecte, qui est Silas, le discours de Paul à la foule du Temple et le récit devant Agrippa (la leçon 1 et le bilan s'y appuient), le pain rompu sur le navire (pas une Eucharistie, selon la plupart), les Juifs de Rome invités d'abord, l'Espagne, la lettre aux Hébreux (demandée par un corrigé, non enseignée), les noms « lettres de captivité » et « lettres pastorales » dans le texte, 1 Corinthiens 12:27 pour le corps du Christ, Timothée dans le bilan 3.
+- À trancher : rien.
