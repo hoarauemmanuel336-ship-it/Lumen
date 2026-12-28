@@ -1,0 +1,281 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 (péché originel)",
+  "avant": "Le péché originel est du côté de l'héritage : on naît avec une nature blessée, sans avoir commis de faute personnelle. L'objection",
+  "apres": "Le péché originel est reçu, et non commis : on naît privé de la sainteté des origines, avec une nature blessée, sans faute personnelle. L'objection",
+  "raison": "Le corrigé réduit le péché originel à une nature blessée. La privation de la sainteté et de la justice originelles, qui en est le cœur, a disparu, alors que la leçon et le mot clé la donnent.",
+  "source": "Catéchisme 404-405 ; cours 8, leçon 9, 08.txt lignes 711, 728 et 741",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Les suites et la faute » (péché originel)",
+  "avant": "Ce péché est « contracté » et non « commis » : il n'a chez nous aucun caractère de faute personnelle (<i>Catéchisme de l'Église catholique</i>, n. 404-405).</p>",
+  "apres": "Ce péché est « contracté » et non « commis », un état et non un acte : il n'a chez nous aucun caractère de faute personnelle (<i>Catéchisme de l'Église catholique</i>, n. 404-405). Le baptême l'efface en donnant la grâce du Christ.</p>",
+  "raison": "« Contracté » reste obscur pour un novice, et le Catéchisme l'explique aussitôt par ces mots. Le même numéro 405 dit que le baptême efface ce péché : sans cela, l'objection « c'est injuste » de l'exercice 3 n'a que la moitié de sa réponse.",
+  "source": "Catéchisme 404 et 405",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Lire ces pages aujourd'hui »",
+  "avant": "<p>La dureté de l'image mesure la grandeur de l'amour trahi. L'histoire",
+  "apres": "<p>L'image est dure pour faire sentir combien l'infidélité est grave, quand l'amour trahi est si grand. L'histoire",
+  "raison": "En abrégeant, la phrase laisse entendre que la violence mesure l'amour, ce qui peut blesser une personne victime de violences conjugales. Le cours dit que la dureté montre la gravité de l'infidélité.",
+  "source": "Cours 8, leçons 8 et 10, 08.txt lignes 622 et 794",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, chapitre 23 (la coupe)",
+  "avant": "{Ézéchiel 23:33|une coupe de ruine et de désolation}. À Gethsémani, Jésus accepte de boire la coupe, lui qui est innocent.</p>",
+  "apres": "{Ézéchiel 23:33|une coupe de ruine et de désolation}. Chez les prophètes, la coupe représente le jugement. À Gethsémani, Jésus, innocent, accepte de la boire pour les pécheurs.</p>",
+  "raison": "Le sens de la coupe n'est pas dit, si bien que le lien avec Gethsémani ne se comprend pas.",
+  "source": "Diagramme, « La coupe de la sœur » ; cours 8, leçon 10, L'essentiel",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré sur les quatre vivants",
+  "avant": "Saint Irénée, vers 180, est le premier à les rapprocher des quatre évangiles, et cette répartition, celle de saint Jérôme, s'est imposée en Occident.",
+  "apres": "Saint Irénée, vers 180, est le premier à les rapprocher des quatre évangiles. La répartition donnée ici est celle de saint Jérôme, qui s'est imposée en Occident.",
+  "raison": "« Cette répartition » se lit comme celle d'Irénée, qui en donnait une autre (le lion pour Jean, l'aigle pour Marc).",
+  "source": "Cours 8, leçon 21, 08.txt ligne 1658",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, la porte fermée",
+  "avant": "saint Ambroise et saint Jérôme y ont lu une figure de Marie, restée vierge après avoir donné le Seigneur au monde.",
+  "apres": "saint Ambroise et saint Jérôme y ont lu une figure de Marie, toujours vierge, par qui le Seigneur est entré dans le monde.",
+  "raison": "La foi de l'Église est la virginité perpétuelle, avant, pendant et après la naissance ; « après » seul la réduit, et le lien avec la porte (le Seigneur est entré par elle) n'était pas dit.",
+  "source": "Cours 8, leçon 15, 08.txt lignes 1201 et 1247 ; Catéchisme 499-501",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 (Exode 20)",
+  "avant": "L'Exode parle des suites du péché, qui pèsent sur les enfants, surtout quand ils continuent la faute.",
+  "apres": "L'Exode parle des suites du péché, qui pèsent sur les enfants, et il vise ceux qui continuent la faute.",
+  "raison": "« Surtout » ne s'accorde pas avec le tableau de la leçon, ni avec le verset, « pour ceux qui me haïssent ».",
+  "source": "Exode 20:5 ; cours 8, leçon 9, 08.txt lignes 710 et 741",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, les ossements et la résurrection",
+  "avant": "et elle prépare à le croire. Les Pères l'ont lue ainsi. La liturgie",
+  "apres": "et elle prépare à le croire. Des Pères, comme saint Irénée, y ont lu l'annonce de la résurrection des corps. La liturgie",
+  "raison": "« Ainsi » ne dit pas ce que les Pères ont lu : la phrase d'avant ne parle que d'une préparation, et ils vont plus loin.",
+  "source": "Cours 8, leçon 13, 08.txt ligne 1043",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Pour mon saint nom »",
+  "avant": "Une phrase revient plus de soixante fois dans le livre, après les malheurs comme après les promesses : « vous saurez que je suis le Seigneur ».",
+  "apres": "Une phrase revient plus de soixante fois dans le livre, sous diverses formes, après les malheurs comme après les promesses : {Ézéchiel 37:13|Vous saurez que je suis le Seigneur}.",
+  "raison": "Le compte vaut pour la formule et ses variantes (« ils sauront », « tu sauras »), et la citation était sans référence.",
+  "source": "Cours 8, leçon 17, 08.txt ligne 1349 ; 61 versets dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, les gestes du siège",
+  "avant": "<p>Pendant qu'il est couché, il « porte le poids de la faute » du peuple, dit le texte. Il annonce",
+  "apres": "<p>Dieu lui dit : {Ézéchiel 4:5|tu porteras le poids de la faute de la maison d’Israël}. Couché, il annonce",
+  "raison": "Les mots entre guillemets ne sont pas ceux du verset, et la référence manquait.",
+  "source": "Ézéchiel 4:4-6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Ce que le Christ accomplit »",
+  "avant": "<p>Jésus dépasse l'annonce. Aucun berger de l'Ancien Testament ne mourait pour son troupeau, et ce troupeau s'élargit :",
+  "apres": "<p>Jésus dépasse l'annonce. Le berger d'Ézéchiel cherche et soigne, Jésus donne sa vie, et son troupeau s'élargit :",
+  "raison": "L'affirmation sur tout l'Ancien Testament est risquée : Zacharie 13:7 montre le berger frappé, et Jésus se l'applique (Matthieu 26:31). L'essentiel du cours ne parle que du berger d'Ézéchiel.",
+  "source": "Cours 8, leçon 18, L'essentiel ; Zacharie 13:7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, le partage du pays",
+  "avant": "et les immigrés installés avec leurs enfants y reçoivent leur héritage comme les Israélites.",
+  "apres": "et les immigrés qui y ont eu des enfants reçoivent leur héritage comme les Israélites.",
+  "raison": "Le verset parle de ceux qui ont eu des enfants au milieu d'Israël, et non de ceux qui sont venus avec les leurs.",
+  "source": "Ézéchiel 47:22",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1 (énoncé)",
+  "avant": "Dans quelle partie du livre cherchez-vous chacun d'eux, et quel événement les sépare ?",
+  "apres": "Dans quelle partie du livre cherchez-vous chacun d'eux, que contient la partie du milieu, et quel événement sépare les deux annonces ?",
+  "raison": "L'objectif et le « Je sais… » portent sur le plan du livre ; l'exercice ne disait rien de la deuxième partie.",
+  "source": "RELECTURE.md ; cours 8, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": "le retour surtout dans les chapitres 33 à 48. La prise de la ville, en 587, les sépare.",
+  "apres": "le retour surtout dans les chapitres 33 à 48. Entre les deux, les chapitres 25 à 32 jugent les nations voisines. La prise de la ville, en 587, sépare les deux annonces.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 8, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3 (énoncé)",
+  "avant": "Une amie a ouvert la Bible au chapitre 16 et l'a refermée, choquée par ce que subit cette femme. Que lui dites-vous ?",
+  "apres": "Une amie a lu les chapitres 16 et 23, choquée par ce que subissent ces femmes. Que lui dites-vous ?",
+  "raison": "L'objectif et le « Je sais… » portent sur les deux chapitres, l'exercice n'en éprouvait qu'un.",
+  "source": "RELECTURE.md ; cours 8, leçon 10, 08.txt ligne 794",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "Cette femme est une ville, et le texte décrit ce que lui fera une armée. Le prophète prend le droit de son époque, sans nous dire de l'imiter. Et regarde le début et la fin : Dieu ramasse une enfant dont personne ne voulait,",
+  "apres": "Ces femmes sont des villes, et le texte décrit ce que leur font les armées. Le prophète prend le droit de son époque, sans nous dire de l'imiter. Et regarde le début et la fin du chapitre 16 : Dieu fait vivre une enfant dont personne ne voulait,",
+  "raison": "Suite de la correction précédente. Le texte ne dit pas que Dieu « ramasse » l'enfant : il lui dit « Vis ! » et la fait grandir.",
+  "source": "Ézéchiel 16:6-7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, question d'ouverture",
+  "avant": "des murs, des portes, des coudées, des règles",
+  "apres": "des murs, des portes, des mesures, des règles",
+  "raison": "« Coudée » n'est pas expliqué.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 1, « Un trône sur des roues »",
+  "avant": "<p>Aucun peintre n'a su dessiner exactement cette vision. Le texte cherche ses mots,",
+  "apres": "<p>Le texte cherche ses mots,",
+  "raison": "Coupe : la phrase n'apprend rien que la suivante ne dise.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 2, « Le deuil interdit »",
+  "avant": "</partie>\n<partie titre=\"Le deuil interdit\">\n<p>Quand commence le siège de Jérusalem, Dieu annonce à Ézéchiel que sa femme va mourir, et lui demande de ne pas prendre le deuil. Elle meurt le soir même. Aux exilés qui l'interrogent, il explique qu'ils perdront bientôt le Temple, {Ézéchiel 24:21|le délice de vos yeux}, et que le malheur sera trop grand pour les larmes. Ce prophète aux paroles si dures souffre avec les siens.</p>\n<retenir>",
+  "apres": "<retenir>",
+  "raison": "Coupe : une partie entière qu'aucun objectif, exercice, essentiel ni mot clé ne reprend. L'encadré « À retenir » passe à la fin de la partie précédente. À garder si l'on tient à ce visage du prophète, présent en deux phrases dans le diagramme.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 2, mots clés",
+  "avant": "<mot terme=\"Ohola et Oholiba\">Noms donnés à Samarie et à Jérusalem au chapitre 23. Ils sont formés sur l'hébreu <i>ohel</i>, « tente », qui évoque le sanctuaire.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : la leçon dit déjà qui sont les deux sœurs, et l'étymologie est un détail d'érudition.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 3, fin du chapitre 18",
+  "avant": "{Ézéchiel 18:32|Car je ne prends pas plaisir à la mort de celui qui meurt, oracle du Seigneur Dieu. Convertissez-vous donc, et vivez !}",
+  "apres": "{Ézéchiel 18:32|Convertissez-vous donc, et vivez !}",
+  "raison": "Coupe : le début redit Ézéchiel 33:11, cité en entier dans la même leçon.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 3, question de vérification",
+  "avant": "<verifie>Le fils d'un homme violent souffre encore de ce qu'il a vécu enfant. En est-il coupable devant Dieu ?<reponse>Non. Il subit les suites de la faute de son père, sans en porter la culpabilité. Il répond de ce qu'il fait lui-même.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : l'encadré « À retenir » qui suit et l'exercice 3 disent la même chose.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 4, Gog",
+  "avant": "Le peuple pouvait craindre un nouveau malheur ; il apprend que la paix promise ne lui sera plus arrachée.",
+  "apres": "Le peuple apprend ainsi que la paix promise ne lui sera plus arrachée.",
+  "raison": "Coupe : remplissage.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 4, mots clés",
+  "avant": "<mot terme=\"Gog\">Chef énigmatique venu des confins du monde, figure des puissances hostiles au peuple de Dieu. Magog est son pays.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit l'encadré de la leçon, et Gog n'est ni dans un objectif, ni dans un exercice.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 4, corrigé 2",
+  "avant": "On aurait tort d'y voir de la vanité. Si le salut",
+  "apres": "Si le salut",
+  "raison": "Coupe : la phrase d'avant l'a déjà montré.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 5, le retour de la gloire",
+  "avant": "au milieu des fils d’Israël}. Cette fois, elle ne repartira plus.</p>",
+  "apres": "au milieu des fils d’Israël}.</p>",
+  "raison": "Coupe : la phrase répète « pour toujours », qui vient d'être cité.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 5, la dernière page de la Bible",
+  "avant": "l'arbre dont les feuilles guérissent. La ville n'a plus besoin de Temple, parce que Dieu remplit toute la ville : {Apocalypse 21:3",
+  "apres": "l'arbre dont les feuilles guérissent. Une voix y annonce : {Apocalypse 21:3",
+  "raison": "Coupe : la dernière ligne du tableau vient de dire qu'il n'y a plus de sanctuaire, et L'essentiel le redit.",
+  "source": "Apocalypse 21:3 et 21:22",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 8, leçon 9, prérequis (ligne 13334)",
+  "avant": "<li>La situation des exilés après la chute de Jérusalem (",
+  "apres": "<li>La situation des exilés avant la chute de Jérusalem (",
+  "raison": "Erreur relevée par le rédacteur, confirmée : le chapitre 18 appartient à la première partie du livre, avant 587.",
+  "source": "Ézéchiel 8:1 et 20:1 (le chapitre 18 est entre 592 et 591) ; cours 8, leçon 2, 08.txt ligne 111",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 8, leçon 13, prérequis (ligne 13725)",
+  "avant": "<li>Le découragement des exilés après la chute de Jérusalem (",
+  "apres": "<li>Le découragement des exilés (",
+  "raison": "Erreur relevée par le rédacteur, confirmée : la leçon 9, à laquelle renvoie ce prérequis, explique un chapitre d'avant la chute.",
+  "source": "Ézéchiel 8:1 et 20:1 (le chapitre 18 est entre 592 et 591) ; cours 8, leçon 2, 08.txt ligne 111",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, « fils d'homme » (ligne 409)",
+  "avant": "<p>Dieu n’appelle jamais Ézéchiel par son nom, mais plus de",
+  "apres": "<p>En lui parlant, Dieu n’appelle jamais Ézéchiel par son nom, mais plus de",
+  "raison": "Imprécision relevée par le rédacteur, confirmée : Dieu dit son nom une fois, dans un message destiné au peuple.",
+  "source": "Ézéchiel 24:24",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, Exode 20 et le péché originel (ligne 1014)",
+  "avant": "chacun en hérite une nature blessée sans faute personnelle, car ce péché",
+  "apres": "chacun naît privé de la sainteté des origines, avec une nature blessée, mais sans faute personnelle, car ce péché",
+  "raison": "Le diagramme réduit le péché originel à une nature blessée ; la privation de la sainteté et de la justice originelles manque.",
+  "source": "Catéchisme 404-405 ; cours 8, leçon 9, 08.txt lignes 711 et 728",
+  "gravite": "important"
+ }
+]

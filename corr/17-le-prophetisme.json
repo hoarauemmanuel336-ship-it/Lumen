@@ -12,18 +12,18 @@
   "cible": "abrege",
   "ou": "leçon 5, définition, l. 313",
   "avant": "ce que Dieu a fait connaître à tous les hommes pour leur salut, et qui trouve sa plénitude dans le Christ.</definition>",
-  "apres": "ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. L'Église le transmet par l'Écriture et la Tradition, et y répond par la foi.</definition>",
-  "raison": "« A fait connaître à tous les hommes » laisse entendre que tous la connaissent déjà : elle est destinée à tous. Il manque aussi ce qui la sépare d'une révélation privée, la foi qu'elle demande et l'Écriture et la Tradition qui la portent.",
-  "source": "CEC 65-67, 74-82, 142-143 ; Congrégation pour la doctrine de la foi, Le message de Fatima (2000), commentaire théologique",
+  "apres": "ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. L'Église le transmet et y répond par la foi.</definition>",
+  "raison": "« A fait connaître à tous les hommes » laisse entendre que tous la connaissent déjà : elle est destinée à tous. Il manque aussi ce qui la sépare d'une révélation privée : la foi qu'elle demande.",
+  "source": "CEC 65-67, 142-143 ; Congrégation pour la doctrine de la foi, Le message de Fatima (2000), commentaire théologique",
   "gravite": "important"
  },
  {
   "cible": "abrege",
   "ou": "leçon 5, mots clés, l. 328",
   "avant": "Ce que Dieu a fait connaître à tous les hommes pour leur salut, et qui trouve sa plénitude dans le Christ. Aucune autre",
-  "apres": "Ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. L'Église le transmet par l'Écriture et la Tradition. Aucune autre",
+  "apres": "Ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. L'Église le transmet et y répond par la foi. Aucune autre",
   "raison": "Même correction que dans la définition.",
-  "source": "CEC 65-67, 74-82",
+  "source": "CEC 65-67, 142-143",
   "gravite": "important"
  },
  {
@@ -48,7 +48,7 @@
   "cible": "abrege",
   "ou": "leçon 5, corrigé 3, l. 339",
   "avant": "Quant à la date, un prophète ne parle pas pour satisfaire la curiosité.",
-  "apres": "Quant à la date de la fin, Jésus a dit que personne ne la connaît, pas même les anges.",
+  "apres": "Pour la date, Jésus a répondu d'avance : {Matthieu 24:36|Quant à ce jour-là et à l’heure, personne ne les connaît, pas même les anges des cieux}.",
   "raison": "La réponse décisive manquait : dater la fin du monde contredit une parole de Jésus. La curiosité n'est qu'un argument second.",
   "source": "Matthieu 24:36",
   "gravite": "important"
@@ -93,7 +93,7 @@
   "cible": "abrege",
   "ou": "leçon 5, ouverture, l. 292",
   "avant": "|jusqu’à ce que se lève un prophète digne de foi}. Puis Jean",
-  "apres": "|jusqu’à ce que se lève un prophète digne de foi}. Pendant ce temps se développe un autre genre, l'apocalypse, dont Daniel est le principal exemple dans l'Ancien Testament : des visions chargées de symboles y soutiennent les fidèles dans l'épreuve. Puis Jean",
+  "apres": "|jusqu’à ce que se lève un prophète digne de foi}. Pendant ce temps se développe une autre manière d'écrire, l'apocalypse, dont Daniel est le principal exemple dans l'Ancien Testament : des visions chargées de symboles y soutiennent les fidèles dans l'épreuve. Puis Jean",
   "raison": "Le genre apocalyptique occupe la leçon 14 du cours et une section du diagramme ; l'abrégé n'en dit pas un mot. Une phrase suffit, l'abrégé de Daniel l'explique.",
   "source": "Cours 1, leçon 14 ; diagramme, « Le temps sans prophète »",
   "gravite": "léger"
@@ -138,9 +138,9 @@
   "cible": "cours:17",
   "ou": "cours 1, leçon 15, « Plus qu'un prophète » (01.txt l. 1416)",
   "avant": "Il en tire la conséquence qu’aucune nouvelle révélation publique n’est à attendre avant la manifestation glorieuse du Christ (Catéchisme de l’Église catholique 66).</p>\n<retenir>Dieu a parlé par les prophètes",
-  "apres": "Il en tire la conséquence qu’aucune nouvelle révélation publique n’est à attendre avant la manifestation glorieuse du Christ (Catéchisme de l’Église catholique 66).</p>\n<definition terme=\"Révélation publique\">ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ ; l’Église le transmet par l’Écriture et la Tradition, et y répond par la foi.</definition>\n<retenir>Dieu a parlé par les prophètes",
-  "raison": "Le terme est employé cinq fois dans la leçon sans être expliqué.",
-  "source": "CEC 65-67, 74-82 ; Le message de Fatima (2000), commentaire théologique",
+  "apres": "Il en tire la conséquence qu’aucune nouvelle révélation publique n’est à attendre avant la manifestation glorieuse du Christ (Catéchisme de l’Église catholique 66).</p>\n<definition terme=\"Révélation publique\">ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ ; l’Église le transmet et y répond par la foi.</definition>\n<retenir>Dieu a parlé par les prophètes",
+  "raison": "Le terme est employé plusieurs fois dans la leçon sans être expliqué.",
+  "source": "CEC 65-67, 142-143 ; Le message de Fatima (2000), commentaire théologique",
   "gravite": "léger"
  },
  {
