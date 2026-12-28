@@ -1,1 +1,2 @@
 - Leçon 5, partie 2, carte « L'ordre » : l'abrégé écrit « diffère par essence, et non par degré ». Le cours 67/07 (À retenir, et leçon sur le caractère du baptême, l. 766) dit « par essence et non seulement par degré », d'après Lumen gentium 10. Corrigé dans la réécriture de cette carte.
+- Leçon 2, partie 2 : l'abrégé écrit « En 1576, des luthériens demandent l'avis du patriarche ». Le cours 67/03 (l. 499-500) date la demande de 1574 et la réponse du 15 mai 1576. Corrigé dans l'ajout de la vérification.
