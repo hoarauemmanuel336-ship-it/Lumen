@@ -70,7 +70,7 @@ Une case se coche quand l'abrégé est relu, passé par humaniser et en ligne.
 - [ ] 13.2 Des deux royaumes au temps de Jésus
 - [ ] 14.1 La Genèse
 - [ ] 14.2 De l’Exode au Deutéronome, avec la formation du Pentateuque
-- [ ] 15.1 La conquête et les Juges (relu, passé par humaniser ; attend le dépôt)
+- [ ] 15.1 La conquête et les Juges
 - [ ] 15.2 La royauté
 - [ ] 15.3 Après l’exil
 - [ ] 16.1 Les Psaumes
@@ -221,13 +221,13 @@ Une case se coche quand l'abrégé est relu, passé par humaniser et en ligne.
 
 ### La morale appliquée (7)
 
-- [ ] 84.1 Le Décalogue et les commandements envers Dieu (relu, passé par humaniser ; attend le dépôt)
-- [ ] 85.1 Le quatrième commandement (relu, passé par humaniser ; attend le dépôt)
-- [ ] 86.1 Le cinquième commandement : la vie humaine (relu, passé par humaniser ; attend le dépôt)
-- [ ] 87.1 La bioéthique (relu, passé par humaniser ; attend le dépôt)
-- [ ] 88.1 Les sixième et neuvième commandements (relu, passé par humaniser ; attend le dépôt)
-- [ ] 89.1 Les septième et dixième commandements (relu, passé par humaniser ; attend le dépôt)
-- [ ] 90.1 Le huitième commandement (relu, passé par humaniser ; attend le dépôt)
+- [ ] 84.1 Le Décalogue et les commandements envers Dieu
+- [ ] 85.1 Le quatrième commandement
+- [ ] 86.1 Le cinquième commandement : la vie humaine
+- [ ] 87.1 La bioéthique
+- [ ] 88.1 Les sixième et neuvième commandements
+- [ ] 89.1 Les septième et dixième commandements
+- [ ] 90.1 Le huitième commandement
 
 ### La doctrine sociale de l’Église (4)
 
