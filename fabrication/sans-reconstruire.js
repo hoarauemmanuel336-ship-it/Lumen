@@ -9,7 +9,7 @@
    chaque dépôt (.github/workflows/site.yml, netlify/edge-functions/
    fichiers.js) : le catalogue des vues d'ensemble, le sommaire des cours,
    le texte des audios, la page des nouveautés, les vies des saints et les
-   essais. Un audio, un essai, un diagramme, un cours refait ou une vie nouvelle paraît ainsi sans reconstruction ; la fabrication
+   essais, avec leur lecteur (fabrication/essais/). Un audio, un essai, un diagramme, un cours refait ou une vie nouvelle paraît ainsi sans reconstruction ; la fabrication
    suivante les reprend dans la page.
    Sortie 0 : Netlify ne reconstruit pas. Sortie 1 : il reconstruit.
    Dans le doute (pas de dépôt précédent, git qui échoue, aucun fichier
@@ -18,7 +18,8 @@ const { execSync } = require('child_process');
 
 const HORS_SITE = [/^documentation\//, /^CLAUDE\.md$/, /^README\.md$/, /^\.github\//,
   /^parcours\/diagrammes\.json$/, /^parcours\/cours-sommaire\.json$/, /^contenu\/audios\//, /^contenu\/audios-textes\//,
-  /^racine\/nouveautes\.html$/, /^contenu\/saints\//, /^contenu\/essais\//];
+  /^racine\/nouveautes\.html$/, /^contenu\/saints\//, /^contenu\/essais\//,
+  /^fabrication\/essais\//, /^fabrication\/sans-reconstruire\.js$/];
 
 function fichiersChanges() {
   const avant = process.env.CACHED_COMMIT_REF, apres = process.env.COMMIT_REF;
