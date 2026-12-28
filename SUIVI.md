@@ -40,7 +40,6 @@ NOTE : cours 19/2 leçon 6 « près de dix ans » en Syrie et à Tarse -> les da
 NOTE : les deux Cyrille docteurs en 1882 (bref du 28 juillet 1882) : diagramme 24-athanase… dit deux fois 1883, à corriger.
 NOTE : diagramme 23 : la partie Hippolyte est dans 23-apologistes, l'abrégé la traite dans 23-afrique (à signaler à Emmanuel).
 posé : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
-posé : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
 posé : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 posé : 26-la-vie-les-confessions-et-le-philosophe
 posé : 26-les-combats-et-les-grandes-oeuvres
@@ -72,3 +71,4 @@ FINI : 23-les-peres-apostoliques
 FINI : 23-l-afrique-et-alexandrie
 FINI : 24-athanase-eusebe-cyrille-de-jerusalem-et-ephrem
 FINI : 24-jean-chrysostome-et-cyrille-d-alexandrie
+FINI : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
