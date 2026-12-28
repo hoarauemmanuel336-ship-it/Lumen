@@ -73,3 +73,4 @@ FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
 FINI : 26-les-combats-et-les-grandes-oeuvres
 posé : 27-de-la-communaute-de-jerusalem-aux-martyrs
+posé : 27-l-empire-chretien-et-la-naissance-du-monachisme
