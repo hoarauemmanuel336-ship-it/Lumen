@@ -147,7 +147,6 @@ FINI : 97-le-moyen-age
 FINI : 97-de-saint-ignace-au-xxe-siecle
 FINI : 103-l-oecumenisme
 À DÉCIDER : cours 99/7 leçon 9, phrase « Si un enfant révèle une violence… » (relecture-99, partie 3) ; note « Un chemin d'espérance » (Nostra aetate, 16 sept. 2026) absente des cours 104 ; rapport du 30 sept. 2026 sur le Code
-FINI : 77-la-fin-des-temps
 FINI : 80-la-loi
 FINI : 94-la-priere
 FINI : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
@@ -186,3 +185,4 @@ FINI : 105-face-aux-temoins-de-jehovah
 FINI : 19-les-lettres-de-captivite
 FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
 FINI : 33-vatican-ii-et-apres
+FINI : 77-la-fin-des-temps
