@@ -106,7 +106,6 @@ FINI : 47-les-disciples-et-la-montee-vers-jerusalem
 FINI : 49-le-sacrifice-de-la-croix-et-le-salut
 FINI : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
 FINI : 50-la-resurrection-et-la-gloire
-posé : 57-laics-et-vie-consacree
 posé : 58-l-eglise-et-le-salut
 posé : 59-la-communion-des-saints-et-le-culte-des-saints
 posé : 60-marie-mere-de-dieu
@@ -128,3 +127,4 @@ FINI : 53-la-justification-et-le-merite
 FINI : 54-le-mystere-de-l-eglise
 FINI : 55-les-notes-de-l-eglise
 FINI : 56-la-constitution-hierarchique-de-l-eglise
+FINI : 57-laics-et-vie-consacree
