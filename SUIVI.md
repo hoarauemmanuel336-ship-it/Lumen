@@ -106,7 +106,6 @@ FINI : 47-les-disciples-et-la-montee-vers-jerusalem
 FINI : 49-le-sacrifice-de-la-croix-et-le-salut
 FINI : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
 FINI : 50-la-resurrection-et-la-gloire
-posé : 61-immaculee-conception-et-assomption
 posé : 62-marie-dans-l-eglise
 posé : 63-le-mystere-celebre
 posé : 63-les-signes-de-la-celebration
@@ -128,3 +127,4 @@ FINI : 57-laics-et-vie-consacree
 FINI : 58-l-eglise-et-le-salut
 FINI : 59-la-communion-des-saints-et-le-culte-des-saints
 FINI : 60-marie-mere-de-dieu
+FINI : 61-immaculee-conception-et-assomption
