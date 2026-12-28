@@ -11,7 +11,6 @@ NOTES à appliquer : Hébreux, mot clé « Révélation publique » → « Ce qu
 À DÉCIDER PAR EMMANUEL : phrase sur les normes de mai 2024 dans le cours 17/1 leçon 11 (relecture-17-le-prophetisme.md) ; Barac/Barak (Hébreux 11:32) dans la Bible.
 posé : 18-jean
 À DÉCIDER : encadré sur Jean 14:28 dans le cours 18/6 leçon 19 et le diagramme (relecture-18-jean.md)
-posé : 16-les-livres-de-sagesse
 posé : 19-la-vie-et-les-voyages-de-paul
 posé : 19-les-actes
 posé : 19-les-lettres-de-captivite
@@ -38,3 +37,4 @@ FINI : 12-interpreter-l-ecriture
 FINI : 18-marc
 FINI : 18-la-formation-et-l-historicite-des-evangiles
 FINI : 16-les-psaumes
+FINI : 16-les-livres-de-sagesse
