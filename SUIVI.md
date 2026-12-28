@@ -29,3 +29,4 @@ NOTE fin de bloc : séjour de Paul à Éphèse, accorder les cours 19 (53-56 dan
 FINI : 15-apres-l-exil
 posé : 18-luc
 posé : 19-romains-et-galates
+posé : 20-les-epitres-catholiques
