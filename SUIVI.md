@@ -7,3 +7,4 @@ relu, corr à recevoir : 11-le-texte…
 à écrire : 21 (trois paires)
 Les corrections de cible cours:, diagramme et audio se posent à la fin du bloc, dans contenus/ puis corr final.
 posé : 14-de-l-exode-au-deuteronome
+posé : 11-l-inspiration-la-verite-et-le-canon
