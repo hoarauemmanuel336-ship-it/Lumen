@@ -84,7 +84,6 @@ FINI : 33-de-leon-xiii-a-pie-xii
 À DÉCIDER : sacres de 2026 (Fraternité Saint-Pie-X) : le décret du 2 juillet 2026 va plus loin que nos cours (33/09, 3/02) ; déclaration Gravis vulneris (1er déc. 2026). Adresses dans relecture-33-vatican-ii-et-apres.md.
 NOTE : oracle d'Isaïe « vers 734 » à accorder dans les cours 12 et 60 (« vers 735 »).
 FINI : 19-les-actes
-FINI : 33-vatican-ii-et-apres
 FINI : 34-le-dieu-unique
 FINI : 35-la-trinite-revelee
 FINI : 36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs
@@ -186,3 +185,4 @@ FINI : 101-la-mission
 FINI : 105-face-aux-temoins-de-jehovah
 FINI : 19-les-lettres-de-captivite
 FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
+FINI : 33-vatican-ii-et-apres
