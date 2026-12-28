@@ -21,3 +21,13 @@
 - Les deux lectures du charisme de foi (Chrysostome, Thomas) : débat de lecture ; la première, la plus suivie, est donnée.
 - Les huit critères de Iuvenescit Ecclesia et les formes juridiques des associations : les cinq de Jean-Paul II suffisent.
 - La frise des fondateurs, l'affaire Maciel, les organismes du Renouveau (ICCRS, CHARIS) : histoire détaillée.
+
+## Relecture (28 décembre 2026)
+Corrigé :
+- Leçon 6 : Pie XI n'a pas proclamé « deux patrons » en 1927 ; il a proclamé Thérèse, à égalité avec François Xavier (8.5). La liste de 1 Corinthiens 12:28-30 finit par les langues et leur interprétation.
+- Leçon 7 : à Antioche, le récit ne dit pas comment l'Esprit a parlé (nuance du cours, 9.6) ; miracles « reconnus avec certitude » (9.5) ; les langues viennent à la fin avec leur interprétation, et non après tous les autres dons.
+- Leçon 7 : le discernement des esprits n'était que nommé ; il a sa définition, son lien avec la prophétie, sa phrase d'essentiel et son mot clé. L'exercice 1 éprouve les neuf dons (quatre seulement avant).
+- Leçon 9 : la retraite de 1967 s'est tenue près de Pittsburgh, et non dans l'université (8.11) ; les prières de guérison restent distinctes de la messe et des sacrements (leçon 8, 9.4) ; l'exercice 3 éprouve aussi ce qu'un charisme transmis fait naître.
+- Leçon 3 : la joie du Messie dans la crainte, annoncée en ouverture, restait sans réponse (6.9) ; piété et docilité à l'Écriture (6.5).
+Vérifié : les sept erreurs de `corrections-par-cours/51.txt` ne sont pas revenues ; citations de Jeanne d'Arc, Augustin, Thérèse, l'évêque à Monique, CEC 800 et 801, conformes aux cours.
+Rien à trancher.

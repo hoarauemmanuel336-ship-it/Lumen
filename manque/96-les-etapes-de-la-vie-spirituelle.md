@@ -15,3 +15,24 @@ La paire couvre six cours (77 leçons) ; l'initiation les tenait en six leçons.
 | 9 Le château : jusqu'à la chambre du Roi (NEUVE) | l5 | les deux bassins, quiétude, ver à soie, blessure et épreuves, l'humanité du Christ, la Trinité, les œuvres | 5.6 à 5.15 |
 | 10 Les phénomènes extraordinaires | l6, parties 1, 2 et 4 | inspiration et parole intérieure, extase de la vie, stigmates et sainteté | 6.1 à 6.11, 6.14, 6.17 |
 | 11 Comment l'Église examine (NEUVE) | l6, partie 3 | une tromperie avouée, les faux voyants de Lourdes, miracle et prodige, l'avocat du diable, ce que veut dire « reconnu » | 6.12 à 6.16 |
+
+## Le lecteur : questions restées sans réponse, maintenant traitées
+
+- Que faire, concrètement, pour grandir, et que faire après une faute grave ? (l. 2)
+- Pourquoi prier les saints, s'il n'y a qu'un médiateur ? (l. 2)
+- Que se passe-t-il d'une voie à l'autre, et quel piège guette chacun ? (l. 3)
+- Pourquoi connaître Dieu davantage rend-il la prière plus obscure ? (l. 4)
+- Jésus donne-t-il tort à ceux qui servent ? (l. 5)
+- Faut-il fuir ce que l'on aime ? (l. 6)
+- Comment un Dieu bon peut-il plonger quelqu'un dans la nuit, et comment ne pas la confondre avec une maladie ? (l. 7)
+- Que contient chaque demeure, au-delà de son nom ? (l. 8 et 9)
+- Que veut dire un titre de presse qui annonce une apparition « reconnue » ? (l. 11)
+
+## Laissé volontairement aux cours
+
+- L'histoire biblique du mot « saint » (Lévitique, Osée), le détail de Lumen gentium 39-42 et des chapitres 4 et 5 de Gaudete et exsultate : l'initiation en garde l'idée.
+- Le semi-pélagianisme et le concile d'Orange, l'histoire du schéma des trois voies (Hugues de Balma, saint Bonaventure), Tanquerey et le livre de Garrigou-Lagrange : histoire des doctrines, sans effet sur ce qu'un débutant doit comprendre.
+- La Théologie mystique du Pseudo-Denys, saint Grégoire le Grand, la connaturalité et chaque don de l'Esprit en détail : Grégoire de Nysse et Ostie portent déjà l'idée.
+- Le plan de la Montée du Carmel et de la Nuit obscure, les six sortes de biens, le Cantique spirituel et la Vive Flamme strophe par strophe : lecture suivie des œuvres.
+- Le recueillement infus, le vol de l'esprit et les autres grâces des sixièmes demeures une par une ; le nom de chacune n'aide pas à entrer dans le livre.
+- Les dossiers de lévitation, d'inédie et de bilocation, les six conclusions des Normes de 2024 une par une, et le cas de sainte Faustine.

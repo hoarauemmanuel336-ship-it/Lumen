@@ -17,3 +17,11 @@
 - La volonté « par accident » : déjà dite en mots simples dans un encadré.
 - La réparation et Thérèse de Lisieux, le titre de Co-rédemptrice, les théologies d'un Dieu souffrant : cas particuliers ou débats.
 - Qohélet, l'histoire des hôpitaux, l'histoire de l'Exultet : histoire détaillée.
+
+## Relecture
+- Leçon 5 : la Croix était dite causée par les péchés de tous, sans la conséquence que l'Église en tire ; le refus d'accuser le peuple juif y est (05, leçon 5 ; n. 597-598).
+- Leçon 7 : les soins ordinaires, dus même quand la mort est proche, manquaient à côté du refus des traitements trop lourds (cours 86/04 ; n. 2279).
+- Leçon 3 : le début de Job (l'Accusateur, « Est-ce pour rien que Job craint Dieu ? ») manquait (01, leçon 11 ; diagramme).
+- Leçon 6 : le poème du Serviteur est de « plus de cinq siècles » avant Jésus (exil, VIe siècle).
+- `corrections-par-cours/42.txt` : les durées de l'histoire de Joseph ne sont pas revenues (« Bien des années après »). Citations du Catéchisme, des papes et des auteurs comparées au cours : justes. Fin de vie, « Le bourreau et la victime », exemples de la leçon 2 : justes.
+- Rien à trancher.
