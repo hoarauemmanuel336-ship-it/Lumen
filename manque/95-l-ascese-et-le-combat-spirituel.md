@@ -24,3 +24,12 @@ Six leçons au départ (une par cours, très serrées), onze maintenant. Référ
 - Vie de Scupoli, prière virtuelle, étymologies grecques des pièces de l'armure : érudition.
 - Consolation sans cause, numéros des règles d'Ignace, Vincent de Lérins, normes de 2024 : outils de guide.
 - Canons sur les séminaristes, startsy, décret de 1890, sanctions pénales et groupe de travail sur l'abus spirituel : droit et actualité, à garder dans le cours tenu à jour.
+
+## Relecture
+Lue en entier, comparée au diagramme, au plan et aux passages des cours ; aucune des trois erreurs de `corrections-par-cours/95.txt` n'est revenue. Citations (Chrysostome, François, Newman, François de Sales) conformes aux cours.
+- Leçon 7 : le corrigé « Choisir une arme » donnait le casque à celui qui pense que « Dieu ne veut plus de lui », alors que la leçon répond à cette phrase par la cuirasse ; corrigé, le casque l'accompagne.
+- Leçon 7 : « Dieu le laisse » pouvait s'entendre du démon ; la prière des saints et de Marie ajoutée (4.12) ; l'exercice du désert fait rappeler les trois tentations.
+- Leçon 1 : « trop sévère sans doute » pouvait s'entendre de Paul ; Molinos présenté.
+- Leçon 2 : œuvres de miséricorde (2.5) ; l'exercice de la loi fait énoncer ce qui est demandé.
+- Leçon 4 : le doute d'avoir consenti (3.4). Leçon 5 : l'exercice fait nommer les sept péchés capitaux. Leçon 6 : exorcisme et maladie (5.4, CEC 1673) ; l'exercice nomme les trois ennemis. Leçon 8 : les révélations privées (5.12, CEC 67), avec leur mot clé.
+À trancher : rien. La phrase sur le mariage devenu dangereux (leçon 10) vient du cours 74 et reste.

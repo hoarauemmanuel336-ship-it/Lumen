@@ -22,3 +22,17 @@ La paire couvre les cours 1 à 4 du thème (47 leçons) et tenait en six leçons
 - La diplomatie bulgare et la querelle de Photius, Koppány, les Admonitions d'Étienne, Mindaugas et Gediminas, les archevêchés du Nord : histoire nationale de chaque pays.
 - Batailles et dates de chaque conquête, al-Andalus politique, l'idéologie des Asturies, Roncevaux, Clavijo.
 - Élipand et l'adoptianisme, le débat sur les volontés du Christ chez les maronites, l'Apocalypse du Pseudo-Méthode : débats de spécialistes.
+
+## Relecture
+Aucune des erreurs de `corrections-par-cours/29.txt` n'est revenue. Citations comparées aux cours : toutes exactes.
+Fautes de sens corrigées :
+- Cordoue : les condamnés pour apostasie sont nés de père musulman ou passés de l'islam au Christ, et non revenus d'une conversion à l'islam (cours 4, l. 7).
+- Venceslas : c'est Boleslav, avec ses compagnons, qui l'attaque (cours 3, l. 5).
+- Olaf chassé en 1028 : sa dureté, et aussi son autorité sur les grands (cours 3, l. 9).
+- Sophrone compare son peuple, et non lui-même, à Adam (cours 4, l. 2).
+- Égypte : le joug pèse sur tous, coptes compris (cours 4, l. 3).
+- Augustin : le pasteur peut aussi partir quand tout son peuple est parti (cours 1, l. 6).
+- Confession d'aujourd'hui « en grande partie » issue de la pénitence tarifée ; récit du moineau attribué à Bède ; Jean VIII a d'abord hésité ; Récarède a dû déjouer des conjurations.
+- Jésus dans le Coran : son rang et son élévation vers Dieu sont dits.
+Ajouté : Théodelinde et les Lombards, Avit chez les Burgondes, les pratiques païennes condamnées (l. 3) ; les dix mille baptêmes, la tonsure (l. 5) ; la Hongrie d'Étienne, Boris et Gleb, pourquoi pas le baptême orthodoxe pour la Lituanie (l. 8) ; les Berbères passés à l'islam par l'armée (l. 11) ; la part de Constantinople dans la transmission du grec (l. 12).
+À trancher : rien.

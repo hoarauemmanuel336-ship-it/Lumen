@@ -23,3 +23,14 @@ L'initiation tenait neuf cours en six leçons ; elle en a neuf.
 - Aristote et la justice générale chez saint Thomas, amour élicite et impéré : débat d'école.
 - Liste complète des droits de Pacem in terris, discours aux Nations unies : l'essentiel suffit.
 - Union européenne, Conseil de sécurité, réforme des institutions : application discutée.
+
+## Relecture
+Corrigé :
+- Leçon 9 : une phrase disait que, sans la justice sociale, « la force seule » sépare un État d'une bande organisée ; le cours dit que seule la justice les distingue (cours 9, leçon 5).
+- Leçon 1 : « droit naturel » dit en clair dans un corrigé. Leçon 2 : « relativisme », mot clé absent du texte, y paraît. Leçon 4 : « moyens de production » expliqué. Leçon 9 : « charité politique » nommée.
+- Leçon 5 : « à ceux-là » ne disait pas de qui l'on parlait. Leçon 7 : justice sociale chez Pie XI, dite plus simplement.
+Ajouté :
+- Leçon 2 : le Christ et la dignité (Gaudium et spes 22), le corps qui n'est pas une marchandise, le don de soi (24) ; un objectif, un exercice et un « Je sais » sur la vie en société, qui n'étaient pas vérifiés.
+- Leçon 4 : l'objection des premiers chrétiens (Actes 4 et 5) ; l'exercice 3 éprouve aussi l'usine et l'eau, que l'objectif nommait.
+- Leçon 8 : le corrigé 1 montre aussi le droit de participer au travail.
+L'erreur des cours (Galates 6:5) n'est pas revenue. Rien à trancher.

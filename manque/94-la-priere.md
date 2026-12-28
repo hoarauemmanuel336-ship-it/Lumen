@@ -28,3 +28,13 @@ L'initiation passe de 6 à 14 leçons, et le bilan de 3 à 6 exercices. Les six 
 - Méthode de Saint-Sulpice, nuit des sens et étapes mystiques (04 ; 07, l. 9) : pour qui prie déjà depuis longtemps.
 - Histoire de la querelle des images, détail des erreurs anciennes visées par Orationis formas (04, l. 6 et 16) : histoire doctrinale.
 - Débats sur les mots grecs du pain et de la tentation, Kaddish, lectures des Pères sur chaque demande (06) : l'initiation donne les sens retenus par l'Église.
+
+## Relecture
+Les corrections de 94.txt ne sont pas revenues dans l'initiation. Citations, numéros du Catéchisme et points signalés comparés aux sept cours.
+Corrections :
+- L13 : sainte Teresa de Calcutta demandait à ses sœurs un long temps de messe et d'adoration ; le texte lui attribuait une pratique personnelle que le cours ne dit pas (07, l. 6).
+- L5 : justice envers les pharisiens, beaucoup étaient sincèrement pieux (02, l. 21) ; le souhait de Marie vient du verbe grec, et non du latin fiat (02, l. 22) ; « cette prière » précisé.
+- L6 : le chant, montré par le diagramme et absent (04, l. 3).
+- L2 : l'exercice sur le « Je vous salue Marie » supposait connu le chapelet, expliqué seulement en L6.
+- Bilan : leçons 12 et 14 ajoutées au premier exercice.
+Reste à trancher : rien.
