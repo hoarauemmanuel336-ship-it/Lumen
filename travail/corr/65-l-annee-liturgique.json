@@ -1,0 +1,146 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, 25 décembre, présentation",
+  "avant": "Deux explications de la date se partagent les historiens.",
+  "apres": "Les historiens l'expliquent de deux façons.",
+  "raison": "Accord avec 43 et 46 : les deux hypothèses n'ont pas aujourd'hui le même crédit.",
+  "source": "65/03.txt, l. 148 et 157 ; 43/03.txt, l. 686 et 694",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, 25 décembre, bilan des hypothèses",
+  "avant": "Beaucoup de spécialistes pensent que les deux se complètent. L'Église laisse la question ouverte, car le jour d'une fête n'est pas un article de foi. Dans tous les cas, Noël fête la naissance du Fils de Dieu, au moment de l'année où la lumière recommence à croître.",
+  "apres": "Beaucoup de spécialistes préfèrent aujourd'hui le calcul, sans exclure que la fête du soleil ait joué un rôle. L'Église n'impose aucune de ces explications, car le jour d'une fête n'est pas un article de foi. Dans tous les cas, Noël fête la naissance du Fils de Dieu, au moment où, à Rome, la lumière recommence à croître.",
+  "raison": "Même formule que 43 et 46. Et la lumière ne croît fin décembre que dans l'hémisphère nord : à La Réunion, les jours raccourcissent.",
+  "source": "43/03.txt, l. 686 et 698 ; 65/03.txt, l. 148, 157 et 159",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, ouverture",
+  "avant": "La liturgie, elle, en est au deuxième jour d'une fête qui en compte cinquante.",
+  "apres": "La liturgie, elle, entre dans le troisième jour d'une fête qui en compte cinquante.",
+  "raison": "Pâques est le premier jour et le lundi le deuxième. Une fois le lundi passé, on en est au troisième.",
+  "source": "65/08.txt, leçon 5 ; compte du quarantième jour, un jeudi",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, le sabbat et le dimanche",
+  "avant": "Le choix du septième jour était un signe propre à l'Alliance avec Israël, et le dimanche le remplace pour les chrétiens.",
+  "apres": "Le choix du septième jour est un signe de l'Alliance de Dieu avec Israël, et le dimanche le remplace pour les chrétiens.",
+  "raison": "Le passé laisse entendre que l'Alliance avec Israël est révoquée, ce que l'encadré suivant nie avec Romains 11:29.",
+  "source": "65/01.txt, l. 281 et 302 (Exode 31:13) ; Catéchisme 2171 et 2175",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "Le septième jour était le signe de l'Alliance avec Israël. Saint Paul le tient",
+  "apres": "Le choix du septième jour est un signe de l'Alliance de Dieu avec Israël. Saint Paul le tient",
+  "raison": "Même raison.",
+  "source": "65/01.txt, l. 281 et 302",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, question",
+  "avant": "est-il lu à des adultes quelques semaines avant Pâques ?",
+  "apres": "est-il lu à des adultes quelques semaines avant Pâques ? Et pourquoi parle-t-on de quarante jours, alors qu'il y en a quarante-six des Cendres à Pâques ?",
+  "raison": "L'objectif 1 porte aussi sur les quarante jours ; aucun exercice ne l'éprouvait.",
+  "source": "objectif 1 de la leçon ; 65/04.txt, l. 56 et 74",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, corrigé",
+  "avant": "et c'est le second visage, la conversion.</p></corrige>",
+  "apres": "et c'est le second visage, la conversion.</p><p>Les quarante jours rappellent ceux de Jésus au désert. On les obtient en retirant les six dimanches, où l'on ne jeûne pas.</p></corrige>",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "65/04.txt, l. 56 et 74",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, question",
+  "avant": "à un homme qui préfère dormir, et à un village où aucun prêtre ne peut venir ?",
+  "apres": "à un homme qui préfère dormir, à un village où aucun prêtre ne peut venir, et à un patron qui fait travailler ses employés chaque dimanche sans nécessité ?",
+  "raison": "L'objectif 3 porte sur tout ce que l'Église demande le dimanche ; l'exercice n'éprouvait que la messe, non le repos.",
+  "source": "objectif 3 de la leçon ; Catéchisme 2185 et 2187",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, corrigé",
+  "avant": "en gardant le désir de l'eucharistie.</p></corrige>",
+  "apres": "en gardant le désir de l'eucharistie. Le patron, lui, prive d'autres personnes du temps que ce jour réserve à Dieu, à la famille et au repos, et il devrait le leur rendre.</p></corrige>",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "Catéchisme 2187 ; leçon 2, « Se reposer »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, saint Justin",
+  "avant": "puis on apporte le pain et le vin, et l'on partage.",
+  "apres": "puis on apporte le pain et le vin, il rend grâce sur eux, et l'on partage.",
+  "raison": "Sans l'action de grâce, le lecteur ne reconnaît pas la messe : c'est le cœur de l'eucharistie.",
+  "source": "diagramme, « vers 150, saint Justin » ; 65/01.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, définition du temps pascal",
+  "avant": "célébrés comme « un seul jour de fête », « un grand dimanche », selon le mot de saint Athanase",
+  "apres": "célébrés comme « un seul jour de fête », et même comme « un grand dimanche », selon le mot de saint Athanase",
+  "raison": "Seul « un grand dimanche » est de saint Athanase ; le reste vient des Normes universelles.",
+  "source": "65/08.txt, l. 4 et 420",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3, corrigé",
+  "avant": "avant qu'aucune loi les y oblige.",
+  "apres": "avant qu'aucune loi écrite y oblige toute l'Église.",
+  "raison": "Les martyrs d'Abitène disent eux-mêmes « c'est notre loi », et le concile d'Elvire, au début du IVe siècle, avait déjà une règle locale.",
+  "source": "65/01.txt, l. 553, 626 et 636",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Pourquoi le 25 décembre ?",
+  "avant": "Le plus ancien témoin de la fête au 25 décembre est un calendrier romain de 354. Pour expliquer ce choix, les historiens avancent deux hypothèses : un calcul qui part de la date retenue pour la Passion, ou le voisinage de la fête païenne du Soleil invaincu. Ce sont des opinions d’historiens, qui ne touchent pas au mystère célébré.",
+  "apres": "Le plus ancien témoin de la fête au 25 décembre est un calendrier romain de 354, dont la liste remonte à 336 environ. Pour expliquer ce choix, les historiens avancent deux hypothèses : un calcul qui part de la date retenue pour la Passion, souvent préféré aujourd’hui, ou une réponse à la fête païenne du Soleil invaincu, qui n’est pourtant pas attestée ce jour-là avant la fête chrétienne. L’Église n’impose aucune de ces explications, qui ne touchent pas au mystère célébré.",
+  "raison": "Même formule que 43, 46 et 65.",
+  "source": "65/03.txt, l. 61, 148 et 159 ; 43/03.txt, l. 670 et 686",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "tableau des préséances, les fêtes",
+  "avant": "sans premières vêpres, avec le Gloria mais sans Credo. Les fêtes des Apôtres",
+  "apres": "sans premières vêpres, avec le Gloria mais sans Credo, sauf une fête du Seigneur qui remplace un dimanche. Les fêtes des Apôtres",
+  "raison": "Relevé par le rédacteur, confirmé : l'exception vaut pour les premières vêpres et pour le Credo.",
+  "source": "65/10.txt, l. 425 et 437 (Normes universelles 13)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte de l'année, temps pascal",
+  "avant": "<span class=\"al-d\">de Pâques à la Pentecôte</span><span class=\"al-sw\"><i class=\"al-bla\"></i>blanc</span>",
+  "apres": "<span class=\"al-d\">de Pâques à la Pentecôte</span><span class=\"al-sw\"><i class=\"al-bla\"></i><i class=\"al-rou\"></i>blanc, rouge</span>",
+  "raison": "Relevé par le rédacteur, confirmé : la Pentecôte, dernier jour de ce temps, est en rouge. Même forme que la case du Triduum.",
+  "source": "65/11.txt, leçons 4 et 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ce que l'Église demande, jeûne et abstinence",
+  "avant": "La maladie en dispense, et les évêques",
+  "apres": "Une solennité qui tombe un vendredi lève l’abstinence. La maladie, la grossesse, l’allaitement ou un travail très dur dispensent du jeûne, et les évêques",
+  "raison": "L'exception des solennités manquait, et la maladie n'est pas la seule cause qui dispense.",
+  "source": "65/04.txt, l. 447 et 458 (canon 1251)",
+  "gravite": "léger"
+ }
+]

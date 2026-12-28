@@ -1,0 +1,200 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 1 (ligne 256)",
+  "avant": "Célébrer la messe demande le sacrement de l'ordre, qui distingue les clercs (diacres, prêtres, évêques) des laïcs sans donner aux uns plus de dignité qu'aux autres.",
+  "apres": "Seul un prêtre ou un évêque peut célébrer la messe. Le sacrement de l'ordre distingue ainsi les clercs (diacres, prêtres, évêques) des laïcs, sans donner aux uns plus de dignité qu'aux autres.",
+  "raison": "La phrase laisse croire qu'un diacre, qui a reçu l'ordre, peut célébrer la messe.",
+  "source": "Canon 900 §1 ; Catéchisme 1411",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé (ligne 464)",
+  "avant": "célébrer la messe demande le sacrement de l'ordre, et l'Église",
+  "apres": "célébrer la messe demande d'avoir été ordonné prêtre, et l'Église",
+  "raison": "Même imprécision : le diaconat est un degré de l'ordre et ne permet pas de célébrer.",
+  "source": "Canon 900 §1 ; Catéchisme 1411",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 2 (ligne 417)",
+  "avant": "Celui qui a fait des vœux temporaires peut partir librement à leur échéance.",
+  "apres": "Celui qui a fait des vœux temporaires peut partir librement à leur échéance, et l'institut peut alors, pour de justes causes, ne pas l'admettre plus loin.",
+  "raison": "La règle joue des deux côtés. Sans cela, le lecteur croit qu'un membre en vœux temporaires ne peut quitter l'institut que de lui-même ou par renvoi.",
+  "source": "Canons 657 §1 et 689 §1 (vatican.va) ; cours 08, lignes 1645 et 1860",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 2 (ligne 419)",
+  "avant": "Dans les autres cas, il faut une cause grave, prouvée,",
+  "apres": "Dans les autres cas, il faut une cause grave (un peu moins grave si les vœux sont temporaires), prouvée,",
+  "raison": "Pour des vœux temporaires, des motifs moins graves, fixés par le droit de l'institut, suffisent.",
+  "source": "Canon 696 §2 (vatican.va) ; cours 08, « Le renvoi facultatif »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, l'essentiel (ligne 436)",
+  "avant": "Hors des cas les plus graves, un religieux n'est renvoyé que",
+  "apres": "Hors des cas les plus graves, un religieux engagé pour toujours n'est renvoyé que",
+  "raison": "Même condition que ci-dessus.",
+  "source": "Canon 696 §2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1 (ligne 447)",
+  "avant": "celui qui a tout donné ne peut pas être mis dehors",
+  "apres": "celui qui s'est donné pour toute sa vie ne peut pas être mis dehors",
+  "raison": "Une maladie peut justifier la non-admission d'un membre en vœux temporaires (sauf si elle vient du travail ou de la négligence de l'institut) ; la phrase n'est vraie sans réserve qu'après les vœux perpétuels.",
+  "source": "Canon 689 §2 (vatican.va) ; cours 08, ligne 1860",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3, corrigé (ligne 467)",
+  "avant": "Quand une communauté veut se débarrasser d'une sœur malade, il l'en empêche.",
+  "apres": "Quand une communauté veut se débarrasser d'une sœur malade qui s'est engagée pour la vie, il l'en empêche.",
+  "raison": "Même raison : c'est l'engagement perpétuel qui rend l'exemple exact.",
+  "source": "Canons 689 §2 et 696 (vatican.va)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 2 (ligne 418)",
+  "avant": "le supérieur n'a qu'à établir le fait.",
+  "apres": "le supérieur, avec son conseil, n'a qu'à établir le fait, et dans le cas de l'absence, Rome ou l'évêque doit confirmer.",
+  "raison": "Le renvoi pour absence prolongée n'est acquis qu'après confirmation du Saint-Siège, ou de l'évêque du siège principal pour un institut de droit diocésain.",
+  "source": "Canon 694 §§2-3 (vatican.va) ; cours 08, ligne 1973",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau (ligne 411)",
+  "avant": "Le novice peut partir quand il veut.",
+  "apres": "Le novice peut partir quand il veut, et l'institut peut le renvoyer.",
+  "raison": "Le noviciat éprouve la vocation des deux côtés ; le diagramme le dit.",
+  "source": "Canon 653 §1 ; diagramme, « Le noviciat »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 3 (ligne 429)",
+  "avant": "Un institut érigé par un évêque est de droit diocésain et demeure",
+  "apres": "Un institut érigé par un évêque, et que Rome n'a pas approuvé par décret, est de droit diocésain et demeure",
+  "raison": "Un institut né dans un diocèse devient de droit pontifical quand Rome l'approuve par décret : la condition manque.",
+  "source": "Canon 589 (vatican.va) ; diagramme, « droit diocésain »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 2, encadré (ligne 266)",
+  "avant": "ou en refusant l'autorité même des pasteurs.",
+  "apres": "ou en refusant l'autorité du pape ou la communion avec ceux qui lui sont unis.",
+  "raison": "C'est la définition du schisme. Refuser une décision, ou même l'autorité d'un curé, est une faute qui n'est pas encore un schisme.",
+  "source": "Canon 751 ; cours 05, ligne 279",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 1 (ligne 334)",
+  "avant": "Le pape nomme l'évêque, et l'évêque n'est pas son préfet.",
+  "apres": "Le pape nomme l'évêque, ou confirme son élection là où le droit la prévoit, et l'évêque n'est pas son préfet.",
+  "raison": "Accord avec l'abrégé 56 (leçon sur les évêques), qui donne les deux cas.",
+  "source": "Canon 377 §1 ; cours 06, ligne 1460 ; abrégé 56, ligne 267",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 1 (ligne 335)",
+  "avant": "et le Code n'a pas été modifié sur ce point.",
+  "apres": "et le Code n'a pas encore été modifié sur ce point.",
+  "raison": "La modification est à l'étude : le rapport de la commission canonique du synode (30 septembre 2026) la propose. Le cours dit aussi « pas encore ».",
+  "source": "Vatican News et Aleteia, 30 septembre 2026 ; cours 06, ligne 2237",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie 2 (ligne 104)",
+  "avant": "et le jeûne de dix-huit ans jusqu'à la soixantième année commencée.",
+  "apres": "et le jeûne de dix-huit ans jusqu'à la soixantième année commencée, c'est-à-dire jusqu'au cinquante-neuvième anniversaire.",
+  "raison": "La formule du Code trompe le novice, qui comprend « jusqu'à soixante ans ».",
+  "source": "Canon 1252 (vatican.va)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 2 (ligne 63)",
+  "avant": "Ici, exiger la règle ordinaire empêcherait le salut qu'elle sert.",
+  "apres": "Ici, exiger la faculté priverait le blessé du sacrement qu'elle doit protéger.",
+  "raison": "La phrase laisse croire que le blessé ne pourrait être sauvé sans cette absolution ; la contrition parfaite, avec le désir de se confesser, obtient déjà le pardon.",
+  "source": "Catéchisme 1452 ; canon 976 (vatican.va)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé (ligne 464)",
+  "avant": "l'Église latine y tient beaucoup, et elle seule jugerait s'il faut la changer.",
+  "apres": "l'Église latine y tient beaucoup, et seul le pape pourrait la changer.",
+  "raison": "« Elle seule jugerait » ne dit pas qui décide ; c'est une loi universelle de l'Église latine, que le pape seul peut modifier. La phrase suivante le dit déjà du conseil pastoral.",
+  "source": "Canons 277 et 331",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2 (ligne 141)",
+  "avant": "partagent un repas. Qui est tenu à quoi ?",
+  "apres": "partagent un repas. Qui est tenu à quoi ? Et si Rome publiait ce matin-là une loi qui change l'âge du jeûne, vaudrait-elle déjà pour ce repas ?",
+  "raison": "L'objectif et le « Je sais dire quand une loi de l'Église oblige » n'étaient éprouvés que pour « qui ».",
+  "source": "CONSIGNE ; canon 8 §1 (vatican.va)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2 (ligne 142)",
+  "avant": "parce que les lois purement ecclésiastiques n'obligent que les catholiques. Rien n'empêche",
+  "apres": "parce que les lois purement ecclésiastiques n'obligent que les catholiques. La loi nouvelle existerait dès sa publication, mais elle n'obligerait que trois mois plus tard, sauf si elle fixait un autre délai. Rien n'empêche",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "Canons 7 et 8 §1 (vatican.va)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 3 (ligne 230)",
+  "avant": "À quelle Église appartient-il ? Devra-t-il être confirmé à douze ans ?",
+  "apres": "À quelle Église appartient-il ? Devra-t-il être confirmé à douze ans ? Et pourquoi ses parents ne relèvent-ils pas du même Code ?",
+  "raison": "L'objectif « expliquer pourquoi l'Église a un second Code » n'était pas éprouvé.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 (ligne 231)",
+  "avant": "L'enfant garde l'Église de son père, et le sacrement donné par l'autre tradition est pleinement reconnu.",
+  "apres": "Ses parents ont chacun leur Code, parce que l'Orient catholique garde sa propre discipline, égale en dignité à celle de Rome.",
+  "raison": "Réponse à la question ajoutée ; la phrase remplacée répétait ce qui précède.",
+  "source": "Cours 04 ; Orientalium Ecclesiarum 3 et 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2 (ligne 380)",
+  "avant": "On l'appelle « la curée ». Que faut-il en penser ?",
+  "apres": "On l'appelle « la curée ». Que faut-il en penser ? Le village est-il encore une paroisse ?",
+  "raison": "L'objectif et le « Je sais définir la paroisse » n'étaient éprouvés que pour le curé.",
+  "source": "CONSIGNE",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2 (ligne 381)",
+  "avant": "Le mot juste protège la vérité des sacrements, et ne diminue pas le service rendu.",
+  "apres": "Le mot juste ne diminue pas le service rendu. Le village reste une paroisse tant que l'évêque ne la supprime pas, parce qu'une paroisse est une communauté stable de fidèles, même sans curé sur place.",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "Canon 515 §§1-2 (vatican.va)",
+  "gravite": "important"
+ }
+]

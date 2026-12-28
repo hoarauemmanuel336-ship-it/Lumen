@@ -1,0 +1,164 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Seul », étape 3",
+  "avant": "L'hymne, puis le psaume, dit d'un seul trait avec son antienne au début et à la fin. On s'arrête sur le verset qui touche.",
+  "apres": "L'hymne, puis le psaume (certains soirs, il y en a deux), avec son antienne au début et à la fin. Seul, on peut s'arrêter un moment sur le verset qui touche.",
+  "raison": "« D'un seul trait » et « on s'arrête » se contredisent : le débutant ne sait pas que faire. L'expression du cours veut dire « sans alterner avec un autre groupe ». Et les Complies ont un ou deux psaumes, comme le dit la leçon 3.",
+  "source": "65/13.txt, l. 379-380 et 442 ; Présentation générale 88, 113, 121-122",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Trouver les textes du jour », les numéros",
+  "avant": "« Le Seigneur est mon berger » est le Psaume 22 de l'office et le Psaume 23 de la Bible.</p>",
+  "apres": "« Le Seigneur est mon berger » est le Psaume 22 de l'office et le Psaume 23 de la Bible. De même, le Psaume 109 que l'office donne le dimanche aux Vêpres est le 110 de la Bible, et non celui qui maudit.</p>",
+  "raison": "La leçon vient de dire que l'office omet le Psaume 109. Or le débutant qui ouvre son livre y trouve un « Psaume 109 » chaque dimanche, aux Vêpres : c'est « Le Seigneur a dit à mon Seigneur ». Les trois psaumes omis portent dans l'office les numéros 57, 82 et 108.",
+  "source": "65/13.txt, l. 505, 1228 et 1294 ; Présentation générale 131",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel",
+  "avant": "L'office omet les Psaumes 58, 83 et 109 et quelques versets durs, qui restent dans la Bible et y restent Parole de Dieu.",
+  "apres": "L'office omet les Psaumes 58, 83 et 109 de la Bible et quelques versets durs ; tous restent Parole de Dieu.",
+  "raison": "Même piège des deux numérotations : il faut dire que ces numéros sont ceux de la Bible.",
+  "source": "65/13.txt, l. 505",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les psaumes qui maudissent »",
+  "avant": "L'office en omet trois, où ces malédictions dominent, les Psaumes 58, 83 et 109.",
+  "apres": "L'office en omet trois, où ces malédictions dominent, les Psaumes 58, 83 et 109 de la Bible.",
+  "raison": "Même raison.",
+  "source": "65/13.txt, l. 505",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Trouver les textes du jour », le cycle",
+  "avant": "On reprend à la semaine I au premier dimanche de l'Avent, au premier dimanche du Carême et à Pâques.",
+  "apres": "On reprend à la semaine I au premier dimanche de l'Avent, au premier dimanche du Carême et à Pâques, puis on avance d'une semaine chaque dimanche.",
+  "raison": "Sans cette suite, le lecteur sait où commence l'Avent, le Carême ou le temps pascal, mais non ce qu'il doit prendre la deuxième semaine.",
+  "source": "diagramme, « Le cycle repart à la semaine I » ; Présentation générale 133",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Trouver les textes du jour », le temps ordinaire",
+  "avant": "Pendant le temps ordinaire, hors des grands temps de Noël et de Pâques, on divise",
+  "apres": "Pendant le temps ordinaire, c'est-à-dire hors de l'Avent, de Noël, du Carême et du temps pascal, on divise",
+  "raison": "« Hors des grands temps de Noël et de Pâques » laisse croire que l'Avent et le Carême sont du temps ordinaire, contre le mot clé de la même leçon.",
+  "source": "mot clé « Temps ordinaire » ; 65/13.txt, l. 1246",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Seul »",
+  "avant": "Elles sont brèves, elles tombent à un moment qui revient chaque soir, et leurs psaumes reviennent chaque semaine, si bien qu'on finit par les savoir.",
+  "apres": "Elles sont brèves et elles tombent à un moment qui revient chaque soir. Leurs psaumes reviennent chaque semaine, et l'on peut même dire tous les soirs ceux du dimanche, pour les savoir par cœur.",
+  "raison": "Facilité prévue par l'Église, exactement pour ce lecteur, et qui n'était pas dite.",
+  "source": "Présentation générale 88",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Seul », étape 1",
+  "avant": "« Dieu, viens à mon aide », avec le signe de croix, puis le « Gloire au Père ».",
+  "apres": "« Dieu, viens à mon aide. Seigneur, à notre secours », avec le signe de croix, puis : « Gloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et pour les siècles des siècles. Amen. »",
+  "raison": "L'abrégé nomme souvent le « Gloire au Père » sans jamais en donner les mots. Un débutant doit pouvoir le dire.",
+  "source": "65/13.txt, l. 366, mot pour mot ; la version du livre de l'office diffère un peu, dit le cours",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Qui prie ? »",
+  "avant": "présente au Père (concile Vatican II, <i>Sacrosanctum concilium</i> 83-84).</p>",
+  "apres": "présente au Père (concile Vatican II, <i>Sacrosanctum concilium</i> 83-84). Il est comme un prolongement de la messe, dont il étend la louange à toutes les heures du jour (<i>Catéchisme de l'Église catholique</i>, n. 1178).</p>",
+  "raison": "Le lien avec l'eucharistie est un point central du thème (figure principale du diagramme, essentiel du cours 12, leçon 6) et manque tout à fait.",
+  "source": "Catéchisme 1178 ; 65/12.txt, leçon 6 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, L'essentiel",
+  "avant": "Les prêtres sont tenus à l'office ; les laïcs y sont invités au titre de leur baptême.",
+  "apres": "L'Église charge de l'office les évêques, les prêtres, les diacres et les consacrés, chacun selon son état ; elle y invite les laïcs, au titre de leur baptême.",
+  "raison": "Le résumé oublie les diacres et les consacrés, que le tableau nomme et que l'objectif 2 demande de connaître.",
+  "source": "65/12.txt, leçon 11 ; Présentation générale 28-32",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, tableau « Qui »",
+  "avant": "<td>Moines, moniales et autres consacrés</td>",
+  "apres": "<td>Moines, religieuses et autres personnes consacrées à Dieu</td>",
+  "raison": "« Moniale » et « consacré » ne sont expliqués nulle part.",
+  "source": "CONSIGNE, « Chaque terme technique est défini »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les deux grandes heures »",
+  "avant": "Il souhaite que les grandes heures, surtout les Vêpres, se célèbrent en commun à l'église le dimanche et les jours de fête solennelle.",
+  "apres": "Il demande aux prêtres de paroisse de veiller à ce que les grandes heures, surtout les Vêpres, se célèbrent en commun à l'église le dimanche et les jours de fête solennelle.",
+  "raison": "Le concile donne une consigne aux pasteurs (« veilleront à »), non un souhait.",
+  "source": "Sacrosanctum concilium 100 ; 65/12.txt, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Avant la nuit »",
+  "avant": "Elles commencent par un examen de conscience : on regarde",
+  "apres": "Juste après l'ouverture vient un examen de conscience : on regarde",
+  "raison": "Accord avec les leçons 3 et 4 : « Dieu, viens à mon aide » passe avant.",
+  "source": "Présentation générale 85-86",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré à retenir",
+  "avant": "Tout office loue Dieu, l'écoute, puis lui présente ses demandes.",
+  "apres": "Tout office loue Dieu, l'écoute, puis le prie, au moins par une oraison.",
+  "raison": "La carte placée juste au-dessus dit que l'heure médiane n'a pas de demandes ; l'office des lectures et les Complies n'en ont pas non plus.",
+  "source": "65/13.txt, leçon 1 (« La supplication s'y réduit à l'oraison ») ; Présentation générale 79",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:65",
+  "ou": "cours 13, leçon 5, « Le Christ a prié les psaumes »",
+  "avant": "l’hymne de la Pâque, faite de psaumes : «",
+  "apres": "l’hymne de la Pâque, très probablement faite de psaumes : «",
+  "raison": "Les évangiles parlent d'une hymne sans la nommer. Même correction que dans le thème 16.",
+  "source": "Matthieu 26:30 ; Marc 14:26 ; cours 4 du thème 16, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:65",
+  "ou": "cours 13, leçon 5, corrigé « Le Christ dans les psaumes »",
+  "avant": "l’hymne de la Pâque, faite de psaumes (Matthieu)",
+  "apres": "l’hymne de la Pâque, très probablement faite de psaumes (Matthieu)",
+  "raison": "Même raison.",
+  "source": "Matthieu 26:30",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte sur le Christ qui a prié les psaumes",
+  "avant": "Il les chante avec ses disciples au soir de la Cène ;",
+  "apres": "Il les chante très probablement avec ses disciples au soir de la Cène ;",
+  "raison": "Même raison.",
+  "source": "Matthieu 26:30",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise de l'histoire",
+  "avant": "Les apôtres aux heures de la prière",
+  "apres": "Les Apôtres aux heures de la prière",
+  "raison": "Ce sont les Douze ; le reste du diagramme et les cours mettent la majuscule.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ }
+]

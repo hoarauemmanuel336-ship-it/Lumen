@@ -1,0 +1,281 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Ce que l'Église en a dit",
+  "avant": "En 1888, Léon XIII soutient l'abolition au Brésil. Le concile Vatican II range l'esclavage parmi les pratiques infâmes (<i>Gaudium et spes</i> 27).",
+  "apres": "La condamnation de tout esclavage n'est venue qu'au dix-neuvième siècle, notamment avec Léon XIII, qui soutient en 1888 l'abolition au Brésil. Le concile Vatican II range l'esclavage parmi les pratiques infâmes (<i>Gaudium et spes</i> 27). En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Le texte du Magistère qui porte directement sur ce retard manque, alors que deux autres abrégés le citent. Même formule qu'eux.",
+  "source": "Léon XIV, Magnifica humanitas (15 mai 2026), n. 176, lu dans les extraits publiés par Aleteia ; même phrase que dans les abrégés 19-les-lettres-de-captivite et 89",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel",
+  "avant": "<li>L'Église a longtemps toléré l'esclavage comme institution, tout en condamnant la capture injuste d'hommes libres.</li>",
+  "apres": "<li>L'Église a longtemps toléré l'esclavage comme institution, et des papes l'ont parfois autorisé, tout en condamnant la capture injuste d'hommes libres.</li>",
+  "raison": "« Toléré » seul en dit moins que la leçon : les bulles de 1452 et de 1455 ont autorisé à asservir des païens.",
+  "source": "Cours 1, leçons 1 et 9 ; Magnifica humanitas 176",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel",
+  "avant": "<li>Grégoire XVI condamne solennellement la traite des Noirs en 1839.</li>",
+  "apres": "<li>Grégoire XVI condamne solennellement la traite des Noirs en 1839, et Léon XIV demande pardon en 2026 pour le long retard de l'Église.</li>",
+  "raison": "Accord avec la phrase ajoutée au corps de la leçon.",
+  "source": "Léon XIV, Magnifica humanitas (15 mai 2026), n. 176, lu dans les extraits publiés par Aleteia ; même phrase que dans les abrégés 19-les-lettres-de-captivite et 89",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1",
+  "avant": "puis elle a condamné la traite, et enfin l'esclavage lui-même.",
+  "apres": "puis elle a condamné la traite, et enfin l'esclavage lui-même. Léon XIV a demandé pardon de ce retard en 2026.",
+  "raison": "Accord avec la phrase ajoutée au corps de la leçon.",
+  "source": "Léon XIV, Magnifica humanitas (15 mai 2026), n. 176, lu dans les extraits publiés par Aleteia ; même phrase que dans les abrégés 19-les-lettres-de-captivite et 89",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "Le Saint-Siège lui-même a reconnu en 2023 que les bulles du quinzième siècle respectaient mal la dignité de ces peuples.",
+  "apres": "Le Saint-Siège a reconnu en 2023 que les bulles du quinzième siècle respectaient mal la dignité de ces peuples, et en 2026 Léon XIV a demandé pardon, au nom de l'Église, de son long retard à condamner l'esclavage.",
+  "raison": "L'exercice demande de répondre « sans rien cacher » sur la traite ; la demande de pardon y a sa place.",
+  "source": "Léon XIV, Magnifica humanitas (15 mai 2026), n. 176, lu dans les extraits publiés par Aleteia ; même phrase que dans les abrégés 19-les-lettres-de-captivite et 89",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2",
+  "avant": "niveau=\"3\" lecons=\"1 2 3 5\">",
+  "apres": "niveau=\"3\" lecons=\"1 2 5\">",
+  "raison": "Ni la question ni le corrigé ne touchent à la querelle des rites (leçon 3).",
+  "source": "Lecture de l'exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Rome entre deux récits",
+  "avant": "En 2001, saint Jean-Paul II a reconnu les erreurs et les limites de l'action des membres de l'Église en Chine, et il en a demandé pardon.",
+  "apres": "En 2001, saint Jean-Paul II a reconnu les erreurs et les limites de l'action des membres de l'Église en Chine, et il en a demandé pardon, sans présenter les décrets sur les rites comme des erreurs de doctrine.",
+  "raison": "Placée juste après les condamnations, la phrase laisse croire que le pape a demandé pardon de ces décrets. Le cours met en garde contre cette lecture.",
+  "source": "Cours 2, leçon 11, encadré Attention sur la demande de pardon de 2001",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, 1939",
+  "avant": "Saint Paul la donnait déjà : {1 Thessaloniciens 5:21|examinez tout, retenez ce qui est bon}.",
+  "apres": "Elle rejoint le conseil que saint Paul donnait à propos des prophéties : {1 Thessaloniciens 5:21|examinez tout, retenez ce qui est bon}.",
+  "raison": "Le verset suit « ne méprisez pas les prophéties » : Paul ne parle pas des coutumes des peuples, et le lecteur qui touche la référence le verra.",
+  "source": "1 Thessaloniciens 5:19-22 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, première ligne",
+  "avant": "<td>Les anciens livres chinois appelaient le vrai Dieu « Souverain d'en haut ».</td>",
+  "apres": "<td>« Seigneur du Ciel », le plus souvent, mais aussi « Souverain d'en haut », nom que les anciens livres chinois donnaient, selon Ricci, au vrai Dieu.</td>",
+  "raison": "Le tableau fait croire que « Seigneur du Ciel » s'oppose au choix de Ricci. C'est le nom qu'il employait d'ordinaire ; Rome a seulement écarté les autres. La thèse sur les anciens livres est la sienne.",
+  "source": "Diagramme, case Tianzhu ; cours 2, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Chinois avec les Chinois",
+  "avant": "arrive aux portes de la Chine en 1582 et met dix-huit ans à atteindre Pékin.",
+  "apres": "arrive aux portes de la Chine en 1582 et met dix-huit ans à pouvoir s'établir à Pékin.",
+  "raison": "Il avait atteint Pékin une première fois en 1598, mais avait dû en repartir après deux mois.",
+  "source": "Cours 2, leçon 1, ligne 41",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, La crise de la bulle",
+  "avant": "cent une propositions d'un livre de piété écrit par Pasquier Quesnel, devenu le chef du mouvement. Elle les frappe en bloc, sans dire la gravité de chacune, et certaines, prises à part, ont l'air innocentes.",
+  "apres": "cent une propositions d'un livre de piété écrit par Pasquier Quesnel, devenu le chef du mouvement, où revient surtout la doctrine de la grâce irrésistible. Elle les frappe en bloc, sans dire la gravité de chacune. Certaines, prises à part, ont l'air innocentes : l'Église les rejette au sens qu'elles ont dans le livre.",
+  "raison": "Le lecteur apprend pourquoi la bulle a choqué, mais jamais ce qu'elle condamnait. Il peut en conclure que Rome a condamné des phrases pieuses.",
+  "source": "Cours 3, leçon 10, « Ce que condamne la bulle » et encadré Attention",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Revenir à la table du Seigneur",
+  "avant": "En 1905, sous saint Pie X, un décret ouvre la communion fréquente,",
+  "apres": "Le concile de Trente souhaitait déjà que les fidèles communient à chaque messe. En 1905, sous saint Pie X, un décret ouvre la communion fréquente,",
+  "raison": "Sans ce rappel, la communion fréquente paraît une nouveauté de 1905.",
+  "source": "Cours 3, leçon 5, « Ce que l'Église enseigne de la communion » (session XXII, chapitre 6)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel",
+  "avant": "<li>Depuis 1905, l'Église recommande la communion fréquente à tout fidèle en état de grâce qui a une intention droite.</li>",
+  "apres": "<li>En 1905, sous saint Pie X, un décret ouvre la communion fréquente à tout fidèle en état de grâce qui a une intention droite.</li>",
+  "raison": "« Depuis 1905 » est inexact : Trente la souhaitait déjà.",
+  "source": "Cours 3, leçons 5 et 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Attention sur les calvinistes",
+  "avant": "que sur la grâce à laquelle on ne résiste pas et sur le salut réservé aux élus.",
+  "apres": "que sur deux points : une grâce à laquelle on ne résiste pas, et un Christ mort pour les seuls élus.",
+  "raison": "« Le salut réservé aux élus » prête à contresens : pour tout catholique, les élus sont ceux qui sont sauvés. L'erreur est de restreindre à eux la mort du Christ.",
+  "source": "Cours 3, leçon 2, corrigé « Janséniste ou calviniste ? »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, troisième ligne",
+  "avant": "<td>Il faut aussi n'être pas nécessité du dedans, et pouvoir vraiment choisir.</td>",
+  "apres": "<td>Il faut aussi que rien, au-dedans, ne nous détermine d'avance, et que nous puissions vraiment choisir.</td>",
+  "raison": "« N'être pas nécessité » est un terme d'école, incompréhensible pour un novice.",
+  "source": "Cours 3, leçon 6, texte de la troisième proposition",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, quatrième article",
+  "avant": "4. En matière de foi, le jugement du pape n'est irréformable que si l'Église y consent.",
+  "apres": "4. En matière de foi, le jugement du pape n'est irréformable, c'est-à-dire définitif, que si l'Église y consent.",
+  "raison": "Le mot décisif de la leçon n'est expliqué nulle part.",
+  "source": "Cours 4, leçon 8, mot clé « Irréformable »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, réponse de Vatican I",
+  "avant": "Il définit que le pape a sur toute l'Église un pouvoir plein et immédiat, et que ses définitions <i>ex cathedra</i> sont irréformables par elles-mêmes, et non en vertu du consentement de l'Église.",
+  "apres": "Il définit que le pape a sur toute l'Église un pouvoir plein et immédiat, et qu'il est infaillible quand il parle <i>ex cathedra</i>. Les définitions qu'il donne alors sont irréformables par elles-mêmes, et non en vertu du consentement de l'Église.",
+  "raison": "L'infaillibilité, cœur de la définition de 1870, n'est nommée nulle part dans l'abrégé.",
+  "source": "Cours 4, leçon 8, ligne 707 (Pastor aeternus, chapitre 4)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel",
+  "avant": "<li>Vatican I a défini que les définitions <i>ex cathedra</i> du pape sont irréformables par elles-mêmes, et non par le consentement de l'Église.</li>",
+  "apres": "<li>Vatican I a défini que le pape est infaillible quand il parle <i>ex cathedra</i>, et que ces définitions sont irréformables par elles-mêmes, non par le consentement de l'Église.</li>",
+  "raison": "Accord avec la correction précédente.",
+  "source": "Cours 4, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, La crise de 1682",
+  "avant": "En 1693, Louis XIV, en guerre contre une partie de l'Europe, écrit au pape que son édit",
+  "apres": "En 1693, Louis XIV, en guerre contre une partie de l'Europe, écrit au nouveau pape, Innocent XII, que son édit",
+  "raison": "Innocent XI, seul nommé jusque-là, est mort en 1689 : le lecteur croirait que la lettre lui est adressée.",
+  "source": "Cours 4, leçon 9, « Le compromis de 1693 »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau des trois formes",
+  "avant": "<td>Les évêques et la Sorbonne</td>",
+  "apres": "<td>Les évêques et la Sorbonne, la faculté de théologie de Paris</td>",
+  "raison": "Premier emploi du mot, sans présentation.",
+  "source": "Cours 4, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, question",
+  "avant": "Que répondent Paul III et Vitoria ?",
+  "apres": "Que répondent Montesinos, Paul III et Vitoria ?",
+  "raison": "L'objectif et le « Je sais dire comment des religieux, un pape et un théologien… » renvoient à cet exercice, qui n'éprouvait pas les religieux.",
+  "source": "Objectifs de la leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, corrigé",
+  "avant": "<corrige><p>Paul III affirme que la liberté",
+  "apres": "<corrige><p>Montesinos répond que ces habitants sont des hommes, et que les traiter avec cruauté est un péché mortel. Paul III affirme que la liberté",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 1, leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, L'Église confiée aux rois",
+  "avant": "En 1452, Nicolas V autorise le roi de Portugal à soumettre les « Sarrasins et païens » et à les réduire en servitude perpétuelle.",
+  "apres": "En 1452, puis de nouveau en 1455, Nicolas V autorise le roi de Portugal à soumettre les « Sarrasins et païens », les musulmans et les autres non-chrétiens, et à les réduire en servitude perpétuelle.",
+  "raison": "La seconde bulle, Romanus pontifex, renouvelle l'autorisation, et la leçon 2 parle « des bulles ». « Sarrasins » n'était pas expliqué.",
+  "source": "Cours 1, leçon 1, ligne 34",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Las Casas",
+  "avant": "Devenu dominicain, puis évêque, il soutient",
+  "apres": "Devenu dominicain, et plus tard évêque, il soutient",
+  "raison": "Il n'est évêque qu'en 1544, après les Lois nouvelles de 1542 que raconte la phrase suivante.",
+  "source": "Cours 1, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "introduction",
+  "avant": "à Québec et dans la capitale du Kongo.",
+  "apres": "à Québec et au Kongo.",
+  "raison": "Vers 1700, la capitale du Kongo, São Salvador, est désertée à cause des guerres civiles ; le royaume, lui, reste chrétien.",
+  "source": "Cours 1, leçon 9 (le royaume chrétien jusqu'au XVIIIe siècle) ; histoire du Kongo, non vérifiée en ligne",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, première ligne",
+  "avant": "<td>Ce nom et celui de « Ciel » évoquent, pour les Chinois du temps, une force impersonnelle. Rome gardera « Seigneur du Ciel ».</td>",
+  "apres": "<td>« Souverain d'en haut » et « Ciel » évoquent, pour les Chinois du temps, une force impersonnelle. Rome ne gardera que « Seigneur du Ciel ».</td>",
+  "raison": "Suite de la correction de la case voisine.",
+  "source": "Cours 2, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:32",
+  "ou": "cours 1, leçon 9, L'Église et l'esclavage",
+  "avant": "et le Catéchisme de l’Église catholique condamne tout acte qui conduit à asservir des êtres humains (n. 2414).</p>",
+  "apres": "et le Catéchisme de l’Église catholique condamne tout acte qui conduit à asservir des êtres humains (n. 2414). En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l’Église (<i>Magnifica humanitas</i> 176).</p>",
+  "raison": "Texte récent du Magistère sur le sujet même de la partie.",
+  "source": "Léon XIV, Magnifica humanitas (15 mai 2026), n. 176, lu dans les extraits publiés par Aleteia ; même phrase que dans les abrégés 19-les-lettres-de-captivite et 89",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:32",
+  "ou": "cours 1, leçon 9, L'essentiel",
+  "avant": "<li>Grégoire XVI condamne solennellement la traite des Noirs en 1839, et Vatican II range l’esclavage parmi les pratiques infâmes.</li>",
+  "apres": "<li>Grégoire XVI condamne solennellement la traite des Noirs en 1839, Vatican II range l’esclavage parmi les pratiques infâmes, et Léon XIV demande pardon en 2026 pour le long retard de l’Église.</li>",
+  "raison": "Accord avec l'ajout précédent.",
+  "source": "Léon XIV, Magnifica humanitas (15 mai 2026), n. 176, lu dans les extraits publiés par Aleteia ; même phrase que dans les abrégés 19-les-lettres-de-captivite et 89",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:32",
+  "ou": "cours 1, leçon 9, L'essentiel",
+  "avant": "et l’un d’eux, Henrique, devient en 1518 le premier évêque noir d’Afrique subsaharienne.",
+  "apres": "et l’un d’eux, Henrique, que Léon X autorise en 1518 à être sacré évêque, est le premier évêque noir d’Afrique subsaharienne.",
+  "raison": "1518 est la date de l'autorisation, non du sacre. Le corps de la leçon et son corrigé le disent bien. Doute du rédacteur confirmé.",
+  "source": "Cours 1, leçon 9, lignes 784 et 833",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:32",
+  "ou": "cours 3, leçon 2, Attention sur le calvinisme",
+  "avant": "La ressemblance tient à la grâce irrésistible et au salut réservé aux élus",
+  "apres": "La ressemblance tient à la grâce irrésistible et à un Christ mort pour les seuls élus",
+  "raison": "Même contresens possible que dans l'abrégé ; le corrigé de la même leçon le dit exactement.",
+  "source": "Cours 3, leçon 2, corrigé « Janséniste ou calviniste ? »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, case L'Église et l'esclavage",
+  "avant": "En 1839, Grégoire XVI condamne solennellement la traite des Noirs, et Vatican II range l’esclavage parmi les pratiques infâmes.",
+  "apres": "En 1839, Grégoire XVI condamne solennellement la traite des Noirs, et Vatican II range l’esclavage parmi les pratiques infâmes. En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l’Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Accord avec le cours et l'abrégé.",
+  "source": "Léon XIV, Magnifica humanitas (15 mai 2026), n. 176, lu dans les extraits publiés par Aleteia ; même phrase que dans les abrégés 19-les-lettres-de-captivite et 89",
+  "gravite": "important"
+ }
+]

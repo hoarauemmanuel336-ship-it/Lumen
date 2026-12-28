@@ -1,0 +1,237 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « La foi qui agit » (ligne 118)",
+  "avant": "<p>Ce qui compte, écrit Paul, est {Galates 5:6|la foi qui agit par la charité}, et Dieu, au jugement, {Romains 2:6|rendra à chacun selon ses œuvres}. Les œuvres accomplies sans la grâce, pour se rendre juste soi-même, n'ouvrent pas la porte.",
+  "apres": "<p>Paul écrit que {Romains 3:28|l’homme est justifié par la foi, indépendamment des œuvres de la Loi}, c'est-à-dire de ce que commande la Loi de Moïse. Mais il parle de {Galates 5:6|la foi qui agit par la charité}, et Dieu, au jugement, {Romains 2:6|rendra à chacun selon ses œuvres}. Les œuvres accomplies sans la grâce, pour se rendre juste soi-même, ne justifient pas.",
+  "raison": "Le verset qui commande toute la question n'est cité qu'à moitié, à la première leçon, et ses mots « indépendamment des œuvres de la Loi » manquent. Le lecteur ne voit donc pas pourquoi il faut accorder Paul et Jacques, et l'encadré sur « les œuvres de la Loi » arrive sans que l'expression ait paru ni été expliquée.",
+  "source": "Romains 3:28 ; cours 13, leçon 7 (13.txt, lignes 583 et 592)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « La foi qui agit » (ligne 119)",
+  "avant": "<p>Saint Jacques écrit que {Jacques 2:24|",
+  "apres": "<p>Saint Jacques écrit pourtant que {Jacques 2:24|",
+  "raison": "Marque la difficulté que le paragraphe résout, une fois Romains 3:28 cité.",
+  "source": "Cours 13, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Déclarer juste, rendre juste » (ligne 114)",
+  "avant": "<p>Cette question a divisé l'Occident au seizième siècle. Depuis leur Déclaration commune de 1999, catholiques et luthériens sont d'accord sur ses vérités fondamentales, et les différences qui demeurent ne sont plus jugées séparatrices sur ce point.</p>",
+  "apres": "<p>Cette question a divisé l'Occident au seizième siècle. Luther voyait d'abord dans la justification une déclaration de Dieu, l'homme restant pécheur en lui-même ; le concile de Trente enseigna que Dieu le rend réellement juste. En 1999, l'Église catholique et la Fédération luthérienne mondiale ont signé une Déclaration commune : elles s'accordent sur les vérités fondamentales, et les différences qui demeurent ne sont plus jugées séparatrices sur ce point.</p>",
+  "raison": "Le texte ne dit pas sur quoi l'Occident s'est divisé, ni que le concile de Trente a répondu. Et la Déclaration engage la Fédération luthérienne mondiale, non tous les luthériens.",
+  "source": "Cours 13, leçon 7 (13.txt, parties « Justifier » et « De Trente à la Déclaration commune »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Un don qui précède tout » (ligne 107)",
+  "avant": "Le concile de Trente précise que l'homme",
+  "apres": "Le concile de Trente, au seizième siècle, précise que l'homme",
+  "raison": "Premier emploi du nom, sans présentation.",
+  "source": "Cours 13, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, définition du péché originel (ligne 101)",
+  "avant": "Il est « contracté » et non « commis » (<i>Catéchisme de l'Église catholique</i>, n. 404). La Vierge Marie en a été préservée.",
+  "apres": "C'est un état reçu en naissant, et non une faute personnelle : il est « contracté » et non « commis » (<i>Catéchisme de l'Église catholique</i>, n. 404-405). La Vierge Marie en a été préservée, par la grâce du Christ.",
+  "raison": "Pour un novice, « contracté » ne dit pas que personne n'en est coupable, ce qui est le contresens le plus courant. Et sans les mots « par la grâce du Christ », Marie semble ne pas avoir eu besoin d'être sauvée.",
+  "source": "Cours 13, leçon 9 (13.txt, le « Vérifiez » et la partie sur l'enseignement de l'Église) ; Catéchisme 404-405 et 491",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Deux hommes, deux humanités » (ligne 102)",
+  "avant": "mais une inclination au mal demeure, contre laquelle on lutte avec la grâce.",
+  "apres": "mais une inclination au mal demeure. Elle n'est pas elle-même un péché, et on la combat avec la grâce.",
+  "raison": "Nuance de doctrine perdue : la concupiscence vient du péché et y incline, sans être un péché. C'est un point précis du concile de Trente.",
+  "source": "Concile de Trente, session V, canon 5 ; cours 13, leçon 8, « L'homme divisé »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Une Loi sainte, mais impuissante » (ligne 123)",
+  "avant": "voilà ce que je fais.} La faiblesse est en lui, que le péché a blessé.",
+  "apres": "voilà ce que je fais.} D'autres, après saint Augustin, y reconnaissent aussi le baptisé, qui lutte encore contre son inclination au mal. La faiblesse est dans l'homme, que le péché a blessé.",
+  "raison": "La lecture la plus courante est donnée seule. Le chrétien qui se reconnaît dans ce verset doit savoir que saint Augustin l'a lu ainsi à la fin de sa vie, et que l'Église garde cette part de vérité.",
+  "source": "Cours 13, leçon 8 (tableau des trois lectures et paragraphe qui suit)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, encadré sur les œuvres de la Loi (ligne 126)",
+  "avant": "<p>Les juifs du temps de Paul ne pensaient pas, pour la plupart, acheter leur salut : ils se savaient choisis par grâce, comme l'ont montré des études menées depuis les années 1970. Une partie",
+  "apres": "<p>On a longtemps cru que les juifs du temps de Paul pensaient acheter leur salut. Des études menées depuis les années 1970 ont corrigé ce portrait : la plupart se savaient choisis par grâce, même si certains écrits juifs font une grande place à la récompense des œuvres. Une partie",
+  "raison": "« Comme l'ont montré » donne pour acquis ce que le cours nuance : les recherches suivantes ont trouvé un judaïsme plus divers. Le lecteur apprend aussi quel portrait a été corrigé.",
+  "source": "Cours 13, leçon 20, « Les critiques » (carte « Un judaïsme plus varié ») ; diagramme, même point",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, définition de « Seigneur » (ligne 44)",
+  "avant": "le mot par lequel la Bible grecque rend le nom propre du Dieu d'Israël. Paul le donne à Jésus.",
+  "apres": "le mot qui rend le nom propre du Dieu d'Israël dans la Bible grecque, l'Ancien Testament traduit en grec avant Jésus. Paul le donne à Jésus.",
+  "raison": "« La Bible grecque » n'est pas expliquée ; un novice peut penser au Nouveau Testament, écrit en grec.",
+  "source": "Cours 13, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, encadré sur le peuple juif (ligne 267)",
+  "avant": "<p>Pendant des siècles, des chrétiens ont dit le peuple juif rejeté par Dieu, et ce mépris a nourri des persécutions. Le concile Vatican II, revenant à Paul, enseigne que les juifs restent très chers à Dieu et",
+  "apres": "<p>Pendant des siècles, des chrétiens ont accusé le peuple juif tout entier de la mort du Christ et l'ont dit rejeté par Dieu, et ce mépris a nourri des persécutions. Le concile Vatican II, revenant à Paul, enseigne que cette mort ne peut être imputée ni à tous les juifs d'alors ni à ceux d'aujourd'hui, que les juifs restent très chers à Dieu et",
+  "raison": "L'accusation la plus répandue, et le point où le Concile la rejette, manquent.",
+  "source": "Nostra Aetate 4 ; cours 13, leçon 16, « La lecture de l'Église » ; diagramme, « Nostra Aetate »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3 (ligne 290)",
+  "avant": "Montrez que l'image de l'olivier dit autre chose.",
+  "apres": "Montrez que l'image de l'olivier dit autre chose, et dites ce que l'Église en retient aujourd'hui.",
+  "raison": "Le « Je sais… » annonce « ce que l'Église en retient » ; l'exercice ne le demandait pas.",
+  "source": "Objectif 3 de la leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3 (ligne 291)",
+  "avant": "et les dons de Dieu sont irrévocables. L'Église affirme en même temps que le Christ est le Sauveur de tous.",
+  "apres": "et les dons de Dieu sont irrévocables. Au concile Vatican II, l'Église l'a redit : les juifs restent très chers à Dieu, et nul ne doit les présenter comme rejetés ou maudits. Elle affirme en même temps que le Christ est le Sauveur de tous.",
+  "raison": "Même raison : le corrigé doit répondre à l'objectif entier.",
+  "source": "Nostra Aetate 4 ; cours 13, leçon 16",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « La venue du Seigneur » (ligne 326)",
+  "avant": "mais il n'a jamais enseigné qu'il viendrait de son vivant : ailleurs, il envisage de mourir avant.",
+  "apres": "mais il n'a jamais enseigné qu'il viendrait de son vivant. Quelques lignes plus loin, il parle de vivre avec le Christ {1 Thessaloniciens 5:10|éveillés ou endormis}, c'est-à-dire vivants ou morts à ce moment-là, et il envisage ailleurs de mourir avant.",
+  "raison": "« Ailleurs » laisse croire que Paul a changé d'avis après coup. L'argument décisif du cours est dans la même lettre, quelques versets après « nous, les vivants ».",
+  "source": "1 Thessaloniciens 5:10 ; cours 13, leçon 17, « Paul s'est-il trompé ? »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1 (ligne 357)",
+  "avant": "et il envisage aussi de mourir avant. Ce qu'il affirme tient toujours :",
+  "apres": "et il envisage aussi de mourir avant. L'Église tient que l'Écriture enseigne sans erreur la vérité que Dieu a voulu y mettre pour notre salut ; or Paul n'y affirme aucune date. Ce qu'il affirme tient toujours :",
+  "raison": "L'ami conclut que « le reste ne vaut pas mieux » : il faut le principe sur lequel l'Église répond, que le cours donne et que l'abrégé a perdu.",
+  "source": "Dei Verbum 11 ; cours 13, leçon 17, « Paul s'est-il trompé ? »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « La venue du Seigneur » (ligne 327)",
+  "avant": "à la mort, chacun est jugé dans son âme immortelle ; à la fin des temps",
+  "apres": "à la mort, chacun est jugé dans son âme immortelle, et celui qui meurt dans l'amitié de Dieu sans être encore entièrement purifié l'est avant d'entrer au ciel ; à la fin des temps",
+  "raison": "« Ceux qui meurent dans le Christ sont avec lui » semble exclure le purgatoire.",
+  "source": "Catéchisme 1022 et 1030 ; cours 4 du même thème (04.txt, lignes 508-511)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1 (ligne 375)",
+  "avant": "et le leur est promis à la même résurrection. Celui qui méprise le corps, ou l'Église, a donc mal lu Paul.",
+  "apres": "et le leur est promis à la même résurrection.",
+  "raison": "Chute qui juge sans rien apprendre ; elle peut blesser celui que l'Église a déçu.",
+  "source": "CONSIGNE.md, phrase brève qui n'apprend rien",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 13, leçon 17, partie « Le « déjà » et le « pas encore » » (13.txt, ligne 1517)",
+  "avant": "« en attendant que se réalise cette bienheureuse espérance, l’avènement de Jésus Christ notre Sauveur », reprise de Tite 2:13.",
+  "apres": "« nous qui attendons que se réalise cette bienheureuse espérance : l’avènement de Jésus Christ, notre Sauveur », reprise de Tite 2:13.",
+  "raison": "Citation du Missel entre guillemets, avec d'autres mots que ceux du Missel en usage depuis 2021.",
+  "source": "liturgie.catholique.fr, « La Messe pas à pas », fiche 12 (texte lu à travers un outil, mot pour mot) ; même texte dans l'ordinaire publié par lavaur.catholique.fr",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 13, leçon 21, partie sur la prière et l'art de l'Église (13.txt, ligne 1868)",
+  "avant": "« La grâce de Jésus, notre Seigneur, l’amour de Dieu le Père et la communion de l’Esprit Saint soient toujours avec vous », reprise de 2 Corinthiens 13:13",
+  "apres": "« La grâce de Jésus, le Christ, notre Seigneur, l’amour de Dieu le Père, et la communion de l’Esprit Saint soient toujours avec vous », reprise de 2 Corinthiens 13:13",
+  "raison": "Salutation de l'ancienne traduction du Missel.",
+  "source": "liturgie.catholique.fr, « La Messe pas à pas », fiche 1 ; même texte sur les documents de Mame et du diocèse de Metz",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 5 (deuxième épître aux Corinthiens), leçon sur la salutation finale : ouverture et partie sur la liturgie (05.txt, lignes 1230 et 1276)",
+  "avant": "« La grâce de Jésus, notre Seigneur, l’amour de Dieu le Père, et la communion de l’Esprit Saint, soient toujours avec vous. »",
+  "apres": "« La grâce de Jésus, le Christ, notre Seigneur, l’amour de Dieu le Père, et la communion de l’Esprit Saint soient toujours avec vous. »",
+  "raison": "Même salutation périmée, dans un cours voisin du même fichier ; l'un des deux passages dit « En français, le prêtre dit ».",
+  "source": "liturgie.catholique.fr, « La Messe pas à pas », fiche 1",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 13, leçon 9, définition du péché originel (13.txt, partie « Le péché originel dans l'enseignement de l'Église »)",
+  "avant": "dans lequel naît tout homme, appelé péché par analogie, car il est « contracté » et non « commis ».</p>",
+  "apres": "dans lequel naît tout homme, appelé péché par analogie, car il est « contracté » et non « commis ». La Vierge Marie en a été préservée, par une grâce singulière reçue en vue des mérites du Christ.</p>",
+  "raison": "« Tout homme » sans exception contredit l'Immaculée Conception, que le diagramme et un autre cours du site rappellent.",
+  "source": "Catéchisme 491 ; diagramme de la paire, « Le péché originel »",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Vivre selon la chair »",
+  "avant": "la convoitise de la chair, c’est la mort.",
+  "apres": "ce que veut la chair, c’est la mort.",
+  "raison": "Romains 8:6 repris avec d'anciens mots ; « convoitise » fait penser aux désirs du corps, ce que la section écarte.",
+  "source": "Romains 8:6 (Chérubin)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Vivre selon l'Esprit »",
+  "avant": "L’aspiration de l’Esprit, écrit Paul aux Romains, c’est la vie et la paix,",
+  "apres": "Ce que veut l’Esprit, écrit Paul aux Romains, c’est la vie et la paix,",
+  "raison": "Même verset, anciens mots.",
+  "source": "Romains 8:6 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« charis »",
+  "avant": "Chacune de ses lettres s’ouvre et se ferme sur la grâce.",
+  "apres": "Chacune de ses lettres s’ouvre sur la grâce, et la plupart se ferment aussi sur elle.",
+  "raison": "Romains se ferme sur une louange et 1 Corinthiens sur « Mon amour est avec vous tous ».",
+  "source": "Romains 16:25-27 ; 1 Corinthiens 16:24 ; cours 13, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Seigneur et Fils, présentation",
+  "avant": "s’est abaissé jusqu’à la condition d’esclave,",
+  "apres": "s’est abaissé jusqu’à la condition de serviteur,",
+  "raison": "Accord avec Philippiens 2:7, que le diagramme cite lui-même (« la condition de serviteur »).",
+  "source": "Philippiens 2:7 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "figure de l'hymne aux Philippiens, « Il s'est anéanti »",
+  "avant": "la condition d’esclave, jusqu’à la mort de la croix",
+  "apres": "la condition de serviteur, jusqu’à la mort de la croix",
+  "raison": "Même raison.",
+  "source": "Philippiens 2:7 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Jésus Christ est Seigneur »",
+  "avant": "Celui qui s’était fait esclave reçoit le titre de Seigneur.",
+  "apres": "Celui qui s’était fait serviteur reçoit le titre de Seigneur.",
+  "raison": "Même raison.",
+  "source": "Philippiens 2:7 (Chérubin)",
+  "gravite": "léger"
+ }
+]

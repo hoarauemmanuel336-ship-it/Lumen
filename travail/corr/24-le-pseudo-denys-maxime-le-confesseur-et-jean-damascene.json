@@ -1,0 +1,164 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le pape Honorius », ligne 191",
+  "avant": "En 681, un concile œcuménique condamne Honorius avec les patriarches de Constantinople, pour avoir suivi les vues de Serge. Le pape Léon II",
+  "apres": "En 681, un concile œcuménique condamne Honorius, mort depuis plus de quarante ans, avec les patriarches de Constantinople. Il le nomme hérétique, pour avoir suivi les vues de Serge. Le pape Léon II",
+  "raison": "Le mot « hérétique » n'apparaît que dans le corrigé, alors que l'objectif promet de dire avec exactitude ce qu'on a reproché à Honorius. Sans la mention de sa mort, le lecteur croit qu'il a été jugé de son vivant.",
+  "source": "Cours 5 du thème 3, « Le cas d'Honorius » (03/05.txt, l. 389-390, 423) : « Le concile emploie le mot d'hérétique ». Honorius est mort en octobre 638.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré Attention, ligne 192",
+  "avant": "sans intention de définir une doctrine pour toute l'Église. Or c'est à un tel acte que tient l'infaillibilité du pape, définie en 1870 par le premier concile du Vatican.",
+  "apres": "sans intention de définir une doctrine pour toute l'Église. Or l'infaillibilité du pape, dont le premier concile du Vatican a fait un dogme en 1870, ne concerne que l'acte par lequel il définit pour toute l'Église une doctrine de foi ou de morale.",
+  "raison": "La condition « de foi ou de morale » manquait, et « c'est à un tel acte que tient » est obscur pour un novice.",
+  "source": "Vatican I, Pastor aeternus, ch. 4 ; Catéchisme, n. 891 ; cours 5 du thème 3, l. 390.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, corrigé, ligne 224",
+  "avant": "Il ne définissait rien pour toute l'Église, et l'infaillibilité ne concerne que cet acte-là.",
+  "apres": "Il ne définissait pas une doctrine de foi pour toute l'Église, et l'infaillibilité du pape ne concerne que ce genre d'acte.",
+  "raison": "Même précision que dans l'encadré ; « l'infaillibilité » tout court serait faux, car celle de l'Église s'exerce aussi autrement, dans un concile œcuménique par exemple.",
+  "source": "Catéchisme, n. 891 ; Lumen gentium, n. 25.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 3, énoncé, ligne 226",
+  "avant": "Maxime était seul, sans charge, et on ne lui demandait que de se taire.",
+  "apres": "Maxime n'avait aucune charge dans l'Église, et on ne lui demandait que de se taire.",
+  "raison": "Il n'était pas seul : deux disciples ont été jugés avec lui, et Rome confessait la même foi, comme le dit le corrigé.",
+  "source": "Cours 11, leçon 4 (11.txt, « L'arrestation »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Comment on l'a démasqué », ligne 34",
+  "avant": "où Sévère, patriarche d'Antioche, le cite le premier",
+  "apres": "où Sévère, ancien patriarche d'Antioche, le cite le premier",
+  "raison": "Sévère a été patriarche de 512 à 518 ; quand il cite Denys, il est en exil.",
+  "source": "Cours 10, leçon 2 (10.txt, « Une apparition dans la querelle des natures »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Du palais au désert », ligne 333",
+  "avant": "il n'a rien à craindre de l'empereur chrétien de Constantinople, et il lui parlera librement.",
+  "apres": "il n'a rien à craindre de l'empereur chrétien de Constantinople, et il pourra le contredire librement.",
+  "raison": "Jean ne s'adresse pas à l'empereur : il écrit pour les fidèles, les moines et les clercs.",
+  "source": "Cours 12, leçon 8 (12.txt, « Trois discours écrits à Mar Saba ») : « Jean n'écrit pas à l'empereur ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Le chapitre sur l'islam », ligne 349",
+  "avant": "nom que Jean donne aux musulmans, descendants d'Ismaël, le fils d'Abraham.",
+  "apres": "nom que Jean donne aux musulmans, parce qu'il voit en eux les descendants d'Ismaël, le fils d'Abraham.",
+  "raison": "La descendance est l'explication de Jean, non un fait affirmé de tous les musulmans.",
+  "source": "Cours 12, leçon 4 (12.txt, « Les noms et l'origine »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Le chapitre sur l'islam », ligne 350",
+  "avant": "appelle le Christ Parole et Esprit de Dieu, le dit né de la Vierge Marie, et nie",
+  "apres": "appelle le Christ Parole et Esprit de Dieu tout en voyant en lui un serviteur créé, le dit né de la Vierge Marie, et nie",
+  "raison": "Sans cette précision, l'islam paraît se contredire et l'argument de Jean paraît sans réplique. Un musulman ne se reconnaîtrait pas : il ne donne pas à ces mots le sens que Jean leur donne.",
+  "source": "Cours 12, leçon 4 (12.txt, « La doctrine telle que Jean la résume ») : « mais une créature et un serviteur ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un maître pour l'Orient et l'Occident », ligne 361",
+  "avant": "tient en cent chapitres la foi que les Pères grecs ont expliquée. Le pain",
+  "apres": "tient en cent chapitres la foi que les Pères grecs ont expliquée. Jean y reprend Denys sur les noms de Dieu et Maxime sur les deux volontés du Christ. Le pain",
+  "raison": "Le premier exercice du bilan demande comment Jean reçoit Denys et Maxime, et aucune leçon ne le disait. C'est aussi le fil de l'abrégé.",
+  "source": "Cours 12, leçon 5 (12.txt, « Des sources nombreuses »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré Attention, ligne 363",
+  "avant": "Il dit aussi que l'Esprit Saint procède du Père et qu'il est communiqué par le Fils. Thomas",
+  "apres": "Il dit aussi que l'Esprit Saint procède du Père et qu'il est communiqué par le Fils, mais il refuse de dire qu'il vient du Fils. Thomas",
+  "raison": "C'est ce refus que Thomas critique ; sans lui, on ne comprend pas ce qu'il reproche à Jean.",
+  "source": "Cours 12, leçons 5 et 6 (Exposé I, 8 ; Somme de théologie I, q. 36, a. 2).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Dieu s'est laissé voir », ligne 419",
+  "avant": "De Mar Saba, Jean écrit trois discours pour défendre les images. Il prend",
+  "apres": "De Mar Saba, Jean écrit trois discours pour défendre les images. Il y affirme qu'il n'appartient pas aux empereurs de légiférer pour l'Église. Il prend",
+  "raison": "Le deuxième exercice du bilan s'appuie sur cette idée (« disent que cela ne lui revient pas »), que la leçon ne disait nulle part de Jean.",
+  "source": "Cours 12, leçon 8 (12.txt, « Trois discours écrits à Mar Saba ») ; diagramme, « l'autorité ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Deux conciles », ligne 437",
+  "avant": "si le successeur de Pierre ne l'a pas confirmé, ou au moins accepté. À Hiéreia",
+  "apres": "si le successeur de Pierre ne l'a pas confirmé, ou au moins accepté (<i>Catéchisme</i>, n. 884). À Hiéreia",
+  "raison": "C'est la règle que tout le passage applique : sa source se donne.",
+  "source": "Catéchisme, n. 884 ; Lumen gentium, n. 22.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Deux conciles », ligne 438",
+  "avant": "les théologiens de Charlemagne rejetèrent d'abord le concile.",
+  "apres": "les théologiens de Charlemagne rejetèrent d'abord le concile. Le pape le défendit, et l'Occident finit par le recevoir.",
+  "raison": "On vient de dire que la réception fait partie de ce qui manquait à Hiéreia ; s'arrêter au rejet des Francs laisse croire que Nicée II ne l'a pas eue non plus. Rien ne disait non plus que le pape l'avait soutenu.",
+  "source": "Cours 12, leçon 10 (12.txt, « Un malentendu en Occident »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 1, « Ce que l'on sait et ce que l'on raconte »",
+  "avant": "Ils ont été rédigés plus de trois siècles après la mort de Jean, et ils",
+  "apres": "Le récit grec a été rédigé plus de deux siècles après la mort de Jean, le récit arabe plus de trois, et ils",
+  "raison": "La Vie grecque est attribuée à Jean VII de Jérusalem (964-966) ou, selon Vassa Kontouma, à Jean III d'Antioche (996-1021) : 215 à 270 ans après 749. Seule la Vie arabe (fin du XIe siècle) dépasse trois siècles. Le diagramme (« deux ou trois siècles selon les cas ») a raison.",
+  "source": "V. Kontouma, John of Damascus: New Studies on his Life and Works, 2015, d'après roger-pearse.com, traduction de la Vie BHG 884.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 1, exercice « Faire la part de la légende », corrigé",
+  "avant": "les récits qui la portent sont écrits plus de trois siècles après la mort de Jean",
+  "apres": "les récits qui la portent sont écrits plus de deux siècles après la mort de Jean",
+  "raison": "Même erreur que dans la partie IV.",
+  "source": "La même.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 11, leçon 11, « Juger avec justesse »",
+  "avant": "sont en partie de Jean de Scythopolis, un auteur du VIe siècle",
+  "apres": "sont pour l'essentiel de Jean de Scythopolis, un auteur du VIe siècle",
+  "raison": "Accorder avec le cours 10, leçon 10 : « l'essentiel de ces scolies était de Jean ».",
+  "source": "Cours 10, leçon 10 (10.txt, l. 879), d'après Balthasar.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section sur l'œuvre de Denys, les traités perdus (texte, l. 53)",
+  "avant": "Ils n’ont sans doute jamais existé : ces renvois donnent au corpus l’allure d’une œuvre plus vaste, parvenue en partie seulement.",
+  "apres": "Les spécialistes se partagent : œuvres perdues pour les uns, titres imaginés pour les autres, afin de donner au corpus l’allure d’une œuvre plus vaste.",
+  "raison": "L'hypothèse est sérieuse, mais elle reste une hypothèse ; le cours laisse la question ouverte.",
+  "source": "Cours 10, leçon 1 (10.txt, l. 42) ; Stanford Encyclopedia of Philosophy, « Pseudo-Dionysius the Areopagite » : œuvres perdues ou, plus probablement, jamais écrites.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section sur l'iconoclasme, les causes (texte, l. 617)",
+  "avant": "voisinage de l’islam qui refuse les images,",
+  "apres": "voisinage de l’islam, qui refuse les images dans les lieux de culte,",
+  "raison": "L'islam n'a pas refusé toute image ; le cours dit « dans les lieux de culte ».",
+  "source": "Cours 12, leçon 7 (12.txt, « Le voisinage de l'islam »).",
+  "gravite": "léger"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Une ambassade qui tourne mal »",
+  "avant": "Il s'estime offensé et refuse de les recevoir.",
+  "apres": "Offensé dès leur première rencontre, il refuse toute autre entrevue.",
+  "raison": "Cérulaire a reçu les légats une fois : ils lui ont remis la lettre du pape, et c'est cette rencontre qui l'a offensé. Dire qu'il a refusé de les recevoir est inexact et lui fait porter une faute de plus.",
+  "source": "Cours 8, leçon 9, 08.txt, « La légation à Constantinople »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « La foi imposée aux Saxons », avant-dernier paragraphe",
+  "avant": "Il rappelle qu'elle a toujours enseigné que « personne ne doit être contraint à embrasser la foi malgré lui » (<i>Dignitatis humanae</i>).",
+  "apres": "Il rappelle qu'elle a pourtant « toujours enseigné que personne ne peut être amené par contrainte à la foi » (<i>Dignitatis humanae</i> 12).",
+  "raison": "La phrase soude deux passages du concile : l'aveu des manières d'agir contraires à l'Évangile et le « toujours enseigné » sont au n. 12, la phrase citée est au n. 10 et n'y est pas introduite ainsi.",
+  "source": "Dignitatis humanae 10 et 12, cités dans le cours 6, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Rome aux mains des familles »",
+  "avant": "L'année suivante, Otton le fait juger et déposer.",
+  "apres": "L'année suivante, Otton le fait juger et déposer, alors que nul ne peut juger un pape : la validité de cet acte est douteuse.",
+  "raison": "La leçon 2 vient d'enseigner que « le premier siège n'est jugé par personne ». Sans un mot, le lecteur croit que l'empereur pouvait déposer un pape.",
+  "source": "Cours 1 du thème 30, leçon 1, 30/01.txt, ligne 49 : « Que ces dépositions aient été valides est douteux au regard du droit de l'Église »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un mot dans le Credo », dernier paragraphe",
+  "avant": "On en parle encore aujourd'hui.",
+  "apres": "L'Église catholique reconnaît d'ailleurs que le texte grec, sans l'ajout, exprime fidèlement la foi. Le dialogue continue.",
+  "raison": "Il manque la nuance qui fait justice à l'Orient, et que donne l'abrégé 05 : juger l'ajout légitime ne veut pas dire que le texte de 381 serait incomplet. La phrase remplacée n'apprend rien.",
+  "source": "Abrégé 05, leçon 4, encadré « Attention » ; cours 8, leçon 6 (clarification romaine de 1995) ; Florence n'a pas demandé aux Grecs de changer leur Credo (abrégé 30-la-crise)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère 810",
+  "avant": "Le pape Léon III approuve la doctrine, et refuse d'ajouter les mots au Credo, texte commun de toute l'Église.",
+  "apres": "Un concile de Charlemagne, à Aix-la-Chapelle, vient de défendre l'ajout. Le pape Léon III approuve la doctrine, et refuse d'ajouter les mots au Credo, texte commun de toute l'Église.",
+  "raison": "Sans le concile d'Aix (809), on ne sait pas à qui le pape répond, et l'exercice 3 parle des Francs sans que le texte ait dit ce qu'ils demandaient.",
+  "source": "Cours 6, leçon 10 ; cours 8, leçon 6 ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère 589",
+  "avant": "L'usage passe ensuite chez les Francs.",
+  "apres": "Les mots entrent ensuite dans le Credo, en Espagne puis chez les Francs.",
+  "raison": "« L'usage » n'a rien à quoi se rapporter : en 589, le concile professe la doctrine, et l'on n'est pas sûr que le mot était déjà dans le Credo.",
+  "source": "Cours 6, leçon 10, 06.txt, lignes 939 et 981",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Deux lectures de la primauté », Photius",
+  "avant": "Dix ans plus tard, Rome reconnaît pourtant Photius et la paix revient.",
+  "apres": "Dix ans plus tard, Ignace étant mort, Rome reconnaît pourtant Photius et la paix revient.",
+  "raison": "Sans la mort d'Ignace (877), le revirement de Rome paraît inexplicable : le siège était devenu libre.",
+  "source": "Cours 8, leçon 5 ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, texte d'ouverture",
+  "avant": "Les manuels en ont fait le jour du schisme, et ils se trompent sur presque tout.",
+  "apres": "Beaucoup de manuels en ont fait le jour du schisme, et leur récit est faux sur presque tous les points.",
+  "raison": "Le cours dit « beaucoup de manuels », et c'est leur récit qui est faux.",
+  "source": "Cours 8, leçon 10, « Pour commencer »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un faux édit de Constantin »",
+  "avant": "lui donne la primauté sur les grands sièges, Rome, l'Italie et tout l'Occident.",
+  "apres": "lui donne la primauté sur les autres grands sièges, et avec elle Rome, l'Italie et tout l'Occident.",
+  "raison": "On peut lire « la primauté sur les grands sièges, sur Rome, sur l'Italie… » : ce sont deux dons, un rang et un territoire.",
+  "source": "Cours 5, leçon 9, « Une légende et un édit »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, question de vérification",
+  "avant": "Le faux disait même le contraire de la foi, puisqu'il faisait venir la primauté d'un empereur.",
+  "apres": "Le faux disait même qu'un empereur l'avait accordée, ce que l'Église n'a jamais enseigné. Elle ne repose pas non plus sur les <i>Fausses Décrétales</i>.",
+  "raison": "« Le contraire de la foi » force le cours. Et le paragraphe qui précède présente les Fausses Décrétales, qui ouvrent un recours à Rome, sans dire que la primauté n'en dépend pas.",
+  "source": "Cours 5, leçon 9, dernier paragraphe, et leçon 10 ; diagramme : « La primauté du pape ne repose ni sur l'un ni sur l'autre. »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1",
+  "avant": "Charlemagne instruit et réforme l'Église, et la gouverne comme si elle était à lui.",
+  "apres": "Charlemagne instruit et réforme l'Église, mais il choisit en fait ses évêques et tranche des questions de foi.",
+  "raison": "Le jugement prête à Charlemagne une intention que la leçon 2 écarte (« Il l'a fait de bonne foi »). Les faits suffisent.",
+  "source": "Cours 6, leçon 2, « Ce que l'Église y gagne, ce qu'elle y risque »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:29",
+  "ou": "cours 8, leçon 7, « La crise de 1053 et la réponse romaine »",
+  "avant": "un faux du VIIIe siècle que l’on croyait alors authentique.",
+  "apres": "un faux fabriqué entre 750 et 850 environ, que l’on croyait alors authentique.",
+  "raison": "La date et le lieu sont discutés (Rome au VIIIe siècle, ou pays franc au IXe) ; la phrase tranche là où le cours 5 laisse la question ouverte. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 5, leçon 9, « Quand, où et pourquoi ? »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:29",
+  "ou": "cours 6, leçon 10, repère 589",
+  "avant": "Troisième concile de Tolède : le <i>Filioque</i> dans le symbole.",
+  "apres": "Troisième concile de Tolède : l’Esprit confessé comme procédant du Père et du Fils.",
+  "raison": "Le texte de la leçon dit que les historiens ne sont pas sûrs que le mot figurait dans le symbole dès 589. Relevé par le rédacteur, confirmé.",
+  "source": "Même leçon, « Un mot ajouté au Credo », et son Essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:29",
+  "ou": "cours 6, leçon 10, corrigé 1",
+  "avant": "L’ajout apparaît en Espagne, dans le symbole du troisième concile de Tolède, en 589. L’usage passe en Gaule",
+  "apres": "L’ajout vient d’Espagne : le troisième concile de Tolède, en 589, professe que l’Esprit procède du Père et du Fils, et les mots entrent ensuite dans le symbole. L’usage passe en Gaule",
+  "raison": "Même raison.",
+  "source": "Même leçon, « Un mot ajouté au Credo », et son Essentiel",
+  "gravite": "léger"
+ }
+]

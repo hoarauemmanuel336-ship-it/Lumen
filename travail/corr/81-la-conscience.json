@@ -1,0 +1,387 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Ni contraint, ni empêché », premier paragraphe",
+  "avant": "affirme le droit à la liberté religieuse : nul ne doit être forcé d'agir contre sa conscience,",
+  "apres": "affirme le droit à la liberté religieuse : en matière religieuse, nul ne doit être forcé d'agir contre sa conscience,",
+  "raison": "La condition « en matière religieuse » est dans le Concile, le cours, le diagramme et le mot clé de l'abrégé. Sans elle, la phrase accorde un droit général d'agir selon sa conscience.",
+  "source": "Dignitatis humanae 2 ; cours 6, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, première règle",
+  "avant": "Elle n'interdit pas un acte bon dont on prévoit, sans le vouloir, un effet fâcheux.",
+  "apres": "Elle n'interdit pas un acte bon dont on prévoit un effet fâcheux, si l'on ne veut pas cet effet, si l'on ne s'en sert pas comme moyen et si le bien attendu est assez grand pour qu'on l'accepte.",
+  "raison": "Il manque deux conditions du double effet : l'effet mauvais n'est pas le moyen du bien, et il faut une raison proportionnée.",
+  "source": "Cours 5, leçon 10 (« ni voulu ni le moyen du soulagement ») ; Catéchisme 1737 et 2263",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « En sortir », quatrième conseil",
+  "avant": "<li>Agir contre le scrupule. Chaque vérification le nourrit, chaque refus de vérifier l'affaiblit.</li>",
+  "apres": "<li>Agir contre le scrupule, sur le conseil du guide. Chaque vérification le nourrit. Quand on refuse de vérifier, l'angoisse monte d'abord ; si l'on tient bon, elle diminue.</li>",
+  "raison": "Sûreté du conseil : le lecteur scrupuleux qui voit l'angoisse monter croirait avoir mal fait. Le cours dit cette montée et pose que l'on agit sur le conseil du guide.",
+  "source": "Cours 2, leçon 8 (quatrième règle et définition « Agir contre le scrupule »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, fin de « Le scrupule »",
+  "avant": "<p>Toute guérison repose sur la confiance dans la miséricorde. Jésus dit",
+  "apres": "<p>La confiance dans la miséricorde soutient tout ce chemin. Jésus dit",
+  "raison": "« Toute guérison » laisse croire à un malade du trouble obsessionnel compulsif que, s'il ne guérit pas, il manque de confiance. Le cours avertit lui-même qu'on ne ramène pas tout à la vie spirituelle.",
+  "source": "Cours 2, leçon 8, « La médecine et la grâce » et l'encadré qui suit",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, retenir final",
+  "avant": "Le scrupule se soigne par la confiance et l'obéissance à un guide ;",
+  "apres": "Le scrupule se soigne par la confiance et l'obéissance à un guide, avec l'aide du médecin s'il le faut ;",
+  "raison": "L'encadré à retenir perdait le médecin, que L'essentiel et le cours gardent.",
+  "source": "Cours 2, leçon 8, « À retenir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une loi douteuse n'oblige pas »",
+  "avant": "Le maçon ne saura peut-être jamais où passe la limite, mais il peut être sûr d'avoir le droit de manger.",
+  "apres": "La loi du jeûne excuse elle-même le travail pénible. Le maçon ne saura peut-être jamais si elle l'obligeait, mais il peut être sûr d'avoir le droit de manger.",
+  "raison": "La deuxième borne, juste après, dit qu'une obligation certaine se tient pour présente quand on doute seulement qu'elle ait pris fin. Sans cette précision, le lecteur l'appliquera au maçon et conclura l'inverse.",
+  "source": "Cours 4, leçon 2 (l'excuse prévue par la loi fait partie de la loi) et leçon 8, exercice « Existence ou cessation ? »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exemple de Vienne",
+  "avant": "La science du temps ne soupçonne rien : leur erreur est invincible.",
+  "apres": "Rien de ce qu'on leur a enseigné ne leur fait soupçonner leurs mains : leur erreur est invincible.",
+  "raison": "Inexact : des médecins isolés, en Écosse et en Amérique, avaient déjà soupçonné les soignants. Le cours le dit au début de sa leçon.",
+  "source": "Cours 3, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, le rôle de l'État",
+  "avant": "avait le droit et même le devoir de restreindre le culte public des autres religions.",
+  "apres": "avait le droit et même le devoir de restreindre le culte public des autres religions, et ne le tolérait que pour éviter un plus grand mal.",
+  "raison": "Nuance du cours perdue : ces papes admettaient la tolérance.",
+  "source": "Cours 6, leçons 3 et 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Ce que la bonne foi ne change pas »",
+  "avant": "quand l'homme se soucie peu de chercher le vrai (<i>Gaudium et spes</i> 16)",
+  "apres": "quand l'homme se soucie peu de chercher le vrai et le bien, ou quand l'habitude du péché l'aveugle (<i>Gaudium et spes</i> 16)",
+  "raison": "Le Concile nomme deux cas ; l'abrégé n'en gardait qu'un.",
+  "source": "Gaudium et spes 16 ; cours 3, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, fin de « Elle n'excuse pas toujours »",
+  "avant": "Et quiconque se demande « suis-je dans l'ignorance invincible ? » a déjà un doute, donc un devoir de chercher.",
+  "apres": "Et celui qui se demande sérieusement « suis-je dans l'ignorance invincible ? » a déjà un doute, donc un devoir de chercher.",
+  "raison": "Le cours dit « sérieusement ». Sans ce mot, la phrase contredit la leçon 3 (un « et si ? » sans motif n'oblige à rien) et pèse sur les scrupuleux.",
+  "source": "Cours 3, leçon 2, exercice « La question qui dissout l'excuse »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Les systèmes de morale »",
+  "avant": "faisaient de chaque hésitation une obligation",
+  "apres": "tiraient une obligation de tout doute sur la loi",
+  "raison": "Le tutiorisme absolu porte sur le doute au sujet d'une loi, non sur toute hésitation ; le cours le distingue du scrupule.",
+  "source": "Cours 4, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Les systèmes de morale »",
+  "avant": "(1696-1787), l'auteur de l'équiprobabilisme, sans la rendre obligatoire",
+  "apres": "(1696-1787), le grand défenseur de l'équiprobabilisme, sans la rendre obligatoire",
+  "raison": "« L'auteur » affirme plus que ce qui est établi : les ouvrages de référence le présentent comme le principal défenseur du système.",
+  "source": "encyclopedia.com, « Equiprobabilism » (« chief defender »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, question",
+  "avant": "c'est fini pour moi. » Que lui dites-vous ?",
+  "apres": "c'est fini pour moi. » Que lui dites-vous ? Et qu'aurait pu faire sa conscience avant le mensonge, et pendant ?",
+  "raison": "L'objectif et le « Je sais… » demandent ce que fait la conscience avant, pendant et après l'acte ; l'exercice n'éprouvait que l'après.",
+  "source": "CONSIGNE.md",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, corrigé",
+  "avant": "on reste auprès de lui et on l'aide à consulter.</p>",
+  "apres": "on reste auprès de lui et on l'aide à consulter.</p><p>Avant, sa conscience pouvait lui défendre de mentir ; pendant, l'arrêter à temps. Maintenant elle l'accuse, et ce remords peut devenir repentir.</p>",
+  "raison": "Répond à la question ajoutée.",
+  "source": "Cours 1, leçons 6 et 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, question",
+  "avant": "Pourquoi Natan raconte-t-il une histoire à David au lieu de l'accuser ?",
+  "apres": "Comment une conscience s'endort-elle ? Pourquoi Natan raconte-t-il une histoire à David au lieu de l'accuser ?",
+  "raison": "Le « Je sais… » porte sur la façon dont une conscience s'endort et sur ce qui la réveille ; l'exercice n'éprouvait que le réveil.",
+  "source": "CONSIGNE.md",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, corrigé",
+  "avant": "<corrige><p>Une conscience relâchée se défend quand on l'attaque de front.",
+  "apres": "<corrige><p>Elle s'endort par degrés : le désir donne ses raisons, l'habitude use le reproche, le milieu rassure. Une conscience relâchée se défend quand on l'attaque de front.",
+  "raison": "Répond à la question ajoutée.",
+  "source": "Cours 2, leçon 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3, question",
+  "avant": "et je reste chrétien dans mon cœur. » Quelle règle s'applique ?",
+  "apres": "et je reste chrétien dans mon cœur. » Que répondent les trois règles ?",
+  "raison": "L'objectif et le « Je sais… » nomment les trois règles ; l'exercice n'en demandait qu'une, et la règle d'or n'était éprouvée nulle part.",
+  "source": "CONSIGNE.md",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3, corrigé",
+  "avant": "La troisième règle les éclaire aussi : leur exemple pouvait entraîner des frères plus faibles.",
+  "apres": "La règle d'or leur demande s'ils auraient voulu, à la place des autres, être laissés seuls à témoigner. Et la troisième leur rappelle que leur exemple pouvait entraîner des frères plus faibles.",
+  "raison": "Répond à la question ajoutée.",
+  "source": "Cours 5, leçons 10 à 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 1, introduction",
+  "avant": "La deuxième montre que l’Ancien Testament, qui n’a pas de mot pour la conscience, en parle sans cesse sous le nom de cœur.",
+  "apres": "La deuxième montre que l’Ancien Testament, dont la langue hébraïque n’a pas de mot pour la conscience, en parle sans cesse sous le nom de cœur.",
+  "raison": "Le livre de la Sagesse, écrit en grec, a le mot « conscience » (Sagesse 17:11, cité à la leçon 1). C'est l'hébreu qui n'en a pas.",
+  "source": "Cours 1, leçon 1 ; erreur 1 du rédacteur, confirmée",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 1, leçon 2, description",
+  "avant": "Comment l’Ancien Testament, qui n’a pas de mot pour la conscience, en parle sans cesse sous le nom de cœur.",
+  "apres": "Comment l’Ancien Testament, dont la langue hébraïque n’a pas de mot pour la conscience, en parle sans cesse sous le nom de cœur.",
+  "raison": "Le livre de la Sagesse, écrit en grec, a le mot « conscience » (Sagesse 17:11, cité à la leçon 1). C'est l'hébreu qui n'en a pas.",
+  "source": "Cours 1, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 1, leçon 2, L'essentiel",
+  "avant": "L’Ancien Testament n’a pas de mot pour la conscience : il en parle sous le nom de cœur,",
+  "apres": "L’hébreu n’a pas de mot pour la conscience : l’Ancien Testament en parle sous le nom de cœur,",
+  "raison": "Le livre de la Sagesse, écrit en grec, a le mot « conscience » (Sagesse 17:11, cité à la leçon 1). C'est l'hébreu qui n'en a pas.",
+  "source": "Cours 1, leçon 1 ; erreur 1 du rédacteur, confirmée",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 6, conclusion",
+  "avant": "il choisit ce qui lui paraît le moins contraire à la loi de Dieu, et il ne pèche pas.</p>",
+  "apres": "il choisit ce qui lui paraît le moins contraire à la loi de Dieu, et, si son erreur ne vient pas de sa faute, il ne pèche pas.</p>",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable. Le corps de la leçon (« sans faute de sa part ») et le diagramme le disent.",
+  "source": "Catéchisme 1791 et 1793 ; erreur 2 du rédacteur, confirmée",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 6, L'essentiel",
+  "avant": "il choisit le parti qui lui paraît le moins contraire à la loi de Dieu, et il ne pèche pas.</li>",
+  "apres": "il choisit le parti qui lui paraît le moins contraire à la loi de Dieu, et, si son erreur ne vient pas de sa faute, il ne pèche pas.</li>",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable. Le corps de la leçon (« sans faute de sa part ») et le diagramme le disent.",
+  "source": "Catéchisme 1791 et 1793 ; erreur 2 du rédacteur, confirmée",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 6, Vérifiez",
+  "avant": "Pourquoi celui qui est perplexe et choisit le parti",
+  "apres": "Pourquoi celui qui est perplexe sans faute de sa part et choisit le parti",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable. Le corps de la leçon (« sans faute de sa part ») et le diagramme le disent.",
+  "source": "Catéchisme 1791 et 1793 ; erreur 2 du rédacteur, confirmée",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 12",
+  "avant": "on choisit le parti qui paraît le moins contraire à la loi de Dieu, et l’on ne pèche pas, car",
+  "apres": "on choisit le parti qui paraît le moins contraire à la loi de Dieu, et, si l’on n’est pas responsable de son erreur, l’on ne pèche pas, car",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable. Le corps de la leçon (« sans faute de sa part ») et le diagramme le disent.",
+  "source": "Catéchisme 1791 et 1793 ; erreur 2 du rédacteur, confirmée, à un quatrième endroit",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 11, définition",
+  "avant": "a perdu sa sensibilité au mal, au point de ne plus le reconnaître comme tel, ou de ne plus en éprouver aucun reproche ;",
+  "apres": "a presque perdu sa sensibilité au mal, au point de ne plus guère le reconnaître comme tel, ou de n’en éprouver presque aucun reproche ;",
+  "raison": "Le sens du péché n'est jamais complètement effacé : la conclusion de la même leçon le rappelle avec Jean-Paul II, et le Catéchisme dit « presque aveugle ».",
+  "source": "Catéchisme 1791 ; diagramme ; erreur 3 du rédacteur, confirmée",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 11, L'essentiel",
+  "avant": "La conscience endurcie a perdu, à force de péchés délibérés et répétés, sa sensibilité au mal ;",
+  "apres": "La conscience endurcie a presque perdu, à force de péchés délibérés et répétés, sa sensibilité au mal ;",
+  "raison": "Le sens du péché n'est jamais complètement effacé : la conclusion de la même leçon le rappelle avec Jean-Paul II, et le Catéchisme dit « presque aveugle ».",
+  "source": "Catéchisme 1791 ; diagramme ; erreur 3 du rédacteur, confirmée",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 11, mot clé",
+  "avant": "a perdu sa sensibilité au mal, au point de ne plus le reconnaître ou de ne plus en éprouver aucun reproche ;",
+  "apres": "a presque perdu sa sensibilité au mal, au point de ne plus guère le reconnaître ou de n’en éprouver presque aucun reproche ;",
+  "raison": "Le sens du péché n'est jamais complètement effacé : la conclusion de la même leçon le rappelle avec Jean-Paul II, et le Catéchisme dit « presque aveugle ».",
+  "source": "Catéchisme 1791 ; diagramme ; erreur 3 du rédacteur, confirmée",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 2, première forme",
+  "avant": "et la science de leur temps ne leur permettait pas de soupçonner leurs mains.",
+  "apres": "et rien de ce qu’on leur avait appris ne leur faisait soupçonner leurs mains.",
+  "raison": "La leçon dit elle-même, au début, que des médecins isolés, en Écosse et en Amérique, avaient soupçonné les soignants.",
+  "source": "Cours 3, leçon 2, « Commencer »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 2, dernier Vérifiez",
+  "avant": "En 1845, rien ne permettait de soupçonner le danger.",
+  "apres": "En 1845, rien de ce qu’on enseignait à Vienne ne faisait soupçonner le danger.",
+  "raison": "La leçon dit elle-même, au début, que des médecins isolés, en Écosse et en Amérique, avaient soupçonné les soignants.",
+  "source": "Cours 3, leçon 2, « Commencer »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, objectif",
+  "avant": "Montrer pourquoi cette source d’erreur est la plus profonde, et comment elle rassemble les autres.",
+  "apres": "Montrer pourquoi on peut voir dans cette source d’erreur la plus profonde, et comment elle nourrit souvent les autres.",
+  "raison": "Le corps de la leçon dit « souvent » et « sauf chez celui qui ne pouvait pas savoir » ; le Catéchisme ne classe pas les six sources.",
+  "source": "Catéchisme 1792 ; cours 3, leçon 11, « La source qui rassemble les autres » ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, Vérifiez",
+  "avant": "est la racine des autres sources d’erreur ?<reponse>Parce que chacune contient une part de refus du cœur :",
+  "apres": "est souvent la racine des autres sources d’erreur ?<reponse>Parce que chacune contient souvent une part de refus du cœur, sauf chez celui qui ne pouvait pas savoir :",
+  "raison": "Le corps de la leçon dit « souvent » et « sauf chez celui qui ne pouvait pas savoir » ; le Catéchisme ne classe pas les six sources.",
+  "source": "Catéchisme 1792 ; cours 3, leçon 11, « La source qui rassemble les autres » ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, L'essentiel",
+  "avant": "Le manque de conversion et de charité est la racine des autres sources d’erreur,",
+  "apres": "Le manque de conversion et de charité est souvent la racine des autres sources d’erreur,",
+  "raison": "Le corps de la leçon dit « souvent » et « sauf chez celui qui ne pouvait pas savoir » ; le Catéchisme ne classe pas les six sources.",
+  "source": "Catéchisme 1792 ; cours 3, leçon 11, « La source qui rassemble les autres » ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, Je sais",
+  "avant": "Je sais montrer pourquoi cette source d’erreur est la plus profonde et rassemble les autres.",
+  "apres": "Je sais montrer pourquoi on peut voir dans cette source d’erreur la plus profonde, et comment elle nourrit souvent les autres.",
+  "raison": "Le corps de la leçon dit « souvent » et « sauf chez celui qui ne pouvait pas savoir » ; le Catéchisme ne classe pas les six sources.",
+  "source": "Catéchisme 1792 ; cours 3, leçon 11, « La source qui rassemble les autres » ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la conscience conséquente, Judas et Pierre",
+  "avant": "deux apôtres trahissent leur maître",
+  "apres": "deux Apôtres trahissent leur maître",
+  "raison": "Ce sont deux des Douze ; règle des mots écrits comme dans la Chérubin.",
+  "source": "documentation/cours.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "le cœur",
+  "avant": "L’Ancien Testament n’a pas de mot pour la dire, et il en parle pourtant sans cesse.",
+  "apres": "L’hébreu n’a pas de mot pour la dire, et l’Ancien Testament en parle pourtant sans cesse.",
+  "raison": "La Sagesse, écrite en grec, a le mot « conscience ».",
+  "source": "Cours 1, leçon 1; déjà noté dans audios-a-corriger.md, confirmé",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "la conscience perplexe",
+  "avant": "le moins contraire à la loi de Dieu, et il ne pèche pas.",
+  "apres": "le moins contraire à la loi de Dieu, et, si son erreur ne vient pas de sa faute, il ne pèche pas.",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable.",
+  "source": "Catéchisme 1791 et 1793; déjà noté dans audios-a-corriger.md, confirmé",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "la conscience endurcie",
+  "avant": "a perdu à force de fautes répétées toute sensibilité au mal.",
+  "apres": "a presque perdu, à force de fautes répétées, sa sensibilité au mal.",
+  "raison": "Le sens du péché n'est jamais complètement effacé.",
+  "source": "Catéchisme 1791 ; cours 2, leçon 11; déjà noté dans audios-a-corriger.md, confirmé",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "les six sources",
+  "avant": "la méconnaissance du Christ et de son Évangile,",
+  "apres": "l’ignorance du Christ et de son Évangile,",
+  "raison": "Texte français du Catéchisme.",
+  "source": "Catéchisme 1792; déjà noté dans audios-a-corriger.md, confirmé",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "les six sources",
+  "avant": "Cette dernière est la plus profonde, car elle nourrit toutes les autres.",
+  "apres": "On peut voir dans cette dernière la plus profonde, car elle nourrit souvent les autres.",
+  "raison": "Le Catéchisme ne le dit pas, et ce n'est pas vrai de celui qui ignore l'Évangile sans faute.",
+  "source": "Catéchisme 1792 ; diagramme; déjà noté dans audios-a-corriger.md, confirmé",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "Jérémie 31:33",
+  "avant": "La loi de Dieu viendra habiter",
+  "apres": "La Loi de Dieu viendra habiter",
+  "raison": "Majuscule de la Chérubin.",
+  "source": "documentation/cours.md; déjà noté dans audios-a-corriger.md, confirmé",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "Judas et Pierre",
+  "avant": "deux apôtres ont trahi leur maître",
+  "apres": "deux Apôtres ont trahi leur maître",
+  "raison": "Deux des Douze.",
+  "source": "documentation/cours.md; déjà noté dans audios-a-corriger.md, confirmé",
+  "gravite": "léger",
+  "voix": false
+ }
+]

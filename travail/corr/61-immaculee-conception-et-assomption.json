@@ -1,0 +1,182 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, question d'ouverture",
+  "avant": "Pourquoi personne n'a-t-il jamais montré les reliques de Marie ?",
+  "apres": "Pourquoi l'Église n'a-t-elle jamais montré le corps de Marie ?",
+  "raison": "Contre-vérité pour le lecteur : des reliques de Marie (voile, ceinture) sont montrées et vénérées. Ce que l'Église n'a jamais prétendu garder, c'est son corps ou ses ossements.",
+  "source": "Cours 5, leçon 8 (« absence de reliques du corps de Marie », « ni la dépouille ni les ossements ») ; cours 6, leçon 7 (reliques des Blachernes).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « La phrase de 1854 », deuxième point",
+  "avant": "<li>« Par une grâce » : elle n'a rien mérité, puisqu'elle n'existait pas encore.</li>",
+  "apres": "<li>« Par une grâce et une faveur singulière » : elle n'a rien mérité, puisqu'elle n'existait pas encore. Dieu l'a fait pour elle seule, parce qu'elle devait être la mère de son Fils.</li>",
+  "raison": "La raison du privilège, la maternité divine, n'est dite nulle part dans la leçon, et le mot « singulière » reste sans explication.",
+  "source": "Cours 2, leçon 3 (essentiel) et leçon 9 ; diagramme, « L'Église professe quatre dogmes » et « par une grâce et une faveur singulière ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel",
+  "avant": "<li>Marie a été préservée par une grâce de Dieu, en vue des mérites du Christ.</li>",
+  "apres": "<li>Marie a été préservée par une grâce unique, parce qu'elle devait être la mère du Christ, et en vue des mérites de son Fils.</li>",
+  "raison": "Même manque que dans la leçon.",
+  "source": "Cours 2, leçon 3.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Les orthodoxes »",
+  "avant": "Le désaccord sur l'autorité du pape, lui, demeure.",
+  "apres": "Le désaccord demeure pourtant, sur ce dogme comme sur l'autorité du pape.",
+  "raison": "La phrase laisse croire que la réponse catholique règle tout sauf la question du pape. Les orthodoxes refusent toujours le dogme lui-même.",
+  "source": "Diagramme, dernière section (« Le désaccord demeure sur l'Immaculée Conception et sur l'autorité du pape ») ; cours 2, leçon 5.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3",
+  "avant": "Ce qui touche au pape reste un vrai désaccord.",
+  "apres": "Le désaccord demeure, sur le dogme et sur le pouvoir du pape.",
+  "raison": "Même raison.",
+  "source": "Cours 2, leçon 5 ; diagramme, dernière section.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "introduction",
+  "avant": "alors que de grands saints en doutaient.",
+  "apres": "alors que de grands saints la refusaient.",
+  "raison": "Bernard, Thomas et Bonaventure n'ont pas hésité : ils ont refusé, avec leurs raisons. La leçon le dit dans son texte (« n'admettaient pas »), non dans ses titres et son bilan.",
+  "source": "Cours 3, leçon 4 (« a-t-il pu refuser »), leçon 5 (« refusent la conception sans péché de Marie ») ; abrégé 10-le-moyen-age, leçon 5 (« refusaient de dire Marie conçue sans péché »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, description",
+  "avant": "les saints qui hésitaient,",
+  "apres": "les saints qui refusaient,",
+  "raison": "Bernard, Thomas et Bonaventure n'ont pas hésité : ils ont refusé, avec leurs raisons. La leçon le dit dans son texte (« n'admettaient pas »), non dans ses titres et son bilan.",
+  "source": "Cours 3, leçon 4 (« a-t-il pu refuser »), leçon 5 (« refusent la conception sans péché de Marie ») ; abrégé 10-le-moyen-age, leçon 5 (« refusaient de dire Marie conçue sans péché »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, objectif 2",
+  "avant": "Expliquer pourquoi de grands saints ont hésité, et comment Duns Scot a levé leur difficulté.",
+  "apres": "Expliquer pourquoi de grands saints ont refusé cette doctrine, et comment Duns Scot a levé leur difficulté.",
+  "raison": "Bernard, Thomas et Bonaventure n'ont pas hésité : ils ont refusé, avec leurs raisons. La leçon le dit dans son texte (« n'admettaient pas »), non dans ses titres et son bilan.",
+  "source": "Cours 3, leçon 4 (« a-t-il pu refuser »), leçon 5 (« refusent la conception sans péché de Marie ») ; abrégé 10-le-moyen-age, leçon 5 (« refusaient de dire Marie conçue sans péché »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, titre de la troisième partie",
+  "avant": "<partie titre=\"Pourquoi des saints ont hésité\">",
+  "apres": "<partie titre=\"Pourquoi des saints l'ont refusée\">",
+  "raison": "Bernard, Thomas et Bonaventure n'ont pas hésité : ils ont refusé, avec leurs raisons. La leçon le dit dans son texte (« n'admettaient pas »), non dans ses titres et son bilan.",
+  "source": "Cours 3, leçon 4 (« a-t-il pu refuser »), leçon 5 (« refusent la conception sans péché de Marie ») ; abrégé 10-le-moyen-age, leçon 5 (« refusaient de dire Marie conçue sans péché »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel",
+  "avant": "<li>Saint Bernard et saint Thomas ont hésité, et Thomas voulait garder le Christ Sauveur de tous.</li>",
+  "apres": "<li>Saint Bernard et saint Thomas ont refusé cette doctrine quand la question était encore ouverte ; Thomas voulait garder le Christ Sauveur de tous.</li>",
+  "raison": "Bernard, Thomas et Bonaventure n'ont pas hésité : ils ont refusé, avec leurs raisons. La leçon le dit dans son texte (« n'admettaient pas »), non dans ses titres et son bilan.",
+  "source": "Cours 3, leçon 4 (« a-t-il pu refuser »), leçon 5 (« refusent la conception sans péché de Marie ») ; abrégé 10-le-moyen-age, leçon 5 (« refusaient de dire Marie conçue sans péché »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, autoévaluation 2",
+  "avant": "Je sais expliquer l'hésitation de saint Thomas et la réponse de Duns Scot.",
+  "apres": "Je sais expliquer le refus de saint Thomas et la réponse de Duns Scot.",
+  "raison": "Bernard, Thomas et Bonaventure n'ont pas hésité : ils ont refusé, avec leurs raisons. La leçon le dit dans son texte (« n'admettaient pas »), non dans ses titres et son bilan.",
+  "source": "Cours 3, leçon 4 (« a-t-il pu refuser »), leçon 5 (« refusent la conception sans péché de Marie ») ; abrégé 10-le-moyen-age, leçon 5 (« refusaient de dire Marie conçue sans péché »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Élevée, et non montée »",
+  "avant": "Le 1er novembre 1950, le pape Pie XII a défini comme révélée par Dieu cette vérité :",
+  "apres": "Le 1er novembre 1950, dans un document solennel, la constitution <i>Munificentissimus Deus</i>, le pape Pie XII a défini comme révélée par Dieu cette vérité :",
+  "raison": "L'acte de 1950 n'est jamais nommé, alors que celui de 1854 l'est.",
+  "source": "Cours 5, leçon 5 ; diagramme, « Pie XII · Munificentissimus Deus · 1950 ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les pages difficiles »",
+  "avant": "Quelques Pères, comme Origène ou saint Jean Chrysostome, ont prêté",
+  "apres": "Quelques auteurs anciens, comme Origène ou saint Jean Chrysostome, ont prêté",
+  "raison": "L'abrégé 22 enseigne qu'Origène n'est pas compté parmi les Pères ; la leçon 1 vient de définir ce mot.",
+  "source": "Abrégé 22-la-patristique, leçon 2 (tableau et carte « Origène »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:61",
+  "ou": "cours 3, introduction",
+  "avant": "leur école a résumé en trois mots latins",
+  "apres": "leur école a résumé en quatre mots latins",
+  "raison": "La formule compte quatre mots.",
+  "source": "La formule elle-même.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:61",
+  "ou": "cours 3, leçon 7, première partie",
+  "avant": "Trois mots latins ont résumé pendant des siècles",
+  "apres": "Quatre mots latins ont résumé pendant des siècles",
+  "raison": "La formule compte quatre mots.",
+  "source": "La formule elle-même.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:61",
+  "ou": "cours 3, leçon 7, vérification",
+  "avant": "Que signifient les trois mots de la formule,",
+  "apres": "Que signifient les mots de la formule,",
+  "raison": "La formule compte quatre mots.",
+  "source": "La formule elle-même.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "leçons de l'histoire, la formule de Scot",
+  "avant": "a résumé son argumentation en trois mots latins",
+  "apres": "a résumé son argumentation en quatre mots latins",
+  "raison": "La formule compte quatre mots.",
+  "source": "La formule elle-même.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "icône de la Dormition, Jean",
+  "avant": "Il est resté auprès d’elle jusqu’au bout.",
+  "apres": "L’icône le montre auprès d’elle jusqu’au bout.",
+  "raison": "Donné comme un fait à la suite de Jean 19:27, qui ne le dit pas.",
+  "source": "Cours 6, leçon 8, « Attention ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "franciscains contre dominicains",
+  "avant": "et à Berne, en 1509, une imposture qui finit sur le bûcher.",
+  "apres": "et à Berne, en 1509, une affaire de fausses apparitions qui finit sur le bûcher, et dont les historiens discutent encore les responsabilités.",
+  "raison": "La réserve du cours est perdue : le lecteur croit la culpabilité des condamnés établie.",
+  "source": "Cours 3, leçon 8 (l. 676).",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les orthodoxes et les deux dogmes",
+  "avant": "et contestent seulement l’autorité et la manière de la définition de 1950.",
+  "apres": "et contestent l’autorité et la manière de la définition de 1950, ainsi que, pour beaucoup, son lien avec l’Immaculée Conception.",
+  "raison": "« Seulement » efface une réserve que donnent les cours.",
+  "source": "Cours 5, leçon 9 (l. 821-823) ; cours 6, leçon 12 (l. 1057).",
+  "gravite": "léger"
+ }
+]

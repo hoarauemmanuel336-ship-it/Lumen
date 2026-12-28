@@ -1,0 +1,245 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Judas, encadré Attention (l. 133)",
+  "avant": "l'Église demande de ne pas désespérer de leur salut, et elle prie pour eux (<i>Catéchisme</i>, n. 2283).</p></attention>",
+  "apres": "l'Église demande de ne pas désespérer de leur salut, et elle prie pour eux (<i>Catéchisme</i>, n. 2283). Si vous traversez vous-même des pensées de mort, parlez-en maintenant à quelqu'un : un proche, un médecin, une ligne d'écoute (en France, le 3114, jour et nuit).</p></attention>",
+  "raison": "Le passage parle des morts et laisse seul le lecteur en détresse, juste après « Judas a désespéré ». Même phrase que l'abrégé 86.",
+  "source": "86-le-cinquieme-commandement.source.html, l. 231",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Pourquoi des hommes ? (l. 116)",
+  "avant": "un acte libre du Christ. Elle enseigne, à titre définitif, qu'elle n'a pas le pouvoir de conférer l'ordination sacerdotale à des femmes",
+  "apres": "un acte libre du Christ, que les Apôtres ont suivi en choisissant leurs successeurs. L'ordination sacerdotale transmet la charge confiée aux Apôtres, et l'Église enseigne, à titre définitif, qu'elle n'a pas le pouvoir de la conférer à des femmes",
+  "raison": "Le lien entre les Douze et l'ordination manquait : le lecteur passait du choix des Douze à l'ordination sans savoir pourquoi l'un décide de l'autre.",
+  "source": "Cours 14, leçon 11 (14.txt, l. 956) ; Catéchisme 1577",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2, question (l. 154)",
+  "avant": "Que répondez-vous sur chacun des deux points ?",
+  "apres": "Que répondez-vous sur chacun des deux points ? Dites aussi ce que veut dire « apôtre ».",
+  "raison": "L'objectif et le « Je sais… » portent sur « ce qu'est un apôtre », que l'exercice n'éprouvait pas.",
+  "source": "Objectif 2 de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2 (l. 155)",
+  "avant": "Le geste annonce que Dieu rassemble son peuple, pour envoyer ensuite les Apôtres vers toutes les nations.",
+  "apres": "Le geste annonce que Dieu rassemble son peuple. « Apôtre » veut dire « envoyé » : le Christ envoie ces hommes vers toutes les nations, comme le Père l'a envoyé, et qui les accueille l'accueille.",
+  "raison": "Répond à la question ajoutée.",
+  "source": "Cours 14, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, question (l. 301)",
+  "avant": "Pourquoi Moïse et Élie, et non deux autres personnages ? À quelle parole",
+  "apres": "Pourquoi Moïse et Élie, et non deux autres personnages ? Que signifie la nuée ? À quelle parole",
+  "raison": "L'objectif et le « Je sais… » nomment la nuée, que l'exercice n'éprouvait pas.",
+  "source": "Objectif 2 de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2 (l. 302)",
+  "avant": "ils parlent justement de son exode, sa mort à Jérusalem.</p>",
+  "apres": "ils parlent justement de son exode, sa mort à Jérusalem. La nuée est le signe de Dieu présent, qui se montre et se cache à la fois ; la tradition y reconnaît l'Esprit Saint.</p>",
+  "raison": "Répond à la question ajoutée.",
+  "source": "Cours 17, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'objection orthodoxe (l. 199)",
+  "avant": "Les Églises orthodoxes reconnaissent à Pierre une place à part.",
+  "apres": "Les Églises orthodoxes, ces Églises d'Orient séparées de Rome depuis le Moyen Âge, reconnaissent à Pierre une place à part.",
+  "raison": "Le mot « orthodoxe » n'est expliqué nulle part.",
+  "source": "Thème 56, cours 2, leçon 12 (prérequis)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'objection orthodoxe (l. 199)",
+  "avant": "la première place parmi les patriarches, évêques des plus grands sièges. Ils refusent",
+  "apres": "la première place parmi les patriarches, évêques des plus grands sièges, dans la communion des Églises et sous l'autorité des conciles. Ils refusent",
+  "raison": "La place des conciles est le cœur de la position orthodoxe ; sans elle, on ne voit pas ce qu'ils opposent à l'autorité du pape.",
+  "source": "56/02.txt, leçon 12, « La lecture orthodoxe »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'objection orthodoxe (l. 200)",
+  "avant": "D'autres Pères, comme saint Cyprien, y voient Pierre.",
+  "apres": "D'autres Pères, comme saint Jérôme, y voient Pierre.",
+  "raison": "Cyprien voit bien Pierre, mais il est aussi le Père sur lequel les orthodoxes s'appuient pour dire que chaque évêque siège sur la chaire de Pierre : le citer ici sans le dire fausse le débat. Jérôme, qui écrit au pape Damase, est un témoin plus net.",
+  "source": "16.txt, l. 924-927 ; 56/02.txt, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel (l. 215)",
+  "avant": "les orthodoxes reconnaissent à Rome un premier rang d'honneur.</li>",
+  "apres": "les orthodoxes reconnaissent à Rome, dans l'Église du premier millénaire, un premier rang d'honneur, sans autorité directe sur toutes les Églises.</li>",
+  "raison": "La condition de temps, présente dans la leçon, était perdue dans L'essentiel, et le refus n'y paraissait pas.",
+  "source": "56/02.txt, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'objection protestante (l. 194)",
+  "avant": "De nombreux exégètes protestants, comme le luthérien Oscar Cullmann, reconnaissent",
+  "apres": "De nombreux spécialistes protestants de la Bible, comme le luthérien Oscar Cullmann, reconnaissent",
+  "raison": "« Exégète » n'est pas expliqué dans l'abrégé.",
+  "source": "Cours 16, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Tombé et relevé (l. 205)",
+  "avant": "Pierre n'est solide que s'il reçoit la pensée de Dieu.",
+  "apres": "« Satan » veut dire « l'adversaire » : sans le savoir, Pierre parle comme le tentateur du désert, qui proposait à Jésus la gloire sans la croix. Pierre n'est solide que s'il reçoit la pensée de Dieu.",
+  "raison": "Un novice peut croire que Jésus traite Pierre de démon ; le cours prévient ce contresens.",
+  "source": "Cours 17, leçon 3, encadré Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, les pharisiens (l. 40)",
+  "avant": "mais il en reprend beaucoup avec force. Certains suivent",
+  "apres": "mais il en reprend beaucoup avec force, jusqu'à les appeler hypocrites, car ils disent et ne font pas. Certains suivent",
+  "raison": "La leçon condamnait l'emploi d'« hypocrite » sans dire que Jésus emploie le mot (Marc 7:6 ; Matthieu 23) : le lecteur qui ouvre l'Évangile croirait qu'on le lui a caché. Le corrigé 2 suppose d'ailleurs ce reproche, absent de la leçon.",
+  "source": "Marc 7:6 ; Matthieu 23:3 et 23:13 ; cours 13, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, encadré Attention (l. 41)",
+  "avant": "Faire de « pharisien » un synonyme d'hypocrite est injuste pour ces hommes.",
+  "apres": "Ce reproche ne vise pas tous les pharisiens, et faire de leur nom un synonyme d'hypocrite est injuste.",
+  "raison": "Accord avec la correction précédente.",
+  "source": "Cours 13, leçon 1, encadré Attention ; Catéchisme 575",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, présentation (l. 9)",
+  "avant": "les pharisiens et six personnes que Jésus appelle.",
+  "apres": "les pharisiens et six rencontres.",
+  "raison": "Les six rencontres réunissent sept personnes (Marthe et Marie).",
+  "source": "Leçon 1, « Une personne à la fois »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, carte La Samaritaine (l. 47)",
+  "avant": "Jésus demande à boire à une étrangère, puis lui offre",
+  "apres": "Jésus demande à boire à une femme de Samarie, d'un peuple que les Juifs évitaient, puis lui offre",
+  "raison": "« Étrangère » ne dit pas ce que le geste a de surprenant, et le mot « Samaritaine » n'était pas expliqué.",
+  "source": "Jean 4:9 ; cours 13, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, carte La femme adultère (l. 48)",
+  "avant": "Il écarte les accusateurs, puis lui dit :",
+  "apres": "Il répond que celui qui est sans péché jette la première pierre, et les accusateurs s'en vont un à un. Puis il lui dit :",
+  "raison": "Jésus n'écarte personne : ils se retirent d'eux-mêmes, et la parole qui les y conduit manquait.",
+  "source": "Jean 8:7-9 ; cours 13, leçon 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, l'Orient (l. 281)",
+  "avant": "enseigne qu'elle est incréée, qu'elle est donc Dieu lui-même qui se communique, et que les saints peuvent y avoir part dès cette vie.",
+  "apres": "enseigne qu'elle est incréée : Dieu s'y communique lui-même aux saints, dès cette vie, sans qu'ils puissent saisir ce qu'il est en lui-même.",
+  "raison": "La distinction qui fait toute la doctrine de Palamas était perdue ; sans elle, on lui fait dire que l'homme voit Dieu tout entier.",
+  "source": "Cours 17, leçon 10 (17.txt, l. 872 et 884)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, l'entrée, tableau (l. 338)",
+  "avant": "<td>La fête des Tentes et les victoires des Maccabées,",
+  "apres": "<td>La fête des Tentes, à l'automne, où l'on agitait des palmes, et les victoires des Maccabées,",
+  "raison": "La fête n'est pas expliquée, et le lien avec les palmes ne se voit pas.",
+  "source": "Cours 18, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, le Temple, encadré Attention (l. 349)",
+  "avant": "Rien dans les récits ne dit que Jésus ait frappé quelqu'un, et aucun soldat n'intervient.",
+  "apres": "Jean parle d'un fouet de cordes, qui sert à chasser ; rien dans les récits ne dit que Jésus ait frappé quelqu'un, et aucun soldat n'intervient.",
+  "raison": "Le fouet est la première objection du lecteur ; le taire affaiblit la réponse.",
+  "source": "Jean 2:15 ; cours 18, leçon 7, encadré Attention",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, le Temple, encadré Attention (l. 349)",
+  "avant": "ou un seul, qu'un évangéliste a raconté ailleurs",
+  "apres": "ou un seul, comme le pensent aujourd'hui la plupart des spécialistes, qu'un évangéliste a raconté ailleurs",
+  "raison": "Degré de certitude du cours perdu : les deux solutions paraissaient également suivies.",
+  "source": "Cours 18, leçon 8 (18.txt, l. 639 et 656)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, les derniers débats (l. 355)",
+  "avant": "la parole sur le sanctuaire, l'impôt, et surtout ce psaume.",
+  "apres": "la parole sur le sanctuaire, que de faux témoins déforment, l'impôt, où l'on fait dire à Jésus le contraire de sa réponse, et surtout ce psaume.",
+  "raison": "Tel quel, le lecteur peut croire que Jésus a vraiment parlé contre l'impôt : les deux premières accusations sont fausses.",
+  "source": "Marc 14:57-58 ; Luc 23:2 ; cours 13, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3 (l. 402)",
+  "avant": "L'Église repose sur sa fidélité à lui.",
+  "apres": "L'Église repose sur la fidélité du Christ, non sur la leur.",
+  "raison": "Phrase ambiguë : après Pierre, « sa fidélité à lui » se lit comme la fidélité de Pierre à Jésus, soit le contraire de l'idée.",
+  "source": "Cours 14, leçon 5 ; cours 16, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « Le paralysé descendu par le toit »",
+  "avant": "Jésus lui dit d’abord : tes péchés sont pardonnés.",
+  "apres": "Jésus lui dit d’abord : tes péchés sont remis.",
+  "raison": "La parole est donnée comme celle de Jésus ; la Chérubin et le cours entier disent « remis », et le verset cité deux lignes plus bas dit « remettre ».",
+  "source": "Marc 2:5 ; 13.txt, l. 114, 128, 154, 160",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Les rencontres », introduction",
+  "avant": "Le dessin se répète : Jésus fait le premier pas, il dit la vérité sans condamner, et il laisse libre.",
+  "apres": "Le dessin se répète : l’initiative décisive vient de Jésus, même quand on vient à lui ; il dit la vérité sans condamner, et il laisse libre.",
+  "raison": "Nicodème et l'homme riche viennent d'eux-mêmes, dans la même vue ; le cours garde la nuance.",
+  "source": "Cours 13, leçon 17 (13.txt, l. 1272-1273)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication de l'objection Petros et petra",
+  "avant": "Elle ne tient ni devant le grec, où une pierre se dit",
+  "apres": "Elle ne tient ni devant le grec du Nouveau Testament, où une pierre se dit",
+  "raison": "Dans le grec ancien, surtout en poésie, petros pouvait désigner une pierre : l'argument ne vaut que pour le Nouveau Testament, comme le dit le cours.",
+  "source": "Cours 16, leçon 10 (16.txt, l. 1036)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 13, leçon 6, encadré Attention",
+  "avant": "et beaucoup de Juifs, dans la foule, l’écoutaient avec joie (Marc 12:37)",
+  "apres": "et beaucoup de Juifs, dans la foule, l’écoutaient avec plaisir (Marc 12:37)",
+  "raison": "La reprise suit le verset et garde un mot que la Chérubin n'a plus.",
+  "source": "Marc 12:37",
+  "gravite": "léger"
+ }
+]

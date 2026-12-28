@@ -1,0 +1,137 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Des voix contre la force », Pierre Claver",
+  "avant": "Il n'a pas réclamé la fin de l'esclavage. Il a traité",
+  "apres": "Il n'a pas réclamé la fin de l'esclavage, que les théologiens de son temps admettaient à certaines conditions. Il a traité",
+  "raison": "Le silence de Claver reste sans explication : le lecteur ne sait pas que l'Église de ce temps admettait l'esclavage comme institution. Le cours l'explique, l'abrégé 32 aussi.",
+  "source": "Cours 10, leçon 6, « Claver et l'esclavage : un jugement juste » ; abrégé 32 (missions), leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Rome dégage la mission des nations », les demandes de pardon",
+  "avant": "En 2026, Léon XIV a rappelé que l'œuvre missionnaire",
+  "apres": "En 2026, Léon XIV a reconnu le long retard de l'Église, Saint-Siège compris, à condamner l'esclavage, et il en a demandé pardon en son nom (<i>Magnifica humanitas</i> 176). La même année, il a rappelé que l'œuvre missionnaire",
+  "raison": "La leçon parle deux fois de l'esclavage des Africains (Las Casas, Claver) et ne donne que la demande de pardon envers les peuples d'Amérique : le lecteur peut croire que l'Église n'a rien reconnu pour l'autre. Mêmes termes que l'abrégé 32.",
+  "source": "Magnifica humanitas 176, lu sur vatican.va (version française) ; abrégé 32 (missions), leçon 2 et bilan",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Las Casas",
+  "avant": "Ses chiffres sont souvent exagérés, les épidémies ayant tué plus que les armes, et il a d'abord conseillé",
+  "apres": "Ses chiffres sont souvent exagérés, et les épidémies ont tué plus que les armes, ce qui n'efface ni les massacres ni le travail forcé. Il avait aussi conseillé",
+  "raison": "Nuance du cours perdue : sans elle, la phrase sur les épidémies semble réduire les violences. « D'abord » est inexact aussi : le conseil date de 1516, deux ans après sa conversion.",
+  "source": "Cours 10, leçon 15 (« ce qui n'efface pas la part des violences et du travail forcé » ; conseil de 1516)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une réponse libre »",
+  "avant": "et s'arrête devant la conscience de chacun.</p>",
+  "apres": "et s'arrête devant la conscience de chacun. Des chrétiens ont pourtant parfois employé la force ; le concile reconnaît là des manières d'agir contraires à l'esprit de l'Évangile (<i>Dignitatis humanae</i> 12, sa déclaration sur la liberté religieuse).</p>",
+  "raison": "L'abrégé affirme que l'Église interdit de forcer sans dire que cette règle a été violée. Un lecteur qui connaît les conversions forcées y verra un oubli ; le concile le reconnaît lui-même.",
+  "source": "Dignitatis humanae 12, cité dans les cours des thèmes 58, 27, 29 et 104",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, attention",
+  "avant": "c'est le Christ, même s'il ne sait pas son nom.",
+  "apres": "c'est le Christ, même quand cet homme ne sait pas son nom.",
+  "raison": "« Il » se rapporte grammaticalement au Christ : contresens.",
+  "source": "Lecture",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, repère 1919",
+  "avant": "rappelle dans la lettre <i>Maximum illud</i> que chacun est l'envoyé du Christ, « non de sa patrie ».",
+  "apres": "rappelle dans la lettre <i>Maximum illud</i> que le missionnaire « n'est pas un envoyé de sa patrie, mais du Christ ».",
+  "raison": "Les mots entre guillemets sont ceux d'un titre du cours, non ceux du pape.",
+  "source": "Cours 4, leçon 1, citation de Maximum illud",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "« Il y a eu des fautes graves, et elles me font honte. »",
+  "apres": "« Des crimes ont été commis, et j'en ai honte. »",
+  "raison": "La question vise d'abord les abus. Devant une personne qui peut en avoir souffert, « des fautes graves » paraît minimiser.",
+  "source": "Cours 5, leçon 1 et leçon 7 (« Les scandales sont réels ») ; règle sur les sujets douloureux",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "Et toi, qu'est-ce qui t'a blessée ? »",
+  "apres": "Et toi, qu'est-ce qui te heurte le plus ? »",
+  "raison": "La collègue n'a pas dit qu'elle avait été blessée : la question le présume et peut être indiscrète au travail.",
+  "source": "Leçon 6, « Par où commencer » : écouter avant de parler",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2",
+  "avant": "Il croit peut-être connaître la foi, et n'a jamais entendu que le Christ l'aime :",
+  "apres": "Il croit peut-être connaître la foi, sans avoir jamais vraiment entendu que le Christ l'aime :",
+  "raison": "L'énoncé ne dit pas que le cousin ne l'a jamais entendu : on ne peut l'affirmer.",
+  "source": "Énoncé de l'exercice ; leçon 6, « Trois situations »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère 1606",
+  "avant": "qu'il tient pour sociaux, et Rome l'approuve d'abord.",
+  "apres": "qu'il tient pour sociaux, et Rome l'approuve d'abord, à titre provisoire.",
+  "raison": "L'approbation de 1623 était provisoire : condition perdue.",
+  "source": "Cours 7, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère 1606",
+  "avant": "aux parias, les plus méprisés.",
+  "apres": "à ceux qu'on appelait parias, tenus pour impurs.",
+  "raison": "Le terme est blessant aujourd'hui ; le cours écrit « autrefois appelés parias ».",
+  "source": "Cours 7, leçon 7, définition de la caste",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:101",
+  "ou": "cours 8, leçon 1, « L'Église qui a perdu son premier amour »",
+  "avant": "il peut être « ôté de sa place ».",
+  "apres": "le Seigneur avertit qu’il peut l’ôter de sa place.",
+  "raison": "Mots entre guillemets qui ne sont pas ceux de la Chérubin (« j'ôterai ton chandelier de sa place »). Même citation que celle relevée par le rédacteur, qui n'en signalait qu'un endroit sur trois.",
+  "source": "Chérubin, Apocalypse 2:5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:101",
+  "ou": "cours 8, leçon 1, vérification",
+  "avant": "Que signifie le chandelier « ôté de sa place » dans la lettre",
+  "apres": "Que signifie le chandelier ôté de sa place dans la lettre",
+  "raison": "Même raison.",
+  "source": "Chérubin, Apocalypse 2:5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:101",
+  "ou": "cours 8, leçon 1, corrigé « Fatalisme ou espérance »",
+  "avant": "et l’Écriture elle-même avertit qu’une Église locale peut voir son chandelier « ôté de sa place » (Apocalypse 2:5).",
+  "apres": "et le Seigneur lui-même avertit une Église locale : « j’ôterai ton chandelier de sa place, si tu ne te convertis pas » (Apocalypse 2:5).",
+  "raison": "Même raison ; erreur relevée par le rédacteur, confirmée.",
+  "source": "Chérubin, Apocalypse 2:5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:101",
+  "ou": "cours 10, leçon 6 (Pierre Claver), fin de « Claver et l'esclavage »",
+  "avant": "parmi les pratiques infâmes qui déshonorent ceux qui s’y livrent (<i>Gaudium et spes</i> 27).</p>",
+  "apres": "parmi les pratiques infâmes qui déshonorent ceux qui s’y livrent (<i>Gaudium et spes</i> 27). En 2026, dans l’encyclique <i>Magnifica humanitas</i> (n. 176), Léon XIV a reconnu le long retard de l’Église, Saint-Siège compris, à condamner l’esclavage, et il en a demandé pardon au nom de l’Église.</p>",
+  "raison": "Le cours suit les étapes de la condamnation jusqu'au concile et s'arrête avant la demande de pardon de 2026 : l'abrégé et son cours doivent dire la même chose.",
+  "source": "Magnifica humanitas 176, lu sur vatican.va",
+  "gravite": "important"
+ }
+]

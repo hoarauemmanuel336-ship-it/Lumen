@@ -1,0 +1,200 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Personne n'est destiné à l'enfer », fin (l. 204)",
+  "avant": "Elle sait seulement que celui qui se perd avait reçu de quoi être sauvé.</p>",
+  "apres": "Elle sait seulement que celui qui se perd avait reçu de quoi être sauvé.</p>\n<p>Il est de foi que Dieu prédestine à la vie éternelle, que ce don est gratuit et qu'il ne destine personne au mal. L'Église tient fermement aussi qu'il veut le salut de tous. Les théologiens discutent seulement de la façon dont tout cela s'accorde.</p>",
+  "raison": "Nulle part la leçon ne dit ce qui est de foi, ce qui est enseigné fermement et ce qui reste libre. C'est la condition la plus utile du cours, et elle manque.",
+  "source": "Cours 9, leçon 1, partie « Ce qui est de foi et ce qui reste ouvert » (tableau et « À retenir »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé (l. 409)",
+  "avant": "Dire que la grâce lui a manqué serait reprendre une proposition condamnée en 1653.",
+  "apres": "Dire que la grâce lui a manqué serait reprendre l'erreur condamnée chez Jansénius.",
+  "raison": "La première proposition de 1653 parle des justes qui s'efforcent d'obéir ; ici, il s'agit de n'importe quel homme qui ne se convertit pas. Ce qui est rejeté est la négation de la grâce suffisante.",
+  "source": "Cours 8, leçon 4, première proposition (« ne parle pas des pécheurs endurcis, mais des justes ») ; cours 5, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Pourquoi lui, et pas les thomistes ? », Vérifiez (l. 365)",
+  "avant": "Il parle comme la première proposition condamnée.",
+  "apres": "Il dit de lui-même ce que la première proposition condamnée disait des justes qui s'efforcent d'obéir.",
+  "raison": "Même raison : la proposition vise les justes, et l'homme de l'exemple n'en est pas forcément un.",
+  "source": "Cours 8, leçon 4, première proposition",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 1, corrigé (l. 226)",
+  "avant": "Dieu voit mon acte de demain parce que je le ferai librement ; je ne le fais pas parce qu'il le voit.",
+  "apres": "Dieu voit mon acte de demain tel qu'il sera, libre, et le voir ne me force pas à le faire.",
+  "raison": "La phrase fait dépendre la science de Dieu de l'acte de l'homme. C'est justement ce que les thomistes refusent (Dieu connaît le bien que je ferai dans ses propres décrets) : le corrigé tranche sans le dire une question que la leçon 4 présente comme libre.",
+  "source": "Cours 5, leçon 5 (« Sa science ne dépend de rien d'autre que de lui ») ; cours 6, leçon 3 (les futuribles)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Gottschalk, au IXe siècle » (l. 189)",
+  "avant": "Il ajoute cette formule : que certains",
+  "apres": "On peut dire la peine décidée d'avance, puisque Dieu prévoit la faute, mais jamais la faute elle-même. Le concile ajoute cette formule : que certains",
+  "raison": "L'abrégé dit que Gottschalk rattachait la peine aux péchés prévus, puis le range sous une double prédestination « de même nature » rejetée. Le lecteur ne voit pas ce qui était recevable et ce qui ne l'était pas.",
+  "source": "Cours 9, leçon 8 : premier chapitre de Quierzy, Valence, et « La ligne ne passait pas par le mot double »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Luther et Calvin », premier paragraphe (l. 191)",
+  "avant": "Il reconnaît lui-même que ce décret fait trembler. Il y voyait pourtant une consolation :",
+  "apres": "Il reconnaît lui-même que ce décret fait trembler, et tient que les réprouvés sont condamnés pour un péché qui est bien le leur. Il y voyait aussi une consolation :",
+  "raison": "Justice envers Calvin, et accord avec l'abrégé 31, qui le précise.",
+  "source": "Abrégé 31 « Les réformes protestantes », leçon sur Zurich et Genève, partie « Calvin et la prédestination » (l. 262)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Luther et Calvin », second paragraphe (l. 192)",
+  "avant": "le concile de Trente refuse le reste.",
+  "apres": "le concile de Trente répond sur le reste.",
+  "raison": "« Refuse le reste » attribue aux deux hommes toutes les erreurs de la liste ; la grâce réservée aux élus est une thèse de Calvin, non de Luther.",
+  "source": "Cours 9, leçon 9 (Luther : la liberté ; Calvin : le décret et la grâce des seuls élus)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Espérer » (l. 207)",
+  "avant": "de mettre dans le secours de Dieu une très ferme espérance.",
+  "apres": "de mettre dans le secours de Dieu une très ferme espérance. Je ne connais pas l'issue de ma vie, mais je sais sur qui je m'appuie, et Dieu est fidèle.",
+  "raison": "Le dernier point de L'essentiel (l'espérance sûre de Dieu, non de l'issue) n'est expliqué nulle part dans la leçon, et c'est la phrase dont un lecteur angoissé a le plus besoin.",
+  "source": "Cours 9, leçon 12, « Deux pentes : le désespoir et la présomption »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 3, corrigé (l. 232)",
+  "avant": "Personne ne peut savoir qu'il est rejeté.",
+  "apres": "Personne ne peut savoir qu'il est rejeté, et ta peur de le perdre montre déjà que tu le désires.",
+  "raison": "Une parole de plus pour la personne angoissée, déjà donnée par l'abrégé 26.",
+  "source": "Abrégé 26 « Les combats et les grandes œuvres », leçon 3, Vérifiez (l. 184)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Un choix gratuit » (l. 183)",
+  "avant": "En hébreu, « haïr » veut souvent dire ici laisser de côté, préférer l'autre.",
+  "apres": "L'hébreu oppose volontiers « aimer » et « haïr » pour dire préférer l'un et laisser l'autre de côté.",
+  "raison": "« Souvent » et « ici » se contredisent, et la phrase ne dit pas qu'il s'agit d'une tournure.",
+  "source": "Cours 9, leçon 3, « La liberté du choix : Isaac et Jacob »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, question de départ (l. 174)",
+  "avant": "vient d'un mot de saint Paul, que beaucoup préfèrent ne pas lire.",
+  "apres": "vient d'un mot de saint Paul.",
+  "raison": "Affirmation sans source, et qui ajoute à la peur du mot.",
+  "source": "Absent du cours 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Orange, 3 juillet 529 » (l. 125)",
+  "avant": "Le pape Boniface II approuve ces textes en 531. Le concile de Trente, réuni de 1545 à 1563 pour répondre à la Réforme protestante, reprend leur enseignement.",
+  "apres": "Un concile si petit n'engage pas toute l'Église ; mais le pape Boniface II approuve sa doctrine en 531, et redit que la foi est donnée par la grâce qui vient avant. Le concile de Trente, réuni de 1545 à 1563 pour répondre à la Réforme protestante, reprend cet enseignement.",
+  "raison": "Dire ce que le pape a approuvé, et d'où vient l'autorité d'un concile de quatorze évêques.",
+  "source": "Cours 7, leçon 9, « L'autorité d'Orange et son histoire »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Carthage, 1er mai 418 » (l. 52)",
+  "avant": "condamne Pélage la même année et demande aux évêques de signer sa lettre.",
+  "apres": "condamne Pélage la même année, dans une lettre qui reprend l'enseignement du concile et que tous les évêques sont appelés à signer.",
+  "raison": "Tel quel, le pape condamne un homme ; ce qui donne aux canons leur portée est qu'il en reprend l'enseignement sur le péché originel et la grâce.",
+  "source": "Cours 7, leçon 4, « La Tractoria de Zosime »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Des moines qui craignaient le découragement » (l. 104)",
+  "avant": "Des moines de la ville et de l'île voisine de Lérins s'en inquiètent.",
+  "apres": "Des moines de la ville, et d'autres de l'île de Lérins, au large de Cannes, s'en inquiètent.",
+  "raison": "Lérins n'est pas voisine de Marseille.",
+  "source": "Cours 7, leçon 5 (« une île au large de Cannes »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 1, question",
+  "avant": "En quoi les moines de Provence s'accordent-ils avec l'Église contre Pélage ?",
+  "apres": "Que craignaient les moines de Provence ? En quoi s'accordent-ils avec l'Église contre Pélage ?",
+  "raison": "« Je sais dire ce qui inquiétait les moines » renvoie à cet exercice, qui ne le demande pas.",
+  "source": "Objectif 1 de la leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 1, corrigé",
+  "avant": "<corrige><p>Avec l'Église, ils croient que la nature est blessée",
+  "apres": "<corrige><p>Ils craignaient que la doctrine d'Augustin ne rende inutiles l'effort et la prédication. Avec l'Église, ils croient que la nature est blessée",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "Cours 7, leçon 5, « L'inquiétude provençale »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Báñez : Dieu fait vouloir librement » (l. 268)",
+  "avant": "Quant au péché, il est un manque, qui vient de la créature seule et que Dieu permet. Dieu ne refuse la grâce efficace qu'à celui qui a d'abord résisté à la grâce suffisante.",
+  "apres": "Quant au péché, disent-ils, il est un manque, qui vient de la créature seule et que Dieu permet ; et Dieu ne refuse la grâce efficace qu'à celui qui a d'abord résisté à la grâce suffisante.",
+  "raison": "La seconde phrase est une réponse de l'école thomiste ; sans attribution, elle se lit comme l'enseignement de l'Église.",
+  "source": "Cours 5, leçon 5, « Les difficultés de la réponse thomiste » (« Ils ajoutent que… »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Ce que chacun protège » (l. 283)",
+  "avant": "que la volonté suit librement.</p>",
+  "apres": "que la volonté suit librement. L'Église laisse libres ces deux voies aussi.</p>",
+  "raison": "La leçon 5 condamne chez Jansénius un attrait plus fort que celui du mal ; il faut savoir que l'école augustinienne, elle, est permise.",
+  "source": "Cours 6, leçon 6 (Benoît XIV, 1748)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, question (l. 387)",
+  "avant": "Que dirait Baïus de cet acte ? Que dit l'Église ?",
+  "apres": "Que dirait Baïus de cet acte, et pourquoi ? Que dit l'Église ?",
+  "raison": "« Je sais dire ce que l'Église a rejeté chez Baïus » renvoie à cet exercice, qui n'éprouve que la seconde thèse et laisse de côté la première, le don changé en dû.",
+  "source": "Cours 8, leçons 1 et 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, corrigé (l. 388)",
+  "avant": "puisque l'acte ne vient pas de la charité. L'Église y voit un acte vraiment bon.",
+  "apres": "puisque l'acte ne vient pas de la charité. Pour lui, la grâce du premier homme était due à sa nature, et l'homme qui l'a perdue n'est plus qu'une nature mutilée. L'Église tient que cette grâce était un don gratuit, et elle voit ici un acte vraiment bon.",
+  "raison": "Réponse à la question complétée.",
+  "source": "Cours 8, leçons 1 et 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 5, leçon 5, « À retenir » (05.txt, l. 495)",
+  "avant": "Que la grâce efficace obtienne infailliblement l’acte en laissant la volonté libre est de foi ; savoir si elle est efficace",
+  "apres": "Tous les théologiens catholiques admettent que la grâce efficace obtient infailliblement l’acte, et il est de foi que la volonté reste libre sous elle ; savoir si elle est efficace",
+  "raison": "Degré d'autorité trop fort : Trente définit la coopération et le pouvoir de refuser (session VI, canon 4), non l'infaillibilité. Le corps de la même leçon dit « Tous les théologiens catholiques admettent que… ».",
+  "source": "Cours 5, leçon 5, « La question disputée » ; cours 5, leçon 3, « Le canon 4 du concile de Trente »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « La foi de l'Église » (pour=\"foi\")",
+  "avant": "que les conciles ont définies l’une après l’autre en répondant aux erreurs.",
+  "apres": "que l’Église a précisées l’une après l’autre en répondant aux erreurs.",
+  "raison": "Erreur relevée par le rédacteur, confirmée : la volonté de Dieu de sauver tous les hommes n'a pas été définie par un concile de cette suite ; le cours la classe « Enseignement certain de l'Église », et dit que Quierzy n'a pas défini de dogme.",
+  "source": "Cours 9, leçon 1 (tableau des degrés) et leçon 8, dernière partie",
+  "gravite": "léger"
+ }
+]

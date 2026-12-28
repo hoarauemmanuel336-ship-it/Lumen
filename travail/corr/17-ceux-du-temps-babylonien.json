@@ -1,0 +1,295 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Comme tu as fait », encadré attention",
+  "avant": "Le livre a des images très dures : dans l'incendie qu'il annonce, {Abdias 1:18|la maison d’Ésaü sera la paille}, et il n'en restera aucun survivant. Édom avait livré les rescapés de son frère, et la sentence répond à ce crime.",
+  "apres": "Le livre a des images très dures : la maison de Jacob y est un feu, {Abdias 1:18|la maison d’Ésaü sera la paille}, et il n'en restera aucun survivant. Édom avait livré les rescapés de son frère, et la sentence répond à ce crime. Elle vient de Dieu, et le livre n'ordonne à personne de se venger.",
+  "raison": "Le verset dit que le feu est la maison de Jacob. L'abrégé parle d'un « incendie » sans auteur, juste après avoir écrit que la règle ne permet pas à Israël de se venger : le lecteur qui touche la référence croit qu'on lui a caché la difficulté.",
+  "source": "Abdias 1:18 ; 17.txt l. 513 et 703-704 ; audio (« La sentence vient de Dieu, et Israël ne reçoit aucun ordre de se venger »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3 (l'ami protestant)",
+  "avant": "Mes œuvres ne m'ont pas acheté ce don. Mais la foi dont parle Paul est vivante, elle agit par la charité.",
+  "apres": "Mes œuvres ne m'ont pas acheté ce don, et personne ne gagne le ciel par ses propres forces. Mais une foi sans charité ne suffit pas à sauver : celle dont parle Paul agit par la charité.",
+  "raison": "L'ami parle de « gagner le ciel » et la réponse ne dit rien du ciel. Les deux erreurs que le cours écarte ensemble (le salut par nos forces, une foi sans charité qui suffirait) manquent.",
+  "source": "16.txt l. 528 ; concile de Trente, décret sur la justification",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (Ésaü)",
+  "avant": "On peut lui dire : « Paul parle d'un choix pour une mission.",
+  "apres": "On peut lui dire : « Dans la Bible, “haïr” mis en face d'“aimer” veut dire préférer l'autre. Paul parle d'un choix pour une mission.",
+  "raison": "L'amie s'appuie sur le mot « haï », et le corrigé ne l'explique pas.",
+  "source": "17.txt l. 876 et 949",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (Ésaü), suite",
+  "avant": "Il n'a pas damné Ésaü. »",
+  "apres": "Il n'a pas damné Ésaü, et il ne destine personne à l'enfer. »",
+  "raison": "C'est la réponse directe à « il y a des gens que Dieu rejette d'avance », donnée dans la leçon et absente du corrigé.",
+  "source": "17.txt l. 877 et 949 ; Catéchisme 1037",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, la lecture de saint Paul, justification",
+  "avant": "et rien de ce que nous faisons avant ne le mérite (<i>Catéchisme</i>, n. 1992, et concile de Trente).",
+  "apres": "et rien de ce qui le précède, ni la foi ni les œuvres, ne le mérite (<i>Catéchisme</i>, n. 1992, et concile de Trente, au XVIe siècle).",
+  "raison": "Trente dit que la foi elle-même ne mérite pas la justification : la nuance s'est perdue, et elle compte dans la réponse à un protestant. Le concile n'était pas situé.",
+  "source": "16.txt l. 522-523",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, L'essentiel, 1er point",
+  "avant": "parlent à Juda, entre le déclin de l'Assyrie et les lendemains de la ruine de Jérusalem, en 587.",
+  "apres": "parlent à Juda, entre la prise de Thèbes par l'Assyrie, en 663, et les lendemains de la ruine de Jérusalem, en 587.",
+  "raison": "Une partie des savants place Nahum près de 663, quand l'Assyrie est au sommet de sa puissance. « Le déclin » tranche ce que la leçon laisse ouvert.",
+  "source": "15.txt, leçon 3, L'essentiel et corrigé « Peser deux hypothèses »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Vengeur parce qu'il est bon »",
+  "avant": "Le même orage abat le tyran et abrite l'opprimé.",
+  "apres": "D'un même geste, Dieu abat le tyran et abrite l'opprimé.",
+  "raison": "L'orage du psaume (Nahum 1:3) n'a pas été présenté, et le « il » de la phrase suivante se rapportait à lui.",
+  "source": "Nahum 1:3-7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, À retenir",
+  "avant": "La vengeance de Dieu est sa bonté qui prend la défense des victimes. Elle lui appartient,",
+  "apres": "La vengeance de Dieu est sa justice, qui punit l'oppresseur et défend les victimes parce qu'il est bon. Elle lui appartient,",
+  "raison": "La formule s'écarte de la définition donnée plus haut (« acte de justice ») et laisse tomber le jugement de l'oppresseur.",
+  "source": "15.txt, leçon 4, définition « Vengeance divine »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, pour commencer",
+  "avant": "On n'y trouve pas un mot de pitié.",
+  "apres": "On n'y trouve pas un mot de pitié pour ses habitants.",
+  "raison": "Le livre dit la bonté de Dieu pour ceux qui se confient en lui (1:7) ; c'est sur les habitants de Ninive qu'il se tait.",
+  "source": "15.txt, leçon 9, pour commencer",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, pour commencer",
+  "avant": "ne parle pourtant pas des Babyloniens.",
+  "apres": "ne s'en prend pourtant pas aux Babyloniens.",
+  "raison": "Abdias les évoque au verset 11, les « étrangers » qui emmènent les richesses, verset que l'abrégé cite en partie.",
+  "source": "Abdias 1:11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, dernière partie",
+  "avant": "Une phrase citée par Paul trouble souvent :",
+  "apres": "Une phrase du prophète Malachie, reprise par Paul, trouble souvent :",
+  "raison": "Le lecteur ne sait pas d'où vient la parole que Paul cite.",
+  "source": "Malachie 1:2-3 ; 17.txt l. 875",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, repère 612",
+  "avant": "Les Babyloniens et les Mèdes détruisent Ninive, capitale de l'Assyrie.",
+  "apres": "Les Babyloniens et leurs alliés, les Mèdes, venus de l'Iran actuel, détruisent Ninive, capitale de l'Assyrie.",
+  "raison": "Les Mèdes ne sont présentés nulle part.",
+  "source": "15.txt, leçon 3, corrigé « Raconter la chute »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, encadré attention",
+  "avant": "Marcion défendait déjà cette idée au IIe siècle, et l'Église l'a rejetée.",
+  "apres": "Au IIe siècle, un chrétien nommé Marcion défendait déjà cette idée, et l'Église l'a rejetée.",
+  "raison": "Marcion n'est pas présenté.",
+  "source": "14.txt l. 474",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'orgueil jugé",
+  "avant": "au sud, celle de l'Éthiopie ; au nord,",
+  "apres": "au sud, celle de l'Éthiopie, un pays du Nil au-delà de l'Égypte ; au nord,",
+  "raison": "Le nom biblique désigne la Nubie ; un novice pense à l'Éthiopie d'aujourd'hui.",
+  "source": "diagramme et audio, oracles contre les nations",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2, question",
+  "avant": "Un homme sans ressources dit que Dieu ne lui sert à rien",
+  "apres": "Dites en une phrase qui sont les pauvres du Seigneur. Un homme sans ressources dit que Dieu ne lui sert à rien",
+  "raison": "« Je sais définir les pauvres du Seigneur » renvoie à cet exercice, qui ne demandait pas de définition.",
+  "source": "objectif 2 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "<corrige><p>La femme a leur attitude, puisqu'elle s'appuie sur Dieu.",
+  "apres": "<corrige><p>Ce sont des fidèles, souvent pauvres ou opprimés, qui n'ont d'autre appui que Dieu. La femme a leur attitude, puisqu'elle s'appuie sur lui.",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "14.txt, leçon 9, définition « Anawim »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "Habacuc, leçon 1, « Les indices du texte »",
+  "avant": "la loi qui « s’engourdit »",
+  "apres": "la Loi qui « s’engourdit »",
+  "raison": "La Chérubin écrit « la Loi » pour celle de Moïse, et Habacuc 1:4 avec elle.",
+  "source": "Habacuc 1:4 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "Habacuc, leçon 1, corrigé sur Joïaqim",
+  "avant": "la loi engourdie et le droit perverti",
+  "apres": "la Loi engourdie et le droit perverti",
+  "raison": "La Chérubin écrit « la Loi » pour celle de Moïse, et Habacuc 1:4 avec elle.",
+  "source": "Habacuc 1:4 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "Habacuc, leçon 3, objectif 1",
+  "avant": "les mots qui la portent : violence, loi, droit",
+  "apres": "les mots qui la portent : violence, Loi, droit",
+  "raison": "La Chérubin écrit « la Loi » pour celle de Moïse, et Habacuc 1:4 avec elle.",
+  "source": "Habacuc 1:4 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "Habacuc, leçon 3, L'essentiel",
+  "avant": "Dans la plainte, la loi s’engourdit",
+  "apres": "Dans la plainte, la Loi s’engourdit",
+  "raison": "La Chérubin écrit « la Loi » pour celle de Moïse, et Habacuc 1:4 avec elle.",
+  "source": "Habacuc 1:4 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "Abdias, leçon 6, À retenir",
+  "avant": "Au verset 16, la coupe de la colère, bue par Jérusalem, passe aux nations.",
+  "apres": "Au verset 16, la coupe de la colère, que Jérusalem a bue selon beaucoup de commentateurs, passe aux nations.",
+  "raison": "La leçon expose deux lectures de « vous avez bu » et dit la première « retenue par beaucoup de commentateurs » ; le résumé la donne comme sûre.",
+  "source": "17.txt l. 519-524 et 553",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "Abdias, leçon 6, L'essentiel",
+  "avant": "Au verset 16, la coupe de la colère, bue par Jérusalem sur la montagne sainte, passe à toutes les nations.",
+  "apres": "Au verset 16, la coupe de la colère, que Jérusalem a bue sur la montagne sainte selon beaucoup de commentateurs, passe à toutes les nations.",
+  "raison": "La leçon expose deux lectures de « vous avez bu » et dit la première « retenue par beaucoup de commentateurs » ; le résumé la donne comme sûre.",
+  "source": "17.txt l. 519-524 et 553",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Habacuc, son temps",
+  "avant": "où la loi s’engourdit",
+  "apres": "où la Loi s’engourdit",
+  "raison": "La Chérubin écrit « la Loi » pour celle de Moïse, et Habacuc 1:4 avec elle.",
+  "source": "Habacuc 1:4 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Habacuc 1:2, première plainte",
+  "avant": "Le prophète voit la loi s’engourdir",
+  "apres": "Le prophète voit la Loi s’engourdir",
+  "raison": "La Chérubin écrit « la Loi » pour celle de Moïse, et Habacuc 1:4 avec elle.",
+  "source": "Habacuc 1:4 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Abdias, versets 16-20",
+  "avant": "La coupe de la colère, que Jérusalem a bue, passe à toutes les nations.",
+  "apres": "La coupe de la colère, que Jérusalem a bue selon beaucoup de commentateurs, passe à toutes les nations.",
+  "raison": "La leçon expose deux lectures de « vous avez bu » et dit la première « retenue par beaucoup de commentateurs » ; le résumé la donne comme sûre.",
+  "source": "17.txt l. 519-524 et 553",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise, Habacuc",
+  "avant": "Habacuc parle sous le roi Joïaqim, qui règne",
+  "apres": "Habacuc parle sans doute sous le roi Joïaqim, qui règne",
+  "raison": "Le livre ne nomme pas de roi : c'est la conclusion de la plupart des savants, non une donnée du texte.",
+  "source": "16.txt, leçon 1, À retenir et Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Habacuc, son temps",
+  "avant": "Habacuc parle sous le roi Joïaqim. Au-dedans",
+  "apres": "Habacuc parle sans doute sous le roi Joïaqim. Au-dedans",
+  "raison": "Le livre ne nomme pas de roi : c'est la conclusion de la plupart des savants, non une donnée du texte.",
+  "source": "16.txt, leçon 1, À retenir et Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "Josias",
+  "avant": "renouvellera l’alliance avec Dieu",
+  "apres": "renouvellera l’Alliance avec Dieu",
+  "raison": "Majuscule de la Chérubin pour l'Alliance que Dieu conclut. La voix ne change pas.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin » ; 2 Rois 23:3",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "le jour de colère",
+  "avant": "conclure son alliance avec Israël",
+  "apres": "conclure son Alliance avec Israël",
+  "raison": "Majuscule de la Chérubin pour l'Alliance que Dieu conclut. La voix ne change pas.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin » ; 2 Rois 23:3",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "le jour de colère, suite",
+  "avant": "il demande compte de l’alliance trahie",
+  "apres": "il demande compte de l’Alliance trahie",
+  "raison": "Majuscule de la Chérubin pour l'Alliance que Dieu conclut. La voix ne change pas.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin » ; 2 Rois 23:3",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "Nahum, le psaume",
+  "avant": "jaloux de son alliance",
+  "apres": "jaloux de son Alliance",
+  "raison": "Majuscule de la Chérubin pour l'Alliance que Dieu conclut. La voix ne change pas.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin » ; 2 Rois 23:3",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "Abdias, saint Augustin",
+  "avant": "Il y reconnaissait les apôtres, partis",
+  "apres": "Il y reconnaissait les Apôtres, partis",
+  "raison": "Majuscule pour les Douze, comme dans la correction déjà notée. La voix ne change pas.",
+  "source": "documentation/cours.md, même règle",
+  "gravite": "léger",
+  "voix": false
+ }
+]

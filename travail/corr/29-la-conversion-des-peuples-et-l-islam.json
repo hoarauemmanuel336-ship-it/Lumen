@@ -1,0 +1,155 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, De La Mecque à Médine",
+  "avant": "Suivent des années de guerre contre La Mecque, et une rupture violente avec les tribus juives de la ville.",
+  "apres": "Suivent des années de guerre contre La Mecque. Les sources musulmanes rapportent aussi la rupture avec les tribus juives de la ville : deux sont chassées, et les hommes d'une troisième sont mis à mort en 627.",
+  "raison": "« Rupture violente » cache ce qui s'est passé. Le cours donne les faits et leur source ; l'abrégé dit les fautes des chrétiens avec la même précision (Verden, juifs d'Espagne).",
+  "source": "29/04.txt, leçon 1, ligne 47",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Témoigner",
+  "avant": "D'autres sont allés d'eux-mêmes devant le juge insulter Mahomet. En 852, un concile d'évêques interdit",
+  "apres": "D'autres ont dit que Mahomet était un faux prophète, ce que la loi punit de mort comme une insulte ; plusieurs sont allés d'eux-mêmes le déclarer au juge. En 852, un concile d'évêques, réuni par l'émir, le souverain musulman de Cordoue, interdit",
+  "raison": "Tous les condamnés pour insulte ne se sont pas livrés : Parfait, le premier, a été interrogé puis dénoncé. Le lecteur ignorait que l'insulte était punie de mort, et que le concile s'est tenu sur l'ordre de l'émir.",
+  "source": "29/04.txt, leçon 7, lignes 646-649 et partie « Une Église divisée »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Les Saxons",
+  "avant": "Il pense à la parole de Jésus : {Jean 6:44",
+  "apres": "« Attirer » est le mot de Jésus, dans un verset que commentait Augustin : {Jean 6:44",
+  "raison": "Le cours ne dit pas qu'Alcuin cite ce verset : c'est le verbe « attirer » qui le rappelle, et Augustin qui le commente. Le verset qu'Alcuin cite est l'envoi en mission (Matthieu 28:19), que donne l'abrégé voisin.",
+  "source": "29/06.txt, leçon 4, lignes 335-340",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Les Saxons",
+  "avant": "Il ne conteste ni la guerre ni l'autorité du roi.</p>",
+  "apres": "Il ne conteste ni la guerre ni l'autorité du roi.</p>\n<p>Les Saxons sont une exception par l'ampleur de la violence. La plupart des peuples d'Occident ont reçu la foi par la prédication, l'exemple des moines et la décision de leurs rois.</p>",
+  "raison": "Réserve du cours perdue : « Il ne faut pas étendre ce cas à toute la mission médiévale. » L'abrégé voisin (29-la-papaute-…) la donne ; les deux textes doivent s'accorder.",
+  "source": "29/06.txt, leçon 3, ligne 265 ; 29/02.txt, leçon 1, encadré",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Les Saxons",
+  "avant": "reçoit le baptême en 785, et les révoltes reprennent.",
+  "apres": "reçoit le baptême en 785, mais les révoltes reprennent en 792.",
+  "raison": "Sept ans séparent les deux faits.",
+  "source": "29/06.txt, leçon 3, ligne 235",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Le regard de l'Église",
+  "avant": "Le concile Vatican II renvoie à cette lettre : « L'Église",
+  "apres": "Le concile Vatican II, qui renvoie à cette lettre, déclare : « L'Église",
+  "raison": "La phrase laissait croire que la citation est tirée de la lettre de Grégoire VII.",
+  "source": "29/04.txt, leçon 1, ligne 67",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Le regard de l'Église",
+  "avant": "Elle reconnaît chez eux la prière, l'aumône, le jeûne et l'attente du jugement.",
+  "apres": "Il note qu'ils vénèrent Jésus comme prophète, sans le reconnaître comme Dieu, qu'ils honorent Marie, qu'ils prient, jeûnent, font l'aumône et attendent le jour du jugement.",
+  "raison": "L'abrégé omettait ce que Nostra aetate dit de Jésus et de Marie, que le cours et le diagramme retiennent tous deux.",
+  "source": "Nostra aetate 3 ; 29/04.txt, leçon 1, lignes 67 et 71",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, L'homme qui reste",
+  "avant": "et que chacune respecte l'autre dans son domaine.</p>",
+  "apres": "et que chacune doit respecter l'autre dans son domaine. La charge des évêques est la plus lourde, ajoute-t-il, car ils rendront compte à Dieu même des rois.</p>",
+  "raison": "Nuance de doctrine perdue : Gélase distingue deux ordres et donne au spirituel une primauté de dignité. L'abrégé voisin ne parle pas de Gélase.",
+  "source": "29/01.txt, leçon 10, encadrés Attention et À retenir",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Un siècle de conquêtes",
+  "avant": "Les sources du temps ne le montrent guère. Un évêque d'Égypte, Jean de Nikiou, parle même d'un joug",
+  "apres": "Les sources du temps ne le montrent guère. En Égypte, la conquête met bien fin aux pressions de l'Empire sur la plupart des chrétiens. Un de leurs évêques, Jean de Nikiou, parle pourtant d'un joug",
+  "raison": "La part de vrai manquait : la conquête a libéré l'Église d'Égypte de la pression impériale. Le témoignage de Jean de Nikiou n'a de poids que si l'on sait qu'il vient de cette Église.",
+  "source": "29/04.txt, leçon 2, ligne 211 ; leçon 3, lignes 270-277 et 309",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, essentiel 5",
+  "avant": "passent sous l'autorité musulmane, souvent par des redditions négociées.",
+  "apres": "passent sous l'autorité musulmane, par des batailles perdues, puis souvent par des redditions négociées.",
+  "raison": "Seul, « redditions négociées » fait oublier la guerre. Le cours donne les deux temps.",
+  "source": "29/04.txt, leçon 2, ligne 177",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, repère 638",
+  "avant": "obtient pour les habitants la vie, les biens et les églises.",
+  "apres": "obtient pour les habitants la vie, les biens et les églises, contre un tribut.",
+  "raison": "Condition de la reddition perdue.",
+  "source": "29/04.txt, leçon 2, ligne 177",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Deux peuples, deux Églises",
+  "avant": "laisse les catholiques libres et écrit que personne n'est contraint de croire malgré lui.",
+  "apres": "laisse les catholiques libres et écrit aux juifs de Gênes que personne n'est contraint de croire malgré lui.",
+  "raison": "La phrase ne vise pas les catholiques : elle est dans une lettre aux juifs de Gênes.",
+  "source": "29/01.txt, leçon 7, ligne 610 (Cassiodore, Variae II, 27)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition Pénitence tarifée",
+  "avant": "se recevait rarement et, dans bien des régions, une seule fois dans la vie",
+  "apres": "se recevait rarement et, dans certaines régions, une seule fois dans la vie",
+  "raison": "Le Catéchisme, cité juste après, dit « dans certaines régions », comme le diagramme.",
+  "source": "Catéchisme de l'Église catholique, n. 1447",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "Des pratiques païennes ont longtemps survécu ailleurs, il est vrai, mais l'Église les combattait.",
+  "apres": "Des pratiques païennes ont longtemps survécu, mais l'Église les combattait.",
+  "raison": "« Ailleurs » est inexact : ces pratiques ont survécu chez les peuples baptisés eux-mêmes. « Il est vrai » revient deux fois dans le corrigé.",
+  "source": "29/02.txt, leçon 1, ligne 25 et encadré Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:29",
+  "ou": "cours 2, leçon 7, La pénitence tarifée",
+  "avant": "n'était accordée que rarement et, dans bien des régions, une seule fois dans la vie",
+  "apres": "n'était accordée que rarement et, dans certaines régions, une seule fois dans la vie",
+  "raison": "Le Catéchisme dit « dans certaines régions ».",
+  "source": "Catéchisme de l'Église catholique, n. 1447",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "La bataille de Poitiers",
+  "avant": "mais la victoire met fin aux expéditions vers le nord",
+  "apres": "mais la victoire met fin aux grandes expéditions vers le nord",
+  "raison": "Les raids continuent après 732, en Provence notamment ; l'étiquette du diagramme dit « les grandes expéditions ». Erreur relevée par le rédacteur, confirmée.",
+  "source": "29/04.txt, leçon 6, lignes 572, 575 et 606",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Les quarante-huit martyrs de Cordoue",
+  "avant": "les uns pour apostasie, parce qu'ils étaient nés d'un parent musulman, les autres pour s'être présentés devant le juge en insultant le Prophète.",
+  "apres": "les uns pour apostasie, parce qu'ils étaient nés d'un père musulman ou avaient quitté l'islam, les autres pour avoir insulté le Prophète, souvent en se présentant d'eux-mêmes devant le juge.",
+  "raison": "C'est le père qui fait l'enfant musulman, et certains étaient des convertis (relevé par le rédacteur, confirmé). De plus, tous ne se sont pas présentés d'eux-mêmes : Parfait a été dénoncé.",
+  "source": "29/04.txt, leçon 7, lignes 646-649",
+  "gravite": "important"
+ }
+]

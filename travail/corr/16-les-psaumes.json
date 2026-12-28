@@ -1,0 +1,231 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Y mettre sa voix » (l. 356)",
+  "avant": "On ouvre l'office un matin de joie et l'on tombe sur le Psaume 88, le plus sombre de tous.",
+  "apres": "On prie les complies, un vendredi, après une journée de joie, et l'on tombe sur le Psaume 88, le plus sombre de tous.",
+  "raison": "L'office actuel ne donne jamais le Psaume 88 le matin. Il est aux complies de chaque vendredi, et une fois sur quatre semaines au milieu du jour.",
+  "source": "Cours 4, leçon 3 (04.txt l. 358) ; index du psautier de la Liturgie des Heures, catholic-resources.org",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Y mettre sa voix » (l. 356)",
+  "avant": "Ce matin-là, il prête sa voix",
+  "apres": "Ce soir-là, il prête sa voix",
+  "raison": "Accord avec la correction précédente.",
+  "source": "même source",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les psaumes qui maudissent » (l. 329)",
+  "avant": "elles lui remettent leur cause, comme le demandait la Loi : {Deutéronome 32:35|",
+  "apres": "elles lui remettent leur cause, car il a dit dans la Loi : {Deutéronome 32:35|",
+  "raison": "Le verset cité est une parole de Dieu sur lui-même (« À moi la vengeance »), dans le cantique de Moïse ; il ne formule pas une demande. Le cours dit seulement « La Loi disait déjà ».",
+  "source": "Deutéronome 32:35 ; cours 3, leçon 14 (03.txt l. 1162)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « La question des justes » (l. 192)",
+  "avant": "Ces psaumes tiennent déjà que l'union avec Dieu est plus forte que la mort.",
+  "apres": "Ces psaumes disent au moins que l'union avec Dieu est plus forte que la mort.",
+  "raison": "La phrase d'avant dit que le sens se discute ; « tiennent déjà » le tranche. Le cours écrit : « Le verset dit au moins que la communion avec Dieu est plus forte que la mort ».",
+  "source": "Cours 4, leçon 13 (04.txt l. 1640)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, question (l. 68)",
+  "avant": "De quoi parlent les deux premiers psaumes et le dernier ? Que dit ce chemin sur la prière ?",
+  "apres": "De quoi parlent les deux premiers psaumes et le dernier ? Comment le livre est-il divisé entre les deux ? Que dit ce chemin sur la prière ?",
+  "raison": "L'objectif et le « Je sais… » portent sur le plan du livre ; la division en cinq livres n'était éprouvée nulle part.",
+  "source": "Leçon 1, objectif 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, corrigé (l. 69)",
+  "avant": "Entre les deux, le lecteur traverse beaucoup de cris.",
+  "apres": "Entre les deux, le Psautier compte cinq livres, comme la Loi de Moïse, et le lecteur y traverse beaucoup de cris.",
+  "raison": "Répond à la question ajoutée.",
+  "source": "Leçon 1, « Cinq livres, une entrée et une fin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2, question (l. 137)",
+  "avant": "Que pouvez-vous lui répondre avec les psaumes ?",
+  "apres": "Que pouvez-vous lui répondre, en suivant avec lui les étapes du Psaume 13 ?",
+  "raison": "L'objectif et le « Je sais suivre une supplication » demandent les étapes ; la question ne les demandait pas.",
+  "source": "Leçon 2, objectif 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2, corrigé (l. 138)",
+  "avant": "On peut lui montrer ensuite que le psaume donne à Dieu des raisons d'agir et finit dans la confiance.",
+  "apres": "On peut relire ensuite le psaume avec lui : il appelle et se plaint, il demande une réponse, il donne à Dieu des raisons d'agir, puis il passe à la confiance et promet de chanter.",
+  "raison": "Répond à la question corrigée.",
+  "source": "Leçon 2, tableau du Psaume 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 3, définition « Titre d'un psaume » (l. 3446)",
+  "avant": "en hébreu, il fait partie du texte et compte comme un verset.</definition>",
+  "apres": "en hébreu, il fait partie du texte et, quand il est assez long, compte comme un verset, parfois deux.</definition>",
+  "raison": "Un titre n'a son propre numéro que s'il est assez long : « Psaume de David. Le Seigneur est mon berger… » est tout entier le verset 1 du Psaume 23 ; de même aux Psaumes 15, 24 et 110.",
+  "source": "Chérubin, Psaumes 15:1, 23:1, 24:1, 110:1 et 51:1-3",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 3, L'essentiel (l. 3491)",
+  "avant": "<li>Le titre d’un psaume est une notice ancienne placée en tête du poème, qui compte comme un verset dans le texte hébreu.</li>",
+  "apres": "<li>Le titre d’un psaume est une notice ancienne placée en tête du poème ; il fait partie du texte hébreu, où il compte comme un verset quand il est assez long.</li>",
+  "raison": "Un titre n'a son propre numéro que s'il est assez long : « Psaume de David. Le Seigneur est mon berger… » est tout entier le verset 1 du Psaume 23 ; de même aux Psaumes 15, 24 et 110.",
+  "source": "Chérubin, Psaumes 15:1, 23:1, 24:1, 110:1 et 51:1-3",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 5, « La numérotation des versets » (l. 3684)",
+  "avant": "Le texte hébreu compte le titre comme un verset, parfois comme deux. Beaucoup",
+  "apres": "Le texte hébreu compte le titre, quand il est assez long, comme un verset, parfois comme deux ; court, il ouvre le verset 1. Beaucoup",
+  "raison": "Un titre n'a son propre numéro que s'il est assez long : « Psaume de David. Le Seigneur est mon berger… » est tout entier le verset 1 du Psaume 23 ; de même aux Psaumes 15, 24 et 110.",
+  "source": "Chérubin, Psaumes 15:1, 23:1, 24:1, 110:1 et 51:1-3",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 5, L'essentiel (l. 3707)",
+  "avant": "<li>Le texte hébreu compte le titre comme un verset, ce qui décale parfois la numérotation des versets d’une Bible à l’autre.</li>",
+  "apres": "<li>Le texte hébreu compte un titre assez long comme un verset, parfois deux, ce qui décale la numérotation des versets d’une Bible à l’autre.</li>",
+  "raison": "Un titre n'a son propre numéro que s'il est assez long : « Psaume de David. Le Seigneur est mon berger… » est tout entier le verset 1 du Psaume 23 ; de même aux Psaumes 15, 24 et 110.",
+  "source": "Chérubin, Psaumes 15:1, 23:1, 24:1, 110:1 et 51:1-3",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 17, « Un Juif qui prie les psaumes » (l. 4786)",
+  "avant": "Jésus a donc chanté avec ses disciples, avant d’entrer dans sa Passion, le Psaume 118",
+  "apres": "Jésus a donc très probablement chanté avec ses disciples, avant d’entrer dans sa Passion, le Psaume 118",
+  "raison": "Les évangiles ne nomment pas le chant ; le cours 4, leçon 11, demande lui-même de dire « très probable » (04.txt l. 1390).",
+  "source": "Matthieu 26:30 ; Marc 14:26 ; cours 4, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 17, À retenir (l. 4820)",
+  "avant": "et il a chanté le Hallel au soir de la Cène.",
+  "apres": "et il a très probablement chanté le Hallel au soir de la Cène.",
+  "raison": "Les évangiles ne nomment pas le chant ; le cours 4, leçon 11, demande lui-même de dire « très probable » (04.txt l. 1390).",
+  "source": "Matthieu 26:30 ; Marc 14:26 ; cours 4, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 17, L'essentiel (l. 4823)",
+  "avant": "et il chanta le Hallel avec ses disciples au soir de la Cène.",
+  "apres": "et il chanta très probablement le Hallel avec ses disciples au soir de la Cène.",
+  "raison": "Les évangiles ne nomment pas le chant ; le cours 4, leçon 11, demande lui-même de dire « très probable » (04.txt l. 1390).",
+  "source": "Matthieu 26:30 ; Marc 14:26 ; cours 4, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 17, corrigé de « La Cène et le Hallel » (l. 4841)",
+  "avant": "Jésus et ses disciples ont donc chanté notamment le Psaume 118.",
+  "apres": "Jésus et ses disciples ont donc très probablement chanté, entre autres, le Psaume 118.",
+  "raison": "Les évangiles ne nomment pas le chant ; le cours 4, leçon 11, demande lui-même de dire « très probable » (04.txt l. 1390).",
+  "source": "Matthieu 26:30 ; Marc 14:26 ; cours 4, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 17, « Un Juif qui prie les psaumes » (l. 4785)",
+  "avant": "les chants des montées accompagnaient ces pèlerinages.",
+  "apres": "les chants des montées accompagnaient très probablement ces pèlerinages.",
+  "raison": "Le cours 4, leçon 10, demande de ne pas donner cette explication du titre pour certaine.",
+  "source": "Cours 4, leçon 10, Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 18, carte « Par le sens plénier » (l. 4913)",
+  "avant": "Un psaume peut dire plus que ce que son auteur humain voyait clairement, parce que Dieu, auteur de l’Écriture, y mettait un sens que la venue du Christ révèle. C’est le sens plénier.",
+  "apres": "Un psaume peut dire plus que ce que son auteur humain a clairement exprimé, parce que Dieu, auteur de l’Écriture, y mettait un sens que la venue du Christ révèle. Des théologiens l’appellent le sens plénier.",
+  "raison": "Dans la formule du document romain de 1993, l'auteur humain n'a pas « clairement exprimé » ce sens ; ce qu'il en voyait n'est pas dit. Les cours 2 (leçon 7, texte) et 8 suivent déjà cette formule, comme l'audio une fois corrigé.",
+  "source": "Commission biblique pontificale, 1993, II, B, 3, d'après le cours 8 (08.txt l. 1586) et le cours 2 (02.txt l. 607)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 2, leçon 7, définition (l. 1862) et mot clé (l. 1879) « Sens plénier »",
+  "avant": "que l’auteur humain entrevoyait sans le saisir tout entier.",
+  "apres": "mais que l’auteur humain n’a pas clairement exprimé.",
+  "raison": "Dans la formule du document romain de 1993, l'auteur humain n'a pas « clairement exprimé » ce sens ; ce qu'il en voyait n'est pas dit. Les cours 2 (leçon 7, texte) et 8 suivent déjà cette formule, comme l'audio une fois corrigé. La même leçon dit d'ailleurs « n'a pas clairement exprimé » deux lignes plus haut.",
+  "source": "Commission biblique pontificale, 1993, II, B, 3, d'après le cours 8 (08.txt l. 1586) et le cours 2 (02.txt l. 607)",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 19, exemple (l. 4992)",
+  "avant": "Un moine qui dit le Psaume 88 dans la joie d’un matin de Pâques prête sa voix à tous ceux qui, ce jour-là, sont dans la nuit.",
+  "apres": "Celui qui dit le Psaume 88 aux complies du vendredi, au soir d’une journée heureuse, prête sa voix à tous ceux qui, ce jour-là, sont dans la nuit.",
+  "raison": "Le Psaume 88 ne se dit pas le matin de Pâques, ni dans l'office actuel (complies du vendredi), ni dans la Règle de saint Benoît (laudes du jeudi).",
+  "source": "Cours 4, leçon 3 (04.txt l. 358) ; index du psautier, catholic-resources.org ; Règle de saint Benoît 13 (de mémoire)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 6, L'essentiel",
+  "avant": "Le second membre reprend, oppose ou complète le premier",
+  "apres": "Le second membre reprend le premier, s’y oppose ou le complète",
+  "raison": "Faute de langue : un membre s'oppose à l'autre, il ne « l'oppose » pas.",
+  "source": "Audio de la paire, qui dit « s'y oppose »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication du parallélisme",
+  "avant": "la seconde reprend la première, l’oppose ou la complète",
+  "apres": "la seconde reprend la première, s’y oppose ou la complète",
+  "raison": "Faute de langue : « l'oppose » n'a pas ce sens. L'audio dit bien « s'y oppose ».",
+  "source": "Audio de la paire ; cours 3, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "le Christ et les psaumes",
+  "avant": "Et ses apôtres, éclairés par sa résurrection",
+  "apres": "Et ses Apôtres, éclairés par sa résurrection",
+  "raison": "Ce sont les Douze ; règle des mots écrits comme dans la Chérubin. Cela ne s'entend pas.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "après Luc 24:44",
+  "avant": "Les apôtres ont alors annoncé le Christ avec les psaumes",
+  "apres": "Les Apôtres ont alors annoncé le Christ avec les psaumes",
+  "raison": "Ce sont les Douze ; règle des mots écrits comme dans la Chérubin. Cela ne s'entend pas.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "conclusion",
+  "avant": "et les apôtres y ont reconnu son visage",
+  "apres": "et les Apôtres y ont reconnu son visage",
+  "raison": "Ce sont les Douze ; règle des mots écrits comme dans la Chérubin. Cela ne s'entend pas.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ }
+]

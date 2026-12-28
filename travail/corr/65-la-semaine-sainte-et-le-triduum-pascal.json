@@ -1,0 +1,245 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La lumière », procession du cierge",
+  "avant": "Le peuple entre derrière lui dans l'église obscure, comme Israël suivait {Exode 13:21|la nuit dans une colonne de feu}.",
+  "apres": "Le peuple entre derrière lui dans l'église obscure. Au désert, le Seigneur marchait de même devant Israël, {Exode 13:21|la nuit dans une colonne de feu}.",
+  "raison": "La phrase met Israël dans la colonne de feu, ou lui fait « suivre la nuit ». Dans l'Exode, c'est le Seigneur qui marche devant, dans la colonne.",
+  "source": "Exode 13:21 ; cours 7, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « De la table au jardin »",
+  "avant": "Pendant ce temps, on dépouille l'autel de ses nappes, et l'on retire les croix de l'église ou on les voile.",
+  "apres": "Après la messe, on dépouille l'autel de ses nappes, et l'on retire les croix de l'église ou on les voile.",
+  "raison": "Le dépouillement vient après la messe et la procession au reposoir, et non pendant celle-ci.",
+  "source": "Cours 6, leçon 5, « L'autel mis à nu » (Paschalis sollemnitatis 57)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Pour vivre ce jour »",
+  "avant": "Si vous ne pouvez aller qu'à un office, choisissez celui-là.",
+  "apres": "Si vous ne pouvez faire qu'une chose ce jour-là, choisissez la célébration de la Passion.",
+  "raison": "Lu seul, le conseil place le Vendredi saint au-dessus de la Vigile, que la leçon 6 et le dernier exercice du bilan appellent le sommet.",
+  "source": "Bilan, exercice 3 ; cours 7, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé « Regarder une icône »",
+  "avant": "L'icône montre que le salut de la Croix atteint aussi ceux qui ont vécu avant Jésus.",
+  "apres": "L'icône montre que le salut de la Croix atteint aussi les justes qui ont vécu avant Jésus.",
+  "raison": "Sans « les justes », la phrase étend à tous les morts d'avant le Christ ce que l'Église dit des justes, juste après avoir mis en garde contre cette confusion.",
+  "source": "Catéchisme 633 ; abrégé 50, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le jour de Pâques »",
+  "avant": "Les vêpres du soir ferment le Triduum, et cinquante jours de fête commencent.",
+  "apres": "Les vêpres du soir ferment le Triduum. La fête, commencée dans la nuit, dure cinquante jours, jusqu'à la Pentecôte.",
+  "raison": "Les cinquante jours comptent le dimanche de Pâques lui-même ; ils ne commencent pas après ses vêpres.",
+  "source": "Normes universelles de l'année liturgique 22 ; diagramme, « Pâques »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Venez, adorons »",
+  "avant": "« Voici le bois de la Croix, auquel a été suspendu le salut du monde. »",
+  "apres": "« Voici le bois de la Croix, qui a porté le salut du monde. »",
+  "raison": "L'abrégé donne les paroles chantées à l'église : ce sont celles du missel français. L'autre formule est une traduction littérale du latin.",
+  "source": "Cours 6, leçon 9, ouverture ; livret du Triduum, paroisse Saint-Émilien de Valence, 2023",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les trois jours qui suivent »",
+  "avant": "En face, la première lecture fait parler un mystérieux Serviteur de Dieu, que le livre d'Isaïe montre éprouvé et rejeté : {Isaïe 50:6|J’ai livré mon dos à ceux qui me frappaient}.",
+  "apres": "En face, la première lecture fait entendre les chants d'Isaïe sur un mystérieux Serviteur de Dieu, choisi, puis éprouvé et rejeté. Le mercredi, il dit lui-même : {Isaïe 50:6|J’ai livré mon dos à ceux qui me frappaient}.",
+  "raison": "Le lundi, c'est Dieu qui parle de son Serviteur, choisi et soutenu (Isaïe 42) ; il n'y est pas rejeté. Le verset cité est celui du mercredi.",
+  "source": "Isaïe 42:1 ; cours 5, leçon 5 ; diagramme, chants du Serviteur",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un jour auprès du tombeau »",
+  "avant": "Le baptême attend la nuit.",
+  "apres": "Le baptême attend la nuit, sauf danger de mort.",
+  "raison": "Un lecteur ne doit pas croire qu'on refuserait le baptême à un mourant.",
+  "source": "Cours 5, leçon 5, corrigé (ligne 481) ; canons 865 § 2 et 867 § 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Descendu aux enfers »",
+  "avant": "Pendant que son corps est au tombeau, le Christ descend chez les morts délivrer ces justes.",
+  "apres": "Pendant que son corps est au tombeau, le Christ descend, en son âme, chez les morts délivrer ces justes.",
+  "raison": "Dit comment le Christ descend alors que son corps reste au tombeau ; même précision que l'abrégé 50.",
+  "source": "Catéchisme 632 et 637 ; abrégé 50, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « L'eau et la table »",
+  "avant": "Des adultes, préparés souvent pendant des années, renoncent au mal, disent leur foi et sont baptisés.",
+  "apres": "S'il y a des adultes à baptiser, préparés souvent pendant deux ans, ils renoncent au mal, disent leur foi et reçoivent le baptême.",
+  "raison": "Toutes les Vigiles n'ont pas de baptême d'adulte, et « des années » grossit la durée donnée par le cours.",
+  "source": "Cours 7, leçons 9 et 10 (ligne 839)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel, dernier point",
+  "avant": "<li>Des adultes reçoivent le baptême, la confirmation et l'eucharistie, et tous renouvellent",
+  "apres": "<li>Des adultes y reçoivent souvent le baptême, la confirmation et l'eucharistie, et tous renouvellent",
+  "raison": "Même raison.",
+  "source": "Cours 7, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La lumière »",
+  "avant": "« Ô heureuse faute, qui a mérité un tel Rédempteur ! »",
+  "apres": "« Ô heureuse faute, qui a mérité un tel et si grand Rédempteur ! »",
+  "raison": "La citation du chant est écourtée sans le dire (talem ac tantum).",
+  "source": "Cours 7, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Venez, adorons »",
+  "avant": "Une croix de bois ordinaire convient donc aussi bien qu'une relique.",
+  "apres": "Une croix de bois ordinaire suffit : il n'est pas besoin d'une relique.",
+  "raison": "Deux « donc » de suite ; et le cours dit seulement qu'une croix ordinaire est le signe du Christ, sans la mettre à égalité avec la relique.",
+  "source": "Cours 6, leçon 9, « Attention » et « Adorer la Croix ? »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice « Compter »",
+  "avant": "puis dites à quel jour du Triduum appartiennent la messe du jeudi soir, la célébration du vendredi après-midi et la messe du dimanche de Pâques.",
+  "apres": "puis dites ce qui appartient à la Semaine sainte, au Triduum ou aux deux : la messe chrismale du jeudi matin, la messe du jeudi soir, la célébration du vendredi, la messe du dimanche de Pâques.",
+  "raison": "L'exercice doit éprouver l'objectif « distinguer la Semaine sainte et le Triduum », et la question ne nommait pas la Semaine sainte.",
+  "source": "CONSIGNE.md, objectifs et exercices",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé « Compter »",
+  "avant": "<p>La messe du jeudi soir et la célébration du vendredi sont donc du même jour, le premier. La messe de Pâques est du troisième. La messe chrismale du jeudi matin, elle, reste en dehors : elle appartient encore au Carême.</p>",
+  "apres": "<p>La messe du jeudi soir et la célébration du vendredi sont des deux, et tombent le même jour du Triduum, le premier. La messe chrismale est de la Semaine sainte, encore en Carême. La messe de Pâques est du Triduum, au troisième jour, quand la Semaine sainte est finie.</p>",
+  "raison": "Répond à la question complétée.",
+  "source": "Cours 5, leçon 1 ; cours 6, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice « Comprendre un jeûne »",
+  "avant": "« Le Vendredi saint, vous vous punissez parce que Jésus est mort ? » Que lui répondez-vous ?",
+  "apres": "« Le Vendredi saint, vous vous punissez parce que Jésus est mort ? » Que lui répondez-vous ? Que demande ce jeûne, et à qui ?",
+  "raison": "Le « Je sais… » promet de dire « à quoi il engage » : la question ne le demandait pas.",
+  "source": "CONSIGNE.md, objectifs et exercices",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé « Comprendre un jeûne »",
+  "avant": "Ce jeûne prépare aussi la joie de Pâques. Il oblige selon l'âge, et la maladie en dispense.",
+  "apres": "Ce jeûne prépare aussi la joie de Pâques.</p><p>Il demande un seul repas complet, de dix-huit à cinquante-neuf ans, et de ne pas manger de viande, dès quatorze ans. La maladie en dispense.",
+  "raison": "Le corrigé ne disait pas ce que le jeûne demande.",
+  "source": "Cours 4, leçon 5 (canon 1252)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice « Choisir l'huile »",
+  "avant": "pour un jeune qui est confirmé ? Si un prêtre",
+  "apres": "pour un jeune qui est confirmé ? À quelle messe ces huiles sont-elles bénites, et par qui ? Si un prêtre",
+  "raison": "L'objectif porte aussi sur la messe chrismale, que la question ne nommait pas.",
+  "source": "CONSIGNE.md, objectifs et exercices",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé « Choisir l'huile »",
+  "avant": "le saint chrême pour le troisième. Le prêtre peut bénir de l'huile pour l'adulte qu'il prépare. Il peut aussi bénir celle des malades en cas de nécessité, au cours du sacrement. Il ne peut jamais consacrer le chrême : il vient de l'évêque seul, et relie à lui tous les baptisés et les confirmés du diocèse.",
+  "apres": "le saint chrême pour le troisième. L'évêque les bénit ou les consacre à la messe chrismale, entouré de ses prêtres. Un prêtre peut bénir de l'huile pour l'adulte qu'il prépare. Il peut aussi bénir celle des malades en cas de nécessité, au cours du sacrement. Il ne peut jamais consacrer le chrême, qui vient de l'évêque seul et relie à lui les baptisés et les confirmés du diocèse.",
+  "raison": "Répond à la question complétée, et lève l'équivoque de « il vient de l'évêque », qui semblait désigner le prêtre.",
+  "source": "Cours 5, leçons 6 à 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice « Entendre une prière »",
+  "avant": "Que pouvez-vous lui répondre, sans rien cacher ?",
+  "apres": "Que pouvez-vous lui répondre, franchement ? Dites-lui aussi pour qui d'autre l'Église prie ce jour-là.",
+  "raison": "L'objectif et le « Je sais… » portent sur toute la grande prière universelle. Et « sans rien cacher » promettait plus que le corrigé, qui ne parle pas de l'oraison de 2008.",
+  "source": "CONSIGNE.md ; cours 6, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé « Entendre une prière »",
+  "avant": "<p>On ajoute que l'Église refuse d'imputer au peuple juif la mort de Jésus.</p>",
+  "apres": "<p>On ajoute que l'Église refuse d'imputer au peuple juif la mort de Jésus, et que cette intention est l'une de dix : l'Église prie ce jour-là pour elle-même, pour les autres chrétiens, pour ceux qui croient autrement ou ne croient pas, pour les gouvernants et pour ceux qui souffrent.</p>",
+  "raison": "Répond à la question complétée.",
+  "source": "Cours 6, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice « Habiter une attente »",
+  "avant": "Comment le Samedi saint peut-il vous aider à lui parler ?",
+  "apres": "Comment le Samedi saint peut-il vous aider à lui parler, et que pourriez-vous faire avec elle ce jour-là ?",
+  "raison": "Le « Je sais… » porte sur la façon de prier ce jour-là ; l'exercice ne faisait que parler à quelqu'un.",
+  "source": "CONSIGNE.md, objectifs et exercices",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé « Habiter une attente »",
+  "avant": "On ne lui promet pas une réponse rapide.</p>",
+  "apres": "On ne lui promet pas une réponse rapide. On peut lui proposer de venir ensemble à l'office du matin, ou de rester un moment devant une image du Christ au tombeau.</p>",
+  "raison": "Répond à la question complétée.",
+  "source": "Cours 6, leçon 12 (Paschalis sollemnitatis 73-74)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication des lundi, mardi, mercredi",
+  "avant": "On n’y célèbre ni baptême ni confirmation, parce que la nuit de Pâques approche",
+  "apres": "Il ne convient pas d’y célébrer de baptême ni de confirmation, parce que la nuit de Pâques approche",
+  "raison": "La lettre parle d'une convenance, non d'une interdiction.",
+  "source": "Paschalis sollemnitatis 27 ; cours 5, leçon 5 (lignes 415 et 481)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication de la Vigile pascale",
+  "avant": "la Tradition apostolique décrit une veille qui s’achève par des baptêmes.",
+  "apres": "la Tradition apostolique décrit une veille qui s’achève par des baptêmes, souvent comprise comme celle de Pâques, sans que le texte le dise.",
+  "raison": "Donnée comme preuve de l'ancienneté de la Vigile, la phrase laisse croire que le texte nomme la nuit de Pâques.",
+  "source": "Cours 7, leçon 2 (ligne 125)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:65",
+  "ou": "cours 5, leçon 5, partie I, « Vérifiez »",
+  "avant": "Pourquoi ne célèbre-t-on ni baptême ni confirmation du lundi au jeudi de la Semaine sainte ?",
+  "apres": "Pourquoi ne convient-il pas de célébrer de baptême ni de confirmation du lundi au jeudi de la Semaine sainte ?",
+  "raison": "Même raison que dans le diagramme ; la réponse et le corrigé de la leçon le disent déjà bien.",
+  "source": "Paschalis sollemnitatis 27 ; cours 5, leçon 5 (lignes 415 et 481)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:65",
+  "ou": "cours 7, leçon 2, L'essentiel",
+  "avant": "liée au baptême, et la Tradition apostolique décrit une veille qui s’achève par des baptêmes.</li>",
+  "apres": "liée au baptême, et la Tradition apostolique décrit une veille, souvent comprise comme celle de Pâques, qui s’achève par des baptêmes.</li>",
+  "raison": "L'essentiel perd la réserve que donne la leçon.",
+  "source": "Cours 7, leçon 2 (ligne 125)",
+  "gravite": "léger"
+ }
+]

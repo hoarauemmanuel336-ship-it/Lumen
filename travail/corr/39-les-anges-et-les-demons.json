@@ -1,0 +1,210 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La médecine d'abord », encadré de 1976 (l. 404)",
+  "avant": "<exemple><p>En 1976, une étudiante allemande, soignée depuis des années pour une épilepsie et une dépression, est morte, dénutrie, après des mois d'exorcismes. Elle n'avait plus de suivi médical dans les derniers temps. Ses parents et deux prêtres ont été condamnés pour homicide par négligence. Le rituel actuel, publié en 1999, insiste sur la consultation des médecins et sur la prudence.</p></exemple>\n",
+  "apres": "",
+  "raison": "Le cas n'est pas nécessaire ici : la règle du n. 1673 et l'exercice 2 suffisent. L'année, le pays et l'état de la jeune femme suffisent à la retrouver, et la recherche mène à des images et à des enregistrements que l'abrégé voulait éviter. La leçon qu'il porte est gardée en une phrase (correction suivante), le rituel de 1999 dans le paragraphe sur l'exorciste.",
+  "source": "cours 7, leçon 8 (07.txt, l. 816-817 et 868), où le cas est raconté et commenté ; le diagramme ne le mentionne pas",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La médecine d'abord », dernier paragraphe (l. 403)",
+  "avant": "L'exorciste ne pose pas de diagnostic médical et n'arrête aucun traitement. L'exorcisme ne remplace jamais le soin.</p>",
+  "apres": "L'exorciste ne pose pas de diagnostic médical et n'arrête aucun traitement. L'exorcisme ne remplace jamais le soin. L'oublier a déjà coûté la vie à une jeune femme malade, qu'on exorcisait sans plus la faire suivre par un médecin ; ses parents et deux prêtres ont été condamnés.</p>",
+  "raison": "Garde la vérité du cas, faute des proches et des prêtres comprise, sans les détails qui permettent de le retrouver ni ceux qui effraient. À poser avec la suppression de l'encadré.",
+  "source": "cours 7, leçon 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La médecine d'abord », paragraphe sur l'exorciste (l. 402)",
+  "avant": "L'exorciste travaille donc avec des médecins et des psychiatres. Le rituel de l'Église lui donne des signes à examiner, comme parler vraiment une langue jamais apprise, connaître des choses lointaines ou cachées, montrer une force sans rapport avec son âge ou son état, ou réagir avec une aversion violente à tout ce qui est sacré. Chacun peut avoir une autre explication, et aucun ne suffit seul.",
+  "apres": "L'exorciste travaille donc avec des médecins et des psychiatres, comme le demande le rituel publié en 1999. Le rituel lui donne aussi des signes à examiner. Chacun peut avoir une autre explication, et aucun ne suffit seul. Ces signes sont faits pour lui : personne ne doit se juger soi-même, ni juger un proche, d'après une liste.",
+  "raison": "Le paragraphe précédent dit qu'une personne fragile peut produire les signes par suggestion ; les énumérer juste après lui en donne la liste, et tente une famille de faire l'examen elle-même. Le détail reste dans le cours, où une leçon entière l'accompagne.",
+  "source": "cours 7, leçon 7 (aucun signe ne suffit seul) et leçon 8 (suggestion ; consultation des médecins, rituel de 1999)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2 « Protéger quelqu'un »",
+  "avant": "Si les troubles persistent avec les signes que retient le rituel, il l'adressera à l'exorciste du diocèse, qui travaillera avec les médecins, sans interrompre les soins.",
+  "apres": "Si des troubles inhabituels persistent, il saura s'adresser à l'exorciste du diocèse, qui travaillera avec les médecins, sans interrompre les soins.",
+  "raison": "Même raison : la famille n'a pas à guetter les signes. La phrase s'accorde avec la liste « Devant une personne qui se croit possédée ».",
+  "source": "cours 7, leçon 8 ; abrégé, l. 421",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Si cela vous touche de près » (l. 389)",
+  "avant": "Si vous pensez à mourir, ou si quelqu'un est en danger, appelez les urgences de votre pays ; en France, le 3114 répond jour et nuit.",
+  "apres": "Si vous pensez à mourir, parlez-en maintenant à un proche, à un médecin ou à une ligne d'écoute (en France, le 3114, jour et nuit). Si vous ou quelqu'un d'autre êtes en danger, appelez les urgences de votre pays.",
+  "raison": "Le 3114 est le numéro national de prévention du suicide, non un numéro d'urgence générale ; la phrase le donnait pour les deux cas. Même forme que dans l'abrégé 86.",
+  "source": "abrégé 86-le-cinquieme-commandement, l. 231",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Une chose rare » (l. 395)",
+  "avant": "Ce classement vient de l'expérience des pasteurs. L'Église ne l'a pas défini.</p>",
+  "apres": "Ce classement vient de l'expérience des pasteurs. L'Église ne l'a pas défini. Des pensées violentes qui reviennent sans cesse se rencontrent aussi dans des troubles bien connus, qu'il faut examiner et soigner d'abord.</p>",
+  "raison": "« Des assauts violents sur l'imagination » décrit mot pour mot ce que vit une personne atteinte d'un trouble obsessionnel ou de scrupules. Le cours avertit que lui laisser croire au démon aggrave son angoisse ; l'avertissement s'était perdu.",
+  "source": "cours 7, leçon 5 (encadrés et essentiel)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La médecine d'abord » (l. 401)",
+  "avant": "Une épilepsie, une psychose, un trouble dissociatif,",
+  "apres": "Une épilepsie, une psychose, qui fait perdre le contact avec la réalité, un trouble dissociatif,",
+  "raison": "Terme médical employé sans explication, alors que le suivant est expliqué.",
+  "source": "CONSIGNE.md, « Chaque terme technique est défini là où il paraît »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1 « Comprendre la limite », corrigé",
+  "avant": "<corrige><p>Non, elle n'a pas à s'en confesser comme d'un péché. Pendant les crises, le démon se servait de son corps ; il ne pouvait pas vouloir à sa place.",
+  "apres": "<corrige><p>Non, elle n'a pas à s'en confesser comme d'un péché. Dans une possession, le démon s'empare par moments du corps, et il ne peut pas atteindre la liberté de l'âme. Il ne pouvait donc pas vouloir à la place de cette femme.",
+  "raison": "L'exercice porte le « Je sais dire ce qu'est une possession, et ce qu'elle ne peut pas atteindre » : le corrigé doit le dire.",
+  "source": "cours 7, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les noms de l'ennemi », carte Satan (l. 265)",
+  "avant": "Il accuse l'homme devant Dieu. Le Christ et l'Esprit Saint sont ses défenseurs.",
+  "apres": "Il accuse l'homme devant Dieu. Le Christ et l'Esprit Saint, eux, défendent l'homme.",
+  "raison": "Contresens possible : « ses défenseurs » peut se lire comme les défenseurs de Satan, sujet de la phrase précédente.",
+  "source": "cours 5, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les noms de l'ennemi », carte Le diable (l. 266)",
+  "avant": "Il dresse l'homme contre Dieu et les hommes entre eux. Le Christ rassemble. C'est le même ange que Satan.",
+  "apres": "C'est le même ange que Satan. Il dresse l'homme contre Dieu et les hommes entre eux, alors que le Christ les rassemble.",
+  "raison": "« C'est le même ange que Satan » suivait « Le Christ rassemble » : à la lettre, la phrase désignait le Christ.",
+  "source": "cours 5, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un choix sans retour » (l. 258)",
+  "avant": "<p>Nous changeons d'avis parce que nous découvrons peu à peu ce que nos choix contenaient. L'ange, lui, voit d'un seul regard",
+  "apres": "<p>L'Église enseigne que ce choix est irrévocable. Saint Thomas en donne la raison. Nous changeons d'avis parce que nous découvrons peu à peu ce que nos choix contenaient. L'ange, lui, voit d'un seul regard",
+  "raison": "Deux degrés confondus : le caractère définitif est enseigné, l'explication par la connaissance de l'ange est celle de saint Thomas. Le concile du Latran ne dit pas pourquoi le choix est irrévocable.",
+  "source": "CEC 392-393 ; cours 1, leçon 9 (encadré) ; cours 5, leçon 5 (05.txt, l. 451)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2 « Foi ou opinion ? », question",
+  "avant": "Qu'est-ce qui est de foi, et qu'est-ce qui ne l'est pas ?",
+  "apres": "Qu'est-ce qui est de foi, et qu'est-ce qui ne l'est pas ? Quel fut, selon la tradition, le premier péché du diable ?",
+  "raison": "Le « Je sais dire en quoi consiste leur péché » renvoie à cet exercice, qui ne l'éprouvait pas.",
+  "source": "objectif 2 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2 « Foi ou opinion ? », corrigé",
+  "avant": "Il faut donc dire « certains théologiens ont pensé que… ».</p>",
+  "apres": "Il faut donc dire « certains théologiens ont pensé que… ». Quant au premier péché, la tradition y voit l'orgueil : le diable a voulu être heureux par lui-même, sans rien recevoir de Dieu.</p>",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "cours 5, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Une vérité de foi » (l. des sadducéens)",
+  "avant": "ne croyaient ni à la résurrection ni aux esprits.",
+  "apres": "ne croyaient ni à la résurrection, ni aux anges, ni aux esprits.",
+  "raison": "La phrase illustre « D'autres ont nié les anges » et oublie justement les anges.",
+  "source": "Actes 23:8 ; cours 1, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1 « Répondre avec douceur »",
+  "avant": "son fils reste lui-même, et l'Église attend la résurrection des corps. C'est lui qu'elle espère revoir.",
+  "apres": "son fils reste lui-même, appelé à ressusciter, et c'est lui qu'elle peut espérer revoir.",
+  "raison": "« Elle » désignait l'Église et non la mère.",
+  "source": "cours 1, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Trois noms »",
+  "avant": "Uriel et bien d'autres viennent d'apocryphes,",
+  "apres": "Uriel, que certaines Églises d'Orient honorent dans leur tradition, et bien d'autres viennent d'apocryphes,",
+  "raison": "Nuance du cours perdue : la règle étudiée est celle de l'Église latine.",
+  "source": "cours 3, leçon 16 (03.txt, l. 1640)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Y croire et le prier », tableau, première ligne",
+  "avant": "Dieu l'a révélé : le nier, c'est rejeter la foi.",
+  "apres": "Dieu l'a révélé : le nier, c'est refuser une vérité de la foi.",
+  "raison": "Trop fort tel quel : qui nie ce point refuse une vérité révélée, il ne rejette pas par là toute la foi, et le lecteur qui doute n'est pas dans ce cas.",
+  "source": "CEC 328 ; cours 4, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 « Où était-il ? »",
+  "avant": "L'Église prie pour que les anges accompagnent les mourants jusqu'à Dieu.",
+  "apres": "Aux funérailles, l'Église demande aux anges de conduire le défunt au paradis, et l'on peut faire cette prière pour lui.",
+  "raison": "Le frère est mort : la prière des funérailles répond à cette peine mieux que celle des mourants.",
+  "source": "CEC 335 (In paradisum) ; cours 3, leçon 14 ; cours 4, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Ni l'ignorer, ni lui donner trop de place » (l. 341)",
+  "avant": "Il n'a pas à chercher un « désenvoûteur ».",
+  "apres": "Qu'il n'aille surtout pas voir un « désenvoûteur » : ce serait revenir à la magie.",
+  "raison": "Mise en garde affaiblie par rapport au cours, et sans sa raison.",
+  "source": "cours 6, leçon 12 (06.txt, l. 1341) ; CEC 2117",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Qui peut faire quoi » (l. 415)",
+  "avant": "mais délivre-nous du Mal.} On peut aussi",
+  "apres": "mais délivre-nous du Mal.} Le « Mal » désigne ici une personne, Satan (<i>Catéchisme</i>, n. 2851). On peut aussi",
+  "raison": "Sans cette précision, le lecteur ne voit pas pourquoi ce verset est le modèle de la prière de délivrance, ni ce que veut dire le corrigé « Deux amis » de la leçon 5 (« ni la fin du Notre Père »).",
+  "source": "CEC 2851 ; cours 6, leçon 11 ; cours 7, leçon 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3 « Rassurer un ami », premier paragraphe",
+  "avant": "que ce jeu n'est pas anodin, qu'il vaut mieux l'arrêter pour de bon et en parler à un prêtre, qui pourra le confesser.",
+  "apres": "que ce jeu n'est pas anodin, que l'Église demande de ne pas y toucher, et qu'il peut en parler à un prêtre et se confesser.",
+  "raison": "« Il vaut mieux » fait un conseil de ce que l'Église demande : le spiritisme est à rejeter.",
+  "source": "CEC 2116-2117 ; cours 6, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3 « Rassurer un ami », fin",
+  "avant": "S'il parle de se faire du mal, vous restez avec lui et vous appelez les urgences.",
+  "apres": "S'il parle de se faire du mal, vous restez en contact avec lui, vous prévenez quelqu'un près de lui et vous appelez les urgences.",
+  "raison": "L'ami écrit de loin, la nuit : « rester avec lui » ne dit pas quoi faire.",
+  "source": "l'énoncé de l'exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:39",
+  "ou": "cours 2, leçon 10 « Les Vertus », texte et vérification (02.txt, l. 885 et 890)",
+  "avant": "les miracles de Jésus, ses « actes de puissance »",
+  "apres": "les miracles de Jésus, mot à mot ses actes de puissance",
+  "raison": "Entre guillemets, suivie dans la vérification de deux références, la formule passe pour une citation ; la Chérubin dit « miracles » aux deux endroits.",
+  "source": "Matthieu 11:20-21 et Actes 2:22 (Chérubin)",
+  "gravite": "léger",
+  "n": 2
+ }
+]

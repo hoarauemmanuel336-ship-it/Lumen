@@ -1,0 +1,173 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Si l'enfer vous fait peur », troisième point",
+  "avant": "Aucun péché n'est plus grand que son pardon, et ce pardon se reçoit dans la confession.",
+  "apres": "Aucun péché n'est plus grand que son pardon, et ce pardon se reçoit dans la confession. Le péché contre l'Esprit, que Jésus dit impardonnable, consiste à refuser ce pardon (n. 1864). Celui qui craint de l'avoir commis et demande pardon ne le refuse pas.",
+  "raison": "La leçon 3 cite « cela ne lui sera pardonné ni en ce monde ni dans le monde à venir » sans dire ce qu'est ce péché. C'est la parole qui tourmente le plus un lecteur angoissé, et la section qui lui est destinée affirme sans l'expliquer qu'aucun péché n'est trop grand.",
+  "source": "Cours 2, leçon 2 (02.txt, l. 128) ; Catéchisme 1864 ; accord avec l'abrégé 83, leçon « Le pardon que l'on refuse »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau des textes, Matthieu 12:32",
+  "avant": "<td>Jésus dit du péché contre l'Esprit : ",
+  "apres": "<td>Jésus dit du péché contre l'Esprit, qui refuse le pardon offert par Dieu : ",
+  "raison": "Terme employé sans être expliqué, à côté d'une parole redoutable.",
+  "source": "Cours 2, leçon 2 (02.txt, l. 128)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Espérer n'est pas savoir »",
+  "avant": "Interrogé sur le nombre des sauvés, Jésus ne donne pas de chiffre : {Luc 13:24|Efforcez-vous d’entrer par la porte étroite}.",
+  "apres": "Interrogé sur le nombre des sauvés, Jésus ne donne pas de chiffre, et il avertit : {Luc 13:24|Efforcez-vous d’entrer par la porte étroite ; car beaucoup, je vous le dis, chercheront à entrer et ne le pourront pas.}",
+  "raison": "Le verset est coupé avant la phrase même sur laquelle s'appuient les critiques de Balthasar. Tel quel, il semble leur donner tort, et le débat n'est plus présenté avec justice.",
+  "source": "Cours 3, leçon 9 (03.txt, l. 753), qui le cite en entier ; Luc 13:23-28",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, enfants morts sans baptême, après la citation du n. 1257",
+  "avant": "mais il n'est pas lui-même lié à ses sacrements » (n. 1257).</p>",
+  "apres": "mais il n'est pas lui-même lié à ses sacrements » (n. 1257). L'Église enseigne que le péché originel, à lui seul, prive de la vision de Dieu. Elle n'enseigne pas que ces enfants meurent sans que Dieu leur ait donné sa grâce.</p>",
+  "raison": "C'est le pivot du cours : il explique pourquoi l'espérance ne contredit pas la foi. Sans lui, le lecteur croit que l'Église a changé de doctrine, ou que l'espérance n'est qu'un sentiment.",
+  "source": "Cours 4, leçon 7 (04.txt, tableau et « Le pivot du tableau », l. 607 et suivantes)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, enfants morts sans baptême, 2007",
+  "avant": "En 2007, la Commission théologique internationale, qui aide le Saint-Siège, a vu des raisons sérieuses d'espérer que ces enfants sont sauvés et voient Dieu.",
+  "apres": "En 2007, la Commission théologique internationale, un groupe de théologiens qui aide le Saint-Siège, a donné, avec l'accord du pape Benoît XVI, des raisons sérieuses d'espérer que ces enfants sont sauvés et voient Dieu. Son texte n'est pas un acte du Magistère.",
+  "raison": "Degré d'autorité : le lecteur prend ce document pour un enseignement de l'Église au même rang que le Catéchisme.",
+  "source": "Cours 4, leçon 8 (04.txt, définition de la Commission) ; accord avec les abrégés 26 et 68",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, enfants morts sans baptême, funérailles",
+  "avant": "Depuis 1969, elle a des funérailles pour ces enfants, quand leurs parents voulaient les faire baptiser.",
+  "apres": "Depuis 1969, elle a des funérailles pour ces enfants, quand leurs parents voulaient les faire baptiser et que l'évêque le permet.",
+  "raison": "Condition perdue ; l'abrégé 68 la donne.",
+  "source": "Cours 4, leçon 8 (04.txt, l. 693) ; Code de droit canonique, canon 1183, § 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Dieu ne le veut pour personne »",
+  "avant": "Dieu sait qui se perdra, mais savoir n'est pas causer :",
+  "apres": "Dieu connaît d'avance nos choix, mais savoir n'est pas causer :",
+  "raison": "« Dieu sait qui se perdra » suppose que des hommes se perdent, alors que la leçon 6 range cette affirmation parmi les points non définis.",
+  "source": "Cours 3, leçon 7 (03.txt, l. 571) et leçon 9 (tableau des statuts)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3",
+  "avant": "Dieu voit nos actes libres sans les produire.",
+  "apres": "Dieu voit nos actes libres sans les forcer, et le mal ne vient pas de lui.",
+  "raison": "« Sans les produire » est faux pour les actes bons : Dieu les opère en nous et avec nous. C'est même ce qu'enseigne le concile d'Orange, cité dans la leçon.",
+  "source": "Cours 3, leçon 7 (03.txt, l. 571 : « sans les pousser » ; l. 576 et 602, Philippiens 2:13) ; Catéchisme 308",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2, b)",
+  "avant": "L'Église n'a jamais défini de lieu : cette image vient des poètes et des peintres.",
+  "apres": "L'Église n'a jamais défini de lieu : cette image vient des Anciens, qui plaçaient sous la terre le séjour des morts.",
+  "raison": "Origine inexacte : la représentation est bien plus ancienne que les poètes et les peintres chrétiens.",
+  "source": "Cours 3, leçon 4, corrigé b) (03.txt, l. 370) et leçon 1 (l. 17)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des autorités, première ligne",
+  "avant": "De foi : le Symbole dit d'Athanase,",
+  "apres": "De foi : le Symbole dit d'Athanase (une profession de foi latine, vers l'an 500),",
+  "raison": "Nom inconnu du novice, non présenté.",
+  "source": "Cours 3, leçon 4 (milieu du Ve siècle, début du VIe)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Espérer n'est pas savoir », première phrase",
+  "avant": "L'enfer pourrait-il alors être vide ?",
+  "apres": "Se pourrait-il alors qu'aucun homme ne soit en enfer ?",
+  "raison": "La question ne porte que sur les hommes : la leçon 5 cite le feu « préparé pour le diable et ses anges », et la chute des démons est irrévocable.",
+  "source": "Cours 3, leçon 9 (l. 749) ; Catéchisme 393",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Sauvé, et pas encore prêt »",
+  "avant": "Il faut encore en guérir. La théologie appelle cette suite du péché la « peine temporelle ».",
+  "apres": "La théologie appelle « peine temporelle », c'est-à-dire limitée dans le temps, ce qui reste ainsi à réparer et à guérir.",
+  "raison": "La peine tient à l'attachement, elle ne se confond pas avec lui : sinon la leçon 4 se contredit, puisque l'indulgence plénière, qui remet toute la peine, demande de n'avoir déjà plus d'attachement au péché. « Temporelle » n'était pas expliqué.",
+  "source": "Cours 2, leçon 1 (02.txt, l. 25 et 62) ; Catéchisme 1472-1473",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel",
+  "avant": "mais une peine temporelle peut rester : un attachement désordonné, qu'il faut encore guérir.",
+  "apres": "mais une peine temporelle peut rester, qui tient à l'attachement désordonné laissé par le péché.",
+  "raison": "Même raison.",
+  "source": "Cours 2, leçon 1, L'essentiel (02.txt, l. 62)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, objection protestante",
+  "avant": "Parler d'une peine à purifier après le pardon,",
+  "apres": "Parler d'une peine qui reste après le pardon,",
+  "raison": "On purifie une âme, on ne purifie pas une peine.",
+  "source": "Cours 2, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "et personne ne choisit Dieu au purgatoire après l'avoir refusé toute sa vie.",
+  "apres": "et personne ne choisit Dieu au purgatoire après l'avoir refusé jusqu'à la mort.",
+  "raison": "« Toute sa vie » laisse croire qu'une conversion au dernier instant est exclue, ce que nient les leçons 5 et 6 et le bilan. La phrase peut blesser une famille.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçon 8 (la miséricorde s'offre jusqu'au dernier instant)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, objection orthodoxe",
+  "avant": "Sur le feu, le concile de Florence s'est tu, par respect pour cette objection. L'accord",
+  "apres": "Sur le feu, le concile de Florence s'est tu, par respect pour cette objection, mais l'Orient n'a pas accepté l'union signée là. L'accord",
+  "raison": "Le lecteur croirait que les orthodoxes reçoivent la définition de Florence.",
+  "source": "Cours 2, leçon 5 (02.txt, l. 396)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "vous lui dites que la mort n'a pas rompu ce lien : il peut",
+  "apres": "vous lui dites que la mort n'a pas rompu ce lien, car ceux qui meurent unis au Christ restent avec nous les membres d'un même corps. Il peut",
+  "raison": "L'objectif et le « Je sais… » demandent « pourquoi et comment » ; le corrigé ne donnait que le comment.",
+  "source": "Leçon 4, « Une seule famille » ; cours 2, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, prérequis",
+  "avant": "<li><a href=\"#l3\">Leçon 3</a> : la prière pour les morts.</li>",
+  "apres": "<li><a href=\"#l4\">Leçon 4</a> : la prière pour les morts.</li>",
+  "raison": "La prière pour les morts est expliquée à la leçon 4.",
+  "source": "L'abrégé lui-même",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section « Le purgatoire », histoire, « À partir du XIIe siècle »",
+  "avant": "Les définitions portent sur deux points seulement :",
+  "apres": "Pour l'essentiel, les définitions portent sur deux points :",
+  "raison": "Les mêmes conciles définissent aussi que la purification se fait par des peines, et que les âmes purifiées entrent aussitôt au ciel. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Cours 2, leçon 5, tableau (02.txt, l. 399-403)",
+  "gravite": "léger"
+ }
+]

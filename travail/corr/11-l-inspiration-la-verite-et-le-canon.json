@@ -1,0 +1,236 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « De Florence à Trente », repère 1519 à 1534",
+  "avant": "Il reprend les réserves de Jérôme.</repere>",
+  "apres": "Il reprend les réserves de Jérôme, que des théologiens catholiques partageaient encore.</repere>",
+  "raison": "Sans cela, le lecteur croit que Luther seul doutait de ces livres, et ne comprend pas pourquoi Trente devait définir une liste déjà donnée à Florence.",
+  "source": "11/03.txt, lignes 695 et 698 (Cajetan, 1532) ; diagramme, « mais aussi par quelques théologiens catholiques »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, corrigé 3",
+  "avant": "Mais un Père de l'Église peut se tromper, et l'Église, déjà de son vivant, avait reçu ces livres.",
+  "apres": "Mais un Père de l'Église peut se tromper, et de son vivant déjà, l'Occident recevait ces livres.",
+  "raison": "Hippone, Carthage et la lettre d'Innocent Ier attestent l'accord de l'Occident ; l'Orient garde des listes diverses. « L'Église » contredit la leçon 6 sur le degré d'autorité.",
+  "source": "11/03.txt, leçon 7, « L'autorité de ces documents »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, retenir",
+  "avant": "L'Église a reçu des Apôtres le plus large, l'a lu sans interruption et en a défini la liste à Trente.",
+  "apres": "L'Église a reçu des Apôtres le recueil grec, plus large et sans limites encore fixées ; elle en a peu à peu reconnu la liste, et l'a définie à Trente.",
+  "raison": "La phrase laisse croire à un recueil de quarante-six livres remis tout fait par les Apôtres. La même leçon dit que ses limites étaient souples et que des Pères ont hésité.",
+  "source": "11/03.txt, lignes 354 et 407",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les pages qui heurtent », premier point",
+  "avant": "La Bible elle-même montre ensuite ces peuples toujours présents dans le pays.",
+  "apres": "La Bible elle-même montre ensuite ces peuples toujours présents dans le pays : la formule n'est pas un bilan exact.",
+  "raison": "La conclusion manque : le novice peut lire que la Bible se contredit, alors que l'argument sert à dire que la formule ne se prend pas au pied de la lettre.",
+  "source": "11/02.txt, leçon 9, « Le langage de la guerre ancienne » et corrigé « Lire Josué »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, repère du 8 avril 1546",
+  "avant": "Celui qui refuse sciemment ces livres",
+  "apres": "Celui qui refuse obstinément ces livres",
+  "raison": "Dans le décret, « sciemment » porte sur le mépris des traditions, non sur les livres. Le cours explique l'anathème par le refus obstiné.",
+  "source": "11/03.txt, lignes 703 et 704",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, repère 1442",
+  "avant": "Le concile de Florence donne la liste des livres saints, la même qu'à Hippone et à Carthage, trois quarts de siècle avant la Réforme.",
+  "apres": "Le concile de Florence est le premier concile œcuménique à donner la liste des livres saints, la même qu'à Hippone et à Carthage, trois quarts de siècle avant la Réforme.",
+  "raison": "C'est ce qui le distingue d'Hippone et de Carthage, conciles d'une région ; le degré d'autorité n'était pas dit.",
+  "source": "11/03.txt, ligne 692 ; diagramme, repère 1442",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exemple de Sérapion",
+  "avant": "Il en interdit la lecture, malgré le nom de Pierre.",
+  "apres": "Il retire sa permission, malgré le nom de Pierre.",
+  "raison": "Le texte cité par Eusèbe et les deux cours parlent d'une permission retirée.",
+  "source": "11/04.txt, ligne 135 ; 11/06.txt, ligne 442 ; audio",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Ni choisis, ni imposés tout seuls »",
+  "avant": "L'idée inverse vient de la Réforme :",
+  "apres": "L'idée inverse vient de la Réforme protestante, au XVIe siècle :",
+  "raison": "Premier emploi du mot « Réforme », qui n'est expliqué nulle part.",
+  "source": "CONSIGNE.md (tout nom propre est présenté à son premier emploi)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Comme le Verbe s'est fait chair »",
+  "avant": "précisait déjà Pie XII, excepté l'erreur",
+  "apres": "précisait déjà le pape Pie XII en 1943, excepté l'erreur",
+  "raison": "Premier emploi du nom, sans présentation.",
+  "source": "11/01.txt, ligne 610",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Pour notre salut »",
+  "avant": "À la demande de Paul VI, la formule",
+  "apres": "À la demande du pape Paul VI, la formule",
+  "raison": "Seul emploi du nom, sans présentation.",
+  "source": "11/02.txt, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Pourquoi l'Église les a gardés »",
+  "avant": "Dans Tobie, l'ange Raphaël présente à Dieu la prière des hommes.",
+  "apres": "Dans Tobie, l'ange Raphaël présente à Dieu la prière des hommes : les anges intercèdent pour nous.",
+  "raison": "Le texte annonce des doctrines contestées sans nommer celle que Tobie appuie.",
+  "source": "diagramme, intercession des anges ; 11/05.txt",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2",
+  "avant": "lecons=\"2 4 6\"",
+  "apres": "lecons=\"1 2 4 6\"",
+  "raison": "Le cœur du corrigé, un seul Dieu auteur des deux Testaments, est enseigné à la leçon 1.",
+  "source": "leçon 1 de l'abrégé, « Un seul Dieu pour les deux Testaments »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Deux recueils pour l'Ancien Testament »",
+  "avant": " L'idée qu'une réunion de rabbins, à Yavné, l'aurait fermée d'un coup vers l'an 90 paraît aujourd'hui sans fondement suffisant à la plupart des historiens.",
+  "apres": "",
+  "raison": "Suppression : débat d'érudition que le novice ne connaît pas. La phrase d'avant suffit. L'abrégé compte environ 10 300 mots, contre 4 900 et 6 000 pour les deux modèles.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés",
+  "avant": "<mot terme=\"Didachè\">« Enseignement » en grec : petit manuel de vie chrétienne de la fin du Ier siècle ou du début du IIe, lu un temps dans certaines Églises.</mot>\n",
+  "apres": "",
+  "raison": "Suppression : déjà expliquée dans la leçon, et aucun exercice ne s'en sert.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, mots clés",
+  "avant": "<mot terme=\"Protévangile de Jacques\">Récit grec du milieu du IIe siècle sur la naissance et l'enfance de Marie, d'où viennent les noms de Joachim et d'Anne.</mot>\n",
+  "apres": "",
+  "raison": "Suppression : redit la dernière phrase de la leçon et le corrigé 4.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 2, leçon 4, première partie",
+  "avant": "où il vivra plus de trente ans, et meurt le 30 septembre 420.</p>",
+  "apres": "où il vivra plus de trente ans, et meurt le 30 septembre 419 ou 420 ; l’Église retient 420 pour ses centenaires.</p>",
+  "raison": "Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.",
+  "source": "Benoît XVI, audience générale du 7 novembre 2007 (vatican.va) ; 11/03.txt, ligne 495 ; 11/08.txt, ligne 505",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 2, leçon 4, repère",
+  "avant": "<repere titre=\"420 · Mort de saint Jérôme\">",
+  "apres": "<repere titre=\"419 ou 420 · Mort de saint Jérôme\">",
+  "raison": "Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.",
+  "source": "Benoît XVI, audience générale du 7 novembre 2007 (vatican.va) ; 11/03.txt, ligne 495 ; 11/08.txt, ligne 505",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 2, leçon 4, L'essentiel",
+  "avant": "<li>Saint Jérôme, mort à Bethléem le 30 septembre 420, a traduit la Bible en latin, l’Ancien Testament sur l’hébreu : cette traduction est la Vulgate.</li>",
+  "apres": "<li>Saint Jérôme, mort à Bethléem en 419 ou 420, a traduit en latin presque toute la Bible, l’Ancien Testament sur l’hébreu : cette traduction forme l’essentiel de la Vulgate.</li>",
+  "raison": "Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires. De plus, Jérôme n'a traduit ni la Sagesse, ni le Siracide, ni Baruch, ni les Maccabées : la même leçon dit « presque toute la Bible » et « due pour l'essentiel à saint Jérôme ».",
+  "source": "Benoît XVI, audience générale du 7 novembre 2007 (vatican.va) ; 11/03.txt, ligne 495 ; 11/08.txt, ligne 505 ; 11/02.txt, lignes 306 à 308 ; 11/03.txt, ligne 507",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 2, leçon 4, corrigé 1",
+  "avant": "et meurt à Bethléem le 30 septembre 420.",
+  "apres": "et meurt à Bethléem le 30 septembre 419 ou 420.",
+  "raison": "Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.",
+  "source": "Benoît XVI, audience générale du 7 novembre 2007 (vatican.va) ; 11/03.txt, ligne 495 ; 11/08.txt, ligne 505",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 2, leçon 4, corrigé 1",
+  "avant": "Son œuvre principale est la traduction latine de la Bible, faite pour l’Ancien Testament sur l’hébreu, qui deviendra la Vulgate.",
+  "apres": "Son œuvre principale est la traduction latine de presque toute la Bible, faite pour l’Ancien Testament sur l’hébreu, qui formera l’essentiel de la Vulgate.",
+  "raison": "Même imprécision que dans L'essentiel. De plus, Jérôme n'a traduit ni la Sagesse, ni le Siracide, ni Baruch, ni les Maccabées : la même leçon dit « presque toute la Bible » et « due pour l'essentiel à saint Jérôme ».",
+  "source": "11/02.txt, lignes 306 à 308",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 5, leçon 6, première partie",
+  "avant": "où il vit en moine jusqu’à sa mort, en 420.",
+  "apres": "où il vit en moine jusqu’à sa mort, en 419 ou 420.",
+  "raison": "Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.",
+  "source": "Benoît XVI, audience générale du 7 novembre 2007 (vatican.va) ; 11/03.txt, ligne 495 ; 11/08.txt, ligne 505",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 5, même leçon, repère",
+  "avant": "<repere titre=\"420\">Mort de Jérôme à Bethléem.</repere>",
+  "apres": "<repere titre=\"419 ou 420\">Mort de Jérôme à Bethléem.</repere>",
+  "raison": "Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.",
+  "source": "Benoît XVI, audience générale du 7 novembre 2007 (vatican.va) ; 11/03.txt, ligne 495 ; 11/08.txt, ligne 505",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 5, même leçon, corrigé",
+  "avant": "Il meurt en 420. La vérité hébraïque",
+  "apres": "Il meurt en 419 ou 420. La vérité hébraïque",
+  "raison": "Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.",
+  "source": "Benoît XVI, audience générale du 7 novembre 2007 (vatican.va) ; 11/03.txt, ligne 495 ; 11/08.txt, ligne 505",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 6, leçon 10, « Une rédaction tardive »",
+  "avant": "ont été écrits au premier siècle, par les Apôtres ou par des hommes de leur entourage, à une époque où vivaient encore les témoins de la vie de Jésus.",
+  "apres": "ont été écrits au premier siècle, ou tout au plus au début du deuxième, par les Apôtres ou par des hommes de leur entourage, quand les témoins de la vie de Jésus vivaient encore ou venaient de disparaître.",
+  "raison": "Le cours 4 dit trois fois que les derniers écrits datent de la fin du premier siècle ou du tout début du deuxième, et que la majorité des exégètes placent ainsi la deuxième lettre de Pierre. Le diagramme le dit aussi.",
+  "source": "11/04.txt, lignes 73, 583 et 1094 ; diagramme, raisons du rejet des apocryphes",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 6, leçon 10, tableau des dates",
+  "avant": "<td>Livres du Nouveau Testament</td><td>Premier siècle</td>",
+  "apres": "<td>Livres du Nouveau Testament</td><td>Premier siècle, ou tout début du deuxième</td>",
+  "raison": "Le cours 4 dit trois fois que les derniers écrits datent de la fin du premier siècle ou du tout début du deuxième, et que la majorité des exégètes placent ainsi la deuxième lettre de Pierre. Le diagramme le dit aussi.",
+  "source": "11/04.txt, lignes 73, 583 et 1094 ; diagramme, raisons du rejet des apocryphes",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 6, leçon 10, L'essentiel",
+  "avant": "alors que le Nouveau Testament a été écrit au premier siècle par les Apôtres et leur entourage.",
+  "apres": "alors que le Nouveau Testament a été écrit au premier siècle, ou tout au plus au début du deuxième, par les Apôtres et leur entourage.",
+  "raison": "Le cours 4 dit trois fois que les derniers écrits datent de la fin du premier siècle ou du tout début du deuxième, et que la majorité des exégètes placent ainsi la deuxième lettre de Pierre. Le diagramme le dit aussi.",
+  "source": "11/04.txt, lignes 73, 583 et 1094 ; diagramme, raisons du rejet des apocryphes",
+  "gravite": "léger"
+ }
+]

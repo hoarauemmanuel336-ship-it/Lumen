@@ -8,7 +8,9 @@ for f in glob.glob('/root/.claude/skills/synced/*/bible/cherubin/*.txt'):
     for l in open(f,encoding='utf8'):
         m=re.match(r'(.+? \d+:\d+) (.*)',l.strip())
         if m: B[m[1]]=m[2]; B[m[1].replace('Psaumes ','Psaume ')]=m[2]; B[m[1].replace('Actes des Apôtres ','Actes ')]=m[2]
-norm=lambda s:re.sub(r'\s+',' ',s.replace("'", '’').replace('\u00a0',' ').replace('\u202f',' ')).strip()
+def norm(s):  # les guillemets changent de niveau à l'intérieur d'une citation (« » devient “ ”) : on compare sans eux
+    s=re.sub(r'[«»“”‘]','',s.replace("'", '’').replace('\u00a0',' ').replace('\u202f',' ')); s=re.sub(r'’(?![A-Za-zÀ-ÿŒœ])','',s)
+    return re.sub(r' ([.,])',r'\1',re.sub(r'\s+',' ',s)).strip()
 s=open(nom+'.source.html',encoding='utf8').read(); err=[]; n=0
 def texte(r):
     m=re.match(r'(.+ \d+:)(\d+)(?:-(\d+))?$',r); 
@@ -18,6 +20,7 @@ def texte(r):
 def c(m):
     global n; n+=1; t=texte(m[1])
     if t is None: err.append('référence inconnue : '+m[1])
+    elif re.search('[«»]',m[2]): err.append(f'{m[1]} : dans une citation, les paroles rapportées prennent “ ” et non « »')
     elif norm(m[2]) not in norm(t): err.append(f'VERSET FAUX {m[1]} : {m[2]}\n   Chérubin : {t}')
     return f'<i>« {m[2]} »</i> <b>{m[1]}</b>'
 out=re.sub(r'\{([^|{}]+)\|([^}]*)\}',c,s)

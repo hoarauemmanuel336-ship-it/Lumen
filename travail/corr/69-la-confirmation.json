@@ -1,0 +1,182 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, question d'ouverture",
+  "avant": "c'est l'usage. Dans une paroisse latine",
+  "apres": "c'est l'usage ancien, que beaucoup de ces Églises ont rétabli là où il s'était perdu. Dans une paroisse latine",
+  "raison": "« C'est l'usage » vaut pour toutes les paroisses. Des Églises orientales catholiques avaient retardé la communion des petits ou séparé la chrismation du baptême, et beaucoup sont revenues à l'usage ancien : une famille grecque-catholique peut avoir connu autre chose.",
+  "source": "Cours 5, leçon 3, « Les Églises orientales catholiques » (latinisations) ; Orientalium Ecclesiarum 12-13",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, La célébration",
+  "avant": "En 1971, le pape saint Paul VI a précisé ce qui est essentiel :",
+  "apres": "En 1971, le pape saint Paul VI a précisé, pour l'Église latine, ce qui est essentiel :",
+  "raison": "Le rite décrit (le front, ces paroles) est celui de l'Église latine. Sans cette précision, le lecteur croit que la chrismation orientale, qui a sa propre formule et oint aussi les sens, n'a pas le rite essentiel.",
+  "source": "Catéchisme 1300 : l'onction du front et la formule « Sois marqué » sont celles du rite latin ; cours 2, leçon 10, et cours 5, leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, à retenir",
+  "avant": "<retenir>La confirmation se donne par l'onction",
+  "apres": "<retenir>Dans l'Église latine, la confirmation se donne par l'onction",
+  "raison": "Le rite décrit (le front, ces paroles) est celui de l'Église latine. Sans cette précision, le lecteur croit que la chrismation orientale, qui a sa propre formule et oint aussi les sens, n'a pas le rite essentiel.",
+  "source": "Catéchisme 1300 : l'onction du front et la formule « Sois marqué » sont celles du rite latin ; cours 2, leçon 10, et cours 5, leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel",
+  "avant": "<li>Le rite essentiel est l'onction du chrême",
+  "apres": "<li>Dans l'Église latine, le rite essentiel est l'onction du chrême",
+  "raison": "Le rite décrit (le front, ces paroles) est celui de l'Église latine. Sans cette précision, le lecteur croit que la chrismation orientale, qui a sa propre formule et oint aussi les sens, n'a pas le rite essentiel.",
+  "source": "Catéchisme 1300 : l'onction du front et la formule « Sois marqué » sont celles du rite latin ; cours 2, leçon 10, et cours 5, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte « Orient »",
+  "avant": "ou par le patriarche, qui est à la tête d'une Église d'Orient. Le nourrisson",
+  "apres": "ou par le patriarche, qui est à la tête d'une Église d'Orient. Dans le rite byzantin, le prêtre oint le front et les sens en disant : « Sceau du don de l'Esprit Saint ». Le nourrisson",
+  "raison": "L'abrégé dit que les paroles latines viennent d'une formule de l'Orient, sans jamais dire comment l'Orient donne le sacrement.",
+  "source": "Catéchisme 1300 ; cours 5, leçon 3 ; diagramme, « Le prêtre chrisme »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "L'évêque reste la source du sacrement, et le chrême",
+  "apres": "L'évêque reste la source du sacrement, parce qu'il succède aux Apôtres, qui ont transmis l'Esprit, et le chrême",
+  "raison": "Le « Je sais dire pourquoi la confirmation a sa source dans l'évêque » renvoie à cet exercice, dont le corrigé ne donnait pas ce pourquoi.",
+  "source": "Cours 4, leçon 1 ; Catéchisme 1313",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1",
+  "avant": "<corrige><p>Tu peux lui accorder",
+  "apres": "<corrige><p>Vous pouvez lui accorder",
+  "raison": "Le lecteur est tutoyé.",
+  "source": "CONSIGNE.md : on vouvoie le lecteur ; le « tu » est réservé aux paroles adressées à l'ami, et la phrase s'adresse ici au lecteur.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "<corrige><p>Tu peux d'abord lui dire",
+  "apres": "<corrige><p>Vous pouvez d'abord lui dire",
+  "raison": "Le lecteur est tutoyé.",
+  "source": "CONSIGNE.md : on vouvoie le lecteur ; le « tu » est réservé aux paroles adressées à l'ami, et la phrase s'adresse ici au lecteur.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "<p>Dis-lui aussi",
+  "apres": "<p>Dites-lui aussi",
+  "raison": "Le lecteur est tutoyé.",
+  "source": "CONSIGNE.md : on vouvoie le lecteur ; le « tu » est réservé aux paroles adressées à l'ami, et la phrase s'adresse ici au lecteur.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel",
+  "avant": "est souvent passée avant la confirmation depuis que la première communion",
+  "apres": "est souvent passée avant la confirmation, surtout depuis que la première communion",
+  "raison": "L'inversion avait commencé avant 1910 en certains endroits, surtout en France ; le décret l'a généralisée.",
+  "source": "Cours 5, leçon 7, « Comment l'ordre s'est renversé » : en France, au XIXe siècle, on confirmait déjà souvent après la première communion, et Léon XIII félicita en 1897 l'évêque de Marseille d'avoir rétabli l'ordre ancien",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2",
+  "avant": "<corrige><p>En 1910, la première communion a été ramenée",
+  "apres": "<corrige><p>Surtout parce qu'en 1910 la première communion a été ramenée",
+  "raison": "L'inversion avait commencé avant 1910 en certains endroits, surtout en France ; le décret l'a généralisée.",
+  "source": "Cours 5, leçon 7, « Comment l'ordre s'est renversé » : en France, au XIXe siècle, on confirmait déjà souvent après la première communion, et Léon XIII félicita en 1897 l'évêque de Marseille d'avoir rétabli l'ordre ancien",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, tableau, « L'ordre chez les enfants »",
+  "avant": "communient avant d’être confirmés, depuis que la première communion",
+  "apres": "communient avant d’être confirmés, surtout depuis que la première communion",
+  "raison": "L'inversion avait commencé avant 1910 en certains endroits, surtout en France ; le décret l'a généralisée.",
+  "source": "Cours 5, leçon 7, « Comment l'ordre s'est renversé » : en France, au XIXe siècle, on confirmait déjà souvent après la première communion, et Léon XIII félicita en 1897 l'évêque de Marseille d'avoir rétabli l'ordre ancien",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Voulu par le Christ",
+  "avant": "n'ont jamais cessé de le donner.</p>",
+  "apres": "n'ont jamais cessé de donner ce sacrement.</p>",
+  "raison": "Après une phrase sur la promesse, les Actes et les Pères, « le » ne renvoie plus à rien de clair.",
+  "source": "Cours 1, leçon 12 ; diagramme, « Trente définit »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Le saint chrême",
+  "avant": "Le parfum se répand sans se voir, et saint Paul en donne le sens :",
+  "apres": "Le parfum se répand sans se voir, et l'Église y entend une parole de saint Paul :",
+  "raison": "Saint Paul parle du parfum du cortège triomphal (2 Corinthiens 2:14-16) et non du chrême ; c'est l'Église qui rapproche les deux.",
+  "source": "2 Corinthiens 2:14-16 ; Catéchisme 1294 ; cours 2, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, question d'ouverture",
+  "avant": "Au XVI<sup>e</sup> siècle, Martin Luther ne trouvait",
+  "apres": "Au XVI<sup>e</sup> siècle, le réformateur Martin Luther ne trouvait",
+  "raison": "Un nom propre se présente à son premier emploi.",
+  "source": "CONSIGNE.md ; cours 1, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Voulu par le Christ",
+  "avant": "à Carthage, Tertullien décrit",
+  "apres": "à Carthage, en Afrique du Nord, l'écrivain chrétien Tertullien décrit",
+  "raison": "Un nom propre se présente à son premier emploi.",
+  "source": "CONSIGNE.md ; cours 1, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, vérification sur le caractère",
+  "avant": "Elle peut se confesser, communier, prier l'Esprit et laisser revivre le don reçu.",
+  "apres": "Elle peut se confesser, puis communier, prier l'Esprit et laisser revivre le don reçu.",
+  "raison": "Après vingt ans d'éloignement, la confession vient avant la communion ; la simple énumération laisse croire à un choix.",
+  "source": "Catéchisme 1385 ; cours 3, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, explication de « L'initiation chrétienne »",
+  "avant": "l’enseignement des apôtres et à la communion",
+  "apres": "l’enseignement des Apôtres et à la communion",
+  "raison": "La Chérubin écrit « Apôtres » pour les Douze.",
+  "source": "Actes 2:42, Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, « L'onction qui consacre »",
+  "avant": "un prophète, Élisée, reçoit lui aussi l’onction.",
+  "apres": "Dieu ordonne aussi à Élie de donner l’onction à un prophète, Élisée.",
+  "raison": "Le texte rapporte l'ordre ; le récit qui suit montre un manteau jeté, et aucune huile.",
+  "source": "1 Rois 19:16 et 19:19 ; cours 1, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:69",
+  "ou": "cours 2, leçon 3, « Jésus, l'Oint de l'Esprit »",
+  "avant": "des rois, des grands prêtres, un prophète comme Élisée.",
+  "apres": "des rois, des grands prêtres, et Dieu ordonna même de donner l’onction à un prophète, Élisée.",
+  "raison": "Accord avec le cours 1, leçon 2 : l'onction d'Élisée est ordonnée, elle n'est pas racontée.",
+  "source": "1 Rois 19:16 et 19:19 ; cours 1, leçon 2",
+  "gravite": "léger"
+ }
+]

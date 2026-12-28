@@ -1,0 +1,137 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Il sanctifie », épiclèse",
+  "avant": "Dans la plupart des prières de la messe romaine, elle revient deux fois.",
+  "apres": "À la messe, elle a sa place dans la prière eucharistique, celle de la consécration. Dans la plupart de ses formes romaines, elle revient deux fois.",
+  "raison": "La messe compte beaucoup de prières (collecte, prière sur les offrandes…) où l'épiclèse ne paraît pas. Il s'agit des prières eucharistiques, terme à nommer et à expliquer ; « la plupart » reste nécessaire, car le Canon romain ne nomme pas l'Esprit.",
+  "source": "Cours 51/10, leçon sur l'épiclèse, l. 891-902 ; Catéchisme 1353.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "mais il peut perdre la grâce par le péché, et la retrouver.",
+  "apres": "mais il peut perdre la grâce par un péché grave, et la retrouver par le pardon.",
+  "raison": "Condition perdue : un péché véniel ne fait pas perdre la grâce. La leçon 2 dit bien « par un péché grave ».",
+  "source": "Cours 51/02, leçon sur le sceau ; Catéchisme 1855 et 1863 ; leçon 2 de l'abrégé.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « De Pâques à la Pentecôte »",
+  "avant": "Il n'y a qu'un seul Esprit, et les deux dons sont réels.",
+  "apres": "Le même Esprit est donné à deux moments, et les deux dons sont réels.",
+  "raison": "La leçon s'ouvre sur l'hypothèse de « deux versions du même fait » et n'y répond pas en toutes lettres. La tradition tient deux moments distincts. Même formule que 19-les-actes.",
+  "source": "Cours 51/05, leçon 7, l. 621-626 ; cours 51/04, leçon 11, l. 953 ; 19-les-actes, leçon 2.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "l'Esprit s'est emparé de Samson pour délivrer Israël, sans que Samson soit un modèle.",
+  "apres": "l'Esprit s'est emparé de Samson pour délivrer Israël, et la Bible n'approuve pas pour autant ses fautes.",
+  "raison": "La lettre aux Hébreux (11:32) nomme Samson parmi les témoins de la foi. Dire qu'il n'est pas un modèle contredit ce que le lecteur trouvera là ; ce sont ses fautes que la Bible n'approuve pas.",
+  "source": "Cours 51/03, leçon 2, l. 149 ; Hébreux 11:32.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Commencer »",
+  "avant": "On attendrait un homme de prière.",
+  "apres": "On attendrait un saint.",
+  "raison": "Samson prie deux fois dans le récit (Juges 15:18 ; 16:28). La question de la leçon porte sur la sainteté.",
+  "source": "Juges 15:18 et 16:28 ; cours 51/03, leçon 2, l. 107 (« un homme si peu saint »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Sur quelques-uns, pour une mission »",
+  "avant": "Les rois reçoivent l'Esprit le jour de l'onction, quand on verse l'huile sur leur tête.",
+  "apres": "Les deux premiers rois reçoivent l'Esprit le jour de l'onction, quand on verse l'huile sur leur tête.",
+  "raison": "La Bible ne raconte cette venue de l'Esprit que pour Saül et David, les deux cas que la phrase cite ensuite ; elle ne le dit pas de tous les rois.",
+  "source": "1 Samuel 10:10 et 16:13 ; cours 51/03, leçon sur les rois.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "Ce péché n'est pas pardonné parce qu'il refuse le pardon.",
+  "apres": "Si ce péché n'est pas pardonné, c'est qu'il refuse le pardon.",
+  "raison": "La phrase se lit de deux façons (« n'est pas pardonné pour la raison que… »). Adressée à une personne angoissée, elle doit être claire du premier coup.",
+  "source": "Cours 51/04, leçon 7, « Pourquoi ce péché n'est pas pardonné » ; Catéchisme 1864.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau, ligne du Sinaï",
+  "avant": "De la tradition juive, qui a lié cette fête au don de la Loi, et de saint Augustin.",
+  "apres": "De la tradition juive, qui a lié cette fête au don de la Loi (était-ce déjà courant au temps de Jésus ? on en discute), et de saint Augustin.",
+  "raison": "Degré de certitude perdu, dans la colonne même qui doit le donner.",
+  "source": "Cours 51/05, leçon 1, l. 49.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, la Samarie",
+  "avant": "L'Église y voit l'origine de la confirmation.",
+  "apres": "L'Église y voit l'origine de la confirmation, qui prolonge pour chaque baptisé la grâce de la Pentecôte.",
+  "raison": "Sans cela, le lecteur ne sait pas ce que la confirmation a à voir avec le sujet de la leçon, et ce lien manque dans tout l'abrégé.",
+  "source": "Cours 51/05, leçon 6 ; diagramme, volet « La Samarie » ; Catéchisme 1288.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, assistance au Magistère",
+  "avant": "Il préserve de l'erreur les définitions solennelles du pape en matière de foi et de morale, et ce que les évêques unis à lui enseignent ensemble comme définitif.",
+  "apres": "En matière de foi et de morale, il préserve de l'erreur les définitions solennelles du pape, et ce que les évêques unis à lui enseignent ensemble comme définitif.",
+  "raison": "La condition « en matière de foi et de morale » vaut aussi pour les évêques, non pour le pape seul.",
+  "source": "Lumen gentium 25 ; Catéchisme 891 et 2035.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3",
+  "avant": "et c'est le même Esprit qui fait de tous un seul corps, comme l'âme unit les membres. Une inspiration",
+  "apres": "et c'est le même Esprit qui fait de tous un seul corps, comme l'âme unit les membres : on ne peut pas vouloir l'Esprit sans l'Église. Une inspiration",
+  "raison": "La phrase à discuter dit que l'on n'a plus besoin de l'Église ; le corrigé donne l'argument sans conclure sur ce point.",
+  "source": "Cours 51/10, bilan, corrigé l. 978.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "volet « Ce que ce jour accomplit », introduction (ligne 985)",
+  "avant": "Pour saint Luc et les premiers chrétiens, chaque moment du récit répond à une page de l’Ancien Testament.",
+  "apres": "Chaque moment du récit répond à une page de l’Ancien Testament : Pierre le dit lui-même pour Joël, et la tradition de l’Église l’a vu pour les autres.",
+  "raison": "Luc ne cite que Joël. Babel, le Sinaï et les prémices sont des rapprochements de la tradition.",
+  "source": "Cours 51/05, leçon 1 (l. 49), leçon 3 et leçon 5, encadrés Attention.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:51",
+  "ou": "cours 2, leçon 5, encadré Attention (02.txt, ligne 374)",
+  "avant": "c’est « l’ange du Seigneur », puis Dieu lui-même",
+  "apres": "c’est « l’Ange du Seigneur », puis Dieu lui-même",
+  "raison": "La Chérubin écrit « L’Ange du Seigneur lui apparut », cité juste au-dessus.",
+  "source": "Exode 3:2.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:51",
+  "ou": "cours 2, leçon 1, corrigé (c) sur le buisson",
+  "avant": "le récit de l’Exode parle de l’ange du Seigneur, puis de Dieu",
+  "apres": "le récit de l’Exode parle de l’Ange du Seigneur, puis de Dieu",
+  "raison": "Même majuscule, non relevée par le rédacteur.",
+  "source": "Exode 3:2.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon sur la Pentecôte, exemple (01.txt, ligne 485)",
+  "avant": "Le même don se présente sous deux faces.",
+  "apres": "Le même Esprit est donné à deux moments, pour deux missions qui se tiennent.",
+  "raison": "La phrase laisse entendre un seul événement raconté de deux façons, opinion d’école que la tradition ne suit pas. Même formule que l’abrégé 19-les-actes, déjà corrigé.",
+  "source": "Cours 51/05, leçon 7, l. 626 ; cours 51/04, leçon 11, l. 953.",
+  "gravite": "important"
+ }
+]

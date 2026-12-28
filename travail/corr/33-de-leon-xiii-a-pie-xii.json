@@ -1,0 +1,200 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1",
+  "avant": "Il n'a jamais nommé publiquement les Juifs comme victimes ni l'Allemagne comme coupable, pas même après la rafle de Rome.",
+  "apres": "Pendant la guerre, il n'a jamais nommé publiquement les Juifs comme victimes ni l'Allemagne comme coupable, pas même après la rafle de Rome.",
+  "raison": "« Jamais » est faux sans la limite de temps : dès le 2 juin 1945, dans son discours aux cardinaux, Pie XII nomme et condamne le national-socialisme. Le cours borne la phrase à 1942 et à octobre 1943.",
+  "source": "Discours au Sacré Collège du 2 juin 1945 (traduction anglaise sur ibiblio.org, texte italien sur vatican.va) ; 05.txt ligne 1103",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Noël 1942 »",
+  "avant": "Il refuse de condamner nommément un seul camp.</p>",
+  "apres": "Il refuse de condamner nommément un seul camp : il lui faudrait alors, dit-il, dénoncer aussi les atrocités de l'autre, et il pense aux crimes soviétiques. Il craint encore qu'une protestation n'aggrave le sort des victimes.</p>",
+  "raison": "Les raisons données par le pape lui-même manquent dans le corps de la leçon : la crainte des représailles n'y paraît que comme argument de ses défenseurs. Sans elles, le lecteur ne peut juger avec équité.",
+  "source": "05.txt, leçon 2 (déclaration alliée du 17 décembre 1942 ; ligne d'impartialité ; discours du 2 juin 1943)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Noël 1942 »",
+  "avant": "Un rapport des services nazis y vit une attaque contre le régime ;",
+  "apres": "Un rapport des services nazis y vit une attaque contre le régime et un plaidoyer pour les Juifs ;",
+  "raison": "C'est la moitié du rapport qui compte ici : elle montre que l'allusion aux Juifs fut comprise par les bourreaux.",
+  "source": "05.txt, leçon 2, « Les réactions »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré sur le mot « silences »",
+  "avant": "Le mot « silences » désigne l'absence de condamnation publique qui nomme les victimes et les auteurs du crime.",
+  "apres": "Le mot « silences » désigne l'absence, pendant la guerre, d'une condamnation publique qui nomme les victimes et les auteurs du crime.",
+  "raison": "Même limite de temps que dans le corrigé 1 ; la définition du cours la porte.",
+  "source": "05.txt, leçon 5, définition « Silences de Pie XII »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés, « Silences de Pie XII »",
+  "avant": "l'absence de condamnation publique qui nomme les victimes et les auteurs de l'extermination des Juifs.",
+  "apres": "l'absence, pendant la guerre, d'une condamnation publique qui nomme les victimes et les auteurs de l'extermination des Juifs.",
+  "raison": "Même raison.",
+  "source": "05.txt, leçon 5, mots clés",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, à retenir",
+  "avant": "<retenir>Pie XII a parlé en termes généraux,",
+  "apres": "<retenir>Pendant la guerre, Pie XII a parlé en termes généraux,",
+  "raison": "La phrase clôt une partie sur l'après-guerre, où le pape a justement nommé et protesté : sans la limite de temps, elle contredit les paragraphes qui la précèdent.",
+  "source": "05.txt, leçons 2, 5 et 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « L'Église du silence »",
+  "avant": "Les deux remarques sont fondées.",
+  "apres": "Les deux remarques partent de faits réels, et l'historien doit les tenir ensemble.",
+  "raison": "Dite « fondée », la première remarque (« la preuve que le communisme inquiétait surtout le pape ») devient un verdict, que la leçon laisse par ailleurs à la recherche. Le cours ajoute qu'il faut tenir les deux ensemble.",
+  "source": "05.txt, leçon 11, encadré sur le contraste avec la guerre",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3",
+  "avant": "Pie XII reprend la ligne de Benoît XV, par crainte d'aggraver le sort des victimes, mais devant un crime sans précédent.",
+  "apres": "Pie XII reprend la ligne de Benoît XV, pour rester le père de tous et, disait-il, pour ne pas aggraver le sort des victimes, mais devant un crime sans précédent.",
+  "raison": "Le corrigé donne pour établi un motif unique, alors que les motifs du pape sont au cœur du débat exposé leçon 5.",
+  "source": "05.txt, leçon 2 (raisons données par le pape) et leçon 5 (tableau des positions)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, encadré sur la liberté religieuse",
+  "avant": "que toute personne a droit, dans de justes limites, à n'être pas contrainte en matière religieuse.",
+  "apres": "que toute personne a droit, dans de justes limites, à n'être ni forcée d'agir contre sa conscience en matière religieuse, ni empêchée d'agir selon elle.",
+  "raison": "La moitié du droit manque. Le paragraphe précédent dit déjà, avec Léon XIII, que personne ne doit être contraint de croire : tel quel, le lecteur ne voit pas ce que le concile apporte, la liberté de pratiquer.",
+  "source": "Dignitatis humanae 2 ; 01.txt ligne 511",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Pie XII ouvre et règle »",
+  "avant": "Le concile dira que l'Église du Christ « subsiste » dans l'Église catholique et que des éléments de sanctification et de vérité se trouvent aussi hors de ses limites visibles.",
+  "apres": "Le concile gardera cette doctrine en la disant autrement : l'Église du Christ « subsiste » dans l'Église catholique, et des éléments de sanctification et de vérité se trouvent aussi hors de ses limites visibles.",
+  "raison": "Placée sans lien après « ce Corps est l'Église catholique », la formule du concile se lit comme un recul. Rome a précisé en 2007 qu'elle maintient la pleine identité.",
+  "source": "Lumen gentium 8 ; Congrégation pour la doctrine de la foi, 29 juin 2007 ; 05.txt lignes 518 et 551",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau de Humani generis",
+  "avant": "commis par un seul, Adam.</td></tr>",
+  "apres": "commis par un seul, Adam.</td></tr>\n<tr><td>Le Magistère</td><td>L'enseignement ordinaire du pape, comme celui des encycliques, demande lui aussi l'assentiment des fidèles.</td></tr>",
+  "raison": "Un des trois points majeurs de l'encyclique, selon le cours et le diagramme, manque au tableau.",
+  "source": "Humani generis 20 ; 05.txt, leçon 9, « Les erreurs dénoncées » ; diagramme, Humani generis",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, question",
+  "avant": "Pie X n'avait donc aucune raison de la condamner. » Discutez.",
+  "apres": "Pie X n'avait donc aucune raison de la condamner. » Discutez, puis dites ce que l'Église pense aujourd'hui de la laïcité.",
+  "raison": "L'objectif 3 et le « Je sais… » 3 promettent « ce que l'Église en pense aujourd'hui », que l'exercice n'éprouve pas.",
+  "source": "Règle de CONSIGNE.md ; leçon 2, objectif 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "après des années de lutte contre les congrégations. On peut discuter",
+  "apres": "après des années de lutte contre les congrégations. Pie X rappelait aussi que la société a des devoirs envers Dieu. On peut discuter",
+  "raison": "La première des trois raisons données dans la leçon manque au corrigé.",
+  "source": "Vehementer nos ; 02.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3, fin",
+  "avant": "montre que la difficulté était bien là.</p></corrige>",
+  "apres": "montre que la difficulté était bien là. Aujourd'hui, l'Église admet une laïcité bien comprise, où l'Église et l'État sont autonomes et coopèrent, et elle défend toujours sa liberté.</p></corrige>",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "Lettre de saint Jean-Paul II aux évêques de France, 11 février 2005 ; 02.txt lignes 621 et 658",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, la communion des enfants",
+  "avant": "fixe la première communion à l'âge de raison, vers sept ans.",
+  "apres": "fixe la première confession et la première communion à l'âge de raison, vers sept ans.",
+  "raison": "Le décret joint les deux sacrements ; n'en citer qu'un laisse croire que l'enfant communie sans s'être confessé.",
+  "source": "Quam singulari, 8 août 1910 ; 02.txt, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3",
+  "avant": "Le pape n'en conclut pas à la lutte des classes : patron et ouvrier ont des devoirs l'un envers l'autre.",
+  "apres": "Le pape n'en conclut ni à la lutte des classes ni à l'abolition de la propriété : patron et ouvrier ont des devoirs l'un envers l'autre, et la propriété est un droit naturel.",
+  "raison": "L'objectif demande ce que l'encyclique refuse ; le corrigé ne dit rien de la propriété, premier point opposé au socialisme.",
+  "source": "01.txt, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Grandir sans devenir un autre »",
+  "avant": "En 1845, John Henry Newman montrait",
+  "apres": "En 1845, l'Anglais John Henry Newman, qui devient catholique la même année, montrait",
+  "raison": "Nom propre non présenté à son premier emploi.",
+  "source": "03.txt ligne 305",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, la note de 1917",
+  "avant": "Il parle d'un « massacre inutile ». Personne ne l'écoute.",
+  "apres": "Il parle d'un « massacre inutile ». Aucun belligérant n'accepte son plan, même si le président américain Wilson en reprendra plusieurs idées.",
+  "raison": "« Personne ne l'écoute » est trop fort : les gouvernements ont répondu ou discuté, et les Quatorze Points rejoignent plusieurs de ses propositions.",
+  "source": "04.txt, leçon 2 ; diagramme, « La note de paix »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Face au nazisme »",
+  "avant": "et Rome signe un concordat le 20 juillet 1933.",
+  "apres": "et Rome, qui veut une garantie écrite pour les fidèles, signe un concordat le 20 juillet 1933.",
+  "raison": "L'objectif 3 demande pourquoi Pie XI signe ; pour l'Allemagne, la raison ne paraît que dans le corrigé.",
+  "source": "04.txt, leçon 12, « Pourquoi signer ? »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1",
+  "avant": "Un fidèle prie Marie au ciel avec son corps.",
+  "apres": "Un fidèle croit que Marie est au ciel avec son corps.",
+  "raison": "Phrase équivoque : « avec son corps » peut se rapporter au fidèle.",
+  "source": "Munificentissimus Deus",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 4, leçon 12, « Un concordat discuté et violé »",
+  "avant": "la base juridique de centaines de protestations.",
+  "apres": "la base juridique de dizaines de protestations.",
+  "raison": "Contredit la même partie (« plusieurs dizaines de notes de protestation entre 1933 et 1937 »), le cours 5 et l'encadré de la leçon. Erreur 2 du rédacteur, confirmée pour la cohérence.",
+  "source": "04.txt lignes 1163, 1167 et 1186 ; 05.txt ligne 49",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 5, leçon 1, « Secrétaire d'État de Pie XI »",
+  "avant": "« avec une brûlante inquiétude »",
+  "apres": "« avec un souci brûlant »",
+  "raison": "Une seule traduction du titre dans les deux cours, celle du cours 4 qui étudie l'encyclique. Erreur 1 du rédacteur, confirmée.",
+  "source": "04.txt lignes 1169 et 1171",
+  "gravite": "léger"
+ }
+]

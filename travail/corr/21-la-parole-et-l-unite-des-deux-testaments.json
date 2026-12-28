@@ -1,0 +1,299 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "La lecture juive est une lecture possible, dont les chrétiens peuvent apprendre. Reste ce que l'Église croit et ne cache pas : le Christ accomplit les Écritures.",
+  "apres": "Quant à la lecture juive, une étude de la Commission biblique, qui n'a pas la même autorité, la tient pour possible et dit que les chrétiens peuvent en apprendre. Reste ce que l'Église croit et ne cache pas : le Christ, Sauveur de tous, accomplit les Écritures.",
+  "raison": "L'avis d'une étude sans autorité du Magistère était mis au même rang que saint Paul et le Catéchisme. « Sauveur de tous » accorde le corrigé avec l'abrégé 12 et écarte l'idée de deux saluts.",
+  "source": "21/09.txt, leçon 12, lignes 1021, 1025 et 1040 ; abrégé 12, leçon 4 ; Catéchisme 839 et 121",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Des dons irrévocables », étude de 2001",
+  "avant": "<p>En 2001, une étude de la Commission biblique pontificale, un groupe de spécialistes au service du Saint-Siège, a précisé le regard chrétien, sans avoir l'autorité du Magistère. Les chrétiens lisent l'Ancien Testament à partir de son accomplissement, comme on reconnaît la direction d'un chemin une fois arrivé. La lecture juive de la Bible est une lecture possible, et les chrétiens ont beaucoup à en apprendre.</p>",
+  "apres": "<p>En 2001, la Commission biblique pontificale, un groupe de spécialistes au service du Saint-Siège, a publié une étude sur ce sujet. Elle n'a pas l'autorité du Magistère. Elle explique que les chrétiens lisent l'Ancien Testament à partir de son accomplissement, comme on reconnaît la direction d'un chemin une fois arrivé. Elle tient la lecture juive de la Bible pour une lecture possible, dont les chrétiens peuvent beaucoup apprendre.</p>",
+  "raison": "Les deux thèses de l'étude étaient affirmées au nom du cours. Elles doivent rester attribuées. Le document dit que les chrétiens « peuvent » apprendre, non qu'ils ont beaucoup à apprendre.",
+  "source": "Commission biblique, 2001, n. 21 et 22 (vatican.va) ; 21/09.txt, ligne 1039",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Des dons irrévocables », Vatican II",
+  "avant": "et enseigne que l'ancienne Alliance n'a jamais été révoquée (n. 121).</p>",
+  "apres": "et enseigne que l'ancienne Alliance n'a jamais été révoquée (n. 121). Le concile Vatican II interdit de présenter les Juifs comme rejetés par Dieu (<i>Nostra aetate</i> 4).</p>",
+  "raison": "Le texte qui a le plus d'autorité sur ce point manque, alors que l'objectif est de parler du peuple juif comme l'Église.",
+  "source": "contenus/21.html, lignes 1656, 1706 et 6514 ; abrégé 12, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3, psaume 137",
+  "avant": "La sorte de texte : c'est le cri d'un peuple dont on a détruit la ville. L'étape :",
+  "apres": "La sorte de texte : c'est le cri d'un peuple dont on a détruit la ville et massacré les enfants, et qui remet la justice à Dieu. Raconter n'est pas approuver : Dieu accueille cette douleur sans approuver ce souhait, et la Bible n'en fait pas une règle. L'étape :",
+  "raison": "Il manquait l'essentiel, que Dieu n'approuve pas le souhait, et la troisième des quatre clés de la leçon. Mêmes mots que l'abrégé 12, leçon 5.",
+  "source": "21/09.txt, ligne 735 ; Psaume 137:8 ; 12-interpreter-l-ecriture.source.html, ligne 340",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « De vive voix ou par lettre », Magistère",
+  "avant": "<p>Le Magistère, la charge d'enseigner confiée au pape et aux évêques unis à lui, n'est pas au-dessus de cette Parole. Il la sert, et n'enseigne que ce qui a été transmis.</p>",
+  "apres": "<p>Interpréter cette Parole avec autorité, au nom du Christ, revient au Magistère, c'est-à-dire au pape et aux évêques unis à lui. Il n'est pas au-dessus d'elle : il la sert, et n'enseigne que ce qui a été transmis (<i>Dei Verbum</i> 10).</p>",
+  "raison": "La moitié de l'enseignement du concile était tombée : le Magistère sert la Parole, et il est seul chargé de l'interpréter avec autorité.",
+  "source": "Dei Verbum 10 ; Catéchisme 85 et 86",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel, 4e point",
+  "avant": "<li>Le Magistère sert la Parole de Dieu et n'est pas au-dessus d'elle.</li>",
+  "apres": "<li>Le Magistère interprète la Parole de Dieu avec autorité, et il la sert sans être au-dessus d'elle.</li>",
+  "raison": "Même correction.",
+  "source": "Dei Verbum 10",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés, Magistère",
+  "avant": "<mot terme=\"Magistère\">Charge d'enseigner confiée au pape et aux évêques unis à lui, au service de la Parole de Dieu.</mot>",
+  "apres": "<mot terme=\"Magistère\">Charge d'interpréter la Parole de Dieu avec autorité, au nom du Christ. Elle est confiée au pape et aux évêques unis à lui, au service de cette Parole.</mot>",
+  "raison": "Même correction.",
+  "source": "Dei Verbum 10",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Couper le Christ d'Israël », 1940",
+  "avant": "pendant que l'on persécute et déporte les Juifs d'Europe.",
+  "apres": "pendant que les Juifs d'Europe sont déportés et assassinés.",
+  "raison": "Le cours dit « déportés et assassinés ». L'abrégé taisait les meurtres, et la Shoah n'y est nommée nulle part.",
+  "source": "21/09.txt, leçon 11, partie sur les « chrétiens allemands »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition de la Tradition apostolique",
+  "avant": "L'Église la garde avec l'aide de l'Esprit Saint.</definition>",
+  "apres": "L'Église la garde avec l'aide de l'Esprit Saint. Elle est autre chose que les coutumes de l'Église, qui peuvent changer.</definition>",
+  "raison": "Le verset cité juste avant dit « les traditions » au pluriel : un novice confondra la Tradition avec les usages.",
+  "source": "Catéchisme 83",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, objectif 3",
+  "avant": "<li>Distinguer les sens de l'expression « Parole de Dieu » et dire comment on l'accueille.</li>",
+  "apres": "<li>Dire ce que « Parole de Dieu » désigne d'abord, et comment on l'accueille.</li>",
+  "raison": "L'exercice 3 n'éprouve pas la distinction des sens : il demande quel en est le centre et ce qui en suit pour le lecteur.",
+  "source": "leçon 3, exercice 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Je sais » 3",
+  "avant": "Je sais distinguer les sens de « Parole de Dieu » et dire comment on l'accueille.",
+  "apres": "Je sais dire ce que « Parole de Dieu » désigne d'abord, et comment on l'accueille.",
+  "raison": "Même correction.",
+  "source": "leçon 3, exercice 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « La parole des Apôtres », témoignage",
+  "avant": "Paul, lui, a reçu l'Évangile du Christ ressuscité.</li>",
+  "apres": "Paul, qui n'a pas suivi Jésus avant sa mort, tient l'Évangile du Christ ressuscité lui-même.</li>",
+  "raison": "On pouvait lire « l'Évangile qui parle du Christ ressuscité », et la raison disparaissait.",
+  "source": "21/08.txt, ligne 932 ; Galates 1:12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Il a dit, et cela fut », à partir de rien",
+  "avant": "Dieu ne travaille pas une matière qui aurait été là avant lui. Il donne l'être.",
+  "apres": "Dieu ne travaille pas une matière qui aurait été là avant lui. La terre « informe et vide » du début, c'est lui aussi qui l'a créée.",
+  "raison": "Le lecteur qui ouvre Genèse 1:3 voit la terre informe au verset d'avant : c'est l'objection que traite le cours.",
+  "source": "21/08.txt, lignes 44 et 117 ; Genèse 1:1-2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": "Et comme sa parole ne rencontre aucune matière déjà là, il crée à partir de rien.",
+  "apres": "Et comme tout vient de lui, la matière comprise, il crée à partir de rien.",
+  "raison": "Accord avec la correction précédente : la parole de Genèse 1:3 retentit sur la terre informe, que Dieu a créée au verset 1.",
+  "source": "21/08.txt, lignes 44 et 117",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Une parole qui arrive »",
+  "avant": "En tête des livres des prophètes, l'hébreu écrit",
+  "apres": "En tête de plusieurs livres des prophètes, l'hébreu écrit",
+  "raison": "Isaïe, Amos, Abdias, Nahum ou Habacuc ne commencent pas par cette formule.",
+  "source": "Jérémie 1:2, Osée 1:1 ; comparer Isaïe 1:1 et Amos 1:1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, coupe : question sur les actions et les paroles",
+  "avant": "<verifie>Pourquoi les actions de Dieu ont-elles besoin de ses paroles ?<reponse>Parce que, sans elles, on verrait le fait sans savoir qui agit ni pourquoi. La sortie d'Égypte resterait une simple fuite d'esclaves.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe. La réponse répète l'exemple qui précède, et l'exercice 2 éprouve la même idée.",
+  "source": "leçon 1, exemple et exercice 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, coupe : question sur le plus grand des prophètes",
+  "avant": "<verifie>Jésus est-il le plus grand des prophètes ?<reponse>Il est bien plus qu'un prophète. Un prophète rapporte ce que Dieu lui a dit. Jésus est la Parole de Dieu en personne, et il dit « moi, je vous dis » là où les prophètes disaient « Ainsi parle le Seigneur ».</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe. Elle redit le paragraphe sur Hébreux 1:1-2, et l'exercice 3 y revient.",
+  "source": "leçon 2, « La Parole définitive »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, coupe : question sur l'écrit seul",
+  "avant": "<verifie>« Seul ce qui est écrit dans la Bible est Parole de Dieu. » Que répondent les deux lettres aux Thessaloniciens ?<reponse>Paul y appelle « parole de Dieu » une prédication, entendue quand le Nouveau Testament n'existait pas encore. Il demande aussi de garder ce qui a été appris de vive voix comme ce qui l'a été par lettre.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe. Elle répète le premier paragraphe de la partie, et l'exercice 2 éprouve la même idée.",
+  "source": "leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, cartes : première carte",
+  "avant": "<carte titre=\"Le Verbe éternel\">Le Fils, auprès du Père. Tout le reste vient de lui ou conduit à lui.</carte>",
+  "apres": "<carte titre=\"Le Fils\">Le centre : Verbe éternel, fait chair en Jésus. Le reste vient de lui ou conduit à lui.</carte>",
+  "raison": "Coupe : deux cartes pour la même personne se fondent en une.",
+  "source": "21/08.txt, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, cartes : quatrième carte",
+  "avant": "<carte titre=\"Jésus Christ\">Le Verbe fait chair, centre de l'ensemble.</carte>\n",
+  "apres": "",
+  "raison": "Fondue dans la première carte.",
+  "source": "21/08.txt, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition de la lectio divina",
+  "avant": "lecture priante de l'Écriture. On lit le texte, on le médite, on répond à Dieu par la prière, on demeure devant lui, puis on met sa parole en pratique.</definition>",
+  "apres": "lecture priante de l'Écriture : on lit, on médite, on prie, on demeure devant Dieu, puis on met sa parole en pratique.</definition>",
+  "raison": "Resserré : l'abrégé 12, leçon 8, en donne le tableau complet.",
+  "source": "abrégé 12, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, coupe : la messe",
+  "avant": "<p>À la messe aussi, le Christ parle quand on lit l'Écriture. Le lecteur dit : « Parole du Seigneur », et l'assemblée remercie, comme Paul remerciait pour les Thessaloniciens.</p>\n",
+  "apres": "",
+  "raison": "Coupe. L'abrégé 12, leçon 8, traite la Parole à la messe.",
+  "source": "abrégé 12, leçon 8, « Les deux tables »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Caché, puis dévoilé », Augustin",
+  "avant": "<p>Augustin, jeune homme cultivé d'Afrique romaine, trouve l'Ancien Testament grossier. Il passe près de dix ans chez les manichéens, qui s'en moquent. À Milan, l'évêque Ambroise lui apprend à en chercher le sens spirituel, au-delà des mots qui l'avaient rebuté, et il se convertit. Devenu évêque à son tour, il écrit une phrase que l'Église répète depuis.</p>",
+  "apres": "<p>Augustin, jeune homme cultivé d'Afrique romaine, trouve l'Ancien Testament grossier et passe près de dix ans chez les manichéens, qui le rejettent. À Milan, l'évêque Ambroise lui apprend à en chercher le sens spirituel, et il se convertit. Devenu évêque, il écrit une phrase que l'Église répète depuis.</p>",
+  "raison": "Resserré. « Rejettent » est le mot du cours et du glossaire.",
+  "source": "21/09.txt, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Des faits qui annoncent », Jonas",
+  "avant": " Il ajoute qu'il y a ici {Matthieu 12:41|bien plus que Jonas} : la réalité dépasse la figure.</p>\n<p>Un romancier peut glisser des indices dans son livre. Seul celui qui conduit l'histoire peut en mettre dans les événements. La typologie suppose donc un seul Dieu, et Marcion la refusait pour cette raison.</p>",
+  "apres": " La réalité dépasse toujours la figure.</p>\n<p>Seul celui qui conduit l'histoire peut faire qu'un événement en annonce un autre. La typologie suppose donc un seul Dieu, et Marcion la refusait.</p>",
+  "raison": "Coupe. L'abrégé 12 consacre sa leçon 4 aux figures, avec Jonas et ce même verset. Reste ici ce qui est propre à cette paire : la typologie suppose un seul Dieu.",
+  "source": "abrégé 12, leçon 4, lignes 235 à 243 ; 21/09.txt, ligne 789",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Une valeur qui demeure », liturgie",
+  "avant": " L'Église fait de même. Elle lit l'Ancien Testament à la messe et prie chaque jour avec les psaumes. Dans la nuit de Pâques, elle peut en entendre jusqu'à sept lectures avant l'annonce de la Résurrection.</p>",
+  "apres": " L'Église, elle aussi, lit l'Ancien Testament à la messe et prie chaque jour avec les psaumes.</p>",
+  "raison": "Coupe. L'abrégé 12 parle déjà de la nuit de Pâques et des lectures du dimanche.",
+  "source": "abrégé 12, leçons 4 et 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Des dons irrévocables », trois mots",
+  "avant": "Il y a discontinuité : les sacrifices du Temple ont cessé. Il y a progression : l'Alliance promise par Jérémie est venue. Et l'histoire n'est pas finie : les deux Testaments regardent ensemble vers son terme, {1 Corinthiens 15:28|afin que Dieu soit tout en tous}.</p>",
+  "apres": "Il y a discontinuité : les sacrifices du Temple laissent place au sacrifice unique du Christ. Il y a progression : l'Alliance promise par Jérémie est venue.</p>",
+  "raison": "La cause manquait : on pouvait croire que les sacrifices ont cessé à cause de la ruine du Temple. La dernière phrase, qui ouvre un autre sujet, est coupée.",
+  "source": "21/09.txt, leçon 12, tableau des trois mots",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel, dernier point",
+  "avant": "<li>Continuité, discontinuité et progression résument le lien des deux Testaments.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Trois mots savants qui, seuls, n'apprennent rien ; ils sont expliqués dans la leçon.",
+  "source": "leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2 (coupe)",
+  "avant": "<exercice nom=\"Relier le Verbe et l'Ancien Testament\" niveau=\"2\" lecons=\"2 4 5\">Pourquoi celui qui rejette l'Ancien Testament finit-il par perdre aussi le Christ ? Servez-vous de Marcion, puis de l'adage de saint Augustin.\n<corrige><p>Marcion voulait un Christ plus pur. Comme il attribuait la matière à un autre dieu, il a dû lui retirer sa naissance et sa chair : il n'est resté qu'une apparence. Or saint Jean dit que le Verbe s'est fait chair, et que ce Verbe a tout créé. Augustin aide à voir une autre perte. Les mots qui disent qui est Jésus, Messie, Agneau, Verbe, viennent des Écritures d'Israël, où il était caché. Sans elles, le Nouveau Testament devient un livre sans racines.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe. Il réunit le corrigé 1 de la leçon 4 (la chair du Christ) et le corrigé 2 de la leçon 5 (les mots venus d'Israël). À garder si l'on veut trois exercices de bilan.",
+  "source": "leçon 4, exercice 1 ; leçon 5, exercice 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Ce qui demeure et ce qui cesse », Lévitique",
+  "avant": "<p>Un texte dont le rite a cessé continue d'instruire. Le Lévitique, qui règle les sacrifices, fait comprendre ce que veut dire « l'Agneau de Dieu ».</p>\n",
+  "apres": "",
+  "raison": "Coupe. La question qui ferme la partie dit déjà que les rites se méditent comme des figures, et l'Agneau est expliqué à la leçon 5.",
+  "source": "leçon 6, ligne 420 ; leçon 5, ligne 328",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "leçon 3 du cours 8, « Une voix du milieu du feu »",
+  "avant": "Ces dix paroles ont ainsi un rang à part dans toute la Loi : elles en sont le cœur, entendu de la bouche même de Dieu.</p>",
+  "apres": "Un verset voisin garde pourtant une place à Moïse : « <i>tandis que moi, je me tenais entre le Seigneur et vous pour vous rapporter sa parole, car vous aviez peur du feu et vous n’étiez pas montés sur la montagne.</i> » <b>Deutéronome 5:5</b>. Le livre tient les deux : le peuple entend la voix de Dieu, et il a déjà besoin d’un médiateur. Ces dix paroles ont ainsi un rang à part dans toute la Loi : elles en sont le cœur, entendu de la bouche même de Dieu.</p>",
+  "raison": "Le cours cite Deutéronome 5:22 sans dire que 5:5 place Moïse entre Dieu et le peuple. Le lecteur qui ouvre le chapitre le verra.",
+  "source": "Deutéronome 5:4-5 et 5:22-27 ; 21/08.txt, leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "leçon 8 du cours 8, encadré Attention sur le prédicateur",
+  "avant": "Le concile le dit du magistère, la charge d’enseigner des évêques unis au pape :",
+  "apres": "Le concile le dit du Magistère, la charge, confiée aux évêques unis au pape, d’interpréter la Parole de Dieu avec autorité :",
+  "raison": "Majuscule relevée par le rédacteur, confirmée. La définition oubliait le rôle d'interprète que donne le même numéro du concile.",
+  "source": "Dei Verbum 10 ; Catéchisme 85",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "leçon 8 du cours 8, corrigé de « Tout prédicateur ? »",
+  "avant": "Le magistère n’est pas au-dessus de la Parole de Dieu, il la sert",
+  "apres": "Le Magistère n’est pas au-dessus de la Parole de Dieu, il la sert",
+  "raison": "Même majuscule, deuxième endroit, que le rédacteur n'avait pas vu.",
+  "source": "21/09.txt, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section du Décalogue, « une voix »",
+  "avant": "Ces dix paroles, Dieu les adresse lui-même à tout le peuple, sans passer par Moïse.",
+  "apres": "Ces dix paroles, Dieu les fait entendre à tout le peuple ; le reste de la Loi lui viendra par Moïse.",
+  "raison": "« Sans passer par Moïse » contredit Deutéronome 5:5, où Moïse se tient entre le Seigneur et le peuple pour rapporter sa parole.",
+  "source": "Deutéronome 5:4-5 et 5:22 ; Exode 20:19",
+  "gravite": "important"
+ }
+]

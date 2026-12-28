@@ -1,0 +1,209 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel",
+  "avant": "<li>L'Église en a écarté l'analyse marxiste et la lutte des classes tenue pour loi de l'histoire.</li>",
+  "apres": "<li>Des théologies de la libération, l'Église a reçu cette préférence, et elle a écarté l'analyse marxiste et la lutte des classes tenue pour loi de l'histoire.</li>",
+  "raison": "« En » renvoie à l'option pour les pauvres : on croirait qu'elle était marxiste à l'origine et que l'Église l'a corrigée. L'option vient de l'Écriture et de Puebla, avec ses garde-fous ; ce qui a été trié, ce sont les théologies de la libération.",
+  "source": "Cours 5, leçons 4 (Attention) et 5 ; Libertatis nuntius (1984)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, objectif 2",
+  "avant": "<li>Expliquer d'où vient l'expression « option préférentielle pour les pauvres » et ce que l'Église en a écarté.</li>",
+  "apres": "<li>Expliquer d'où vient l'expression « option préférentielle pour les pauvres », et ce que l'Église a reçu et écarté des théologies de la libération.</li>",
+  "raison": "Même contresens que dans L'essentiel.",
+  "source": "Cours 5, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Je sais… » 2",
+  "avant": "Je sais expliquer d'où vient l'option préférentielle pour les pauvres et ce que l'Église en a écarté.",
+  "apres": "Je sais expliquer d'où vient l'expression « option préférentielle pour les pauvres », et ce que l'Église a reçu et écarté des théologies de la libération.",
+  "raison": "Même contresens, et accord avec l'objectif.",
+  "source": "Cours 5, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, question",
+  "avant": "donc elle a condamné l'option pour les pauvres. » Corrigez cette phrase.",
+  "apres": "donc elle a condamné l'option pour les pauvres. » Corrigez cette phrase, et dites d'où vient l'expression.",
+  "raison": "L'objectif demande l'origine de l'expression, et l'exercice ne l'éprouvait pas.",
+  "source": "Objectif 2 de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "L'option pour les pauvres fait partie de ce qu'elle a reçu, et quatre papes l'ont enseignée depuis.",
+  "apres": "L'option pour les pauvres fait partie de ce qu'elle a reçu : les évêques d'Amérique latine l'ont préparée à Medellín et nommée à Puebla, et quatre papes l'ont enseignée depuis.",
+  "raison": "Le corrigé doit répondre à la question sur l'origine.",
+  "source": "Cours 5, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un jugement moral, sans programme »",
+  "avant": "entre le capitalisme et le collectivisme. L'Église n'a pas de modèle à proposer et n'est liée à aucun parti. Elle juge tous les systèmes d'après la vérité sur l'homme.</p>",
+  "apres": "entre le capitalisme et le collectivisme, qui remet à la collectivité les terres et les usines. L'Église n'a pas de modèle à proposer et n'est liée à aucun parti. Elle juge tous les systèmes d'après la vérité sur l'homme. Elle a condamné le collectivisme marxiste dans ses principes. Elle reconnaît le rôle de l'entreprise, du marché et du profit, et refuse un marché sans règles, qui oublierait le bien commun.</p>",
+  "raison": "Le cours avertit que refuser la « troisième voie » ne met pas les deux systèmes à égalité et n'est pas un silence. Sans cette nuance, chaque camp complète à sa façon. « Collectivisme » n'était expliqué qu'à la leçon 2.",
+  "source": "Cours 1, leçon 2 (Attention) ; Centesimus annus 42-43",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Trois niveaux »",
+  "avant": "engagent plus fortement que les applications liées à une époque. Plus on descend",
+  "apres": "engagent plus fortement que les applications liées à une époque. Celles-ci demandent aussi une volonté loyale d'adhésion, et l'Église peut les revoir avec le temps. Plus on descend",
+  "raison": "Accord avec les abrégés 03 (une intervention prudentielle demande elle aussi la soumission religieuse, et il ne revient pas à chacun de la déclarer dépassée) et 92 (les jugements concrets se reçoivent avec respect). Seule, la phrase laissait croire qu'une application est un simple avis.",
+  "source": "Abrégé 03, leçon 5 ; abrégé 92, leçon 6 ; Donum veritatis 24",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Voir, juger, agir »",
+  "avant": "aucun ne peut réclamer pour la sienne l'autorité de l'Église (concile Vatican II, <i>Gaudium et spes</i> 43).</p>",
+  "apres": "aucun ne peut réclamer pour la sienne l'autorité de l'Église (concile Vatican II, <i>Gaudium et spes</i> 43). Cette liberté ne va pas jusqu'à soutenir une loi contraire à un droit fondamental, comme le droit à la vie.</p>",
+  "raison": "Condition perdue : le pluralisme porte sur les moyens, non sur les exigences morales fondamentales.",
+  "source": "Cours 1, leçon 10 (Attention) ; Congrégation pour la doctrine de la foi, note doctrinale de 2002",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Un droit et un devoir » (entreprise)",
+  "avant": "Ils peuvent avoir part aux décisions, aux résultats, à la propriété. La forme à choisir",
+  "apres": "Ils doivent prendre une part active à sa vie, par les décisions, les résultats ou la propriété, sans que l'entreprise perde une direction capable de trancher. La forme à choisir",
+  "raison": "« Peuvent » affaiblit un principe que le cours dit constant (« doivent avoir une part active »). L'autre borne du concile manquait aussi : l'unité de direction.",
+  "source": "Cours 8, leçon 3 (Attention et texte) ; Gaudium et spes 68",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une terre destinée à tous »",
+  "avant": "Dans l'extrême nécessité seulement, celui qui n'a aucun autre moyen de survivre peut prendre l'indispensable sur les richesses d'autrui, et ce n'est pas un vol.",
+  "apres": "Dans l'extrême nécessité seulement, celui dont la vie est menacée et qui n'a aucun autre moyen de survivre peut prendre l'indispensable sur les richesses d'autrui, sans mettre le propriétaire dans la même détresse. Ce n'est pas un vol.",
+  "raison": "Accord avec l'abrégé 89, qui donne quatre conditions : danger présent et manifeste, pas d'autre moyen, l'indispensable, ne pas mettre le propriétaire dans la même détresse.",
+  "source": "Abrégé 89, leçon 2 ; cours 4, leçon 2 ; Gaudium et spes 69 ; Catéchisme 2408",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Trois éléments, un ordre »",
+  "avant": "Le bien commun s'étend aujourd'hui à toute la famille humaine et aux générations futures. La manière d'organiser cette entente entre les peuples relève, elle, de la prudence politique.",
+  "apres": "Le bien commun s'étend aujourd'hui à toute la famille humaine et aux générations futures. Celui de chaque nation reste légitime, mais il ne peut pas se construire contre celui des autres. La manière d'organiser l'entente entre les peuples relève de la prudence politique.",
+  "raison": "Nuance du cours perdue, importante pour l'équilibre : l'universel n'abolit pas le bien commun de la nation. « Cette entente » ne renvoyait à rien.",
+  "source": "Cours 3, leçon 10 (Attention) ; diagramme, bien commun universel",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Un droit et un devoir » (démocratie)",
+  "avant": "l'Église apprécie la démocratie, qui permet",
+  "apres": "l'Église apprécie la démocratie, sans en faire le seul régime légitime : elle permet",
+  "raison": "Nuance du cours perdue.",
+  "source": "Cours 8, leçon 4 (Attention) ; Centesimus annus 46",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Un droit et un devoir » (vote)",
+  "avant": "la prudence cherche le meilleur choix possible, sans jamais soutenir",
+  "apres": "la prudence cherche, parmi les choix réels, celui qui sert le mieux le bien commun et limite le plus le mal, sans jamais soutenir",
+  "raison": "« Le meilleur choix possible » n'aide pas l'électeur devant deux programmes imparfaits. Le cours donne le critère.",
+  "source": "Cours 8, leçon 6 (Attention)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1, question",
+  "avant": "et aucun candidat ne me convient tout à fait. » Répondez à ces deux raisons.",
+  "apres": "et aucun candidat ne me convient tout à fait. » Répondez à ces deux raisons, et dites à quoi l'on reconnaît un vote juste.",
+  "raison": "L'objectif 1 demande à quoi l'on reconnaît un vote juste, et l'exercice ne l'éprouvait pas.",
+  "source": "Objectif 1 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1",
+  "avant": "Une élection est une œuvre commune, comme un mur auquel chacun apporte sa pierre. Celui qui s'abstient compte sur les autres. Quant au candidat parfait, on l'attendrait toujours : on choisit, parmi les possibilités réelles, celle qui sert le mieux le bien commun, après s'être informé et en conscience.",
+  "apres": "Une élection est une œuvre commune, et celui qui s'abstient compte sur les autres. Quant au candidat parfait, on l'attendrait toujours : on choisit, parmi les possibilités réelles, celle qui sert le mieux le bien commun. Un vote juste est libre, éclairé, orienté vers ce bien et conforme à une conscience formée.",
+  "raison": "Répond à la question ajoutée ; l'image du mur est retirée pour ne pas allonger.",
+  "source": "Cours 8, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « L'une par l'autre »",
+  "avant": "<p>Saint Paul écrit aux Galates :",
+  "apres": "<p>« Assistanat » juge ici une façon d'aider, et non les personnes que l'on aide.</p>\n<p>Saint Paul écrit aux Galates :",
+  "raison": "Dans le débat français, le mot vise souvent les allocataires. Une personne aidée peut se croire accusée, et un lecteur de gauche y lire un slogan. Benoît XVI parle au contraire d'une aide qui « humilie celui qui est dans le besoin ».",
+  "source": "Cours 6, leçon 8 ; Caritas in veritate 58",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, question",
+  "avant": "« Pie XI recommandait en 1931 des corps professionnels ; un catholique doit les réclamer aujourd'hui. »",
+  "apres": "« Pie XI recommandait en 1931 des corps professionnels, où patrons et ouvriers d'un même métier se réunissent ; un catholique doit les réclamer aujourd'hui. »",
+  "raison": "Terme employé sans explication.",
+  "source": "Cours 1, leçon 2 (exemple)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": "<p>Au premier manque le respect de la personne, au deuxième le développement, au troisième la paix.",
+  "apres": "<p>Au premier manque le respect de la personne, et son calme n'est donc pas une vraie paix. Au deuxième manque le développement, au troisième la paix.",
+  "raison": "La leçon dit que le silence imposé par la peur n'est pas la paix : le corrigé laissait croire que ce pays la possède.",
+  "source": "Leçon 3, carte « La paix » ; cours 3, leçons 4 et 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, question",
+  "avant": "Un juré veut l'acquitter « parce que Dieu est du côté des pauvres ». A-t-il compris la Bible ?",
+  "apres": "Un juge veut lui donner raison « parce que Dieu est du côté des pauvres ». A-t-il compris la Bible ? Appuyez-vous sur ce qu'elle dit de Dieu et de la Loi.",
+  "raison": "Un jury ne juge pas une dégradation de logement. Et l'objectif 1 (montrer que cet amour vient de Dieu tel que la Bible le fait connaître) n'était éprouvé qu'à moitié.",
+  "source": "Objectif 1 de la leçon ; Lévitique 19:15",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "<p>À moitié. Dieu défend le pauvre, et la Loi défend pourtant de le favoriser dans un procès.",
+  "apres": "<p>À moitié. Dieu a entendu le cri des esclaves d'Égypte, et sa Loi réserve une part au pauvre. Mais elle défend aussi de le favoriser dans un procès.",
+  "raison": "Le corrigé montre d'où vient l'amour des pauvres ; il évite aussi « défend » employé deux fois en deux sens.",
+  "source": "Exode 3:7 ; Deutéronome 24:19 ; Lévitique 19:15",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une terre destinée à tous », dernier paragraphe",
+  "avant": "Le principe dépasse le sol et ses fruits. Il s'étend à l'eau et au climat, dont tous dépendent, et au savoir et aux techniques,",
+  "apres": "Le principe s'étend à l'eau et au climat, dont tous dépendent, ainsi qu'au savoir et aux techniques,",
+  "raison": "Resserré, pour compenser les ajouts.",
+  "source": "Cours 4, leçons 6 et 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « Loi naturelle »",
+  "avant": "Saint Paul la dit <i>« inscrite dans leur cœur »</i> <b>Romains 2:15</b>.",
+  "apres": "Saint Paul écrit des païens que <i>« l’œuvre voulue par la Loi est inscrite dans leur cœur »</i> <b>Romains 2:15</b>.",
+  "raison": "Ce qui est inscrit, dans la Chérubin, est « l’œuvre voulue par la Loi » ; et « leur » n'avait pas d'antécédent.",
+  "source": "Romains 2:14-15 (Chérubin) ; cours 1, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:91",
+  "ou": "cours 6, leçon 8, L'essentiel",
+  "avant": "Saint Paul demande de porter les fardeaux les uns des autres, et que chacun porte sa propre charge :",
+  "apres": "Saint Paul demande de porter les fardeaux les uns des autres, et ajoute que chacun portera son propre fardeau :",
+  "raison": "Galates 6:5 est une affirmation au futur, non une demande.",
+  "source": "Galates 6:2.5 (Chérubin)",
+  "gravite": "léger"
+ }
+]

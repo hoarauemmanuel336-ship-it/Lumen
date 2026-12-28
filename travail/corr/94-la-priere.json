@@ -1,0 +1,284 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Avec les mots de l'Église »",
+  "avant": "<p>On peut parler à Dieu avec ses propres mots, ou avec ceux que l'Église nous donne. À Marie, on dit ceux de l'ange et de sa parente Élisabeth, puis l'on demande son aide :</p>",
+  "apres": "<p>On peut parler à Dieu avec ses propres mots, ou avec ceux que l'Église nous donne. La première prière à savoir est celle de Jésus :</p>\n<p>« Notre Père, qui es aux cieux, que ton nom soit sanctifié, que ton règne vienne, que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd'hui notre pain de ce jour. Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés. Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal. Amen. »</p>\n<p>À Marie, on dit les mots de l'ange et ceux de sa parente Élisabeth, puis l'on demande son aide :</p>",
+  "raison": "La leçon demande dès ce matin de dire « lentement le Notre Père », mais son texte n'est donné qu'à la leçon 5, et jamais dans la forme que l'on prie : un débutant qui ne le sait pas ne peut pas faire ce qu'on lui demande.",
+  "source": "Cours 6, leçon 1 (tableau des deux textes)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « La prière de Jésus »",
+  "avant": "<p>À la messe, on dit « pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés ». Le sens est le même.",
+  "apres": "<p>Quand on le prie, à la messe ou chez soi, on remplace la phrase sur les dettes par « pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés ». Le sens est le même.",
+  "raison": "Dire quelle phrase change, sinon le novice peut croire que cette demande s'ajoute au texte, ou que la forme de la messe ne vaut qu'à la messe.",
+  "source": "Cours 6, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Que ta volonté soit faite »",
+  "avant": "<p>Dieu ne veut jamais le mal. Dire « c'était la volonté de Dieu »",
+  "apres": "<p>Dieu ne veut jamais le mal. Il le permet, sans que nous sachions toujours pourquoi. Dire « c'était la volonté de Dieu »",
+  "raison": "La permission manque, alors que le cours la donne chaque fois. Sans elle, le lecteur éprouvé conclut que Dieu n'a pas pu empêcher le mal, ou que rien n'est expliqué.",
+  "source": "Cours 6, leçon 14 (« il le permet et peut en tirer un bien ») ; cours 3, leçon 7 ; CEC 311-312, 324",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel",
+  "avant": "<li>La volonté de Dieu est toujours bonne, et Dieu ne veut jamais le mal.</li>",
+  "apres": "<li>La volonté de Dieu est toujours bonne : il ne veut jamais le mal, même quand il le permet.</li>",
+  "raison": "Même nuance que dans la leçon.",
+  "source": "Cours 6, leçon 14, L'essentiel",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau, la volonté",
+  "avant": "<td>Que se réalise le dessein de Dieu, qui veut le salut de tous.</td>",
+  "apres": "<td>Que se réalise le dessein de Dieu, qui veut le salut de tous, et que nous fassions ce qu'il attend de nous.</td>",
+  "raison": "L'obéissance manque, et le corrigé 2 g rattache pourtant à cette demande « Fais que je suive ce que tu attends de moi » : le lecteur ne pouvait pas le trouver.",
+  "source": "Cours 6, leçon 14 (« nous obéissons à ce que Dieu commande »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Quand Dieu semble ne pas répondre »",
+  "avant": "Nous demandons parfois par convoitise, ou un bien qui n'en serait pas un pour nous.</li>",
+  "apres": "Nous demandons parfois par convoitise, ou un bien qui n'en serait pas un pour nous. Prier pour la vie de son enfant n'a rien d'une mauvaise demande.</li>",
+  "raison": "Le passage part de parents dont l'enfant est mort, et la deuxième raison dit aussitôt que « notre demande n'est pas toujours bonne » : lue par eux, elle blesse. Le cours réserve cette raison à la convoitise et rappelle que les demandes des éprouvés sont « graves et légitimes ».",
+  "source": "Cours 7, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, l'acédie",
+  "avant": "<td>La volonté elle-même se relâche : on fuit la prière, dégoûté et découragé.</td><td>Rester, viser une prière plus courte et la tenir.</td>",
+  "apres": "<td>La volonté elle-même se relâche : on fuit la prière, dégoûté et découragé.</td><td>Rester, viser une prière plus courte et la tenir. L'éprouver est une tentation, et non un péché ; y céder volontairement en est un.</td>",
+  "raison": "Nommée « paresse spirituelle » sans plus, l'acédie culpabilise celui qui l'éprouve. Le cours en fait un encadré.",
+  "source": "Cours 7, leçon 10, encadré « Attention » ; CEC 2733",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, sous le tableau de la lectio",
+  "avant": "d'autres, on ne dépasse pas la lecture.</p>",
+  "apres": "d'autres, on ne dépasse pas la lecture. La contemplation est un don de Dieu : si elle ne vient pas, la prière n'en est pas moins bonne.</p>",
+  "raison": "Le tableau présente la contemplation comme une étape que l'on fait. Le cours y insiste : elle se reçoit, et peut ne pas venir. Un débutant croirait avoir échoué.",
+  "source": "Cours 5, leçon 8 (« Elle peut aussi ne pas venir du tout, et la lectio n'en est pas moins bonne ») ; diagramme (« Ce silence, Dieu le donne »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "<p>Jésus demande d'abord que la coupe s'éloigne. Il ne cache ni sa peur, ni ce qu'il voudrait. Sa confiance paraît dans la suite, quand il remet sa volonté à celle du Père. On peut donc demander la fin d'une épreuve, et s'abandonner à Dieu dans la même prière.</p>",
+  "apres": "<p>Jésus demande que la coupe s'éloigne. Il ne cache ni sa peur, ni ce qu'il voudrait. Sa confiance est là dès les premiers mots, « si tu le veux », et il remet sa volonté à celle du Père. Sur la croix, il crie sa détresse avec un psaume, puis il s'abandonne entre les mains du Père. On peut donc demander la fin d'une épreuve, et s'en remettre à Dieu dans la même prière.</p>",
+  "raison": "« Sa confiance paraît dans la suite » laisse croire que Jésus résiste, puis cède ; le cours l'écarte : sa demande est « déjà posée sous condition ». Et l'objectif nommé (« jusque sur la croix ») n'était pas éprouvé.",
+  "source": "Cours 2, leçon 15, encadré ; Luc 22:42",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, énoncé 2",
+  "avant": "Que répond la prière de Jésus ?\n",
+  "apres": "Que répond la prière de Jésus, à Gethsémani puis sur la croix ?\n",
+  "raison": "Accorde l'exercice à l'objectif « jusque sur la croix ».",
+  "source": "Objectifs de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, énoncé 1",
+  "avant": "Qui vous vient en aide, et comment, si vous voulez prier pour quelqu'un qui a mal agi ?",
+  "apres": "Qui vous vient en aide, et comment, si vous ne savez pas par quoi commencer ? si vous voulez prier pour quelqu'un qui a mal agi ?",
+  "raison": "Le « Je sais… » nomme Abraham, que l'exercice n'éprouvait pas.",
+  "source": "Objectifs de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1",
+  "avant": "<corrige><p>Moïse a intercédé pour un peuple coupable, sans nier sa faute.",
+  "apres": "<corrige><p>Abraham commence par écouter Dieu et lui obéir ; les mots viennent plus tard. Moïse a intercédé pour un peuple coupable, sans nier sa faute.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 2, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, la prière humble",
+  "avant": "Le premier remercie Dieu d'être meilleur que les autres.",
+  "apres": "Le premier, un pharisien, membre d'un groupe juif très attaché à la Loi, remercie Dieu de n'être pas comme les autres.",
+  "raison": "L'exercice 3 parle de « ce pharisien », mot jamais employé ni expliqué dans l'abrégé.",
+  "source": "Luc 18:10-11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, énoncé 1",
+  "avant": "Écrivez une prière du soir de quelques lignes pour la journée que vous venez de vivre.",
+  "apres": "Écrivez une phrase pour offrir votre journée de demain, puis une prière du soir de quelques lignes pour celle que vous venez de vivre.",
+  "raison": "L'objectif et le « Je sais… » disent « du matin et du soir » ; l'exercice n'éprouvait que le soir.",
+  "source": "Objectifs de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "<corrige><p>Par exemple : « Seigneur, merci pour le repas avec ma sœur",
+  "apres": "<corrige><p>Par exemple, le matin : « Seigneur, je te donne cette journée et la réunion qui m'inquiète. » Le soir : « Seigneur, merci pour le repas avec ma sœur",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 1, leçon sur la prière du matin et du soir",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1, fin",
+  "avant": "On y trouve le merci, le pardon, la demande et l'abandon.",
+  "apres": "On trouve dans celle du soir le merci, le pardon, la demande et l'abandon.",
+  "raison": "Accord avec la correction précédente.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, le signe de la croix",
+  "avant": "en portant la main au front, à la poitrine, puis à chaque épaule :",
+  "apres": "en portant la main droite au front, à la poitrine, à l'épaule gauche, puis à l'épaule droite :",
+  "raison": "Celui qui ne l'a jamais fait ne peut pas suivre « à chaque épaule ». C'est l'usage latin, celui des lecteurs du site ; les Orientaux touchent d'abord l'épaule droite.",
+  "source": "Usage de l'Église latine",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, énoncé 2",
+  "avant": "alors j'écourte de plus en plus. » Que conseillez-vous ?",
+  "apres": "alors j'écourte de plus en plus. » Rappelez ce qu'est l'oraison, puis dites ce que vous conseillez.",
+  "raison": "Le « Je sais… » porte aussi sur ce qu'est l'oraison, que l'exercice ne demandait pas.",
+  "source": "Objectifs de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "<corrige><p>Fixer une durée plus modeste",
+  "apres": "<corrige><p>L'oraison est un temps d'amitié en silence avec Dieu, dont on se sait aimé. Mon conseil : fixer une durée plus modeste",
+  "raison": "Suite de la correction précédente.",
+  "source": "CEC 2709",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, énoncé 1",
+  "avant": "Pourquoi le pain ne vient-il qu'en quatrième, et pourquoi dit-on « notre » pain ?",
+  "apres": "Que dit-on à Dieu en l'appelant « Notre Père, qui es aux cieux » ? Pourquoi le pain ne vient-il qu'en quatrième ?",
+  "raison": "Le « Je sais… » porte sur l'adresse et l'ordre ; l'adresse n'était pas demandée.",
+  "source": "Objectifs de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1",
+  "avant": "<corrige><p>L'adresse nous a placés en enfants devant leur Père. Un enfant aimant s'intéresse d'abord à lui : son nom, son règne, sa volonté. Il lui confie ensuite sa faim, avec confiance. Et il dit « notre », parce qu'il a des frères : celui qui demande « notre pain » accepte de partager le sien avec ceux qui n'en ont pas.</p></corrige>",
+  "apres": "<corrige><p>On lui parle avec la confiance d'un enfant, au milieu de ses frères, et l'on reconnaît sa grandeur. Un enfant aimant s'intéresse d'abord à son Père : son nom, son règne, sa volonté. Il lui confie ensuite sa faim. Il dit alors « notre pain », et accepte de partager le sien avec ceux qui n'en ont pas.</p></corrige>",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 6, leçons 9 à 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, question sur la colère",
+  "avant": "Le sentiment ne nous obéit pas ; la décision de ne pas se venger, elle, dépend de nous.",
+  "apres": "Le sentiment ne nous obéit pas. La décision de ne pas se venger, nous pouvons la prendre, avec l'aide de l'Esprit Saint.",
+  "raison": "« Dépend de nous » laisse croire que l'on pardonne par ses seules forces. Le Catéchisme dit que c'est le cœur offert à l'Esprit Saint qui change la blessure en compassion.",
+  "source": "CEC 2842-2843 ; cours 6, leçon 16",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un enfant qui parle à son Père »",
+  "avant": "Celui qui n'est pas baptisé peut lui aussi se tourner vers Dieu, qui appelle tout homme.",
+  "apres": "Celui qui n'est pas baptisé peut lui aussi se tourner vers Dieu, qui appelle tout homme, et même dire le Notre Père.",
+  "raison": "Le débutant n'est pas toujours baptisé, et la leçon 3 lui propose le Notre Père : il doit savoir qu'il peut le dire.",
+  "source": "Cours 6, leçon 6, encadré",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Pourquoi demander ? »",
+  "avant": "Saint Thomas d'Aquin explique que Dieu a voulu,",
+  "apres": "Saint Thomas d'Aquin, théologien du XIIIe siècle, explique que Dieu a voulu,",
+  "raison": "Nom propre non présenté à son premier emploi.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « La prière de Jésus »",
+  "avant": "Mais elle montre, dit saint Augustin, ce qu'il est juste de demander.",
+  "apres": "Mais elle montre, dit saint Augustin, évêque en Afrique du Nord, mort en 430, ce qu'il est juste de demander.",
+  "raison": "Nom propre non présenté à son premier emploi.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, après le tableau",
+  "avant": "saint Ignace de Loyola donne une règle sûre :",
+  "apres": "saint Ignace de Loyola, fondateur des jésuites au XVIe siècle, donne une règle sûre :",
+  "raison": "Nom propre non présenté à son premier emploi.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « L'oraison », dernière question",
+  "avant": "<verifie>Quelle différence y a-t-il entre méditer et faire oraison ?<reponse>Dans la méditation, on cherche à comprendre, à partir d'un texte ou d'une image. Dans l'oraison, le regard se pose sur le Seigneur lui-même. On peut encore y méditer un peu.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Redit ce que « Trois manières de prier » vient d'expliquer ; compense les ajouts.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "texte sous « Le Notre Père s'ouvre par une adresse »",
+  "avant": "À la messe, on dit « pardonne-nous nos offenses » et « délivre-nous du Mal » : c’est la même prière.",
+  "apres": "À la messe, on dit « pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés » : c’est la même prière.",
+  "raison": "La phrase signale ce que la messe dit autrement que la Bible du site ; or la Chérubin, citée juste avant, dit déjà « délivre-nous du Mal ».",
+  "source": "Matthieu 6:13 (Chérubin) ; audio de la paire",
+  "gravite": "important"
+ },
+ {
+  "cible": "audio",
+  "ou": "la prière de Jésus",
+  "avant": "avant de choisir les douze apôtres,",
+  "apres": "avant de choisir les douze Apôtres,",
+  "raison": "« les Apôtres » pour les Douze prend la majuscule.",
+  "source": "documentation/cours.md",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "l'Église naît dans la prière",
+  "avant": "Avant la Pentecôte, les apôtres étaient déjà réunis",
+  "apres": "Avant la Pentecôte, les Apôtres étaient déjà réunis",
+  "raison": "Même raison.",
+  "source": "documentation/cours.md",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "cours:94",
+  "ou": "cours 6, leçon 19, texte et mots clés",
+  "avant": "Enseignement des douze apôtres",
+  "apres": "Enseignement des douze Apôtres",
+  "raison": "Même règle ; les cours 02, 03, 23 et 80 l'écrivent déjà ainsi.",
+  "source": "documentation/cours.md",
+  "gravite": "léger",
+  "n": 2
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie « Vraiment »",
+  "avant": "il est inengendré, parce que comme Dieu il n'a pas de commencement.</p>",
+  "apres": "il est inengendré au sens où, Fils éternel du Père, il n'est pas créé et n'a pas de commencement. Le Credo dira plus tard avec plus de précision : « engendré, non pas créé ».</p>",
+  "raison": "Telle quelle, la phrase laisse croire que le Fils n'est engendré que de Marie, contre le Credo (« né du Père avant tous les siècles », « engendré, non pas créé »). Le cours donne la lecture d'Athanase : inengendré veut dire ni fait ni créé, étant le Fils éternel du Père. La nuance s'était perdue.",
+  "source": "Cours 3, leçon 11, partie « Engendré et inengendré » (03.txt, l. 989-990, 1036) ; Symbole de Nicée-Constantinople",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « Un pardon après le baptême »",
+  "avant": "Un ange vêtu en berger, le Pasteur, qui donne son nom au livre, apporte à Hermas une autre réponse. Le Seigneur, qui connaît la faiblesse des hommes, a eu pitié de sa créature et a établi une pénitence pour le baptisé tombé. Mais il « a une seule pénitence »",
+  "apres": "Un ange vêtu en berger, le Pasteur, qui donne son nom au livre, leur donne raison sur un point : le baptisé ne devrait plus pécher. Mais le Seigneur, qui connaît la faiblesse des hommes, a eu pitié de sa créature et a établi une pénitence pour celui qui est tombé. Cet homme « a une seule pénitence »",
+  "raison": "Dans le Précepte IV, l'ange commence par approuver les maîtres (« Ce que tu as entendu est juste ») avant d'annoncer la miséricorde. Parler seulement d'une « autre réponse » efface l'exigence du baptême, qui explique la limite. De plus, « il » pouvait se lire du Seigneur.",
+  "source": "Cours 6, leçon sur la pénitence, partie « Le dialogue du Précepte IV » (06.txt, l. 543-551)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Pourquoi Rome ? »",
+  "avant": "Beaucoup d'historiens pensent qu'un collège de presbytres dirigeait alors l'Église de Rome, et la question reste ouverte.",
+  "apres": "Beaucoup d'historiens pensent qu'un collège de presbytres dirigeait alors l'Église de Rome. D'autres jugent les indices trop minces, et la question reste ouverte.",
+  "raison": "La question est dite ouverte, mais un seul côté est donné. Le cours présente aussi les historiens pour qui ces indices « prouvent moins qu'il ne semble ».",
+  "source": "Cours 2, leçon 1, partie « Un évêque seul ou un collège de presbytres ? »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Pourquoi Rome ? »",
+  "avant": "il est le quatrième pape. Il avait connu les Apôtres.",
+  "apres": "il est le quatrième pape. Irénée dit aussi qu'il avait vu les Apôtres.",
+  "raison": "Le fait vient du témoignage d'Irénée ; le texte le dit alors sans l'affirmer en son nom.",
+  "source": "Cours 2, leçons 1 et 2 ; Contre les hérésies III, 3, 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, question",
+  "avant": "« Vous priez devant les reliques des saints : vous les adorez comme des dieux. » Répondez à partir du récit de Smyrne.",
+  "apres": "Racontez en quelques phrases la mort de Polycarpe. Puis répondez, à partir de ce récit, à celui qui vous dit : « Vous priez devant les reliques des saints : vous les adorez comme des dieux. »",
+  "raison": "L'objectif 2 et le « Je sais… » demandent de raconter le martyre de Polycarpe ; l'exercice ne le faisait pas.",
+  "source": "Objectifs de la leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "<corrige><p>Les chrétiens de Smyrne faisaient déjà la différence. Ils gardaient",
+  "apres": "<corrige><p>Polycarpe se cache à la demande des siens, puis ne fuit plus quand on vient l'arrêter. Sommé d'insulter le Christ, il refuse. Lié sur le bûcher, il prie et s'offre à Dieu, et un bourreau l'achève d'un coup de poignard.</p><p>Les chrétiens de Smyrne faisaient déjà la différence entre adorer et aimer. Ils gardaient",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 4, leçons 8 et 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3, question",
+  "avant": "« L'Église a retiré de la Bible des livres qui la gênaient, comme celui de Barnabé. »",
+  "apres": "« L'Église a retiré de la Bible des livres qui la gênaient, comme le <i>Pasteur</i> et l'<i>Épître de Barnabé</i>. »",
+  "raison": "L'objectif 3 et le « Je sais… » portent sur les deux livres ; l'exercice n'en traitait qu'un.",
+  "source": "Objectifs de la leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3",
+  "avant": "L'Église n'a pas retiré ce livre : l'ensemble des Églises ne l'y avait jamais mis, même si certains milieux l'ont copié à la suite des livres saints. Son lien avec les Apôtres n'était pas assuré, il contenait une thèse contraire à la foi reçue, et il n'était pas lu partout. Elle ne l'a pas caché non plus, puisqu'on l'a copié et qu'on le lit encore.",
+  "apres": "L'Église n'a pas retiré ces livres : l'ensemble des Églises ne les y avait jamais mis, même si certains milieux les ont copiés à la suite des livres saints. Le <i>Pasteur</i> était trop récent pour venir des Apôtres. L'origine de l'<i>Épître de Barnabé</i> n'était pas assurée, et elle contenait une thèse contraire à la foi reçue. Ni l'un ni l'autre n'était lu partout à l'assemblée. L'Église ne les a pas cachés non plus, puisqu'on les a copiés et qu'on les lit encore.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Leçon 5, partie « Pourquoi hors de la Bible ? » ; cours 7, critères du canon (07.txt, l. 926-931) ; diagramme, partie sur le canon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, carte « Marc »",
+  "avant": "<carte titre=\"Marc\">« Devenu l'interprète de Pierre », il a écrit",
+  "apres": "<carte titre=\"Marc\">Selon « le presbytre » que cite Papias, Marc, « devenu l'interprète de Pierre », a écrit",
+  "raison": "Papias ne parle pas de lui-même : il rapporte la parole du presbytre. Le corrigé 3 s'appuie sur ce point, que la leçon ne disait pas.",
+  "source": "Cours 5, leçon 6 (05.txt, l. 491, 530) ; Eusèbe, Histoire ecclésiastique III, 39, 15",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, question",
+  "avant": "on ne peut rien croire de ce qu'il dit des Évangiles. » Qu'en pensez-vous ?",
+  "apres": "on ne peut rien croire de ce qu'il dit des Évangiles. » Rappelez ce qu'il en dit, puis donnez votre avis.",
+  "raison": "L'objectif 3 demande de dire ce que Papias apporte ; la question ne le demandait pas.",
+  "source": "Objectifs de la leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3",
+  "avant": "<corrige><p>La conclusion va trop loin. Un homme peut rapporter fidèlement un renseignement et mal interpréter une promesse. Sur Marc, Papias tient son information d'un disciple qu'il nomme,",
+  "apres": "<corrige><p>Selon Papias, Marc a mis par écrit la prédication de Pierre, et Matthieu a rassemblé les paroles du Seigneur en langue hébraïque. La conclusion va trop loin : un homme peut rapporter fidèlement un renseignement et mal interpréter une promesse. Sur Marc, Papias tient son information d'un disciple du Seigneur, « le presbytre »,",
+  "raison": "Suite de la correction précédente ; et le disciple « qu'il nomme » reste inconnu du lecteur.",
+  "source": "Cours 5, leçon 6 (05.txt, l. 491, 563)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Une chaîne courte »",
+  "avant": "Les maîtres d'une doctrine secrète n'ont rien de pareil à montrer. Ses souvenirs s'accordaient avec les Écritures.",
+  "apres": "Une doctrine secrète échappe à cette vérification. Les souvenirs de Polycarpe s'accordaient aussi avec les Écritures.",
+  "raison": "Trop absolu : des gnostiques citaient eux aussi un maître, Glaucias pour Basilide, Theudas pour Valentin. Leur faiblesse est le secret, ce que dit d'ailleurs le corrigé 1.",
+  "source": "Cours 11, leçon 1 (11.txt, l. 28, 85) et tableau de la succession (l. 871)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Je suis chrétien »",
+  "avant": "<p>Son Église raconte sa mort dans une lettre. Elle montre",
+  "apres": "<p>Son Église raconte sa mort dans une lettre, le plus ancien récit de martyre chrétien conservé hors du Nouveau Testament. Elle montre",
+  "raison": "Le titre descriptif parle du « premier récit de martyre », mais la leçon ne le dit nulle part, et les Actes racontent déjà la mort d'Étienne.",
+  "source": "Cours 4, leçon 7 (04.txt, l. 641, 649)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, description",
+  "avant": "Une chaîne de témoins, le premier récit de martyre et l'origine de deux Évangiles.",
+  "apres": "Une chaîne de témoins, la mort d'un martyr et l'origine de deux Évangiles.",
+  "raison": "Même raison : le martyre d'Étienne est raconté dans les Actes.",
+  "source": "Actes 7 ; cours 4, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Quand un Père se trompe »",
+  "avant": "De grands auteurs l'ont suivi, comme saint Justin et saint Irénée",
+  "apres": "De grands auteurs ont partagé cette attente, comme saint Justin et saint Irénée",
+  "raison": "Rien ne montre que Justin la tienne de Papias ; le cours dit « partagée par Justin, Irénée et d'autres ».",
+  "source": "Cours 5, leçon 9 (05.txt, l. 814, 820)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, à retenir",
+  "avant": "Barnabé lit le Christ dans l'Ancien Testament, mais il a tort d'en priver Israël :",
+  "apres": "L'<i>Épître de Barnabé</i> lit le Christ dans l'Ancien Testament, mais elle a tort de priver Israël de l'Alliance :",
+  "raison": "Le livre n'est sans doute pas de Barnabé, qui est un saint du Nouveau Testament ; et c'est de l'Alliance que l'épître prive Israël, comme le dit la suite de la phrase.",
+  "source": "Leçon 5, parties « La Loi lue en esprit » et « Une erreur sur Israël »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1, question",
+  "avant": "elle devrait donc être dans la Bible. » Que répondez-vous ?",
+  "apres": "elle devrait donc être dans la Bible. » Répondez, en disant ce que sont les Pères apostoliques.",
+  "raison": "L'objectif 1 demande de dire ce que sont les Pères apostoliques ; l'exercice ne le demandait pas.",
+  "source": "Objectifs de la leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": "sans le recevoir parmi les Écritures. Il a la valeur d'un témoin très ancien.",
+  "apres": "sans le recevoir parmi les Écritures. Il compte parmi les Pères apostoliques, les plus anciens écrits chrétiens après le Nouveau Testament : l'Église les lit comme les premiers témoins de sa Tradition, sans les tenir pour inspirés.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Leçon 1, partie « Les premiers après les Apôtres »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "Le Fils vient avec bonté et donne sa vie.",
+  "apres": "Le Fils n'est pas envoyé pour effrayer : il vient avec bonté, pour persuader et pour sauver, et il donne sa vie.",
+  "raison": "L'objectif 3 (comment la lettre présente la venue du Fils) tient d'abord à « persuader, non contraindre », absent du corrigé.",
+  "source": "À Diognète 7, 3-4 ; cours 8 (08.txt, l. 701-705)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 3, leçon 11, Vérifiez, L'essentiel et corrigé ; bilan, corrigé 6",
+  "avant": "appelle Jésus « notre Dieu » plus d’une dizaine de fois",
+  "apres": "appelle Jésus « Dieu » plus d’une dizaine de fois, souvent « notre Dieu »",
+  "raison": "Le compte vaut pour le mot « Dieu » sous toutes ses formes ; la même leçon le dit et le montre par sa liste. Erreur 1 du rédacteur, confirmée.",
+  "source": "Cours 3, leçon 11 (03.txt, l. 961-972)",
+  "gravite": "léger",
+  "n": 4
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 4, introduction",
+  "avant": "un très vieil évêque d’Asie est brûlé vif dans le stade de sa ville.",
+  "apres": "un très vieil évêque d’Asie meurt sur le bûcher, dans le stade de sa ville.",
+  "raison": "Selon le Martyre (16, 1), le feu ne le consume pas et un bourreau l'achève d'un coup de poignard. Erreur 4 du rédacteur, confirmée.",
+  "source": "Cours 4, leçon 9 (04.txt, l. 886)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 4, introduction",
+  "avant": "Dans sa jeunesse, il a écouté l’apôtre Jean et d’autres hommes qui avaient vu le Seigneur",
+  "apres": "Dans sa jeunesse, il a écouté Jean, l’apôtre selon la tradition, et d’autres hommes qui avaient vu le Seigneur",
+  "raison": "La leçon 2 du même cours demande de ne pas donner ce point pour certain. Point 3 du rédacteur, confirmé.",
+  "source": "Cours 4, leçon 2, « Quel Jean ? », Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 4, leçon 10, question d'ouverture",
+  "avant": "le jour où leur évêque a été brûlé vif",
+  "apres": "le jour où leur évêque est mort sur le bûcher",
+  "raison": "Même raison que dans l'introduction du cours 4.",
+  "source": "Cours 4, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 7, leçon 1, repères",
+  "avant": "<repere titre=\"Vers 107\">",
+  "apres": "<repere titre=\"Vers 110\">",
+  "raison": "Les cours 1 à 4 et le diagramme disent « vers 110 » ; 107 vient d'un récit tardif et légendaire. Point 5 du rédacteur, confirmé.",
+  "source": "Cours 3, leçon 2 (03.txt, l. 145)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 7, exemple sur la Galatie",
+  "avant": "Ignace d’Antioche, vers 107, met en garde",
+  "apres": "Ignace d’Antioche, vers 110, met en garde",
+  "raison": "Les cours 1 à 4 et le diagramme disent « vers 110 » ; 107 vient d'un récit tardif et légendaire. Point 5 du rédacteur, confirmé. Troisième endroit, que le rédacteur n'avait pas relevé (07.txt, l. 254).",
+  "source": "Cours 3, leçon 2 (03.txt, l. 145)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 7, leçon 8, partie « Un des premiers témoins du dimanche »",
+  "avant": "Ignace d’Antioche, vers 107, écrit aux chrétiens",
+  "apres": "Ignace d’Antioche, vers 110, écrit aux chrétiens",
+  "raison": "Les cours 1 à 4 et le diagramme disent « vers 110 » ; 107 vient d'un récit tardif et légendaire. Point 5 du rédacteur, confirmé.",
+  "source": "Cours 3, leçon 2 (03.txt, l. 145)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les presbytres",
+  "avant": "les récits des filles de l’apôtre Philippe",
+  "apres": "les récits des filles de Philippe",
+  "raison": "Le Nouveau Testament donne des filles prophétesses à Philippe l'évangéliste, l'un des Sept ; les traditions d'Asie semblent avoir fondu les deux hommes. Erreur 2 du rédacteur, confirmée.",
+  "source": "Actes 21:8-9 ; cours 5, leçon 1 (05.txt, l. 32-36, 88)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "l'évêque de Hiérapolis",
+  "avant": "gardait la mémoire de l’apôtre Philippe et de ses filles",
+  "apres": "gardait la mémoire de Philippe et de ses filles",
+  "raison": "Le Nouveau Testament donne des filles prophétesses à Philippe l'évangéliste, l'un des Sept ; les traditions d'Asie semblent avoir fondu les deux hommes. Erreur 2 du rédacteur, confirmée.",
+  "source": "Actes 21:8-9 ; cours 5, leçon 1 (05.txt, l. 32-36, 88)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Polycarpe, présentation",
+  "avant": "Jeune, il avait écouté l’apôtre Jean",
+  "apres": "Jeune, il avait écouté Jean, l’apôtre selon la tradition",
+  "raison": "Le diagramme donne pour certain ce que le cours présente comme la position de la tradition, discutée par des historiens. Point 3 du rédacteur, confirmé.",
+  "source": "Cours 4, leçon 2, Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Polycarpe et Papias, introduction",
+  "avant": "Polycarpe, à Smyrne, avait écouté l’apôtre Jean et fut écouté",
+  "apres": "Polycarpe, à Smyrne, avait écouté Jean, l’apôtre selon la tradition, et fut écouté",
+  "raison": "Le diagramme donne pour certain ce que le cours présente comme la position de la tradition, discutée par des historiens. Point 3 du rédacteur, confirmé.",
+  "source": "Cours 4, leçon 2, Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Le Martyre de Polycarpe",
+  "avant": "Polycarpe est brûlé vif dans le stade de Smyrne.",
+  "apres": "Polycarpe meurt sur le bûcher dans le stade de Smyrne, achevé d’un coup de poignard.",
+  "raison": "Le feu ne le consume pas, un bourreau l'achève ; le diagramme ne le disait nulle part. Point 4 du rédacteur, confirmé.",
+  "source": "Martyre de Polycarpe 16, 1 ; cours 4, leçon 9",
+  "gravite": "léger"
+ }
+]

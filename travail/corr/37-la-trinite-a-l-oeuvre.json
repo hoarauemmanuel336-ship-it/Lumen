@@ -1,0 +1,173 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, question (l. 67)",
+  "avant": "Un auteur écrit : « Sur la croix, Dieu devient enfin vraiment Père, Fils et Esprit. » Quelle erreur est-ce, et comment dire autrement ce qu'elle a de juste ?",
+  "apres": "Un auteur écrit : « Sur la croix, Dieu devient enfin vraiment Père, Fils et Esprit. » Un autre : « La Trinité est l'affaire des théologiens ; pour prier, savoir que Dieu existe suffit. » Quelle erreur fait chacun, et que lui répondre ?",
+  "raison": "L'objectif et le « Je sais… » annoncent les deux erreurs ; l'exercice n'éprouvait que la première.",
+  "source": "CONSIGNE.md (chaque objectif vraiment éprouvé) ; cours 1, leçons 8 et 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, corrigé",
+  "avant": "<corrige><p>Il confond Dieu et l'histoire. Selon cette phrase, Dieu serait incomplet avant la Croix et aurait besoin d'elle : elle cesserait d'être un don. Ce qu'il y a de juste est l'importance de la Croix pour connaître Dieu. On dira donc que la Croix révèle jusqu'où va l'amour éternel du Père, du Fils et de l'Esprit.</p></corrige>",
+  "apres": "<corrige><p>Le premier confond Dieu et l'histoire. Selon sa phrase, Dieu serait incomplet avant la Croix et aurait besoin d'elle : elle cesserait d'être un don. Il a raison de donner une grande place à la Croix pour connaître Dieu, et l'on dira qu'elle révèle jusqu'où va l'amour éternel du Père, du Fils et de l'Esprit.</p><p>Le second coupe Dieu de l'histoire. C'est en envoyant son Fils et son Esprit pour nous sauver que Dieu s'est fait connaître comme Trinité, et le chrétien est baptisé au nom des Trois. Ce mystère est au centre de sa vie et de sa prière.</p></corrige>",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 1, leçons 8 et 9 ; CEC 234",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 1, question (l. 144)",
+  "avant": "Que faut-il corriger pour parler du Fils en tant que Dieu ?",
+  "apres": "Que faut-il corriger pour parler du Fils en tant que Dieu ? Dites ensuite ce qu'est une mission divine.",
+  "raison": "L'objectif demande de définir une mission divine ; l'exercice ne faisait qu'écarter les idées fausses.",
+  "source": "CONSIGNE.md ; cours 2, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 1, corrigé",
+  "avant": "Jésus a pourtant bien obéi, mais par sa volonté d'homme.</p></corrige>",
+  "apres": "Jésus a pourtant bien obéi, mais par sa volonté d'homme.</p><p>Une mission divine est donc l'envoi d'une Personne dans le monde : sa procession éternelle, avec un effet nouveau chez une créature. Pour le Fils, cet effet est l'humanité qu'il prend.</p></corrige>",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 2, leçon 1 (« un effet dans le monde : l'humanité qu'il assume »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les missions que l'on ne voit pas » (l. 123)",
+  "avant": "Elles se font chez tous ceux qui vivent en grâce, y compris",
+  "apres": "Les missions invisibles se font chez tous ceux qui vivent en grâce, y compris",
+  "raison": "« Elles » suit « les missions visibles » : le novice lirait que la colombe et le feu sont donnés à tous les justes.",
+  "source": "Cours 2, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2 (l. 226)",
+  "avant": "La phrase devient fausse quand on ajoute « seul » à chaque ligne.",
+  "apres": "La phrase devient fausse si l'on comprend que le Père seul crée ou que l'Esprit seul sanctifie.",
+  "raison": "Le corrigé vient de dire que le Fils seul a souffert et versé son sang : ajouter « seul » à la deuxième ligne n'a donc pas le même effet que dans les deux autres. La phrase brouillait la distinction que l'exercice enseigne.",
+  "source": "Cours 3, leçon 7 (création et sanctification appropriées, actes de la rédemption propres au Fils)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel, 2e point (l. 286)",
+  "avant": "Dieu est présent à toute créature comme sa cause, et au juste, de plus, comme celui qu'il connaît et qu'il aime.",
+  "apres": "Dieu est présent à toute créature comme sa cause ; il est présent de plus au juste, qui le connaît et qui l'aime.",
+  "raison": "« celui qu'il connaît » se lit d'abord de Dieu, qui connaît et aime toute créature. La doctrine porte sur le juste qui connaît et aime Dieu.",
+  "source": "Somme théologique I, q. 43, a. 3 ; cours 4, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Agir en fils, vivre en frères » (l. 354)",
+  "avant": "Il l'écrivait à propos du pardon : la paix entre frères est la plus belle offrande que l'on puisse faire à Dieu.",
+  "apres": "Il l'écrivait à propos du pardon : Dieu n'accepte pas l'offrande de celui qui reste en désaccord avec son frère, et le plus grand sacrifice à lui offrir est la paix entre frères.",
+  "raison": "Cyprien écrit « le plus grand sacrifice » et l'oppose à l'offrande de celui qui refuse la paix. « La plus belle offrande », sans ce contexte, change le mot et peut faire croire que la paix remplace la messe.",
+  "source": "Saint Cyprien, Sur l'oraison dominicale 23 ; cours 5, leçon 9 (05.txt, l. 918 et 922)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (l. 386)",
+  "avant": "saint Cyprien y voyait la plus belle offrande à Dieu.",
+  "apres": "saint Cyprien y voyait le plus grand sacrifice à offrir à Dieu.",
+  "raison": "Même raison.",
+  "source": "Idem",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte « Les prières de la messe »",
+  "avant": "qui vit et règne avec toi dans l'unité du Saint-Esprit ». La prière eucharistique",
+  "apres": "qui vit et règne avec toi dans l'unité du Saint-Esprit, Dieu, pour les siècles des siècles ». La prière eucharistique",
+  "raison": "La formule est exacte, mais « finit » annonce sa fin, et le mot « Dieu », dit du Fils, est celui qui écarte l'idée d'un Fils inférieur, que l'encadré suivant traite.",
+  "source": "Diocèse de Vannes, « Quelques traductions nouvelles du MR » (novembre 2021, colonne « Après »), lu par un outil qui résume ; même texte dans la feuille de la chapelle de Crécy relevée par le rédacteur",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:37",
+  "ou": "cours 3, leçon 1, « Ce que le principe laisse propre aux Personnes » (l. 2451)",
+  "avant": "La Trinité tout entière a formé et uni à elle-même l’humanité de Jésus, mais cette humanité est celle du Fils seul",
+  "apres": "La Trinité tout entière a formé l’humanité de Jésus et l’a unie au Fils, mais cette humanité est celle du Fils seul",
+  "raison": "Les Trois opèrent l'union, dont le terme est la seule Personne du Fils. « Uni à elle-même » dirait l'humanité unie aux trois Personnes. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Somme théologique III, q. 3, a. 1, 2 et 4 ; IVe concile du Latran ; cours 3, leçon 9",
+  "gravite": "grave"
+ },
+ {
+  "cible": "cours:37",
+  "ou": "cours 5, leçon 5, après le latin de la conclusion (l. 5389)",
+  "avant": "<p>Mot à mot : « Par notre Seigneur Jésus Christ, ton Fils, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour tous les siècles des siècles. » Et l’assemblée répond « Amen ». La phrase contient l’ordre de la prière et, en même temps, la foi trinitaire. « Par notre Seigneur Jésus Christ » : la prière",
+  "apres": "<p>En français, le prêtre dit : « Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. » Et l’assemblée répond « Amen ». La phrase contient l’ordre de la prière et, en même temps, la foi trinitaire. « Par Jésus Christ, ton Fils, notre Seigneur » : la prière",
+  "raison": "Le Missel en français de 2021 dit « Par Jésus Christ, ton Fils, notre Seigneur » ; la formule du cours est le mot à mot du latin, que le fidèle n'entend pas à la messe. Le cours emploie déjà la bonne à la ligne 5351.",
+  "source": "Diocèse de Vannes, « Quelques traductions nouvelles du MR » (novembre 2021, colonne « Après »), lu par un outil qui résume ; même texte dans la feuille de la chapelle de Crécy relevée par le rédacteur",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:37",
+  "ou": "cours 5, leçon 5, encadré Attention (l. 5418)",
+  "avant": "« par notre Seigneur Jésus Christ… qui vit et règne avec toi… Dieu »",
+  "apres": "« par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi… Dieu »",
+  "raison": "Le Missel en français de 2021 dit « Par Jésus Christ, ton Fils, notre Seigneur » ; la formule du cours est le mot à mot du latin, que le fidèle n'entend pas à la messe. Le cours emploie déjà la bonne à la ligne 5351.",
+  "source": "Diocèse de Vannes, « Quelques traductions nouvelles du MR » (novembre 2021, colonne « Après »), lu par un outil qui résume ; même texte dans la feuille de la chapelle de Crécy relevée par le rédacteur",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:37",
+  "ou": "cours 5, leçon 5, L'essentiel (l. 5426)",
+  "avant": "la collecte se conclut : « Par notre Seigneur Jésus Christ, ton Fils, qui vit",
+  "apres": "la collecte se conclut : « Par Jésus Christ, ton Fils, notre Seigneur, qui vit",
+  "raison": "Le Missel en français de 2021 dit « Par Jésus Christ, ton Fils, notre Seigneur » ; la formule du cours est le mot à mot du latin, que le fidèle n'entend pas à la messe. Le cours emploie déjà la bonne à la ligne 5351.",
+  "source": "Diocèse de Vannes, « Quelques traductions nouvelles du MR » (novembre 2021, colonne « Après »), lu par un outil qui résume ; même texte dans la feuille de la chapelle de Crécy relevée par le rédacteur",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:37",
+  "ou": "cours 5, leçon 5, exercice « Analyser une conclusion » (l. 5442)",
+  "avant": "la conclusion de la collecte : « Par notre Seigneur Jésus Christ, ton Fils, qui vit",
+  "apres": "la conclusion de la collecte : « Par Jésus Christ, ton Fils, notre Seigneur, qui vit",
+  "raison": "Le Missel en français de 2021 dit « Par Jésus Christ, ton Fils, notre Seigneur » ; la formule du cours est le mot à mot du latin, que le fidèle n'entend pas à la messe. Le cours emploie déjà la bonne à la ligne 5351.",
+  "source": "Diocèse de Vannes, « Quelques traductions nouvelles du MR » (novembre 2021, colonne « Après »), lu par un outil qui résume ; même texte dans la feuille de la chapelle de Crécy relevée par le rédacteur",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:37",
+  "ou": "cours 5, leçon 5, corrigé du même exercice (l. 5443)",
+  "avant": "<corrige><p>« Par notre Seigneur Jésus Christ, ton Fils » : la prière",
+  "apres": "<corrige><p>« Par Jésus Christ, ton Fils, notre Seigneur » : la prière",
+  "raison": "Le Missel en français de 2021 dit « Par Jésus Christ, ton Fils, notre Seigneur » ; la formule du cours est le mot à mot du latin, que le fidèle n'entend pas à la messe. Le cours emploie déjà la bonne à la ligne 5351.",
+  "source": "Diocèse de Vannes, « Quelques traductions nouvelles du MR » (novembre 2021, colonne « Après »), lu par un outil qui résume ; même texte dans la feuille de la chapelle de Crécy relevée par le rédacteur",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:37",
+  "ou": "cours 5, bilan, « Trois prépositions partout », corrigé (l. 6191)",
+  "avant": "l’ordre et l’égalité à la fois : « Par notre Seigneur Jésus Christ, ton Fils, qui vit",
+  "apres": "l’ordre et l’égalité à la fois : « Par Jésus Christ, ton Fils, notre Seigneur, qui vit",
+  "raison": "Le Missel en français de 2021 dit « Par Jésus Christ, ton Fils, notre Seigneur » ; la formule du cours est le mot à mot du latin, que le fidèle n'entend pas à la messe. Le cours emploie déjà la bonne à la ligne 5351.",
+  "source": "Diocèse de Vannes, « Quelques traductions nouvelles du MR » (novembre 2021, colonne « Après »), lu par un outil qui résume ; même texte dans la feuille de la chapelle de Crécy relevée par le rédacteur",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication de l'oraison (l. 2144)",
+  "avant": "présente une demande, et se conclut ainsi : « Par notre Seigneur Jésus Christ, ton Fils, qui vit",
+  "apres": "présente une demande, et se conclut en passant par le Christ. La première, la collecte, le fait ainsi : « Par Jésus Christ, ton Fils, notre Seigneur, qui vit",
+  "raison": "Le Missel en français de 2021 dit « Par Jésus Christ, ton Fils, notre Seigneur » ; la formule du cours est le mot à mot du latin, que le fidèle n'entend pas à la messe. Le cours emploie déjà la bonne à la ligne 5351. De plus, cette conclusion longue est celle de la collecte ; les deux autres oraisons finissent par « Par le Christ, notre Seigneur ».",
+  "source": "Diocèse de Vannes, « Quelques traductions nouvelles du MR » (novembre 2021, colonne « Après »), lu par un outil qui résume ; même texte dans la feuille de la chapelle de Crécy relevée par le rédacteur ; cours 5, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication de la Pentecôte (l. 1088)",
+  "avant": "une mission invisible qui fait des apôtres des témoins",
+  "apres": "une mission invisible qui fait des Apôtres des témoins",
+  "raison": "Les Douze s'écrivent avec la majuscule, comme dans la phrase d'avant. Erreur relevée par le rédacteur, confirmée.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ }
+]

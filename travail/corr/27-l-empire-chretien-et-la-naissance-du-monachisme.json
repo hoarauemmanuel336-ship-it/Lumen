@@ -1,0 +1,264 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé (l. 437)",
+  "avant": "Au moment où la foi peut servir une carrière, Antoine donne ses terres et Pacôme met tout en commun.",
+  "apres": "Antoine a donné ses terres bien avant la paix, et Pacôme met tout en commun au moment où la foi commence à servir une carrière.",
+  "raison": "Antoine renonce à ses biens vers 270, sous des empereurs païens : la foi ne servait alors aucune carrière.",
+  "source": "cours 9, leçon 2 (repères : vers 270, vers 285-305, 311, vers 313)",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Antoine, le père des moines » (l. 315)",
+  "avant": "Vers dix-huit ou vingt ans, orphelin, il entend lire",
+  "apres": "Vers 270, orphelin à dix-huit ou vingt ans, il entend lire",
+  "raison": "La date manque, alors que la leçon rattache les premiers départs à la paix de 313.",
+  "source": "cours 9, leçon 2, repère « Vers 270 »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Antoine, le père des moines » (l. 316)",
+  "avant": "se peuple de moines comme une ville. Il finira",
+  "apres": "se peuple de moines comme une ville. Son départ précède donc la paix de 313 ; c'est après elle que le mouvement prend son ampleur. Il finira",
+  "raison": "Sans cette précision, la question de la leçon et la vie d'Antoine se contredisent.",
+  "source": "cours 9, leçon 2 (repères) et leçon 4 (Nitrie 315-330, Scété vers 330)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Pour commencer » (l. 306)",
+  "avant": "C'est alors que des hommes et des femmes laissent leurs biens",
+  "apres": "C'est alors que des hommes et des femmes, de plus en plus nombreux, laissent leurs biens",
+  "raison": "Des solitaires vivaient au désert avant 313.",
+  "source": "cours 9, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Retenir » (l. 328)",
+  "avant": "Les premiers moines partent pour donner leur vie entière à Dieu quand le martyre ne la demande plus.",
+  "apres": "Les moines partent pour donner à Dieu leur vie entière, et leur nombre grandit quand le martyre ne la demande plus.",
+  "raison": "Le premier d'entre eux, Antoine, part quarante ans avant la fin des persécutions.",
+  "source": "cours 9, leçons 1, 2 et 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un régime placé sous la garde des dieux » (l. 24)",
+  "avant": "il n'a pas réussi à ramener les chrétiens aux dieux. En 312,",
+  "apres": "il n'a pas réussi à ramener les chrétiens aux dieux. En Orient, l'empereur Maximin Daïa la reprend bientôt, jusqu'en 313. En 312,",
+  "raison": "La persécution ne cesse pas partout en 311. La leçon 5 montre d'ailleurs Antoine auprès de chrétiens arrêtés à Alexandrie en 311.",
+  "source": "cours 7, leçon 1 (essentiel) et leçon 3 (l. 222-229) ; cours 9, leçon 2 (l. 140)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Rendez à César » (l. 179)",
+  "avant": "il finira par signer une formule contraire à Nicée. Athanase refusera de le juger sévèrement.",
+  "apres": "il finira par signer une formule contraire à Nicée. Libère, épuisé par deux ans d'exil, cédera aussi. Athanase refusera de les juger sévèrement.",
+  "raison": "Libère est nommé parmi les exilés sans que sa signature soit dite. Le cours, le diagramme et l'abrégé 24 sur Athanase la disent.",
+  "source": "cours 8, leçon 1 (l. 46, 94-100) ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La foi ne se force pas » (l. 256)",
+  "avant": "sans épées ni soldats, et que le Sauveur frappe à la porte : {Apocalypse 3:20|",
+  "apres": "sans épées ni soldats, et que le Sauveur ne force personne : il frappe à la porte. L'Apocalypse a la même image : {Apocalypse 3:20|",
+  "raison": "Athanase cite le Cantique des cantiques (5:2). Le rapprochement avec l'Apocalypse vient du cours.",
+  "source": "cours 8, leçon 12 (l. 1030) ; Athanase, Histoire des ariens 33",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La foi ne se force pas », Augustin (l. 258)",
+  "avant": "Il refuse toujours la torture et la peine de mort, et il maintient que nul ne peut croire sans le vouloir. On invoquera sa position pendant des siècles, bien au-delà de ce qu'il admettait.",
+  "apres": "Il refuse toujours la torture et la peine de mort, tout en admettant les coups de verges, et il maintient que nul ne peut croire sans le vouloir. On invoquera sa position pendant des siècles, bien au-delà de ce qu'il admettait. L'Église ne la reprend pas aujourd'hui.",
+  "raison": "Accord avec l'abrégé 26 sur Augustin, qui dit les verges et que l'Église ne reprend pas cette justification. Le jugement de l'Église n'était dit que dans un corrigé.",
+  "source": "Augustin, Lettre 133, 2 ; cours 8, leçon 12 (« Attention »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La foi ne se force pas » (l. 260), les évêques",
+  "avant": "Les évêques du IVe siècle admettaient qu'il contraigne les hérétiques",
+  "apres": "À la fin du IVe siècle, la plupart des évêques admettaient qu'il contraigne les hérétiques",
+  "raison": "La phrase visait tous les évêques, alors que la même partie dit « la plupart » et cite Athanase contre la contrainte.",
+  "source": "cours 8, leçon 12 (essentiel : « la plupart des Pères »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La foi ne se force pas » (l. 260), l'État",
+  "avant": "qu'il ne doit contraindre personne en matière religieuse, dans les limites de l'ordre public.",
+  "apres": "qu'il ne doit contraindre personne en matière religieuse, tant que l'ordre public juste est respecté.",
+  "raison": "« Ne contraindre personne dans les limites de l'ordre public » se comprend mal, voire à l'envers.",
+  "source": "Dignitatis humanae 2 et 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, corrigé (l. 285)",
+  "avant": "que l'État ne doit contraindre personne en matière religieuse, dans de justes limites.",
+  "apres": "que l'État ne doit contraindre personne en matière religieuse, tant que l'ordre public juste est respecté.",
+  "raison": "Même raison.",
+  "source": "Dignitatis humanae 2 et 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère de 380 (l. 237)",
+  "avant": "L'édit ne parle pas des païens.</repere>",
+  "apres": "L'édit ne parle pas des païens. Il est adressé à Constantinople, et les historiens discutent de sa portée immédiate.</repere>",
+  "raison": "Degré de certitude du cours perdu en abrégeant.",
+  "source": "cours 8, leçon 3, « Une loi pour Constantinople, une règle pour l'Empire »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3, énoncé (l. 351)",
+  "avant": "Quel nom les moines donnaient-ils à cette épreuve, et que conseillaient-ils ?",
+  "apres": "Quel nom les moines donnaient-ils à cette épreuve, et que conseillaient-ils ? De quoi la journée du solitaire était-elle faite ?",
+  "raison": "L'objectif et le « Je sais décrire la vie et le combat du solitaire » n'étaient éprouvés que pour le combat.",
+  "source": "CONSIGNE.md (chaque objectif éprouvé par son exercice)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3, corrigé (l. 352)",
+  "avant": "L'acédie. Ils conseillaient de rester dans sa cellule et de continuer son travail et sa prière, sans fuir, et d'en parler à son père spirituel, car une pensée mauvaise que l'on dit perd sa force. Le conseil vaut hors du désert. Il ne faut pas confondre l'acédie avec une maladie comme la dépression, qui demande des soins.",
+  "apres": "L'acédie. Ils conseillaient de rester dans sa cellule, sans fuir, et d'en parler à son père spirituel, car une pensée mauvaise que l'on dit perd sa force. On gardait la journée ordinaire : le travail des mains, les psaumes, un seul repas, la prière de nuit. Le conseil vaut hors du désert pour un découragement passager. La dépression est autre chose : c'est une maladie, sans faute ni manque de foi, et elle demande l'aide d'un médecin.",
+  "raison": "Répond à la question ajoutée. Une personne dépressive ne doit pas lire que son état est une tentation à vaincre en restant seule et en travaillant.",
+  "source": "cours 9, leçon 3 (l. 251, 293, 296)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, énoncé (l. 207)",
+  "avant": "Sur quelle distinction vous appuyez-vous ?",
+  "apres": "Comment appelle-t-on la tentation d'en sortir, et quelle distinction Ossius lui oppose-t-il ?",
+  "raison": "L'objectif demande de définir le césaropapisme et de donner la réponse d'Ossius ; l'énoncé ne demandait ni l'un ni l'autre.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, corrigé",
+  "avant": "c'est décider de la foi à leur place : on parle de césaropapisme.",
+  "apres": "c'est décider de la foi à leur place et gouverner l'Église comme si l'on en était le chef : on parle de césaropapisme.",
+  "raison": "Le corrigé donne la définition que l'objectif annonce.",
+  "source": "leçon 3, définition",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 7, leçon 12, « Le jugement de l'Église » (07.txt, l. 1134)",
+  "avant": "dans l’Alliance avec le pouvoir",
+  "apres": "dans l’alliance avec le pouvoir",
+  "raison": "Alliance politique : la majuscule est réservée à l'Alliance de Dieu.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 7, leçon 12, corrigé (07.txt, l. 1176)",
+  "avant": "voit dans l’Alliance avec l’Empire",
+  "apres": "voit dans l’alliance avec l’Empire",
+  "raison": "Même raison.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 8, leçon 8, « Juger selon l'Évangile » (08.txt, l. 691)",
+  "avant": "le culte de l’Alliance ancienne",
+  "apres": "le culte de l’ancienne Alliance",
+  "raison": "Forme fixée par le lexique.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 8, leçon 8, corrigé (08.txt, l. 730)",
+  "avant": "la terre promise et l’Alliance ancienne",
+  "apres": "la terre promise et l’ancienne Alliance",
+  "raison": "Même raison.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 9, leçon 7, objectifs, définition, question, corrigé et « Je sais… » (cinq endroits)",
+  "avant": "filles de l’alliance",
+  "apres": "filles de l’Alliance",
+  "raison": "Accord avec la définition et l'essentiel de la même leçon, qui écrivent « de l'Alliance ».",
+  "source": "cours 9, leçon 7 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "n": 5
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 9, leçon 7, première partie",
+  "avant": "fils de l’alliance",
+  "apres": "fils de l’Alliance",
+  "raison": "Même raison.",
+  "source": "cours 9, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 8, leçon 12, « Augustin et les donatistes » (08.txt, l. 1050)",
+  "avant": "Il refuse toujours la peine de mort et la torture contre les donatistes, et il écrit aux magistrats pour qu’ils ne les appliquent pas.",
+  "apres": "Il refuse toujours la peine de mort et la torture contre les donatistes, et il écrit aux magistrats pour qu’ils ne les appliquent pas ; il admet pourtant les coups de verges, punition courante de son temps.",
+  "raison": "Sans ce fait, le lecteur se trompe sur la limite qu'Augustin posait.",
+  "source": "Augustin, Lettre 133, 2 ; même correction déjà proposée dans le cours 26 (corr/26-les-combats-et-les-grandes-oeuvres.json)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "texte sur Augustin et les donatistes",
+  "avant": "Il refuse toujours la peine de mort et la torture, et maintient",
+  "apres": "Il refuse toujours la peine de mort et la torture, tout en admettant les coups de verges, et maintient",
+  "raison": "Même raison.",
+  "source": "Augustin, Lettre 133, 2 ; même correction déjà proposée dans le cours 26 (corr/26-les-combats-et-les-grandes-oeuvres.json)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "texte sur les ascètes syriaques",
+  "avant": "« filles de l’alliance »",
+  "apres": "« filles de l’Alliance »",
+  "raison": "La suite du même texte écrit « de l'Alliance ».",
+  "source": "diagramme, même passage",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "texte sur le martyre blanc",
+  "avant": "Un sermon irlandais de la fin du VIIe siècle",
+  "apres": "Un sermon irlandais de la fin du VIIe ou du début du VIIIe siècle",
+  "raison": "Le diagramme durcit une date que le cours donne avec une hésitation.",
+  "source": "cours 9, leçon 1 (l. 69)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés",
+  "avant": "<mot terme=\"Chrisme\">Monogramme du Christ formé des lettres grecques chi (X) et rhô (P), emblème de Constantin.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le mot est défini presque dans les mêmes termes dans le corps de la leçon. Elle compense une part des ajouts.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés",
+  "avant": "<mot terme=\"Basilique\">Grande salle publique romaine, dont Constantin fait la forme des églises.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le mot est défini presque dans les mêmes termes dans le corps de la leçon. Elle compense une part des ajouts.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ }
+]

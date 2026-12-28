@@ -1,0 +1,218 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Le jugement et la seconde mort », ligne 381",
+  "avant": "<p>L'enfer existe, et il est éternel. L'Église n'a pas défini",
+  "apres": "<p>L'enfer existe, et il est éternel. On se sépare ainsi de Dieu en mourant dans le péché mortel, une faute grave commise en le sachant et en le voulant, sans s'en repentir ni accueillir l'amour de Dieu. L'Église n'a pas défini",
+  "raison": "La condition que pose le Catéchisme manque partout : le lecteur ne sait pas ce que veut dire « s'exclure soi-même ».",
+  "source": "Catéchisme 1033, 1035, 1037 et 1857",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « De quel temps parle-t-il ? », ligne 136",
+  "avant": "La tradition de l'Église, surtout depuis saint Augustin, tient les trois ensemble.",
+  "apres": "L'Église n'a pas tranché entre elles, mais sa tradition, surtout depuis saint Augustin, tient les trois ensemble.",
+  "raison": "Degré de certitude perdu : sans cela, la lecture de saint Augustin paraît définie.",
+  "source": "diagramme, « les trois temps du livre » ; audio, même passage ; 07.txt l. 81",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Aucune date à calculer », question, ligne 142",
+  "avant": "Non. Le retour du Christ est imminent depuis l'Ascension (<i>Catéchisme de l'Église catholique</i>, n. 673), sans que personne en connaisse le moment.",
+  "apres": "Non. Depuis l'Ascension, le retour du Christ est imminent, c'est-à-dire qu'il peut arriver à tout moment (<i>Catéchisme de l'Église catholique</i>, n. 673), sans que personne sache quand.",
+  "raison": "« Imminent » seul veut dire « tout proche » pour un novice : la réponse semble donner raison à l'objection.",
+  "source": "07.txt l. 1636 et 1699 ; Catéchisme 673",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2, ligne 333",
+  "avant": "et la Bête n'est qu'un homme qui se prend pour Dieu.",
+  "apres": "et la Bête n'est qu'un pouvoir humain qui se prend pour Dieu.",
+  "raison": "La leçon définit la Bête comme un pouvoir politique, et non comme un homme.",
+  "source": "06.txt, leçon 11, À retenir ; 07.txt, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3, 2e paragraphe, ligne 249",
+  "avant": "Il ne faut pas en conclure que chaque malheur est la punition d'un péché précis : ces fléaux traversent toute l'histoire, et les fidèles en souffrent aussi.",
+  "apres": "Il ne faut pas en conclure que chaque malheur punit un péché précis : la guerre, la faim et la mort, que figurent les cavaliers, traversent toute l'histoire, et les fidèles en souffrent aussi.",
+  "raison": "« Ces fléaux » désigne les trois séries, alors que le cours le dit des cavaliers. Les sauterelles épargnent ceux qui portent le sceau, et la première coupe frappe ceux qui portent la marque de la Bête.",
+  "source": "Apocalypse 9:4 et 16:2 ; 07.txt, leçon 6 et l. 1084 et suivantes",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les deux Bêtes », encadré, ligne 296",
+  "avant": "Toute autorité politique ne vient pas du Dragon.",
+  "apres": "N'en concluez pas que l'autorité politique vient du Dragon.",
+  "raison": "« Toute… ne… pas » se lit de deux façons, « aucune » ou « pas toutes ».",
+  "source": "07.txt l. 978 ; Romains 13:1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La marque et le nombre 666 », ligne 300",
+  "avant": "Le nombre désigne donc très probablement Néron, premier empereur persécuteur des chrétiens, dont le pouvoir qui les menace semble reprendre les traits.",
+  "apres": "Le nombre désigne donc très probablement Néron, le premier empereur qui ait persécuté les chrétiens. Il était mort en 68, mais le pouvoir qui les menace à présent semble reprendre ses traits.",
+  "raison": "Phrase difficile à suivre, qui ne dit pas que Néron est mort depuis longtemps quand Jean écrit vers 95.",
+  "source": "audio, passage sur le nombre ; 06.txt, leçons 5 et 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La marque et le nombre 666 », encadré, ligne 303",
+  "avant": "De même, tous ceux qui ont reconnu la Bête dans un pape, un dictateur ou une invention de leur temps se sont trompés.",
+  "apres": "De même, ceux qui ont voulu enfermer la Bête dans un seul nom de leur temps, celui d'un pape, d'un dictateur ou d'une invention, se sont tous trompés.",
+  "raison": "La leçon dit que l'image vaut pour tout pouvoir qui se fait adorer : l'erreur est de la réduire à un seul nom.",
+  "source": "07.txt, leçon 11, encadré « Attention »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, encadré sur les cent quarante-quatre mille, ligne 115",
+  "avant": "cent quarante-quatre mille fidèles seulement iront au ciel. Mais",
+  "apres": "cent quarante-quatre mille fidèles seulement iront au ciel, et que les autres sauvés vivront sur la terre. Mais",
+  "raison": "Sans la seconde moitié de cet enseignement, on ne voit pas pourquoi la foule debout « devant le trône » y répond.",
+  "source": "06.txt, leçon 9, encadré « Attention » ; 07.txt l. 616",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les mille ans », ligne 375",
+  "avant": "L'Église a rejeté le millénarisme, même sous une forme adoucie, et surtout",
+  "apres": "L'Église a rejeté le millénarisme, même sous la forme adoucie d'un règne visible du Christ avant le jugement, et surtout",
+  "raison": "« Forme adoucie » n'est pas expliquée.",
+  "source": "06.txt l. 1629 ; Catéchisme 676",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Trois genres en un seul livre », ligne 44",
+  "avant": "<p>Les autres apocalypses juives se plaçaient",
+  "apres": "<p>Les apocalypses juives se plaçaient",
+  "raison": "« Autres » range le livre de Jean parmi les apocalypses juives, ce que le cours distingue.",
+  "source": "06.txt, leçon 7, « Ce qui la distingue des apocalypses juives »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:20",
+  "ou": "cours 7, leçon 17, « Les mesures et les pierres », l. 1546",
+  "avant": "La ville est d’or pur, transparent comme du verre",
+  "apres": "La ville est d’or pur, semblable à du verre pur",
+  "raison": "C'est la grande rue qui est transparente comme du verre.",
+  "source": "Apocalypse 21:18 et 21:21",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:20",
+  "ou": "cours 7, leçon 12, « Les sept coupes versées sur le tout », l. 1074",
+  "avant": "Les sceaux frappaient le quart, les trompettes le tiers, les coupes la totalité",
+  "apres": "Au quatrième sceau, la Mort avait pouvoir sur le quart, les trompettes frappaient le tiers, les coupes frappent la totalité",
+  "raison": "Le quart n'est donné qu'à la Mort et au séjour des morts.",
+  "source": "Apocalypse 6:8 ; 07.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:20",
+  "ou": "cours 7, leçon 19, corrigé, l. 1819",
+  "avant": "les cavaliers frappent le quart de la terre (6:8)",
+  "apres": "la Mort, au quatrième sceau, a pouvoir sur le quart de la terre (6:8)",
+  "raison": "Même point.",
+  "source": "Apocalypse 6:8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:20",
+  "ou": "cours 6, leçons 15 et 19, et cours 7, leçon 12",
+  "avant": "nouvel exode",
+  "apres": "nouvel Exode",
+  "raison": "Accord des mots : le reste du cours 7 écrit « nouvel Exode ». La même correction est notée pour l'audio.",
+  "source": "accord des mots avec la Chérubin",
+  "gravite": "léger",
+  "n": 10
+ },
+ {
+  "cible": "diagramme",
+  "ou": "L'Exode, les coupes, le cantique du vendredi",
+  "avant": "nouvel exode",
+  "apres": "nouvel Exode",
+  "raison": "Même accord que dans les cours.",
+  "source": "accord des mots avec la Chérubin",
+  "gravite": "léger",
+  "n": 3
+ },
+ {
+  "cible": "diagramme",
+  "ou": "combat de Michel, cantique du jeudi",
+  "avant": "l’accusateur",
+  "apres": "l’Accusateur",
+  "raison": "Titre de Satan, avec la majuscule dans la Chérubin.",
+  "source": "Apocalypse 12:10",
+  "gravite": "léger",
+  "n": 3
+ },
+ {
+  "cible": "audio",
+  "ou": "l'Ancien Testament relu, Daniel",
+  "avant": "le Fils d’homme qui vient sur les nuées",
+  "apres": "le Fils d’homme qui vient avec les nuées",
+  "raison": "La Chérubin dit « avec les nuées ».",
+  "source": "Daniel 7:13 ; Apocalypse 1:7",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "vision de Patmos",
+  "avant": "que Daniel voyait venir sur les nuées",
+  "apres": "que Daniel voyait venir avec les nuées",
+  "raison": "Même point.",
+  "source": "Daniel 7:13",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "la Jérusalem nouvelle",
+  "avant": "Toute l’histoire de l’alliance aboutit là",
+  "apres": "Toute l’histoire de l’Alliance aboutit là",
+  "raison": "Majuscule de la Chérubin ; le diagramme l'a déjà.",
+  "source": "accord des mots avec la Chérubin",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "cantique du jeudi",
+  "avant": "la victoire sur l’accusateur",
+  "apres": "la victoire sur l’Accusateur",
+  "raison": "Titre de Satan.",
+  "source": "Apocalypse 12:10",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "les nombres, douze",
+  "avant": "les douze tribus d’Israël, puis les douze apôtres.",
+  "apres": "les douze tribus d’Israël, puis les douze Apôtres.",
+  "raison": "Le site met la majuscule aux Apôtres quand ce sont les Douze.",
+  "source": "accord des mots, même règle déjà notée pour d'autres audios",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "les vingt-quatre Anciens",
+  "avant": "les douze tribus et les douze apôtres, le peuple",
+  "apres": "les douze tribus et les douze Apôtres, le peuple",
+  "raison": "Même point.",
+  "source": "accord des mots",
+  "gravite": "léger",
+  "voix": false
+ }
+]

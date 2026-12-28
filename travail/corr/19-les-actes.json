@@ -1,0 +1,245 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le témoin enchaîné » (ligne 368)",
+  "avant": "puis par le roi Agrippa. Aucun ne le condamne.",
+  "apres": "puis par le roi Agrippa II, fils de celui qui était mort en 44. Aucun ne le condamne.",
+  "raison": "La leçon 1 a raconté la mort du roi Hérode Agrippa Ier en 44 ; le lecteur retrouve ici, après 57, un « roi Agrippa » qu'il croit mort.",
+  "source": "Actes des Apôtres 25:13 ; cours 1, leçons 13 et 17 (01.txt, lignes 1251 et 1717)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Le concile de Jérusalem » (ligne 318)",
+  "avant": "a reconnu que s'abstenir du sang et de la viande étouffée n'oblige plus.</p>",
+  "apres": "a reconnu que s'abstenir du sang et de la viande étouffée n'oblige plus. L'interdit des unions illégitimes, lui, relève de la loi morale et demeure.</p>",
+  "raison": "L'objectif 3 demande de distinguer ce qui demeure ; la leçon ne disait pas le sort de la quatrième abstention, qui ne paraissait que dans le corrigé.",
+  "source": "cours 1, leçon 14, corrigé « Quatre abstentions » (01.txt, ligne 1443)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (ligne 343)",
+  "avant": "La seconde aidait des croyants juifs et païens à manger ensemble,",
+  "apres": "La seconde règle la nourriture : elle aidait des croyants juifs et païens à manger ensemble,",
+  "raison": "Des quatre abstentions, seules les règles alimentaires sont tombées ; sans cette précision, « la règle est tombée » englobe les unions illégitimes, ce que la fin du corrigé contredit.",
+  "source": "cours 1, leçon 14 (01.txt, lignes 1398 et 1443) ; concile de Florence, bulle Cantate Domino",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Corneille » (ligne 302)",
+  "avant": "Il n'a pas fini que l'Esprit tombe sur ceux qui l'écoutent, avec les mêmes signes qu'à la Pentecôte.",
+  "apres": "Il n'a pas fini que l'Esprit tombe sur ceux qui l'écoutent. Comme les disciples à la Pentecôte, ils parlent en langues et louent Dieu.",
+  "raison": "La leçon 2 donne pour signes de la Pentecôte le vent, le feu et les langues ; chez Corneille, il n'y a ni vent ni feu.",
+  "source": "Actes des Apôtres 10:44-46 ; cours 1, leçon 19 (01.txt, ligne 1925)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Israël et les nations » (ligne 373)",
+  "avant": "À Rome, une partie des Juifs refuse d'entendre Paul, et il annonce que le salut est envoyé aux païens.",
+  "apres": "À Rome, des Juifs se laissent convaincre par Paul, d'autres refusent de croire, et il annonce que le salut est envoyé aux païens.",
+  "raison": "Ils l'ont écouté du matin au soir, et une partie s'est laissé convaincre : le taire fausse le point même de cette partie.",
+  "source": "Actes des Apôtres 28:23-24 ; cours 1, leçon 17 (01.txt, ligne 1742)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le témoin enchaîné » (ligne 367)",
+  "avant": "Partout, il a commencé par la synagogue.",
+  "apres": "Presque partout, il a commencé par la synagogue.",
+  "raison": "À Lystre et à Philippes, aucune synagogue n'est mentionnée ; le diagramme dit « Presque partout ».",
+  "source": "Actes des Apôtres 14:8-18 et 16:13 ; cours 1, leçon 15 (01.txt, ligne 1477) ; diagramme, « Aux Juifs d'abord »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2 (ligne 405)",
+  "avant": "Paul s'adresse partout aux Juifs d'abord et porte",
+  "apres": "Paul s'adresse presque partout aux Juifs d'abord et porte",
+  "raison": "Même raison.",
+  "source": "Même source.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1 (ligne 401)",
+  "avant": "Relevez deux ressemblances entre le procès de Paul et celui de Jésus. Que veut faire comprendre Luc ?",
+  "apres": "Comment Paul, que personne ne condamne, se retrouve-t-il à Rome ? Relevez ensuite deux ressemblances entre son procès et celui de Jésus. Que veut faire comprendre Luc ?",
+  "raison": "L'objectif et le « Je sais… » demandent de dire comment Paul arrive à Rome ; l'exercice ne le demandait pas.",
+  "source": "CONSIGNE.md : chaque objectif éprouvé par son exercice",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1 (ligne 402)",
+  "avant": "<corrige><p>Tous deux comparaissent devant le Sanhédrin,",
+  "apres": "<corrige><p>Citoyen romain, Paul en a appelé à César : on doit donc le conduire à Rome, où le Seigneur voulait qu'il témoigne. Jésus et lui comparaissent devant le Sanhédrin,",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "Actes des Apôtres 25:11-12 et 23:11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1 (ligne 402)",
+  "avant": " Les chaînes de Paul le conduisent d'ailleurs à Rome, où le Seigneur voulait qu'il témoigne.</p></corrige>",
+  "apres": "</p></corrige>",
+  "raison": "Dit désormais au début du corrigé.",
+  "source": "même corrigé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3 (ligne 274)",
+  "avant": "Que découvre Saul sur le chemin de Damas ? Peut-on dire",
+  "apres": "Racontez en quelques mots ce qui arrive à Saul, de la route de Damas à son baptême. Que découvre-t-il ? Peut-on dire",
+  "raison": "L'objectif et le « Je sais… » demandent de raconter l'événement ; l'exercice ne le demandait pas.",
+  "source": "CONSIGNE.md : chaque objectif éprouvé par son exercice",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3 (ligne 275)",
+  "avant": "<corrige><p>Il découvre que Jésus est vivant dans la gloire et qu'il est uni à ses disciples.",
+  "apres": "<corrige><p>Une lumière l'enveloppe, il tombe à terre et Jésus lui parle. Aveugle, il est conduit à Damas, où Ananie lui impose les mains ; il retrouve la vue et reçoit le baptême. Il a découvert que Jésus est vivant dans la gloire et qu'il est uni à ses disciples.",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "Actes des Apôtres 9:3-18",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3 (ligne 69)",
+  "avant": "Ces discours sont donc inventés. » Que lui répondez-vous ?",
+  "apres": "Ces discours sont donc inventés. » Que lui répondez-vous ? Donnez-lui aussi une raison de se fier au récit.",
+  "raison": "L'objectif porte sur le récit et sur les discours ; l'exercice n'éprouvait que les discours.",
+  "source": "CONSIGNE.md : chaque objectif éprouvé par son exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3 (ligne 70)",
+  "avant": "le Christ mort, ressuscité et apparu à des témoins. »</p></corrige>",
+  "apres": "le Christ mort, ressuscité et apparu à des témoins. Quant au récit, Luc donne à chaque magistrat son titre exact, et il a sans doute fait lui-même une partie des voyages avec Paul. »</p></corrige>",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "cours 1, leçons 2 et 18 (01.txt, lignes 143 et 1826)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1 (ligne 64)",
+  "avant": "car un livre écrit vingt-cinq ans après les faits peut s'appuyer",
+  "apres": "car un livre écrit vingt-cinq ans après l'arrivée de Paul à Rome peut s'appuyer",
+  "raison": "Vers 85, la fin du récit (60-62) est vieille d'environ vingt-cinq ans, mais la Pentecôte en a plus de cinquante.",
+  "source": "Dates données par le cours : arrivée à Rome vers 60 (01.txt, ligne 2109)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La Samarie » (ligne 240)",
+  "avant": "En recevant l'Esprit par les mains des Apôtres, il entre dans la même Église que les Juifs.",
+  "apres": "En recevant l'Esprit par les mains des Apôtres, il est rattaché à l'Église fondée sur les Douze, la même que celle des croyants juifs.",
+  "raison": "Le baptême, dont on vient de dire qu'il était vrai, fait déjà entrer dans l'Église ; le geste des Apôtres rend visible et achève ce lien.",
+  "source": "cours 1, leçon 10, L'essentiel (01.txt, ligne 999) ; Catéchisme de l'Église catholique 1267 et 1316",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés, « Confirmation » (ligne 263)",
+  "avant": "Sacrement qui donne au baptisé le don de l'Esprit Saint, l'enracine",
+  "apres": "Sacrement qui, par l'onction d'une huile sainte et l'imposition de la main, donne au baptisé le don de l'Esprit Saint, l'enracine",
+  "raison": "La leçon ne parle d'huile que pour l'Orient ; le lecteur croirait que l'Église latine n'en emploie pas.",
+  "source": "cours 1, leçon 10, définition (01.txt, ligne 971) ; Catéchisme de l'Église catholique 1300",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La Samarie » (ligne 244)",
+  "avant": "Il est eunuque, et la Loi l'excluait pour cela",
+  "apres": "Il est eunuque, c'est-à-dire castré, et la Loi l'excluait pour cela",
+  "raison": "Le mot n'est expliqué nulle part dans l'abrégé, et sans lui l'exclusion ne se comprend pas.",
+  "source": "Deutéronome 23:2 ; cours 1, leçon 10 (01.txt, ligne 979)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte « Jacques » (ligne 315)",
+  "avant": "Proche parent de Jésus et chef de l'Église de Jérusalem, il montre",
+  "apres": "Un autre que l'apôtre mis à mort par Hérode : proche parent de Jésus, il est à la tête de l'Église de Jérusalem. Il montre",
+  "raison": "La leçon 2 a dit la mort de l'apôtre Jacques ; le lecteur risque de confondre les deux.",
+  "source": "Actes des Apôtres 12:2 et 12:17 ; cours 1, leçon 13 (01.txt, ligne 1270)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 8, corrigé « Deux crises, une Église » (01.txt, ligne 833)",
+  "avant": "associe la communauté au choix et reçoit des apôtres de nouveaux ministres",
+  "apres": "associe la communauté au choix et reçoit des Apôtres de nouveaux ministres",
+  "raison": "Il s'agit des Douze ; relevé par le rédacteur, confirmé.",
+  "source": "Actes des Apôtres 6:2 et 6:6 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 4, exercice « Successeurs, mais de quoi ? » (01.txt, ligne 417)",
+  "avant": "Les évêques ne peuvent pas être les successeurs des apôtres :",
+  "apres": "Les évêques ne peuvent pas être les successeurs des Apôtres :",
+  "raison": "Il s'agit des Douze ; relevé par le rédacteur, confirmé.",
+  "source": "même règle",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 14, définition « Synagogue » (01.txt, ligne 1372)",
+  "avant": "il y en avait dans toutes les villes où vivaient des Juifs, et Paul commence partout par elle.",
+  "apres": "il y en avait dans la plupart des villes où vivaient des Juifs, et Paul commence presque partout par elle.",
+  "raison": "La leçon 15 dit que Philippes ne semble pas avoir de synagogue, et la leçon 14 elle-même parle de « la plupart des villes ».",
+  "source": "Actes des Apôtres 16:13 ; 01.txt, lignes 1377 et 1477",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 20, « Aux Juifs d'abord » (01.txt, ligne 2035)",
+  "avant": "Partout, Paul commence par la synagogue.",
+  "apres": "Presque partout, Paul commence par la synagogue.",
+  "raison": "Même raison ; le diagramme dit « Presque partout ».",
+  "source": "Actes des Apôtres 14:8-18 et 16:13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 20, corrigé « Remplacement ? » (01.txt, ligne 2091)",
+  "avant": "Paul va partout aux Juifs d’abord,",
+  "apres": "Paul va presque partout aux Juifs d’abord,",
+  "raison": "Même raison.",
+  "source": "Même source.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 2, encadré Attention (01.txt, ligne 145)",
+  "avant": "or un livre écrit vingt ou trente ans après les faits peut s’appuyer",
+  "apres": "or un livre écrit vingt ou trente ans après l’arrivée de Paul à Rome peut s’appuyer",
+  "raison": "Entre 80 et 90, l'écart de vingt à trente ans vaut pour la fin du récit ; la Pentecôte est vieille de cinquante à soixante ans.",
+  "source": "01.txt, lignes 132 et 2109",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 2, corrigé sur la date (01.txt, ligne 223)",
+  "avant": "un livre écrit vingt-cinq ans après les faits peut s’appuyer",
+  "apres": "un livre écrit vingt-cinq ans après l’arrivée de Paul à Rome peut s’appuyer",
+  "raison": "Même raison.",
+  "source": "Même source.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "volet sur l'auteur, témoins anciens",
+  "avant": "Personne n’aurait inventé un auteur aussi effacé, qui n’était pas apôtre.",
+  "apres": "On voit mal pourquoi on aurait inventé un auteur aussi effacé, qui n’était pas apôtre.",
+  "raison": "L'argument est probable et non certain ; le cours laisse l'identité de l'auteur parmi les questions d'histoire.",
+  "source": "cours 1, leçon 1 (01.txt, lignes 63 et 77)",
+  "gravite": "léger"
+ }
+]

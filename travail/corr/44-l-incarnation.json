@@ -1,0 +1,427 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2 (Défendre chacun)",
+  "avant": "or rien, hors de Dieu, n'est plus grand que le Christ, qui ne peut donc pas dépendre d'une faute.",
+  "apres": "or rien de ce que Dieu fait n'est plus grand que l'union de son Fils à notre humanité, qui ne peut donc pas dépendre d'une faute.",
+  "raison": "« Hors de Dieu, rien n'est plus grand que le Christ » range le Christ hors de Dieu, comme une créature, et contredit la leçon 1. Scot parle de l'œuvre de Dieu, l'union des deux natures.",
+  "source": "cours 3, leçon 5, « L'argument du chef-d'œuvre » : « L'union de Dieu et de l'homme dans le Christ est la plus haute des œuvres de Dieu »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Duns Scot : le chef-d'œuvre », premier paragraphe",
+  "avant": "Dieu, librement, veut être aimé hors de lui, et celui qui l'aime le plus parfaitement est le Christ.",
+  "apres": "Dieu, librement, veut être aimé hors de lui, et rien ne l'aime plus parfaitement que l'âme humaine du Christ, unie au Verbe.",
+  "raison": "Sans cette précision, le lecteur comprend que le Fils est « hors de Dieu » et qu'il est voulu, donc créé. Chez Scot, il s'agit de l'âme humaine du Christ.",
+  "source": "cours 3, leçon 5, « L'argument de l'ordre » : « c'est l'âme du Christ, unie au Verbe »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Duns Scot : le chef-d'œuvre », deuxième paragraphe",
+  "avant": "et il n'est pas vraisemblable qu'un chef-d'œuvre soit dû à une faute.",
+  "apres": "et il n'est pas vraisemblable qu'un chef-d'œuvre soit dû à une faute. L'œuvre dont on parle est l'union de notre nature au Fils ; le Fils lui-même, comme Dieu, n'a pas été fait.",
+  "raison": "« Chef-d'œuvre de Dieu » dit du Christ peut faire croire que le Fils est créé, l'erreur d'Arius écartée en leçon 1.",
+  "source": "leçon 1 de l'abrégé (Nicée) ; cours 3, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau « Ce que tous tiennent »",
+  "avant": "il est le sommet de ce que Dieu a fait.",
+  "apres": "il est le sommet de l'œuvre de Dieu.",
+  "raison": "Même contresens possible : le Christ compté parmi ce qui a été fait. Le cours et le diagramme disent « le sommet de l'œuvre de Dieu ».",
+  "source": "cours 3, leçon 8, L'essentiel ; diagramme, ligne 623 du texte",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Saint Thomas : le remède »",
+  "avant": "Or l'Écriture donne partout le péché pour raison de la venue du Fils :",
+  "apres": "Or, remarque-t-il, l'Écriture donne partout le péché pour raison de la venue du Fils :",
+  "raison": "C'est la prémisse de Thomas, que l'autre école discute, et la leçon 4 vient de citer quatre raisons tirées de l'Écriture. Il faut l'attribuer à son auteur, comme le fait l'audio.",
+  "source": "Somme théologique III, question 1, article 3 (cours 3, leçon 3) ; audio, « Or, remarque-t-il »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Duns Scot : le chef-d'œuvre », après Colossiens 1:16",
+  "avant": "Les disciples de Scot s'appuient sur saint Paul : {Colossiens 1:16|Tout a été créé par lui et pour lui.}</p>",
+  "apres": "Les disciples de Scot s'appuient sur saint Paul : {Colossiens 1:16|Tout a été créé par lui et pour lui.} Ceux de Thomas répondent que ce verset affirme la primauté du Christ sans dire si elle précède la prévision du péché.</p>",
+  "raison": "Sans la réponse thomiste, le verset paraît trancher une question que l'Église laisse libre.",
+  "source": "cours 3, leçon 6, À retenir",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2 (Répondre sur Isaïe)",
+  "avant": "L'Église y reconnaît un sens que Dieu avait mis dans le texte et que Jésus a fait apparaître.",
+  "apres": "L'Église y voit la promesse accomplie en Jésus, et beaucoup d'exégètes l'expliquent par un sens plus profond que Dieu avait mis dans le texte.",
+  "raison": "Degrés confondus : l'accomplissement est la lecture de l'Église ; le sens plénier est une explication d'exégètes. La leçon elle-même le distingue, le corrigé l'efface.",
+  "source": "Catéchisme 497 ; cours 4, leçon 4, corrigé « Distinguer les degrés » : « l'Église n'a pas fixé la manière d'expliquer ce rapport »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un fait que deux Évangiles rapportent »",
+  "avant": "{Luc 1:34|Comment cela se fera-t-il, puisque je ne connais pas d’homme ?} L'ange répond :",
+  "apres": "{Luc 1:34|Comment cela se fera-t-il, puisque je ne connais pas d’homme ?} « Connaître un homme » veut dire ici s'unir à lui. L'ange répond :",
+  "raison": "Le mot porte tout le verset, et un novice le prend au sens courant.",
+  "source": "audio (« Connaître un homme, dans la langue de la Bible, c'est s'unir à lui »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « L'admirable échange », définition",
+  "avant": "le Fils de Dieu a pris notre nature humaine afin de nous donner part à sa vie divine.</definition>",
+  "apres": "le Fils de Dieu a pris notre nature humaine afin de nous donner part à sa vie divine. Il n'y perd rien : il reste Dieu.</definition>",
+  "raison": "Le mot « échange » laisse croire que le Fils se défait de sa divinité pour nous la donner. Le diagramme et le cours écartent ce contresens, l'abrégé l'oublie.",
+  "source": "cours 2, leçon 5 ; diagramme, lignes 483 et 507 du texte (« il ne perd rien »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Quatre raisons », Pélage",
+  "avant": "L'Église a répondu que le Christ donne la grâce, c'est-à-dire la force de vouloir le bien et de l'accomplir.",
+  "apres": "L'Église a répondu que le Christ donne sa grâce, et avec elle la force de vouloir le bien et de l'accomplir.",
+  "raison": "« C'est-à-dire » réduit la grâce à une force pour bien agir. La leçon 1 la définit comme un don gratuit, et la suite de la leçon 4 comme une part à la vie de Dieu.",
+  "source": "Catéchisme 1996-1997 ; cours 2, leçon 4 (concile de Carthage de 418)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « L'homme tout entier », Gaudium et spes",
+  "avant": "Un malade, un étranger, un prisonnier portent une nature que Dieu a faite sienne, et rien ne peut leur ôter cette dignité.",
+  "apres": "Un malade, un étranger, un prisonnier sont créés à l'image de Dieu et portent une nature qu'il a faite sienne : rien ne peut leur ôter cette dignité.",
+  "raison": "La dignité de l'homme a deux fondements dans le cours ; l'abrégé ne garde que le second.",
+  "source": "cours 2, leçon 11, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 (Suivre le mouvement)",
+  "avant": "Les Philippiens cherchent chacun la première place ; Paul leur montre celui qui avait la première et qui s'est fait serviteur.",
+  "apres": "Des rivalités divisent les Philippiens ; Paul leur montre celui qui avait la première place et qui s'est fait serviteur.",
+  "raison": "Paul reproche des rivalités et nomme deux femmes en désaccord ; il ne dit pas que chacun veut être le premier.",
+  "source": "Philippiens 2:3-4 et 4:2 ; cours 5, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Ce que veut dire s'est fait chair », dernier paragraphe",
+  "avant": "un dogme, une vérité que l'Église croit révélée par Dieu.",
+  "apres": "un dogme, une vérité que l'Église enseigne comme révélée par Dieu et demande de croire.",
+  "raison": "« Croit révélée » affaiblit la définition d'un dogme et sonne comme une opinion.",
+  "source": "Catéchisme 88 ; cours 3, leçon 9 ; diagramme, ligne 37 du texte",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 4, « Un roi qui tremble »",
+  "avant": "L’oracle est daté. Vers 735 avant Jésus-Christ",
+  "apres": "L’oracle est daté. Vers 734 avant Jésus-Christ",
+  "raison": "Accorder avec le cours sur Isaïe et les trois abrégés qui datent l'oracle de 734.",
+  "source": "cours 17, cours 2 ; abrégés 13, 17-isaie, 21-le-dessein-de-dieu",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 4, vérification",
+  "avant": "À Achaz et à la « maison de David », vers 735 avant",
+  "apres": "À Achaz et à la « maison de David », vers 734 avant",
+  "raison": "Même accord.",
+  "source": "cours 17, cours 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 4, L'essentiel",
+  "avant": "le signe de l’Emmanuel au roi Achaz, vers 735 avant",
+  "apres": "le signe de l’Emmanuel au roi Achaz, vers 734 avant",
+  "raison": "Même accord.",
+  "source": "cours 17, cours 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 4, corrigé 1",
+  "avant": "l’attaquent vers 735 avant",
+  "apres": "l’attaquent vers 734 avant",
+  "raison": "Même accord.",
+  "source": "cours 17, cours 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 4, « Almah et parthenos »",
+  "avant": "mais de traducteurs juifs, deux siècles avant la naissance de Jésus.",
+  "apres": "mais de traducteurs juifs, plus d’un siècle avant la naissance de Jésus.",
+  "raison": "Le cours sur Isaïe date cette traduction du IIe siècle et dit « plus d'un siècle avant la naissance de Jésus » : « deux siècles » durcit la date.",
+  "source": "cours 17, cours 2, « La Septante et le mot parthenos »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 4, vérification",
+  "avant": "Parce que cette traduction a été faite par des Juifs, deux siècles avant Jésus.",
+  "apres": "Parce que cette traduction a été faite par des Juifs, plus d’un siècle avant Jésus.",
+  "raison": "Le cours sur Isaïe date cette traduction du IIe siècle et dit « plus d'un siècle avant la naissance de Jésus » : « deux siècles » durcit la date.",
+  "source": "cours 17, cours 2, « La Septante et le mot parthenos »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 4, À retenir",
+  "avant": "par <i>parthenos</i>, « vierge », deux siècles avant Jésus.",
+  "apres": "par <i>parthenos</i>, « vierge », plus d’un siècle avant Jésus.",
+  "raison": "Le cours sur Isaïe date cette traduction du IIe siècle et dit « plus d'un siècle avant la naissance de Jésus » : « deux siècles » durcit la date.",
+  "source": "cours 17, cours 2, « La Septante et le mot parthenos »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 3, « Deux récits, un même noyau »",
+  "avant": "Ils n’ont manifestement pas copié l’un sur l’autre.",
+  "apres": "La plupart des spécialistes pensent qu’aucun des deux n’a copié l’autre.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 3, « Deux récits, un même noyau »",
+  "avant": "Cet accord entre deux témoins indépendants donne du poids",
+  "apres": "Cet accord entre deux récits si différents donne du poids",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 3, À retenir et L'essentiel",
+  "avant": "Matthieu et Luc, indépendants l’un de l’autre, s’accordent sur",
+  "apres": "Matthieu et Luc, dont les récits sont très différents, s’accordent sur",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 3, exercice 3",
+  "avant": "Montrez que les récits de Matthieu et de Luc sont indépendants, puis dressez",
+  "apres": "Dites pourquoi la plupart des spécialistes jugent indépendants les récits de Matthieu et de Luc, puis dressez",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 3, corrigé 3",
+  "avant": "Les deux récits sont indépendants : ils ne partagent presque aucun épisode.",
+  "apres": "Les deux récits ne partagent presque aucun épisode, et la plupart des spécialistes en concluent qu’aucun n’a copié l’autre.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 3, corrigé 3",
+  "avant": "parce que deux témoins qui ne dépendent pas l’un de l’autre et qui s’accordent sur l’essentiel rapportent une tradition plus ancienne qu’eux.",
+  "apres": "parce que deux récits si différents, qui s’accordent sur l’essentiel, rapportent sans doute une tradition plus ancienne qu’eux.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 6, carte « L'Écriture »",
+  "avant": "Les récits de Matthieu et de Luc, indépendants l’un de l’autre, attestent",
+  "apres": "Les récits de Matthieu et de Luc, très différents l’un de l’autre, attestent tous deux",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 9, carte",
+  "avant": "<carte titre=\"Deux témoins indépendants\">Matthieu et Luc ne dépendent pas l’un de l’autre et n’ont presque aucun épisode commun. Ils s’accordent pourtant sur la conception par l’Esprit Saint, d’une vierge accordée à Joseph. Ils puisent donc à une tradition plus ancienne qu’eux.</carte>",
+  "apres": "<carte titre=\"Deux témoins\">Matthieu et Luc n’ont presque aucun épisode commun, et la plupart des spécialistes pensent qu’aucun des deux n’a copié l’autre. Ils s’accordent pourtant sur la conception par l’Esprit Saint, d’une vierge accordée à Joseph. Ils puisent donc sans doute à une tradition plus ancienne qu’eux.</carte>",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 9, encadré Attention",
+  "avant": "leur convergence : deux témoins indépendants, une tradition",
+  "apres": "leur convergence : deux récits très différents qui s’accordent, une tradition",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 9, À retenir",
+  "avant": "puisque deux témoins indépendants et toute la tradition ancienne l’attestent.",
+  "apres": "puisque deux récits très différents et toute la tradition ancienne l’attestent.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 9, « Ce que les arguments établissent » et corrigé 4",
+  "avant": "le témoignage est ancien, indépendant et constant.",
+  "apres": "le témoignage est ancien et constant.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 9, L'essentiel",
+  "avant": "Deux témoins indépendants, Matthieu et Luc, et la tradition attestée dès Ignace d’Antioche écartent",
+  "apres": "L’accord de Matthieu et de Luc, dont les récits sont très différents, et la tradition attestée dès Ignace d’Antioche écartent",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 9, corrigé 1",
+  "avant": "Réponse : deux témoins indépendants, Matthieu et Luc, s’accordent sur ce point,",
+  "apres": "Réponse : Matthieu et Luc, que la plupart des spécialistes jugent indépendants, s’accordent sur ce point,",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 9, corrigé 3",
+  "avant": "l’accord de deux témoins indépendants et la tradition précoce.",
+  "apres": "l’accord de deux récits très différents et la tradition précoce.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 4, leçon 9, corrigé 4",
+  "avant": "Matthieu et Luc, qui ne dépendent pas l’un de l’autre, s’accordent sur ce point ; ils reprennent donc une tradition",
+  "apres": "Matthieu et Luc, qui n’ont sans doute pas copié l’un sur l’autre, s’accordent sur ce point ; ils reprennent donc, selon toute vraisemblance, une tradition",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 5, leçon 6, À retenir",
+  "avant": "meurt de la mort réservée aux esclaves,",
+  "apres": "meurt de la mort que l’on donnait surtout aux esclaves,",
+  "raison": "La croix frappait aussi les brigands et les révoltés, comme le dit la même leçon ; Jésus lui-même est condamné comme prétendu roi, entre deux brigands.",
+  "source": "cours 5, leçon 6, carte « Le supplice des esclaves » ; audio (« surtout pour les esclaves »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise de la conception virginale",
+  "avant": "repere=\"Isaïe 7:14 · vers 735 avant Jésus Christ\"><div class=\"k\">vers 735 av. J.-C.</div>",
+  "apres": "repere=\"Isaïe 7:14 · vers 734 avant Jésus Christ\"><div class=\"k\">vers 734 av. J.-C.</div>",
+  "raison": "Accorder avec le cours sur Isaïe et les abrégés.",
+  "source": "cours 17, cours 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication d'Isaïe 7:14",
+  "avant": "<p>Vers 735 avant Jésus Christ, le roi Achaz tremble",
+  "apres": "<p>Vers 734 avant Jésus Christ, le roi Achaz tremble",
+  "raison": "Même accord.",
+  "source": "cours 17, cours 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication de la Septante",
+  "avant": "Ce choix, fait deux siècles avant Jésus,",
+  "apres": "Ce choix, fait plus d’un siècle avant Jésus,",
+  "raison": "Le cours sur Isaïe date cette traduction du IIe siècle et dit « plus d'un siècle avant la naissance de Jésus » : « deux siècles » durcit la date.",
+  "source": "cours 17, cours 2, « La Septante et le mot parthenos »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la conception virginale, explication",
+  "avant": "et les deux récits, indépendants l’un de l’autre, s’accordent",
+  "apres": "et les deux récits, très différents l’un de l’autre, s’accordent",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise, titre « Racontée »",
+  "avant": "titre=\"Racontée : deux témoins indépendants\"",
+  "apres": "titre=\"Racontée : deux témoins\"",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « Racontée »",
+  "avant": "Matthieu et Luc racontent la conception de Jésus chacun à sa manière, sans dépendre l’un de l’autre. Ils s’accordent sur",
+  "apres": "Matthieu et Luc racontent la conception de Jésus chacun à sa manière, et la plupart des spécialistes pensent qu’aucun des deux n’a copié l’autre. Ils s’accordent sur",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « Racontée »",
+  "avant": "Deux témoins indépendants, c’est ce qui écarte l’idée d’une légende née plus tard.",
+  "apres": "Cet accord entre deux récits si différents écarte l’idée d’une légende née plus tard.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "objections, « Une invention tardive »",
+  "avant": "Matthieu et Luc l’attestent indépendamment, et Ignace",
+  "apres": "Matthieu et Luc l’attestent dans deux récits très différents, et Ignace",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu. L'argument garde sa force avec la nuance.",
+  "source": "cours 18, cours 2 (l'hypothèse selon laquelle Luc a lu Matthieu) ; audio (« la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le chant, le point le plus bas",
+  "avant": "<div class=\"s\">la mort réservée aux esclaves</div>",
+  "apres": "<div class=\"s\">la mort des esclaves</div>",
+  "raison": "La croix frappait aussi les brigands et les révoltés, comme le dit la même leçon ; Jésus lui-même est condamné comme prétendu roi, entre deux brigands.",
+  "source": "cours 5, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Le Verbe était Dieu », les traductions",
+  "avant": "écrivent « le Verbe était un dieu » en s’appuyant",
+  "apres": "écrivent « la Parole était un dieu » en s’appuyant",
+  "raison": "La traduction diffusée par les Témoins de Jéhovah écrit « la Parole », non « le Verbe » : la citation entre guillemets doit être exacte.",
+  "source": "cours 1, leçon 5, encadré Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "tableau des erreurs écartées",
+  "avant": "Arius ; « le Verbe était un dieu »",
+  "apres": "Arius ; « la Parole était un dieu »",
+  "raison": "La traduction diffusée par les Témoins de Jéhovah écrit « la Parole », non « le Verbe » : la citation entre guillemets doit être exacte.",
+  "source": "cours 1, leçon 5, encadré Attention",
+  "gravite": "léger"
+ }
+]

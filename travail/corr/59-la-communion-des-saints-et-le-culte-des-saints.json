@@ -1,0 +1,272 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Ce qu'ils gardent, ce qu'ils refusent » (l. 393)",
+  "avant": "Pour Luther, l'homme est sauvé par la confiance en lui seul.",
+  "apres": "Pour Luther, l'homme est sauvé par sa seule confiance dans le Christ.",
+  "raison": "« Lui » peut désigner Luther ou l'homme lui-même : la phrase se lit comme une confiance en soi, le contraire de ce que Luther enseigne.",
+  "source": "Cours 7, leçon 1 (07.txt, l. 59).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Ce n'est pas dans l'Écriture » (l. 399)",
+  "avant": "Les protestants reçoivent pourtant l'une et l'autre.",
+  "apres": "Les protestants emploient pourtant ce mot, et ils ont pour le Nouveau Testament la même liste que les catholiques.",
+  "raison": "Les protestants n'ont pas la même liste de livres pour l'Ancien Testament ; la leçon 1 le dit à propos des Maccabées. Le cours limite l'argument au Nouveau Testament, et cette limite s'est perdue.",
+  "source": "Cours 7, leçon 4 (07.txt, l. 411 et 469).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2 (l. 434)",
+  "avant": "dans quel verset trouves-tu la liste des livres de la Bible ?",
+  "apres": "dans quel verset trouves-tu la liste des livres du Nouveau Testament ?",
+  "raison": "Même raison : « nous la tenons tous les deux » n'est vrai que du Nouveau Testament, et un ami protestant le ferait remarquer.",
+  "source": "Cours 7, leçon 4 (07.txt, l. 411 et 469).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des quatre titres (l. 262)",
+  "avant": "<td>Prescrit à toute l'Église</td>",
+  "apres": "<td>Prescrit à toute l'Église, sans que sa fête soit obligatoire partout</td>",
+  "raison": "Nuance du cours perdue : « prescrit » se comprend comme une dévotion imposée à chacun, ce que la leçon 3 nie.",
+  "source": "Cours 4, leçon 6 (04.txt, l. 530 et 575).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, les trois voies, l'offrande de la vie (l. 268)",
+  "avant": "on accepte librement, par charité, une mort certaine et proche.",
+  "apres": "on accepte librement, par charité, une mort certaine et proche. L'Église demande aussi une vie chrétienne au moins ordinaire et un miracle.",
+  "raison": "Conditions perdues : sans elles, le don de la vie paraît suffire comme le martyre, dispensé de miracle à la ligne précédente.",
+  "source": "Cours 4, leçon 8 (04.txt, l. 713).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mise en situation (l. 162)",
+  "avant": "« Prie pour moi, j'opère demain. »",
+  "apres": "« Prie pour moi, on m'opère demain. »",
+  "raison": "« J'opère » est la phrase du chirurgien ; c'est le malade qui parle.",
+  "source": "Cours 3, leçon 2 (03.txt, l. 150).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Prier pour les morts » (l. 45)",
+  "avant": "Saint Thomas d'Aquin en doutait. Le",
+  "apres": "Saint Thomas d'Aquin pensait que non, et d'autres théologiens que oui. Le",
+  "raison": "Thomas ne doute pas : pour lui, ces âmes ne sont pas en état de prier pour nous. L'opinion contraire est devenue commune, et le Catéchisme va dans son sens.",
+  "source": "Cours 1, leçon 6 (01.txt, l. 571-577 et 611).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Prier pour les morts » (l. 43)",
+  "avant": "fait offrir un sacrifice pour ses soldats tombés, {2 Maccabées 12:46",
+  "apres": "fait offrir un sacrifice pour ses soldats tombés, sur qui l'on a trouvé des objets consacrés aux idoles, {2 Maccabées 12:46",
+  "raison": "Le verset parle de « leur péché » sans que le lecteur sache lequel ; il le découvre en ouvrant le passage (v. 40).",
+  "source": "2 Maccabées 12:40-46 ; cours 1, leçon 11 (01.txt, l. 1035-1036).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « L'honneur remonte à Dieu » (l. 117)",
+  "avant": "Le concile ajoute qu'il consiste moins à multiplier les gestes qu'à aimer d'un amour actif, donc à les imiter (n. 51).",
+  "apres": "Le concile ajoute que leur vrai culte consiste moins à multiplier les gestes qu'à aimer d'un amour actif, donc à les imiter (n. 51).",
+  "raison": "« Il » renvoie à « tout amour » : l'amour consisterait à aimer. Le texte du concile parle du culte des saints.",
+  "source": "Lumen gentium 51 ; cours 2, leçon 11.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le ciel qui prie » (l. 182)",
+  "avant": "Les premiers chrétiens en ont tiré une pratique.",
+  "apres": "Les chrétiens des premiers siècles en ont tiré une pratique.",
+  "raison": "Les témoins cités sont du milieu du IIIe siècle ; « les premiers chrétiens » fait penser au temps des Apôtres.",
+  "source": "Cours 3, leçon 6 ; cours 7, leçon 4.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Ni évocation, ni talisman » (l. 186)",
+  "avant": "Le roi Saül, à qui Dieu ne répond plus, va pourtant chez une femme qui fait parler les morts, {1 Chroniques 10:14",
+  "apres": "Quand Dieu ne lui répond plus, le roi Saül contourne ce silence : il va chez une femme qui fait parler les morts, {1 Chroniques 10:14",
+  "raison": "Telle quelle, la phrase semble se contredire : il a consulté Dieu, qui se tait (1 Samuel 28:6), et on lui reproche de ne pas l'avoir consulté. Le cours l'explique : il contourne le silence de Dieu.",
+  "source": "Cours 7, leçon 5 (07.txt, l. 527) ; 1 Samuel 28:6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, objectif 3 (l. 155)",
+  "avant": "<li>Distinguer la prière aux saints de l'évocation des morts et de la superstition.</li>",
+  "apres": "<li>Distinguer la prière aux saints de l'évocation des morts.</li>",
+  "raison": "L'exercice 3, que nomme le « Je sais… », ne porte que sur l'évocation. La superstition est éprouvée à la leçon 5, exercice 3.",
+  "source": "Exercices de la leçon 3.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Je sais… » 3 (l. 224)",
+  "avant": "Je sais distinguer la prière aux saints de l'évocation des morts et de la superstition.",
+  "apres": "Je sais distinguer la prière aux saints de l'évocation des morts.",
+  "raison": "Même raison.",
+  "source": "Exercices de la leçon 3.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un visage que l'on a vu » (l. 330)",
+  "avant": "C'est aussi pourquoi l'eucharistie n'est pas une image de plus. Le Christ y est présent lui-même, et on l'adore.",
+  "apres": "L'eucharistie, elle, n'est pas une image de plus : le Christ y est présent lui-même, et on l'adore.",
+  "raison": "« C'est aussi pourquoi » donne une fausse raison : l'eucharistie est adorée à cause de la présence du Christ, et non parce que l'honneur passe de l'image au modèle.",
+  "source": "Cours 2, leçon 9 ; abrégé 28, leçon 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Calvin (l. 395)",
+  "avant": "Quant à la distinction entre latrie et dulie, le peuple l'ignore, et il attend des statues ce qui revient à Dieu.",
+  "apres": "Quant à la distinction entre latrie et dulie, le peuple, dit-il, l'ignore, et attend des statues ce qui revient à Dieu.",
+  "raison": "Sans « dit-il », l'abrégé paraît affirmer lui-même ce que Calvin soutient.",
+  "source": "Cours 7, leçon 2.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Ce n'est pas dans l'Écriture » (l. 399)",
+  "avant": "Or les chrétiens invoquent les saints dès le IIIe siècle, et ceux qui protestent alors sont rares.",
+  "apres": "Or les chrétiens invoquent les saints dès le IIIe siècle, et ceux qui le contestent dans l'Antiquité restent isolés.",
+  "raison": "« Alors » renvoie au IIIe siècle. Le premier prêtre d'Occident connu pour l'avoir contesté, Vigilance, est du début du Ve.",
+  "source": "Cours 7, leçon 4 (07.txt, l. 420-424).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, les réformés (l. 412)",
+  "avant": "Leurs confessions de foi rangent l'invocation avec l'idolâtrie ou la refusent, tout en demandant d'aimer les saints et de les imiter.",
+  "apres": "Leurs confessions de foi refusent l'invocation, et le Catéchisme de Heidelberg la range avec l'idolâtrie. L'une d'elles dit pourtant qu'on aime les saints comme des frères et qu'on imite leur foi.",
+  "raison": "Une seule des confessions citées par le cours, la Seconde Confession helvétique, parle d'aimer et d'imiter les saints ; l'abrégé le prête à toutes.",
+  "source": "Cours 7, leçon 2 (07.txt, l. 198).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3 (l. 437)",
+  "avant": "Les réformés sont les plus stricts, et ils demandent eux aussi d'aimer les saints et de les imiter.",
+  "apres": "Les réformés sont les plus stricts, et l'une de leurs confessions de foi dit pourtant qu'on aime les saints et qu'on imite leur foi.",
+  "raison": "Même raison.",
+  "source": "Cours 7, leçon 2 (07.txt, l. 198).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 7, leçon 7, À retenir",
+  "avant": "sans les mettre à la place du Créateur : l’Église ne leur offre aucun sacrifice : elle demande leur prière",
+  "apres": "sans les mettre à la place du Créateur. L’Église ne leur offre aucun sacrifice ; elle demande leur prière",
+  "raison": "Deux fois deux-points dans la même phrase. Point 1 du rédacteur, confirmé.",
+  "source": "Cours 7, leçon 7, L'essentiel.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 1, leçon 11, repère Cyrille",
+  "avant": "<repere titre=\"Vers 350 · Cyrille de Jérusalem\">Dans ses catéchèses aux nouveaux baptisés (<i>Catéchèses mystagogiques</i> V, 9), il explique qu’à la messe",
+  "apres": "<repere titre=\"IVe siècle · Cyrille de Jérusalem\">Dans des catéchèses aux nouveaux baptisés qui lui sont attribuées (<i>Catéchèses mystagogiques</i> V, 9), il est expliqué qu’à la messe",
+  "raison": "L'attribution est donnée pour sûre, alors que les cours 3 et 7 la disent discutée ; si elles sont de son successeur Jean, « vers 350 » tombe aussi.",
+  "source": "Cours 3, leçon 6 (03.txt, l. 490) ; cours 7, leçon 4.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 1, leçon 11, corrigé sur les témoins",
+  "avant": "saint Cyrille de Jérusalem, vers 350, qui explique aux nouveaux baptisés qu’à la messe",
+  "apres": "les catéchèses attribuées à saint Cyrille de Jérusalem, au IVe siècle, qui expliquent aux nouveaux baptisés qu’à la messe",
+  "raison": "Même raison.",
+  "source": "Cours 3, leçon 6 (03.txt, l. 490).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 5, leçon 5, texte (l. 401)",
+  "avant": "refuse de la signer sans un concile œcuménique ; il est déposé et remplacé par Anastase",
+  "apres": "refuse de la signer sans un concile œcuménique ; il doit quitter sa charge et il est remplacé par Anastase",
+  "raison": "Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.",
+  "source": "relecture-28-de-constantinople-ii-a-nicee-ii.md, point sur Germain ; abrégé 28, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 5, leçon 5, question (l. 403)",
+  "avant": "celle de 730, avec la déposition du patriarche Germain, est plus sûre",
+  "apres": "celle de 730, avec le départ forcé du patriarche Germain, est plus sûre",
+  "raison": "Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.",
+  "source": "relecture-28-de-constantinople-ii-a-nicee-ii.md, point sur Germain ; abrégé 28, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 5, leçon 5, repère 730",
+  "avant": "le patriarche Germain est déposé.",
+  "apres": "le patriarche Germain doit quitter sa charge.",
+  "raison": "Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.",
+  "source": "relecture-28-de-constantinople-ii-a-nicee-ii.md, point sur Germain ; abrégé 28, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 5, leçon 5, L'essentiel",
+  "avant": "730 avec la première mesure officielle et la déposition du patriarche Germain.",
+  "apres": "730 avec la première mesure officielle et le départ forcé du patriarche Germain.",
+  "raison": "Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.",
+  "source": "relecture-28-de-constantinople-ii-a-nicee-ii.md, point sur Germain ; abrégé 28, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 5, leçon 5, exercice Chronologie",
+  "avant": "le concile de Hiéreia, la déposition du patriarche Germain,",
+  "apres": "le concile de Hiéreia, le départ forcé du patriarche Germain,",
+  "raison": "Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.",
+  "source": "relecture-28-de-constantinople-ii-a-nicee-ii.md, point sur Germain ; abrégé 28, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 5, leçon 5, corrigé Chronologie",
+  "avant": "La déposition du patriarche Germain, qui refuse la mesure impériale, en 730.",
+  "apres": "Le départ forcé du patriarche Germain, qui refuse la mesure impériale, en 730.",
+  "raison": "Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.",
+  "source": "relecture-28-de-constantinople-ii-a-nicee-ii.md, point sur Germain ; abrégé 28, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "témoins de l'intercession, la liturgie de Jérusalem",
+  "avant": "Au IVe siècle, saint Cyrille de Jérusalem explique aux nouveaux baptisés la prière eucharistique de son Église :",
+  "apres": "Au IVe siècle, des catéchèses attribuées à saint Cyrille de Jérusalem expliquent aux nouveaux baptisés la prière eucharistique de cette Église :",
+  "raison": "Attribution discutée donnée pour sûre. Point 2 du rédacteur, confirmé.",
+  "source": "Cours 3, leçon 6 (03.txt, l. 490) ; cours 7, leçon 4.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise des images, Léon III",
+  "avant": "premières mesures, le patriarche déposé",
+  "apres": "premières mesures, le patriarche écarté",
+  "raison": "Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.",
+  "source": "relecture-28-de-constantinople-ii-a-nicee-ii.md, point sur Germain ; abrégé 28, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise des images, explication sur Léon III",
+  "avant": "en 730 avec la première mesure officielle et la déposition du patriarche Germain, qui refusait de suivre.",
+  "apres": "en 730 avec la première mesure officielle et le départ forcé du patriarche Germain, qui refusait de suivre.",
+  "raison": "Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.",
+  "source": "relecture-28-de-constantinople-ii-a-nicee-ii.md, point sur Germain ; abrégé 28, leçon 5.",
+  "gravite": "léger"
+ }
+]

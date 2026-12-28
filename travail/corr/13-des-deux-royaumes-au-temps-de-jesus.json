@@ -1,0 +1,164 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Jérémie et la fin du royaume, 3e paragraphe",
+  "avant": "signe que le peuple reviendrait. Et il annonce",
+  "apres": "signe que le peuple reviendrait. Il avait aussi annoncé",
+  "raison": "Accord avec la correction déjà posée : le champ et l'annonce précèdent tous deux la chute.",
+  "source": "Jérémie 31-32",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Élie, 3e paragraphe, coupe",
+  "avant": " Après Élie, son disciple Élisée multiplie les miracles de bonté, jusqu'à guérir de la lèpre un général ennemi, Naaman.",
+  "apres": "",
+  "raison": "Coupe : Élisée n'est repris que pour Jéhu, dans l'encadré, où il est présenté en un mot.",
+  "source": "plan, 6.6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Élie, attention",
+  "avant": "et Jéhu, le chef de l'armée qu'Élisée fait oindre roi,",
+  "apres": "et Jéhu, le chef de l'armée que le prophète Élisée, disciple d'Élie, fait oindre roi,",
+  "raison": "Suite de la coupe précédente.",
+  "source": "2 Rois 9:1-6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Un peuple dispersé, coupe",
+  "avant": "Ils y louent des terres et signent des contrats ; l'un de ces villages s'appelle « la ville de Juda ».",
+  "apres": "Ils y louent des terres et signent des contrats.",
+  "raison": "Coupe : détail d'érudition.",
+  "source": "07.txt, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Ce que l'exil a changé, coupe",
+  "avant": "Saint Matthieu fait de l'exil l'une des trois étapes qui mènent d'Abraham au Christ. Le <i>Catéchisme</i> (n. 710) dit qu'il porte déjà",
+  "apres": "Le <i>Catéchisme</i> (n. 710) dit que l'exil porte déjà",
+  "raison": "Coupe : la phrase suivante dit le sens de l'exil, celle-ci n'est reprise nulle part.",
+  "source": "07.txt, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Le grand prêtre et le Sanhédrin, coupe",
+  "avant": " Son beau-père Anne, ancien grand prêtre, reste très influent.",
+  "apres": "",
+  "raison": "Coupe : personnage secondaire, non repris.",
+  "source": "11.txt, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, Les pharisiens, avec justice, coupe",
+  "avant": " La table de famille devient comme un autel. Leur tradition précise la Loi pour qu'on puisse l'observer.",
+  "apres": " La table de famille devient comme un autel.",
+  "raison": "Coupe : redite de la leçon 7.",
+  "source": "10.txt, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, Le débat sur la résurrection, coupe",
+  "avant": "Leur refus vient d'un principe : ils n'admettent que ce que la Loi de Moïse enseigne clairement. Il leur répond donc par cette Loi. Devant",
+  "apres": "Ils n'admettent que ce que la Loi de Moïse enseigne clairement : il leur répond donc par elle. Devant",
+  "raison": "Coupe : même idée, plus court.",
+  "source": "10.txt, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, Le débat sur la résurrection, coupe",
+  "avant": " Sur ce point, Jésus donne raison aux pharisiens. L'Église croit comme eux à la résurrection et aux anges, et elle voit dans la résurrection du Christ la source de la nôtre.",
+  "apres": " Sur ce point, Jésus donne raison aux pharisiens. L'Église voit dans sa résurrection la source de la nôtre.",
+  "raison": "Coupe : la foi commune est déjà dite dans la partie précédente.",
+  "source": "10.txt, leçon 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, Les Samaritains, coupe",
+  "avant": " La rupture fut lente. Au retour d'exil, Zorobabel refuse leur aide pour le Temple. Ils bâtissent ensuite leur propre sanctuaire,",
+  "apres": " La rupture fut lente. Après l'exil, les Samaritains bâtissent leur propre sanctuaire,",
+  "raison": "Coupe d'une étape secondaire. Esdras 4 parle d'ailleurs des « adversaires de Juda », sans les nommer Samaritains.",
+  "source": "08.txt, leçon 9 ; Esdras 4:1-3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:13",
+  "ou": "cours 9, leçon 11, L'essentiel",
+  "avant": "La royauté est abolie, Hyrcan II reste grand prêtre, et la Judée,",
+  "apres": "La royauté est abolie, Hyrcan II redevient grand prêtre, et la Judée,",
+  "raison": "De 67 à 63, Aristobule II a la royauté et le grand sacerdoce. La même leçon dit « rétabli grand prêtre ».",
+  "source": "09.txt l. 953, 969 et 1007",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:13",
+  "ou": "cours 9, leçon 7, Le testament de Mattathias",
+  "avant": "le livre de Daniel, écrit dans la même crise, attend",
+  "apres": "le livre de Daniel, qui a sans doute reçu sa forme définitive dans la même crise, attend",
+  "raison": "La leçon 6 du même cours donne cette date comme l'avis de la plupart des exégètes et rappelle que l'Église ne l'a pas définie.",
+  "source": "09.txt l. 524 et 605",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:13",
+  "ou": "cours 6, leçon 11, De Roboam à Yehoshafat",
+  "avant": "pour qu’il rompe son Alliance avec Israël",
+  "apres": "pour qu’il rompe son alliance avec Israël",
+  "raison": "Entente politique : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "source": "1 Rois 15:19 dans la Chérubin ; documentation/cours.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:13",
+  "ou": "cours 10, leçon 6, Les hérodiens",
+  "avant": "Leur Alliance avec les pharisiens étonne",
+  "apres": "Leur alliance avec les pharisiens étonne",
+  "raison": "Même raison.",
+  "source": "documentation/cours.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise, 164",
+  "avant": "avait fait dresser un autel de Zeus sur l’autel du Temple.",
+  "apres": "avait fait dresser sur l’autel du Temple un objet de culte dédié à Zeus, probablement un autel.",
+  "raison": "Le cours dit « probablement un autel ou une pierre sacrée ».",
+  "source": "09.txt l. 504 ; 1 Maccabées 1:54 et 1:59",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte d'Antiochus IV",
+  "avant": "fait dresser sur l’autel du Temple un autel de Zeus, que le livre de Daniel appelle",
+  "apres": "fait dresser sur l’autel du Temple un objet de culte dédié à Zeus, probablement un autel, que le livre de Daniel appelle",
+  "raison": "Même raison.",
+  "source": "09.txt l. 504",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte « Les mariages avec des étrangères »",
+  "avant": "Esdras fait renvoyer les épouses étrangères, et Néhémie interdit",
+  "apres": "Au temps d’Esdras, le peuple s’engage à renvoyer les épouses étrangères, et Néhémie interdit",
+  "raison": "Le livre raconte un engagement et un examen au cas par cas, sans dire que toutes ces séparations ont eu lieu.",
+  "source": "Esdras 10:3-19 ; 08.txt l. 651-652 et encadré",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte « Le psaume 137 »",
+  "avant": "<b>Psaumes 137:1</b>",
+  "apres": "<b>Psaume 137:1</b>",
+  "raison": "Le site écrit « Psaume » au singulier devant un numéro.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ }
+]

@@ -1,0 +1,161 @@
+# Suivi (IA principale)
+Chaîne d'une paire : écrit → relu (corr/NOM.json) → posé → humanisé → fini. Limite : 32 agents à la fois. Rien ne se dépose sans « dépose-le ».
+Emmanuel (28 déc., 17:23) : « lance en 32, ne t'arrête que quand tu as fini toutes les paires ou quand je te le dis ». Ordre : L'Écriture sainte, puis les autres blocs du catalogue.
+posé, reste humaniser : 13-des-patriarches…
+Les corrections de cible cours:, diagramme et audio se posent à la fin du bloc, dans contenus/ puis corr final.
+FINI : 14-de-l-exode-au-deuteronome
+NOTES à appliquer : Hébreux, mot clé « Révélation publique » → « Ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. » ; Jérémie (cours 17/5) « Dieu écrira sa loi » → « sa Loi ».
+À DÉCIDER PAR EMMANUEL : phrase sur les normes de mai 2024 dans le cours 17/1 leçon 11 (relecture-17-le-prophetisme.md) ; Barac/Barak (Hébreux 11:32) dans la Bible.
+À DÉCIDER : encadré sur Jean 14:28 dans le cours 18/6 leçon 19 et le diagramme (relecture-18-jean.md)
+NOTE fin de bloc : séjour de Paul à Éphèse, accorder les cours 19 (53-56 dans cours 2 et 3 ; 52-55 ailleurs)
+FINI : 15-apres-l-exil
+FINI : 15-la-royaute
+FINI : 13-des-patriarches-a-la-monarchie-unie
+FINI : 11-l-inspiration-la-verite-et-le-canon
+FINI : 20-l-apocalypse
+FINI : 17-ezechiel
+FINI : 17-le-prophetisme
+FINI : 17-daniel
+FINI : 12-interpreter-l-ecriture
+FINI : 18-la-formation-et-l-historicite-des-evangiles
+FINI : 16-les-psaumes
+FINI : 16-les-livres-de-sagesse
+FINI : 18-luc
+FINI : 18-jean
+FINI : 19-la-vie-et-les-voyages-de-paul
+FINI : 19-romains-et-galates
+FINI : 19-les-lettres-de-captivite
+FINI : 20-les-epitres-catholiques
+FINI : 17-jeremie-les-lamentations-et-baruch
+FINI : 17-ceux-du-temps-babylonien
+FINI : 17-ceux-d-apres-l-exil
+FINI : 19-les-thessaloniciens-et-les-pastorales
+FINI : 20-hebreux
+FINI : 11-le-texte-les-langues-et-les-versions
+FINI : 13-des-deux-royaumes-au-temps-de-jesus
+NOTE : cours 19/2 leçon 6 « près de dix ans » en Syrie et à Tarse -> les dates du cours (37 à 45) font environ huit ans : à corriger dans le cours.
+NOTE : les deux Cyrille docteurs en 1882 (bref du 28 juillet 1882) : diagramme 24-athanase… dit deux fois 1883, à corriger.
+NOTE : diagramme 23 : la partie Hippolyte est dans 23-apologistes, l'abrégé la traite dans 23-afrique (à signaler à Emmanuel).
+FINI : 17-isaie
+FINI : 17-les-petits-prophetes-du-temps-assyrien
+FINI : 19-les-epitres-aux-corinthiens
+FINI : 19-la-theologie-de-paul
+FINI : 21-le-dessein-de-dieu
+FINI : 21-la-parole-et-l-unite-des-deux-testaments
+FINI : 21-le-culte
+FINI : 01-la-revelation
+FINI : 02-la-transmission-de-la-revelation
+FINI : 03-l-autorite-de-l-enseignement
+FINI : 04-la-foi
+FINI : 05-les-symboles-de-foi
+FINI : 06-la-connaissance
+FINI : 06-la-logique
+FINI : 07-l-etre-et-ses-principes
+FINI : 08-la-personne-humaine
+FINI : 09-dieu-connu-par-la-raison
+FINI : 10-l-antiquite
+FINI : 10-le-moyen-age
+FINI : 22-la-patristique
+FINI : 23-les-apologistes-et-la-gnose
+FINI : 24-les-cappadociens
+FINI : 10-les-temps-modernes
+FINI : 23-les-peres-apostoliques
+FINI : 23-l-afrique-et-alexandrie
+FINI : 24-athanase-eusebe-cyrille-de-jerusalem-et-ephrem
+FINI : 24-jean-chrysostome-et-cyrille-d-alexandrie
+FINI : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
+FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
+FINI : 26-la-vie-les-confessions-et-le-philosophe
+FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
+FINI : 26-les-combats-et-les-grandes-oeuvres
+FINI : 14-la-genese
+FINI : 18-matthieu
+FINI : 27-de-la-communaute-de-jerusalem-aux-martyrs
+FINI : 27-l-empire-chretien-et-la-naissance-du-monachisme
+FINI : 28-de-nicee-i-a-chalcedoine
+FINI : 28-de-constantinople-ii-a-nicee-ii
+FINI : 29-la-conversion-des-peuples-et-l-islam
+FINI : 29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054
+FINI : 30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vienne
+FINI : 30-le-renouveau-religieux
+FINI : 30-la-crise
+FINI : 31-les-reformes-protestantes
+FINI : 31-trente-et-la-reforme-catholique
+FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
+FINI : 32-des-lumieres-a-vatican-i
+FINI : 33-de-leon-xiii-a-pie-xii
+À DÉCIDER : sacres de 2026 (Fraternité Saint-Pie-X) : le décret du 2 juillet 2026 va plus loin que nos cours (33/09, 3/02) ; déclaration Gravis vulneris (1er déc. 2026). Adresses dans relecture-33-vatican-ii-et-apres.md.
+NOTE : oracle d'Isaïe « vers 734 » à accorder dans les cours 12 et 60 (« vers 735 »).
+FINI : 19-les-actes
+FINI : 33-vatican-ii-et-apres
+FINI : 34-le-dieu-unique
+FINI : 35-la-trinite-revelee
+FINI : 36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs
+FINI : 36-les-processions-les-relations-et-les-personnes
+FINI : 37-la-trinite-a-l-oeuvre
+FINI : 38-la-creation
+FINI : 39-les-anges-et-les-demons
+FINI : 40-l-homme-image-de-dieu
+FINI : 41-le-peche-originel
+FINI : 42-le-mystere-du-mal
+FINI : 44-l-incarnation
+FINI : 45-le-dogme-christologique
+FINI : 47-les-debuts-et-le-royaume
+FINI : 47-les-paraboles-et-les-miracles
+FINI : 47-les-disciples-et-la-montee-vers-jerusalem
+FINI : 49-le-sacrifice-de-la-croix-et-le-salut
+FINI : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
+FINI : 50-la-resurrection-et-la-gloire
+FINI : 18-marc
+FINI : 43-jesus-dans-l-histoire-et-ses-titres
+FINI : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
+FINI : 48-la-passion
+FINI : 51-l-esprit-dans-l-histoire-du-salut
+FINI : 51-les-dons-les-fruits-et-les-charismes
+FINI : 52-ce-qu-est-la-grace-et-ses-formes
+FINI : 52-les-grandes-controverses
+FINI : 53-la-justification-et-le-merite
+FINI : 54-le-mystere-de-l-eglise
+FINI : 55-les-notes-de-l-eglise
+FINI : 56-la-constitution-hierarchique-de-l-eglise
+FINI : 57-laics-et-vie-consacree
+FINI : 58-l-eglise-et-le-salut
+FINI : 59-la-communion-des-saints-et-le-culte-des-saints
+FINI : 60-marie-mere-de-dieu
+FINI : 61-immaculee-conception-et-assomption
+FINI : 62-marie-dans-l-eglise
+FINI : 63-le-mystere-celebre
+FINI : 63-les-signes-de-la-celebration
+FINI : 65-l-annee-liturgique
+ENVOI (mise en garde d'Emmanuel, 28 déc.) : un audio avait déjà pris la place d'un diagramme du même nom. Les abrégés portent le nom des diagrammes : vérifier avant/après l'envoi que chaque espèce va dans son dossier et que rien ne disparaît.
+FINI : 64-la-messe
+PROTOCOLE D'ENVOI : 1) reprendre au coffre et sauvegarder la version en ligne de chaque cours/diagramme remplacé ; 2) sous-dossiers envoi/abreges, envoi/cours, envoi/diagrammes ; 3) un seul abrégé d'abord, puis vérifier par demande/ que diagramme (et voix) du même nom sont intacts ; 4) le reste, puis revérifier.
+FINI : 65-la-semaine-sainte-et-le-triduum-pascal
+FINI : 65-la-liturgie-des-heures
+FINI : 66-les-rites-les-sacramentaux-et-la-piete
+FINI : 67-les-sacrements-en-general
+FINI : 68-le-bapteme
+FINI : 69-la-confirmation
+FINI : 70-l-eucharistie
+FINI : 71-la-penitence
+FINI : 72-l-onction-des-malades
+FINI : 73-l-ordre
+FINI : 78-la-fin-de-l-homme
+FINI : 74-le-mariage
+FINI : 75-la-mort-et-le-jugement-particulier
+posé : 76-le-ciel-le-purgatoire-et-l-enfer
+posé : 101-la-mission
+posé : 93-la-famille-le-travail-l-economie-et-les-ideologies
+posé : 82-les-vertus-cardinales-et-leurs-annexes
+posé : 79-l-acte-moral
+posé : 83-le-peche
+posé : 82-les-vertus-theologales
+posé : 92-les-grands-textes-de-la-doctrine-sociale
+posé : 97-le-moyen-age
+posé : 103-l-oecumenisme
+posé : 81-la-conscience
+posé : 91-les-principes-de-la-doctrine-sociale
+posé : 97-de-saint-ignace-au-xxe-siecle
+NOTE 79 : les deux corrections du cours 79/6 (réponse du 10 déc. 2018 sur l'hystérectomie) à relire à la source avant pose définitive
+NOTE : formes différentes de la phrase d'Augustin « notre cœur est sans repos » dans 08, 09, 26, 40, 78 (à unifier)
+NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : regarder la case « péché véniel » du diagramme en capture ; Macaire de Corinthe « moine »/archevêque (97)

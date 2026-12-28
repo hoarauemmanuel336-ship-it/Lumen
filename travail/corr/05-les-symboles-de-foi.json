@@ -1,0 +1,346 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "Le pape et les évêques enseignent aussi sans rien définir : leur enseignement n'est pas alors infaillible, et il n'est pas non plus un simple avis. Le fidèle le reçoit avec une docilité sincère, parce qu'il vient des pasteurs que le Christ a donnés à son Église.",
+  "apres": "Le pape et les évêques enseignent aussi sans donner leur parole pour définitive : cet enseignement n'est pas infaillible, et il n'est pas non plus un simple avis. Le fidèle y adhère avec une soumission religieuse, intérieure et réelle, parce qu'il vient des pasteurs que le Christ a donnés à son Église.",
+  "raison": "Une doctrine peut être infaillible sans avoir été définie : c'est le cas du magistère ordinaire et universel. Ce qui compte est le caractère définitif. La phrase contredit l'abrégé 03, leçon 4.",
+  "source": "Lumen gentium 25 ; abrégé 03, leçon 4 (lignes 261-267) ; cours 5, leçon 11, 05.txt lignes 959-968",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Trois manières d'adhérer », troisième degré",
+  "avant": "C'est une docilité sincère, qui n'est pas un acte de foi.</li>",
+  "apres": "C'est une adhésion intérieure et réelle, qui n'est pas un acte de foi.</li>",
+  "raison": "Accord avec l'abrégé 03 (« adhésion intérieure de l'intelligence et de la volonté ») ; « docilité » peut s'entendre d'une simple obéissance extérieure.",
+  "source": "Abrégé 03, leçon 5 ; canon 752",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, phrase après la liste des trois degrés",
+  "avant": "<p>Le troisième degré n'est donc pas une opinion parmi d'autres, et le premier n'est pas le seul qui compte.</p>",
+  "apres": "<p>Le deuxième degré est aussi certain que le premier, et le troisième n'est pas une opinion parmi d'autres.</p>",
+  "raison": "« N'est pas le seul qui compte » ne dit pas que le deuxième degré est définitif et irrévocable. L'abrégé 03 le dit nettement.",
+  "source": "Abrégé 03, leçon 5, encadré « Attention » ; note doctrinale de 1998",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel",
+  "avant": "on adhère avec docilité au reste de l'enseignement du Magistère.</li>",
+  "apres": "on adhère avec une soumission religieuse au reste de l'enseignement du Magistère.</li>",
+  "raison": "Le terme propre du troisième degré, celui du texte de 1989 et de l'abrégé 03.",
+  "source": "Cours 5, leçon 11, 05.txt ligne 1011",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Quiconque veut être sauvé », qui est visé",
+  "avant": "<p>Le texte vise celui qui <b>refuse</b> la foi en la connaissant. Jésus fait cette différence :",
+  "apres": "<p>Le texte vise celui qui connaît la foi et la <b>refuse</b>, ou qui l'a reçue et l'abandonne. Jésus distingue la faute de l'ignorance :",
+  "raison": "Le Quicumque parle d'abord de la foi « gardée », donc de celui qui l'a reçue. Le corrigé 3 le dit déjà, la leçon l'omettait.",
+  "source": "Cours 4, leçon 8, 04.txt lignes 778 et 811",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, même paragraphe, fin",
+  "avant": "peuvent être sauvés (concile Vatican II, <i>Lumen gentium</i> 16). Ils le sont par la grâce du Christ.</p>",
+  "apres": "peuvent être sauvés (concile Vatican II, <i>Lumen gentium</i> 16). S'ils le sont, c'est par la grâce du Christ. Un chrétien né dans une Église ou une communauté séparée de Rome, et qui y croit de bonne foi, n'est pas visé non plus : son baptême l'unit déjà, quoique imparfaitement, à l'Église catholique (<i>Unitatis redintegratio</i> 3).</p>",
+  "raison": "1. « Ils le sont » affirme leur salut, que l'Église dit seulement possible. 2. La question de la leçon porte sur « tous ceux qui ne sont pas catholiques », et la réponse ne parle que de ceux qui ignorent l'Évangile : les orthodoxes et les protestants n'y trouvent rien, alors que la leçon 4 vient de les nommer.",
+  "source": "Catéchisme 818 et 847 ; Unitatis redintegratio 3 ; cours 4, leçons 8 et 10, 04.txt lignes 783, 840 et 988",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré « Attention » après « Hors de l'Église »",
+  "avant": "La première oublie la miséricorde, la seconde oublie la vérité.</p></attention>",
+  "apres": "La première oublie la miséricorde ; la seconde oublie la vérité, et le devoir d'annoncer le Christ à tous (<i>Catéchisme</i>, n. 848).</p></attention>",
+  "raison": "Le numéro 848, donné en référence, joint à la possibilité du salut le devoir d'évangéliser : la nuance manquait.",
+  "source": "Catéchisme 848",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, fin sur les actes",
+  "avant": "tous en rendront compte, et ceux qui auront fait le bien iront dans la vie éternelle.",
+  "apres": "tous en rendront compte, ceux qui auront fait le bien pour la vie éternelle, ceux qui auront fait le mal pour le feu éternel.",
+  "raison": "La seconde moitié de la phrase était passée sous silence, dans une leçon qui veut lire justement les phrases sévères.",
+  "source": "Quicumque, versets 38-39 ; cours 4, leçon 1, 04.txt ligne 69",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3",
+  "avant": "si cette femme peut être sauvée, c'est par le Christ, que nous avons, nous, la joie de connaître.",
+  "apres": "si sa grand-mère est sauvée, c'est par le Christ, que nous avons, nous, la joie de connaître.",
+  "raison": "« Cette femme » désigne dans la question celle qui parle, non la grand-mère.",
+  "source": "Énoncé de l'exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Et du Fils », la réponse catholique",
+  "avant": "L'Église catholique a répondu aux conciles de Lyon (1274) et de Florence (1439). L'Esprit procède du Père et du Fils comme d'un seul principe.",
+  "apres": "L'Église catholique a répondu aux conciles de Lyon (1274) et de Florence (1439), qui ont défini cette doctrine : l'Esprit procède du Père et du Fils comme d'un seul principe.",
+  "raison": "Le degré d'autorité se perdait : ces deux conciles ont défini la doctrine.",
+  "source": "Cours 3, leçon 9, 03.txt ligne 915 ; Catéchisme 246",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Et du Fils », Catéchisme 248",
+  "avant": "tient les deux traditions pour complémentaires.",
+  "apres": "tient les deux traditions pour complémentaires, pourvu qu'aucune ne se durcisse.",
+  "raison": "Le Catéchisme pose cette condition, que le cours garde et que l'abrégé a perdue.",
+  "source": "Catéchisme 248 ; cours 3, leçon 9, 03.txt ligne 918",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le Credo de la messe », « je crois en l'Église »",
+  "avant": "Quant à « je crois en l'Église », cela tient à la langue : elle reste l'œuvre de Dieu.</p>",
+  "apres": "Si l'on dit ici « en l'Église », et non « à », c'est que le français suit la tournure du grec : l'Église reste l'œuvre de Dieu, et l'on ne croit pas en elle comme en lui.</p>",
+  "raison": "Le lecteur vient d'apprendre, leçon 2, que l'on dit « à » l'Église ; « cela tient à la langue » ne lui explique pas pourquoi la messe dit autre chose.",
+  "source": "Cours 1, leçon 8, 01.txt ligne 708 ; cours 3, leçon 8, 03.txt ligne 776 ; Catéchisme 750",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Pour commencer »",
+  "avant": "Les Pères de l'Église, eux, le redisaient chaque jour.</p>",
+  "apres": "Des Pères de l'Église, comme saint Ambroise et saint Augustin, demandaient pourtant de le redire chaque jour.</p>",
+  "raison": "Les cours disent que deux Pères le recommandaient aux fidèles, non que les Pères le faisaient tous chaque jour.",
+  "source": "Cours 1, leçon 11 ; diagramme, section sur la prière",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, L'essentiel",
+  "avant": "Réciter le Credo avec foi est une prière, que les Pères redisaient chaque jour.</li>",
+  "apres": "Réciter le Credo avec foi est une prière, que saint Ambroise et saint Augustin conseillaient de redire chaque jour.</li>",
+  "raison": "Même raison.",
+  "source": "Cours 1, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, énoncé",
+  "avant": "Que montrent, ensemble, la remise et la restitution du Symbole sur la manière dont on devient croyant ?",
+  "apres": "Pourquoi les futurs baptisés apprenaient-ils le Symbole par cœur, sans l'écrire ? Que montrent, ensemble, la remise et la restitution ?",
+  "raison": "L'objectif 3 et son « Je sais expliquer pourquoi l'Église ancienne le faisait apprendre par cœur » n'étaient pas éprouvés.",
+  "source": "Objectif 3 de la leçon ; cours 1, leçon 6, 01.txt lignes 513 et 540",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3",
+  "avant": "<corrige><p>La remise montre que la foi se reçoit :",
+  "apres": "<corrige><p>Le Symbole devait habiter le cœur, passer de vive voix d'une personne à l'autre et rester à l'abri des moqueries. La remise montre que la foi se reçoit :",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 1, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Colossiens",
+  "avant": "Les Pères répondent en lisant la phrase jusqu'au bout :",
+  "apres": "Les Pères de l'Église, les maîtres de la foi des premiers siècles, répondent en lisant la phrase jusqu'au bout :",
+  "raison": "Premier emploi du mot « Pères », qui n'est expliqué nulle part dans l'abrégé.",
+  "source": "CONSIGNE.md, terme expliqué à son premier emploi",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Jean 14:28",
+  "avant": "Jésus dit aussi que {Jean 14:28|le Père est plus grand que moi}. Il parle",
+  "apres": "Jésus dit aussi : {Jean 14:28|le Père est plus grand que moi}. Il parle",
+  "raison": "« Jésus dit que… plus grand que moi » est boiteux.",
+  "source": "Relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'oiseau et le nid",
+  "avant": "L'œuf donne un être de même nature que lui, le nid est d'une autre nature.",
+  "apres": "De l'œuf sort un être de même nature que l'oiseau ; le nid est d'une autre nature.",
+  "raison": "« Que lui » renvoie à l'œuf : l'image, qui doit éclairer « engendrer », devient fausse.",
+  "source": "Cours 3, leçon 3, 03.txt ligne 253",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3",
+  "avant": "les amis d'Arius signaient les mots de l'Écriture en les vidant de leur sens",
+  "apres": "les amis d'Arius acceptaient les mots de l'Écriture en les vidant de leur sens",
+  "raison": "Rien n'était à signer à ce moment : la leçon dit bien « acceptaient ».",
+  "source": "Leçon 3, « Engendré, non pas créé »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Reçu, puis rendu » (coupe)",
+  "avant": " Saint Cyrille de Jérusalem disait à ses candidats, vers 350, qu'il contient toute l'Écriture comme la graine de moutarde contient l'arbre.",
+  "apres": "",
+  "raison": "Coupe : l'image est belle mais n'explique pas le refus d'écrire, dont parle le paragraphe.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, repères (coupe)",
+  "avant": "<repere titre=\"IVe et Ve siècles\">Les Églises d'Occident l'enrichissent d'expressions tirées de l'Écriture et de la prédication commune.</repere>\n",
+  "apres": "",
+  "raison": "Coupe : le paragraphe qui suit les repères nomme ces expressions.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le Credo de la messe » (coupe)",
+  "avant": " Les anathèmes, eux, quittent le Symbole pour un canon, une règle à part, qui maintient la condamnation de l'arianisme.</p>",
+  "apres": " Il ne reprend pas les anathèmes.</p>",
+  "raison": "Coupe : le canon séparé est un détail, et demande d'expliquer un mot de plus. « Il » est le concile, sujet de la phrase précédente.",
+  "source": "Diagramme : « Le texte de 381 ne les reprend pas »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, vérification sur Léon III (coupe)",
+  "avant": "<verifie>Que distinguait le pape Léon III ?<reponse>La vérité de la doctrine, qu'il tenait pour certaine, et le droit d'ajouter un mot au texte commun, qu'il refusait par respect pour ce que toute l'Église avait reçu.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : le repère « Vers 810 » le dit déjà, et le corrigé 3 y revient. C'est la leçon la plus longue.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, Tolède (coupe)",
+  "avant": "<tr><td>Onzième concile de Tolède, 675</td><td>Les conciles d'Espagne s'ouvrent par une profession de foi.</td><td>Toute la Trinité accomplit l'Incarnation, et le Fils seul s'est fait homme.</td></tr>\n",
+  "apres": "",
+  "raison": "Coupe : ce texte n'illustre aucune des deux raisons de la leçon, et ce qu'il précise est déjà dit leçon 2.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, poids des textes (suite de la coupe)",
+  "avant": "Un concile œcuménique engage l'Église entière ; celui de Tolède était local, et la réception de toute l'Église a fait son autorité. Le Credo de Paul VI redit la foi sans définir de dogme nouveau.",
+  "apres": "Un concile œcuménique engage l'Église entière. Le Credo de Paul VI redit la foi sans définir de dogme nouveau.",
+  "raison": "À poser avec la coupe précédente.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, description (suite de la coupe)",
+  "avant": "Les professions de foi des conciles et des papes, de Tolède à 1989.",
+  "apres": "Les professions de foi des conciles et des papes, du onzième siècle à 1989.",
+  "raison": "À poser avec la coupe de Tolède.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, vérification sur le Latran (coupe)",
+  "avant": "<verifie>Le Credo disait déjà Dieu créateur « de l'univers visible et invisible ». Pourquoi le Latran insiste-t-il ?<reponse>Parce que les cathares attribuaient le monde visible à un autre principe. Le concile dit la même foi, avec des mots qui ferment la porte à cette lecture.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : les cathares reviennent déjà dans le tableau, l'essentiel, les mots clés, deux exercices et le bilan.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, entrée du Credo à la messe (coupe)",
+  "avant": "Il y entre quand des querelles divisent les Églises : en Orient à la fin du cinquième siècle, en Espagne en 589, chez les Francs vers 800. Rome, dont on disait",
+  "apres": "Il y entre là où des querelles ont divisé les chrétiens, en Orient, puis en Espagne et chez les Francs. Rome, dont on disait",
+  "raison": "Coupe : trois dates dont le lecteur n'a pas besoin ici, et dont deux sont déjà dans la leçon 4.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, vérification sur les trois parties (coupe)",
+  "avant": "<verifie>Pourquoi le Credo a-t-il trois parties, et non une par sujet comme un manuel ?<reponse>Parce qu'il reprend les trois questions du baptême, donné au nom du Père, du Fils et du Saint-Esprit. Dire le Credo, c'est redire la réponse de son baptême.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : la partie précédente, l'essentiel et le corrigé 2 le disent déjà.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mot clé « Amen » (coupe)",
+  "avant": "<mot terme=\"Amen\">Mot hébreu, de la même racine que « croire », par lequel on tient pour sûr ce qui vient d'être dit.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le dernier paragraphe de la leçon.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, usage du Quicumque (coupe)",
+  "avant": "Longtemps chanté à l'office du dimanche, il ne figure plus dans la Liturgie des Heures de 1971. Le <i>Catéchisme</i> (n. 192) le compte toujours parmi les Symboles de la foi.",
+  "apres": "Le <i>Catéchisme</i> (n. 192) compte toujours ce texte parmi les Symboles de la foi.",
+  "raison": "Coupe : l'histoire liturgique reste au cours.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, les quatre parties du Catéchisme (coupe)",
+  "avant": "ont quatre parties.</p>\n<cartes>\n<carte titre=\"Le Symbole\">Ce que l'on croit.</carte>\n<carte titre=\"Les sacrements\">Comment on reçoit la grâce.</carte>\n<carte titre=\"Les commandements\">Comment on vit.</carte>\n<carte titre=\"La prière\">Ce que l'on demande, avec le Notre Père.</carte>\n</cartes>",
+  "apres": "ont quatre parties, et le Symbole ouvre la marche : la foi, les sacrements, les commandements, la prière.</p>",
+  "raison": "Coupe : la leçon porte sur le Credo ; une phrase suffit pour les trois autres parties.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, mot clé « Catéchisme » (coupe)",
+  "avant": "<mot terme=\"Catéchisme\">Exposé suivi de la foi de l'Église, fait pour l'enseigner.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : mot connu du lecteur, et employé depuis la leçon 2.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:05",
+  "ou": "cours 5, leçon 5, partie « Le mot transsubstantiation » et corrigé",
+  "avant": "Quand une chose change seulement d’aspect ou de goût, les accidents changent Dans l’Eucharistie",
+  "apres": "Quand une chose change seulement d’aspect ou de goût, les accidents changent et la substance demeure. Dans l’Eucharistie",
+  "raison": "La fin de la phrase est tombée. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Suite du passage ; Catéchisme 1376",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "cible": "cours:05",
+  "ou": "cours 3, leçon 1, et cours 4, leçon 6, Jean 14:28",
+  "avant": "ce que je vous ai dit : Je m’en vais, et je reviens vers vous. Si vous m’aimiez",
+  "apres": "ce que je vous ai dit : “Je m’en vais, et je reviens vers vous.” Si vous m’aimiez",
+  "raison": "Guillemets intérieurs absents. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Chérubin, Jean 14:28",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:05",
+  "ou": "cours 1, leçon 12, « Pourquoi de nouvelles formules »",
+  "avant": "« consubstantiel au Père », c’est-à-dire de même nature que lui.",
+  "apres": "« consubstantiel au Père », c’est-à-dire de la même et unique substance que lui.",
+  "raison": "Le cours 3, leçon 2, juge « de même nature » moins juste, car deux hommes le sont aussi. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Cours 3, leçon 2, 03.txt lignes 146-147",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, section du Symbole de Nicée-Constantinople",
+  "avant": "Il est né de deux conciles, des assemblées des évêques du monde entier : celui de Nicée",
+  "apres": "Il est né de deux conciles, des assemblées d’évêques que toute l’Église a reçues : celui de Nicée",
+  "raison": "En 381, il n'y avait que des évêques d'Orient. Erreur relevée par le rédacteur, confirmée ; cette forme garde l'explication du mot « concile ».",
+  "source": "Cours 3, leçon 5",
+  "gravite": "important"
+ }
+]

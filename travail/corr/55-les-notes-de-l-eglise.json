@@ -1,0 +1,209 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le bon grain et l'ivraie », l'encadré (ligne 170)",
+  "avant": "Quand un prêtre commet un crime, dire que l'Église, épouse du Christ, a péché serait inexact. Dire qu'elle n'est pas concernée serait faux. Le coupable est un de ses fils, parfois un de ses pasteurs ; sa faute blesse tout le corps, et l'Église en porte la souffrance et la pénitence.",
+  "apres": "Quand un prêtre commet un crime, le Magistère ne dit pas que l'Église, épouse du Christ, a péché ; des théologiens discutent l'expression « Église pécheresse ». Mais dire qu'elle n'est pas concernée serait faux. Le coupable est un de ses fils et un de ses pasteurs. Sa faute frappe d'abord la victime, et blesse avec elle tout le corps. L'Église doit rendre justice à la victime et faire pénitence.",
+  "raison": "La victime n'était pas nommée : la seule blessée semblait être l'Église, ce qui peut blesser une personne abusée. Et « inexact » tranchait sans dire que l'expression « Église pécheresse » est débattue entre théologiens, nuance donnée par le cours et par le diagramme.",
+  "source": "Cours 3, leçon 6 (03.txt, lignes 495 à 508) ; diagramme, « Matthieu 13 » ; abrégé 33-vatican-ii-et-apres, leçon 5 (1 Corinthiens 12:26 appliqué aux victimes).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le bon grain et l'ivraie », troisième paragraphe (ligne 169)",
+  "avant": "Le péché n'est donc pas son œuvre. Il est commis contre elle, et il cache sa sainteté aux yeux du monde.",
+  "apres": "Le péché n'est donc pas son œuvre : il la blesse, et il cache sa sainteté aux yeux du monde.",
+  "raison": "Juste avant l'encadré sur le crime d'un prêtre, « commis contre elle » fait de l'Église la victime.",
+  "source": "Lumen gentium 11 (l'Église que le péché a blessée) ; cours 3, leçon 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « L'erreur de l'Église des purs » (ligne 178)",
+  "avant": "L'Église combat le péché et peut punir le coupable, en cherchant sa conversion. Elle ne prétend pas faire le tri des âmes avant la moisson.",
+  "apres": "L'Église combat le péché. Elle peut punir le coupable, et elle le doit parfois, pour rendre justice, protéger les autres et chercher sa conversion. Elle ne prétend pas pour autant faire le tri des âmes avant la moisson.",
+  "raison": "La peine n'avait pour but que la conversion du coupable. Le cours ajoute la protection de la communauté, le droit de l'Église la justice et la réparation du scandale. Sans cela, « laissez-les pousser ensemble » se lit, dans une leçon ouverte sur les abus, comme une raison de garder un agresseur en place.",
+  "source": "Cours 3, leçon 7 (03.txt, ligne 603) ; Code de droit canonique, canon 1311 § 2 (révisé en 2021) et canon 1341.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice « Répondre sans excuser », corrigé (ligne 204)",
+  "avant": "Elle ne peut pas s'en laver les mains : c'était un de ses pasteurs, et elle doit se purifier. »",
+  "apres": "Elle ne peut pas s'en laver les mains : c'était un de ses pasteurs. Elle doit écouter la victime, réparer et se purifier. »",
+  "raison": "La purification de l'Église passe d'abord par ce qu'elle doit à la victime.",
+  "source": "Abrégé 54, leçon 3, exercice « Répondre à un blessé » (« elles demandent justice et réparation ») ; abrégé 33, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, ouverture (ligne 227)",
+  "avant": "Avant la Pentecôte, les disciples sont environ cent vingt, dans une seule ville.",
+  "apres": "Au matin de la Pentecôte, les disciples sont environ cent vingt, dans une seule ville.",
+  "raison": "Le Catéchisme dit l'Église catholique « au jour de la Pentecôte ». En partant d'« avant la Pentecôte », « le Catéchisme répond oui » lui fait dire plus qu'il ne dit.",
+  "source": "Catéchisme 830 ; Actes 1:15 et 2:1 ; cours 4, leçon 11 (04.txt, ligne 1023).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice « Recevoir une culture », énoncé (ligne 272)",
+  "avant": "Un visiteur juge que ce n'est « pas très catholique ». Que lui dire ?",
+  "apres": "Un visiteur juge que ce n'est « pas très catholique », et que la vraie Église est à Rome. Que lui dire ?",
+  "raison": "L'objectif 3 porte sur le diocèse et sur les cultures ; l'exercice n'éprouvait que les cultures.",
+  "source": "Objectif 3 et « Je sais… » 3 de la leçon ; CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice « Recevoir une culture », corrigé (ligne 273)",
+  "avant": "cette paroisse est catholique autant que la sienne, et elle enrichit toute l'Église.",
+  "apres": "cette paroisse est catholique autant que la sienne, et elle enrichit toute l'Église. Son diocèse n'est pas une succursale de Rome : par la communion avec l'évêque de Rome, l'Église du Christ y est vraiment présente.",
+  "raison": "Même raison : le corrigé répond à l'énoncé complété.",
+  "source": "Lumen gentium 26 ; Catéchisme 834 ; cours 4, leçon 9.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Trois liens que l'on voit » (ligne 94)",
+  "avant": "On y reconnaît déjà les trois liens visibles que nomme le <i>Catéchisme</i> (n. 815).",
+  "apres": "Le <i>Catéchisme</i> (n. 815) met la charité avant tout autre lien. Il nomme ensuite trois liens visibles, que l'on reconnaît déjà chez ces premiers chrétiens.",
+  "raison": "La charité, premier lien de l'unité pour le Catéchisme et pour saint Paul (Colossiens 3:14), manquait dans toute la leçon.",
+  "source": "Catéchisme 815 ; cours 2, leçon 3.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Des envoyés », après la définition (ligne 304)",
+  "avant": "<p>Tout ne se transmet pas. Personne après les Apôtres",
+  "apres": "<p>Un évêque ordonné hors de cette communion reste vraiment évêque, mais il n'exerce pas cette charge dans sa plénitude. Tout ne se transmet pas non plus. Personne après les Apôtres",
+  "raison": "La définition lie la succession à « la communion de l'Église », puis la leçon 6 dit les évêques orthodoxes successeurs des Apôtres. Sans cette phrase du cours, le lecteur voit une contradiction.",
+  "source": "Cours 5, leçon 5 (05.txt, ligne 415) ; Unitatis redintegratio 15 ; abrégé 56, leçon 1.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « La question de la Réforme » (ligne 313)",
+  "avant": "et une succession sans la foi ne vaudrait rien.",
+  "apres": "et une succession sans la foi serait une chaîne vide.",
+  "raison": "« Ne vaudrait rien » ferait croire nulles les ordinations et l'eucharistie d'un évêque qui a perdu la foi. Le cours dit « une chaîne vide », comme le tableau de la leçon.",
+  "source": "Cours 5, leçon 9 (05.txt, ligne 762) et bilan (ligne 928 : « son ordination est valide »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Jusqu'à la fin du monde » (ligne 322)",
+  "avant": "l'Église d'Hippone, celle de saint Augustin, a disparu.",
+  "apres": "l'antique Église d'Hippone, celle de saint Augustin, s'est éteinte, et la petite communauté catholique qui y vit aujourd'hui est née bien plus tard.",
+  "raison": "Une communauté catholique vit à Annaba, l'ancienne Hippone ; Léon XIV y a célébré la messe le 14 avril 2026. « A disparu » surprendrait le lecteur qui l'a vu.",
+  "source": "Homélie de la messe d'Annaba, 14 avril 2026 (vatican.va) ; agence Fides, 14 avril 2026.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice « Mesurer la promesse », énoncé (ligne 346)",
+  "avant": "L'Afrique du Nord comptait des centaines d'évêques au temps de saint Augustin, et ces Églises se sont éteintes.",
+  "apres": "L'Afrique du Nord comptait des centaines d'évêques au temps de saint Augustin, et presque toutes ces Églises se sont éteintes.",
+  "raison": "Même raison : des diocèses catholiques existent de nouveau en Afrique du Nord.",
+  "source": "Même source.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice « Réunir les trois sens », corrigé (ligne 341)",
+  "avant": "Mais « apostolique » a trois sens qui se tiennent.",
+  "apres": "Mais « apostolique » a trois sens qui se tiennent : l'origine, la doctrine et la succession.",
+  "raison": "L'objectif demande d'énoncer les trois sens, et le corrigé ne les nommait pas.",
+  "source": "Catéchisme 857 ; objectif 1 de la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice « Regarder avec justice », énoncé (ligne 420)",
+  "avant": "Et pourquoi dites-vous que la mienne n'est pas une Église ? »",
+  "apres": "Et pourquoi dites-vous que la mienne n'est pas une Église ? » Que diriez-vous à un voisin orthodoxe ?",
+  "raison": "L'objectif 2 et son « Je sais… » portent sur les orthodoxes et les protestants ; aucun exercice n'éprouvait le premier point.",
+  "source": "Objectif 2 de la leçon ; CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice « Regarder avec justice », corrigé (ligne 421)",
+  "avant": "Nous pouvons prier ensemble pour qu'elles soient surmontées. »</p></corrige>",
+  "apres": "Nous pouvons prier ensemble pour qu'elles soient surmontées. »</p><p>Au voisin orthodoxe : « Mon Église reconnaît dans la tienne une véritable Église, avec de vrais évêques et tous les sacrements. Il nous manque la pleine communion autour du successeur de Pierre, et tu ne comprends pas sa charge comme moi. »</p></corrige>",
+  "raison": "Le corrigé répond à l'énoncé complété.",
+  "source": "Unitatis redintegratio 15 ; Dominus Iesus 17 ; cours 6, leçon 6 (06.txt, ligne 469).",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:55",
+  "ou": "cours 4, leçon 11, « Vérifiez »",
+  "avant": "la crise arienne, où une grande partie des évêques signa des formules ariennes.",
+  "apres": "la crise arienne, où une grande partie des évêques signa des formules qui laissaient de côté la foi de Nicée.",
+  "raison": "Erreur 2 du rédacteur, confirmée : la formule de Rimini évitait les mots de Nicée sans reprendre la thèse d'Arius, et le corps de la leçon le dit bien.",
+  "source": "04.txt, ligne 1026.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:55",
+  "ou": "cours 4, leçon 11, L'essentiel",
+  "avant": "Dans la crise arienne, une grande partie des évêques signa des formules ariennes",
+  "apres": "Dans la crise arienne, une grande partie des évêques signa des formules qui laissaient de côté la foi de Nicée",
+  "raison": "Même erreur.",
+  "source": "04.txt, ligne 1026.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:55",
+  "ou": "cours 5, leçon 10, « Ce que la promesse garantit »",
+  "avant": "bien des évêques ont soutenu des formules ariennes.",
+  "apres": "bien des évêques ont soutenu des formules qui laissaient de côté la foi de Nicée.",
+  "raison": "Même erreur, à un troisième endroit que le rédacteur n'avait pas relevé.",
+  "source": "04.txt, ligne 1026.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:55",
+  "ou": "cours 5, leçon 10, ouverture",
+  "avant": "De ces Églises, il ne reste aujourd'hui que des ruines et des noms.",
+  "apres": "De ces Églises antiques, il ne reste guère que des ruines et des noms, même si une petite communauté catholique, née bien plus tard, vit aujourd'hui à Annaba, l'ancienne Hippone.",
+  "raison": "Une communauté catholique vit à Annaba ; Léon XIV y a célébré la messe le 14 avril 2026.",
+  "source": "Homélie de la messe d'Annaba, 14 avril 2026 (vatican.va) ; agence Fides.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:55",
+  "ou": "cours 3, leçon 7, L'essentiel",
+  "avant": "elle vise la conversion du pécheur, qui reste un frère à regagner.</li>",
+  "apres": "elle vise la conversion du pécheur, qui reste un frère à regagner, et la protection de la communauté.</li>",
+  "raison": "Le corps de la leçon donne les deux buts ; L'essentiel n'en gardait qu'un.",
+  "source": "03.txt, ligne 603.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« L'erreur du nombre »",
+  "avant": "une grande partie des évêques signa des formules ariennes,",
+  "apres": "une grande partie des évêques signa des formules qui laissaient de côté la foi de Nicée,",
+  "raison": "Même erreur que dans le cours.",
+  "source": "04.txt, ligne 1026.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« L'erreur du groupe séparé »",
+  "avant": "Saint Augustin lui répond que la catholicité est la plénitude d'une seule Église répandue parmi toutes les nations.",
+  "apres": "Saint Augustin lui répond que sa preuve ne tient pas au sens d'un mot : ce sont les promesses de Dieu dans l'Écriture qui montrent l'Église répandue parmi toutes les nations.",
+  "raison": "Erreur 1 du rédacteur, confirmée : Augustin refuse justement de s'appuyer sur le sens du mot.",
+  "source": "04.txt, lignes 1032 et 1039 (Lettre 93, 7, 23).",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« La sainteté vient du Christ »",
+  "avant": "elle est médicinale, et vise la conversion du pécheur, qui reste un frère à regagner.",
+  "apres": "elle est médicinale, et vise la conversion du pécheur, qui reste un frère à regagner, et la protection de la communauté.",
+  "raison": "Un des deux buts que donne le cours manquait.",
+  "source": "03.txt, ligne 603.",
+  "gravite": "léger"
+ }
+]

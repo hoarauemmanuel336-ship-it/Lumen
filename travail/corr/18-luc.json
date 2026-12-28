@@ -1,0 +1,210 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Emmaüs (ligne 389)",
+  "avant": "Le Ressuscité reste ainsi présent à son Église.",
+  "apres": "Le Ressuscité reste ainsi présent à son Église : il lui parle dans les Écritures, et dans le pain consacré il se donne lui-même, réellement présent.",
+  "raison": "La Parole et l'Eucharistie sont mises sur le même plan, sans dire que le Christ est réellement présent dans le pain consacré.",
+  "source": "Audio 18-luc, passage sur la messe ; Catéchisme 1088 et 1374",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3 (ligne 417)",
+  "avant": "il reste présent d'une autre façon, dans sa Parole et dans l'Eucharistie.</p><p>Il envoie",
+  "apres": "il reste présent d'une autre façon : il parle dans les Écritures, et il est réellement présent dans l'Eucharistie.</p><p>Il envoie",
+  "raison": "Même raison qu'à la ligne 389.",
+  "source": "Audio 18-luc ; Catéchisme 1088 et 1374",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, la pécheresse (ligne 188)",
+  "avant": "Il naît d'un cœur qui se repent, et Jésus ajoute :",
+  "apres": "La tradition catholique garde aussi l'autre sens : ce don est reçu par un cœur qui se repent par amour. Jésus ajoute :",
+  "raison": "Le cours tient ensemble deux lectures de Luc 7:47. L'abrégé écarte la première, puis le corrigé 3 parle d'une « autre moitié » que la leçon n'a pas donnée.",
+  "source": "Cours 5, leçon 13 (05.txt, « Pardon et amour » et corrigé « Cause ou signe ») ; Catéchisme 1452",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, définition de l'Immaculée Conception (ligne 103)",
+  "avant": "Marie elle-même a été préservée du péché originel dès le premier instant de sa conception. Elle ne se confond",
+  "apres": "Marie elle-même a été préservée du péché originel dès le premier instant de sa conception, par une grâce qui lui vient du Christ, son Sauveur. Elle ne se confond",
+  "raison": "Il manque la condition essentielle du dogme : Marie est sauvée par le Christ, en vue de ses mérites. Sans elle, un novice peut croire qu'elle n'avait pas besoin de Sauveur.",
+  "source": "Catéchisme 491-492 (définition de Pie IX)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mot clé Immaculée Conception (ligne 135)",
+  "avant": "dès le premier instant de sa propre conception.",
+  "apres": "dès le premier instant de sa propre conception, par la grâce du Christ.",
+  "raison": "Même raison.",
+  "source": "Catéchisme 491-492",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2 (ligne 144)",
+  "avant": "préservée du péché originel dès qu'elle a commencé d'exister.",
+  "apres": "préservée du péché originel, par la grâce du Christ, dès qu'elle a commencé d'exister.",
+  "raison": "Même raison.",
+  "source": "Catéchisme 491-492",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, encadré « Premier-né » (ligne 119)",
+  "avant": "Il ne dit pas que Marie ait eu d'autres enfants.",
+  "apres": "Il ne dit pas que Marie ait eu d'autres enfants, et l'Église croit qu'elle est restée toujours vierge (n. 499-500).",
+  "raison": "L'encadré laisse la question ouverte, alors que l'Église enseigne la virginité perpétuelle de Marie.",
+  "source": "Catéchisme 499-501",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, définition du jugement particulier (ligne 316)",
+  "avant": "et qui fixe son sort éternel selon sa foi et ses œuvres (<i>",
+  "apres": "et qui fixe son sort éternel selon sa foi et ses œuvres : le ciel, aussitôt ou après une purification, ou l'enfer (<i>",
+  "raison": "À côté d'une parabole qui ne montre que deux sorts, le lecteur peut croire que la purification après la mort est exclue. Le numéro cité la nomme.",
+  "source": "Catéchisme 1022, repris dans les cours du site",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mot clé Jugement particulier (ligne 340)",
+  "avant": "et qui fixe son sort éternel selon sa foi et ses œuvres.</mot>",
+  "apres": "et qui fixe son sort éternel selon sa foi et ses œuvres : le ciel, aussitôt ou après une purification, ou l'enfer.</mot>",
+  "raison": "Même raison.",
+  "source": "Catéchisme 1022",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, le bon larron (ligne 382)",
+  "avant": "l'aveu, la foi, et le salut donné aujourd'hui.",
+  "apres": "l'aveu, la foi, et le salut donné aujourd'hui. Le Catéchisme s'appuie aussi sur cette parole, avec la parabole de Lazare, pour enseigner le jugement particulier (n. 1021).",
+  "raison": "Le cours relie les deux passages. Le lien éclaire l'« aujourd'hui » : le sort de chacun se décide dès la mort.",
+  "source": "Cours 5, leçon 17 (05.txt, ligne 1563) ; Catéchisme 1021",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Une grande joie (ligne 393)",
+  "avant": "descendra sur eux, et l'autre livre commencera.",
+  "apres": "descendra sur eux, et les Actes le montreront à l'œuvre dans l'Église. C'est pourquoi on appelle aussi les deux livres de Luc l'évangile de l'Esprit Saint.",
+  "raison": "Les Actes commencent avant la Pentecôte, par l'Ascension et le choix de Matthias. La phrase corrigée dit aussi un des grands fils du livre, absent de l'abrégé.",
+  "source": "Actes 1:1-26 ; cours 5, leçon 26 ; diagramme, « prière et Esprit Saint »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, encadré sur la responsabilité (ligne 384)",
+  "avant": "Il distingue les chefs qui accusent et le peuple, qui repart en se frappant la poitrine.",
+  "apres": "Une foule a crié avec les chefs, mais il montre aussi le peuple qui suit Jésus et repart en se frappant la poitrine.",
+  "raison": "Chez Luc, le peuple est convoqué avec les chefs, et tous crient. Le lecteur qui touche la référence le verra.",
+  "source": "Luc 23:13.18.27.48",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Zachée (ligne 321)",
+  "avant": "Accueilli le premier, Zachée change de vie.",
+  "apres": "Jésus vient à lui avant qu'il ait rien promis, et Zachée change de vie.",
+  "raison": "« Accueilli le premier » se lit comme « avant les autres ». On veut dire que l'accueil précède la conversion.",
+  "source": "Luc 19:5-8 ; diagramme, Zachée",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Marie de Béthanie (ligne 326)",
+  "avant": "s'assied aux pieds de Jésus pour l'écouter, à la place du disciple.",
+  "apres": "s'assied aux pieds de Jésus pour l'écouter, comme un disciple devant son maître.",
+  "raison": "« À la place du disciple » peut se lire « au lieu du disciple ».",
+  "source": "Luc 10:39 ; cours 5, leçon 24",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, ouverture (ligne 19)",
+  "avant": "Luc n'était pas l'un des Douze,",
+  "apres": "Luc n'était pas l'un des douze Apôtres,",
+  "raison": "« Les Douze » n'est présenté nulle part, et c'est son premier emploi.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Nazareth, « Une année de grâce » (ligne 930)",
+  "avant": "où l’on libérait les esclaves et remettait les dettes.",
+  "apres": "où l’on libérait les esclaves et rendait à chacun sa terre.",
+  "raison": "Le jubilé, tous les cinquante ans, rendait à chacun sa terre. La remise des dettes revenait tous les sept ans.",
+  "source": "Lévitique 25:10 ; Deutéronome 15:1-2 ; cours 5, leçon 11 (05.txt, ligne 978)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le riche et Lazare, étiquette du dessin (ligne 1326)",
+  "avant": "un grand abîme</div>",
+  "apres": "un grand gouffre</div>",
+  "raison": "Mot de l'ancienne traduction. Le titre du même élément dit déjà « gouffre ».",
+  "source": "Luc 16:26",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le riche et Lazare, le renversement (ligne 1344)",
+  "avant": "tu as reçu ton bonheur pendant ta vie, et Lazare le malheur ; maintenant il est consolé, et toi tu souffres.",
+  "apres": "tu as reçu tes biens durant ta vie, et Lazare, lui, les maux ; maintenant il est consolé, et toi, tu souffres.",
+  "raison": "Anciens mots du verset, donnés comme paroles d'Abraham.",
+  "source": "Luc 16:25",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Nazareth, la fureur (ligne 927)",
+  "avant": "Ils le mènent au sommet de la colline pour",
+  "apres": "Ils le mènent jusqu’à un escarpement de la colline pour",
+  "raison": "Anciens mots du verset.",
+  "source": "Luc 4:29",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la Passion, l'agonie (ligne 1447)",
+  "avant": "l’ange qui vient le réconforter",
+  "apres": "l’ange qui vient le fortifier",
+  "raison": "Mot actuel de la Chérubin.",
+  "source": "Luc 22:43",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les pauvres, « Dans les Actes » (ligne 1597)",
+  "avant": "et il n’y a pas d’indigent parmi eux.",
+  "apres": "et aucun d’entre eux n’est dans le besoin.",
+  "raison": "Mots actuels de la Chérubin, déjà ceux du cours.",
+  "source": "Actes des Apôtres 4:34 ; cours 5, leçon 23",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 5, leçon 19, corrigé de l'exercice « Le propre de Luc »",
+  "avant": "l’ange qui réconforte Jésus",
+  "apres": "l’ange qui fortifie Jésus",
+  "raison": "Le cours cite lui-même « un ange qui le fortifiait ».",
+  "source": "Luc 22:43",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "l'enfance, Jésus au Temple",
+  "avant": "Et l’on retrouvera Jésus au Temple à l’âge de douze ans, assis parmi les maîtres, quand ses parents l’auront cherché trois jours.",
+  "apres": "Et quand Jésus aura douze ans, ses parents le perdront à Jérusalem, et ils le retrouveront au bout de trois jours au Temple, assis parmi les maîtres.",
+  "raison": "Ses parents ont d'abord fait une journée de route sans le chercher, le croyant dans le convoi. Trois jours est le temps de l'absence.",
+  "source": "Luc 2:44-46 ; cours 5, leçon 10",
+  "gravite": "léger",
+  "voix": true
+ }
+]

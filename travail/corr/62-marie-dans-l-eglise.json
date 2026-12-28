@@ -1,0 +1,191 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau des jugements, Medjugorje (l. 401)",
+  "avant": "<td>On y voit de bons fruits, et le culte y est permis.</td>",
+  "apres": "<td>On y voit de bons fruits, et le culte y est permis. Certains messages sont à lire avec discernement.</td>",
+  "raison": "Réserve perdue : le lecteur croit que tous les messages sont reçus. L'abrégé 01 la donne.",
+  "source": "cours 8, leçon 11 (08.txt l. 961) ; abrégé 01, l. 494",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2 (l. 439)",
+  "avant": "la plus favorable des six conclusions. Il porte sur la vie spirituelle du lieu",
+  "apres": "la plus favorable des six conclusions, avec l'accord du pape François. D'ordinaire, l'évêque du lieu propose la conclusion et Rome l'approuve. Ce jugement porte sur la vie spirituelle du lieu",
+  "raison": "« Je sais expliquer comment l'Église juge » n'était éprouvé que sur un cas où l'évêque n'apparaît pas.",
+  "source": "cours 8, leçons 2, 3 et 11 (08.txt l. 151, 959)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, attention sur Fatima (l. 418)",
+  "avant": "Elle montre en images l'Église du vingtième siècle, qui marche vers la croix au milieu des martyrs, et elle appelle à la pénitence.",
+  "apres": "Selon le commentaire que Rome a publié avec elle, elle montre en images l'Église du vingtième siècle, qui marche vers la croix au milieu des martyrs, et elle appelle à la pénitence.",
+  "raison": "Degré de certitude : le cours range cette lecture parmi les interprétations.",
+  "source": "cours 8, leçon 9 (08.txt l. 783 et 828)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau des apparitions, Guadalupe (l. 408)",
+  "avant": "<td>Fête approuvée en 1754, Juan Diego canonisé en 2002.",
+  "apres": "<td>Aucun décret d'évêque, mais une fête approuvée en 1754 et Juan Diego canonisé en 2002.",
+  "raison": "La leçon dit que l'évêque du lieu reconnaît ; Guadalupe n'a jamais reçu ce décret, et le tableau ne le disait pas.",
+  "source": "cours 8, leçon 4 (08.txt l. 349)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, les quatre solennités (l. 253)",
+  "avant": "qui célèbre Marie préservée de tout péché dès le premier instant de son existence",
+  "apres": "qui célèbre Marie préservée du péché originel dès le premier instant de son existence",
+  "raison": "Le dogme de 1854 porte sur le péché originel. L'abrégé 61 (leçon 3) demande justement de ne pas confondre les deux affirmations.",
+  "source": "CEC 491 ; abrégé 61, l. 103 et 299",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2, question (l. 135)",
+  "avant": "Reprenez cette phrase pour qu'elle dise ce que l'Église enseigne.",
+  "apres": "Reprenez cette phrase pour qu'elle dise ce que l'Église enseigne, et nommez l'autre moment où Marie a coopéré au salut.",
+  "raison": "L'objectif « Dire comment Marie a coopéré au salut » n'était éprouvé que pour le Calvaire ; l'Annonciation manquait.",
+  "source": "CONSIGNE.md ; Lumen gentium 56",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2 (l. 136)",
+  "avant": "et elle ne cesse de prier pour ceux qu'il a rachetés. »</p>",
+  "apres": "et elle ne cesse de prier pour ceux qu'il a rachetés. » Elle avait déjà coopéré au salut à l'Annonciation, par son oui libre.</p>",
+  "raison": "Répond à la question complétée.",
+  "source": "cours 2, leçon 2 ; Lumen gentium 56",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Corédemptrice » (l. 114)",
+  "avant": "Il laisse croire à deux rédempteurs presque égaux",
+  "apres": "Il peut laisser croire à deux rédempteurs presque égaux",
+  "raison": "La note parle d'un risque ; ses défenseurs ne l'entendent pas ainsi, comme le dit le tableau.",
+  "source": "Mater populi fidelis 22 ; cours 2, leçon 10 (02.txt l. 995-1012)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, collaborateurs de Dieu (l. 88)",
+  "avant": "il écrit de lui-même et de ses compagnons :",
+  "apres": "il écrit de lui-même et d'Apollos, un autre prédicateur :",
+  "raison": "En 1 Corinthiens 3, Paul parle d'Apollos et de lui.",
+  "source": "1 Corinthiens 3:5-9 ; cours 2, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Voici ta mère » (l. 39)",
+  "avant": "Depuis 2018, l'Église entière la fête sous ce titre le lundi de Pentecôte.",
+  "apres": "Depuis 2018, toute l'Église de rite romain la fête sous ce titre le lundi de Pentecôte.",
+  "raison": "Le décret inscrit la mémoire au calendrier romain ; les Églises catholiques orientales ont le leur.",
+  "source": "cours 1, leçon 8 (01.txt l. 658 et 662)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Voici ta mère » (l. 36)",
+  "avant": "Jésus dit « Femme », comme s'il pensait à Ève, la mère des vivants.",
+  "apres": "Jésus dit « Femme », et beaucoup y entendent un écho d'Ève, la mère des vivants.",
+  "raison": "L'abrégé prêtait cette pensée à Jésus ; le cours en fait une lecture.",
+  "source": "cours 1, leçon 6 (01.txt l. 480)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, attention, la dimension mariale (l. 31)",
+  "avant": "dit que la dimension mariale de l'Église précède celle de Pierre : elle passe avant comme but",
+  "apres": "dit que la dimension mariale de l'Église, sa sainteté, précède celle de Pierre, le ministère : elle passe avant comme but",
+  "raison": "Expression employée sans être expliquée.",
+  "source": "CEC 773 ; cours 1, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Cana (l. 163)",
+  "avant": "« Femme » est, en grec, une manière respectueuse de parler à une femme.",
+  "apres": "« Femme » est, en grec, une manière respectueuse de parler à une femme, mais inhabituelle d'un fils à sa mère.",
+  "raison": "Moitié de l'explication perdue ; sans elle, la leçon 1 (« ni le mot “Femme” ») ne se comprend plus, et l'abrégé 60 la donne.",
+  "source": "cours 3, leçon 1 (03.txt l. 41) ; abrégé 60, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, attention (l. 171)",
+  "avant": "La miséricorde de Marie lui vient de Dieu ; elle ne supplée pas à ce qui manquerait à la sienne.",
+  "apres": "La miséricorde de Marie lui vient de Dieu, et rien ne manque à celle de Dieu.",
+  "raison": "Prise à la lettre, la phrase laisse penser qu'il manque quelque chose, et « la sienne » est ambigu.",
+  "source": "cours 3, leçon 4 (attention)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Lépante (l. 324)",
+  "avant": "rappelle la bataille navale de Lépante, en 1571. Les contemporains ont attribué cette victoire",
+  "apres": "rappelle la bataille navale de Lépante, en 1571, où une flotte chrétienne a vaincu la flotte ottomane. Les contemporains ont attribué cette victoire",
+  "raison": "« Cette victoire » : le lecteur ne savait pas de qui, ni sur qui.",
+  "source": "cours 5, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:62",
+  "ou": "cours 2, leçon 1, définition (02.txt l. 35)",
+  "avant": "qui dépend entièrement de lui et qui n’ajoute rien à ce qui manquerait à son œuvre.</definition>",
+  "apres": "qui dépend entièrement de lui et qui ne comble aucun manque dans son œuvre.</definition>",
+  "raison": "La phrase laisse supposer un manque dans l'œuvre du Christ, que la même leçon nie. Erreur du rédacteur confirmée.",
+  "source": "cours 2, leçon 1, attention ; Lumen gentium 60 et 62",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:62",
+  "ou": "cours 2, leçon 1, mots clés (02.txt l. 79)",
+  "avant": "dépendante de lui, elle n’ajoute rien à ce qui manquerait à son œuvre.</mot>",
+  "apres": "dépendante de lui, elle ne comble aucun manque dans son œuvre.</mot>",
+  "raison": "Même phrase.",
+  "source": "même source",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:62",
+  "ou": "cours 3, leçon 1 (03.txt l. 43)",
+  "avant": "Elles sont les deux seules où la mère de Jésus paraît dans l’évangile de Jean, au premier signe",
+  "apres": "Elles sont les deux seules où Jésus parle à sa mère dans l’évangile de Jean, au premier signe",
+  "raison": "Jean la nomme encore juste après Cana, quand elle descend à Capharnaüm avec Jésus. Erreur du rédacteur confirmée, formule simplifiée.",
+  "source": "Jean 2:12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 1, corrigé sur Cana et la croix (60/01.txt l. 987)",
+  "avant": "Les deux scènes sont les seules où paraît la mère de Jésus chez Jean, et elles encadrent",
+  "apres": "Les deux scènes sont les seules où Jésus parle à sa mère chez Jean, et elles encadrent",
+  "raison": "Même erreur.",
+  "source": "Jean 2:12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "l'année liturgique, décembre (txt l. 222)",
+  "avant": "célèbre Marie préservée de tout péché dès le premier instant de son existence, vérité de foi définie par Pie IX en 1854",
+  "apres": "célèbre Marie préservée du péché originel dès le premier instant de son existence, vérité de foi définie par Pie IX en 1854",
+  "raison": "Ce que Pie IX a défini porte sur le péché originel.",
+  "source": "CEC 491 ; abrégé 61, l. 299",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "l'association de Marie, 1 Corinthiens 3:9",
+  "avant": "et saint Paul le dit de lui-même et de ses compagnons",
+  "apres": "et saint Paul le dit de lui-même et d’Apollos, un autre prédicateur",
+  "raison": "En 1 Corinthiens 3, Paul parle d'Apollos et de lui.",
+  "source": "1 Corinthiens 3:5-9",
+  "gravite": "léger"
+ }
+]

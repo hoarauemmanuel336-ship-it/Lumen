@@ -1,0 +1,174 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Ils se réveilleront », encadré sur « beaucoup » (l. 241)",
+  "avant": "<p>Pour beaucoup d'exégètes, « beaucoup » vise d'abord les martyrs et ceux qui ont renié leur foi pendant la persécution ; d'autres y lisent déjà une résurrection de tous. Jésus l'annonce clairement pour tous : {Jean 5:28|l’heure vient où tous ceux qui sont dans les tombeaux entendront sa voix}.</p>",
+  "apres": "<p>Le verset dit « beaucoup », et non « tous ». De nombreux exégètes pensent qu'il ne parle que d'une partie des morts, d'abord les martyrs et ceux qui ont renié leur foi pendant la persécution. D'autres remarquent que le mot hébreu, <i>rabbim</i>, peut désigner un grand nombre sans exclure personne, et ils y lisent déjà la résurrection de tous. Jésus, lui, l'annonce clairement pour tous : {Jean 5:28-29|l’heure vient où tous ceux qui sont dans les tombeaux entendront sa voix et sortiront}.</p>",
+  "raison": "La difficulté n'était pas dite (« beaucoup » n'est pas « tous »), ni la raison de la seconde lecture ; « vise d'abord » effaçait la première, pour qui le verset ne parle que d'une partie des morts. La citation de Jean s'arrêtait avant « sortiront », le mot qui annonce la résurrection.",
+  "source": "17/09.txt, leçon 17, « Ils se réveilleront » ; Jean 5:28-29",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, encadré sur la mort de Jésus (l. 252)",
+  "avant": "<p>La mort de Jésus ne s'impute ni à tous les Juifs de son temps, ni à ceux d'aujourd'hui. L'Église enseigne que les péchés de tous les hommes en sont la cause (<i>Catéchisme</i>, n. 597-598).</p>",
+  "apres": "<p>On ne peut reprocher la mort de Jésus ni à l'ensemble des Juifs de son temps, ni à ceux des siècles suivants, ni à ceux d'aujourd'hui. L'Église enseigne que les péchés de tous les hommes en sont la cause, et que les chrétiens y ont la responsabilité la plus grave (<i>Catéchisme</i>, n. 597-598).</p>",
+  "raison": "« Ceux d'aujourd'hui » laissait de côté les siècles entre les deux, que le cours et le Catéchisme nomment (« les Juifs des temps suivants »). Le n. 598, déjà cité, ajoute que la responsabilité la plus grave revient aux chrétiens, qui en ont trop souvent accablé les seuls Juifs.",
+  "source": "17/09.txt, leçon 23, encadré ; Catéchisme 597-598 (vatican.va)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Vous verrez le Fils de l'homme » (l. 250)",
+  "avant": "Dans les Évangiles, Jésus se désigne presque toujours ainsi : « le Fils de l'homme ». Il parle de son autorité",
+  "apres": "Dans les Évangiles, « le Fils de l'homme » revient plus de quatre-vingts fois, presque toujours dans la bouche de Jésus, qui se désigne ainsi. Il parle de son autorité",
+  "raison": "Le cours dit que l'expression est presque toujours dans la bouche de Jésus, et non que Jésus se désigne presque toujours ainsi : il dit le plus souvent « je », et aussi « le Fils ».",
+  "source": "17/09.txt, leçon 23, « Le titre que Jésus se donne » ; diagramme, même phrase",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Celui qui vient avec les nuées » (l. 177)",
+  "avant": "L'Église reconnaît en lui le Christ, sans rejeter ce que les autres lectures ont vu :",
+  "apres": "L'Église reconnaît en lui le Christ, puisque Jésus s'est donné ce titre, sans rejeter ce que les autres lectures ont vu :",
+  "raison": "La raison de la lecture de l'Église manquait : elle paraissait une quatrième opinion posée sur le texte.",
+  "source": "17/09.txt, leçon 13, « Qui est le Fils d'homme ? » ; Marc 14:62",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2 (l. 212)",
+  "avant": "Mais l'Église n'oppose pas les deux : le Christ reçoit le règne",
+  "apres": "Mais Jésus s'est donné ce titre, et l'Église n'oppose pas les deux : le Christ reçoit le règne",
+  "raison": "Même raison : le corrigé répondait à « ce n'est pas le Christ » sans dire pourquoi c'est lui.",
+  "source": "17/09.txt, leçon 13 et leçon 23",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Les soixante-dix semaines » (l. 190)",
+  "avant": "La seconde part d'un fait : le Temple fut purifié en 164, et le péché n'a pas disparu pour autant.",
+  "apres": "La seconde voit plus loin : le Temple fut purifié en 164, et le péché n'a pas disparu pour autant.",
+  "raison": "Les Pères partaient de calculs menant au temps de Jésus, comme le dit le tableau juste au-dessus. La remarque sur 164 est la raison que donne le cours, non leur point de départ.",
+  "source": "17/09.txt, leçon 15, « La lecture chrétienne » et encadré",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau des soixante-dix semaines, les nombres (l. 188)",
+  "avant": "<td>Des symboles : le temps complet que Dieu a fixé</td>",
+  "apres": "<td>Des symboles : le compte des années ne tombe pas juste, les nombres disent le temps complet que Dieu a fixé</td>",
+  "raison": "Le lecteur qui compte 490 ans voit que la lecture historique ne tombe pas sur 171 ou 164 ; le cours le dit franchement.",
+  "source": "17/09.txt, leçon 15, « La lecture historique » ; diagramme, Daniel 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le roi qui se dresse contre Dieu » (l. 169)",
+  "avant": "prétendra changer les temps et la loi}. Les premiers lecteurs y reconnaissaient Antiochus IV, qui ordonna de profaner les fêtes et interdit la Loi de Moïse.",
+  "apres": "prétendra changer les temps et la loi ; les saints seront livrés en son pouvoir pour un temps, des temps et la moitié d’un temps.} Les premiers lecteurs y reconnaissaient Antiochus IV, qui ordonna de profaner les fêtes et interdit la Loi de Moïse. Trois temps et demi, c'est la moitié de sept, et à peu près la durée de la persécution.",
+  "raison": "La leçon 1 et son exercice 2 expliquent « trois et demi », mais l'abrégé ne montrait nulle part le verset d'où vient ce nombre.",
+  "source": "Daniel 7:25 ; 17/09.txt, leçon 13, « L'explication de l'ange », et leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un livre, trois langues » (l. 49)",
+  "avant": "et Jésus lui-même parle de ce qu'{Matthieu 24:15|a parlé le prophète Daniel}.",
+  "apres": "et Jésus lui-même cite {Matthieu 24:15|le prophète Daniel}.",
+  "raison": "« Parle de ce qu'a parlé le prophète » n'est pas du français : le verset dit « dont a parlé le prophète Daniel ».",
+  "source": "Matthieu 24:15",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3 (l. 73)",
+  "avant": "L'Église catholique les reçoit comme Écriture inspirée ; les Bibles protestantes les rangent à part.",
+  "apres": "L'Église catholique les reçoit comme Écriture inspirée ; les protestants suivent la Bible hébraïque, qui ne les contient pas, et leurs Bibles les rangent à part ou ne les impriment pas.",
+  "raison": "La question demande pourquoi Suzanne manque : le corrigé ne donnait pas la raison, et bien des Bibles protestantes omettent ces pages au lieu de les ranger à part.",
+  "source": "17/09.txt, leçon 3, « Les parties grecques dans le canon et dans la Chérubin »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « La date du livre » (l. 29)",
+  "avant": "L'auteur aurait donc écrit entre les deux.",
+  "apres": "L'auteur aurait donc écrit entre cette profanation et la mort du roi, en 164.",
+  "raison": "« Entre les deux » renvoyait à la profanation et à une fin qui n'a pas eu lieu.",
+  "source": "17/09.txt, leçon 2, « Une précision qui s'arrête net »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1 (l. 67)",
+  "avant": "Tu as raison sur un point : la plupart des exégètes pensent que le livre a été achevé vers 167-164.",
+  "apres": "Tu as raison sur un point : le récit se passe au VIe siècle avant Jésus-Christ, et la plupart des exégètes pensent que le livre a été achevé vers 167-164.",
+  "raison": "L'objectif et le « Je sais… » demandent aussi de situer le livre : l'exercice ne l'éprouvait pas.",
+  "source": "17/09.txt, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, saint Jérôme (l. 190)",
+  "avant": "et saint Jérôme, qui connaissait ceux de ses prédécesseurs, refusait déjà de trancher.",
+  "apres": "et saint Jérôme, le traducteur de la Bible en latin, connaissait ceux de ses prédécesseurs et refusait déjà de trancher.",
+  "raison": "Nom propre employé sans être présenté.",
+  "source": "CONSIGNE.md ; 17/09.txt, leçon 15",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, le Serviteur souffrant (l. 250)",
+  "avant": "au Serviteur souffrant du livre d'Isaïe :",
+  "apres": "au Serviteur souffrant du livre d'Isaïe, l'innocent qui porte les fautes de la multitude :",
+  "raison": "Le novice ne sait pas qui est ce Serviteur, repris dans l'essentiel ; sans cela, la citation de Marc ne s'éclaire pas.",
+  "source": "Isaïe 53:11 ; 17/09.txt, leçons 17 et 23",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Daniel 8, le bélier",
+  "avant": "Il frappe vers l’ouest, le nord et le sud, et nul ne lui résiste",
+  "apres": "Il frappe vers l’ouest, l’est, le nord et le sud, et nul ne lui résiste",
+  "raison": "La Chérubin nomme quatre directions.",
+  "source": "Daniel 8:4",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Daniel 7, le jugement de la bête",
+  "avant": "profère ses grandes paroles",
+  "apres": "profère ses paroles arrogantes",
+  "raison": "Mot de l'ancienne traduction.",
+  "source": "Daniel 7:8, 7:11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "partout où il s'agit de Daniel 7:13 (introductions, explications, figure du Fils de l'homme et son titre)",
+  "avant": "sur les nuées",
+  "apres": "avec les nuées",
+  "raison": "La Chérubin dit « avec les nuées du ciel », et le diagramme l'écrit ainsi dans la figure des deux images.",
+  "source": "Daniel 7:13 ; Marc 14:62",
+  "gravite": "léger",
+  "n": 8
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 9, leçon 19, tableau des deux fosses, « Le secours »",
+  "avant": "<td>Un ange apporte à Daniel le repas d’Habacuc</td>",
+  "apres": "<td>Un ange transporte Habacuc, qui apporte un repas à Daniel</td>",
+  "raison": "L'ange porte le prophète, et c'est Habacuc qui remet le repas.",
+  "source": "Daniel 14:36-39",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 9, leçon 19, corrigé qui compare les deux fosses",
+  "avant": "en Daniel 14 il apporte à Daniel le repas d’Habacuc",
+  "apres": "en Daniel 14 il transporte Habacuc, qui apporte à Daniel son repas",
+  "raison": "Même raison.",
+  "source": "Daniel 14:36-39",
+  "gravite": "léger"
+ }
+]

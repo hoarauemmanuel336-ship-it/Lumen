@@ -1,0 +1,425 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Par Bagdad, Cordoue et Tolède",
+  "avant": "Au XIIe siècle, à Tolède et en Sicile, on traduit ces œuvres en latin. L'Occident, qui n'avait que la logique, découvre un Aristote presque entier.",
+  "apres": "À partir du XIIe siècle, à Tolède et en Sicile, on met en latin Aristote et Avicenne ; Averroès et Maïmonide suivent au XIIIe. L'Occident, qui n'avait d'Aristote que quelques traités de logique, le découvre presque entier.",
+  "raison": "« Ces œuvres » comprend Averroès, traduit à partir des années 1220, et Maïmonide, traduit au XIIIe siècle. Et l'Occident n'avait que la logique ancienne, une partie des traités de logique.",
+  "source": "Cours 6, leçon 9 (Michel Scot, années 1220) et leçon 10 ; cours 5, leçon 11 (logique ancienne et logique nouvelle).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, carte Avicenne",
+  "avant": "On peut savoir ce qu'est un phénix, un oiseau qui renaît de ses cendres, sans savoir s'il en existe un : ce qu'est une chose et le fait qu'elle existe sont deux questions. Ce qui n'existe pas par soi-même",
+  "apres": "Ce qu'est une chose, son essence, et le fait qu'elle existe sont pour lui deux questions. Saint Thomas l'illustrera par le phénix, un oiseau qui renaît de ses cendres : on peut savoir ce qu'il est sans savoir s'il en existe un. Ce qui n'existe pas par soi-même",
+  "raison": "L'exemple du phénix est de saint Thomas ; le mot « essence » servait sans avoir été expliqué.",
+  "source": "Cours 6, leçon 8 (« saint Thomas, qui l'illustre par l'exemple du phénix » ; L'être et l'essence, ch. 4).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, carte Maïmonide",
+  "avant": "Il montre aussi que la raison ne démontre ni que le monde est éternel, ni qu'il a commencé.",
+  "apres": "Il juge aussi que la raison ne démontre ni que le monde est éternel, ni qu'il a commencé ; il suit donc la Torah, la Loi de Moïse, qui enseigne la création.",
+  "raison": "Sans la fin, on croirait que Maïmonide laisse la question ouverte pour sa foi.",
+  "source": "Cours 6, leçon 10, « Le monde a-t-il commencé ? » et À retenir.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, après les cartes",
+  "avant": "Ils ont corrigé trois points.",
+  "apres": "Trois points surtout ont été corrigés ou discutés.",
+  "raison": "Pour Maïmonide, la réponse de Thomas sur les noms de Dieu est une discussion ; le cours dit « discuté sa théologie purement négative ». La liste n'est pas fermée non plus.",
+  "source": "Cours 6, leçon 10, À retenir ; leçon 12, corrigé de synthèse.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Averroès et l'intellect",
+  "avant": "Selon Averroès, un seul intellect pense en tous les hommes. Rien de personnel ne survivrait alors à la mort.",
+  "apres": "Averroès lit chez Aristote qu'un seul intellect pense en tous les hommes. À ce compte, rien de personnel ne survivrait à la mort.",
+  "raison": "C'est une lecture d'Aristote, et la fin est la conséquence qu'on en tire : la phrase ne doit pas prêter à Averroès un refus déclaré de l'autre vie.",
+  "source": "Cours 6, leçon 9, « Un seul intellect pour tous les hommes ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, à retenir",
+  "avant": "d'un héritage grec transmis par des chrétiens d'Orient",
+  "apres": "d'un héritage grec transmis en grande partie par des chrétiens d'Orient",
+  "raison": "Des traductions ont aussi été faites directement sur le grec, comme celles de Guillaume de Moerbeke que Thomas emploie.",
+  "source": "Cours 7, leçon 3.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Des mots grecs",
+  "avant": "<li>L'<i>ousia</i> et l'<i>hypostase</i> voulaient dire presque la même chose. Saint Basile les distingue : la première dit ce qui est commun aux Trois, leur divinité unique ; la seconde, ce qui est propre à chacun.</li>",
+  "apres": "<li>L'<i>ousia</i> (« substance ») et l'<i>hypostasis</i> (« ce qui se tient dessous ») voulaient dire presque la même chose. Saint Basile les distingue : la première dit ce qui est commun au Père, au Fils et à l'Esprit Saint, leur divinité unique ; la seconde, ce qui est propre à chacun.</li>",
+  "raison": "Deux mots grecs laissés sans traduction, et « les Trois » sans qu'on sache de qui l'on parle.",
+  "source": "Cours 5, leçon 9 ; CONSIGNE, mots de la langue d'origine.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Anselme",
+  "avant": "« Je ne cherche pas à comprendre pour croire, écrit-il, mais je crois pour comprendre. »",
+  "apres": "« Je ne cherche pas à comprendre pour croire, écrit-il peu après, mais je crois pour comprendre. »",
+  "raison": "La phrase est du Proslogion (vers 1077-1078), non de la méditation demandée vers 1076.",
+  "source": "Cours 6, leçon 2.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Un frère prêcheur",
+  "avant": "En décembre 1273, après une messe, Thomas cesse d'écrire :",
+  "apres": "En décembre 1273, après une expérience vécue pendant la messe, Thomas cesse d'écrire :",
+  "raison": "Sans cela, « ce qu'il a vu » n'a pas d'appui.",
+  "source": "Cours 7, leçon 1.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère de 1277",
+  "avant": "Trois ans jour pour jour après la mort de Thomas, il en condamne deux cent dix-neuf, à la hâte.",
+  "apres": "Trois ans jour pour jour après la mort de Thomas, l'évêque, chargé par le pape d'une enquête, condamne à la hâte deux cent dix-neuf propositions.",
+  "raison": "Le pape Jean XXI avait demandé une enquête : le taire rend l'acte incompréhensible, et l'encadré qui suit dit avec justesse que le pape n'est pas engagé par la condamnation.",
+  "source": "Cours 7, leçon 11, « Le 7 mars 1277 ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, encadré sur 1277",
+  "avant": "Il n'engage ni le pape ni l'Église universelle, et il ne déclare pas Thomas hérétique.",
+  "apres": "Il n'engage ni le pape ni l'Église universelle, et il ne nomme pas Thomas ni ne le déclare hérétique.",
+  "raison": "La liste ne nomme aucun auteur : c'est ce qui permet de peser l'affaire.",
+  "source": "Cours 7, leçon 11 (« qu'elle ne nomme d'ailleurs pas »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3",
+  "avant": "Un autre évêque de Paris a levé la mesure en ce qui le concernait, deux ans après sa canonisation.",
+  "apres": "Un autre évêque de Paris a levé la mesure en ce qui le concernait, en 1325, après sa canonisation.",
+  "raison": "De juillet 1323 à février 1325, il s'écoule moins de deux ans.",
+  "source": "Cours 7, leçon 11 (18 juillet 1323 ; 14 février 1325).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1",
+  "avant": "« le mal prouve que Dieu n'existe pas ».\n<corrige>",
+  "apres": "« le mal prouve que Dieu n'existe pas ». Pourquoi est-on sûr que la dernière ne sera jamais démontrée ?\n<corrige>",
+  "raison": "Le « Je sais… » annonce l'accord de la foi et de la raison ; l'exercice n'éprouvait que les services de la raison.",
+  "source": "Cours 7, leçon 8.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "La troisième phrase est une objection. La raison y répond, et trouve où elle se trompe : avec saint Augustin,",
+  "apres": "La troisième phrase est une objection. On ne démontre que le vrai, et Dieu, de qui viennent la raison et la foi, ne se contredit pas : elle contient donc une erreur, que la raison peut trouver. Avec saint Augustin,",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "Cours 7, leçons 8 et 10.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, cartes de Bonaventure",
+  "avant": "<carte tag=\"Le saint\" titre=\"La ressemblance\">L'âme en état de grâce a part à la vie de Dieu.</carte>",
+  "apres": "<carte tag=\"L'âme en état de grâce\" titre=\"La ressemblance\">Elle ne représente plus seulement Dieu : elle a part à sa vie.</carte>",
+  "raison": "« Le saint » fait croire qu'il s'agit des seuls saints ; tout baptisé en état de grâce porte la ressemblance.",
+  "source": "Cours 8, leçon 3, Essentiel et corrigé (le nouveau-né baptisé).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, prérequis",
+  "avant": "<li><a href=\"#l2\">Leçon 2</a> : saint Augustin et l'illumination.</li>",
+  "apres": "<li><a href=\"#l2\">Leçon 2</a> : saint Augustin, maître du Moyen Âge.</li>",
+  "raison": "La leçon ne se sert pas de l'illumination.",
+  "source": "Leçon 5 de l'abrégé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, la toute-puissance",
+  "avant": "Le feu chauffe alors parce que Dieu l'a voulu ainsi, plus que par sa nature de feu.",
+  "apres": "Le feu chauffe l'eau, mais Dieu pourrait la chauffer sans lui. Ses critiques jugent qu'alors la nature du feu n'explique plus grand-chose.",
+  "raison": "L'ancienne phrase prête à Ockham, comme sa thèse, le jugement que ses critiques en tirent. Il tient que Dieu fait agir le feu, et que ce lien n'est pas nécessaire.",
+  "source": "Cours 9, leçon 4, « Le principe des causes secondes » et corrigé « Pourquoi le feu chauffe ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Bien parce que commandé ?",
+  "avant": "Il demande aussi que l'on agisse selon la droite raison, mais cette raison ne fait que lire un ordre que Dieu aurait pu établir autrement.",
+  "apres": "Il demande aussi que l'on agisse selon la droite raison, celle qui juge bien de ce qu'il faut faire, et les historiens discutent de la place qu'il lui donne. Mais l'ordre qu'elle connaît, Dieu aurait pu l'établir autrement.",
+  "raison": "Le débat des historiens était perdu, et « droite raison » n'était pas expliquée.",
+  "source": "Cours 9, leçon 5, « La place de la droite raison ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, encadré Trois choses",
+  "avant": "Le Magistère n'a jamais condamné Ockham nommément.",
+  "apres": "Le Magistère n'a jamais condamné nommément sa philosophie.",
+  "raison": "La leçon dit plus haut qu'il a été excommunié par Jean XXII : la phrase semblait la contredire. Ockham refusait aussi une décision du pape sur la pauvreté du Christ.",
+  "source": "Cours 9, leçon 1 (excommunication du 6 juin 1328 ; bulle Cum inter nonnullos) et leçon 9.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "Il faut corriger le premier mot : aucun pape n'a condamné sa doctrine, et son excommunication punissait sa fuite et sa révolte.",
+  "apres": "« Hérétique » ne convient pas à sa philosophie : aucun pape ne l'a condamnée, et son excommunication punissait sa fuite et sa révolte.",
+  "raison": "Même raison : la réponse doit porter sur la philosophie, car il s'est aussi opposé au pape sur la pauvreté du Christ.",
+  "source": "Cours 9, leçon 1.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "Beaucoup d'historiens catholiques y voient",
+  "apres": "Plusieurs historiens catholiques y voient",
+  "raison": "Le cours dit « plusieurs », et présente aussitôt ceux qui nuancent.",
+  "source": "Cours 9, leçon 9.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Les suites",
+  "avant": "face à la « voie ancienne » de Thomas, d'Albert et de Scot. L'un d'eux, Gabriel Biel, enseigne que l'homme peut par ses seules forces naturelles faire le premier pas, et que Dieu lui donne alors sa grâce. Le concile de Trente rappellera que ce premier pas est déjà l'œuvre de la grâce. Luther, formé dans cette école, a rejeté la doctrine de Biel ; plusieurs historiens pensent qu'il en a gardé un Dieu",
+  "apres": "face à la « voie ancienne » de Thomas, d'Albert et de Scot. Luther a été formé dans la voie moderne et s'est retourné contre elle ; plusieurs historiens pensent pourtant qu'il en a gardé un Dieu",
+  "raison": "Coupe : la doctrine de la grâce de Biel sort du sujet, et abrégée elle perd sa réserve (Biel tient la grâce pour nécessaire au salut) ; « en » renvoyait aussi à ce que Luther rejetait.",
+  "source": "Cours 9, leçon 8, encadré Attention et À retenir.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des écoles",
+  "avant": "<table>\n<tr><th>La question</th><th>Saint Thomas</th><th>Duns Scot</th></tr>\n<tr><td>Le mot « être », dit de Dieu et de nous</td><td>Il a un sens en partie le même, en partie différent : il est analogue.</td><td>Un même concept convient aux deux, sinon l'on ne pourrait rien conclure de Dieu ; la différence réelle reste infinie.</td></tr>\n<tr><td>Ce qui fait l'individu</td><td>La matière</td><td>L'eccéité</td></tr>\n<tr><td>La racine de la liberté</td><td>La raison</td><td>La volonté</td></tr>\n<tr><td>Le bonheur du ciel</td><td>D'abord voir Dieu</td><td>D'abord aimer Dieu</td></tr>\n<tr><td>La conception de Marie</td><td>Sanctifiée avant de naître, mais après sa conception</td><td>Préservée du péché : seul point tranché par l'Église, en 1854</td></tr>\n</table>",
+  "apres": "<p>Leur désaccord le plus lourd porte sur le mot « être ». Pour Thomas, dit de Dieu et de nous, il a un sens en partie le même, en partie différent : il est analogue. Pour Scot, un même concept convient aux deux, sinon l'on ne pourrait rien conclure de Dieu ; la différence réelle reste infinie. De tous leurs désaccords, l'Église n'en a tranché qu'un, la conception de Marie.</p>",
+  "raison": "Coupe : quatre lignes sur cinq redisent la partie ; seule celle de l'être est nouvelle, et une phrase l'explique mieux.",
+  "source": "Cours 8, leçon 12.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Marie, sauvée d'avance",
+  "avant": "refusaient de dire Marie conçue sans péché. Leur raison était sérieuse.",
+  "apres": "refusaient de dire Marie conçue sans péché : ils la pensaient sanctifiée avant sa naissance, mais après sa conception. Leur raison était sérieuse.",
+  "raison": "La position exacte des trois docteurs, que seul le tableau donnait, et pour Thomas seul.",
+  "source": "Cours 8, leçon 11.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "<mot terme=\"Rédemption préservatrice\">Manière dont le Christ a sauvé Marie : il l'a préservée du péché originel, au lieu de l'en délivrer.</mot>\n<mot terme=\"École de pensée\">Suite de maîtres qui se réclament d'un même docteur, comme les thomistes ou les scotistes. Ses thèses propres ne sont pas des dogmes.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le premier terme ne paraît pas dans la leçon, le second s'y comprend seul.",
+  "source": "Même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés",
+  "avant": "<mot terme=\"Intelligence de la foi\">Effort du croyant pour comprendre ce qu'il croit, avec toutes les ressources de la raison.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : terme absent de la leçon, qui dit « la foi qui cherche l'intelligence ».",
+  "source": "Même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exemple de saint Basile",
+  "avant": "<exemple><p>Au IVe siècle, saint Basile écrit à des jeunes gens qui étudient les auteurs païens. Il leur demande d'imiter les abeilles : elles ne se posent pas sur toutes les fleurs, et ne prennent que ce qui sert à leur miel.</p></exemple>\n",
+  "apres": "",
+  "raison": "Coupe : seconde image de la même idée, après l'or des Égyptiens.",
+  "source": "CONSIGNE, « Abréger, c'est choisir ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 2",
+  "avant": "On lit donc Platon comme les abeilles de saint Basile, en gardant ce qui est vrai.",
+  "apres": "On peut donc lire Platon, en gardant ce qui est vrai.",
+  "raison": "Suite de la coupe précédente.",
+  "source": "Même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, essentiel",
+  "avant": "<li>L'or des Égyptiens est l'image des vérités païennes reprises et mises au service de Dieu.</li>\n",
+  "apres": "",
+  "raison": "Coupe : déjà dans la partie, le retenir et les mots clés.",
+  "source": "Même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, idées d'Augustin",
+  "avant": "Trois de ses idées ont formé le Moyen Âge.",
+  "apres": "Deux de ses idées surtout ont marqué le Moyen Âge.",
+  "raison": "Suite de la coupe de la carte « Le mal ».",
+  "source": "Cours 5, leçon 10.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, carte Le mal",
+  "avant": "<carte titre=\"Le mal\">Le mal n'est pas une chose qui existerait par elle-même. Il est un manque dans un être bon, comme la cécité dans un œil.</carte>\n",
+  "apres": "",
+  "raison": "Coupe : sans lien avec la question du cours, et jamais repris.",
+  "source": "Même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, La Consolation",
+  "avant": "En prison, il écrit <i>La Consolation de Philosophie</i>. La Philosophie, sous les traits d'une femme, lui montre par la raison que le bonheur est en Dieu, bien suprême, dont la providence gouverne tout.",
+  "apres": "En prison, il écrit <i>La Consolation de Philosophie</i>, où la raison le conduit à Dieu, bien suprême, dont la providence gouverne tout.",
+  "raison": "Coupe : mise en scène inutile à l'ensemble.",
+  "source": "Cours 5, leçon 11.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, question sur Augustin et Anselme",
+  "avant": "<verifie>Augustin et Anselme disent tous deux « je crois pour comprendre ». Qu'est-ce qu'Augustin ajoutait ?<reponse>« Comprends pour croire » : avant la foi, l'intelligence examine déjà ce qu'on lui propose. Anselme ne le nie pas. Il décrit sa propre recherche, celle d'un croyant.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : redit les deux moments d'Augustin, que l'exercice 1 éprouve déjà.",
+  "source": "Même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, saint Albert",
+  "avant": " Il vérifiait aussi ce que racontaient les livres. On disait que l'autruche mange du fer : il en a présenté à plusieurs, qui n'en ont pas voulu.",
+  "apres": "",
+  "raison": "Coupe : anecdote sans lien avec la foi et la raison.",
+  "source": "Cours 6, leçon 12.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des deux erreurs",
+  "avant": "<table>\n<tr><th>L'erreur</th><th>Ce qu'elle dit</th><th>La réponse de Thomas</th></tr>\n<tr><td>Le rationalisme</td><td>Rien n'est vrai que ce que la raison démontre.</td><td>Des vérités dépassent la raison sans la contredire.</td></tr>\n<tr><td>Le fidéisme</td><td>La raison ne peut rien savoir de Dieu.</td><td>Elle le connaît par ses œuvres, et elle sert la foi.</td></tr>\n</table>\n<p>Saint Paul l'écrivait déjà :",
+  "apres": "<p>Thomas écarte ainsi le rationalisme, qui n'admet pour vrai que ce que la raison démontre, et le fidéisme, pour qui elle ne peut rien savoir de Dieu. Elle le connaît par ses œuvres, et saint Paul l'écrivait déjà :",
+  "raison": "Coupe : un tableau de deux lignes tient en une phrase, qui introduit mieux le verset.",
+  "source": "Cours 7, leçon 8.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, question sur l'argument contre la foi",
+  "avant": "<verifie>Pourquoi un croyant peut-il écouter sans peur un argument contre la foi ?<reponse>Parce que la vérité ne contredit pas la vérité. Si l'argument s'oppose vraiment à la foi, il contient une erreur, et la raison peut la chercher.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : redite de « Deux lumières », et désormais de l'exercice 1.",
+  "source": "Même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Bonaventure et Aristote",
+  "avant": "<p>Il combat lui aussi les maîtres qui suivaient Aristote contre la foi. Il emploie Aristote, et refuse une philosophie qui prétend se suffire.</p>",
+  "apres": "<p>Il emploie Aristote, mais combat comme Thomas les maîtres qui le suivent contre la foi.</p>",
+  "raison": "Coupe : une phrase suffit.",
+  "source": "Cours 8, leçon 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, le motif de l'Incarnation",
+  "avant": "\n<p>Scot pensait aussi que le Fils se serait fait homme même sans le péché d'Adam, parce que Dieu a voulu le Christ avant toute autre créature. Thomas juge plus convenable de s'en tenir à ce que dit l'Écriture : il est venu pour nous sauver du péché. Les deux opinions restent libres.</p>",
+  "apres": "",
+  "raison": "Coupe : quatrième idée de Scot, quand l'objectif en annonce trois ; débat d'école qui reste au cours et au diagramme.",
+  "source": "Cours 8, leçon 11.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, question sur 1854",
+  "avant": "<verifie>Le dogme de 1854 donne-t-il raison à Scot sur tout le reste ?<reponse>Non. Il tranche la seule conception de Marie. Les autres questions restent librement débattues.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : la partie dit déjà que l'Église n'a tranché que ce point.",
+  "source": "Même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exemple des deux enfants",
+  "avant": "<exemple><p>Un enfant range sa chambre parce qu'on l'exige, et demande jusqu'où il est obligé. Un autre a compris qu'on y vit mieux ; la consigne l'aide à s'y tenir. Le geste est le même. Le premier vit sous une morale de l'obligation, le second sous une morale du bien.</p></exemple>\n",
+  "apres": "",
+  "raison": "Coupe : introduit deux notions (morale de l'obligation, morale du bien) qui ne servent nulle part ailleurs.",
+  "source": "Cours 9, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3",
+  "avant": "<exercice nom=\"Appliquer la règle des Pères\" niveau=\"3\" lecons=\"1 3 5 6\">Prenez deux penseurs du cours, l'un hors de l'Église, l'autre dedans, et appliquez-leur la règle de l'or et des idoles : que reçoit-on d'eux, que laisse-t-on ?\n<corrige><p>On peut prendre Averroès et Ockham. Du premier, on reçoit l'explication d'Aristote et l'idée que la vérité ne contredit pas la vérité ; on laisse l'intellect unique, qui ôte à chacun sa pensée et son immortalité. Du second, on reçoit la finesse de sa logique, sa règle d'économie et son souci de la liberté de Dieu ; on laisse un bien qui ne dépendrait que d'un commandement et une raison incapable de montrer que Dieu est un.</p><p>La règle vaut donc aussi à l'intérieur de l'Église. Saint Thomas lui-même se discute, comme l'ont fait Bonaventure et Duns Scot, sans que la foi en souffre.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : double « Être juste » (leçon 3), « Donner les raisons » et « Juger avec mesure » (leçon 6) ; Averroès et Ockham y sont pesés une seconde fois.",
+  "source": "CONSIGNE, « exercice qui double un autre ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 7, leçon 10, L'éternité du monde",
+  "avant": "enseignée par l’Écriture et définie plus tard par le IVe concile du Latran (1215)",
+  "apres": "enseignée par l’Écriture et définie par le IVe concile du Latran (1215)",
+  "raison": "Erreur 1 du rédacteur, confirmée : le concile précède la naissance de Thomas (vers 1225).",
+  "source": "Cours 7, leçon 1.",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la scolastique, Abélard",
+  "avant": "Condamné deux fois pour ses thèses sur la Trinité, il a laissé",
+  "apres": "Condamné deux fois, pour des thèses sur la Trinité, puis aussi sur le péché originel et la rédemption, il a laissé",
+  "raison": "Erreur 2 du rédacteur, confirmée.",
+  "source": "Cours 6, leçon 4.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "l'Itinéraire, la lumière éternelle",
+  "avant": "est le plus pur des concepts, et l’esprit voit qu’il ne peut se penser sans Dieu.",
+  "apres": "est la première chose que l’intelligence saisit, et celle qu’elle remarque le moins, comme l’œil ne remarque pas la lumière qui lui fait voir les couleurs.",
+  "raison": "Erreur 3 du rédacteur, confirmée : le cours ne dit ni l'un ni l'autre.",
+  "source": "Cours 8, leçon 2, « Au-dessus de nous : l'être et le bien ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Maïmonide",
+  "avant": "et ne dit de Dieu que ce qu’il n’est pas.",
+  "apres": "et ne dit de Dieu que ce qu’il n’est pas ou ce qu’il fait.",
+  "raison": "Erreur 4 du rédacteur, confirmée.",
+  "source": "Cours 6, leçon 10.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les deux chemins, Tolède et Sicile (case)",
+  "avant": "Tolède, Sicile · XIIe s.",
+  "apres": "Tolède, Sicile · XIIe-XIIIe s.",
+  "raison": "Averroès et Maïmonide, nommés au-dessus, sont traduits au XIIIe siècle ; le repère de la même case dit déjà XIIe-XIIIe.",
+  "source": "Cours 6, leçons 9 et 10.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les deux chemins, Tolède et Sicile (explication)",
+  "avant": "des traducteurs mettent en latin Aristote et ses commentateurs arabes.",
+  "apres": "des traducteurs mettent en latin Aristote et Avicenne ; Averroès et Maïmonide suivent au XIIIe.",
+  "raison": "Averroès n'est traduit qu'à partir des années 1220.",
+  "source": "Cours 6, leçons 9 et 10.",
+  "gravite": "important"
+ }
+]

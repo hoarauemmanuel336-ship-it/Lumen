@@ -1,0 +1,434 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », partie « Gagner sans forcer »",
+  "avant": "<partie titre=\"Gagner sans forcer\">\n<p>Ce pape qui veut convertir le monde refuse la contrainte. Ses lettres défendent les Juifs contre les violences et les baptêmes forcés. Il demande aux évêques de gagner par la douceur de la parole ceux qui ne croient pas.</p>",
+  "apres": "<partie titre=\"Gagner par la parole\">\n<p>Les lettres de Grégoire défendent les Juifs contre les violences et les baptêmes forcés, sans leur accorder plus que la loi romaine. Il demande aux évêques de gagner par la douceur de la parole ceux qui ne croient pas. Il n'a pas suivi cette règle partout : en Sardaigne, il fait punir les adorateurs des idoles qui refusent de changer, les esclaves par des coups, les hommes libres par l'enfermement. Or l'Église enseigne que l'acte de foi est libre et que personne ne doit y être contraint.</p>",
+  "raison": "« Ce pape refuse la contrainte » est faux dans cette généralité. À l'évêque de Cagliari, Grégoire ordonne de punir par des coups et des tourments les esclaves idolâtres qui ne s'amendent pas, et d'enfermer les hommes libres. La phrase vaut pour les Juifs, qu'il défend dans les limites du droit romain (pas de synagogue nouvelle, pas d'esclaves chrétiens).",
+  "source": "Grégoire, Registre IX, 65 (IX, 204 dans l'édition critique), à Janvier de Cagliari ; IX, 6 (sur la synagogue de Cagliari) ; Catéchisme, n. 160 ; cours 25/08, ligne 237 ; 04/01, ligne 818",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », L'essentiel, dernière ligne",
+  "avant": "<li>Il veut que l'on gagne à la foi par la parole, et défend les Juifs contre les baptêmes forcés.</li>",
+  "apres": "<li>Il défend les Juifs contre les baptêmes forcés et veut qu'on gagne à la foi par la parole, une règle qu'il n'a pas suivie envers les idolâtres de Sardaigne.</li>",
+  "raison": "Même généralité que dans le corps.",
+  "source": "Registre IX, 65",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », corrigé 3",
+  "avant": "et ne pas s'enorgueillir des miracles. Il refuse aussi qu'on force quelqu'un à croire.</p>",
+  "apres": "et ne pas s'enorgueillir des miracles.</p>",
+  "raison": "Même généralité, et la question ne le demande pas.",
+  "source": "Registre IX, 65",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », corrigé 3",
+  "avant": "L'achat de jeunes Anglais est attesté par une lettre de 595, et les baptêmes par une lettre de Grégoire lui-même.",
+  "apres": "L'ordre d'acheter de jeunes Anglais est attesté par une lettre de 595, et les baptêmes par une lettre de Grégoire lui-même.",
+  "raison": "La lettre prouve la demande ; aucun texte ne dit que l'achat a eu lieu.",
+  "source": "cours 25/08, leçon 5, « Un projet ancien »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, question",
+  "avant": "Rapprochez la lettre de Théodoric aux Juifs de Gênes, l'attitude de Grégoire et le canon 57 de Tolède.",
+  "apres": "Rapprochez la lettre de Théodoric aux Juifs de Gênes, l'attitude de Grégoire envers les Juifs et le canon 57 de Tolède.",
+  "raison": "Accord avec la correction sur la contrainte.",
+  "source": "Registre IX, 65",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "Grégoire en pasteur qui veut gagner les cœurs par la parole.",
+  "apres": "Grégoire en pasteur qui veut gagner les cœurs par la parole, même s'il a fait punir des idolâtres en Sardaigne.",
+  "raison": "Accord avec la correction sur la contrainte.",
+  "source": "Registre IX, 65",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », partie « Le premier est celui qui sert »",
+  "avant": "Grégoire entend par là « évêque universel », c'est-à-dire seul évêque de toute l'Église, et il combat ce titre.",
+  "apres": "À Constantinople, le mot visait sans doute l'Empire. Grégoire entend « évêque universel », c'est-à-dire seul évêque de toute l'Église, et il combat ce titre.",
+  "raison": "Sans cette nuance du cours, l'évêque de Constantinople paraît se dire seul évêque ; un lecteur orthodoxe ne s'y reconnaîtrait pas.",
+  "source": "cours 25/08, leçon 4, lignes 305 et 355",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », partie « Le premier est celui qui sert »",
+  "avant": "et il écrit qu'aucun évêque n'échappe au siège apostolique, celui de Rome, quand une faute l'exige.",
+  "apres": "et il écrit qu'aucun évêque n'échappe au siège apostolique, celui de Rome, quand une faute l'exige ; sinon, tous sont égaux selon l'humilité.",
+  "raison": "Seconde moitié de la phrase de Grégoire, perdue en abrégeant : elle explique pourquoi les deux positions s'accordent.",
+  "source": "cours 25/08, leçon 4, ligne 328 (Registre IX, à Jean de Syracuse)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », ouverture",
+  "avant": "En 596, Rome est à demi vide et vient d'être assiégée.",
+  "apres": "En 596, Rome est à demi vide, et les Lombards la menacent toujours.",
+  "raison": "Le siège date de 593, trois ans plus tôt ; la trêve n'est conclue qu'en 598.",
+  "source": "cours 25/08, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Isidore », encadré sur le concile de 633",
+  "avant": "Les autres mesures étaient des lois du royaume et de l'époque. L'Église les rejette aujourd'hui, parce qu'elles contredisent cette liberté.",
+  "apres": "Les autres mesures, votées par les mêmes évêques, étaient des lois d'une époque et non des vérités de foi. L'Église les rejette aujourd'hui, parce qu'elles contredisent cette liberté.",
+  "raison": "« Des lois du royaume » laisse croire que l'Église n'y était pour rien : ce sont des canons, votés par les évêques sous la présidence d'Isidore. La distinction du cours est entre lois d'une époque et foi.",
+  "source": "cours 25/09, leçon 4, encadré, ligne 314",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Isidore », partie « Partir des mots »",
+  "avant": "Sur la foi, il est un témoin sûr des Pères. Sur la nature, il transmet la science de son temps",
+  "apres": "Sur la foi, il y transmet fidèlement les Pères. Sur la nature, il transmet la science de son temps",
+  "raison": "Le cours le dit des Étymologies ; dans les Sentences, une formule sur la double prédestination n'a pas été reprise par l'Église.",
+  "source": "cours 25/09, leçons 6 et 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Bède », partie « C'est achevé »",
+  "avant": "Il dicte une traduction anglaise de l'Évangile de Jean et corrige des extraits d'Isidore : « Je ne veux pas que mes élèves lisent une fausseté. »",
+  "apres": "Il dicte une traduction anglaise de l'Évangile de Jean et prépare pour ses élèves un choix d'extraits d'Isidore : « Je ne veux pas que mes élèves lisent une fausseté. »",
+  "raison": "Doute 2 tranché : la lettre parle seulement d'un choix d'extraits (« excerptiones quasdam »). Les savants discutent s'il les traduisait ; aucun mot ne dit qu'il les corrigeait, même si sa raison le laisse entendre.",
+  "source": "Lettre de Cuthbert ; W. D. McCready, « Bede, Isidore, and the Epistola Cuthberti », Traditio 50 (1995), notes 5, 51, 54, 58, 59",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Bède », corrigé 3",
+  "avant": "et corrige Isidore pour que ses élèves ne lisent rien de faux.",
+  "apres": "et choisit des extraits d'Isidore pour que ses élèves ne lisent rien de faux.",
+  "raison": "Même point. Le corrigé du bilan (« lit aussi Isidore et le corrige ») reste juste : Bède le reprend dans ses propres traités.",
+  "source": "même source ; cours 25/09, leçon 11, ligne 949",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Cassiodore », partie « Ce qui est resté »",
+  "avant": "Elle sert de modèle au <i>Codex Amiatinus</i>,",
+  "apres": "Elle sert de modèle, pour la présentation et non pour le texte, au <i>Codex Amiatinus</i>,",
+  "raison": "La Bible de Vivarium portait l'ancienne traduction latine, le Codex Amiatinus celle de Jérôme : le lecteur croit autrement que l'un copie l'autre.",
+  "source": "cours 25/07, leçon 11, ligne 1009",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Cassiodore », partie « Une école ruinée »",
+  "avant": "On y accueille les voyageurs, on y soigne les malades, et le cœur de la maison est sa bibliothèque.",
+  "apres": "On y accueille les voyageurs, on y soigne les malades, et la bibliothèque est l'une des plus riches de son temps.",
+  "raison": "Le cours dit que Vivarium est d'abord un lieu de charité, où l'étude prend place.",
+  "source": "cours 25/07, leçon 5, à retenir ; diagramme, « La bibliothèque »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : leçons 1 et 2 entières",
+  "avant": "<lecon titre=\"Boèce, un Romain chez les Goths\" desc=\"Un ministre condamné sans être entendu, et la logique grecque sauvée en latin.\">\n<objectifs>\n<li>Dire en quel sens Boèce est mort martyr.</li>\n<li>Exposer ce qu'il voulait transmettre, et ce qu'il a eu le temps de faire.</li>\n<li>Expliquer sa réponse à la question des universaux.</li>\n</objectifs>\n<prerequis>\n<li>Savoir que les Pères de l'Église sont les écrivains chrétiens des premiers siècles dont l'Église reconnaît la doctrine et la sainteté.</li>\n</prerequis>\n<commencer question=\"Que faut-il sauver d'abord, quand tout un monde s'en va ?\">\n<p>Au début du VIe siècle, un jeune sénateur annonce qu'il va traduire en latin tout Aristote et tout Platon. Autour de lui, presque plus personne ne lit le grec. Quelques années plus tard, il attend la mort dans une prison.</p>\n</commencer>\n<partie titre=\"Cinq hommes entre deux mondes\">\n<p>Au Ve siècle, l'Empire romain d'Occident a cédé la place à des royaumes germaniques. Plusieurs de leurs rois sont ariens : ils suivent Arius, qui faisait du Fils de Dieu une créature et non Dieu égal au Père. Leurs sujets romains, eux, sont catholiques.</p>\n<table>\n<tr><th>Qui</th><th>Où et quand</th><th>Ce qu'il transmet</th></tr>\n<tr><td>Boèce</td><td>Rome et Pavie, vers 480-524</td><td>La logique des Grecs</td></tr>\n<tr><td>Cassiodore</td><td>Italie et Constantinople, vers 485-580</td><td>Le plan des études, et le goût de la copie</td></tr>\n<tr><td>Grégoire le Grand</td><td>Rome, vers 540-604</td><td>L'art de conduire les âmes</td></tr>\n<tr><td>Isidore</td><td>Séville, vers 560-636</td><td>Un résumé de tout le savoir</td></tr>\n<tr><td>Bède</td><td>Jarrow, vers 673-735</td><td>L'histoire comptée depuis le Christ</td></tr>\n</table>\n<p>Grégoire, Isidore et Bède sont des Pères et des docteurs de l'Église. Boèce et Cassiodore sont plutôt rangés parmi les écrivains ecclésiastiques, des témoins de la foi qui ne réunissent pas tout ce qui fait un Père.</p>\n</partie>\n<partie titre=\"Servir un roi arien\">\n<p>L'Italie obéit alors à Théodoric, roi des Ostrogoths. Il est arien, mais il laisse aux Romains leur Sénat, leurs charges et leur Église. Boèce vient d'une des plus grandes familles catholiques de Rome. Il sert le roi goth en disciple de Platon : quand le sage refuse de gouverner, il laisse le pouvoir aux méchants. Consul en 510, il devient en 522 maître des offices, le ministre qui dirige les bureaux du palais.</p>\n</partie>\n<partie titre=\"Condamné sans être entendu\">\n<p>Théodoric vieillit et s'inquiète. En 519, Rome et Constantinople ont mis fin à une longue rupture entre leurs Églises : les sénateurs catholiques ont maintenant à l'est un empereur de leur foi. En 523, le sénateur Albinus est accusé d'avoir écrit à cet empereur contre le roi. Boèce prend sa défense devant Théodoric. L'accusation se retourne contre lui. On lui reproche d'avoir protégé le Sénat, d'avoir espéré la « liberté romaine » dans des lettres qu'il dit forgées, et de s'être livré à la magie. Il est condamné sans avoir été entendu, enfermé à Pavie et exécuté vers 524. Son beau-père Symmaque est mis à mort peu après, et le pape Jean Ier meurt en 526 dans les prisons du même roi.</p>\n</partie>\n<partie titre=\"Est-il mort pour la foi ?\">\n<p>Les accusations sont politiques, et aucun texte ne dit qu'on lui ait demandé de renier sa foi. Mais la peur qui les inspire a une part religieuse : un roi arien frappe en deux ans le premier des sénateurs catholiques, son beau-père et le pape. L'Église de Pavie y a reconnu un juste tué par un pouvoir hostile aux catholiques, et elle l'honore comme martyr. Le Christ a dit : {Matthieu 5:10|Heureux ceux qui sont persécutés pour la justice, car le royaume des Cieux est à eux !}</p>\n<attention><p>L'historien dit pourquoi Boèce a été condamné, l'Église de Pavie dit quel sens a sa mort. Rome a confirmé ce culte en 1883 pour ce diocèse, sans canoniser Boèce pour l'Église entière. Le Martyrologe romain, la liste officielle des saints, le nomme pourtant aujourd'hui parmi les martyrs, au 23 octobre.</p></attention>\n</partie>\n<partie titre=\"Faire passer le grec en latin\">\n<p>Boèce voulait traduire et commenter tout Aristote et tout Platon, puis montrer que les deux maîtres s'accordent sur l'essentiel. La mort l'a interrompu avant Platon, mais il a laissé deux grandes parts de ce projet.</p>\n<p>La première réunit des manuels sur les sciences du nombre, qui ont servi tout le Moyen Âge. La seconde est la logique d'Aristote : il en traduit cinq traités sur six, avec leur introduction, écrite par le philosophe Porphyre. Une partie de ces textes a été, pour l'essentiel, la seule logique de l'Occident jusqu'au XIIe siècle. Il y a fixé le sens de mots que nous employons encore, comme sujet, proposition, genre ou espèce.</p>\n</partie>\n<partie titre=\"Que désigne le mot « homme » ?\">\n<p>En commentant Porphyre, Boèce rencontre une question. On dit que Pierre est un homme et que Paul est un homme. Personne n'a jamais croisé « l'homme » dans la rue, seulement tel ou tel. De quoi parle-t-on alors ?</p>\n<definition terme=\"Universel\">ce qui se dit de plusieurs êtres et convient à chacun, comme « homme » ou « animal ».</definition>\n<p>Boèce répond que ces universaux existent dans les choses particulières et que l'intelligence les pense à part. L'esprit voit ce que Pierre et Paul ont en commun, et le considère sans la taille de l'un ni la voix de l'autre.</p>\n<definition terme=\"Abstraction\">acte de l'intelligence qui considère à part ce qui n'existe pas à part, comme le géomètre pense une ligne sans le corps où elle se trouve. Elle ne trompe pas, parce qu'elle n'affirme pas que la chose est séparée.</definition>\n<p>Boèce donne cette réponse comme celle d'Aristote, sans trancher contre Platon, pour qui les genres existent à part des corps. La foi s'y intéresse aussi. Quand elle dit que tous les hommes sont touchés par la faute d'Adam et sauvés par le Christ, elle suppose qu'ils ont réellement une même nature.</p>\n<retenir>Boèce a donné au Moyen Âge les mots et les règles du raisonnement. Sa condamnation fut politique, et Pavie honore en lui un juste frappé par un pouvoir hostile à la foi catholique.</retenir>\n</partie>\n<essentiel>\n<li>Boèce est un sénateur catholique, ministre du roi goth et arien Théodoric, exécuté vers 524.</li>\n<li>Il a été condamné pour des motifs politiques, sans avoir été entendu, dans un climat de méfiance entre un roi arien et ses sujets catholiques.</li>\n<li>L'Église de Pavie l'honore comme martyr, et Rome a confirmé ce culte en 1883 pour ce diocèse.</li>\n<li>Boèce a mis en latin presque toute la logique d'Aristote, et n'a pas eu le temps de traduire Platon.</li>\n<li>Selon Boèce, les universaux existent dans les choses et sont pensés à part par abstraction.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Arien\">Celui qui suit Arius, pour qui le Fils de Dieu est une créature et non Dieu égal au Père. Les rois goths l'étaient.</mot>\n<mot terme=\"Confirmation de culte\">Acte par lequel Rome reconnaît qu'un culte très ancien est légitime et peut se poursuivre, d'ordinaire dans une Église locale, sans procès de canonisation.</mot>\n<mot terme=\"Universel\">Ce qui se dit de plusieurs êtres et convient à chacun, comme « homme » ou « animal ».</mot>\n<mot terme=\"Abstraction\">Acte de l'intelligence qui considère à part ce qui n'existe pas à part, sans affirmer que c'est séparé.</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Distinguer deux jugements\" niveau=\"2\">« Boèce a été tué pour une affaire de lettres et de complot. L'Église se trompe en l'appelant martyr. » Que répondez-vous ?\n<corrige><p>Les chefs d'accusation sont bien politiques, et il ne faut pas prétendre qu'on l'a interrogé sur sa foi. Mais le roi arien frappe au même moment Symmaque et le pape Jean Ier, parce qu'il craint l'entente des catholiques de Rome avec l'empereur. L'Église de Pavie juge le sens de cette mort : un juste catholique, tué injustement par un pouvoir hostile à sa foi. Les deux jugements portent sur deux questions différentes.</p></corrige>\n</exercice>\n<exercice nom=\"Mesurer un projet\" niveau=\"1\">Que voulait faire Boèce des philosophes grecs, et qu'a-t-il laissé en réalité ?\n<corrige><p>Il voulait traduire et commenter tout Aristote et tout Platon, puis montrer leur accord sur l'essentiel. Il a laissé des manuels des sciences du nombre et presque toute la logique d'Aristote, avec des commentaires. Platon et l'accord des deux maîtres sont restés à faire. Ce qu'il a eu le temps de faire a formé les écoles pendant des siècles.</p></corrige>\n</exercice>\n<exercice nom=\"Penser à part\" niveau=\"2\">Un enfant dit : « Le triangle n'existe pas, je n'ai vu que des panneaux et des toits. » Que lui dirait Boèce ?\n<corrige><p>Que le triangle existe dans ces panneaux et dans ces toits. Son intelligence le pense à part, sans la tôle ni la couleur, et elle a le droit de le faire : elle sépare en pensée sans prétendre que le triangle existe tout seul. C'est l'abstraction.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais dire en quel sens Boèce est mort martyr.</je-sais>\n<je-sais exercices=\"2\">Je sais exposer ce que Boèce voulait transmettre et ce qu'il a fait.</je-sais>\n<je-sais exercices=\"3\">Je sais expliquer sa réponse à la question des universaux.</je-sais>\n</autoevaluation>\n</lecon>\n\n<lecon titre=\"Boèce, la personne et la liberté\" desc=\"Un seul Christ, une définition de la personne et un livre écrit en prison.\">\n<objectifs>\n<li>Expliquer la définition de la personne et ce qu'elle change pour l'homme.</li>\n<li>Dire comment Philosophie console le prisonnier, et pourquoi le Christ n'est pas nommé.</li>\n<li>Montrer que la connaissance de Dieu laisse nos actes libres.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l1\">Leçon 1</a> : la vie et la condamnation de Boèce.</li>\n</prerequis>\n<commencer question=\"Si Dieu sait déjà ce que je ferai demain, suis-je libre de faire autrement ?\">\n<p>Boèce s'est posé la question dans sa prison. Elle décide de tout le reste : si rien n'est libre, ses juges ne sont pas coupables, et prier ne sert à rien.</p>\n</commencer>\n<partie titre=\"Un seul Dieu, un seul Christ\">\n<p>Boèce a écrit cinq courts traités de théologie. Dans le traité <i>Sur la Trinité</i>, il reprend l'enseignement de saint Augustin avec la rigueur du logicien. « Père » et « Fils » sont des noms de relation : ils disent comment l'un se tient vis-à-vis de l'autre, sans mettre entre eux de différence de nature. Il en tire cette formule : « la substance garde l'unité, la relation multiplie la Trinité ». La substance, c'est ici ce que Dieu est.</p>\n<p>Un autre traité défend la foi du concile de Chalcédoine, tenu en 451, contre deux erreurs contraires. On attribue à Nestorius d'avoir vu dans le Christ deux personnes, l'homme et le Fils de Dieu. Eutychès ne garde qu'une nature, où l'humanité se perd. Boèce répond qu'un homme qui ne serait qu'un homme ne sauverait personne, et qu'un Christ sans vraie humanité n'aurait pu ni souffrir ni mourir pour nous. La nature dit ce qu'est un être, la personne dit qui il est. Le Christ est une seule personne, en deux natures.</p>\n</partie>\n<partie titre=\"Qu'est-ce qu'une personne ?\">\n<p>Pour parler ainsi, il fallait définir la personne. La définition de Boèce est restée.</p>\n<definition terme=\"Personne\">selon Boèce, « une substance individuelle de nature raisonnable » : un être qui existe en lui-même, unique, et dont la nature est capable d'intelligence et de volonté.</definition>\n<p>Chaque mot écarte quelque chose. Une couleur n'existe que dans autre chose ; « l'homme en général » n'est personne ; la nature d'un chien n'est pas raisonnable. L'humanité du Christ, elle, n'est pas une seconde personne, parce qu'elle n'existe pas à part : elle est celle du Fils de Dieu, qui l'a prise.</p>\n<attention><p>Boèce écrit « de nature raisonnable », et non « qui raisonne ». L'enfant à naître, le dormeur et le malade dans le coma n'exercent pas leur raison ; ils ont la même nature que le philosophe qui pense, et sont des personnes autant que lui.</p></attention>\n<p>La dignité de l'homme vient, pour la foi, de ce qu'il est créé à l'image de Dieu. La définition de Boèce lui donne en plus un appui que la raison peut reconnaître : la personne vaut par ce qu'elle est, quoi qu'elle puisse faire.</p>\n</partie>\n<partie titre=\"La visiteuse de la prison\">\n<p>À Pavie, Boèce écrit la <i>Consolation de Philosophie</i>, un dialogue où la prose alterne avec des poèmes. Le prisonnier pleure en vers. Une femme paraît, très âgée et pleine de jeunesse. C'est Philosophie, qui l'a nourri autrefois. Elle l'écoute, puis pose son diagnostic : « tu as cessé de savoir ce que tu es ».</p>\n<p>Son premier remède est la vérité sur la Fortune, cette puissance qui distribue au hasard les biens de ce monde. Elle fait tourner sa roue, élève l'un et abaisse l'autre. Ce qu'elle reprend, richesse, honneurs, pouvoir, n'était que prêté. La raison et la vertu sont vraiment à l'homme, et elle ne peut pas les lui ôter. La mauvaise fortune est même plus utile que la bonne, parce qu'elle détrompe et fait connaître les vrais amis.</p>\n<p>Où est alors le bonheur ? Les hommes le cherchent dans des biens séparés, qui n'en donnent chacun qu'une ombre. Le bien parfait, qui les réunit tous, est Dieu, et être heureux, c'est le posséder. Philosophie dit que ce Bien gouverne tout avec force et douceur, presque dans les mots du livre de la Sagesse : {Sagesse 8:1|Elle déploie sa force d’un bout du monde à l’autre et gouverne l’univers avec douceur.}</p>\n<p>Le Christ n'est pourtant jamais nommé, et des savants modernes en ont conclu que l'auteur était resté païen. Un écrit de Cassiodore, publié en 1877, atteste que Boèce est bien l'auteur des traités sur la Trinité et contre Nestorius. L'explication la plus juste tient au projet du livre : montrer jusqu'où la raison peut conduire un homme dans l'épreuve. Tout n'y est pas doctrine de l'Église : un poème inspiré de Platon semble supposer que les âmes existent avant les corps, ce que l'Église rejette.</p>\n</partie>\n<partie titre=\"Un regard qui ne contraint pas\">\n<p>Reste la question la plus grave. Dieu ne se trompe pas ; s'il voit que je mentirai demain, comment pourrais-je ne pas mentir ? Boèce refuse une réponse trop facile, « Dieu le prévoit parce que cela arrivera » : une prévision infaillible et l'événement restent liés dans les deux cas. Il cherche ailleurs, dans la manière dont Dieu existe.</p>\n<definition terme=\"Éternité\">selon Boèce, « la possession tout entière, simultanée et parfaite d'une vie sans terme ». Elle diffère d'un temps très long : Dieu a toute sa vie présente à la fois, sans hier ni demain.</definition>\n<p>Ce qui est pour nous passé, présent ou futur, Dieu le voit donc dans son présent. Or voir une chose ne la cause pas.</p>\n<exemple><p>De votre fenêtre, vous voyez un homme marcher. Il est certain qu'il marche, puisque vous le voyez. Votre regard ne le fait pas marcher, et il aurait pu rester assis.</p></exemple>\n<p>Ainsi, nos actes libres sont certains sous le regard de Dieu, et libres en eux-mêmes. La justice, l'espérance et la prière gardent leur sens. Boèce appelle providence le plan de Dieu, tel qu'il est en lui, et destin le déroulement de ce plan dans le temps. Ce destin n'a rien d'une fatalité aveugle. Le <i>Catéchisme de l'Église catholique</i> (n. 600) enseigne de même que tous les moments du temps sont présents à Dieu, et que son dessein éternel inclut la réponse libre de chaque homme.</p>\n<retenir>Une personne se définit par ce qu'elle est, et non par ce qu'elle peut faire. Dieu voit nos actes libres dans son présent éternel, et son regard ne les produit pas.</retenir>\n</partie>\n<essentiel>\n<li>Dans le Christ, il y a une seule personne en deux natures : la nature dit ce qu'est un être, la personne dit qui il est.</li>\n<li>La personne est, selon Boèce, « une substance individuelle de nature raisonnable » : l'enfant à naître et le malade inconscient en sont donc.</li>\n<li>La <i>Consolation de Philosophie</i>, écrite en prison, conduit par la raison seule des biens que la Fortune reprend jusqu'à Dieu, souverain Bien.</li>\n<li>L'éternité est la possession tout entière, simultanée et parfaite d'une vie sans terme.</li>\n<li>Dieu voit nos actes libres dans un présent éternel, et cette vision ne les cause pas.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Personne\">Selon Boèce, « substance individuelle de nature raisonnable » : un être unique, qui existe en lui-même et dont la nature est capable d'intelligence et de volonté.</mot>\n<mot terme=\"Consolation de Philosophie\">Dialogue en prose et en vers que Boèce écrit dans sa prison de Pavie, vers 523-524, où la philosophie le conduit de la plainte jusqu'à Dieu.</mot>\n<mot terme=\"Providence\">Le plan de toutes choses tel qu'il est en Dieu. Boèce nomme destin le déroulement de ce plan dans le temps.</mot>\n<mot terme=\"Éternité\">Selon Boèce, « possession tout entière, simultanée et parfaite d'une vie sans terme ».</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Peser un mot\" niveau=\"2\">Quelqu'un affirme : « Une personne, c'est un être conscient de lui-même. » Quelle conséquence cette définition a-t-elle, et comment celle de Boèce l'évite-t-elle ?\n<corrige><p>Le nouveau-né ne serait pas encore une personne, et le malade dans le coma cesserait d'en être une. Boèce regarde la nature : un être humain a une nature raisonnable, même quand il ne peut pas exercer sa raison. Il est donc une personne à tout âge et dans tout état de santé.</p></corrige>\n</exercice>\n<exercice nom=\"Suivre la guérison\" niveau=\"2\">Le prisonnier dit : « J'ai tout perdu. » Reprenez les étapes de la réponse de Philosophie. Pourquoi un chrétien a-t-il pu écrire ce livre sans nommer le Christ ?\n<corrige><p>Elle lui rappelle que la Fortune n'a repris que ce qu'elle prêtait, et que sa raison et sa vertu lui restent. Elle lui montre ensuite que les biens perdus ne donnaient qu'une ombre du bonheur, et que le bien parfait est Dieu. Le livre se borne à ce que la raison peut atteindre. Le silence sur le Christ vient de ce choix, puisque Boèce a écrit par ailleurs des traités sur la Trinité et sur le Christ.</p></corrige>\n</exercice>\n<exercice nom=\"Répondre à un ami\" niveau=\"3\">Un ami vous dit : « Dieu sait déjà si je réussirai ma vie. Autant ne rien faire. » Que lui répondez-vous avec Boèce ?\n<corrige><p>« Tu imagines Dieu comme quelqu'un qui aurait lu ton avenir avant toi. Il est éternel : il voit dans son présent ce que tu choisis, comme je te vois marcher sans te faire marcher. Ce qu'il voit, ce sont tes choix. Ils comptent donc, et ta prière aussi. » Boèce termine d'ailleurs son livre par un appel à fuir le mal et à prier, parce que nous agissons sous les yeux d'un juge qui voit tout.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais expliquer la définition de la personne et ce qu'elle change pour l'homme.</je-sais>\n<je-sais exercices=\"2\">Je sais dire comment Philosophie console Boèce, et pourquoi le Christ n'est pas nommé.</je-sais>\n<je-sais exercices=\"3\">Je sais montrer que la connaissance de Dieu laisse nos actes libres.</je-sais>\n</autoevaluation>\n</lecon>",
+  "apres": "<lecon titre=\"Boèce, la raison au service de la foi\" desc=\"Un ministre condamné sans être entendu, une définition de la personne et un livre écrit en prison.\">\n<objectifs>\n<li>Dire en quel sens Boèce est mort martyr.</li>\n<li>Expliquer sa définition de la personne et ce qu'elle change pour l'homme.</li>\n<li>Montrer que la connaissance de Dieu laisse nos actes libres.</li>\n</objectifs>\n<prerequis>\n<li>Savoir que les Pères de l'Église sont les écrivains chrétiens des premiers siècles dont l'Église reconnaît la doctrine et la sainteté.</li>\n</prerequis>\n<commencer question=\"Si Dieu sait déjà ce que je ferai demain, suis-je libre de faire autrement ?\">\n<p>Vers 523, un ancien ministre se pose la question dans sa prison, où il attend la mort. Si rien n'est libre, ses juges ne sont pas coupables, et prier ne sert à rien.</p>\n</commencer>\n<partie titre=\"Cinq hommes entre deux mondes\">\n<p>Au Ve siècle, l'Empire romain d'Occident a cédé la place à des royaumes germaniques. Plusieurs de leurs rois sont ariens : ils suivent Arius, qui faisait du Fils de Dieu une créature et non Dieu égal au Père. Leurs sujets romains, eux, sont catholiques.</p>\n<table>\n<tr><th>Qui</th><th>Où et quand</th><th>Ce qu'il transmet</th></tr>\n<tr><td>Boèce</td><td>Rome et Pavie, vers 480-524</td><td>La logique des Grecs</td></tr>\n<tr><td>Cassiodore</td><td>Italie et Constantinople, vers 485-580</td><td>Le plan des études, et le goût de la copie</td></tr>\n<tr><td>Grégoire le Grand</td><td>Rome, vers 540-604</td><td>L'art de conduire les âmes</td></tr>\n<tr><td>Isidore</td><td>Séville, vers 560-636</td><td>Un résumé de tout le savoir</td></tr>\n<tr><td>Bède</td><td>Jarrow, vers 673-735</td><td>L'histoire comptée depuis le Christ</td></tr>\n</table>\n<p>Grégoire, Isidore et Bède sont des Pères et des docteurs de l'Église. Boèce et Cassiodore sont plutôt rangés parmi les écrivains ecclésiastiques, des témoins de la foi qui ne réunissent pas tout ce qui fait un Père.</p>\n</partie>\n<partie titre=\"Condamné sans être entendu\">\n<p>L'Italie obéit alors à Théodoric, roi des Ostrogoths. Il est arien, mais il laisse aux Romains leur Sénat, leurs charges et leur Église. Boèce, issu d'une des plus grandes familles catholiques de Rome, le sert en disciple de Platon : quand le sage refuse de gouverner, il laisse le pouvoir aux méchants. En 522, il devient maître des offices, le ministre qui dirige les bureaux du palais.</p>\n<p>Mais Théodoric vieillit et s'inquiète : Rome et Constantinople se sont réconciliées en 519, et les sénateurs catholiques ont maintenant à l'est un empereur de leur foi. En 523, le sénateur Albinus est accusé d'avoir écrit à cet empereur contre le roi. Boèce prend sa défense devant Théodoric. L'accusation se retourne contre lui. On lui reproche d'avoir protégé le Sénat, d'avoir espéré la « liberté romaine » dans des lettres qu'il dit forgées, et de s'être livré à la magie. Il est condamné sans avoir été entendu, enfermé à Pavie et exécuté vers 524. Son beau-père Symmaque est mis à mort peu après, et le pape Jean Ier meurt en 526 dans les prisons du même roi.</p>\n</partie>\n<partie titre=\"Est-il mort pour la foi ?\">\n<p>Les accusations sont politiques, et aucun texte ne dit qu'on lui ait demandé de renier sa foi. Mais la peur qui les inspire a une part religieuse : un roi arien frappe en deux ans le premier des sénateurs catholiques, son beau-père et le pape. L'Église de Pavie y a reconnu un juste tué par un pouvoir hostile aux catholiques, et elle l'honore comme martyr. Le Christ a dit : {Matthieu 5:10|Heureux ceux qui sont persécutés pour la justice, car le royaume des Cieux est à eux !}</p>\n<attention><p>L'historien dit pourquoi Boèce a été condamné, l'Église de Pavie dit quel sens a sa mort. Rome a confirmé ce culte en 1883 pour ce diocèse, sans canoniser Boèce pour l'Église entière. Le Martyrologe romain, la liste officielle des saints, le nomme pourtant aujourd'hui parmi les martyrs, au 23 octobre.</p></attention>\n</partie>\n<partie titre=\"Faire passer le grec en latin\">\n<p>Boèce voulait traduire et commenter tout Aristote et tout Platon, puis montrer que les deux maîtres s'accordent sur l'essentiel. La mort l'a interrompu avant Platon. Il laisse des manuels sur les sciences du nombre et presque toute la logique d'Aristote, dont une partie a été, pour l'essentiel, la seule logique de l'Occident jusqu'au XIIe siècle. Il y a fixé le sens de mots que nous employons encore, comme sujet, proposition, genre ou espèce.</p>\n</partie>\n<partie titre=\"Qu'est-ce qu'une personne ?\">\n<p>Il met aussi cette logique au service de la foi, dans cinq courts traités de théologie. L'un d'eux défend le concile de Chalcédoine, tenu en 451, contre deux erreurs contraires. On attribue à Nestorius d'avoir vu dans le Christ deux personnes, l'homme et le Fils de Dieu ; Eutychès ne garde qu'une nature, où l'humanité se perd. Boèce répond que la nature dit ce qu'est un être, et la personne qui il est : le Christ est une seule personne, en deux natures. Il fallait donc définir la personne, et sa définition est restée.</p>\n<definition terme=\"Personne\">selon Boèce, « une substance individuelle de nature raisonnable » : un être qui existe en lui-même, unique, et dont la nature est capable d'intelligence et de volonté.</definition>\n<p>Chaque mot écarte quelque chose. Une couleur n'existe que dans autre chose ; « l'homme en général » n'est personne ; la nature d'un chien n'est pas raisonnable. L'humanité du Christ, elle, n'est pas une seconde personne, parce qu'elle n'existe pas à part : elle est celle du Fils de Dieu, qui l'a prise.</p>\n<attention><p>Boèce écrit « de nature raisonnable », et non « qui raisonne ». L'enfant à naître, le dormeur et le malade dans le coma n'exercent pas leur raison ; ils ont la même nature que le philosophe qui pense, et sont des personnes autant que lui.</p></attention>\n<p>La dignité de l'homme vient, pour la foi, de ce qu'il est créé à l'image de Dieu. La définition de Boèce lui donne en plus un appui que la raison peut reconnaître : la personne vaut par ce qu'elle est, quoi qu'elle puisse faire.</p>\n</partie>\n<partie titre=\"La visiteuse de la prison\">\n<p>À Pavie, Boèce écrit la <i>Consolation de Philosophie</i>, un dialogue où la prose alterne avec des poèmes. Le prisonnier pleure en vers. Une femme paraît, très âgée et pleine de jeunesse. C'est Philosophie, qui l'a nourri autrefois. Elle l'écoute, puis pose son diagnostic : « tu as cessé de savoir ce que tu es ».</p>\n<p>Son premier remède est la vérité sur la Fortune, cette puissance qui distribue au hasard les biens de ce monde. Elle fait tourner sa roue, élève l'un et abaisse l'autre. Ce qu'elle reprend, richesse, honneurs, pouvoir, n'était que prêté. La raison et la vertu sont vraiment à l'homme, et elle ne peut pas les lui ôter.</p>\n<p>Où est alors le bonheur ? Les hommes le cherchent dans des biens séparés, qui n'en donnent chacun qu'une ombre. Le bien parfait, qui les réunit tous, est Dieu, et être heureux, c'est le posséder. Philosophie dit que ce Bien gouverne tout avec force et douceur, presque dans les mots du livre de la Sagesse : {Sagesse 8:1|Elle déploie sa force d’un bout du monde à l’autre et gouverne l’univers avec douceur.}</p>\n<p>Le Christ n'est pourtant jamais nommé, et des savants modernes en ont conclu que l'auteur était resté païen. Un écrit de Cassiodore, publié en 1877, atteste qu'il a bien écrit des traités sur la Trinité et contre Nestorius. L'explication la plus juste tient au projet du livre : montrer jusqu'où la raison peut conduire un homme dans l'épreuve. Tout n'y est pas doctrine de l'Église : un poème inspiré de Platon semble supposer que les âmes existent avant les corps, ce que l'Église rejette.</p>\n</partie>\n<partie titre=\"Un regard qui ne contraint pas\">\n<p>Reste la question la plus grave. Dieu ne se trompe pas ; s'il voit que je mentirai demain, comment pourrais-je ne pas mentir ? Boèce refuse une réponse trop facile, « Dieu le prévoit parce que cela arrivera » : une prévision infaillible et l'événement restent liés dans les deux cas. Il cherche ailleurs, dans la manière dont Dieu existe.</p>\n<definition terme=\"Éternité\">selon Boèce, « la possession tout entière, simultanée et parfaite d'une vie sans terme ». Elle diffère d'un temps très long : Dieu a toute sa vie présente à la fois, sans hier ni demain.</definition>\n<p>Ce qui est pour nous passé, présent ou futur, Dieu le voit donc dans son présent. Or voir une chose ne la cause pas.</p>\n<exemple><p>De votre fenêtre, vous voyez un homme marcher. Il est certain qu'il marche, puisque vous le voyez. Votre regard ne le fait pas marcher, et il aurait pu rester assis.</p></exemple>\n<p>Ainsi, nos actes libres sont certains sous le regard de Dieu, et libres en eux-mêmes. La justice, l'espérance et la prière gardent leur sens. Le <i>Catéchisme de l'Église catholique</i> (n. 600) enseigne de même que tous les moments du temps sont présents à Dieu, et que son dessein éternel inclut la réponse libre de chaque homme à sa grâce.</p>\n<retenir>Boèce a donné au Moyen Âge les règles du raisonnement et une définition de la personne par ce qu'elle est. Dieu voit nos actes libres dans son présent éternel, et son regard ne les produit pas.</retenir>\n</partie>\n<essentiel>\n<li>Boèce, sénateur catholique et ministre du roi arien Théodoric, est condamné pour des motifs politiques et exécuté vers 524. L'Église de Pavie l'honore comme martyr, et Rome a confirmé ce culte en 1883 pour ce diocèse.</li>\n<li>Il a mis en latin presque toute la logique d'Aristote, et n'a pas eu le temps de traduire Platon.</li>\n<li>La personne est, selon Boèce, « une substance individuelle de nature raisonnable » : l'enfant à naître et le malade inconscient en sont donc.</li>\n<li>La <i>Consolation de Philosophie</i>, écrite en prison, conduit par la raison seule des biens que la Fortune reprend jusqu'à Dieu, souverain Bien.</li>\n<li>Dieu voit nos actes libres dans un présent éternel, et cette vision ne les cause pas.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Arien\">Celui qui suit Arius, pour qui le Fils de Dieu est une créature et non Dieu égal au Père. Les rois goths l'étaient.</mot>\n<mot terme=\"Confirmation de culte\">Acte par lequel Rome reconnaît qu'un culte très ancien est légitime et peut se poursuivre, d'ordinaire dans une Église locale, sans procès de canonisation.</mot>\n<mot terme=\"Personne\">Selon Boèce, « substance individuelle de nature raisonnable » : un être unique, qui existe en lui-même et dont la nature est capable d'intelligence et de volonté.</mot>\n<mot terme=\"Éternité\">Selon Boèce, « possession tout entière, simultanée et parfaite d'une vie sans terme ».</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Distinguer deux jugements\" niveau=\"2\">« Boèce a été tué pour une affaire de lettres et de complot. L'Église se trompe en l'appelant martyr. » Que répondez-vous ?\n<corrige><p>Les chefs d'accusation sont bien politiques, et il ne faut pas prétendre qu'on l'a interrogé sur sa foi. Mais le roi arien frappe au même moment Symmaque et le pape Jean Ier, parce qu'il craint l'entente des catholiques de Rome avec l'empereur. L'Église de Pavie juge le sens de cette mort : un juste catholique, tué injustement par un pouvoir hostile à sa foi. Les deux jugements portent sur deux questions différentes.</p></corrige>\n</exercice>\n<exercice nom=\"Peser un mot\" niveau=\"2\">Quelqu'un affirme : « Une personne, c'est un être conscient de lui-même. » Quelle conséquence cette définition a-t-elle, et comment celle de Boèce l'évite-t-elle ?\n<corrige><p>Le nouveau-né ne serait pas encore une personne, et le malade dans le coma cesserait d'en être une. Boèce regarde la nature : un être humain a une nature raisonnable, même quand il ne peut pas exercer sa raison. Il est donc une personne à tout âge et dans tout état de santé.</p></corrige>\n</exercice>\n<exercice nom=\"Répondre à un ami\" niveau=\"3\">Un ami vous dit : « Dieu sait déjà si je réussirai ma vie. Autant ne rien faire. » Que lui répondez-vous avec Boèce ?\n<corrige><p>« Tu imagines Dieu comme quelqu'un qui aurait lu ton avenir avant toi. Il est éternel : il voit dans son présent ce que tu choisis, comme je te vois marcher sans te faire marcher. Ce qu'il voit, ce sont tes choix. Ils comptent donc, et ta prière aussi. » Boèce termine d'ailleurs son livre par un appel à fuir le mal et à prier, parce que nous agissons sous les yeux d'un juge qui voit tout.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais dire en quel sens Boèce est mort martyr.</je-sais>\n<je-sais exercices=\"2\">Je sais expliquer sa définition de la personne et ce qu'elle change pour l'homme.</je-sais>\n<je-sais exercices=\"3\">Je sais montrer que la connaissance de Dieu laisse nos actes libres.</je-sais>\n</autoevaluation>\n</lecon>",
+  "raison": "Sept leçons au lieu de six au plus. Les universaux, le traité Sur la Trinité et la distinction entre providence et destin se retirent en entier et restent au cours ; la vie, le martyre, la personne, la Consolation et la liberté se gardent mot pour mot, avec la nuance « à sa grâce » du Catéchisme (n. 600).",
+  "source": "CONSIGNE.md, « Repères de longueur » ; Catéchisme, n. 600",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : introduction",
+  "avant": "La première leçon suit Boèce, ministre et traducteur, jusqu'à sa condamnation. La deuxième ouvre ses livres : la personne, puis la liberté de l'homme devant un Dieu qui voit tout. La troisième présente Cassiodore et ses moines copistes. La quatrième montre Grégoire le Grand au gouvernement de Rome et de l'Église, la cinquième le même Grégoire en maître des âmes. La sixième va chez Isidore, dans l'Espagne convertie, et la septième chez Bède, au nord de l'Angleterre.",
+  "apres": "La première leçon suit Boèce jusqu'à sa condamnation, puis ouvre ses livres : la personne, et la liberté de l'homme devant un Dieu qui voit tout. La deuxième présente Cassiodore et ses moines copistes. La troisième montre Grégoire le Grand au gouvernement de Rome et de l'Église, la quatrième le même Grégoire en maître des âmes. La cinquième va chez Isidore, dans l'Espagne convertie, et la sixième chez Bède, au nord de l'Angleterre.",
+  "raison": "Accord avec la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : prérequis de « Grégoire, serviteur »",
+  "avant": "<a href=\"#l3\">Leçon 3</a> : l'Italie ravagée",
+  "apres": "<a href=\"#l2\">Leçon 2</a> : l'Italie ravagée",
+  "raison": "Renumérotation après la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : prérequis de « Grégoire, maître »",
+  "avant": "<a href=\"#l4\">Leçon 4</a> : la vie de Grégoire",
+  "apres": "<a href=\"#l3\">Leçon 3</a> : la vie de Grégoire",
+  "raison": "Renumérotation après la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : prérequis d'Isidore",
+  "avant": "<a href=\"#l3\">Leçon 3</a> : les arts libéraux",
+  "apres": "<a href=\"#l2\">Leçon 2</a> : les arts libéraux",
+  "raison": "Renumérotation après la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : prérequis de Bède",
+  "avant": "<a href=\"#l3\">Leçon 3</a> : la Bible de Vivarium",
+  "apres": "<a href=\"#l2\">Leçon 2</a> : la Bible de Vivarium",
+  "raison": "Renumérotation après la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : prérequis de Bède",
+  "avant": "<a href=\"#l4\">Leçon 4</a> : la mission envoyée",
+  "apres": "<a href=\"#l3\">Leçon 3</a> : la mission envoyée",
+  "raison": "Renumérotation après la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : bilan, exercice 1",
+  "avant": "lecons=\"1 3 4 6 7\"",
+  "apres": "lecons=\"1 2 3 5 6\"",
+  "raison": "Renumérotation après la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : bilan, exercice 2",
+  "avant": "lecons=\"3 4 6\"",
+  "apres": "lecons=\"2 3 5\"",
+  "raison": "Renumérotation après la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "FUSION (à poser ou à laisser avec toutes les corrections marquées FUSION) : bilan, exercice 3",
+  "avant": "lecons=\"1 2 3 5 6 7\"",
+  "apres": "lecons=\"1 2 4 5 6\"",
+  "raison": "Renumérotation après la fusion.",
+  "source": "",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Isidore », partie « Prier et lire »",
+  "avant": "<p>Isidore écrit aussi des livres courts : l'origine des gestes de la liturgie, une histoire des Goths, une règle pour les moines. Ses <i>Sentences</i> résument en phrases brèves ce qu'il faut croire et comment vivre. La plus célèbre concerne tout le monde :",
+  "apres": "<p>Dans un autre livre, les <i>Sentences</i>, Isidore résume en phrases brèves ce qu'il faut croire et comment vivre. La plus célèbre concerne tout le monde :",
+  "raison": "Coupe : une liste de titres qui ne sert à rien d'autre dans l'abrégé.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Bède », mots clés",
+  "avant": "<mot terme=\"Histoire ecclésiastique du peuple anglais\">Livre de Bède, achevé en 731, qui raconte la conversion des royaumes anglo-saxons et la naissance de leur Église.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit la partie « Un peuple né du baptême ».",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Bède », mots clés",
+  "avant": "<mot terme=\"Vénérable\">Titre d'honneur devenu le surnom de Bède. Aujourd'hui, le même mot nomme une étape des causes de canonisation.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le dernier paragraphe de la leçon.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Cassiodore », mots clés",
+  "avant": "<mot terme=\"Arts libéraux\">Les sept disciplines qui formaient un esprit libre : grammaire, rhétorique, dialectique, arithmétique, musique, géométrie, astronomie.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : copie de la définition donnée dans la leçon.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, maître », partie « Une parole pour chacun »",
+  "avant": "<p>Un évêque lui reprochait d'avoir voulu échapper à sa charge. Il répond par un livre, la <i>Règle pastorale</i>. Le gouvernement des âmes y est appelé",
+  "apres": "<p>Dans sa <i>Règle pastorale</i>, le gouvernement des âmes est appelé",
+  "raison": "Coupe : circonstance d'écriture qui ne sert pas la suite.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Bède », partie « Suivre les Pères »",
+  "avant": "\n<p>Ses homélies sont encore lues dans la prière de l'Église. Il y raconte l'appel de Matthieu, un collecteur d'impôts. Jésus, dit-il, le vit <i>miserando atque eligendo</i>, en lui faisant miséricorde et en le choisissant. Le pape François en a fait sa devise.</p>",
+  "apres": "",
+  "raison": "Coupe : détail qu'aucun objectif ni exercice ne reprend ; il reste au cours.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, maître », partie « Recevoir un Père »",
+  "avant": "\n<p>Le chant grégorien n'est pas de lui. Il s'est formé aux VIIIe et IXe siècles dans le royaume des Francs, à partir du chant de Rome, et on l'a nommé ainsi pour honorer le pape.</p>",
+  "apres": "",
+  "raison": "Coupe : la leçon ne parle pas de liturgie ; le point reste au cours.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Isidore », partie « Un royaume change de foi »",
+  "avant": "Le roi Léovigild persécute les catholiques. L'un de ses fils, Herménégilde, devenu catholique, se révolte contre lui et meurt en 585 ; l'Église l'honore comme martyr, alors qu'Isidore ne voit en lui qu'un fils rebelle. L'autre, Récarède, devient roi en 586",
+  "apres": "Le roi Léovigild persécute les catholiques. Son fils Récarède devient roi en 586",
+  "raison": "Coupe : cas secondaire, qui demande au lecteur un débat que l'abrégé n'explique pas.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Cassiodore », partie « Une école ruinée »",
+  "avant": " Rien ne montre que Vivarium ait suivi la règle de saint Benoît, son contemporain.",
+  "apres": "",
+  "raison": "Coupe : répond à une question que l'abrégé ne pose pas.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », mots clés",
+  "avant": "<mot terme=\"Serviteur des serviteurs de Dieu\">Titre que Grégoire emploie le premier de façon habituelle, et que portent encore les papes : leur charge est un service.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit la partie « Le premier est celui qui sert ».",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Grégoire, serviteur », mots clés",
+  "avant": "<mot terme=\"Siège apostolique\">Le siège de l'évêque de Rome, successeur de l'apôtre Pierre.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le terme est expliqué là où il paraît.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon « Cassiodore », mots clés",
+  "avant": "<mot terme=\"Vivarium\">Monastère fondé par Cassiodore sur ses terres de Calabre, probablement vers 554, connu pour sa bibliothèque et ses copistes.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit la partie « Une école ruinée ».",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 9 (Isidore), leçon 11, « Un livre qui traverse l'Europe »",
+  "avant": "Bède travaillait encore à traduire des extraits d’Isidore pour ses élèves.",
+  "apres": "Bède travaillait encore à un choix d’extraits d’Isidore pour ses élèves.",
+  "raison": "Les cours 9 et 10 se contredisent (traduire, corriger). La lettre parle d'un choix d'extraits ; savoir s'il les traduisait est discuté.",
+  "source": "Lettre de Cuthbert ; McCready, Traditio 50 (1995), notes 5, 51, 54, 58, 59",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 10 (Bède), leçon 3, « Deux travaux à finir »",
+  "avant": "sur la nature des choses, que Bède corrige. Il en donne la raison :",
+  "apres": "sur la nature des choses. Les savants discutent si Bède les traduisait aussi en anglais. Il donne la raison de ce travail :",
+  "raison": "La lettre ne dit pas qu'il corrige.",
+  "source": "Lettre de Cuthbert ; McCready, Traditio 50 (1995), notes 5, 51, 54, 58, 59",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 10, leçon 3, « Deux travaux à finir »",
+  "avant": "La correction d’Isidore montre le maître qui veut des livres justes pour ses élèves.",
+  "apres": "Le choix d’extraits d’Isidore montre le maître qui veut des livres justes pour ses élèves.",
+  "raison": "Même point.",
+  "source": "Lettre de Cuthbert ; McCready, Traditio 50 (1995), notes 5, 51, 54, 58, 59",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 10, leçon 3, « Deux travaux à finir »",
+  "avant": "Ni l’une ni l’autre ne nous est parvenue.",
+  "apres": "Ni l’un ni l’autre ne nous est parvenu.",
+  "raison": "Accord après la correction précédente.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 10, leçon 3, vérification",
+  "avant": "et des extraits corrigés d’un livre d’Isidore de Séville sur la nature, qui montrent",
+  "apres": "et un choix d’extraits d’un livre d’Isidore de Séville sur la nature, qui montre",
+  "raison": "Même point.",
+  "source": "Lettre de Cuthbert ; McCready, Traditio 50 (1995), notes 5, 51, 54, 58, 59",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 10, leçon 3, L'essentiel",
+  "avant": "et à des extraits corrigés d’Isidore.",
+  "apres": "et à un choix d’extraits d’Isidore.",
+  "raison": "Même point.",
+  "source": "Lettre de Cuthbert ; McCready, Traditio 50 (1995), notes 5, 51, 54, 58, 59",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 10, leçon 3, corrigé « Deux soucis »",
+  "avant": "Les extraits corrigés d’Isidore prolongent le travail",
+  "apres": "Les extraits choisis d’Isidore prolongent le travail",
+  "raison": "Même point.",
+  "source": "Lettre de Cuthbert ; McCready, Traditio 50 (1995), notes 5, 51, 54, 58, 59",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 8 (Grégoire), leçon 3, « Le Registre »",
+  "avant": "des décisions sur les juifs, qu’il défend contre les baptêmes forcés.",
+  "apres": "des décisions sur les Juifs, qu’il défend contre les violences et les baptêmes forcés, sans leur accorder plus que la loi romaine.",
+  "raison": "Majuscule du peuple, comme dans les cours 7 et 9, et la limite de cette protection.",
+  "source": "Registre IX, 6 (à Janvier de Cagliari) : garder les anciennes synagogues, n'en pas bâtir de nouvelles",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Boèce, la Consolation",
+  "avant": "Le Moyen Âge l’a lu presque autant que la Bible.",
+  "apres": "Ce fut l’un des livres les plus lus du Moyen Âge.",
+  "raison": "Le cours dit la formule « difficile à vérifier ».",
+  "source": "cours 25/06, leçon 12, ligne 1187",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Bède, repère du Kent",
+  "avant": "<div class=\"kcv-n\">Le roi Æthelberht baptisé</div>",
+  "apres": "<div class=\"kcv-n\">Le roi Æthelberht accueille les moines</div>",
+  "raison": "La date du baptême est discutée.",
+  "source": "cours 25/08, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Isidore → Bède",
+  "avant": "dans ses dernières semaines il corrige encore des extraits de ses livres pour que ses élèves ne lisent rien de faux.",
+  "apres": "dans ses dernières semaines il prépare encore un choix d’extraits de ses livres, pour que ses élèves ne lisent rien de faux.",
+  "raison": "Même point que dans le cours 10.",
+  "source": "Lettre de Cuthbert ; McCready, Traditio 50 (1995), notes 5, 51, 54, 58, 59",
+  "gravite": "léger"
+ }
+]

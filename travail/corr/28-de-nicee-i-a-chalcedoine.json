@@ -1,0 +1,299 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, le raisonnement d'Arius",
+  "avant": "Arius en conclut que le Fils est une créature, la première et la plus parfaite, par qui Dieu a créé tout le reste.",
+  "apres": "Il place ce commencement avant tous les siècles, mais garde un « avant » où le Père était seul. Le Fils est donc pour lui une créature, la première et la plus parfaite, par qui Dieu a créé tout le reste.",
+  "raison": "Nuance perdue : Arius ne disait pas que le Fils a commencé dans le temps. Sans elle, le lecteur réfute une thèse qu'Arius rejetait.",
+  "source": "Cours 2, leçon 2, « Il fut un temps où il n'était pas » (02.txt, l. 141-145)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1",
+  "avant": "Arius applique cette expérience à Dieu, qui n'est pas dans le temps.",
+  "apres": "Arius sait que le Fils est avant les siècles, mais il garde un « avant » et un « après » en Dieu, où il n'y en a pas.",
+  "raison": "Le corrigé prête à Arius l'idée d'une naissance dans le temps, qu'il écartait.",
+  "source": "Cours 2, leçon 2 (02.txt, l. 141-145)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exemple du canon de Chalcédoine",
+  "avant": "Le pape Léon confirme la foi du concile et refuse ce canon : pour lui, le rang d'une Église vient des Apôtres, et d'abord de Pierre, et non de l'importance politique d'une ville.",
+  "apres": "Le pape Léon confirme la foi du concile et refuse ce canon, qui contredit l'ordre des grandes Églises reconnu à Nicée. Pour lui, le rang d'une Église vient des Apôtres, et d'abord de Pierre, et non de l'importance politique d'une ville.",
+  "raison": "Il manque le premier motif de Léon, celui que les légats avaient déjà opposé : les canons de Nicée.",
+  "source": "Cours 5, leçon 9, « La réponse de Léon » (05.txt, l. 746 et suivantes)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3",
+  "avant": "Il écarte une mesure de discipline, qui n'a pas la même autorité et qui s'appuyait sur une raison fausse à ses yeux.",
+  "apres": "Il écarte une mesure de discipline, qui n'a pas la même autorité, qui contredisait Nicée et qui s'appuyait sur une raison fausse à ses yeux.",
+  "raison": "Même motif oublié.",
+  "source": "Cours 5, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, ouverture",
+  "avant": "Leurs Églises vivent encore : les coptes d'Égypte et les Arméniens, par exemple.",
+  "apres": "Leurs Églises vivent encore, la copte et la syriaque, et d'autres ont fait le même refus, comme celle d'Arménie.",
+  "raison": "« Leurs Églises » renvoie aux moines d'Égypte et de Syrie : l'Église d'Arménie n'en vient pas, et l'Église syriaque manquait.",
+  "source": "Cours 5, leçon 12, « Une famille d'Églises » (05.txt, l. 995-1002)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, pourquoi ils ont dit non",
+  "avant": "L'Église d'Arménie, en guerre contre la Perse en 451, n'était pas au concile et l'a rejeté à ce moment-là.",
+  "apres": "L'Église d'Arménie n'était pas au concile, car son pays était en guerre contre la Perse en 451. Elle ne l'a rejeté qu'au VIe siècle.",
+  "raison": "« À ce moment-là » se lit comme « en 451 », et ce n'est pas l'Église qui faisait la guerre.",
+  "source": "Cours 1, leçon 10 (01.txt, l. 911) ; cours 5, leçon 12 (l. 1000 : conciles de Dvin)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, l'erreur opposée",
+  "avant": "Il refuse de dire que le corps du Christ est de même nature que le nôtre, et il est condamné.",
+  "apres": "Il n'accepte d'appeler le corps du Christ « de même nature que le nôtre » que si on le lui ordonne. Il refuse surtout de rejeter sa propre formule, et il est condamné.",
+  "raison": "Le motif décisif de la condamnation est ce second refus ; sur le corps du Christ, il cédait si on le lui ordonnait.",
+  "source": "Cours 5, leçon 2 (05.txt, l. 125-128)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, l'erreur opposée",
+  "avant": "Eutychès croyait défendre l'unité du Christ. Mais si Jésus n'est plus vraiment l'un de nous, il ne peut plus nous sauver de l'intérieur.",
+  "apres": "Eutychès croyait défendre l'unité du Christ, et il disait bien que le Verbe a pris chair de la Vierge. Ses juges voyaient où menait sa formule : si Jésus n'est plus vraiment l'un de nous, il ne peut plus nous sauver de l'intérieur.",
+  "raison": "Justice envers Eutychès : l'humanité perdue est la conséquence de sa formule, et non une phrase de lui.",
+  "source": "Cours 5, leçon 1 (05.txt, « Pourquoi la doctrine d'Eutychès inquiète » : « Eutychès ne le dit pas ; il dit même le contraire »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel",
+  "avant": "Eutychès enseignait que l'humanité du Christ se perd dans sa divinité.",
+  "apres": "Eutychès ne reconnaissait qu'une seule nature après l'union : l'humanité du Christ se perd alors dans sa divinité.",
+  "raison": "Même raison : dire ce qu'il affirmait, puis ce qui en découle.",
+  "source": "Cours 5, leçon 1, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, le 10 octobre",
+  "avant": "Les évêques s'écrient : « Pierre a dit cela par Léon ! Léon et Cyrille ont enseigné la même chose ! » Certains demandent pourtant",
+  "apres": "Les évêques s'écrient : « Pierre a dit cela par Léon », puis : « Léon et Cyrille ont enseigné la même chose. » Certains demandent pourtant",
+  "raison": "Deux acclamations séparées par plusieurs phrases dans les actes étaient données comme d'un seul tenant.",
+  "source": "Cours 5, leçon 6, texte des actes (05.txt, encadré « Voilà la foi des Pères »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, le 10 octobre",
+  "avant": "Ils reconnaissent la voix du successeur de Pierre, et ils vérifient qu'elle dit la foi des Pères.",
+  "apres": "Le concile reconnaît la voix du successeur de Pierre, et il vérifie qu'elle dit la foi des Pères.",
+  "raison": "« Ils » renvoyait aux seuls évêques qui avaient demandé un délai.",
+  "source": "Cours 5, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, la définition",
+  "avant": "(<i>Catéchisme de l'Église catholique</i>, n. 467). Il est consubstantiel",
+  "apres": "(<i>Catéchisme de l'Église catholique</i>, n. 467). En grec, ces quatre derniers mots sont des adverbes. Le Christ est consubstantiel",
+  "raison": "Les objectifs et l'autoévaluation parlent des « quatre adverbes », terme jamais expliqué : en français, ce ne sont pas des adverbes.",
+  "source": "Cours 5, leçon 8 (asynchytôs, atreptôs, adiairetôs, achôristôs)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, le Credo de 381",
+  "avant": "De cette assemblée agitée vient le Credo de la messe. Son texte nous est connu par le concile de Chalcédoine,",
+  "apres": "De cette assemblée agitée vient le Credo de la messe. Beaucoup d'historiens pensent qu'elle a complété une profession de foi du baptême déjà en usage. Le texte nous est connu par le concile de Chalcédoine,",
+  "raison": "Degré de certitude perdu sur l'origine du Symbole.",
+  "source": "Cours 3, leçon 8 (03.txt, l. 723) et leçon 9 (l. 792) ; diagramme, « Un Credo baptismal d'Orient »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré sur le Filioque",
+  "avant": "L'Église catholique a défini cette doctrine aux conciles de Lyon, en 1274, et de Florence, en 1439.",
+  "apres": "L'Église catholique a défini aux conciles de Lyon, en 1274, et de Florence, en 1439, que l'Esprit procède du Père et du Fils comme d'un seul principe.",
+  "raison": "Condition essentielle de la définition, omise : sans elle, le lecteur imagine deux sources dans la Trinité.",
+  "source": "Cours 3, leçon 12, « Attention » (03.txt, l. 1114) ; Catéchisme, n. 248",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau des conciles",
+  "avant": "<td>Vingt et un, jusqu'à Vatican II</td>",
+  "apres": "<td>Vingt et un selon le compte habituel, jusqu'à Vatican II</td>",
+  "raison": "Aucune déclaration officielle n'a arrêté la liste.",
+  "source": "Cours 1, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, chercher ce que l'autre veut dire",
+  "avant": "et leurs définitions ont servi de mesure pour reconnaître",
+  "apres": "et leur enseignement a servi de mesure pour reconnaître",
+  "raison": "Éphèse n'a pas rédigé de définition : l'abrégé le dit lui-même en leçon 4.",
+  "source": "Cours 4, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, chercher ce que l'autre veut dire",
+  "avant": "Il reste les conciles suivants, la primauté du pape et des mémoires à guérir.",
+  "apres": "Il reste les conciles que ces Églises ne reçoivent pas, la primauté du pape et des mémoires à guérir.",
+  "raison": "« Suivants » ne dit pas de quoi, et ne vaut pas de la même façon pour l'Église assyrienne.",
+  "source": "Cours 5, leçon 12 ; cours 4, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3",
+  "avant": "Après la déclaration de 1973, l'un dit : « Le concile de Chalcédoine s'était trompé. »",
+  "apres": "Après les déclarations de 1973 et de 1994, l'un dit : « Éphèse et Chalcédoine s'étaient trompés. »",
+  "raison": "L'objectif et le « Je sais… » portent sur les déclarations communes ; l'exercice n'éprouvait que celle de 1973.",
+  "source": "Objectif 3 de la leçon ; cours 4, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "Au premier : la définition demeure, et l'Église catholique la confesse toujours. Elle condamnait la perte de l'humanité du Christ, et l'Église copte rejette aussi cette erreur. On s'était mépris sur la foi des coptes, et l'erreur condamnée reste une erreur.",
+  "apres": "Au premier : la foi de ces deux conciles demeure, et l'Église catholique la confesse toujours. Ils ont condamné ceux qui divisent le Christ et ceux qui perdent son humanité. Les coptes et les Assyriens confessent avec Rome un seul Christ, vrai Dieu et vrai homme. On s'était mépris sur leur foi, et l'erreur condamnée reste une erreur. Rome et l'Église assyrienne reconnaissent même légitimes les deux titres de Marie.",
+  "raison": "Accord avec la question modifiée.",
+  "source": "Cours 4, leçon 12 ; cours 5, leçon 12 ; déclarations du 10 mai 1973 et du 11 novembre 1994 (vatican.va)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 1, leçon 3, repère 449",
+  "avant": "y impose la doctrine d’Eutychès par la violence et refuse de lire",
+  "apres": "y fait réhabiliter Eutychès par la violence et refuse de lire",
+  "raison": "Dioscore rejetait, contrairement à Eutychès, toute confusion et tout changement des natures ; il fut déposé pour discipline et non pour hérésie.",
+  "source": "Cours 5, leçon 4 et leçon 6 (05.txt, l. 467 et 494)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 1, leçon 3, corrigé",
+  "avant": "Dioscore imposa la doctrine d’Eutychès par la violence et refusa de lire",
+  "apres": "Dioscore fit réhabiliter Eutychès par la violence et refusa de lire",
+  "raison": "Même raison.",
+  "source": "Cours 5, leçons 4 et 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 1, leçon 8",
+  "avant": "une assemblée réunie à Éphèse a imposé la doctrine d’Eutychès.",
+  "apres": "une assemblée réunie à Éphèse a déclaré Eutychès orthodoxe.",
+  "raison": "Même raison.",
+  "source": "Cours 5, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 2, leçon 4, corrigé",
+  "avant": "arracher une signature à Ossius centenaire",
+  "apres": "arracher une signature à Ossius presque centenaire",
+  "raison": "Né vers 256, il signe en 357 ; partout ailleurs le cours écrit « presque centenaire ».",
+  "source": "Cours 2, leçon 4 (02.txt, l. 349, 360 et 386)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 11, L'essentiel",
+  "avant": "de Cyrille en taisant les natures et le concile de Chalcédoine.",
+  "apres": "de Cyrille, sans dire ni une ni deux natures et sans reconnaître la définition de Chalcédoine.",
+  "raison": "L'édit nomme Chalcédoine une fois. Il évite « une nature » autant que « deux natures ».",
+  "source": "Cours 5, leçon 11, « L'Hénotique : unir en taisant » (05.txt, l. 912-915)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 11, corrigé 1",
+  "avant": "de Cyrille en taisant Chalcédoine.",
+  "apres": "de Cyrille sans reconnaître la définition de Chalcédoine.",
+  "raison": "Même raison.",
+  "source": "Même leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 6, mots clés, Hénotique",
+  "avant": "condamne Nestorius et Eutychès et passe Chalcédoine sous silence.",
+  "apres": "condamne Nestorius et Eutychès et passe sous silence la définition de Chalcédoine.",
+  "raison": "Même raison.",
+  "source": "Cours 5, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 7, leçon 1",
+  "avant": "avait voulu passer Chalcédoine sous silence",
+  "apres": "avait voulu passer sous silence la définition de Chalcédoine",
+  "raison": "Même raison.",
+  "source": "Cours 5, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 1",
+  "avant": "Interrogé sur le corps du Christ, il refuse de dire qu’il est « consubstantiel à nous », c’est-à-dire de même nature que le nôtre.",
+  "apres": "Interrogé sur le corps du Christ, il ne veut le dire « consubstantiel à nous », c’est-à-dire de même nature que le nôtre, que si on le lui ordonne.",
+  "raison": "La leçon 1 contredit la leçon 2, qui rapporte l'interrogatoire en détail.",
+  "source": "Cours 5, leçon 2 (05.txt, l. 127-128)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 6, L'essentiel",
+  "avant": "« Voilà la foi des Apôtres ! Pierre a dit cela par Léon ! Léon et Cyrille ont enseigné la même chose ! »",
+  "apres": "« voilà la foi des Apôtres », « Pierre a dit cela par Léon », « Léon et Cyrille ont enseigné la même chose ».",
+  "raison": "Trois acclamations séparées dans les actes, données comme d'un seul tenant.",
+  "source": "Cours 5, leçon 6, texte des actes",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte « L'Hénotique et le schisme d'Acace », sous-titre",
+  "avant": "unir en taisant le concile",
+  "apres": "unir sans reconnaître le concile",
+  "raison": "L'édit nomme le concile ; il n'en reconnaît pas la définition.",
+  "source": "Cours 5, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte « L'Hénotique et le schisme d'Acace »",
+  "avant": "de Cyrille en taisant les natures et le concile de Chalcédoine.",
+  "apres": "de Cyrille, sans dire ni une ni deux natures et sans reconnaître la définition de Chalcédoine.",
+  "raison": "Même raison.",
+  "source": "Cours 5, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "présentation de la partie sur les suites de Chalcédoine",
+  "avant": "un édit impérial qui voulait refaire l’unité en le taisant divise",
+  "apres": "un édit impérial qui voulait refaire l’unité en la taisant divise",
+  "raison": "Ce qui est tu est la définition, et non le concile.",
+  "source": "Cours 5, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "10 octobre 451",
+  "avant": "« Voilà la foi des Apôtres ! Pierre a dit cela par Léon ! Léon et Cyrille ont enseigné la même chose ! » Les évêques d’Illyrie",
+  "apres": "« voilà la foi des Apôtres », « Pierre a dit cela par Léon », « Léon et Cyrille ont enseigné la même chose ». Les évêques d’Illyrie",
+  "raison": "Trois acclamations séparées dans les actes.",
+  "source": "Cours 5, leçon 6, texte des actes",
+  "gravite": "léger"
+ }
+]

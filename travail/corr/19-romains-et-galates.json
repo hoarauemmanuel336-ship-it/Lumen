@@ -1,0 +1,254 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Un accord sur l'essentiel (titre)",
+  "avant": "<partie titre=\"Un accord sur l'essentiel\">",
+  "apres": "<partie titre=\"Un accord, et des différences\">",
+  "raison": "Le titre dit plus que la Déclaration, qui constate un consensus sur des vérités fondamentales, sans effacer les différences.",
+  "source": "Cours 6, leçon 16 ; cours 3, leçon 21 ; réponse catholique de 1998.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Déclaration commune",
+  "avant": "Elles y affirment ensemble que Dieu nous accepte",
+  "apres": "Elles y constatent un accord sur des vérités fondamentales : Dieu nous accepte",
+  "raison": "La portée exacte du texte : un consensus sur des vérités fondamentales, et non sur toute la doctrine.",
+  "source": "Cours 3, leçon 21 (« consensus sur des vérités fondamentales »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Déclaration commune",
+  "avant": "et non à cause de nos mérites, et que son Esprit renouvelle nos cœurs",
+  "apres": "et non à cause de nos mérites, et son Esprit renouvelle nos cœurs",
+  "raison": "Accord de la phrase avec la correction précédente.",
+  "source": "Déclaration commune, n. 15, d'après le cours 3, leçon 21.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Déclaration commune",
+  "avant": "Des différences demeurent, par exemple sur la formule « à la fois juste et pécheur ».",
+  "apres": "Des différences demeurent, par exemple sur la formule « à la fois juste et pécheur » et sur le mérite. La déclaration n'annule pas le concile de Trente, dont l'Église tient toujours l'enseignement.",
+  "raison": "Nuance du cours perdue : un lecteur peut croire que le concile est dépassé.",
+  "source": "Cours 6, leçon 16 (« Il n'annule pas le concile de Trente ») ; cours 3, leçon 21 (le mérite, relevé par la réponse catholique de 1998).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2",
+  "avant": "La seconde oublie ce qu'il laisse de côté. Paul dit que l'amour de Dieu est répandu dans nos cœurs, et que le Christ vit en lui : la justice transforme donc l'homme et ne reste pas au-dehors. Paul dit aussi que la foi agit par la charité. Séparer la foi de la charité, c'est aller contre lui.",
+  "apres": "La seconde oublie où sa lecture s'écarte de Paul. Luther enseigne que la vraie foi porte toujours des œuvres bonnes. Mais il tient que la justice reçue reste extérieure à l'homme, alors que Paul dit l'amour de Dieu répandu dans nos cœurs, et le Christ vivant en lui. Il tient aussi que la charité n'a pas de part à ce qui justifie, alors que Paul parle de la foi qui agit par la charité.",
+  "raison": "Justice envers Luther : tel quel, le corrigé laisse croire qu'il admettait une foi sans amour ni œuvres. Le désaccord porte sur ce qui justifie.",
+  "source": "Cours 3, leçon 20 (préface de 1522 : la foi ne peut pas ne pas faire le bien) ; cours 6, leçon 16 (il rejette la foi « formée par la charité », et il ne méprise pas les œuvres).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, ligne « La justice du croyant »",
+  "avant": "qui lui est attribuée et le couvre comme un manteau, en lui restant extérieure</td>",
+  "apres": "qui lui est attribuée et le couvre comme un manteau. Elle lui reste extérieure, et le renouveau de sa vie en découle</td>",
+  "raison": "Justice envers les luthériens : pour eux aussi la vie du croyant est renouvelée, à la suite de la justification. Le diagramme le dit.",
+  "source": "Diagramme, tableau Luther / Trente, « la justice » ; cours 3, leçon 20.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, La réponse du concile de Trente, point 3",
+  "avant": "<li>Dieu justifie gratuitement. Rien de ce qui précède ne le mérite,",
+  "apres": "<li>Dieu justifie gratuitement, par le baptême, « sacrement de la foi », ou par le désir de le recevoir. Rien de ce qui précède ne le mérite,",
+  "raison": "Condition perdue : ni la leçon 2 ni celle-ci ne disent que la justification est donnée au baptême. Un novice peut croire que la foi suffit sans le sacrement.",
+  "source": "Trente, session VI, chapitres 4 et 7, d'après le cours 3, leçon 21 ; Catéchisme 1992.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, retenir",
+  "avant": "Ces lettres ont divisé parce qu'on n'entendait pas la justification de la même façon.",
+  "apres": "Au cœur de la division, il y a la façon d'entendre la justification.",
+  "raison": "La rupture a eu bien d'autres causes (abus, politique) ; la phrase la ramène à une seule.",
+  "source": "Cours 3, leçon 20, introduction.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Luther et la foi seule",
+  "avant": "Martin Luther, moine augustin, enseigne l'Écriture à Wittenberg, en Allemagne.",
+  "apres": "Au début du seizième siècle, Martin Luther, moine augustin, enseigne l'Écriture à Wittenberg, en Allemagne.",
+  "raison": "Aucune date ne situe Luther pour le novice, après un paragraphe sur 386.",
+  "source": "Cours 3, leçon 20 (cours sur Romains en 1515-1516).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, encadré sur Romains 1:26",
+  "avant": "Elle demande aussi que les personnes soient accueillies avec respect, compassion et délicatesse (<i>Catéchisme de l'Église catholique</i>, n. 2357-2358).",
+  "apres": "Elle demande aussi que les personnes soient accueillies avec respect, compassion et délicatesse, sans aucune discrimination injuste, et elle les appelle, comme tout baptisé, à la chasteté et à la sainteté (<i>Catéchisme de l'Église catholique</i>, n. 2357-2359).",
+  "raison": "L'enseignement s'arrêtait à moitié chemin : manquaient le refus des discriminations injustes et l'appel positif, qui est l'espérance donnée à ces personnes.",
+  "source": "Catéchisme 2358, 2359 et 2348.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Une même thèse",
+  "avant": "<p>Romains annonce sa thèse en parlant de l'Évangile : {Romains 1:16|il est puissance de Dieu pour le salut de tout homme qui croit, du Juif d’abord, puis du Grec}.</p>",
+  "apres": "<p>Romains annonce sa thèse en parlant de l'Évangile : {Romains 1:16-17|il est puissance de Dieu pour le salut de tout homme qui croit, du Juif d’abord, puis du Grec. Car en lui se révèle la justice de Dieu, par la foi et pour la foi, comme il est écrit : “Le juste vivra par la foi.”} La justice de Dieu est ici l'action par laquelle Dieu, fidèle à ses promesses, rend juste celui qui croit.</p>",
+  "raison": "Point essentiel absent : le verset 17 est la thèse de la lettre, et la leçon 6 parle de la « justice de Dieu » lue par Luther sans que le lecteur ait jamais vu l'expression.",
+  "source": "Cours 3, leçon 5 ; diagramme, plan de Romains.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Des dons irrévocables",
+  "avant": "La plupart des commentateurs comprennent qu'Israël, dans son ensemble, viendra à la foi au terme de l'histoire.",
+  "apres": "Certains ont lu ici l'ensemble des élus, Juifs et païens. La plupart des commentateurs comprennent que le peuple d'Israël, dans son ensemble, viendra à la foi au terme de l'histoire, et le <i>Catéchisme</i> suit cette lecture (n. 674).",
+  "raison": "Degré de certitude incomplet : manquaient l'autre lecture et surtout l'appui du Catéchisme.",
+  "source": "Cours 3, leçon 15 ; Catéchisme 674.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3",
+  "avant": "ne peut être imputée ni à tous les Juifs de son temps, ni à ceux d'aujourd'hui. Et Paul",
+  "apres": "ne peut être imputée ni à tous les Juifs de son temps sans distinction, ni à ceux d'aujourd'hui. Et Paul",
+  "raison": "La leçon garde la précision du concile, le corrigé la perd.",
+  "source": "Nostra aetate 4, d'après le cours 3, leçon 15.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition du péché originel",
+  "avant": "l'état dans lequel naissent les descendants d'Adam, privés de la sainteté que Dieu avait donnée au premier homme.",
+  "apres": "l'état dans lequel naissent les descendants d'Adam, à la suite de sa faute : ils sont privés de la sainteté que Dieu avait donnée au premier homme.",
+  "raison": "La définition ne disait pas d'où vient cet état.",
+  "source": "Cours 3, leçon 10, définition ; Catéchisme 404-405, 416-417.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Adam et le Christ",
+  "avant": "<p>Paul met face à face deux hommes dont chacun engage toute l'humanité : {Romains 5:19|",
+  "apres": "<p>Paul met face à face deux hommes dont chacun engage toute l'humanité. Par Adam, le péché est entré dans le monde, et par le péché la mort. Par le Christ viennent la grâce et la vie : {Romains 5:19|",
+  "raison": "L'essentiel affirme que « le péché et la mort sont entrés dans le monde » par Adam, et la leçon ne l'avait jamais dit.",
+  "source": "Romains 5:12 ; cours 3, leçon 10.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 1",
+  "avant": "Que lui répondez-vous ?\n<corrige><p>Tu as raison",
+  "apres": "Que lui répondez-vous, et pourquoi Paul met-il Adam en face du Christ ?\n<corrige><p>Tu as raison",
+  "raison": "L'objectif demande de comparer Adam et le Christ ; la question ne le demandait pas, alors que le corrigé y répond.",
+  "source": "Objectif 1 et « Je sais… » 1 de la leçon 3.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2",
+  "avant": "Inutile donc de faire le bien. » Où est l'erreur ?",
+  "apres": "Inutile donc de faire le bien. » Où est l'erreur ? Dites d'abord ce que sont, pour Paul, la justification, la foi et les œuvres de la Loi.",
+  "raison": "Le « Je sais définir… » renvoie à cet exercice, qui ne demandait aucune définition de la justification ni de la foi.",
+  "source": "Objectif 2 et « Je sais… » 2 de la leçon 2.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "<corrige><p>Paul parle des œuvres de la Loi, prises comme un moyen de se rendre juste sans la grâce. Il parle aussi",
+  "apres": "<corrige><p>Par la justification, Dieu pardonne au pécheur et le rend juste. Par la foi, l'homme adhère à Dieu et reçoit ce don. Les œuvres que Paul écarte sont celles de la Loi, prises comme un moyen de se rendre juste sans la grâce. Il parle aussi",
+  "raison": "Le corrigé répond à la question complétée.",
+  "source": "Définitions de la leçon 2.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Une lettre à des inconnus",
+  "avant": "Paul n'est jamais allé à Rome.",
+  "apres": "Paul n'est encore jamais allé à Rome.",
+  "raison": "Deux phrases plus loin, le texte dit qu'il y a enseigné et y est mort.",
+  "source": "Romains 1:13 ; cours 3, leçon 2.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 3, leçon 1, repère « Vers 53-56 »",
+  "avant": "1 Corinthiens, vers 54-55 ; sans doute l’épître aux Galates.",
+  "apres": "1 Corinthiens, vers 54-55 ; peut-être l’épître aux Galates.",
+  "raison": "Le cours 6, leçon 2, donne trois datations, de 48 à 57, sans en préférer une ; « sans doute » en choisit une.",
+  "source": "Cours 6, leçon 2 ; cours 2, qui donne ce placement pour une hypothèse.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 3, leçon 1, Un tournant dans la vie de Paul",
+  "avant": "L’épître aux Galates, écrite peu avant, traitait déjà",
+  "apres": "L’épître aux Galates, écrite avant elle, traitait déjà",
+  "raison": "« Peu avant » ne vaut que pour la datation basse ; dans les trois hypothèses, Galates précède Romains.",
+  "source": "Cours 6, leçon 2.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 3, leçon 1, corrigé « Ranger trois lettres »",
+  "avant": "L’épître aux Galates, écrite sans doute pendant le séjour à Éphèse, précède elle aussi Romains,",
+  "apres": "L’épître aux Galates, que l’on place souvent pendant le séjour à Éphèse et que d’autres datent plus tôt, précède elle aussi Romains,",
+  "raison": "Même accord entre les deux cours.",
+  "source": "Cours 6, leçon 2 ; cours 2 (« souvent placée à Éphèse »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 3, leçon 6, La pente de l'idolâtrie",
+  "avant": "tout en demandant que les personnes soient accueillies avec respect, compassion et délicatesse (Catéchisme de l’Église catholique 2357-2358).",
+  "apres": "tout en demandant que les personnes soient accueillies avec respect, compassion et délicatesse, sans aucune discrimination injuste, et en les appelant, comme tout baptisé, à la chasteté et à la sainteté (Catéchisme de l’Église catholique 2357-2359).",
+  "raison": "Même complément que dans l'abrégé, pour que les deux disent la même chose.",
+  "source": "Catéchisme 2358, 2359 et 2348.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Marcher selon l'Esprit",
+  "avant": "ont crucifié la chair avec ses passions et ses désirs",
+  "apres": "ont crucifié la chair avec ses passions et ses convoitises",
+  "raison": "Reprise du verset avec un autre mot que la Chérubin.",
+  "source": "Galates 5:24.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "L'Esprit qui prie en nous",
+  "avant": "et Dieu, qui sonde les cœurs, sait ce que l’Esprit demande.",
+  "apres": "et Dieu, qui scrute les cœurs, sait ce que veut l’Esprit.",
+  "raison": "Même raison.",
+  "source": "Romains 8:27.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Sauvés en espérance",
+  "avant": "en attendant la délivrance de leur corps.",
+  "apres": "en attendant la rédemption de leur corps.",
+  "raison": "Même raison.",
+  "source": "Romains 8:23.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Sauvés en espérance",
+  "avant": "L’espérance chrétienne tient dans cet entre-deux, avec patience.",
+  "apres": "L’espérance chrétienne tient dans cet entre-deux, avec persévérance.",
+  "raison": "Même raison.",
+  "source": "Romains 8:25.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Les œuvres de la chair",
+  "avant": "comme l’idolâtrie et la magie",
+  "apres": "comme l’idolâtrie et la sorcellerie",
+  "raison": "Même raison ; le cours 6 dit déjà « sorcellerie ».",
+  "source": "Galates 5:20.",
+  "gravite": "léger"
+ }
+]

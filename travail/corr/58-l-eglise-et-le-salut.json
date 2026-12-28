@@ -1,0 +1,200 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau de Dominus Iesus, en-tête",
+  "avant": "<tr><th>Ce qu'elle affirme</th><th>Avec quelle force</th></tr>",
+  "apres": "<tr><th>Le point</th><th>Ce que la déclaration en dit</th></tr>",
+  "raison": "Sous l'en-tête « Ce qu'elle affirme » se trouve la thèse que la déclaration rejette (« L'Église serait un chemin de salut parmi d'autres ») et une question ouverte : un novice peut lire que l'Église affirme l'erreur.",
+  "source": "Dominus Iesus 14 et 21 ; cours 4, leçons 7 et 10",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, repères, entre 1215 et 1442",
+  "avant": "<repere titre=\"1442\">",
+  "apres": "<repere titre=\"1302\">Boniface VIII écrit, à la fin de la lettre solennelle <i>Unam sanctam</i>, qu'il est nécessaire au salut d'être soumis au pontife romain. La plupart des théologiens y voient une définition. Elle applique l'adage à l'unique troupeau confié à Pierre, et vise celui qui s'en sépare en connaissance de cause.</repere>\n<repere titre=\"1442\">",
+  "raison": "Le texte le plus souvent opposé au lecteur après Florence manque dans l'abrégé du thème, alors que le cours lui donne une leçon et le diagramme une date. Le degré d'autorité et la portée sont ceux du cours 1 et de l'abrégé 30.",
+  "source": "Cours 1, leçon 7 (« La phrase finale », « Faire le tri ») ; diagramme, frise du Magistère ; abrégé 30-la-papaute…, « Lire Unam sanctam »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, repère 1215",
+  "avant": "Il répond aux cathares, qui réservaient le salut à leurs « parfaits », et il rappelle",
+  "apres": "Il répond aux cathares, qui tenaient leur Église de « parfaits » pour la seule voie du salut et rejetaient le mariage, et il rappelle",
+  "raison": "Les simples croyants cathares espéraient recevoir le rite avant de mourir : le salut n'était pas réservé à ceux qui vivaient en parfaits. Le rejet du mariage explique aussi pourquoi le concile parle des gens mariés.",
+  "source": "Cours 1, leçon 6 (« Contre l'Église des parfaits » et L'essentiel)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Comment lire Florence aujourd'hui ? »",
+  "avant": "L'Église a précisé ainsi à qui la formule s'applique.",
+  "apres": "L'Église elle-même, avec Pie IX puis Vatican II, a précisé dans ce sens à qui la formule s'applique.",
+  "raison": "Telle quelle, la phrase attribue à des théologiens du XVIe siècle ce qui a été fait par le Magistère au XIXe et au XXe.",
+  "source": "Cours 1, leçon 8, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1",
+  "avant": "À qui saint Cyprien parlait-il ? Quelle conclusion",
+  "apres": "D'où vient la formule, et de qui saint Cyprien parlait-il ? Quelle conclusion",
+  "raison": "Le « Je sais… » 1 est « dire d'où vient la formule », que l'exercice ne demandait pas ; et le corrigé répond « il parlait de… » à une question posée « à qui… ».",
+  "source": "Objectif 1 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": "Il parlait de chrétiens qui quittaient l'Église pour en fonder une autre. Il en concluait que",
+  "apres": "Elle s'appuie sur l'Écriture, et saint Cyprien, évêque de Carthage, l'écrit au IIIe siècle à propos de chrétiens séparés de l'Église. Il en concluait que",
+  "raison": "Même raison ; et la formule de 256 parle de gens venus de l'hérésie, non de ceux qui partaient en 251.",
+  "source": "Cours 1, leçons 3 et 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Une médiation reçue »",
+  "avant": "La médiation de l'Église est donc réelle, et tout entière reçue.",
+  "apres": "La médiation de l'Église est donc réelle, et tout entière reçue : on la dit « participée ».",
+  "raison": "« Médiation participée » figure dans les mots clés sans paraître dans la leçon.",
+  "source": "Cours 3, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « De corps et de cœur », fin",
+  "avant": "le schisme, qui refuse la soumission au pape ou la communion avec les fidèles qui lui sont unis.</p>",
+  "apres": "le schisme, qui refuse la soumission au pape ou la communion avec les fidèles qui lui sont unis. Le cousin qui a seulement cessé d'aller à la messe est donc toujours dans l'Église.</p>",
+  "raison": "La leçon s'ouvre sur quatre personnes ; trois reçoivent leur réponse, le cousin jamais.",
+  "source": "Cours 2, leçon 3 (seuls l'hérésie, l'apostasie et le schisme rompent les liens visibles)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 1",
+  "avant": "Que manque-t-il à ce raisonnement ?",
+  "apres": "Que manque-t-il à ce raisonnement, et que faut-il pour appartenir pleinement à l'Église ?",
+  "raison": "Le « Je sais… » 1 porte d'abord sur ce qui fait appartenir pleinement à l'Église, que l'exercice n'éprouve pas.",
+  "source": "Objectif 1 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "<corrige><p>Le baptême attache vraiment à l'Église, et rien ne peut l'effacer.",
+  "apres": "<corrige><p>Pour appartenir pleinement à l'Église, il faut avoir l'Esprit du Christ et être uni à elle par la foi, les sacrements, l'autorité du pape et des évêques, la communion. Le baptême attache vraiment à l'Église, et rien ne peut l'effacer.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Lumen gentium 14 ; cours 2, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 3",
+  "avant": "« Les juifs sont une religion parmi les autres ; et de toute façon, eux ont leur propre chemin, sans le Christ. »",
+  "apres": "« Le judaïsme est une religion parmi les autres ; et de toute façon, les juifs ont leur propre chemin, sans le Christ. »",
+  "raison": "« Les juifs sont une religion » confond un peuple et une religion.",
+  "source": "Cours 2, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3",
+  "avant": "le peuple juif est tourné vers le peuple de Dieu comme les autres hommes, au premier rang et d'une manière qui n'est qu'à lui.",
+  "apres": "le peuple juif est « ordonné au peuple de Dieu », c'est-à-dire tourné vers lui par le dessein de Dieu, au premier rang et d'une manière qui n'est qu'à lui.",
+  "raison": "Le « Je sais… » 3 demande d'expliquer l'expression, que le corrigé n'employait pas ; « comme les autres hommes » brouille ce que la phrase dit ensuite, que ce lien est unique.",
+  "source": "Lumen gentium 16 ; cours 2, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « L'affaire Feeney »",
+  "avant": "Elle n'a pas approuvé sa thèse, que Vatican II et le <i>Catéchisme</i> écartent.",
+  "apres": "Elle n'a pas approuvé sa thèse, qu'on appelle le rigorisme, et que Vatican II et le <i>Catéchisme</i> écartent.",
+  "raison": "« Rigorisme » est dans les mots clés de la leçon et dans l'exercice 1 du bilan, mais n'est jamais présenté dans une leçon.",
+  "source": "Cours 1, leçon 12 ; cours 6, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1",
+  "avant": "Cherchez ce qui est juste et ce qui ne l'est pas.",
+  "apres": "Cherchez ce qui est juste et ce qui ne l'est pas, et rappelez à quelles conditions le concile dit ce salut possible.",
+  "raison": "Le « Je sais… » 1 est « dire à quelles conditions » le salut est possible : ni la question ni le corrigé ne les nommaient toutes.",
+  "source": "Objectif 1 de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "Personne ne se sauve par ses seules forces, pas plus un catholique qu'un autre.",
+  "apres": "Personne ne se sauve par ses seules forces, pas plus un catholique qu'un autre. Le concile parle de ceux qui ignorent l'Évangile sans faute, cherchent Dieu d'un cœur sincère et s'efforcent, avec sa grâce, de suivre leur conscience.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Lumen gentium 16 ; cours 5, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "figure des cercles, volet « De corps, non de cœur »",
+  "avant": "Il reste incorporé à l’Église, mais n’a plus l’Esprit du Christ qui fait l’incorporation plénière.",
+  "apres": "Il reste incorporé à l’Église, mais il a perdu la charité. L’est-il encore « pleinement » ? Les théologiens en discutent, et le concile n’a pas tranché ce mot.",
+  "raison": "Le diagramme donne pour acquise l'une des deux réponses d'une question que le cours présente comme ouverte (erreur 1 du rédacteur, confirmée).",
+  "source": "Cours 2, leçon 2, encadré « Attention » ; Lumen gentium 14",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:58",
+  "ou": "cours 2, leçon 2, explication d’Actes 2:42",
+  "avant": "Et l’enseignement est celui « des apôtres »",
+  "apres": "Et l’enseignement est celui « des Apôtres »",
+  "raison": "Citation d'Actes 2:42 : la Chérubin écrit « des Apôtres » (erreur 2 du rédacteur, confirmée ; elle paraît à quatre endroits, non à un seul).",
+  "source": "Actes 2:42 dans la Chérubin : « l’enseignement des Apôtres » ; le même cours l'écrit ainsi en citant le verset.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:58",
+  "ou": "cours 2, leçon 2, corrigé sur Actes 2:42",
+  "avant": "l’« enseignement des apôtres »",
+  "apres": "l’« enseignement des Apôtres »",
+  "raison": "Citation d'Actes 2:42 : la Chérubin écrit « des Apôtres » (erreur 2 du rédacteur, confirmée ; elle paraît à quatre endroits, non à un seul).",
+  "source": "Actes 2:42 dans la Chérubin : « l’enseignement des Apôtres » ; le même cours l'écrit ainsi en citant le verset.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:58",
+  "ou": "cours 2, leçon 2, même corrigé",
+  "avant": "que l’enseignement est celui « des apôtres »",
+  "apres": "que l’enseignement est celui « des Apôtres »",
+  "raison": "Citation d'Actes 2:42 : la Chérubin écrit « des Apôtres » (erreur 2 du rédacteur, confirmée ; elle paraît à quatre endroits, non à un seul).",
+  "source": "Actes 2:42 dans la Chérubin : « l’enseignement des Apôtres » ; le même cours l'écrit ainsi en citant le verset.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:58",
+  "ou": "cours 2, leçon 2, corrigé « Une Église sans pasteurs ? »",
+  "avant": "assidue à l’enseignement « des apôtres »",
+  "apres": "assidue à l’enseignement « des Apôtres »",
+  "raison": "Citation d'Actes 2:42 : la Chérubin écrit « des Apôtres » (erreur 2 du rédacteur, confirmée ; elle paraît à quatre endroits, non à un seul).",
+  "source": "Actes 2:42 dans la Chérubin : « l’enseignement des Apôtres » ; le même cours l'écrit ainsi en citant le verset.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:58",
+  "ou": "cours 1, leçon 8, « Lire le texte dans le même sens »",
+  "avant": "Moins de cinquante ans après Florence, la découverte",
+  "apres": "Cinquante ans après cette bulle, la découverte",
+  "raison": "De février 1442 à octobre 1492, il y a un peu plus de cinquante ans.",
+  "source": "Dates données par le cours lui-même : bulle Cantate Domino du 4 février 1442 ; arrivée de Colomb en Amérique le 12 octobre 1492, soit cinquante ans et huit mois.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:58",
+  "ou": "cours 1, leçon 8, corrigé sur saint Thomas",
+  "avant": "Moins de cinquante ans après le concile, la découverte",
+  "apres": "Cinquante ans après cette bulle, la découverte",
+  "raison": "Même raison.",
+  "source": "Dates données par le cours lui-même : bulle Cantate Domino du 4 février 1442 ; arrivée de Colomb en Amérique le 12 octobre 1492, soit cinquante ans et huit mois.",
+  "gravite": "léger"
+ }
+]

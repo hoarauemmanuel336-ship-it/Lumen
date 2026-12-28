@@ -1,0 +1,272 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Deux accents sur le Christ », attention",
+  "avant": "n'ont pas reçu ce concile. Elles condamnent pourtant Eutychès, et parlent avec les mots de saint Cyrille. Depuis 1973, des déclarations communes avec Rome ont reconnu une même foi au Christ sous des formules différentes.",
+  "apres": "n'ont pas reçu ce concile : dire « en deux natures » leur semblait diviser le Christ. Elles condamnent pourtant Eutychès, confessent l'humanité complète du Christ et parlent avec les mots de saint Cyrille. Depuis 1973, des déclarations communes avec Rome ont reconnu une même foi au Christ sous des formules différentes, sans que la pleine communion soit encore rétablie.",
+  "raison": "Deux points du cours manquent : la raison de leur refus, sans laquelle ces Églises paraissent refuser sans motif, et le fait que la communion n'est pas rétablie, sans lequel le lecteur croit la séparation finie.",
+  "source": "22/04.txt, leçon 11, l. 1017-1021 et 1056",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, carte « Tertullien »",
+  "avant": "Ses derniers écrits attaquent l'Église. Les historiens discutent la forme de cette rupture.",
+  "apres": "Ses derniers écrits attaquent l'Église. Saint Jérôme et saint Augustin le disent séparé d'elle ; des historiens d'aujourd'hui discutent la forme de cette rupture.",
+  "raison": "« Cette rupture » n'était pas annoncée : le texte ne disait pas qui affirme la séparation. Et ce sont des historiens, non les historiens en bloc.",
+  "source": "22/02.txt, leçon 7, l. 586",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « L'écrivain ecclésiastique », après les cartes",
+  "avant": "Ces hommes ne sont pas des hérétiques au sens d'Arius, qui a maintenu sa doctrine contre le jugement de l'Église. Elle garde d'eux ce qui sert la foi",
+  "apres": "Écrivain ecclésiastique ne veut pas dire hérétique : Arius, qui a maintenu sa doctrine contre le jugement de l'Église, n'en est pas un. L'Église garde de Tertullien, d'Origène et d'Eusèbe ce qui sert la foi",
+  "raison": "La phrase décernait à ces trois hommes un certificat que le cours ne donne pas. Le concile de 553 nomme Origène dans la même liste qu'Arius, et Tertullien a combattu l'Église. Le cours et le diagramme parlent du titre, non des personnes.",
+  "source": "22/01.txt, leçon 4, attention ; diagramme, « écrivain ecclésiastique ne veut pas dire hérétique » ; Constantinople II, canon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Les femmes »",
+  "avant": "Mais Augustin lui-même a écrit que la femme, considérée à part dans son rôle d'aide de l'homme, n'est pas image de Dieu, alors que l'homme seul le serait pleinement.",
+  "apres": "Mais Augustin lui-même a écrit que la femme est image de Dieu avec son mari, et que, considérée à part dans son rôle d'aide, elle ne l'est pas, alors que l'homme seul le serait pleinement.",
+  "raison": "La moitié de la phrase d'Augustin était tombée : il reconnaît la femme image de Dieu « avec son mari ». Il faut citer juste ce qu'on reproche.",
+  "source": "26/08.txt, l. 821 (La Trinité XII, 7, 10)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Les Juifs »",
+  "avant": "Il déplore toute manifestation d'antisémitisme (<i>Nostra aetate</i> 4).",
+  "apres": "Il déplore toute manifestation d'antisémitisme, quels qu'en soient l'époque et les auteurs (<i>Nostra aetate</i> 4).",
+  "raison": "Ces mots du concile font le lien avec les Pères : leurs paroles aussi tombent sous ce jugement. Sans eux, « L'Église les rejette » n'est pas appuyé.",
+  "source": "Nostra aetate 4 ; 22/07.txt, l. 384",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, carte « La Cappadoce »",
+  "avant": "Macrine, la sœur aînée, fut le maître spirituel de ses deux frères.",
+  "apres": "Macrine, la sœur aînée de Basile et de Grégoire, fut leur maître spirituel.",
+  "raison": "Macrine avait d'autres frères, dont Pierre, évêque de Sébaste, honoré comme saint : « ses deux frères » est faux.",
+  "source": "22/06.txt, leçon 6, l. 546-547",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1",
+  "avant": "Ils étaient près des Apôtres, et ils ont vécu quand l'Église écrivait son Credo et dressait la liste des livres de ta Bible.",
+  "apres": "Les premiers étaient près des Apôtres, et les suivants ont vécu quand l'Église écrivait son Credo et dressait la liste des livres de ta Bible.",
+  "raison": "Augustin ou Chrysostome vivent plus de trois siècles après les Apôtres.",
+  "source": "22/01.txt, leçons 7 à 9 ; diagramme (« les plus anciens… »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, la terre immobile",
+  "avant": "Non : la question n'est pas de foi, et les Pères ne se l'étaient même pas posée.",
+  "apres": "Non : la question n'est pas de foi, et les Pères ne l'enseignaient pas comme telle.",
+  "raison": "« Ils ne se la sont même pas posée » est l'argument de Galilée, que le cours lui attribue l. 505. C'est trop dire : saint Basile rapporte les raisons que les savants donnent de l'immobilité de la terre, sans en faire un point de foi. La formule proposée donne la troisième condition, celle que la leçon enseigne.",
+  "source": "22/03.txt, leçon 6, l. 505, 528 et 557 ; Basile, Homélies sur l'Hexaéméron I, 10 (newadvent.org/fathers/32011.htm)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Les quatre marques », attention",
+  "avant": "elle refuse obstinément une vérité que l'on sait enseignée par l'Église.",
+  "apres": "elle refuse obstinément une vérité de foi que l'on sait enseignée par l'Église.",
+  "raison": "L'hérésie porte sur une vérité de foi, non sur tout enseignement. Le mot clé de la même leçon le dit bien.",
+  "source": "Catéchisme, n. 2089",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:22",
+  "ou": "cours 2, leçon 5, tableau",
+  "avant": "<tr><td>Cyrille de Jérusalem</td><td>386</td><td>1883</td>",
+  "apres": "<tr><td>Cyrille de Jérusalem</td><td>386</td><td>1882</td>",
+  "raison": "Les deux Cyrille ont été reconnus par le même acte, daté du 28 juillet 1882.",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:22",
+  "ou": "cours 2, leçon 5, « Pourquoi à ce moment-là »",
+  "avant": "les deux Cyrille en 1883 et Jean Damascène en 1890",
+  "apres": "les deux Cyrille en 1882 et Jean Damascène en 1890",
+  "raison": "Même acte, même date. La correction du rédacteur (Alexandrie 1882, Jérusalem 1883) est à écarter.",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:22",
+  "ou": "cours 6, leçon 4, attention",
+  "avant": "Que Tertullien soit mort hors de la communion de l’Église ne rend pas suspects",
+  "apres": "Que Tertullien ait fini, selon saint Jérôme, par rompre avec l’Église ne rend pas suspects",
+  "raison": "La même leçon dit plus haut que des historiens discutent la netteté de cette rupture.",
+  "source": "22/06.txt, l. 343 ; 22/02.txt, l. 586",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication de Tertullien",
+  "avant": "imposait une discipline plus dure, et il quitte la communion de l’Église. Elle ne lui rend aucun culte.",
+  "apres": "imposait une discipline plus dure. Ses derniers écrits attaquent l’Église, et saint Jérôme le dit séparé d’elle. Elle ne lui rend aucun culte.",
+  "raison": "Des historiens discutent la forme de la rupture : le diagramme la donnait comme un fait simple.",
+  "source": "22/02.txt, l. 586 ; 22/06.txt, l. 343",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, introduction",
+  "avant": "jusqu’au titre de docteur que lui a donné Léon XIII en 1883.",
+  "apres": "jusqu’au titre de docteur que lui a donné Léon XIII en 1882.",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 2, « confesseur »",
+  "avant": "en l’inscrivant au calendrier de toute l’Église en 1883, l’a nommé",
+  "apres": "en l’inscrivant au calendrier de toute l’Église en 1882, l’a nommé",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, description",
+  "avant": "la proclamation de Léon XIII en 1883, sa place dans le Catéchisme",
+  "apres": "la proclamation de Léon XIII en 1882, sa place dans le Catéchisme",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, objectif",
+  "avant": "rapporter la proclamation de Cyrille par Léon XIII en 1883.",
+  "apres": "rapporter la proclamation de Cyrille par Léon XIII en 1882.",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, ouverture",
+  "avant": "En 1883, pourtant, le pape Léon XIII l’inscrit",
+  "apres": "En 1882, pourtant, le pape Léon XIII l’inscrit",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, culte en Occident",
+  "avant": "C’est la proclamation de 1883 qui la fixe au 18 mars",
+  "apres": "C’est la proclamation de 1882 qui la fixe au 18 mars",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, titre de partie",
+  "avant": "<partie titre=\"Docteur de l’Église (1883)\">",
+  "apres": "<partie titre=\"Docteur de l’Église (1882)\">",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, récit de l'acte",
+  "avant": "par la lettre apostolique <i>Nullo unquam tempore</i> du 28 juillet 1883, que saint Cyrille",
+  "apres": "par la lettre apostolique <i>Nullo unquam tempore</i> du 28 juillet 1882, que saint Cyrille",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, repère",
+  "avant": "<repere titre=\"28 juillet 1883\">",
+  "apres": "<repere titre=\"28 juillet 1882\">",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, attention",
+  "avant": "On rencontre deux dates. Jean-Paul II, en 1987, donne celle du 28 juillet 1883 ; Benoît XVI, dans sa catéchèse sur Cyrille d’Alexandrie, en 2007, dit que Léon XIII a donné ce titre aux deux Cyrille en 1882.",
+  "apres": "On rencontre deux dates. La lettre, imprimée dans les actes du Saint-Siège, est du 28 juillet 1882, et Benoît XVI, en 2007, donne cette année pour les deux Cyrille. Jean-Paul II, en 1987, écrit 1883, l’année où parut le recueil qu’il cite.",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, question",
+  "avant": "Par la lettre apostolique <i>Nullo unquam tempore</i> de Léon XIII, du 28 juillet 1883, qui l’inscrit",
+  "apres": "Par la lettre apostolique <i>Nullo unquam tempore</i> de Léon XIII, du 28 juillet 1882, qui l’inscrit",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, essentiel",
+  "avant": "par la lettre <i>Nullo unquam tempore</i> du 28 juillet 1883, a inscrit",
+  "apres": "par la lettre <i>Nullo unquam tempore</i> du 28 juillet 1882, a inscrit",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, mot clé",
+  "avant": "lettre apostolique de Léon XIII du 28 juillet 1883, qui inscrit",
+  "apres": "lettre apostolique de Léon XIII du 28 juillet 1882, qui inscrit",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, corrigé 1",
+  "avant": "par la lettre apostolique <i>Nullo unquam tempore</i> du 28 juillet 1883, qui l’inscrit",
+  "apres": "par la lettre apostolique <i>Nullo unquam tempore</i> du 28 juillet 1882, qui l’inscrit",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, corrigé",
+  "avant": "et Léon XIII le proclame docteur en 1883.",
+  "apres": "et Léon XIII le proclame docteur en 1882.",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, leçon 12, « Je sais… »",
+  "avant": "rapporter la proclamation de 1883.",
+  "apres": "rapporter la proclamation de 1882.",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours sur Cyrille de Jérusalem, bilan, corrigé",
+  "avant": "Le titre de docteur, donné en 1883, garantit",
+  "apres": "Le titre de docteur, donné en 1882, garantit",
+  "raison": "L'acte est daté du 28 juillet 1882. Le « 1883 » de Jean-Paul II (1987) vient sans doute du recueil qu'il cite en note, « Leonis XIII Pont. Max. acta, III, Romae 1883 ».",
+  "source": "ASS 15 (1882), p. 54-56 (press.vatican.va) : bref « Nullo unquam tempore » de Léon XIII, « die XXVIII Iulii MDCCCLXXXII », cinquième année du pontificat, qui met au calendrier universel Cyrille d'Alexandrie (9 février) et Cyrille de Jérusalem (18 mars) ; p. 142, avis de la Congrégation des rites du 13 septembre 1882, qui cite ce bref ; p. 276-278, leurs offices, avec le titre « Confessoris et Ecclesiae Doctoris » ; Benoît XVI, catéchèse du 3 octobre 2007 (rapportée par 24/06)",
+  "gravite": "léger"
+ }
+]
