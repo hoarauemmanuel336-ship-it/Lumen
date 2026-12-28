@@ -15,3 +15,14 @@
 - Les Ambigua et la controverse origéniste, les Questions à Thalassios une à une, les Opuscules (Filioque, Rome) : débats de spécialistes ; une phrase reprend ce qui sert (le monde visible n'est pas une chute).
 - Les autres titres du catalogue des hérésies, la Dialectique en détail, Pierre Lombard et Burgundio : histoire détaillée.
 - L'épisode de Juvénal, les récits du Transitus, la composition du canon (hirmos) : cas particuliers.
+
+## Relecture
+Lue en entier, comparée aux cours 24/10, 11 et 12, au diagramme et au plan ; citations comparées mot à mot. Corrigé :
+- Leçon 6 : la vie éternelle était « donnée par Dieu seul » sans sa condition, « à ceux qui ont librement tendu vers lui » (11, leçon 8) : tableau, essentiel, corrigé. Le Christ but de la création est donné comme la pensée de Maxime, et rangé hors du dogme.
+- Leçon 7 : le Filioque est dit foi de l'Église (12, leçon 6), et non seulement texte du Credo latin ; l'exercice 4 éprouve aussi ce que l'on sait de Dieu.
+- Leçon 4 : « déjà essayée dès 622 », erreur ancienne revenue, devient « déjà essayée en Arménie en 622 ».
+- Leçon 2 : les images rudes de l'Écriture (rocher, lion, colère), au diagramme et absentes, avec leur question dans l'exercice 1.
+- Leçon 8 : l'image qui enseigne celui qui ne lit pas ; l'honneur rendu aux saints « comme aux amis du Christ ».
+- Leçons 1 et 3 : exercices accordés aux objectifs (le nom d'emprunt ; l'Église et l'ordre des anges).
+Le mal comme privation (leçon 2), Honorius, le chapitre sur l'islam et la leçon 9 : vérifiés, rien à changer.
+À trancher : rien.

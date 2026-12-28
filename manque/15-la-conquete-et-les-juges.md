@@ -17,3 +17,9 @@ Texte approuvé par Emmanuel : ses passages restent mot pour mot (seules quelque
 - Le détail des fouilles, les noms des archéologues, la date haute ; le cantique de Débora tribu par tribu ; schibboleth ; l'énigme de Samson.
 - Le sanctuaire de Mika et Guibéa en détail ; Saül et Guibéa : le sens est donné.
 - Le parent qui renonce figure de la Loi, Ruth et Tamar, le vocabulaire hébreu de Ruth.
+
+## Relecture
+Lue en entier, comparée aux cours 1 à 4 du thème 15, au diagramme et à la liste des corrections : aucune des erreurs corrigées n'est revenue (Boaz demande bien à Dieu de récompenser Ruth ; Ruth est dite sans faute).
+- Corrigé : les livres historiques vont jusqu'aux Maccabées « dans les Bibles catholiques » (les autres Bibles chrétiennes ne les ont pas toutes), dans le texte et le mot clé ; Samson est le dernier des juges « du livre », Samuel jugeant après lui ; « Dieu y parle à chaque page » était exagéré.
+- Points signalés, vérifiés : la leçon 1 suit les cours et garde les degrés de certitude ; l'usage politique de la terre (cours 2, leçon 14) et la mort de Samson selon Augustin (cours 3, leçon 10, La Cité de Dieu I) sont conformes.
+- À trancher : la leçon 1 change l'ouverture d'un texte qu'Emmanuel avait approuvé ; le lui dire.

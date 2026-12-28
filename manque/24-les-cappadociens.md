@@ -17,3 +17,14 @@
 - La « double création » dans le détail, la préexistence des âmes : dites en une phrase.
 - Le premier argument de l'À Ablabius (« plusieurs hommes » serait un abus de langage) : thèse philosophique propre à Grégoire, que l'Église n'a pas reprise.
 - Les manuscrits et les familles de l'anaphore, les ordres basiliens, les reliques : érudition.
+
+## Relecture
+Corrigé :
+- Leçon 8, Macrine et Grégoire sur le désir : les définitions des cours (5.8 : « ce que l'on n'a pas encore » ; 5.11 : « ce qu'il connaît déjà ») portent la différence ; aucun cours ne fait le rapprochement. Le passage dit donc qu'« on peut garder les deux paroles » au lieu de l'affirmer comme un fait. La citation modifiée (« ce qu'on connaît déjà ») est rétablie mot pour mot.
+- Leçon 4 : Valens meurt en 378, et non en 379 (la phrase se lisait ainsi).
+- Leçon 7 : « Grec » expliqué (un païen instruit) ; la phrase confuse sur le démon dans le corrigé ; leçon 8 : Basile jugeait son frère « inexpérimenté », non « maladroit ».
+Ajouté :
+- Leçon 5 : la réponse propre de Grégoire de Nysse à Eunome, l'infinité de Dieu (cours 5, leçon 4), dont l'exercice de bilan « Relier deux idées » a besoin.
+- Leçon 7 : Jérusalem et ce qu'il pense des pèlerinages (cours 5, leçon 3) ; sa fête, le 10 janvier.
+Vérifié : `corrections-par-cours/24.txt` ligne par ligne, aucune erreur revenue ; toutes les citations de Pères retrouvées mot pour mot dans les cours ; l'hameçon et la rançon (leçon 7) sont conformes au cours 5, leçon 6.
+À trancher : garder ou non le rapprochement entre Macrine et Grégoire (leçon 8), qui reste une lecture et non un enseignement des cours.
