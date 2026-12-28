@@ -147,7 +147,6 @@ posé : 82-les-vertus-cardinales-et-leurs-annexes
 posé : 83-le-peche
 posé : 82-les-vertus-theologales
 posé : 92-les-grands-textes-de-la-doctrine-sociale
-posé : 81-la-conscience
 posé : 91-les-principes-de-la-doctrine-sociale
 NOTE 79 : les deux corrections du cours 79/6 (réponse du 10 déc. 2018 sur l'hystérectomie) à relire à la source avant pose définitive
 NOTE : formes différentes de la phrase d'Augustin « notre cœur est sans repos » dans 08, 09, 26, 40, 78 (à unifier)
@@ -182,3 +181,4 @@ posé : 105-face-a-l-islam
 posé : 105-face-a-l-hindouisme
 FINI : 76-le-ciel-le-purgatoire-et-l-enfer
 FINI : 79-l-acte-moral
+FINI : 81-la-conscience
