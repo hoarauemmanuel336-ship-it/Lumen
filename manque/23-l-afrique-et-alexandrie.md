@@ -23,3 +23,17 @@
 - Les Stromates, les Hypotyposes, la transmission des œuvres de Clément et d'Origène : histoire des textes.
 - Le Commentaire sur Jean, l'Entretien avec Héraclide, l'Exhortation au martyre : œuvres particulières ; ce qu'elles apportent se retrouve ailleurs.
 - La première crise origéniste dans le détail de ses acteurs : résumée en un repère.
+
+## Relecture
+Lue en entier avec le diagramme et le plan ; chaque citation comparée au cours, chaque ajout relu dans les cours 13 à 19, les quatre points de `23-l-afrique-et-alexandrie.relire.txt` compris (aucune faute de sens). Aucune erreur de `corrections-par-cours/23.txt` n'est revenue. Corrigé :
+- Leçon 6 : la citation de Clément sur l'Église « vierge devenue mère » ne suivait pas les mots du cours.
+- Leçon 8 : « pas beaucoup » était donné comme une citation de Paul, dont le verset dit « ni beaucoup » ; le reproche de Celse (n'attirer que des ignorants) n'était dit que dans la question.
+- Leçon 5 : Lactance ne cite pas Paul sur l'égalité ; c'est le cours qui les rapproche.
+- Leçon 4 : les questions du baptême étaient citées tronquées comme si elles étaient entières ; l'aumône purifie « dans la grâce » ; dans l'exercice, le bébé est baptisé trois ans plus tard, il n'en est plus un.
+Ajouté :
+- Leçon 1 : « Voyez comme ils s'aiment » ; ce que l'Église confesse de Marie toujours vierge.
+- Leçon 3 : l'exil de 257 et pourquoi Cyprien, caché en 250, refuse de fuir le jugement en 258.
+- Leçon 4 : la troisième opinion non reçue de Tertullien (le baptême des hérétiques), le rachat des captifs, la place du commentaire sur Daniel.
+- Leçon 9 : pourquoi le Père n'a jamais été sans son Fils.
+- Bilan : la leçon 2 manquait aux leçons du dernier exercice.
+À trancher : rien.

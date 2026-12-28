@@ -50,3 +50,8 @@ Ajouté :
 - Leçon 9 : ce que Jésus apporte de nouveau après Jean le Baptiste (03, leçon 5).
 Vérifié sans changement : Pinhas, circoncision, Nostra aetate, Mayence, document de 2015, Catéchisme 121, 603, 674, 676, 549, Marc 9:1 et Lamentabili. Aucune des erreurs corrigées dans les cours n'est revenue.
 À trancher : rien.
+Points de `relire.txt`, vérifiés sur les cours :
+- Pinhas : l'encadré taisait que le récit le loue ; c'est dit, avec la lecture de l'Église telle que le cours la donne (01, leçon 11).
+- Ésaü : « haïr » au sens biblique de préférer l'autre, ajouté (07, leçon 2). Canaan et Judas : justes.
+- Israël et l'Église (leçon 5) : juste. Lecture juive (leçon 8) : l'attente juive « n'est pas vaine », ajouté (02, leçon 17).
+- Cri de la croix : le Christ porte la distance « pour la combler », rétabli (02, leçon 9).

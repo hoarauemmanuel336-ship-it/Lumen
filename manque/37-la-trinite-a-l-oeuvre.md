@@ -16,3 +16,13 @@
 - Petau et Scheeben : la question est posée, les noms restent au cours.
 - L'adoptianisme et le concile de Francfort, le concile de Vaison, l'histoire des doxologies.
 - L'analyse strophe par strophe de la prière de sainte Élisabeth et le plan des deux encycliques.
+
+## Relecture
+Corrigé :
+- Leçon 3 : l'introduction promettait « pourquoi le Fils seul s'est fait homme » et la leçon ne disait que comment. Les raisons de convenance de saint Thomas sont ajoutées (37/02, leçon 4 ; 37/03, leçon 9).
+- Leçon 3, Joachim de Flore : la réponse prêtée à saint Thomas n'était pas la sienne. Il répond que la grâce de l'Esprit est donnée dans le Christ jusqu'à la fin du monde (37/03, leçon 8).
+- Leçon 5 : le baptême était expliqué sans le pardon des péchés. Ajouté, avec Actes 2:38 et le sens de « au nom de Jésus Christ » (37/05, leçon 2) ; essentiel et corrigé accordés. La date de l'ancien rituel reprend sa réserve (« en général »).
+- Leçon 6 : « pour que le monde croie » et le don de soi (Gaudium et spes 24) ajoutés (37/05, leçon 10).
+- Leçon 2 : la voix du Père au Jourdain, que le bilan demandait sans qu'elle soit enseignée. Leçon 4 : le péché mortel est défini. Leçon 1 : l'exercice 2 éprouve vraiment les étapes.
+- Liste des corrections du cours 37 passée : aucune erreur revenue (humanité « unie au Fils », conclusion de la collecte).
+Rien à trancher.
