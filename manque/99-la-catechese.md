@@ -20,3 +20,16 @@
 - Bâtir un parcours sur deux ans, faire une fiche avec l'index : travail du catéchiste en exercice.
 - Le détail des directoires, la date et l'auteur de chacun, l'office diocésain, les niveaux de formation.
 - La catéchèse du Bon Pasteur, l'école catholique comme institution, les canons.
+
+## Relecture
+Corrigé :
+- Leçon 3 : « tout homme naît privé de la grâce » devient « les hommes naissent privés de la grâce » (la formule sans exception a été corrigée ailleurs à cause de l'Immaculée Conception).
+- Leçon 5 : Luther ne dit pas que Dieu « rend l'homme juste par la foi seule » ; pour lui, l'homme est tenu pour juste devant Dieu par la foi seule.
+- Leçon 7 : la confession avant de communier est nécessaire quand on a conscience d'un péché grave ; la phrase laissait croire qu'elle ne l'était jamais.
+- Leçon 8 : une phrase embrouillée du corrigé 1.
+- `corrections-par-cours/99.txt` (violence révélée par un enfant, 119, 17) : bien présente, leçon 9.
+Ajouté :
+- Leçon 2 : le Sermon sur la montagne, charte de la catéchèse morale (cours 1.10).
+- Leçon 4 : les noms des quatre temps et la part de la communauté, que les objectifs demandaient, dans les exercices 1 et 2.
+- Leçon 6 : la famille, « Église domestique » (cours 6.1 et 6.2), avec le mot clé.
+À trancher : rien. Les consignes de protection de la leçon 9 qui dépassent le cours (obligation légale d'alerter, conseil du 119 avant de prévenir la famille) étaient déjà dans la version en ligne ; elles sont laissées telles quelles.

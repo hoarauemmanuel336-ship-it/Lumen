@@ -1,0 +1,1 @@
+- cours 99/02, leçon 5, corrigé sur l'exorcisme baptismal : « tout homme naît blessé par le péché originel », sans exception. À lire « les descendants d'Adam naissent blessés par le péché originel, la Vierge Marie en ayant été préservée », comme dans les corrections déjà faites au thème 19.
