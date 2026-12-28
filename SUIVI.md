@@ -131,3 +131,4 @@ FINI : 65-l-annee-liturgique
 posé : 66-les-rites-les-sacramentaux-et-la-piete
 posé : 67-les-sacrements-en-general
 posé : 68-le-bapteme
+posé : 69-la-confirmation
