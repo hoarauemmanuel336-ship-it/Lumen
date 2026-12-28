@@ -94,3 +94,4 @@ posé : 36-les-processions-les-relations-et-les-personnes
 posé : 37-la-trinite-a-l-oeuvre
 posé : 38-la-creation
 posé : 39-les-anges-et-les-demons
+posé : 40-l-homme-image-de-dieu
