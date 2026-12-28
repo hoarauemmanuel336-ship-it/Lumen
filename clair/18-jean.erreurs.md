@@ -1,0 +1,1 @@
+- Cours 18/06, leçon 23 (« Marie ! » « Rabbouni ! ») : « C'est presque la première parole de Jésus dans l'évangile » ; « Que cherchez-vous ? » (Jean 1:38) est la première, sans « presque » : aucun des versets 1:1 à 1:37 ne le fait parler (vérifié dans la Chérubin). Léger.
