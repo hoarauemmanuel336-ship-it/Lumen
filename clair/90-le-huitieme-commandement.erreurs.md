@@ -1,0 +1,1 @@
+- Cours 90/01 (Vivre dans la vérité), leçon 4, partie VI « Véracité et “authenticité” », conclusion : « l'homme à l'Alliance » porte une majuscule de trop. Il s'agit de l'anneau de mariage du « Pour commencer » de la même leçon (« Un homme porte une alliance alors qu'il a quitté sa femme »). Corrigé : « l'homme à l'alliance ».
