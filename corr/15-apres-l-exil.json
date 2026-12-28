@@ -1,0 +1,290 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Prier pour les morts », l. 440",
+  "avant": "L'auteur approuve : sans l'espoir de la résurrection, {2 Maccabées 12:44|il aurait été vain et absurde de prier pour des morts}.</p>",
+  "apres": "L'auteur approuve : sans l'espoir de la résurrection, {2 Maccabées 12:44|il aurait été vain et absurde de prier pour des morts}. Judas, dit-il, songeait à la récompense réservée {2 Maccabées 12:45|à ceux qui s’endorment dans la piété}. Ces soldats avaient commis une faute grave, mais ils étaient morts en combattant pour leur Dieu : c'est pour de tels morts, ni renégats ni parfaits, que la prière a un sens.</p>",
+  "raison": "La condition qui relie le texte au purgatoire est tombée. Le lecteur apprend que les soldats portaient des objets d'idoles, puis que le purgatoire est pour ceux qui meurent dans l'amitié de Dieu : il ne peut pas comprendre comment l'un éclaire l'autre.",
+  "source": "2 Maccabées 12:45 ; 13.txt, leçon 11 (« Le commentaire de l'auteur ») et leçon 14 (« L'appui de 2 Maccabées 12 »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Prier pour les morts », l. 442",
+  "avant": "Il n'en est pas la seule preuve : l'Église la tient de la Tradition et de sa prière constante pour les défunts, et l'a définie aux conciles de Florence et de Trente.",
+  "apres": "À lui seul, il n'en est pas la preuve : l'Église la tient de la Tradition, de sa prière constante pour les défunts et d'autres passages de l'Écriture, et l'a définie aux conciles de Florence et de Trente.",
+  "raison": "« Pas la seule preuve » dit autre chose que le cours (« n'est pas, à lui seul, la preuve »), et les autres textes de l'Écriture ont disparu, ce qui laisse croire que ce verset est le seul appui biblique.",
+  "source": "13.txt, leçon 14 ; Catéchisme 1031-1032",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, à retenir, l. 374",
+  "avant": "Le roi a pu interdire la Loi parce qu'une partie du peuple l'avait déjà quittée.",
+  "apres": "Le roi a pu interdire la Loi parce qu'une partie du peuple l'avait déjà quittée, et parce que son orgueil ne supportait pas une fidélité qui échappait à son pouvoir.",
+  "raison": "La coupe a gardé la première cause et perdu la seconde : la phrase à retenir fait porter toute la persécution sur les Juifs, et le roi n'y a plus de part. Le cours donne les deux causes ensemble.",
+  "source": "12.txt, fin de la leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les combats et la fête », l. 304",
+  "avant": "le second autorise donc les Juifs à se rassembler pour défendre leur vie. Ils l'emportent, Esther obtient même un second jour de combat à Suse, la capitale, et le texte compte des dizaines de milliers de morts.",
+  "apres": "le second autorise donc les Juifs à se rassembler pour défendre leur vie, et il reprend les termes du premier jusqu'aux plus durs, ceux qui visent les enfants et les femmes. Ils l'emportent, Esther obtient même un second jour de combat à Suse, la capitale, ce que le récit ne commente pas, et le texte compte des dizaines de milliers de morts.",
+  "raison": "Le lecteur qui ouvre Esther 8:11 y lit « avec ses enfants et ses femmes ». Le cours le dit franchement et l'explique par le miroir des deux décrets ; l'abrégé le taisait. Il manquait aussi que le récit n'approuve pas forcément la demande du second jour.",
+  "source": "Esther 3:13 ; 8:11 ; 9:13 ; 11.txt, leçon 12 (« Un décret contre un décret », « Le treize Adar »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des renversements, l. 297",
+  "avant": "<td>Un décret permet de tuer les Juifs.</td>",
+  "apres": "<td>Un décret ordonne de tuer tous les Juifs.</td>",
+  "raison": "Le premier décret ne permet pas, il ordonne : la différence entre les deux décrets tient justement là.",
+  "source": "Esther 3:13 (« ordonnant de détruire, d'égorger et d'exterminer tous les Juifs »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3, l. 329",
+  "avant": "Il faut reconnaître que ces combats sont durs, et que le livre s'en réjouit.",
+  "apres": "Il faut reconnaître que ces combats sont durs, et que le récit ne les juge pas.",
+  "raison": "La joie du livre porte sur le repos retrouvé (9:16-18 et 9:22), non sur les combats ; la suite du corrigé le dit et se trouvait contredite.",
+  "source": "Esther 9:17-18 et 9:22 ; 11.txt, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Deux formes d'un même livre », l. 281",
+  "avant": "ajoute six passages, dont les prières de Mardochée et d'Esther. Dieu y est nommé et prié.",
+  "apres": "ajoute six passages, les additions grecques, dont les prières de Mardochée et d'Esther. Dieu y est nommé et prié. Dans la Bible du site, ces passages sont à leur place dans le récit, et leurs versets portent des lettres ; d'autres Bibles les rangent à la fin.",
+  "raison": "Oui, la place des passages grecs demande une phrase : le lecteur qui touche Esther 4:17 tombe sur un verset suivi de 17a, 17b, 17c…, et celui qui prend une autre Bible peut chercher la prière d'Esther au chapitre 14. Le mot clé « Additions grecques » n'était d'ailleurs employé nulle part dans la leçon.",
+  "source": "11.txt, leçon 1 (« Pourquoi des chapitres 11 à 16 ? ») ; Chérubin, Esther 4:17",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, tableau des deux livres, l. 426",
+  "avant": "<tr><td>Ton</td><td>Sobre ; Dieu agit sans éclat.</td>",
+  "apres": "<tr><td>Mort d'Antiochus IV</td><td>Racontée après la purification du Temple.</td><td>Racontée avant : le persécuteur est châtié d'abord. Les deux faits eurent lieu presque en même temps, à la fin de 164.</td></tr>\n<tr><td>Ton</td><td>Sobre ; Dieu agit sans éclat.</td>",
+  "raison": "Oui, l'ordre de la mort d'Antiochus demande un mot : c'est l'écart le plus visible entre les deux livres, et l'abrégé ne disait nulle part que le persécuteur meurt. Une ligne de tableau suffit.",
+  "source": "1 Maccabées 4 et 6 ; 2 Maccabées 9-10 ; 13.txt, leçon 2 ; 12.txt, leçon 14",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La nuit dans la tente », l. 226",
+  "avant": "Holopherne est séduit, et ses paroles à double sens le trompent. Elle garde pourtant",
+  "apres": "Holopherne est séduit. Elle lui ment, souvent par des paroles à double sens. Elle garde pourtant",
+  "raison": "Judith ment bel et bien (10:12-13 ; 11:5-19), et le cours le dit sans détour. L'abrégé adoucissait, si bien que le « mensonge » dont parle saint Thomas plus bas n'avait pas été raconté. « Ses paroles » pouvait aussi se lire de celles d'Holopherne.",
+  "source": "Judith 10:12-13 ; 11:5-13 ; 10.txt, leçon 10 (« La ruse de Judith en question »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Comment juger Judith ? », l. 229",
+  "avant": "<p>Elle a trompé et elle a tué.",
+  "apres": "<p>Elle a menti et elle a tué.",
+  "raison": "Même raison : le mot juste, celui du cours et de saint Thomas.",
+  "source": "10.txt, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Comment juger Judith ? », l. 232",
+  "avant": "Le mensonge reste contraire à la vérité (<i>Catéchisme</i>, n. 2482 à 2486).",
+  "apres": "Le mensonge reste toujours une faute (<i>Catéchisme</i>, n. 2482 à 2486).",
+  "raison": "« Contraire à la vérité » est une évidence, et le « toujours » du cours est tombé : c'est lui qui répond à la question du lecteur (pouvait-elle mentir pour sauver sa ville ?).",
+  "source": "10.txt, leçon 10 (« le mensonge est toujours une faute ») ; Catéchisme 2485",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Une ville à bout », l. 219",
+  "avant": "<p>Holopherne, le général du roi, assiège Béthulie,",
+  "apres": "<p>Les autres peuples se sont soumis, Israël seul refuse. Holopherne, le général du roi, assiège Béthulie,",
+  "raison": "Transition perdue : on ne savait plus pourquoi Holopherne s'en prend à cette ville, et L'essentiel affirme qu'« Israël refuse de se soumettre » sans que la leçon l'ait dit.",
+  "source": "Judith 3-4 ; 10.txt, leçon 5 ; diagramme (« Seul Israël refuse de se soumettre »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les femmes renvoyées », l. 86",
+  "avant": "Un laïc propose de renvoyer ces femmes avec leurs enfants, et l'assemblée accepte.",
+  "apres": "Un laïc propose de renvoyer ces femmes avec leurs enfants. Esdras demande au peuple de se séparer d'elles, et l'assemblée accepte.",
+  "raison": "La coupe efface la part d'Esdras, que le lecteur découvre dès qu'il ouvre le chapitre : c'est lui qui fait jurer les chefs et qui donne l'ordre.",
+  "source": "Esdras 10:5 et 10:10-12 ; 08.txt, leçon 9 (« La décision »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les femmes renvoyées », l. 87",
+  "avant": "l'origine n'est pas en cause, puisqu'elle accueille ceux qui quittent les idoles.",
+  "apres": "l'origine n'est pas en cause, puisqu'elle accueille ceux qui quittent les idoles. La {Esdras 9:2|descendance sainte} dont parlent les chefs est le reste du peuple que Dieu a mis à part après l'exil : sa sainteté vient de cet appel, et non du sang.",
+  "raison": "L'affirmation paraît démentie par la page elle-même, où les chefs se plaignent que « la descendance sainte s'est mêlée aux peuples des pays ». C'est l'objection la plus forte, et le cours y répond en deux phrases.",
+  "source": "Esdras 9:2 ; Isaïe 6:13 ; 08.txt, leçon 9 (« L'annonce faite à Esdras »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2, l. 114",
+  "avant": "saint Paul demande de ne pas renvoyer un conjoint non croyant.",
+  "apres": "saint Paul demande de ne pas renvoyer un conjoint non croyant qui consent à rester.",
+  "raison": "La condition posée par saint Paul, présente dans la leçon, manque dans le corrigé.",
+  "source": "1 Corinthiens 7:12-15",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3, l. 397",
+  "avant": "Elle admet qu'un peuple attaqué se défende, à des conditions strictes,",
+  "apres": "Elle admet qu'un peuple injustement attaqué se défende, à des conditions strictes,",
+  "raison": "Condition perdue entre la leçon et le corrigé.",
+  "source": "12.txt, leçon 6 ; Catéchisme 2265 et 2309",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le zèle de Mattathias », l. 357",
+  "avant": "<p>À Modîn, un officier du roi",
+  "apres": "<p>Au village de Modîn, un officier du roi",
+  "raison": "Nom de lieu employé sans être présenté.",
+  "source": "12.txt, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, « La Dédicace et le prophète attendu », l. 501",
+  "avant": "Jésus, fils de David, répond aussi à cette attente, et il écarte le rêve d'un nouveau Judas Maccabée qui chasserait les Romains.",
+  "apres": "D'autres Juifs, pourtant, attendaient ce roi. Jésus, fils de David, répond aussi à leur attente, mais il écarte le rêve d'un nouveau Judas Maccabée qui chasserait les Romains.",
+  "raison": "Maillon perdu dans la coupe : la phrase d'avant dit que le livre ne parle pas du Messie, si bien que « cette attente » ne renvoie à rien.",
+  "source": "12.txt, leçon 16 (« Un livre sans Messie fils de David »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, question de départ, l. 492",
+  "avant": "La liturgie reprend alors pour elle les louanges reçues par Judith.",
+  "apres": "Des chants anciens de cette fête reprennent pour elle les louanges reçues par Judith.",
+  "raison": "Il s'agit du graduel grégorien et des antiennes des vêpres. Le lecteur qui va à la messe ce jour-là n'entendra pas forcément ces paroles.",
+  "source": "10.txt, leçon 15 (« Les paroles de Judith dans la liturgie »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le voyage de Tobie », l. 158",
+  "avant": "La nuit des noces, le démon est chassé, et les époux prient avant de s'unir :",
+  "apres": "La nuit des noces, Tobie brûle le cœur et le foie, et le démon s'enfuit. Les époux prient avant de s'unir :",
+  "raison": "Fil laissé pendant : on garde le cœur et le foie du poisson, puis il n'en est plus question, alors que la question « Le poisson est-il un remède magique ? » parle de « ces remèdes » au pluriel.",
+  "source": "Tobie 6:8 et 8:2-3 ; 09.txt, leçon 10",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le voyage de Tobie », l. 159",
+  "avant": "C'est lui qui présentait à Dieu leurs prières.",
+  "apres": "C'est lui qui présentait à Dieu leurs prières et les œuvres de Tobit.",
+  "raison": "L'essentiel et le corrigé 3 s'appuient sur ce point, que la leçon ne disait plus.",
+  "source": "Tobie 12:12 ; 09.txt, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel, l. 174",
+  "avant": "et ses aumônes montaient devant Dieu avec sa prière.",
+  "apres": "et l'ange présentait ses œuvres à Dieu avec sa prière.",
+  "raison": "Dans la Chérubin, l'ange parle de la prière et de l'ensevelissement des morts, non des aumônes.",
+  "source": "Tobie 12:12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3, l. 191",
+  "avant": "Elle dit aussi que ses aumônes n'ont pas été perdues : l'ange les présentait à Dieu avec sa prière.",
+  "apres": "Elle dit aussi que ses bonnes œuvres n'ont pas été perdues : l'ange les présentait à Dieu avec sa prière.",
+  "raison": "Même raison.",
+  "source": "Tobie 12:12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, question de départ, l. 137",
+  "avant": "Ses voisins se moquent de lui, et sa femme lui demande à quoi ont servi ses bonnes œuvres.",
+  "apres": "Ses voisins se moquaient déjà de lui, et sa femme lui demande à quoi ont servi ses bonnes œuvres.",
+  "raison": "Les voisins se moquent de lui parce qu'il recommence à ensevelir les morts, avant qu'il soit aveugle.",
+  "source": "Tobie 2:8 et 2:14",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Quel livre avons-nous en main ? », l. 141",
+  "avant": "<p>C'est le cas de Tobie, de Judith, des deux livres des Maccabées et des passages grecs d'Esther. Le concile de Trente, en 1546, a défini la liste des livres saints en les y comptant.",
+  "apres": "<p>C'est le cas, dans ce cours, de Tobie, de Judith, des deux livres des Maccabées et des passages grecs d'Esther. L'Église les lit depuis les premiers siècles, et le concile de Trente, en 1546, a défini la liste des livres saints en les y comptant.",
+  "raison": "La liste paraissait fermée (il y a aussi la Sagesse, l'Ecclésiastique, Baruch et des passages de Daniel). Et avec la seule date de 1546, un novice conclut que l'Église les a ajoutés contre les protestants.",
+  "source": "09.txt, leçon 1 (« Un livre reçu par l'Église ») ; Catéchisme 120",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "livre de Tobie, étape « Tobie 12, Je suis Raphaël »",
+  "avant": "<span class=\"tb-n\">« Je suis Raphaël »</span><span class=\"tb-l\">la prière, le jeûne et l’aumône</span>",
+  "apres": "<span class=\"tb-n\">« Je suis Raphaël »</span><span class=\"tb-l\">la prière et l’aumône</span>",
+  "raison": "L'ange ne parle pas du jeûne dans la forme longue que suit la Chérubin ; l'explication dépliée sous l'étape ne le nomme pas non plus.",
+  "source": "Tobie 12:8 ; 09.txt, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 11 (Esther), leçon 2, « La date du texte hébreu »",
+  "avant": "Le deuxième livre des Maccabées, écrit vers 124 avant Jésus-Christ, raconte que",
+  "apres": "Le deuxième livre des Maccabées, écrit sans doute à la fin du IIe siècle avant Jésus-Christ, raconte que",
+  "raison": "124 est la date de la première lettre placée en tête du livre, non celle du livre, que le cours 13 place entre 124 et 63.",
+  "source": "2 Maccabées 1:9 ; 13.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 11 (Esther), leçon 2, exercice « Une frise à compléter », énoncé",
+  "avant": "479-478 ; 474 ; vers 124. Événements :",
+  "apres": "479-478 ; 474 ; fin du IIe siècle. Événements :",
+  "raison": "Même erreur, non relevée par le rédacteur.",
+  "source": "13.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 11 (Esther), leçon 2, exercice « Une frise à compléter », corrigé",
+  "avant": "Vers 124 : le deuxième livre des Maccabées mentionne « le jour de Mardochée ».",
+  "apres": "Fin du IIe siècle, sans doute : la rédaction du deuxième livre des Maccabées, qui mentionne « le jour de Mardochée ».",
+  "raison": "Même erreur.",
+  "source": "13.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 11 (Esther), leçon 2, exercice sur la date, corrigé, 1er paragraphe",
+  "avant": "Le deuxième livre des Maccabées, écrit vers 124 avant Jésus-Christ, mentionne",
+  "apres": "Le deuxième livre des Maccabées, écrit sans doute à la fin du IIe siècle avant Jésus-Christ, mentionne",
+  "raison": "Même erreur.",
+  "source": "13.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 11 (Esther), leçon 2, exercice sur la date, corrigé, 2e paragraphe",
+  "avant": "était connue en Judée vers 124 avant Jésus-Christ, que le texte hébreu",
+  "apres": "était connue des Juifs quand le deuxième livre des Maccabées fut écrit, que le texte hébreu",
+  "raison": "Même erreur, aggravée ici par « Est assuré » : ce qui est assuré est que la fête était connue quand le livre fut écrit.",
+  "source": "2 Maccabées 15:36 ; 13.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 13 (2 Maccabées), leçon 14, frise « Une pratique continue de l'Église »",
+  "avant": "<repere titre=\"Vers 167-161 av. J.-C.\">Judas fait offrir",
+  "apres": "<repere titre=\"Vers 163 av. J.-C.\">Judas fait offrir",
+  "raison": "Imprécision : 167 est antérieur à la révolte. L'épisode suit la purification du Temple (164) et précède la campagne de l'an 149 des Séleucides.",
+  "source": "2 Maccabées 10:1-8 ; 12:38-46 ; 13:1",
+  "gravite": "léger"
+ }
+]
