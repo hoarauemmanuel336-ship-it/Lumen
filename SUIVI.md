@@ -161,7 +161,6 @@ FINI : 97-de-saint-ignace-au-xxe-siecle
 FINI : 101-la-mission
 FINI : 103-l-oecumenisme
 À DÉCIDER : cours 99/7 leçon 9, phrase « Si un enfant révèle une violence… » (relecture-99, partie 3) ; note « Un chemin d'espérance » (Nostra aetate, 16 sept. 2026) absente des cours 104 ; rapport du 30 sept. 2026 sur le Code
-posé : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
 FINI : 77-la-fin-des-temps
 FINI : 80-la-loi
 FINI : 94-la-priere
@@ -182,3 +181,4 @@ FINI : 82-les-vertus-theologales
 FINI : 91-les-principes-de-la-doctrine-sociale
 FINI : 92-les-grands-textes-de-la-doctrine-sociale
 FINI : 93-la-famille-le-travail-l-economie-et-les-ideologies
+FINI : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
