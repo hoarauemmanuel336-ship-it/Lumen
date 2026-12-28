@@ -59,227 +59,227 @@ Une case se coche quand l'abrégé est relu, passé par humaniser et en ligne.
 
 ### La Révélation et sa transmission (5)
 
-- [ ] 01.1 La Révélation
-- [ ] 02.1 La transmission de la Révélation
-- [ ] 03.1 L’autorité de l’enseignement
-- [ ] 04.1 La foi
-- [ ] 05.1 Les Symboles de foi
+- [x] 01.1 La Révélation
+- [x] 02.1 La transmission de la Révélation
+- [x] 03.1 L’autorité de l’enseignement
+- [x] 04.1 La foi
+- [x] 05.1 Les Symboles de foi
 
 ### La philosophie au service de la foi (8)
 
-- [ ] 06.1 La connaissance
-- [ ] 06.2 La logique
-- [ ] 07.1 L’être et ses principes
-- [ ] 08.1 La personne humaine
-- [ ] 09.1 Dieu connu par la raison
-- [ ] 10.1 L’Antiquité, de Socrate à Plotin
-- [ ] 10.2 Le Moyen Âge, des Pères à Ockham
-- [ ] 10.3 Les Temps modernes, de la seconde scolastique au personnalisme
+- [x] 06.1 La connaissance
+- [x] 06.2 La logique
+- [x] 07.1 L’être et ses principes
+- [x] 08.1 La personne humaine
+- [x] 09.1 Dieu connu par la raison
+- [x] 10.1 L’Antiquité, de Socrate à Plotin
+- [x] 10.2 Le Moyen Âge, des Pères à Ockham
+- [x] 10.3 Les Temps modernes, de la seconde scolastique au personnalisme
 
 ### L’Écriture sainte (38)
 
-- [ ] 11.1 L’inspiration, la vérité et le canon
-- [ ] 11.2 Le texte, les langues et les versions
-- [ ] 12.1 Interpréter l’Écriture
-- [ ] 13.1 Des patriarches à la monarchie unie
-- [ ] 13.2 Des deux royaumes au temps de Jésus
-- [ ] 14.1 La Genèse
-- [ ] 14.2 De l’Exode au Deutéronome, avec la formation du Pentateuque
-- [ ] 15.1 La conquête et les Juges
-- [ ] 15.2 La royauté
-- [ ] 15.3 Après l’exil
-- [ ] 16.1 Les Psaumes
-- [ ] 16.2 Les livres de sagesse
-- [ ] 17.1 Le prophétisme
-- [ ] 17.2 Isaïe
-- [ ] 17.3 Jérémie, les Lamentations et Baruch
-- [ ] 17.4 Ézéchiel
-- [ ] 17.5 Daniel
-- [ ] 17.6 Les petits prophètes du temps assyrien
-- [ ] 17.7 Ceux du temps babylonien
-- [ ] 17.8 Ceux d’après l’exil
-- [ ] 18.1 La formation et l’historicité des Évangiles
-- [ ] 18.2 Matthieu
-- [ ] 18.3 Marc
-- [ ] 18.4 Luc
-- [ ] 18.5 Jean
-- [ ] 19.1 Les Actes
-- [ ] 19.2 La vie et les voyages de Paul
-- [ ] 19.3 Romains et Galates
-- [ ] 19.4 Les épîtres aux Corinthiens
-- [ ] 19.5 Les lettres de captivité
-- [ ] 19.6 Les Thessaloniciens et les pastorales
-- [ ] 19.7 La théologie de Paul
-- [ ] 20.1 Hébreux
-- [ ] 20.2 Les épîtres catholiques
-- [ ] 20.3 L’Apocalypse
-- [ ] 21.1 Le dessein de Dieu
-- [ ] 21.2 Le culte
-- [ ] 21.3 La Parole et l’unité des deux Testaments
+- [x] 11.1 L’inspiration, la vérité et le canon
+- [x] 11.2 Le texte, les langues et les versions
+- [x] 12.1 Interpréter l’Écriture
+- [x] 13.1 Des patriarches à la monarchie unie
+- [x] 13.2 Des deux royaumes au temps de Jésus
+- [x] 14.1 La Genèse
+- [x] 14.2 De l’Exode au Deutéronome, avec la formation du Pentateuque
+- [x] 15.1 La conquête et les Juges
+- [x] 15.2 La royauté
+- [x] 15.3 Après l’exil
+- [x] 16.1 Les Psaumes
+- [x] 16.2 Les livres de sagesse
+- [x] 17.1 Le prophétisme
+- [x] 17.2 Isaïe
+- [x] 17.3 Jérémie, les Lamentations et Baruch
+- [x] 17.4 Ézéchiel
+- [x] 17.5 Daniel
+- [x] 17.6 Les petits prophètes du temps assyrien
+- [x] 17.7 Ceux du temps babylonien
+- [x] 17.8 Ceux d’après l’exil
+- [x] 18.1 La formation et l’historicité des Évangiles
+- [x] 18.2 Matthieu
+- [x] 18.3 Marc
+- [x] 18.4 Luc
+- [x] 18.5 Jean
+- [x] 19.1 Les Actes
+- [x] 19.2 La vie et les voyages de Paul
+- [x] 19.3 Romains et Galates
+- [x] 19.4 Les épîtres aux Corinthiens
+- [x] 19.5 Les lettres de captivité
+- [x] 19.6 Les Thessaloniciens et les pastorales
+- [x] 19.7 La théologie de Paul
+- [x] 20.1 Hébreux
+- [x] 20.2 Les épîtres catholiques
+- [x] 20.3 L’Apocalypse
+- [x] 21.1 Le dessein de Dieu
+- [x] 21.2 Le culte
+- [x] 21.3 La Parole et l’unité des deux Testaments
 
 ### Les Pères de l’Église (12)
 
-- [ ] 22.1 La patristique
-- [ ] 23.1 Les Pères apostoliques, de la Didachè à la Lettre à Diognète
-- [ ] 23.2 Les apologistes et la gnose
-- [ ] 23.3 L’Afrique et Alexandrie
-- [ ] 24.1 Athanase, Eusèbe, Cyrille de Jérusalem et Éphrem
-- [ ] 24.2 Les Cappadociens
-- [ ] 24.3 Jean Chrysostome et Cyrille d’Alexandrie
-- [ ] 24.4 Le Pseudo-Denys, Maxime le Confesseur et Jean Damascène
-- [ ] 25.1 Hilaire, Ambroise, Jérôme, Léon le Grand et Pierre Chrysologue
-- [ ] 25.2 Boèce, Cassiodore, Grégoire le Grand, Isidore et Bède
-- [ ] 26.1 La vie, les Confessions et le philosophe
-- [ ] 26.2 Les combats et les grandes œuvres
+- [x] 22.1 La patristique
+- [x] 23.1 Les Pères apostoliques, de la Didachè à la Lettre à Diognète
+- [x] 23.2 Les apologistes et la gnose
+- [x] 23.3 L’Afrique et Alexandrie
+- [x] 24.1 Athanase, Eusèbe, Cyrille de Jérusalem et Éphrem
+- [x] 24.2 Les Cappadociens
+- [x] 24.3 Jean Chrysostome et Cyrille d’Alexandrie
+- [x] 24.4 Le Pseudo-Denys, Maxime le Confesseur et Jean Damascène
+- [x] 25.1 Hilaire, Ambroise, Jérôme, Léon le Grand et Pierre Chrysologue
+- [x] 25.2 Boèce, Cassiodore, Grégoire le Grand, Isidore et Bède
+- [x] 26.1 La vie, les Confessions et le philosophe
+- [x] 26.2 Les combats et les grandes œuvres
 
 ### L’histoire de l’Église (15)
 
-- [ ] 27.1 De la communauté de Jérusalem aux martyrs
-- [ ] 27.2 L’Empire chrétien et la naissance du monachisme
-- [ ] 28.1 De Nicée I à Chalcédoine
-- [ ] 28.2 De Constantinople II à Nicée II
-- [ ] 29.1 La conversion des peuples et l’islam
-- [ ] 29.2 La papauté, les Carolingiens, Cluny et le schisme de 1054
-- [ ] 30.1 La papauté, les croisades et les conciles du Latran, de Lyon et de Vienne
-- [ ] 30.2 Le renouveau religieux
-- [ ] 30.3 La crise
-- [ ] 31.1 Les Réformes protestantes
-- [ ] 31.2 Trente et la Réforme catholique
-- [ ] 32.1 Les missions, la querelle des rites, le jansénisme et le gallicanisme
-- [ ] 32.2 Des Lumières à Vatican I
-- [ ] 33.1 De Léon XIII à Pie XII
-- [ ] 33.2 Vatican II et après
+- [x] 27.1 De la communauté de Jérusalem aux martyrs
+- [x] 27.2 L’Empire chrétien et la naissance du monachisme
+- [x] 28.1 De Nicée I à Chalcédoine
+- [x] 28.2 De Constantinople II à Nicée II
+- [x] 29.1 La conversion des peuples et l’islam
+- [x] 29.2 La papauté, les Carolingiens, Cluny et le schisme de 1054
+- [x] 30.1 La papauté, les croisades et les conciles du Latran, de Lyon et de Vienne
+- [x] 30.2 Le renouveau religieux
+- [x] 30.3 La crise
+- [x] 31.1 Les Réformes protestantes
+- [x] 31.2 Trente et la Réforme catholique
+- [x] 32.1 Les missions, la querelle des rites, le jansénisme et le gallicanisme
+- [x] 32.2 Des Lumières à Vatican I
+- [x] 33.1 De Léon XIII à Pie XII
+- [x] 33.2 Vatican II et après
 
 ### Dieu un et trine (5)
 
-- [ ] 34.1 Le Dieu unique
-- [ ] 35.1 La Trinité révélée
-- [ ] 36.1 L’histoire du dogme, son vocabulaire, le Filioque et les erreurs
-- [ ] 36.2 Les processions, les relations et les Personnes
-- [ ] 37.1 La Trinité à l’œuvre
+- [x] 34.1 Le Dieu unique
+- [x] 35.1 La Trinité révélée
+- [x] 36.1 L’histoire du dogme, son vocabulaire, le Filioque et les erreurs
+- [x] 36.2 Les processions, les relations et les Personnes
+- [x] 37.1 La Trinité à l’œuvre
 
 ### La création et l’homme (5)
 
-- [ ] 38.1 La création
-- [ ] 39.1 Les anges et les démons
-- [ ] 40.1 L’homme, image de Dieu
-- [ ] 41.1 Le péché originel
-- [ ] 42.1 Le mystère du mal
+- [x] 38.1 La création
+- [x] 39.1 Les anges et les démons
+- [x] 40.1 L’homme, image de Dieu
+- [x] 41.1 Le péché originel
+- [x] 42.1 Le mystère du mal
 
 ### Jésus-Christ (11)
 
-- [ ] 43.1 Jésus dans l’histoire et ses titres
-- [ ] 44.1 L’Incarnation
-- [ ] 45.1 Le dogme christologique
-- [ ] 46.1 Les mystères de l’enfance et de la vie cachée
-- [ ] 47.1 Les débuts et le Royaume
-- [ ] 47.2 Les paraboles et les miracles
-- [ ] 47.3 Les disciples et la montée vers Jérusalem
-- [ ] 48.1 La Passion
-- [ ] 49.1 Le sacrifice de la Croix et le salut
-- [ ] 49.2 Le triple office du Christ et notre participation à la Croix
-- [ ] 50.1 La Résurrection et la gloire
+- [x] 43.1 Jésus dans l’histoire et ses titres
+- [x] 44.1 L’Incarnation
+- [x] 45.1 Le dogme christologique
+- [x] 46.1 Les mystères de l’enfance et de la vie cachée
+- [x] 47.1 Les débuts et le Royaume
+- [x] 47.2 Les paraboles et les miracles
+- [x] 47.3 Les disciples et la montée vers Jérusalem
+- [x] 48.1 La Passion
+- [x] 49.1 Le sacrifice de la Croix et le salut
+- [x] 49.2 Le triple office du Christ et notre participation à la Croix
+- [x] 50.1 La Résurrection et la gloire
 
 ### L’Esprit Saint et la grâce (5)
 
-- [ ] 51.1 L’Esprit dans l’histoire du salut
-- [ ] 51.2 Les dons, les fruits et les charismes
-- [ ] 52.1 Ce qu’est la grâce et ses formes
-- [ ] 52.2 Les grandes controverses
-- [ ] 53.1 La justification et le mérite
+- [x] 51.1 L’Esprit dans l’histoire du salut
+- [x] 51.2 Les dons, les fruits et les charismes
+- [x] 52.1 Ce qu’est la grâce et ses formes
+- [x] 52.2 Les grandes controverses
+- [x] 53.1 La justification et le mérite
 
 ### L’Église et la Vierge Marie (9)
 
-- [ ] 54.1 Le mystère de l’Église
-- [ ] 55.1 Les notes de l’Église
-- [ ] 56.1 La constitution hiérarchique de l’Église
-- [ ] 57.1 Laïcs et vie consacrée
-- [ ] 58.1 L’Église et le salut
-- [ ] 59.1 La communion des saints et le culte des saints
-- [ ] 60.1 Marie, Mère de Dieu
-- [ ] 61.1 Immaculée Conception et Assomption
-- [ ] 62.1 Marie dans l’Église
+- [x] 54.1 Le mystère de l’Église
+- [x] 55.1 Les notes de l’Église
+- [x] 56.1 La constitution hiérarchique de l’Église
+- [x] 57.1 Laïcs et vie consacrée
+- [x] 58.1 L’Église et le salut
+- [x] 59.1 La communion des saints et le culte des saints
+- [x] 60.1 Marie, Mère de Dieu
+- [x] 61.1 Immaculée Conception et Assomption
+- [x] 62.1 Marie dans l’Église
 
 ### Les fins dernières (3)
 
-- [ ] 63.1 La mort et le jugement particulier
-- [ ] 64.1 Le ciel, le purgatoire et l’enfer
-- [ ] 65.1 La fin des temps
+- [x] 63.1 La mort et le jugement particulier
+- [x] 64.1 Le ciel, le purgatoire et l’enfer
+- [x] 65.1 La fin des temps
 
 ### La liturgie et les sacrements (15)
 
-- [ ] 66.1 Le mystère célébré
-- [ ] 66.2 Les signes de la célébration
-- [ ] 67.1 La messe
-- [ ] 68.1 L’année liturgique
-- [ ] 68.2 La Semaine sainte et le Triduum pascal
-- [ ] 68.3 La Liturgie des Heures
-- [ ] 69.1 Les rites, les sacramentaux et la piété
-- [ ] 70.1 Les sacrements en général
-- [ ] 71.1 Le baptême
-- [ ] 72.1 La confirmation
-- [ ] 73.1 L’eucharistie
-- [ ] 74.1 La pénitence
-- [ ] 75.1 L’onction des malades
-- [ ] 76.1 L’ordre
-- [ ] 77.1 Le mariage
+- [x] 66.1 Le mystère célébré
+- [x] 66.2 Les signes de la célébration
+- [x] 67.1 La messe
+- [x] 68.1 L’année liturgique
+- [x] 68.2 La Semaine sainte et le Triduum pascal
+- [x] 68.3 La Liturgie des Heures
+- [x] 69.1 Les rites, les sacramentaux et la piété
+- [x] 70.1 Les sacrements en général
+- [x] 71.1 Le baptême
+- [x] 72.1 La confirmation
+- [x] 73.1 L’eucharistie
+- [x] 74.1 La pénitence
+- [x] 75.1 L’onction des malades
+- [x] 76.1 L’ordre
+- [x] 77.1 Le mariage
 
 ### La morale fondamentale (7)
 
-- [ ] 78.1 La fin de l’homme
-- [ ] 79.1 L’acte moral
-- [ ] 80.1 La loi
-- [ ] 81.1 La conscience
-- [ ] 82.1 Les vertus cardinales et leurs annexes
-- [ ] 82.2 Les vertus théologales
-- [ ] 83.1 Le péché
+- [x] 78.1 La fin de l’homme
+- [x] 79.1 L’acte moral
+- [x] 80.1 La loi
+- [x] 81.1 La conscience
+- [x] 82.1 Les vertus cardinales et leurs annexes
+- [x] 82.2 Les vertus théologales
+- [x] 83.1 Le péché
 
 ### La morale appliquée (7)
 
-- [ ] 84.1 Le Décalogue et les commandements envers Dieu
-- [ ] 85.1 Le quatrième commandement
-- [ ] 86.1 Le cinquième commandement : la vie humaine
-- [ ] 87.1 La bioéthique
-- [ ] 88.1 Les sixième et neuvième commandements
-- [ ] 89.1 Les septième et dixième commandements
-- [ ] 90.1 Le huitième commandement
+- [x] 84.1 Le Décalogue et les commandements envers Dieu
+- [x] 85.1 Le quatrième commandement
+- [x] 86.1 Le cinquième commandement : la vie humaine
+- [x] 87.1 La bioéthique
+- [x] 88.1 Les sixième et neuvième commandements
+- [x] 89.1 Les septième et dixième commandements
+- [x] 90.1 Le huitième commandement
 
 ### La doctrine sociale de l’Église (4)
 
-- [ ] 91.1 Les principes de la doctrine sociale
-- [ ] 92.1 Les grands textes de la doctrine sociale
-- [ ] 93.1 La famille, le travail, l’économie et les idéologies
-- [ ] 93.2 La communauté politique, la liberté religieuse, la culture, la communauté internationale, les migrations, l’écologie et la paix
+- [x] 91.1 Les principes de la doctrine sociale
+- [x] 92.1 Les grands textes de la doctrine sociale
+- [x] 93.1 La famille, le travail, l’économie et les idéologies
+- [x] 93.2 La communauté politique, la liberté religieuse, la culture, la communauté internationale, les migrations, l’écologie et la paix
 
 ### La vie spirituelle (6)
 
-- [ ] 94.1 La prière
-- [ ] 95.1 L’ascèse et le combat spirituel
-- [ ] 96.1 Les étapes de la vie spirituelle
-- [ ] 97.1 Le désert, l’Orient et saint Benoît
-- [ ] 97.2 Le Moyen Âge
-- [ ] 97.3 De saint Ignace au XXe siècle
+- [x] 94.1 La prière
+- [x] 95.1 L’ascèse et le combat spirituel
+- [x] 96.1 Les étapes de la vie spirituelle
+- [x] 97.1 Le désert, l’Orient et saint Benoît
+- [x] 97.2 Le Moyen Âge
+- [x] 97.3 De saint Ignace au XXe siècle
 
 ### La vie de l’Église (5)
 
-- [ ] 98.1 Le droit, ses codes, les fidèles et la structure de l’Église
-- [ ] 98.2 Les sacrements, le mariage, les sanctions et les procès
-- [ ] 99.1 La catéchèse
-- [ ] 100.1 La théologie pastorale
-- [ ] 101.1 La mission
+- [x] 98.1 Le droit, ses codes, les fidèles et la structure de l’Église
+- [x] 98.2 Les sacrements, le mariage, les sanctions et les procès
+- [x] 99.1 La catéchèse
+- [x] 100.1 La théologie pastorale
+- [x] 101.1 La mission
 
 ### Dialogue et synthèse (13)
 
-- [ ] 102.1 L’apologétique
-- [ ] 103.1 L’œcuménisme
-- [ ] 104.1 Le dialogue interreligieux
-- [ ] 104.2 Les Témoins de Jéhovah
-- [ ] 104.3 L’hindouisme réunionnais
-- [ ] 105.1 La controverse
-- [ ] 105.2 Face aux orthodoxes
-- [ ] 105.3 Face aux protestants
-- [ ] 105.4 Face à l’islam
-- [ ] 105.5 Face à l’hindouisme
-- [ ] 105.6 Face aux Témoins de Jéhovah
-- [ ] 105.7 Face à l’athéisme
-- [ ] 106.1 La synthèse
+- [x] 102.1 L’apologétique
+- [x] 103.1 L’œcuménisme
+- [x] 104.1 Le dialogue interreligieux
+- [x] 104.2 Les Témoins de Jéhovah
+- [x] 104.3 L’hindouisme réunionnais
+- [x] 105.1 La controverse
+- [x] 105.2 Face aux orthodoxes
+- [x] 105.3 Face aux protestants
+- [x] 105.4 Face à l’islam
+- [x] 105.5 Face à l’hindouisme
+- [x] 105.6 Face aux Témoins de Jéhovah
+- [x] 105.7 Face à l’athéisme
+- [x] 106.1 La synthèse
