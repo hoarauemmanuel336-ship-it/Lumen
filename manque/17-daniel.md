@@ -27,3 +27,9 @@
 - Porphyre, la Prière de Nabonide, Gubaru : débats d'historiens.
 - Les jeux de mots grecs de Suzanne, les 1 290 et 1 335 jours : points rares.
 - Hénoch et Esdras : nommés par leur contenu seulement.
+
+## Relecture
+Lue en entier avec le diagramme et le plan ; faits, dates, numéros du Catéchisme et noms comparés au cours 17/09 ; points de `17-daniel.relire.txt` vérifiés (encadré de Suzanne : Daniel 13:57 le porte bien). Aucune erreur de `corrections-par-cours/17.txt` n'est revenue. Aucune faute de sens trouvée. Ajouté :
+- Leçon 4 : la peine des faux témoins de Suzanne, que le récit laissait sans suite.
+- Leçon 6 : Jésus reprend « l'abomination de la désolation » pour la ruine du Temple (Matthieu 24:15), avec un mot clé ; le livre scellé (Daniel 12:4-10) et l'Apocalypse qui fait l'inverse, au diagramme et absents.
+À trancher : rien.

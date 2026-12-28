@@ -20,3 +20,15 @@
 - L'attribution des trois péchés aux trois Personnes, les sens d'« irrémissible », le n. 46 de Dominum et vivificantem commenté.
 - Les encycliques sociales article par article, Jaspers, la vigne de Naboth, l'histoire de Medellín et de Boff.
 - La vie de sainte Faustine, l'interdiction de 1959, l'histoire des jubilés, Marcion.
+
+## Relecture
+Aucune des erreurs corrigées dans les cours n'était revenue (le « peut-être » de Pie XII y est partout). Citations et versets comparés.
+Corrigé :
+- Leçon 3 : « on n'est pas à moitié mort » était donné comme une parole de Jean-Paul II ; c'est l'image du cours. Sa vraie raison est rétablie : des degrés parmi les fautes graves, mais pas de voie intermédiaire entre la vie et la mort (3.11).
+- Leçon 3 : Luther et Calvin, « tant qu'il croit », sans quoi leur position était tronquée (3.10).
+- Leçon 2 : ce qui vient de saint Grégoire (moins de faute, plus de honte) est séparé des raisons de saint Thomas (2.3).
+- Leçon 2, exercice 2 b : le mot « calomnie », que la leçon enseigne et que la question demandait, manquait au corrigé.
+Ajouté :
+- Leçon 2 : la confession demande de nommer chaque péché mortel et combien de fois (2.1). Leçon 3 : les petits vols qui s'additionnent (3.4). Leçon 5 : quand la colère et l'envie sont mortelles (4.1, 4.9). Leçon 6 : le scandale, avec son mot clé (1.7). Leçon 7 : l'autre présomption, celle qui compte sur ses seules forces (5.5).
+
+À trancher : rien.

@@ -19,3 +19,13 @@
 - Détail du droit (canons sur les parrains, le baptême différé, l'école), loi Debré, Charte article par article : cas particuliers.
 - Politique familiale détaillée, associations, mouvements familiaux ; Gélase, Thomas More, 1989 : histoire.
 - Mentalité contraire à la vie et régulation des naissances : relèvent du sixième commandement ; ici, seule la liberté des époux.
+
+## Relecture
+Points signalés (divorcés remariés, éducation à l'amour, torture, onction des malades, Carmel), comparés aux cours : justes, sauf le premier.
+- Leçon 2 : la note de « La joie de l'amour » était dite muette sur les sacrements concernés. Elle cite la confession et l'Eucharistie, et ne précise ni les cas ni les conditions (cours 1, leçon 13). L'approbation des critères argentins par le pape est complétée : il les a fait publier parmi les textes officiels. Ajout de la déclaration de nullité (cours 74/05), sans laquelle « tant que le premier lien demeure » ne se comprenait pas.
+Ajouts :
+- Leçon 9 : l'accueil de l'étranger, que le Catéchisme traite à propos du quatrième commandement (n. 2241) et que les cours du thème 85 n'abordent pas ; repris du cours 93/09, avec un exercice. La défense du pays a sa carte, avec ses limites et l'objection de conscience au service armé (cours 5, leçon 8).
+- Leçon 1 : l'ordre de la charité, mot clé qui n'était pas dans le texte. Leçon 3 : l'obéissance aux maîtres d'école (n. 2217).
+- Mots expliqués à leur premier emploi : séminaire, sacerdoce, vie consacrée.
+Corrections des cours (85.txt) : aucune erreur n'est revenue.
+À trancher : les cours du thème 85 pourraient eux aussi parler du n. 2241.
