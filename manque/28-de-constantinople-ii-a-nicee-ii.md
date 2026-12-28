@@ -27,3 +27,14 @@ Bilan : deux exercices de plus (les conciles reçus et non reçus ; l'unité de 
 - La suite du schisme d'Aquilée (Grado, Lombards, Colomban), les synodes africains, le compromis de Nicomédie : deux lignes suffisent.
 - Les thèses savantes sur l'authenticité (Devreesse, Diekamp, Riedinger, Brubaker et Haldon) : on garde le degré de certitude, sans les noms.
 - Les six sortes d'images de Jean Damascène, les Graptoi, Paris 825, Claude de Turin.
+
+## Relecture
+Les corrections du thème 28 (silence sur la définition de Chalcédoine, départ de Germain, images qui « doivent être placées ») ont été cherchées une à une : aucune n'est revenue. Les faits, dates et citations des ajouts ont été comparés aux cours 6, 7 et 8.
+Corrigé :
+- Leçon 13, doctrine : la « réception » par l'Église paraissait une condition au même titre que l'accord du pape. L'autorité du concile vient des évêques unis au pape ; la réception en est la conséquence et le signe (cours 6, leçon 7). Définition complétée, « À retenir » repris.
+- Leçon 13 : les quatorze conciles qui suivent Nicée II ; le canon qui déclare nulle l'élection d'un évêque par les princes.
+- Leçon 12 : Catéchisme 2131, avec le mot « économie » expliqué.
+- Leçon 6 : « monoénergisme » était dans les mots clés sans paraître dans le texte.
+- Leçon 1 : titre « Un même mot, deux sens » (il s'agit du seul mot « nature ») ; l'exercice 2 vérifie aussi pourquoi l'empereur s'en mêle. Leçon 3 : l'exercice 2 vérifie aussi ce que Théodore défendait.
+Reste à trancher :
+- Leçon 9 : « Il est même nommé hérétique » (Honorius, par le concile) ne se lit pas en toutes lettres dans le cours 7, leçon 10, qui dit « condamné pour hérésie » ; le mot vient de la relecture d'avant la mise en ligne, et il a été gardé.
