@@ -142,7 +142,6 @@ FINI : 72-l-onction-des-malades
 FINI : 73-l-ordre
 FINI : 74-le-mariage
 FINI : 75-la-mort-et-le-jugement-particulier
-posé : 93-la-famille-le-travail-l-economie-et-les-ideologies
 posé : 83-le-peche
 NOTE 79 : les deux corrections du cours 79/6 (réponse du 10 déc. 2018 sur l'hystérectomie) à relire à la source avant pose définitive
 NOTE : formes différentes de la phrase d'Augustin « notre cœur est sans repos » dans 08, 09, 26, 40, 78 (à unifier)
@@ -182,3 +181,4 @@ FINI : 82-les-vertus-cardinales-et-leurs-annexes
 FINI : 82-les-vertus-theologales
 FINI : 91-les-principes-de-la-doctrine-sociale
 FINI : 92-les-grands-textes-de-la-doctrine-sociale
+FINI : 93-la-famille-le-travail-l-economie-et-les-ideologies
