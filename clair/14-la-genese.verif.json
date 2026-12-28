@@ -1,0 +1,26 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "En 1948, la Commission biblique dit que ces chapitres ont un genre à part. On ne peut ni affirmer ni nier en bloc qu'ils sont historiques : ce serait les juger d'après les règles de nos livres d'histoire, dont ils ne font pas partie. Mais déclarer d'emblée qu'ils ne contiennent pas d'histoire au sens moderne laisserait croire qu'ils n'en contiennent en aucun sens. En 1950, le pape Pie XII précise qu'ils relèvent de l'histoire « en un sens vrai » : dans un langage simple et figuré, ils disent les vérités sur lesquelles repose notre salut, comme la création, la dignité de l'homme et la faute du commencement.</p></attention>",
+   "raison": "la raison donnée par la lettre de 1948, telle que le cours 14/02 la rapporte"
+  },
+  {
+   "i": 2,
+   "apres": "<p>Au chapitre 2, Dieu façonne l'homme avec la poussière de l'humus et lui donne son souffle : {Genèse 2:7|l'homme devint un être vivant}. L'homme tient donc à la fois de la terre et de Dieu, et il est un seul être. L'Église y reconnaît l'unité de la personne, corps et âme : le corps vient de la terre, et Dieu crée l'âme.</p>",
+   "raison": "« fait de deux origines » ne se comprenait pas"
+  },
+  {
+   "i": 4,
+   "apres": "<p>Le péché d'Adam est un acte ; le péché originel, en nous, est un état dont personne n'est coupable personnellement. L'amitié avec Dieu était un don qu'Adam avait reçu pour toute l'humanité, et qui devait passer à ses descendants avec la nature humaine. En péchant, il l'a perdu, et la nature humaine se transmet désormais privée de ce don. Chacun reçoit donc cet état par sa naissance, et non en imitant la faute d'Adam.</p>\n<p>Notre nature en est blessée",
+   "raison": "ce qui se transmet est la nature humaine privée de la grâce (CEC 404 ; concile de Trente : « par propagation, et non par imitation ») ; la première rédaction laissait ce point dans l'ombre ; cours 41/02"
+  },
+  {
+   "i": 6,
+   "apres": "<p>La « justice » est ici une relation droite avec Dieu. Abram s'appuie sur une parole que rien de visible ne confirme, et Dieu reconnaît dans cette confiance la relation juste avec lui. Abram ne l'a gagnée par aucune œuvre : cette justice est une grâce, et non un salaire. Dieu ne fait pas pour autant semblant de voir juste un homme qui ne le serait pas : cette grâce change réellement celui qui la reçoit. La justice qui commence ainsi par la foi grandira ensuite dans les œuvres d'Abram, comme le montrera l'épreuve du mont Moriah.</p>",
+   "raison": "« n'a encore rien accompli » est trop fort (Abram a déjà quitté son pays, partie 1) et perdait « par aucune œuvre » ; cours 14/03, leçon 4, encadré sur Genèse 15:6"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "Elle choisit les faits, les ordonne et les juge, sans les inventer, à la lumière de l'Alliance, c'est-à-dire de l'engagement qui lie Dieu et Israël.</definition>",
+   "raison": "la phrase ajoutée sur le livre des Rois répétait celle qui précède la définition (« ce qui montre si le roi a été fidèle à Dieu ») ; « sans les inventer » se rattachait mal"
+  },
+  {
+   "i": 3,
+   "apres": "<p>Faut-il être juif de naissance pour avoir Abraham pour père ? Saint Paul relit la Genèse et y trouve cette phrase : {Romains 4:3|Abraham eut foi en Dieu, et cela lui fut compté comme justice.} Dieu l'a donc reçu comme juste parce qu'il croyait. Or Abraham n'était pas encore circoncis à ce moment : il ne portait pas le signe de l'Alliance. C'est donc par la foi, et non par la naissance ou par la circoncision, que l'on devient son enfant : {Galates 3:7|ceux qui vivent de la foi, voilà les fils d’Abraham}.</p>\n<p>",
+   "raison": "la circoncision a été présentée dans la leçon comme le signe de l'Alliance ; « peuple juif » est un anachronisme au temps d'Abraham"
+  },
+  {
+   "i": 10,
+   "apres": "Le même chapitre semble pourtant dire le contraire, en appelant Dieu « la Gloire d'Israël » : {1 Samuel 15:29|La Gloire d’Israël ne ment pas et ne se repent pas, car il n’est pas un homme, pour se repentir.} Les deux phrases s'accordent. La première dit",
+   "raison": "« affirme le contraire » contredisait « Les deux phrases s'accordent »"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}
