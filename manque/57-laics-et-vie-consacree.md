@@ -45,3 +45,16 @@ Six leçons deviennent quatorze, et le bilan passe de trois à six exercices. La
 - Les vœux avant et après le Code de 1983, le débat sur l'instruction de 2018 (vierges consacrées), les veuves consacrées : cas rares ou débats de spécialistes.
 - Les évêques dans l'état de perfection, les trois perfections, la question du célibat comme vocation propre : discussions d'école.
 - Saint-Sulpice, l'Opus Dei, les camaldules, les reclus : seconds exemples.
+
+## Relecture
+Corrigé :
+- Leçon 3, exercice du prêtre à la double vie : la condition manquait (le rite suivi, l'intention de faire ce que fait l'Église ; 02/5).
+- Leçon 4 : l'exemple du désert est de Luther, le texte ne le disait pas ; « sacerdoce universel » n'était que dans les mots clés, il est maintenant dans la leçon ; François parle de « beaucoup » de ces maux.
+- Leçon 6 : l'acolyte distribue la communion quand les ministres ordonnés n'y suffisent pas (03/9).
+- Leçon 9 : ajout des trois défis de notre temps (Vita consecrata, diagramme et 04/12).
+- Leçon 10 : dans la réponse à Luther, le mérite vécu dans la grâce, lui-même un don (04/2).
+- Leçon 12 : la prière promise dure un mois (05/6).
+- Leçon 13 : le concile du Latran de 1215, qui explique pourquoi tant d'ordres ont la même règle ; les légats prêchaient « sans grand succès », et non sans convaincre personne ; exercice 1 complété (le charisme et l'approbation), exercice 3 complété (un cistercien), pour éprouver tout l'objectif.
+- Leçon 14 : Ignace, le vide des rêves de gloire et la paix ; les mots de saint Vincent sont donnés « à peu près » (05/9 et 06/11 : « en substance »).
+Corrections du 28 décembre (`corrections-par-cours/57.txt`) : aucune des erreurs n'est revenue.
+Rien à trancher. Les cours ne disent rien du diaconat des femmes ; l'initiation n'en parle pas non plus.

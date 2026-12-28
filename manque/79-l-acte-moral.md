@@ -27,3 +27,12 @@
 - Spinoza mis à part, les auteurs du déterminisme (Marx, Freud, Skinner, Libet), Nietzsche, Auer, Ockham, Knauer et les autres : noms de spécialistes.
 - Suzanne et Maria Goretti, données en exemple par les cours : une victime d'agression qui lirait ces récits en quelques lignes pourrait croire qu'elle aurait dû mourir. Éléazar, Jean-Baptiste et Thomas More portent la même leçon.
 - La contraception, citée avec la liste du n. 80 : elle demande une explication que cette initiation ne peut pas donner en passant.
+
+## Relecture
+Corrigé :
+- Leçon 10 : « elle mourut une semaine plus tard » pouvait se dire de la fille de Gianna Beretta Molla ; c'est la mère (cours 6, l. 10). « Lui font courir un risque » : le risque est pour l'enfant.
+- Leçon 10, utérus fragilisé : l'initiation affirmait qu'un utérus abîmé « ne menace pas la femme aujourd'hui ». On distingue le cas où il la met déjà en danger (soin permis, Humanae vitae 15) et celui où le danger est seulement futur (réponse de 1993). Pour 2018, on ajoute que Rome ne dit pas que l'opération soit toujours la meilleure décision et que les époux peuvent choisir une autre voie (correction du cours 6).
+- Leçon 12 : Pie XII (1952) et le Saint-Office (1956) précèdent le livre de Fletcher (1966) ; le texte laissait croire l'inverse.
+- Leçon 1 : l'objectif parle d'un animal, d'une machine ou d'un peuple ; l'exercice 4 éprouve maintenant aussi la faute du groupe.
+- Leçons 2, 7, 9, 11 : les versets évoqués par leur seule référence sont cités (Luc 12:20, 2 Samuel 11:2 et 4, Matthieu 10:42, Matthieu 19:21, Marc 6:18, Ézéchiel 33:6).
+Vérifié sans rien changer : les quatre corrections du fichier 79 (aucune erreur revenue), vaccins, vote, exception des biens matériels, suicide, mariage sous la crainte, liste de Gaudium et spes 27, Abraham, Firmus, Hérodote, Ratisbonne. Rien ne manque du diagramme ni du plan.

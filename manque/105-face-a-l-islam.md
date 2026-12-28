@@ -34,3 +34,6 @@ Six leçons deviennent douze. La Trinité et Jésus ont chacun leur leçon ; le 
 - La biographie de Deedat et de Naik, leurs débats filmés ; Waraqa comme maître caché du Coran : cas secondaires.
 - Les trois formes de l'abrogation (le verset de la lapidation, les tétées) : la première suffit pour comprendre.
 - Le signe de Jonas et les arguments de la mort apparente ; Deutéronome 20 et la sentence de Médine : cas particuliers.
+
+## Relecture
+Initiation relue en entier après assemblage. Corrigé : Coran 39:3 cité mot pour mot (leçon 5) ; le serpent de bronze est dans les Nombres, non dans l'Exode (leçon 5) ; Joachim de Flore n'est plus daté du XIIIe siècle (leçon 2) ; tous les Ébionites ne niaient pas la naissance virginale (leçon 4) ; les Sept Dormants ne sont pas un apocryphe (leçon 7) ; deux exercices de la leçon 8 qui se doublaient. Aucune erreur de `corrections-par-cours/105.txt` ne concerne ces cours. Aucune erreur de fond relevée dans les cours 10, 11 et 12.

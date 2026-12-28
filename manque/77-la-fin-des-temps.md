@@ -35,3 +35,14 @@ Huit cours (98 leçons) tenaient en six leçons : un cours entier (les corps glo
 - La fresque de Michel-Ange figure par figure, la vallée de Josaphat : histoire de l'art et tradition locale, une phrase suffit.
 - Kant, Engels, Adorno et Horkheimer, Luther sur Hébreux 11 : discussion savante de l'encyclique.
 - Règles et dates de la crémation avant 1963 : histoire du droit.
+
+## Relecture
+Aucune des erreurs de `corrections-par-cours/77.txt` n'est revenue (« homme de l'iniquité » partout). Citations de saint Augustin, de Tertullien, de saint Thomas, de Pie XI, de Benoît XVI et du Dies irae comparées aux cours : justes. Corrigé :
+- Leçon 10, certitude du salut : la condition du concile de Trente manquait (pas de certitude absolue, sauf révélation spéciale).
+- Leçon 10, Bacon : il attend de la science la maîtrise de la création perdue par le péché ; le « paradis retrouvé » est la lecture de Benoît XVI.
+- Leçon 10, purification après la mort : ce qui est de foi est séparé de l'opinion (le feu serait le Christ).
+- Leçon 7, damnés : le malheur principal est la perte de Dieu, la peine du corps en est la suite (cours 05/9).
+- Leçon 3 : « perspective en elle-même religieuse » (Notes de 1985) ; « la plupart des commentateurs catholiques » pour « tout Israël ».
+- Objectifs mal éprouvés : exercices ajoutés en leçon 3 (les deux événements du discours, « cette génération »), leçon 6 (l'objection de l'impossibilité), leçon 7 (les quatre qualités) ; l'exercice de la leçon 10 sur la science traite aussi la politique ; « Je sais… » et bilan renumérotés.
+
+À trancher : rien. La phrase qui rassure une famille ayant dispersé des cendres est conforme au cours 04/9 (la dispersion n'empêche pas la résurrection).

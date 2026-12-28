@@ -41,3 +41,14 @@ Six leçons deviennent sept : les petits enfants morts sans baptême quittent la
 
 ## Question du lecteur que les cours ne traitent pas
 - « Comment les élus seraient-ils heureux si l'un des leurs est en enfer ? » Aucun des quatre cours n'y répond (01/12 parle seulement de nos épreuves d'ici-bas). Rien n'a été ajouté.
+
+## Relecture
+Lu en entier : l'initiation, le diagramme, le plan, et les leçons des quatre cours d'où viennent les ajouts. Les citations (Monique, Thérèse, Benoît XVI, Bernanos, Augustin, le Catéchisme) sont celles des cours. Aucune erreur corrigée des cours du thème 77 n'est revenue ; le thème 76 n'en a pas.
+Corrigé :
+- Leçon 7 : le texte de 2007 n'a pas été écrit « avec l'accord » de Benoît XVI, qui en a approuvé la publication ; sa préférence pour l'espérance est dite (04, leçon 10).
+- Leçon 7, première raison d'espérer : Vatican II, l'Esprit offre à tous d'être associés au mystère pascal, avec sa réserve (04, leçon 9).
+- Leçon 3 : la thèse de Le Goff est donnée comme la sienne, car des historiens l'ont discutée (02, leçon 1).
+- Leçon 3 : « Rien de souillé n'y entrera » dit maintenant où.
+- Leçon 4 : sans les dispositions complètes, l'indulgence est partielle (02, leçon 12).
+À trancher :
+- « Comment les élus seraient-ils heureux si l'un des leurs est en enfer ? » Cherché dans tous les cours : aucun n'y répond. Il faudrait d'abord l'écrire dans le cours 76/01.
