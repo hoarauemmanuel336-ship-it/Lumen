@@ -14,7 +14,7 @@ Lumen est le site d'Emmanuel sur la foi catholique. Un **abrégé** est un cours
 - `/home/claude/abreges/cours/NN/plan.txt` : pour chaque leçon de chaque cours du thème NN, ses parties et ce qu'elle enseigne. À lire en entier.
 - `/home/claude/abreges/cours/NN/01.txt`, `02.txt`… : le texte entier de chaque cours (environ 30 000 mots chacun). On y va par recherche (grep) pour vérifier un fait, une citation, un numéro du Catéchisme, une date, et pour lire de près les points délicats. Ne pas les lire d'un bout à l'autre.
 - `/home/claude/abreges/diagrammes/*.txt` : le texte du diagramme de la paire, qui montre ce que la paire retient.
-- La Bible Chérubin : un verset par ligne, dossier `echo /root/.claude/skills/synced/*/bible/cherubin` (les Psaumes y sont nommés « Psaumes 23:1 » ; on cite « Psaume 23:1 »).
+- La Bible Chérubin : un verset par ligne, dossier `/home/claude/relais-images/ia/skills/bible/cherubin` (les Psaumes y sont nommés « Psaumes 23:1 » ; on cite « Psaume 23:1 »).
 
 ## Les règles
 - Doctrine et théologie de l'Église catholique. L'abrégé dit la même chose que les cours. Aucun fait, chiffre, date, citation ou numéro de mémoire : tout se vérifie dans les cours. Une recherche internet (WebSearch, mode « standard », trois au plus) sert à savoir si le Magistère a parlé récemment, y compris le pape Léon XIV en 2025-2026 ; elle est utile sur la bioéthique, la morale sexuelle, l'économie, l'écologie, l'intelligence artificielle et les médias. Les cours en tiennent souvent déjà compte : chercher « Léon XIV » dans leur texte.

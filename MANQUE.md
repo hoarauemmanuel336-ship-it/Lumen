@@ -31,7 +31,7 @@ Les longs fichiers se lisent par morceaux (`sed -n`, 300 lignes à la fois) : un
 
 ## Règles
 - Tout vient des cours : aucun fait, chiffre, date, citation ou numéro de mémoire. Les conditions, les nuances et les degrés d'autorité ou de certitude restent. Doctrine catholique ; les autres se reconnaissent dans ce qui est dit d'eux ; respect des personnes sur les sujets douloureux.
-- Versets `{Référence|texte exact de la Chérubin}`, dossier `echo /root/.claude/skills/synced/*/bible/cherubin` ; vouvoiement ; apostrophes droites, « », jamais de tiret long ; aucun renvoi vers un autre cours, aucune mention d'« abrégé » dans tes ajouts.
+- Versets `{Référence|texte exact de la Chérubin}`, dossier `/home/claude/relais-images/ia/skills/bible/cherubin` ; vouvoiement ; apostrophes droites, « », jamais de tiret long ; aucun renvoi vers un autre cours, aucune mention d'« abrégé » dans tes ajouts.
 - Une erreur de fond d'un cours : une ligne avec sa preuve dans `clair/<NOM>.erreurs.md`.
 - Tu ne touches qu'au `.source.html` et aux fichiers `manque/` et `clair/…erreurs.md` des initiations que tu as prises. Rien sur GitHub, aucun agent, ni internet ni navigateur. Travail dans `/tmp/manque-<NOM>/`.
 - Réponse finale, par initiation, trois lignes au plus : ce qui a été ajouté (leçons, parties), ce que tu as laissé aux cours, ce qui mérite d'être relu de près.

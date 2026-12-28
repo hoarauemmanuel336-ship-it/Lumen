@@ -4,10 +4,17 @@ Vérifie chaque {Référence|texte} mot pour mot contre la Chérubin, contrôle 
 import re,sys,glob,subprocess,os
 os.chdir('/home/claude/abreges'); nom=sys.argv[1]
 S=glob.glob('/root/.claude/skills/synced/*/cours-html')[0]; B={}
-for f in glob.glob('/root/.claude/skills/synced/*/bible/cherubin/*.txt'):
+# La Chérubin de relais-images (accordée au site) passe avant la copie du compte, qui peut avoir du retard. Un verset en vers tient sur plusieurs lignes.
+CH=glob.glob('/home/claude/relais-images/ia/skills/bible/cherubin/*.txt') or glob.glob('/root/.claude/skills/synced/*/bible/cherubin/*.txt')
+for f in CH:
+    cur=None; V={}
     for l in open(f,encoding='utf8'):
-        m=re.match(r'(.+? \d+:\d+) (.*)',l.strip())
-        if m: B[m[1]]=m[2]; B[m[1].replace('Psaumes ','Psaume ')]=m[2]; B[m[1].replace('Actes des Apôtres ','Actes ')]=m[2]
+        l=l.strip()
+        if l.startswith('##'): cur=None; continue
+        m=re.match(r'((?:\d )?[A-ZÉ][^\d]*? \d+:\d+\w*) (.*)',l)
+        if m: cur=m[1]; V[cur]=m[2]
+        elif cur and l: V[cur]+=' '+l
+    for k,t in V.items(): B[k]=B[k.replace('Psaumes ','Psaume ')]=B[k.replace('Actes des Apôtres ','Actes ')]=t
 def norm(s):  # les guillemets changent de niveau à l'intérieur d'une citation (« » devient “ ”) : on compare sans eux
     s=re.sub(r'[«»“”‘]','',s.replace("'", '’').replace('\u00a0',' ').replace('\u202f',' ')); s=re.sub(r'’(?![A-Za-zÀ-ÿŒœ])','',s)
     return re.sub(r' ([.,])',r'\1',re.sub(r'\s+',' ',s)).strip()
