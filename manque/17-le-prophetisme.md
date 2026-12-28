@@ -19,3 +19,13 @@
 - Les deux éditions de Jérémie, la Commission biblique, les traités du Proche-Orient : débats de spécialistes.
 - L'ordre de la Septante, les apocalypses hors de la Bible (Hénoch, 4 Esdras) : histoire détaillée.
 - Les récits d'Élisée autres que Naaman et le pain ; Jéhu : histoire de la royauté.
+
+## Relecture
+Lue en entier, comparée au cours 17/01 (les quinze leçons), au diagramme, au plan et à `corrections-par-cours/17.txt`.
+- Leçon 7 : deux erreurs déjà corrigées dans les cours étaient revenues ou approchées. « Pour commencer » faisait briser le joug par Hananya avant la réponse de Jérémie : ordre de Jérémie 28 rétabli (annonce, réponse, joug brisé).
+- Leçon 10 : décisions « provisoires » prises pour Simon, alors que le verset dit « pour toujours, jusqu'à ce que » : elles sont laissées au jugement d'un prophète à venir (texte et corrigé). Jean dit « dernier des prophètes de l'Ancien Testament ».
+- Leçon 6 : Habacuc « sans doute » au VIIe siècle ; pages d'Isaïe adressées aux exilés ajoutées au tableau ; Daniel rangé parmi les Écrits dans la Bible juive.
+- Leçon 9 : l'Emmanuel et l'enfant royal (Isaïe 7:14 ; 9:5) manquaient, au diagramme et au cours. Ajoutés avec le sens premier, saint Matthieu, essentiel, mot clé, exercice.
+- Leçon 11 : Jésus à Nazareth (Luc 4:21) ajouté ; révélations privées : « n'appartiennent pas au dépôt de la foi », selon la correction du cours.
+- Points signalés : la mise à mort des prophètes de Baal est conforme au cours 94/02 ; les dates de la leçon 6 au cours 10 ; aucun « Chérubin » comme nom de Bible.
+- À trancher : le lecteur demandera ce que l'Église dit de Mahomet, que l'islam tient pour le dernier prophète. Aucun cours du thème 17 n'en parle ; rien d'ajouté.

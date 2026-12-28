@@ -1,0 +1,1 @@
+- cours 19/04, leçon 1, partie « Une grande ville ouverte à tous les cultes » : « C'est par elle que Paul commencera, comme partout. » À lire « comme presque partout » : la même correction a déjà été faite dans le cours 1 du thème (Philippes ne semble pas avoir eu de synagogue).

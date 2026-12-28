@@ -17,3 +17,13 @@
 - Le détail de chaque oracle contre les nations, la carte des peuples du chapitre 66, le cylindre de Cyrus : érudition.
 - Rahab et le dragon, Osée et l'Alliance nuptiale, le Targum, les Pères un à un sur Isaïe 53 : seconds exemples.
 - La prophétesse et le second fils d'Isaïe, Joatham : cas secondaires.
+
+## Relecture
+Corrigé :
+- Leçon 4 : le cantique d'Ézékias (38:18) était dit « quand il se croit perdu » ; il le compose après sa guérison (02, leçon 16). Les Pères ne rapprochent plus « ensuite » le chant de Luc 10:18 : Origène et Tertullien précèdent la Vulgate. Ajout : pourquoi un chant sur Babylone au temps de l'Assyrie (02, leçon 14).
+- Leçon 9 : « trois » antiennes Ô venues d'Isaïe devient « plusieurs, comme… » (le cours laisse la liste ouverte) ; Isaïe 61 à la messe chrismale.
+- Leçon 5 : le demi-siècle se compte depuis la ruine de la ville (597-538 en fait soixante) ; Isaïe 49:15 cité en entier (« elle » n'avait pas de nom) ; Isaïe 40:31 ajouté.
+- Leçon 8 : « créer » n'a que Dieu pour sujet « dans ce sens » (nuance du cours).
+- Leçon 6 : Isaïe 53:2, que l'exercice du bilan sur la souche demandait sans qu'il ait été lu.
+- Leçon 1 : le nom de Jésus, de même racine. Leçon 3 : la pierre de Sion (28:16).
+Aucune erreur ancienne des cours n'est revenue. Rien à trancher.

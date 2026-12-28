@@ -37,3 +37,17 @@ Six leçons deviennent onze : 1 se partage en deux (créer ; arriver et agir), 2
 - L'épée dans toute la Bible, les Actes et la Parole qui court : développement d'une image.
 - Vies de Marcion, Irénée, Tertullien, plan des cinq livres, Statuta Ecclesiae antiqua, Innocent III, Lyon II : histoire détaillée.
 - Schleiermacher, Delitzsch, élections de 1933, discours de Krause : histoire détaillée.
+
+## Relecture
+Erreurs déjà corrigées dans les cours et revenues ici, reprises
+- Leçon 2 : « Ces dix paroles, Dieu les adresse lui-même à tout le peuple » ; Deutéronome 5:5 place déjà Moïse entre Dieu et le peuple (corrections du thème 21).
+- Leçon 7 : Polycarpe disciple de Jean, d'après Irénée (corrections du thème 27).
+- Leçon 11 : Mit brennender Sorge lue dans « presque toutes » les églises catholiques d'Allemagne (corrections du thème 92). Le cours 21/09, leçon 11, dit encore « toutes ».
+Corrigé
+- Leçon 3 : le Credo de Nicée dit « consubstantiel », que l'on entend le dimanche ; « de même nature » en est l'explication. La mort de Hananya, annoncée par Jérémie.
+- Leçon 7 : l'image de la mosaïque vise les hérétiques en général, non Marcion seul ; « l'Église a toujours lu » les deutérocanoniques remplacé par les conciles d'Afrique et Trente (11/03).
+Ajouté
+- Leçon 11 : l'accusation d'avoir tué Jésus, et l'idée de deux chemins de salut (21/07, « L'enseignement de l'Église sur le peuple juif ») ; l'essentiel et le dernier exercice suivent.
+- Leçon 9 : la colère et le regret de Dieu, manière humaine de parler (09, leçons 4 et 8). Leçon 2 : les tables brisées et récrites.
+Points signalés : Jéricho (leçon 9) et révélations privées (leçon 4), conformes aux cours.
+À trancher : rien.
