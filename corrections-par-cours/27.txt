@@ -1,0 +1,59 @@
+FAUX : dans l'Alliance avec le pouvoir
+JUSTE : dans l'alliance avec le pouvoir
+RAISON : Alliance politique : la majuscule est réservée à l'Alliance de Dieu.
+
+FAUX : voit dans l'Alliance avec l'Empire
+JUSTE : voit dans l'alliance avec l'Empire
+RAISON : Même raison.
+
+FAUX : le culte de l'Alliance ancienne
+JUSTE : le culte de l'ancienne Alliance
+RAISON : Forme fixée par le lexique.
+
+FAUX : la terre promise et l'Alliance ancienne
+JUSTE : la terre promise et l'ancienne Alliance
+RAISON : Même raison.
+
+FAUX : filles de l'alliance
+JUSTE : filles de l'Alliance
+RAISON : Accord avec la définition et l'essentiel de la même leçon, qui écrivent « de l'Alliance ».
+
+FAUX : fils de l'alliance
+JUSTE : fils de l'Alliance
+RAISON : Même raison.
+
+FAUX : Il refuse toujours la peine de mort et la torture contre les donatistes, et il écrit aux magistrats pour qu'ils ne les appliquent pas.
+JUSTE : Il refuse toujours la peine de mort et la torture contre les donatistes, et il écrit aux magistrats pour qu'ils ne les appliquent pas ; il admet pourtant les coups de verges, punition courante de son temps.
+RAISON : Sans ce fait, le lecteur se trompe sur la limite qu'Augustin posait.
+
+FAUX : « À la Pentecôte, les apôtres ont prêché aux païens du monde entier. »
+JUSTE : « À la Pentecôte, les Apôtres ont prêché aux païens du monde entier. »
+RAISON : Les Douze : majuscule (erreur 1 du rédacteur, confirmée).
+
+FAUX : « Les apôtres ont désobéi aux autorités
+JUSTE : « Les Apôtres ont désobéi aux autorités
+RAISON : Même règle, même faute.
+
+FAUX : Une décision commune : apôtres, presbytres
+JUSTE : Une décision commune : Apôtres, presbytres
+RAISON : Même règle : « Les Apôtres et les presbytres se réunirent » (Actes 15:6).
+
+FAUX : selon la promesse du Christ aux apôtres de les rendre témoins
+JUSTE : selon la promesse du Christ aux Apôtres de les rendre témoins
+RAISON : Erreur 2 du rédacteur, confirmée.
+
+FAUX : l'évêque Polycarpe, disciple de Jean.
+JUSTE : l'évêque Polycarpe, qu'il dit disciple de Jean.
+RAISON : Le lien avec Jean repose sur le témoignage d'Irénée ; le cours 5 et le diagramme le précisent.
+
+FAUX : le vieil évêque de Smyrne, disciple de l'apôtre Jean, vient à Rome
+JUSTE : le vieil évêque de Smyrne, disciple de l'apôtre Jean selon Irénée, vient à Rome
+RAISON : Même raison.
+
+FAUX : il meurt quelques années plus tard, vers 253-254, des suites de ces tortures.
+JUSTE : il meurt quelques années plus tard, vers 253-254, peut-être des suites de ces tortures.
+RAISON : Le cours 23 dit sa mort par les tortures seulement probable : même correction que dans l'introduction d'Origène.
+
+FAUX : interroge douze chrétiens venus de Scilli, une petite ville d'Afrique,
+JUSTE : interroge douze chrétiens venus de Scilli, une localité d'Afrique dont on ignore l'emplacement,
+RAISON : Accord avec le cours 3 et le diagramme corrigé.

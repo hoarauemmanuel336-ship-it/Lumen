@@ -1,0 +1,103 @@
+FAUX : Césarée-de-Philippe
+JUSTE : Césarée de Philippe
+RAISON : Nom propre de la Chérubin ; le cours emploie les deux formes. Relevé par le rédacteur, confirmé.
+
+FAUX : Hosanna au fils de David
+JUSTE : Hosanna au Fils de David
+RAISON : Titre cité, avec la majuscule de la Chérubin. Non relevé par le rédacteur.
+
+FAUX : La clause « sauf en cas d'union illégitime », propre à Matthieu, traduit le grec
+JUSTE : La clause « sauf en cas d'union illégitime », propre à Matthieu, qui la redonne au chapitre 19 (Matthieu 19:9), traduit le grec
+RAISON : Manque signalé par le rédacteur, confirmé : 19:9 n'est cité nulle part dans le cours.
+
+FAUX : ce signe suprême décide les autorités à le faire mourir.
+JUSTE : ce signe, le plus grand du livre des signes, décide les autorités à le faire mourir.
+RAISON : Même confusion que dans l'encadré de cette leçon : le cours réserve « le signe suprême » à la mort et à la Résurrection de Jésus.
+
+FAUX : Ce signe suprême, qui annonce la Résurrection sans se confondre avec elle,
+JUSTE : Ce signe, le plus grand du livre des signes, qui annonce la Résurrection sans se confondre avec elle,
+RAISON : Erreur 1 du rédacteur, confirmée : le signe suprême est la mort et la Résurrection de Jésus.
+
+FAUX : Marc commence au baptême de Jésus, Matthieu à sa généalogie, Luc à l'annonce
+JUSTE : Marc commence à la prédication de Jean-Baptiste, Matthieu à la généalogie de Jésus, Luc à l'annonce
+RAISON : Erreur 2 du rédacteur, confirmée : la prédication du Baptiste vient d'abord, le baptême de Jésus au verset 9.
+
+FAUX : on ne communie au Christ qu'en croyant en lui, et la foi conduit à la communion.
+JUSTE : la foi conduit à la communion, et la communion ne porte de fruit qu'en celui qui croit.
+RAISON : La présence du Christ dans l'Eucharistie ne dépend pas de la foi de celui qui communie ; le fruit, si.
+
+FAUX : on ne communie au Christ qu'en croyant en lui, et la foi en lui conduit à manger le pain qu'il donne.
+JUSTE : la foi en lui conduit à manger le pain qu'il donne, et la communion ne porte de fruit qu'en celui qui croit.
+RAISON : Même raison.
+
+FAUX : et par les latins la circumincession.
+JUSTE : et par les latins la circumincession. Un peu plus loin, Jésus dit : « le Père est plus grand que moi. » Jean 14:28 Arius et ses disciples en tiraient que le Fils est une créature, et le concile de Nicée, en 325, a rejeté cette conclusion. Saint Augustin répond que le Christ est égal au Père selon sa divinité et soumis à lui selon son humanité (La Trinité, livre I) : il parle ici en homme, qui s'en va vers son Père. Saint Hilaire ajoute que le Père peut être dit plus grand parce qu'il donne, sans que le Fils soit moindre, puisqu'il reçoit de lui le même être.
+RAISON : Manque relevé par le rédacteur, confirmé : l'objection la plus connue contre la divinité du Fils n'est traitée ni dans cette leçon ni ailleurs dans le cours sur Jean.
+
+FAUX : La réponse de Pierre est juste : Jésus est le Christ. Mais elle ne suffit pas.
+JUSTE : Les « frères » nommés ici sont de proches parents de Jésus : le mot a ce sens large dans la langue de la Bible, et l'Église enseigne que Marie est restée toujours vierge (Catéchisme de l'Église catholique 499-500). La réponse de Pierre est juste : Jésus est le Christ. Mais elle ne suffit pas.
+RAISON : Manque relevé par le rédacteur et confirmé : aucune des dix-huit leçons ne dit qui sont ces « frères ».
+
+FAUX : ils choisissent de perdre une vie
+JUSTE : ils choisissent de tuer
+RAISON : Reste d'une ancienne traduction : la question de Jésus, reprise au début du même corrigé, dit « sauver une vie ou de tuer ».
+
+FAUX : Il n'a vu aucun miracle. Il a vu un homme mourir.
+JUSTE : Marc ne parle d'aucun miracle qui l'aurait convaincu : cet officier a vu un homme mourir.
+RAISON : Les ténèbres ont couvert toute la terre pendant l'agonie. Le reste de la leçon le dit plus justement.
+
+FAUX : Le Catéchisme (474) commente Marc 13:32 : ce que Jésus reconnaît ignorer
+JUSTE : Le Catéchisme (474) commente Marc 13:32 : unie à la Sagesse de Dieu dans la personne du Fils, la connaissance humaine du Christ savait pleinement ce qu'il était venu révéler ; ce que Jésus reconnaît ignorer
+RAISON : Le cours ne donne que la seconde moitié du numéro ; seule, elle n'explique pas comment le Fils peut dire qu'il ignore.
+
+FAUX : l'ange qui réconforte Jésus
+JUSTE : l'ange qui fortifie Jésus
+RAISON : Le cours cite lui-même « un ange qui le fortifiait ».
+
+FAUX : et en gardant ce qu'ils avaient en commun. Les deux lectures rendent compte du moyen terme, et c'est pourquoi
+JUSTE : et en gardant ce qu'ils avaient en commun. Elle peut enfin vouloir dire que Marc se tient entre les deux, après Matthieu et avant Luc. Ces trois lectures rendent compte du moyen terme, et c'est pourquoi
+RAISON : Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.
+
+FAUX : soit à l'origine des deux autres, soit à leur confluent. Confondre ces deux choses
+JUSTE : soit à l'origine des deux autres, soit entre eux, soit à leur confluent. Confondre le centre et l'origine
+RAISON : Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.
+
+FAUX : Marc est au centre du réseau, à l'origine ou au confluent, sans dire encore lequel.
+JUSTE : Marc est au centre du réseau, à l'origine, entre les deux autres ou au confluent, sans dire encore lequel.
+RAISON : Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.
+
+FAUX : Cette situation peut s'expliquer de deux façons.
+JUSTE : Cette situation peut s'expliquer de trois façons.
+RAISON : Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.
+
+FAUX : et garder surtout ce qu'ils avaient en commun. Dans les deux cas, Marc est au milieu.
+JUSTE : et garder surtout ce qu'ils avaient en commun. Si Marc a écrit après Matthieu et avant Luc, il a suivi l'un, et l'autre l'a suivi. Dans les trois cas, Marc est au milieu.
+RAISON : Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.
+
+FAUX : copié huit siècles après l'auteur. Pour la
+JUSTE : copié plus de sept siècles après l'auteur. Pour la
+RAISON : De 116 environ au IXe siècle, l'écart est au plus de 784 ans. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : faite huit cents ans plus tard
+JUSTE : faite plus de sept cents ans plus tard
+RAISON : De 116 environ au IXe siècle, l'écart est au plus de 784 ans. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : copié au IXe siècle, huit siècles après l'auteur
+JUSTE : copié au IXe siècle, plus de sept siècles après l'auteur
+RAISON : De 116 environ au IXe siècle, l'écart est au plus de 784 ans. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : Marc 6:3. Les « frères » nommés ici sont de proches parents de Jésus : le mot a ce sens large dans la langue de la Bible, et l'Église enseigne que Marie est restée toujours vierge (Catéchisme de l'Église catholique 499-500).
+JUSTE : Marc 6:3. Ces « frères » sont de proches parents de Jésus : le mot a ce sens large dans la langue de la Bible, et l'Église enseigne que Marie est restée toujours vierge (Catéchisme de l'Église catholique 499-500).
+RAISON : L'ajout, juste sur le fond, coupait le fil : « La réponse de Pierre est juste » suivait un paragraphe sur les frères de Jésus. Il passe dans la ligne du verset.
+
+FAUX : unie à la Sagesse de Dieu dans la personne du Fils, la connaissance humaine du Christ savait pleinement ce qu'il était venu révéler ;
+JUSTE : par son union à la Sagesse de Dieu dans la personne du Fils, l'intelligence humaine du Christ connaissait pleinement ce qu'il était venu révéler ;
+RAISON : Une « connaissance » ne « sait » pas : phrase mal construite dans la correction posée.
+
+FAUX : le Catéchisme (474) explique que ce qu'il reconnaît ignorer
+JUSTE : le Catéchisme (474) explique que l'intelligence humaine du Christ, unie à la Sagesse de Dieu, connaissait pleinement ce qu'il était venu révéler, et que ce qu'il reconnaît ignorer
+RAISON : Le corrigé garde l'omission corrigée dans la leçon : seule la seconde moitié du numéro y est donnée.
+
+FAUX : Marc commence au baptême de Jésus, où le Père
+JUSTE : Marc place dès ses premières lignes le baptême de Jésus, où le Père
+RAISON : Même erreur que dans le cours sur Jean, déjà corrigée : Marc commence à la prédication de Jean-Baptiste.

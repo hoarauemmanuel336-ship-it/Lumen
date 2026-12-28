@@ -1,0 +1,31 @@
+FAUX : “Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”
+JUSTE : “Voici ce que tu diras aux fils d'Israël : ‘Je Suis' m'a envoyé vers vous.”
+RAISON : Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.
+
+FAUX : portant cette inscription : « Au dieu inconnu. »
+JUSTE : portant cette inscription : ‘Au dieu inconnu.'
+RAISON : Même règle : guillemets du troisième niveau.
+
+FAUX : Pour l'Apôtre, c'est de Dieu que toute paternité tient son nom, et non l'inverse.
+JUSTE : Pour l'Apôtre, c'est de Dieu le Père que toute famille tient son nom, et non l'inverse.
+RAISON : Accord avec la Chérubin et avec les corrections déjà posées dans la même leçon : la phrase prête le mot « paternité » à saint Paul, qui écrit « famille ». La leçon explique plus bas la traduction de la Vulgate.
+
+FAUX : c'est du Père que toute paternité « tient son nom ».
+JUSTE : c'est du Père que toute famille « tient son nom ».
+RAISON : Accord avec la Chérubin et avec les corrections déjà posées dans la même leçon : la phrase prête le mot « paternité » à saint Paul, qui écrit « famille ». La leçon explique plus bas la traduction de la Vulgate.
+
+FAUX : Pour justifier cette Alliance, il s'appuie
+JUSTE : Pour justifier cette alliance, il s'appuie
+RAISON : « Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.
+
+FAUX : La résurrection provoque la moquerie de la plupart, mais quelques-uns croient, dont Denys l'Aréopagite et Damaris.
+JUSTE : La résurrection provoque la moquerie des uns, d'autres remettent la question à plus tard, et quelques-uns croient, dont Denys l'Aréopagite et Damaris.
+RAISON : Le texte dit « les uns se moquaient, les autres disaient : Nous t’entendrons là-dessus une autre fois ». Il ne parle pas de la plupart.
+
+FAUX : Selon saint Paul, toute paternité tient son nom du Père,
+JUSTE : Selon saint Paul, toute famille tient son nom du Père,
+RAISON : La Chérubin et le grec disent « famille » ; « paternité » vient de la Vulgate, comme la leçon l'explique.
+
+FAUX : saint Paul qui écrit que toute paternité tient son nom du Père
+JUSTE : saint Paul qui écrit que toute famille tient son nom du Père
+RAISON : Même raison : la phrase prête le mot à saint Paul.

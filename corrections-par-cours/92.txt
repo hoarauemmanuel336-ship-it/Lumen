@@ -1,0 +1,7 @@
+FAUX : elle est lue dans toutes les églises catholiques le dimanche des Rameaux
+JUSTE : elle est lue dans presque toutes les églises catholiques le dimanche des Rameaux
+RAISON : Erreur relevée par le rédacteur, confirmée : le cours du thème 33 qui étudie la diffusion dit « presque toutes ».
+
+FAUX : écrite en allemand et lue dans toutes les églises d'Allemagne, contre
+JUSTE : écrite en allemand et lue dans presque toutes les églises catholiques d'Allemagne, contre
+RAISON : Même erreur ; de plus, les églises protestantes ne l'ont pas lue.

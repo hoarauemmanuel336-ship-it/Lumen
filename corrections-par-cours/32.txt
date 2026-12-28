@@ -1,0 +1,31 @@
+FAUX : En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (Magnifica humanitas 176).
+JUSTE : En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (Magnifica humanitas 176).
+RAISON : Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.
+
+FAUX : et le Catéchisme de l'Église catholique condamne tout acte qui conduit à asservir des êtres humains (n. 2414).
+JUSTE : et le Catéchisme de l'Église catholique condamne tout acte qui conduit à asservir des êtres humains (n. 2414). En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (Magnifica humanitas 176).
+RAISON : Texte récent du Magistère sur le sujet même de la partie.
+
+FAUX : Grégoire XVI condamne solennellement la traite des Noirs en 1839, et Vatican II range l'esclavage parmi les pratiques infâmes.
+JUSTE : Grégoire XVI condamne solennellement la traite des Noirs en 1839, Vatican II range l'esclavage parmi les pratiques infâmes, et Léon XIV demande pardon en 2026 pour le long retard de l'Église.
+RAISON : Accord avec l'ajout précédent.
+
+FAUX : et l'un d'eux, Henrique, devient en 1518 le premier évêque noir d'Afrique subsaharienne.
+JUSTE : et l'un d'eux, Henrique, que Léon X autorise en 1518 à être sacré évêque, est le premier évêque noir d'Afrique subsaharienne.
+RAISON : 1518 est la date de l'autorisation, non du sacre. Le corps de la leçon et son corrigé le disent bien. Doute du rédacteur confirmé.
+
+FAUX : La ressemblance tient à la grâce irrésistible et au salut réservé aux élus
+JUSTE : La ressemblance tient à la grâce irrésistible et à un Christ mort pour les seuls élus
+RAISON : Même contresens possible que dans l'abrégé ; le corrigé de la même leçon le dit exactement.
+
+FAUX : la liberté réduite à l'absence de contrainte, le salut réservé aux élus, et le refus de son jugement
+JUSTE : la liberté réduite à l'absence de contrainte, l'idée que le Christ n'est mort que pour les élus, et le refus de son jugement
+RAISON : Même contresens que dans la leçon 2, resté ici : l'Église n'a pas condamné l'idée que seuls les élus sont sauvés, mais celle que le Christ n'est mort que pour eux (cinquième proposition, 1653).
+
+FAUX : si bien que la grâce efficace est irrésistible et le salut réservé aux élus (
+JUSTE : si bien que la grâce efficace est irrésistible, et il restreint aux élus la portée de la mort du Christ (
+RAISON : Même raison ; ce sont les mots du corrigé de la leçon 2.
+
+FAUX : De janvier à mai 1794, les colonnes infernales de Turreau massacrent les populations, et Carrier fait noyer des milliers de prisonniers à Nantes.
+JUSTE : De janvier à mai 1794, les colonnes infernales de Turreau massacrent les populations. À Nantes, de novembre 1793 à février 1794, Carrier fait exécuter des milliers de prisonniers, dont beaucoup sont noyés dans la Loire.
+RAISON : Erreur 1 du rédacteur, confirmée, avec une seconde : les noyades et exécutions de Carrier vont de novembre 1793 à février 1794, et non de janvier à mai 1794. Pour les seuls noyés, les estimations vont de 1 800 environ à près de 5 000.

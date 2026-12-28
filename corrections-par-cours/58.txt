@@ -1,0 +1,23 @@
+FAUX : Et l'enseignement est celui « des apôtres »
+JUSTE : Et l'enseignement est celui « des Apôtres »
+RAISON : Citation d'Actes 2:42 : la Chérubin écrit « des Apôtres » (erreur 2 du rédacteur, confirmée ; elle paraît à quatre endroits, non à un seul).
+
+FAUX : l'« enseignement des apôtres »
+JUSTE : l'« enseignement des Apôtres »
+RAISON : Citation d'Actes 2:42 : la Chérubin écrit « des Apôtres » (erreur 2 du rédacteur, confirmée ; elle paraît à quatre endroits, non à un seul).
+
+FAUX : que l'enseignement est celui « des apôtres »
+JUSTE : que l'enseignement est celui « des Apôtres »
+RAISON : Citation d'Actes 2:42 : la Chérubin écrit « des Apôtres » (erreur 2 du rédacteur, confirmée ; elle paraît à quatre endroits, non à un seul).
+
+FAUX : assidue à l'enseignement « des apôtres »
+JUSTE : assidue à l'enseignement « des Apôtres »
+RAISON : Citation d'Actes 2:42 : la Chérubin écrit « des Apôtres » (erreur 2 du rédacteur, confirmée ; elle paraît à quatre endroits, non à un seul).
+
+FAUX : Moins de cinquante ans après Florence, la découverte
+JUSTE : Cinquante ans après cette bulle, la découverte
+RAISON : De février 1442 à octobre 1492, il y a un peu plus de cinquante ans.
+
+FAUX : Moins de cinquante ans après le concile, la découverte
+JUSTE : Cinquante ans après cette bulle, la découverte
+RAISON : Même raison.

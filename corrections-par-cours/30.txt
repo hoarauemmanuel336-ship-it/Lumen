@@ -1,0 +1,59 @@
+FAUX : Jean-Paul II en a exprimé le regret et demandé pardon en 2001 et 2004.
+JUSTE : Jean-Paul II en a exprimé le regret et demandé pardon à Dieu en 2001, puis a redit sa douleur en 2004.
+RAISON : Vérifié à la source. À Athènes, le 4 mai 2001, le pape dit le « profond regret » des catholiques pour le sac et demande pardon à Dieu pour les fautes commises contre les orthodoxes. Le 29 juin 2004, il partage « l'indignation et la douleur » d'Innocent III et prie Dieu de purifier la mémoire ; le discours ne contient aucune demande de pardon.
+
+FAUX : par Jean-Paul II en 2001 et en 2004, a exprimé son regret et demandé pardon.
+JUSTE : par Jean-Paul II, a exprimé son regret et demandé pardon à Dieu en 2001, puis a redit sa douleur en 2004.
+RAISON : Vérifié à la source. À Athènes, le 4 mai 2001, le pape dit le « profond regret » des catholiques pour le sac et demande pardon à Dieu pour les fautes commises contre les orthodoxes. Le 29 juin 2004, il partage « l'indignation et la douleur » d'Innocent III et prie Dieu de purifier la mémoire ; le discours ne contient aucune demande de pardon.
+
+FAUX : souffrances infligées aux Juifs, mépris des peuples, et, nommément en 2001 et 2004, le sac de Constantinople.
+JUSTE : souffrances infligées aux Juifs, mépris des peuples. Le sac de Constantinople, il l'a nommé expressément en 2001, à Athènes, puis en 2004.
+RAISON : Même erreur, non relevée par le rédacteur : la phrase range 2004 parmi les demandes de pardon. Vérifié à la source. À Athènes, le 4 mai 2001, le pape dit le « profond regret » des catholiques pour le sac et demande pardon à Dieu pour les fautes commises contre les orthodoxes. Le 29 juin 2004, il partage « l'indignation et la douleur » d'Innocent III et prie Dieu de purifier la mémoire ; le discours ne contient aucune demande de pardon.
+
+FAUX : demande pardon pour les péchés commis contre les orthodoxes, repris en 2004 devant Bartholomée.
+JUSTE : demande pardon pour les péchés commis contre les orthodoxes ; en 2004, devant Bartholomée, il redit sa douleur.
+RAISON : Même cause : « repris » laisse croire à une seconde demande de pardon.
+
+FAUX : massacrent les Juifs de Spire, Worms, Mayence et d'autres villes rhénanes
+JUSTE : s'en prennent aux Juifs de Spire, puis massacrent ceux de Worms, de Mayence et d'autres villes rhénanes
+RAISON : À Spire, une dizaine de Juifs sont tués et l'évêque Jean protège les autres. La communauté n'est pas massacrée comme à Worms ou à Mayence.
+
+FAUX : Avant le vote, chacun d'eux signe un engagement : s'il est élu, il travaillera de toutes ses forces à l'unité de l'Église, et il renoncera à la papauté
+JUSTE : Avant le vote, presque tous signent un engagement : celui qui sera élu travaillera de toutes ses forces à l'unité de l'Église, et il renoncera à la papauté
+RAISON : Le cours se contredit (leçon 6 : « presque tous ») ; dix-huit des vingt et un cardinaux ont signé.
+
+FAUX : leur valent la condamnation du concile de Vienne, publiée en 1317.
+JUSTE : valent à leur état de vie le blâme du concile de Vienne, publié en 1317, qui admet pourtant que des femmes fidèles vivent en communauté dans la pénitence.
+RAISON : Raccourci trompeur relevé par le rédacteur, confirmé : le corps de la leçon dit que le concile condamne des erreurs, blâme l'état de vie, et admet la vie commune des femmes fidèles.
+
+FAUX : où quelque deux cents cathares qui refusaient d'abjurer furent brûlés
+JUSTE : où plus de deux cents cathares qui refusaient d'abjurer furent brûlés
+RAISON : Accord avec le cours 7, qui donne 210 à 225. Relevé par le rédacteur, confirmé.
+
+FAUX : la pénitence publique, accordée une seule fois dans la vie,
+JUSTE : la pénitence publique, accordée rarement et, dans certaines régions, une seule fois dans la vie,
+RAISON : Le Catéchisme dit « dans certaines régions » ; même correction que dans le cours 29.
+
+FAUX : en 1394, les cardinaux d'Avignon s'engagent à travailler
+JUSTE : en 1394, presque tous les cardinaux d'Avignon s'engagent à travailler
+RAISON : Dix-huit des vingt et un cardinaux ont signé ; accord avec la phrase corrigée de la même leçon.
+
+FAUX : les cardinaux d'Avignon s'étaient engagés à travailler à l'unité
+JUSTE : presque tous les cardinaux d'Avignon s'étaient engagés à travailler à l'unité
+RAISON : Dix-huit des vingt et un cardinaux ont signé ; accord avec la phrase corrigée de la même leçon.
+
+FAUX : attribuées aux béguines et aux bégards et blâme leur état de vie ; ses décrets sont publiés en 1317.
+JUSTE : attribuées aux béguines et aux bégards et interdit leur état de vie sans règle approuvée ; ses décrets sont publiés en 1317.
+RAISON : Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.
+
+FAUX : valent à leur état de vie le blâme du concile de Vienne, publié en 1317, qui admet pourtant que des femmes fidèles vivent en communauté dans la pénitence.
+JUSTE : conduisent le concile de Vienne à interdire leur état de vie, par un décret publié en 1317, qui admet pourtant que des femmes fidèles vivent en communauté dans la pénitence.
+RAISON : Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours. La phrase corrigée se lisait mal (« leur vie sans règle vaut à leur état de vie… »).
+
+FAUX : attribuées aux béguines et aux bégards et blâme leur état de vie, décrets publiés en 1317.
+JUSTE : attribuées aux béguines et aux bégards et interdit leur état de vie, sauf pour les femmes fidèles qui vivent dans la pénitence ; ses décrets sont publiés en 1317.
+RAISON : Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.
+
+FAUX : et blâmé une vie consacrée sans règle ; mais Jean XXII a précisé ensuite
+JUSTE : et interdit leur état de vie sans règle approuvée ; mais il a excepté les femmes fidèles qui vivent dans la pénitence, et Jean XXII a précisé ensuite
+RAISON : Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.

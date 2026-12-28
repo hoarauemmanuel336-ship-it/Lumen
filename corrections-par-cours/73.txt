@@ -1,0 +1,31 @@
+FAUX : L'Ancienne Alliance en cinq phrases
+JUSTE : L'ancienne Alliance en cinq phrases
+RAISON : Confirmée : « l'ancienne Alliance » sur le site.
+
+FAUX : L'Ancienne Alliance demandait aux prêtres
+JUSTE : L'ancienne Alliance demandait aux prêtres
+RAISON : Confirmée : « l'ancienne Alliance » sur le site.
+
+FAUX : L'Ancienne Alliance exigeait des prêtres
+JUSTE : L'ancienne Alliance exigeait des prêtres
+RAISON : Confirmée : « l'ancienne Alliance » sur le site.
+
+FAUX : le Christ a donné aux apôtres des compagnons
+JUSTE : le Christ a donné aux Apôtres des compagnons
+RAISON : Confirmée : il s'agit des Douze.
+
+FAUX : l'Esprit même qui a fait des apôtres les fondateurs des Églises
+JUSTE : l'Esprit même qui a fait des Apôtres les fondateurs des Églises
+RAISON : Confirmée : il s'agit des Douze.
+
+FAUX : douze hommes qu'il a nommés apôtres
+JUSTE : douze hommes qu'il a nommés Apôtres
+RAISON : Confirmée : reprise de Luc 6:13.
+
+FAUX : Pourquoi aucun concile ne s'est-il prononcé sur l'ordination des femmes avant le vingtième siècle ?
+JUSTE : Pourquoi aucun concile œcuménique n'a-t-il défini que le sacerdoce est réservé aux hommes ?
+RAISON : Confirmée : la question laisse croire qu'un concile l'a fait au XXe siècle. La rédaction proposée évite aussi « jamais prononcé sur l'ordination des femmes », trop large.
+
+FAUX : en pleine communion avec le pape, suivent cette discipline : Église gréco-catholique ukrainienne
+JUSTE : en pleine communion avec le pape, suivent presque toutes cette discipline : Église gréco-catholique ukrainienne
+RAISON : Les Églises syro-malabare et syro-malankare, en Inde, ont pour règle le célibat des prêtres.

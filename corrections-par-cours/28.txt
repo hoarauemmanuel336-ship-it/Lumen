@@ -1,0 +1,123 @@
+FAUX : y impose la doctrine d'Eutychès par la violence et refuse de lire
+JUSTE : y fait réhabiliter Eutychès par la violence et refuse de lire
+RAISON : Dioscore rejetait, contrairement à Eutychès, toute confusion et tout changement des natures ; il fut déposé pour discipline et non pour hérésie.
+
+FAUX : Dioscore imposa la doctrine d'Eutychès par la violence et refusa de lire
+JUSTE : Dioscore fit réhabiliter Eutychès par la violence et refusa de lire
+RAISON : Même raison.
+
+FAUX : une assemblée réunie à Éphèse a imposé la doctrine d'Eutychès.
+JUSTE : une assemblée réunie à Éphèse a déclaré Eutychès orthodoxe.
+RAISON : Même raison.
+
+FAUX : arracher une signature à Ossius centenaire
+JUSTE : arracher une signature à Ossius presque centenaire
+RAISON : Né vers 256, il signe en 357 ; partout ailleurs le cours écrit « presque centenaire ».
+
+FAUX : de Cyrille en taisant les natures et le concile de Chalcédoine.
+JUSTE : de Cyrille, sans dire ni une ni deux natures et sans reconnaître la définition de Chalcédoine.
+RAISON : L'édit nomme Chalcédoine une fois. Il évite « une nature » autant que « deux natures ».
+
+FAUX : de Cyrille en taisant Chalcédoine.
+JUSTE : de Cyrille sans reconnaître la définition de Chalcédoine.
+RAISON : Même raison.
+
+FAUX : condamne Nestorius et Eutychès et passe Chalcédoine sous silence.
+JUSTE : condamne Nestorius et Eutychès et passe sous silence la définition de Chalcédoine.
+RAISON : Même raison.
+
+FAUX : avait voulu passer Chalcédoine sous silence
+JUSTE : avait voulu passer sous silence la définition de Chalcédoine
+RAISON : Même raison.
+
+FAUX : Interrogé sur le corps du Christ, il refuse de dire qu'il est « consubstantiel à nous », c'est-à-dire de même nature que le nôtre.
+JUSTE : Interrogé sur le corps du Christ, il ne veut le dire « consubstantiel à nous », c'est-à-dire de même nature que le nôtre, que si on le lui ordonne.
+RAISON : La leçon 1 contredit la leçon 2, qui rapporte l'interrogatoire en détail.
+
+FAUX : « Voilà la foi des Apôtres ! Pierre a dit cela par Léon ! Léon et Cyrille ont enseigné la même chose ! »
+JUSTE : « voilà la foi des Apôtres », « Pierre a dit cela par Léon », « Léon et Cyrille ont enseigné la même chose ».
+RAISON : Trois acclamations séparées dans les actes, données comme d'un seul tenant.
+
+FAUX : Le schisme d'Antioche empêchait l'Alliance entre les nicéens
+JUSTE : Le schisme d'Antioche empêchait l'alliance entre les nicéens
+RAISON : Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.
+
+FAUX : Il exhorte Eutychès à se soumettre à ce que le pape de Rome écrira, parce que
+JUSTE : Il exhorte Eutychès à recevoir avec obéissance ce qu'a écrit le pape de la ville de Rome, parce que
+RAISON : La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.
+
+FAUX : Un évêque d'Occident dit ainsi, avant même que Léon se prononce, où se trouve
+JUSTE : Un évêque d'Occident dit ainsi, avant même que le concile se réunisse, où se trouve
+RAISON : Suite de la correction précédente : la lettre renvoie à un écrit du pape.
+
+FAUX : qui l'exhorte à se soumettre à ce que le pape écrira.
+JUSTE : qui l'exhorte à recevoir avec obéissance ce qu'a écrit le pape.
+RAISON : La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.
+
+FAUX : elle s'exprime ici spontanément, avant que Léon se prononce, et elle annonce
+JUSTE : elle s'exprime ici spontanément, avant que le concile se réunisse, et elle annonce
+RAISON : Même raison.
+
+FAUX : et Pierre Chrysologue l'invite à se soumettre à ce que le pape écrira
+JUSTE : et Pierre Chrysologue l'exhorte à recevoir avec obéissance ce qu'a écrit le pape
+RAISON : La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.
+
+FAUX : la démission de Germain et son refus sont bien attestés.
+JUSTE : le refus de Germain et son départ sont bien attestés.
+RAISON : Accord avec l'encadré corrigé de la même leçon.
+
+FAUX : quelles images elle autorise, où, quel honneur leur rendre
+JUSTE : quelles images elle veut, où, quel honneur leur rendre
+RAISON : Le concile veut que ces images soient placées : accord avec les corrections de la même leçon.
+
+FAUX : veut refaire l'unité en taisant Chalcédoine :
+JUSTE : veut refaire l'unité en taisant la définition de Chalcédoine :
+RAISON : L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.
+
+FAUX : qui tait Chalcédoine pour refaire l'unité
+JUSTE : qui tait la définition de Chalcédoine pour refaire l'unité
+RAISON : L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.
+
+FAUX : condamne Nestorius et Eutychès et se tait sur Chalcédoine.
+JUSTE : condamne Nestorius et Eutychès et passe sous silence la définition de Chalcédoine.
+RAISON : L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.
+
+FAUX : Il quitte sa charge et se retire dans sa maison familiale. Son collaborateur
+JUSTE : Il doit quitter sa charge et se retire dans sa maison familiale ; les sources le disent tantôt démissionnaire, tantôt déposé. Son collaborateur
+RAISON : Accorder les cours 28/8 (démission) et 24/12 (déposition) : les deux versions sont anciennes.
+
+FAUX : Ce qui est sûr, c'est la démission de Germain et la prise de position de l'empereur
+JUSTE : Ce qui est sûr, c'est le refus de Germain, son départ et la prise de position de l'empereur
+RAISON : Ce qui est sûr est le départ, non sa forme.
+
+FAUX : le deuxième mentionne la déposition du patriarche Germain, ce qui le place
+JUSTE : le deuxième mentionne le départ forcé du patriarche Germain, ce qui le place
+RAISON : Accord avec la leçon 2 du même cours. Confirme l'erreur 2 du rédacteur.
+
+FAUX : Il mentionne la déposition du patriarche Germain, qui s'est retiré en janvier 730.
+JUSTE : Il mentionne le départ forcé du patriarche Germain, en janvier 730.
+RAISON : La même phrase disait déposition et retrait.
+
+FAUX : comme la figure de la croix, peuvent être faites en peinture, en mosaïque ou en toute autre matière convenable, et placées dans les églises
+JUSTE : comme la figure de la croix, faites en peinture, en mosaïque ou en toute autre matière convenable, doivent être placées dans les églises
+RAISON : Le texte du concile dit que les images « doivent être placées » : ce n'est pas une simple autorisation.
+
+FAUX : des anges et des saints peuvent être faites et placées partout, et qu'on leur doit
+JUSTE : des anges et des saints doivent être placées dans les églises, les maisons et le long des chemins, et qu'on leur doit
+RAISON : Le texte du concile dit que les images « doivent être placées » : ce n'est pas une simple autorisation.
+
+FAUX : Quelles images le concile autorise-t-il, et où peuvent-elles être placées ?
+JUSTE : Quelles images le concile veut-il, et où doivent-elles être placées ?
+RAISON : Le texte du concile dit que les images « doivent être placées » : ce n'est pas une simple autorisation.
+
+FAUX : en toute matière convenable ; elles peuvent être placées dans les églises, sur les vases
+JUSTE : en toute matière convenable ; elles doivent être placées dans les églises, sur les vases
+RAISON : Le texte du concile dit que les images « doivent être placées » : ce n'est pas une simple autorisation.
+
+FAUX : des anges et des saints peuvent être faites et placées dans les églises, les maisons
+JUSTE : des anges et des saints doivent être placées dans les églises, les maisons
+RAISON : Le texte du concile dit que les images « doivent être placées » : ce n'est pas une simple autorisation.
+
+FAUX : Il autorise les images du Christ, de la Mère de Dieu, des anges et des saints, en peinture, en mosaïque ou en toute matière convenable. Elles peuvent être placées dans les églises
+JUSTE : Il veut des images du Christ, de la Mère de Dieu, des anges et des saints, en peinture, en mosaïque ou en toute matière convenable. Elles doivent être placées dans les églises
+RAISON : Le texte du concile dit que les images « doivent être placées » : ce n'est pas une simple autorisation.

@@ -1,0 +1,75 @@
+FAUX : Cet accord pèse lourd, parce que les deux évangélistes ne se sont pas copiés. Leurs scènes
+JUSTE : Cet accord pèse lourd, car la plupart des spécialistes pensent qu'aucun des deux évangélistes n'a copié l'autre. Leurs scènes
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : Parce que Matthieu et Luc ne dépendent pas l'un de l'autre pour l'enfance : leurs scènes
+JUSTE : Parce que Matthieu et Luc, selon la plupart des spécialistes, ne dépendent pas l'un de l'autre pour l'enfance : leurs scènes
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : viennent de deux traditions indépendantes et s'accordent sur une dizaine
+JUSTE : viennent de deux traditions différentes et s'accordent sur une dizaine
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : L'accord compte parce que les deux évangélistes ne se sont pas copiés : ils racontent
+JUSTE : L'accord compte parce que, selon la plupart des spécialistes, aucun des deux évangélistes n'a copié l'autre : ils racontent
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : Ils viennent donc de deux traditions indépendantes.
+JUSTE : Ils viennent donc sans doute de deux traditions indépendantes.
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : que leurs deux traditions indépendantes s'accordent sur
+JUSTE : que leurs deux traditions, très différentes, s'accordent sur
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : attestée par les deux récits indépendants et tenue
+JUSTE : attestée par deux récits très différents et tenue
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : Les deux récits viennent de traditions indépendantes et s'accordent
+JUSTE : Les deux récits viennent de traditions différentes et s'accordent
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : attestée par les deux récits indépendants. La foi
+JUSTE : attestée par deux récits très différents. La foi
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : attestée par deux traditions indépendantes et tenue
+JUSTE : attestée par deux traditions différentes et tenue
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : parce que Matthieu et Luc, deux traditions indépendantes, l'affirment
+JUSTE : parce que Matthieu et Luc, deux traditions différentes, l'affirment
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : pourtant tout différent et indépendant, sur les points
+JUSTE : pourtant tout différent, sur les points
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : avec le récit de Luc, témoin indépendant, sur la naissance
+JUSTE : avec le récit de Luc, pourtant très différent, sur la naissance
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : ce sur quoi les deux récits indépendants s'accordent
+JUSTE : ce sur quoi les deux récits, très différents, s'accordent
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : Et Luc, indépendant de Matthieu, s'accorde avec lui
+JUSTE : Et Luc, dont le récit est très différent, s'accorde avec lui
+RAISON : L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.
+
+FAUX : « D'Égypte, j'ai appelé mon fils » (Osée 11:1)
+JUSTE : « D'Égypte, j'ai appelé mon fils » (Matthieu 2:15)
+RAISON : La virgule et la majuscule sont celles de Matthieu 2:15 ; Osée 11:1 s'écrit « d’Égypte j’ai appelé mon fils ».
+
+FAUX : face à la fête romaine du Soleil invaincu, au solstice d'hiver, et le 6 janvier face à des fêtes païennes d'Égypte célébrées à cette date.
+JUSTE : face à la fête romaine du Soleil invaincu, au solstice d'hiver, et le 6 janvier face à des fêtes païennes d'Égypte célébrées à cette date. La fête du Soleil au 25 décembre n'est pourtant pas attestée avant la fête chrétienne, et beaucoup d'historiens préfèrent aujourd'hui le calcul.
+RAISON : Accord avec le cours 43, qui pèse les deux hypothèses.
+
+FAUX : Ils puisent donc à deux traditions distinctes.
+JUSTE : Ils puisent donc sans doute à deux traditions distinctes.
+RAISON : La phrase d'avant est maintenant nuancée ; la conclusion doit l'être aussi, comme dans le corrigé de la leçon.
+
+FAUX : « D'Égypte, j'ai appelé mon fils » (Matthieu 2:15).
+JUSTE : « D'Égypte, j'ai appelé mon fils » (Osée 11:1, cité en Matthieu 2:15).
+RAISON : L'exercice demande la parole des prophètes : la correction posée avait fait disparaître Osée du corrigé, alors que la scène suivante renvoie à Jérémie 31:15.

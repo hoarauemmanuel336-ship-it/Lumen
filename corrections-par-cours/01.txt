@@ -1,0 +1,39 @@
+FAUX : où il écrira sa loi dans les cœurs, donnera
+JUSTE : où il écrira sa Loi dans les cœurs, donnera
+RAISON : La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.
+
+FAUX : où Dieu écrit sa loi dans les cœurs, donne son Esprit et pardonne
+JUSTE : où Dieu écrit sa Loi dans les cœurs, donne son Esprit et pardonne
+RAISON : La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.
+
+FAUX : . La loi reste au centre.
+JUSTE : . La Loi reste au centre.
+RAISON : La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.
+
+FAUX : dans l'Alliance nouvelle, Dieu écrit sa loi dans les cœurs, donne son Esprit (
+JUSTE : dans l'Alliance nouvelle, Dieu écrit sa Loi dans les cœurs, donne son Esprit (
+RAISON : La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.
+
+FAUX : l'Alliance nouvelle donnera l'Esprit qui écrit la loi dans les cœurs.
+JUSTE : l'Alliance nouvelle donnera l'Esprit qui écrit la Loi dans les cœurs.
+RAISON : Même minuscule, cinquième endroit, que le rédacteur n'avait pas relevé.
+
+FAUX : Une loi écrite dans les cœurs, l'Esprit, le pardon
+JUSTE : La Loi écrite dans les cœurs, l'Esprit, le pardon
+RAISON : Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.
+
+FAUX : Où est la loi
+JUSTE : Où est la Loi
+RAISON : Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.
+
+FAUX : confessa le Fils « de même nature que le Père ».
+JUSTE : confessa le Fils « consubstantiel au Père ».
+RAISON : « De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.
+
+FAUX : « de même substance » : le Fils est de même nature que le Père.
+JUSTE : « de même substance » : le Fils est, avec le Père, un seul Dieu.
+RAISON : « De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.
+
+FAUX : confesse le Fils « de même nature que le Père » au concile de Nicée
+JUSTE : confesse le Fils « consubstantiel au Père » depuis le concile de Nicée
+RAISON : « De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.

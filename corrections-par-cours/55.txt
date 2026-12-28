@@ -1,0 +1,23 @@
+FAUX : la crise arienne, où une grande partie des évêques signa des formules ariennes.
+JUSTE : la crise arienne, où une grande partie des évêques signa des formules qui laissaient de côté la foi de Nicée.
+RAISON : Erreur 2 du rédacteur, confirmée : la formule de Rimini évitait les mots de Nicée sans reprendre la thèse d'Arius, et le corps de la leçon le dit bien.
+
+FAUX : Dans la crise arienne, une grande partie des évêques signa des formules ariennes
+JUSTE : Dans la crise arienne, une grande partie des évêques signa des formules qui laissaient de côté la foi de Nicée
+RAISON : Même erreur.
+
+FAUX : bien des évêques ont soutenu des formules ariennes.
+JUSTE : bien des évêques ont soutenu des formules qui laissaient de côté la foi de Nicée.
+RAISON : Même erreur, à un troisième endroit que le rédacteur n'avait pas relevé.
+
+FAUX : De ces Églises, il ne reste aujourd'hui que des ruines et des noms.
+JUSTE : De ces Églises antiques, il ne reste guère que des ruines et des noms, même si une petite communauté catholique, née bien plus tard, vit aujourd'hui à Annaba, l'ancienne Hippone.
+RAISON : Une communauté catholique vit à Annaba ; Léon XIV y a célébré la messe le 14 avril 2026.
+
+FAUX : elle vise la conversion du pécheur, qui reste un frère à regagner.
+JUSTE : elle vise la conversion du pécheur, qui reste un frère à regagner, et la protection de la communauté.
+RAISON : Le corps de la leçon donne les deux buts ; L'essentiel n'en gardait qu'un.
+
+FAUX : elle vise la conversion du pécheur, qui reste un frère à regagner, et la protection de la communauté.
+JUSTE : elle vise la protection de la communauté et la conversion du pécheur, qui reste un frère à regagner.
+RAISON : Raccord : « à regagner, et la protection » se lisait comme un second complément de « regagner ».

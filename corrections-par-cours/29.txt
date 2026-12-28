@@ -1,0 +1,31 @@
+FAUX : n'était accordée que rarement et, dans bien des régions, une seule fois dans la vie
+JUSTE : n'était accordée que rarement et, dans certaines régions, une seule fois dans la vie
+RAISON : Le Catéchisme dit « dans certaines régions ».
+
+FAUX : un faux du VIIIe siècle que l'on croyait alors authentique.
+JUSTE : un faux fabriqué entre 750 et 850 environ, que l'on croyait alors authentique.
+RAISON : La date et le lieu sont discutés (Rome au VIIIe siècle, ou pays franc au IXe) ; la phrase tranche là où le cours 5 laisse la question ouverte. Relevé par le rédacteur, confirmé.
+
+FAUX : Troisième concile de Tolède : le Filioque dans le symbole.
+JUSTE : Troisième concile de Tolède : l'Esprit confessé comme procédant du Père et du Fils.
+RAISON : Le texte de la leçon dit que les historiens ne sont pas sûrs que le mot figurait dans le symbole dès 589. Relevé par le rédacteur, confirmé.
+
+FAUX : L'ajout apparaît en Espagne, dans le symbole du troisième concile de Tolède, en 589. L'usage passe en Gaule
+JUSTE : L'ajout vient d'Espagne : le troisième concile de Tolède, en 589, professe que l'Esprit procède du Père et du Fils, et les mots entrent ensuite dans le symbole. L'usage passe en Gaule
+RAISON : Même raison.
+
+FAUX : pour réconcilier les adversaires de Chalcédoine en passant ce concile sous silence ;
+JUSTE : pour réconcilier les adversaires de Chalcédoine en passant sous silence la définition de ce concile ;
+RAISON : L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.
+
+FAUX : qui passe Chalcédoine sous silence, et le pape
+JUSTE : qui passe sous silence la définition de Chalcédoine, et le pape
+RAISON : L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.
+
+FAUX : qui passait Chalcédoine sous silence ;
+JUSTE : qui passait sous silence la définition de Chalcédoine ;
+RAISON : L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.
+
+FAUX : les adversaires du concile de Chalcédoine en évitant d'en parler.
+JUSTE : les adversaires du concile de Chalcédoine sans reconnaître sa définition.
+RAISON : L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.

@@ -25,6 +25,9 @@ Emmanuel, le propriétaire du site Lumen (catholique), a demandé pour chaque pa
    - Chaque chose s'explique aussi bien que dans un cours : la question, la raison, le cas concret, le texte qui la porte et ce qu'il montre.
 5. Assemble : `python3 /home/claude/abreges/assembler.py <NOM>` jusqu'à ce qu'il passe. Relis l'initiation entière, à froid, du début à la fin : le fil se suit, rien n'est dit deux fois, tout ce qu'un exercice demande a été enseigné, la prose suit humaniser.
 
+## Les textes des cours
+`cours/NN/*.txt` et les plans portent les corrections faites aux cours le 28 décembre 2026 (ils ont été refaits ce jour-là à 20 h 50 : si tu les avais lus avant, relis `corrections-par-cours/NN.txt`, la liste des erreurs corrigées, et vérifie que tu n'en as repris aucune).
+
 ## Règles
 - Tout vient des cours : aucun fait, chiffre, date, citation ou numéro de mémoire. Les conditions, les nuances et les degrés d'autorité ou de certitude restent. Doctrine catholique ; les autres se reconnaissent dans ce qui est dit d'eux ; respect des personnes sur les sujets douloureux.
 - Versets `{Référence|texte exact de la Chérubin}`, dossier `echo /root/.claude/skills/synced/*/bible/cherubin` ; vouvoiement ; apostrophes droites, « », jamais de tiret long ; aucun renvoi vers un autre cours, aucune mention d'« abrégé » dans tes ajouts.

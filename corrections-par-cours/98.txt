@@ -1,0 +1,23 @@
+FAUX : Un ministre catholique les donne aux autres chrétiens en danger de mort ou en grave nécessité, s'ils ne peuvent aller vers leur ministre, les demandent spontanément et manifestent la foi catholique sur ces sacrements (canon 844 §4).
+JUSTE : Un ministre catholique les donne aux autres chrétiens en danger de mort, ou dans une autre grave nécessité jugée telle par l'évêque ou la conférence des évêques, s'ils ne peuvent aller vers leur ministre, les demandent spontanément, manifestent la foi catholique sur ces sacrements et sont bien disposés (canon 844 §4).
+RAISON : Erreur 1 du rédacteur, confirmée : le jugement de l'évêque et les bonnes dispositions manquent dans la phrase à apprendre.
+
+FAUX : et aux autres chrétiens en danger de mort ou en grave nécessité, s'ils partagent la foi catholique sur ces sacrements (§4).
+JUSTE : et aux autres chrétiens en danger de mort ou en grave nécessité, à des conditions plus strictes, dont la foi catholique sur ces sacrements (§4).
+RAISON : La phrase présentait la foi comme seule condition.
+
+FAUX : a entraîné l'excommunication des évêques consécrateurs et des évêques consacrés.
+JUSTE : a entraîné l'excommunication de Mgr Lefebvre et des évêques consacrés.
+RAISON : Le texte du pape du 2 juillet 1988 nomme Mgr Lefebvre et les quatre consacrés. L'excommunication de l'évêque assistant, Mgr de Castro Mayer, est dans le décret de la veille, au titre du schisme, comme le dit le cours 13.
+
+FAUX : aux nations par les douze apôtres
+JUSTE : aux nations par les douze Apôtres
+RAISON : Même règle que dans le thème 94 : majuscule aux Apôtres.
+
+FAUX : « Enseignement des douze apôtres »
+JUSTE : « Enseignement des douze Apôtres »
+RAISON : Même règle.
+
+FAUX : aux consécrateurs et aux consacrés ;
+JUSTE : à Mgr Lefebvre et aux quatre évêques consacrés ;
+RAISON : Accord avec le cours 9, leçon 2, corrigé, et le cours 13 : l'évêque assistant a été visé au titre du schisme, et non de la consécration sans mandat.

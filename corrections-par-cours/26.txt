@@ -1,0 +1,79 @@
+FAUX : Elle enseigne aussi que le Christ est mort pour tous, ce qu'Augustin lui-même a toujours tenu. Le concile de Quierzy, en 853, l'a affirmé contre le moine Gottschalk
+JUSTE : Elle enseigne aussi que le Christ est mort pour tous. Augustin l'écrit avec saint Paul (La Cité de Dieu XX, 6), mais il dit ailleurs qu'aucun de ceux pour qui le Christ est mort ne se perd (Lettre 169, 4) : sur ce point, ses formules ne s'accordent pas toujours. Le concile de Quierzy, en 853, a affirmé que le Christ a souffert pour tous, contre le moine Gottschalk
+RAISON : « A toujours tenu » est inexact. La Lettre 169 dit que pas un ne périt de ceux pour qui le Christ est mort, et le Traité 48, 4 sur Jean dit des prédestinés à la perte qu'ils n'ont pas été acquis au prix de son sang.
+
+FAUX : Il a fermement refusé deux choses : la mort et la torture. Quand des donatistes
+JUSTE : Il a fermement refusé deux choses : la mort et la torture. Il admettait en revanche les coups de verges, dont usaient alors les maîtres d'école et les parents (Lettre 133, 2). Quand des donatistes
+RAISON : Sans ce fait, le lecteur se trompe sur ce qu'Augustin appelait douceur : dans la même lettre où il demande la clémence, il loue Marcellin d'avoir obtenu les aveux par les verges.
+
+FAUX : « Par eux-mêmes » : leur malice vient de leur volonté.
+JUSTE : « D'eux-mêmes » : leur malice vient de leur volonté.
+RAISON : Le commentaire reprend des mots qui ne sont pas dans la citation, une ligne plus haut. Relevé par le rédacteur, confirmé.
+
+FAUX : Nébride
+JUSTE : Nébridius
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, le diagramme et l'abrégé. Relevé par le rédacteur, confirmé : treize emplois, aucun dans une citation.
+
+FAUX : la justice du Christ comptée au croyant sans le transformer,
+JUSTE : la justice du Christ comptée au croyant et qui lui reste extérieure,
+RAISON : Luther ne dit pas que le croyant n'est pas transformé : il dit que cette transformation ne fait pas sa justice. La leçon le formule bien ailleurs (l. 790 et 833).
+
+FAUX : argument de son ami Nébride suffit à les réfuter
+JUSTE : argument de son ami Nébridius suffit à les réfuter
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : l'avait apprise de son ami Nébride, à Carthage déjà, et
+JUSTE : l'avait apprise de son ami Nébridius, à Carthage déjà, et
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : Confessions. Nébride posait aux manichéens
+JUSTE : Confessions. Nébridius posait aux manichéens
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : Dieu. L'argument de Nébride ruine le système : si
+JUSTE : Dieu. L'argument de Nébridius ruine le système : si
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : objection qu'Augustin tient de son ami Nébride : si les Ténèbres pouvaient
+JUSTE : objection qu'Augustin tient de son ami Nébridius : si les Ténèbres pouvaient
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : nom="L'alternative de Nébride" niveau="2">Exposez l'argument de Nébride sous forme d'alternative,
+JUSTE : nom="L'alternative de Nébridius" niveau="2">Exposez l'argument de Nébridius sous forme d'alternative,
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : vulnérable : l'argument de Nébride montre que ce Dieu-là
+JUSTE : vulnérable : l'argument de Nébridius montre que ce Dieu-là
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : L'argument de Nébride contre le dualisme (
+JUSTE : L'argument de Nébridius contre le dualisme (
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : C'est l'argument de Nébride, posé cette fois en
+JUSTE : C'est l'argument de Nébridius, posé cette fois en
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : C'est l'argument de Nébride, l'ami d'Augustin, qui
+JUSTE : C'est l'argument de Nébridius, l'ami d'Augustin, qui
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : c'est l'argument de Nébride (leçon
+JUSTE : c'est l'argument de Nébridius (leçon
+RAISON : Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.
+
+FAUX : et l'héritage de cette Alliance dans l'Église.
+JUSTE : et l'héritage de cette alliance dans l'Église.
+RAISON : Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.
+
+FAUX : ont reçu cette Alliance de la foi et de la raison.
+JUSTE : ont reçu cette alliance de la foi et de la raison.
+RAISON : Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.
+
+FAUX : et le jugement de l'Église sur cette Alliance.
+JUSTE : et le jugement de l'Église sur cette alliance.
+RAISON : Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.
+
+FAUX : « Mais ce sont eux qui, par eux-mêmes, se sont rendus mauvais »
+JUSTE : « Mais ce sont eux qui, d'eux-mêmes, se sont rendus mauvais »
+RAISON : La leçon cite le concile avec « d'eux-mêmes » : même citation, mêmes mots.

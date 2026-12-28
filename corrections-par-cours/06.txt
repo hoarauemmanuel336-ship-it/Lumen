@@ -1,0 +1,211 @@
+FAUX : Des recherches récentes montrent pourtant que notre odorat vaut bien mieux qu'on ne l'a cru. Aristote en tire une conséquence sur le langage : nous n'avons presque pas de mots propres pour les odeurs. Nous les nommons d'après leur source (une odeur de rose, de brûlé) ou d'après les saveurs (une odeur douce, une odeur âcre). Faute de mots pour elles, nous les désignons par ce qui leur ressemble.
+JUSTE : Aristote rattache à cette faiblesse la pauvreté de notre langage : nous n'avons presque pas de mots propres pour les odeurs. Nous les nommons d'après leur source (une odeur de rose, de brûlé) ou d'après les saveurs (une odeur douce, une odeur âcre). Faute de mots pour elles, nous les désignons par ce qui leur ressemble. Des recherches récentes montrent pourtant que notre odorat vaut bien mieux qu'on ne l'a cru.
+RAISON : Raccord perdu par la correction : « en tire » renvoyait aux recherches récentes, insérées juste avant, au lieu de la remarque d'Aristote. La phrase sur les recherches passe à la fin du paragraphe.
+
+FAUX : L'idée vaut pour la main de l'homme, que guide son intelligence.
+JUSTE : 
+RAISON : Redite avec le paragraphe suivant, qui porte tout entier sur la main.
+
+FAUX : La main en est le signe le plus clair. Aristote l'appelle
+JUSTE : La main montre le mieux ce lien entre le toucher et l'intelligence. Aristote l'appelle
+RAISON : Après l'ajout sur la taupe, « en » ne renvoyait plus à rien de clair.
+
+FAUX : elle tient le milieu entre deux excès, ce milieu
+JUSTE : elle tient le milieu entre deux vices, l'un par excès, l'autre par défaut, ce milieu
+RAISON : Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts.
+
+FAUX : nom="Un milieu entre deux excès"
+JUSTE : nom="Un milieu entre deux vices"
+RAISON : Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts. Le corrigé dit lui-même « par excès » et « par défaut ».
+
+FAUX : la foi est le commencement, le fondement et la racine de toute justification
+JUSTE : la foi est le commencement du salut, le fondement et la racine de toute justification
+RAISON : Le concile dit la foi commencement du salut de l'homme, fondement et racine de toute justification ; la même leçon le cite exactement plus haut.
+
+FAUX : « Les apôtres sont des hommes »
+JUSTE : « Les Apôtres sont des hommes »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « Les apôtres sont douze »
+JUSTE : « Les Apôtres sont douze »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « les apôtres sont des hommes »
+JUSTE : « les Apôtres sont des hommes »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : Dans « les apôtres sont douze »
+JUSTE : Dans « les Apôtres sont douze »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : D'autres, comme « les apôtres »
+JUSTE : D'autres, comme « les Apôtres »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : ne parlent pas des apôtres de la même manière
+JUSTE : ne parlent pas des Apôtres de la même manière
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : dans « tous les apôtres s'enfuirent »
+JUSTE : dans « tous les Apôtres s'enfuirent »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : puis dites si « les apôtres » est pris
+JUSTE : puis dites si « les Apôtres » est pris
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « Les apôtres furent témoins de la Résurrection »
+JUSTE : « Les Apôtres furent témoins de la Résurrection »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : dans « Les apôtres étaient douze »
+JUSTE : dans « Les Apôtres étaient douze »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : Dans « les apôtres furent témoins
+JUSTE : Dans « les Apôtres furent témoins
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : Dans « les apôtres étaient douze », il est pris
+JUSTE : Dans « les Apôtres étaient douze », il est pris
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « les apôtres prêchent »
+JUSTE : « les Apôtres prêchent »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « les apôtres sont prêchant »
+JUSTE : « les Apôtres sont prêchant »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « les apôtres sont des témoins
+JUSTE : « les Apôtres sont des témoins
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « les apôtres étaient douze » ne veut
+JUSTE : « les Apôtres étaient douze » ne veut
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « Les apôtres furent témoins de la résurrection. »
+JUSTE : « Les Apôtres furent témoins de la résurrection. »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : sont successeurs des apôtres. »
+JUSTE : sont successeurs des Apôtres. »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « tous les apôtres sont morts martyrs »
+JUSTE : « tous les Apôtres sont morts martyrs »
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « tous les apôtres, sauf Judas
+JUSTE : « tous les Apôtres, sauf Judas
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « Tous les apôtres, sauf Jean
+JUSTE : « Tous les Apôtres, sauf Jean
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « tous les apôtres autres que Jean
+JUSTE : « tous les Apôtres autres que Jean
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : ou bien les apôtres ont menti
+JUSTE : ou bien les Apôtres ont menti
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « Les apôtres ont menti
+JUSTE : « Les Apôtres ont menti
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « Les apôtres sont envoyés du Christ
+JUSTE : « Les Apôtres sont envoyés du Christ
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : donc les apôtres doivent être écoutés
+JUSTE : donc les Apôtres doivent être écoutés
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : « Les apôtres étaient douze ; or Pierre
+JUSTE : « Les Apôtres étaient douze ; or Pierre
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : Dans la vue, aucun changement physique n'affecte ni l'organe ni l'objet : la couleur est reçue sans que l'œil s'échauffe ou se colore.
+JUSTE : Dans la vue, selon lui, aucun changement physique n'affecte ni l'organe ni l'objet : la couleur est reçue sans que l'œil s'échauffe ou se colore.
+RAISON : L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.
+
+FAUX : Saint Thomas fait ici une remarque. Dans la vue, aucun changement physique n'affecte ni l'organe ni l'objet. L'œil qui voit le feu ne brûle pas ; l'objet que l'on regarde n'est pas modifié par le regard. La forme visible est reçue sans le moindre échange matériel. Pour cette raison, dit-il,
+JUSTE : Saint Thomas fait ici une remarque. Dans la vue, aucun changement physique n'affecte, selon lui, ni l'organe ni l'objet. L'œil qui voit le feu ne brûle pas ; l'objet que l'on regarde n'est pas modifié par le regard. On sait aujourd'hui que la lumière modifie bien la rétine ; il reste vrai que l'œil ne devient pas rouge en voyant le rouge. Pour cette raison, dit saint Thomas,
+RAISON : L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas. « Sans le moindre échange matériel » est faux.
+
+FAUX : Elle est la plus immatérielle : elle reçoit la forme sans changement physique, ce qui la rapproche de l'intelligence, entièrement libre de la matière dans son acte.
+JUSTE : Elle est, pour saint Thomas, la plus immatérielle : l'œil reçoit la couleur sans se colorer lui-même, ce qui la rapproche de l'intelligence, entièrement libre de la matière dans son acte.
+RAISON : L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.
+
+FAUX : La vue, qui reçoit la couleur sans changement physique et montre le plus de différences, est le sens le plus proche de l'intelligence
+JUSTE : La vue, qui montre le plus de différences et embrasse un ensemble d'un seul regard, est le sens le plus proche de l'intelligence
+RAISON : L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.
+
+FAUX : La vue reçoit sa forme sans aucun changement physique : saint Thomas la dit le plus spirituel des sens.
+JUSTE : Saint Thomas dit la vue le plus spirituel des sens, parce que l'œil reçoit la couleur sans se colorer lui-même.
+RAISON : L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.
+
+FAUX : Elle est la plus immatérielle, puisqu'elle reçoit la forme sans changement physique ni de l'organe ni de l'objet.
+JUSTE : Elle est, pour saint Thomas, la plus immatérielle, puisque l'œil reçoit la couleur sans se colorer lui-même.
+RAISON : L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.
+
+FAUX : Donner l'objet propre de l'odorat et montrer, par le langage, que l'homme le possède faiblement.
+JUSTE : Donner l'objet propre de l'odorat et expliquer pourquoi Aristote juge, d'après le langage, qu'il est faible chez l'homme.
+RAISON : La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.
+
+FAUX : Le chien suit une piste vieille de plusieurs heures ; nous sentons à peine une odeur forte. Il en tire une conséquence sur le langage : nous n'avons presque pas de mots propres pour les odeurs.
+JUSTE : Le chien, en effet, suit une piste vieille de plusieurs heures. Des recherches récentes montrent pourtant que notre odorat vaut bien mieux qu'on ne l'a cru. Aristote en tire une conséquence sur le langage : nous n'avons presque pas de mots propres pour les odeurs.
+RAISON : La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots. « Nous sentons à peine une odeur forte » est faux.
+
+FAUX : Faute de bien les distinguer, nous les désignons par ce qui leur ressemble.
+JUSTE : Faute de mots pour elles, nous les désignons par ce qui leur ressemble.
+RAISON : La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.
+
+FAUX : Parce que l'odorat de l'homme discerne mal les odeurs, si bien que nous manquons de mots propres pour elles.
+JUSTE : Parce que nous manquons de mots propres pour elles. Aristote l'explique par un odorat qui les discerne mal.
+RAISON : La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.
+
+FAUX : Montrer que le toucher est le sens fondamental, présent chez tout animal, et le plus fin chez l'homme.
+JUSTE : Montrer que le toucher est le sens fondamental, présent chez tout animal, et dire ce qu'Aristote voit dans sa finesse chez l'homme.
+RAISON : C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.
+
+FAUX : Le plus fin chez l'homme
+JUSTE : Sa finesse chez l'homme
+RAISON : C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.
+
+FAUX : signe d'un corps bien proportionné, accordé à une âme intelligente (Somme de théologie I, q. 76, a. 5).
+JUSTE : signe d'un corps bien proportionné, accordé à une âme intelligente (Somme de théologie I, q. 76, a. 5). Pris à la lettre, « tous » est de trop : une taupe d'Amérique a sur le museau une peau plus riche en nerfs que toute autre connue chez les mammifères. L'idée vaut pour la main de l'homme, que guide son intelligence.
+RAISON : C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.
+
+FAUX : L'odorat perçoit l'odeur à distance, faiblement chez l'homme ; le goût perçoit la saveur au contact et n'est qu'une forme de toucher ; le toucher perçoit les qualités tangibles, il est présent chez tout animal parce qu'il garde la vie, et il est chez l'homme le plus fin de tous.
+JUSTE : L'odorat perçoit l'odeur à distance ; le goût perçoit la saveur au contact et n'est qu'une forme de toucher ; le toucher perçoit les qualités tangibles, il est présent chez tout animal parce qu'il garde la vie, et sa finesse chez l'homme est, pour Aristote et saint Thomas, le signe d'un corps fait pour une âme intelligente.
+RAISON : C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères. La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.
+
+FAUX : L'objet propre de l'odorat est l'odeur, perçue à distance ; l'homme le possède faiblement, mais il agit fortement sur ses affections.
+JUSTE : L'objet propre de l'odorat est l'odeur, perçue à distance ; l'homme a peu de mots pour la dire, mais elle agit fortement sur ses affections.
+RAISON : La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.
+
+FAUX : L'homme a le toucher le plus fin de tous les animaux, signe d'un corps accordé à une âme intelligente.
+JUSTE : Pour Aristote et saint Thomas, la finesse du toucher de l'homme est le signe d'un corps accordé à une âme intelligente.
+RAISON : C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.
+
+FAUX : Montrez ensuite, par la manière dont nous nommons les odeurs, que l'odorat de l'homme est faible.
+JUSTE : Dites ensuite ce qu'Aristote conclut de la manière dont nous nommons les odeurs.
+RAISON : La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots. Le corrigé répond déjà en ces termes (« Aristote en conclut… »).
+
+FAUX : Je sais donner l'objet propre de l'odorat et montrer, par le langage, que l'homme le possède faiblement.
+JUSTE : Je sais donner l'objet propre de l'odorat et expliquer pourquoi Aristote juge, d'après le langage, qu'il est faible chez l'homme.
+RAISON : La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.
+
+FAUX : Je sais montrer que le toucher est le sens fondamental, présent chez tout animal, et le plus fin chez l'homme.
+JUSTE : Je sais montrer que le toucher est le sens fondamental, présent chez tout animal, et dire ce qu'Aristote voit dans sa finesse chez l'homme.
+RAISON : C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.
+
+FAUX : Dieu et l'âme, qui ne sont pas des phénomènes, échappent à toute connaissance.
+JUSTE : Dieu et l'âme, qui ne sont pas des phénomènes, échappent à toute connaissance. Kant ne les niait pas : il disait avoir limité le savoir pour faire place à la foi, une foi que la raison tire des exigences de la morale. L'Église enseigne davantage : la raison peut connaître Dieu avec certitude.
+RAISON : Sans cette précision, Kant paraît nier Dieu et l'âme.

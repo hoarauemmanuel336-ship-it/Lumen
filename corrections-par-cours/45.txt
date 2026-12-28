@@ -1,0 +1,19 @@
+FAUX : c'est l'enseignement commun des théologiens, tenu pour certain, parce qu'il découle directement de l'union hypostatique.
+JUSTE : c'est une doctrine proche de la foi, que l'Église a toujours tenue et que les théologiens tiennent pour révélée, parce qu'elle découle directement de l'union hypostatique.
+RAISON : Contradiction avec le cours 4, leçon 11, qui dit « proche de la foi ». Ce degré est le bon : le canon 12 de 553, cité dans les deux leçons, condamne celui qui fait du Christ un homme devenu impeccable après sa résurrection. « Certain » qualifie mieux l'explication (d'où vient cette impossibilité) que le fait lui-même.
+
+FAUX : c'est l'enseignement commun et certain des théologiens.
+JUSTE : c'est une doctrine proche de la foi, que l'Église a toujours tenue.
+RAISON : Même accord.
+
+FAUX : elle est l'enseignement commun des théologiens, tenu pour certain, tandis que
+JUSTE : elle est une doctrine proche de la foi, que l'Église a toujours tenue, tandis que
+RAISON : Même accord.
+
+FAUX : la remplace par un décret appelé le Typos, la « règle » :
+JUSTE : la remplace par un décret appelé le Typos, la « règle », ou en français le Type :
+RAISON : Le cours 4, le diagramme et les abrégés 24 et 28 disent « le Type » : le lecteur doit savoir que c'est le même texte. Une phrase suffit, sans changer les autres mentions.
+
+FAUX : elle est une doctrine proche de la foi, que l'Église a toujours tenue, tandis que
+JUSTE : elle est proche de la foi, et l'Église l'a toujours tenue, tandis que
+RAISON : Le sujet est déjà « cette doctrine » : « cette doctrine… est une doctrine ».

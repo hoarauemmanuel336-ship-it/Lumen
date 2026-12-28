@@ -1,0 +1,163 @@
+FAUX : je leur dirai : « Le Dieu de vos pères m'a envoyé vers vous. » S'ils me demandent : « Quel est son nom ? », que
+JUSTE : je leur dirai : ‘Le Dieu de vos pères m'a envoyé vers vous.' S'ils me demandent : ‘Quel est son nom ?', que
+RAISON : Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.
+
+FAUX : “Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”
+JUSTE : “Voici ce que tu diras aux fils d'Israël : ‘Je Suis' m'a envoyé vers vous.”
+RAISON : Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.
+
+FAUX : “Tu parleras ainsi aux fils d'Israël : « Le Seigneur, le Dieu de vos pères, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob, m'a envoyé vers vous. »
+JUSTE : “Tu parleras ainsi aux fils d'Israël : ‘Le Seigneur, le Dieu de vos pères, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob, m'a envoyé vers vous.'
+RAISON : Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.
+
+FAUX : a été écrit en grec dans la seconde moitié du Ier siècle.
+JUSTE : a été écrit en grec, pour l'essentiel dans la seconde moitié du Ier siècle.
+RAISON : Accord avec la datation posée dans le cours 6 (« ou tout début du deuxième ») et avec le diagramme, qui dit « pour l'essentiel ».
+
+FAUX : Nouveau TestamentSeconde moitié du Ier siècle
+JUSTE : Nouveau TestamentPour l'essentiel, seconde moitié du Ier siècle
+RAISON : Même raison.
+
+FAUX : et ses livres complets de deux cent cinquante à trois cents ans
+JUSTE : et ses codex complets de deux cent cinquante à trois cents ans
+RAISON : Le tableau de la leçon parle des codex complets du IVe siècle ; des livres entiers sont copiés bien plus tôt.
+
+FAUX : À partir du VIIe siècle environ, des savants juifs, les massorètes, à l'œuvre du VIe au Xe siècle, ont ajouté
+JUSTE : À partir du VIIe siècle environ, les massorètes, des savants juifs à l'œuvre du VIe au Xe siècle, ont ajouté
+RAISON : Phrase alourdie par la correction : deux appositions de suite.
+
+FAUX : Pourquoi presque toutes les Bibles catholiques écrivent-elles
+JUSTE : Pourquoi la plupart des Bibles catholiques écrivent-elles
+RAISON : Accord avec les six corrections de la même leçon (« la plupart »).
+
+FAUX : L'araméen, parlé en Palestine et vers l'Orient, n'aurait pas été compris dans ces villes.
+JUSTE : L'araméen, parlé en Palestine et vers l'Orient, n'aurait pas été compris à Corinthe ou à Rome.
+RAISON : La phrase d'avant nomme Antioche, en Syrie, où l'on comprenait aussi l'araméen : « dans ces villes » est faux.
+
+FAUX : l'amour, un nom rare que la Septante avait rendu courant, l'assemblée de la cité,
+JUSTE : l'amour (agapè, un nom rare que la Septante avait rendu courant), l'assemblée de la cité,
+RAISON : L'apposition au milieu de la liste se lisait comme un élément de plus.
+
+FAUX : Aucun texte de l'Antiquité n'est attesté par autant de témoins, ni par des témoins aussi proches de sa composition.
+JUSTE : Aucun texte de l'Antiquité n'est attesté par autant de témoins, et très peu le sont par des témoins aussi proches de leur composition.
+RAISON : Des fragments de Platon datent d'un siècle au plus après sa mort : « aucun » vaut pour le nombre, non pour la proximité.
+
+FAUX : ne sont séparés de sa composition que de quelques décennies, quand des siècles séparent les auteurs classiques de leurs plus anciennes copies.
+JUSTE : ne sont séparés de sa composition que de quelques décennies, et ses livres complets de deux cent cinquante à trois cents ans, quand il faut attendre sept siècles ou davantage pour les plus anciens manuscrits importants de Tacite, de César ou de Platon.
+RAISON : Des fragments de Platon datent d'un siècle au plus après sa mort : « aucun » vaut pour le nombre, non pour la proximité.
+
+FAUX : n'est aussi bien attesté, ni par des témoins aussi proches de sa composition (
+JUSTE : n'est aussi bien attesté, et très peu le sont par des témoins aussi proches de leur composition (
+RAISON : Des fragments de Platon datent d'un siècle au plus après sa mort : « aucun » vaut pour le nombre, non pour la proximité.
+
+FAUX : est plus court d'environ un huitième et range
+JUSTE : est plus court d'environ un septième et range
+RAISON : Le cours 7 dit un septième ; le compte fait par ordinateur (3 097 mots) le confirme, le huitième vient d'une estimation plus ancienne.
+
+FAUX : 'almah ne désigne jamais une femme mariée.
+JUSTE : 'almah ne désigne nulle part clairement une femme mariée.
+RAISON : Proverbes 30:19 se discute, et Isaïe 7:14 est lui-même en débat ; formule plus prudente.
+
+FAUX : et ne s'applique jamais, dans la Bible, à une femme mariée.
+JUSTE : et ne s'applique nulle part clairement, dans la Bible, à une femme mariée.
+RAISON : Proverbes 30:19 se discute, et Isaïe 7:14 est lui-même en débat ; formule plus prudente.
+
+FAUX : et ne s'applique jamais, dans la Bible, à une femme mariée ;
+JUSTE : et ne s'applique nulle part clairement, dans la Bible, à une femme mariée ;
+RAISON : Proverbes 30:19 se discute, et Isaïe 7:14 est lui-même en débat ; formule plus prudente.
+
+FAUX : Entre le VIIe et le Xe siècle, des savants juifs, les massorètes, ont ajouté au texte consonantique
+JUSTE : À partir du VIIe siècle environ, des savants juifs, les massorètes, à l'œuvre du VIe au Xe siècle, ont ajouté au texte consonantique
+RAISON : Accorde les cours 7 et 9 : les massorètes commencent au VIe siècle, les signes de voyelles au VIIe environ.
+
+FAUX : et les traductions françaises catholiques écrivent « le Seigneur ».
+JUSTE : et la plupart des traductions catholiques écrivent aujourd'hui « le Seigneur ».
+RAISON : La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».
+
+FAUX : quelques traductions savantes écrivent « Yahvé ».
+JUSTE : quelques traductions, dont la Bible de Jérusalem, écrivent « Yahvé ».
+RAISON : La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».
+
+FAUX : Les Bibles catholiques écrivent donc « le Seigneur »
+JUSTE : La plupart des Bibles catholiques écrivent donc « le Seigneur »
+RAISON : La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».
+
+FAUX : la Vulgate par Dominus, les Bibles catholiques par « le Seigneur ».
+JUSTE : la Vulgate par Dominus, la plupart des Bibles catholiques par « le Seigneur ».
+RAISON : La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».
+
+FAUX : comment les Bibles catholiques le rendent.
+JUSTE : comment la plupart des Bibles catholiques le rendent.
+RAISON : La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».
+
+FAUX : Les Bibles catholiques écrivent « le Seigneur », à la suite
+JUSTE : La plupart des Bibles catholiques écrivent « le Seigneur », à la suite
+RAISON : La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».
+
+FAUX : Écrire en araméen aurait enfermé l'Évangile dans la Palestine ; écrire en grec l'ouvrait à tout le monde méditerranéen.
+JUSTE : L'araméen se comprenait en Palestine et vers l'Orient ; écrire en grec ouvrait l'Évangile à tout le monde méditerranéen.
+RAISON : L'araméen était la langue commune de l'Orient, et les Églises syriaques ont eu leur Bible.
+
+FAUX : L'araméen aurait enfermé l'Évangile en Palestine.
+JUSTE : L'araméen, parlé en Palestine et vers l'Orient, n'aurait pas été compris dans ces villes.
+RAISON : L'araméen était la langue commune de l'Orient, et les Églises syriaques ont eu leur Bible.
+
+FAUX : Et ces mots grecs, eux, étaient des mots ordinaires, que tout le monde employait dans la rue, au marché ou à l'assemblée de la cité. Les auteurs du Nouveau Testament les ont pris tels quels, et ils les ont remplis d'un sens nouveau.
+JUSTE : Et ces mots grecs, eux, existaient avant la foi chrétienne, et l'on en entendait plusieurs dans la rue, au marché ou à l'assemblée de la cité. Les auteurs du Nouveau Testament les ont repris, et ils les ont remplis d'un sens nouveau.
+RAISON : La même leçon dit que le nom agapè était rare en grec classique et que la Septante l'a rendu courant.
+
+FAUX : Mais ces mots grecs étaient des mots de tous les jours : la parole et la raison, l'amour, l'assemblée de la cité,
+JUSTE : Mais ces mots grecs existaient avant la foi chrétienne : la parole et la raison, l'amour, un nom rare que la Septante avait rendu courant, l'assemblée de la cité,
+RAISON : La même leçon dit que le nom agapè était rare en grec classique et que la Septante l'a rendu courant.
+
+FAUX : une traduction sûre et annotée remplace la permission personnelle.
+JUSTE : une traduction approuvée ou annotée remplace la permission personnelle.
+RAISON : L'une des deux conditions suffisait.
+
+FAUX : Expliquez pourquoi le décret de 1757 exige des notes tirées des Pères, en vous appuyant
+JUSTE : Expliquez pourquoi le décret de 1757 demande des notes tirées des Pères aux traductions que Rome n'a pas approuvées, en vous appuyant
+RAISON : L'une des deux conditions suffisait.
+
+FAUX : où il vivra plus de trente ans, et meurt le 30 septembre 420.
+JUSTE : où il vivra plus de trente ans, et meurt le 30 septembre 419 ou 420 ; l'Église retient 420 pour ses centenaires.
+RAISON : Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.
+
+FAUX : 
+JUSTE : 
+RAISON : Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.
+
+FAUX : Saint Jérôme, mort à Bethléem le 30 septembre 420, a traduit la Bible en latin, l'Ancien Testament sur l'hébreu : cette traduction est la Vulgate.
+JUSTE : Saint Jérôme, mort à Bethléem en 419 ou 420, a traduit en latin presque toute la Bible, l'Ancien Testament sur l'hébreu : cette traduction forme l'essentiel de la Vulgate.
+RAISON : Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires. De plus, Jérôme n'a traduit ni la Sagesse, ni le Siracide, ni Baruch, ni les Maccabées : la même leçon dit « presque toute la Bible » et « due pour l'essentiel à saint Jérôme ».
+
+FAUX : et meurt à Bethléem le 30 septembre 420.
+JUSTE : et meurt à Bethléem le 30 septembre 419 ou 420.
+RAISON : Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.
+
+FAUX : Son œuvre principale est la traduction latine de la Bible, faite pour l'Ancien Testament sur l'hébreu, qui deviendra la Vulgate.
+JUSTE : Son œuvre principale est la traduction latine de presque toute la Bible, faite pour l'Ancien Testament sur l'hébreu, qui formera l'essentiel de la Vulgate.
+RAISON : Même imprécision que dans L'essentiel. De plus, Jérôme n'a traduit ni la Sagesse, ni le Siracide, ni Baruch, ni les Maccabées : la même leçon dit « presque toute la Bible » et « due pour l'essentiel à saint Jérôme ».
+
+FAUX : où il vit en moine jusqu'à sa mort, en 420.
+JUSTE : où il vit en moine jusqu'à sa mort, en 419 ou 420.
+RAISON : Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.
+
+FAUX : Mort de Jérôme à Bethléem.
+JUSTE : Mort de Jérôme à Bethléem.
+RAISON : Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.
+
+FAUX : Il meurt en 420. La vérité hébraïque
+JUSTE : Il meurt en 419 ou 420. La vérité hébraïque
+RAISON : Le même fichier donne ailleurs « 419 ou 420 » (cours 3, leçon 6 ; cours 8). C'est la forme juste : Benoît XVI écrit « 30 September 419-420 ». L'année 420 est celle que l'Église retient pour ses centenaires.
+
+FAUX : ont été écrits au premier siècle, par les Apôtres ou par des hommes de leur entourage, à une époque où vivaient encore les témoins de la vie de Jésus.
+JUSTE : ont été écrits au premier siècle, ou tout au plus au début du deuxième, par les Apôtres ou par des hommes de leur entourage, quand les témoins de la vie de Jésus vivaient encore ou venaient de disparaître.
+RAISON : Le cours 4 dit trois fois que les derniers écrits datent de la fin du premier siècle ou du tout début du deuxième, et que la majorité des exégètes placent ainsi la deuxième lettre de Pierre. Le diagramme le dit aussi.
+
+FAUX : Livres du Nouveau TestamentPremier siècle
+JUSTE : Livres du Nouveau TestamentPremier siècle, ou tout début du deuxième
+RAISON : Le cours 4 dit trois fois que les derniers écrits datent de la fin du premier siècle ou du tout début du deuxième, et que la majorité des exégètes placent ainsi la deuxième lettre de Pierre. Le diagramme le dit aussi.
+
+FAUX : alors que le Nouveau Testament a été écrit au premier siècle par les Apôtres et leur entourage.
+JUSTE : alors que le Nouveau Testament a été écrit au premier siècle, ou tout au plus au début du deuxième, par les Apôtres et leur entourage.
+RAISON : Le cours 4 dit trois fois que les derniers écrits datent de la fin du premier siècle ou du tout début du deuxième, et que la majorité des exégètes placent ainsi la deuxième lettre de Pierre. Le diagramme le dit aussi.

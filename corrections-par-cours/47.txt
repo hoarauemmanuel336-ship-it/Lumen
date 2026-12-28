@@ -1,0 +1,227 @@
+FAUX : C'est l'enseignement commun des théologiens catholiques, tenu pour certain, même s'il n'a pas fait l'objet d'une définition solennelle.
+JUSTE : C'est une doctrine proche de la foi : aucun concile ne l'a définie en termes exprès, mais l'Église l'a toujours tenue, et le deuxième concile de Constantinople (553) a condamné l'idée que le Christ ne serait devenu incapable de pécher qu'après sa résurrection.
+RAISON : Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.
+
+FAUX : Enseignement commun, tenu pour certain
+JUSTE : Doctrine proche de la foi, toujours tenue par l'Église
+RAISON : Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.
+
+FAUX : il est tenu pour certain qu'il ne pouvait pas pécher, parce que
+JUSTE : qu'il ne pouvait pas pécher est une doctrine proche de la foi, parce que
+RAISON : Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.
+
+FAUX : il est tenu pour certain que le Christ, Fils de Dieu en personne, ne pouvait pas pécher.
+JUSTE : que le Christ, Fils de Dieu en personne, ne pouvait pas pécher est une doctrine proche de la foi.
+RAISON : Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.
+
+FAUX : La seconde est l'enseignement commun des théologiens, tenu pour certain, sans définition solennelle.
+JUSTE : La seconde est une doctrine proche de la foi : l'Église l'a toujours tenue, sans définition en termes exprès.
+RAISON : Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.
+
+FAUX : quand la vie commune est devenue impossible ou dangereuse (Catéchisme de l'Église catholique 2383)
+JUSTE : quand la vie commune est devenue impossible ou dangereuse (Catéchisme de l'Église catholique 1649 et 2383 ; Code de droit canonique, canon 1153)
+RAISON : Le n. 2383 renvoie au droit canonique sans parler de vie impossible ou dangereuse ; ce sont le n. 1649 et le canon 1153.
+
+FAUX : « sur un terrain plat » (Luc 6:20-49).
+JUSTE : « sur un terrain plat » (Luc 6:17), et qu'il rapporte en Luc 6:20-49.
+RAISON : Les mots cités sont au verset 17 (erreur du rédacteur, confirmée).
+
+FAUX : prononcé « sur un terrain plat » après le choix des Douze ;
+JUSTE : prononcé « sur un terrain plat » (6:17) après le choix des Douze ;
+RAISON : Même référence.
+
+FAUX : « vous qui êtes mauvais »
+JUSTE : « vous, qui êtes mauvais »
+RAISON : Ponctuation de la Chérubin (erreur du rédacteur, confirmée).
+
+FAUX : formule « Royaume des cieux » de
+JUSTE : formule « royaume des Cieux » de
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : équivalent « Royaume des cieux »,
+JUSTE : équivalent « royaume des Cieux »,
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : titre="« Royaume des cieux »
+JUSTE : titre="« Royaume des Cieux »
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : écrit « Royaume des cieux » là
+JUSTE : écrit « royaume des Cieux » là
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : Repérer la formule « Royaume des cieux » et dire qui
+JUSTE : Repérer la formule « royaume des Cieux » et dire qui
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : Écarter la lecture qui fait du « Royaume des cieux » un royaume situé au ciel,
+JUSTE : Écarter la lecture qui fait du « royaume des Cieux » un royaume situé au ciel,
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : tantôt « royaume des cieux ».
+JUSTE : tantôt « royaume des Cieux ».
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : ; « royaume des cieux », au
+JUSTE : ; « royaume des Cieux », au
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : formule
+JUSTE : formule
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : première. Le royaume des cieux et le
+JUSTE : première. Le royaume des Cieux et le
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : qui prouvent que « royaume des cieux » et « règne de
+JUSTE : qui prouvent que « royaume des Cieux » et « règne de
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : ; « royaume des cieux » en
+JUSTE : ; « royaume des Cieux » en
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : formule « royaume des cieux » appartient
+JUSTE : formule « royaume des Cieux » appartient
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : qui « royaume des cieux » aurait
+JUSTE : qui « royaume des Cieux » aurait
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : « Royaume des cieux »
+JUSTE : « Royaume des Cieux »
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : différentes. « Royaume des cieux » et
+JUSTE : différentes. « Royaume des Cieux » et
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : l'autre. « Royaume des cieux » est
+JUSTE : l'autre. « Royaume des Cieux » est
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : Le Royaume des cieux vient
+JUSTE : Le royaume des Cieux vient
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : « Royaume des cieux »,
+JUSTE : « Royaume des Cieux »,
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : 19:23-24 prouvent que « royaume des cieux » et « règne de
+JUSTE : 19:23-24 prouvent que « royaume des Cieux » et « règne de
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : « Royaume des cieux » est
+JUSTE : « Royaume des Cieux » est
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : « Royaume des cieux » ne
+JUSTE : « Royaume des Cieux » ne
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : formule
+JUSTE : formule
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : textes, que « royaume des cieux » et «
+JUSTE : textes, que « royaume des Cieux » et «
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : ».c) « Royaume des cieux » :
+JUSTE : ».c) « Royaume des Cieux » :
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : formule « royaume des cieux »,
+JUSTE : formule « royaume des Cieux »,
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : qui « royaume des cieux » est
+JUSTE : qui « royaume des Cieux » est
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : eux, « royaume des cieux » aurait
+JUSTE : eux, « royaume des Cieux » aurait
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : ici-bas, « royaume des cieux » le
+JUSTE : ici-bas, « royaume des Cieux » le
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : formule « royaume des cieux » fait
+JUSTE : formule « royaume des Cieux » fait
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : ; « royaume des cieux » signifie
+JUSTE : ; « royaume des Cieux » signifie
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : repérer la formule « Royaume des cieux » et dire qui
+JUSTE : repérer la formule « royaume des Cieux » et dire qui
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : écarter la lecture qui fait du « Royaume des cieux » un royaume situé au ciel,
+JUSTE : écarter la lecture qui fait du « royaume des Cieux » un royaume situé au ciel,
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : le Royaume des cieux (Catéchisme
+JUSTE : le royaume des Cieux (Catéchisme
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : lui-même le Royaume des cieux. Il
+JUSTE : lui-même le royaume des Cieux. Il
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : 4:17). « Royaume des cieux » est
+JUSTE : 4:17). « Royaume des Cieux » est
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : justice du Royaume des cieux. Le
+JUSTE : justice du royaume des Cieux. Le
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : du Royaume des cieux ; son
+JUSTE : du royaume des Cieux ; son
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : le Royaume des cieux, chez
+JUSTE : le royaume des Cieux, chez
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : le Royaume des cieux, qui
+JUSTE : le royaume des Cieux, qui
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : le royaume des cieux comme
+JUSTE : le royaume des Cieux comme
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : ou Royaume des cieux, désigne
+JUSTE : ou royaume des Cieux, désigne
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : le « royaume des cieux » chez
+JUSTE : le « royaume des Cieux » chez
+RAISON : Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.
+
+FAUX : 
+JUSTE : 
+RAISON : Ces deux entrées vides reprennent la définition du cours 3, leçon 3 : le terme doit garder la même orthographe pour que le glossaire la retrouve.
+
+FAUX : et beaucoup de Juifs, dans la foule, l'écoutaient avec joie (Marc 12:37)
+JUSTE : et beaucoup de Juifs, dans la foule, l'écoutaient avec plaisir (Marc 12:37)
+RAISON : La reprise suit le verset et garde un mot que la Chérubin n'a plus.
+
+FAUX : Il est de foi que le Christ n'a jamais péché ; qu'il ne pouvait pas pécher est une doctrine proche de la foi, parce que ses actes sont ceux du Fils de Dieu.
+JUSTE : Il est de foi que le Christ n'a jamais péché. Il ne pouvait pas non plus pécher, parce que ses actes sont ceux du Fils de Dieu : cette doctrine est proche de la foi.
+RAISON : Raccord : le « parce que » expliquait le degré d'autorité au lieu de l'impossibilité de pécher.
+
+FAUX : que le Christ, Fils de Dieu en personne, ne pouvait pas pécher est une doctrine proche de la foi.
+JUSTE : celle du Christ, Fils de Dieu en personne, est une doctrine proche de la foi.
+RAISON : Phrase lourde ; tournure du cours 45.
+
+FAUX : toutes deux promettent le royaume des cieux.
+JUSTE : toutes deux promettent le royaume des Cieux.
+RAISON : Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.

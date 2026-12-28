@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""file.py prendre completer|relire ; file.py fini completer|relire NOM ; file.py etat ; file.py ouvrir NOM… (réservé à l'IA principale)"""
+"""file.py prendre completer|relire|humaniser ; file.py fini completer|relire|humaniser NOM ; file.py etat ; file.py ouvrir NOM… (réservé à l'IA principale)"""
 import json,sys,fcntl
 P='/home/claude/abreges/manque/file.json'; a=sys.argv[1:]
 with open(P+'.verrou','w') as v:
@@ -7,7 +7,7 @@ with open(P+'.verrou','w') as v:
     try: F=json.load(open(P))
     except FileNotFoundError: F={}
     # états : ouvert -> completer… -> complete -> relire… -> relu
-    AV={'completer':('ouvert','completer…','complete'),'relire':('complete','relire…','relu')}
+    AV={'completer':('ouvert','completer…','complete'),'relire':('complete','relire…','relu'),'humaniser':('relu','humaniser…','humanise')}
     if a[0]=='ouvrir':
         for n in a[1:]: F.setdefault(n,'ouvert')
     elif a[0]=='prendre':

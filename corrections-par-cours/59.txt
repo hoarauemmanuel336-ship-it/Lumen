@@ -1,0 +1,43 @@
+FAUX : sans les mettre à la place du Créateur : l'Église ne leur offre aucun sacrifice : elle demande leur prière
+JUSTE : sans les mettre à la place du Créateur. L'Église ne leur offre aucun sacrifice ; elle demande leur prière
+RAISON : Deux fois deux-points dans la même phrase. Point 1 du rédacteur, confirmé.
+
+FAUX : Dans ses catéchèses aux nouveaux baptisés (Catéchèses mystagogiques V, 9), il explique qu'à la messe
+JUSTE : Dans des catéchèses aux nouveaux baptisés qui lui sont attribuées (Catéchèses mystagogiques V, 9), il est expliqué qu'à la messe
+RAISON : L'attribution est donnée pour sûre, alors que les cours 3 et 7 la disent discutée ; si elles sont de son successeur Jean, « vers 350 » tombe aussi.
+
+FAUX : saint Cyrille de Jérusalem, vers 350, qui explique aux nouveaux baptisés qu'à la messe
+JUSTE : les catéchèses attribuées à saint Cyrille de Jérusalem, au IVe siècle, qui expliquent aux nouveaux baptisés qu'à la messe
+RAISON : Même raison.
+
+FAUX : refuse de la signer sans un concile œcuménique ; il est déposé et remplacé par Anastase
+JUSTE : refuse de la signer sans un concile œcuménique ; il doit quitter sa charge et il est remplacé par Anastase
+RAISON : Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.
+
+FAUX : celle de 730, avec la déposition du patriarche Germain, est plus sûre
+JUSTE : celle de 730, avec le départ forcé du patriarche Germain, est plus sûre
+RAISON : Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.
+
+FAUX : le patriarche Germain est déposé.
+JUSTE : le patriarche Germain doit quitter sa charge.
+RAISON : Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.
+
+FAUX : 730 avec la première mesure officielle et la déposition du patriarche Germain.
+JUSTE : 730 avec la première mesure officielle et le départ forcé du patriarche Germain.
+RAISON : Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.
+
+FAUX : le concile de Hiéreia, la déposition du patriarche Germain,
+JUSTE : le concile de Hiéreia, le départ forcé du patriarche Germain,
+RAISON : Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.
+
+FAUX : La déposition du patriarche Germain, qui refuse la mesure impériale, en 730.
+JUSTE : Le départ forcé du patriarche Germain, qui refuse la mesure impériale, en 730.
+RAISON : Les sources se partagent entre retrait et déposition ; la relecture du thème 28 a retenu « doit quitter sa charge ». Point 3 du rédacteur, confirmé par accord entre les thèmes : « déposé » n'est pas une faute.
+
+FAUX : Tertullien, Cyrille de Jérusalem, Augustin en témoignent.
+JUSTE : Tertullien, les catéchèses attribuées à Cyrille de Jérusalem et Augustin en témoignent.
+RAISON : Même attribution discutée que dans le repère et l'autre corrigé de la leçon.
+
+FAUX : les évêques de l'Empire qui protestent risquent la déposition ou l'exil, comme le patriarche Germain.
+JUSTE : les évêques de l'Empire qui protestent risquent l'exil ou la perte de leur charge, comme le patriarche Germain.
+RAISON : Accord avec la leçon 5 corrigée, où Germain « doit quitter sa charge ».

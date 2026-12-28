@@ -1,0 +1,27 @@
+FAUX : “Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”
+JUSTE : “Voici ce que tu diras aux fils d'Israël : ‘Je Suis' m'a envoyé vers vous.”
+RAISON : Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.
+
+FAUX : donne la raison de cette Alliance
+JUSTE : donne la raison de cette alliance
+RAISON : « Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut ; il s'agit ici de l'accord de la foi et de la raison.
+
+FAUX : sert ainsi leur Alliance
+JUSTE : sert ainsi leur alliance
+RAISON : « Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut ; il s'agit ici de l'accord de la foi et de la raison.
+
+FAUX : qui sert l'Alliance et non la séparation
+JUSTE : qui sert l'alliance et non la séparation
+RAISON : « Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut ; il s'agit ici de l'accord de la foi et de la raison.
+
+FAUX : La distinction sert l'Alliance
+JUSTE : La distinction sert l'alliance
+RAISON : « Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut ; il s'agit ici de l'accord de la foi et de la raison.
+
+FAUX : jusqu'au jour où l'Alliance s'est rompue
+JUSTE : jusqu'au jour où l'alliance s'est rompue
+RAISON : « Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut ; il s'agit ici de l'accord de la foi et de la raison.
+
+FAUX : il reconnut que les théologiens d'alors avaient confondu
+JUSTE : il reconnut que la plupart des théologiens d'alors avaient confondu
+RAISON : Le corps de la leçon et le discours disent « la majorité des théologiens ».

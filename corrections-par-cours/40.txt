@@ -1,0 +1,43 @@
+FAUX : la femme n'est tirée ni de la tête ni des pieds de l'homme, pour signifier qu'aucun ne doit dominer ni mépriser l'autre.
+JUSTE : la femme n'est tirée ni de la tête ni des pieds de l'homme, pour signifier qu'elle ne doit ni le dominer ni être méprisée par lui.
+RAISON : Même défaut que dans l'abrégé : la leçon elle-même (l. 255 et 298 de 03.txt) rapporte exactement saint Thomas, et ce résumé lui prête une symétrie qu'il n'a pas écrite.
+
+FAUX : saint Thomas ajoute qu'elle n'est tirée ni de la tête ni des pieds, pour qu'aucun ne domine ni ne méprise l'autre.
+JUSTE : saint Thomas ajoute qu'elle n'est tirée ni de la tête ni des pieds, car elle ne doit ni dominer l'homme ni être méprisée par lui.
+RAISON : Même défaut que dans l'abrégé : la leçon elle-même (l. 255 et 298 de 03.txt) rapporte exactement saint Thomas, et ce résumé lui prête une symétrie qu'il n'a pas écrite.
+
+FAUX : saint Thomas explique qu'elle n'est tirée ni de la tête ni des pieds, pour qu'aucun ne domine ni ne méprise l'autre (leçon 3)
+JUSTE : saint Thomas explique qu'elle n'est tirée ni de la tête ni des pieds, car elle ne doit ni dominer l'homme ni être méprisée par lui (leçon 3)
+RAISON : Même défaut que dans l'abrégé : la leçon elle-même (l. 255 et 298 de 03.txt) rapporte exactement saint Thomas, et ce résumé lui prête une symétrie qu'il n'a pas écrite.
+
+FAUX : L'homme a réellement été créé dans l'amitié de Dieu
+JUSTE : L'homme a réellement été établi dans l'amitié de Dieu
+RAISON : Le cours 4, leçon 3, explique que le concile de Trente a choisi « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée ; « créé » suit l'opinion de saint Thomas contre celle de saint Bonaventure, sans le dire.
+
+FAUX : Savoir que l'homme a été créé dans un état de sainteté et de justice
+JUSTE : Savoir que l'homme a été établi dans un état de sainteté et de justice
+RAISON : Le cours 4, leçon 3, explique que le concile de Trente a choisi « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée ; « créé » suit l'opinion de saint Thomas contre celle de saint Bonaventure, sans le dire.
+
+FAUX : Le premier homme a été créé dans la grâce et l'amitié de Dieu
+JUSTE : Le premier homme a été établi dans la grâce et l'amitié de Dieu
+RAISON : Le cours 4, leçon 3, explique que le concile de Trente a choisi « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée ; « créé » suit l'opinion de saint Thomas contre celle de saint Bonaventure, sans le dire.
+
+FAUX : Savoir que le premier homme a été créé dans la sainteté originelle
+JUSTE : Savoir que le premier homme a été établi dans la sainteté originelle
+RAISON : Le cours 4, leçon 3, explique que le concile de Trente a choisi « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée ; « créé » suit l'opinion de saint Thomas contre celle de saint Bonaventure, sans le dire.
+
+FAUX : Le premier homme a été créé dans la sainteté originelle, dans la grâce
+JUSTE : Le premier homme a été établi dans la sainteté originelle, dans la grâce
+RAISON : Le cours 4, leçon 3, explique que le concile de Trente a choisi « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée ; « créé » suit l'opinion de saint Thomas contre celle de saint Bonaventure, sans le dire.
+
+FAUX : Le premier homme a été créé dans la sainteté originelle ;
+JUSTE : Le premier homme a été établi dans la sainteté originelle ;
+RAISON : Le cours 4, leçon 3, explique que le concile de Trente a choisi « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée ; « créé » suit l'opinion de saint Thomas contre celle de saint Bonaventure, sans le dire.
+
+FAUX : Dans un traité écrit à Alexandrie, le Traité des principes (en grec Peri Archôn), écrit à Alexandrie vers 220-230, il tenta
+JUSTE : Dans un traité écrit à Alexandrie vers 220-230, le Traité des principes (en grec Peri Archôn), il tenta
+RAISON : Répétition dans la même phrase (relevée par le rédacteur, confirmée).
+
+FAUX : Parmi les dons préternaturels, lequel n'a pas été défini par le Magistère, et quel est son statut ?
+JUSTE : Parmi les dons préternaturels, lequel n'a été ni défini par le Magistère ni nommé par le Catéchisme, et quel est son statut ?
+RAISON : La question laissait croire que tous les autres dons ont été définis, alors que l'impassibilité est seulement affirmée par le Catéchisme (relevée par le rédacteur, confirmée ; formule changée pour que la réponse ne soit pas dans la question).

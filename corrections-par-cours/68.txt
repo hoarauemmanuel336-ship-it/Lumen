@@ -1,0 +1,19 @@
+FAUX : Dans les Actes, les apôtres baptisaient au nom de Jésus.
+JUSTE : Dans les Actes, les Apôtres baptisaient au nom de Jésus.
+RAISON : « Apôtres » pour les Douze (relevé par le rédacteur, confirmé).
+
+FAUX : et l'a commandé à ses apôtres.
+JUSTE : et l'a commandé à ses Apôtres.
+RAISON : « Apôtres » pour les Douze (relevé par le rédacteur, confirmé).
+
+FAUX : vient de la Tradition, qui l'atteste explicitement depuis le IIe siècle.
+JUSTE : vient de la Tradition ; le Catéchisme la dit attestée explicitement depuis le IIe siècle.
+RAISON : La leçon 2 dit que les textes du IIe siècle sont des indices et que les témoignages explicites viennent ensuite : la phrase s'attribue au Catéchisme (relevé par le rédacteur, confirmé).
+
+FAUX : mais de la Tradition, qui atteste la pratique explicitement depuis le IIe siècle.
+JUSTE : mais de la Tradition ; le Catéchisme dit la pratique attestée explicitement depuis le IIe siècle.
+RAISON : Même phrase que dans L'essentiel, non vue par le rédacteur.
+
+FAUX : celui qui baptise doit à la fois verser l'eau et dire les paroles. Le baptême est douteux.
+JUSTE : celui qui baptise doit à la fois verser l'eau et dire les paroles. Aucun des deux n'a fait l'acte entier : il n'y a pas de baptême.
+RAISON : Le cours 2, leçon 3, dit deux fois que ce baptême est nul ; le cours 8 le disait douteux.

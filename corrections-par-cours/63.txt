@@ -1,0 +1,47 @@
+FAUX : s'ils s'ajustaient, l'Alliance était prouvée
+JUSTE : s'ils s'ajustaient, l'alliance était prouvée
+RAISON : Pacte entre deux hommes : minuscule.
+
+FAUX : Les deux à la fois : l'Alliance, dont le cercle
+JUSTE : Les deux à la fois : l'alliance, dont le cercle
+RAISON : Anneau des époux : minuscule.
+
+FAUX : à l'autre moitié, l'Alliance était attestée
+JUSTE : à l'autre moitié, l'alliance était attestée
+RAISON : Pacte entre deux hommes : minuscule.
+
+FAUX : à une nouvelle Alliance entre l'Église et l'art
+JUSTE : à une nouvelle alliance entre l'Église et l'art
+RAISON : La majuscule en ferait la nouvelle Alliance dans le Christ.
+
+FAUX : le paralytique et les femmes au tombeau, est le plus ancien
+JUSTE : le paralytique et des femmes en marche, sans doute vers le tombeau, est le plus ancien
+RAISON : L'identification est probable, non certaine : la leçon le dit elle-même plus haut.
+
+FAUX : la procession des femmes vers le tombeau
+JUSTE : la procession des femmes, sans doute vers le tombeau
+RAISON : L'identification est probable, non certaine : la leçon le dit elle-même plus haut.
+
+FAUX : Les femmes qui vont au tombeau annoncent la résurrection
+JUSTE : Les femmes, qui vont sans doute au tombeau, annoncent la résurrection
+RAISON : L'identification est probable, non certaine : la leçon le dit elle-même plus haut.
+
+FAUX : Pierre sur les eaux, les femmes au tombeau, et elles enseignent
+JUSTE : Pierre sur les eaux, sans doute les femmes au tombeau, et elles enseignent
+RAISON : L'identification est probable, non certaine : la leçon le dit elle-même plus haut.
+
+FAUX : si le métal n'est pas l'or, elle est dorée à l'intérieur
+JUSTE : si le métal n'est pas l'or, elle est d'ordinaire dorée à l'intérieur
+RAISON : Le Missel dit « ordinairement » : c'est la règle habituelle, non une condition absolue. Le diagramme a déjà la nuance.
+
+FAUX : si elle n'est pas d'or, elle est dorée à l'intérieur
+JUSTE : si elle n'est pas d'or, elle est d'ordinaire dorée à l'intérieur
+RAISON : Le Missel dit « ordinairement » : c'est la règle habituelle, non une condition absolue. Le diagramme a déjà la nuance.
+
+FAUX : elle est non poreuse et dorée à l'intérieur si elle n'est pas d'or
+JUSTE : elle est non poreuse et, d'ordinaire, dorée à l'intérieur si elle n'est pas d'or
+RAISON : Le Missel dit « ordinairement » : c'est la règle habituelle, non une condition absolue. Le diagramme a déjà la nuance.
+
+FAUX : Son intérieur est doré, comme celui du calice,
+JUSTE : Son intérieur est d'ordinaire doré, comme celui du calice,
+RAISON : Même nuance que pour le calice (Présentation générale du Missel romain, n. 328 : « ordinairement »).

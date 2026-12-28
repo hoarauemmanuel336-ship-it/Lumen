@@ -1,0 +1,31 @@
+FAUX : Cyrille de Jérusalem (mort en 386)
+JUSTE : Cyrille de Jérusalem (mort en 387)
+RAISON : L'autre moitié du site (cours 24 et son diagramme) dit 387, date que retiennent Jean-Paul II (seizième centenaire fêté en 1987) et Benoît XVI. 386 reste défendu par des historiens : c'est un accord entre les cours, non une faute.
+
+FAUX : Cyrille de Jérusalem386
+JUSTE : Cyrille de Jérusalem387
+RAISON : L'autre moitié du site (cours 24 et son diagramme) dit 387, date que retiennent Jean-Paul II (seizième centenaire fêté en 1987) et Benoît XVI. 386 reste défendu par des historiens : c'est un accord entre les cours, non une faute. ATTENTION : corr/22-la-patristique.json change 1883 en 1882 dans la même ligne, et son « avant » contient 386. Poser d'abord celle du thème 22, puis celle-ci.
+
+FAUX : Cyrille de Jérusalem3861883
+JUSTE : Cyrille de Jérusalem3861882
+RAISON : Les deux Cyrille ont été reconnus par le même acte, daté du 28 juillet 1882.
+
+FAUX : les deux Cyrille en 1883 et Jean Damascène en 1890
+JUSTE : les deux Cyrille en 1882 et Jean Damascène en 1890
+RAISON : Même acte, même date. La correction du rédacteur (Alexandrie 1882, Jérusalem 1883) est à écarter.
+
+FAUX : Que Tertullien soit mort hors de la communion de l'Église ne rend pas suspects
+JUSTE : Que Tertullien ait fini, selon saint Jérôme, par rompre avec l'Église ne rend pas suspects
+RAISON : La même leçon dit plus haut que des historiens discutent la netteté de cette rupture.
+
+FAUX : Hiérapolis gardait aussi le tombeau de l'apôtre Philippe et de ses filles.
+JUSTE : Hiérapolis gardait aussi le tombeau de Philippe et de ses filles.
+RAISON : La suite du paragraphe dit que Polycrate confond sans doute l'apôtre avec Philippe l'évangéliste ; même correction que dans le diagramme des Pères apostoliques.
+
+FAUX : elle gardait aussi le tombeau de l'apôtre Philippe.
+JUSTE : elle gardait aussi le tombeau de Philippe, que Polycrate tient pour l'apôtre.
+RAISON : Même raison.
+
+FAUX : Tertullien a fini hors de la communion de l'Église.
+JUSTE : Tertullien a fini, selon saint Jérôme, hors de la communion de l'Église.
+RAISON : Accord avec l'encadré corrigé de la même leçon.

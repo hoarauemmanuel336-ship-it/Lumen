@@ -1,0 +1,11 @@
+FAUX : Quand une chose change seulement d'aspect ou de goût, les accidents changent Dans l'Eucharistie
+JUSTE : Quand une chose change seulement d'aspect ou de goût, les accidents changent et la substance demeure. Dans l'Eucharistie
+RAISON : La fin de la phrase est tombée. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : ce que je vous ai dit : Je m'en vais, et je reviens vers vous. Si vous m'aimiez
+JUSTE : ce que je vous ai dit : “Je m'en vais, et je reviens vers vous.” Si vous m'aimiez
+RAISON : Guillemets intérieurs absents. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : « consubstantiel au Père », c'est-à-dire de même nature que lui.
+JUSTE : « consubstantiel au Père », c'est-à-dire de la même et unique substance que lui.
+RAISON : Le cours 3, leçon 2, juge « de même nature » moins juste, car deux hommes le sont aussi. Erreur relevée par le rédacteur, confirmée.

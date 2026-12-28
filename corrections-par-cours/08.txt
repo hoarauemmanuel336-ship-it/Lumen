@@ -1,0 +1,11 @@
+FAUX : au milieu, entre deux excès : la lâcheté
+JUSTE : au milieu, entre deux vices : la lâcheté
+RAISON : Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts.
+
+FAUX : Sa responsabilité dans ce verre est très diminuée : le manque
+JUSTE : Sa responsabilité dans ce verre peut être très diminuée : le manque
+RAISON : Le Catéchisme dit « peuvent être diminuées » ; la même leçon dit que Dieu seul mesure la culpabilité.
+
+FAUX : sa responsabilité dans ce verre est très diminuée, comme le dit le Catéchisme
+JUSTE : sa responsabilité dans ce verre peut être très diminuée, comme le dit le Catéchisme
+RAISON : Même raison : le Catéchisme ne l'affirme pas de chaque cas.

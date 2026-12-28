@@ -1,0 +1,95 @@
+FAUX : en hébreu, il fait partie du texte et compte comme un verset.
+JUSTE : en hébreu, il fait partie du texte et, quand il est assez long, compte comme un verset, parfois deux.
+RAISON : Un titre n'a son propre numéro que s'il est assez long : « Psaume de David. Le Seigneur est mon berger… » est tout entier le verset 1 du Psaume 23 ; de même aux Psaumes 15, 24 et 110.
+
+FAUX : Le titre d'un psaume est une notice ancienne placée en tête du poème, qui compte comme un verset dans le texte hébreu.
+JUSTE : Le titre d'un psaume est une notice ancienne placée en tête du poème ; il fait partie du texte hébreu, où il compte comme un verset quand il est assez long.
+RAISON : Un titre n'a son propre numéro que s'il est assez long : « Psaume de David. Le Seigneur est mon berger… » est tout entier le verset 1 du Psaume 23 ; de même aux Psaumes 15, 24 et 110.
+
+FAUX : Le texte hébreu compte le titre comme un verset, parfois comme deux. Beaucoup
+JUSTE : Le texte hébreu compte le titre, quand il est assez long, comme un verset, parfois comme deux ; court, il ouvre le verset 1. Beaucoup
+RAISON : Un titre n'a son propre numéro que s'il est assez long : « Psaume de David. Le Seigneur est mon berger… » est tout entier le verset 1 du Psaume 23 ; de même aux Psaumes 15, 24 et 110.
+
+FAUX : Le texte hébreu compte le titre comme un verset, ce qui décale parfois la numérotation des versets d'une Bible à l'autre.
+JUSTE : Le texte hébreu compte un titre assez long comme un verset, parfois deux, ce qui décale la numérotation des versets d'une Bible à l'autre.
+RAISON : Un titre n'a son propre numéro que s'il est assez long : « Psaume de David. Le Seigneur est mon berger… » est tout entier le verset 1 du Psaume 23 ; de même aux Psaumes 15, 24 et 110.
+
+FAUX : Jésus a donc chanté avec ses disciples, avant d'entrer dans sa Passion, le Psaume 118
+JUSTE : Jésus a donc très probablement chanté avec ses disciples, avant d'entrer dans sa Passion, le Psaume 118
+RAISON : Les évangiles ne nomment pas le chant ; le cours 4, leçon 11, demande lui-même de dire « très probable » (04.txt l. 1390).
+
+FAUX : et il a chanté le Hallel au soir de la Cène.
+JUSTE : et il a très probablement chanté le Hallel au soir de la Cène.
+RAISON : Les évangiles ne nomment pas le chant ; le cours 4, leçon 11, demande lui-même de dire « très probable » (04.txt l. 1390).
+
+FAUX : et il chanta le Hallel avec ses disciples au soir de la Cène.
+JUSTE : et il chanta très probablement le Hallel avec ses disciples au soir de la Cène.
+RAISON : Les évangiles ne nomment pas le chant ; le cours 4, leçon 11, demande lui-même de dire « très probable » (04.txt l. 1390).
+
+FAUX : Jésus et ses disciples ont donc chanté notamment le Psaume 118.
+JUSTE : Jésus et ses disciples ont donc très probablement chanté, entre autres, le Psaume 118.
+RAISON : Les évangiles ne nomment pas le chant ; le cours 4, leçon 11, demande lui-même de dire « très probable » (04.txt l. 1390).
+
+FAUX : les chants des montées accompagnaient ces pèlerinages.
+JUSTE : les chants des montées accompagnaient très probablement ces pèlerinages.
+RAISON : Le cours 4, leçon 10, demande de ne pas donner cette explication du titre pour certaine.
+
+FAUX : Un psaume peut dire plus que ce que son auteur humain voyait clairement, parce que Dieu, auteur de l'Écriture, y mettait un sens que la venue du Christ révèle. C'est le sens plénier.
+JUSTE : Un psaume peut dire plus que ce que son auteur humain a clairement exprimé, parce que Dieu, auteur de l'Écriture, y mettait un sens que la venue du Christ révèle. Des théologiens l'appellent le sens plénier.
+RAISON : Dans la formule du document romain de 1993, l'auteur humain n'a pas « clairement exprimé » ce sens ; ce qu'il en voyait n'est pas dit. Les cours 2 (leçon 7, texte) et 8 suivent déjà cette formule, comme l'audio une fois corrigé.
+
+FAUX : que l'auteur humain entrevoyait sans le saisir tout entier.
+JUSTE : mais que l'auteur humain n'a pas clairement exprimé.
+RAISON : Dans la formule du document romain de 1993, l'auteur humain n'a pas « clairement exprimé » ce sens ; ce qu'il en voyait n'est pas dit. Les cours 2 (leçon 7, texte) et 8 suivent déjà cette formule, comme l'audio une fois corrigé. La même leçon dit d'ailleurs « n'a pas clairement exprimé » deux lignes plus haut.
+
+FAUX : Un moine qui dit le Psaume 88 dans la joie d'un matin de Pâques prête sa voix à tous ceux qui, ce jour-là, sont dans la nuit.
+JUSTE : Celui qui dit le Psaume 88 aux complies du vendredi, au soir d'une journée heureuse, prête sa voix à tous ceux qui, ce jour-là, sont dans la nuit.
+RAISON : Le Psaume 88 ne se dit pas le matin de Pâques, ni dans l'office actuel (complies du vendredi), ni dans la Règle de saint Benoît (laudes du jeudi).
+
+FAUX : Le second membre reprend, oppose ou complète le premier
+JUSTE : Le second membre reprend le premier, s'y oppose ou le complète
+RAISON : Faute de langue : un membre s'oppose à l'autre, il ne « l'oppose » pas.
+
+FAUX : L'expression revient vingt-neuf fois dans le livre, et nulle part ailleurs dans la Bible.
+JUSTE : L'expression hébraïque revient vingt-neuf fois dans le livre, et nulle part ailleurs dans la Bible.
+RAISON : Erreur 2 du rédacteur, confirmée. Vrai de l'hébreu ; dans la Chérubin, « sous le soleil » se lit aussi en Isaïe 18:4.
+
+FAUX : texte égyptien en trente chapitres, est très proche de Proverbes 22:17-24:22.
+JUSTE : texte égyptien en trente chapitres, est très proche de Proverbes 22:17-23:11.
+RAISON : Erreur 3 du rédacteur, confirmée : la parenté étroite s'arrête à 23:11.
+
+FAUX : fin du IIe millénaire avant Jésus-Christ, dont s'inspire Proverbes 22:17-24:22.
+JUSTE : fin du IIe millénaire avant Jésus-Christ, dont s'inspire Proverbes 22:17-23:11.
+RAISON : Même erreur, dans le glossaire de la même leçon ; le cours 5 écrit 22:17-23:11 dans ses repères.
+
+FAUX : Il a été composé en grec, dans la grande ville d'Alexandrie, par un juif fidèle
+JUSTE : Il a été composé en grec, très probablement dans la grande ville d'Alexandrie, par un juif fidèle
+RAISON : Même durcissement que dans le diagramme, non relevé par le rédacteur.
+
+FAUX : et ses rapports avec Proverbes 22:17-24:22.
+JUSTE : et ses rapports avec Proverbes 22:17-23:11.
+RAISON : La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.
+
+FAUX : Un passage des Proverbes, du chapitre 22 au chapitre 24, s'inspire de
+JUSTE : Un passage des Proverbes (22:17-23:11) s'inspire de
+RAISON : La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.
+
+FAUX : est Proverbes 22:17-24:22, surtout sa première partie : l'invitation
+JUSTE : est Proverbes 22:17-23:11, la première partie des « paroles des sages » : l'invitation
+RAISON : La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.
+
+FAUX : ressemble à Proverbes 22:17-24:22 et comment
+JUSTE : ressemble à Proverbes 22:17-23:11 et comment
+RAISON : La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.
+
+FAUX : les psaumes des montées, que chantaient les pèlerins en marche vers cette ville
+JUSTE : les psaumes des montées, que chantaient sans doute les pèlerins en marche vers cette ville
+RAISON : La leçon 10 du même cours présente cet usage comme l'explication la plus répandue, non comme un fait. Même nuance qu'au cours 3.
+
+FAUX : « Ce matin je suis heureux ; je ne peux pas dire honnêtement le Psaume 88
+JUSTE : « Ce soir je suis heureux ; je ne peux pas dire honnêtement le Psaume 88
+RAISON : Le Psaume 88 se dit aux complies du vendredi, comme le dit maintenant l'exemple de la même leçon : l'exercice le plaçait encore au matin.
+
+FAUX : qui, ce matin même, sont dans la nuit
+JUSTE : qui, ce soir même, sont dans la nuit
+RAISON : Le Psaume 88 se dit aux complies du vendredi, comme le dit maintenant l'exemple de la même leçon : l'exercice le plaçait encore au matin.

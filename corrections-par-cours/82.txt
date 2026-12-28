@@ -1,0 +1,55 @@
+FAUX : Il évoque une dame raide qui pince les lèvres, une morale de privations, une liste de choses à ne pas faire.
+JUSTE : On y entend une morale sévère, une liste de choses à ne pas faire.
+RAISON : Image gratuite, que tu as relevée dès la première ligne du cours.
+
+FAUX : et par des actes plus fervents qu'elle.
+JUSTE : et par des actes aussi fervents qu'elle ou plus.
+RAISON : Contradiction interne : la définition, la vérification et un corrigé disent « aussi fervents qu'elle ou plus ».
+
+FAUX : Elle grandit ensuite par des actes plus fervents qu'elle, et elle diminue
+JUSTE : Elle grandit ensuite par des actes aussi fervents qu'elle ou plus, et elle diminue
+RAISON : Contradiction interne : la définition, la vérification et un corrigé disent « aussi fervents qu'elle ou plus ».
+
+FAUX : par intensité, grâce à des actes plus fervents qu'elle.
+JUSTE : par intensité, grâce à des actes aussi fervents qu'elle ou plus.
+RAISON : Contradiction interne : la définition, la vérification et un corrigé disent « aussi fervents qu'elle ou plus ».
+
+FAUX : grâce à des actes plus fervents qu'elle.
+JUSTE : grâce à des actes aussi fervents qu'elle ou plus.
+RAISON : Contradiction interne : la définition, la vérification et un corrigé disent « aussi fervents qu'elle ou plus ».
+
+FAUX : Moïse, Élie et le Christ ont jeûné quarante jours ; les quarante jours
+JUSTE : Moïse et le Christ ont jeûné quarante jours, et Élie a marché quarante jours vers l'Horeb avec la force d'un seul repas ; les quarante jours
+RAISON : Le corps de la leçon et le diagramme disent qu'Élie marche, fortifié par la nourriture de l'ange. La tradition y voit un jeûne, mais le texte ne le dit pas.
+
+FAUX : Moïse, Élie, le Christ ont jeûné ;
+JUSTE : Moïse et le Christ ont jeûné ;
+RAISON : Même raison.
+
+FAUX : L'Alliance avec les yeux est une décision
+JUSTE : Cette alliance avec les yeux est une décision
+RAISON : La majuscule est réservée à l'Alliance de Dieu ; le verset cité juste avant écrit « alliance ».
+
+FAUX : Le concile de Trente et Pie V, contre Baïus, ont condamné l'idée que toutes les œuvres des incroyants seraient des péchés.
+JUSTE : Le concile de Trente a refusé de tenir pour péchés toutes les œuvres faites avant la justification, et Pie V a condamné, contre Baïus, l'idée que toutes les œuvres des incroyants seraient des péchés.
+RAISON : L'essentiel prête à Trente la thèse que vise Pie V ; le corps de la leçon les distingue bien.
+
+FAUX : le concile de Trente l'a rejetée en 1547, et Pie V a condamné en 1567 la thèse de Baïus selon laquelle les vertus des philosophes seraient des vices.
+JUSTE : le concile de Trente a refusé en 1547 de tenir pour péchés toutes les œuvres faites avant la justification, et Pie V a condamné en 1567 la thèse de Baïus selon laquelle toutes les œuvres des infidèles seraient des péchés, et les vertus des philosophes des vices.
+RAISON : Même confusion.
+
+FAUX : (concile de Trente, et Pie V contre Baïus en 1567)
+JUSTE : (Pie V contre Baïus en 1567, dans la ligne du concile de Trente)
+RAISON : Même confusion.
+
+FAUX : le Christ sur terre n'avait pas la foi, parce qu'il voyait Dieu.
+JUSTE : selon saint Thomas, le Christ sur terre n'avait pas la foi, parce qu'il voyait déjà Dieu.
+RAISON : Degré d'autorité : la leçon dit que l'Église n'en a pas fait un dogme, L'essentiel l'affirme sans le dire.
+
+FAUX : le miséricordieux a le cœur malheureux de la misère d'un autre.
+JUSTE : le miséricordieux a le cœur malheureux de la misère d'un autre. Elle est la plus grande des vertus envers le prochain, parce qu'elle donne aux autres et supplée à ce qui leur manque, ce qui est le propre de Dieu : c'est par elle que l'homme lui ressemble dans ses œuvres. La charité, qui unit à Dieu, reste au-dessus d'elle.
+RAISON : La troisième question de l'exercice (pourquoi la miséricorde est la plus grande des vertus envers le prochain) restait sans réponse.
+
+FAUX : et Élie a marché quarante jours vers l'Horeb avec la force d'un seul repas ;
+JUSTE : et Élie a marché quarante jours vers l'Horeb, fortifié par la nourriture de l'ange ;
+RAISON : Élie mange deux fois avant de partir (1 Rois 19:6-8).

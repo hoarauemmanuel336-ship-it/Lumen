@@ -1,0 +1,67 @@
+FAUX : Les deux Évangiles qui racontent l'enfance de Jésus sont indépendants l'un de l'autre : ils ne racontent pas les mêmes épisodes, et aucun ne copie l'autre. Ils s'accordent
+JUSTE : Les deux Évangiles qui racontent l'enfance de Jésus ne rapportent pas les mêmes épisodes, et la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre. Ils s'accordent
+RAISON : La nuance posée dans les cours 44 et 46 manquait ici : l'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes. Le cours 5, leçon 4, du même thème dit que certains pensent que Luc a connu Matthieu.
+
+FAUX : Les deux récits de l'enfance, indépendants l'un de l'autre, s'accordent
+JUSTE : Les deux récits de l'enfance, très différents l'un de l'autre, s'accordent
+RAISON : Même raison.
+
+FAUX : un copiste chrétien a ajouté cette phrase et deux autres.
+JUSTE : un copiste chrétien a sans doute ajouté cette phrase et deux autres.
+RAISON : Degré de certitude : le cours dit « très probablement » et cite les historiens d'un autre avis.
+
+FAUX : Un copiste chrétien y a ajouté trois phrases, que la critique externe
+JUSTE : Un copiste chrétien y a très probablement ajouté trois phrases, que la critique externe
+RAISON : Même raison.
+
+FAUX : pour connaître la prédication des apôtres.
+JUSTE : pour connaître la prédication des Apôtres.
+RAISON : Règle du lexique : « les Apôtres » pour les Douze.
+
+FAUX : Psaumes 104:3
+JUSTE : Psaume 104:3
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 106:16
+JUSTE : Psaume 106:16
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 110:1
+JUSTE : Psaume 110:1
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 110:4
+JUSTE : Psaume 110:4
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 22:9
+JUSTE : Psaume 22:9
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 23:1
+JUSTE : Psaume 23:1
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 27:8
+JUSTE : Psaume 27:8
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 2:7
+JUSTE : Psaume 2:7
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 33:6
+JUSTE : Psaume 33:6
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 89:27
+JUSTE : Psaume 89:27
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 89:38
+JUSTE : Psaume 89:38
+RAISON : Forme de citation du site.
+
+FAUX : Psaumes 8:5
+JUSTE : Psaume 8:5
+RAISON : Forme de citation du site.

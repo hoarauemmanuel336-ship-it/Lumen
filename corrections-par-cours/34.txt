@@ -1,0 +1,35 @@
+FAUX : Un écho n'a rien qui lui soit propre : il répète une voix. Si la voix se tait, l'écho cesse.
+JUSTE : Un reflet dans un miroir n'a rien qui lui soit propre : il renvoie un visage. Si le visage s'éloigne, le reflet disparaît.
+RAISON : Un écho s'entend après que la voix s'est tue : l'exemple dit le contraire de ce qu'il doit montrer.
+
+FAUX : si l'on doit cent pièces à quelqu'un et qu'une autre personne lui en donne deux cents de sa propre bourse, celle-ci n'agit pas contre la justice, elle agit avec libéralité.
+JUSTE : si celui qui doit cent pièces à quelqu'un lui en donne deux cents de sa propre bourse, il n'agit pas contre la justice, il agit avec libéralité.
+RAISON : C'est le débiteur qui donne plus que sa dette, comme le dit le cours 5, leçon 5.
+
+FAUX : Mais elle dit plus fortement encore que son amour fidèle va mille fois plus loin.
+JUSTE : Mais elle dit plus fortement encore que son amour fidèle va bien plus loin, jusqu'à mille générations.
+RAISON : Le texte compare « mille générations » à « la troisième et la quatrième » : il ne dit pas « mille fois ». Nuance du rédacteur, confirmée.
+
+FAUX : La miséricorde l'emporte mille fois sur la sanction.
+JUSTE : La miséricorde dure mille générations, et la sanction trois ou quatre.
+RAISON : Le texte compare « mille générations » à « la troisième et la quatrième » : il ne dit pas « mille fois ». Nuance du rédacteur, confirmée.
+
+FAUX : la miséricorde l'emporte mille fois. Deuxième argument
+JUSTE : la miséricorde l'emporte de très loin. Deuxième argument
+RAISON : Le texte compare « mille générations » à « la troisième et la quatrième » : il ne dit pas « mille fois ». Nuance du rédacteur, confirmée.
+
+FAUX : Elle montre qu'au VIIIe siècle avant Jésus-Christ, des Israélites associaient le Seigneur à Ashéra, ce que la Bible elle-même rapporte et ce que les prophètes ont combattu.
+JUSTE : Elle montre que, vers 800 avant Jésus-Christ, des Israélites associaient le Seigneur à « son ashérah », la déesse ou l'objet de son culte : la Bible elle-même rapporte ces cultes mêlés, que les prophètes ont combattus.
+RAISON : La leçon date les jarres « des environs de 800 » et laisse ouvert le sens du mot (la déesse ou l'objet de son culte). Nuance du rédacteur, confirmée.
+
+FAUX : L'inscription établit qu'au VIIIe siècle avant Jésus-Christ, des Israélites
+JUSTE : L'inscription établit que, vers 800 avant Jésus-Christ, des Israélites
+RAISON : La leçon date les jarres « des environs de 800 » et laisse ouvert le sens du mot (la déesse ou l'objet de son culte). Nuance du rédacteur, confirmée.
+
+FAUX : tel Israélite du VIIIe siècle associait
+JUSTE : tel Israélite, vers 800 avant Jésus-Christ, associait
+RAISON : La leçon date les jarres « des environs de 800 » et laisse ouvert le sens du mot (la déesse ou l'objet de son culte). Nuance du rédacteur, confirmée.
+
+FAUX : Des inscriptions du VIIIe siècle avant Jésus-Christ, retrouvées dans le Sinaï,
+JUSTE : Des inscriptions des environs de 800 avant Jésus-Christ, retrouvées dans le Sinaï,
+RAISON : La leçon date les jarres « des environs de 800 » et laisse ouvert le sens du mot (la déesse ou l'objet de son culte). Nuance du rédacteur, confirmée.

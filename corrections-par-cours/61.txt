@@ -1,0 +1,11 @@
+FAUX : leur école a résumé en trois mots latins
+JUSTE : leur école a résumé en quatre mots latins
+RAISON : La formule compte quatre mots.
+
+FAUX : Trois mots latins ont résumé pendant des siècles
+JUSTE : Quatre mots latins ont résumé pendant des siècles
+RAISON : La formule compte quatre mots.
+
+FAUX : Que signifient les trois mots de la formule,
+JUSTE : Que signifient les mots de la formule,
+RAISON : La formule compte quatre mots.

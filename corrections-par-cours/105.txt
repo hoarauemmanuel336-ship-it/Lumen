@@ -1,0 +1,131 @@
+FAUX : se fierait-on aux convictions de l'esprit d'un singe, s'il en a ?
+JUSTE : se fierait-on aux convictions de l'esprit d'un singe, s'il en a ? Il faut le citer exactement : Darwin parlait de sa propre conviction que l'univers n'est pas l'effet du hasard, et non de la science.
+RAISON : Sans ce contexte, l'interlocuteur qui connaît la lettre retournera la citation.
+
+FAUX : et jusqu'à aujourd'hui, ajoutait-il, nous n'avons pas d'autre option.
+JUSTE : et jusqu'à aujourd'hui, ajoutait-il, il n'y a pas d'alternative.
+RAISON : La « phrase exacte » de l'encadré qui suit est rendue autrement (erreur relevée par le rédacteur, confirmée).
+
+FAUX : et que jusqu'à aujourd'hui nous n'avons pas d'autre option.
+JUSTE : et que jusqu'à aujourd'hui il n'y a pas d'alternative.
+RAISON : Même correction : ce corrigé demande de « citer la phrase exacte ».
+
+FAUX : « La présomption d'athéisme ».
+JUSTE : « La présomption d'athéisme », article repris en volume en 1976.
+RAISON : Le cours 19 et le diagramme donnent 1972 (erreur relevée par le rédacteur, confirmée).
+
+FAUX : parabole du jardinier invisible (1950), présomption d'athéisme (1976).
+JUSTE : parabole du jardinier invisible (1950), présomption d'athéisme (1972).
+RAISON : Même correction.
+
+FAUX : elle apprend ce que cela fait de voir du rouge. Si c'est le cas, tout savoir physique n'est pas tout savoir.
+JUSTE : elle apprend ce que cela fait de voir du rouge. Si c'est le cas, tout savoir physique n'est pas tout savoir. Jackson lui-même a renoncé à l'argument à la fin des années 1990 : il juge désormais que Marie acquiert une capacité, et non une vérité nouvelle.
+RAISON : Fait essentiel pour un usage honnête en débat.
+
+FAUX : Psaumes 16:10
+JUSTE : Psaume 16:10
+RAISON : Un psaume cité se nomme au singulier.
+
+FAUX : Psaumes 2:8
+JUSTE : Psaume 2:8
+RAISON : Un psaume cité se nomme au singulier.
+
+FAUX : Car Dieu a dit : “Honore ton père et ta mère”, et : “Celui qui maudit son père ou sa mère, qu'il soit mis à mort.” Mais vous
+JUSTE : Car Dieu a dit : ‘Honore ton père et ta mère', et : ‘Celui qui maudit son père ou sa mère, qu'il soit mis à mort.' Mais vous
+RAISON : Les guillemets descendent d'un niveau à chaque citation intérieure ; ici le troisième niveau remonte.
+
+FAUX : “Ce dont j'aurais pu t'aider est offrande à Dieu”
+JUSTE : ‘Ce dont j'aurais pu t'aider est offrande à Dieu'
+RAISON : Les guillemets descendent d'un niveau à chaque citation intérieure ; ici le troisième niveau remonte.
+
+FAUX : et disent : « Le Seigneur ne t'est pas apparu », que leur dirai-je
+JUSTE : et disent : ‘Le Seigneur ne t'est pas apparu', que leur dirai-je
+RAISON : Les guillemets descendent d'un niveau à chaque citation intérieure ; ici le troisième niveau remonte.
+
+FAUX : et qu'il dit : « À cause de cela, l'homme quittera son père et sa mère pour s'attacher à sa femme, et les deux ne feront plus qu'une seule chair » ? Ainsi
+JUSTE : et qu'il dit : ‘À cause de cela, l'homme quittera son père et sa mère pour s'attacher à sa femme, et les deux ne feront plus qu'une seule chair' ? Ainsi
+RAISON : Les guillemets descendent d'un niveau à chaque citation intérieure ; ici le troisième niveau remonte.
+
+FAUX : Celui qui a volé et se repent est pardonné ; il doit encore rendre ce qu'il a pris, et son cœur garde l'attache qui l'a poussé à voler. L'indulgence porte sur ce reste.
+JUSTE : Celui qui a volé et se repent est pardonné ; son cœur garde l'attache qui l'a poussé à voler. L'indulgence porte sur ce reste. Elle ne dispense jamais de rendre ce qu'il a pris : c'est une dette de justice envers le prochain.
+RAISON : L'indulgence paraît dispenser de restituer.
+
+FAUX : Dieu est libre d'exaucer la prière de qui il veut, et le catholique n'a pas à le nier. Elles montrent seulement qu'un témoignage sur une estrade ne suffit pas à établir un miracle
+JUSTE : Dieu est libre d'exaucer la prière de qui il veut, et le catholique n'a pas à le nier. Elles montrent aussi qu'on n'arrête jamais un traitement sur la foi d'une annonce de guérison, sans l'avis de son médecin. Et elles montrent qu'un témoignage sur une estrade ne suffit pas à établir un miracle
+RAISON : Le conseil manque, alors que la leçon rapporte la mort d'une malade qui avait retiré son corset sur l'estrade.
+
+FAUX : (Apocalypse 5:8 ; 8:3-4). Comment exactement, l'Église ne l'a pas défini.
+JUSTE : (Apocalypse 5:8 ; 8:3-4). Comment exactement, l'Église ne l'a pas défini. La Loi, elle, défend d'interroger les morts pour en tirer des révélations (Deutéronome 18:11), et l'Église le défend aussi. Celui qui invoque un saint ne cherche aucune révélation : il demande une prière.
+RAISON : L'objection tirée de Deutéronome 18:11 est annoncée dans la leçon (06.txt, l. 1502) et ne reçoit jamais de réponse.
+
+FAUX : avec des évêques « capables d'enseigner » (1 Timothée 3:2)
+JUSTE : avec un évêque « capable d'enseigner » (1 Timothée 3:2)
+RAISON : Les mots entre guillemets ne sont pas ceux du verset, qui est au singulier (relevé par le rédacteur, confirmé).
+
+FAUX : (Psaumes 19:8)
+JUSTE : (Psaume 19:8)
+RAISON : Un seul psaume se cite au singulier (relevé par le rédacteur, confirmé).
+
+FAUX : il a commandé, et cela exista » (Psaumes 33:9)
+JUSTE : il a commandé, et cela exista » (Psaume 33:9)
+RAISON : Même raison, confirmé.
+
+FAUX : comme à la création (Psaumes 33:9, Isaïe 55:11)
+JUSTE : comme à la création (Psaume 33:9, Isaïe 55:11)
+RAISON : Même raison ; second endroit, que le rédacteur n'avait pas relevé.
+
+FAUX : Westminster 1.7 et 1.9Rejetée
+JUSTE : Westminster 1.7 et 1.9Rejetée pour ce qui divise les chrétiens ; le cœur de la foi s'y lit clairement
+RAISON : « Rejetée » sans plus contredit la leçon 8 du même cours et le diagramme (relevé par le rédacteur, confirmé).
+
+FAUX : affirmée en 1965 ; exclue de nouveau en 1988.
+JUSTE : affirmée en 1965 ; exclue de nouveau en 1988 ; laissée incertaine depuis mai 2024.
+RAISON : La règle a encore changé.
+
+FAUX : Sodome : résurrection exclue en 1952, affirmée en 1965, exclue en 1988.
+JUSTE : Sodome : résurrection exclue en 1952, affirmée en 1965, exclue en 1988, laissée incertaine depuis 2024.
+RAISON : Même raison.
+
+FAUX : celui qui quitte l'organisation, même sans faute morale, est évité comme un exclu.
+JUSTE : celui qui déclare quitter l'organisation, même sans faute morale, est évité comme un exclu.
+RAISON : Celui qui cesse seulement de venir n'est pas évité.
+
+FAUX : comme l'Alliance de trois.
+JUSTE : comme une alliance de trois.
+RAISON : Union de trois êtres, non l'Alliance de Dieu. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : Les évêques grecs présents ont signé ce décret ; Marc d'Éphèse a refusé
+JUSTE : Presque tous les évêques grecs présents ont signé ce décret ; Marc d'Éphèse a refusé
+RAISON : La première moitié contredit la seconde (erreur 3 du rédacteur, confirmée).
+
+FAUX : C'est vrai, et c'était contraire à la doctrine même de l'Église
+JUSTE : Beaucoup d'engagés et de leurs descendants ont été pressés, parfois contraints, et c'était contraire à la doctrine même de l'Église
+RAISON : Aucune loi n'imposait le baptême, et bien des baptêmes ont été demandés librement ; le thème 104 dit que tenir tous ces baptêmes pour forcés serait faux. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : Le nom du temple dit à lui seul l'Alliance de Shiva et de Mourouga.
+JUSTE : Le nom du temple dit à lui seul l'alliance de Shiva et de Mourouga.
+RAISON : La majuscule est réservée à l'Alliance que Dieu conclut. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : il n'en aurait reçu que des tendances.
+JUSTE : il n'en aurait reçu qu'un soi sans souvenir et des tendances.
+RAISON : La même leçon dit que l'âtman passe aussi, accompagné du corps subtil.
+
+FAUX : la seule venue qu'il annonce encore est son propre retour, à la fin.
+JUSTE : le Christ qu'il annonce pour la fin des temps, c'est encore lui.
+RAISON : Jésus annonce aussi la venue de l'Esprit Saint.
+
+FAUX : Or plusieurs témoins indépendants qui racontent le même événement
+JUSTE : Or plusieurs témoins qui racontent le même événement
+RAISON : Même affirmation sans réserve sur les quatre Évangiles, corrigée dans le thème 102.
+
+FAUX : étaient représentés et dont les évêques grecs ont signé le décret, a déclaré
+JUSTE : étaient représentés et dont presque tous les évêques grecs présents ont signé le décret, a déclaré
+RAISON : Marc d'Éphèse a refusé ; endroit oublié dans la même leçon.
+
+FAUX : Concession : c'est vrai ; beaucoup d'engagés et de leurs descendants ont été pressés ou contraints de recevoir le baptême,
+JUSTE : Concession : beaucoup d'engagés et de leurs descendants ont été pressés, parfois contraints, de recevoir le baptême,
+RAISON : Le tableau de la même leçon a été corrigé, non ce corrigé, qui accordait encore que tous ces baptêmes avaient été forcés.
+
+FAUX : Elles montrent aussi qu'on n'arrête jamais un traitement sur la foi d'une annonce de guérison, sans l'avis de son médecin. Et elles montrent qu'un témoignage sur une estrade ne suffit pas à établir un miracle : la charge de la preuve revient à celui qui l'affirme.
+JUSTE : Elles montrent seulement qu'un témoignage sur une estrade ne suffit pas à établir un miracle : la charge de la preuve revient à celui qui l'affirme. Et personne ne doit arrêter un traitement sur la foi d'une annonce de guérison, sans l'avis de son médecin.
+RAISON : Le conseil, juste, coupait le raisonnement en deux et répétait « elles montrent ».

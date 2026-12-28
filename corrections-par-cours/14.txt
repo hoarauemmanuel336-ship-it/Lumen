@@ -1,0 +1,11 @@
+FAUX : au chapitre 10 du livre des Nombres, soit plus d'un tiers du Pentateuque
+JUSTE : au chapitre 10 du livre des Nombres, soit près d'un tiers du Pentateuque
+RAISON : Erreur du rédacteur confirmée : 46 521 mots sur 143 636, soit 32 % (recompté). Le cours 1 dit « près d'un tiers ».
+
+FAUX : au chapitre 10 du livre des Nombres, plus d'un tiers du Pentateuque
+JUSTE : au chapitre 10 du livre des Nombres, près d'un tiers du Pentateuque
+RAISON : Même erreur.
+
+FAUX : mais les sources égyptiennes ne parlent pas des Hébreux, et la date reste débattue
+JUSTE : mais aucune source égyptienne connue ne raconte ces faits, et la date reste débattue
+RAISON : La stèle de Mérenptah, vers 1208, nomme Israël : le thème 13 du même site l'enseigne.

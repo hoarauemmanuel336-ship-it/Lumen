@@ -1,0 +1,51 @@
+FAUX : Les savants discutent si Bède les traduisait aussi en anglais. Il donne la raison de ce travail :
+JUSTE : On discute encore pour savoir s'il les traduisait aussi en anglais. Bède donne la raison de ce travail :
+RAISON : Tournure plus naturelle ; « il » se rapportait mal après « les savants ».
+
+FAUX : sans leur accorder plus que la loi romaine.
+JUSTE : sans leur accorder plus que ce que permet la loi romaine.
+RAISON : La phrase se lisait « plus que la loi romaine » ne leur est accordé : sens obscur.
+
+FAUX : Arrivée dans le Kent ; baptême du roi Æthelberht ; à Noël, plus de dix mille baptêmes.
+JUSTE : Arrivée dans le Kent ; à Noël, plus de dix mille baptêmes. Le roi Æthelberht est baptisé sans doute dès cette année.
+RAISON : La leçon dit que la date du baptême est discutée ; même point que dans le diagramme corrigé.
+
+FAUX : où le roi Æthelberht les accueille et reçoit le baptême.
+JUSTE : où le roi Æthelberht les accueille ; il reçoit le baptême, sans doute dès cette année.
+RAISON : La leçon dit que la date du baptême est discutée ; même point que dans le diagramme corrigé.
+
+FAUX : Celui-ci lui répond de se soumettre à ce que l'évêque de Rome décidera, parce que saint Pierre vit et préside dans son siège.
+JUSTE : Celui-ci l'exhorte à recevoir avec obéissance ce qu'a écrit l'évêque de Rome, parce que saint Pierre vit et préside sur son propre siège.
+RAISON : La lettre parle de ce que le pape « a écrit », et non de ce qu'il décidera. Erreur relevée par le rédacteur, confirmée.
+
+FAUX : Bède travaillait encore à traduire des extraits d'Isidore pour ses élèves.
+JUSTE : Bède travaillait encore à un choix d'extraits d'Isidore pour ses élèves.
+RAISON : Les cours 9 et 10 se contredisent (traduire, corriger). La lettre parle d'un choix d'extraits ; savoir s'il les traduisait est discuté.
+
+FAUX : sur la nature des choses, que Bède corrige. Il en donne la raison :
+JUSTE : sur la nature des choses. Les savants discutent si Bède les traduisait aussi en anglais. Il donne la raison de ce travail :
+RAISON : La lettre ne dit pas qu'il corrige.
+
+FAUX : La correction d'Isidore montre le maître qui veut des livres justes pour ses élèves.
+JUSTE : Le choix d'extraits d'Isidore montre le maître qui veut des livres justes pour ses élèves.
+RAISON : Même point.
+
+FAUX : Ni l'une ni l'autre ne nous est parvenue.
+JUSTE : Ni l'un ni l'autre ne nous est parvenu.
+RAISON : Accord après la correction précédente.
+
+FAUX : et des extraits corrigés d'un livre d'Isidore de Séville sur la nature, qui montrent
+JUSTE : et un choix d'extraits d'un livre d'Isidore de Séville sur la nature, qui montre
+RAISON : Même point.
+
+FAUX : et à des extraits corrigés d'Isidore.
+JUSTE : et à un choix d'extraits d'Isidore.
+RAISON : Même point.
+
+FAUX : Les extraits corrigés d'Isidore prolongent le travail
+JUSTE : Les extraits choisis d'Isidore prolongent le travail
+RAISON : Même point.
+
+FAUX : des décisions sur les juifs, qu'il défend contre les baptêmes forcés.
+JUSTE : des décisions sur les Juifs, qu'il défend contre les violences et les baptêmes forcés, sans leur accorder plus que la loi romaine.
+RAISON : Majuscule du peuple, comme dans les cours 7 et 9, et la limite de cette protection.

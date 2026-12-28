@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """rafraichir.py : refait cours/NN/*.txt, les plans et diagrammes/*.txt à partir des versions corrigées (poses/), sans changer les noms ni la répartition des paires."""
-import re,glob,os,html
+import re,glob,os,html,sys
+SEULS=set(sys.argv[1:])
 D='/home/claude/abreges/'
 at=lambda s,a:html.unescape((re.search(a+r'="([^"]*)"',s) or [0,''])[1])
 nu=lambda s:re.sub(r'[ \t]+',' ',html.unescape(re.sub(r'<[^>]+>',' ',s))).strip()
@@ -9,6 +10,7 @@ def ecrire(f,t):
     open(f+'.neuf','w',encoding='utf8').write(t); os.replace(f+'.neuf',f)
 for src in sorted(glob.glob(D+'poses/contenus/*.html')):
     k=os.path.basename(src)[:-5]
+    if SEULS and k not in SEULS: continue
     if not os.path.isdir(D+'cours/'+k): print('sans dossier',k); continue
     t=open(src,encoding='utf8').read(); P=[]
     for i,c in enumerate(re.findall(r'<cours .*?</cours>',t,flags=re.S),1):
@@ -31,7 +33,7 @@ for src in sorted(glob.glob(D+'poses/contenus/*.html')):
         n=[int(z) for z in re.findall(r'^##### COURS (\d+) ',open(pp,encoding='utf8').read(),flags=re.M)]
         if n: ecrire(pp,'\n\n'.join(bl[z-1] for z in n))
         else: print('plan sans cours',pp)
-for p in glob.glob(D+'poses/diagrammes/*.html'):
+for p in ([] if SEULS else glob.glob(D+'poses/diagrammes/*.html')):
     t=re.sub(r'<(style|script).*?</\1>','',open(p,encoding='utf8').read(),flags=re.S)
     x='\n'.join(l.strip() for l in nu(re.sub(r'</?(p|div|h\d|li|section|button|br|tr)[^>]*>','\n',t)).split('\n') if l.strip())
     ecrire(D+'diagrammes/'+os.path.basename(p)[:-5]+'.txt',x)

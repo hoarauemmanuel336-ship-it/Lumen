@@ -1,0 +1,67 @@
+FAUX : sans un disciple et sans avoir baptisé personne : sa vie est-elle un échec ?
+JUSTE : sans un disciple et presque sans baptême : sa vie est-elle un échec ?
+RAISON : Faux, et contredit par la suite du cours (« presque aucun baptême »). Foucauld a donné deux baptêmes à Béni Abbès : le petit Marie-Joseph Abdjesu Carita, trois ans et demi, le 12 juillet 1902, et la vieille Marie, le 5 mai 1903.
+
+FAUX : sans jamais proposer à Ignace un péché.
+JUSTE : sans commencer par lui proposer un péché.
+RAISON : Contredit par le paragraphe précédent : Ignace est tenté de se jeter par une ouverture et s'en garde en se rappelant que ce serait un péché.
+
+FAUX : Padre Pio a subi des restrictions de 1923 à 1933
+JUSTE : Padre Pio a subi des restrictions de 1922 à 1934
+RAISON : La leçon 4 du même cours les fait commencer en 1922, culminer entre 1931 et 1934, et finir par un rétablissement en 1933 et 1934.
+
+FAUX : l'aqueduc par lequel la grâce du Christ, source de vie, descend jusqu'aux hommes, Dieu ayant voulu que nous ayons tout par Marie.
+JUSTE : l'aqueduc par lequel le Christ, source de la grâce, est descendu jusqu'aux hommes, Dieu ayant voulu que nous ayons tout par Marie, qui l'a donné au monde et qui prie pour nous.
+RAISON : Erreur 1 du rédacteur, confirmée : la leçon dit elle-même que Marie n’est pas un canal par où la grâce devrait passer.
+
+FAUX : Marie l'aqueduc par lequel elle descend jusqu'aux hommes
+JUSTE : Marie l'aqueduc par lequel cette source est descendue jusqu'aux hommes
+RAISON : Même raison.
+
+FAUX : l'aqueduc par lequel nous vient la grâce
+JUSTE : l'aqueduc par lequel le Christ est venu jusqu'à nous
+RAISON : Même raison ; endroit non relevé par le rédacteur.
+
+FAUX : au sens où l'on l'imagine parfois
+JUSTE : au sens où on l'imagine parfois
+RAISON : Erreur 3 du rédacteur, confirmée (faute de langue).
+
+FAUX : si unie à Dieu qu'elle n'aurait plus besoin des vertus, des sacrements ni de l'Église. Condamnée pour ces thèses, elle refuse de se rétracter et meurt sur le bûcher à Paris en 1310.
+JUSTE : si unie à Dieu qu'elle « prend congé des Vertus ». Ses juges ont compris qu'une telle âme n'aurait plus besoin des vertus, des sacrements ni de l'Église ; les historiens discutent encore de ce qu'elle voulait dire. Son livre condamné, elle continue de le diffuser, refuse de répondre à l'inquisiteur et meurt sur le bûcher à Paris en 1310. En l'an 2000, l'Église a demandé pardon pour la violence employée au service de la vérité.
+RAISON : Le cours donne pour sûre une lecture que le cours 8 du thème 30 dit discutée, et parle de rétractation là où les actes disent un refus de répondre.
+
+FAUX : Marguerite Porete décrit une âme « anéantie », si unie
+JUSTE : Marguerite Porete, telle que ses juges l'ont comprise, décrit une âme « anéantie », si unie
+RAISON : Même raison.
+
+FAUX : En 1782, deux moines grecs font imprimer
+JUSTE : En 1782, un évêque et un moine grecs font imprimer
+RAISON : Macaire Notaras était archevêque (métropolite) de Corinthe. Laïc au moment de son élection, il fut ordonné, chassé par la guerre de 1768 et remplacé. Les notices ne rapportent pas de profession monastique ; seul Nicodème est moine de l'Athos.
+
+FAUX : est l'œuvre de deux moines grecs du XVIIIe siècle. Macaire Notaras, archevêque de Corinthe, avait quitté son siège et rassemblé,
+JUSTE : est l'œuvre de deux Grecs du XVIIIe siècle. Macaire Notaras, archevêque de Corinthe, avait dû quitter son siège ; il rassembla,
+RAISON : Macaire Notaras était archevêque (métropolite) de Corinthe. Laïc au moment de son élection, il fut ordonné, chassé par la guerre de 1768 et remplacé. Les notices ne rapportent pas de profession monastique ; seul Nicodème est moine de l'Athos.
+
+FAUX : Amma Syncléthique, une des mères du désert
+JUSTE : Amma Synclétique, une des mères du désert
+RAISON : Nom mal écrit (grec Sunklètikè, sans h) ; le cours 1 et le diagramme écrivent Synclétique.
+
+FAUX : laisse se refroidir sa foi (Apophtegmes, Syncléthique)
+JUSTE : laisse se refroidir sa foi (Apophtegmes, Synclétique)
+RAISON : Nom mal écrit (grec Sunklètikè, sans h) ; le cours 1 et le diagramme écrivent Synclétique.
+
+FAUX : les empêche d'éclore, dit Syncléthique.
+JUSTE : les empêche d'éclore, dit Synclétique.
+RAISON : Nom mal écrit (grec Sunklètikè, sans h) ; le cours 1 et le diagramme écrivent Synclétique.
+
+FAUX : sans un disciple et presque sans baptême : sa vie est-elle un échec ?
+JUSTE : sans un disciple, après n'avoir baptisé presque personne : sa vie est-elle un échec ?
+RAISON : « Presque sans baptême » se lit comme s'il s'agissait de son propre baptême.
+
+FAUX : que nous ayons tout par Marie, qui l'a donné au monde et qui prie pour nous.
+JUSTE : que nous ayons tout par Marie, qui a mis le Christ au monde et qui prie pour nous.
+RAISON : « L'a donné » semblait renvoyer à « tout ».
+
+FAUX : Marguerite Porete, au contraire, décrit une âme qui n'aurait plus besoin
+JUSTE : Marguerite Porete, au contraire, telle que ses juges l'ont comprise, décrit une âme qui n'aurait plus besoin
+RAISON : Même nuance que dans la leçon 3 du même cours : cette lecture est discutée.

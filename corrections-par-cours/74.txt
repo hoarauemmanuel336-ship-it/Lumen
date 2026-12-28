@@ -1,0 +1,11 @@
+FAUX : L'Ancienne Alliance est ainsi accomplie
+JUSTE : L'ancienne Alliance est ainsi accomplie
+RAISON : Même raison ; le même paragraphe écrit « l'ancienne Alliance » deux phrases plus haut.
+
+FAUX : Ils admettent ensuite que, dans des cas complexes où elle n'est pas possible et où un discernement a établi une responsabilité diminuée, l'exhortation ouvre la possibilité d'accéder aux sacrements de la réconciliation et de l'eucharistie.
+JUSTE : Ils admettent ensuite que, dans des cas complexes où elle n'est pas possible, où la nullité du premier mariage n'a pu être obtenue et où un discernement a établi une responsabilité diminuée, l'exhortation ouvre la possibilité d'accéder aux sacrements de la réconciliation et de l'eucharistie. Ils écartent l'idée d'un accès sans restriction et demandent d'éviter le scandale et la confusion sur l'indissolubilité.
+RAISON : Le cours perd des conditions du texte des évêques, que les abrégés 70 et 88 donnent.
+
+FAUX : Elle ne commet aucune faute : la séparation est permise, et parfois nécessaire. Elle reste pourtant
+JUSTE : Elle ne commet aucune faute : la séparation est permise, et parfois nécessaire. Elle peut partir aussitôt, et demander l'aide d'un proche, d'un médecin, d'une association ou de la police. Elle reste pourtant
+RAISON : Suggestion du rédacteur, retenue : une lectrice concernée doit savoir qu'elle n'attend aucune permission et où s'adresser.

@@ -1,0 +1,47 @@
+FAUX : la base juridique de centaines de protestations.
+JUSTE : la base juridique de dizaines de protestations.
+RAISON : Contredit la même partie (« plusieurs dizaines de notes de protestation entre 1933 et 1937 »), le cours 5 et l'encadré de la leçon. Erreur 2 du rédacteur, confirmée pour la cohérence.
+
+FAUX : « avec une brûlante inquiétude »
+JUSTE : « avec un souci brûlant »
+RAISON : Une seule traduction du titre dans les deux cours, celle du cours 4 qui étudie l'encyclique. Erreur 1 du rédacteur, confirmée.
+
+FAUX : les évêques en cause ont encouru l'excommunication, les fidèles sont avertis que l'adhésion au schisme les exposerait à la même peine, et les facultés accordées depuis 2015 pour les confessions et les mariages ne s'appliquent plus.
+JUSTE : les évêques en cause ont encouru l'excommunication, et les clercs et les fidèles sont avertis que l'adhésion au schisme les exposerait à la même peine. Une note explicative ajoute que les ministres de la Fraternité sont dans le schisme, et que les confessions qu'ils entendent et les mariages auxquels ils assistent sont invalides. La déclaration Gravis vulneris, approuvée par Léon XIV et publiée le 1er décembre 2026, le confirme : les facultés accordées depuis 2015 ne sont plus en vigueur.
+RAISON : Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.
+
+FAUX : elles ne sont plus que 42 000 environ en 2022.
+JUSTE : elles ne sont plus que 36 000 environ en 2021.
+RAISON : Le rapport du CARA de 2023 donne 36 321 religieuses en 2021, d'après l'Official Catholic Directory de 2022. Elles étaient 178 740 en 1965 et sont 33 135 en 2025 : « 42 000 en 2022 » est trop haut.
+
+FAUX : passent d'environ 180 000 en 1965 à environ 42 000 en 2022.
+JUSTE : passent d'environ 180 000 en 1965 à environ 36 000 en 2021.
+RAISON : Le rapport du CARA de 2023 donne 36 321 religieuses en 2021, d'après l'Official Catholic Directory de 2022. Elles étaient 178 740 en 1965 et sont 33 135 en 2025 : « 42 000 en 2022 » est trop haut.
+
+FAUX : Chacune compte vingt-quatre membres : seize élus par les Pères et huit nommés par le pape.
+JUSTE : Chacune compte vingt-cinq membres : seize élus par les Pères et neuf nommés par le pape, un de plus que le règlement ne le prévoyait.
+RAISON : Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.
+
+FAUX : Dix commissions de vingt-quatre membres, seize élus et huit nommés ;
+JUSTE : Dix commissions de vingt-cinq membres, seize élus et neuf nommés ;
+RAISON : Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.
+
+FAUX : dix commissions de vingt-quatre membres, dont seize élus par les Pères.
+JUSTE : dix commissions de vingt-cinq membres, dont seize élus par les Pères.
+RAISON : Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.
+
+FAUX : groupe de vingt-quatre Pères, seize élus et huit nommés par le pape,
+JUSTE : groupe de vingt-cinq Pères, seize élus et neuf nommés par le pape,
+RAISON : Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.
+
+FAUX : les dix commissions conciliaires, de vingt-quatre membres dont seize élus,
+JUSTE : les dix commissions conciliaires, de vingt-cinq membres dont seize élus,
+RAISON : Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.
+
+FAUX : l'inscrit au nombre des saints et permet son culte dans toute l'Église ;
+JUSTE : l'inscrit au nombre des saints et veut qu'il soit honoré comme tel dans toute l'Église ;
+RAISON : La béatification permet un culte limité ; la canonisation le prescrit à toute l'Église.
+
+FAUX : en le faisant lire dans toutes les églises d'Allemagne ?
+JUSTE : en le faisant lire dans presque toutes les églises catholiques d'Allemagne ?
+RAISON : La question contredit la leçon, qui dit « presque toutes les églises catholiques ».

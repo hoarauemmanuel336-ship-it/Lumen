@@ -188,3 +188,9 @@ FINI : 80-la-loi
 FINI : 89-les-septieme-et-dixieme-commandements
 FINI : 82-les-vertus-cardinales-et-leurs-annexes
 EN LIGNE le 28 déc. 2026 (8a49313) : abrégés, cours et diagrammes ; vérifiés au coffre et sur le site. Versions d'avant : branches demande/abreges-*. Reste : passe sur les textes récents de Rome (accord d'Emmanuel)
+
+## Textes récents de Rome à voir plus tard (accord d'Emmanuel sur le principe ; nouvel accord avant tout dépôt)
+Lettre de Léon XIV du 30 nov. 2026 sur Amoris laetitia (cours 74, 88, 100 ; initiations 70, 74, 88) ; note « Un chemin d'espérance » du 16 sept. 2026 (Nostra aetate ; 104, 29) ; Venite ad me (22 oct. 2026 ; 99) ; In unitate fidei (nov. 2025 ; 36, 106) ; Dilexi te ; Magnifica humanitas plus largement ; normes de mai 2024 (17/1 leçon 11) ; synthèse sur le diaconat féminin (déc. 2025 ; 73) ; note du 22 nov. 2024 sur le faux mysticisme (96) ; lettre sur saint François (7 janv. 2026 ; 97) ; lettre à Tawadros (4 mai 2026) et audience du 2 déc. 2026 (103) ; rapport du 30 sept. 2026 sur le Code (98) ; message du 1er janv. 2027. À lire à la source (vatican.va, dans un vrai navigateur), jamais à travers un outil qui résume.
+
+## Points qui attendent Emmanuel
+« Psaume/Psaumes » dans les références ; Barac/Barak et Natan/Nathan dans la Bible ; encadré Jean 14:28 (cours 18/6) ; Hippolyte dans le diagramme 23-apologistes ; lettres de Grégoire sur les idolâtres (cours 25) ; cours 55/3 muet sur les abus ; règles propres du diocèse de La Réunion ; « la/les multitude(s) » d'Isaïe 53. L'onglet « Lire » des audios est resté de côté (branche travail/abreges, outils/onglet-lire.patch).

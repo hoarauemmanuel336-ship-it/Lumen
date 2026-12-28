@@ -1,0 +1,7 @@
+FAUX : Le concile de Constantinople, en 381, a répondu en ajoutant ces mots :
+JUSTE : Le concile de Constantinople, en 381, a répondu par cet article, que la messe latine récite ainsi :
+RAISON : Le concile n'a pas ajouté « et du Fils », que la citation contient ; le même paragraphe le dit deux phrases plus loin, et l'encadré aussi.
+
+FAUX : La messe latine les récite ainsi ; le texte grec de 381 dit seulement que l'Esprit procède du Père.
+JUSTE : Les mots « et du Fils » y sont venus plus tard : le texte grec de 381 dit seulement que l'Esprit procède du Père.
+RAISON : Suite de la correction précédente.

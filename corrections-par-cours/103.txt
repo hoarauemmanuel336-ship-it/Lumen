@@ -1,0 +1,35 @@
+FAUX : ses membres ont salué Léon XIV à l'audience générale.
+JUSTE : ses membres ont salué Léon XIV à l'audience générale. Le 22 mai 2026, après un entretien téléphonique entre Léon XIV et Tawadros II, le saint-synode copte a décidé de reprendre le dialogue théologique.
+RAISON : Fait nouveau : la suspension a pris fin.
+
+FAUX : l'Église copte a suspendu le dialogue théologique avec l'Église catholique.
+JUSTE : l'Église copte a suspendu le dialogue théologique avec l'Église catholique ; elle a décidé de le reprendre en mai 2026.
+RAISON : Même raison.
+
+FAUX : Le dialogue se poursuit sous d'autres formes, avec une évaluation
+JUSTE : Pendant cette pause, le travail a continué sous d'autres formes, avec une évaluation
+RAISON : Accord avec la ligne précédente.
+
+FAUX : Il croit que le Christ est réellement présent dans l'eucharistie et il y est bien disposé.
+JUSTE : Il partage la foi catholique sur l'eucharistie, y compris sur le sacrifice et la nécessité du prêtre ordonné, et il y est bien disposé.
+RAISON : La seule foi en la présence réelle ne remplit pas la quatrième condition que le cours vient d'énoncer. Le cours 70 le précise.
+
+FAUX : les vingt et un martyrs coptes tués en Libye en 2015 seront
+JUSTE : les vingt et un martyrs tués en Libye en 2015, vingt coptes et un Ghanéen, seront
+RAISON : L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.
+
+FAUX : en 2023, vingt et un martyrs coptes ont été inscrits
+JUSTE : en 2023, vingt et un martyrs de Libye, vingt coptes et un Ghanéen, ont été inscrits
+RAISON : L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.
+
+FAUX : L'Église catholique a inscrit les vingt et un coptes dans son martyrologe
+JUSTE : L'Église catholique a inscrit ces vingt et un hommes dans son martyrologe
+RAISON : L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.
+
+FAUX : les vingt et un martyrs coptes de Libye comme signe
+JUSTE : les vingt et un martyrs de Libye, vingt coptes et un Ghanéen, comme signe
+RAISON : L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.
+
+FAUX : vingt et un martyrs coptes ont été inscrits au Martyrologe romain en 2023
+JUSTE : les vingt et un martyrs de Libye, vingt coptes et un Ghanéen, ont été inscrits au Martyrologe romain en 2023
+RAISON : L'un des vingt et un n'était pas copte ; endroit oublié.

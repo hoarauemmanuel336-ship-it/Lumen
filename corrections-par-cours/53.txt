@@ -1,0 +1,11 @@
+FAUX : Les Béatitudes elles-mêmes répondent : le Royaume des cieux,
+JUSTE : Les Béatitudes elles-mêmes répondent : le royaume des Cieux,
+RAISON : Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.
+
+FAUX : Quelques années après le concile, un théologien luthérien, Andreas Osiander,
+JUSTE : Quelques années après ce décret, un théologien luthérien, Andreas Osiander,
+RAISON : Osiander soutient sa thèse le 24 octobre 1550. Le décret est de 1547, mais le concile ne s'achève qu'en décembre 1563.
+
+FAUX : comme le soutiendra Osiander quelques années après le concile :
+JUSTE : comme le soutiendra Osiander quelques années après ce décret :
+RAISON : Même erreur, répétée dans le corrigé.

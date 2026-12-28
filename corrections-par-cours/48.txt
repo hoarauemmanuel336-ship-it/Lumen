@@ -1,0 +1,35 @@
+FAUX : le sanhédrin
+JUSTE : le Sanhédrin
+RAISON : La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.
+
+FAUX : Le sanhédrin
+JUSTE : Le Sanhédrin
+RAISON : La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.
+
+FAUX : du sanhédrin
+JUSTE : du Sanhédrin
+RAISON : La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.
+
+FAUX : au sanhédrin
+JUSTE : au Sanhédrin
+RAISON : La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.
+
+FAUX : même sanhédrin
+JUSTE : même Sanhédrin
+RAISON : La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.
+
+FAUX : un sanhédrin
+JUSTE : un Sanhédrin
+RAISON : La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.
+
+FAUX : interdire aux apôtres d'enseigner
+JUSTE : interdire aux Apôtres d'enseigner
+RAISON : « les Apôtres » pour les Douze.
+
+FAUX : « Selon Trente, les apôtres ont été ordonnés
+JUSTE : « Selon Trente, les Apôtres ont été ordonnés
+RAISON : « les Apôtres » pour les Douze.
+
+FAUX : c'était bon pour les apôtres, cette nuit-là
+JUSTE : c'était bon pour les Apôtres, cette nuit-là
+RAISON : « les Apôtres » pour les Douze.
