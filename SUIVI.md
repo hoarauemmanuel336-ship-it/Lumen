@@ -102,7 +102,6 @@ FINI : 42-le-mystere-du-mal
 FINI : 43-jesus-dans-l-histoire-et-ses-titres
 FINI : 44-l-incarnation
 FINI : 45-le-dogme-christologique
-posé : 48-la-passion
 posé : 49-le-sacrifice-de-la-croix-et-le-salut
 posé : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
 posé : 50-la-resurrection-et-la-gloire
@@ -110,3 +109,4 @@ FINI : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
 FINI : 47-les-debuts-et-le-royaume
 FINI : 47-les-paraboles-et-les-miracles
 FINI : 47-les-disciples-et-la-montee-vers-jerusalem
+FINI : 48-la-passion
