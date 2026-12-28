@@ -41,3 +41,24 @@ Cinq leçons deviennent dix-sept. Les passages déjà réécrits pour la clarté
 - L'épisode d'Édimbourg, Juste Lipse, Vine et Fulda : cas particuliers.
 - Le Malawi et le Mexique selon Franz : récit d'une seule source.
 - Les fêtes, le vote, le service armé, les deux espérances : ils appartiennent à la présentation des Témoins (104/08), non à cette paire.
+
+## Relecture
+Tout relu : l'initiation, le diagramme, le plan, les cours 105/17, 105/18 et les leçons utiles de 104/08, puis les corrections de 104 et 105 (aucune erreur corrigée n'est revenue).
+
+Corrigé :
+- L. 13 : la citation « je suis le même » (Isaïe 43:10 dans leur Bible) n'est ni dans les cours ni confirmée à la source ; on dit seulement que leur Bible n'y écrit pas « Je suis ».
+- L. 5 : l'aveu de Rutherford (« rendu ridicule », rapporté en 1984 par leur revue) manquait, ce qui était injuste ; à Thessalonique, le lien entre l'attente et l'oisiveté redevient une possibilité.
+- L. 6 : 518 + 70 = 588, et non « 587 ou 586, à un an près ».
+- L. 4 : l'erreur combattue par Paul n'était pas celle des Témoins (réserve du cours).
+- L. 8 : « l'Écriture interdit » laissait croire que l'interdit du sang tient encore pour un chrétien.
+- L. 15 : l'exercice « Quatre réponses » n'en demandait que trois ; l'origine païenne y entre.
+
+Ajouté :
+- L. 2 : Malachie 3:1, leur texte pour l'inspection de 1914 à 1919.
+- L. 3 : ce que veut dire l'infaillibilité du pape, que l'exercice 3 demandait sans qu'elle soit enseignée.
+- L. 7 : Daniel 12:4. L. 9 : la vie de famille continue sous un même toit (leur défense). L. 10 : la demande de la commission sur la confession, et la raison du secret.
+- L. 13 : un exemple du présent de durée (Jean 14:9).
+- L. 14 : Colossiens 2:9 ; Apocalypse 3:14 et Proverbes 8:22, deux versets que tout Témoin cite.
+- L. 15 : l'Esprit « figure de style ». L. 16 : la croix « païenne », Justin et Irénée. L. 17 : le mot « présence ».
+
+Reste à trancher : rien. À revérifier avant une mise à jour : la règle du sang, qui a changé deux fois en 2026.
