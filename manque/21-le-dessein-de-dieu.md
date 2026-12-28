@@ -37,3 +37,16 @@ Les leçons 1, 5 et 6 d'avant se partagent donc : 1 et 2 ; 6, 7 et 8 ; 9 et 10. 
 - Fête de l'intronisation, eschatologies de Weiss, Schweitzer et Dodd nommées : débat savant, la thèse et la réponse sont dites.
 - Théologies de la libération, Harnack, Loisy : histoire des idées ; les deux réductions sont expliquées sans eux.
 - Trois lectures du Royaume selon Benoît XVI : reprises de fait par les parties sur le Christ, l'Église et le cœur.
+
+## Relecture
+Corrigé :
+- Leçon 9 : des témoins de l'exorcisme « ont loué Dieu » ; Luc 11:14 et le cours (03, leçon 8) disent « dans l'admiration ».
+- Leçon 10 : Marc 13:32 était coupé juste avant « pas même le Fils », sans le dire ; le verset est entier, avec l'explication du Catéchisme 474 (03, leçon 6).
+- Leçon 8 : « sans cette lumière », dit de la lecture juive, devient « dans la foi et la tradition d'Israël ».
+- Leçon 1 : décision de Jérusalem prise par les Apôtres et les anciens (01, leçon 7).
+Ajouté :
+- Leçon 1 : le serment de Dieu, que la leçon 5 et le bilan supposaient enseigné (01, leçon 3) ; le langage imagé du récit du déluge (01, leçon 5).
+- Leçon 3 : l'Alliance de paix et le sanctuaire au milieu du peuple, Ézéchiel 37:26 (01, leçon 15), que montre le diagramme.
+- Leçon 9 : ce que Jésus apporte de nouveau après Jean le Baptiste (03, leçon 5).
+Vérifié sans changement : Pinhas, circoncision, Nostra aetate, Mayence, document de 2015, Catéchisme 121, 603, 674, 676, 549, Marc 9:1 et Lamentabili. Aucune des erreurs corrigées dans les cours n'est revenue.
+À trancher : rien.

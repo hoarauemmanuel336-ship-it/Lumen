@@ -16,3 +16,10 @@
 - Origine des deux fêtes réunies dans la Pâque, date de rédaction des annonces de la ruine du Temple : débats de spécialistes.
 - Méliton et Augustin sur le mot « Pâque », lectures des Pères sur le contenu de l'arche : richesse de tradition, non nécessaire à l'ensemble.
 - Azazel, ordre détaillé du Jour des Expiations.
+
+## Relecture
+- Comparé aux cours 21/04, 05 et 06 (leçons sources), au diagramme et au plan ; aucune erreur de `corrections-par-cours/21.txt` n'est revenue.
+- L6 : Moriah, l'identification avec la colline du Temple est rendue à la tradition d'Israël (« la Bible situe » durcissait 2 Chroniques 3:1). Ajouté : pourquoi un Jour des Expiations quand il y a déjà des sacrifices toute l'année, le jeûne qui accompagne la conversion, les « révoltes » confessées (06, l. 3 et 4).
+- L3 : « Marie serait donc… » mettait un doute sur la foi elle-même ; le doute ne porte que sur l'intention de saint Luc. Marie, Arche de l'Alliance, entre dans L'essentiel.
+- L2 : les offrandes du parvis des femmes sont des offrandes d'argent.
+- À trancher : rien.
