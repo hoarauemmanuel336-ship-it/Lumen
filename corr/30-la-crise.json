@@ -1,0 +1,263 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des quatre accords, ligne Le Filioque, colonne Les Grecs",
+  "avant": "<td>Le Credo ancien dit « du Père » ; nul n'avait le droit d'y ajouter.</td>",
+  "apres": "<td>L'Esprit procède du Père, seule source ; le Credo ancien ne dit que cela, et nul n'avait le droit d'y ajouter.</td>",
+  "raison": "La position grecque est réduite au droit d'ajouter. Les Grecs contestaient aussi la doctrine : Marc d'Éphèse voyait dans le Filioque deux principes en Dieu. Sans cela, on ne comprend ni les débats de Florence ni son refus.",
+  "source": "Cours 15, leçon 6 (deux questions distinctes) et leçon 9 (Marc d'Éphèse) ; diagramme, ligne Le Filioque.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau, ligne Les défunts",
+  "avant": "sont purifiés après la mort, et la prière des vivants les aide.",
+  "apres": "sont purifiés après la mort par des « peines purificatrices », et la prière des vivants les aide.",
+  "raison": "Le décret nomme ces peines ; dire seulement qu'il ne parle ni de feu ni de lieu laisse croire que cette part de la définition a été écartée elle aussi.",
+  "source": "Cours 15, leçon 7, « Le décret sur les fins dernières » (poenis purgatoriis).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré à retenir final",
+  "avant": "À Florence, Grecs et Latins ont reconnu la même foi sous des formules différentes.",
+  "apres": "À Florence, Grecs et Latins se sont accordés sur la foi sous des formules différentes, que tous ne comprenaient pas de la même façon.",
+  "raison": "Contredit la leçon elle-même, qui range parmi les causes de l'échec des désaccords restés sous les formules, surtout sur le pape.",
+  "source": "Cours 15, leçon 8 (deux lectures de l'incise) et leçon 9 (quatrième cause).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Ce qui reste »",
+  "avant": "et le premier concile du Vatican a repris celle qui touche le pape.",
+  "apres": "et le premier concile du Vatican a repris celle qui touche le pape, au sens où les Latins la lisaient.",
+  "raison": "La leçon vient de dire que la phrase se lisait de deux façons ; il faut dire laquelle l'Église a retenue.",
+  "source": "Cours 15, leçon 8, « Une incise, deux lectures ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un concile qui se brise »",
+  "avant": "Un concile s'ouvre à Bâle en 1431, comme le voulait Constance.",
+  "apres": "Un concile s'ouvre à Bâle en 1431, comme le voulait le décret <i>Frequens</i>.",
+  "raison": "Relie la leçon au décret vu à la leçon 3 et donne la vraie cause de l'ouverture.",
+  "source": "Cours 15, leçon 1.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, question",
+  "avant": "Sur le pain et sur le Filioque, comment Florence a-t-il uni les deux Églises sans les rendre pareilles ?",
+  "apres": "Quelles quatre questions Florence a-t-il réglées ? Sur le pain et sur le Filioque, comment a-t-il uni les deux Églises sans les rendre pareilles ?",
+  "raison": "L'objectif et le « Je sais… » portent sur les accords de Florence ; l'exercice n'en éprouvait que deux sur quatre.",
+  "source": "Consigne ; cours 15, leçon 8.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2",
+  "avant": "<corrige><p>Pour le pain, il a distingué",
+  "apres": "<corrige><p>Les quatre questions sont le Filioque, la purification après la mort, le pain de la messe et le pouvoir du pape. Pour le pain, le concile a distingué",
+  "raison": "Suit la question complétée.",
+  "source": "Cours 15, leçon 8.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le décret Haec sancta »",
+  "avant": "Ce jour-là, le concile ne réunissait que les partisans de Jean XXIII. Aucun pape n'a approuvé le décret en tant que tel. Et l'enseignement de l'Église est allé dans un autre sens. En 1870, le premier concile du Vatican écarte l'idée qu'on puisse en appeler du pape au concile comme à une autorité supérieure. Vatican II enseigne que les évêques unis au pape ont, eux aussi, le pouvoir suprême sur l'Église, et qu'il n'y a pas de concile œcuménique, c'est-à-dire de l'Église entière, sans que",
+  "apres": "Ce jour-là, le concile ne réunissait que les partisans de Jean XXIII. L'Église compte Constance comme le seizième concile œcuménique, c'est-à-dire de l'Église entière, mais les théologiens ne s'accordent pas sur le moment où il l'est devenu. Aucun pape n'a approuvé le décret en tant que tel. Et l'enseignement de l'Église est allé dans un autre sens. En 1870, le premier concile du Vatican définit le pouvoir du pape sur toute l'Église et écarte l'idée qu'on puisse en appeler du pape au concile comme à une autorité supérieure. Vatican II enseigne que les évêques unis au pape ont, eux aussi, le pouvoir suprême sur l'Église, et qu'il n'y a pas de concile œcuménique sans que",
+  "raison": "L'abrégé ne dit nulle part que Constance est un concile œcuménique : c'est ce qui fait la force de l'objection et la portée de l'argument. Et la définition de 1870, sur laquelle roule l'exercice 3, n'était pas nommée.",
+  "source": "Cours 14, leçon 1 (seizième concile) et leçon 4, « Les raisons de ne pas y voir un dogme » ; cours 13, leçon 9 (primauté de juridiction définie par Vatican I).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3",
+  "avant": "Le premier concile du Vatican, uni au pape, a parlé de l'organisation permanente de l'Église.",
+  "apres": "Le premier concile du Vatican, uni au pape, a bien défini, lui, le pouvoir permanent du pape sur toute l'Église.",
+  "raison": "L'objection oppose deux définitions ; « a parlé de » affaiblit un enseignement solennellement défini et retire au corrigé son argument.",
+  "source": "Vatican I, Pastor aeternus ; cours 13, leçon 9.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Trois départs et une élection »",
+  "avant": "Il prescrit surtout, par le décret <i>Frequens</i>, de réunir un concile à dates fixes.",
+  "apres": "Il prescrit surtout, par le décret <i>Frequens</i>, de réunir un concile cinq ans plus tard, puis sept ans après, puis tous les dix ans. Ce décret fixe un calendrier ; il ne dit pas que le concile est au-dessus du pape.",
+  "raison": "Le lecteur confond facilement les deux décrets ; le cours y consacre un encadré, et ce calendrier explique l'ouverture de Bâle.",
+  "source": "Cours 14, leçon 7, définition de Frequens et encadré Attention.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": "et la règle selon laquelle personne ne juge le pape n'a pas été enfreinte.",
+  "apres": "et la règle selon laquelle personne ne juge le pape n'a pas été enfreinte. Le siège était vacant, et Martin V a pu être élu en 1417.",
+  "raison": "Le « Je sais… » demande de raconter la fin du schisme ; le corrigé s'arrêtait avant l'élection.",
+  "source": "Cours 14, leçons 6 et 7.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, question",
+  "avant": "D'où vient cette idée ? Que répond l'Église ?",
+  "apres": "D'où vient cette idée ? Pour Hus, de qui la vraie Église est-elle faite ? Que répond la foi catholique ?",
+  "raison": "L'objectif est d'exposer ce que Hus enseignait sur l'Église ; l'exercice ne touchait pas à sa thèse centrale, l'Église des prédestinés.",
+  "source": "Cours 14, leçon 9 ; consigne (chaque objectif éprouvé par son exercice).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "même s'il n'a pas nié en toutes lettres la valeur de ces sacrements. L'Église répond que la charge vient du Christ",
+  "apres": "même s'il n'a pas nié en toutes lettres la valeur de ces sacrements. Pour lui, la vraie Église est l'ensemble des prédestinés ; or Dieu seul les connaît, et l'on ne saurait donc jamais avec certitude qui est vraiment pasteur. L'Église répond qu'elle est aussi un peuple visible, qui compte des pécheurs jusqu'à la fin, que la charge vient du Christ",
+  "raison": "Suit la question complétée.",
+  "source": "Cours 14, leçon 9.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, question",
+  "avant": "Jean-Paul II regrette la mort de Hus, et l'Église maintient la condamnation de sa doctrine. Est-ce cohérent ?",
+  "apres": "Résumez le procès de Hus. Jean-Paul II regrette sa mort, et l'Église maintient la condamnation de sa doctrine : est-ce cohérent ?",
+  "raison": "Le « Je sais… » dit « raconter son procès » ; l'exercice ne le demandait pas.",
+  "source": "Cours 14, leçon 10.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "<corrige><p>Oui, car il y a deux jugements.",
+  "apres": "<corrige><p>Venu avec un sauf-conduit, Hus est emprisonné, puis entendu en juin 1415. Il refuse d'abjurer ; le concile le déclare hérétique et le livre au pouvoir civil, qui le brûle le 6 juillet. Les deux attitudes de l'Église sont cohérentes, car il y a deux jugements.",
+  "raison": "Suit la question complétée.",
+  "source": "Cours 14, leçon 10.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Deux idées de l'Église »",
+  "avant": "L'Église croit elle aussi à la prédestination. Mais puisque Dieu seul connaît les siens,",
+  "apres": "L'Église croit elle aussi à la prédestination, qui respecte la liberté de chacun et ne destine personne à l'enfer (<i>Catéchisme</i>, n. 600 et 1037). Mais puisque Dieu seul connaît les siens,",
+  "raison": "Dite sans condition, la phrase laisse un novice comprendre que Dieu a choisi d'avance des damnés et que nos actes ne comptent pas.",
+  "source": "Catéchisme de l'Église catholique, n. 600 et 1037.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Deux idées de l'Église »",
+  "avant": "Un mauvais pasteur garde sa charge, parce qu'il la tient du Christ et non de ses vertus.",
+  "apres": "Un mauvais pasteur garde sa charge tant que l'Église ne la lui retire pas, parce qu'il la tient du Christ et non de ses vertus.",
+  "raison": "Sans cette condition, on peut comprendre que l'Église ne peut rien contre un pasteur indigne, ce qui serait faux et blessant.",
+  "source": "Code de droit canonique, can. 192-196 (révocation et privation d'un office) ; le corrigé 1 de la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le procès et la mort »",
+  "avant": "Le 6 juillet 1415, le concile le déclare hérétique,",
+  "apres": "Le 6 juillet 1415, en présence de Sigismond, le concile le déclare hérétique,",
+  "raison": "L'encadré partage la responsabilité entre juges d'Église et pouvoir civil ; le lecteur doit savoir que le roi du sauf-conduit assistait à la condamnation.",
+  "source": "Cours 14, leçon 10, « Le 6 juillet 1415 ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La Bohême se soulève »",
+  "avant": "Constance refuse de leur rendre le calice,",
+  "apres": "Dès juin 1415, Constance avait refusé de leur rendre le calice,",
+  "raison": "Le refus est du 15 juin 1415, avant la mort de Hus ; l'ordre du récit laissait croire qu'il répondait à la révolte.",
+  "source": "Cours 14, leçon 12, « De la protestation au calice » ; diagramme, 15 juin 1415.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La Bohême se soulève »",
+  "avant": "Le concile de Bâle reçoit les hussites et débat avec eux,",
+  "apres": "En 1433, un nouveau concile, réuni à Bâle, reçoit les hussites et débat avec eux,",
+  "raison": "Le concile de Bâle n'est présenté qu'à la leçon 5.",
+  "source": "Cours 14, leçon 12, « De Bâle aux compactats ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Qui était le vrai pape ? »",
+  "avant": "Des historiens estiment que les sources, presque toutes partisanes,",
+  "apres": "La plupart des historiens jugent plus fortes les raisons en faveur d'Urbain VI ; d'autres estiment que les sources, presque toutes partisanes,",
+  "raison": "L'abrégé ne gardait que l'avis réservé et perdait celui de la majorité, ce qui fausse le degré de certitude que l'objectif demande de dire.",
+  "source": "Cours 13, leçon 12, « Ce que le jugement ne tranche pas ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Des saints dans les deux camps »",
+  "avant": "les historiens discutent en particulier de sa prédication aux juifs d'Espagne, dans un pays où la contrainte pesait sur eux.",
+  "apres": "les historiens discutent en particulier de sa prédication aux juifs d'Espagne. Il condamnait le baptême forcé, mais il prêchait dans un pays où la contrainte pesait sur eux.",
+  "raison": "Le cours donne les deux côtés du débat ; l'abrégé n'en gardait qu'un.",
+  "source": "Cours 13, leçon 5, encadré Attention.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un provisoire qui dure »",
+  "avant": "Elle appartient au comte de Provence, vassal du pape, et elle touche",
+  "apres": "Elle appartient au comte de Provence, vassal du pape pour son royaume de Naples, et elle touche",
+  "raison": "Le comte n'était pas vassal du pape pour la Provence, comme la phrase le laisse comprendre.",
+  "source": "Cours 12, leçon 1, « Pourquoi Avignon ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Le retour »",
+  "avant": "Elle appelle le pape « le doux Christ sur la terre », et elle lui reproche sa faiblesse.",
+  "apres": "Elle appelle le pape « le doux Christ sur la terre », parce qu'il tient la place du Christ, et elle lui reproche sa faiblesse.",
+  "raison": "Sans explication, la formule peut heurter un novice ou un chrétien non catholique.",
+  "source": "Cours 12, leçon 12, « Catherine de Sienne ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, question",
+  "avant": "Pourquoi la papauté d'Avignon a-t-elle levé tant de taxes ? Fallait-il parler de simonie ?",
+  "apres": "Qu'est-ce que la papauté d'Avignon a apporté à l'Église ? Pourquoi a-t-elle levé tant de taxes, et fallait-il parler de simonie ?",
+  "raison": "L'objectif et le « Je sais… » demandent aussi ce que cette papauté a apporté ; l'exercice ne posait que le reproche.",
+  "source": "Consigne ; cours 12, leçons 2, 3 et 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 2",
+  "avant": "Elle avait perdu ses revenus d'Italie, elle devait payer son administration et ses guerres, et elle ne voulait pas dépendre des princes.",
+  "apres": "Elle lui a donné une administration efficace et une définition de foi sur la vision de Dieu, et elle a envoyé des missionnaires jusqu'en Chine. Elle a levé des taxes parce qu'elle avait perdu ses revenus d'Italie, qu'elle devait payer son administration et ses guerres, et qu'elle ne voulait pas dépendre des princes.",
+  "raison": "Suit la question complétée.",
+  "source": "Cours 12, leçons 2, 3 et 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "introduction, premier paragraphe",
+  "avant": "Puis il y a deux papes, et bientôt trois.",
+  "apres": "Puis il y a deux papes, et trois à partir de 1409.",
+  "raison": "Trente et un ans séparent 1378 de 1409 : « bientôt » est inexact.",
+  "source": "Cours 13, leçon 8.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 13, leçon 7, « 1394 : un engagement et une élection »",
+  "avant": "Avant le vote, chacun d’eux signe un engagement : s’il est élu, il travaillera de toutes ses forces à l’unité de l’Église, et il renoncera à la papauté",
+  "apres": "Avant le vote, presque tous signent un engagement : celui qui sera élu travaillera de toutes ses forces à l’unité de l’Église, et il renoncera à la papauté",
+  "raison": "Le cours se contredit (leçon 6 : « presque tous ») ; dix-huit des vingt et un cardinaux ont signé.",
+  "source": "Cours 13, leçon 6 ; J. P. Adams, « Sede vacante 1394 » (csun.edu/~hcfll004/SV1394.html) : 21 présents, 18 signataires.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, « Les quatre accords de Florence », introduction",
+  "avant": "Depuis la rupture de 1054, quatre questions séparaient l’Église grecque et l’Église latine :",
+  "apres": "En 1439, quatre questions séparaient l’Église grecque et l’Église latine :",
+  "raison": "La question du purgatoire ne date pas de 1054 : les Latins n'en parlent sous ce nom que depuis le XIIe siècle, et la vision immédiate de Dieu n'est définie qu'en 1336.",
+  "source": "Cours 15, leçon 7, « L'au-delà : ce qui unissait et ce qui séparait ».",
+  "gravite": "léger"
+ }
+]

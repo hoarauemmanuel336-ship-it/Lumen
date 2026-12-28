@@ -1,0 +1,146 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2 (l. 227)",
+  "avant": "il n'y aurait que le souvenir d'un sacrifice. Là se trouve le vrai désaccord.",
+  "apres": "il n'y aurait que le souvenir d'un sacrifice. Luther, lui, croyait à cette présence et refusait pourtant le sacrifice : la messe était pour lui un don que l'on reçoit, et non une offrande.",
+  "raison": "Le désaccord ne se ramène pas à la présence réelle : Luther la tient (leçon 3, l. 176) et rejette le sacrifice. La phrase contredit la leçon et trompe celui qui parle avec un luthérien.",
+  "source": "cours 31/09.txt, l. 826 ; abrégé 31-les-reformes-protestantes, tableau de la leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, définition du péché originel (l. 101)",
+  "avant": "c'est un péché « contracté » et non « commis » (n. 404), un état où manquent la sainteté et la justice données à l'origine.",
+  "apres": "c'est un péché « contracté » et non « commis », un état où manquent la sainteté et la justice données à l'origine. Il n'est une faute personnelle chez aucun descendant d'Adam (n. 404-405).",
+  "raison": "« Présent en chacun comme le sien propre » se comprend, sans cette précision, comme une culpabilité personnelle de l'enfant. La privation de la justice originelle est au n. 405.",
+  "source": "CEC 404-405 ; rappelé dans plusieurs cours du site",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Être rendu juste » (l. 115)",
+  "avant": "<li>Les bonnes œuvres du juste méritent vraiment la croissance de la grâce et la vie éternelle, parce que Dieu veut que ses propres dons deviennent nos mérites.</li>",
+  "apres": "<li>Les bonnes œuvres que le juste accomplit par la grâce méritent vraiment la croissance de cette grâce et, s'il meurt en elle, la vie éternelle, parce que Dieu veut que ses propres dons deviennent nos mérites.</li>\n<li>Un péché mortel fait perdre la grâce, même si la foi demeure ; le sacrement de pénitence la rend.</li>",
+  "raison": "Condition du canon 32 perdue (« s'il meurt en état de grâce »). La perte de la grâce manque, alors que le bilan (exercice 2) dit qu'elle « se retrouve par les sacrements ».",
+  "source": "Trente, session VI, chapitres 14 à 16 et canon 32 (texte vérifié) ; cours 31/09.txt, l. 335",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3 (l. 69)",
+  "avant": "n'est plus dans la communion de l'Église. Il ne dit pas",
+  "apres": "n'est plus dans la communion de l'Église. Celui qui a reçu cette doctrine de bonne foi, par son éducation, n'est pas dans ce cas. L'anathème ne dit pas",
+  "raison": "Nuance du cours perdue : l'anathème suppose l'obstination en connaissance de cause. C'est ce qu'attend l'ami protestant né dans sa confession.",
+  "source": "cours 31/08.txt, l. 402",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, question d'ouverture (l. 166)",
+  "avant": "Au nom de ce verset, la messe a été abolie dans les pays passés à la Réforme.",
+  "apres": "Au nom de cette offrande unique, le sacrifice de la messe a été aboli dans les pays passés à la Réforme.",
+  "raison": "Les luthériens ont gardé une messe sans offrande : c'est le sacrifice qui est aboli partout. Et le refus ne repose pas sur un seul verset.",
+  "source": "cours 31/09.txt, l. 794 (« ont rejeté le sacrifice de la messe […] et l'ont aboli »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'ordre (l. 192)",
+  "avant": "Le concile définit un sacerdoce visible, institué par le Christ, avec le pouvoir",
+  "apres": "L'Église croit aussi à un sacerdoce commun à tous les baptisés. Le concile définit qu'il existe en outre un sacerdoce visible, institué par le Christ et reçu par un vrai sacrement, avec le pouvoir",
+  "raison": "Tel quel, le texte laisse croire que l'Église nie le sacerdoce des baptisés, et ne dit pas que l'ordre est un sacrement, ce que Luther niait et que le concile définit.",
+  "source": "cours 31/09.txt, l. 849 et 906 ; abrégé 31-les-reformes-protestantes, tableau de la leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, les sept sacrements (l. 170)",
+  "avant": "qu'il y a sept sacrements, ni plus ni moins, tous institués par le Christ.",
+  "apres": "qu'il y a sept sacrements, ni plus ni moins, tous institués par le Christ : le baptême, la confirmation, l'eucharistie, la pénitence, l'extrême-onction, qu'on appelle aujourd'hui l'onction des malades, l'ordre et le mariage.",
+  "raison": "La leçon s'annonce sur les sept sacrements et ne les nomme jamais. La confirmation et l'onction n'y paraissent pas.",
+  "source": "diagramme, « Les sacrements en général » ; cours 31/09.txt, leçons 5 et 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition de l'indulgence (l. 204)",
+  "avant": "la remise, accordée par l'Église, de la peine temporelle due pour des péchés dont la faute est déjà pardonnée.</definition>",
+  "apres": "la remise, accordée par l'Église, de la peine temporelle due pour des péchés dont la faute est déjà pardonnée. Cette peine est la purification que demande encore l'attachement au mal laissé par le péché.</definition>",
+  "raison": "« Peine temporelle » n'est expliqué nulle part. Même explication que dans l'abrégé voisin.",
+  "source": "CEC 1471-1472 ; abrégé 31-les-reformes-protestantes, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, le purgatoire (l. 200)",
+  "avant": "<td>Il existe, et les prières des vivants, surtout la messe, aident les âmes qui y sont purifiées.</td>",
+  "apres": "<td>Il existe : ceux qui meurent dans la grâce de Dieu sans être entièrement purifiés le sont après la mort. Les prières des vivants, surtout la messe, les aident.</td>",
+  "raison": "Le mot n'est pas défini.",
+  "source": "diagramme, carte « Le purgatoire »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, chiffres de l'Inquisition (l. 346)",
+  "avant": "estime qu'elle a jugé en Italie entre cinquante et un mille et soixante-quinze mille affaires, et prononcé environ mille deux cent cinquante condamnations à mort ;",
+  "apres": "estime qu'elle a jugé en Italie, après 1542, entre cinquante et un mille et soixante-quinze mille affaires, et prononcé environ mille deux cent cinquante condamnations à mort, la plupart au XVIe siècle ;",
+  "raison": "Un chiffre sans période ne se juge pas : le cours la donne.",
+  "source": "cours 31/11.txt, l. 861",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, Tametsi (l. 264)",
+  "avant": "faute de quoi il est nul.",
+  "apres": "faute de quoi il est nul, là où le décret a été publié.",
+  "raison": "Condition perdue : le décret n'obligeait que trente jours après sa publication dans la paroisse ; ailleurs, le mariage clandestin restait valide.",
+  "source": "cours 31/10.txt, l. 526 à 538",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, l'interprétation de l'Écriture (l. 96)",
+  "avant": "contre le sens que tient l'Église.",
+  "apres": "contre le sens que tient l'Église ou contre l'accord unanime des Pères.",
+  "raison": "Seconde moitié de la règle perdue ; l'abrégé 02 la donne.",
+  "source": "diagramme, « L'Écriture lue dans l'Église » ; abrégé 02, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, le choix de Trente (l. 25)",
+  "avant": "Trente convient à peu près à tous : la ville est italienne de langue, mais terre d'Empire.",
+  "apres": "Trente est un compromis entre le pape et l'empereur : la ville est italienne de langue, mais terre d'Empire.",
+  "raison": "Les princes protestants refusent ce concile : le lieu ne convient pas « à tous ».",
+  "source": "cours 31/08.txt, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 2 (l. 66)",
+  "avant": " Onze ans séparent donc les deux textes sur l'eucharistie et sur la messe, qui se complètent.",
+  "apres": "",
+  "raison": "Coupe : hors de la question posée.",
+  "source": "consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, vérification sur Thérèse (l. 339)",
+  "avant": "<verifie>Thérèse vivait cloîtrée. En quoi prenait-elle part à la réforme de l'Église ?<reponse>Elle le dit elle-même : elle veut que ses sœurs vivent l'Évangile aussi parfaitement que possible, et aident par la prière ceux qui prêchent et défendent la foi.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : redit le paragraphe sur Thérèse, l'essentiel et le corrigé 2.",
+  "source": "consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, carte « Ce que décide Tametsi » (l. 1511)",
+  "avant": "trois dimanches de suite",
+  "apres": "trois jours de fête de suite",
+  "raison": "Erreur relevée par le rédacteur, confirmée : le décret demande trois jours de fête consécutifs.",
+  "source": "cours 31/10.txt, l. 519, 563 et 574",
+  "gravite": "léger"
+ }
+]

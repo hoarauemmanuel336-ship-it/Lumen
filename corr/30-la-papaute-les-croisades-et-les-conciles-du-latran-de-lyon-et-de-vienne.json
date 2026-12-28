@@ -1,0 +1,165 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Lire Unam sanctam », ligne 128",
+  "avant": "Celui qui sait que l'Église est nécessaire et refuse d'y entrer ou d'y demeurer s'en exclut. La formule ne vise pas ceux qui, sans faute de leur part, ignorent le Christ et son Église (n. 847).",
+  "apres": "Celui qui sait que l'Église est nécessaire et refuse d'y entrer ou d'y demeurer se ferme au salut. La formule ne vise pas ceux qui, sans faute de leur part, ignorent le Christ et son Église : s'ils cherchent Dieu d'un cœur sincère et suivent leur conscience avec l'aide de sa grâce, ils peuvent être sauvés (n. 847).",
+  "raison": "« S'en exclut » renvoie à l'Église : la phrase devient une évidence et perd l'avertissement du Catéchisme. Et le lecteur ne sait pas si celui qui ignore l'Église sans faute peut être sauvé.",
+  "source": "Catéchisme, n. 846-847 (Lumen gentium 14 et 16) ; cours 2, 02.txt lignes 959-960 : « se fermer au salut »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "Celui qui la refuse en sachant qu'elle est nécessaire s'en exclut ; celui qui l'ignore sans faute de sa part n'est pas visé. »",
+  "apres": "Celui qui refuse l'Église en sachant qu'elle est nécessaire se ferme au salut ; celui qui l'ignore sans faute de sa part peut être sauvé. Et Vatican II reconnaît aux chrétiens baptisés hors de l'Église catholique une certaine communion avec elle, même imparfaite. »",
+  "raison": "L'ami dit que « tous les non-catholiques sont perdus », et le corrigé ne parle pas des autres chrétiens. « La » pouvait aussi désigner la phrase de la bulle.",
+  "source": "Cours 2, 02.txt ligne 960 ; Unitatis redintegratio 3 ; Catéchisme, n. 847",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Trois principes pour juger »",
+  "avant": "Ils valent aussi pour les autres guerres auxquelles les papes ont étendu la croix et l'indulgence, en Espagne contre les musulmans, et sur les bords de la Baltique contre des peuples païens.",
+  "apres": "Ils valent aussi pour les autres guerres auxquelles les papes ont étendu la croix et l'indulgence, entre autres en Espagne contre les musulmans, sur les bords de la Baltique contre des peuples païens, et dans le midi de la France contre les cathares.",
+  "raison": "La liste paraissait fermée et taisait la croisade contre les Albigeois (1209-1229), lancée contre des habitants d'un pays chrétien. La leçon 5 parle des cathares sans jamais dire qu'on leur a fait la guerre.",
+  "source": "Cours 3, 03.txt lignes 1065 et 1228",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Comme d'un seul principe »",
+  "avant": "Les Grecs y voyaient deux sources en Dieu.",
+  "apres": "Les Grecs leur reprochaient d'avoir changé seuls un Credo commun, et voyaient là deux sources en Dieu.",
+  "raison": "Il manquait l'un des deux reproches des Grecs, que les orthodoxes font encore : ils ne se reconnaîtraient pas dans ce qui est dit d'eux.",
+  "source": "Cours 11, leçon 4, 11.txt lignes 302 et 335",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « De la crosse à Canossa », le bilan",
+  "avant": "Le roi obtient ce qu'il voulait : l'absolution ruine le projet des princes.",
+  "apres": "Le roi obtient sur le moment ce qu'il voulait : l'absolution enlève aux princes leur prétexte.",
+  "raison": "Nuance perdue : le cours dit « sur le moment ». Moins de deux mois plus tard, les princes élisent tout de même un autre roi.",
+  "source": "Cours 1, leçon 8, « À retenir » (01.txt ligne 776) ; leçon 9, l'essentiel",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, après Canossa",
+  "avant": "La paix ne dure pas. Excommunié de nouveau en 1080, Henri IV",
+  "apres": "La paix ne dure pas. Dès mars 1077, les princes élisent un autre roi, que le pape finit par reconnaître. Excommunié de nouveau en 1080, Henri IV",
+  "raison": "Le lecteur ne comprend pas pourquoi le roi absous est excommunié trois ans après : il manque l'élection de Rodolphe, que Grégoire VII reconnaît en 1080.",
+  "source": "Cours 1, leçon 9, l'essentiel ; diagramme, texte sur 1077-1080",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel",
+  "avant": "Innocent III dit intervenir chez les rois en raison du péché, sans se dire leur suzerain.",
+  "apres": "Innocent III reconnaît que le roi de France n'a pas de supérieur dans l'ordre temporel, et dit n'intervenir qu'en raison du péché.",
+  "raison": "Contradiction interne : la leçon raconte que Jean sans Terre reçoit de lui l'Angleterre en fief en 1213. Le pape est donc bien le suzerain de ce roi-là.",
+  "source": "Même leçon, « Innocent III, le plus puissant » ; cours 2, 02.txt lignes 256 et 295",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « De Lyon à Anagni »",
+  "avant": "La victoire est aussi territoriale, gagnée par les armes et avec l'aide d'un prince français.",
+  "apres": "Le conflit est aussi territorial, et la victoire se gagne par les armes, avec l'aide d'un prince français.",
+  "raison": "C'est le conflit que le cours dit territorial, pour le contrôle de l'Italie.",
+  "source": "Cours 2, 02.txt ligne 523",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, repère 1099",
+  "avant": "Quatre États latins naissent en Syrie et en Palestine.",
+  "apres": "Quatre États latins naissent, de 1098 à 1109, en Syrie et en Palestine.",
+  "raison": "Sous le titre « 1099 », la phrase les date tous de cette année ; Édesse et Antioche sont de 1098, Tripoli de 1109.",
+  "source": "Diagramme, texte sur les États latins (lignes 502-512)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, 1204",
+  "avant": "Innocent III l'avait interdit, et il excommunie l'armée.",
+  "apres": "Innocent III l'avait interdit, et il excommunie l'armée ; il lève la peine quelques mois plus tard pour les croisés, non pour les Vénitiens.",
+  "raison": "Fait utile à l'exercice sur les responsabilités du pape : l'armée qui marche sur Constantinople n'est plus tout entière excommuniée.",
+  "source": "Cours 3, leçon 8, 03.txt ligne 737 (février 1203)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les mesures contre les Juifs »",
+  "avant": "pour les souffrances infligées aux fils d'Abraham, et il a glissé",
+  "apres": "pour les souffrances infligées au peuple juif, et il a glissé",
+  "raison": "« Fils d'Abraham » ne se trouve pas dans la prière, qui dit « Abraham et sa descendance » et « le peuple de l'alliance » ; l'expression peut aussi faire penser aux musulmans.",
+  "source": "Cours 10, leçon 10, 10.txt lignes 923-924",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 3, bilan (03.txt ligne 1219)",
+  "avant": "Jean-Paul II en a exprimé le regret et demandé pardon en 2001 et 2004.",
+  "apres": "Jean-Paul II en a exprimé le regret et demandé pardon à Dieu en 2001, puis a redit sa douleur en 2004.",
+  "raison": "Vérifié à la source. À Athènes, le 4 mai 2001, le pape dit le « profond regret » des catholiques pour le sac et demande pardon à Dieu pour les fautes commises contre les orthodoxes. Le 29 juin 2004, il partage « l'indignation et la douleur » d'Innocent III et prie Dieu de purifier la mémoire ; le discours ne contient aucune demande de pardon.",
+  "source": "vatican.va, discours du 4 mai 2001 à l'archevêque d'Athènes et du 29 juin 2004 à Bartholomée Ier ; cours 3, leçon 8 (03.txt lignes 770, 771 et 783)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 3, leçon 8, corrigé (03.txt ligne 812)",
+  "avant": "par Jean-Paul II en 2001 et en 2004, a exprimé son regret et demandé pardon.",
+  "apres": "par Jean-Paul II, a exprimé son regret et demandé pardon à Dieu en 2001, puis a redit sa douleur en 2004.",
+  "raison": "Vérifié à la source. À Athènes, le 4 mai 2001, le pape dit le « profond regret » des catholiques pour le sac et demande pardon à Dieu pour les fautes commises contre les orthodoxes. Le 29 juin 2004, il partage « l'indignation et la douleur » d'Innocent III et prie Dieu de purifier la mémoire ; le discours ne contient aucune demande de pardon.",
+  "source": "vatican.va, discours du 4 mai 2001 à l'archevêque d'Athènes et du 29 juin 2004 à Bartholomée Ier ; cours 3, leçon 8 (03.txt lignes 770, 771 et 783)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 3, leçon 12, vérification (03.txt ligne 1169)",
+  "avant": "souffrances infligées aux Juifs, mépris des peuples, et, nommément en 2001 et 2004, le sac de Constantinople.",
+  "apres": "souffrances infligées aux Juifs, mépris des peuples. Le sac de Constantinople, il l’a nommé expressément en 2001, à Athènes, puis en 2004.",
+  "raison": "Même erreur, non relevée par le rédacteur : la phrase range 2004 parmi les demandes de pardon. Vérifié à la source. À Athènes, le 4 mai 2001, le pape dit le « profond regret » des catholiques pour le sac et demande pardon à Dieu pour les fautes commises contre les orthodoxes. Le 29 juin 2004, il partage « l'indignation et la douleur » d'Innocent III et prie Dieu de purifier la mémoire ; le discours ne contient aucune demande de pardon.",
+  "source": "vatican.va, discours du 4 mai 2001 à l'archevêque d'Athènes et du 29 juin 2004 à Bartholomée Ier ; cours 3, leçon 8 (03.txt lignes 770, 771 et 783)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 3, leçon 12, corrigé (03.txt ligne 1194)",
+  "avant": "demande pardon pour les péchés commis contre les orthodoxes, repris en 2004 devant Bartholomée.",
+  "apres": "demande pardon pour les péchés commis contre les orthodoxes ; en 2004, devant Bartholomée, il redit sa douleur.",
+  "raison": "Même cause : « repris » laisse croire à une seconde demande de pardon.",
+  "source": "vatican.va, discours du 4 mai 2001 à l'archevêque d'Athènes et du 29 juin 2004 à Bartholomée Ier ; cours 3, leçon 8 (03.txt lignes 770, 771 et 783)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 3, leçon 3, L'essentiel, et bilan (03.txt lignes 264 et 1225)",
+  "avant": "massacrent les Juifs de Spire, Worms, Mayence et d’autres villes rhénanes",
+  "apres": "s’en prennent aux Juifs de Spire, puis massacrent ceux de Worms, de Mayence et d’autres villes rhénanes",
+  "raison": "À Spire, une dizaine de Juifs sont tués et l'évêque Jean protège les autres. La communauté n'est pas massacrée comme à Worms ou à Mayence.",
+  "source": "Cours 3, leçon 3 (03.txt lignes 229 et 239) ; diagramme, texte sur 1096",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ouverture de la section des croisades (texte extrait, ligne 398)",
+  "avant": "quatre-vingt-huit ans, puis à peine une dizaine d’années par un traité, avant de perdre",
+  "apres": "quatre-vingt-huit ans, puis une quinzaine d’années, avec une brève interruption, à la suite d’un traité, avant de perdre",
+  "raison": "Le traité de 1229 est conclu pour dix ans, mais la ville reste aux Latins jusqu'en 1244, avec une brève interruption : on a confondu la durée du traité et celle de la possession.",
+  "source": "Cours 3, leçon 9 (03.txt lignes 877 et 887) et leçon 10 (ligne 937)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "légende de la frise (texte extrait, ligne 449)",
+  "avant": "à peine la moitié de ces deux siècles.",
+  "apres": "environ la moitié de ces deux siècles.",
+  "raison": "Le traité de 1229 est conclu pour dix ans, mais la ville reste aux Latins jusqu'en 1244, avec une brève interruption : on a confondu la durée du traité et celle de la possession. 88 ans et une quinzaine, sur 195 ans (1096-1291), font environ la moitié.",
+  "source": "Cours 3, leçon 9 (03.txt lignes 877 et 887) et leçon 10 (ligne 937)",
+  "gravite": "léger"
+ }
+]

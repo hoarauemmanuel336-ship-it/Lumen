@@ -1,0 +1,200 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Comment on en est venu là »",
+  "avant": "et faire tenir au baptisé sa promesse. Des voix s'y opposaient.",
+  "apres": "et faire tenir au baptisé sa promesse. Saint Thomas d'Aquin justifiait même la mise à mort des obstinés : si l'on exécute les faux-monnayeurs, disait-il, on peut punir ainsi ceux qui corrompent la foi. L'Église a abandonné ce raisonnement. Des voix s'y étaient pourtant opposées.",
+  "raison": "L'abrégé présente Thomas comme l'homme de la seule discussion et tait qu'il a défendu la peine de mort des hérétiques. Le lecteur du bilan 2 en tire une opposition fausse.",
+  "source": "Cours 9, leçon 7, « La justification du temps » (09.txt) ; Somme de théologie, IIa-IIae, q. 11, a. 3 ; diagramme, carte du bûcher",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé",
+  "avant": "au tribunal, celui qui refusait la réponse risquait le feu.",
+  "apres": "au tribunal, celui qui refusait la réponse risquait le feu, et Thomas lui-même le jugeait juste.",
+  "raison": "Même raison : l'exercice oppose Thomas d'Aquin aux inquisiteurs, alors qu'il approuvait la peine.",
+  "source": "Cours 9, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les peines »",
+  "avant": "et le <b>relaps</b>, qui retombe après l'avoir fait.</p>",
+  "apres": "et le <b>relaps</b>, qui retombe après l'avoir fait, même s'il se repent de nouveau. Leurs biens sont confisqués, ce qui ruine leur famille.</p>",
+  "raison": "Sans cette précision, on croit que le repentir sauvait toujours du feu. La confiscation, qui frappait toute la famille, manque aussi.",
+  "source": "Cours 9, leçon 7, « La remise au bras séculier » et « La confiscation »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, énoncé",
+  "avant": "Nommez deux choses qui le protègent et trois qui le menacent.",
+  "apres": "Nommez deux choses qui le protègent et trois qui le menacent, puis les peines qu'il risque.",
+  "raison": "L'objectif 2 et le « Je sais… » annoncent les peines, que l'exercice n'éprouvait pas.",
+  "source": "Consigne : chaque objectif éprouvé par son exercice",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, corrigé",
+  "avant": "Celui qui l'interroge est aussi celui qui le jugera.</p></corrige>",
+  "apres": "Celui qui l'interroge est aussi celui qui le jugera. S'il abjure, il aura des prières, un pèlerinage, les croix jaunes ou la prison. S'il refuse d'abjurer, ou s'il est relaps, il ira au bûcher.</p></corrige>",
+  "raison": "Répond à l'énoncé complété.",
+  "source": "Cours 9, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Bernard de Clairvaux »",
+  "avant": "En 1146, il prêche la croisade à la demande du pape. Un moine, Raoul, en profite pour appeler au massacre des Juifs de Rhénanie.",
+  "apres": "En 1146, il prêche à la demande du pape une croisade qui échoue deux ans plus tard. Un moine, Raoul, en profite pour appeler au massacre des Juifs de Rhénanie, et des Juifs sont tués dans plusieurs villes.",
+  "raison": "Le texte laisse croire que Bernard est arrivé avant tout meurtre. L'échec de la croisade, qu'on lui a reproché, manque.",
+  "source": "Cours 4, leçon 10, « La croisade et la défense des Juifs » (04.txt, lignes 945 à 952)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, corrigé",
+  "avant": "pour sauver les Juifs de Rhénanie",
+  "apres": "pour sauver des Juifs de Rhénanie",
+  "raison": "Accord avec la correction précédente : tous n'ont pas été sauvés.",
+  "source": "Cours 4, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Lire, questionner, disputer »",
+  "avant": "et le pape confirme ce jugement. Abélard proteste",
+  "apres": "et le pape confirme ce jugement, impose le silence au maître et fait brûler ses livres. Abélard proteste",
+  "raison": "Le bilan 3 demande « ce qui est arrivé aux personnes » : la peine d'Abélard n'est dite nulle part.",
+  "source": "Cours 4, leçon 8, « La condamnation romaine » et L'essentiel",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Lire, questionner, disputer »",
+  "avant": "et en cherchant qu'on perçoit la vérité.</p>",
+  "apres": "et en cherchant qu'on perçoit la vérité. Ce doute est la question d'un chercheur qui garde la foi.</p>",
+  "raison": "Un novice lit ici le doute du sceptique ; le cours prend soin de l'écarter.",
+  "source": "Cours 6, leçon 3, « Attention »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, repère 1231",
+  "avant": "Grégoire IX demande d'examiner ces livres et de les corriger, au lieu de les rejeter.",
+  "apres": "Grégoire IX maintient l'interdiction jusqu'à ce que ces livres soient examinés et corrigés : il veut trier, au lieu de tout rejeter.",
+  "raison": "L'interdiction n'est pas levée en 1231, elle devient provisoire.",
+  "source": "Cours 6, leçon 8 (06.txt, ligne 810) ; diagramme, carte 1231",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Ce que prêche Eckhart », exemple",
+  "avant": "Eckhart lui dirait de laisser son jeûne, ou plutôt de se laisser elle-même.",
+  "apres": "Eckhart lui dirait de se laisser elle-même, et de jeûner ou de manger avec la même paix, selon ce que Dieu demande.",
+  "raison": "Eckhart ne demande pas d'abandonner le jeûne, mais l'attachement au jeûne. La phrase actuelle prête au mépris des œuvres que le cours écarte.",
+  "source": "Cours 8, leçon 5 (08.txt, ligne 411)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3, corrigé",
+  "avant": "Quant à la proposition, elle dit que le croyant est ce que le Christ est.",
+  "apres": "Quant à la proposition, la bulle la range parmi les onze qu'elle juge suspectes. Telle qu'elle sonne, elle dit que le croyant est ce que le Christ est.",
+  "raison": "C'est l'article 20 : il fait partie des onze « mal sonnants », qui pourraient recevoir un sens catholique. Le corrigé, qui vient de citer « dix-sept comme hérétiques », laisse croire le contraire, alors que l'objectif est d'énoncer exactement la bulle.",
+  "source": "Bulle In agro dominico, article 20 (ellopos.net) ; cours 8, leçon 7, tableau (articles 16 à 26)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Des femmes et des frères »",
+  "avant": "L'erreur, elle, est réelle : l'union à Dieu",
+  "apres": "L'erreur, elle, est réelle, et le concile de Vienne l'a condamnée en 1311-1312 : l'union à Dieu",
+  "raison": "Le degré d'autorité manque : c'est un concile œcuménique qui a condamné cette erreur, et non les seuls juges.",
+  "source": "Cours 7, leçon 11, décret Ad nostrum (07.txt, ligne 1074)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Jusqu'où être pauvre ? »",
+  "avant": "Jean XXII réprime ces derniers, puis déclare hérétique, en 1323,",
+  "apres": "Jean XXII réprime ces derniers, dont quatre sont brûlés à Marseille en 1318, puis déclare hérétique, en 1323,",
+  "raison": "« Réprime » cache une mise à mort. Les fautes et les violences se disent sans être voilées.",
+  "source": "Cours 5, leçon 6 (05.txt, lignes 550 et 581)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « De la parole à la croisade », attention",
+  "avant": "a très probablement été prêtée après coup au représentant du pape à Béziers. Le massacre, lui, est certain, et ce même représentant l'a présenté au pape comme une vengeance divine.",
+  "apres": "a très probablement été prêtée après coup à Arnaud Amaury, abbé de Cîteaux et représentant du pape à Béziers. Le massacre, lui, est certain, et le même homme l'a présenté au pape comme une vengeance divine.",
+  "raison": "Quelques lignes plus haut, « représentant du pape » désigne Pierre de Castelnau, assassiné en 1208 : le lecteur confond les deux hommes.",
+  "source": "Cours 7, leçons 5 et 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les cathares : deux principes »",
+  "avant": "Les historiens discutent de leur organisation, mais la plupart pensent qu'une véritable Église a existé, héritière d'un mouvement né en Bulgarie au Xe siècle.",
+  "apres": "Certains historiens pensent que leurs adversaires leur ont prêté une doctrine et une Église trop bien ordonnées ; la plupart tiennent qu'un mouvement organisé a bien existé, issu d'une hérésie née en Bulgarie au Xe siècle.",
+  "raison": "Le débat porte aussi sur la doctrine et sur sa cohérence, et non sur la seule organisation ; le cours dit « mouvement dualiste organisé ».",
+  "source": "Cours 7, leçon 3, « Une Église réelle ou une construction ? »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, énoncé",
+  "avant": "donc on a beaucoup exagéré cette croisade. » Que répondez-vous ?",
+  "apres": "donc on a beaucoup exagéré cette croisade. » Que répondez-vous ? Rappelez comment on en était venu à la guerre.",
+  "raison": "L'objectif 3 demande de raconter le passage de la prédication à la croisade ; le corrigé le fait, l'énoncé ne le demandait pas.",
+  "source": "Consigne : chaque objectif éprouvé par son exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, repère 1022",
+  "avant": "c'est le premier bûcher de ce genre en Occident médiéval.",
+  "apres": "c'est le premier bûcher de ce genre que l'on connaisse en Occident médiéval.",
+  "raison": "Degré de certitude du cours : « le premier bûcher connu ».",
+  "source": "Cours 9, leçon 2 (09.txt, ligne 125)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2, L'essentiel",
+  "avant": "leur valent la condamnation du concile de Vienne, publiée en 1317.",
+  "apres": "valent à leur état de vie le blâme du concile de Vienne, publié en 1317, qui admet pourtant que des femmes fidèles vivent en communauté dans la pénitence.",
+  "raison": "Raccourci trompeur relevé par le rédacteur, confirmé : le corps de la leçon dit que le concile condamne des erreurs, blâme l'état de vie, et admet la vie commune des femmes fidèles.",
+  "source": "Cours 8, leçon 2, « Admirées et soupçonnées » (08.txt, ligne 157 environ)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 9, leçon 12, « Ce que disent les chiffres »",
+  "avant": "où quelque deux cents cathares qui refusaient d’abjurer furent brûlés",
+  "apres": "où plus de deux cents cathares qui refusaient d’abjurer furent brûlés",
+  "raison": "Accord avec le cours 7, qui donne 210 à 225. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 7, leçon 7 (07.txt, « Le siège et le bûcher »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte « Cluny »",
+  "avant": "Sa vie est centrée sur une liturgie très développée, célébrée dans la plus grande église de la chrétienté, et elle vit des revenus de vastes domaines.",
+  "apres": "Sa vie est centrée sur une liturgie très développée, et elle vit des revenus de vastes domaines. On y bâtit depuis 1088 ce qui sera la plus grande église de la chrétienté.",
+  "raison": "Vers 1100, l'église est en chantier. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 4, leçon 1 (04.txt, ligne 17)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte « Les béguines », volet « Admirées et soupçonnées »",
+  "avant": "et le concile de Vienne les condamne, par un décret publié en 1317. La plupart vivaient pourtant dans l’Église.",
+  "apres": "et le concile de Vienne condamne des erreurs attribuées à certaines d’entre elles et blâme leur état de vie, par des décrets publiés en 1317. Il admet pourtant que des femmes fidèles vivent ainsi en communauté, et la plupart sont restées dans l’Église.",
+  "raison": "La condamnation n'est pas sans réserve. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 8, leçon 2, « Admirées et soupçonnées »",
+  "gravite": "important"
+ }
+]
