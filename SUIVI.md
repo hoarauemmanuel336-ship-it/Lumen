@@ -24,7 +24,6 @@ FINI : 18-luc
 FINI : 18-jean
 FINI : 19-la-vie-et-les-voyages-de-paul
 FINI : 19-romains-et-galates
-FINI : 19-les-lettres-de-captivite
 FINI : 20-les-epitres-catholiques
 FINI : 17-jeremie-les-lamentations-et-baruch
 FINI : 17-ceux-du-temps-babylonien
@@ -186,3 +185,4 @@ FINI : 105-la-synthese
 FINI : 105-face-a-l-atheisme
 FINI : 101-la-mission
 FINI : 105-face-aux-temoins-de-jehovah
+FINI : 19-les-lettres-de-captivite
