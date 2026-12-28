@@ -109,3 +109,4 @@ posé : 47-les-disciples-et-la-montee-vers-jerusalem
 posé : 48-la-passion
 posé : 49-le-sacrifice-de-la-croix-et-le-salut
 posé : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
+posé : 50-la-resurrection-et-la-gloire
