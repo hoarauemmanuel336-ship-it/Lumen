@@ -22,3 +22,4 @@ posé : 18-jean
 À DÉCIDER : encadré sur Jean 14:28 dans le cours 18/6 leçon 19 et le diagramme (relecture-18-jean.md)
 posé : 16-les-livres-de-sagesse
 posé : 19-la-vie-et-les-voyages-de-paul
+posé : 19-les-actes
