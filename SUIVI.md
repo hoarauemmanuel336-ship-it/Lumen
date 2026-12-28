@@ -151,7 +151,6 @@ posé : 79-l-acte-moral
 posé : 83-le-peche
 posé : 82-les-vertus-theologales
 posé : 92-les-grands-textes-de-la-doctrine-sociale
-posé : 97-le-moyen-age
 posé : 103-l-oecumenisme
 posé : 81-la-conscience
 posé : 91-les-principes-de-la-doctrine-sociale
@@ -173,3 +172,4 @@ posé : 97-le-desert-l-orient-et-saint-benoit
 posé : 99-la-catechese
 posé : 100-la-theologie-pastorale
 posé : 102-l-apologetique
+FINI : 97-le-moyen-age
