@@ -30,3 +30,18 @@
 - Les titres et le plan des œuvres de Cyrille (Glaphyres, Trésor, Dialogues), les lettres festales, le Sérapéum : on nomme ce qui porte une idée.
 - Le tableau des douze anathématismes, leur autorité exacte, Théodoret, Sévère d'Antioche, l'encyclique de 1944 : débats de spécialistes.
 - Le détail du calendrier des fêtes et des liturgies byzantines.
+
+## Relecture
+Comparée en entier au corps des cours 8 et 9 ; citations longues vérifiées par programme ; aucune des erreurs de `corrections-par-cours/24.txt` n'est revenue.
+### Corrigé
+- Leçon 9 : le Commentaire sur Jean (425-428) était dit écrit « bien avant » la querelle avec Nestorius ; il l'est juste avant (9.7).
+- Leçon 7 : les douze anathématismes sont défendus en 553, mais leur rang exact parmi les définitions reste discuté (9.5) ; « ils se croyaient hérétiques » voulait dire que chacun croyait l'autre hérétique.
+- Leçon 4 : Jean donnait une partie des catéchèses, il n'instruisait pas « une partie » des candidats ; les baptisés sont plongés trois fois (8.9).
+- Leçon 5 : le péché originel précisé contre Pélage, puis à Trente ; Pélage est présenté.
+- Leçon 8 : Chalcédoine, « sans confusion et sans séparation ».
+- Leçons 1, 2, 3, 9 : « sacerdoce » expliqué ; trois phrases bancales ou ambiguës reprises.
+### Ajouté
+- Leçon 9 : l'eucharistie, sacrifice non sanglant, d'après la troisième lettre (diagramme ; 9.11). Fêtes du 13 septembre et du 27 juin (leçons 3 et 9).
+- Exercices « Rendre à chacun sa part » (leçon 3) et « Un Père pour deux camps » (leçon 9) : ils n'éprouvaient que la moitié de leur objectif. Premier exercice du bilan : renvoie aussi à la leçon 9.
+### À trancher
+- Rien.

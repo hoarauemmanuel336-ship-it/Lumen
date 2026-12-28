@@ -21,5 +21,6 @@
 - Le mérite de convenance, la rédemption objective et subjective, l'histoire des titres : débats de spécialistes.
 - La datation du papyrus Rylands savant par savant, les auteurs supposés des antiennes, l'histoire des trois sonneries : érudition.
 - Les bulles de Pie V et de Sixte V, le privilège sabbatin, les visions d'Alain de La Roche : cas rares.
-- Le Laus, Beauraing, Akita, l'histoire des normes de 1978 : nommés ou laissés ; le principe est tenu par les cas racontés.
-- Ave maris stella, Alma Redemptoris Mater, Ave Regina caelorum : nommées seulement.
+- Le Laus, Beauraing, Akita, l'histoire des normes de 1978 : non repris ; le principe est tenu par les cas racontés.
+- Ave maris stella, Alma Redemptoris Mater, Ave Regina caelorum : non reprises.
+- Les cinq marques et les sept faux dévots de Montfort, l'esclavage d'amour, les autres actes de Pie XII et de 1952 : l'essentiel est dit en deux phrases, la liste entière appartient au cours.

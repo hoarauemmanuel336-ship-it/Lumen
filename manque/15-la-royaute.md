@@ -25,3 +25,9 @@ L'initiation passe de huit leçons à quatorze : trois livres entiers de la Bibl
 - Yehoshafat, Asa, Ozias, la Pâque de Josias : seconds exemples d'un principe déjà montré par Ézékias et Manassé.
 - La chronologie d'Ézékias, les campagnes assyriennes, l'historicité de la Pâque d'Ézékias, la Prière de Manassé, le cylindre de Cyrus : débats et documents.
 - Le cantique de David (2 Samuel 22) et sa parenté avec le psaume 18, Nob et les pains consacrés : beaux textes que l'on découvre dans le cours.
+
+## Relecture
+- Corrigé : « l'exil est prédit pour la première fois » devient l'exil à Babylone (L10 ; 15/06, l. 15 : la prière de Salomon envisageait déjà une déportation) ; l'exercice 3 de la leçon 2 fait raconter la fin de Saül, comme son objectif le demande ; « l'épisode des ourses est réel dans le livre » (équivoque) reformulé (L9).
+- Ajouté : la promesse à David retouchée par le Chroniste, sans la menace (L12 ; 15/07, l. 13), que le diagramme montre ; Yehoshafat et les chantres en tête de l'armée (L11 ; 15/07, l. 8).
+- Points signalés relus contre les cours : Saül à Guilboa (CEC 2280 à 2283), David et Jonathan, « cela venait du Seigneur », les ourses, la Pâque d'Ézékias : justes. Aucune des erreurs de `corrections-par-cours/15.txt` n'est revenue.
+- À trancher : rien.
