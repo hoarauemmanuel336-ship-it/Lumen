@@ -92,3 +92,4 @@ posé : 35-la-trinite-revelee
 posé : 36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs
 posé : 36-les-processions-les-relations-et-les-personnes
 posé : 37-la-trinite-a-l-oeuvre
+posé : 38-la-creation
