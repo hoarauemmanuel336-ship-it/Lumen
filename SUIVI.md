@@ -197,4 +197,5 @@ Lettre de Léon XIV du 30 nov. 2026 sur Amoris laetitia (cours 74, 88, 100 ; ini
 
 ## Reprise du 28 déc. au soir (compte 2)
 À vérifier à la source : Dilexi te n. 115 (le travail), cité dans l'initiation 89, leçon 11, absent des cours.
+À vérifier à la source : phrase de Léon XIV du 9 janvier 2026 (discours au corps diplomatique) dans 87-la-bioethique, leçon 5.
 À dire à Emmanuel : l'initiation 86, qu'il avait approuvée, passe de 5 à 9 leçons.

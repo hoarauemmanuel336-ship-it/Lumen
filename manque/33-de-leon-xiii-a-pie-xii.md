@@ -52,3 +52,11 @@ Seize leçons : la treizième, qui portait quatre encycliques, est devenue deux 
 | l16 | les prêtres-ouvriers | 33/05, leçon 9 |
 
 Laissé en plus au cours : la querelle des rites chinois (04/6), l'archéologisme et le détail des bornes de Mediator Dei (05/8), l'irénisme et l'existentialisme dans Humani generis (05/9), les corps professionnels de Quadragesimo anno.
+
+## Relecture
+Initiation lue en entier. Comparée aux « À retenir » et « Attention » des leçons du plan de la paire, à toutes les citations entre guillemets (retrouvées dans les cours) et à corrections-par-cours/33.txt : aucune des erreurs listées n'est revenue. Lues dans le texte des cours : 01/5, 02/6 et 7, 04/8, 9 et 12, 05/5, 9, 10 et 12, 58/06 (affaire Feeney) ; les autres leçons des cours n'ont été vérifiées que par recherche des faits, dates et chiffres. Le diagramme a été relu après coup : rien d'important n'y manque à l'initiation.
+Corrigé :
+- Introduction : le concile ne « sort » pas de la querelle de 1950, c'est le renouveau des théologiens qui le prépare.
+- Leçon 12 : le portrait de Stepinac taisait les conversions forcées et ce que ses critiques lui reprochent ; les deux y sont, avec son refus de tenir ces conversions pour valables.
+Ajouté : les périodes infécondes, Pie XII en 1951 (9) ; la critique de Mauriac dès 1951 (11) ; la suite de l'affaire Feeney, 1953 et 1972 (13) ; ce que la plupart pensent de la mort de Marie (14) ; mort de Pie XII et élection de Jean XXIII (16).
+À trancher : rien.

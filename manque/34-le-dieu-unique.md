@@ -19,6 +19,8 @@ Six leçons pour dix cours (plus de 130 leçons) : chaque leçon portait un cour
 - Leçon 14, dédoublée de la 6 (riche en miséricorde) : le plus grand attribut dans l'agir de Dieu ; la parabole relue ; les œuvres de miséricorde (cours 9, leçons 13 à 15, 17).
 - Bilan : la prière du Notre Père et une journée ordinaire, pour relier les leçons nouvelles.
 
+- Ajoutés aussi, en une ou deux phrases : l'hénothéisme (leçon 1), les « idées divines » (leçon 8).
+
 ## Laissé aux cours
 - Les panthéons d'Égypte, de Mésopotamie et d'Ougarit, les thèses des historiens (Wellhausen, Albright, Kaufmann) : histoire savante ; l'initiation garde le fait et le jugement.
 - L'histoire des graphies du Nom (Mésha, Qumrân, massorètes, fragments grecs), les trois directives de 2008 : une phrase suffit.
@@ -27,3 +29,8 @@ Six leçons pour dix cours (plus de 130 leçons) : chaque leçon portait un cour
 - Science de simple intelligence, science de vision, science moyenne, prémotion : le débat est nommé, ses mécanismes restent au cours.
 - Volonté de bon plaisir et volonté signifiée, puissance absolue et ordonnée : l'idée passe, sans les termes.
 - Spinoza, Whitehead, l'histoire du déisme, l'immanentisme de 1907 : une ligne ou rien.
+
+- Les séries de noms qui portent celui de Dieu (Daniel, Élie…), la liste entière des œuvres de miséricorde : un ou deux exemples suffisent.
+
+## État
+Fait le 28 décembre 2026 : quatorze leçons, bilan de six exercices.

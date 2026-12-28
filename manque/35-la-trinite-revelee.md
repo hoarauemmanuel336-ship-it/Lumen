@@ -1,6 +1,7 @@
 # Ce qui manquait : la Trinité révélée
 
-Six leçons au départ, treize maintenant (les six cours de la paire en comptent soixante-dix-sept).
+Six leçons au départ, quatorze maintenant (les six cours de la paire en comptent soixante-dix-sept).
+Un premier passage avait laissé ce relevé, sans que le texte des leçons ait été gardé : le plan entier et les leçons d'où vient chaque ajout ont été relus, et tout a été réécrit le 28 décembre 2026.
 
 ## Ajouté
 - L1 : pourquoi ce mystère est au centre, ce que l'on perdrait sans lui (cours 1, l. 1) ; mystère et énigme (1.2).
@@ -16,7 +17,8 @@ Six leçons au départ, treize maintenant (les six cours de la paire en comptent
 - L11 : l'Esprit intercède (5.6), Esprit de Dieu et Esprit du Christ, le temple (5.11), il accomplit ce que Dieu accomplit (5.9).
 - L12 « Ce que l'Esprit fait, et d'où il vient » : « il vaut mieux que je m'en aille » (5.5), il enseigne et rappelle (5.3), mission et procession (5.4), l'Esprit dans les Actes (5.12), pourquoi on parle peu de lui (5.13).
 - L13 : les dons de Corinthe et l'appropriation (6.5), « un seul » sept fois (6.6), 1 Pierre et Tite (6.7, 6.9), l'ordre de baptiser et les mots changés (6.3).
-- L14 : du baptême au Credo (6.11), Polycarpe et le « Gloire au Père » (6.11), pourquoi des mots qui ne sont pas dans la Bible (6.1).
+- L14 « Croire comme on prie », nouvelle (elle reçoit aussi les trois objections au nom du Dieu unique, déjà écrites) : du baptême au Credo (6.11), Polycarpe et le « Gloire au Père » (6.11), pourquoi des mots qui ne sont pas dans la Bible (6.1).
+- Mots clés, objectifs, L'essentiel et exercices suivent chaque ajout ; l'adoptianisme passe de la leçon du baptême à L8, le détail du psaume 110 du tableau à L5.
 - Bilan : deux exercices ajoutés, numéros de leçons corrigés. Introduction refaite.
 
 ## Laissé aux cours

@@ -1,0 +1,1 @@
+- Cours 35/03, leçon 4 (« Le Père des petits dans l'enseignement de Jésus ») : « À Naïn, il rencontre le convoi funèbre » ; la Chérubin écrit « Naïm » (Luc 7:11), comme le cours 35/04, leçon 5. Orthographe à accorder. Léger.

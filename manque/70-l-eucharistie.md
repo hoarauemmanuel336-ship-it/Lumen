@@ -1,6 +1,6 @@
 # L'eucharistie : ce qui manque
 
-La paire couvre les dix cours du thème (cent quinze leçons environ) et tenait en cinq leçons. Les noms, les figures, le discours de Capharnaüm et la Cène partageaient la première ; la présence, le changement du pain et les réformateurs, la troisième ; la préparation, ceux qui ne peuvent pas communier et les fruits, la quatrième ; l'adoration, l'Église et l'œcuménisme, la cinquième. Le plan passe à quinze leçons.
+La paire couvre les dix cours du thème (cent dix-sept leçons) et tenait en cinq leçons. Les noms, les figures, le discours de Capharnaüm et la Cène partageaient la première ; la présence, le changement du pain et les réformateurs, la troisième ; la préparation, ceux qui ne peuvent pas communier et les fruits, la quatrième ; l'adoration, l'Église et l'œcuménisme, la cinquième. Le plan passe à quinze leçons.
 
 ## À ajouter
 - Leçon 1, les noms (cours 1). Source et sommet étaient cités sans explication (l. 1) ; la bénédiction juive derrière « eucharistie » (l. 2) ; le repas de Corinthe (l. 3) ; la fraction du pain (l. 4) ; messe, pain des anges, remède d'immortalité (l. 11 et 12) ; les trois temps (diagramme) ; pourquoi du pain et du vin (cours 9, l. 2).

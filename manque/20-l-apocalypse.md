@@ -33,3 +33,14 @@ L'initiation tenait en cinq leçons ; elle en compte treize.
 - Hénoch et Élie, Pierre et Paul comme témoins ; les classes de prêtres pour les Anciens : lectures dites en une ligne ou laissées.
 - L'histoire de la lecture mariale (Épiphane, Autpert, Bernard, Pie X, Paul VI).
 - Le décret de 1944, dit sans son détail.
+
+## Relecture
+Corrigé :
+- Leçon 1 : les cinq autres béatitudes n'étaient pas toutes « entre » 1:3 et 22:7 (22:14 vient après).
+- Leçon 4 : « Je connais tes œuvres » n'ouvre que cinq lettres sur sept : « le plus souvent », comme le cours.
+- Leçon 6 : la Toussaint lit la foule immense ; la phrase la rattachait au verset 7:17, hors de la lecture.
+- Leçon 7 : la septième trompette, annoncée comme un malheur, n'apportait aucun fléau : la contradiction est levée d'après le cours 7.8.
+Ajouté : « qui vient » (l. 5) ; le sanctuaire mesuré, 11:1-2 (l. 7) ; « Roi des rois » (l. 11) ; le livre lu au temps pascal et en fin d'année (l. 13).
+Exercices : la chute de Babylone (l. 10) et le jugement dernier (l. 11), promis par les objectifs, n'étaient éprouvés par aucun exercice.
+Corrections du cours 20 (06, 07) : aucune erreur revenue.
+Reste à trancher : rien.

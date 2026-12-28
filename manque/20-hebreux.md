@@ -24,3 +24,17 @@
 - Mobilier de la Tente, place de l'autel d'or ; hébreu et grec de Jérémie 31 et du psaume 8 : détail d'exégèse.
 - Melchisédek à Qumrân ; Malachie 1:11 et la Didachè ; canon 4 de la session XXII : érudition.
 - Le tableau des allusions du chapitre 11 (Isaïe scié, Zacharie lapidé) : liste.
+
+## Relecture
+Corrigé :
+- Leçon 12, « D'où vient le mot “prêtre” ? » : la liste des emplois de *hiereus* paraissait complète et omettait Melchisédek et le prêtre païen des Actes, erreur déjà corrigée dans les cours (corrections 20) et revenue ici.
+- Leçon 8 : « un déluge que rien n'annonçait » ; Dieu en avait averti Noé (Hébreux 11:7).
+- Leçon 6 : « Dieu n'a pas besoin de sang » laissait sans réponse la question du pourquoi du sacrifice ; ajouté l'Alliance brisée, le don total de soi et la réparation (saint Thomas, cours 20/01, leçon 12), repris dans l'exercice.
+- Leçon 7 : la citation d'Hébreux 10:26 s'arrêtait avant « une attente terrible du jugement » ; rétablie, avec l'enjeu (10:39).
+- Leçon 5 : précisé que les commandements moraux demeurent quand l'ancien culte passe (cours 14/05).
+
+Ajouté : Josué et Caleb, la peur devant le pays (l. 3) ; Chalcédoine (l. 4) ; Hébreux 9:27 (l. 6) ; le Christ lui-même comme autel, la bénédiction finale et le billet (l. 10) ; « propitiatoire » (l. 11) ; les Églises orthodoxes et l'objection protestante sur les prêtres (l. 12).
+
+Points de `20-hebreux.relire.txt` : tous comparés aux cours, justes en dehors de ce qui précède.
+
+Reste à trancher : rien.

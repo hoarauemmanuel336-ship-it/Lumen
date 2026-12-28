@@ -27,3 +27,6 @@
 - Les quatre points de la Note, l'autorité des conférences épiscopales et Apostolos suos, le débat Kasper-Ratzinger, le plan du Code (7.10, 9.3, 9.7, 9.8) : droit et théologie fine.
 - L'Ostpolitik, la réforme de la Curie dans le détail, l'enquête sur l'attentat, les JMJ une à une, la politique polonaise (10.1, 10.5, 10.6, 10.11).
 - L'histoire des catéchismes de 1281 à 1930, les neuf versions, les rédacteurs, le logo (11.1 à 11.5).
+
+## Fait
+Les quinze leçons sont dans le texte, avec l'introduction et le bilan. Ajouté en plus de la liste : l'encyclique de Paul VI sur le dialogue (leçon 11) et l'avertissement d'Ad gentes 7 (leçon 6).

@@ -1,6 +1,6 @@
 # 14-la-genese : ce qui manque
 
-Deux cours (Genèse 1-11, dix-sept leçons ; Genèse 12-50, dix-huit leçons) tenaient en sept leçons. Quinze leçons du cours 3 n'avaient que deux leçons d'initiation ; la chute, le péché originel et l'évolution se partageaient une seule page. L'initiation passe à quinze leçons.
+Fait le 28 décembre 2026. Deux cours (Genèse 1-11, dix-sept leçons ; Genèse 12-50, dix-huit leçons) tenaient en sept leçons. Quinze leçons du cours 3 n'avaient que deux leçons d'initiation ; la chute, le péché originel et l'évolution se partageaient une seule page. L'initiation passe à quinze leçons.
 
 ## À ajouter
 ### Leçon 1, le livre

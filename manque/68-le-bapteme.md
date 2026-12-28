@@ -20,3 +20,7 @@ La paire couvre les huit cours du thème (quatre-vingt-dix leçons) et tenait en
 - Les conciles de Carthage de 418, de Vienne et de Florence, les canons de Trente un par un ; la controverse de 255-257 dans le détail ; la règle « ne rien innover » : débats et histoire.
 - L'histoire des anabaptistes, Rahner, Pie IX et Pie XII, Feeney : débats de spécialistes.
 - Les vertus morales infuses, la reviviscence, les trois sortes de baptême chez saint Thomas : vocabulaire d'école.
+
+## Fait (28 décembre 2026)
+Tous les ajouts ci-dessus sont dans le source. Neuf leçons : 1 l'annonce et l'origine ; 2 l'eau, les paroles, celui qui baptise ; 3 la célébration (nouvelle) ; 4 ce que le baptême efface et laisse ; 5 ce qu'il donne ; 6 un seul baptême ; 7 nécessaire au salut ; 8 les tout-petits ; 9 l'enfant mort sans baptême (nouvelle).
+Une seule chose est restée plus brève que prévu : le parrain orthodoxe et les empêchements de parenté spirituelle, laissés au cours.
