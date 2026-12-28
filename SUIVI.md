@@ -142,7 +142,6 @@ FINI : 72-l-onction-des-malades
 FINI : 73-l-ordre
 FINI : 74-le-mariage
 FINI : 75-la-mort-et-le-jugement-particulier
-posé : 76-le-ciel-le-purgatoire-et-l-enfer
 posé : 93-la-famille-le-travail-l-economie-et-les-ideologies
 posé : 82-les-vertus-cardinales-et-leurs-annexes
 posé : 79-l-acte-moral
@@ -182,3 +181,4 @@ posé : 105-ce-qu-est-la-controverse
 posé : 105-face-aux-orthodoxes
 posé : 105-face-a-l-islam
 posé : 105-face-a-l-hindouisme
+FINI : 76-le-ciel-le-purgatoire-et-l-enfer
