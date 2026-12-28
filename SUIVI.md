@@ -140,7 +140,6 @@ FINI : 70-l-eucharistie
 FINI : 71-la-penitence
 FINI : 72-l-onction-des-malades
 FINI : 73-l-ordre
-FINI : 78-la-fin-de-l-homme
 FINI : 74-le-mariage
 FINI : 75-la-mort-et-le-jugement-particulier
 posé : 76-le-ciel-le-purgatoire-et-l-enfer
@@ -175,3 +174,4 @@ FINI : 77-la-fin-des-temps
 FINI : 80-la-loi
 FINI : 94-la-priere
 FINI : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
+FINI : 78-la-fin-de-l-homme
