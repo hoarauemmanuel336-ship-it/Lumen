@@ -45,3 +45,19 @@ Point de départ : 6 leçons pour 7 cours (84 leçons). Après : 11 leçons.
 - Varron et ses trois théologies, Apulée, Porphyre par le détail, portrait de l'empereur chrétien, augustinisme politique des Carolingiens à Boniface VIII : érudition ; l'idée est donnée en une phrase.
 - Connaissance du soir et du matin, vision en trois sortes, manuscrits de Mayence, d'Erfurt et de Pelplin.
 - Dates des chanoines, des unions de 1244 et de 1256, école augustinienne de Noris, Port-Royal, Heidegger, Arendt, peintres.
+
+## Relecture
+Comparé aux cours 26/05 à 26/11, au diagramme, au plan et aux corrections du 28 décembre (26.txt et thèmes voisins) : aucune ancienne erreur revenue, toutes les citations d'Augustin sont mot pour mot dans les cours.
+
+Corrigé ou ajouté :
+- L1 : le Christ des manichéens n'a qu'une apparence de corps, pourquoi c'est une autre religion (26/05 l. 2 et 8) ; la définition du péché reprise par le Catéchisme, n. 1849 (26/05 l. 8).
+- L2 : le baptême des chrétiens séparés d'aujourd'hui. Le texte laissait croire qu'il ne porte pas de fruit ; ajout de ce que Vatican II reconnaît (26/06 l. 12, corrigé). « Quel que soit le ministre » devient « que le ministre soit saint ou pécheur ».
+- L3, essentiel : « se juger soi-même » était ambigu, accordé avec la leçon (« se faire seul juge de tous les autres »).
+- L4 : encadré sur le bien que fait celui qui n'a pas la foi, et carte « L'homme blessé » précisée : sans cela on pouvait lire l'erreur de Baïus, condamnée en 1567 (52/01 l. 11).
+- L5 : la formule d'Augustin « prédestiné à la peine » est dite et expliquée (26/07 l. 11) ; l'exercice « Trier » fait maintenant exposer son raisonnement, comme le demande l'objectif.
+- L6 : les trois Personnes agissent toujours ensemble (26/08 l. 2), avec sa ligne dans L'essentiel.
+- L7 : la marche de la cité de Dieu d'Abel à l'Église, Job, la phrase reprise par Vatican II (26/09 l. 7).
+- L8 : Léon XIV et l'esclavage, accordé à la formule corrigée des autres thèmes (le Saint-Siège a aussi légitimé des asservissements).
+- L11 : Luther reconnaît qu'Augustin n'explique pas clairement l'imputation (et non « sa doctrine » en général) ; l'origine du mot « serf arbitre » (26/11 l. 9) ; l'exercice « Vivre ensemble » vérifie aussi la famille de la Règle.
+
+À trancher : rien sur le fond. La phrase de la leçon 8 sur les papes récents et la guerre juste vient du thème 86, pas des cours du thème 26.

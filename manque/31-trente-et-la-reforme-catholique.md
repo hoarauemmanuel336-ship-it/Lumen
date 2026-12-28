@@ -31,3 +31,12 @@
 
 ## Fait
 Les quinze leçons sont dans le texte, avec l'introduction et le bilan. Aucune erreur de fond relevée dans les cours.
+
+## Relecture
+Lue en entier avec le diagramme et le plan ; toutes les citations d'auteurs et de textes du concile se retrouvent mot pour mot dans les cours ; aucune erreur de `corrections-par-cours/31.txt` n'est revenue. Les points signalés (crise des évêques, Bible en langue courante, double justice, attrition, Chablais, Pie V, Bruno et Galilée) sont conformes aux cours.
+Corrigé :
+- l. 2 : un canon définit la vérité que nie la phrase condamnée, et rien de plus, et non « la vérité contraire », qui laissait croire que l'excès inverse est de foi.
+- l. 3, 7, 10, 13, 15 : « canon des Écritures », « suffrages », « tridentin », « Ministres des infirmes », « bras séculier », « liberté religieuse » étaient des mots clés jamais nommés dans la leçon.
+Ajouté : l'aveu d'Adrien VI en 1523 (l. 1), la profession de foi de 1564 (l. 9).
+Exercices complétés : l. 6 (ce que Trente enseigne du mariage, et pas seulement la séparation), l. 9 (la clôture, ses raisons et son coût). Bilan : la leçon 4 ajoutée aux renvois du dernier exercice (déclaration de 1999).
+À trancher : rien.

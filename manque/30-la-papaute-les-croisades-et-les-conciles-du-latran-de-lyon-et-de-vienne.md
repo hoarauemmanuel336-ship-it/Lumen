@@ -25,3 +25,15 @@ Cinq cours et soixante leçons tenaient en six leçons. L'initiation passe à do
 - Le récit des sièges et des batailles, la Sainte Lance, l'institution féodale des États latins, les légendes des Templiers au-delà d'une phrase.
 - Les constitutions de Latran IV une à une, le joachimisme, Amaury de Bène ; l'usage récent du mot transsubstantiation.
 - Le détail des règles du conclave de 1274 ; la note de 1995 sur la procession de l'Esprit ; le procès du Temple hors de France, la querelle franciscaine derrière Olivi, les huit erreurs une à une.
+
+## Relecture
+Initiation lue en entier, avec le diagramme et le plan des cinq cours ; faits, dates et citations des ajouts comparés aux cours 30/01, 02, 03, 10 et 11 par sondage dans chaque leçon, et non phrase par phrase. Aucune des erreurs de `corrections-par-cours/30.txt` n'est revenue (2001 et 2004, Spire, béguines : justes). Rien d'important ne manque.
+
+Corrigé :
+- L1, exercice « Rassurer un paroissien » (faute de sens) : il laissait croire qu'un baptême dépend de l'ordination de celui qui le donne. L'exercice porte maintenant sur les messes et les absolutions du curé.
+- L8, 1096 : ce que l'évêque de Spire a obtenu, et ce qui s'est passé à Worms et à Mayence, donnent un contenu au « succès inégal » (30/03, l. 3).
+- L9 : ce sont les Églises d'Orient séparées qui étaient absentes ; le patriarche des maronites était à Latran IV (30/10, l. 1).
+- L12, exercice sur l'homme : « mon corps, c'est donc moi » disait trop ; le corps fait partie de ce que je suis.
+- Introduction et L10 : deux renvois obscurs (« du premier au second », « l'exclut »).
+
+Reste à trancher : rien.

@@ -30,3 +30,10 @@ L'initiation passe de six leçons à quatorze : six cours (4 à 9 du thème 30, 
 
 ## Relecture
 - Relue à froid en entier, une vingtaine de phrases corrigées ensuite, réassemblée. Aucune erreur de `corrections-par-cours/30.txt` n'est reprise, et aucune nouvelle erreur de fond n'a été relevée dans les cours lus.
+
+### Seconde lecture (28 décembre 2026)
+Corrections des cours (30.txt, et les lignes de 86.txt et 97.txt qui touchent ces sujets) : une seule était revenue, la torture « autorisée » en 1252 ; la bulle l'ordonne (leçon 10, texte et essentiel).
+Corrigé, sens : les croix jaunes sont remises « parfois », non « souvent » (leçon 10) ; les évêques gardent leur part dans l'enquête, elle ne leur est pas « enlevée » (leçon 10) ; la condamnation de 1277 suit une demande d'enquête du pape, que l'évêque dépasse (leçon 6) ; « elle va plus loin qu'Aristote » était prêté à Thomas sans appui dans les cours : retiré, et la réponse sur la providence ajoutée (leçon 6) ; à Sens, Bernard avertit d'abord Abélard en privé, Abélard demande le débat, puis refuse de répondre et en appelle au pape (leçon 5).
+Ajouté : le mal que personne n'a commis (Catéchisme 310, cours 42/03), que l'objection du cathare posait sans réponse, dans le texte et dans le corrigé (leçon 7) ; pourquoi l'armée va à Béziers et non à Toulouse (leçon 9) ; « sans pourquoi » et l'espérance du ciel chez Eckhart, avec le mot clé (leçon 13).
+Points signalés, vérifiés sur les cours : Templiers, Juifs et Anaclet ; l'acceptation du pape ; Jean XXII ; vaudois et pape François (2015) ; chiffres des leçons 9 à 11 ; Porete ; bulle de 1329 (« l'homme bon est le Fils unique » est bien parmi les onze). Les comparaisons absentes des cours (le trou, le musicien, le mari fidèle) sont justes : gardées.
+À trancher : rien.

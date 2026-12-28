@@ -20,3 +20,11 @@ L'initiation passe de 6 à 10 leçons, et de 21 à 45 exercices (bilan compris, 
 - La nouvelle perspective sur Paul : une phrase dit que les spécialistes discutent.
 - Baïus, Jansénius, quiétisme, Jovinien, béghards : erreurs voisines, traitées ailleurs.
 - Histoire du sacrement de pénitence ; détail du dialogue avant 1986 et après 1999.
+
+## Relecture (second agent)
+Initiation et diagramme lus en entier ; du plan de la paire, les titres, parties, « à retenir » et « attention » de chaque leçon, sans les résumés « essentiel ». Citations comparées aux cours par le texte, faits et numéros du Catéchisme vérifiés dans 53/01 à 53/07 (et 52/09, 105/08 pour la prédestination et « une fois sauvé »). `corrections-par-cours/53.txt` : aucune erreur revenue.
+Ajouté :
+- Leçon 7 : après un péché mortel, on ne communie pas avant l'absolution, même avec une contrition parfaite, sauf motif grave et impossibilité de se confesser (Catéchisme 1457, cours 2, l. 8). Sans cela, le lecteur pouvait conclure l'inverse de « la contrition parfaite rend la grâce avant la confession ». Corrigé de l'exercice complété.
+- Leçon 6 : le canon 25, pour qu'on ne lise pas dans le canon 23 que le juste pèche dans tout ce qu'il fait.
+Rien d'autre à reprendre : les points signalés par le premier agent (Luther, Romains 4 et 7, participation à la nature divine, Calvin, prédestination, mérite de Marie, sept points) sont fidèles aux cours, avec leurs degrés de certitude.
+À trancher : le sous-titre finit toujours par « en abrégé ».

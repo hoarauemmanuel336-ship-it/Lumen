@@ -34,3 +34,15 @@ L'initiation passe de six leçons à dix-neuf : six cours (5 à 10), soixante-ne
 
 ## Relecture
 - Relue à froid en entier, une quarantaine de phrases corrigées, puis réassemblée. Aucune des erreurs de `corrections-par-cours/32.txt` n'est reprise (Carrier : novembre 1793 à février 1794). Aucune nouvelle erreur de fond relevée dans les cours.
+
+## Relecture (second relecteur)
+Initiation lue en entier, avec le plan des six cours et les intitulés du diagramme ; faits, dates et citations comparés aux cours 32/05 à 10 par sondage dans chaque leçon, et non phrase par phrase. Aucune des erreurs de `corrections-par-cours/32.txt` n'est revenue (Carrier : novembre 1793 à février 1794). Rien d'important ne manque.
+
+Corrigé ou ajouté :
+- L2 : seule leçon sans « À retenir », et sa question d'ouverture restait sans réponse ; encadré ajouté.
+- L2, Encyclopédie : les renvois ironiques sont rares (32/05, l. 4) ; « parfois » en disait trop.
+- L8, exercice sur le catéchisme de 1806 : la phrase était entre guillemets comme une citation, alors que le cours la rapporte au style indirect (32/06, l. 12).
+- L10 : les martyrs de l'Ouganda sont tués de 1885 à 1887 (32/07, l. 8), et non en 1885 et 1886 seulement.
+- Exercices qui ne vérifiaient pas tout leur objectif : L4 (la survie en Russie), L9 (dom Guéranger et Lacordaire), L11 (ce qui conduit Newman à Rome).
+
+Reste à trancher : rien.

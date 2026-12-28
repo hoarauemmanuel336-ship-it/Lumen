@@ -30,3 +30,9 @@
 - La virgule de la bulle contre Baïus, les familles de propositions, l'état de nature pure, les convulsionnaires, les limbes, le gallicanisme : cas secondaires ou matière d'un autre thème.
 
 L'initiation passe de cinq à onze leçons.
+
+## Relecture (second agent)
+- Initiation entière relue contre le plan, le diagramme et les leçons des cours 05 à 09 ; citations, dates et chiffres contrôlés ; `corrections-par-cours/52.txt` : aucune erreur revenue (l'infaillibilité de la grâce efficace n'est pas donnée comme de foi).
+- Justesse : leçon 2, deux papes et non un seul ont condamné Pélage dans les trois ans qui suivent Diospolis (Innocent en janvier 417, Zosime à l'été 418) ; leçon 3, Lucidus s'est rétracté, persuadé par Fauste (cours 07, leçon 7) ; leçon 6, le degré d'autorité de la volonté de sauver tous les hommes accorde maintenant les cours 09 (leçon 1, « enseignement certain ») et 05 (leçon 2, « à croire fermement », Dominus Iesus 14).
+- Leçon 8 : Lydie, déjà présentée en leçon 3, n'est plus présentée deux fois.
+- À trancher : les cours 05 et 09 ne donnent pas la même étiquette à la volonté salvifique universelle (« donnée de foi » / « enseignement certain ») ; à harmoniser dans les cours.

@@ -53,3 +53,15 @@ L'initiation tenait en six leçons ; quatre d'entre elles tassaient chacune un o
 - Les perrinistes, Bolsec, Bèze, supralapsaires et infralapsaires, la question 80 de Heidelberg (5) : précisions internes au calvinisme.
 - Les lois anglaises de 1529 à 1534 une à une, les Trente-Neuf Articles en détail, les martyrs un par un, le Quadrilatère de Lambeth, la théorie des branches, le cas Gordon (6) : More, Fisher et Campion portent le récit.
 - Les huit guerres de France une à une, la Ligue en détail, les Camisards, les phases de la guerre de Trente Ans, les clauses politiques de Westphalie (7) : la leçon garde les causes, les tournants et l'issue.
+
+## Relecture
+Corrigé ou ajouté :
+- Leçon 10 : « la plupart des théologiens » (Dieu veut le bien, permet le mal) ramené à « beaucoup », comme le cours 5.
+- Leçon 13 : l'exception des terres des Habsbourg aux règles de Westphalie (cours 7, leçon 11), qui manquait ; pourquoi la Ligue s'en prend au roi catholique Henri III ; l'exercice 3 vérifie maintenant la révocation de 1685.
+- Leçon 14 : les conditions de l'exception pour l'eucharistie (thème 103, cours 4) ; les méthodistes, réformés et anglicans associés à la déclaration de 1999 (thème 103, cours 5).
+- Leçon 8 : le péché originel, raison du baptême des petits enfants, était absent (thème 68, cours 4 et 7 ; Catéchisme, n. 1250) ; les sept articles de Schleitheim ne sont plus réduits à trois.
+- Leçon 6 : les deux sacerdoces diffèrent par nature et non par degré (Vatican II, cité au cours 2) ; la réponse de Calvin sur l'autorité de l'Écriture (cours 5) ; la coupe aux laïcs (cours 2 et thème 64) ; un objectif, un exercice et un « Je sais… » sur les saints et les défunts, enseignés sans être vérifiés.
+- Leçon 11 : la définition du schisme comprend la communion avec l'Église unie au pape. Leçon 12 : les puritains nommés ; l'exercice 1 va jusqu'à Marie et Élisabeth.
+- Les cinq erreurs de `corrections-par-cours/31.txt` : aucune n'est revenue. Citations de Luther, Castellion, Vatican II, Benoît XVI et Jean-Paul II conformes aux cours. La question sur le purgatoire (thèse 82) est confirmée par le thème 71, cours 8.
+- Leçon 12, corrigé 3 : « nos deux Églises » retiré, formule que Rome demande d'éviter.
+À trancher : le sous-titre finit encore par « en abrégé ».

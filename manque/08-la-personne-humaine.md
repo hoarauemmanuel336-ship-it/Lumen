@@ -56,3 +56,21 @@ Huit leçons deviennent treize. La volonté et le libre arbitre se séparent (4 
 - Les habitus entitatifs, les vertus morales infuses, les dons de l'Esprit : discussions d'école ou autre thème.
 - Pomponazzi, les autres arguments du Phédon, les espèces infuses nommées : histoire et vocabulaire.
 - Pic de la Mirandole, la loi allemande, la liste entière des treize violations, Radbruch, Suárez : seconds exemples.
+
+## Relecture
+Corrections de `corrections-par-cours/08.txt` : l'une était revenue (leçon 9, corrigé « Trouver le milieu » : « chacun des deux excès », alors que l'indifférence est un défaut) ; corrigée. Les deux autres (« peut être très diminuée ») étaient bonnes.
+
+Fautes de sens corrigées
+- Leçon 5, corrigé de la cérémonie : « la foi est un acte de la volonté » devient « l'acte de foi est volontaire » (04/9 : assentiment de l'intelligence commandé par la volonté).
+- Leçon 4 : la raison donnée à la priorité de l'intelligence chez saint Thomas n'était pas la sienne ; remise d'après 04/11.
+- Leçon 8 : la concupiscence n'est pas elle-même un péché, sans condition ; la faute commence au consentement.
+- Leçon 11 : « de foi » ne comptait que la survie de l'âme ; la vision de Dieu par les saints, définie en 1336, y est aussi. La purification des défunts et la prière pour eux manquaient (02/11), alors qu'un corrigé disait « on peut prier pour lui ».
+- Leçon 13 : « on ne torture pas un innocent » laissait croire qu'on pourrait torturer un coupable, contre l'exercice qui suit.
+- Leçon 2 : la glande n'était pas la réponse de Descartes à Élisabeth, mais celle du livre de 1649 ; ses deux réponses sont dites (02/4).
+
+Ajouts
+- Leçon 1 : l'œil et les réactions physiques (01/5). Leçon 2 : « corps et âme, mais vraiment un » (GS 14), que le titre du bilan reprenait sans que le texte l'ait dit. Leçon 8 : les quatre passions principales. Leçon 10 : « le nécessaire » expliqué.
+- Leçon 12 : saint Thomas sur la personne ; Kant défendu de la conséquence qu'il n'a pas tirée ; le débat des théologiens sur la peine de mort (09/7) ; « le mystère de l'homme ne s'éclaire vraiment que dans le mystère du Verbe incarné » (GS 22), phrase centrale du diagramme et du cours.
+- Bilan : un sixième exercice, « Aimer une personne », pour les leçons 4, 12 et 13 (4 et 13 n'étaient reprises nulle part).
+
+Reste à trancher : le sous-titre finit encore par « en abrégé », alors que le site dira « Initiation » (choix commun à toutes).

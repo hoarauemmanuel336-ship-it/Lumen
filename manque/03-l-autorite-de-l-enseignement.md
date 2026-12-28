@@ -27,3 +27,11 @@ Sept leçons au départ, quatorze maintenant. Les onze cours de la paire (99 le�
 - Le canon des Écritures et la Vulgate comme lieu théologique, le comma johannique : traités ailleurs, cas rares.
 - Les ordinations anglicanes, la prostitution et la fornication au deuxième degré : exemples de plus, délicats, sans nécessité ici.
 - Ex corde Ecclesiae et la vie des universités.
+
+## Relecture
+Aucun fichier de corrections pour le thème 03 ; celles du thème 02 (« de même nature », dates du Nouveau Testament) : aucune revenue.
+- Corrigé, sens : L6, Chalcédoine : le texte sur Constantinople fut voté par une partie des évêques, en l'absence des légats (cours 3, l. 6), et non par « les mêmes évêques » ; L6, la formule « nous déclarons, prononçons et définissons » n'est plus donnée comme celle de l'Assomption, les mots variant d'un document à l'autre (3.7) ; L7, raisons d'Ordinatio sacerdotalis : le magistère constant de l'Église manquait (4.5) ; L13, Aristote : la foi dit le monde créé au commencement du temps, « créé » seul ne répondait pas à « éternel » (8.9).
+- Ajouté : le mot « magistère extraordinaire » ou solennel, absent (L6, définition, mot clé, rappel L7 ; 3.1) ; les vérités de raison que la foi suppose (L5 ; 5.7).
+- Exercices : L3 (prêtre, théologien), L7 (Evangelium vitae), L11 (refus du troisième degré), pour que chaque « Je sais » soit vérifié.
+- Clarté : « le concile » précisé en Vatican II (L2, L9) ; Matthieu 26:26 cité avec sa référence (L13).
+- À trancher : rien.

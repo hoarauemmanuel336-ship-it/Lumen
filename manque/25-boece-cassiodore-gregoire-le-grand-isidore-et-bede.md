@@ -26,3 +26,11 @@ Six leçons portaient cinquante-huit leçons de cours : une seule pour Boèce (d
 ## Vérifié
 - `corrections-par-cours/25.txt` ligne par ligne ; une erreur ancienne subsistait dans la leçon sur Grégoire (« sans leur accorder plus que la loi romaine ») : corrigée.
 - Citations d'auteurs copiées des cours ; versets comparés par l'outil.
+
+## Relecture
+Lue en entier avec le diagramme et le plan ; les 47 citations d'auteurs de plus de trois mots se retrouvent mot pour mot dans les cours ; aucune erreur de `corrections-par-cours/25.txt` n'est revenue. Les points signalés (universaux, relation, providence, canons de 633, prédestination, trois règles de Pâques) sont conformes aux cours.
+Corrigé ou ajouté :
+- l. 9 et 11 : « quatrième concile de Tolède » et « synode de Whitby » étaient des mots clés jamais nommés dans la leçon.
+- l. 4 : la Calabre est située.
+- l. 10 : le livre d'Isidore sur la liturgie, premier témoin du rite propre à l'Espagne (diagramme, cours 9, leçon 7), manquait.
+À savoir : les châtiments des idolâtres de Sardaigne (l. 6) ne sont pas dans le cours 8 ; ils viennent de la vérification notée dans `relecture-25-…md`, qui propose de compléter le cours.

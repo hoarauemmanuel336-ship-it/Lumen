@@ -34,3 +34,9 @@ L'initiation passe de 6 à 13 leçons : Hilaire 2, Ambroise 3, Jérôme 3, Léon
 - Hilaire d'Arles, le vicariat de Thessalonique au-delà d'un exemple, le détail du canon 28, la lettre à Turibius : cas particuliers.
 - L'aveu recueilli dans l'enquête de 443 contre les manichéens (4.8) : détail cru, sans utilité ici.
 - Agnellus, Galla Placidia, le recueil de Félix : critique des sources.
+
+## Relecture
+Corrections du thème 25 (lettre à Eutychès au passé, etc.) vérifiées : aucune erreur revenue. Toutes les citations de Pères comparées mot pour mot aux cours : justes.
+- Corrigé, sens : L2, Martin vient à Hilaire et reçoit sa charge avant l'exil, et le rejoint en 360-361 (cours 1, l. 9) ; le texte plaçait tout après le retour. L1 et L2, « consubstantiel » : « de même substance, un seul Dieu avec lui » d'abord, « de même nature » expliqué ensuite, comme les corrections des thèmes 02 et 05.
+- Ajouté : Jérôme docteur et Benoît XV en 1920 (L8 ; 3.12) ; Pierre et Paul nouveaux fondateurs de Rome (L10 ; 4.7).
+- À trancher : les cours et le diagramme du thème 25 disent encore Nicée « de même nature » sans l'explication donnée ailleurs ; à accorder si l'on veut que tout le site dise la même chose.

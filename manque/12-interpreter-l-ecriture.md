@@ -23,3 +23,12 @@ Introduction, bilan, prérequis et numéros refaits.
 - La conférence de New York, l'histoire du sens plénier, Henri de Lubac et ses volumes : débats de savants, dont l'idée est donnée.
 - Les recueils de lois d'Israël, les noms des parallélismes, les formes d'oracle, midrash et ses branches : listes.
 - Vulgate clémentine et Néo-Vulgate, ordres mineurs, cycles de semaine, conditions précises de l'indulgence : détail pratique ou historique.
+
+## Relecture
+Les quatorze leçons lues dans l'ordre, puis les points signalés, les citations, les dates et les chiffres comparés aux cours 1 à 10 par recherche dans leurs textes ; les cours n'ont pas été relus d'un bout à l'autre. Les erreurs de `corrections-par-cours/12.txt` ne sont pas revenues (l'Ange du Seigneur, vers 734, l'arche de l'Alliance, la date des réponses). Aucune faute de doctrine trouvée.
+Corrigé ou ajouté :
+- Leçon 1 : « le concile Vatican II » et « la Révélation » étaient employés sans être expliqués ; mot clé ajouté.
+- Leçon 2 : Paul et Jacques, la conclusion dit aussi qu'une foi sans amour ne sauve pas (cours 7, le premier critère).
+- Leçon 12 : la liberté de recherche sur les réponses de 1905 à 1915 s'est dite en deux temps, 1948 (lettre de la Commission) puis 1955 (ses secrétaires) (cours 9).
+- Leçon 14 : les conditions habituelles de l'indulgence, dont la confession et la communion (cours 10).
+À trancher : rien.

@@ -23,3 +23,10 @@ L'initiation couvrait sept cours en six leçons. Elle passe à treize.
 - Les deux versions du chapitre 4 de Cyprien, Jacques de Viterbe en détail, conciliarisme, école romaine, déroulement de Vatican I, inversion de « corps mystique » (dite en une phrase) : débats de spécialistes, histoire détaillée.
 - Ursakrament et les théologiens d'avant le concile, instrument conjoint et séparé, analogie de Latran IV nommée : théologie technique (l'idée y est sans les mots).
 - Les votes d'octobre 1963, la question du sujet du pouvoir suprême, la juridiction des évêques selon Pie XII : discussions fines.
+
+## Relecture
+Corrections des cours (54.txt) : aucune erreur revenue (« tout être de chair » ; rameaux greffés parmi ceux qui restent).
+Aucune faute de sens trouvée. Toutes les citations entre guillemets ont été comparées aux cours par script, puis les faits par recherche dans les cours : Loisy et le décret de 1907, Constance, Cyprien, Unam sanctam, Bellarmin, Congar, le projet de 1962, les votes, la note de 2007.
+Ajouté : les prêtres et les diacres, dont la leçon sur la place de chacun ne disait presque rien (cours 7, leçon 6), avec essentiel et mot clé ; les charismes et qui les juge (cours 7, leçon 4), avec mot clé ; l'eucharistie « source et sommet » (leçon 12). L'Église orthodoxe se comprend elle-même comme l'Église du Credo (leçon 8, cours 4, leçon 9). Le synode de 1985 refusait aussi une vision purement hiérarchique (leçon 4).
+Points signalés, vérifiés : leçon 13 (« subsiste dans », salut hors de l'Église) ; leçon 8 (communion entre chrétiens séparés, orthodoxes) ; leçon 10 (dernière phrase de la bulle, baptême selon Cyprien) ; leçon 12 (deux sacerdoces, collège, sens de la foi) ; leçons 5 et 6 (argument protestant, paroles aux victimes).
+À trancher : rien.

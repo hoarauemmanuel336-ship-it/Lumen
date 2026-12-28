@@ -32,3 +32,11 @@ Entre parenthèses, le cours et la leçon du thème 26. La paire couvre quatre c
 - Relue en entier après assemblage. Corrigé : l'ordre du raisonnement sur le temps (leçon 9), la réponse d'Augustin aux donatistes (leçon 5), le dernier mot de la leçon 7 (les livres étaient ceux de l'Église, non les siens).
 - `corrections-par-cours/26.txt` : aucune des erreurs n'est reprise (Nébridius s'écrit partout ainsi, « alliance de la foi et de la raison » n'est pas employé).
 - Aucune erreur de fond relevée dans les cours.
+
+## Relecture (second agent)
+- Citations comparées aux cours 01 à 04, faits et dates contrôlés dans les leçons, `corrections-par-cours/26.txt` : aucune erreur revenue.
+- Sens : le bilan disait qu'Augustin « aurait pu partir » d'Hippone, contre sa propre règle (leçon 7) ; corrigé. Péché originel (mot clé) : « tout homme naît » remplacé par une tournure qui ne nie pas l'exception de Marie.
+- Complété : leçon 2, la réponse d'Augustin à la question des manichéens sur les patriarches, posée en leçon 1 et laissée sans réponse (cours 03, leçon 3) ; leçon 7, la pensée du « sage » (Plotin) et pourquoi elle n'est pas de l'indifférence (cours 02, leçon 9).
+- Clair : leçon 8, l'allusion à l'ami baptisé, qui n'est raconté qu'en leçon 11.
+- Exercices : leçon 1 (3) éprouve maintenant tout l'attrait du manichéisme ; leçon 5 (3) éprouve aussi la parole. Le lecteur est vouvoyé partout (quatre exercices le tutoyaient).
+- À trancher : rien.

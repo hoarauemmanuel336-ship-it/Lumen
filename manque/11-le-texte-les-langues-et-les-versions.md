@@ -31,3 +31,10 @@ La paire couvre les cours 7 (le texte), 8 (les versions anciennes), 9 (les langu
 - Historia scholastica, bibles moralisées, Valdès, Meaux, Unigenitus proposition par proposition : histoire détaillée.
 - Recognitio et confirmatio, numéros dépassés de Liturgiam authenticam : droit liturgique.
 - Romains 5:1, Éphésiens 1:1, Deutéronome 32:8, Psaume 145:13, Jean 1:18 : cas de plus d'une règle déjà montrée.
+
+## Relecture
+Corrigé :
+- Leçon 2, carte « Les entrailles, rahamim » : on croyait que ce mot était celui des « entrailles qui frémissent » de Jérémie 31:20 ; ce sont deux mots (me'ayim et la racine de rahamim, 11/09, l. 4). La carte le dit.
+- Leçons 1, 3 et 4 : Marc 7:34, 1 Corinthiens 16:22, Romains 10:13 et Hébreux 9:17 n'étaient donnés que par leur référence ; le texte de la Chérubin est cité.
+Vérifié sans rien changer : toutes les corrections du thème 11 (Jérémie plus court d'un septième, almah « nulle part clairement », « très peu » de témoins aussi proches, codex complets, Bible de Jérusalem et « Yahvé », araméen compris vers l'Orient, agapè rare, 1757 « approuvées ou munies de notes ») sont respectées, et la date de la mort de saint Jérôme n'est pas donnée ; P52 et P75, Comma (1897, 1927), Trente, Toulouse, Oxford, Index, Unigenitus, Luther, Olivétan, Wulfila, Mesrop, Cyrille et Méthode, Hexaples, conformes aux cours.
+Rien à trancher sur le fond.
