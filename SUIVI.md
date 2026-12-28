@@ -40,7 +40,6 @@ NOTE : les deux Cyrille docteurs en 1882 (bref du 28 juillet 1882) : diagramme 2
 NOTE : diagramme 23 : la partie Hippolyte est dans 23-apologistes, l'abrégé la traite dans 23-afrique (à signaler à Emmanuel).
 FINI : 17-isaie
 FINI : 17-les-petits-prophetes-du-temps-assyrien
-FINI : 18-matthieu
 FINI : 19-les-epitres-aux-corinthiens
 FINI : 19-la-theologie-de-paul
 FINI : 21-le-dessein-de-dieu
@@ -100,3 +99,4 @@ posé : 43-jesus-dans-l-histoire-et-ses-titres
 posé : 44-l-incarnation
 posé : 45-le-dogme-christologique
 FINI : 14-la-genese
+FINI : 18-matthieu
