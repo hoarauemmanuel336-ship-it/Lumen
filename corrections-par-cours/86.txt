@@ -1,0 +1,41 @@
+
+
+FAUX (Cours, thème 86, cours 8, leçon 4) : En 1208, Innocent III a fait signer aux vaudois revenus à l’Église une profession de foi qui affirme que le pouvoir séculier peut
+JUSTE : En 1208, Innocent III a fait signer aux vaudois revenus à l’Église une profession de foi. Dans sa forme reprise en 1210, elle affirme que le pouvoir séculier peut
+RAISON : l’article sur la peine de mort a été ajouté en 1210, comme le dit déjà la leçon
+
+FAUX (Cours, thème 86, cours 8, leçon 4) : <li>Elle affirme que le pouvoir séculier peut exercer
+JUSTE : <li>Dans sa forme reprise en 1210, elle affirme que le pouvoir séculier peut exercer
+RAISON : l’article sur la peine de mort a été ajouté en 1210, comme le dit déjà la leçon
+
+FAUX (Cours, thème 86, cours 8, leçon 4) : Pourquoi, en 1208, un pape a fait reconnaître
+JUSTE : Pourquoi Innocent III a fait reconnaître
+RAISON : l’article sur la peine de mort a été ajouté en 1210, comme le dit déjà la leçon
+
+FAUX (Cours, thème 86, cours 8, leçon 4) : et leur fait signer une profession de foi.</repere>
+JUSTE : et leur fait signer une profession de foi, complétée en 1210 par un article sur la peine de mort.</repere>
+RAISON : l’article sur la peine de mort a été ajouté en 1210, comme le dit déjà la leçon
+
+FAUX (Cours, thème 86, cours 8, leçon 4) : Je sais restituer l’article de 1208 sur le pouvoir séculier
+JUSTE : Je sais restituer l’article de cette profession sur le pouvoir séculier
+RAISON : l’article sur la peine de mort a été ajouté en 1210, comme le dit déjà la leçon
+
+FAUX (Cours, thème 86, cours 8, bilan) : La profession de foi des vaudois (1208) :
+JUSTE : La profession de foi des vaudois (1208-1210) :
+RAISON : l’article sur la peine de mort a été ajouté en 1210, comme le dit déjà la leçon
+
+FAUX (Cours, thème 86, cours 6, leçon 10) : la torture autorisée contre les hérétiques
+JUSTE : la torture ordonnée contre les hérétiques
+RAISON : la bulle « ordonnait » la torture, comme le disent la leçon elle-même et le diagramme
+
+FAUX (Cours, thème 86, cours 6, leçon 10) : (1252) l’autorisa contre les hérétiques
+JUSTE : (1252) l’ordonna contre les hérétiques
+RAISON : la bulle « ordonnait » la torture, comme le disent la leçon elle-même et le diagramme
+
+FAUX (Cours, thème 86, cours 8, leçon 7) : « Très rares, sinon pratiquement inexistants » ne veut pas dire
+JUSTE : « Assez rares, sinon même pratiquement inexistants » ne veut pas dire
+RAISON : les guillemets portaient un résumé et non le texte officiel
+
+FAUX (Cours, thème 86, cours 6, leçon 13) : <li>Les cendres ne se gardent pas à la maison, ne se partagent pas, ne se dispersent pas et ne deviennent pas des objets.</li>
+JUSTE : <li>En règle générale, les cendres ne se gardent pas à la maison et ne se partagent pas ; elles ne se dispersent pas et ne deviennent pas des objets. Depuis 2023, l’autorité de l’Église peut permettre à une famille d’en garder une petite part dans un lieu significatif.</li>
+RAISON : le résumé oubliait la précision de 2023, donnée dans la leçon

@@ -1,0 +1,21 @@
+
+
+FAUX (Cours, thème 89, cours 4, leçon 5) : <li>Les animaux sont des créatures de Dieu, qu’il a vues bonnes et bénies avant même la création de l’homme.</li>
+JUSTE : <li>Les animaux sont des créatures de Dieu, qu’il a vues bonnes avant même la création de l’homme ; il a béni les poissons et les oiseaux.</li>
+RAISON : Genèse 1:22 bénit les poissons et les oiseaux, non tous les animaux
+
+FAUX (Cours, thème 89, cours 4, leçon 5 (titre)) : <partie titre="Des créatures voulues et bénies">
+JUSTE : <partie titre="Des créatures voulues et bonnes">
+RAISON : Genèse 1:22 bénit les poissons et les oiseaux, non tous les animaux
+
+FAUX (Cours, thème 89, cours 4, leçon 5 (objectif et « Je sais »)) : des créatures voulues et bénies par Dieu
+JUSTE : des créatures voulues par Dieu et bonnes à ses yeux
+RAISON : Genèse 1:22 bénit les poissons et les oiseaux, non tous les animaux
+
+FAUX (Cours, thème 89, cours 1) : d’une personne dont la vie est menacée de façon urgente et évidente, sans autre moyen
+JUSTE : d’une personne dont la vie, ou un bien aussi essentiel que la vie, est menacée de façon urgente et évidente, sans autre moyen
+RAISON : la définition de la leçon ajoute « ou un bien aussi essentiel que la vie », que le résumé oubliait
+
+FAUX (Cours, thème 89, cours 1) : quand la vie est en danger de façon urgente
+JUSTE : quand la vie, ou un bien aussi essentiel, est en danger de façon urgente
+RAISON : la définition de la leçon ajoute « ou un bien aussi essentiel que la vie », que le résumé oubliait

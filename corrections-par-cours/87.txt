@@ -1,0 +1,33 @@
+
+
+FAUX (Cours, thème 87, cours 2, leçon 6) : la grande majorité des embryons produits meurent, plus de 80 % même dans les centres les plus avancés, et que
+JUSTE : la grande majorité des embryons produits meurent, une part qui pourrait dépasser 80 % même dans les centres les plus avancés, et que
+RAISON : la note du document romain dit que la part « pourrait » dépasser 80 %
+
+FAUX (Cours, thème 87, cours 2, leçon 6) : la grande majorité des embryons produits meurent, plus de 80 % selon <i>Dignitas personae</i>, ce qui
+JUSTE : la grande majorité des embryons produits meurent, une part qui pourrait dépasser 80 % selon <i>Dignitas personae</i>, ce qui
+RAISON : la note du document romain dit que la part « pourrait » dépasser 80 %
+
+FAUX (Cours, thème 87, cours 2, leçon 11) : « un enfant est toujours un don et jamais l’objet d’un contrat »
+JUSTE : « un enfant est toujours un cadeau et jamais l’objet d’un contrat »
+RAISON : le texte français du pape François dit « cadeau »
+
+FAUX (Cours, thème 87, cours 7, leçon 2) : et remplace « ordinaires et extraordinaires » par « proportionnés et disproportionnés ».
+JUSTE : et rapporte que certains préfèrent parler de moyens « proportionnés et disproportionnés » plutôt qu’« ordinaires et extraordinaires ».
+RAISON : le document garde l’ancien vocabulaire et signale seulement une préférence
+
+FAUX (Cours, thème 87, cours 5, leçon 1) : ont environ 99,9 % de leur ADN en commun
+JUSTE : ont plus de 99 % de leur ADN en commun
+RAISON : chiffre trop fort : environ 99,6 % quand on compte toutes les différences
+
+FAUX (Cours, thème 87, cours 5, leçon 1) : partagent plus de 99,9 % de leur ADN
+JUSTE : partagent plus de 99 % de leur ADN
+RAISON : chiffre trop fort : environ 99,6 % quand on compte toutes les différences
+
+FAUX (Cours, thème 87, cours 6) : Le débat reste ouvert entre les spécialistes, et l’Église demande qu’il se poursuive.
+JUSTE : Le débat reste ouvert entre les spécialistes.
+RAISON : aucun texte cité ne montre l’Église faisant cette demande
+
+FAUX (Cours, thème 87, cours 6) : l’Église maintient son jugement prudent et demande que le débat se poursuive.
+JUSTE : l’Église n’est pas revenue sur son jugement prudent, et le débat se poursuit entre spécialistes.
+RAISON : aucun texte cité ne montre l’Église faisant cette demande

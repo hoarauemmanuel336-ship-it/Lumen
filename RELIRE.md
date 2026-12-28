@@ -13,3 +13,5 @@ La file : `python3 file.py prendre relire` te donne une initiation (`RIEN` : ter
 
 Tu corriges toi-même, directement dans `<NOM>.source.html`, puis `python3 assembler.py <NOM>` jusqu'à ce qu'il passe. Mêmes règles et mêmes interdits que MANQUE.md. Ajoute à `manque/<NOM>.md` une partie « Relecture » : ce que tu as corrigé, ce qui reste à trancher.
 Réponse finale : deux lignes au plus par initiation, les fautes de sens d'abord.
+
+Un thème sans fichier dans `corrections-par-cours/` n’a eu aucune correction.
