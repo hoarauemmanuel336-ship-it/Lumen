@@ -141,3 +141,4 @@ FINI : 71-la-penitence
 FINI : 72-l-onction-des-malades
 posé : 73-l-ordre
 posé : 78-la-fin-de-l-homme
+posé : 74-le-mariage
