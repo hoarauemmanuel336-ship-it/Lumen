@@ -155,7 +155,6 @@ FINI : 77-la-fin-des-temps
 FINI : 80-la-loi
 FINI : 94-la-priere
 FINI : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
-FINI : 78-la-fin-de-l-homme
 FINI : 76-le-ciel-le-purgatoire-et-l-enfer
 FINI : 79-l-acte-moral
 FINI : 81-la-conscience
@@ -184,3 +183,4 @@ FINI : 105-face-a-l-islam
 FINI : 105-face-a-l-hindouisme
 FINI : 09-dieu-connu-par-la-raison
 FINI : 40-l-homme-image-de-dieu
+FINI : 78-la-fin-de-l-homme
