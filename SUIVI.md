@@ -184,5 +184,5 @@ FINI : 78-la-fin-de-l-homme
 FINI : 105-face-aux-protestants
 FINI : 105-la-synthese
 FINI : 105-face-a-l-atheisme
-FINI : 105-face-aux-temoins-de-jehovah
 FINI : 101-la-mission
+FINI : 105-face-aux-temoins-de-jehovah
