@@ -82,3 +82,4 @@ posé : 30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vien
 posé : 30-le-renouveau-religieux
 posé : 30-la-crise
 posé : 31-les-reformes-protestantes
+posé : 31-trente-et-la-reforme-catholique
