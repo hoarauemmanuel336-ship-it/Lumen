@@ -49,3 +49,4 @@ NOTE : les deux Cyrille docteurs en 1882 (bref du 28 juillet 1882) : diagramme 2
 NOTE : diagramme 23 : la partie Hippolyte est dans 23-apologistes, l'abrégé la traite dans 23-afrique (à signaler à Emmanuel).
 posé : 01-la-revelation
 posé : 02-la-transmission-de-la-revelation
+posé : 03-l-autorite-de-l-enseignement
