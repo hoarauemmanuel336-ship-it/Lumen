@@ -137,3 +137,4 @@ ENVOI (mise en garde d'Emmanuel, 28 déc.) : un audio avait déjà pris la place
 FINI : 64-la-messe
 posé : 65-la-semaine-sainte-et-le-triduum-pascal
 posé : 71-la-penitence
+posé : 65-la-liturgie-des-heures
