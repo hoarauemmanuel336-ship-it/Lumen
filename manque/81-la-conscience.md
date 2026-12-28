@@ -25,3 +25,11 @@ Introduction, prérequis et bilan (six exercices) refaits en conséquence.
 - Les noms savants (antécédente, conséquente, norme normée, théonomie participée) : la chose est expliquée sans le mot.
 - Prophète, roi et prêtre chez Newman ; les sept dons un par un ; Hillel, Gratien, Kant contre la règle d'or.
 - Pie IX, le *Syllabus*, thèse et hypothèse ; l'histoire du texte conciliaire.
+
+## Relecture
+Corrigé :
+- Leçon 2, corrigé de l'exercice 1 : « l'Ancien Testament connaît la conscience sans avoir le mot » reprenait l'erreur corrigée au cours 1 (le livre de la Sagesse, écrit en grec, a le mot) ; c'est l'hébreu qui n'en a pas.
+- Leçon 10 : « des catholiques peuvent en conscience voir autrement » était trop large ; on dit maintenant que l'application à des situations concrètes s'accueille avec respect et laisse souvent place à des appréciations diverses (cours 03/07, l. 7 et 8). Ajout : le théologien chez qui la difficulté persiste, devant un enseignement non définitif, a le devoir de la faire connaître (cours 3, l. 10).
+- Leçon 11 : saint Augustin approuve la force « devant la violence des donatistes » (cours 6, l. 4) ; sans ce mot, on le jugeait mal.
+- Leçon 3 : la fièvre des mères de Vienne est nommée avant qu'on parle de « la fièvre ». Leçon 2 : Newman docteur de l'Église depuis 2025 (cours 1 et 6).
+Vérifié sans rien changer : corrections du fichier 81 (perplexité, endurcissement, Vienne, sixième source : aucune autre n'est revenue), les six systèmes, propositions condamnées, Pascal, jansénisme, scrupules, SS et Ratzinger, 1832-1888-1965, Pharaon. Rien ne manque du diagramme ni du plan.

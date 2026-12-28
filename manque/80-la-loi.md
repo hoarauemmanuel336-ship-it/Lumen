@@ -38,3 +38,11 @@ Neuf cours de 9 à 13 leçons tenaient en six leçons. La définition de la loi 
 ## Relecture
 Corrigé : pronoms sans antécédent aux charnières des anciens et des nouveaux passages ; Radbruch (la loi l'emporte « même quand son contenu est injuste », 8.8) ; condition pour communier sans confession (7.7) ; qui est tenu par les préceptes (7.11) ; exercices remis par difficulté ; un exercice sur Hume ajouté, l'objectif n'étant pas éprouvé.
 Liste des corrections du cours 80 : aucune des erreurs n'est revenue.
+
+## Relecture (second relecteur)
+Lu en entier : l'initiation et le diagramme. Du plan, lu la question et l'À retenir de chaque leçon. Dans les neuf cours (`80/01` à `80/09`), les passages d'où viennent les ajouts ont été cherchés et lus ; les cours n'ont pas été lus d'un bout à l'autre. Toutes les citations attribuées à un auteur se retrouvent dans les cours. Aucune erreur des listes 79, 80 et 81 n'est revenue.
+Corrigé :
+- Leçon 8 : le concile de Jérusalem a demandé quelques abstentions aux chrétiens venus du paganisme, et l'obligation a cessé avec sa raison (05, leçon 11) ; le corrigé « Le geste et ce qu'il dit » le contredisait.
+- Leçon 11 : celui qui communie sans avoir pu se confesser regrette son péché par amour de Dieu et décide de se confesser au plus tôt (07, leçon 7, canon 916).
+- Leçon 14 : donner le nom d'un confrère, le cas le plus courant en France, manquait entre l'information et la prise de rendez-vous (09, leçon 9).
+À trancher : rien.

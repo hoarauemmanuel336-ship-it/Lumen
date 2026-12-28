@@ -44,3 +44,12 @@ Six leçons deviennent quinze. L'ancienne leçon 2 donne les leçons 2 et 3 ; la
 - L'histoire des rites chinois et malabares : deux phrases ici.
 - Les récits des divinités (Shûrapadman, Swâmimalai, Raktabîja) : seconds exemples.
 - La datation du Véda, l'école du Nyaya en détail, les lectures modernes du varna.
+
+## Relecture
+Aucune des erreurs de `corrections-par-cours/105.txt` et `104.txt` n'est revenue (baptêmes « pressés, parfois contraints » ; « le Christ qu'il annonce pour la fin des temps » ; « un soi qui n'en garde rien, et des tendances »). Citations et faits comparés aux cours 13 à 16 ; accord avec l'initiation 104 « L'hindouisme réunionnais » vérifié sur les divinités, le carême, le pousari et les engagés. Corrigé :
+- Leçon 12, Kandhamal : l'assassinat qui a précédé les violences manquait, et les deux chiffres (une quarantaine, près d'une centaine) remplacent « des dizaines ».
+- Leçon 12, recensements : les 2,6 % de 1971 sont donnés.
+- Leçon 8 : l'image de Leibniz (le livre toujours recopié) éclaire « elle recule sans fin » (cours 14/8) ; exercice ajouté sur l'explication par le karma, « Je sais… » renumérotés.
+- Leçon 10 : l'exercice 1 fait dire le berger, le troupeau et la corde. Leçon 14 : l'exercice 1 fait donner les explications possibles d'une transe.
+
+À trancher : rien. La balise courte `<mot terme="Gourou"/>` (leçon 11) est voulue : le mot est défini en leçon 7.

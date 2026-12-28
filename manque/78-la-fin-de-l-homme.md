@@ -37,3 +37,10 @@ Cinq leçons deviennent quinze. Le bilan passe de trois à cinq exercices. Intro
 - Jean XXII, Vienne, Florence, Baïus, Cajetan et Suárez nommés, la carrière de de Lubac : histoire de la doctrine.
 - La correspondance des Béatitudes et des dons degré par degré, l'ordre des versets 4 et 5 dans la Vulgate, Ambroise : matière du détail.
 - Les seconds exemples (Nabuchodonosor, Hérode Agrippa, Job, Élisée, la scène d'Ostie, Bonhoeffer, l'Imitation de Jésus-Christ).
+
+## Relecture
+Aucune correction n'avait été faite aux cours du thème 78 ; celles des thèmes voisins (53, 68, 79 à 83) n'ont pas d'erreur revenue ici. Faits, citations et dates comparés aux cours 78/01 à 78/05.
+- Sens : saint Thomas semblait répondre à Ockham, qui vient après lui (leçon 2) ; voir Dieu est « avoir part à la connaissance qu'il a de lui-même » (leçon 6, la leçon 5 dit qu'on ne l'épuise pas) ; Thomas More nommé avec la vraie cause de sa mort (leçon 12).
+- Ajouté : la vocation (leçon 1, 01/12) ; l'homme créé à l'image de Dieu (leçon 2) ; le nom du purgatoire (leçon 5) ; « participants de la nature divine » (leçon 6, 02/9) ; on peut manquer son but, l'enfer (leçon 9, cours 83/03) ; Siracide 30:15 cité (leçon 8, 03/7).
+- Exercices : « morale » et « éthique » sont éprouvés (leçon 1) ; un cœur pur (leçon 11) ; un quatrième exercice sur l'imitation d'un saint (leçon 15) ; le bilan 1 renvoie aussi à la leçon 7.
+- À trancher : rien.

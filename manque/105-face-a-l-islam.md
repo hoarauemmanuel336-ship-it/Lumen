@@ -37,3 +37,12 @@ Six leçons deviennent douze. La Trinité et Jésus ont chacun leur leçon ; le 
 
 ## Relecture
 Initiation relue en entier après assemblage. Corrigé : Coran 39:3 cité mot pour mot (leçon 5) ; le serpent de bronze est dans les Nombres, non dans l'Exode (leçon 5) ; Joachim de Flore n'est plus daté du XIIIe siècle (leçon 2) ; tous les Ébionites ne niaient pas la naissance virginale (leçon 4) ; les Sept Dormants ne sont pas un apocryphe (leçon 7) ; deux exercices de la leçon 8 qui se doublaient. Aucune erreur de `corrections-par-cours/105.txt` ne concerne ces cours. Aucune erreur de fond relevée dans les cours 10, 11 et 12.
+
+## Relecture par un second agent
+Corrigé ou ajouté :
+- Leçon 1 : des commentateurs musulmans ont appliqué Coran 2:79 à la Torah (10/1), le texte le taisait ; l'âge d'Ochozias, la traduction grecque porte « vingt », il faut le dire avant que l'interlocuteur ne le dise (10/13) ; l'exercice 1 éprouve maintenant aussi « où il puise sa foi » (l'exemple de Mahomet).
+- Leçon 10 : la pensée de se jeter de la montagne n'est pas seulement un ajout chez Bukhârî, al-Tabarî la rapporte d'après Ibn Ishâq (12/4).
+- Leçon 11 : le témoignage de la femme (Coran 2:282, 12/9) ; ce que les juristes ont tiré du mariage d'Aïcha (12/6), qui montre pourquoi la question du modèle se pose.
+- Leçon 12 : la réponse musulmane sur la faute de Mahomet, l'impeccabilité des prophètes (diagramme, 12/5), manquait à la comparaison.
+Vérifié sur les cours par recherche ciblée (citations du Coran, dates, chiffres, noms) : rien d'autre à reprendre. Aucune erreur de `corrections-par-cours/105.txt` n'est revenue.
+Rien à trancher.

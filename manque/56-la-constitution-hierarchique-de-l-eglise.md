@@ -28,3 +28,22 @@ Introduction récrite pour les treize leçons ; bilan de six exercices.
 - Le débat médiéval sur l'épiscopat, les concordats, l'histoire de la visite ad limina (cours 5).
 - Christus Dominus, Presbyterorum ordinis et Pastores dabo vobis présentés comme textes, le collège des consulteurs, le canon 517 (cours 5 et 6).
 - L'histoire du schéma des trois offices, Pie XII sur la juridiction et le débat du canon 129 (cours 8) : la leçon 12 signale seulement que la question se discute.
+
+## Relecture
+Aucune des erreurs de `corrections-par-cours/56.txt` n'est revenue. Citations comparées mot pour mot aux cours : justes. Aucune faute de sens trouvée dans les ajouts.
+
+Ajouté ou corrigé :
+- Leçon 2 : saint Irénée et les gnostiques (à quoi sert la suite publique des évêques) ; le concile de Trente situé.
+- Leçon 4 : la place de la Tradition dans le désaccord avec les protestants.
+- Leçon 5 : le décret de Constance de 1415, qui manquait à l'objection conciliariste ; une définition du pape vaut par elle-même (réponse au gallicanisme) ; ce que refusent orthodoxes et protestants, infaillibilité comprise ; « encyclique » et « dogme » expliqués.
+- Leçon 6 : qui peut être élu pape.
+- Leçon 7 : ordination valide et illicite ; l'excommunication expliquée ; la Fraternité Saint-Pie X nommée ; le mot « magistère ».
+- Leçon 8 : autorité du document final du synode ; « Église latine » expliquée ; l'exercice 2 éprouve aussi la province et le patriarcat.
+- Leçon 9 : l'exercice 4 éprouve aussi la façon de choisir les évêques.
+- Leçon 11 : Phœbé (Romains 16:1).
+- Leçon 13 : l'exercice 2 éprouve les trois trahisons ; l'interdiction d'imposer le silence à une victime d'abus (cours 98/13).
+- Bilan : la leçon 4 n'y était pas reprise, l'exercice 3 la reprend ; leçons 9 et 10 ajoutées à l'exercice 6.
+
+À trancher :
+- Leçon 7, Écône : le cours 56/04 dit aussi que, depuis juillet 2026, les prêtres de la Fraternité et les laïcs qui y adhèrent formellement sont tenus pour schismatiques, et que leurs absolutions et les mariages auxquels ils assistent sont invalides. Laissé de côté : `A-REPORTER.md` réserve cette décision pour les initiations 71, 73, 74 et 98 ; décider la même chose ici.
+- Le sous-titre finit encore par « en abrégé ».
