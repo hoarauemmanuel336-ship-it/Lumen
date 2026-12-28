@@ -36,7 +36,6 @@ FINI : 19-les-thessaloniciens-et-les-pastorales
 FINI : 20-hebreux
 FINI : 11-le-texte-les-langues-et-les-versions
 FINI : 13-des-deux-royaumes-au-temps-de-jesus
-posé : 18-matthieu
 posé : 19-les-epitres-aux-corinthiens
 posé : 19-la-theologie-de-paul
 posé : 21-le-dessein-de-dieu
@@ -72,3 +71,4 @@ posé : 26-la-vie-les-confessions-et-le-philosophe
 posé : 26-les-combats-et-les-grandes-oeuvres
 FINI : 17-isaie
 FINI : 17-les-petits-prophetes-du-temps-assyrien
+FINI : 18-matthieu
