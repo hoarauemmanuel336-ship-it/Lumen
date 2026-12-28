@@ -133,3 +133,4 @@ posé : 67-les-sacrements-en-general
 posé : 68-le-bapteme
 posé : 69-la-confirmation
 posé : 70-l-eucharistie
+posé : 72-l-onction-des-malades
