@@ -1,0 +1,1 @@
+- Cours 89/02, leçon 10 (L'esclavage), « Les compromis » : l'histoire s'arrête à Jean-Paul II à Gorée (1992). Les cours 19/10, 80/03, 101/10 et 102/05 ajoutent la reconnaissance et la demande de pardon de Léon XIV en 2026 (Magnifica humanitas 176). Lacune à combler plutôt qu'erreur.

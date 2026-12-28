@@ -1,5 +1,7 @@
 # Les septième et dixième commandements : ce qui manque
 
+Fait le 28 décembre 2026 : quinze leçons au lieu de six.
+
 La paire couvre les six cours du thème (soixante-deux leçons) et tenait en six leçons. Le plan juste demande quinze leçons : ce que chacun vit tous les jours (l'objet trouvé, le film piraté, la caisse, l'impôt, la parole donnée) tenait dans un tableau, et douze des quatorze œuvres de miséricorde n'étaient que nommées.
 
 ## À ajouter, dans l'ordre du nouveau plan

@@ -34,3 +34,9 @@
 - Les biographies, les éditions et la postérité des livres (Bibliander, Cydonès, Whitaker, les Centuries).
 - L'affaire du landgrave de Hesse, Basnage, Leibniz ; le duel avec Julien d'Éclane.
 - Les disputes de Barcelone et de Tortosa : Paris 1240 montre l'abus.
+
+## Relecture
+Relu en entier contre les cours 105/01, 02 et 03, le diagramme et les corrections du thème 105 : aucune des erreurs corrigées n'est revenue ; les exemples signalés (falsification, crucifixion, mormons, Scalfari, Trente, Tertullien, Pélage, Jean Damascène, mission des pasteurs, contrainte) disent ce que disent les cours.
+- Corrigé : Augustin manichéen « environ » neuf ans ; chez Thomas, la raison de sa distinction (les hérétiques ont promis la foi au baptême) et « après deux avertissements », sans quoi sa position ne se comprenait pas et paraissait plus dure qu'elle n'est.
+- Ajouté : leçon 6, « hors de l'Église » de Florence à Vatican II (cours 2.6), l'objection la plus courante tirée des propres textes de l'Église, à laquelle rien ne répondait ; leçon 13, ce que le concile reconnaît de l'histoire (Dignitatis humanae 12).
+- À trancher : la phrase de Luther à Melanchthon a deux formes dans les cours (voir clair/…erreurs.md).
