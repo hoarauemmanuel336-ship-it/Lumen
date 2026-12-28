@@ -88,3 +88,4 @@ FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
 FINI : 26-les-combats-et-les-grandes-oeuvres
 posé : 33-vatican-ii-et-apres
 posé : 34-le-dieu-unique
+posé : 35-la-trinite-revelee
