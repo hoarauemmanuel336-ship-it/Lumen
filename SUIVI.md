@@ -94,7 +94,6 @@ FINI : 36-les-processions-les-relations-et-les-personnes
 FINI : 37-la-trinite-a-l-oeuvre
 FINI : 38-la-creation
 FINI : 39-les-anges-et-les-demons
-FINI : 40-l-homme-image-de-dieu
 FINI : 41-le-peche-originel
 FINI : 42-le-mystere-du-mal
 FINI : 44-l-incarnation
@@ -184,3 +183,4 @@ FINI : 105-face-aux-orthodoxes
 FINI : 105-face-a-l-islam
 FINI : 105-face-a-l-hindouisme
 FINI : 09-dieu-connu-par-la-raison
+FINI : 40-l-homme-image-de-dieu
