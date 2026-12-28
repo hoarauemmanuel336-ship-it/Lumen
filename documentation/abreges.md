@@ -13,12 +13,24 @@ Un abrégé est un cours court, au format des cours, qui donne l'essentiel de to
 
 ## La méthode
 
-1. Lire le plan de tous les cours de la paire (connecteur Lumen, `plan_cours`), puis le texte entier des leçons sur les points délicats (`lire_lecons`). L'abrégé dit la même chose que les cours ; une erreur trouvée dans un cours se corrige aussi dans le cours.
+1. Lire le plan de tous les cours de la paire (connecteur Lumen, `plan_cours`), puis le texte entier des leçons sur les points délicats (`lire_lecons`). L'abrégé dit la même chose que les cours.
 2. Écrire le contenu, les versets pris mot pour mot dans la Chérubin et comparés par un script au texte de la Bible.
 3. Vérifier par une recherche ce que le Magistère a pu dire récemment, quand le sujet s'y prête.
 4. Assembler, regarder les pages sur ordinateur et sur téléphone.
-5. Faire relire le fond par un agent qui n'a pas écrit le texte, puis corriger soi-même.
+5. Faire relire le fond par un agent qui n'a pas écrit le texte et qui compare l'abrégé à ses cours, puis corriger soi-même, partout où l'erreur paraît (« Une erreur trouvée se corrige partout »).
 6. Passer la skill humaniser en tout dernier, sur toute la prose, puis assembler de nouveau et recomparer les versets.
+
+## Une erreur trouvée se corrige partout
+
+Écrire et relire un abrégé, c'est aussi relire les cours qu'il résume. Une erreur trouvée en chemin, par l'IA ou par un relecteur (un fait, une citation, une référence, un nom, une date, une explication fausse), se corrige partout où elle paraît (Emmanuel : « dans le cours de base, le diagramme si présent, et dans l'audio qu'on corrigera plus tard »). L'IA la vérifie d'abord à la source, puis la cherche dans chacun :
+
+- **L'abrégé**, aussitôt.
+- **Le cours de base** : repris au coffre par une branche `demande/…`, corrigé, passé par humaniser, puis renvoyé par une branche `envoi/…` avec son sommaire à jour (`donnees.md`).
+- **Le diagramme de la paire**, quand l'erreur y est : même chemin, dans le même envoi.
+- **L'audio de la paire**, quand il existe et que l'erreur y est : rien ne se touche maintenant, ni la voix ni son texte. La phrase s'inscrit dans `audios-a-corriger.md`, dans sa forme (« Aujourd'hui », « Corrigé », « Raison »), sous la première liste si la voix doit changer, sous la seconde si seul le texte affiché change, et le compte entre parenthèses se met à jour.
+- **Mémoriser et les notes de la Bible**, si la même erreur s'y trouve.
+
+Emmanuel reçoit, avec chaque bloc, la liste de ces corrections en avant et après, avec leur raison.
 
 Sur le suicide, l'avortement et les sujets douloureux, l'abrégé dit l'enseignement de l'Église, puis la miséricorde et l'espérance ; la partie sur le suicide s'ouvre sur un mot pour le lecteur en détresse et ne nomme aucun moyen.
 
