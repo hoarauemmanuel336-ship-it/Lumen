@@ -14,3 +14,13 @@
 - Basilide, Carpocrate, Ptolémée, Héracléon un par un ; la généalogie depuis Simon le Magicien : des noms, sans idée nouvelle.
 - Les démons et les anges chez Justin, le nombre de la bête et l'âge du Christ chez Irénée : opinions ou points rares.
 - Le débat des savants sur l'origine de la gnose et sur l'Évangile de Marcion : la conclusion suffit.
+
+## Relecture
+Lue en entier, comparée aux cours 23/09 à 23/12, au diagramme et au plan ; citations comparées mot à mot. Corrigé :
+- Leçon 2 : la matière créée était prêtée à Justin et Athénagore ; ce sont Théophile et Tatien qui la défendent (09, leçon 11). Exercice 4 repris, plus juste envers Tatien.
+- Leçon 5 : deux erreurs anciennes des cours étaient revenues, « dans leur cœur » (leurs cœurs) et Jean donné sans nuance pour l'Apôtre. Ajout : le « charisme assuré de la vérité », l'issue de la querelle de Pâques.
+- Leçon 3 : le point faible de l'argument des apparitions, et la réponse de saint Augustin (10, leçon 10).
+- Leçon 4 : les évangiles cachés ont leur objectif, leur exercice et leur « Je sais » ; Irénée présenté ; l'Ancien Testament connaît la miséricorde (Exode 34:6), pour ne pas répondre à Marcion dans ses propres termes.
+- Leçon 6 : l'homme façonné à l'image du Fils qui devait s'incarner (12, leçon 9) ; les deux mots sont probablement synonymes en hébreu ; les « deux mains » ne sont pas des serviteurs inférieurs.
+- Leçon 1 : l'exercice 2 éprouve aussi la « haine du genre humain ».
+À trancher : rien.

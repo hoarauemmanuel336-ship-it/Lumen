@@ -20,3 +20,14 @@
 - L'histoire du mot périchorèse, *circumincessio* et *circuminsessio* : histoire détaillée.
 - Les vestiges de la Trinité dans les créatures, l'échelle des émanations, le traité *À Ablabius* : prolongements ; la question des trois hommes est traitée dans « L'un dans l'autre ».
 - Les prépositions d'Aèce, la tradition non écrite de Basile ; la charité créée ou incréée (Pierre Lombard) : cas particuliers.
+
+## Relecture
+Corrigé :
+- Leçon 9 et exercice « Avant le monde » : les deux limites de l'image de l'amour étaient prêtées à Augustin comme sa raison de la quitter. Sa raison est autre (cours 9, leçons 6 et 7) : dans un seul esprit qui s'aime, il ne reste que deux termes. Elle est dite, et elle amène l'image de l'esprit.
+- Leçon 3 : la route de Thèbes à Athènes est d'Aristote ; la réponse propre de saint Thomas (une seule réalité, deux notions) manquait (cours 4, leçon 11).
+- Leçon 6 : l'image de saint Thomas est l'arbre qui fleurit par ses fleurs ; le rosier est l'exemple du cours. Les sept dons et les charismes sont expliqués.
+- Leçon 5 : l'enfant adopté, dit avec plus d'égards (texte et exercice) ; le concile d'Éphèse pour « Mère de Dieu » (cours 4, leçon 6).
+Ajouté :
+- Leçon 2 : le mot « mystère », pourquoi la raison ne découvre pas la Trinité, « la foi cherchant l'intelligence » (cours 9, leçon 1) ; L'essentiel et mot clé.
+Vérifié : `corrections-par-cours/36.txt` ligne par ligne, aucune erreur revenue ; citations et attributions comparées aux cours 1, 3, 4, 6, 9, 10, 11 et 12.
+Rien à trancher.

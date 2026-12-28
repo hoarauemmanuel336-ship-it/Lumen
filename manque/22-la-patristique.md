@@ -28,3 +28,11 @@
 - Les décrétales, les catalogues d'hérésies, les ordres d'Église après la Didachè, les continuateurs d'Eusèbe : genres secondaires pour qui débute.
 - Les sigles CSEL, GCS, CCSL, les Clavis, Mabillon et Montfaucon : outils de l'étudiant.
 - Les attributs des docteurs dans l'art, la chaire du Bernin : belles pages, mais hors du fil.
+
+## Relecture
+Corrigé :
+- Leçon 5 : l'objection « les Pères ont fait de Jésus un dieu à Nicée » recevait sa réponse sans Jean 1:1, « le Verbe était Dieu » ; ajouté dans la leçon et dans le corrigé.
+- Leçon 5 (essentiel) et bilan : « un Fils inférieur au Père » était prêté à Platon ; le cours parle de l'échelle des principes, qui pouvait faire du Fils un dieu inférieur (04, leçon 7).
+- Leçon 3 : pour le baptême des petits enfants, Tertullien était donné comme seule voix ; Grégoire de Nazianze, un Père, conseillait lui aussi d'attendre trois ans environ (03, leçon 5, et diagramme).
+- Leçon 7 : Cyrille entendait la formule d'Apollinaire dans un sens juste (07, leçon 12) ; la nuance manquait.
+Citations comparées une à une aux cours : exactes. Nicée raconté par Athanase vient du cours 105/03. Aucune erreur ancienne des cours n'est revenue. Rien à trancher.

@@ -14,3 +14,9 @@
 - Anges des sept Églises, prince de Perse bon ou mauvais, histoire des fêtes : questions ouvertes ou histoire détaillée.
 - Livre d'Hénoch, Jean 8:44 chez Augustin, origénisme : arrière-plan savant.
 - Signes de possession du Rituel, déroulement du grand exorcisme, rituels de 1614 et 1999 : laissés de côté exprès, pour que personne ne se juge ou ne juge un proche d'après une liste.
+
+## Relecture
+- Ajouté : la réponse de Jésus aux sadducéens et l'objection « il parlait le langage de son temps » (L1 ; 39/01, l. 2 et 3) ; d'où vient l'emprise du démon, CEC 407 (L6 ; 39/06, l. 4) ; les quatre formes de l'action extraordinaire nommées et expliquées, avec la mise en garde sur « obsession » (L7 ; 39/07, l. 3 et 5) ; comment une possession arrive, occasions et non causes (07, l. 6) ; rejeter soi-même la tentation, sans interpeller les démons d'autrui (07, l. 13) ; les signes d'un groupe à fuir (07, l. 13).
+- Corrigé : l'exercice 1 de la leçon 2 va jusqu'à l'Apocalypse, comme son objectif ; la prière des funérailles est enseignée dans la leçon 4 avant l'exercice qui l'emploie ; l'Ange du Seigneur « donc » un ange (la conclusion était trop forte pour une question ouverte) ; l'exemple de l'artiste, sans « imaginez » ; la phrase de L'essentiel qui interdisait toute parole au démon, alors que Jésus et Jacques demandent de lui résister.
+- Citations (Augustin, Basile, Bernard, Grégoire, Damascène, Latran IV, CEC, canon 1172) et récits (Anneliese Michel, prière de Léon XIII, lettre de 1985) comparés aux cours : justes.
+- À trancher : rien. Le numéro 3114 (L7) n'est pas dans les cours.

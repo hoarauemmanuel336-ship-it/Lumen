@@ -1,0 +1,16 @@
+# Ce qui manquait : le droit, ses codes, les fidèles et la structure de l'Église
+
+Six leçons au départ pour huit cours ; dix maintenant. Plan visé :
+1 Pourquoi un droit ; 2 La vie d'une loi ; 3 Vingt siècles de règles, un Code ; 4 Les Églises d'Orient et leur Code ; 5 Devoirs et droits des fidèles ; 6 Laïcs et clercs ; 7 Le pape et ceux qui gouvernent avec lui ; 8 Le diocèse et son évêque ; 9 La paroisse ; 10 La vie consacrée.
+
+## À ajouter
+- L1 : les Apôtres font déjà des règles (Jérusalem, Corinthe : cours 1, l. 2) ; la Loi nouvelle est d'abord la grâce (1.3) ; « juridique » contre « pastoral » (1.4).
+- L2 : qui dit le sens d'une loi douteuse, lecture stricte (1.8, 3.15) ; la coutume (1.10) ; comment une loi finit (1.6) ; qui dispense, dispense et permission (1.11) ; épikie (1.12) ; le lieu (1.7).
+- L3 : conciles et décrétales comme les deux sources (2.4, 2.5) ; méthode de Gratien (2.9) ; Trente et le mariage secret (2.15) ; pourquoi codifier (2.16) ; un exemple par livre (3.3 à 3.9) ; les retouches depuis 1983 et l'interprétation (3.10 à 3.15).
+- L4 (nouvelle, dépliée de l'ancienne L3) : latinisation et histoire (4.1, 4.2), les quatre catégories (4.5 à 4.9), la question du diacre et du mariage (4.12), le clergé marié (4.13), appartenance et passage (4.10), les deux poumons (4.14).
+- L5 : catéchumènes et baptisés non catholiques (5.1) ; ce que veut dire l'effort de sainteté, annoncer sans permission (5.4) ; associations, réputation, liberté de recherche (5.8 à 5.10) ; degrés d'obéissance (5.6).
+- L6 (nouvelle) : laïcs et clercs : ce qu'un laïc peut faire, ministères ouverts aux femmes, incardination, obéissance, célibat, diacre (5.12, 5.13, 3.14, 3.11).
+- L7 (nouvelle) : le pape, ses limites, le collège et le concile, synode, cardinaux, Curie, nonces, conclave, renonciation (6.1 à 6.8, 6.22, 6.23).
+- L8 (dépliée de l'ancienne L5) : Église particulière, nomination, trois pouvoirs, province et conférence, curie et conseils, siège vacant, synode diocésain, ordinariats et Opus Dei (6.9 à 6.21).
+- L9 (dépliée de l'ancienne L5) : registres (7.9), regroupements (7.10), charge solidaire (7.5), stabilité du curé (7.3).
+- L10 : les formes de vie consacrée (8.2 à 8.7), l'éloignement temporaire (8.15), supérieurs et chapitres (8.12), exemption (8.10).

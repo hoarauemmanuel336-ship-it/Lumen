@@ -21,3 +21,13 @@ Leçon d'Éphrem : une seconde leçon
 - Le débat complet Cyrille ou Jean : l'essentiel est dit dans un encadré.
 - Le mêmra, l'histoire du Diatessaron et de ses manuscrits, les sièges de Nisibe, la chrétienté syriaque avant Éphrem : détail.
 - Les images de Marie « sœur » et « épouse » : belles, mais elles demandent trop d'explications ici.
+
+## Relecture
+Corrigé :
+- Leçon 7, Bardesane : il laissait à l'homme une part de liberté (24/07, leçon 9). Le tableau et le corrigé en faisaient un pur fataliste.
+- Leçon 7, exercice 1 : l'objectif « ce qu'Éphrem appelle un symbole » n'était éprouvé nulle part ; question et corrigé ajoutés. L'opinion d'Éphrem sur l'attente des âmes garde la part de vérité que dit le cours (24/07, leçon 7).
+- Leçon 2 : l'initiation ne disait pas qu'Athanase est docteur, ni que l'Église a précisé après lui la doctrine de l'âme humaine du Christ (24/01, leçon 12). Ajouté.
+- Leçon 3 : les mots de la vision de Constantin sont ceux d'Eusèbe (« Par ceci, sois vainqueur »), distingués de la tradition latine (24/02, leçon 11).
+- Points signalés, comparés au cours : les cinq raisons de « catholique », sainte Hélène, toute la leçon 7. Les citations d'Athanase, d'Eusèbe, de Cyrille, d'Éphrem, de Jérôme et d'Ambroise sont conformes au cours.
+- Liste des corrections du cours 24 passée : aucune erreur revenue (Marie « sans souillure », 1882).
+Rien à trancher.

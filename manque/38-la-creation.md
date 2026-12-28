@@ -14,3 +14,8 @@
 - La science moyenne et les arguments de Báñez et Molina : le désaccord est dit, son détail reste au cours.
 - La réponse de 1909, les sources du Pentateuque, la carrière de Lemaître et de Darwin.
 - Le mystère du mal et les anges, qui ont leur propre thème dans le parcours.
+
+## Relecture
+- Ajouts comparés aux cours 38/01 à 08, au diagramme et au plan ; aucune erreur de `corrections-par-cours/38.txt` n'est revenue. Le boiteux (05), la finalité et le « dessein intelligent » (08, l. 14), le polygénisme (08, l. 9), l'univers stationnaire (08, l. 5) disent ce que disent les cours, avec leurs degrés.
+- L1 : la mère de 2 Maccabées parle au septième après la mort de six fils, et non de sept. Ajouté : ce que veut dire « le ciel et la terre » (01, l. 1).
+- À trancher : rien.

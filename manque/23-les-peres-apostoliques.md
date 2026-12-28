@@ -23,3 +23,14 @@
 - La christologie confuse d'Hermas, les 318 serviteurs, la génisse rousse, les six mille ans : opinions propres aux auteurs.
 - Le mariage après l'adultère chez Hermas, les esclaves chez Ignace : demandent le cours entier.
 - La prière du bûcher en détail, le débat sur la date de la mort de Polycarpe.
+
+## Relecture
+Lue en entier avec le diagramme et le plan ; toutes les citations des Pères et leurs références comparées aux cours 1 à 8, chaque ajout relu dans le cours, les points de `23-les-peres-apostoliques.relire.txt` compris. Aucune erreur de `corrections-par-cours/23.txt` n'est revenue. Aucune faute de doctrine trouvée. Corrigé :
+- Leçon 3 : deux citations de Clément retouchées sans le dire (« répandu pour notre salut, il a offert… » ; seuls les mots « notre génération » sont cités par le cours) ; un « Elle » qui ne renvoyait à rien.
+- Leçon 5 : Valens n'était plus prêtre, et la faute était aussi celle de sa femme.
+Ajouté :
+- Leçon 1 : d'où vient le mercredi. Leçon 3 : les trois envoyés, « offrir les dons », « comme Pierre et Paul » chez Ignace.
+- Leçon 4 : « vraiment né d'une vierge » ; ce que représentent l'évêque, les prêtres et les diacres, au diagramme et absent.
+- Leçon 8 : l'assemblée de Jérusalem, qui manquait à la réponse « Que faire alors de la Loi ? ».
+- Leçon 10 : Clément et la Lettre à Diognète dans le tableau d'accord.
+À trancher : rien.
