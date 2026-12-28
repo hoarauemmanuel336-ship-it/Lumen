@@ -22,3 +22,12 @@ L'initiation tenait huit cours en cinq leçons. Les trois degrés n'avaient qu'u
 - La liste entière des irrégularités et des empêchements, les documents du dossier, la maladie cœliaque : le droit en détail.
 - Elvire, Nicée et Paphnuce, Sirice, la Pataria, les encycliques une à une : l'histoire du célibat reste en repères.
 - Les six parties d'Inter insigniores, l'article de 2018, les deux commissions sur le diaconat une à une : l'essentiel est dit.
+
+## Relecture
+Lu en entier : l'initiation, le diagramme, le plan des huit cours, la liste des corrections (aucune des erreurs corrigées n'est revenue). Toutes les citations entre guillemets ont été comparées mot pour mot aux cours par un script ; faits et dates vérifiés dans le texte des cours.
+- Leçon 1 : ajouté ce que l'on fait du pain et du vin de Melchisédek (01, leçon 5), que le lecteur se demande forcément ; dit comme une lecture chrétienne, non comme le sens littéral.
+- Leçon 3 : « excommunication » expliquée à son premier emploi ; la Fraternité Saint-Pie X « conteste » (et non « refuse ») plusieurs enseignements du concile (64, leçon 10) ; l'exercice 3 et L'essentiel portent maintenant aussi sur la règle des trois évêques, que l'objectif annonçait sans qu'on la vérifie.
+- Leçon 5 : l'exercice 1 vérifie aussi l'origine du diaconat.
+- Leçon 8 : la raison donnée par l'instruction de 2005 était affaiblie et la distinction des tendances passagères (trois ans avant le diaconat) manquait ; rétablies d'après 06, leçon 7.
+- Leçon 10 : pour les femmes diacres, seul l'argument contre était donné ; les raisons des deux côtés sont maintenant dites (04, leçon 11), avec la cause de la disparition des diaconesses.
+- Reste à trancher : le cours (02, leçon 11) rapporte qu'une note romaine de juillet 2026 dit invalides les absolutions et les mariages dans la Fraternité Saint-Pie X. L'initiation ne le dit pas ; à ajouter seulement si Emmanuel le souhaite.

@@ -31,5 +31,4 @@ Corrigé, le sens d'abord :
 - Gethsémani (leçon 5) : la troisième raison du Catéchisme, n. 612, manquait (l'humanité de l'Auteur de la vie) ; le poids du péché n'est plus attribué à ce numéro.
 Ajouté : Jésus reçoit l'adoration qu'il réserve à Dieu, le geste et l'adoration, dulie et hyperdulie (leçon 8) ; ce que montre l'image du Sacré-Cœur, la date de la fête, le premier vendredi et la crainte de communier, un exercice sur l'origine de la dévotion (leçon 9) ; la sainteté de Jésus avant tout acte, dans l'exercice 1 de la leçon 7.
 Retiré : deux renvois à une autre leçon dans le corps du texte.
-« Proche de la foi », pour l'impossibilité de pécher, est partout conforme aux corrections 45 et 47. La note sur le cours 47/01 (`clair/…erreurs.md`) est déjà réglée par `corrections-par-cours/47.txt`.
-Reste à trancher : rien.
+« Proche de la foi », pour l'impossibilité de pécher, est partout conforme aux corrections 45 et 47. Reste à faire, hors de cette initiation : le cours 47/01 dit encore deux fois « la théologie tient en outre pour certain qu'il ne pouvait pas pécher » (lignes 235 et 294 du texte), que `corrections-par-cours/47.txt` n'a pas touché ; à accorder (`clair/45-le-dogme-christologique.erreurs.md`).

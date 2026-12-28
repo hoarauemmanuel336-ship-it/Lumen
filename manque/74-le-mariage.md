@@ -23,3 +23,13 @@ L'initiation couvre sept cours (75 leçons) en six leçons. Le dernier cours, la
 - Témoignage des Pères au-delà d'Hermas, voix divergentes, histoire du remariage byzantin : histoire détaillée.
 - Interpellations, procédure du non consommé, privilège de la foi : cas rares.
 - Lettre aux familles, fonctions de prophète, prêtre et roi une à une : la leçon 8 en garde la substance.
+
+## Relecture
+Corrigé :
+- Jean-Paul II et les fins du mariage : l'approfondissement porte sur « la vie intérieure des époux », et non sur leur amour (cours 6, leçon 8).
+- L'argument de la promesse de grâce est de Luther, et non de Calvin (cours 2, leçon 7).
+- Divorcés remariés : dans un corrigé, les conditions de Buenos Aires avaient perdu l'impossibilité de la continence et celle d'obtenir la nullité ; « la règle n'a pas changé » devient « la norme morale » ; L'essentiel laissait croire à un accès ouvert après tout discernement ; les évêques écartent un accès sans restriction (cours 5, leçon 11 ; corrections-par-cours/74.txt). Seconde raison de Familiaris consortio ajoutée.
+- Violence : partir aussitôt, sans attendre une permission (corrections-par-cours/74.txt ; cours 88/03).
+- Orthodoxes : au plus un troisième mariage. Mariage naturel qui devient sacrement : « selon l'enseignement commun ».
+Ajouté : la bénédiction sans rite de Fiducia supplicans (cours 88/04), que tout lecteur opposera à « aucun rite » ; la célébration sans messe ; ce que l'Église propose aux couples qui vivent déjà ensemble ; l'Église née du côté du Christ (diagramme) ; la mort de la famille Ulma rendue claire.
+À trancher : rien.

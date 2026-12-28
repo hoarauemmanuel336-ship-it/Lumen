@@ -17,3 +17,13 @@ Tout vient du cours 19/13 (21 leçons), sauf la prédestination (19/03, commenta
 - Les emplois de « chair » et de « corps » verset par verset (l. 11), les hypothèses sur « ce qui retient » l'adversaire (l. 17) : détail d'exégèse, en partie ouvert.
 - L'Année paulinienne, le portrait de Sainte-Thècle, les familles religieuses de saint Paul (l. 21) : histoire de détail.
 - La vie et les voyages de Paul : une autre initiation les raconte.
+
+## Relecture
+Corrigé :
+- Leçon 6 : Paul « fut décapité » est donné comme ce que la tradition rapporte (cours 19/02), et non comme un fait établi.
+- Leçon 5 : la purification après la mort est nommée, le purgatoire.
+- Leçon 2 : l'homme divisé de Romains 7 reçoit sa réponse (7:24-25) ; l'essentiel suit l'ordre de la leçon.
+Ajouté, leçon 6 : une partie « Les femmes et les esclaves », l'objection la plus courante contre Paul, absente de l'initiation. Avec elle, un objectif, une phrase de L'essentiel, un exercice et un « Je sais… ». Sources : cours 19/04 (1 Corinthiens 14), 19/07 (Éphésiens 5 et 6), 19/10 (Philémon) ; le passage sur l'esclavage suit la version corrigée (Magnifica humanitas 176).
+Vérifié ligne par ligne avec `corrections-par-cours/19.txt` : aucune erreur revenue (la Vierge Marie et le péché originel, « le moindre des apôtres », les dates).
+Prédestination, transsubstantiation, élection de Jacob : conformes aux cours 19/03 et 19/13.
+À regarder : la partie ajoutée touche un sujet sensible (la fonction d'enseigner réservée, l'homélie) et reprend la lecture d'Inter insigniores donnée par le cours 19/04.

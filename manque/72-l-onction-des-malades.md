@@ -21,3 +21,22 @@ La paire couvre les quatre cours du thème (41 leçons) et tenait en quatre leç
 - Les canons sur la charge d'âmes, l'évêque équiparé, le consentement du curé : métier du prêtre.
 - L'ancien Rituel de 1614, le viatique porté dans les rues, le rite bref en hôpital, l'histoire de l'indulgence des mourants, les arts de mourir : histoire et détail des rites.
 - L'absolution sous condition donnée au malade inconscient : demanderait tout l'exposé de la confession.
+
+## Relecture
+Toutes les leçons comparées aux cours 72/01 à 72/04 ; l'erreur de `corrections-par-cours/72.txt` (« Dieu a jugé que… ») n'est pas revenue.
+
+Corrigé (sens) :
+- Leçon 6 : « il faut se soigner » était devenu sans limite ; ajouté que l'Église admet le renoncement à un traitement trop lourd (cours 42/06, CEC 2278), comme la première relecture l'avait demandé.
+- Leçon 8 : l'habitude de prier ne « tient pas lieu » des trois conditions de l'indulgence, c'est l'Église qui y supplée (cours 4, l. 8).
+- Leçon 2 : Vatican II dit « en danger de mort », et non « en danger ». Leçon 3 : évêque ou conférence des évêques ; le doute sur l'usage de la raison doit être réel (canon 1005).
+- Leçon 7 : la formule du viatique se dit en donnant la communion, et la phrase citée est une traduction mot à mot du latin.
+
+Ajouté :
+- Leçon 1 : les deux sacrements de guérison (mot clé, essentiel) ; « Guérissez les malades » et les soins de l'Église ; Jacques nommé apôtre par Paul (le lecteur ne comprenait pas « un apôtre » dans l'objection de Luther).
+- Leçon 4 : pourquoi « les presbytres » au pluriel, et un seul prêtre.
+- Leçon 6 : Lumen gentium 11, « d'une certaine façon consacré » (CEC 1521), le témoignage du malade.
+- Leçon 7 : « semence de vie éternelle », le viatique au cours de la messe, communier de nouveau le même jour, « les sacrements qui préparent à la Patrie », place de la bénédiction apostolique.
+- Leçon 8 : le mourant conscient sans prêtre, son regret et son désir de se confesser (cours 71/01, contrition parfaite) ; l'Église du ciel vient au-devant de lui.
+- Bilan : renvois `lecons` de deux exercices complétés.
+
+À trancher : rien.

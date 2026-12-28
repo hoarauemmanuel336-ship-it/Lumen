@@ -1,0 +1,5 @@
+# À reporter dans documentation/cours-a-corriger.md (dépôt Lumen, main), en plus des clair/*.erreurs.md
+
+- Cours 71/02, leçons 2, 4 et bilan : la pénitence antique « une fois dans la vie » : « rarement et, dans certaines régions, une seule fois » (Catéchisme 1447).
+- Cours 18/03 (Matthieu) : le péché contre l'Esprit (12:31), le signe de Jonas (12:39) et les ouvriers de la onzième heure (20:1-16) y manquent ; les écrire dans le cours, puis dans l'initiation 18-matthieu (les paraboles sont dans le thème 47, le péché contre l'Esprit dans le 83).
+- À décider : dire ou non, dans les initiations 71, 73, 74 et 98, que les absolutions et les mariages dans la Fraternité Saint-Pie-X sont invalides depuis juillet 2026 (cours 02, leçon 11).
