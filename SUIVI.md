@@ -23,7 +23,6 @@ FINI : 16-les-psaumes
 FINI : 16-les-livres-de-sagesse
 FINI : 18-luc
 FINI : 18-jean
-FINI : 19-les-actes
 FINI : 19-la-vie-et-les-voyages-de-paul
 FINI : 19-romains-et-galates
 FINI : 19-les-lettres-de-captivite
@@ -100,3 +99,6 @@ FINI : 31-trente-et-la-reforme-catholique
 FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
 FINI : 32-des-lumieres-a-vatican-i
 FINI : 33-de-leon-xiii-a-pie-xii
+À DÉCIDER : sacres de 2026 (Fraternité Saint-Pie-X) : le décret du 2 juillet 2026 va plus loin que nos cours (33/09, 3/02) ; déclaration Gravis vulneris (1er déc. 2026). Adresses dans relecture-33-vatican-ii-et-apres.md.
+NOTE : oracle d'Isaïe « vers 734 » à accorder dans les cours 12 et 60 (« vers 735 »).
+FINI : 19-les-actes
