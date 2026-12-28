@@ -79,7 +79,6 @@ FINI : 30-le-renouveau-religieux
 FINI : 30-la-crise
 FINI : 31-les-reformes-protestantes
 FINI : 31-trente-et-la-reforme-catholique
-FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
 FINI : 32-des-lumieres-a-vatican-i
 FINI : 33-de-leon-xiii-a-pie-xii
 À DÉCIDER : sacres de 2026 (Fraternité Saint-Pie-X) : le décret du 2 juillet 2026 va plus loin que nos cours (33/09, 3/02) ; déclaration Gravis vulneris (1er déc. 2026). Adresses dans relecture-33-vatican-ii-et-apres.md.
@@ -186,3 +185,4 @@ FINI : 105-face-a-l-atheisme
 FINI : 101-la-mission
 FINI : 105-face-aux-temoins-de-jehovah
 FINI : 19-les-lettres-de-captivite
+FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
