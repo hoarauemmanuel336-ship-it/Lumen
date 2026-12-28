@@ -71,3 +71,4 @@ posé : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
 posé : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
 posé : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 posé : 26-la-vie-les-confessions-et-le-philosophe
+posé : 26-les-combats-et-les-grandes-oeuvres
