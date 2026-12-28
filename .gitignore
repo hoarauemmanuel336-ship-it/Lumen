@@ -1,0 +1,5 @@
+*.html
+!*.source.html
+cours/
+diagrammes/
+contenus/
