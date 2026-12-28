@@ -130,7 +130,6 @@ FINI : 65-l-annee-liturgique
 posé : 72-l-onction-des-malades
 ENVOI (mise en garde d'Emmanuel, 28 déc.) : un audio avait déjà pris la place d'un diagramme du même nom. Les abrégés portent le nom des diagrammes : vérifier avant/après l'envoi que chaque espèce va dans son dossier et que rien ne disparaît.
 FINI : 64-la-messe
-posé : 71-la-penitence
 PROTOCOLE D'ENVOI : 1) reprendre au coffre et sauvegarder la version en ligne de chaque cours/diagramme remplacé ; 2) sous-dossiers envoi/abreges, envoi/cours, envoi/diagrammes ; 3) un seul abrégé d'abord, puis vérifier par demande/ que diagramme (et voix) du même nom sont intacts ; 4) le reste, puis revérifier.
 FINI : 65-la-semaine-sainte-et-le-triduum-pascal
 FINI : 65-la-liturgie-des-heures
@@ -139,3 +138,4 @@ FINI : 67-les-sacrements-en-general
 FINI : 68-le-bapteme
 FINI : 69-la-confirmation
 FINI : 70-l-eucharistie
+FINI : 71-la-penitence
