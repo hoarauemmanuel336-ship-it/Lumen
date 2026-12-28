@@ -34,3 +34,4 @@ FINI : 13-des-patriarches-a-la-monarchie-unie
 FINI : 11-l-inspiration-la-verite-et-le-canon
 posé : 17-ceux-d-apres-l-exil
 posé : 17-jeremie-les-lamentations-et-baruch
+posé : 20-hebreux

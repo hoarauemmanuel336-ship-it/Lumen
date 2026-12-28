@@ -118,11 +118,11 @@
  },
  {
   "cible": "abrege",
-  "ou": "bilan, exercice 2, leçons reliées",
-  "avant": "lecons=\"3 4 6\"",
-  "apres": "lecons=\"3 4 5 6\"",
-  "raison": "Le corrigé finit par les responsables établis, qui sont la matière de la leçon 5.",
-  "source": "Leçon 5",
+  "ou": "bilan, exercice 2, coupe",
+  "avant": "<exercice nom=\"Déjouer une rumeur\" niveau=\"2\" lecons=\"3 4 6\">Une fausse lettre semble avoir circulé à Thessalonique, et de faux docteurs ont troublé Éphèse. Quels repères Paul donne-t-il pour reconnaître un enseignement sûr ?\n<corrige><p>Il renvoie d'abord à l'origine : les traditions apprises des Apôtres, de vive voix ou par lettre, et le dépôt confié à Timothée. Il demande ensuite de regarder le fruit : l'amour sincère, et non les disputes. Il s'appuie sur l'Écriture inspirée, reçue de témoins sûrs. Enfin, il établit des responsables chargés de garder cet enseignement.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe. Il redit l'exercice 3 de la leçon 4 (le fruit), l'exercice 2 de la leçon 6 (les témoins et l'Écriture) et le « À retenir » de la leçon 3. Les deux autres exercices de bilan suffisent à relier les lettres.",
+  "source": "Leçons 3, 4 et 6",
   "gravite": "léger"
  },
  {
