@@ -150,3 +150,4 @@ posé : 82-les-vertus-cardinales-et-leurs-annexes
 posé : 79-l-acte-moral
 posé : 83-le-peche
 posé : 82-les-vertus-theologales
+posé : 92-les-grands-textes-de-la-doctrine-sociale
