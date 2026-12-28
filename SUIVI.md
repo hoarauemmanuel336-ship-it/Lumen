@@ -8,7 +8,6 @@ posé : 12-interpreter-l-ecriture
 posé : 13-des-deux-royaumes-au-temps-de-jesus
 FINI : 14-de-l-exode-au-deuteronome
 posé : 17-daniel
-posé : 20-l-apocalypse
 FINI : 14-la-genese
 posé : 17-le-prophetisme
 NOTES à appliquer : Hébreux, mot clé « Révélation publique » → « Ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. » ; Jérémie (cours 17/5) « Dieu écrira sa loi » → « sa Loi ».
@@ -36,3 +35,4 @@ posé : 17-ceux-d-apres-l-exil
 posé : 17-jeremie-les-lamentations-et-baruch
 posé : 20-hebreux
 posé : 19-les-thessaloniciens-et-les-pastorales
+FINI : 20-l-apocalypse
