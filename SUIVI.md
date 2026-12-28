@@ -35,6 +35,6 @@ FINI : 20-l-apocalypse
 FINI : 17-ezechiel
 FINI : 17-le-prophetisme
 FINI : 17-daniel
-FINI : 12-interpreter-l-ecriture
 posé : 17-isaie
 posé : 17-les-petits-prophetes-du-temps-assyrien
+FINI : 12-interpreter-l-ecriture
