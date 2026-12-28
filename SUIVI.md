@@ -129,3 +129,4 @@ FINI : 63-les-signes-de-la-celebration
 FINI : 64-la-messe
 FINI : 65-l-annee-liturgique
 posé : 66-les-rites-les-sacramentaux-et-la-piete
+posé : 67-les-sacrements-en-general
