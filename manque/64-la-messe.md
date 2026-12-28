@@ -13,3 +13,13 @@ La paire couvre dix cours ; l'initiation les tenait en cinq leçons. Plan retenu
 | 7 Ceux qui célèbrent | l1, partie 4 | évêque, prêtre, concélébration, diacre, lecteur et acolyte, femmes, ministre extraordinaire, participation, messe sans peuple | 9 |
 | 8 Vingt siècles de messe | l5, partie 1 | du repas de Corinthe à l'assemblée du dimanche, la Didachè, le latin, les Francs, la messe basse, l'élévation, Trente, Vatican II | 1 |
 | 9 Les deux missels | l5, parties 2 et 3 | l'offertoire, l'orientation, le calendrier, les objections une à une, les raisons de Benoît XVI et de François | 10 |
+
+## Le lecteur : questions qui restaient sans réponse
+Pourquoi « et avec votre esprit » ? Pourquoi pas d'« Amen » après le Notre Père ? Que faire quand on ne supporte pas le gluten ? À quoi sert de faire dire une messe pour un défunt ? Pourquoi une femme peut-elle être acolyte et non prêtre ? Pourquoi un laïc savant ne fait-il pas l'homélie ? La messe a-t-elle toujours été en latin ? Le prêtre « tournait-il le dos » aux gens ? Toutes sont traitées.
+
+## Laissé volontairement aux cours
+- L'histoire détaillée du mot « messe » et ses premiers témoins (1.1), les débats sur la Didachè et la Tradition apostolique (1.5, 1.7), la messe papale et l'Hadrianum (1.9) : affaire de spécialistes, l'enchaînement des causes suffit.
+- Les règles pratiques du chant d'entrée, des annonces, de l'encensement et de la concélébration (2.2, 4.7, 8.2, 9.4) : elles servent à ceux qui préparent la messe.
+- Le Canon romain prière par prière et ses listes de saints (6.3 à 6.5), les prières pour la réconciliation et pour les enfants (6.9, 6.10), l'anaphore d'Addaï et Mari (6.12) : le tableau des quatre prières suffit à la porte d'entrée.
+- La bénédiction solennelle, la prière sur le peuple, la bénédiction de l'évêque (8.5 à 8.7) : cas particuliers.
+- Le calendrier de 1962 en détail (10.7), les textes d'application de 2021 à 2023, la levée des excommunications en 2009 et les suites des sacres de 2026 (10.9, 10.11) : une phrase ou un repère suffit.
