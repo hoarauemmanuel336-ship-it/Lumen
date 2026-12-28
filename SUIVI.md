@@ -39,7 +39,6 @@ FINI : 13-des-deux-royaumes-au-temps-de-jesus
 NOTE : cours 19/2 leçon 6 « près de dix ans » en Syrie et à Tarse -> les dates du cours (37 à 45) font environ huit ans : à corriger dans le cours.
 NOTE : les deux Cyrille docteurs en 1882 (bref du 28 juillet 1882) : diagramme 24-athanase… dit deux fois 1883, à corriger.
 NOTE : diagramme 23 : la partie Hippolyte est dans 23-apologistes, l'abrégé la traite dans 23-afrique (à signaler à Emmanuel).
-posé : 01-la-revelation
 posé : 02-la-transmission-de-la-revelation
 posé : 03-l-autorite-de-l-enseignement
 posé : 04-la-foi
@@ -72,3 +71,4 @@ FINI : 19-la-theologie-de-paul
 FINI : 21-le-dessein-de-dieu
 FINI : 21-la-parole-et-l-unite-des-deux-testaments
 FINI : 21-le-culte
+FINI : 01-la-revelation
