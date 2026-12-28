@@ -39,7 +39,6 @@ FINI : 13-des-deux-royaumes-au-temps-de-jesus
 NOTE : cours 19/2 leçon 6 « près de dix ans » en Syrie et à Tarse -> les dates du cours (37 à 45) font environ huit ans : à corriger dans le cours.
 NOTE : les deux Cyrille docteurs en 1882 (bref du 28 juillet 1882) : diagramme 24-athanase… dit deux fois 1883, à corriger.
 NOTE : diagramme 23 : la partie Hippolyte est dans 23-apologistes, l'abrégé la traite dans 23-afrique (à signaler à Emmanuel).
-posé : 07-l-etre-et-ses-principes
 posé : 08-la-personne-humaine
 posé : 09-dieu-connu-par-la-raison
 posé : 10-l-antiquite
@@ -72,3 +71,4 @@ FINI : 04-la-foi
 FINI : 05-les-symboles-de-foi
 FINI : 06-la-connaissance
 FINI : 06-la-logique
+FINI : 07-l-etre-et-ses-principes
