@@ -109,7 +109,7 @@ Au printemps 385, semble-t-il, elle traverse la mer à son tour. En route, une t
 
 Elle retrouve son fils à Milan, où il occupe un poste en vue. Il lui annonce qu'il n'est plus manichéen, et qu'il n'est pas chrétien pour autant. Elle ne saute pas de joie, comme si elle s'y attendait. Le reste lui est promis. Elle lui répond, « le cœur plein de confiance », qu'elle croit dans le Christ qu'avant de quitter cette vie, elle le verra catholique et fidèle.
 
-Augustin pense à une page de l'Évangile. À l'entrée d'une petite ville nommée Naïn, Jésus croise un enterrement. Une veuve suit le corps de son fils unique. *« En voyant la mère, le Seigneur fut saisi de compassion pour elle et lui dit : “Ne pleure pas.” »* **Luc 7:13** Il touche le brancard, ordonne au mort de se lever, et le rend à sa mère. Monique, écrit Augustin, le portait ainsi sur le brancard de sa pensée, en attendant que le Christ dise à son fils : « Jeune homme, je te le dis, lève-toi. »
+Augustin pense à une page de l'Évangile. À l'entrée d'une petite ville nommée Naïm, Jésus croise un enterrement. Une veuve suit le corps de son fils unique. *« En voyant la mère, le Seigneur fut saisi de compassion pour elle et lui dit : “Ne pleure pas.” »* **Luc 7:13** Il touche le brancard, ordonne au mort de se lever, et le rend à sa mère. Monique, écrit Augustin, le portait ainsi sur le brancard de sa pensée, en attendant que le Christ dise à son fils : « Jeune homme, je te le dis, lève-toi. »
 
 ### Le panier de la visiteuse
 

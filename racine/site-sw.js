@@ -53,7 +53,7 @@ function genre(url, req) {
     /* le parcours d'Étude se garde comme une page : hors ligne, il se
        rouvre, et avec lui les cours déjà gardés sur l'appareil (les cours
        eux-mêmes, venus du coffre, se gardent dans pages/etude.js). Les
-       diagrammes et les abrégés des vues d'ensemble (/parcours/diagrammes/,
+       diagrammes et les initiations des vues d'ensemble (/parcours/diagrammes/,
        /parcours/abreges/) se gardent
        aussi comme une page : le réseau d'abord, donc toujours la dernière
        version envoyée au coffre, et hors ligne celle déjà ouverte. Les

@@ -397,7 +397,7 @@ export default async (req, context) => {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/diagrammes/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'diagrammes/');
   }
-  /* les abrégés des vues d'ensemble d'Étude (abreges/ du coffre) */
+  /* les initiations des vues d'ensemble d'Étude (abreges/ du coffre) */
   if (url.pathname.startsWith('/parcours/abreges/')) {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/abreges/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'abreges/');
@@ -413,7 +413,7 @@ export default async (req, context) => {
   /* les anciens fichiers du coffre (pages, copies et médias des anciennes
      ressources et des anciens articles) sont à Emmanuel seul : la page les
      demande avec son jeton de connexion, que Google vérifie ; les cours,
-     les abrégés, les diagrammes et les vidéos, eux, sont ouverts à tous. */
+     les initiations, les diagrammes et les vidéos, eux, sont ouverts à tous. */
   const u = await quiEst((req.headers.get('authorization') || '').replace(/^Bearer\s+/i, ''));
   if (!u || u.email !== PROPRIETAIRE || !u.verifie) return new Response('Accès réservé.', { status: 403, headers: { 'cache-control': 'no-store' } });
   return sert(req, cle);

@@ -1008,7 +1008,7 @@ function teinteV(c){var h=String(c||'#e6d0a0').replace('#',''),n=parseInt(h,16);
 function faitesV(t){return t.p.filter(function(p){return p.ab||p.dg||p.v||p.a;}).length;}
 /* ── L'ÉTIQUETTE D'UN BLOC DES VUES ──
    Elle dit, pour tous les états possibles, où en sont les quatre sortes de
-   vues du bloc : les diagrammes, les abrégés, les vidéos et les audios (Emmanuel :
+   vues du bloc : les diagrammes, les initiations, les vidéos et les audios (Emmanuel :
    « prévoir les choses qui peuvent se passer, en cours, à venir, vraiment
    pour tous les états possibles, audio et vidéo »). Une sorte est faite
    pour un thème quand chacune de ses paires l'a ; pour le bloc, elle est
@@ -1028,10 +1028,10 @@ var IC_ABR_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke
 var IC_AUD_P='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5v-3a8 8 0 0 1 16 0v3"/><rect x="3.5" y="14" width="4" height="6.5" rx="1.4"/><rect x="16.5" y="14" width="4" height="6.5" rx="1.4"/></svg>';
 function etatSorte(b,k){var L=b.th.length,pl=b.th.filter(function(t){return t.p.length&&t.p.every(function(p){return p[k];});}).length,
 un=b.th.some(function(t){return t.p.some(function(p){return p[k];});});return {e:pl===L?'fait':un?'cours':'avenir',n:pl,L:L};}
-function etiquetteV(b){var S=[['dg','Diagrammes',''],['ab','Abrégés',IC_ABR_P],['a','Audios',IC_AUD_P],['v','Vidéos',IC_CAM_P]].map(function(x){var e=etatSorte(b,x[0]);e.nom=x[1];e.ic=x[2];return e;});
+function etiquetteV(b){var S=[['dg','Diagrammes',''],['ab','Initiations',IC_ABR_P],['a','Audios',IC_AUD_P],['v','Vidéos',IC_CAM_P]].map(function(x){var e=etatSorte(b,x[0]);e.nom=x[1];e.ic=x[2];return e;});
 if(S.every(function(e){return e.e==='fait';}))return '<span class="lv-be ok">Disponible</span>';
 if(S.every(function(e){return e.e==='avenir';}))return '<span class="lv-be avenir">À venir</span>';
-var dit=S.slice(1).map(function(e){return e.nom+(e.e==='fait'?' : faits':e.e==='avenir'?' : à venir':' : '+e.n+' thème'+(e.n>1?'s':'')+' sur '+e.L);}).join(', ');
+var dit=S.slice(1).map(function(e){return e.nom+(e.e==='fait'?(/^(I|V)/.test(e.nom)?' : faites':' : faits'):e.e==='avenir'?' : à venir':' : '+e.n+' thème'+(e.n>1?'s':'')+' sur '+e.L);}).join(', ');
 return '<span class="lv-bk" role="img" aria-label="'+escV(dit)+'" title="'+escV(dit)+'">'
 +S.slice(1).map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='cours'?'<b>'+e.n+'/'+e.L+'</b>':'')+'</span>';}).join('')+'</span>';}
 /* Chaque thème porte aussi ses repères, les mêmes que ceux du bloc
@@ -1042,8 +1042,8 @@ return '<span class="lv-bk" role="img" aria-label="'+escV(dit)+'" title="'+escV(
    fait, éteint pour ce qui est à venir ; un thème de plusieurs vues dont
    une partie seulement est faite montre le nombre de vues faites. */
 function reperesTheme(t){var P=t.p.length;if(!P)return '';
-var S=[['dg','Diagramme',''],['ab','Abrégé',IC_ABR_P],['a','Audio',IC_AUD_P],['v','Vidéo',IC_CAM_P]].map(function(x){var n=t.p.filter(function(p){return p[x[0]];}).length;return {e:n===P?'fait':n?'cours':'avenir',n:n,P:P,nom:x[1],ic:x[2]};});
-var dit=S.slice(1).map(function(e){return e.nom+(e.e==='fait'?' : fait':e.e==='avenir'?' : à venir':' : '+e.n+' vue'+(e.n>1?'s':'')+' sur '+e.P);}).join(', ');
+var S=[['dg','Diagramme',''],['ab','Initiation',IC_ABR_P],['a','Audio',IC_AUD_P],['v','Vidéo',IC_CAM_P]].map(function(x){var n=t.p.filter(function(p){return p[x[0]];}).length;return {e:n===P?'fait':n?'cours':'avenir',n:n,P:P,nom:x[1],ic:x[2]};});
+var dit=S.slice(1).map(function(e){return e.nom+(e.e==='fait'?(/^(I|V)/.test(e.nom)?' : faite':' : fait'):e.e==='avenir'?' : à venir':' : '+e.n+' vue'+(e.n>1?'s':'')+' sur '+e.P);}).join(', ');
 return '<span class="lv-bk lv-bkt" role="img" aria-label="'+escV(dit)+'" title="'+escV(dit)+'">'+S.slice(1).map(function(e){return '<span class="lv-bki '+e.e+'">'+e.ic+(e.e==='cours'?'<b>'+e.n+'/'+e.P+'</b>':'')+'</span>';}).join('')+'</span>';}
 function construitV(){if(VV)return VV;var W=document.querySelector('#w'),O=W&&W.querySelector('.lv-ong');if(!O)return null;
 var h='';VUES.forEach(function(b,i){var L=b.th.length,et=etiquetteV(b);
@@ -1416,7 +1416,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   }
   /* « #v » : le parcours sur l'onglet des vues d'ensemble ; « #vt/NN » : la
      page des vues du thème NN ; « #d/fichier » : un diagramme ; « #vi/fichier » :
-     une vidéo ; « #au/fichier » : un audio ; « #ab/fichier » : un abrégé */
+     une vidéo ; « #au/fichier » : un audio ; « #ab/fichier » : une initiation */
   const vuesDuLien=()=>location.hash==='#v';
   /* ── LES ESSAIS ──
      Un troisième onglet, « Essais » (choix d'Emmanuel : un onglet, à côté de
@@ -1464,7 +1464,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if(!m)return '';
     try{const n=decodeURIComponent(m[1]);return /^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.mp3$/.test(n)?n:'';}catch(_){return '';}
   }
-  /* « #ab/fichier » : l'abrégé d'une paire (voir LES ABRÉGÉS) */
+  /* « #ab/fichier » : l'initiation d'une paire (voir LES INITIATIONS) */
   function abregeDuLien(){
     const m=/^#ab\/(.+)$/.exec(location.hash||'');
     if(!m)return '';
@@ -2037,7 +2037,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
          la couleur de chaque leçon, puisque les cours sont en crème (voir
          LES COURS EN NOIR ET CRÈME) */
       /* un cours assemblé par le moteur récent de la skill cours-html (les
-         abrégés, par exemple) porte déjà, à la fin de son script, le même
+         initiations, par exemple) porte déjà, à la fin de son script, le même
          sommaire qui se replie, la même arrivée sur un bloc et la même barre
          qui se range que ceux qu'Étude ajoute ici. Les deux répondraient au
          même toucher (un chevron se déplierait et se replierait aussitôt) :
@@ -2478,19 +2478,21 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     history.pushState(pas('diagramme'),'','#d/'+encodeURIComponent(f));
     montre();
   }
-  /* ── LES ABRÉGÉS ──
-     Chaque paire peut avoir son abrégé : un cours court, au format des
-     cours, qui donne l'essentiel de tous les cours de la paire (Emmanuel :
-     « une version “abrégé” des cours, qui reprend les paires
-     diagramme/vidéo » ; documentation/abreges.md). Il s'ouvre comme un
-     cours, avec la même présentation, sa page, sa place et ses « Je
-     sais… » gardés sous son propre nom (« ab_<fichier> »), à part du cours
-     de base, dont il porte souvent le nom de fichier. Il n'a qu'un cours,
-     sans morceaux ni leçon d'arrivée à part, ne compte pas dans l'état des
-     sujets, et devient la dernière vue ouverte (« Reprendre » des vues
-     d'ensemble). Ouvert pour la première fois, il commence à sa leçon 1,
-     comme un cours ; si la place d'un autre appareil arrive ensuite du
-     compte, il se rouvre à cette place. */
+  /* ── LES INITIATIONS ──
+     Chaque paire peut avoir son initiation (nom choisi par Emmanuel) : un
+     cours d'entrée, au format des cours, qui donne l'essentiel de tous les
+     cours de la paire à quelqu'un qui découvre le sujet
+     (documentation/abreges.md). Le code, l'adresse « #ab/ » et le dossier du
+     coffre gardent le premier nom, « abrégé », pour que les liens et la
+     place des lecteurs restent bons. Elle s'ouvre comme un cours, avec la
+     même présentation, sa page, sa place et ses « Je sais… » gardés sous son
+     propre nom (« ab_<fichier> »), à part du cours de base, dont elle porte
+     souvent le nom de fichier. Elle n'a qu'un cours, sans morceaux ni leçon
+     d'arrivée à part, ne compte pas dans l'état des sujets, et devient la
+     dernière vue ouverte (« Reprendre » des vues d'ensemble). Ouverte pour la
+     première fois, elle commence à sa leçon 1, comme un cours ; si la place
+     d'un autre appareil arrive ensuite du compte, elle se rouvre à cette
+     place. */
   function ouvreAbrege(f){
     if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(f))return;
     history.pushState(pas('abrege'),'','#ab/'+encodeURIComponent(f));
@@ -3337,7 +3339,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     try{o.f.contentWindow.postMessage({lvMode:vuesDuLien()?'vues':essaisDuLien()?'essais':'cours'},'*');}catch(_){}
   }
   /* la page des vues d'un thème : ses vues, et pour chacune le choix de
-     l'abrégé, du diagramme, de la vidéo ou de l'audio ; ce qui n'est pas
+     l'initiation, du diagramme, de la vidéo ou de l'audio ; ce qui n'est pas
      encore fait reste éteint, avec « à venir », l'audio comme le reste, pour
      que chaque vue montre ses quatre boutons quel que soit son état.
      Elle garde la couleur d'accent du site, la crème, pour les numéros des
@@ -3369,7 +3371,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     d.innerHTML='<div class="et-choix-in"><div class="et-ban"><i class="et-bc tl"></i><i class="et-bc tr"></i><i class="et-bc bl"></i><i class="et-bc br"></i>'
       +'<h2 class="et-choix-t">'+esc(t.titre)+'</h2>'+(t.d?'<p class="et-ban-d">'+esc(t.d)+'</p>':'')+'</div>'
       +'<ol class="et-vpl">'+t.paires.map((p,i)=>'<li class="et-vp'+(p.abrege||p.diagramme||p.video||p.audio?'':' avenir')+'"><div class="et-vp-x"><span class="et-vp-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-vp-tx"><span class="et-vp-n">'+esc(p.titre)+'</span>'+(p.desc?'<span class="et-vp-d">'+esc(p.desc)+'</span>':'')+'</span></div>'
-        +'<div class="et-vp-bs">'+bouton(p.abrege,'Abrégé',ICONE_ABREGE,'data-ab')+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+bouton(p.audio?p.audio.fichier:'','Audio',ICONE_CASQUE,'data-a')+'</div></li>').join('')
+        +'<div class="et-vp-bs">'+bouton(p.abrege,'Initiation',ICONE_ABREGE,'data-ab')+bouton(p.diagramme,'Diagramme',ICONE_DIAGRAMME,'data-d')+bouton(p.video,'Vidéo',ICONE_CAMERA,'data-v')+bouton(p.audio?p.audio.fichier:'','Audio',ICONE_CASQUE,'data-a')+'</div></li>').join('')
       +'</ol></div>';
     /* le texte de ses audios se demande d'avance (environ 40 Ko chacun), sauf
        pour qui économise ses données */

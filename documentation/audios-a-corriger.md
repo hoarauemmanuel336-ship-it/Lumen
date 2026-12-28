@@ -1,12 +1,12 @@
 # Corrections des audios d'Étude à faire
 
-La relecture des cours, terminée le 26 décembre 2026, a relevé 52 phrases à reprendre dans les audios des vues d'ensemble ; deux autres viennent des audios des thèmes 11 et 12, comparés le même jour aux cours corrigés, et quatre de l'audio « La conquête et les Juges », relu avec son abrégé le 28 décembre, et soixante-quatre autres ont été relevées en écrivant et en relisant tous les abrégés. Elles attendent qu'Emmanuel décide de s'occuper des voix : rien ne se génère dans ElevenLabs avant son accord.
+La relecture des cours, terminée le 26 décembre 2026, a relevé 52 phrases à reprendre dans les audios des vues d'ensemble ; deux autres viennent des audios des thèmes 11 et 12, comparés le même jour aux cours corrigés, et quatre de l'audio « La conquête et les Juges », relu avec son initiation le 28 décembre, et soixante-quatre autres ont été relevées en écrivant et en relisant toutes les initiations, et une dernière le 28 décembre au soir. Elles attendent qu'Emmanuel décide de s'occuper des voix : rien ne se génère dans ElevenLabs avant son accord.
 
 Chaque phrase « Aujourd'hui » se trouve telle quelle dans `contenu/audios-textes/`. Une phrase de la première liste se corrige dans le texte **et** dans la voix (`documentation/diagrammes-videos.md`, « Un passage régénéré ») ; une phrase de la seconde se dit pareil et ne se corrige que dans le texte affiché. Une ligne se coche quand le texte et, s'il le faut, la voix sont en ligne ; le fichier disparaît quand tout est coché.
 
 Au même moment, les textes des audios s'accordent à la règle de `documentation/cours.md`, « Les mots écrits comme dans la Chérubin » (l'Alliance, la Loi, les Apôtres) : la voix n'y change rien.
 
-## À corriger dans le texte et dans la voix (67)
+## À corriger dans le texte et dans la voix (68)
 
 ### `15-la-conquete-et-les-juges.txt`
 
@@ -245,7 +245,7 @@ Au même moment, les textes des audios s'accordent à la règle de `documentatio
 
 - [ ] Aujourd'hui : et les deux personnes sont libres de se marier.
   - Corrigé : et les deux personnes sont, en règle générale, libres de se marier.
-  - Raison : Le tribunal peut poser une interdiction particulière ; l’abrégé et le cours gardent la réserve.
+  - Raison : Le tribunal peut poser une interdiction particulière ; l’initiation et le cours gardent la réserve.
 
 ### `81-la-conscience.txt`
 
@@ -298,6 +298,10 @@ Au même moment, les textes des audios s'accordent à la règle de `documentatio
   - Raison : Les anges aussi se portent d’eux-mêmes vers leur fin.
 
 ### `106-la-synthese.txt`
+
+- [ ] Aujourd'hui : a défini que le Fils est engendré, non pas créé, de même nature que le Père ;
+  - Corrigé : a défini que le Fils est engendré, non pas créé, consubstantiel au Père ;
+  - Raison : « De même nature » est trop faible : deux hommes sont de même nature sans être un seul être. Le Credo dit aujourd’hui « consubstantiel », et les cours le traduisent par « de même substance ».
 
 - [ ] Aujourd'hui : Saint Paul l’accompagne toujours de deux verbes inséparables
   - Corrigé : Saint Paul l’accompagne de deux verbes inséparables
