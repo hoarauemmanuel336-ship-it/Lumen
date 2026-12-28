@@ -1,0 +1,227 @@
+[
+ {
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, objectif et autoévaluation",
+  "avant": "pourquoi des divergences de détail sont la marque de témoins indépendants.",
+  "apres": "pourquoi des divergences de détail parlent pour la sincérité des témoins.",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, titre de partie",
+  "avant": "Des témoins indépendants ne parlent jamais d’une seule voix",
+  "apres": "Des témoins sincères ne parlent jamais d'une seule voix",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, Des témoins sincères",
+  "avant": "Les Évangiles présentent exactement ce profil.",
+  "apres": "Les Évangiles présentent un profil semblable.",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants. « Exactement » contredit la réserve ajoutée deux paragraphes plus bas.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, vérification et essentiel",
+  "avant": "Des témoins indépendants et sincères s’accordent sur l’essentiel et divergent sur les détails",
+  "apres": "Des témoins sincères s'accordent sur l'essentiel et divergent sur les détails",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 11, corrigé",
+  "avant": "des témoins indépendants divergent sur les détails et s’accordent sur l’essentiel",
+  "apres": "des témoins sincères divergent sur les détails et s'accordent sur l'essentiel",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "diagramme:102-l-apologetique",
+  "ou": "carte « Les contradictions entre les Évangiles », sous-titre",
+  "avant": "Des témoins indépendants s’accordent sur l’essentiel et divergent sur les détails.",
+  "apres": "Des témoins sincères s'accordent sur l'essentiel et divergent sur les détails.",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 11, leçon 3, corrigé sur les quatre Évangiles",
+  "avant": "Or plusieurs témoins indépendants qui racontent le même événement",
+  "apres": "Or plusieurs témoins qui racontent le même événement",
+  "raison": "Même affirmation sans réserve sur les quatre Évangiles, corrigée dans le thème 102.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 3, leçon 8",
+  "avant": "signé à Abou Dabi le 4 février 2019",
+  "apres": "signé à Abou Dhabi le 4 février 2019",
+  "raison": "Graphie retenue dans le thème 104 et presque partout ailleurs.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:93",
+  "ou": "cours 8, leçon 7",
+  "avant": "lue dans toutes les églises d’Allemagne, dénonce",
+  "apres": "lue dans presque toutes les églises catholiques d'Allemagne, dénonce",
+  "raison": "Même erreur que dans les thèmes 92 et 33, restée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:93",
+  "ou": "cours 4, leçon 9, L'essentiel",
+  "avant": "est morte à Auschwitz, victime de cette idole.</li>",
+  "apres": "est morte à Auschwitz, victime de l'idole de la race.</li>",
+  "raison": "La correction précédente a retiré « l'idole de la race » du début de la phrase : « cette idole » ne renvoyait plus à rien.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 16, leçon 1, question d'ouverture",
+  "avant": "sans un disciple et presque sans baptême : sa vie est-elle un échec ?",
+  "apres": "sans un disciple, après n'avoir baptisé presque personne : sa vie est-elle un échec ?",
+  "raison": "« Presque sans baptême » se lit comme s'il s'agissait de son propre baptême.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 6, leçon 14, À retenir",
+  "avant": "que nous ayons tout par Marie, qui l’a donné au monde et qui prie pour nous.",
+  "apres": "que nous ayons tout par Marie, qui a mis le Christ au monde et qui prie pour nous.",
+  "raison": "« L'a donné » semblait renvoyer à « tout ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 8, leçon 8, corrigé « Prophétesses et obéissantes »",
+  "avant": "Marguerite Porete, au contraire, décrit une âme qui n’aurait plus besoin",
+  "apres": "Marguerite Porete, au contraire, telle que ses juges l'ont comprise, décrit une âme qui n'aurait plus besoin",
+  "raison": "Même nuance que dans la leçon 3 du même cours : cette lecture est discutée.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:98",
+  "ou": "cours 2, leçon 1, titre de la Didachè",
+  "avant": "aux nations par les douze apôtres</i>",
+  "apres": "aux nations par les douze Apôtres</i>",
+  "raison": "Même règle que dans le thème 94 : majuscule aux Apôtres.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:98",
+  "ou": "cours 2, leçon 1, définition",
+  "avant": "« Enseignement des douze apôtres »",
+  "apres": "« Enseignement des douze Apôtres »",
+  "raison": "Même règle.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:98",
+  "ou": "cours 12, leçon 11, corrigé sur 1988",
+  "avant": "aux consécrateurs et aux consacrés ;",
+  "apres": "à Mgr Lefebvre et aux quatre évêques consacrés ;",
+  "raison": "Accord avec le cours 9, leçon 2, corrigé, et le cours 13 : l'évêque assistant a été visé au titre du schisme, et non de la consécration sans mandat.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:100",
+  "ou": "cours 7, leçon 11, L'essentiel",
+  "avant": "secret sur la relation et parole au nom de Dieu en sont les signes.</li>",
+  "apres": "secret sur la relation et parole au nom de Dieu en sont les signes, et un geste qui franchit les limites du corps suffit à lui seul pour partir et alerter.</li>",
+  "raison": "La correction de la leçon n'était pas passée dans la phrase à apprendre, qui omettait ce signe.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 12, corrigé",
+  "avant": "vingt et un martyrs coptes ont été inscrits au Martyrologe romain en 2023",
+  "apres": "les vingt et un martyrs de Libye, vingt coptes et un Ghanéen, ont été inscrits au Martyrologe romain en 2023",
+  "raison": "L'un des vingt et un n'était pas copte ; endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:104",
+  "ou": "cours 5, leçon 2, « La vie sur l'habitation »",
+  "avant": "Le contrat durait d’ordinaire cinq ans, puis trois ans après les réformes de 1881. Il prévoyait",
+  "apres": "Le contrat durait d'ordinaire cinq ans ; après les réformes de 1881, il fut ramené à trois ans. Il prévoyait",
+  "raison": "La phrase corrigée pouvait se lire « trois ans après les réformes de 1881 ».",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 4, leçon 1, corrigé",
+  "avant": "étaient représentés et dont les évêques grecs ont signé le décret, a déclaré",
+  "apres": "étaient représentés et dont presque tous les évêques grecs présents ont signé le décret, a déclaré",
+  "raison": "Marc d'Éphèse a refusé ; endroit oublié dans la même leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 16, leçon 8, exercice « Trois temps », corrigé b",
+  "avant": "Concession : c’est vrai ; beaucoup d’engagés et de leurs descendants ont été pressés ou contraints de recevoir le baptême,",
+  "apres": "Concession : beaucoup d'engagés et de leurs descendants ont été pressés, parfois contraints, de recevoir le baptême,",
+  "raison": "Le tableau de la même leçon a été corrigé, non ce corrigé, qui accordait encore que tous ces baptêmes avaient été forcés.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 9, leçon 9, encadré après l'enquête de Nolen",
+  "avant": "Elles montrent aussi qu’on n’arrête jamais un traitement sur la foi d’une annonce de guérison, sans l’avis de son médecin. Et elles montrent qu’un témoignage sur une estrade ne suffit pas à établir un miracle : la charge de la preuve revient à celui qui l’affirme.",
+  "apres": "Elles montrent seulement qu'un témoignage sur une estrade ne suffit pas à établir un miracle : la charge de la preuve revient à celui qui l'affirme. Et personne ne doit arrêter un traitement sur la foi d'une annonce de guérison, sans l'avis de son médecin.",
+  "raison": "Le conseil, juste, coupait le raisonnement en deux et répétait « elles montrent ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "diagramme:105-face-a-l-atheisme",
+  "ou": "« Marie »",
+  "avant": "Jackson y a lui-même renoncé plus tard.",
+  "apres": "Jackson a lui-même renoncé plus tard à cet argument.",
+  "raison": "« Y » ne renvoyait à aucun mot de la phrase.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:94",
+  "ou": "cours 1, leçon 17, Récits d'un pèlerin russe",
+  "avant": "ayant entendu à l’église la parole « Priez sans cesse »",
+  "apres": "ayant entendu à l'église la parole « Priez sans relâche »",
+  "raison": "Mot d'une autre traduction donné comme parole de l'Écriture ; la Chérubin dit « Priez sans relâche » (1 Thessaloniciens 5:17), comme le diagramme 97 corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:94",
+  "ou": "cours 7, leçon 13, Récits d'un pèlerin russe",
+  "avant": "ayant entendu le verset « Priez sans cesse »",
+  "apres": "ayant entendu le verset « Priez sans relâche »",
+  "raison": "Mot d'une autre traduction donné comme parole de l'Écriture ; la Chérubin dit « Priez sans relâche » (1 Thessaloniciens 5:17), comme le diagramme 97 corrigé.",
+  "gravite": "léger",
+  "n": 1
+ }
+]

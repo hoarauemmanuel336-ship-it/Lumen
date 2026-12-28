@@ -1,0 +1,195 @@
+[
+ {
+  "cible": "cours:13",
+  "ou": "cours 9, leçon 7, corrigé sur la liste de Mattathias",
+  "avant": "rejoint d'ailleurs le livre de Daniel, écrit pour soutenir les fidèles dans la même crise.",
+  "apres": "rejoint d'ailleurs le livre de Daniel, qui a sans doute reçu sa forme définitive dans la même crise, pour soutenir les fidèles.",
+  "raison": "La date de Daniel, nuancée dans le texte de la leçon, restait donnée pour certaine dans ce corrigé.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:13",
+  "ou": "cours 5, leçon 3, corrigé sur Saül et David",
+  "avant": "mais en s'expliquant par sa peur du peuple.",
+  "apres": "mais en expliquant sa faute par la peur du peuple.",
+  "raison": "Retouche de langue de la correction posée : on ne « s'explique » pas par une peur.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:13",
+  "ou": "cours 5, leçon 8, texte et énoncé (révolte de Shéba)",
+  "avant": "l'Alliance d'Hébron",
+  "apres": "l'alliance d'Hébron",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 12, description",
+  "avant": "l'Alliance devant le Seigneur, la fidélité jusque dans la descendance",
+  "apres": "l'alliance devant le Seigneur, la fidélité jusque dans la descendance",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 15, objectif",
+  "avant": "le sens de l'Alliance conclue à Hébron",
+  "apres": "le sens de l'alliance conclue à Hébron",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 15, exercice « Un roi par alliance »",
+  "avant": "le sens de l'Alliance que David conclut avec les anciens",
+  "apres": "le sens de l'alliance que David conclut avec les anciens",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 15, autoévaluation",
+  "avant": "le sens de l'Alliance d'Hébron",
+  "apres": "le sens de l'alliance d'Hébron",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 7, leçon 8, description",
+  "avant": "l'Alliance malheureuse avec Achab",
+  "apres": "l'alliance malheureuse avec Achab",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 12, leçon 11 (l'alliance avec Rome), objectif",
+  "avant": "Juger cette Alliance à la lumière",
+  "apres": "Juger cette alliance à la lumière",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 12, leçon 11 (l'alliance avec Rome), autoévaluation",
+  "avant": "Je sais juger cette Alliance à la lumière",
+  "apres": "Je sais juger cette alliance à la lumière",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 9 (Tobie), leçon 12, description",
+  "avant": "les enseignements de l'ange sur la prière, le jeûne et l'aumône",
+  "apres": "les enseignements de l'ange sur la prière et l'aumône",
+  "raison": "L'ange ne parle pas du jeûne en Tobie 12:8-9, comme la leçon le dit elle-même. Même correction que dans le diagramme.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 1, leçon 3, objectif",
+  "avant": "et ses rapports avec Proverbes 22:17-24:22.",
+  "apres": "et ses rapports avec Proverbes 22:17-23:11.",
+  "raison": "La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 1, leçon 3, à retenir",
+  "avant": "Un passage des Proverbes, du chapitre 22 au chapitre 24, s'inspire de",
+  "apres": "Un passage des Proverbes (22:17-23:11) s'inspire de",
+  "raison": "La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 1, leçon 3, corrigé de « Fiche d'identité »",
+  "avant": "est Proverbes 22:17-24:22, surtout sa première partie : l'invitation",
+  "apres": "est Proverbes 22:17-23:11, la première partie des « paroles des sages » : l'invitation",
+  "raison": "La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 1, leçon 3, autoévaluation",
+  "avant": "ressemble à Proverbes 22:17-24:22 et comment",
+  "apres": "ressemble à Proverbes 22:17-23:11 et comment",
+  "raison": "La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 4, introduction",
+  "avant": "les psaumes des montées, que chantaient les pèlerins en marche vers cette ville",
+  "apres": "les psaumes des montées, que chantaient sans doute les pèlerins en marche vers cette ville",
+  "raison": "La leçon 10 du même cours présente cet usage comme l'explication la plus répandue, non comme un fait. Même nuance qu'au cours 3.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 19, exercice « Prier un psaume qui ne me ressemble pas », énoncé",
+  "avant": "« Ce matin je suis heureux ; je ne peux pas dire honnêtement le Psaume 88",
+  "apres": "« Ce soir je suis heureux ; je ne peux pas dire honnêtement le Psaume 88",
+  "raison": "Le Psaume 88 se dit aux complies du vendredi, comme le dit maintenant l'exemple de la même leçon : l'exercice le plaçait encore au matin.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 19, même exercice, corrigé",
+  "avant": "qui, ce matin même, sont dans la nuit",
+  "apres": "qui, ce soir même, sont dans la nuit",
+  "raison": "Le Psaume 88 se dit aux complies du vendredi, comme le dit maintenant l'exemple de la même leçon : l'exercice le plaçait encore au matin.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:20",
+  "ou": "cours 7, leçon 19, corrigé",
+  "avant": "a pouvoir sur le quart de la terre (6:8), les trompettes le tiers (8:7-12), les coupes le tout (16:3)",
+  "apres": "a pouvoir sur le quart de la terre (6:8), les trompettes frappent le tiers (8:7-12), les coupes le tout (16:3)",
+  "raison": "La correction posée laissait « les trompettes le tiers » sans verbe.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "cours 8, leçon 3, « Une voix du milieu du feu »",
+  "avant": "Ces dix paroles ont ainsi un rang à part dans toute la Loi",
+  "apres": "Ces dix paroles ont un rang à part dans toute la Loi",
+  "raison": "Après l'ajout sur Moïse médiateur, « ainsi » ne se rattache plus à ce qui précède.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "cours 8, leçon 3, L'essentiel",
+  "avant": "Les dix paroles sont adressées directement à tout le peuple, alors que le reste de la Loi passe par Moïse.",
+  "apres": "Dieu fait entendre les dix paroles à tout le peuple, alors que le reste de la Loi passe par Moïse.",
+  "raison": "« Directement » efface la nuance que la leçon donne maintenant avec Deutéronome 5:5 ; même formule que dans le diagramme corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "cours 3, leçon 13, sur Loisy",
+  "avant": "a été rejetée par le magistère dans le décret",
+  "apres": "a été rejetée par le Magistère dans le décret",
+  "raison": "Même majuscule que dans le cours 8 corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "cours 3, leçon 14, sur autobasileia",
+  "avant": "plus de dix-sept siècles plus tard par le magistère",
+  "apres": "plus de dix-sept siècles plus tard par le Magistère",
+  "raison": "Même majuscule que dans le cours 8 corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "cours 2, leçon 5",
+  "avant": "conduira un nouvel exode",
+  "apres": "conduira un nouvel Exode",
+  "raison": "Seul endroit du thème avec la minuscule ; le thème 20 vient d'être accordé de la même façon.",
+  "gravite": "léger"
+ }
+]

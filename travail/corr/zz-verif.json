@@ -1,0 +1,92 @@
+[
+ {
+  "cible": "cours:56",
+  "ou": "cours 4, leçon 2, le cas d'Écône",
+  "avant": "et que les problèmes à traiter étaient « de nature essentiellement doctrinale ».</p>",
+  "apres": "et que les problèmes à traiter étaient « de nature essentiellement doctrinale ». Le 1er juillet 2026, deux des quatre évêques de 1988 en ont ordonné quatre autres à Écône, de nouveau sans mandat du pape ; le lendemain, le Dicastère pour la doctrine de la foi a déclaré les six excommuniés pour un acte de nature schismatique (canons 1387 et 1364 § 1). Il tient aussi pour schismatiques les prêtres de la Fraternité et les laïcs qui y adhèrent formellement ; les confessions qu'entendent ces prêtres et les mariages auxquels ils assistent sont invalides. La déclaration <i>Gravis vulneris</i>, approuvée par Léon XIV, l'a confirmé le 1er décembre 2026.</p>",
+  "raison": "Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.",
+  "source": "Vatican News, 2 juillet 2026 (vaticannews.va, « Holy See decrees excommunication ») ; Aleteia, 2 et 6 juillet 2026. Pages lues par un outil qui résume ; le décret lui-même n'a pas été lu",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:56",
+  "ou": "cours 5, leçon 2, encadré Attention",
+  "avant": "Benoît XVI a levé en 2009 l'excommunication des quatre évêques ainsi ordonnés.",
+  "apres": "Benoît XVI a levé en 2009 l'excommunication des quatre évêques ainsi ordonnés. Le 1er juillet 2026, deux d'entre eux ont à leur tour ordonné quatre évêques sans mandat du pape, et le Saint-Siège a déclaré les six excommuniés.",
+  "raison": "Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.",
+  "source": "Vatican News, 2 juillet 2026",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "esclavage",
+  "avant": "En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "apres": "En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "cible": "cours:32",
+  "ou": "esclavage",
+  "avant": "En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "apres": "En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "diagramme:32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme",
+  "ou": "esclavage",
+  "avant": "En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "apres": "En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:101",
+  "ou": "esclavage",
+  "avant": "En 2026, dans l'encyclique <i>Magnifica humanitas</i> (n. 176), Léon XIV a reconnu le long retard de l'Église, Saint-Siège compris, à condamner l'esclavage, et il en a demandé pardon au nom de l'Église.",
+  "apres": "En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "cours:33",
+  "ou": "Fraternité Saint-Pie-X",
+  "avant": "les évêques en cause ont encouru l'excommunication, les fidèles sont avertis que l'adhésion au schisme les exposerait à la même peine, et les facultés accordées depuis 2015 pour les confessions et les mariages ne s'appliquent plus.</p>",
+  "apres": "les évêques en cause ont encouru l'excommunication, et les clercs et les fidèles sont avertis que l'adhésion au schisme les exposerait à la même peine. Une note explicative ajoute que les ministres de la Fraternité sont dans le schisme, et que les confessions qu'ils entendent et les mariages auxquels ils assistent sont invalides. La déclaration <i>Gravis vulneris</i>, approuvée par Léon XIV et publiée le 1er décembre 2026, le confirme : les facultés accordées depuis 2015 ne sont plus en vigueur.</p>",
+  "raison": "Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "diagramme:33-vatican-ii-et-apres",
+  "ou": "Fraternité Saint-Pie-X",
+  "avant": "les évêques en cause ont encouru l'excommunication, et les facultés accordées depuis 2015 pour les confessions et les mariages prennent fin.</p>",
+  "apres": "les évêques en cause ont encouru l'excommunication. Une note jointe déclare invalides les confessions entendues par les prêtres de la Fraternité et les mariages auxquels ils assistent.</p>",
+  "raison": "Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "cible": "diagramme:24-jean-chrysostome-et-cyrille-d-alexandrie",
+  "ou": "frise",
+  "avant": "<div class=\"kx-y\">années 410</div>",
+  "apres": "<div class=\"kx-y\" style=\"white-space:normal\">années 410</div>",
+  "raison": "L'étiquette dépassait sa colonne.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "diagramme:97-le-moyen-age",
+  "ou": "frise",
+  "avant": "<div class=\"fmy-d\" style=\"left:calc(64.24% + 8px)\">1256-1301 ou 1302</div>",
+  "apres": "<div class=\"fmy-d\" style=\"left:calc(64.24% + 8px)\">1256-vers 1302</div>",
+  "raison": "L'étiquette dépassait sur téléphone.",
+  "gravite": "léger",
+  "n": 1
+ }
+]

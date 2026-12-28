@@ -24,7 +24,6 @@ FINI : 18-luc
 FINI : 18-jean
 FINI : 19-la-vie-et-les-voyages-de-paul
 FINI : 19-romains-et-galates
-FINI : 19-les-lettres-de-captivite
 FINI : 20-les-epitres-catholiques
 FINI : 17-jeremie-les-lamentations-et-baruch
 FINI : 17-ceux-du-temps-babylonien
@@ -52,7 +51,6 @@ FINI : 06-la-connaissance
 FINI : 06-la-logique
 FINI : 07-l-etre-et-ses-principes
 FINI : 08-la-personne-humaine
-FINI : 09-dieu-connu-par-la-raison
 FINI : 10-l-antiquite
 FINI : 10-le-moyen-age
 FINI : 22-la-patristique
@@ -81,13 +79,11 @@ FINI : 30-le-renouveau-religieux
 FINI : 30-la-crise
 FINI : 31-les-reformes-protestantes
 FINI : 31-trente-et-la-reforme-catholique
-FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
 FINI : 32-des-lumieres-a-vatican-i
 FINI : 33-de-leon-xiii-a-pie-xii
 À DÉCIDER : sacres de 2026 (Fraternité Saint-Pie-X) : le décret du 2 juillet 2026 va plus loin que nos cours (33/09, 3/02) ; déclaration Gravis vulneris (1er déc. 2026). Adresses dans relecture-33-vatican-ii-et-apres.md.
 NOTE : oracle d'Isaïe « vers 734 » à accorder dans les cours 12 et 60 (« vers 735 »).
 FINI : 19-les-actes
-FINI : 33-vatican-ii-et-apres
 FINI : 34-le-dieu-unique
 FINI : 35-la-trinite-revelee
 FINI : 36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs
@@ -95,7 +91,6 @@ FINI : 36-les-processions-les-relations-et-les-personnes
 FINI : 37-la-trinite-a-l-oeuvre
 FINI : 38-la-creation
 FINI : 39-les-anges-et-les-demons
-FINI : 40-l-homme-image-de-dieu
 FINI : 41-le-peche-originel
 FINI : 42-le-mystere-du-mal
 FINI : 44-l-incarnation
@@ -150,18 +145,10 @@ NOTE 94 : majuscules « Apôtres » à reporter aussi dans contenu/audios/94-la-
 NOTE 98 : ne pas suivre le point 1 de erreurs-98-le-droit (modification du Code bien à l'étude)
 FINI : 97-le-moyen-age
 FINI : 97-de-saint-ignace-au-xxe-siecle
-FINI : 101-la-mission
 FINI : 103-l-oecumenisme
 À DÉCIDER : cours 99/7 leçon 9, phrase « Si un enfant révèle une violence… » (relecture-99, partie 3) ; note « Un chemin d'espérance » (Nostra aetate, 16 sept. 2026) absente des cours 104 ; rapport du 30 sept. 2026 sur le Code
-FINI : 77-la-fin-des-temps
-FINI : 80-la-loi
 FINI : 94-la-priere
 FINI : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
-FINI : 78-la-fin-de-l-homme
-posé : 105-ce-qu-est-la-controverse
-posé : 105-face-aux-orthodoxes
-posé : 105-face-a-l-islam
-posé : 105-face-a-l-hindouisme
 FINI : 76-le-ciel-le-purgatoire-et-l-enfer
 FINI : 79-l-acte-moral
 FINI : 81-la-conscience
@@ -172,7 +159,6 @@ FINI : 92-les-grands-textes-de-la-doctrine-sociale
 FINI : 93-la-famille-le-travail-l-economie-et-les-ideologies
 FINI : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
 FINI : 83-le-peche
-posé : 105-face-aux-protestants
 FINI : 93-la-communaute-politique-la-culture-et-la-paix
 FINI : 95-l-ascese-et-le-combat-spirituel
 FINI : 96-les-etapes-de-la-vie-spirituelle
@@ -183,3 +169,21 @@ FINI : 102-l-apologetique
 FINI : 104-le-dialogue-interreligieux
 FINI : 104-les-temoins-de-jehovah
 FINI : 104-l-hindouisme-reunionnais
+FINI : 105-ce-qu-est-la-controverse
+FINI : 105-face-aux-orthodoxes
+FINI : 105-face-a-l-islam
+FINI : 105-face-a-l-hindouisme
+FINI : 09-dieu-connu-par-la-raison
+FINI : 40-l-homme-image-de-dieu
+FINI : 78-la-fin-de-l-homme
+FINI : 105-face-aux-protestants
+FINI : 105-la-synthese
+FINI : 105-face-a-l-atheisme
+FINI : 101-la-mission
+FINI : 105-face-aux-temoins-de-jehovah
+FINI : 19-les-lettres-de-captivite
+FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
+FINI : 33-vatican-ii-et-apres
+FINI : 77-la-fin-des-temps
+FINI : 80-la-loi
+FINI : 89-les-septieme-et-dixieme-commandements

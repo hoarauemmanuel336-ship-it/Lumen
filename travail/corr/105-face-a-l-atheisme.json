@@ -129,7 +129,7 @@
   "cible": "abrege",
   "ou": "leçon 2, tableau, Big Bang",
   "avant": "en expansion ne peut pas être éternel dans le passé.</td>",
-  "apres": "en expansion ne peut pas être éternel dans le passé. L'un de ses auteurs, Alan Guth, juge pourtant possible un univers éternel d'une autre forme.</td>",
+  "apres": "en expansion ne peut pas être éternel dans le passé. L'un de ses auteurs, Alan Guth, juge toutefois possible un univers éternel d'une autre forme.</td>",
   "raison": "Nuance du cours perdue en abrégeant, et le premier contre-exemple qu'un physicien donnera.",
   "source": "Cours 19, leçon 4, 19.txt l. 350",
   "gravite": "important"
@@ -167,7 +167,7 @@
   "avant": "Les terroristes croyaient devoir tuer ;",
   "apres": "Les terroristes croyaient devoir tuer, ce que la plupart des musulmans rejettent ;",
   "raison": "La leçon part du 11 septembre et conclut qu'une foi se juge à ce qu'elle enseigne : sans un mot, le lecteur en tirerait un jugement sur l'islam entier, et un musulman en serait blessé.",
-  "source": "Cours 20, leçon 1 (« juger toutes les religions par leur forme la plus violente ») ; Nostra aetate 3 pour l'estime due aux musulmans",
+  "source": "Cours 20, leçon 1 (« juger toutes les religions par leur forme la plus violente ») ; cours 104, 104/03.txt l. 366 et 421",
   "gravite": "important"
  },
  {
@@ -183,7 +183,7 @@
   "cible": "abrege",
   "ou": "leçon 5, « Des États sans Dieu », réplique",
   "avant": "C'est vrai en un sens : ne pas croire en Dieu ne commande aucun crime, et la plupart des athées sont étrangers à ces violences ; beaucoup les ont combattues.",
-  "apres": "C'est vrai en un sens : ne pas croire en Dieu ne commande aucun crime, le goût du pouvoir s'en mêlait, comme aux croisades, et la plupart des athées sont étrangers à ces violences ; beaucoup les ont combattues.",
+  "apres": "C'est vrai en un sens. Ne pas croire en Dieu ne commande aucun crime, et le goût du pouvoir s'en mêlait, comme aux croisades. La plupart des athées sont étrangers à ces violences, et beaucoup les ont combattues.",
   "raison": "La partie forte de la réplique (parti, doctrine, culte du chef) n'était pas dite. La même mesure s'applique des deux côtés.",
   "source": "Cours 19, leçon 14, 19.txt l. 1321 et 1392",
   "gravite": "léger"
@@ -223,24 +223,6 @@
   "raison": "Accord avec la correction précédente.",
   "source": "",
   "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 6, exemple de Flew",
-  "avant": "a déclaré en 2004 qu'il croyait à un Dieu créateur. Il disait avoir suivi l'argument où il mène. Il n'est jamais devenu chrétien.",
-  "apres": "a déclaré en 2004 qu'il croyait à un Dieu créateur, sans devenir chrétien.",
-  "raison": "Coupe.",
-  "source": "Cours 20, leçon 13",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 6, exemple de Flew, fin",
-  "avant": "Son nom ne prouve rien. Son chemin montre que la raison peut mener au seuil de la foi, que Dieu seul fait franchir.",
-  "apres": "Son nom ne prouve rien, et l'une de ses raisons était fragile : la science n'explique pas encore l'origine de la vie. Son chemin rappelle que la question reste ouverte.",
-  "raison": "On ne peut pas dire que son nom ne prouve rien et que son chemin « montre » quelque chose. Et la leçon 2 interdit l'argument dont Flew s'est servi : il faut le dire.",
-  "source": "Cours 20, leçon 13, 20.txt l. 1171 ; diagramme (« la plus fragile de ses raisons »)",
-  "gravite": "important"
  },
  {
   "cible": "abrege",
@@ -299,9 +281,72 @@
  {
   "cible": "abrege",
   "ou": "leçon 4, « Le sens d'une vie » (coupe)",
-  "avant": " Mais il ajoute que Dieu a mis dans le cœur des hommes {Ecclésiaste 3:11|le sens de l’éternité}. La foi reçoit",
+  "avant": " Un sage de la Bible connaît la même question que Camus. Quand il regarde la vie « sous le soleil », sans lever les yeux plus haut, il dit : {Ecclésiaste 1:2|vapeur des vapeurs, tout est vapeur !} Mais il ajoute que Dieu a mis dans le cœur des hommes {Ecclésiaste 3:11|le sens de l’éternité}. La foi reçoit",
   "apres": " La foi reçoit",
-  "raison": "Coupe : second verset du même livre ; le premier suffit.",
+  "raison": "Coupe de quarante-cinq mots : l'Ecclésiaste a son abrégé, et l'argument est complet sans lui.",
+  "source": "Abrégé 16, Les livres de sagesse",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Zeus et Thor (coupe)",
+  "avant": "Zeus est né, il a des parents et des limites. Les chrétiens l'ont écarté parce qu'il est un être du monde, et cette raison ne touche pas la source du monde.",
+  "apres": "Zeus est né, il a des parents : c'est un être du monde. Les chrétiens parlent de la source du monde.",
+  "raison": "Coupe.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés (coupe)",
+  "avant": "<mot terme=\"Naturalisme de méthode\">Règle de travail des sciences, qui expliquent les phénomènes par des causes naturelles sans rien dire de ce qui existerait au-delà.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : l'expression ne paraît nulle part dans la leçon.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés (coupe)",
+  "avant": "<mot terme=\"Athéisme d'État\">Politique d'un État qui fait de l'athéisme sa doctrine officielle et restreint ou supprime la pratique religieuse.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : l'expression ne paraît nulle part dans la leçon.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, Krauss (coupe)",
+  "avant": " Le philosophe de la physique David Albert l'a relevé en 2012, sans défendre aucune religion.</td>",
+  "apres": "</td>",
+  "raison": "Coupe : la réponse tient sans ce nom.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « À retenir » (coupe)",
+  "avant": "Le naturalisme peine à leur faire une place, et des athées le disent eux-mêmes.",
+  "apres": "Le naturalisme peine à leur faire une place.",
+  "raison": "Seul Nagel est cité, et sur la conscience : l'aveu ne vaut pas pour la raison et la liberté.",
+  "source": "Leçon 3 elle-même",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Des États sans Dieu », Jean-Paul II (coupe)",
+  "avant": "Saint Jean-Paul II, qui avait vécu sous un régime communiste, ajoutait une question sur le pouvoir. Pour lui, l'erreur",
+  "apres": "Pour saint Jean-Paul II, qui avait vécu sous un régime communiste, l'erreur",
+  "raison": "Coupe.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, commencer, fin (coupe)",
+  "avant": " Ces deux raisons pèsent souvent plus que toutes les autres.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : l'encadré « À retenir » le dit.",
   "source": "",
   "gravite": "léger"
  },
@@ -366,6 +411,213 @@
   "apres": " S'il veut discuter, on ajoute que l'amour peut avoir des motifs d'attendre. Mieux vaut souvent lui demander d'abord de raconter.",
   "raison": "Coupe.",
   "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "introduction (coupe)",
+  "avant": "et cherche l'idée du monde qui se tient derrière la plupart des arguments athées. Les trois suivantes examinent cette idée devant l'existence de l'univers, devant l'homme qui pense et qui choisit, puis devant le bien.",
+  "apres": "et cherche l'idée du monde qui porte la plupart des arguments athées. Les trois suivantes examinent cette idée devant l'univers, devant l'homme, puis devant le bien.",
+  "raison": "Coupe.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Il est là, c'est tout » (coupe)",
+  "avant": " Le physicien Sean Carroll a repris l'idée en 2014. Leur argument est sérieux :",
+  "apres": " L'argument est sérieux :",
+  "raison": "Coupe : second nom pour la même idée.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, « Pas d'avant » (coupe)",
+  "avant": "<tr><td>S'il n'y a pas d'« avant », aucune cause n'a pu agir.</td><td>Une cause n'est pas toujours avant son effet : la main qui tient une pierre la porte en ce moment même.</td></tr>\n",
+  "apres": "",
+  "raison": "Coupe. La réponse, trop courte, ne convainc pas : la main et la pierre sont encore dans le temps. Le cours la traite comme il faut, et la suite (« même un monde éternel aurait à recevoir l'existence ») va à l'essentiel.",
+  "source": "Cours 19, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, réglage fin (coupe)",
+  "avant": "Beaucoup de croyants y lisent une intention : {Sagesse 11:20|Mais tu as tout réglé avec mesure, nombre et poids.}</p>",
+  "apres": "Beaucoup de croyants y lisent une intention.</p>",
+  "raison": "Coupe. Le verset parle de la mesure que Dieu garde en châtiant l'Égypte ; le lecteur qui touche la référence tombera sur ce contexte.",
+  "source": "Sagesse 11:15-20",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Peut-on se fier à sa raison ? », Lewis (coupe)",
+  "avant": "<p>L'écrivain chrétien C. S. Lewis part de deux sens de « parce que ». « Il crie parce qu'il s'est brûlé » donne une cause. « Il a raison parce que la preuve est bonne » donne une raison. Si la nature est tout, mes pensées ont des causes, comme les marées ; il devient difficile de dire que je les tiens pour leurs raisons.</p>\n<p>Le philosophe protestant Alvin Plantinga a repris l'idée à partir de l'évolution. La sélection",
+  "apres": "<p>Le philosophe protestant Alvin Plantinga part de l'évolution. La sélection",
+  "raison": "Coupe : deux formes d'un même argument, discuté et difficile pour un novice. Celle de Plantinga suffit ; l'essentiel, l'exercice et le « Je sais… » ne portent que sur elle.",
+  "source": "Cours 19, leçon 8 (garde Lewis et Anscombe)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Le défi de Hitchens » (coupe)",
+  "avant": " À ce compte, tout bien est athée et tout mal est religieux, par définition. On appelle ce procédé",
+  "apres": " On appelle ce procédé",
+  "raison": "Coupe : la définition qui suit le dit.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le faon dans l'incendie », début (coupe)",
+  "avant": "On a longtemps dit que Dieu et le mal se contredisent. Beaucoup de philosophes, athées compris, ont abandonné cette forme de l'argument : un être bon peut avoir une raison de permettre un mal, par exemple de vouloir des hommes vraiment libres. En 1979, William Rowe en a proposé une autre, plus modeste et plus difficile à écarter.",
+  "apres": "Dieu et le mal ne se contredisent pas : un être bon peut avoir une raison de permettre un mal, et beaucoup de philosophes, athées compris, l'accordent. En 1979, William Rowe a donc proposé un argument plus modeste, et plus difficile à écarter.",
+  "raison": "Coupe : le dilemme classique et sa réponse ouvrent l'abrégé 42.",
+  "source": "Abrégé 42, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Une soirée avec Claire » (coupe)",
+  "avant": "<p>Saint Paul demande que notre parole soit {Colossiens 4:6|toujours bienveillante, relevée de sel}. Un psaume dit",
+  "apres": "<p>Un psaume dit",
+  "raison": "Coupe : le verset de la seconde à Timothée, plus bas, dit la même chose.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exemple d'Antony Flew (coupe)",
+  "avant": "<exemple><p>Antony Flew, qui avait voulu mettre toute la charge de la preuve sur le croyant, a déclaré en 2004 qu'il croyait à un Dieu créateur. Il disait avoir suivi l'argument où il mène. Il n'est jamais devenu chrétien. On a mis son changement sur le compte de l'âge, et son livre de 2007 a bien été rédigé par un autre ; mais il avait exposé sa position dès 2004. Son nom ne prouve rien. Son chemin montre que la raison peut mener au seuil de la foi, que Dieu seul fait franchir.</p></exemple>\n",
+  "apres": "",
+  "raison": "Coupe de cent mots. Le texte dit lui-même que ce nom ne prouve rien, puis lui fait « montrer » quelque chose. Il tait que Flew s'appuyait sur l'origine de la vie, l'argument que la leçon 2 interdit, et ses pertes de mémoire. Pour être honnête il faudrait l'allonger ; le cours lui consacre une leçon.",
+  "source": "Cours 20, leçon 13, 20.txt l. 1167 et 1171",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé de la lettre (coupe)",
+  "avant": "<p>La lettre concède, ne fait pas semblant d'expliquer, pose une seule question sur le bien, et dit sa foi sans presser.</p>",
+  "apres": "",
+  "raison": "Coupe : commentaire de ce que le lecteur vient de lire.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, lettre à Claire",
+  "avant": "Tout ce que tu dis des croyants est vrai, et j'en ai honte.",
+  "apres": "Des croyants ont tué, c'est vrai, et j'en ai honte.",
+  "raison": "« Tout ce que tu dis des croyants » : Claire n'a dit qu'une chose.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « À retenir » (coupe)",
+  "avant": " C'est elle que l'on examine, en demandant si elle rend compte de ce que nous savons tous.</retenir>",
+  "apres": "</retenir>",
+  "raison": "Coupe : l'introduction l'a annoncé.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (coupe)",
+  "avant": " explicitement au nom de l'athéisme, comme l'Albanie, qui a fait fusiller un prêtre pour un baptême.",
+  "apres": " explicitement au nom de l'athéisme, comme l'Albanie.",
+  "raison": "Coupe : le fait est dans la leçon.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 19, leçon 8",
+  "avant": "se fierait-on aux convictions de l’esprit d’un singe, s’il en a ?</p>",
+  "apres": "se fierait-on aux convictions de l’esprit d’un singe, s’il en a ? Il faut le citer exactement : Darwin parlait de sa propre conviction que l’univers n’est pas l’effet du hasard, et non de la science.</p>",
+  "raison": "Sans ce contexte, l'interlocuteur qui connaît la lettre retournera la citation.",
+  "source": "Lettre de Darwin à William Graham, 3 juillet 1881 (Darwin Correspondence Project)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 102, leçon 10",
+  "avant": "« d’une façon que Dieu connaît », d’être associés au mystère du Christ (",
+  "apres": "« d’une façon que Dieu connaît », la possibilité d’être associés au mystère pascal (",
+  "raison": "Le concile dit « la possibilité d'être associé au mystère pascal ».",
+  "source": "Gaudium et spes 22, § 5 ; cours 01, 05.txt l. 679",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 102, leçon 10, corrigé",
+  "avant": "d’une façon que Dieu connaît, d’être associés au mystère du Christ (",
+  "apres": "d’une façon que Dieu connaît, la possibilité d’être associés au mystère pascal (",
+  "raison": "Même correction.",
+  "source": "Gaudium et spes 22, § 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 19, leçon 11",
+  "avant": "et jusqu’à aujourd’hui, ajoutait-il, nous n’avons pas d’autre option.",
+  "apres": "et jusqu’à aujourd’hui, ajoutait-il, il n’y a pas d’alternative.",
+  "raison": "La « phrase exacte » de l'encadré qui suit est rendue autrement (erreur relevée par le rédacteur, confirmée).",
+  "source": "Cours 19, 19.txt l. 1059-1060",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 19, leçon 11, corrigé",
+  "avant": "et que jusqu’à aujourd’hui nous n’avons pas d’autre option.",
+  "apres": "et que jusqu’à aujourd’hui il n’y a pas d’alternative.",
+  "raison": "Même correction : ce corrigé demande de « citer la phrase exacte ».",
+  "source": "Cours 19, 19.txt l. 1060",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 20, leçon 13, repère",
+  "avant": "<repere titre=\"1976\">« La présomption d’athéisme ».</repere>",
+  "apres": "<repere titre=\"1972\">« La présomption d’athéisme », article repris en volume en 1976.</repere>",
+  "raison": "Le cours 19 et le diagramme donnent 1972 (erreur relevée par le rédacteur, confirmée).",
+  "source": "Cours 19, leçon 1 ; contenus/105.html l. 33587",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 20, leçon 13, L'essentiel",
+  "avant": "parabole du jardinier invisible (1950), présomption d’athéisme (1976).</li>",
+  "apres": "parabole du jardinier invisible (1950), présomption d’athéisme (1972).</li>",
+  "raison": "Même correction.",
+  "source": "Cours 19, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 19, leçon 7",
+  "avant": "elle apprend ce que cela fait de voir du rouge. Si c’est le cas, tout savoir physique n’est pas tout savoir.</p>",
+  "apres": "elle apprend ce que cela fait de voir du rouge. Si c’est le cas, tout savoir physique n’est pas tout savoir. Jackson lui-même a renoncé à l’argument à la fin des années 1990 : il juge désormais que Marie acquiert une capacité, et non une vérité nouvelle.</p>",
+  "raison": "Fait essentiel pour un usage honnête en débat.",
+  "source": "Internet Encyclopedia of Philosophy, « The Knowledge Argument Against Physicalism »",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, « Marie »",
+  "avant": "elle apprend quelque chose : tout savoir physique n’est donc pas tout savoir.",
+  "apres": "elle semble apprendre quelque chose : tout savoir physique ne serait donc pas tout savoir. Jackson y a lui-même renoncé plus tard.",
+  "raison": "Le diagramme durcit le cours (« Il semble que oui ») et tait le changement d'avis de l'auteur.",
+  "source": "Cours 19, leçon 7, l. 638 ; Internet Encyclopedia of Philosophy",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, nouvel athéisme",
+  "avant": "L’athéisme ancien disait que Dieu n’existe pas ; celui-ci ajoute que la croyance est dangereuse et qu’il faut la combattre, ce que",
+  "apres": "Il ne dit pas seulement que Dieu n’existe pas : il juge la croyance dangereuse et veut la combattre, ce que",
+  "raison": "L'athéisme ancien l'a souvent dit aussi : le diagramme cite Lénine.",
+  "source": "Cours 19, leçon 14",
   "gravite": "léger"
  }
 ]

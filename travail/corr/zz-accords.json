@@ -1,0 +1,110 @@
+[
+ {
+  "cible": "cours:19",
+  "ou": "cours 4, leçon 2",
+  "avant": "Ce séjour, d'environ 52 à 55, est",
+  "apres": "Ce séjour, d'environ 53 à 56, est",
+  "raison": "Le même séjour est placé « vers 53-56 » dans le cours sur la vie de Paul, avec un départ d'Antioche vers 53 et 1 Corinthiens vers 54-55.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 5, leçon 3",
+  "avant": "Ces trois années se placent environ de 52 à 55.",
+  "apres": "Ces trois années se placent environ de 53 à 56.",
+  "raison": "Le même séjour est placé « vers 53-56 » dans le cours sur la vie de Paul, avec un départ d'Antioche vers 53 et 1 Corinthiens vers 54-55.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 6",
+  "avant": "puis disparaît pendant près de dix ans dans sa région natale",
+  "apres": "puis disparaît pendant environ huit ans dans sa région natale",
+  "raison": "D'après les dates mêmes du cours (Jérusalem vers 37, Antioche vers 45), il s'agit d'environ huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 6",
+  "avant": "Il passe ensuite près de dix ans en Syrie et en Cilicie, années",
+  "apres": "Il passe ensuite environ huit ans en Syrie et en Cilicie, années",
+  "raison": "D'après les dates mêmes du cours (Jérusalem vers 37, Antioche vers 45), il s'agit d'environ huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 6",
+  "avant": "a d'abord connu près de dix ans d'obscurité",
+  "apres": "a d'abord connu environ huit ans d'obscurité",
+  "raison": "D'après les dates mêmes du cours (Jérusalem vers 37, Antioche vers 45), il s'agit d'environ huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 6",
+  "avant": "Il passe ensuite près de dix ans en Syrie et en Cilicie, jusqu'à",
+  "apres": "Il passe ensuite environ huit ans en Syrie et en Cilicie, jusqu'à",
+  "raison": "D'après les dates mêmes du cours (Jérusalem vers 37, Antioche vers 45), il s'agit d'environ huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 4, leçon 6",
+  "avant": "menacé par ses voisins vers 735 avant Jésus-Christ",
+  "apres": "menacé par ses voisins vers 734 avant Jésus-Christ",
+  "raison": "Tous les autres cours placent la crise d'Achaz vers 734.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 4, leçon 6",
+  "avant": "au roi Achaz vers 735 avant Jésus-Christ, menacé",
+  "apres": "au roi Achaz vers 734 avant Jésus-Christ, menacé",
+  "raison": "Tous les autres cours placent la crise d'Achaz vers 734.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 3, leçon 16",
+  "avant": "<partie titre=\"Un chant à trois voix\">",
+  "apres": "<partie titre=\"Un chant en trois parties\">",
+  "raison": "Le chant a trois parties, mais deux voix seulement : Dieu, un « nous », puis Dieu de nouveau, comme le dit l'essentiel de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 3, leçon 16",
+  "avant": "<exercice nom=\"Les trois voix\"",
+  "apres": "<exercice nom=\"Les trois parties\"",
+  "raison": "Le chant a trois parties, mais deux voix seulement : Dieu, un « nous », puis Dieu de nouveau, comme le dit l'essentiel de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "diagramme:43-jesus-dans-l-histoire-et-ses-titres",
+  "ou": "25 décembre",
+  "avant": "Elle vient sans doute d'un calcul :",
+  "apres": "On l'explique souvent aujourd'hui par un calcul :",
+  "raison": "L'origine de la date est discutée : le calcul est une explication, non un fait établi.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "diagramme:82-les-vertus-cardinales-et-leurs-annexes",
+  "ou": "jeûne",
+  "avant": "Élie a marché quarante jours vers l'Horeb avec la force d'un seul repas,",
+  "apres": "Élie a marché quarante jours vers l'Horeb, fortifié par la nourriture de l'ange,",
+  "raison": "Élie mange deux fois avant de partir (1 Rois 19:6-8).",
+  "gravite": "léger",
+  "n": 1
+ }
+]

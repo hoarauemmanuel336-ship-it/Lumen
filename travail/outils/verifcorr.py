@@ -8,7 +8,7 @@ def chemin(c):
     if c.startswith('cours:'): return D+f'contenus/{c[6:]}.html'
     if c=='diagramme': return D+f'diagrammes/{nom}.html'
     if c=='audio':
-        g=glob.glob('/home/claude/lumen/contenu/audios-textes/'+nom+'*.txt'); return g[0] if g else None
+        g=glob.glob('/home/claude/lumen/contenu/audios-textes/'+{'105-la-synthese':'106-la-synthese'}.get(nom,nom)+'*.txt'); return g[0] if g else None
     raise SystemExit('cible inconnue : '+c)
 def motif(a):
     p=re.sub(r'(?:\\ |\\\n|\s)+',r'(?:\\s|&nbsp;|&#8239;|&#160;)+',re.escape(a)); return p.replace("’","'").replace("\\'","'").replace("'","(?:’|')")

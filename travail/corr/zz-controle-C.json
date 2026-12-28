@@ -1,0 +1,122 @@
+[
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 10",
+  "avant": "est plus courte d'environ un huitième que le texte hébreu",
+  "apres": "est plus courte d'environ un septième que le texte hébreu",
+  "raison": "Le cours 5 et le diagramme de Jérémie disent maintenant « un septième » (compte de Min, 3 097 mots) : l'ancien compte restait ici.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 11, À retenir",
+  "avant": "Hananya brise alors le joug, et Dieu répond par l'oracle du joug de fer ; Hananya meurt deux mois plus tard.",
+  "apres": "Hananya brise alors le joug. Dieu annonce un joug de fer, et Hananya meurt deux mois plus tard.",
+  "raison": "La correction posée répétait « répond » et alignait trois points-virgules.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:17-le-prophetisme",
+  "ou": "explication de l'espérance messianique",
+  "avant": "le Fils d'homme venu sur les nuées, qui",
+  "apres": "le Fils d'homme venu avec les nuées, qui",
+  "raison": "Daniel 7:13 dit « avec les nuées » dans la Chérubin ; le diagramme de Daniel et la figure de ce même diagramme le disent ainsi.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:17-le-prophetisme",
+  "ou": "explication du Fils d'homme",
+  "avant": "Le livre de Daniel voit venir, sur les nuées du ciel,",
+  "apres": "Le livre de Daniel voit venir, avec les nuées du ciel,",
+  "raison": "Même raison, à côté de la référence Daniel 7:13.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 15, Emmaüs",
+  "avant": "le Fils de l'homme sur les nuées, l'Alliance nouvelle écrite dans les cœurs",
+  "apres": "le Fils d'homme venu avec les nuées, l'Alliance nouvelle écrite dans les cœurs",
+  "raison": "Liste des annonces de l'Ancien Testament : Daniel 7:13 dit « avec les nuées » et « comme un Fils d'homme ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 9, leçon 23, description",
+  "avant": "celui qui siégera à la droite de Dieu et viendra sur les nuées.\"",
+  "apres": "celui qui siégera à la droite de Dieu et viendra avec les nuées.\"",
+  "raison": "Le titre de la leçon renvoie à Marc 14:62, où la Chérubin dit « avec les nuées du ciel ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 2, leçon 1, Ézékias",
+  "avant": "Isaïe l'assiste dans le siège et dans la maladie.",
+  "apres": "Isaïe l'assiste dans la maladie et dans le siège.",
+  "raison": "Même ordre que dans le diagramme corrigé et dans le corrigé de la leçon : la maladie précède la délivrance de 701 (leçon 5).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 3, leçon 7, exemple",
+  "avant": "le livre de la Consolation lui en donne la raison ultime : il n'y en a pas d'autre.",
+  "apres": "le livre de la Consolation lui en redit la raison plus clairement que jamais : il n'y en a pas d'autre.",
+  "raison": "Même durcissement que celui corrigé dans le diagramme : deux paragraphes plus haut, le cours cite Deutéronome 4:35, qui donne déjà cette raison.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 12, leçon 5, corrigé sur Osée 4",
+  "avant": "oublié la loi de Dieu (4:6)",
+  "apres": "oublié la Loi de Dieu (4:6)",
+  "raison": "Osée 4:6 dit « la Loi de ton Dieu » dans la Chérubin.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 11, leçon 4, titre",
+  "avant": "<partie titre=\"Juda : la loi rejetée\">",
+  "apres": "<partie titre=\"Juda : la Loi rejetée\">",
+  "raison": "Amos 2:4, cité juste dessous, dit « la Loi du Seigneur ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 16, leçon 5",
+  "avant": "Il est fidèle à la loi de Dieu, il respecte",
+  "apres": "Il est fidèle à la Loi de Dieu, il respecte",
+  "raison": "Loi de l'Alliance, comme dans le reste du cours corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 3, leçon 10, objectif 1",
+  "avant": "qui était le go'el dans la loi et la vie d'Israël",
+  "apres": "qui était le go'el dans la Loi et la vie d'Israël",
+  "raison": "Le reste de la leçon écrit « la Loi d'Israël ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 21, leçon 9, titre",
+  "avant": "<partie titre=\"Judas et le champ du potier\">",
+  "apres": "<partie titre=\"Judas et le champ du Potier\">",
+  "raison": "Nom de lieu, écrit « Potier » partout ailleurs dans la leçon et corrigé dans le diagramme.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 16, leçon 1, L'essentiel",
+  "avant": "<li>Habacuc parle vers la fin du VIIe siècle, sous le roi Joïaqim,",
+  "apres": "<li>Habacuc parle sans doute vers la fin du VIIe siècle, sous le roi Joïaqim,",
+  "raison": "Le diagramme dit maintenant « sans doute », et l'encadré de la leçon rappelle que cette date est une conclusion des savants : le livre ne nomme aucun roi.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 16, leçon 1, réponse à la question de départ",
+  "avant": "C'est un prophète de Juda, qui parle vers la fin du VIIe siècle,",
+  "apres": "C'est un prophète de Juda, qui parle sans doute vers la fin du VIIe siècle,",
+  "raison": "Le diagramme dit maintenant « sans doute », et l'encadré de la leçon rappelle que cette date est une conclusion des savants : le livre ne nomme aucun roi.",
+  "gravite": "léger"
+ }
+]
