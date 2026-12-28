@@ -152,7 +152,6 @@ FINI : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
 FINI : 76-le-ciel-le-purgatoire-et-l-enfer
 FINI : 79-l-acte-moral
 FINI : 81-la-conscience
-FINI : 82-les-vertus-cardinales-et-leurs-annexes
 FINI : 82-les-vertus-theologales
 FINI : 91-les-principes-de-la-doctrine-sociale
 FINI : 92-les-grands-textes-de-la-doctrine-sociale
@@ -187,3 +186,4 @@ FINI : 33-vatican-ii-et-apres
 FINI : 77-la-fin-des-temps
 FINI : 80-la-loi
 FINI : 89-les-septieme-et-dixieme-commandements
+FINI : 82-les-vertus-cardinales-et-leurs-annexes
