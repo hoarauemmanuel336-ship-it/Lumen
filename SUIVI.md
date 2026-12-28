@@ -69,7 +69,6 @@ FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
 FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
 FINI : 26-les-combats-et-les-grandes-oeuvres
-posé : 37-la-trinite-a-l-oeuvre
 posé : 38-la-creation
 posé : 39-les-anges-et-les-demons
 posé : 40-l-homme-image-de-dieu
@@ -102,3 +101,4 @@ FINI : 34-le-dieu-unique
 FINI : 35-la-trinite-revelee
 FINI : 36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs
 FINI : 36-les-processions-les-relations-et-les-personnes
+FINI : 37-la-trinite-a-l-oeuvre
