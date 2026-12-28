@@ -1,0 +1,29 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "<p>Le chêne a commencé et il finira. Il existe, et il pourrait ne pas exister : rien en lui ne lui assure l'existence. Supposons que tout soit ainsi, sans exception. Rien ne garantirait alors qu'il y ait quelque chose. Et s'il n'y avait rien, rien ne pourrait commencer, car de rien, rien ne vient. Or le monde existe. Tout n'est donc pas comme le chêne : il y a un être qui ne peut pas ne pas être. On l'appelle nécessaire.</p>\n<p>Est-ce déjà Dieu ? Pas encore. L'âme humaine, pour saint Thomas, ne peut pas se décomposer comme le chêne, et pourtant elle a été créée : elle tient d'un autre l'existence et cette solidité. Il faut donc remonter à celui qui ne les doit à personne. Saint Thomas l'appelle le nécessaire par soi, et c'est lui qui est Dieu.</p>",
+   "raison": "La phrase sur l'étape discutée est retirée : elle porte sur un pas du texte de saint Thomas que l'abrégé ne reprend pas, et le lecteur ne peut rien en faire ; la leçon 1 dit déjà que la valeur de chaque argument se discute librement. À sa place, l'exemple qui manquait pour comprendre « nécessaire par un autre ». Cours 09/02, leçon 5."
+  },
+  {
+   "i": 4,
+   "apres": "Les hommes et les choses sont donc bons, mais aucun ne l'est tout à fait. Cette limite est un signe. La lumière de la lune est faible parce que la lune ne brille pas d'elle-même : elle reçoit sa lumière du soleil. De même, une chose qui serait bonne par sa seule nature ne serait pas « un peu » bonne : rien en elle ne limiterait sa bonté. Ce qui n'est bon qu'en partie a reçu sa bonté d'ailleurs. Il existe donc une source pleinement bonne et vraie, d'où vient toute perfection.</p>\n<p>On ne peut pas raisonner ainsi sur le poids, et conclure à un être infiniment lourd. Le poids appartient aux corps, qui ont toujours une limite. L'être, le vrai et le bien n'en enferment aucune.</p>",
+   "raison": "Le maillon manquait : pourquoi ce qui est bon par nature le serait sans limite. Cours 09/02, leçon 6."
+  },
+  {
+   "i": 11,
+   "apres": "</p>\n<p>Kant n'est pas athée pour autant. Prenez un homme qui refuse un faux témoignage et qui en meurt, alors qu'un autre ment à sa place et vit riche et honoré. Kant ne dit pas que l'on doive faire son devoir pour être heureux. Mais la raison juge que le bonheur devrait répondre au mérite, et la nature ne s'en charge pas. Dieu seul peut accorder les deux. Celui qui prend son devoir au sérieux doit donc admettre que Dieu existe. Kant y voit une conviction nécessaire, et non une vérité démontrée ; il l'appelle un postulat.</p>\n<p>Kant critique aussi les preuves elles-mêmes. Selon lui, celles qui partent du monde ne mènent qu'à un être nécessaire. Pour dire que cet être est Dieu, le plus parfait de tous, elles s'appuieraient en secret sur l'argument de saint Anselme, qui part de l'idée de Dieu. Si cet argument tombe, toutes tomberaient avec lui.</p>",
+   "raison": "« Le devoir a un sens si la vertu et le bonheur s'accordent » faisait dépendre le devoir du bonheur, ce que Kant refuse ; et rien ne montrait la difficulté. Exemple et raisonnement du cours 10/13, leçon 8."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 1, carte Simple",
+   "obstacle": "« Il est l'existence même » arrive sans que l'on voie de quoi Dieu serait autrement composé.",
+   "avant": "Il n'a pas reçu l'existence, il est l'existence même.</carte>",
+   "apres": "L'existence non plus ne s'ajoute pas à lui, comme elle s'ajoute à nous, qui aurions pu ne pas être : il ne l'a reçue de personne, il est l'existence même.</carte>",
+   "source": "cours 07/06, leçons 7 et 8 ; cours 09/02, leçon 5"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "Elles le voient directement. Ici-bas, nous connaissons Dieu à travers autre chose que lui, comme dans un miroir : la création, l'Écriture, la foi. Au ciel, aucune créature ne se place entre lui et l'âme, pas même une image parfaite.</p>",
+   "raison": "« à partir de ce qu'il a créé » réduisait la connaissance de Dieu ici-bas à la raison ; le cours nomme la création, l'Écriture, les sacrements, la foi"
+  },
+  {
+   "i": 7,
+   "apres": "<p>Luther admet encore le purgatoire en 1517, puis le rejette en 1530 ; Calvin est plus sévère encore. Ils ont trois raisons. La première est que l'Écriture seule fait autorité à leurs yeux, et qu'ils n'y trouvent pas le purgatoire. La deuxième porte sur la manière dont l'homme devient juste devant Dieu. Par la foi seule, Dieu lui compte la justice du Christ et ne lui compte plus ses péchés. Son cœur doit encore changer, mais son salut n'en dépend pas : après le pardon, il ne reste rien à réparer. La troisième découle de là : le Christ a réparé une fois pour toutes les péchés des hommes. Parler encore d'une peine, ce serait dire que la croix ne suffit pas.</p>\n<p>Sur l'Écriture, l'Église répond qu'elle la lit dans la Tradition qui l'a transmise, et que les chrétiens priaient pour leurs morts bien avant cette controverse.</p>\n<p>Sur l'homme pardonné, elle répond que la grâce ne se borne pas à le déclarer juste : elle le transforme réellement. Cette transformation appartient au salut lui-même, et elle n'est pas toujours achevée quand il meurt. Au purgatoire, elle s'achève.</p>\n<p>Sur la croix, l'Église tient elle aussi que toute purification vient du Christ. Le purgatoire n'ajoute rien à son sacrifice : il en applique le fruit à celui qui n'est pas encore entièrement sanctifié.</p>\n<p>La lettre aux Hébreux tient les deux ensemble : {Hébreux 10:14|par une offrande unique, il a rendu parfaits pour toujours ceux qu’il sanctifie.} L'offrande est unique, et elle suffit pour toujours. Mais le verset dit « ceux qu'il sanctifie », au présent : leur sanctification est encore en cours.</p>\n<p>Sur les abus, comme le commerce fait autour des âmes, la critique touchait juste, et le concile de Trente a ordonné de les supprimer.</p>",
+   "raison": "le cours donne trois raisons au rejet ; la justification par la foi seule était fondue dans la croix, et la réponse catholique mêlait les deux"
+  },
+  {
+   "i": 15,
+   "apres": "pour eux (n. 1261).</p>\n<p>Cette espérance n'enlève rien à la nécessité du baptême. Dieu « a lié le salut au sacrement du Baptême, mais il n'est pas lui-même lié à ses sacrements » (n. 1257) : l'Église ne connaît pas d'autre chemin assuré, et Dieu reste libre de donner sa grâce autrement. Il faut donc distinguer une règle et son application. La règle est certaine : celui qui meurt avec le seul péché originel, sans la grâce, ne voit pas Dieu. Mais rien n'oblige à penser que l'enfant mort sans baptême soit dans ce cas : Dieu a pu lui donner sa grâce par une voie que nous ne connaissons pas.</p>",
+   "raison": "« l'Église ne l'enseigne pas » restait ambigu, et la phrase laissait entendre un doute nu là où le cours parle d'une voie que nous ignorons"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 3 (les indulgences)",
+   "obstacle": "« Elles » ne renvoyait plus à rien : les deux paragraphes d'avant parlent d'une indulgence, au singulier",
+   "avant": "Elles ont donné lieu à un commerce scandaleux,",
+   "apres": "Les indulgences ont donné lieu à un commerce scandaleux,",
+   "source": "reformulation, rien d'ajouté"
+  },
+  {
+   "ou": "leçon 5, partie 2 (définition du péché mortel)",
+   "obstacle": "« matière grave » : expression technique non expliquée",
+   "avant": "Il faut trois conditions à la fois : une matière grave, une pleine connaissance de ce que l'on fait et un consentement délibéré.",
+   "apres": "Il faut trois conditions à la fois : une matière grave, c'est-à-dire un acte qui touche à un bien important, comme la vie, la fidélité ou Dieu lui-même ; une pleine connaissance de ce que l'on fait ; un consentement délibéré.",
+   "source": "cours 76/03, leçon sur l'auto-exclusion (Catéchisme 1857)"
+  }
+ ]
+}

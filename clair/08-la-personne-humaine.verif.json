@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "<p>On ne veut donc jamais une chose que parce qu'on y voit un bien. Cela est vrai aussi de celui qui fait le mal. Le voleur ne veut pas l'injustice pour elle-même : il veut l'argent, et l'argent est un bien. Mais cet argent appartient à un autre. Le voleur cherche donc un vrai bien, détaché de la justice, et sans elle il n'est pas bon de l'avoir.</p>",
+   "raison": "« Le prendre le sépare de la justice » : on ne sait pas ce qui est séparé, ni à quoi renvoient les deux « le »."
+  },
+  {
+   "i": 8,
+   "apres": "<p>Si Dieu sait tout et conduit tout, que me reste-t-il ? On pense alors au destin des Anciens. Dans la légende grecque, un oracle annonce qu'Œdipe tuera son père ; il fuit pour l'éviter, et c'est en fuyant qu'il accomplit l'oracle. Le destin impose son issue quoi que l'on fasse, et nos choix n'y changent rien.</p>\n<p>La <b>providence</b> est autre chose : la sagesse par laquelle Dieu mène toutes choses à leur fin. Elle passe par nos actes libres, et les veut libres. Dieu sait ce que je choisirai demain, et il le sait comme un choix qui vient de moi.</p>\n<p>Mais Dieu agit aussi dans ma volonté. Ne la force-t-il pas ? Un ami qui m'invite à dîner agit sur elle du dehors : il me présente un bien, et il ne peut pas vouloir à ma place. Et l'on fait violence à une chose quand on la pousse du dehors contre ce qu'elle est, comme une pierre que l'on lance en l'air.</p>\n<p>Dieu n'agit pas du dehors. Il a créé la volonté, et il lui donne à chaque instant d'exister et de vouloir. Saint Thomas ajoute que Dieu fait agir chaque chose selon ce qu'elle est : le feu chauffe sans choisir, l'homme choisit. La volonté est faite pour être libre ; quand Dieu agit en elle, il la fait donc vouloir librement.</p>\n<p>Son action et la mienne ne se partagent pas comme le poids d'une table entre deux porteurs, où la part de l'un allège celle de l'autre : c'est bien moi qui veux, et c'est lui qui me donne de vouloir. Saint Paul écrit :",
+   "raison": "« Mouvoir du dedans » restait une formule, et rien ne disait pourquoi cette action laisse libre. Exemple de l'ami, puis la raison de saint Thomas : Dieu meut chaque chose selon sa nature. Cours 08/04, leçon 12."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 1, définition",
+   "obstacle": "« Rien n'est voulu qui ne soit d'abord connu » est un adage, dont la tournure arrête le lecteur.",
+   "avant": "Rien n'est voulu qui ne soit d'abord connu.</definition>",
+   "apres": "On ne peut pas vouloir ce dont on n'a aucune idée.</definition>",
+   "source": "reformulation, rien d'ajouté"
+  }
+ ]
+}

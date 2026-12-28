@@ -1,0 +1,1 @@
+- Cours 105/08, leçon 7 : « une foi morte, qui n'unit pas à Dieu » durcit le concile de Trente, que la même leçon cite plus bas exactement (« n'unit pas parfaitement au Christ ») ; à accorder dans le cours. Corrigé dans l'abrégé (réécriture 8).

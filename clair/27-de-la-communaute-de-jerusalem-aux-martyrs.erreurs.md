@@ -1,0 +1,1 @@
+- Abrégé, leçon 3, partie 2 : « ces différences de pratique, dit-il, confirment l'accord dans la foi » prête à Irénée une phrase générale. Il écrit, selon le cours 27/06 (leçon 6) : « la différence dans le jeûne confirme l'accord dans la foi ». Corrigé par la vérification.

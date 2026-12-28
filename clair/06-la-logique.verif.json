@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "<p>Il faut parfois séparer deux affirmations avant de juger. « La foi seule justifie », disaient les réformateurs protestants. Ils voulaient dire que Dieu compte à l'homme la justice du Christ, dès que l'homme met dans le Christ sa confiance. Les œuvres suivent la foi, comme le fruit suit l'arbre, mais elles n'ont aucune part à la justification. À cause du mot « seule », la phrase dit donc deux choses : la foi justifie, et rien d'autre ne justifie avec elle.</p>\n<p>Le concile de Trente garde la première. Il enseigne que la foi est le commencement du salut, le fondement et la racine de toute justification. Il rejette la seconde, en un sens qu'il précise : celui où rien d'autre ne serait requis pour coopérer à la grâce, et où l'homme n'aurait pas à s'y préparer par un mouvement de sa volonté.</p>\n<p>Un exemple montre pourquoi le sens doit être précisé. « On ne guérit que par le médecin » est juste si l'on veut dire que les remèdes de grand-mère n'y suffisent pas. La phrase devient fausse si l'on veut dire que le malade n'a pas à prendre le traitement que le médecin lui donne. Il en va de même ici. L'homme ne mérite par aucune œuvre d'être justifié : Dieu lui donne sa grâce le premier. Mais il a à l'accueillir, en y consentant librement et en se détournant du péché.</p>",
+   "raison": "La thèse protestante était coupée en deux sans être exposée, et la dernière phrase tombait sans lien avec le canon. Raison de l'adversaire et exemple du médecin repris du cours 53/04, leçon 1 ; gratuité : Trente, session VI, chapitre 8 (cours 53/01, leçon 12) ; canon 9 (cours 06/08, leçon 10)."
+  },
+  {
+   "i": 12,
+   "apres": "Les indulgences permettraient d'acheter le pardon. Or elles ne pardonnent aucun péché : elles supposent que la faute est déjà pardonnée. Elles remettent ce qui reste à réparer et à purifier ensuite, que l'on appelle la peine temporelle.</p>",
+   "raison": "« Portent sur » ne disait plus ce que fait l'indulgence ; le cours dit « remettent » (06/11, leçon 8)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 3",
+   "obstacle": "On annonce la deuxième forme (« la rue est sèche, donc il n'a pas plu ») sans montrer où elle se trouve dans la phrase de l'aveugle, qui est négative des deux côtés.",
+   "avant": "Or il m'a ouvert les yeux ; donc cet homme vient de Dieu.</p>",
+   "apres": "Or il a fait quelque chose, puisqu'il m'a ouvert les yeux. Donc cet homme vient de Dieu. Ce qui devait suivre du « si » ne s'est pas produit, et le « si » tombe, comme la pluie devant la rue sèche.</p>",
+   "source": "cours 06/09, leçon 7"
+  }
+ ]
+}

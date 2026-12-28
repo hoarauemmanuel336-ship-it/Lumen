@@ -1,0 +1,1 @@
+- Leçon 6 (Les visages de la vie consacrée) : quatre formes, une cinquième à côté, cinq familles et une quinzaine de noms et de dates. À retirer d'abord : le repère « Les chanoines réguliers », et dans les autres les noms qui ne servent pas à l'idée (« Chartreux (1084) et cisterciens (1098)… », « Viennent ensuite les salésiens… (1950) ») ; rien ne tombe avec.

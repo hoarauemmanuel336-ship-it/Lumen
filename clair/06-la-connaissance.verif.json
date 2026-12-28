@@ -1,0 +1,27 @@
+{
+ "amender": [],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 2, carte Morale",
+   "obstacle": "« Morale » se lit comme « ce qui touche au bien et au mal », et l'on ne voit pas le rapport avec Jules César.",
+   "avant": "<carte titre=\"Morale\">Jules César a existé. Elle repose sur la conduite constante des hommes",
+   "apres": "<carte titre=\"Morale\">Jules César a existé. Le mot ne parle pas ici du bien et du mal, mais de la manière dont les hommes se conduisent. Cette certitude repose sur la conduite constante des hommes",
+   "source": "cours 06/02, leçon 10"
+  },
+  {
+   "ou": "leçon 3, corrigé 1",
+   "obstacle": "« Il reçoit une forme et une couleur comme celles d'un autre » : la formule ne dit pas ce que le gardien fait de plus que la caméra.",
+   "avant": "Le gardien, lui, reçoit une forme et une couleur comme celles d'un autre, là, devant lui.",
+   "apres": "Le gardien est modifié par la lumière, lui aussi, mais il fait davantage : il voit quelqu'un. Ce qu'il reçoit lui fait connaître un autre que lui, là, devant ses yeux.",
+   "source": "cours 06/03, leçon 1"
+  },
+  {
+   "ou": "leçon 5, partie 2, Kant",
+   "obstacle": "« L'objet d'une foi appuyée sur la morale » : on ne voit pas ce que la morale vient faire ici.",
+   "avant": "Kant ne les niait pas : il y voyait l'objet d'une foi appuyée sur la morale.",
+   "apres": "Kant ne les niait pas. On ne peut pas les démontrer, disait-il, mais il faut les admettre pour que notre devoir ne soit pas absurde : c'est une foi appuyée sur la morale.",
+   "source": "cours 10/13, leçon 8"
+  }
+ ]
+}

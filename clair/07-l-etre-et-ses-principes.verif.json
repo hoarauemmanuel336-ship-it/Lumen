@@ -1,0 +1,29 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "Mais toute l'activité du chien passe par ses organes : voir, courir, avoir faim. Son âme ne fait rien sans le corps, et elle disparaît avec lui.</p>\n<p>L'homme, lui, comprend ce que sont la justice, le nombre ou la vérité. Un organe est une chose du corps : l'œil reçoit telle image, de telle taille, à tel endroit. La justice n'a ni taille ni endroit, et l'idée que nous en avons vaut pour tous les cas. Comprendre n'est donc pas l'acte d'un organe, même si nous avons besoin du cerveau pour penser : l'âme humaine fait là quelque chose par elle-même. Or une chose agit selon ce qu'elle est : ce qui agit sans dépendre d'un organe existe aussi sans en dépendre. C'est ce que l'on veut dire en disant que l'âme humaine est spirituelle.</p>",
+   "raison": "« Que nul organe ne peut saisir » était affirmé sans raison, alors que tout l'argument en dépend ; le rôle du cerveau, première objection du lecteur, manquait. Cours 07/03, leçon 5 ; cours 06/04, leçon 1."
+  },
+  {
+   "i": 5,
+   "apres": "<p>Si Dieu crée l'âme, de quoi les parents sont-ils les parents ? De l'enfant tout entier, et non de son corps seulement. Ils engendrent un homme, et non un corps où l'on installerait ensuite une âme. Dieu, de son côté, crée l'âme qui fait de ce corps un corps humain. L'enfant ne se partage pas entre eux et lui.</p>",
+   "raison": "« Au moment où le corps est prêt à la recevoir » laissait croire que l'enfant à naître vit d'abord sans âme humaine. L'Église n'a pas défini ce moment et demande de respecter l'être humain comme une personne dès sa conception (cours 08/08, leçon 8)."
+  },
+  {
+   "i": 12,
+   "apres": "<p>Qu'est-ce qui les distingue, si tout ce que l'un est comme Dieu, les autres le sont aussi ? Les partisans d'Arius, pour qui le Fils est une créature, en tiraient une objection sérieuse. Quand je dis de Pierre qu'il est un homme, je dis sa substance ; quand je dis qu'il est assis, je dis un accident. En Dieu, il n'y a pas d'accident. « Père » et « Fils » disent donc sa substance, pensaient-ils ; et comme ces deux noms sont différents, il y a deux substances, et le Fils n'est pas Dieu comme le Père.</p>\n<p>Saint Augustin leur répond qu'ils ont oublié une troisième possibilité, la <b>relation</b>. « Père » ne dit pas ce qu'est quelqu'un, mais son rapport à un autre : on est père de quelqu'un, et fils de quelqu'un. Quand on dit de deux hommes que l'un est le père et l'autre le fils, on ne dit pas que l'un est plus homme que l'autre. De même, le Père et le Fils sont différents par leur rapport l'un à l'autre, et non par ce qu'ils sont.</p>\n<p>Cette différence est pourtant réelle, car personne n'est son propre père : celui qui engendre n'est pas celui qui est engendré. En Dieu, le Père engendre le Fils, le Fils est engendré par le Père, l'Esprit Saint procède du Père et du Fils, c'est-à-dire qu'il a en eux son origine, de toute éternité. Voilà tout ce qui distingue les Personnes. Le reste, la bonté, la sagesse, la puissance, leur est commun : il n'y a pas trois tout-puissants, mais un seul. Un père et son fils font deux hommes ; le Père, le Fils et l'Esprit sont un seul Dieu.</p>\n<p>Il y a une autre différence avec nous. Un homme existe d'abord, puis il devient père : cette relation s'ajoute à lui, et il serait quelqu'un sans elle. En Dieu, rien ne s'ajoute. Le Père n'est pas quelqu'un qui serait ensuite devenu père : il l'est de toute éternité, et c'est cela même qui fait de lui cette Personne. Saint Thomas dit pour cette raison que chaque Personne divine est une relation qui subsiste, c'est-à-dire une relation qui existe en soi, alors que la nôtre n'existe qu'en quelqu'un.</p>",
+   "raison": "Il manquait l'exemple qui fait voir substance et accident, la raison pour laquelle une relation distingue réellement (personne n'est son propre père), le sens de « procède », et ce qui sépare un père et son fils, deux hommes, des Personnes, un seul Dieu. Cours 36/04, leçons 9 et 12 ; cours 36/02, leçon 14."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 1, partie 2",
+   "obstacle": "« Un nombre ou une idée ne l'ont pas » : on ne voit pas de quoi l'on parle.",
+   "avant": "Cette capacité est bien réelle : un nombre ou une idée ne l'ont pas.",
+   "apres": "Cette capacité est bien réelle, et tout ne l'a pas : un nombre ne deviendra jamais chaud.",
+   "source": "cours 07/02, leçon 1"
+  }
+ ]
+}

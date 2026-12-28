@@ -1,0 +1,29 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<tr><td>« D'un fait, on ne tire pas un devoir. » (le philosophe David Hume, au XVIIIe siècle)</td><td>D'un pur constat, aucun devoir ne sort.</td><td>La loi naturelle ne part pas d'un constat, mais d'un premier devoir : faire le bien.</td></tr>",
+   "raison": "case trop longue pour un tableau lu sur téléphone : l'explication passe dans un paragraphe sous le tableau"
+  },
+  {
+   "i": 3,
+   "apres": "<td>Connaître la loi est une chose, dire pourquoi elle oblige en est une autre.</td>",
+   "raison": "même raison"
+  },
+  {
+   "i": 8,
+   "apres": "<p>Ce vote du parlementaire surprend, puisque le texte qu'il soutient permet encore des avortements. Mais il faut regarder ce qu'il choisit. Il ne permet rien : ces avortements sont déjà permis, ou vont l'être, par une loi qu'il ne peut ni abroger ni empêcher autrement. Il retire une part de cette permission, et limiter une injustice est un bien. Le mal qui reste vient de la loi qu'il combat. On ne dira donc pas qu'il choisit un moindre mal, ce qui n'est jamais permis : il choisit un bien, le seul qu'il puisse obtenir.</p>",
+   "raison": "« donc… car » : la conclusion ne suivait pas"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 4 (sous le tableau)",
+   "obstacle": "les réponses à Hume et à « la raison suffit » demandent un raisonnement qui ne tient pas dans une case",
+   "avant": "<p>Une objection touche l'Église de plus près :",
+   "apres": "<p>Deux de ces réponses demandent une explication. L'objection de Hume vise un raisonnement précis : on constate que l'homme vit en société, et l'on en conclut qu'il doit respecter les autres. Il est vrai que ce constat ne suffit pas, car les hommes cherchent aussi des plaisirs qui les détruisent. Mais la loi naturelle commence par un devoir que la raison saisit d'elle-même, faire le bien. La raison cherche ensuite quels biens accomplissent l'homme, que Dieu a créé avec un but, et la vie en société en est un.</p>\n<p>Quant à se passer de Dieu, un incroyant peut en effet savoir ce qui est bien. Mais une loi oblige parce qu'elle est portée par une autorité. Si la loi naturelle n'était que l'œuvre de ma raison, je saurais ce qui convient, sans voir pourquoi j'y suis tenu quand il m'en coûte. Coupé de la sagesse de Dieu, le devoir se réduit à un conseil ou à une convention.</p>\n<p>Une autre objection touche l'Église de plus près :",
+   "source": "cours 80/03, leçons sur Hume et sur Grotius (texte des réécritures 2 et 3, déplacé)"
+  }
+ ]
+}
