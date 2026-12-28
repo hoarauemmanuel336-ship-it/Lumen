@@ -18,3 +18,23 @@
 - Tableaux des discours et des sommaires, titres du Christ au portique de Salomon : le kérygme suffit.
 - Thessalonique, Apollos, les fils de Scéva en détail, le naziréat, Tertullus et Drusille : étapes nommées ou omises pour garder le fil.
 - Confusion entre Denys l'Aréopagite, le Pseudo-Denys et saint Denis : érudition.
+
+## Relecture
+Les dix leçons comparées au cours 19/01, au plan et au diagramme (58/01 et 68/01 pour deux points) ; `corrections-par-cours/19.txt` parcouru ligne par ligne.
+
+Erreurs déjà corrigées dans les cours et revenues ici, corrigées :
+- Leçon 8 : saint Ignace et l'évêque « à la tête de chaque Église » : ses lettres ne valent que pour les Églises d'Asie Mineure à qui il écrit. Le cours 19/01 (l. 1619) le dit encore : `clair/19-les-actes.erreurs.md`.
+- Leçon 7 : « les Apôtres les établissent dans chaque Église » (majuscule, les Douze) : ce sont Paul et Barnabé.
+- Leçon 10 : « Paul va d'abord aux Juifs, ville après ville » : presque partout.
+
+Autres corrections :
+- Leçon 3 : Catéchisme 847, condition et précision perdues (« telle que leur conscience la leur montre », « par l'Église, qui est son Corps »).
+- Leçon 6 : Flavius Josèphe dit deux fois (leçon 1 et ici), retiré ici.
+
+Ajouté :
+- Leçon 2 : Pierre agit en chef du groupe (Luc 22:32) ; leçon 10 : les Douze, que Pierre conduit.
+- Leçon 7 : pourquoi Paul fait circoncire Timothée juste après le concile.
+- Leçon 9 : la mort de Paul, selon la tradition (cours 19/02), que le lecteur attend depuis la question de la leçon 1.
+- Leçon 10 : le fil « empêcher », de l'Éthiopien au dernier mot du livre.
+
+À trancher : rien.

@@ -10,3 +10,24 @@ Sept leçons au départ pour sept cours. Le cours 7 (les textes de l'Église) n'
 - Cours 5 : « jouer à Dieu », les conditions, le prix (5.5) ; les familles atteintes (5.6) ; les jumelles de 2018 (5.8) ; le corps et Babel (5.9) ; la discrimination génétique (5.10).
 - Cours 6 : le receveur et la répartition (6.1) ; l'enfant qui ne peut consentir (6.3) ; l'objection du marché (6.4) ; pourquoi la charité et non la totalité (6.5) ; l'arrêt du cœur, l'euthanasie suivie de prélèvement (6.6) ; le constat (6.7) ; le corps donné à la science (6.8) ; la xénogreffe (6.9) ; le sang et l'interdit biblique (6.10) ; la moelle (6.11).
 - Cours 7 : tout. Qui parle, les trois formules d'Evangelium vitae, la fin de vie, et les moyens qui empêchent l'embryon de s'implanter (7.7), absents alors que la question est partout.
+
+## Ce qui a été fait
+Sept leçons au départ, douze maintenant. Tout ce qui est listé plus haut est entré.
+- L1 et L2 : l'ancienne leçon 1, dédoublée (les faits et les seuils ; l'âme, la personne, les droits, l'interception).
+- L3 : l'ancienne leçon 2, avec le lien des deux significations, les trois biens, le soin de la cause et l'adoption en parties.
+- L4 et L5 : l'ancienne leçon 3, dédoublée (la FIV, l'ICSI, les ovocytes ; le donneur, la GPA, les embryons congelés, la réduction).
+- L6 et L7 : l'ancienne leçon 4, dédoublée (les examens et l'accueil ; l'eugénisme et le tri).
+- L8 et L9 : les anciennes leçons 5 et 6, complétées (les raisons avancées, les hybrides, la chaîne des vaccins ; les conditions, 2018, le transhumanisme).
+- L10 et L11 : l'ancienne leçon 7, dédoublée (le don, le marché, le sang, la moelle, la xénogreffe ; la mort certaine, le constat, les objections, le corps).
+- L12 : nouvelle (les textes, leur autorité, les trois formules, la fin de vie).
+- Bilan : deux exercices ajoutés, numéros de leçons corrigés.
+
+## Laissé aux cours
+- Fritz Jahr, Potter, Hellegers, le rapport Belmont, Beauchamp et Childress, Singer : histoire de la discipline.
+- Aristote, l'Exode 21 et la Septante, Sixte V et Pie IX, Donceel et Ford nommés, Locke, Tooley, Spaemann, Parfit : débats de spécialistes (leurs arguments, eux, sont donnés).
+- La môle, le placenta, la fusion de deux embryons, les degrés de puissance des cellules, HLA, le détail du protocole de la mort encéphalique : technique.
+- L'insémination « assistée » après l'union, la décongélation des embryons abandonnés, les arguments un à un sur l'adoption prénatale : cas rares ou très discutés.
+- Gianna Beretta Molla et les deux patients, l'arrêt Perruche, Amartya Sen, Côme et Damien, la plastination : exemples du cours.
+- La répartition des greffes par pays, les traités, Istanbul, les lois française et anglaise : droit.
+- La Charte des personnels de santé et les quatre sens de la dignité dans Dignitas infinita : détail des documents.
+- La note Antiqua et nova sur l'intelligence artificielle : hors du sujet de la paire.

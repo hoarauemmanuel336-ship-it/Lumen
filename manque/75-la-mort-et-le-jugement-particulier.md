@@ -28,3 +28,12 @@ Cinq leçons deviennent neuf : les fins dernières se détachent de la mort ; l'
 - Lyon II, Florence, le récit complet de la controverse de 1331-1334 : histoire détaillée.
 - Tertullien et les stoïciens, danses macabres, plan des Ars moriendi, livres de Bellarmin et de saint Alphonse : histoire de la spiritualité.
 - L'espèce infuse et l'immutabilité de la volonté chez saint Thomas : explication d'école.
+
+## Relecture
+Aucune correction de cours pour le thème 75. Tout a été comparé aux cours 75/01 à 05 (et 86 pour les soins, les funérailles après un suicide et les cendres ; 72 pour l'onction).
+- Sens rétabli : « Tenez-vous prêts » vise d'abord le retour du Christ, puis la mort de chacun (05/1) ; l'arbre de l'Ecclésiaste a un sens premier plus modeste (02/7) ; Jean 9:3 écarte la faute personnelle, et la question des disciples s'explique par une croyance juive du temps (02/8) ; les Cendres ont deux formules (05/2) ; Thérèse n'a pas quitté son couvent (04/8).
+- Conditions remises : les cendres ne se gardent pas non plus à la maison (03/10) ; on ne cesse jamais de soigner le malade (86/04) ; nul ne sait par ses seules forces s'il est en état de grâce (04/5).
+- Cendres dispersées : la phrase s'appuie maintenant sur ce que dit le cours 03/7 (l'Église ne demande pas que chaque atome soit retrouvé).
+- Ajouté : les « derniers jours », « attendre le ciel détourne-t-il de la terre ? » (leçon 1) ; les limbes (leçon 7) ; le mot « extrême-onction » (leçon 9).
+- Exercices remis d'accord avec leur objectif : 1.1, 6.1, 9.1, 9.2 ; bilan 3 renvoie aussi à la leçon 6.
+- Rien à trancher.

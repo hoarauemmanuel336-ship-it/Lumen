@@ -24,3 +24,13 @@
 - L'histoire ancienne de Philippes et de Colosses ; les manuscrits de l'adresse aux Éphésiens au-delà de la phrase déjà présente.
 - Le psaume 68 cité autrement, les profondeurs de la terre, la baisse détaillée du vocabulaire grec.
 - L'hypothèse de Knox, l'évêque Onésime d'Éphèse en détail, le précepte du Deutéronome sur l'esclave fugitif.
+
+## Relecture
+Corrigé :
+- L'esclavage : « des papes ont parfois autorisé » nomme maintenant Nicolas V et ce qu'il a autorisé (cours 10, leçon 9 ; corrections-par-cours/19.txt).
+- Le kénotisme : les attributs divins abandonnés pendant la vie terrestre, comme le disaient ses auteurs (cours 8, leçon 8).
+- La justice reçue par la foi : la foi est « vivante par la charité » (cours 8, leçon 10, Trente), nuance qui manquait face aux protestants.
+- La cuirasse : la justice que Dieu donne et que l'on vit (diagramme). Colosses : à plus de cent cinquante kilomètres d'Éphèse (cours 9, leçon 1). Philippe nommé.
+Ajouté : Colossiens 4:1, ce que le maître doit à l'esclave ; pourquoi Paul renvoie Onésime malgré Deutéronome 23:16 (cours 10, leçon 4), que l'autre avait laissé et que tout lecteur demande.
+Vérifié ligne à ligne contre corrections-par-cours/19.txt : aucune erreur ancienne revenue.
+À trancher : les deux phrases pastorales de la leçon 4 (se faire aider quand l'angoisse est une maladie ; ne pas citer Philippiens 1:21 à qui veut mourir) ne viennent pas des cours. Elles sont justes et prudentes, je les ai gardées.
