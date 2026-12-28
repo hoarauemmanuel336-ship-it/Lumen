@@ -74,3 +74,4 @@ FINI : 26-la-vie-les-confessions-et-le-philosophe
 FINI : 26-les-combats-et-les-grandes-oeuvres
 posé : 27-de-la-communaute-de-jerusalem-aux-martyrs
 posé : 27-l-empire-chretien-et-la-naissance-du-monachisme
+posé : 28-de-nicee-i-a-chalcedoine
