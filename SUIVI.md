@@ -162,3 +162,4 @@ NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : 
 posé : 80-la-loi
 posé : 94-la-priere
 posé : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
+posé : 77-la-fin-des-temps
