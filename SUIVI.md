@@ -173,3 +173,5 @@ FINI : 97-le-moyen-age
 FINI : 97-de-saint-ignace-au-xxe-siecle
 FINI : 101-la-mission
 FINI : 103-l-oecumenisme
+À DÉCIDER : cours 99/7 leçon 9, phrase « Si un enfant révèle une violence… » (relecture-99, partie 3) ; note « Un chemin d'espérance » (Nostra aetate, 16 sept. 2026) absente des cours 104 ; rapport du 30 sept. 2026 sur le Code
+posé : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
