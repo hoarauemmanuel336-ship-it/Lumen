@@ -149,3 +149,4 @@ posé : 93-la-famille-le-travail-l-economie-et-les-ideologies
 posé : 82-les-vertus-cardinales-et-leurs-annexes
 posé : 79-l-acte-moral
 posé : 83-le-peche
+posé : 82-les-vertus-theologales
