@@ -70,7 +70,6 @@ FINI : 24-jean-chrysostome-et-cyrille-d-alexandrie
 FINI : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
 FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
-FINI : 26-les-combats-et-les-grandes-oeuvres
 posé : 27-de-la-communaute-de-jerusalem-aux-martyrs
 posé : 27-l-empire-chretien-et-la-naissance-du-monachisme
 posé : 28-de-nicee-i-a-chalcedoine
@@ -86,3 +85,4 @@ posé : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
 posé : 32-des-lumieres-a-vatican-i
 posé : 33-de-leon-xiii-a-pie-xii
 FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
+FINI : 26-les-combats-et-les-grandes-oeuvres
