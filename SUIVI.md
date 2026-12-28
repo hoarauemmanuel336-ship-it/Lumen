@@ -108,3 +108,4 @@ posé : 47-les-paraboles-et-les-miracles
 posé : 47-les-disciples-et-la-montee-vers-jerusalem
 posé : 48-la-passion
 posé : 49-le-sacrifice-de-la-croix-et-le-salut
+posé : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
