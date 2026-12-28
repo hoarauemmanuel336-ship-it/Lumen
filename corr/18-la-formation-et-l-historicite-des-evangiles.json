@@ -1,0 +1,290 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Trois sortes de matière », dernier paragraphe (l. 198)",
+  "avant": "Marc est donc au centre du réseau : il est la source des deux autres, ou bien le point où ils se rejoignent.",
+  "apres": "Marc est donc au centre du réseau : il peut être la source des deux autres, le maillon entre eux, ou le point où ils se rejoignent.",
+  "raison": "Il y a trois places possibles. La phrase exclut l'hypothèse de saint Augustin (Matthieu, puis Marc, puis Luc), que le tableau donne juste après en première ligne.",
+  "source": "02.txt l. 662 et 729 (Butler : « au début, au milieu d'une chaîne ou au confluent »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Des noms et des lieux », dernier paragraphe (l. 377)",
+  "avant": "Luc place la naissance de Jésus lors d'un recensement fait sous Quirinius, gouverneur de Syrie. L'historien Josèphe date ce recensement de l'an 6, alors qu'Hérode, sous qui Jésus est né, est mort en 4 avant notre ère. Plusieurs solutions ont été proposées, et aucune ne fait l'unanimité.",
+  "apres": "Luc place la naissance de Jésus au temps du roi Hérode, comme Matthieu, et lors d'un recensement fait sous Quirinius, gouverneur de Syrie. Or Hérode est mort en 4 avant notre ère, et l'historien Josèphe date de l'an 6 le recensement de Quirinius. Certains supposent que Quirinius avait déjà exercé une charge en Orient, d'autres comprennent que le recensement eut lieu avant qu'il fût gouverneur. Aucune solution ne fait l'unanimité.",
+  "raison": "Le lecteur doit savoir que la date sous Hérode vient de Luc lui-même (et de Matthieu) : c'est ce qui fait la difficulté. Et dire « plusieurs solutions » sans en nommer une laisse croire qu'on les cache.",
+  "source": "Luc 1:5 et 2:2 ; 05.txt l. 724-727 ; 07.txt l. 1004",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré sur 1912 (l. 223)",
+  "avant": "mais ne permettait pas de défendre librement la théorie des deux sources : beaucoup s'en servaient pour éloigner les Évangiles des Apôtres.",
+  "apres": "mais ne permettait pas de défendre librement la théorie des deux sources : elle la jugeait sans appui dans la tradition, et beaucoup s'en servaient pour éloigner les Évangiles des Apôtres.",
+  "raison": "La raison que donne la réponse elle-même manquait ; l'abrégé ne gardait que la raison de contexte.",
+  "source": "02.txt l. 1068-1069 et 1125 (« sans appui dans la tradition ni dans un argument historique »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré sur 1912 (l. 223)",
+  "avant": "En 1955, son secrétaire a précisé que la recherche est libre",
+  "apres": "En 1955, son secrétaire a précisé, dans un article, que la recherche est libre",
+  "raison": "Degré d'autorité : la précision vient de deux articles du secrétaire et du sous-secrétaire, et non d'une nouvelle réponse de la Commission.",
+  "source": "02.txt l. 1079 et 1107",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La réponse du concile », 2e paragraphe (l. 279)",
+  "avant": "Dire les récits « vrais et sincères » leur paraissait insuffisant, car un auteur sincère peut se tromper.",
+  "apres": "Dire seulement que les évangélistes rapportent des choses « vraies et sincères », comme le texte le fait encore, leur paraissait insuffisant, car un auteur sincère peut se tromper.",
+  "raison": "On croirait que le concile a retiré ces mots. Il les a gardés, et l'abrégé les cite d'ailleurs à la leçon 2 (l. 119) comme parole du concile.",
+  "source": "07.txt l. 568 (la commission « garde “vraies et sincères” ») ; Dei Verbum 19",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La réponse du concile », 1er paragraphe (l. 278)",
+  "avant": "l'historicité des quatre Évangiles : ils transmettent fidèlement ce que Jésus, le Fils de Dieu, a réellement fait et enseigné durant sa vie",
+  "apres": "l'historicité des quatre Évangiles. Elle a toujours tenu et tient qu'ils transmettent fidèlement ce que Jésus, le Fils de Dieu, a réellement fait et enseigné durant sa vie",
+  "raison": "Le concile dit la foi constante de l'Église (« a tenu et tient fermement et avec la plus grande constance ») ; c'est une partie de ce qu'il affirme.",
+  "source": "07.txt l. 552 et 557 ; Dei Verbum 19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Des mythes ? », 3e paragraphe (l. 296)",
+  "avant": "Un mythe demande des générations, et les Évangiles",
+  "apres": "Un mythe demande d'ordinaire des générations, et les Évangiles",
+  "raison": "Observation d'historiens, donnée par le cours avec cette réserve.",
+  "source": "07.txt l. 164 et 167 (« d'ordinaire », « normalement »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3 (l. 329)",
+  "avant": "On peut ajouter que le temps a manqué pour une légende.",
+  "apres": "On peut ajouter que des témoins vivaient encore quand ces récits ont été écrits, ce qui laissait peu de temps à une légende.",
+  "raison": "Même réserve, et le lecteur voit la raison.",
+  "source": "07.txt l. 164, 167 et 696",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Des hypothèses », dernier paragraphe (l. 212)",
+  "avant": "Beaucoup supposent une première œuvre de l'Apôtre, aujourd'hui perdue, puis l'Évangile grec. La question reste libre.",
+  "apres": "De nombreux exégètes catholiques supposent une première œuvre de l'Apôtre, aujourd'hui perdue, puis l'Évangile grec ; d'autres pensent à un simple recueil de paroles ou à une confusion des anciens. La question reste libre.",
+  "raison": "Une seule des quatre interprétations était donnée, comme la plus répandue ; le cours dit qu'aucune ne s'impose et précise qui la tient.",
+  "source": "02.txt l. 981-995 (« Les interprétations ») ; diagramme, « Le témoignage de Papias »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (l. 419)",
+  "avant": "La différence rassure plutôt : les évangélistes n'ont pas cherché à s'aligner.",
+  "apres": "La différence rassure plutôt : même si l'un a pu lire l'autre, ils n'ont pas cherché à s'aligner.",
+  "raison": "La leçon 3 vient d'enseigner que Matthieu, Marc et Luc sont liés par l'écriture ; sans ce rappel, le lecteur voit une contradiction.",
+  "source": "Leçon 3 de l'abrégé, l. 188-198 ; 07.txt, leçon 11 (« n'ont pas cherché à effacer leurs différences »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, à retenir (l. 398)",
+  "avant": "des récits identiques feraient soupçonner une entente.",
+  "apres": "des récits identiques en tout feraient soupçonner une entente.",
+  "raison": "Les synoptiques ont des phrases identiques (leçon 3) : c'est l'accord en tout qui serait suspect.",
+  "source": "Diagramme, « Des témoins sincères » (« qui s'accordent en tout »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2 (l. 433)",
+  "avant": "puis montrez que la communauté n'a pas inventé la parole.",
+  "apres": "puis dites ce qui indique que la communauté n'a pas inventé la parole.",
+  "raison": "L'argument est un indice sérieux, et non une démonstration.",
+  "source": "Règle des degrés de certitude (CONSIGNE)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2 (l. 434)",
+  "avant": "Une communauté qui aurait créé cette parole lui aurait donné un sens clair.",
+  "apres": "Une communauté qui aurait créé cette parole lui aurait sans doute donné un sens clair.",
+  "raison": "Même raison.",
+  "source": "Règle des degrés de certitude (CONSIGNE)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 2 (l. 84)",
+  "avant": "parce qu'ils venaient des Apôtres, s'accordaient",
+  "apres": "parce qu'ils venaient des Apôtres ou de leur entourage, s'accordaient",
+  "raison": "Le corrigé vient justement d'expliquer cette précision, puis la perd.",
+  "source": "Dei Verbum 18 ; 01.txt, leçon 15",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Eux seuls » (l. 42)",
+  "avant": "Marcion ne gardait qu'un Évangile de Luc mutilé.",
+  "apres": "Marcion, qui rejetait l'Ancien Testament, ne gardait qu'un Évangile de Luc mutilé.",
+  "raison": "Marcion n'est pas présenté, et sa raison explique la mutilation.",
+  "source": "01.txt l. 242 et 246",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Une nouvelle avant d'être un livre » (l. 24)",
+  "avant": "vers 150, saint Justin parle",
+  "apres": "vers 150, le philosophe chrétien saint Justin parle",
+  "raison": "Nom propre non présenté.",
+  "source": "01.txt l. 153",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau des hypothèses (l. 205)",
+  "avant": "<td>Griesbach (1789-1790)</td>",
+  "apres": "<td>Griesbach, savant allemand (1789-1790)</td>",
+  "raison": "Nom propre non présenté.",
+  "source": "02.txt l. 56 et 467",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau des hypothèses (l. 207)",
+  "avant": "<td>Farrer (1955)</td>",
+  "apres": "<td>Farrer, théologien anglican (1955)</td>",
+  "raison": "Nom propre non présenté.",
+  "source": "02.txt l. 778",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Écrits du vivant des témoins » (l. 361)",
+  "avant": "des savants sérieux en proposent de plus hautes.",
+  "apres": "des savants sérieux en proposent de plus anciennes.",
+  "raison": "« Date haute » est un terme de métier qu'un novice peut comprendre à l'envers. Le corrigé 1 dit déjà « plus anciennes ».",
+  "source": "07.txt, leçon 7, « Les dates proposées »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 2, leçon 3, « Marc, le moyen terme » (02.txt l. 221)",
+  "avant": "et en gardant ce qu’ils avaient en commun. Les deux lectures rendent compte du moyen terme, et c’est pourquoi",
+  "apres": "et en gardant ce qu’ils avaient en commun. Elle peut enfin vouloir dire que Marc se tient entre les deux, après Matthieu et avant Luc. Ces trois lectures rendent compte du moyen terme, et c’est pourquoi",
+  "raison": "Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.",
+  "source": "02.txt l. 662, 664 et 729",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 2, leçon 3, encadré (02.txt l. 222)",
+  "avant": "soit à l’origine des deux autres, soit à leur confluent. Confondre ces deux choses",
+  "apres": "soit à l’origine des deux autres, soit entre eux, soit à leur confluent. Confondre le centre et l’origine",
+  "raison": "Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.",
+  "source": "02.txt l. 662, 664 et 729",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 2, leçon 3, l'essentiel (02.txt l. 240)",
+  "avant": "Marc est au centre du réseau, à l’origine ou au confluent, sans dire encore lequel.",
+  "apres": "Marc est au centre du réseau, à l’origine, entre les deux autres ou au confluent, sans dire encore lequel.",
+  "raison": "Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.",
+  "source": "02.txt l. 662, 664 et 729",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 2, leçon 3, corrigé « Le moyen terme » (02.txt l. 257)",
+  "avant": "Cette situation peut s’expliquer de deux façons.",
+  "apres": "Cette situation peut s’expliquer de trois façons.",
+  "raison": "Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.",
+  "source": "02.txt l. 662, 664 et 729",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 2, leçon 3, corrigé « Le moyen terme » (02.txt l. 257)",
+  "avant": "et garder surtout ce qu’ils avaient en commun. Dans les deux cas, Marc est au milieu.",
+  "apres": "et garder surtout ce qu’ils avaient en commun. Si Marc a écrit après Matthieu et avant Luc, il a suivi l’un, et l’autre l’a suivi. Dans les trois cas, Marc est au milieu.",
+  "raison": "Le cours se contredit : sa leçon 8 (l. 662 et 729) compte trois places possibles pour le moyen terme, dont celle d'Augustin, Marc entre Matthieu et Luc.",
+  "source": "02.txt l. 662, 664 et 729",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 7, leçon 8 (07.txt l. 773)",
+  "avant": "copié huit siècles après l’auteur. Pour la",
+  "apres": "copié plus de sept siècles après l’auteur. Pour la",
+  "raison": "De 116 environ au IXe siècle, l'écart est au plus de 784 ans. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Dates du cours lui-même (07.txt, tableau de la leçon 8)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 7, leçon 8 (07.txt l. 774)",
+  "avant": "faite huit cents ans plus tard",
+  "apres": "faite plus de sept cents ans plus tard",
+  "raison": "De 116 environ au IXe siècle, l'écart est au plus de 784 ans. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Dates du cours lui-même (07.txt, tableau de la leçon 8)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 7, leçon 8, corrigé (07.txt l. 828)",
+  "avant": "copié au IXe siècle, huit siècles après l’auteur",
+  "apres": "copié au IXe siècle, plus de sept siècles après l’auteur",
+  "raison": "De 116 environ au IXe siècle, l'écart est au plus de 784 ans. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Dates du cours lui-même (07.txt, tableau de la leçon 8)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Marc, le moyen terme »",
+  "avant": "Il est donc au cœur du réseau, à l’origine ou au point où les deux autres se rejoignent ;",
+  "apres": "Il est donc au cœur du réseau, à l’origine, entre les deux autres ou au point où ils se rejoignent ;",
+  "raison": "Même erreur que dans le cours 2 : l'hypothèse d'Augustin, dessinée juste après, est exclue.",
+  "source": "02.txt l. 662, 664 et 729",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise des copies, Tacite",
+  "avant": "style=\"width:80%\"></div><span class=\"fms-bl\" style=\"left:80%\">8 siècles</span>",
+  "apres": "style=\"width:73%\"></div><span class=\"fms-bl\" style=\"left:73%\">7 siècles</span>",
+  "raison": "L'explication du même élément dit « plus de sept siècles ». La barre compte 10 % par siècle ; elle se raccourcit avec l'étiquette. À regarder en capture.",
+  "source": "Dates du cours lui-même (07.txt, tableau de la leçon 8)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise des dates, « Paul chez Pierre »",
+  "avant": "<div class=\"fda-d\">il reçoit la formule de foi</div>",
+  "apres": "<div class=\"fda-d\">il y reçoit sans doute la formule de foi</div>",
+  "raison": "Le cours donne la chose comme vraisemblable et laisse deux moments possibles ; et Paul écrit, juste avant cette visite, qu'il tient l'Évangile d'une révélation de Jésus Christ. Erreur relevée par le rédacteur, confirmée.",
+  "source": "01.txt l. 441 ; 07.txt l. 666 ; Galates 1:11-12 et 1:18",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise des dates, explication « Paul reçoit la tradition »",
+  "avant": "Paul passe quinze jours à Jérusalem auprès de Pierre : il tient ce qu’il annonce de ceux qui avaient vu.",
+  "apres": "Paul passe quinze jours à Jérusalem auprès de Pierre : c’est sans doute là, ou peu après sa conversion, qu’il l’a reçue.",
+  "raison": "Le cours donne la chose comme vraisemblable et laisse deux moments possibles ; et Paul écrit, juste avant cette visite, qu'il tient l'Évangile d'une révélation de Jésus Christ. Erreur relevée par le rédacteur, confirmée.",
+  "source": "01.txt l. 441 ; 07.txt l. 666 ; Galates 1:11-12 et 1:18",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "archéologie, Luc 3:1-2",
+  "avant": "par sept autorités en place, souverains",
+  "apres": "par sept autorités du moment, souverains",
+  "raison": "Caïphe seul était grand prêtre en charge ; Anne était un ancien grand prêtre. Erreur relevée par le rédacteur, confirmée.",
+  "source": "07.txt l. 969",
+  "gravite": "léger"
+ }
+]
