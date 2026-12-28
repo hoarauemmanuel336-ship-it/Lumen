@@ -35,3 +35,4 @@ FINI : 11-l-inspiration-la-verite-et-le-canon
 posé : 17-ceux-d-apres-l-exil
 posé : 17-jeremie-les-lamentations-et-baruch
 posé : 20-hebreux
+posé : 19-les-thessaloniciens-et-les-pastorales

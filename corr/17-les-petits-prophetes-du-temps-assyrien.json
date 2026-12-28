@@ -21,7 +21,7 @@
   "cible": "abrege",
   "ou": "leçon 3, Dieu et non un homme, 1er paragraphe (l. 198)",
   "avant": "L'enfant s'est détourné, et le châtiment devrait suivre. {Osée 11:8|Comment t’abandonnerais-je, Éphraïm ?} dit Dieu à ce peuple, qu'il appelle du nom de sa tribu la plus importante. Il s'y refuse : {Osée 11:9|",
-  "apres": "L'enfant s'est détourné : l'Assyrie sera son maître, et le royaume tombera. Mais Dieu refuse de l'anéantir. {Osée 11:8|Comment t’abandonnerais-je, Éphraïm ?} demande-t-il à ce peuple, qu'il appelle du nom de sa tribu la plus importante. Il répond lui-même : {Osée 11:9|",
+  "apres": "L'enfant s'est détourné : l'Assyrie sera son maître, et le royaume tombera. Mais Dieu refuse d'anéantir son enfant. {Osée 11:8|Comment t’abandonnerais-je, Éphraïm ?} demande-t-il à ce peuple, qu'il appelle du nom de sa tribu la plus importante. Il répond lui-même : {Osée 11:9|",
   "raison": "Le texte laisse croire que le châtiment n'a pas lieu, alors que la leçon 1 dit que le royaume disparaît en 722 et qu'Osée 11:5-6 annonce l'Assyrie. Dieu refuse la destruction totale, celle d'Adma et de Çeboïm. Nuance du cours perdue, et contradiction interne.",
   "source": "Osée 11:5-11 ; cours 12, leçon 8 (12.txt l. 655-660 et 678-679)",
   "gravite": "important"
@@ -84,7 +84,7 @@
   "cible": "abrege",
   "ou": "leçon 4, Bethléem (l. 263)",
   "avant": "Quand Hérode demande où doit naître le Christ, les scribes citent cet oracle.",
-  "apres": "Quand le roi Hérode demande où doit naître le Christ, le roi promis, les grands prêtres et les scribes, les maîtres de la Loi, citent cet oracle.",
+  "apres": "Quand le roi Hérode demande où doit naître le Christ, le Messie promis, les grands prêtres et les scribes (les maîtres de la Loi) citent cet oracle.",
   "raison": "Les grands prêtres manquent ; « Hérode », « scribes » et le « Messie » de la phrase suivante arrivent sans explication.",
   "source": "Matthieu 2:4-6 ; cours 13, leçon 8",
   "gravite": "léger"
@@ -258,6 +258,33 @@
   "apres": "s'enracine dans les prophètes. Elle rappelle, comme Amos, que l'oppression du faible crie vers le ciel. Amos n'est ni un révolutionnaire ni un ennemi de toute richesse : il condamne la richesse volée et l'indifférence, et il appelle d'abord à revenir à Dieu :",
   "raison": "Coupe : la destination universelle des biens est traitée avec le septième commandement ; Amos n'en parle pas lui-même.",
   "source": "Cours 11, leçon 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "[L1] leçon 1, exercice 3 (l. 71-73)",
+  "avant": "<exercice nom=\"Peser une découverte\" niveau=\"2\">Vous lisez dans une note de bas de page que la fin du livre d'Amos a peut-être été ajoutée après l'exil. Que change cette information pour votre foi ? Que ne change-t-elle pas ?\n<corrige><p>Elle peut éclairer le texte, car on comprend mieux une promesse de reconstruction si l'on sait qu'elle a pu être lue par des gens dont la ville était en ruine. Elle reste une hypothèse, que d'autres savants refusent. Elle ne change rien à l'autorité du passage : l'Église reçoit le livre achevé comme inspiré, et cette fin en fait partie.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "COUPE DE L'EXERCICE 3 DE LA LEÇON 1, à poser ou à refuser d'un bloc (marquées [L1]). Ce que change la date d'un livre est déjà éprouvé en leçon 5, objectif et exercice 2, sur un cas plus parlant. L'encadré de la leçon 1 reste.",
+  "source": "CONSIGNE.md, « exercice qui double un autre »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "[L1] leçon 1, objectifs (l. 13)",
+  "avant": "<li>Dire ce que change, pour la foi, la date ou la formation d'un livre.</li>\n",
+  "apres": "",
+  "raison": "COUPE DE L'EXERCICE 3 DE LA LEÇON 1, à poser ou à refuser d'un bloc (marquées [L1]). ",
+  "source": "accord",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "[L1] leçon 1, autoévaluation (l. 78)",
+  "avant": "<je-sais exercices=\"3\">Je sais dire ce que change, pour la foi, la date ou la formation d'un livre.</je-sais>\n",
+  "apres": "",
+  "raison": "COUPE DE L'EXERCICE 3 DE LA LEÇON 1, à poser ou à refuser d'un bloc (marquées [L1]). ",
+  "source": "accord",
   "gravite": "léger"
  },
  {

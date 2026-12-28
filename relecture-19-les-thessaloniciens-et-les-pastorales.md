@@ -14,7 +14,7 @@ Les phrases prêtes à poser sont dans `corr/19-les-thessaloniciens-et-les-pasto
 8. **Leçon 1, exercice 1, ligne 51 (important) :** il ne faisait pas raconter la naissance de l'Église, que son « Je sais » promet. Question et corrigé complétés.
 9. Légers : « après la mort de Paul » (ligne 226) ; majuscule au milieu d'une phrase (1 Thessaloniciens 2:7) ; verset sans référence (ligne 159) ; « Relier deux Venues » alors que Paul n'en connaît qu'une (ligne 421).
 
-**Coupes proposées** : l'hymne de 1 Timothée 3:16, citée en entier sans être expliquée (ligne 289) ; 1 Timothée 6:6 (ligne 311) ; la vérification « Pourquoi un livre » (ligne 386) ; l'exercice de bilan « Déjouer une rumeur » (ligne 424), qui redit trois leçons ; le verset sur les « femmes » parmi les diacres, resserré. Ces coupes compensent à peu près les ajouts.
+**Coupes proposées** : l'hymne de 1 Timothée 3:16, citée en entier sans être expliquée (ligne 289) ; 1 Timothée 6:6 (ligne 311) ; la vérification « Pourquoi un livre » (ligne 386) ; l'exercice de bilan « Déjouer une rumeur » (ligne 424), qui redit trois leçons ; le verset sur les « femmes » parmi les diacres, resserré. Tout posé, l'abrégé gagne encore une centaine de mots sur 8 455, presque tous dans le passage sur les femmes.
 
 ## 2. Erreurs des cours et du diagramme
 
