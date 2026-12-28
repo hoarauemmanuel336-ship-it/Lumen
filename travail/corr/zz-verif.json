@@ -88,5 +88,14 @@
   "raison": "L'étiquette dépassait sur téléphone.",
   "gravite": "léger",
   "n": 1
+ },
+ {
+  "cible": "cours:82",
+  "ou": "cours 1, introduction",
+  "avant": "Il évoque une dame raide qui pince les lèvres, une morale de privations, une liste de choses à ne pas faire.",
+  "apres": "On y entend une morale sévère, une liste de choses à ne pas faire.",
+  "raison": "Image gratuite, que tu as relevée dès la première ligne du cours.",
+  "gravite": "léger",
+  "n": 1
  }
 ]
