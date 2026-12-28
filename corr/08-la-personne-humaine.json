@@ -1,0 +1,236 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exemple de la dépendance (l. 286)",
+  "avant": "Sa responsabilité dans ce verre est très diminuée. À une heure plus calme, il peut appeler un ami, rejoindre un groupe d'entraide, éviter la rue du bar.",
+  "apres": "Sa responsabilité dans ce verre peut être très diminuée. À une heure plus calme, il peut appeler un ami, se faire soigner, rejoindre un groupe d'entraide.",
+  "raison": "Le texte vient de dire que Dieu seul mesure la culpabilité, puis il la mesure. Le Catéchisme dit « peuvent être diminuées ». Les soins, que le cours nomme, manquaient : une dépendance se soigne.",
+  "source": "Catéchisme 1735 ; cours 5, leçon 9, 05.txt lignes 756 et 767",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2 (l. 315)",
+  "avant": "L'enfance de ce jeune homme diminue sans doute sa responsabilité, sans qu'on puisse dire de combien : Dieu seul voit le cœur.",
+  "apres": "L'enfance de ce jeune homme peut diminuer sa responsabilité, et Dieu seul sait de combien : il voit le cœur.",
+  "raison": "Même défaut : on affirme une diminution que l'on dit ne pas pouvoir mesurer.",
+  "source": "Catéchisme 1735 ; cours 5, leçon 9, 05.txt ligne 806",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, corrigé 1 (l. 456)",
+  "avant": "ce qui n'a pas de matière ne se décompose pas. La lyre peut se briser sans que celui qui comprend cesse d'exister.</p>",
+  "apres": "ce qui n'a pas de matière ne se décompose pas.</p>",
+  "raison": "« Celui qui comprend » est l'homme, et l'homme meurt : c'est l'âme qui demeure, et la même leçon dit que l'âme n'est pas l'homme entier. La phrase contredit la leçon et n'ajoute rien.",
+  "source": "Leçon 7, « Mon âme n'est pas moi » ; cours 8, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, « mourir dans la dignité » (l. 504)",
+  "avant": "S'il s'agit de mettre fin à une vie devenue indigne, elle prend une dignité blessée pour une dignité perdue.",
+  "apres": "S'il s'agit de mettre fin à une vie que l'on juge indigne, elle prend une dignité blessée pour une dignité perdue, et c'est ce que l'Église refuse dans l'euthanasie.",
+  "raison": "« Une vie devenue indigne » semble pris au compte du texte, et peut blesser un malade. Le jugement de l'Église sur l'euthanasie, présent dans le cours et dans l'abrégé du cinquième commandement, avait disparu.",
+  "source": "Cours 9, leçon 7, 09.txt ligne 649 ; abrégé 86, leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, moment de la création de l'âme (l. 435)",
+  "avant": "Elle enseigne fermement que l'être humain doit être respecté et traité comme une personne dès sa conception.</p></attention>",
+  "apres": "L'embryon n'en est pas moins protégé : elle enseigne fermement que l'être humain doit être respecté et traité comme une personne dès sa conception, car un simple doute suffirait à interdire de le supprimer.</p></attention>",
+  "raison": "Le lien entre les deux phrases manquait : un novice peut croire que la question ouverte autorise quelque chose. Même raison que dans l'abrégé de bioéthique (le chasseur devant le fourré).",
+  "source": "Cours 8, leçon 8, 08.txt ligne 664 ; Evangelium vitae 60 ; abrégé 87, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, l'âme de l'animal (l. 39)",
+  "avant": "Tout ce qu'il fait passe par ses sens.",
+  "apres": "Tout ce qu'il fait passe par son corps.",
+  "raison": "La raison donnée est inexacte : se nourrir ou digérer ne passe pas par les sens. L'argument est que toutes ses activités se font par des organes, comme le dit le corrigé 3.",
+  "source": "Cours 1, leçon 7 ; cours 8, leçon 1 (« n'agissent que par des organes »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3 (l. 125)",
+  "avant": "Certains chrétiens de Corinthe raisonnaient ainsi, et saint Paul leur répond que leur corps est le temple de l'Esprit Saint. L'âme ne porte pas le corps comme un vêtement : il est la personne elle-même, telle qu'on peut la voir et la toucher.",
+  "apres": "À des chrétiens de Corinthe qui se croyaient tout permis, saint Paul répond que leur corps est le temple de l'Esprit Saint. L'âme ne porte pas le corps comme un vêtement : c'est la personne elle-même que l'on voit et que l'on touche en lui.",
+  "raison": "Que les Corinthiens aient raisonné exactement ainsi est une supposition, absente du cours ; ce que Paul leur reproche, lui, est dans la lettre. Et le corps n'est pas à lui seul la personne : il en fait partie.",
+  "source": "1 Corinthiens 6:12-19 ; cours 2, leçon 11 (« le corps est de la personne »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, encadré sur la mémoire (l. 426)",
+  "avant": "Un vieillard qui perd la mémoire ne perd pas son âme. Le cerveau qui fournit à la pensée ses images est atteint ; l'âme demeure, avec tout ce qu'elle est.",
+  "apres": "Une personne âgée qui perd la mémoire ne perd pas son âme. Le cerveau, qui fournit à la pensée ses images, est atteint ; l'âme demeure tout entière.",
+  "raison": "Mot plus respectueux pour les malades et leurs proches, le même que dans les textes de l'Église.",
+  "source": "Dignitas infinita 24 (« la personne âgée non autonome ») ; cours 8, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3 (l. 551)",
+  "avant": "Une machine donne le résultat pour lequel on l'a réglée ; choisir, c'est juger d'un bien et en répondre.",
+  "apres": "Une machine calcule un résultat sans rien vouloir ; choisir, c'est juger d'un bien et en répondre.",
+  "raison": "Les systèmes décrits dans la leçon 3 donnent aussi des réponses que personne n'a réglées, parfois fausses.",
+  "source": "Leçon 3 de l'abrégé ; cours 3, leçon 11, 03.txt lignes 927 et suivantes",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3 (l. 550)",
+  "avant": "<exercice nom=\"Répondre à une époque\" niveau=\"3\" lecons=\"3 5 8\">",
+  "apres": "<exercice nom=\"Répondre à une époque\" niveau=\"3\" lecons=\"3 4 8\">",
+  "raison": "« Ce qu'est choisir » est enseigné à la leçon 4, non à la 5.",
+  "source": "Plan de l'abrégé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2 (l. 547)",
+  "avant": "<exercice nom=\"Tenir les deux bouts\" niveau=\"2\" lecons=\"2 5 6 7\">",
+  "apres": "<exercice nom=\"Tenir les deux bouts\" niveau=\"2\" lecons=\"2 3 5 6 7\">",
+  "raison": "Le premier exemple du corrigé, les images du cerveau, vient de la leçon 3.",
+  "source": "Plan de l'abrégé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 3, fonctionnalistes (l. 165)",
+  "avant": " Certains philosophes, dits fonctionnalistes, objectent que l'esprit n'est lui-même qu'un traitement de l'information. Ils supposent ce qu'il faudrait prouver, que comprendre se réduit à traiter des données.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : débat de spécialistes, un nom d'école de plus, repris nulle part.",
+  "source": "CONSIGNE, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 3, encadré (l. 160)",
+  "avant": "est une thèse de philosophie, que l'imagerie ne prouve pas : elle montrerait la même activité si le cerveau ne faisait que fournir les images.</p>",
+  "apres": "est une thèse de philosophie, que l'imagerie ne prouve pas.</p>",
+  "raison": "Coupe : c'est mot pour mot la réponse de l'exercice 2, que le lecteur doit trouver.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 3, dernière phrase sur la note (l. 166)",
+  "avant": " La note rappelle aussi que la valeur d'un homme ne se mesure pas aux tâches qu'il sait accomplir.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : toute la leçon 8 le dit, et le corrigé 3 du bilan aussi.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 4, mots clés (l. 240)",
+  "avant": "<mot terme=\"Béatitude\">Le bonheur parfait, auquel rien ne manque, et que la volonté veut par nature.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le mot n'est employé nulle part dans l'abrégé.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 5, carte « Par le milieu » (l. 278)",
+  "avant": " Saint François d'Assise, fils d'un riche marchand, a choisi la pauvreté.</carte>",
+  "apres": "</carte>",
+  "raison": "Coupe : exemple absent des cours, et la phrase d'avant suffit.",
+  "source": "CONSIGNE ; cours 5, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 6, les stoïciens (l. 355)",
+  "avant": " Le sage stoïcien, dans l'Antiquité, voulait n'éprouver aucune passion. Saint Augustin répond qu'il faut moins demander si un homme craint que ce qu'il craint. Une colère",
+  "apres": " Une colère",
+  "raison": "Coupe : débat ancien, non repris ; l'exemple de Jésus, juste après, répond mieux à celui qui croit qu'il ne faudrait rien ressentir.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 6, perte de la charité (l. 369)",
+  "avant": " La charité se perd aussi autrement qu'une vertu acquise : un seul péché mortel la fait perdre, et Dieu peut la rendre d'un coup dans le sacrement du pardon.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : « péché mortel » n'est pas expliqué, et le point relève des cours sur le péché et la charité ; aucun objectif ni exercice ne s'en sert.",
+  "source": "CONSIGNE (tout terme est défini là où il paraît)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 7, le signe du désir (l. 425)",
+  "avant": "<p>Saint Thomas ajoute un signe. L'animal fuit le danger présent ; l'homme, qui conçoit une durée sans fin, désire par nature exister toujours, et un désir inscrit dans la nature n'est pas fait pour rien.</p>\n",
+  "apres": "",
+  "raison": "Coupe : signe qui confirme sans prouver, sans la mise en garde du cours (un souhait ne prouve rien) ; les quatre pas suffisent.",
+  "source": "Cours 8, leçon 6 ; CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 7, Duns Scot (l. 430)",
+  "avant": "Jean Duns Scot, théologien franciscain mort en 1308, les jugeait probables plutôt que rigoureux ; d'autres y voient une vraie démonstration.",
+  "apres": "Certains théologiens les jugent probables, d'autres y voient une vraie démonstration.",
+  "raison": "Coupe : un nom propre de moins, la nuance reste entière.",
+  "source": "Cours 8, leçon 6, 08.txt ligne 492",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 8, Jean-Paul II (l. 488)",
+  "avant": " Saint Jean-Paul II, avant d'être pape, allait plus loin : la seule attitude pleinement juste envers une personne est de l'aimer.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : second auteur, idée reprise nulle part ; la règle de Kant suffit ici.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 8, mots clés (l. 523)",
+  "avant": "<mot terme=\"Dignitas infinita\">Déclaration du Dicastère pour la doctrine de la foi sur la dignité humaine, approuvée par le pape François en 2024.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : répète la phrase de la leçon qui présente le texte.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "libre arbitre, « agir ou non » (ligne 1034)",
+  "avant": "Aucun objet ne l’enlève, puisqu’on peut toujours ne pas y penser.",
+  "apres": "En cette vie, aucun objet ne l’enlève, puisqu’on peut toujours ne pas y penser.",
+  "raison": "Erreur relevée par le rédacteur, confirmée : la condition « en cette vie » est perdue ; les saints du ciel adhèrent nécessairement à Dieu.",
+  "source": "Cours 5, leçon 4 (À retenir) et leçon 12 ; Somme de théologie I-II, q. 10, a. 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "habitus, perte (ligne 1441)",
+  "avant": "un seul péché grave peut la perdre.",
+  "apres": "un seul péché mortel la fait perdre.",
+  "raison": "Le cours dit « péché mortel » : une matière grave sans pleine connaissance ni plein consentement ne fait pas perdre la charité. Et ce n'est pas le péché qui perd la charité, c'est lui qui la fait perdre.",
+  "source": "Cours 7, leçon 7 ; Catéchisme 1855-1859",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:08",
+  "ou": "cours 5, leçon 9, exemple (ligne 5847)",
+  "avant": "Sa responsabilité dans ce verre est très diminuée : le manque",
+  "apres": "Sa responsabilité dans ce verre peut être très diminuée : le manque",
+  "raison": "Le Catéchisme dit « peuvent être diminuées » ; la même leçon dit que Dieu seul mesure la culpabilité.",
+  "source": "Catéchisme 1735 ; 05.txt lignes 756 et 768",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:08",
+  "ou": "cours 5, leçon 9, corrigé « La rechute » (ligne 5889)",
+  "avant": "sa responsabilité dans ce verre est très diminuée, comme le dit le Catéchisme",
+  "apres": "sa responsabilité dans ce verre peut être très diminuée, comme le dit le Catéchisme",
+  "raison": "Même raison : le Catéchisme ne l'affirme pas de chaque cas.",
+  "source": "Catéchisme 1735",
+  "gravite": "léger"
+ }
+]

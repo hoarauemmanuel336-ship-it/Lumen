@@ -1,0 +1,408 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 3, après le tableau",
+  "avant": "Saint Thomas éclaire les deux premières. Créer, c'est donner l'être. Si un pied était posé dans la poussière de toute éternité, l'empreinte viendrait encore du pied ; de même, un monde qui aurait toujours existé dépendrait entièrement de Dieu. Selon lui, la raison ne peut prouver ni que le monde est éternel, ni qu'il a commencé ; on tient son commencement par la foi. D'autres docteurs, comme saint Bonaventure, pensaient qu'un monde créé et éternel se contredit : l'Église laisse cette question libre. Quant au savoir de Dieu, Thomas remarque",
+  "apres": "Saint Thomas éclaire les deux premières. Créer, c'est donner l'être : même un monde qui aurait toujours existé dépendrait entièrement de Dieu. Selon lui, la raison ne peut prouver ni que le monde est éternel, ni qu'il a commencé. Saint Bonaventure pensait au contraire qu'un monde créé et éternel se contredit. L'Église laisse les écoles débattre de ce que la raison peut prouver ici ; que le monde ait commencé, elle le tient pour une vérité de foi. Quant au savoir de Dieu, Thomas remarque",
+  "raison": "« L'Église laisse cette question libre » suit « on tient son commencement par la foi » : un novice peut croire que le commencement du monde est une opinion libre. Le cours distingue les deux niveaux avec soin. L'image du pied s'enlève au passage.",
+  "source": "03.txt, leçon 10, encadré « Trois niveaux d'autorité » et ligne 904",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des trois corrections, première ligne",
+  "avant": "<td>Dieu crée le monde à partir de rien, et le monde a commencé.</td></tr>",
+  "apres": "<td>Dieu crée le monde à partir de rien, et le monde a commencé (quatrième concile du Latran, 1215).</td></tr>",
+  "raison": "Seule la troisième ligne du tableau nommait son autorité ; celle-ci est de foi, elle aussi.",
+  "source": "03.txt, lignes 904 et 929 (Latran IV, repris par Vatican I)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 3, annonce du tableau",
+  "avant": "<p>Trois corrections étaient pourtant nécessaires.</p>",
+  "apres": "<p>Sur Dieu, le monde et l'âme, trois corrections étaient pourtant nécessaires.</p>",
+  "raison": "La liste paraissait fermée, alors que l'Église refuse aussi à Aristote l'esclavage par nature.",
+  "source": "03.txt, leçon 9, lignes 832 à 834",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 2, dernier paragraphe",
+  "avant": "Le bonheur parfait est de voir Dieu, et c'est un don de sa grâce.</p>",
+  "apres": "Le bonheur parfait est de voir Dieu, et c'est un don de sa grâce. L'Église rejette en revanche l'idée, défendue par Aristote, que certains hommes seraient esclaves par nature.</p>",
+  "raison": "Dire que la foi reçoit la morale d'Aristote sans dire ce qu'elle y refuse le plus nettement donne une image embellie ; le cours y insiste.",
+  "source": "03.txt, leçon 9, lignes 832 à 834",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 1",
+  "avant": "et l'esprit l'en dégage en comparant les hommes qu'il rencontre.",
+  "apres": "et l'esprit l'en dégage en laissant de côté ce qui distingue un homme d'un autre.",
+  "raison": "L'abstraction n'est pas une simple comparaison : l'esprit saisit la nature commune en laissant ce qui est propre à chacun.",
+  "source": "03.txt, ligne 136 ; diagramme, ligne 174",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 1, premières lignes",
+  "avant": "<p>Aristote, né à Stagire, dans le nord de la Grèce, en 384 avant Jésus-Christ, passe vingt ans",
+  "apres": "<p>Aristote (384-322 avant Jésus-Christ), né à Stagire, dans le nord de la Grèce, passe vingt ans",
+  "raison": "La date de mort manquait.",
+  "source": "03.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 2, Clément",
+  "avant": "par la Loi et les prophètes, Dieu parle lui-même, alors que la philosophie est un don plus indirect. Elle prépare, elle ne sauve pas.</p>",
+  "apres": "par la Loi et les prophètes, Dieu parle lui-même, alors que la philosophie est un don plus indirect. Elle mettait les Grecs sur le chemin de la justice, sans leur donner la justice entière, qui vient du Christ.</p>",
+  "raison": "« Elle ne sauve pas » est prêté à Clément, qui parle autrement : la philosophie était nécessaire aux Grecs « pour la justice » (I, 5, 28) et les a même « justifiés » un temps, mais non jusqu'à la justice entière (I, 20, 99). La phrase proposée garde sa pensée et la limite.",
+  "source": "05.txt, ligne 161 (Stromates I, 5, 28) ; Stromates I, 20, lu en traduction anglaise sur logoslibrary.org",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel",
+  "avant": "la philosophie a conduit les Grecs vers le Christ ; elle prépare, elle ne sauve pas.</li>",
+  "apres": "la philosophie a conduit les Grecs vers le Christ, sans jamais tenir sa place.</li>",
+  "raison": "Même raison.",
+  "source": "05.txt, ligne 168",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, première ligne",
+  "avant": "Le premier concile du Vatican (1870) enseigne qu'on peut le connaître avec certitude à partir des choses créées.",
+  "apres": "Le premier concile du Vatican (1870) a défini qu'on peut le connaître avec certitude à partir des choses créées.",
+  "raison": "Degré d'autorité : c'est une définition (Dei Filius, chapitre 2 et canon), comme le dit le cours.",
+  "source": "02.txt, lignes 1065 et 1105",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, après le tableau",
+  "avant": "<p>Ce que la raison peut connaître, elle ne l'atteint pas toujours, ni sans erreur.",
+  "apres": "<p>Ce que la raison peut connaître de Dieu, elle ne l'atteint pas toujours, ni sans erreur. C'est pourquoi la Révélation l'enseigne aussi, pour que tous puissent le connaître.",
+  "raison": "Le tableau en deux colonnes laisse croire que la Révélation ne porte que sur les mystères. L'Église enseigne qu'elle est utile aussi pour les vérités que la raison peut atteindre.",
+  "source": "02.txt, ligne 1349 ; Catéchisme 38",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 1, début",
+  "avant": "<p>Vers l'an 50, saint Paul parle à Athènes, devant l'assemblée de l'Aréopage. Il a remarqué",
+  "apres": "<p>Vers l'an 50, à Athènes, saint Paul discute avec des philosophes de deux écoles nées après Aristote, qui enseignaient surtout un art de vivre : les épicuriens et les stoïciens. On le conduit à l'Aréopage, où siégeait le vieux conseil de la cité. Il a remarqué",
+  "raison": "La partie s'intitule « Paul devant les philosophes » et ne les nomme pas ; les deux écoles ne paraissent nulle part dans l'abrégé. De plus, on discute si Paul a parlé devant le conseil ou seulement sur la colline.",
+  "source": "Actes 17:18-19 ; 05.txt, leçon 1 ; diagramme, ligne 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie 1, fin",
+  "avant": "Saint Augustin les mettra dans l'intelligence de Dieu, qui crée d'après eux.</p>",
+  "apres": "Des platoniciens, vers le temps des Apôtres et après, en feront les pensées d'un premier dieu ; saint Augustin les mettra dans l'intelligence du Dieu qui crée tout.</p>",
+  "raison": "L'idée passait pour une trouvaille d'Augustin. Elle vient du moyen platonisme, dont l'abrégé ne disait rien alors que le cours lui donne une leçon et le diagramme une case.",
+  "source": "02.txt, leçon 11 (Alcinoos, Didaskalikos 9)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie 2",
+  "avant": "L'homme menacé de mort fait penser à Socrate.",
+  "apres": "Celui qui a vu le Bien doit redescendre éclairer les autres, au risque de sa vie : on pense à Socrate.",
+  "raison": "L'exercice 2 demande pourquoi il « doit » redescendre ; la leçon ne disait nulle part qu'il le doit.",
+  "source": "02.txt, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie 3, dernier paragraphe",
+  "avant": "De là viennent quatre vertus que les chrétiens ont gardées et appelées cardinales :",
+  "apres": "De là viennent quatre vertus, que nomme aussi le livre de la Sagesse et que les chrétiens ont appelées cardinales :",
+  "raison": "Sans l'Écriture, les vertus cardinales semblent un simple emprunt à Platon.",
+  "source": "Sagesse 8:7 ; 02.txt, lignes 834 et 879",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie 1, premières lignes",
+  "avant": "<p>Platon, Athénien né en 428 ou 427 avant Jésus-Christ, est le disciple",
+  "apres": "<p>Platon, Athénien né en 428 ou 427 avant Jésus-Christ et mort en 348 ou 347, est le disciple",
+  "raison": "La date de mort manquait.",
+  "source": "02.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, dernière partie, récit",
+  "avant": "Il déclare qu'il obéira au dieu plutôt qu'aux Athéniens et ne cessera pas de philosopher. On le condamne à mort. Ses amis préparent son évasion ; il refuse, parce qu'il ne faut jamais répondre à l'injustice par l'injustice.",
+  "apres": "Il déclare qu'il obéira au dieu de Delphes plutôt qu'aux Athéniens : même si on lui en donnait l'ordre, il ne cesserait pas de philosopher. On le condamne à mort. Ses amis préparent son évasion ; il refuse, parce qu'il ne faut jamais répondre à l'injustice par l'injustice, et que fuir serait violer les lois de sa cité. Il n'accepte donc pas de faire le mal, mais il accepte de subir une peine injuste.",
+  "raison": "« Le dieu » reste sans nom pour un novice. Les lois de la cité, que donne le corrigé 3, n'étaient pas dans la leçon. Et le lecteur se demande comment le même homme désobéit puis se soumet : le cours répond.",
+  "source": "01.txt, leçon 12, dont l'encadré « Le refus de fuir » (Apologie 29d ; Criton 49-54)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, dernière partie, sources du récit",
+  "avant": "<p>Ces récits viennent surtout de Platon, qui les a mis en forme. Il était présent au procès, mais il dit lui-même avoir manqué le dernier jour. Son récit garde sans doute les grandes lignes du discours de Socrate, sans en être le procès-verbal.</p>",
+  "apres": "<p>Ces récits viennent surtout de Platon. Présent au procès, il garde sans doute les grandes lignes de la défense de Socrate. Le dernier jour, il était malade et absent, et les arguments sur l'âme qu'il prête alors à son maître sont plutôt les siens.</p>",
+  "raison": "« Son récit » venait après la mention du dernier jour et semblait s'y appliquer, alors que le cours réserve cette fiabilité à l'Apologie et dit que les arguments du Phédon relèvent de Platon.",
+  "source": "01.txt, lignes 1070 et 1086 (Phédon 59b)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, dernière partie, Justin",
+  "avant": "Le Christ étant le Verbe, la Raison divine qui éclaire tout homme, Socrate l'a connu « en partie » en vivant selon la raison.",
+  "apres": "Pour lui, le Christ est le Verbe, la Raison divine dont tout homme a reçu une part ; Socrate, qui vivait selon la raison, l'a donc connu « en partie », sans connaître son nom ni sa venue.",
+  "raison": "C'est la pensée de Justin, non un énoncé de l'Église ; et « connu le Christ » se comprend de travers sans la limite.",
+  "source": "01.txt, leçon 12 (Première Apologie 46 ; Seconde Apologie 10)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exemple du courage",
+  "avant": "<exemple><p>Il demande à un général, Lachès,",
+  "apres": "<exemple><p>Dans un dialogue de Platon, il demande à un général, Lachès,",
+  "raison": "La scène est racontée comme un fait ; c'est un dialogue de Platon.",
+  "source": "01.txt, leçon 10 (Lachès 190e-191c)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, définition de la maïeutique",
+  "avant": "Socrate, fils d'une sage-femme, le compare au métier de sa mère.</definition>",
+  "apres": "Chez Platon, Socrate, fils d'une sage-femme, le compare au métier de sa mère.</definition>",
+  "raison": "L'image ne vient que du Théétète ; on ne sait pas si elle est de Socrate.",
+  "source": "01.txt, leçon 10 (Théétète 149a-150d)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 1, vie de Plotin",
+  "avant": "étudie à Alexandrie, puis enseigne à Rome jusqu'à sa mort en 270. L'Église grandit alors dans la ville ; il ne nomme jamais le Christ. Son disciple Porphyre a publié ses traités en six groupes de neuf, les <i>Ennéades</i>. Plotin se voulait simple interprète de Platon, mais les historiens modernes ont donné un nom à l'école qui commence avec lui, le néoplatonisme.</p>",
+  "apres": "étudie à Alexandrie, enseigne à Rome à partir de 244 et meurt en 270. L'Église grandit alors dans la ville ; il ne nomme jamais le Christ. Son disciple Porphyre a publié ses traités en six groupes de neuf, les <i>Ennéades</i>. Il se voulait simple interprète de Platon ; les historiens ont nommé néoplatonisme l'école qui commence avec lui.</p>",
+  "raison": "Malade, Plotin a quitté Rome et il est mort en Campanie.",
+  "source": "04.txt, ligne 55",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 1, l'union",
+  "avant": "surtout à travers un auteur des environs de l'an 500, le Pseudo-Denys.",
+  "apres": "surtout à travers un auteur chrétien des environs de l'an 500, le Pseudo-Denys.",
+  "raison": "Rien ne disait qu'il est chrétien, et son nom fait croire le contraire.",
+  "source": "04.txt, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, partie 3, liste (coupe)",
+  "avant": "<li>Pour Empédocle, quatre éléments, le feu, l'air, la terre et l'eau, sont unis par l'Amour et séparés par la Haine.</li>\n",
+  "apres": "",
+  "raison": "Coupe : ne sert plus dans la suite ; Anaxagore et les atomistes suffisent.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3 (coupe)",
+  "avant": "il fait exister le ciel et la terre. Ranger une maison et la faire exister sont deux choses différentes. »</p>",
+  "apres": "il fait exister le ciel et la terre. »</p>",
+  "raison": "Coupe : la phrase redit la précédente.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, ouverture (coupe)",
+  "avant": "répondait non. Il faut comprendre pourquoi un esprit si pénétrant a pu le penser.</p>",
+  "apres": "répondait non.</p>",
+  "raison": "Coupe : la phrase n'apprend rien.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2 (coupe)",
+  "avant": "et qu'il l'attend de Dieu. Informer est donc utile, mais cela ne suffit pas à guérir une volonté.</p>",
+  "apres": "et qu'il l'attend de Dieu.</p>",
+  "raison": "Coupe : redite, qui réduit de plus la dépendance au tabac à un défaut de volonté.",
+  "source": "CONSIGNE.md, sujets douloureux",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2 (coupe)",
+  "avant": "il doit ce qu'il a vu à ceux qui restent enchaînés. La caverne raconte ainsi une conversion, puis une responsabilité, et le sort de Socrate montre ce qu'elle peut coûter.</p>",
+  "apres": "il doit ce qu'il a vu à ceux qui restent enchaînés, même au prix de sa vie, comme Socrate.</p>",
+  "raison": "Coupe : chute qui répète.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 1, l'unité (coupe)",
+  "avant": "<p>Une armée qui se disperse n'est plus une armée ; une maison dont les pierres s'éparpillent n'est plus une maison. Pour exister",
+  "apres": "<p>Une maison dont les pierres s'éparpillent n'est plus une maison. Pour exister",
+  "raison": "Coupe : second exemple.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 2, début (coupe)",
+  "avant": "<p>Un trou dans un drap n'est pas un morceau de tissu d'une autre sorte : c'est du tissu qui manque. La cécité, de même, est un manque dans un œil fait pour voir. Plotin pense le mal de cette façon.</p>",
+  "apres": "<p>La cécité n'est pas une chose ajoutée à l'œil : il lui manque la vue, pour laquelle il est fait. Plotin pense le mal de cette façon.</p>",
+  "raison": "Coupe : deux images pour une idée ; la cécité est celle du cours et suffit.",
+  "source": "04.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, encadré (coupe)",
+  "avant": "et la philosophie ne devient pas une seconde Écriture sainte. Certains Pères ont cru que Platon avait lu Moïse, tant il leur semblait proche ; les historiens n'en trouvent aucune trace.</p>",
+  "apres": "et la philosophie ne devient pas une seconde Écriture sainte.</p>",
+  "raison": "Coupe : détail d'érudition, hors des cours de la paire.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 3, début (coupe)",
+  "avant": "<p>Quand on récupère le bois d'une vieille maison, on laisse les planches pourries, on garde les bonnes poutres, et l'on bâtit une autre maison. Les Pères ont traité ainsi la philosophie. Saint Augustin prend une image de la Bible : les Hébreux, en quittant l'Égypte, emportèrent l'or des Égyptiens pour un meilleur usage.</p>",
+  "apres": "<p>Saint Augustin prend une image de la Bible : les Hébreux, en quittant l'Égypte, emportèrent l'or des Égyptiens pour un meilleur usage. Les Pères ont traité ainsi la philosophie.</p>",
+  "raison": "Coupe : deux images pour une idée ; celle d'Augustin fait autorité.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 3, troisième geste (coupe)",
+  "avant": "<li>Ils transforment ce qu'ils gardent. Les Idées de Platon deviennent les pensées du Créateur, et l'immortalité de l'âme s'ouvre sur la résurrection.</li>",
+  "apres": "<li>Ils transforment ce qu'ils gardent : l'immortalité de l'âme, par exemple, s'ouvre sur la résurrection.</li>",
+  "raison": "Coupe : l'exemple des Idées est la réponse même de l'exercice 3 et se trouve déjà à la leçon 3.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 3, après le tableau (coupe)",
+  "avant": "<p>Ce travail s'est fait sur des siècles. Les Pères ont surtout lu",
+  "apres": "<p>Les Pères ont surtout lu",
+  "raison": "Coupe : la phrase n'apprend rien.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 1 (coupe)",
+  "avant": "<exercice nom=\"Suivre une question\" niveau=\"2\" lecons=\"1 3 4 5\">D'où vient le monde ? Dites ce que répondent Anaxagore, Platon, Aristote et Plotin, puis ce qui leur manque à tous par rapport à la foi.\n<corrige><p>Pour Anaxagore, une Intelligence met en ordre un mélange primitif. Pour Platon, un artisan bon façonne un matériau d'après un modèle. Pour Aristote, le monde a toujours existé, et un premier moteur l'attire sans le faire exister. Pour Plotin, tout sort de l'Un, par nécessité et par degrés. Chacun a vu que le monde dépend d'un principe plus haut que lui. Il leur manque un Dieu qui fait tout exister à partir de rien, librement, et qui aime ce qu'il a fait.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : l'exercice refait, philosophe par philosophe, les exercices 3 de la leçon 1, 4 de la leçon 3, 3 de la leçon 4 et le tableau de la leçon 5. Les deux autres exercices relient vraiment les leçons.",
+  "source": "CONSIGNE.md, « exercice qui double un autre »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, dernier exercice (coupe)",
+  "avant": "dans l'Évangile, Dieu descend le premier. Les Pères ont pris des mots et des vérités aux platoniciens, et ils les ont corrigés chaque fois que la foi le demandait.</p>",
+  "apres": "dans l'Évangile, Dieu descend le premier.</p>",
+  "raison": "Coupe : redit la leçon 6.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3 (coupe)",
+  "avant": "alors que les trois Personnes sont égales et un seul Dieu. Au concile de Nicée, l'Église a justement refusé de faire du Fils un être inférieur au Père. Elle a repris le mot « hypostase », mais pour lui faire dire autre chose.</p>",
+  "apres": "alors que les trois Personnes sont égales et un seul Dieu.</p>",
+  "raison": "Coupe : deux réponses étaient demandées, elles sont données ; la suite redit la leçon.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie 3, verset (coupe)",
+  "avant": "{1 Corinthiens 6:19|Ne savez-vous pas que votre corps est le temple de l’Esprit Saint, qui est en vous et que vous tenez de Dieu, et que vous ne vous appartenez pas ?}",
+  "apres": "{1 Corinthiens 6:19|votre corps est le temple de l’Esprit Saint, qui est en vous}.",
+  "raison": "Coupe : la partie utile suffit.",
+  "source": "CONSIGNE.md (citation partielle d'un seul tenant)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 4, leçon 10, « Ce qui leur manquait »",
+  "avant": "« je ne l’y ai pas lu » (<i>Confessions</i> VII, 9, 13).",
+  "apres": "« je ne l’y ai pas lu » (<i>Confessions</i> VII, 9, 14).",
+  "raison": "Le Verbe fait chair est au paragraphe 14 ; le cours 2, leçon 12, le cite bien ainsi.",
+  "source": "Confessions VII, 9, 14 ; contenus/10.html, ligne 2752",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "Exode 3:14, à chaque citation du verset",
+  "avant": "“Voici ce que tu diras aux fils d’Israël : « Je Suis » m’a envoyé vers vous.”",
+  "apres": "“Voici ce que tu diras aux fils d’Israël : ‘Je Suis’ m’a envoyé vers vous.”",
+  "raison": "Guillemets du troisième niveau. Le verset paraît cinq fois dans le contenu du thème, dont trois hors de cette paire.",
+  "source": "etude-accord-bibles.md, règles du lexique",
+  "gravite": "léger",
+  "n": 5
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 3, leçon 8, description",
+  "avant": "choisir le juste milieu entre deux excès, et la prudence",
+  "apres": "choisir le juste milieu entre deux vices, et la prudence",
+  "raison": "Le milieu est entre un excès et un défaut ; la leçon elle-même le dit.",
+  "source": "03.txt, leçon 8, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 5, leçon 2, Clément",
+  "avant": "comme la pluie qui tombe sur tous. Elle prépare, elle ne sauve pas. Elle reste utile",
+  "apres": "comme la pluie qui tombe sur tous. Clément va jusqu’à écrire qu’elle a justifié les Grecs un temps, mais sans les conduire à la justice entière (<i>Stromates</i> I, 20) : elle prépare, sans tenir la place du Christ. Elle reste utile",
+  "raison": "La phrase actuelle prête à Clément une limite qu'il formule autrement, juste après l'avoir cité disant que la philosophie était nécessaire « pour la justice ».",
+  "source": "Stromates I, 20, lu en traduction anglaise sur logoslibrary.org",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "vie d'Aristote",
+  "avant": "<p>Aristote naît en Macédoine, fils d’un médecin de la cour.",
+  "apres": "<p>Aristote naît à Stagire, une ville grecque aux portes de la Macédoine, fils d’un médecin de la cour macédonienne.",
+  "raison": "Stagire est une cité grecque de Chalcidique, hors du royaume en 384.",
+  "source": "03.txt, lignes 19 et 20",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "l'oracle de Delphes",
+  "avant": "Sa sagesse tient en ceci : il sait qu’il ne sait pas.",
+  "apres": "Sa sagesse tient en ceci : il ne croit pas savoir ce qu’il ignore.",
+  "raison": "Le cours avertit que la formule « je sais que je ne sais rien » n'est pas chez Platon ; celle-ci en est trop proche.",
+  "source": "01.txt, leçon 10 (Apologie 21d)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la vertu",
+  "avant": "choisir le juste milieu entre deux excès : le courage entre la témérité et la lâcheté.",
+  "apres": "choisir le juste milieu entre un excès et un défaut : le courage entre la témérité et la lâcheté.",
+  "raison": "La lâcheté est un défaut, non un excès.",
+  "source": "03.txt, leçon 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Porphyre",
+  "avant": "Il tenait le Christ pour un sage, refusait",
+  "apres": "Il tenait le Christ pour un homme pieux, refusait",
+  "raison": "Mot du cours.",
+  "source": "04.txt, ligne 809",
+  "gravite": "léger"
+ }
+]

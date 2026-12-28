@@ -1,0 +1,308 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les religions, une recherche », dernier développement",
+  "avant": "<p>Ce qui distingue la foi chrétienne, c'est d'abord le sens de la marche. Dans ces religions, l'homme cherche Dieu ; dans la Révélation, Dieu vient à l'homme et lui parle.</p>",
+  "apres": "<p>Ce qui distingue la foi chrétienne, c'est d'abord le sens de la marche. Dans ces religions, l'homme cherche Dieu ; dans la Révélation, Dieu vient à l'homme et lui parle. L'Église les respecte donc, et elle ne cesse pas d'annoncer le Christ à tous. Le judaïsme est à part : Dieu a réellement parlé à Israël.</p>",
+  "raison": "Deux manques. Nostra aetate 2 joint au respect le devoir d'annoncer sans cesse le Christ, et le cours le dit dans la même phrase. Et le judaïsme, non nommé ici, paraît rangé parmi les recherches humaines, ce que la leçon 6 contredit quatre leçons plus loin.",
+  "source": "Nostra aetate 2 et 4 ; CEC 839 ; cours 2, leçon 9 (02.txt, encadré sur les deux erreurs) ; cours 6, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel, dernière ligne",
+  "avant": "<li>L'Église ne rejette rien de ce qui est vrai et saint dans les religions, sans les tenir toutes pour égales.</li>",
+  "apres": "<li>L'Église ne rejette rien de ce qui est vrai et saint dans les religions, sans les tenir toutes pour égales, et elle annonce le Christ à tous.</li>",
+  "raison": "Même manque dans la phrase que le lecteur retiendra.",
+  "source": "Nostra aetate 2 ; cours 2, leçon 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "Beaucoup ne l'exercent pas, ou en sont empêchés, et l'Église demande de ne pas juger leur bonne foi : un homme peut avoir reçu",
+  "apres": "Beaucoup ne l'exercent pas, ou en sont empêchés, et l'on ne peut pas en conclure que chacun est de mauvaise foi : un homme peut avoir reçu",
+  "raison": "Le Catéchisme dit que la responsabilité peut être largement diminuée ; il ne donne pas la consigne que le corrigé prête à l'Église. La leçon elle-même le disait bien.",
+  "source": "CEC 2125 ; cours 2, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un seul médiateur », encadré",
+  "avant": "<attention><p>L'Église, les prêtres, les saints ne sont pas des médiateurs à côté de lui, comme s'il manquait quelque chose au Christ. Il a voulu se servir de témoins, et c'est par eux qu'il se rend présent.</p></attention>",
+  "apres": "<attention><p>L'Église, la Vierge Marie, les saints ne sont pas des médiateurs à côté de lui, comme s'il lui manquait quelque chose. Il a voulu se servir de témoins. Leur aide vient tout entière de lui et en dépend (concile Vatican II, <i>Lumen gentium</i> 60 à 62).</p></attention>",
+  "raison": "La raison décisive manque : ces médiations participent à celle du Christ et en dépendent entièrement. « C'est par eux qu'il se rend présent » laisse croire que c'est le seul moyen. Et Marie, premier exemple qui vient au lecteur, est nommée par le cours et absente ici.",
+  "source": "Lumen gentium 60-62 ; CEC 970 ; cours 5, leçon 5 (05.txt, l. 457-461)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, repère du dix-neuvième siècle",
+  "avant": "Aux États-Unis, Joseph Smith, fondateur des mormons, dit rétablir une Église perdue depuis la mort des Apôtres.",
+  "apres": "Aux États-Unis, Joseph Smith, fondateur des mormons, dit avoir reçu d'un ange un livre nouveau, le Livre de Mormon, et rétablir une Église perdue depuis la mort des Apôtres.",
+  "raison": "Le repère illustre une « révélation nouvelle » et ne dit pas laquelle : rétablir une Église n'en est pas une.",
+  "source": "cours 6, leçon 7 (06.txt, l. 587)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Dépasser le Christ ? », après les repères",
+  "avant": "<p>Dans tous ces cas, le Christ devient une étape, ou un message à réparer. Le judaïsme",
+  "apres": "<p>Dans tous ces cas, le Christ n'est plus qu'une étape, ou son message serait à réparer. Or aucune autre révélation ne le complète, et seuls les livres de la Bible sont inspirés par Dieu. Le judaïsme",
+  "raison": "Le point central de Dominus Iesus manque : la Révélation du Christ est complète, aucune religion ne la complète, et l'Église réserve le nom de livres inspirés à l'Ancien et au Nouveau Testament. « Le Christ devient un message à réparer » se comprend mal.",
+  "source": "Dominus Iesus 5-8 ; cours 6, leçon 7, à retenir (06.txt, l. 607-608)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exemple de Medjugorje",
+  "avant": "Le texte ne se prononce pas sur l'origine surnaturelle des apparitions.</p></exemple>",
+  "apres": "Le texte ne se prononce pas sur l'origine surnaturelle des apparitions, et il signale que certains messages demandent des précisions.</p></exemple>",
+  "raison": "Réserve perdue. Sans elle, le lecteur croit que tous les messages sont reçus.",
+  "source": "Note du Dicastère sur Medjugorje, 19 septembre 2024 ; cours 7, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Pourquoi le lire encore ? »",
+  "avant": "que Jésus cite. Il manquait la force de les accomplir, et c'est elle que promettaient les prophètes.</p>",
+  "apres": "que Jésus cite. La Loi, à elle seule, ne donnait pas la force de les accomplir, et c'est cette force que promettaient les prophètes.</p>",
+  "raison": "« Il manquait la force » laisse croire que nul ne les accomplissait avant le Christ, alors que la leçon honore des justes. C'est la Loi, par elle-même, qui ne donne pas la grâce.",
+  "source": "CEC 1963-1964 ; cours 4, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, question",
+  "avant": "« Un Dieu juste ne peut pas avoir un peuple préféré. » Répondez en partant de l'appel d'Abraham.",
+  "apres": "« Un Dieu juste ne peut pas avoir un peuple préféré. » Dites ce qu'est une Alliance, puis répondez en partant de l'appel d'Abraham.",
+  "raison": "L'objectif et le « Je sais… » portent aussi sur ce qu'est une Alliance ; l'exercice ne le demandait pas.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, corrigé",
+  "avant": "<corrige><p>Dieu dit à Abraham, dans le même appel, que toutes",
+  "apres": "<corrige><p>Dans une Alliance, Dieu se lie de lui-même à des hommes, leur fait des promesses et les appelle à la fidélité. Il dit à Abraham, dans le même appel, que toutes",
+  "raison": "Suite de la correction précédente.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, question",
+  "avant": "Pourquoi l'Église a-t-elle refusé ?\n",
+  "apres": "Pourquoi l'Église a-t-elle refusé, et comment lit-elle ces livres ?\n",
+  "raison": "L'objectif demande aussi comment les chrétiens lisent l'Ancien Testament.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, corrigé",
+  "avant": "Dire que l'Ancien Testament ne compte plus depuis Jésus, c'est refaire cette erreur en plus doux.</p>",
+  "apres": "L'Église les lit à la lumière du Christ, qu'ils préparent et qui leur donne leur plein sens.</p>",
+  "raison": "Répond à la question ajoutée, à la place d'une chute.",
+  "source": "Dei Verbum 15-16 ; cours 8, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 1, question",
+  "avant": "qui complète l'Évangile. » Relevez les deux erreurs.\n",
+  "apres": "qui complète l'Évangile. » Relevez les deux erreurs, puis dites à quoi sert ce message.\n",
+  "raison": "L'objectif demande aussi à quoi sert une révélation privée. Le corrigé y répond déjà.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 1, « Un don libre », question de vérification",
+  "avant": "<verifie>Jésus promet pourtant : {Matthieu 7:7|Demandez, on vous donnera ; cherchez, vous trouverez}. Celui qui cherche n'a-t-il pas droit à une réponse ?<reponse>Il peut compter sur elle, parce que Dieu est fidèle à ce qu'il promet. Mais cette promesse est elle-même un don : elle vient de la bonté de Dieu, et non d'un droit que la recherche créerait.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Objection seconde : la liste au-dessus a déjà dit que la prière demande et que rien n'est dû.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 2, « Un être qui cherche Dieu »",
+  "avant": "<p>Ce désir peut être oublié ou rejeté : le mal révolte, les soucis occupent, le mauvais exemple des croyants éloigne. Il ne donne non plus aucun droit sur Dieu, et ne suffit pas, à lui seul, à prouver qu'il existe. Il montre vers qui l'homme est tourné.</p>",
+  "apres": "<p>Ce désir peut être oublié ou rejeté, et il ne suffit pas, à lui seul, à prouver que Dieu existe. Il montre vers qui l'homme est tourné.</p>",
+  "raison": "La liste des obstacles revient plus bas (raison blessée, incroyance), et « aucun droit » a été dit à la leçon 1.",
+  "source": "cours 2, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 2, fin de la dernière partie",
+  "avant": "c'est la Révélation surnaturelle, reçue par la foi. C'est d'elle que parle la suite de ce cours.</p>",
+  "apres": "c'est la Révélation surnaturelle, reçue par la foi.</p>",
+  "raison": "Annonce de plan inutile.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 3, exemple de la médecine",
+  "avant": "<exemple><p>Un homme pourrait, en principe, apprendre la médecine tout seul. En fait, presque aucun n'y parviendrait, et ses malades paieraient ses erreurs. Les maîtres sont donc nécessaires en pratique, même s'ils ne le sont pas en théorie.</p></exemple>\n",
+  "apres": "",
+  "raison": "Le tableau définit la nécessité morale quelques lignes plus bas ; l'image la répète.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 4, « Un Dieu qui s'engage », tableau des étapes",
+  "avant": "<table>\n<tr><th>L'étape</th><th>Ce que Dieu fait</th><th>Ce qu'il fait connaître de lui</th></tr>\n<tr><td>Les origines</td><td>Il offre son amitié aux premiers parents. Après leur faute, il promet la victoire sur le mal.</td><td>Il cherche celui qui s'est perdu.</td></tr>\n<tr><td>Alliance avec Noé</td><td>Après le déluge, il s'engage envers tous les hommes et toute la création.</td><td>Il est fidèle à tous les peuples.</td></tr>\n<tr><td>Alliance avec Abraham</td><td>Il promet une terre, une descendance et une bénédiction pour toutes les familles de la terre.</td><td>Il appelle, il promet et il tient parole.</td></tr>\n<tr><td>Alliance du Sinaï</td><td>Il délivre Israël d'Égypte par Moïse, lui dit son Nom et lui donne la Loi.</td><td>Il délivre avant de commander.</td></tr>\n<tr><td>Alliance avec David</td><td>Il promet au roi une descendance dont le trône durera toujours.</td><td>Il prépare un Messie.</td></tr>\n<tr><td>Les prophètes et l'Exil</td><td>Il annonce une Alliance nouvelle, et purifie la foi de son peuple déporté.</td><td>Il est le seul Dieu, maître de toute l'histoire.</td></tr>\n</table>\n",
+  "apres": "",
+  "raison": "Les quatre parties suivantes racontent les mêmes étapes dans le même ordre, L'essentiel les redit et l'exercice 1 demande au lecteur de les ranger. Seul Noé n'est que dans le tableau : la correction suivante le met dans le texte.",
+  "source": "CONSIGNE.md",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Où es-tu ? », dernier paragraphe (reprend Noé après la coupe du tableau)",
+  "avant": "<p>Avant même Israël, l'Écriture honore des justes venus d'autres peuples, comme Melchisédek ou Job.",
+  "apres": "<p>Après le déluge, Dieu conclut avec Noé une première Alliance, qui engage sa fidélité envers tous les hommes et toute la création. Hors d'Israël, l'Écriture honore des justes, comme Melchisédek ou Job.",
+  "raison": "Nécessaire si le tableau est enlevé : l'exercice 1 et L'essentiel nomment Noé. De plus, « avant même Israël » convient mal à Job, que l'Écriture situe hors d'Israël sans dire qu'il vit avant lui.",
+  "source": "Genèse 9:9-17 ; CEC 56-58 ; cours 4, leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 4, « Un seul pour tous », Joseph",
+  "avant": "<p>La promesse passe à Isaac, à Jacob et à ses fils, malgré leurs fautes. Ils vendent leur frère Joseph, et c'est lui qui les sauvera de la famine. Dieu ne voulait pas ce péché ; il en a tiré un bien.</p>\n",
+  "apres": "<p>La promesse passe à Isaac, à Jacob et à ses fils, malgré leurs fautes.</p>\n",
+  "raison": "L'histoire de Joseph appartient à l'abrégé sur la Genèse ; rien ici ne s'appuie sur elle.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 4, « Un cœur nouveau », les sages",
+  "avant": "<p>Le retour, à partir de 538, laisse bien des promesses en attente. Les livres de sagesse, comme Job ou les Proverbes, apprennent à vivre chaque jour devant Dieu, jusque dans l'épreuve. Des croyants",
+  "apres": "<p>Le retour, à partir de 538, laisse bien des promesses en attente. Des croyants",
+  "raison": "Coupe le fil de l'attente, qui mène à Marie.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 6, « Comment elle nous parvient », les trois cartes et la lecture de la Bible",
+  "avant": "<cartes>\n<carte titre=\"L'Écriture\">La Parole de Dieu mise par écrit sous l'inspiration de l'Esprit Saint. Dieu en est l'auteur, et des hommes l'ont écrite en vrais auteurs.</carte>\n<carte titre=\"La Tradition\">La même Parole, transmise par l'Église dans son enseignement, sa vie et sa prière.</carte>\n<carte titre=\"Le Magistère\">L'autorité d'enseignement du pape et des évêques unis à lui. Il interprète la Parole de Dieu en la servant ; il n'est pas au-dessus d'elle.</carte>\n</cartes>\n<p>L'Écriture et la Tradition viennent d'une même source, Dieu qui parle, et forment un seul dépôt (<i>Dei Verbum</i> 9 et 10). Le concile invite chaque fidèle à lire souvent la Bible en priant, et reprend un mot de saint Jérôme : « ignorer les Écritures, c'est ignorer le Christ ».</p>",
+  "apres": "<p>Ce dépôt nous arrive par l'<b>Écriture</b>, que des hommes ont écrite en vrais auteurs sous l'inspiration de l'Esprit Saint et dont Dieu est l'auteur. Il nous arrive aussi par la <b>Tradition</b> : la même Parole, transmise par l'Église dans son enseignement, sa vie et sa prière. Les deux viennent d'une même source, Dieu qui parle, et forment un seul dépôt (<i>Dei Verbum</i> 9 et 10). Le <b>Magistère</b>, l'autorité d'enseignement du pape et des évêques unis à lui, l'interprète en le servant ; il n'est pas au-dessus de la Parole de Dieu.</p>",
+  "raison": "Les deux abrégés suivants (la transmission de la Révélation, l'autorité de l'enseignement) traitent ce sujet en entier. L'invitation à lire la Bible est une autre idée.",
+  "source": "Dei Verbum 9-10 ; cours 8, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 6, « Comprendre mieux », image du père",
+  "avant": "<p>Un père, avant de mourir, dit quelques phrases à ses enfants. Devenus parents à leur tour, ils comprennent ce qu'il y avait mis. Il n'a rien ajouté ; ce sont eux qui ont grandi. L'Église avance de même, par la prière",
+  "apres": "<p>La Révélation est complète, mais l'Église n'a pas fini de la comprendre. Elle avance par la prière",
+  "raison": "L'exemple d'Éphèse, juste après, montre la même chose sur un cas réel.",
+  "source": "CEC 66 ; cours 6, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 7, tableau public et privé",
+  "avant": "il reste privé, parce qu'il n'est pas donné pour fonder la foi de tous.</p>\n<table>\n<tr><th></th><th>Révélation publique</th><th>Révélation privée</th></tr>\n<tr><td>Son moment</td><td>Close à la mort du dernier des Apôtres</td><td>Après eux</td></tr>\n<tr><td>Place dans la foi</td><td>Elle est le dépôt de la foi.</td><td>Elle n'appartient pas à ce dépôt, même si l'Église la reconnaît.</td></tr>\n<tr><td>Ce qu'on lui doit</td><td>La foi, parce que Dieu a parlé à tous</td><td>Une confiance humaine et prudente, qui n'est pas imposée</td></tr>\n</table>",
+  "apres": "il reste privé, parce qu'il n'est pas donné pour fonder la foi de tous. Il n'appartient pas au dépôt de la foi, même si l'Église le reconnaît.</p>",
+  "raison": "Première et deuxième lignes : déjà dans les définitions. Troisième : toute la partie « Quelle confiance ? ». La seule idée propre, le dépôt de la foi, passe dans la phrase.",
+  "source": "CEC 67 ; cours 7, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 7, « Quelle confiance ? », la question sur Fatima passe dans le texte",
+  "avant": "avec modestie, pour de bonnes raisons et sans mépris.</p>",
+  "apres": "avec modestie, pour de bonnes raisons et sans mépris. L'approbation ne garantit pas non plus chaque mot rapporté : un voyant sincère peut y mêler, sans le vouloir, ce qui vient de lui.</p>",
+  "raison": "Garde la nuance et supprime l'encadré (correction suivante).",
+  "source": "cours 7, leçons 4 et 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 7, question de vérification sur Fatima",
+  "avant": "<verifie>L'approbation de Fatima garantit-elle que chaque mot rapporté vient du Ciel ?<reponse>Non. Elle dit que l'on peut suivre ce message sans danger pour la foi. Un voyant sincère peut y mêler, sans le vouloir, des éléments qui viennent de lui.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Reprise dans le texte par la correction précédente.",
+  "source": "cours 7, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 7, les six conclusions",
+  "avant": "<p>Six conclusions sont possibles. La plus favorable, <i>nihil obstat</i>, « rien ne s'y oppose », reconnaît beaucoup de signes de l'action de l'Esprit et permet d'encourager la dévotion. Les trois suivantes demandent de la vigilance, un accompagnement sans encouragement, ou une reprise en main quand des personnes détournent un bien. La cinquième interdit, parce que les risques sont graves. La sixième déclare que le phénomène n'est pas surnaturel, et seulement si des faits le prouvent, comme l'aveu d'un mensonge.</p>",
+  "apres": "<p>Six conclusions sont possibles. La plus favorable, <i>nihil obstat</i>, « rien ne s'y oppose », reconnaît beaucoup de signes de l'action de l'Esprit et permet d'encourager la dévotion. Les suivantes vont de la vigilance à l'interdiction ; l'une d'elles permet à l'évêque de reprendre en main un bien que des personnes détournent. La dernière déclare que le phénomène n'est pas surnaturel, et seulement si des faits le prouvent.</p>",
+  "raison": "Le détail des conclusions intermédiaires reste au cours et au diagramme. Ce que l'exercice 3 emploie (reprise en main, interdiction) est gardé.",
+  "source": "Normes du 17 mai 2024, n. 17-22 ; cours 7, leçons 7 et 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "COUPE leçon 3, « La raison la plus profonde », dernier paragraphe",
+  "avant": "<p>Il y a aussi une raison plus simple : Dieu veut faire de nous ses amis, et des amis se parlent. Il convenait qu'il dise lui-même qui il est et qu'il nous aime.</p>\n",
+  "apres": "",
+  "raison": "L'amitié de Dieu est déjà dite, avec son verset, à la leçon 1 ; ici elle affaiblit la raison la plus profonde, que l'exercice 2 fait chercher.",
+  "source": "cours 3, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 8, définition « Alliance nouvelle »",
+  "avant": "où il écrira sa loi dans les cœurs, donnera",
+  "apres": "où il écrira sa Loi dans les cœurs, donnera",
+  "raison": "La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.",
+  "source": "Jérémie 31:33 (Chérubin) ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 8, mots clés",
+  "avant": "où Dieu écrit sa loi dans les cœurs, donne son Esprit et pardonne",
+  "apres": "où Dieu écrit sa Loi dans les cœurs, donne son Esprit et pardonne",
+  "raison": "La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.",
+  "source": "Jérémie 31:33 (Chérubin) ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 10, corrigé « Comparer deux Alliances »",
+  "avant": ". La loi reste au centre.</p>",
+  "apres": ". La Loi reste au centre.</p>",
+  "raison": "La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.",
+  "source": "Jérémie 31:33 (Chérubin) ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 10, même corrigé",
+  "avant": "dans l’Alliance nouvelle, Dieu écrit sa loi dans les cœurs, donne son Esprit (",
+  "apres": "dans l’Alliance nouvelle, Dieu écrit sa Loi dans les cœurs, donne son Esprit (",
+  "raison": "La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.",
+  "source": "Jérémie 31:33 (Chérubin) ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 6, corrigé sur la Loi et l'amour (04.txt, l. 548)",
+  "avant": "l’Alliance nouvelle donnera l’Esprit qui écrit la loi dans les cœurs.",
+  "apres": "l’Alliance nouvelle donnera l’Esprit qui écrit la Loi dans les cœurs.",
+  "raison": "Même minuscule, cinquième endroit, que le rédacteur n'avait pas relevé.",
+  "source": "Jérémie 31:33 (Chérubin) ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section des étapes, explication « Les prophètes »",
+  "avant": "où Dieu inscrira sa loi dans les cœurs",
+  "apres": "où Dieu inscrira sa Loi dans les cœurs",
+  "raison": "La Loi de Moïse prend la majuscule. Erreur du rédacteur confirmée.",
+  "source": "Jérémie 31:33 (Chérubin) ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ }
+]

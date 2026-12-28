@@ -1,0 +1,578 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, l'analogie, après la définition",
+  "avant": "« Bon » se dit ainsi des créatures et de Dieu, dont elles reçoivent leur bonté.</definition>\n<p>La bonté est vraiment en Dieu, et même d'abord en lui.",
+  "apres": "« Bon » se dit ainsi des créatures et de Dieu, dont elles reçoivent leur bonté.</definition>\n<p>L'exemple a une limite : le climat n'a pas la santé, il la donne. Dieu, lui, n'est pas appelé bon seulement parce qu'il nous rend bons : la bonté est vraiment en lui, et même d'abord en lui.",
+  "raison": "L'exemple du climat, donné seul, fait croire que Dieu est dit bon parce qu'il cause la bonté, ce que saint Thomas refuse expressément.",
+  "source": "Cours 5, leçon sur les noms (corrigé sur « sain », ligne 647) ; cours 6, lignes 346-348 et 362 ; Somme de théologie I, q. 13, a. 2 et 6",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, troisième voie",
+  "avant": "Il existe donc un être qui ne peut pas ne pas être, et qui ne le doit à personne : un être nécessaire par soi.",
+  "apres": "Il existe donc un être qui ne peut pas ne pas être. S'il tenait cela d'un autre, il faudrait remonter jusqu'à celui qui ne le doit à personne : l'être nécessaire par soi.",
+  "raison": "Le raisonnement saute sa seconde étape. La première ne conclut pas encore à Dieu : l'âme et l'ange non plus ne peuvent pas se corrompre, et ils sont créés.",
+  "source": "Cours 2, leçon 5, « Attention » (lignes 408-418) ; Somme de théologie I, q. 2, a. 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Darwin",
+  "avant": "La foi n'a pas à craindre l'évolution comme explication scientifique ; elle tient seulement que l'âme de chaque homme est créée directement par Dieu.",
+  "apres": "La foi n'a pas à craindre l'évolution comme explication scientifique. Elle tient que l'âme de chaque homme est créée directement par Dieu, et que la nature a une cause.",
+  "raison": "« Seulement » est faux : la foi tient aussi, entre autres, que tout dépend du Créateur. Le cours parle de prudence et refuse une philosophie qui nierait toute cause.",
+  "source": "Cours 2, leçon 10, « Attention » (ligne 841) ; Humani generis",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Newton",
+  "avant": "Selon Newton, un corps lancé continue sur sa trajectoire sans que rien le pousse. Mais ce principe ne porte que sur le déplacement, et la première voie part de tout changement. Newton lui-même demande une force pour changer l'état d'un corps.",
+  "apres": "Selon Newton, un corps lancé continue tout droit, à la même vitesse, sans que rien le pousse. Mais ce principe ne porte que sur le déplacement, et la première voie part de tout changement. Newton lui-même demande une force pour que le corps accélère, freine ou tourne.",
+  "raison": "Une trajectoire peut être courbe, et le principe d'inertie ne vaut que pour le mouvement en ligne droite à vitesse constante. « L'état d'un corps » n'est pas expliqué.",
+  "source": "Cours 2, leçon 9 (lignes 749-761)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, une cause ici et maintenant",
+  "avant": "Ajoutez mille bâtons : sans la main, rien ne bouge. Un train de wagons, même infini, n'avance pas sans locomotive.",
+  "apres": "Ajoutez mille bâtons : sans la main, rien ne bouge.",
+  "raison": "Seconde image de la même chose, et la plus fragile : le lecteur qui lit plus bas le principe d'inertie objectera qu'un train lancé roule sans locomotive.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir » ; cours 2, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, deuxième voie",
+  "avant": "Si chacune recevait d'une autre son pouvoir de produire, sans qu'aucune l'ait par elle-même, rien ne serait produit.",
+  "apres": "Si toutes les causes recevaient d'une autre leur pouvoir de produire, sans qu'aucune l'ait par elle-même, rien ne serait produit.",
+  "raison": "« Chacune » ne renvoie à aucun mot de la phrase d'avant.",
+  "source": "Cours 2, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, définition de la cause seconde",
+  "avant": "qui agit vraiment par elle-même, en recevant de la cause première d'être et d'agir.</definition>",
+  "apres": "qui agit vraiment, en recevant de la cause première d'être et d'agir.</definition>",
+  "raison": "« Par elle-même » contredit la suite et l'emploi du même mot dans la deuxième voie, où il désigne ce qui n'a rien reçu. Le glossaire dit « qui agit vraiment ».",
+  "source": "Cours 2, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Attention » sur le concile",
+  "avant": "Un catholique peut trouver faible telle preuve célèbre ; il ne peut pas soutenir qu'aucune preuve n'est possible.",
+  "apres": "Un catholique peut trouver faible telle preuve célèbre ; il ne peut pas soutenir que la raison est incapable de conduire à Dieu.",
+  "raison": "Le concile a défini que Dieu peut être connu avec certitude ; qu'il puisse être démontré vient du serment de 1910, dont les théologiens discutent la note exacte. La phrase mêlait les deux degrés que le tableau distingue.",
+  "source": "Cours 7, leçon 2, « Vérifie » (ligne 178) et leçon 7 (ligne 687)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, pourquoi Dieu a révélé",
+  "avant": "La Révélation la donne à tous.",
+  "apres": "La Révélation la met à la portée de tous.",
+  "raison": "Tous n'ont pas reçu la Révélation ; le Catéchisme dit « puissent être connues de tous ».",
+  "source": "Catéchisme 38 ; cours 1, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Newman et le Catéchisme",
+  "avant": "Le <i>Catéchisme de l'Église catholique</i> parle d'« arguments convergents et convaincants », qui permettent d'atteindre à de vraies certitudes (n. 31).",
+  "apres": "Le <i>Catéchisme de l'Église catholique</i> appelle ses propres voies, qui partent du monde et de l'homme, des « arguments convergents et convaincants », qui permettent d'atteindre à de vraies certitudes (n. 31).",
+  "raison": "Placée après le câble, la citation semblait donner la même autorité aux simples indices.",
+  "source": "Catéchisme 31 ; cours 1, leçon 10 ; diagramme, « Autour des cinq voies »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, après les cartes",
+  "avant": "sont donc un seul Dieu. Saint Thomas",
+  "apres": "sont donc un seul Dieu. Ce Dieu est quelqu'un : une intelligence qui ordonne le monde n'est pas une force aveugle. Pie XII enseigne que la raison peut connaître un Dieu unique et personnel. Saint Thomas",
+  "raison": "Point essentiel absent : le lecteur pouvait garder l'idée d'une force sans visage.",
+  "source": "Cours 7, leçon 8 (lignes 752-758, Humani generis) ; cours 1, leçon 10 ; diagramme, Pie XII",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, première raison sur le mal",
+  "avant": "Celui qui se révolte devant l'enfant malade croit à un ordre du bien, et cet ordre demande lui-même une source.",
+  "apres": "Celui qui se révolte devant l'enfant malade a raison : ce mal ne devrait pas être. Sa révolte suppose un ordre du bien, et cet ordre demande lui-même une source.",
+  "raison": "Sans reconnaître d'abord que la révolte est juste, la phrase paraît retourner la douleur de quelqu'un contre lui.",
+  "source": "Cours 8, leçon 3 (lignes 241, 248, 256)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, deuxième raison sur le mal",
+  "avant": "pour l'homme, la foi ajoute que la mort est entrée dans le monde à cause du péché.</li>",
+  "apres": "pour l'homme, la foi ajoute que la mort est entrée dans le monde à cause du péché. Elle ne dit pas que le malade est puni pour une faute : Jésus l'écarte devant un aveugle de naissance, {Jean 9:3|Ni lui ni ses parents n’ont péché}.</li>",
+  "raison": "Lue par un malade ou un parent, la phrase seule peut faire croire que la maladie punit une faute.",
+  "source": "Jean 9:3 ; Luc 13:2-5 ; Catéchisme 1008",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, ouverture",
+  "avant": "Beaucoup d'athées le sont devenus là, et leur question mérite qu'on l'écoute avant de répondre.",
+  "apres": "Certains ont cessé de croire à ce moment-là, et leur question mérite qu'on l'écoute avant de répondre.",
+  "raison": "« Beaucoup » n'est appuyé par aucun cours, qui disent « certains athées ».",
+  "source": "Cours 8, leçon 1 (ligne 105)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Sartre",
+  "avant": "et un Dieu qui en écrirait chaque ligne d'avance ferait de nous des marionnettes.",
+  "apres": "et un Dieu qui tirerait les fils ferait de nous des marionnettes.",
+  "raison": "L'image du texte écrit d'avance touche la providence et la prescience de Dieu, que l'Église affirme avec la liberté. L'image de la marionnette suffit.",
+  "source": "Catéchisme 600 et 302-308",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, liberté",
+  "avant": " Un bon maître de musique ne joue pas à la place de l'élève, et plus il lui donne, plus l'élève joue librement.",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. L'image est aussi trompeuse : le maître aide du dehors, Dieu fait être l'acte même.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Henri de Lubac",
+  "avant": "<p>Le théologien jésuite Henri de Lubac a montré le drame de cet athéisme, qui rejette Dieu pour grandir l'homme. La foi en Dieu avait fondé la dignité de chaque personne. Quand on ôte ce fondement, l'homme finit par être sacrifié à un système, comme sous les régimes athées du XXe siècle.</p>",
+  "apres": "<p>Le théologien jésuite Henri de Lubac voit là un drame. On rejette Dieu pour grandir l'homme, alors que la foi en Dieu avait fondé la dignité de chaque personne. Sans ce fondement, rien n'empêche à la longue de sacrifier l'homme à un système, comme l'ont fait des régimes athées du XXe siècle. Il ne dit pas que les athées sont incapables de bien agir, et beaucoup font le bien.</p>",
+  "raison": "La nuance que le cours pose exprès était perdue, et la phrase pouvait blesser un lecteur athée.",
+  "source": "Cours 8, leçon 11 (lignes 980 et 1014)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, la science",
+  "avant": "<p>Au XIXe siècle, Auguste Comte range la théologie parmi les âges dépassés : l'humanité serait passée des dieux à la philosophie, puis à la science. Plus près de nous, le biologiste Richard Dawkins traite Dieu comme une hypothèse. Un créateur",
+  "apres": "<p>Le biologiste Richard Dawkins traite Dieu comme une hypothèse de la science. Un créateur",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. La thèse de Comte était exposée et ne recevait aucune réponse.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir » ; cours 8, leçons 8 et 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, question",
+  "avant": "Que vaut ce raisonnement ? Qui l'a rendu célèbre, et qu'a-t-il vu de juste ?",
+  "apres": "Que vaut ce raisonnement ? Qui l'a rendu célèbre, et qu'a-t-il vu de juste ? Dites ensuite en une phrase ce que soutiennent Feuerbach, Marx et Nietzsche.",
+  "raison": "L'objectif et le « Je sais » nomment quatre penseurs ; l'exercice n'en éprouvait qu'un.",
+  "source": "RELECTURE.md ; tableau de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2",
+  "avant": "Même si la peur jouait un rôle, il resterait à savoir si Dieu existe. On peut d'ailleurs retourner l'argument, puisqu'on peut aussi nier Dieu parce qu'on ne veut pas de juge.</p><p>L'idée vient surtout de Freud, qui admettait qu'une croyance née d'un désir n'est pas forcément fausse. Il a vu juste sur un point : il existe une foi infantile, qui a besoin de mûrir.</p>",
+  "apres": "Même si la peur jouait un rôle, il resterait à savoir si Dieu existe. L'idée vient surtout de Freud, qui admettait qu'une croyance née d'un désir n'est pas forcément fausse. Il a vu juste sur un point : il existe une foi infantile, qui a besoin de mûrir.</p><p>Feuerbach soutient que l'homme adore sous le nom de Dieu ses propres qualités ; Marx, que la religion console les opprimés au lieu de changer leur sort ; Nietzsche, que la morale chrétienne est née de la rancune des faibles. Ils ont vu de vraies déformations de la foi. Aucun ne montre que Dieu n'existe pas.</p>",
+  "raison": "Répond à la question complétée.",
+  "source": "Tableau de la leçon ; cours 8, leçons 4 à 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2, question",
+  "avant": "Pour chacune, dites de quel fait elle part, ce qu'elle remarque et où elle arrive.",
+  "apres": "Pour chacune, dites de quel fait elle part, ce qu'elle remarque et où elle arrive. Que ne disent-elles pas de Dieu ?",
+  "raison": "Le « Je sais… dire ce que les voies atteignent » n'était éprouvé par aucun exercice.",
+  "source": "RELECTURE.md",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "<p>La troisième part de ce qui naît et périt, la deuxième des causes qui agissent les unes par les autres, la quatrième du plus et du moins de bonté.</p>",
+  "apres": "<p>Elles atteignent le vrai Dieu, principe de toutes choses. Elles ne disent pas qu'il est Père, Fils et Saint-Esprit : seule la foi le fait savoir.</p>",
+  "raison": "Répond à la question complétée, à la place d'une liste que la leçon vient de donner.",
+  "source": "Cours 2, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Je sais » 3",
+  "avant": "<je-sais exercices=\"3\">Je sais répondre aux objections tirées de la science et dire ce que les voies atteignent.</je-sais>",
+  "apres": "<je-sais exercices=\"2 3\">Je sais répondre aux objections tirées de la science et dire ce que les voies atteignent.</je-sais>",
+  "raison": "Suite des deux corrections précédentes.",
+  "source": "RELECTURE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, la part des croyants",
+  "avant": "Beaucoup d'athées rejettent un dieu dur ou jaloux de l'homme, que la foi rejette aussi.",
+  "apres": "Certains athées rejettent un dieu dur, rival de l'homme, que la foi rejette aussi.",
+  "raison": "Le concile dit « certains ». Et « jaloux » heurte la Bible, où Dieu se dit jaloux en un autre sens.",
+  "source": "Gaudium et spes 19 ; cours 8, leçon 2 (ligne 142)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Romains",
+  "avant": " Personne n'a jamais vu le vent, mais on voit les arbres plier. L'intelligence saisit de même, dans ce qui existe, la puissance de celui qui le fait exister.",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Le randonneur a déjà donné la même image.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, les obstacles",
+  "avant": "qu'est faux ou douteux ce qu'on ne voudrait pas voir vrai.",
+  "apres": "qu'est faux ou douteux ce qu'on ne voudrait pas voir vrai. Le péché, enfin, a blessé la raison, sans la détruire.",
+  "raison": "Garde l'enseignement du paragraphe sur Barth, supprimé par la correction suivante.",
+  "source": "Cours 1, leçon 9 ; Humani generis",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Karl Barth",
+  "avant": "\n<p>Le théologien protestant Karl Barth, au XXe siècle, a refusé toute connaissance naturelle de Dieu : l'homme pécheur, laissé à lui-même, ne trouverait que des idoles. Le danger est réel, mais l'Église tient que le péché a blessé la raison sans la détruire.</p>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Controverse de théologiens, présente dans le cours et le diagramme ; ce qu'elle enseigne est repris dans la correction précédente.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Vérifie »",
+  "avant": "\n<verifie>« Beaucoup de gens intelligents ne connaissent pas Dieu. Le concile est donc démenti par les faits. » Que répondre ?<reponse>Le concile a défini une capacité, et non un fait universel. Qu'elle ne s'exerce pas chez tous ne prouve pas qu'elle n'existe pas, comme l'enfant qui n'a pas appris à lire en restait capable.</reponse></verifie>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Il répète le paragraphe de l'enfant, et l'exercice 3 pose la même question.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, l'article de saint Thomas",
+  "avant": " Il commence par deux objections, les plus fortes qu'il connaisse : le mal, et la nature, qui semble se suffire à elle-même.",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. La leçon 5 le dit à sa place, à propos du mal. « Les plus fortes qu'il connaisse » n'est pas dans le cours.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Vérifie »",
+  "avant": "\n<verifie>« Dieu a donné la première poussée, puis le monde a continué tout seul. » Est-ce la cause première des cinq voies ?<reponse>Non. Un dieu qui lance le monde et s'en va n'est qu'un premier domino. La cause première est celle dont les choses dépendent maintenant, comme la lampe dépend du courant.</reponse></verifie>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Il redit le paragraphe qui précède, avec les mêmes images.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "<p>Il serait maladroit de chercher un organe que l'évolution n'explique pas encore pour y loger Dieu. Les voies atteignent ce qui fait exister la nature entière, et non une cause de plus dans la nature.</p>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. La leçon l'a dit, et le corrigé 3 de la leçon 5 le redit.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, le désir",
+  "avant": "Désirer une chose ne la fait pas exister, et l'on peut rêver d'une licorne. Mais certains désirs",
+  "apres": "Désirer une chose ne la fait pas exister. Mais certains désirs",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés",
+  "avant": "\n<mot terme=\"Argument par la conscience\">Chemin exposé par Newman : le devoir et la honte renvoient à Quelqu'un devant qui l'homme est responsable.</mot>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Ce n'est pas un terme à définir, la leçon l'expose.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": " L'argument est plus rigoureux, mais il touche moins le cœur. Il ne faut pas lui dire que le Big Bang prouve Dieu, car la création est une dépendance présente, que la physique ne mesure pas.",
+  "apres": " Cet argument demande un effort de pensée, et il touche moins le cœur.",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Le Big Bang a son encadré ; la question ne demande qu'une limite.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 3, question",
+  "avant": " Que répondez-vous ? Le pari de Pascal fait-il partie du lot ?",
+  "apres": " Que répondez-vous ?",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. La leçon dit déjà que le pari ne prouve rien.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3",
+  "avant": "<p>Le pari reste à part, puisqu'il ne dit rien de l'existence de Dieu. Il montre qu'il est raisonnable de le chercher.</p>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Va avec la question raccourcie.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, l'équivoque",
+  "avant": "Abraham ne pourrait pas en appeler à la justice de Dieu, et la prière parlerait dans le vide.",
+  "apres": "La prière parlerait dans le vide.",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Allusion à la Genèse que le novice ne reconnaît pas.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Duns Scot",
+  "avant": "<p>Cette règle vaut pour toutes les écoles de théologie. La manière d'expliquer nos mots varie : le bienheureux Jean Duns Scot, franciscain, décrivait autrement que saint Thomas ce que nos mots ont de commun quand ils passent des créatures à Dieu, et l'Église n'a jamais condamné son opinion.</p>",
+  "apres": "<p>Cette règle vaut pour toutes les écoles. L'explication par l'analogie est celle de saint Thomas ; le bienheureux Jean Duns Scot, franciscain, en proposait une autre, que l'Église n'a jamais condamnée.</p>",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. La phrase dit aussi plus clairement ce qui est règle et ce qui est opinion d'école.",
+  "source": "Cours 6, leçons 7 et 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, les images",
+  "avant": "<p>L'image parle au cœur mieux qu'un mot abstrait. Mais on peut dire sans erreur",
+  "apres": "<p>On peut dire sans erreur",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés",
+  "avant": "\n<mot terme=\"Pseudo-Denys\">Auteur grec chrétien de la fin du Ve ou du début du VIe siècle, qui écrivait sous le nom de Denys, converti par saint Paul à Athènes.</mot>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Il est présenté dans le texte et ne revient pas.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, le modernisme",
+  "avant": "\n<p>Des catholiques ont pourtant voulu, vers 1900, mettre la foi à l'abri en la séparant de la raison : elle naîtrait d'un besoin du cœur. Saint Pie X a condamné ce courant en 1907 sous le nom de modernisme. Une foi réduite au sentiment ne peut plus dire que Dieu existe vraiment.</p>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Histoire que la leçon n'utilise pas ensuite ; le fidéisme de la leçon 1 porte déjà l'idée.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Vérifie »",
+  "avant": "\n<verifie>« Je ne crois que ce qui se vérifie par l'expérience. » Quelle question poser en retour ?<reponse>« Et cette règle, par quelle expérience la vérifies-tu ? » Aucune ne le peut. La règle se retourne contre elle-même, comme celle de Hume. Au XXe siècle, des philosophes ont déclaré pour la même raison que « Dieu existe » n'a pas de sens, et leur critère a été abandonné.</reponse></verifie>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. La même réponse est déjà faite au scientisme (leçon 5) et à Hume, juste au-dessus.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés",
+  "avant": "\n<mot terme=\"Phénomène\">Chez Kant, la chose telle qu'elle nous apparaît ; il l'oppose à la chose telle qu'elle est en elle-même, que nous ne connaîtrions pas.</mot>\n<mot terme=\"Modernisme\">Ensemble de tendances catholiques des années 1900, condamnées par saint Pie X en 1907, qui réduisaient la foi à un sentiment né du besoin de Dieu.</mot>",
+  "apres": "",
+  "raison": "« Phénomène » ne paraît nulle part dans la leçon ; « Modernisme » suit la coupe du paragraphe.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1",
+  "avant": "<p>Confondre ces degrés conduit à imposer une opinion d'école comme si elle était de foi, ou à traiter un dogme comme une opinion.</p>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Gaunilon",
+  "avant": "\n<p>Le moine Gaunilon lui oppose une île plus parfaite que toutes les autres : faut-il qu'elle existe, parce qu'on la conçoit ? Anselme répond qu'une île a toujours des limites, et que son argument ne vaut que pour l'être que rien ne peut dépasser.</p>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Gaunilon est un second adversaire, et l'objectif ne demande que la raison de saint Thomas. Coupe liée aux trois autres corrections sur Gaunilon : à poser ensemble ou pas du tout. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, saint Thomas devant l'argument",
+  "avant": "<p>Saint Thomas touche un point plus profond. Comprendre un mot",
+  "apres": "<p>Saint Thomas d'Aquin refuse l'argument. Comprendre un mot",
+  "raison": "Gaunilon est un second adversaire, et l'objectif ne demande que la raison de saint Thomas. Coupe liée aux trois autres corrections sur Gaunilon : à poser ensemble ou pas du tout. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 1, question",
+  "avant": "puis dites en quoi la réponse de saint Thomas diffère de celle de Gaunilon.",
+  "apres": "puis dites pourquoi saint Thomas le refuse, et ce qu'il n'en conclut pas.",
+  "raison": "Gaunilon est un second adversaire, et l'objectif ne demande que la raison de saint Thomas. Coupe liée aux trois autres corrections sur Gaunilon : à poser ensemble ou pas du tout. La question répond mieux ainsi à l'objectif de la leçon.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "<p>Gaunilon attaque par une parodie : le même raisonnement ferait exister une île parfaite. Anselme peut lui répondre qu'une île est limitée. Saint Thomas vise le passage lui-même : une idée",
+  "apres": "<p>Saint Thomas refuse le passage de l'idée à la réalité : une idée",
+  "raison": "Gaunilon est un second adversaire, et l'objectif ne demande que la raison de saint Thomas. Coupe liée aux trois autres corrections sur Gaunilon : à poser ensemble ou pas du tout. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, les peuples et l'expérience",
+  "avant": "<p>Deux autres faits comptent. Presque tous les peuples ont reconnu une puissance divine. Le nombre ne fait pas la vérité, mais il montre que la question vient de la nature humaine. Et bien des hommes disent avoir rencontré Dieu. L'Église juge ces expériences à leur accord avec la foi et à leurs fruits, comme l'humilité, la paix et la charité.</p>",
+  "apres": "<p>Deux autres faits comptent. Presque tous les peuples ont reconnu une puissance divine. Le nombre ne fait pas la vérité, mais il montre que la question vient de la nature humaine. Et bien des hommes disent avoir rencontré Dieu : l'Église en juge par l'accord avec la foi et par les fruits.</p>",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Attention » sur le Big Bang",
+  "avant": " Saint Thomas avertissait déjà : un mauvais argument en faveur de la foi donne aux incroyants matière à se moquer.",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 2",
+  "avant": " À Athènes, il est parti de ce que les Grecs pressentaient de Dieu avant d'annoncer la résurrection.",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Le corrigé annonce deux textes et en donnait trois.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, ouverture",
+  "avant": "<p>L'objection paraît sans réplique, et elle revient dans presque toutes les discussions. Elle repose pourtant sur une phrase que les cinq voies ne disent pas. Pour voir laquelle, il faut reprendre le raisonnement depuis le début.</p>",
+  "apres": "<p>L'objection paraît sans réplique. Elle repose pourtant sur une phrase que les cinq voies ne disent pas.</p>",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, l'indifférent",
+  "avant": "Pascal trouvait pourtant étrange qu'on se désintéresse d'une question dont dépend le sens de toute la vie. Elle revient d'ailleurs à l'occasion",
+  "apres": "La question lui revient pourtant à l'occasion",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1",
+  "avant": " On ne juge pourtant pas un cœur sur une phrase : un athée révolté par le mal prend parfois la question plus au sérieux qu'un croyant tiède.",
+  "apres": " On ne juge pourtant pas un cœur sur une phrase.",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. La comparaison avec le « croyant tiède » n'est pas dans les cours.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": " Un fils qui voit une photographie de son père enfant peut s'écrier « il me ressemble » ; c'est le fils qui tient ses traits du père.",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés",
+  "avant": "\n<mot terme=\"Désir naturel\">Désir qui vient de la nature d'un être, comme la faim, et non de ses goûts ou de son imagination.</mot>",
+  "apres": "",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. La leçon l'explique avec le même exemple.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, ouverture",
+  "avant": " Il était dans la ville cette nuit-là, et il a menti sur son emploi du temps.",
+  "apres": " Il a menti sur son emploi du temps.",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. ",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Dawkins",
+  "avant": " Il fait exister l'univers. Un télescope ne le trouvera pas, et ne prouvera pas non plus son absence.",
+  "apres": " Il fait exister l'univers.",
+  "raison": "Coupe : l'abrégé est près de deux fois plus long que le modèle, et ce passage ne porte ni condition ni nuance propre. Le filet du pêcheur le montre juste après.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:09",
+  "ou": "cours 1, leçon 5, L'essentiel",
+  "avant": "La résurrection provoque la moquerie de la plupart, mais quelques-uns croient, dont Denys l’Aréopagite et Damaris.",
+  "apres": "La résurrection provoque la moquerie des uns, d’autres remettent la question à plus tard, et quelques-uns croient, dont Denys l’Aréopagite et Damaris.",
+  "raison": "Le texte dit « les uns se moquaient, les autres disaient : Nous t’entendrons là-dessus une autre fois ». Il ne parle pas de la plupart.",
+  "source": "Actes 17:32-34",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:09",
+  "ou": "cours 6, leçon 5, L'essentiel",
+  "avant": "Selon saint Paul, toute paternité tient son nom du Père,",
+  "apres": "Selon saint Paul, toute famille tient son nom du Père,",
+  "raison": "La Chérubin et le grec disent « famille » ; « paternité » vient de la Vulgate, comme la leçon l'explique.",
+  "source": "Éphésiens 3:14-15 ; même leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:09",
+  "ou": "cours 6, leçon 5, exercice « Saint Paul et l'enfant »",
+  "avant": "saint Paul qui écrit que toute paternité tient son nom du Père",
+  "apres": "saint Paul qui écrit que toute famille tient son nom du Père",
+  "raison": "Même raison : la phrase prête le mot à saint Paul.",
+  "source": "Éphésiens 3:14-15",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, l'ordre des noms",
+  "avant": "la paternité est d’abord en Dieu, de qui toute paternité tient son nom.",
+  "apres": "la paternité est d’abord en Dieu, de qui toute famille tient son nom.",
+  "raison": "Accord avec la Chérubin ; le diagramme n'explique pas la Vulgate.",
+  "source": "Éphésiens 3:14-15",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, le serment de 1910",
+  "avant": "Saint Pie X fait alors professer à ceux qui enseignent que Dieu peut être connu",
+  "apres": "Saint Pie X fait alors professer aux clercs et à ceux qui enseignent que Dieu peut être connu",
+  "raison": "Le serment vise d'abord les clercs avant les ordres majeurs, puis les confesseurs, prédicateurs, curés et professeurs.",
+  "source": "Cours 7, leçon 7 (lignes 648 et 660)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, les quatre maîtres",
+  "avant": "Mais tous commettent la même faute : expliquer d’où vient une croyance ne prouve pas qu’elle est fausse.",
+  "apres": "Mais leur explication a partout la même limite : dire d’où vient une croyance ne prouve pas qu’elle est fausse, et Freud le reconnaît lui-même.",
+  "raison": "Freud écrit qu'une illusion n'est pas une erreur : lui prêter la faute est injuste, et contredit l'élément du diagramme qui lui est consacré.",
+  "source": "Cours 8, leçon 7 (lignes 593-594)",
+  "gravite": "important"
+ }
+]

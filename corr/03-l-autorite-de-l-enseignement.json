@@ -1,0 +1,371 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, tableau des lieux",
+  "avant": "<td>Ils l'interprètent et la jugent avec autorité.</td>",
+  "apres": "<td>Ils l'interprètent, et tranchent avec autorité ce qui est de foi.</td>",
+  "raison": "« la jugent » renvoie à la Révélation : le lecteur comprend que l'Église juge la Parole de Dieu, contre la leçon 1 (« Le pape n'est donc pas au-dessus de la Parole de Dieu »). Le cours dit qu'ils « jugent la foi », c'est-à-dire tranchent ce qui est de foi.",
+  "source": "Cours 8, leçon 11 ; Dei Verbum 10",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La conscience et la contestation »",
+  "avant": "<p>Chacun doit suivre sa conscience quand il agit. Mais la conscience cherche la vérité et ne la fabrique pas : elle a besoin d'être formée. Le Magistère",
+  "apres": "<p>Quand il agit, chacun doit suivre le jugement certain de sa conscience. Mais ce jugement porte sur un acte à faire ou à éviter ; il ne suffit pas pour déclarer fausse une doctrine de l'Église (<i>Donum veritatis</i> 28 et 38). La conscience peut se tromper, et elle a besoin d'être formée. Le Magistère",
+  "raison": "La distinction décisive manque : la conscience guide une décision pratique et n'est pas une instance qui juge de la vérité d'une doctrine. Il manque aussi « certain » (Catéchisme 1790 et 1800).",
+  "source": "Cours 11, leçon 7 (« Ma conscience me le dit ») et leçon 8 ; Donum veritatis 28 et 38 ; Catéchisme 1790, 1800",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La conscience et la contestation »",
+  "avant": "Lui opposer sa seule conscience, sans avoir étudié ni consulté, c'est la laisser à elle-même. Et nul ne peut refuser un dogme au nom de sa conscience en gardant la foi de l'Église.</p>",
+  "apres": "Et nul ne peut refuser un dogme ou une doctrine définitive au nom de sa conscience en restant en pleine communion avec l'Église.</p>",
+  "raison": "La phrase laisse croire qu'après étude et consultation on pourrait opposer sa conscience à l'enseignement ; Donum veritatis 28 l'exclut. Le refus d'une doctrine définitive doit être nommé avec celui du dogme : il fait sortir lui aussi de la pleine communion.",
+  "source": "Donum veritatis 28 ; cours 7, leçon 8 (« Attention ») ; cours 6, leçon 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2, corrigé",
+  "avant": "De lire d'abord le texte entier : le passage rappelle peut-être un principe qu'elle partage, puis propose une application sur laquelle on peut juger autrement. Si la difficulté demeure, sa compétence est précieuse, et elle peut l'exposer à son évêque. Sa conscience mérite le respect, et elle se forme en écoutant l'Église aussi. Une pétition",
+  "apres": "De lire d'abord le texte entier : le passage rappelle peut-être un principe qu'elle partage, puis propose une application que le pape présente lui-même comme une orientation, et sur laquelle l'Église laisse place à des avis différents. Si la difficulté demeure, sa compétence est précieuse, et elle peut l'exposer à son évêque. Sa conscience la guide dans ses propres décisions professionnelles ; elle ne suffit pas pour dire que l'enseignement est faux. Une pétition",
+  "raison": "« une application sur laquelle on peut juger autrement » contredit la leçon 5 (une intervention prudentielle demande elle aussi la soumission religieuse). Le cours précise que c'est le texte et l'Église qui laissent la place à des appréciations diverses. Et le corrigé doit éprouver la place de la conscience, que nomme le « Je sais… ».",
+  "source": "Cours 7, leçons 6 et 8 (exemple du fidèle choqué par un article) ; Donum veritatis 38",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Quand on n'arrive pas à adhérer »",
+  "avant": "<p>Un enseignement non définitif peut poser une question plus grande. L'Église le prévoit et propose un chemin",
+  "apres": "<p>Un enseignement non définitif n'est pas irréformable : il peut arriver que l'on s'interroge sur son contenu même, sans que ce soit une faute. L'Église le prévoit et propose un chemin",
+  "raison": "« une question plus grande » ne dit rien au lecteur, et la raison manque : pourquoi le désaccord sérieux n'est pensable qu'ici.",
+  "source": "Cours 7, leçon 8 ; cours 11, leçon 7 ; Donum veritatis 24 et 28",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Patienter »",
+  "avant": "elle peut devenir une épreuve à porter dans le silence et la prière, avec la certitude",
+  "apres": "elle peut devenir une épreuve à porter dans le silence et la prière, en continuant de chercher, avec la certitude",
+  "raison": "La leçon 5 dit que se taire en pensant le contraire ne suffit pas. Sans ces mots, la leçon 6 semble recommander ce silence-là.",
+  "source": "Cours 7, leçon 8 (« Ce silence n'est pas celui du jansénisme… ») ; Donum veritatis 31",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, L'essentiel",
+  "avant": "<li>Là où l'Église n'a pas tranché, nul ne peut condamner l'opinion de l'autre.</li>",
+  "apres": "<li>Entre deux opinions probables, nul ne peut condamner l'autre tant que l'Église n'a pas tranché.</li>",
+  "raison": "Contredit le tableau de la même leçon : l'Église n'a pas tranché sur ce qui est proche de la foi ni sur une sentence commune, et la négation y est pourtant censurée. Le texte de la leçon ne le disait que des opinions probables.",
+  "source": "Cours 9, leçons 6, 8 et 9 ; cours 10, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Quand le pape confirme »",
+  "avant": "Le degré d'un enseignement peut donc se discuter entre théologiens fidèles, comme pour la doctrine d'<i>Humanae vitae</i> sur la contraception. Celle-ci oblige les fidèles en tout cas, parce que l'Église l'enseigne constamment.",
+  "apres": "Quand aucun acte de l'Église ne l'a précisé, le degré d'un enseignement peut donc se discuter entre théologiens fidèles, comme pour la doctrine d'<i>Humanae vitae</i> (1968) sur la contraception. On discute son degré, et non la liberté de la rejeter : l'Église l'enseigne constamment, et elle oblige les fidèles.",
+  "raison": "Sans la condition, la phrase semble rouvrir aussi le degré des doctrines de 1994 et 1995, que l'Église a précisé juste au-dessus. Le cours dit ce que porte la discussion et ce qu'elle ne porte pas.",
+  "source": "Cours 4, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère 1994",
+  "avant": "En 1995, Rome précise que cette doctrine est enseignée infailliblement par le magistère ordinaire et universel.",
+  "apres": "En 1995, la Congrégation pour la doctrine de la foi répond, avec l'approbation du pape, que cette doctrine a été proposée infailliblement par le magistère ordinaire et universel.",
+  "raison": "« Rome » cache l'auteur de l'acte, dans un cours qui apprend à demander qui parle. Cette réponse ne définit rien : elle vaut par l'approbation du pape.",
+  "source": "Cours 4, leçon 5 ; réponse du 28 octobre 1995",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, ouverture",
+  "avant": "Nier la première, c'est quitter la foi.",
+  "apres": "Nier la première en sachant que l'Église la croit, c'est quitter la foi.",
+  "raison": "La leçon 6 vient d'enseigner que l'erreur de bonne foi n'est pas une hérésie.",
+  "source": "Cours 2, leçon 6 ; canon 751",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, ouverture",
+  "avant": "Presque tout ce que disent le pape et les évêques n'entre ni dans l'une ni dans l'autre.",
+  "apres": "La plus grande part de ce qu'enseignent le pape et les évêques n'entre ni dans l'une ni dans l'autre.",
+  "raison": "« Presque tout » est trop fort (un texte ordinaire rappelle aussi des dogmes), et tout ce que « dit » un pape n'est pas un enseignement (leçon 1).",
+  "source": "Cours 7, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « La foi de tout un peuple »",
+  "avant": "bien des évêques ont cédé aux empereurs, qui soutenaient l'erreur d'Arius.",
+  "apres": "bien des évêques ont cédé à des empereurs qui soutenaient l'erreur d'Arius.",
+  "raison": "Tous les empereurs du siècle n'ont pas soutenu l'arianisme (Constant, Théodose).",
+  "source": "Cours 5, leçon 4 (« sous la pression des empereurs »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Pourquoi définir »",
+  "avant": "Rome l'a rappelé en 1973, dans la déclaration <i>Mysterium Ecclesiae</i>, contre l'idée du théologien Hans Küng que l'Église se maintiendrait dans la vérité malgré des erreurs dans ses définitions.</p>",
+  "apres": "Rome l'a rappelé en 1973, dans la déclaration <i>Mysterium Ecclesiae</i>.</p>",
+  "raison": "Coupe. La déclaration ne nomme personne, et le lecteur n'a pas besoin de ce débat ici.",
+  "source": "Cours 5, leçon 11 (« Sans nommer personne »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "introduction",
+  "avant": "<p>La première leçon dit qui enseigne au nom du Christ. La deuxième explique ce qu'est un dogme, la troisième ce qu'est l'infaillibilité, et la quatrième à quelles conditions exactes l'Église tranche pour toujours. La cinquième présente les trois manières d'adhérer à ce qu'elle enseigne. La sixième s'adresse à celui qui bute sur un enseignement, et distingue la difficulté du refus. La septième montre comment les théologiens travaillent et mesurent le poids d'une affirmation.</p>",
+  "apres": "<p>La première leçon dit qui enseigne au nom du Christ. Les trois suivantes expliquent le dogme, l'infaillibilité et les conditions auxquelles l'Église tranche pour toujours. Les trois dernières disent comment recevoir chaque enseignement, que faire quand on bute sur l'un d'eux, et comment les théologiens pèsent une affirmation.</p>",
+  "raison": "Coupe : le plan se lit déjà dans les titres.",
+  "source": "CONSIGNE, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, question de contrôle",
+  "avant": "<verifie>Un cardinal du Vatican donne son avis dans un journal. Est-ce un acte du Magistère ?<reponse>Non. Un entretien n'engage pas la charge d'enseigner. Il vaut par les raisons qu'il donne et par la doctrine qu'il rappelle.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : l'exercice 3 et le premier exercice de bilan reprennent le même cas.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, corrigé",
+  "avant": " Elle apprend une chose utile aux pasteurs : cette vérité a besoin d'être mieux enseignée.",
+  "apres": "",
+  "raison": "Coupe : hors de la question posée.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, ouverture",
+  "avant": " L'affaire n'embarrasse que ceux qui croient tout sermon d'un pape infaillible.",
+  "apres": "",
+  "raison": "Coupe : une chute, que la partie suivante explique mieux.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés",
+  "avant": "<mot terme=\"Gallicanisme\">Courant né en France, qui limitait l'autorité du pape au profit du roi, des évêques ou des conciles, sans rompre avec Rome.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le mot est défini dans la leçon, et il ne sert plus ensuite.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, corrigé",
+  "avant": " La formule de 1870 répond ainsi au gallicanisme, qui en faisait une condition.",
+  "apres": "",
+  "raison": "Coupe : redit la leçon.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Trois phrases après le Credo »",
+  "avant": " Le simple fidèle croit clairement les vérités principales, et toutes les autres avec elles.",
+  "apres": "",
+  "raison": "Coupe : détail (foi explicite et implicite) qui reste au cours.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, corrigé",
+  "avant": " Si elle rappelle un dogme au passage, ce dogme garde son degré.",
+  "apres": "",
+  "raison": "Coupe : la leçon le dit déjà en toutes lettres.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, ouverture",
+  "avant": " D'autres traitent d'hérétique quiconque ne pense pas comme eux. Quelques distinctions rassurent le premier et corrigent les seconds.",
+  "apres": " Quelques distinctions peuvent l'aider.",
+  "raison": "Coupe.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3, corrigé",
+  "avant": " Le secret des cœurs appartient à Dieu.",
+  "apres": "",
+  "raison": "Coupe : phrase de chute.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « La foi qui cherche à comprendre »",
+  "avant": " Ceux qui enseignent la théologie dans l'enseignement supérieur doivent avoir un mandat de l'autorité de l'Église, qui atteste qu'ils le font en communion avec elle (canon 812).",
+  "apres": "",
+  "raison": "Coupe : point de droit secondaire, et dit sans la réserve du cours (l'application aux universités non catholiques est discutée).",
+  "source": "Cours 11, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « La foi qui cherche à comprendre »",
+  "avant": " s'aide du travail des théologiens, dont la parole vaut par ses raisons.</p>",
+  "apres": " s'aide du travail des théologiens.</p>",
+  "raison": "Coupe : dit dans le tableau de la leçon 1.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Où chercher les preuves »",
+  "avant": " Ce travail de théologien, que l'Église n'a pas imposé, a servi de plan aux manuels pendant quatre siècles.</p>",
+  "apres": " C'est le travail d'un théologien, que l'Église n'a pas imposé.</p>",
+  "raison": "Coupe : l'histoire des manuels reste au cours.",
+  "source": "Cours 8, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, définition du lieu théologique",
+  "avant": "une source où la théologie puise ses arguments. L'Écriture est un seul lieu, qui sert pour toutes les questions.</definition>",
+  "apres": "une source où la théologie puise ses arguments.</definition>",
+  "raison": "Coupe : précision de spécialiste.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Attention »",
+  "avant": "<attention><p>L'Écriture et la Tradition ne sont pas deux réservoirs séparés. Vatican II parle d'une seule source, la Révélation de Dieu dans le Christ, transmise de deux manières.</p></attention>",
+  "apres": "<attention><p>Écriture et Tradition font deux lieux, et une seule source : la Révélation de Dieu dans le Christ, transmise de deux manières.</p></attention>",
+  "raison": "Resserré, sans perdre la nuance.",
+  "source": "Cours 8, leçon 11 ; Dei Verbum 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Dire le poids d'une affirmation »",
+  "avant": " La plupart des notes suivent les degrés de l'enseignement de l'Église ; les plus basses qualifient ce qu'elle n'a pas tranché.",
+  "apres": "",
+  "raison": "Coupe. La phrase est aussi inexacte : la note « proche de la foi », haute sur l'échelle, porte sur ce que l'Église n'a pas encore proposé.",
+  "source": "Cours 9, leçons 6 et 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Dire le poids d'une affirmation »",
+  "avant": " D'autres censures visent une manière de dire qui prête à erreur, ou le mal qu'une phrase produit, comme « scandaleuse ». Aujourd'hui, le Dicastère pour la doctrine de la foi examine un ouvrage en permettant à l'auteur de répondre, puis publie, avec l'accord du pape, une « notification » qui en signale les erreurs ou les ambiguïtés.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : cas secondaires, qu'aucun objectif ni exercice n'emploie.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, à retenir",
+  "avant": " les censures la gravité de l'erreur contraire. Ils servent à ne rien ajouter à la foi et à n'en rien retrancher.</retenir>",
+  "apres": " les censures la gravité de l'erreur contraire.</retenir>",
+  "raison": "Coupe : phrase de chute.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 1, corrigé",
+  "avant": " S'il écartait ce qui est révélé, il parlerait d'autre chose.",
+  "apres": "",
+  "raison": "Coupe : redit la leçon.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3, corrigé",
+  "avant": " Il trouvait inopportune la définition de 1870, sans la croire fausse, et il l'a défendue contre ceux qui la caricaturaient.",
+  "apres": "",
+  "raison": "Coupe : histoire absente des leçons, et la réponse est complète sans elle.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exemple (coupe facultative)",
+  "avant": "<exemple><p>En 1950, le jésuite Henri de Lubac, dont certaines idées étaient suspectées à Rome, est retiré de l'enseignement par ses supérieurs. Il obéit, continue de travailler et refuse de dresser l'opinion contre l'Église. Le pape Jean XXIII l'appelle ensuite à préparer le concile Vatican II, et saint Jean-Paul II le crée cardinal en 1983.</p></exemple>\n",
+  "apres": "",
+  "raison": "Coupe facultative : l'exemple est juste, mais le chemin est clair sans lui. Le garder si l'on veut une figure humaine dans la leçon.",
+  "source": "Cours 11, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 2, corrigé",
+  "avant": "La définition du concile l'interprète et tranche avec certitude ; elle garantit donc le sens de la foi. Le Père",
+  "apres": "La définition du concile l'interprète et tranche avec certitude. Le Père",
+  "raison": "Coupe : « le sens de la foi » est ici employé dans un autre sens que celui défini à la leçon 3.",
+  "source": "Leçon 3 de l'abrégé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "échelle des notes et des censures, titre de la bulle",
+  "avant": "titre=\"La proposition erronée dans la foi\"",
+  "apres": "titre=\"La proposition erronée\"",
+  "raison": "Le cours appelle « erronée » la proposition contraire à une doctrine définitive, et réserve « erreur dans la foi » à celle qui nie une vérité de foi divine pas encore proposée.",
+  "source": "Cours 10, leçon 1 (tableau) et leçon 4 ; cours 9, leçon 11 (tableau)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "échelle des notes et des censures, ligne « Doctrine définitive »",
+  "avant": "<span class=\"f7-t\">Erronée dans la foi</span>",
+  "apres": "<span class=\"f7-t\">Erronée</span>",
+  "raison": "Même raison.",
+  "source": "Cours 10, leçons 1 et 4 ; cours 9, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bulle de la proposition erronée",
+  "avant": "<p>Une affirmation erronée dans la foi contredit une doctrine",
+  "apres": "<p>Une affirmation erronée contredit une doctrine",
+  "raison": "Même raison.",
+  "source": "Cours 10, leçons 1 et 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bulle de l'excommunication",
+  "avant": "Elle veut guérir : on ne peut la refuser à celui qui renonce à son obstination.",
+  "apres": "Elle veut guérir : on ne peut refuser de la lever à celui qui renonce à son obstination.",
+  "raison": "La phrase dit le contraire du droit : telle quelle, c'est la peine qu'on ne pourrait refuser à celui qui se repent.",
+  "source": "Canon 1358 §1 ; cours 2, leçon 7",
+  "gravite": "grave"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les trois cercles, conférence des évêques",
+  "avant": "à l’unanimité, ou à une large majorité avec l’accord de Rome",
+  "apres": "à l’unanimité, ou aux deux tiers au moins avec l’accord de Rome",
+  "raison": "La condition est précise.",
+  "source": "Cours 1, leçon 6 ; Apostolos suos, normes, art. 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bulle de la conférence des évêques",
+  "avant": "si une large majorité la vote et que Rome l’approuve.",
+  "apres": "si les deux tiers au moins l’adoptent en assemblée plénière et que Rome la reconnaît.",
+  "raison": "La condition est précise.",
+  "source": "Cours 1, leçon 6 ; Apostolos suos, normes, art. 1",
+  "gravite": "léger"
+ }
+]

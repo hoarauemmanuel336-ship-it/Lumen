@@ -1,0 +1,705 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2, début",
+  "avant": "La première remonte d'un effet à sa cause.",
+  "apres": "La première est un raisonnement : elle remonte d'un effet à sa cause.",
+  "raison": "« Il y a un feu, puisqu'il y a de la fumée » est un raisonnement, non un jugement : le corrigé contredisait la leçon 1.",
+  "source": "Leçon 1 de l'abrégé, « Trois actes » ; 05.txt, leçons 2 et 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2, fin",
+  "avant": "Toutes sont des jugements, donc vraies ou fausses, mais on ne les vérifie pas de la même façon. Demander une expérience de laboratoire pour les quatre serait se tromper de question.",
+  "apres": "Chacune affirme quelque chose de vrai ou de faux, mais on ne les vérifie pas toutes de la même façon.",
+  "raison": "Même raison ; la dernière phrase n'ajoute rien.",
+  "source": "05.txt, leçons 2 et 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1",
+  "avant": "Les mots d'abord : un hypocrite est celui qui feint une vertu qu'il n'a pas, et aller à la messe avec ses défauts n'est pas feindre.",
+  "apres": "Les mots d'abord : la première phrase parle d'aller à la messe « pour se montrer », la seconde seulement d'y aller. Rien ne dit que le voisin y va pour cela.",
+  "raison": "Le glissement de mots qui fausse l'argument (« pour se montrer » a disparu de la seconde prémisse) n'était pas relevé : le moyen terme n'est pas le même dans les deux phrases.",
+  "source": "09.txt, leçon 3, première règle (trois termes seulement)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1, fin",
+  "avant": "L'argument cède en deux endroits. Il suffit d'en montrer un, et le dernier est le plus net.",
+  "apres": "L'argument cède en trois endroits, et il suffit d'en montrer un.",
+  "raison": "Accord avec la correction précédente.",
+  "source": "même source",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau de la forme et du contenu, deuxième ligne",
+  "avant": "donc l'autruche vole.</td><td>On ne sait rien.</td>",
+  "apres": "donc l'autruche vole.</td><td>Rien n'est prouvé. Ici, elle est fausse.</td>",
+  "raison": "« On ne sait rien » se lit à contresens : tout le monde sait que l'autruche ne vole pas. C'est le raisonnement qui n'assure rien.",
+  "source": "09.txt, leçon 1 ; diagramme (« Rien n'est assuré »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau de la forme et du contenu, troisième ligne",
+  "avant": "donc tous les chats sont des chiens.</td><td>On ne sait rien.</td>",
+  "apres": "donc tous les chats sont des chiens.</td><td>Rien n'est prouvé. Ici, elle est fausse.</td>",
+  "raison": "Même raison.",
+  "source": "même source",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le mot donc », troisième règle",
+  "avant": "Si « quelques élèves » étaient dans le bus en retard, on ne conclut rien sur « les élèves ».",
+  "apres": "Si le bus était en retard et que quelques élèves s'y trouvaient, on conclut que quelques élèves sont en retard, non que tous le sont.",
+  "raison": "« On ne conclut rien » est faux : on conclut une particulière. C'est justement la règle que l'exemple doit montrer.",
+  "source": "09.txt, leçon 4, septième règle (la conclusion est particulière si l'une des prémisses l'est)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « La théologie, une science ? »",
+  "avant": "Si la prémisse de raison n'est que probable, la conclusion est une opinion, et l'on peut en discuter librement.",
+  "apres": "Si la prémisse de raison n'est que probable, la conclusion est une opinion, et l'on peut en discuter librement. Si elle est certaine, la conclusion l'est aussi, mais le raisonnement seul n'en fait pas une vérité de foi : il y faut la Révélation elle-même ou un jugement de l'Église.",
+  "raison": "Condition du cours perdue : le lecteur pourrait croire que tout ce qu'un raisonnement sûr tire de la foi est de foi.",
+  "source": "09.txt, leçon 11, « À retenir »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exemple de la volonté humaine du Christ",
+  "avant": "Des théologiens raisonnaient ainsi avant que",
+  "apres": "Des théologiens raisonnaient ainsi, en s'appuyant aussi sur l'Évangile, avant que",
+  "raison": "Sans l'Évangile (la prière de l'agonie), on croirait que le concile a défini une pure déduction ; or les théologiens en débattent librement.",
+  "source": "09.txt, leçon 11, « Une conclusion théologique peut-elle devenir un dogme ? »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, la prière",
+  "avant": "Dans la seconde, je distingue. Si la prière cherchait à faire changer Dieu d'avis, elle serait vaine, et ce n'est pas ce qu'elle cherche. Elle demande ce que Dieu a voulu, de toute éternité, donner par elle. La conclusion tombe, et l'on n'a rien nié de vrai.",
+  "apres": "Dans la seconde, je distingue. La prière cherche à faire changer Dieu d'avis : je le nie. Elle cherche à obtenir ce que Dieu a voulu, de toute éternité, donner par elle : je l'accorde. La conclusion ne suivrait que du premier sens, et elle tombe.",
+  "raison": "L'exemple annonce « je distingue » sans montrer les deux sens, l'un nié et l'autre accordé, alors qu'il sert de modèle à l'exercice 3. « Obtenir » est aussi le mot de saint Thomas : on peut demander ce que Dieu ne donnera pas.",
+  "source": "11.txt, leçon 11, tableau (lignes 1005 à 1008) ; Somme théologique II-II, q. 83, a. 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3, prescience",
+  "avant": "l'acte qu'il connaît n'est pas nécessaire pour autant, et il le connaît comme un acte libre. Je nie donc que ma liberté disparaisse. Cette réponse n'explique pas comment Dieu connaît l'avenir. Elle montre que l'objection ne conclut pas.",
+  "apres": "l'acte qu'il connaît n'est pas nécessaire pour autant. Dieu ne devine pas demain comme nous : il voit tous les temps dans son éternité, comme présents, et il voit ton acte libre comme libre. Je nie donc que ta liberté disparaisse. Comment il voit ainsi nous dépasse, mais l'objection ne conclut pas.",
+  "raison": "L'ami parle de demain, et l'exemple de l'homme assis parle d'un présent : sans l'éternité de Dieu, la comparaison ne répond pas. C'est le cœur de la réponse de Boèce et de saint Thomas. « Ma » liberté devient « ta » liberté : on parle à l'ami.",
+  "source": "05.txt, ligne 646 ; 08.txt, ligne 825 ; 11.txt, ligne 315",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La foi tourne-t-elle en rond ? »",
+  "avant": "On voit qu'il fonde une Église, et c'est elle, enfin, qui dit quels livres sont inspirés.",
+  "apres": "On voit qu'il fonde une Église et lui confie son enseignement ; c'est elle, enfin, qui dit quels livres sont inspirés.",
+  "raison": "Il manquait le lien : sans la mission confiée par le Christ, rien ne dit pourquoi l'Église peut attester quels livres sont inspirés.",
+  "source": "11.txt, leçon 5, lignes 452, 453 et 490",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Entre deux erreurs », foi seule",
+  "avant": "la foi est le commencement, le fondement et la racine de toute justification.",
+  "apres": "la foi est le commencement du salut, le fondement et la racine de toute justification.",
+  "raison": "Le concile dit la foi « commencement du salut de l'homme » ; l'abrégé fondait deux expressions en une.",
+  "source": "Concile de Trente, session VI, chapitre 8 ; 08.txt, ligne 981",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3",
+  "avant": "Votre ami passe à l'autre extrême, et il ajoute une affirmation sur la grâce que la phrase condamnée ne contient pas. Le même concile enseigne que l'homme se dispose à être justifié sous l'action de Dieu. On rejette une erreur en la niant exactement, sans courir vers l'erreur d'en face.",
+  "apres": "Un pécheur peut donc faire des actes bons, comme honorer ses parents. Mais votre ami ajoute une affirmation sur la grâce que la phrase condamnée ne contient pas, et il court vers l'erreur d'en face. Le même concile enseigne que l'homme ne peut ni devenir juste devant Dieu, ni s'y disposer, sans l'aide de la grâce.",
+  "raison": "Le corrigé laissait croire que l'homme ne peut faire aucun bien sans la grâce, ce qui ramène à l'erreur condamnée. Il faut dire les deux : des actes bons sont possibles avant la justification, mais non la justification elle-même ni sa préparation sans la grâce.",
+  "source": "08.txt, leçon 10, ligne 972 et suivantes ; Trente, session VI, canons 1 et 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « À retenir »",
+  "avant": "Quand l'Église condamne une phrase comme hérétique, la foi tient sa négation exacte, et rien de plus.",
+  "apres": "Quand l'Église condamne une phrase comme hérétique, sa négation exacte est de foi. La condamnation ne dit rien de plus.",
+  "raison": "« La foi tient… et rien de plus » se lit comme si la foi n'enseignait rien d'autre sur le sujet. C'est de la condamnation qu'on ne tire rien de plus.",
+  "source": "08.txt, leçon 10, « Ce que fait une condamnation »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Chalcédoine",
+  "avant": "Nestorius sépare tant le Dieu et l'homme dans le Christ qu'il semble en faire deux sujets ; Eutychès les unit tant que l'humanité s'y perd. Le concile de Chalcédoine, en 451, confesse un seul Christ en deux natures.",
+  "apres": "Nestorius sépare tant le Dieu et l'homme dans le Christ qu'il semble en faire deux personnes ; Eutychès les unit tant qu'il ne reste, après l'union, qu'une seule nature. Le concile de Chalcédoine, en 451, confesse un seul et même Christ, vrai Dieu et vrai homme, en deux natures.",
+  "raison": "« Sujets » n'est pas expliqué, « nature » non plus ; et le cours dit d'Eutychès qu'il ne laisse qu'une nature après l'union, ce qui est plus exact.",
+  "source": "08.txt, leçon 10, « Entre deux erreurs contraires »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition des contradictoires",
+  "avant": "L'une est toujours vraie, l'autre toujours fausse.</definition>",
+  "apres": "Des deux, il y en a toujours une vraie et une fausse.</definition>",
+  "raison": "On pouvait lire que l'une des deux phrases est vraie en tout temps.",
+  "source": "08.txt, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, l'aveugle-né",
+  "avant": "Or il m'a ouvert les yeux ; la conclusion se tire toute seule.",
+  "apres": "Or il m'a ouvert les yeux ; donc cet homme vient de Dieu.",
+  "raison": "Le novice a besoin de voir la conclusion pour reconnaître la deuxième forme.",
+  "source": "09.txt, leçon 7 ; Jean 9:30-33",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, énoncé",
+  "avant": "Écrivez la prémisse cachée et jugez-la.",
+  "apres": "Écrivez le raisonnement entier, avec sa prémisse cachée, et jugez-la.",
+  "raison": "L'objectif « mettre un argument en ordre » n'était pas éprouvé.",
+  "source": "objectif 1 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "La prémisse est : « celui qui a des doutes ne croit pas vraiment ».",
+  "apres": "Le raisonnement entier : « Celui qui a des doutes ne croit pas vraiment ; or elle a des doutes ; donc elle ne croit pas vraiment. » La première phrase était cachée.",
+  "raison": "Même raison.",
+  "source": "objectif 1 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Définir »",
+  "avant": "L'homme est un animal (la famille) raisonnable (la différence).",
+  "apres": "L'homme est un animal, c'est-à-dire un vivant doué de sens (la famille), et il est raisonnable, c'est-à-dire doué de raison (la différence).",
+  "raison": "Pour un novice, « animal » dit de l'homme choque, et « raisonnable » veut dire sage.",
+  "source": "07.txt, leçons 3 et 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, nominalisme",
+  "avant": "mais que la nature humaine existe vraiment, en Pierre comme en Marie.",
+  "apres": "mais que la nature humaine, ce qui fait qu'un être est homme, existe vraiment, en Pierre comme en Marie.",
+  "raison": "« Nature » n'était pas expliqué, alors que le mot revient en leçon 3.",
+  "source": "06.txt, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Nicée",
+  "avant": "c'est-à-dire de même substance que lui.",
+  "apres": "c'est-à-dire de même substance que lui : un seul Dieu avec lui.",
+  "raison": "« Substance » n'est pas expliqué.",
+  "source": "Catéchisme 242",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Faut-il tout prouver ? »",
+  "avant": "Vous seriez en peine de démontrer que votre mère vous aime.",
+  "apres": "Vous seriez en peine de démontrer que votre meilleur ami vous aime.",
+  "raison": "La phrase suivante dit « vous n'en doutez pas » : elle peut blesser un lecteur que sa mère n'a pas aimé.",
+  "source": "RELECTURE.md, phrases qui peuvent blesser",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau, deuxième ligne",
+  "avant": "C'est une science, si je peux dire pourquoi.",
+  "apres": "C'est de la science, si je peux dire pourquoi.",
+  "raison": "Une phrase isolée n'est pas « une science ».",
+  "source": "10.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « La théologie, une science ? »",
+  "avant": "elle reçoit ses principes, les articles de foi, de la science",
+  "apres": "elle reçoit ses principes, les articles de foi rassemblés pour l'essentiel dans le Credo, de la science",
+  "raison": "« Articles de foi » n'était pas expliqué.",
+  "source": "diagramme, « Théologie » ; 10.txt, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel, 2e point",
+  "avant": "Toute démonstration part de vérités que l'on voit sans les démontrer.",
+  "apres": "Toute démonstration repose, au bout du compte, sur des vérités que l'on voit sans les démontrer.",
+  "raison": "Une démonstration peut partir de vérités déjà démontrées, ou reçues d'une autre science, comme la leçon le dit de la musique.",
+  "source": "10.txt, leçons 2, 4 et 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1",
+  "avant": "il faudrait essayer le remède sur beaucoup de personnes différentes.",
+  "apres": "il faudrait essayer le remède sur beaucoup de personnes différentes, et les comparer à d'autres qui ne l'ont pas pris.",
+  "raison": "Sans comparaison, l'objection « elles auraient guéri seules » demeure, même avec mille cas.",
+  "source": "11.txt, leçon 6 (la fausse cause) ; 10.txt, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, fausse cause",
+  "avant": "Une chose en suit une autre sans venir d'elle.",
+  "apres": "Une chose peut en suivre une autre sans venir d'elle.",
+  "raison": "La phrase affirmait trop.",
+  "source": "11.txt, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, généralisation hâtive",
+  "avant": "« Mon oncle a fumé toute sa vie et il est mort à quatre-vingt-dix ans. »",
+  "apres": "« Mon oncle a fumé toute sa vie et il est mort à quatre-vingt-dix ans : le tabac n'est pas dangereux. »",
+  "raison": "Sans la conclusion, la phrase est un simple fait, non un sophisme.",
+  "source": "11.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, pétition de principe",
+  "avant": "On suppose ce qu'il fallait prouver, en d'autres mots.",
+  "apres": "« Vertu dormitive » veut dire « pouvoir de faire dormir ». On redit en d'autres mots ce qu'il fallait prouver ou expliquer.",
+  "raison": "« Vertu dormitive » n'était pas expliqué, si bien que le novice ne voyait pas la faute.",
+  "source": "11.txt, leçon 5, corrigé (ligne 478)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, attaque contre la personne",
+  "avant": "L'échec de celui qui parle ne dit pas si la fidélité est bonne.",
+  "apres": "Ce qu'il a vécu ne dit pas si la fidélité est bonne, et un divorcé peut avoir été fidèle.",
+  "raison": "Appeler « échec de celui qui parle » tout divorce blesse la personne quittée ou restée fidèle ; et le reproche lui-même suppose à tort qu'un divorcé est infidèle.",
+  "source": "11.txt, leçon 8, ligne 731 ; RELECTURE.md, phrases qui peuvent blesser",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, indulgences",
+  "avant": "Elles remettent la peine temporelle qui reste due pour des péchés déjà pardonnés.",
+  "apres": "Elles remettent la peine temporelle, c'est-à-dire la purification qui reste à accomplir pour des péchés déjà pardonnés.",
+  "raison": "« Peine temporelle » n'était pas expliqué.",
+  "source": "Catéchisme 1471 et 1472 ; 11.txt, ligne 720",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Où commencent le vrai et le faux »",
+  "avant": "<p>Juger engage : on tient pour vrai ce que l'on dit. L'engagement va de l'opinion, qui garde la crainte de se tromper, jusqu'à la certitude. Celui qui doute le suspend.</p>\n",
+  "apres": "",
+  "raison": "Coupe : l'opinion et la certitude sont le sujet de la leçon 5.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, vérification",
+  "avant": "<verifie>« L'homme juste » et « cet homme est juste » contiennent presque les mêmes mots. À laquelle des deux expressions peut-on répondre « c'est faux » ?<reponse>À la seconde seulement. La première nomme quelqu'un sans rien en dire ; la seconde affirme quelque chose de lui.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : redit la montagne d'or, et l'exercice 2 pose la même question (« un voisin bruyant », « mon voisin est bruyant »).",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, vérification sur « voir »",
+  "avant": "<verifie>« Je vois l'arbre » et « je vois la solution » : le verbe a-t-il le même sens ?<reponse>Ses deux sens sont liés : ce que l'œil est à la couleur, l'intelligence l'est à la vérité. Le mot est analogue.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : l'exercice 2 éprouve la même chose ; et juste après la phrase sur la métaphore du roc, le novice répondra « métaphore » sans que rien ne le détrompe.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, vérification sur le film",
+  "avant": "<verifie>« Ce film est bon, tout le monde en parle. » Quelle est la prémisse cachée ?<reponse>« Tout film dont on parle est bon. » Il suffit de l'écrire pour voir qu'elle est fausse : on parle aussi des mauvais.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : troisième exemple de prémisse cachée, après le politicien et avant l'exercice 1.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, convenance",
+  "avant": "elles montrent qu'un mystère s'accorde avec ce que nous savons déjà, sans le prouver. Saint Thomas avertit de ne pas les présenter comme des démonstrations, pour ne pas faire croire que la foi repose sur des raisons aussi faibles.</p>",
+  "apres": "elles montrent qu'un mystère s'accorde avec ce que nous savons déjà. Saint Thomas avertit de ne pas les présenter comme des démonstrations.</p>",
+  "raison": "Coupe : deux phrases disent la même réserve.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "<mot terme=\"Argument de convenance\">Raison qui montre qu'une vérité s'accorde avec d'autres, sans la démontrer.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : notion secondaire, déjà définie dans le texte.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, pièges des mots",
+  "avant": "<ul>\n<li>« Loi ». « Toute loi suppose un législateur ;",
+  "apres": "<p>« Toute loi suppose un législateur ;",
+  "raison": "Coupe : un seul exemple sérieux suffit après le cheval ; la liste devient un paragraphe.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, pièges des mots, suite",
+  "avant": "La loi civile est un commandement, la loi physique décrit une régularité. La conclusion est vraie, la raison l'atteint par d'autres chemins, et cette preuve ne vaut rien.</li>\n<li>« Naturel ». « C'est naturel, donc c'est bien. » La colère vient naturellement, au sens où elle est spontanée. Elle n'est pas toujours conforme à la nature raisonnable de l'homme.</li>\n</ul>",
+  "apres": "La loi civile est un commandement, la loi physique décrit une régularité. La conclusion est vraie, et la raison l'atteint par d'autres chemins, mais cette preuve ne vaut rien.</p>",
+  "raison": "Coupe : quatrième équivoque de la leçon, avec « rare », « loi », « preuve » et « don ».",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2, fin",
+  "avant": " : des saints ont prié et n'ont pas guéri. Un croyant doit la relever aussi honnêtement que les autres.",
+  "apres": " : des saints ont prié et n'ont pas guéri.",
+  "raison": "Coupe : la phrase redit ce que la leçon dit des hommes de paille des croyants.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Diviser »",
+  "avant": "</partie>\n<partie titre=\"Diviser\">\n<p>Définir rassemble, diviser déploie : on range un tout en ses parties. Une bonne division n'oublie rien, suit un seul principe, et ses parties ne se recouvrent pas.</p>\n<verifie>Un libraire range ses livres en trois rayons : romans, livres en anglais, livres chers. Où mettre un roman anglais hors de prix ?<reponse>Il irait dans les trois. Le libraire a changé de principe en chemin : le genre, puis la langue, puis le prix.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : aucun objectif, aucun point de L'essentiel et aucun exercice ne reprend la division ; l'encadré « à retenir » de la fin rejoint la partie « Définir ».",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, dernière partie",
+  "avant": "<attention><p>Une distinction doit séparer deux sens réels. Inventer des nuances pour ne jamais répondre est encore un sophisme.</p></attention>\n",
+  "apres": "",
+  "raison": "Coupe : la leçon 3 donne déjà cet avertissement (« C'est vrai d'un certain point de vue », sans dire lequel, est une dérobade).",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 10, corrigé « Déplier la foi seule »",
+  "avant": "la foi est le commencement, le fondement et la racine de toute justification",
+  "apres": "la foi est le commencement du salut, le fondement et la racine de toute justification",
+  "raison": "Le concile dit la foi commencement du salut de l'homme, fondement et racine de toute justification ; la même leçon le cite exactement plus haut.",
+  "source": "Concile de Trente, session VI, chapitre 8 ; 08.txt, ligne 981",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, leçon 4, question du début",
+  "avant": "« Les apôtres sont des hommes »",
+  "apres": "« Les Apôtres sont des hommes »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, leçon 4, question du début",
+  "avant": "« Les apôtres sont douze »",
+  "apres": "« Les Apôtres sont douze »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, leçon 4, « distributif et collectif »",
+  "avant": "« les apôtres sont des hommes »",
+  "apres": "« les Apôtres sont des hommes »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, leçon 4, deux endroits",
+  "avant": "Dans « les apôtres sont douze »",
+  "apres": "Dans « les Apôtres sont douze »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, leçon 4, liste des mots",
+  "avant": "D’autres, comme « les apôtres »",
+  "apres": "D’autres, comme « les Apôtres »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, leçon 4, fin",
+  "avant": "ne parlent pas des apôtres de la même manière",
+  "apres": "ne parlent pas des Apôtres de la même manière",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, leçon 7",
+  "avant": "dans « tous les apôtres s’enfuirent »",
+  "apres": "dans « tous les Apôtres s’enfuirent »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, bilan, énoncé",
+  "avant": "puis dites si « les apôtres » est pris",
+  "apres": "puis dites si « les Apôtres » est pris",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, bilan, énoncé",
+  "avant": "« Les apôtres furent témoins de la Résurrection »",
+  "apres": "« Les Apôtres furent témoins de la Résurrection »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, bilan, énoncé",
+  "avant": "dans « Les apôtres étaient douze »",
+  "apres": "dans « Les Apôtres étaient douze »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, bilan, corrigé",
+  "avant": "Dans « les apôtres furent témoins",
+  "apres": "Dans « les Apôtres furent témoins",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 6, bilan, corrigé",
+  "avant": "Dans « les apôtres étaient douze », il est pris",
+  "apres": "Dans « les Apôtres étaient douze », il est pris",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 2",
+  "avant": "« les apôtres prêchent »",
+  "apres": "« les Apôtres prêchent »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 2",
+  "avant": "« les apôtres sont prêchant »",
+  "apres": "« les Apôtres sont prêchant »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 3",
+  "avant": "« les apôtres sont des témoins",
+  "apres": "« les Apôtres sont des témoins",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 3",
+  "avant": "« les apôtres étaient douze » ne veut",
+  "apres": "« les Apôtres étaient douze » ne veut",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 3, exercice",
+  "avant": "« Les apôtres furent témoins de la résurrection. »",
+  "apres": "« Les Apôtres furent témoins de la résurrection. »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 3, exercice",
+  "avant": "sont successeurs des apôtres. »",
+  "apres": "sont successeurs des Apôtres. »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 6",
+  "avant": "« tous les apôtres sont morts martyrs »",
+  "apres": "« tous les Apôtres sont morts martyrs »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 9",
+  "avant": "« tous les apôtres, sauf Judas",
+  "apres": "« tous les Apôtres, sauf Judas",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 9, exercice",
+  "avant": "« Tous les apôtres, sauf Jean",
+  "apres": "« Tous les Apôtres, sauf Jean",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 8, leçon 9, corrigé",
+  "avant": "« tous les apôtres autres que Jean",
+  "apres": "« tous les Apôtres autres que Jean",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 9, leçon 7, vérification",
+  "avant": "ou bien les apôtres ont menti",
+  "apres": "ou bien les Apôtres ont menti",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 9, leçon 7, vérification",
+  "avant": "« Les apôtres ont menti",
+  "apres": "« Les Apôtres ont menti",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 9, leçon 9, vérification",
+  "avant": "« Les apôtres sont envoyés du Christ",
+  "apres": "« Les Apôtres sont envoyés du Christ",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 9, leçon 9, vérification",
+  "avant": "donc les apôtres doivent être écoutés",
+  "apres": "donc les Apôtres doivent être écoutés",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 11, leçon 3, exemple",
+  "avant": "« Les apôtres étaient douze ; or Pierre",
+  "apres": "« Les Apôtres étaient douze ; or Pierre",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "dernière section, Trente",
+  "avant": "Quand l’Église condamne une phrase, elle enseigne sa négation exacte, non l’excès inverse.",
+  "apres": "Quand l’Église condamne une phrase comme hérétique, sa négation exacte est de foi, non l’excès inverse.",
+  "raison": "Une censure moindre (téméraire, malsonnante) ne fait pas de la négation une vérité de foi.",
+  "source": "08.txt, leçon 10, ligne 966",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "dernière section, théologie",
+  "avant": "elle part d’eux pour en éclairer d’autres vérités.",
+  "apres": "elle part d’eux pour éclairer d’autres vérités.",
+  "raison": "« En » est de trop.",
+  "source": "09.txt, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "phrases composées",
+  "avant": "affirme que Dieu est éternel et nie que rien d’autre le soit.",
+  "apres": "affirme deux choses : que Dieu est éternel, et que rien d’autre ne l’est.",
+  "raison": "« Nie que rien d'autre le soit » se lit à l'envers, dans une explication sur la négation.",
+  "source": "08.txt, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "sophisme de l'accent",
+  "avant": "<b>Psaumes 14:1</b>",
+  "apres": "<b>Psaume 14:1</b>",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md ; 11.txt, ligne 1080",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "sens distributif et collectif",
+  "avant": "« Les apôtres étaient des Juifs » vaut pour chacun d’eux. « Les apôtres étaient douze »",
+  "apres": "« Les Apôtres étaient des Juifs » vaut pour chacun d’eux. « Les Apôtres étaient douze »",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "sophisme de la division",
+  "avant": "« les apôtres étaient douze ; or Pierre",
+  "apres": "« les Apôtres étaient douze ; or Pierre",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ }
+]

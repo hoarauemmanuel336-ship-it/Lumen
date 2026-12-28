@@ -1,0 +1,416 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Progrès ou altération » (l. 330)",
+  "avant": "« Par tous » demande un accord large et constant, que ne défait pas une voix discordante. Cette règle sert surtout à écarter une nouveauté, et elle aide le jugement de l'Église sans le remplacer.",
+  "apres": "« Par tous » demande l'accord de presque tous les évêques et docteurs. « Toujours » vise la foi elle-même, parfois restée implicite, et non les mots qui la disent. Cette règle sert surtout à écarter une nouveauté, et elle aide le jugement de l'Église sans le remplacer.",
+  "raison": "Sans cette précision, la règle condamnerait « consubstantiel » et l'Immaculée Conception, donnés en exemples juste après : le lecteur voit une contradiction que le cours résout.",
+  "source": "02/05.txt, l. 261-265, 286-289, 898 et 938",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel",
+  "avant": "est vraiment catholique ce qui a été cru partout, toujours et par tous.</li>",
+  "apres": "est vraiment catholique ce qui a été cru partout, toujours et par tous ; cette règle sert surtout à écarter une nouveauté.</li>",
+  "raison": "La portée de la règle manque dans ce que le lecteur retient.",
+  "source": "02/05.txt, l. 286 et 302",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, l'Immaculée Conception",
+  "avant": "De grands docteurs hésitaient, dont saint Bernard et saint Thomas d'Aquin. Leur objection était sérieuse : tous ont besoin d'être sauvés par le Christ. Le franciscain Jean Duns Scot, mort en 1308, y répond.",
+  "apres": "Au Moyen Âge, de grands docteurs, dont saint Bernard et saint Thomas d'Aquin, n'admettaient pas cette préservation dès le premier instant. Ils croyaient à la sainteté de Marie, mais ils défendaient une vérité : tous ont besoin d'être sauvés par le Christ. Le franciscain Jean Duns Scot, mort en 1308, lève la difficulté.",
+  "raison": "« Hésitaient » adoucit le fait : Bernard s'opposait à la fête et Thomas enseignait une sanctification après la conception. La réponse à la règle de Vincent est que leur foi en la sainteté de Marie était commune.",
+  "source": "02/05.txt, l. 830, 861, 898 et 938",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, vérification sur le concile de Trente",
+  "avant": "À l'intérieur de cette limite, la recherche reste libre, et l'Église encourage aujourd'hui chaque fidèle à lire la Bible.",
+  "apres": "À l'intérieur de cette limite, la recherche reste libre. Après le concile, en 1564, une mesure de discipline a soumis à une permission la lecture des Bibles en langue courante. Elle a été abandonnée depuis, et l'Église encourage aujourd'hui chaque fidèle à lire la Bible.",
+  "raison": "Le « Non » est juste pour le décret, mais il tait la restriction qui a suivi. C'est elle que l'interlocuteur protestant a en tête, et le cours la dit.",
+  "source": "02/08.txt, l. 242, 257 et 283",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Des témoins, non des juges »",
+  "avant": "Newman rappelait qu'au temps d'Arius, bien des évêques avaient cédé, et que la foi de Nicée avait été gardée surtout par le peuple.",
+  "apres": "Newman soutenait qu'au temps d'Arius, bien des évêques avaient cédé, et que la foi de Nicée avait été gardée surtout par le peuple. Les historiens trouvent le contraste trop marqué, mais la part du peuple est reconnue.",
+  "raison": "« Rappelait » donne pour un fait établi une thèse que le cours dit encore discutée dans son ampleur.",
+  "source": "02/07.txt, leçon 5, « Une thèse discutée, puis reçue » (l. 429 et suivantes)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, les deux consultations",
+  "avant": "Ils les ont interrogés sur la foi et la prière de leur peuple. La réponse leur montrait une foi déjà présente.",
+  "apres": "Ils leur ont demandé leur propre jugement et le désir de leur peuple. Les réponses montraient une foi déjà présente.",
+  "raison": "Pie IX demandait la dévotion et le désir du peuple, et le jugement des évêques ; Pie XII demandait si les évêques jugeaient la définition possible et s'ils la désiraient avec leur peuple.",
+  "source": "02/07.txt, leçon 6, « Gaète, 1849 » et « 1946-1950 »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, repère « Après Trente »",
+  "avant": "Beaucoup de théologiens parlent de deux sources, comme si certaines vérités ne se trouvaient que dans la Tradition.",
+  "apres": "Beaucoup de théologiens parlent de deux sources, et tiennent que certaines vérités ne se trouvent que dans la Tradition.",
+  "raison": "« Comme si » donne cette opinion pour fausse, alors que la suite dit la question ouverte : l'Église a laissé l'image des deux sources, sans trancher la répartition du contenu.",
+  "source": "02/03.txt, l. 494-503 et 606 ; Dei Verbum 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel",
+  "avant": "<li>L'Église ne tire pas de la seule Écriture sa certitude sur tout ce qui est révélé.</li>",
+  "apres": "<li>L'Église ne tire pas de la seule Écriture sa certitude sur tout ce qui est révélé ; elle laisse discuter si tout y est contenu en germe.</li>",
+  "raison": "Le troisième objectif demande ce que l'Église laisse ouvert, et L'essentiel n'en dit rien.",
+  "source": "02/03.txt, l. 606 ; 02/08.txt, l. 494",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Qui a fait la table des matières ? »",
+  "avant": "L'Église a reconnu ses livres à trois signes : leur origine apostolique,",
+  "apres": "Pour le Nouveau Testament, l'Église a reconnu ses livres à trois signes : leur origine apostolique,",
+  "raison": "L'origine apostolique ne peut pas être le signe des livres de l'Ancien Testament ; le cours donne ces critères à propos du Nouveau.",
+  "source": "02/08.txt, l. 309-311",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2",
+  "avant": "Comment l'Église a-t-elle su quels livres appartiennent à la Bible ? Peut-on dire",
+  "apres": "Comment l'Église a-t-elle su quels livres appartiennent au Nouveau Testament ? Peut-on dire",
+  "raison": "Même raison : le corrigé parle de livres venus des Apôtres.",
+  "source": "02/08.txt, l. 309-311",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « La vie même de l'Église »",
+  "avant": "Les Apôtres ont laissé une Église, et non un second Testament.",
+  "apres": "Les Apôtres ont laissé une Église, et non un second livre à côté de l'Écriture.",
+  "raison": "Le second Testament est pour tout lecteur le Nouveau, que les Apôtres ont bien laissé.",
+  "source": "diagramme, « La Tradition est la vie de l'Église » ; 02/01.txt, l. 803",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Qui tranche ? »",
+  "avant": "Pour l'un, le pain est vraiment son corps ; pour l'autre, il le signifie.",
+  "apres": "Luther croit le corps du Christ vraiment présent ; pour Zwingli, le pain le signifie.",
+  "raison": "« Le pain est vraiment son corps » laisse prendre la position de Luther pour celle de l'Église, et le lecteur ne sait pas lequel des deux est « l'un ».",
+  "source": "02/08.txt, l. 627-630",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mot clé « Consubstantiel »",
+  "avant": "De même substance, de même être. Le concile de Nicée le dit du Fils,",
+  "apres": "De la même et unique substance. Le concile de Nicée le dit du Fils,",
+  "raison": "Même définition que dans l'abrégé sur les symboles de foi, qui explique pourquoi « de même » seul est trop faible.",
+  "source": "05-les-symboles-de-foi.source.html, l. 184-185 et 206 ; 02/05.txt, l. 775",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1, question",
+  "avant": "Pourquoi Paul parle-t-il d'un dépôt plutôt que d'un cadeau ? Que change ce mot pour celui qui enseigne la foi ?",
+  "apres": "Qu'est-ce qu'une tradition, au sens premier ? Et pourquoi Paul parle-t-il d'un dépôt plutôt que d'un cadeau ?",
+  "raison": "Le « Je sais… » annonce la tradition et le dépôt ; l'exercice n'éprouvait que le dépôt.",
+  "source": "leçon 1, objectif 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1, corrigé",
+  "avant": "<corrige><p>On fait ce que l'on veut d'un cadeau,",
+  "apres": "<corrige><p>Une tradition est la remise à un autre de ce que l'on a soi-même reçu. On fait ce que l'on veut d'un cadeau,",
+  "raison": "Répond à la question complétée.",
+  "source": "leçon 1, objectif 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 1, corrigé",
+  "avant": "Un Père est un témoin précieux de la Tradition, mais elle ne tient pas dans une phrase de l'un d'eux.",
+  "apres": "La Tradition est la transmission vivante de tout ce que les Apôtres ont reçu. Un Père en est un témoin précieux, mais elle ne tient pas dans une phrase de l'un d'eux.",
+  "raison": "Le premier objectif demande de dire ce qu'est la Tradition, et le corrigé ne le disait pas.",
+  "source": "leçon 2, objectif 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un bien confié »",
+  "avant": "Un dépôt vivant ne s'enterre pas : l'Église peut le comprendre toujours mieux.",
+  "apres": "L'Église peut pourtant le comprendre toujours mieux.",
+  "raison": "Coupe : la formule n'apprend rien.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, vérification sur les gnostiques",
+  "avant": "<verifie>Les gnostiques invoquaient eux aussi une tradition orale. Qu'est-ce qui la sépare de celle d'Irénée ?<reponse>La leur est secrète, et personne ne peut la vérifier. Celle des Apôtres est publique : toutes les Églises la professent, et l'on sait qui l'a reçue de qui.</reponse></verifie>",
+  "apres": "",
+  "raison": "Coupe : redit le paragraphe précédent et double l'exercice 3.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, corrigé",
+  "avant": "<p>On peut ajouter que le reproche reste utile : un catholique qui se servirait d'une pratique pieuse pour négliger ses parents ferait exactement ce que Jésus dénonce.</p>",
+  "apres": "",
+  "raison": "Coupe : déjà dit par la vérification qui clôt la leçon.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une source et un dépôt »",
+  "avant": " À la messe, où l'on proclame l'Évangile, où on l'explique et où l'on prie avec les psaumes, on ne saurait pas les séparer.",
+  "apres": "",
+  "raison": "Coupe : second exemple, l'échange vient d'être expliqué.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, corrigé",
+  "avant": " À Nicée, ils n'ont rien ajouté à la Bible : ils ont dit comment l'Église l'avait toujours lue.",
+  "apres": "",
+  "raison": "Coupe : répète le premier paragraphe de la leçon.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Trois réalités inséparables »",
+  "avant": "celle qui dit à chacun, aujourd'hui, ce que la première contient.",
+  "apres": "celle qui dit à chacun, aujourd'hui, ce que la première contient ; il reste lui-même réglé par elle.",
+  "raison": "Garde l'idée de la vérification supprimée ci-après.",
+  "source": "diagramme, « Pour savoir ce qu'il faut croire »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, vérification finale",
+  "avant": "<verifie>Le Magistère est la règle « la plus proche ». Est-il pour autant la plus haute ?<reponse>Non. Il est lui-même réglé par la Parole de Dieu, qu'il a reçue et qu'il ne peut pas changer.</reponse></verifie>",
+  "apres": "",
+  "raison": "Coupe : l'idée passe dans le paragraphe précédent.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, vérification sur Nicée et 1854",
+  "avant": "<verifie>Qu'ont en commun Nicée et la définition de 1854 ?<reponse>L'Église n'y ajoute rien à la foi reçue. Elle dit clairement ce que cette foi contenait : à Nicée sous la pression d'une erreur, en 1854 après une longue maturation dans la prière et l'étude.</reponse></verifie>",
+  "apres": "",
+  "raison": "Coupe : double l'exercice 3.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les signes de Newman »",
+  "avant": "<p>Pour lui, le christianisme est une grande idée vivante, qui se déploie dans l'histoire. Un gland devient un chêne, et il ne lui ressemble plus : c'est pourtant la même vie. Un gland pourri garde plus longtemps sa forme, et il est mort. La ressemblance extérieure trompe donc dans les deux sens.</p>",
+  "apres": "<p>Pour lui, le christianisme est une grande idée vivante, qui se déploie dans l'histoire. De même, un gland devient un chêne qui ne lui ressemble plus, et c'est pourtant la même vie.</p>",
+  "raison": "Coupe : troisième image de la leçon, après la carte et l'enfant ; une phrase suffit.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, corrigé",
+  "avant": " Un vrai développement ferait plutôt l'inverse : il peut employer des mots nouveaux pour garder l'ancien sens, comme à Nicée.",
+  "apres": "",
+  "raison": "Coupe : c'est la matière de l'exercice suivant.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, vérification sur les deux paroissiens",
+  "avant": "<verifie>Deux paroissiens s'opposent, et chacun dit que l'Esprit lui donne raison. Comment avancer ?<reponse>L'impression de l'un ou de l'autre ne suffit pas, car le sens de la foi de chacun est faillible. Il faut chercher ce que l'Église entière croit et prie depuis toujours et, si ce n'est pas clair, s'en remettre au jugement du Magistère.</reponse></verifie>",
+  "apres": "",
+  "raison": "Coupe : redit deux idées déjà posées, la faillibilité de chacun et le jugement du Magistère.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1, corrigé",
+  "avant": " Son savoir reste précieux, et la théologie aide le sens de la foi à s'exprimer.",
+  "apres": "",
+  "raison": "Coupe : ajoute une idée que la leçon ne traite pas.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3, corrigé",
+  "avant": " L'écoute du Magistère le conduit ici à nourrir la foi de son peuple.",
+  "apres": "",
+  "raison": "Coupe : redit la phrase précédente.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Le terrain commun »",
+  "avant": "<p>Un dialogue juste part de ce bien partagé. Il expose la position de l'autre comme il la tient, puis pose les vraies questions avec charité.</p>",
+  "apres": "",
+  "raison": "Coupe : conseil de méthode, déjà appliqué par la leçon et l'exercice 2.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 2, corrigé",
+  "avant": "<p>Ces questions n'accusent personne. Elles montrent que la Bible est venue à nous portée par une communauté, et elles ouvrent la conversation sur ce que le Christ a donné à son Église pour garder l'unité.</p>",
+  "apres": "",
+  "raison": "Coupe : commentaire des questions, qui se suffisent.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés",
+  "avant": "<mot terme=\"Dei Verbum\">« La Parole de Dieu », constitution du concile Vatican II sur la Révélation et sa transmission, promulguée en 1965.</mot>",
+  "apres": "",
+  "raison": "Coupe : la leçon présente déjà le texte.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, corrigé",
+  "avant": " Elle s'appuie sur ce qu'il a déjà reçu.",
+  "apres": "",
+  "raison": "Coupe : redit « le même message ».",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, vérification finale",
+  "avant": "<verifie>Un catholique peut-il penser que toute la foi se trouve, d'une certaine manière, dans la Bible ?<reponse>Oui, l'Église lui laisse cette liberté. Il doit seulement tenir que la Bible se lit dans la Tradition de l'Église, sans laquelle on ne connaîtrait pas avec certitude tout ce qu'elle contient.</reponse></verifie>",
+  "apres": "",
+  "raison": "Coupe : redit les deux points qui précèdent et double l'exercice 3.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés",
+  "avant": "<mot terme=\"Interprétation authentique\">Interprétation de la Parole de Dieu, écrite ou transmise, donnée par le Magistère avec une autorité qui oblige.</mot>",
+  "apres": "",
+  "raison": "Coupe : l'adverbe est expliqué dans la leçon.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "<mot terme=\"Notes de Newman\">Sept signes qui, par leur accord, aident à distinguer un vrai développement d'une corruption.</mot>",
+  "apres": "",
+  "raison": "Coupe : redit L'essentiel.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés",
+  "avant": "<mot terme=\"Onction\">Chez saint Jean, l'Esprit Saint que le Christ communique aux croyants et qui leur fait reconnaître la vérité reçue.</mot>",
+  "apres": "",
+  "raison": "Coupe : défini dans la leçon.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés",
+  "avant": "<mot terme=\"Consentement des fidèles\">Accord de tout le peuple chrétien, pasteurs compris, sur une vérité de foi ou de morale.</mot>",
+  "apres": "",
+  "raison": "Coupe : le terme ne paraît nulle part dans l'abrégé.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Ce que dit le principe »",
+  "avant": "La controverse se porte bientôt sur l'autorité. En 1519, à Leipzig, il soutient qu'un concile peut se tromper. En 1521, devant l'empereur, il déclare qu'il ne se rendra",
+  "apres": "La controverse se porte bientôt sur l'autorité. Il soutient qu'un concile peut se tromper et déclare en 1521, devant l'empereur, qu'il ne se rendra",
+  "raison": "Coupe : l'étape de Leipzig reste au cours.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:02",
+  "ou": "cours 4, leçon 2, exemple sur Arius (04.txt, l. 118)",
+  "avant": "que le Fils est de même nature que le Père. Ils n'ont rien ajouté à l'Écriture",
+  "apres": "que le Fils est de même substance que le Père, un seul Dieu avec lui. Ils n'ont rien ajouté à l'Écriture",
+  "raison": "Le cours 5 enseigne que « de même nature » est trop faible (deux hommes sont de même nature sans être un seul être).",
+  "source": "02/05.txt, leçon 7, l. 737, 775 et 777",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:02",
+  "ou": "cours 4, leçon 2, corrigé (04.txt, l. 152)",
+  "avant": "que le Fils est de même nature que le Père. Ils n'ont pas ajouté une vérité nouvelle",
+  "apres": "que le Fils est de même substance que le Père, un seul Dieu avec lui. Ils n'ont pas ajouté une vérité nouvelle",
+  "raison": "Le cours 5 enseigne que « de même nature » est trop faible (deux hommes sont de même nature sans être un seul être).",
+  "source": "02/05.txt, leçon 7, l. 737, 775 et 777",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:02",
+  "ou": "cours 7, leçon 5 (07.txt, l. 429)",
+  "avant": "« consubstantiel » au Père, c'est-à-dire de même nature que lui.",
+  "apres": "« consubstantiel » au Père, c'est-à-dire de même substance que lui.",
+  "raison": "Le cours 5 enseigne que « de même nature » est trop faible (deux hommes sont de même nature sans être un seul être).",
+  "source": "02/05.txt, leçon 7, l. 737, 775 et 777",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "case « L'Écriture seule », présentation",
+  "avant": "avec deux idées qui l'accompagnent : la Bible serait claire par elle-même, et chacun pourrait juger de son sens.",
+  "apres": "avec une idée qui l'accompagne : la Bible serait claire par elle-même dans ce qui touche au salut. De là est sortie une autre idée, que les grands Réformateurs ne voulaient pas : chacun jugerait seul de son sens.",
+  "raison": "Le libre examen est attribué à la Réforme elle-même, ce que le cours et un autre volet du diagramme démentent. La clarté ne porte que sur le nécessaire au salut.",
+  "source": "02/08.txt, leçon 2, « Le libre examen », et leçon 8, « Pour un dialogue juste » ; diagramme lui-même, volet sur Luther",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "tableau, « le sens de l'Écriture »",
+  "avant": "Une Écriture claire par elle-même ; chacun juge de son sens",
+  "apres": "Une Écriture claire par elle-même dans ce qui touche au salut, son propre interprète",
+  "raison": "Même raison.",
+  "source": "02/08.txt, leçon 2, « Le libre examen », et leçon 8, « Pour un dialogue juste » ; diagramme lui-même, volet sur Luther",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "volet « Deux consultations avant deux dogmes »",
+  "avant": "La réponse a été presque unanime.",
+  "apres": "Les réponses ont été favorables en très grande majorité, et presque unanimes pour l'Assomption.",
+  "raison": "« Presque unanime » ne vaut que pour 1946-1950.",
+  "source": "02/07.txt, leçon 6, « 1854 : l'accord singulier » et « 1946-1950 »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "case « Le dépôt de la foi »",
+  "avant": "il n'y a plus de révélation nouvelle à attendre",
+  "apres": "il n'y a plus de révélation publique nouvelle à attendre",
+  "raison": "Les cours parlent de la Révélation publique ; les apparitions sont des révélations privées (Catéchisme, n. 66-67).",
+  "source": "02/05.txt, l. 91 ; Dei Verbum 4",
+  "gravite": "léger"
+ }
+]

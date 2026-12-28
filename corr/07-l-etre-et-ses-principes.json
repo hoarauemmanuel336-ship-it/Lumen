@@ -1,0 +1,375 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition Accident (l. 157)",
+  "avant": "une manière d'être qui n'existe que dans une substance : une couleur",
+  "apres": "une manière d'être, faite pour exister dans une substance et non à part : une couleur",
+  "raison": "La définition disait que l'accident n'existe que dans une substance ; dans l'eucharistie, les apparences demeurent sans celle du pain. Le lecteur attentif y voit une contradiction. Le cours définit l'accident par ce qu'il est fait pour être.",
+  "source": "cours 4, leçons 5 et 10 (04.txt, l. 431 et 811 à 818)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, essentiel 1 (l. 176)",
+  "avant": "l'accident est une manière d'être qui n'existe que dans une substance.</li>",
+  "apres": "l'accident est une manière d'être, faite pour exister dans une substance.</li>",
+  "raison": "La définition disait que l'accident n'existe que dans une substance ; dans l'eucharistie, les apparences demeurent sans celle du pain. Le lecteur attentif y voit une contradiction. Le cours définit l'accident par ce qu'il est fait pour être.",
+  "source": "cours 4, leçons 5 et 10 (04.txt, l. 431 et 811 à 818)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mot clé Accident (l. 184)",
+  "avant": "Manière d'être qui n'existe que dans une substance, comme",
+  "apres": "Manière d'être, faite pour exister dans une substance, comme",
+  "raison": "La définition disait que l'accident n'existe que dans une substance ; dans l'eucharistie, les apparences demeurent sans celle du pain. Le lecteur attentif y voit une contradiction. Le cours définit l'accident par ce qu'il est fait pour être.",
+  "source": "cours 4, leçons 5 et 10 (04.txt, l. 431 et 811 à 818)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'eucharistie (l. 166)",
+  "avant": "et Dieu seul peut opérer ce changement. Comme les sens et les instruments n'atteignent que les apparences, aucun microscope ne verra la différence.",
+  "apres": "et Dieu seul peut opérer ce changement. Il n'y a plus de pain pour porter cette couleur et ce goût : selon saint Thomas, Dieu, de qui tout reçoit l'être, les maintient lui-même. Comme les sens et les instruments n'atteignent que les apparences, aucun microscope ne verra la différence. Le Christ est là tout entier, sous l'apparence du pain comme sous celle du vin.",
+  "raison": "La question « où sont les accidents du pain ? » naît de la définition donnée plus haut et restait sans réponse. La présence du Christ tout entier, qui est de foi, manquait : le lecteur pouvait croire que l'hostie est le corps sans le reste.",
+  "source": "cours 4, leçon 10 (04.txt, l. 809 à 816) ; cours 5 (05.txt, l. 303, Trente, session XIII, canon 3)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'eucharistie (l. 164)",
+  "avant": "Le concile de Trente, en 1551, le dit avec les mots que nous venons de voir.",
+  "apres": "Le concile de Trente, en 1551, le dit avec le mot « substance ».",
+  "raison": "Trente parle de « substance » et d'« espèces », non d'« accidents » : la phrase faisait croire que le concile avait repris tout le vocabulaire d'Aristote.",
+  "source": "cours 4, leçon 10 (04.txt, l. 788)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'âme, forme du corps (l. 107)",
+  "avant": "À la mort, son âme continue de vivre, et celle des saints voit Dieu ; mais l'âme seule n'est pas l'homme entier. « Mon âme n'est pas moi », écrit saint Thomas. C'est pourquoi nous espérons la résurrection de la chair : elle rendra l'homme entier.",
+  "apres": "À la mort, son âme continue de vivre : c'est toujours lui, privé pour un temps de son corps. Les saints voient déjà Dieu. Mais l'âme seule n'est pas l'homme entier, et c'est pourquoi nous espérons la résurrection de la chair.",
+  "raison": "Sans l'explication du cours, « Mon âme n'est pas moi » laisse croire au novice qu'il cesse d'exister entre la mort et la résurrection.",
+  "source": "cours 4, leçon 3, exercice « Mon âme n'est pas moi » (04.txt, l. 258 : « Le “moi” subsiste pourtant après la mort, privé pour un temps de son corps »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'âme, forme du corps (l. 107)",
+  "avant": "<p>L'homme est donc un seul être. Il n'est ni une âme",
+  "apres": "<p>L'Église n'a pas fait un dogme de la théorie d'Aristote sur les corps ; elle s'en sert pour dire que l'homme est un seul être. Il n'est ni une âme",
+  "raison": "La définition de Vienne suit de près la théorie de la matière et de la forme : il faut dire laquelle des deux est de foi.",
+  "source": "cours 3, leçon 1 (03.txt, l. 55)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, essentiel 1 (l. 112)",
+  "avant": "<li>Tout corps est fait de deux principes :",
+  "apres": "<li>Pour Aristote et saint Thomas, tout corps est fait de deux principes :",
+  "raison": "Thèse philosophique, non enseignement de l'Église.",
+  "source": "cours 3, leçon 1 (03.txt, l. 55)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, définition Personne (l. 447)",
+  "avant": "et qui existe par lui-même : Pierre, Marie.",
+  "apres": "et qui existe en soi, au lieu d'être une partie ou une qualité d'un autre : Pierre, Marie.",
+  "raison": "La leçon 4 dit qu'« aucune créature n'existe par elle-même » : dire que Pierre « existe par lui-même » la contredit pour un novice. Le sens est celui de la substance, exister en soi et non dans un autre.",
+  "source": "cours 10, leçon 2 (10.txt, l. 118 : « il ne dépend pas d'un autre comme d'un sujet qui le porterait ») et l. 665 ; abrégé, l. 249",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, mot clé Personne (l. 482)",
+  "avant": "quelqu'un, qui existe par lui-même et possède",
+  "apres": "quelqu'un, qui existe en soi et possède",
+  "raison": "La leçon 4 dit qu'« aucune créature n'existe par elle-même » : dire que Pierre « existe par lui-même » la contredit pour un novice. Le sens est celui de la substance, exister en soi et non dans un autre.",
+  "source": "cours 10, leçon 2 (10.txt, l. 118 : « il ne dépend pas d'un autre comme d'un sujet qui le porterait ») et l. 665 ; abrégé, l. 249",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, Un seul Dieu, trois Personnes (l. 453)",
+  "avant": "une relation qui subsiste, c'est-à-dire qui existe par elle-même.",
+  "apres": "une relation qui subsiste, c'est-à-dire qui existe en soi, et non dans un autre.",
+  "raison": "La leçon 4 dit qu'« aucune créature n'existe par elle-même » : dire que Pierre « existe par lui-même » la contredit pour un novice. Le sens est celui de la substance, exister en soi et non dans un autre.",
+  "source": "cours 10, leçon 2 (10.txt, l. 118 : « il ne dépend pas d'un autre comme d'un sujet qui le porterait ») et l. 665 ; abrégé, l. 249",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, essentiel 1 (l. 44)",
+  "avant": "<li>Changer, c'est passer de la puissance à l'acte, dans une même chose qui demeure.</li>",
+  "apres": "<li>Changer, c'est passer de la puissance à l'acte : l'eau qui chauffe reste la même eau.</li>",
+  "raison": "Faux en général : la leçon 2 montre des changements où la chose ne demeure pas (le bois brûle, l'animal meurt).",
+  "source": "cours 2, leçon 1 (02.txt, l. 58) ; cours 3, leçon 2 (03.txt, l. 123)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, définition Acte pur (l. 227)",
+  "avant": "« Pur » veut dire « sans mélange », comme on parle d'or pur.</definition>",
+  "apres": "« Pur » veut dire « sans mélange », comme on parle d'or pur. Il s'agit de la capacité de recevoir ou de devenir ; la puissance d'agir de Dieu, elle, est sans limite.</definition>",
+  "raison": "La leçon 1 définit la puissance comme capacité « d'être, de devenir ou d'agir » : « aucune puissance » en Dieu ferait douter de sa toute-puissance.",
+  "source": "cours 2, leçon 4 (02.txt, l. 296 et 316) ; audio : « sa puissance d'agir, sa toute-puissance, est son être même »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, corrigé 1 (l. 488)",
+  "avant": "Le cerveau est un organe dont il se sert pour penser, comme la main pour frapper. Il fait partie de ce par quoi l'on agit.",
+  "apres": "Nous avons besoin d'un cerveau pour penser, comme d'une main pour frapper. L'un et l'autre appartiennent à notre nature, ce par quoi nous agissons.",
+  "raison": "La leçon 2 fonde la spiritualité de l'âme sur ce que « le corps seul ne peut pas faire » ; le cerveau est nécessaire à la pensée, il n'est pas son organe comme la main est celui du coup. Le corrigé nomme aussi la nature, que l'objectif demande de distinguer de la personne.",
+  "source": "cours 10, leçon 4 (10.txt, l. 323 : « un organe nécessaire à la pensée humaine ; il n'est pas celui qui pense »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Quatre façons de répondre (l. 305)",
+  "avant": "Mais Dieu n'est pas la matière du monde, et il n'est parti d'aucune matière : il crée à partir de rien.",
+  "apres": "Mais Dieu n'est pas la matière du monde, ni sa forme, comme s'il en était l'âme. Et il n'est parti d'aucune matière : il crée à partir de rien.",
+  "raison": "L'essentiel dit « ni la matière ni la forme », ce que la leçon n'expliquait pas.",
+  "source": "cours 7, leçon 2 (07.txt, l. 158 et 166)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1 (l. 506)",
+  "avant": "<p>La matière reçoit la forme, la substance reçoit ses accidents, l'essence reçoit l'être.",
+  "apres": "<p>Pour saint Thomas, la matière reçoit la forme, la substance reçoit ses accidents, l'essence reçoit l'être.",
+  "raison": "L'essence recevant l'être comme un principe distinct est une thèse d'école (leçon 4, l. 238).",
+  "source": "cours 6, leçon 5 (06.txt, l. 407)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, définition Métaphysique (l. 39)",
+  "avant": "c'était la place des livres d'Aristote",
+  "apres": "c'était, selon le récit le plus répandu, la place des livres d'Aristote",
+  "raison": "Degré de certitude du cours.",
+  "source": "cours 1, leçon 1 (01.txt, l. 19)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, objectif 3 (l. 13)",
+  "avant": "<li>Dire ce qu'étudie la métaphysique et pourquoi l'Église s'en sert.</li>",
+  "apres": "<li>Dire pourquoi l'Église se sert de mots venus de la philosophie.</li>",
+  "raison": "L'exercice 3 n'éprouve que le second point ; la définition de la métaphysique reste dans l'essentiel et les mots clés.",
+  "source": "CONSIGNE.md, objectifs et « Je sais… »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, je sais 3 (l. 70)",
+  "avant": "Je sais dire ce qu'étudie la métaphysique et pourquoi l'Église s'en sert.",
+  "apres": "Je sais dire pourquoi l'Église se sert de mots venus de la philosophie.",
+  "raison": "L'exercice 3 n'éprouve que le second point ; la définition de la métaphysique reste dans l'essentiel et les mots clés.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2 (l. 265 et 266)",
+  "avant": "<exercice nom=\"Distinguer avoir et être\" niveau=\"2\">Pourquoi dit-on d'un homme qu'il a de la bonté, et de Dieu qu'il est la bonté ?\n<corrige><p>Un homme peut devenir bon, le rester ou cesser de l'être. Sa bonté s'ajoute à ce qu'il est : c'est un accident. Rien ne s'ajoute à Dieu, parce qu'il n'a rien à recevoir. Il est l'Être même, et sa bonté est ce qu'il est. Il ne peut donc ni la perdre ni en manquer.</p></corrige>",
+  "apres": "<exercice nom=\"Distinguer avoir et être\" niveau=\"2\">Pourquoi dit-on que nous avons l'être, et que Dieu est l'Être même ? Et pourquoi dit-on qu'un homme a de la bonté, et que Dieu est la bonté ?\n<corrige><p>Nous avons reçu l'être. Si Dieu l'avait reçu, un autre le lui aurait donné, et c'est cet autre qui serait Dieu. Il en va de même pour la bonté. Chez un homme, elle s'ajoute à ce qu'il est : il peut devenir bon ou cesser de l'être. Rien ne s'ajoute à Dieu : sa bonté est ce qu'il est, et il ne peut ni la perdre ni en manquer.</p></corrige>",
+  "raison": "Le « Je sais expliquer pourquoi l'on dit que Dieu est l'Être même » renvoie à cet exercice, qui le supposait sans le demander.",
+  "source": "abrégé, l. 208, 226, 274",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 1 (l. 188 et 189)",
+  "avant": "<exercice nom=\"Retrouver le sujet\" niveau=\"2\">Au dix-huitième siècle, le philosophe David Hume regarde en lui-même. Il y trouve de la chaleur, de la joie, un souvenir, et jamais un « moi ». Il en conclut que le moi n'est qu'un faisceau de perceptions. Que lui répondre avec les mots de la leçon ?\n<corrige><p>Hume a raison sur un point : la substance ne se perçoit pas comme une couleur ou une douleur. Mais la joie et le souvenir sont des accidents, et un accident n'existe que dans une substance. Une perception est toujours la perception de quelqu'un, et il faut bien quelqu'un pour chercher et dire « je ne me trouve pas ». Ce sujet n'est pas une perception de plus. Il se connaît dans ce qu'il fait. Sans lui, on ne pourrait ni tenir une promesse ni se repentir.</p></corrige>",
+  "apres": "<exercice nom=\"Trier les mots d'une phrase\" niveau=\"1\">« Ma voisine Anne, grande et musicienne, est assise dans son jardin. » Où est la substance ? Quels sont les accidents ? À quoi le reconnaissez-vous ?\n<corrige><p>La substance est Anne, qui existe en soi. Être grande, musicienne, assise, dans son jardin sont des accidents : on ne rencontre rien de tout cela sans quelqu'un. Anne peut se lever ou oublier la musique, et elle reste Anne.</p></corrige>",
+  "raison": "L'objectif 1 demande de distinguer substance et accidents ; la réfutation de Hume est un débat de spécialistes, posé en premier exercice à un novice. Coupe d'environ 75 mots.",
+  "source": "objectif l. 143 ; cours 4, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Exister en soi (l. 158)",
+  "avant": "<p>Aristote compte neuf sortes d'accidents. Prenez Pierre, qui est un homme : voilà la substance. Combien mesure-t-il, comment est-il, de qui est-il le père, que fait-il, que subit-il, où, quand, dans quelle posture, avec quels vêtements ? Chaque réponse dit un accident. Avec la substance, ils forment les dix « catégories », les grandes manières d'être de tout ce qui est créé.</p>",
+  "apres": "<p>Aristote range tout ce qui existe dans le monde en dix « catégories » : la substance, et neuf sortes d'accidents. Pierre est un homme : voilà la substance. Il est grand, musicien, assis, père de Paul : voilà quatre accidents.</p>",
+  "raison": "Coupe : la liste entière reste au cours et au diagramme. « Père de Paul » prépare la relation de la leçon 7.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, à retenir (l. 173)",
+  "avant": "<retenir>La substance est ce qui existe en soi ; l'accident n'existe que dans une substance. À la messe, la substance du pain devient celle du corps du Christ, et les apparences demeurent.</retenir>",
+  "apres": "<retenir>À la messe, la substance du pain devient celle du corps du Christ, celle du vin devient celle de son sang, et les apparences demeurent.</retenir>",
+  "raison": "Coupe : la première phrase redit la définition et l'essentiel. Le vin manquait.",
+  "source": "cours 4, leçon 10 (04.txt, l. 797)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, vérifie (l. 102)",
+  "avant": "<verifie>Un chien se roule dans une flaque, puis il sèche. A-t-il changé de forme, au sens de cette leçon ?<reponse>Non. Il est passé de sec à mouillé, puis de mouillé à sec : ce sont des manières d'être. Sa forme substantielle, qui le fait chien, n'a pas bougé.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : double le tableau et l'exercice 2.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'âme (l. 108)",
+  "avant": " Et chacun a la sienne : deux jumeaux ont la même nature humaine, et chacun son âme, pour toujours.",
+  "apres": "",
+  "raison": "Coupe : point secondaire, sans suite dans la leçon.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exemple (l. 109)",
+  "avant": "<exemple><p>Les théologiens parlent aussi de la « matière » et de la « forme » d'un sacrement. Au baptême, l'eau est la matière ; les paroles « Je te baptise au nom du Père, et du Fils, et du Saint-Esprit » sont la forme, parce qu'elles fixent le sens du geste. C'est une comparaison, que le concile de Florence a reprise au quinzième siècle.</p></exemple>",
+  "apres": "<exemple><p>On parle aussi, par comparaison, de la « matière » d'un sacrement, comme l'eau du baptême, et de sa « forme », les paroles qui fixent le sens du geste.</p></exemple>",
+  "raison": "Coupe : l'histoire de la comparaison reste au cours.",
+  "source": "cours 3, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Deux questions (l. 219)",
+  "avant": "On peut très bien savoir ce qu'est un dodo, ou un phénix, l'oiseau de la légende qui renaît de ses cendres, sans qu'il y en ait un seul au monde.",
+  "apres": "On peut très bien savoir ce qu'est un dodo sans qu'il y en ait un seul au monde.",
+  "raison": "Coupe : second exemple.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Oui et non à la fois (l. 372)",
+  "avant": "<p>Pour agir aussi, la raison a son premier principe, que tout le monde connaît sans preuve : il faut faire le bien et éviter le mal. Même celui qui fait le mal y cherche quelque chose qui lui paraît bon.</p>\n",
+  "apres": "",
+  "raison": "Coupe : ni objectif, ni essentiel, ni exercice ne reprend ce point, qui relève de la loi naturelle.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Qui a créé Dieu (l. 377)",
+  "avant": "<p>Ce principe se comprend de lui-même : ce qui n'a pas l'être par soi ne peut pas se le donner.</p>\n",
+  "apres": "",
+  "raison": "Coupe : redit la définition.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Tout ce qui est est bon (l. 384)",
+  "avant": "<p>Un virus mortel est-il bon ? Il l'est en tant qu'il existe, avec sa structure et ce qu'il est capable de faire. Il est mauvais pour l'homme, qu'il prive de la santé. Le mal est du côté de ce qui manque.</p>",
+  "apres": "<p>Et un virus mortel ? En tant qu'il existe, il est bon. Il est mauvais pour l'homme, qu'il prive de la santé : le mal est du côté de ce qui manque.</p>",
+  "raison": "Coupe : l'exercice du scorpion développe le même raisonnement.",
+  "source": "cours 9, leçon 7 (09.txt, l. 662)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, analogie (l. 394)",
+  "avant": "<p>Les écoles catholiques discutent encore de la manière d'expliquer l'analogie. Le franciscain Duns Scot tenait même que l'idée d'être est la même pour Dieu et pour les créatures, tout en affirmant qu'ils diffèrent infiniment. Ces débats sont libres.</p>",
+  "apres": "<p>Les écoles catholiques discutent encore de la manière d'expliquer l'analogie, et ces débats sont libres.</p>",
+  "raison": "Coupe : la position de Duns Scot est un débat de spécialistes ; le degré de liberté demeure.",
+  "source": "cours 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, Un seul Dieu (l. 455)",
+  "avant": "<p>La philosophie ne démontre pas la Trinité, que Dieu seul pouvait nous faire connaître. Elle aide à voir qu'il n'y a pas là de contradiction.</p>\n",
+  "apres": "",
+  "raison": "Coupe : déjà dit à la leçon 6 (l. 371) et dans son corrigé 1.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:07",
+  "ou": "cours 10, leçon 4 (l. 11488)",
+  "avant": "Élisabeth le dit déjà en accueillant sa cousine",
+  "apres": "Élisabeth le dit déjà en accueillant sa parente",
+  "raison": "L'Évangile ne précise pas le degré de parenté.",
+  "source": "Luc 1:36",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:07",
+  "ou": "cours 6, leçon 9, essentiel (l. 6935)",
+  "avant": "Les exégètes lisent d'abord dans le Nom",
+  "apres": "Beaucoup d'exégètes lisent d'abord dans le Nom",
+  "raison": "Le corps de la leçon dit « Beaucoup y entendent d'abord une promesse de présence », puis « D'autres y voient un refus de livrer un nom ».",
+  "source": "cours 6, leçon 9 (06.txt, l. 766)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Dieu, l'Être même (l. 1081)",
+  "avant": "Les exégètes y lisent d'abord",
+  "apres": "Beaucoup d'exégètes y lisent d'abord",
+  "raison": "Le corps de la leçon dit « Beaucoup y entendent d'abord une promesse de présence », puis « D'autres y voient un refus de livrer un nom ».",
+  "source": "06.txt, l. 766",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "essence et acte d'être",
+  "avant": "Les exégètes y lisent d'abord",
+  "apres": "Beaucoup d'exégètes y lisent d'abord",
+  "raison": "Le corps de la leçon dit « Beaucoup y entendent d'abord une promesse de présence », puis « D'autres y voient un refus de livrer un nom ».",
+  "source": "06.txt, l. 766",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "diagramme",
+  "ou": "principe de finalité (l. 1469)",
+  "avant": "les autres êtres y sont dirigés",
+  "apres": "les êtres sans intelligence y sont dirigés",
+  "raison": "Les anges aussi se portent d'eux-mêmes vers leur fin.",
+  "source": "cours 8, leçon 9 (08.txt, l. 854)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "principe de finalité",
+  "avant": "les autres êtres y sont dirigés",
+  "apres": "les êtres sans intelligence y sont dirigés",
+  "raison": "Les anges aussi se portent d'eux-mêmes vers leur fin.",
+  "source": "cours 8, leçon 9 (08.txt, l. 854)",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le mot métaphysique (l. 480)",
+  "avant": "Après sa mort, ses éditeurs ont rangé",
+  "apres": "Selon le récit le plus répandu, ses éditeurs, après sa mort, ont rangé",
+  "raison": "Degré de certitude du cours : ce récit « n'est pas sûr dans tous ses détails ».",
+  "source": "cours 1, leçon 1 (01.txt, l. 19)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "loi naturelle",
+  "avant": "la loi de Moïse",
+  "apres": "la Loi de Moïse",
+  "raison": "Mots écrits comme dans la Chérubin.",
+  "source": "documentation/cours.md",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "Trinité",
+  "avant": "Jésus envoie ses apôtres avec",
+  "apres": "Jésus envoie ses Apôtres avec",
+  "raison": "Ce sont les Onze.",
+  "source": "documentation/cours.md, l. 44",
+  "gravite": "léger",
+  "voix": false
+ }
+]

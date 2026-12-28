@@ -1,0 +1,533 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Trois accords », début",
+  "avant": "On dit aussi d'un bijou qu'il est en or vrai, et d'un ami qu'il est vrai. Le mot garde l'idée d'un accord, mais entre d'autres termes.",
+  "apres": "Une bague est en or vrai quand son métal est bien ce que l'or doit être. Un vrai ami est ce qu'il dit être. C'est encore un accord, mais entre d'autres termes.",
+  "raison": "La leçon s'ouvre sur « une nouvelle vraie, de l'or vrai et un vrai ami » et ne répondait jamais pour l'or ni pour l'ami.",
+  "source": "02.txt l. 14 et 19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, énoncé",
+  "avant": "La phrase est-elle vraie ? L'homme a-t-il menti ?",
+  "apres": "La phrase est-elle vraie ? L'homme a-t-il menti ? Et quand on dit d'un billet de banque qu'il est faux, de quel accord parle-t-on ?",
+  "raison": "L'objectif 2 et le « Je sais » 2 nomment trois vérités ; l'exercice n'en éprouvait que deux. Celle des choses manquait.",
+  "source": "CONSIGNE.md (chaque objectif est éprouvé) ; 02.txt, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, corrigé",
+  "avant": "Le mensonge se mesure au second.</p>",
+  "apres": "Le mensonge se mesure au second.</p><p>Le faux billet, lui, ne dit rien. Il est faux comme chose : il a l'air de ce qu'il n'est pas, et ne répond pas au modèle de la banque qui émet les vrais.</p>",
+  "raison": "Répond à la question ajoutée.",
+  "source": "02.txt, leçon 4 (vérité ontologique)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « L'échelle de l'esprit »",
+  "avant": "la force du sentiment n'y suffit pas : le joueur n'a que le sentiment.",
+  "apres": "la force du sentiment n'y suffit pas. Le joueur n'a que le sentiment : la bille ne garde pas le souvenir des tours passés, et le rouge n'a pas plus de chances qu'avant.",
+  "raison": "L'erreur du joueur n'était pas expliquée ; beaucoup de lecteurs croient son raisonnement bon.",
+  "source": "Indépendance des tirages (probabilités élémentaires)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Et la foi ? »",
+  "avant": "Il y adhère pourtant fermement, à cause de l'autorité de Dieu qui l'a révélée.",
+  "apres": "Il y adhère pourtant fermement, avec l'aide de Dieu, qu'on appelle la grâce, à cause de l'autorité de Dieu qui l'a révélée.",
+  "raison": "Nulle part l'abrégé ne disait que la foi est un don : elle paraissait une certitude que l'homme se donne. Le mot « grâce » se trouve ainsi expliqué avant la leçon 7, qui l'emploie.",
+  "source": "Catéchisme 153 et 155 (cités dans d’autres cours du site)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le bâton brisé », Isaac",
+  "avant": "Isaac, devenu aveugle, bénit ainsi Jacob en le prenant pour Ésaü : {Genèse 27:22|La voix est celle de Jacob, mais les mains sont celles d’Ésaü.} Ses mains sentaient bien des poils, et son oreille entendait bien Jacob ; il a mal conclu.",
+  "apres": "Isaac, devenu aveugle, prend ainsi Jacob pour son frère Ésaü, qui est velu, parce que Jacob s'est couvert les mains de peaux de chevreau : {Genèse 27:22|La voix est celle de Jacob, mais les mains sont celles d’Ésaü.} Il sentait bien des poils et entendait bien Jacob ; il a mal conclu.",
+  "raison": "Sans les peaux de chevreau, l'exemple est incompréhensible pour qui ne connaît pas le récit : d'où viennent les poils ?",
+  "source": "Genèse 27:16 et 27:23 ; 03.txt l. 520-522",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Les témoins et l'Eucharistie »",
+  "avant": "Ce qui a changé est la <b>substance</b> : celle du pain et du vin est devenue celle du Corps et du Sang du Christ.",
+  "apres": "Ce qui a changé, enseigne l'Église, est la <b>substance</b> : toute celle du pain est devenue celle du Corps du Christ, et toute celle du vin celle de son Sang. Elle appelle ce changement la <b>transsubstantiation</b>.",
+  "raison": "Le texte ne disait pas que c'est l'enseignement défini de l'Église (concile de Trente) : le lecteur pouvait n'y voir qu'une explication de saint Thomas. Le mot de l'Église manquait, et « toute » écarte l'idée d'un mélange.",
+  "source": "Concile de Trente, 1551 ; Catéchisme 1376 ; 01.txt l. 846",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition de la substance",
+  "avant": "Aucun sens ne la perçoit ; l'intelligence la saisit d'ordinaire à partir de ce qui paraît.",
+  "apres": "Aucun sens ne la perçoit, et aucune analyse de laboratoire ne la montre ; l'intelligence la saisit d'ordinaire à partir de ce qui paraît.",
+  "raison": "Contresens le plus courant du novice : entendre « substance » au sens de la chimie, et croire qu'une analyse de l'hostie réfuterait la foi.",
+  "source": "Sens du mot dans 03.txt l. 453 et leçon 6 ; Somme de théologie III, q. 75, a. 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'Eucharistie, le jugement",
+  "avant": "Elle corrige mon jugement, et mes sens gardent toute leur valeur.",
+  "apres": "Elle garde mon jugement de l'erreur, et mes sens conservent toute leur valeur.",
+  "raison": "La phrase d'avant dit que la foi retient l'intelligence de conclure : il n'y a pas de jugement faux à corriger. Saint Thomas dit que la foi préserve l'intelligence de l'erreur.",
+  "source": "Somme de théologie III, q. 75, a. 5, rép. 2 ; 03.txt, leçon 6 (« préservée de l'erreur par la foi »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, ouverture",
+  "avant": "Un enfant a vu Médor, le caniche de la voisine et un berger dans un champ.",
+  "apres": "Un enfant a vu son chien Médor, le caniche de la voisine et un chien de berger dans un champ.",
+  "raison": "« Un berger dans un champ » se lit comme un homme, et « Médor, le caniche de la voisine » comme un seul chien.",
+  "source": "Lecture du texte",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un esprit qui a besoin d'images »",
+  "avant": "Un coup sur la tête ou une forte fièvre empêchent de penser, parce qu'ils troublent les images, qui dépendent du cerveau.",
+  "apres": "Un coup sur la tête ou une forte fièvre peuvent empêcher de penser, parce qu'ils troublent les images, qui dépendent du cerveau.",
+  "raison": "Ils n'empêchent pas toujours de penser.",
+  "source": "04.txt, leçon 7 (« peut-il empêcher de penser »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, l'empirisme",
+  "avant": "Pour David Hume, au dix-huitième siècle, l'idée est une sensation affaiblie, comme un souvenir qui a pâli.",
+  "apres": "Toute connaissance viendrait des sens et ne contiendrait rien de plus. Pour David Hume, au dix-huitième siècle, l'idée est la copie pâlie de ce que l'on a senti ou éprouvé.",
+  "raison": "La thèse elle-même n'était pas dite, seulement celle de Hume ; et ses « impressions » comprennent les sentiments et les passions, pas les seules sensations.",
+  "source": "04.txt, leçon 11 (définitions d'« empirisme » et d'« impression »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, encadré Vérifiez",
+  "avant": "<verifie>« Toute connaissance commence par les sens. » Est-ce de l'empirisme ?<reponse>Pas encore. Saint Thomas le dit aussi. L'empirisme ajoute que la connaissance ne contient rien de plus que ce que les sens ont donné, et c'est cela que la doctrine de l'abstraction refuse.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : la nuance passe dans le tableau (correction précédente), et le paragraphe voisin dit déjà la part de saint Thomas.",
+  "source": "Doublon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « L'idéaliste », Descartes",
+  "avant": "Au dix-septième siècle, René Descartes veut vaincre le doute en le poussant à bout. Il rejette tout ce qui peut être mis en question, même l'existence du monde, et trouve une première certitude : « Je pense, donc je suis. » Il croyait au monde et en Dieu. Mais il part de sa propre pensée, comme d'une rive, et le monde se trouve sur l'autre. Il lui faut un pont. Descartes le bâtit sur Dieu, qui ne peut pas nous tromper. Plusieurs de ses successeurs ont jugé ce pont fragile, et sont restés sur la première rive.",
+  "apres": "Au dix-septième siècle, René Descartes veut vaincre le doute en le poussant à bout. Il croit au monde et en Dieu, mais il met de côté, le temps de sa recherche, tout ce dont on peut douter. Il trouve une première certitude : « Je pense, donc je suis. » Le voilà parti de sa propre pensée, comme d'une rive, et le monde est sur l'autre. Il jette un pont : Dieu ne peut pas nous tromper. Plusieurs de ses successeurs ont jugé ce pont fragile, et sont restés sur la première rive.",
+  "raison": "« Il rejette » fait de Descartes un négateur du monde. Son doute est une méthode, provisoire. Le paragraphe raccourcit au passage.",
+  "source": "12.txt, leçon 1 (« Descartes doute pour sortir du doute »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « L'idéaliste », Kant",
+  "avant": "Dieu et l'âme, qui ne paraissent pas aux sens, échapperaient alors à toute connaissance.",
+  "apres": "Dieu et l'âme, qui ne paraissent pas aux sens, échapperaient alors à tout savoir. Kant ne les niait pas : il y voyait l'objet d'une foi appuyée sur la morale.",
+  "raison": "Tel quel, le lecteur pouvait croire que Kant niait Dieu et l'âme. Il les retire au savoir pour en faire l'objet d'une croyance de la raison pratique ; c'est ce que l'Église lui conteste, puisque la raison peut connaître Dieu avec certitude.",
+  "source": "Kant, Critique de la raison pure, préface de la 2e édition, B XXX ; Stanford Encyclopedia of Philosophy, « Kant's Philosophy of Religion »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Vérité et respect »",
+  "avant": "On ne contraint personne à croire.",
+  "apres": "On ne contraint personne à croire, et chacun garde le devoir de chercher la vérité.",
+  "raison": "Condition perdue : sans elle, la liberté religieuse paraît dire que tout se vaut, ce que la leçon réfute.",
+  "source": "Dignitatis humanae 1 et 2 (texte du Vatican consulté) ; 12.txt l. 867 (« pas l'indifférence au vrai »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel",
+  "avant": "Une vérité qui porte sur une personne ou sur un rapport, une fois dite en entier, est vraie pour tous.",
+  "apres": "Nos sensations et nos coutumes varient ; « Pierre a froid », si c'est vrai, l'est aussi pour Marie, qui a chaud.",
+  "raison": "« Un rapport » n'est expliqué nulle part ; l'exemple de la leçon le dit mieux.",
+  "source": "Tableau de la même leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 1, énoncé",
+  "avant": "Devant la mort d'un proche, trois questions se posent : « De quoi est-il mort ? » ; « L'âme peut-elle subsister sans le corps ? » ; « Ressuscitera-t-il avec le Christ ? »",
+  "apres": "Devant la mort d'un proche, trois questions se posent : « De quoi est-il mort ? » ; « L'âme peut-elle subsister sans le corps ? » ; « Les morts ressusciteront-ils ? »",
+  "raison": "La Révélation enseigne la résurrection des morts. Elle ne dit pas ce qu'il en est du salut de telle personne : le corrigé (« seule la parole de Dieu nous l'apprend ») devenait faux.",
+  "source": "Catéchisme 988-991 et 998",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Servante et libre », 1er paragraphe",
+  "avant": "L'image vient de la Bible. Dans les Proverbes, la Sagesse a dressé sa table : {Proverbes 9:3|Elle a envoyé ses servantes appeler, depuis les hauteurs de la ville}. Saint Thomas voit dans ces servantes les sciences humaines, qui conduisent au festin. La théologie reçoit de Dieu ses principes. Elle emploie la philosophie à cause de notre faiblesse, parce que nous allons plus facilement de ce que nous connaissons vers ce qui nous dépasse. Dans l'encyclique <i>Fides et ratio</i>, « la foi et la raison » (1998), saint Jean-Paul II parle d'un apport indispensable et noble, sans rien de servile (n. 77).",
+  "apres": "La théologie reçoit de Dieu ses principes, et emploie la philosophie à cause de notre faiblesse : nous allons plus facilement de ce que nous connaissons vers ce qui nous dépasse. Dans l'encyclique <i>Fides et ratio</i>, « la foi et la raison » (1998), saint Jean-Paul II reconnaît que le mot « servante » s'emploie difficilement aujourd'hui. Il l'explique : un apport indispensable et noble, sans rien de servile (n. 77).",
+  "raison": "Deux raisons. L'image ne vient pas des Proverbes : elle vient de Philon et de Clément d'Alexandrie, à partir d'Agar et de Sara, et saint Thomas la rattache ensuite à Proverbes 9:3. Et Fides et ratio 77 dit aussi que l'expression est « aujourd'hui difficilement utilisable », ce qui manquait. Coupe de 40 mots environ.",
+  "source": "01.txt, leçon 8, « Une image venue de loin » et l. 686",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, corrigé",
+  "avant": " Si vous retrouvez en même temps l'odeur du pain et la lumière de la pièce, rapportées au même lieu, le sens commun y a eu sa part.",
+  "apres": "",
+  "raison": "Coupe : ajout douteux, qui brouille la réponse : le sens commun rassemble les sensations présentes.",
+  "source": "03.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, ouverture",
+  "avant": " De grands esprits ont pris la question au sérieux, et leurs réponses touchent jusqu'à la foi.",
+  "apres": "",
+  "raison": "Coupe : annonce sans contenu.",
+  "source": "Densité",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « L'idéaliste »",
+  "avant": " L'enfant connaît sa mère bien avant de savoir qu'il a des idées. Les choses viennent en premier, et nos idées se découvrent ensuite.",
+  "apres": "",
+  "raison": "Coupe : second exemple, puis phrase redite par « À retenir » et par L'essentiel.",
+  "source": "Densité",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « L'idéaliste », fin",
+  "avant": " Si nous ne connaissions que nos idées, l'astronome n'étudierait plus le ciel, et chacun resterait seul avec ses pensées.",
+  "apres": "",
+  "raison": "Coupe : l'exercice 2 porte la même réponse, mieux.",
+  "source": "Densité",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré Attention",
+  "avant": "<attention><p>Connaître vraiment n'est pas connaître entièrement. Qui confond les deux croira tout savoir, ou se découragera de ne rien savoir.</p></attention>\n",
+  "apres": "",
+  "raison": "Coupe : répète le paragraphe précédent (la mouche) et l'exercice 3.",
+  "source": "Densité",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Pourquoi la foi y tient »",
+  "avant": "La meilleure façon de défendre le réalisme se discute librement, et deux philosophes catholiques du vingtième siècle, Étienne Gilson et Jacques Maritain, en ont débattu.",
+  "apres": "La meilleure façon de défendre le réalisme, elle, se discute librement entre philosophes catholiques.",
+  "raison": "Coupe : deux noms propres sans usage pour le novice ; le degré d'autorité reste dit.",
+  "source": "12.txt, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, le cardinal Ratzinger",
+  "avant": "mettait en garde contre une « dictature du relativisme », qui ne reconnaît rien comme définitif et donne pour seule mesure le moi et ses désirs. Son homélie, qui n'a pas l'autorité d'un enseignement de pape, oppose au relativisme une autre mesure : le Christ.",
+  "apres": "mettait en garde contre une « dictature du relativisme », où chacun n'a plus pour mesure que lui-même et ses désirs. Cette homélie, qui n'a pas l'autorité d'un enseignement de pape, propose une autre mesure : le Christ.",
+  "raison": "Coupe : même sens, plus court.",
+  "source": "12.txt, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Chercher les causes »",
+  "avant": " Il fait, avec plus de méthode, ce que fait l'enfant qui enchaîne les « pourquoi ».",
+  "apres": "",
+  "raison": "Coupe : comparaison sans suite.",
+  "source": "Densité",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Une seule vérité »",
+  "avant": "Le cinquième concile du Latran, en 1513, a défini que toute affirmation contraire à la foi est fausse. Le premier concile du Vatican, en 1870, en donne la raison : le même Dieu révèle les mystères et a mis dans l'homme la lumière de la raison ; or Dieu ne peut se renier lui-même.",
+  "apres": "Le premier concile du Vatican, en 1870, enseigne que la foi et la raison ne peuvent se contredire vraiment, et dit pourquoi : le même Dieu révèle les mystères et a mis dans l'homme la lumière de la raison ; or Dieu ne peut se renier lui-même.",
+  "raison": "Coupe : un concile suffit, et le second donne la raison. La phrase dit maintenant la thèse elle-même, que l'objectif 2 demande.",
+  "source": "Dei Filius, chapitre 4 ; 02.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Trois services », la carte Préparer",
+  "avant": "Démontrer ce que la foi suppose : que Dieu existe, qu'il est un, et d'autres vérités semblables, comme la spiritualité de l'âme.",
+  "apres": "Démontrer ce que la foi suppose : que Dieu existe, qu'il est un, et d'autres vérités semblables, comme la spiritualité de l'âme. On les appelle les <b>préambules de la foi</b>.",
+  "raison": "Reçoit le terme que la définition, coupée ci-dessous, répétait.",
+  "source": "01.txt, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Trois services », définition",
+  "avant": "<definition terme=\"Préambules de la foi\">vérités que la raison peut démontrer et que la foi suppose, comme l'existence de Dieu.</definition>\n",
+  "apres": "",
+  "raison": "Coupe : la carte et les mots clés disent la même chose.",
+  "source": "Doublon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Trois services », la femme qui prie",
+  "avant": " Il est bon pourtant que des croyants sachent les démontrer, pour parler avec ceux qui ne croient pas. Saint Pierre écrit à tous : {1 Pierre 3:15|Soyez toujours prêts à défendre l’espérance qui est en vous, devant quiconque vous en demande raison}.",
+  "apres": " Il est bon pourtant que des croyants sachent les démontrer, pour parler avec ceux qui ne croient pas.",
+  "raison": "Coupe : la leçon 6 a déjà cité ce passage de saint Pierre (3:16).",
+  "source": "Doublon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Servante et libre », les abus",
+  "avant": "<p>On abuse de la philosophie quand on ne veut croire que ce qu'elle démontre, ou quand on y puise des thèses contraires à la foi. Bien employée, dit saint Thomas, elle ne met pas d'eau dans le vin de la foi : l'eau y est changée en vin.</p>\n",
+  "apres": "",
+  "raison": "Coupe : le paragraphe d'avant dit déjà ce qui se passe quand une thèse contredit la foi, et la femme qui prie montre qu'on croit sans avoir démontré. L'image du vin n'explique rien de plus.",
+  "source": "Doublon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Servante et libre », 2e paragraphe",
+  "avant": " L'aide va donc dans les deux sens.",
+  "apres": "",
+  "raison": "Coupe : chute.",
+  "source": "Densité",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Trois services », la femme qui prie",
+  "avant": "pour que tous puissent les connaître facilement et sans erreur, et pas seulement quelques savants après de longues études.",
+  "apres": "pour que tous puissent les connaître facilement et sans erreur.",
+  "raison": "Coupe : redit « tous ».",
+  "source": "Dei Filius, chapitre 2 ; Catéchisme 38",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé",
+  "avant": "<p>Chacun a pourtant vu quelque chose : le rôle de l'expérience, l'activité de l'esprit, nos erreurs, la limite de nos points de vue. Le réalisme garde ces remarques et refuse la conclusion.</p>",
+  "apres": "",
+  "raison": "Coupe : ne répond pas à la question posée ; les leçons 4, 5 et 6 ont rendu justice à chacun.",
+  "source": "Densité",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, mots clés",
+  "avant": "<mot terme=\"Fides et ratio\">« La foi et la raison », encyclique de saint Jean-Paul II, publiée en 1998, sur le lien entre la foi et la philosophie.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le titre est traduit et daté dans la leçon.",
+  "source": "Doublon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 3, corrigé",
+  "avant": " Le titre de servante dit que ce travail sert une sagesse plus haute, comme celui du maçon sert le projet de l'architecte.",
+  "apres": "",
+  "raison": "Coupe : la phrase d'avant répond déjà à l'objection.",
+  "source": "Densité",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 2, la raison du nombre des sens",
+  "avant": "Dans la vue, aucun changement physique n’affecte ni l’organe ni l’objet : la couleur est reçue sans que l’œil s’échauffe ou se colore.",
+  "apres": "Dans la vue, selon lui, aucun changement physique n’affecte ni l’organe ni l’objet : la couleur est reçue sans que l’œil s’échauffe ou se colore.",
+  "raison": "L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.",
+  "source": "Somme de théologie I, q. 78, a. 3 (thèse de saint Thomas). La lumière change la forme du rétinal dans les cellules de la rétine : PMC4727664 (article lu) ; 12.txt, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 3, « La vue et la couleur »",
+  "avant": "Saint Thomas fait ici une remarque. Dans la vue, aucun changement physique n’affecte ni l’organe ni l’objet. L’œil qui voit le feu ne brûle pas ; l’objet que l’on regarde n’est pas modifié par le regard. La forme visible est reçue sans le moindre échange matériel. Pour cette raison, dit-il,",
+  "apres": "Saint Thomas fait ici une remarque. Dans la vue, aucun changement physique n’affecte, selon lui, ni l’organe ni l’objet. L’œil qui voit le feu ne brûle pas ; l’objet que l’on regarde n’est pas modifié par le regard. On sait aujourd’hui que la lumière modifie bien la rétine ; il reste vrai que l’œil ne devient pas rouge en voyant le rouge. Pour cette raison, dit saint Thomas,",
+  "raison": "L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas. « Sans le moindre échange matériel » est faux.",
+  "source": "Somme de théologie I, q. 78, a. 3 (thèse de saint Thomas). La lumière change la forme du rétinal dans les cellules de la rétine : PMC4727664 (article lu) ; 12.txt, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 3, liste des raisons",
+  "avant": "Elle est la plus immatérielle : elle reçoit la forme sans changement physique, ce qui la rapproche de l’intelligence, entièrement libre de la matière dans son acte.",
+  "apres": "Elle est, pour saint Thomas, la plus immatérielle : l’œil reçoit la couleur sans se colorer lui-même, ce qui la rapproche de l’intelligence, entièrement libre de la matière dans son acte.",
+  "raison": "L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.",
+  "source": "Somme de théologie I, q. 78, a. 3 (thèse de saint Thomas). La lumière change la forme du rétinal dans les cellules de la rétine : PMC4727664 (article lu) ; 12.txt, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 3, À retenir",
+  "avant": "La vue, qui reçoit la couleur sans changement physique et montre le plus de différences, est le sens le plus proche de l’intelligence",
+  "apres": "La vue, qui montre le plus de différences et embrasse un ensemble d’un seul regard, est le sens le plus proche de l’intelligence",
+  "raison": "L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.",
+  "source": "Somme de théologie I, q. 78, a. 3 (thèse de saint Thomas). La lumière change la forme du rétinal dans les cellules de la rétine : PMC4727664 (article lu) ; 12.txt, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 3, L'essentiel",
+  "avant": "La vue reçoit sa forme sans aucun changement physique : saint Thomas la dit le plus spirituel des sens.",
+  "apres": "Saint Thomas dit la vue le plus spirituel des sens, parce que l’œil reçoit la couleur sans se colorer lui-même.",
+  "raison": "L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.",
+  "source": "Somme de théologie I, q. 78, a. 3 (thèse de saint Thomas). La lumière change la forme du rétinal dans les cellules de la rétine : PMC4727664 (article lu) ; 12.txt, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 3, corrigé",
+  "avant": "Elle est la plus immatérielle, puisqu’elle reçoit la forme sans changement physique ni de l’organe ni de l’objet.",
+  "apres": "Elle est, pour saint Thomas, la plus immatérielle, puisque l’œil reçoit la couleur sans se colorer lui-même.",
+  "raison": "L'œil est modifié par la lumière ; la thèse d'un « aucun changement physique » appartient à la physique du XIIIe siècle et ne se dit qu'au nom de saint Thomas.",
+  "source": "Somme de théologie I, q. 78, a. 3 (thèse de saint Thomas). La lumière change la forme du rétinal dans les cellules de la rétine : PMC4727664 (article lu) ; 12.txt, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, objectif 1",
+  "avant": "Donner l’objet propre de l’odorat et montrer, par le langage, que l’homme le possède faiblement.</li>",
+  "apres": "Donner l’objet propre de l’odorat et expliquer pourquoi Aristote juge, d’après le langage, qu’il est faible chez l’homme.</li>",
+  "raison": "La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.",
+  "source": "John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, « L'odorat »",
+  "avant": "Le chien suit une piste vieille de plusieurs heures ; nous sentons à peine une odeur forte. Il en tire une conséquence sur le langage : nous n’avons presque pas de mots propres pour les odeurs.",
+  "apres": "Le chien, en effet, suit une piste vieille de plusieurs heures. Des recherches récentes montrent pourtant que notre odorat vaut bien mieux qu’on ne l’a cru. Aristote en tire une conséquence sur le langage : nous n’avons presque pas de mots propres pour les odeurs.",
+  "raison": "La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots. « Nous sentons à peine une odeur forte » est faux.",
+  "source": "John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, « L'odorat », fin",
+  "avant": "Faute de bien les distinguer, nous les désignons par ce qui leur ressemble.",
+  "apres": "Faute de mots pour elles, nous les désignons par ce qui leur ressemble.",
+  "raison": "La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.",
+  "source": "John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, Vérifiez",
+  "avant": "Parce que l’odorat de l’homme discerne mal les odeurs, si bien que nous manquons de mots propres pour elles.",
+  "apres": "Parce que nous manquons de mots propres pour elles. Aristote l’explique par un odorat qui les discerne mal.",
+  "raison": "La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.",
+  "source": "John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, objectif 3",
+  "avant": "Montrer que le toucher est le sens fondamental, présent chez tout animal, et le plus fin chez l’homme.</li>",
+  "apres": "Montrer que le toucher est le sens fondamental, présent chez tout animal, et dire ce qu’Aristote voit dans sa finesse chez l’homme.</li>",
+  "raison": "C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.",
+  "source": "Aristote, De l’âme II, 9, 421a20-26 ; Somme de théologie I, q. 76, a. 5. Contre le fait : K. Gerhold et al., « The Star-Nosed Mole Reveals Clues to the Molecular Basis of Mammalian Touch », PLoS ONE, 2013 (PMC3559429, lu) : l’étoile du museau, un centimètre, plus de 100 000 fibres nerveuses, plus forte densité connue chez les mammifères",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, intertitre",
+  "avant": "<h4>Le plus fin chez l’homme</h4>",
+  "apres": "<h4>Sa finesse chez l’homme</h4>",
+  "raison": "C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.",
+  "source": "Aristote, De l’âme II, 9, 421a20-26 ; Somme de théologie I, q. 76, a. 5. Contre le fait : K. Gerhold et al., « The Star-Nosed Mole Reveals Clues to the Molecular Basis of Mammalian Touch », PLoS ONE, 2013 (PMC3559429, lu) : l’étoile du museau, un centimètre, plus de 100 000 fibres nerveuses, plus forte densité connue chez les mammifères",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, la remarque d'Aristote",
+  "avant": "signe d’un corps bien proportionné, accordé à une âme intelligente (<i>Somme de théologie</i> I, q. 76, a. 5).</p>",
+  "apres": "signe d’un corps bien proportionné, accordé à une âme intelligente (<i>Somme de théologie</i> I, q. 76, a. 5). Pris à la lettre, « tous » est de trop : une taupe d’Amérique a sur le museau une peau plus riche en nerfs que toute autre connue chez les mammifères. L’idée vaut pour la main de l’homme, que guide son intelligence.</p>",
+  "raison": "C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.",
+  "source": "Aristote, De l’âme II, 9, 421a20-26 ; Somme de théologie I, q. 76, a. 5. Contre le fait : K. Gerhold et al., « The Star-Nosed Mole Reveals Clues to the Molecular Basis of Mammalian Touch », PLoS ONE, 2013 (PMC3559429, lu) : l’étoile du museau, un centimètre, plus de 100 000 fibres nerveuses, plus forte densité connue chez les mammifères",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, À retenir",
+  "avant": "L’odorat perçoit l’odeur à distance, faiblement chez l’homme ; le goût perçoit la saveur au contact et n’est qu’une forme de toucher ; le toucher perçoit les qualités tangibles, il est présent chez tout animal parce qu’il garde la vie, et il est chez l’homme le plus fin de tous.",
+  "apres": "L’odorat perçoit l’odeur à distance ; le goût perçoit la saveur au contact et n’est qu’une forme de toucher ; le toucher perçoit les qualités tangibles, il est présent chez tout animal parce qu’il garde la vie, et sa finesse chez l’homme est, pour Aristote et saint Thomas, le signe d’un corps fait pour une âme intelligente.",
+  "raison": "C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères. La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.",
+  "source": "Aristote, De l’âme II, 9, 421a20-26 ; Somme de théologie I, q. 76, a. 5. Contre le fait : K. Gerhold et al., « The Star-Nosed Mole Reveals Clues to the Molecular Basis of Mammalian Touch », PLoS ONE, 2013 (PMC3559429, lu) : l’étoile du museau, un centimètre, plus de 100 000 fibres nerveuses, plus forte densité connue chez les mammifères ; John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, L'essentiel (odorat)",
+  "avant": "L’objet propre de l’odorat est l’odeur, perçue à distance ; l’homme le possède faiblement, mais il agit fortement sur ses affections.",
+  "apres": "L’objet propre de l’odorat est l’odeur, perçue à distance ; l’homme a peu de mots pour la dire, mais elle agit fortement sur ses affections.",
+  "raison": "La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.",
+  "source": "John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, L'essentiel (toucher)",
+  "avant": "L’homme a le toucher le plus fin de tous les animaux, signe d’un corps accordé à une âme intelligente.",
+  "apres": "Pour Aristote et saint Thomas, la finesse du toucher de l’homme est le signe d’un corps accordé à une âme intelligente.",
+  "raison": "C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.",
+  "source": "Aristote, De l’âme II, 9, 421a20-26 ; Somme de théologie I, q. 76, a. 5. Contre le fait : K. Gerhold et al., « The Star-Nosed Mole Reveals Clues to the Molecular Basis of Mammalian Touch », PLoS ONE, 2013 (PMC3559429, lu) : l’étoile du museau, un centimètre, plus de 100 000 fibres nerveuses, plus forte densité connue chez les mammifères",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, exercice « Trois objets »",
+  "avant": "Montrez ensuite, par la manière dont nous nommons les odeurs, que l’odorat de l’homme est faible.",
+  "apres": "Dites ensuite ce qu’Aristote conclut de la manière dont nous nommons les odeurs.",
+  "raison": "La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots. Le corrigé répond déjà en ces termes (« Aristote en conclut… »).",
+  "source": "John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, « Je sais » 1",
+  "avant": "Je sais donner l’objet propre de l’odorat et montrer, par le langage, que l’homme le possède faiblement.",
+  "apres": "Je sais donner l’objet propre de l’odorat et expliquer pourquoi Aristote juge, d’après le langage, qu’il est faible chez l’homme.",
+  "raison": "La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.",
+  "source": "John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, « Je sais » 3",
+  "avant": "Je sais montrer que le toucher est le sens fondamental, présent chez tout animal, et le plus fin chez l’homme.",
+  "apres": "Je sais montrer que le toucher est le sens fondamental, présent chez tout animal, et dire ce qu’Aristote voit dans sa finesse chez l’homme.",
+  "raison": "C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.",
+  "source": "Aristote, De l’âme II, 9, 421a20-26 ; Somme de théologie I, q. 76, a. 5. Contre le fait : K. Gerhold et al., « The Star-Nosed Mole Reveals Clues to the Molecular Basis of Mammalian Touch », PLoS ONE, 2013 (PMC3559429, lu) : l’étoile du museau, un centimètre, plus de 100 000 fibres nerveuses, plus forte densité connue chez les mammifères",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 12, leçon 7, Kant et la foi",
+  "avant": "Dieu et l’âme, qui ne sont pas des phénomènes, échappent à toute connaissance.</p>",
+  "apres": "Dieu et l’âme, qui ne sont pas des phénomènes, échappent à toute connaissance. Kant ne les niait pas : il disait avoir limité le savoir pour faire place à la foi, une foi que la raison tire des exigences de la morale. L’Église enseigne davantage : la raison peut connaître Dieu avec certitude.</p>",
+  "raison": "Sans cette précision, Kant paraît nier Dieu et l'âme.",
+  "source": "Kant, Critique de la raison pure, B XXX ; Stanford Encyclopedia of Philosophy, « Kant's Philosophy of Religion » ; Dei Filius, chapitre 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « odorat »",
+  "avant": "L’homme l’a plus faible que bien des animaux, mais une odeur agit fortement sur ses sentiments.",
+  "apres": "L’homme s’y fie moins que bien des animaux, mais une odeur agit fortement sur ses sentiments.",
+  "raison": "La faiblesse de l'odorat humain est une remarque d'Aristote et une idée reçue du XIXe siècle, contestée : l'homme distingue un très grand nombre d'odeurs et surpasse le chien pour certaines. Ce qui reste vrai est la pauvreté de nos mots.",
+  "source": "John P. McGann, « Poor human olfaction is a 19th-century myth », Science, 2017 (lu à travers le communiqué de son université, Rutgers)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « toucher »",
+  "avant": "L’homme a le toucher le plus fin de tous, signe d’un corps fait pour une âme intelligente.",
+  "apres": "Aristote et saint Thomas voient dans la finesse du toucher de l’homme le signe d’un corps fait pour une âme intelligente.",
+  "raison": "C'est une remarque d'Aristote reprise par saint Thomas, donnée ici comme un fait. Le museau de la taupe étoilée (condylure) a la peau la plus densément innervée que l'on connaisse chez les mammifères.",
+  "source": "Aristote, De l’âme II, 9, 421a20-26 ; Somme de théologie I, q. 76, a. 5. Contre le fait : K. Gerhold et al., « The Star-Nosed Mole Reveals Clues to the Molecular Basis of Mammalian Touch », PLoS ONE, 2013 (PMC3559429, lu) : l’étoile du museau, un centimètre, plus de 100 000 fibres nerveuses, plus forte densité connue chez les mammifères",
+  "gravite": "important"
+ }
+]

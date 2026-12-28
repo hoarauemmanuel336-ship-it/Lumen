@@ -18,7 +18,7 @@ Aucune erreur de doctrine relevée. Trois inexactitudes, vérifiées dans les co
 
 ## Imprécision légère
 
-3. **Cours 13 (Tertullien), introduction** (première phrase du cours dans `contenus/23.html`).
+3. **Cours 13 (Tertullien), introduction** (`contenus/23.html`, ligne 15260).
    - Aujourd'hui : « à Carthage, un avocat converti écrit en latin »
    - Proposé : « à Carthage, un orateur converti, familier du droit, écrit en latin »
    - Raison : qu'il ait exercé comme avocat n'est pas établi ; seule sa formation d'orateur et sa familiarité avec le droit sont sûres.
