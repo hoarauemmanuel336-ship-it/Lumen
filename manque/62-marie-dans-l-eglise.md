@@ -24,3 +24,12 @@
 - Le Laus, Beauraing, Akita, l'histoire des normes de 1978 : non repris ; le principe est tenu par les cas racontés.
 - Ave maris stella, Alma Redemptoris Mater, Ave Regina caelorum : non reprises.
 - Les cinq marques et les sept faux dévots de Montfort, l'esclavage d'amour, les autres actes de Pie XII et de 1952 : l'essentiel est dit en deux phrases, la liste entière appartient au cours.
+
+## Relecture
+Lue en entier, comparée au diagramme, au plan des neuf cours et à leurs textes pour chaque fait et chaque citation ; `corrections-par-cours/62.txt` vérifié ligne par ligne, aucune erreur revenue. Les prières, les paroles des apparitions et les phrases du concile sont celles des cours, mot pour mot.
+Corrigé :
+- Leçon 1 : « ses frères » (Actes 1:14) restait sans explication ; dite en une phrase, d'après le thème 60.
+- Leçon 3 : phrase ambiguë sur le couronnement de Marie.
+- Leçon 5 : le 1er janvier est le huitième jour à partir de Noël (le texte et le corrigé ne comptaient pas comme pour le 22 août).
+- Leçon 10 : le visage de l'image de Guadalupe est une lecture, le cours y insiste ; le Laus, la rue du Bac, Beauraing et Akita (au diagramme, absents) entrent dans le tableau, avec la limite du jugement sur Akita.
+À trancher : rien.

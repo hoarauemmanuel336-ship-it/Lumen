@@ -30,3 +30,9 @@
 - Les règles de fabrication de l'icône, l'iconostase, l'art sacré de Vatican II : le cours les montre.
 - Reliques insignes, instruction de 2017, antimension, Latran IV : droit et histoire.
 - Les dialogues œcuméniques texte par texte, Samuel à Ein-Dor : discussions de spécialistes.
+
+## Relecture
+Corrections du cours (59.txt, et 28, 71 pour les voisins) : aucune erreur revenue ; Nicée II aligné sur « veut que l'on place », et non « autorise ».
+Corrigé, sens : Dominique est mort près de sept siècles avant Thérèse (écrit : six) ; juillet 1897, moins de trois mois avant sa mort ; le manichéisme oppose la lumière et les ténèbres, et vers 400 est la date de la réponse d'Augustin ; Vigilance est du début du Ve siècle, 406 est la réponse de Jérôme ; indulgence plénière, aucun péché « même léger » ; martyr, un miracle d'ordinaire pour la canonisation ; offrande de la vie, la mort vient de ce don ; Trente laisse libre la dévotion, mais l'invocation ne se tient pas pour inutile ; bilan 4, ce que Nicée II et Trente disent chacun ; l'ouverture de la leçon 1 n'affirme plus que le grand-père est dans l'Église, la réponse posant une condition ; sainte Rita « quand tout paraît perdu » n'était pas dans les cours.
+Ajouté : pourquoi Marie est honorée plus que tous (leçon 3) ; la nuée de témoins, la plus ancienne prière à Marie, qui enseigne l'inconscience des morts et qui la refuse (leçon 4) ; Vatican II et les statues (leçon 7) ; le Magnificat, Hébreux 4:15, les Trente-Neuf Articles nommés, l'intention juste du refus protestant (leçon 9).
+À trancher : rien. La valeur exacte de la canonisation équipollente, discutée par quelques auteurs (cours 4, leçon 11), reste au cours.

@@ -15,3 +15,14 @@
 - Les trois perfections de la grâce selon saint Thomas, le foyer « lié » puis ôté : dépendent de sa position d'avant 1854.
 - Les familles de récits, le Décret gélasien, l'empereur Maurice, Germain et André de Crète, l'Histoire euthymiaque, le sort d'Hénok et d'Élie.
 - Les règles du calendrier et des fêtes d'obligation ; le vœu de Louis XIII, la fête des Lumières.
+
+## Relecture
+Corrigé :
+- L4 : affaire de Berne, la réserve des historiens était perdue (3.8) ; infaillibilité et ex cathedra ajoutées (texte, mot clé, exercice « Peser une date »), car tout lecteur pose la question devant les deux dogmes (2.1, 3.11, 5.3) ; médaille miraculeuse (2.11) ; rang du 8 décembre en France (2.12).
+- L1, exercice « Entendre une formule » : l'accord des Pères était donné comme une preuve ; remis au degré de la leçon.
+- L2 : pourquoi Marie souffre alors qu'elle n'a pas le péché originel (dons du paradis non reçus, enseignement commun, 2.10).
+- L3 : d'où viennent Joachim et Anne, et ce que vaut le Protévangile de Jacques (3.2).
+- L5 : « qui aurait pu tomber comme Ève » précisé (rien dans sa nature ne rendait le péché impossible, 4.2).
+- L7 : les trois autres dogmes nommés et situés (5.6). L8 : le 15 août en France (5.2), les Églises catholiques d'Orient (6.12).
+Les erreurs de corrections-par-cours/61 (« trois mots ») ne sont pas revenues : l'initiation ne compte pas les mots de la formule.
+Rien à trancher.

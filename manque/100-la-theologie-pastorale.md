@@ -23,3 +23,14 @@ Bilan : un exercice par grand axe, avec les leçons nouvelles.
 - Les formes juridiques des regroupements, des chapelains, des sanctuaires, les canons un à un : affaire de spécialistes.
 - Les étapes du synode de 2014-2015, les dubia, le vote des paragraphes : l'initiation garde ce qui en est sorti.
 - Les organismes du Saint-Siège et leurs réformes, l'histoire des JMJ, des hôpitaux, de l'aumônerie des prisons.
+
+## Relecture
+Points sensibles comparés au texte des cours : Familiaris consortio 84, Amoris laetitia, Buenos Aires, 2023 (cours 6, leçons 7, 8 et 11) ; fin de vie, euthanasie et sacrements, suicide, enfant mort sans baptême (cours 5, leçons 5 à 9) ; secret, emprise, signalement (cours 7, leçons 4 et 11) ; deux sacerdoces ; homélie. Aucune faute de sens. Les cinq corrections du cours 100 sont respectées.
+Corrigé :
+- Leçon 2 : l'onction d'un prophète est ordonnée (Élisée), non racontée (correction 69) ; Grégoire est présenté (« Saint Grégoire le Grand »).
+- Leçon 3 : la place des sciences humaines (cours 1, leçon 2).
+- Leçon 4 : le diacre ne donne pas l'onction des malades ; l'église ouverte aux visiteurs (cours 8, leçons 4 et 9) ; un exercice sur les regroupements, que l'objectif annonçait sans le vérifier.
+- Leçon 5 : l'exercice 1 vérifie aussi la différence entre homélie et sermon.
+- Leçon 7 : l'épuisement des proches (cours 5, leçon 6). Leçon 11 : la famille et la sortie du détenu (cours 7, leçon 9), l'université (cours 8, leçon 8).
+- Bilan, exercice 1 : leçons 7 et 9 ajoutées à la liste.
+À trancher : les critères de Buenos Aires mentionnent la nullité qui n'a pu être obtenue et le scandale à éviter. C'est exact, et porté par un autre cours du site, mais le cours 100/06 ne le dit pas.
