@@ -103,3 +103,4 @@ FINI : 43-jesus-dans-l-histoire-et-ses-titres
 FINI : 44-l-incarnation
 FINI : 45-le-dogme-christologique
 posé : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
+posé : 47-les-debuts-et-le-royaume
