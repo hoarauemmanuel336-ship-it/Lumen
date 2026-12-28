@@ -186,3 +186,4 @@ FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
 FINI : 33-vatican-ii-et-apres
 FINI : 77-la-fin-des-temps
 FINI : 80-la-loi
+FINI : 89-les-septieme-et-dixieme-commandements
