@@ -135,6 +135,7 @@ posé : 70-l-eucharistie
 posé : 72-l-onction-des-malades
 ENVOI (mise en garde d'Emmanuel, 28 déc.) : un audio avait déjà pris la place d'un diagramme du même nom. Les abrégés portent le nom des diagrammes : vérifier avant/après l'envoi que chaque espèce va dans son dossier et que rien ne disparaît.
 FINI : 64-la-messe
-posé : 65-la-semaine-sainte-et-le-triduum-pascal
 posé : 71-la-penitence
 posé : 65-la-liturgie-des-heures
+PROTOCOLE D'ENVOI : 1) reprendre au coffre et sauvegarder la version en ligne de chaque cours/diagramme remplacé ; 2) sous-dossiers envoi/abreges, envoi/cours, envoi/diagrammes ; 3) un seul abrégé d'abord, puis vérifier par demande/ que diagramme (et voix) du même nom sont intacts ; 4) le reste, puis revérifier.
+FINI : 65-la-semaine-sainte-et-le-triduum-pascal
