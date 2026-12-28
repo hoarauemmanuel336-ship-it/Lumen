@@ -50,3 +50,4 @@ NOTE : diagramme 23 : la partie Hippolyte est dans 23-apologistes, l'abrégé la
 posé : 01-la-revelation
 posé : 02-la-transmission-de-la-revelation
 posé : 03-l-autorite-de-l-enseignement
+posé : 04-la-foi
