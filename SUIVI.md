@@ -77,3 +77,4 @@ posé : 27-l-empire-chretien-et-la-naissance-du-monachisme
 posé : 28-de-nicee-i-a-chalcedoine
 posé : 28-de-constantinople-ii-a-nicee-ii
 posé : 29-la-conversion-des-peuples-et-l-islam
+posé : 29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054
