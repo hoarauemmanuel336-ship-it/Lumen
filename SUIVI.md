@@ -177,3 +177,4 @@ FINI : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
 FINI : 78-la-fin-de-l-homme
 posé : 104-le-dialogue-interreligieux
 posé : 104-les-temoins-de-jehovah
+posé : 104-l-hindouisme-reunionnais
