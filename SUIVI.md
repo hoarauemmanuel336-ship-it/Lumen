@@ -158,7 +158,6 @@ NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : 
 posé : 80-la-loi
 posé : 94-la-priere
 posé : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
-posé : 77-la-fin-des-temps
 NOTE 77 : titre « homme de l'iniquité » aussi dans parcours/la-foi-catholique.html l. 10121 ; abrégé 25 : « Antéchrist » → « Antichrist »
 NOTE 94 : majuscules « Apôtres » à reporter aussi dans contenu/audios/94-la-priere.json (522.14 et 718.72)
 NOTE 98 : ne pas suivre le point 1 de erreurs-98-le-droit (modification du Code bien à l'étude)
@@ -175,3 +174,4 @@ FINI : 101-la-mission
 FINI : 103-l-oecumenisme
 À DÉCIDER : cours 99/7 leçon 9, phrase « Si un enfant révèle une violence… » (relecture-99, partie 3) ; note « Un chemin d'espérance » (Nostra aetate, 16 sept. 2026) absente des cours 104 ; rapport du 30 sept. 2026 sur le Code
 posé : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
+FINI : 77-la-fin-des-temps
