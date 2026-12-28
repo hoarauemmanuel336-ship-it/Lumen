@@ -12,7 +12,6 @@ NOTES à appliquer : Hébreux, mot clé « Révélation publique » → « Ce qu
 À DÉCIDER : encadré sur Jean 14:28 dans le cours 18/6 leçon 19 et le diagramme (relecture-18-jean.md)
 NOTE fin de bloc : séjour de Paul à Éphèse, accorder les cours 19 (53-56 dans cours 2 et 3 ; 52-55 ailleurs)
 FINI : 15-apres-l-exil
-posé : 17-ceux-du-temps-babylonien
 FINI : 15-la-royaute
 FINI : 13-des-patriarches-a-la-monarchie-unie
 FINI : 11-l-inspiration-la-verite-et-le-canon
@@ -38,3 +37,4 @@ FINI : 19-romains-et-galates
 FINI : 19-les-lettres-de-captivite
 FINI : 20-les-epitres-catholiques
 FINI : 17-jeremie-les-lamentations-et-baruch
+FINI : 17-ceux-du-temps-babylonien
