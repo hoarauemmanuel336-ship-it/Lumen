@@ -17,7 +17,6 @@ FINI : 15-la-royaute
 FINI : 13-des-patriarches-a-la-monarchie-unie
 FINI : 11-l-inspiration-la-verite-et-le-canon
 posé : 17-ceux-d-apres-l-exil
-posé : 17-jeremie-les-lamentations-et-baruch
 posé : 20-hebreux
 posé : 19-les-thessaloniciens-et-les-pastorales
 FINI : 20-l-apocalypse
@@ -38,3 +37,4 @@ FINI : 19-la-vie-et-les-voyages-de-paul
 FINI : 19-romains-et-galates
 FINI : 19-les-lettres-de-captivite
 FINI : 20-les-epitres-catholiques
+FINI : 17-jeremie-les-lamentations-et-baruch
