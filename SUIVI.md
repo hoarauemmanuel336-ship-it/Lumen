@@ -69,7 +69,6 @@ FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
 FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
 FINI : 26-les-combats-et-les-grandes-oeuvres
-posé : 45-le-dogme-christologique
 FINI : 14-la-genese
 FINI : 18-matthieu
 FINI : 27-de-la-communaute-de-jerusalem-aux-martyrs
@@ -102,3 +101,4 @@ FINI : 41-le-peche-originel
 FINI : 42-le-mystere-du-mal
 FINI : 43-jesus-dans-l-histoire-et-ses-titres
 FINI : 44-l-incarnation
+FINI : 45-le-dogme-christologique
