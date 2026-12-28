@@ -23,3 +23,12 @@ Pourquoi 1914 ? Qui leur dit quoi croire ? Leur Bible est-elle fausse ? D'où vi
 - Le Pugio fidei, Galatin, Tyndale, les nomina sacra, les « références J », le « PIPI » de saint Jérôme (5) : érudition ; une phrase dit d'où vient la forme et pourquoi les manuscrits ne la portent pas.
 - Proverbes 8:22, Hébreux 1:8, « Ange du grand conseil » (6), les pneumatomaques, 1 Jean 5:7 (7) : débats particuliers.
 - Les étapes de 1974 à 2000 sur les fractions du sang (11), Sénèque, Josèphe, Plaute sur les formes du supplice (10), les vitandi de 1917 (12) : cas rares ou techniques.
+
+## Relecture
+Comparé ligne à ligne à corrections-par-cours/104.txt (aucune erreur revenue) et au cours 104/08 : dates de 1914 à 2010, 607, 237 « Jéhovah », changements de 2026, Norvège, Australie, chiffres du nazisme, Mémorial de 2024 sont justes.
+- Leçon 4 : leur Bible écrit « j'étais » en Jean 8:58, ce que l'initiation ne disait pas ; ce qu'ils croient de la résurrection de Jésus (une créature spirituelle, de nouveau Michel) manquait, alors que « ressuscité » semblait un point d'accord ; le sens de « Fils unique » ajouté.
+- Leçon 5 : leur Bible écrit « la mort éternelle » en Matthieu 25:46 ; réponse ajoutée d'après le mot grec.
+- Leçon 3 : dates françaises accordées (1963, 1974, 2018) ; avis de BeDuhn sur « Jéhovah » dans le Nouveau Testament.
+- Leçon 7 : le retrait vaut aussi pour celui dont la conduite le montre ; l'excommunication prive aussi des charges.
+- Leçon 1 : consigne de l'exercice 3 rendue claire.
+- À faire ailleurs : les trois erreurs du cours et du diagramme déjà notées dans clair/104-les-temoins-de-jehovah.erreurs.md.

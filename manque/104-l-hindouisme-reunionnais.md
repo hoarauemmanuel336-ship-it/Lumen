@@ -15,3 +15,12 @@
 - La théologie du Shaiva Siddhânta (pati, pashu, pâsha) : une phrase donne ce qui compte pour le voisin chrétien.
 - Les associations, les dates du renouveau, le plan complet du temple, les responsables actuels du dialogue : détail qui change vite.
 - L'histoire de la mission de Saint-Thomas-des-Indiens : une phrase.
+
+## Relecture
+Corrigé :
+- Leçon 4 : 1 Corinthiens est écrit aux chrétiens de Corinthe, non « dans » cette ville ; les hommes « doivent trouver » dans le Christ la plénitude (Nostra aetate 2) ; Psaume 139 : le sujet de « il ne dicte pas nos actes » était Jésus et la liberté était mal dite ; la grâce de Shiva est aussi celle d'un Seigneur personnel : le propre de la foi est la venue de Jésus dans l'histoire, et non une grâce « donnée par quelqu'un ».
+- Leçon 4 : ajout de la distinction adoration et vénération (définition, mot clé ; cours, leçon 5), et du vœu chrétien qui engage (Ecclésiaste 5:3 ; cours, leçon 7).
+- Leçon 5 : les images brûlées ne sont plus attribuées aux « nouveaux convertis », que le cours n'accuse pas ; ajout : être tamoul et chrétien (cours, leçon 4) ; Scubilion instruisit aussi les affranchis.
+- Exercices : la mort (leçon 2) et le Nouvel An tamoul (leçon 3) étaient dans les objectifs sans être vérifiés.
+- Corrections du cours (durée du contrat) : l'initiation dit « d'ordinaire cinq ans », juste.
+À trancher : « Une promesse faite à une divinité ne l'oblige pas, pas même celle que sa mère a faite pour lui » (leçon 5) est juste, puisqu'un vœu se fait à Dieu, mais le cours ne le dit pas en ces mots.

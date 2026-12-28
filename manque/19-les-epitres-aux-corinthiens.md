@@ -25,3 +25,15 @@ Corinthe était-elle si débauchée ? Pourquoi appelle-t-on les prêtres « pèr
 - La remise du royaume au Père (15:24-28) et les quatre qualités des corps glorieux (4.18).
 - L'identité des « apôtres extraordinaires » et les familles d'explications de l'écharde (5.10, 5.12) : le degré d'incertitude est donné, non la discussion.
 - Les canons sur le privilège paulin au-delà de l'interpellation et du juste motif (4.9), les quatre récits de la Cène comparés (4.12).
+
+## Relecture
+Corrigé :
+- Leçon 1 : Paul annonçait « sans rien coûter à personne » ; il acceptait l'aide des Macédoniens (cours 5.10, 2 Corinthiens 11:9). « Sans rien coûter à ceux qui l'écoutent », et l'aide est dite à la leçon 10.
+- Leçon 3 : « Elle n'a pas à condamner les autres » devient « le jugement des autres appartient à Dieu », plus près de 1 Corinthiens 5:13.
+- Corrections des cours (`corrections-par-cours/19.txt`) : aucune erreur revenue.
+Ajouté :
+- Leçon 2 : les Corinthiens encore « charnels », le lait et la nourriture solide (3:1-3), avec l'essentiel et le mot clé ; l'intendant dans le corrigé de l'exercice 4.
+- Leçon 7 : la charité trouve sa joie dans la vérité et peut reprendre (13:6) ; un exercice sur le portrait, que l'objectif demandait sans qu'aucun exercice le vérifie.
+- Leçon 9 : un exercice sur le plan et la consolation (objectif 1) ; « ministre de la nouvelle Alliance » dans l'exercice sur la lettre et l'Esprit (objectif 2).
+- Leçon 10 : la collecte a abouti (Romains 15:26) ; les rivaux annoncent « un autre Jésus » (11:4) ; le saint baiser et le geste de paix ; pourquoi la collecte est une « grâce », dans l'exercice 1.
+À trancher : rien.
