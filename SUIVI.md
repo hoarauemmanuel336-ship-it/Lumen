@@ -56,3 +56,4 @@ posé : 06-la-connaissance
 posé : 06-la-logique
 posé : 07-l-etre-et-ses-principes
 posé : 08-la-personne-humaine
+posé : 09-dieu-connu-par-la-raison
