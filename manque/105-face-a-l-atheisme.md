@@ -38,3 +38,13 @@ Six leçons deviennent onze : l'univers se partage en deux (l'existence ; le com
 - La phrase de Harris sur les croyances qu'il serait moral de punir de mort, sa spiritualité ; Hawking et le discours de 1981 : seconds exemples.
 - Le détail des lois soviétiques, Pie XI, Soljenitsyne ; la liste des débats filmés et le refus de Dawkins : histoire détaillée.
 - Vitz et les pères des athées, Lubac, Ricœur (102/03) : seconds exemples.
+
+## Relecture
+Comparé aux cours 105/19 et 105/20, à 102/03 (projection, mal, silence de Dieu) et à 42/01 (Rowe). Aucune des erreurs de `corrections-par-cours/105.txt` ni `102.txt` n'est revenue.
+Corrigé :
+- Leçon 8 : « Bertrand Russell a perdu la sienne contre la sienne » n'était dans aucun cours et se lisait mal ; remplacé par Comte-Sponville (105/20, leçon 11) et C. S. Lewis (102/03, leçon 4). L'essentiel faisait dire à Feuerbach que l'homme se fabrique Dieu « afin d'être grandi » : il dit que Dieu est l'image agrandie de l'homme.
+- Leçon 9 : Jacques, « le frère du Seigneur » (Galates 1:19), avec le sens que l'Église lui donne, au lieu de « un parent de Jésus », qui cachait les mots du texte. Le reproche des antidouleurs, fait par Hitchens, est rétabli.
+- Leçon 6 : l'image de la lettre ne suppose plus ce qui est en question.
+- Leçon 5 : « tenir une pensée pour ses raisons » réécrit. Leçon 3, corrigé 3 : « chaque père agit par lui-même » prêtait à confusion.
+Ajouté : 1 Pierre 3:15 (leçon 1), le nom du principe anthropique (leçon 4), comment regarder un débat filmé (leçon 11, d'après 105/20, leçon 12).
+À trancher : rien.

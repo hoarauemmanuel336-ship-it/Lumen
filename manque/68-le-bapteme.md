@@ -1,0 +1,22 @@
+# Le baptême : ce qui manque
+
+La paire couvre les huit cours du thème (quatre-vingt-dix leçons) et tenait en six leçons. La célébration (cours 3, douze leçons) n'avait qu'une partie de cinq cartes ; les effets (cours 4, douze leçons) une seule leçon ; l'enfant vivant et l'enfant mort sans baptême partageaient la même.
+
+## À ajouter
+- Leçon 1. Le déluge, la mer Rouge et la circoncision n'étaient que des lignes de tableau : dire comment une eau qui fait mourir annonce la vie, l'avertissement de Paul, la circoncision du cœur (cours 1, l. 3 à 5). « D'en haut » et la question « cette eau est-elle une image ? » (cours 1, l. 9). Jésus appelle sa mort un baptême (cours 1, l. 8). La Pentecôte, premier baptême, et l'enchaînement qu'elle fixe (cours 1, l. 11). « Pourquoi ne pas continuer à pécher ? » (cours 1, l. 12). Les autres noms du baptême (cours 1, l. 1).
+- Leçon 2. « Baptiser veut dire plonger » : verser suffit-il ? (cours 2, l. 3). Ce que chaque mot de la formule porte (cours 2, l. 5). Pourquoi n'importe qui peut baptiser, et l'intention distinguée de la foi (cours 2, l. 8).
+- Leçon nouvelle, la célébration : chaque rite et sa raison, l'huile des catéchumènes, la renonciation, le Credo né aux fonts, l'Effata, le chrême qui n'est pas la confirmation (cours 3, l. 4 à 12 ; diagramme) ; le chemin de l'adulte en quatre temps et trois étapes (cours 3, l. 1 et 3) ; le parrain (cours 2, l. 9) ; le prénom (cours 2, l. 10).
+- Les effets, en deux leçons. Ce qu'il ôte et ce qu'il laisse : pourquoi le nouveau baptisé ne se confesse pas (la question d'ouverture restait sans réponse), la faute et la peine, « autant attendre la fin de sa vie » (cours 4, l. 1 à 3). Ce qu'il donne : création nouvelle, « ne sommes-nous pas tous enfants de Dieu ? », la foi d'un bébé, le sceau, prêtre, prophète et roi, droits et devoirs, vivre de son baptême (cours 4, l. 4 à 11).
+- Un seul baptême : le sacrement et son fruit, la distinction qui manquait à Cyprien (cours 5, l. 2 et 5) ; pourquoi un pasteur qui se trompe baptise et un ministre mormon non (cours 5, l. 9) ; « nous » et ses suites (cours 5, l. 8) ; reconnaître ce baptême n'est pas reconnaître tous les sacrements (cours 5, l. 6).
+- Nécessaire au salut : d'où vient la nécessité, « ou son désir » (cours 6, l. 1, 2 et 7), le garde de Sébaste (cours 6, l. 3), le bon larron (cours 6, l. 5), ce que le désir ne donne pas (cours 6, l. 7 et 10), les deux erreurs opposées (cours 6, l. 8).
+- Les tout-petits : l'argument d'Augustin (cours 7, l. 4), Tertullien et Cyprien, le retard du IVe siècle (cours 7, l. 3), le report du baptême (cours 7, l. 12), l'éducation qui suit (cours 7, l. 8).
+- L'enfant mort sans baptême : leçon à elle seule (cours 8, l. 1, 2, 4 à 11). Les paroles à éviter, les gestes, le père oublié, d'où viennent les limbes et ce que l'Église a changé dans ses funérailles.
+- Bilan et introduction : renvois à refaire, un exercice sur la célébration.
+
+## Laissé aux cours
+- L'aspersion, les malades baptisés au lit, l'histoire de l'infusion : cas rares et histoire du rite.
+- Le détail du ministre ordinaire (catéchiste député, diacre oriental), les empêchements nés de la parenté spirituelle : droit.
+- L'histoire du Rituel de 1614 à 2013, la nuit baptismale d'après la Tradition apostolique, les catéchèses de Jérusalem : histoire détaillée ; un trait en est gardé quand il explique un rite d'aujourd'hui.
+- Les conciles de Carthage de 418, de Vienne et de Florence, les canons de Trente un par un ; la controverse de 255-257 dans le détail ; la règle « ne rien innover » : débats et histoire.
+- L'histoire des anabaptistes, Rahner, Pie IX et Pie XII, Feeney : débats de spécialistes.
+- Les vertus morales infuses, la reviviscence, les trois sortes de baptême chez saint Thomas : vocabulaire d'école.

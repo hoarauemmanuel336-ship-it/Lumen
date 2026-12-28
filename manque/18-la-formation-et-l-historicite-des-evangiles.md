@@ -2,7 +2,7 @@
 
 Trois cours (18/01, quinze leçons ; 18/02, quinze ; 18/07, douze) tenaient en cinq leçons. L'initiation passe à douze.
 
-## À ajouter
+## Ajouté
 - Leçon 1 (le mot, la place) : le messager et l'empereur, Nazareth, « il n'y en a pas d'autre » (01, l. 2) ; ce qu'est le Nouveau Testament, ses vingt-sept livres, son ordre (01, l. 1), que le diagramme montre et que l'initiation ne disait pas ; les Vivants expliqués et les quatre mystères du Christ (01, l. 14) ; l'évangéliaire, l'Alléluia, les trois croix (01, l. 15).
 - Leçon 2, nouvelle, « Quatre Évangiles, et eux seuls » : ce que Papias dit de Marc et pourquoi on le croit, la chaîne de Jean à Irénée (01, l. 3 et 10 ; 07, l. 7), Marcion et les gnostiques dépliés, l'accord des Églises, le cas de Sérapion, Nicée et les listes du IVe siècle (01, l. 11), pourquoi l'Église n'a pas voulu d'un récit unique, le Diatessaron (01, l. 13).
 - Leçon 3, nouvelle, « Les évangiles apocryphes » : un tableau de trois lignes jusque-là ; chacun présenté, date, genre, contenu avec des exemples, ce que l'Église a gardé, réponse au documentaire (01, l. 12).
@@ -20,6 +20,6 @@ Trois cours (18/01, quinze leçons ; 18/02, quinze ; 18/07, douze) tenaient en c
 - Les attributions d'Irénée et d'Augustin pour les Vivants, l'histoire de l'art : seule la répartition reçue sert au lecteur.
 - Les dix canons d'Eusèbe, l'histoire des synopses : l'outil suffit, son histoire est affaire d'érudition.
 - L'histoire de la théorie des deux sources (Lachmann, Holtzmann, Streeter), le schéma de Boismard, les expressions doubles, les couches de Q en détail : débats de spécialistes.
-- Le classement des formes de Dibelius et de Bultmann, Heidegger en détail, les troisième quête et ses auteurs : histoire de la recherche.
+- Le classement des formes de Dibelius et de Bultmann, Heidegger en détail, la troisième quête et ses auteurs : histoire de la recherche.
 - La crise romaine de 1960-1962 et le détail des réponses de 1911 : histoire de l'exégèse ; le sens et l'autorité des réponses sont dits.
 - Les grands papyrus et codex un à un, la barque du lac, Caïphe, la maison de Capharnaüm, le puits de Jacob : exemples en plus d'un point déjà montré.

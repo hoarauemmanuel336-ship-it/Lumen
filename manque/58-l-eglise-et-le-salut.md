@@ -54,3 +54,14 @@
 - Le St. Benedict Center jour par jour, Still River, le Denzinger : histoire détaillée.
 - Le débat ancien sur la foi explicite au Christ : résumé dans le tableau des degrés.
 - Les cinq récits de l'envoi, Redemptoris missio chapitre par chapitre, l'évangélisation entre chrétiens : détail.
+
+## Relecture
+Lue en entier, citations comparées aux cours une à une, corrections du cours 58 vérifiées (aucune erreur revenue).
+Corrigé :
+- Leçon 2, exercice « Dieu a-t-il échoué ? » : ce que l'Église a condamné est l'idée que Dieu ne veut sauver que ses élus et que le Christ n'est mort que pour eux (cours 3.1) ; « des élus choisis d'avance » visait trop large.
+- Leçon 3 : la part des juifs au salut est dite comme une possibilité (« peuvent avoir part », cours 2.7).
+- Leçon 3 : le « baptême de désir » et le « baptême du sang » sont nommés et expliqués (cours 1.3, 2.4), avec un mot clé ; le lecteur entendra ces mots partout.
+- Leçon 3, exercice sur le judaïsme : il demande maintenant ce que veut dire « ordonné au peuple de Dieu », comme l'annonce le « Je sais ».
+- Leçon 7 : la question de Paul VI est rendue selon Evangelii nuntiandi 80 (« pouvons-nous être sauvés »), et sa référence donnée.
+- Leçon 1 : la frise réunit des conciles et des papes ; la phrase qui l'ouvre le dit.
+À trancher : les limbes, dont les lecteurs entendront parler, ne sont pas dans les cours 58 ; rien n'a été ajouté de mémoire.

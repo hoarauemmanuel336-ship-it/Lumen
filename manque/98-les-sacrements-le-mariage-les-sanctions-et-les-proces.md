@@ -27,3 +27,14 @@ L'initiation passe de six à onze leçons.
 - Procès documentaire, calendrier du procès plus bref, composition des tribunaux romains : même raison.
 - Enregistrement des confessions, simulation de sacrements : délits voisins de ceux qui sont expliqués.
 - Histoire du droit et des Codes : matière d'une autre paire du thème.
+
+## Relecture
+Corrigé (sens d'abord) :
+- L9 : « au moindre doute, la peine ne tombe pas » était faux (le droit présume la responsabilité, c. 1321 §4) : c'est une circonstance réelle, comme la peur ou l'ignorance sans faute, qui écarte la peine.
+- L6 : la lecture d'Amoris laetitia approuvée par le pape (critères d'évêques argentins, magistère authentique) et sa limite (pas d'accès sans restriction) manquaient (74/05) ; l'époux qui demande la séparation pour adultère ne doit pas en avoir commis un lui-même (c. 1152) ; Familiaris consortio, mot clé sans être nommée dans la leçon, l'est maintenant ; Amoris laetitia ajoutée aux mots clés.
+- L3 : âge de la confirmation (phrase cassée) ; cendres, avec la permission exceptionnelle et la précision de 2023 ; âges du jeûne et de l'abstinence ; registre ; viatique.
+- L4 : ce qu'il faut savoir du mariage pour consentir (c. 1096), erreur sur le mariage lui-même (c. 1099).
+- L5 : mariage avec un orthodoxe. L7 : nullité refusée ou rouverte (c. 1643), nom de la régularisation dans la racine. L10 : victime adulte sous emprise, fin du secret pontifical sur les abus. L11 : for interne.
+- Exercices : deux nouveaux (L3 sur la messe, L4 sur l'erreur, le dol et la crainte), quatre complétés (L3 crémation, L5 promesses, L8 qui peut être puni, L9 peine sans juge) ; renvois des « Je sais » et du bilan corrigés.
+Aucune des erreurs de corrections-par-cours/98 et 74 n'est revenue.
+À trancher : Écône 2026, le titre exact de l'excommunication du co-consécrateur (cours 13/7 et Vatican News diffèrent, voir erreurs-98) ; l'initiation dit seulement que les six l'ont encourue, ce qui est juste dans les deux cas.

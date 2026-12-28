@@ -26,3 +26,6 @@ Tout vient du cours 18/04, sauf mention. Entre parenthèses, la leçon du cours.
 - La finale brève, le codex de Washington, la réponse de 1912 : il suffit de savoir ce que l'Église reçoit.
 - La légende de Longin, l'hypothèse d'une lecture dans la nuit de Pâques.
 - Marc 9:42-50 et 10:1-31 (scandale, mariage, homme riche) : le cours sur Marc ne les traite pas.
+
+## Fait
+De 4 à 10 leçons. Neuves : 2, 8 ; presque neuves : 4, 5, 7, 10. Relue en entier après l'assemblage, corrections de détail posées. Aucune erreur de fond trouvée dans le cours.

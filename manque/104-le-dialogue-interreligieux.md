@@ -25,3 +25,15 @@ Cinq leçons pour huit cours : le cours 7 entier est absent, les cours 9 et 10 t
 - Clément d'Alexandrie et Eusèbe dans leurs œuvres, les quatre familles que vise Dominus Iesus, le débat de 1997 dans son détail, Hick en détail : débats de théologiens ; leur résultat est dit.
 - L'histoire du confucianisme, Zhuangzi, les mythes shintô, la Khalsa, les deux branches jaïnes, les sources du Nouvel Âge : érudition.
 - Les douze principes de 2011, Assise 2002 et 2016 : résumés par la règle qu'ils portent.
+
+## Relecture
+Lue en entier, comparée aux cours 1 à 4, 6, 7, 9 et 10, au plan, au diagramme et à `corrections-par-cours/104.txt` (aucune erreur revenue). Toutes les citations de textes de l'Église retrouvées mot pour mot dans les cours.
+Corrigé :
+- Leçon 2 : la lettre de 1949 dit aussi ce qui sauve, le désir implicite animé par la foi et la charité ; une ligne « jugement de prudence » au tableau des degrés d'autorité, comme au diagramme.
+- Leçon 3 : le sens de « perfides » ; la théologie de la substitution, mot clé jamais nommé dans la leçon ; Léon XIV sur l'antisémitisme (2025).
+- Leçon 4 : qui guide les chiites, Husayn petit-fils de Mahomet ; l'exercice sur l'attentat citait le document d'Abou Dhabi à peu près, il le cite exactement.
+- Leçon 7 : le Ciel et le quatrième commandement expliqués ; « sur les rapports qu'elle avait reçus » retiré pour 1715 (les cours le disent de 1645 et 1656).
+- Leçon 8 : le Nouvel Âge n'est pas une secte.
+- Leçon 9 : « plus de deux ans » de négociations ; les rencontres après 2011 et Léon XIV au Colisée ; « le Christ est mort pour lui ».
+- Bilan : la leçon 8 ne sert pas à la question du salut, retirée de `lecons`.
+À trancher : rien sur le fond. Le document d'Abou Dhabi est présenté deux fois (leçons 4 et 10), pour deux points différents : laissé.

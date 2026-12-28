@@ -19,3 +19,15 @@
 - Le Conseil pontifical de 2010, le synode de 2012, la réforme de la Curie de 2022 : histoire des institutions.
 - Augustin de Cantorbéry, Théophane Vénard, André Kim : six portraits suffisent à la porte d'entrée ; Corée, Ouganda et Comboni étaient déjà présents en cartes.
 - Les quatre principes d'Evangelii gaudium ne sont donnés qu'en une ligne chacun, et la procédure d'adaptation de la liturgie n'est pas décrite.
+
+## Relecture
+Toutes les citations, dates et chiffres des ajouts ont été comparés aux dix cours ; la correction de l'esclavage (Magnifica humanitas 176) est bien en place.
+Corrigé :
+- Leçon 3, une condition manquait : ce que l'Église enseigne de celui qui a entendu l'Évangile (Marc 16:16, Catéchisme 1257, le baptême nécessaire pour qui a pu le demander). Ajouté, avec L'essentiel et un cas dans l'exercice 1. L'avertissement de Lumen gentium 16 est aussi rappelé.
+- Leçon 2 : « la parole de Dieu grandissait » était entre guillemets sans référence et donnée comme répétée telle quelle ; c'est Actes 12:24. Corneille, l'entrée des premiers païens, manquait au récit : ajouté (texte, L'essentiel, exercice 1).
+- Leçon 10 : le pape oppose à la mondanité spirituelle « ne nous laissons pas voler l'Évangile », et non la communauté (n. 92 et 97).
+- Leçon 1 : l'élection d'Israël demeure (Romains 11:29) ; la phrase de Paul VI sur l'identité de l'Église.
+- Leçon 6 : la rupture entre l'Évangile et la culture dans les pays chrétiens (Evangelii nuntiandi 20).
+- Leçon 12 : Marie, absente de toute l'initiation, Étoile de l'évangélisation.
+- Leçon 9 : le « Je sais » de l'objectif 4 repris en entier.
+Reste à trancher : rien.
