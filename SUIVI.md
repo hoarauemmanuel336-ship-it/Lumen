@@ -106,3 +106,4 @@ posé : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
 posé : 47-les-debuts-et-le-royaume
 posé : 47-les-paraboles-et-les-miracles
 posé : 47-les-disciples-et-la-montee-vers-jerusalem
+posé : 48-la-passion
