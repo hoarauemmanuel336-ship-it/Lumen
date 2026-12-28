@@ -42,3 +42,16 @@ Six leçons deviennent quatorze. L'autorité en a trois (l'Écriture seule, la P
 
 ## Relecture
 Initiation relue en entier, puis cinq retouches de détail après cette relecture, réassemblées et contrôlées à leur place. Corrigé en route : la phrase de Luther de 1521 rendue mot pour mot (leçon 5) ; la raison donnée par saint Jérôme pour Judith (leçon 3) ; 1 Corinthiens 10 et 11 placés avant Ignace et Trente (leçon 8) ; une comparaison qui ne venait pas des cours, supprimée (leçon 10). Aucune nouvelle erreur de fond relevée dans les cours.
+
+## Relecture (second agent)
+Lue en entier, comparée aux cours 105/06 à 105/09, au diagramme et au plan. Aucune des erreurs de `corrections-par-cours/105.txt` n'est revenue. Citations et chiffres vérifiés dans les cours.
+Corrigé ou ajouté :
+- Leçon 2, corrigé : « le verset précédent » (2 Timothée 3:14 n'est pas le verset d'avant) devient « les lignes qui précèdent ».
+- Leçon 7 : Jacques 5:16 (« les uns aux autres ») et 1 Timothée 3:2 (« mari d'une seule femme »), deux objections courantes des cours 06/7 et 06/17, absentes.
+- Leçon 9 : comment les saints connaissent nos demandes, l'Église ne l'a pas défini (nuance du cours).
+- Leçon 10 : la peine n'était dite que « purification » ; elle comprend aussi les suites à porter ou à réparer. Ajout de 2 Corinthiens 5:8 et du pouvoir de délier, d'où l'Église tient les indulgences.
+- Leçon 11 : le mot du concile, « subsiste », rendu et expliqué (Réponses de 2007, citées dans les cours sur l'Église).
+- Leçon 12 : l'exercice sur l'Esprit éprouve maintenant aussi ce que l'on dit des miracles, comme l'annonce l'objectif.
+- Leçon 13 : Apocalypse 3:10 donné dans son texte.
+- Bilan : l'Église reconnaît le baptême d'une assemblée quand il est donné avec de l'eau et au nom de la Trinité (condition perdue).
+À trancher : rien.
