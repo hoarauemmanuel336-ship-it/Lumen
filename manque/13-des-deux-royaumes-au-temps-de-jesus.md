@@ -31,3 +31,11 @@ L'initiation passe de neuf leçons à dix-huit : six cours (soixante-quinze leç
 - Les guerres de Syrie, la charte d'Antiochus III, l'Akra, Nicanor, Salomé Alexandra, les Parthes, les constructions d'Hérode : histoire détaillée.
 - Les sortes de sacrifices en tableau, les rites du grand prêtre, l'impôt du Temple, la date du recensement de Quirinius, le détail de l'office : matière du cours.
 - Bar Kokhba, les Dix-huit bénédictions, le « concile » de Jamnia : après l'époque étudiée.
+
+## Relecture
+- Corrections des cours (13) : aucune n'est revenue (Moriah et l'aveu de Saül sont hors de la période ; la date de Daniel reste nuancée en leçon 10 ; la majuscule d'« Alliance » est juste).
+- Leçon 15 : la réserve de Matthieu 19:9 (« sauf en cas d'union illégitime ») et ses deux lectures catholiques ajoutées ; sans elle, le lecteur pouvait croire que Jésus donne raison à Shammaï (cours 10, leçon 13).
+- Leçon 17 : pourquoi beaucoup n'ont pas reconnu le Messie dans un crucifié (cours 10, leçon 12).
+- Leçon 5 : la mort de Josias à Meguiddo, en 609 (cours 6, leçon 14).
+- Deux phrases exactes viennent d'autres thèmes que le 13 : l'antisémitisme déploré par *Nostra aetate* 4 (leçon 18) et le *Catéchisme*, n. 598 (leçon 12) ; vérifiées ailleurs dans les cours.
+- Rien à trancher.

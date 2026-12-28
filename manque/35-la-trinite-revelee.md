@@ -28,3 +28,11 @@ Un premier passage avait laissé ce relevé, sans que le texte des leçons ait �
 - Le procès du monde (Jean 16:8-11), l'homme spirituel, les charismes un à un, l'assurance du salut (Trente) : étrangers à la question du cours.
 - L'histoire du Comma (Érasme, décisions de 1897 et de 1927) : l'initiation en garde l'essentiel.
 - Le concile de Vaison, la Tradition apostolique et son attribution, Eusèbe et Matthieu 28:19 : histoire détaillée.
+
+## Relecture
+- Lue en entier, comparée au plan des six cours, au diagramme et aux six corrections de `corrections-par-cours/35.txt` (aucune erreur revenue) ; faits et citations vérifiés dans 35/01 à 35/06, 36/01 (Nicée) et 45/06 (Marc 13:32).
+- L10, « Pas même le Fils » : le texte laissait croire à une seule lecture ; les deux lectures des Pères (comme homme ; il ne le fait pas savoir) et le Catéchisme n. 474 sont maintenant distingués (45/06).
+- L14, exercice 2 : la doxologie de Polycarpe rendue comme au cours (« par Jésus Christ, avec lui et l'Esprit Saint »).
+- L8 : « Ses auditeurs » renvoyait à Augustin ; corrigé de l'annonciation redressé (appelé Fils de Dieu avant de naître).
+- Ajouts : la promesse de Joël 3:1 (L5, cours 5.1) ; Jean 16:13, « la vérité tout entière » (L12, cours 5.5) ; un exercice sur la prière des premiers chrétiens (L9), que rien ne vérifiait vraiment.
+- Rien à trancher.

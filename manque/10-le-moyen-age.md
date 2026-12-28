@@ -27,3 +27,6 @@ L'initiation tenait cinq cours en six leçons : des pans entiers du diagramme n'
 - Le Christ « quelque chose » et la charité chez le Lombard, Joachim de Flore, Gilbert de la Porrée : débats particuliers.
 - La querelle des voies ville par ville, Buridan, l'interdit de Louis XI ; le droit subjectif de Villey : histoire détaillée.
 - Les arguments de Bonaventure et de Philopon tirés de l'infini, au-delà des deux plus clairs.
+
+## Relecture à froid
+Lue en entier, de l'introduction au bilan, puis les passages retouchés relus dans leur contexte. Ajouté à cette relecture : la préexistence des âmes chez Némésius (leçon 2), Héloïse (leçon 5), un exercice sur ce que Thomas change chez ses maîtres (leçon 9), la distinction formelle (leçon 12), l'objection du sacrifice d'Abraham (leçon 14). Citations entre guillemets comparées par script aux cours : mot pour mot, aux incises près. Aucune erreur nouvelle trouvée dans les cours.

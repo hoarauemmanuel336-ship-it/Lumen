@@ -25,3 +25,18 @@ L'initiation tenait en six leçons cinq cours et cinquante-six leçons. Elle pas
 - Calculs sur les âges des patriarches, sens de Shaddaï, Exode 6:3 et les traditions du Pentateuque, histoire deutéronomiste, amphictyonie, récit de la succession : débats de savants.
 - Étapes du désert (Mara, Élim, Sîn, Refidim), candidats pour le Sinaï, identification de Pitom : détail.
 - Petits juges, carte précise des tribus, cinq villes philistines, Goliath et Elhanân, Ein-Dor, officiers de David et de Salomon, commerce, mobilier de bronze, mines d'Édom, Shishaq : détail.
+
+## Relecture
+Initiation lue en entier, avec le diagramme, le plan et les corrections du thème 13 : aucune des anciennes erreurs n'est revenue (pays de Moriah, aveu de Saül, « alliance » entre hommes sans majuscule). Citations comparées aux cours : exactes. L'interdit, Moriah, l'ancienne Alliance, la promesse à David et « cela venait du Seigneur » : justes, laissés tels quels.
+
+Corrigé
+- L12 : « Jérusalem, que les tribus n'ont jamais pu enlever aux Jébuséens » contredisait Juges 1:8 (Juda prend et brûle la ville) ; on dit « d'où les tribus n'ont pas pu chasser les Jébuséens » (05, l. 5). « Facile à défendre », supposé par un corrigé, est maintenant enseigné. La mort de l'enfant de Bethsabée était tue, et « un autre fils » ne se comprenait pas (05, l. 8).
+- L14 : le « mois sur trois » valait pour les hommes envoyés au Liban, et non pour les tailleurs de pierre (05, l. 9).
+- L15 : « aucun texte ancien hors de la Bible ne nomme Salomon » devient « aucun texte de son époque » (Josèphe le nomme ; la même phrase est à reprendre dans le cours 13/05, voir `clair/…erreurs.md`).
+- L3 : « les deux apôtres » devient « Paul et Jacques ».
+
+Ajouté
+- L2 : le désaccord de la pierre de Tel Dan et de la Bible sur la mort de deux rois (01, l. 5) : l'objectif annonçait que les voisins « contredisent » parfois la Bible, sans exemple net ; exercice 3 complété. L'exagération de Mésha, supposée par le corrigé 1.
+- L13 : Bethléem et le bon pasteur (05, l. 4 ; diagramme).
+
+À trancher : rien sur le fond. Melchisédech n'est pas nommé : les cours 13/01 à 13/05 n'en parlent pas. Le témoignage de Josèphe sur Jésus revient à la seconde initiation du thème.

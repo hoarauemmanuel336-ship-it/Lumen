@@ -52,3 +52,12 @@ Fait le 28 décembre 2026. Deux cours (Genèse 1-11, dix-sept leçons ; Genèse 
 - La guerre des quatre rois, Nuzi, les donations royales, les troupeaux de Laban, Dina, les idoles de Rachel, les filles de Lot, Onân : épisodes ou parallèles secondaires pour une porte d'entrée.
 - Les noms de Dieu chez les patriarches, le conte des deux frères, les tribus une à une de Genèse 49 : érudition.
 - Les figures lues par les Pères une à une (noces d'Isaac, mains croisées, ânon de Juda) : quelques-unes suffisent à montrer la manière.
+
+## Relecture (28 décembre 2026)
+Lue en entier, avec le diagramme et l'essentiel des trente-cinq leçons du plan ; points de `.relire.txt` et citations des leçons contrôlés dans les cours. `corrections-par-cours/14.txt` ne touche pas la Genèse : aucune erreur revenue. Aucune faute de doctrine.
+Corrigé :
+- L. 6, corrigé « Répondre à un ami » : « Pie XII refusait l'idée de plusieurs premiers couples » durcissait le texte ; il demande de ne pas l'adopter, faute de voir comment l'accorder avec le péché originel.
+- L. 9 : la femme présentée comme une sœur, scène racontée trois fois dans le livre (le lecteur la retrouvera).
+- L. 12 : Isaac n'avait rien à lui ; un paragraphe sur le chapitre 26 (cours 3, l. 10).
+- L. 14 : soixante-quinze personnes selon la Bible grecque, soixante-dix en hébreu ; Romains 8:28, que l'on cite souvent aux personnes éprouvées, bien lu (cours 3, l. 15).
+À trancher : rien.

@@ -30,3 +30,15 @@
 
 ## Fait
 Les quinze leçons sont dans le texte, avec l'introduction et le bilan. Ajouté en plus de la liste : l'encyclique de Paul VI sur le dialogue (leçon 11) et l'avertissement d'Ad gentes 7 (leçon 6).
+
+## Relecture
+
+Lu en entier, puis comparé aux cours 33/06 à 33/11, au diagramme et au plan. Aucune erreur de `corrections-par-cours/33.txt` n'est revenue.
+
+Corrigé :
+- Leçon 1, Teilhard : le texte semblait prêter à l'avertissement de 1962 les trois difficultés que des théologiens relèvent, admirateurs compris (33/06, leçon 10). Elles leur sont rendues.
+- Leçon 13, abus : ajout du chiffre de 330 000, avec les laïcs des institutions de l'Église, à côté des 216 000 (33/10, leçon 11). La phrase sur la nature des chiffres est accordée.
+- Leçon 10, 2009 : pourquoi la levée des excommunications a été mal comprise (l'entretien de Richard Williamson) et la lettre du pape aux évêques (33/09, leçon 10 ; 33/10, leçon 9).
+- Leçon 9 : à côté de l'aveu des manières d'agir contraires à l'Évangile, le concile affirme que l'Église a toujours enseigné que personne ne doit être contraint à croire (33/08, leçon 10).
+
+À trancher : leçon 13, la phrase qui dit de signaler un enfant en danger « à la justice et au diocèse » n'est pas mot pour mot dans les cours. Je l'ai gardée.

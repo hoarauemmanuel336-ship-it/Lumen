@@ -22,3 +22,11 @@ Bilan : deux exercices de plus. Introduction accordée.
 - Loisy et Tyrrell, le manichéisme, le bahaïsme, les propositions de 1907 (cours 6).
 - Les normes de 1978 et l'histoire des jugements sur Medjugorje, le débat sur la situation du voyant lui-même (cours 7).
 - Les votes, les noms des cardinaux, les amendements de 1965, les articles un à un, la thèse de Geiselmann (cours 8).
+
+## Relecture
+Corrigé :
+- Leçon 8 : l'autorité de Dei Verbum là où il ne définit pas redevient « une adhésion religieuse de l'intelligence et de la volonté », le terme de l'Église, expliqué (cours 8, l. 1) ; « sincère » l'affaiblissait.
+- Leçon 8 : après « pas de la seule Écriture », on dit que le concile a laissé ouverte la question de vérités qui ne seraient que dans la Tradition (cours 8, l. 5).
+- Leçon 6 : la mort de saint Jean vers l'an 100 est donnée « selon la tradition ancienne » (cours 6, l. 1).
+- Leçon 7 : l'exemple de Jonas n'est plus prêté au commentaire de 2000, et l'appel à la pénitence lui est rendu (cours 7, l. 5).
+Vérifié sans rien changer : règles de 2024 et tableau des six conclusions, Medjugorje, votes de 1962 et 1965, citations de Gaudium et spes, de Jean de la Croix et de Pascal ; erreurs du fichier de corrections (Loi, consubstantiel) absentes. Rien à trancher.

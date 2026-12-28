@@ -31,3 +31,12 @@ L'initiation passe de huit leçons à dix-sept : sept livres de la Bible (six co
 
 ## Relecture
 - Relue à froid en entier ; quatre phrases corrigées ensuite (leçons 2, 5 et 17), puis réassemblée et ces phrases revérifiées. Aucune des erreurs de `corrections-par-cours/15.txt` n'est reprise, et aucune nouvelle erreur de fond n'a été relevée dans les cours.
+
+## Seconde relecture (par un autre agent)
+- Lue en entier, comparée au diagramme, au plan des six cours (essentiels et points d'attention), aux erreurs de `corrections-par-cours/15.txt` (aucune n'est revenue) et, pour les dates et les faits, à 15/08 à 15/13.
+- L1, corrigé 3 : « soixante-dix ans d'épreuve » donnait à l'exil une durée qu'il n'a pas eue (cinquante ans selon l'introduction) ; écrit « le peuple sort de l'exil ».
+- L7 : l'allusion à Siméon n'était pas expliquée ; elle l'est, avec la réserve du cours sur sa violence (15/10).
+- L10 : le texte grec attribue au Seigneur l'insomnie du roi, et c'est Mardochée qui dit « Tout cela vient de Dieu » (15/11).
+- L14 : la mère des sept frères meurt la dernière, ce que l'on ne disait pas (15/13).
+- L15 : « cette peine » arrivait sans avoir été annoncée, remplacée par « cette purification » ; Nicanor n'est plus présenté comme un inconnu (il paraît dès la leçon 12).
+- Rien à trancher.

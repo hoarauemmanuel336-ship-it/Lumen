@@ -25,3 +25,13 @@ La paire couvre les cinq cours du thème (cinquante-quatre leçons) et tenait en
 - Le décret de 1946, la décision romaine de 1999 : cas rares.
 - L'anglicanisme, Bucer, Melanchthon ; le jansénisme et les huit normes de 1910 ; la communion solennelle en France : histoire détaillée.
 - La distinction des sacrements « des morts » et « des vivants », l'habitus : vocabulaire d'école, l'idée est donnée sans le mot.
+
+## Relecture
+Corrigé :
+- Leçon 10 : l'enfant autiste qui ne parle pas était rangé d'office parmi ceux qui n'ont pas l'usage de la raison ; on distingue maintenant celui que l'on prépare à sa mesure (cours 4, l. 5).
+- Leçon 9 : ajout du canon de Trente (l'évêque seul ministre ordinaire) et de la raison du mot « originaire » choisi par Vatican II, sans quoi le prêtre « ministre ordinaire » en Orient paraissait contredire le concile (cours 4, l. 1).
+- Leçon 8 : ajout du sacerdoce commun, que le caractère perfectionne, et de sa différence avec celui des prêtres ; mot clé (cours 3, l. 7 et 10).
+- Leçon 4 : les prêtres étendent la main vers la fin de la prière du chrême, et non pendant toute la prière (cours 2, l. 2).
+- Leçon 3 : mot de Tertullien rendu comme au cours (« l'esprit », non « l'âme »).
+- Leçon 1 : « sacrement » et « grâce » définis, pour qui découvre.
+Erreur du fichier de corrections (Élisée) : absente de l'initiation. Rien à trancher.

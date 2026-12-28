@@ -1,0 +1,1 @@
+- Cours 13/05, l. 963 : « aucun texte extérieur à la Bible ne nomme Salomon ». Trop large : Flavius Josèphe raconte l'histoire d'Israël depuis la création et ses dix premiers livres paraphrasent la Bible, dit le cours 13/01, leçon 8. Juste : « aucun texte de son époque, hors de la Bible, ne nomme Salomon ». Corrigé dans l'initiation (leçon 15).

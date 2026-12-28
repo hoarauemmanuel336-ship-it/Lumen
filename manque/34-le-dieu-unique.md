@@ -34,3 +34,19 @@ Six leçons pour dix cours (plus de 130 leçons) : chaque leçon portait un cour
 
 ## État
 Fait le 28 décembre 2026 : quatorze leçons, bilan de six exercices.
+
+## Relecture
+Relu en entier (source, diagramme, corrections du thème 34, version mise en ligne) ; les ajouts sont comparés aux leçons des cours par recherche ciblée, les dix cours n'ont pas été relus d'un bout à l'autre. Aucune des erreurs corrigées dans les cours n'est revenue. Toutes les citations d'auteurs, de conciles et du Catéchisme se retrouvent mot pour mot dans les cours.
+
+Corrigé :
+- Leçon 7 : « le verset d'avant » (Isaïe 55:7 cité avec 55:9) devient « deux versets plus haut » ; limite de l'image de la vitre rétablie (la grâce donne une capacité nouvelle, cours 10).
+- Leçon 10 : Ockham disait que Dieu agit de fait selon l'ordre établi (justice envers l'auteur) ; le pardon est plus grand que la création par ce qu'il produit, la création le reste par la manière d'agir ; permettre suppose que l'on pourrait empêcher.
+- Leçon 11 : « la tente où l'on prie » devient la tente sacrée où Dieu demeure.
+- Leçon 3 : pourquoi ôter ses sandales (« saint » veut dire mis à part), que l'exercice demandait.
+- Leçon 8 : le fatalisme, mot clé et mot d'exercice, n'était pas présenté dans la leçon. Leçon 9 : « prédestiner » expliqué.
+
+Ajouté :
+- Leçon 1 : « Faisons l'homme à notre image ». Leçon 2 : la question de Jésus sur le fils de David (Marc 12:37). Leçon 7 : la providence. Leçon 9 : le meurtre du Fils et la rédemption (n. 312). Leçon 10 : le miracle.
+- Exercices complétés pour éprouver tout leur objectif : leçon 2 (Jésus et le Shema), leçon 6 (simple et parfait), leçon 12 (parole sûre), leçon 14 (la miséricorde au commencement de tout).
+
+À trancher : rien sur le fond. Le sous-titre porte encore « en abrégé ».

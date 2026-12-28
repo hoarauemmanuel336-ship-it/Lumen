@@ -31,7 +31,7 @@ La paire couvre les dix cours du thème (cent dix-sept leçons) et tenait en cin
 - Corpus mysticum : l'histoire du mot ; un exemple de détail pour qui veut aller plus loin.
 
 ## Relecture (28 décembre 2026)
-Lue en entier, avec le diagramme et l'essentiel de chacune des cent dix-sept leçons du plan. Toutes les citations comparées par un outil au texte des cours : aucune ne s'en écarte. Points signalés dans `.relire.txt` vérifiés dans les cours : justes. Aucun fichier de corrections pour le thème 70 ; celui du 74 (divorcés remariés) : la condition perdue par le cours est bien dans l'initiation. Aucune faute de doctrine.
+Lue en entier, avec le diagramme et l'essentiel de chacune des cent dix-sept leçons du plan. Les citations des leçons (hors exercices) comparées par un outil au texte des cours : aucune ne s'en écarte. Points signalés dans `.relire.txt` vérifiés dans les cours : justes. Aucun fichier de corrections pour le thème 70 ; celui du 74 (divorcés remariés) : la condition perdue par le cours est bien dans l'initiation. Aucune faute de doctrine.
 Corrigé, leçon 10 :
 - « quelques minutes environ », durée de la présence du Christ après la communion : aucun cours ne le dit, retiré (reste « tant que demeurent les apparences du pain »).
 - Deux communions par jour au plus : l'exception du viatique, dans le cours, manquait.

@@ -27,3 +27,15 @@ Introduction et bilan refaits, renvois et numéros des leçons décalées corrig
 ## Relecture
 Dix leçons au lieu de sept. Relue en entier après le dernier assemblage important ; corrigé surtout des renvois de pronoms, l'épisode de Leipzig (Luther est rapproché de Jean Hus, et c'est lui qui conclut qu'un concile peut se tromper) et la place du Latran de 1215 avant la Fête-Dieu de 1264. La réponse à la question d'ouverture du Magistère (« le pape pourrait-il changer un article du Credo ? ») n'était que dans un corrigé : elle est maintenant dans la leçon. Les notes de Newman sont passées de la leçon 7 à la leçon 8, qui leur est consacrée.
 Aucune erreur de fond trouvée dans les cours lus pour ces ajouts.
+
+## Relecture par un second lecteur
+
+Lu en entier, puis comparé au diagramme, au plan et, pour les faits, les dates et les citations, aux cours 02/01 à 02/08. Aucune erreur de `corrections-par-cours/02.txt` n'est revenue : le Fils est bien « de même substance » que le Père.
+
+Corrigé :
+- Leçon 10 : la phrase laissait croire que Luther avait mis quatre livres à la fin en plus de la lettre de Jacques. Jacques est l'un des quatre, avec Hébreux, Jude et l'Apocalypse (02/08, leçon 4).
+- Leçon 7 : « Au même siècle » suivait le concile de Trente et semblait placer sainte Julienne au seizième siècle. Il est écrit « Au treizième siècle encore ».
+- Leçon 4 : les trois exemples de l'ouverture (messe de minuit, poisson du vendredi, présence réelle) n'étaient jamais classés ; ils le sont (02/02, leçon 1). Ajout de la limite posée à l'Église elle-même en matière de liturgie (Catéchisme 1125 ; 02/01, leçon 11).
+- Leçon 8 : la question d'ouverture, le chêne et le gland, reçoit sa réponse, avec la conclusion de Newman (02/06, leçon 7).
+
+Rien à trancher.

@@ -38,3 +38,8 @@ Six leçons deviennent treize : les premiers philosophes en deux, Platon en troi
 - Plutarque, Alcinoos, Atticus, Numénius : seconds exemples.
 - Les interdictions de Paris dans leur détail et la synthèse thomiste : paire du Moyen Âge.
 - Philon, les Cappadociens, Némésius, Boèce, Philopon : paire du Moyen Âge.
+
+## Relecture
+Relue en entier après assemblage. Aucune des erreurs de `corrections-par-cours/10.txt` n'est reprise (Confessions VII, juste milieu entre deux vices, Clément).
+Corrigé : le train de la leçon 6 est donné comme une image d'aujourd'hui ; la réponse des stoïciens à l'objection du malade est rétablie (08/05) ; l'Un ne « choisit » pas, au lieu de « ne veut pas ».
+À trancher : le titre du cours dit « de Socrate à Plotin » alors que deux leçons précèdent Socrate ; gardé tel quel.
