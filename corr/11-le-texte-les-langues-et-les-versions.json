@@ -252,6 +252,69 @@
   "gravite": "léger"
  },
  {
+  "cible": "abrege",
+  "ou": "leçon 3, Érasme",
+  "avant": "En 1516, le savant Érasme publie le premier Nouveau Testament grec imprimé et mis en vente. Il l'a établi en hâte, sur quelques manuscrits tardifs. Ce « texte reçu »",
+  "apres": "En 1516, le savant Érasme publie, d'après quelques manuscrits tardifs, le premier Nouveau Testament grec mis en vente. Ce « texte reçu »",
+  "raison": "Coupe. Raccourci sans perte.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, les Hexaples",
+  "avant": "<p>Au IIe siècle, des Juifs firent d'autres traductions grecques, plus proches de l'hébreu. Au IIIe, le savant chrétien Origène disposa côte à côte, en six colonnes, le texte hébreu, la Septante et ces nouvelles versions. Dans cet ouvrage, les Hexaples, on voyait d'un coup d'œil où la Septante s'écartait de l'hébreu.</p>\n",
+  "apres": "",
+  "raison": "Coupe. Histoire savante, hors des objectifs et des exercices ; le diagramme lui donne une grande figure.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés, Hexaples",
+  "avant": "<mot terme=\"Hexaples\">Œuvre d'Origène, au IIIe siècle, qui plaçait côte à côte, en six colonnes, le texte hébreu et des versions grecques de l'Ancien Testament.</mot>\n",
+  "apres": "",
+  "raison": "Coupe. Va avec la coupe précédente : à poser ou à laisser ensemble.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, la Vulgate et l'Occident",
+  "avant": " Nos chapitres viennent aussi d'elle : on les a fixés à Paris, au XIIIe siècle ; les versets ont été numérotés au XVIe.",
+  "apres": "",
+  "raison": "Coupe. Détail d'érudition.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, l'imprimerie",
+  "avant": "Vers 1455, à Mayence, Gutenberg imprime une Vulgate, le premier grand livre imprimé en Occident. Des Bibles en allemand et en italien, puis un Nouveau Testament en français, sortent des presses bien avant la Réforme.",
+  "apres": "Vers 1455, Gutenberg imprime une Vulgate. Des Bibles en allemand et en italien, puis un Nouveau Testament en français, suivent bien avant la Réforme.",
+  "raison": "Coupe. Raccourci sans perte.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Ce qui a été interdit, 1er paragraphe",
+  "avant": "rigoureuse en Italie et en Espagne, sans force de loi en France",
+  "apres": "rigoureuse en Espagne et en Italie, où les Bibles en langue du peuple disparurent presque des librairies, sans force de loi en France",
+  "raison": "Recueille le fait que portait l'encadré coupé juste après : à poser avec lui.",
+  "source": "CONSIGNE.md ; 10.txt, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, encadré « Corriger une idée fausse »",
+  "avant": "<attention><p>Corriger une idée fausse n'oblige pas à soutenir l'idée contraire. Il y a eu de vraies restrictions, et pendant deux siècles une règle de l'Église entière. En Italie, les Bibles en langue du peuple disparurent presque des librairies.</p></attention>\n",
+  "apres": "",
+  "raison": "Coupe. L'encadré répète le paragraphe ; la règle de l'Église entière reste dite dans les repères, le paragraphe et le corrigé 1.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
   "cible": "cours:11",
   "ou": "cours 7, leçon 9, texte et L'essentiel",
   "avant": "Aucun texte de l’Antiquité n’est attesté par autant de témoins, ni par des témoins aussi proches de sa composition.",

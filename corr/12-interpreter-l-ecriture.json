@@ -261,6 +261,69 @@
   "gravite": "léger"
  },
  {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un texte peut-il dire davantage ? »",
+  "avant": "<p>Un même passage peut avoir plusieurs sens vrais, dit saint Augustin, évêque en Afrique du Nord autour de l'an 400 : Dieu, auteur de l'Écriture, peut les avoir voulus tous. Il y met des conditions. Le texte doit permettre ce sens, et le reste de la Bible le confirmer.</p>\n<p>D'autres textes s'éclairent après coup.",
+  "apres": "<p>Certains textes s'éclairent après coup.",
+  "raison": "Coupe. La pluralité des sens littéraux est une question voisine, débattue entre savants, que ni l'objectif ni l'exercice n'éprouvent ; elle détourne du sens plénier.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel, 4e point",
+  "avant": "<li>Un même passage peut avoir plusieurs sens vrais, si le texte les permet et si l'Écriture les confirme.</li>\n",
+  "apres": "",
+  "raison": "Va avec la coupe précédente.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « L'empreinte et la réalité »",
+  "avant": "une formule de saint Augustin :",
+  "apres": "une formule de saint Augustin, évêque en Afrique du Nord autour de l'an 400 :",
+  "raison": "À poser seulement avec la coupe de la leçon 2 : la présentation d'Augustin passe à son emploi suivant dans une leçon.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Deux manières de se tromper »",
+  "avant": "<p>La première erreur colle aux mots, la seconde s'en éloigne. Elles séparent ce que Dieu a uni, la lettre et le sens.</p>\n",
+  "apres": "",
+  "raison": "Coupe. Le tableau qui suit dit exactement cela.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Étudier un texte dans son histoire »",
+  "avant": "et non une source que l'on reconstitue. La plupart des savants pensent, par exemple, que les derniers versets de Marc ne sont pas de sa main. Ils n'en sont pas moins Écriture sainte : qui les a écrits est une question d'histoire, et leur place dans la Bible une question de foi, à laquelle l'Église a répondu.</p>",
+  "apres": "et non une source que l'on reconstitue.</p>",
+  "raison": "Coupe. Second exemple : le principe tient en une phrase, et la finale de Marc a sa place dans l'abrégé de cet Évangile.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Ce qu'elle apporte, ce qui lui manque »",
+  "avant": "Peut-on commander d'aimer ? On a retrouvé des traités",
+  "apres": "On a retrouvé des traités",
+  "raison": "Coupe. Question de liaison.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, même paragraphe",
+  "avant": "Le Deutéronome parle cette langue. Aimer Dieu, c'est s'attacher",
+  "apres": "Dans cette langue, aimer Dieu, c'est s'attacher",
+  "raison": "Coupe.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
   "cible": "cours:12",
   "ou": "07, leçon 8",
   "avant": "cette Alliance écarte deux dérives",
