@@ -136,3 +136,4 @@ posé : 72-l-onction-des-malades
 ENVOI (mise en garde d'Emmanuel, 28 déc.) : un audio avait déjà pris la place d'un diagramme du même nom. Les abrégés portent le nom des diagrammes : vérifier avant/après l'envoi que chaque espèce va dans son dossier et que rien ne disparaît.
 FINI : 64-la-messe
 posé : 65-la-semaine-sainte-et-le-triduum-pascal
+posé : 71-la-penitence
