@@ -26,3 +26,12 @@ Laissé aux cours :
 - les trois espèces d'infidélité chez saint Thomas, les trois apostasies, les canons : détail du traité, et vocabulaire qui demande un long commentaire ;
 - la vie de Péguy, l'histoire de l'ancre dans l'art, les pièces du dossier sur les vertus des païens (Julien d'Éclane, Regulus) : histoire détaillée ;
 - les béatitudes jointes à chaque don, la rixe, l'amour des anges et des créatures sans raison : cas secondaires.
+
+## Relecture
+Corrigé
+- « péché grave » → « péché mortel » pour ce qui fait perdre la charité (L2, ouverture de L8, bilan) : la même erreur que celle corrigée dans le thème 52, revenue ici. Le mot est expliqué dès L2.
+- L2 : l'ignorance, vice opposé au don de science, que le diagramme montre et que la leçon sautait (12.12). L3 : l'indifférence, entre le refus et l'ignorance sans faute (12.8, attention).
+- L8 : la haine n'était éprouvée par aucun exercice ; le père qui crie à Dieu (14.11) entre dans « Nommer juste ». L10 : l'exercice « Peser » ne vérifiait pas à qui s'adresse la perfection ; il le fait (15.9).
+- Présentés à leur première mention : le concile de Trente, Vatican II, saint Thomas d'Aquin.
+Vérifié sans rien changer : corrections-par-cours/82 (Trente et Baïus bien distingués en L9 ; miséricorde « la plus haute des vertus qui regardent le prochain » ; foi du Christ non traitée ; ferveur des actes non chiffrée) ; Judas (13.10).
+À trancher : rien.

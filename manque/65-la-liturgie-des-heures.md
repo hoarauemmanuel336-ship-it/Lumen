@@ -34,3 +34,14 @@
 - Le détail de la prière à Jérusalem, Cassien, la Règle du Maître : un seul témoin suffit à voir chaque forme.
 - Les canons sur l'obligation : le tableau dit le contenu.
 - Le tableau complet de la numérotation des psaumes : la règle « ajouter un » suffit pour commencer.
+
+## Relecture
+Corrigé :
+- Leçon 5 : « l'hymne de la Pâque, faite de psaumes » avait repris une erreur déjà corrigée dans le cours ; remis « très probablement faite de psaumes ».
+- Leçon 4 : chez saint Benoît, c'est le supérieur qui dit le Notre Père à voix haute, et chacun entend la demande de pardon (13.10) ; l'initiation le faisait dire par tous.
+- Leçon 2 : la naissance de Prime est rapportée à son témoin, Jean Cassien (12.4) ; le « sept fois » est lu par les chrétiens, et non par les seuls moines (12.2) ; la raison du retrait du bréviaire de Quiñones est dite (12.5).
+- Leçon 2 : les heures de la Passion selon Marc, que l'exercice 1 demandait sans que la leçon les ait enseignées (12.2). Leçon 3 : la lecture de la fête d'un saint, que le corrigé de l'exercice 4 employait (13.8).
+- Ajouté : l'office « destiné à devenir la prière de tout le Peuple de Dieu », Catéchisme 1175 (leçon 1, 12.11) ; pourquoi prier est un don, Romains 8:26 (leçon 4, 13.1) ; les psaumes accordés à l'heure, Psaume 63 (leçon 6, 13.12) ; l'antienne du cantique de l'Évangile, qui change (leçon 4, 13.9) ; ce qu'est le « verset » de l'heure médiane.
+- Bilan, exercice 2 : renvoie aussi aux leçons 3 et 6, dont il a besoin.
+
+À trancher : rien sur le fond. L'adresse aelf.org et « dire tous les soirs les psaumes du dimanche aux Complies » étaient là avant l'ajout ; les cours 12 et 13 n'en parlent pas.

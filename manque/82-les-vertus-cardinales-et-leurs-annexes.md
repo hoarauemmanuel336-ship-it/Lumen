@@ -23,3 +23,11 @@
 - Dîmes, adjuration, conditions du vœu (6.4) ; équité canonique (6.13) : cas particuliers.
 - Les douze degrés de saint Benoît (10.7), les quatre espèces d'orgueil (10.8), les sept filles de la vaine gloire (8.5) : listes.
 - Béatitudes et fruits rattachés à chaque don (4.12, 5.12, 7.11) : correspondances d'école.
+
+## Relecture
+Points signalés (enfant baptisé, faute grave, épikie, orgueil, force, tempérance), comparés aux cours : justes, sauf une précision.
+- Leçon 2 : « l'enfant reçoit les vertus » pouvait contredire la suite, où les vertus morales infuses ne sont pas définies. Le texte dit maintenant « la grâce, avec les vertus qui l'accompagnent, et d'abord la foi, l'espérance et la charité » (cours 2, leçons 3 et 5).
+Ajouts, leçon 9 : la gourmandise et la luxure, deux péchés dont tout le monde entend parler et que l'initiation ne nommait pas ; ce qu'est jeûner dans la discipline de l'Église (un seul repas complet) ; le tabac, les médicaments et la drogue (CEC 2290-2291) ; la pudicité, nommée au tableau de la leçon 2 sans être expliquée (cours 9, leçons 6 à 10). Un exercice nouveau, « Excès, faute ou maladie », vérifie l'objectif 3, que l'ancien n'éprouvait que pour la maladie.
+Mots expliqués : état de grâce, sacrement de pénitence.
+Corrections des cours (82.txt) : aucune erreur n'est revenue.
+À trancher : rien.

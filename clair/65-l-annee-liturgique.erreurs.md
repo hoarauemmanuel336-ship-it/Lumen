@@ -1,0 +1,1 @@
+- Cours 65/08 (l. 346, 389) : « Les Églises orthodoxes la calculent avec le calendrier julien » : presque toutes ; l'Église orthodoxe de Finlande suit la date occidentale. À nuancer dans le cours (à vérifier à la source avant).

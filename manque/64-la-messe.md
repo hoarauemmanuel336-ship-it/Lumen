@@ -23,3 +23,13 @@ Pourquoi « et avec votre esprit » ? Pourquoi pas d'« Amen » après le Notre 
 - Le Canon romain prière par prière et ses listes de saints (6.3 à 6.5), les prières pour la réconciliation et pour les enfants (6.9, 6.10), l'anaphore d'Addaï et Mari (6.12) : le tableau des quatre prières suffit à la porte d'entrée.
 - La bénédiction solennelle, la prière sur le peuple, la bénédiction de l'évêque (8.5 à 8.7) : cas particuliers.
 - Le calendrier de 1962 en détail (10.7), les textes d'application de 2021 à 2023, la levée des excommunications en 2009 et les suites des sacres de 2026 (10.9, 10.11) : une phrase ou un repère suffit.
+
+## Relecture
+Lue en entier avec le diagramme et le plan ; prières, versets, dates et citations comparés aux cours 64 (et 65, 70, 73, 31 pour ce qui en vient). L'erreur de `corrections-par-cours/64.txt` n'y figure pas. Corrigé :
+- Leçon 5 : les quatre fins du sacrifice (diagramme, cours 70/04), absentes, avec une question et une ligne de L'essentiel.
+- Leçon 6 : « discerner le corps » : la faute des Corinthiens était de laisser les pauvres avoir faim, et non l'inattention ; le corps se reconnaît aussi dans les frères (64/01).
+- Leçon 7 : sacerdoce des baptisés et des prêtres, différence « essentielle et non seulement de degré » (Lumen gentium 10) ; degré d'autorité sur l'ordination des femmes, jugement à tenir de manière définitive (73/04).
+- Leçon 8 : la raison de Luther, qui manquait (31/02), et la réponse de Trente.
+- Leçon 9 : les conditions de Traditionis custodes (groupes déjà formés, hors des églises paroissiales sauf dispense) ; la fin de la messe et le dernier Évangile dans le tableau.
+- Leçon 1 : les deux tables.
+À trancher : rien sur le fond. Le sous-titre finit encore par « en abrégé », comme partout.

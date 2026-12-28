@@ -25,3 +25,12 @@ La paire couvre huit cours (1 à 4 et 8 à 11) et tenait en six leçons : trois 
 - Le détail des rites de la Semaine sainte et de la Vigile : une autre paire y est consacrée.
 - La Théophanie en détail, les usages byzantins, coptes et slaves des couleurs : signalés d'une phrase.
 - La liste des dix fêtes d'obligation et les canons cités en entier : la règle et le cas de la France suffisent.
+
+## Relecture
+Corrigé
+- L6 : l'exercice sur la Pentecôte demandait de comparer le feu au Sinaï sans que la leçon l'ait dit ; Exode 19:18 ajouté (cours 8.10). La raison du Vendredi saint sans messe est dite dans la leçon, et non plus dans le seul corrigé.
+- L9 : l'exercice demandait pourquoi saint Jean est en blanc sans que la leçon le dise ; ajouté (cours 11.4). Le rouge des évangélistes manquait au tableau (11.1).
+- Mots expliqués à leur place : Angélus, Saint-Sacrement, rite romain, Église latine, dates de Vatican II.
+Vérifié sans rien changer : corrections-par-cours/65 (Élie « en marche », sans jeûne ; aucune des autres erreurs), 80 et 95 (vendredis en France, troubles de l'alimentation).
+À trancher
+- L1 (et cours 8.4) : « les Églises orthodoxes calculent encore Pâques avec l'ancien calendrier » est donné sans exception. L'Église orthodoxe de Finlande fait sans doute exception : à vérifier hors des cours.

@@ -1,0 +1,1 @@
+- Cours 47/01, définition et mot clé de l'absence de péché (lignes 235 et 294 du texte) : « la théologie tient en outre pour certain qu'il ne pouvait pas pécher ». À accorder avec 45/04, 45/07 et 47/02, qui disent « proche de la foi ». Preuve : `corrections-par-cours/47.txt` juge « tenu pour certain » trop faible, à cause du canon 12 du concile de 553.

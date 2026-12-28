@@ -1,6 +1,6 @@
 # La Résurrection et la gloire : ce qui manquait (cours 50/01 à 08, 83 leçons)
 
-L'initiation passait de cinq à dix leçons : chaque cours de la paire a maintenant sa place, et les deux cours les plus riches (apparitions, sens de la Résurrection) ont la leur.
+L'initiation passe de cinq à dix leçons : chaque cours de la paire a maintenant sa place, et les deux cours les plus riches (apparitions, sens de la Résurrection) ont la leur.
 
 ## À ajouter
 - Diagramme + cours 1.1 à 1.4 : Nicodème et les aromates d'une sépulture de roi, la coutume juive, le tombeau dans un jardin, Isaïe 53:9. -> leçon 1, partie 1, à déplier.

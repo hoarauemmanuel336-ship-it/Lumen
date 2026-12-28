@@ -1,0 +1,1 @@
+- Cours 19/02, leçon 6, partie « Les années silencieuses en Syrie et en Cilicie » : « Ce sont près de dix années dont nous ne savons presque rien ». Les autres passages du cours ont été ramenés à « environ huit ans » le 28 décembre 2026 (Jérusalem vers 37, Antioche vers 45) ; celui-ci est resté. Corrigé : « Ce sont environ huit années dont nous ne savons presque rien ».
