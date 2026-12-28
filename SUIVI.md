@@ -106,7 +106,6 @@ FINI : 47-les-disciples-et-la-montee-vers-jerusalem
 FINI : 49-le-sacrifice-de-la-croix-et-le-salut
 FINI : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
 FINI : 50-la-resurrection-et-la-gloire
-posé : 65-l-annee-liturgique
 FINI : 18-marc
 FINI : 43-jesus-dans-l-histoire-et-ses-titres
 FINI : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
@@ -128,3 +127,4 @@ FINI : 62-marie-dans-l-eglise
 FINI : 63-le-mystere-celebre
 FINI : 63-les-signes-de-la-celebration
 FINI : 64-la-messe
+FINI : 65-l-annee-liturgique
