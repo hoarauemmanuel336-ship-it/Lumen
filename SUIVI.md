@@ -148,7 +148,6 @@ NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : 
 NOTE 77 : titre « homme de l'iniquité » aussi dans parcours/la-foi-catholique.html l. 10121 ; abrégé 25 : « Antéchrist » → « Antichrist »
 NOTE 94 : majuscules « Apôtres » à reporter aussi dans contenu/audios/94-la-priere.json (522.14 et 718.72)
 NOTE 98 : ne pas suivre le point 1 de erreurs-98-le-droit (modification du Code bien à l'étude)
-posé : 102-l-apologetique
 FINI : 97-le-moyen-age
 FINI : 97-de-saint-ignace-au-xxe-siecle
 FINI : 101-la-mission
@@ -183,3 +182,4 @@ FINI : 96-les-etapes-de-la-vie-spirituelle
 FINI : 97-le-desert-l-orient-et-saint-benoit
 FINI : 99-la-catechese
 FINI : 100-la-theologie-pastorale
+FINI : 102-l-apologetique
