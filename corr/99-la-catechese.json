@@ -1,0 +1,182 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré aux personnes victimes (ligne 362)",
+  "avant": "Il n'est jamais trop tard pour en parler à un proche de confiance, à un médecin ou à une association d'aide aux victimes, et pour demander justice.",
+  "apres": "Il n'est jamais trop tard pour en parler à un proche de confiance, à un médecin ou à une association d'aide aux victimes. Vous avez aussi le droit de demander justice. La loi fixe des délais, souvent très longs quand la victime était mineure : une association ou un avocat vous dira ce qui reste possible.",
+  "raison": "« Jamais trop tard pour demander justice » est faux : la justice pénale a des délais (en France, 30 ans après la majorité pour un viol sur mineur, 20 ans pour une agression sexuelle). Une victime pourrait attendre et perdre son recours, ou se croire trompée. L'abrégé 88 sépare bien les deux idées.",
+  "source": "service-public.gouv.fr, fiche F38050 ; abrégé 88, ligne 325 ; abrégé 98 (sacrements), ligne 405",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Protéger les enfants », troisième point (ligne 359)",
+  "avant": "On ne promet pas de se taire. On alerte sans attendre les autorités (en France, le 119, jour et nuit ; les urgences si le danger est immédiat), puis les responsables, sans mener l'enquête soi-même.</li>",
+  "apres": "On ne promet pas de se taire. On note ses mots, et l'on alerte sans attendre les autorités (en France, où la loi y oblige, le 119, jour et nuit, ou le 17 si le danger est immédiat). On prévient ensuite les responsables, sauf celui qui serait en cause, sans mener l'enquête soi-même. On n'avertit ni la famille ni la personne accusée avant d'avoir demandé conseil au 119.</li>",
+  "raison": "Conduite incomplète sur des points de sûreté. « Les urgences » peut se comprendre de l'hôpital ; le responsable à prévenir peut être l'auteur ; avertir trop tôt la famille ou l'accusé expose l'enfant (la règle n'est dite que dans le corrigé) ; noter les mots évite de faire répéter l'enfant ; l'obligation légale n'est pas dite.",
+  "source": "service-public.gouv.fr, fiche F781 (119 joignable 24 h sur 24, obligation de signaler) ; info.gouv.fr, « Enfance en danger : en cas de doute, contactez le 119 » (17 ou 112 en danger immédiat) ; eduscol.education.gouv.fr, « Enfants en danger : que faire ? » (noter les mots exacts, ne pas promettre le secret, parents non prévenus si l'intérêt de l'enfant s'y oppose)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, question (ligne 406)",
+  "avant": "« pour ne pas faire d'histoires ». Que faites-vous ?",
+  "apres": "« pour ne pas faire d'histoires ». Que faites-vous, et qu'est-ce que cette scène demande à un catéchiste ?",
+  "raison": "L'objectif 2 et son « Je sais… » portent aussi sur ce que l'Église attend d'un catéchiste ; aucun exercice de la leçon ne l'éprouve.",
+  "source": "CONSIGNE.md (chaque objectif éprouvé par l'exercice nommé)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2 (ligne 407)",
+  "avant": "Vous alertez sans attendre (en France, le 119, ou les urgences si le danger est immédiat), puis le responsable de la catéchèse. Vous ne prévenez pas d'abord la famille, puisque le danger peut venir de là. Le conseil de votre collègue laisserait l'enfant seule.</p><p>La peur de « faire des histoires » a laissé trop de victimes seules, dans l'Église comme ailleurs.</p>",
+  "apres": "Vous notez ses mots et vous alertez sans attendre (en France, le 119, ou le 17 si le danger est immédiat), puis le responsable de la catéchèse. Vous ne prévenez pas d'abord la famille, puisque le danger peut venir de là. Le conseil de votre collègue laisserait l'enfant seule, comme tant de victimes, dans l'Église et ailleurs.</p><p>L'Église attend d'un catéchiste qu'il vive ce qu'il enseigne : ici, son autorité sert à protéger l'enfant. Elle attend aussi qu'il soit formé, pour savoir quoi faire ce jour-là, et qu'il sache écouter.</p>",
+  "raison": "Accord avec le point précédent, et réponse à la seconde partie de la question (être, savoir, savoir-faire).",
+  "source": "service-public.gouv.fr, fiche F781 (119 joignable 24 h sur 24, obligation de signaler) ; info.gouv.fr, « Enfance en danger : en cas de doute, contactez le 119 » (17 ou 112 en danger immédiat) ; eduscol.education.gouv.fr, « Enfants en danger : que faire ? » (noter les mots exacts, ne pas promettre le secret, parents non prévenus si l'intérêt de l'enfant s'y oppose) ; cours 7, leçon 9 ; cours 1, leçon 16",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les étapes d'autrefois », point 3 (ligne 106)",
+  "avant": "<li>L'élection. Au début du Carême, il donne son nom et l'Église le choisit. A-t-il visité les malades, honoré les veuves ? On regarde sa charité plus que son savoir.</li>",
+  "apres": "<li>L'élection. L'Église choisit ceux qui seront baptisés. A-t-il visité les malades, honoré les veuves ? On regarde sa charité plus que son savoir. Au quatrième siècle, quand le Carême s'organise, il donne son nom au début de ce temps.</li>",
+  "raison": "La liste fond deux époques. Les questions sur les malades et les veuves viennent de la Tradition apostolique (début du IIIe siècle), qui ne connaît pas le Carême ; l'inscription du nom au début du Carême est du IVe siècle.",
+  "source": "cours 2, leçon 3 (Tradition apostolique 20) et leçon 4 (02.txt, ligne 435 : premier texte sûr sur les quarante jours, Nicée, 325)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1 (ligne 154)",
+  "avant": "Un jour de Carême, l'Église l'élit après avoir regardé sa charité. Il apprend le Credo par cœur, puis il reçoit les trois sacrements dans la nuit de Pâques, dont on lui explique ensuite les gestes.",
+  "apres": "Quand sa vie a changé, l'Église l'élit après avoir regardé sa charité. On prie chaque jour pour le délivrer du mal, puis il reçoit les trois sacrements, de préférence dans la nuit de Pâques. Au siècle suivant, cette dernière préparation remplira le Carême, avec le Credo appris par cœur, et l'évêque expliquera les gestes après Pâques.",
+  "raison": "Anachronisme : en 220, il n'y a pas encore de Carême de quarante jours ; la remise du Credo et la mystagogie de la semaine de Pâques sont attestées au IVe siècle.",
+  "source": "cours 2, leçon 3 (Tradition apostolique 20), leçon 4 (ligne 435), leçon 7 (ligne 730 : Pâques, de préférence, dès le début du IIIe siècle)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un chemin qui s'efface, puis revient » (ligne 115)",
+  "avant": "La doctrine du péché originel, l'état blessé où tout homme naît depuis la première faute et que le baptême guérit en rendant la grâce, fait sentir",
+  "apres": "La doctrine du péché originel, l'état privé de la grâce où tout homme naît depuis la première faute et que le baptême efface, fait sentir",
+  "raison": "Le baptême efface le péché originel et rend la grâce, mais la blessure de la nature, l'inclination au mal, demeure. « État blessé » que le baptême « guérit » dit l'inverse. La formule proposée s'accorde avec l'abrégé 68.",
+  "source": "Catéchisme 405 et 1263-1264 ; abrégé 68, lignes 177 à 184",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les premiers sacrements », ordre des sacrements (ligne 289)",
+  "avant": "<p>Les adultes, et les enfants des Églises orientales, comme celles de rite byzantin, reçoivent la confirmation avant l'eucharistie. Chez beaucoup d'enfants latins, l'ordre",
+  "apres": "<p>Les adultes, les enfants baptisés après l'âge de raison et ceux des Églises orientales, comme celles de rite byzantin, reçoivent la confirmation avant l'eucharistie. Chez beaucoup d'enfants latins baptisés tout petits, l'ordre",
+  "raison": "Il manque l'enfant qui demande le baptême au catéchisme, cas courant : le droit lui applique les règles des adultes, et il reçoit les trois sacrements ensemble, dans l'ordre.",
+  "source": "cours 6, leçon 8, « Les adultes et les enfants en âge scolaire » et « Essentiel » ; canons 852 §1 et 866",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, premier temps (ligne 123)",
+  "avant": "<tr><td>La première évangélisation</td>",
+  "apres": "<tr><td>La première évangélisation, ou précatéchuménat</td>",
+  "raison": "Nom du premier temps dans le Rituel et sur le diagramme, absent de l'abrégé.",
+  "source": "cours 5, leçons 2 et 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, purification et illumination (ligne 127)",
+  "avant": "avec trois prières de délivrance, les scrutins, et la remise du Credo et du Notre Père.",
+  "apres": "avec les trois scrutins, où l'Église prie Dieu de les délivrer du mal, et la remise du Credo et du Notre Père.",
+  "raison": "Un scrutin est une célébration entière, où la prière d'exorcisme n'est qu'une part.",
+  "source": "cours 5, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, troisième étape (ligne 128)",
+  "avant": "<tr><td>Troisième étape : la nuit de Pâques</td>",
+  "apres": "<tr><td>Troisième étape : les sacrements de l'initiation, dans la nuit de Pâques</td>",
+  "raison": "Nom exact de la troisième étape.",
+  "source": "cours 5, leçons 2 et 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, nuit de Pâques (ligne 109)",
+  "avant": "ils reçoivent ensemble le baptême, l'onction du saint chrême et l'eucharistie.",
+  "apres": "ils reçoivent ensemble le baptême, l'onction du saint chrême, qui est la confirmation, et l'eucharistie.",
+  "raison": "« L'essentiel » nomme ensuite la confirmation ; le novice ne sait pas que c'est la même chose.",
+  "source": "cours 2, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un chemin qui s'efface » (ligne 115)",
+  "avant": "À partir du cinquième siècle, presque tout le monde naît dans une famille chrétienne.",
+  "apres": "À partir du cinquième siècle, dans l'Empire romain, presque tout le monde naît dans une famille chrétienne.",
+  "raison": "Vrai de l'Empire seulement ; le cours le précise et parle des peuples encore païens aux frontières.",
+  "source": "cours 2, leçon 14",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3 (ligne 160)",
+  "avant": "elle sera reçue dans la pleine communion par un rite propre.",
+  "apres": "elle sera reçue dans la pleine communion par un rite propre, où elle recevra la confirmation et l'eucharistie.",
+  "raison": "La question demande ce qu'on propose à chacun ; la réponse sur Anna s'arrêtait avant les sacrements.",
+  "source": "cours 5, leçon 12 (05.txt, lignes 1242 et 1249)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « S'en servir » (ligne 215)",
+  "avant": "Les « En bref » résument chaque partie en phrases faciles à retenir.",
+  "apres": "Les « En bref » résument chaque sujet en phrases faciles à retenir.",
+  "raison": "« Partie » désigne juste avant les quatre parties du livre ; les « En bref » closent chaque unité thématique.",
+  "source": "cours 4, leçon 7 ; Catéchisme 22",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Comment Dieu enseigne » (ligne 345)",
+  "avant": "<p>Le soir de Pâques, deux disciples",
+  "apres": "<p>Le jour de Pâques, deux disciples",
+  "raison": "Ils marchent dans la journée ; le soir vient quand ils arrivent.",
+  "source": "Luc 24:13 et 24:29",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1 (ligne 404)",
+  "avant": "Jésus pleure devant le tombeau de Lazare, il meurt",
+  "apres": "Jésus pleure la mort de son ami Lazare, il meurt",
+  "raison": "Jésus pleure en chemin ; il n'arrive au tombeau qu'ensuite.",
+  "source": "Jean 11:34-38",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, question (ligne 74)",
+  "avant": "Quelles tâches manquent, et que faut-il garder ?",
+  "apres": "Passez en revue les six tâches : lesquelles manquent, et que faut-il garder ?",
+  "raison": "Le « Je sais… » demande de nommer les tâches ; l'exercice n'en faisait nommer que cinq.",
+  "source": "objectif 3 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3 (ligne 75)",
+  "avant": "la formation à la vie morale et la vie fraternelle. On peut",
+  "apres": "la formation à la vie morale et la vie fraternelle. De la mission, on ne dit rien, et il faudra y venir. On peut",
+  "raison": "La sixième tâche manquait à la réponse.",
+  "source": "cours 1, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, explication « directoire »",
+  "avant": "dans des directoires nationaux, confirmés par le Saint-Siège.",
+  "apres": "dans des directoires nationaux, approuvés par le Saint-Siège.",
+  "raison": "« Confirmation » est le mot du canon 775 §2 pour les catéchismes ; pour les directoires, le cours dit « approuvés ».",
+  "source": "cours 7, leçon 1 (07.txt, lignes 66 et 80), d'après le directoire de 2020, n. 408",
+  "gravite": "léger"
+ }
+]

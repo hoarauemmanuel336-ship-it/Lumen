@@ -1,0 +1,315 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, attention sur la dépression",
+  "avant": "il faut en parler le jour même à un proche, à un médecin ou à une ligne d'écoute (en France, le 3114, jour et nuit).",
+  "apres": "il faut en parler tout de suite à un proche, à un médecin ou à une ligne d'écoute (en France, le 3114, jour et nuit). En cas de danger immédiat, on appelle les urgences.",
+  "raison": "« Le jour même » laisse attendre une personne en danger. Les abrégés 39, 86 et 94 disent « maintenant » ou « tout de suite », et nomment les urgences.",
+  "source": "Abrégés 39 (leçon 6), 86 (l. 231), 94 (l. 423)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, premier signe (la paix)",
+  "avant": "Le soulagement d'avoir esquivé un devoir n'en est pas une.",
+  "apres": "Le soulagement d'avoir esquivé un devoir n'en est pas une. Et chez celui qui s'installe dans le péché, c'est l'inverse : le calme trompe, et le trouble peut venir de Dieu, qui réveille la conscience.",
+  "raison": "Condition perdue : la paix n'est un signe que pour celui qui cherche Dieu. Sans elle, on peut conclure « je suis en paix, donc Dieu approuve » d'une situation de péché.",
+  "source": "Cours 5, leçon 10 (la fausse paix ; Exercices spirituels 314 et 335) ; diagramme, « L'éponge et la pierre »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Remettre en ordre »",
+  "avant": "Saint Paul l'avoue pour lui-même :",
+  "apres": "Saint Paul le dit à la première personne :",
+  "raison": "On discute si Paul parle de lui, de l'homme sous la Loi ou du baptisé. Le cours et les abrégés 19 et 41 le disent ; « pour lui-même » tranche.",
+  "source": "Cours 1, texte l. 438 ; abrégés 19-la-theologie-de-paul (l. 123) et 41 (l. 339) ; même tournure dans l'abrégé 10-l-antiquite",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les croix qu'on choisit »",
+  "avant": "Le malade se soigne, la victime d'une injustice peut la dénoncer ;",
+  "apres": "Le malade se soigne, la victime d'une injustice peut la dénoncer, celui qui subit des violences se met à l'abri ;",
+  "raison": "« Un caractère difficile à supporter » figure parmi les croix à accepter : une personne maltraitée chez elle pourrait se croire tenue d'endurer.",
+  "source": "Cours 2, leçon 11 (accepter n'est pas renoncer à combattre) ; abrégé 74, leçon sur le mariage blessé ; canon 1153",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, question",
+  "avant": "Sophie ne dort plus depuis un mois, ne mange presque rien et pleure sans raison. Conseillez chacun.",
+  "apres": "Sophie ne dort plus depuis un mois, ne mange presque rien et pleure sans raison. Léa, après une retraite, prie avec une joie toute nouvelle. Conseillez chacun.",
+  "raison": "L'objectif et le « Je sais… » annoncent aussi la consolation, que l'exercice n'éprouvait pas.",
+  "source": "CONSIGNE.md (un objectif éprouvé par son exercice)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, corrigé",
+  "avant": "On peut prier avec elle, si elle le désire. Les deux états se mêlent parfois ; dans le doute, on consulte.",
+  "apres": "On peut prier avec elle, si elle le désire. Désolation et dépression se mêlent parfois ; dans le doute, on consulte. Léa est dans la consolation : qu'elle remercie, reste humble et fasse provision de forces pour les jours plus secs.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 5, leçon 7 (Exercices spirituels 323-324)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1, question",
+  "avant": "Donnez deux différences entre la confession et la direction spirituelle.",
+  "apres": "Quel est le but de la direction spirituelle ? Donnez ensuite deux différences entre elle et la confession.",
+  "raison": "L'objectif 1 annonce le but de la direction, que rien n'éprouvait.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1, corrigé",
+  "avant": "<corrige><p>La confession est un sacrement : seul un prêtre la reçoit,",
+  "apres": "<corrige><p>Le but est que le Christ grandisse dans la personne, et qu'elle apprenne à discerner elle-même. La confession est un sacrement : seul un prêtre la reçoit,",
+  "raison": "Suite de la correction précédente.",
+  "source": "Leçon 6 de l'abrégé, l. 403",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Je sais… » 1",
+  "avant": "Je sais dire ce qu'est la direction spirituelle, et ce qui la distingue de la confession.",
+  "apres": "Je sais dire ce qu'est la direction spirituelle, son but, et ce qui la distingue de la confession.",
+  "raison": "Accord avec l'objectif.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2, question",
+  "avant": "il vous conseille de cacher une dette à votre femme. Que faites-vous ?",
+  "apres": "il vous conseille de cacher une dette à votre femme. Que faites-vous ? Et s'il faut chercher un autre guide, que regardez-vous ?",
+  "raison": "L'objectif 2 annonce le choix d'un guide, que rien n'éprouvait.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2, corrigé",
+  "avant": "S'il insiste ou recommence, on cherche un autre guide.",
+  "apres": "S'il insiste ou recommence, on cherche un autre guide. On regarde sa vie de prière, sa fidélité à l'Église et son respect des personnes, plus que la sympathie.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Leçon 6 de l'abrégé, l. 413",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Je sais… » 2",
+  "avant": "Je sais expliquer comment me conduire avec un guide, en restant libre.",
+  "apres": "Je sais expliquer comment choisir un guide, et me conduire avec lui en restant libre.",
+  "raison": "Accord avec l'objectif.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, attention sur la dépression",
+  "avant": "La désolation n'est ni un deuil, ni une dépression.",
+  "apres": "La désolation n'est ni un deuil, ni une dépression, ni la sécheresse de celui qui ne sent plus rien et cherche encore Dieu.",
+  "raison": "Le cours et le diagramme distinguent aussi la sécheresse ; sans elle, on lirait toute prière sans goût comme une désolation, contre les abrégés 94, 96 et 97.",
+  "source": "Cours 5, leçon 6 ; diagramme, « La désolation »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel",
+  "avant": "La consolation porte vers Dieu ; la désolation en éloigne, et l'on n'y change pas ses bonnes résolutions.",
+  "apres": "La consolation porte vers Dieu ; la désolation tire en sens contraire, et l'on n'y change pas ses bonnes résolutions.",
+  "raison": "« En éloigne » laisse croire que celui qui la subit est loin de Dieu, alors que la grâce demeure et qu'il peut résister.",
+  "source": "Cours 5, leçon 6 (Exercices spirituels 320)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, corrigé",
+  "avant": "Prie simplement, et dors. »",
+  "apres": "Prie simplement, et confie-lui ta nuit. »",
+  "raison": "L'énoncé dit qu'elle n'en dort plus : « dors » passe à côté de sa peine.",
+  "source": "Énoncé de l'exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 1, corrigé",
+  "avant": "à ce fruit, on la reconnaît, c'est le mensonge habituel de l'ennemi après la faute.",
+  "apres": "à ce fruit, on voit qu'elle ne vient pas de Dieu, qu'elle soit de l'ennemi ou de sa propre lassitude.",
+  "raison": "La leçon 5 enseigne que l'origine reste souvent mêlée et qu'on juge la direction ; nommer l'ennemi à coup sûr contredit cette règle et la mise en garde de la leçon 4.",
+  "source": "Cours 5, leçon 4 ; leçon 5 de l'abrégé, l. 330",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Remettre en ordre »",
+  "avant": "et le manichéisme fuyait le mariage, la viande et le vin comme des souillures.",
+  "apres": "et les plus stricts de ses disciples fuyaient le mariage, la viande et le vin comme des souillures.",
+  "raison": "Seuls les « élus » s'en abstenaient ; les « auditeurs », plus nombreux, menaient une vie ordinaire.",
+  "source": "Cours 1, texte l. 755",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les armes de Dieu »",
+  "avant": "L'armure est celle que Dieu lui-même porte chez le prophète Isaïe : la revêtir, c'est revêtir le Christ.",
+  "apres": "La cuirasse et le casque sont ceux que Dieu lui-même porte chez le prophète Isaïe : revêtir cette armure, c'est revêtir le Christ.",
+  "raison": "Isaïe 59:17 ne donne à Dieu que la cuirasse et le casque ; la ceinture est celle du Messie (Isaïe 11:5), et le bouclier n'y est pas.",
+  "source": "Isaïe 59:17 ; cours 4, texte l. 524",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, attention sur les pénitences",
+  "avant": "Certains saints ont pratiqué des pénitences corporelles sévères : elles répondaient à un appel particulier, et l'Église ne les donne pas à copier.",
+  "apres": "Certains saints ont pratiqué des pénitences corporelles sévères ; d'autres ont mis en garde contre ces excès, et l'Église ne les donne pas à copier.",
+  "raison": "« Un appel particulier » n'est pas dans le cours, et peut donner une excuse à celui qui se croit appelé. Le cours rapporte au contraire les excès.",
+  "source": "Cours 2, leçon 10 (Henri Suso, Thérèse d'Avila)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, ouverture",
+  "avant": "À Corinthe, des athlètes venaient courir",
+  "apres": "Près de Corinthe, des athlètes venaient courir",
+  "raison": "Les jeux Isthmiques, que Corinthe organisait, se tenaient au sanctuaire de l'isthme, hors de la ville.",
+  "source": "Cours 1, texte l. 49 (« Corinthe organisait »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:95",
+  "ou": "cours 1, exercice « Discerner une pénitence », corrigé",
+  "avant": "Il est sage de l’encourager à en parler à un prêtre ou à un accompagnateur spirituel et, si les signes persistent, à consulter un médecin : une aide médicale ou psychologique peut être nécessaire, et elle ne s’oppose en rien à la vie spirituelle.",
+  "apres": "Il faut l’aider à voir un médecin sans tarder, car ces signes peuvent être ceux d’une maladie grave, qui se soigne ; un prêtre ou un accompagnateur spirituel peut la soutenir en même temps. Les soins ne s’opposent en rien à la vie spirituelle.",
+  "raison": "Le médecin vient ici en second, et « si les signes persistent ». Or l'énoncé décrit déjà un amaigrissement important, des repas sautés et la honte de manger : attendre est dangereux.",
+  "source": "Énoncé de l'exercice ; cours 6, leçon 4 (l'exemple de l'anorexie) ; abrégé 95, leçon 2",
+  "gravite": "grave"
+ },
+ {
+  "cible": "cours:95",
+  "ou": "cours 2, leçon 4, « Ce qui dispense »",
+  "avant": "en sont excusés selon les cas. Le curé peut en outre",
+  "apres": "en sont excusés selon les cas. Celui qui souffre ou a souffert d’un trouble de l’alimentation ne jeûne pas : il choisit une autre pénitence. Le curé peut en outre",
+  "raison": "Le cours sur le jeûne ne parle nulle part de ces troubles, que le jeûne peut réveiller.",
+  "source": "Cours 6, leçon 4 ; abrégé 65-l-annee-liturgique (l. 267)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:95",
+  "ou": "cours 5, leçon 6, exercice, corrigé b",
+  "avant": "Marc doit voir un médecin sans tarder ;",
+  "apres": "Marc doit voir un médecin sans tarder et, puisqu’il pense à disparaître, en parler tout de suite à un proche ou à une ligne d’écoute (en France, le 3114, jour et nuit) ;",
+  "raison": "L'énoncé dit que Marc « pense souvent qu'il vaudrait mieux disparaître ».",
+  "source": "Abrégés 86 et 94",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Les pratiques, le vendredi et le Carême aujourd'hui",
+  "avant": "de dix-huit à cinquante-neuf ans. Les évêques d’un pays peuvent remplacer",
+  "apres": "de dix-huit à cinquante-neuf ans. Ceux dont la santé en souffrirait n’y sont pas tenus : ils choisissent une autre pénitence. Les évêques d’un pays peuvent remplacer",
+  "raison": "Le jeûne est donné sans dire que la maladie en excuse.",
+  "source": "Cours 2, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Le discernement, la désolation",
+  "avant": "Elle ne se confond ni avec la tristesse naturelle, ni avec la dépression, ni avec",
+  "apres": "Elle ne se confond ni avec la tristesse naturelle, ni avec la dépression, qui est une maladie et demande un médecin, ni avec",
+  "raison": "La distinction est faite sans dire que faire.",
+  "source": "Cours 5, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "L'armure de Dieu",
+  "avant": "Cette armure est celle que Dieu lui-même porte chez le prophète Isaïe ; la revêtir, c’est revêtir le Christ.",
+  "apres": "La cuirasse et le casque sont ceux que Dieu lui-même porte chez le prophète Isaïe ; revêtir cette armure, c’est revêtir le Christ.",
+  "raison": "Même erreur que dans l'abrégé.",
+  "source": "Isaïe 59:17 ; cours 4, texte l. 524",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "La prière brève",
+  "avant": "<b>Psaumes 70:2</b>",
+  "apres": "<b>Psaume 70:2</b>",
+  "raison": "Un psaume se cite au singulier.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "« L’Église donne à ces œuvres un rythme commun »",
+  "avant": "un seul repas complet dans la journée, de dix-huit à cinquante-neuf ans.",
+  "apres": "un seul repas complet dans la journée, de dix-huit à cinquante-neuf ans. Ceux dont la santé en souffrirait n’y sont pas tenus : ils choisissent une autre pénitence.",
+  "raison": "L'auditeur malade, ou qui souffre d'un trouble de l'alimentation, n'entend nulle part que cette loi ne l'oblige pas.",
+  "source": "Cours 2, leçon 4",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "« Saint Ignace appelle consolation »",
+  "avant": "et l’on sait que la désolation passe, et que Dieu y laisse toujours la grâce suffisante pour résister.",
+  "apres": "et l’on sait que la désolation passe, et que Dieu y laisse toujours la grâce suffisante pour résister. Il ne faut pas la confondre avec la dépression, qui est une maladie et demande un médecin.",
+  "raison": "Une personne déprimée se reconnaîtrait dans la description et n'entendrait qu'un remède : plus de prière et d'examen.",
+  "source": "Cours 5, leçon 6 ; diagramme",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "« Des pensées, des désirs »",
+  "avant": "On parle d’esprits, parce que chacun de ces mouvements est soufflé par quelqu’un.",
+  "apres": "On parle d’esprits, parce que certains de ces mouvements viennent d’un esprit, bon ou mauvais.",
+  "raison": "Contradiction avec « beaucoup de mouvements viennent simplement de nous ». Déjà noté dans audios-a-corriger.md, confirmé.",
+  "source": "Cours 5, leçon 4",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "première phrase",
+  "avant": "Dans la ville grecque de Corinthe, tous les deux ans, on courait les jeux Isthmiques.",
+  "apres": "Près de la ville grecque de Corinthe, tous les deux ans, on courait les jeux Isthmiques.",
+  "raison": "Les jeux se tenaient au sanctuaire de l'isthme, hors de la ville. À ne reprendre que si la voix est refaite.",
+  "source": "Cours 1, texte l. 49 (« Corinthe organisait »)",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "le jeûne de Moïse",
+  "avant": "où il reçoit l’alliance.",
+  "apres": "où il reçoit l’Alliance.",
+  "raison": "Majuscule de l'Alliance conclue par Dieu. Relevé par le rédacteur, confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "les jours de pénitence",
+  "avant": "Le Mercredi des cendres et le Vendredi saint",
+  "apres": "Le Mercredi des Cendres et le Vendredi saint",
+  "raison": "Majuscule. Déjà noté dans audios-a-corriger.md, confirmé.",
+  "source": "audios-a-corriger.md",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "la prière brève",
+  "avant": "**Psaumes 70:2**",
+  "apres": "**Psaume 70:2**",
+  "raison": "Un psaume se cite au singulier.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger",
+  "voix": false
+ }
+]

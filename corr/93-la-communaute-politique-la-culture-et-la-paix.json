@@ -1,0 +1,173 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des droits et devoirs (l. 332)",
+  "avant": "S'il est mieux pourvu, accueillir autant que possible celui qui cherche la sécurité et de quoi vivre ;",
+  "apres": "S'il est mieux pourvu, accueillir autant que possible celui qui cherche la sécurité et de quoi vivre, quand il ne les trouve pas chez lui ;",
+  "raison": "Le Catéchisme pose cette condition : « qu'il ne peut trouver dans son pays d'origine ». Sans elle, le devoir paraît s'étendre à tout départ, et l'équilibre avec le droit de l'État se perd.",
+  "source": "Catéchisme 2241 ; cours 9, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel (l. 352)",
+  "avant": "Les nations mieux pourvues doivent accueillir autant que possible, et l'autorité peut régler l'immigration en vue du bien commun.",
+  "apres": "Les nations mieux pourvues doivent accueillir autant que possible celui qui ne trouve pas chez lui la sécurité ou de quoi vivre, et l'autorité peut régler l'immigration en vue du bien commun.",
+  "raison": "Même condition perdue.",
+  "source": "Catéchisme 2241 ; cours 9, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, phrase avant le tableau (l. 329)",
+  "avant": "<p>Le <i>Catéchisme de l'Église catholique</i> (n. 2241) tient les deux ensemble.</p>",
+  "apres": "<p>Le <i>Catéchisme de l'Église catholique</i> (n. 2241) tient les deux ensemble, et d'autres textes le complètent.</p>",
+  "raison": "Le tableau paraît résumer le seul n. 2241. Or l'absence de discrimination dans le salaire vient de Gaudium et spes 66, et le devoir de permettre l'intégration, ou la garde d'un héritage légitime, viennent d'autres textes.",
+  "source": "cours 9, leçons 6 et 7 ; Gaudium et spes 66",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Pouvoir rester chez soi » (l. 347)",
+  "avant": "Les aider est un devoir, et leur superflu doit servir aux pays pauvres, écrit Paul VI",
+  "apres": "Aider les peuples pauvres est un devoir, et le superflu des pays riches doit leur servir, écrit Paul VI",
+  "raison": "« Les aider » suit « les pays riches » : on lit que c'est eux qu'il faut aider.",
+  "source": "Populorum progressio 48-49 ; cours 8, leçon 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, titre et question (l. 366)",
+  "avant": "<exercice nom=\"Remplir les quatre cases\" niveau=\"2\">Une famille s'installe dans votre ville avec des papiers en règle. Dites deux choses qu'elle peut attendre, et deux choses que l'on peut attendre d'elle.",
+  "apres": "<exercice nom=\"Remplir les quatre cases\" niveau=\"2\">Une famille s'installe dans votre ville avec des papiers en règle. Dites deux choses qu'elle peut attendre, et deux choses que l'on peut attendre d'elle. Rappelez ensuite un droit et un devoir du pays d'accueil.",
+  "raison": "L'objectif et le « Je sais… » portent aussi sur les droits et les devoirs du pays d'accueil ; l'exercice n'éprouvait que ceux du migrant, et son titre annonce quatre cases.",
+  "source": "CONSIGNE.md ; leçon 5, objectif 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2 (l. 367)",
+  "avant": "La ville a sa part : exiger l'intégration en fermant toutes les portes, ce serait demander l'impossible.",
+  "apres": "Le pays a le droit de régler les entrées par ses lois, en vue du bien commun. S'il est mieux pourvu, il a le devoir d'accueillir autant qu'il le peut. Il doit aussi permettre l'intégration : l'exiger en fermant toutes les portes, ce serait demander l'impossible.",
+  "raison": "Réponse à la question complétée.",
+  "source": "Catéchisme 2241 ; cours 9, leçons 6 et 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Tout est lié » (l. 401)",
+  "avant": "<p>L'Église donne ces principes avec autorité. Elle ne dit pas quelle énergie choisir ni s'il faut ouvrir telle mine : ces décisions reviennent aux responsables et aux personnes compétentes, après un débat honnête.",
+  "apres": "<p>L'Église donne ces principes avec autorité. François en tire un appel : que les pays développés limitent nettement les énergies qui ne se renouvellent pas (<i>Laudato si'</i> 52). Mais construire telle centrale ou ouvrir telle mine, ces décisions reviennent aux responsables et aux personnes compétentes, après un débat honnête.",
+  "raison": "« Elle ne dit pas quelle énergie choisir » est inexact : Laudato si' demande aux pays développés de limiter de manière significative l'énergie non renouvelable. Le cours et le diagramme le disent. La phrase effaçait un appel du pape, au détriment du lecteur sensible à l'écologie. Le cas concret reste un jugement de prudence.",
+  "source": "Laudato si' 52 et 61 ; cours 10, leçons 5 et 7 ; diagramme, « dette écologique »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Tout est lié » (l. 400)",
+  "avant": "On ne peut pas défendre les espèces menacées et justifier l'avortement (<i>Laudato si'</i> 120).",
+  "apres": "On ne peut pas, sans se contredire, défendre la nature et justifier l'avortement (<i>Laudato si'</i> 120).",
+  "raison": "Le pape parle d'une incompatibilité entre deux positions. La phrase actuelle se lit comme une accusation, et « les espèces menacées » n'est pas dans ce numéro, qui parle de la défense de la nature.",
+  "source": "Laudato si' 120 ; cours 10, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, dernière ligne (l. 417)",
+  "avant": "La communauté des nations doit agir, selon le droit, par des moyens pacifiques d'abord et par la force en dernier recours.",
+  "apres": "La communauté des nations doit agir, selon le droit, et d'abord par des moyens pacifiques. Elle peut employer la force en dernier recours ; la forme de l'intervention relève d'un jugement de prudence.",
+  "raison": "La phrase fait de la force un devoir. Le cours dit : elle doit agir, et elle peut, en dernier recours, employer la force. Il ajoute que la manière d'exercer ce devoir relève de la prudence.",
+  "source": "cours 11, leçon 8 ; Compendium 506 ; Benoît XVI à l'ONU, 18 avril 2008",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, dissuasion (l. 415)",
+  "avant": "Le jugement a suivi la situation ; le principe demeure :",
+  "apres": "C'est un jugement de prudence, qui a suivi la situation ; le principe demeure :",
+  "raison": "Le degré d'autorité, dit par le cours, manque. La leçon 5 a déjà défini le terme.",
+  "source": "cours 11, leçons 2 et 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Je sais » 3 (l. 449)",
+  "avant": "Je sais exposer ce que l'Église enseigne sur la défense et l'arme nucléaire et le terrorisme.",
+  "apres": "Je sais exposer ce que l'Église enseigne sur la défense, l'arme nucléaire et le terrorisme.",
+  "raison": "Faute de construction ; l'objectif dit bien « la défense, l'arme nucléaire et le terrorisme ».",
+  "source": "objectif 3 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « De 1864 à 1965 » (l. 195)",
+  "avant": "Pie IX condamne l'opinion selon laquelle la liberté de conscience et des cultes est un droit propre à chaque homme, que la loi doit proclamer. Le concile s'est-il contredit ?",
+  "apres": "Pie IX condamne l'opinion selon laquelle la liberté de conscience et des cultes est un droit propre à chaque homme, que la loi doit proclamer. Cette opinion veut une société gouvernée comme si la religion n'existait pas, et une liberté qu'aucune autorité ne puisse restreindre. Le concile s'est-il contredit ?",
+  "raison": "Le cours avertit que citer la seule formule « la liberté de conscience est un droit » pour l'opposer au concile, c'est fausser le texte de 1864. Les traits qui qualifient l'opinion condamnée manquaient, et le tableau les supposait. L'abrégé sur le XIXe siècle (32) les donne.",
+  "source": "Quanta cura ; cours 6, leçon 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau 1864-1965 (l. 198)",
+  "avant": "<td>On admettait que l'État catholique restreigne en public les autres cultes, ou les tolère pour éviter un mal plus grand.",
+  "apres": "<td>Les papes du XIXe siècle admettaient que l'État catholique restreigne en public les autres cultes, ou les tolère pour éviter un mal plus grand.",
+  "raison": "« On » cache qui parlait. Les abrégés 33 et 81 nomment les papes du XIXe siècle : la nouveauté se dit franchement.",
+  "source": "cours 6, leçon 9 ; abrégés 33 et 81",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, liste, point 3 (l. 116)",
+  "avant": "la liberté religieuse, une économie au service de la personne et la paix.</li>",
+  "apres": "la liberté religieuse, une économie au service de la personne et la paix. Cette liste mêle des sujets que l'on range d'ordinaire dans des camps opposés : aucun parti ne peut se l'approprier.</li>",
+  "raison": "Le cours fait cette remarque, et c'est elle qui assure le lecteur de gauche et celui de droite d'une même justice.",
+  "source": "cours 5, leçon 12, « Ce à quoi l'on ne renonce pas »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 1 (l. 140)",
+  "avant": "l'euthanasie, l'acte qui donne la mort pour supprimer la douleur.",
+  "apres": "l'euthanasie, l'action ou l'omission qui donne la mort pour supprimer la douleur.",
+  "raison": "L'euthanasie peut aussi se faire par omission. Accord avec l'abrégé 86.",
+  "source": "Catéchisme 2277 ; abrégé 86, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Faits pour vivre ensemble » (l. 24)",
+  "avant": "font partie de la vie d'un peuple sans être ses services. Il les aide là où elles ne suffisent pas, et ne prend pas leur place.",
+  "apres": "font partie de la vie d'un peuple sans être des services de l'État. Il les aide là où elles ne suffisent pas, et ne prend pas leur place.",
+  "raison": "« Ses » et « Il » renvoient grammaticalement au peuple ; le sens est perdu.",
+  "source": "cours 5, leçon 1 ; diagramme, « L'État »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3 (l. 69)",
+  "avant": "Elle ne peut pas supprimer la liberté religieuse d'un groupe : ce droit tient à la dignité des personnes et passe avant le vote.",
+  "apres": "Elle ne peut pas supprimer la liberté religieuse d'un groupe qui respecte les droits de tous : ce droit tient à la dignité des personnes et passe avant le vote.",
+  "raison": "La liberté religieuse s'exerce dans de justes limites, que la leçon 3 expose. Le corrigé la donnait sans limite.",
+  "source": "Dignitatis humanae 2 et 7 ; cours 6, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Aimer son pays » (l. 271)",
+  "avant": "Une nation a le droit d'exister, de garder sa langue et de choisir son avenir.",
+  "apres": "Une nation a le droit d'exister, de garder sa langue et de choisir son avenir, dans le respect des autres. Si un peuple cherche l'autonomie ou l'indépendance, le chemin est la négociation, jamais le terrorisme.",
+  "raison": "Sans ces mots, « choisir son avenir » peut se lire comme un droit de faire sécession par tous les moyens. Le cours définit ce droit « dans le respect des autres » et laisse le but au jugement prudent.",
+  "source": "cours 8, leçon 2 ; cours 5, leçon 8 ; Compendium 387",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « L'écologie humaine »",
+  "avant": "et voyait dans la famille la première structure de cette écologie. Benoît XVI ajoutait",
+  "apres": "et voyait dans la famille la première structure de cette écologie (<i>Centesimus annus</i> 39). Benoît XVI ajoutait",
+  "raison": "La phrase sur la famille est au n. 39 ; le diagramme ne donnait que le n. 38. Erreur relevée par le rédacteur, confirmée.",
+  "source": "Centesimus annus 39 ; cours 10, leçon 2",
+  "gravite": "léger"
+ }
+]

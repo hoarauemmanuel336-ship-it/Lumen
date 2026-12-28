@@ -1,0 +1,255 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Peut-on se fier aux Évangiles ?",
+  "avant": "Des témoins indépendants s'accordent sur l'essentiel et divergent sur le reste ; des menteurs auraient accordé leurs versions.",
+  "apres": "Matthieu et Luc ont probablement utilisé Marc, et ils n'ont pas cherché à effacer ces différences. Des témoins sincères s'accordent sur l'essentiel et divergent sur le reste ; des menteurs auraient accordé leurs versions.",
+  "raison": "L'argument présente les quatre Évangiles comme indépendants, ce que le site enseigne autrement (question synoptique). Un lecteur informé le réfuterait aussitôt ; la sincérité, elle, reste un bon argument.",
+  "source": "Abrégé 18-la-formation-et-l-historicite-des-evangiles, leçon sur la question synoptique (« Trois auteurs indépendants n'auraient pas coupé la phrase au même mot ») ; cours 102/04, leçon 3.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, essentiel",
+  "avant": "leurs différences de détail sont celles de témoins indépendants.",
+  "apres": "leurs différences de détail sont celles de témoins sincères, qui n'ont pas accordé leurs versions.",
+  "raison": "Même correction.",
+  "source": "Abrégé 18-la-formation-et-l-historicite-des-evangiles, leçon sur la question synoptique (« Trois auteurs indépendants n'auraient pas coupé la phrase au même mot ») ; cours 102/04, leçon 3.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "leurs différences portent sur des détails, comme chez tous les témoins qui ne se sont pas concertés.",
+  "apres": "leurs différences portent sur des détails, qu'un faussaire aurait pris soin d'effacer.",
+  "raison": "Même correction.",
+  "source": "Abrégé 18-la-formation-et-l-historicite-des-evangiles, leçon sur la question synoptique (« Trois auteurs indépendants n'auraient pas coupé la phrase au même mot ») ; cours 102/04, leçon 3.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau, Galilée",
+  "avant": "<td>En 1633, un tribunal romain le condamne pour une thèse vraie, en invoquant à tort la Bible.</td><td>Il n'a été ni torturé ni jeté au cachot. Aucun dogme n'a affirmé que la Terre est immobile.</td>",
+  "apres": "<td>En 1633, un tribunal romain le condamne pour avoir soutenu que la Terre tourne autour du Soleil. Il invoque à tort la Bible, le force à se rétracter, interdit son livre et le met en résidence surveillée jusqu'à sa mort.</td><td>Il a été menacé, mais ni torturé ni jeté au cachot. Aucun dogme n'a affirmé que la Terre est immobile.</td>",
+  "raison": "La « thèse vraie » n'était pas nommée, et dire « ni torturé ni cachot » en taisant la menace, l'abjuration et la résidence surveillée minimise : c'est la légende dorée que la leçon refuse.",
+  "source": "Cours 102/05, leçon 5, « 1633 : le procès et la sentence » et encadré « Attention ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1",
+  "avant": "Galilée a dû abjurer, mais il n'a pas été torturé.",
+  "apres": "Galilée a dû abjurer et il a fini sa vie en résidence surveillée, mais il n'a pas été torturé.",
+  "raison": "Même lacune que dans le tableau.",
+  "source": "Cours 102/05, leçon 5.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, sous le tableau",
+  "avant": "et Léon XIV l'a demandé en 2026 pour le retard de l'Église à le condamner.",
+  "apres": "et Léon XIV l'a demandé en 2026, au nom de l'Église, après avoir rappelé que Rome avait parfois légitimé l'esclavage et tardé à le condamner.",
+  "raison": "L'encyclique ne reconnaît pas seulement un retard : elle nomme les interventions du Saint-Siège qui ont légitimé des formes de servitude. N'en garder que le retard atténue l'aveu.",
+  "source": "Magnifica humanitas 176 ; cours 102/05, leçon 8, texte de la leçon.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Les abus sexuels",
+  "avant": "le nombre de mineurs victimes de prêtres et de religieux depuis 1950.",
+  "apres": "le nombre de mineurs victimes de prêtres et de religieux depuis 1950, et à environ 330 000 en comptant les laïcs des institutions d'Église.",
+  "raison": "La phrase précédente nomme les laïcs : le seul chiffre de 216 000 laisse croire qu'il les comprend, et minore le total.",
+  "source": "Rapport de la commission Sauvé, 5 octobre 2021 ; cours 102/05, leçon 10, « Les faits ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Les abus sexuels",
+  "avant": "Les clercs et les religieux doivent désormais signaler les abus, et l'on peut enquêter sur un évêque.",
+  "apres": "Depuis 2019, les clercs et les religieux doivent signaler les abus et leur dissimulation à l'autorité de l'Église, et une procédure permet d'enquêter sur un évêque.",
+  "raison": "L'obligation créée par Vos estis lux mundi vise le signalement à l'autorité de l'Église ; sans cette précision, le lecteur entend une obligation d'alerter la police. La dissimulation est visée aussi.",
+  "source": "Vos estis lux mundi (2019), article 3 ; cours 102/05, leçon 10, « La réponse de l'Église ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, après le tableau des trois questions",
+  "avant": "<p>Ce plan est une méthode d'école, que l'on peut discuter.",
+  "apres": "<definition terme=\"Préambules de la foi\">les vérités que la raison peut établir et que la foi suppose, comme l'existence de Dieu, l'âme spirituelle ou la loi morale. C'est l'objet de la première étape.</definition>\n<p>On peut croire sans avoir refait ces démonstrations : bien des croyants tiennent l'existence de Dieu par la foi elle-même.</p>\n<p>Ce plan est une méthode d'école, que l'on peut discuter.",
+  "raison": "Notion centrale du cours 1 et du diagramme, absente de l'abrégé, avec sa nuance (les préambules précèdent la foi en droit, non toujours en fait). Les abrégés 04 et 09 l'emploient dans le même sens.",
+  "source": "Cours 102/01, leçon 5 ; saint Thomas, Somme théologique I, q. 2, a. 2, réponse 1 ; abrégés 04 et 09.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés",
+  "avant": "<mot terme=\"Rationalisme\">",
+  "apres": "<mot terme=\"Préambules de la foi\">Vérités que la raison peut établir et que la foi suppose, comme l'existence de Dieu, l'âme spirituelle ou la loi morale.</mot>\n<mot terme=\"Rationalisme\">",
+  "raison": "Accord du glossaire avec la définition ajoutée.",
+  "source": "Cours 102/01, leçon 5.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Ce que Dieu seul donne",
+  "avant": "<p>On croit parce que Dieu parle. Si la foi reposait",
+  "apres": "<p>On croit à cause de l'autorité de Dieu qui parle, et qui ne peut ni se tromper ni nous tromper : c'est le motif de la foi. Les motifs de crédibilité, eux, montrent que c'est bien lui qui parle. Si la foi reposait",
+  "raison": "Le motif de la foi n'est pas nommé, alors que l'expression voisine « motifs de crédibilité » est définie : le novice confond les deux, ce que le cours signale comme l'erreur à éviter.",
+  "source": "Catéchisme, n. 156 ; cours 102/02, leçon 6, encadré « Attention » ; abrégé 04, leçon 1.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré sur l'évolution",
+  "avant": "L'Église enseigne que le premier péché est un événement réel, survenu au commencement de l'histoire humaine. Comment l'accorder en détail avec ce que la génétique dit des premières populations humaines ? Les théologiens catholiques en discutent encore, et l'on peut le dire simplement.",
+  "apres": "L'Église enseigne que le premier péché est un événement réel, survenu au commencement de l'histoire humaine. Pie XII n'a pas permis de soutenir que l'humanité descende de plusieurs premiers couples, parce qu'on ne voyait pas comment l'accorder avec ce péché. Comment tenir compte de ce que la génétique dit des premières populations humaines ? Les théologiens catholiques en discutent, et l'on peut le dire simplement.",
+  "raison": "L'abrégé cite la permission donnée par Pie XII et tait la réserve faite dans la même encyclique, que le cours donne et que l'abrégé 38 dit non retirée. La question paraît plus ouverte qu'elle ne l'est.",
+  "source": "Humani generis 37 ; cours 102/03, leçon 3, tableau du Magistère ; abrégé 38-la-creation.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'argument du mal",
+  "avant": "Saint Thomas le place en tête des objections contre l'existence de Dieu.</p>",
+  "apres": "Saint Thomas le place en tête des objections contre l'existence de Dieu. On le présente aujourd'hui surtout ainsi : même sans contradiction, tant de souffrances qui paraissent inutiles rendent Dieu improbable.</p>",
+  "raison": "L'objection n'est donnée que sous sa forme logique, la plus facile à écarter. La leçon 1 demande de prendre l'objection sous sa forme la plus forte ; la première réponse de la liste vaut pour les deux.",
+  "source": "Cours 102/03, leçon 4, « Les deux formes contemporaines ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Newman",
+  "avant": "De même, cette femme a ses raisons, même si elle ne sait pas les exposer : sa conscience, sa prière, la sainteté qu'elle a vue, la figure du Christ. Sa certitude est raisonnable.",
+  "apres": "De même, cette femme croit parce que Dieu a parlé, et des raisons l'y préparent, même si elle ne sait pas les exposer : sa conscience, sa prière, la vie de l'Église, la figure du Christ. Sa certitude est raisonnable, et la grâce la soutient.",
+  "raison": "Telle quelle, la certitude de la foi semble naître des seuls indices, ce que la leçon 2 écarte. Le cours nomme d'abord Dieu qui a parlé, puis les raisons, puis la grâce ; il dit aussi « la vie de l'Église ».",
+  "source": "Cours 102/06, leçon sur Newman (ligne 940).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau, Inquisition",
+  "avant": "Pardon demandé en l'an 2000 pour les fautes commises au service de la vérité.",
+  "apres": "Pardon demandé en l'an 2000 pour les fautes commises en voulant servir la vérité par des méthodes contraires à l'Évangile.",
+  "raison": "« Fautes commises au service de la vérité » se comprend mal sans le reste de la formule, et peut paraître une excuse.",
+  "source": "Cours 102/05, leçons 2 et 4.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés, Inquisition",
+  "avant": "l'espagnole (1478-1834), institution d'État, et la romaine",
+  "apres": "l'espagnole (1478-1834), autorisée par le pape et dirigée par la couronne, et la romaine",
+  "raison": "« Institution d'État » seul nourrit l'échappatoire que la leçon dénonce : l'autorité de ce tribunal venait d'une bulle de Sixte IV et ses juges étaient des clercs.",
+  "source": "Cours 102/05, leçon 4, « Trois Inquisitions ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "la deuxième question est en jeu, et l'on peut commencer par ce que l'on sait de la mort de Jésus, puis par sa résurrection. Avec le protestant, on partage déjà la foi au Christ et bien des dons reçus de lui : on en vient à l'Église, à son unité et à sa continuité avec les Apôtres.",
+  "apres": "la deuxième question est en jeu. Comme le Coran nie que Jésus ait été crucifié, on peut commencer par ce que l'on sait de sa mort, puis en venir à sa résurrection. Avec le protestant, on partage déjà la foi au Christ et bien des dons reçus de lui : c'est la troisième question qui se pose, celle de l'Église, de son unité et de sa continuité avec les Apôtres.",
+  "raison": "L'exercice demande laquelle des trois questions est en jeu : le corrigé ne le disait pas pour le protestant. Et rien n'expliquait pourquoi commencer par la mort de Jésus avec un musulman.",
+  "source": "Cours 102/04, leçon 6, encadré sur le Coran (sourate 4, verset 157) ; cours 102/02, leçon 5.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Un simple sage ?",
+  "avant": "Dans l'Évangile de Marc déjà, il pardonne à un paralysé ses péchés,",
+  "apres": "Dans les trois premiers Évangiles déjà, il pardonne à un paralysé ses péchés,",
+  "raison": "La phrase suivante cite le jugement des nations, qui est en Matthieu : l'ancien début le laissait attribuer à Marc.",
+  "source": "Matthieu 25:31-32 ; cours 102/04, leçon 10, « À retenir ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau des trois questions",
+  "avant": "À celui qui ne croit pas en Dieu, ou en un Dieu qui se tairait",
+  "apres": "À celui qui ne croit pas en Dieu, ou qui croit en un Dieu muet",
+  "raison": "La phrase se lit à l'envers : « ne croit pas en un Dieu qui se tairait ».",
+  "source": "Relecture.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Pascal",
+  "avant": "Les notes de ce livre inachevé ont été publiées en 1670",
+  "apres": "Il préparait un livre qu'il n'a pas achevé ; ses notes ont été publiées en 1670, après sa mort,",
+  "raison": "« Ce livre » n'a pas été annoncé.",
+  "source": "Cours 102/06, leçon sur Pascal ; diagramme, carte des Pensées.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 5, leçon 12",
+  "avant": "corrompue par l’Alliance avec le pouvoir",
+  "apres": "corrompue par l’alliance avec le pouvoir",
+  "raison": "Majuscule réservée à l'Alliance que Dieu conclut (relevé par le rédacteur, confirmé).",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 6, leçon 12, Ratzinger",
+  "avant": "Ratzinger reprend cette Alliance :",
+  "apres": "Ratzinger reprend cette alliance :",
+  "raison": "Même raison (relevé par le rédacteur, confirmé).",
+  "source": "documentation/cours.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, Des témoins indépendants",
+  "avant": "Les divergences de détail sont donc, pour l’historien, un signe d’indépendance et de sincérité.",
+  "apres": "Matthieu et Luc ont probablement utilisé Marc, et les quatre récits ne sont donc pas indépendants en tout. Mais chacun a aussi ses sources propres, et aucun n’a cherché à effacer les différences. Les divergences de détail sont, pour l’historien, un signe de sincérité.",
+  "raison": "L'indépendance des quatre récits est affirmée sans réserve, contre ce que le site enseigne sur la question synoptique, que cette leçon nomme pourtant parmi ses prérequis.",
+  "source": "Abrégé 18-la-formation-et-l-historicite-des-evangiles, leçon sur la question synoptique (« Trois auteurs indépendants n'auraient pas coupé la phrase au même mot ») ; cours 102/04, leçon 3.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:102",
+  "ou": "cours 5, leçon 8, à retenir et essentiel",
+  "avant": "et Léon XIV a demandé pardon en 2026 pour le retard de l’Église à le condamner.",
+  "apres": "et Léon XIV a demandé pardon en 2026, au nom de l’Église, après avoir rappelé que le Saint-Siège l’avait parfois légitimé et que l’Église avait tardé à le condamner.",
+  "raison": "Le résumé dit moins que le texte de la leçon et que l'encyclique.",
+  "source": "Magnifica humanitas 176 ; cours 102/05, leçon 8, ligne 773.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte du tombeau vide",
+  "avant": "Le tombeau trouvé vide est un fait que l’historien retient.",
+  "apres": "Le tombeau trouvé vide est un fait que de nombreux historiens, croyants ou non, admettent.",
+  "raison": "Degré de certitude durci (relevé par le rédacteur, confirmé).",
+  "source": "Cours 102/04, leçon 7, « À retenir » et passage sur J. D. Crossan.",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte de l'annonce immédiate",
+  "avant": "on ne meurt pas pour un mensonge qu’on a soi-même fabriqué.",
+  "apres": "on ne voit guère un groupe entier accepter la mort pour un mensonge qu’il a lui-même fabriqué.",
+  "raison": "Le cours donne un argument de vraisemblance, non une règle absolue (relevé par le rédacteur, confirmé).",
+  "source": "Cours 102/04, leçon 7, encadré « Attention ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte des divergences entre les Évangiles",
+  "avant": "et elles sont la marque de témoins indépendants, car des témoins concertés diraient tous la même chose.",
+  "apres": "et elles parlent pour la sincérité des évangélistes : Matthieu et Luc ont probablement utilisé Marc, et ils n’ont pas cherché à tout accorder.",
+  "raison": "Même erreur que dans le cours 4, leçon 3.",
+  "source": "Abrégé 18-la-formation-et-l-historicite-des-evangiles, leçon sur la question synoptique (« Trois auteurs indépendants n'auraient pas coupé la phrase au même mot ») ; cours 102/04, leçon 3.",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte de l'esclavage",
+  "avant": "et Léon XIV a demandé pardon en 2026 pour le retard de l’Église à le condamner.",
+  "apres": "et Léon XIV a demandé pardon en 2026, au nom de l’Église, après avoir rappelé que le Saint-Siège l’avait parfois légitimé et que l’Église avait tardé à le condamner.",
+  "raison": "Même raison que dans le cours 5, leçon 8.",
+  "source": "Magnifica humanitas 176.",
+  "gravite": "important"
+ }
+]
