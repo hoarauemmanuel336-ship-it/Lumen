@@ -1,0 +1,155 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « La guérison, espérée et non promise », 1er paragraphe",
+  "avant": "Le malade peut donc demander à guérir, et il s'en remet à Dieu.</p>",
+  "apres": "Le malade peut donc demander à guérir, et il s'en remet à Dieu. Dieu seul en juge : on ne dit pas d'un mort que la santé aurait nui à son salut.</p>",
+  "raison": "La condition « utile au salut » appelle une déduction qui blesse : s'il n'a pas guéri, c'est que sa santé l'aurait perdu. La leçon dit plus bas que nous ne savons pas pourquoi l'un guérit et l'autre non ; il faut le dire là où la condition est posée.",
+  "source": "Catéchisme 1520 (« si telle est la volonté de Dieu ») ; abrégé 42, leçon 3 (l'Église ne sait pas pourquoi celui-là souffre)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le pain de la route », dernier paragraphe",
+  "avant": "Le viatique demande de pouvoir avaler, ne fût-ce qu'une parcelle, et d'être assez conscient pour accueillir le Christ. On ne le remet donc pas au dernier moment.",
+  "apres": "Le viatique demande de pouvoir avaler, ne fût-ce qu'une parcelle d'hostie ou un peu du Sang du Christ, et d'être assez conscient pour l'accueillir. Comme avant toute communion, celui qui se sait en état de péché grave se confesse d'abord, si c'est possible. On ne remet donc pas le viatique au dernier moment.",
+  "raison": "Condition perdue : le viatique demande les mêmes dispositions que toute communion, la foi et l'état de grâce. Et le malade qui ne peut avaler l'hostie peut communier au Sang du Christ : une famille renoncerait à tort.",
+  "source": "cours 72/4, leçon 4, « La manière de communier » et « Les dispositions » (04.txt, l. 362 et 364)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Dès que le danger commence », 1er paragraphe",
+  "avant": "Un jugement de bon sens suffit, au besoin avec l'avis du médecin.",
+  "apres": "Un jugement de bon sens suffit, au besoin avec l'avis du médecin, et si l'on hésite encore sur la gravité du mal, l'onction est donnée (canon 1005).",
+  "raison": "Le canon 1005 règle trois doutes : l'usage de la raison, la gravité, la mort. L'abrégé donne le premier et le dernier, et oublie celui que les familles rencontrent le plus.",
+  "source": "canon 1005 ; cours 72/2, leçon 3 (02.txt, l. 210) ; cours 72/4, leçon 7 (04.txt, l. 674)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, question",
+  "avant": "Que peut-elle répondre, et que peut-elle faire ?",
+  "apres": "Que peut-elle répondre, et que peut-elle faire ? Il veut aussi savoir ce que fera le prêtre : que lui décrit-elle ?",
+  "raison": "« Je sais dire qui donne le sacrement, et par quels gestes » renvoie à cet exercice, qui ne demandait rien sur les gestes.",
+  "source": "CONSIGNE.md : chaque objectif est éprouvé par l'exercice que nomme son « Je sais… »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, corrigé",
+  "avant": "où sa voix compte dans la prière de la foi.</p></corrige>",
+  "apres": "où sa voix compte dans la prière de la foi.</p><p>Elle lui décrit la célébration : on prie pour lui, le prêtre pose les mains sur sa tête en silence, puis il l'oint d'huile sur le front et sur les mains, en demandant que l'Esprit Saint le réconforte et que le Seigneur le sauve et le relève.</p></corrige>",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "cours 72/2, leçons 9 et 10",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, 2e ligne",
+  "avant": "<td>Le même livre de la Bible dit de prier et de se soigner : {Siracide",
+  "apres": "<td>L'onction ne remplace pas la médecine. La Bible dit au malade de prier, et elle ajoute : {Siracide",
+  "raison": "« Le même livre » ne renvoie à aucun livre nommé. Et la réponse dit maintenant l'erreur elle-même.",
+  "source": "Siracide 38:9 et 38:12 ; cours 72/3, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'essentiel, 5e point",
+  "avant": "<li>Le malade reçoit l'onction et continue de se soigner.</li>",
+  "apres": "<li>L'onction ne remplace pas les soins.</li>",
+  "raison": "Tel quel, le point semble obliger à poursuivre tout traitement. L'Église admet qu'un malade renonce à un traitement trop lourd pour ce qu'il peut en attendre, comme le dit l'abrégé 42 ; un malade en fin de vie se croirait en faute.",
+  "source": "Catéchisme 2278 ; abrégé 42, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'essentiel, 3e point",
+  "avant": "<li>Elle rend la santé du corps quand cela est utile au salut.</li>",
+  "apres": "<li>Elle rend parfois la santé du corps, quand cela est utile au salut.</li>",
+  "raison": "Le concile de Trente dit « parfois » ; même formule que dans l'abrégé 20.",
+  "source": "cours 72/3, leçon 7 (03.txt, Trente, session XIV) ; abrégé 20, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "S'il se réveille, il pourra se confesser à son tour.",
+  "apres": "S'il se réveille, il confessera ses péchés graves.",
+  "raison": "La leçon dit que le malade guéri confesse ensuite ses péchés graves ; « pourra » en fait une simple possibilité.",
+  "source": "canon 988 § 1 ; cours 72/3, leçon 5 (03.txt, l. 463)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, l'essentiel, 2e point",
+  "avant": "<li>Tout fidèle en danger de mort qui peut communier est tenu de le recevoir, tant qu'il a encore toute sa conscience.</li>",
+  "apres": "<li>Tout fidèle en danger de mort qui peut communier est tenu de le recevoir, et l'on n'attend pas qu'il perde conscience.</li>",
+  "raison": "« Tant qu'il a encore toute sa conscience » se lit comme une limite : le malade affaibli ou un peu confus n'y serait plus tenu, ou n'y aurait plus droit. Le canon 922 demande seulement de ne pas trop attendre.",
+  "source": "canons 921 § 1 et 922 ; cours 72/4, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "La vieille dame peut recevoir l'onction, à cause de l'âge qui l'affaiblit, et aussi le viatique, puisque sa vie est en danger.",
+  "apres": "La vieille dame peut recevoir l'onction, à cause de l'âge qui l'affaiblit, et elle doit recevoir aussi le viatique, puisque sa vie est en danger.",
+  "raison": "Le corrigé oblige le soldat et laisse la malade libre : l'obligation est la même pour les deux.",
+  "source": "canon 921 § 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « La lettre de Jacques », sous le tableau",
+  "avant": "Au seizième siècle, Luther y voit un usage des hommes plutôt qu'un sacrement, et Calvin un don de guérison propre aux premiers temps, disparu depuis.",
+  "apres": "Au seizième siècle, Luther refuse d'y voir un sacrement : en faire un serait une invention des hommes. Calvin y voit un don de guérison propre aux premiers temps, disparu depuis.",
+  "raison": "Luther tient pour humaine l'idée d'en faire un sacrement ; le cours ne lui fait pas dire que la lettre décrit un usage des hommes.",
+  "source": "cours 72/1, leçon 5 (01.txt, l. 525 et 542) ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, l'essentiel, 1er point",
+  "avant": "institué par le Christ et promulgué par l'apôtre Jacques.</li>",
+  "apres": "institué par le Christ et promulgué par Jacques, « frère du Seigneur ».</li>",
+  "raison": "Le prérequis définit les Apôtres comme les Douze : le novice prendrait ce Jacques pour l'un des Douze, alors que la leçon et l'abrégé 20 le présentent comme le frère du Seigneur.",
+  "source": "abrégé 20, leçons 1 et 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Pour qui », explication de « La mort certaine »",
+  "avant": "tant qu’un doute subsiste, l’onction est donnée, sous condition.</p>",
+  "apres": "tant qu’un doute subsiste, l’onction est donnée.</p>",
+  "raison": "Le canon 1005 dit que le sacrement « sera administré », sans condition. « Sous condition » appartenait à la discipline d'avant 1983 ; le texte du rituel accordé au Code de 1983 (n. 15) dit seulement de donner le sacrement.",
+  "source": "canon 1005 ; Pastoral Care of the Sick (1983), introduction, n. 15 ; cours 72/2, leçon 4 ; 72/4, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Pour qui », explication de « L'agonie »",
+  "avant": "Quand la mort presse, le sacrement qui passe en premier est d’ailleurs le viatique, la dernière communion.",
+  "apres": "Quand la mort presse, le viatique, la dernière communion, passe d’ailleurs avant l’onction.",
+  "raison": "La confession vient d'abord, comme le dit plus bas le même diagramme.",
+  "source": "cours 72/4, leçon 7, « Quand le temps presse »",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Le viatique », le concile de Nicée",
+  "avant": "ne doit être privé de la communion, ce dernier viatique si nécessaire, même",
+  "apres": "ne doit être privé de la communion, ce « dernier et très nécessaire viatique », même",
+  "raison": "« Si nécessaire » se lit « au besoin » ; le concile dit « très nécessaire ».",
+  "source": "concile de Nicée, canon 13 ; cours 72/4, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:72",
+  "ou": "cours 3, leçon 7, encadré Attention",
+  "avant": "et Dieu a jugé que le retour à la santé ne servait pas son salut.",
+  "apres": "et Dieu seul sait pourquoi la santé ne lui a pas été rendue.",
+  "raison": "Dite à des endeuillés, la phrase affirme une raison que personne ne connaît dans un cas particulier. Le principe (la santé est rendue quand elle sert au salut) reste enseigné dans la leçon.",
+  "source": "Catéchisme 1520 ; cours 42 et abrégé 42, leçon 3",
+  "gravite": "important"
+ }
+]

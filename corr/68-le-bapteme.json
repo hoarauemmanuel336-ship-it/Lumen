@@ -1,0 +1,137 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1 (ligne 148)",
+  "avant": "Dans le deuxième, les rôles sont partagés, alors qu'une même personne doit verser et parler : le baptême est au moins douteux, et l'on prévient le prêtre.",
+  "apres": "Dans le deuxième, il n'y a pas de baptême : la même personne doit verser l'eau et parler, et aucune des deux n'a fait l'acte entier. On prévient aussitôt le prêtre.",
+  "raison": "L'eau et les paroles ne s'additionnent pas quand deux personnes se les partagent : le baptême est nul. « Au moins douteux » laisse croire qu'il a pu avoir lieu.",
+  "source": "Cours 68/02.txt lignes 245 et 273 (« pas de baptême », « nul ») ; saint Thomas, IIIa, q. 67, a. 6, réponse 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, encadré après les limbes (ligne 416)",
+  "avant": "L'espérance de l'Église console ceux qui n'ont pas pu baptiser. S'appuyer sur elle pour attendre serait de la présomption, qui compte",
+  "apres": "L'espérance de l'Église console ceux qui n'ont pas pu baptiser. Des parents dont l'enfant est mort pendant qu'ils préparaient son baptême n'ont pas à se le reprocher : les premières semaines servent à cela. Compter sur cette espérance pour ne pas se presser serait autre chose : de la présomption, qui compte",
+  "raison": "Placée juste après l'enfant mort, la phrase peut faire croire à des parents en deuil, surpris pendant la préparation, qu'ils ont péché par présomption. Le droit leur laisse ce temps.",
+  "source": "Canon 867, § 1 ; cours 68/08.txt lignes 856, 926 et 968",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Pourquoi le Catéchisme emploie-t-il le mot assurer » (ligne 345)",
+  "avant": "Pour les autres voies, Dieu seul voit la foi et la charité d'une personne. L'Église peut espérer pour elle, sans pouvoir rien promettre.",
+  "apres": "Le désir, lui, dépend de la foi et de la charité d'une personne, que Dieu seul voit. L'Église espère pour elle, sans pouvoir le constater comme elle constate un baptême.",
+  "raison": "« Les autres voies » comprennent le martyre, alors que l'Église honore comme saints des martyrs non baptisés ; et « rien promettre » contredit le tableau de la même leçon, où le désir du catéchumène « lui assure le salut ».",
+  "source": "Catéchisme, n. 1258 et 1259 ; cours 68/06.txt lignes 898 et 902",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, geste d'urgence, étape 3 (ligne 108)",
+  "avant": "<li>Dire soi-même, en versant : « Je te baptise",
+  "apres": "<li>Dire soi-même, en versant, avec la volonté de donner le baptême de l'Église : « Je te baptise",
+  "raison": "La liste est ce que le lecteur retiendra pour agir ; il y manque l'intention, sans laquelle il n'y a pas de baptême.",
+  "source": "Catéchisme, n. 1256 ; cours 68/08.txt lignes 229 et 278",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère 1547 (ligne 263)",
+  "avant": "définit que ce baptême est vrai, même donné par des hérétiques, des baptisés qui rejettent une vérité de la foi, si celui qui baptise veut faire ce que fait l'Église.",
+  "apres": "définit que le baptême donné au nom de la Trinité est vrai, même donné par des hérétiques, des baptisés qui rejettent une vérité de la foi, si celui qui baptise veut faire ce que fait l'Église.",
+  "raison": "« Ce baptême » ne dit plus lequel, et la condition de la formule trinitaire, qui est dans le canon, se perd.",
+  "source": "Trente, session VII, canon 4 sur le baptême ; cours 68/05.txt, leçon 6 ; diagramme, 1547",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Ce que cela ne dit pas », encadré (ligne 342)",
+  "avant": "Celui qui peut être baptisé et refuse de l'être n'en a pas le désir.",
+  "apres": "Celui qui sait que le Christ le demande, qui peut le recevoir et le refuse n'en a pas le désir.",
+  "raison": "Sans cette condition, la phrase vise aussi celui qui a entendu parler du baptême sans avoir pu, sans faute, en reconnaître la nécessité ; la même leçon dit qu'il peut être sauvé.",
+  "source": "Lumen gentium 14 et 16 ; Catéchisme, n. 1260",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1, énoncé (ligne 435)",
+  "avant": "Ton baptême d'enfant n'a donc pas de valeur. »",
+  "apres": "Ton baptême d'enfant n'a donc pas de valeur, et l'on aurait dû te laisser choisir. »",
+  "raison": "Le « Je sais… » 1 promet les raisons du baptême et la réponse à deux objections ; l'énoncé n'en posait qu'une.",
+  "source": "Objectif 1 et « Je sais… » 1 de la leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1 (ligne 436)",
+  "avant": "Mais dans le baptême, le Christ agit le premier. J'ai été baptisé",
+  "apres": "Mais dans le baptême, le Christ agit le premier. Je suis né privé de la vie de Dieu, et il me l'a donnée avant que je puisse rien offrir. J'ai été baptisé",
+  "raison": "Le corrigé ne donnait pas les deux premières raisons de la leçon, le besoin et le don.",
+  "source": "Catéchisme, n. 1250 ; cours 68/07.txt, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1, fin (ligne 436)",
+  "avant": "Si l'ami invoque la liberté de l'enfant, on répond que l'acte de foi reste à faire, et qu'il reste libre.",
+  "apres": "Sur le choix : « Mes parents ont choisi pour moi ma langue aussi. L'acte de foi restait à faire, et il est resté libre. »",
+  "raison": "La seconde objection est maintenant dans l'énoncé : le corrigé y répond.",
+  "source": "Cours 68/07.txt, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3 (ligne 442)",
+  "avant": "elle l'espère. Une certitude inventée se retournerait un jour contre elle.</p>",
+  "apres": "elle l'espère.</p>",
+  "raison": "Affirmation que rien n'appuie dans le cours, et dure à lire pour un parent en deuil. « Elle l'espère » suffit.",
+  "source": "Cours 68/08.txt lignes 1007 et 1008",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:68",
+  "ou": "cours 2, leçon 5, exercice « Lire les Actes »",
+  "avant": "Dans les Actes, les apôtres baptisaient au nom de Jésus.",
+  "apres": "Dans les Actes, les Apôtres baptisaient au nom de Jésus.",
+  "raison": "« Apôtres » pour les Douze (relevé par le rédacteur, confirmé).",
+  "source": "documentation/cours.md, ligne 44",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:68",
+  "ou": "cours 6, leçon 10, corrigé",
+  "avant": "et l’a commandé à ses apôtres.",
+  "apres": "et l’a commandé à ses Apôtres.",
+  "raison": "« Apôtres » pour les Douze (relevé par le rédacteur, confirmé).",
+  "source": "documentation/cours.md, ligne 44",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:68",
+  "ou": "cours 7, leçon 1, L'essentiel",
+  "avant": "vient de la Tradition, qui l’atteste explicitement depuis le IIe siècle.</li>",
+  "apres": "vient de la Tradition ; le Catéchisme la dit attestée explicitement depuis le IIe siècle.</li>",
+  "raison": "La leçon 2 dit que les textes du IIe siècle sont des indices et que les témoignages explicites viennent ensuite : la phrase s'attribue au Catéchisme (relevé par le rédacteur, confirmé).",
+  "source": "Catéchisme, n. 1252 ; cours 68/07.txt lignes 117 et 121",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:68",
+  "ou": "cours 7, leçon 1, corrigé",
+  "avant": "mais de la Tradition, qui atteste la pratique explicitement depuis le IIe siècle.",
+  "apres": "mais de la Tradition ; le Catéchisme dit la pratique attestée explicitement depuis le IIe siècle.",
+  "raison": "Même phrase que dans L'essentiel, non vue par le rédacteur.",
+  "source": "Catéchisme, n. 1252",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:68",
+  "ou": "cours 8, leçon 3, exercice « Trouver l'erreur », corrigé (b)",
+  "avant": "celui qui baptise doit à la fois verser l’eau et dire les paroles. Le baptême est douteux.</p>",
+  "apres": "celui qui baptise doit à la fois verser l’eau et dire les paroles. Aucun des deux n’a fait l’acte entier : il n’y a pas de baptême.</p>",
+  "raison": "Le cours 2, leçon 3, dit deux fois que ce baptême est nul ; le cours 8 le disait douteux.",
+  "source": "Cours 68/02.txt lignes 245 et 273 ; saint Thomas, IIIa, q. 67, a. 6, réponse 3",
+  "gravite": "important"
+ }
+]

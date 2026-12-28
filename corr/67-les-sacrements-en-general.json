@@ -1,0 +1,137 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3 (Préparer son cœur)",
+  "avant": "L'homme met un obstacle. L'eucharistie suppose l'état de grâce, et il lui faut d'abord se repentir et se confesser.",
+  "apres": "L'homme met un obstacle, et il ajoute une faute grave, un sacrilège, parce que l'eucharistie suppose l'état de grâce. Il lui faut d'abord se repentir et se confesser.",
+  "raison": "Le corrigé laisse croire que communier en se sachant en péché grave est seulement inutile. Le cours, sur le même cas, dit qu'il ajoute un nouveau péché.",
+  "source": "cours 6, 06.txt l. 505 et 547 (1 Corinthiens 11:27-29)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie I, encadré Attention",
+  "avant": "Celui qui donne un sacrement en état de péché mortel commet un sacrilège, c'est-à-dire qu'il traite indignement une chose sainte.",
+  "apres": "Le prêtre qui célèbre un sacrement en se sachant en état de péché mortel, sans s'être d'abord réconcilié avec Dieu, commet un sacrilège, c'est-à-dire qu'il traite indignement une chose sainte.",
+  "raison": "Condition perdue : le prêtre conscient d'une faute grave se confesse d'abord ou, s'il ne le peut pas et doit célébrer, fait un acte de contrition parfaite. Et « celui qui donne » viserait aussi l'infirmière qui baptise en urgence, donnée en exemple à la leçon 3.",
+  "source": "cours 5, 05.txt l. 876-883 ; canon 916",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie II, premier paragraphe",
+  "avant": "Les réformateurs du XVIe siècle demandent, pour chaque sacrement, trois choses attestées par l'Écriture seule",
+  "apres": "La plupart des réformateurs du XVIe siècle demandent, pour chaque sacrement, trois choses attestées par l'Écriture seule",
+  "raison": "La phrase suivante dit qu'ils ne trouvent ces trois choses que pour le baptême et la Cène. Melanchthon, compagnon de Luther, tenait aussi l'absolution pour un vrai sacrement.",
+  "source": "cours 3, 03.txt l. 307, 313 et 318",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie I, définition d'ex opere operato",
+  "avant": "Le sacrement donne la grâce par le fait même que le rite est réellement accompli, en vertu",
+  "apres": "Le sacrement donne la grâce, à celui qui n'y met pas d'obstacle, par le fait même que le rite est réellement accompli, en vertu",
+  "raison": "La condition que Trente met dans son canon 6 manque dans la définition, alors qu'elle est dans le mot clé de la même leçon.",
+  "source": "cours 2, 02.txt l. 918-919 ; Trente, session VII, canon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 1, énoncé",
+  "avant": "Dans un baptême, quelles sont la matière et la forme ? L'Église",
+  "apres": "Dans un baptême, quelles sont la matière et la forme, et qui est le ministre ? L'Église",
+  "raison": "L'objectif 1 demande de reconnaître aussi le ministre, et aucun exercice ne l'éprouve.",
+  "source": "objectif 1 de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "La forme est « Je te baptise au nom du Père, et du Fils, et du Saint-Esprit ». L'eau appartient",
+  "apres": "La forme est « Je te baptise au nom du Père, et du Fils, et du Saint-Esprit ». Le ministre est l'évêque, le prêtre ou le diacre, et toute personne en cas de nécessité. L'eau appartient",
+  "raison": "Réponse à la question ajoutée dans l'énoncé.",
+  "source": "tableau de la même leçon ; cours 5, 05.txt l. 256",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Je sais » 1",
+  "avant": "Je sais reconnaître la matière et la forme, et dire ce que l'Église peut y changer.",
+  "apres": "Je sais reconnaître la matière, la forme et le ministre, et dire ce que l'Église peut changer.",
+  "raison": "Même raison : l'affirmation reprend l'objectif entier.",
+  "source": "objectif 1 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1 (Rassurer sans excuser)",
+  "avant": "L'indignité du ministre pèse sur lui et n'ôte rien au don.",
+  "apres": "C'est le sens d'<i>ex opere operato</i> : le don vient du Christ qui agit dans le rite, et l'indignité du ministre ne pèse que sur lui.",
+  "raison": "L'objectif 1 et son « Je sais… » demandent d'expliquer l'expression, que l'exercice ne nomme pas.",
+  "source": "cours 6, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie III, tableau des trois cas",
+  "avant": "Un adulte se fait baptiser pour plaire à sa famille, sans foi ni repentir",
+  "apres": "Un adulte veut le baptême pour plaire à sa famille, mais sans foi ni repentir",
+  "raison": "Le même passage vient de dire que, sans la volonté de recevoir, le sacrement est invalide. Il faut donc dire qu'il le veut.",
+  "source": "cours 6, 06.txt l. 508",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 (Valide ou licite ?)",
+  "avant": "La messe au pain de riz est invalide, car la matière manque.",
+  "apres": "La messe au pain de riz est invalide, car la matière manque : on n'a plus à demander si elle est licite, puisqu'il n'y a pas eu de messe.",
+  "raison": "L'énoncé demande deux réponses pour chaque cas ; la seconde manquait.",
+  "source": "cours 4, 04.txt l. 863",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2 (Le plus grand sans marque)",
+  "avant": "On la reçoit souvent parce qu'elle est une nourriture.",
+  "apres": "On la reçoit souvent parce qu'elle est une nourriture. La pénitence, l'onction et le mariage ne donnent pas non plus de place nouvelle dans ce culte.",
+  "raison": "L'objectif 2 porte sur les quatre sacrements sans caractère ; le corrigé ne parlait que d'un.",
+  "source": "cours 7 ; partie II de la même leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1 (Trois questions)",
+  "avant": "Il se confesse, et la grâce de son baptême lui est donnée.",
+  "apres": "Il se confesse, et l'enseignement commun des théologiens tient que la grâce de son baptême lui est alors donnée.",
+  "raison": "Degré d'autorité : la leçon 5 dit que cette doctrine n'est pas définie.",
+  "source": "cours 6, 06.txt l. 508 et 814-824",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:67",
+  "ou": "cours 1, leçon 8, L'essentiel",
+  "avant": "L’institution est immédiate : le Christ lui-même a voulu chaque sacrement, les Apôtres l’ont transmis sans l’inventer.",
+  "apres": "Les théologiens tiennent pour certain que l’institution est immédiate : le Christ lui-même a voulu chaque sacrement, les Apôtres l’ont transmis sans l’inventer.",
+  "raison": "Erreur 1 du rédacteur, confirmée : le corps de la leçon dit que Trente ne l'a pas défini en propres termes.",
+  "source": "cours 1, 01.txt l. 652",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Institués par le Christ »",
+  "avant": "L’institution est immédiate : les Apôtres ont transmis ces signes, ils ne les ont pas inventés.",
+  "apres": "Les théologiens tiennent aussi pour certain que l’institution est immédiate : les Apôtres ont transmis ces signes, ils ne les ont pas inventés.",
+  "raison": "Erreur 2 du rédacteur, confirmée : après « Trente l'a défini », la phrase paraît définie elle aussi.",
+  "source": "cours 1, 01.txt l. 652",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "introduction de la figure sur Trente",
+  "avant": "forment encore aujourd’hui la charpente de la doctrine des sacrements en général.",
+  "apres": "forment encore aujourd’hui la charpente de cette doctrine.",
+  "raison": "Erreur 3 du rédacteur, confirmée : répétition de « sacrements en général » dans la même phrase.",
+  "source": "la phrase elle-même",
+  "gravite": "léger"
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, définition du péché mortel",
+  "avant": "Si l'une de ces conditions manque, le péché est véniel : il blesse cet amour sans le détruire.",
+  "apres": "Le péché est véniel quand la matière est légère, ou quand la pleine conscience ou le plein consentement manquent : il blesse cet amour sans le détruire. Là où l'on n'a rien voulu, il n'y a pas de péché.",
+  "raison": "Prise à la lettre, la phrase fait un péché véniel d'un acte subi ou involontaire, puisque le consentement « manque ». Elle contredit la leçon 4 (« Ce que l'on a subi n'est pas un péché ») et peut blesser une victime.",
+  "source": "Catéchisme 1862 ; cours 4, leçons 3 et 4",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Je vous pardonne », conditions de l'absolution",
+  "avant": "si elle refuse de réparer alors qu'elle le peut, ou de pardonner. Le prêtre",
+  "apres": "si elle refuse de réparer alors qu'elle le peut, ou si elle garde une haine qu'elle ne veut pas abandonner. Souffrir encore du mal qu'on a subi, ou demander justice, n'est pas refuser de pardonner. Le prêtre",
+  "raison": "La précision du cours (« il garde une haine qu'il ne veut pas abandonner ») est perdue. Sans elle, une victime qui souffre encore ou qui a porté plainte se croit privée d'absolution.",
+  "source": "cours 6, leçon 11 (familles de refus) ; Catéchisme 2843",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Par amour ou par crainte »",
+  "avant": "une impulsion de l'Esprit Saint. Que cette crainte suffise dans le sacrement est l'enseignement commun de l'Église ; il reste permis de discuter si elle doit déjà contenir un début d'amour.",
+  "apres": "une impulsion de l'Esprit Saint, et qu'elle dispose à recevoir la grâce dans le sacrement. Que, jointe à l'absolution, elle suffise au pardon est l'enseignement commun de l'Église ; il reste permis de discuter si elle doit déjà contenir un début d'amour.",
+  "raison": "Le mot du concile, « dispose », manque : il porte le degré ferme, et « suffit » le degré commun. L'abrégé 53 dit « dispose ». Et « cette crainte » oublie l'autre motif, la laideur du péché.",
+  "source": "Trente, session XIV, chapitre 4 ; Catéchisme 1453 ; cours 3, leçons 7 et 8 ; abrégé 53",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, essentiel 4",
+  "avant": "ou de la crainte ; jointe à l'absolution, elle suffit au pardon.",
+  "apres": "ou de la crainte ; elle dispose au pardon et, selon l'enseignement commun de l'Église, elle suffit quand l'absolution s'y joint.",
+  "raison": "même degré d'autorité à garder dans L'essentiel",
+  "source": "cours 3, leçon 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": "Seule, elle ne remet pas le péché mortel, elle y prépare.",
+  "apres": "Seule, elle ne remet pas le péché mortel ; elle dispose à en recevoir le pardon.",
+  "raison": "« elle y prépare » se lit « elle prépare au péché mortel »",
+  "source": "cours 3, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, protestants et Orient",
+  "avant": "Les luthériens ont gardé l'absolution privée, sans obliger à énumérer ses péchés. Calvin comprenait",
+  "apres": "Les luthériens ont gardé l'absolution privée, sans obliger à énumérer ses péchés ni compter d'ordinaire la pénitence parmi les sacrements au sens strict. Calvin n'y voyait pas un sacrement et comprenait",
+  "raison": "Le paragraphe ne dit pas ce que les réformateurs refusent ; la phrase sur l'Orient (« comptent elles aussi ») reste sans contraste.",
+  "source": "cours 1, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, protestants et Orient",
+  "avant": "Les Églises d'Orient, séparées de Rome bien avant la Réforme, comptent elles aussi",
+  "apres": "Les Églises orthodoxes et les anciennes Églises d'Orient, séparées de Rome bien avant la Réforme, comptent elles aussi",
+  "raison": "Les orthodoxes ne sont nommés nulle part, et la phrase range parmi les Églises séparées les Églises orientales catholiques, unies à Rome.",
+  "source": "cours 1, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, formule d'Orient",
+  "avant": "Les Églises d'Orient absolvent par une formule",
+  "apres": "Les Églises d'Orient absolvent d'ordinaire par une formule",
+  "raison": "nuance du diagramme et du cours",
+  "source": "cours 6, leçon 3 ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, objectif 2",
+  "avant": "<li>Dire qui peut absoudre, et quand l'absolution attend.</li>",
+  "apres": "<li>Dire quand l'absolution se donne, et quand elle doit attendre.</li>",
+  "raison": "Aucun exercice n'éprouve « qui peut absoudre », et le « Je sais… » 2 ne le reprend pas.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1",
+  "avant": "Elle a peur d'oublier des fautes et de ne plus savoir les prières. Que lui dites-vous ?",
+  "apres": "Elle a peur d'oublier des fautes et ne sait plus comment cela se passe. Que lui dites-vous ?",
+  "raison": "L'objectif 1 et le « Je sais… » 1 demandent de décrire le déroulement ; la question ne le demandait pas.",
+  "source": "CONSIGNE.md",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1",
+  "avant": "Pour l'acte de contrition, une phrase suffit. »",
+  "apres": "Il te donnera une pénitence à faire ensuite, tu diras ton regret à Dieu, une phrase suffit, et il prononcera l'absolution. »",
+  "raison": "Le corrigé s'arrêtait avant la pénitence et l'absolution.",
+  "source": "leçon 5, « Le déroulement »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, retenir",
+  "avant": "Celui qui revient n'a qu'à dire depuis combien de temps il est parti, puis ses péchés, simplement.",
+  "apres": "Celui qui revient avec un vrai regret n'a qu'à dire depuis combien de temps il est parti, puis ses péchés, simplement.",
+  "raison": "« n'a qu'à » efface le regret, sans lequel rien n'est remis",
+  "source": "cours 3 ; Catéchisme 1451",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte « Avec les autres »",
+  "avant": "Celui à qui l'on a pardonné demande pardon à son tour, et pardonne.",
+  "apres": "Celui à qui l'on a pardonné est poussé à demander pardon à son tour, et à pardonner.",
+  "raison": "Un fruit qui grandit, et non un résultat immédiat : la phrase d'origine peut accabler celui qui n'arrive pas encore à pardonner.",
+  "source": "diagramme, « La paix avec les frères »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, péchés mortels",
+  "avant": "après un examen sérieux, même cachés. On nomme",
+  "apres": "après un examen sérieux, même ceux du cœur, comme un désir grave auquel on a consenti. On nomme",
+  "raison": "« même cachés » n'est pas expliqué et se confond avec le péché que l'on cache au prêtre, deux paragraphes plus loin.",
+  "source": "Catéchisme 1456 ; cours 4, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, scrupule",
+  "avant": "garder le même confesseur et lui obéir, même quand il demande",
+  "apres": "garder le même confesseur et s'en remettre à lui sur ce point, même quand il demande",
+  "raison": "L'obéissance conseillée porte sur le scrupule seul ; dite sans limite, elle peut couvrir une emprise.",
+  "source": "cours 3, leçon 10 ; cours 7, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "ne plus revenir sur le passé ; lui obéir fait partie du remède.",
+  "apres": "ne plus revenir sur le passé ; lui faire confiance sur ce point fait partie du remède.",
+  "raison": "même raison",
+  "source": "cours 7, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, définition de la faute",
+  "avant": "Dieu seul la remet, et aucune œuvre ne la rachète.",
+  "apres": "Dieu seul la remet, et aucune œuvre humaine ne la rachète.",
+  "raison": "L'œuvre du Christ, elle, la rachète.",
+  "source": "diagramme, « La faute »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, définition de la peine temporelle",
+  "avant": "où sont purifiés ceux qui meurent dans l'amitié de Dieu.",
+  "apres": "où sont purifiés ceux qui meurent dans l'amitié de Dieu sans être encore entièrement purifiés.",
+  "raison": "Telle quelle, la phrase envoie au purgatoire tous ceux qui meurent en état de grâce ; le mot clé, lui, est juste.",
+  "source": "Catéchisme 1030",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "Ses confessions n'ont rien remis depuis qu'il cache cette faute, mais rien n'est perdu.",
+  "apres": "Tant qu'il taisait exprès cette faute, ses confessions n'ont rien remis, mais rien n'est perdu.",
+  "raison": "C'est le silence voulu qui rend la confession nulle.",
+  "source": "cours 4, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "reprendre les péchés mortels dits depuis.",
+  "apres": "reprendre les péchés mortels dits ce jour-là et depuis.",
+  "raison": "accord avec la leçon 4",
+  "source": "leçon 4 de l'abrégé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le pouvoir de pardonner, les clés promises",
+  "avant": "Je te donnerai les clés du royaume des cieux",
+  "apres": "Je te donnerai les clés du royaume des Cieux",
+  "raison": "majuscule de la Chérubin",
+  "source": "Matthieu 16:19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le secret, martyrs du sceau",
+  "avant": "saint Jean Népomucène, à Prague, à la fin du XIVe siècle, et saint Jean Sarkander",
+  "apres": "saint Jean Népomucène, à Prague, à la fin du XIVe siècle, selon une tradition ancienne dont les historiens discutent la part, et saint Jean Sarkander",
+  "raison": "degré de certitude perdu",
+  "source": "cours 4, leçon 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la formule d'absolution, le latin",
+  "avant": "Le noyau requis pour que l’absolution soit valide est « je t’absous » ; le reste",
+  "apres": "Selon l’opinion commune des théologiens, le noyau requis pour que l’absolution soit valide est « je t’absous », auquel beaucoup joignent « de tes péchés » ; le reste",
+  "raison": "degré d'autorité perdu",
+  "source": "cours 6, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "exercer le ministère, retenir",
+  "avant": "celui qui refuse de quitter un péché grave, de réparer ou de pardonner ne peut pas être absous.",
+  "apres": "celui qui refuse de quitter un péché grave ou de réparer, ou qui garde une haine qu’il ne veut pas abandonner, ne peut pas être absous.",
+  "raison": "même perte de nuance que dans l'abrégé",
+  "source": "cours 6, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:71",
+  "ou": "cours 4, leçon 3, encadré sur les complices",
+  "avant": "Le secret qui couvre la confession protège aussi ceux dont on parle.</p></attention>",
+  "apres": "Le secret qui couvre la confession protège aussi ceux dont on parle.</p></attention>\n<attention><p>Ce que l’on a subi n’est pas un péché. La personne abusée, violentée ou contrainte n’est pas coupable de ce qu’on lui a fait et n’a pas à le confesser. Si elle veut en parler au prêtre, elle le peut, et elle reste libre d’en parler à qui elle veut et de porter plainte.</p></attention>",
+  "raison": "manque relevé par le rédacteur, confirmé : aucun des huit cours ne le dit",
+  "source": "Catéchisme 1857 et 1859 ; cours 4, leçons 3 et 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:71",
+  "ou": "cours 6, leçon 11, familles de refus",
+  "avant": "<b>Matthieu 6:15</b></li>\n</ul>\n<definition terme=\"Occasion prochaine de péché\">",
+  "apres": "<b>Matthieu 6:15</b> Souffrir encore du mal qu’on a subi, ou demander justice, n’est pas refuser de pardonner.</li>\n</ul>\n<definition terme=\"Occasion prochaine de péché\">",
+  "raison": "Une victime peut se croire visée ; le Catéchisme dit qu'il n'est pas en notre pouvoir de ne plus sentir l'offense.",
+  "source": "Catéchisme 2843",
+  "gravite": "léger"
+ }
+]
