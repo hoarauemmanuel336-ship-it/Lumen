@@ -27,3 +27,11 @@ L'État n'est-il qu'un gendarme ? L'Église a sacré des rois : a-t-elle changé
 - Le vocabulaire hébreu de l'étranger au-delà de « ger », la Journée mondiale du migrant, le plan d'Erga migrantes (9.2, 9.9, 9.10).
 - Les noms savants de l'écologie (anthropocentrisme dévié, biocentrisme), le péché écologique, l'histoire de la Journée du 1er septembre (10.4, 10.9, 10.11).
 - Les traités sur les armes un par un, le récit complet du Beagle (11.3, 11.4, 11.9).
+
+## Relecture
+Aucune faute de sens trouvée. Comparés aux cours 5 à 11 : loi de 1905 et Pie X, 1864-1965, contrainte admise par Augustin et Thomas, rapport 2025, ONU, accords de 1933 et 2018, dette et commerce, Catéchisme 2241, 2309 et 2315, Magnifica humanitas 192, dissuasion, Rwanda, note de 2002 sur le vote. Les erreurs de corrections-par-cours/93.txt (salaire familial, Kolbe, encyclique de 1937) ne concernent pas cette initiation et n'y sont pas.
+Précisions ajoutées :
+- L8 : ne pas séparer une famille sans nécessité grave (cours 9.6) ; aider une famille musulmane à trouver un lieu où prier, à côté de l'église non prêtée (cours 9.10).
+- L9 : l'accès à l'eau potable, droit fondamental (Laudato si' 30 ; cours 10.3 et diagramme).
+- L11 : un État ne possède que les armes que demande sa défense (cours 11.4) ; l'emploi de la force contre un État qui massacre passe par une décision du Conseil de sécurité (cours 11.8), dans le texte et dans le corrigé.
+À trancher : rien.

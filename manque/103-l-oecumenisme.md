@@ -25,3 +25,10 @@ La paire couvre les dix cours du thème (cent huit leçons) et tenait en cinq le
 - La suite des rapports de chaque commission (Munich, Bari, Valamo, Chieti, ARCIC, rapports réformés, méthodistes, baptistes) : l'initiation en donne la méthode, la valeur et deux ou trois exemples.
 - L'anaphore d'Addaï et Mari, Chieti et Alexandrie, les Réponses de 2007, les canons de Trente un par un, le quadrilatère de Lambeth, le débat sur le mot « defectus » : débats de spécialistes.
 - Les vieux-catholiques d'Utrecht en détail (Codde, le jansénisme), Topeka et Azusa Street jour par jour : histoire détaillée.
+
+## Relecture
+Relue en entier avec le diagramme et le plan des dix cours ; aucune des erreurs de `corrections-par-cours/103.txt` n'est revenue.
+- Fautes de sens corrigées : la double prédestination de Calvin était adoucie (leçon 4, texte et corrigé) ; les accords sur le Christ commencent en 1971, et non en 1973, et n'ont pas été signés avec toutes les Églises (leçon 2) ; « il n'avait pas changé de foi », d'Henri VIII, devient « changé d'avis sur les sacrements » (leçon 5) ; « tous les autres membres » du Conseil œcuménique laissait croire que l'Église catholique en est membre (leçon 7) ; Avaraïr est de l'année de Chalcédoine, non du même moment (leçon 2) ; Innocent III accepta ensuite l'Empire latin (leçon 3).
+- Ajouté : la messe et le mémorial, avec un exercice (leçon 4, d'après le cours 4, l. 6) ; « tu es Pierre » et la lecture orthodoxe de ce texte, les « deux poumons » (leçon 3) ; les raisons de l'Église sur l'ordination des femmes et celles des anglicans (leçon 5) ; ce qu'est un fondamentaliste (leçon 6) ; Taizé (leçon 8) ; le mot « génocide » (leçon 2).
+- Mariage mixte : l'information de l'autre époux ne se lit pas dans les cours 103, mais dans le thème 105 (canon 1125) ; elle est juste.
+- À trancher : rien.

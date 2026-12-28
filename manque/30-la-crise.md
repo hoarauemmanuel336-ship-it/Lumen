@@ -15,3 +15,10 @@
 - Les œuvres de Pierre d'Ailly et de Gerson au-delà de leur idée ; les origines juridiques du conciliarisme.
 - Žižka et le récit des batailles ; les Églises tchèques d'aujourd'hui.
 - Les textes discutés sur le Filioque (canon 7 d'Éphèse, saint Basile, saint Maxime), l'épiclèse, l'ordre des patriarcats, la matière de l'ordre et Pie XII, le sort des enfants morts sans baptême : débats de spécialistes ou autre sujet.
+
+## Relecture
+Corrections du cours (30.txt) : aucune erreur revenue ; les autres thèmes n'en ont aucune sur ces sujets.
+Corrigé, sens : l'Université de Paris n'a proposé que trois voies en 1394 (cession, arbitrage, concile) ; la force avait été essayée avant, la rencontre est l'idée de Benoît XIII ; sa réponse sur l'engagement pris avant l'élection est dite ; les papes de Pise sont restés sur la liste officielle dans toute la première moitié du XXe siècle, et non « au début » ; Benoît XII n'a pas enrichi sa famille.
+Ajouté : ne pas confondre les deux antipapes d'Avignon avec les sept papes (leçon 3) ; Martin V refuse déjà l'appel au concile en 1418 (leçon 6) ; Brigitte demande aussi la réforme, ce que le bilan 3 supposait (leçon 1) ; l'introduction annonce « hors de l'Église, pas de salut ».
+Points signalés, vérifiés sur les cours : indulgence, Juifs, Wyclif, Filioque, Lumen gentium 14 et 16, partage foi et usage du bilan. L'exemple du mensonge pardonné n'est pas dans les cours, mais il dit la même chose que celui de la vitre brisée (cours 71/08, leçon 1) : gardé.
+À trancher : rien.
