@@ -90,3 +90,4 @@ posé : 33-vatican-ii-et-apres
 posé : 34-le-dieu-unique
 posé : 35-la-trinite-revelee
 posé : 36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs
+posé : 36-les-processions-les-relations-et-les-personnes
