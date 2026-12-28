@@ -148,7 +148,6 @@ NOTE 94 : majuscules « Apôtres » à reporter aussi dans contenu/audios/94-la-
 NOTE 98 : ne pas suivre le point 1 de erreurs-98-le-droit (modification du Code bien à l'étude)
 FINI : 97-le-moyen-age
 FINI : 97-de-saint-ignace-au-xxe-siecle
-FINI : 101-la-mission
 FINI : 103-l-oecumenisme
 À DÉCIDER : cours 99/7 leçon 9, phrase « Si un enfant révèle une violence… » (relecture-99, partie 3) ; note « Un chemin d'espérance » (Nostra aetate, 16 sept. 2026) absente des cours 104 ; rapport du 30 sept. 2026 sur le Code
 FINI : 77-la-fin-des-temps
@@ -186,3 +185,4 @@ FINI : 105-face-aux-protestants
 FINI : 105-la-synthese
 FINI : 105-face-a-l-atheisme
 FINI : 105-face-aux-temoins-de-jehovah
+FINI : 101-la-mission
