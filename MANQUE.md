@@ -7,7 +7,8 @@ Emmanuel, le propriétaire du site Lumen (catholique), a demandé pour chaque pa
 2. Dans `SKILL.md` du dossier `echo /root/.claude/skills/synced/*/cours-html` : LA LEÇON, L'ART D'EXPLIQUER, LE CODE DES ENCADRÉS, FORMAT DU CONTENU. Et la skill humaniser (`echo /root/.claude/skills/synced/*/humaniser`).
 
 ## La file
-`python3 /home/claude/abreges/file.py prendre completer` te donne le nom d'une initiation, réservée pour toi (`RIEN` : il n'y en a plus, termine). Fais-la jusqu'au bout, puis `python3 /home/claude/abreges/file.py fini completer <NOM>`, puis prends la suivante. **Trois au plus**, et moins si la matière est lourde : la qualité passe avant le nombre.
+`python3 /home/claude/abreges/file.py prendre completer` te donne le nom d'une initiation, réservée pour toi (`RIEN` : il n'y en a plus, termine). Fais-la jusqu'au bout, puis `python3 /home/claude/abreges/file.py fini completer <NOM>`, puis prends la suivante. **Deux au plus**, une seule si la matière est lourde : la qualité passe avant le nombre. « Fini » veut dire : relue à froid en entier après le dernier assemblage, et `manque/<NOM>.relire.txt` écrit (les points à relire de près).
+Les longs fichiers se lisent par morceaux (`sed -n`, 300 lignes à la fois) : une sortie coupée ne compte pas comme une lecture. Une citation d'un Père, d'un pape ou d'un concile se copie du cours, mot pour mot.
 
 ## Pour chaque initiation
 1. Lis-la en entier : `<NOM>.source.html`. Lis `manque/<NOM>.note.txt` s'il existe.
