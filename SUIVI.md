@@ -3,7 +3,6 @@ Chaîne d'une paire : écrit → relu (corr/NOM.json) → posé → humanisé �
 Emmanuel (28 déc., 17:23) : « lance en 32, ne t'arrête que quand tu as fini toutes les paires ou quand je te le dis ». Ordre : L'Écriture sainte, puis les autres blocs du catalogue.
 posé, reste humaniser : 13-des-patriarches…
 Les corrections de cible cours:, diagramme et audio se posent à la fin du bloc, dans contenus/ puis corr final.
-posé : 11-l-inspiration-la-verite-et-le-canon
 posé : 11-le-texte-les-langues-et-les-versions
 posé : 12-interpreter-l-ecriture
 posé : 13-des-deux-royaumes-au-temps-de-jesus
@@ -32,3 +31,4 @@ posé : 20-les-epitres-catholiques
 posé : 17-ceux-du-temps-babylonien
 FINI : 15-la-royaute
 FINI : 13-des-patriarches-a-la-monarchie-unie
+FINI : 11-l-inspiration-la-verite-et-le-canon
