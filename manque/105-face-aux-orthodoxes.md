@@ -34,3 +34,10 @@ Six leçons deviennent treize. La primauté en a trois (la charge, le premier mi
 - Le détail de la lettre de 1686, l'exarchat bulgare année par année, les conférences préparatoires de Crète, les trois Églises d'Ukraine avant 2018 : histoire détaillée.
 - Le Sigillion de 1583, Alep 1997 ; Polotsk 1839, Chełm 1875, l'union d'Antioche en 1724 : cas secondaires.
 - Les arguments sur le mot artos et le pain « sans âme » : le diagramme les juge faibles.
+
+## Relecture
+Corrections du thème 105 relues ligne à ligne : aucune erreur revenue (« presque tous les évêques grecs », l'exemple du voleur pardonné). Faits, dates et citations comparés aux cours 105/04 et 105/05, et à 103/02 pour la séparation.
+- Justice : l'Église orthodoxe d'Ukraine liée à Moscou manquait ; elle est nommée, avec sa déclaration de mai 2022, et distinguée de la grecque-catholique (leçon 11 ; 05/8).
+- Mots clés jamais employés dans leur leçon, désormais expliqués dans le corps : procession (2), primauté d'honneur (3), homme de paille, tu quoque, pleine communion (13).
+- Exercice : raconter un appel à Rome est demandé et corrigé (leçon 4), comme l'objectif l'annonce.
+- À trancher : rien.

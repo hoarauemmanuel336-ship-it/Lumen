@@ -44,3 +44,4 @@ Aucune correction n'avait été faite aux cours du thème 78 ; celles des thème
 - Ajouté : la vocation (leçon 1, 01/12) ; l'homme créé à l'image de Dieu (leçon 2) ; le nom du purgatoire (leçon 5) ; « participants de la nature divine » (leçon 6, 02/9) ; on peut manquer son but, l'enfer (leçon 9, cours 83/03) ; Siracide 30:15 cité (leçon 8, 03/7).
 - Exercices : « morale » et « éthique » sont éprouvés (leçon 1) ; un cœur pur (leçon 11) ; un quatrième exercice sur l'imitation d'un saint (leçon 15) ; le bilan 1 renvoie aussi à la leçon 7.
 - À trancher : rien.
+- Mots clés jamais employés dans leur leçon, désormais présents dans le corps : « norme » (leçon 13), « biens extérieurs » (leçon 7).

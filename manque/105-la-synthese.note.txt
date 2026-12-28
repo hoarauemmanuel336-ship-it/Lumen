@@ -1,0 +1,1 @@
+Le plan de la paire est cours/106/plan.txt et les cours sont dans cours/106/ (non dans cours/105/).

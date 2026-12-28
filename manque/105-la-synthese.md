@@ -38,3 +38,6 @@ Attention, pour qui relit : le plan `cours/105/plan-105-la-synthese.txt` est cel
 - Denys le Petit, Cullmann, les six âges d'Augustin, le mot « récapituler » en grec et en latin.
 - La séparation de la théologie et de la sainteté (Balthasar) : thèse d'historien et de théologien ; Évagre suffit.
 - L'histoire des catéchismes, des directoires et du catéchuménat ; le plan de Veritatis splendor ; les figures de l'inculturation (Cyrille et Méthode, Ricci).
+
+## Relecture
+Relu à froid en entier après assemblage, puis assemblé de nouveau : 10 leçons, 94 versets justes. Corrigé à cette relecture : la raison de croire en l. 10 (elle semblait reposer sur les témoins, contre la l. 1), une formule ambiguë sur l'Ascension, la réponse à la question d'ouverture de la l. 3, quatre redites.
