@@ -31,3 +31,4 @@ posé : 19-romains-et-galates
 posé : 20-les-epitres-catholiques
 posé : 17-ceux-du-temps-babylonien
 FINI : 15-la-royaute
+FINI : 13-des-patriarches-a-la-monarchie-unie
