@@ -160,3 +160,4 @@ NOTE 79 : les deux corrections du cours 79/6 (réponse du 10 déc. 2018 sur l'hy
 NOTE : formes différentes de la phrase d'Augustin « notre cœur est sans repos » dans 08, 09, 26, 40, 78 (à unifier)
 NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : regarder la case « péché véniel » du diagramme en capture ; Macaire de Corinthe « moine »/archevêque (97)
 posé : 80-la-loi
+posé : 94-la-priere
