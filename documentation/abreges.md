@@ -4,7 +4,7 @@ Un abrégé est un cours court, au format des cours, qui donne l'essentiel de to
 
 ## Un travail est en cours : ils deviennent des « Initiations »
 
-Emmanuel a lu un abrégé et a buté (« je n'ai pas compris ») : la première version, écrite avec une longueur à viser, tassait les explications et laissait tomber des sujets. Les 173 sont repris : rendus clairs, complétés, relus, passés par humaniser, puis mis en ligne sous le nom d'« Initiation » (choix d'Emmanuel), avec son accord. Le mode d'emploi complet, les consignes des agents, les sources et l'état d'avancement sont sur la branche `travail/initiations` de ce dépôt : `REPRISE.md` se lit en premier. Elle ne se fusionne jamais dans `main`.
+Emmanuel a lu un abrégé et a buté (« je n'ai pas compris ») : la première version, écrite avec une longueur à viser, tassait les explications et laissait tomber des sujets. Les 173 sont repris : rendus clairs, complétés, relus, passés par humaniser, puis mis en ligne sous le nom d'« Initiation » (choix d'Emmanuel), avec son accord. Le mode d'emploi complet, les consignes des agents, les sources et l'état d'avancement sont sur la branche `travail/initiations` de ce dépôt : `REPRISE.md` se lit en premier. Elle ne se fusionne jamais dans `main`. Les erreurs trouvées en chemin dans les cours et les diagrammes sont dans `cours-a-corriger.md`.
 
 ## Ce qu'est un abrégé
 
