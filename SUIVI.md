@@ -53,3 +53,4 @@ posé : 03-l-autorite-de-l-enseignement
 posé : 04-la-foi
 posé : 05-les-symboles-de-foi
 posé : 06-la-connaissance
+posé : 06-la-logique
