@@ -1192,12 +1192,24 @@ function heureDuDepot() {
   try { return Number(require('child_process').execSync('git log -1 --format=%ct', { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim()) || 0; }
   catch (e) { return 0; }
 }
+/* Les essais (onglet « Essais » d'Étude) : une page de lecture par bloc et
+   la liste des questions (fabrication/essais.js). Le robot du site range
+   les pages dans le coffre ; le site en porte la copie de sa fabrication. */
+const ESSAIS = fs.existsSync('parcours/la-foi-catholique.html')
+  ? require('./essais.js')([...fs.readFileSync('parcours/la-foi-catholique.html', 'utf8').matchAll(/<bloc\b[^>]*\bnom="([^"]*)"/g)].map(m => m[1]), ADRESSE, !!REF.ouvert)
+  : null;
+if (ESSAIS) {
+  fs.mkdirSync(`${OUT}/parcours/essais`, { recursive: true });
+  for (const b of ESSAIS) if (b.fichier) ecrire(`parcours/essais/${b.fichier}`, b.html);
+  console.log('Essais : ' + ESSAIS.reduce((n, b) => n + b.essais.length, 0) + ' essais, ' + ESSAIS.filter(b => b.fichier).length + ' blocs');
+}
 function donneesEtude() {
   const sommaire = JSON.parse(fs.readFileSync('parcours/cours-sommaire.json', 'utf8'));
   const par = f => Object.fromEntries(Object.entries(sommaire).map(([n, d]) => [n, f(d)]));
   return {
     t: heureDuDepot(),
     diagrammes: diagrammesDuParcours(),
+    essais: { blocs: (ESSAIS || []).map(b => ({ f: b.fichier, e: b.empreinte || '', l: b.essais.map(e => [e.n, e.question, e.titre]) })) },
     sais: par(d => d.sais || {}),
     empreintes: par(d => String(d.empreinte || '').slice(0, 16)),
     lettres: par(d => Object.keys(d.cours || {})),
@@ -1226,6 +1238,7 @@ if (fs.existsSync('parcours/la-foi-catholique.html')) {
   const LETTRES_COURS=${JSON.stringify(DONNEES.lettres)};
   const THEMES_COURS=${JSON.stringify(themesDesCours()).replace(/</g, '\\u003c')};
   const DIAGRAMMES=${JSON.stringify(DONNEES.diagrammes).replace(/</g, '\\u003c')};
+  const ESSAIS=${JSON.stringify(DONNEES.essais).replace(/</g, '\\u003c')};
   const DONNEES_T=${DONNEES.t};
   const COULEURS_DIAG=${JSON.stringify(fs.existsSync('parcours/couleurs-diagrammes.json') ? JSON.parse(fs.readFileSync('parcours/couleurs-diagrammes.json', 'utf8')).diagrammes || {} : {})};
   const DIVISIONS=${JSON.stringify(divisionsDuParcours().liste).replace(/</g, '\\u003c')};
@@ -2192,7 +2205,8 @@ function poseVersSeraphin(livre) {
     '/* Fichier écrit par la fabrication (fabrication/build-bi.js) : ne pas le modifier à la main. */\n'
     + 'export const REFERENCEMENT = ' + JSON.stringify(ref) + ';\n');
   const adresses = ['/', '/bible.html', '/memoriser.html', '/etude.html', '/confidentialite.html', '/nouveautes.html', '/heures.html',
-    ...Object.keys(ref.cours).map(f => '/parcours/cours/' + encodeURIComponent(f))];
+    ...Object.keys(ref.cours).map(f => '/parcours/cours/' + encodeURIComponent(f)),
+    ...(ESSAIS || []).filter(b => b.fichier).map(b => '/parcours/essais/' + b.fichier)];
   ecrire('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + adresses.map(a => `  <url><loc>${ADRESSE}${a}</loc></url>`).join('\n') + '\n</urlset>\n');
   console.log(`Référencement : ${Object.keys(ref.cours).length} fichiers de cours, plan du site (${adresses.length} adresses), moteurs ${REF.ouvert ? 'ouverts' : 'fermés'}`);

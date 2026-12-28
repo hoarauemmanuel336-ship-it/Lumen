@@ -21,8 +21,10 @@
      des cours, lus par Étude), /audios/<nom>.json (le texte qui suit la
      voix d'un audio) et /nouveautes.html viennent du coffre, où le robot
      du site les range à chaque dépôt : un dépôt qui ne change qu'eux ne
-     reconstruit pas le site. Sans eux dans le coffre, le site sert sa
-     propre copie (voir sertDepot).
+     reconstruit pas le site. Les pages des essais d'Étude
+     (/parcours/essais/<nom>, rangées dans essais/) suivent le même
+     chemin. Sans eux dans le coffre, le site sert sa propre copie
+     (voir sertDepot).
    · Un cours ouvert directement à son adresse (un lecteur
      venu d'un moteur de recherche, ou le moteur lui-même) reçoit en plus
      son titre, sa description et un lien vers le site (voir habille).
@@ -248,8 +250,8 @@ async function sertVoix(req, nom) {
    Le robot du site (.github/workflows/site.yml) fabrique le site à chaque
    dépôt et range dans le coffre ce qui change sans demander de
    reconstruction : les données d'Étude (etude/donnees.json), le texte de
-   chaque audio (audios/) et la page des nouveautés (pages/nouveautes.html),
-   compressés (gzip). Ils gardent leur adresse sur le site ; le navigateur
+   chaque audio (audios/), les pages des essais (essais/) et la page des
+   nouveautés (pages/nouveautes.html), compressés (gzip). Ils gardent leur adresse sur le site ; le navigateur
    les revalide à chaque fois, sans les retélécharger s'ils n'ont pas
    changé. Le coffre qui ne les a pas, ou qui ne répond pas, laisse la main
    au site, qui sert la copie de sa dernière fabrication. */
@@ -379,6 +381,12 @@ export default async (req, context) => {
     if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.json$/.test(cle)) return new Response('Introuvable.', { status: 404 });
     return sertDepot(req, 'audios/' + cle, 'application/json; charset=utf-8', suite);
   }
+  /* les essais d'Étude, une page par bloc du parcours (fabrication/essais.js) */
+  if (url.pathname.startsWith('/parcours/essais/')) {
+    cle = url.pathname.slice('/parcours/essais/'.length);
+    if (!/^essais-\d{2}\.html$/.test(cle)) return new Response('Introuvable.', { status: 404 });
+    return sertDepot(req, 'essais/' + cle, 'text/html; charset=utf-8', suite);
+  }
   if (url.pathname.startsWith('/parcours/cours/')) {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/cours/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     if (url.searchParams.has('lecon') && req.method === 'GET') return sertLecon(req, cle, url.searchParams.get('lecon') || '');
@@ -406,4 +414,4 @@ export default async (req, context) => {
   return sert(req, cle);
 };
 
-export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*', '/parcours/videos/*', '/donnees-etude.json', '/audios/*', '/nouveautes.html'] };
+export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*', '/parcours/videos/*', '/parcours/essais/*', '/donnees-etude.json', '/audios/*', '/nouveautes.html'] };

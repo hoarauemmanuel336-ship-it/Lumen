@@ -1,7 +1,8 @@
 # Le robot du site. À chaque dépôt sur main, il fabrique le site comme
 # Netlify et range dans le coffre R2 ce qu'Étude et la page des nouveautés
 # y lisent : les données d'Étude (le catalogue des vues d'ensemble et le
-# sommaire des cours), le texte de chaque audio et la page des nouveautés
+# sommaire des cours), le texte de chaque audio, les essais et la page des
+# nouveautés
 # (netlify/edge-functions/fichiers.js, « CE QUE LE ROBOT DU SITE RANGE »).
 # Un dépôt qui ne change qu'eux paraît ainsi sans que Netlify reconstruise
 # le site (fabrication/sans-reconstruire.js). Une fabrication en défaut

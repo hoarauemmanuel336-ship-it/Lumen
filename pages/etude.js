@@ -39,8 +39,8 @@
      que le coffre a remplacée. */
   const DONNEES_PAGE=typeof DONNEES_T==='number'?DONNEES_T:0;
   let DONNEES_CLE='', DONNEES_N=0, DONNEES_FINI=false, DONNEES_ATTENDU=false;
-  const cleDonnees=x=>JSON.stringify([x.diagrammes,x.empreintes,x.lettres,x.sais]);
-  try{ DONNEES_CLE=cleDonnees({diagrammes:DIAGRAMMES,empreintes:EMPREINTES_COURS,lettres:LETTRES_COURS,sais:SAIS_COURS}); }catch(_){}
+  const cleDonnees=x=>JSON.stringify([x.diagrammes,x.empreintes,x.lettres,x.sais,x.essais||0]);
+  try{ DONNEES_CLE=cleDonnees({diagrammes:DIAGRAMMES,empreintes:EMPREINTES_COURS,lettres:LETTRES_COURS,sais:SAIS_COURS,essais:ESSAIS}); }catch(_){}
   /* prend les données si elles sont bien formées et pas plus anciennes que
      la page ; vrai si quelque chose a changé */
   function prendDonnees(x){
@@ -52,6 +52,7 @@
     if(typeof EMPREINTES_COURS==='object')remplace(EMPREINTES_COURS,x.empreintes);
     if(typeof LETTRES_COURS==='object')remplace(LETTRES_COURS,x.lettres);
     if(typeof SAIS_COURS==='object')remplace(SAIS_COURS,x.sais);
+    if(typeof ESSAIS==='object'&&x.essais&&Array.isArray(x.essais.blocs))remplace(ESSAIS,x.essais);
     DONNEES_CLE=cle; DONNEES_N++;
     return true;
   }
@@ -419,7 +420,7 @@
       return Promise.all(ids.map(id=>lecDoc(id).get().then(sn=>{
         if(!sn.exists)return;
         const d=sn.data()||{};
-        ['etat','pos','prog','taille','blocs','dernier','places','vue'].forEach(q=>{
+        ['etat','pos','prog','taille','blocs','dernier','places','vue','essai'].forEach(q=>{
           const m=+d[q+'Maj']||0;
           if(typeof d[q]==='string'&&m>lMaj(q,id)){lPose(q,id,d[q],m);ch.push(id+':'+q);}
         });
@@ -782,7 +783,7 @@
      document, avant le moteur du parcours, pour entendre ces messages le
      premier. Le fichier du parcours reste tel quel. */
   const REPLI_BLOCS='<scr'+'ipt>'+String.raw`(function(){
-var OUV={},PRET=false,REP=null,REPV=null;
+var OUV={},PRET=false,REP=null,REPV=null,REPE=null;
 /* ── LES GRANDES PARTIES ──
    Les blocs se rangent en grandes parties (parcours/divisions.json, posé par
    la fabrication) : chaque partie porte son chiffre romain et son titre, en
@@ -956,14 +957,14 @@ var c=document.createElement('span');c.className='lv-bc';c.textContent=nb+(nb>1?
 var v=document.createElement('span');v.className='lv-bv';v.textContent='›';h.appendChild(v);});
 var dern=L[L.length-1],z=dern.c[dern.c.length-1];
 if(z&&!document.querySelector('#w .lv-fin')){var f=document.createElement('div');f.className='lv-fin';z.parentNode.insertBefore(f,z.nextSibling);}
-if(!document.querySelector('#w .lv-ong')){var O=document.createElement('div');O.className='lv-ong';O.setAttribute('role','tablist');O.innerHTML='<a class="on" role="tab" aria-selected="true">Cours</a><a href="#" role="tab" aria-selected="false" class="lv-ong-v">Vues d’ensemble</a>';L[0].h.parentNode.insertBefore(O,L[0].h);O.querySelector('.lv-ong-v').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE!=='vues')try{parent.postMessage({lvVues:1},'*');}catch(_){}},true);O.querySelector('a').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE==='vues')try{parent.postMessage({lvOngletCours:1},'*');}catch(_){}},true);}
-if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v"></span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();var x=MODE==='vues'?REPV:REP;if(x)try{parent.postMessage(MODE!=='vues'?{lvCours:x.f}:x.g==='video'?{lvVideo:x.f}:{lvAudio:x.f},'*');}catch(_){}},true);}
+if(!document.querySelector('#w .lv-ong')){var O=document.createElement('div');O.className='lv-ong';O.setAttribute('role','tablist');O.innerHTML='<a class="on" role="tab" aria-selected="true">Cours</a><a href="#" role="tab" aria-selected="false" class="lv-ong-v">Vues d’ensemble</a>'+(ESS.some(function(l){return l.length;})?'<a href="#" role="tab" aria-selected="false" class="lv-ong-e">Essais</a>':'');L[0].h.parentNode.insertBefore(O,L[0].h);O.querySelector('.lv-ong-v').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE!=='vues')try{parent.postMessage({lvVues:1},'*');}catch(_){}},true);O.querySelector('a').addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE!=='cours')try{parent.postMessage({lvOngletCours:1},'*');}catch(_){}},true);var OE=O.querySelector('.lv-ong-e');if(OE)OE.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();if(MODE!=='essais')try{parent.postMessage({lvEssais:1},'*');}catch(_){}},true);}
+if(!document.querySelector('#w .lv-rep')){var R=document.createElement('a');R.className='lv-rep';R.href='#';R.hidden=true;R.innerHTML='<span class="lv-rep-l">Reprendre</span><span class="lv-rep-t"></span><span class="lv-rep-v"></span>';L[0].h.parentNode.insertBefore(R,L[0].h);R.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();var x=MODE==='vues'?REPV:MODE==='essais'?REPE:REP;if(x)try{parent.postMessage(MODE!=='vues'?{lvCours:x.f}:x.g==='video'?{lvVideo:x.f}:{lvAudio:x.f},'*');}catch(_){}},true);}
 /* les titres des grandes parties se posent en dernier, collés à leur premier bloc, sous les onglets et « Reprendre » */
 if(!document.querySelector('#w>.lv-dv'))DIVS.forEach(function(d,k){var b=L[d.n];if(!b)return;var e=document.createElement('div');e.innerHTML=enteteDiv(d,k);e=e.firstChild;b.h.parentNode.insertBefore(e,b.h);if(seulBloc(k))b.h.classList.add('lv-seul');});
 ajusteDivsBientot();
 [].forEach.call(document.querySelectorAll('#w .th-h,#w>.bnr'),function(e){e.removeAttribute('role');e.removeAttribute('tabindex');});
 PRET=true;applique();montreReprise();poseMode();return true;}
-function montreReprise(){var R=document.querySelector('#w .lv-rep');if(!R)return;var x=MODE==='vues'?REPV:REP;R.hidden=!x;document.documentElement.classList.toggle('lv-sansrep',!x);if(x)R.querySelector('.lv-rep-t').textContent=x.t;}
+function montreReprise(){var R=document.querySelector('#w .lv-rep');if(!R)return;var x=MODE==='vues'?REPV:MODE==='essais'?REPE:REP;R.hidden=!x;document.documentElement.classList.toggle('lv-sansrep',!x);if(x)R.querySelector('.lv-rep-t').textContent=x.t;}
 function ouvreVers(el){if(!el)return;var L=blocs(),ch=false;L.forEach(function(b,i){if(b.h===el||b.c.some(function(c){return c===el||c.contains(el);})){if(!OUV[i]){OUV[i]=true;ch=true;}}});if(ch){applique();envoie();}}
 /* un clic sur l'en-tête d'un bloc l'ouvre ou le ferme */
 document.addEventListener('click',function(ev){var h=ev.target.closest&&ev.target.closest('#w .bh.lv-b');if(!h||h.closest('.lv-vv'))return;
@@ -972,9 +973,9 @@ OUV[j]=!OUV[j];}
 applique();if(cible>=0&&!!OUV[cible]!==avant)anime(L2[cible],!!OUV[cible]);envoie();},true);
 document.addEventListener('keydown',function(ev){if(ev.key!=='Enter'&&ev.key!==' ')return;var h=ev.target.closest&&ev.target.closest('#w .bh.lv-b');if(!h||h.closest('.lv-vv'))return;ev.stopPropagation();ev.preventDefault();h.click();},true);
 /* la flèche « tout ouvrir ou tout replier » du parcours n'ouvre et ne replie que les blocs : le moteur ne la voit pas */
-function tout(ev){var b=ev.target.closest&&ev.target.closest('#w .glb');if(!b)return;if(ev.type==='keydown'&&ev.key!=='Enter'&&ev.key!==' ')return;if(MODE==='vues'){toutV(b,ev);return;}ev.stopPropagation();ev.preventDefault();finit();var ouvrir=!b.classList.contains('up');blocs().forEach(function(x,i){OUV[i]=ouvrir;});applique();envoie();}
+function tout(ev){var b=ev.target.closest&&ev.target.closest('#w .glb');if(!b)return;if(ev.type==='keydown'&&ev.key!=='Enter'&&ev.key!==' ')return;if(MODE!=='cours'){toutV(b,ev);return;}ev.stopPropagation();ev.preventDefault();finit();var ouvrir=!b.classList.contains('up');blocs().forEach(function(x,i){OUV[i]=ouvrir;});applique();envoie();}
 /* la flèche pointe vers le haut quand un bloc de l'onglet affiché est ouvert */
-function fleche(){var g=document.querySelector('#w .glb');if(!g)return;var O=MODE==='vues'?OUVV:OUV;g.classList.toggle('up',Object.keys(O).some(function(k){return O[k];}));}
+function fleche(){var g=document.querySelector('#w .glb');if(!g)return;var O=MODE==='vues'?OUVV:MODE==='essais'?OUVE:OUV;g.classList.toggle('up',Object.keys(O).some(function(k){return O[k];}));}
 /* le moteur du parcours ne reçoit pas les touchers qui déplieraient un thème ou la bannière : seul le bouton du cours (ou la caméra) agit dans l'en-tête d'un thème */
 document.addEventListener('click',function(ev){var t=ev.target;if(t&&t.nodeType!==1)t=t.parentElement;if(!t||!t.closest||t.closest('.lv-cours'))return;
 if(t.closest('#w .th-h')||t.closest('#w>.bnr')){ev.stopPropagation();ev.preventDefault();}},true);
@@ -984,18 +985,23 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 window.addEventListener('message',function(ev){var d=ev.data;if(ev.source!==parent||!d||typeof d!=='object')return;
 if(Array.isArray(d.lvBlocsOuverts)){OUV={};d.lvBlocsOuverts.forEach(function(i){if(typeof i==='number')OUV[i]=true;});if(PRET)applique();}
 if(typeof d.lvVa==='string'){ouvreVers(document.getElementById(d.lvVa));}
-if(typeof d.lvMode==='string'){MODE=d.lvMode==='vues'?'vues':'cours';if(PRET)poseMode();}
+if(typeof d.lvMode==='string'){MODE=d.lvMode==='vues'||d.lvMode==='essais'?d.lvMode:'cours';if(PRET)poseMode();}
 if('lvReprise' in d){var x=d.lvReprise;REP=x&&typeof x.f==='string'&&typeof x.t==='string'?{f:x.f,t:x.t}:null;montreReprise();}
 if('lvRepriseVue' in d){var y=d.lvRepriseVue;REPV=y&&typeof y.f==='string'&&typeof y.t==='string'?{g:y.g,f:y.f,t:y.t}:null;montreReprise();}
+if('lvRepriseEssai' in d){var z=d.lvRepriseEssai;REPE=z&&typeof z.f==='string'&&typeof z.t==='string'?{f:z.f,t:z.t}:null;montreReprise();}
+if(Array.isArray(d.lvEssaisDonnees))nouveauxEssais(d.lvEssaisDonnees);
 if(Array.isArray(d.lvVuesDonnees))nouvellesVues(d.lvVuesDonnees);});
 /* ── LES VUES D'ENSEMBLE, DANS LE PARCOURS MÊME ──
    L'onglet « Vues d'ensemble » est le même parcours avec d'autres contenus (Emmanuel : « c'est censé être le même genre de parcours sauf que le contenu et la nature change ») : mêmes blocs, mêmes thèmes, dessinés avec les classes du moteur, donc à la même taille et à la même place, sans « + » ni explication qui se déplie, comme dans l'onglet « Cours ». Les thèmes ne se déplient pas (Emmanuel : « supprime le fait de déplier les thèmes ») : un thème dont une vue est faite porte une caméra, et toucher la caméra ouvre la page de ses vues (lvVueTheme), comme le mortier ouvre le choix des cours. Le catalogue (parcours/diagrammes.json) arrive avec le script, et le catalogue plus récent du coffre le remplace quand il arrive (lvVuesDonnees, voir LES DONNÉES D'ÉTUDE). Les clics des vues s'arrêtent à elles : le moteur du parcours ne les voit pas. */
-var VUES=__LV_VUES__,MODE='cours',VV=null,OUVV={},SOUS0=null;
+var VUES=__LV_VUES__,ESS=__LV_ESSAIS__,MODE='cours',VV=null,OUVV={},VE=null,OUVE={},SOUS0=null;
 var IC_CAM='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="6.5" width="12.7" height="11" rx="1.6"/><path d="M15.5 10.4l5.7-3.2v9.6l-5.7-3.2z"/></svg>';
-var cssV='html.lv-vues #w>.bh,html.lv-vues #w>.th,html.lv-vues #w>.xw,html.lv-vues #w>.lv-env,html.lv-vues #w>.lv-fin,html.lv-vues #w>.lv-dv{display:none!important}'
-+'#w>.lv-vv{display:none}html.lv-vues #w>.lv-vv{display:block}'
+var cssV='html:is(.lv-vues,.lv-essais) #w>:is(.bh,.th,.xw,.lv-env,.lv-fin,.lv-dv){display:none!important}'
++'#w>.lv-vv{display:none}html.lv-vues #w>.lv-vv:not(.lv-es),html.lv-essais #w>.lv-es{display:block}'
+/* une question se touche sur toute sa ligne, et son chevron le dit */
++'#w .lv-vv .lv-q{cursor:pointer;-webkit-tap-highlight-color:transparent}#w .lv-vv .lv-q .th-t{transition:color .2s}@media (hover:hover){#w .lv-vv .lv-q:hover .th-t{color:#e6d0a0}}'
++'#w .lv-q .lv-qv{flex:none;margin-left:auto;padding:0 12px 0 14px;font:400 22px/1 var(--fe);color:rgba(255,255,255,.5)}'
 +'#w .lv-vv .lv-cam{cursor:pointer}'
-+'#w .lv-vv .th-h{cursor:default}';
++'#w .lv-vv .th:not(.lv-q) .th-h{cursor:default}';
 var stV=document.createElement('style');stV.textContent=cssV;(document.head||document.documentElement).appendChild(stV);
 function escV(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function teinteV(c){var h=String(c||'#e6d0a0').replace('#',''),n=parseInt(h,16);return '--a:'+c+';--r:'+((n>>16)&255)+' '+((n>>8)&255)+' '+(n&255);}
@@ -1054,18 +1060,38 @@ VV.addEventListener('click',clicV);VV.addEventListener('keydown',function(ev){if
 return VV;}
 /* le catalogue a changé (LES DONNÉES D'ÉTUDE, dans la page) : les vues se refont, les blocs ouverts le restent */
 function nouvellesVues(v){if(JSON.stringify(v)===JSON.stringify(VUES))return;if(v.length!==VUES.length)OUVV={};VUES=v;if(!VV)return;VV.remove();VV=null;if(MODE==='vues'&&construitV()){appliqueV();ajusteDivsBientot();}}
-function blocsV(){if(!VV)return [];return [].map.call(VV.querySelectorAll('.bh.lv-b'),function(hh){var i=hh.getAttribute('data-vb');return {h:hh,c:[].slice.call(VV.querySelectorAll('[data-vi="'+i+'"]'))};});}
-function appliqueV(){blocsV().forEach(function(b,i){var o=!!OUVV[i];b.h.classList.toggle('lv-o',o);b.h.setAttribute('aria-expanded',o?'true':'false');b.c.forEach(function(e,k){e.classList.toggle('lv-cache',!o);e.classList.toggle('lv-dt',k===b.c.length-1);});});fleche();}
+/* ── LES ESSAIS, DANS LE PARCOURS MÊME ──
+   L'onglet « Essais » est encore le même parcours (pages/etude.js, « LES ESSAIS ») : mêmes blocs, à la même place ; un bloc ouvert montre ses questions, numérotées d'un bout à l'autre du parcours, et toucher une question ouvre son essai. Il partage avec les vues d'ensemble leurs gestes : ouvrir un bloc, tout ouvrir, tout replier. */
+function construitE(){if(VE)return VE;var W=document.querySelector('#w'),O=W&&W.querySelector('.lv-ong');if(!O)return null;
+var h='';ESS.forEach(function(l,i){if(!VUES[i])return;var L=l.length;
+DIVS.forEach(function(d,k){if(d.n===i)h+=enteteDiv(d,k);});
+var seul=DIVS.some(function(d,k){return d.n===i&&seulBloc(k);});
+h+='<div class="bh mul lv-b'+(i===0?' lv-premier':'')+(seul?' lv-seul':'')+'" role="button" tabindex="0" aria-expanded="false" data-vb="'+i+'"><span class="lv-bn">'+(i<9?'0':'')+(i+1)+'</span><span class="lv-bt"><span class="bh-n">'+escV(VUES[i].nom)+'</span></span><span class="lv-bc">'+(L?L+(L>1?' essais':' essai'):'À venir')+'</span><span class="lv-bv">›</span></div>';
+l.forEach(function(q){h+='<div class="th lv-dans lv-cache lv-q" role="button" tabindex="0" data-vi="'+i+'" data-q="'+(+q[0])+'"><div class="th-h"><span class="tag">'+(q[0]<10?'0':'')+(+q[0])+'</span><div class="th-t">'+escV(q[1])+'</div><span class="lv-qv" aria-hidden="true">›</span></div></div>';});});
+h+='<div class="lv-fin"></div>';
+VE=document.createElement('div');VE.className='lv-vv lv-es';VE.innerHTML=h;
+var R=W.querySelector('.lv-rep');W.insertBefore(VE,R&&R.parentNode===W?R.nextSibling:O.nextSibling);
+VE.addEventListener('click',clicV);VE.addEventListener('keydown',function(ev){if((ev.key==='Enter'||ev.key===' ')&&ev.target.getAttribute&&ev.target.getAttribute('role')==='button'){ev.preventDefault();ev.stopPropagation();ev.target.click();}});
+return VE;}
+/* la liste a changé (LES DONNÉES D'ÉTUDE) : elle se refait, les blocs ouverts le restent */
+function nouveauxEssais(v){if(JSON.stringify(v)===JSON.stringify(ESS))return;ESS=v;if(!VE)return;VE.remove();VE=null;if(MODE==='essais'&&construitE()){appliqueV();ajusteDivsBientot();}}
+/* les blocs de l'onglet affiché, vues d'ensemble ou essais, et ceux qui y sont ouverts */
+function hoteV(){return MODE==='essais'?VE:VV;}
+function ouvV(){return MODE==='essais'?OUVE:OUVV;}
+function blocsV(){var H=hoteV();if(!H)return [];return [].map.call(H.querySelectorAll('.bh.lv-b'),function(hh){var i=hh.getAttribute('data-vb');return {h:hh,c:[].slice.call(H.querySelectorAll('[data-vi="'+i+'"]'))};});}
+function appliqueV(){var U=ouvV();blocsV().forEach(function(b,i){var o=!!U[i];b.h.classList.toggle('lv-o',o);b.h.setAttribute('aria-expanded',o?'true':'false');b.c.forEach(function(e,k){e.classList.toggle('lv-cache',!o);e.classList.toggle('lv-dt',k===b.c.length-1);});});fleche();}
 function clicV(ev){var t=ev.target;if(t&&t.nodeType!==1)t=t.parentElement;if(!t)return;ev.stopPropagation();var x;
 if(t.closest('.xw'))return;
 if((x=t.closest('.bh.lv-b'))){var i=+x.getAttribute('data-vb'),B=blocsV()[i];
-finit();OUVV[i]=!OUVV[i];appliqueV();anime(B,!!OUVV[i]);return;}
+finit();var U=ouvV();U[i]=!U[i];appliqueV();anime(B,!!U[i]);return;}
+if((x=t.closest('.lv-q'))){try{parent.postMessage({lvEssai:+x.getAttribute('data-q')},'*');}catch(_){}return;}
 if((x=t.closest('.lv-cam'))){var th2=x.closest('.th');try{parent.postMessage({lvVueTheme:th2.getAttribute('data-vt')},'*');}catch(_){}return;}}
-function toutV(b,ev){ev.stopPropagation();ev.preventDefault();construitV();finit();var ouvrir=!b.classList.contains('up');blocsV().forEach(function(x,i){OUVV[i]=ouvrir;});appliqueV();}
-function poseMode(){var W=document.querySelector('#w');if(!W)return;var v=MODE==='vues';if(v&&!construitV())return;
-document.documentElement.classList.toggle('lv-vues',v);
-var O=W.querySelector('.lv-ong');if(O){var A=O.querySelectorAll('a');A[0].classList.toggle('on',!v);A[0].setAttribute('aria-selected',v?'false':'true');A[0].setAttribute('href','#');A[1].classList.toggle('on',v);A[1].setAttribute('aria-selected',v?'true':'false');}
-var S=document.querySelector('.bnr-s');if(S){if(SOUS0===null)SOUS0=S.textContent;S.textContent=v?'Un diagramme et une vidéo pour saisir chaque thème d’un regard':SOUS0;}montreReprise();fleche();ajusteDivsBientot();}
+function toutV(b,ev){ev.stopPropagation();ev.preventDefault();if(MODE==='essais')construitE();else construitV();finit();var ouvrir=!b.classList.contains('up'),U=ouvV();blocsV().forEach(function(x,i){U[i]=ouvrir;});appliqueV();}
+function poseMode(){var W=document.querySelector('#w');if(!W)return;if(ANIM)finit();var v=MODE==='vues',s=MODE==='essais';if(v&&!construitV())return;if(s&&!construitE())return;
+document.documentElement.classList.toggle('lv-vues',v);document.documentElement.classList.toggle('lv-essais',s);
+var O=W.querySelector('.lv-ong');if(O)[].forEach.call(O.querySelectorAll('a'),function(a){var on=a.classList.contains('lv-ong-v')?v:a.classList.contains('lv-ong-e')?s:!v&&!s;a.classList.toggle('on',on);a.setAttribute('aria-selected',on?'true':'false');a.setAttribute('href','#');});
+if(v||s)appliqueV();
+var S=document.querySelector('.bnr-s');if(S){if(SOUS0===null)SOUS0=S.textContent;S.textContent=v?'Un diagramme et une vidéo pour saisir chaque thème d’un regard':s?'Une question, et sa réponse à lire':SOUS0;}montreReprise();fleche();ajusteDivsBientot();}
 if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect();});o.observe(document.documentElement,{childList:true,subtree:true});}
 })();`+'</scr'+'ipt>';
   /* ── LES LEÇONS DU SOMMAIRE D'UN COURS SE REPLIENT ──
@@ -1138,7 +1164,8 @@ var tout=!!(L.length&&L.every(ouverte)),t=tout?'Tout replier':'Tout déplier';b.
 var CLOTURE={'l’essentiel':'essentiel','mots clés':'mots','exercices':'exercices','autoévaluation':'autoevaluation'};
 /* une leçon dont le cadre n'a que le squelette (LA LEÇON D'ARRIVÉE D'ABORD : ni « L'essentiel » ni « Exercices ») annonce quand même ses quatre blocs, que toute leçon porte dans cet ordre, sous les noms et les ancres qu'ils ont dans le cours entier */
 var QUATRE=[['essentiel','L’essentiel'],['mots','Mots clés'],['exercices','Exercices'],['autoevaluation','Autoévaluation']];
-function clotures(sl){if(sl._lvCl)return;sl._lvCl=true;
+/* le sommaire d'un bloc d'essais est une simple liste : rien ne s'y déplie (Emmanuel) */
+function clotures(sl){if(sl._lvCl||document.documentElement.hasAttribute('data-essais'))return;sl._lvCl=true;
 [].slice.call(sl.children).forEach(function(e){if(!e.classList||!e.classList.contains('se')||e.classList.contains('sp')||e.classList.contains('sx')||!e.querySelector('.tag'))return;
 var id=decodeURIComponent((e.getAttribute('href')||'').slice(1)),pg=id&&document.getElementById(id);if(!pg)return;
 var der=e;while(der.nextElementSibling&&der.nextElementSibling.classList.contains('sp'))der=der.nextElementSibling;
@@ -1389,6 +1416,39 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      page des vues du thème NN ; « #d/fichier » : un diagramme ; « #vi/fichier » :
      une vidéo ; « #au/fichier » : un audio */
   const vuesDuLien=()=>location.hash==='#v';
+  /* ── LES ESSAIS ──
+     Un troisième onglet, « Essais » (choix d'Emmanuel : un onglet, à côté de
+     « Cours » et « Vues d'ensemble »), range les mêmes blocs ; un bloc ouvert
+     montre ses questions, et une question ouvre son essai. Un essai se lit
+     comme un cours (Emmanuel : « à l'intérieur des essais ça doit être un
+     peu comme les cours ») : c'est un contenu de genre « cours », avec sa
+     barre, son sommaire, son zoom, sa taille de texte et sa mémoire de
+     lecture. Chaque bloc a sa page (« essais-03.html », écrite par
+     fabrication/essais.js, servie à /parcours/essais/), qui porte tous ses
+     essais, numérotés d'un bout à l'autre du parcours (« e16 »). ESSAIS
+     donne, bloc par bloc, le fichier (f), son empreinte (e) et ses essais
+     (l : numéro, question, titre). Ce qui sépare un essai d'un cours :
+     « Reprendre » garde le sien (« essai », dans « _reglages »), le délai de
+     quatorze jours ne le ramène pas au premier essai du bloc, puisqu'un
+     essai se lit pour lui-même, et son sommaire ne se déplie pas (Emmanuel).
+     « #e » : le parcours sur l'onglet des essais. */
+  const essaisDuLien=()=>location.hash==='#e';
+  const ESSAIS_BLOCS=()=>(typeof ESSAIS==='object'&&ESSAIS&&ESSAIS.blocs)||[];
+  const blocEssais=f=>ESSAIS_BLOCS().find(b=>b.f===f)||null;
+  /* l'empreinte d'un fichier de cours ou d'essais, qui dit si la copie de l'appareil est à jour */
+  const empreinteDe=f=>(typeof EMPREINTES_COURS==='object'&&EMPREINTES_COURS[f])||(blocEssais(f)||{}).e||'';
+  function ouvreEssais(){
+    if(essaisDuLien())return;
+    /* « Tous les essais », dans le sommaire d'un essai : le même pas que le retour */
+    if(OUVERT&&OUVERT.essai){retour();return;}
+    /* d'un onglet à l'autre, un seul pas : le retour ramène aux cours */
+    if(vuesDuLien())history.replaceState(surPlace('essais'),'','#e'); else history.pushState(pas('essais'),'','#e');
+    montre();
+  }
+  function ouvreEssai(n){
+    const b=ESSAIS_BLOCS().find(b=>b.l.some(x=>x[0]===n)); if(!b)return;
+    ouvreCours(b.f,'e'+n);
+  }
   function diagrammeDuLien(){
     const m=/^#d\/(.+)$/.exec(location.hash||'');
     if(!m)return '';
@@ -1496,13 +1556,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   }
   /* fichier : le thème, dont l'empreinte vaut pour ses morceaux ; nom : ce
      qui se télécharge, le thème ou l'un de ses morceaux */
-  const cleCours=(fichier,nom)=>location.origin+'/__cours/'+encodeURIComponent(nom||fichier)+'?e='+((typeof EMPREINTES_COURS==='object'&&EMPREINTES_COURS[fichier])||'');
+  const cleCours=(fichier,nom)=>location.origin+'/__cours/'+encodeURIComponent(nom||fichier)+'?e='+empreinteDe(fichier);
   /* l'appareil a-t-il déjà ce cours, à jour ? */
   async function dansAppareil(fichier,nom){
-    try{ return !!(EMPREINTES_COURS[fichier]&&window.caches&&await (await caches.open(CACHE_COURS)).match(cleCours(fichier,nom))); }catch(_){return false;}
+    try{ return !!(empreinteDe(fichier)&&window.caches&&await (await caches.open(CACHE_COURS)).match(cleCours(fichier,nom))); }catch(_){return false;}
   }
   async function chargeCours(fichier,adresse,nom){
-    const e=(typeof EMPREINTES_COURS==='object'&&EMPREINTES_COURS[fichier])||'';
+    const e=empreinteDe(fichier);
     const cle=cleCours(fichier,nom);
     fichier=nom||fichier;
     let boite=null;
@@ -1674,8 +1734,16 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       if(d.g==='video'?p.video===d.f:p.audio&&p.audio.fichier===d.f)return {g:d.g==='video'?'video':'audio',f:d.f,t:p.titre};
     return null;
   }
-  /* ce que le parcours reçoit pour ses deux boutons */
-  const lesReprises=()=>({lvReprise:reprise(),lvRepriseVue:repriseVue()});
+  /* dans « Essais », « Reprendre » rouvre le dernier essai lu, à sa place : le
+     fichier de son bloc est gardé, la page de sa mémoire de lecture dit lequel */
+  function repriseEssai(){
+    const d=litJson('essai','_reglages'), b=d&&typeof d.f==='string'?blocEssais(d.f):null;
+    if(!b)return null;
+    const e=litJson('etat','c_'+b.f.replace(/\.html$/,'')), m=/^e(\d+)$/.exec((e&&e.page)||''), x=m&&b.l.find(l=>l[0]===+m[1]);
+    return x?{f:b.f,t:x[1]}:null;
+  }
+  /* ce que le parcours reçoit pour ses boutons */
+  const lesReprises=()=>({lvReprise:reprise(),lvRepriseVue:repriseVue(),lvRepriseEssai:repriseEssai()});
   /* « Reprendre » se remet à jour chaque fois que la page revient à
      l'écran (Emmanuel : « parfois il n'est pas à jour ») : le téléphone
      garde Étude ouverte des heures, pendant qu'on lit sur un autre
@@ -1686,8 +1754,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     const p=(OUVERT&&OUVERT.genre==='parcours')?OUVERT:PARC;
     if(!p||!p.f)return;
     rapatrie(['_reglages']).then(()=>{
-      const d=litJson('dernier','_reglages');
-      return d&&typeof d.f==='string'?rapatrie(['c_'+d.f.replace(/\.html$/,'')]):null;
+      const l=['dernier','essai'].map(k=>litJson(k,'_reglages')).filter(d=>d&&typeof d.f==='string').map(d=>'c_'+d.f.replace(/\.html$/,''));
+      return l.length?rapatrie(l):null;
     }).then(()=>{
       const q=(OUVERT&&OUVERT.genre==='parcours')?OUVERT:PARC;
       if(q&&q.f)try{q.f.contentWindow.postMessage(lesReprises(),'*');}catch(_){}
@@ -1713,7 +1781,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     /* ce qui s'ouvre à son adresse prend ce que donne le coffre (LES DONNÉES
        D'ÉTUDE) ; si l'adresse change pendant l'attente, l'appel qui l'a
        changée s'en charge */
-    if(!DONNEES_FINI&&!DONNEES_ATTENDU&&location.hash&&location.hash!=='#v'){
+    if(!DONNEES_FINI&&!DONNEES_ATTENDU&&location.hash&&location.hash!=='#v'&&location.hash!=='#e'){
       const h0=location.hash;
       await donneesPretes();
       if(location.hash!==h0)return;
@@ -1740,7 +1808,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     }
     const uid0=LECT.uid;
     const fichier=fichierDuLien(), diag=fichier?'':diagrammeDuLien();
-    const o=fichier?{id:'c_'+fichier.replace(/\.html$/,''),genre:'cours',fichier,adresse:'/parcours/cours/'+encodeURIComponent(fichier)}
+    const o=fichier?{id:'c_'+fichier.replace(/\.html$/,''),genre:'cours',essai:!!blocEssais(fichier),fichier,adresse:(blocEssais(fichier)?'/parcours/essais/':'/parcours/cours/')+encodeURIComponent(fichier)}
            :diag?{id:'d_'+diag.replace(/\.html$/,''),genre:'diagramme',fichier:diag,adresse:'/parcours/diagrammes/'+encodeURIComponent(diag)}
                    :{id:'parcours',genre:'parcours',adresse:PARCOURS};
     if(fichier){
@@ -1822,7 +1890,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     /* un cours laissé longtemps repart de la leçon 1 (voir plus haut) : la
        copie du compte est attendue avant de décider, pour ne pas écraser une
        lecture récente faite sur un autre appareil */
-    if(o.genre==='cours'&&laisseLongtemps(o.id)){
+    if(o.genre==='cours'&&!o.essai&&laisseLongtemps(o.id)){
       await pret;
       if(OUVERT!==o)return;
       remetALaLecon1(o.id,o.fichier);
@@ -1830,7 +1898,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     const t=/<title>([^<]*)<\/title>/i.exec(code);
     o.titre=t?decode(t[1]).trim():(o.genre==='parcours'?'La foi catholique':o.genre==='diagramme'?'Diagramme':'Cours');
     /* le dernier cours ouvert, pour « Reprendre » en tête du parcours */
-    if(o.genre==='cours'&&/<cours\b/.test(o.code))garde('dernier','_reglages',JSON.stringify({f:o.fichier,t:o.titre}));
+    if(o.essai&&/<html[^>]*\bdata-essais\b/.test(o.code))garde('essai','_reglages',JSON.stringify({f:o.fichier}));
+    else if(o.genre==='cours'&&/<cours\b/.test(o.code))garde('dernier','_reglages',JSON.stringify({f:o.fichier,t:o.titre}));
     const f=document.createElement('iframe');
     f.className='res-plein';
     /* les nouveaux onglets demandés depuis le cadre s'ouvrent en pages
@@ -1933,7 +2002,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
        (commun/cadre.js). Les fichiers restent tels quels. */
     doc=doc.replace(/font-display:\s*swap/g,'font-display:block');
     if(o.genre==='parcours'){
-      doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS.replace('__LV_VUES__',()=>donneesVues()).replace('__LV_DIVS__',()=>donneesDivisions()).split('__LV_ORIGINE__').join(location.origin));
+      doc=doc.replace('<head>',()=>'<head><style>html{zoom:'+o.zoom+'}</style>'+REPLI_BLOCS.replace('__LV_VUES__',()=>donneesVues()).replace('__LV_ESSAIS__',()=>donneesEssais()).replace('__LV_DIVS__',()=>donneesDivisions()).split('__LV_ORIGINE__').join(location.origin));
       { const k=doc.lastIndexOf('</body>'),t=texteTel('parcours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
       doc=k<0?doc+SANS_BARRE+SANS_TAILLE_PARCOURS:doc.slice(0,k)+SANS_BARRE+SANS_TAILLE_PARCOURS+doc.slice(k);
@@ -2152,6 +2221,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if(typeof d.lvSujet==='string'){ ouvreSujet(d.lvSujet); return; }
     if(typeof d.lvTheme==='string'){ ouvreTheme(d.lvTheme); return; }
     if(d.lvVues){ ouvreVues(); return; }
+    if(d.lvEssais){ ouvreEssais(); return; }
+    if(typeof d.lvEssai==='number'){ ouvreEssai(d.lvEssai); return; }
     if(d.lvOngletCours){ versParcours(); return; }
     if(typeof d.lvDiagramme==='string'){ ouvreDiagramme(d.lvDiagramme); return; }
     if(typeof d.lvVueTheme==='string'){ ouvreVueTheme(d.lvVueTheme); return; }
@@ -2160,7 +2231,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     if(typeof d.lvComplet==='string'){ if(o.leger&&o.rendu)passeAuComplet(o,/^[A-Za-z0-9_-]{0,80}$/.test(d.lvComplet)?d.lvComplet:''); return; }
     if(typeof d.lvCours==='string'&&d.lvCoursPlace&&typeof d.lvCoursLettre==='string'){ ouvreALaPlace(d.lvCours,d.lvCoursLettre); return; }
     if(typeof d.lvCours==='string'){ ouvreCours(d.lvCours,typeof d.lvCoursAncre==='string'?d.lvCoursAncre:'',typeof d.lvCoursLettre==='string'?d.lvCoursLettre:'',Math.max(0,Math.round(+d.lvSom||0))); return; }
-    if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.genre==='cours'?'un cours':o.genre==='diagramme'?'un diagramme':'un parcours',o.code,refIA(o)); return; }
+    if('lvSel' in d){ if(typeof qaSelectionCadre==='function')qaSelectionCadre(d.lvSel,o.f,o.titre,o.essai?'un essai':o.genre==='cours'?'un cours':o.genre==='diagramme'?'un diagramme':'un parcours',o.code,refIA(o)); return; }
     /* ── UN CONTENU DESSINÉ POUR UN AUTRE COMPTE NE GARDE RIEN ──
        Au rechargement de la page (F5), sur une connexion lente, le compte
        peut se faire connaître après l'affichage : le contenu s'est alors dessiné avec la copie de
@@ -2371,13 +2442,13 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      coffre (/parcours/diagrammes/) ; comme le parcours, il ne garde pas
      l'endroit où on l'a quitté et se rouvre en haut, tout replié ; il a le
      zoom et la taille du texte des cours.
-     Les deux onglets se nomment « Cours » et « Vues d'ensemble » : le
+     L'onglet des cours se nomme « Cours », à côté de « Vues d'ensemble » : le
      parcours est le nom du plan (Emmanuel : « au lieu de dire parcours dit
      cours »). */
   const SANS_TAILLE_DIAGRAMME='<style>.rgl-bas{display:none!important}</style>';
   function ouvreVues(){
     if(vuesDuLien())return;
-    history.pushState(pas('vues'),'','#v');
+    if(essaisDuLien())history.replaceState(surPlace('vues'),'','#v'); else history.pushState(pas('vues'),'','#v');
     montre();
   }
   function ouvreDiagramme(f){
@@ -3216,14 +3287,14 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     compte.then(o.quandCompte);
   }
   function versParcours(){
-    if(dIci()&&history.state.etude==='vues'&&vuesDuLien()){history.back();return;}
+    if(dIci()&&((history.state.etude==='vues'&&vuesDuLien())||(history.state.etude==='essais'&&essaisDuLien()))){history.back();return;}
     history.replaceState(surPlace(null),'',location.pathname+location.search);
     montre();
   }
   /* le parcours reçoit l'onglet à montrer */
   function modeParcours(o){
     if(!o||!o.f)return;
-    try{o.f.contentWindow.postMessage({lvMode:vuesDuLien()?'vues':'cours'},'*');}catch(_){}
+    try{o.f.contentWindow.postMessage({lvMode:vuesDuLien()?'vues':essaisDuLien()?'essais':'cours'},'*');}catch(_){}
   }
   /* la page des vues d'un thème : ses vues, et pour chacune le choix du
      diagramme, de la vidéo ou de l'audio ; ce qui n'est pas encore fait reste
@@ -3280,6 +3351,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     const B=(typeof DIAGRAMMES==='object'&&DIAGRAMMES&&DIAGRAMMES.blocs)||[];
     return B.map(b=>({nom:b.nom,c:b.couleur,th:b.themes.map(t=>({n:t.n,ti:t.titre,p:t.paires.map(p=>({ti:p.titre,d:p.desc||'',dg:p.diagramme||'',v:p.video||'',a:p.audio?p.audio.fichier:''}))}))}));
   }
+  /* les questions de chaque bloc, pour l'onglet « Essais » du parcours */
+  const essaisDuParcours=()=>ESSAIS_BLOCS().map(b=>b.l.map(x=>[x[0],x[1]]));
+  const donneesEssais=()=>JSON.stringify(essaisDuParcours()).replace(/</g,'\\u003c');
   function donneesVues(){
     return JSON.stringify(vuesDuCatalogue()).replace(/</g,'\\u003c');
   }
@@ -3291,7 +3365,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      il ignore un catalogue qu'il a déjà. */
   function envoieVues(p){
     if(!DONNEES_N||!p||!p.f)return;
-    try{p.f.contentWindow.postMessage({lvVuesDonnees:vuesDuCatalogue(),lvRepriseVue:repriseVue()},'*');}catch(_){}
+    try{p.f.contentWindow.postMessage({lvVuesDonnees:vuesDuCatalogue(),lvEssaisDonnees:essaisDuParcours(),lvRepriseVue:repriseVue(),lvRepriseEssai:repriseEssai()},'*');}catch(_){}
   }
   window.addEventListener('lv-donnees',()=>{
     envoieVues((OUVERT&&OUVERT.genre==='parcours')?OUVERT:PARC);
@@ -3343,7 +3417,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   const surPlace=g=>({etude:g,i:rang(),doc:(history.state&&history.state.doc)||''});
   function parentDuLien(){
     const h=location.hash||'';
-    if(/^#c\//.test(h)){const f=fichierDuLien();return f&&typeof THEMES_COURS==='object'&&THEMES_COURS[f]?{h:'#t/'+encodeURIComponent(f),g:'choix'}:{h:'',g:null};}
+    if(/^#c\//.test(h)){const f=fichierDuLien();if(blocEssais(f))return {h:'#e',g:'essais'};return f&&typeof THEMES_COURS==='object'&&THEMES_COURS[f]?{h:'#t/'+encodeURIComponent(f),g:'choix'}:{h:'',g:null};}
     if(/^#d\//.test(h)){const f=diagrammeDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.diagramme===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
     if(/^#vi\//.test(h)){const f=videoDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.video===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
     if(/^#au\//.test(h)){const f=audioDuLien();for(const b of VUES_BLOCS())for(const t of b.themes)if(t.paires.some(p=>p.audio&&p.audio.fichier===f))return {h:'#vt/'+t.n,g:'vues'};return {h:'#v',g:'vues'};}
@@ -3352,7 +3426,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   }
   function retour(){
     if(horsParcours()){
-      if(dIci()&&['cours','choix','vues','diagramme','video','audio'].indexOf(history.state.etude)>=0){history.back();return;}
+      if(dIci()&&['cours','choix','vues','essais','diagramme','video','audio'].indexOf(history.state.etude)>=0){history.back();return;}
       const p=parentDuLien();
       history.replaceState(surPlace(p.g),'',location.pathname+location.search+p.h);
       montre();return;
@@ -3380,7 +3454,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   }
   document.getElementById('et-ia').onclick=function(){
     if(typeof qaReprend!=='function'||!OUVERT)return;
-    qaReprend({texte:'',contexte:'',source:OUVERT.titre||'',espece:({cours:'un cours',choix:'une liste de cours',vues:'la liste des vues d’ensemble',diagramme:'un diagramme'})[OUVERT.genre]||'un parcours',ref:refIA(OUVERT)},OUVERT.code||'');
+    qaReprend({texte:'',contexte:'',source:OUVERT.titre||'',espece:({cours:OUVERT.essai?'un essai':'un cours',choix:'une liste de cours',vues:'la liste des vues d’ensemble',diagramme:'un diagramme'})[OUVERT.genre]||'un parcours',ref:refIA(OUVERT)},OUVERT.code||'');
   };
   /* le bandeau se tient replié derrière trois points (commun/cadre.js) */
   lvRepliBandeau(acts);
