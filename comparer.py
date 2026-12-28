@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """comparer.py NOM : ce que le dernier passage a changé depuis le dernier dépôt local (versets, nombres, structure, phrases)."""
 import re,subprocess,sys,difflib,collections
-n=sys.argv[1]; f=n+'.source.html'; a=subprocess.run(['git','show','HEAD:'+f],capture_output=True,text=True,cwd='/home/claude/abreges').stdout; b=open('/home/claude/abreges/'+f,encoding='utf8').read()
+n=sys.argv[1]; f=n+'.source.html'; h=subprocess.run(['git','log','-1','--format=%h','--grep=Corrigé '+n],capture_output=True,text=True,cwd='/home/claude/abreges').stdout.strip() or 'HEAD'; a=subprocess.run(['git','show',h+':'+f],capture_output=True,text=True,cwd='/home/claude/abreges').stdout; b=open('/home/claude/abreges/'+f,encoding='utf8').read()
 C=collections.Counter
 def d(nom,x,y):
     x,y=C(x),C(y); p,q=x-y,y-x

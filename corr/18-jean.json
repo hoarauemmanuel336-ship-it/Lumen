@@ -1,0 +1,200 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le pain de la vie »",
+  "avant": "on ne communie au Christ qu'en croyant en lui, et la foi conduit à la communion.",
+  "apres": "la foi conduit à la communion, et la communion ne porte de fruit qu'en celui qui croit.",
+  "raison": "La phrase laisse entendre que la présence du Christ dépend de la foi de celui qui communie. Elle n'en dépend pas : c'est le fruit reçu qui demande la foi.",
+  "source": "Catéchisme 1128 et 1131 ; concile de Trente, session XIII, ch. 8 ; 1 Corinthiens 11:27-29",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le pain de la vie »",
+  "avant": "La Loi interdisait de boire le sang, et ses auditeurs protestent. Au lieu d'adoucir, il insiste :",
+  "apres": "Ses auditeurs protestent. Au lieu d'adoucir, il insiste, et il parle même de boire son sang, ce que la Loi interdisait :",
+  "raison": "L'ordre du récit est renversé : on proteste au sujet de la chair (Jean 6:52), et Jésus ne parle du sang qu'ensuite (6:53).",
+  "source": "Jean 6:51-55 ; cours 6, leçon 13",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Ce qui est sûr et ce qui se discute »",
+  "avant": "Un fragment de papyrus copié en Égypte, que l'on date d'ordinaire de la première moitié du deuxième siècle, a ruiné cette idée : le livre circulait déjà loin d'Éphèse.",
+  "apres": "Un fragment de papyrus copié en Égypte a écarté cette idée. On le date d'ordinaire de la première moitié du deuxième siècle, et cette date se discute encore ; si elle est juste, le livre circulait déjà loin d'Éphèse.",
+  "raison": "La conclusion était plus ferme que celle du cours, qui la fait dépendre de la date habituelle du fragment et dit que cette date est encore discutée.",
+  "source": "Cours 6, leçon 3, À retenir et Attention",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un autre chemin que les trois premiers », encadré",
+  "avant": "Deux de ces différences étonnent.",
+  "apres": "Deux différences étonnent.",
+  "raison": "La place de la scène du Temple ne figure pas dans le tableau : « ces » renvoie à une ligne absente.",
+  "source": "Abrégé, tableau de la même partie",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": "Irénée l'avait reçue d'un homme qui avait connu Jean.",
+  "apres": "Irénée, qui la rapporte, avait écouté dans sa jeunesse un homme qui avait connu Jean.",
+  "raison": "Irénée dit avoir entendu Polycarpe raconter ses entretiens avec Jean ; il ne dit pas tenir de lui l'attribution du livre. Le corps de la leçon est exact, le corrigé allait plus loin.",
+  "source": "Cours 6, leçon 1 (lettre à Florinus, Eusèbe, Histoire ecclésiastique V, 20)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré sur la femme adultère",
+  "avant": "le concile de Trente a déclaré canoniques les livres saints avec toutes leurs parties.",
+  "apres": "le concile de Trente a déclaré canoniques les livres saints avec toutes leurs parties, tels qu'on les lit dans la Vulgate, l'ancienne Bible latine, où ce récit figure.",
+  "raison": "Sans la Vulgate, le lecteur ne voit pas pourquoi la formule du concile couvre ce récit, dont on vient de dire qu'il manque dans les plus anciens manuscrits.",
+  "source": "Cours 6, leçon 14, « La femme adultère »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": "À la Samaritaine, il offre l'eau vive, l'Esprit, et dévoile la vérité de sa vie.",
+  "apres": "À la Samaritaine, il offre l'eau vive, l'Esprit, dévoile la vérité de sa vie et se révèle comme le Messie.",
+  "raison": "L'objectif et le « Je sais… » portent sur ce que Jésus révèle ; l'essentiel de ce qu'il révèle à cette femme manquait au corrigé.",
+  "source": "Jean 4:25-26 ; cours 6, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Pour commencer",
+  "avant": "prend peur, pose des questions sans attendre la réponse, et le prisonnier",
+  "apres": "prend peur, demande ce qu'est la vérité sans attendre la réponse, et le prisonnier",
+  "raison": "Une seule question de Pilate reste sans attente de réponse (Jean 18:38) ; aux autres, Jésus répond ou se tait.",
+  "source": "Jean 18:33-38 ; 19:9-11 ; diagramme, scène 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Au bord du lac »",
+  "avant": "Pierre ne se vante plus : {Jean 21:17|Seigneur",
+  "apres": "Pierre ne se vante plus. En grec, il répond par un autre verbe, celui de l'amitié : {Jean 21:17|Seigneur",
+  "raison": "Jésus demande « m'aimes-tu ? » et Pierre répond « j'ai de l'amitié » : sans un mot d'explication, le novice croit à une dérobade ou à une faute. La phrase dit le fait sans trancher le sens, que les exégètes discutent.",
+  "source": "Cours 6, leçon 24, « Simon, fils de Jean, m'aimes-tu ? »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 6, leçon 17, description de la leçon",
+  "avant": "ce signe suprême décide les autorités à le faire mourir.",
+  "apres": "ce signe, le plus grand du livre des signes, décide les autorités à le faire mourir.",
+  "raison": "Même confusion que dans l'encadré de cette leçon : le cours réserve « le signe suprême » à la mort et à la Résurrection de Jésus.",
+  "source": "Cours 6, leçons 5 et 26",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 6, leçon 17, À retenir",
+  "avant": "Ce signe suprême, qui annonce la Résurrection sans se confondre avec elle,",
+  "apres": "Ce signe, le plus grand du livre des signes, qui annonce la Résurrection sans se confondre avec elle,",
+  "raison": "Erreur 1 du rédacteur, confirmée : le signe suprême est la mort et la Résurrection de Jésus.",
+  "source": "Cours 6, leçon 26, « Le signe suprême »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 6, leçon 6, Pour commencer",
+  "avant": "Marc commence au baptême de Jésus, Matthieu à sa généalogie, Luc à l’annonce",
+  "apres": "Marc commence à la prédication de Jean-Baptiste, Matthieu à la généalogie de Jésus, Luc à l’annonce",
+  "raison": "Erreur 2 du rédacteur, confirmée : la prédication du Baptiste vient d'abord, le baptême de Jésus au verset 9.",
+  "source": "Marc 1:1-9 ; cours 18/01, qui dit « Marc commence à la prédication de Jean-Baptiste »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 6, leçon 13, « Croire et communier »",
+  "avant": "on ne communie au Christ qu’en croyant en lui, et la foi conduit à la communion.",
+  "apres": "la foi conduit à la communion, et la communion ne porte de fruit qu’en celui qui croit.",
+  "raison": "La présence du Christ dans l'Eucharistie ne dépend pas de la foi de celui qui communie ; le fruit, si.",
+  "source": "Catéchisme 1128 et 1131 ; concile de Trente, session XIII, ch. 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 6, leçon 13, corrigé sur les deux parties du discours",
+  "avant": "on ne communie au Christ qu’en croyant en lui, et la foi en lui conduit à manger le pain qu’il donne.",
+  "apres": "la foi en lui conduit à manger le pain qu’il donne, et la communion ne porte de fruit qu’en celui qui croit.",
+  "raison": "Même raison.",
+  "source": "Catéchisme 1128 et 1131",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 6, leçon 19, fin de la partie sur le chemin et Philippe",
+  "avant": "et par les latins la <i>circumincession</i>.</p>",
+  "apres": "et par les latins la <i>circumincession</i>.</p>\n<attention><p>Un peu plus loin, Jésus dit : « <i>le Père est plus grand que moi.</i> » <b>Jean 14:28</b> Arius et ses disciples en tiraient que le Fils est une créature, et le concile de Nicée, en 325, a rejeté cette conclusion. Saint Augustin répond que le Christ est égal au Père selon sa divinité et soumis à lui selon son humanité (<i>La Trinité</i>, livre I) : il parle ici en homme, qui s’en va vers son Père. Saint Hilaire ajoute que le Père peut être dit plus grand parce qu’il donne, sans que le Fils soit moindre, puisqu’il reçoit de lui le même être.</p></attention>",
+  "raison": "Manque relevé par le rédacteur, confirmé : l'objection la plus connue contre la divinité du Fils n'est traitée ni dans cette leçon ni ailleurs dans le cours sur Jean.",
+  "source": "Cours 21/03, « Le Fils lui-même se soumettra » ; saint Augustin, La Trinité I ; saint Hilaire, La Trinité IX, cité par saint Thomas, Somme de théologie I, q. 42, a. 4, sol. 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« le refus qui monte »",
+  "avant": "« Les Juifs », chez Jean, désignent le plus souvent les autorités de Jérusalem, jamais tout le peuple juif, auquel Jésus et ses disciples appartiennent.",
+  "apres": "« Les Juifs », chez Jean, désignent parfois le peuple et ses fêtes, et très souvent les autorités de Jérusalem ou ceux qui refusent Jésus ; l’expression ne condamne jamais le peuple juif comme tel, auquel Jésus et ses disciples appartiennent.",
+  "raison": "Erreur 3 du rédacteur, confirmée : l'expression désigne bien parfois le peuple ; ce qui est exclu, c'est sa condamnation.",
+  "source": "Jean 2:13 ; 4:22 ; cours 6, leçon 14 ; Nostra aetate 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Je suis » sans image, titre du dépliant",
+  "avant": "titre=\"« Je Suis », sans complément\"",
+  "apres": "titre=\"« Je suis », sans complément\"",
+  "raison": "Erreur 4 du rédacteur, confirmée : la Chérubin écrit « Je suis » dans les paroles de Jésus (Jean 8:24 ; 8:28 ; 8:58 ; 13:19 ; 18:5-8) ; « Je Suis » n'est que dans Exode 3:14.",
+  "source": "Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Je suis » sans image, case",
+  "avant": "<div class=\"jj-n\">« Je Suis », sans image</div>",
+  "apres": "<div class=\"jj-n\">« Je suis », sans image</div>",
+  "raison": "Même raison.",
+  "source": "Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Je suis » sans image, explication",
+  "avant": "Jésus dit « Je Suis » seul, sans image",
+  "apres": "Jésus dit « Je suis » seul, sans image",
+  "raison": "Même raison.",
+  "source": "Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la triple question à Pierre",
+  "avant": "et la troisième fois Jésus reprend le mot de Pierre. Sans un reproche",
+  "apres": "et la troisième fois Jésus reprend le mot de Pierre. D’autres exégètes pensent que Jean varie les mots sans changer le sens. Sans un reproche",
+  "raison": "Erreur 5 du rédacteur, confirmée : le cours donne les deux lectures.",
+  "source": "Cours 6, leçon 24",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le prologue, présentation",
+  "avant": "Marc commence à la prédication de Jean-Baptiste, Matthieu à sa généalogie, Luc",
+  "apres": "Marc commence à la prédication de Jean-Baptiste, Matthieu à la généalogie de Jésus, Luc",
+  "raison": "« Sa » renvoie au Baptiste ou à Matthieu, puisque Jésus n'est pas nommé dans la phrase.",
+  "source": "Matthieu 1:1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les adieux, Philippe",
+  "avant": "à Philippe, qui demande à voir le Père, que celui qui l’a vu a vu le Père.",
+  "apres": "à Philippe, qui demande à voir le Père, que celui qui l’a vu a vu le Père. Quand il dit ensuite que le Père est plus grand que lui, il parle selon son humanité ; selon sa divinité, il est égal au Père.",
+  "raison": "Manque relevé par le rédacteur : une phrase suffit pour que le diagramme dise la même chose que l'abrégé.",
+  "source": "Jean 14:28 ; cours 21/03 ; saint Augustin, La Trinité I",
+  "gravite": "léger"
+ }
+]

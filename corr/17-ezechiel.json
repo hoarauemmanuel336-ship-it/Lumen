@@ -21,7 +21,7 @@
   "cible": "abrege",
   "ou": "leçon 2, « Lire ces pages aujourd'hui »",
   "avant": "<p>La dureté de l'image mesure la grandeur de l'amour trahi. L'histoire",
-  "apres": "<p>L'image est dure pour faire sentir combien l'infidélité est grave, quand l'amour trahi est si grand. L'histoire",
+  "apres": "<p>La dureté de l'image veut faire sentir la gravité de l'infidélité envers un si grand amour. L'histoire",
   "raison": "En abrégeant, la phrase laisse entendre que la violence mesure l'amour, ce qui peut blesser une personne victime de violences conjugales. Le cours dit que la dureté montre la gravité de l'infidélité.",
   "source": "Cours 8, leçons 8 et 10, 08.txt lignes 622 et 794",
   "gravite": "important"
@@ -129,7 +129,7 @@
   "cible": "abrege",
   "ou": "leçon 2, exercice 3 (énoncé)",
   "avant": "Une amie a ouvert la Bible au chapitre 16 et l'a refermée, choquée par ce que subit cette femme. Que lui dites-vous ?",
-  "apres": "Une amie a lu les chapitres 16 et 23, choquée par ce que subissent ces femmes. Que lui dites-vous ?",
+  "apres": "Une amie a lu les chapitres 16 et 23, et elle est choquée par ce que subissent ces femmes. Que lui dites-vous ?",
   "raison": "L'objectif et le « Je sais… » portent sur les deux chapitres, l'exercice n'en éprouvait qu'un.",
   "source": "RELECTURE.md ; cours 8, leçon 10, 08.txt ligne 794",
   "gravite": "léger"
@@ -240,6 +240,24 @@
   "apres": "l'arbre dont les feuilles guérissent. Une voix y annonce : {Apocalypse 21:3",
   "raison": "Coupe : la dernière ligne du tableau vient de dire qu'il n'y a plus de sanctuaire, et L'essentiel le redit.",
   "source": "Apocalypse 21:3 et 21:22",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, leçon 4, ouverture",
+  "avant": " Les encourager ne suffirait pas. Dieu leur dit ce que lui va faire.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : l'encadré « À retenir » le dit mieux, une fois les promesses lues.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe, bilan, corrigé 3",
+  "avant": " Une réponse qui ne citerait que les pages douces manquerait la moitié du livre.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : remarque sur l'exercice, qui n'apprend rien sur Ézéchiel.",
+  "source": "CONSIGNE.md",
   "gravite": "léger"
  },
  {

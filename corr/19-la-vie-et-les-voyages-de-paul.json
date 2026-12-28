@@ -1,0 +1,326 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Paul reprend Pierre », encadré, l. 190",
+  "avant": "L'épisode ne supprime pas la primauté de Pierre, c'est-à-dire sa première place parmi les Apôtres, que Paul avait reconnue en allant le voir à Jérusalem. L'Église n'a jamais enseigné que cette charge préserve de toute faute de conduite. L'infaillibilité porte sur l'enseignement de la foi, dans des conditions précises.",
+  "apres": "L'épisode ne supprime pas la primauté de Pierre, c'est-à-dire la première place que le Christ lui a donnée parmi les Apôtres, avec la charge de toute l'Église. Paul avait reconnu cette place en allant le voir à Jérusalem. L'Église n'a jamais enseigné qu'elle préserve de toute faute de conduite. L'infaillibilité, l'assistance de Dieu qui garde de l'erreur, porte sur l'enseignement de la foi et de la morale, dans des conditions précises.",
+  "raison": "Une « première place » seule peut s'entendre comme un simple rang d'honneur, ce que Vatican I exclut ; « cette charge » n'avait alors rien à quoi se rapporter. L'infaillibilité vaut pour la foi et les mœurs, et le mot n'était pas expliqué. Le glossaire de l'abrégé donne déjà la bonne définition de la primauté.",
+  "source": "Catéchisme 881-882 et 890-891 ; Vatican I, Pastor aeternus, ch. 1 ; cours 19, leçon sur Antioche dans l'étude de Galates (l. 11421)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Paul reprend Pierre », l. 187-188",
+  "avant": "<p>Paul lui reproche d'agir contre ce qu'il croit. Par son geste, Pierre laisse entendre aux païens qu'ils doivent vivre en Juifs. Il ne lui reproche aucune erreur de foi :",
+  "apres": "<p>Paul lui reproche, devant tous, d'agir contre ce qu'il croit. Il parle même d'hypocrisie, au sens grec du mot : jouer un rôle, montrer autre chose que ce que l'on pense. Par son geste, Pierre laisse entendre aux païens qu'ils doivent vivre en Juifs. Paul ne lui reproche aucune erreur de foi :",
+  "raison": "L'objectif promet de dire « exactement » le reproche, et le mot le plus fort manquait, celui que le lecteur trouvera en touchant la référence. Le caractère public n'était dit que dans l'exercice. Enfin « Il ne lui reproche » suivait une phrase dont le sujet est Pierre.",
+  "source": "Galates 2:13-14 ; 02.txt, leçon 10, « Ce que Paul reproche à Pierre »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, ligne « Il meurt martyr à Rome »",
+  "avant": "Tradition constante et unanime. L'année se discute, entre 64 et 67.",
+  "apres": "Tradition constante et unanime. La mort à Rome est tenue pour certaine ; l'année se discute, entre 64 et 67.",
+  "raison": "Le degré de certitude du cours est perdu : il tient la mort de Paul à Rome pour « le seul point certain » de cette période. Entre une hypothèse et une légende, « tradition » seul paraît plus faible que ce que dit le cours.",
+  "source": "02.txt, leçon 16, encadré « Attention » et corrigé « Après les Actes »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé « Peser les affirmations »",
+  "avant": "La première est une tradition ancienne et unanime, dont les premiers témoins écrivent quelques dizaines d'années après les faits.",
+  "apres": "La première est une tradition ancienne et unanime, dont le premier témoin écrit une trentaine d'années après les faits : on la tient pour certaine.",
+  "raison": "Même raison. « Les premiers témoins » au pluriel est aussi trop large : seuls Clément, puis Ignace, écrivent dans les décennies qui suivent.",
+  "source": "02.txt, leçon 16 et leçon 17, « Les témoins de la tradition »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, carte « Six lettres discutées »",
+  "avant": "Une partie des savants y voit la main de disciples écrivant en son nom.",
+  "apres": "Une partie des savants, la majorité pour les lettres à Timothée et à Tite, y voit la main de disciples écrivant en son nom.",
+  "raison": "« Une partie » affaiblit l'état de la question que donne le cours : pour les trois dernières, la majorité pense à un disciple.",
+  "source": "02.txt, leçon 19, tableau « Catégorie, Lettres, État de la question »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « La collecte », deuxième paragraphe",
+  "avant": "En acceptant leur don, l'Église de Jérusalem les reconnaît comme des frères.",
+  "apres": "En acceptant leur don, l'Église de Jérusalem les reconnaîtrait comme des frères : Paul demande que l'on prie pour qu'il soit bien reçu.",
+  "raison": "La phrase affirme un fait que l'Écriture ne raconte pas : les Actes se taisent sur la remise de la collecte, et Paul craignait qu'elle soit mal reçue.",
+  "source": "Romains 15:30-31 ; 02.txt, leçon 14, « Une dette des nations envers Israël » ; diagramme, « L'Église mère »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel, dernier point",
+  "avant": "les nations reconnaissent leur dette envers Israël, et Jérusalem reconnaît en elles des frères.",
+  "apres": "les nations reconnaissent leur dette envers Israël, et Paul espère que Jérusalem reconnaîtra en elles des frères.",
+  "raison": "Même raison.",
+  "source": "Romains 15:30-31",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé « Chercher le sens d'un don »",
+  "avant": "En l'acceptant, les chrétiens d'origine juive reconnaissent comme frères des incirconcis.",
+  "apres": "En l'acceptant, les chrétiens d'origine juive reconnaîtraient comme frères des incirconcis.",
+  "raison": "Même raison.",
+  "source": "Romains 15:30-31",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, ligne « Libéré vers 62-63 »",
+  "avant": "Son projet d'aller en Espagne, saint Clément, les lettres à Timothée et à Tite.",
+  "apres": "Son projet d'aller en Espagne ; saint Clément, qui le fait aller aux limites de l'Occident ; les lettres à Timothée et à Tite, dont l'auteur est discuté.",
+  "raison": "Le corrigé de l'exercice 3 s'appuie sur les « limites de l'Occident », que la leçon ne disait pas. Le cours précise que l'hypothèse dépend en partie de lettres discutées.",
+  "source": "02.txt, leçon 16, « Pourquoi les Actes s'arrêtent-ils là ? » et encadré « Attention »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, ligne « Il a la tête tranchée »",
+  "avant": "la croix aux esclaves et aux étrangers.",
+  "apres": "la croix aux esclaves et à ceux qui n'étaient pas citoyens.",
+  "raison": "« Étrangers » trompe : le supplice menaçait les habitants de l'Empire qui n'avaient pas la citoyenneté, comme Jésus et Pierre en Judée.",
+  "source": "02.txt, leçon 17, l. 1515 (« aux esclaves et aux non-citoyens »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Persécuter par zèle », l. 31",
+  "avant": "un homme mort sur une croix. Or la Loi déclare :",
+  "apres": "un homme mort sur une croix, pendu au bois. Or la Loi déclare :",
+  "raison": "Sans ce mot, le novice ne voit pas pourquoi un verset sur « le pendu » s'applique à un crucifié.",
+  "source": "Deutéronome 21:22-23 (« et que tu le pendes à un bois »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Persécuter par zèle », l. 31",
+  "avant": "C'est ce que la Bible appelle le zèle.</p>",
+  "apres": "Il agit par ce que la Bible appelle le zèle.</p>",
+  "raison": "« C'est » renvoyait à la crainte pour le Temple, qui n'est pas la définition donnée juste après.",
+  "source": "02.txt, leçon 3, « Le zèle, de Pinhas à Saul »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Une conversion et une vocation », l. 47",
+  "avant": "comme de l'appel d'un prophète, car Dieu l'avait {Galates 1:15|mis à part dès le sein de ma mère}. Jérémie avait été consacré ainsi, avant sa naissance, pour les nations.",
+  "apres": "comme de l'appel d'un prophète. Dieu, écrit-il, {Galates 1:15|m’avait mis à part dès le sein de ma mère}. Le prophète Jérémie avait été consacré ainsi, avant sa naissance, et établi pour les nations.",
+  "raison": "« Dieu l'avait mis à part dès le sein de ma mère » change de personne au milieu de la phrase. Jérémie n'était pas présenté.",
+  "source": "Galates 1:15 ; Jérémie 1:5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Une longue préparation », l. 96",
+  "avant": "Vers 45, Barnabé vient l'y chercher.",
+  "apres": "Vers 45, Barnabé, un disciple originaire de Chypre que les Apôtres estiment, vient l'y chercher.",
+  "raison": "Barnabé paraît sans être présenté, alors qu'il compte dans trois leçons.",
+  "source": "Actes des Apôtres 4:36 ; 11:22-25 ; 02.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, deuxième voyage",
+  "avant": "La Macédoine et la Grèce : Philippes, Thessalonique, Bérée, Athènes, Corinthe",
+  "apres": "La Macédoine, au nord de la Grèce (Philippes, Thessalonique, Bérée), puis Athènes et Corinthe",
+  "raison": "La Macédoine n'est située nulle part, et la vision du « Macédonien » ne se comprend pas sans cela.",
+  "source": "02.txt, leçon 11, « Passe en Macédoine »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Trois voyages », l. 106",
+  "avant": "Il le paie cher :",
+  "apres": "La mission lui coûte cher :",
+  "raison": "« Il le paie cher » se rapporte au travail de ses mains, dont parle la phrase d'avant, et non à la mission.",
+  "source": "2 Corinthiens 11:23-28",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé « Suivre une parole »",
+  "avant": "Ce sont ses chaînes qui l'ont mené devant eux.",
+  "apres": "Ce sont ses chaînes qui l'ont mené jusque-là.",
+  "raison": "« Devant eux » affirme que Paul a comparu devant l'empereur. Les Actes l'annoncent sans le raconter, et la leçon 4 dit bien qu'on ne sait rien du procès.",
+  "source": "Actes des Apôtres 27:24 ; 28:30-31",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé « Résoudre une contradiction »",
+  "avant": "Il n'impose jamais rien aux païens.",
+  "apres": "Il n'impose jamais aux païens de vivre en Juifs.",
+  "raison": "« Jamais rien » est trop fort : Paul transmet aux Églises les décisions de Jérusalem et leur donne des commandements de vie.",
+  "source": "Actes des Apôtres 16:4 ; 1 Thessaloniciens 4:2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 17, « Décapité aux Eaux Salviennes », l. 3958",
+  "avant": "Un citoyen romain condamné à mort ne pouvait pas être crucifié, supplice réservé aux esclaves et aux non-citoyens ; il était exécuté par le glaive.",
+  "apres": "Un citoyen romain condamné à mort n’était pas, en principe, crucifié, supplice réservé aux esclaves et aux non-citoyens ; il était exécuté par le glaive.",
+  "raison": "Désaccord relevé par le rédacteur, tranché pour le diagramme : le droit romain réservait la croix à d'autres, mais des citoyens ont été crucifiés contre ce droit. Cicéron en accuse Verrès (Gavius) et Flavius Josèphe le gouverneur Florus. « Ne pouvait pas » est donc faux.",
+  "source": "Cicéron, Contre Verrès, II, 5, 158-170 ; Flavius Josèphe, La Guerre des Juifs, II, 308",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 1, « Citoyen romain de naissance », l. 2329",
+  "avant": "Enfin, s’il est condamné à mort, il échappe aux supplices infamants comme la croix :",
+  "apres": "Enfin, s’il est condamné à mort, il échappe en principe aux supplices infamants comme la croix :",
+  "raison": "Même raison : la même affirmation, à la première leçon.",
+  "source": "Cicéron, Contre Verrès, II, 5, 158-170",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Décapité hors de la ville », l. 1205",
+  "avant": "supplice des esclaves et des étrangers :",
+  "apres": "supplice des esclaves et de ceux qui n’étaient pas citoyens :",
+  "raison": "« Étrangers » trompe : les habitants de l'Empire sans citoyenneté étaient les premiers concernés. Le cours dit « non-citoyens ».",
+  "source": "02.txt, l. 1515",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "notice de l'inscription de Delphes, l. 1459",
+  "avant": "pendant son séjour d’un an et demi, qui se place ainsi vers 50-52.",
+  "apres": "pendant son séjour d’un an et demi, qui se place ainsi vers 50-51.",
+  "raison": "Désaccord relevé par le rédacteur, tranché pour le cours : arrivée début 50, dix-huit mois, départ à l'automne 51. Le diagramme date d'ailleurs de 50-51 la lettre écrite de Corinthe.",
+  "source": "02.txt, leçon 12, tableau et L'essentiel ; Actes des Apôtres 18:11",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte des voyages, repère du deuxième voyage, l. 775",
+  "avant": "titre=\"Le deuxième voyage\" repere=\"vers 50-52\"",
+  "apres": "titre=\"Le deuxième voyage\" repere=\"vers 49-52\"",
+  "raison": "Le cours fait partir Paul d'Antioche vers 49-50, juste après l'assemblée, et rentrer fin 51 ou en 52.",
+  "source": "02.txt, leçon 11 (repères) et bilan, l. 1872 (« deuxième voyage vers 49-52 »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section « Le deuxième voyage », l. 974",
+  "avant": "Vers 50-52, Paul passe pour la première fois en Europe",
+  "apres": "Vers 50, Paul passe pour la première fois en Europe",
+  "raison": "Le passage en Europe se date de 50 ; 52 est au plus tard la fin du voyage.",
+  "source": "02.txt, leçon 11, À retenir (« il passe en Europe vers 50 »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 18, « Écrire et envoyer une lettre », l. 4044",
+  "avant": "Phœbé pour Romains, Tite pour une lettre aux Corinthiens,",
+  "apres": "Phœbé, sans doute, pour Romains, Tite pour une lettre aux Corinthiens,",
+  "raison": "Désaccord relevé par le rédacteur, tranché pour « sans doute » : Paul recommande Phœbé, il n'écrit pas qu'elle porte la lettre. Le cours sur Romains dit partout « sans doute » ou « probablement ».",
+  "source": "Romains 16:1-2 ; contenus/19.html, l. 3570, 4259, 4428 et 6457",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 18, corrigé, l. 4112",
+  "avant": "par un porteur de confiance, comme Phœbé (Romains 16:1-2), Tite",
+  "apres": "par un porteur de confiance, comme, sans doute, Phœbé (Romains 16:1-2), ou bien Tite",
+  "raison": "Désaccord relevé par le rédacteur, tranché pour « sans doute » : Paul recommande Phœbé, il n'écrit pas qu'elle porte la lettre. Le cours sur Romains dit partout « sans doute » ou « probablement ».",
+  "source": "Romains 16:1-2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Papyrus, secrétaire, porteur », l. 1287",
+  "avant": "un collaborateur porte la lettre, comme Phœbé pour les Romains.",
+  "apres": "un collaborateur porte la lettre, comme sans doute Phœbé pour les Romains.",
+  "raison": "Désaccord relevé par le rédacteur, tranché pour « sans doute » : Paul recommande Phœbé, il n'écrit pas qu'elle porte la lettre. Le cours sur Romains dit partout « sans doute » ou « probablement ».",
+  "source": "Romains 16:1-2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 8, « Le retour et la Galatie du Sud », l. 3068",
+  "avant": "chaque Église reçoit des responsables, et les Apôtres la confient au Seigneur",
+  "apres": "chaque Église reçoit des responsables, et les apôtres la confient au Seigneur",
+  "raison": "Erreur 1 du rédacteur, confirmée : la majuscule désigne les Douze, et ce sont Paul et Barnabé.",
+  "source": "Actes des Apôtres 14:14 et 14:23",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 8, À retenir, l. 3072",
+  "avant": "Au retour, les Apôtres désignent des presbytres dans chaque Église.",
+  "apres": "Au retour, les deux apôtres désignent des presbytres dans chaque Église.",
+  "raison": "Même raison.",
+  "source": "Actes des Apôtres 14:14 et 14:23",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 3, L'essentiel, l. 2562",
+  "avant": "Paul se dit le moindre des Apôtres et voit",
+  "apres": "Paul se dit le moindre des apôtres et voit",
+  "raison": "Erreur 2 du rédacteur, confirmée : la phrase reprend 1 Corinthiens 15:9, où la Chérubin écrit « le moindre des apôtres ».",
+  "source": "1 Corinthiens 15:9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 1, corrigé sur le nom de Paul, l. 2374",
+  "avant": "convient à celui qui se disait le moindre des Apôtres.",
+  "apres": "convient à celui qui se disait le moindre des apôtres.",
+  "raison": "Erreur 2 du rédacteur, confirmée : la phrase reprend 1 Corinthiens 15:9, où la Chérubin écrit « le moindre des apôtres ». Le rédacteur n'avait pas vu ce passage.",
+  "source": "1 Corinthiens 15:9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours sur les épîtres aux Corinthiens, L'essentiel, l. 8943",
+  "avant": "Paul, le moindre des Apôtres parce qu’il a persécuté",
+  "apres": "Paul, le moindre des apôtres parce qu’il a persécuté",
+  "raison": "Erreur 2 du rédacteur, confirmée : la phrase reprend 1 Corinthiens 15:9, où la Chérubin écrit « le moindre des apôtres ».",
+  "source": "1 Corinthiens 15:9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "même cours, corrigé sur l'avorton, l. 8968",
+  "avant": "il se juge le moindre des Apôtres.",
+  "apres": "il se juge le moindre des apôtres.",
+  "raison": "Erreur 2 du rédacteur, confirmée : la phrase reprend 1 Corinthiens 15:9, où la Chérubin écrit « le moindre des apôtres ». Le rédacteur n'avait pas vu ce passage.",
+  "source": "1 Corinthiens 15:9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 17, dernière partie, l. 3978",
+  "avant": "sont unis dans la mort, dans le même lieu et,",
+  "apres": "sont unis dans la mort, dans la même ville et,",
+  "raison": "Erreur 3 du rédacteur, confirmée : Pierre est au Vatican, Paul sur la voie d'Ostie.",
+  "source": "même leçon, carte « Gaïus de Rome » ; diagramme, l. 1220",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 10, « Pierre, Paul et l'unité de l'Église », l. 3263",
+  "avant": "le charisme d’infaillibilité porte sur l’enseignement de la foi, dans des conditions précises,",
+  "apres": "le charisme d’infaillibilité porte sur l’enseignement de la foi et des mœurs, dans des conditions précises,",
+  "raison": "L'infaillibilité vaut pour la foi et pour les mœurs. Le même fichier le dit bien dans l'étude de Galates (l. 11421).",
+  "source": "Catéchisme 890-891 ; Lumen gentium 25",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 10, corrigé « Pierre repris, Pierre premier », l. 3297",
+  "avant": "l’infaillibilité concerne l’enseignement de la foi, dans des conditions précises.",
+  "apres": "l’infaillibilité concerne l’enseignement de la foi et des mœurs, dans des conditions précises.",
+  "raison": "Même raison.",
+  "source": "Catéchisme 890-891",
+  "gravite": "important"
+ }
+]
