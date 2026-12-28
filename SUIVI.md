@@ -148,7 +148,6 @@ NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : 
 NOTE 77 : titre « homme de l'iniquité » aussi dans parcours/la-foi-catholique.html l. 10121 ; abrégé 25 : « Antéchrist » → « Antichrist »
 NOTE 94 : majuscules « Apôtres » à reporter aussi dans contenu/audios/94-la-priere.json (522.14 et 718.72)
 NOTE 98 : ne pas suivre le point 1 de erreurs-98-le-droit (modification du Code bien à l'étude)
-posé : 93-la-communaute-politique-la-culture-et-la-paix
 posé : 95-l-ascese-et-le-combat-spirituel
 posé : 96-les-etapes-de-la-vie-spirituelle
 posé : 97-le-desert-l-orient-et-saint-benoit
@@ -183,3 +182,4 @@ FINI : 93-la-famille-le-travail-l-economie-et-les-ideologies
 FINI : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
 FINI : 83-le-peche
 posé : 105-face-aux-protestants
+FINI : 93-la-communaute-politique-la-culture-et-la-paix
