@@ -127,7 +127,6 @@ FINI : 62-marie-dans-l-eglise
 FINI : 63-le-mystere-celebre
 FINI : 63-les-signes-de-la-celebration
 FINI : 65-l-annee-liturgique
-posé : 72-l-onction-des-malades
 ENVOI (mise en garde d'Emmanuel, 28 déc.) : un audio avait déjà pris la place d'un diagramme du même nom. Les abrégés portent le nom des diagrammes : vérifier avant/après l'envoi que chaque espèce va dans son dossier et que rien ne disparaît.
 FINI : 64-la-messe
 PROTOCOLE D'ENVOI : 1) reprendre au coffre et sauvegarder la version en ligne de chaque cours/diagramme remplacé ; 2) sous-dossiers envoi/abreges, envoi/cours, envoi/diagrammes ; 3) un seul abrégé d'abord, puis vérifier par demande/ que diagramme (et voix) du même nom sont intacts ; 4) le reste, puis revérifier.
@@ -139,3 +138,4 @@ FINI : 68-le-bapteme
 FINI : 69-la-confirmation
 FINI : 70-l-eucharistie
 FINI : 71-la-penitence
+FINI : 72-l-onction-des-malades
