@@ -117,7 +117,7 @@ ${pages}
 <div id="voile"></div>
 <aside id="som" aria-label="Sommaire"><div class="som-h"><span>Sommaire</span><button type="button" class="som-x" aria-label="Fermer le sommaire">×</button></div>
 <nav class="sl"><a class="se sx tous" href="/etude.html#e"><span class="se-t">Tous les essais</span></a>
-${E.map(e => `<a class="se" href="#e${e.n}"><span class="tag">${deux(e.n)}</span><span class="se-t">${riche(e.titre)}</span></a>`).join('\n')}
+${E.map(e => `<a class="se" href="#e${e.n}"><span class="tag">${deux(e.n)}</span><span class="se-t">${riche(e.titre)}</span></a>${[...e.parties.map((p, j) => [`${j + 1}`, ROM[j], p.titre]), ['reponse', '', 'Réponse à la question']].map(([a, r, t]) => `<a class="se sp" href="#e${e.n}-${a}"><span class="rn">${r}</span><span class="se-t">${riche(t)}</span></a>`).join('')}`).join('\n')}
 </nav></aside>
 <script>
 ${js}</script>

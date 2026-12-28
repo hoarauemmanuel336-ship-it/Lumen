@@ -976,7 +976,7 @@ document.addEventListener('keydown',function(ev){if(ev.key!=='Enter'&&ev.key!=='
 function tout(ev){var b=ev.target.closest&&ev.target.closest('#w .glb');if(!b)return;if(ev.type==='keydown'&&ev.key!=='Enter'&&ev.key!==' ')return;if(MODE!=='cours'){toutV(b,ev);return;}ev.stopPropagation();ev.preventDefault();finit();var ouvrir=!b.classList.contains('up');blocs().forEach(function(x,i){OUV[i]=ouvrir;});applique();envoie();}
 /* la flèche pointe vers le haut quand un bloc de l'onglet affiché est ouvert */
 function fleche(){var g=document.querySelector('#w .glb');if(!g)return;var O=MODE==='vues'?OUVV:MODE==='essais'?OUVE:OUV;g.classList.toggle('up',Object.keys(O).some(function(k){return O[k];}));}
-/* le moteur du parcours ne reçoit pas les touchers qui déplieraient un thème ou la bannière : seul le bouton du cours (ou la caméra) agit dans l'en-tête d'un thème */
+/* le moteur du parcours ne reçoit pas les touchers qui déplieraient un thème ou la bannière : seuls agissent le bouton du cours (ou la caméra) dans l'en-tête d'un thème, et la question d'un essai, sur toute sa ligne */
 document.addEventListener('click',function(ev){var t=ev.target;if(t&&t.nodeType!==1)t=t.parentElement;if(!t||!t.closest||t.closest('.lv-cours,.lv-q'))return;
 if(t.closest('#w .th-h')||t.closest('#w>.bnr')){ev.stopPropagation();ev.preventDefault();}},true);
 document.addEventListener('click',tout,true);document.addEventListener('keydown',tout,true);
@@ -1160,12 +1160,13 @@ p.hidden=false;p.style.overflow='hidden';var H=p.scrollHeight;
 var an=p.animate(o?[{height:'0px'},{height:H+'px'}]:[{height:H+'px'},{height:'0px'}],{duration:o?400:300,easing:o?'cubic-bezier(.2,.7,.3,1)':'cubic-bezier(.4,0,1,1)'});
 p._an=an;an.onfinish=function(){if(p._an!==an)return;p._an=null;p.style.overflow='';p.hidden=!o;};}
 function majBouton(sl){var b=sl&&sl.querySelector('.lv-tb');if(!b)return;var L=lecons(sl);
-var tout=!!(L.length&&L.every(ouverte)),t=tout?'Tout replier':'Tout déplier';b.classList.toggle('up',tout);if(b.firstChild.textContent!==t){b.firstChild.textContent=t;b.setAttribute('aria-label',tout?'Replier toutes les leçons':'Déplier toutes les leçons');}}
+var tout=!!(L.length&&L.every(ouverte)),t=tout?'Tout replier':'Tout déplier';b.classList.toggle('up',tout);if(b.firstChild.textContent!==t){b.firstChild.textContent=t;b.setAttribute('aria-label',(tout?'Replier':'Déplier')+(essaisIci()?' tous les essais':' toutes les leçons'));}}
 var CLOTURE={'l’essentiel':'essentiel','mots clés':'mots','exercices':'exercices','autoévaluation':'autoevaluation'};
 /* une leçon dont le cadre n'a que le squelette (LA LEÇON D'ARRIVÉE D'ABORD : ni « L'essentiel » ni « Exercices ») annonce quand même ses quatre blocs, que toute leçon porte dans cet ordre, sous les noms et les ancres qu'ils ont dans le cours entier */
 var QUATRE=[['essentiel','L’essentiel'],['mots','Mots clés'],['exercices','Exercices'],['autoevaluation','Autoévaluation']];
-/* le sommaire d'un bloc d'essais est une simple liste : rien ne s'y déplie (Emmanuel) */
-function clotures(sl){if(sl._lvCl||document.documentElement.hasAttribute('data-essais'))return;sl._lvCl=true;
+/* un essai n'a pas ces quatre blocs : son sommaire porte déjà ses parties et sa réponse (fabrication/essais.js) */
+function essaisIci(){return document.documentElement.hasAttribute('data-essais');}/* lu à l'usage : ce script s'exécute avant la balise qui le porte */
+function clotures(sl){if(sl._lvCl||essaisIci())return;sl._lvCl=true;
 [].slice.call(sl.children).forEach(function(e){if(!e.classList||!e.classList.contains('se')||e.classList.contains('sp')||e.classList.contains('sx')||!e.querySelector('.tag'))return;
 var id=decodeURIComponent((e.getAttribute('href')||'').slice(1)),pg=id&&document.getElementById(id);if(!pg)return;
 var der=e;while(der.nextElementSibling&&der.nextElementSibling.classList.contains('sp'))der=der.nextElementSibling;
@@ -1183,10 +1184,10 @@ if(!e.classList||!e.classList.contains('se'))return;
 if(e.classList.contains('sp')){if(cur){if(!cur._lvP){var p=document.createElement('div');p.className='lv-pl';p.hidden=true;e.parentNode.insertBefore(p,e);cur._lvP=p;}cur._lvP.appendChild(e);}return;}
 cur=e.querySelector('.tag')&&!e.classList.contains('sx')?e:null;});
 [].forEach.call(sl.querySelectorAll('.se'),function(a){if(!a._lvP||a.classList.contains('lv-l'))return;a.classList.add('lv-l');a.setAttribute('aria-expanded','false');
-var v=document.createElement('span');v.className='lv-lv';v.textContent='›';v.setAttribute('role','button');v.setAttribute('aria-label','Déplier les parties de la leçon');a.appendChild(v);});
+var v=document.createElement('span');v.className='lv-lv';v.textContent='›';v.setAttribute('role','button');v.setAttribute('aria-label',essaisIci()?'Déplier les parties de l’essai':'Déplier les parties de la leçon');a.appendChild(v);});
 var ou=sl.querySelector('.se.sx');if(ou&&!ou.querySelector('.lv-xx')){var xx=document.createElement('span');xx.className='lv-xx';xx.textContent='×';xx.setAttribute('role','button');xx.setAttribute('aria-label','Fermer le sommaire');ou.appendChild(xx);}
 var L=lecons(sl);if(!L.length||sl.querySelector('.lv-tt'))return;
-var t=document.createElement('div');t.className='lv-tt';t.innerHTML='<span class="lv-tl">Leçons</span><button type="button" class="lv-tb">Tout déplier<i>›</i></button>';
+var t=document.createElement('div');t.className='lv-tt';t.innerHTML='<span class="lv-tl">'+(essaisIci()?'Essais':'Leçons')+'</span><button type="button" class="lv-tb">Tout déplier<i>›</i></button>';
 sl.insertBefore(t,L[0]);majBouton(sl);});
 return true;}
 /* le geste passe avant le moteur du cours : le chevron et le bouton ne mènent nulle part, la leçon mène à la leçon */
@@ -1430,7 +1431,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      (l : numéro, question, titre). Ce qui sépare un essai d'un cours :
      « Reprendre » garde le sien (« essai », dans « _reglages »), le délai de
      quatorze jours ne le ramène pas au premier essai du bloc, puisqu'un
-     essai se lit pour lui-même, et son sommaire ne se déplie pas (Emmanuel).
+     essai se lit pour lui-même. Son sommaire se déplie comme celui d'un
+     cours, sur ses parties, sans ses petits titres (Emmanuel : « juste que
+     les petits titres n'y soient pas »).
      « #e » : le parcours sur l'onglet des essais. */
   const essaisDuLien=()=>location.hash==='#e';
   const ESSAIS_BLOCS=()=>(typeof ESSAIS==='object'&&ESSAIS&&ESSAIS.blocs)||[];

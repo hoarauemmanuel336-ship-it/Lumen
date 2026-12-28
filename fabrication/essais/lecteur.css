@@ -77,6 +77,10 @@ p{margin:0 0 .75em;text-indent:0}
 .se{display:flex;align-items:center;gap:10px;padding:9px 10px;text-decoration:none;color:rgba(255,255,255,.82);font-size:13.5px;line-height:1.3;transition:background .25s,box-shadow .25s}
 .se .tag{font-size:10px;padding:2px 6px;flex:none}
 .se-t{flex:1;min-width:0}
+/* les parties d'un essai, sous son titre : Étude les replie et les déplie (pages/etude.js) ; la page ouverte seule ne montre que les essais */
+.se.sp{padding:6px 10px 6px 44px;font-size:12.5px;color:rgba(255,255,255,.58)}
+.se.sp .rn{font:400 10px/1 var(--fm);color:var(--a);min-width:2.6em}
+html:not(.cadre) .se.sp{display:none}
 .se.sx{font:400 10.5px/1.3 var(--fm);text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.75);padding:11px 10px}
 .se.on{background:rgba(20,20,20,.92);box-shadow:inset 2px 0 0 0 #fff}
 .cadre #som{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
@@ -113,6 +117,7 @@ p{margin:0 0 .75em;text-indent:0}
   .nv-t{font-size:13px;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
   .nv a,.se{min-height:44px}
   .se{padding:12px 10px}
+  .se.sp{padding:10px 10px 10px 40px}
   .som-x{width:44px;height:44px}
 }
 *,*::before,*::after{--a:#d3ae6a!important;--r:211 174 106!important;--c:#d3ae6a!important;--arc:linear-gradient(90deg,#d3ae6a,#d3ae6a)!important;--arcx:linear-gradient(90deg,transparent,#d3ae6a,transparent)!important}
@@ -128,7 +133,8 @@ html[data-lv-rangee] #barre .bh{display:block;height:auto;padding:0}
 html[data-lv-rangee] #barre .bh>*:not(.lv-pg){display:none!important}
 .col{max-width:none!important}
 #barre{background:#0a0a0a!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-#som .se.on{box-shadow:none!important}/* la page ouverte seule, hors d'Étude (depuis un moteur de recherche) */
+#som .se.on{box-shadow:none!important}
+/* la page ouverte seule, hors d'Étude (depuis un moteur de recherche) */
 .seule{max-width:960px;margin:0 auto;padding:18px 24px 0;font:500 16px/1.4 var(--fi)}
 @media(max-width:720px){.seule{padding:14px 16px 0}}
 .seule a{color:var(--a);text-decoration:none}

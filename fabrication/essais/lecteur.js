@@ -54,7 +54,7 @@ function aller(id,instant){var e=id&&D.getElementById(id);if(!e)return false;var
   var p=PAGES[i];if(i===CUR&&!instant){if(e!==p)vers(haut(e)-hautBarre()-16);else vers(0);return true}
   montrer(i,e===p?null:e,instant);return true}
 
-/* ── le sommaire : la liste des essais du bloc, sans rien à déplier (Emmanuel : « le sommaire n'a pas besoin d'être dépliable ») ──
+/* ── le sommaire : les essais du bloc et leurs parties, qu'Étude replie et déplie comme les leçons d'un cours ──
    Dans un cadre qui défile, il se pose sur la page à la hauteur de l'écran et la suit : un panneau fixe s'y dessine mal sur l'iPhone. */
 function placerSom(){var v=[SO,VO];
   if(CADRE&&!libre()){var hs=Math.max(320,Math.min(innerHeight,(screen.availHeight||800)-120)),ts=Math.max(0,Math.min(VUE,innerHeight-hs));

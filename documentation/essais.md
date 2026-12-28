@@ -51,7 +51,7 @@ Un verset s'écrit `*« texte »* **Jean 20:25**`. Ni liste, ni tableau, ni autr
 
 ## Sur le site
 
-- La question paraît dans l'onglet « Essais », le titre dans le sommaire et en tête de l'essai.
+- La question paraît dans l'onglet « Essais », le titre dans le sommaire et en tête de l'essai. Le sommaire se déplie sur les parties et la réponse, sans les intertitres.
 - Les essais se numérotent d'un bout à l'autre du parcours, dans l'ordre des fichiers. Un essai nouveau se met de préférence à la fin de son bloc ; tous ceux qui le suivent changent alors de numéro, et une lecture en cours dans un de ces essais se rouvre sur le voisin.
 - Chaque bloc a une page, `/parcours/essais/essais-NN.html`, et chaque essai son ancre (`#e16`) ; dans Étude, l'adresse est `/etude.html#c/essais-03.html/e16`. Les moteurs de recherche connaissent les dix-huit pages.
 - Le lecteur (`fabrication/essais/`) est celui des cours, réduit à ce qu'un essai emploie : une retouche des cours qui vaut pour les essais s'y reporte. Étude lui ajoute ce qu'elle ajoute aux cours.
