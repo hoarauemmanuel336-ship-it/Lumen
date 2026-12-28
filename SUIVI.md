@@ -167,3 +167,4 @@ NOTE 77 : titre « homme de l'iniquité » aussi dans parcours/la-foi-catholique
 NOTE 94 : majuscules « Apôtres » à reporter aussi dans contenu/audios/94-la-priere.json (522.14 et 718.72)
 NOTE 98 : ne pas suivre le point 1 de erreurs-98-le-droit (modification du Code bien à l'étude)
 posé : 93-la-communaute-politique-la-culture-et-la-paix
+posé : 95-l-ascese-et-le-combat-spirituel
